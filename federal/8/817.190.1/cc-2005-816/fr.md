@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordonnance du DFI du 23 novembre 2005 concernant l'hygiène lors de l'abattage d'animaux (OHyAb)"
 short: "OHyAb"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’hygiène lors de l’abattage d’animaux
 817.190.1
 
 (OHyAb)
-du 23 novembre 2005 (Etat le 5 décembre 2006)
+du 23 novembre 2005 (Etat le 1er avril 2007)
 
 Le Département fédéral de l’économie,
 vu les art. 4, al. 4, 6, al. 5, 17, al. 5, 27, al. 4, 30, al. 2, 34, al. 1, 39, al. 3 et 41 de
@@ -77,16 +77,16 @@ carcasses et les parties de la carcasse à contrôler conformément à l’annex
 2 Les organes doivent être présentés avec les ganglions lymphatiques correspondants
 
 lorsque ceux-ci sont soumis au contrôle.
-3 Pour des spécialités gastronomiques, le contrôleur des viandes peut autoriser de cas
+3 Pour des spécialités gastronomiques, le vétérinaire officiel2 peut autoriser de cas en
 
-en cas des dérogations au mode de présentation.
+cas des dérogations au mode de présentation.
 Art. 6
 
 Contrôle
 
-1 Le contrôleur des viandes contrôle la carcasse et les parties de celle-ci conformé-
+1 Le vétérinaire officiel contrôle la carcasse et les parties de celle-ci conformément
 
-ment aux instructions de l’annexe 6.
+aux instructions de l’annexe 6.
 2 Au besoin, il élargit le contrôle, notamment:
 
 a.
@@ -97,18 +97,18 @@ b.
 
 en incisant d’autres parties de la carcasse et leurs ganglions lymphatiques.
 
-3 Quand la présente ordonnance ne prescrit pas de procédure, le contrôleur des vian-
+3 Quand la présente ordonnance ne prescrit pas de procédure, le vétérinaire officiel
 
-des applique les méthodes de contrôle scientifiquement reconnues et éprouvées, notamment celles qui sont arrêtées au niveau international.
+applique les méthodes de contrôle scientifiquement reconnues et éprouvées,
+notamment celles qui sont arrêtées au niveau international.
 4 Au cours du contrôle, des précautions doivent être prises pour éviter les contami-
 
 nations.
-5 Lorsque plusieurs contrôleurs des viandes participent au contrôle de la carcasse et
+5 Lorsque plusieurs vétérinaires officiels participent au contrôle de la carcasse et des
 
-des parties d’un animal, tous les résultats s’écartant de l’état normal doivent être
-communiqués à la personne qui effectue l’évaluation finale.
-6 Pour des spécialités gastronomiques, le contrôleur des viandes peut autoriser au cas
-par cas des dérogations aux procédures de contrôle.2
+parties d’un animal, tous les résultats s’écartant de l’état normal doivent être communiqués à la personne qui effectue l’évaluation finale.
+6 Pour des spécialités gastronomiques, le vétérinaire officiel peut autoriser au cas par
+cas des dérogations aux procédures de contrôle.3
 
 Art. 7
 
@@ -116,32 +116,38 @@ Décision
 
 1 Après examen de toutes les informations pertinentes et vérification des motifs de
 
-contestation prévus à l’annexe 7, le contrôleur des viandes décide si les carcasses et
-les abats sont propres à la consommation.
+contestation prévus à l’annexe 7, le vétérinaire officiel décide si les carcasses et les
+abats sont propres à la consommation.
 2 Il peut:
 
-2
-
-2
-
 a.
+
+2
+
+3
+
+2
 
 ordonner que les carcasses ou les parties de carcasses impropres à la
 consommation soient dénaturées ou marquées de manière particulière;
 
-b.
-
-assortir de charges l’utilisation de la viande provenant d’animaux accidentés
-qui ont été abattus en dehors d’un abattoir.
-
+Nouvelle expression selon le ch. 3 de l'annexe 2 à l’O du 24 janv. 2007 concernant la
+formation de base, la formation qualifiante et la formation continue des personnes
+travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
+(RS 916.402). Il a été tenu compte de cette modification dans tout le présent texte.
 Introduit par le ch. I de l’O du DFE du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4811).
 
 Hygiène lors de l’abattage d’animaux
 
-Art. 8
+b.
 
 817.190.1
+
+assortir de charges l’utilisation de la viande provenant d’animaux accidentés
+qui ont été abattus en dehors d’un abattoir.
+
+Art. 8
 
 Estampillage de la viande
 
@@ -165,7 +171,7 @@ d’oiseaux coureurs, de lièvres et de gibier à plumes.
 
 2 L’estampille de salubrité peut aussi être apposée avant que les résultats d’analyses
 
-soient disponibles, si le contrôleur des viandes s’assure que la viande provenant de
+soient disponibles, si le vétérinaire officiel s’assure que la viande provenant de
 l’animal en question ne sera mise sur le marché que si lesdits résultats sont satisfaisants.
 3 L’estampille de salubrité peut être apposée à l’encre ou par le feu. La forme de
 
@@ -173,7 +179,7 @@ l’estampille et le libellé du texte sont fixés à l’annexe 9.
 4 Seules
 
 des couleurs indélébiles, bien visibles et admises par l’ordonnance du
-23 novembre 2005 sur les additifs3 peuvent être utilisées pour les estampillages de
+23 novembre 2005 sur les additifs4 peuvent être utilisées pour les estampillages de
 salubrité et pour tous les marquages non officiels.
 
 Section 5
@@ -188,12 +194,17 @@ Temps disponible pour le contrôle des viandes
 
 cadence de telle sorte que pour chaque carcasse et les parties qui lui correspondent le
 laps de temps disponible pour le contrôle des viandes soit au minimum de:
+
+4
+
 a.
 
 pour les animaux de l’espèce bovine âgés de plus
 de six semaines:
 
 4 minutes;
+
+b.
 
 pour les animaux de l’espèce bovine âgés de moins
 de six semaines:
@@ -206,31 +217,26 @@ pour les animaux des espèces ovine et caprine:
 
 1 minute;
 
-d.
-
-pour les animaux de l’espèce porcine (sans prélèvement
-d’échantillons pour l’examen de recherche des trichinelles):
-
-1 minute;
-
-e.
-
-pour les animaux de l’espèce équine (sans prélèvement
-d’échantillons pour l’examen de recherche des trichinelles):
-
-4 minutes;
-
-b.
-
-3
-
 RS 817.022.31
 
 3
 
 817.190.1
 
+d.
+e.
+
 Denrées alimentaires et divers objets usuels
+
+pour les animaux de l’espèce porcine (sans prélèvement
+d’échantillons pour l’examen de recherche des trichinelles):
+
+1 minute;
+
+pour les animaux de l’espèce équine (sans prélèvement
+d’échantillons pour l’examen de recherche des trichinelles):
+
+4 minutes;
 
 f.
 
@@ -318,18 +324,19 @@ b.
 contestation lors du contrôle des animaux avant l’abattage et lors du contrôle
 des viandes selon le modèle figurant à l’annexe 11;
 
-c.
-
-rapport d’inspection selon le modèle figurant à l’annexe 12;
-
 Hygiène lors de l’abattage d’animaux
 
 817.190.1
 
+c.
+
+rapport d’inspection selon le modèle figurant à l’annexe 12;
+
 d.
 
 certificat sanitaire délivré à l’issue du contrôle des animaux avant l’abattage,
-lorsque ce contrôle est effectué dans le troupeau de provenance selon le modèle figurant à l’annexe 13;
+lorsque ce contrôle est effectué dans le troupeau de provenance selon le
+modèle figurant à l’annexe 13;
 
 e.
 
@@ -351,20 +358,20 @@ et 2, la limite d’âge des animaux de l’espèce bovine est fixée à 6 mois 
 2 Jusqu’au 31 décembre 2006, on pourra utiliser, à la place de l’estampille de salu-
 
 brité (annexe 9), l’estampille du contrôle des viandes selon le modèle figurant à
-l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes4.
+l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes5.
 Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 3 mars 1995 sur le contrôle des viandes5 est abrogée.
+L’ordonnance du 3 mars 1995 sur le contrôle des viandes6 est abrogée.
 Art. 14
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-4
 5
+6
 
 [RO 1995 1703]
 [RO 1995 1703]
@@ -392,7 +399,8 @@ a.
 
 de sols imperméables et imputrescibles, qui permettent à l’eau provenant des
 postes de travail et des emplacements d’entreposage de s’écouler facilement
-vers les bouches d’évacuation des eaux, et qui sont faciles à nettoyer et à désinfecter;
+vers les bouches d’évacuation des eaux, et qui sont faciles à nettoyer et à
+désinfecter;
 
 b.
 
@@ -401,7 +409,8 @@ faciles à nettoyer et à désinfecter:
 1. jusqu’à la hauteur maximale où s’effectue le travail dans les locaux
 d’abattage, mais jusqu’à une hauteur d’au moins 3 mètres,
 2. jusqu’à la hauteur maximale du stockage dans les locaux de réfrigération,
-3. jusqu’à la hauteur maximale où s’effectue le travail dans les autres locaux, mais jusqu’à une hauteur d’au moins 2 mètres;
+3. jusqu’à la hauteur maximale où s’effectue le travail dans les autres
+locaux, mais jusqu’à une hauteur d’au moins 2 mètres;
 
 c.
 
@@ -503,21 +512,22 @@ d’agrégats atteignant et maintenant les températures prescrites pour les via
 
 b.
 
-d’un thermomètre; dans les locaux de plus de 200 m3: d’un thermomètre enregistreur.
-
-7
-
-817.190.1
+d’un thermomètre; dans les locaux de plus de 200 m3: d’un thermomètre
+enregistreur.
 
 1.6
-
-Denrées alimentaires et divers objets usuels
 
 Dispositif de nettoyage des mains
 
 1 Un dispositif de nettoyage des mains doit être installé à proximité de chaque poste
 
 de travail.
+7
+
+817.190.1
+
+Denrées alimentaires et divers objets usuels
+
 2 Ce dispositif doit être pourvu:
 
 a.
@@ -565,13 +575,7 @@ pas en contact avec elles.
 
 emballés.
 
-8
-
-Hygiène lors de l’abattage d’animaux
-
 1.9
-
-817.190.1
 
 Elimination des sous-produits animaux
 
@@ -582,6 +586,13 @@ Elimination des sous-produits animaux
 
 vent être disposés de manière à ce que les sous-produits animaux ne souillent ni les
 carcasses ni les abats.
+
+8
+
+Hygiène lors de l’abattage d’animaux
+
+817.190.1
+
 3 Pour collecter les sous-produits animaux, on disposera:
 
 a.
@@ -598,7 +609,7 @@ d’un local spécial pour les grandes quantités ou l’entreposage.
 pouvoir être fermés à clé afin d’empêcher les personnes non autorisées d’y accéder.
 Ces sous-produits doivent être réfrigérés s’ils ne sont pas évacués chaque jour. Leur
 identification est régie par l’annexe 1, ch. 12, de l’ordonnance du 23 juin 2004
-concernant l’élimination des sous-produits animaux6.
+concernant l’élimination des sous-produits animaux7.
 5 Un emplacement clos se trouvant dans l’enceinte de l’abattoir servira à entreposer
 
 les déchets du métabolisme (fumier, contenu de la panse, de l’estomac, des intestins)
@@ -634,9 +645,21 @@ installations de nettoyage et de désinfection devront se trouver dans
 l’enceinte ou dans un lieu à proximité facilement accessible:
 a.
 
-6
-
 l’une, pour les véhicules destinés au transport d’animaux;
+
+b.
+
+l’autre, pour les véhicules destinés au transport de viandes.
+
+3 Le transbordement des animaux et des viandes requiert les installations séparées
+suivantes:
+
+a.
+
+7
+
+des rampes ou une plate-forme élévatrice permettant de décharger les animaux;
+
 RS 916.441.22
 
 9
@@ -645,17 +668,6 @@ RS 916.441.22
 b.
 
 Denrées alimentaires et divers objets usuels
-
-l’autre, pour les véhicules destinés au transport de viandes.
-
-3 Le transbordement des animaux et des viandes requiert les installations séparées
-
-suivantes:
-a.
-
-des rampes ou une plate-forme élévatrice permettant de décharger les animaux;
-
-b.
 
 un quai pour les véhicules de transport avec des aires de réception et de
 triage pour le chargement des viandes. Ce quai doit permettre d’éviter les
@@ -717,20 +729,16 @@ k.
 
 les contrôles et les mesures officiels.
 
-2 Des locaux séparés, réfrigérés doivent être disponibles pour la réception et l’entre-
+2 Des
 
-posage du gibier non dépouillé ou non plumé.
+locaux séparés, réfrigérés doivent être disponibles pour la réception et
+l’entreposage du gibier non dépouillé ou non plumé.
+
 3 Les opérations visées à l’al. 1, let. b, c et d peuvent être séparées dans l’espace ou
 
 le temps.
 
-10
-
-Hygiène lors de l’abattage d’animaux
-
 2.3
-
-817.190.1
 
 Installations pour le personnel
 
@@ -738,6 +746,8 @@ Installations pour le personnel
 
 douches et de toilettes.
 2 Les locaux doivent être équipés:
+
+10
 
 a.
 
@@ -747,7 +757,11 @@ b.
 
 d’endroits de rangement séparés pour les vêtements personnels et les vêtements de travail ou d’un centre de distribution des vêtements;
 
+Hygiène lors de l’abattage d’animaux
+
 c.
+
+817.190.1
 
 de dispositifs de nettoyage des mains équipés conformément à l’annexe 1,
 ch. 1.6; l’installation d’essuie-mains en tissu avec dérouleur automatique est
@@ -782,7 +796,8 @@ des locaux distincts ou, si le volume suffit, des armoires dans un local prévu
 à cet effet pour ranger:
 1. les matériaux d’emballage ainsi que les auxiliaires technologiques,
 2. le matériel de nettoyage et de désinfection,
-3. les pièces de rechange, les outils et le matériel technique tel que les lubrifiants;
+3. les pièces de rechange, les outils et le matériel technique tel que les
+lubrifiants;
 
 d.
 
@@ -800,15 +815,9 @@ de l’abattoir.
 
 velle construction. La distance entre les murs doit être de 3,5 m au moins.
 
-11
-
-817.190.1
-
 4
 4.1
 4.1.1
-
-Denrées alimentaires et divers objets usuels
 
 Exigences particulières applicables aux abattoirs de bétail
 de boucherie et de gibier d’élevage à onglons
@@ -819,11 +828,17 @@ Les rampes, les locaux d’attente, les locaux de stabulation et les couloirs d�
 doivent être pourvus:
 a.
 
-de sols non glissants, résistants et imperméables, faciles à nettoyer et à désinfecter;
+de sols non glissants, résistants et imperméables, faciles à nettoyer et à
+désinfecter;
 
 b.
 
 de murs lisses dont le revêtement est résistant, imperméable, facile à nettoyer et à désinfecter;
+11
+
+817.190.1
+
+Denrées alimentaires et divers objets usuels
 
 c.
 
@@ -877,13 +892,7 @@ par une cloison d’au moins 3 m de haut.
 estomacs et des intestins soient effectués dans le même local que l’abattage avec une
 séparation de celui-ci dans le temps.
 
-12
-
-Hygiène lors de l’abattage d’animaux
-
 4.1.3
-
-817.190.1
 
 Installations supplémentaires
 
@@ -905,8 +914,14 @@ officiels
 mesures officiels:
 a.
 
+12
+
 pour isoler les animaux malades ou suspects: un local de stabulation sanitaire que l’on peut fermer à clef ou un emplacement à part dans le local de
 stabulation, doté de bouches d’évacuation des eaux indépendantes;
+
+Hygiène lors de l’abattage d’animaux
+
+817.190.1
 
 b.
 
@@ -926,7 +941,8 @@ e.
 
 selon le volume des abattages, soit un bureau suffisamment équipé que l’on
 peut fermer à clef, soit un poste de travail avec un compartiment que l’on
-peut fermer à clef pour y mettre le matériel servant aux contrôles et les documents administratifs, ainsi qu’une armoire pour les vêtements de travail.
+peut fermer à clef pour y mettre le matériel servant aux contrôles et les
+documents administratifs, ainsi qu’une armoire pour les vêtements de travail.
 
 2 Si l’abattage d’animaux malades ou suspectés de maladie ne peut être effectué
 dans des abattoirs spécialement prévus à cet effet ou effectué à d’autres moments
@@ -950,14 +966,8 @@ d.
 d’une plate-forme avec élévateur si elle permet de faciliter le contrôle des
 viandes.
 
-13
-
-817.190.1
-
 4.2
 4.2.1
-
-Denrées alimentaires et divers objets usuels
 
 Etablissements de faible capacité
 Locaux ou emplacements supplémentaires
@@ -983,7 +993,13 @@ c.
 un aménagement dans le local de réfrigération pour conserver séparément
 les carcasses et les parties mises sous séquestre.
 
+13
+
+817.190.1
+
 5
+
+Denrées alimentaires et divers objets usuels
 
 Exigences particulières applicables aux abattoirs
 de volaille domestique et d’oiseaux coureurs
@@ -1124,13 +1140,7 @@ avec le sol.
 4 Les outils, notamment les couteaux, doivent être conservés en un endroit propre.
 5 L’affûtage des couteaux doit être effectué dans un emplacement particulier.
 
-16
-
-Hygiène lors de l’abattage d’animaux
-
 1.3
-
-817.190.1
 
 Nettoyage des locaux, des installations et des outils
 
@@ -1139,9 +1149,17 @@ Nettoyage des locaux, des installations et des outils
 tions et les outils doivent être nettoyés et désinfectés à la fin de chaque journée de
 travail; les outils, notamment les couteaux et les scies, doivent l’être en outre chaque
 fois qu’ils ont été souillés.
+
+16
+
+Hygiène lors de l’abattage d’animaux
+
+817.190.1
+
 2 Lorsque le poste de travail a été fortement souillé par l’abattage d’un animal ou par
 
-des matières potentiellement pathogènes, il doit être soigneusement nettoyé et si nécessaire désinfecté avant que le travail ne reprenne.
+des matières potentiellement pathogènes, il doit être soigneusement nettoyé et si
+nécessaire désinfecté avant que le travail ne reprenne.
 3 Lors du nettoyage d’installations, d’outils et de tabliers, il faut prendre garde à ne
 
 pas souiller les carcasses, les abats ou d’autres denrées alimentaires.
@@ -1176,9 +1194,6 @@ dans l’espace ou dans le temps.
 Abattage
 
 Lors de l’abattage, il faut enlever de la carcasse les parties qui:
-
-7
-
 a.
 
 ne sont pas admises comme denrées alimentaires;
@@ -1189,17 +1204,10 @@ sont à présenter séparément au contrôle des viandes;
 
 c.
 
-sont à enlever, le cas échéant, en application des dispositions de l’ordonnance du 3 mars 1995 sur le pesage des animaux abattus7.
-
-RS 817.190.4
-
-17
-
-817.190.1
+sont à enlever, le cas échéant, en application des dispositions de
+l’ordonnance du 3 mars 1995 sur le pesage des animaux abattus8.
 
 2.3
-
-Denrées alimentaires et divers objets usuels
 
 Règles d’hygiène
 
@@ -1208,9 +1216,11 @@ Règles d’hygiène
 blessés lors de la saignée.
 2 Les carcasses, à l’exception de celles de porcs, doivent être dépouillées. Si les
 
-porcs ne sont pas dépouillés, ils doivent être épilés. Le contrôle des viandes peut
+porcs ne sont pas dépouillés, ils doivent être épilés. Le vétérinaire officiel peut
 permettre des dérogations dans des cas particuliers pour des spécialités gastronomiques.
 3 Lors du dépouillement, la viande ne doit entrer en contact
+
+8
 
 a.
 
@@ -1219,6 +1229,14 @@ ni avec la partie externe de la peau;
 b.
 
 ni avec les mains et les appareils qui ont traité la partie externe de la peau.
+
+RS 817.190.4
+
+17
+
+817.190.1
+
+Denrées alimentaires et divers objets usuels
 
 4 Lors du dépouillement, les mamelles en lactation ne doivent pas être incisées; la
 carcasse ne doit pas être souillée par du lait ou du colostrum.
@@ -1276,14 +1294,8 @@ immergés dans de l’eau stagnante avant le contrôle des viandes.
 
 avant le contrôle des viandes.
 
-18
-
-Hygiène lors de l’abattage d’animaux
-
 3
 3.1
-
-817.190.1
 
 Règles d’hygiène particulières: abattage d’autres espèces
 animales
@@ -1298,6 +1310,12 @@ nettoyés, lavés et désinfectés.
 2 L’intestin doit être enlevé de manière à ne pas souiller la carcasse. Il doit être éli-
 
 miné dès que possible de la partie «propre» de l’abattoir.
+18
+
+Hygiène lors de l’abattage d’animaux
+
+817.190.1
+
 3 Après l’éviscération et le contrôle des viandes, les animaux abattus doivent être
 
 nettoyés et réfrigérés dès que possible jusqu’à une température ne dépassant pas
@@ -1315,10 +1333,9 @@ une fois par jour.
 Gibier
 Généralités
 
-1 Le gibier doit être saigné le plus rapidement possible après la mise à mort; les es-
-
-tomacs et les intestins doivent être retirés. Les estomacs et les intestins des lièvres et
-du gibier à plumes peuvent n’être retirés que dans l’établissement de traitement
+1 Le gibier doit être saigné le plus rapidement possible après la mise à mort; les
+estomacs et les intestins doivent être retirés. Les estomacs et les intestins des lièvres
+et du gibier à plumes peuvent n’être retirés que dans l’établissement de traitement
 (d’abattage) si cela peut se faire sans tarder.
 2 La réfrigération doit commencer dans un délai raisonnable suivant la mise à mort
 
@@ -1328,15 +1345,9 @@ transport vers l’établissement de traitement. Si les conditions climatiques l
 3 Lorsqu’un examen de recherche des trichinelles est prescrit, la tête (à l’exception
 
 des défenses) et le diaphragme doivent accompagner le corps et être présentés au
-contrôleur des viandes.
-
-19
-
-817.190.1
+vétérinaire officiel.
 
 3.2.2
-
-Denrées alimentaires et divers objets usuels
 
 Traitement du gibier dans les grands établissements
 
@@ -1344,7 +1355,8 @@ Traitement du gibier dans les grands établissements
 
 retirés doivent être examinés dès que possible après la mise à mort conformément à
 l’art. 21 de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et
-le contrôle des viandes. L’attention doit porter sur les caractéristiques anormales observées avant la mise à mort, trouvées lors de l’examen ou faisant suspecter une
+le contrôle des viandes. L’attention doit porter sur les caractéristiques anormales
+observées avant la mise à mort, trouvées lors de l’examen ou faisant suspecter une
 contamination de l’environnement.
 2 Un certificat (annexe 14) doit être délivré à l’issue de l’examen.
 3 Le gibier doit être transporté à l’abattoir comme il suit:
@@ -1352,20 +1364,26 @@ contamination de l’environnement.
 a.
 
 Si aucune caractéristique anormale n’a été constatée lors de l’examen visé à
-l’al. 1, la tête et les viscères ne doivent pas accompagner le corps, sauf si cela est prescrit pour l’examen de recherche des trichinelles.
+l’al. 1, la tête et les viscères ne doivent pas accompagner le corps, sauf si
+cela est prescrit pour l’examen de recherche des trichinelles.
 
 b.
 
 Si l’examen visé à l’al. 1 révèle des caractéristiques anormales, la tête, à
-l’exception des défenses, et les viscères, à l’exception de l’estomac et des intestins, doivent accompagner le corps.
+l’exception des défenses, et les viscères, à l’exception de l’estomac et des
+intestins, doivent accompagner le corps.
+19
 
+817.190.1
 c.
+
+Denrées alimentaires et divers objets usuels
 
 Si l’examen visé à l’al. 1 n’a pas pu être effectué, la tête à l’exception des
 défenses, des bois ou des cornes, ainsi que les viscères, à l’exception de
 l’estomac et des intestins, doivent accompagner le corps.
 
-4 Le gibier livré à l’abattoir doit être présenté au contrôleur des viandes.
+4 Le gibier livré à l’abattoir doit être présenté au vétérinaire officiel.
 
 3.3
 
@@ -1384,22 +1402,17 @@ source de chaleur. Lorsqu’ils sont lavés, l’eau doit être propre.
 meurtris ou endommagés d’une autre manière.
 4 Les poissons qui ne sont pas conservés vivants doivent être réfrigérés dès que pos-
 
-sible avec de la glace obtenue à partir d’eau potable. Toutefois, lorsque la réfrigération n’est pas possible immédiatement après la capture, les poissons doivent être débarqués dès que possible et être réfrigérés dans des locaux appropriés.
+sible avec de la glace obtenue à partir d’eau potable. Toutefois, lorsque la réfrigération n’est pas possible immédiatement après la capture, les poissons doivent être
+débarqués dès que possible et être réfrigérés dans des locaux appropriés.
 5 Les poissons doivent être étêtés et/ou éviscérés dès que possible après la capture et
 
 de manière hygiénique. Après quoi, ils doivent être lavés immédiatement et abondamment à l’eau propre. Dans ce cas, les viscères et les parties pouvant constituer un
 danger pour la santé de l’être humain doivent être retirés au plus vite et être conservés à l’écart des produits destinés à la consommation humaine.
-
-20
-
-Hygiène lors de l’abattage d’animaux
-
-817.190.1
-
 6 Quiconque remet des poissons doit les examiner ou les faire examiner visuellement
 
 quant à la présence de parasites. Les poissons atteints d’un parasitisme sous-cutané
-ou musculaire marqué ou de parasites transmissibles à l’homme ne peuvent être remis pour être utilisés comme denrées alimentaires.
+ou musculaire marqué ou de parasites transmissibles à l’homme ne peuvent être
+remis pour être utilisés comme denrées alimentaires.
 
 3.4
 
@@ -1417,10 +1430,19 @@ ils sont impropres à la consommation.
 3 Immédiatement après leur préparation, les cuisses de grenouille doivent être abon-
 
 damment lavées à l’eau potable courante puis réfrigérées sans délai à une température approchant celle de la glace fondante, congelées ou transformées.
-4 Les crustacés, les mollusques, les échinodermes et les tuniciers vivants remis di-
 
-rectement au consommateur doivent être maintenus à une température qui n’affecte
-pas les caractéristiques de viabilité et de sécurité des aliments.
+20
+
+Hygiène lors de l’abattage d’animaux
+
+817.190.1
+
+4 Les
+
+crustacés, les mollusques, les échinodermes et les tuniciers vivants remis
+directement au consommateur doivent être maintenus à une température qui
+n’affecte pas les caractéristiques de viabilité et de sécurité des aliments.
+
 5 Pour le reste, les crustacés, mollusques, échinodermes et tuniciers sont soumis aux
 
 réglementations du ch. 3.3.
@@ -1431,7 +1453,7 @@ réglementations du ch. 3.3.
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 4
+Annexe 49
 (art. 4)
 
 Contrôle des animaux avant l’abattage
@@ -1477,18 +1499,25 @@ h.
 si d’autres constatations laissent supposer que la santé publique ou la santé
 animale pourraient être compromises.
 
-2 Outre le contrôle des animaux avant l’abattage, le contrôleur des viandes vétéri-
+2 Outre le contrôle des animaux avant l’abattage, le vétérinaire officiel doit effectuer
 
-naire doit effectuer un examen clinique de tous les animaux que le personnel de
-l’abattoir ou le contrôleur des viandes non vétérinaire a écartés.
+un examen clinique de tous les animaux que le personnel de l’abattoir ou l'auxiliaire
+officiel a écartés.
 3 Les systèmes de contrôle de qualité des unités d’élevage qui se rapportent à des
 animaux clairement identifiés peuvent être pris en considération.
 4 Lorsque le contrôle des animaux avant l’abattage a été effectué dans le troupeau de
 
-provenance et lorsque l’examen global et le contrôle de la déclaration sanitaire (annexe 13) ne font rien suspecter de particulier, aucun contrôle supplémentaire n’est
-requis.
+provenance et lorsque l’examen global et le contrôle de la déclaration sanitaire
+(annexe 13) ne font rien suspecter de particulier, aucun contrôle supplémentaire
+n’est requis.
+
+9
 
 22
+
+Mise à jour selon le ch. 3 de l’annexe 2 à l’O du 24 janv. 2007 concernant la formation de
+base, la formation qualifiante et la formation continue des personnes travaillant dans le
+Service vétérinaire public, en vigueur depuis le 1er avril 2007 (RS 916.402).
 
 Hygiène lors de l’abattage d’animaux
 
@@ -1499,9 +1528,9 @@ Hygiène lors de l’abattage d’animaux
 Mesures résultant du contrôle des animaux
 avant l’abattage
 
-1 Suivant le résultat du contrôle des animaux avant l’abattage, le contrôleur des
+1 Suivant le résultat du contrôle des animaux avant l’abattage, le vétérinaire officiel
 
-viandes peut ordonner qu’un animal:
+peut ordonner qu’un animal:
 a.
 
 soit signalé en vue d’un examen plus approfondi lors du contrôle des viandes;
@@ -1538,10 +1567,9 @@ soit nettoyé avant l’abattage.
 
 2 Les chevaux peuvent être abattus même en l’absence d’une déclaration sanitaire.
 
-Cette dernière doit toutefois être présentée après coup au contrôleur des viandes.
-Dans le cas contraire, la carcasse et les abats doivent être déclarés impropres à la
-consommation. Ces exigences s’appliquent également en cas d’abattage des chevaux
-en dehors de l’abattoir.
+Cette dernière doit toutefois être présentée après coup au vétérinaire officiel. Dans le
+cas contraire, la carcasse et les abats doivent être déclarés impropres à la consommation. Ces exigences s’appliquent également en cas d’abattage des chevaux en dehors
+de l’abattoir.
 
 23
 
@@ -1549,7 +1577,7 @@ en dehors de l’abattoir.
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 58
+Annexe 510
 (art. 5, al. 1)
 
 Préparation de la carcasse pour le contrôle des viandes
@@ -1565,8 +1593,9 @@ la carcasse: sans la tête, dépouillée, complètement éviscérée, les membre
 sectionnés au-dessus du canon (os metacarpale et os metatarsale), sans la
 queue; en demi-carcasses, quartiers ou en six morceaux;
 la tête: dépouillée, la langue dégagée de façon à permettre un examen
-visuel de la muqueuse de la bouche et de l’arrière-bouche; pour les animaux d’un poids mort égal ou inférieur à 150 kg, le dépouillement de la
-tête et le dégagement de la langue ne sont pas nécessaires;
+visuel de la muqueuse de la bouche et de l’arrière-bouche; pour les
+animaux d’un poids mort égal ou inférieur à 150 kg, le dépouillement de
+la tête et le dégagement de la langue ne sont pas nécessaires;
 le museau, s’il a été détaché de la tête;
 la queue: avec les muscles correspondants;
 la trachée et l’œsophage, le poumon, le péricarde non ouvert, le cœur non
@@ -1592,8 +1621,20 @@ les organes génitaux femelles.
 1.1.11
 1.1.12
 1.2
-
+1.2.1
+1.2.2
+1.2.3
+1.2.4
+1.2.5
+1.2.6
+1.2.7
+1.2.8
+1.2.9
 1.2.10
+
+10
+
+24
 
 Les parties de la carcasse ci-dessous peuvent être enlevées avant le
 contrôle des viandes:
@@ -1610,6 +1651,15 @@ la mamelle, si elle n’est pas destinée à être utilisée comme denrée
 alimentaire;
 les organes génitaux mâles.
 
+Mise à jour selon le ch. II de l’O du DFE du 15 nov. 2006 (RO 2006 4811) et le ch. 3 de
+l'annexe 2 à l'O du 24 janv. 2007 concernant la formation de base, la formation qualifiante
+et la formation continue des personnes travaillant dans le Service vétérinaire public, en
+vigueur depuis le 1er avril 2007 (RS 916.402).
+
+Hygiène lors de l’abattage d’animaux
+
+817.190.1
+
 2
 
 Animaux de l’espèce bovine âgés de moins de six semaines
@@ -1618,26 +1668,23 @@ Animaux de l’espèce bovine âgés de moins de six semaines
 
 La carcasse doit être présentée comme suit:
 
-1.2.1
-1.2.2
-1.2.3
-1.2.4
-1.2.5
-1.2.6
-1.2.7
-1.2.8
-1.2.9
-
-8
-
-24
-
-Mise à jour selon le ch. II de l’O du DFE du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4811).
-
-Hygiène lors de l’abattage d’animaux
-
 2.1.1
+
+la carcasse: sans la tête, dépouillée, éviscérée, avec ou sans les reins et
+leur enveloppe graisseuse, les membres sectionnés au-dessus du canon
+(os metacarpale et os metatarsale), sans la queue; en demi-carcasses;
+la tête: dépouillée ou non;
+la queue: avec les muscles correspondants;
+les pieds, s’ils sont destinés à être utilisés comme denrées alimentaires;
+la trachée et l’œsophage, le poumon (non soufflé), le cœur non ouvert et le
+diaphragme;
+le thymus;
+le foie;
+la rate;
+les reins: dégagés de leur capsule et de leur enveloppe graisseuse;
+les pré-estomacs et l’estomac avec le mésentère;
+l’intestin avec le mésentère ainsi que l’anus.
+
 2.1.2
 2.1.3
 2.1.4
@@ -1657,22 +1704,6 @@ Hygiène lors de l’abattage d’animaux
 2.2.6
 2.2.7
 
-817.190.1
-
-la carcasse: sans la tête, dépouillée, éviscérée, avec ou sans les reins et
-leur enveloppe graisseuse, les membres sectionnés au-dessus du canon
-(os metacarpale et os metatarsale), sans la queue; en demi-carcasses;
-la tête: dépouillée ou non;
-la queue: avec les muscles correspondants;
-les pieds, s’ils sont destinés à être utilisés comme denrées alimentaires;
-la trachée et l’œsophage, le poumon (non soufflé), le cœur non ouvert et le
-diaphragme;
-le thymus;
-le foie;
-la rate;
-les reins: dégagés de leur capsule et de leur enveloppe graisseuse;
-les pré-estomacs et l’estomac avec le mésentère;
-l’intestin avec le mésentère ainsi que l’anus.
 Les parties de la carcasse ci-dessous peuvent être enlevées avant le
 contrôle des viandes:
 le sang;
@@ -1701,10 +1732,29 @@ sans la queue; non fendue ou en demi-carcasses;
 la tête: si elle est séparée de la carcasse, dépouillée ou non; avec les yeux
 si les animaux sont âgés de plus de 12 mois;
 le cas échéant la queue;
-la trachée et l’œsophage, le poumon, le cœur non ouvert et le
+la trachée et l’œsophage, le poumon non soufflé, le cœur non ouvert et le
 diaphragme;
 le foie;
 la rate;
+
+3.1.2
+3.1.3
+3.1.4
+3.1.5
+3.1.6
+
+25
+
+817.190.1
+3.1.7
+3.1.8
+3.1.9
+3.1.10
+3.1.11
+3.2
+
+Denrées alimentaires et divers objets usuels
+
 les reins: dégagés de leur capsule et de leur enveloppe graisseuse s’ils ont
 été retirés de la carcasse;
 les pré-estomacs et l’estomac avec le mésentère;
@@ -1712,37 +1762,20 @@ l’intestin avec le mésentère ainsi que l’anus;
 la mamelle des femelles adultes;
 les organes génitaux femelles.
 
-3.1.2
-3.1.3
-3.1.4
-3.1.5
-3.1.6
-3.1.7
-3.1.8
-3.1.9
-3.1.10
-3.1.11
-
-25
-
-817.190.1
-
-3.2
-
-Denrées alimentaires et divers objets usuels
-
 3.2.9
 
 Les parties de la carcasse ci-dessous peuvent être enlevées avant le
 contrôle des viandes:
 le sang;
-les yeux des animaux de moins de 12 mois, les paupières, les conduits auditifs externes;
+les yeux des animaux de moins de 12 mois, les paupières, les conduits
+auditifs externes;
 la peau;
 les cornes ou les bois;
 les pieds;
 la moelle épinière;
 la vésicule biliaire;
-la mamelle si elle n’est pas destinée à être utilisée comme denrée alimentaire;
+la mamelle si elle n’est pas destinée à être utilisée comme denrée
+alimentaire;
 les organes génitaux mâles.
 
 4
@@ -1795,11 +1828,6 @@ la couenne, si l’on a procédé au dépouillage.
 4.2.2
 4.2.3
 4.2.4
-4.2.5
-4.2.6
-4.2.7
-4.2.8
-
 26
 
 Les parties de la carcasse ci-dessous peuvent être enlevées avant le
@@ -1808,15 +1836,21 @@ le sang;
 les yeux, les paupières, les conduits auditifs externes;
 les soies;
 les onglons ou les pieds de truies et de verrats adultes;
+
+Hygiène lors de l’abattage d’animaux
+
+817.190.1
+
+4.2.5
+4.2.6
+4.2.7
+4.2.8
+
 la moelle épinière;
 la vésicule biliaire;
 les organes génitaux mâles.
 les mamelles des truies, si elles ne sont pas destinées à être utilisées
 comme denrées alimentaires.
-
-Hygiène lors de l’abattage d’animaux
-
-817.190.1
 
 5
 
@@ -1880,8 +1914,10 @@ Volaille domestique, lapins domestiques et oiseaux coureurs
 6.1.1
 
 La carcasse doit être présentée comme suit:
-la carcasse: déplumée / dépouillée et ouverte de manière à pouvoir inspecter les viscères et les cavités corporelles. Si les viscères ont été enlevés
-de la carcasse, ils doivent rester attribuables à la carcasse dont ils proviennent.
+la carcasse: déplumée/dépouillée et ouverte de manière à pouvoir
+inspecter les viscères et les cavités corporelles. Si les viscères ont été
+enlevés de la carcasse, ils doivent rester attribuables à la carcasse dont ils
+proviennent.
 
 6.2
 
@@ -1889,7 +1925,7 @@ Les parties suivantes de la carcasse peuvent être enlevées avant le
 contrôle des viandes:
 le sang;
 la tête;
-la peau / les plumes;
+la peau/les plumes;
 les pieds.
 
 6.2.1
@@ -1911,9 +1947,11 @@ Gibier à l’exception du gibier d’élevage à onglons
 7.1.1
 
 La carcasse doit être présentée comme suit:
-la carcasse: déplumée / dépouillée et ouverte de manière à pouvoir inspecter les viscères et les cavités corporelles. Si les viscères ont été enlevés
-de la carcasse, ils doivent rester attribuables à la carcasse dont ils proviennent. Si le contrôleur des viandes l’exige, la tête et la colonne vertébrale
-doivent être fendues.
+la carcasse: déplumée/dépouillée et ouverte de manière à pouvoir
+inspecter les viscères et les cavités corporelles. Si les viscères ont été
+enlevés de la carcasse, ils doivent rester attribuables à la carcasse dont ils
+proviennent. Si le vétérinaire officiel l’exige, la tête et la colonne
+vertébrale doivent être fendues.
 
 7.2
 
@@ -1921,9 +1959,10 @@ Les parties suivantes de la carcasse peuvent être enlevées avant le
 contrôle des viandes:
 le sang;
 la tête, sauf celle des sangliers;
-la peau / les plumes;
+la peau/les plumes;
 les pieds;
-les viscères de la cavité thoracique et abdominale si un contrôle a été effectué conformément à l’art. 21 de l’ordonnance du 23 novembre 2005
+les viscères de la cavité thoracique et abdominale si un contrôle a été
+effectué conformément à l’art. 21 de l’ordonnance du 23 novembre 2005
 concernant l’abattage d’animaux et le contrôle des viandes.
 
 7.2.1
@@ -1938,7 +1977,7 @@ concernant l’abattage d’animaux et le contrôle des viandes.
 
 Hygiène lors de l’abattage d’animaux
 
-Annexe 69
+Annexe 611
 (art. 6, al. 1)
 
 Instructions pour le contrôle des viandes
@@ -1969,22 +2008,26 @@ amygdales
 
 1.2
 
-9
+11
 
 poumons
 
 examen visuel, incision
 
-examen visuel, deux larges incisions parallèles à la mandibule
+examen visuel, deux larges
+incisions parallèles à la mandibule
 examen visuel, une large incision
-dégagement, examen visuel, palpation
+dégagement, examen visuel,
+palpation
 examen visuel, ablation
 Si la tête des animaux d’un poids
 mort égal ou inférieur à 150 kg
 n’est pas dépouillée, mais est
-destinée à l’échaudage et à l’épilage, elle doit faire l’objet d’un
-examen visuel attentif. Des examens plus approfondis ne sont pas
-nécessaires si l’examen de la
+destinée à l’échaudage et à
+l’épilage, elle doit faire l’objet
+d’un examen visuel attentif. Des
+examens plus approfondis ne sont
+pas nécessaires si l’examen de la
 carcasse et des autres parties n’a
 révélé aucune altération pathologique ni présence de cysticerques.
 examen visuel, palpation, si les
@@ -1996,8 +2039,10 @@ les poumons incisés en leur tiers
 terminal perpendiculairement à
 leur grand axe
 
-Mise à jour selon le ch. II de l’O du DFE du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4811).
+Mise à jour selon le ch. II de l’O du DFE du 15 nov. 2006 (RO 2006 4811) et le ch. 3 de
+l’annexe 2 à l’O du 24 janv. 2007 concernant la formation de base, la formation
+qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire
+public, en vigueur depuis le 1er avril 2007 (RS 916.402).
 
 29
 
@@ -2157,10 +2202,12 @@ d’un examen visuel attentif. Des
 examens plus approfondis ne sont
 pas nécessaires si l’examen de la
 carcasse et des autres parties n’a
-révélé aucune altération pathologique.
+révélé aucune altération
+pathologique.
 examen visuel, palpation si les
 poumons sont destinés à être
-utilisés comme denrées alimentaires:
+utilisés comme denrées
+alimentaires:
 la trachée et les principales ramifications bronchiques doivent être
 ouvertes longitudinalement et les
 poumons incisés en leur tiers
@@ -2248,8 +2295,10 @@ examen visuel, palpation et si
 nécessaire incision
 examen visuel, palpation si
 nécessaire
-examen visuel, si nécessaire incision des reins et de leurs ganglions
-lymphatiques (Lnn. renales)
+examen visuel, si nécessaire
+incision des reins et de leurs
+ganglions lymphatiques
+(Lnn. renales)
 examen visuel
 examen visuel
 examen visuel, palpation, incision
@@ -2430,7 +2479,8 @@ péricarde
 cœur et sang
 diaphragme
 foie
-ganglions rétrohépatiques et pancréatiques (Lnn. portales)
+ganglions rétrohépatiques et
+pancréatiques (Lnn. portales)
 estomac et intestin
 mésentère
 ganglions lymphatiques stomacaux
@@ -2671,15 +2721,17 @@ Volaille domestique/lapins domestiques
 
 Toutes les carcasses et les parties
 de celles-ci
-viscères et cavités corporelles d’un
-échantillon représentatif
+viscères et cavités corporelles
+d’un échantillon représentatif
+d’animaux
 
 6.2
 
 36
 
 examen visuel
-contrôle quotidien par un contrôleur des viandes vétérinaire
+contrôle quotidien par un
+vétérinaire officiel
 
 817.190.1
 
@@ -2696,19 +2748,19 @@ lot d’une même origine, de parties
 d’animaux ou d’animaux entiers
 déclarés impropres à la consommation lors du contrôle des viandes
 
-contrôle détaillé par un contrôleur
-des viandes vétérinaire
+examen approfondi par un
+vétérinaire officiel
 
 6.4
 
 7
 
-un contrôleur des viandes vétérinaire doit effectuer les examens
-complémentaires nécessaires s’il
-existe des raisons de suspecter que
-les viandes des animaux concernés
-peuvent être impropres à la
-consommation.
+S’il existe des raisons de suspecter
+que la viande des animaux en
+question pourrait être impropre
+à la consommation, le vétérinaire
+officiel effectue les examens
+complémentaires nécessaires.
 Gibier à l’exception du gibier d’élevage à onglons
 Le contrôle doit prendre en compte le certificat visé à l’annexe 14 et les
 autres indications du chasseur, notamment en cas de comportement anormal du gibier avant la mise à mort.
@@ -2857,7 +2909,7 @@ e. animaux dont certaines parties de la carcasse n’ont pas été
 soumises au contrôle des viandes;
 f. animaux abattus avant l’âge de sept jours;
 g. carcasses contenant du matériel à risque spécifié d’encéphalopathies spongiformes transmissibles (lorsque ce matériel n’a
-pas été enlevé malgré les injonctions du contrôleur des viandes
+pas été enlevé malgré les injonctions du vétérinaire officiel
 vétérinaire; la colonne vertébrale fait exception);
 h. animaux qui n’ont pas été saignés ou insuffisamment saignés;
 i. carcasses fortement souillées notamment par des matières
@@ -3073,14 +3125,14 @@ Annexe 8
 (art. 8, al. 1, let. b)
 
 Certificat de salubrité
-Contrôleur des viandes
+Vétérinaire officiel
 Abattoir
 Numéro
 Espèce animale
 Nombre de carcasses
 Poids
-Le contrôleur des viandes soussigné atteste que les carcasses désignées ci-dessus
-sont propres à la consommation.
+Le vétérinaire officiel soussigné atteste que les carcasses désignées ci-dessus sont
+propres à la consommation.
 Etabli le
 
 à
@@ -3095,7 +3147,7 @@ Estampille de salubrité
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 910
+Annexe 912
 (art. 8)
 
 Estampille de salubrité
@@ -3104,7 +3156,8 @@ L’estampille de salubrité doit se présenter comme suit:
 
 Forme de l’estampille:
 a. Viande propre à la consommation: oval
-b. Viande des animaux ayant fait l’objet d’un abattage d’urgence en dehors d’un abattoir autorisé: rectangle
+b. Viande des animaux ayant fait l’objet d’un abattage d’urgence en
+dehors d’un abattoir autorisé: rectangle
 c. Viande provenant de gibier abattu dans un grand établissement: rhombe
 
 2.
@@ -3117,8 +3170,8 @@ b. Hauteur: au moins 4,5 cm
 
 Informations figurant sur l’estampille:
 Une combinaison de lettres et de chiffres indiquant le pays, le numéro de
-contrôle de l’abattoir et, le cas échéant, un numéro se référant au contrôleur
-des viandes
+contrôle de l’abattoir et, le cas échéant, un numéro se référant au vétérinaire
+officiel
 
 4.
 
@@ -3127,15 +3180,16 @@ a. Hauteur des lettres: au moins 0,8 cm
 b. Hauteur des chiffres: au moins 1 cm
 
 Pour la viande issue des porcs qui n’ont pas été soumis à un examen à l’égard des
-trichinelles et qui proviennent d’établissements au sens de l’art. 31, al. 4, de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des
-viandes11, l’estampille de salubrité est ovale, a une largeur de 4,5 cm et une hauteur
-de 2,7 cm et contient le numéro d’agrément de l’établissement. L’utilisation des
-estampilles du contrôle des viandes au sens de l’annexe 5 de l’ordonnance du 3 mars
-1995 sur le contrôle des viandes12 reste admise.
+trichinelles et qui proviennent d’établissements au sens de l’art. 31, al. 4, de
+l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle
+des viandes13, l’estampille de salubrité est ovale, a une largeur de 4,5 cm et une
+hauteur de 2,7 cm et contient le numéro d’agrément de l’établissement. L’utilisation
+des estampilles du contrôle des viandes au sens de l’annexe 5 de l’ordonnance du
+3 mars 1995 sur le contrôle des viandes14 reste admise.
 
-10
-11
 12
+13
+14
 
 44
 
@@ -3189,7 +3243,7 @@ Lieu, date, heure:
 L’échantillon a été prélevé en présence du soussigné qui confirme l’exactitude du rapport de
 prélèvement:
 Pour l’établissement:
-Contrôleur des viandes:
+Vétérinaire officiel:
 Remarques et indications supplémentaires: voir au verso
 Voies de droit: voir au verso
 
@@ -3260,7 +3314,7 @@ Accusé de réception:
 Pour l’établissement:
 Lieu, date, heure:
 
-Contrôleur des viandes:
+Vétérinaire officiel:
 Lieu, date, heure:
 
 Annonce à l’autorité cantonale
@@ -3299,8 +3353,9 @@ NPA/Lieu: _________________________
 Tél.: ______________________________
 Approbation des plans
 Autorisation d’exploiter
+bovin
 
-Contrôleur des viandes:
+Vétérinaire officiel:
 Nom: _____________________________
 Prénom: ___________________________
 Adresse: ___________________________
@@ -3308,8 +3363,6 @@ NPA/Lieu: _________________________
 Tél.: ______________________________
 Révisions
 Révisions
-
-bovin
 
 veau
 
@@ -3397,18 +3450,31 @@ _________________________
 _________________________
 _________________________
 
-Lieu, date, heure:
-Pour l’établissement:
-Autres remarques: voir au verso
-
-Inspecteur de viandes:
-Lettre suit
-
 47
 
 817.190.1
 
+Lieu, date, heure:
+Pour l’établissement:
+Autres remarques: voir au verso
+
+15
+
+48
+
 Denrées alimentaires et divers objets usuels
+
+Vétérinaire officiel15:
+Lettre suit
+
+Nouvelle expression selon le ch. 3 de l'annexe 2 à l'O du 24 janv. 2007 concernant la
+formation de base, la formation qualifiante et la formation continue des personnes
+travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
+(RS 916.402).
+
+817.190.1
+
+Hygiène lors de l’abattage d’animaux
 
 Annexe 13
 (art. 11, let. e)
@@ -3418,7 +3484,7 @@ Certificat sanitaire délivré à l’issue du contrôle des animaux
 avant l’abattage, lorsque ce contrôle est effectué dans le troupeau
 de provenance
 Vétérinaire officiel
-Certificat N°
+Certificat No
 1. Identification des animaux
 Espèce
 Nombre d’animaux
@@ -3444,8 +3510,9 @@ exigences légales et n’empêchent pas de procéder à l’abattage des animau
 
 –
 
-dans le cas de l’abattage d’un animal accidenté ou de gibier d’élevage à onglons13: que la mise à mort et l’éviscération ont été effectuées le … (jour) à
-… (heure) dans le respect des règles d’hygiène.
+dans le cas de l’abattage d’un animal accidenté ou de gibier d’élevage à
+onglons16: que la mise à mort et l’éviscération ont été effectuées le … (jour)
+à … (heure) dans le respect des règles d’hygiène.
 
 Etabli le
 
@@ -3455,15 +3522,15 @@ Signature
 
 Sceau officiel
 
-13
-
-48
+16
 
 Cette déclaration peut aussi être faite sur le document d’accompagnement.
 
+49
+
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Denrées alimentaires et divers objets usuels
 
 Annexe 14
 (art. 11, let. f)
@@ -3491,17 +3558,10 @@ conclure que la viande pourrait poser un problème de salubrité;
 qu’il n’y a pas de suspicion de contamination de l’environnement.
 
 Etabli le
+Sceau
+
+50
 
 à
 
 Signature
-
-Sceau
-
-49
-
-817.190.1
-
-50
-
-Denrées alimentaires et divers objets usuels
