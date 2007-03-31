@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.11"
 title: "Verordnung über den Gewässerschutz"
 lang: "de"
-version: "2006-03-01"
-source: "https://zh.odat.ch/cc/711.11-052.html"
+version: "2007-04-01"
+source: "https://zh.odat.ch/cc/711.11-056.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22082"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -315,106 +315,7 @@ Die Lieferanten sind verpflichtet, in das Tankkontrollheft die folgenden Angaben
 
 # IV. Schadendienste, insbesondere Öl-/Chemiewehr[^6]
 
-###### § 34[^6] Aufgabe
-
-Die Öl-/Chemiewehr hat bei Schadenereignissen Menschen, Tiere und Pflanzen sowie ihre Lebensräume und Lebensgrundlagen vor schädlichen Einwirkungen durch chemische Stoffe bestmöglich zu schützen.
-
-###### § 35[^6] Organisation – 1. Stützpunkte
-
-<sup>1</sup> Als Öl-/Chemiewehrstützpunkte werden bezeichnet:
-
-- a. Kantonaler Öl-/Chemiewehrstützpunkt und Rettungsdienst Flughafen Zürich
-- b. Regionale Öl-/Chemiewehrstützpunkte für den Einsatz auf dem Lande und bei nicht schiffbaren Gewässern
-  - Zürich, Berufsfeuerwehr
-  - Winterthur, Berufsfeuerwehr
-  - Uster
-  - Kloten
-  - Dietikon
-  - Bülach
-  - Affoltern a. A.
-  - Horgen
-  - Meilen
-  - Hinwil
-  - Dielsdorf
-  - Weinland
-
-<sup>2</sup> Das Amt für Abfall, Wasser, Energie und Luft[^3] und die Gebäudeversicherung bestimmen gemeinsam die Einsatzgebiete der Öl-/ Chemiewehrstützpunkte.
-
-###### § 36[^6] 2. Seepolizei
-
-Die Kantonale Seepolizei und die Seepolizei der Stadt Zürich erfüllen die Öl-/Chemiewehraufgaben auf den schiffbaren Gewässern.
-
-###### § 37[^6] 3. Gemeinden
-
-Die Gemeinden rüsten ihre Feuerwehr für Öl-/Chemiewehreinsätze aus. Art und Umfang der Ausrüstung der Öl-/Chemiewehr werden gemeinsam durch das Amt für Abfall, Wasser, Energie und Luft[^3] und die Gebäudeversicherung festgelegt. In den Einsatzakten der Feuerwehr müssen insbesondere Kanalisationsübersichtspläne enthalten sein, welche jährlich nachzuführen sind.
-
-###### § 38[^6] 4. Betriebsfeuerwehren; Verkehrsanlagen
-
-<sup>1</sup> Grössere öffentliche oder private Betriebe, bei denen ein erhöhtes Risiko eines Chemieschadenereignisses besteht, organisieren eine Betriebsfeuerwehr und rüsten diese mit chemiewehrtauglichem, betriebsspezifischem Material aus. Die Gebäudeversicherung bestimmt diese Betriebe.
-
-<sup>2</sup> Für Autobahnen und andere Verkehrsanlagen können das Amt für Abfall, Wasser, Energie und Luft[^3] und die Gebäudeversicherung im Einvernehmen mit den zuständigen Gemeindebehörden sowie den Betriebsleitungen besondere Regelungen zur Bekämpfung von Öl-/ Chemieschadenereignissen treffen.
-
-###### § 39[^6] 5. Chemiefachberater
-
-Bei jedem Einsatz eines Öl-/Chemiewehrstützpunktes ist zur Beratung des Schadenplatzkommandanten ein Chemiefachberater beizuziehen. Dieser wird vom Wissenschaftlichen Dienst der Stadtpolizei zur Verfügung gestellt. Der Schadenplatzkommandant kann weitere, durch die Gebäudeversicherung bestimmte, Chemiefachberater beiziehen.
-
-###### § 40[^6] 6. Beizug weiterer Stellen
-
-Je nach Art der Gewässerverunreinigung oder bei Bedarf können weitere Stellen der kantonalen Verwaltung, der Gemeinden sowie nötigenfalls private Unternehmungen zugezogen werden. Mit privaten Unternehmungen können Verträge über die Bereitstellung von Mannschaften, Maschinen, Transportfahrzeugen und Material für den jederzeitigen Ölwehreinsatz abgeschlossen werden.
-
-###### § 41[^6] Ausbildung
-
-<sup>1</sup> Die Gebäudeversicherung und das Amt für Abfall, Wasser, Energie und Luft[^3] regeln gemeinsam die Ausbildung der Öl-/Chemiewehr.
-
-<sup>2</sup> Die Feuerwehren sind verpflichtet, jährlich mindestens eine zusätzliche Übung in Öl-/Chemiewehr durchzuführen. Die Übungen können durch die Gebäudeversicherung und das Amt für Abfall, Wasser, Energie und Luft[^3] inspiziert werden.
-
-###### § 42[^6] Vorgehen im Schadensfall – 1. Meldepflicht und Sofortmassnahmen
-
-<sup>1</sup> Wer Ereignisse beobachtet, die Gefährdungen und Verunreinigungen ober- oder unterirdischer Gewässer durch wassergefährdende Stoffe bewirken könnten, ist zu einer unverzüglichen Meldung an die Feuerwehr oder die Polizei verpflichtet.
-
-<sup>2</sup> Der Verursacher ist verpflichtet, ohne Verzug alle zur Vermeidung, Eindämmung oder Behebung eines Schadens erforderlichen und zumutbaren Massnahmen zu treffen.
-
-###### § 43[^6] 2. Alarmierung und Aufgebote
-
-Die Polizei bietet je nach Ereignis direkt oder auf Anforderung des Schadenplatzkommandanten die Sanität, den Chemiefachberater, das Amt für Abfall, Wasser, Energie und Luft[^3], das Kantonale Laboratorium und die Gemeindebehörden auf. Die Einzelheiten werden in einem Alarmplan geregelt.
-
-###### § 44[^6] 3. Interkantonale Hilfe
-
-Interkantonale und internationale Vereinbarungen über die gegenseitige Hilfe bei Öl-/Chemieschadenereignissen bleiben vorbehalten.
-
-###### § 45[^6] 4. Schadenplatzkommando
-
-Die Kommandoverhältnisse am Schadenplatz werden durch die Verordnung über die Feuerwehr geregelt.
-
-###### § 46[^6] 5. Sanierung
-
-Die Sanierungsmassnahmen nach Öl-/Chemieschadenereignissen werden durch das Amt für Abfall, Wasser, Energie und Luft[^3] angeordnet und geleitet. In den Städten Zürich und Winterthur werden diese Aufgaben in der Regel von den städtischen Gewässerschutzfachstellen durchgeführt. Bei schwer wiegenden Schadenereignissen obliegt die Entscheidungsbefugnis für Sanierungsmassnahmen dem Amt für Abfall, Wasser, Energie und Luft[^3].
-
-###### § 47[^6] Kostentragung
-
-Für die Kosten von Massnahmen zur Verhinderung oder Sanierung von Schäden hat der Pflichtige nach den Bestimmungen des Bundes und des Kantons aufzukommen.
-
-Vorbehalten bleibt die Haftung für Schädigung von Gewässern aus anderen öffentlichrechtlichen Vorschriften oder aus dem Zivilrecht.
-
-###### § 48[^6] Massgebliche Kosten
-
-<sup>1</sup> Als massgebliche Kosten gelten sämtliche Aufwendungen für den Öl-/Chemiewehreinsatz und die nachfolgenden Sanierungsarbeiten, namentlich für
-
-- den Einsatz der Mannschaft,
-- den Einsatz der zuständigen Beamten,
-- Verbrauchsmaterial,
-- den Einsatz und die Instandstellung des Materials,
-- einen angemessenen Anteil an den Unterhalt und an die Amortisation des Materials und der übrigen für die Öl-/Chemiewehr erforderlichen Einrichtungen,
-- Entschädigungsansprüche bei notwendigen Eingriffen in fremdes Eigentum,
-- beigezogene Unternehmungen und Hilfskräfte.
-
-<sup>2</sup> Das Amt für Abfall, Wasser, Energie und Luft[^3] und die Gebäudeversicherung erlassen einen Tarif über die zu verrechnenden Kosten.
-
-###### § 49[^6] Schadenkataster
-
-Das Amt für Abfall, Wasser, Energie und Luft[^3] und die Gewässerschutzfachstellen der Städte Zürich und Winterthur führen für ihr Einsatzgebiet einen Schadenkataster im Sinne von Art. 43 VWF[^9]. Die Baudirektion erlässt die für eine einheitliche Erstellung dieses Katasters notwendigen Weisungen. Die Gewässerschutzfachstellen der Städte Zürich und Winterthur liefern dem Amt für Abfall, Wasser, Energie und Luft[^3]
-
-jeweils auf Jahresende die für die Schadenstatistik notwendigen Angaben.
+§§ 34–49.[^12]
 
 # V. Subventionen[^3]
 
@@ -453,7 +354,7 @@ Ein gewichtiges öffentliches Interesse im Sinne von § 46 des Einführungsgeset
 
 ###### § 55[^7]
 
-###### § 56[^12]
+###### § 56[^13]
 
 ###### § 57[^3] Aus- und Weiterbildung
 
@@ -461,17 +362,7 @@ An die Kosten der Förderung der beruflichen Aus- und Weiterbildung der mit der 
 
 §§ 58–60.[^7]
 
-###### § 61[^3] Subventionsansätze für Öl- und Chemiewehr
-
-Die Subventionen an die Gemeinden für die Öl- und Chemiewehr werden wie folgt bemessen:
-
-| Finanzkraftindex | Anschaffungen (bis zu) | Bauten (bis zu) |
-|---|---|---|
-| Bis 108 | 75% | 25% |
-| 109–112 | 70% | 20% |
-| 113–116 | 65% | 15% |
-| 117–120 | 60% | 10% |
-| 121 und mehr | 55% | 5% |
+###### § 61[^12]
 
 ###### § 62[^3] Beitragsbegrenzung
 
@@ -479,25 +370,25 @@ Die Subventionen an die Gemeinden für die Öl- und Chemiewehr werden wie folgt 
 
 §§ 63–66.[^7]
 
-###### § 67[^13]
+###### § 67[^14]
 
 # VI. Schlussbestimmungen
 
 ###### § 68 Zuwiderhandlungen
 
-Übertretungen dieser Verordnung sowie der gestützt darauf erlassenen Ausführungsvorschriften und Verfügungen werden nach den Vorschriften des Einführungsgesetzes zum Gewässerschutzgesetz[^2] bestraft. Die Strafbestimmungen des Gewässerschutzgesetzes[^4], des Schweizerischen Strafgesetzbuches[^14]
+Übertretungen dieser Verordnung sowie der gestützt darauf erlassenen Ausführungsvorschriften und Verfügungen werden nach den Vorschriften des Einführungsgesetzes zum Gewässerschutzgesetz[^2] bestraft. Die Strafbestimmungen des Gewässerschutzgesetzes[^4], des Schweizerischen Strafgesetzbuches[^15]
 
 und des Einführungsgesetzes zum Gewässerschutzgesetz[^2] bleiben vorbehalten.
 
 ###### § 69[^3] Gebühren
 
-Für Bewilligungen und Kontrollen auf Grund dieser Verordnung werden Staatsgebühren nach Massgabe der Gebührenordnung zum Vollzug des Umweltrechts vom 3. November 1993[^15] und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^16]
+Für Bewilligungen und Kontrollen auf Grund dieser Verordnung werden Staatsgebühren nach Massgabe der Gebührenordnung zum Vollzug des Umweltrechts vom 3. November 1993[^16] und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^17]
 
-bzw. der Verordnung über die Gebühren der Gemeindebehörden vom 8. Dezember 1966[^17] erhoben.
+bzw. der Verordnung über die Gebühren der Gemeindebehörden vom 8. Dezember 1966[^18] erhoben.
 
 ###### § 70 Inkrafttreten
 
-Diese Verordnung tritt nach ihrer Veröffentlichung im Amtsblatt und nach der Genehmigung durch den Bundesrat[^18] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^19]. Auf den gleichen Zeitpunkt werden die Verordnung über Tankanlagen und Gebindelager vom 15. Oktober 1970, die Verordnung über die Organisation und die Obliegenheiten auf dem Gebiete des Gewässerschutzes vom 6. Juni 1968 und die Verordnung über Abwasser- und Kehrichtaufbereitungsanlagen vom 26. September 1968 aufgehoben.
+Diese Verordnung tritt nach ihrer Veröffentlichung im Amtsblatt und nach der Genehmigung durch den Bundesrat[^19] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^20]. Auf den gleichen Zeitpunkt werden die Verordnung über Tankanlagen und Gebindelager vom 15. Oktober 1970, die Verordnung über die Organisation und die Obliegenheiten auf dem Gebiete des Gewässerschutzes vom 6. Juni 1968 und die Verordnung über Abwasser- und Kehrichtaufbereitungsanlagen vom 26. September 1968 aufgehoben.
 
 # Anhang[^7]
 
@@ -512,11 +403,12 @@ Diese Verordnung tritt nach ihrer Veröffentlichung im Amtsblatt und nach der Ge
 [^9]: SR 814.202.
 [^10]: Fassung gemäss RRB vom 21. Oktober 1992 (OS 52, 284). In Kraft seit 1. Januar 1993.
 [^11]: SR 741.621.
-[^12]: Aufgehoben durch RRB vom 1. Februar 2006 (OS 61, 66). In Kraft seit 1. März 2006.
-[^13]: Aufgehoben durch RRB vom 28. August 1991 (OS 51, 742). In Kraft seit 1. Januar 1991.
-[^14]: SR 311.0.
-[^15]: LS 710.2.
-[^16]: LS 682.
-[^17]: LS 681.
-[^18]: Vom Bundesrat genehmigt am 5. Juni 1975.
-[^19]: In Kraft seit 1. Juli 1975.
+[^12]: Aufgehoben durch RRB vom 28. Februar 2007 (OS 62, 85; ABl 2007, 380). In Kraft seit 1. April 2007.
+[^13]: Aufgehoben durch RRB vom 1. Februar 2006 (OS 61, 66). In Kraft seit 1. März 2006.
+[^14]: Aufgehoben durch RRB vom 28. August 1991 (OS 51, 742). In Kraft seit 1. Januar 1991.
+[^15]: SR 311.0.
+[^16]: LS 710.2.
+[^17]: LS 682.
+[^18]: LS 681.
+[^19]: Vom Bundesrat genehmigt am 5. Juni 1975.
+[^20]: In Kraft seit 1. Juli 1975.
