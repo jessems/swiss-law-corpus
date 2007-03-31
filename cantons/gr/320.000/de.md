@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.000"
 title: "Zivilprozessordnung des Kantons Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48488/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9145"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz beziehen sich auf
 aus dem Sinn des Gesetzes nicht etwas anderes ergibt.
 Art.
 
-2 3
+23
 
 Gerichtsbehörden
 
@@ -228,8 +228,8 @@ Art.
 
 Bezirksgerichtspräsident als Einzelrichter
 
-Der Bezirksgerichtspräsident beurteilt als Einzelrichter vermögensrechtliche Streitigkeiten im Betrage von über Fr. 1000.
-– bis Fr. 5000.–.
+Der Bezirksgerichtspräsident beurteilt als Einzelrichter vermögensrechtliche Streitigkeiten im Betrage von über Fr.
+1000.– bis Fr. 5000.–.
 Art.
 
 18
@@ -562,9 +562,7 @@ Art.
 Vertröstung
 
 1 In der Regel haben die Parteien die gleiche Vertröstung zu leisten.
-2
-
-10 Solange die ersuchende Partei die vom Richter oder vom Kreispräsidenten als Vermittler festgesetzte Vertröstung
+2 10 Solange die ersuchende Partei die vom Richter oder vom Kreispräsidenten als Vermittler festgesetzte Vertröstung
 
 nicht leistet oder keine Bewilligung zur unentgeltlichen Rechtspflege vorlegt, sind die Gerichtsbehörden nicht verpflichtet,
 zu handeln.
@@ -634,7 +632,7 @@ Rechtspflege zu bewilligen.2 Bei offensichtlich mutwilliger oder aussichtsloser 
 abzuweisen.
 Art.
 
-43 14)
+43 14 )
 
 Zuständigkeit und Verfahren
 
@@ -764,13 +762,15 @@ nicht eingereicht gilt. Artikel 4 dieses Gesetzes bleibt vorbehalten.
 Eingaben können vom Gerichtspräsidenten unter Fristansetzung zur Umarbeitung zurückgewiesen werden mit der
 Androhung, dass die Eingabe bei Nichteinhalten der Frist als nicht eingereicht gilt.
 b)
+
+Streitanhängigkeit
+
 Art.
 1
 
-Streitanhängigkeit
 50
 
-Eintritt der Streitanhängigkeit
+Eintritt der Streit-anhängigkeit
 
 20 Die Streitanhängigkeit tritt ein mit der Anmeldung der Klage beim Kreispräsidenten als Vermittler.
 
@@ -781,7 +781,7 @@ Art.
 
 51
 
-Folgen der Streitanhängigkeit
+Folgen der Streit-anhängigkeit
 
 Die Streitanhängigkeit hat folgende Wirkungen:
 1.
@@ -992,7 +992,7 @@ Verfahren der freiwilligen Gerichtsbarkeit.
 
 B.
 
-Verfahren vor dem Kreispräsidenten als Vermittler 22
+Verfahren vor dem Kreispräsidenten als Vermittler22 )
 
 Art.
 
@@ -1026,18 +1026,18 @@ Die Parteien werden hiezu rechtzeitig vorgeladen und aufgefordert, ihre Beweisur
 Gegenpartei davon in Kenntnis zu setzen. Sie ist berechtigt, jederzeit die Durchführung der Vermittlungsverhandlung zu
 verlangen.
 Art.
+1
 
 66 26
 
 Persönliches Erscheinen, Vertretung
 
-1 Im Kreis wohnende Parteien sollen in der Regel persönlich zur Vermittlungsverhandlung erscheinen, ebenso die
+27 Im Kreis wohnende Parteien sollen in der Regel persönlich zur Vermittlungsverhandlung erscheinen, ebenso die
 
-Parteien im Eheprozess. Aus wichtigen Gründen kann der Kreispräsident eine Partei vom persönlichen Erscheinen
-dispensieren.
+Parteien im Eheprozess oder im Prozess betreffend eingetragener Partnerschaft.
 2 Parteien, die nicht selbst vor Kreisamt erscheinen, können nur durch einen gesetzlichen Vertreter oder durch einen
 
-patentierten Rechtsanwalt vertreten werden. Artikel 23 Absatz 3 bleibt vorbehalten.
+patentierten Rechtsanwalt vertreten werden. Artikel 23 Absatz 3 bleibt vorbehalten. 28
 Art.
 
 67
@@ -1047,12 +1047,15 @@ Rechtsbegehren
 1 Der Kläger hat seinen Anspruch mündlich zu begründen und sein formuliertes, in Forderungsklagen beziffertes
 
 Rechtsbegehren schriftlich einzureichen oder zu Protokoll zu geben.
-2 Eine allfällige Widerklage ist bei Verwirkungsfolge in gleicher Weise geltend zu machen. Vorbehalten bleibt die spätere
+2
 
-Erhebung einer Widerklage im Ehescheidungs- und Trennungsverfahren aufgrund bundesrechtlicher Vorschriften.
+29 Eine allfällige Widerklage ist bei Verwirkungsfolge in gleicher Weise geltend zu machen. Vorbehalten bleibt die
+
+spätere Erhebung einer Widerklage im Ehescheidungs- und Trennungsverfahren sowie im Verfahren um Auflösung der
+eingetragenen Partnerschaft aufgrund bundesrechtlicher Vorschriften.
 Art.
 
-68 27
+68 30
 
 Verhandlung
 
@@ -1064,7 +1067,7 @@ begründeten Fällen kann er eine zweite Verhandlung anordnen.
 
 Art.
 
-69 28
+69 31
 
 Sühneversuch
 
@@ -1077,7 +1080,7 @@ Art.
 
 Protokollierung und Abschreibungsverfügung
 
-1 29 Wird die Klage zurückgezogen, anerkannt oder durch Vergleich erledigt, entscheidet der Kreispräsident nach
+1 32 Wird die Klage zurückgezogen, anerkannt oder durch Vergleich erledigt, entscheidet der Kreispräsident nach
 
 Anhörung der Parteien über die Zuteilung der amtlichen und ausseramtlichen Kosten, sofern sich die Parteien darüber
 nicht einigen.
@@ -1093,7 +1096,7 @@ Art.
 
 Protokollführung
 
-1 30 Der Kreispräsident führt ein Protokoll, in welches folgende Punkte aufzunehmen sind:
+1 33 Der Kreispräsident führt ein Protokoll, in welches folgende Punkte aufzunehmen sind:
 
 1.
 
@@ -1129,10 +1132,10 @@ Datum der Ausstellung und Mitteilung des Leitscheins.
 2 Das Protokoll wird mit Unterschrift und Amtsstempel versehen. Weitere Angaben dürfen in das Protokoll und in den
 
 Leitschein nicht aufgenommen werden.
-3 31 Bei Vergleichen wird eine von den Parteien und dem Kreispräsidenten unterzeichnete Ausfertigung zu den
+3 34 Bei Vergleichen wird eine von den Parteien und dem Kreispräsidenten unterzeichnete Ausfertigung zu den
 
 Amtsakten genommen.
-72 32
+72 35
 
 Art.
 
@@ -1149,7 +1152,7 @@ Art.
 Leitschein
 
 Bei erfolgloser Vermittlung wird der Leitschein mit den in Artikel 71 enthaltenen Angaben den Parteien zugestellt.
-74 33
+74 36
 
 Art.
 
@@ -1157,7 +1160,7 @@ Unrichtiger Leitschein
 
 Ein in formeller Hinsicht offenbar unrichtiger oder unvollständig ausgestellter Leitschein ist vom Gerichtspräsidenten, bei
 welchem er hinterlegt wird, an den Kreispräsidenten zur Verbesserung zurückzuweisen.
-75 34
+75 37
 
 Art.
 
@@ -1187,14 +1190,14 @@ haben;
 wenn der Beklagte die Zuständigkeit der bündnerischen Gerichte mit der Begründung bestreitet, sein Wohnsitz
 befinde sich in einem anderen Kanton.
 
-3 35 Die ausbleibende Partei hat in der Regel die durch ihre Säumnis verursachten amtlichen und ausseramtlichen
+3 38 Die ausbleibende Partei hat in der Regel die durch ihre Säumnis verursachten amtlichen und ausseramtlichen
 
 Kosten zu tragen. Überdies kann sie vom Kreispräsidenten mit einer Busse bis zu Fr. 200.– bestraft werden.
 4 Findet keine zweite Verhandlung statt, oder bleibt der Beklagte zweimal aus, wird der Leitschein ausgestellt.
 
 Art.
 
-77 36
+77 39
 
 Kostenentscheid
 
@@ -1209,7 +1212,7 @@ Verfahren vor dem Einzelrichter
 
 Klageeinleitung
 
-1 37 Im Verfahren vor dem Kreispräsidenten ist die Klage schriftlich einzureichen. In begründeten Fällen kann sie auch zu
+1 40 Im Verfahren vor dem Kreispräsidenten ist die Klage schriftlich einzureichen. In begründeten Fällen kann sie auch zu
 
 Protokoll gegeben werden. Sie muss die genaue Bezeichnung der Parteien mit Name oder Firma und Adresse, Name
 und Adresse allfälliger Vertreter, das Rechtsbegehren mit Bezifferung des Streitwertes bei Forderungsklagen sowie die
@@ -1224,7 +1227,7 @@ Klage nicht eingetreten werde, eine kurze Frist zur Behebung des Mangels an.
 
 Art.
 
-79 38
+79 41
 
 Erledigung im Vorprüfungsverfahren
 
@@ -1460,7 +1463,7 @@ eingetreten ist.
 3 Wird die Zuständigkeit bejaht und dieser Entscheid nicht angefochten oder im Beschwerdeverfahren bestätigt, ist sie
 
 für alle kantonalen Instanzen verbindlich festgelegt.
-4 39 Wird eine andere Abteilung des angerufenen Gerichtes, dessen Präsident oder der Kreispräsident für zuständig
+4 42 Wird eine andere Abteilung des angerufenen Gerichtes, dessen Präsident oder der Kreispräsident für zuständig
 
 erklärt, werden die Akten zur weiteren Behandlung an diese Instanz überwiesen. Der als zuständig erklärte Richter
 entscheidet auch über die Kostenzuteilung.
@@ -1550,12 +1553,14 @@ nach Gutfinden die Parteien verpflichten, innert angemessener Frist eine klare, 
 versehene Rechnungsaufstellung einzureichen oder die Parteien zu einer Verhandlung vor dem Präsidenten zur
 
 Abklärung und Bereinigung von Differenzen einladen. Artikel 104 ff. des Einführungsgesetzes zum
-Zivilgesetzbuch 40 bleiben vorbehalten;
+Zivilgesetzbuch 43 bleiben vorbehalten;
 8.
-Art.
 
 in Fällen eines schwierigen Beweismaterials oder verwickelter Rechnungsanstände einen Referenten bestellen und
 besonderes Aktenstudium durch die Richter anordnen.
+
+Art.
+
 98
 
 Nachträgliche Beweisanträge
@@ -1595,9 +1600,11 @@ Verfahren bei der Prorogation
 Diese Vorschriften gelten auch für das Verfahren vor dem prorogierten Gericht, sofern die prorogierte Streitsache nicht
 schon von der ersten Instanz instruiert wurde.
 c)
-Art.
 
 Einberufung des Gerichtes
+
+Art.
+
 101
 
 Ansetzung der Hauptverhandlung
@@ -1613,10 +1620,13 @@ Vorladung
 1 Die Vorladungen an die Parteien werden mindestens 20 Tage vor der Hauptverhandlung erlassen unter Bekanntgabe
 
 der Zusammensetzung des Gerichtes.
-2 Der Gerichtspräsident kann die Parteien zu persönlichem Erscheinen verpflichten. Bei Klagen auf Trennung, Scheidung
+2
 
-oder Ungültigkeit einer Ehe haben die Parteien persönlich vor Gericht zu erscheinen. Über Ausnahmen entscheidet der
-Gerichtspräsident. Ausbleibende Parteien können vom Gericht in eine Busse bis zum Betrage von Fr. 500.– verfällt
+44 Der Gerichtspräsident kann die Partien zu persönlichem Erscheinen verpflichten. Bei Klagen auf Trennung,
+
+Scheidung oder Ungültigkeit einer Ehe sowie bei Klagen auf Auflösung oder Ungültigkeit einer eingetragenen
+Partnerschaft haben die Parteien persönlich vor Gericht zu erscheinen. Über Ausnahmen entscheidet der
+Gerichtspräsident. Ausbleibende Parteien können vom Gericht in eine Busse bis zum Betrage von 500 Franken verfällt
 werden.
 3 Zur Hauptverhandlung werden auch die Sachverständigen vorgeladen, falls sie ihr Gutachten mündlich abgeben sollen.
 
@@ -1648,21 +1658,21 @@ bekanntgegeben.
 3 Der Gerichtspräsident kann den Richtern die Rechtsschriften, allenfalls auch die Akten, vor der Verhandlung in
 
 geeigneter Weise zur Kenntnis bringen.
-
 d)
 Art.
+1
 
 Hauptverhandlung
 105
 
 Mündlichkeit und Öffentlichkeit
 
-1 Die Verhandlungen vor Gericht sind mündlich und grundsätzlich öffentlich. Nicht öffentlich sind die Verhandlungen in
+45 Die Verhandlungen vor Gericht sind mündlich und grundsätzlich öffentlich. Nicht öffentlich sind die Verhandlungen in
 
-Ehe-, Verwandschafts- und Statussachen.
-2 Die Öffentlichkeit kann durch Gerichtsbeschluss auch in anderen Fällen ausgeschlossen werden, wenn
+Ehe-, eingetragener Partnerschafts-, Verwandtschafts- und Statussachen.
+2 Die Öffentlichkeit kann durch Gerichtsbeschluss auch in anderen Fällen ausgeschlossen werden, wenn wichtige
 
-wichtige öffentliche oder private Interessen es erfordern.
+öffentliche oder private Interessen es erfordern.
 3 Über die Zulässigkeit von Ton- und Bildaufnahmen entscheidet der Gerichtspräsident.
 
 Art.
@@ -1749,6 +1759,7 @@ Art.
 Schluss der Verhandlungen
 
 Nach Beendigung der Parteivorträge und einer allfälligen Parteibefragung werden die Verhandlungen geschlossen.
+
 Art.
 
 114
@@ -1859,7 +1870,6 @@ Urteil und Beiurteil
 
 1 Die gerichtlichen Entscheide über Hauptfragen heissen Urteile, diejenigen über prozessuale Vorfragen Beiurteile.
 2 Zu den Urteilen im Sinne dieses Gesetzes gehören auch Kontumaz-, Erläuterungs- und Revisionsurteile.
-
 3 Die Artikel 116 und 117 dieses Gesetzes gelten auch für Beiurteile.
 
 Art.
@@ -1868,7 +1878,8 @@ Art.
 
 Inhalt des Urteils
 
-Jedes Urteil hat zu enthalten:
+1 Jedes Urteil hat zu enthalten:
+
 1.
 
 die Angabe von Ort und Zeit der Hauptverhandlung, die Bezeichnung der Gerichtsbehörde und der mitwirkenden
@@ -1894,6 +1905,21 @@ den Rechtsspruch in Verbindung mit dem Kostenentscheid (Dispositiv);
 6.
 
 das Datum der Mitteilung.
+
+2
+
+46 Das Gericht kann ein Urteil im Dispositiv ohne Begründung oder mit einer Kurzbegründung mitteilen. Jede Partei
+
+kann innert zehn Tagen seit der Mitteilung schriftlich ein vollständig begründetes Urteil verlangen, soweit das
+Bundesrecht nicht eine andere Frist vorschreibt. Verlangt keine Partei innert Frist eine Begründung, erwächst das Urteil
+in Rechtskraft.
+3
+
+47 Die Parteien sind auf die Möglichkeit der Urteilsbegründung und die Rechtsfolgen aufmerksam zu machen.
+
+48 Verlangt eine Partei eine Begründung, wird der Entscheid schriftlich begründet und den Parteien in vollständiger
+Ausfertigung mitgeteilt. Die Rechtsmittelfristen beginnen mit dieser Zustellung zu laufen.
+4
 
 Art.
 
@@ -1944,6 +1970,7 @@ Formelle Rechtskraft
 
 Beschwerde zulässig, tritt die Rechtskraft auf den Zeitpunkt ein, da die Rechtsmittelfrist unbenützt abgelaufen oder das
 Rechtsmittel zurückgezogen worden ist. Berufung und Beschwerde hemmen Rechtskraft und Vollstreckbarkeit des
+
 angefochtenen Entscheides im Rahmen der Rechtsmittelanträge.
 2 Auf Verlangen einer Partei bescheinigt der Gerichtspräsident nach unbenütztem Ablauf der Rechtsmittelfrist die
 
@@ -1961,8 +1988,7 @@ Ausbleiben einer Partei
 
 leistet beziehungsweise keine Bewilligung der unentgeltlichen Rechtspflege beibringt, wird die andere Partei gleichwohl
 zum Vortrage ihrer Begehren zugelassen, und es wird sodann das Kontumazverfahren durchgeführt.
-
-2 Artikel 15 des Einführungsgesetzes zum Zivilgesetzbuch 41 bleibt vorbehalten.
+2 Artikel 15 des Einführungsgesetzes zum Zivilgesetzbuch 49 bleibt vorbehalten.
 
 Art.
 
@@ -1975,7 +2001,7 @@ Verzicht auf Parteivorträge
 Parteivorträge verzichtet, findet gegen sie kein Kontumazverfahren statt. Das Gericht urteilt nach Anhörung der
 anwesenden Partei aufgrund der Akten.
 2 Im gleichen Sinne wird eine Partei behandelt, die sich während der Hauptverhandlung entfernt.
-3 Artikel 11 des Einführungsgesetzes zum Zivilgesetzbuch 42 bleibt vorbehalten.
+3 Artikel 11 des Einführungsgesetzes zum Zivilgesetzbuch 50 bleibt vorbehalten.
 
 Art.
 
@@ -2041,6 +2067,7 @@ Ausbleiben bei der zweiten Verhandlung
 
 Leistet die ausgebliebene Partei der Vorladung zur zweiten Hauptverhandlung erneut keine Folge, fällt das
 Wiederaufnahmeverfahren dahin, und das Kontumazurteil erwächst in Rechtskraft.
+
 Art.
 
 133
@@ -2076,17 +2103,17 @@ Anwendungsfälle
 
 Das beschleunigte Verfahren findet Anwendung bei allen Streitigkeiten, für die bundesrechtlich oder kantonalrechtlich ein
 beschleunigtes beziehungsweise rasches Verfahren vorgesehen ist, insbesondere:
-1. 43
+1. 51
 
-bei folgenden Klagen nach SchKG 44 : Aufhebung und Einstellung der Betreibung durch negative
+bei folgenden Klagen nach SchKG 52 : Aufhebung und Einstellung der Betreibung durch negative
 Feststellungsklage (Art. 85a), Widerspruchsklagen und Lastenbereinigung (Art. 107, 109 und 140), Zulassung
 zum Pfändungsanschluss (Art. 111), Kollokation bei Betreibung auf Pfändung und Pfandverwertung sowie im
 Konkurs (Art. 148, 157 und 250), Bestreitung und Feststellung neuen Vermögens (Art. 265a Abs. 4),
-Arrestprosequierung (Art. 279), Rückschaffung entfernter Retentionsgegenstände (Art. 284); 45
+Arrestprosequierung (Art. 279), Rückschaffung entfernter Retentionsgegenstände (Art. 284);
 
 2.
 
-bei Währschaftsklagen gemäss Artikel 198, 202 und 237 OR; 46
+bei Währschaftsklagen gemäss Artikel 198, 202 und 237 OR; 53
 
 3.
 
@@ -2143,11 +2170,9 @@ Anwendungsfälle
 
 Das summarische Verfahren ist anwendbar, wenn das Gesetz dies vorschreibt, insbesondere in folgenden Fällen:
 1.
+2. 55
 
-Zulassung eines nachträglichen Rechtsvorschlages (Art. 77 SchKG); 47
-
-2. 48
-
+Zulassung eines nachträglichen Rechtsvorschlages (Art. 77 SchKG); 54
 Rechtsöffnung (Art. 80–84, 279 Abs. 2, 153a SchKG);
 
 3.
@@ -2159,13 +2184,13 @@ Aufhebung und Einstellung einer Betreibung (Art. 85 SchKG);
 Aufnahme eines Güterverzeichnisses und die Anordnung vorsorglicher Massnahmen (Art. 83, 162, 170 und 183
 SchKG);
 
-5. 49
+5. 56
 
 Konkurseröffnung (Art. 166–169, 171-173, 188-189, 190–192 und 309 SchKG);
 
 6.
 
-Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG);)
+Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG);
 
 7.
 
@@ -2173,22 +2198,22 @@ Anordnung und Einstellung der Liquidation einer Verlassenschaft (Art. 193 und 19
 
 8.
 
-Widerruf des Konkurses (Art. 195 und 317 SchKG);)
+Widerruf des Konkurses (Art. 195 und 317 SchKG);
 
-9. 50
+9. 57
 
 Einstellung des Konkursverfahrens mangels Aktiven und die Anordnung des summarischen Konkursverfahrens
-(Art. 230 und 231 SchKG 51 );
+(Art. 230 und 231 SchKG);
 
-10. 52 Feststellung neuen Vermögens (Art. 265a Abs. 1–3 SchKG);
-11. 53 Schluss des Konkursverfahrens (Art. 268 SchKG);
-12. 54 Bewilligung eines Arrestes (Art. 272 SchKG), Arresteinsprache (Art. 278 Abs. 1 und 2 SchKG), Auferlegung und
-Änderung einer Arrestkaution (Art. 273 SchKG);
-13. 55 Nachlassstundung (Art. 293 ff. SchKG), Nachlassvertrag (Art. 305 ff. SchKG), einvernehmliche private
+10. 58 Feststellung neuen Vermögens (Art. 265a Abs. 1–3 SchKG);
+11. 59 Schluss des Konkursverfahrens (Art. 268 SchKG);
+12. 60 Bewilligung eines Arrestes (Art. 272 SchKG), Arresteinsprache (Art. 278 Abs. 1 und 2 SchKG), Auferlegung
+und Änderung einer Arrestkaution (Art. 273 SchKG);
+13. 61 Nachlassstundung (Art. 293 ff. SchKG), Nachlassvertrag (Art. 305 ff. SchKG), einvernehmliche private
 Schuldenbereinigung (Art. 333 ff. SchKG), Notstundung (Art. 337 ff. SchKG);
 14.
 
-56 Befehlsverfahren gemäss Art. 145 ff. ZPO 57 .
+62 Befehlsverfahren gemäss Art. 145 ff. ZPO 63 .
 
 Art.
 
@@ -2234,15 +2259,15 @@ Erläuterung und Revision sind ausgeschlossen.
 
 4.
 
-VERFAHREN BEI FREIWILLIGER GERICHTSBARKEIT 58
+VERFAHREN BEI FREIWILLIGER GERICHTSBARKEIT 64
 
 Art.
 
-139 59
+139 65
 
 Zuständigkeit und Verfahren
 
-Zuständigkeit und Verfahren richten sich nach dem Einführungsgesetz zum Zivilgesetzbuch. 60
+Zuständigkeit und Verfahren richten sich nach dem Einführungsgesetz zum Zivilgesetzbuch. 66
 
 5.
 Art.
@@ -2254,7 +2279,7 @@ Konkordat
 
 1 Auf die vertraglichen Schiedsgerichte sind die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom
 
-27. März 1969 61 anzuwenden.
+27. März 1969 67 anzuwenden.
 2 Die vertraglichen Schiedsgerichte beurteilen die ihnen gemäss Artikel 5 des Konkordates überwiesenen Gegenstände.
 
 Art.
@@ -2361,14 +2386,14 @@ a) Materiellrechtliche Ansprüche
 
 1.
 
-zum Schutze eines bedrohten Besitzstandes (Art. 928 ZGB); 62
+zum Schutze eines bedrohten Besitzstandes (Art. 928 ZGB); 68
 
 2.
 
 zur Wiedererlangung eines durch verbotene Eigenmacht entzogenen oder vorenthaltenen Besitzes, besonders in
-Fällen von Artikel 716 und 927 ZGB; 63
+Fällen von Artikel 716 und 927 ZGB; 69
 
-3. 64
+3. 70
 
 für die Ausweisung bei Miete und Pacht;
 
@@ -2444,7 +2469,7 @@ Sperrung öffentlicher Register;
 
 3.
 
-Vormerkung von Verfügungsbeschränkungen und dinglicher Rechte gemäss Artikel 960 und 961 ZGB; 65
+Vormerkung von Verfügungsbeschränkungen und dinglicher Rechte gemäss Artikel 960 und 961 ZGB; 71
 
 4.
 
@@ -2482,11 +2507,11 @@ Amtsbefehl erlassen, welcher spätestens mit dem Erlass des definitiven Amtsbefe
 4.
 
 Scheint das Gesuch hinreichend begründet, erlässt der Kreispräsident einen Amtsbefehl unter ausdrücklicher
-Androhung der Straffolgen von Artikel 292 des Strafgesetzbuches, 66 eventuell der Ersatzvornahme.
+Androhung der Straffolgen von Artikel 292 des Strafgesetzbuches, 72 eventuell der Ersatzvornahme.
 
 Art.
 
-152 67
+152 73
 
 Rechtsmittel
 
@@ -2506,7 +2531,7 @@ Art.
 
 Widerhandlung
 
-1 Wer einem rechtskräftigen Amtsbefehl nicht nachkommt, ist nach Artikel 292 des Strafgesetzbuches 68 dem
+1 Wer einem rechtskräftigen Amtsbefehl nicht nachkommt, ist nach Artikel 292 des Strafgesetzbuches 74 dem
 
 Strafrichter zu überweisen.
 2 Der Kreispräsident kann für die Vollziehung eines Amtsbefehls Polizeigewalt in Anspruch nehmen oder die
@@ -2531,12 +2556,12 @@ Kreispräsident im summarischen Verfahren. Er kann, je nach den Umständen, dem 
 Frist zur Klage ansetzen. Wird fristgemäss Klage eingereicht, wird das Amtsverbotsverfahren für die Dauer des
 Prozesses sistiert. Hält der Gesuchsteller die Klagefrist nicht ein, wird das Gesuch abgewiesen, hält der Einsprecher sie
 nicht ein, wird das Amtsverbot erlassen.
-4 69 Gegen den Entscheid kann beim Kantonsgerichtspräsidenten Beschwerde im Sinne von Artikel 152 dieses Gesetzes
+4 75 Gegen den Entscheid kann beim Kantonsgerichtspräsidenten Beschwerde im Sinne von Artikel 152 dieses Gesetzes
 
 erhoben werden.
 Art.
 
-155 70
+155 76
 
 Vollzug des Amtsverbotes
 
@@ -2547,7 +2572,7 @@ Warnungstafel allgemein zur Kenntnis zu bringen unter gleichzeitiger Androhung e
 2 Übertretungen werden durch den Kreispräsidenten beurteilt.
 3 Wird eine Busse ausgefällt, richtet sich das Verfahren nach den Vorschriften des Strafmandatsverfahrens gemäss
 
-Artikel 170 ff. des Gesetzes über die Strafrechtspflege (StPO). 71
+Artikel 170 ff. des Gesetzes über die Strafrechtspflege (StPO). 77
 IV.
 
 Die Beweise und Beweismittel
@@ -2569,9 +2594,11 @@ bestrittene Tatsachen erhoben. Was nicht zugestanden wird, gilt als bestritten.
 3 Ob ein Geständnis einer Tatsache vorliegt, hat der Richter unter Berücksichtigung des gesamten Inhalts des
 
 Vorbringens und des Verhaltens der Partei im Prozess zu beurteilen.
-4 In Ehe-, Verwandtschafts-, Status- und Erbteilungssachen gilt die Offizialmaxime gemäss den einschlägigen
+4
 
-Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch. 72
+78 In Ehe-, eingetragener Partnerschafts-, Verwandtschafts-, Status- und Erbteilungssachen gilt die Offizialmaxime
+
+gemäss den einschlägigen Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch. 79
 Art.
 
 157
@@ -2598,7 +2625,6 @@ Art.
 Beweismittel
 
 Die gerichtlich zulässigen Beweismittel sind:
-
 1.
 
 Urkunden,
@@ -2677,13 +2703,14 @@ Art.
 Beweiskraft
 a) öffentliche Urkunden
 
-1 Öffentliche Urkunden sind die von einer Behörde, von einem Beamten kraft seines Amtes oder von einer
+1 Öffentliche Urkunden sind die von einer Behörde, von einem Beamten kraft seines Amtes oder von einer Person
 
-Person öffentlichen Glaubens in dieser Eigenschaft ausgestellten Urkunden.
+öffentlichen Glaubens in dieser Eigenschaft ausgestellten Urkunden.
 2 Nicht als öffentliche Urkunden gelten Schriftstücke, die von Verwaltungen der wirtschaftlichen Unternehmungen oder
 
 Monopolbetriebe des Staates oder anderer öffentlich-rechtlicher Körperschaften und Anstalten in zivilrechtlichen
 Geschäften ausgestellt werden.
+
 3 Öffentliche Urkunden haben die Vermutung der Echtheit für sich, sofern sie nicht äusserlich erkennbare Spuren der
 
 Verfälschung tragen.
@@ -2730,7 +2757,7 @@ Beweismittel für die Echtheit bzw. Unechtheit
 namentlich durch Schriftproben oder durch Schriftvergleichung, wozu der Richter Sachverständige beiziehen kann.
 2 Verweigert eine Partei die Schriftprobe, würdigt der Richter dieses Verhalten nach freiem Ermessen, verweigert ein
 
-Dritter die Schriftprobe, ist Artikel 292 des Strafgesetzbuches 73 anzuwenden.
+Dritter die Schriftprobe, ist Artikel 292 des Strafgesetzbuches 80 anzuwenden.
 Art.
 
 168
@@ -2748,12 +2775,11 @@ Ausnahmen
 1 Urkunden öffentlicher Verwaltungen über von diesen abgeschlossene Privatrechtsgeschäfte unterliegen der
 
 Editionspflicht.
-2
-
-74 Die Edition anderer Urkunden öffentlicher Verwaltungen kann nur verweigert werden, wenn ein höheres Interesse
-
+81 Die Edition anderer Urkunden öffentlicher Verwaltungen kann nur verweigert werden, wenn ein höheres Interesse
 dies verlangt. Im Streitfall entscheidet, unter Vorbehalt abweichender Bestimmungen des Bundes oder des Kantons, die
 Regierung endgültig.
+2
+
 3 Über die Herausgabe von Gerichtsakten jeder Art entscheidet im Streitfalle der Kantonsgerichtspräsident.
 4 Drittpersonen sind nicht zur Herausgabe verpflichtet, wenn sie bei sinngemässer Anwendung von Artikel 174 und 175
 
@@ -2768,7 +2794,7 @@ Verweigerung der Edition
 
 entsprechenden Aufforderung nicht nach, würdigt das Gericht dieses Verhalten bei der Beweiswürdigung nach freier
 Überzeugung. Es kann die durch die Edition nachzuweisende Parteibehauptung als erwiesen betrachten.
-2 Dritte werden unter Hinweis auf die Straffolgen des Artikels 292 des Strafgesetzbuches 75 zur Edition aufgefordert und
+2 Dritte werden unter Hinweis auf die Straffolgen des Artikels 292 des Strafgesetzbuches 82 zur Edition aufgefordert und
 
 können dem Strafrichter überwiesen werden, wenn sie die Herausgabe verweigern.
 3 Editionsverfügungen gegen Parteien und Drittpersonen können nötigenfalls polizeilich vollstreckt werden.
@@ -2784,6 +2810,7 @@ Beschränkung auf sachdienliche Stellen
 1 Teile oder Stellen einer Urkunde, welche nichts Sachbezügliches enthalten, sollen auf Verlangen des Inhabers der
 
 Einsicht vorenthalten bleiben, sofern der Gerichtspräsident sich davon überzeugt hat, dass die Urkunde nichts
+
 Sachbezügliches enthält. Bei grösseren Urkunden sind die Beweisstellen genau zu bezeichnen.
 2 Wenn durch die Herausgabe von Urkunden an das Gericht Interessen im Sinne von Artikel 160 dieses Gesetzes
 
@@ -2800,7 +2827,6 @@ Art.
 Verzögerung der Edition
 
 Wenn die Edition innert sechs Monaten, von der ersten amtlichen Aufforderung zur Vorlage an gerechnet, nicht eingeht,
-
 kann die Hauptverhandlung gleichwohl durchgeführt werden.
 B.
 
@@ -2846,7 +2872,7 @@ Dasselbe gilt für das Stief- und Adoptionsverhältnis oder ein diesem ähnliche
 
 2.
 
-der Ehegatte;
+83 der Ehegatte, der eingetragene oder in faktischer Lebensgemeinschaft lebende Partner;
 
 3.
 
@@ -2875,7 +2901,7 @@ das Interesse an der Wahrheitsfindung im Prozess ab.
 
 3.
 
-Aussagen über Tatsachen, welche dem Zeugen in einer in Artikel 321 des Strafgesetzbuches 76 genannten
+Aussagen über Tatsachen, welche dem Zeugen in einer in Artikel 321 des Strafgesetzbuches 84 genannten
 Stellung anvertraut worden sind oder die er in deren Ausübung wahrgenommen hat. Wird der Zeuge von der
 Pflicht zur Geheimhaltung befreit, ist er zur Aussage verpflichtet, wenn nicht gemäss seiner gewissenhaften
 Erklärung ein höheres Interesse trotz der Befreiung die Geheimhaltung gebietet. Die Erklärung ist vor dem
@@ -2891,6 +2917,7 @@ c) Geheimnisschutz
 Bei anderen Berufen, die mit einer Schweigepflicht verbunden sind oder die ein besonderes Vertrauensverhältnis
 voraussetzen, sowie bei Fabrikations- und Geschäftsgeheimnissen kann der Richter die Zeugenaussage erlassen, wenn
 Schutzmassnahmen nach Artikel 160 nicht ausreichen und wenn das Interesse des Zeugen an der Geheimhaltung
+
 dasjenige des Beweisführers an der Offenbarung überwiegt.
 Art.
 
@@ -2909,9 +2936,8 @@ Vorladung der Zeugen
 
 1 Die Vorladung der Zeugen erfolgt unter ausdrücklicher Androhung der Straffolge von Artikel 292 des
 
-Strafgesetzbuches. 77 Fahrlässiges Ausbleiben eines Zeugen kann mit einer Ordnungsbusse bis zum Betrage von 500
+Strafgesetzbuches. 85 Fahrlässiges Ausbleiben eines Zeugen kann mit einer Ordnungsbusse bis zum Betrage von 500
 Franken belegt werden.
-
 2 Zeugen, die wiederholt nicht erscheinen, können durch Polizeigewalt vorgeführt werden.
 3 Der ausgebliebene Zeuge ist verpflichtet, für alle durch seine Schuld veranlassten amtlichen und ausseramtlichen
 
@@ -2935,14 +2961,14 @@ Art.
 
 Ermahnung zu wahrheitsgetreuer Aussage
 
-1 Die Zeugen werden zunächst durch Hinweis auf Artikel 307 des Strafgesetzbuches 78 auf die strafrechtlichen Folgen
+1 Die Zeugen werden zunächst durch Hinweis auf Artikel 307 des Strafgesetzbuches 86 auf die strafrechtlichen Folgen
 
 des falschen Zeugnisses und gegebenenfalls auf das Recht der Zeugnisverweigerung gemäss Artikel 174 ff. dieses
 Gesetzes aufmerksam gemacht. Vor ihrer Einvernahme werden sie zu wahrheitsgetreuer Aussage aufgefordert und
 darauf ins Handgelübde genommen.
 2 Verweigert der Zeuge ohne gesetzlichen Grund die Aussage, wird er auf die Straffolgen nach Artikel 292 des
 
-Strafgesetzbuches 79 aufmerksam gemacht und bei weiterer Weigerung dem Strafrichter überwiesen.
+Strafgesetzbuches 87 aufmerksam gemacht und bei weiterer Weigerung dem Strafrichter überwiesen.
 Art.
 
 181
@@ -2957,7 +2983,7 @@ Einfluss sein können.
 
 von der Sache aus eigener Wahrnehmung weiss. Verfängliche und suggestive Fragen sind untersagt.
 3 Geraten Zeugen über rechtlich erhebliche Tatsachen miteinander in Widerspruch, können sie konfrontiert werden.
-4 80 Bei Fällen geringerer Bedeutung kann der Gerichtspräsident die Einvernahme von Zeugen dem Gerichtsschreiber
+4 88 Bei Fällen geringerer Bedeutung kann der Gerichtspräsident die Einvernahme von Zeugen dem Gerichtsschreiber
 
 übertragen.
 Art.
@@ -2985,6 +3011,7 @@ Aussagen über Örtlichkeiten, sachverständige Zeugen
 1 Bei Aussagen über Örtlichkeiten werden die Zeugen, wenn es zum Verständnis nötig erscheint, an Ort und Stelle oder,
 
 falls das vom Richter als genügend befunden wird, auf Grund eines ihnen vorzulegenden Planes einvernommen.
+
 2 Ein sachverständiger Zeuge kann angehalten werden, in Verbindung mit seinem Zeugnis auch seine Auffassung als
 
 Sachverständiger bekanntzugeben.
@@ -3055,7 +3082,7 @@ Eigenschaften und Pflichten des Sachverständigen
 
 1 Sachverständige müssen ausser den erforderlichen Fachkenntnissen die Eigenschaften besitzen, die für die Richter
 
-gemäss Artikel 17 und 18 des Gerichtsverfassungsgesetzes 81 vorgesehen sind.
+gemäss Artikel 17 und 18 des Gerichtsverfassungsgesetzes 89 vorgesehen sind.
 2 Abgesehen von besonderer amtlicher Stellung ist niemand verpflichtet, einen Auftrag als Sachverständiger zu
 
 übernehmen. Wer jedoch einen solchen Auftrag angenommen hat, ist gehalten, ihn zu erfüllen.
@@ -3063,7 +3090,7 @@ gemäss Artikel 17 und 18 des Gerichtsverfassungsgesetzes 81 vorgesehen sind.
 
 falschen Gutachtens auf die Pflicht aufmerksam gemacht, sein Gutachten nach bestem Wissen und Gewissen
 abzugeben.
-4 Für die Abgabe des Gutachtens kann unter Androhung der Straffolge von Artikel 292 des Strafgesetzbuches 82 eine
+4 Für die Abgabe des Gutachtens kann unter Androhung der Straffolge von Artikel 292 des Strafgesetzbuches 90 eine
 
 bestimmte Frist angesetzt werden.
 Art.
@@ -3088,6 +3115,7 @@ Schriftliches Gutachten
 
 Das Gutachten ist schriftlich abzufassen und in genügender Zahl auszufertigen. Auf Verlangen einer Partei oder wenn
 der Gerichtspräsident es für nötig erachtet, werden die Sachverständigen zur mündlichen Verhandlung vor Gericht
+
 geladen. In diesem Falle wird wie bei der Zeugeneinvernahme verfahren.
 Art.
 
@@ -3112,7 +3140,6 @@ Art.
 Erläuterungen des Gutachtens, Oberexpertise
 
 Das Gericht kann, wenn es das Gutachten nicht für genügend hält, sowohl von Amtes wegen als auch auf Antrag der
-
 Parteien eine Oberexpertise anordnen. Ebenso kann das Gericht über dunkel gebliebene Punkte eines Gutachtens, sei
 es von sich aus, sei es auf Antrag einer Partei, Erläuterungen verlangen.
 D.
@@ -3149,7 +3176,7 @@ Weigerung würdigt der Richter nach Artikel 158.
 2 Dritte sind verpflichtet, an den in ihrem Gewahrsam stehenden Sachen den Augenschein zu dulden, soweit ihnen nicht
 
 in sinngemässer Anwendung ein Zeugnisverweigerungsrecht zusteht. Bei unbefugter Weigerung können sie nach
-ergangenem Hinweis auf die Straffolgen des Artikels 292 des Strafgesetzbuches 83 dem Strafrichter überwiesen
+ergangenem Hinweis auf die Straffolgen des Artikels 292 des Strafgesetzbuches 91 dem Strafrichter überwiesen
 werden. Der Einlass in Liegenschaften zur Besichtigung kann überdies polizeilich erzwungen werden.
 3 Am Augenschein ist es den Parteien lediglich gestattet, den Richter auf die durch dieses Beweismittel zu ermittelnden
 
@@ -3187,7 +3214,7 @@ wenn dies nach dem Ergebnis der formfreien Befragung und des übrigen Beweisverf
 befragende Person unverdächtig erscheint.
 2 Vor der Beweisaussage wird die Partei zur Wahrheit ermahnt und auf die Straffolgen des Artikels 306 des
 
-Strafgesetzbuches 84 aufmerksam gemacht.
+Strafgesetzbuches 92 aufmerksam gemacht.
 Art.
 
 202
@@ -3215,7 +3242,6 @@ Befragung bei Krankheit
 
 Sollte eine Partei durch Krankheit oder Gebrechlichkeit verhindert sein, vor Gericht zu erscheinen, kann der
 Gerichtspräsident sie an ihrem Aufenthaltsort befragen.
-
 Art.
 
 205
@@ -3298,7 +3324,8 @@ Beschwerde
 1 Verfügungen über Anordnung und Vollzug von Beweissicherungen unterliegen in anhängigen Fällen der Beschwerde
 
 gemäss Artikel 237.
-2 85 In nicht anhängigen Fällen kann innert 20 Tagen beim Kantonsgerichtspräsidenten Beschwerde geführt werden. Sie
+
+2 93 In nicht anhängigen Fällen kann innert 20 Tagen beim Kantonsgerichtspräsidenten Beschwerde geführt werden. Sie
 
 hat nur auf Anordnung des zuständigen Richters aufschiebende Wirkung.
 Art.
@@ -3345,9 +3372,11 @@ Kostenzuteilung
 Beweisaufnahme beteiligt, die ausseramtlichen Kosten gemäss Verfügung des Kreispräsidenten zu vergüten.
 
 4.
-Art.
 
 AMTLICHE ANZEIGE
+
+Art.
+
 217
 
 Zuständigkeit und Verfahren
@@ -3383,15 +3412,18 @@ dieses Gesetzes.
 
 beiden Streitwerte massgebend.
 Art.
+1
 
 219
 
 Frist und Form
 
-1 Die Berufung ist innert der peremptorischen Frist von 20 Tagen, von der schriftlichen Mitteilung des Urteils an, dem
+94 Die Berufung ist innert der peremptorischen Frist von 20 Tagen, von der schriftlichen Mitteilung des begründeten
 
-Präsidenten der ersten Instanz in dreifacher Ausfertigung zu erklären. Sie hat die formulierten Anträge auf Abänderung
-des erstinstanzlichen Urteils und der Beiurteile sowie neue Einreden, soweit solche noch zulässig sind, zu enthalten.
+Urteils an, dem Präsidenten der ersten Instanz in dreifacher Ausfertigung zu erklären. Sie hat die formulierten Anträge
+auf Abänderung des erstinstanzlichen Urteils und der Beiurteile sowie neue Einreden, soweit solche noch zulässig sind,
+zu enthalten.
+
 2 Von der Berufungserklärung ist der Gegenpartei und dem Kantonsgerichtspräsidenten durch den Präsidenten der
 
 ersten Instanz sofort Kenntnis zu geben.
@@ -3416,7 +3448,6 @@ Aktenverzeichnis der Vorinstanz
 Innert 10 Tagen, von der Berufung an gerechnet, wird beiden Parteien eine Abschrift des zuhanden der zweiten Instanz
 zu fertigenden Aktenverzeichnisses zugestellt. Die Parteien haben das Recht, innert der peremptorischen Frist von 10
 Tagen beim Präsidenten der ersten Instanz Einwendungen gegen dasselbe zu erheben. Über solche Anstände
-
 entscheidet die zweite Instanz.
 Art.
 
@@ -3493,6 +3524,7 @@ Parteivorträge
 2 Im Falle nachträglicher Beweiserhebungen gemäss vorstehendem Artikel kann die Berufungsinstanz soweit nötig je
 
 einen weiteren Parteivortrag bewilligen.
+
 Art.
 
 228
@@ -3581,7 +3613,7 @@ Selbständige Kostenentscheide, namentlich gemäss Artikel 76, 77, 83, 178;
 
 8.
 
-86 Entscheide betreffend unentgeltliche Rechtspflege (Art. 47a).
+95 Entscheide betreffend unentgeltliche Rechtspflege (Art. 47a).
 
 Art.
 
@@ -3607,6 +3639,7 @@ Verfahren
 sie ohne weiteres ab; andernfalls wird die Beschwerde der Vorinstanz und der Gegenpartei zur Vernehmlassung innert
 einer kurzen Frist zugestellt.
 2 Der Kantonsgerichtspräsident kann nötigenfalls einen zweiten Schriftenwechsel anordnen.
+
 3 Die Beschwerde hat aufschiebende Wirkung.
 4 Eine mündliche Verhandlung findet nicht statt.
 
@@ -3624,21 +3657,26 @@ wesentlich sind.
 
 nicht unter Verletzung von Beweisvorschriften zustande gekommen sind oder sich als willkürlich erweisen. Auf
 offensichtlichem Versehen beruhende Feststellungen sind von Amtes wegen zu berichtigen.
-
 3 Ist die Sache spruchreif, fällt der Kantonsgerichtsausschuss ohne weiteres den Entscheid; andernfalls weist er die
 
 Sache an die Vorinstanz zurück.
-B.
-
-Rechtsöffnungsbeschwerde
-
 Art.
 
+235a 96
+
+Begründungspflicht
+
+Die Begründung des Urteils richtet sich nach den für das ordentliche Verfahren vor Bezirksgericht geltenden
+Bestimmungen.
+B.
+Art.
+
+Rechtsöffnungsbeschwerde
 236
 
 Verfahren
 
-1 87 Entscheide des Bezirksgerichtspräsidenten in Rechtsöffnungssachen können innert zehn Tagen seit der schriftlichen
+1 97 Entscheide des Bezirksgerichtspräsidenten in Rechtsöffnungssachen können innert zehn Tagen seit der schriftlichen
 
 Mitteilung an den Kantonsgerichtsausschuss weitergezogen werden.
 2 Auf verspätete oder offensichtlich unbegründete Beschwerden tritt der Kantonsgerichtspräsident nicht ein oder er weist
@@ -3649,11 +3687,9 @@ sie ohne weiteres Verfahren ab.
 
 berechnet.
 C.
-
-Beschwerde gegen Präsidialverfügungen
-
 Art.
 
+Beschwerde gegen Präsidialverfügungen
 237
 
 Voraussetzungen und Verfahren
@@ -3667,11 +3703,9 @@ Stellvertreter des Gerichtspräsidenten aufschiebende Wirkung zuerkannt werden.
 4 Die Beschwerde wird durch Beiurteil erledigt.
 
 3.
-
-ERLÄUTERUNG
-
 Art.
 
+ERLÄUTERUNG
 238
 
 Anwendungsfälle
@@ -3696,6 +3730,7 @@ Verfahren
 
 wird. Der Gerichtspräsident stellt es der Gegenpartei zur Vernehmlassung innert einer von ihm festzusetzenden kurzen
 Frist zu.
+
 2 Auf Gesuch kann der Gerichtspräsident den Vollzug des Urteils aufschieben und weitere vorsorgliche Verfügungen
 
 treffen.
@@ -3860,7 +3895,7 @@ Vollstreckbarkeit
 der Rechtskraft sofort zum Vollzug geeignet.
 2
 
-88 Das gleiche gilt mit Bezug auf gerichtliche Vergleiche, Anerkennung der Klage sowie vollstreckbare Schiedssprüche
+98 Das gleiche gilt mit Bezug auf gerichtliche Vergleiche, Anerkennung der Klage sowie vollstreckbare Schiedssprüche
 
 gemäss Konkordat über die Schiedsgerichtsbarkeit.
 Art.
@@ -3870,7 +3905,7 @@ Art.
 Urteile auf Geldleistung
 
 Lautet das Urteil auf eine Geldzahlung oder eine Sicherheitsleistung, kann es gemäss dem Bundesgesetz über
-Schuldbetreibung und Konkurs 89 vollzogen werden.
+Schuldbetreibung und Konkurs 99 vollzogen werden.
 Art.
 
 254
@@ -3896,7 +3931,8 @@ Aufforderung zum Vollzug
 
 Sofern das Urteil nicht einen späteren Zeitpunkt für den Vollzug festsetzt, fordert das angerufene Kreisamt den Verfällten
 durch Erlass eines Amtsbefehls unter Androhung des Vollzuges mittels Polizeigewalt und der Straffolge von Artikel 292
-des Strafgesetzbuches 90 auf, dem Urteil innert einer möglichst kurz anzusetzenden peremptorischen Frist Genüge zu
+des Strafgesetzbuches 100 auf, dem Urteil innert einer möglichst kurz anzusetzenden peremptorischen Frist Genüge zu
+
 leisten.
 Art.
 
@@ -3929,9 +3965,11 @@ bei Teilungs- und Grenzstreitigkeiten durch Vornahme des erforderlichen Aktes oh
 des Betreffenden;
 
 4.
-Art.
 
 bei Leistungen, welche nur der Verfällte persönlich erfüllen kann, durch Anwendung von Polizeigewalt.
+
+Art.
+
 259
 
 Durchführung bei nicht erzwingbarer Leistung
@@ -3958,7 +3996,7 @@ Art.
 Kostentragung, Folgen der Renitenz
 
 In allen in Artikel 258 und 259 dieses Gesetzes genannten Fällen wird der Renitente von der Vollziehungsbehörde in die
-gerichtlichen und aussergerichtlichen Kosten verfällt und auf Grund von Artikel 292 des Strafgesetzbuches 91 dem
+gerichtlichen und aussergerichtlichen Kosten verfällt und auf Grund von Artikel 292 des Strafgesetzbuches 101 dem
 Strafrichter überwiesen.
 Art.
 
@@ -3974,7 +4012,7 @@ ausserkantonale Behörde die Rechtskraft und Vollstreckbarkeit des Urteils besch
 nicht richtig vorgeladen worden oder nicht gesetzlich vertreten gewesen.
 Art.
 
-262 92
+262 102
 
 Ausländische Urteile
 
@@ -3984,7 +4022,7 @@ Ausländische Urteile
 Befehlsverfahren.
 Art.
 
-263 93
+263 103
 
 Rechtsmittel
 
@@ -4001,11 +4039,16 @@ Art.
 
 Kostentarif und Bestimmungen über das Rechnungswesen
 
-Der Grosse Rat ist für den Erlass eines Kostentarifs zu diesem Gesetz und von Bestimmungen über das
-Rechnungswesen 94 zuständig.
+1 Der Grosse Rat ist für den Erlass eines Kostentarifs zu diesem Gesetz und von Bestimmungen über das
+
+Rechnungswesen 104 zuständig.
+2
+
+105 Bei Verzicht auf ein vollständig begründetes Urteil (Art. 121 Abs. 2 bis 4) wird die Gebühr angemessen reduziert.
+
 Art.
 
-265 95
+265 106
 
 Art.
 
@@ -4013,10 +4056,10 @@ Art.
 
 Inkraftsetzung, Aufhebung bisherigen Rechts
 
-1 Nach der Annahme dieses Gesetzes durch das Volk bestimmt die Regierung das Datum der Inkraftsetzung. 96
+1 Nach der Annahme dieses Gesetzes durch das Volk bestimmt die Regierung das Datum der Inkraftsetzung. 107
 2 Auf diesen Zeitpunkt sind diesem Gesetz widersprechende Erlasse, insbesondere die Zivilprozessordnung vom 20.
 
-Juni 1954, 97 aufgehoben.
+Juni 1954, 108 aufgehoben.
 3 Verweisen geltende Erlasse auf Bestimmungen, welche durch dieses Gesetz oder seine Anpassungs- und
 
 Ausführungserlasse aufgehoben werden, finden die entsprechenden Bestimmungen dieses Gesetzes und der mit ihm
@@ -4030,7 +4073,6 @@ Art.
 1 Die Bestimmungen dieses Gesetzes finden auch auf Verfahren Anwendung, die im Zeitpunkt des Inkrafttretens
 
 rechtshängig sind.
-
 2 Dabei gelten folgende Ausnahmen und Einschränkungen:
 
 1.
@@ -4053,6 +4095,18 @@ Die neuen Bestimmungen über die unentgeltliche Rechtspflege finden nur für jen
 Inkrafttreten dieses Gesetzes rechtshängig werden.
 
 Art.
+1
+
+267a 109
+
+Übergangsbestimmungen zur Teilrevision vom 31. August 2006
+
+...
+
+2 Die Bestimmungen hinsichtlich Begründungsverzicht finden nur für jene Verfahren Anwendung, die nach dem In-Kraft-
+
+Treten dieser Teilrevision entschieden werden.
+Art.
 
 268
 
@@ -4061,7 +4115,7 @@ Art.
 Mit dem Inkrafttreten dieses Gesetzes werden Erlasse wie folgt abgeändert:
 1.
 
-Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden (VGG) vom 9. April 1967 98
+Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden (VGG) vom 9. April 1967 110
 Art. 19 Abs. 1: Vom siebten Tage vor Ostern bis und mit dem siebten Tage nach Ostern, vom 15. Juli bis und mit dem
 15. August und vom 18. Dezember bis und mit dem 2. Januar herrschen Gerichtsferien. Während dieser Zeit
 stehen die Fristen still und dürfen keine richterlichen Prozesshandlungen vorgenommen werden.
@@ -4070,26 +4124,28 @@ Art. 49: mit Busse bis zu 5000 Franken.
 
 2.
 
-Gesetz über die Strafrechtspflege (StPO) vom 8. Juni 1958 99
+Gesetz über die Strafrechtspflege (StPO) vom 8. Juni 1958 111
 Art. 167 Abs. 4, letzter Satz: Für Unbemittelte finden die Bestimmungen der Zivilprozessordnung über die
 unentgeltliche Rechtspflege Anwendung.
 
 3.
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 5. März 1944 100
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 5. März 1944 112
 Art. 4 Abs. 3: Im übrigen gelten sinngemäss die Vorschriften der Zivilprozessordnung über das summarische
 Verfahren.
-Art. 7: Für die Besitzesklage (Art. 927, 928) 101 und die Gesuche um Erlass von Verboten betreffend Wald und
-Weide, welche nicht der Territorialgemeinde gehören (Art. 699), 102 gelten die Vorschriften der
+Art. 7: Für die Besitzesklage (Art. 927, 928) 113 und die Gesuche um Erlass von Verboten betreffend Wald und
+Weide, welche nicht der Territorialgemeinde gehören (Art. 699), 114 gelten die Vorschriften der
 Zivilprozessordnung über das Befehlsverfahren.
+
 Art. 13: Gestrichen.
 Art. 103 Abs. 3: Gegen Anordnung der Schätzung und Ernennung der Sachverständigen ist der Weiterzug gemäss
 Artikel 5 dieses Gesetzes gegeben.
 Art. 137 Abs. 4: Der Weiterzug gemäss Artikel 5 dieses Gesetzes ist gegeben.
-
 Anhang
+
 Konkordanz-Tabelle
-neue Fassung / alte Fassung
+neue Fassung/alte Fassung
+
 1
 
 =
@@ -4269,6 +4325,10 @@ neue Fassung / alte Fassung
 =
 
 46
+
+neue Fassung / alte Fassung
+
+neue Fassung / alte Fassung
 
 31
 
@@ -5807,15 +5867,17 @@ Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 27
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare Art. 1, Ziffer 7, AGS 2006, KA 4886; am 1. April 2007 in Kraft getreten.
 
 28
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+Nunmehr Art. 4 Anwaltsgesetz, BR 310.100
 
 29
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare Art. 1, Ziffer 7, AGS 2006, KA 4886; am 1. April 2007 in Kraft getreten.
 
 30
 
@@ -5859,63 +5921,68 @@ Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 40
 
-BR 210.100
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 41
 
-BR 210.100
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 42
 
-BR 210.100
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 43
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+BR 210.100
 
 44
 
-SR 281.1
+Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare Art. 1, Ziffer 7, AGS 2006, KA 4886; am 1. April 2007 in Kraft getreten.
 
 45
 
-SR 281.1
+Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare Art. 1, Ziffer 7, AGS 2006, KA 4887; am 1. April 2007 in Kraft getreten.
 
 46
 
-SR 220
+Einfügung gemäss Anhang zum Gerichtsorganisationsgesetz Ziff. 6, AGS 2006, KA 4574, am 1. April 2007 in Kraft
+getreten.
 
 47
 
-SR 281.1
+Einfügung gemäss Anhang zum Gerichtsorganisationsgesetz Ziff. 6, AGS 2006, KA 4574, am 1. April 2007 in Kraft
+getreten.
 
 48
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+Einfügung gemäss Anhang zum Gerichtsorganisationsgesetz Ziff. 6, AGS 2006, KA 4574, am 1. April 2007 in Kraft
+getreten.
 
 49
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+BR 210.100
 
 50
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+BR 210.100
 
 51
 
-SR 281.1
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 52
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 281.1
 
 53
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 220
 
 54
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 281.1
 
 55
 
@@ -5927,105 +5994,106 @@ Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 57
 
-SR 320.000
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 58
 
-Titel und Art. 139 geändert durch Art. 163 Ziff. 2 EGzZGB; BR 210.100
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 59
 
-Titel und Art. 139 geändert durch Art. 163 Ziff. 2 EGzZGB; BR 210.100
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 60
 
-BR 210.100
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 61
 
-SR 279
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 62
 
-SR 210
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 63
 
-SR 210
+BR 320.000
 
 64
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+Titel und Art. 139 geändert durch Art. 163 Ziff. 2 EGzZGB; BR 210.100
 
 65
 
-SR 210
+Titel und Art. 139 geändert durch Art. 163 Ziff. 2 EGzZGB; BR 210.100
 
 66
 
-SR 311.0
+BR 210.100
 
 67
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 279
 
 68
 
-SR 311.0
+SR 210
 
 69
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 210
 
 70
+
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+
+71
+
+SR 210
+
+72
+
+SR 311.0
+
+73
+
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+
+74
+
+SR 311.0
+
+75
+
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+
+76
 
 Fassung gemäss Revision durch Art. 1 Ziff. 2 Gesetz über die Anpassung von Gesetzen an Art. 6 Ziff. 1 EMRK und Art.
 98a OG; AGS 1995, 3405
 
-71
+77
 
 BR 350.000
 
-72
-
-BR 210.100
-
-73
-
-SR 311.0
-
-74
-
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3313, am 1. Januar 2007
-in Kraft getreten.
-
-75
-
-SR 311.0
-
-76
-
-SR 311.0
-
-77
-
-SR 311.0
-
 78
 
-SR 311.0
+Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare Art. 1, Ziffer 7, AGS 2006, KA 4887; am 1. April 2007 in Kraft getreten.
 
 79
 
-SR 311.0
+BR 210.100
 
 80
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 311.0
 
 81
 
-BR 310.000
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3313, am 1. Januar
+2007 in Kraft getreten.
 
 82
 
@@ -6033,7 +6101,8 @@ SR 311.0
 
 83
 
-SR 311.0
+Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare Art. 1, Ziffer 7, AGS 2006, KA 4887; am 1. April 2007 in Kraft getreten.
 
 84
 
@@ -6041,23 +6110,23 @@ SR 311.0
 
 85
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 311.0
 
 86
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 311.0
 
 87
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 311.0
 
 88
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 89
 
-SR 281.1
+BR 310.000
 
 90
 
@@ -6069,7 +6138,7 @@ SR 311.0
 
 92
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 311.0
 
 93
 
@@ -6077,36 +6146,88 @@ Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 94
 
-BR 320.070
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziff. 6, AGS 2006, KA 4576, am 1. April 2007 in Kraft
 
+getreten.
 95
 
-Aufgehoben gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 96
 
-Mit RB vom 9. Dezember 1985 auf den 1. Januar 1986 in Kraft gesetzt
+Einfügung gemäss Anhang zum Gerichtsorganisationsgesetz Ziff. 6, AGS 2006, KA 4577, am 1. April 2007 in Kraft
+getreten.
 
 97
 
-aRB 505
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 98
 
-BR 370.100
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 99
 
-BR 350.000
+SR 281.1
 
 100
 
-BR 210.100
+SR 311.0
 
 101
 
-SR 210
+SR 311.0
 
 102
+
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+
+103
+
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+
+104
+
+BR 320.070
+
+105
+
+Einfügung gemäss Anhang zum Gerichtsorganisationsgesetz Ziff. 6, AGS 2006, KA 4579, am 1. April 2007 in Kraft
+getreten.
+
+106
+
+Aufgehoben gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+
+107
+
+Mit RB vom 9. Dezember 1985 auf den 1. Januar 1986 in Kraft gesetzt
+
+108
+
+aRB 505
+
+109
+
+Einfügung gemäss Anhang zum Gerichtsorganisationsgesetz Ziff. 6, AGS 2006, KA 4579, am 1. April 2007 in Kraft
+getreten (Abs. 1 tritt erst am 1. Januar 2008 in Kraft).
+
+110
+
+BR 370.100
+
+111
+
+BR 350.000
+
+112
+
+BR 210.100
+
+113
+
+SR 210
+
+114
 
 SR 210
