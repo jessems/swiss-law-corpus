@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43666/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/43674/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -16,18 +16,26 @@ sa basond sin l'art. 31 al. 1 da la constituziun chantunala 1 ,
 suenter avair gì invista da la missiva da la regenza dals 2 da mars 2004 2 ,
 concluda 3 :
 I.
-Art.
 
 Champ d'applicaziun e princips per las finanzas
+
+Art.
+1
+
 1
 
 Champ d'applicaziun
 
-1 Questa lescha regla en spezial la gestiun da las finanzas.
-2 Ella vala per l'administraziun chantunala sco er per ses instituts dependents e per las dretgiras chantunalas.
-3 Per las vischnancas ed ils instituts autonoms da dretg public sco er per la cassa da pensiun chantunala e la cassa da
+4 Questa lescha regla en spezial la gestiun da las finanzas sco er la gestiun da las prestaziuns dal stadi ch'è orientada
 
-dischoccupaziun dal Grischun vala questa lescha confurm al senn, uschenavant ch'i na dat betg disposiziuns spezialas.
+als resultats.
+2 Ella vala per l'administraziun chantunala sco er per ses instituts dependents e per las dretgiras chantunalas.
+3
+
+5 Per las vischnancas e per ils instituts autonoms da dretg public sco er per la cassa da pensiun chantunala e per la
+
+cassa da dischoccupaziun dal Grischun valan las directivas davart la gestiun da las finanzas confurm al senn,
+uschenavant ch'i n'èn avant maun naginas disposiziuns e relaziuns spezialas.
 Art.
 
 2
@@ -94,6 +102,7 @@ custs. Per cas da direzza po la regenza concluder excepziuns.
 2 Avantatgs economics d'instituziuns u disposiziuns publicas ston vegnir cumpensads uschenavant ch'els èn
 
 raschunaivels.
+
 II.
 Art.
 
@@ -134,12 +143,11 @@ ester, las obligaziuns per finanziaziuns spezialas sco er l'agen chapital.
 current.
 Art.
 
-8
+8 6
 
 Calculaziun dals custs e da las prestaziuns
 
-Per eruir remuneraziuns da prestaziuns u per accumplir las incumbensas a moda economica ston vegnir fatgas
-calculaziuns dals custs e da las prestaziuns, uschenavant che quai è necessari e cunvegnent per manar la gestiun.
+Ils posts da servetsch mainan ina calculaziun adequata dals custs e da las prestaziuns.
 Art.
 
 9
@@ -190,7 +198,6 @@ Art.
 Finanziaziuns spezialas
 
 1 Finanziaziuns spezialas èn meds liads legalmain ad in intent per accumplir ina tscherta incumbensa publica.
-
 2 Pajaments anticipads vi da finanziaziuns spezialas vegnan tschainsids ed èn permess mo transitoriamain, premess che
 
 la lescha na disponia betg autramain.
@@ -263,26 +270,44 @@ ils preventivs annuals.
 successiva. Ils resultats ston vegnir communitgads al cussegl grond.
 Art.
 
-18
+18 7
 
 Preventiv
 
-1 Il preventiv sto vegnir classifitgà tenor la structura organisatoria da l'administraziun e tenor il plan dals contos per il
+1 Il preventiv è classifitgà tenor la structura organisatorica da l'administraziun e tenor la structura da las gruppas da
 
-quint administrativ.
-2 Sche la permissiun cun vigur legala dal pievel, dal parlament u da la confederaziun per in'expensa u entrada previsibla
+products.
+2 Il cussegl grond fixescha ils preventivs globals per ils posts da servetsch 8 .
+3 Sco credits separads concluda el:
+
+a)
+
+las contribuziuns dal quint current e dal quint d'investiziun;
+
+b)
+
+rubricas spezialas d'expensas e d'entradas ordaifer ils posts da servetsch;
+
+c)
+
+expensas d'investiziun per construcziuns autas dal chantun e per la construcziun da vias;
+
+d)
+
+emprests da daners e participaziuns.
+
+4 Sche la permissiun cun vigur legala dal pievel, dal parlament u da la confederaziun per in'expensa u entrada previsibla
 
 manca anc il mument da la budgetaziun, ston ils credits correspundents vegnir munids cun ina clausula da bloccada. Els
 restan bloccads, fin che la basa legala è en vigur.
-3 Eventualas scursanidas da credits da tschertas gruppas da custs, unitads d'organisaziun u champs d'incumbensas,
+5 Eventualas scursanidas da credits da tschertas unitads d'organisaziun u da tscherts champs d'incumbensas, fatgas dal
 
-fatgas dal cussegl grond, ston vegnir determinadas da la regenza cun il conto exact. Questa concretisaziun basegna
-l'approvaziun da la cumissiun da gestiun.
-4 Sch'il cussegl grond n'approvescha betg parts dal preventiv u tut il preventiv fin ils 31 da december da l'onn precedent,
+cussegl grond, ston vegnir determinadas da la regenza confurm al credit. Questa concretisaziun basegna l'approvaziun
+da la cumissiun da gestiun.
+6 Sch'il cussegl grond n'approvescha betg parts dal preventiv u tut il preventiv fin ils 31 da december da l'onn precedent,
 
-vala la proposta da la regenza per las parts dal preventiv che n'èn anc betg approvadas.
-
-Fin ch'il preventiv n'è betg approvà cumplettamain, dastgan vegnir fatgas mo las expensas necessarias ed urgentas.
+vala la proposta da la regenza per las parts dal preventiv che n'èn anc betg approvadas. Fin ch'il preventiv n'è betg
+approvà cumplettamain, dastgan vegnir fatgas mo las expensas necessarias ed urgentas.
 Art.
 
 19
@@ -342,24 +367,36 @@ per expensas supplementaras annualas fin 20 pertschient d'in credit d'impegn;
 
 h)
 
-4 per spustaments da credits en il sectur dals custs da persunal da l'administraziun chantunala sco er mintgamai
+9 per expensas supplementaras en il rom d'in credit d'impegn per ademplir incaricas da prestaziun da la
 
-entaifer ils credits dals custs reals d'in post da servetsch ed entaifer ils credits da cumplettaziun da las singulas
-categorias da vias;
+confederaziun u dal cussegl grond che duran plirs onns;
+10 per spustaments da credits en il sectur dals custs da persunal da l'administraziun chantunala sco er tranter ils
+
 i)
 
-per expensas che la regenza po concluder en atgna cumpetenza.
+preventivs globals d'in post da servetsch ed en il sectur dals credits da cumplettaziun da las singulas categorias
+da vias;
+11 per expensas che la regenza po concluder en atgna cumpetenza.
 
-3 Per las expensas tenor l'alinea 2 litera d) fin i) fixescha la regenza proceduras da permissiun confurmas al stgalim.
+k)
+3
+
+12 Per las expensas tenor l'alinea 2 litera d fin k fixescha la regenza proceduras da permissiun confurmas al stgalim.
 
 Art.
 
-21
+21 13
 
-Dretgiras chantunalas
+Dretgira chantunala e dretgira administrativa
 
-Las dretgiras chantunalas disponan da lur credits. Ellas suttamettan dumondas per credits posteriurs a la cumissiun da
-gestiun dal cussegl grond.
+1 Areguard las cumpetenzas da decider davart il credit han la dretgira chantunala e la dretgira administrativa il medem
+
+status sco la regenza.
+2 Uschenavant che quai è necessari per il sectur da la giustia, pon ellas – suenter avair tadlà tant il departament ch'è
+
+cumpetent per las finanzas sco er la controlla da finanzas – relaschar tras in'ordinaziun disposiziuns che divergeschan
+dal dretg da finanzas.
+
 Art.
 
 22
@@ -397,7 +434,6 @@ f)
 concerna ils custs da planisaziun e da projectaziun per preparar in project.
 
 Liads èn er tut las amortisaziuns e tut ils tschains.
-
 2 In'expensa vala sco nova, sch'igl exista ina libertad d'agir relativamain gronda areguard sia dimensiun, ses effect
 
 intenziunà, il termin da sia realisaziun u areguard autras modalitads essenzialas.
@@ -407,7 +443,7 @@ Art.
 
 Cumpetenzas d'expensas
 
-1 Per la cumpetenza da permetter novas incumbensas valan las disposiziuns davart il referendum da finanzas 5 . Sche
+1 Per la cumpetenza da permetter novas incumbensas valan las disposiziuns davart il referendum da finanzas 14 . Sche
 
 las limitas dal referendum facultativ da finanzas vegnan cuntanschidas, sto vegnir inoltrada ina missiva speziala al
 cussegl grond.
@@ -425,7 +461,12 @@ Credit d'impegn
 
 summa da las contribuziuns da terzas persunas è garantida legalmain u sch'el vegn permess cun resalva da tschertas
 prestaziuns da terzas persunas.
-3 Las prestaziuns annualas sa drizzan tenor ils meds mess a disposiziun en il preventiv.
+3
+
+15 Las prestaziuns annualas sa drizzan da princip tenor ils meds che vegnan mess a disposiziun en il preventiv. Ils
+
+credits tenor preventiv vegnan registrads sin contos separads. Sch'igl è avant maun ina incarica da prestaziun da la
+confederaziun u dal cussegl grond che dura plirs onns, sa drizza la prestaziun annuala tenor il progress da l'incarica.
 4 Il credit d'impegn croda, sch'el na vegn betg duvrà u sche sia finamira è accumplida.
 5 Sch'i sa mussa avant u durant la realisaziun d'in project ch'il credit d'impegn permess na tanscha betg, sto vegnir
 
@@ -458,6 +499,7 @@ Furma giuridica per conceder contribuziuns
 1 Uschenavant ch'ils retschaviders da contribuziuns e l'autezza da las contribuziuns n'èn betg fixads da la lescha, vegnan
 
 las contribuziuns da princip concedidas tras conclus u disposiziun da l'instanza cumpetenta.
+
 2 Sche quai è cunvegnent, pon las contribuziuns vegnir concedidas tras in contract en scrit da dretg public e vegnir
 
 colliadas cun ina incarica da prestaziun. Tals contracts ston cuntegnair ina clausula da visada.
@@ -494,9 +536,11 @@ b)
 vegnir garantidas atgnas prestaziuns suffizientas dals retschaviders da contribuziuns;
 
 c)
-Art.
 
 vegnir limitadas temporalmain las garanzias da contribuziun u las incaricas da prestaziun.
+
+Art.
+
 29
 
 Custs imputabels e pauschalisaziun
@@ -596,27 +640,50 @@ Controlla da las contribuziuns
 La regenza procura per ina controlla adequata da las contribuziuns. Il cussegl grond sto vegnir orientà regularmain
 davart ils resultats.
 V.
-Art.
 
 Nova gestiun publica
-35
 
-Projects da pilot
+Art.
 
-1 Per l'emprova limitada da novs models da gestiun publica (projects da pilot) po il cussegl grond decider divergenzas da
+35 16
 
-las disposiziuns da questa lescha per singuls posts da servetsch e manaschis subvenziunads. Ils princips tenor ils
-artitgels 2 fin 5 valan illimitadamain.
-2 Il cussegl grond colliescha la concessiun d'in credit per projects da pilot cun prescripziuns surordinadas davart la
+Art.
 
-prestaziun e l'effect.
-3 La regenza po dar incaricas da prestaziun en il rom da projects da pilot. Quellas cuntegnan almain las finamiras
+35a 17
 
-qualitativas, quantitativas e temporalas, ils meds attribuids, ils criteris per mesirar las prestaziuns sco er ils instruments
-da controlla e da rapport.
-4 La regenza orientescha annualmain il cussegl grond davart l'andament dals projects da pilot e davart las
+Princips per la gestiun da prestaziuns e da finanzas
 
-enconuschientschas resultadas da quels.
+Per la gestiun da prestaziuns e da finanzas sin plaun administrativ valan – ultra dals princips generals per las finanzas –
+spezialmain ils suandants princips da l'economia da manaschi:
+a)
+
+orientaziun als resultats;
+
+b)
+
+determinaziun da las prestaziuns che ston vegnir furnidas en furma da products ed en gruppas da products;
+
+c)
+
+colliaziun da las prestaziuns en furma da gruppas da products cun ils meds finanzials.
+
+Art.
+
+35b 18
+
+Preventiv global
+
+Resguardond sias prescripziuns davart ils resultats fixescha il cussegl grond preventivs globals per mintga gruppa da
+products.
+Art.
+
+35c 19
+
+Cunvegnas da prestaziun
+
+Ils departaments fan cunvegnas da prestaziun cun ils posts da servetsch. Quellas cuntegnan almain las finamiras
+qualitativas e quantitativas, las finamiras areguard il temp, ils meds finanzials attribuids, ils criteris per mesirar las
+prestaziuns sco er ils instruments da controlla e da rapport.
 VI.
 Art.
 
@@ -644,6 +711,7 @@ proporziunalmain il deficit da garanzia da la cassa da pensiun chantunala.
 
 connex il dumber da las persunas assicuradas, la summa da la paja assicurada e la summa da las prestaziuns da libra
 circulaziun per il di da referenza decisiv.
+
 3 Il chantun surpiglia tut la part dal deficit dals servetschs psichiatrics dal Grischun sco er dal center da furmaziun per la
 
 sanadad ed ils fatgs socials sco er ina part da las quotas communalas per las persunas d'instrucziun ed ils selviculturs
@@ -686,7 +754,6 @@ Art.
 1 Il chantun garantescha las prestaziuns assicuradas fin a la finanziaziun restanta cumpletta. A partir da quest termin
 
 conceda el a la cassa da pensiun chantunala durant maximalmain 10 onns ina garanzia da maximalmain 15 pertschient
-
 dal chapital da garanzia per crear reservas en cas da midadas da la valur. Sche las atgnas reservas da la cassa
 cuntanschan 15 pertschient dal chapital da garanzia, croda la garanzia chantunala definitivamain.
 2 Suenter che la finanziaziun restanta è succedida, transferescha il cussegl grond la cassa da pensiun chantunala en in
@@ -727,7 +794,7 @@ la regenza tar sia surveglianza da finanzas sur da l'administraziun chantunala.
 
 finanzas e da l'administraziun.
 5 Dal puntg da vista administrativ è ella in post da servetsch dal departament da finanzas e militar.
-6 Il cussegl grond relascha disposiziuns pli detagliadas davart la controlla da finanzas en in'ordinaziun 6 .
+6 Il cussegl grond relascha disposiziuns pli detagliadas davart la controlla da finanzas en in'ordinaziun 20 .
 
 Art.
 
@@ -741,6 +808,7 @@ rentabilitad. La controlla succeda tenor ils princips da revisiun renconuschids 
 2 Ella controlla tut las finanzas dal chantun sin tut ils stgalims da l'execuziun. Latiers tutgan tranter auter las suandantas
 
 incumbensas:
+
 a)
 
 survegliar ils credits che ston vegnir administrads e controllads dals posts da servetsch;
@@ -763,26 +831,26 @@ Art.
 
 Disposiziuns executivas
 
-La regenza relascha las disposiziuns executivas 7 .
+La regenza relascha las disposiziuns executivas 21 .
 Art.
 
 45
 
 Aboliziun da relaschs
 
-Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart las finanzas dals 7 da zercladur 1998 8 .
+Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart las finanzas dals 7 da zercladur 1998 22 .
 Art.
 
 46
 
 Midada da relaschs
 
-La lescha davart il dretg da las auas dals 12 da mars 1995 9 vegn midada sco suonda:
-Art. 13 Participaziun dal chantun ad interpresas d'ovras electricas
+La lescha davart il dretg da las auas dals 12 da mars 199523 vegn midada sco suonda:
+Art. 13
+
+Participaziun dal chantun ad interpresas d'ovras electricas
+
 Davart la participaziun dal chantun ad interpresas d'implants electricas decida:
-
-Art.
-
 a)
 
 en cas da l'emprima participaziun: il cussegl grond. Questa decisiun è definitiva.
@@ -791,12 +859,27 @@ b)
 
 en cas da l'augment d'ina participaziun existenta: la regenza. Questa decisiun è definitiva.
 
+Art.
+1
+
 47
 
-Dretg transitori
+Dretg transitoric
 
-Ils transports da la facultad finanziala en la facultad administrativa, necessaris pervi da l'entrada en vigur da questa
-lescha, vegnan fatgs sur il quint da facultad senza in'ulteriura procedura da permissiun d'expensas.
+24 La gestiun publica ch'è orientada als resultats vegn introducida en etappas entaifer maximalmain tschintg onns
+
+suenter che questa revisiun è entrada en vigur. Ils departaments fixeschan, en tge etappa che tgenins da lur posts da
+servetsch fan la midada.
+2
+
+25 Fin a la midada resta valaivla per ils posts da servetsch pertutgads la lescha davart las finanzas en la versiun dals
+
+18 da zercladur 2004. Percunter èn valaivlas revisiuns che vegnan fatgas independentamain da la nova gestiun publica.
+3
+
+26 La dretgira chantunala e la dretgira administrativa introduceschan la nova gestiun publica tenor ils princips da
+
+GRiforma, e quai entaifer tschintg onns dapi che questa revisiun parziala è entrada en vigur.
 Art.
 
 48
@@ -804,10 +887,10 @@ Art.
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur da questa lescha. 10
+2 La regenza fixescha il termin da l'entrada en vigur da questa lescha. 27
 3 L'artitgel 10 alinea 2, l'artitgel 18 alinea 3, l'artitgel 20 alinea 1 ed alinea 2 litera i), l'artitgel 21 e l'artitgel 46 entran mo
 
-en vigur, sche la revisiun da l'artitgel 35 da la constituziun chantunala è vegnida approvada. 11
+en vigur, sche la revisiun da l'artitgel 35 da la constituziun chantunala è vegnida approvada. 28
 4 Sche la revisiun da l'artitgel 35 da la constituziun chantunala vegn refusada, restan l'artitgel 9 alinea 3, l'artitgel 18
 
 alinea 1 e l'artitgel 20 da la lescha davart las finanzas dals 7 da zercladur 1998 en vigur senza midadas.
@@ -822,32 +905,117 @@ PCG 2004/05, 137
 
 4
 
-versiun tenor l'art. 71 cifra 2 da la lescha dal persunal, DG 170.400; entrada en vigur il 1. da schaner 2007
+versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 5
 
-art. 16 cifra 4 CC, DG 110.100
+versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 6
 
-DG 710.300
+versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 7
 
-DG 710.110
+versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 8
 
-CUL 1998, 4099
+en il senn da l'art. 35b
 
 9
 
+versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+
+dals 16 d'avrigl 2007 per il 1. da matg 2007
+10
+
+versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+11
+
+integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+12
+
+versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+13
+
+versiun tenor l'art. 1 cifra 11 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4584; entrà en
+vigur il 1. d'avrigl 2007
+
+14
+
+art. 16 cifra 4 CC, DG 110.100
+
+15
+
+versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+16
+
+abolì tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+17
+
+integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+18
+
+integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+19
+
+integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+20
+
+DG 710.300
+
+21
+
+DG 710.110
+
+22
+
+CUL 1998, 4099
+
+23
+
 DG 810.100
 
-10
+24
+
+versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+25
+
+integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+26
+
+integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+27
 
 messa en vigur cun CR dals 14 da december 2004 per il 1. da schaner 2005
 
-11
+28
 
 la revisiun da l'art. 35 CC è vegnida acceptada cun il conclus dal pievel dals 26 da settember 2004
