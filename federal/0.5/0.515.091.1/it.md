@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Protocollo aggiuntivo del 13 ottobre 1995 alla Convenzione sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato. «Protocollo relativo alle armi laser accecanti» (Protocollo IV)"
 lang: "it"
-version: "2005-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20051014/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20051014-it-pdf-a.pdf"
+version: "2007-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20070402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20070402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 dicembre 19972
 Ratificato con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrato in vigore per la Svizzera il 24 settembre 1998
 
-(Stato 7 marzo 2006)
+(Stato 19 settembre 2007)
 
 Art. 1
 
@@ -87,7 +87,7 @@ Divieto o limitazione dell’impiego di talune armi classiche - Prot. aggiuntivo
 
 0.515.091.1
 
-Campo d'applicazione il 14 ottobre 2005
+Campo d’applicazione il 19 settembre 20075
 Stati partecipanti
 
 Ratifica
@@ -105,8 +105,10 @@ Brasile
 Bulgaria
 Burkina Faso
 Cambogia
+Camerun
 Canada*
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina
 Cipro
@@ -120,6 +122,7 @@ Estonia
 Filippine
 Finlandia
 Francia
+Georgia
 Germania*
 Giappone
 Grecia*
@@ -127,15 +130,6 @@ Guatemala
 Honduras
 India
 Irlanda*
-Israele*
-Italia*
-Lettonia
-Liberia
-Liechtenstein*
-Lituania
-Lussemburgo
-Maldive
-Mali
 
 28 agosto
 21 ottobre
@@ -150,8 +144,10 @@ Mali
 3 dicembre
 26 novembre
 25 marzo
+7 dicembre
 5 gennaio
 16 settembre
+10 agosto
 15 ottobre
 4 novembre
 22 luglio
@@ -165,6 +161,7 @@ Mali
 12 giugno
 11 gennaio
 30 giugno
+14 luglio
 27 giugno
 10 giugno
 5 agosto
@@ -172,15 +169,8 @@ Mali
 30 ottobre
 2 settembre
 27 marzo
-30 ottobre
-13 gennaio
-11 marzo
-16 settembre
-19 novembre
-3 giugno
-5 agosto
-7 settembre
-24 ottobre
+
+5
 
 Entrata in vigore
 
@@ -197,8 +187,10 @@ Entrata in vigore
 1998
 2003
 1997
+2006
 1998
 1997
+1998
 2003
 1998
 2003
@@ -212,6 +204,7 @@ Entrata in vigore
 1997
 1996
 1998
+2006
 1997
 1997
 1997
@@ -219,15 +212,6 @@ Entrata in vigore
 2003
 1999
 1997
-2000
-1999
-1998
-2005
-1997
-1998
-1999
-2000
-2001
 
 28 febbraio
 21 aprile
@@ -242,8 +226,10 @@ Entrata in vigore
 3 giugno
 26 maggio
 30 luglio
+7 giugno
 30 luglio
 30 luglio
+10 febbraio
 15 aprile
 4 maggio
 22 gennaio
@@ -257,6 +243,7 @@ Entrata in vigore
 30 luglio
 30 luglio
 30 dicembre
+14 gennaio
 30 luglio
 30 luglio
 30 luglio
@@ -264,15 +251,6 @@ Entrata in vigore
 30 aprile
 2 marzo
 30 luglio
-30 aprile
-13 luglio
-11 settembre
-16 marzo
-30 luglio
-3 dicembre
-5 febbraio
-7 marzo
-24 aprile
 
 2003
 1999
@@ -287,8 +265,10 @@ Entrata in vigore
 1999
 2004
 1998
+2007
 1998
 1998
+1999
 2004
 1999
 2004
@@ -302,6 +282,7 @@ Entrata in vigore
 1998
 1998
 1998
+2007
 1998
 1998
 1998
@@ -309,15 +290,10 @@ Entrata in vigore
 2004
 2000
 1998
-2001
-1999
-1998
-2006
-1998
-1998
-2000
-2001
-2002
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 3
 
 0.515.091.1
@@ -328,29 +304,39 @@ Stati partecipanti
 
 Ratifica
 
+Israele*
+Italia*
+Lettonia
+Liberia
+Liechtenstein*
+Lituania
+Lussemburgo
+Macedonia
+Maldive
+Mali
 Malta
 Marocco
 Maurizio
 Messico
 Moldova
 Mongolia
+Montenegro
 Nauru
 Nicaragua
 Norvegia
 Nuova Zelanda
-Paesi Bassi*
+Paesi Bassia *
 Pakistan
 Panama
 Perù
 Polonia*
 Portogallo
 Regno Unito*
-Repubblica Ceca
 Romania
 Russia
 Santa Sede
 Seicelle
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Slovacchia
 Slovenia
@@ -360,18 +346,25 @@ Sudafrica*
 Svezia*
 Svizzera*
 Tagikistan
-Turchia
-Ucraina
-Ungheria
-Uruguay
-Uzbekistan
+Tunisia
 
+30 ottobre
+13 gennaio
+11 marzo
+16 settembre
+19 novembre
+3 giugno
+5 agosto
+19 marzo
+7 settembre
+24 ottobre
 24 settembre
 19 marzo
 24 dicembre
 10 marzo
 8 settembre
 6 aprile
+23 ottobre
 12 novembre
 5 dicembre
 20 aprile
@@ -383,7 +376,6 @@ Uzbekistan
 23 settembre
 12 novembre
 11 febbraio
-10 agosto
 25 agosto
 9 settembre
 22 luglio
@@ -398,62 +390,73 @@ Uzbekistan
 15 gennaio
 24 marzo
 12 ottobre
-2 marzo
-28 maggio
-30 gennaio
-18 settembre
-29 settembre
-
-*
+23 marzo
 
 4
 
 Entrata in vigore
 
-2004
-2002
-2002
-1998
 2000
 1999
-2001
-2000
 1998
-1998
-1999
-2000
-1997
-1997
-2004
-2001
-1999
-1998
-2003
-1999
-1997
-2000
-2003
-2004
-1999
-2002
-1998
-2004
-1998
-1997
-1998
-1999
 2005
-2003
+1997
 1998
+1999
+2007
+2000
+2001
+2004
+2002
+2002
+1998
+2000
+1999
+2006 S
+2001
+2000
+1998
+1998
+1999
+2000
+1997
+1997
+2004
+2001
+1999
+2003
+1999
+1997
+2000
+2003
+2004
+1999
+2002
+1998
+2004
 1998
 1997
+1998
+1999
+2006
 
+30 aprile
+13 luglio
+11 settembre
+16 marzo
+30 luglio
+3 dicembre
+5 febbraio
+19 settembre
+7 marzo
+24 aprile
 24 marzo
 19 settembre
 24 giugno
 10 settembre
 8 marzo
 6 ottobre
+3 giugno
 12 maggio
 5 giugno
 20 ottobre
@@ -465,7 +468,6 @@ Entrata in vigore
 23 marzo
 12 maggio
 11 agosto
-10 febbraio
 25 febbraio
 9 marzo
 30 luglio
@@ -480,44 +482,90 @@ Entrata in vigore
 30 luglio
 24 settembre
 12 aprile
+23 settembre
+
+2001
+1999
+1998
+2006
+1998
+1998
+2000
+2007
+2001
+2002
+2005
+2002
+2003
+1998
+2001
+1999
+2006
+2002
+2001
+1998
+1998
+1999
+2001
+1998
+1998
+2005
+2002
+1999
+2004
+2000
+1998
+2000
+2004
+2005
+2000
+2003
+1998
+2005
+1998
+1998
+1998
+2000
+2006
+
+Divieto o limitazione dell’impiego di talune armi classiche - Prot. aggiuntivo
+
+Stati partecipanti
+
+Ratifica
+
+Turchia
+Ucraina
+Ungheria
+Uruguay
+Uzbekistan
+
+2 marzo
+28 maggio
+30 gennaio
+18 settembre
+29 settembre
+
+*
+
+a
+
+0.515.091.1
+
+Entrata in vigore
+
+2005
+2003
+1998
+1998
+1997
+
 2 settembre
 28 novembre
 30 luglio
 18 marzo
 30 luglio
 
-2005
-2002
-2003
-1998
-2001
-1999
-2002
-2001
-1998
-1998
-1999
-2001
-1998
-1998
-2005
-2002
-1999
-1999
-2004
-2000
-1998
-2000
-2004
-2005
-2000
-2003
-1998
-2005
-1998
-1998
-1998
-2000
 2005
 2003
 1998
@@ -528,18 +576,15 @@ Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
 nella RU. I testi francese e inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Al Regno in Europa.
 
-Divieto o limitazione dell’impiego di talune armi classiche - Prot. aggiuntivo
-
-0.515.091.1
-
-Dichiarazione svizzera5
+Dichiarazione svizzera6
 La Svizzera dichiara che le disposizioni del Protocollo IV relativo alle armi laser
 accecanti devono essere applicate in ogni circostanza.
 
-5
+6
 
-Art. 2 cpv. 1 del DF del 8 dic. 1997 (RU 2003 4085)
+Art. 2 cpv. 1 del DF del 8 dic. 1997 (RU 2003 4085).
 
 5
 

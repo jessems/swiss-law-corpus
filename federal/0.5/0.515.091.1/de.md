@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Zusatzprotokoll vom 13. Oktober 1995 zu dem Übereinkommen über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können. Protokoll über blindmachende Laserwaffen (Protokoll IV)"
 lang: "de"
-version: "2005-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20051014/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20051014-de-pdf-a.pdf"
+version: "2007-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20070402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20070402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Dezember 19972
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 24. September 1998
 
-(Stand am 7. März 2006)
+(Stand am 19. September 2007)
 
 Art. 1
 
@@ -81,7 +81,7 @@ SR 0.515.091
 
 Blindmachende Laserwaffen – Zusatzprot.
 
-Geltungsbereich am 14. Oktober 2005
+Geltungsbereich am 19. September 20075
 Vertragsstaaten
 
 Ratifikation
@@ -109,6 +109,7 @@ El Salvador
 Estland
 Finnland
 Frankreich
+Georgien
 Griechenland*
 Guatemala
 Heiliger Stuhl
@@ -119,6 +120,7 @@ Israel*
 Italien*
 Japan
 Kambodscha
+Kamerun
 Kanada*
 Kap Verde
 Kolumbien
@@ -127,11 +129,6 @@ Lettland
 Liberia
 Liechtenstein*
 Litauen
-Luxemburg
-Malediven
-Mali
-Malta
-Marokko
 
 28. August
 2002
@@ -167,6 +164,8 @@ Marokko
 1996
 30. Juni
 1998
+14. Juli
+2006
 5. August
 1997
 30. August
@@ -186,6 +185,7 @@ Marokko
 1997
 25. März
 1997
+7. Dezember 2006
 5. Januar
 1998
 16. September 1997
@@ -199,14 +199,6 @@ Marokko
 19. November 1997
 3. Juni
 1998
-5. August
-1999
-7. September 2000
-24. Oktober
-2001
-24. September 2004
-19. März
-2002
 
 28. Februar
 2003
@@ -248,6 +240,8 @@ Marokko
 30. Juli
 1998
 30. Dezember 1998
+14. Januar
+2007
 30. Juli
 1998
 28. Februar
@@ -268,6 +262,8 @@ Marokko
 1998
 30. Juli
 1998
+7. Juni
+2007
 30. Juli
 1998
 30. Juli
@@ -281,15 +277,12 @@ Marokko
 30. Juli
 1998
 3. Dezember 1998
-5. Februar
-2000
-7. März
-2001
-24. April
-2002
-24. März
-2005
-19. September 2002
+
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 3
 
 0.515.091.1
@@ -302,14 +295,21 @@ Ratifikation
 
 Inkrafttreten
 
+Luxemburg
+Malediven
+Mali
+Malta
+Marokko
 Mauritius
+Mazedonien
 Mexiko
 Moldau
 Mongolei
+Montenegro
 Nauru
 Neuseeland
 Nicaragua
-Niederlande*
+Niederlandea*
 Norwegen
 Österreich*
 Pakistan
@@ -322,7 +322,7 @@ Rumänien
 Russland
 Schweden*
 Schweiz*
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Slowakei
@@ -332,20 +332,31 @@ Sri Lanka
 Südafrika*
 Tadschikistan
 Tschechische Republik
+Tunesien
 Türkei
 Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Vereinigtes Königreich*
-Zypern
 
+5. August
+1999
+7. September 2000
+24. Oktober
+2001
+24. September 2004
+19. März
+2002
 24. Dezember 2002
+19. März
+2007
 10. März
 1998
 8. September 2000
 6. April
 1999
+23. Oktober
+2006 N
 12. November 2001
 8. Januar
 1998
@@ -388,6 +399,8 @@ Zypern
 1999
 10. August
 1998
+23. März
+2006
 2. März
 2005
 28. Mai
@@ -396,18 +409,26 @@ Zypern
 1998
 18. September 1998
 29. September 1997
-11. Februar
-1999
-22. Juli
-2003
 
+5. Februar
+2000
+7. März
+2001
+24. April
+2002
+24. März
+2005
+19. September 2002
 24. Juni
 2003
+19. September 2007
 10. September 1998
 8. März
 2001
 6. Oktober
 1999
+3. Juni
+2006
 12. Mai
 2002
 30. Juli
@@ -456,6 +477,7 @@ Zypern
 2000
 10. Februar
 1999
+23. September 2006
 2. September 2005
 28. November 2003
 30. Juli
@@ -464,30 +486,49 @@ Zypern
 1999
 30. Juli
 1998
-11. August
-1999
-22. Januar
-2004
-
-*
 
 4
 
+0.515.091.1
+
+Blindmachende Laserwaffen – Zusatzprot.
+
+Vertragsstaaten
+
+Ratifikation
+
+Vereinigtes Königreich*
+Zypern
+
+11. Februar
+22. Juli
+
+*
+a
+
+Inkrafttreten
+
+1999
+2003
+
+11. August
+22. Januar
+
+1999
+2004
+
 Vorbehalte und Erklärungen.
+Für das Königreich in Europa.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
 der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
-Blindmachende Laserwaffen – Zusatzprot.
-
-0.515.091.1
-
-Schweizerische Erklärung5
+Schweizerische Erklärung6
 Die Schweiz erklärt, dass sie das Protokoll IV über blindmachende Laserwaffen
 jederzeit anwenden wird.
 
-5
+6
 
 Art. 2 Abs. 1 des BB vom 8. Dez. 1997 (AS 2003 4085)
 
