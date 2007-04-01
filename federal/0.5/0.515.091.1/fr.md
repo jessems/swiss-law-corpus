@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Protocole additionnel du 13 octobre 1995 à la Convention sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination. Protocole relatif aux armes à laser aveuglantes (Protocole IV)"
 lang: "fr"
-version: "2005-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20051014/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20051014-fr-pdf-a.pdf"
+version: "2007-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20070402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20070402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19971
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entré en vigueur pour la Suisse le 24 septembre 1998
 
-(Etat le 7 mars 2006)
+(Etat le 19 septembre 2007)
 
 Art. 1
 
@@ -82,10 +82,12 @@ Interdiction ou limitation de l’emploi de certaines armes classiques - Prot. a
 
 0.515.091.1
 
-Champ d'application le 14 octobre 2005
+Champ d'application le 19 septembre 20074
 Etats parties
 
 Ratification
+Déclaration de
+succession (S)
 
 Afrique du Sud*
 Albanie
@@ -102,6 +104,7 @@ Brésil
 Bulgarie
 Burkina Faso
 Cambodge
+Cameroun
 Canada*
 Cap-Vert
 Chili
@@ -117,6 +120,7 @@ Espagne
 Estonie
 Finlande
 France
+Géorgie
 Grèce*
 Guatemala
 Honduras
@@ -124,13 +128,6 @@ Hongrie
 Inde
 Irlande*
 Israël*
-Italie*
-Japon
-Lettonie
-Libéria
-Liechtenstein*
-Lituanie
-Luxembourg
 
 26 juin
 28 août
@@ -147,6 +144,7 @@ Luxembourg
 3 décembre
 26 novembre
 25 mars
+7 décembre
 5 janvier
 16 septembre
 15 octobre
@@ -162,6 +160,7 @@ Luxembourg
 20 avril
 11 janvier
 30 juin
+14 juillet
 5 août
 30 août
 30 octobre
@@ -169,13 +168,8 @@ Luxembourg
 2 septembre
 27 mars
 30 octobre
-13 janvier
-10 juin
-11 mars
-16 septembre
-19 novembre
-3 juin
-5 août
+
+4
 
 Entrée en vigueur
 
@@ -194,6 +188,7 @@ Entrée en vigueur
 1998
 2003
 1997
+2006
 1998
 1997
 2003
@@ -209,6 +204,7 @@ Entrée en vigueur
 2000
 1996
 1998
+2006
 1997
 2002
 2003
@@ -216,13 +212,6 @@ Entrée en vigueur
 1999
 1997
 2000
-1999
-1997
-1998
-2005
-1997
-1998
-1999
 
 26 décembre
 28 février
@@ -239,6 +228,7 @@ Entrée en vigueur
 3 juin
 26 mai
 30 juillet
+7 juin
 30 juillet
 30 juillet
 15 avril
@@ -254,6 +244,7 @@ Entrée en vigueur
 20 octobre
 30 juillet
 30 décembre
+14 janvier
 30 juillet
 28 février
 30 avril
@@ -261,13 +252,6 @@ Entrée en vigueur
 2 mars
 30 juillet
 30 avril
-13 juillet
-30 juillet
-11 septembre
-16 mars
-30 juillet
-3 décembre
-5 février
 
 1998
 2003
@@ -284,6 +268,7 @@ Entrée en vigueur
 1999
 2004
 1998
+2007
 1998
 1998
 2004
@@ -299,6 +284,7 @@ Entrée en vigueur
 2000
 1998
 1998
+2007
 1998
 2003
 2004
@@ -306,13 +292,10 @@ Entrée en vigueur
 2000
 1998
 2001
-1999
-1998
-1998
-2006
-1998
-1998
-2000
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 3
 
 0.515.091.1
@@ -322,7 +305,17 @@ Prévention de la guerre
 Etats parties
 
 Ratification
+Déclaration de
+succession (S)
 
+Italie*
+Japon
+Lettonie
+Libéria
+Liechtenstein*
+Lituanie
+Luxembourg
+Macédoine
 Maldives
 Mali
 Malte
@@ -331,6 +324,7 @@ Maurice
 Mexique
 Moldova
 Mongolie
+Monténégro
 Nauru
 Nicaragua
 Norvège
@@ -338,7 +332,7 @@ Nouvelle-Zélande
 Ouzbékistan
 Pakistan
 Panama
-Pays-Bas*
+Pays-Bas* a
 Pérou
 Philippines
 Pologne*
@@ -348,7 +342,7 @@ Roumanie
 Royaume-Uni*
 Russie
 Saint-Siège
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
@@ -357,10 +351,16 @@ Sri Lanka
 Suède*
 Suisse*
 Tadjikistan
-Turquie
-Ukraine
-Uruguay
+Tunisie
 
+13 janvier
+10 juin
+11 mars
+16 septembre
+19 novembre
+3 juin
+5 août
+19 mars
 7 septembre
 24 octobre
 24 septembre
@@ -369,6 +369,7 @@ Uruguay
 10 mars
 8 septembre
 6 avril
+23 octobre
 12 novembre
 5 décembre
 20 avril
@@ -395,54 +396,65 @@ Uruguay
 15 janvier
 24 mars
 12 octobre
-2 mars
-28 mai
-18 septembre
-
-*
+23 mars
 
 4
 
 Entrée en vigueur
 
-2000
-2001
-2004
-2002
-2002
-1998
-2000
 1999
-2001
-2000
-1998
-1998
-1997
-2000
-1997
-1999
-1997
-1997
-2004
-2001
-1998
-2003
-1999
-1999
-1997
-2003
-2000
-2004
-1999
-2002
-2004
 1997
 1998
-1999
 2005
-2003
+1997
 1998
+1999
+2007
+2000
+2001
+2004
+2002
+2002
+1998
+2000
+1999
+2006 S
+2001
+2000
+1998
+1998
+1997
+2000
+1997
+1999
+1997
+1997
+2004
+2001
+1998
+2003
+1999
+1999
+1997
+2003
+2000
+2004
+1999
+2002
+2004
+1997
+1998
+1999
+2006
 
+13 juillet
+30 juillet
+11 septembre
+16 mars
+30 juillet
+3 décembre
+5 février
+19 septembre
 7 mars
 24 avril
 24 mars
@@ -451,6 +463,7 @@ Entrée en vigueur
 10 septembre
 8 mars
 6 octobre
+3 juin
 12 mai
 5 juin
 20 octobre
@@ -477,10 +490,16 @@ Entrée en vigueur
 30 juillet
 24 septembre
 12 avril
-2 septembre
-28 novembre
-18 mars
+23 septembre
 
+1999
+1998
+1998
+2006
+1998
+1998
+2000
+2007
 2001
 2002
 2005
@@ -489,6 +508,7 @@ Entrée en vigueur
 1998
 2001
 1999
+2006
 2002
 2001
 1998
@@ -515,25 +535,51 @@ Entrée en vigueur
 1998
 1998
 2000
+2006
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Prot. add.
+
+0.515.091.1
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Turquie
+Ukraine
+Uruguay
+
+2 mars
 2005
+28 mai
 2003
+18 septembre 1998
+
+2 septembre 2005
+28 novembre 2003
+18 mars
 1999
+
+*
+
+a
 
 Réserves et déclarations
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
 
-Interdiction ou limitation de l’emploi de certaines armes classiques - Prot. add.
-
-0.515.091.1
-
-Déclaration suisse4
+Déclaration suisse5
 La Suisse déclare que les dispositions du protocole IV relatif aux armes à laser
 aveuglantes doivent être applicable en toutes circonstances.
 
-4
+5
 
 Art. 2 al. 1 de l’AF du 8 déc. 1997 (RO 2003 4085).
 
