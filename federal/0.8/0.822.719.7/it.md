@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Convenzione n. 87 del 9 luglio 1948 concernente la libertà sindacale e la protezione del diritto sindacale"
 lang: "it"
-version: "2004-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20041105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20041105-it-pdf-a.pdf"
+version: "2007-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20070404/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20070404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 26 novembre 19742
 Ratificata dalla Svizzera con strumento depositato il 25 marzo 1975
 Entrata in vigore per la Svizzera il 25 marzo 1976
 
-(Stato 12 aprile 2005)
+(Stato 6 settembre 2007)
 
 La Conferenza internazionale dell’Organizzazione internazionale del Lavoro,
 convocata a San Francisco dal Consiglio d’amministrazione dell’Ufficio internazionale del lavoro, e riunitasi il 17 giugno 1948 nella sua trentunesima sessione;
@@ -285,7 +285,7 @@ fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 5 novembre 2004
+Campo d’applicazione il 6 settembre 2007
 Stati partecipanti
 
 Ratifica
@@ -297,6 +297,7 @@ Algeria
 Angola
 Antigua e Barbuda
 Argentina
+Armenia
 Australia
 Isola di Norfolk
 Austria
@@ -318,6 +319,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
@@ -328,7 +330,7 @@ Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 
@@ -337,6 +339,7 @@ Cuba
 13 giugno
 2 febbraio
 18 gennaio
+2 gennaio
 28 febbraio
 15 giugno
 18 ottobre
@@ -358,6 +361,7 @@ Cuba
 3 settembre
 23 marzo
 1° febbraio
+1° gennaio
 10 novembre
 1° febbraio
 
@@ -366,6 +370,7 @@ Cuba
 2001
 1983 S
 1960
+2006
 1973
 1973
 1950
@@ -387,6 +392,7 @@ Cuba
 1962 S
 1972
 1999
+1993 S
 1960 S
 1999
 
@@ -395,6 +401,7 @@ Cuba
 13 giugno
 2 febbraio
 18 gennaio
+2 gennaio
 28 febbraio
 28 febbraio
 18 ottobre
@@ -416,6 +423,7 @@ Cuba
 3 settembre
 23 marzo
 1° febbraio
+1° gennaio
 10 novembre
 1° febbraio
 
@@ -424,6 +432,7 @@ Cuba
 2002
 1983
 1961
+2007
 1974
 1974
 1951
@@ -445,6 +454,7 @@ Cuba
 1962
 1973
 2000
+1993
 1960
 2000
 
@@ -512,8 +522,10 @@ Danimarca
 Groenlandia
 Isole Faeröer
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
+El Salvador
 Eritrea
 Estonia
 Etiopia
@@ -554,8 +566,10 @@ Islanda
 31 maggio
 28 settembre
 28 febbraio
+5 dicembre
 29 maggio
 6 novembre
+6 settembre
 22 febbraio
 22 marzo
 4 giugno
@@ -575,8 +589,10 @@ Islanda
 1954
 1960
 1983 S
+1956
 1967
 1957
+2006
 2000
 1994
 1963
@@ -596,8 +612,10 @@ Islanda
 31 maggio
 28 settembre
 28 febbraio
+5 dicembre
 29 maggio
 6 novembre
+6 settembre
 22 febbraio
 22 marzo
 4 giugno
@@ -617,8 +635,10 @@ Islanda
 1954
 1960
 1983
+1957
 1968
 1958
+2007
 2001
 1995
 1964
@@ -750,9 +770,11 @@ Malawi
 Mali
 Malta
 Mauritania
+Maurizio
 Messico
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -805,11 +827,15 @@ Isola di Man
 20 giugno
 1961 S
 1° aprile
+2005
+1° aprile
 1950
 12 agosto
 1996
 3 giugno
 1969
+3 giugno
+2006 S
 23 dicembre 1996
 4 marzo
 1955
@@ -882,11 +908,15 @@ Isola di Man
 20 giugno
 1961
 1° aprile
+2006
+1° aprile
 1951
 12 agosto
 1997
 3 giugno
 1970
+3 giugno
+2006
 23 dicembre 1997
 4 marzo
 1956
@@ -946,10 +976,8 @@ Isole Falkland
 Isole Vergini britanniche
 Jersey
 Montserrat
-Sant'Elena*
+Sant’Elena*
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -960,7 +988,7 @@ San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Siria
 Slovacchia
@@ -980,8 +1008,12 @@ Tunisia
 Turchia
 Turkmenistan
 Ucraina
+Uganda
 Ungheria
 Uruguay
+Vanuatu
+Venezuela
+Yemen
 
 27 giugno
 5 luglio
@@ -990,8 +1022,6 @@ Uruguay
 26 novembre
 26 maggio
 27 ottobre
-1° gennaio
-5 dicembre
 28 maggio
 8 novembre
 10 agosto
@@ -1022,8 +1052,12 @@ Uruguay
 12 luglio
 15 maggio
 14 settembre
+2 giugno
 6 giugno
 18 marzo
+28 agosto
+20 settembre
+29 luglio
 
 Entrata in vigore
 
@@ -1034,8 +1068,6 @@ Entrata in vigore
 1962
 1966
 1960 S
-1993 S
-1956
 1957
 1988
 1956
@@ -1066,8 +1098,12 @@ Entrata in vigore
 1993
 1997
 1956
+2006
 1957
 1954
+2006
+1982
+1976
 
 4 luglio
 5 luglio
@@ -1076,8 +1112,6 @@ Entrata in vigore
 26 novembre
 26 maggio
 27 ottobre
-1° gennaio
-5 dicembre
 28 maggio
 8 novembre
 10 agosto
@@ -1108,8 +1142,12 @@ Entrata in vigore
 12 luglio
 15 maggio
 14 settembre
+2 giugno
 6 giugno
 18 marzo
+28 agosto
+20 settembre
+29 luglio
 
 1950
 1962
@@ -1118,8 +1156,6 @@ Entrata in vigore
 1962
 1966
 1960
-1993
-1957
 1958
 1989
 1957
@@ -1150,9 +1186,12 @@ Entrata in vigore
 1994
 1998
 1957
+2007
 1958
 1955
-
+2007
+1983
+1977
 11
 
 0.822.719.7
@@ -1165,30 +1204,20 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Venezuela
-Yemen
 Zambia
 Zimbabwe
 
-20 settembre
-29 luglio
 2 settembre
 9 aprile
 
 Entrata in vigore
 
-1982
-1976
 1996
 2003
 
-20 settembre
-29 luglio
 2 settembre
 9 aprile
 
-1983
-1977
 1997
 2004
 
@@ -1199,7 +1228,7 @@ dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile anche alla R
 Kong dal 1° lug. 1997.
 b Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
 l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno.
-c La ratificazione non si applica nell'Irlanda del nord.
+c La ratificazione non si applica nell’Irlanda del nord.
 *
 a
 
