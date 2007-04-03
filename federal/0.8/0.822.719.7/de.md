@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Übereinkommen Nr. 87 vom 9. Juli 1948 über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes"
 lang: "de"
-version: "2004-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20041105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20041105-de-pdf-a.pdf"
+version: "2007-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20070404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20070404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,10 @@ Von der Bundesversammlung genehmigt am 26. November 19742
 Schweizerische Ratifikationsurkunde hinterlegt am 25. März 1975
 In Kraft getreten für die Schweiz am 25. März 1976
 
-(Stand am 12. April 2005)
+(Stand am 6. September 2007)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
-die vom Verwaltungsrate des Internationalen Arbeitsamtes nach San Francisco
-einberufen wurde und am 17. Juni 1948 zu ihrer einunddreissigsten Tagung zusammengetreten ist,
+die vom Verwaltungsrate des Internationalen Arbeitsamtes nach San Francisco einberufen wurde und am 17. Juni 1948 zu ihrer einunddreissigsten Tagung zusammengetreten ist,
 hat beschlossen, verschiedene Anträge betreffend die Vereinigungsfreiheit und den
 Schutz des Vereinigungsrechtes, eine Frage, die den siebenten Gegenstand ihrer
 Tagesordnung bildet, in der Form eines Übereinkommens anzunehmen.
@@ -99,8 +98,7 @@ dieses Übereinkommen zuerkannten Rechte an die Gesetze zu halten.
 Gesetzgebung noch durch die Art ihrer Anwendung geschmälert werden.
 Art. 9
 1. Die Gesetzgebung bestimmt, inwieweit die in diesem Übereinkommen vorgesehenen Rechte auf das Heer und die Polizei Anwendung finden.
-2. Die Ratifikation dieses Übereinkommens durch ein Mitglied lässt bereits bestehende Gesetze, Entscheidungen, Gewohnheiten oder Vereinbarungen, die den
-Angehörigen des Heeres und der Polizei irgendwelche in diesem Übereinkommen
+2. Die Ratifikation dieses Übereinkommens durch ein Mitglied lässt bereits bestehende Gesetze, Entscheidungen, Gewohnheiten oder Vereinbarungen, die den Angehörigen des Heeres und der Polizei irgendwelche in diesem Übereinkommen
 vorgesehene Rechte einräumen, gemäss dem Grundsatz des Artikels 19 Absatz 8 der
 Verfassung der Internationalen Arbeitsorganisation3 unberührt.
 Art. 10
@@ -174,9 +172,7 @@ unterstelltes Gebiet,
 
 b)
 
-von jeder nach der Charta der Vereinten Nationen5 oder auf Grund einer
-anderen Bestimmung für die Verwaltung eines Gebietes verantwortlichen
-internationalen Behörde, und zwar für das betreffende Gebiet.
+von jeder nach der Charta der Vereinten Nationen5 oder auf Grund einer anderen Bestimmung für die Verwaltung eines Gebietes verantwortlichen internationalen Behörde, und zwar für das betreffende Gebiet.
 
 3. In den dem Generaldirektor des Internationalen Arbeitsamtes nach den vorstehenden Absätzen dieses Artikels übermittelten Erklärungen ist anzugeben, ob das
 Übereinkommen in dem betreffenden Gebiete mit oder ohne Abweichungen durch5
@@ -282,7 +278,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich des Übereinkommens am 5. November 2004
+Geltungsbereich des Übereinkommens am 6. September 20077
 Vertragsstaaten
 
 Ratifikation
@@ -295,6 +291,7 @@ Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
+Armenien
 Aserbaidschan
 Äthiopien
 Australien
@@ -316,7 +313,7 @@ Chile
 China
 Hongkonga
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Färöer
 Grönland
@@ -325,12 +322,8 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
+El Salvador
 Eritrea
-Estland
-Fidschi
-Finnland
-Frankreich
-Französisch Guyana
 
 6. November
 3. Juni
@@ -339,6 +332,7 @@ Französisch Guyana
 2. Februar
 13. August
 18. Januar
+2. Januar
 19. Mai
 4. Juni
 28. Februar
@@ -365,6 +359,7 @@ Französisch Guyana
 1983 N
 2001
 1960
+2006
 1992 N
 1963
 1973
@@ -391,6 +386,7 @@ Französisch Guyana
 2. Februar
 13. August
 18. Januar
+2. Januar
 19. Mai
 4. Juni
 28. Februar
@@ -417,6 +413,7 @@ Französisch Guyana
 1983
 2002
 1961
+2007
 1992
 1964
 1974
@@ -447,12 +444,8 @@ Französisch Guyana
 5. Dezember
 3. August
 29. Mai
+6. September
 22. Februar
-22. März
-17. April
-20. Januar
-28. Juni
-27. April
 
 1997
 1960
@@ -465,12 +458,8 @@ Französisch Guyana
 1956
 1978 N
 1967
+2006
 2000
-1994
-2002
-1950
-1951
-1955
 
 1. Juli
 2. Juni
@@ -483,12 +472,8 @@ Französisch Guyana
 5. Dezember
 3. August
 29. Mai
+6. September
 22. Februar
-22. März
-17. April
-20. Januar
-28. Juni
-27. April
 
 1997
 1961
@@ -501,16 +486,17 @@ Französisch Guyana
 1957
 1978
 1968
+2007
 2001
-1995
-2003
-1951
-1952
-1955
+
+7
 
 8
 
-In-Kraft-Treten
+Inkrafttreten
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.822.719.7
 
@@ -521,102 +507,120 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Estland
+Fidschi
+Finnland
+Frankreich
+Französisch Guyana
 Französisch Polynesien
-19. März
-Französische Süd- und Antarktisgebiete
-13. März
+Französische Süd- und
+Antarktisgebiete
 Guadeloupe
-27. April
 Martinique
-27. April
 Neukaledonien
-19. März
 Réunion
-27. April
 St. Pierre und Miquelon
-19. März
 Gabun
-14. Oktober
 Gambia
-4. September
 Georgien
-3. August
 Ghana
-2. Juni
 Grenada
-25. Oktober
 Griechenland
-30. März
 Guatemala
-13. Februar
 Guinea
-21. Januar
 Guyana
-25. September
 Haiti
-5. Juni
 Honduras
-27. Juni
 Indonesien
-9. Juni
 Irland
-4. Juni
 Island
-19. August
 Israel
-28. Januar
 Italien
-13. Mai
 Jamaika
-26. Dezember
 Japan
-14. Juni
 Jemen
-29. Juli
 Kambodscha
-23. August
 Kamerun
-3. September
 Kanada
-23. März
 Kap Verde
-1. Februar
 Kasachstan
-13. Dezember
 Kirgisistan
-31. März
 Kiribati
-3. Februar
 Kolumbien
-16. November
 Komoren
-23. Oktober
 Kongo (Brazzaville)
-10. November
 Kongo (Kinshasa)
-20. Juni
 Kroatien
-8. Oktober
 Kuba
-25. Juni
-Kuwait
-21. September
-Lesotho*
-31. Oktober
-Lettland
-27. Januar
-Liberia
-25. Mai
-Libyen
-4. Oktober
 
-In-Kraft-Treten
-
-1954
-
+22. März
+17. April
+20. Januar
+28. Juni
+27. April
 19. März
 
+1994
+2002
+1950
+1951
+1955
 1954
+
+22. März
+17. April
+20. Januar
+28. Juni
+27. April
+19. März
+
+1995
+2003
+1951
+1952
+1955
+1954
+
+13. März
+27. April
+27. April
+19. März
+27. April
+19. März
+14. Oktober
+4. September
+3. August
+2. Juni
+25. Oktober
+30. März
+13. Februar
+21. Januar
+25. September
+5. Juni
+27. Juni
+9. Juni
+4. Juni
+19. August
+28. Januar
+13. Mai
+26. Dezember
+14. Juni
+29. Juli
+23. August
+3. September
+23. März
+1. Februar
+13. Dezember
+31. März
+3. Februar
+16. November
+23. Oktober
+10. November
+20. Juni
+8. Oktober
+25. Juni
 
 1990
 1955
@@ -656,11 +660,6 @@ In-Kraft-Treten
 2001
 1991 N
 1952
-1961
-1966 N
-1992
-1962
-2000
 
 13. März
 27. April
@@ -700,11 +699,6 @@ In-Kraft-Treten
 20. Juni
 8. Oktober
 25. Juni
-21. September
-31. Oktober
-27. Januar
-25. Mai
-4. Oktober
 
 1990
 1955
@@ -744,11 +738,6 @@ In-Kraft-Treten
 2002
 1991
 1953
-1962
-1966
-1993
-1963
-2001
 9
 
 0.822.719.7
@@ -760,6 +749,11 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Kuwait
+Lesotho*
+Lettland
+Liberia
+Libyen
 Litauen
 Luxemburg
 Madagaskar
@@ -767,10 +761,12 @@ Malawi
 Mali
 Malta
 Mauretanien
+Mauritius
 Mazedonien
 Mexiko
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -798,14 +794,12 @@ San Marino
 São Tomé und Príncipe
 Schweden
 Schweiz
-Senegal
-Serbien und Montenegro
-Seychellen
-Sierra Leone
-Simbabwe
-Slowakei
-Slowenien
 
+21. September
+31. Oktober
+27. Januar
+25. Mai
+4. Oktober
 26. September
 3. März
 1. November
@@ -813,9 +807,11 @@ Slowenien
 22. September
 4. Januar
 20. Juni
+1. April
 17. November
 1. April
 12. August
+3. Juni
 3. Juni
 23. Dezember
 4. März
@@ -844,18 +840,16 @@ Slowenien
 17. Juni
 25. November
 25. März
-4. November
-24. November
-6. Februar
-15. Juni
-9. April
-1. Januar
-29. Mai
 
 10
 
-In-Kraft-Treten
+Inkrafttreten
 
+1961
+1966 N
+1992
+1962
+2000
 1994
 1958
 1960 N
@@ -863,10 +857,12 @@ In-Kraft-Treten
 1960 N
 1965
 1961 N
+2005
 1991 N
 1950
 1996
 1969
+2006 N
 1996
 1955
 1995
@@ -894,14 +890,12 @@ In-Kraft-Treten
 1992
 1949
 1975
-1960 N
-2000 N
-1978 N
-1961
-2003
-1993 N
-1992 N
 
+21. September
+31. Oktober
+27. Januar
+25. Mai
+4. Oktober
 26. September
 3. März
 1. November
@@ -909,9 +903,11 @@ In-Kraft-Treten
 22. September
 4. Januar
 20. Juni
+1. April
 17. November
 1. April
 12. August
+3. Juni
 3. Juni
 23. Dezember
 4. März
@@ -940,14 +936,12 @@ In-Kraft-Treten
 17. Juni
 25. November
 25. März
-4. November
-23. Juli
-6. Februar
-15. Juni
-9. April
-1. Januar
-29. Mai
 
+1962
+1966
+1993
+1963
+2001
 1995
 1959
 1960
@@ -955,10 +949,12 @@ In-Kraft-Treten
 1960
 1966
 1961
+2006
 1991
 1951
 1997
 1970
+2006
 1997
 1956
 1996
@@ -986,13 +982,8 @@ In-Kraft-Treten
 1993
 1950
 1976
-1960
-1959
-1978
-1962
-2004
-1993
-1992
+
+0.822.719.7
 
 Vereinigungsfreiheit und Schutz des Vereinigungsrechtes
 
@@ -1001,6 +992,20 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Senegal
+4. November
+Serbien
+24. November
+Seychellen
+6. Februar
+Sierra Leone
+15. Juni
+Simbabwe
+9. April
+Slowakei
+1. Januar
+Slowenien
+29. Mai
 Spanien
 20. April
 Sri Lanka
@@ -1036,15 +1041,19 @@ Türkei
 12. Juli
 Turkmenistan
 15. Mai
+Uganda
+2. Juni
 Ukraine
 14. September
 Ungarn
 6. Juni
 Uruguay
 18. März
+Vanuatu
+28. August
 Venezuela
 20. September
-Vereinigtes Königreich c
+Vereinigtes Königreichc *
 27. Juni
 Bermudas
 10. Januar
@@ -1065,19 +1074,16 @@ Montserrat
 St. Helena*
 26. Mai
 Zentralafrikanische Republik 27. Oktober
-Zypern
-24. Mai
-*
-a
 
-b
+Inkrafttreten
 
-c
-
-0.822.719.7
-
-In-Kraft-Treten
-
+1960 N
+2000 N
+1978 N
+1961
+2003
+1993 N
+1992 N
 1977
 1995
 2000
@@ -1096,9 +1102,11 @@ In-Kraft-Treten
 1957
 1993
 1997
+2006
 1956
 1957
 1954
+2006
 1982
 1949
 1962
@@ -1111,8 +1119,14 @@ In-Kraft-Treten
 1962
 1966
 1960 N
-1966
 
+4. November
+23. Juli
+6. Februar
+15. Juni
+9. April
+1. Januar
+29. Mai
 20. April
 15. September
 25. August
@@ -1131,9 +1145,11 @@ In-Kraft-Treten
 18. Juni
 12. Juli
 15. Mai
+2. Juni
 14. September
 6. Juni
 18. März
+28. August
 20. September
 4. Juli
 10. Januar
@@ -1146,8 +1162,14 @@ In-Kraft-Treten
 26. November
 26. Mai
 27. Oktober
-24. Mai
 
+1960
+1959
+1978
+1962
+2004
+1993
+1992
 1978
 1996
 2001
@@ -1166,9 +1188,11 @@ In-Kraft-Treten
 1958
 1994
 1998
+2007
 1957
 1958
 1955
+2007
 1983
 1950
 1962
@@ -1181,6 +1205,35 @@ In-Kraft-Treten
 1962
 1966
 1960
+
+11
+
+0.822.719.7
+
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Zypern
+
+24. Mai
+
+*
+a
+
+b
+
+c
+
+Inkrafttreten
+
+1966
+
+24. Mai
+
 1967
 
 Vorbehalte und Erklärungen siehe hiernach.
@@ -1192,12 +1245,6 @@ war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd
 betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
 der Niederlande.
 Die Ratifikation gilt nicht für Nordirland.
-
-11
-
-0.822.719.7
-
-Arbeitnehmerschutz
 
 Vorbehalte und Erklärungen
 Gibraltar
