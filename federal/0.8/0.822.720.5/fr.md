@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Convention n<sup>o</sup> 105 du 25 juin 1957 concernant l'abolition du travail forcé"
 lang: "fr"
-version: "2005-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20050316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20050316-fr-pdf-a.pdf"
+version: "2007-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20070404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20070404-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 juin 19581
 Instrument de ratification déposé par la Suisse le 18 juillet 1958
 Entrée en vigueur pour la Suisse le 18 juillet 1959
 
-(Etat le 26 avril 2005)
+(Etat le 2 février 2008)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -171,14 +171,12 @@ foi.
 
 Abolition du travail forcé
 
-Champ d’application le 16 mars 2005
+Champ d’application le 2 février 20086
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -219,9 +217,6 @@ Macaob c
 Chypre
 Colombie
 Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Costa Rica
 
 16 mai
 5 mars
@@ -364,36 +359,32 @@ Costa Rica
 23 septembre
 7 juin
 23 octobre
-26 novembre
-20 juin
-4 mai
 
 1997
 1999
 1960 S
 1963
 1978 S
-1999
-2001
-1959
 
 1er juillet
 20 décembre
 23 septembre
 7 juin
 23 octobre
-26 novembre
-20 juin
-4 mai
 
 1997
 1999
 1960
 1964
 1978
-2000
-2002
-1960
+
+6
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 5
 
 0.822.720.5
@@ -406,12 +397,15 @@ Ratification
 Déclaration de
 succession (S)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
 Danemark
 Iles Féroé
-Groenland
+Groënland
 Djibouti
 Dominique
 Egypte
@@ -427,7 +421,7 @@ Fidji
 Finlande
 France*
 Guadeloupe
-Guyana (française)
+Guyane (française)
 Martinique
 Nouvelle-Calédonie
 Polynésie française
@@ -447,10 +441,10 @@ Guyana
 Haïti
 Honduras
 Hongrie
-Inde
-Indonésie
-Iran
 
+26 novembre
+20 juin
+4 mai
 5 mai
 5 mars
 2 juin
@@ -492,14 +486,14 @@ Iran
 4 mars
 4 août
 4 janvier
-18 mai
-7 juin
-13 avril
 
 6
 
 Entrée en vigueur
 
+1999
+2001
+1959
 1961
 1997
 1958
@@ -541,10 +535,10 @@ Entrée en vigueur
 1958
 1958
 1994
-2000
-1999
-1959
 
+26 novembre
+20 juin
+4 mai
 5 mai
 5 mars
 2 juin
@@ -586,10 +580,10 @@ Entrée en vigueur
 4 mars
 4 août
 4 janvier
-18 mai
-7 juin
-13 avril
 
+2000
+2002
+1960
 1962
 1998
 1959
@@ -631,9 +625,6 @@ Entrée en vigueur
 1959
 1959
 1995
-2001
-2000
-1960
 
 0.822.720.5
 
@@ -647,6 +638,9 @@ succession (S)
 
 Entrée en vigueur
 
+Inde
+Indonésie
+Iran
 Iraq
 Irlande
 Islande
@@ -675,6 +669,8 @@ Maurice
 Mauritanie
 Mexique
 Moldova
+Mongolie
+Montenegro
 Mozambique
 Namibie
 Nauru
@@ -686,12 +682,13 @@ Nouvelle-Zélande
 Iles Cook
 Nioué
 Tokelau
-Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
 
+18 mai
+2000
+7 juin
+1999
+13 avril
+1959
 15 juin
 1959
 11 juin
@@ -741,6 +738,10 @@ Papouasie-Nouvelle-Guinée
 1959
 10 mars
 1993
+15 mars
+2005
+3 juin
+2006 S
 6 juin
 1977
 15 novembre 2000
@@ -760,16 +761,13 @@ Papouasie-Nouvelle-Guinée
 1968
 14 juin
 1968
-4 juin
-1963 S
-15 décembre 1997
-15 février
-1960
-16 mai
-1966
-1er mai
-1976 S
 
+18 mai
+2001
+7 juin
+2000
+13 avril
+1960
 15 juin
 1960
 11 juin
@@ -819,6 +817,10 @@ Papouasie-Nouvelle-Guinée
 1960
 10 mars
 1994
+15 mars
+2006
+3 juin
+2006
 6 juin
 1978
 15 novembre 2001
@@ -838,15 +840,6 @@ Papouasie-Nouvelle-Guinée
 1969
 14 juin
 1969
-4 juin
-1963
-15 décembre 1998
-15 février
-1961
-16 mai
-1967
-1er mai
-1976
 7
 
 0.822.720.5
@@ -859,6 +852,12 @@ Ratification
 Déclaration de
 succession (S)
 
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Antilles néerlandaises
@@ -867,6 +866,7 @@ Pérou
 Philippines
 Pologne
 Portugal
+Qatar
 République centrafricaine
 République dominicaine
 République tchèque
@@ -888,22 +888,21 @@ Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
 Slovénie
 Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie
-Tadjikistan
 
+21 juillet
+4 juin
+15 décembre
+15 février
+16 mai
+1er mai
 16 mai
 18 février
 18 février
@@ -912,6 +911,7 @@ Tadjikistan
 17 novembre
 30 juillet
 23 novembre
+2 février
 9 juin
 23 juin
 6 août
@@ -933,6 +933,7 @@ Tadjikistan
 12 octobre
 1er février
 21 octobre
+4 mai
 28 juillet
 10 juillet
 6 février
@@ -940,19 +941,17 @@ Tadjikistan
 29 septembre
 24 juin
 18 novembre
-22 octobre
-7 janvier
-2 juin
-18 juillet
-15 juin
-28 février
-23 octobre
-23 septembre
 
 8
 
 Entrée en vigueur
 
+2005
+1963 S
+1997
+1960
+1966
+1976 S
 1968
 1959
 1959
@@ -961,6 +960,7 @@ Entrée en vigueur
 1960
 1958
 1959
+2007
 1964
 1958
 1996
@@ -982,6 +982,7 @@ Entrée en vigueur
 2000
 1995
 1998 S
+2005
 1961
 2003
 1978 S
@@ -989,15 +990,13 @@ Entrée en vigueur
 1997
 1997
 1960 S
-1970
-2003
-1958
-1958
-1976 S
-1979
-1958
-1999
 
+21 juillet
+4 juin
+15 décembre
+15 février
+16 mai
+1er mai
 16 mai
 18 février
 18 février
@@ -1006,6 +1005,7 @@ Entrée en vigueur
 17 novembre
 30 juillet
 23 novembre
+2 février
 9 juin
 23 juin
 6 août
@@ -1027,6 +1027,7 @@ Entrée en vigueur
 12 octobre
 1er février
 31 mai
+4 mai
 28 juillet
 10 juillet
 6 février
@@ -1034,15 +1035,13 @@ Entrée en vigueur
 29 septembre
 24 juin
 18 novembre
-22 octobre
-7 janvier
-2 juin
-18 juillet
-15 juin
-28 février
-23 octobre
-23 septembre
 
+2006
+1963
+1998
+1961
+1967
+1976
 1969
 1960
 1960
@@ -1051,6 +1050,7 @@ Entrée en vigueur
 1961
 1959
 1960
+2008
 1965
 1959
 1997
@@ -1072,6 +1072,7 @@ Entrée en vigueur
 2001
 1996
 1995
+2006
 1962
 2004
 1978
@@ -1079,14 +1080,6 @@ Entrée en vigueur
 1998
 1998
 1960
-1971
-2004
-1959
-1959
-1976
-1980
-1959
-2000
 
 0.822.720.5
 
@@ -1098,6 +1091,14 @@ Ratification
 Déclaration de
 succession (S)
 
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie
+Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
@@ -1108,11 +1109,20 @@ Turkménistan
 Turquie
 Ukraine
 Uruguay
+Vanuatu
 Venezuela
 Yémend
 Zambie
 Zimbabwe
 
+22 octobre
+7 janvier
+2 juin
+18 juillet
+15 juin
+28 février
+23 octobre
+23 septembre
 22 juin
 8 juin
 2 décembre
@@ -1123,6 +1133,7 @@ Zimbabwe
 29 mars
 14 décembre
 22 novembre
+28 août
 16 novembre
 14 avril
 22 février
@@ -1139,6 +1150,14 @@ d
 
 Entrée en vigueur
 
+1970
+2003
+1958
+1958
+1976 S
+1979
+1958
+1999
 1964 S
 1961
 1969
@@ -1149,11 +1168,20 @@ Entrée en vigueur
 1961
 2000
 1968
+2006
 1964
 1969 S
 1965
 1998
 
+22 octobre
+7 janvier
+2 juin
+18 juillet
+15 juin
+28 février
+23 octobre
+23 septembre
 22 juin
 8 juin
 2 décembre
@@ -1164,11 +1192,20 @@ Entrée en vigueur
 29 mars
 14 décembre
 22 novembre
+28 août
 16 novembre
 14 avril
 22 février
 27 août
 
+1971
+2004
+1959
+1959
+1976
+1980
+1959
+2000
 1964
 1962
 1970
@@ -1179,6 +1216,7 @@ Entrée en vigueur
 1962
 2001
 1969
+2007
 1965
 1969
 1966
@@ -1190,10 +1228,10 @@ anglais pourront être consultés à l’adresse du site Internet de l’Organis
 du travail: http://www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Du 25 nov. 1959 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
-d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+d’une déclaration d’extension territoriale du Royaume-Uni. Le 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+également applicable à la RAS Hong Kong à partir dudit 1er juillet 1997.
 Applicable sans modification.
 Du 4 oct. 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base
 d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
