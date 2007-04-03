@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Übereinkommen Nr. 105 vom 25. Juni 1957 über die Abschaffung der Zwangsarbeit"
 lang: "de"
-version: "2005-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20050316/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20050316-de-pdf-a.pdf"
+version: "2007-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20070404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20070404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19582
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Juli 1958
 In Kraft getreten für die Schweiz am 18. Juli 1959
 
-(Stand am 26. April 2005)
+(Stand am 2. Februar 2008)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -45,7 +45,7 @@ erhalten sollen.
 AS 1958 483; BBl 1958 I 530
 1
 Der nachstehend abgedruckte deutsche Text bildet die in Übereinstimmung mit Artikel 42
-der Geschäftsordnung der Internationalen Arbeitskonferenz angefertigte offizielle Übersetzung des französischen und englischen Urtextes. Der französische Orginaltext findet
+der Geschäftsordnung der Internationalen Arbeitskonferenz angefertigte offizielle Übersetzung des französischen und englischen Urtextes. Der französische Originaltext findet
 sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1958 483
@@ -173,14 +173,14 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Abschaffung der Zwangsarbeit
 
-Geltungsbereich am 16. März 2005
+Geltungsbereich am 2. Februar 20087
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -204,9 +204,9 @@ Belgien
 Belize
 Benin
 Bolivien
-Brasilien
 Bosnien und Herzegowina
 Botsuana
+Brasilien
 Bulgarien
 Burkina Faso
 Burundi
@@ -215,15 +215,12 @@ China
 Hongkonga
 Macaub c
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Färöer
 Grönland
 Deutschland
 Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
 
 16. Mai
 1963
@@ -266,11 +263,11 @@ Ecuador
 1961
 11. Juni
 1990
-18. Juni
-1965
 15. November 2000
 5. Juni
 1997
+18. Juni
+1965
 23. März
 1999
 25. August
@@ -321,11 +318,11 @@ Ecuador
 1962
 11. Juni
 1991
-18. Juni
-1966
 15. November 2001
 5. Juni
 1998
+18. Juni
+1966
 23. März
 2000
 25. August
@@ -352,12 +349,6 @@ Ecuador
 1959
 28. Februar
 1983 N
-23. Juni
-1958
-3. August
-1978 N
-5. Februar
-1962
 
 1. Juli
 1997
@@ -376,12 +367,12 @@ Ecuador
 1960
 28. Februar
 1983
-23. Juni
-1959
-3. August
-1978
-5. Februar
-1963
+
+7
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 5
 
 0.822.720.5
@@ -394,8 +385,11 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador
 Eritrea
 Estland
@@ -436,11 +430,14 @@ Kamerun
 Kanada
 Kap Verde
 Kasachstan
-Kenia
-Kirgisistan
-Kiribati
-Kolumbien
+Katar
 
+23. Juni
+1958
+3. August
+1978 N
+5. Februar
+1962
 18. November 1958
 22. Februar
 2000
@@ -505,15 +502,15 @@ Kolumbien
 1979 N
 18. Mai
 2001
-13. Januar
-1964 N
-18. Februar
-1999
-3. Februar
-2000 N
-7. Juni
-1963
+2. Februar
+2007
 
+23. Juni
+1959
+3. August
+1978
+5. Februar
+1963
 18. November 1959
 22. Februar
 2001
@@ -578,14 +575,8 @@ Kolumbien
 1979
 18. Mai
 2002
-13. Januar
-1964
-18. Februar
-2000
-3. Februar
-2000
-7. Juni
-1964
+2. Februar
+2008
 
 6
 
@@ -599,8 +590,12 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kenia
+Kirgisistan
+Kiribati
+Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
@@ -623,6 +618,8 @@ Mauritius
 Mazedonien
 Mexiko
 Moldau
+Mongolei
+Montenegro
 Mosambik
 Namibia
 Nauru
@@ -637,15 +634,17 @@ Niederländische Antillen
 Niger
 Nigeria
 Norwegen
+Oman
 Österreich
-Pakistan
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
 
+13. Januar
+1964 N
+18. Februar
+1999
+3. Februar
+2000 N
+7. Juni
+1963
 23. Oktober
 1978 N
 26. November 1999
@@ -684,6 +683,10 @@ Polen
 1959
 10. März
 1993
+15. März
+2005
+3. Juni
+2006 N
 6. Juni
 1977
 15. November 2000
@@ -709,21 +712,19 @@ Polen
 1960 N
 14. April
 1958
+21. Juli
+2005
 5. März
 1958
-15. Februar
-1960
-16. Mai
-1966
-1. Mai
-1976 N
-16. Mai
-1968
-6. Dezember 1960
-17. November 1960
-30. Juli
-1958
 
+13. Januar
+1964
+18. Februar
+2000
+3. Februar
+2000
+7. Juni
+1964
 23. Oktober
 1978
 26. November 2000
@@ -762,6 +763,10 @@ Polen
 1960
 10. März
 1994
+15. März
+2006
+3. Juni
+2006
 6. Juni
 1978
 15. November 2001
@@ -787,19 +792,9 @@ Polen
 1960
 14. April
 1959
+21. Juli
+2006
 5. März
-1959
-15. Februar
-1961
-16. Mai
-1967
-1. Mai
-1976
-16. Mai
-1969
-6. Dezember 1961
-17. November 1961
-30. Juli
 1959
 7
 
@@ -813,8 +808,15 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Pakistan
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
 Portugal
 Ruanda
 Rumänien
@@ -824,11 +826,12 @@ St. Lucia
 St. Vincent und die Grenadinen
 Sambia
 San Marino
+Sao Tomé und Principe
 Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -851,15 +854,19 @@ Tschad
 Tschechische Republik
 Tunesien
 Türkei
-Turkmenistan
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Venezuela
-Vereinigte Arabische Emirate
 
+15. Februar
+1960
+16. Mai
+1966
+1. Mai
+1976 N
+16. Mai
+1968
+6. Dezember 1960
+17. November 1960
+30. Juli
+1958
 23. November 1959
 18. September 1962 N
 3. August
@@ -876,6 +883,8 @@ Vereinigte Arabische Emirate
 1965
 1. Februar
 1995
+4. Mai
+2005
 15. Juni
 1978
 2. Juni
@@ -925,19 +934,19 @@ Vereinigte Arabische Emirate
 1959
 29. März
 1961
-15. Mai
-1997
-4. Juni
-1963 N
-14. Dezember 2000
-4. Januar
-1994
-22. November 1968
-15. Dezember 1997
-16. November 1964
-24. Februar
-1997
 
+15. Februar
+1961
+16. Mai
+1967
+1. Mai
+1976
+16. Mai
+1969
+6. Dezember 1961
+17. November 1961
+30. Juli
+1959
 23. November 1960
 18. September 1962
 3. August
@@ -954,6 +963,8 @@ Vereinigte Arabische Emirate
 1966
 1. Februar
 1996
+4. Mai
+2006
 15. Juni
 1979
 2. Juni
@@ -1003,18 +1014,6 @@ Vereinigte Arabische Emirate
 1960
 29. März
 1962
-15. Mai
-1998
-4. Juni
-1963
-14. Dezember 2001
-4. Januar
-1995
-22. November 1969
-15. Dezember 1998
-16. November 1965
-24. Februar
-1998
 
 8
 
@@ -1028,8 +1027,17 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Anguilla
 Bermudas
@@ -1045,6 +1053,20 @@ Vereinigte Staaten*
 Zentralafrikanische Republik
 Zypern
 
+15. Mai
+1997
+4. Juni
+1963 N
+14. Dezember 2000
+4. Januar
+1994
+22. November 1968
+15. Dezember 1997
+28. August
+2006
+16. November 1964
+24. Februar
+1997
 30. Dezember 1957
 20. August
 1958
@@ -1071,6 +1093,20 @@ Zypern
 1964
 23. September 1960 N
 
+15. Mai
+1998
+4. Juni
+1963
+14. Dezember 2001
+4. Januar
+1995
+22. November 1969
+15. Dezember 1998
+28. August
+2007
+16. November 1965
+24. Februar
+1998
 17. Januar
 1959
 17. Januar
