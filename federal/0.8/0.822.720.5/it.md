@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Convenzione n. 105 del 25 giugno 1957 concernente la soppressione del lavoro forzato"
 lang: "it"
-version: "2005-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20050316/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20050316-it-pdf-a.pdf"
+version: "2007-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20070404/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20070404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 giugno 19582
 Ratificata dalla Svizzera con strumento depositato il 18 luglio 1958
 Entrata in vigore per la Svizzera il 18 luglio 1959
 
-(Stato 26 aprile 2005)
+(Stato 2 febbraio 2008)
 
 Convenzione (Nr. 105) concernente la soppressione del lavoro forzato
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
@@ -164,7 +164,7 @@ I testi francese e inglese della presente convenzione fanno ugualmente fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 16 marzo 2005
+Campo d’applicazione il 2 febbraio 20087
 Stati partecipanti
 
 Ratifica
@@ -201,6 +201,7 @@ Burundi
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
@@ -209,10 +210,6 @@ Macaob c
 Cipro
 Colombia
 Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Costa Rica
-Côte d'Ivoire
 
 16 maggio
 27 febbraio
@@ -244,6 +241,7 @@ Côte d'Ivoire
 3 settembre
 14 luglio
 3 aprile
+6 agosto
 8 giugno
 1° febbraio
 
@@ -277,6 +275,7 @@ Côte d'Ivoire
 1962 S
 1959
 1979 S
+1996
 1961
 1999
 
@@ -310,6 +309,7 @@ Côte d'Ivoire
 3 settembre
 14 luglio
 3 aprile
+6 agosto
 8 giugno
 1° febbraio
 
@@ -343,6 +343,7 @@ Côte d'Ivoire
 1962
 1960
 1979
+1997
 1962
 2000
 
@@ -351,44 +352,33 @@ Côte d'Ivoire
 23 settembre
 7 giugno
 23 ottobre
-26 novembre
-20 giugno
-4 maggio
-5 maggio
 
 1997
 1999
 1960 S
 1963
 1978 S
-1999
-2001
-1959
-1961
 
 1° luglio
 20 dicembre
 23 settembre
 7 giugno
 23 ottobre
-26 novembre
-20 giugno
-4 maggio
-5 maggio
 
 1997
 1999
 1960
 1964
 1978
-2000
-2002
-1960
-1962
+
+7
 
 4
 
 Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.822.720.5
 
@@ -400,12 +390,17 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
 Groenlandia
 Isole Faeröer
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -439,18 +434,18 @@ Guinea
 Guinea Equatoriale
 Guinea-Bissau
 Guyana
-Haiti
-Honduras
-India
-Indonesia
-Iran
 
+26 novembre
+20 giugno
+4 maggio
+5 maggio
 5 marzo
 2 giugno
 17 gennaio
 17 gennaio
 17 gennaio
 28 febbraio
+23 giugno
 5 febbraio
 23 ottobre
 18 novembre
@@ -484,20 +479,20 @@ Iran
 13 agosto
 21 febbraio
 8 giugno
-4 marzo
-4 agosto
-18 maggio
-7 giugno
-13 aprile
 
 Entrata in vigore
 
+1999
+2001
+1959
+1961
 1997
 1958
 1958
 1958
 1958
 1983 S
+1958
 1962
 1958
 1958
@@ -531,18 +526,18 @@ Entrata in vigore
 2001
 1977 S
 1966 S
-1958
-1958
-2000
-1999
-1959
 
+26 novembre
+20 giugno
+4 maggio
+5 maggio
 5 marzo
 2 giugno
 17 gennaio
 17 gennaio
 17 gennaio
 28 febbraio
+23 giugno
 5 febbraio
 23 ottobre
 18 novembre
@@ -576,18 +571,18 @@ Entrata in vigore
 13 agosto
 21 febbraio
 8 giugno
-4 marzo
-4 agosto
-18 maggio
-7 giugno
-13 aprile
 
+2000
+2002
+1960
+1962
 1998
 1959
 1959
 1959
 1959
 1983
+1959
 1963
 1959
 1959
@@ -621,11 +616,6 @@ Entrata in vigore
 2002
 1977
 1966
-1959
-1959
-2001
-2000
-1960
 5
 
 0.822.720.5
@@ -638,6 +628,11 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Haiti
+Honduras
+India
+Indonesia
+Iran
 Iraq
 Irlanda
 Islanda
@@ -664,6 +659,8 @@ Mauritania
 Maurizio
 Messico
 Moldova
+Mongolia
+Montenegro
 Mozambico
 Namibia
 Nauru
@@ -675,14 +672,12 @@ Nuova Zelanda
 Isole Cook
 Niue
 Tokelau
-Paesi Bassi
-Antille olandesi
-Aruba
-Pakistan
-Panama
-Papua Nuova Guinea
-Paraguay
 
+4 marzo
+4 agosto
+18 maggio
+7 giugno
+13 aprile
 15 giugno
 11 giugno
 29 novembre
@@ -709,6 +704,8 @@ Paraguay
 2 dicembre
 1° giugno
 10 marzo
+15 marzo
+3 giugno
 6 giugno
 15 novembre
 5 settembre
@@ -720,18 +717,16 @@ Paraguay
 28 settembre
 14 giugno
 14 giugno
-18 febbraio
-18 febbraio
-1° gennaio
-15 febbraio
-16 maggio
-1° maggio
-16 maggio
 
 6
 
 Entrata in vigore
 
+1958
+1958
+2000
+1999
+1959
 1959
 1958
 1960
@@ -758,6 +753,8 @@ Entrata in vigore
 1969 S
 1959
 1993
+2005
+2006 S
 1977
 2000
 1968 S
@@ -769,14 +766,12 @@ Entrata in vigore
 1973
 1968
 1968
-1959
-1959
-1986
-1960
-1966
-1976 S
-1968
 
+4 marzo
+4 agosto
+18 maggio
+7 giugno
+13 aprile
 15 giugno
 11 giugno
 29 novembre
@@ -803,6 +798,8 @@ Entrata in vigore
 2 dicembre
 1° giugno
 10 marzo
+15 marzo
+3 giugno
 6 giugno
 15 novembre
 5 settembre
@@ -814,14 +811,12 @@ Entrata in vigore
 28 settembre
 14 giugno
 14 giugno
-18 febbraio
-18 febbraio
-18 febbraio
-15 febbraio
-16 maggio
-1° maggio
-16 maggio
 
+1959
+1959
+2001
+2000
+1960
 1960
 1959
 1961
@@ -848,6 +843,8 @@ Entrata in vigore
 1969
 1960
 1994
+2006
+2006
 1978
 2001
 1968
@@ -858,13 +855,6 @@ Entrata in vigore
 1969
 1973
 1969
-1969
-1960
-1960
-1960
-1961
-1967
-1976
 1969
 
 0.822.720.5
@@ -877,6 +867,14 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Oman
+Paesi Bassi
+Antille olandesi
+Aruba
+Pakistan
+Panama
+Papua Nuova Guinea
+Paraguay
 Perù
 Polonia
 Portogallo
@@ -890,10 +888,9 @@ Isole Falkland
 Isole Vergini britanniche
 Jersey
 Montserrat
-Sant'Elena
+Sant’Elena
+Qatar
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -901,9 +898,10 @@ Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 San Marino
+São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Siria
 Slovacchia
@@ -913,15 +911,15 @@ Spagna
 Sri Lanka
 Stati Uniti*
 Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera
-Swaziland
-Tanzina
-Tagikistan
-Thailandia
 
+21 luglio
+18 febbraio
+18 febbraio
+1° gennaio
+15 febbraio
+16 maggio
+1° maggio
+16 maggio
 6 dicembre
 30 luglio
 23 novembre
@@ -936,9 +934,8 @@ Thailandia
 17 marzo
 10 giugno
 10 giugno
+2 febbraio
 9 giugno
-6 agosto
-23 giugno
 3 agosto
 18 settembre
 2 luglio
@@ -946,6 +943,7 @@ Thailandia
 14 maggio
 21 ottobre
 1° febbraio
+4 maggio
 6 febbraio
 28 luglio
 10 luglio
@@ -958,17 +956,17 @@ Thailandia
 7 gennaio
 25 settembre
 5 marzo
-22 ottobre
-15 giugno
-2 giugno
-18 luglio
-28 febbraio
-22 giugno
-23 settembre
-2 dicembre
 
 Entrata in vigore
 
+2005
+1959
+1959
+1986
+1960
+1966
+1976 S
+1968
 1960
 1958
 1959
@@ -983,9 +981,8 @@ Entrata in vigore
 1959
 1958
 1958
+2007
 1964
-1996
-1958
 1998
 1962 S
 1998
@@ -993,6 +990,7 @@ Entrata in vigore
 1980 S
 1998 S
 1995
+2005
 1978 S
 1961
 2003
@@ -1005,15 +1003,15 @@ Entrata in vigore
 2003
 1991
 1997
-1970
-1976 S
-1958
-1958
-1979
-1964 S
-1999
-1969
 
+21 luglio
+18 febbraio
+18 febbraio
+18 febbraio
+15 febbraio
+16 maggio
+1° maggio
+16 maggio
 6 dicembre
 30 luglio
 23 novembre
@@ -1028,9 +1026,8 @@ Entrata in vigore
 17 marzo
 17 gennaio
 17 gennaio
+2 febbraio
 9 giugno
-6 agosto
-23 giugno
 3 agosto
 18 settembre
 2 luglio
@@ -1038,6 +1035,7 @@ Entrata in vigore
 14 maggio
 31 maggio
 1° febbraio
+4 maggio
 6 febbraio
 28 luglio
 10 luglio
@@ -1050,15 +1048,15 @@ Entrata in vigore
 7 gennaio
 25 settembre
 5 marzo
-22 ottobre
-15 giugno
-2 giugno
-18 luglio
-28 febbraio
-22 giugno
-23 settembre
-2 dicembre
 
+2006
+1960
+1960
+1960
+1961
+1967
+1976
+1969
 1961
 1959
 1960
@@ -1073,9 +1071,8 @@ Entrata in vigore
 1959
 1959
 1959
+2008
 1965
-1997
-1959
 1999
 1962
 1999
@@ -1083,6 +1080,7 @@ Entrata in vigore
 1980
 1995
 1996
+2006
 1978
 1962
 2004
@@ -1095,14 +1093,6 @@ Entrata in vigore
 2004
 1992
 1998
-1971
-1976
-1959
-1959
-1980
-1964
-2000
-1970
 7
 
 0.822.720.5
@@ -1115,6 +1105,14 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzina
+Thailandia
 Togo
 Trinidad e Tobago
 Tunisia
@@ -1125,11 +1123,20 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela
 Yemend
 Zambia
 Zimbabwe
 
+22 ottobre
+15 giugno
+2 giugno
+18 luglio
+28 febbraio
+23 settembre
+22 giugno
+2 dicembre
 10 luglio
 24 maggio
 12 gennaio
@@ -1140,6 +1147,7 @@ Zimbabwe
 4 gennaio
 22 novembre
 15 dicembre
+28 agosto
 16 novembre
 14 aprile
 22 febbraio
@@ -1158,6 +1166,14 @@ d
 
 Entrata in vigore
 
+1970
+1976 S
+1958
+1958
+1979
+1999
+1964 S
+1969
 1999
 1963 S
 1959
@@ -1168,11 +1184,20 @@ Entrata in vigore
 1994
 1968
 1997
+2006
 1964
 1969 S
 1965
 1998
 
+22 ottobre
+15 giugno
+2 giugno
+18 luglio
+28 febbraio
+23 settembre
+22 giugno
+2 dicembre
 10 luglio
 24 maggio
 12 gennaio
@@ -1183,11 +1208,20 @@ Entrata in vigore
 4 gennaio
 22 novembre
 15 dicembre
+28 agosto
 16 novembre
 14 aprile
 22 febbraio
 27 agosto
 
+1971
+1976
+1959
+1959
+1980
+2000
+1964
+1970
 2000
 1963
 1960
@@ -1198,6 +1232,7 @@ Entrata in vigore
 1995
 1969
 1998
+2007
 1965
 1969
 1966
