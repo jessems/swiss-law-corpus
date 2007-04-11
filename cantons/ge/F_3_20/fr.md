@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2000-10-20"
-source: "https://www.lexfind.ch/tolv/173324/fr"
+version: "2007-04-12"
+source: "https://www.lexfind.ch/tolv/173325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
@@ -43,13 +43,13 @@ L'apposition, l'installation, l'utilisation ou la modification d'un procédé de
 Art. 5 Autorité compétente
 1 L'autorisation est délivrée par la commune du lieu de situation du procédé de réclame.
 2 Lorsque le procédé de réclame a un impact particulier sur une commune voisine, celle-ci est consultée par la commune compétente pour délivrer l'autorisation.
-Art. 6 Sécurité routière et signalisation
+Art. 6 Sécurité routièreet signalisation
 1 Tout procédé de réclame doit être placé de manière à ne pas masquer ou limiter la perception de plaques indicatrices de rue, numéros de bâtiment, signaux routiers, plaques de
 signalisation, et à ne pas gêner la pose éventuelle de toute nouvelle signalisation.
 2 Sont réservées les dispositions de la loi fédérale sur la circulation routière du 19 décembre 1958 et ses ordonnances d'application.
-3 La commune peut solliciter un préavis du département des institutions pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la
+3 La commune peut solliciter un préavis du département des institutions (1) pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la
 signalisation.
-4 Dans tous les cas la commune notifie sa décision au département des institutions, qui a qualité pour recourir.
+4 Dans tous les cas la commune notifie sa décision au département des institutions, (1) qui a qualité pour recourir.
 Art. 7 Protection du patrimoine et des sites
 1 La commission des monuments, de la nature et des sites ou la commission du Vieux-Carouge doit, dans les limites de ses compétences, être consultée préalablement par l'autorité
 de décision pour les procédés de réclame apposés sur ou à proximité des immeubles suivants :
@@ -58,14 +58,14 @@ immeubles situés dans les périmètres des plans de sites au sens des articles 
 b) immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin
 1987, ainsi que dans la zone agricole et la zone des bois et forets au sens des articles 20 et 23 de ladite loi;
 c) immeubles situés dans les périmètres délimités par les règlements spéciaux au sens de l'article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
-2 Si malgré un préavis défavorable, la commune approuve la demande d'autorisation, elle notifie sa décision au département des constructions et des technologies de l'information, qui
-a qualité pour recourir.
+2 Si malgré un préavis défavorable, la commune approuve la demande d'autorisation, elle notifie sa décision au département des constructions et des technologies de l'information, (1)
+qui a qualité pour recourir.
 3 Demeurent réservées les prescriptions particulières en matière de procédés de réclame figurant dans les plans de site et leurs règlements ou dans les règlements spéciaux édictés en
 application de l'article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 Art. 8 Procédés interdits du fait de l'emplacement ou du support utilisé
 1 Sont interdits tous les procédés de réclame qui, par leur emplacement, leur dimension, leur forme, leur couleur, leur éclairage, leur luminosité ou leur diffusion, nuisent à l'esthétique ou
 à la tranquillité d'un site, d'un point de vue, d'un bâtiment, d'un quartier, d'une voie publique, d'une localité, d'un lac, d'un élément de végétation ou d'un cours d'eau, ou qui peuvent
-porter atteinte à la sécurité routière ou à l'ordre public.
+porter atteinte à la sécurité routière ou àl'ordre public.
 2 Les procédés de réclame sur les façades borgnes des bâtiments sont en principe interdits.
 3 L'autorité compétente tient compte dans sa décision des différents intérêts en présence; elle peut accorder des dérogations à l'occasion de manifestations temporaires d'intérêt
 général.
@@ -116,8 +116,8 @@ Procédés de réclame pour compte propre
 manifestations pour lesquels ils font de la réclame.
 Enseignes
 
-2 Les enseignes sont des procédés de réclame pour compte propre, destinés à signaler le commerce ou l'entreprise et qui contiennent son nom ou sa raison sociale, une ou plusieurs
-indications de sa branche d'activité, ainsi que, le cas échéant, son emblème.
+2 Les enseignes sont des procédés de réclame pour compte propre , destinés à signaler le commerce ou l'entreprise et qui contiennent son nom ou saraison sociale, une ou plusieurs
+indications desa branche d'activité, ainsi que, le cas échéant, son emblème.
 Art. 19 Situation
 Les procédés de réclame pour compte propre peuvent se situer dans les localités et en dehors de celles-ci.
 Art. 20 Emplacement
@@ -136,7 +136,7 @@ Les procédés de réclame pour compte de tiers ne présentent aucun rapport de 
 ou les manifestations pour lesquels ils font de la réclame.
 Art. 22 Situation
 1 Les procédés de réclame pour compte de tiers sont interdits hors des localités.
-2 L'autorité compétente peut accorder des dérogations pour des manifestations d'intérêt général ou des activités culturelles.
+2 L'autorité compétente peut accorder des dérogations pourdes manifestations d'intérêt généralou des activités culturelles.
 Art. 23 Emplacement
 Affiches et panneaux peints
 
@@ -144,10 +144,12 @@ Affiches et panneaux peints
 la commune conformément à l'article 25 de la présente loi peut prévoir ces emplacements et ces supports.
 Emplacements réservés par les communes
 
-2 Les communes peuvent créer des emplacements réservés aux procédés de réclame émanant des groupements locaux sans but lucratif. L'utilisation de ces emplacements est
-gratuite.
+2 Dans la mesure du possible, les communes créent en nombre approprié des emplacements réservés à l'apposition d'affiches pour des manifestations organisées dans le canton de
+Genève par des institutions, associations ou groupements locaux sans but lucratif. Leur utilisation est gratuite.(2)
+Art. 23A(2) Exécution par autrui
+Celui qui fait appel à autrui pour installer ou apposer un procédé de réclame veille à ce qu'il respecte les dispositions de la présente loi. Il répond des agissements de celui-ci.
 Art. 24 Concept directeur
-1 Les communes peuvent établir un concept directeur des procédés de réclame visant tant le domaine public que le domaine privé.
+1 Les communes peuvent établir un concept directeurdes procédés de réclame visant tant le domaine public que le domaine privé.
 2 Le concept directeur peut être consulté par le public. Sa préparation peut être confiée à des mandataires privés.
 3 Le concept directeur ne peut exclure une possibilité de concurrence entre les entreprises d'affichage opérant sur le domaine privé et le domaine public.
 Art. 25 Concessions
@@ -160,7 +162,7 @@ Art. 26 Surface
 1 Le règlement définit la surface admissible des procédés de réclame, qui dépendra de leur hauteur par rapport au sol ou à la chaussée, du gabarit des rues et des espaces, ainsi que
 de l'emplacement du procédé de réclame sur ou à proximité du bâtiment et des dimensions de ce dernier.
 2 Le règlement peut fixer des normes différentes suivant la zone ou la nature de l'habitat où sont installés les procédés de réclame.
-3 L'autorité compétente peut exiger un concept global lorsque plusieurs procédés de réclame sont posés sur ou à proximité d'un même bâtiment.
+3 L'autorité compétente peut exiger un concept global lorsque plusieurs procédés de réclame sont posés sur ou à proximité d'un même bâtiment .
 Art. 27 Distance par rapport à la chaussée
 1 Le règlement fixe la distance minimale par rapport au bord de la chaussée et l'espace libre à préserver sur les trottoirs.
 2 Ces distances seront au moins égales à celles fixées par l'ordonnance fédérale sur la signalisation routière, du 5 septembre 1979.
@@ -174,39 +176,42 @@ b) la remise en état, la réparation ou la modification du procédé de réclam
 c) la suppression du procédé de réclame.
 2 Le Conseil d'Etat peut ordonner aux communes qu'elles prennent ces mesures administratives.
 Art. 29 Procédure
-La commune notifie aux intéressés, par lettre recommandée, les mesures qu'elle ordonne. Elle fixe un délai pour leur exécution, à moins qu'il n'y ait urgence.
+1 La commune notifie aux intéressés, par lettre recommandée, les mesures qu'elle ordonne. Elle fixe un délai pour leur exécution, à moins qu'il n'y ait urgence.
+2 Elle peut procéder elle-même à la suppression immédiate des procédés de réclame installés sans autorisation sur le domaine public communal et cantonal qui relève de sa
+
+compétence au sens de la présente loi, sur son domaine privé et sur les parcelles privées propriétés des fondations communales sises sur son territoire.(2)
 Art. 30 Travaux d'office
 1 Si le délai d'exécution est expiré sans résultat, il n'est procédé d'office aux mesures ordonnées qu'à l'échéance d'un nouveau délai de 5 jours au moins, imparti par lettre
 recommandée.
 2 En cas d'urgence, les mesures qui n'ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d'office.
-
 3 Toutefois, en cas de dommage imminent, la commune prend immédiatement les mesures nécessaires. Elle en informe les intéressés dans les délais les plus courts.
 Art. 31 Responsabilité civile et pénale
 L'exécution des mesures prescrites par la commune ne dégage en rien la responsabilité des intéressés pour les dommages causés à des tiers avant, pendant ou après leur exécution,
 ni ne les libère des conséquences civiles, pénales et administratives des infractions commises.
 
 Chapitre II Sanctions
-Art. 32 Amendes
-1 Est passible d'une amende administrative de 100 F à 60 000 F tout contrevenant :
+Art. 32(2) Dispositions pénales
+1 Est passible des peines de police tout contrevenant :
 a) à la présente loi;
 b) aux règlements édictés en vertu de la présente loi;
-c) aux ordres donnés par la commune dans les limites de la présente loi et de ses règlements d'application.
-2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction.
+c) aux ordres ou autorisations donnés par la commune dans les limites de la présente loi et de ses règlements d'application.
+2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. Le montant maximal de l'amende est de 60 000 F.
 Art. 33 Procès-verbaux
 1 Les amendes sont infligées par la commune sans préjudice de plus fortes peines en cas de crimes ou de délits et de tous dommages-intérêts.
 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la loi.
 
 Chapitre III Recouvrement
 Art. 34 Frais des travaux d'office
-1 Les frais résultant de l'exécution de travaux d'office sont mis à la charge des intéressés par la notification d'un bordereau par la commune.
+1 Les frais résultant de l'exécution de travaux fondés sur l'article 29, alinéa 2, ou de travaux d'office sont mis à la charge des intéressés par la notification d'un bordereau à chacun de
+ceux-ci par la commune.(2)
 2 La créance de la commune est productive d'un intérêt au taux de 5% l'an dès la notification du bordereau.
-Art. 35 Solidarité
-Le requérant, le propriétaire du procédé de réclame et le propriétaire de l'immeuble sur lequel il est situé sont solidairement obligés au paiement des amendes, frais des travaux d'office,
-émoluments, taxes fixes et redevances annuelles.
-Art. 36 Poursuites
+Art. 35(2) Solidarité
+Le requérant, le propriétaire du procédé de réclame, le propriétaire de l'immeuble sur lequel il est situé et la personne ayant fait appel à autrui au sens de l'article 23A, sont
+solidairement obligés au paiement des frais résultant de l'exécution de travaux fondés sur l'article 29, alinéa 2, frais des travaux d'office, émoluments, taxes et redevances annuelles.
+Art. 36(2) Poursuites
 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions infligeant une amende et les bordereaux définitifs relatifs aux
-frais de travaux d'office, aux émoluments, aux taxes fixes et aux redevances annuelles, sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la
-poursuite pour dettes et la faillite, du 11 avril 1889.
+frais résultant de l'exécution de travaux fondés sur l'article 29, alinéa 2, aux frais de travaux d'office, aux émoluments, aux taxes fixes et aux redevances annuelles sont assimilés à des
+jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 37 Hypothèque légale
 1 Le remboursement à la commune des frais entraînés par l'exécution de travaux d'office, ainsi que le paiement des émoluments administratifs, taxes fixes et redevances annuelles et
 des amendes sont garantis par une hypothèque légale (art. 836 du code civil).
@@ -244,10 +249,23 @@ F 3 20
 
 L sur les procédés de réclame
 
-Modification : néant
-
 Date d'adoption
-09.06.2000
 
 Entrée en vigueur
+
+09.06.2000
+
 20.10.2000
+
+28.02.2006
+11.03.2007
+
+28.02.2006
+12.04.2007
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (6, 7)
+2. n. : 23A, 29/2;
+n.t. : 23/2, 32, 34/1, 35, 36
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
