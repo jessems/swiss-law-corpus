@@ -1,0 +1,68 @@
+---
+jurisdiction: "TI"
+number: "801.160"
+title: "Regolamento concernente i luoghi e gli spazi pubblici e di uso pubblico o collettivo ove è vietato fumare"
+lang: "it"
+version: "2007-04-12"
+source: "https://www.lexfind.ch/tolv/126594/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22640"
+format: "pdf"
+---
+
+6.1.1.1.8
+Regolamento
+concernente i luoghi e gli spazi pubblici e di uso pubblico
+o collettivo ove è vietato fumare
+(del 27 marzo 2007)
+IL CONSIGLIO DI STATO
+DELLA REPUBBLICA E CANTONE TICINO
+-
+
+richiamato l’art. 52 cpv. 3 della Legge sulla promozione della salute e il coordinamento sanitario (Legge
+sanitaria) del 18 aprile 1989;
+richiamata la modifica dell’art. 57 della Legge sugli esercizi pubblici del 12 ottobre 2005;
+d e c r e t a :
+
+Principio
+1
+Art. 1
+È decretato il divieto di fumare nei seguenti spazi pubblici e di uso pubblico o collettivo chiusi:
+a) nelle strutture sanitarie ai sensi dell’art. 79 della legge;
+b) negli spazi accessibili all’utenza degli stabili amministrativi pubblici;
+c) nelle strutture scolastiche;
+d) nelle strutture sportive;
+e) nei mezzi di trasporto pubblici;
+f) nei luoghi di svago e culturali;
+g) negli spazi adibiti a fiere e mostre;
+h) negli spazi commerciali accessibili al pubblico;
+i) in tutte le strutture dove si svolgono attività per e con i minorenni.
+2
+Il divieto si estende pure agli spazi pubblici accessori dei luoghi elencati al cpv. 1 quali ad esempio atrii,
+corridoi, foyer, servizi igienici così come agli spazi all’aperto delle strutture di cui al cpv. 1 lett. c) e i).
+3
+Le tende e i gazebo sono considerati chiusi se non aperti almeno al 50%.
+Spazi adibiti ai fumatori
+1
+Art. 2
+Nelle strutture di cui all’art. 1 è riservata la facoltà di creare spazi o locali ﬁsicamente separati e
+opportunamente ventilati adibiti ai fumatori.
+2
+Agli spazi adibiti ai fumatori si applica per analogia l’articolo 47u del Regolamento della legge sugli esercizi
+pubblici.
+3
+La messa in funzione di locali o spazi adibiti ai fumatori deve essere preceduta dalla presentazione
+all’Uﬃcio di sanità di una dichiarazione di uno specialista di impianti di ventilazione dalla quale risulti la
+conformità dell’impianto a quanto stabilito dall’art. 47u cpv. 1 lett. b) del Regolamento della legge sugli
+esercizi pubblici.
+Disposizioni penali
+1
+Art. 3
+Le infrazioni al presente regolamento sono punite in virtù dell’art. 95 della legge.
+2
+Oltre all’utente degli spazi di cui all’art. 1 può essere pure punito il gestore della struttura medesima.
+Entrata in vigore
+Art. 4
+Il presente regolamento è pubblicato sul Bollettino uﬃciale delle leggi e degli atti esecutivi ed
+entra in vigore il 12 aprile 2007.
+
+Pubblicato nel BU 2007, 128.
