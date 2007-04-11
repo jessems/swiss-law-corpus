@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.)"
 lang: "it"
-version: "1998-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/19980813/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-19980813-it-pdf-a.pdf"
+version: "2007-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20070412/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20070412-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 settembre 19932
 Ratificata dalla Svizzera con strumento depositato il 10 dicembre 1993
 Entrata in vigore per la Svizzera il 21 marzo 1994
 
-(Stato 29 aprile 2005)
+(Stato 5 novembre 2007)
 
 Le Parti alla Convenzione,
 consapevoli che i cambiamenti di clima del pianeta e i relativi effetti negativi costituiscono un motivo di preoccupazione per il genere umano,
@@ -45,7 +45,8 @@ responsabilità di garantire che le attività svolte nel territorio soggetto all
 
 RU 1994 1052; FF 1993 II 109
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1994 1051
 3
@@ -236,7 +237,8 @@ a)
 
 elaborano, aggiornano periodicamente, pubblicano e mettono a disposizione
 della Conferenza delle Parti, in conformità dell’articolo 12, inventari nazionali delle emissioni, causate dall’uomo, di gas ad effetto serra suddivise per
-fonti e delle eliminazioni suddivise per pozzi, qualora tali gas non siano inclusi nel protocollo di Montreal8, applicando metodologie comparabili che
+fonti e delle eliminazioni suddivise per pozzi, qualora tali gas non siano
+inclusi nel protocollo di Montreal8, applicando metodologie comparabili che
 devono essere stabilite di comune accordo dalla Conferenza delle Parti;
 
 b)
@@ -265,10 +267,9 @@ settori pertinenti, ivi compresi i settori dell’energia, dei trasporti, dell�
 
 d)
 
-promuovono una gestione sostenibile e promuovono in cooperazione la
-conservazione e l’incremento, se del caso, dei pozzi e dei serbatoi di tutti i
-gas ad effetto serra, che non sono inclusi nel protocollo di Montreal, ivi
-compresi la biomassa, le foreste e gli oceani, nonché altri ecosistemi terrestri, costieri e marini;
+promuovono una gestione sostenibile e promuovono in cooperazione la conservazione e l’incremento, se del caso, dei pozzi e dei serbatoi di tutti i gas
+ad effetto serra, che non sono inclusi nel protocollo di Montreal, ivi compresi la biomassa, le foreste e gli oceani, nonché altri ecosistemi terrestri,
+costieri e marini;
 
 e)
 
@@ -360,9 +361,8 @@ seguito le riesamina regolarmente.
 d)
 
 La Conferenza delle Parti esamina durante la sua prima sessione l’adeguatezza dei precedenti sottoparagrafi a) e b). L’esame deve essere svolto
-tenendo presenti le migliori informazioni scientifiche e le migliori valutazioni disponibili dei cambiamenti climatici e dei relativi impatti, nonché le
-pertinenti informazioni tecniche, sociali ed economiche. In base a questo
-esame la Conferenza delle Parti decide gli opportuni interventi, tra cui even-
+tenendo presenti le migliori informazioni scientifiche e le migliori valutazioni disponibili dei cambiamenti climatici e dei relativi impatti, nonché le pertinenti informazioni tecniche, sociali ed economiche. In base a questo esame
+la Conferenza delle Parti decide gli opportuni interventi, tra cui eventual-
 
 Incluse le politiche e le misure adottate da organizzazioni regionali d’integrazione
 economica.
@@ -373,9 +373,9 @@ economica.
 
 Protezione dell’equilibrio ecologico
 
-tualmente l’adozione di emendamenti degli obblighi di cui ai precedenti sottoparagrafi a) e b). Durante la prima sessione la Conferenza delle Parti stabilisce inoltre i criteri per l’applicazione congiunta come indicato al precedente sottoparagrafo a). Un secondo esame dei sottoparagrafi a) e b) avrà luogo
-entro il 31 dicembre 1988 ed in seguito ad intervalli regolari, stabiliti dalla
-Conferenza delle Parti, finché sarà raggiunto l’obiettivo della Convenzione.
+mente l’adozione di emendamenti degli obblighi di cui ai precedenti sottoparagrafi a) e b). Durante la prima sessione la Conferenza delle Parti stabilisce
+inoltre i criteri per l’applicazione congiunta come indicato al precedente sottoparagrafo a). Un secondo esame dei sottoparagrafi a) e b) avrà luogo entro
+il 31 dicembre 1988 ed in seguito ad intervalli regolari, stabiliti dalla Conferenza delle Parti, finché sarà raggiunto l’obiettivo della Convenzione.
 e)
 
 Ciascuna delle Parti:
@@ -405,9 +405,10 @@ Il forniscono risorse finanziarie nuove e addizionali per coprire tutti i costi 
 l’altro per il trasferimento di tecnologie, necessarie alle Parti che sono Paesi in
 sviluppo, per sostenere tutti i maggiori costi relativi all’attuazione delle misure che
 sono previste dal paragrafo 1 del presente articolo e che sono concordate, in conformità dell’articolo 11, tra una Parte che è un Paese in via di sviluppo e l’istituzione o
-le istituzioni internazionali di cui all’articolo 11. Nell’osservare questi
-obblighi si deve tener conto della necessità che il flusso di fondi sia adeguato e
-prevedibile, e dell’importanza di suddividere in modo opportuno questo onere finanziario tra le Parti che sono Paesi sviluppati.
+le istituzioni internazionali di cui all’articolo 11. Nell’osservare questi obblighi si
+deve tener conto della necessità che il flusso di fondi sia adeguato e prevedibile, e
+dell’importanza di suddividere in modo opportuno questo onere finanziario tra le
+Parti che sono Paesi sviluppati.
 4. Le Parti che sono Paesi sviluppati e le altre Parti sviluppate incluse nell’allegato
 Il forniscono inoltre alle Parti che sono Paesi in sviluppo e sono particolarmente
 vulnerabili agli effetti negativi dei cambiamenti climatici, un contributo per sostenere i costi di adattamento a tali effetti negativi.
@@ -507,15 +508,15 @@ a)
 sostengono e, se opportuno, sviluppano ulteriormente i programmi e le reti o
 le organizzazioni internazionali e intergovernative, che hanno il compito di
 definire, svolgere, valutare e finanziare la ricerca, la raccolta di dati e
-l’osservazione sistematica, tenendo conto della necessità di ridurre al
-minimo la duplicazione degli sforzi;
+l’osservazione sistematica, tenendo conto della necessità di ridurre al minimo la duplicazione degli sforzi;
 
 b)
 
 sostengono gli sforzi internazionali e intergovernativi volti a rafforzare
 l’osservazione sistematica e le possibilità qualitative e quantitative di ricerca
 scientifica e tecnica sul piano nazionale, in particolare nei Paesi in sviluppo,
-e a promuovere la comunicazione e lo scambio di dati ed analisi di tali ricerche registrati ed elaborati in zone che sono al di fuori della giurisdizione nazionale;
+e a promuovere la comunicazione e lo scambio di dati ed analisi di tali ricerche registrati ed elaborati in zone che sono al di fuori della giurisdizione
+nazionale;
 
 c)
 
@@ -581,8 +582,9 @@ loro rispettivi obblighi derivanti dalla Convenzione;
 c)
 
 facilita, su richiesta di due o più Parti, il coordinamento dei provvedimenti
-da esse adottati per fronteggiare i cambiamenti climatici e i loro effetti, tenendo conto delle diverse circostanze, responsabilità e capacità delle Parti e
-dei loro rispettivi obblighi derivanti dalla Convenzione;
+da esse adottati per fronteggiare i cambiamenti climatici e i loro effetti,
+tenendo conto delle diverse circostanze, responsabilità e capacità delle Parti
+e dei loro rispettivi obblighi derivanti dalla Convenzione;
 
 d)
 
@@ -624,8 +626,7 @@ paragrafi 3, 4 e 5, e dell’articolo 11;
 
 i)
 
-istituisce organi sussidiari, se ritenuti necessari per l’attuazione della
-Convenzione;
+istituisce organi sussidiari, se ritenuti necessari per l’attuazione della Convenzione;
 
 j)
 
@@ -656,12 +657,10 @@ ciò sia ritenuto necessario dalla Conferenza oppure richiesto per iscritto da u
 Parte, a condizione però che almeno un terzo delle Parti esprimano il loro accordo
 entro sei mesi dalla data in cui il segretariato ha comunicato loro la richiesta.
 6. Le Nazioni Unite, le loro agenzie specializzate e l’Agenzia internazionale
-dell’energia atomica, nonché qualsiasi Stato membro di tali istituzioni oppure osservatore presso tali istituzioni che non è Parte alla Convenzione, possono essere
-rappresentati alle sessioni della Conferenza delle Parti in qualità di osservatori.
-Qualsiasi ente o agenzia, sia esso nazionale o internazionale, governativo o non
-governativo, competente nelle questioni soggette alla Convenzione che ha informato
-il segretariato del suo desiderio di essere rappresentato ad una sessione della Conferenza delle Parti in qualità di osservatore, può essere ammesso a meno che si opponga almeno un terzo delle Parti. L’ammissione e la partecipazione degli osservatori
-sono soggette alle norme di procedura adottate dalla Conferenza delle Parti.
+dell’energia atomica, nonché qualsiasi Stato membro di tali istituzioni oppure osservatore presso tali istituzioni che non è Parte alla Convenzione, possono essere rappresentati alle sessioni della Conferenza delle Parti in qualità di osservatori. Qualsiasi ente o agenzia, sia esso nazionale o internazionale, governativo o non governativo,
+competente nelle questioni soggette alla Convenzione che ha informato il segretariato del suo desiderio di essere rappresentato ad una sessione della Conferenza delle
+Parti in qualità di osservatore, può essere ammesso a meno che si opponga almeno
+un terzo delle Parti. L’ammissione e la partecipazione degli osservatori sono soggette alle norme di procedura adottate dalla Conferenza delle Parti.
 
 12
 
@@ -882,11 +881,9 @@ conformità dell’articolo 4, paragrafi 3, 4 e 5.
 4. Le Parti che sono Paesi in sviluppo, possono proporre, su base volontaria, progetti da finanziare, ivi comprese tecnologie specifiche, materiali, apparecchiature,
 tecniche o prassi che sarebbero necessari per attuare tali progetti, indicando anche,
 se possibile, una stima di tutti i costi supplementari, delle riduzioni delle emissioni e
-degli aumenti delle eliminazioni di gas ad effetto serra, nonché una stima dei
-vantaggi che ne derivano.
-5. Ciascuna Parte che è un Paese sviluppato e ciascun’altra Parte elencata nell’allegato I presenta una prima relazione entro sei mesi dall’entrata in vigore della
-Convenzione per la Parte in questione. Ciascuna Parte non elencata nell’allegato I
-presenta la sua prima comunicazione entro tre anni dall’entrata in vigore della Convenzione per la Parte in questione, o dalla disponibilità di risorse finanziarie in
+degli aumenti delle eliminazioni di gas ad effetto serra, nonché una stima dei vantaggi che ne derivano.
+5. Ciascuna Parte che è un Paese sviluppato e ciascun’altra Parte elencata nell’allegato I presenta una prima relazione entro sei mesi dall’entrata in vigore della Convenzione per la Parte in questione. Ciascuna Parte non elencata nell’allegato I presenta la sua prima comunicazione entro tre anni dall’entrata in vigore della
+Convenzione per la Parte in questione, o dalla disponibilità di risorse finanziarie in
 conformità dell’articolo 4, paragrafo 3. Le Parti che sono Paesi meno sviluppati,
 possono presentare la loro prima comunicazione ad una data scelta a loro discrezione. La frequenza delle successive comunicazioni è determinata per tutte le Parti dalla
 Conferenza delle Parti, tenendo conto dello scadenzario differenziato stabilito nel
@@ -902,8 +899,7 @@ organizzazioni internazionali e dal segretariato.
 8. Qualsiasi gruppo di Parti può presentare, tenendo presenti le direttive adottate
 dalla Conferenza delle Parti e salvo preventiva notifica alla Conferenza delle Parti,
 una comunicazione comune relativa all’adempimento degli obblighi derivanti dal
-presente articolo, purché tale comunicazione comprenda informazioni sull’adempimento da parte di ciascuna di queste Parti dei singoli obblighi derivanti dalla
-Convenzione.
+presente articolo, purché tale comunicazione comprenda informazioni sull’adempimento da parte di ciascuna di queste Parti dei singoli obblighi derivanti dalla Convenzione.
 9. Le informazioni che una Parte invia al segretariato con la qualifica di riservate, in
 conformità dei criteri che devono essere stabiliti dalla Conferenza delle Parti, sono
 raccolte dal segretariato per proteggerne la riservatezza, prima di essere messe a
@@ -934,9 +930,7 @@ Composizione delle vertenze
 2. Nel ratificare, accettare, approvare la Convenzione o nell’accedervi oppure in
 qualsiasi momento successivo, una Parte che non sia un’organizzazione regionale di
 integrazione economica, può dichiarare, con atto scritto presentato al depositario,
-che per qualsiasi vertenza concernente l’interpretazione o l’applicazione della
-Convenzione riconosce come obbligatoria ipso facto e senza speciale accordo con
-qualsiasi Parte che accetta lo stesso obbligo:
+che per qualsiasi vertenza concernente l’interpretazione o l’applicazione della Convenzione riconosce come obbligatoria ipso facto e senza speciale accordo con qualsiasi Parte che accetta lo stesso obbligo:
 a)
 
 la presentazione della vertenza alla Corte internazionale di giustizia e/o;
@@ -950,8 +944,7 @@ La Parte che sia un’organizzazione regionale di integrazione economica può fa
 dichiarazione con identico effetto per quanto riguarda l’arbitrato svolto in conformità delle procedure di cui al precedente sottoparagrafo b).
 3. Una dichiarazione fatta in conformità del precedente paragrafo 2 è valida fino
 alla scadenza in essa stabilita o fino al termine di un periodo di tre mesi calcolato a
-decorrere dalla data in cui è stato depositato presso il depositario un avviso di
-revoca.
+decorrere dalla data in cui è stato depositato presso il depositario un avviso di revoca.
 4. Una nuova dichiarazione, un avviso di revoca o la scadenza di una dichiarazione
 non pregiudicano in nessun modo un procedimento in corso presso la Corte internazionale di giustizia o presso il tribunale arbitrale, a meno che le Parti alla controversia stabiliscano diversamente di comune accordo.
 5. Salvo il disposto del precedente paragrafo 2, se 12 mesi dopo la notifica che una
@@ -1073,8 +1066,7 @@ Art. 21
 Disposizioni transitorie
 
 1. Le funzioni del segretariato di cui all’articolo 8 sono svolte a titolo provvisorio
-dal segretariato istituito dall’Assemblea generale delle Nazioni Unite con la risoluzione 45/212 del 21 dicembre 1990, fino al termine della prima sessione della
-Conferenza delle Parti.
+dal segretariato istituito dall’Assemblea generale delle Nazioni Unite con la risoluzione 45/212 del 21 dicembre 1990, fino al termine della prima sessione della Conferenza delle Parti.
 2. Il capo del segretariato interinale di cui al precedente paragrafo 1 opera in stretta
 collaborazione con il Gruppo intergovernativo di esperti dei cambiamenti climatici,
 per garantire che detto gruppo possa soddisfare alle esigenze di una obiettiva consulenza scientifica e tecnica. Possono essere consultati anche altri enti scientifici e
@@ -1164,7 +1156,7 @@ Allegato I12
 Australia
 Austria
 Belgio
-Bielorussia*
+Belarus*
 Bulgaria*
 Canada
 Comunità europea
@@ -1198,21 +1190,23 @@ Romania*
 Slovacchia*
 Slovenia*
 Spagna
-Stati Uniti d’America
+Stati Uniti
 Svezia
 Svizzera
 Turchia
 Ucraina*
 Ungheria*
 
-* Paesi che si trovano in un processo di transizione verso un’economia di mercato.
+*
+
+Paesi che si trovano in un processo di transizione verso un’economia di mercato.
 
 12
 
-22
+Aggiornato dalla mod. adottata l’11 dic. 1997, in vigore per la Svizzera dal 13 ago. 1998
+(RU 2005 1581).
 
-Nuovo testo giusta la dec. adottata l'11 dic. 1997 dalla 3a Conferenza delle parti, in vigore
-dal 13 ago. 1998 (RU 2005 1581).
+22
 
 Cambiamenti climatici
 
@@ -1242,7 +1236,7 @@ Portogallo
 Regno Unito di Gran Bretagna e
 Irlanda del Nord
 Spagna
-Stati Uniti d’America
+Stati Uniti
 Svezia
 Svizzera
 Turchia
@@ -1253,11 +1247,13 @@ Turchia
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 25 gennaio 2005
+Campo d'applicazione il 5 novembre 200713
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Afghanistan
 Albania
@@ -1265,7 +1261,7 @@ Algeria
 Angola
 Antigua e Barbuda
 Arabia Saudita
-Argentina
+Argentina*
 Armenia
 Australia
 Austria
@@ -1283,25 +1279,21 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
-Bulgaria*
+Brunei
+Bulgaria
 Burkina Faso
 Burundi
 Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica*
 Ciad
 Cile
 Cina
 Hong Kong
-Macao a
+Macaoa
 Cipro
-Colombia
-Comore
-Comunità europea
-(CE/UE/CEE)*
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 19 settembre
 3 ottobre
@@ -1327,6 +1319,7 @@ Congo (Kinshasa)
 7 settembre
 27 gennaio
 28 febbraio
+7 agosto
 12 maggio
 2 settembre
 6 gennaio
@@ -1334,14 +1327,19 @@ Congo (Kinshasa)
 19 ottobre
 4 dicembre
 29 marzo
+7 ottobre
 7 giugno
 22 dicembre
 5 gennaio
 8 aprile
 15 dicembre
 15 ottobre
-22 marzo
-31 ottobre
+
+13
+
+24
+
+Entrata in vigore
 
 2002
 1994 A
@@ -1367,6 +1365,7 @@ Congo (Kinshasa)
 2000 A
 1994
 1994
+2007 A
 1995
 1993
 1997
@@ -1374,14 +1373,13 @@ Congo (Kinshasa)
 1994
 1992
 1995
+1993
 1994
 1994
 1993
 2003
 1999
 1997
-1995
-1994
 
 18 dicembre
 1° gennaio
@@ -1407,6 +1405,7 @@ Congo (Kinshasa)
 6 dicembre
 27 aprile
 29 maggio
+5 novembre
 10 agosto
 21 marzo
 6 aprile
@@ -1414,14 +1413,16 @@ Congo (Kinshasa)
 17 gennaio
 21 marzo
 27 giugno
+21 marzo
 5 settembre
 22 marzo
 21 marzo
 8 aprile
 20 dicembre
 13 gennaio
-20 giugno
-29 gennaio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 2002
 1995
@@ -1447,6 +1448,7 @@ Congo (Kinshasa)
 2000
 1994
 1994
+2007
 1995
 1994
 1997
@@ -1454,34 +1456,13 @@ Congo (Kinshasa)
 1995
 1994
 1995
+1994
 1994
 1995
 1994
 2003
 1999
 1998
-1995
-1995
-
-21 dicembre
-14 ottobre
-9 gennaio
-
-1993
-1996
-1995
-
-21 marzo
-12 gennaio
-9 aprile
-
-1994
-1997
-1995
-
-24
-
-Entrata in vigore
 
 0.814.01
 
@@ -1491,15 +1472,25 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Entrata in vigore
+
+Colombia
+Comore
+Comunità europea (CE/UE/CEE)*
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia*
 Cuba*
-Côte d'Ivoire
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1530,116 +1521,96 @@ Guyana
 Haiti
 Honduras
 India
-Indonesia
-Iran
-Irlanda
-Islanda
-Isole Cook
-Isole Marshall
-Israele
 
-5 dicembre
-14 dicembre
+22 marzo
+1995
+31 ottobre
+1994
+21 dicembre 1993
+14 ottobre
+1996
+9 gennaio
+1995
+5 dicembre 1994
+14 dicembre 1993
 26 agosto
+1994
+29 novembre 1994
 8 aprile
+1996
 5 gennaio
-29 novembre
-21 dicembre
+1994
+21 dicembre 1993
 21 giugno
-23 febbraio
-5 dicembre
-4 dicembre
-29 dicembre
-24 aprile
-27 luglio
-5 aprile
-25 febbraio
-2 agosto
-3 maggio
-25 marzo
-21 gennaio
-10 giugno
-29 luglio
-9 dicembre
-6 settembre
-6 gennaio
-28 maggio
-27 agosto
-12 novembre
-4 agosto
-11 agosto
-15 dicembre
-7 maggio
-16 agosto
-27 ottobre
-29 agosto
-25 settembre
-19 ottobre
-1° novembre
-23 agosto
-18 luglio
-20 aprile
-16 giugno
-20 aprile
-8 ottobre
-4 giugno
-
-Entrata in vigore
-
-1994
-1993
-1994
-1996
-1994
-1994
-1993
 1993 A
-1993
-1994
-1995
-1995 A
-1995 A
-1994
-1994
-1993
-1994
-1994
-1994
+7 ottobre
 1998
+23 febbraio
+1993
+5 dicembre 1994
+4 dicembre 1995
+29 dicembre 1995 A
+24 aprile
+1995 A
+27 luglio
 1994
+5 aprile
+1994
+25 febbraio
+1993
+2 agosto
+1994
+3 maggio
+1994
+25 marzo
+1994
+21 gennaio
+1998
+10 giugno
+1994
+29 luglio
 1994 A
-1993
+9 dicembre 1993
+6 settembre 1995
+6 gennaio
 1995
-1995
+28 maggio
 1993
+27 agosto
 1995
-1993
+12 novembre 1993
+4 agosto
 1994
+11 agosto
 1994
-1995
+15 dicembre 1995
+7 maggio
 1993
+16 agosto
 2000 A
+27 ottobre
 1995
+29 agosto
 1994
-1996
+25 settembre 1996
+19 ottobre
 1995
-1993
-1994
-1996
-1994
-1993
-1993
-1992
-1996
+1° novembre 1993
 
+20 giugno
+29 gennaio
+21 marzo
+12 gennaio
+9 aprile
 5 marzo
 21 marzo
 24 novembre
+27 febbraio
 7 luglio
 5 aprile
-27 febbraio
 21 marzo
 21 marzo
+5 gennaio
 21 marzo
 5 marzo
 3 marzo
@@ -1670,22 +1641,21 @@ Entrata in vigore
 24 dicembre
 17 gennaio
 21 marzo
-21 novembre
-16 ottobre
-19 luglio
-21 marzo
-21 marzo
-21 marzo
-2 settembre
 
 1995
+1995
 1994
-1994
-1996
-1994
+1997
+1995
 1995
 1994
 1994
+1995
+1996
+1994
+1994
+1994
+1999
 1994
 1995
 1996
@@ -1716,13 +1686,6 @@ Entrata in vigore
 1996
 1996
 1994
-1994
-1996
-1994
-1994
-1994
-1994
-1996
 25
 
 0.814.01
@@ -1733,9 +1696,18 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Indonesia
+Iran
+Irlanda
+Islanda
+Isole Cook
+Isole Marshall
+Israele
 Italia
-Kazakstan
+Kazakstan*
 Kenya
 Kirghizistan
 Kiribati
@@ -1764,22 +1736,21 @@ Micronesia
 Moldova
 Monaco*
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
 Nauru
 Nepal
 Nicaragua
-Niger
-Nigeria
-Niue
-Norvegia
-Nuova Zelanda
-Oman
-Paesi Bassi*
-Pakistan
-Palau
 
+23 agosto
+18 luglio
+20 aprile
+16 giugno
+20 aprile
+8 ottobre
+4 giugno
 15 aprile
 17 maggio
 30 agosto
@@ -1810,26 +1781,25 @@ Palau
 9 giugno
 20 novembre
 30 settembre
+23 ottobre
 25 agosto
 25 novembre
 16 maggio
 11 novembre
 2 maggio
 31 ottobre
-25 luglio
-29 agosto
-28 febbraio
-9 luglio
-16 settembre
-8 febbraio
-20 dicembre
-1° giugno
-10 dicembre
 
 26
 
 Entrata in vigore
 
+1994
+1996
+1994
+1993
+1993
+1992
+1996
 1994
 1995
 1994
@@ -1860,22 +1830,21 @@ Entrata in vigore
 1995
 1992
 1993
+2006 S
 1995
 1994
 1995
 1993
 1994
 1995
-1995
-1994
-1996 A
-1993
-1993
-1995
-1993
-1994
-1999 A
 
+21 novembre
+16 ottobre
+19 luglio
+21 marzo
+21 marzo
+21 marzo
+2 settembre
 14 luglio
 15 agosto
 28 novembre
@@ -1906,22 +1875,21 @@ Entrata in vigore
 7 settembre
 21 marzo
 21 marzo
+3 giugno
 23 novembre
 23 febbraio
 14 agosto
 21 marzo
 31 luglio
 29 gennaio
-23 ottobre
-27 novembre
-28 maggio
-21 marzo
-21 marzo
-9 maggio
-21 marzo
-30 agosto
-9 marzo
 
+1994
+1996
+1994
+1994
+1994
+1994
+1996
 1994
 1995
 1994
@@ -1952,21 +1920,13 @@ Entrata in vigore
 1995
 1994
 1994
+2006
 1995
 1995
 1995
 1994
 1994
 1996
-1995
-1994
-1996
-1994
-1994
-1995
-1994
-1994
-2000
 
 0.814.01
 
@@ -1976,7 +1936,18 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Niger
+Nigeria
+Niue
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi* b
+Pakistan
+Palau
 Panama
 Papua Nuova Guinea*
 Paraguay
@@ -1984,12 +1955,15 @@ Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito*
+Regno Unito
+Bermuda
+Gibilterra
+Guernesey
 Isola di Man
+Isole Caimane
+Isole Falkland
 Jersey
 Rep. Centrafricana
-Repubblica Ceca*
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -1999,30 +1973,26 @@ Saint Vincent e Grenadine
 Salomone, Isole*
 Samoa
 San Marino
+São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
 Slovacchia*
 Slovenia*
 Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera
-Swaziland
-São Tomé e Príncipe
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
 
+25 luglio
+29 agosto
+28 febbraio
+9 luglio
+16 settembre
+8 febbraio
+20 dicembre
+1° giugno
+10 dicembre
 23 maggio
 16 marzo
 24 febbraio
@@ -2031,11 +2001,14 @@ Tonga
 21 dicembre
 18 aprile
 8 dicembre
+7 marzo
+2 gennaio
+4 aprile
 8 dicembre
+7 marzo
+7 marzo
 8 dicembre
 10 marzo
-7 ottobre
-7 ottobre
 8 giugno
 18 agosto
 28 dicembre
@@ -2045,6 +2018,7 @@ Tonga
 28 dicembre
 29 novembre
 28 ottobre
+29 settembre
 22 settembre
 17 ottobre
 12 marzo
@@ -2054,36 +2028,34 @@ Tonga
 25 agosto
 1° dicembre
 21 dicembre
-23 novembre
-15 ottobre
-29 agosto
-19 novembre
-14 ottobre
-23 giugno
-10 dicembre
-7 ottobre
-29 settembre
-7 gennaio
-17 aprile
-28 dicembre
-8 marzo
-20 luglio
 
 Entrata in vigore
 
 1995
-1993
 1994
-1993
-1994
-1993
 1996 A
-1993
 1993
 1993
 1995
 1993
-1998
+1994
+1999 A
+1995
+1993
+1994
+1993
+1994
+1993
+1996 A
+1993
+2007
+2007
+2006
+1993
+2007
+2007
+1993
+1995
 1994
 1998
 1994
@@ -2093,6 +2065,7 @@ Entrata in vigore
 1994
 1994
 1994
+1999
 1992
 1994
 2001 A
@@ -2102,21 +2075,16 @@ Entrata in vigore
 1994
 1995
 1993
-1993
-1992
-1997
-1993
-1997
-1993
-1993
-1996
-1999
-1998 A
-1996
-1994
-1995
-1998 A
 
+23 ottobre
+27 novembre
+28 maggio
+21 marzo
+21 marzo
+9 maggio
+21 marzo
+30 agosto
+9 marzo
 21 agosto
 21 marzo
 25 maggio
@@ -2125,11 +2093,14 @@ Entrata in vigore
 21 marzo
 17 luglio
 21 marzo
+7 marzo
+2 gennaio
+4 aprile
 21 marzo
+7 marzo
+7 marzo
 21 marzo
 8 giugno
-21 marzo
-5 gennaio
 6 settembre
 16 novembre
 28 marzo
@@ -2139,6 +2110,7 @@ Entrata in vigore
 28 marzo
 27 febbraio
 26 gennaio
+28 dicembre
 21 marzo
 15 gennaio
 12 marzo
@@ -2148,21 +2120,16 @@ Entrata in vigore
 23 novembre
 29 febbraio
 21 marzo
-21 marzo
-21 marzo
-27 novembre
-21 marzo
-12 gennaio
-21 marzo
-21 marzo
-5 gennaio
-28 dicembre
-7 aprile
-16 luglio
-28 marzo
-6 giugno
-18 ottobre
 
+1995
+1994
+1996
+1994
+1994
+1995
+1994
+1994
+2000
 1995
 1994
 1994
@@ -2171,11 +2138,14 @@ Entrata in vigore
 1994
 1996
 1994
+2007
+2007
+2006
 1994
+2007
+2007
 1994
 1995
-1994
-1999
 1994
 1998
 1995
@@ -2185,6 +2155,7 @@ Entrata in vigore
 1995
 1995
 1995
+1999
 1994
 1995
 2001
@@ -2194,20 +2165,6 @@ Entrata in vigore
 1994
 1996
 1994
-1994
-1994
-1997
-1994
-1998
-1994
-1994
-1997
-1999
-1998
-1996
-1995
-1995
-1998
 27
 
 0.814.01
@@ -2218,7 +2175,23 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Sri Lanka
+Stati Uniti
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Timor-Leste
+Togo
+Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
@@ -2236,6 +2209,20 @@ Yemen
 Zambia
 Zimbabwe
 
+23 novembre
+15 ottobre
+29 agosto
+19 novembre
+14 ottobre
+23 giugno
+10 dicembre
+7 ottobre
+7 gennaio
+17 aprile
+28 dicembre
+10 ottobre
+8 marzo
+20 luglio
 24 giugno
 15 luglio
 24 febbraio
@@ -2253,8 +2240,30 @@ Zimbabwe
 28 maggio
 3 novembre
 
+*
+
+a
+
+b
+
+28
+
 Entrata in vigore
 
+1993
+1992
+1997
+1993
+1997
+1993
+1993
+1996
+1998 A
+1996
+1994
+2006 A
+1995
+1998 A
 1994
 1993
 2004 A
@@ -2272,6 +2281,20 @@ Entrata in vigore
 1993
 1992
 
+21 marzo
+21 marzo
+27 novembre
+21 marzo
+12 gennaio
+21 marzo
+21 marzo
+5 gennaio
+7 aprile
+16 luglio
+28 marzo
+8 gennaio
+6 giugno
+18 ottobre
 22 settembre
 21 marzo
 24 maggio
@@ -2291,6 +2314,20 @@ Entrata in vigore
 
 1994
 1994
+1997
+1994
+1998
+1994
+1994
+1997
+1998
+1996
+1995
+2007
+1995
+1998
+1994
+1994
 2004
 1995
 1994
@@ -2307,14 +2344,13 @@ Entrata in vigore
 1994
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese ed inglese possono
-essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese de 15 dic. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.
-*
-
-28
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese ed inglese
+possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
+della dichiarazione cinese de 15 dic. 1999 la Conv. è applicabile dal 20 dic. 1999 anche
+alla RAS Macao.
+La conv. si applica al Regno in Europa.
