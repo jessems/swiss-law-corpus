@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992 über Klimaänderungen (mit Anlagen)"
 lang: "de"
-version: "1998-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/19980813/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-19980813-de-pdf-a.pdf"
+version: "2007-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20070412/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20070412-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Dezember 1993
 In Kraft getreten für die Schweiz am 21. März 1994
 
-(Stand am 5. April 2005)
+(Stand am 5. November 2007)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Änderungen des Erdklimas und ihre nachteiligen Auswirkungen die ganze Menschheit mit Sorge erfüllen,
@@ -58,7 +58,8 @@ AS 1994 1051
 Schutz des ökologischen Gleichgewichts
 
 sowie unter Hinweis darauf, dass die Staaten nach der Charta der Vereinten Nationen3 und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen Ressourcen gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen,
-sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
+sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres
+Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
 Staaten oder in Gebieten ausserhalb der nationalen Hoheitsbereiche kein Schaden
 zugefügt wird,
 in Bekräftigung des Grundsatzes der Souveränität der Staaten bei der internationalen
@@ -83,7 +84,8 @@ Ozonschicht sowie das Montrealer Protokoll von 19875 über Stoffe, die zu einem
 Abbau der Ozonschicht führen, in seiner am 29. Juni 19906 angepassten und geänderten Fassung,
 in Anbetracht der am 7. November 1990 angenommenen Ministererklärung der
 Zweiten Weltklimakonferenz,
-im Bewusstsein der wertvollen analytischen Arbeit, die von vielen Staaten im Bereich der Klimaänderungen geleistet wird, und der wichtigen Beiträge der Weltorganisation für Meteorologie, des Umweltprogramms der Vereinten Nationen und
+im Bewusstsein der wertvollen analytischen Arbeit, die von vielen Staaten im
+Bereich der Klimaänderungen geleistet wird, und der wichtigen Beiträge der Weltorganisation für Meteorologie, des Umweltprogramms der Vereinten Nationen und
 anderer Organe, Organisationen und Gremien der Vereinten Nationen sowie anderer
 internationaler und zwischenstaatlicher Gremien zum Austausch der Ergebnisse der
 wissenschaftlichen Forschung und zur Koordinierung der Forschung,
@@ -158,7 +160,8 @@ haben;
 2.
 
 bedeutet «Klimaänderungen» Änderungen des Klimas, die unmittelbar oder
-mittelbar auf menschliche Tätigkeiten zurückzuführen sind, welche die Zusammensetzung der Erdatmosphäre verändern, und die zu den über vergleichbare Zeiträume beobachteten natürlichen Klimaschwankungen hinzukommen;
+mittelbar auf menschliche Tätigkeiten zurückzuführen sind, welche die
+Zusammensetzung der Erdatmosphäre verändern, und die zu den über vergleichbare Zeiträume beobachteten natürlichen Klimaschwankungen hinzukommen;
 
 3.
 
@@ -222,14 +225,14 @@ von folgenden Grundsätzen leiten:
 Die Vertragsparteien sollen auf der Grundlage der Gerechtigkeit und entsprechend ihren gemeinsamen, aber unterschiedlichen Verantwortlichkeiten
 und ihren jeweiligen Fähigkeiten das Klimasystem zum Wohl heutiger und
 künftiger Generationen schützen. Folglich sollen die Vertragsparteien, die
-entwickelte Länder sind, bei der Bekämpfung der Klimaänderungen und ihrer nachteiligen Auswirkungen die Führung übernehmen.
+entwickelte Länder sind, bei der Bekämpfung der Klimaänderungen und
+ihrer nachteiligen Auswirkungen die Führung übernehmen.
 
 2.
 
-Die speziellen Bedürfnisse und besonderen Gegebenheiten der Vertragsparteien, die Entwicklungsländer sind, vor allem derjenigen, die besonders anfällig für die nachteiligen Auswirkungen der Klimaänderungen sind, sowie
-derjenigen Vertragsparteien, vor allem unter den Entwicklungsländern, die
-nach dem Übereinkommen eine unverhältnismässige oder ungewöhnliche
-Last zu tragen hätten, sollen voll berücksichtigt werden.
+Die speziellen Bedürfnisse und besonderen Gegebenheiten der Vertragsparteien, die Entwicklungsländer sind, vor allem derjenigen, die besonders
+anfällig für die nachteiligen Auswirkungen der Klimaänderungen sind,
+sowie derjenigen Vertragsparteien, vor allem unter den Entwicklungsländern, die nach dem Übereinkommen eine unverhältnismässige oder ungewöhnliche Last zu tragen hätten, sollen voll berücksichtigt werden.
 
 3.
 
@@ -237,12 +240,13 @@ Die Vertragsparteien sollen Vorsorgemassnahmen treffen, um den Ursachen
 der Klimaänderungen vorzubeugen, sie zu verhindern oder so gering wie
 möglich zu halten und die nachteiligen Auswirkungen der Klimaänderungen
 abzuschwächen. In Fällen, in denen ernsthafte oder nicht wiedergutzumachende Schäden drohen, soll das Fehlen einer völligen wissenschaftlichen
-Gewissheit nicht als Grund für das Aufschieben solcher Massnahmen dienen, wobei zu berücksichtigen ist, dass Politiken und Massnahmen zur Bewältigung der Klimaänderungen kostengünstig sein sollten, um weltweite
+Gewissheit nicht als Grund für das Aufschieben solcher Massnahmen dienen, wobei zu berücksichtigen ist, dass Politiken und Massnahmen zur
+Bewältigung der Klimaänderungen kostengünstig sein sollten, um weltweite
 Vorteile zu möglichst geringen Kosten zu gewährleisten. Zur Erreichung
 dieses Zweckes sollen die Politiken und Massnahmen die unterschiedlichen
 sozioökonomischen Zusammenhänge berücksichtigen, umfassend sein, alle
-wichtigen Quellen, Senken und Speicher von Treibhausgasen und die Anpassungsmassnahmen erfassen sowie alle Wirtschaftsbereiche einschliessen.
-Bemühungen zur Bewältigung der Klimaänderungen können von interessierten Vertragsparteien gemeinsam unternommen werden.
+wichtigen Quellen, Senken und Speicher von Treibhausgasen und die
+Anpassungsmassnahmen erfassen sowie alle Wirtschaftsbereiche einschliessen. Bemühungen zur Bewältigung der Klimaänderungen können von interessierten Vertragsparteien gemeinsam unternommen werden.
 
 4.
 
@@ -275,7 +279,8 @@ a)
 nach Artikel 12 nationale Verzeichnisse erstellen, in regelmässigen Abständen aktualisieren, veröffentlichen und der Konferenz der Vertragsparteien
 zur Verfügung stellen, in denen die anthropogenen Emissionen aller nicht
 durch das Montrealer Protokoll7 geregelten Treibhausgase aus Quellen und
-der Abbau solcher Gase durch Senken aufgeführt sind, wobei von der Konferenz der Vertragsparteien zu vereinbarende, vergleichbare Methoden anzuwenden sind;
+der Abbau solcher Gase durch Senken aufgeführt sind, wobei von der Konferenz der Vertragsparteien zu vereinbarende, vergleichbare Methoden
+anzuwenden sind;
 
 b)
 
@@ -298,7 +303,8 @@ Meer, fördern und dabei zusammenarbeiten;
 
 e)
 
-bei der Vorbereitung auf die Anpassung an die Auswirkungen der Klimaänderungen zusammenarbeiten; angemessene integrierte Pläne für die Bewirtschaftung von Küstengebieten, für Wasservorräte und die Landwirtschaft sowie für den Schutz und die Wiederherstellung von Gebieten, die
+bei der Vorbereitung auf die Anpassung an die Auswirkungen der Klimaänderungen zusammenarbeiten; angemessene integrierte Pläne für die
+Bewirtschaftung von Küstengebieten, für Wasservorräte und die Landwirtschaft sowie für den Schutz und die Wiederherstellung von Gebieten, die
 
 SR 0.814.021
 
@@ -319,7 +325,8 @@ möglich zu halten;
 g)
 
 wissenschaftliche, technologische, technische, sozioökonomische und sonstige Forschungsarbeiten sowie die systematische Beobachtung und die Entwicklung von Datenarchiven, die sich mit dem Klimasystem befassen und
-dazu bestimmt sind, das Verständnis zu fördern und die verbleibenden Unsicherheiten in bezug auf Ursachen, Wirkungen, Ausmass und zeitlichen Ablauf der Klimaänderungen sowie die wirtschaftlichen und sozialen Folgen
+dazu bestimmt sind, das Verständnis zu fördern und die verbleibenden Unsicherheiten in bezug auf Ursachen, Wirkungen, Ausmass und zeitlichen
+Ablauf der Klimaänderungen sowie die wirtschaftlichen und sozialen Folgen
 verschiedener Bewältigungsstrategien zu verringern oder auszuschliessen,
 fördern und dabei zusammenarbeiten;
 
@@ -365,8 +372,8 @@ beschlossenen Politiken und Massnahmen ein.
 Schutz des ökologischen Gleichgewichts
 
 unterschiedlichen Ausgangspositionen und Ansätze sowie die unterschiedlichen Wirtschaftsstrukturen und Ressourcen dieser Vertragsparteien und tragen der Notwendigkeit, ein starkes und nachhaltiges Wirtschaftswachstum
-aufrechtzuerhalten, den verfügbaren Technologien und anderen Einzelumständen sowie der Tatsache Rechnung, dass jede dieser Vertragsparteien zu
-dem weltweiten Bemühen um die Verwirklichung des Zieles gerechte und
+aufrechtzuerhalten, den verfügbaren Technologien und anderen Einzelumständen sowie der Tatsache Rechnung, dass jede dieser Vertragsparteien
+zu dem weltweiten Bemühen um die Verwirklichung des Zieles gerechte und
 angemessene Beiträge leisten muss. Diese Vertragsparteien können solche
 Politiken und Massnahmen gemeinsam mit anderen Vertragsparteien durchführen und können andere Vertragsparteien dabei unterstützen, zur Verwirklichung des Zieles des Übereinkommens und insbesondere dieses Buchstabens beizutragen;
 
@@ -478,7 +485,8 @@ in Ländern mit tiefliegenden Küstengebieten;
 
 c)
 
-in Ländern mit Trocken- und Halbtrockengebieten, Waldgebieten und Gebieten, die von Waldschäden betroffen sind;
+in Ländern mit Trocken- und Halbtrockengebieten, Waldgebieten und
+Gebieten, die von Waldschäden betroffen sind;
 
 d)
 
@@ -548,7 +556,8 @@ den Austausch solcher Daten und Analysen zu fördern;
 c)
 
 die speziellen Sorgen und Bedürfnisse der Entwicklungsländer berücksichtigen und an der Verbesserung ihrer im Land vorhandenen Möglichkeiten und
-Mittel zur Beteiligung an den unter den Buchstaben a und b genannten Bemühungen mitwirken.
+Mittel zur Beteiligung an den unter den Buchstaben a und b genannten
+Bemühungen mitwirken.
 
 Art. 6
 
@@ -573,7 +582,8 @@ ii)
 
 den öffentlichen Zugang zu Informationen über die Klimaänderungen
 und ihre Folgen;
-iii) die Beteiligung der Öffentlichkeit an der Beschäftigung mit den Klimaänderungen und ihren Folgen sowie an der Entwicklung geeigneter Gegenmassnahmen;
+iii) die Beteiligung der Öffentlichkeit an der Beschäftigung mit den Klimaänderungen und ihren Folgen sowie an der Entwicklung geeigneter
+Gegenmassnahmen;
 iv) die Ausbildung wissenschaftlichen, technischen und leitenden Personals;
 b)
 
@@ -628,7 +638,8 @@ e)
 
 auf der Grundlage aller ihr nach dem Übereinkommen zur Verfügung gestellten Informationen beurteilt sie die Durchführung des Übereinkommens
 durch die Vertragsparteien, die Gesamtwirkung der aufgrund des Übereinkommens ergriffenen Massnahmen, insbesondere die Auswirkungen auf die
-Umwelt, die Wirtschaft und den Sozialbereich sowie deren kumulative Wirkung, und die bei der Verwirklichung des Zieles des Übereinkommens erreichten Fortschritte;
+Umwelt, die Wirtschaft und den Sozialbereich sowie deren kumulative Wirkung, und die bei der Verwirklichung des Zieles des Übereinkommens
+erreichten Fortschritte;
 
 f)
 
@@ -642,7 +653,8 @@ erforderlichen Angelegenheiten ab;
 
 h)
 
-sie bemüht sich um die Aufbringung finanzieller Mittel nach Artikel 4 Absätze 3, 4 und 5 sowie Artikel 11;
+sie bemüht sich um die Aufbringung finanzieller Mittel nach Artikel 4
+Absätze 3, 4 und 5 sowie Artikel 11;
 
 i)
 
@@ -661,11 +673,13 @@ l)
 
 sie bemüht sich um – und nutzt gegebenenfalls – die Dienste und Mitarbeit
 zuständiger internationaler Organisationen und zwischenstaatlicher und
-nichtstaatlicher Gremien sowie die von diesen zur Verfügung gestellten Informationen;
+nichtstaatlicher Gremien sowie die von diesen zur Verfügung gestellten
+Informationen;
 
 m) sie erfüllt die zur Verwirklichung des Zieles des Übereinkommens notwendigen sonstigen Aufgaben sowie alle anderen ihr aufgrund des Übereinkommens zugewiesenen Aufgaben.
 3. Die Konferenz der Vertragsparteien beschliesst auf ihrer ersten Tagung für sich
-selbst und für die nach dem Übereinkommen eingesetzten Hilfsorgane eine Geschäftsordnung, die das Beschlussverfahren in Angelegenheiten vorsieht, für die
+selbst und für die nach dem Übereinkommen eingesetzten Hilfsorgane eine
+Geschäftsordnung, die das Beschlussverfahren in Angelegenheiten vorsieht, für die
 nicht bereits im Übereinkommen selbst entsprechende Verfahren vorgesehen sind.
 Diese Verfahren können auch die Mehrheiten für bestimmte Beschlussfassungen
 festlegen.
@@ -746,7 +760,8 @@ Hilfsorgan für wissenschaftliche und technologische Beratung
 1. Hiermit wird ein Hilfsorgan für wissenschaftliche und technologische Beratung
 eingesetzt, das der Konferenz der Vertragsparteien und gegebenenfalls deren anderen Hilfsorganen zu gegebener Zeit Informationen und Gutachten zu wissenschaftlichen und technologischen Fragen im Zusammenhang mit dem Übereinkommen zur
 Verfügung stellt. Dieses Organ steht allen Vertragsparteien zur Teilnahme offen; es
-ist fachübergreifend. Es umfasst Regierungsvertreter, die in ihrem jeweiligen Zuständigkeitsgebiet fachlich befähigt sind. Es berichtet der Konferenz der Vertragsparteien regelmässig über alle Aspekte seiner Arbeit.
+ist fachübergreifend. Es umfasst Regierungsvertreter, die in ihrem jeweiligen
+Zuständigkeitsgebiet fachlich befähigt sind. Es berichtet der Konferenz der Vertragsparteien regelmässig über alle Aspekte seiner Arbeit.
 2. Unter Aufsicht der Konferenz der Vertragsparteien und unter Heranziehung
 bestehender zuständiger internationaler Gremien wird dieses Organ wie folgt tätig:
 a)
@@ -790,7 +805,8 @@ tätig:
 a)
 
 Es prüft die nach Artikel 12 Absatz 1 übermittelten Informationen, um die
-Gesamtwirkung der von den Vertragsparteien ergriffenen Massnahmen anhand der neuesten wissenschaftlichen Beurteilungen der Klimaänderungen
+Gesamtwirkung der von den Vertragsparteien ergriffenen Massnahmen
+anhand der neuesten wissenschaftlichen Beurteilungen der Klimaänderungen
 zu beurteilen;
 
 15
@@ -802,7 +818,8 @@ Schutz des ökologischen Gleichgewichts
 b)
 
 es prüft die nach Artikel 12 Absatz 2 übermittelten Informationen, um die
-Konferenz der Vertragsparteien bei der Durchführung der in Artikel 4 Absatz 2 Buchstabe d geforderten Überprüfung zu unterstützen;
+Konferenz der Vertragsparteien bei der Durchführung der in Artikel 4
+Absatz 2 Buchstabe d geforderten Überprüfung zu unterstützen;
 
 c)
 
@@ -849,14 +866,15 @@ nachvollziehbarer Weise.
 zur Durchführung der obigen Bestimmungen, wobei sie die in Artikel 21 Absatz 3
 vorgesehenen vorläufigen Regelungen überprüft und berücksichtigt, und entscheidet,
 ob diese vorläufigen Regelungen beibehalten werden sollen. Innerhalb der darauffolgenden vier Jahre überprüft die Konferenz der Vertragsparteien den Finanzierungsmechanismus und ergreift angemessene Massnahmen.
-5. Die Vertragsparteien, die entwickelte Länder sind, können auch finanzielle Mittel
-im Zusammenhang mit der Durchführung des Übereinkommens auf bilateralem,
+
 16
 
 Klimaänderungen
 
 0.814.01
 
+5. Die Vertragsparteien, die entwickelte Länder sind, können auch finanzielle Mittel
+im Zusammenhang mit der Durchführung des Übereinkommens auf bilateralem,
 regionalem oder multilateralem Weg zur Verfügung stellen, welche die Vertragsparteien, die Entwicklungsländer sind, in Anspruch nehmen können.
 Art. 12
 
@@ -887,7 +905,8 @@ Berechnung globaler Emissionstrends von Bedeutung ist.
 aufgeführte Vertragspartei nimmt in ihre Mitteilung folgende Informationen auf:
 a)
 
-eine genaue Beschreibung der Politiken und Massnahmen, die sie zur Erfüllung ihrer Verpflichtungen nach Artikel 4 Absatz 2 Buchstaben a und b beschlossen hat;
+eine genaue Beschreibung der Politiken und Massnahmen, die sie zur Erfüllung ihrer Verpflichtungen nach Artikel 4 Absatz 2 Buchstaben a und b
+beschlossen hat;
 
 b)
 
@@ -902,12 +921,11 @@ andere in Anlage II aufgeführte entwickelte Vertragspartei Angaben über die na
 Artikel 4 Absätze 3, 4 und 5 ergriffenen Massnahmen.
 4. Die Vertragsparteien, die Entwicklungsländer sind, können auf freiwilliger
 Grundlage Vorhaben zur Finanzierung vorschlagen, einschliesslich spezifischer
-Technologien, Materialien, Ausrüstungen, Techniken oder Verfahren, die zur Durchführung solcher Vorhaben notwendig wären, wenn möglich unter Vorlage
-einer Schätzung aller Mehrkosten, der Verringerung von Emissionen von Treibhausgasen und des zusätzlichen Abbaus solcher Gase sowie einer Schätzung der sich
-daraus ergebenden Vorteile.
-5. Jede Vertragspartei, die ein entwickeltes Land ist, und jede andere in Anlage I
-aufgeführte Vertragspartei übermittelt ihre erste Mitteilung innerhalb von sechs
-Monaten nach Inkrafttreten des Übereinkommens für diese Vertragspartei. Jede
+Technologien, Materialien, Ausrüstungen, Techniken oder Verfahren, die zur Durchführung solcher Vorhaben notwendig wären, wenn möglich unter Vorlage einer
+Schätzung aller Mehrkosten, der Verringerung von Emissionen von Treibhausgasen
+und des zusätzlichen Abbaus solcher Gase sowie einer Schätzung der sich daraus
+ergebenden Vorteile.
+
 9
 
 SR 0.814.021
@@ -918,6 +936,9 @@ SR 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
+5. Jede Vertragspartei, die ein entwickeltes Land ist, und jede andere in Anlage I
+aufgeführte Vertragspartei übermittelt ihre erste Mitteilung innerhalb von sechs
+Monaten nach Inkrafttreten des Übereinkommens für diese Vertragspartei. Jede
 nicht darin aufgeführte Vertragspartei übermittelt ihre erste Mitteilung innerhalb von
 drei Jahren nach Inkrafttreten des Übereinkommens für diese Vertragspartei oder
 nach der Bereitstellung finanzieller Mittel gemäss Artikel 4 Absatz 3. Vertragsparteien, die zu den am wenigsten entwickelten Ländern gehören, können ihre erste
@@ -955,7 +976,6 @@ Lösung von Fragen der Durchführung des Übereinkommens
 Die Konferenz der Vertragsparteien prüft auf ihrer ersten Tagung die Einführung
 eines mehrseitigen Beratungsverfahrens zur Lösung von Fragen der Durchführung
 des Übereinkommens, das den Vertragsparteien auf Ersuchen zur Verfügung steht.
-
 18
 
 Klimaänderungen
@@ -981,7 +1001,8 @@ Vorlage der Streitigkeit an den Internationalen Gerichtshof und/oder
 
 b)
 
-ein Schiedsverfahren nach Verfahren, die von der Konferenz der Vertragsparteien so bald wie möglich in einer Anlage über ein Schiedsverfahren beschlossen werden.
+ein Schiedsverfahren nach Verfahren, die von der Konferenz der Vertragsparteien so bald wie möglich in einer Anlage über ein Schiedsverfahren
+beschlossen werden.
 
 Eine Vertragspartei, die eine Organisation der regionalen Wirtschaftsintegration ist,
 kann in bezug auf ein Schiedsverfahren nach dem unter Buchstabe b vorgesehenen
@@ -1033,7 +1054,8 @@ dem Annahmeurkunden von mindestens drei Vierteln der Vertragsparteien des
 5. Für jede andere Vertragspartei tritt die Änderung am neunzigsten Tag nach dem
 Zeitpunkt in Kraft, zu dem diese Vertragspartei ihre Urkunde über die Annahme der
 betreffenden Änderung beim Depositar hinterlegt hat.
-6. Im Sinne dieses Artikels bedeutet «anwesende und abstimmende Vertragsparteien» die anwesenden Vertragsparteien, die eine Ja- oder eine Nein-Stimme abgeben.
+6. Im Sinne dieses Artikels bedeutet «anwesende und abstimmende Vertragsparteien» die anwesenden Vertragsparteien, die eine Ja- oder eine Nein-Stimme
+abgeben.
 Art. 16
 
 Beschlussfassung über Anlagen und Änderung von Anlagen
@@ -1059,12 +1081,12 @@ Klimaänderungen
 
 Vertragsparteien, die ihre Notitikation über die Nichtannahme zurücknehmen, tritt
 die Anlage am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem die Rücknahmenotifikation beim Depositar eingeht.
-4. Der Vorschlag von Änderungen von Anlagen des Übereinkommens, die Beschlussfassung darüber und das Inkrafttreten derselben unterliegen demselben Verfahren wie der Vorschlag von Anlagen des Übereinkommens, die Beschlussfassung
-darüber und das Inkrafttreten derselben nach den Absätzen 2 und 3.
-5. Hat die Beschlussfassung über eine Anlage oder eine Änderung einer Anlage
-eine Änderung des Übereinkommens zur Folge, so tritt diese Anlage oder diese
-Änderung einer Anlage erst in Kraft, wenn die Änderung des Übereinkommens
-selbst in Kraft tritt.
+4. Der Vorschlag von Änderungen von Anlagen des Übereinkommens, die
+Beschlussfassung darüber und das Inkrafttreten derselben unterliegen demselben
+Verfahren wie der Vorschlag von Anlagen des Übereinkommens, die Beschlussfassung darüber und das Inkrafttreten derselben nach den Absätzen 2 und 3.
+5. Hat die Beschlussfassung über eine Anlage oder eine Änderung einer Anlage eine
+Änderung des Übereinkommens zur Folge, so tritt diese Anlage oder diese Änderung einer Anlage erst in Kraft, wenn die Änderung des Übereinkommens selbst in
+Kraft tritt.
 Art. 17
 
 Protokolle
@@ -1120,8 +1142,9 @@ dem Bedarf an objektiver wissenschaftlicher und technischer Beratung entsprechen
 kann. Andere massgebliche wissenschaftliche Gremien können auch befragt werden.
 3. Die Globale Umweltfazilität des Entwicklungsprogramms der Vereinten Nationen, des Umweltprogramms der Vereinten Nationen und der Internationalen Bank
 für Wiederaufbau und Entwicklung ist die internationale Einrichtung, der vorläufig
-die Erfüllung der Aufgaben des in Artikel 11 vorgesehenen Finanzierungsmechanismus anvertraut ist. Hierzu sollte die Globale Umweltfazilität angemessen umstrukturiert werden und allen Staaten offenstehen, damit sie den Anforderungen des
-Artikels 11 gerecht werden kann.
+die Erfüllung der Aufgaben des in Artikel 11 vorgesehenen Finanzierungsmechanismus anvertraut ist. Hierzu sollte die Globale Umweltfazilität angemessen
+umstrukturiert werden und allen Staaten offenstehen, damit sie den Anforderungen
+des Artikels 11 gerecht werden kann.
 Art. 22
 
 Ratifikation, Annahme, Genehmigung oder Beitritt
@@ -1190,7 +1213,7 @@ Geschehen zu New York am 9. Mai 1992
 
 Schutz des ökologischen Gleichgewichts
 
-Anlage I
+Anlage I11
 Australien
 Belarus*
 Belgien
@@ -1207,12 +1230,12 @@ Island
 Italien
 Japan
 Kanada
-Kroatien11 *
+Kroatien*
 Lettland*
-Liechtenstein12
+Liechtenstein
 Litauen*
 Luxemburg
-Monaco13
+Monaco
 
 Neuseeland
 Niederlande
@@ -1224,15 +1247,14 @@ Rumänien*
 Russische Föderation*
 Schweden
 Schweiz
-Slowakei14 *
-Slowenien15 *
+Slowakei*
+Slowenien*
 Spanien
-Tschechische Republik16 *
-...17
+Tschechische Republik*
 Türkei
 Ukraine*
 Ungarn*
-Vereinigte Staaten von Amerika
+Vereinigte Staaten
 Vereinigtes Königreich
 Grossbritannien und Nordirland
 
@@ -1242,27 +1264,8 @@ Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
 11
 
-Engefügt durch Ziff. I des Übereink. vom 11. Dez. 1997, in Kraft getreten seit
-13. Aug. 1998 (AS 2005 1581).
-Engefügt durch Ziff. I des Übereink. vom 11. Dez. 1997, in Kraft getreten seit
-13. Aug. 1998 (AS 2005 1581).
-Engefügt durch Ziff. I des Übereink. vom 11. Dez. 1997, in Kraft getreten seit
-13. Aug. 1998 (AS 2005 1581).
-Engefügt durch Ziff. I des Übereink. vom 11. Dez. 1997, in Kraft getreten seit
-13. Aug. 1998 (AS 2005 1581).
-Engefügt durch Ziff. I des Übereink. vom 11. Dez. 1997, in Kraft getreten seit
-13. Aug. 1998 (AS 2005 1581).
-Engefügt durch Ziff. I des Übereink. vom 11. Dez. 1997, in Kraft getreten seit
-13. Aug. 1998 (AS 2005 1581).
-Aufgehoben durch Ziff. I des Übereink. vom 11. Dez. 1997, mit Wirkung seit
-13. Aug. 1998 (AS 2005 1581).
-
-12
-13
-14
-15
-16
-17
+Bereinigt durch die Änd. vom 11. Dez. 1997, in Kraft für die Schweiz seit 13. Aug. 1998
+(AS 2005 1581).
 
 24
 
@@ -1295,7 +1298,7 @@ Schweden
 Schweiz
 Spanien
 Türkei
-Vereinigte Staaten von Amerika
+Vereinigte Staaten
 Vereinigtes Königreich
 Grossbritannien und Nordirland
 
@@ -1305,13 +1308,15 @@ Grossbritannien und Nordirland
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Übereinkommens am 24. Januar 2005
+Geltungsbereich am 5. November 200712
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -1320,7 +1325,7 @@ Algerien
 Angola
 Antigua und Barbuda
 Äquatorialguinea
-Argentinien
+Argentinien*
 Armenien
 Aserbaidschan
 Äthiopien
@@ -1338,6 +1343,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien*
 Burkina Faso
 Burundi
@@ -1350,15 +1356,11 @@ Costa Rica
 Côte d'Ivoire
 Dänemark
 Deutschland
-Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
 
 19. September 2002
 5. Dezember 1994
-3. Oktober 1994 B
+3. Oktober
+1994 B
 9. Juni
 1993
 17. Mai
@@ -1387,17 +1389,21 @@ El Salvador
 2000
 16. Januar
 1996
-31. Oktober 1994
+31. Oktober
+1994
 30. Juni
 1994
 25. August
 1995
-3. Oktober 1994
+3. Oktober
+1994
 7. September 2000 B
 27. Januar
 1994
 28. Februar
 1994
+7. August
+2007 B
 12. Mai
 1995
 2. September 1993
@@ -1416,14 +1422,6 @@ El Salvador
 29. November 1994
 21. Dezember 1993
 9. Dezember 1993
-21. Juni
-1993 B
-7. Oktober 1998
-27. August
-1995
-23. Februar
-1993
-4. Dezember 1995
 
 18. Dezember 2002
 5. März
@@ -1470,6 +1468,7 @@ El Salvador
 1994
 29. Mai
 1994
+5. November 2007
 10. August
 1995
 21. März
@@ -1492,17 +1491,13 @@ El Salvador
 1994
 21. März
 1994
-21. März
-1994
-5. Januar
-1999
-25. November 1995
-21. März
-1994
-3. März
-1996
+
+12
 
 26
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.814.01
 
@@ -1512,7 +1507,16 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador
+El Salvador
 Eritrea
 Estland
 Europäische Gemeinschaft
@@ -1547,24 +1551,38 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
-Kasachstan
+Kasachstan*
 Katar
 Kenia
 Kirgisistan
 Kiribati
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
 
+21. Juni
+1993 B
+7. Oktober
+1998
+27. August
+1995
+23. Februar
+1993
+4. Dezember 1995
 24. April
-27. Juli
-
-In-Kraft-Treten
-
 1995 B
+27. Juli
+1994
+
+21. März
+1994
+5. Januar
+1999
+25. November 1995
+21. März
+1994
+3. März
+1996
+23. Juli
+1995
+25. Oktober
 1994
 
 21. Dezember 1993
@@ -1588,11 +1606,13 @@ In-Kraft-Treten
 15. Dezember 1995
 7. Mai
 1993
-27. Oktober 1995
+27. Oktober
+1995
 29. August
 1994
 25. September 1996
-19. Oktober 1995
+19. Oktober
+1995
 1. November 1993
 23. August
 1994
@@ -1614,7 +1634,8 @@ In-Kraft-Treten
 1996
 12. November 1993
 18. Dezember 1995 B
-19. Oktober 1994
+19. Oktober
+1994
 4. Dezember 1992
 29. März
 1995
@@ -1628,20 +1649,6 @@ In-Kraft-Treten
 2000 B
 7. Februar
 1995
-22. März
-1995
-31. Oktober 1994
-14. Oktober 1996
-9. Januar
-1995
-5. Dezember 1994
-14. Dezember 1993
-
-23. Juli
-25. Oktober
-
-1995
-1994
 
 21. März
 1994
@@ -1654,7 +1661,8 @@ In-Kraft-Treten
 21. April
 1998
 8. September 1994
-27. Oktober 1994
+27. Oktober
+1994
 5. Dezember 1995
 9. November 1994
 2. November 1994
@@ -1671,7 +1679,8 @@ In-Kraft-Treten
 21. März
 1994
 21. November 1994
-16. Oktober 1996
+16. Oktober
+1996
 19. Juli
 1994
 21. März
@@ -1704,18 +1713,6 @@ In-Kraft-Treten
 2000
 8. Mai
 1995
-20. Juni
-1995
-29. Januar
-1995
-12. Januar
-1997
-9. April
-1995
-5. März
-1995
-21. März
-1994
 27
 
 0.814.01
@@ -1726,9 +1723,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
 Kroatien*
 Kuba*
 Kuwait
@@ -1757,6 +1762,7 @@ Mikronesien
 Moldau
 Monaco*
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1764,17 +1770,19 @@ Nauru
 Nepal
 Neuseeland
 Nicaragua
-Niederlande*
+Niederlandeb*
 Niger
-Nigeria
-Niue
-Norwegen
-Oman
-Österreich
-Pakistan
-Palau
-Panama
 
+22. März
+1995
+31. Oktober
+1994
+14. Oktober
+1996
+9. Januar
+1995
+5. Dezember 1994
+14. Dezember 1993
 8. April
 1996
 5. Januar
@@ -1807,7 +1815,8 @@ Panama
 17. März
 1994
 28. Dezember 1995
-8. Oktober 1992
+8. Oktober
+1992
 20. Januar
 1994
 4. September 1992
@@ -1820,6 +1829,8 @@ Panama
 1995
 20. November 1992
 30. September 1993
+23. Oktober
+2006 N
 25. August
 1995
 25. November 1994
@@ -1829,26 +1840,24 @@ Panama
 2. Mai
 1994
 16. September 1993
-31. Oktober 1995
+31. Oktober
+1995
 20. Dezember 1993
 25. Juli
 1995
-29. August
-1994
-28. Februar
-1996 B
-9. Juli
-1993
-8. Februar
-1995
-28. Februar
-1994
-1. Juni
-1994
-10. Dezember 1999 B
-23. Mai
-1995
 
+20. Juni
+1995
+29. Januar
+1995
+12. Januar
+1997
+9. April
+1995
+5. März
+1995
+21. März
+1994
 7. Juli
 1996
 5. April
@@ -1875,7 +1884,8 @@ Panama
 1999
 20. Juli
 1994
-11. Oktober 1994
+11. Oktober
+1994
 21. März
 1994
 28. März
@@ -1901,6 +1911,8 @@ Panama
 1994
 21. März
 1994
+3. Juni
+2006
 23. November 1995
 23. Februar
 1995
@@ -1916,21 +1928,7 @@ Panama
 1996
 21. März
 1994
-23. Oktober 1995
-27. November 1994
-28. Mai
-1996
-21. März
-1994
-9. Mai
-1995
-29. Mai
-1994
-30. August
-1994
-9. März
-2000
-21. August
+23. Oktober
 1995
 
 28
@@ -1943,9 +1941,19 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Nigeria
+Niue
+Norwegen
+Oman
+Österreich
+Pakistan
+Palau
+Panama
 Papua-Neuguinea*
 Paraguay
 Peru
@@ -1955,9 +1963,6 @@ Portugal
 Ruanda
 Rumänien
 Russland
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 Salomoninseln*
 Sambia
 Samoa
@@ -1965,9 +1970,9 @@ San Marino
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
-Schweiz*
+Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1976,22 +1981,31 @@ Slowakei*
 Slowenien*
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
 Swasiland
 Syrien
 Tadschikistan
-Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik*
-Tunesien
-Türkei
 
+29. August
+1994
+28. Februar
+1996 B
+9. Juli
+1993
+8. Februar
+1995
+28. Februar
+1994
+1. Juni
+1994
+10. Dezember 1999 B
+23. Mai
+1995
 16. März
 1993
 24. Februar
@@ -2008,22 +2022,19 @@ Türkei
 8. Juni
 1994
 28. Dezember 1994
-7. Januar
-1993
-14. Juni
-1993
-2. Dezember 1996 B
 28. Dezember 1994
 28. Mai
 1993
 29. November 1994
-28. Oktober 1994
+28. Oktober
+1994
 29. September 1999
 28. Dezember 1994 B
 23. Juni
 1993
 10. Dezember 1993
-17. Oktober 1994
+17. Oktober
+1994
 12. März
 2001 B
 22. September 1992
@@ -2037,52 +2048,54 @@ Türkei
 1. Dezember 1995
 21. Dezember 1993
 23. November 1993
+7. Januar
+1993
+14. Juni
+1993
+2. Dezember 1996 B
 29. August
 1997
 19. November 1993
-14. Oktober 1997
-7. Oktober 1996
+14. Oktober
+1997
+7. Oktober
+1996
 4. Januar
 1996 B
 7. Januar
 1998 B
-17. April
-1996
-28. Dezember 1994
-8. März
-1995
-20. Juli
-1998 B
-24. Juni
-1994
-7. Juni
-1994
-7. Oktober 1993
-15. Juli
-1993
-24. Februar
-2004 B
 
+27. November 1994
+28. Mai
+1996
+21. März
+1994
+9. Mai
+1995
+29. Mai
+1994
+30. August
+1994
+9. März
+2000
+21. August
+1995
 21. März
 1994
 25. Mai
 1994
 21. März
 1994
-31. Oktober 1994
-26. Oktober 1994
+31. Oktober
+1994
+26. Oktober
+1994
 21. März
 1994
 16. November 1998
 6. September 1994
 28. März
 1995
-21. März
-1994
-21. März
-1994
-2. März
-1997
 28. März
 1995
 21. März
@@ -2116,6 +2129,12 @@ Türkei
 1994
 21. März
 1994
+21. März
+1994
+21. März
+1994
+2. März
+1997
 27. November 1997
 21. März
 1994
@@ -2127,21 +2146,6 @@ Türkei
 1996
 7. April
 1998
-16. Juli
-1996
-28. März
-1995
-6. Juni
-1995
-18. Oktober 1998
-22. September 1994
-5. September 1994
-21. März
-1994
-21. März
-1994
-24. Mai
-2004
 29
 
 0.814.01
@@ -2152,9 +2156,21 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Tansania
+Thailand
+Timor-Leste
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik*
+Tunesien
+Türkei
 Turkmenistan
 Tuvalu
 Uganda
@@ -2166,16 +2182,41 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
-Vereinigtes Königreich*
+Vereinigtes Königreich
+Bermudas
+Falklandinseln
+Gibraltar
+Guernsey
 Insel Man
 Jersey
+Kaimaninseln
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+17. April
+1996
+28. Dezember 1994
+10. Oktober
+2006 B
+8. März
+1995
+20. Juli
+1998 B
+24. Juni
+1994
+7. Juni
+1994
+7. Oktober
+1993
+15. Juli
+1993
+24. Februar
+2004 B
 5. Juni
 1995 B
-26. Oktober 1993
+26. Oktober
+1993
 8. September 1993
 13. Mai
 1997
@@ -2189,15 +2230,45 @@ Zypern
 1993
 28. Dezember 1994
 29. Dezember 1995 B
-15. Oktober 1992
+15. Oktober
+1992
+8. Dezember 1993
+7. März
+2007
+7. März
+2007
+2. Januar
+2007
+4. April
+2006
 8. Dezember 1993
 8. Dezember 1993
-8. Dezember 1993
+7. März
+2007
 16. November 1994
 10. März
 1995
-15. Oktober 1997
+15. Oktober
+1997
 
+16. Juli
+1996
+28. März
+1995
+8. Januar
+2007
+6. Juni
+1995
+18. Oktober
+1998
+22. September 1994
+5. September 1994
+21. März
+1994
+21. März
+1994
+24. Mai
+2004
 3. September 1995
 21. März
 1994
@@ -2220,10 +2291,20 @@ Zypern
 1994
 21. März
 1994
+7. März
+2007
+7. März
+2007
+2. Januar
+2007
+4. April
+2006
 21. März
 1994
 21. März
 1994
+7. März
+2007
 14. Februar
 1995
 8. Juni
@@ -2235,14 +2316,18 @@ Zypern
 
 a
 
+b
+
 30
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
 Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 15. Dezember 1999 ist das Übereink. seit dem
-20. Dez. 1999 auch in der SAR Macau anwendbar.
+der chinesischen Erklärung vom 15. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999
+auch in der SAR Macau anwendbar.
+Für das Königreich in Europa.
