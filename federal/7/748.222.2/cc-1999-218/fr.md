@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/218"
 title: "Ordonnance du DETEC du 14 avril 1999 sur les titres de vol JAR-FCL pour pilotes d'avion et d'hélicoptère (OJAR-FCL)"
 short: "OJAR-FCL"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/218/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-218-20070101-fr-pdf-a.pdf"
+version: "2007-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/218/20070415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-218-20070415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et d’hélicoptère
 748.222.2
 
 (OJAR-FCL)
-du 14 avril 1999 (Etat le 19 décembre 2006)
+du 14 avril 1999 (Etat le 15 avril 2007)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication,
@@ -146,7 +146,8 @@ produire un certificat médical, établi en conformité avec les dispositions du
 requises.
 2 La fonction de Centre médical aéronautique (AMC: Aeromedical Center), telle
 
-qu’elle est définie dans le règlement JAR-FCL 3, est exercée par l’Institut de médecine aéronautique, à Dübendorf.
+qu’elle est définie dans le règlement JAR-FCL 3, est exercée par l’Institut de médecine aéronautique des Forces aériennes. L’office peut attribuer la fonction d’AMC à
+d’autres organismes, sous réserve de leur accord.12
 Art. 7
 
 Organismes de formation
@@ -168,19 +169,21 @@ ou d’instructeur.
 plus tard le 30 juin 2002 pour les formations de pilote d’avion et le 31 décembre
 2009 pour les formations de pilote d’hélicoptère, les organismes de formation
 devront prouver qu’ils remplissent toutes les conditions d’organisation fixées dans
-les règlements JAR-FCL.12 Ceux qui n’auront pas satisfait à cette exigence recevront
+les règlements JAR-FCL.13 Ceux qui n’auront pas satisfait à cette exigence recevront
 une autorisation d’école limitée à la formation de pilote privé régie par les règlements JAR-FCL et à la formation préparant aux titres de vol régis uniquement par la
 législation nationale.
 4 A compter du 1er juillet 1999, tout organisme de formation de pilotes d’avion sera
 
 tenu de dispenser la formation conformément aux règlements JAR-FCL; l’art. 2,
-al. 3, est réservé. Les formations commencées sur la base du RPN13 avant cette date
+al. 3, est réservé. Les formations commencées sur la base du RPN14 avant cette date
 pourront être achevées dans les conditions définies par ce règlement pour autant
 qu’elles soient terminées au plus tard le 30 juin 2002.
 
 12
 13
+14
 
+Nouvelle teneur selon le ch. II de l'O du DETEC du 16 mars 2007 (RO 2007 1161).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2006 (RO 2006 5369).
 RS 748.222.1
 
@@ -194,9 +197,9 @@ Aviation
 d’hélicoptère sera tenu de dispenser la formation conformément aux règlements
 JAR-FCL; l’art. 2, al. 3, est réservé. Les formations commencées sur la base du RPN
 avant cette date pourront être achevées dans les conditions définies par ce règlement
-pour autant qu’elles soient terminées au plus tard le 31 décembre 2009.14
+pour autant qu’elles soient terminées au plus tard le 31 décembre 2009.15
 6 Les organismes de formation dispensent les formations conformément aux plans
-d’enseignement et aux programmes de formation établis par les règlements JARFCL et par l’office. L’art. 2, al. 3, est réservé.15
+d’enseignement et aux programmes de formation établis par les règlements JARFCL et par l’office. L’art. 2, al. 3, est réservé.16
 
 Art. 8
 
@@ -204,7 +207,7 @@ Pilotes d’avion
 
 1 A compter du 1er juillet 1999, les titulaires d’une licence de pilote d’avion délivrée
 
-conformément au RPN16 pourront obtenir la licence JAR-FCL équivalente pour
+conformément au RPN17 pourront obtenir la licence JAR-FCL équivalente pour
 autant qu’ils remplissent les conditions fixées par les règlements JAR-FCL. Dans le
 cas contraire, leurs droits de pilote resteront limités à la conduite d’avions immatriculés en Suisse.
 2 A compter du 1er juillet 1999, toute nouvelle formation de pilote d’avion devra être
@@ -221,24 +224,24 @@ Pilotes d’hélicoptère
 
 1 A compter du 1er janvier 2007, les titulaires d’une licence de pilote d’hélicoptère
 
-délivrée conformément au RPN17 pourront obtenir la licence JAR-FCL équivalente
+délivrée conformément au RPN18 pourront obtenir la licence JAR-FCL équivalente
 pour autant qu’ils remplissent les conditions fixées par les règlements JAR-FCL.
 Dans le cas contraire, leurs droits de pilote resteront limités à la conduite
-d’hélicoptères immatriculés en Suisse.18
+d’hélicoptères immatriculés en Suisse.19
 2 A compter du 1er janvier 2007, toute nouvelle formation de pilote d’hélicoptère
 
 devra être effectuée conformément aux règlements JAR-FCL, à l’exception des
-formations préparant aux titres de vol régis uniquement par la législation nationale.19
+formations préparant aux titres de vol régis uniquement par la législation nationale.20
 3 A compter du 1er janvier 2007, toute licence de pilote d’hélicoptère sera renouvelée
-conformément aux règlements JAR-FCL.20
+conformément aux règlements JAR-FCL.21
 
-14
 15
 16
 17
 18
 19
 20
+21
 
 4
 
@@ -258,7 +261,7 @@ Titres de vol JAR - FCL, pour pilotes d'avion et d'hélicoptère
 31 décembre 2006 pourront sur demande être prorogées ou renouvelées une fois
 pour une durée de 12 mois, pour autant que les conditions du RPN ou du règlement
 JAR-FCL 2 soient remplies. A l’échéance du délai de 12 mois, les prorogations ou
-les renouvellements seront effectués conformément au règlement JAR-FCL 2.21
+les renouvellements seront effectués conformément au règlement JAR-FCL 2.22
 4 Les extensions et les autorisations qui ne sont pas régies par les règlements JAR-
 
 FCL seront délivrées et renouvelées conformément à la législation nationale.
@@ -272,13 +275,13 @@ FCL relatives notamment à la formation, aux examens d’aptitude et aux contrô
 des compétences, afin de tenir compte entre autres des particularités de la topographie et de l’espace aérien de la Suisse.
 2 Ces directives peuvent être consultées ou obtenues à l’office. Elles sont en outre
 
-publiées sur le site internet22 de l’office.23
+publiées sur le site internet23 de l’office.24
 Art. 11
 
 Refus, retrait ou restriction de la portée d’une licence
 ou d’une autorisation
 
-1 En vertu de l’art. 92 de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)24,
+1 En vertu de l’art. 92 de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)25,
 
 l’office peut refuser de délivrer une licence ou une autorisation JAR-FCL et les privilèges y afférents, prononcer leur retrait temporaire ou définitif ou limiter leur portée, notamment:
 a.
@@ -306,10 +309,10 @@ si le candidat ou le titulaire de la licence ou de l’autorisation n’acquitte
 les taxes imposées.
 
 2 Ces dispositions s’appliquent par analogie aux organismes de formation.
-21
 22
 23
 24
+25
 
 Introduit par le ch. I de l’O du DETEC du 7 déc. 2006 (RO 2006 5369).
 http://www.aviation.admin.ch
@@ -329,7 +332,7 @@ Dérogations
 
 tions de la présente ordonnance ou adopter de nouvelles mesures, notamment pour
 prévenir les cas de rigueur, tenir compte de l’évolution de la technique ou accroître
-la sécurité de l’équipage, des passagers ou des tiers au sol.25
+la sécurité de l’équipage, des passagers ou des tiers au sol.26
 2 Il peut limiter la durée de la dérogation et l’assortir de conditions ou de charges.
 
 Art. 13
@@ -337,7 +340,7 @@ Art. 13
 Modification du droit en vigueur
 
 Le règlement du 25 mars 1975 concernant les licences du personnel navigant de
-l’aéronautique26 (RPN) est modifié comme suit:
+l’aéronautique27 (RPN) est modifié comme suit:
 Art. 1
 ...
 Art. 1a
@@ -352,8 +355,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 1999.
 
-25
 26
+27
 
 6
 
