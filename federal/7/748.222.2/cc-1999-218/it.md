@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/218"
 title: "Ordinanza del DATEC del 14 aprile 1999 concernente le licenze JAR-FCL per piloti d'aeroplano e d'elicottero (OJAR-FCL)"
 short: "OJAR-FCL"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/218/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-218-20070101-it-pdf-a.pdf"
+version: "2007-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/218/20070415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-218-20070415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per piloti d’aeroplano e d’elicottero
 748.222.2
 
 (OJAR-FCL)
-del 14 aprile 1999 (Stato 19 dicembre 2006)
+del 14 aprile 1999 (Stato 15 aprile 2007)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
@@ -142,10 +142,11 @@ Licenze JAR-FCL per piloti d’aeroplano e d’elicottero
 
 748.222.2
 
-2 I compiti del centro medico aeronautico (AMC: Aeromedical Center), previsti dal
-regolamento JAR-FCL 3, sono assunti dall’Istituto di medicina aeronautica di
-Dübendorf.
+2 I compiti del centro medico aeronautico (AMC: Aeromedical Center) previsti dal
 
+regolamento JAR-FCL 3 sono svolti dall’Istituto di medicina aeronautica delle Forze
+aeree. L’Ufficio federale può incaricare anche altri organismi, previo loro consenso,
+di svolgere le funzioni dell’AMC.12
 Art. 7
 
 Organismi di formazione
@@ -168,46 +169,48 @@ un’autorizzazione di tipo nonché per l’autorizzazione a effettuare voli str
 al più tardi tuttavia entro il 30 giugno 2002 per quanto concerne la formazione per
 pilota d’aeroplani e entro il 31 dicembre 2009 per quanto concerne quella per pilota
 d’elicotteri, gli organismi di formazione devono dimostrare di adempire tutte le
-condizioni di esercizio fissate nei regolamenti JAR-FCL.12 Gli organismi che non
+condizioni di esercizio fissate nei regolamenti JAR-FCL.13 Gli organismi che non
 adempiono queste condizioni ottengono un’autorizzazione all’istruzione, limitata
 alla formazione di piloti privati secondo i regolamenti JAR-FCL e alla formazione
 per il conseguimento di licenze basate esclusivamente sulla legislazione nazionale.
 4 A partire dal 1° luglio 1999 tutti gli organismi di formazione per piloti d’aeroplano
 
 sono tenuti a impartire corsi conformemente ai regolamenti JAR-FCL. È fatto salvo
-l’articolo 2 capoverso 3. I corsi di formazione che hanno avuto inizio prima di questa data sulla base del RPA13 possono essere conclusi conformemente a questo regolamento, a condizione che siano portati a termine entro il 30 giugno 2002.
+l’articolo 2 capoverso 3. I corsi di formazione che hanno avuto inizio prima di questa data sulla base del RPA14 possono essere conclusi conformemente a questo regolamento, a condizione che siano portati a termine entro il 30 giugno 2002.
 5 A partire dal 1° gennaio 2007 tutti gli organismi di formazione per piloti d’elicot-
 
 tero sono tenuti a impartire corsi conformemente ai regolamenti JAR-FCL. È fatto
 salvo l’articolo 2 capoverso 3. I corsi di formazione che hanno avuto inizio prima di
 questa data sulla base del RPA possono essere conclusi conformemente a questo
-regolamento, a condizione che siano portati a termine entro il 31 dicembre 2009.14
-6 Gli organismi di formazione tengono i corsi secondo i programmi d’insegnamento
+regolamento, a condizione che siano portati a termine entro il 31 dicembre 2009.15
 
-e di formazione dei regolamenti JAR-FCL e dell’Ufficio federale. È fatto salvo
-l’articolo 2 capoverso 3.15
 12
 13
 14
 15
 
+Nuovo testo giusta il n. II dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2006 (RU 2006 5369).
 RS 748.222.1
 Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2006 (RU 2006 5369).
-Introdotto dal n. I dell’O del DATEC del 7 dic. 2006 (RU 2006 5369).
 
 3
 
 748.222.2
-Art. 8
 
 Aviazione
+
+6 Gli organismi di formazione tengono i corsi secondo i programmi d’insegnamento
+
+e di formazione dei regolamenti JAR-FCL e dell’Ufficio federale. È fatto salvo
+l’articolo 2 capoverso 3.16
+Art. 8
 
 Piloti d’aeroplano
 
 1 A partire dal 1° luglio 1999 i titolari di una licenza per pilota d’aeroplano rilasciata
 
-in base al RPA16 possono ottenere una licenza JAR-FCL equivalente, a condizione
+in base al RPA17 possono ottenere una licenza JAR-FCL equivalente, a condizione
 di adempire le condizioni fissate nei regolamenti JAR-FCL. Se ciò non fosse il caso,
 i loro diritti di pilota rimangono limitati agli aeroplani immatricolati in Svizzera.
 2 A partire dal 1° luglio 1999 tutti i nuovi corsi di formazione per pilota d’aeroplano
@@ -226,24 +229,21 @@ Piloti d’elicottero
 
 1 A partire dal 1° gennaio 2007 i titolari di una licenza per pilota d’elicottero rila-
 
-sciata in base al RPA17 possono ottenere una licenza JAR-FCL equivalente, a condizione di adempire le condizioni fissate nei regolamenti JAR-FCL. Se ciò non fosse il
-caso, i loro diritti di pilota rimangono limitati agli elicotteri immatricolati in Svizzera.18
+sciata in base al RPA18 possono ottenere una licenza JAR-FCL equivalente, a condizione di adempire le condizioni fissate nei regolamenti JAR-FCL. Se ciò non fosse il
+caso, i loro diritti di pilota rimangono limitati agli elicotteri immatricolati in Svizzera.19
 2 A partire dal 1° gennaio 2007 tutti i nuovi corsi di formazione per pilota d’elicot-
 
 tero devono essere impartiti conformemente ai regolamenti JAR-FCL, ad eccezione
 dei corsi per l’ottenimento di autorizzazioni basate esclusivamente sulla legislazione
-nazionale.19
+nazionale.20
 3 A partire dal 1° gennaio 2007 tutte le licenze per pilota d’elicottero sono rinnovate
 
-conformemente ai regolamenti JAR-FCL.20
+conformemente ai regolamenti JAR-FCL.21
 3bis Fino al 31 dicembre 2008 tutte le autorizzazioni del tipo conseguite fino al
 31 dicembre 2006 potranno, su richiesta, essere prorogate o rinnovate una volta per
 un periodo di almeno 12 mesi, a condizione che siano adempiute le condizioni del
 RPA o del regolamento JAR-FCL 2. Scaduto questo periodo, per proroghe o rinnovi
-si applica il regolamento JAR-FCL 2.21
-4 Le estensioni e le autorizzazioni che non sono disciplinate dai regolamenti JAR-
-
-FCL sono rilasciate e rinnovate in base alla legislazione nazionale.
+si applica il regolamento JAR-FCL 2.22
 
 16
 17
@@ -251,9 +251,11 @@ FCL sono rilasciate e rinnovate in base alla legislazione nazionale.
 19
 20
 21
+22
 
 4
 
+Introdotto dal n. I dell’O del DATEC del 7 dic. 2006 (RU 2006 5369).
 RS 748.222.1
 RS 748.222.1
 Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2006 (RU 2006 5369).
@@ -263,9 +265,12 @@ Introdotto dal n. I dell’O del DATEC del 7 dic. 2006 (RU 2006 5369).
 
 Licenze JAR-FCL per piloti d’aeroplano e d’elicottero
 
-Art. 10
-
 748.222.2
+
+4 Le estensioni e le autorizzazioni che non sono disciplinate dai regolamenti JAR-
+
+FCL sono rilasciate e rinnovate in base alla legislazione nazionale.
+Art. 10
 
 Direttive
 
@@ -276,12 +281,12 @@ e verifiche di capacità, per tenere conto tra l’altro delle specificità dell
 dello spazio aereo svizzeri.
 2 Queste direttive possono essere consultate o ottenute presso l’Ufficio federale.
 
-Esse sono pubblicate inoltre sul sito Internet dell’Ufficio federale22.23
+Esse sono pubblicate inoltre sul sito Internet dell’Ufficio federale23.24
 Art. 11
 
 Rifiuto, ritiro o limitazione di una licenza o di un’autorizzazione
 
-1 In applicazione dell’articolo 92 della legge federale del 21 dicembre 194824 sulla
+1 In applicazione dell’articolo 92 della legge federale del 21 dicembre 194825 sulla
 
 navigazione aerea (LNA), l’Ufficio federale può rifiutare il rilascio di una licenza o
 autorizzazione JAR-FCL, decidere il loro ritiro temporaneo o definitivo, compresi i
@@ -319,10 +324,7 @@ Deroghe
 1 In casi giustificati, in particolare per prevenire casi di rigore, per tenere conto
 
 dell’evoluzione tecnica o per una maggiore sicurezza dell’equipaggio, dei passeggeri
-o di terzi, l’Ufficio federale può derogare a singole disposizioni della presente ordinanza o adottare nuovi provvedimenti.25
-2 Esso può limitare la deroga nel tempo e vincolarla a condizioni o oneri.
 
-22
 23
 24
 25
@@ -330,18 +332,21 @@ o di terzi, l’Ufficio federale può derogare a singole disposizioni della pres
 http://www.aviation.admin.ch
 Per. introdotto dal n. I dell’O del DATEC del 7 dic. 2006 (RU 2006 5369).
 RS 748.0
-Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2006 (RU 2006 5369).
 
 5
 
 748.222.2
-Art. 13
 
 Aviazione
 
+o di terzi, l’Ufficio federale può derogare a singole disposizioni della presente ordinanza o adottare nuovi provvedimenti.26
+2 Esso può limitare la deroga nel tempo e vincolarla a condizioni o oneri.
+
+Art. 13
+
 Modifica del diritto vigente
 
-Il regolamento del 25 marzo 197526 concernente le licenze del personale aeronavigante (RPA) è modificato come segue:
+Il regolamento del 25 marzo 197527 concernente le licenze del personale aeronavigante (RPA) è modificato come segue:
 Art. 1
 ...
 Art. 1a
@@ -357,7 +362,9 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° maggio 1999.
 
 26
+27
 
 6
 
+Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2006 (RU 2006 5369).
 RS 748.222.1. Le modifiche qui appresso sono inserite nel R menzionato.

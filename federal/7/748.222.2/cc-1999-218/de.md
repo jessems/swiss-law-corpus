@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/218"
 title: "Verordnung des UVEK vom 14. April 1999 über die JAR-FCL-Lizenzen zum Führen von Flugzeugen und Hubschraubern (VJAR-FCL)"
 short: "VJAR-FCL"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/218/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-218-20070101-de-pdf-a.pdf"
+version: "2007-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/218/20070415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-218-20070415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Flugzeugen und Hubschraubern
 748.222.2
 
 (VJAR-FCL)
-vom 14. April 1999 (Stand am 19. Dezember 2006)
+vom 14. April 1999 (Stand am 15. April 2007)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -145,9 +145,10 @@ JAR-FCL-Lizenzen zum Führen von Flugzeugen und Hubschraubern
 
 verfügt, die für die sichere Ausübung der mit der Lizenz verbundenen Tätigkeiten
 notwendig sind.
-2 Die Aufgaben des flugmedizinischen Zentrums (AMC: Aeromedical Center), die
+2 Die Aufgaben des fliegerärztlichen Zentrums (AMC: Aeromedical Center), die im
 
-im JAR-FCL-3-Reglement vorgesehen sind, werden durch das Fliegerärztliche Institut in Dübendorf wahrgenommen.
+JAR-FCL-3-Reglement vorgesehen sind, werden vom fliegerärztlichen Institut der
+Luftwaffe wahrgenommen. Das Bundesamt kann weitere Stellen, mit ihrer Zustimmung, mit Aufgaben eines AMC betrauen.12
 Art. 7
 
 Ausbildungseinrichtungen
@@ -169,7 +170,7 @@ für Ausbildungen für den Erwerb einer Berufspiloten- und einer Linienpilotenli
 sowie für eine Instrumentenflug-, eine Typen- oder Lehrberechtigung.
 3 Bei der ersten Erneuerung der JAR-FCL-Bewilligung nach Absatz 2, spätestens
 
-aber am 30. Juni 2002 bei der Ausbildung für das Führen von Flugzeugen beziehungsweise am 31. Dezember 2009 bei der Ausbildung für das Führen von Hubschraubern, müssen die Ausbildungseinrichtungen darlegen, dass sie alle Betriebsbedingungen nach den JAR-FCL-Reglementen erfüllen.12 Einrichtungen, die diese
+aber am 30. Juni 2002 bei der Ausbildung für das Führen von Flugzeugen beziehungsweise am 31. Dezember 2009 bei der Ausbildung für das Führen von Hubschraubern, müssen die Ausbildungseinrichtungen darlegen, dass sie alle Betriebsbedingungen nach den JAR-FCL-Reglementen erfüllen.13 Einrichtungen, die diese
 Forderung nicht erfüllen, erhalten eine Schulbewilligung, die auf die Ausbildung
 von Privatpiloten und -pilotinnen nach den JAR-FCL-Reglementen und die Ausbildung für den Erwerb von Ausweisen nach ausschliesslich nationalem Recht
 beschränkt ist.
@@ -178,20 +179,19 @@ beschränkt ist.
 1. Juli 1999 sind alle Ausbildungseinrichtungen für Flugzeugpiloten und
 -pilotinnen verpflichtet, die Ausbildung entsprechend den JAR-FCL-Reglementen
 durchzuführen. Vorbehalten bleibt Artikel 2 Absatz 3. Ausbildungen, die vor diesem
-Zeitpunkt nach dem RFP13 begonnen wurden, können nach diesem Reglement beendet werden, sofern sie bis am 30. Juni 2002 abgeschlossen werden können.
+Zeitpunkt nach dem RFP14 begonnen wurden, können nach diesem Reglement beendet werden, sofern sie bis am 30. Juni 2002 abgeschlossen werden können.
 5 Ab 1. Januar 2007 sind alle Ausbildungseinrichtungen für Hubschrauberpiloten
 
 und -pilotinnen verpflichtet, die Ausbildung nach den JAR-FCL-Reglementen
 durchzuführen. Vorbehalten bleibt Artikel 2 Absatz 3. Ausbildungen, die vor diesem
-Zeitpunkt nach dem RFP begonnen wurden, können nach diesem Reglement beendet
-werden, sofern sie bis am 31. Dezember 2009 abgeschlossen werden können.14
+
 12
 13
 14
 
+Fassung gemäss Ziff. II der V des UVEK vom 16. März 2007 (AS 2007 1161).
 Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 SR 748.222.1
-Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 
 3
 
@@ -199,15 +199,17 @@ Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 
 Luftfahrt
 
+Zeitpunkt nach dem RFP begonnen wurden, können nach diesem Reglement beendet
+werden, sofern sie bis am 31. Dezember 2009 abgeschlossen werden können.15
 6 Die Ausbildungseinrichtungen führen die Ausbildungen gemäss den Lehrplänen
 
 und Ausbildungsprogrammen der JAR-FCL-Reglemente und des Bundesamtes
-durch. Vorbehalten bleibt Artikel 2 Absatz 3.15
+durch. Vorbehalten bleibt Artikel 2 Absatz 3.16
 Art. 8
 
 Flugzeugpiloten und -pilotinnen
 
-1 Ab 1. Juli 1999 können Personen, die einen nach dem RFP16 ausgestellten Flug-
+1 Ab 1. Juli 1999 können Personen, die einen nach dem RFP17 ausgestellten Flug-
 
 zeugpilotenausweis besitzen, eine gleichwertige JAR-FCL-Lizenz erlangen, sofern
 sie die Voraussetzungen der JAR-FCL-Reglemente erfüllen. Andernfalls bleiben
@@ -227,23 +229,19 @@ Art. 9
 
 Hubschrauberpiloten und -pilotinnen
 
-1 Ab 1. Januar 2007 können Personen, die einen nach dem RFP17 ausgestellten
+1 Ab 1. Januar 2007 können Personen, die einen nach dem RFP18 ausgestellten
 
 Hubschrauberpilotenausweis besitzen, eine gleichwertige JAR-FCL-Lizenz erlangen, sofern sie die Voraussetzungen der JAR-FCL-Reglemente erfüllen. Andernfalls
 bleiben ihre Rechte als Piloten und Pilotinnen auf das Führen von in der Schweiz
-registrierten Hubschraubern beschränkt.18
+registrierten Hubschraubern beschränkt.19
 2 Ab 1. Januar 2007 müssen alle neuen Ausbildungen für das Führen von Hub-
 
 schraubern nach den JAR-FCL-Reglementen durchgeführt werden, ausgenommen
-die Ausbildungen für den Erwerb von Bewilligungen nach ausschliesslich nationalem Recht.19
+die Ausbildungen für den Erwerb von Bewilligungen nach ausschliesslich nationalem Recht.20
 3 Ab 1. Januar 2007 werden alle Ausweise für das Führen von Hubschraubern nach
 
-den JAR-FCL-Reglementen erneuert.20
-3bis Bis 31. Dezember 2008 werden auf Antrag alle bis zum 31. Dezember 2006
+den JAR-FCL-Reglementen erneuert.21
 
-erworbenen Musterberechtigungen für eine Dauer von 12 Monaten einmalig verlängert oder erneuert, sofern die Bedingungen gemäss RFP oder JAR-FCL 2 erfüllt
-sind. Nach Ablauf dieser Dauer ist für Verlängerungen oder Erneuerungen das
-Reglement JAR-FCL 2 anwendbar.21
 15
 16
 17
@@ -254,18 +252,22 @@ Reglement JAR-FCL 2 anwendbar.21
 
 4
 
+Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 Eingefügt durch Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 SR 748.222.1
 SR 748.222.1
 Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
-Eingefügt durch Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 
 JAR-FCL-Lizenzen zum Führen von Flugzeugen und Hubschraubern
 
 748.222.2
 
+3bis Bis 31. Dezember 2008 werden auf Antrag alle bis zum 31. Dezember 2006
+erworbenen Musterberechtigungen für eine Dauer von 12 Monaten einmalig verlängert oder erneuert, sofern die Bedingungen gemäss RFP oder JAR-FCL 2 erfüllt
+sind. Nach Ablauf dieser Dauer ist für Verlängerungen oder Erneuerungen das
+Reglement JAR-FCL 2 anwendbar.22
 4 Erweiterungen und Bewilligungen, die nicht in den JAR-FCL-Reglementen gere-
 
 gelt sind, werden nach nationalem Recht erteilt und erneuert.
@@ -279,14 +281,19 @@ mente insbesondere über die Ausbildung der Piloten und Pilotinnen, über die F�
 und flugverkehrstechnischen Besonderheiten der Schweiz Rechnung zu tragen.
 2 Diese Richtlinien können beim Bundesamt eingesehen oder erworben werden. Sie
 
-werden zudem auf der Internetseite des Bundesamtes22 veröffentlicht.23
+werden zudem auf der Internetseite des Bundesamtes23 veröffentlicht.24
 Art. 11
 
 Verweigerung, Entzug oder Einschränkung einer Lizenz oder
 einer Ermächtigung
 
-1 In Anwendung von Artikel 92 des Luftfahrtgesetzes vom 21. Dezember 194824
+1 In Anwendung von Artikel 92 des Luftfahrtgesetzes vom 21. Dezember 194825
 (LFG) kann das Bundesamt die Erteilung einer JAR-FCL-Lizenz oder -Ermächtigung verweigern, diese und die damit verbundenen Rechte vorübergehend oder dauernd entziehen oder deren Gültigkeitsbereich beschränken, namentlich:
+
+22
+23
+24
+25
 
 a.
 
@@ -314,19 +321,7 @@ d.
 wenn die Person, die sich für eine Lizenz oder Ermächtigung bewirbt oder
 eine solche besitzt, die ihr auferlegten Gebühren nicht bezahlt hat.
 
-2 Diese Bestimmungen sind für Ausbildungsbetriebe sinngemäss anwendbar.
-
-Art. 12
-
-Ausnahmen
-
-1 Das Bundesamt kann in begründeten Fällen Ausnahmen von einzelnen Bestim-
-
-mungen dieser Verordnung bewilligen oder neue Massnahmen treffen, namentlich
-22
-23
-24
-
+Eingefügt durch Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 http://www.aviation.admin.ch
 Satz eingefügt durch Ziff. I der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
 SR 748.0
@@ -337,15 +332,24 @@ SR 748.0
 
 Luftfahrt
 
+2 Diese Bestimmungen sind für Ausbildungsbetriebe sinngemäss anwendbar.
+
+Art. 12
+
+Ausnahmen
+
+1 Das Bundesamt kann in begründeten Fällen Ausnahmen von einzelnen Bestim-
+
+mungen dieser Verordnung bewilligen oder neue Massnahmen treffen, namentlich
 um Härtefälle abzuwenden, der technischen Entwicklung Rechnung zu tragen oder
-die Sicherheit der Besatzung, der Passagiere oder Dritter zu erhöhen.25
+die Sicherheit der Besatzung, der Passagiere oder Dritter zu erhöhen.26
 2 Es kann die Ausnahme befristen und mit Bedingungen und Auflagen verbinden.
 
 Art. 13
 
 Änderung des bisherigen Rechtes
 
-Das Reglement vom 25. März 197526 über die Ausweise für Flugpersonal (RFP)
+Das Reglement vom 25. März 197527 über die Ausweise für Flugpersonal (RFP)
 wird wie folgt geändert:
 Art. 1
 ...
@@ -361,8 +365,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 
-25
 26
+27
 
 6
 
