@@ -4,8 +4,8 @@ sr: "0.812.121.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/76"
 title: "Convention du 20 décembre 1988 des Nations Unies contre le trafic illicite de stupéfiants et de substances psychotropes (avec annexe)"
 lang: "fr"
-version: "2005-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20051213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20051213-fr-pdf-a.pdf"
+version: "2007-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20070417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20070417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 16 mars 20051
 Instrument de ratification déposé par la Suisse le 14 septembre 2005
 Entrée en vigueur pour la Suisse le 13 décembre 2005
 
-(Etat le 14 février 2006)
+(Etat le 17 avril 2007)
 
 Les Parties à la présente Convention,
 profondément préoccupées par l’ampleur et l’augmentation de la production, de la
@@ -1757,13 +1757,15 @@ sulfurique sont expressément exclus).
 
 Substances thérapeutiques
 
-Champ d’application le 6 décembre 2005
+Champ d'application le 17 avril 20077
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
 
 Afghanistan
 Afrique du Sud*
@@ -1801,99 +1803,71 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine*
-Hong Kong
-Macao
-Chypre*
-Colombie*
 
 14 février
-14 décembre
+1992
+14 décembre 1998 A
 27 juin
-9 mai
-30 novembre
-23 juillet
-26 octobre
-5 avril
-9 janvier
-28 juin
-13 septembre
-16 novembre
-11 juillet
-22 septembre
-30 janvier
-7 février
-11 octobre
-15 octobre
-15 octobre
-25 octobre
-24 juillet
-23 mai
-27 août
-20 août
-1er septembre
-13 août
-17 juillet
-12 novembre
-24 septembre
-2 juin
-18 février
-7 juillet
-28 octobre
-5 juillet
-8 mai
-13 mars
-25 octobre
-6 juin
-15 décembre
-25 mai
-10 juin
-
-32
-
-Entrée en vigueur
-
-1992
-1998 A
 2001 A
+9 mai
 1995
-1993
+30 novembre 1993
+23 juillet
 1999 A
+26 octobre
 2005 A
+5 avril
 1993 A
+9 janvier
 1992 A
+28 juin
 1993
-1993 A
-1992
+13 septembre 1993 A
+16 novembre 1992
+11 juillet
 1997
-1993 A
+22 septembre 1993 A
+30 janvier
 1989
+7 février
 1990
+11 octobre
 1990
+15 octobre
 1992 A
+15 octobre
 1990
+25 octobre
 1995
+24 juillet
 1996 A
+23 mai
 1997 A
+27 août
 1990 A
+20 août
 1990
-1993 S
+1er septembre 1993 S
+13 août
 1996 A
+17 juillet
 1991
-1993
-1992
+12 novembre 1993
+24 septembre 1992
+2 juin
 1992 A
+18 février
 1993 A
+7 juillet
 2005 A
+28 octobre
 1991
+5 juillet
 1990
+8 mai
 1995 A
+13 mars
 1990
-1989
-1997
-1999
-1990
-1994
 
 14 mai
 14 mars
@@ -1931,11 +1905,10 @@ Entrée en vigueur
 11 novembre
 6 août
 11 novembre
-11 novembre
-1er juillet
-20 décembre
-11 novembre
-8 septembre
+
+7
+
+32
 
 1992
 1999
@@ -1973,24 +1946,37 @@ Entrée en vigueur
 1990
 1995
 1990
-1990
-1997
-1999
-1990
-1994
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+0.812.121.03
 
 Trafic illicite de stupéfiants et de substances psychotropes
 
 Etats parties
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Chine*
+Hong Kong
+Macao
+Chypre*
+Colombie*
 Communauté européenne
 (CE/UE/CEE)
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croatie
 Cuba*
 Danemark* **
@@ -2008,6 +1994,7 @@ Ethiopie
 Fidji
 Finlande**
 France* **
+Gabon
 Gambie
 Géorgie
 Ghana
@@ -2019,22 +2006,36 @@ Guinée-Bissau
 Guyana
 Haïti
 Honduras
-Hongrie
-Iles Cook*
-Inde
-Indonésie*
-Iran*
-Iraq
 
-Ratification
-Adhésion (A)
-Déclaration
-de succession (S)
+25 octobre
+6 juin
+15 décembre
+25 mai
+10 juin
+
+1989
+1997
+1999
+1990
+1994
+
+11 novembre
+1er juillet
+20 décembre
+11 novembre
+8 septembre
+
+1990
+1997
+1999
+1990
+1994
 
 31 décembre
 1er mars
 3 mars
 28 octobre
+19 mars
 28 décembre
 8 février
 25 novembre
@@ -2055,6 +2056,7 @@ de succession (S)
 25 mars
 15 février
 31 décembre
+10 juillet
 23 avril
 8 janvier
 10 avril
@@ -2066,21 +2068,12 @@ de succession (S)
 19 mars
 18 septembre
 11 décembre
-15 novembre
-22 février
-27 mars
-23 février
-7 décembre
-22 juillet
-
-0.812.121.03
-
-Entrée en vigueur
 
 1990
 2000 A
 2004 A
 2005
+2007 A
 1998 A
 1991
 1991
@@ -2101,6 +2094,7 @@ Entrée en vigueur
 1993 A
 1994
 1990
+2006
 1996 A
 1998 A
 1990
@@ -2112,17 +2106,12 @@ Entrée en vigueur
 1993 A
 1995 A
 1991
-1996
-2005 A
-1990 A
-1999
-1992
-1998 A
 
 31 mars
 30 mai
 1er juin
 26 janvier
+17 juin
 28 mars
 9 mai
 23 février
@@ -2143,6 +2132,7 @@ Entrée en vigueur
 23 juin
 16 mai
 31 mars
+8 octobre
 22 juillet
 8 avril
 11 novembre
@@ -2154,17 +2144,12 @@ Entrée en vigueur
 17 juin
 17 décembre
 10 mars
-13 février
-23 mai
-11 novembre
-24 mai
-7 mars
-20 octobre
 
 1991
 2000
 2004
 2006
+2007
 1999
 1991
 1992
@@ -2185,6 +2170,7 @@ Entrée en vigueur
 1993
 1994
 1991
+2006
 1996
 1998
 1990
@@ -2196,12 +2182,6 @@ Entrée en vigueur
 1993
 1995
 1992
-1997
-2005
-1990
-1999
-1993
-1998
 
 33
 
@@ -2213,9 +2193,15 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
+Déclaration de
+succession (S)
 
+Hongrie
+Iles Cook*
+Inde
+Indonésie*
+Iran*
+Iraq
 Irlande**
 Islande
 Israël*
@@ -2233,6 +2219,7 @@ Lettonie
 Liban*
 Libéria
 Libye
+Liechtenstein*
 Lituanie*
 Luxembourg**
 Macédoine
@@ -2250,15 +2237,15 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
-Myanmar*
-Népal
-Nicaragua
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande
 
+15 novembre
+22 février
+27 mars
+23 février
+7 décembre
+22 juillet
 3 septembre
 2 septembre
 20 mars
@@ -2276,6 +2263,7 @@ Nouvelle-Zélande
 11 mars
 16 septembre
 22 juillet
+9 mars
 8 juin
 29 avril
 13 octobre
@@ -2293,19 +2281,19 @@ Nouvelle-Zélande
 15 février
 23 avril
 25 juin
+23 octobre
 8 juin
-11 juin
-24 juillet
-4 mai
-10 novembre
-1er novembre
-14 novembre
-16 décembre
 
 34
 
 Entrée en vigueur
 
+1996
+2005 A
+1990 A
+1999
+1992
+1998 A
 1996
 1997 A
 2002
@@ -2323,6 +2311,7 @@ Entrée en vigueur
 1996 A
 2005 A
 1996 A
+2007 A
 1998 A
 1992
 1993 A
@@ -2340,100 +2329,82 @@ Entrée en vigueur
 1995 A
 1991
 2003 A
+2006 S
 1998 A
-1991 A
-1991 A
-1990
-1992 A
-1989
-1994
-1998
 
-2 décembre
-1er décembre
-18 juin
-31 mars
-28 mars
-10 septembre
-11 novembre
-28 juillet
-17 janvier
-5 janvier
-1er février
-30 décembre
-26 juin
-25 mai
-9 juin
-15 décembre
-20 octobre
-6 septembre
-28 juillet
-11 janvier
-10 juin
-9 août
-10 janvier
-6 décembre
-29 janvier
-28 mai
-26 janvier
-4 juin
-29 septembre
-11 novembre
-4 octobre
-16 mai
-22 juillet
-23 septembre
-6 septembre
-9 septembre
-22 octobre
-11 novembre
-8 février
-11 novembre
-12 février
-16 mars
-
-1996
+13 février
 1997
-2002
-1991
-1996
-1992
-1990
-1997
-1993
-1995
-2001
-2004
-1995
-1994
-1996
+23 mai
 2005
-1996
-1998
-1992
-1994
-1991
-1993
-1996
-2000
-1996
-1996
-1993
-2001
-1993
-1990
-2004
-1995
-1991
-2003
-1998
-1991
-1991
-1990
-1993
-1990
-1995
+11 novembre 1990
+24 mai
 1999
+7 mars
+1993
+20 octobre
+1998
+2 décembre 1996
+1er décembre 1997
+18 juin
+2002
+31 mars
+1991
+28 mars
+1996
+10 septembre 1992
+11 novembre 1990
+28 juillet
+1997
+17 janvier
+1993
+5 janvier
+1995
+1er février
+2001
+30 décembre 2004
+26 juin
+1995
+25 mai
+1994
+9 juin
+1996
+15 décembre 2005
+20 octobre
+1996
+7 juin
+2007
+6 septembre 1998
+28 juillet
+1992
+11 janvier
+1994
+10 juin
+1991
+9 août
+1993
+10 janvier
+1996
+6 décembre 2000
+29 janvier
+1996
+28 mai
+1996
+26 janvier
+1993
+4 juin
+2001
+29 septembre 1993
+11 novembre 1990
+4 octobre
+2004
+16 mai
+1995
+22 juillet
+1991
+23 septembre 2003
+3 juin
+2006
+6 septembre 1998
 
 Trafic illicite de stupéfiants et de substances psychotropes
 
@@ -2443,11 +2414,18 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
+Myanmar*
+Népal
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande
 Oman
 Ouganda
 Ouzbékistan
@@ -2481,84 +2459,94 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin*
-Saint-Vincent-et-les
-Grenadines
+Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
-Sénégal
-Serbie-et-Monténégro
-Seychelles
-Sierra Leone
-Singapour*
 
-15 mars
-20 août
-24 août
-25 octobre
-13 janvier
-23 août
-8 septembre
-10 mars
-10 mars
-16 janvier
-7 juin
-26 mai
-3 décembre
-4 mai
-15 octobre
-21 septembre
-30 décembre
-21 janvier
-28 juin
-8 février
-8 février
-3 avril
-2 décembre
-8 février
-8 février
-8 février
-7 juillet
-8 février
-17 décembre
-13 mai
-21 août
-19 avril
-10 octobre
-
+11 juin
 1991 A
-1990 A
-1995 A
-1991
-1994
+24 juillet
+1991 A
+4 mai
 1990
-1993
+10 novembre 1992 A
+1er novembre 1989
+14 novembre 1994
+16 décembre 1998
+15 mars
+1991 A
+20 août
+1990 A
+24 août
+1995 A
+25 octobre
+1991
+13 janvier
+1994
+23 août
+1990
+8 septembre 1993
+10 mars
 1999
+10 mars
 1999
+16 janvier
 1992
+7 juin
 1996
+26 mai
 1994
-1991
+3 décembre 1991
+4 mai
 1990 A
+15 octobre
 2001 A
+21 septembre 1993 A
+30 décembre 1993 S
+21 janvier
 1993 A
-1993 S
-1993 A
+28 juin
 1991
+8 février
 1995
+8 février
 1995
+3 avril
 2002
-1993
+2 décembre 1993
+8 février
 1995
+8 février
 1995
+8 février
 1995
+7 juillet
 1997
+8 février
 1995
-1990
+17 décembre 1990
+13 mai
 2002 A
+21 août
 1995 A
+19 avril
 1995 A
+10 octobre
 2000 A
+17 mai
+1994 A
+19 août
+2005 A
+20 juin
+1996 A
 
+9 septembre
+22 octobre
+11 novembre
+8 février
+11 novembre
+12 février
+16 mars
 13 juin
 18 novembre
 22 novembre
@@ -2592,7 +2580,17 @@ Singapour*
 19 novembre
 18 juillet
 8 janvier
+15 août
+17 novembre
+18 septembre
 
+1991
+1991
+1990
+1993
+1990
+1995
+1999
 1991
 1990
 1995
@@ -2626,42 +2624,9 @@ Singapour*
 1995
 1995
 2001
-
-17 mai
-19 août
-20 juin
-27 novembre
-12 mars
-27 février
-6 juin
-23 octobre
-
-1994 A
-2005 A
-1996 A
-1989
-2001 S
-1992 A
-1994
-1997 A
-
-15 août
-17 novembre
-18 septembre
-11 novembre
-27 avril
-27 mai
-4 septembre
-21 janvier
-
 1994
 2005
 1996
-1990
-1992
-1992
-1994
-1998
 
 35
 
@@ -2673,9 +2638,14 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
+Déclaration de
+succession (S)
 
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour*
 Slovaquie
 Slovénie
 Soudan
@@ -2697,12 +2667,18 @@ Turkménistan
 Turquie* **
 Ukraine
 Uruguay
+Vanuatu
 Venezuela*
 Vietnam*
 Yémen*
 Zambie
 Zimbabwe
 
+27 novembre
+12 mars
+27 février
+6 juin
+23 octobre
 28 mai
 6 juillet
 19 novembre
@@ -2724,6 +2700,7 @@ Zimbabwe
 2 avril
 28 août
 10 mars
+26 janvier
 16 juillet
 4 novembre
 25 mars
@@ -2737,6 +2714,11 @@ Zimbabwe
 
 Entrée en vigueur
 
+1989
+2001 S
+1992 A
+1994
+1997 A
 1993 S
 1992 S
 1993
@@ -2758,24 +2740,24 @@ Entrée en vigueur
 1996
 1991
 1995
+2006 A
 1991
 1997 A
 1996
 1993
 1993 A
 
+11 novembre
+27 avril
+27 mai
+4 septembre
+21 janvier
 1er janvier
 25 juin
 17 février
 4 septembre
 20 octobre
-
-1993
-1991
-1994
-1991
-1991
-
+13 décembre
 26 janvier
 1er janvier
 2 décembre
@@ -2791,12 +2773,24 @@ Entrée en vigueur
 1er juillet
 26 novembre
 8 juin
+26 avril
 14 octobre
 2 février
 23 juin
 26 août
 28 octobre
 
+1990
+1992
+1992
+1994
+1998
+1993
+1991
+1994
+1991
+1991
+2005
 1993
 1996
 1991
@@ -2812,6 +2806,7 @@ Entrée en vigueur
 1996
 1991
 1995
+2006
 1991
 1998
 1996
@@ -2830,9 +2825,9 @@ Trafic illicite de stupéfiants et de substances psychotropes
 0.812.121.03
 
 Réserves et déclarations
-Suisse7
+Suisse8
 
-7
+8
 
 a.
 
@@ -2845,7 +2840,7 @@ b.
 Réserve concernant l’art. 3, al. 6 à 8
 La Suisse ne considère les prescriptions de l’art. 3, al. 6 à 8, comme contraignantes que dans la mesure où elles sont compatibles avec la législation pénale et la politique suisse en matière de criminalité.
 
-Art. 1 al. 1 de l'AF du 16 mars 2005 (RO 2006 529)
+Art. 1 al. 1 de l’AF du 16 mars 2005 (RO 2006 529)
 
 37
 
