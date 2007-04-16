@@ -4,8 +4,8 @@ sr: "0.812.121.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/76"
 title: "Übereinkommen vom 20. Dezember 1988 der Vereinten Nationen gegen den unerlaubten Verkehr mit Betäubungsmitteln und psychotropen Stoffen (mit Anlage)"
 lang: "de"
-version: "2005-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20051213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20051213-de-pdf-a.pdf"
+version: "2007-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20070417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20070417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. März 20052
 Schweizerische Ratifikationsurkunde hinterlegt am 14. September 2005
 In Kraft getreten für die Schweiz am 13. Dezember 2005
 
-(Stand am 14. Februar 2006)
+(Stand am 17. April 2007)
 
 Die Vertragsparteien dieses Übereinkommens,
 tief besorgt über Ausmass und Zunahme der unerlaubten Gewinnung von Betäubungsmitteln und psychotropen Stoffen, der unerlaubten Nachfrage nach solchen
@@ -1813,12 +1813,15 @@ Schwefelsäure sind ausgenommen).
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Geltungsbereich am 6. Dezember 2005
+Geltungsbereich am 17. April 20078
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -1855,189 +1858,147 @@ Hongkong
 Macau
 Cook-Inseln*
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Dänemark* **
 Deutschland* **
-Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
 
 14. Februar
+1992
 15. März
+1991
 27. Juni
+2001 B
 9. Mai
+1995
 23. Juli
+1999 B
 26. Oktober
+2005 B
 5. April
+1993 B
 28. Juni
-13. September
-22. September
+1993
+13. September 1993 B
+22. September 1993 B
 11. Oktober
-16. November
+1994 B
+16. November 1992
 30. Januar
+1989
 7. Februar
+1990
 11. Oktober
+1990
 15. Oktober
+1992 B
 15. Oktober
+1990
 25. Oktober
+1995
 24. Juli
+1996 B
 23. Mai
+1997 B
 27. August
+1990 B
 20. August
-1. September
+1990
+1. September 1993 N
 13. August
+1996 B
 17. Juli
-12. November
-24. September
+1991
+12. November 1993
+24. September 1992
 2. Juni
+1992 B
 18. Februar
+1993 B
 13. März
+1990
 25. Oktober
+1989
 6. Juni
-15. Dezember
+1997
+15. Dezember 1999
 22. Februar
+2005 B
 8. Februar
-25. November
-19. Dezember
-30. November
-30. Juni
-21. September
-22. Februar
-23. März
+1991
+25. November 1991
+19. Dezember 1991
+30. November 1993
+
+14. Mai
+1992
+13. Juni
+1991
+25. September 2001
+7. August
+1995
+21. Oktober
+1999
+24. Januar
+2006
+4. Juli
+1993
+26. September 1993
+12. Dezember 1993
+21. Dezember 1993
+9. Januar
+1995
+14. Februar
+1993
+11. November 1990
+11. November 1990
+9. Januar
+1991
+13. Januar
+1993
+13. Januar
+1991
+23. Januar
+1996
+22. Oktober
+1996
+21. August
+1997
+25. November 1990
+18. November 1990
+6. März
+1992
+11. November 1996
+15. Oktober
+1991
+10. Februar
+1994
+23. Dezember 1992
+31. August
+1992
+19. Mai
+1993
+11. November 1990
+11. November 1990
+1. Juli
+1997
+20. Dezember 1999
+23. Mai
+2005
+9. Mai
+1991
+23. Februar
+1992
+18. März
+1992
+28. Februar
+1994
+
+8
 
 34
 
-In-Kraft-Treten
-
-1992
-1991
-2001 B
-1995
-1999 B
-2005 B
-1993 B
-1993
-1993 B
-1993 B
-1994 B
-1992
-1989
-1990
-1990
-1992 B
-1990
-1995
-1996 B
-1997 B
-1990 B
-1990
-1993 N
-1996 B
-1991
-1993
-1992
-1992 B
-1993 B
-1990
-1989
-1997
-1999
-2005 B
-1991
-1991
-1991
-1993
-1993 B
-1993 B
-2001 B
-1990
-
-14. Mai
-13. Juni
-25. September
-7. August
-21. Oktober
-24. Januar
-4. Juli
-26. September
-12. Dezember
-21. Dezember
-9. Januar
-14. Februar
-11. November
-11. November
-9. Januar
-13. Januar
-13. Januar
-23. Januar
-22. Oktober
-21. August
-25. November
-18. November
-6. März
-11. November
-15. Oktober
-10. Februar
-23. Dezember
-31. August
-19. Mai
-11. November
-11. November
-1. Juli
-20. Dezember
-23. Mai
-9. Mai
-23. Februar
-18. März
-28. Februar
-28. September
-20. Dezember
-23. Mai
-11. November
-
-1992
-1991
-2001
-1995
-1999
-2006
-1993
-1993
-1993
-1993
-1995
-1993
-1990
-1990
-1991
-1993
-1991
-1996
-1996
-1997
-1990
-1990
-1992
-1996
-1991
-1994
-1992
-1992
-1993
-1990
-1990
-1997
-1999
-2005
-1991
-1992
-1992
-1994
-1993
-1993
-2001
-1990
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
 
@@ -2047,10 +2008,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador
 Eritrea
 Estland
@@ -2059,6 +2025,7 @@ Europäische Gemeinschaft
 Fidschi
 Finnland**
 Frankreich* **
+Gabun
 Gambia
 Georgien
 Ghana
@@ -2089,192 +2056,155 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
-Kirgisistan
-Kolumbien*
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Süd-)
 
-21. Mai
-30. Januar
-12. Juli
-
+30. Juni
 1993 B
+21. September 1993 B
+22. Februar
+2001 B
+23. März
+1990
+21. Mai
+1993 B
+30. Januar
 2002 B
+12. Juli
 0200 B
 
+28. September 1993
+20. Dezember 1993
+23. Mai
+2001
+11. November 1990
 19. August
+1993
 30. April
+2002
 10. Oktober
-
-1993
-2002
 2000
 
-31. Dezember
+31. Dezember 1990
 25. März
+1993 B
 15. Februar
-31. Dezember
-23. April
-8. Januar
-10. April
-10. Dezember
-28. Januar
-28. Februar
-27. Dezember
-27. Oktober
-19. März
-18. September
-11. Dezember
-27. März
-23. Februar
-22. Juli
-7. Dezember
-3. September
-2. September
-20. März
-31. Dezember
-29. Dezember
-12. Juni
-25. März
-16. April
-7. Juli
-28. Oktober
-5. Juli
-8. Mai
-29. April
-4. Mai
-19. Oktober
-7. Oktober
-10. Juni
-1. März
-3. März
-28. Oktober
-28. Dezember
-
-1990
-1993 B
 1994
-1990
-1996 B
-1998 B
-1990
-1990 B
-1992
-1991
-1990 B
-1995 B
-1993 B
-1995 B
-1991
-1990 B
-1999
-1998 B
-1992
-1996
-1997 B
-2002
-1990
-1995
-1992
-1996
-1990
-2005 B
-1991
-1990
-1995 B
-1997 B
-1990 B
-1992 B
-1994 B
-1994
-2000 B
-2004 B
-2005
-1998 B
-
-31. März
-23. Juni
-16. Mai
-31. März
-22. Juli
-8. April
-11. November
-10. März
-27. April
-29. Mai
-27. März
-25. Januar
-17. Juni
-17. Dezember
-10. März
-11. November
-24. Mai
-20. Oktober
-7. März
-2. Dezember
-1. Dezember
-18. Juni
-31. März
-28. März
-10. September
-23. Juni
-11. November
-5. Oktober
-26. Januar
-11. November
-6. August
-28. Juli
-11. November
-17. Januar
-5. Januar
-8. September
-30. Mai
-1. Juni
-26. Januar
-28. März
-
-1991
-1993
-1994
-1991
-1996
-1998
-1990
-1991
-1992
-1991
-1991
-1996
-1993
-1995
-1992
-1990
-1999
-1998
-1993
-1996
-1997
-2002
-1991
-1996
-1992
-1996
-1990
-2005
-1992
-1990
-1995
-1997
-1990
-1993
-1995
-1994
-2000
-2004
+31. Dezember 1990
+10. Juli
 2006
+23. April
+1996 B
+8. Januar
+1998 B
+10. April
+1990
+10. Dezember 1990 B
+28. Januar
+1992
+28. Februar
+1991
+27. Dezember 1990 B
+27. Oktober
+1995 B
+19. März
+1993 B
+18. September 1995 B
+11. Dezember 1991
+27. März
+1990 B
+23. Februar
 1999
+22. Juli
+1998 B
+7. Dezember 1992
+3. September 1996
+2. September 1997 B
+20. März
+2002
+31. Dezember 1990
+29. Dezember 1995
+12. Juni
+1992
+25. März
+1996
+16. April
+1990
+7. Juli
+2005 B
+28. Oktober
+1991
+5. Juli
+1990
+8. Mai
+1995 B
+29. April
+1997 B
+4. Mai
+1990 B
+19. Oktober
+1992 B
+
+31. März
+1991
+23. Juni
+1993
+16. Mai
+1994
+31. März
+1991
+8. Oktober
+2006
+22. Juli
+1996
+8. April
+1998
+11. November 1990
+10. März
+1991
+27. April
+1992
+29. Mai
+1991
+27. März
+1991
+25. Januar
+1996
+17. Juni
+1993
+17. Dezember 1995
+10. März
+1992
+11. November 1990
+24. Mai
+1999
+20. Oktober
+1998
+7. März
+1993
+2. Dezember 1996
+1. Dezember 1997
+18. Juni
+2002
+31. März
+1991
+28. März
+1996
+10. September 1992
+23. Juni
+1996
+11. November 1990
+5. Oktober
+2005
+26. Januar
+1992
+11. November 1990
+6. August
+1995
+28. Juli
+1997
+11. November 1990
+17. Januar
+1993
+
 35
 
 0.812.121.03
@@ -2285,8 +2215,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Kirgisistan
+Kolumbien*
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait*
@@ -2296,6 +2236,7 @@ Lettland
 Libanon*
 Liberia
 Libyen
+Liechtenstein*
 Litauen*
 Luxemburg**
 Madagaskar
@@ -2313,6 +2254,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar*
 Nepal
@@ -2321,6 +2263,177 @@ Nicaragua
 Niederlande* **
 Aruba*
 Niederländische Antillen*
+
+7. Oktober
+1994 B
+10. Juni
+1994
+1. März
+2000 B
+3. März
+2004 B
+28. Oktober
+2005
+19. März
+2007 B
+28. Dezember 1998 B
+26. Juli
+1993 N
+12. Juni
+1996
+3. November 2000
+1. Oktober
+2004 B
+28. März
+1995 B
+24. Februar
+1994 B
+11. März
+1996 B
+16. September 2005 B
+22. Juli
+1996 B
+9. März
+2007 B
+8. Juni
+1998 B
+29. April
+1992
+12. März
+1991 B
+12. Oktober
+1995 B
+11. Mai
+1993
+7. September 2000
+31. Oktober
+1995 B
+28. Februar
+1996 B
+28. Oktober
+1992
+1. Juli
+1993
+6. März
+2001
+13. Oktober
+1993 B
+11. April
+1990
+6. Juli
+2004 B
+15. Februar
+1995 B
+23. April
+1991
+25. Juni
+2003 B
+23. Oktober
+2006 N
+8. Juni
+1998 B
+11. Juni
+1991 B
+24. Juli
+1991 B
+16. Dezember 1998
+4. Mai
+1990
+8. September 1993
+10. März
+1999
+10. März
+1999
+
+5. Januar
+1995
+8. September 1994
+30. Mai
+2000
+1. Juni
+2004
+26. Januar
+2006
+17. Juni
+2007
+28. März
+1999
+8. Oktober
+1991
+10. September 1996
+1. Februar
+2001
+30. Dezember 2004
+26. Juni
+1995
+25. Mai
+1994
+9. Juni
+1996
+15. Dezember 2005
+20. Oktober
+1996
+7. Juni
+2007
+6. September 1998
+28. Juli
+1992
+10. Juni
+1991
+10. Januar
+1996
+9. August
+1993
+6. Dezember 2000
+29. Januar
+1996
+28. Mai
+1996
+26. Januar
+1993
+29. September 1993
+4. Juni
+2001
+11. Januar
+1994
+11. November 1990
+4. Oktober
+2004
+16. Mai
+1995
+22. Juli
+1991
+23. September 2003
+3. Juni
+2006
+6. September 1998
+9. September 1991
+22. Oktober
+1991
+16. März
+1999
+11. November 1990
+7. Dezember 1993
+10. März
+1999
+10. März
+1999
+
+36
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+
+0.812.121.03
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Niger
 Nigeria
 Norwegen
@@ -2331,203 +2444,6 @@ Panama*
 Paraguay
 Peru*
 Philippinen
-
-26. Juli
-12. Juni
-3. November
-1. Oktober
-28. März
-24. Februar
-11. März
-16. September
-22. Juli
-8. Juni
-29. April
-12. März
-12. Oktober
-11. Mai
-7. September
-31. Oktober
-28. Februar
-28. Oktober
-1. Juli
-6. März
-13. Oktober
-11. April
-6. Juli
-15. Februar
-23. April
-25. Juni
-8. Juni
-11. Juni
-24. Juli
-16. Dezember
-4. Mai
-8. September
-10. März
-10. März
-10. November
-1. November
-14. November
-15. März
-11. Juli
-25. Oktober
-13. Januar
-23. August
-16. Januar
-7. Juni
-
-36
-
-In-Kraft-Treten
-
-1993 N
-1996
-2000
-2004 B
-1995 B
-1994 B
-1996 B
-2005 B
-1996 B
-1998 B
-1992
-1991 B
-1995 B
-1993
-2000
-1995 B
-1996 B
-1992
-1993
-2001
-1993 B
-1990
-2004 B
-1995 B
-1991
-2003 B
-1998 B
-1991 B
-1991 B
-1998
-1990
-1993
-1999
-1999
-1992 B
-1989
-1994
-1991 B
-1997
-1991
-1994
-1990
-1992
-1996
-
-8. Oktober
-10. September
-1. Februar
-30. Dezember
-26. Juni
-25. Mai
-9. Juni
-15. Dezember
-20. Oktober
-6. September
-28. Juli
-10. Juni
-10. Januar
-9. August
-6. Dezember
-29. Januar
-28. Mai
-26. Januar
-29. September
-4. Juni
-11. Januar
-11. November
-4. Oktober
-16. Mai
-22. Juli
-23. September
-6. September
-9. September
-22. Oktober
-16. März
-11. November
-7. Dezember
-10. März
-10. März
-8. Februar
-11. November
-12. Februar
-13. Juni
-9. Oktober
-23. Januar
-13. April
-21. November
-15. April
-5. September
-
-1991
-1996
-2001
-2004
-1995
-1994
-1996
-2005
-1996
-1998
-1992
-1991
-1996
-1993
-2000
-1996
-1996
-1993
-1993
-2001
-1994
-1990
-2004
-1995
-1991
-2003
-1998
-1991
-1991
-1999
-1990
-1993
-1999
-1999
-1993
-1990
-1995
-1991
-1997
-1992
-1994
-1990
-1992
-1996
-
-Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
-
-0.812.121.03
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-In-Kraft-Treten
-
 Polen
 Portugal**
 Ruanda
@@ -2541,7 +2457,7 @@ Saudi-Arabien*
 Schweden* **
 Schweiz*
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -2552,8 +2468,7 @@ Spanien**
 Sri Lanka
 St. Kitts und Nevis
 St. Lucia
-St. Vincent und die
-Grenadinen
+St. Vincent und die Grenadinen
 Südafrika*
 Sudan
 Suriname
@@ -2562,196 +2477,159 @@ Syrien*
 Tadschikistan
 Tansania*
 Thailand*
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei* **
-Turkmenistan
-Uganda
-Ukraine
 
+10. November 1992 B
+1. November 1989
+14. November 1994
+15. März
+1991 B
+11. Juli
+1997
+25. Oktober
+1991
+13. Januar
+1994
+23. August
+1990
+16. Januar
+1992
+7. Juni
+1996
 26. Mai
-3. Dezember
+1994
+3. Dezember 1991
 13. Mai
+2002 B
 21. Januar
-17. Dezember
+1993 B
+17. Dezember 1990
 28. Mai
+1993
 19. August
-10. Oktober
-20. Juni
-9. Januar
-22. Juli
-14. September
-27. November
-12. März
-27. Februar
-6. Juni
-30. Juli
-23. Oktober
-28. Mai
-6. Juli
-13. August
-6. Juni
-19. April
-21. August
-
-1994
-1991
-2002 B
-1993 B
-1990
-1993
 2005 B
+10. Oktober
 2000 B
+20. Juni
 1996 B
+9. Januar
 1992 B
+22. Juli
 1991
-2005
-1989
+14. September 2005
+27. November 1989
+12. März
 2001 N
+27. Februar
 1992 B
+6. Juni
 1994
+30. Juli
 1993 B
+23. Oktober
 1997 B
+28. Mai
 1993 N
+6. Juli
 1992 N
+13. August
 1990
+6. Juni
 1991 B
+19. April
 1995 B
+21. August
 1995 B
-
-24. August
-2. März
-11. August
-21. April
-17. März
-26. August
-17. November
-8. Januar
-18. September
-8. April
-20. Oktober
-
-1994
-1992
-2002
-1993
-1991
-1993
-2005
-2001
-1996
-1992
-1991
-
-11. November
-27. April
-27. Mai
-4. September
-28. Oktober
-21. Januar
-1. Januar
-25. Juni
-11. November
-4. September
-18. Juli
-19. November
-
-1990
-1992
-1992
-1994
-1993
-1998
-1993
-1991
-1990
-1991
-1995
-1995
-
 17. Mai
-14. Dezember
-19. November
-28. Oktober
-3. Oktober
-3. September
-6. Mai
-17. April
-3. Mai
-1. August
-29. April
-17. Februar
-9. Juni
-30. Dezember
-20. September
-2. April
-21. Februar
-20. August
-28. August
-
 1994 B
-1998 B
-1993
+14. Dezember 1998 B
+19. November 1993
+28. Oktober
 1992
+3. Oktober
 1995 B
-1991 B
+3. September 1991 B
+6. Mai
 1996 B
+17. April
 1996
+3. Mai
 2002 B
-1990
-1996 B
-1995
-1995 B
-1993 N
-1990
-1996
-1996 B
-1990 B
-1991
 
-15. August
-14. März
-17. Februar
-26. Januar
-1. Januar
-2. Dezember
-4. August
-16. Juli
-1. August
-11. November
-28. Juli
-18. Mai
-7. September
-1. Januar
-19. Dezember
-1. Juli
-21. Mai
-18. November
-26. November
-
-1994
-1999
-1994
+8. Februar
 1993
-1996
+11. November 1990
+12. Februar
+1995
+13. Juni
 1991
-1996
-1996
+9. Oktober
+1997
+23. Januar
+1992
+13. April
+1994
+21. November 1990
+15. April
+1992
+5. September 1996
+24. August
+1994
+2. März
+1992
+11. August
 2002
-1990
-1996
-1995
-1995
+21. April
 1993
-1990
-1996
-1996
-1990
+17. März
 1991
+26. August
+1993
+17. November 2005
+8. Januar
+2001
+18. September 1996
+8. April
+1992
+20. Oktober
+1991
+13. Dezember 2005
+11. November 1990
+27. April
+1992
+27. Mai
+1992
+4. September 1994
+28. Oktober
+1993
+21. Januar
+1998
+1. Januar
+1993
+25. Juni
+1991
+11. November 1990
+4. September 1991
+18. Juli
+1995
+19. November 1995
+15. August
+1994
+14. März
+1999
+17. Februar
+1994
+26. Januar
+1993
+1. Januar
+1996
+2. Dezember 1991
+4. August
+1996
+16. Juli
+1996
+1. August
+2002
+
 37
 
 0.812.121.03
@@ -2762,11 +2640,25 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei* **
+Turkmenistan
+Uganda
+Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigte Staaten* **
@@ -2784,104 +2676,131 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
-15. November
+1. August
+1990
+29. April
+1996 B
+17. Februar
+1995
+9. Juni
+1995 B
+30. Dezember 1993 N
+20. September 1990
+2. April
+1996
+21. Februar
+1996 B
+20. August
+1990 B
+28. August
+1991
+15. November 1996
 10. März
+1995
 24. August
+1995 B
+26. Januar
+2006 B
 16. Juli
+1991
 12. April
+1990 B
 20. Februar
+1990
 28. Juni
+1991
 8. Februar
+1995
 8. Februar
+1995
 8. Februar
+1995
 3. April
-2. Dezember
+2002
+2. Dezember 1993
 7. Juli
+1997
 8. Februar
+1995
 8. Februar
+1995
 8. Februar
-4. November
+1995
+4. November 1997 B
 15. Oktober
+2001 B
 25. Mai
+1990
+
+11. November 1990
+28. Juli
+1996
+18. Mai
+1995
+7. September 1995
+1. Januar
+1993
+19. Dezember 1990
+1. Juli
+1996
+21. Mai
+1996
+18. November 1990
+26. November 1991
+13. Februar
+1997
+8. Juni
+1995
+22. November 1995
+26. April
+2006
+14. Oktober
+1991
+11. November 1990
+11. November 1990
+26. September 1991
+8. Februar
+1995
+8. Februar
+1995
+8. Februar
+1995
+3. April
+2002
+2. Dezember 1993
+7. Juli
+1997
+8. Februar
+1995
+8. Februar
+1995
+8. Februar
+1995
+2. Februar
+1998
+13. Januar
+2002
+11. November 1990
 
 *
 **
 
-In-Kraft-Treten
-
-1996
-1995
-1995 B
-1991
-1990 B
-1990
-1991
-1995
-1995
-1995
-2002
-1993
-1997
-1995
-1995
-1995
-1997 B
-2001 B
-1990
-
-13. Februar
-8. Juni
-22. November
-14. Oktober
-11. November
-11. November
-26. September
-8. Februar
-8. Februar
-8. Februar
-3. April
-2. Dezember
-7. Juli
-8. Februar
-8. Februar
-8. Februar
-2. Februar
-13. Januar
-11. November
-
-1997
-1995
-1995
-1991
-1990
-1990
-1991
-1995
-1995
-1995
-2002
-1993
-1997
-1995
-1995
-1995
-1998
-2002
-1990
+38
 
 Vorbehalte und Erklärungen
 Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder
+bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
+
+0.812.121.03
 
 Vorbehalte und Erklärungen
-Schweiz8
+Schweiz9
 
-8
-
-38
+9
 
 a.
 
@@ -2896,3 +2815,11 @@ Die Schweiz erachtet die in Artikel 3 Absätze 6–8 enthaltenen Vorschriften
 nur insoweit als verbindlich, als sie mit der schweizerischen Strafgesetzgebung und Kriminalpolitik übereinstimmen.
 
 Art. 1 Abs. 1 des BB vom 16. März 2005 (AS 2006 529)
+
+39
+
+0.812.121.03
+
+40
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
