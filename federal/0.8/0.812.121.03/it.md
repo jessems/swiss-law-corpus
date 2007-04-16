@@ -4,8 +4,8 @@ sr: "0.812.121.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/76"
 title: "Convenzione del 20 dicembre 1988 delle Nazioni Unite contro il traffico illecito di stupefacenti e di sostanze psicotrope (con All.)"
 lang: "it"
-version: "2005-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20051213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20051213-it-pdf-a.pdf"
+version: "2007-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20070417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20070417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 16 marzo 20052
 Strumento di ratifica depositato dalla Svizzera il 14 settembre 2005
 Entrata in vigore per la Svizzera il 13 dicembre 2005
 
-(Stato 14 febbraio 2006)
+(Stato 17 aprile 2007)
 
 Le Parti alla presente Convenzione,
 profondamente preoccupate dall’ampiezza e dall’incremento della produzione, della
@@ -956,17 +956,17 @@ f)
 
 la raccolta di elementi di prova;
 
+Traffico illecito di stupefacenti e di sostanze psicotrope
+
 g)
 
 le tecniche di controllo nelle zone franche e nei porti franchi;
 
-Traffico illecito di stupefacenti e di sostanze psicotrope
-
 h)
 
-0.812.121.03
-
 le tecniche moderne di individuazione e di repressione.
+
+0.812.121.03
 
 3. Le Parti si prestano a vicenda assistenza per pianificare ed eseguire programmi di
 formazione e di ricerca che consentano loro di scambiare conoscenze specializzate
@@ -1011,7 +1011,6 @@ stupefacenti e di sostanze psicotrope
 
 1. Le Parti adottano le misure che esse ritengono appropriate per impedire la deviazione di sostanze figuranti alla Tabella I ed alla Tabella II ai fini della fabbricazione
 illecita di stupefacenti e di sostanze psicotrope e cooperano tra di loro a questo fine.
-
 17
 
 0.812.121.03
@@ -1771,7 +1770,7 @@ dell’acido solforico sono exclusi).
 
 Sostanze terapeutiche
 
-Campo di applicazione il 6 dicembre 2005
+Campo di applicazione il 17 aprile 20078
 Stati partecipanti
 
 Ratifica
@@ -1812,14 +1811,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
 Hong Kong
 Macao
-Cipro*
-Colombia*
-Comore
 
 14 febbraio
 27 giugno
@@ -1854,14 +1851,14 @@ Comore
 28 ottobre
 5 luglio
 8 maggio
+30 dicembre
 9 giugno
 13 marzo
 25 ottobre
 6 giugno
 15 dicembre
-25 maggio
-10 giugno
-1° marzo
+
+8
 
 32
 
@@ -1900,14 +1897,12 @@ Entrata in vigore
 1991
 1990
 1995 A
+1993 S
 1995 A
 1990
 1989
 1997
 1999
-1990
-1994
-2000 A
 
 14 maggio
 25 settembre
@@ -1942,14 +1937,15 @@ Entrata in vigore
 26 gennaio
 11 novembre
 6 agosto
+1° gennaio
 7 settembre
 11 novembre
 11 novembre
 1° luglio
 20 dicembre
-11 novembre
-8 settembre
-30 maggio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1992
 2001
@@ -1984,14 +1980,12 @@ Entrata in vigore
 1992
 1990
 1995
+1993
 1995
 1990
 1990
 1997
 1999
-1990
-1994
-2000
 
 0.812.121.03
 
@@ -1999,10 +1993,21 @@ Traffico illecito di stupefacenti e di sostanze psicotrope
 
 Stati partecipanti
 
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
+Cipro*
+Colombia*
+Comore
 Comunità europea
 (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -2010,6 +2015,7 @@ Croazia
 Cuba*
 Danimarca* **
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -2021,6 +2027,7 @@ Figi
 Filippine
 Finlandia**
 Francia* **
+Gabon
 Gambia
 Georgia
 Germania* **
@@ -2036,21 +2043,27 @@ Guinea
 Guinea-Bissau
 Guyana
 Haiti
-Honduras
-India
-Indonesia*
-Iran*
-Iraq
-Irlanda**
 
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
+25 maggio
+10 giugno
+1° marzo
+
+1990
+1994
+2000 A
+
+11 novembre
+8 settembre
+30 maggio
+
+1990
+1994
+2000
 
 31 dicembre
 3 marzo
 28 ottobre
+19 marzo
 28 dicembre
 8 febbraio
 25 novembre
@@ -2058,6 +2071,7 @@ successione (S)
 12 giugno
 19 dicembre
 30 giugno
+21 settembre
 23 marzo
 15 marzo
 21 maggio
@@ -2069,6 +2083,7 @@ successione (S)
 7 giugno
 15 febbraio
 31 dicembre
+10 luglio
 23 aprile
 8 gennaio
 30 novembre
@@ -2084,24 +2099,18 @@ successione (S)
 27 ottobre
 19 marzo
 18 settembre
-11 dicembre
-27 marzo
-23 febbraio
-7 dicembre
-22 luglio
-3 settembre
-
-Entrata in vigore
 
 1990
 2004 A
 2005
+2007 A
 1998 A
 1991
 1991
 1993 S
 1996
 1991
+1993 A
 1993 A
 1990
 1991
@@ -2114,6 +2123,7 @@ Entrata in vigore
 1996
 1994
 1990
+2006
 1996 A
 1998 A
 1993
@@ -2129,16 +2139,11 @@ Entrata in vigore
 1995 A
 1993 A
 1995 A
-1991
-1990 A
-1999
-1992
-1998 A
-1996
 
 31 marzo
 1° giugno
 26 gennaio
+17 giugno
 28 marzo
 9 maggio
 23 febbraio
@@ -2146,6 +2151,7 @@ Entrata in vigore
 10 settembre
 18 marzo
 28 settembre
+20 dicembre
 11 novembre
 13 giugno
 19 agosto
@@ -2157,6 +2163,7 @@ Entrata in vigore
 5 settembre
 16 maggio
 31 marzo
+8 ottobre
 22 luglio
 8 aprile
 28 febbraio
@@ -2172,22 +2179,18 @@ Entrata in vigore
 25 gennaio
 17 giugno
 17 dicembre
-10 marzo
-11 novembre
-24 maggio
-7 marzo
-20 ottobre
-2 dicembre
 
 1991
 2004
 2006
+2007
 1999
 1991
 1992
 1991
 1996
 1992
+1993
 1993
 1990
 1991
@@ -2200,6 +2203,7 @@ Entrata in vigore
 1996
 1994
 1991
+2006
 1996
 1998
 1994
@@ -2215,12 +2219,6 @@ Entrata in vigore
 1996
 1993
 1995
-1992
-1990
-1999
-1993
-1998
-1996
 
 33
 
@@ -2235,11 +2233,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Honduras
+India
+Indonesia*
+Iran*
+Iraq
+Irlanda**
 Islanda
 Isole Cook*
 Israele*
 Italia**
-Kazakstan
+Kazakistan
 Kenya
 Kirghizistan
 Kuwait*
@@ -2249,6 +2253,7 @@ Lettonia
 Libano*
 Liberia
 Libia
+Liechtenstein*
 Lituania*
 Lussemburgo**
 Macedonia
@@ -2266,19 +2271,18 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar*
 Nepal
 Nicaragua
-Niger
-Nigeria
-Norvegia
-Nuova Zelanda
-Oman
-Paesi Bassi* **
-Antille olandesi*
-Aruba*
 
+11 dicembre
+27 marzo
+23 febbraio
+7 dicembre
+22 luglio
+3 settembre
 2 settembre
 22 febbraio
 20 marzo
@@ -2293,6 +2297,7 @@ Aruba*
 11 marzo
 16 settembre
 22 luglio
+9 marzo
 8 giugno
 29 aprile
 13 ottobre
@@ -2310,23 +2315,22 @@ Aruba*
 15 febbraio
 23 aprile
 25 giugno
+23 ottobre
 8 giugno
 11 giugno
 24 luglio
 4 maggio
-10 novembre
-1° novembre
-14 novembre
-16 dicembre
-15 marzo
-8 settembre
-10 marzo
-10 marzo
 
 34
 
 Entrata in vigore
 
+1991
+1990 A
+1999
+1992
+1998 A
+1996
 1997 A
 2005 A
 2002
@@ -2341,6 +2345,7 @@ Entrata in vigore
 1996 A
 2005 A
 1996 A
+2007 A
 1998 A
 1992
 1993 A
@@ -2358,19 +2363,18 @@ Entrata in vigore
 1995 A
 1991
 2003 A
+2006 S
 1998 A
 1991 A
 1991 A
 1990
-1992 A
-1989
-1994
-1998
-1991 A
-1993
-1999
-1999
 
+10 marzo
+11 novembre
+24 maggio
+7 marzo
+20 ottobre
+2 dicembre
 1° dicembre
 23 maggio
 18 giugno
@@ -2385,6 +2389,7 @@ Entrata in vigore
 9 giugno
 15 dicembre
 20 ottobre
+7 giugno
 6 settembre
 28 luglio
 11 gennaio
@@ -2402,19 +2407,18 @@ Entrata in vigore
 16 maggio
 22 luglio
 23 settembre
+3 giugno
 6 settembre
 9 settembre
 22 ottobre
 11 novembre
-8 febbraio
-11 novembre
-12 febbraio
-16 marzo
-13 giugno
-7 dicembre
-10 marzo
-10 marzo
 
+1992
+1990
+1999
+1993
+1998
+1996
 1997
 2005
 2002
@@ -2429,6 +2433,7 @@ Entrata in vigore
 1996
 2005
 1996
+2007
 1998
 1992
 1994
@@ -2446,18 +2451,11 @@ Entrata in vigore
 1995
 1991
 2003
+2006
 1998
 1991
 1991
 1990
-1993
-1990
-1995
-1999
-1991
-1993
-1999
-1999
 
 0.812.121.03
 
@@ -2470,6 +2468,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi* **
+Antille olandesi*
+Aruba*
 Pakistan
 Panama*
 Paraguay
@@ -2488,8 +2494,6 @@ Isole Vergini britanniche*
 Jersey*
 Montserrat*
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -2501,19 +2505,21 @@ San Marino*
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore*
 Siria*
 Slovacchia
 Slovenia
-Spagna**
-Sri Lanka
-Stati Uniti* **
-Sudafrica*
-Sudan
-Suriname
 
+10 novembre
+1° novembre
+14 novembre
+16 dicembre
+15 marzo
+8 settembre
+10 marzo
+10 marzo
 25 ottobre
 13 gennaio
 23 agosto
@@ -2532,8 +2538,6 @@ Suriname
 7 luglio
 8 febbraio
 15 ottobre
-30 dicembre
-21 settembre
 21 gennaio
 13 maggio
 17 dicembre
@@ -2551,15 +2555,17 @@ Suriname
 3 settembre
 28 maggio
 6 luglio
-13 agosto
-6 giugno
-20 febbraio
-14 dicembre
-19 novembre
-28 ottobre
 
 Entrata in vigore
 
+1992 A
+1989
+1994
+1998
+1991 A
+1993
+1999
+1999
 1991
 1994
 1990
@@ -2578,8 +2584,6 @@ Entrata in vigore
 1997
 1995
 2001 A
-1993 S
-1993 A
 1993 A
 2002 A
 1990
@@ -2597,13 +2601,15 @@ Entrata in vigore
 1991 A
 1993 S
 1992 S
-1990
-1991 A
-1990
-1998 A
-1993
-1992
 
+8 febbraio
+11 novembre
+12 febbraio
+16 marzo
+13 giugno
+7 dicembre
+10 marzo
+10 marzo
 23 gennaio
 13 aprile
 21 novembre
@@ -2622,8 +2628,6 @@ Entrata in vigore
 7 luglio
 8 febbraio
 13 gennaio
-1° gennaio
-20 dicembre
 21 aprile
 11 agosto
 17 marzo
@@ -2641,13 +2645,15 @@ Entrata in vigore
 2 dicembre
 1° gennaio
 25 giugno
-11 novembre
-4 settembre
-11 novembre
-14 marzo
-17 febbraio
-26 gennaio
 
+1993
+1990
+1995
+1999
+1991
+1993
+1999
+1999
 1992
 1994
 1990
@@ -2666,8 +2672,6 @@ Entrata in vigore
 1997
 1995
 2002
-1993
-1993
 1993
 2002
 1991
@@ -2685,12 +2689,6 @@ Entrata in vigore
 1991
 1993
 1991
-1990
-1991
-1990
-1999
-1994
-1993
 
 35
 
@@ -2705,6 +2703,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Spagna**
+Sri Lanka
+Stati Uniti* **
+Sudafrica*
+Sudan
+Suriname
 Svezia* **
 Svizzera*
 Swaziland
@@ -2722,12 +2726,19 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela*
 Vietnam*
 Yemen*
 Zambia
 Zimbabwe
 
+13 agosto
+6 giugno
+20 febbraio
+14 dicembre
+19 novembre
+28 ottobre
 22 luglio
 14 settembre
 3 ottobre
@@ -2745,6 +2756,7 @@ Zimbabwe
 15 novembre
 10 marzo
 24 agosto
+26 gennaio
 16 luglio
 4 novembre
 25 marzo
@@ -2754,8 +2766,16 @@ Zimbabwe
 *
 **
 
+36
+
 Entrata in vigore
 
+1990
+1991 A
+1990
+1998 A
+1993
+1992
 1991
 2005
 1995 A
@@ -2773,12 +2793,19 @@ Entrata in vigore
 1996
 1995
 1995 A
+2006 A
 1991
 1997 A
 1996
 1993
 1993 A
 
+11 novembre
+4 settembre
+11 novembre
+14 marzo
+17 febbraio
+26 gennaio
 20 ottobre
 13 dicembre
 1° gennaio
@@ -2796,12 +2823,19 @@ Entrata in vigore
 13 febbraio
 8 giugno
 22 novembre
+26 aprile
 14 ottobre
 2 febbraio
 23 giugno
 26 agosto
 28 ottobre
 
+1990
+1991
+1990
+1999
+1994
+1993
 1991
 2005
 1996
@@ -2819,6 +2853,7 @@ Entrata in vigore
 1997
 1995
 1995
+2006
 1991
 1998
 1996
@@ -2827,18 +2862,20 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi francese e inglese si possono consultare sul sito internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+Riserve, dichiarazioni ed obiezioni, eccetto quelle della Svizzera, non sono pubblicate
+nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
+
+Traffico illecito di stupefacenti e di sostanze psicotrope
+
+0.812.121.03
 
 Riserve e dichiarazioni
-Svizzera8
+Svizzera9
 
-8
-
-36
+9
 
 a.
 
@@ -2850,14 +2887,9 @@ b.
 
 Riserva concernente l’articolo 3 paragrafi 6–8
 La Svizzera considera vincolanti le prescrizioni di cui all’articolo 3 paragrafi
+6–8 unicamente nella misura in cui concordano con la sua legislazione penale e con la sua politica in materia di lotta alla criminalità.
 
 Art. 1 cpv. 1 del DF del 16 mar. 2005 (RU 2005 529).
-
-Traffico illecito di stupefacenti e di sostanze psicotrope
-
-0.812.121.03
-
-6–8 unicamente nella misura in cui concordano con la sua legislazione penale e con la sua politica in materia di lotta alla criminalità.
 
 37
 
