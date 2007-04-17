@@ -3,16 +3,16 @@ jurisdiction: "NE"
 number: "806.13"
 title: "Arrêté concernant les émoluments perçus pour le contrôle des viandes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56533/fr"
+version: "2007-04-18"
+source: "https://www.lexfind.ch/tolv/56535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10660"
 format: "pdf"
 ---
 
 806.13
-22
-novembre
-2006
+18
+avril
+2007
 
 Arrêté
 concernant les émoluments perçus
@@ -34,53 +34,40 @@ Contrôle du bétail de boucherie abattu:
 
 Fr.
 
-Taxe de base par visite de l'établissement d'abattage ...............
+Taxe de base par visite de l'établissement d'abattage ........................
+a) bovin ...............................................................................................
+b) cheval .............................................................................................
+c) veau de moins de 6 semaines, autre bétail de boucherie ...............
+d) gibier d'élevage à onglons ..............................................................
+e) porc .................................................................................................
+f) sanglier (examen trichinoscopique exclu) .......................................
+g) mouton, chèvre ...............................................................................
+h) volaille domestique, lapin domestique ............................................
 
-20.–
-
-a) bovin ......................................................................................
-
-12.–
-
-b) cheval ...................................................................................
-
-12.–
-
-c) veau, mouton et chèvre de moins de 12 mois, autre bétail de
-boucherie ...............................................................................
-
-8.–
-
-d) gibier d'élevage à onglons .....................................................
-
-8.–
-
-e) porc ........................................................................................
-
-8.–
-
-f) sanglier (examen trichinoscopique exclu) ..............................
-
-12.–
-
-g) mouton et chèvre de plus de 12 mois ....................................
-
-8.–
+20.—
+12.—
+12.—
+8.—
+8.—
+8.—
+8.—
+8.—
+0,20
 
 Art. 2 L'arrêté concernant les émoluments perçus pour le contrôle des
-viandes, du 23 novembre 20054), est abrogé.
+viandes, du 22 novembre 20064), est abrogé.
 Art. 3
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2007.
+Le présent arrêté entre immédiatement en vigueur.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2006 No 90
+FO 2007 No 30
 1)
 RS 817.0
 2)
@@ -88,6 +75,6 @@ RS 817.190
 3)
 RSN 806.12
 4)
-FO 2005 N° 92
+FO 2006 N° 90
 
 1
