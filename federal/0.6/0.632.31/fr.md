@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convention du 4 janvier 1960 instituant l'Association Européenne de Libre-Échange (AELE) (avec annexes, acte final et déclarations)"
 lang: "fr"
-version: "2006-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20060203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20060203-fr-pdf-a.pdf"
+version: "2007-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20070419/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20070419-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 20012
 Instrument de ratification déposé par la suisse le 12 avril 2002
 Entrée en vigueur le 1er juin 2002
 
-(Etat le 1er août 2008)
+(Etat le 19 avril 2007)
 
 La République d’Islande,
 la Principauté de Liechtenstein,
@@ -2711,7 +2711,7 @@ Tabacs bruts ou non fabriqués; déchets de tabac
 
 Régime tarifaire AELE
 
-Annexe D19
+Annexe D
 
 Liste des concessions tarifaires pour les produits agricoles
 Tableau 1
@@ -2734,8 +2734,6 @@ ex 1106.
 ex 2309
 1000
 9003
-
-19
 
 44
 
@@ -2769,9 +2767,6 @@ exempt
 exempt
 
 exempt
-
-Mise à jour selon la D no 1/2008 du Conseil de l’AELE du 16 avril 2008, en vigueur pour
-la Suisse depuis le 1er août 2008 (RO 2008 4073).
 
 0.632.31
 
@@ -2831,7 +2826,7 @@ Fromages et caillebotte.
 22,39
 22,39
 22,39
-exempt20
+exempt19
 
 0203 11 00
 0203. 21 00
@@ -2887,7 +2882,7 @@ et asperges du 1er novembre au 31 mai
 99 00 – – autres
 3,9 %
 
-20
+19
 
 229 %
 10,59
@@ -2902,7 +2897,7 @@ exempt
 exempt
 exempt
 
-Dans les limites d’un contingent tarifaire de 90 tonnes (pour l’année 2008).
+Dans les limites d’un contingent tarifaire de 60 tonnes.
 
 45
 
@@ -3446,7 +3441,7 @@ Régime tarifaire AELE
 
 Tableau 3
 
-Concessions de la Principauté de Liechtenstein21 et de la Suisse
+Concessions de la Principauté de Liechtenstein20 et de la Suisse
 No de tarif suisse
 
 Désignation de la marchandise
@@ -3479,7 +3474,7 @@ ex
 41 10
 42 10
 
-21
+20
 
 50
 
@@ -3589,8 +3584,8 @@ ou mulassière, fraîches, réfrigérées ou congelées:
 (c. no 5)
 0406.
 Fromages et caillebotte, importés dans les limites 21.– à
+d’un contingent tarifaire AELE de 60 tonnes
 442.–
-d’un contingent tarifaire AELE de 90 tonnes22
 0504.
 Boyaux, vessies et estomacs d’animaux, entiers ou
 en morceaux, autres que ceux de poissons, à l’état
@@ -3647,8 +3642,10 @@ imprégnés ou autrement préparés:
 – frais:
 – – du 1er mai au 25 octobre:
 – – – oeillets:
-
-22
+25.–
+10 31 – – – – dans les limites du contingent tarifaire
+(c. no 13)
+– – – roses:
 
 concession
 
@@ -3674,7 +3671,7 @@ exempt
 exempt
 exempt
 
-Pour l’année 2008.
+exempt
 
 51
 
@@ -3691,12 +3688,8 @@ Fr./100 kg brut
 applicable
 (MFN)
 
-10 31 – – – – dans les limites du contingent tarifaire
-25.–
-(c. no 13)
-– – – roses:
-12.50
 10 41 – – – – dans les limites du contingent tarifaire
+12.50
 (c. no 13)
 0604.
 Feuillages, feuilles, rameaux et autres parties de
@@ -3768,7 +3761,6 @@ diamètre n’excédant pas 35 mm:
 
 concession
 
-exempt
 exempt
 
 exempt
@@ -4224,7 +4216,7 @@ AELE – Convention
 Annexe E
 
 Semences
-(art. 11 de la Convention)
+(Art. 11 de la Convention)
 Art. 1
 
 Champ d’application
@@ -4389,9 +4381,9 @@ p. 10).
 Directive 70/457/CEE du Conseil, du 29 septembre 1970, concernant le catalogue commun de variétés des espèces de plantes agricoles (JO no L 225,
 12.10.1970, p. 1), modifiée en dernier lieu par l’Acte d’adhésion de 1994.
 
-2. Textes d’application23
+2. Textes d’application21
 
-23
+21
 
 60
 
@@ -4425,7 +4417,7 @@ AELE – Convention
 
 0.632.31
 
-B. Dispositions de la Suisse:24
+B. Dispositions de la Suisse:22
 –
 
 Loi fédérale du 29 avril 1998 sur l’agriculture (RO 1998 3033).
@@ -4443,7 +4435,7 @@ espèces de grandes cultures et de plantes fourragères (RO 1999 781).
 –
 
 Ordonnance de l’OFAG sur le catalogue des variétés de céréales, de pommes
-de terre, de plantes fourragères et de chanvre (RO 1999 429).25
+de terre, de plantes fourragères et de chanvre (RO 1999 429).23
 
 Section 2 (reconnaissance réciproque des certificats)
 A. Actes législatifs applicables aux Etats de l’AELE parties à l’EEE:
@@ -4469,12 +4461,12 @@ Directive 69/208/CEE du Conseil, du 30 juin 1969, concernant la commercialisatio
 10.7.1969, p. 3), modifiée en dernier lieu par la directive du Conseil
 96/72/CE (JO no L 304, 27.11.1996, p. 10).
 
-2. Textes d’application26
+2. Textes d’application24
 –
 
+22
+23
 24
-25
-26
 
 Directive 75/502/CEE de la Commission, du 25 juillet 1975, limitant la
 commercialisation des semences de pâturin des prés (Poa pratensis L.) aux
@@ -4830,9 +4822,9 @@ Mesures sanitaires et phytosanitaires
 (Art. 12 de la Convention)
 En ce qui concerne les mesures sanitaires et phytosanitaires, les droits et obligations
 des Etats membres sont régis par l’Accord sur l’application des mesures sanitaires et
-phytosanitaires de l’OMC27.
+phytosanitaires de l’OMC25.
 
-27
+25
 
 RS 0.632.20 annexe 1A.4
 
@@ -5206,7 +5198,7 @@ Art. 4
 
 Origine
 
-1. La présente annexe concerne les produits originaires des Etats membres28, sans
+1. La présente annexe concerne les produits originaires des Etats membres26, sans
 préjudice des dispositions particulières prévues dans l’appendice 1.
 2. Au cas où ces produits sont aussi couverts par les accords de reconnaissance
 mutuelle d’évaluation de la conformité entre la Suisse et la Communauté européenne, la présente annexe concerne aussi les produits originaires de la Communauté
@@ -5216,7 +5208,7 @@ d’origine non-préférentielle applicables dans chacun des Etats membres ou, l
 échéant, dans la Communauté européenne. Dans le cas de règles divergentes, les
 règles de l’Etat membre où les marchandises seront mises sur le marché s’appliquent.
 
-28
+26
 
 La Principauté de Liechtenstein est en union douanière avec la Suisse et continuera,
 dans ces circonstances, à utiliser l’origine suisse.
@@ -5517,7 +5509,7 @@ Etats AELE parties à l’EEE
 
 Directive 98/37/CE du Parlement européen et du
 Conseil du 22 de juin 1998 concernant le rapprochement des législations des Etats membres relatives
-aux machines (JO no L 207, 23/7.1998, p. 1)29
+aux machines (JO no L 207, 23/7.1998, p. 1)27
 
 Suisse
 
@@ -5546,15 +5538,15 @@ Liechtenstein:
 Norvège:
 
 Ministry of Social Affairs
-The Government of Liechtenstein30
+The Government of Liechtenstein28
 Ministry of Labour and Government Administration
 
 Suisse
 
 Office fédéral du développement économique et de l’emploi
 
-29
-30
+27
+28
 
 86
 
@@ -5634,7 +5626,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Social Affairs
 Liechtenstein:
-Le Gouvernement du Liechtenstein31
+Le Gouvernement du Liechtenstein29
 Norvège:
 Ministry of Labour and Government Administration;
 Pour les équipements de protection personnelle maritimes:
@@ -5650,7 +5642,7 @@ Pour la désignation des organismes d’évaluation de la conformité, les autor
 désignation respectent les principes généraux de l’appendice 2, ainsi que ceux de
 l’annexe V de la directive 89/686/CEE.
 
-31
+29
 
 88
 
@@ -5696,12 +5688,12 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Industry and Commerce
 Liechtenstein:
-Le Gouvernement du Liechtenstein32
+Le Gouvernement du Liechtenstein30
 Norvège:
 Ministry of Children and Family Affairs
 Suisse
 
-32
+30
 
 Office fédéral de la santé publique
 
@@ -5788,7 +5780,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Health and Social Security
 Liechtenstein:
-Le Gouvernement du Liechtenstein33
+Le Gouvernement du Liechtenstein31
 Norvège:
 Ministry of Health and Social Affairs
 Suisse
@@ -5803,7 +5795,7 @@ désignation respectent les principes généraux de l’appendice 2 de la prése
 ainsi que ceux de l’annexe XI de la directive 93/42/CEE, pour les organismes désignés dans le cadre de cette directive, et de l’annexe VIII de la directive 90/385/CEE,
 pour les organismes désignés dans le cadre de cette directive.
 
-33
+31
 
 Le Gouvernement du Liechtenstein est habilité à nommer à une date ultérieure les
 organes nationaux spécifiques appropriés de l’administration qui seront responsables pour
@@ -5896,7 +5888,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Social Affairs
 Liechtenstein:
-Le Gouvernement du Liechtenstein34
+Le Gouvernement du Liechtenstein32
 Norvège:
 Pour les chaudières à eau chaude:
 Ministry of Local Government and Regional Development
@@ -5904,7 +5896,7 @@ Pour les appareils à gaz/combustibles gazeux:
 Ministry of Labour and Government Administration
 Suisse
 
-34
+32
 
 Office fédéral de l’environnement, des forêts et du paysage
 
@@ -5923,7 +5915,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Social Affairs
 Liechtenstein:
-Le Gouvernement du Liechtenstein35
+Le Gouvernement du Liechtenstein33
 Norvège:
 Pour les chaudières à eau chaude:
 Ministry of Local Government and Regional Development
@@ -5949,7 +5941,7 @@ Dispositions législatives, réglementaires et administratives
 Dispositions visées par l’art. 1, par. 1
 Etats AELE parties à l’EEE
 
-35
+33
 
 94
 
@@ -6013,11 +6005,11 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Social Affairs
 Liechtenstein:
-Le Gouvernement du Liechtenstein36
+Le Gouvernement du Liechtenstein34
 Norvège:
 Ministry of Labour and Government Administration
 Suisse
-36
+34
 
 Office fédéral du développement économique et de l’emploi
 
@@ -6094,7 +6086,7 @@ concernant les exigences de raccordement pour les
 équipements terminaux destinés aux applications avec
 profil d’accès public (PAP) des télécommunications
 européennes numériques sans fil (DECT)
-(95/525/CE) (JO L 300 du 13.12.1995, p. 35)37
+(95/525/CE) (JO L 300 du 13.12.1995, p. 35)35
 Décision de la Commission du 9 juillet 1997 portant
 réglementation technique commune concernant les
 exigences de raccordement applicables à l’interface
@@ -6122,7 +6114,7 @@ l’interface des équipements terminaux pour la
 connexion aux lignes louées analogiques deux fils
 ONP (97/486/CE) (JO L 208, 2.8.1997, p. 44)
 
-37
+35
 
 Entre temps, cette décision de la Commission a été abrogée. Il en sera tenu compte lors de
 la prochaine mise à jour de ce Chapitre.
@@ -6143,7 +6135,7 @@ Décision de la Commission du 28 novembre 1995
 portant réglementation technique commune
 concernant le réseau numérique à intégration de services (RNIS); téléservice de téléphonie à 3,1 kHz,
 exigences de raccordement pour les combinés
-(95/526/CE) (JO L 300 du 13.12.1995, p. 38)38
+(95/526/CE) (JO L 300 du 13.12.1995, p. 38)36
 Décision de la Commission du 9 juillet 1997 portant
 réglementation technique commune concernant les
 exigences de raccordement pour les équipements
@@ -6177,7 +6169,7 @@ réseau numérique à intégration des services (RNIS)
 paneuropéen en mode accès primaire (amendement 1)
 (notifiée sous le numéro de document C (1998) 1613)
 (98/520/CE) (JO L 232, 19.8.1998, p. 19)
-38
+36
 
 98
 
@@ -6411,7 +6403,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Transport and Communication
 Liechtenstein:
-Le Gouvernement du Liechtenstein39
+Le Gouvernement du Liechtenstein37
 Norvège:
 Ministry of Transport and Communication
 Suisse
@@ -6425,7 +6417,7 @@ Pour la désignation des organismes d’évaluation de la conformité, les autor
 désignation respectent les principes généraux de l’appendice 2, ainsi que ceux de
 l’annexe V de la directive 98/13/CE.
 
-39
+37
 
 Le Gouvernement du Liechtenstein est habilité à nommer à une date ultérieure les
 organes nationaux spécifiques appropriés de l’administration qui seront responsables pour
@@ -6442,7 +6434,7 @@ Dispositions additionnelles
 1. Décision administrative
 Les Etats membres reconnaissent mutuellement la décision administrative (art. 11.6,
 directive 98/13/CE + art. 31 de la Loi fédérale du 30.4.1997 sur les télécommunications (LTC; RO 1997 2187) et art. 8 ss de l’Ordonnance du Conseil fédéral du
-6.10.1997 sur les installations de télécommunication (OIT; RO 1997 2853) approuvant la connexion de l’équipement terminal concerné au réseau public de télécommunications40.
+6.10.1997 sur les installations de télécommunication (OIT; RO 1997 2853) approuvant la connexion de l’équipement terminal concerné au réseau public de télécommunications38.
 2. Notification de la déclaration du fabricant ou du fournisseur
 La personne responsable qui met sur le marché d’un des Etats membres les équipements de télécommunication visés à l’art. 3 par. 1 de la directive 98/13/CE notifie la
 déclaration du fabricant ou du fournisseur à l’organisme notifié de l’Etat membre où
@@ -6461,7 +6453,7 @@ les organismes d’évaluation de la conformité figurant à la section II de la
 appendice tiennent à disposition des autres organismes les informations pertinentes
 concernant les approbations de systèmes de qualités délivrées et retirées.
 
-40
+38
 
 104
 
@@ -6545,7 +6537,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Social Affairs
 Liechtenstein:
-Le Gouvernement du Liechtenstein41
+Le Gouvernement du Liechtenstein39
 Norvège:
 Ministry of Labour and Government Administration
 Suisse
@@ -6559,7 +6551,7 @@ Pour la désignation des organismes d’évaluation de la conformité, les autor
 désignation respectent les principes généraux de l’appendice 2, ainsi que ceux de
 l’annexe XI de la directive 94/9/CE.
 
-41
+39
 
 106
 
@@ -6642,7 +6634,7 @@ Islande:
 Ministry of Industry and Commerce
 Ministry of Transport and Communication
 Liechtenstein:
-Le Gouvernement du Liechtenstein42
+Le Gouvernement du Liechtenstein40
 Norvège:
 Ministry of Labour and Government Administration
 Suisse
@@ -6662,7 +6654,7 @@ Dispositions additionnelles
 En ce qui concerne la documentation technique nécessaire aux autorités nationales à
 des fins d’inspection, il suffit pour les fabricants, leurs mandataires ou les personnes
 responsables de la mise sur le marché de tenir à disposition cette documentation sur
-42
+40
 
 108
 
@@ -6781,7 +6773,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Industry and Commerce
 Liechtenstein:
-Le Gouvernement du Liechtenstein43
+Le Gouvernement du Liechtenstein41
 Norvège:
 Ministry of Local Government and Regional Development
 Suisse
@@ -6802,7 +6794,7 @@ dispositions législatives, réglementaires et administratives
 Dispositions visées par l’art. 1, par. 1
 Etats AELE parties à l’EEE
 
-43
+41
 
 Directive du Conseil du 12 octobre 1971 concernant le
 rapprochement des législations des Etats membres
@@ -6898,20 +6890,20 @@ p. 1) telle qu’amendée par la suite et intégrée dans
 l’Accord EEE.
 Suisse
 
+42
+43
 44
-45
-46
 
 Ordonnance du 21 mai 1986 sur les appareils
 mesureurs de l’énergie thermique (RS 941.231) et
 modifications ultérieures
 Ordonnance du 15 juillet 1970 concernant les
-déclarations qui valent engagements dans le commerce des biens en quantités mesurables44
+déclarations qui valent engagements dans le commerce des biens en quantités mesurables42
 (RS 941.281) et modifications ultérieures
-Ordonnance du 25 octobre 1972 sur les déclarations45
+Ordonnance du 25 octobre 1972 sur les déclarations43
 (RS 941.281.1) et modifications ultérieures
 Ordonnance du 3 décembre 1973 sur les mesures de
-volume46 (RS 941.211) et modifications ultérieures
+volume44 (RS 941.211) et modifications ultérieures
 Ordonnance du 17 décembre 1984 sur la qualification
 des instruments de mesure (RS 941.210)
 Ordonnance du 15 août 1986 sur les instruments de
@@ -7042,7 +7034,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Industry and Commerce
 Liechtenstein:
-Le Gouvernement du Liechtenstein47
+Le Gouvernement du Liechtenstein45
 Norvège:
 Ministry of Trade and Industry
 Suisse
@@ -7054,7 +7046,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Industry and Commerce
 Liechtenstein:
-Le Gouvernement du Liechtenstein48
+Le Gouvernement du Liechtenstein46
 Norvège:
 Ministry of Trade and Industry
 Suisse
@@ -7077,9 +7069,9 @@ suisses les informations prévues au point 1.5 de l’annexe II de la directive
 Les organismes d’évaluation de la conformité figurant à la section II peuvent
 demander l’information prévue au point 1.6 de l’annexe II de la directive
 90/384/CEE.
-47
+45
 
-48
+46
 
 116
 
@@ -7098,7 +7090,7 @@ AELE – Convention
 La Suisse reconnaît les contrôles effectués conformément aux dispositions législatives en vigueur dans l’EEE figurant à la section I par un organisme des Etats AELE
 partie à l’EEE figurant à la section II pour la mise sur le marché en Suisse des préemballages des Etats AELE parties à l’EEE.
 En ce qui concerne le contrôle statistique des quantités déclarées sur les préemballages, les Etats AELE parties à l’EEE reconnaissent la méthode suisse définie aux
-art. 24 à 40 de l’ordonnance sur les déclarations49 (RS 941.281.1) comme équivalente à la méthode des Etats AELE parties à l’EEE définie aux annexes II de la
+art. 24 à 40 de l’ordonnance sur les déclarations47 (RS 941.281.1) comme équivalente à la méthode des Etats AELE parties à l’EEE définie aux annexes II de la
 directive 75/106/CEE et de la directive 76/211/CEE, amendée par la directive
 78/891/CEE. Les producteurs suisses dont les préemballages sont conformes à la
 législation en vigueur dans l’EEE et qui ont été contrôlés sur la base de la méthode
@@ -7112,7 +7104,7 @@ Dispositions législatives, réglementaires et administratives
 Dispositions visées par l’art. 1, par. 2
 Etats AELE parties à l’EEE
 
-49
+47
 
 Directive du Conseil du 6 février 1970 concernant le
 rapprochement des législations des Etats membres
@@ -7248,7 +7240,7 @@ concernant le rapprochement des législations des
 Etats membres relatives aux saillies extérieures des
 véhicules à moteur (74/483/CEE), modifiée en
 dernier lieu par la directive 87/354/CEE du Conseil
-du 25 juin 1987 (JO L 192, 11.7.1987, p. 43)50
+du 25 juin 1987 (JO L 192, 11.7.1987, p. 43)48
 Directive du Conseil du 26 juin 1975 concernant le
 rapprochement des législations des Etats membres
 relatives à la marche arrière et à l’appareil indicateur
@@ -7263,7 +7255,7 @@ réglementaires, ainsi qu’à leurs emplacements et
 modes d’apposition en ce qui concerne les véhicules à
 moteur et leur remorques (76/114/CEE), modifiée en
 dernier lieu par la directive 87/354/CEE du Conseil
-du 25 juin 1987 (JO L 192, 11.7.1987, p. 43)51
+du 25 juin 1987 (JO L 192, 11.7.1987, p. 43)49
 Directive du Conseil du 18 décembre 1975
 concernant le rapprochement des législations des
 Etats membres relatives aux ancrages des ceintures de
@@ -7282,9 +7274,9 @@ rapprochement des législations des Etats membres
 relatives aux catadioptres des véhicules à moteur et de
 leurs remorques (76/757/CEE), modifiée en
 dernier lieu par la directive 97/29/CE de la Commission du 11 juin 1997 (JO L 171, 30.6.1997, p. 11)
-50
+48
 
-51
+49
 
 120
 
@@ -7318,7 +7310,7 @@ relatives aux dispositifs d’éclairage de la plaque
 d’immatriculation arrière des véhicules à moteur et de
 leurs remorques (76/760/CEE), modifiée en dernier
 lieu par la directive 87/354/CEE du Conseil du
-25 juin 1987 (JO L 192, 11.7.1987, p. 43)52
+25 juin 1987 (JO L 192, 11.7.1987, p. 43)50
 Directive du Conseil du 27 juillet 1976 concernant le
 rapprochement des législations des Etats membres
 relatives aux projecteurs pour véhicules à moteur
@@ -7334,11 +7326,11 @@ relatives aux feux-brouillard avant des véhicules
 à moteur ainsi qu’aux lampes pour ces feux
 (76/762/CEE), modifiée en dernier lieu par la
 directive 87/354/CEE du Conseil du 25 juin 1987
-(JO L 192, 11.7.1987, p. 43)53
+(JO L 192, 11.7.1987, p. 43)51
 
-52
+50
 
-53
+51
 
 La Directive du Conseil 87/354/CEE n’a pas encore été entièrement intégrée dans
 l’Accord EEE. L’intégration sera complétée lors de la prochaine mise à jour du
@@ -7378,7 +7370,7 @@ rapprochement des législations des Etats membres
 relatives aux feux de stationnement des véhicules à
 moteur (77/540/CEE), modifiée en dernier lieu par la
 directive 87/354/CEE du Conseil du 25 juin 1987
-(JO L 192, 11.7.1987, p. 43)54
+(JO L 192, 11.7.1987, p. 43)52
 Directive du Conseil du 28 juin 1977 concernant le
 rapprochement des législations des Etats membres
 relatives aux ceintures de sécurité et aux systèmes de
@@ -7394,7 +7386,7 @@ modifiée en dernier lieu par la directive 90/630/CEE
 de la Commission du 30 octobre 1990 (JO L 341,
 6.12.1990, p. 20)
 
-54
+52
 
 122
 
@@ -7412,7 +7404,7 @@ des véhicules à moteur (identification des
 commandes, témoins et indicateurs) (78/316/CEE),
 modifiée en dernier lieu par la directive 94/53/CE de
 la Commission du 15 novembre 1994 (JO L 299,
-22.11.1994, p. 26)55
+22.11.1994, p. 26)53
 Directive du Conseil du 21 décembre 1977
 concernant le rapprochement des législations des
 Etats membres relatives aux dispositifs de dégivrage
@@ -7439,11 +7431,11 @@ le rapprochement des législations des Etats membres
 relatives aux appuis-tête des sièges des véhicules
 à moteur (78/932/CEE), modifiée en dernier lieu par
 la directive 87/354/CEE du Conseil du 25 juin 1987
-(JO L 192, 11.7.1987, p. 43)56
+(JO L 192, 11.7.1987, p. 43)54
 
-55
+53
 
-56
+54
 
 La Directive de la Commission 94/53/CE n’a pas encore été intégrée dans l’Accord EEE.
 L’intégration sera complétée lors de la prochaine mise à jour du Chapitre I, Véhicules à
@@ -7583,7 +7575,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Justice
 Liechtenstein:
-Le Gouvernement du Liechtenstein57
+Le Gouvernement du Liechtenstein55
 Norvège:
 Ministry of Transport and Communications
 Suisse
@@ -7599,13 +7591,13 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Justice
 Liechtenstein:
-Le Gouvernement du Liechtenstein58
+Le Gouvernement du Liechtenstein56
 Norvège:
 Ministry of Transport and Communication
 Suisse
-57
+55
 
-58
+56
 
 126
 
@@ -7981,7 +7973,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Justice
 Liechtenstein:
-Le Gouvernement du Liechtenstein59
+Le Gouvernement du Liechtenstein57
 Norvège:
 Ministry of Transport and Communications
 Suisse
@@ -7996,11 +7988,11 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Justice
 Liechtenstein:
-Le Gouvernement du Liechtenstein60
+Le Gouvernement du Liechtenstein58
 
-59
+57
 
-60
+58
 
 134
 
@@ -8262,7 +8254,7 @@ Etats AELE parties à l’EEE
 Islande:
 Ministry of Industry and Commerce
 Liechtenstein:
-Le Gouvernement du Liechtenstein61
+Le Gouvernement du Liechtenstein59
 Norvège:
 The Norwegian Metrology Accreditation Service
 Suisse:
@@ -8291,7 +8283,7 @@ dispositions ci-après, reconnus équivalents et conformes aux actes C(81)30 fin
 C(89)87 final adoptés par le Conseil de l’OCDE:
 Etats AELE parties à l’EEE
 
-61
+59
 
 140
 
@@ -8463,7 +8455,7 @@ BPF. Le certificat de lot doit être signé par la personne ayant qualité pour 
 la vente ou la livraison du lot, c’est-à-dire, dans les Etats AELE parties à l’EEE, la
 «personne qualifiée» visée à l’art. 21 de la directive 75/319/CEE et en Suisse, la
 personne responsable visée aux art. 4 et 5 de l’ordonnance concernant les produits
-immunobiologiques62, aux art. 4 et 5 de l’ordonnance concernant les produits immunobiologiques destinés à l’usage vétérinaire63 et à l’art. 10 des directives de l’OICM
+immunobiologiques60, aux art. 4 et 5 de l’ordonnance concernant les produits immunobiologiques destinés à l’usage vétérinaire61 et à l’art. 10 des directives de l’OICM
 sur la fabrication des médicaments.
 Libération officielle d’un lot
 Lorsqu’une procédure de libération officielle de lots s’applique, les libérations officielles de lots effectuées par une autorité de l’Etat membre exportateur visée à la
@@ -8480,8 +8472,8 @@ réglementaires et administratives énumérées ci-après sont applicables. Tout
 exigences de qualité de référence des produits à exporter, y compris leurs méthodes
 de fabrication et leurs spécifications, sont celles qui figurent sur l’autorisation correspondante de mise sur le marché délivrée par l’autorité compétente de l’Etat membre importateur.
 
-62
-63
+60
+61
 
 144
 
@@ -8937,28 +8929,28 @@ leur incombent en vertu des accords internationaux auxquels ils sont parties et
 notamment les conventions multilatérales suivantes:
 –
 
-l’Accord OMC du 15 avril 1994 sur les aspects des droits de propriété intellectuelle qui touchent au commerce64 (Accord ADPIC);
+l’Accord OMC du 15 avril 1994 sur les aspects des droits de propriété intellectuelle qui touchent au commerce62 (Accord ADPIC);
 
 –
 
 la Convention de Paris du 20 mars 1883 pour la protection de la propriété
-industrielle (Acte de Stockholm, 1967)65;
+industrielle (Acte de Stockholm, 1967)63;
 
 –
 
 la Convention de Berne du 9 septembre 1886 pour la protection des œuvres
-littéraires et artistiques (Acte de Paris, 1971)66; et
+littéraires et artistiques (Acte de Paris, 1971)64; et
 
 –
 
 la Convention internationale du 26 octobre 1961 sur la protection des artistes
-interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion67 (Convention de Rome).
+interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion65 (Convention de Rome).
 
 2. Les Etats membres qui ne sont pas parties à l’un ou plusieurs des accords énumérés ci-après s’engagent à y adhérer avant le 1er janvier 2005:
 –
 
 l’Acte de Genève (1999) de l’Arrangement de La Haye concernant
-l’enregistrement international des dessins et modèles industriels68;
+l’enregistrement international des dessins et modèles industriels66;
 
 –
 
@@ -8971,11 +8963,11 @@ le Traité de l’OMPI sur les interprétations et exécutions et les phonogramm
 3. Les Etats membres conviennent d’entamer rapidement des consultations
 d’experts, à la demande de l’un d’eux, sur les activités relatives aux conventions
 internationales susmentionnées ou à de futures conventions concernant l’harmonisation, l’administration et le respect des droits de propriété intellectuelle ainsi que sur
+62
+63
 64
 65
 66
-67
-68
 
 154
 
@@ -9001,7 +8993,7 @@ a)
 la protection adéquate et effective des brevets d’invention dans tous les
 domaines technologiques. Pour le Liechtenstein et la Suisse, cela signifie
 une protection à un niveau correspondant à celui prévu dans la Convention
-sur le brevet européen69 du 5 octobre 1973, telle que mise en œuvre dans le
+sur le brevet européen67 du 5 octobre 1973, telle que mise en œuvre dans le
 droit national. Pour l’Islande et la Norvège, cela signifie une protection à un
 niveau correspondant à celui prévu dans l’Accord sur l’Espace économique
 européen du 2 mai 1992, tel que mis en œuvre dans le droit national.
@@ -9032,7 +9024,7 @@ Art. 5
 Indications géographiques
 
 Les Etats membres assurent dans leurs lois nationales des moyens adéquats et effectifs de protection des indications géographiques, y compris les appellations d’origine, en ce qui concerne tous les produits et services.
-69
+67
 
 RS 0.232.142.2
 
@@ -9062,7 +9054,7 @@ celui prévu par l’Accord ADPIC, notamment aux art. 41 à 61.
 AELE – Convention
 
 0.632.31
-Annexe K70
+Annexe K68
 
 Libre circulation des personnes
 (Chapitre VIII de la Convention)
@@ -9115,7 +9107,7 @@ Droit de séjour et d’accès à une activité économique
 Le droit de séjour et d’accès à une activité économique est garanti sous réserve des
 dispositions de l’art. 10 et conformément aux dispositions de l’appendice 1.
 
-70
+68
 
 Mise à jour selon les modifications adoptées le 13 juillet 2004 (RO 2005 1525) et le
 19 avril 2007 (RO 2007 4553).
@@ -9130,7 +9122,7 @@ Régime tarifaire AELE
 Prestataire de services
 
 (1) Sans préjudice d’autres accords spécifiques relatifs à la prestation de services
-entre les Etats membres (y inclus l’accord sur le secteur des marchés publics71 pour
+entre les Etats membres (y inclus l’accord sur le secteur des marchés publics69 pour
 autant qu’il couvre la prestation de services), un prestataire de services, y compris
 les sociétés conformément aux dispositions de l’appendice 1, bénéficie du droit de
 fournir un service pour une prestation sur le territoire d’un Etat membre qui ne
@@ -9183,7 +9175,7 @@ d)
 
 le droit au séjour des membres de la famille, quelle que soit leur nationalité;
 
-71
+69
 
 158
 
@@ -9260,8 +9252,8 @@ Art. 10
 
 Dispositions transitoires et développement de l’annexe
 
-(1) Pendant les cinq72 ans suivant l’entrée en vigueur de l’accord entre la Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse,
-d’autre part, sur la libre circulation des personnes73 (ci-après nommé l’accord
+(1) Pendant les cinq70 ans suivant l’entrée en vigueur de l’accord entre la Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse,
+d’autre part, sur la libre circulation des personnes71 (ci-après nommé l’accord
 Suisse-CE sur la libre circulation des personnes) la Suisse peut maintenir des limites
 quantitatives concernant l’accès à une activité économique pour les deux catégories
 de séjour suivants: pour une durée supérieure à quatre mois et inférieure à une année
@@ -9292,8 +9284,8 @@ une année et à 200 par année pour les titres de séjour d’une durée supér
 mois et inférieure à une année.
 (5) Les dispositions transitoires des par. 1 à 4, et en particulier celles du par. 2 concernant la priorité du travailleur intégré dans le marché régulier du travail et le contrôle des conditions de salaire et de travail, ne s’appliquent pas aux travailleurs salariés et indépendants qui, au moment de l’entrée en vigueur de l’accord Suisse-CE sur
 la libre circulation des personnes, sont autorisés à exercer une activité économique
-72
-73
+70
+71
 
 160
 
@@ -9568,7 +9560,7 @@ de demeurer sur le territoire d’un autre Etat membre après la fin de leur act
 (2) Conformément à l’art. 16 de l’annexe, il est fait référence au règlement (CEE)
 1251/70 (JO no L 142, 1970, p. 24) et à la directive 75/34/CEE (JO no L 14, 1975,
 p. 10), tels qu’incorporés dans l’accord EEE et dans l’accord Suisse-CE sur la libre
-circulation des personnes74 et en vigueur le 21 juin 1999.
+circulation des personnes72 et en vigueur le 21 juin 1999.
 Art. 5
 
 Ordre public
@@ -9595,7 +9587,7 @@ de cinq ans au moins. Lors du premier renouvellement, sa durée de validité peu
 limitée, sans pouvoir être inférieure à un an, lorsque son détenteur se trouve dans
 une situation de chômage involontaire depuis plus de douze mois consécutifs.
 
-74
+72
 
 166
 
@@ -9907,7 +9899,7 @@ pendant leur séjour;
 
 b)
 
-d’une assurance-maladie couvrant l’ensemble des risques75.
+d’une assurance-maladie couvrant l’ensemble des risques73.
 
 Les Etats membres peuvent, quand ils l’estiment nécessaire, demander la revalidation du titre de séjour au terme des deux premières années de séjour.
 (2) Sont considérés comme suffisants les moyens financiers nécessaires qui dépassent le montant en dessous duquel les nationaux, eu égard à leur situation personnelle, et le cas échéant, et à celle des membres de leur famille, peuvent prétendre à
@@ -9938,7 +9930,7 @@ validité du titre de séjour.
 (7) Le titre de séjour est valable pour l’ensemble du territoire de l’Etat qui l’a délivré.
 (8) Le droit de séjour demeure tant que les bénéficiaires de ce droit répondent aux
 conditions prévues au par. 1.
-75
+73
 
 En Suisse, la couverture de l’assurance-maladie pour les personnes qui n’y élisent pas
 domicile doit comprendre aussi des prestations en matière d’accident et de maternité.
@@ -10002,7 +9994,7 @@ deux contrats de travail conformément à l’art. 23 du présent appendice.
 pour la délivrance d’un titre de séjour initial, exiger un contrat écrit ou une proposition de contrat.
 (3) a) Les personnes qui ont occupé précédemment des emplois temporaires sur le
 territoire de l’Etat d’accueil pendant au moins 30 mois ont automatiquement
-le droit de prendre un emploi de durée non limitée76. Un épuisement éventuel du nombre des titres de séjour garanti ne leur est pas opposable.
+le droit de prendre un emploi de durée non limitée74. Un épuisement éventuel du nombre des titres de séjour garanti ne leur est pas opposable.
 b)
 
 Art. 27
@@ -10036,7 +10028,7 @@ sous réserve d’un contrôle des conditions de rémunération et de travail s�
 pendant les deux ans suivant l’entrée en vigueur de l’annexe, et pour autant qu’il
 produise aux autorités nationales compétentes la preuve qu’il peut exercer une activité économique.
 
-76
+74
 
 Ils ne sont pas soumis à la priorité des travailleurs indigènes, ni au contrôle du respect des
 conditions de travail et de salaire dans la branche et le lieu.
@@ -10134,7 +10126,7 @@ Art. 1
 1. Les Etats membres conviennent d’appliquer entre eux, dans le domaine de la
 coordination des systèmes de sécurité sociale, les actes communautaires auxquels il
 est fait référence, tels qu’incorporés dans l’Accord EEE et dans l’Accord sur la libre
-circulation des personnes entre la Suisse et la CE77, tels qu’en vigueur au 21 juin
+circulation des personnes entre la Suisse et la CE75, tels qu’en vigueur au 21 juin
 1999 et tels que modifiés par la section A du présent appendice, ou des règles équivalentes à ceux-ci.
 2. L’expression «Etat(s) membre(s)» figurant dans les actes auxquels il est fait référence à la section A du présent appendice doit être considérée renvoyer aux Etats
 membres de la présente Convention.
@@ -10156,7 +10148,7 @@ Suisse sous réserve des conditions prévues au protocole 2 du présent appendic
 3. Les sections A et B sont applicables aux relations entre la Norvège et la Suisse
 sous réserve des conditions prévues au protocole 3 du présent appendice.
 
-77
+75
 
 178
 
@@ -10170,7 +10162,7 @@ Section A
 
 Actes auxquels il est fait référence
 
-1. 371 R 140878: Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
+1. 371 R 140876: Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
 l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs
 non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
 Communauté,
@@ -10187,7 +10179,7 @@ régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non 
 aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
 règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
 no 1408/71;
-78
+76
 
 Les principes de la totalisation des droits aux allocations de chômage et de leur
 réalisation dans l’Etat du dernier emploi sont applicables indépendamment de la durée de
@@ -10286,7 +10278,7 @@ Si une institution suisse est l’institution compétente pour l’octroi des pr
 soins de santé conformément au titre III, chap. 1, du règlement:
 (a) est considérée comme travailleur salarié au sens de l’art. 1, point a), ii), du
 règlement toute personne qui est travailleur salarié au sens de la Loi fédérale
-sur l’assurance-vieillesse et survivants79;
+sur l’assurance-vieillesse et survivants77;
 (b) est considérée comme travailleur non salarié au sens de l’art. 1, point a), ii),
 du règlement toute personne qui est travailleur non salarié au sens de la Loi
 fédérale sur l’assurance-vieillesse et survivants.»
@@ -10296,7 +10288,7 @@ Pour déterminer le droit aux prestations en nature en application des dispositi
 chap. 1 du titre III du règlement, le terme «membre de la famille» désigne le
 conjoint ou un enfant âgé de moins de 25 ans.
 
-79
+77
 
 RS 831.10
 
@@ -10390,12 +10382,12 @@ aux personnes qui le deviennent à un âge précoce, conformément aux art. 3–
 (c) Les allocations familiales et scolaires accordées au conjoint survivant conformément aux dispositions de l’art. 17–9 de la loi no 19 du 28 février 1997
 sur le régime national de sécurité sociale.
 S. Suisse
-(a) Les prestations complémentaires (Loi fédérale sur les prestations complémentaires du 19 mars 196580) et les prestations similaires prévues par les
+(a) Les prestations complémentaires (Loi fédérale sur les prestations complémentaires du 19 mars 196578) et les prestations similaires prévues par les
 législations cantonales.
-(a1) L’allocation pour impotent (Loi fédérale du 19 juin 1959 sur l’assuranceinvalidité81 (LAI) et Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants82 [LAVS] dans leurs versions révisées du 8 octobre
+(a1) L’allocation pour impotent (Loi fédérale du 19 juin 1959 sur l’assuranceinvalidité79 (LAI) et Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants80 [LAVS] dans leurs versions révisées du 8 octobre
 1999).
 (b) Les rentes pour cas pénibles de l’assurance-invalidité (Art. 28 par. 1bis de la
-Loi fédérale sur l’assurance-invalidité du 19 juin 195983 dans sa version
+Loi fédérale sur l’assurance-invalidité du 19 juin 195981 dans sa version
 révisée du 7 octobre 1994).
 (c) Les prestations non contributives de type mixte en cas de chômage, prévues
 par les législations cantonales.»
@@ -10409,13 +10401,13 @@ Sans objet
 109. Liechtenstein-Norvège
 Sans objet.
 110. Liechtenstein-Suisse
-(a) L’art. 4 de la convention de sécurité sociale84 du 8 mars 1989 modifiée par
-les conventions complémentaires no 185 du 9 février 1996 et no 286 du 29 no80
+(a) L’art. 4 de la convention de sécurité sociale82 du 8 mars 1989 modifiée par
+les conventions complémentaires no 183 du 9 février 1996 et no 284 du 29 no78
+79
+80
 81
 82
 83
-84
-85
 
 184
 
@@ -10443,9 +10435,9 @@ ces mesures avait pris naissance selon sa propre législation;
 L’art. 14 par. 3 et 4 et les art. 20 à 22 de la convention susmentionnée;
 Le point 20 du protocole final à la convention susmentionnée et l’art. 3
 par. 3 de la convention complémentaire no 2 susmentionnée.
-(b) L’art. 6 de la convention sur l’assurance-chômage87 du 15 janvier 1979.
+(b) L’art. 6 de la convention sur l’assurance-chômage85 du 15 janvier 1979.
 111. Norvège-Suisse
-L’art. 6(2) de la convention de sécurité sociale88 du 21 février 1979.»
+L’art. 6(2) de la convention de sécurité sociale86 du 21 février 1979.»
 13. L’annexe III partie B est complétée par le texte suivant:
 «106. Islande-Liechtenstein
 Sans objet.
@@ -10456,16 +10448,16 @@ Sans objet.
 109. Liechtenstein-Norvège
 Sans objet.
 110. Liechtenstein-Suisse
-(a) L’art. 4 de la convention de sécurité sociale89 du 8 mars 1989 modifiée par
-les conventions complémentaires no 190 du 9 février 1996 et no 291 du 29 novembre 2000 en ce qui concerne le paiement de prestations en espèces à des
+(a) L’art. 4 de la convention de sécurité sociale87 du 8 mars 1989 modifiée par
+les conventions complémentaires no 188 du 9 février 1996 et no 289 du 29 novembre 2000 en ce qui concerne le paiement de prestations en espèces à des
 personnes résidant dans un Etat tiers;
 
+84
+85
 86
 87
 88
 89
-90
-91
 
 RS 0.831.109.514.13
 RS 0.837.951.4
@@ -10480,9 +10472,9 @@ RS 0.831.109.514.13
 
 Régime tarifaire AELE
 
-(b) L’art. 6 de la convention sur l’assurance-chômage92 du 15 janvier 1979.
+(b) L’art. 6 de la convention sur l’assurance-chômage90 du 15 janvier 1979.
 111. Norvège-Suisse
-L’art. 6(2) de la convention de sécurité sociale93 du 21 février 1979.»
+L’art. 6(2) de la convention de sécurité sociale91 du 21 février 1979.»
 14. L’annexe IV partie A est complétée par le texte suivant:
 «P. Islande
 Néant.
@@ -10506,8 +10498,8 @@ Néant.»
 Toutes les demandes concernant les pensions de vieillesse de base et complémentaires et le régime spécial des fonctionnaires.
 Q. Liechtenstein
 Toutes les demandes de pensions ordinaires au titre d’assurances vieillesse, survivants et invalidité ainsi qu’au titre du régime professionnel de pensions de vieillesse,
-92
-93
+90
+91
 
 186
 
@@ -10531,7 +10523,7 @@ base ainsi que de rentes de vieillesse du régime de prévoyance professionnelle
 pension d’une personne décédée.
 (h) Les rentes suisses de survivants et d’invalidité selon la Loi fédérale sur la
 prévoyance professionnelle vieillesse, survivants et invalidité du 25 juin
-198294.»
+198292.»
 18. L’annexe VI est complétée par le texte suivant:
 «P. Islande
 1. Lorsqu’un travailleur salarié ou non salarié exerçant un emploi en Islande a terminé son activité et que la réalisation du risque a lieu pendant l’exercice d’un travail
@@ -10553,7 +10545,7 @@ lui ou aux membres de sa famille en Islande, si ces prestations en nature sont c
 le complète.
 3. Les personnes assurées en Islande, immatriculées au registre national, ayant leur
 résidence en Islande et poursuivant des études dans un autre Etat auquel s’applique
-94
+92
 
 RS 831.40
 
@@ -10622,8 +10614,8 @@ L’assurance de l’étudiant n’est pas fonction de la durée des études. En
 actif dans un autre Etat auquel s’applique le présent règlement, l’étudiant n’est plus
 couvert par l’assurance.
 S. Suisse
-1. L’art. 2 de la Loi fédérale sur l’assurance-vieillesse95 et survivants ainsi que
-l’art. 1 de la Loi fédérale sur l’assurance-invalidité96 qui régissent l’assurance
+1. L’art. 2 de la Loi fédérale sur l’assurance-vieillesse93 et survivants ainsi que
+l’art. 1 de la Loi fédérale sur l’assurance-invalidité94 qui régissent l’assurance
 facultative dans ces branches d’assurance sont applicables aux ressortissants des autres Etats membres qui résident hors de Suisse, sur le territoire des autres Etats
 membres ou sur le territoire des Etats membres de la Communauté européenne, lorsque ces personnes déclarent leur adhésion à l’assurance facultative au plus tard une
 année à compter du jour où elles ont cessé d’être assurées à l’assurance-vieillesse,
@@ -10638,8 +10630,8 @@ de six mois à compter du jour où elle cesse d’être assurée.
 une personne reste assujettie aux dispositions légales d’un Etat membre alors
 qu’elle exerce une activité lucrative sur le territoire d’un autre Etat membre,
 il en va de même pour le conjoint et les enfants qui séjournent avec elle sur
-95
-96
+93
+94
 
 RS 831.10
 RS 831.20
@@ -10907,7 +10899,7 @@ Pensjonskasse):
 Statens Pensjonskasse (caisse de retraite du service public norvégien).
 S. Suisse
 1. Maladie et maternité:
-Versicherer – Assureur – Assicuratore selon la Loi fédérale sur l’assurance-maladie97, auprès duquel l’intéressé est assuré.
+Versicherer – Assureur – Assicuratore selon la Loi fédérale sur l’assurance-maladie95, auprès duquel l’intéressé est assuré.
 2. Invalidité:
 (a) Assurance-invalidité:
 (i) Personnes résidant en Suisse:
@@ -10935,7 +10927,7 @@ assuré.
 5. Chômage:
 (a) En cas de chômage complet:
 Caisse d’assurance-chômage choisie par le travailleur salarié.
-97
+95
 
 196
 
@@ -11945,7 +11937,7 @@ AELE – Convention
 
 0.632.31
 
-d’insolvabilité (LACI)98 et qui remplissent en outre les autres conditions du droit à
+d’insolvabilité (LACI)96 et qui remplissent en outre les autres conditions du droit à
 l’indemnité de chômage ont droit aux prestations de l’assurance-chômage dans les
 conditions prévues par la loi.
 1.2 Une partie du produit des cotisations perçues pour les travailleurs ayant cotisé
@@ -11965,27 +11957,29 @@ annuelles versées pour chaque travailleur (cotisations de l’employeur et du
 travailleur).
 (b) Du montant ainsi calculé, une partie correspondant au pourcentage des
 indemnités de chômage par rapport à toutes les autres sortes d’indemnités
-mentionnées au point 1.2 sera remboursée aux Etats d’origine des travailleurs et une réserve pour les prestations ultérieures retenue par la Suisse99.
+mentionnées au point 1.2 sera remboursée aux Etats d’origine des travailleurs et une réserve pour les prestations ultérieures retenue par la Suisse97.
 (c) La Suisse transmet chaque année le décompte des cotisations rétrocédées.
 Elle indiquera aux Etats d’origine, si ceux-ci en font la demande, les bases
 de calcul et le montant des rétrocessions. Les Etats d’origine communiquent
 annuellement à la Suisse le nombre des bénéficiaires de prestations de chômage selon le point 1.2.
 1.4 La première phrase du point 1.2 et le point 1.3 ne sont pas applicables au Liechtenstein.
 2. L’art. 9 de l’Accord d’assurance-chômage entre la Confédération suisse et la
-Principauté de Liechtenstein du 15 janvier 1979100 continue d’être appliqué.
+Principauté de Liechtenstein du 15 janvier 197998 continue d’être appliqué.
 3. Les régimes selon les ch. 1 et 2 sont applicables pour une durée de sept ans à
 partir de l’entrée en vigueur de l’accord. En cas de difficulté pour un Etat membre au
 terme de la période de sept ans avec la fin du système des rétrocessions ou pour la
 Suisse avec le système de la totalisation, le Groupe de travail sur la sécurité sociale
 mentionné à l’art. 14 de l’annexe peut être saisi par un Etat membre.
 
+96
+97
+
 98
-99
 
 RS 837.0. Actuellement 6 mois, 12 mois en cas de chômage répété.
 Cotisations rétrocédées pour des travailleurs qui exerceront leur droit à l’assurancechômage en Suisse après avoir cotisé pendant six mois au moins – en plusieurs séjours –
 en l’espace de deux ans.
-100 RS 0.837.951.4
+RS 0.837.951.4
 
 219
 
@@ -11994,7 +11988,7 @@ en l’espace de deux ans.
 Régime tarifaire AELE
 
 Allocations pour impotents
-Les allocations pour impotents de la loi fédérale sur l’assurance-vieillesse et survivants101 et de la loi fédérale sur l’assurance-invalidité102 seront inscrites dans le texte
+Les allocations pour impotents de la loi fédérale sur l’assurance-vieillesse et survivants99 et de la loi fédérale sur l’assurance-invalidité100 seront inscrites dans le texte
 de l’appendice 2 à l’annexe sur la libre circulation des personnes, à l’annexe IIbis du
 règlement no 1408/71, par décision du Conseil, dès l’entrée en vigueur de la révision
 de ces lois statuant que ces prestations sont exclusivement financées par les pouvoirs
@@ -12003,14 +11997,14 @@ publics.
 Prévoyance professionnelle vieillesse, survivants et invalidité
 Nonobstant l’art. 10, par. 2, du règlement no 1408/71, la prestation de sortie prévue
 par la Loi fédérale suisse sur le libre passage dans la prévoyance professionnelle
-vieillesse, survivants et invalidité du 17 décembre 1993103 sera versée sur demande à
+vieillesse, survivants et invalidité du 17 décembre 1993101 sera versée sur demande à
 un travailleur salarié ou non salarié qui a l’intention de quitter la Suisse définitivement et qui ne sera plus soumis à la législation suisse selon les dispositions du titre II
 du règlement, à la condition que cette personne quitte la Suisse dans les cinq ans
 après l’entrée en vigueur du présent appendice.
 
+99
+100
 101
-102
-103
 
 220
 
@@ -12090,8 +12084,8 @@ Reconnaissance mutuelle des qualifications professionnelles
 (diplômes, certificats et autres titres)
 (Art. 22 de la Convention)
 1. Les Etats membres conviennent d’appliquer entre eux, dans le domaine de la
-reconnaissance mutuelle des qualifications professionnelles, les actes communautaires auxquels il est fait référence, tels qu’intégrés dans l’Accord EEE104 et dans
-l’Accord Suisse – CE sur la libre circulation des personnes105, tels qu’en vigueur au
+reconnaissance mutuelle des qualifications professionnelles, les actes communautaires auxquels il est fait référence, tels qu’intégrés dans l’Accord EEE102 et dans
+l’Accord Suisse – CE sur la libre circulation des personnes103, tels qu’en vigueur au
 21 juin 1999 et tels que modifiés par la section A du présent appendice, ou des
 règles équivalentes à ceux-ci.
 2. Aux fins de l’application du présent appendice, les Etats membres prennent acte
@@ -12122,8 +12116,8 @@ les directives 77/452/CEE, 77/453/CEE, 78/686/CEE, 78/687/CEE,
 deuxième système général de reconnaissance des formations professionnelles, qui
 complète la directive 89/48/CEE (JO no L 209 du 24.7.1992, p. 25), modifiée par:
 
-104
-105
+102
+103
 
 FF 1992 IV 657
 RS 0.142.112.681
@@ -14406,9 +14400,9 @@ l’annexe est complétée par le texte suivant:
 «Au Liechtenstein:
 1. Benzène et tétrachlorocarbone (ordonnance no 23 du 1er juin 1964);
 2. Toutes les substances toxiques et tous les produits visés à l’art. 2 de la
-loi sur les toxiques (RS 814.80106), et notamment ceux figurant sur la
+loi sur les toxiques (RS 814.80104), et notamment ceux figurant sur la
 liste des substances et produits toxiques des classes 1, 2 et 3, conformément à l’art. 3 du règlement sur les substances toxiques (RS
-814.801107) (applicable selon Customs Treaty, Public Notice no 47 du
+814.801105) (applicable selon Customs Treaty, Public Notice no 47 du
 28 août 1979).
 En Norvège:
 1. Pesticides tombant sous l’acte sur des pesticides du 5 avril 1963 et les
@@ -14419,13 +14413,13 @@ danger pour la santé de l’homme, avec l’ordonnance sur la liste des
 produits chimiques correspondante.
 En Suisse:
 Tous les produits et toutes les substances toxiques visés à l’art. 2 de la loi sur
-les toxiques (RS 814.80108), et notamment ceux figurant sur la liste des substances et produits toxiques des classes 1, 2 et 3, conformément à l’art. 3 du
-règlement sur les substances toxiques (RS 814.801109).
+les toxiques (RS 814.80106), et notamment ceux figurant sur la liste des substances et produits toxiques des classes 1, 2 et 3, conformément à l’art. 3 du
+règlement sur les substances toxiques (RS 814.801107).
 
+104
+105
 106
 107
-108
-109
 
 258
 
@@ -14668,32 +14662,32 @@ Ernst Walch
 
 AELE – Convention
 
-Annexe L110
+Annexe L108
 
 Réserves de l’Islande relatives aux investissements et services
 
-Annexe M111
+Annexe M109
 
 Réserves du Liechtenstein relatives aux investissements et
 services
 
-Annexe N112
+Annexe N110
 
 Réserves de la Norvège relatives aux investissements et services
 
-Annexe O113
+Annexe O111
 
 Réserves de la Suisse relatives aux investissements et services
 
-110
+108
 
 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
 de tiré à part, auprès du seco, 3003 Berne.
+109 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
+de tiré à part, auprès du seco, 3003 Berne.
+110 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
+de tiré à part, auprès du seco, 3003 Berne.
 111 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
-de tiré à part, auprès du seco, 3003 Berne.
-112 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
-de tiré à part, auprès du seco, 3003 Berne.
-113 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
 de tiré à part, auprès du seco, 3003 Berne.
 
 265
@@ -14725,7 +14719,7 @@ le cadre de l’application de la présente annexe.
 4. L’application de la présente annexe est également fondée, dans les limites des
 compétences des Etats membres, sur les principes et les objectifs d’une mobilité durable et d’une politique des transports coordonnée dans les régions alpines tels qu’ils
 figurent dans le chap. 4 de l’accord du 21 juin 1999 sur les transports terrestres entre
-la Suisse et la CE114 (ci-après accord Suisse-CE)
+la Suisse et la CE112 (ci-après accord Suisse-CE)
 Art. 2
 
 Champ d’application
@@ -14739,7 +14733,7 @@ aux entreprises ferroviaires dont l’activité est limitée à l’exploitation
 transport routier ou par des entreprises ferroviaires établies dans l’un des Etats
 membres.
 
-114
+112
 
 266
 
@@ -15576,7 +15570,7 @@ Modèle d’autorisation
 (Texte libellé dans la langue officielle ou l’une des langues officielles de l’Etat
 AELE qui délivre l’autorisation)
 Etat qui délivre l’autorisation
-Signe distinctif du pays115
+Signe distinctif du pays113
 
 Dénomination de l’autorité ou de
 l’organisme compétent
@@ -15589,7 +15583,7 @@ La présente autorisation permet à
 ......................................................................................................................................
 ......................................................................................................................................
 d’effectuer, sur toutes les relations de trafic, pour les trajets ou parties de trajets
-effectués sur le territoire de la Communauté européenne, de l’Islande, du Liechtenstein et de Norvège116, des transports internationaux de marchandises par route pour
+effectués sur le territoire de la Communauté européenne, de l’Islande, du Liechtenstein et de Norvège114, des transports internationaux de marchandises par route pour
 compte d’autrui tels que définis dans le règlement (CEE) no 881/92 du Conseil, du
 26 mars 1992 et adaptés aux fins de l’accord sur l’espace économique européen
 (accord EEE), et dans les dispositions générales de cette autorisation.
@@ -15600,11 +15594,11 @@ Observations particulières:
 ......................................................................................................................................
 La présente autorisation est valable du ...................................... au ............................
 Délivrée à ........................................................................, le .......................................
-............................................................................................................................. 117 (4)
+............................................................................................................................. 115 (4)
 
+113
+114
 115
-116
-117
 
 Signe distinctif du pays: IS (Islande), FL (Liechtenstein), N (Norvège),
 Désignés ci-après comme «les Etats de l’AELE»
@@ -15657,7 +15651,7 @@ fourni des informations inexactes au sujet de données qui étaient nécessaires
 pour la délivrance ou le renouvellement de l’autorisation.
 
 L’original de l’autorisation doit être conservé par l’entreprise de transport.
-Une copie certifiée conforme de l’autorisation doit se trouver à bord du véhicule118.
+Une copie certifiée conforme de l’autorisation doit se trouver à bord du véhicule116.
 Elle doit, dans le cas d’un ensemble de véhicules couplés, accompagner le véhicule
 tracteur. Elle couvre l’ensemble des véhicules couplés même si la remorque ou la
 semi-remorque ne sont pas immatriculées ou admises à la circulation au nom du
@@ -15665,7 +15659,7 @@ titulaire de l’autorisation ou qu’elles sont immatriculées ou admises à la
 d’un Etat membre de la CE ou d’un autre Etat de l’AELE.
 L’autorisation doit être présentée à toute réquisition des agents chargés du contrôle.
 
-118
+116
 
 284
 
@@ -15749,10 +15743,10 @@ transport de marchandises en trafic triangulaire:
 
 Accord du 26 mai 1998 entre le Conseil fédéral suisse et le gouvernement du
 Royaume de Norvège relatif au transport international de personnes et de
-marchandises par la route119.
+marchandises par la route117.
 Art. 4: transport de marchandises
 
-119
+117
 
 RS 0.741.619.598
 
@@ -15993,7 +15987,7 @@ règlement (CEE) 684/92 tel que modifié par le règlement (CE) no 11/98 et int�
 dans l’accord EEE et l’accord Suisse-CE sur les transports terrestres et l’introduction
 des demandes d’autorisation par des opérateurs suisses est effectuée en conformité
 avec les dispositions du chap. 5 de l’ordonnance du 25 novembre 1998 sur les
-concessions pour le transport de voyageurs (OCTV)120. Pour les services exonérés
+concessions pour le transport de voyageurs (OCTV)118. Pour les services exonérés
 d’autorisation dans un Etat membre mais soumis à autorisation dans un autre,
 l’introduction des demandes d’autorisation par les opérateurs sera effectuée auprès
 des autorités compétentes de l’Etat où a lieu le départ.
@@ -16011,7 +16005,7 @@ Procédure d’autorisation
 1. L’autorisation est délivrée en accord avec les autorités compétentes des Etats
 membres sur le territoire desquelles des voyageurs sont pris en charge ou déposés.
 L’autorité délivrante fournit à ces dernières – ainsi qu’aux autorités compétentes des
-Etats membres dont le territoire est traversé sans prise en charge ni dépose de voya120
+Etats membres dont le territoire est traversé sans prise en charge ni dépose de voya118
 
 292
 
@@ -16256,7 +16250,7 @@ autorisations au transport de voyageurs en trafic triangulaire:
 –
 
 Accord du 4 mars 1999 entre le Conseil fédéral suisse et le gouvernement de
-la Principauté du Liechtenstein relatif aux transports internationaux de personnes par route121
+la Principauté du Liechtenstein relatif aux transports internationaux de personnes par route119
 Art. 3: transport occasionnel de voyageurs
 Art. 4: transport régulier de voyageurs et services de navettes
 Art. 5: transport international
@@ -16264,12 +16258,12 @@ Art. 5: transport international
 –
 
 Accord du 26 mai 1998 entre le Conseil fédéral suisse et le gouvernement du
-Royaume de Norvège relatif aux transports internationaux par route de personnes et de marchandises122
+Royaume de Norvège relatif aux transports internationaux par route de personnes et de marchandises120
 Art. 3: transport de voyageurs
 Art. 6: interdiction du cabotage
 
-121
-122
+119
+120
 
 RS 0.741.619.514.1
 RS 0.741.619.598
@@ -16288,21 +16282,21 @@ de l’annexe:
 –
 
 Accord du 26 mai 1998 entre le Conseil fédéral suisse et le gouvernement du
-Royaume de Norvège relatif aux transports internationaux par route de personnes et de marchandises123
+Royaume de Norvège relatif aux transports internationaux par route de personnes et de marchandises121
 
 –
 
 Traité du 29 mars 1923 entre la Suisse et la Principauté du Liechtenstein
-concernant la réunion de la Principauté du Liechtenstein au territoire douanier suisse124
+concernant la réunion de la Principauté du Liechtenstein au territoire douanier suisse122
 
 –
 
 Accord du 4 mars 1999 entre le Conseil fédéral suisse et le gouvernement de
-la Principauté du Liechtenstein relatif aux transports internationaux de personnes par route125
+la Principauté du Liechtenstein relatif aux transports internationaux de personnes par route123
 
+121
+122
 123
-124
-125
 
 298
 
@@ -16319,9 +16313,9 @@ Zone frontière de la Suisse
 La zone frontière de la Suisse est définie à l’annexe 4 du procès-verbal de la
 5e réunion du Comité mixte institué au titre de l’accord de 1992, réunion tenue à
 Bruxelles le 2 avril 1998. Il s’agit généralement d’une zone ayant un rayon de 10 km
-mesuré à partir du bureau de douane126.
+mesuré à partir du bureau de douane124.
 
-126
+124
 
 Ce document peut être obtenu auprès du Ministère des transports de chaque Etat membre
 [en Suisse: Office fédéral des transports, 3003 Berne].
@@ -16332,7 +16326,7 @@ Ce document peut être obtenu auprès du Ministère des transports de chaque Eta
 
 Régime tarifaire AELE
 
-Annexe Q127
+Annexe Q125
 
 Transport aérien
 (Art. 29 de la Convention)
@@ -16370,12 +16364,11 @@ principal établissement sur le territoire d’un Etat membre sont assimilées a
 sociétés coopératives et les autres personnes relevant du droit public ou privé, à
 l’exception des sociétés qui ne poursuivent pas de but lucratif.
 
-127
+125
 
 300
 
-Mise à jour selon les D no 3/2004 du Conseil du 5 nov. 2004 (RO 2005 1639 2201) et no
-1/2006 du Conseil du 3 fév. 2006, en vigueur depuis le 3 fév. 2006 (RO 2009 297).
+Mise à jour selon la D no 3/2004 du Conseil du 5 nov. 2004 (RO 2005 1639 2201).
 
 AELE – Convention
 
@@ -16630,49 +16623,7 @@ No 94/56
 Directive du Conseil du 21 novembre 1994 établissant les principes fondamentaux
 régissant les enquêtes sur les accidents et les incidents dans l’aviation civile.
 (Art. 1–13)
-4. Sûreté aérienne
-No 2320/2002
-Règlement (CE) du Parlement européen et du Conseil du 16 décembre 2002, relatif à
-l’instauration de règles communes dans le domaine de la sûreté de l’aviation civile,
-tel que modifié par le règlement (CE) no 849/2004 du Parlement européen et du
-Conseil du 29 avril 2004. (Art. 1–8, 10–13)
-Aux fins de la présente Convention, les dispositions du règlement se liront avec les
-adaptations suivantes:
-a)
-
-306
-
-Les mesures fixées dans ce règlement ne sont pas applicables aux services
-aériens domestique dans les aéroports sur le territoire du Liechtenstein.
-
-AELE – Convention
-
-b)
-
-0.632.31
-
-Les mesures fixées dans ce règlement ne sont pas applicables à
-l’infrastructure de l’aviation civile le territoire du Liechtenstein.
-
-No 622/2003
-Règlement (CE) de la Commission, du 4 avril 2003, fixant des mesures pour la mise
-en œuvre des règles communes dans le domaine de la sûreté aérienne, tel que modifié par le règlement (CE) no 68/2004 de la Commission, du 15 janvier 2004.
-No 1217/2003
-Règlement (CE) de la Commission, du 4 juillet 2003, arrêtant les spécifications
-communes des programmes nationaux de contrôle de la qualité en matière de sûreté
-de l’aviation civile.
-No 1486/2003
-Règlement (CE) de la Commission, du 22 août 2003, définissant les modalités des
-inspections effectuées par la Commission dans le domaine de la sûreté de l’aviation
-civile. (Art. 1–13, 15–18)
-No 1138/2004
-Règlement (CE) de la Commission, du 21 juin 2004, établissant une définition
-commune des parties critiques des zones de sûreté à accès réglementé dans les
-aéroports.»
-2. Cette décision entre en vigueur avec effet immédiat.
-3. Le Secrétaire Général de l’Association européenne de libre-échange est chargé de
-déposer le texte de cette décision auprès du Dépositaire.
-5. Divers
+4. Divers
 No 90/314
 Directive du Conseil du 13 juin 1990 concernant les voyages, vacances et circuits à
 forfait.
@@ -16681,12 +16632,11 @@ No 93/13
 Directive du Conseil du 5 avril 1993 concernant les clauses abusives dans les contrats conclus avec les consommateurs.
 (Art. 1–11)
 
-307
+306
+
+AELE – Convention
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe R
 
 Marchés publics
@@ -16717,10 +16667,8 @@ l’exercice de cette activité par une autorité compétente d’un des Etats m
 ou de la distribution de gaz ou de chaleur ou l’alimentation de ces
 réseaux en gaz ou en chaleur,
 (ii) l’exploitation d’une aire géographique dans le but de prospecter ou
-d’extraire du pétrole, du gaz, du charbon ou d’autres combustibles solides128;
-128
-
-308
+d’extraire du pétrole, du gaz, du charbon ou d’autres combustibles solides126;
+126
 
 A la suite de changements des règles nationales concernant les entités assurant un service
 au public en Norvège, ayant établi des règles alternatives qui assurent que les entités
@@ -16734,12 +16682,14 @@ de l’Autorité de surveillance AELE concluant que la Norvège a correctement t
 Directive du Conseil 94/22/CE du Parlement européen et du Conseil du 30 mai 1994 ce
 qui constitue une pré-condition pour l’octroi d’une telle exemption.
 
-AELE – Convention
+307
 
 0.632.31
 
+Régime tarifaire AELE
+
 (c) «entités privées assurant un service au public», des entités qui ne sont pas
-couvertes par l’AMP129 mais bénéficient de droits exclusifs ou spéciaux
+couvertes par l’AMP127 mais bénéficient de droits exclusifs ou spéciaux
 délivrés pour l’exercice de cette activité par une autorité compétente d’un
 des Etats membres et ont parmi leurs activités l’une de celles citées aux
 points (i) à (v) ci-dessous ou plusieurs de ces activités:
@@ -16777,16 +16727,17 @@ En ce qui concerne les services, y compris les services de construction, la pré
 annexe s’applique à ceux qui sont énumérés aux appendices 10 et 11 de la présente
 annexe.
 
-129
+127
+
+308
 
 RS 0.632.231.422. Tel qu’en vigueur au 21 juin 2001.
 
-309
+AELE – Convention
 
-0.632.31
 Art. 5
 
-Régime tarifaire AELE
+0.632.31
 
 Valeurs seuils
 
@@ -16814,7 +16765,7 @@ Concernant les procédures et pratiques de passation des marchés en dessous des
 valeurs seuils fixées dans l’art. 5, les Etats membres s’engagent à encourager leurs
 entités couvertes à traiter les fournisseurs et les prestataires de services des autres
 Etats membres conformément aux dispositions du par. 2 de l’art. 37 de la Convention. Cette disposition est sans préjudice des mesures rendues nécessaires par le
-développement du marché intérieur suisse130 ou d’autres mesures notifiées par les
+développement du marché intérieur suisse128 ou d’autres mesures notifiées par les
 Etats membres et figurant dans l’appendice 12 de cette annexe.
 Art. 8
 
@@ -16831,19 +16782,18 @@ non-discriminatoires et transparentes. Les procédures de passation et de contes
 de l’AMP spécifiées dans l’appendice 14 sont applicables aux entités couvertes par
 la présente annexe.
 
-130
-
-310
+128
 
 Cette exemption couvre uniquement les procédures de contestation prévues par LF du
 6 oct. 1995 sur le marché intérieur (RS 943.02) pour des procédures de passation en dessous des valeurs seuils. La loi traite du développement du marché intérieur suisse en
 tenant compte de la structure fédérale de la Suisse.
 
-AELE – Convention
-
-Art. 10
+309
 
 0.632.31
+Art. 10
+
+Régime tarifaire AELE
 
 Echange d’information
 
@@ -16859,11 +16809,11 @@ assure la mise en œuvre et l’opération effective de la présente annexe.
 2. Le Comité peut en particulier proposer au Conseil des modifications de la présente annexe et des appendices.
 3. Le Conseil peut modifier l’art. 5 et les appendices de la présente annexe.
 
-311
+310
 
 0.632.31
 
-Régime tarifaire AELE
+AELE – Convention
 
 Annexe R – Appendice 1
 
@@ -16882,11 +16832,11 @@ Entités de production, de transport et de distribution d’eau potable. Ces ent
 d’accords individuels respectant ladite législation.
 Par exemple: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-312
+311
 
 0.632.31
 
-AELE – Convention
+Régime tarifaire AELE
 
 Annexe R – Appendice 2
 
@@ -16909,25 +16859,25 @@ Vassdragsreguleringsloven (LOV 1917-12-14 17) or Energiloven (LOV 1990-06-29
 Suisse
 Entités de transport et de distribution d’électricité auxquelles le droit d’expropriation
 peut être accordé conformément à la loi fédérale du 24 juin 1902 concernant les
-installations électriques à faible et à fort courant131.
+installations électriques à faible et à fort courant129.
 Entités de production d’électricité conformément à la loi fédérale du 22 décembre
-1916 sur l’utilisation des forces hydrauliques132 et à la loi fédérale du 23 décembre
-1959 sur l’utilisation pacifique de l’énergie atomique133.
+1916 sur l’utilisation des forces hydrauliques130 et à la loi fédérale du 23 décembre
+1959 sur l’utilisation pacifique de l’énergie atomique131.
 Par exemple: CKW, ATEL, EGL.
 
+129
+130
 131
-132
-133
+
+312
 
 RS 734.0
 RS 721.80
 RS 732.0
 
-313
-
 0.632.31
 
-Régime tarifaire AELE
+AELE – Convention
 
 Annexe R – Appendice 3
 
@@ -16944,20 +16894,21 @@ Entités qui transportent ou distribuent la chaleur selon Lov om produksjon, omf
 Suisse
 Entités de transport ou de distribution de gaz en vertu de l’art. 2 de la loi fédérale du
 4 octobre 1963 sur les installations de transport par conduites de combustibles ou
-carburants liquides ou gazeux134.
+carburants liquides ou gazeux132.
 Entités de transport ou de distribution de chaleur en vertu d’une concession cantonale.
 Par exemple: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
 AG, Cadbar SA.
 
-134
-
-314
+132
 
 RS 746.1
 
-AELE – Convention
+313
 
 0.632.31
+
+Régime tarifaire AELE
+
 Annexe R – Appendice 4
 
 Prospection et extraction de pétrole ou de gaz
@@ -16970,19 +16921,18 @@ Entités selon (LOV 1996-11-29 72) Lov om undersøkelse etter og utvinning av
 petroleum i grunnen under norsk landomrade (LOV 1973-05-04 21) (Loi sur le pétrole) et réglementations selon la loi sur le pétrole.
 Suisse
 Entités de prospection et d’exploitation de pétrole ou gaz conformément au Concordat intercantonal du 24 septembre 1955 concernant la prospection et l’exploitation
-du pétrole entre les cantons de Zurich, Schwyz, Glaris, Zoug, Schaffhouse, Appenzell Rh.-Ext., Appenzell Rh.-Int., Saint-Gall, Argovie et Thurgovie135.
+du pétrole entre les cantons de Zurich, Schwyz, Glaris, Zoug, Schaffhouse, Appenzell Rh.-Ext., Appenzell Rh.-Int., Saint-Gall, Argovie et Thurgovie133.
 Par exemple: Seag AG.
 
-135
+133
+
+314
 
 RS 931.1
 
-315
+AELE – Convention
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe R – Appendice 5
 
 Prospection et extraction de charbon et d’autres combustibles
@@ -16996,11 +16946,11 @@ Norvège
 Suisse
 –
 
-316
+315
 
 0.632.31
 
-AELE – Convention
+Régime tarifaire AELE
 
 Annexe R – Appendice 6
 
@@ -17016,21 +16966,21 @@ Norges Statsbaner (NSB) et entités opérant selon la Lov om anlegg go drift av 
 Suisse
 Chemins de fer fédéraux (CFF)
 Entités au sens de l’art. 1, al. 2 et l’art. 2, 1er al., de la loi fédérale du 20 décembre
-1957 sur les chemins de fer136, pour autant qu’elles exploitent des services de transport public par chemin de fer à voie normale et à voie étroite137.
+1957 sur les chemins de fer134, pour autant qu’elles exploitent des services de transport public par chemin de fer à voie normale et à voie étroite135.
 Par exemple: BLS, MthB, chemin de fer du Jura, RhB, FO, TPF.
 
-136
-137
+134
+135
+
+316
 
 RS 742.101
 A l’exception de participations financières et d’entreprises qui n’opèrent pas directement
 dans le domaine du transport.
 
-317
-
 0.632.31
 
-Régime tarifaire AELE
+AELE – Convention
 
 Annexe R – Appendice 7
 
@@ -17050,31 +17000,31 @@ jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11 100)
 (Jernbaneloven).
 Suisse
 Entités exploitant des services de tramway au sens de l’art. 2, al. 1, de la loi fédérale
-du 20 décembre 1957 sur les chemins de fer138.
+du 20 décembre 1957 sur les chemins de fer136.
 Entités offrant des services de transport public au sens de l’art. 4, al. 1, de la loi
-fédérale du 29 mars 1950 sur les entreprises de trolleybus139.
+fédérale du 29 mars 1950 sur les entreprises de trolleybus137.
 Entités qui, à titre professionnel, effectuent des courses régulières de transport de
 personnes selon un horaire en vertu d’une concession au sens de l’art. 4 de la loi
 fédérale du 18 juin 1993 sur le transport de voyageurs et les entreprises de transport
-par route140, et lorsque leurs lignes ont une fonction de desserte au sens de l’art. 5,
+par route138, et lorsque leurs lignes ont une fonction de desserte au sens de l’art. 5,
 al. 3 de l’ordonnance du 18 décembre 1995 sur les indemnités, les prêts et les aides
-financières selon la loi sur les chemins de fer141.
+financières selon la loi sur les chemins de fer139.
 
+136
+137
 138
 139
-140
-141
-
-318
 
 RS 742.101
 RS 744.21
 RS 744.10
 RS 742.101.1
 
+317
+
 0.632.31
 
-AELE – Convention
+Régime tarifaire AELE
 
 Annexe R – Appendice 8
 
@@ -17089,18 +17039,18 @@ Entités actives dans le domaine des installations aéroportuaires selon Luftfar
 (LOV 1993-06-11 101).
 Suisse
 Entités exploitant des aéroports en vertu d’une concession au sens de l’art. 37, al. 1,
-de la loi fédérale du 21 décembre 1948 sur la navigation aérienne142.
+de la loi fédérale du 21 décembre 1948 sur la navigation aérienne140.
 Par exemple: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-142
+140
+
+318
 
 RS 748.0
 
-319
-
 0.632.31
 
-Régime tarifaire AELE
+AELE – Convention
 
 Annexe R – Appendice 9
 
@@ -17117,11 +17067,11 @@ Entités selon Havneloven (LOV 1984-06-08 51).
 Suisse
 –
 
-320
+319
 
 0.632.31
 
-AELE – Convention
+Régime tarifaire AELE
 
 Annexe R – Appendice 10
 
@@ -17137,7 +17087,7 @@ Services d’entretien et de réparation
 
 6112, 6122, 633, 886
 
-Services de transport terrestre143, y compris les services de
+Services de transport terrestre141, y compris les services de
 712 (sauf 71235)
 véhicules blindés et les services de courrier, à l’exclusion des 7512, 87304
 transports de courrier
@@ -17153,11 +17103,11 @@ des services de transport ferroviaire) et par air
 
 Services de télécommunications
 
-752144
+752142
 
 Services financiers:
 a) services d’assurances
-b) services bancaires et d’investissement145
+b) services bancaires et d’investissement143
 
 ex 81
 812, 814
@@ -17176,7 +17126,7 @@ Services d’études de marché et de sondages
 
 Services de conseil en gestion et services connexes
 
-865, 866146
+865, 866144
 
 867
 Services d’architecture; services d’ingénierie et services
@@ -17193,22 +17143,22 @@ propriétés
 
 874, 82201-82206
 
-143
-144
+141
+142
 
 A l’exclusion des services de transports ferroviaires
 A l’exclusion des services de téléphonie vocale, de télex, de radiotéléphonie,
 de radiomessagerie et de télécommunication par satellite
-145 A l’exclusion des marchés de services financiers relatifs à l’émission, à l’achat, à la vente
+143 A l’exclusion des marchés de services financiers relatifs à l’émission, à l’achat, à la vente
 et au transfert de titres ou d’autres instruments financiers, ainsi que de services fournis par
 des banques centrales.
-146 A l’exclusion des services d’arbitrage et de conciliation.
+144 A l’exclusion des services d’arbitrage et de conciliation.
 
-321
+320
 
 0.632.31
 
-Régime tarifaire AELE
+AELE – Convention
 
 Objet
 
@@ -17228,12 +17178,16 @@ d’assainissement et services analogues
 
 Les engagements pris par les parties dans le domaine des services au titre de
 l’annexe sont limités aux engagements initiaux spécifiés dans les listes d’engagements spécifiques du 15 avril 1994 présentées dans le cadre de l’Accord général sur
-le commerce des services147.
+le commerce des services145.
 La présente annexe ne s’applique pas:
+
+145
+146
+
 1.
 
 aux marchés de services attribués à une entité qui est elle-même un pouvoir
-adjudicateur au sens du présent accord et de l’annexe 1, 2 ou 3 de l’AMP148
+adjudicateur au sens du présent accord et de l’annexe 1, 2 ou 3 de l’AMP146
 sur la base d’un droit exclusif dont elle bénéficie en vertu de dispositions législatives, réglementaires ou administratives publiées.
 
 2.
@@ -17264,17 +17218,14 @@ aux marchés de l’emploi.
 aux marchés visant l’achat, le développement, la production ou la coproduction d’éléments de programmes par des organismes de radiodiffusion et aux
 marchés concernant les temps de diffusion.
 
-147
-148
-
-322
-
 RS 0.632.20 annexe 1B
 RS 0.6312.231.422
 
+321
+
 0.632.31
 
-AELE – Convention
+Régime tarifaire AELE
 
 Annexe R – Appendice 11
 
@@ -17319,37 +17270,36 @@ Autres services
 Les engagements pris par les parties dans le domaine des services de construction,
 au titre de l’annexe sont limités aux engagements initiaux spécifiés dans les liste
 d’engagements spécifiques du 15 avril 1994 présentées dans le cadre de l’Accord
-général sur le commerce des services149.
+général sur le commerce des services147.
 
-149
+147
+
+322
 
 RS 0.632.20 annexe 1B
 
-323
+AELE – Convention
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe R – Appendice 12
 
 Mesures notifiées par les Etats membres
 Mesures notifiées par la Suisse:
 –
 
-150
-
-324
+148
 
 Les voies de recours conformément à l’art. 9 de l’annexe introduites dans les
 cantons et les communes pour les marchés en dessous des seuils sur la base
-de la loi fédérale sur le marché intérieur du 6 octobre 1995150.
+de la loi fédérale sur le marché intérieur du 6 octobre 1995148.
 
 RS 943.02
 
+323
+
 0.632.31
 
-AELE – Convention
+Régime tarifaire AELE
 
 Annexe R – Appendice 13
 
@@ -17383,11 +17333,11 @@ Les dispositions de l’annexe ne s’appliquent pas aux marchés que les entit�
 l’art. 2 de l’annexe ou pour la poursuite de leurs activités en dehors de chaque Etat
 membre, n’utilisant pas le réseau ou l’aire géographique de cet Etat membre.
 
-325
+324
+
+AELE – Convention
 
 0.632.31
-
-Régime tarifaire AELE
 
 Revente ou location à des tiers
 Les dispositions de l’annexe ne s’appliquent pas aux marchés passés à des fins de
@@ -17419,16 +17369,16 @@ acheteuses exerçant une activité selon l’art. 2(a) de l’annexe, lorsque ce
 pour objet le refinancement selon le mode «sale and lease back» d’un marché passé
 conformément aux règles de l’annexe.
 
-326
+325
 
 0.632.31
 
-AELE – Convention
+Régime tarifaire AELE
 
 Annexe R – Appendice 14
 
 Procédures de passation et de contestation
-Les dispositions suivantes de l’AMP151 sont applicables à l’annexe:
+Les dispositions suivantes de l’AMP149 sont applicables à l’annexe:
 Art. II
 
 Evaluation des marchés
@@ -17502,33 +17452,32 @@ Art. XXIV (6) (a & b)
 
 Dispositions finales (Rectifications ou modifications)
 
-151
+149
+
+326
 
 RS 0.632.231.422
 
-327
+AELE – Convention
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe S
 
 Organes, comités et autres organismes institués par le Conseil
 (Art. 43, par. 3, de la Convention)
 Comités
-1. Comité des experts commerciaux152
-2. Comité des experts en matière d’obstacles techniques aux échanges153
-3. Comité des experts en matière d’origine et de douane154
-4. Comité de l’agriculture et des pêcheries155
-5. Comité économique156
-6. Comité de développement économique157
-7. Comité de parlementaires158
-8. Comité consultatif159
-9. Comité du budget160
-10. Commission de contrôle des comptes161
-11. Comité de direction du Fonds en faveur du Portugal162
-12. Comité chargé des relations avec les pays tiers163
+1. Comité des experts commerciaux150
+2. Comité des experts en matière d’obstacles techniques aux échanges151
+3. Comité des experts en matière d’origine et de douane152
+4. Comité de l’agriculture et des pêcheries153
+5. Comité économique154
+6. Comité de développement économique155
+7. Comité de parlementaires156
+8. Comité consultatif157
+9. Comité du budget158
+10. Commission de contrôle des comptes159
+11. Comité de direction du Fonds en faveur du Portugal160
+12. Comité chargé des relations avec les pays tiers161
 13. Comité en matière de semences (annexe E)
 14. Comité en matière d’agriculture biologique (annexe F)
 15. Comité établi sous l’annexe I
@@ -17537,6 +17486,8 @@ Comités
 18. Comité en matière de transport aérien (annexe Q)
 19. Comité en matière de marchés publics (annexe R)
 
+150
+151
 152
 153
 154
@@ -17547,10 +17498,6 @@ Comités
 159
 160
 161
-162
-163
-
-328
 
 D du Conseil No 18/60, amendée par les D Nos 9/47 et 11/84.
 D du Conseil No 10/84, amendée par les D Nos 8/88 et 4/94.
@@ -17566,25 +17513,29 @@ EFTA/C.SR 14/92 (EFTA/EEA 46/92, par. 14) et la D du Conseil No 6/98.
 D du Conseil No 4/76.
 D du Conseil No 2/96.
 
-AELE – Convention
+327
 
 0.632.31
 
-Groupe d’experts
-1. Groupe d’experts juridiques164
-2. Groupe d’experts en matière d’aides d’Etat, de concurrence et de mesures antidumping165
-3. Groupe d’experts en matière de compensation de prix166
-4. Groupe d’experts en matière de marchés publics167
-5. Groupe d’experts en matière de services, d’établissement et de mouvements de
-capitaux168
-6. Groupe d’experts en matière de propriété intellectuelle169
+Régime tarifaire AELE
 
+Groupe d’experts
+1. Groupe d’experts juridiques162
+2. Groupe d’experts en matière d’aides d’Etat, de concurrence et de mesures antidumping163
+3. Groupe d’experts en matière de compensation de prix164
+4. Groupe d’experts en matière de marchés publics165
+5. Groupe d’experts en matière de services, d’établissement et de mouvements de
+capitaux166
+6. Groupe d’experts en matière de propriété intellectuelle167
+
+162
+163
 164
 165
 166
 167
-168
-169
+
+328
 
 D du Conseil No 6/87.
 D du Conseil No 6/96. Rebaptisé par le Conseil lors de sa 6e séance
@@ -17595,12 +17546,9 @@ D du Conseil No 6/96. Rebaptisé par le Conseil lors de sa 6e séance
 du 23 avril 1998 (C/S 6/98)
 D du Conseil No 6/96.
 
-329
+AELE – Convention
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe T
 
 Arbitrage
@@ -17642,11 +17590,11 @@ président du tribunal arbitral. Cette période peut être étendue de trois moi
 parties au différend en conviennent.
 10. Les frais du tribunal arbitral, y inclus les honoraires de ses membres, sont à la
 charge des parties au différend à parts égales. Les honoraires et les dépenses dus aux
-330
-
-AELE – Convention
+329
 
 0.632.31
+
+Régime tarifaire AELE
 
 membres du tribunal arbitral établi en vertu de ces articles sont soumis aux tarifs
 établi par le Conseil et en vigueur au moment de l’établissement du tribunal arbitral.
@@ -17698,12 +17646,11 @@ le degré des bénéfices suspendus par un Etat membre en vertu du par. 1 a un e
 date de la demande visée au par. 2 ou tout autre délai convenu par les parties au
 différend.
 
-331
+330
+
+AELE – Convention
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe U
 
 Application territoriale
@@ -17712,11 +17659,11 @@ Lorsqu’il ratifiera l’Accord amendant la Convention AELE du 21 juin 2001, le
 Royaume de Norvège pourra exempter de l’application de la Convention le territoire
 de Svalbard, sauf dans le domaine des échanges de marchandises.
 
-332
-
-AELE – Convention
+331
 
 0.632.31
+
+Régime tarifaire AELE
 
 Acte final
 Conclu à Vaduz le 21 juin 2001
@@ -17748,6 +17695,8 @@ Annexe VI
 Annexe VII
 Annexe VIII
 
+332
+
 Annexe Dbis de la Convention – Listes des concessions tarifaires
 pour les produits agricoles
 Annexe J de la Convention – Semences
@@ -17772,9 +17721,7 @@ Appendice 3 Reconnaissance mutuelle de qualifications
 professionnelles (diplômes, certificats et autres
 preuves de qualifications officielles)
 
-333
-
-0.632.31
+AELE – Convention
 
 Annexe IX
 Annexe X
@@ -17785,9 +17732,7 @@ Annexe XIII
 Annexe XIV
 Annexe XV
 
-334
-
-Régime tarifaire AELE
+0.632.31
 
 Annexe P de la Convention – Réserves de l’Islande relatives aux
 investissements et services
@@ -17832,9 +17777,11 @@ combustibles solides
 Appendice 6 Entités adjudicatrices dans le domaine des transports par chemin de fer
 Appendice 7 Entités adjudicatrices dans le domaine des transports par chemin de fer urbains, tramway, trolleybus ou autobus
 
-AELE – Convention
+333
 
 0.632.31
+
+Régime tarifaire AELE
 
 Appendice 8
 
@@ -17905,11 +17852,11 @@ Acte final.
 Enfin, les plénipotentiaires des Etats de l’AELE ont pris note du corrigendum qui est
 annexé au présent Acte final.
 
-335
+334
 
 0.632.31
 
-Régime tarifaire AELE
+AELE – Convention
 
 Fait à Vaduz, le 21 juin 2001, en un seul exemplaire, en anglais, qui fait foi et qui
 sera déposé auprès du gouvernement de la Norvège.
@@ -17930,8 +17877,6 @@ Suisse
 8 mars
 12 avril
 
-336
-
 Entrée en vigueur
 
 2002
@@ -17949,9 +17894,12 @@ Entrée en vigueur
 2002
 2002
 
-AELE – Convention
+335
 
 0.632.31
+
+Régime tarifaire AELE
+
 Déclaration commune
 
 Evolution du droit
@@ -17963,12 +17911,11 @@ vigueur de l’Accord du 21 juin 2001 amendant la Convention instituant l’AELE
 Etats membres adapteront la Convention pour tenir compte des développements
 communs de l’Accord EEE et des accords bilatéraux Suisse-CE.
 
-337
+336
+
+AELE – Convention
 
 0.632.31
-
-Régime tarifaire AELE
-
 Déclaration commune
 
 Concurrence
@@ -17981,11 +17928,11 @@ Les Etats membres reconnaissent l’importance de la coopération sur les questi
 relevant de la politique de surveillance du respect des lois en matière de concurrence, notamment les notifications, les consultations et les échanges d’information,
 afin de faciliter une application efficace de l’art. 18 (ancien art. 15). Les Etats membres concluront des accords de coopération lorsqu’ils l’estimeront souhaitable.
 
-338
+337
 
 0.632.31
 
-AELE – Convention
+Régime tarifaire AELE
 
 Déclaration commune
 
@@ -17998,12 +17945,11 @@ et à l’art. 10 de l’annexe I n’entravent pas le bon fonctionnement de la 
 dans ce domaine, y compris à l’égard de la Communauté européenne. Les Etats
 membres réexamineront ces arrangements si nécessaire.
 
-339
+338
+
+AELE – Convention
 
 0.632.31
-
-Régime tarifaire AELE
-
 Déclaration commune
 
 Application parallèle de l’Annexe I (version consolidée)
@@ -18012,21 +17958,22 @@ de la conformité et de l’Accord sur la reconnaissance mutuelle
 entre la Suisse et la CE
 Les Etats membres conviennent que l’annexe doit être appliquée parallèlement à
 l’accord de reconnaissance mutuelle en matière d’évaluation de la conformité entre
-la Suisse et la CE170.
+la Suisse et la CE168.
 Les Etats membres s’engagent à mettre à jour les appendices de l’annexe I (version
 consolidée) au plus tard un mois après l’entrée en vigueur de celle-ci.
 Afin d’éviter tout doute, les Etats membres confirment qu’au sens de l’annexe, les
 rapports, certificats, autorisations et marques de conformité délivrés par des organismes reconnus au titre de l’ARM entre la Suisse et la CE seront acceptés.
 
-170
-
-340
+168
 
 RS 0.946.526.81
 
-AELE – Convention
+339
 
 0.632.31
+
+Régime tarifaire AELE
+
 Déclaration commune
 
 Reconnaissance mutuelle des bonnes pratiques cliniques et des
@@ -18041,6 +17988,18 @@ applicable à la vérification et à l’autorisation des essais cliniques dans 
 être étudiée en détail dans un avenir proche et les modalités pratiques devront être
 fixées dans un chapitre à part.
 
+340
+
+AELE – Convention
+
+0.632.31
+Déclaration commune
+
+Contingents pour les véhicules lourds
+En ce qui concerne les par. 2 et 3 de l’art. 8 ainsi que l’art. 26 de l’annexe P sur les
+transports terrestres (version consolidée), les Etats membres déclarent qu’ils réexamineront leurs arrangements compte tenu de leurs expériences et de leurs besoins.
+La Suisse transmettra régulièrement au Conseil les statistiques et informations pertinentes quant à l’utilisation des contingents pour les véhicules lourds.
+
 341
 
 0.632.31
@@ -18049,28 +18008,15 @@ Régime tarifaire AELE
 
 Déclaration commune
 
-Contingents pour les véhicules lourds
-En ce qui concerne les par. 2 et 3 de l’art. 8 ainsi que l’art. 26 de l’annexe P sur les
-transports terrestres (version consolidée), les Etats membres déclarent qu’ils réexamineront leurs arrangements compte tenu de leurs expériences et de leurs besoins.
-La Suisse transmettra régulièrement au Conseil les statistiques et informations pertinentes quant à l’utilisation des contingents pour les véhicules lourds.
+Protection des investissements en relation avec les Etats tiers
+Les Etats membres visent à convenir de lignes directrices communes pour protéger
+les investissements de leurs investisseurs respectifs dans les Etats tiers.
 
 342
 
 AELE – Convention
 
 0.632.31
-Déclaration commune
-
-Protection des investissements en relation avec les Etats tiers
-Les Etats membres visent à convenir de lignes directrices communes pour protéger
-les investissements de leurs investisseurs respectifs dans les Etats tiers.
-
-343
-
-0.632.31
-
-Régime tarifaire AELE
-
 Déclaration
 
 Déclaration de la Norvège et de la Suisse concernant
@@ -18080,4 +18026,10 @@ En ce qui concerne la rétrocession des cotisations d’assurance-chômage, les 
 de la Convention (version consolidée), devront être fixées entre les autorités du marché du travail de la Norvège et de la Suisse avant l’entrée en vigueur de l’Accord
 amendant la Convention AELE du 21 juin 2001.
 
+343
+
+0.632.31
+
 344
+
+Régime tarifaire AELE
