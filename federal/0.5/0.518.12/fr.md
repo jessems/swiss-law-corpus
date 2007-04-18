@@ -4,8 +4,8 @@ sr: "0.518.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/181_184_180"
 title: "Convention de Genève du 12 août 1949 pour l'amélioration du sort des blessés et des malades dans les forces armées en campagne (CG I) (avec annexes)"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20040601-fr-pdf-a.pdf"
+version: "2007-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20070419/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20070419-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 mars 19502
 Instrument de ratification déposé par la Suisse le 31 mars 1950
 Entrée en vigueur pour la Suisse le 21 octobre 1950
 
-(Etat le 24 août 2004)
+(Etat le 19 avril 2007)
 
 Les soussignés, Plénipotentiaires des Gouvernements représentés à la Conférence
 diplomatique qui s’est réunie à Genève du 21 avril au 12 août 1949 en vue de reviser
@@ -63,8 +63,10 @@ sera tenue d’appliquer au moins les dispositions suivantes:
 
 Les personnes qui ne participent pas directement aux hostilités, y compris les
 membres de forces armées qui ont déposé les armes et les personnes qui ont
-été mises hors de combat par maladie, blessure, détention, ou pour toute autre cause, seront, en toutes circonstances, traitées avec humanité, sans aucune distinction de caractère défavorable basée sur la race, la couleur, la religion ou la croyance, le sexe, la naissance ou la fortune, ou tout autre critère
-analogue.
+été mises hors de combat par maladie, blessure, détention, ou pour toute
+autre cause, seront, en toutes circonstances, traitées avec humanité, sans
+aucune distinction de caractère défavorable basée sur la race, la couleur, la
+religion ou la croyance, le sexe, la naissance ou la fortune, ou tout autre critère analogue.
 A cet effet, sont et demeurent prohibés, en tout temps et en tout lieu à
 l’égard des personnes mentionnées ci-dessus:
 a. Les atteintes portées à la vie et à l’intégrité corporelle, notamment le
@@ -72,8 +74,10 @@ meurtre sous toutes ses formes, les mutilations, les traitements cruels,
 tortures et supplices;
 b. Les prises d’otages;
 c. Les atteintes à la dignité des personnes, notamment les traitements humiliants et dégradants;
-d. Les condamnations prononcées et les exécutions effectuées sans un jugement préalable, rendu par un tribunal régulièrement constitué, assorti
-des garanties judiciaires reconnues comme indispensables par les peuples civilisés.
+d. Les condamnations prononcées et les exécutions effectuées sans un
+jugement préalable, rendu par un tribunal régulièrement constitué,
+assorti des garanties judiciaires reconnues comme indispensables par
+les peuples civilisés.
 
 2.
 
@@ -101,16 +105,17 @@ forces armées en campagne – Conv. de Genève de 1949
 0.518.12
 
 Art. 6
-En dehors des accords expressément prévus par les articles 10, 15, 23, 28, 31, 36, 37
-et 52, les Hautes Parties contractantes pourront conclure d’autres accords spéciaux
-sur toute question qu’il leur paraîtrait opportun de régler particulièrement. Aucun
-accord spécial ne pourra porter préjudice à la situation des blessés et malades, ainsi
-que des membres du personnel sanitaire et religieux, telle qu’elle est réglée par la
-présente Convention, ni restreindre les droits que celle-ci leur accorde.
+En dehors des accords expressément prévus par les art. 10, 15, 23, 28, 31, 36, 37 et
+52, les Hautes Parties contractantes pourront conclure d’autres accords spéciaux sur
+toute question qu’il leur paraîtrait opportun de régler particulièrement. Aucun accord
+spécial ne pourra porter préjudice à la situation des blessés et malades, ainsi que des
+membres du personnel sanitaire et religieux, telle qu’elle est réglée par la présente
+Convention, ni restreindre les droits que celle-ci leur accorde.
 Les blessés et malades, ainsi que les membres du personnel sanitaire et religieux,
-resteront au bénéfice de ces accords aussi longtemps que la Convention leur est applicable, sauf stipulations contraires contenues expressément dans les susdits accords
-ou dans des accords ultérieurs, ou également sauf mesures plus favorables prises à
-leur égard par l’une ou l’autre des Parties au conflit.
+resteront au bénéfice de ces accords aussi longtemps que la Convention leur est
+applicable, sauf stipulations contraires contenues expressément dans les susdits
+accords ou dans des accords ultérieurs, ou également sauf mesures plus favorables
+prises à leur égard par l’une ou l’autre des Parties au conflit.
 Art. 7
 Les blessés et malades, ainsi que les membres du personnel sanitaire et religieux, ne
 pourront en aucun cas renoncer partiellement ou totalement aux droits que leur assurent la présente Convention et, le cas échéant, les accords spéciaux visés à l’article
@@ -125,7 +130,7 @@ Les Parties au conflit faciliteront, dans la plus large mesure possible, la tâc
 représentants ou délégués des Puissances protectrices.
 Les représentants ou délégués des Puissances protectrices ne devront en aucun cas
 dépasser les limites de leur mission, telle qu’elle ressort de la présente Convention;
-ils devront notamment tenir compte des nécessités impérieuses de sécurité de l'Etat
+ils devront notamment tenir compte des nécessités impérieuses de sécurité de l’Etat
 auprès duquel ils exercent leurs fonctions. Seules des exigences militaires impérieuses peuvent autoriser, à titre exceptionnel et temporaire, une restriction de leur activité.
 Art. 9
 Les dispositions de la présente Convention ne font pas obstacle aux activités humanitaires que le Comité international de la Croix-Rouge, ainsi que tout autre organisme humanitaire impartial, entreprendra pour la protection des blessés et malades,
@@ -140,18 +145,21 @@ Protection des victimes de la guerre
 
 Art. 10
 Les Hautes Parties contractantes pourront, en tout temps, s’entendre pour confier à
-un organisme présentant toutes garanties d’impartialité et d’efficacité les tâches dévolues par la présente Convention aux Puissances protectrices.
-Si des blessés et malades ou des membres du personnel sanitaire et religieux ne bénéficient pas ou ne bénéficient plus, qu’elle qu’en soit la raison, de l’activité d’une
+un organisme présentant toutes garanties d’impartialité et d’efficacité les tâches
+dévolues par la présente Convention aux Puissances protectrices.
+Si des blessés et malades ou des membres du personnel sanitaire et religieux ne
+bénéficient pas ou ne bénéficient plus, qu’elle qu’en soit la raison, de l’activité d’une
 Puissance protectrice ou d’un organisme désigné conformément à l’alinéa premier,
 la Puissance détentrice devra demander soit à un Etat neutre, soit à un tel organisme,
 d’assumer les fonctions dévolues par la présente Convention aux Puissances protectrices désignées par les Parties au conflit.
 Si une protection ne peut être ainsi assurée, la Puissance détentrice devra demander à
 un organisme humanitaire, tel que le Comité international de la Croix-Rouge,
-d’assumer les tâches humanitaires dévolues par la présente Convention aux Puissances protectrices ou devra accepter, sous réserve des dispositions du présent article-,
+d’assumer les tâches humanitaires dévolues par la présente Convention aux Puissances protectrices ou devra accepter, sous réserve des dispositions du présent article,
 les offres de services émanant d’un tel organisme.
 Toute Puissance neutre ou tout organisme invité par la Puissance intéressée ou
 s’offrant aux fins susmentionnées devra, dans son activité, rester conscient de sa responsabilité envers la Partie au conflit dont relèvent les personnes protégées par la
-présente Convention, et devra fournir des garanties suffisantes de capacité pour assumer les fonctions en question et les remplir avec impartialité.
+présente Convention, et devra fournir des garanties suffisantes de capacité pour
+assumer les fonctions en question et les remplir avec impartialité.
 Il ne pourra être dérogé aux dispositions qui précèdent par accord particulier entre
 des Puissances dont l’une se trouverait, même temporairement, vis-à-vis de l’autre
 Puissance ou de ses alliés, limitée dans sa liberté de négociation par suite des événements militaires, notamment en cas d’une occupation de la totalité ou d’une partie
@@ -245,8 +253,9 @@ avoir eu le temps de se constituer en forces armées régulières, si elle porte
 ouvertement les armes et si elle respecte les lois et coutumes de la guerre.
 
 Art. 14
-Compte tenu des dispositions de l’article 12 les blessés et les malades d’un belligérant, tombés au pouvoir de l’adversaire, seront prisonniers de guerre et les règles du
-droit des gens concernant les prisonniers de guerre leur seront applicables.
+Compte tenu des dispositions de l’art. 12 les blessés et les malades d’un belligérant,
+tombés au pouvoir de l’adversaire, seront prisonniers de guerre et les règles du droit
+des gens concernant les prisonniers de guerre leur seront applicables.
 Art. 15
 En tout temps et notamment après un engagement, les Parties au conflit prendront
 sans tarder toutes les mesures possibles pour rechercher et recueillir les blessés et les
@@ -305,16 +314,19 @@ h.
 Renseignements concernant les blessures, la maladie ou la cause du décès.
 
 Dans le plus bref délai possible, les renseignements mentionnés ci-dessus devront
-être communiqués au bureau de renseignements, visé à l’article 122 de la Convention de Genève du 12 août 19494 relative au traitement des prisonniers de guerre, qui
-les transmettra à la Puissance dont dépendent ces personnes, par l’intermédiaire de la
+être communiqués au bureau de renseignements, visé à l’art. 122 de la Convention
+de Genève du 12 août 19494 relative au traitement des prisonniers de guerre, qui les
+transmettra à la Puissance dont dépendent ces personnes, par l’intermédiaire de la
 Puissance protectrice et de l’Agence centrale des prisonniers de guerre.
 Les Parties au conflit établiront et se communiqueront, par la voie indiquée à l’alinéa
-précédent, les actes de décès ou les listes de décès dûment authentifiées. Elles recueilleront et se transmettront également, par l’intermédiaire du même bureau, la
+précédent, les actes de décès ou les listes de décès dûment authentifiées. Elles
+recueilleront et se transmettront également, par l’intermédiaire du même bureau, la
 moitié d’une double plaque d’identité, les testaments ou autres documents présentant
-de l'importance pour la famille des décédés, les sommes d’argent, et, en général, tous
-les objets ayant une valeur intrinsèque ou affective, trouvés sur les morts. Ces objets,
-ainsi que les objets non identifiés, seront envoyés dans des paquets scellés, accompagnés d’une déclaration donnant tous les détails nécessaires à l’identification du
-possesseur décédé, ainsi que d'un inventaire complet du paquet.
+de l’importance pour la famille des décédés, les sommes d’argent, et, en général,
+tous les objets ayant une valeur intrinsèque ou affective, trouvés sur les morts. Ces
+objets, ainsi que les objets non identifiés, seront envoyés dans des paquets scellés,
+accompagnés d’une déclaration donnant tous les détails nécessaires à l’identification
+du possesseur décédé, ainsi que d’un inventaire complet du paquet.
 Art. 17
 Les Parties au conflit veilleront à ce que l’inhumation ou l’incinération des morts,
 faite individuellement dans toute la mesure où les circonstances le permettront, soit
@@ -327,7 +339,8 @@ des motifs découlant de la religion des décédés. En cas d’incinération, i
 mention circonstanciée, avec indication des motifs, sur l’acte de décès ou sur la liste
 authentifiée de décès.
 Les Parties au conflit veilleront, en outre, à ce que les morts soient enterrés honorablement, si possible selon les rites de la religion à laquelle ils appartenaient, que
-leurs tombes soient respectées, rassemblées si possible selon la nationalité des décédés, convenablement entretenues et marquées de façon a pouvoir toujours être retrouvées. A cet effet et au début des hostilités, elles organiseront officiellement un
+leurs tombes soient respectées, rassemblées si possible selon la nationalité des décédés, convenablement entretenues et marquées de façon a pouvoir toujours être
+retrouvées. A cet effet et au début des hostilités, elles organiseront officiellement un
 Service des tombes, afin de permettre des exhumations éventuelles, d’assurer l’identification des cadavres, quel que soit l’emplacement des tombes, et leur retour éventuel dans leur pays d’origine. Ces dispositions s’appliquent de même aux cendres qui
 seront conservées par le Service des tombes jusqu’à ce que le pays d’origine lasse
 connaître les dernières dispositions qu’il désire prendre à ce sujet.
@@ -344,7 +357,7 @@ Protection des victimes de la guerre
 
 Dès que les circonstances le permettront et au plus tard à la fin des hostilités, ces
 services échangeront, par l’intermédiaire du bureau de renseignements mentionné au
-deuxième alinéa de l’article 16, des listes indiquant l’emplacement exact et la désignation des tombes, ainsi que les renseignements relatifs aux morts qui y sont enterrés.
+deuxième alinéa de l’art. 16, des listes indiquant l’emplacement exact et la désignation des tombes, ainsi que les renseignements relatifs aux morts qui y sont enterrés.
 Art. 18
 L’autorité militaire pourra faire appel au zèle charitable des habitants pour recueillir
 et soigner bénévolement, sous son contrôle, des blessés et des malades, en accordant
@@ -353,7 +366,7 @@ cas où la Partie adverse viendrait à prendre ou à reprendre le contrôle de l
 elle maintiendra à ces personnes cette protection et ces facilités.
 L’autorité militaire doit autoriser les habitants et les sociétés de secours, même dans
 les régions envahies ou occupées, à recueillir et à soigner spontanément les blessés
-ou malades à quelque nationalité qu'ils appartiennent. La population civile doit respecter ces blessés et malades et notamment n’exercer contre eux aucun acte de violence.
+ou malades à quelque nationalité qu’ils appartiennent. La population civile doit respecter ces blessés et malades et notamment n’exercer contre eux aucun acte de violence.
 Nul ne devra jamais être inquiété ou condamné pour le fait d’avoir donné des soins à
 des blessés ou à des malades.
 Les dispositions du présent article ne dispensent pas la Puissance occupante des
@@ -363,7 +376,7 @@ Chapitre III
 Des formations et des établissements sanitaires
 Art. 19
 Les établissements fixes et les formations sanitaires mobiles du Service de santé ne
-pourront en aucune circonstance être l'objet d’attaques, mais seront en tout temps
+pourront en aucune circonstance être l’objet d’attaques, mais seront en tout temps
 respectés et protégés par les Parties au conflit. S’ils tombent aux mains de la partie
 adverse, ils pourront continuer à fonctionner tant que la Puissance captrice n’aura
 pas elle-même assuré les soins nécessaires aux blessés et malades se trouvant dans
@@ -386,10 +399,12 @@ Les navires-hôpitaux ayant droit à la protection de la Convention de Genève d
 des forces armées sur mer, ne devront pas être attaqués de la terre.
 Art. 21
 La protection due aux établissements fixes et aux formations sanitaires mobiles du
-Service de santé ne pourra cesser que s’il en est fait usage pour commettre, en dehors de leurs devoirs humanitaires, des actes nuisibles à l’ennemi. Toutefois, la protection ne cessera qu’après sommation fixant, dans tous les cas opportuns, un délai
-raisonnable et qui serait demeurée sans effet.
+Service de santé ne pourra cesser que s’il en est fait usage pour commettre, en
+dehors de leurs devoirs humanitaires, des actes nuisibles à l’ennemi. Toutefois, la
+protection ne cessera qu’après sommation fixant, dans tous les cas opportuns, un
+délai raisonnable et qui serait demeurée sans effet.
 Art. 22
-Ne seront pas considérés comme étant de nature à priver une formation ou un établissement sanitaire de la protection assurée par l’article 19:
+Ne seront pas considérés comme étant de nature à priver une formation ou un établissement sanitaire de la protection assurée par l’art. 19:
 1.
 
 Le fait que le personnel de la formation ou de l’établissement est armé et
@@ -398,7 +413,7 @@ malades;
 
 2.
 
-Le fait qu'à défaut d’infirmiers armés, la formation ou l’établissement est
+Le fait qu’à défaut d’infirmiers armés, la formation ou l’établissement est
 gardé par un piquet ou des sentinelles ou une escorte;
 
 3.
@@ -417,7 +432,8 @@ ou de leur personnel est étendue à des civils blessés ou malades.
 
 Art. 23
 Dès le temps de paix, les Hautes Parties contractantes et, après l’ouverture des hostilités, les Parties au conflit, pourront créer sur leur propre territoire et, s’il en est
-besoin, sur les territoires occupés, des zones et localités sanitaires organisées de manière à mettre à l’abri des effets de la guerre les blessés et les malades ainsi que le
+besoin, sur les territoires occupés, des zones et localités sanitaires organisées de
+manière à mettre à l’abri des effets de la guerre les blessés et les malades ainsi que le
 personnel chargé de l’organisation et de l’administration de ces zones et localités et
 des soins à donner aux personnes qui s’y trouveront concentrées.
 Dès le début d’un conflit et au cours de celui-ci, les Parties intéressées pourront
@@ -444,20 +460,23 @@ Art. 24
 Le personnel sanitaire exclusivement affecté à la recherche, à l’enlèvement, au
 transport ou au traitement des blessés et des malades ou à la prévention des maladies, le personnel exclusivement affecté à l’administration des formations et établissements sanitaires, ainsi que les aumôniers attachés aux forces armées, seront respectés et protégés en toutes circonstances.
 Art. 25
-Les militaires spécialement instruits pour être, le cas échéant, employés comme infirmiers ou brancardiers auxiliaires à la recherche ou à l’enlèvement, au transport ou
-au traitement des blessés et malades, seront également respectés et protégés s’ils
+Les militaires spécialement instruits pour être, le cas échéant, employés comme
+infirmiers ou brancardiers auxiliaires à la recherche ou à l’enlèvement, au transport
+ou au traitement des blessés et malades, seront également respectés et protégés s’ils
 remplissent ces fonctions au moment où ils viennent au contact de l’ennemi ou tombent en son pouvoir.
 Art. 26
-Sont assimilés au personnel visé à l’article 24, le personnel des Sociétés nationales
-de la Croix-Rouge et celui des autres sociétés de secours volontaires, dûment reconnues et autorisées par leur gouvernement, qui sera employé aux mêmes fonctions
-que celles du personnel visé audit Art., sous la réserve que le personnel de ces sociétés sera soumis aux lois et règlements militaires.
+Sont assimilés au personnel visé à l’art. 24, le personnel des Sociétés nationales de la
+Croix-Rouge et celui des autres sociétés de secours volontaires, dûment reconnues et
+autorisées par leur gouvernement, qui sera employé aux mêmes fonctions que celles
+du personnel visé audit Art., sous la réserve que le personnel de ces sociétés sera
+soumis aux lois et règlements militaires.
 Chaque Haute Partie contractante notifiera à l’autre, soit dès le temps de paix, soit à
 l’ouverture ou au cours des hostilités, en tout cas avant tout emploi effectif, les noms
 des sociétés qu’elle aura autorisées à prêter leur concours, sous sa responsabilité, au
 service sanitaire officiel de ses armées.
 Art. 27
 Une société reconnue d’un pays neutre ne pourra prêter le concours de son personnel
-et de ses formations sanitaires à une Partie au conflit qu’avec l'assentiment préalable
+et de ses formations sanitaires à une Partie au conflit qu’avec l’assentiment préalable
 de son propre gouvernement et l’autorisation de la Partie au conflit elle-même. Ce
 personnel et ces formations seront placés sous le contrôle de cette Partie au conflit.
 Le gouvernement neutre notifiera cet assentiment à la partie adverse de l’Etat qui
@@ -473,9 +492,10 @@ forces armées en campagne – Conv. de Genève de 1949
 En aucune circonstance ce concours ne devra être considéré comme une ingérence
 dans le conflit.
 Les membres du personnel visé au premier alinéa devront être dûment munis des
-pièces d’identité prévues à l’article 40 avant de quitter le pays neutre auquel ils appartiennent.
+pièces d’identité prévues à l’article 40 avant de quitter le pays neutre auquel ils
+appartiennent.
 Art. 28
-Le personnel désigné aux articles 24 et 26 ne sera retenu, s’il tombe au pouvoir de la
+Le personnel désigné aux art. 24 et 26 ne sera retenu, s’il tombe au pouvoir de la
 partie adverse, que dans la mesure où l’état sanitaire, les besoins spirituels et le
 nombre de prisonniers de guerre l’exigeront.
 Les membres du personnel qui seront ainsi retenus ne seront pas considérés comme
@@ -487,14 +507,15 @@ spirituelle, des facilités suivantes:
 a.
 
 Ils seront autorisés à visiter périodiquement les prisonniers de guerre se trouvant dans des détachements de travail ou dans des hôpitaux situés à
-l’extérieur du camp. L’autorité détentrice mettra à leur disposition, à cet effet, les moyens de transport nécessaires;
+l’extérieur du camp. L’autorité détentrice mettra à leur disposition, à cet
+effet, les moyens de transport nécessaires;
 
 b.
 
 Dans chaque camp, le médecin militaire le plus ancien dans le grade le plus
 élevé sera responsable auprès des autorités militaires du camp pour tout ce
 qui concerne les activités du personnel sanitaire retenu. A cet effet, les Parties au conflit s’entendront dès le début des hostilités au sujet de la correspondance des grades de leur personnel sanitaire, y compris celui des sociétés
-visées à l’article 26. Pour toutes les questions relevant de leur mission, ce
+visées à l’art. 26. Pour toutes les questions relevant de leur mission, ce
 médecin, ainsi que les aumôniers, auront accès direct auprès des autorités
 compétentes du camp. Celles-ci leur donneront toutes les facilités nécessaires pour la correspondance ayant trait à ces questions;
 
@@ -506,7 +527,8 @@ sa mission médicale ou religieuse.
 
 Au cours des hostilités, les Parties au conflit s’entendront au sujet d’une relève
 éventuelle du personnel retenu et en fixeront les modalités.
-Aucune des dispositions qui précèdent ne dispense la Puissance détentrice des obligations qui lui incombent à l’égard des prisonniers de guerre dans les domaines sanitaires et spirituel.
+Aucune des dispositions qui précèdent ne dispense la Puissance détentrice des obligations qui lui incombent à l’égard des prisonniers de guerre dans les domaines
+sanitaires et spirituel.
 
 6
 
@@ -519,11 +541,12 @@ RS 0.518.42
 Protection des victimes de la guerre
 
 Art. 29
-Le personnel désigné à l’article 25, tombé aux mains de l’ennemi, sera considéré
-comme prisonnier de guerre, mais il sera employé à des missions sanitaires pour autant que le besoin s’en fasse sentir.
+Le personnel désigné à l’art. 25, tombé aux mains de l’ennemi, sera considéré
+comme prisonnier de guerre, mais il sera employé à des missions sanitaires pour
+autant que le besoin s’en fasse sentir.
 Art. 30
 Les membres du personnel dont la rétention ne sera pas indispensable en vertu des
-dispositions de l’article 28, seront rendus à la Partie au conflit dont ils relèvent dès
+dispositions de l’art. 28, seront rendus à la Partie au conflit dont ils relèvent dès
 qu’une voie sera ouverte pour leur retour et que les nécessités militaires le permettront.
 En attendant leur renvoi, ils ne seront pas considérés comme prisonniers de guerre.
 Toutefois, ils bénéficieront pour le moins de toutes les dispositions de la Convention
@@ -535,14 +558,14 @@ A leur départ, ils emporteront les effets, objets personnels, valeurs et instru
 leur appartiennent en propre.
 Art. 31
 Le choix du personnel dont le renvoi à la Partie au conflit est prévu aux termes de
-l’article 30 s’opérera à l’exclusion de toute considération de race, de religion ou
+l’art. 30 s’opérera à l’exclusion de toute considération de race, de religion ou
 d’opinion politique, de préférence selon l’ordre chronologique de leur capture et leur
 état de santé.
 Dès le début des hostilités, les Parties au conflit pourront fixer par accords spéciaux
 le pourcentage du personnel à retenir en fonction du nombre des prisonniers ainsi
 que sa répartition dans les camps.
 Art. 32
-Les personnes désignées dans l’article 27, qui seront tombées au pouvoir de la Partie
+Les personnes désignées dans l’art. 27, qui seront tombées au pouvoir de la Partie
 adverse, ne pourront être retenues.
 Sauf accord contraire, elles seront autorisées à regagner leur pays ou à défaut le territoire de la Partie au conflit au service de laquelle elles se trouvaient placées, dès
 qu’une voie sera ouverte pour leur retour et que les exigences militaires le permettront.
@@ -573,7 +596,8 @@ au pouvoir de la partie adverse, demeurera affecté aux blessés et malades.
 Les bâtiments, le matériel et les dépôts des établissements sanitaires fixes des forces
 armées demeureront soumis au droit de la guerre, mais ne pourront être détournés de
 leur emploi tant qu’ils seront nécessaires aux blessés et aux malades. Toutefois, les
-commandants des armées en campagne pourront les utiliser, en cas de nécessité militaire urgente, sous réserve d’avoir pris au préalable les mesures nécessaires au
+commandants des armées en campagne pourront les utiliser, en cas de nécessité
+militaire urgente, sous réserve d’avoir pris au préalable les mesures nécessaires au
 bien-être des malades et des blessés qui y sont soignés.
 Le matériel et les dépôts visés par le présent article ne devront pas être intentionnellement détruits.
 Art. 34
@@ -603,14 +627,15 @@ Les aéronefs sanitaires, c’est-à-dire les aéronefs exclusivement utilisés 
 l’évacuation des blessés et des malades ainsi que pour le transport du personnel et du
 matériel sanitaires, ne seront pas l’objet d’attaques mais seront respectés par les belligérants pendant les vois qu’ils effectueront à des altitudes, à des heures et suivant
 des itinéraires spécifiquement convenus entre tous les belligérants intéressés.
-Ils porteront ostensiblement le signe distinctif prévu à l’article 38, à côté des couleurs nationales, sur leurs faces inférieure, supérieure et latérales. Ils seront dotés de
-toute autre signalisation ou moyen de reconnaissance fixés par accord entre les belligérants soit au début, soit au cours des hostilités.
+Ils porteront ostensiblement le signe distinctif prévu à l’art. 38, à côté des couleurs
+nationales, sur leurs faces inférieure, supérieure et latérales. Ils seront dotés de toute
+autre signalisation ou moyen de reconnaissance fixés par accord entre les belligérants soit au début, soit au cours des hostilités.
 Sauf accord contraire, le survol du territoire ennemi ou occupé par l’ennemi sera
 interdit.
 Les aéronefs sanitaires devront obéir à toute sommation d’atterrir. En cas d’atterrissage ainsi imposé, l’aéronef, avec ses occupants, pourra reprendre son vol après
 contrôle éventuel.
 En cas d’atterrissage fortuit sur territoire ennemi ou occupé par l’ennemi, les blessés
-et malades, ainsi que l’équipage de l’aéronef, seront prisonniers de guerre. Le personnel sanitaire sera traité conformément aux articles 24 et suivants.
+et malades, ainsi que l’équipage de l’aéronef, seront prisonniers de guerre. Le personnel sanitaire sera traité conformément aux art. 24 et suivants.
 Art. 37
 Les aéronefs sanitaires des Parties au conflit pourront, sous réserve du deuxième alinéa, survoler le territoire des Puissances neutres et y atterrir ou amerrir en cas de
 nécessité ou pour y faire escale. Ils devront notifier préalablement aux Puissances
@@ -623,7 +648,8 @@ au survol de leur territoire par les aéronefs sanitaires ou à leur atterrissag
 Parties au conflit.
 Les blessés ou malades débarqués, avec le consentement de l’autorité locale, sur un
 territoire neutre par un aéronef sanitaire, devront, à moins d’un arrangement contraire de l’Etat neutre avec les Parties au conflit, être gardés par l’Etat neutre, lorsque
-le droit international le requiert, de manière qu’ils ne puissent pas de nouveau prendre part aux opérations de la guerre. Les frais d’hospitalisation et d’internement seront supportés par la Puissance dont dépendent les blessés et malades.
+le droit international le requiert, de manière qu’ils ne puissent pas de nouveau prendre part aux opérations de la guerre. Les frais d’hospitalisation et d’internement
+seront supportés par la Puissance dont dépendent les blessés et malades.
 
 14
 
@@ -639,14 +665,15 @@ Par hommage pour la Suisse, le signe héraldique de la croix rouge sur fond blan
 formé par interversion des couleurs fédérales, est maintenu comme emblème et signe
 distinctif du Service sanitaire des armées.
 Toutefois, pour les pays qui emploient déjà comme signe distinctif à la place de la
-croix rouge, le croissant rouge ou le lion et le soleil rouges sur fond blanc, ces emblèmes sont également admis dans le sens de la présente Convention.
+croix rouge, le croissant rouge ou le lion et le soleil rouges sur fond blanc, ces
+emblèmes sont également admis dans le sens de la présente Convention.
 Art. 39
 Sous le contrôle de l’autorité militaire compétente l’emblème figurera sur les drapeaux, les brassards ainsi que sur tout le matériel se rattachant au Service sanitaire.
 Art. 40
-Le personnel visé à l’article 24, et aux articles 26 et 27, portera, fixé au bras gauche,
-un brassard résistant à l’humidité et muni du signe distinctif, délivré et timbré par
+Le personnel visé à l’art. 24, et aux art. 26 et 27, portera, fixé au bras gauche, un
+brassard résistant à l’humidité et muni du signe distinctif, délivré et timbré par
 l’autorité militaire.
-Ce personnel, outre la plaque d’identité prévue à l’article 16, sera également porteur
+Ce personnel, outre la plaque d’identité prévue à l’art. 16, sera également porteur
 d’une carte d’identité spéciale munie du signe distinctif. Cette carte devra résister à
 l’humidité et être de dimensions telles qu’elle puisse être mise dans la poche. Elle
 sera rédigée dans la langue nationale, mentionnera au moins les noms et prénoms, la
@@ -662,9 +689,8 @@ En aucun cas, le personnel mentionné ci-dessus ne pourra être privé de ses in
 ni de sa carte d’identité ni du droit de porter son brassard. En cas de perte, il aura le
 droit d’obtenir des duplicata de la carte et le remplacement des insignes.
 Art. 41
-Le personnel désigné à l’article 25 portera, seulement pendant qu’il remplit des
-fonctions sanitaires, un brassard blanc portant en son milieu le signe distinctif, mais
-de dimensions réduites, délivré et timbré par l’autorité militaire.
+Le personnel désigné à l’art. 25 portera, seulement pendant qu’il remplit des fonctions sanitaires, un brassard blanc portant en son milieu le signe distinctif, mais de
+dimensions réduites, délivré et timbré par l’autorité militaire.
 
 15
 
@@ -678,7 +704,8 @@ Art. 42
 Le drapeau distinctif de la Convention ne pourra être arboré que sur les formations et
 les établissements sanitaires qu’elle ordonne de respecter et seulement avec le
 consentement de l’autorité militaire.
-Dans les formations mobiles comme dans les établissements fixes, il pourra être accompagné du drapeau national de la Partie au conflit dont relève la formation ou
+Dans les formations mobiles comme dans les établissements fixes, il pourra être
+accompagné du drapeau national de la Partie au conflit dont relève la formation ou
 l’établissement.
 Toutefois, les formations sanitaires tombées au pouvoir de l’ennemi n’arboreront
 que le drapeau de la Convention.
@@ -687,19 +714,18 @@ terrestres, aériennes et maritimes, les emblèmes distinctifs signalant les for
 les établissements sanitaires, en vue d’écarter la possibilité de toute action agressive.
 Art. 43
 Les formations sanitaires des pays neutres qui, dans les conditions prévues par
-l’article 27, auraient été autorisées à prêter leurs services à un belligérant, devront
+l’art. 27, auraient été autorisées à prêter leurs services à un belligérant, devront
 arborer, avec le drapeau de la Convention, le drapeau national de ce belligérant, si
-celui-ci use de la faculté que lui confère l’article 42.
+celui-ci use de la faculté que lui confère l’art. 42.
 Sauf ordre contraire de l’autorité militaire compétente, elles pourront en toutes circonstances arborer leur drapeau national, même si elles tombent au pouvoir de la
 partie adverse.
 Art. 44
 L’emblème de la croix rouge sur fond blanc et les mots «croix rouge» ou «croix de
 Genève» ne pourront, à l’exception des cas visés dans les alinéas suivants du présent
 article, être employés, soit en temps de paix, soit en temps de guerre, que pour désigner ou protéger les formations et les établissements sanitaires, le personnel et le
-matériel protégés par la présente Convention et par les autres Conventions internationales réglant semblable matière. Il en sera de même en ce qui concerne les emblèmes visés à l’article 38, deuxième alinéa, pour les pays qui les emploient. Les
-Sociétés nationales de la Croix-Rouge et les autres sociétés visées à l’article 26
-n’auront droit à l’usage du signe distinctif conférant la protection de la Convention
-que dans le cadre des dispositions de cet alinéa.
+matériel protégés par la présente Convention et par les autres Conventions internationales réglant semblable matière. Il en sera de même en ce qui concerne les emblèmes visés à l’art. 38, deuxième alinéa, pour les pays qui les emploient. Les Sociétés nationales de la Croix-Rouge et les autres sociétés visées à l’art. 26 n’auront droit
+à l’usage du signe distinctif conférant la protection de la Convention que dans le
+cadre des dispositions de cet alinéa.
 En outre, les Sociétés nationales de la Croix-Rouge (Croissant-Rouge, Lion et Soleil
 Rouges) pourront en temps de paix, conformément à la législation nationale, faire
 usage du nom et de l’emblème de la Croix-Rouge pour leurs autres activités conformes aux principes formulés par les Conférences internationales de la Croix-Rouge.
@@ -735,8 +761,9 @@ pays respectifs, et notamment à en incorporer l’étude dans les programmes d�
 connus de l’ensemble de la population, notamment des forces armées combattantes,
 du personnel sanitaire et des aumôniers.
 Art. 48
-Les Hautes Parties contractantes se communiqueront par l’entremise du Conseil fédéral suisse et, pendant les hostilités, par l’entremise des Puissances protectrices les
-traductions officielles de la présente Convention, ainsi que les lois et règlements
+Les Hautes Parties contractantes se communiqueront par l’entremise du Conseil
+fédéral suisse et, pendant les hostilités, par l’entremise des Puissances protectrices
+les traductions officielles de la présente Convention, ainsi que les lois et règlements
 qu’elles pourront être amenées à adopter pour en assurer l’application.
 
 17
@@ -748,23 +775,27 @@ Protection des victimes de la guerre
 Chapitre IX
 De la répression des abus et des infractions
 Art. 49
-Les Hautes Parties contractantes s’engagent à prendre toute mesure législative nécessaire pour fixer les sanctions pénales adéquates à appliquer aux personnes ayant
-commis, ou donné l’ordre de commettre, l’une ou l’autre des infractions graves à la
-présente Convention définies à l’article suivant.
+Les Hautes Parties contractantes s’engagent à prendre toute mesure législative
+nécessaire pour fixer les sanctions pénales adéquates à appliquer aux personnes
+ayant commis, ou donné l’ordre de commettre, l’une ou l’autre des infractions graves à la présente Convention définies à l’article suivant.
 Chaque Partie contractante aura l’obligation de rechercher les personnes prévenues
 d’avoir commis, ou d’avoir ordonné de commettre, l’une ou l’autre de ces infractions graves, et elle devra les déférer à ses propres tribunaux, quelle que soit leur
 nationalité. Elle pourra aussi, si elle le préfère, et selon les conditions prévues par sa
 propre législation, les remettre pour jugement à une autre Partie contractante intéressée à la poursuite, pour autant que cette Partie contractante ait retenu contre lesdites
 personnes des charges suffisantes.
-Chaque Partie contractante prendra les mesures nécessaires pour faire cesser les actes contraires aux dispositions de la présente Convention, autres que les infractions
+Chaque Partie contractante prendra les mesures nécessaires pour faire cesser les
+actes contraires aux dispositions de la présente Convention, autres que les infractions
 graves définies à l’article suivant.
 En toutes circonstances, les inculpés bénéficieront de garanties de procédure et de
-libre défense qui ne seront pas inférieures à celles prévues par les articles 105 et suivants de la Convention de Genève du 12 août 19498, relative au traitement des prisonniers de guerre.
+libre défense qui ne seront pas inférieures à celles prévues par les art. 105 et suivants
+de la Convention de Genève du 12 août 19498, relative au traitement des prisonniers
+de guerre.
 Art. 50
 Les infractions graves visées à l’article précédent sont celles qui comportent l’un ou
 l’autre des actes suivants, s’ils sont commis contre des personnes ou des biens protégés par la Convention: l’homicide intentionnel, la torture ou les traitements inhumains, y compris les expériences biologiques, le fait de causer intentionnellement de
 grandes souffrances ou de porter des atteintes graves à l’intégrité physique ou à la
-santé, la destruction et l’appropriation de biens, non justifiées par des nécessités militaires et exécutées sur une grande échelle de façon illicite et arbitraire.
+santé, la destruction et l’appropriation de biens, non justifiées par des nécessités
+militaires et exécutées sur une grande échelle de façon illicite et arbitraire.
 Art. 51
 Aucune Partie contractante ne pourra s’exonérer elle-même, ni exonérer une autre
 Partie contractante, des responsabilités encourues par elle-même ou par une autre
@@ -792,12 +823,14 @@ L’emploi par des particuliers, sociétés ou maisons de commerce tant publique
 privées, autres que ceux y ayant droit en vertu de la présente Convention, de l’emblème ou de la dénomination de «croix rouge» ou de «croix de Genève», de même
 que tout signe ou de toute dénomination en constituant une imitation, sera interdit en
 tout temps, quel que soit le but de cet emploi et quelle qu’ait pu en être la date antérieure d’adoption.
-En raison de l’hommage rendu à la Suisse par l’adoption des couleurs fédérales interverties et de la confusion qui peut naître entre les armoiries de la Suisse et le signe
-distinctif de la Convention, l’emploi par des particuliers, sociétés ou maisons de
-commerce, des armoiries de la Confédération suisse, de même que tout signe en
+En raison de l’hommage rendu à la Suisse par l’adoption des couleurs fédérales
+interverties et de la confusion qui peut naître entre les armoiries de la Suisse et le
+signe distinctif de la Convention, l’emploi par des particuliers, sociétés ou maisons
+de commerce, des armoiries de la Confédération suisse, de même que tout signe en
 constituant une imitation, soit comme marque de fabrique ou de commerce ou
 comme élément de ces marques, soit dans un but contraire à la loyauté commerciale,
-soit dans des conditions susceptibles de blesser le sentiment national suisse, sera interdit en tout temps.
+soit dans des conditions susceptibles de blesser le sentiment national suisse, sera
+interdit en tout temps.
 Toutefois, les Hautes Parties contractantes qui n’étaient pas parties à la Convention
 de Genève du 27 juillet 1929, pourront accorder aux usagers antérieurs des emblèmes, dénominations ou marques visés au premier alinéa, un délai maximum de trois
 ans, dès l’entrée en vigueur de la présente Convention, pour en abandonner l’usage,
@@ -805,10 +838,15 @@ ans, dès l’entrée en vigueur de la présente Convention, pour en abandonner 
 comme visant à conférer la protection de la Convention.
 L’interdiction établie par le premier alinéa de cet article s’applique également, sans
 effet sur les droits acquis des usagers antérieurs, aux emblèmes et dénominations
-prévus au deuxième alinéa de l’article 38.
+prévus au deuxième alinéa de l’art. 38.
 Art. 54
 Les Hautes Parties contractantes, dont la législation ne serait pas dès à présent suffisante, prendront les mesures nécessaires pour empêcher et réprimer en tout temps les
-abus visés à l’article 53.
+abus visés à l’art. 53.
+
+Dispositions finales
+Art. 55
+La présente Convention est établie en français et en anglais. Les deux textes sont
+également authentiques.
 
 19
 
@@ -816,15 +854,12 @@ abus visés à l’article 53.
 
 Protection des victimes de la guerre
 
-Dispositions finales
-Art. 55
-La présente Convention est établie en français et en anglais. Les deux textes sont
-également authentiques.
 Le Conseil fédéral suisse fera établir des traductions officielles de la Convention en
 langue russe et en langue espagnole.
 Art. 56
 La présente Convention, qui portera la date de ce jour, pourra, jusqu’au 12 février
-1950, être signée au nom des Puissances représentées à la Conférence qui s’est ouverte à Genève le 21 avril 1949, ainsi que des Puissances non représentées à cette
+1950, être signée au nom des Puissances représentées à la Conférence qui s’est
+ouverte à Genève le 21 avril 1949, ainsi que des Puissances non représentées à cette
 Conférence qui participent aux Conventions de Genève de 18649, de 190610, ou de
 1929, pour l’amélioration du sort des blessés et des malades dans les armées en
 campagne.
@@ -844,7 +879,11 @@ La présente Convention remplace les Conventions du 22 août 186411, du 6 juille
 190612 et du 27 juillet 1929 dans les rapports entre les Hautes Parties contractantes.
 Art. 60
 Dès la date de son entrée en vigueur, la présente Convention sera ouverte à l’adhésion de toute Puissance au nom de laquelle cette Convention n’aura pas été signée.
-
+Art. 61
+Les adhésions seront notifiées par écrit au Conseil fédéral suisse et produiront leurs
+effets six mois après la date à laquelle elles lui seront parvenues.
+Le Conseil fédéral suisse communiquera les adhésions à toutes les Puissances au
+nom desquelles la Convention aura été signée ou l’adhésion notifiée.
 9
 10
 11
@@ -862,13 +901,8 @@ forces armées en campagne – Conv. de Genève de 1949
 
 0.518.12
 
-Art. 61
-Les adhésions seront notifiées par écrit au Conseil fédéral suisse et produiront leurs
-effets six mois après la date à laquelle elles lui seront parvenues.
-Le Conseil fédéral suisse communiquera les adhésions à toutes les Puissances au
-nom desquelles la Convention aura été signée ou l’adhésion notifiée.
 Art. 62
-Les situations prévues aux articles 2 et 3 donneront effet immédiat aux ratifications
+Les situations prévues aux art. 2 et 3 donneront effet immédiat aux ratifications
 déposées et aux adhésions notifiées pair les Parties au conflit avant ou après le début
 des hostilités ou de l’occupation. La communication des ratifications ou adhésions
 reçues des Parties au conflit sera faite par le Conseil fédéral suisse par la voie la plus
@@ -878,16 +912,24 @@ Chacune des Hautes Parties contractantes aura la faculté de dénoncer la prése
 Convention.
 La notification sera notifiée par écrit au Conseil fédéral suisse. Celui-ci communiquera la notification aux Gouvernements de toutes les Hautes Parties contractantes.
 La dénonciation produira ses effets un an après sa notification au Conseil fédéral
-suisse. Toutefois la dénonciation notifiée alors que la Puissance dénonçante est impliquée dans un conflit, ne produira aucun effet aussi longtemps que la paix n’aura
-pas été conclue et, en tout cas, aussi longtemps que les opérations de libération et de
-rapatriement des personnes protégées par la présente Convention ne seront pas terminées.
+suisse. Toutefois la dénonciation notifiée alors que la Puissance dénonçante est
+impliquée dans un conflit, ne produira aucun effet aussi longtemps que la paix
+n’aura pas été conclue et, en tout cas, aussi longtemps que les opérations de libération et de rapatriement des personnes protégées par la présente Convention ne seront
+pas terminées.
 La dénonciation vaudra seulement à l’égard de la Puissance dénonçante. Elle n’aura
 aucun effet sur les obligations que les Parties au conflit demeureront tenues de remplir en vertu des principes du droit des gens tels qu’ils résultent des usages établis
-entre nations civilisées, des lois de l’humanité et des exigences de la conscience publique.
+entre nations civilisées, des lois de l’humanité et des exigences de la conscience
+publique.
 Art. 64
 Le Conseil fédérai suisse fera enregistrer la présente Convention au Secrétariat des
-Nations Unies. Le Conseil fédéral suisse informera également le Secrétariat des Nations Unies de toutes les ratifications, adhésions et dénonciations qu’il pourra recevoir au sujet de la présente Convention.
+Nations Unies. Le Conseil fédéral suisse informera également le Secrétariat des
+Nations Unies de toutes les ratifications, adhésions et dénonciations qu’il pourra
+recevoir au sujet de la présente Convention.
 En foi de quoi, les soussignés, ayant déposé leurs pleins pouvoirs respectifs, ont signé la présente Convention.
+Fait à Genève, le 12 août 1949, en langues française et anglaise, l’original devant
+être déposé dans les archives de la Confédération suisse. Le Conseil fédéral suisse
+transmettra une copie certifiée conforme de la Convention à chacun des Etats signataires, ainsi qu’aux Etats qui auront adhéré à la Convention.
+(Suivent les signatures)
 
 21
 
@@ -895,24 +937,12 @@ En foi de quoi, les soussignés, ayant déposé leurs pleins pouvoirs respectifs
 
 Protection des victimes de la guerre
 
-Fait à Genève, le 12 août 1949, en langues française et anglaise, l’original devant
-être déposé dans les archives de la Confédération suisse. Le Conseil fédéral suisse
-transmettra une copie certifiée conforme de la Convention à chacun des Etats signataires, ainsi qu’aux Etats qui auront adhéré à la Convention.
-(Suivent les signatures)
-
-22
-
-Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
-
-0.518.12
-
 Annexe 1
 
 Projet d’accord relatif aux zones et localités sanitaires
 Art. 1
 Les zones sanitaires seront réservées strictement aux personnes mentionnées à
-l’article 23 de la Convention de Genève pour l’amélioration du sort des blessés et
+l’art. 23 de la Convention de Genève pour l’amélioration du sort des blessés et
 malades dans les forces armées en campagne du 12 août 1949, ainsi qu’au personnel
 chargé de l’organisation et de l’administration de ces zones et localités et des soins à
 donner aux personnes qui s’y trouveront concentrées.
@@ -920,14 +950,18 @@ Toutefois, les personnes qui ont leur résidence permanente à l’intérieur de
 auront le droit d’y séjourner.
 Art. 2
 Les personnes se trouvant, à quelque titre que ce soit, dans une zone sanitaire, ne
-devront se livrer à aucun travail qui aurait un rapport direct avec les opérations militaires ou la production du matériel de guerre ni à l’intérieur ni à l’extérieur de cette
-zone.
+devront se livrer à aucun travail qui aurait un rapport direct avec les opérations
+militaires ou la production du matériel de guerre ni à l’intérieur ni à l’extérieur de
+cette zone.
 Art. 3
 La Puissance qui crée une zone sanitaire prendra toutes mesures appropriées pour en
 interdire l’accès à toutes les personnes qui n’ont pas le droit de s’y rendre ou de s’y
 trouver.
 Art. 4
 Les zones sanitaires répondront aux conditions suivantes:
+
+22
+
 a.
 
 Elles ne représenteront qu’une faible partie du territoire contrôlé par la Puissance qui les a créées,
@@ -944,11 +978,10 @@ d.
 
 Elles ne seront pas situées dans des régions qui, selon toute probabilité, peuvent avoir une importance pour la conduite de la guerre.
 
-23
+Amélioration du sort des blessés et des malades dans les
+forces armées en campagne – Conv. de Genève de 1949
 
 0.518.12
-
-Protection des victimes de la guerre
 
 Art. 5
 Les zones sanitaires seront soumises aux obligations suivantes:
@@ -975,7 +1008,7 @@ régulièrement constituée.
 Si, toutefois, la partie adverse estime qu’une des conditions posées par le présent
 accord n’est manifestement pas remplie, elle pourra refuser de reconnaître la zone en
 communiquant d’urgence son refus à la partie dont relève la zone, ou subordonner sa
-reconnaissance à l’institution du contrôle prévu à l’article 8.
+reconnaissance à l’institution du contrôle prévu à l’art. 8.
 Art. 8
 Chaque Puissance, qui aura reconnu une ou plusieurs zones sanitaires établies par la
 partie adverse, aura le droit de demander qu’une ou plusieurs commissions spéciales
@@ -988,41 +1021,33 @@ Au cas où les commissions spéciales constateraient des faits qui leur paraîtr
 contraires aux stipulations du présent accord, elles en avertiraient immédiatement la
 Puissance dont relève la zone et lui impartiraient un délai de cinq jours au maximum
 pour y remédier; elles en informeront la Puissance qui a reconnu la zone.
-Si, à l’expiration de ce délai, la Puissance dont dépend la zone n’a pas donné suite à
-l’avertissement qui lui a été adressé, la partie adverse pourra déclarer qu’elle n’est
-plus liée par le présent accord à l’égard de cette zone.
 
-24
-
-Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+23
 
 0.518.12
 
+Protection des victimes de la guerre
+
+Si, à l’expiration de ce délai, la Puissance dont dépend la zone n’a pas donné suite à
+l’avertissement qui lui a été adressé, la partie adverse pourra déclarer qu’elle n’est
+plus liée par le présent accord à l’égard de cette zone.
 Art. 10
 La Puissance qui aura créé une ou plusieurs zones et localités sanitaires, ainsi que les
 parties adverses auxquelles leur existence aura été notifiée, nommeront, ou feront
 désigner par des Puissances neutres, les personnes qui pourront faire partie des
-commissions spéciales dont il est fait mention aux articles 8 et 9.
+commissions spéciales dont il est fait mention aux art. 8 et 9.
 Art. 11
 Les zones sanitaires ne pourront, en aucune circonstance, être attaquées, mais seront
 en tout temps protégées et respectées par les Parties au conflit.
 Art. 12
 En cas d’occupation d’un territoire, les zones sanitaires qui s’y trouvent devront
 continuer à être respectées et utilisées comme telles.
-Cependant, la Puissance occupante pourra en modifier l’affectation après avoir assuré le sort des personnes qui y étaient recueillies.
+Cependant, la Puissance occupante pourra en modifier l’affectation après avoir
+assuré le sort des personnes qui y étaient recueillies.
 Art. 13
 Le présent accord s’appliquera également aux localités que les Puissances affecteraient au même but que les zones sanitaires.
 
-25
-
-26
-
-Recto
-
-(Place réservée à l’indication
-du pays et de l’autorité militaire
-qui délivrent la présente carte).
+24
 
 Numéro de la carte:
 
@@ -1054,7 +1079,14 @@ pour les membres du personnel sanitaire et religieux attachés aux forces armée
 
 Carte d’identité
 
-0.518.12
+(Place réservée à l’indication
+du pays et de l’autorité militaire
+qui délivrent la présente carte).
+
+Recto
+
+Amélioration du sort des blessés et des malades dans les
+forces armées en campagne – Conv. de Genève de 1949
 
 Yeux
 
@@ -1088,16 +1120,17 @@ du porteur
 
 Verso
 
+25
+
 Annexe II
-
-Protection des victimes de la guerre
-
-Amélioration du sort des blessés et des malades dans les forces armées
-en campagne – Conv. de Genève de 1949
 
 0.518.12
 
-Champ d’application des quatre conventions13 le 1er juin 2004
+0.518.12
+
+Protection des victimes de la guerre
+
+Champ d’application des quatre conventions13 le 19 avril 200714
 Etats parties
 
 Ratification
@@ -1180,6 +1213,9 @@ Chili
 12 octobre
 
 13
+14
+
+26
 
 Entrée en vigueur
 
@@ -1295,12 +1331,11 @@ Entrée en vigueur
 1951
 
 RS 0.518.12 (conv. I), 0.518.23 (conv. II), 0.518.42 (conv. III), 0.518.51 (conv. IV).
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
-27
-
-0.518.12
-
-Protection des victimes de la guerre
+Amélioration du sort des blessés et des malades dans les forces armées
+en campagne – Conv. de Genève de 1949
 
 Etats parties
 
@@ -1320,13 +1355,11 @@ Congo (Kinshasa)
 Corée (Nord)*
 Corée (Sud)*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
 Djibouti
-Convention I
-Conventions II, III, IV
 Dominique
 Egypte
 El Salvador
@@ -1352,6 +1385,8 @@ Guinée équatoriale
 Guinée-Bissau*
 Guyana
 Haïti
+Honduras
+Hongrie*
 
 28 décembre
 14 avril
@@ -1368,57 +1403,7 @@ Haïti
 11 mai
 15 avril
 27 juin
-
-1956
-1999
-2000
-1962 A
-1961
-1985 A
-1967 S
-1961 S
-1957 A
-1966 A
-1969 A
-1961 S
-1992 S
-1954
-1951
-
-28 juin
-1er juillet
-20 décembre
-23 novembre
-8 mai
-21 mai
-15 août
-30 juin
-27 février
-23 septembre
-15 avril
-7 août
-8 octobre
-15 octobre
-27 décembre
-
-1957
-1997
-1999
-1962
-1962
-1986
-1960
-1960
-1958
-1966
-1970
-1960
-1991
-1954
-1951
-
 26 janvier
-6 mars
 28 septembre
 10 novembre
 17 juin
@@ -1444,8 +1429,28 @@ Haïti
 21 février
 22 juillet
 11 avril
+31 décembre
+3 août
 
-1978 S
+0.518.12
+
+Entrée en vigueur
+
+1956
+1999
+2000
+1962 A
+1961
+1985 A
+1967 S
+1961 S
+1957 A
+1966 A
+1969 A
+1961 S
+1992 S
+1954
+1951
 1978 S
 1981 S
 1952
@@ -1472,8 +1477,24 @@ Haïti
 1974 A
 1968 S
 1957 A
+1965 A
+1954
 
-27 juin
+28 juin
+1er juillet
+20 décembre
+23 novembre
+8 mai
+21 mai
+15 août
+30 juin
+27 février
+23 septembre
+15 avril
+7 août
+8 octobre
+15 octobre
+27 décembre
 27 juin
 3 novembre
 10 mai
@@ -1500,8 +1521,24 @@ Haïti
 21 août
 26 mai
 11 octobre
+30 juin
+3 février
 
-1977
+1957
+1997
+1999
+1962
+1962
+1986
+1960
+1960
+1958
+1966
+1970
+1960
+1991
+1954
+1951
 1977
 1978
 1953
@@ -1528,13 +1565,13 @@ Haïti
 1974
 1966
 1957
+1966
+1955
+27
 
-28
+0.518.12
 
-Entrée en vigueur
-
-Amélioration du sort des blessés et des malades dans les forces armées
-en campagne – Conv. de Genève de 1949
+Protection des victimes de la guerre
 
 Etats parties
 
@@ -1543,9 +1580,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Honduras
-Hongrie*
 Iles Cook
+Iles Marshall
 Inde
 Indonésie
 Iran*
@@ -1586,10 +1622,10 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 
-31 décembre
-3 août
 7 mai
+1er juin
 9 novembre
 30 septembre
 20 février
@@ -1630,14 +1666,14 @@ Mongolie
 24 mai
 5 juillet
 20 décembre
+2 août
 
-0.518.12
+28
 
 Entrée en vigueur
 
-1965 A
-1954
 2002 S
+2004 A
 1950
 1958 A
 1957
@@ -1678,10 +1714,10 @@ Entrée en vigueur
 1993 A
 1950
 1958 A
+2006 A
 
-30 juin
-3 février
 11 juin
+1er décembre
 9 mai
 30 mars
 20 août
@@ -1722,10 +1758,10 @@ Entrée en vigueur
 24 novembre
 5 janvier
 20 juin
+2 février
 
-1966
-1955
 2001
+2004
 1951
 1959
 1957
@@ -1766,147 +1802,137 @@ Entrée en vigueur
 1993
 1951
 1959
-29
+2007
+
+Amélioration du sort des blessés et des malades dans les forces armées
+en campagne – Conv. de Genève de 1949
 
 0.518.12
 
 Etats parties
-
-Protection des victimes de la guerre
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Mozambique
-14 mars
-Myanmar
-25 août
-Namibie
-22 août
-Népal
-7 février
-Nicaragua
-17 décembre
-Niger
-16 avril
-Nigéria
-9 juin
-Norvège
-3 août
-Nouvelle-Zélande**
-2 mai
-Oman
-31 janvier
-Ouganda
-18 mai
-Ouzbékistan
-8 octobre
-Pakistan*
-12 juin
-Palaos
-25 juin
-Panama
-10 février
-Papouasie-Nouvelle-Guinée
-26 mai
-Paraguay
-23 octobre
-Pays-Bas
-3 août
-Antilles néerlandaises
-3 août
-Aruba
-1er janvier
-Pérou
-15 février
-Philippines
-Convention I
-7 mars
-Conventions II, III IV
-6 octobre
-Pologne*
-26 novembre
-Portugal*
-14 mars
-Qatar
-15 octobre
-République centrafricaine
-1er août
-République dominicaine
-22 janvier
-République tchèque
-5 février
-Roumanie
-1er juin
-Royaume-Uni **
-23 septembre
-Russie*
-10 mai
-Rwanda
-21 mars
-Sainte-Lucie
-18 septembre
-Saint-Kitts-et-Nevis
-14 février
-Saint-Marin
-29 août
-Saint-Siège
-22 février
-Saint-Vincent-et-les Grenadines 1er avril
-
-30
-
 Entrée en vigueur
 
-1983 A
-1992 A
-1991 S
-1964 A
-1953
-1964 S
-1961 S
-1951
-1959
-1974 A
-1964 A
-1993 A
-1951
-1996 A
-1956 A
-1976 S
-1961
-1954
-1954
-1986
-1956
+Mozambique
+Myanmar
+Namibie
+Nauru
+Népal
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande**
+Oman
+Ouganda
+Ouzbékistan
+Pakistan*
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pérou
+Philippines
+Convention I
+Conventions II, III IV
+Pologne
+Portugal*
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni**
+Russie*
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Siège
+Saint-Vincent-et-les
+Grenadines
+Salomon, Iles
+Samoa
 
-14 septembre
-25 février
-21 mars
-7 août
-17 juin
+14 mars
+25 août
+22 août
+27 juin
+7 février
+17 décembre
+16 avril
+9 juin
 3 août
-1er octobre
-3 février
-2 novembre
-31 juillet
-18 novembre
-8 avril
-12 décembre
-25 décembre
-10 août
-16 septembre
-23 avril
-3 février
-3 février
+2 mai
+31 janvier
+18 mai
+8 octobre
+12 juin
+25 juin
+10 février
+26 mai
+23 octobre
+3 août
+3 août
 1er janvier
+15 février
+
+1983 A
+14 septembre
+1992 A
+25 février
+1991 S
+21 mars
+2006 A 27 décembre
+1964 A
+7 août
+1953
+17 juin
+1964 S
+3 août
+1961 S
+1er octobre
+1951
+3 février
+1959
+2 novembre
+1974 A
+31 juillet
+1964 A
+18 novembre
+1993 A
+8 avril
+1951
+12 décembre
+1996 A
+25 décembre
+1956 A
+10 août
+1976 S
+16 septembre
+1961
+23 avril
+1954
+3 février
+1954
+3 février
+1986
+1er janvier
+1956
 15 août
 
 1983
 1993
 1990
+2006
 1964
 1954
 1960
@@ -1926,6 +1952,23 @@ Entrée en vigueur
 1986
 1956
 
+7 février
+6 octobre
+26 novembre
+14 mars
+15 octobre
+1er août
+22 janvier
+5 février
+1er juin
+23 septembre
+10 mai
+21 mars
+18 septembre
+14 février
+29 août
+22 février
+
 1951
 1952
 1954
@@ -1942,7 +1985,6 @@ Entrée en vigueur
 1986 S
 1953 A
 1951
-1981 A
 
 7 septembre
 6 avril
@@ -1960,7 +2002,6 @@ Entrée en vigueur
 19 septembre
 28 février
 22 août
-1er octobre
 
 1951
 1953
@@ -1978,12 +2019,27 @@ Entrée en vigueur
 1983
 1954
 1951
-1981
 
-Amélioration du sort des blessés et des malades dans les forces armées
-en campagne – Conv. de Genève de 1949
+1er avril
+6 juillet
+23 août
+
+1981 A
+1981 S
+1984 S
+
+1er octobre
+7 juillet
+1er janvier
+
+1981
+1978
+1962
+29
 
 0.518.12
+
+Protection des victimes de la guerre
 
 Etats parties
 
@@ -1992,10 +2048,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Salomon, Iles
-Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie-et-Monténégro
@@ -2028,13 +2080,12 @@ Tunisie
 Turkménistan
 Turquie
 Tuvalu
-Ukraine*
+Ukraine
 Uruguay*
 Vanuatu
 Venezuela
+Vietnam*
 
-6 juillet
-23 août
 21 mai
 23 avril
 16 octobre
@@ -2046,8 +2097,6 @@ Venezuela
 12 juillet
 23 septembre
 
-1981 S
-1984 S
 1976 A
 1963 S
 2001 S
@@ -2059,8 +2108,6 @@ Venezuela
 1962 A
 1957 A
 
-7 juillet
-1er janvier
 21 novembre
 20 juin
 27 avril
@@ -2072,8 +2119,6 @@ Venezuela
 12 janvier
 23 mars
 
-1978
-1962
 1976
 1960
 1992
@@ -2155,6 +2200,7 @@ Venezuela
 5 mars
 27 octobre
 13 février
+28 juin
 
 1963 A
 1963 A
@@ -2166,6 +2212,7 @@ Venezuela
 1969
 1982 A
 1956
+1957 A
 
 17 novembre
 24 mars
@@ -2177,6 +2224,7 @@ Venezuela
 5 septembre
 27 avril
 13 août
+28 décembre
 
 1963
 1964
@@ -2188,12 +2236,14 @@ Venezuela
 1969
 1983
 1956
+1957
 
-31
+30
 
-0.518.12
+Entrée en vigueur
 
-Protection des victimes de la guerre
+Amélioration du sort des blessés et des malades dans les forces armées
+en campagne – Conv. de Genève de 1949
 
 Etats parties
 
@@ -2202,12 +2252,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Vietnam*
 Yémen
 Zambie
 Zimbabwe
 
-28 juin
 16 juillet
 19 octobre
 7 mars
@@ -2219,39 +2267,44 @@ a
 
 b
 
-32
+0.518.12
 
 Entrée en vigueur
 
-1957 A
 1970 A
 1966 A
 1983 A
 
-28 décembre
 16 janvier
 19 avril
 7 septembre
 
-1957
 1971
 1967
 1983
 
 Réserves et déclarations, voir ci-après.
 Objections, voir ci-après.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en
-français et en anglais pourront être consultés à l’adresse du site Internet du Comité
-international de la Croix-Rouge: www.icrc.org ou obtenus à la Direction du droit
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet du Comité international de
+la Croix-Rouge: www.icrc.org ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-Jusqu’au 30 juin 1997, les conventions étaient applicables à Hong Kong sur la base
-d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet
-1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
+Jusqu’au 30 juin 1997, les conventions étaient applicables à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la
 République populaire de Chine. En vertu de la déclaration chinoise du 14 avril 1999,
 les conventions sont également applicables à la RAS Hong Kong à partir du
 1er juillet 1997.
 Jusqu’au 19 déc. 1999, les conventions étaient applicables à Macao sur la base d’une
 déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de
-Chine. En vertu de la déclaration chinoise du 31 mai 2000, les conventions sont
-également applicables à la RAS Macao à partir du 20 déc. 1999.
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 31 mai 2000, les conventions sont également
+applicables à la RAS Macao à partir du 20 déc. 1999.
+
+31
+
+0.518.12
+
+32
+
+Protection des victimes de la guerre

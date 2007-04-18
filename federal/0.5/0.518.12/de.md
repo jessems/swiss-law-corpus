@@ -4,8 +4,8 @@ sr: "0.518.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/181_184_180"
 title: "Genfer Abkommen vom 12. August 1949 zur Verbesserung des Loses der Verwundeten und Kranken der bewaffneten Kräfte im Felde (GA I) (mit Anhängen)"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20040601-de-pdf-a.pdf"
+version: "2007-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20070419/de/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20070419-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. März 19503
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 1950
 In Kraft getreten für die Schweiz am 21. Oktober 1950
 
-(Stand am 24. August 2004)
+(Stand am 19. April 2007)
 
 Die unterzeichneten Bevollmächtigten der Regierungen, die an der vom 21. April bis
 12. August 1949 in Genf versammelten diplomatischen Konferenz zur Revision des
@@ -61,11 +61,13 @@ AS 1951 175
 
 Schutz der Kriegsopfer
 
-men auch gegenüber dieser Macht gebunden, wenn diese dessen Bestimmungen annimmt und anwendet.
+men auch gegenüber dieser Macht gebunden, wenn diese dessen Bestimmungen
+annimmt und anwendet.
 Art. 3
 Im Falle eines bewaffneten Konflikts, der keinen internationalen Charakter aufweist
 und der auf dem Gebiet einer der Hohen Vertragsparteien entsteht, ist jede der am
-Konflikt beteiligten Parteien gehalten, wenigstens die folgenden Bestimmungen anzuwenden:
+Konflikt beteiligten Parteien gehalten, wenigstens die folgenden Bestimmungen
+anzuwenden:
 1.
 
 Personen, die nicht direkt an den Feindseligkeiten teilnehmen, einschliesslich der Mitglieder der bewaffneten Streitkräfte, welche die Waffen gestreckt
@@ -120,7 +122,8 @@ Die Verwundeten und Kranken, sowie die Angehörigen des Sanitäts- und Seelsorge
 Rechte verzichten, die ihnen das vorliegende Abkommen und gegebenenfalls die im
 vorhergehenden Artikel genannten besonderen Vereinbarungen einräumen.
 Art. 8
-Das vorliegende Abkommen ist unter der Mitwirkung und Aufsicht der Schutzmächte anzuwenden, die mit der Wahrnehmung der Interessen der am Konflikt beteiligten Parteien betraut sind. Zu diesem Zwecke können die Schutzmächte neben
+Das vorliegende Abkommen ist unter der Mitwirkung und Aufsicht der Schutzmächte anzuwenden, die mit der Wahrnehmung der Interessen der am Konflikt
+beteiligten Parteien betraut sind. Zu diesem Zwecke können die Schutzmächte neben
 ihren diplomatischen oder konsularischen Vertretern Delegierte unter ihren eigenen
 Staatsangehörigen oder unter Staatsangehörigen anderer neutraler Mächte bezeichnen. Diese Delegierten müssen von der Macht genehmigt werden, bei der sie ihre
 Mission durchzuführen haben.
@@ -193,14 +196,16 @@ Persönlichkeit vorschlagen, die zu ersuchen ist, an dieser Zusammenkunft teilzu
 Kapitel II
 Verwundete und Kranke
 Art. 12
-Die Angehörigen der bewaffneten Kräfte und die übrigen im folgenden Artikel angeführten Personen, die verwundet oder krank sind, sollen unter allen Umständen
+Die Angehörigen der bewaffneten Kräfte und die übrigen im folgenden Artikel
+angeführten Personen, die verwundet oder krank sind, sollen unter allen Umständen
 geschont und geschützt werden.
 Sie sollen durch die am Konflikt beteiligte Partei, in deren Gewalt sie sich befinden,
 mit Menschlichkeit behandelt und gepflegt werden, ohne jede Benachteiligung aus
-Gründen des Geschlechtes, der Rasse, der Staatsangehörigkeit, der Religion, der politischen Meinung oder aus irgendeinem ähnlichen Grunde. Streng verboten ist jeder
-Angriff auf Leib und Leben dieser Personen und besonders, sie umzubringen oder
-auszurotten, sie zu foltern, an ihnen biologische Versuche vorzunehmen, sie vorsätzlich ohne ärztliche Hilfe oder Pflege zu lassen oder sie eigens dazu geschaffenen
-Ansteckungs- oder Infektionsgefahren auszusetzen.
+Gründen des Geschlechtes, der Rasse, der Staatsangehörigkeit, der Religion, der
+politischen Meinung oder aus irgendeinem ähnlichen Grunde. Streng verboten ist
+jeder Angriff auf Leib und Leben dieser Personen und besonders, sie umzubringen
+oder auszurotten, sie zu foltern, an ihnen biologische Versuche vorzunehmen, sie
+vorsätzlich ohne ärztliche Hilfe oder Pflege zu lassen oder sie eigens dazu geschaffenen Ansteckungs- oder Infektionsgefahren auszusetzen.
 Nur dringliche medizinische Gründe rechtfertigen eine Bevorzugung in der Reihenfolge der Behandlung.
 Frauen sollen mit aller ihrem Geschlechte geschuldeten Rücksicht behandelt werden.
 Die am Konflikt beteiligte Partei, die Verwundete oder Kranke dem Gegner zu
@@ -208,7 +213,8 @@ Die am Konflikt beteiligte Partei, die Verwundete oder Kranke dem Gegner zu
 Mithilfe bei ihrer Pflege einen Teil ihres Sanitätspersonals und -materials bei ihnen
 zurücklassen.
 Art. 13
-Dieses Abkommen findet auf Verwundete und Kranke folgender Kategorien Anwendung:
+Dieses Abkommen findet auf Verwundete und Kranke folgender Kategorien
+Anwendung:
 
 5
 
@@ -219,7 +225,8 @@ Schutz der Kriegsopfer
 1.
 
 Angehörige von bewaffneten Kräften einer am Konflikt beteiligten Partei,
-ebenso Angehörige von Milizen und Freiwilligenkorps, die zu diesen bewaffneten Kräften gehören;
+ebenso Angehörige von Milizen und Freiwilligenkorps, die zu diesen
+bewaffneten Kräften gehören;
 
 2.
 
@@ -256,15 +263,15 @@ ohne zur Bildung regulärer Streitkräfte Zeit gehabt zu haben, sofern sie die
 Waffen offen trägt und die Gesetze und Gebräuche des Krieges einhält.
 
 Art. 14
-Unbeschadet der Bestimmungen von Artikel 12 werden Verwundete und Kranke eines Kriegführenden, wenn sie in Feindeshand geraten, Kriegsgefangene und die die
-Kriegsgefangenen betreffenden Regeln des Völkerrechtes sind auf sie anzuwenden.
+Unbeschadet der Bestimmungen von Artikel 12 werden Verwundete und Kranke
+eines Kriegführenden, wenn sie in Feindeshand geraten, Kriegsgefangene und die
+die Kriegsgefangenen betreffenden Regeln des Völkerrechtes sind auf sie anzuwenden.
 Art. 15
 Die am Konflikt beteiligten Parteien haben jederzeit und besonders nach einer
 Kampfhandlung unverzüglich alle zu Gebote stehenden Massnahmen zu treffen, um
 die Verwundeten und Kranken aufzusuchen und zu bergen, sie vor Beraubung und
 Misshandlung zu schützen und ihnen die notwendige Pflege zu sichern, und um die
 Gefallenen aufzusuchen und deren Ausplünderung zu verhindern.
-
 6
 
 Verbesserung des Loses der Verwundeten und Kranken
@@ -274,13 +281,15 @@ der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
 
 Wenn immer es die Umstände gestatten, sollen ein Waffenstillstand, eine Feuerpause oder örtliche Abmachungen vereinbart werden, um die Bergung, den Austausch und den Abtransport der auf dem Schlachtfeld gebliebenen Verwundeten zu
 ermöglichen.
-Gleichenfalls können zwischen den am Konflikt beteiligten Parteien örtliche Abmachungen für die Evakuierung oder den Austausch von Verwundeten und Kranken
-aus einer belagerten oder eingekreisten Zone getroffen werden, sowie für den Durchzug von Sanitäts- und Seelsorgepersonal sowie von Sanitätsmaterial nach dieser
-Zone.
+Gleichenfalls können zwischen den am Konflikt beteiligten Parteien örtliche
+Abmachungen für die Evakuierung oder den Austausch von Verwundeten und
+Kranken aus einer belagerten oder eingekreisten Zone getroffen werden, sowie für
+den Durchzug von Sanitäts- und Seelsorgepersonal sowie von Sanitätsmaterial nach
+dieser Zone.
 Art. 16
 Die am Konflikt beteiligten Parteien haben möglichst bald sämtliche Anhaltspunkte
-für die Identifizierung der in ihre Gewalt geratenen Verwundeten, Kranken und Gefallenen der Gegenpartei zu verzeichnen. Diese Ermittlungen sollen, wenn möglich,
-folgendes enthalten:
+für die Identifizierung der in ihre Gewalt geratenen Verwundeten, Kranken und
+Gefallenen der Gegenpartei zu verzeichnen. Diese Ermittlungen sollen, wenn möglich, folgendes enthalten:
 a.
 
 Angabe der Macht, von der sie abhängen;
@@ -352,9 +361,8 @@ Die am Konflikt beteiligten Parteien sollen ferner dafür sorgen, dass die Gefal
 mit allen Ehren und wenn möglich gemäss den Riten der Religion, der sie angehören, bestattet werden und dass ihre Gräber geachtet und wenn möglich nach der
 Staatsangehörigkeit geordnet, angemessen unterhalten und so gekennzeichnet werden, dass sie jederzeit wieder aufgefunden werden können. Zu diesem Zwecke
 richten sie bei Beginn der Feindseligkeiten einen amtlichen Gräberdienst ein, um
-etwaige Exhumierungen zu ermöglichen und um, wie auch immer die Gräber
-angeordnet sind, die Identifizierung der Leichen und ihre etwaige Überführung in
-die Heimat sicherzustellen. Dieselben Bestimmungen gelten auch für die Asche, die
+etwaige Exhumierungen zu ermöglichen und um, wie auch immer die Gräber angeordnet sind, die Identifizierung der Leichen und ihre etwaige Überführung in die
+Heimat sicherzustellen. Dieselben Bestimmungen gelten auch für die Asche, die
 vom Gräberdienst aufzubewahren ist, bis der Heimatstaat seine endgültigen Verfügungen in dieser Hinsicht bekanntgibt.
 Sobald es die Umstände gestatten, spätestens aber nach Beendigung der Feindseligkeiten, tauschen diese Dienststellen durch Vermittlung der in Artikel 16 Absatz 2
 erwähnten Auskunftsstelle die Listen aus mit den genauen Angaben über den Ort
@@ -385,8 +393,8 @@ Sanitätsformationen und -anstalten
 Art. 19
 Stehende Sanitätsanstalten und bewegliche Sanitätsformationen des Sanitätsdienstes
 dürfen unter keinen Umständen angegriffen werden, sondern sind von den am Konflikt beteiligten Parteien jederzeit zu schonen und zu schützen. Fallen sie in die
-Hände der Gegenpartei, so können sie ihre Tätigkeit so lange fortsetzen, als die gefangennehmende Macht nicht selbst die für die in diesen Anstalten und Formationen
-befindlichen Verwundeten und Kranken notwendige Pflege sicherstellt.
+Hände der Gegenpartei, so können sie ihre Tätigkeit so lange fortsetzen, als die
+gefangennehmende Macht nicht selbst die für die in diesen Anstalten und Formationen befindlichen Verwundeten und Kranken notwendige Pflege sicherstellt.
 Die zuständigen Behörden haben dafür zu sorgen, dass die oben erwähnten Sanitätsanstalten und -formationen nach Möglichkeit so gelegen sind, dass sie durch Angriffe auf militärische Ziele nicht gefährdet werden können.
 Art. 20
 Lazarettschiffe, die Anspruch auf den Schutz des Genfer Abkommens vom 12. August 19496 zur Verbesserung des Loses der Verwundeten, Kranken und Schiffbrüchigen der bewaffneten Kräfte zur See haben, dürfen nicht vom Land aus angegriffen werden.
@@ -427,8 +435,7 @@ vorfinden, die den Verwundeten oder Kranken abgenommen und der zuständigen Dien
 
 4.
 
-wenn sich Personal und Material des Veterinärdienstes in der Formation
-oder der Anstalt befinden, ohne integrierender Bestandteil derselben zu sein;
+wenn sich Personal und Material des Veterinärdienstes in der Formation oder der Anstalt befinden, ohne integrierender Bestandteil derselben zu sein;
 
 5.
 
@@ -443,7 +450,8 @@ organisiert sind, dass sie den Verwundeten und Kranken sowie dem mit der Organis
 Vom Ausbruch eines Konfliktes an und während seiner Dauer können die beteiligten
 Parteien unter sich Vereinbarungen über die gegenseitige Anerkennung der von
 ihnen gegebenenfalls errichteten Sanitätszonen und -orte treffen. Sie können zu diesem Zweck die Bestimmungen des dem vorliegenden Abkommen beigefügten Vereinbarungsentwurfs in Kraft setzen, und zwar mit den Abänderungen, die sie gegebenenfalls für notwendig erachten.
-Die Schutzmächte und das Internationale Komitee vom Roten Kreuz werden eingeladen, ihre guten Dienste zu leihen, um die Errichtung und Anerkennung dieser Sanitätszonen und -orte zu erleichtern.
+Die Schutzmächte und das Internationale Komitee vom Roten Kreuz werden eingeladen, ihre guten Dienste zu leihen, um die Errichtung und Anerkennung dieser
+Sanitätszonen und -orte zu erleichtern.
 
 Kapitel IV
 Das Sanitätspersonal
@@ -472,17 +480,23 @@ unter der Voraussetzung, dass das Personal dieser Gesellschaften den Militärges
 Jede Hohe Vertragspartei teilt der andern, sei es schon in Friedenszeiten, sei es bei
 Beginn oder im Verlaufe der Feindseligkeiten, jedenfalls aber vor der tatsächlichen
 Inanspruchnahme, die Namen der Gesellschaften mit, die sie ermächtigt hat, unter
-ihrer Verantwortung den offiziellen Sanitätsdienst ihrer bewaffneten Kräfte zu unterstützen.
+ihrer Verantwortung den offiziellen Sanitätsdienst ihrer bewaffneten Kräfte zu
+unterstützen.
 Art. 27
-Eine anerkannte Hilfsgesellschaft eines neutralen Staates darf einer am Konflikt beteiligten Partei nur dann mit ihrem Personal und ihren Sanitätsformationen Hilfe leisten, wenn ihre eigene Regierung zugestimmt und die am Konflikt beteiligte Partei
-selbst sie hierzu ermächtigt hat. Dieses Personal und diese Formationen werden unter die Aufsicht dieser am Konflikt beteiligten Partei gestellt.
-Die neutrale Regierung soll die Gegenpartei desjenigen Staates, der die Hilfe annimmt, über die Erteilung dieser Zustimmung unterrichten. Die am Konflikt beteiligte Partei, welche diese Hilfe angenommen hat, ist gehalten, bevor sie von dem
+Eine anerkannte Hilfsgesellschaft eines neutralen Staates darf einer am Konflikt
+beteiligten Partei nur dann mit ihrem Personal und ihren Sanitätsformationen Hilfe
+leisten, wenn ihre eigene Regierung zugestimmt und die am Konflikt beteiligte
+Partei selbst sie hierzu ermächtigt hat. Dieses Personal und diese Formationen werden unter die Aufsicht dieser am Konflikt beteiligten Partei gestellt.
+Die neutrale Regierung soll die Gegenpartei desjenigen Staates, der die Hilfe
+annimmt, über die Erteilung dieser Zustimmung unterrichten. Die am Konflikt beteiligte Partei, welche diese Hilfe angenommen hat, ist gehalten, bevor sie von dem
 Anerbieten Gebrauch macht, die Gegenpartei darüber zu unterrichten.
-Unter keinen Umständen darf diese Hilfe als eine Einmischung in den Konflikt betrachtet werden.
+Unter keinen Umständen darf diese Hilfe als eine Einmischung in den Konflikt
+betrachtet werden.
 Die Angehörigen des in Absatz 1 erwähnten Personals müssen vor dem Verlassen
 des neutralen Staates, dem sie angehören, mit den in Artikel 40 vorgesehenen Identitätsausweisen versehen sein.
 Art. 28
-Gerät das in den Artikeln 24 und 26 bezeichnete Personal in die Gewalt der Gegenpartei, so darf es nur insofern zurückgehalten werden, als es der gesundheitliche Zustand, die geistigen Bedürfnisse und die Zahl der Kriegsgefangenen erfordern.
+Gerät das in den Artikeln 24 und 26 bezeichnete Personal in die Gewalt der Gegenpartei, so darf es nur insofern zurückgehalten werden, als es der gesundheitliche
+Zustand, die geistigen Bedürfnisse und die Zahl der Kriegsgefangenen erfordern.
 Die so zurückgehaltenen Personen sind nicht als Kriegsgefangene zu betrachten. Sie
 stehen jedoch zum mindesten im Genuss sämtlicher Bestimmungen des Genfer
 Abkommens vom 12. August 19497 über die Behandlung der Kriegsgefangenen. Sie
@@ -501,7 +515,8 @@ fortzusetzen. Für die Ausübung ihrer ärztlichen oder seelsorgerischen Tätigk
 sollen ihnen ferner folgende Erleichterungen zustehen:
 a.
 
-Sie sind berechtigt, periodisch die Kriegsgefangenen, die sich in Arbeitsgruppen oder in ausserhalb des Lagers liegenden Lazaretten befinden, zu besuchen. Die Gewahrsamsbehörde hat ihnen zu diesem Zweck die nötigen
+Sie sind berechtigt, periodisch die Kriegsgefangenen, die sich in Arbeitsgruppen oder in ausserhalb des Lagers liegenden Lazaretten befinden, zu
+besuchen. Die Gewahrsamsbehörde hat ihnen zu diesem Zweck die nötigen
 Transportmittel zur Verfügung zu stellen.
 
 b.
@@ -606,7 +621,7 @@ sie erbeutet hat, sich in allen Fällen der mitgeführten Verwundeten und Kranke
 Das Zivilpersonal und alle requirierten Transportmittel unterstehen den allgemeinen
 Regeln des Völkerrechtes.
 Art. 36
-Sanitätsluftfahrzeuge, d.h. ausschliesslich für die Wegschaffung von Verwundeten
+Sanitätsluftfahrzeuge, d. h. ausschliesslich für die Wegschaffung von Verwundeten
 und Kranken und für die Beförderung von Sanitätspersonal und -material verwendete Luftfahrzeuge sollen von den Kriegführenden nicht angegriffen, sondern
 14
 
@@ -625,17 +640,21 @@ Unbeschadet gegenteiliger Vereinbarungen ist das Überfliegen feindlichen oder v
 Feinde besetzten Gebietes untersagt.
 Die Sanitätsluftfahrzeuge haben jedem Landebefehl Folge zu leisten. Im Falle einer
 so befohlenen Landung kann das Luftfahrzeug mit seinen Insassen nach einer etwaigen Untersuchung den Flug fortsetzen.
-Im Falle einer zufälligen Landung auf feindlichem oder vom Feinde besetztem Gebiet werden die Verwundeten und Kranken sowie die Besatzung des Luftfahrzeuges
-Kriegsgefangene. Das Sanitätspersonal soll gemäss Artikel 24 ff. behandelt werden.
+Im Falle einer zufälligen Landung auf feindlichem oder vom Feinde besetztem
+Gebiet werden die Verwundeten und Kranken sowie die Besatzung des Luftfahrzeuges Kriegsgefangene. Das Sanitätspersonal soll gemäss Artikel 24 ff. behandelt
+werden.
 Art. 37
 Sanitätsluftfahrzeuge der am Konflikt beteiligten Parteien können unter Vorbehalt
 von Absatz 2 das Gebiet neutraler Mächte überfliegen und dort eine Not- oder
 Zwischenlandung oder -wasserung vornehmen. Sie haben vorher den neutralen
 Mächten das Überfliegen ihres Gebietes zu melden und jedem Befehl zum Landen
 oder Wassern Folge zu leisten. Bei ihrem Flug sind sie vor Angriffen nur geschützt,
-solange sie in Höhen, zu Stunden und auf Routen fliegen, die zwischen den betreffenden am Konflikt beteiligten Parteien und neutralen Mächten ausdrücklich
+solange sie in Höhen, zu Stunden und auf Routen fliegen, die zwischen den
+betreffenden am Konflikt beteiligten Parteien und neutralen Mächten ausdrücklich
 vereinbart wurden.
-Die neutralen Mächte können jedoch für das Überfliegen ihres Gebietes durch Sanitätsluftfahrzeuge oder für deren Landung auf demselben Bedingungen oder Beschränkungen festsetzen. Diese Bedingungen oder Beschränkungen sollen auf alle
+Die neutralen Mächte können jedoch für das Überfliegen ihres Gebietes durch
+Sanitätsluftfahrzeuge oder für deren Landung auf demselben Bedingungen oder
+Beschränkungen festsetzen. Diese Bedingungen oder Beschränkungen sollen auf alle
 am Konflikt beteiligten Parteien in gleicher Weise angewendet werden.
 Die mit Zustimmung der lokalen Behörde von einem Sanitätsluftfahrzeug auf neutralem Gebiet abgesetzten Verwundeten und Kranken müssen vom neutralen Staat,
 wenn zwischen ihm und den am Konflikt beteiligten Parteien keine gegenteilige
@@ -651,9 +670,12 @@ Schutz der Kriegsopfer
 Kapitel VII
 Das Schutzzeichen
 Art. 38
-Zu Ehren der Schweiz wird das durch Umstellung der eidgenössischen Farben gebildete Wappenzeichen des roten Kreuzes auf weissem Grund als Schutz- und Erkennungszeichen des Sanitätsdienstes der Armeen beibehalten.
+Zu Ehren der Schweiz wird das durch Umstellung der eidgenössischen Farben
+gebildete Wappenzeichen des roten Kreuzes auf weissem Grund als Schutz- und
+Erkennungszeichen des Sanitätsdienstes der Armeen beibehalten.
 Indessen sind für die Länder, die an Stelle des roten Kreuzes den roten Halbmond
-oder den roten Löwen mit roter Sonne auf weissem Grunde bereits als Erkennungszeichen verwenden, diese Schutzzeichen im Sinne dieses Abkommens ebenfalls zugelassen.
+oder den roten Löwen mit roter Sonne auf weissem Grunde bereits als Erkennungszeichen verwenden, diese Schutzzeichen im Sinne dieses Abkommens ebenfalls
+zugelassen.
 Art. 39
 Unter der Aufsicht der zuständigen Militärbehörde sollen Fahnen, Armbinden und
 das gesamte für den Sanitätsdienst verwendete Material mit diesem Schutzzeichen
@@ -662,13 +684,12 @@ Art. 40
 Das in Artikel 24 sowie in den Artikeln 26 und 27 bezeichnete Personal hat eine am
 linken Arm befestigte, feuchtigkeitsbeständige, mit dem Schutzzeichen versehene
 Binde zu tragen, die von der Militärbehörde abzugeben und zu stempeln ist.
-Dieses Personal hat ausser der in Artikel 16 erwähnten Erkennungsmarke eine besondere, mit dem Schutzzeichen versehene Identitätskarte auf sich zu tragen. Diese
-Karte muss feuchtigkeitsbeständig sein und Taschenformat haben. Sie soll in der
-Landessprache abgefasst sein und mindestens Namen und Vornamen, Geburtsdatum,
-Dienstgrad und Matrikelnummer des Inhabers enthalten. Sie soll bescheinigen, in
-welcher Eigenschaft er Anspruch auf den Schutz dieses Abkommens hat. Die Karte
-soll mit einer Photographie des Inhabers und ausserdem mit seiner Unterschrift oder
-seinen Fingerabdrücken oder mit beidem versehen sein. Sie soll ferner den Trockenstempel der Militärbehörde tragen.
+Dieses Personal hat ausser der in Artikel 16 erwähnten Erkennungsmarke eine
+besondere, mit dem Schutzzeichen versehene Identitätskarte auf sich zu tragen.
+Diese Karte muss feuchtigkeitsbeständig sein und Taschenformat haben. Sie soll in
+der Landessprache abgefasst sein und mindestens Namen und Vornamen, Geburtsdatum, Dienstgrad und Matrikelnummer des Inhabers enthalten. Sie soll bescheinigen, in welcher Eigenschaft er Anspruch auf den Schutz dieses Abkommens hat. Die
+Karte soll mit einer Photographie des Inhabers und ausserdem mit seiner Unterschrift oder seinen Fingerabdrücken oder mit beidem versehen sein. Sie soll ferner
+den Trockenstempel der Militärbehörde tragen.
 In jeder Armee sollen die Identitätskarten einheitlich und in den Armeen der Hohen
 Vertragsparteien soweit als möglich nach gleichem Muster gestaltet sein. Die am
 Konflikt beteiligten Parteien können sich an das dem Abkommen beigefügte Muster
@@ -696,35 +717,37 @@ Art. 42
 Das Flaggenabzeichen des vorliegenden Abkommens darf nur auf den durch das
 Abkommen geschützten Sanitätsformationen und -anstalten und nur mit Erlaubnis
 der Militärbehörde gehisst werden.
-Bei den beweglichen Sanitätsformationen wie bei den stehenden Anstalten kann daneben die Nationalfahne der am Konflikt beteiligten Partei aufgezogen werden, der
-die Sanitätsformation oder -anstalt angehört.
+Bei den beweglichen Sanitätsformationen wie bei den stehenden Anstalten kann
+daneben die Nationalfahne der am Konflikt beteiligten Partei aufgezogen werden,
+der die Sanitätsformation oder -anstalt angehört.
 In Feindeshand geratene Sanitätsformationen sollen jedoch keine andere Flagge als
 die des Abkommens hissen.
 Die am Konflikt beteiligten Parteien sollen, soweit die militärischen Erfordernisse es
 gestatten, die nötigen Massnahmen ergreifen, um den feindlichen Land-, Luft- und
 Seestreitkräften die Schutzzeichen, welche Sanitätsformationen und -anstalten kennzeichnen, deutlich sichtbar zu machen und so die Möglichkeit jeder Angriffshandlung auszuschalten.
 Art. 43
-Sanitätsformationen neutraler Länder, die unter den in Artikel 27 vorgesehenen Bedingungen ermächtigt wurden, einem Kriegführenden Hilfe zu leisten, haben neben
-der Flagge des vorliegenden Abkommens die Nationalfahne dieses Kriegführenden
-zu hissen, wenn dieser von dem ihm gemäss Artikel 42 zustehenden Recht Gebrauch
-macht.
+Sanitätsformationen neutraler Länder, die unter den in Artikel 27 vorgesehenen
+Bedingungen ermächtigt wurden, einem Kriegführenden Hilfe zu leisten, haben
+neben der Flagge des vorliegenden Abkommens die Nationalfahne dieses Kriegführenden zu hissen, wenn dieser von dem ihm gemäss Artikel 42 zustehenden Recht
+Gebrauch macht.
 Sofern die zuständige Militärbehörde nichts Gegenteiliges befiehlt, können sie unter
 allen Umständen, selbst wenn sie in die Gewalt der Gegenpartei geraten, ihre eigene
 Nationalfahne hissen.
 Art. 44
 Das Zeichen des roten Kreuzes auf weissem Grund und die Worte «Rotes Kreuz»
-oder «Genfer Kreuz» dürfen, mit Ausnahme der in den nachfolgenden Absätzen dieses Artikels erwähnten Fällen, sowohl in Friedens- als in Kriegszeiten nur zur Bezeichnung oder zum Schutze der Sanitätsformationen, der Sanitätsanstalten, des Personals und des Materials verwendet werden, die durch das vorliegende Abkommen
-oder durch andere internationale Abkommen, welche ähnliche Gegenstände regeln,
-geschützt sind. Das gleiche gilt hinsichtlich der in Artikel 38 Absatz 2 genannten
+oder «Genfer Kreuz» dürfen, mit Ausnahme der in den nachfolgenden Absätzen dieses Artikels erwähnten Fällen, sowohl in Friedens- als in Kriegszeiten nur zur
+Bezeichnung oder zum Schutze der Sanitätsformationen, der Sanitätsanstalten, des
+Personals und des Materials verwendet werden, die durch das vorliegende Abkommen oder durch andere internationale Abkommen, welche ähnliche Gegenstände
+regeln, geschützt sind. Das gleiche gilt hinsichtlich der in Artikel 38 Absatz 2
 17
 
 0.518.12
 
 Schutz der Kriegsopfer
 
-Schutzzeichen für die Länder, die sie verwenden. Die nationalen Gesellschaften des
-Roten Kreuzes und die übrigen in Artikel 26 genannten Gesellschaften dürfen das
-Erkennungszeichen, das den Schutz dieses Abkommens gewährleistet, nur im Rahmen der Bestimmungen dieses Absatzes verwenden.
+genannten Schutzzeichen für die Länder, die sie verwenden. Die nationalen Gesellschaften des Roten Kreuzes und die übrigen in Artikel 26 genannten Gesellschaften
+dürfen das Erkennungszeichen, das den Schutz dieses Abkommens gewährleistet,
+nur im Rahmen der Bestimmungen dieses Absatzes verwenden.
 Die nationalen Gesellschaften des Roten Kreuzes (des Roten Halbmondes, des
 Roten Löwen mit roter Sonne) dürfen ausserdem in Friedenszeiten gemäss den
 nationalen Gesetzen den Namen und das Zeichen des Roten Kreuzes für ihre übrige
@@ -736,8 +759,10 @@ muss entsprechend kleiner sein und darf weder auf Armbinden noch auf Dächern
 angebracht werden.
 Die internationalen Rotkreuzorganisationen und ihr gehörig ausgewiesenes Personal
 sind berechtigt, jederzeit das Zeichen des roten Kreuzes auf weissem Grund zu verwenden.
-Ausnahmsweise kann gemäss den nationalen Gesetzen und mit ausdrücklicher Erlaubnis einer der nationalen Gesellschaften des Roten Kreuzes (des Roten Halbmondes, des Roten Löwen mit roter Sonne) das Schutzzeichen des Abkommens in Friedenszeiten verwendet werden, um Ambulanzfahrzeuge und Rettungsstellen kenntlich zu machen, die ausschliesslich der unentgeltlichen Pflege von Verwundeten und
-Kranken dienen.
+Ausnahmsweise kann gemäss den nationalen Gesetzen und mit ausdrücklicher
+Erlaubnis einer der nationalen Gesellschaften des Roten Kreuzes (des Roten Halbmondes, des Roten Löwen mit roter Sonne) das Schutzzeichen des Abkommens in
+Friedenszeiten verwendet werden, um Ambulanzfahrzeuge und Rettungsstellen
+kenntlich zu machen, die ausschliesslich der unentgeltlichen Pflege von Verwundeten und Kranken dienen.
 
 Kapitel VIII
 Vollzug des Abkommens
@@ -754,7 +779,6 @@ Ausmass zu verbreiten und insbesondere sein Studium in die militärischen und,
 wenn möglich, zivilen Ausbildungsprogramme aufzunehmen, damit die Gesamtheit
 der Bevölkerung und insbesondere die bewaffneten Streitkräfte, das Sanitätspersonal
 und die Feldprediger seine Grundsätze kennenlernen können.
-
 18
 
 Verbesserung des Loses der Verwundeten und Kranken
@@ -782,7 +806,8 @@ hat.
 Jede Vertragspartei soll die notwendigen Massnahmen ergreifen, um auch diejenigen
 Zuwiderhandlungen gegen die Bestimmungen des vorliegenden Abkommens zu
 unterbinden, die nicht zu den im folgenden Artikel umschriebenen schweren Verletzungen zählen.
-Unter allen Umständen müssen die Angeklagten nicht geringere Sicherheiten in bezug auf Gerichtsverfahren und freie Verteidigung geniessen als die in Artikel 105
+Unter allen Umständen müssen die Angeklagten nicht geringere Sicherheiten in
+bezug auf Gerichtsverfahren und freie Verteidigung geniessen als die in Artikel 105
 und den folgenden des Genfer Abkommens vom 12. August 19499 über die Behandlung der Kriegsgefangenen vorgesehenen.
 Art. 50
 Als schwere Verletzungen, wie sie im vorhergehenden Artikel erwähnt sind, gelten
@@ -821,12 +846,16 @@ Der Gebrauch des Zeichens oder der Bezeichnung «Rotes Kreuz» oder «Genfer
 Kreuz», sowie von allen Zeichen und Bezeichnungen, die eine Nachahmung darstellen, durch nach dem gegenwärtigen Abkommen dazu nicht berechtigte Privatpersonen, durch öffentliche und private Gesellschaften und Handelsfirmen ist jederzeit
 verboten, ohne Rücksicht auf den Zweck und auf den etwaigen früheren Zeitpunkt
 der Verwendung.
-Im Hinblick auf die der Schweiz durch die Annahme der umgestellten eidgenössischen Landesfarben erwiesene Ehrung und auf die zwischen dem Schweizer Wappen und dem Schutzzeichen des Abkommens mögliche Verwechslung ist der Gebrauch des Wappens der Schweizerischen Eidgenossenschaft sowie aller Zeichen,
+Im Hinblick auf die der Schweiz durch die Annahme der umgestellten eidgenössischen Landesfarben erwiesene Ehrung und auf die zwischen dem Schweizer Wappen und dem Schutzzeichen des Abkommens mögliche Verwechslung ist der
+Gebrauch des Wappens der Schweizerischen Eidgenossenschaft sowie aller Zeichen,
 die eine Nachahmung darstellen, durch Privatpersonen, Gesellschaften und Handelsfirmen, sei es als Fabrik- oder Handelsmarke oder als Bestandteil solcher Marken, sei es zu einem gegen die kaufmännische Ehrbarkeit verstossenden Zweck oder
 unter Bedingungen, die geeignet sind, das schweizerische Nationalgefühl zu verletzen, jederzeit verboten.
 Die Hohen Vertragsparteien, die am Genfer Abkommen vom 27. Juli 1929 nicht
 beteiligt waren, können jedoch den bisherigen Benützern der in Absatz 1 erwähnten
-Zeichen, Bezeichnungen oder Marken eine Frist von höchstens drei Jahren seit Inkrafttreten dieses Abkommens einräumen, um diese Verwendung einzustellen, wobei während dieser Frist die Verwendung zu Kriegszeiten nicht den Anschein erwecken darf, als ob dadurch der Schutz des Abkommens gewährleistet werde.
+Zeichen, Bezeichnungen oder Marken eine Frist von höchstens drei Jahren seit
+Inkrafttreten dieses Abkommens einräumen, um diese Verwendung einzustellen,
+wobei während dieser Frist die Verwendung zu Kriegszeiten nicht den Anschein
+erwecken darf, als ob dadurch der Schutz des Abkommens gewährleistet werde.
 
 20
 
@@ -835,8 +864,9 @@ der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
 
 0.518.12
 
-Das in Absatz 1 dieses Artikels erlassene Verbot gilt auch für die in Artikel 38 Absatz 2 vorgesehenen Zeichen und Bezeichnungen, ohne jedoch eine Wirkung auf die
-durch bisherige Benützer erworbenen Rechte auszuüben.
+Das in Absatz 1 dieses Artikels erlassene Verbot gilt auch für die in Artikel 38
+Absatz 2 vorgesehenen Zeichen und Bezeichnungen, ohne jedoch eine Wirkung auf
+die durch bisherige Benützer erworbenen Rechte auszuüben.
 Art. 54
 Die Hohen Vertragsparteien, deren Gesetze zurzeit nicht ausreichend sein sollten,
 haben die nötigen Massnahmen zu treffen, um die in Artikel 53 erwähnten Missbräuche jederzeit zu verhindern und zu ahnden.
@@ -892,8 +922,9 @@ in deren Namen das Abkommen unterzeichnet oder der Beitritt erklärt worden ist.
 Art. 62
 Die in den Artikeln 2 und 3 vorgesehenen Situationen verleihen den vor oder nach
 Beginn der Feindseligkeiten oder der Besetzung hinterlegten Ratifikationsurkunden
-und abgegebenen Beitrittserklärungen von den am Konflikt beteiligten Parteien sofortige Wirkung. Der Schweizerische Bundesrat soll die Ratifikationen oder Beitritte
-der am Konflikt beteiligten Parteien auf dem schnellsten Wege bekanntgeben.
+und abgegebenen Beitrittserklärungen von den am Konflikt beteiligten Parteien
+sofortige Wirkung. Der Schweizerische Bundesrat soll die Ratifikationen oder
+Beitritte der am Konflikt beteiligten Parteien auf dem schnellsten Wege bekanntgeben.
 Art. 63
 Jeder Hohen Vertragspartei steht es frei, das vorliegende Abkommen zu kündigen.
 Die Kündigung ist dem Schweizerischen Bundesrat schriftlich anzuzeigen, der sie
@@ -921,7 +952,9 @@ Die Kündigung gilt nur in bezug auf die kündigende Macht. Sie hat keinerlei Wi
 unter zivilisierten Völkern feststehenden Gebräuchen, aus den Gesetzen der Menschlichkeit und aus den Forderungen des öffentlichen Gewissens ergeben.
 Art. 64
 Der Schweizerische Bundesrat wird das vorliegende Abkommen beim Sekretariat
-der Vereinten Nationen eintragen lassen. Er wird das Sekretariat der Vereinten Nationen ebenfalls von allen Ratifikationen, Beitritten und Kündigungen, die er in bezug auf das vorliegende Abkommen erhält, in Kenntnis setzen.
+der Vereinten Nationen eintragen lassen. Er wird das Sekretariat der Vereinten
+Nationen ebenfalls von allen Ratifikationen, Beitritten und Kündigungen, die er in
+bezug auf das vorliegende Abkommen erhält, in Kenntnis setzen.
 Zu Urkund dessen haben die Unterzeichneten nach Hinterlegung ihrer entsprechenden Vollmachten das vorliegende Abkommen unterzeichnet.
 Gegeben in Genf am 12. August 1949 in französischer und englischer Sprache. Das
 Original ist im Archiv der Schweizerischen Eidgenossenschaft zu hinterlegen. Der
@@ -1000,7 +1033,8 @@ anzubringen sind, gekennzeichnet werden.
 Nachts können sie ausserdem durch angemessene Beleuchtung gekennzeichnet
 werden.
 Art. 7
-Schon zu Friedenszeiten oder bei Ausbruch der Feindseligkeiten soll jede Macht allen Hohen Vertragsparteien die Liste der Sanitätszonen zustellen, die auf dem ihrer
+Schon zu Friedenszeiten oder bei Ausbruch der Feindseligkeiten soll jede Macht
+allen Hohen Vertragsparteien die Liste der Sanitätszonen zustellen, die auf dem ihrer
 Aufsicht unterstellten Gebiet errichtet sind. Sie soll sie über jede im Verlaufe des
 Konfliktes neu errichtete Zone benachrichtigen.
 Sobald die Gegenpartei die oben erwähnte Anzeige erhalten hat, gilt die Zone als
@@ -1011,7 +1045,8 @@ Zone unter sofortiger Mitteilung ihrer Weigerung an die Partei, von der die Zone
 abhängt, verweigern oder ihre Anerkennung von der Einrichtung der in Artikel 8
 vorgesehenen Kontrolle abhängig machen.
 Art. 8
-Jede Macht, die eine oder mehrere von der Gegenpartei errichtete Sanitätszonen anerkannt hat, ist berechtigt, eine Prüfung durch eine oder mehrere Spezialkommissionen darüber zu verlangen, ob die Zonen die in dieser Vereinbarung festgesetzten
+Jede Macht, die eine oder mehrere von der Gegenpartei errichtete Sanitätszonen
+anerkannt hat, ist berechtigt, eine Prüfung durch eine oder mehrere Spezialkommissionen darüber zu verlangen, ob die Zonen die in dieser Vereinbarung festgesetzten
 Bedingungen und Verpflichtungen erfüllen.
 Zu diesem Zweck haben die Mitglieder der Spezialkommissionen jederzeit freien
 Zutritt zu den verschiedenen Zonen und können dort sogar ständig wohnen. Für die
@@ -1032,7 +1067,8 @@ Schutz der Kriegsopfer
 
 Art. 10
 Die Macht, die eine oder mehrere Sanitätszonen und -orte geschaffen hat, sowie die
-Gegenparteien, welchen deren Bestehen mitgeteilt wurde, sollen die Personen bezeichnen, die den in den Artikeln 8 und 9 erwähnten Spezialkommissionen angehören können, oder sie durch neutrale Mächte bezeichnen lassen.
+Gegenparteien, welchen deren Bestehen mitgeteilt wurde, sollen die Personen
+bezeichnen, die den in den Artikeln 8 und 9 erwähnten Spezialkommissionen angehören können, oder sie durch neutrale Mächte bezeichnen lassen.
 Art. 11
 Die Sanitätszonen dürfen unter keinen Umständen angegriffen werden, sondern
 sollen jederzeit von den am Konflikt beteiligten Parteien geschützt und geschont
@@ -1057,6 +1093,39 @@ Ausstellungsdatum:
 .....................................
 
 .................................................................................
+
+.................................................................................
+
+.................................................................................
+
+.................................................................................
+
+.................................................................................
+
+.................................................................................
+
+Haare
+
+Unterschrift
+oder Fingerabdrücke
+oder beides
+
+.................................................................................
+
+Augen
+
+Andere Kennzeichen:
+
+Höhe
+
+Trockenstempel
+der ausstellenden
+Militärbehörde
+
+Photographie
+des Inhabers
+
+Rückseite
 
 Der Inhaber dieser Karte steht unter dem Schutz
 des Genfer Abkommens vom 12. August 1949 zur
@@ -1087,39 +1156,6 @@ Vorderseite
 Verbesserung des Loses der Verwundeten und Kranken
 der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
 
-Augen
-
-Haare
-
-Unterschrift
-oder Fingerabdrücke
-oder beides
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-Andere Kennzeichen:
-
-Höhe
-
-Trockenstempel
-der ausstellenden
-Militärbehörde
-
-Photographie
-des Inhabers
-
-Rückseite
-
 27
 
 Anhang II
@@ -1131,7 +1167,7 @@ Anhang II
 Schutz der Kriegsopfer
 
 Geltungsbereich der vier Genfer Abkommen von 1949 14
-am 1. Juni 2004
+am 19. April 200715
 Vertragsstaaten
 
 Ratifikation
@@ -1165,18 +1201,17 @@ Bosnien und Herzegowina
 Botsuana
 Brasilien
 Brunei
-Bulgarien*
+Bulgarien
 Burkina Faso
 Burundi
 Chile
 China*
 Hongkonga
-Macaub
+Macaob
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
-Deutschland*
 
 26. September
 10. November
@@ -1216,13 +1251,13 @@ Deutschland*
 15. Oktober
 28. Dezember
 27. Juni
-3. September
 
 14
+15
 
 28
 
-In-Kraft-Treten
+Inkrafttreten
 
 1956
 1952
@@ -1262,7 +1297,6 @@ In-Kraft-Treten
 1969 B
 1961 N
 1951
-1954 B
 
 26. März
 10. Mai
@@ -1302,9 +1336,6 @@ In-Kraft-Treten
 15. April
 7. August
 27. Dezember
-3. März
-
-SR 0.518.12 (Abk. I), 0.518.23 (Abk. II), 0.518.42 (Abk. III), 0.518.51 Abk. IV)
 
 1957
 1953
@@ -1344,7 +1375,10 @@ SR 0.518.12 (Abk. I), 0.518.23 (Abk. II), 0.518.42 (Abk. III), 0.518.51 Abk. IV)
 1970
 1960
 1951
-1955
+
+SR 0.518.12 (Abk. I), 0.518.23 (Abk. II), 0.518.42 (Abk. III), 0.518.51 (Abk. IV)
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.518.12
 
@@ -1357,13 +1391,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
-
+Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Abkommen I
-Abkommen II, III, IV
 Ecuador
 El Salvador
 Eritrea
@@ -1402,21 +1433,12 @@ Kanada
 Kap Verde
 Kasachstan
 Katar
+Kenia
 
+3. September
 28. September
 22. Januar
-
-1981 N
-1958 B
-
-3. November
-22. Juli
-
-1978
-1958
-
 26. Januar
-6. März
 11. August
 17. Juni
 14. August
@@ -1455,8 +1477,13 @@ Katar
 11. Mai
 5. Mai
 15. Oktober
+20. September
 
-1978 N
+Inkrafttreten
+
+1954 B
+1981 N
+1958 B
 1978 N
 1954
 1953
@@ -1496,8 +1523,11 @@ Katar
 1984 B
 1992 N
 1975 B
+1966 B
 
-27. Juni
+3. März
+3. November
+22. Juli
 27. Juni
 11. Februar
 17. Dezember
@@ -1537,8 +1567,11 @@ Katar
 11. November
 21. Dezember
 15. April
+20. März
 
-1977
+1955
+1978
+1958
 1977
 1955
 1953
@@ -1578,6 +1611,7 @@ Katar
 1984
 1991
 1976
+1967
 29
 
 0.518.12
@@ -1590,7 +1624,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Kenia
 Kirgisistan
 Kiribati
 Kolumbien
@@ -1618,6 +1651,7 @@ Malediven
 Mali
 Malta
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien*
@@ -1626,14 +1660,15 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
+Nauru
 Nepal
 Neuseeland**
 Nicaragua
 
-20. September
 18. September
 5. Januar
 8. November
@@ -1661,6 +1696,7 @@ Nicaragua
 24. Mai
 22. August
 26. Juli
+1. Juni
 27. Oktober
 18. August
 1. September
@@ -1669,18 +1705,19 @@ Nicaragua
 24. Mai
 5. Juli
 20. Dezember
+2. August
 14. März
 25. August
 22. August
+27. Juni
 7. Februar
 2. Mai
 17. Dezember
 
 30
 
-In-Kraft-Treten
+Inkrafttreten
 
-1966 B
 1992 N
 1989 N
 1961
@@ -1708,6 +1745,7 @@ In-Kraft-Treten
 1965 B
 1968 N
 1956 B
+2004 B
 1962 N
 1970 N
 1993 N
@@ -1716,14 +1754,15 @@ In-Kraft-Treten
 1993 B
 1950
 1958 B
+2006 B
 1983 B
 1992 B
 1991 N
+2006 B
 1964 B
 1959
 1953
 
-20. März
 21. Dezember
 12. Juli
 8. Mai
@@ -1751,6 +1790,7 @@ In-Kraft-Treten
 24. November
 21. September
 26. Januar
+1. Dezember
 28. November
 12. März
 8. September
@@ -1759,14 +1799,15 @@ In-Kraft-Treten
 24. November
 5. Januar
 20. Juni
+2. Februar
 14. September
 25. Februar
 21. März
+27. Dezember
 7. August
 2. November
 17. Juni
 
-1967
 1991
 1979
 1962
@@ -1794,6 +1835,7 @@ In-Kraft-Treten
 1965
 1964
 1957
+2004
 1960
 1968
 1991
@@ -1802,9 +1844,11 @@ In-Kraft-Treten
 1993
 1951
 1959
+2007
 1983
 1993
 1990
+2006
 1964
 1959
 1954
@@ -1849,11 +1893,11 @@ Paraguay
 Peru
 15. Februar
 Philippinen
-Akommen I
-7. März
-Abkommen II, III, IV
+Abk. I
+7. Februar
+Abk. II-IV
 6. Oktober
-Polen*
+Polen
 26. November
 Portugal*
 14. März
@@ -1886,7 +1930,7 @@ Schweiz
 31. März
 Senegal
 23. April
-Serbien und Montenegro
+Serbien
 16. Oktober
 Seychellen
 8. November
@@ -1905,7 +1949,7 @@ Somalia
 Spanien
 4. August
 
-In-Kraft-Treten
+Inkrafttreten
 
 1954
 1986
@@ -2045,8 +2089,8 @@ In-Kraft-Treten
 Vertragsstaaten
 
 Sri Lanka
-Abkommen I, II, III
-Abkommen IV
+Abk. I-III
+Abk. IV
 Südafrika
 Sudan
 Suriname
@@ -2059,8 +2103,8 @@ Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
-Abkommen I
-Abkommen II, III, IV
+Abk. I
+Abk. II-IV
 Tschad
 Tschechische Republik
 Tunesien
@@ -2068,9 +2112,9 @@ Türkei
 Turkmenistan
 Tuvalu
 Uganda
-Ukraine*
+Ukraine
 Ungarn*
-Uruguay
+Uruguay*
 Usbekistan
 Vanuatu
 Venezuela
@@ -2079,9 +2123,6 @@ Vereinigte Staaten* **
 Vereinigtes Königreich* **
 Vietnam*
 Zentralafrikanische Republik
-Zypern
-*
-**
 
 32
 
@@ -2091,7 +2132,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 28. Februar
 23. Februar
@@ -2169,7 +2210,6 @@ In-Kraft-Treten
 23. September
 28. Juni
 1. August
-23. Mai
 
 1963 B
 1963 B
@@ -2191,7 +2231,6 @@ In-Kraft-Treten
 1957
 1957 B
 1966 N
-1962 B
 
 17. November
 24. März
@@ -2213,7 +2252,6 @@ In-Kraft-Treten
 23. März
 28. Dezember
 13. August
-23. November
 
 1963
 1964
@@ -2235,28 +2273,47 @@ In-Kraft-Treten
 1958
 1957
 1960
-1962
 
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite des
-Internationalen Komitees vom Roten Kreuz: www.icrc.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+0.518.12
 
 Verbesserung des Loses der Verwundeten und Kranken
 der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zypern
+
+23. Mai
+
+*
+**
 
 a
 
 b
 
-0.518.12
+Inkrafttreten
 
-Bis zum 30. Juni 1997 waren die Abkommen auf Grund einer Ausdehnungserklärung
-des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet
-Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 9. Juni 1997 sind die Abkommen seit dem 1.
-Juli 1997 auch in der SAR Hongkong anwendbar.
+1962 B
+
+23. November
+
+1962
+
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internet-Seite des Internationalen
+Komitees vom Roten Kreuz: www.icrc.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Bis zum 30. Juni 1997 waren die Abkommen auf Grund einer Ausdehnungserklärung des
+Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong
+eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesischen Erklärung vom 9. Juni 1997 sind die Abkommen seit dem 1. Juli 1997 auch
+in der SAR Hongkong anwendbar.
 Bis zum 19. Dez. 1999 waren die Abkommen auf Grund einer Ausdehnungserklärung
 Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere
 Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen
