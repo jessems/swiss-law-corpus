@@ -4,8 +4,8 @@ sr: "0.518.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/181_184_180"
 title: "Convenzione di Ginevra del 12 agosto 1949 per migliorare la sorte dei feriti e dei malati delle forze armate in campagna (CG I) (con All.)"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20040601-it-pdf-a.pdf"
+version: "2007-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20070419/it/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20070419-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 marzo 19503
 Istrumento di ratificazione depositato dalla Svizzera il 31 marzo 1950
 Entrata in vigore per la Svizzera il 21 ottobre 1950
 
-(Stato 24 agosto 2004)
+(Stato 19 aprile 2007)
 
 I sottoscritti, Plenipotenziari dei Governi rappresentati alla Conferenza diplomatica
 riunitasi a Ginevra dal 21 aprile al 12 agosto 1949 allo scopo di procedere alla revisione della Convenzione di Ginevra per migliorare la sorte dei feriti e malati negli
@@ -30,8 +30,7 @@ eserciti in campagna, del 27 luglio 19294, hanno convenuto quanto segue:
 Capitolo I
 Disposizioni generali
 Art. 1
-Le Alte Parti contraenti s’impegnano a rispettare e a far rispettare la presente
-Convenzione in ogni circostanza.
+Le Alte Parti contraenti s’impegnano a rispettare e a far rispettare la presente Convenzione in ogni circostanza.
 Art. 2
 Oltre alle disposizioni che devono entrare in vigore in tempo di pace, la presente
 Convenzione si applica in caso di guerra dichiarata o di qualsiasi altro conflitto armato
@@ -74,8 +73,7 @@ combattimento da malattia, ferita, detenzione o qualsiasi altra causa, saranno
 trattate, in ogni circostanza, con umanità, senza alcuna distinzione di carattere
 sfavorevole che si riferisca alla razza, al colore, alla religione o alla credenza,
 al sesso, alla nascita o al censo, o fondata su qualsiasi altro criterio analogo.
-A questo scopo, sono e rimangono vietate, in ogni tempo e luogo, nei
-confronti delle persone sopra indicate:
+A questo scopo, sono e rimangono vietate, in ogni tempo e luogo, nei confronti delle persone sopra indicate:
 a. le violenze contro la vita e l’integrità corporale, specialmente l’assassinio in tutte le sue forme, le mutilazioni, i trattamenti crudeli, le torture e
 i supplizi;
 b. la cattura di ostaggi;
@@ -95,12 +93,13 @@ Le Parti belligeranti si sforzeranno, d’altro lato, di mettere in vigore, medi
 speciali, tutte o parte delle altre disposizioni della presente Convenzione.
 L’applicazione delle disposizioni che precedono non avrà effetto sullo statuto giuridico delle Parti belligeranti.
 Art. 4
-Le Potenze neutrali applicheranno per analogia le disposizioni della presente
-Convenzione ai feriti e malati, come pure al personale sanitario e religioso, appartenente alle forze armate delle Parti belligeranti, che saranno accolti o internati nel loro
-territorio, nonché ai morti raccolti.
+Le Potenze neutrali applicheranno per analogia le disposizioni della presente Convenzione ai feriti e malati, come pure al personale sanitario e religioso, appartenente
+alle forze armate delle Parti belligeranti, che saranno accolti o internati nel loro territorio, nonché ai morti raccolti.
 Art. 5
 Per le persone protette cadute in potere della Parte avversaria, la presente Convenzione è applicabile sino al momento del loro rimpatrio definitivo.
-
+Art. 6
+Oltre agli accordi esplicitamente previsti dagli articoli 10, 15, 23, 28, 31, 36 e 37, le
+Alte Parti contraenti potranno conchiudere altri accordi speciali su qualsiasi questione
 2
 
 Sorte dei feriti e dei malati delle forze armate in campagna –
@@ -108,9 +107,6 @@ Conv. di Ginevra del 1949
 
 0.518.12
 
-Art. 6
-Oltre agli accordi esplicitamente previsti dagli articoli 10, 15, 23, 28, 31, 36 e 37, le
-Alte Parti contraenti potranno conchiudere altri accordi speciali su qualsiasi questione
 che sembrasse loro opportuno di regolare particolarmente. Nessun’intesa speciale
 potrà pregiudicare la situazione dei feriti e dei malati, nonché dei membri del personale sanitario e religioso, come è regolata dalla presente Convenzione, né limitare i
 diritti che questa conferisce loro.
@@ -183,12 +179,11 @@ buoni uffici per comporre la divergenza.
 A questo scopo, ognuna delle Potenze protettrici potrà, su invito di una Parte o
 spontaneamente, proporre alle Parti belligeranti una riunione dei loro rappresentanti e,
 in particolare, delle autorità incaricate della sorte dei feriti e malati, nonché dei
-membri del personale sanitario e religioso, eventualmente su territorio neutrale
-convenientemente scelto. Le Parti belligeranti saranno tenute a dar seguito alle
-proposte loro fatte in questo senso. Le Potenze protettrici potranno, se necessario,
-proporre al gradimento delle Parti belligeranti una personalità appartenente ad una
-Potenza neutrale, o una personalità delegata dal Comitato internazionale della Croce
-Rossa, che sarà invitata a partecipare a questa riunione.
+membri del personale sanitario e religioso, eventualmente su territorio neutrale convenientemente scelto. Le Parti belligeranti saranno tenute a dar seguito alle proposte
+loro fatte in questo senso. Le Potenze protettrici potranno, se necessario, proporre al
+gradimento delle Parti belligeranti una personalità appartenente ad una Potenza
+neutrale, o una personalità delegata dal Comitato internazionale della Croce Rossa,
+che sarà invitata a partecipare a questa riunione.
 
 4
 
@@ -200,8 +195,7 @@ Conv. di Ginevra del 1949
 Capitolo II
 Feriti e malati
 Art. 12
-I membri delle forze armate e le altre persone indicate nel seguente articolo, che
-fossero feriti o malati, dovranno essere rispettati e protetti in ogni circostanza.
+I membri delle forze armate e le altre persone indicate nel seguente articolo, che fossero feriti o malati, dovranno essere rispettati e protetti in ogni circostanza.
 Essi saranno trattati con umanità e curati dalla Parte belligerante che li avrà in suo
 potere, senza distinzione alcuna di carattere sfavorevole che si riferisca al sesso, alla
 razza, alla nazionalità, alla religione, alle opinioni politiche o fondata su qualsiasi
@@ -245,14 +239,15 @@ un’autorità non riconosciute dalla Potenza detentrice;
 le persone che seguono le forze armate senza farne direttamente parte, come i
 membri civili di equipaggi di aeromobili militari, corrispondenti di guerra,
 fornitori, membri di unità di lavoro o di servizi incaricati del benessere dei
-militari, a condizione che ne abbiano ricevuto l’autorizzazione dalle forze
-armate che accompagnano;
+
 5
 
 0.518.12
 
 Protezione delle vittime della guerra
 
+militari, a condizione che ne abbiano ricevuto l’autorizzazione dalle forze
+armate che accompagnano;
 5.
 
 i membri degli equipaggi, compresi i comandanti, piloti e apprendisti della
@@ -314,18 +309,17 @@ g.
 
 la data e il luogo della cattura o della morte;
 
-h.
-
-indicazioni relative alle ferite, alla malattia o alla causa della morte.
-
 Sorte dei feriti e dei malati delle forze armate in campagna –
 Conv. di Ginevra del 1949
 
+h.
+
 0.518.12
 
+indicazioni relative alle ferite, alla malattia o alla causa della morte.
+
 Le indicazioni suddette dovranno essere comunicate, nel più breve tempo possibile,
-all’ufficio di informazioni contemplato dall’articolo 122 della Convenzione di Ginevra del 12 agosto 1949 5 relativa al trattamento dei prigionieri di guerra, che le
-trasmetterà alla Potenza dalla quale dipendono le persone di cui si tratta, per il tramite
+all’ufficio di informazioni contemplato dall’articolo 122 della Convenzione di Ginevra del 12 agosto 19495 relativa al trattamento dei prigionieri di guerra, che le trasmetterà alla Potenza dalla quale dipendono le persone di cui si tratta, per il tramite
 della Potenza protettrice e dell’Agenzia centrale dei prigionieri di guerra.
 Le Parti belligeranti allestiranno e si comunicheranno, per la via indicata nel precedente capoverso, gli atti di morte o gli elenchi dei morti, debitamente autenticati.
 Raccoglieranno e si trasmetteranno parimente, per il tramite dello stesso ufficio, la
@@ -338,9 +332,8 @@ Art. 17
 Le Parti belligeranti vigileranno perché l’inumazione o la cremazione dei morti,
 compiuta individualmente in tutta la misura in cui le circostanze lo permetteranno, sia
 preceduta da un diligente esame dei corpi, fatto possibilmente da un medico, per
-constatare la morte, stabilire l’identità e poter darne conto. La metà della doppia
-targhetta d’identità o la targhetta stessa, se si tratta di una targhetta semplice, resterà
-sul cadavere.
+constatare la morte, stabilire l’identità e poter darne conto. La metà della doppia targhetta d’identità o la targhetta stessa, se si tratta di una targhetta semplice, resterà sul
+cadavere.
 I corpi potranno essere cremati soltanto per impellenti ragioni di igiene o per motivi
 inerenti alla religione dei caduti. In caso di cremazione, ne sarà fatta menzione particolareggiata, con indicazione dei motivi, nell’atto di morte o nell’elenco autenticato
 dei morti.
@@ -400,7 +393,9 @@ sanitarie.
 Art. 20
 Le navi ospedale che hanno diritto alla protezione in virtù della Convenzione di
 Ginevra del 12 agosto 19496 per migliorare la sorte dei feriti, dei malati e dei naufraghi delle forze armate in mare, non dovranno essere attaccate da terra.
-
+Art. 21
+La protezione dovuta agli stabilimenti fissi e alle formazioni sanitarie mobili del
+Servizio sanitario potrà cessare soltanto qualora ne fosse fatto uso per commettere,
 6
 
 8
@@ -412,15 +407,10 @@ Conv. di Ginevra del 1949
 
 0.518.12
 
-Art. 21
-La protezione dovuta agli stabilimenti fissi e alle formazioni sanitarie mobili del
-Servizio sanitario potrà cessare soltanto qualora ne fosse fatto uso per commettere,
 all’infuori dei loro doveri umanitari, atti dannosi al nemico. Tuttavia, la protezione
-cesserà soltanto dopo che un’intimazione con la quale è fissato, in tutti i casi
-opportuni, un termine ragionevole, sia rimasta senz’effetto.
+cesserà soltanto dopo che un’intimazione con la quale è fissato, in tutti i casi opportuni, un termine ragionevole, sia rimasta senz’effetto.
 Art. 22
-Non saranno considerate come condizioni atte a privare una formazione od uno
-stabilimento sanitario della protezione stabilita all’articolo 19:
+Non saranno considerate come condizioni atte a privare una formazione od uno stabilimento sanitario della protezione stabilita all’articolo 19:
 1.
 
 il fatto che il personale della formazione e dello stabilimento sia armato e usi
@@ -452,9 +442,8 @@ Le Alte Parti contraenti, già in tempo di pace, e le Parti belligeranti, dopo l
 delle ostilità, potranno istituire sul loro rispettivo territorio e, se necessario, sui territori occupati, delle zone e località sanitarie organizzate in modo da proteggere dagli
 effetti della guerra i feriti ed i malati, come pure il personale incaricato dell’organizzazione e dell’amministrazione di queste zone e località e delle cure da darsi alle
 persone che vi si troveranno concentrate.
-Sin dall’inizio di un conflitto e durante lo stesso, le Parti interessate potranno
-conchiudere tra di loro accordi relativi al riconoscimento delle zone e località sanitarie
-da esse istituite. Esse potranno, a questo scopo, attuare le disposizioni previste nel
+Sin dall’inizio di un conflitto e durante lo stesso, le Parti interessate potranno conchiudere tra di loro accordi relativi al riconoscimento delle zone e località sanitarie da
+esse istituite. Esse potranno, a questo scopo, attuare le disposizioni previste nel
 disegno di accordo allegato alla presente Convenzione, introducendovi eventualmente
 le modificazioni che ritenessero necessarie.
 Le Potenze protettrici e il Comitato internazionale della Croce Rossa sono invitati a
@@ -517,9 +506,9 @@ di guerra. Tuttavia, essi fruiranno almeno di tutte le disposizioni della Conven
 Ginevra del 12 agosto 19497 relativa al trattamento dei prigionieri di guerra. Essi
 continueranno ad esercitare, nell’ambito delle leggi e dei regolamenti militari della
 Potenza detentrice, sotto l’autorità dei suoi servizi competenti e in concordanza con la
-loro coscienza professionale, le loro funzioni mediche o spirituali a favore dei
-prigionieri di guerra appartenenti, di preferenza, alle forze armate dalle quali dipendono. Essi fruiranno inoltre, per l’esercizio della loro missione sanitaria o spirituale,
-delle seguenti facilitazioni:
+loro coscienza professionale, le loro funzioni mediche o spirituali a favore dei prigionieri di guerra appartenenti, di preferenza, alle forze armate dalle quali dipendono.
+Essi fruiranno inoltre, per l’esercizio della loro missione sanitaria o spirituale, delle
+seguenti facilitazioni:
 a.
 
 essi saranno autorizzati a visitare periodicamente i prigionieri di guerra che si
@@ -566,8 +555,7 @@ Protezione delle vittime della guerra
 
 Art. 30
 I membri del personale, che non sia indispensabile di trattenere in virtù delle disposizioni dell’articolo 28, saranno rinviati alla Parte belligerante cui appartengono, non
-appena una via sarà aperta al loro ritorno e non appena le esigenze militari lo
-permetteranno.
+appena una via sarà aperta al loro ritorno e non appena le esigenze militari lo permetteranno.
 Nell’attesa del rinvio, essi non saranno considerati come prigionieri di guerra. Tuttavia, essi fruiranno almeno di tutte le disposizioni della Convenzione di Ginevra del
 12 agosto 19498 relativa al trattamento dei prigionieri di guerra. Essi continueranno a
 compiere le loro funzioni sotto la direzione della parte avversaria e saranno preferibilmente adibiti alla cura dei feriti e dei malati della Parte belligerante cui appartengono.
@@ -621,8 +609,7 @@ vi sono curati.
 Il materiale e i depositi indicati nel presente articolo non dovranno essere distrutti
 intenzionalmente.
 Art. 34
-I beni mobili e immobili delle società di soccorso ammesse al beneficio della
-Convenzione saranno considerati come proprietà privata.
+I beni mobili e immobili delle società di soccorso ammesse al beneficio della Convenzione saranno considerati come proprietà privata.
 Il diritto di requisizione riconosciuto ai belligeranti secondo le leggi e gli usi di guerra
 non sarà esercitato se non in caso di necessità urgente, e dopo che sia stata assicurata
 la sorte dei feriti e dei malati.
@@ -722,8 +709,7 @@ fornito e bollato dall’autorità militare.
 I certificati d’identità militari in possesso di questo personale preciseranno l’istruzione sanitaria ricevuta dal titolare, il carattere temporaneo delle sue funzioni e il suo
 diritto a portare il bracciale.
 Art. 42
-La bandiera distintiva della Convenzione non potrà essere inalberata che sulle
-formazioni e sugli stabilimenti sanitari ch’essa ordina di rispettare, e soltanto con il
+La bandiera distintiva della Convenzione non potrà essere inalberata che sulle formazioni e sugli stabilimenti sanitari ch’essa ordina di rispettare, e soltanto con il
 consenso dell’autorità militare.
 Nelle formazioni mobili come negli stabilimenti fissi, essa potrà essere accompagnata
 dalla bandiera nazionale della Parte belligerante a cui appartiene la formazione o lo
@@ -742,11 +728,9 @@ scopo di scongiurare la possibilità di qualunque azione aggressiva.
 Art. 43
 Le formazioni sanitarie dei paesi neutrali che, conformemente a quanto prescrive
 l’articolo 27, fossero state autorizzate a prestare i loro servigi a un belligerante,
-dovranno inalberare, con la bandiera della Convenzione, la bandiera nazionale di
-questo belligerante, se questi fa uso della facoltà conferitagli dall’articolo 42.
-Salvo ordine contrario dell’autorità militare competente, esse potranno, in ogni
-circostanza, inalberare la loro bandiera nazionale, anche se cadono in potere della
-parte avversaria.
+dovranno inalberare, con la bandiera della Convenzione, la bandiera nazionale di questo belligerante, se questi fa uso della facoltà conferitagli dall’articolo 42.
+Salvo ordine contrario dell’autorità militare competente, esse potranno, in ogni circostanza, inalberare la loro bandiera nazionale, anche se cadono in potere della parte
+avversaria.
 Art. 44
 L’emblema della croce rossa su fondo bianco e le parole «croce rossa» o «croce di
 Ginevra» non potranno, eccettuati i casi indicati nei successivi capoversi del presente
@@ -808,8 +792,7 @@ Repressione degli abusi e delle infrazioni
 Art. 49
 Le Alte Parti contraenti s’impegnano a prendere ogni misura legislativa necessaria per
 stabilire le sanzioni penali adeguate da applicarsi alle persone che abbiano commesso,
-o dato ordine di commettere, l’una o l’altra delle infrazioni gravi alla presente
-Convenzione precisate nell’articolo seguente.
+o dato ordine di commettere, l’una o l’altra delle infrazioni gravi alla presente Convenzione precisate nell’articolo seguente.
 Ogni Parte contraente avrà l’obbligo di ricercare le persone imputate di aver commesso, o di aver dato l’ordine di commettere, l’una o l’altra di dette infrazioni gravi e
 dovrà, qualunque sia la loro nazionalità, deferirle ai propri tribunali. Essa potrà pure,
 se preferisce e secondo le norme previste dalla propria legislazione, consegnarle, per
@@ -835,9 +818,8 @@ il fatto di cagionare intenzionalmente grandi sofferenze o di danneggiare gravem
 l’integrità corporale o la salute, la distruzione o l’appropriazione di beni non giustificate da necessità militari e compiute in grande proporzione ricorrendo a mezzi
 illeciti e arbitrari.
 Art. 51
-Nessuna Parte contraente potrà esonerare se stessa, né esonerare un’altra Parte
-contraente, dalle responsabilità in cui essa o un’altra Parte contraente fosse incorsa per
-le infrazioni previste dall’articolo precedente.
+Nessuna Parte contraente potrà esonerare se stessa, né esonerare un’altra Parte contraente, dalle responsabilità in cui essa o un’altra Parte contraente fosse incorsa per le
+infrazioni previste dall’articolo precedente.
 Art. 52
 A richiesta di una Parte belligerante, dovrà essere aperta un’inchiesta, nel modo da
 stabilirsi tra le Parti interessate, per ogni pretesa violazione della Convenzione.
@@ -887,7 +869,7 @@ Art. 55
 La precedente Convenzione è stesa in francese e in inglese. Ambedue i testi sono
 parimente autentici.
 Il Consiglio federale svizzero farà eseguire traduzioni ufficiali della Convenzione in
-lingua russa e in lingua spagnuola.
+lingua russa e in lingua spagnola.
 Art. 56
 La presente Convenzione, che porterà la data di oggi, potrà, sino al 12 febbraio 1950,
 essere firmata a nome delle Potenze rappresentate alla Conferenza che si è aperta a
@@ -962,8 +944,7 @@ civili, dalle leggi dell’umanità e dalle esigenze della pubblica coscienza.
 Art. 64
 Il Consiglio federale svizzero farà registrare la presente Convenzione presso il
 Segretariato delle Nazioni Unite. Il Consiglio federale svizzero informerà parimente il
-Segretariato delle Nazioni Unite di tutte le ratifiche, adesioni e denunce che gli
-fossero notificate relativamente alla presente Convenzione.
+Segretariato delle Nazioni Unite di tutte le ratifiche, adesioni e denunce che gli fossero notificate relativamente alla presente Convenzione.
 In fede di che, i sottoscritti, dopo aver depositato i loro pieni poteri, hanno firmato la
 presente Convenzione.
 Fatto a Ginevra, il 12 agosto 1949, nelle lingue francese e inglese. L’originale sarà
@@ -995,8 +976,7 @@ abbia rapporto diretto con le operazioni militari o con la produzione di materia
 guerra.
 Art. 3
 La Potenza che istituisce una zona sanitaria prenderà tutte le misure adeguate per
-impedirne l’accesso a tutte le persone che non abbiano il diritto di recarvisi o di
-trovarvisi.
+impedirne l’accesso a tutte le persone che non abbiano il diritto di recarvisi o di trovarvisi.
 Art. 4
 Le zone sanitarie risponderanno alle condizioni seguenti:
 a.
@@ -1090,6 +1070,16 @@ scopo analogo a quello delle zone sanitarie.
 
 24
 
+Occhi
+
+Capelli
+
+Firma
+o impronte digitali
+o ambedue
+
+.................................................................................
+
 Numero
 della tessera:
 
@@ -1099,6 +1089,29 @@ Data di emissione della
 tessera:
 
 .....................................
+
+.................................................................................
+
+.................................................................................
+
+.................................................................................
+
+.................................................................................
+
+.................................................................................
+
+Altri eventuali elementi d’identificazione:
+
+Statura
+
+Bollo a secco
+dell’autorità
+militare che rilascia la tessera
+
+Fotografia
+del portatore
+
+Verso
 
 .................................................................................
 
@@ -1131,39 +1144,6 @@ Recto
 Sorte dei feriti e dei malati delle forze armate in campagna –
 Conv. di Ginevra del 1949
 
-Occhi
-
-Capelli
-
-Firma
-o impronte digitali
-o ambedue
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-Altri eventuali elementi d’identificazione:
-
-Statura
-
-Bollo a secco
-dell’autorità
-militare che rilascia la tessera
-
-Fotografia
-del portatore
-
-Verso
-
 25
 
 Allegato II
@@ -1174,8 +1154,8 @@ Allegato II
 
 Protezione delle vittime della guerra
 
-Campo d'applicazione delle quattro convenzioni di Ginevra del 194914
-il 1° giugno 2004
+Campo d’applicazione delle quattro convenzioni di Ginevra del 194914
+il 19 aprile 200715
 Stati partecipanti
 
 Ratifica
@@ -1216,6 +1196,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 
 26 settembre
@@ -1251,9 +1232,11 @@ Ciad
 16 settembre
 14 maggio
 11 maggio
+5 febbraio
 5 agosto
 
 14
+15
 
 26
 
@@ -1292,6 +1275,7 @@ Entrata in vigore
 1963 S
 1965
 1984 A
+1993 S
 1970 A
 
 26 marzo
@@ -1327,6 +1311,7 @@ Entrata in vigore
 1° gennaio
 14 novembre
 11 novembre
+1° gennaio
 5 febbraio
 
 1957
@@ -1362,9 +1347,12 @@ Entrata in vigore
 1960
 1965
 1984
+1993
 1971
 
 RS 0.518.12 (Conv. I), 0.518.23 (Conv. II), 0.518.42 (Conv. III), 0.518.51 (Conv. IV).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.518.12
 
@@ -1382,8 +1370,8 @@ Entrata in vigore
 
 Cile
 Cina*
-Hong Kong
-Macao
+Hong Konga
+Macaob
 Cipro
 Colombia
 Comore
@@ -1392,11 +1380,12 @@ Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1420,6 +1409,8 @@ Giappone
 Gibuti
 Giordania
 Grecia
+Grenada
+Guatemala
 
 12 ottobre
 28 dicembre
@@ -1433,11 +1424,12 @@ Grecia
 27 agosto
 16 agosto
 15 ottobre
+28 dicembre
 11 maggio
 15 aprile
-28 dicembre
 27 giugno
 28 settembre
+22 gennaio
 11 agosto
 10 novembre
 17 giugno
@@ -1459,11 +1451,12 @@ Grecia
 1957 A
 1966 A
 1969 A
+1961 S
 1992 S
 1954
-1961 S
 1951
 1981 S
+1958 A
 1954
 1952
 1953
@@ -1485,11 +1478,12 @@ Grecia
 27 febbraio
 23 settembre
 15 aprile
+7 agosto
 8 ottobre
 15 ottobre
-7 agosto
 27 dicembre
 3 novembre
+22 luglio
 11 febbraio
 10 maggio
 17 dicembre
@@ -1511,11 +1505,12 @@ Grecia
 1958
 1966
 1970
+1960
 1991
 1954
-1960
 1951
 1978
+1958
 1955
 1953
 1953
@@ -1525,7 +1520,7 @@ Grecia
 1970
 1970
 
-7 marzo
+7 febbraio
 6 ottobre
 22 febbraio
 28 giugno
@@ -1539,6 +1534,8 @@ Grecia
 26 gennaio
 29 maggio
 5 giugno
+13 aprile
+14 maggio
 
 1951
 1952
@@ -1554,6 +1551,8 @@ Grecia
 1978 S
 1951 A
 1956
+1981 S
+1952
 
 7 settembre
 6 aprile
@@ -1569,6 +1568,8 @@ Grecia
 27 giugno
 29 novembre
 5 dicembre
+7 febbraio
+14 novembre
 
 1951
 1953
@@ -1584,7 +1585,8 @@ Grecia
 1977
 1951
 1956
-
+1974
+1952
 27
 
 0.518.12
@@ -1598,8 +1600,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Grenada
-Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau*
@@ -1613,6 +1613,7 @@ Iraq
 Irlanda
 Islanda
 Isole Cook
+Isole Marshall
 Israele*
 Italia
 Kazakstan
@@ -1638,9 +1639,9 @@ Mali
 Malta
 Marocco
 Mauritania
+Maurizio
+Messico
 
-13 aprile
-14 maggio
 11 luglio
 24 luglio
 21 febbraio
@@ -1654,6 +1655,7 @@ Mauritania
 27 settembre
 10 agosto
 7 maggio
+1° giugno
 6 luglio
 17 dicembre
 5 maggio
@@ -1679,13 +1681,13 @@ Mauritania
 22 agosto
 26 luglio
 27 ottobre
+18 agosto
+29 ottobre
 
 28
 
 Entrata in vigore
 
-1981 S
-1952
 1984 A
 1986 A
 1974 A
@@ -1699,6 +1701,7 @@ Entrata in vigore
 1962
 1965 A
 2002 S
+2004 A
 1951
 1951
 1992 S
@@ -1724,9 +1727,9 @@ Entrata in vigore
 1968 S
 1956 A
 1962 S
+1970 S
+1952
 
-7 febbraio
-14 novembre
 11 gennaio
 24 gennaio
 21 agosto
@@ -1740,6 +1743,7 @@ Entrata in vigore
 27 marzo
 10 febbraio
 11 giugno
+1° dicembre
 6 gennaio
 17 giugno
 21 dicembre
@@ -1765,9 +1769,9 @@ Entrata in vigore
 21 settembre
 26 gennaio
 28 novembre
+12 marzo
+29 aprile
 
-1974
-1952
 1985
 1987
 1974
@@ -1781,6 +1785,7 @@ Entrata in vigore
 1963
 1966
 2001
+2004
 1952
 1952
 1991
@@ -1806,6 +1811,8 @@ Entrata in vigore
 1964
 1957
 1960
+1968
+1953
 
 0.518.12
 
@@ -1819,15 +1826,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Maurizio
-Messico
 Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
+Nauru
 Nepal
 Nicaragua
 Niger
@@ -1844,13 +1851,11 @@ Panama
 Papua Nuova Guinea
 Paraguay
 Perù
-Polonia*
+Polonia
 Portogallo*
 Qatar
 Regno Unito* **
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia*
@@ -1859,16 +1864,19 @@ Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
+San Marino
+Santa Sede
+Seicelle
 
-18 agosto
-29 ottobre
 19 settembre
 24 maggio
 5 luglio
 20 dicembre
+2 agosto
 14 marzo
 25 agosto
 22 agosto
+27 giugno
 7 febbraio
 17 dicembre
 16 aprile
@@ -1890,8 +1898,6 @@ Samoa
 15 ottobre
 23 settembre
 1° agosto
-5 febbraio
-22 gennaio
 1° giugno
 21 marzo
 10 maggio
@@ -1900,18 +1906,21 @@ Samoa
 1° aprile
 6 luglio
 23 agosto
+29 agosto
+22 febbraio
+8 novembre
 
 Entrata in vigore
 
-1970 S
-1952
 1995 A
 1993 A
 1950
 1958 A
+2006 A
 1983 A
 1992 A
 1991 S
+2006 A
 1964 A
 1953
 1964 S
@@ -1933,8 +1942,6 @@ Entrata in vigore
 1975 A
 1957
 1966 S
-1993 S
-1958 A
 1954
 1964 S
 1954
@@ -1943,16 +1950,19 @@ Entrata in vigore
 1981 A
 1981 S
 1984 S
+1953 A
+1951
+1984 A
 
-12 marzo
-29 aprile
 19 marzo
 24 novembre
 5 gennaio
 20 giugno
+2 febbraio
 14 settembre
 25 febbraio
 21 marzo
+27 dicembre
 7 agosto
 17 giugno
 3 agosto
@@ -1974,8 +1984,6 @@ Entrata in vigore
 15 aprile
 23 marzo
 13 agosto
-1° gennaio
-22 luglio
 1° dicembre
 1° luglio
 10 novembre
@@ -1984,16 +1992,19 @@ Entrata in vigore
 1° ottobre
 7 luglio
 1° gennaio
+28 febbraio
+22 agosto
+8 maggio
 
-1968
-1953
 1996
 1993
 1951
 1959
+2007
 1983
 1993
 1990
+2006
 1964
 1954
 1960
@@ -2015,8 +2026,6 @@ Entrata in vigore
 1976
 1958
 1960
-1993
-1958
 1954
 1962
 1954
@@ -2025,6 +2034,9 @@ Entrata in vigore
 1981
 1978
 1962
+1954
+1951
+1985
 
 29
 
@@ -2039,11 +2051,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-San Marino
-Santa Sede
-Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -2057,7 +2066,7 @@ Convenzione IV
 Stati Uniti* **
 Sudafrica
 Sudan
-Suriname
+Suriname*
 Svezia
 Svizzera
 Swaziland
@@ -2075,17 +2084,15 @@ Tunisia
 Turchia
 Turkmenistan
 Tuvalu
-Ucraina*
+Ucraina
 Uganda
+Ungheria*
 Uruguay*
 Uzbekistan
 Vanuatu
 Venezuela
 Vietnam*
 
-29 agosto
-22 febbraio
-8 novembre
 23 aprile
 16 ottobre
 31 maggio
@@ -2096,9 +2103,6 @@ Vietnam*
 12 luglio
 4 agosto
 
-1953 A
-1951
-1984 A
 1963 S
 2001 S
 1965 S
@@ -2109,9 +2113,6 @@ Vietnam*
 1962 A
 1952
 
-28 febbraio
-22 agosto
-8 maggio
 20 giugno
 27 aprile
 27 aprile
@@ -2122,9 +2123,6 @@ Vietnam*
 12 gennaio
 4 febbraio
 
-1954
-1951
-1985
 1960
 1992
 1961
@@ -2135,12 +2133,8 @@ Vietnam*
 1963
 1953
 
-28
-28.febbraio
-Februar
-23.
 28 febbraio
-Februar
+23 febbraio
 2 agosto
 31 marzo
 23 settembre
@@ -2157,7 +2151,7 @@ Februar
 13 aprile
 
 1959
-1959 B
+1959 A
 1955
 1952 A
 1957 A
@@ -2173,12 +2167,8 @@ Februar
 1962
 1978 S
 
-28
-28.agosto
-August
-23.
 28 agosto
-August
+23 agosto
 2 febbraio
 30 settembre
 23 marzo
@@ -2219,6 +2209,7 @@ August
 19 febbraio
 3 agosto
 18 maggio
+3 agosto
 5 marzo
 8 ottobre
 27 ottobre
@@ -2226,13 +2217,14 @@ August
 28 giugno
 
 1963 A
-1963 B
+1963 A
 1957 A
 1954
 1992 S
 1981 S
 1954
 1964 A
+1954
 1969
 1993 A
 1982 A
@@ -2247,6 +2239,7 @@ August
 1° ottobre
 3 febbraio
 18 novembre
+3 febbraio
 5 settembre
 8 aprile
 27 aprile
@@ -2261,6 +2254,7 @@ August
 1978
 1955
 1964
+1955
 1969
 1994
 1983
@@ -2292,6 +2286,11 @@ Zimbabwe
 7 marzo
 
 *
+**
+
+a
+
+b
 
 Entrata in vigore
 
@@ -2307,23 +2306,21 @@ Entrata in vigore
 1967
 1983
 
-Riserve e dichiarazioni vedi qui appresso.
-
-** Obiezioni, vedi qui appresso.
-
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francese e inglese
-possono essere consultati sul sito internet del Comitato internazionale della Croce Rossa:
-www.icrc.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP),
-Sezione Trattati internazionali, 3003 Berna.
-a Fino al 30 giu. 1997 le Conv. erano applicabili a Hong Kong in base a una dichiarazione
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francese e
+inglese possono essere consultati sul sito Internet del Comitato internazionale della Croce
+Rossa: www.icrc.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Fino al 30 giu. 1997 le Conv. erano applicabili a Hong Kong in base a una dichiarazione
 d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 9 giu. 1997, le Convenzioni sono applicabili anche alla RAS Hong
 Kong dal 1° lu. 1997.
-b Fino al 19 dic. 1999 le Convenzioni erano applicabili a Macao in base a una dichiarazione
+Fino al 19 dic. 1999 le Conv. erano applicabili a Macao in base a una dichiarazione
 d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 22 nov. 1999, le Convenzioni sono applicabili anche alla RAS Macao dal
+amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 22 nov. 1999, le Conv. sono applicabili anche alla RAS Macao dal
 20 dic. 1999.
 
 31
