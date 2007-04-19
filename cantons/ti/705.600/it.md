@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.600"
 title: "Legge sugli impianti pubblicitari"
 lang: "it"
-version: "2001-10-01"
-source: "https://www.lexfind.ch/tolv/106472/it"
+version: "2007-04-20"
+source: "https://www.lexfind.ch/tolv/106477/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20249"
 format: "pdf"
 ---
@@ -12,172 +12,124 @@ format: "pdf"
 7.4.2.5
 Legge
 sugli impianti pubblicitari
-(del 28 febbraio 2000)
+(del 26 febbraio 2007)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
 
-visto il messaggio 7 settembre 1999 no. 4918 del Consiglio di Stato;
-visto il rapporto 11 febbraio 2000 no. 4918 R della Commissione della legislazione,
+visto il messaggio 5 luglio 2005 n. 5675 del Consiglio di Stato,
+visto il rapporto parziale 2 di maggioranza 7 febbraio 2007 n. 5675 R1 parz. 2 della Commissione della
+legislazione,
 d e c r e t a :
 TITOLO I
 Norme generali
 
+Scopo
+Art. 1
+La presente legge ha per scopo di regolare la posa e l’esposizione di impianti pubblicitari, al ﬁne
+di garantire la sicurezza del traﬃco motorizzato e pedonale, il rispetto delle bellezze naturali, dei beni
+culturali e del paesaggio, l’ordine pubblico, la moralità e l’uso della lingua italiana.
 Campo di applicazione
 1
-Art. 1
-La presente legge disciplina la posa di impianti destinati alla pubblicità sotto forma di scritti,
-immagini, suoni, forme, colori e altri mezzi (impianti pubblicitari); compresi gli impianti che segnalano il
-luogo dove si esercita una produzione, un commercio, una libera professione o comunque di un’ attività
-economica pubblica o privata (insegne), o che indirizzano a un tale luogo (insegne direzionali).
-2
-La legge non si applica alla pubblicità tramite la stampa e gli altri mezzi di comunicazione (radio,
-televisione, cinema, ecc.), i veicoli a motore, i natanti e gli aeromobili.
-3
-È fatta salva in particolare l’ applicazione delle norme federali sulla segnaletica stradale.
-Scopo
 Art. 2
-La legge salvaguarda la sicurezza stradale, le bellezze naturali e del paesaggio, l’ ordine
-pubblico, la moralità e la lingua italiana.
+Soggiacciono alla presente legge tutti gli impianti pubblicitari percettibili dall’area pubblica,
+situati su fondi pubblici o privati.
+2
+La legge non si applica:
+a)
+alle colonne e agli impianti pubblici destinati esclusivamente ad informazioni culturali e alla
+sensibilizzazione d’utilità pubblica;
+b) alla pubblicità su veicoli a motore, rimorchi, natanti, aeromobili e altri mezzi di trasporto.
+3
+I veicoli di cui alla lett. b) sono comunque soggetti alla presente legge qualora stanzino su fondi pubblici o
+privati con scopi prettamente pubblicitari.
+4
+È fatta salva in particolare l’applicazione delle norme federali sulla segnaletica stradale.
+TITOLO II
+Autorizzazioni
 Autorizzazione
 1
 Art. 3
-L’ esposizione di ogni impianto ai sensi dell’ art. 1 soggiace all’ obbligo di ottenere un’
-autorizzazione, rilasciata a titolo precario.
+L’apposizione, l’installazione, l’utilizzo o la modiﬁca di un impianto pubblicitario soggiace al
+rilascio di un’autorizzazione. La stessa è di competenza del Municipio del luogo di situazione per gli impianti
+situati all’interno delle zone ediﬁcabili deﬁnite dai piani regolatori comunali. Per gli impianti situati all’esterno
+delle zone edificabili l’autorizzazione compete al Consiglio di Stato.
 2
-Gli impianti esposti in occasioni straordinarie quali sagre, manifestazioni politiche, religiose e sportive,
-feste, ﬁere e mercati, per periodi non superiori a un mese, non necessitano di autorizzazione. Essi non
-devono comunque essere in contrasto con gli scopi previsti dall’ art. 2 della presente legge.
+Gli impianti esposti in occasioni straordinarie quali in particolare sagre, manifestazioni politiche, religiose e
+sportive, feste, ﬁere e mercati, per periodi non superiori a 30 giorni sottostanno a semplice comunicazione
+al Municipio.
 3
-L’ autorizzazione non è necessaria per le insegne non luminose e di modeste dimensioni all’ entrata degli
-edifici (targhe); è fatta salva la protezione dei beni culturali.
-TITOLO II
-Autorità competenti
-Dipartimento competente
+Le autorizzazioni possono essere modiﬁcate o revocate in ogni tempo per motivi di interesse pubblico
+senza indennità o risarcimento di danni di qualsiasi natura.
+Criteri di autorizzazione
 1
 Art. 4
-Il Dipartimento competente rilascia le autorizzazioni all’ esterno delle località.
+L’impianto pubblicitario, conformemente all’art. 1, non deve portare pregiudizio alla sicurezza
+del traﬃco motorizzato e pedonale e rispettare le bellezze naturali, i beni culturali e il paesaggio, l’ordine
+pubblico e la moralità.
 2
-Determinante è l’ ubicazione esterna al perimetro edificabile definito dal piano regolatore comunale.
-Municipi
-1
-Art. 5
-I Municipi rilasciano le autorizzazioni all’ interno delle località e disciplinano l’ uso di richiami
-sonori.
-2
-Criteri d’ autorizzazione, segnatamente distinti per zona, possono essere deﬁniti dal piano regolatore o da
-regolamenti comunali; criteri di sobrietà e di uniformità possono essere prescritti segnatamente nei nuclei o
-presso edifici di pregio architettonico.
+Le scritte pubblicitarie devono essere in lingua italiana. La traduzione in altre lingue è ammessa, purché
+non a caratteri superiori o più appariscenti.
+3
+I Comuni mediante regolamenti speciali o norme di attuazione del Piano regolatore comunale possono
+definire limitazioni e restrizioni, criteri di sobrietà e di uniformità, se del caso distinti per zona.
 TITOLO III
-Criteri d’ autorizzazione
-Lingua
+Disposizioni esecutive e tasse
+Disposizione d’esecuzione
+1
+
+1
+
+Art. 5
+Il Consiglio di Stato esercita la vigilanza sull’osservanza della presente legge, presta la
+consulenza ai Comuni, emana direttive e cura i rapporti con l’autorità federale.
+2
+Esso emana il regolamento di applicazione e disciplina segnatamente modalità e contenuti della domanda
+di autorizzazione.
+Tasse
 1
 Art. 6
-Le scritte pubblicitarie devono essere in lingua italiana.
+Per ogni decisione di rilascio dell’autorizzazione o di rigetto della domanda è prelevata una
+tassa da fr. 50.-- a fr. 2’500.--.
 2
-È ammessa la traduzione in altre lingue, purché non a caratteri superiori o più appariscenti.
-Divieti
-Art. 7
-
-È vietata l’ esposizione di impianti pubblicitari che, a motivo delle loro dimensioni esorbitanti,
-
-arrecano pregiudizio all’ estetica dei paesaggi, degli edifici e alla sicurezza stradale.
-Affollamento
-Art. 8
-L’ autorizzazione può essere negata, se in una zona o località, oppure su di un singolo ediﬁcio
-sono già collocati impianti pubblicitari in abbondanza.
+Le spese per l’esecuzione di perizie e altre prestazioni sono poste a carico del richiedente.
 TITOLO IV
-Procedura
-Domanda
-Art. 9
-La domanda d’ autorizzazione va presentata al Municipio che trasmette al Dipartimento quelle di
-competenza cantonale.
-Contenuto
-Art. 10
-
-Il regolamento disciplina modalità e contenuti della domanda.
-
-Rapporti con la domanda di costruzione
+Misure amministrative, contravvenzioni e rimedi di diritto
+Misure amministrative
 1
-Art. 11
-La domanda non esonera dal presentare anche domanda o notiﬁca di costruzione secondo la
-legge edilizia cantonale, se l’ impianto presenta caratteristiche che richiedono una licenza edilizia.
+Art. 7
+In caso di violazione alla presente legge ed al suo regolamento di applicazione, l’autorità
+competente per il rilascio dell’autorizzazione può ordinare le seguenti misure:
+la manutenzione, la riparazione o la modifica dell’impianto pubblicitario;
+la rimozione dell’impianto pubblicitario.
 2
-Le due procedure sono da coordinare, avendo riguardo segnatamente per le pubblicazioni e i diritti di terzi.
-TITOLO V
-Sorveglianza
-Dipartimento
-Art. 12
-
-Il Dipartimento esercita la sorveglianza sui Municipi in materia di autorizzazioni.
-
-Municipi
-Art. 13
-
-I Municipi segnalano al Dipartimento gli impianti esposti senza autorizzazione fuori dalle località.
-TITOLO VI
-Tasse
-
-Principio
-Art. 14
-Per ogni autorizzazione è prelevata una tassa da fr. 50.-- a fr. 2000.--, oltre al rimborso delle
-spese per prestazioni eccezionali dell’ autorità (sopralluoghi, consulti, ecc.).
-TITOLO VII
+La procedura è disciplinata dalla Legge di procedura per le cause amministrative del 19 aprile 1966.
 Contravvenzioni
-Multe
-Art. 15
-Le contravvenzioni alla presente legge sono punite dal Dipartimento o dai Municipi, secondo la
-competenza d’ autorizzazione, con una multa da fr. 50.-- a fr. 5000.--, secondo la legge di procedura per le
-contravvenzioni, rispettivamente secondo la legge organica comunale.
-Rimozione
-Art. 16
-Le autorità competenti per l’ autorizzazione ordinano la rimozione degli impianti esposti in
-violazione materiale della legge.
-Procedura di rimozione
-Art. 17
-La procedura di rimozione è disciplinata dalla legge di procedura per le cause amministrative.
-TITOLO VIII
-Ricorsi
-Decisioni municipali
+Art. 8
+Le contravvenzioni alla presente legge ed al suo regolamento di applicazione sono punite
+dall’autorità competente per il rilascio dell’autorizzazione con una multa da fr. 100.-- a fr. 10’000.--.
+Rimedi di diritto
 1
-Art. 18
-Contro le decisioni dei Municipi è data facoltà di ricorso al Consiglio di Stato.
+Art. 9
+Contro le decisioni del Municipio è data facoltà di ricorso al Consiglio di Stato.
 2
-Contro le decisioni del Consiglio di Stato è data facoltà di ricorso al Tribunale Cantonale Amministrativo.
-Decisioni dipartimentali
-Art. 19
-Contro le decisioni del Dipartimento è data facoltà di ricorso al Tribunale Cantonale
-Amministrativo.
-
-TITOLO IX
-Disposizioni finali e abrogative
+Le decisioni del Consiglio di Stato sono impugnabili al Tribunale cantonale amministrativo.
+TITOLO V
+Disposizioni finali
+Norma abrogativa
+Art. 10
+La Legge sugli impianti pubblicitari del 28 febbraio 2000 è abrogata.
 Norma transitoria
-Art. 20
-Le domande d’ autorizzazione per l’ esposizione di un impianto pubblicitario sulle quali l’ autorità
-non ha ancora statuito al momento dell’ entrata in vigore della presente legge sono esaminate secondo il
-diritto previgente.
-Regolamento
-1
-Art. 21
-Il Consiglio di Stato designa il Dipartimento competente per l’ applicazione della legge ed
-emana il regolamento d’ applicazione.
-2
-Il regolamento può segnatamente precisare i criteri d’ autorizzazione. In mancanza di norme comunali,
-questi criteri sono applicabili anche alle autorizzazioni di competenza dei Municipi.
-Disposizioni abrogative
-Art. 22
-La legge sulle insegne e scritte destinate al pubblico del 29 marzo 1954 è abrogata.
+Art. 11
+Gli impianti esistenti in contrasto con le nuove norme dovranno essere adattati o rimossi entro
+due anni dall’entrata in vigore della presente legge.
 Entrata in vigore
-1
-Art. 23
-Decorsi i termini per l’ esercizio del diritto di referendum, la presente legge è pubblicata nel
-Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2
-Il Consiglio di Stato fissa la data dell’ entrata in vigore. 1)
-
-Pubblicata nel BU 2001, 167.
-
+Art. 12
+Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.1)
+Pubblicata nel BU 2007, 135.
 Note:
 1)
-
-Entrata in vigore: 1. ottobre 2001 - BU 2001, 170.
+Entrata in vigore: 20 aprile 2007 - BU 2007, 135.
+N.B. La delega al Dipartimento e le vie di ricorso contro le decisioni del medesimo saranno stabilite nel
+regolamento di applicazione che verrà emanato dopo l’entrata in vigore della modifica legislativa.
