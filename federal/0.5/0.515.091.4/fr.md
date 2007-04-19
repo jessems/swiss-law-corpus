@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2006-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20061112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20061112-fr-pdf-a.pdf"
+version: "2007-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20070420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20070420-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par l’Assemblée fédérale le 9 mai 20061
 Instrument de ratification déposé par la Suisse le 12 mai 2006
 Entré en vigueur pour la Suisse le 12 novembre 2006
 
-(Etat le 26 septembre 2006)
+(Etat le 20 avril 2007)
 
 Les Hautes Parties contractantes,
 reconnaissant les graves problèmes humanitaires posés après les conflits par les
@@ -603,23 +603,31 @@ la plus haute fiabilité possible.
 
 Restes explosifs de guerre - Prot. V
 
-Champ d’application le 10 août 20066
+Champ d’application le 20 avril 20076
 Etats parties
 
 Ratification
 
 Albanie
 Allemagne
+Australie
 Bulgarie
 Croatie
 Danemark
 El Salvador
+Espagne
+Estonie
 Finlande
+France
+Hongrie
 Inde
+Irlande
 Libéria
 Liechtenstein
 Lituanie
 Luxembourg
+Macédoine
+Malte
 Nicaragua
 Norvège
 Pays-Basa
@@ -627,6 +635,7 @@ République tchèque
 Saint-Siège*
 Sierra Leone
 Slovaquie
+Slovénie
 Suède
 Suisse
 Tadjikistan
@@ -634,16 +643,24 @@ Ukraine
 
 12 mai
 3 mars
+4 janvier
 7 novembre
 7 février
 28 juin
 23 mars
+9 février
+18 décembre
 23 mars
+31 octobre
+13 novembre
 18 mai
+8 novembre
 16 septembre
 12 mai
 29 septembre
 13 juin
+19 mars
+22 septembre
 15 septembre
 8 décembre
 18 juillet
@@ -651,6 +668,7 @@ Ukraine
 13 décembre
 30 septembre
 23 mars
+22 février
 2 juin
 12 mai
 18 mai
@@ -666,16 +684,24 @@ Entrée en vigueur
 
 2006
 2005
+2007
 2005
 2005
 2005
 2006
+2007
+2006
 2005
+2006
+2006
 2005
+2006
 2005
 2006
 2004
 2005
+2007
+2006
 2005
 2005
 2005
@@ -683,6 +709,7 @@ Entrée en vigueur
 2005
 2004
 2006
+2007
 2004
 2006
 2006
@@ -690,16 +717,24 @@ Entrée en vigueur
 
 12 novembre
 12 novembre
+4 juillet
 12 novembre
 12 novembre
 12 novembre
 12 novembre
+9 août
+18 juin
+12 novembre
+30 avril
+13 mai
+12 novembre
+8 mai
 12 novembre
 12 novembre
 12 novembre
 12 novembre
-12 novembre
-12 novembre
+19 septembre
+22 mars
 12 novembre
 12 novembre
 12 novembre
@@ -707,6 +742,7 @@ Entrée en vigueur
 12 novembre
 12 novembre
 12 novembre
+22 août
 12 novembre
 12 novembre
 18 novembre
@@ -714,6 +750,24 @@ Entrée en vigueur
 
 2006
 2006
+2007
+2006
+2006
+2006
+2006
+2007
+2007
+2006
+2007
+2007
+2006
+2007
+2006
+2006
+2006
+2006
+2007
+2007
 2006
 2006
 2006
@@ -721,16 +775,7 @@ Entrée en vigueur
 2006
 2006
 2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
+2007
 2006
 2006
 2006
@@ -744,7 +789,7 @@ Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 13
 
