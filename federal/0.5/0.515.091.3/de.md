@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Änderung vom 21. Dezember 2001 von Artikel 1 des Übereinkommens vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können"
 lang: "de"
-version: "2005-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20050930/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20050930-de-pdf-a.pdf"
+version: "2007-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20070420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20070420-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. Januar 2004
 In Kraft getreten für die Schweiz am 19. Juli 2004
 
-(Stand am 7. März 2006)
+(Stand am 20. April 2007)
 
 Die Vertragsstaaten des Übereinkommens haben an der zweiten Überprüfungskonferenz, welche vom 11. bis 21. Dezember 2001 statt fand, entschieden, den Artikel 1
 des Übereinkommens3 wie folgt zu ändern, um seinen Anwendungsbereich auf nicht
@@ -88,7 +88,7 @@ Zusatzprotokolle, die hinsichtlich ihres Anwendungsbereichs die Absätze 2–6 �
 Verbot oder Beschränkung des Einsatzes bestimmter
 konventioneller Waffen – Änderung von Art. 1 des Übereink.
 
-Geltungsbereich am 30. September 2005
+Geltungsbereich am 20. April 20076
 Vertragsstaaten
 
 Ratifikation
@@ -96,6 +96,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Albanien
 Argentinien
 Australien
 Belgien
@@ -112,6 +113,7 @@ Frankreich
 Griechenland
 Heiliger Stuhl*
 Indien
+Irland
 Italien
 Japan
 Kanada
@@ -125,20 +127,17 @@ Luxemburg
 Malta
 Mexiko*
 Moldau
+Montenegro
 Niederlandea
 Norwegen
 Österreich
 Panama
 Peru
+Polen
 Rumänien
-Schweden
-Schweiz
-Serbien und Montenegro
-Sierra Leone
-Slowakei
-Spanien
-Sri Lanka
 
+12. Mai
+2006 B
 25. Februar
 2004 B
 3. Dezember 2002
@@ -165,6 +164,7 @@ Sri Lanka
 9. Dezember 2002
 18. Mai
 2005 B
+8. November 2006
 1. September 2004
 10. Juli
 2003
@@ -188,6 +188,8 @@ Sri Lanka
 2003
 5. Januar
 2005 B
+23. Oktober
+2006 N
 19. Mai
 2004
 18. November 2003
@@ -196,19 +198,11 @@ Sri Lanka
 2004 B
 14. Februar
 2005
+15. September 2006
 25. August
 2003 B
-3. Dezember 2002
-19. Januar
-2004
-11. November 2003
-30. September 2004
-11. Februar
-2004
-9. Februar
-2004
-24. September 2004 B
 
+12. November 2006
 25. August
 2004
 18. Mai
@@ -239,6 +233,8 @@ Sri Lanka
 18. Mai
 2004
 18. November 2005
+8. Mai
+2007
 1. März
 2005
 18. Mai
@@ -263,6 +259,8 @@ Sri Lanka
 2004
 5. Juli
 2005
+3. Juni
+2006
 19. November 2004
 18. Mai
 2004
@@ -272,8 +270,67 @@ Sri Lanka
 2005
 14. August
 2005
+15. März
+2007
 18. Mai
 2004
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+3
+
+0.515.091.3
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Russland
+Schweden
+Schweiz
+Serbien
+Sierra Leone
+Slowakei
+Spanien
+Sri Lanka
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
+Vereinigtes Königreich
+
+24. Januar
+2007
+3. Dezember 2002
+19. Januar
+2004
+11. November 2003
+30. September 2004
+11. Februar
+2004
+9. Februar
+2004
+24. September 2004 B
+6. Juni
+2006
+2. März
+2005
+29. Juni
+2005
+27. Dezember 2002
+25. Juli
+2002
+
+24. Juli
+2007
 18. Mai
 2004
 19. Juli
@@ -288,32 +345,7 @@ Sri Lanka
 2004
 24. März
 2005
-3
-
-0.515.091.3
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Türkei
-Ukraine
-Ungarn
-Vereinigtes Königreich
-
-2. März
-2005
-29. Juni
-2005
-27. Dezember 2002
-25. Juli
-2002
-
+6. Dezember 2006
 2. September 2005
 29. Dezember 2005
 18. Mai

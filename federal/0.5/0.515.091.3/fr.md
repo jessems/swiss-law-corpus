@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Amendement du 21 décembre 2001 de l'article 1 de la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2005-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20050930/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20050930-fr-pdf-a.pdf"
+version: "2007-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20070420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20070420-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 20031
 Instrument de ratification déposé par la Suisse le 19 janvier 2004
 Entré en vigueur pour la Suisse le 19 juillet 2004
 
-(Etat le 7 mars 2006)
+(Etat le 20 avril 2007)
 
 A leur deuxième Conférence d’examen, tenue du 11 au 21 décembre 2001, les Etats
 parties à la convention ont décidé de modifier comme suit l’art. 1 de la convention2,
@@ -77,7 +77,7 @@ Interdiction ou limitation de l'emploi de certaines armes classiques Amendement 
 
 0.515.091.3
 
-Champ d'application le 30 septembre 2005
+Champ d’application le 20 avril 20075
 Etats parties
 
 Ratification
@@ -85,6 +85,7 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Albanie
 Allemagne
 Argentine
 Australie
@@ -106,6 +107,7 @@ France
 Grèce
 Hongrie
 Inde
+Irlande
 Italie
 Japon
 Lettonie
@@ -116,18 +118,15 @@ Luxembourg
 Malte
 Mexique*
 Moldova
+Monténégro
 Norvège
 Panama
 Pays-Basa
 Pérou
-Roumanie
-Royaume-Uni
-Saint-Siège*
-Serbie-et-Monténégro
-Sierra Leone
-Slovaquie
-Sri Lanka
+Pologne
 
+12 mai
+2006 A
 26 janvier
 2005
 25 février
@@ -163,6 +162,7 @@ Sri Lanka
 27 décembre 2002
 18 mai
 2005 A
+8 novembre 2006
 1er septembre 2004
 10 juillet
 2003
@@ -180,6 +180,8 @@ Sri Lanka
 2003
 5 janvier
 2005 A
+23 octobre
+2006 S
 18 novembre 2003
 16 août
 2004 A
@@ -187,17 +189,9 @@ Sri Lanka
 2004
 14 février
 2005
-25 août
-2003 A
-25 juillet
-2002
-9 décembre 2002
-11 novembre 2003
-30 septembre 2004
-11 février
-2004
-24 septembre 2004 A
+15 septembre 2006
 
+12 novembre
 26 juillet
 25 août
 18 mai
@@ -219,6 +213,7 @@ Sri Lanka
 26 mai
 18 mai
 18 novembre
+8 mai
 1er mars
 18 mai
 18 mai
@@ -229,18 +224,16 @@ Sri Lanka
 24 mars
 18 mai
 5 juillet
+3 juin
 18 mai
 16 février
 19 novembre
 14 août
-18 mai
-18 mai
-18 mai
-18 mai
-30 mars
-11 août
-24 mars
+15 mars
 
+5
+
+2006
 2005
 2004
 2004
@@ -262,6 +255,7 @@ Sri Lanka
 2005
 2004
 2005
+2007
 2005
 2004
 2004
@@ -272,17 +266,16 @@ Sri Lanka
 2005
 2004
 2005
+2006
 2004
 2005
 2004
 2005
-2004
-2004
-2004
-2004
-2005
-2004
-2005
+2007
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 3
 
 0.515.091.3
@@ -294,11 +287,29 @@ Etats parties
 Ratification
 Adhésion (A)
 
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Saint-Siège*
+Serbie
+Sierra Leone
+Slovaquie
+Sri Lanka
 Suède
 Suisse
 Turquie
 Ukraine
 
+6 juin
+25 août
+25 juillet
+24 janvier
+9 décembre
+11 novembre
+30 septembre
+11 février
+24 septembre
 3 décembre
 19 janvier
 2 mars
@@ -312,11 +323,29 @@ a
 
 Entrée en vigueur
 
+2006
+2003 A
+2002
+2007
+2002
+2003
+2004
+2004
+2004 A
 2002
 2004
 2005
 2005
 
+6 décembre
+18 mai
+18 mai
+24 juillet
+18 mai
+18 mai
+30 mars
+11 août
+24 mars
 18 mai
 19 juillet
 2 septembre
@@ -329,6 +358,15 @@ http://untreaty.un.org/ ou obtenus à la Direction du droit international public
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
+2006
+2004
+2004
+2007
+2004
+2004
+2005
+2004
+2005
 2004
 2004
 2005
