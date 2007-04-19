@@ -1,20 +1,20 @@
 ---
 jurisdiction: "NW"
 number: "826.121"
-title: "Sömmerungsvorschriften 2006"
+title: "Sömmerungsvorschriften 2007"
 lang: "de"
-version: "2006-04-05"
-source: "https://www.lexfind.ch/tolv/63792/de"
+version: "2007-04-20"
+source: "https://www.lexfind.ch/tolv/63794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12183"
 format: "pdf"
 ---
 
-826.121 Sömmerungsvorschriften 2006
-vom 05. April 2006 1
+826.121 Sömmerungsvorschriften 2007
+vom 20. April 2007 1
 Die Gesundheits- und Sozialdirektion von Nidwalden,
 gestützt auf Art. 32 der eidgenössischen Tierseuchenverordnung vom 27. Juni 1995 (TSV) 2 und auf Art. 3 des
 kantonalen Gesetzes über das Veterinärwesen vom 27. April 1969 3 , auf Antrag des Kantonstierarztes von Nidwalden,
-erlässt folgende Sömmerungsvorschriften für das Jahr 2006:
+erlässt folgende Sömmerungsvorschriften für das Jahr 2007:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
@@ -22,51 +22,87 @@ ALLGEMEINE BESTIMMUNGEN
 1.
 
 Alle Tiere, welche zum Zweck der Sömmerung auf Weiden und Alpen getrieben werden, müssen gesund und frei
-von ansteckenden Seuchen sein.
+von ansteckenden Krankheiten sein.
 
 2.
 
-Tiere, die mit Fahrzeugen ins Sömmerungsgebiet gebracht werden, dürfen nicht mit Schlacht- und Handelsvieh
-zusammen befördert werden. Der Transport darf nur in gereinigten und desinfizierten Transportfahrzeugen
+Tiere, die mit Fahrzeugen ins Sömmerungsgebiet gebracht werden, dürfen nicht mit Schlacht- oder Handelsvieh
+zusammen befördert werden. Der Transport darf nur in gereinigten und desinfizierten Tiertransportfahrzeugen
 erfolgen.
 
 3.
 
-Die auf der Alp verantwortlichen Tierhalterinnen oder Tierhalter sowie das weitere Alppersonal sind verpflichtet, die
-Sömmerungstiere gewissenhaft zu beobachten und beim geringsten Seuchenverdacht die zuständige Tierärztin
-oder den zuständigen Tierarzt beizuziehen.
+Die auf der Alp verantwortlichen Tierhalter oder Tierhalterinnen sowie das weitere Alppersonal sind verpflichtet, die
+Sömmerungstiere gewissenhaft zu beobachten und beim geringsten Krankheitsverdacht den zuständigen Tierarzt
+beizuziehen.
 
 4.
 
-Werden auf der Alp Antibiotika verabreicht, so müssen gemäss Art. 18a der Fleischhygieneverordnung vom 1. März
-1995 (FhyV) 4 die folgenden Aufzeichnungen in einem Behandlungsjournal vorgenommen werden:
+Aufzeichnungspflicht für Tierarzneimittel: Gemäss der Tierarzneimittelverordnung vom 18. August 2004 (TAMV) 4
+gilt die Aufzeichnungspflicht für fast alle Tierarzneimittel, die bei den Nutztieren angewendet werden (alle
+verschreibungspflichtigen Tierarzneimittel, alle Tierarzneimittel mit Absetzfristen, umgewidmete oder eingeführte
+Tierarzneimittel, nicht zulassungspflichtige, nach formula magistralis hergestellte Tierarzneimittel). Werden auf der
+Alp Tierarzneimittel verabreicht, so müssen folgende Aufzeichnungen in einem Behandlungsjournal vorgenommen
+werden:
 a)
 
-das Datum der Verabreichung; bei mehrmaliger Verabreichung das Datum der ersten und der letzten
-Verabreichung;
+das Datum der ersten und letzten Anwendung;
 
 b)
 
-der Name der Tierärztin oder des Tierarztes, die oder der das Antibiotikum verabreicht oder die
-Verabreichung angeordnet hat;
+die Kennzeichnung der behandelten Tiere oder Tiergruppe wie bspw. die Ohrmarke;
 
 c)
 
-die Präparatebezeichnung des Arzneimittels;
+die Indikation (Anwendungsbereich);
 
 d)
 
-die Absetzfrist in Tagen;
+der Handelsname des Tierarzneimittels;
 
 e)
 
-die Kennzeichnung der behandelten Tiere (Art. 10 TSV).
+die Menge;
+
+f)
+
+die Absetzfristen;
+
+g)
+
+die Daten der Freigabe der verschiedenen vom Nutztier gewonnenen Lebensmittel;
+
+h)
+
+der Name der abgabeberechtigten Person, die das Tierarzneimittel verschrieben, abgegeben oder verabreicht
+hat.
+
+Werden Medikamente auf Vorrat bezogen, muss mit dem Tierarzt eine Tierarzneimittelvereinbarung abgeschlossen
+werden. Wird eine Tierarzneimittelvereinbarung abgeschlossen, muss der Tierarzt im Sömmerungsbetrieb während
+der Sömmerungsperiode mindestens einen Betriebsbesuch durchführen (TAMV Art. 10, Anhang 1). Bei
+Medikamenten, die auf Vorrat bezogen oder zurückgegeben werden, müssen folgende Aufzeichnungen in einer
+Inventarliste vorgenommen werden:
+a)
+
+das Datum;
+
+b)
+
+der Handelsname;
+
+c)
+
+die Menge in Konfektionseinheiten;
+
+d)
+
+die Bezugsquelle, resp. die Person, welche die Arzneimittel zurücknimmt.
 
 5.
 
-Tierkadaver, welche auf Alpen anfallen, sind nach den Vorschriften der Verordnung vom 3. Februar 1993 über die
-Entsorgung tierischer Abfälle (VETA) 5 zu beseitigen, das heisst, der Verbrennung zuzuführen. In Spezialfällen
-entscheidet der Kantonstierarzt.
+Tierkadaver, welche auf Alpen anfallen, sind nach den Vorschriften der Verordnung über die Entsorgung von
+tierischen Nebenprodukten vom 23. Juni 2004 (VTNP) 5 zu beseitigen, d.h. der Verbrennung zuzuführen oder im
+Einverständnis mit dem Kantonstierarzt zu vergraben. Über Spezialfälle entscheidet der Kantonstierarzt.
 
 6.
 
@@ -77,170 +113,164 @@ II.
 TIERVERKEHRSKONTROLLE
 
 Für die Sömmerung gelten grundsätzlich alle Gesetze, Verordnungen und Weisungen wie für den übrigen Tierverkehr.
-Insbesondere ist folgenden Punkten Beachtung zu schenken:
 Betriebsdefinition
 Wird ein Sömmerungsbetrieb von Tieren aus verschiedenen Betrieben bestossen, muss der zuständige Kanton diesen
 im Sinne von Art. 7 Bst. b der Tierseuchenverordnung 2 erfassen. Die erfassten Sömmerungsbetriebe erhalten durch
-die Tierverkehrsdatenbank (TVD AG) eine Identifkationsnummer (TVD Nr.).
-Aufgaben der verantwortlichen Tierhalterinnen und Tierhalter
-1.
+die Tierverkehrsdatenbank (TVD AG) eine Identifikationsnummer (TVD Nr.).
+Insbesondere sind folgende Punkte zu beachten:
+A)
 
-Für jeden Sömmerungsbetrieb muss eine verantwortliche Tierhalterin oder ein verantwortlicher Tierhalter
-bezeichnet werden.
+Aufgaben des für den Sömmerungsbetrieb verantwortlichen Tierhalters
 
-2.
+Jeder Sömmerungsbetrieb muss einen verantwortlichen Tierhalter bezeichnen. Der verantwortliche Tierhalter ist
+zuständig für folgende Punkte:
+–
 
-Die verantwortlichen Tierhalterinnen und Tierhalter sind zuständig für folgende Punkte:
-a)
+Er muss die vorgeschriebenen Begleitdokumente, Tierlisten und Zeugnisse von den Tierhaltern am Tag der Auffuhr
+einziehen und ein Tierverzeichnis gemäss Artikel 8 der TSV erstellen. Das Tierverzeichnis enthält die Zu- und
+Abgänge, die Kennzeichen sowie die Belegungs- und Sprungdaten.
 
-Sie müssen die vorgeschriebenen Begleitdokumente, Tierlisten und Zeugnisse von den Tierhalterinnen oder
-Tierhaltern am Tag der Auffuhr einziehen und ein Tierverzeichnis der Klauentiere gemäss Art. 8 TSV
-erstellen. Das Tierverzeichnis enthält die Zu- und Abgänge, die Kennzeichen sowie die Belegungs- und
-Sprungdaten. Als Tierverzeichnis in Sömmerungsbetrieben gelten auch die lückenlos vorhandenen
-Begleitdokumente und Tierlisten.
+–
 
-b)
+Er muss allfällige Mutationen während der Sömmerungsperiode im Tierverzeichnis nachführen.
 
-Sie müssen allfällige Mutationen während der Sömmerungsperiode im Tierverzeichnis oder auf den Tierlisten
+–
 
-nachführen und die Tierliste am Ende der Sömmerung an der dafür vorgesehenen Stelle unterschreiben und
-mit den Begleitdokumenten zurückgeben.
-c)
+Ende der Sömmerung:
 
-Sie geben die Begleitdokumente beim Verlassen der Alp korrekt ausgefüllt und unterschrieben zurück.
-Bedingung ist, dass keine Handänderung stattgefunden hat und die Tiere in ihren Ursprungsbetrieb
-zurückkehren.
+–
 
-d)
+Er gibt die beim Auftrieb mitgebrachten Begleitdokumente wieder zurück unter folgenden Bedingungen:
+–
 
-Sie füllen ein neues Begleitdokument aus, wenn die Ziffern 4 und 5 auf dem Begleitdokument nicht mehr
-zutreffen.
+Es findet keine Handänderung statt und die Tiere gehen wieder in den Ursprungsbetrieb zurück.
 
-Begleitdokument und Tierliste
-1.
+–
+
+Die Ziffern 4 und 5 des Begleitdokumentes treffen unverändert zu.
+
+–
+
+Er bestätigt dies auf dem wiederverwendeten Begleitdokument mit seiner Unterschrift, dem Datum und der Notiz:
+Ziffern 4 und 5 treffen unverändert zu.
+
+–
+
+Treffen diese Vorgaben nicht zu, muss er ein neues Begleitdokument ausfüllen.
+
+–
+
+Er führt Mutationen auf den Tierlisten nach, unterschreibt sie an der dafür vorgesehenen Stelle und gibt sie mit den
+Begleitdokumenten zurück.
+
+B)
+
+Begleitdokument / Tierliste
 
 Klauentiere dürfen nur mit einem Begleitdokument versehen in einen anderen Betrieb transportiert werden.
-
-2.
-
-Werden mehrere Tiere oder Tiergruppen transportiert, empfiehlt es sich, diese auf der Tierliste aufzuführen.
-
-3.
-
+Werden mehrere Tiere transportiert, empfiehlt es sich, diese auf der Tierliste aufzuführen.
 Eine Tierliste kann nur zusammen mit einem Begleitdokument verwendet werden. Auf dem Begleitdokument ist das
-Kästchen «Tierliste in der Beilage» anzukreuzen.
-
-4.
-
+Kästchen "Tierliste s. Beilage" anzukreuzen.
 Klauentiere, die zur Sömmerung an andere Standorte des gleichen Betriebes verstellt werden, benötigen kein
 Begleitdokument, sofern sie nicht mit Klauentieren aus anderen Betrieben in Kontakt kommen.
+C) Melden von Tierbewegungen an die TVD;
+Markierung von neugeborenen Tieren
+In der Sömmerungsperiode 2007 müssen keine Tierbewegungen zum und vom Sömmerungsbetrieb an die
+Tierverkehrsdatenbank gemeldet werden (unter solche Sömmerungsbetriebe fallen nur Betriebe, die nur während der
+Sömmerung bewirtschaftet werden).
+Auch Tiere, die im Ausland gesömmert werden, müssen 2007 bei der Tierverkehrsdatenbank nicht ab- und wieder
+angemeldet werden.
+Die Tierhalter müssen hingegen folgende Vorschriften einhalten:
+–
 
-Melden von Tierbewegungen der Rindergattung an die TVD AG (Verkauf, Schlachtung, Verenden von Tieren);
-Markierung von neugeborenen Tiere
-1.
+Markierung von Klauentieren (Rinder, Schafe, Ziegen, Schweine), die während der Sömmerung geboren werden;
 
-In der Sömmerungsperiode 2006 müssen keine Tierbewegungen zum und vom Sömmerungsbetrieb an die
-Tierverkehrsdatenbank gemeldet werden.
+–
 
-2.
+Geburtsmeldung von Kälbern an die TVD;
 
-Die Tierhalterinnen und Tierhalter müssen hingegen folgende Vorschriften einhalten:
-a)
+–
 
-Markierung von Klauentieren (Rinder, Schafe, Ziegen, Schweine), die während der Sömmerung geboren
-werden.
-
-b)
-
-Geburtsmeldung von Kälbern an die TVD AG.
-
-c)
-
-Melden von Tierbewegungen der Rinder an die TVD AG bei Verkäufen, Zukäufen, Schlachtungen oder
-Verenden.
+Melden von Tierbewegungen der Rinder an die TVD bei Verkäufen, Zukäufen, Schlachtungen oder Verenden.
 
 III.
 
-SCHUTZMASSNAHMEN
+SCHUTZMASSNAHMEN RINDVIEH
 
-A.
-
-Rindvieh
-
-Dassellarven
 1.
 
-Alpbewirtschafterinnen und Alpbewirtschafter dürfen eigenes oder fremdes Rindvieh auf ihren Weiden nur zulassen,
-wenn es frei von vertilgbaren Larven der Dasselfliege ist.
+Dassellarven: Alpbewirtschafterinnen und Alpbewirtschafter dürfen eigenes oder fremdes Rindvieh auf ihren
+Weiden nur zulassen, wenn es frei von vertilgbaren Larven der Dasselfliege ist. Das Auftreten der Dasselkrankheit
+ist dem Kantonstierarzt zu melden. Tiere, die in den Kantonen Wallis, Waadt, Freiburg, Neuenburg oder Jura
+
+gesömmert werden, sind dem Kantonstierarzt zu melden. Um ein Einschleppen der Dasselkrankheit zu verhindern,
+werden diese Tiere gemäss Weisung des Kantonstierarztes im Herbst vorbeugend behandelt.
+2.
+
+Aborte: Jeder Abort von Tieren der Rindergattung ist als ansteckend zu betrachten. Der während der Sömmerung
+verantwortliche Tierhalter muss jeden Abort von Tieren der Rindergattung dem Kontrolltierarzt melden. Tiere,
+welche Anzeichen von Verwerfen zeigen oder bereits verworfen haben, sind sofort von der Herde abzusondern.
+Die Tiere sind so lange von der Herde abgesondert zu halten, bis die tierärztliche Untersuchung abgeschlossen ist.
+Das Alppersonal hat alle unter den gegebenen Umständen zumutbaren Vorsichtsmassnahmen gegen eine
+Weiterverbreitung zu treffen, insbesondere die Frucht und die Nachgeburt nach deren Untersuchung
+vorschriftsgemäss zu entsorgen. Verunreinigte Gerätschaften sind nach jedem Gebrauch, das Tier sowie dessen
+Standplatz mehrmals gründlich zu reinigen.
+
+IV.
+
+SCHUTZMASSNAHMEN SCHAFE
+
+1.
+
+Räude: Es dürfen nur Schafe auf Alpen des Kantons Nidwalden aufgetrieben werden, die aus Herden stammen,
+bei denen kein Verdacht auf Schafräude besteht oder die nicht wegen Schafräude mittels Verfügung des
+Kantonstierarztes gesperrt (Sperre 1. Grades) sind. Verdächtige Herden werden bei der Alpauffuhr
+zurückgewiesen. Eine vorbeugende Behandlung der Schafe vor der Sömmerung gegen die Räude wird empfohlen.
+Der Kantonstierarzt kann diese gebietsweise anordnen (Art. 238 Abs. 3 TSV). Das Alppersonal hat den geringsten
+Räudeverdacht (Juckreiz, Wollausfall) dem zuständigen Kontrolltierarzt zu melden, der eine Untersuchung
+vornimmt.
 
 2.
 
-Das Auftreten der Dasselkrankheit ist dem Kantonstierarzt zu melden.
+Moderhinke (Klauenfäule): Es dürfen nur Tiere mit einem gesunden Fundament aufgetrieben werden. Der
+zuständige Hirt oder die zuständige Hirtin ist dafür verantwortlich, dass hinkende Tiere mit Anzeichen von
+Klauenfäule (Moderhinke) in den Herkunftsbestand zurückgewiesen werden. Das Veterinäramt wird bei der
+Alpauffuhr stichprobenweise Kontrollen durch unabhängige amtliche Tierärzte veranlassen, um die Interessen des
+Tierschutzes und der Tiergesundheit wahrzunehmen. Kranke Tiere werden zurückgewiesen. Bei Verfehlungen wird
+der entstandene Aufwand gemäss Gebührenverordnung in Rechnung gestellt.
 
 3.
 
-Tiere, die in den Kantonen Wallis, Waadt, Freiburg, Neuenburg oder Jura gesömmert werden, sind dem
-Kantonstierarzt zu melden. Um ein Einschleppen der Dasselkrankheit zu verhindern, werden diese Tiere gemäss
-Weisung des Kantonstierarztes im Herbst vorbeugend behandelt.
+Infektiöse Augenentzündung: Es dürfen keine Tiere auf Alpen und Sömmerungsweiden verbracht werden, die
+klinische Anzeichen dieser Krankheit aufweisen (stark gerötete Augen, eitrige Verklebungen, Augentrübungen).
 
-Aborte
-Jeder Abort von Tieren der Rindergattung ist als ansteckend zu betrachten. Das während der Sömmerung
-verantwortliche Alppersonal muss jeden Abort von Tieren der Rindergattung dem Kontrolltierarzt melden. Tiere, welche
-Anzeichen von Verwerfen zeigen oder bereits verworfen haben, sind sofort von der Herde abzusondern. Die Tiere sind
-so lange von der Herde abgesondert zu halten, bis die tierärztliche Untersuchung abgeschlossen ist. Es sind alle unter
-den gegebenen Umständen zumutbaren Vorsichtsmassnahmen gegen eine Weiterverbreitung zu treffen. Insbesondere
-sind die Frucht und die Nachgeburt nach deren Untersuchung vorschriftsgemäss zu vergraben. Verunreinigte
-Gerätschaften sind nach jedem Gebrauch, das Tier sowie dessen Standplatz mehrmals gründlich zu reinigen.
-B.
+4.
 
-Schafe
+Aborte: Jeder Abort ist dem Kontrolltierarzt zu melden.
 
-Räude
-Es dürfen nur Schafe auf Alpen des Kantons Nidwalden aufgetrieben werden, die aus Herden stammen, bei denen kein
-Verdacht auf Schafräude besteht oder die nicht wegen Schafräude mittels Verfügung des Kantonstierarztes gesperrt
-(Sperre 1. Grades) sind. Verdächtige Herden werden bei der Alpauffuhr zurückgewiesen. Eine vorbeugende Behandlung
-der Schafe vor der Sömmerung gegen die Räude wird empfohlen.
+V.
 
-Moderhinke (Klauenfäule)
-Es dürfen nur Tiere mit einem gesunden Fundament aufgetrieben werden. Der zuständige Hirt oder die zuständige Hirtin
-ist dafür verantwortlich, dass hinkende Tiere mit Anzeichen von Klauenfäule (Moderhinke) in den Herkunftsbestand
-zurückgewiesen werden.
-Das Veterinäramt wird bei der Alpauffuhr stichprobenweise Kontrollen durch unabhängige amtliche Tierärzte
-veranlassen, um die Interessen des Tierschutzes und der Tiergesundheit wahrzunehmen. Problemherden werden
-zurückgewiesen.
-Infektiöse Augenentzündung
-Es dürfen keine Tiere auf Alpen oder Sömmerungsweiden verbracht werden, die Anzeichen dieser Krankheit (stark
-gerötete Augen, eitrige Verklebungen, Augentrübungen) aufweisen.
-Aborte
-Jeder Abort ist dem Kontrolltierarzt zu melden.
-C.
+SCHUTZMASSNAHMEN ZIEGEN
 
-Ziegen
-
-Caprine Arthritis-Encephalitis (CAE)
 1.
 
-Ziegen aus Beständen, die nicht als CAE-frei anerkannt sind und nicht gesperrt sind, dürfen nur zusammen mit
-Ziegen, die ebenfalls aus solchen Beständen stammen, gesömmert werden.
+Caprine Arthritis-Encephalitis (CAE): Ziegen aus Beständen, die nicht als CAE-frei anerkannt sind und nicht
+gesperrt sind, dürfen nur zusammen mit Ziegen, die ebenfalls aus solchen Beständen stammen, gesömmert
+werden. Ziegen aus Beständen, die anerkannt CAE-frei sind, dürfen nur zusammen mit Ziegen, die ebenfalls aus
+solchen Beständen stammen, gesömmert werden. Die entsprechenden Zeugnisse sind dem Begleitdokument
+beizulegen.
 
 2.
 
-Ziegen aus Beständen, die CAE-frei sind, dürfen nur zusammen mit Ziegen, die ebenfalls aus solchen Beständen
-stammen gesömmert werden.
+Aborte: Jeder Abort ist dem Kontrolltierarzt zu melden.
 
-3.
+VI.
 
-Die entsprechenden Zeugnisse sind dem Begleitdokument beizulegen.
-
-Aborte
-Jeder Abort ist dem Kontrolltierarzt zu melden.
-D.
-
-Schweine
+SCHUTZMASSNAHMEN SCHWEINE
 
 Der Kanton Nidwalden ist EP/APP saniert. Auf Nidwaldner Alpen dürfen deshalb nur Schweine aus sanierten Betrieben
 gesömmert werden.
-V.
+VII.
 
 STRAF- UND SCHLUSSBESTIMMUNGEN
 
@@ -252,8 +282,8 @@ haftbar gemacht werden.
 
 2.
 
-Die Sömmerungsvorschriften für das Jahr 2006 treten mit der Veröffentlichung im Amtsblatt in Kraft und ersetzen
-diejenigen des Jahres 2005.
+Die Sömmerungsvorschriften für das Jahr 2007 treten mit der Veröffentlichung im Amtsblatt in Kraft und ersetzen
+diejenigen des Jahres 2006.
 
 3.
 
@@ -262,7 +292,7 @@ Beschwerden gegen diese Vorschriften können binnen 20 Tagen beim Regierungsrat 
 Endnoten
 1
 
-A 2006, 589
+A 2007, 607
 
 2
 
@@ -274,7 +304,7 @@ NG 826.1
 
 4
 
-SR 816.190
+SR 812.212.27
 
 5
 
