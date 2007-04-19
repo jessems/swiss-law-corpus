@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Emendamento del 21 dicembre 2001 all'articolo 1 della Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "2005-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20050930/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20050930-it-pdf-a.pdf"
+version: "2007-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20070420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20070420-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 15 dicembre 20032
 Ratificato con strumenti depositati dalla Svizzera il 19 gennaio 2004
 Entrato in vigore per la Svizzera il 19 luglio 2004
 
-(Stato 7 marzo 2006)
+(Stato 20 aprile 2007)
 
 Durante la loro seconda Conferenza d’esame, svoltasi dall’11 al 21 dicembre 2001,
 gli Stati Parte alla Convenzione hanno deciso di modificare come segue l’articolo 1
@@ -85,12 +85,15 @@ Emendamento dell'art. 1 della Conv. del 10 ottobre 1980
 
 0.515.091.3
 
-Campo d'applicazione il 30 settembre 2005
+Campo d'applicazione il 20 aprile 20066
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Albania
 Argentina
 Australia
 Austria
@@ -98,6 +101,7 @@ Belgio
 Bulgaria
 Burkina Faso
 Canada
+Ceca, Repubblica
 Cina
 Hong Kong
 Macao
@@ -111,6 +115,7 @@ Germania
 Giappone
 Grecia
 India
+Irlanda
 Italia
 Lettonia
 Liberia
@@ -120,20 +125,14 @@ Lussemburgo
 Malta
 Messico*
 Moldova
+Montenegro
 Norvegia
 Paesi Bassia
 Panama
 Perù
-Regno Unito
-Romania
-Santa Sede*
-Serbia e Montenegro
-Sierra Leone
-Slovacchia
-Spagna
-Sri Lanka
-Svezia
+Polonia
 
+12 maggio
 25 febbraio
 3 dicembre
 25 settembre
@@ -141,6 +140,7 @@ Svezia
 28 febbraio
 26 novembre
 22 luglio
+6 giugno
 11 agosto
 11 agosto
 11 agosto
@@ -154,6 +154,7 @@ Svezia
 10 luglio
 26 novembre
 18 maggio
+8 novembre
 1° settembre
 23 aprile
 16 settembre
@@ -163,22 +164,18 @@ Svezia
 24 settembre
 22 maggio
 5 gennaio
+23 ottobre
 18 novembre
 19 maggio
 16 agosto
 14 febbraio
-25 luglio
-25 agosto
-9 dicembre
-11 novembre
-30 settembre
-11 febbraio
-9 febbraio
-24 settembre
-3 dicembre
+15 settembre
+
+6
 
 Entrata in vigore
 
+2006 A
 2004 A
 2002
 2003
@@ -186,6 +183,7 @@ Entrata in vigore
 2003
 2003 A
 2002
+2006
 2003
 2003
 2003
@@ -199,6 +197,7 @@ Entrata in vigore
 2003
 2004
 2005 A
+2006
 2004
 2003 A
 2005 A
@@ -208,20 +207,14 @@ Entrata in vigore
 2004 A
 2003
 2005 A
+2006 S
 2003
 2004
 2004 A
 2005
-2002
-2003 A
-2002
-2003
-2004
-2004
-2004
-2004 A
-2002
+2006
 
+12 novembre
 25 agosto
 18 maggio
 18 maggio
@@ -229,6 +222,7 @@ Entrata in vigore
 18 maggio
 26 maggio
 18 maggio
+6 dicembre
 18 maggio
 18 maggio
 18 maggio
@@ -242,6 +236,7 @@ Entrata in vigore
 18 maggio
 26 maggio
 18 novembre
+8 maggio
 1° marzo
 18 maggio
 16 marzo
@@ -251,20 +246,14 @@ Entrata in vigore
 24 marzo
 18 maggio
 5 luglio
+3 giugno
 18 maggio
 19 novembre
 16 febbraio
 14 agosto
-18 maggio
-18 maggio
-18 maggio
-18 maggio
-30 marzo
-11 agosto
-9 agosto
-24 marzo
-18 maggio
+15 marzo
 
+2006
 2004
 2004
 2004
@@ -272,6 +261,7 @@ Entrata in vigore
 2004
 2004
 2004
+2006
 2004
 2004
 2004
@@ -285,6 +275,7 @@ Entrata in vigore
 2004
 2005
 2005
+2007
 2005
 2004
 2006
@@ -294,19 +285,16 @@ Entrata in vigore
 2005
 2004
 2005
+2006
 2004
 2004
 2005
 2005
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2005
-2004
+2007
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 3
 
 0.515.091.3
@@ -317,12 +305,34 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Regno Unito
+Romania
+Russia
+Santa Sede*
+Serbia
+Sierra Leone
+Slovacchia
+Spagna
+Sri Lanka
+Svezia
 Svizzera
 Turchia
 Ucraina
 Ungheria
 
+25 luglio
+25 agosto
+24 gennaio
+9 dicembre
+11 novembre
+30 settembre
+11 febbraio
+9 febbraio
+24 settembre
+3 dicembre
 19 gennaio
 2 marzo
 29 giugno
@@ -330,16 +340,46 @@ Ungheria
 
 Entrata in vigore
 
+2002
+2003 A
+2007
+2002
+2003
+2004
+2004
+2004
+2004 A
+2002
 2004
 2005
 2005
 2002
 
+18 maggio
+18 maggio
+24 luglio
+18 maggio
+18 maggio
+30 marzo
+11 agosto
+9 agosto
+24 marzo
+18 maggio
 19 luglio
 2 settembre
 29 dicembre
 18 maggio
 
+2004
+2004
+2007
+2004
+2004
+2005
+2004
+2004
+2005
+2004
 2004
 2005
 2005
@@ -350,7 +390,7 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese 
 possono essere consultati sul sito internet della Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ od ottenuti presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a L’emendamento si applica al Regno in Europa.
+a L’emendamento s'applica al Regno in Europa.
 *
 
 4
