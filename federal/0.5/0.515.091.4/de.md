@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2006-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20061112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20061112-de-pdf-a.pdf"
+version: "2007-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20070420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20070420-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 9. Mai 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006
 In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 26. September 2006)
+(Stand am 20. April 2007)
 
 Die Hohen Vertragsparteien,
 in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten
@@ -148,8 +148,7 @@ aktiven Feindseligkeiten bilateral oder über einen gemeinsam vereinbarten Dritt
 unter anderem über das System der Vereinten Nationen oder andere einschlägige
 Organisationen, Hilfe unter anderem technischer, finanzieller, materieller oder
 personeller Art, soweit praktisch möglich, um die Kennzeichnung und Räumung,
-Beseitigung oder Zerstörung dieser explosiven Kriegsmunitionsrückstände zu
-erleichtern.
+Beseitigung oder Zerstörung dieser explosiven Kriegsmunitionsrückstände zu erleichtern.
 2. Nach Beendigung der aktiven Feindseligkeiten und so früh wie praktisch möglich
 kennzeichnet und räumt, beseitigt oder zerstört jede Hohe Vertragspartei und jede an
 einem bewaffneten Konflikt beteiligte Partei explosive Kriegsmunitionsrückstände
@@ -254,8 +253,7 @@ b)
 stellt einer solchen humanitären Mission oder Organisation auf Ersuchen
 soweit praktisch möglich Informationen über die Lage aller explosiven
 Kriegsmunitionsrückstände zur Verfügung, die ihr in dem Gebiet, in dem die
-ersuchende humanitäre Organisation oder Mission tätig werden wird oder
-tätig ist, bekannt sind.
+ersuchende humanitäre Organisation oder Mission tätig werden wird oder tätig ist, bekannt sind.
 
 2. Dieser Artikel lässt das bestehende humanitäre Völkerrecht, sonstige internationale Übereinkünfte, soweit sie anwendbar sind, und Beschlüsse des Sicherheitsrats
 der Vereinten Nationen, sofern in ihnen ein umfassenderer Schutz vorgesehen ist,
@@ -313,12 +311,9 @@ Informationen über die einschlägigen Arten explosiver Munition.
 Nationen zugeleitet werden, der sie allen Hohen Vertragsparteien und einschlägigen
 internationalen Organisationen und nichtstaatlichen Organisationen übermittelt.
 7. Bei Ersuchen, die an die Vereinten Nationen gerichtet werden, kann der Generalsekretär der Vereinten Nationen im Rahmen der ihm zur Verfügung stehenden
-Mittel geeignete Schritte unternehmen, um die Sachlage zu beurteilen, und in
-Zusammenarbeit mit der ersuchenden Hohen Vertragspartei und anderen Hohen
-Vertragsparteien, denen die in Artikel 3 beschriebene Verantwortung zufällt, die
-geeignete Hilfeleistung empfehlen. Der Generalsekretär kann den Hohen Vertragsparteien auch über eine solche Beurteilung sowie über die Art und den Umfang der
-benötigten Hilfe, einschliesslich möglicher Beiträge aus dem innerhalb des Systems
-der Vereinten Nationen eingerichteten Treuhandfonds, berichten.
+Mittel geeignete Schritte unternehmen, um die Sachlage zu beurteilen, und in Zusammenarbeit mit der ersuchenden Hohen Vertragspartei und anderen Hohen Vertragsparteien, denen die in Artikel 3 beschriebene Verantwortung zufällt, die geeignete Hilfeleistung empfehlen. Der Generalsekretär kann den Hohen Vertragsparteien
+auch über eine solche Beurteilung sowie über die Art und den Umfang der benötigten Hilfe, einschliesslich möglicher Beiträge aus dem innerhalb des Systems der
+Vereinten Nationen eingerichteten Treuhandfonds, berichten.
 Art. 9
 
 Allgemeine vorbeugende Massnahmen
@@ -392,34 +387,29 @@ Aufzeichnung von Informationen: Ein Staat sollte sich bemühen, in Bezug
 auf explosive Munition, die gegebenenfalls nicht zur Wirkung gelangt ist,
 folgende Informationen so genau wie möglich aufzuzeichnen:
 i) die Lage von Gebieten, die Einsatzziele explosiver Munition waren;
-ii) die ungefähre Anzahl explosiver Munition, die in den unter Ziffer i
-bezeichneten Gebieten eingesetzt wurde;
-iii) Art und Charakter der explosiven Munition, die in den unter Ziffer i
-bezeichneten Gebieten eingesetzt wurde;
-iv) die ungefähre Lage bekannter und vermuteter nicht zur Wirkung
-gelangter explosiver Munition.
+ii) die ungefähre Anzahl explosiver Munition, die in den unter Ziffer i bezeichneten Gebieten eingesetzt wurde;
+iii) Art und Charakter der explosiven Munition, die in den unter Ziffer i bezeichneten Gebieten eingesetzt wurde;
+iv) die ungefähre Lage bekannter und vermuteter nicht zur Wirkung gelangter explosiver Munition.
 Ist ein Staat gezwungen, explosive Munition im Verlauf einer Operation aufzugeben, so sollte er sich bemühen, die aufgegebene explosive Munition in
 sicherer Form zurückzulassen und folgende Informationen über diese Munition aufzuzeichnen:
 v) die Lage der aufgegebenen explosiven Munition;
 vi) die ungefähre Menge der aufgegebenen explosiven Munition an jeder
 einzelnen Stelle;
-vii) die Art der aufgegebenen explosiven Munition an jeder einzelnen
-Stelle.
+vii) die Art der aufgegebenen explosiven Munition an jeder einzelnen Stelle.
 
 8
 
 b)
 
-Aufbewahrung von Informationen: Hat ein Staat Informationen nach Buchstabe a aufgezeichnet, so sollten diese so aufbewahrt werden, dass sie in
-Übereinstimmung mit Buchstabe c abgerufen und anschliessend freigegeben
+Aufbewahrung von Informationen: Hat ein Staat Informationen nach Buchstabe a aufgezeichnet, so sollten diese so aufbewahrt werden, dass sie in Übereinstimmung mit Buchstabe c abgerufen und anschliessend freigegeben
 werden können.
 
 c)
 
 Freigabe von Informationen: Informationen, die von einem Staat nach den
-Buchstaben a und b aufgezeichnet und aufbewahrt wurden, sollten unter
-Berücksichtigung der Sicherheitsinteressen und sonstigen Verpflichtungen
-des Staates, der die Informationen zur Verfügung stellt, wie folgt freigegeben werden:
+Buchstaben a und b aufgezeichnet und aufbewahrt wurden, sollten unter Berücksichtigung der Sicherheitsinteressen und sonstigen Verpflichtungen des
+Staates, der die Informationen zur Verfügung stellt, wie folgt freigegeben
+werden:
 i) Inhalt:
 In Bezug auf nicht zur Wirkung gelangte explosive Munition sollten die
 freigegebenen Informationen Einzelheiten enthalten über:
@@ -442,8 +432,7 @@ Informationen Einzelheiten enthalten über:
 jeder einzelnen Stelle;
 (7) die Art der aufgegebenen explosiven Munition an jeder einzelnen
 Stelle;
-(8) das Verfahren zur Bestimmung der aufgegebenen explosiven
-Munition einschliesslich Farbe, Grösse und Form;
+(8) das Verfahren zur Bestimmung der aufgegebenen explosiven Munition einschliesslich Farbe, Grösse und Form;
 (9) Informationen über die Art und die Methoden der Verpackung
 aufgegebener explosiver Munition;
 (10) den Bereitschaftsgrad;
@@ -454,11 +443,9 @@ Staat sich vergewissert hat, dass sie an der Räumung nicht zur Wirkung
 gelangter explosiver Munition oder aufgegebener explosiver Munition
 in dem betroffenen Gebiet sowie an der Aufklärung der Zivilbevölkerung über die Gefahren nicht zur Wirkung gelangter explosiver Munition oder aufgegebener explosiver Munition beteiligt sind oder beteiligt
 sein werden.
-iii) Mechanismus: Ein Staat sollte, soweit praktisch möglich, die international oder lokal eingerichteten Mechanismen für die Freigabe von
-Informationen nutzen, darunter den Minenaktionsdienst der Vereinten
-Nationen (United Nations Mine Action Service, UNMAS), das System
-für das Management von Informationen über Minenaktionen (Information Management System for Mine Action, IMSMA) und sonstige
-Expertenagenturen, die der freigebende Staat für geeignet hält.
+iii) Mechanismus: Ein Staat sollte, soweit praktisch möglich, die international oder lokal eingerichteten Mechanismen für die Freigabe von Informationen nutzen, darunter den Minenaktionsdienst der Vereinten Nationen (United Nations Mine Action Service, UNMAS), das System für
+das Management von Informationen über Minenaktionen (Information
+Management System for Mine Action, IMSMA) und sonstige Expertenagenturen, die der freigebende Staat für geeignet hält.
 iv) Zeitrahmen: Die Informationen sollten so früh wie möglich freigegeben
 werden, wobei Probleme wie etwaige laufende militärische und humanitäre Massnahmen in den betroffenen Gebieten, die Verfügbarkeit und
 Zuverlässigkeit von Informationen und einschlägige Sicherheitsfragen
@@ -505,8 +492,8 @@ Warnung und Aufklärung über Gefahren sollten die betroffenen Gemeinschaften zu
 
 f)
 
-An einem Konflikt beteiligte Parteien sollten Dritte, wie beispielsweise
-internationale Organisationen und nichtstaatliche Organisationen, hinzuziehen, wenn sie nicht über die Mittel und Fähigkeiten verfügen, eine wirksame
+An einem Konflikt beteiligte Parteien sollten Dritte, wie beispielsweise internationale Organisationen und nichtstaatliche Organisationen, hinzuziehen,
+wenn sie nicht über die Mittel und Fähigkeiten verfügen, eine wirksame
 Aufklärung über Gefahren durchzuführen.
 
 g)
@@ -552,8 +539,7 @@ a)
 Vorgehen bei der Herstellung von Munition
 i) Die Herstellungsabläufe sollten so gestaltet sein, dass die höchste Verlässlichkeit der Munition erreicht wird.
 ii) Die Herstellungsabläufe sollten geprüften Massnahmen der Qualitätskontrolle unterliegen.
-iii) Während der Herstellung explosiver Munition sollten international
-anerkannte geprüfte Normen der Qualitätssicherung angewendet werden.
+iii) Während der Herstellung explosiver Munition sollten international anerkannte geprüfte Normen der Qualitätssicherung angewendet werden.
 iv) Zulassungstests sollten in Beschussprüfungen unter verschiedensten
 Bedingungen oder mit anderen anerkannten Verfahren durchgeführt
 werden.
@@ -569,6 +555,7 @@ anzuwenden.
 i) Explosive Munition sollte, wenn nötig, in sicheren Einrichtungen oder
 geeigneten Behältern gelagert werden, die explosive Munition und ihre
 Bestandteile erforderlichenfalls unter kontrollierten Umgebungsbedingungen schützen.
+
 11
 
 0.515.091.4
@@ -579,30 +566,22 @@ ii)
 
 Ein Staat sollte explosive Munition in und aus Einrichtungen zur Herstellung und Lagerung sowie im Feld so transportieren, dass Beschädigungen der explosiven Munition auf ein Mindestmass beschränkt werden.
 iii) Ein Staat sollte bei der Lagerung und beim Transport explosiver Munition erforderlichenfalls geeignete Behälter und kontrollierte Umgebungsbedingungen einsetzen.
-iv) Die Explosionsgefahr in Lagerbeständen sollte durch das Treffen
-geeigneter Lagerungsvorkehrungen auf ein Mindestmass beschränkt
-werden.
+iv) Die Explosionsgefahr in Lagerbeständen sollte durch das Treffen geeigneter Lagerungsvorkehrungen auf ein Mindestmass beschränkt werden.
 v) Die Staaten sollten geeignete Verfahren zur Registrierung, Verfolgung
 und Prüfung explosiver Munition einsetzen, die auch Informationen
-zum Herstellungsdatum jeder Serie, Partie oder Charge explosiver
-Munition einschliessen sollten, sowie Informationen darüber, wo die
-explosive Munition sich befand, unter welchen Bedingungen sie gelagert wurde und welchen Umwelteinflüssen sie ausgesetzt war.
+zum Herstellungsdatum jeder Serie, Partie oder Charge explosiver Munition einschliessen sollten, sowie Informationen darüber, wo die explosive Munition sich befand, unter welchen Bedingungen sie gelagert
+wurde und welchen Umwelteinflüssen sie ausgesetzt war.
 vi) Gelagerte explosive Munition sollte in regelmässigen Abständen gegebenenfalls in Beschussprüfungen getestet werden, um sicherzustellen,
 dass die Munition bestimmungsgemäss funktioniert.
-vii) Bestandteile gelagerter explosiver Munition sollten gegebenenfalls
-Labortests unterzogen werden, um sicherzustellen, dass die Munition
-bestimmungsgemäss funktioniert.
+vii) Bestandteile gelagerter explosiver Munition sollten gegebenenfalls Labortests unterzogen werden, um sicherzustellen, dass die Munition bestimmungsgemäss funktioniert.
 viii) Erforderlichenfalls sollten auf Grund der durch Registrierungs-, Verfolgungs- und Prüfungsverfahren gewonnenen Erkenntnisse geeignete
 Massnahmen, darunter Anpassungen der zu erwartenden Haltbarkeit
-der Munition, ergriffen werden, um die Verlässlichkeit gelagerter
-explosiver Munition aufrechtzuerhalten.
+der Munition, ergriffen werden, um die Verlässlichkeit gelagerter explosiver Munition aufrechtzuerhalten.
 c)
 
 Ausbildung
-Die angemessene Ausbildung des gesamten Personals, das explosive Munition handhabt, transportiert und einsetzt, ist ein wichtiger Faktor bei der
-Sicherstellung der angestrebten zuverlässigen Funktionstüchtigkeit. Die
-Staaten sollten daher geeignete Ausbildungsprogramme erstellen und durchführen, um zu gewährleisten, dass das Personal hinsichtlich der Munition,
-die es handhaben muss, angemessen ausgebildet ist.
+Die angemessene Ausbildung des gesamten Personals, das explosive Munition handhabt, transportiert und einsetzt, ist ein wichtiger Faktor bei der Sicherstellung der angestrebten zuverlässigen Funktionstüchtigkeit. Die Staaten sollten daher geeignete Ausbildungsprogramme erstellen und
+durchführen, um zu gewährleisten, dass das Personal hinsichtlich der Munition, die es handhaben muss, angemessen ausgebildet ist.
 
 d)
 
@@ -624,7 +603,7 @@ zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
 Explosive Kriegsmunitionsrückstände - Prot. V
 
-Geltungsbereich am 10. August 20067
+Geltungsbereich am 20. April 20077
 Vertragsstaaten
 
 Ratifikation
@@ -632,18 +611,24 @@ Ratifikation
 Inkrafttreten
 
 Albanien
+Australien
 Bulgarien
 Dänemark
 Deutschland
+Estland
 El Salvador
 Finnland
+Frankreich
 Heiliger Stuhl*
 Indien
+Irland
 Kroatien
 Liberia
 Liechtenstein
 Litauen
 Luxemburg
+Malta
+Mazedonien
 Nicaragua
 Niederlandea
 Norwegen
@@ -651,24 +636,33 @@ Schweden
 Schweiz
 Sierra Leone
 Slowakei
+Slowenien
+Spanien
 Tadschikistan
 Tschechische Republik
 Ukraine
+Ungarn
 
 12. Mai
 2006
+4. Januar
+2007
 7. November 2005
 28. Juni
 2005
 3. März
 2005
+18. Dezember 2006
 23. März
 2006
 23. März
 2005
+31. Oktober
+2006
 13. Dezember 2005
 18. Mai
 2005
+8. November 2006
 7. Februar
 2005
 16. September 2005
@@ -677,6 +671,9 @@ Ukraine
 29. September 2004
 13. Juni
 2005
+22. September 2006
+19. März
+2007
 15. September 2005
 18. Juli
 2005
@@ -688,14 +685,42 @@ Ukraine
 30. September 2004
 23. März
 2006
+22. Februar
+2007
+9. Februar
+2007
 18. Mai
 2006
 6. Juni
 2006
 17. Mai
 2005
+13. November 2006
 
 12. November 2006
+4. Juli
+2007
+12. November 2006
+12. November 2006
+12. November 2006
+18. Juni
+2007
+12. November 2006
+12. November 2006
+30. April
+2007
+12. November 2006
+12. November 2006
+8. Mai
+2007
+12. November 2006
+12. November 2006
+12. November 2006
+12. November 2006
+12. November 2006
+22. März
+2007
+19. September 2007
 12. November 2006
 12. November 2006
 12. November 2006
@@ -703,21 +728,15 @@ Ukraine
 12. November 2006
 12. November 2006
 12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
+22. August
+2007
+9. August
+2007
 18. November 2006
 6. Dezember 2006
 12. November 2006
+13. Mai
+2007
 
 *
 
@@ -732,7 +751,7 @@ http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sek
 Für das Königreich in Europa.
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 13
 

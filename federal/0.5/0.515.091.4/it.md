@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2006-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20061112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20061112-it-pdf-a.pdf"
+version: "2007-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20070420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20070420-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvato dall’Assemblea federale il 9 maggio 20062
 Ratificato con strumenti depositati dalla Svizzera il 12 maggio 2006
 Entrato in vigore per la Svizzera il 12 novembre 2006
 
-(Stato 26 settembre 2006)
+(Stato 20 aprile 2007)
 
 Le Alte Parti contraenti,
 riconoscendo i gravi problemi umanitari causati dopo i conflitti dai residuati bellici
@@ -598,58 +598,76 @@ esplosive che esso intende produrre o di cui intende dotarsi.
 
 Residuati bellici esplosivi - Prot. V
 
-Campo d’applicazione il 10 agosto 20067
+Campo d’applicazione il 20 aprile 20077
 Stati partecipanti
 
 Ratifica
 
 Albania
+Australia
 Bulgaria
 Ceca, Repubblica
 Croazia
 Danimarca
 El Salvador
+Estonia
 Finlandia
+Francia
 Germania
 India
+Irlanda
 Liberia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
+Malta
 Nicaragua
 Norvegia
 Paesi Bassia
 Santa Sede*
 Sierra Leone
 Slovacchia
+Slovenia
+Spagna
 Svezia
 Svizzera
 Tagikistan
 Ucraina
+Ungheria
 
 12 maggio
+4 gennaio
 7 novembre
 6 giugno
 7 febbraio
 28 giugno
 23 marzo
+18 dicembre
 23 marzo
+31 ottobre
 3 marzo
 18 maggio
+8 novembre
 16 settembre
 12 maggio
 29 settembre
 13 giugno
+19 marzo
+22 settembre
 15 settembre
 8 dicembre
 18 luglio
 13 dicembre
 30 settembre
 23 marzo
+22 febbraio
+9 febbraio
 2 giugno
 12 maggio
 18 maggio
 17 maggio
+13 novembre
 
 *
 
@@ -660,76 +678,103 @@ a
 Entrata in vigore
 
 2006
+2007
+2005
+2006
+2005
+2005
+2006
+2006
 2005
 2006
 2005
 2005
 2006
 2005
-2005
-2005
-2005
-2006
-2004
-2005
-2005
-2005
-2005
-2005
-2004
 2006
 2004
+2005
+2007
+2006
+2005
+2005
+2005
+2005
+2004
+2006
+2007
+2007
+2004
 2006
 2006
 2005
+2006
 
 12 novembre
+4 luglio
 12 novembre
 6 dicembre
 12 novembre
 12 novembre
 12 novembre
+18 giugno
+12 novembre
+30 aprile
+12 novembre
+12 novembre
+8 maggio
+12 novembre
+12 novembre
+12 novembre
+12 novembre
+19 settembre
+22 marzo
 12 novembre
 12 novembre
 12 novembre
 12 novembre
 12 novembre
 12 novembre
-12 novembre
-12 novembre
-12 novembre
-12 novembre
-12 novembre
-12 novembre
-12 novembre
+22 agosto
+9 agosto
 12 novembre
 12 novembre
 18 novembre
 12 novembre
+13 maggio
 
 2006
+2007
+2006
+2006
+2006
+2006
+2006
+2007
+2006
+2007
+2006
+2006
+2007
+2006
+2006
+2006
+2006
+2007
+2007
 2006
 2006
 2006
 2006
 2006
 2006
+2007
+2007
 2006
 2006
 2006
 2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
+2007
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
@@ -738,8 +783,8 @@ http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internaz
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno in Europa.
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 13
 
