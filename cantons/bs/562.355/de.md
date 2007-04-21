@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.355"
 title: "Gebührenverordnung im Bereich Messen und Märkte"
 lang: "de"
-version: "2003-06-22"
-source: "https://www.lexfind.ch/tolv/14346/de"
+version: "2007-04-22"
+source: "https://www.lexfind.ch/tolv/14347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3439"
 format: "pdf"
 ---
@@ -13,17 +13,19 @@ GebührenO
 
 562.355
 
-Gebührenverordnung im Bereich Messen und Märkte
+Gebührenverordnung betreffend Messen und Märkte1)
 Vom 17. Juni 2003
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Gesetz
-über die Verwaltungsgebühren vom 9. März 19721), beschliesst:
-§ 1. Die Abteilung Messen und Märkte des Polizei- und Militärdepartements erhebt folgende Standplatzgebühren und zwar pro Standplatz:
+über die Verwaltungsgebühren vom 9. März 19722), beschliesst:
+§ 1.3) Das Ressort Messen und Märkte des Sicherheitsdepartements
+erhebt folgende Standplatzgebühren, und zwar pro Standplatz:
 1. Barfimärt (Neuwarenmarkt Barfüsserplatz):
 – Jährliche Verwaltungsgebühr für tageweise Belegung . Fr. 20.–
 – Jährliche Verwaltungsgebühr für saisonale Stammplätze . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
 – Standplatzgebühr: mindestens 2 Laufmeter, pro Laufmeter und Tag . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 10.–
 – Zuschlag für Tiefen von mehr als
-3,0 m pro Tag . . . . . . . . . . . . . . . . . . . . Fr. 10.– bis Fr.
+3,0 m pro Tag . . . . . . . . . . . . . . . . . . . . Fr.
+10.– bis Fr.
 20.–
 2. Basler Flohmarkt:
 – Jährliche Verwaltungsgebühr für tageweise Belegung . Fr. 20.–
@@ -45,10 +47,15 @@ für weitere 2 m2 pro Tag . . . . . . . . . Fr.
 
 1)
 
+Titel in der Fassung des RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007).
 SG 153.800.
+3)
+§ 1, Einleitungssatz, in der Fassung des RRB vom 17. 4. 2007 (wirksam seit 22. 4.
+2007); Ziff. 6 in der Fassung desselben RRB vom 17. 4. 2007.
+2)
 
 1
-1. 10. 2003 65
+1. 5. 2007 76
 
 562.355
 
@@ -73,34 +80,103 @@ sowie von der benötigten Infrastruktur ab.
 
 300.–
 
-6. Herbstwarenmesse:
-Die Abteilung Messen und Märkte stellt den Messeteilnehmenden
-Messeaufbauten (Markteinheiten, Verkaufsbuden, Stände) zur Verfügung. Die jährlich einmal zu entrichtende Gebühr ohne MWSt ist inklusive Aufbau der gewünschten Markteinheit. Folgende Kategorien
-von Messeaufbauten stehen zur Verfügung:
-Kategorie 1 Fr. 1000.– Markteinheit BS03
-2 Fr. 900.– Markteinheit BS00
-3 Fr. 800.– Markteinheit BS80
-4 Fr. 600.– Marktstand BS60
-2
-Für einen Standplatz mit eigener Markteinheit werden für die gesamte Dauer der Herbstwarenmesse pro m2 Fr. 50.– berechnet.
-3
-Für einen Standplatz mit eigener Markteinheit auf dem Häfelimärt
-(Geschirrmarkt) werden für die gesamte Dauer der Herbstwarenmesse
-pro m2 Fr. 10.– berechnet.
-4
-Für einen Standplatz für Verpflegungsbetriebe (Verkauf und/oder
-Verarbeitung von Lebensmitteln) mit eigener Markteinheit werden für
-die gesamte Dauer der Herbstwarenmesse pro m2 Fr. 50.– berechnet.
+6. Basler Herbstmesse:
 1
 
-§ 2. Zusätzliche Leistungen für Werbung, Administration, Logistik,
+Für einen Standplatz an der Herbstmesse richtet sich die Höhe der
+Standplatzgebühren inklusive eines Teils der Nebenkosten (Reinigung,
+Unterhalt, Auf- und Abbauarbeiten, Dekoration, Abfallentsorgung,
+Bewachung, Energieanschlüsse und Marketing) nach dem Anhang dieser Verordnung.
+2
+Die übrigen Nebenkosten (Energieverbrauch und Abwasser) sowie
+die Mehrwertsteuer werden gesondert nach effektivem Aufwand berechnet und zusätzlich in Rechnung gestellt.
+3
+Verursachen Messeteilnehmende im Einzelfall überdurchschnittlich
+hohe Nebenkosten gemäss Abs. 1, können diese zusätzlich in Rechnung gestellt werden.
+4
+Verfolgen Messeteilnehmende einen gemeinnützigen Zweck oder
+dient ihre Einrichtung der Attraktivitätssteigerung, ohne dass diese
+sich in einem entsprechenden betrieblichen Gewinn niederschlägt,
+kann das Ressort Messen und Märkte die Gebühren und Nebenkosten
+gemäss Abs. 1 angemessen reduzieren oder auf deren Erhebung verzichten.
+5
+Für die Belegung des Platzes während der angeordneten Auf- und
+Abbauzeit werden keine zusätzlichen Gebühren erhoben.
+§ 2.4) Zusätzliche Leistungen für Werbung, Administration, Logistik,
 Energie, Reinigung, Instandstellung, Dekoration, Abfallentsorgung,
 Wasser- und Abwasserleitungen usw. werden bei sämtlichen Messen
-und Märkten gemäss § 1 gesondert berechnet.
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.2)
+und Märkten gemäss § 1 Ziff. 1–5 gesondert berechnet.
+§ 3.5) Für den Erlass einer begründeten Ablehnungsverfügung erhebt
+das Ressort Messen und Märkte eine Gebühr in der Höhe von CHF 100
+bis CHF 200.
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.6)
 
-2)
+4)
+
+§ 2 in der Fassung des RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007).
+§ 3 beigefügt durch RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007).
+6)
+Wirksam seit 22. 6. 2003.
+5)
 
 2
 
-Wirksam seit 22. 6. 2003.
+562.355
+
+GebührenO
+
+Anhang7)
+Gestützt auf § 1 Ziff. 6 gelten auf dem Petersplatz, dem Kasernenareal, dem Messeplatz, dem Münsterplatz, dem Barfüsserplatz sowie
+der Rosentalanlage für die ganze Messedauer die folgenden Pauschalbeträge (Standplatzgebühren und Nebenkosten), exkl. Energieverbrauch, Abwasser und MWSt.
+An kleineren Messestandorten werden 60% der Standplatzgebühren in Rechnung gestellt. In den Messehallen werden die doppelten
+Standplatzgebühren in Rechnung gestellt.
+Fliegende Bauten (Fahrgeschäfte, Bauten, Karusselle und dergleichen)
+Pro m2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Riesenräder sowie turmartige Fliegende Bauten (Hochgeschäfte) pro m2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+CHF 50
+CHF 100
+
+Bei Geschäften mit überproportionalem Platzbedarf (Achter- und
+Geisterbahnen, besondere Hochgeschäfte, Geschäfte mit Ausflug
+usw.) kann eine angemessene Reduktion bis zur Hälfte der Standplatzgebühr gewährt werden.
+Spiel- und Schiessgeschäfte
+Pro m2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+CHF 130
+
+Handels- und Handwerksstände
+Staatliche Marktbuden und -stände pro m2 . . . . . . . . . . . .
+Eigene Einheit pro m2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Eigene Einheit auf dem Häfelimärt (Geschirrmarkt)
+pro m2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+CHF 160
+CHF 110
+CHF 15
+
+Verpflegungsstände ohne Süsswarenstände
+Verkaufs- und Produktionsfläche pro m2 . . . . . . . . . . . . . .
+Steh- oder Sitzfläche sowie Lagerraum pro m2 . . . . . . . . .
+
+CHF 400
+CHF 15
+
+Süsswarenstände (Confiserien, Angebot von Trockenfrüchten, Rosenküechli, Zuckerwatte, Marroni und Ähnliches)
+Pro m2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+CHF 220
+
+Wohnmobile, Wohn-, Küchen-, Stallwagen, etc.
+(Gebühr wird unabhängig vom Standort für sämtliche vom Ressort
+Messen und Märkte zur Verfügung gestellte Abstellplätze erhoben)
+Pro m2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+7)
+
+CHF 15
+
+Anhang beigefügt durch RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007).
+
+3
+1. 5. 2007 76
