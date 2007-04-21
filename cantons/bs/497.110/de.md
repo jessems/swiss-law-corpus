@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.110"
 title: "Verordnung zum Gesetz über den Denkmalschutz"
 lang: "de"
-version: "1997-07-24"
-source: "https://www.lexfind.ch/tolv/16336/de"
+version: "2007-04-22"
+source: "https://www.lexfind.ch/tolv/16337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3798"
 format: "pdf"
 ---
@@ -19,51 +19,48 @@ Inhalt
 I. Organisation und Kompetenzen
 §1
 
-Bezeichnung der zuständigen Organe . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bezeichnung der zuständigen Organe . . . . . . . . . . . . . . . . . . . . . . . . .
 
 3
 
 1. Denkmalrat
-§ 2 Organisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 3 Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 2 Organisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 3 Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 3
 4
 
 2. Kommission für Bodenfunde
-§4
-Organisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 5 Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 4 Organisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 5 Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 4
 4
 
 3. Basler Denkmalpflege
-§ 6 Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 6 Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 4
 
 4. Amt für Archäologische Bodenforschung
-§7
-Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 7 Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 5
 
 5. Abgrenzung der Bereiche Denkmalpflege und
 Archäologische Bodenforschung
-§8
-Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 8 Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 6
 
 II. Denkmäler
 1. Denkmalverzeichnis, eingetragene Denkmäler
 §9
-Antrag auf Eintragung ins Denkmalverzeichnis . . . . . . . . . . . . . . . . . . .
-§ 10 Schutzumfang . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 11 Mitteilung des Beschlusses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 12 Streichung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 13 Veränderungen an einem eingetragenen Denkmal . . . . . . . . . . . . . . . . .
+Antrag auf Eintragung ins Denkmalverzeichnis . . . . . . . . . . . . . . . . .
+§ 10 Schutzumfang . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 11 Mitteilung des Beschlusses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 12 Streichung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 13 Veränderungen an einem eingetragenen Denkmal . . . . . . . . . . . . . . .
 
 6
 6
@@ -72,19 +69,19 @@ Antrag auf Eintragung ins Denkmalverzeichnis . . . . . . . . . . . . . . . . . .
 7
 
 2. Inventar und archäologischer Plan, nicht eingetragene Denkmäler
-§ 14 Inventar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 15 Archäologischer Plan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 16 Vorsorgliche Massnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 14 Inventar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 15 Archäologischer Plan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 16 Vorsorgliche Massnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 8
 8
 9
 
 3. Funde
-§ 17 Meldepflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 18 Zuständigkeit für Funde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 19 Prüfung der Funde und weitere Massnahmen . . . . . . . . . . . . . . . . . . . . . .
-§ 20 Entschädigungspflicht, Finderlohn . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 17 Meldepflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 18 Zuständigkeit für Funde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 19 Prüfung der Funde und weitere Massnahmen . . . . . . . . . . . . . . . . . . .
+§ 20 Entschädigungspflicht, Finderlohn . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 9
 9
@@ -92,11 +89,17 @@ Antrag auf Eintragung ins Denkmalverzeichnis . . . . . . . . . . . . . . . . . .
 10
 
 III. Subventionsbegehren
-§ 21 Subventionierbare Objekte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 22 Einreichung des Gesuches . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 23 Behandlung des Gesuches . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 24 Antrag an die Kommission für Denkmalsubventionen . . . . . . . . . . . . .
-§ 25 Überwachung der Arbeiten am subventionierten Objekt . . . . . . . . . .
+§ 21
+§ 22
+§ 23
+§ 24
+§ 25
+
+Subventionierbare Objekte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Einreichung des Gesuches . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Behandlung des Gesuches . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Antrag an die Kommission für Denkmalsubventionen . . . . . . . . . . .
+Überwachung der Arbeiten am subventionierten Objekt . . . . . . . . .
 
 10
 11
@@ -105,17 +108,20 @@ III. Subventionsbegehren
 11
 
 1
-1. 5. 1998
+1. 5. 2007
 
-49
+76
 
 497.110
 
 Denkmalschutz / Archäologische Forschung
 
 IV. Rechte und Pflichten der Gemeinden
-§ 26 Rechte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 27 Pflichten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 26
+§ 27
+
+Rechte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Pflichten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 12
 12
@@ -123,15 +129,15 @@ IV. Rechte und Pflichten der Gemeinden
 V. Rekursberechtigte Organisationen
 § 28
 
-Anmeldung und Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Anmeldung und Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 12
 
 VI. Schlussbestimmungen
-§ 29 Aufhebung bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-§ 30 Änderung bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 29 Aufhebung bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 30 Änderung bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 § 31
-§ 32 Inkrafttreten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 32 Inkrafttreten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 }
 
@@ -140,7 +146,7 @@ VI. Schlussbestimmungen
 13
 
 Anhang
-Liste der rekursberechtigten Organisationen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Liste der rekursberechtigten Organisationen . . . . . . . . . . . . . . . . . . . . . . . . .
 
 2
 
@@ -171,8 +177,8 @@ Organisation
 ein Vertreter der Bürgergemeinde Basel, je eine Vertreterin oder ein
 Vertreter der Gemeinden Riehen und Bettingen und eine Vertreterin
 oder ein Vertreter der öffentlich-rechtlich anerkannten Kirchen sowie
-der Münsterbaumeister oder die Münsterbaumeisterin an; die Gemeinden Riehen und Bettingen können eine gemeinsame Vertretung
-bestimmen. Die übrigen Mitglieder wählt der Regierungsrat auf Antrag des Erziehungsdepartementes aus den fachlich und kulturell interessierten Kreisen (z. B. Sektion Basel der Schweizerischen Vereinigung
+der Münsterbaumeister oder die Münsterbaumeisterin an; die Gemeinden Riehen und Bettingen können eine gemeinsame Vertretung bestimmen. Die übrigen Mitglieder wählt der Regierungsrat auf Antrag
+des Erziehungsdepartementes aus den fachlich und kulturell interessierten Kreisen (z. B. Sektion Basel der Schweizerischen Vereinigung
 für Heimatschutz, Freiwillige Basler Denkmalpflege, Architektenverbände).
 2
 Die Amtsdauer beträgt vier Jahre.
@@ -181,22 +187,18 @@ Die Denkmalpflegerin oder der Denkmalpfleger sowie die Kantonsbaumeisterin oder 
 des Denkmalrates mit beratender Stimme teil.
 4
 Der Kantonsarchäologe kann mit beratender Stimme an den Sitzungen teilnehmen.
-5
-Ein Vertreter des Amtes für Bausubventionen und Zivilschutzbau
-nimmt bei der Behandlung von Subventionsgesuchen an den Sitzungen
-mit beratender Stimme teil.
 
 1)
 2)
 
 SG 497.100.
-§ 2 Abs. 1 und 3 in der Fassung des RRB vom 8. 7. 1997 (wirksam seit 24. 7.
-1997).
+§ 2: Abs. 1 und 3 in der Fassung des RRB vom 8. 7. 1997 (wirksam seit 24. 7.
+1997); Abs. 5 aufgehoben durch RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007).
 
 3
-1. 5. 1998
+1. 5. 2007
 
-49
+76
 
 497.110
 
@@ -239,7 +241,7 @@ Denkmalschutz: V
 
 497.110
 
-3. Beratung der Bauherren und Architekten in denkmalpflegerischen Fragen; Mitwirkung im Baubewilligungsverfahren. Vorbehalten bleibt die Zuständigkeit der Stadtbildkommission (insbesondere §§ 42ff. Verordnung zum Einführungsgesetz zum Zivilgesetzbuch).
+3. Beratung der Bauherren und Architekten in denkmalpflegerischen Fragen; Bearbeitung von Subventionsbegehren; Mitwirkung im Baubewilligungsverfahren. Vorbehalten bleibt die Zuständigkeit der Stadtbildkommission.3)
 4. Fachliche Bearbeitung im Verfahren auf Eintragung ins Denkmalverzeichnis und im Beitragswesen.
 5. Führung des Denkmalverzeichnisses. Überwachung der eingetragenen Denkmäler.
 6. Erstellen und Revidieren eines Inventars über alle ihr bekannten
@@ -262,18 +264,21 @@ Gemeinden zu orientieren. Die Kosten gehen zu Lasten der im
 Budget bewilligten Beträge; für grössere Vorhaben bleiben Spezialvorlagen vorbehalten.
 2. Erstellung und Nachführung des archäologischen Planes (§ 15
 hienach).
-3. Bergen von Funden, Erstellung einer Dokumentation über die
-Befunde, Auswertung der Funde und Befunde in einem Grabungsbericht, gegebenenfalls Publikation in geeigneter Form.
+3. Bergen von Funden, Erstellung einer Dokumentation über die Befunde, Auswertung der Funde und Befunde in einem Grabungsbericht, gegebenenfalls Publikation in geeigneter Form.
 4. Inventarisation archäologischer Funde und Fundkomplexe.
 5. Fachliche Bearbeitung im Verfahren auf Eintragung ins Denkmalverzeichnis zuhanden der Kommission für Bodenfunde; Überwachung der eingetragenen Denkmäler.
 6. Beratung von Privaten und Behörden sowie Öffentlichkeitsarbeit
 in Fragen, welche die archäologische Bodenforschung betreffen.
 7. Erstattung des Jahresberichtes zuhanden der Kommission für Bodenfunde und des Erziehungsdepartementes.
 
-5
-1. 5. 1998
+3)
 
-49
+§ 6 Ziff. 3 in der Fassung des RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007).
+
+5
+1. 5. 2007
+
+76
 
 497.110
 
@@ -356,9 +361,9 @@ schriftlich zu informieren. Die Basler Denkmalpflege ist zur Beratung
 des Bauherrn verpflichtet.
 
 7
-1. 5. 1998
+1. 5. 2007
 
-49
+76
 
 497.110
 
@@ -368,7 +373,7 @@ Denkmalschutz / Archäologische Forschung
 
 denkmäler
 Inventar
-§ 14.3) Die Basler Denkmalpflege erstellt ein Inventar der Denkmäler, welche nach ihrer Bewertung die Voraussetzungen gemäss § 5
+§ 14.4) Die Basler Denkmalpflege erstellt ein Inventar der Denkmäler, welche nach ihrer Bewertung die Voraussetzungen gemäss § 5
 Abs. 2 Ziff. 1–6 des Gesetzes erfüllen, jedoch nicht im Denkmalverzeichnis eingetragen sind. Diesem Inventar kommt keine Rechtswirkung zu; es dient lediglich der Information.
 2
 Das Inventar ist dem Vorsteher des Erziehungsdepartements zur Genehmigung vorzulegen und periodisch zu revidieren. Es ist bei der Basler Denkmalpflege und beim Bauinspektorat öffentlich aufzulegen. Soweit Objekte einer Landgemeinde betroffen sind, ist das Inventar ausserdem in der Gemeindekanzlei öffentlich aufzulegen. Die Aufnahme
@@ -389,7 +394,7 @@ Das Bauinspektorat überweist alle Baugesuche in diesen Gebieten
 dem Amt für Archäologische Bodenforschung. Dieses orientiert und
 berät den Eigentümer und die Bauleitung und überwacht erforderlichenfalls die Ausgrabungsarbeiten.
 
-3)
+4)
 
 8
 
@@ -401,9 +406,7 @@ Denkmalschutz: V
 497.110
 
 Vorsorgliche Massnahmen
-§ 16. Der Antrag auf eine vorsorgliche Massnahme ist vom Denkmalrat oder von der Kommission für Bodenfunde mit Begründung dem
-Erziehungsdepartement einzureichen. Bei Objekten, die auf Gemeindegebiet liegen, ist vorgängig die Stellungnahme des Gemeinderates
-einzuholen.
+§ 16. Der Antrag auf eine vorsorgliche Massnahme ist vom Denkmalrat oder von der Kommission für Bodenfunde mit Begründung dem Erziehungsdepartement einzureichen. Bei Objekten, die auf Gemeindegebiet liegen, ist vorgängig die Stellungnahme des Gemeinderates einzuholen.
 2
 Liegt Gefahr im Verzug, so kann der Antrag auch durch die Basler
 Denkmalpflege bzw. durch das Amt für Archäologische Bodenforschung direkt an das Erziehungsdepartement erfolgen.
@@ -440,9 +443,9 @@ Bei Meinungsverschiedenheiten über die Zuweisung entscheidet der
 Vorsteher des Erziehungsdepartements endgültig.
 
 9
-1. 5. 1998
+1. 5. 2007
 
-49
+76
 
 497.110
 
@@ -476,9 +479,9 @@ verbunden werden. Als Auflagen kommen unter anderem in Betracht,
 1. dass vor einer Veränderung am Denkmal eine schriftliche, in der
 Regel innert zwei Wochen zu erlassende Stellungnahme der Basler Denkmalpflege einzuholen ist;
 2. dass die gemäss Abs. 1 oder Abs. 2 ausgerichteten Beiträge zurückzuzahlen sind, wenn der Beitragszweck innert einer zu bestimmenden Frist vereitelt wird.
-Diese Auflagen sind als Dienstbarkeiten oder Pfandrechte zugunsten des Kantons im Grundbuch einzutragen.4)
+Diese Auflagen sind als Dienstbarkeiten oder Pfandrechte zugunsten des Kantons im Grundbuch einzutragen.5)
 
-4)
+5)
 
 § 21 Abs. 3 beigefügt durch RRB vom 28. 11. 1995 (wirksam seit 7. 12. 1995).
 
@@ -489,38 +492,47 @@ Denkmalschutz: V
 497.110
 
 Einreichung des Gesuches
-§ 22. Der Gesuchsteller hat das Subventionsgesuch beim Amt für
-Bausubventionen und Zivilschutzbau des Baudepartements einzureichen.
+§ 22.6) Der Gesuchsteller hat das Subventionsgesuch bei der Basler
+Denkmalpflege einzureichen.
 2
 Das Subventionsbegehren muss mindestens enthalten:
 1. Gesuch mit Angaben über die vorgesehenen Arbeiten;
 2. detaillierter Kostenvoranschlag mit Plänen und Situationsplan;
 3. Photos des Objektes im bestehenden Zustand;
 4. Angabe über Eigentumsverhältnisse und Bezeichnung des verantwortlichen Fachmannes.
-3
-Das Amt für Bausubventionen und Zivilschutzbau leitet das Subventionsgesuch an die Basler Denkmalpflege weiter.
 Behandlung des Gesuches
-§ 23. Die Basler Denkmalpflege prüft das Gesuch unter dem Gesichtspunkt der Erfordernisse der Denkmalpflege und der Erhaltung
+§ 23.7) Die Basler Denkmalpflege prüft das Gesuch unter dem Gesichtspunkt der Erfordernisse der Denkmalpflege und der Erhaltung
 der historisch oder künstlerisch wertvollen Substanz.
 2
-Nach dieser Prüfung nimmt das Amt für Bausubventionen und Zivilschutzbau in Zusammenarbeit mit der Basler Denkmalpflege die Bestimmung der subventionierbaren Arbeiten vor.
+Danach nimmt sie die Bestimmung der subventionierbaren Arbeiten
+vor.
 3
-Die Basler Denkmalpflege leitet das Gesuch mit der Stellungnahme
-des Amtes für Bausubventionen und Zivilschutzbau und mit den weiteren erforderlichen Unterlagen mit ihrer Stellungnahme an den Denkmalrat weiter.
+Die Basler Denkmalpflege leitet das Gesuch mit den erforderlichen
+Unterlagen und ihrer Empfehlung an den Denkmalrat weiter.
 Antrag an die Kommission für Denkmalsubventionen
-§ 24. Der Denkmalrat legt der Kommission für Denkmalsubventionen (§ 11 Abs. 2 des Gesetzes) seinen Antrag zur Beschlussfassung vor.
-Er legt diesem Antrag die Stellungnahme der Basler Denkmalpflege
-und des Amtes für Bausubventionen und Zivilschutzbau bei.
+§ 24.8) Der Denkmalrat legt der Kommission für Denkmalsubventionen (§ 11 Abs. 2 des Gesetzes) seinen Antrag zur Beschlussfassung vor.
+Er legt diesem Antrag die Empfehlung der Basler Denkmalpflege bei.
 2
 Vor der Festsetzung der Subvention durch die Kommission für Denkmalsubventionen darf nicht mit den Bauarbeiten begonnen werden.
 Überwachung der Arbeiten am subventionierten Objekt
-§ 25. Die Basler Denkmalpflege und das Amt für Bausubventionen
-und Zivilschutzbau überwachen die Arbeiten am subventionierten Objekt.
+§ 25.9) Die Basler Denkmalpflege überwacht die Arbeiten am subventionierten Objekt.
+
+6)
+
+§ 22: Abs. 1 in der Fassung des RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007);
+Abs. 3 aufgehoben durch denselben RRB vom 17. 4. 2007.
+§ 23 Abs. 2 und 3 in der Fassung des RRB vom 17. 4. 2007 (wirksam seit 22. 4.
+2007).
+8)
+§ 24 Abs. 1 in der Fassung des RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007).
+9)
+§ 25 in der Fassung des RRB vom 17. 4. 2007 (wirksam seit 22. 4. 2007).
+7)
 
 11
-1. 5. 1998
+1. 5. 2007
 
-49
+76
 
 497.110
 
@@ -554,8 +566,7 @@ im Einzelfall den kantonalen Beitrag auf Antrag des Erziehungsdepartements fest.
 
 V. Rekursberechtigte Organisationen
 Anmeldung und Verfahren
-§ 28. Private Organisationen, welche in die Liste der rekursberechtigten Organisationen (Anhang dieser Verordnung) aufgenommen
-werden wollen, haben in einem Gesuch an den Regierungsrat nachzuweisen, dass sie die gesetzlichen Voraussetzungen erfüllen.
+§ 28. Private Organisationen, welche in die Liste der rekursberechtigten Organisationen (Anhang dieser Verordnung) aufgenommen werden wollen, haben in einem Gesuch an den Regierungsrat nachzuweisen, dass sie die gesetzlichen Voraussetzungen erfüllen.
 
 12
 
@@ -567,23 +578,23 @@ VI. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 § 29. Die Verordnung betreffend die Ablieferung von anthropologischen und archäologischen Funden vom 15. Februar 1946 wird aufgehoben.
 Änderung bisherigen Rechts
-§ 30.5)
-§ 31.6)
+§ 30.10)
+§ 31.11)
 Inkrafttreten
-§ 32. Die Verordnung ist zu publizieren; sie wird sofort wirksam.7)
+§ 32. Die Verordnung ist zu publizieren; sie wird sofort wirksam.12)
 
-5)
+10)
 
 § 30 (Änderung der O für das Stadt- und Münstermuseum) wird hier nicht abgedruckt.
+11)
 § 31 (Änderung der Bauverordnung) wird hier nicht abgedruckt.
-7)
+12)
 Wirksam seit 29. 4. 1982.
-6)
 
 13
-1. 5. 1998
+1. 5. 2007
 
-49
+76
 
 497.110
 
@@ -594,15 +605,15 @@ der Verordnung zum Gesetz über den Denkmalschutz:
 Liste der rekursberechtigten Organisationen
 Vom 13. Juli 1982
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 29 Abs. 2
-des Gesetzes über den Denkmalschutz vom 20. März 19808), nimmt folgende Organisationen in die Liste der rekursberechtigten Organisationen auf:
+des Gesetzes über den Denkmalschutz vom 20. März 198013), nimmt folgende Organisationen in die Liste der rekursberechtigten Organisationen auf:
 – Stiftung für das Basler Stadtbild
 – Basler Heimatschutz
-– Freiwillige Basler Denkmalpflege9)
+– Freiwillige Basler Denkmalpflege14)
 
-8)
-9)
+13)
+14)
+
+14
 
 SG 497.100.
 RRB vom 26. 4. 1983 (wirksam seit 1. 5. 1983).
-
-14
