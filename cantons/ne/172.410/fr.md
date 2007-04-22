@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.410"
 title: "Règlement d'application de la loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59144/fr"
+version: "2007-04-23"
+source: "https://www.lexfind.ch/tolv/59145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11193"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'application
 de la loi sur le fonds d'aide aux communes (RALFAC)
 
 Etat au
-24 mai 2006
+23 avril 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le fonds d'aide aux communes (LFAC), du 3 décembre 20011);
@@ -144,6 +144,9 @@ Demande et
 formes de l'aide
 
 Art. 12
+
+2
+
 2
 
 1
@@ -152,8 +155,6 @@ Les articles 5 à 7 du présent règlement s'appliquent par analogie.
 
 L'aide est accordée en principe sous forme d'un subside, le prêt sans intérêt
 intervenant à titre complémentaire.
-
-2
 
 172.410
 IV. Aides d'encouragement
@@ -252,8 +253,8 @@ pour le calcul du ou des subsides complémentaires.
 Convention de
 fusion
 
-Art. 20 Les communes qui envisagent une fusion adoptent une convention de
-fusion qui comprend au moins les indications suivantes:
+Art. 204) 1Les communes qui envisagent une fusion adoptent une convention
+de fusion qui comprend au moins les indications suivantes:
 a) noms des anciennes communes et nom de la commune fusionnée;
 b) date de la fusion;
 c) composition et mode d'élection des autorités de la commune fusionnée;
@@ -264,7 +265,12 @@ entités extracommunales (syndicats intercommunaux, sociétés anonymes,
 etc.);
 g) acquisition du droit de cité de la commune fusionnée par les citoyens des
 anciennes communes.
+2
 
+Les communes désireuses de bénéficier des clauses suivantes doivent les
+faire figurer dans la convention de fusion:
+a) garantie d'un siège au Conseil général;
+b) avancement ou retardement de la date de l'élection générale.
 Procédure de
 fusion
 
@@ -299,24 +305,22 @@ subside
 Art. 22 Le subside d'aide à la fusion est versé dans l'année qui suit l'entrée
 en vigueur de la fusion.
 
+4)
+
+4
+
+Teneur selon A du 23 avril 2007 (FO 2007 N° 30)
+
+172.410
 V. Dispositions finales
 Abrogation
 
 Art. 23 Sont abrogés:
 – le règlement d'exécution de la loi concernant la création et l'utilisation du
 fonds de compensation destiné à venir en aide aux communes dont la
-situation financière est difficile, du 8 février 19524),
-– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 20025).
+situation financière est difficile, du 8 février 19525),
+– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 20026).
 
-4)
-5)
-
-4
-
-RLN II 354
-Non publié
-
-172.410
 Exécution
 
 Art. 24 Le département est chargé de l'application du présent règlement.
@@ -333,5 +337,11 @@ Le présent règlement entre en vigueur immédiatement.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+5)
+6)
+
+RLN II 354
+Non publié
 
 5
