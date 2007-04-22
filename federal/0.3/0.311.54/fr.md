@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2006-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20061126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20061126-fr-pdf-a.pdf"
+version: "2007-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 27 décembre 2006)
+(Etat le 24 juin 2007)
 
 Art. 1
 
@@ -71,7 +71,7 @@ tribunal ou d’une autre autorité compétente;
 
 RO 2006 5861; FF 2005 6269
 1
-Art. 1 al. 1 let. a de l'AF du 23 juin 2006 (RO 2006 5859).
+Art. 1 al. 1 let. a de l’AF du 23 juin 2006 (RO 2006 5859).
 
 1
 
@@ -1703,7 +1703,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 10 novembre 2006
+Champ d’application le 24 juin 20072
 Etats parties
 
 Ratification
@@ -1718,7 +1718,7 @@ Algérie*
 Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite*
-Argentine
+Argentine*
 Arménie
 Australie
 Autriche
@@ -1750,9 +1750,6 @@ Comores
 Congo (Kinshasa)
 Costa Rica
 Croatie
-Danemarka
-Djibouti
-Egypte
 
 24 septembre
 20 février
@@ -1895,40 +1892,33 @@ Egypte
 28 octobre
 24 juillet
 24 janvier
-30 septembre
-20 avril
-5 mars
 
 2004
 2003 A
 2005 A
 2003
 2003
-2003
-2005 A
-2004
 
 20 juin
 25 octobre
 27 novembre
 29 septembre
 29 septembre
-30 octobre
-20 mai
-4 avril
 
 2004
 2003
 2005
 2003
 2003
-2003
-2005
-2004
+
+2
 
 32
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.311.54
 
@@ -1941,12 +1931,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Cuba*
+Danemarka
+Djibouti
+Egypte
 El Salvador*
+Emirats arabes unis
 Equateur*
 Espagne
 Estonie
 Etats-Unis*
-Finlande*
+Finlande
 France
 Gabon
 Gambie
@@ -1957,6 +1952,8 @@ Guinée
 Guinée équatoriale
 Guyana
 Honduras
+Hongrie
+Israël*
 Italie
 Jamaïque
 Kenya
@@ -1977,15 +1974,13 @@ Malawi
 Mali
 Malte
 Maroc
-Maurice*
-Mauritanie
-Mexique
-Micronésie*
-Moldova*
-Monaco
-Monténégro
 
+9 février
+30 septembre
+20 avril
+5 mars
 18 mars
+7 mai
 17 septembre
 1er mars
 10 février
@@ -2001,6 +1996,8 @@ Monténégro
 7 février
 14 septembre
 2 décembre
+22 décembre
+27 décembre
 2 août
 29 septembre
 16 juin
@@ -2021,17 +2018,15 @@ Monténégro
 12 avril
 24 septembre
 19 septembre
-21 avril
-22 juillet
-4 mars
-24 mai
-16 septembre
-5 juin
-23 octobre
 
 Entrée en vigueur
 
+2007
+2003
+2005 A
 2004
+2004
+2007
 2002
 2002
 2003
@@ -2047,6 +2042,8 @@ Entrée en vigueur
 2003
 2004 A
 2003
+2006
+2006
 2006
 2003
 2004 A
@@ -2067,15 +2064,13 @@ Entrée en vigueur
 2002
 2003
 2002
-2003
-2005 A
-2003
-2004 A
-2005
-2001
-2006 S
 
+11 mars
+30 octobre
+20 mai
+4 avril
 17 avril
+6 juin
 29 septembre
 29 septembre
 29 septembre
@@ -2091,6 +2086,8 @@ Entrée en vigueur
 29 septembre
 14 octobre
 1er janvier
+21 janvier
+26 janvier
 1er septembre
 29 octobre
 16 juillet
@@ -2111,15 +2108,13 @@ Entrée en vigueur
 29 septembre
 24 octobre
 29 septembre
-29 septembre
-21 août
-29 septembre
-23 juin
-16 octobre
-29 septembre
-3 juin
 
+2007
+2003
+2005
 2004
+2004
+2007
 2003
 2003
 2003
@@ -2135,6 +2130,8 @@ Entrée en vigueur
 2003
 2004
 2004
+2007
+2007
 2006
 2003
 2004
@@ -2155,13 +2152,6 @@ Entrée en vigueur
 2003
 2003
 2003
-2003
-2005
-2003
-2004
-2005
-2003
-2006
 
 33
 
@@ -2176,6 +2166,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Maurice
+Mauritanie
+Mexique
+Micronésie*
+Moldova*
+Monaco
+Monténégro
 Mozambique
 Myanmar*
 Namibie
@@ -2191,6 +2188,7 @@ Ouzbékistan*
 Panama*
 Paraguay
 Pays-Basc
+Aruba
 Pérou
 Philippines
 Pologne
@@ -2199,6 +2197,7 @@ République centrafricaine
 République dominicaine
 Roumanie
 Royaume-Uni
+Iles Falkland
 Russie*
 Rwanda
 Saint-Kitts-et-Nevis
@@ -2210,16 +2209,14 @@ Slovaquie*
 Slovénie
 Soudan
 Sri Lanka
-Suède
-Suisse
-Tadjikistan
-Tanzanie
-Togo
-Tunisie*
-Turkménistan
-Turquie
-Ukraine*
 
+21 avril
+22 juillet
+4 mars
+24 mai
+16 septembre
+5 juin
+23 octobre
 20 septembre
 30 mars
 16 août
@@ -2235,6 +2232,7 @@ Ukraine*
 18 août
 22 septembre
 26 mai
+18 janvier
 23 janvier
 28 mai
 12 novembre
@@ -2243,6 +2241,7 @@ Ukraine*
 26 octobre
 4 décembre
 9 février
+11 janvier
 26 mai
 26 septembre
 21 mai
@@ -2254,20 +2253,18 @@ Ukraine*
 21 mai
 10 décembre
 22 septembre
-30 avril
-27 octobre
-8 juillet
-24 mai
-2 juillet
-19 juin
-28 mars
-25 mars
-21 mai
 
 34
 
 Entrée en vigueur
 
+2003
+2005 A
+2003
+2004 A
+2005
+2001
+2006 S
 2006
 2004 A
 2002
@@ -2283,6 +2280,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2007
 2002
 2002
 2001
@@ -2291,6 +2289,7 @@ Entrée en vigueur
 2006
 2002
 2006
+2007
 2004
 2003
 2004
@@ -2302,16 +2301,14 @@ Entrée en vigueur
 2004
 2004
 2006
-2004
-2006
-2002
-2006
-2004
-2003
-2005 A
-2003
-2004
 
+29 septembre
+21 août
+29 septembre
+23 juin
+16 octobre
+29 septembre
+3 juin
 20 octobre
 29 avril
 29 septembre
@@ -2327,6 +2324,7 @@ Entrée en vigueur
 17 septembre
 22 octobre
 25 juin
+18 janvier
 29 septembre
 29 septembre
 29 septembre
@@ -2335,6 +2333,7 @@ Entrée en vigueur
 25 novembre
 29 septembre
 11 mars
+11 janvier
 25 juin
 26 octobre
 20 juin
@@ -2346,16 +2345,14 @@ Entrée en vigueur
 20 juin
 9 janvier
 22 octobre
-30 mai
-26 novembre
-29 septembre
-23 juin
-1er août
-29 septembre
-27 avril
-29 septembre
-20 juin
 
+2003
+2005
+2003
+2004
+2005
+2003
+2006
 2006
 2004
 2003
@@ -2371,6 +2368,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2007
 2003
 2003
 2003
@@ -2379,6 +2377,7 @@ Entrée en vigueur
 2006
 2003
 2006
+2007
 2004
 2003
 2004
@@ -2390,15 +2389,6 @@ Entrée en vigueur
 2004
 2005
 2006
-2004
-2006
-2003
-2006
-2004
-2003
-2005
-2003
-2004
 
 0.311.54
 
@@ -2411,11 +2401,31 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suède
+Suisse
+Suriname
+Tadjikistan
+Tanzanie
+Togo
+Tunisie*
+Turkménistan
+Turquie
+Ukraine*
 Uruguay
 Vanuatu
 Venezuela*
 Zambie
 
+30 avril
+27 octobre
+25 mai
+8 juillet
+24 mai
+2 juillet
+19 juin
+28 mars
+25 mars
+21 mai
 4 mars
 4 janvier
 13 mai
@@ -2429,16 +2439,46 @@ c
 
 Entrée en vigueur
 
+2004
+2006
+2007 A
+2002
+2006
+2004
+2003
+2005 A
+2003
+2004
 2005
 2006 A
 2002
 2005 A
 
+30 mai
+26 novembre
+24 juin
+29 septembre
+23 juin
+1er août
+29 septembre
+27 avril
+29 septembre
+20 juin
 3 avril
 3 février
 29 septembre
 24 mai
 
+2004
+2006
+2007
+2003
+2006
+2004
+2003
+2005
+2003
+2004
 2005
 2006
 2003

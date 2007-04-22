@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2006-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20061126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20061126-de-pdf-a.pdf"
+version: "2007-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 Für die Schweiz in Kraft getreten am 26. November 2006
 
-(Stand am 27. Dezember 2006)
+(Stand am 24. Juni 2007)
 
 Art. 1
 
@@ -1738,7 +1738,7 @@ Grenzüberschreitende organisierte Kriminalität - Übereink.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 10. November 2006
+Geltungsbereich am 24. Juni 200712
 Vertragsstaaten
 
 Ratifikation
@@ -1754,7 +1754,7 @@ Albanien
 Algerien*
 Antigua und Barbuda
 Äquatorialguinea
-Argentinien
+Argentinien*
 Armenien
 Aserbaidschan*
 Australien
@@ -1783,13 +1783,10 @@ El Salvador*
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
-Finnland*
+Finnland
 Frankreich
 Gabun
 Gambia
-Georgien
-Grenada
-Guatemala
 
 24. September 2003
 5. März
@@ -1903,10 +1900,6 @@ Guatemala
 15. Dezember 2004 B
 5. Mai
 2003
-5. September 2006
-21. Mai
-2004 B
-25. September 2003
 
 20. Juni
 2004
@@ -1916,14 +1909,13 @@ Guatemala
 14. Januar
 2005
 29. September 2003
-5. Oktober
-2006
-20. Juni
-2004
-25. Oktober
-2003
+
+12
 
 34
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.311.54
 
@@ -1938,9 +1930,13 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Georgien
+Grenada
+Guatemala
 Guinea
 Guyana
 Honduras
+Israel*
 Italien
 Jamaika
 Kambodscha
@@ -1954,6 +1950,7 @@ Kolumbien*
 Komoren
 Kongo (Kinshasa)
 Kroatien
+Kuba*
 Kuwait
 Laos*
 Lesotho
@@ -1969,22 +1966,22 @@ Mali
 Malta
 Marokko
 Mauretanien
-Mauritius*
+Mauritius
 Mazedonien*
 Mexiko
 Mikronesien*
 Moldau*
 Monaco
 Montenegro
-Mosambik
-Myanmar*
-Namibia
-Neuseelandb
-Cook-Inseln
 
+5. September 2006
+21. Mai
+2004 B
+25. September 2003
 9. November 2004 B
 14. September 2004 B
 2. Dezember 2003
+27. Dezember 2006
 2. August
 2006
 29. September 2003
@@ -2007,6 +2004,8 @@ Cook-Inseln
 2005 B
 24. Januar
 2003
+9. Februar
+2007
 12. Mai
 2006
 26. September 2003 B
@@ -2042,21 +2041,20 @@ Cook-Inseln
 2001
 23. Oktober
 2006 N
-20. September 2006
-30. März
-2004 B
-16. August
-2002
-19. Juli
-2002
-4. März
-2004 B
 
+5. Oktober
+2006
+20. Juni
+2004
+25. Oktober
+2003
 9. Dezember 2004
 14. Oktober
 2004
 1. Januar
 2004
+26. Januar
+2007
 1. September 2006
 29. Oktober
 2003
@@ -2077,6 +2075,8 @@ Cook-Inseln
 2003
 27. November 2005
 29. September 2003
+11. März
+2007
 11. Juni
 2006
 26. Oktober
@@ -2113,14 +2113,6 @@ Cook-Inseln
 29. September 2003
 3. Juni
 2006
-20. Oktober
-2006
-29. April
-2004
-29. September 2003
-29. September 2003
-3. April
-2004
 
 35
 
@@ -2137,8 +2129,14 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Mosambik
+Myanmar*
+Namibia
+Neuseelandb
+Cook-Inseln
 Nicaragua
 Niederlandec
+Aruba
 Niger
 Nigeria
 Norwegen
@@ -2168,22 +2166,27 @@ Sri Lanka
 St. Kitts und Nevis
 Südafrika*
 Sudan
+Suriname
 Tadschikistan
 Tansania
 Togo
 Tunesien*
 Türkei
-Turkmenistan
-Uganda
-Ukraine*
-Uruguay
-Usbekistan*
-Vanuatu
-Venezuela*
 
+20. September 2006
+30. März
+2004 B
+16. August
+2002
+19. Juli
+2002
+4. März
+2004 B
 9. September 2002
 26. Mai
 2004
+18. Januar
+2007
 30. September 2004
 28. Juni
 2001
@@ -2231,6 +2234,8 @@ Venezuela*
 20. Februar
 2004
 10. Dezember 2004
+25. Mai
+2007 B
 8. Juli
 2002
 24. Mai
@@ -2241,23 +2246,20 @@ Venezuela*
 2003
 25. März
 2003
-28. März
-2005 B
-9. März
-2005
-21. Mai
-2004
-4. März
-2005
-9. Dezember 2003
-4. Januar
-2006 B
-13. Mai
-2002
 
+20. Oktober
+2006
+29. April
+2004
+29. September 2003
+29. September 2003
+3. April
+2004
 29. September 2003
 25. Juni
 2004
+18. Januar
+2007
 30. Oktober
 2004
 29. September 2003
@@ -2305,25 +2307,14 @@ Venezuela*
 2004
 9. Januar
 2005
+24. Juni
+2007
 29. September 2003
 23. Juni
 2006
 1. August
 2004
 29. September 2003
-29. September 2003
-27. April
-2005
-8. April
-2005
-20. Juni
-2004
-3. April
-2005
-8. Januar
-2004
-3. Februar
-2006
 29. September 2003
 
 36
@@ -2341,21 +2332,68 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Turkmenistan
+Uganda
+Ukraine*
+Ungarn
+Uruguay
+Usbekistan*
+Vanuatu
+Venezuela*
+Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich
+Falklandinseln
 Zentralafrikanische Republik
 Zypern
 
+28. März
+2005 B
+9. März
+2005
+21. Mai
+2004
+22. Dezember 2006
+4. März
+2005
+9. Dezember 2003
+4. Januar
+2006 B
+13. Mai
+2002
+7. Mai
+2007
 3. November 2005
 9. Februar
 2006
+11. Januar
+2007
 14. September 2004 B
 22. April
 2003
 
+27. April
+2005
+8. April
+2005
+20. Juni
+2004
+21. Januar
+2007
+3. April
+2005
+8. Januar
+2004
+3. Februar
+2006
+29. September 2003
+6. Juni
+2007
 3. Dezember 2005
 11. März
 2006
+11. Januar
+2007
 14. Oktober
 2004
 29. September 2003
