@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Convention du 18 septembre 1997 sur l'interdiction de l'emploi, du stockage, de la production et du transfert des mines antipersonnel et sur leur destruction"
 lang: "fr"
-version: "2005-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20050913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20050913-fr-pdf-a.pdf"
+version: "2007-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20070423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20070423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19981
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entrée en vigueur pour la Suisse le 1er mars 1999
 
-(Etat le 25 octobre 2005)
+(Etat le 23 avril 2007)
 
 Préambule
 Les Etats parties,
@@ -713,7 +713,7 @@ et du transfert des mines antipersonnel et sur leur destruction - Conv.
 
 0.515.092
 
-Champ d'application le 13 septembre 2005
+Champ d’application le 23 avril 20073
 Etats parties
 
 Ratification
@@ -742,6 +742,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
@@ -756,9 +757,7 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Côte d'Ivoire
-Croatie
-Danemark
+Côte d’Ivoire
 
 11 septembre
 26 juin
@@ -783,6 +782,7 @@ Danemark
 8 septembre
 1er mars
 30 avril
+24 avril
 4 septembre
 16 septembre
 22 octobre
@@ -798,8 +798,8 @@ Danemark
 2 mai
 17 mars
 30 juin
-20 mai
-8 juin
+
+3
 
 Entrée en vigueur
 
@@ -826,6 +826,7 @@ Entrée en vigueur
 1998
 2000
 1999
+2006
 1998
 1998
 2003
@@ -841,8 +842,6 @@ Entrée en vigueur
 2002 A
 1999
 2000
-1998
-1998
 
 1er mars
 2003
@@ -887,6 +886,8 @@ Entrée en vigueur
 1999
 1er septembre 2000
 1er octobre 1999
+1er octobre
+2006
 1er mars
 1999
 1er mars
@@ -906,16 +907,15 @@ Entrée en vigueur
 2003
 1er mars
 2001
-1er mars
 2003
+1er mars
 1er novembre 2001
 1er novembre 2002
 1er septembre 1999
 1er décembre 2000
-1er mars
-1999
-1er mars
-1999
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 15
 
@@ -928,6 +928,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Croatie
+Danemark
 Djibouti
 Dominique
 El Salvador
@@ -948,8 +950,11 @@ Guinée
 Guinée équatoriale
 Guinée-Bissau
 Guyana
+Haïti
 Honduras
 Hongrie*
+Iles Cook
+Indonésie
 Irlande
 Islande
 Italie
@@ -968,10 +973,9 @@ Macédoine
 Madagascar
 Malaisie
 Malawi
-Maldives
-Mali
-Malte
 
+20 mai
+8 juin
 18 mai
 26 mars
 27 janvier
@@ -992,8 +996,11 @@ Malte
 16 septembre
 22 mai
 5 août
+15 février
 24 septembre
 6 avril
+15 mars
+16 février
 3 décembre
 5 mai
 23 avril
@@ -1012,14 +1019,13 @@ Malte
 16 septembre
 22 avril
 13 août
-7 septembre
-2 juin
-7 mai
 
 16
 
 Entrée en vigueur
 
+1998
+1998
 1998
 1999
 1999
@@ -1040,8 +1046,11 @@ Entrée en vigueur
 1998 A
 2001
 2003
+2006
 1998
 1998
+2006
+2007
 1997
 1999
 1999
@@ -1060,50 +1069,56 @@ Entrée en vigueur
 1999
 1999
 1998
-2000
-1998
-2001
 
 1er mars
 1999
+1999
+1er mars
+1er mars
+1999
 1er septembre 1999
-1er juillet
 1999
+1er juillet
 1er octobre 1999
-2002
 1er février
+2002
+1999
 1er juillet
-1999
 1er novembre 2004
-2005
 1er juin
+2005
+1999
+1er mars
 1er mars
 1999
 1er mars
-1999
 2001
-1er mars
-1er mars
 2003
+1er mars
 1er décembre 2000
 1er mars
 2004
-1er mars
 1999
+1er mars
 1er septembre 1999
-1999
 1er avril
-1er mars
 1999
+1999
+1er mars
 1er novembre 2001
-2004
 1er février
+2004
+2006
+1er août
 1er mars
 1999
 1er mars
 1999
-1999
+1er septembre 2006
+1er août
+2007
 1er mars
+1999
 1er novembre 1999
 1er octobre 1999
 1er mars
@@ -1120,24 +1135,19 @@ Entrée en vigueur
 1999
 1er janvier
 2006
-1er juin
 2000
+1er juin
 1er avril
 2000
 1er novembre 2003
 1er décembre 1999
 1er mars
 1999
-2000
 1er mars
+2000
 1er octobre 1999
 1er mars
 1999
-1er mars
-2001
-1er mars
-1999
-1er novembre 2001
 
 Interdiction de l'emploi, du stockage, de la production,
 et du transfert des mines antipersonnel et sur leur destruction - Conv.
@@ -1147,6 +1157,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Maldives
+7 septembre
+Mali
+2 juin
+Malte
+7 mai
 Maurice*
 3 décembre
 Mauritanie
@@ -1157,6 +1173,8 @@ Moldova
 8 septembre
 Monaco
 17 novembre
+Monténégro*
+23 octobre
 Mozambique
 25 août
 Namibie
@@ -1173,8 +1191,8 @@ Nioué
 15 avril
 Norvège
 9 juillet
-27 janvier
 Nouvelle-Zélande*
+27 janvier
 Ouganda
 25 février
 Panama
@@ -1183,8 +1201,8 @@ Papouasie-Nouvelle-Guinée
 28 juin
 Paraguay
 13 novembre
-Pays-Bas
 12 avril
+Pays-Basa
 Pérou
 17 juin
 Philippines
@@ -1210,8 +1228,8 @@ Anguilla
 Bermudes
 4 décembre
 Géorgie du Sud et Iles Sandwich
-du Sud
 4 décembre
+du Sud
 Guernesey
 3 avril
 Ile de Man
@@ -1221,20 +1239,21 @@ Iles Cayman
 Iles Falkland et dépendances
 (Géorgie du Sud et îles Sandwich du Sud)
 4 décembre
-Iles Pitcairn (Ducie, Oeno, Henderson et Pitcairn)
-4 décembre
-Iles Turques et Caïques
-4 décembre
+Iles Pitcairn (Ducie, Oeno, Hen- 4 décembre
 
 0.515.092
 
 Entrée en vigueur
 
+2000
+1998
+2001
 1997
 2000
 1998
 2000
 1998
+2006 S
 1998
 1998
 2000 A
@@ -1263,6 +1282,11 @@ Entrée en vigueur
 2001
 
 1er mars
+2001
+1999
+1er mars
+1er novembre 2001
+1er mars
 1999
 2001
 1er janvier
@@ -1272,39 +1296,41 @@ Entrée en vigueur
 2001
 1999
 1er mai
+3 juin
+2006
 1er mars
 1999
-1er mars
 1999
-2001
+1er mars
 1er février
+2001
 1er mai
 1999
 1er septembre 1999
+1er mars
 2002
 1er mars
-1er mars
+1999
 1999
 1er mars
-1999
 1er juillet
 1999
 1er août
 1999
-1er avril
 1999
+1er avril
 1er décembre 2004
 1er mai
 1999
 1er octobre 1999
-1999
 1er mars
+1999
 1er août
 2000
 1er août
 1999
-1999
 1er avril
+1999
 1er mai
 2003
 1er décembre 2000
@@ -1334,12 +1360,6 @@ Entrée en vigueur
 2001
 
 2001
-
-4 décembre
-
-2001
-
-2001
 2001
 
 4 décembre
@@ -1347,128 +1367,117 @@ Entrée en vigueur
 
 2001
 2001
-
 17
 
 0.515.092
 
 Etats parties
 
+derson et Pitcairn)
+Iles Turques et Caïques
+
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Ratification
 Adhésion (A)
 
-Iles Vierges britanniques
-4 décembre 2001
-Jersey
-3 avril
-2002
-Montserrat
-4 décembre 2001
-Sainte-Hélène et dépendances (Ascension et Tristan da
-Cunha)
-4 décembre 2001
-Territoire antarctique britannique 4 décembre 2001
-Territoire britannique de l'Océan
-Indien
-4 décembre 2001
-Rwanda
-8 juin
-2000
-Sainte-Lucie
-13 avril
-1999
-Saint-Kitts-et-Nevis
-2 décembre 1998
-Saint-Marin
-18 mars
-1998
-Saint-Siège
-17 février
-1998
-Saint-Vincent-et-les Grenadines
-1er août
-2001
-Salomon, Iles
-26 janvier
-1999
-Samoa
-23 juillet
-1998
-Sao Tomé-et-Principe
-31 mars
-2003
-Sénégal
-24 septembre 1998
-18 septembre 2003 A
-Serbie-et-Monténégro*
-Seychelles
-2 juin
-2000
-Sierra Leone
-25 avril
-2001
-Slovaquie
-25 février
-1999
-Slovénie
-27 octobre
-1998
-Soudan
-13 octobre
-2003
-Suède*
-30 novembre 1998
-Suisse*
-24 mars
-1998
-Suriname
-23 mai
-2002
-Swaziland
-22 décembre 1998
-Tadjikistan
-12 octobre
-1999 A
-Tanzanie
-13 novembre 2000
-Tchad
-6 mai
-1999
-Thaïlande
-27 novembre 1998
-Timor-Leste
-7 mai
-2003 A
-Togo
-9 mars
-2000
-Trinité-et-Tobago
-27 avril
-1998
-Tunisie
-9 juillet
-1999
-Turkménistan
-19 janvier
-1998
-Turquie
-25 septembre 2003 A
-Uruguay
-7 juin
-2001
-Venezuela
-14 avril
-1999
-Yémen
-1er septembre 1998
-
-18
-
 Entrée en vigueur
 
 4 décembre
+
+2001
+
+4 décembre
+
+2001
+
+Iles Vierges britanniques
+4 décembre
+Jersey
+3 avril
+Montserrat
+4 décembre
+Sainte-Hélène et dépendances (Ascension et Tristan da
+Cunha)
+4 décembre
+Territoire antarctique britannique 4 décembre
+Territoire britannique de l’Océan
+Indien
+4 décembre
+Rwanda
+8 juin
+Sainte-Lucie
+13 avril
+Saint-Kitts-et-Nevis
+2 décembre
+Saint-Marin
+18 mars
+Saint-Siège
+17 février
+Saint-Vincent-et-les Grenadines
+1er août
+Salomon, Iles
+26 janvier
+Samoa
+23 juillet
+Sao Tomé-et-Principe
+31 mars
+Sénégal
+24 septembre
+18 septembre
+Serbie*
+Seychelles
+2 juin
+Sierra Leone
+25 avril
+Slovaquie
+25 février
+Slovénie
+27 octobre
+Soudan
+13 octobre
+Suède*
+30 novembre
+Suisse*
+24 mars
+Suriname
+23 mai
+Swaziland
+22 décembre
+Tadjikistan
+12 octobre
+Tanzanie
+13 novembre
+Tchad
+6 mai
+Thaïlande
+27 novembre
+Timor-Leste
+7 mai
+Togo
+9 mars
+Trinité-et-Tobago
+27 avril
+Tunisie
+9 juillet
+Turkménistan
+19 janvier
+Turquie
+25 septembre
+Ukraine
+27 décembre
+Uruguay
+7 juin
+Vanuatu
+16
+14 septembre
+avril
+
+2001
+2002
+2001
+
+4 décembre
 3 avril
 4 décembre
 
@@ -1476,11 +1485,50 @@ Entrée en vigueur
 2002
 2001
 
+2001
+2001
+
 4 décembre
 4 décembre
 
 2001
 2001
+
+2001
+2000
+1999
+1998
+1998
+1998
+2001
+1999
+1998
+2003
+1998
+2003 A
+2000
+2001
+1999
+1998
+2003
+1998
+1998
+2002
+1998
+1999 A
+2000
+1999
+1998
+2003 A
+2000
+1998
+1999
+1998
+2003 A
+2005
+2001
+2005
+1999
 
 4 décembre 2001
 1er décembre 2000
@@ -1504,8 +1552,8 @@ Entrée en vigueur
 2004
 1er décembre 2000
 1er octobre 2001
-1999
 1er août
+1999
 1er avril
 1999
 1er avril
@@ -1530,14 +1578,19 @@ Entrée en vigueur
 1999
 1er janvier
 2000
-1999
 1er mars
+1999
 1er mars
 2004
+1er juin
+2006
 1er décembre 2001
-1er octobre 1999
-1er mars
-1999
+1er
+1ermars
+octobre 1999
+2006
+
+18
 
 0.515.092
 
@@ -1549,18 +1602,22 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Venezuela
+Yémen
+
+1er septembre 1998
+
+1er mars
+
+1999
+
 Zambie
 Zimbabwe
 
 23 février
 18 juin
-
-*
-
-Entrée en vigueur
-
-2001
-1998
 
 1er août
 1er mars
@@ -1568,17 +1625,22 @@ Entrée en vigueur
 2001
 1999
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de la déclaration de la Suisse, ne sont pas publiées
-au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+2001
+1998
 
-Déclaration de la Suisse relative à l’art. 183
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
+Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des
+Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
+a Pour le Royaume en Europe.
+*
+
+Déclaration de la Suisse relative à l’art. 184
 La Suisse appliquera provisoirement l’art. 1, par. 1, de la Convention jusqu’à
 l’entrée en vigueur de cette dernière.
 
-3
+4
 
 Art. 1 al. 1 de l’AF du 4 mars 1998 (RO 2003 3132).
 
