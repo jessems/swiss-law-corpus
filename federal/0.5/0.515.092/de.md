@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Übereinkommen vom 18. September 1997 über das Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von Anti-Personenminen und über deren Vernichtung"
 lang: "de"
-version: "2005-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20050913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20050913-de-pdf-a.pdf"
+version: "2007-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20070423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20070423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 19982
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 1. März 1999
 
-(Stand am 25. Oktober 2005)
+(Stand am 23. April 2007)
 
 Präambel
 Die Vertragsstaaten,
@@ -99,7 +99,7 @@ Anti-Personenminen einzusetzen;
 
 b)
 
-Anti-Personenminen zu entwickeln, herzustellen, auf andere Weise zu erwerben, zu lagern, zurückzubehalten oder an irgend jemanden unmittelbar
+Anti-Personenminen zu entwickeln, herzustellen, auf andere Weise zu erwerben, zu lagern, zurückzubehalten oder an irgendjemanden unmittelbar
 oder mittelbar weiterzugeben;
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
@@ -109,7 +109,7 @@ c)
 
 0.515.092
 
-irgend jemanden in irgendeiner Weise zu unterstützen, zu ermutigen oder zu
+irgendjemanden in irgendeiner Weise zu unterstützen, zu ermutigen oder zu
 veranlassen, Tätigkeiten vorzunehmen, die einem Vertragsstaat aufgrund
 dieses Übereinkommens verboten sind.
 
@@ -188,7 +188,8 @@ Angaben über die Dauer der vorgeschlagenen Fristverlängerung;
 
 b)
 
-eine ausführliche Begründung für die vorgeschlagene Fristverlängerung, einschliesslich:
+eine ausführliche Begründung für die vorgeschlagene Fristverlängerung,
+einschliesslich:
 i) Angaben über die Vorbereitung und den Stand der im Rahmen innerstaatlicher Minenräumprogramme vorgenommenen Arbeiten;
 ii) Angaben über die dem Vertragsstaat für die Vernichtung aller AntiPersonenminen zur Verfügung stehenden finanziellen und technischen
 Mittel und
@@ -422,7 +423,9 @@ um die Mission zur Tatsachenermittlung ersucht haben oder von ihr unmittelbar
 betroffen sind, dürfen nicht in die Mission berufen werden. Die Mitglieder der
 Mission zur Tatsachenermittlung geniessen die nach Artikel VI des Übereinkommens vom 13. Februar 1946 über die Vorrechte und Immunitäten der Vereinten
 Nationen vorgesehenen Vorrechte und Immunitäten.
-11. Die Mitglieder der Mission zur Tatsachenermittlung treffen nach einer Vorankündigung von mindestens 72 Stunden bei der frühesten Gelegenheit im Hoheitsgebiet des ersuchten Vertragsstaats ein. Der ersuchte Vertragsstaat trifft die erforderlichen Verwaltungsmassnahmen für den Empfang, die Beförderung und die Unterbringung der Mission; solange sich die Mission in einem Gebiet unter seiner Kontrolle aufhält, ist er in grösstmöglichem Umfang für ihre Sicherheit verantwortlich.
+11. Die Mitglieder der Mission zur Tatsachenermittlung treffen nach einer Vorankündigung von mindestens 72 Stunden bei der frühesten Gelegenheit im Hoheitsgebiet des ersuchten Vertragsstaats ein. Der ersuchte Vertragsstaat trifft die erforderlichen Verwaltungsmassnahmen für den Empfang, die Beförderung und die
+Unterbringung der Mission; solange sich die Mission in einem Gebiet unter seiner
+Kontrolle aufhält, ist er in grösstmöglichem Umfang für ihre Sicherheit verantwortlich.
 12. Unbeschadet der Souveränität des ersuchten Vertragsstaats kann die Mission zur
 Tatsachenermittlung die erforderliche Ausrüstung, die ausschliesslich der Einholung
 von Informationen über die behauptete Nichteinhaltung dient, in das
@@ -722,7 +725,7 @@ Geschehen in Oslo am 18. September 1997.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Geltungsbereich am 13. September 2005
+Geltungsbereich am 23. April 20074
 Vertragsstaaten
 
 Ratifikation
@@ -752,12 +755,14 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
 Chile*
+Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
@@ -768,11 +773,6 @@ El Salvador
 Eritrea
 Estland
 Fidschi
-Frankreich
-Gabun
-Gambia
-Ghana
-Grenada
 
 11. September 2002 B
 29. Februar
@@ -809,11 +809,15 @@ Grenada
 2000
 30. April
 1999
+24. April
+2006
 4. September 1998
 16. September 1998
 22. Oktober
 2003
 10. September 2001
+15. März
+2006
 17. März
 1999
 30. Juni
@@ -837,14 +841,6 @@ Grenada
 12. Mai
 2004 B
 10. Juni
-1998
-23. Juli
-1998
-8. September 2000
-23. September 2002
-30. Juni
-2000
-19. August
 1998
 
 1. März
@@ -889,6 +885,8 @@ Grenada
 1. September 2000
 1. Oktober
 1999
+1. Oktober
+2006
 1. März
 1999
 1. März
@@ -897,6 +895,7 @@ Grenada
 2004
 1. März
 2002
+1. September 2006
 1. September 1999
 1. Dezember 2000
 1. März
@@ -916,17 +915,13 @@ Grenada
 1. November 2004
 1. März
 1999
-1. März
-1999
-1. März
-2001
-1. März
-2003
-1. Dezember 2000
-1. März
-1999
+
+4
 
 16
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
 Anti-Personenminen und deren Vernichtung – Übereink.
@@ -940,13 +935,20 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Frankreich
+Gabun
+Gambia
+Ghana
+Grenada
 Griechenland*
 Guatemala
 Guinea
 Guinea-Bissau
 Guyana
+Haiti
 Heiliger Stuhl
 Honduras
+Indonesien
 Irland
 Island
 Italien
@@ -977,14 +979,15 @@ Malawi
 Malaysia
 Malediven
 Mali
-Malta
-Mauretanien
-Mauritius*
-Mazedonien
-Mexiko
-Moldau
-Monaco
 
+23. Juli
+1998
+8. September 2000
+23. September 2002
+30. Juni
+2000
+19. August
+1998
 25. September 2003
 26. März
 1999
@@ -994,9 +997,13 @@ Monaco
 2001
 5. August
 2003
+15. Februar
+2006
 17. Februar
 1998
 24. September 1998
+16. Februar
+2007
 3. Dezember 1997
 5. Mai
 1999
@@ -1044,17 +1051,16 @@ Monaco
 7. September 2000
 2. Juni
 1998
-7. Mai
-2001
-21. Juli
-2000
-3. Dezember 1997
-9. September 1998 B
-9. Juni
-1998
-8. September 2000
-17. November 1998
 
+1. März
+1999
+1. März
+2001
+1. März
+2003
+1. Dezember 2000
+1. März
+1999
 1. März
 2004
 1. September 1999
@@ -1063,10 +1069,14 @@ Monaco
 1. November 2001
 1. Februar
 2004
+1. August
+2006
 1. März
 1999
 1. März
 1999
+1. August
+2007
 1. März
 1999
 1. November 1999
@@ -1121,19 +1131,6 @@ Monaco
 2001
 1. März
 1999
-1. November 2001
-1. Januar
-2001
-1. März
-1999
-1. März
-1999
-1. März
-1999
-1. März
-2001
-1. Mai
-1999
 17
 
 0.515.092
@@ -1147,12 +1144,20 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Malta
+Mauretanien
+Mauritius*
+Mazedonien
+Mexiko
+Moldau
+Monaco
+Montenegro*
 Mosambik
 Namibia
 Nauru
 Neuseeland*
 Nicaragua
-Niederlande
+Niederlandea
 Niger
 Nigeria
 Niue
@@ -1177,22 +1182,26 @@ São Tomé und Príncipe
 Schweden*
 Schweiz*
 Senegal
-Serbien und Montenegro*
+Serbien*
 Seychellen
 Sierra Leone
 Simbabwe
 Slowakei
 Slowenien
 Spanien
-Südafrika*
-Sudan
-Suriname
-Swasiland
-Tadschikistan
-Tansania
-Thailand
-Timor-Leste
 
+7. Mai
+2001
+21. Juli
+2000
+3. Dezember 1997
+9. September 1998 B
+9. Juni
+1998
+8. September 2000
+17. November 1998
+23. Oktober
+2006 N
 25. August
 1998
 21. September 1998
@@ -1258,20 +1267,22 @@ Timor-Leste
 1998
 19. Januar
 1999
-26. Juni
-1998
-13. Oktober
-2003
-23. Mai
-2002
-22. Dezember 1998
-12. Oktober
-1999 B
-13. November 2000
-27. November 1998
-7. Mai
-2003 B
 
+1. November 2001
+1. Januar
+2001
+1. März
+1999
+1. März
+1999
+1. März
+1999
+1. März
+2001
+1. Mai
+1999
+3. Juni
+2006
 1. März
 1999
 1. März
@@ -1341,20 +1352,6 @@ Timor-Leste
 1999
 1. Juli
 1999
-1. März
-1999
-1. April
-2004
-1. November 2002
-1. Juni
-1999
-1. April
-2000
-1. Mai
-2001
-1. Mai
-1999
-1. November 2003
 
 18
 
@@ -1366,6 +1363,27 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Südafrika*
+26. Juni
+1998
+Sudan
+13. Oktober
+2003
+Suriname
+23. Mai
+2002
+Swasiland
+22. Dezember 1998
+Tadschikistan
+12. Oktober
+1999 B
+Tansania
+13. November 2000
+Thailand
+27. November 1998
+Timor-Leste
+7. Mai
+2003 B
 Togo
 9. März
 2000
@@ -1389,12 +1407,16 @@ Turkmenistan
 Uganda
 25. Februar
 1999
+Ukraine
+27. Dezember 2005
 Ungarn*
 6. April
 1998
 Uruguay
 7. Juni
 2001
+Vanuatu
+16. September 2005
 Venezuela
 14. April
 1999
@@ -1410,8 +1432,8 @@ Bermudas
 Britische Jungferninseln
 4. Dezember 2001
 Britisches Antarktis-Territorium 4. Dezember 2001
-Britisches Territorium im Indi4. Dezember 2001
-schen Ozean
+Britisches Territorium im Indischen Ozean
+4. Dezember 2001
 Falkland-Inseln und abhängige
 Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
 4. Dezember 2001
@@ -1435,23 +1457,27 @@ St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
 4. Dezember 2001
-Südgeorgien und Südliche Sand4. Dezember 2001
-wichinseln
-Turks- und Caicosinseln
+Südgeorgien und Südliche Sandwichinseln
 4. Dezember 2001
-Zentralafrikanische Republik
-8. November 2002 B
-Zypern
-17. Januar
-2003
-*
-
-**
 
 0.515.092
 
 In-Kraft-Treten
 
+1. März
+1999
+1. April
+2004
+1. November 2002
+1. Juni
+1999
+1. April
+2000
+1. Mai
+2001
+1. Mai
+1999
+1. November 2003
 1. September 2000
 1. März
 1999
@@ -1466,9 +1492,13 @@ In-Kraft-Treten
 1999
 1. August
 1999
+1. Juni
+2006
 1. März
 1999
 1. Dezember 2001
+1. März
+2006
 1. Oktober
 1999
 1. März
@@ -1491,29 +1521,52 @@ In-Kraft-Treten
 4. Dezember 2001
 4. Dezember 2001
 4. Dezember 2001
-4. Dezember 2001
-1. Mai
-2003
-1. Juli
-2003
-
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Erklärung siehe hiernach.
-
 19
 
 0.515.092
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Erklärung der Schweiz4
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Turks- und Caicosinseln
+Zentralafrikanische Republik
+Zypern
+
+4. Dezember 2001
+8. November 2002 B
+17. Januar
+2003
+
+4. Dezember 2001
+1. Mai
+2003
+1. Juli
+2003
+
+*
+
+**
+
+a
+
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Erklärung siehe hiernach.
+Für das Königreich in Europa.
+
+Erklärung der Schweiz5
 Erklärung zu Artikel 18
 «Die Schweiz erklärt, dass sie Artikel 1 Absatz 1 des Übereinkommens bis zu dessen Inkrafttreten vorläufig anwenden wird.»
 
-4
+5
 
 20
 
