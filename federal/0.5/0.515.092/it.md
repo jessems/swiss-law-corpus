@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Convenzione del 18 settembre 1997 sul divieto dell'impiego, del deposito, della fabbricazione e del trasferimento delle mine antiuomo e sulla loro distruzione"
 lang: "it"
-version: "2005-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20050913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20050913-it-pdf-a.pdf"
+version: "2007-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20070423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20070423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 4 marzo 19982
 Ratificata con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrata in vigore per la Svizzera il 1o marzo 1999
 
-(Stato 25 ottobre 2005)
+(Stato 23 aprile 2007)
 
 Preambolo
 Gli Stati Parte,
@@ -718,11 +718,13 @@ delle mine antiuomo e loro distruzione - Conv.
 
 0.515.092
 
-Campo d'applicazione il 13 settembre 2005
+Campo d'applicazione il 23 aprile 20074
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Afghanistan
 Albania
@@ -745,6 +747,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
@@ -752,6 +755,7 @@ Cambogia
 Camerun
 Canada*
 Capo Verde
+Ceca, Repubblica*
 Ciad
 Cile*
 Cipro
@@ -760,12 +764,6 @@ Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Côte d'Ivoire
-Croazia
-Danimarca
-Dominica
-Ecuador
-El Salvador
 
 11 settembre
 29 febbraio
@@ -788,6 +786,7 @@ El Salvador
 8 settembre
 1° marzo
 30 aprile
+24 aprile
 4 settembre
 16 settembre
 22 ottobre
@@ -795,6 +794,7 @@ El Salvador
 19 settembre
 3 dicembre
 14 maggio
+26 ottobre
 6 maggio
 10 settembre
 17 gennaio
@@ -803,12 +803,8 @@ El Salvador
 4 maggio
 2 maggio
 17 marzo
-30 giugno
-20 maggio
-8 giugno
-26 marzo
-29 aprile
-27 gennaio
+
+4
 
 Entrata in vigore
 
@@ -833,6 +829,7 @@ Entrata in vigore
 1998
 2000
 1999
+2006
 1998
 1998
 2003
@@ -841,18 +838,13 @@ Entrata in vigore
 1997
 2001
 1999
+1999
 2001
 2003
 2000
 2002 A
 2001 A
 2002 A
-1999
-2000
-1998
-1998
-1999
-1999
 1999
 
 1° marzo
@@ -892,6 +884,8 @@ Entrata in vigore
 1° settembre 2000
 1° ottobre
 1999
+1° ottobre
+2006
 1° marzo
 1999
 1° marzo
@@ -904,6 +898,8 @@ Entrata in vigore
 1° marzo
 1999
 1° novembre 2001
+1° aprile
+2000
 1° novembre 1999
 1° marzo
 2002
@@ -916,16 +912,10 @@ Entrata in vigore
 1° novembre 2001
 1° novembre 2002
 1° settembre 1999
-1° dicembre 2000
-1° marzo
-1999
-1° marzo
-1999
-1° settembre 1999
-1° ottobre
-1999
-1° luglio
-1999
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 15
 
 0.515.092
@@ -936,7 +926,16 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Côte d'Ivoire
+Croazia
+Danimarca
+Dominica
+Dominicana, Repubblica
+Ecuador
+El Salvador
 Eritrea
 Estonia
 Etiopia
@@ -958,9 +957,12 @@ Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
+Haiti
 Honduras
+Indonesia
 Irlanda
 Islanda
+Isole Cook
 Italia
 Kenya
 Kiribati
@@ -970,19 +972,14 @@ Liberia
 Liechtenstein
 Lituania*
 Lussemburgo
-Macedonia
-Madagascar
-Malawi
-Malaysia
-Maldive
-Mali
-Malta
-Mauritania
-Maurizio*
-Messico
-Moldova
-Monaco
 
+30 giugno
+20 maggio
+8 giugno
+26 marzo
+30 giugno
+29 aprile
+27 gennaio
 27 agosto
 12 maggio
 17 dicembre
@@ -1004,9 +1001,12 @@ Monaco
 16 settembre
 22 maggio
 5 agosto
+15 febbraio
 24 settembre
+16 febbraio
 3 dicembre
 5 maggio
+15 marzo
 23 aprile
 23 gennaio
 7 settembre
@@ -1016,23 +1016,18 @@ Monaco
 5 ottobre
 12 maggio
 14 giugno
-9 settembre
-16 settembre
-13 agosto
-22 aprile
-7 settembre
-2 giugno
-7 maggio
-21 luglio
-3 dicembre
-9 giugno
-8 settembre
-17 novembre
 
 16
 
 Entrata in vigore
 
+2000
+1998
+1998
+1999
+2000
+1999
+1999
 2001 A
 2004 A
 2004
@@ -1054,9 +1049,12 @@ Entrata in vigore
 1998 A
 2001
 2003
+2006
 1998
+2007
 1997
 1999
+2006
 1999
 2001
 2000 A
@@ -1066,19 +1064,18 @@ Entrata in vigore
 1999
 2003
 1999
-1998 A
-1999
-1998
-1999
-2000
-1998
-2001
-2000
-1997
-1998
-2000
-1998
 
+1° dicembre 2000
+1° marzo
+1999
+1° marzo
+1999
+1° settembre 1999
+1° dicembre 2000
+1° ottobre
+1999
+1° luglio
+1999
 1° febbraio 2002
 1° novembre 2004
 1° giugno
@@ -1115,11 +1112,16 @@ Entrata in vigore
 1999
 1° novembre 2001
 1° febbraio 2004
+1° agosto
+2006
 1° marzo
 1999
+1° agosto
+2007
 1° marzo
 1999
 1° novembre 1999
+1° settembre 2006
 1° ottobre
 1999
 1° luglio
@@ -1135,28 +1137,6 @@ Entrata in vigore
 2000
 1° novembre 2003
 1° dicembre 1999
-1° marzo
-1999
-1° marzo
-2000
-1° marzo
-1999
-1° ottobre
-1999
-1° marzo
-2001
-1° marzo
-1999
-1° novembre 2001
-1° gennaio 2001
-1° marzo
-1999
-1° marzo
-1999
-1° marzo
-2001
-1° maggio
-1999
 
 Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
 delle mine antiuomo e loro distruzione - Conv.
@@ -1165,7 +1145,35 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Macedonia
+9 settembre
+Madagascar
+16 settembre
+Malawi
+13 agosto
+Malaysia
+22 aprile
+Maldive
+7 settembre
+Mali
+2 giugno
+Malta
+7 maggio
+Mauritania
+21 luglio
+Maurizio*
+3 dicembre
+Messico
+9 giugno
+Moldova
+8 settembre
+Monaco
+17 novembre
+Montenegro*
+23 ottobre
 Mozambico
 25 agosto
 Namibia
@@ -1184,7 +1192,7 @@ Norvegia
 9 luglio
 Nuova Zelanda*
 27 gennaio
-Paesi Bassi
+Paesi Bassia
 12 aprile
 Panama
 7 ottobre
@@ -1207,8 +1215,8 @@ Anguilla
 Bermuda
 4 dicembre
 Georgia del Sud e Isole Sandwich
-4 dicembre
 del Sud
+4 dicembre
 gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)
 4 dicembre
@@ -1221,36 +1229,24 @@ Isole Caimane
 Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
 del Sud)
 4 dicembre
-Isole Turche e Caicos
-4 dicembre
-Isole Vergini britanniche
-4 dicembre
-Jersey
-3 aprile
-Montserrat
-4 dicembre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-4 dicembre
-Terra antartica britannica
-4 dicembre
-Territorio britannico dell'Oceano
-Indiano
-4 dicembre
-Rep. Centrafricana
-8 novembre
-Repubblica Ceca*
-26 ottobre
-Repubblica Dominicana
-30 giugno
-Romania
-30 novembre
-Ruanda
-8 giugno
 
 0.515.092
 
 Entrata in vigore
 
+1998 A
+1999
+1998
+1999
+2000
+1998
+2001
+2000
+1997
+1998
+2000
+1998
+2006 S
 1998
 1998
 2000 A
@@ -1273,46 +1269,63 @@ Entrata in vigore
 2001
 
 1° marzo
+1999
 1° marzo
-1° febbraio
-1° maggio
-1° settembre
+2000
 1° marzo
-1° marzo
-1° marzo
-1° luglio
+1999
 1° ottobre
-1° aprile
-1° dicembre
+1999
+1° marzo
+2001
+1° marzo
+1999
+1° novembre 2001
+1° gennaio 2001
+1° marzo
+1999
+1° marzo
+1999
+1° marzo
+2001
 1° maggio
+1999
+3 giugno
+2006
 1° marzo
-1° agosto
+1999
+1° marzo
+1999
+1° febbraio 2001
+1° maggio
+1999
+1° settembre 1999
+1° marzo
+2002
+1° marzo
+1999
+1° marzo
+1999
+1° luglio
+1999
+1° ottobre
+1999
 1° aprile
+1999
+1° dicembre 2004
+1° maggio
+1999
 1° marzo
-4 dicembre
-4 dicembre
-4 dicembre
-
 1999
+1° agosto
 1999
-2001
+1° aprile
 1999
+1° marzo
 1999
-2002
-1999
-1999
-1999
-1999
-1999
-2004
-1999
-1999
-1999
-1999
-1999
-2001
-2001
-2001
+4 dicembre 2001
+4 dicembre 2001
+4 dicembre 2001
 
 2001
 
@@ -1336,6 +1349,111 @@ Entrata in vigore
 2001
 
 2001
+
+4 dicembre
+
+2001
+17
+
+0.515.092
+
+Stati partecipanti
+
+Prevenzione della guerra
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Isole Turche e Caicos
+4 dicembre
+Isole Vergini britanniche
+4 dicembre
+Jersey
+3 aprile
+Montserrat
+4 dicembre
+Sant'Elena e dipendenze (Ascen4 dicembre
+sion e Tristan da Cunha)
+Terra antartica britannica
+4 dicembre
+Territorio britannico dell'Oceano
+4 dicembre
+Indiano
+Rep. Centrafricana
+8 novembre
+Romania
+30 novembre
+Ruanda
+8 giugno
+Saint Kitts e Nevis
+2 dicembre
+Saint Lucia
+13 aprile
+Saint Vincent e Grenadine
+1° agosto
+Salomone, Isole
+26 gennaio
+Samoa
+23 luglio
+San Marino
+18 marzo
+Santa Sede
+17 febbraio
+São Tomé e Príncipe
+31 marzo
+Seicelle
+2 giugno
+Senegal
+24 settembre
+Serbia*
+18 settembre
+Sierra Leone
+25 aprile
+Slovacchia
+25 febbraio
+Slovenia
+27 ottobre
+Spagna
+19 gennaio
+Sudafrica*
+26 giugno
+Sudan
+13 ottobre
+Suriname
+23 maggio
+Svezia*
+30 novembre
+Svizzera*
+24 marzo
+Swaziland
+22 dicembre
+Tagikistan
+12 ottobre
+Tanzania
+13 novembre
+Thailandia
+27 novembre
+Timor-Leste
+7 maggio
+Togo
+9 marzo
+Trinidad e Tobago
+27 aprile
+Tunisia
+9 luglio
+Turchia
+25 settembre
+Turkmenistan
+19 gennaio
+Ucraina
+27 dicembre
+
+18
+
+Entrata in vigore
+
 2001
 2001
 2002
@@ -1343,11 +1461,9 @@ Entrata in vigore
 
 4 dicembre
 4 dicembre
-4 dicembre
 3 aprile
 4 dicembre
 
-2001
 2001
 2001
 2002
@@ -1364,117 +1480,8 @@ Entrata in vigore
 
 2001
 2002 A
-1999
 2000
 2000
-2000
-
-4 dicembre
-1° maggio
-1° aprile
-1° dicembre
-1° maggio
-1° dicembre
-
-2001
-2003
-2000
-2000
-2001
-2000
-17
-
-0.515.092
-
-Prevenzione della guerra
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Samoa
-San Marino
-Santa Sede
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia e Montenegro*
-Sierra Leone
-Slovacchia
-Slovenia
-Spagna
-Sudafrica*
-Sudan
-Suriname
-Svezia*
-Svizzera*
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
-Timor-Leste
-Togo
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Uganda
-Ungheria*
-Uruguay
-Venezuela
-Yemen
-Zambia
-Zimbabwe
-
-2 dicembre
-13 aprile
-1° agosto
-26 gennaio
-23 luglio
-18 marzo
-17 febbraio
-31 marzo
-2 giugno
-24 settembre
-18 settembre
-25 aprile
-25 febbraio
-27 ottobre
-19 gennaio
-26 giugno
-13 ottobre
-23 maggio
-30 novembre
-24 marzo
-22 dicembre
-12 ottobre
-13 novembre
-27 novembre
-7 maggio
-9 marzo
-27 aprile
-9 luglio
-25 settembre
-19 gennaio
-25 febbraio
-6 aprile
-7 giugno
-14 aprile
-1° settembre
-23 febbraio
-18 giugno
-
-*
-
-18
-
-Entrata in vigore
-
 1998
 1999
 2001
@@ -1505,14 +1512,14 @@ Entrata in vigore
 1999
 2003 A
 1998
-1999
-1998
-2001
-1999
-1998
-2001
-1998
+2005
 
+4 dicembre 2001
+1° maggio
+2003
+1° maggio
+2001
+1° dicembre 2000
 1° giugno
 1999
 1° ottobre
@@ -1566,38 +1573,85 @@ Entrata in vigore
 2004
 1° marzo
 1999
-1° agosto
-1999
-1° marzo
-1999
-1° dicembre 2001
-1° ottobre
-1999
-1° marzo
-1999
-1° agosto
-2001
-1° marzo
-1999
-
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, ad eccezione della dichiarazione della Svizzera, non sono
-pubblicate nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+1° giugno
+2006
 
 Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
 delle mine antiuomo e loro distruzione - Conv.
 
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Uganda
+Ungheria*
+Uruguay
+Vanuatu
+Venezuela
+Yemen
+Zambia
+Zimbabwe
+
+25 febbraio
+6 aprile
+7 giugno
+16 settembre
+14 aprile
+1° settembre
+23 febbraio
+18 giugno
+
+*
+
+a
+
 0.515.092
 
-Dichiarazione della Svizzera4
+Entrata in vigore
+
+1999
+1998
+2001
+2005
+1999
+1998
+2001
+1998
+
+1° agosto
+1° marzo
+1° dicembre
+1° marzo
+1° ottobre
+1° marzo
+1° agosto
+1° marzo
+
+1999
+1999
+2001
+2006
+1999
+1999
+2001
+1999
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. s'applica al Regno in Europa.
+
+Dichiarazione della Svizzera5
 Dichiarazione relativa all’articolo 18
 «La Svizzera applica a titolo provvisorio l’articolo 1 numero 1 della Convenzione
 fino all’entrata in vigore della stessa.»
 
-4
+5
 
 Art. 1 cpv. 1 del DF del 4 mar. 1998 (RU 2003 3132).
 
