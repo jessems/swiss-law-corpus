@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Protocole additionnel du 12 septembre 2002 à la Convention contre le dopage"
 lang: "fr"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20050216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20050216-fr-pdf-a.pdf"
+version: "2007-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20070424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20070424-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 7 juin 20041
 Instrument de ratification déposé par la Suisse le 4 octobre 2004
 Entré en vigueur pour la Suisse le 1er février 2005
 
-(Etat le 5 avril 2005)
+(Etat le 1er octobre 2007)
 
 Les Etats parties
 au présent Protocole à la Convention contre le dopage2 (STE n° 135), signée à Strasbourg le 16 novembre 1989 (ci-après dénommée «la Convention»),
@@ -206,100 +206,136 @@ adhérer à la Convention.
 
 Convention contre le dopage - Prot. add.
 
-Champ d’application le 16 février 2005
+Champ d'application le 1er octobre 20073
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Arménie
 Autriche
 Azerbaïdjan
+Bulgarie
 Chypre
 Danemark
 Estonie
+Hongrie
 Islande
 Lettonie
+Liechtenstein
 Lituanie
+Luxembourg
 Monaco
 Norvège
+Pologne
 République tchèque
+Roumanie
 Slovaquie
 Suède
 Suisse
 Tunisie
 Ukraine
 
+14 septembre
 3 février
 11 février
+13 juin
 15 décembre
 12 septembre
 26 novembre
+21 juin
 30 mars
 9 décembre
+8 février
 9 novembre
+18 décembre
 28 novembre
 12 septembre
+18 juin
 12 janvier
+21 août
 11 janvier
 12 septembre
 4 octobre
 26 février
 4 novembre
 
+3
+
 Entrée en vigueur
 
+2006
 2004
 2004
-2004
-2002 Si
-2004 Si
-2004 Si
-2003
-2004
-2003
-2002 Si
 2005
+2004
+2002 Si
+2004 Si
+2007
+2004 Si
+2003
+2006
+2004
+2006
+2003
+2002 Si
+2004
+2005
+2006
 2005
 2002 Si
 2004
 2004 A
 2004
 
+1er janvier
+2007
 1er juin
+2004
+2004
 1er juin
+1er octobre 2005
 1er avril
+2005
+2004
 1er avril
 1er mars
+2005
+1er octobre 2007
+2004
 1er juillet
 1er avril
-1er mars
-1er avril
-1er avril
-1er mai
-1er mai
-1er avril
-1er février
+2004
 1er juin
+2006
+2005
 1er mars
+1er avril
+2007
+1er avril
+2004
+2004
+1er avril
+1er octobre 2004
+1er mai
+2005
+1er décembre 2006
+1er mai
+2005
+1er avril
+2004
+1er février
+2005
+1er juin
+2004
+1er mars
+2005
 
-2004
-2004
-2005
-2004
-2005
-2004
-2004
-2005
-2004
-2004
-2005
-2005
-2004
-2005
-2004
-2005
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 5
 
