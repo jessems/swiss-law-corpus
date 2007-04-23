@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Protocollo aggiuntivo del 12 settembre 2002 alla Convenzione contro il doping"
 lang: "it"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20050216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20050216-it-pdf-a.pdf"
+version: "2007-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20070424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20070424-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 7 giugno 20042
 Ratificato con strumenti depositati dalla Svizzera il 4 ottobre 2004
 Entrato in vigore per la Svizzera il 1° febbraio 2005
 
-(Stato 5 aprile 2005)
+(Stato 1° ottobre 2007)
 
 Le Parti
 del presente Protocollo aggiuntivo alla Convenzione contro il doping (STE n° 135),
@@ -227,100 +227,140 @@ aderire alla Convenzione.
 
 Conv. contro il doping – Prot. aggiuntivo
 
-Campo d'applicazione il 16 febbraio 2005
+Campo d'applicazione il 1° ottobre 20074
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Armenia
 Austria
 Azerbaigian
+Bulgaria
+Ceca, Repubblica
 Cipro
 Danimarca
 Estonia
 Islanda
 Lettonia
+Liechtenstein
 Lituania
+Lussemburgo
 Monaco
 Norvegia
-Repubblica Ceca
+Polonia
+Romania
 Slovacchia
 Svezia
 Svizzera
 Tunisia
 Ucraina
+Ungheria
 
+14 settembre
 3 febbraio
 11 febbraio
+13 giugno
+12 gennaio
 15 dicembre
 12 settembre
 26 novembre
 30 marzo
 9 dicembre
+8 febbraio
 9 novembre
+18 dicembre
 28 novembre
 12 settembre
-12 gennaio
+18 giugno
+21 agosto
 11 gennaio
 12 settembre
 4 ottobre
 26 febbraio
 4 novembre
+21 giugno
+
+4
 
 Entrata in vigore
 
+2006
 2004
 2004
-2004
-2002 F
-2004 F
-2004 F
-2003
-2004
-2003
-2002 F
 2005
+2005
+2004
+2002 F
+2004 F
+2004 F
+2003
+2006
+2004
+2006
+2003
+2002 F
+2004
+2006
 2005
 2002 F
 2004
 2004 A
 2004
+2007
 
+1° gennaio
 1° giugno
 1° giugno
+1° ottobre
+1° maggio
 1° aprile
 1° aprile
 1° marzo
 1° luglio
 1° aprile
+1° giugno
 1° marzo
 1° aprile
 1° aprile
-1° maggio
+1° aprile
+1° ottobre
+1° dicembre
 1° maggio
 1° aprile
 1° febbraio
 1° giugno
 1° marzo
+1° ottobre
 
+2007
 2004
 2004
+2005
+2005
 2005
 2004
 2005
 2004
 2004
+2006
 2005
+2007
 2004
 2004
-2005
+2004
+2006
 2005
 2004
 2005
 2004
 2005
+2007
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 5
 

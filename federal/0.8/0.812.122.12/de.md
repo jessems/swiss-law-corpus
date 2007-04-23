@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Zusatzprotokoll vom 12. September 2002 zum Übereinkommen gegen Doping"
 lang: "de"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20050216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20050216-de-pdf-a.pdf"
+version: "2007-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20070424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20070424-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 7. Juni 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 4. Oktober 2004
 Inkrafttreten für die Schweiz am 1. Februar 2005
 
-(Stand am 5. April 2005)
+(Stand am 1. Oktober 2007)
 
 Die Vertragsparteien
 dieses Zusatzprotokolls zum Übereinkommen gegen Doping (Europäisches Übereinkommen Nr. 135), welches am 16. November 19893 in Strassburg unterzeichnet
@@ -206,7 +206,13 @@ Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift
 im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Unterzeichner- oder Vertragsstaaten des Übereinkommens sowie jedem Staat, der zum Beitritt zum Übereinkommen eingeladen wurde, beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 16. Februar 2005
+5
+
+0.812.122.12
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Geltungsbereich am 1. Oktober 20074
 Vertragsstaaten
 
 Ratifikation
@@ -214,37 +220,54 @@ Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Armenien
 Aserbaidschan
+Bulgarien
 Dänemark
 Estland
 Island
 Lettland
+Liechtenstein
 Litauen
+Luxemburg
 Monaco
 Norwegen
 Österreich
+Polen
+Rumänien
 Schweden
 Schweiz
 Slowakei
 Tschechische Republik
 Tunesien
 Ukraine
+Ungarn
 Zypern
 
+14. September 2006
 11. Februar
 2004
+13. Juni
+2005
 12. September 2002 U
 26. November 2004 U
 30. März
 2004 U
 9. Dezember 2003
+8. Februar
+2006
 9. November 2004
+18. Dezember 2006
 28. November 2003
 12. September 2002 U
 3. Februar
 2004
+18. Juni
+2004
+21. August
+2006
 12. September 2002 U
 4. Oktober
 2004
@@ -255,46 +278,59 @@ Zypern
 26. Februar
 2004 B
 4. November 2004
+21. Juni
+2007
 15. Dezember 2004
 
+1. Januar
+2007
 1. Juni
+2004
+1. Oktober
+2005
 1. April
+2004
 1. März
+2005
 1. Juli
+2004
 1. April
-1. März
-1. April
-1. April
+2004
 1. Juni
+2006
+1. März
+2005
 1. April
+2007
+1. April
+2004
+1. April
+2004
+1. Juni
+2004
+1. Oktober
+2004
+1. Dezember 2006
+1. April
+2004
 1. Februar
+2005
 1. Mai
+2005
 1. Mai
+2005
 1. Juni
+2004
 1. März
+2005
+1. Oktober
+2007
 1. April
-
-2004
-2004
-2005
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2005
-2005
-2005
-2004
-2005
 2005
 
-5
-
-0.812.122.12
+4
 
 6
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
