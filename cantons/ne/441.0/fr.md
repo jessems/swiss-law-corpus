@@ -1,114 +1,165 @@
 ---
 jurisdiction: "NE"
 number: "441.0"
-title: "Décret déterminant le financement de l'Observatoire cantonal"
+title: "Décret sur l'intégration d'activités issues de l'Observatoire cantonal au Centre suisse d'électronique et de microtechnique S.A."
 lang: "fr"
-version: "1997-09-10"
-source: "https://www.lexfind.ch/tolv/60096/fr"
+version: "2007-04-25"
+source: "https://www.lexfind.ch/tolv/60097/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11373"
 format: "pdf"
 ---
 
 441.0
-24
-juin
-1997
+25
+avril
+2007
 
 Décret
-déterminant le financement de l'Observatoire cantonal
+sur l'intégration d'activités issues de
+l'Observatoire cantonal au
+Centre suisse d'électronique et de microtechnique S.A.
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 19 février 1997,
+sur la proposition de la commission "Observatoire cantonal", du 3 avril 2007,
 décrète:
 
-Article premier L'Observatoire cantonal, créé par le décret du 18 mai 1858,
-est un établissement autonome de droit public dépendant de l'Etat. Il a
-principalement pour tâche:
-a) d'assurer le service de l'heure comprenant la détermination, la conservation
-et la diffusion de l'heure exacte et des fréquences-étalon;
-b) d'effectuer des recherches et des développements dans les domaines de
-l'heure exacte, des fréquences-étalon et de techniques apparentées;
-c) d'exercer une activité en géophysique, en particulier d'assurer l'exploitation
-d'une station météorologique et d'une station sismique.
-Art. 2
+Objet
 
-1
+Article premier Tenant compte de la création d'un Laboratoire TempsFréquence au sein de l'Institut de microtechnique à l'Université de Neuchâtel
+au 1er janvier 2007 pour la reprise des activités de formation, de recherche
+fondamentale et en partie de recherche appliquée, le présent décret a pour
+objet le transfert des autres activités issues de l'Observatoire cantonal au
+Centre suisse d'électronique et de microtechnique S.A. (ci-après: CSEM) ainsi
+que le financement par l'Etat de la poursuite de ces activités.
 
-L'Observatoire collabore avec les organismes suivants:
+Activités
+transférées
 
-a) l'Office fédéral de métrologie;
-b) l'Institut suisse de météorologie;
-c) le Service sismologique suisse;
-d) l'Université de Neuchâtel et les HES;
-e) l'Agence spatiale européenne.
+Art. 2 Les activités transférées sont les suivantes:
+– une partie de la recherche appliquée et le développement dans le domaine
+de l'heure exacte, des fréquences-étalons, des lasers, de la photonique et
+des techniques apparentées;
+– la valorisation économique des résultats de recherches propres de
+l'Observatoire cantonal ou des instituts avec lesquels des collaborations ont
+été établies.
+
+Financement
+
+Art. 3 1L'Etat verse au CSEM une subvention, sous forme d'aide financière,
+affectée à la poursuite des activités mentionnées à l'article 2.
 2
 
-Avec l'accord du Conseil d'Etat, il peut collaborer avec d'autres institutions.
-
+Il met en outre à sa disposition les bâtiments dont il a besoin dans le cadre de
+cette intégration et en assure l'entretien. La mise à disposition des matériel,
+machines, appareils se fait gratuitement.
 3
 
-L'Observatoire à la mission explicite de collaborer avec l'industrie en vue de
-favoriser le développement de l'économie cantonale.
-Art. 3 Les frais d'exploitation sont à la charge de l'Etat, sous déduction des
-recettes qu'il encaisse, telles que:
-a) subventions fédérales découlant des tâches confiées par l'Office fédéral de
-métrologie;
-b) crédits de recherche du Fonds national suisse de la recherche scientifique;
-c) rémunérations découlant de mandats industriels ou d'autres activités
-exercées en faveur de l'économie privée;
-d) rémunérations découlant de mandats de recherche de l'Agence spatiale
-européenne (ESA);
-e) rémunérations découlant de mandats de recherche de la Commission de
-technologie et d'innovation (CTI);
+Les acomptes versés à l'Etat dans le cadre de mandats ou de contrats en
+cours restent acquis à l'Etat pour la part des projets déjà réalisés. Le solde est
+transféré au CSEM.
+4
 
-FO 1997 No 50
+Les risques concernant les projets en cours sont transférés au CSEM.
+
+5
+
+Le bouclement des comptes de l’Observatoire cantonal sera contrôlé par le
+contrôle cantonal des finances au moment du transfert. Les conclusions
+figureront dans le rapport de gestion du département concerné.
+Convention
+
+Art. 4 1Le Conseil d'Etat conclut avec le CSEM une convention prévoyant les
+conditions de la reprise des activités par le CSEM et les conditions relatives au
+versement des subventions pour une durée initiale de cinq ans.
+FO 2007 No 32
 
 1
 
 441.0
-f) rémunérations découlant de mandats de recherche de l'Office fédéral de
-l'éducation et de la science (OFES);
-g) autres sources de recettes.
-Art. 4 L'Observatoire relève du département désigné par le Conseil d'Etat.
-Art. 5 Le fonctionnement et les diverses activités de l'Observatoire cantonal
-peuvent faire l'objet de règlements édictés par le Conseil d'Etat.
-Art. 6 1Une commission de surveillance consultative est nommée par le
-Conseil d'Etat. Ses membres sont choisis en dehors de l'administration, à
-l'exception de son président qui est le chef du département concerné.
 2
 
-La commission de surveillance désigne son vice-président et son secrétaire.
-Les travaux de secrétariat sont assumés par l'Observatoire. Le secrétaire
-général du département concerné et, en règle générale, le directeur et le
-directeur adjoint de l'Observatoire assistent aux séances avec voix
-consultative.
+La convention prévoit notamment que:
+
+– le CSEM poursuit les activités transférées;
+– le personnel de l'Observatoire cantonal est transféré au CSEM;
+– l'utilisation des
+réglementée;
+
+termes
+
+"Observatoire
+
+cantonal"
+
+est
+
+expressément
+
+– dans le respect de la législation en matière de cartels et autres restrictions à
+la concurrence, le CSEM et ses partenaires locaux s'efforcent d'éviter des
+offres concurrentes neuchâteloises dans les domaines mentionnés à
+l'article 2;
+– les partenaires locaux collaborent afin d'éviter des distorsions de
+concurrence qui pourraient surgir en raison du subventionnement d'un ou
+plusieurs de ces partenaires;
+– le CSEM informe le Conseil d'Etat en cas de déplacement physique des
+activités ou en cas de réorganisation de ces activités au sein du CSEM.
+Rapport au Grand
+Conseil
+
+Art. 5 Avant l'échéance de la convention mentionnée à l'article 4, le Conseil
+d'Etat adressera un rapport au Grand Conseil pour l'informer de la situation et
+lui faire part de ses intentions pour l'avenir.
+
+Commission
+"Observatoire
+cantonal"
+
+Art. 6 1La commission "Observatoire cantonal" poursuit ses activités. Elle est
+chargée d'analyser la gestion de l'Observatoire cantonal pendant les années
+2001 à 2007 et de faire le rapport au Grand Conseil.
+2
+
+Elle dispose pour ce faire des compétences prévues aux articles 28b à 28q de
+la loi d'organisation du Grand Conseil.
 3
 
-Elle traite des problèmes d'ordres budgétaire, financier et administratif.
+Elle est également chargée de suivre les travaux de révision du mandat
+d'objectif de l'Université dans la perspective d'un possible rattachement de
+l'Institut de microtechnique au domaine des EPF.
+Abrogation
 
-4
+Art. 7 Le décret déterminant le financement de l'Observatoire cantonal, du 24
+juin 19971), est abrogé.
 
-Elle effectue des inspections de l'Observatoire et en règle les modalités.
+Exécution
 
-Art. 7 Le directeur et le directeur adjoint sont nommés par le Conseil d'Etat
-sur préavis de la commission de surveillance.
-Art. 8 Le décret concernant l'Observatoire cantonal, du 5 octobre 19871), est
-abrogé.
-Art. 9
+Art. 8 Le département désigné par le Conseil d'Etat veille à l'exécution du
+présent décret.
+
+Référendum
+facultatif
+
+Art. 9 Le présent décret est soumis au référendum facultatif.
+
+Promulgation et
+entrée en vigueur
+
+Art. 10
 
 1
 
-Le présent décret est soumis au référendum facultatif.
+Le Conseil d'Etat fixe l'entrée en vigueur du présent décret.
 
 2
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-Décret promulgué le 10 septembre 1997.
+Décret promulgué par le Conseil d'Etat le 20 juin 2007.
 L'entrée en vigueur est immédiate.
 
 1)
 
 2
 
-RLN XIII 105
+FO 1997 N° 50
