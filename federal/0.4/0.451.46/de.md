@@ -4,14 +4,14 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Übereinkommen vom 23. Juni 1979 zur Erhaltung der wandernden wildlebenden Tierarten (mit Anhängen)"
 lang: "de"
-version: "2004-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20040210/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20040210-de-pdf-a.pdf"
+version: "2007-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20070425/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20070425-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.451.46
-
 Originaltext
+
+0.451.46
 
 Übereinkommen
 zur Erhaltung der wandernden wildlebenden
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19941
 Schweizerische Beitrittsurkunde hinterlegt am 7. April 1995
 In Kraft getreten für die Schweiz am 1. Juli 1995
 
-(Stand am 24. Februar 2004)
+(Stand am 1. Oktober 2007)
 
 Die Vertragsparteien –
 in der Erkenntnis, dass wildlebende Tiere in ihren zahlreichen Erscheinungsformen
@@ -30,7 +30,8 @@ der Menschheit erhalten werden muss;
 in dem Bewusstsein, dass jede Menschengeneration die Naturgüter der Erde für die
 kommenden Generationen verwaltet und verpflichtet, ist sicherzustellen, dass dieses
 Vermächtnis bewahrt und dort, wo es genutzt wird, umsichtig genutzt wird;
-eingedenk des immer grösser werdenden Wertes der wildlebenden Tiere aus umweltbezogener, ökologischer, genetischer, wissenschaftlicher, ästhetischer, freizeitbezogener, kultureller, erzieherischer, sozialer und wirtschaftlicher Sicht;
+eingedenk des immer grösser werdenden Wertes der wildlebenden Tiere aus
+umweltbezogener, ökologischer, genetischer, wissenschaftlicher, ästhetischer, freizeitbezogener, kultureller, erzieherischer, sozialer und wirtschaftlicher Sicht;
 in Sorge insbesondere um diejenigen Arten wildlebender Tiere, die Wanderungen
 über die nationalen Zuständigkeitsgrenzen hinweg oder ausserhalb derselben unternehmen;
 in der Erkenntnis, dass die Staaten die Beschützer der wandernden Arten wildlebender Tiere sind und sein müssen, die in ihrem nationalen Zuständigkeitsbereich leben
@@ -43,11 +44,7 @@ eingedenk der Empfehlung 32 des von der Konferenz der Vereinten Nationen über
 die Umwelt des Menschen (Stockholm 1972) angenommenen und auf der siebenundzwanzigsten Tagung der Generalversammlung der Vereinten Nationen mit
 Befriedigung zur Kenntnis genommenen Aktionsprogramms –
 sind wie folgt übereingekommen:
-Art. I
 
-Begriffsbestimmungen
-
-(1) Im Sinne dieses Übereinkommens
 AS 1996 2354; BBl 1994 III 929
 1
 AS 1996 2353
@@ -55,17 +52,23 @@ AS 1996 2353
 1
 
 0.451.46
-
-2
-
-2
+Art. I
 
 Natur- und Heimatschutz
 
+Begriffsbestimmungen
+
+(1) Im Sinne dieses Übereinkommens
+
+2
+
+2
+
 a)
 
-bedeutet «wandernde Art» die Gesamtpopulation oder eine geographisch abgegrenzte Teilpopulation jeder Art oder jedes niedrigeren Taxon wildlebender Tiere, von denen ein bedeutender Anteil zyklisch und vorhersehbar eine
-oder mehrere nationale Zuständigkeitsgrenzen überquert;
+bedeutet «wandernde Art» die Gesamtpopulation oder eine geographisch
+abgegrenzte Teilpopulation jeder Art oder jedes niedrigeren Taxon wildlebender Tiere, von denen ein bedeutender Anteil zyklisch und vorhersehbar
+eine oder mehrere nationale Zuständigkeitsgrenzen überquert;
 
 b)
 
@@ -79,7 +82,8 @@ gilt die «Erhaltungssituation» als «günstig», wenn
 behauptet,
 2. das Verbreitungsgebiet der wandernden Art weder derzeitig eingeschränkt wird noch auf lange Sicht eingeschränkt zu werden droht;
 3. sowohl gegenwärtig als auch in absehbarer Zukunft genügend Habitat
-vorhanden ist, um die Population der wandernden Art langfristig zu erhalten, und
+vorhanden ist, um die Population der wandernden Art langfristig zu
+erhalten, und
 4. die Verbreitung und Populationsgrösse der wandernden Art den historischen Verhältnissen nach Ausdehnung und Umfang in einem Masse
 nahekommen, in dem potentiell geeignete Ökosysteme vorhanden sind
 und das mit einem umsichtigen Management2 vereinbar ist;
@@ -113,25 +117,26 @@ Art Hoheitsrechte ausübt, oder einen Staat, unter dessen Flagge Schiffe fahren,
 i)
 
 bedeutet «der Natur entnehmen» entnehmen, jagen, fischen, fangen, absichtlich beunruhigen, vorsätzlich töten oder jeden derartigen Versuch;
+AS 2004 1039
+
+Erhaltung der wandernden wildlebenden Tierarten
+
+0.451.46
 
 j)
 
 bedeutet «Abkommen» eine internationale Übereinkunft zur Erhaltung einer
 oder mehrerer wandernder Arten nach den Artikeln IV und V, und
-AS 2004 1039
-
-Erhaltung der wandernden wildlebenden Tierarten
 
 k)
 
-0.451.46
-
-bedeutet «Vertragspartei» einen Staat oder jede aus souveränen Staaten bestehende Organisation der regionalen Wirtschaftsintegration, die über Befugnisse für die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte in Angelegenheiten, die diesem Übereinkommen
+bedeutet «Vertragspartei» einen Staat oder jede aus souveränen Staaten
+bestehende Organisation der regionalen Wirtschaftsintegration, die über
+Befugnisse für die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte in Angelegenheiten, die diesem Übereinkommen
 unterliegen, verfügt, soweit das Übereinkommen für den Staat oder die
 Organisation in Kraft ist.
 
-(2) In den in ihre Zuständigkeit fallenden Angelegenheiten nehmen die Organisationen der regionalen Wirtschaftsintegration, die Vertragsparteien dieses Übereinkommens sind, im eigenen Namen die Rechte und Pflichten wahr, die dieses Übereinkommen ihren Mitgliedstaaten zuweist. In diesen Fällen können diese
-Mitgliedstaaten diese Rechte nicht einzeln ausüben.
+(2) In den in ihre Zuständigkeit fallenden Angelegenheiten nehmen die Organisationen der regionalen Wirtschaftsintegration, die Vertragsparteien dieses Übereinkommens sind, im eigenen Namen die Rechte und Pflichten wahr, die dieses Übereinkommen ihren Mitgliedstaaten zuweist. In diesen Fällen können diese Mitgliedstaaten diese Rechte nicht einzeln ausüben.
 (3) Wo dieses Übereinkommen vorsieht, dass ein Beschluss von den «anwesenden
 und abstimmenden Vertragsparteien» mit Zweidrittelmehrheit oder einstimmig
 gefasst wird, bedeutet dies die «Vertragsparteien, die anwesend sind und eine
@@ -171,14 +176,14 @@ Gefährdete wandernde Arten: Anhang I
 
 (1) Anhang 1 enthält wandernde Arten, die gefährdet sind.
 (2) Eine wandernde Art kann in Anhang 1 aufgenommen werden, wenn zuverlässige Nachweise, einschliesslich der besten verfügbaren wissenschaftlichen Erkenntnisse, ergeben, dass die Art gefährdet ist.
-(3) Eine wandernde Art kann aus Anhang 1 gestrichen werden, wenn die Konferenz
-der Vertragsparteien bestimmt, dass
 3
 
 0.451.46
 
 Natur- und Heimatschutz
 
+(3) Eine wandernde Art kann aus Anhang 1 gestrichen werden, wenn die Konferenz
+der Vertragsparteien bestimmt, dass
 a)
 
 zuverlässige Nachweise, einschliesslich der besten verfügbaren wissenschaftlichen Erkenntnisse, ergeben, dass die Art nicht mehr gefährdet ist,
@@ -186,26 +191,28 @@ und
 
 b)
 
-die Art wahrscheinlich nicht neuerlich gefährdet wird, wenn der Schutz infolge der Streichung aus Anhang 1 entfällt.
+die Art wahrscheinlich nicht neuerlich gefährdet wird, wenn der Schutz
+infolge der Streichung aus Anhang 1 entfällt.
 
 (4) Vertragsparteien, die Arealstaaten einer in Anhang 1 aufgeführten wandernden
 Art sind, bemühen sich,
 a)
 
-diejenigen Habitate der Art zu erhalten und, soweit durchführbar und angebracht, wiederherzustellen, die von Bedeutung sind, um die Art vor der Gefahr des Aussterbens zu bewahren;
+diejenigen Habitate der Art zu erhalten und, soweit durchführbar und angebracht, wiederherzustellen, die von Bedeutung sind, um die Art vor der
+Gefahr des Aussterbens zu bewahren;
 
 b)
 
 die nachteiligen Auswirkungen von Tätigkeiten oder Hindernissen, welche
 die Wanderung der Art ernstlich erschweren oder verhindern, auszuschalten,
-zu beseitigen, auszugleichen beziehungsweise auf ein Mindestmass zu beschränken;
+zu beseitigen, auszugleichen beziehungsweise auf ein Mindestmass zu
+beschränken;
 
 c)
 
 Einflüsse, welche die Art zur Zeit gefährden oder weiter zu gefährden drohen, soweit durchführbar und angebracht zu verhüten, zu verringern oder zu
 überwachen und zu begrenzen, einschliesslich einer strengen Überwachung
-und Begrenzung der Einbürgerung nichtheimischer Arten oder der Überwachung, Begrenzung oder Ausmerzung bereits eingebürgerter nichtheimischer
-Arten.
+und Begrenzung der Einbürgerung nichtheimischer Arten oder der Überwachung, Begrenzung oder Ausmerzung bereits eingebürgerter nichtheimischer Arten.
 
 (5) Vertragsparteien, die Arealstaaten einer in Anhang 1 aufgeführten wandernden
 Art sind, verbieten es, Tiere aus der Natur zu entnehmen, die einer solchen Art
@@ -333,7 +340,8 @@ Wanderungen;
 
 d)
 
-den Austausch von Informationen über die betreffende wandernde Art, wobei dem Austausch von Forschungsergebnissen und entsprechenden Statistiken besondere Beachtung geschenkt wird;
+den Austausch von Informationen über die betreffende wandernde Art,
+wobei dem Austausch von Forschungsergebnissen und entsprechenden Statistiken besondere Beachtung geschenkt wird;
 
 e)
 
@@ -419,8 +427,9 @@ mindestens einem Drittel der Vertragsparteien jederzeit ausserordentliche Tagung
 der Konferenz der Vertragsparteien ein.
 (4) Die Konferenz der Vertragsparteien legt Finanzbestimmungen für dieses Übereinkommen fest und überprüft sie laufend. Auf jeder ihrer ordentlichen Tagungen
 verabschiedet die Konferenz der Vertragsparteien den Haushalt für die folgende
-Haushaltsperiode. Jede Vertragspartei zahlt einen Beitrag zu diesem Haushalt gemäss einem von der Konferenz vereinbarten Beitragsschlüssel. Die Finanzbestimmungen, zu denen die Bestimmungen über den Haushalt und den Beitragsschlüssel
-sowie deren Änderung gehören, werden durch einstimmigen Beschluss der anwesenden und abstimmenden Vertragsparteien angenommen.
+Haushaltsperiode. Jede Vertragspartei zahlt einen Beitrag zu diesem Haushalt
+gemäss einem von der Konferenz vereinbarten Beitragsschlüssel. Die Finanzbestimmungen, zu denen die Bestimmungen über den Haushalt und den Beitragsschlüssel sowie deren Änderung gehören, werden durch einstimmigen Beschluss der
+anwesenden und abstimmenden Vertragsparteien angenommen.
 (5) Auf jeder Tagung überprüft die Konferenz der Vertragsparteien die Durchführung dieses Übereinkommens; sie kann insbesondere
 7
 
@@ -518,39 +527,39 @@ eingesetzt worden ist, oder jeder Vertragspartei;
 
 b)
 
-Empfehlungen für Forschungsarbeiten über wandernde Arten und ihre Koordinierung, Auswertung der Ergebnisse dieser Forschungsarbeiten, um die
-Erhaltungssituation wandernder Arten festzustellen, und Berichte an die
+Empfehlungen für Forschungsarbeiten über wandernde Arten und ihre
+Koordinierung, Auswertung der Ergebnisse dieser Forschungsarbeiten, um
+die Erhaltungssituation wandernder Arten festzustellen, und Berichte an die
 Konferenz der Vertragsparteien über diese Situation und über Massnahmen
 zu ihrer Verbesserung;
 
 c)
 
-Empfehlungen an die Konferenz der Vertragsparteien darüber, welche wandernden Arten in die Anhänge 1 und 11 aufgenommen werden sollten, zusammen mit Angaben über das Verbreitungsgebiet dieser Arten;
+Empfehlungen an die Konferenz der Vertragsparteien darüber, welche wandernden Arten in die Anhänge 1 und 11 aufgenommen werden sollten,
+zusammen mit Angaben über das Verbreitungsgebiet dieser Arten;
 
 d)
 
-Empfehlungen an die Konferenz der Vertragsparteien darüber, welche bestimmten Erhaltungs- und Managementmassnahmen in Abkommen über
+Empfehlungen an die Konferenz der Vertragsparteien darüber, welche
+bestimmten Erhaltungs- und Managementmassnahmen in Abkommen über
 wandernde Arten aufzunehmen sind, und
 
 e)
 
 Empfehlungen an die Konferenz der Vertragsparteien für die Lösung von
 Problemen hinsichtlich der wissenschaftlichen Gesichtspunkte bei der
-Durchführung dieses Übereinkommens, insbesondere in bezug auf die
-Habitate der wandemden Arten.
-
-Art. IX
-
-Das Sekretariat
-
-(1) Für die Zwecke dieses Übereinkommens wird ein Sekretariat eingerichtet.
+Durchführung dieses Übereinkommens, insbesondere in bezug auf die Habitate der wandemden Arten.
 
 9
 
 0.451.46
+Art. IX
 
 Natur- und Heimatschutz
 
+Das Sekretariat
+
+(1) Für die Zwecke dieses Übereinkommens wird ein Sekretariat eingerichtet.
 (2) Nach Inkrafttreten dieses Übereinkommens stellt der Exekutivdirektor des
 Umweltprogramms der Vereinten Nationen das Sekretariat. In dem Ausmass und in
 der Weise, die er für angebracht hält, kann er durch geeignete zwischenstaatliche
@@ -575,7 +584,8 @@ ii) des Wissenschaftlichen Rates;
 b)
 
 es hält Verbindung mit und fördert die Verbindung zwischen den Vertragsparteien, den im Rahmen von Abkommen eingesetzten ständigen Gremien
-und anderen internationalen Organisationen, die mit wandernden Arten befasst sind;
+und anderen internationalen Organisationen, die mit wandernden Arten
+befasst sind;
 
 c)
 
@@ -615,22 +625,23 @@ Konferenz der Vertragsparteien nach Artikel VII Absatz 5 Buchstaben e, f
 und g abgegeben, oder der Beschlüsse, die nach Buchstabe h des genannten
 Absatzes gefasst wurden;
 
+AS 2004 1039
+
+Erhaltung der wandernden wildlebenden Tierarten
+
+0.451.46
+
 j)
 
 es unterrichtet die Öffentlichkeit über dieses Übereinkommen und seine
 Ziele, und
 
-AS 2004 1039
-
-Erhaltung der wandernden wildlebenden Tierarten
-
 k)
+
+es nimmt alle sonstigen Aufgaben wahr, die ihm im Rahmen dieses Übereinkommens oder von der Konferenz der Vertragsparteien übertragen werden.
 
 Art. X
 
-0.451.46
-
-es nimmt alle sonstigen Aufgaben wahr, die ihm im Rahmen dieses Übereinkommens oder von der Konferenz der Vertragsparteien übertragen werden.
 Änderung des Übereinkommens
 
 (1) Dieses Übereinkommen kann auf jeder ordentlichen oder ausserordentlichen
@@ -662,10 +673,6 @@ müssen dem Sekretariat mindestens sechzig Tage vor Beginn der Tagung vorliegen.
 Das Sekretariat übermittelt bis zu diesem Termin eingegangene Stellungnahmen
 danach unverzüglich den Vertragsparteien.
 (4) Änderungen werden mit Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien beschlossen.
-(5) Eine Änderung der Anhänge tritt für alle Vertragsparteien neunzig Tage nach
-der Tagung der Konferenz der Vertragsparteien in Kraft, auf der sie angenommen
-wurde; ausgenommen sind dabei solche Vertragsparteien, die einen Vorbehalt nach
-Absatz 6 anbringen.
 
 11
 
@@ -673,6 +680,10 @@ Absatz 6 anbringen.
 
 Natur- und Heimatschutz
 
+(5) Eine Änderung der Anhänge tritt für alle Vertragsparteien neunzig Tage nach
+der Tagung der Konferenz der Vertragsparteien in Kraft, auf der sie angenommen
+wurde; ausgenommen sind dabei solche Vertragsparteien, die einen Vorbehalt nach
+Absatz 6 anbringen.
 (6) Während des in Absatz 5 vorgesehenen Zeitraums von neunzig Tagen kann jede
 Vertragspartei durch schriftliche Notifikation an den Verwahrer hinsichtlich der
 Änderung einen Vorbehalt anbringen. Ein Vorbehalt zu einer Änderung kann durch
@@ -709,16 +720,15 @@ Vorbehalte
 (1) Allgemeine Vorbehalte zu diesem Übereinkommen sind nicht zulässig. Besondere Vorbehalte können nach diesem Artikel und Artikel XI gemacht werden.
 (2) Jeder Staat oder jede Organisation der regionalen Wirtschaftsintegration kann
 bei Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde bezüglich der Aufführung einer wandernden Art in Anhang 1 oder Anhang 11
-oder gegebenenfalls in beiden Anhängen einen besonderen Vorbehalt machen und
-wird sodann in bezug auf den Gegenstand dieses Vorbehalts nicht vor Ablauf von
-neunzig Tagen seit dem Zeitpunkt, zu dem der Verwahrer den Vertragsparteien die
-
 12
 
 Erhaltung der wandernden wildlebenden Tierarten
 
 0.451.46
 
+oder gegebenenfalls in beiden Anhängen einen besonderen Vorbehalt machen und
+wird sodann in bezug auf den Gegenstand dieses Vorbehalts nicht vor Ablauf von
+neunzig Tagen seit dem Zeitpunkt, zu dem der Verwahrer den Vertragsparteien die
 Notifikation über die Rücknahme des Vorbehalts übermittelt hat, als Vertragspartei
 angesehen.
 Art. XV
@@ -746,10 +756,9 @@ Inkrafttreten
 
 (1) Dieses Übereinkommen tritt am ersten Tag des dritten Monats nach Hinterlegung der fünfzehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Verwahrer in Kraft.
 (2) Für jeden Staat oder jede Organisation der regionalen Wirtschaftsintegration, die
-dieses Übereinkommen nach der Hinterlegung der fünfzehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde ratifizieren, annehmen, genehmigen
-oder ihm beitreten, tritt das Übereinkommen am ersten Tag des dritten Monats nach
-Hinterlegung der Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde
-durch den Staat oder die Organisation in Kraft.
+dieses Übereinkommen nach der Hinterlegung der fünfzehnten Ratifikations-,
+Annahme-, Genehmigungs- oder Beitrittsurkunde ratifizieren, annehmen, genehmigen oder ihm beitreten, tritt das Übereinkommen am ersten Tag des dritten Monats
+nach Hinterlegung der Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde durch den Staat oder die Organisation in Kraft.
 Art. XIX
 
 Kündigung
@@ -762,8 +771,6 @@ Verwahrer
 
 (1) Die Urschrift dieses Übereinkommens, die in deutscher, englischer, französischer, russischer und spanischer Sprache abgefasst ist, wobei jede Fassung gleichermassen verbindlich ist, wird beim Verwahrer hinterlegt. Dieser übermittelt allen
 Staaten und allen Organisationen der regionalen Wirtschaftsintegration, die das
-Übereinkommen unterzeichnet oder Beitrittsurkunden hinterlegt haben, beglaubigte
-Abschriften jeder dieser Fassungen.
 
 13
 
@@ -771,6 +778,8 @@ Abschriften jeder dieser Fassungen.
 
 Natur- und Heimatschutz
 
+Übereinkommen unterzeichnet oder Beitrittsurkunden hinterlegt haben, beglaubigte
+Abschriften jeder dieser Fassungen.
 (2) Der Verwahrer wird nach Beratung mit den beteiligten Regierungen amtliche
 Fassungen des Wortlauts dieses Übereinkommens in arabischer und chinesischer
 Sprache herstellen.
@@ -805,7 +814,8 @@ mit dem Namen der Art oder Unterart oder
 
 b)
 
-als Gesamtheit der wandernden Arten eines höheren Taxon oder eines bestimmten Teils dieses Taxon.
+als Gesamtheit der wandernden Arten eines höheren Taxon oder eines
+bestimmten Teils dieses Taxon.
 
 2. Sonstige Bezugnahmen auf höhere Taxa als Arten dienen nur der Information
 oder Klassifikation.
@@ -876,7 +886,7 @@ Addax nasomaculatus
 Gazella cuvieri
 Gazella dama
 Gazella dorcas (nur die nordwestafrikanische
-Popula tion)
+Population)
 Gazella leptoceros
 
 Aves
@@ -1000,7 +1010,8 @@ mit dem Namen der Art oder Unterart oder
 
 b)
 
-als Gesamtheit der wandernden Arten eines höheren Taxon oder eines bestimmten Teils dieses Taxon.
+als Gesamtheit der wandernden Arten eines höheren Taxon oder eines
+bestimmten Teils dieses Taxon.
 
 Wo auf ein höheres Taxon als das der Art Bezug genommen wird, bedeutet dies,
 wenn nichts anderes gesagt ist, dass der Abschluss von Abkommen allen wandernden Arten zu erheblichem Vorteil gereichen könnte.
@@ -1064,10 +1075,14 @@ Ostsee)
 Tursiops truncatus (die Populationen der Nord- und
 Ostsee, des westlichen Mittelmeeres und des Schwarzen
 Meeres)
-Stenella attenuata (die Population des östlichen tropischen Pazifiks)
-Stenella longirostris (die Population des östlichen tropischen Pazifiks)
-Stenella coeruleoalba (die Population des östlichen tropischen Pazifiks und des westlichen Mittelmeeres)
-Delphinus delphis (die Population der Nord- und Ostsee, des westlichen Mittelmeeres, des Schwarzen Meeres und des östlichen tropischen Pazifiks)
+Stenella attenuata (die Population des östlichen
+tropischen Pazifiks)
+Stenella longirostris (die Population des östlichen
+tropischen Pazifiks)
+Stenella coeruleoalba (die Population des östlichen
+tropischen Pazifiks und des westlichen Mittelmeeres)
+Delphinus delphis (die Population der Nord- und Ostsee, des westlichen Mittelmeeres, des Schwarzen
+Meeres und des östlichen tropischen Pazifiks)
 Orcaella brevirostris
 Cephalorhynchus commersonii (die südamerikanische
 Population)
@@ -1157,7 +1172,8 @@ Otididae
 
 Grus spp.*
 Anthropoides virgo
-Chlamydotis undulata * (nur die asiatischen Populationen)
+Chlamydotis undulata * (nur die asiatischen
+Populationen)
 Otis tarda
 
 Charadriiformes
@@ -1235,17 +1251,24 @@ Danaus plexippus
 
 Natur- und Heimatschutz
 
-Geltungsbereich des Übereinkommens am 10. Februar 2004
+Geltungsbereich am 1. Oktober 200711
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten
 Albanien
+Algerien
+Angola
+Antigua und Barbuda
 Argentinien*
 Australien
+Bangladesch
 Belarus
 Belgien
 Benin
@@ -1253,12 +1276,16 @@ Bolivien*
 Bulgarien
 Burkina Faso
 Chile
-China
+China*
 Hongkong
-Côte d’Ivoire
-Dänemark*
+Cook-Inseln
+Costa Rica
+Côte d'Ivoire
+Dänemarka*
 Deutschland
+Dschibuti
 Ecuador
+Eritrea
 Europäische Gemeinschaft
 (EG/EU/EWG)
 Finnland
@@ -1269,197 +1296,145 @@ Ghana
 Griechenland
 Guinea
 Guinea-Bissau
+Honduras
 Indien
 Irland
-Israel
-Italien
-Jordanien
-Kamerun
-Kenia
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Kroatien
-Lettland
-Libyen
-Liechtenstein
-Litauen
-Luxemburg
 
 11. Februar
-25. Mai
-10. Oktober
-26. Juni
-28. April
-11. Juli
-14. Januar
-16. Dezember
-30. August
-9. Oktober
-15. September
-
 1982
+25. Mai
 2001 B
+31. August
+2005 B
+28. April
+2006 B
+4. Juli
+2007
+10. Oktober
 1991 B
+26. Juni
 1991 B
+31. Juli
+2005 B
+28. April
 2003
+11. Juli
 1990 B
+14. Januar
 1986 B
-2002 B
+16. Dezember 2002 B
+30. August
 1999 B
+9. Oktober
 1989 B
-1981 B
+15. September 1981 B
 
-1. November
-1. September
-1. Januar
-1. September
-1. September
+1. November 1983
+1. September 2001
+1. Dezember 2005
+1. Dezember 2006
 1. Oktober
-1. April
-1. März
-1. November
+2007
 1. Januar
-1. November
-
-1983
-2001
 1992
-1991
-2003
+1. September 1991
+1. Dezember 2005
+1. September 2003
+1. Oktober
 1990
+1. April
 1986
+1. März
 2003
-1999
+1. November 1999
+1. Januar
 1990
-1983
+1. November 1983
 
 4. Juni
+1997
+8. Mai
+2006 B
+25. Mai
+2007
 7. Januar
+2003
 5. August
+1982
 31. Juli
-21. November
-
-1997
-2003
-1982
 1984
-2003
+6. Dezember 2003 B
+21. November 2003
+24. November 2004 B
 
 1. Juli
+1997
+1. August
+2006
+1. August
+2007
 1. Juli
-1. November
+2003
+1. November 1983
 1. Oktober
-1. Februar
-
-1997
-2003
-1983
 1984
+1. November 2004
+1. Februar
 2004
-
-1. August
-3. Oktober
-23. April
-14. Dezember
-15. März
-19. Januar
-29. Juli
-21. Mai
-19. Juni
-4. Mai
-5. August
-17. Mai
-26. August
-30. Oktober
-7. September
-26. Februar
-4. Oktober
-22. Juni
-17. Juli
-26. April
-24. Juni
-18. August
-8. Oktober
-30. November
-
-1983 N
-1988 B
-1990
-2000 B
-2000 B
-1988 B
-1999
-1993 B
-1995 B
-1982
-1983
-1983 B
-1983
-2000
-1981
-1999 B
-1999 B
-1990 B
-2000 B
-1999 B
-2002 B
-1997 B
-2001 B
-1982
-
-1. November
-1. Januar
-1. Juli
-1. August
-1. Juni
-1. April
-1. Oktober
-1. August
-1. September
-1. November
-1. November
-1. November
-1. November
-1. März
-1. November
-1. Mai
-1. Januar
-1. September
-1. Oktober
-1. Juli
-1. September
-1. November
 1. Februar
-1. November
+2005
 
+1. August
+1983 N
+3. Oktober
+1988 B
+23. April
+1990
+14. Dezember 2000 B
+15. März
+2000 B
+19. Januar
+1988 B
+29. Juli
+1999
+21. Mai
+1993 B
+19. Juni
+1995 B
+9. Januar
+2007 B
+4. Mai
+1982
+5. August
 1983
+
+1. November 1983
+1. Januar
 1989
+1. Juli
 1990
+1. August
 2001
+1. Juni
 2000
+1. April
 1988
+1. Oktober
 1999
+1. August
 1993
-1995
-1983
-1983
-1983
-1983
-2001
-1983
-1999
-2000
-1990
-2000
-1999
-2002
-1997
-2002
-1983
+1. September 1995
+1. April
+2007
+1. November 1983
+1. November 1983
+
+11
 
 22
 
-In-Kraft-Treten
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.451.46
 
@@ -1469,12 +1444,32 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Israel
+Italien
+Jordanien
+Kamerun
+Kap Verde
+Kasachstan
+Kenia
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Kroatien
+Lettland
+Liberia
+Libyen
+Liechtenstein
+Litauen
+Luxemburg
 Mali
 Malta
 Marokko*
 Mauretanien
+Mauritius
 Mazedonien
 Moldau
 Monaco
@@ -1484,7 +1479,8 @@ Niederlande*
 Niederländische Antillen
 Niger
 Nigeria
-Norwegen
+Norwegen*
+Österreich
 Pakistan
 Panama
 Paraguay
@@ -1492,211 +1488,165 @@ Peru
 Philippinen
 Polen
 Portugal
+Ruanda
 Rumänien
+Samoa
 São Tomé und Príncipe
 Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Slowakei
-Slowenien
-Somalia
-Spanien
-Sri Lanka
-Syrien*
-Südafrika
-Tadschikistan
-Tansania
-Togo
-Tschad
-Tschechische Republik
-Tunesien
-Uganda
-Ukraine
-Ungarn
-Uruguay
 
-28. Juli
-7. März
-12. August
-7. April
-26. August
-28. Februar
-1. März
-29. Juli
-7. Juli
-5. Juni
-5. Juni
-3. Juli
-15. Oktober
-30. Mai
-22. September
-20. Februar
-23. Oktober
-20. März
-15. November
-1. Februar
-21. Januar
-14. April
-22. Juli
-17. Dezember
-9. Juni
-7. April
-18. März
-14. Dezember
-20. November
-11. November
-12. Februar
-6. Juni
-31. März
-27. September
-13. November
-23. April
-9. November
-23. Juni
-8. Februar
-27. Mai
-16. Mai
-2. August
-12. Juli
-1. Februar
-
-In-Kraft-Treten
-
-1987 B
-2001
-1993
-1998
-1999 B
-2001
-1993 B
-1999 B
-2000 B
-1981
-1981
-1980
-1986 B
-1985
-1987 B
-1989 B
-1998
-1997 B
-1993
-1996 B
-1981
-1998 B
-2001 B
-1990 B
-1983
-1995 B
-1988 B
-1994 B
-1998 B
-1985
-1985
-1990
-2003
-1991 B
-2000 B
-1999 B
-1995
-1997
-1994 B
-1987 B
-2000
-1999 B
+17. Mai
 1983 B
+26. August
+1983
+30. Oktober
+2000
+7. September 1981
+14. Dezember 2005 B
+14. Januar
+2006 B
+26. Februar
+1999 B
+4. Oktober
+1999 B
+22. Juni
 1990 B
+17. Juli
+2000 B
+26. April
+1999 B
+13. August
+2004 B
+24. Juni
+2002 B
+18. August
+1997 B
+8. Oktober
+2001 B
+30. November 1982
+28. Juli
+1987 B
+7. März
+2001
+12. August
+1993
+7. April
+1998
+22. März
+2004 B
+26. August
+1999 B
+28. Februar
+2001
+1. März
+1993 B
+29. Juli
+1999 B
+7. Juli
+2000 B
+5. Juni
+1981
+5. Juni
+1981
+3. Juli
+1980
+15. Oktober
+1986 B
+30. Mai
+1985
+28. März
+2005 B
+22. September 1987 B
+20. Februar
+1989 B
+23. Oktober
+1998
+20. März
+1997 B
+15. November 1993
+1. Februar
+1996 B
+21. Januar
+1981
+18. Oktober
+2004 B
+14. April
+1998 B
+31. August
+2005 B
+22. Juli
+2001 B
+17. Dezember 1990 B
 
+1. November 1983
+1. November 1983
+1. März
+2001
+1. November 1983
+1. Mai
+2006
+1. Mai
+2006
+1. Mai
+1999
+1. Januar
+2000
+1. September 1990
 1. Oktober
-1. Juni
-1. November
+2000
 1. Juli
-1. November
+1999
+1. Dezember 2004
+1. September 2002
+1. November 1997
+1. Februar
+2002
+1. November 1983
+1. Oktober
+1987
+1. Juni
+2001
+1. November 1993
+1. Juli
+1998
+1. Juni
+2004
+1. November 1999
 1. April
+2001
 1. Juni
-1. November
+1993
+1. November 1999
 1. Oktober
-1. November
-1. November
-1. November
-1. Januar
-1. August
-1. Dezember
-1. Mai
-1. Januar
-1. Juni
-1. Februar
-1. Mai
-1. November
-1. Juli
-1. Dezember
-1. März
-1. November
-1. Juli
-1. Juni
-1. März
-1. Februar
-1. Februar
-1. Mai
-1. September
-1. Juli
-1. Dezember
-1. Februar
-1. Juli
-1. Februar
-1. September
-1. Mai
-1. August
-1. August
-1. November
-1. November
-1. Mai
-
-1987
-2001
-1993
-1998
-1999
-2001
-1993
-1999
 2000
-1983
-1983
-1983
+1. November 1983
+1. November 1983
+1. November 1983
+1. Januar
 1987
+1. August
 1985
-1987
+1. Juli
+2005
+1. Dezember 1987
+1. Mai
 1989
+1. Januar
 1999
+1. Juni
 1997
+1. Februar
 1994
+1. Mai
 1996
-1983
+1. November 1983
+1. Juni
+2005
+1. Juli
 1998
-2001
+1. November 2005
+1. Dezember 2001
+1. März
 1991
-1983
-1995
-1988
-1995
-1999
-1986
-1985
-1990
-2003
-1991
-2001
-1999
-1996
-1997
-1994
-1987
-2000
-1999
-1983
-1990
 23
 
 0.451.46
@@ -1707,39 +1657,130 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Schweden
+Schweiz
+Senegal
+Seychellen
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+Südafrika
+Syrien*
+Tadschikistan
+Tansania
+Togo
+Tschad
+Tschechische Republik
+Tunesien
+Uganda
+Ukraine
+Ungarn
+Uruguay
 Usbekistan
 Vereinigtes Königreich*
 Insel Man
 Zypern
 
-12. Juni
-23. Juli
-20. August
+9. Juni
+1983
+7. April
+1995 B
+18. März
+1988 B
+4. Februar
+2005 B
+14. Dezember 1994 B
+20. November 1998 B
+11. November 1985
+12. Februar
+1985
+6. Juni
+1990
+27. September 1991 B
+31. März
+2003
+13. November 2000 B
+23. April
+1999 B
+9. November 1995
+23. Juni
+1997
+8. Februar
+1994 B
+27. Mai
+1987 B
+16. Mai
+2000
 2. August
+1999 B
+12. Juli
+1983 B
+1. Februar
+1990 B
+12. Juni
+1998 B
+23. Juli
+1985
+20. August
+1992
+2. August
+2001
+
+1. November 1983
+1. Juli
+1995
+1. Juni
+1988
+1. August
+2005
+1. März
+1995
+1. Februar
+1999
+1. Februar
+1986
+1. Mai
+1985
+1. September 1990
+1. Dezember 1991
+1. Juli
+2003
+1. Februar
+2001
+1. Juli
+1999
+1. Februar
+1996
+1. September 1997
+1. Mai
+1994
+1. August
+1987
+1. August
+2000
+1. November 1999
+1. November 1983
+1. Mai
+1990
+1. September 1998
+1. Oktober
+1985
+1. November 1992
+1. November 2001
 
 *
 
-24
-
-In-Kraft-Treten
-
-1998 B
-1985
-1992
-2001
-
-1. September
-1. Oktober
-1. November
-1. November
-
+Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereinkommen gilt nicht für Grönland und Färöer.
 
-1998
-1985
-1992
-2001
+24
