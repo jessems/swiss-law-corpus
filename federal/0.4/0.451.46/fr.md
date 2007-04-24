@@ -4,25 +4,24 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convention du 23 juin 1979 sur la conservation des espèces migratrices appartenant à la faune sauvage (avec annexes)"
 lang: "fr"
-version: "2004-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20040210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20040210-fr-pdf-a.pdf"
+version: "2007-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20070425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20070425-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
+0.451.46
+
 Convention
 sur la conservation des espèces migratrices
 appartenant à la faune sauvage
-
-0.451.46
-
 Conclue à Bonn le 23 juin 1979
 Approuvée par l’Assemblée fédérale le 14 décembre 19941
 Instrument d’adhésion déposé par la Suisse le 7 avril 1995
 Entrée en vigueur pour la Suisse le 1er juillet 1995
 
-(Etat le 24 février 2004)
+(Etat le 1er octobre 2007)
 
 Les Parties contractantes,
 Reconnaissant que la faune sauvage, dans ses formes innombrables, constitue un
@@ -36,8 +35,9 @@ vue mésologique, écologique, génétique, scientifique, esthétique, récréat
 éducatif, social et économique;
 Soucieuse, en particulier, des espèces animales sauvages qui effectuent des migrations qui leur font franchir des limites de juridiction nationale ou dont les migrations
 se déroulent à l’extérieur de ces limites;
-Reconnaissant que les Etats sont et se doivent d’être les protecteurs des espèces migratrices sauvages qui vivent à l’intérieur des limites de leur juridiction nationale ou
-qui franchissent ces limites;
+Reconnaissant que les Etats sont et se doivent d’être les protecteurs des espèces
+migratrices sauvages qui vivent à l’intérieur des limites de leur juridiction nationale
+ou qui franchissent ces limites;
 Convaincues qu’une conservation et une gestion efficaces des espèces migratrices
 appartenant à la faune sauvage requièrent une action concertée de tous les Etats à
 l’intérieur des limites de juridiction nationale dans lesquelles ces espèces séjournent
@@ -45,15 +45,6 @@ l’intérieur des limites de juridiction nationale dans lesquelles ces espèces
 Rappelant la Recommandation 32 du Plan d’Action adopté par la Conférence des
 Nations Unies sur l’environnement (Stockholm, 1972), dont la vingt-septième session de l’Assemblée générale des Nations Unies a pris note avec satisfaction,
 sont convenues de ce qui suit:
-Art. 1
-1.
-
-Interprétation
-
-Aux fins de la présente Convention:
-a)
-
-«Espèce migratrice» signifie l’ensemble de la population ou toute partie séparée géographiquement de la population de toute espèce ou de tout taxon
 
 RO 1996 2354; FF 1994 III 917
 1
@@ -62,16 +53,27 @@ RO 1996 2353
 1
 
 0.451.46
+Art. 1
 
 Protection de la nature et du paysage
 
-inférieur d’animaux sauvages, dont une fraction importante franchit cycliquement et de façon prévisible une ou plusieurs des limites de juridiction nationale;
+Interprétation
+
+1. Aux fins de la présente Convention:
 
 2
 
+a)
+
+«Espèce migratrice» signifie l’ensemble de la population ou toute partie
+séparée géographiquement de la population de toute espèce ou de tout taxon
+inférieur d’animaux sauvages, dont une fraction importante franchit cycliquement et de façon prévisible une ou plusieurs des limites de juridiction
+nationale;
+
 b)
 
-«Etat de conservation d’une espèce migratrice» signifie l’ensemble des influences qui, agissant sur cette espèce migratrice, peuvent affecter à long
+«Etat de conservation d’une espèce migratrice» signifie l’ensemble des
+influences qui, agissant sur cette espèce migratrice, peuvent affecter à long
 terme sa répartition et l’importance de sa population;
 
 c)
@@ -85,14 +87,15 @@ ni ne risque de diminuer à long terme;
 3) il existe, et il continuera d’exister dans un avenir prévisible, un habitat
 suffisant pour que la population de cette espèce migratrice se maintienne à long terme; et
 4) la répartition et les effectifs de la population de cette espèce migratrice
-sont proches de leur étendue et de leur niveau historiques dans la mesure où il existe des écosystèmes susceptibles de convenir à ladite espèce et dans la mesure où cela est compatible avec une gestion sage de
-la faune sauvage;
+sont proches de leur étendue et de leur niveau historiques dans la
+mesure où il existe des écosystèmes susceptibles de convenir à ladite
+espèce et dans la mesure où cela est compatible avec une gestion sage
+de la faune sauvage;
 
 d)
 
 «L’état de conservation» sera considéré comme «défavorable» lorsqu’une
-quelconque des conditions énoncées au sous-paragraphe c) ci-dessus n’est
-pas remplie;
+quelconque des conditions énoncées au sous-par. c) ci-dessus n’est pas remplie;
 
 e)
 
@@ -107,34 +110,40 @@ survole à un moment quelconque le long de son itinéraire habituel de migration
 
 g)
 
-«Habitat» signifie toute zone à l’intérieur de l’aire de répartition d’une espèce migratrice qui offre les conditions de vie nécessaires à l’espèce en
+«Habitat» signifie toute zone à l’intérieur de l’aire de répartition d’une
+espèce migratrice qui offre les conditions de vie nécessaires à l’espèce en
 question;
 
 h)
 
 «Etat de l’aire de répartition» signifie, pour une espèce migratrice donnée,
-tout Etat (et, le cas échéant, toute autre Partie visée au sous-paragraphe k)
+tout Etat (et, le cas échéant, toute autre Partie visée au sous-par. k)
 ci-dessous) qui exerce sa juridiction sur une partie quelconque de l’aire de
-répartition de cette espèce migratrice, ou encore, un Etat dont les navires battant son pavillon procèdent à des prélèvements sur cette espèce en dehors
-des limites de juridiction nationale;
-
-i)
-
-«Effectuer un prélèvement» signifie prélever, chasser, pêcher, capturer, harceler, tuer délibérément ou tenter d’entreprendre l’une quelconque des actions précitées;
+répartition de cette espèce migratrice, ou encore, un Etat dont les navires bat-
 
 Conservation des espèces migratrices appartenant à la faune sauvage
 
 0.451.46
 
+tant son pavillon procèdent à des prélèvements sur cette espèce en dehors
+des limites de juridiction nationale;
+i)
+
+«Effectuer un prélèvement» signifie prélever, chasser, pêcher, capturer, harceler, tuer délibérément ou tenter d’entreprendre l’une quelconque des
+actions précitées;
+
 j)
 
 «Accord» signifie un accord international portant sur la conservation d’une
-ou de plusieurs espèces migratrices au sens des Articles IV et V de la présente Convention; et
+ou de plusieurs espèces migratrices au sens des Art. IV et V de la présente
+Convention; et
 
 k)
 
-«Partie» signifie un Etat ou toute organisation d’intégration économique régionale constituée par des Etats souverains et ayant compétence pour négocier, conclure et appliquer des accords internationaux dans les matières couvertes par la présente Convention, à l’égard desquels la présente Convention
-est en vigueur.
+«Partie» signifie un Etat ou toute organisation d’intégration économique
+régionale constituée par des Etats souverains et ayant compétence pour
+négocier, conclure et appliquer des accords internationaux dans les matières
+couvertes par la présente Convention, à l’égard desquels la présente Convention est en vigueur.
 
 2. S’agissant de questions qui relèvent de leur compétence, les organisations
 d’intégration économique régionale, Parties à la présente Convention, en leur nom
@@ -156,38 +165,33 @@ prennent individuellement ou en coopération les mesures appropriées et nécess
 pour conserver ces espèces et leur habitat.
 2. Les Parties reconnaissent le besoin de prendre des mesures en vue d’éviter
 qu’une espèce migratrice ne devienne une espèce en danger.
-3.
-
-En particulier, les Parties:
+3. En particulier, les Parties:
 a)
 
 devraient promouvoir des travaux de recherche relatifs aux espèces migratrices, coopérer à ces travaux ou les faire bénéficier de leur soutien;
 
 b)
 
-s’efforcent d’accorder une protection immédiate aux espèces migratrices figurant à l’Annexe I; et
+s’efforcent d’accorder une protection immédiate aux espèces migratrices
+figurant à l’Annexe I; et
 
 c)
 
 s’efforcent de conclure des Accords portant sur la conservation et la gestion
 des espèces migratrices figurant à l’Annexe II.
 
-Art. III
-1.
-
-Espèces migratrices en danger: Annexe I
-
-L’Annexe I énumère des espèces migratrices en danger.
-
-2. Une espèce migratrice peut figurer à l’Annexe 1 à condition qu’il soit établi sur
-la base de données probantes, notamment des meilleures données scientifiques disponibles, que cette espèce est en danger.
-
 3
 
 0.451.46
+Art. III
 
 Protection de la nature et du paysage
 
+Espèces migratrices en danger: Annexe I
+
+1. L’Annexe I énumère des espèces migratrices en danger.
+2. Une espèce migratrice peut figurer à l’Annexe 1 à condition qu’il soit établi sur la
+base de données probantes, notamment des meilleures données scientifiques disponibles, que cette espèce est en danger.
 3. Une espèce migratrice peut être supprimée de l’Annexe 1 lorsque la Conférence
 des Parties constate:
 a)
@@ -200,7 +204,8 @@ b)
 que ladite espèce ne risque pas d’être à nouveau mise en danger en raison du
 défaut de protection résultant de sa suppression de l’Annexe I.
 
-4. Les Parties qui sont des Etats de l’aire de répartition d’une espèce migratrice figurant à l’Annexe 1 s’efforcent:
+4. Les Parties qui sont des Etats de l’aire de répartition d’une espèce migratrice
+figurant à l’Annexe 1 s’efforcent:
 a)
 
 de conserver et, lorsque cela est possible et approprié, de restaurer ceux des
@@ -209,9 +214,9 @@ danger d’extinction;
 
 b)
 
-de prévenir, d’éliminer, de compenser ou de minimiser, lorsque cela est approprié, les effets négatifs des activités ou des obstacles qui constituent une
-gêne sérieuse à la migration de ladite espèce ou qui rendent cette migration
-impossible; et
+de prévenir, d’éliminer, de compenser ou de minimiser, lorsque cela est
+approprié, les effets négatifs des activités ou des obstacles qui constituent
+une gêne sérieuse à la migration de ladite espèce ou qui rendent cette migration impossible; et
 
 c)
 
@@ -220,8 +225,9 @@ les facteurs qui mettent en danger ou risquent de mettre en danger davantage
 ladite espèce, notamment en contrôlant strictement l’introduction d’espèces
 exotiques ou en surveillant ou éliminant celles qui ont déjà été introduites.
 
-5. Les Parties qui sont des Etats de l’aire de répartition d’une espèce migratrice figurant à l’Annexe 1 interdisent le prélèvement d’animaux appartenant à cette espèce.
-Des dérogations à cette interdiction ne peuvent être accordées que lorsque:
+5. Les Parties qui sont des Etats de l’aire de répartition d’une espèce migratrice
+figurant à l’Annexe 1 interdisent le prélèvement d’animaux appartenant à cette
+espèce. Des dérogations à cette interdiction ne peuvent être accordées que lorsque:
 a)
 
 le prélèvement est effectué à des fins scientifiques;
@@ -245,24 +251,28 @@ dans le temps. Ces prélèvements ne devraient pas porter préjudice à ladite e
 6. La Conférence des Parties peut recommander aux Parties qui sont des Etats de
 l’aire de répartition d’une espèce migratrice figurant à l’Annexe 1 de prendre toute
 autre mesure jugée propre à favoriser ladite espèce.
-7. Les Parties informent aussitôt que possible le Secrétariat de toute dérogation accordée aux termes du paragraphe 5 du présent Article.
-Art. IV
-
-Espèces migratrices devant faire l’objet d’Accords: Annexe II
-
-1. L’Annexe Il énumère des espèces migratrices dont l’état de conservation est défavorable et qui nécessitent la conclusion d’accords internationaux pour leur conservation et leur gestion, ainsi que celles dont l’état de conservation bénéficierait d’une
+7. Les Parties informent aussitôt que possible le Secrétariat de toute dérogation
+accordée aux termes du par. 5 du présent Article.
 
 4
 
 Conservation des espèces migratrices appartenant à la faune sauvage
 
+Art. IV
+
 0.451.46
 
-manière significative de la coopération internationale qui résulterait d’un accord international.
-2. Lorsque les circonstances le justifient, une espèce migratrice peut figurer à la
-fois à l’Annexe 1 et à l’Annexe II.
-3. Les Parties qui sont des Etats de l’aire de répartition des espèces migratrices figurant à l’Annexe II s’efforcent de conclure des Accords lorsque ceux-ci sont susceptibles de bénéficier à ces espèces; elles devraient donner priorité aux espèces
-dont l’état de conservation est défavorable.
+Espèces migratrices devant faire l’objet d’Accords: Annexe II
+
+1. L’Annexe Il énumère des espèces migratrices dont l’état de conservation est
+défavorable et qui nécessitent la conclusion d’accords internationaux pour leur
+conservation et leur gestion, ainsi que celles dont l’état de conservation bénéficierait
+d’une manière significative de la coopération internationale qui résulterait d’un
+accord international.
+2. Lorsque les circonstances le justifient, une espèce migratrice peut figurer à la fois
+à l’Annexe 1 et à l’Annexe II.
+3. Les Parties qui sont des Etats de l’aire de répartition des espèces migratrices figurant à l’Annexe II s’efforcent de conclure des Accords lorsque ceux-ci sont susceptibles de bénéficier à ces espèces; elles devraient donner priorité aux espèces dont
+l’état de conservation est défavorable.
 4. Les Parties sont invitées à prendre des mesures en vue de conclure des accords
 portant sur toute population ou toute partie séparée géographiquement de la population de toute espèce ou de tout taxon inférieur d’animaux sauvages dont une fraction
 franchit périodiquement une ou plusieurs des limites de juridiction nationale.
@@ -273,22 +283,23 @@ Art. V
 Lignes directrices relatives à la conclusion d’Accords
 
 1. L’objet de chaque Accord sera d’assurer le rétablissement ou le maintien de
-l’espèce migratrice concernée dans un état de conservation favorable. Chaque Accord devrait traiter de ceux des aspects de la conservation et de la gestion de ladite
-espèce migratrice qui permettent d’atteindre cet objectif
+l’espèce migratrice concernée dans un état de conservation favorable. Chaque
+Accord devrait traiter de ceux des aspects de la conservation et de la gestion de
+ladite espèce migratrice qui permettent d’atteindre cet objectif
 2. Chaque Accord devrait couvrir l’ensemble de l’aire de répartition de l’espèce
 migratrice concernée et devrait être ouvert à l’adhésion de tous les Etats de l’aire de
 répartition de ladite espèce qu’ils soient Parties à la présente Convention ou non.
-3. Un Accord devrait, chaque fois que cela est possible, porter sur plus d’une espèce migratrice.
-4.
-
-Chaque Accord devrait:
+3. Un Accord devrait, chaque fois que cela est possible, porter sur plus d’une espèce
+migratrice.
+4. Chaque Accord devrait:
 a)
 
 identifier l’espèce migratrice qui en fait l’objet;
 
 b)
 
-décrire l’aire de répartition et l’itinéraire de migration de ladite espèce migratrice;
+décrire l’aire de répartition et l’itinéraire de migration de ladite espèce
+migratrice;
 
 c)
 
@@ -303,19 +314,22 @@ e)
 
 prévoir des procédures pour le règlement des différends susceptibles de survenir entre les Parties audit Accord; et
 
-f)
-
-interdire, au minimum, à l’égard de toute espèce migratrice appartenant à
-l’ordre des cétacés, tout prélèvement qui ne serait pas autorisé à l’égard de
-ladite espèce migratrice aux termes de tout autre accord multilatéral et prévoir que les Etats qui ne sont pas Etats de l’aire de répartition de ladite espèce migratrice pourront adhérer audit Accord.
-
 5
 
 0.451.46
+f)
 
 Protection de la nature et du paysage
 
+interdire, au minimum, à l’égard de toute espèce migratrice appartenant à
+l’ordre des cétacés, tout prélèvement qui ne serait pas autorisé à l’égard de
+ladite espèce migratrice aux termes de tout autre accord multilatéral et prévoir que les Etats qui ne sont pas Etats de l’aire de répartition de ladite
+espèce migratrice pourront adhérer audit Accord.
+
 5. Tout Accord, lorsque cela s’avère approprié et possible, devrait aussi et notamment prévoir:
+
+6
+
 a)
 
 des examens périodiques de l’état de conservation de l’espèce migratrice
@@ -354,8 +368,7 @@ et répartis d’une manière adéquate le long des itinéraires de migration;
 g)
 
 lorsque cela paraît souhaitable, la mise à la disposition de l’espèce migratrice
-concernée de nouveaux habitats qui lui soient favorables ou encore la
-réintroduction de cette espèce dans de tels habitats;
+concernée de nouveaux habitats qui lui soient favorables ou encore la réintroduction de cette espèce dans de tels habitats;
 
 h)
 
@@ -380,22 +393,21 @@ la mise en place de procédures pour coordonner les actions en vue de la suppres
 
 l)
 
-l’échange d’informations sur des menaces sérieuses pesant sur l’espèce migratrice en question;
+l’échange d’informations sur des menaces sérieuses pesant sur l’espèce
+migratrice en question;
+
+Conservation des espèces migratrices appartenant à la faune sauvage
+
+0.451.46
 
 m) des procédures d’urgence permettant de renforcer considérablement et rapidement les mesures de conservation au cas où l’état de conservation de
 l’espèce migratrice concernée viendrait à être sérieusement affecté; et
 n)
 
-6
-
 des mesures visant à faire connaître au public le contenu et les objectifs de
 l’Accord.
 
-Conservation des espèces migratrices appartenant à la faune sauvage
-
 Art. VI
-
-0.451.46
 
 Etats de l’aire de répartition
 
@@ -420,27 +432,17 @@ La Conférence des Parties
 2. Le Secrétariat convoque une session de la Conférence des Parties deux ans au
 plus tard après l’entrée en vigueur de la présente Convention.
 3. Par la suite, le Secrétariat convoque à trois ans d’intervalle au plus, une session
-ordinaire de la Conférence des Parties, à moins que la Conférence n’en décide autrement, et à tout moment, des sessions extraordinaires de la Conférence lorsqu’un
+ordinaire de la Conférence des Parties, à moins que la Conférence n’en décide
+autrement, et à tout moment, des sessions extraordinaires de la Conférence lorsqu’un
 tiers au moins des Parties en fait la demande écrite.
 4. La Conférence des Parties établit le règlement financier de la présente Convention, et le soumet à un examen régulier. La Conférence des Parties, à chacune de ses
 sessions ordinaires, adopte le budget pour l’exercice suivant. Chacune des Parties
-contribue à ce budget selon un barème qui sera convenu par la Conférence. Le règlement financier, y compris les dispositions relatives au budget et au barème des
-contributions, ainsi que ses modifications, sont adoptés à l’unanimité des Parties présentes et votantes.
+contribue à ce budget selon un barème qui sera convenu par la Conférence. Le
+règlement financier, y compris les dispositions relatives au budget et au barème des
+contributions, ainsi que ses modifications, sont adoptés à l’unanimité des Parties
+présentes et votantes.
 5. A chacune de ses sessions, la Conférence des Parties procède à un examen de
 l’application de la présente Convention et peut, en particulier:
-a)
-
-passer en revue et évaluer l’état de conservation des espèces migratrices;
-
-b)
-
-passer en revue les progrès accomplis en matière de conservation des
-espèces migratrices et, en particulier, de celles qui sont inscrites aux Annexes I et II;
-
-c)
-
-prendre toute disposition et fournir toutes directives éventuellement nécessaires pour permettre au Conseil scientifique et au Secrétariat de s’acquitter
-de leurs fonctions;
 
 7
 
@@ -448,10 +450,25 @@ de leurs fonctions;
 
 Protection de la nature et du paysage
 
+a)
+
+passer en revue et évaluer l’état de conservation des espèces migratrices;
+
+b)
+
+passer en revue les progrès accomplis en matière de conservation des espèces migratrices et, en particulier, de celles qui sont inscrites aux Annexes I et
+II;
+
+c)
+
+prendre toute disposition et fournir toutes directives éventuellement nécessaires pour permettre au Conseil scientifique et au Secrétariat de s’acquitter
+de leurs fonctions;
+
 d)
 
-recevoir et examiner tout rapport présenté par le Conseil scientifique, le Secrétariat, toute Partie ou tout organisme permanent constitué aux termes d’un
-Accord;
+recevoir et examiner tout rapport présenté par le Conseil scientifique, le
+Secrétariat, toute Partie ou tout organisme permanent constitué aux termes
+d’un Accord;
 
 e)
 
@@ -461,7 +478,8 @@ en application des Accords;
 f)
 
 dans les cas où un Accord n’aura pas été conclu, recommander la convocation de réunions des Parties qui sont des Etats de l’aire de répartition d’une
-espèce migratrice ou d’un groupe d’espèces migratrices pour discuter de mesures destinées à améliorer l’état de conservation de ces espèces;
+espèce migratrice ou d’un groupe d’espèces migratrices pour discuter de
+mesures destinées à améliorer l’état de conservation de ces espèces;
 
 g)
 
@@ -483,6 +501,13 @@ n’en soit disposé autrement par la présente Convention.
 de la protection, de la conservation et de la gestion des espèces migratrices et appartenant aux catégories mentionnées ci-dessous, qui a informé le Secrétariat de son
 désir de se faire représenter aux sessions de la Conférence des Parties par des observateurs, est admise à le faire à moins qu’un tiers au moins des Parties présentes ne
 s’y oppose:
+
+8
+
+Conservation des espèces migratrices appartenant à la faune sauvage
+
+0.451.46
+
 a)
 
 les organisations ou institutions internationales gouvernementales ou non
@@ -499,28 +524,19 @@ Art. VIII
 
 Le Conseil scientifique
 
-1. La Conférence des Parties, lors de sa première session, institue un Conseil
-scientifique chargé de fournir des avis sur des questions scientifiques.
-
-8
-
-Conservation des espèces migratrices appartenant à la faune sauvage
-
-0.451.46
-
+1. La Conférence des Parties, lors de sa première session, institue un Conseil scientifique chargé de fournir des avis sur des questions scientifiques.
 2. Toute Partie peut nommer un expert qualifié comme membre du Conseil scientifique. Le Conseil scientifique comprend, en outre, des experts qualifiés, choisis et
-nommés en tant que membres par la Conférence des Parties; le nombre de ces experts, les critères applicables à leur choix, et la durée de leur mandat sont déterminés
-par la Conférence des Parties.
-3. Le Conseil scientifique se réunit à l’invitation du Secrétariat et à la demande de
-la Conférence des Parties.
+nommés en tant que membres par la Conférence des Parties; le nombre de ces
+experts, les critères applicables à leur choix, et la durée de leur mandat sont déterminés par la Conférence des Parties.
+3. Le Conseil scientifique se réunit à l’invitation du Secrétariat et à la demande de la
+Conférence des Parties.
 4. Sous réserve de l’approbation de la Conférence des Parties, le Conseil scientifique établit son propre règlement intérieur.
 5. La Conférence des Parties décide des fonctions du Conseil scientifique, qui peuvent être notamment:
 a)
 
 donner des avis scientifiques à la Conférence des Parties, au Secrétariat, et,
 sur approbation de la Conférence des Parties, à tout organe établi aux termes
-de la présente Convention ou aux termes d’un Accord, ou encore à toute
-Partie;
+de la présente Convention ou aux termes d’un Accord, ou encore à toute Partie;
 
 b)
 
@@ -536,7 +552,8 @@ répartition de ces espèces;
 
 d)
 
-faire des recommandations à la Conférence des Parties portant sur des mesures particulières de conservation et de gestion à inclure dans des Accords relatifs aux espèces migratrices; et
+faire des recommandations à la Conférence des Parties portant sur des mesures particulières de conservation et de gestion à inclure dans des Accords
+relatifs aux espèces migratrices; et
 
 e)
 
@@ -544,31 +561,32 @@ recommander à la Conférence des Parties les mesures susceptibles de résoudre 
 la présente Convention, et notamment ceux qui concernent les habitats des
 espèces migratrices.
 
-Art. IX
-1.
-
-Le Secrétariat
-
-Pour les besoins de la présente Convention, il est établi un Secrétariat.
-
-2. Dès l’entrée en vigueur de la présente Convention, le Directeur exécutif du Programme des Nations Unies pour l’environnement fournit le Secrétariat. Dans les limites et d’une manière qu’il jugera adéquates, il pourra bénéficier du concours
-d’organisations et d’institutions internationales ou nationales appropriées, intergouvernementales ou non gouvernementales, techniquement compétentes dans le domaine de la protection, de la conservation et de la gestion de la faune sauvage.
-3. Dans le cas où le Programme des Nations Unies pour l’environnement ne se
-trouverait plus à même de pourvoir au Secrétariat, la Conférence des Parties prendra
-les dispositions nécessaires pour y pourvoir autrement.
-
 9
 
 0.451.46
-4.
+Art. IX
 
 Protection de la nature et du paysage
 
-Les fonctions du Secrétariat sont les suivantes:
+Le Secrétariat
+
+1. Pour les besoins de la présente Convention, il est établi un Secrétariat.
+2. Dès l’entrée en vigueur de la présente Convention, le Directeur exécutif du Programme des Nations Unies pour l’environnement fournit le Secrétariat. Dans les
+limites et d’une manière qu’il jugera adéquates, il pourra bénéficier du concours
+d’organisations et d’institutions internationales ou nationales appropriées, intergouvernementales ou non gouvernementales, techniquement compétentes dans le
+domaine de la protection, de la conservation et de la gestion de la faune sauvage.
+3. Dans le cas où le Programme des Nations Unies pour l’environnement ne se
+trouverait plus à même de pourvoir au Secrétariat, la Conférence des Parties prendra
+les dispositions nécessaires pour y pourvoir autrement.
+4. Les fonctions du Secrétariat sont les suivantes:
 a)
 
 i)
 ii)
+
+2
+
+10
 
 prendre les dispositions nécessaires à la tenue des sessions de la Conférence des Parties et fournir les services nécessaires à la tenue de ces
 sessions;
@@ -577,13 +595,14 @@ scientifique et fournir les services nécessaires à la tenue de ces sessions;
 
 b)
 
-maintenir des relations avec les Parties,2 les organismes permanents qui auront été institués aux termes d’Accords et les autres organisations internationales s’intéressant aux espèces migratrices, et favoriser les relations entre les
-Parties, entre celles-ci et les organismes et organisations eux-mêmes;
+maintenir des relations avec les Parties,2 les organismes permanents qui
+auront été institués aux termes d’Accords et les autres organisations internationales s’intéressant aux espèces migratrices, et favoriser les relations
+entre les Parties, entre celles-ci et les organismes et organisations euxmêmes;
 
 c)
 
-obtenir de toute source appropriée des rapports et autres informations qui favoriseront les objectifs et l’application de la présente Convention et prendre
-les dispositions nécessaires pour en assurer la diffusion adéquate;
+obtenir de toute source appropriée des rapports et autres informations qui
+favoriseront les objectifs et l’application de la présente Convention et prendre les dispositions nécessaires pour en assurer la diffusion adéquate;
 
 d)
 
@@ -602,7 +621,7 @@ migratrices inscrites aux Annexes I et II;
 
 g)
 
-promouvoir la conclusion d'Accords sous la conduite de la Conférence des
+promouvoir la conclusion d’Accords sous la conduite de la Conférence des
 Parties;
 
 h)
@@ -614,8 +633,14 @@ Accords;
 i)
 
 tenir et publier une liste des recommandations faites par la Conférence des
-Parties en application des sous-paragraphes e), f) et g) du paragraphe 5 de
-l’Article VII ainsi que des décisions prises en application du sous-paragraphe h) du même paragraphe;
+Parties en application des sous-paragraphes e), f) et g) du par. 5 de l’Art. VII
+ainsi que des décisions prises en application du sous-paragraphe h) du même
+paragraphe;
+RO 2004 1039
+
+Conservation des espèces migratrices appartenant à la faune sauvage
+
+0.451.46
 
 j)
 
@@ -631,60 +656,54 @@ Art. X
 Amendements à la Convention
 
 1. La présente Convention peut être amendée à toute session, ordinaire ou extraordinaire, de la Conférence des Parties.
-2.
-
-Toute Partie peut présenter une proposition d’amendement.
-
-3. Le texte de toute proposition d’amendement accompagné de son exposé des motifs est communiqué au Secrétariat cent cinquante jours au moins avant la session à
-2
-
-10
-
-RO 2004 1039
-
-Conservation des espèces migratrices appartenant à la faune sauvage
-
-0.451.46
-
-laquelle il est examiné et fait l’objet, dans les délais les plus brefs, d’une communication du Secrétariat à toutes les Parties. Toute observation portant sur le texte de la
+2. Toute Partie peut présenter une proposition d’amendement.
+3. Le texte de toute proposition d’amendement accompagné de son exposé des
+motifs est communiqué au Secrétariat cent cinquante jours au moins avant la session
+à laquelle il est examiné et fait l’objet, dans les délais les plus brefs, d’une communication du Secrétariat à toutes les Parties. Toute observation portant sur le texte de la
 proposition d’amendement émanant des Parties est communiquée au Secrétariat
 soixante jours au moins avant l’ouverture de la session. Le Secrétariat, immédiatement après l’expiration de ce délai, communique aux Parties toutes les observations
 reçues à ce jour.
 4. Les amendements sont adoptés à la majorité des deux tiers des Parties présentes
 et votantes.
-5. Tout amendement adopté entrera en vigueur pour toutes les Parties qui l’ont accepté le premier jour du troisième mois suivant la date à laquelle deux tiers des Parties auront déposé auprès du Dépositaire un instrument d’acceptation. Pour toute
+5. Tout amendement adopté entrera en vigueur pour toutes les Parties qui l’ont
+accepté le premier jour du troisième mois suivant la date à laquelle deux tiers des
+Parties auront déposé auprès du Dépositaire un instrument d’acceptation. Pour toute
 Partie qui aura déposé un instrument d’acceptation après la date à laquelle deux tiers
-des Parties auront déposé un instrument d’acceptation, l’amendement entrera en vigueur à l’égard de ladite Partie le premier jour du troisième mois après le dépôt de
+des Parties auront déposé un instrument d’acceptation, l’amendement entrera en
+vigueur à l’égard de ladite Partie le premier jour du troisième mois après le dépôt de
 son instrument d’acceptation.
 Art. XI
 
 Amendements aux Annexes
 
 1. Les Annexes I et II peuvent être amendées à toute session, ordinaire ou extraordinaire, de la Conférence des Parties.
-2.
-
-Toute Partie peut présenter une proposition d’amendement.
-
-3. Le texte de toute proposition d’amendement accompagné de son exposé des motifs, fondé sur les meilleures données scientifiques disponibles, est communiqué au
-Secrétariat cent cinquante jours au moins avant la session et fait l’objet, dans les plus
-brefs délais, d’une communication du Secrétariat à toutes les Parties. Toute observation portant sur le texte de la proposition d’amendement émanant des Parties
+2. Toute Partie peut présenter une proposition d’amendement.
+3. Le texte de toute proposition d’amendement accompagné de son exposé des
+motifs, fondé sur les meilleures données scientifiques disponibles, est communiqué
+au Secrétariat cent cinquante jours au moins avant la session et fait l’objet, dans les
+plus brefs délais, d’une communication du Secrétariat à toutes les Parties. Toute
+observation portant sur le texte de la proposition d’amendement émanant des Parties
 est communiquée au Secrétariat soixante jours au moins avant l’ouverture de la session. Le Secrétariat, immédiatement après l’expiration de ce délai, communique aux
 Parties toutes les observations reçues à ce jour.
 4. Les amendements sont adoptés à la majorité des deux tiers des Parties présentes
 et votantes.
-5. Un amendement aux Annexes entrera en vigueur à l’égard de toutes les Parties,
-à l’exception de celles qui auront fait une réserve conformément au paragraphe 6
-ci-dessous, quatre-vingt-dix jours après la session de la Conférence des Parties à laquelle il aura été adopté.
-6. Au cours du délai de quatre-vingt-dix jours prévu au paragraphe 5 ci-dessus,
-toute Partie peut, par notification écrite au Dépositaire, faire une réserve audit amendement. Une réserve à un amendement peut être retirée par notification écrite au Dépositaire; l’amendement entrera alors en vigueur pour ladite Partie quatre-vingt-dix
-jours après le retrait de ladite réserve.
 
 11
 
 0.451.46
-Art. XII
 
 Protection de la nature et du paysage
+
+5. Un amendement aux Annexes entrera en vigueur à l’égard de toutes les Parties, à
+l’exception de celles qui auront fait une réserve conformément au par. 6 ci-dessous,
+quatre-vingt-dix jours après la session de la Conférence des Parties à laquelle il aura
+été adopté.
+6. Au cours du délai de quatre-vingt-dix jours prévu au par. 5 ci-dessus, toute Partie
+peut, par notification écrite au Dépositaire, faire une réserve audit amendement. Une
+réserve à un amendement peut être retirée par notification écrite au Dépositaire;
+l’amendement entrera alors en vigueur pour ladite Partie quatre-vingt-dix jours après
+le retrait de ladite réserve.
+Art. XII
 
 Incidences de la Convention sur les conventions internationales
 et les législations
@@ -703,30 +722,19 @@ Art. XIII
 
 Règlement des différends
 
-1. Tout différend survenant entre deux ou plusieurs Parties à la présente Convention relativement à l’interprétation ou l’application des dispositions de la présente
-Convention fera l’objet de négociations entre les Parties concernées.
-2. Si ce différend ne peut être réglé de la façon prévue au paragraphe 1 ci-dessus,
-les Parties peuvent, d’un commun accord, soumettre le différend à l’arbitrage, notamment à celui de la Cour permanente d’Arbitrage de La Haye, et les Parties ayant
-soumis le différend seront liées par la décision arbitrale.
+1. Tout différend survenant entre deux ou plusieurs Parties à la présente Convention
+relativement à l’interprétation ou l’application des dispositions de la présente Convention fera l’objet de négociations entre les Parties concernées.
+2. Si ce différend ne peut être réglé de la façon prévue au par. 1 ci-dessus, les Parties peuvent, d’un commun accord, soumettre le différend à l’arbitrage, notamment à
+celui de la Cour permanente d’Arbitrage de La Haye, et les Parties ayant soumis le
+différend seront liées par la décision arbitrale.
 Art. XIV
 
 Réserves
 
 1. Les dispositions de la présente Convention ne peuvent faire l’objet de réserves
 générales. Des réserves spéciales peuvent être faites conformément aux dispositions
-du présent Article et à celles4 de l’Article XI.
-2. Tout Etat ou toute organisation d’intégration économique régionale peut, en déposant son instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
-faire une réserve spéciale à l’égard de la mention soit dans l’Annexe I, soit dans
-l’Annexe 11, soit encore dans les Annexes I et II, de toute espèce migratrice. Il ne
-sera donc pas considéré comme Partie à l’égard de l’objet de ladite réserve jusqu’à
-l’expiration d’un délai de quatre-vingt-dix jours à partir de la date à laquelle le Dépositaire aura notifié aux Parties le retrait de cette réserve.
-Art. XV
+du présent Article et à celles4 de l’Art. XI.
 
-Signature
-
-La présente Convention est ouverte à Bonn à la signature de tous les Etats ou de
-toute organisation d’intégration économique régionale jusqu’au vingt-deux juin
-1980.
 3
 4
 
@@ -737,9 +745,23 @@ RO 2004 1039
 
 Conservation des espèces migratrices appartenant à la faune sauvage
 
-Art. XVI
-
 0.451.46
+
+2. Tout Etat ou toute organisation d’intégration économique régionale peut, en
+déposant son instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
+faire une réserve spéciale à l’égard de la mention soit dans l’Annexe I, soit dans
+l’Annexe 11, soit encore dans les Annexes I et II, de toute espèce migratrice. Il ne
+sera donc pas considéré comme Partie à l’égard de l’objet de ladite réserve jusqu’à
+l’expiration d’un délai de quatre-vingt-dix jours à partir de la date à laquelle le
+Dépositaire aura notifié aux Parties le retrait de cette réserve.
+Art. XV
+
+Signature
+
+La présente Convention est ouverte à Bonn à la signature de tous les Etats ou de
+toute organisation d’intégration économique régionale jusqu’au vingt-deux juin
+1980.
+Art. XVI
 
 Ratification, acceptation, approbation
 
@@ -750,16 +772,17 @@ Art. XVII
 
 Adhésion
 
-La présente Convention sera ouverte à l’adhésion de tous les Etats ou de toutes organisations d’intégration économique régionale non signataires à compter du
+La présente Convention sera ouverte à l’adhésion de tous les Etats ou de toutes
+organisations d’intégration économique régionale non signataires à compter du
 vingt-deux juin 1980. Les instruments d’adhésion seront déposés auprès du Dépositaire.
 Art. XVIII
 
 Entrée en vigueur
 
-1. La présente Convention entrera en vigueur le premier jour du troisième mois
-suivant la date du dépôt du quinzième instrument de ratification, d’acceptation,
+1. La présente Convention entrera en vigueur le premier jour du troisième mois suivant la date du dépôt du quinzième instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion auprès du Dépositaire.
-2. Pour tout Etat ou toute organisation d’intégration économique régionale qui ratifiera, acceptera ou approuvera la présente Convention ou qui y adhérera après le dépôt du quinzième instrument de ratification, d’acceptation, d’approbation ou
+2. Pour tout Etat ou toute organisation d’intégration économique régionale qui ratifiera, acceptera ou approuvera la présente Convention ou qui y adhérera après le
+dépôt du quinzième instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion, la présente Convention entrera en vigueur le premier jour du troisième
 mois suivant le dépôt par ledit Etat ou par ladite organisation de son instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion.
@@ -770,30 +793,31 @@ Dénonciation
 Toute Partie peut dénoncer, à tout moment, la présente Convention par notification
 écrite adressée au Dépositaire. Cette dénonciation prendra effet douze mois après la
 réception de ladite notification par le Dépositaire.
+
+13
+
+0.451.46
 Art. XX
+
+Protection de la nature et du paysage
 
 Dépositaire
 
-1. Le texte original de la présente Convention en langues allemande, anglaise, espagnole, française et russe, chacune de ces versions étant également authentique,
-sera déposé auprès du Dépositaire. Le Dépositaire transmettra des copies certifiées
-conformes de chacune de ces versions à tous les Etats et à toutes les organisations
+1. Le texte original de la présente Convention en langues allemande, anglaise, espagnole, française et russe, chacune de ces versions étant également authentique, sera
+déposé auprès du Dépositaire. Le Dépositaire transmettra des copies certifiées conformes de chacune de ces versions à tous les Etats et à toutes les organisations
 d’intégration économique régionale qui auront signé la présente Convention ou qui
 auront déposé un instrument d’adhésion.
 2. Le Dépositaire, après s’être consulté avec les Gouvernements intéressés, préparera des versions officielles du texte de la présente Convention en langues arabe et
 chinoise.
 3. Le Dépositaire informera tous les Etats et toutes les organisations d’intégration
-économique régionale signataires de la présente Convention, tous ceux qui y ont adhéré, ainsi que le Secrétariat, de toute signature, de tout dépôt d’instrument de ratification, d’acceptation, d’approbation ou d’adhésion, de l’entrée en vigueur de la
+économique régionale signataires de la présente Convention, tous ceux qui y ont
+adhéré, ainsi que le Secrétariat, de toute signature, de tout dépôt d’instrument de
+ratification, d’acceptation, d’approbation ou d’adhésion, de l’entrée en vigueur de la
 présente Convention, de tout amendement qui y aura été apporté, de toute réserve
 spéciale et de toute notification de dénonciation.
-13
-
-0.451.46
-
-Protection de la nature et du paysage
-
 4. Dès l’entrée en vigueur de la présente Convention, une copie certifiée conforme
 en sera transmise par le Dépositaire au Secrétariat de l’Organisation des Nations
-Unies aux fins d’enregistrement et de publication conformément à l’Article 102 de la
+Unies aux fins d’enregistrement et de publication conformément à l’Art. 102 de la
 Charte des Nations Unies5.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
@@ -813,9 +837,7 @@ Annexe I
 
 Conservation des espèces migratrices
 Interprétation
-1.
-
-Les espèces migratrices figurant à la présente Annexe sont désignées:
+1. Les espèces migratrices figurant à la présente Annexe sont désignées:
 a)
 
 par le nom de l’espèce ou de la sous-espèce; ou
@@ -825,7 +847,8 @@ b)
 par l’ensemble des espèces migratrices appartenant à un taxon supérieur ou à
 une partie désignée dudit taxon.
 
-2. Les autres références à des taxons supérieurs à l’espèce sont données uniquement à titre d’information ou à des fins de classification.
+2. Les autres références à des taxons supérieurs à l’espèce sont données uniquement
+à titre d’information ou à des fins de classification.
 3. L’abréviation «(s.l.)» sert à indiquer que le nom scientifique est utilisé dans son
 sens large.
 4. Un astérisque (*) placé après le nom d’une espèce indique que ladite espèce, ou
@@ -1011,9 +1034,7 @@ Annexe II
 
 Conservation et gestion des espèces migratrices
 Interprétation
-1.
-
-Les espèces migratrices figurant à la présente Annexe sont désignées:
+1. Les espèces migratrices figurant à la présente Annexe sont désignées:
 a)
 
 par le nom de l’espèce ou de la sous-espèce; ou
@@ -1027,7 +1048,8 @@ Sauf indication contraire, lorsqu’il est fait référence à un taxon supérie
 il est entendu que toutes les espèces migratrices appartenant audit taxon sont susceptibles de bénéficier de manière significative de la conclusion d’Accords.
 2. L’abréviation «spp.» suivant le nom d’une famille ou d’un genre sert à désigner
 toutes les espèces migratrices appartenant à cette famille ou à ce genre.
-3. Les autres références à des taxons supérieurs à l’espèce sont données uniquement à titre d’information ou à des fins de classification.
+3. Les autres références à des taxons supérieurs à l’espèce sont données uniquement
+à titre d’information ou à des fins de classification.
 4. L’abréviation «(s.l.)» sert à indiquer que le nom scientifique est utilisé dans son
 sens large.
 5. Un astérisque (*) placé après le nom d’une espèce ou d’un taxon supérieur indique que ladite espèce ou une population géographiquement isolée de ladite espèce,
@@ -1057,8 +1079,8 @@ Inia geoffrensis
 Delphinapterus leucas
 Monodon monoceros
 Phocoena phocoena (les populations de la mer du Nord
-et de la Baltique, de la partie occidentale de
-l’Atlantique Nord, et de la mer Noire)
+et de la Baltique, de la partie occidentale de l’Atlantique
+Nord, et de la mer Noire)
 Neophocaena phocaenoides
 Phocoenoides dalli
 
@@ -1069,6 +1091,8 @@ Delphinidae
 Delphinidae
 
 Ziphiidae
+
+9
 
 0.451.46
 
@@ -1083,14 +1107,19 @@ Lagenorhynchus australis
 Grampus griseus (les populations de la mer du Nord et
 de la Baltique seulement)
 Tursiops truncatus (les populations de la mer du Nord et
-de la Baltique, de la partie occidentale de la Méditerranée, et de la mer Noire)
+de la Baltique, de la partie occidentale de la
+Méditerranée, et de la mer Noire)
 Stenella attenuata (la population des régions tropicales
 du Pacifique oriental)
-Stenella longirostris (les populations des régions tropicales du Pacifique oriental)
-Stenella coeruleoalba (les populations des régions tropicales du Pacifique oriental et de la partie occidentale de la Méditerranée)
+Stenella longirostris (les populations des régions
+tropicales du Pacifique oriental)
+Stenella coeruleoalba (les populations des régions
+tropicales du Pacifique oriental et de la partie
+occidentale de la Méditerranée)
 Delphinus delphis (les populations de la mer du Nord et
-de la Baltique, de la partie occidentale de la Méditerranée, de la mer Noire, et des régions tropicales du
-Pacifique oriental)
+de la Baltique, de la partie occidentale de la
+Méditerranée, de la mer Noire, et des régions
+tropicales du Pacifique oriental)
 Orcaella brevirostris
 Cephalorhynchus commersonii (la population
 d’Amerique du Sud)
@@ -1103,16 +1132,6 @@ et de la Baltique seulement)9
 Berardius bairdii
 Hyperoodon ampullatus
 
-Pinnipedia
-Phocidae
-
-9
-
-Phoca vitulina (les populations de la Baltique et de la
-mer de Wadden seulement)
-Halichoerus grypus (les populations de la Baltique seulement)
-Monachus monachus*
-
 Appellation antérieure: Globicephala melaena (les populations de la mer du Nord et de la
 Baltique seulement)
 
@@ -1121,6 +1140,15 @@ Baltique seulement)
 0.451.46
 
 Protection de la nature et du paysage
+
+Pinnipedia
+Phocidae
+
+Phoca vitulina (les populations de la Baltique et de la
+mer de Wadden seulement)
+Halichoerus grypus (les populations de la Baltique
+seulement)
+Monachus monachus*
 
 Proboscidea
 Elephantidae
@@ -1168,10 +1196,20 @@ Pandionidae
 Accipitridae
 Falconidae
 
+10
+
+20
+
 C. spp.
 Pandion haliaetus
 A. spp.*
 F. spp.
+
+Appellation antérieure: Lama vicugna*.
+
+Conservation des espèces migratrices appartenant à la faune sauvage
+
+0.451.46
 
 Galliformes
 Phasianidae
@@ -1182,21 +1220,11 @@ Gruiformes
 Gruidae
 Otididae
 
-10
-
-20
-
 Grus spp.*
 Anthropoides virgo
 Chlamydotis undulata * (les populations d’Asie
 seulement)
 Otis tarda
-
-Appellation antérieure: Lama vicugna*.
-
-Conservation des espèces migratrices appartenant à la faune sauvage
-
-0.451.46
 
 Charadriiformes
 Recurvirostridae
@@ -1250,6 +1278,11 @@ Acipenseriformes
 Acipenseridae
 
 A cipenser fulvescens
+21
+
+0.451.46
+
+Protection de la nature et du paysage
 
 Insecta
 Lepidoptera
@@ -1257,13 +1290,7 @@ Danaidae
 
 Danaus plexippus
 
-21
-
-0.451.46
-
-Protection de la nature et du paysage
-
-Champ d'application de la convention le 10 février 2004
+Champ d'application le 1er octobre 200711
 Etats parties
 
 Ratification
@@ -1273,10 +1300,15 @@ succession (S)
 
 Afrique du Sud
 Albanie
+Algérie
 Allemagne
+Angola
+Antigua-et-Barbuda
 Arabie Saoudite
 Argentine*
 Australie
+Autriche
+Bangladesh
 Bélarus
 Belgique
 Bénin
@@ -1284,41 +1316,31 @@ Bolivie*
 Bulgarie
 Burkina Faso
 Cameroun
+Cap-Vert
 Chili
-Chine
+Chine*
 Hong Kong
 Chypre
 Communauté européenne
 (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
+Costa-Rica
 Côte d'Ivoire
 Croatie
-Danemark*
-Egypte
-Equateur
-Espagne
-Finlande
-France*
-Gambie
-Ghana
-Géorgie
-Grèce
-Guinée
-Guinée-Bissau
-Hongrie
-Inde
-Irlande
-Israël
-Italie
-Jordanie
+Danemark* a
 
 27 septembre
 25 mai
+31 août
 31 juillet
+28 avril
+4 juillet
 17 décembre
 10 octobre
 26 juin
+28 mars
+31 juillet
 28 avril
 11 juillet
 14 janvier
@@ -1326,14 +1348,20 @@ Jordanie
 30 août
 9 octobre
 7 septembre
+14 décembre
 15 septembre
 
 1991 A
 2001 A
+2005 A
 1984
+2006 A
+2007
 1990 A
 1991 A
 1991 A
+2005 A
+2005 A
 2003
 1990 A
 1986 A
@@ -1341,37 +1369,36 @@ Jordanie
 1999 A
 1989 A
 1981
+2005 A
 1981 A
 
-1er décembre
-1er septembre
-1er octobre
+1er décembre 1991
+1er septembre 2001
+1er décembre 2005
+1er octobre 1984
+1er décembre 2006
+1er octobre 2007
 1er mars
-1er janvier
-1er septembre
-1er septembre
-1er octobre
-1er avril
-1er mars
-1er novembre
-1er janvier
-1er novembre
-1er novembre
-
 1991
-2001
-1984
-1991
+1er janvier
 1992
-1991
-2003
-1990
+1er septembre 1991
+2005
+1er juillet
+1er décembre 2005
+1er septembre 2003
+1er octobre 1990
+1er avril
 1986
+1er mars
 2003
-1999
+1er novembre 1999
+1er janvier
 1990
-1983
-1983
+1er novembre 1983
+1er mai
+2006
+1er novembre 1983
 
 4 juin
 2 août
@@ -1380,112 +1407,44 @@ Jordanie
 2001
 
 1er juillet
-1er novembre
-
 1997
-2001
+1er novembre 2001
 
 1er août
 4 octobre
 22 juin
+25 mai
 7 janvier
 17 juillet
 5 août
-11 février
-21 novembre
-12 février
-3 octobre
-23 avril
-14 décembre
-19 janvier
-15 mars
-29 juillet
-21 mai
-19 juin
-12 juillet
-4 mai
-5 août
-17 mai
-26 août
-30 octobre
 
 1983 S
 1999 A
 1990 A
+2007
 2003
 2000 A
 1982
-1982
-2003
-1985
-1988 A
-1990
-2000 A
-1988 A
-2000 A
-1999
-1993 A
-1995 A
-1983 A
-1982
-1983
-1983 A
-1983
-2000
 
-1er novembre
+1er novembre 1983
 1er janvier
-1er septembre
-1er juillet
-1er octobre
-1er novembre
-1er novembre
-1er février
-1er mai
-1er janvier
-1er juillet
-1er août
-1er avril
-1er juin
-1er octobre
-1er août
-1er septembre
-1er novembre
-1er novembre
-1er novembre
-1er novembre
-1er novembre
-1er mars
-
-1983
 2000
-1990
+1er septembre 1990
+1er août
+2007
+1er juillet
 2003
-2000
-1983
-1983
-2004
-1985
-1989
-1990
-2001
-1988
-2000
-1999
-1993
-1995
-1983
-1983
-1983
-1983
-1983
-2001
+1er octobre 2000
+1er novembre 1983
+
+11
 
 22
 
 Entrée en vigueur
 
-0.451.46
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Conservation des espèces migratrices appartenant à la faune sauvage
 
@@ -1496,8 +1455,31 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Djibouti
+Egypte
+Equateur
+Erythrée
+Espagne
+Finlande
+France*
+Gambie
+Géorgie
+Ghana
+Grèce
+Guinée
+Guinée-Bissau
+Honduras
+Hongrie
+Iles Cook
+Inde
+Irlande
+Israël
+Italie
+Jordanie
+Kazakhstan
 Kenya
 Lettonie
+Libéria
 Libye
 Liechtenstein
 Lituanie
@@ -1506,43 +1488,43 @@ Macédoine
 Mali
 Malte
 Maroc*
+Maurice
 Mauritanie
 Moldova
 Monaco
 Mongolie
 Niger
 Nigéria
-Norvège
+Norvège*
 Nouvelle-Zélande
 Ouganda
 Ouzbékistan
-Pakistan
-Panama
-Paraguay
-Pays-Bas*
-Antilles néerlandaises
-Pérou
-Philippines
-Pologne
-Portugal
-République tchèque
-Roumanie
-Royaume-Uni*
-Ile de Man
-Sao Tomé-et-Principe
-Sénégal
-Slovaquie
-Slovénie
-Somalie
-Sri Lanka
-Suède
-Suisse
-Syrie*
-Tadjikistan
-Tanzanie
 
+6 décembre
+11 février
+21 novembre
+24 novembre
+12 février
+3 octobre
+23 avril
+14 décembre
+15 mars
+19 janvier
+29 juillet
+21 mai
+19 juin
+9 janvier
+12 juillet
+8 mai
+4 mai
+5 août
+17 mai
+26 août
+30 octobre
+14 janvier
 26 février
 26 avril
+13 août
 24 juin
 18 août
 8 octobre
@@ -1551,6 +1533,7 @@ Tanzanie
 28 juillet
 7 mars
 12 août
+22 mars
 7 avril
 28 février
 1er mars
@@ -1561,35 +1544,36 @@ Tanzanie
 7 juillet
 16 mai
 12 juin
-22 septembre
-20 février
-23 octobre
-5 juin
-5 juin
-20 mars
-15 novembre
-1er février
-21 janvier
-8 février
-14 avril
-23 juillet
-20 août
-22 juillet
-18 mars
-14 décembre
-20 novembre
-11 novembre
-6 juin
-9 juin
-7 avril
-31 mars
-13 novembre
-23 avril
+
+0.451.46
 
 Entrée en vigueur
 
+2003 A
+1982
+2003
+2004 A
+1985
+1988 A
+1990
+2000 A
+2000 A
+1988 A
+1999
+1993 A
+1995 A
+2007 A
+1983 A
+2006 A
+1982
+1983
+1983 A
+1983
+2000
+2006 A
 1999 A
 1999 A
+2004 A
 2002 A
 1997 A
 2001 A
@@ -1598,6 +1582,7 @@ Entrée en vigueur
 1987 A
 2001
 1993
+2004 A
 1998
 2001
 1993 A
@@ -1608,120 +1593,75 @@ Entrée en vigueur
 2000 A
 2000
 1998 A
-1987 A
-1989 A
-1998
-1981
-1981
-1997 A
-1993
-1996 A
-1981
-1994 A
-1998 A
-1985
-1992
-2001 A
-1988 A
-1994 A
-1998 A
-1985
-1990
-1983
-1995 A
-2003
-2000 A
-1999 A
 
-1er mai
-1er juillet
-1er septembre
-1er novembre
+1er novembre 2004
+1er novembre 1983
 1er février
-1er novembre
-1er novembre
-1er octobre
-1er juin
-1er novembre
-1er juillet
-1er avril
-1er juin
-1er novembre
-1er novembre
-1er janvier
-1er août
-1er octobre
-1er août
-1er septembre
-1er décembre
-1er mai
-1er janvier
-1er novembre
-1er novembre
-1er juin
+2004
+2005
 1er février
 1er mai
-1er novembre
-1er mai
-1er juillet
-1er octobre
-1er novembre
-1er décembre
-1er juin
-1er mars
-1er février
-1er février
-1er septembre
-1er novembre
-1er juillet
-1er juillet
-1er février
-1er juillet
-
-1999
-1999
-2002
-1997
-2002
-1983
-1999
-1987
-2001
-1993
-1998
-2001
-1993
-1999
-1983
-1987
 1985
-2000
-2000
-1998
-1987
+1er janvier
 1989
-1999
-1983
-1983
-1997
-1994
-1996
-1983
-1994
-1998
-1985
-1992
-2001
-1988
-1995
-1999
-1986
+1er juillet
 1990
-1983
-1995
-2003
+1er août
 2001
+1er juin
+2000
+1988
+1er avril
+1er octobre 1999
+1er août
+1993
+1er septembre 1995
+1er avril
+2007
+1er novembre 1983
+2006
+1er août
+1er novembre 1983
+1er novembre 1983
+1er novembre 1983
+1er novembre 1983
+1er mars
+2001
+2006
+1er mai
+1er mai
 1999
+1er juillet
+1999
+1er décembre 2004
+1er septembre 2002
+1er novembre 1997
+1er février
+2002
+1er novembre 1983
+1er novembre 1999
+1er octobre 1987
+1er juin
+2001
+1er novembre 1993
+1er juin
+2004
+1er juillet
+1998
+1er avril
+2001
+1er juin
+1993
+1er novembre 1999
+1er novembre 1983
+1er janvier
+1987
+1er août
+1985
+1er octobre 2000
+1er août
+2000
+1er septembre 1998
 23
 
 0.451.46
@@ -1735,12 +1675,66 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pakistan
+Panama
+Paraguay
+Pays-Bas*
+Antilles néerlandaises
+Pérou
+Philippines
+Pologne
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni*
+Ile de Man
+Rwanda
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Seychelles
+Slovaquie
+Slovénie
+Somalie
+Sri Lanka
+Suède
+Suisse
+Syrie*
+Tadjikistan
+Tanzanie
 Tchad
 Togo
 Tunisie
 Ukraine
 Uruguay
 
+22 septembre
+20 février
+23 octobre
+5 juin
+5 juin
+20 mars
+15 novembre
+1er février
+21 janvier
+8 février
+14 avril
+23 juillet
+20 août
+18 octobre
+31 août
+22 juillet
+18 mars
+4 février
+14 décembre
+20 novembre
+11 novembre
+6 juin
+9 juin
+7 avril
+31 mars
+13 novembre
+23 avril
 23 juin
 9 novembre
 27 mai
@@ -1748,29 +1742,99 @@ Uruguay
 1er février
 
 *
+a
 
 24
 
 Entrée en vigueur
 
+1987 A
+1989 A
+1998
+1981
+1981
+1997 A
+1993
+1996 A
+1981
+1994 A
+1998 A
+1985
+1992
+2004 A
+2005 A
+2001 A
+1988 A
+2005 A
+1994 A
+1998 A
+1985
+1990
+1983
+1995 A
+2003
+2000 A
+1999 A
 1997
 1995
 1987 A
 1999 A
 1990 A
 
-1er septembre
-1er février
-1er août
-1er novembre
+1er décembre 1987
 1er mai
+1989
+1er janvier
+1999
+1er novembre 1983
+1er novembre 1983
+1er juin
+1997
+1994
+1er février
+1er mai
+1996
+1er novembre 1983
+1994
+1er mai
+1er juillet
+1998
+1er octobre 1985
+1er novembre 1992
+1er juin
+2005
+1er novembre 2005
+1er décembre 2001
+1er juin
+1988
+1er août
+2005
+1995
+1er mars
+1er février
+1999
+1er février
+1986
+1er septembre 1990
+1er novembre 1983
+1er juillet
+1995
+1er juillet
+2003
+1er février
+2001
+1er juillet
+1999
+1er septembre 1997
+1er février
+1996
+1er août
+1987
+1er novembre 1999
+1er mai
+1990
 
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
 en anglais pourront être obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-
-1997
-1996
-1987
-1999
-1990
+La Convention n'est pas applicable au Groenland et aux îles Feroé
