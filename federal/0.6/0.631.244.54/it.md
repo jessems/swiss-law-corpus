@@ -4,8 +4,8 @@ sr: "0.631.244.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/453_449_468"
 title: "Convenzione doganale dell'8 giugno 1961 concernente l'importazione temporanea di materiale professionale (con All.)"
 lang: "it"
-version: "2005-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/453_449_468/20050429/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-453_449_468-20050429-it-pdf-a.pdf"
+version: "2007-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/453_449_468/20070425/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-453_449_468-20070425-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 7 marzo 19632
 Istrumento di ratificazione depositato dalla Svizzera il 30 aprile 1963
 Entrata in vigore per la Svizzera il 31 luglio 1963
 
-(Stato 24 maggio 2005)
+(Stato 25 aprile 2007)
 
 Preambolo
 I Governi firmatari della presente Convenzione,
@@ -45,13 +45,13 @@ d’importazione;
 (b) «ammissione temporanea» l’importazione temporanea in franchigia di merci,
 senza restrizioni né divieti ma con l’onere della riesportazione;
 RU 1963 468; FF 1962 II 1177 ediz. ted. 1161 ediz. franc.
-1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
 Art. 1 del DF del 7 mar. 1963 (RU 1963 459).
 3
 RS 0.632.21
+1
 
 1
 
@@ -65,8 +65,7 @@ Ordinamento generale
 Capo II
 Ammissione temporanea
 Art. 2
-Ciascuna Parte Contraente vincolata da un Allegato alla presente Convenzione
-concede l’ammissione temporanea del materiale menzionato nell’Allegato con riserva
+Ciascuna Parte Contraente vincolata da un Allegato alla presente Convenzione concede l’ammissione temporanea del materiale menzionato nell’Allegato con riserva
 delle disposizioni dell’Allegato stesso e degli Articoli 1 a 22. Il termine «materiale»
 concerne sia gli apparecchi ausiliari sia gli accessori.
 Art. 3
@@ -95,8 +94,7 @@ essere riesportato perché staggito, l’obbligo di riesportazione è sospeso fi
 sequestro, sempre che questo non sia stato operato a domanda di privati.
 2
 
-Importazione temporanea di
-materiale professionale
+Importazione temporanea di materiale professionale
 
 0.631.244.54
 
@@ -116,8 +114,7 @@ menomano l’applicazione delle ulteriori agevolezze che talune Parti Contraenti
 accordano o volessero accordare, in virtù di disposizioni unilaterali o di accordi.
 Art. 10
 I territori di Parti Contraenti, costituitesi in unione doganale od economica, possono
-essere considerati, per l’applicazione della presente Convenzione, come un solo
-territorio.
+essere considerati, per l’applicazione della presente Convenzione, come un solo territorio.
 Art. 11
 Le disposizioni della presente Convenzione non ostano all’applicazione delle restrizioni e dei controlli che derivano dagli ordinamenti nazionali fondati su considerazioni che attengono alla moralità, alla sicurezza o alla sanità pubblica oppure su
 motivi d’ordine veterinario o fitopatologico, o che si riferiscono alla protezione dei
@@ -151,9 +148,8 @@ concernenti uno o più allegati in vigore, solo le Parti vincolate a detti Alleg
 diritto di voto.
 4. L’Assemblea è in numero quando la maggioranza delle Parti è rappresentata.
 Art. 14
-1. Ogni controversia tra le Parti Contraenti, concernente l’interpretazione o
-l’applicazione della presente Convenzione, sarà al possibile composta mediante
-negoziato tra le Parti in litigio.
+1. Ogni controversia tra le Parti Contraenti, concernente l’interpretazione o l’applicazione della presente Convenzione, sarà al possibile composta mediante negoziato
+tra le Parti in litigio.
 2. Ogni controversia che non sia stata accomodata mediante negoziato sarà sottoposta, dalle Parti in causa, alle Parti Contraenti, che, riunite conformemente alle
 disposizioni dell’Articolo 13, l’esamineranno ed esprimeranno i loro pareri alfine di
 ricomporla.
@@ -171,8 +167,7 @@ aperta alla loro adesione.
 3. Nel caso di cui al numero 1, lettera (b), la Convenzione è sottoposta alla ratificazione degli Stati firmatari, conformemente alle rispettive procedure costituzionali.
 4
 
-Importazione temporanea di
-materiale professionale
+Importazione temporanea di materiale professionale
 
 0.631.244.54
 
@@ -185,9 +180,9 @@ ad altri allegati mediante notificazione al Segretario del Consiglio.
 6. Gli strumenti di ratificazione o di adesione saranno depositati presso il Segretario
 del Consiglio.
 Art. 16
-1. La presente Convenzione entra in vigore, in quanto concerne un determinato allegato, tre mesi dopo che cinque dei paesi, menzionati nel numero 1 dell’Articolo 15,
-l’abbiano firmata senza riserva di ratificazione oppure abbiano depositato il loro
-strumento di ratificazione o d’adesione, e si siano impegnati ad applicare le
+1. La presente Convenzione entra in vigore, in quanto concerne un determinato
+allegato, tre mesi dopo che cinque dei paesi, menzionati nel numero 1 dell’Articolo 15, l’abbiano firmata senza riserva di ratificazione oppure abbiano depositato il
+loro strumento di ratificazione o d’adesione, e si siano impegnati ad applicare le
 disposizioni di detto Allegato.
 2. Per ciascun paese che la ratifichi, o vi aderisca, dopo che cinque paesi l’abbiano
 firmata senza riserva di ratificazione, oppure abbiano depositato i loro strumenti di
@@ -210,18 +205,16 @@ Segretario del Consiglio.
 Allegati, la quale è possibile in ogni momento dopo la data della loro entrata in vigore,
 stabilita conformemente all’Articolo 16. La Parte che dovesse disdire tutti gli Allegati
 è considerata come se avesse denunciato la Convenzione.
-
+Art. 18
+1. Le Parti Contraenti, riunite come previsto nell’Articolo 13, possono proporre degli
+emendamenti alla presente Convenzione.
 5
 
 0.631.244.54
 
 Ordinamento generale
 
-Art. 18
-1. Le Parti Contraenti, riunite come previsto nell’Articolo 13, possono proporre degli
-emendamenti alla presente Convenzione.
-2. Il testo di ogni disegno d’emendamento è comunicato, dal Segretario del
-Consiglio, a tutte le Parti Contraenti, ai Governi di tutti gli Stati firmatari o aderenti, al
+2. Il testo di ogni disegno d’emendamento è comunicato, dal Segretario del Consiglio, a tutte le Parti Contraenti, ai Governi di tutti gli Stati firmatari o aderenti, al
 Segretario Generale dell’Organizzazione delle Nazioni Unite e alle Parti Contraenti
 del GATT e all’UNESCO.
 3. Nel termine di sei mesi a contare dalla data in cui è stato comunicato il testo del
@@ -229,8 +222,7 @@ disegno d’emendamento, ogni Parte Contraente o, trattandosi dell’emendamento
 allegato, ogni Parte Contraente che vi abbia aderito, può far presente al Segretario del
 Consiglio:
 (a) che essa ha delle obiezioni circa l’emendamento proposto; o,
-(b) che pur essendo intenzionata ad accettarlo, essa non adempie ancora le
-condizioni d’accettazione.
+(b) che pur essendo intenzionata ad accettarlo, essa non adempie ancora le condizioni d’accettazione.
 4. Finchè una Parte Contraente non ha notificato al Segretario del Consiglio la sua
 accettazione valendosi della disposizione del numero 3, lettera (b), essa può per un
 periodo di nove mesi, a contare dalla scadenza del termine di sei mesi previsto allo
@@ -246,25 +238,23 @@ detta disposizione hanno notificato l’accettazione al Segretario del
 Consiglio, sempreché le notificazioni delle altre Parti siano avvenute
 entro il termine di sei mesi prescritto al numero 3;
 (ii) alla scadenza dei nove mesi di cui al numero 4.
-7. Ogni emendamento accettato entra in vigore dopo sei mesi a contare dalla data
+7." Ogni emendamento accettato entra in vigore dopo sei mesi a contare dalla data
 d’accettazione.
-8. Il Segretario del Consiglio notifica, il più presto possibile, a tutte le Parti
-Contraenti se al disegno d’emendamento sia stata mossa qualche obiezione o riserva
+8. Il Segretario del Consiglio notifica, il più presto possibile, a tutte le Parti Contraenti se al disegno d’emendamento sia stata mossa qualche obiezione o riserva
 conformemente al numero 3, lettere (a) e (b). Esso comunicherà in seguito la decisione della Parte o delle Parti che sollevarono la obiezione o fecero riserva.
 9. Ciascuno Stato che ratifica la presente Convenzione o vi aderisce accetta gli
 emendamenti in vigore alla data del deposito dell’istrumento.
 10. Ciascuno Stato che firmata la presente Convenzione con riserva di ratificazione
 oppure che ratificatala o aderitovi, si impegna ad applicare le disposizioni di un altro
+Allegato, accetta gli emendamenti di detto Allegato in vigore alla data di notificazione
+della sua decisione presso il Segretario del Consiglio.
 
 6
 
-Importazione temporanea di
-materiale professionale
+Importazione temporanea di materiale professionale
 
 0.631.244.54
 
-Allegato, accetta gli emendamenti di detto Allegato in vigore alla data di notificazione
-della sua decisione presso il Segretario del Consiglio.
 Art. 19
 1. Ogni paese, firmando senza riserva la presente Convenzione, depositando lo
 strumento di ratificazione o d’adesione, oppure in qualsiasi momento successivo, può
@@ -293,26 +283,17 @@ Art. 22
 Giusta l’Articolo 102 della Carta delle Nazioni Unite, la presente Convenzione sarà
 registrata presso la Segreteria delle Nazioni Unite, su richiesta del Segretario del
 Consiglio.
-
-7
-
-0.631.244.54
-
-Ordinamento generale
-
 In fede di che, i plenipotenziari sottoscritti hanno firmato la presente Convenzione.
 Fatto a Bruxelles, l’otto giugno millenovecentosessantuno nelle lingue inglese e
 francese, i cui testi fanno ugualmente fede, e in un solo esemplare depositato presso il
 Segretario del Consiglio, che trasmetterà una copia certificata conforme a tutti gli
 Stati di cui all’Articolo 15, numero 1.
 (Seguono le firme)
-
-8
-
-Importazione temporanea di
-materiale professionale
+7
 
 0.631.244.54
+
+Ordinamento generale
 
 Allegato A
 
@@ -337,7 +318,7 @@ una persona domiciliata o stabilita nel paese d’importazione temporanea,
 restando inteso che detta disposizione non è applicabile ove fossero realizzati
 dei programmi comuni di radiodiffusione o di televisione.
 
-II Elenco specificativo
+II. Elenco specificativo
 A. Materiale per la stampa come:
 Macchine per scrivere;
 Apparecchi fotografici e cinematografici;
@@ -351,11 +332,11 @@ Accessori (orologi, cronometri, bussole, gruppi generatori, trasformatori, pile 
 accumulatori, apparecchi di ventilazione e riscaldamento, ecc.);
 Supporti vergini di suoni.
 
-9
+8
+
+Importazione temporanea di materiale professionale
 
 0.631.244.54
-
-Ordinamento generale
 
 C. Materiale per la televisione come:
 Telecamere;
@@ -370,18 +351,17 @@ Copie di prova («Film rushes»);
 Istrumenti musicali, costumi decori e altri accessori teatrali.
 D. Veicoli costruiti o trasformati per gli scopi di cui sopra.
 
-10
-
-Importazione temporanea di
-materiale professionale
+9
 
 0.631.244.54
+
+Ordinamento generale
 
 Allegato B
 
 Materiale cinematografico
 I. Definizione e condizioni
-1 Definizione
+1. Definizione
 Per l’applicazione del presente allegato è considerato «materiale cinematografico»
 tutto l’occorrente ad una persona che si rechi in un altro paese a realizzare una o più
 pellicole cinematografiche stabilite.
@@ -395,8 +375,7 @@ ai supporti vergini di suono e d’immagini sarà applicata la procedura d’ide
 (d) deve essere impiegato esclusivamente dalla persona che si reca nel paese
 d’importazione o sotto la direzione della stessa, restando inteso che detta
 condizione non è applicabile al materiale importato per la realizzazione di una
-pellicola prodotta in produzione comune in virtù d’un contratto con una
-persona domiciliata o stabilita nel paese d’importazione temporanea e gradita
+pellicola prodotta in produzione comune in virtù d’un contratto con una persona domiciliata o stabilita nel paese d’importazione temporanea e gradita
 dalle autorità competenti dello stesso paese nell’ambito d’un accordo intergovernativo di produzione cinematografica in comune;
 (e) non deve essere oggetto d’un contratto di nolo o altro analogo cui faccia parte
 una persona domiciliata o stabilita nel paese d’importazione temporanea.
@@ -414,12 +393,11 @@ Accessori (orologi, cronometri, bussole, gruppi generatori, trasformatori, pile 
 accumulatori, apparecchi di ventilazione e riscaldamento, ecc.);
 Istrumenti musicali, costumi, decori e altri accessori teatrali.
 B. Veicoli costruiti o trasformati per gli scopi di cui sopra.
+10
 
-11
+Importazione temporanea di materiale professionale
 
 0.631.244.54
-
-Ordinamento generale
 
 Allegato C
 
@@ -443,7 +421,8 @@ propria sede all’estero;
 d’importazione o sotto la direzione della stessa.
 
 II. Elenco specificativo
-A. Materiale per il montaggio, la prova, il collaudo, il controllo, la verifica e la manutenzione o la riparazione di macchine, impianti, materiale di trasporto ecc. come:
+A. Materiale per il montaggio, la prova, il collaudo, il controllo, la verifica e la
+manutenzione o la riparazione di macchine, impianti, materiale di trasporto ecc. come:
 Attrezzi;
 Materiale e apparecchi di misurazione, d’accertamento e di controllo (per temperatura, pressione, distanza, altezza, superficie, velocità, ecc.) compresi gli apparecchi
 elettrici (voltometri, amperometri, cavi per misurazione, comparatori, trasformatori
@@ -457,18 +436,15 @@ svolgono professioni analoghe, come:
 Macchine per scrivere;
 Apparecchi per la trasmissione, registrazione e riproduzione del suono;
 Istrumenti e apparecchi di calcolo.
-
-12
-
-Importazione temporanea di
-materiale professionale
+11
 
 0.631.244.54
 
+Ordinamento generale
+
 C. materiale occorrente ai periti che eseguiscono rilievi topografici o sondaggi geofisici, come: Istrumenti e apparecchi per misurazioni; Apparecchi per trivellazioni;
 Apparecchi di trasmissione e di comunicazione.
-D. Istrumenti e apparecchi occorrenti ai medici, chirurghi, veterinari, levatrici e
-persone che svolgono professioni analoghe.
+D. Istrumenti e apparecchi occorrenti ai medici, chirurghi, veterinari, levatrici e persone che svolgono professioni analoghe.
 E. Materiale occorrente ai periti d’archeologia, paleontologia, geografia, zoologia
 ecc.
 F. Materiale per artisti, truppe teatrali e orchestre, impiegato nelle rappresentazioni
@@ -477,13 +453,13 @@ G. Materiale illustrativo per conferenzieri.
 H. Veicoli specialmente costruiti o adattati per gli scopi sopraccitati come, posti di
 controllo ambulanti, carri-officina e carri laboratorio.
 
-13
+12
 
 0.631.244.54
 
-Ordinamento generale
+Importazione temporanea di materiale professionale
 
-Campo d'applicazione il 29 aprile 2005
+Campo d’applicazione il 25 aprile 20074
 Stati partecipanti
 
 Ratifica
@@ -519,20 +495,18 @@ Lesotho
 Libano
 Liechtenstein
 Lussemburgo
+Macedonia
 Madagascar
 Malta
 Messico
 Niger
 Norvegia
+Nuova Zelanda
 Paesi Bassi
 Antille olandesi
 Aruba
 Polonia
 Portogallo
-Regno Unito
-Guernesey
-Isola di Man
-Jersey
 
 5 settembre
 4 dicembre
@@ -558,6 +532,24 @@ Jersey
 31 agosto
 27 gennaio
 11 dicembre
+30 aprile
+28 gennaio
+3 aprile
+12 aprile
+11 maggio
+7 novembre
+14 marzo
+30 marzo
+17 maggio
+17 gennaio
+17 gennaio
+4 febbraio
+19 luglio
+15 marzo
+
+4
+
+Entrata in vigore
 
 1972 A
 1967 A
@@ -583,42 +575,20 @@ Jersey
 1983 A
 1982 A
 1979 A
-
-28 gennaio
-12 aprile
-11 maggio
-7 novembre
-14 marzo
-30 marzo
-17 gennaio
-17 gennaio
-4 febbraio
-19 luglio
-15 marzo
-25 marzo
-25 marzo
-25 marzo
-25 marzo
-
+1963
 1966 A
+1996 A
 1962 A
 1988 A
 2000
 1962 F
 1962 F
+1977 A
 1964 A
 1964 A
 1986
 1969 A
 1962 F
-1963
-1963
-1963
-1963
-
-14
-
-Entrata in vigore
 
 5 dicembre
 4 marzo
@@ -646,20 +616,18 @@ Entrata in vigore
 11 marzo
 31 luglio
 28 aprile
+3 luglio
 13 luglio
 11 agosto
 7 febbraio
 1° luglio
 1° luglio
+17 agosto
 18 aprile
 18 aprile
 1° gennaio
 19 ottobre
 1° luglio
-26 giugno
-26 giugno
-26 giugno
-26 giugno
 
 1972
 1968
@@ -687,25 +655,27 @@ Entrata in vigore
 1980
 1963
 1966
+1996
 1962
 1988
 2001
 1962
 1962
+1977
 1964
 1964
 1986
 1969
 1962
-1963
-1963
-1963
-1963
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+13
 
 0.631.244.54
 
-Importazione temporanea di
-materiale professionale
+Ordinamento generale
 
 Stati partecipanti
 
@@ -716,10 +686,14 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Regno Unito
+Guernesey
+Isola di Man
+Jersey
 Rep. Centrafricana
 Repubblica Ceca
 Romania
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
@@ -731,10 +705,15 @@ Svizzera*
 Thailandia
 Trinidad e Tobago
 Tunisia
+Turchia
 Uganda
 Ungheria
 Zimbabwe
 
+25 marzo
+25 marzo
+25 marzo
+25 marzo
 1° aprile
 1° gennaio
 26 marzo
@@ -750,6 +729,7 @@ Zimbabwe
 30 settembre
 5 gennaio
 21 aprile
+23 agosto
 11 luglio
 4 febbraio
 18 febbraio
@@ -758,6 +738,10 @@ Zimbabwe
 
 Entrata in vigore
 
+1963
+1963
+1963
+1963
 1962 A
 1993 S
 1968 A
@@ -773,10 +757,15 @@ Entrata in vigore
 1994
 1981 A
 1972 A
+1974
 1989 A
 1963 A
 1987 A
 
+26 giugno
+26 giugno
+26 giugno
+26 giugno
 2 luglio
 1° luglio
 26 giugno
@@ -792,10 +781,15 @@ Entrata in vigore
 30 dicembre
 5 aprile
 21 luglio
+23 novembre
 11 ottobre
 5 maggio
 18 maggio
 
+1963
+1963
+1963
+1963
 1962
 1962
 1968
@@ -811,6 +805,7 @@ Entrata in vigore
 1994
 1981
 1972
+1974
 1989
 1963
 1987
@@ -820,16 +815,10 @@ Riserve e dichiarazioni, vedi qui appresso.
 Riserve e dichiarazioni
 Svizzera
 La Convenzione s’applica parimenti al Principato del Liechtenstein fintantoché esso
-rimarrà vincolato alla Svizzera da un trattato d’unione doganale4.
+rimarrà vincolato alla Svizzera da un trattato d’unione doganale5.
 
-4
+5
+
+14
 
 RS 0.631.112.514
-
-15
-
-0.631.244.54
-
-16
-
-Ordinamento generale

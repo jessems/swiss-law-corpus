@@ -4,8 +4,8 @@ sr: "0.631.244.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/453_449_468"
 title: "Convention douanière du 8 juin 1961 relative à l'importation temporaire de matériel professionnel (avec annexes)"
 lang: "fr"
-version: "2005-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/453_449_468/20050429/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-453_449_468-20050429-fr-pdf-a.pdf"
+version: "2007-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/453_449_468/20070425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-453_449_468-20070425-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 7 mars 19631
 Instrument de ratification déposé par la Suisse le 30 avril 1963
 Entrée en vigueur pour la Suisse le 31 juillet 1963
 
-(Etat le 24 mai 2005)
+(Etat le 25 avril 2007)
 
 Préambule
 Les Etats signataires de la présente Convention,
@@ -42,16 +42,16 @@ Art. 1
 Pour l’application de la présente Convention on entend:
 (a) par «droits à l’importation»: les droits de douane et tous autres droits et taxes
 perçus à l’importation, ou à l’occasion de l’importation, ainsi que tous les
-droits d’accise et taxes intérieures dont sont passibles les marchandises importées, à l’exclusion toutefois des redevances et impositions qui sont limitées au coût approximatif des services rendus et qui ne constituent pas une
-protection indirecte des produits nationaux ou des taxes de caractère fiscal à
-l’importation;
+droits d’accise et taxes intérieures dont sont passibles les marchandises
+importées, à l’exclusion toutefois des redevances et impositions qui sont
+limitées au coût approximatif des services rendus et qui ne constituent pas
+une protection indirecte des produits nationaux ou des taxes de caractère fiscal à l’importation;
 
 RO 1963 449; FF 1962 II 1161
-Art 1 de l’AF du 7 mars 1963 (RO 1963 439)
-RS 0.632.21
-
 1
+Art 1 de l’AF du 7 mars 1963 (RO 1963 439)
 2
+RS 0.632.21
 
 1
 
@@ -114,7 +114,9 @@ réexporté par suite d’une saisie et que cette saisie n’a pas été pratiqu
 de particuliers, l’obligation de réexportation est suspendue pendant la durée de la
 saisie.
 Art. 7
-Les pièces détachées importées en vue de la réparation d’un matériel placé en admission temporaire bénéficient également des facilités prévues par la présente Convention.
+Les pièces détachées importées en vue de la réparation d’un matériel placé en
+admission temporaire bénéficient également des facilités prévues par la présente
+Convention.
 
 Chapitre III
 Dispositions diverses
@@ -160,7 +162,8 @@ Art. 13
 1. Les Parties Contractantes se réunissent lorsqu’il est nécessaire pour examiner les
 conditions dans lesquelles la présente Convention est appliquée afin, notamment, de
 rechercher les mesures propres à en assurer l’interprétation et l’application uniformes.
-2. Ces réunions sont convoquées par le Secrétaire Général du Conseil, sur la demande d’une Partie Contractante. Lorsque les questions à examiner ne concernent
+2. Ces réunions sont convoquées par le Secrétaire Général du Conseil, sur la
+demande d’une Partie Contractante. Lorsque les questions à examiner ne concernent
 qu’une ou plusieurs annexes en vigueur, la demande doit être présentée par une
 Partie Contractante liée par cette ou ces annexes. Sauf décision contraire des Parties
 Contractantes intéressées, les réunions se tiennent au siège du Conseil.
@@ -200,9 +203,10 @@ sera ouverte à leur adhésion.
 3. Dans le cas prévu au par. 1 (b) du présent article, la Convention est soumise à la
 ratification des Etats signataires conformément à leurs procédures constitutionnelles
 respectives.
-4. Tout Etat non membre des organisations visées au par. 1 du présent article, auquel une invitation est adressée à cet effet par le Secrétaire Général du Conseil, sur
-la demande des Parties Contractantes, peut devenir Partie Contractante à la présente
-Convention en y adhérant après son entrée en vigueur.
+4. Tout Etat non membre des organisations visées au par. 1 du présent article,
+auquel une invitation est adressée à cet effet par le Secrétaire Général du Conseil,
+sur la demande des Parties Contractantes, peut devenir Partie Contractante à la
+présente Convention en y adhérant après son entrée en vigueur.
 5. Chacun des Etats visés aux par. 1 ou 4 du présent article spécifie, au moment de
 signer ou de ratifier la présente Convention ou d’y adhérer, l’annexe ou les annexes
 qu’il s’engage à appliquer. Il lui est loisible d’étendre ultérieurement ses engagements à une ou plusieurs autres annexes par notification au Secrétaire Général du
@@ -213,16 +217,15 @@ Art. 16
 1. La présente Convention entre en vigueur, en ce qui concerne une annexe déterminée, trois mois après que cinq des Etats mentionnés au par. 1 de l’art. 15 ci-dessus
 ont signé la présente Convention sans réserve de ratification ou ont déposé leur
 instrument de ratification ou d’adhésion, et se sont engagés à appliquer les dispositions de ladite annexe.
-
-5
+2. A l’égard de tout Etat qui ratifie la présente Convention ou y adhère après que
+cinq Etats ont soit signé la Convention sans réserve de ratification, soit déposé leur
+instrument de ratification ou d’adhésion, et se sont engagés à appliquer les disposi5
 
 0.631.244.54
 
 Régime général
 
-2. A l’égard de tout Etat qui ratifie la présente Convention ou y adhère après que
-cinq Etats ont soit signé la Convention sans réserve de ratification, soit déposé leur
-instrument de ratification ou d’adhésion, et se sont engagés à appliquer les dispositions d’une ou de plusieurs annexes déterminées, la Convention entre en vigueur, en
+tions d’une ou de plusieurs annexes déterminées, la Convention entre en vigueur, en
 ce qui concerne cette annexe ou ces annexes, trois mois après la date à laquelle cet
 Etat s’est engagé, au moment de déposer son instrument de ratification ou
 d’adhésion, à appliquer les dispositions de cette annexe ou de ces annexes.
@@ -242,8 +245,7 @@ Général du Conseil.
 qui concerne les annexes à la Convention, toute Partie Contractante pouvant, à tout
 moment après la date de leur entrée en vigueur, telle qu’elle est fixée à l’art. 16,
 déclarer qu’elle annule son engagement relatif à l’application d’une ou plusieurs
-annexes. La Partie Contractante qui annule tous ses engagements relatifs à
-l’application des annexes est réputée avoir dénoncé la Convention.
+annexes. La Partie Contractante qui annule tous ses engagements relatifs à l’application des annexes est réputée avoir dénoncé la Convention.
 Art. 18
 1. Les Parties Contractantes, réunies dans les conditions prévues à l’art. 13, peuvent
 recommander des amendements à la présente Convention.
@@ -256,6 +258,7 @@ annexe, peut faire connaître au Secrétaire Général du Conseil:
 (a) soit qu’elle a une objection à l’amendement recommandé,
 (b) soit que, bien qu’elle ait l’intention d’accepter l’amendement recommandé,
 les conditions nécessaires à cette acceptation ne se trouvent pas encore remplies dans son pays.
+
 6
 
 Importation temporaire de matériel professionnel
@@ -280,7 +283,8 @@ communication ont notifié au Secrétaire Général du Conseil leur acceptation 
 à l’expiration du délai de six mois visé au par. 3 du présent article si
 toutes les acceptations ont été notifiées antérieurement à cette expiration;
 (ii) date d’expiration du délai de neuf mois visé au par. 4 du présent article.
-7. Tout amendement réputé accepté entre en vigueur six mois après la date à laquelle il a été réputé accepté.
+7. Tout amendement réputé accepté entre en vigueur six mois après la date à
+laquelle il a été réputé accepté.
 8. Le Secrétaire Général du Conseil notifie le plus tôt possible à toutes les Parties
 contractantes toute objection formulée conformément au par. 3 (a) du présent article
 ainsi que toute communication adressée conformément au par. 3 (b). Il fait savoir
@@ -327,7 +331,6 @@ Art. 22
 Conformément à l’art. 102 de la Charte des Nations Unies4, la présente Convention
 sera enregistrée au Secrétariat des Nations Unies à la requête du Secrétaire Général
 du Conseil.
-En foi de quoi, les plénipotentiaires soussignés ont signé la présente Convention.
 
 4
 
@@ -339,10 +342,11 @@ Importation temporaire de matériel professionnel
 
 0.631.244.54
 
+En foi de quoi, les plénipotentiaires soussignés ont signé la présente Convention.
 Fait à Bruxelles, le huit juin mil neuf cent soixante et un, en langues française et
 anglaise, les deux textes faisant également foi, en un seul exemplaire qui sera déposé
 auprès du Secrétaire Général du Conseil qui en transmettra des copies certifiées
-conformes à tous les Etats visés au par. 1 de l'art. 15.
+conformes à tous les Etats visés au par. 1 de l’art. 15.
 (Suivent les signatures)
 
 9
@@ -386,16 +390,17 @@ B. Matériel de radiodiffusion, tel que:
 Appareils de transmission et de communication;
 Appareils d’enregistrement ou de reproduction du son;
 Instruments et appareils de mesure et de contrôle technique,
-Accessoires d’utilisation (horloges, chronomètres, boussoles, groupes électrogènes,
-transformateurs, piles ou accumulateurs, appareils de chauffage et de ventilation,
-etc.),
-Supports de son, vierges.
+
 10
 
 Importation temporaire de matériel professionnel
 
 0.631.244.54
 
+Accessoires d’utilisation (horloges, chronomètres, boussoles, groupes électrogènes,
+transformateurs, piles ou accumulateurs, appareils de chauffage et de ventilation,
+etc.),
+Supports de son, vierges.
 C. Matériel de télévision, tel que:
 Appareils de prises de vues de télévision;
 Télécinéma;
@@ -438,7 +443,14 @@ d’importation ou sous sa propre direction, étant entendu que cette condition
 n’est pas applicable aux matériels importés en vue de la réalisation d’un film
 en exécution d’un contrat de coproduction passé avec une personne domiciliée ou établie dans le pays d’importation temporaire et agréé par les autorités compétentes de ce pays, dans le cadre d’un accord intergouvernemental
 de coproduction cinématographique;
-(e) ne doit pas faire l’objet d’un contrat de location ou d’un contrat similaire auquel une personne domiciliée ou établie dans le pays d’importation temporaire serait partie.
+(e) ne doit pas faire l’objet d’un contrat de location ou d’un contrat similaire
+auquel une personne domiciliée ou établie dans le pays d’importation temporaire serait partie.
+
+12
+
+Importation temporaire de matériel professionnel
+
+0.631.244.54
 
 II. Liste illustrative
 A. Matériel, tel que:
@@ -454,11 +466,12 @@ etc.);
 Instruments de musique, costumes, décors et autres accessoires de théâtre.
 B. Véhicules conçus ou spécialement adaptés pour être utilisés aux fins ci-dessus.
 
-12
-
-Importation temporaire de matériel professionnel
+13
 
 0.631.244.54
+
+Régime général
+
 Annexe C
 
 Autre matériel professionnel
@@ -467,11 +480,8 @@ I. Définition et conditions
 Pour l’application de la présente annexe, on entend par «autre matériel professionnel», le matériel non visé aux autres annexes de la présente Convention et
 nécessaire à l’exercice du métier ou de la profession d’une personne qui se rend dans
 un pays pour y accomplir un travail déterminé. Est exclu le matériel devant être
-utilisé pour les transports intérieurs ou pour la fabrication industrielle ou le
-conditionnement de marchandises, ou, à moins qu’il ne s’agisse d’outillage à main,
-pour l’exploitation de ressources naturelles, pour la construction, la réparation ou
-l’entretien d’immeubles, pour l’exécution de travaux de terrassement ou de travaux
-similaires.
+utilisé pour les transports intérieurs ou pour la fabrication industrielle ou le conditionnement de marchandises, ou, à moins qu’il ne s’agisse d’outillage à main, pour
+l’exploitation de ressources naturelles, pour la construction, la réparation ou l’entretien d’immeubles, pour l’exécution de travaux de terrassement ou de travaux similaires.
 2. Conditions auxquelles l’admission temporaire est accordée.
 Le matériel:
 (a) doit appartenir à une personne physique domiciliée à l’étranger ou à une personne morale ayant son siège à l’étranger;
@@ -493,15 +503,15 @@ Appareils et matériel pour photographier les machines et les installations pend
 après leur montage;
 Appareils pour le contrôle technique des navires.
 B. Matériel nécessaire aux hommes d’affaires, aux experts en organisation scientifique ou technique du travail, en productivité, en comptabilité et aux personnes exerçant des professions similaires, tel que:
-Machines à écrire;
-Appareils de transmission, d’enregistrement ou de reproduction du son; Instruments
-et appareils de calcul.
-13
+14
+
+Importation temporaire de matériel professionnel
 
 0.631.244.54
 
-Régime général
-
+Machines à écrire;
+Appareils de transmission, d’enregistrement ou de reproduction du son; Instruments
+et appareils de calcul.
 C. Matériel nécessaire aux experts chargés de relevés topographiques ou de travaux
 de prospection géophysique, tel que: Instruments et appareils de mesure; Matériel de
 forage, Appareils de transmission et de communication.
@@ -515,13 +525,13 @@ G. Matériel nécessaire aux conférenciers pour illustrer leur exposé.
 H. Véhicules conçus ou spécialement adaptés pour être utilisés aux fins ci-dessus,
 tels que postes de contrôle ambulants, voitures-ateliers, véhicules, laboratoires, etc.
 
-14
+15
 
 0.631.244.54
 
-Importation temporaire de matériel professionnel
+Régime général
 
-Champ d’application le 29 avril 2005
+Champ d'application le 25 avril 20075
 Etats parties
 
 Ratification
@@ -529,8 +539,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 Signature sans
-réserve de
-ratification (Si)
+réserve de ratification
+(Si)
 
 Entrée en vigueur
 
@@ -564,15 +574,12 @@ Lesotho
 Liban
 Liechtenstein
 Luxembourg
+Macédoine
 Madagascar
 Malte
 Mexique
 Niger
 Norvège
-Ouganda
-Pays-Bas
-Antilles néerlandaises
-Aruba
 
 28 septembre
 5 septembre
@@ -602,57 +609,14 @@ Aruba
 31 août
 27 janvier
 11 décembre
-
-1971 A
-1972 A
-1969
-1967 A
-1962
-1965 A
-1964 A
-1972 A
-1978 A
-1994 A
-1962
-1965
-1963 A
-1963
-1968 A
-1964 A
-1962 Si
-1962 A
-1963 A
-1968
-1965 A
-1970 A
-1966 A
-1963
-1973 A
-1983 A
-1982 A
-1979 A
-
+30 avril
 28 janvier
+3 avril
 12 avril
 11 mai
 7 novembre
 14 mars
 30 mars
-11 juillet
-17 janvier
-17 janvier
-4 février
-
-1966 A
-1962 A
-1988 A
-2000
-1962 Si
-1962 Si
-1989 A
-1964 A
-1964 A
-1986
 
 28 décembre 1971
 5 décembre 1972
@@ -705,6 +669,8 @@ Aruba
 1963
 28 avril
 1966
+3 juillet
+1996
 13 juillet
 1962
 11 août
@@ -715,19 +681,54 @@ Aruba
 1962
 1er juillet
 1962
-11 octobre
-1989
-18 avril
-1964
-18 avril
-1964
-1er janvier
-1986
-15
+
+5
+
+16
+
+1971 A
+1972 A
+1969
+1967 A
+1962
+1965 A
+1964 A
+1972 A
+1978 A
+1994 A
+1962
+1965
+1963 A
+1963
+1968 A
+1964 A
+1962 Si
+1962 A
+1963 A
+1968
+1965 A
+1970 A
+1966 A
+1963
+1973 A
+1983 A
+1982 A
+1979 A
+1963
+1966 A
+1996 A
+1962 A
+1988 A
+2000
+1962 Si
+1962 Si
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.631.244.54
 
-Régime général
+Importation temporaire de matériel professionnel
 
 Etats parties
 
@@ -736,9 +737,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 Signature sans
-réserve de
-ratification (Si)
+réserve de ratification
+(Si)
 
+Entrée en vigueur
+
+Nouvelle-Zélande
+Ouganda
+Pays-Bas
+Antilles néerlandaises
+Aruba
 Pologne
 Portugal
 République centrafricaine
@@ -748,7 +756,7 @@ Royaume-Uni
 Guernesey
 Ile de Man
 Jersey
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Sri Lanka
@@ -757,8 +765,14 @@ Suisse*
 Thaïlande
 Trinité-et-Tobago
 Tunisie
+Turquie
 Zimbabwe
 
+17 mai
+11 juillet
+17 janvier
+17 janvier
+4 février
 19 juillet
 15 mars
 1er avril
@@ -777,32 +791,14 @@ Zimbabwe
 30 septembre
 5 janvier
 21 avril
+23 août
 18 février
 
-*
-
-Entrée en vigueur
-
-1969 A
-1962 Si
-1962 A
-1993 S
-1968 A
-1963
-1963
-1963
-1963
-1963 A
-1993 S
-1992 A
-1991 A
-1964
-1963
-1994
-1981 A
-1972 A
-1987 A
-
+17 août
+11 octobre
+18 avril
+18 avril
+1er janvier
 19 octobre
 1er juillet
 2 juillet
@@ -821,8 +817,42 @@ Entrée en vigueur
 30 décembre
 5 avril
 21 juillet
+23 novembre
 18 mai
 
+*
+
+1977 A
+1989 A
+1964 A
+1964 A
+1986
+1969 A
+1962 Si
+1962 A
+1993 S
+1968 A
+1963
+1963
+1963
+1963
+1963 A
+1993 S
+1992 A
+1991 A
+1964
+1963
+1994
+1981 A
+1972 A
+1974
+1987 A
+
+1977
+1989
+1964
+1964
+1986
 1969
 1962
 1962
@@ -841,16 +871,23 @@ Entrée en vigueur
 1994
 1981
 1972
+1974
 1987
 
 Réserves et déclarations, voir ci-après.
 
 Déclarations
 Suisse
-La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière5.
+La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière6.
 
-5
-
-16
+6
 
 RS 0.631.112.514
+
+17
+
+0.631.244.54
+
+18
+
+Régime général
