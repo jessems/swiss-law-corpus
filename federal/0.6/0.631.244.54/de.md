@@ -4,8 +4,8 @@ sr: "0.631.244.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/453_449_468"
 title: "Zollabkommen vom 8. Juni 1961 über die vorübergehende Einfuhr von Berufsausrüstung (mit Anlagen)"
 lang: "de"
-version: "2005-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/453_449_468/20050429/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-453_449_468-20050429-de-pdf-a.pdf"
+version: "2007-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/453_449_468/20070425/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-453_449_468-20070425-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 7. März 19632
 Schweizerische Ratifikationsurkunde hinterlegt am 30. April 1963
 In Kraft getreten für die Schweiz am 31. Juli 1963
 
-(Stand am 24. Mai 2005)
+(Stand am 25. April 2007)
 
 Präambel
 Die Signatarstaaten dieses Abkommens,
@@ -42,24 +42,24 @@ anlässlich oder im Zusammenhang mit der Einfuhr erhoben werden, sowie
 alle inneren Abgaben und Verbrauchssteuern, denen die eingeführten Waren
 unterliegen; ausgenommen davon sind jedoch die Gebühren und sonstigen
 Belastungen, die dem Betrag nach ungefähr auf die Kosten der erbrachten
-Dienstleistungen beschränkt sind und weder einen mittelbaren Schutz für in-
-
+Dienstleistungen beschränkt sind und weder einen mittelbaren Schutz für
 AS 1963 453; BBl 1962 II 1177
+1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
 Art. 1 des BB vom 7. März 1963 (AS 1963 443)
 3
 SR 0.632.21
-1
 
 1
 
 0.631.244.54
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
-ländische Waren noch eine Besteuerung der Einfuhr zur Erzielung von Einnahmen darstellen;
+inländische Waren noch eine Besteuerung der Einfuhr zur Erzielung von
+Einnahmen darstellen;
 (b) «vorübergehende Einfuhr» das vorübergehende Einbringen ohne Entrichtung
 von Eingangsabgaben und frei von Einfuhrverboten und Einfuhrbeschränkungen mit der Verpflichtung zur Wiederausfuhr;
 (c) «der Rat» die Organisation, die auf Grund der am 15. Dezember 19504 in
@@ -80,9 +80,10 @@ vorübergehende Einfuhr geknüpften Bedingungen, so darf diese Sicherheit den
 Betrag der zu erhebenden Eingangsabgaben um nicht mehr als 10 vom Hundert
 übersteigen.
 Art. 4
-Zur vorübergehenden Einfuhr zugelassene Ausrüstung ist innerhalb von sechs Monaten nach dem Tag der Einfuhr wiederauszuführen. Liegen triftige Gründe vor, so
-können die Zollbehörden im Rahmen der in den Gesetzen und sonstigen Vorschriften des Landes der vorübergehenden Einfuhr vorgesehenen Grenzen eine längere
-Frist festsetzen oder die zuerst festgesetzte Frist verlängern.
+Zur vorübergehenden Einfuhr zugelassene Ausrüstung ist innerhalb von sechs
+Monaten nach dem Tag der Einfuhr wiederauszuführen. Liegen triftige Gründe vor,
+so können die Zollbehörden im Rahmen der in den Gesetzen und sonstigen Vorschriften des Landes der vorübergehenden Einfuhr vorgesehenen Grenzen eine
+längere Frist festsetzen oder die zuerst festgesetzte Frist verlängern.
 Art. 5
 Zur vorübergehenden Einfuhr zugelassene Ausrüstung kann in einer Sendung oder
 in mehreren Sendungen in jedes Land und über jedes für derartige Abfertigungen
@@ -109,7 +110,8 @@ in dessen Gebiet sie vorübergehend eingeführt worden sind, Kosten daraus
 entstehen.
 2. Können vorübergehend eingeführte Ausrüstungen oder Ausrüstungsteile wegen
 einer Beschlagnahme, die nicht von einer Privatperson veranlasst worden ist, nicht
-wiederausgeführt werden, so wird die Wiederausfuhrfrist für die Dauer der Beschlagnahme gehemmt.
+wiederausgeführt werden, so wird die Wiederausfuhrfrist für die Dauer der
+Beschlagnahme gehemmt.
 Art. 7
 Die in diesem Abkommen vorgesehenen Erleichterungen gelten auch für Ersatzteile,
 die zur Instandsetzung bereits vorübergehend eingeführter Ausrüstung eingeführt
@@ -118,7 +120,8 @@ werden.
 Kapitel III
 Verschiedene Bestimmungen
 Art. 8
-Bei Anwendung dieses Abkommens gelten die jeweils für eine Vertragspartei verbindlichen Anlagen als Bestandteil des Abkommens; für diese Vertragspartei umfasst der Ausdruck «Abkommen» auch diese Anlagen.
+Bei Anwendung dieses Abkommens gelten die jeweils für eine Vertragspartei verbindlichen Anlagen als Bestandteil des Abkommens; für diese Vertragspartei
+umfasst der Ausdruck «Abkommen» auch diese Anlagen.
 Art. 9
 Die Bestimmungen dieses Abkommens setzen nur Mindesterleichterungen fest und
 hindern die Vertragsparteien nicht, gegenwärtig oder künftig auf Grund autonomer
@@ -131,7 +134,7 @@ eine Zoll- oder Wirtschaftsunion bilden, als ein einziges Gebiet angesehen werde
 
 0.631.244.54
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Art. 11
 Die Bestimmungen dieses Abkommens hindern nicht die Anwendung der nach
@@ -155,9 +158,9 @@ oder mehrere der in Kraft befindlichen Anlagen, so darf der Antrag nur von einer
 Vertragspartei gestellt werden, für die diese Anlage oder diese Anlagen verbindlich
 sind. Falls die betroffenen Vertragsparteien nichts anderes beschliessen, finden die
 Zusammenkünfte am Sitz des Rates statt.
-3. Die Vertragsparteien geben sich für ihre Zusammenkünfte eine Geschäftsordnung. Zur Beschlussfassung bedarf es einer Zweidrittelsmehrheit der bei der Zusammenkunft anwesenden und an der Abstimmung teilnehmenden Vertragsparteien;
-bei Fragen, die sich auf einzelne in Kraft befindliche Anlagen beziehen, sind nur
-diejenigen Vertragsparteien stimmberechtigt, für die die jeweilige Anlage verbindlich ist.
+3. Die Vertragsparteien geben sich für ihre Zusammenkünfte eine Geschäftsordnung. Zur Beschlussfassung bedarf es einer Zweidrittelsmehrheit der bei der
+Zusammenkunft anwesenden und an der Abstimmung teilnehmenden Vertragsparteien; bei Fragen, die sich auf einzelne in Kraft befindliche Anlagen beziehen, sind
+nur diejenigen Vertragsparteien stimmberechtigt, für die die jeweilige Anlage verbindlich ist.
 4. Die betroffenen Vertragsparteien sind über eine Frage nur dann beschlussfähig,
 wenn mehr als die Hälfte von ihnen anwesend ist.
 Art. 14
@@ -209,7 +212,7 @@ für sich als verbindlich erklärt haben, tritt dieses Abkommen jeweils mit dies
 
 0.631.244.54
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anlage oder diesen Anlagen drei Monate nach dem Tag in Kraft, an dem dieser
 Staat seine Ratifikations- oder Beitrittsurkunde und eine Erklärung hinterlegt hat,
@@ -256,11 +259,15 @@ Einspruch erheben.
 erhoben, so gilt sie als nicht angenommen und bleibt ohne Wirkung.
 6. Ist gegen die empfohlene Änderung kein Einspruch nach den Absätzen 3 und 4
 erhoben worden, so gilt sie zu folgendem Zeitpunkt als angenommen:
-(a) wenn keine Vertragspartei eine Mitteilung nach Absatz 3 Buchstabe (b) gemacht hat, mit Ablauf der in Absatz 3 genannten Frist von sechs Monaten;
+(a) wenn keine Vertragspartei eine Mitteilung nach Absatz 3 Buchstabe (b)
+gemacht hat, mit Ablauf der in Absatz 3 genannten Frist von sechs Monaten;
 (b) wenn mindestens eine Vertragspartei eine Mitteilung nach Absatz 3 Buchstabe (b) gemacht hat, zu dem früheren der folgenden zwei Zeitpunkte:
 (i) an dem Tag, an dem alle Vertragsparteien, die eine derartige Mitteilung
-gemacht haben, dem Generalsekretär des Rates ihre Annahme der empfohlenen Änderung notifiziert haben, jedoch frühestens am Tag des Ablaufs der in Absatz 3 genannten Frist von sechs Monaten, auch wenn alle Annahmeerklärungen schon vor diesem Tag eingegangen sind;
-(ii) an dem Tag des Ablaufs der in Absatz 4 genannten Frist von neun Monaten.
+gemacht haben, dem Generalsekretär des Rates ihre Annahme der empfohlenen Änderung notifiziert haben, jedoch frühestens am Tag des
+Ablaufs der in Absatz 3 genannten Frist von sechs Monaten, auch wenn
+alle Annahmeerklärungen schon vor diesem Tag eingegangen sind;
+(ii) an dem Tag des Ablaufs der in Absatz 4 genannten Frist von neun
+Monaten.
 7. Jede Änderung tritt sechs Monate nach dem Zeitpunkt in Kraft, zu dem sie als
 angenommen gilt.
 8. Der Generalsekretär des Rates notifiziert so bald wie möglich allen Vertragsparteien die nach Absatz 3 Buchstabe (a) gegen die empfohlene Änderung erhobenen
@@ -285,17 +292,19 @@ diesen Staat in Kraft getreten ist.
 
 0.631.244.54
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 2. Jeder Staat, der dieses Abkommen durch eine Erklärung nach Absatz 1 auf ein
 Gebiet ausgedehnt hat, dessen internationale Beziehungen er wahrnimmt, kann dem
-Generalsekretär des Rates nach Artikel 17 notifizieren, dass dieses Gebiet das Abkommen nicht mehr anwendet.
+Generalsekretär des Rates nach Artikel 17 notifizieren, dass dieses Gebiet das
+Abkommen nicht mehr anwendet.
 Art. 20
 Vorbehalte zu diesem Abkommen sind nicht zulässig.
 Art. 21
 Der Generalsekretär des Rates notifiziert allen Vertragsparteien, den anderen Staaten, die das Abkommen unterzeichnet haben oder ihm beitreten, dem Generalsekretär der Vereinten Nationen, den Vertragsparteien des GATT und der UNESCO
 (a) die Unterzeichnungen, Ratifikationen, Beitritte und Erklärungen nach Artikel 15;
-(b) den Zeitpunkt, in dem dieses Abkommen und jede einzelne Anlage nach Artikel 16 in Kraft treten;
+(b) den Zeitpunkt, in dem dieses Abkommen und jede einzelne Anlage nach
+Artikel 16 in Kraft treten;
 (c) die Kündigungen und Erklärungen nach Artikel 17;
 (d) jede nach Artikel 18 als angenommen geltende Änderung und den Zeitpunkt
 ihres Inkrafttretens;
@@ -336,8 +345,10 @@ feststellen lässt; dies gilt jedoch mit der Massgabe, dass die Nämlichkeit bei
 gelöschten oder unbenutzten Ton- oder Bildträgern in möglichst einfacher
 Weise gesichert wird,
 (d) darf nur von der ins Einfuhrland einreisenden Person oder unter ihrer persönlichen Aufsicht benutzt werden,
-(e) darf nicht Gegenstand eines Miet- oder ähnlichen Vertrages sein, der mit einer Person geschlossen worden ist, die ihren Wohnsitz oder Sitz im Land der
-vorübergehenden Einfuhr hat; dies gilt jedoch nicht im Falle von gemeinsamen Rundfunk- oder Fernsehsendungen.
+(e) darf nicht Gegenstand eines Miet- oder ähnlichen Vertrages sein, der mit
+einer Person geschlossen worden ist, die ihren Wohnsitz oder Sitz im Land
+der vorübergehenden Einfuhr hat; dies gilt jedoch nicht im Falle von
+gemeinsamen Rundfunk- oder Fernsehsendungen.
 
 II. Erläuternde Liste
 A. Presseausrüstung, wie
@@ -355,7 +366,7 @@ Gelöschte oder unbenutzte Tonträger.
 
 0.631.244.54
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 C. Fernsehausrüstung, wie
 Fernsehkameras;
@@ -401,14 +412,14 @@ Wohnsitz oder Sitz im Land der vorübergehenden Einfuhr hat, geschlossen
 worden ist und den die zuständigen Behörden dieses Landes auf Grund einer
 zwischenstaatlichen Vereinbarung über die Gemeinschaftsproduktion von
 kinematographischen Filmen genehmigt haben,
-(e) darf nicht Gegenstand eines Miet- oder ähnlichen Vertrages sein, der mit einer Person geschlossen worden ist, die im Einfuhrland ihren Wohnsitz oder
-Sitz hat.
+(e) darf nicht Gegenstand eines Miet- oder ähnlichen Vertrages sein, der mit
+einer Person geschlossen worden ist, die im Einfuhrland ihren Wohnsitz oder Sitz hat.
 
 11
 
 0.631.244.54
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 II. Erläuternde Liste
 A. Ausrüstung, wie
@@ -438,7 +449,8 @@ Anlagen zu diesem Abkommen nicht aufgeführte Ausrüstung, die eine Person,
 welche zur Durchführung einer bestimmten Aufgabe in ein Land einreist, zur Ausübung ihres Gewerbes oder Berufs benötigt. Dazu gehört nicht die Ausrüstung, die
 zur ausschliesslichen Beförderung im Inland, zur gewerblichen Herstellung oder
 zum Abpacken von Waren oder (soweit es sich nicht um Handwerkszeuge handelt)
-zur Ausbeutung von Bodenschätzen, für die Errichtung, Instandsetzung oder Instandhaltung von Gebäuden, zu Erdarbeiten oder ähnlichen Zwecken verwendet
+zur Ausbeutung von Bodenschätzen, für die Errichtung, Instandsetzung oder
+Instandhaltung von Gebäuden, zu Erdarbeiten oder ähnlichen Zwecken verwendet
 werden soll.
 2. Bedingungen für die Zulassung zur vorübergehenden Einfuhr
 Die Ausrüstung
@@ -463,7 +475,7 @@ Apparate für die technische Kontrolle von Schiffen.
 
 0.631.244.54
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 B. Ausrüstung, die Geschäftsleute, Betriebsberater, Sachverständige für Produktivitätsfragen, Bücherexperten und Angehörige ähnlicher Berufe benötigen, wie
 Schreibmaschinen;
@@ -488,7 +500,7 @@ Vorübergehende Einfuhr von Berufsausrüstung
 
 0.631.244.54
 
-Geltungsbereich am 29. April 2005
+Geltungsbereich am 25. April 20075
 Vertragsstaaten
 
 Ratifikation
@@ -498,7 +510,7 @@ Nachfolgeerklärung
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Algerien
@@ -526,7 +538,9 @@ Liechtenstein
 Luxemburg
 Madagaskar
 Malta
+Mazedonien
 Mexiko
+Neuseeland
 Niederlande
 Aruba
 Niederländische Antillen
@@ -534,12 +548,6 @@ Niger
 Norwegen
 Österreich
 Polen
-Portugal
-Rumänien
-Schweden
-Schweiz*
-Serbien und Montenegro
-Simbabwe
 
 25. März
 1963 B
@@ -577,6 +585,33 @@ Simbabwe
 27. Januar
 1982 B
 11. Dezember 1979 B
+30. April
+1963
+28. Januar
+1966 B
+12. April
+1962 B
+11. Mai
+1988 B
+3. April
+1996 B
+7. November 2000
+17. Mai
+1977 B
+17. Januar
+1964 B
+4. Februar
+1986
+17. Januar
+1964 B
+14. März
+1962 U
+30. März
+1962 U
+5. Oktober
+1962
+19. Juli
+1969 B
 
 26. Juni
 1963
@@ -622,8 +657,12 @@ Simbabwe
 1962
 11. August
 1988
+3. Juli
+1996
 7. Februar
 2001
+17. August
+1977
 18. April
 1964
 1. Januar
@@ -638,40 +677,55 @@ Simbabwe
 1963
 19. Oktober
 1969
-1. Juli
-1962
-26. Juni
-1968
-20. Juni
-1964
-31. Juli
-1963
-6. Februar
-1964
-18. Mai
-1987
 
-28. Januar
-1966 B
-12. April
-1962 B
-11. Mai
-1988 B
-7. November 2000
-17. Januar
-1964 B
-4. Februar
-1986
-17. Januar
-1964 B
-14. März
-1962 U
-30. März
-1962 U
-5. Oktober
-1962
-19. Juli
-1969 B
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+15
+
+0.631.244.54
+
+Zollordnung im Allgemeinen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+Portugal
+Rumänien
+Schweden
+Schweiz*
+Serbien
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+Südafrika
+Thailand
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Uganda
+Ungarn
+Vereinigte Staaten
+Vereinigtes Königreich
+Guernsey
+Insel Man
+Jersey
+Zentralafrikanische Republik
+Zypern
+
 15. März
 1962 U
 26. März
@@ -683,43 +737,6 @@ Simbabwe
 5. November 1963 B
 18. Februar
 1987 B
-
-15
-
-0.631.244.54
-
-Zollordnung im allgemeinen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-In-Kraft-Treten
-
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-Südafrika
-Thailand
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Uganda
-Ungarn
-Vereinigte Staaten
-Vereinigtes Königreich
-Guernsey
-Insel Man
-Jersey
-Zentralafrikanische Republik
-Zypern
-
 23. Februar
 1993 N
 23. November 1992 B
@@ -735,6 +752,8 @@ Zypern
 1993 N
 21. April
 1972 B
+23. August
+1974
 11. Juli
 1989 B
 4. Februar
@@ -754,6 +773,18 @@ Zypern
 
 1. Juli
 1962
+26. Juni
+1968
+20. Juni
+1964
+31. Juli
+1963
+6. Februar
+1964
+18. Mai
+1987
+1. Juli
+1962
 23. Februar
 1993
 12. Mai
@@ -768,6 +799,7 @@ Zypern
 1962
 21. Juli
 1972
+23. November 1974
 11. Oktober
 1989
 5. Mai
@@ -794,9 +826,9 @@ Vorbehalte und Erklärungen siehe hiernach.
 Erklärungen
 Schweiz
 Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses
-durch einen Zollanschlussvertrag mit der Schweiz5 verbunden ist.
+durch einen Zollanschlussvertrag mit der Schweiz6 verbunden ist.
 
-5
+6
 
 16
 
