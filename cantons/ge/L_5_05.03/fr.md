@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177149/fr"
+version: "2007-04-26"
+source: "https://www.lexfind.ch/tolv/177152/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -888,7 +888,7 @@ montants de 60 cm.
 Art. 130 Nature des consoles
 Les consoles de planches clouées sont interdites. Seules les consoles métalliques d'un type agréé par le
 département(23) sont admises.
-Art. 131 Disposition – Dimensions
+Art. 131 Disposition - Dimensions
 1 Le matériel utilisé doit avoir la disposition et les dimensions suivantes (voir croquis) :
 Perches :
 
@@ -978,7 +978,7 @@ appuis (consoles, boulins) et les dépasser de 20 cm au moins.
 § 2 Echafaudages à boulins(19)
 Art. 137 Destination
 Cet échafaudage peut être utilisé en lieu et place de celui à consoles pour des travaux du même genre.
-Art. 138 Disposition – Dimensions
+Art. 138 Disposition - Dimensions
 1 Le matériel utilisé doit avoir la disposition et les dimensions suivantes :
 Perches :
 
@@ -1071,7 +1071,7 @@ Art. 139 Ancrages
 Art. 140 Destination
 Les échafaudages mobiles ne sont autorisés que pour l'exécution de travaux légers, notamment : peinture,
 pose d'enduits, d'enseignes, installations diverses.
-Art. 141 Rigidité – Stabilité – Solidité
+Art. 141 Rigidité - Stabilité - Solidité
 1 L'ossature des échafaudages mobiles doit être conçue, assemblée et contreventée de façon telle que la
 rigidité, la stabilité et la solidité de l'ensemble soient assurées, notamment par la mise en place
 éventuelled'ancrages, de stabilisateurs et de freins sur les roues.(19)
@@ -1123,7 +1123,7 @@ consciencieuse.
 3 Au surplus, les dispositions figurant au chapitre 4 de l'ordonnance sur les travaux de construction sont
 applicables.(19)
 
-Art. 148(19) Disposition – Dimensions
+Art. 148(19) Disposition - Dimensions
 Si l'échafaudage est employé pour des travaux exigeant la construction d'un échafaudage très lourd ou lourd,
 le matériel utilisé doit avoir la disposition et les dimensions suivantes :
 Ponts :
@@ -1242,7 +1242,7 @@ prévue et des longueurs des bras de leviers.
 5 Les contrepoids doivent être vérifiés chaque jour avant la reprise du travail par la direction du chantier ou par
 une personne qualifiée désignée par elle.
 
-Art. 158 Plancher – Garde-corps
+Art. 158 Plancher - Garde-corps
 1 Le plancher du pont de recette doit être constitué par des plateaux jointifs.
 
 2 La plateforme doit être munie sur les trois côtés exposés au vide de garde-corps spéciaux.
@@ -1674,20 +1674,20 @@ Art. 236 Commission des cours
 1 Les cours spéciaux que doivent suivre les candidats à un titre de capacité sont organisés par une
 
 commission consultative présidée par le chef ou un représentant du département(23) et composée de :
-– un représentant du département;(23)
-– un expert spécialisé désigné par le département;(23)
-– un représentant de l'institution chargée des cours;
-– quatre délégués patronaux;
-– quatre délégués ouvriers.(19)
+- un représentant du département;(23)
+- un expert spécialisé désigné par le département;(23)
+- un représentant de l'institution chargée des cours;
+- quatre délégués patronaux;
+- quatre délégués ouvriers.(19)
 
 2 Cette commission se réunit avant la période des cours et se prononce sur leur organisation générale.
 Art. 237 Sous-commission
 1 La commission des cours est secondée par une sous-commission composée :
-– du représentant du département;(23)
-– du représentant de l'institution chargée des cours;
-– de l'expert spécialiste;
-– d'un délégué patronal pris dans la commission;
-– d'un délégué ouvrier pris dans la commission.(17)
+- du représentant du département;(23)
+- du représentant de l'institution chargée des cours;
+- de l'expert spécialiste;
+- d'un délégué patronal pris dans la commission;
+- d'un délégué ouvrier pris dans la commission.(17)
 
 2 Cette sous-commission est présidée par le représentant du département.(23) Elle établit le programme des
 
@@ -2172,10 +2172,10 @@ Art. 328 Explosifs
 Liquides inflammables
 
 3 Le dépôt et l'utilisation de liquides inflammables sont subordonnés à une autorisation du département.(23)
-Art. 329(12) Prescriptions fédérales et cantonales
+Art. 329(24) Prescriptions fédérales et cantonales
 Les prescriptions édictées par le Conseil fédéral dans son ordonnance sur les substances explosibles, du 27
-novembre 2000(23), et le règlement d'application de la loi fédérale sur les substances explosibles, du 25
-novembre 1987, doivent être observées.
+novembre 2000, et le règlement d'application de la loi fédérale sur les substances explosibles (matières
+explosives et engins pyrotechniques), du 25 novembre 1987, doivent être observées.
 
 Chapitre IX Contrôles et sanctions
 Art. 330 Inspection
@@ -2427,3 +2427,9 @@ a. : 43/4, section 6 du chap. II, 76-91, paragraphes 1-2 de la section 2 du chap
 30.05.2006
 
 30.05.2006
+
+24. n.t. : 329
+
+18.04.2007
+
+26.04.2007
