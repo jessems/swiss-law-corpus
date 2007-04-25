@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protocole de Montréal n<sup>o</sup> 4 du 25 septembre 1975 portant modification de la Convention pour l'unification de certaines Règles relatives au transport aérien international signée à Varsovie le 12 octobre 1929 amendée par le Protocole fait à La Haye le 28 septembre 1955"
 lang: "fr"
-version: "1998-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/19980614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-19980614-fr-pdf-a.pdf"
+version: "2007-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20070426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20070426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblé fédéral le 19 juin 19871
 Ratification déposée par la Suisse le 9 décembre 1987
 Entré en vigueur pour la Suisse le 14 juin 1998
 
-(Etat le 21 janvier 2003)
+(Etat le 26 avril 2007)
 
 Les Gouvernements soussignés,
 considérant qu’il est souhaitable d’amender la Convention pour l’unification de
@@ -120,7 +120,8 @@ L’inobservation des dispositions des art. 5 à 8 n’affecte ni l’existence 
 du contrat de transport, qui n’en sera pas moins soumis aux règles de la présente
 Convention, y compris celles qui portent sur la limitation de responsabilité.
 Article 10
-1. L’expéditeur est responsable de l’exactitude des indications et déclarations concernant la marchandise inscrites par lui ou en son nom dans la lettre de transport aérien, ainsi que de celles fournies et faites par lui ou en son nom au transporteur en
+1. L’expéditeur est responsable de l’exactitude des indications et déclarations concernant la marchandise inscrites par lui ou en son nom dans la lettre de transport
+aérien, ainsi que de celles fournies et faites par lui ou en son nom au transporteur en
 vue d’être insérées dans le récépissé de la marchandise ou pour insertion dans les
 données enregistrées par les autres moyens prévus à l’al. 2 de l’art. 5.
 2. L’expéditeur assume la responsabilité de tout dommage subi par le transporteur
@@ -134,12 +135,13 @@ Article 11
 1. La lettre de transport aérien et le récépissé de la marchandise font foi, jusqu’à
 preuve contraire, de la conclusion du contrat, de la réception de la marchandise et
 des conditions du transport qui y figurent.
-2. Les énonciations de la lettre de transport aérien et du récépissé de la marchandise, relatives au poids, aux dimensions et à l’emballage de la marchandise ainsi
-qu’au nombre des colis font foi jusqu’à preuve contraire; celles relatives à la quantité, au volume et à l’état de la marchandise ne font preuve contre le transporteur
-qu’autant que la vérification en a été faite par lui en présence de l’expéditeur, et
-constatée sur la lettre de transport aérien, ou qu’il s’agit dénonciations relatives à
-l’état apparent de la marchandise.
-
+2. Les énonciations de la lettre de transport aérien et du récépissé de la marchandise,
+relatives au poids, aux dimensions et à l’emballage de la marchandise ainsi qu’au
+nombre des colis font foi jusqu’à preuve contraire; celles relatives à la quantité, au
+volume et à l’état de la marchandise ne font preuve contre le transporteur qu’autant
+que la vérification en a été faite par lui en présence de l’expéditeur, et constatée sur
+la lettre de transport aérien, ou qu’il s’agit dénonciations relatives à l’état apparent
+de la marchandise.
 3
 
 0.748.410.6
@@ -148,11 +150,11 @@ Aviation
 
 Article 12
 1. L’expéditeur a le droit, sous la condition d’exécuter toutes les obligations résultant du contrat de transport, de disposer de la marchandise, soit en la retirant à
-l’aérodrome de départ ou de destination, soit en l’arrêtant en cours de route lors
-d’un atterrissage, soit en la faisant délivrer au lieu de destination ou en cours de
-route à une personne autre que le destinataire initialement désigné, soit en demandant son retour à l’aérodrome de départ, pour autant que l’exercice de ce droit ne
-porte préjudice ni au transporteur, ni aux autres expéditeurs et avec l’obligation de
-rembourser les frais qui en résultent.
+l’aérodrome de départ ou de destination, soit en l’arrêtant en cours de route lors d’un
+atterrissage, soit en la faisant délivrer au lieu de destination ou en cours de route à
+une personne autre que le destinataire initialement désigné, soit en demandant son
+retour à l’aérodrome de départ, pour autant que l’exercice de ce droit ne porte préjudice ni au transporteur, ni aux autres expéditeurs et avec l’obligation de rembourser
+les frais qui en résultent.
 2. Dans le cas où l’exécution des ordres de l’expéditeur est impossible, le transporteur doit l’en aviser immédiatement.
 3. Si le transporteur se conforme aux ordres de disposition de l’expéditeur, sans
 exiger la production de l’exemplaire de la lettre de transport aérien ou du récépissé
@@ -175,22 +177,24 @@ L’expéditeur et le destinataire peuvent faire valoir tous les droits qui leur
 dans son propre intérêt ou dans l’intérêt d’autrui, à condition d’exécuter les obligations que le contrat de transport impose.
 Article 15
 1. Les art. 12, 13 et 14 ne portent aucun préjudice ni aux rapports de l’expéditeur et
-du destinataire entre eux, ni aux rapports des tiers dont les droits proviennent, soit
-de l’expéditeur, soit du destinataire.
+du destinataire entre eux, ni aux rapports des tiers dont les droits proviennent, soit de
+l’expéditeur, soit du destinataire.
+
 4
 
 Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
 
 0.748.410.6
 
-2. Toute clause dérogeant aux stipulations des art. 12, 13 et 14 doit être inscrite
-dans la lettre de transport aérien ou dans le récépissé de la marchandise.
+2. Toute clause dérogeant aux stipulations des art. 12, 13 et 14 doit être inscrite dans
+la lettre de transport aérien ou dans le récépissé de la marchandise.
 Article 16
 1. L’expéditeur est tenu de fournir les renseignements et les documents qui, avant la
 remise de la marchandise au destinataire, sont nécessaires à l’accomplissement des
 formalités de douane, d’octroi ou de police. L’expéditeur est responsable envers le
-transporteur de tous dommages qui pourraient résulter de l’absence, de l’insuffisance ou de l’irrégularité de ces renseignements et pièces, sauf le cas de faute de la
-part du transporteur ou de ses préposés.
+transporteur de tous dommages qui pourraient résulter de l’absence, de l’insuffisance
+ou de l’irrégularité de ces renseignements et pièces, sauf le cas de faute de la part du
+transporteur ou de ses préposés.
 2. Le transporteur n’est pas tenu d’examiner si ces renseignements et documents
 sont exacts ou suffisants.»
 Art. IV
@@ -248,8 +252,9 @@ Art. VI
 L’art. 21 de la Convention est supprimé et remplacé par les dispositions suivantes:
 «Article 21
 1. Dans le transport de passagers et de bagages, dans le cas où le transporteur fait la
-preuve que la faute de la personne lésée a causé le dommage ou y a contribué, le tribunal pourra, conformément aux dispositions de sa propre loi, écarter ou atténuer la
-responsabilité du transporteur.
+preuve que la faute de la personne lésée a causé le dommage ou y a contribué, le
+tribunal pourra, conformément aux dispositions de sa propre loi, écarter ou atténuer
+la responsabilité du transporteur.
 2. Dans le transport de marchandises, le transporteur est exonéré, en tout ou en partie, de sa responsabilité dans la mesure où il prouve que la faute de la personne qui
 demande réparation ou de la personne dont elle tient ses droits a causé le dommage
 ou y a contribué.»
@@ -277,11 +282,9 @@ L’al. 2 b) devient l’al. 2 c).
 d)
 
 Après l’al. 5, l’alinéa suivant est inséré:
-
-«6. Les sommes indiquées en Droits de Tirage spéciaux dans le présent article sont
-considérées comme se rapportant au Droit de Tirage spécial tel que défini par le
-Fonds monétaire international. La conversion de ces sommes en monnaies nationales s’effectuera en cas d’instance judiciaire suivant la valeur de ces monnaies en
-Droit de Tirage spécial à la date du jugement. La valeur, en Droit de Tirage spécial,
+«6. Les sommes indiquées en Droits de Tirage spéciaux dans le présent article sont considérées comme se rapportant au Droit de Tirage spécial tel que
+défini par le Fonds monétaire international. La conversion de ces sommes en
+monnaies nationales s’effectuera en cas d’instance judiciaire suivant la valeur de ces monnaies en Droit de Tirage spécial à la date du jugement. La
 
 6
 
@@ -289,20 +292,17 @@ Unification de certaines règles relatives au transport aérien international Pr
 
 0.748.410.6
 
-d’une monnaie nationale d’une Haute Partie contractante qui est membre du Fonds
-monétaire international, est calculée selon la méthode d’évaluation appliquée par le
-Fonds monétaire international à la date du jugement pour ses propres opérations et
-transactions. La valeur, en Droit de Tirage spécial, d’une monnaie nationale d’une
-Haute Partie contractante qui n’est pas membre du Fonds monétaire international,
-est calculée de la façon déterminée par cette Haute Partie contractante.
-Toutefois, les Etats qui ne sont pas membres du Fonds monétaire international
-et dont la législation ne permet pas d’appliquer les dispositions de l’al. 2 b) de
-l’art. 22, peuvent au moment de la ratification ou de l’adhésion, ou à tout moment
-par la suite, déclarer que la limite de responsabilité du transporteur est fixée, dans
-les procédures judiciaires sur leur territoire, à la somme de deux cent cinquante unités monétaires par kilogramme, cette unité monétaire correspondant à soixante-cinq
-milligrammes et demi d’or au titre de neuf cents millièmes de fin. Cette somme peut
-être convertie dans la monnaie nationale concernée en chiffres ronds. La conversion
-de cette somme en monnaie nationale s’effectuera conformément à la législation de
+valeur, en Droit de Tirage spécial, d’une monnaie nationale d’une Haute Partie contractante qui est membre du Fonds monétaire international, est calculée selon la méthode d’évaluation appliquée par le Fonds monétaire international à la date du jugement pour ses propres opérations et transactions. La
+valeur, en Droit de Tirage spécial, d’une monnaie nationale d’une Haute Partie contractante qui n’est pas membre du Fonds monétaire international, est
+calculée de la façon déterminée par cette Haute Partie contractante.
+Toutefois, les Etats qui ne sont pas membres du Fonds monétaire international et dont la législation ne permet pas d’appliquer les dispositions de l’al. 2
+b) de l’art. 22, peuvent au moment de la ratification ou de l’adhésion, ou à
+tout moment par la suite, déclarer que la limite de responsabilité du transporteur est fixée, dans les procédures judiciaires sur leur territoire, à la
+somme de deux cent cinquante unités monétaires par kilogramme, cette unité
+monétaire correspondant à soixante-cinq milligrammes et demi d’or au titre
+de neuf cents millièmes de fin. Cette somme peut être convertie dans la
+monnaie nationale concernée en chiffres ronds. La conversion de cette
+somme en monnaie nationale s’effectuera conformément à la législation de
 l’Etat en cause.»
 Art. VIII
 L’art. 24 de la Convention est supprimé et remplacé par les dispositions suivantes:
@@ -320,14 +320,13 @@ L’art. 25 de la Convention est supprimé et remplacé par les dispositions sui
 «Article 25
 Dans le transport de passagers et de bagages, les limites de responsabilité prévues à
 l’art. 22 ne s’appliquent pas s’il est prouvé que le dommage résulte d’un acte ou
-d’une omission du transporteur ou de ses préposés fait, soit avec l’intention de provoquer un dommage, soit témérairement et avec conscience qu’un dommage en résultera probablement, pour autant que, dans le cas d’un acte ou d’une omission de
-
-7
+d’une omission du transporteur ou de ses préposés fait, soit avec l’intention de provoquer un dommage, soit témérairement et avec conscience qu’un dommage en ré7
 
 0.748.410.6
 
 Aviation
 
+sultera probablement, pour autant que, dans le cas d’un acte ou d’une omission de
 préposés, la preuve soit également apportée que ceux-ci ont agi dans l’exercice de
 leurs fonctions.»
 Art. X
@@ -402,7 +401,8 @@ Art. XIX
 1. Après son entrée en vigueur le présent Protocole sera ouvert à l’adhésion de tout
 Etat non signataire.
 2. L’adhésion au présent Protocole par un Etat qui n’est pas partie à la Convention
-de Varsovie ou par un Etat qui n’est pas partie à la Convention de Varsovie amendée à La Haye ne 1955 emporte adhésion à la Convention de Varsovie amendée à La
+de Varsovie ou par un Etat qui n’est pas partie à la Convention de Varsovie amendée
+à La Haye ne 1955 emporte adhésion à la Convention de Varsovie amendée à La
 Haye en 1955 et par le Protocole n° 4 de Montréal de 1975.
 3. Les instruments d’adhésion seront déposés auprès du Gouvernement de la République populaire de Pologne et produiront leurs effets le quatre-vingt-dixième jour
 après la date de leur dépôt.
@@ -450,8 +450,10 @@ Art. XXII
 Le Gouvernement de la République populaire de Pologne informera rapidement tous
 les Etats parties à la Convention de Varsovie ou à ladite Convention telle
 qu’amendée, tous les Etats qui signeront le présent Protocole ou y adhéreront, ainsi
-que l’Organisation de l’Aviation civile internationale, de la date de chaque signature, de la date du dépôt de chaque instrument de ratification ou d’adhésion, de la
-date d’entrée en vigueur du présent Protocole ainsi que de tous autres renseignements utiles.
+que l’Organisation de l’Aviation civile internationale, de la date de chaque signature,
+de la date du dépôt de chaque instrument de ratification ou d’adhésion, de la date
+d’entrée en vigueur du présent Protocole ainsi que de tous autres renseignements
+utiles.
 Art. XXIII
 Entre les Parties au présent Protocole qui sont également Parties à la Convention,
 complémentaire à la Convention de Varsovie pour l’unification de certaines règles
@@ -497,7 +499,7 @@ internationale informera rapidement le Gouvernement de la République populaire 
 Pologne de toute signature et de la date de celle-ci pendant la période au cours de
 laquelle le Protocole sera ouvert à la signature au siège de l’Organisation de
 l’Aviation civile internationale.
-En foi de quoi les Plénipotentiaires soussignés, dûment autorisés, ont signé le présent Protocole.
+En foi de quoi, les Plénipotentiaires soussignés, dûment autorisés, ont signé le présent Protocole.
 Fait à Montréal le vingt-cinquième jour du mois de septembre de l’année 1975, en
 quatre textes authentiques rédigés dans les langues française, anglaise, espagnole et
 russe. En cas de divergence, le texte en langue française, langue dans laquelle la
@@ -510,7 +512,7 @@ Unification de certaines règles relatives au transport aérien international Pr
 
 0.748.410.6
 
-Champ d’application du protocole le 22 avril 2002
+Champ d'application le 26 avril 20077
 Etats parties
 
 Ratification
@@ -518,10 +520,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
 Argentine
 Australie
 Azerbaïdjan
 Bahreïn
+Belgique
 Bosnie et Herzégovine
 Brésil
 Canada*
@@ -544,6 +549,7 @@ Guinée
 Honduras
 Hongrie
 Irlande
+Islande
 Israël
 Italie
 Japon
@@ -553,103 +559,81 @@ Koweït
 Liban
 Macédoine
 Maurice
-Nauru
-Niger
-Norvège
-Nouvelle-Zélande*
-Oman
-Ouzbékistan
 
 14 mars
-13 janvier
-24 janvier
-21 janvier
-3 mars
-27 juillet
-27 août
-10 novembre
-20 mai
-14 juillet
-4 mai
-17 novembre
-20 mars
-12 février
-8 janvier
-16 mars
-4 décembre
-14 juillet
-4 mai
-11 août
-12 novembre
-3 février
-12 février
-14 juin
-30 juin
-27 juin
-16 février
-2 avril
-20 juin
-22 juillet
-6 juillet
-8 novembre
-4 août
-1er septembre
-14 juin
-14 juin
-14 juin
-4 mai
-3 décembre
-14 juin
-14 juin
-
-Entrée en vigueur
-
 1990
+13 janvier
 1997
+24 janvier
 2000 A
+21 janvier
 1999 A
+19 mars
+2003
+3 mars
 1995 S
+27 juillet
 1979
+27 août
 1999
-1992
+10 novembre 1992
+20 mai
 1982
+14 juillet
 1993 S
+4 mai
 1988
-1978
+17 novembre 1978
+20 mars
 2000 A
+12 février
 1999 A
+8 janvier
 1985
+16 mars
 1998
-1998
+4 décembre 1998
+14 juillet
 1987
+4 mai
 1988
+11 août
 1997
-1988
+12 novembre 1988
+3 février
 1997
+12 février
 1999 A
+14 juin
 1998 A
+30 juin
 1987
+27 juin
 1989
+28 juin
+2004 A
+16 février
 1988
+2 avril
 1985
+20 juin
 2000 A
+22 juillet
 1999 A
+6 juillet
 1999 A
-1996
+8 novembre 1996
+4 août
 2000 A
-1994 S
-1998 A
-1998 A
-1998 A
-1988
-1999 A
-1998 A
+1er septembre 1994 S
+14 juin
 1998 A
 
 14 juin
 14 juin
 23 avril
 21 avril
+17 juin
 14 juin
 14 juin
 25 novembre
@@ -672,6 +656,7 @@ Entrée en vigueur
 12 septembre
 14 juin
 14 juin
+26 septembre
 14 juin
 14 juin
 18 septembre
@@ -681,17 +666,14 @@ Entrée en vigueur
 2 novembre
 14 juin
 12 septembre
-12 septembre
-12 septembre
-14 juin
-2 mars
-12 septembre
-12 septembre
+
+7
 
 1998
 1998
 2000
 1999
+2003
 1998
 1998
 1999
@@ -714,6 +696,7 @@ Entrée en vigueur
 1998
 1998
 1998
+2004
 1998
 1998
 2000
@@ -723,17 +706,211 @@ Entrée en vigueur
 2000
 1998
 1998
-1998
-1998
-1998
-2000
-1998
-1998
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 13
 
 0.748.410.6
 
+Etats parties
+
 Aviation
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Nauru
+14 juin
+Niger
+14 juin
+Norvège
+4 mai
+Nouvelle-Zélande
+3 décembre
+Tokelau
+3 décembre
+Oman
+14 juin
+Ouzbékistan
+14 juin
+Pays-Bas
+7 janvier
+Antilles néerlandaises
+7 janvier
+Philippines
+2 juin
+Portugal
+7 avril
+Royaume-Uni
+5 juillet
+Akrotiri et Dhekelia
+5 juillet
+Anguilla
+5 juillet
+Bermudes
+5 juillet
+Gibraltar
+5 juillet
+Guernesey
+5 juillet
+Ile de Man
+5 juillet
+Iles Cayman
+5 juillet
+Iles Falkland et dépendances
+(Géorgie du Sud et îles Sandwich du Sud)
+5 juillet
+Iles Pitcairn (Ducie, Oeno, Hen5 juillet
+derson et Pitcairn)
+Iles Turques et Caïques
+5 juillet
+Iles Vierges britanniques
+5 juillet
+Jersey
+5 juillet
+Montserrat
+5 juillet
+Sainte-Hélène et dépendances
+(Ascension et Tristan da Cunha)
+5 juillet
+Territoire antarctique britannique 5 juillet
+Territoire britannique de l'Océan
+Indien
+5 juillet
+Serbie
+18 juillet
+Singapour
+14 juin
+Slovénie
+7 août
+Suède
+4 mai
+Suisse*
+9 décembre
+
+14
+
+Entrée en vigueur
+
+1998 A
+1998 A
+1988
+1999 A
+1999 A
+1998 A
+1998 A
+1983
+1983
+1977
+1982
+1984
+1984
+1984
+1984
+1984
+1984
+1984
+1984
+
+12 septembre
+12 septembre
+14 juin
+2 mars
+2 mars
+12 septembre
+12 septembre
+14 juin
+14 juin
+
+1998
+1998
+1998
+2000
+2000
+1998
+1998
+1998
+1998
+
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+
+1984
+
+14 juin
+
+1998
+
+1984
+1984
+1984
+1984
+1984
+
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+
+1998
+1998
+1998
+1998
+1998
+
+1984
+1984
+
+14 juin
+14 juin
+
+1998
+1998
+
+1984
+2001 S
+1998 A
+1998 S
+1988
+1987
+
+14 juin
+14 juin
+12 septembre
+14 juin
+14 juin
+14 juin
+
+1998
+1998
+1998
+1998
+1998
+1998
+
+Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
 
 Etats parties
 
@@ -742,94 +919,38 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Pays-Bas*
-Portugal
-Royaume-Uni*
-Singapour
-Slovénie
-Suède
-Suisse*
 Togo
 Turquie
-Yougoslavie
 
-7 janvier
-7 avril
-5 juillet
-14 juin
-7 août
-4 mai
-9 décembre
 5 mai
 14 juin
-18 juillet
 
 *
 
+0.748.410.6
+
 Entrée en vigueur
 
-1983
-1982
-1984
-1998 A
-1998 S
-1988
-1987
 1987
 1998 A
-2001 S
 
 14 juin
-14 juin
-14 juin
-12 septembre
-14 juin
-14 juin
-14 juin
-14 juin
-12 septembre
-14 juin
-
 1998
-1998
-1998
-1998
-1998
-1998
-1998
-1998
-1998
-1998
+12 septembre 1998
 
 Réserves et déclarations, voir ci-après.
 
 Réserves et déclarations
 Canada
-Conformément aux dispositions de l’art. XXI al. 1 a) dudit protocole, le Gouvernement du Canada a déclaré que la convention de Varsovie amendée par le Protocole de la Haye de 1955 ainsi que par le Protocole nº 4 de Montréal ne s’applique
-pas au transport de personnes, de marchandises et de bagages effectué pour les autorités militaires du Gouvernement canadien à bord d’aéronefs immatriculés au Canada et dont la capacité entière a été réservée par ces autorités ou pour le compte de
-celles-ci.
-Nouvelle-Zélande
-L’instrument d’Adhésion concerne la Nouvelle-Zélande et le Takelau.
-Pays-Bas
-Le Protocole est ratifié pour le Royaume en Europe et les Antilles néerlandaises.
-Royaume-Uni
-Le présent Protocole est ratifié au nom des territoires suivants: le Bailliage de Jersey, le Bailliage de Guernesey, l’Ile de Man, Anguilla, les Iles Vierges britanniques,
-Bermudes, le territoire antarctique britannique, le Territoire britannique, le Territoire
-britannique de l'Océan Indien, les Iles Caïmans, les Iles Falkand et Dépendances,
-Gibraltar, Hong Kong, Montserrat, les Iles de Pitcairn, Henderson, Ducie et Oeno,
-Sainte-Hélène et Dépendances, les Iles Turks et Caïques, Akrotiri et Dhekelia sur
-l’île de Chypre.
+Conformément aux dispositions de l’art. XXI al. 1 a) dudit protocole, le Gouvernement du Canada a déclaré que la convention de Varsovie amendée par le Protocole
+de la Haye de 1955 ainsi que par le Protocole nº 4 de Montréal ne s’applique pas au
+transport de personnes, de marchandises et de bagages effectué pour les autorités
+militaires du Gouvernement canadien à bord d’aéronefs immatriculés au Canada et
+dont la capacité entière a été réservée par ces autorités ou pour le compte de cellesci.
+Suisse8
+Le Protocole a été ratifié avec la réserve prévue à son art. XXI al. 1 b).
 
-14
-
-Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
-
-0.748.410.6
-
-Suisse7
-Le Protocole a été ratifié avec la réserve
-
-7
+8
 
 Art. 1 al. 2 de l’AF du 19 juin 1987 (RO 2003 171)
 

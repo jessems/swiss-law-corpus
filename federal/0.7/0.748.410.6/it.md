@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protocollo di Montreal n. 4 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929, emendata dal Protocollo fatto all'Aja il 28 settembre 1955"
 lang: "it"
-version: "1998-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/19980614/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-19980614-it-pdf-a.pdf"
+version: "2007-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20070426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20070426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,18 @@ Traduzione1
 Protocollo di Montreal n. 4
 che modifica la Convenzione per l’unificazione di alcune norme relative
 al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929,
-emendata dal Protocollo fatto all'Aia il 28 settembre 1955
+emendata dal Protocollo fatto all’Aia il 28 settembre 1955
 Concluso a Montreal il 25 settembre 1975
 Approvato dall’Assemblea federale il 19 giugno 19872
 Ratificato con strumenti depositati dalla Svizzera il 9 dicembre 1987
 Entrato in vigore per la Svizzera il 14 giugno 1998
 
-(Stato 21 gennaio 2003)
+(Stato 26 aprile 2007)
 
 I Governi sottoscritti,
-considerando che è auspicabile emendare la Convenzione per l’unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre
-19293, emendata dal Protocollo fatto all’Aja il 28 settembre 19554,
+considerando che è auspicabile emendare la Convenzione per l’unificazione di
+alcune norme relative al trasporto aereo internazionale firmata a Varsavia il
+12 ottobre 19293, emendata dal Protocollo fatto all’Aja il 28 settembre 19554,
 hanno convenuto quanto segue:
 
 Capitolo I
@@ -37,14 +38,14 @@ Art. II
 Il comma 2 dell’articolo 2 della Convenzione è soppresso e sostituito dai commi 2
 e 3 che seguono:
 «2. Nel trasporto delle spedizioni postali, il trasportatore è responsabile unicamente
-nei confronti dell'Amministrazione postale competente conformemente alle norme
+nei confronti dell’Amministrazione postale competente conformemente alle norme
 applicabili nei rapporti tra trasportatori e le amministrazioni postali.
 3. Le disposizioni della presente Convenzione, diverse da quelle del precedente
 comma 2, non si applicano al trasporto delle spedizioni postali.»
 
 RU 2003 172; FF 1986 III 634
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta
 2
 RU 2003 171
@@ -71,8 +72,8 @@ trasporto aereo. Ove vengano utilizzati tali altri mezzi, il trasportatore rilas
 mittente a richiesta di quest’ultimo, una ricevuta della merce che permetta
 l’identificazione della spedizione e l’accesso alle indicazioni registrate da tali altri
 mezzi.
-3. L’impossibilità di utilizzare, nei punti di transito e di destinazione, altri mezzi
-che permettano di accertare le indicazioni relative al trasporto, di cui al precedente
+3. L’impossibilità di utilizzare, nei punti di transito e di destinazione, altri mezzi che
+permettano di accertare le indicazioni relative al trasporto, di cui al precedente
 comma 2, non autorizza il trasportatore a rifiutare l’accettazione delle merci in vista
 del trasporto.
 Articolo 6
@@ -126,7 +127,8 @@ norme della presente Convenzione, comprese quelle concernenti la limitazione del
 responsabilità.
 Articolo 10
 1. Il mittente è responsabile dell’esattezza delle indicazioni e delle dichiarazioni
-relative alla merce inserite da lui o in suo nome nella lettera di trasporto aereo, nonché di quelle fornite o rese da lui o in suo nome al trasportatore al fine di essere
+relative alla merce inserite da lui o in suo nome nella lettera di trasporto aereo,
+nonché di quelle fornite o rese da lui o in suo nome al trasportatore al fine di essere
 inserite nella ricevuta della merce o per l’inserzione nei dati registrati con gli altri
 mezzi di cui al comma 2 dell’articolo 5.
 2. Il mittente si assume la responsabilità di ogni danno subito dal trasportatore o da
@@ -147,13 +149,15 @@ merce, relative al peso, alle dimensioni ed all’imballaggio della merce nonch�
 numero dei colli fanno fede sino a prova contraria; quelle relative alla quantità, al
 volume ed allo stato della merce costituiscono prova contro il trasportatore solo
 nella misura in cui la verifica sia stata da lui effettuata in presenza del mittente, e
-constatata sulla lettera di trasporto aereo, o in quanto si tratti di dichiarazioni relative allo stato apparente della merce.
+
 3
 
 0.748.410.6
 
 Aviazione
 
+constatata sulla lettera di trasporto aereo, o in quanto si tratti di dichiarazioni relative
+allo stato apparente della merce.
 Articolo 12
 1. Il mittente ha il diritto, a condizione di adempiere a tutti gli obblighi risultanti dal
 contratto di trasporto, di disporre della merce, sia ritirandola all’aeroporto di partenza o di destinazione, sia facendola sostare in corso di rotta in caso di atterraggio, sia
@@ -203,7 +207,8 @@ da cui provengano i diritti.
 2. Ogni clausola che deroghi dalle clausole contrattuali degli articoli 12, 13 e 14
 deve essere inserita nella lettera di trasporto aereo o nella ricevuta della merce.
 Articolo 16
-1. Il mittente è tenuto a fornire le informazioni e i documenti che, prima della consegna della merce al destinatario, sono necessari all’adempimento delle formalità
+1. Il mittente è tenuto a fornire le informazioni e i documenti che, prima della
+consegna della merce al destinatario, sono necessari all’adempimento delle formalità
 doganali, di dazio o di polizia. Il mittente è responsabile nei confronti del trasportatore, di tutti i danni che potrebbero derivare dall’assenza, dall’insufficienza o
 dall’irregolarità di tali informazioni o documenti tranne in caso di colpa del
 trasportatore o dei suoi incaricati.
@@ -308,8 +313,10 @@ monetario internazionale, viene calcolato secondo il metodo di valutazione appli
 dal Fondo monetario internazionale alla data della sentenza per le sue proprie operazioni e transazioni. Il valore, in Diritti speciali di Prelievo di una moneta nazionale
 di un’Alta Parte Contraente che non sia membro del Fondo monetario internazionale
 viene calcolato secondo le modalità indicate da tale Alta Parte Contraente.
-Tuttavia, gli Stati che sono membri del Fondo monetario internazionale e la cui legislazione non permette di applicare le disposizioni del comma 2 b) dell’articolo 22,
-possono al momento della ratifica o dell’adesione o in ogni momento successivo, dichiarare che il limite di responsabilità del trasportatore è fissato, nei procedimenti
+Tuttavia, gli Stati che sono membri del Fondo monetario internazionale e la cui
+legislazione non permette di applicare le disposizioni del comma 2 b) dell’articolo
+22, possono al momento della ratifica o dell’adesione o in ogni momento successivo,
+dichiarare che il limite di responsabilità del trasportatore è fissato, nei procedimenti
 giudiziari sul loro territorio, nella somma di duecentocinquanta unità monetarie per
 chilogrammo, detta unità monetaria corrispondendo a sessantacinque milligrammi e
 mezzo di oro al titolo di novecento millesimi di fino. Tale somma può essere
@@ -362,14 +369,15 @@ L’articolo 33 della Convenzione viene soppresso e sostituito dalle seguenti di
 «Articolo 33
 Subordinatamente alle disposizioni del comma 3 dell’articolo 5, nulla nella presente
 Convenzione vieta al trasportatore di rifiutare la conclusione di un contratto di
-trasporto o di formulare dei regolamenti che non siano in contraddizione con le
-disposizioni della presente Convenzione.»
+
 8
 
 Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
 
 0.748.410.6
 
+trasporto o di formulare dei regolamenti che non siano in contraddizione con le
+disposizioni della presente Convenzione.»
 Art. XIII
 L’articolo 34 della Convenzione viene soppresso e sostituito dalle seguenti disposizioni:
 «Articolo 34
@@ -398,15 +406,14 @@ entrata in vigore, conformemente alle disposizioni dell’articolo XVIII.
 Art. XVII
 1. Il presente Protocollo sarà sottoposto alla verifica degli Stati firmatari.
 2. La ratifica del presente Protocollo da parte di uno Stato che non sia parte della
-Convenzione di Varsavia e da parte di uno Stato che non sia parte della Convenzione di Varsavia emendata all’Aja nel 1955 comporta l’adesione alla Convenzione di
-Varsavia emendata all’Aja nel 1955 e dal Protocollo n. 4 di Montreal del 1975.
-
-9
+Convenzione di Varsavia e da parte di uno Stato che non sia parte della Convenzio9
 
 0.748.410.6
 
 Aviazione
 
+ne di Varsavia emendata all’Aja nel 1955 comporta l’adesione alla Convenzione di
+Varsavia emendata all’Aja nel 1955 e dal Protocollo n. 4 di Montreal del 1975.
 3. Gli strumenti di ratifica saranno depositati presso il Governo della Repubblica
 popolare di Polonia.
 Art. XVIII
@@ -425,12 +432,13 @@ ogni Stato non firmatario.
 Convenzione di Varsavia o da parte di uno Stato che non sia parte della Convenzione di Varsavia emendata all’Aja nel 1955 comporta l’adesione alla Convenzione di
 Varsavia emendata all’Aja nel 1955 e dal Protocollo n. 4 di Montreal del 1975.
 3. Gli strumenti di adesione saranno depositati presso il Governo della Repubblica
-popolare di Polonia e produrranno i loro effetti il novantesimo giorno successivo
-alla data del loro deposito.
+popolare di Polonia e produrranno i loro effetti il novantesimo giorno successivo alla
+data del loro deposito.
 Art. XX
 1. Ogni Parte del presente Protocollo potrà denunziarlo mediante notifica in
 dirizzata al Governo della Repubblica popolare di Polonia.
-2. La denuncia produrrà i suoi effetti sei mesi dopo la data di ricezione della notifica di denunzia da parte del Governo della Repubblica popolare di Polonia.
+2. La denuncia produrrà i suoi effetti sei mesi dopo la data di ricezione della notifica
+di denunzia da parte del Governo della Repubblica popolare di Polonia.
 3. Tra le Parti del presente Protocollo, la denuncia della Convenzione di Varsavia
 da parte di una di esse ai sensi dell’articolo 39 della detta Convenzione o del Protocollo dell’Aja ai sensi dell’articolo XXIV del detto Protocollo non deve essere
 interpretata come una denunzia della Convenzione di Varsavia emendata all’Aja nel
@@ -442,13 +450,14 @@ a)
 10
 
 Ogni Stato può dichiarare in ogni momento, mediante notifica indirizzata al
-Governo della Repubblica popolare di Polonia, che la Convenzione di Varsavia emendata all’Aja nel 1955 e dal Protocollo n. 4 di Montreal del 1975
-non si applica al trasporto di persone, bagagli e merci, effettuato per le
+Governo della Repubblica popolare di Polonia, che la Convenzione di Var-
 
 Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
 
 0.748.410.6
 
+savia emendata all’Aja nel 1955 e dal Protocollo n. 4 di Montreal del 1975
+non si applica al trasporto di persone, bagagli e merci, effettuato per le
 proprie autorità militari a bordo di aeromobili immatricolati nel detto Stato e
 la cui intera capacità sia stata riservata da tali autorità o per conto di queste.
 b)
@@ -471,7 +480,8 @@ data del deposito di ogni strumento di ratifica o di adesione, della data di ent
 vigore del presente Protocollo nonché di tutte le altre informazioni utili.
 Art. XXIII
 Fra le Parti del presente Protocollo che siano anche parti della Convenzione complementare alla Convenzione di Varsavia per l’unificazione di alcune norme relative
-al trasporto aereo internazionale effettuato da persona diversa dal trasportatore contrattuale, firmata a Guadalajara il 18 settembre 19616 (qui appresso denominata
+al trasporto aereo internazionale effettuato da persona diversa dal trasportatore
+contrattuale, firmata a Guadalajara il 18 settembre 19616 (qui appresso denominata
 «Convenzione di Guadalajara»), ogni riferimento alla «Convenzione di Varsavia»
 contenuto nella Convenzione di Guadalajara si applica alla Convenzione di Varsavia
 emendata all’Aja nel 1955 e dal Protocollo n. 4 di Montreal del 1975, nel caso in cui
@@ -480,13 +490,10 @@ Convenzione di Guadalajara sia regolato dal presente Protocollo.
 Art. XXIV
 Se due o più Stati sono parti del presente Protocollo nonché del Protocollo di Guatemala del 1971 o del Protocollo aggiuntivo n. 3 di Montreal7 del 1975, fra loro si
 applicheranno le norme seguenti:
-a)
 
 5
 6
 7
-
-per quanto attiene alle merci ed alle spedizioni postali, le disposizioni risultanti dal regime stabilito dal presente Protocollo prevalgono sulle disposi-
 
 FF 1986 III 634
 RS 0.748.410.2
@@ -498,8 +505,11 @@ FF 1986 III 634
 
 Aviazione
 
-zioni risultanti dal regime stabilito dal Protocollo di Guatemala del 1971 o
+a)
+
+per quanto attiene alle merci ed alle spedizioni postali, le disposizioni risultanti dal regime stabilito dal presente Protocollo prevalgono sulle disposizioni risultanti dal regime stabilito dal Protocollo di Guatemala del 1971 o
 dal Protocollo aggiuntivo n. 3 di Montreal del 1975;
+
 b)
 
 per quanto attiene ai passeggeri e ai bagagli, le disposizioni risultanti dal regime stabilito dal Protocollo di Guatemala o dal Protocollo aggiuntivo n. 3
@@ -528,9 +538,7 @@ Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di
 
 0.748.410.6
 
-I
-
-Campo di applicazione del Protocollo il 22 aprile 2002
+Campo d'applicazione il 26 aprile 20078
 Stati partecipanti
 
 Ratifica
@@ -542,6 +550,7 @@ Argentina
 Australia
 Azerbaigian
 Bahrein
+Belgio
 Bosnia e Erzegovina
 Brasile
 Canada*
@@ -554,6 +563,7 @@ Egitto
 Emirati Arabi Uniti
 Estonia
 Etiopia
+Filippine
 Finlandia
 Ghana
 Giappone
@@ -563,23 +573,20 @@ Guatemala
 Guinea
 Honduras
 Irlanda
+Islanda
 Israele
 Italia
-Jugoslavia
 Kenya
 Kuwait
 Libano
 Macedonia
 Maurizio
-Nauru
-Niger
-Norvegia
-Nuova Zelanda*
 
 14 marzo
 13 gennaio
 24 gennaio
 21 gennaio
+19 marzo
 3 marzo
 27 luglio
 27 agosto
@@ -592,6 +599,7 @@ Nuova Zelanda*
 20 marzo
 16 marzo
 14 luglio
+2 giugno
 4 maggio
 11 agosto
 20 giugno
@@ -601,18 +609,16 @@ Nuova Zelanda*
 12 febbraio
 14 giugno
 27 giugno
+28 giugno
 16 febbraio
 2 aprile
-18 luglio
 6 luglio
 8 novembre
 4 agosto
 1° settembre
 14 giugno
-14 giugno
-14 giugno
-4 maggio
-3 dicembre
+
+8
 
 Entrata in vigore
 
@@ -620,6 +626,7 @@ Entrata in vigore
 1997
 2000 A
 1999 A
+2003
 1995 S
 1979
 1999
@@ -632,6 +639,7 @@ Entrata in vigore
 2000 A
 1998
 1987
+1977
 1988
 1997
 2000 A
@@ -641,23 +649,20 @@ Entrata in vigore
 1999 A
 1998 A
 1989
+2004 A
 1988
 1985
-2001 S
 1999 A
 1996
 2000 A
 1994 S
 1998 A
-1998 A
-1998 A
-1988
-1999 A
 
 14 giugno
 14 giugno
 23 aprile
 21 aprile
+17 giugno
 14 giugno
 14 giugno
 25 novembre
@@ -670,6 +675,25 @@ Entrata in vigore
 18 giugno
 14 giugno
 14 giugno
+
+1998
+1998
+2000
+1999
+2003
+1998
+1998
+1999
+1998
+1998
+1998
+1998
+1999
+1998
+2000
+1998
+1998
+
 14 giugno
 14 giugno
 18 settembre
@@ -679,7 +703,7 @@ Entrata in vigore
 12 maggio
 12 settembre
 14 giugno
-14 giugno
+26 settembre
 14 giugno
 14 giugno
 4 ottobre
@@ -687,10 +711,6 @@ Entrata in vigore
 2 novembre
 14 giugno
 12 settembre
-12 settembre
-12 settembre
-14 giugno
-2 marzo
 
 1998
 1998
@@ -701,6 +721,7 @@ Entrata in vigore
 1999
 1998
 1998
+2004
 1998
 1998
 1999
@@ -708,27 +729,9 @@ Entrata in vigore
 2000
 1998
 1998
-1998
-1998
-2000
-1999
-1998
-1998
-1999
-1998
-1998
-1998
-1998
-1998
-1999
-1998
-2000
-1998
-1998
-1998
-1998
-1998
-2000
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 13
 
@@ -736,54 +739,183 @@ Entrata in vigore
 
 Stati partecipanti
 
-*
+Aviazione
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nauru
+14 giugno
+Niger
+14 giugno
+Norvegia
+4 maggio
+Nuova Zelanda
+3 dicembre
+Tokelau
+3 dicembre
+Oman
+14 giugno
+Paesi Bassi
+7 gennaio
+Antille olandesi
+7 gennaio
+Portogallo
+7 aprile
+Regno Unito
+5 luglio
+Akrotiri e Dhekelia
+5 luglio
+Anguilla
+5 luglio
+Bermuda
+5 luglio
+Gibilterra
+5 luglio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+5 luglio
+Guernesey
+5 luglio
+Hong Kong
+5 luglio
+Isola di Man
+5 luglio
+Isole Caimane
+5 luglio
+Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+del Sud)
+5 luglio
+Isole Turche e Caicos
+5 luglio
+Isole Vergini britanniche
+5 luglio
+Jersey
+5 luglio
+Montserrat
+5 luglio
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+5 luglio
+Terra antartica britannica
+5 luglio
+Territorio britannico dell'Oceano
+Indiano
+5 luglio
+Serbia
+18 luglio
+Singapore
+14 giugno
+Slovenia
+7 agosto
+Spagna
+8 gennaio
+Stati Uniti
+4 dicembre
+Svezia
+4 maggio
+Svizzera*
+9 dicembre
+Togo
+5 maggio
+
+14
+
 Entrata in vigore
 
-Riserve e dichiarazioni vedi qui appresso
-
-Oman
-Paesi Bassi*
-Portogallo
-Regno Unito*
-Singapore
-Slovenia
-Spagna
-Stati Uniti
-Svezia
-Svizzera*
-Togo
-Turchia
-Ungheria
-Uzbekistan
-*
-
-Aviazione
-
-14 giugno
-7 gennaio
-7 aprile
-5 luglio
-14 giugno
-7 agosto
-8 gennaio
-4 dicembre
-4 maggio
-9 dicembre
-5 maggio
-14 giugno
-30 giugno
-14 giugno
-
 1998 A
+1998 A
+1988
+1999 A
+1999 A
+1998 A
+1983
 1983
 1982
 1984
+1984
+1984
+1984
+1984
+
+12 settembre
+12 settembre
+14 giugno
+2 marzo
+2 marzo
+12 settembre
+14 giugno
+14 giugno
+14 giugno
+14 giugno
+14 giugno
+14 giugno
+14 giugno
+14 giugno
+
+1998
+1998
+1998
+2000
+2000
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+
+1984
+1984
+1984
+1984
+1984
+
+14 giugno
+14 giugno
+14 giugno
+14 giugno
+14 giugno
+
+1998
+1998
+1998
+1998
+1998
+
+1984
+1984
+1984
+1984
+1984
+
+14 giugno
+14 giugno
+14 giugno
+14 giugno
+14 giugno
+
+1998
+1998
+1998
+1998
+1998
+
+1984
+1984
+
+14 giugno
+14 giugno
+
+1998
+1998
+
+1984
+2001 S
 1998 A
 1998 S
 1985
@@ -791,12 +923,7 @@ Aviazione
 1988
 1987
 1987
-1998 A
-1987
-1998 A
 
-12 settembre
-14 giugno
 14 giugno
 14 giugno
 12 settembre
@@ -806,12 +933,7 @@ Aviazione
 14 giugno
 14 giugno
 14 giugno
-12 settembre
-14 giugno
-12 settembre
 
-1998
-1998
 1998
 1998
 1998
@@ -821,13 +943,43 @@ Aviazione
 1998
 1998
 1998
+
+Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Turchia
+Ungheria
+Uzbekistan
+
+14 giugno
+30 giugno
+14 giugno
+
+*
+
+0.748.410.6
+
+Entrata in vigore
+
+1998 A
+1987
+1998 A
+
+12 settembre
+14 giugno
+12 settembre
+
 1998
 1998
 1998
 
-Riserve e dichiarazioni vedi qui appresso
-
-II
+Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
 Canada
@@ -836,21 +988,6 @@ Governo del Canada dichiara che la Convenzione di Varsavia emendata dal Protocol
 di persone, merci e bagagli effettuato per le autorità militari del Governo canadese a
 bordo di aeromobili immatricolati nel Canada e la cui intera capacità è stata riservata
 da queste autorità o per conto loro.
-Nuova Zelanda
-Lo strumento di adesione concerne la Nuova Zelanda e il Takelau.
-Paesi Bassi
-Il Protocollo è ratificato per il Regno in Europa e per le Antille olandesi.
-Regno Unito
-Il Protocollo è ratificato in nome dei territori seguenti: Baliaggio di Jersey, Baliaggio di Guernesey, Isola di Man, Anguilla, Isole Vergini britanniche, Bermuda,
-territorio antartico britannico, Territorio britannico, Territorio britannico
-dell’Oceano Indiano, Isole Caïmanes, Isole Falkland e Dipendenze, Gibilterra, Hong
-Kong, Montserrat, Isole di Pictcairn (Henderson, Ducie e Oeno), Sant’Elena e Dipendenze, Isole Turche e Caïques, Akrotiri e Dhekelia sull’Isola di Cipro.
-14
-
-Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
-
-0.748.410.6
-
 Svizzera
 Il Protocollo è stato ratificato con la riserva prevista nell’articolo XXI paragrafo 1 b).
 
