@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/174573/fr"
+version: "2007-04-26"
+source: "https://www.lexfind.ch/tolv/174577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application de la loi sur la
 prévention des sinistres, l'organisation et
 l'intervention des sapeurs-pompiers
+(RPSSP)
 
 F 4 05.01
 
@@ -25,10 +26,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité de surveillance
-1 Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après : département) est chargé de
-
-l'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers et du
-présent règlement (ci-après : règlement).
+1 Le département des constructions et des technologies de l'information(11) (ci-après : département) est
+chargé de l'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurspompiers et du présent règlement (ci-après : règlement).
 2 Il agit en qualité d'autorité de surveillance.
 3 Il délègue tout ou partie de cette compétence à l'inspection cantonale du service du feu (ci-après :
 
@@ -76,8 +75,8 @@ public.
 3 Le département définit, à l'intention des propriétaires et utilisateurs, les mesures de protection incendie
 applicables, conformément aux directives du présent règlement, ainsi qu'à la norme et aux directives de
 l'Association des établissements cantonaux d'assurance incendie (AEAI); cas échéant, il dénonce aux
-départements concernés les carences constatées.(5)
 
+départements concernés les carences constatées.(5)
 Art. 5A(8) Evacuation
 En vue de faciliter l'évacuation d'une salle de cinéma, l'exploitant doit inviter le public, par moyen audiovisuel ou
 système équivalent, à observer l'emplacement des sorties de secours et à les utiliser en fin de spectacle.
@@ -155,7 +154,6 @@ Art. 16 Equipement et matériel
 temps en parfait état de fonctionnement.
 
 Chapitre III Corps de sapeurs-pompiers volontaires non
-
 permanents
 Art. 17 Recrutement
 1 Les communes sont chargées du recrutement.
@@ -224,10 +222,11 @@ Adjudant sous-officier
 pour autant que les qualifications le permettent. L'adjudant fonctionne en qualité de porte-drapeau.(4)
 Officier
 
-7 Les officiers doivent être de nationalité suisse; ils doivent avoir subi avec succès un examen devant une
+7 Les officiers doivent avoir subi avec succès un examen devant une commission composée de l'inspecteur
 
-commission composée de l'inspecteur cantonal du service du feu ou de son remplaçant et d'un officier, chef de
-corps du comité de la fédération.(4)
+cantonal du service du feu ou de son remplaçant et d'un officier, chef de corps du comité de la fédération; le
+département fixe les conditions auxquelles les candidats doivent satisfaire pour pouvoir être promus
+officiers.(12)
 Premier-lieutenant
 
 8 La promotion au grade de premier-lieutenant intervient après 5 ans de service à titre de lieutenant, pour
@@ -242,9 +241,9 @@ Dérogation
 Art. 25 Décision du Conseil d'Etat
 Le Conseil d'Etat décide, sur proposition du département, des grades correspondant à la fonction d'inspecteur
 cantonal, d'inspecteur cantonal adjoint, de chef de bataillon, de chef du service d'incendie et de secours; le
+
 grade tient compte des effectifs.
 Art. 26 Absences
-
 1 Toute absence à un exercice doit faire l'objet d'une excuse écrite auprès du chef de corps avec motif à
 
 l'appui.
@@ -281,6 +280,16 @@ Autorités de décision
 
 l'application des mesures fixées à la lettre d est de la compétence de l'autorité de nomination sur la base d'un
 rapport établi par le chef de corps.
+Art. 30A Cartes de légitimation(12)
+1 Sur requête des communes et aux frais de celles-ci, la sécurité civile établit les cartes de légitimation des
+
+sapeurs-pompiers.
+2 Les cartes de légitimation sont établies pour une durée maximale de 10 ans et doivent être restituées à la
+sécurité civile, pour annulation, dans le mois qui suit notamment toute démission, exclusion ou tout
+changement de compagnie.
+3 La sécurité civile édicte des directives relatives à l'établissement des cartes de légitimation, après
+approbation du département.
+
 Art. 31 Cours, exercices et rapports
 1 Le chef de corps fixe, chaque année, le nombre et la durée des exercices, en fonction de l'importance du
 corps mais au moins 4 exercices de 2 heures au minimum, dont un sous forme d'alarme.
@@ -304,13 +313,13 @@ Le département nomme une commission de l'équipement et du matériel chargée d
 uniformes pour les équipements, le matériel et les véhicules ainsi que pour les achats centralisés.
 Art. 35 Composition
 1 La commission de l'équipement et du matériel est composée de :
-
 a) 2 représentants de l'inspection;
 b) 3 représentants de la fédération;
 c) le chef du service d'incendie et de secours ou son remplaçant.
 
 2 Elle est présidée par l'un des représentants de l'inspection; cette dernière assure le secrétariat.
 Art. 36 Acquisitions
+
 La procédure pour les achats centralisés d'équipement, de matériel et de véhicules est fixée comme suit :
 a) l'inspection soumet à la commission de l'équipement et du matériel des propositions d'acquisition pour
 préavis;
@@ -397,7 +406,6 @@ Consignes
 sapeurs-pompiers, du 25 juillet 1990, articles 4, 5 et 45;
 - norme de protection incendie et directives de l'Association des établissements cantonaux d'assurance
 incendie (AEAI).
-
 1.2. Nécessité, obligation
 Des consignes indiquant le comportement à suivre en cas de sinistre doivent être affichées visiblement et en
 permanence, à l'usage du personnel et de la clientèle. Elles doivent attirer l'attention (voir point 1.4.).
@@ -981,21 +989,20 @@ La sécurité civile est avisée de la date de ces exercices en temps opportun e
 
 Directive No 6(9) Prévention et sécurité incendie
 Expositions et manifestations
-6.1. Bases légales
+6.1. Bases légales(13)
 Les expositions, kermesses et manifestations similaires publiques ou privées prévues à l'extérieur ou à
 l'intérieur de bâtiments ainsi que sous des tentes sont soumises notamment aux législations suivantes :
-- loi fédérale sur le commerce itinérant du 23 mars 2001 et l'ordonnance fédérale sur le commerce
-itinérant du 4 septembre 2002;
-- lois et règlements d'application du département de l'économie et de la santé;(10)
-
+- loi fédérale sur le commerce itinérant, du 23 mars 2001, et l'ordonnance fédérale sur le commerce
+itinérant, du 4 septembre 2002;
+- lois et règlements d'application du département de l'économie et de la santé;
 - prescriptions de la Ville de Genève et des communes en ce qui concerne l'empiétement sur le domaine
 public;
 - loi sur les constructions et installations diverses, du 14 avril 1988;
 - règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978,
 ainsi que ses directives;
 
-- règlement d'application de la loi fédérale sur les substances explosibles (matières explosives, engins
-pyrotechniques et substances facilement inflammables à risque d'explosion), du 25 novembre 1987;
+- règlement d'application de la loi fédérale sur les substances explosibles (matières explosives et engins
+pyrotechniques ), du 25 novembre 1987;
 - loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25 janvier
 1990;
 - règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des
@@ -1125,8 +1132,8 @@ d'adoption
 Entrée en
 vigueur
 
-R d'application de la loi sur la prévention des sinistres,
-l'organisation et l'intervention des sapeurs-pompiers
+R d’application de la loi sur la prévention des sinistres,
+l’organisation et l’intervention des sapeurs-pompiers
 
 25.07.1990
 
@@ -1201,11 +1208,29 @@ sur décision du DJPS
 
 14.02.2003
 
-10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (directive n°6)
+10. n.t. : rectification selon 7C/1, B 2 05 (directive n°6)
 
 30.05.2006
 
 30.05.2006
+
+11. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+
+20.02.2007
+
+20.02.2007
+
+12. n. : 30A; n.t. : 24/7
+
+07.03.2007
+
+15.03.2007
+
+13. n.t. : directive n°6 (art. 6.1.)
+
+18.04.2007
+
+26.04.2007
 
 RSG
 
