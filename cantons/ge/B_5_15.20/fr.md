@@ -3,29 +3,28 @@ jurisdiction: "GE"
 number: "B 5 15.20"
 title: "Règlement relatif à l'adaptation des traitements au coût de la vie"
 lang: "fr"
-version: "2006-09-14"
-source: "https://www.lexfind.ch/tolv/176610/fr"
+version: "2007-04-26"
+source: "https://www.lexfind.ch/tolv/176612/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31527"
 format: "pdf"
 ---
 
 Règlement relatif à l'adaptation des traitements
 au coût de la vie
+(RATCV)
 
 B 5 15.20
 
 Tableau historique
-du 6 septembre 2006
-(Entrée en vigueur : 14 septembre 2006)
+du 18 avril 2007
+(Entrée en vigueur : 26 avril 2007)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973
-(ci-après : la loi),
+vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973,
 arrête :
-Art. 1 Echelle des traitements en 2006Les traitements annuels sont adaptés au coût de la vie de 0,4% dès le 1 er juillet 2006 avec effet rétroactif au 1 er janvier 2006 sur la base de
-l'échelle des traitements de 2005, conformément au tableau suivant :
-Classe Minimum Maximum Augmentations
-annuelles
+Art. 1 Echelle des traitements en 2007
+Les traitements annuels sont adaptés au coût de la vie de 0,4% dès le 1 er janvier 2007 sur la base de l'échelle des traitements de 2006, conformément au tableau suivant :
+Classe Minimum Maximum Augmentations annuelles
 F
 
 F
@@ -34,246 +33,248 @@ F
 
 1
 
-40 791
+40 955
 
-59 151
+59 390
 
-1 224
+1 229
 
 2
 
-42 627
+42 798
 
-61 182
+61 428
 
-1 237
+1 242
 
 3
 
-44 545
+44 724
 
-63 265
+63 519
 
-1 248
+1 253
 
 4
 
-46 550
+46 737
 
-65 405
+65 667
 
-1 257
+1 262
 
 5
 
-48 645
+48 840
 
-67 620
+67 890
 
-1 265
+1 270
 
 6
 
-50 834
+51 038
 
-69 899
+70 178
 
-1 271
+1 276
 
 7
 
-53 121
+53 335
 
-73 056
+73 345
 
-1 329
+1 334
 
 8
 
-55 511
+55 735
 
-76 331
+76 645
 
-1 388
+1 394
 
 9
 
-58 009
+58 243
 
-79 774
+80 098
 
-1 451
+1 457
 
 10
 
-60 620
+60 864
 
-83 360
+83 694
 
-1 516
+1 522
 
 11
 
-63 348
+63 602
 
-87 108
+87 467
 
-1 584
+1 591
 
 12
 
-66 198
+66 464
 
-91 023
+91 394
 
-1 655
+1 662
 
 13
 
-69 177
+69 455
 
-95 127
+95 510
 
-1 730
+1 737
 
 14
 
-72 290
+72 581
 
-99 410
+99 806
 
-1 808
+1 815
 
 15
 
-75 543
+75 847
 
-103 878
+104 302
 
-1 889
+1 897
 
 16
 
-78 943
+79 260
 
-108 553
+108 990
 
-1 974
+1 982
 
 17
 
-82 495
+82 827
 
-113 440
+113 892
 
-2 063
+2 071
 
 18
 
-86 207
+86 554
 
-118 547
+119 014
 
-2 156
+2 164
 
 19
 
-90 087
+90 449
 
-123 882
+124 379
 
-2 253
+2 262
 
 20
 
-94 140
+94 519
 
-129 450
+129 964
 
-2 354
+2 363
 
 21
 
-98 377
+98 772
 
-135 277
+135 822
 
-2 460
+2 470
 
 22
 
-102 804 141 369
+103 217 141 932
 
-2 571
+2 581
 
 23
 
-107 430 147 720
+107 862 148 317
 
-2 686
+2 697
 
 24
 
-112 264 154 369
+112 715 154 985
 
-2 807
+2 818
 
 25
 
-117 316 161 311
+117 788 161 963
 
-2 933
+2 945
 
 26
 
-122 595 168 570
+123 088 169 258
 
-3 065
+3 078
 
 27
 
-128 112 176 157
+128 627 176 867
 
-3 203
+3 216
 
 28
 
-133 877 184 082
+134 415 184 830
 
-3 347
+3 361
 
 29
 
-139 901 192 371
+140 464 193 144
 
-3 498
+3 512
 
 30
 
-146 197 201 022
+146 785 201 835
 
-3 655
+3 670
 
 31
 
-152 776 210 076
+153 390 210 915
 
-3 820
+3 835
 
 32
 
-159 651 219 531
+160 293 220 413
 
-3 992
+4 008
 
 33
 
-166 835 229 400
+167 506 230 326
 
-4 171
+4 188
 
-Art. 2 Clause abrogatoireLe règlement relatif à l'adaptation des traitements au coût de la vie, du 26 janvier 2005, est abrogé.
-Art. 3 Entrée en vigueur Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Art. 2 Clause abrogatoire
+Le règlement relatif à l'adaptation des traitements au coût de la vie, du 6 septembre 2006, est abrogé.
+Art. 3 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
 
@@ -285,10 +286,8 @@ R relatif à l'adaptation des traitements au coût de la vie
 
 Modification : néant
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-06.09.2006
+18.04.2007
 
 Entrée en vigueur
-14.09.2006
+26.04.2007
