@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protokoll von Montreal Nr. 4 vom 25. September 1975 zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr in der Fassung des Haager Protokolls vom 28. September 1955"
 lang: "de"
-version: "1998-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/19980614/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-19980614-de-pdf-a.pdf"
+version: "2007-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20070426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20070426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19872
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Dezember 1987
 In Kraft getreten für die Schweiz am 14. Juni 1998
 
-(Stand am 21. Januar 2003)
+(Stand am 26. April 2007)
 
 Die Unterzeichnerregierungen,
 in der Erwägung, dass es wünschenswert ist, das am 12. Oktober 19293 in Warschau
@@ -71,7 +71,8 @@ dem Absender auf dessen Verlangen eine Empfangsbestätigung über die Güter, di
 es ermöglicht, die Sendung genau zu bestimmen und auf die mit diesen anderen
 Mitteln festgehaltenen Angaben zurückzugreifen.
 3. Die Unmöglichkeit, an den Durchlieferungs- und Bestimmungsorten von anderen
-Mitteln Gebrauch zu machen, welche die Feststellung der Angaben über die Beförderung im Sinne des Absatzes 2 gestatten, berechtigt den Luftfrachtführer nicht dazu, die Annahme der Güter zur Beförderung zu verweigern.
+Mitteln Gebrauch zu machen, welche die Feststellung der Angaben über die Beförderung im Sinne des Absatzes 2 gestatten, berechtigt den Luftfrachtführer nicht
+dazu, die Annahme der Güter zur Beförderung zu verweigern.
 Artikel 6
 1. Der Luftfrachtbrief wird vom Absender in drei Ausfertigungen ausgestellt.
 2. Die erste Ausfertigung trägt den Vermerk «für den Luftfrachtführer»; sie wird
@@ -79,9 +80,10 @@ vom Absender unterzeichnet. Die zweite Ausfertigung trägt den Vermerk «für de
 Empfänger»; sie wird vom Absender und vom Luftfrachtführer unterzeichnet. Die
 dritte Ausfertigung wird vom Luftfrachtführer unterzeichnet und nach Annahme des
 Gutes dem Absender ausgehändigt.
-3. Die Unterschrift des Luftfrachtführers und diejenige des Absenders können gedruckt oder durch einen Stempel ersetzt werden.
-4. Wird der Luftfrachtbrief auf Verlangen des Absenders vom Luftfrachtführer ausgestellt, so wird bis zum Beweis des Gegenteils vermutet, dass der Luftfrachtführer
-im Namen des Absenders gehandelt hat.
+3. Die Unterschrift des Luftfrachtführers und diejenige des Absenders können
+gedruckt oder durch einen Stempel ersetzt werden.
+4. Wird der Luftfrachtbrief auf Verlangen des Absenders vom Luftfrachtführer
+ausgestellt, so wird bis zum Beweis des Gegenteils vermutet, dass der Luftfrachtführer im Namen des Absenders gehandelt hat.
 Artikel 7
 Handelt es sich um mehrere Frachtstücke,
 
@@ -132,8 +134,9 @@ Dritter, dem der Luftfrachtführer verantwortlich ist, dadurch erleidet, dass di
 Absender oder in seinem Namen gemachten Angaben und Erklärungen unrichtig,
 ungenau oder unvollständig sind.
 3. Vorbehaltlich der Absätze 1 und 2 haftet der Luftfrachtführer dem Absender für
-jeden Schaden, den dieser oder ein Dritter, dem der Absender verantwortlich ist, dadurch erleidet, dass die Angaben und Erklärungen, die vom Luftfrachtführer oder in
-seinem Namen in die Empfangsbestätigung über das Gut oder in die mit anderen
+jeden Schaden, den dieser oder ein Dritter, dem der Absender verantwortlich ist,
+dadurch erleidet, dass die Angaben und Erklärungen, die vom Luftfrachtführer oder
+in seinem Namen in die Empfangsbestätigung über das Gut oder in die mit anderen
 Mitteln im Sinne des Artikels 5 Absatz 2 festgehaltenen Daten aufgenommen wurden, unrichtig, ungenau oder unvollständig sind.
 Artikel 11
 1. Der Luftfrachtbrief und die Empfangsbestätigung über das Gut beweisen bis zum
@@ -143,7 +146,6 @@ Beförderungsbedingungen, die darin niedergelegt sind.
 betreffend Gewicht, Masse und Verpackung des Gutes sowie die Anzahl der Frachtstücke gelten bis zum Beweis des Gegenteils als richtig; die Angaben über Menge,
 Raumgehalt und Zustand des Gutes erbringen gegenüber dem Luftfrachtführer nur
 insoweit Beweis, als dieser sie in Gegenwart des Absenders nachgeprüft hat und dies
-
 3
 
 0.748.410.6
@@ -178,7 +180,8 @@ verlangen.
 2. Mangels abweichender Vereinbarung hat der Luftfrachtführer dem Empfänger
 die Ankunft des Gutes umgehend anzuzeigen.
 3. Ist der Verlust des Gutes vom Luftfrachtführer anerkannt oder ist das Gut nach
-Ablauf von sieben Tagen seit dem Tag, an dem es hätte eintreffen sollen, nicht eingetroffen, so kann der Empfänger die Rechte aus dem Frachtvertrag gegen den
+Ablauf von sieben Tagen seit dem Tag, an dem es hätte eintreffen sollen, nicht
+eingetroffen, so kann der Empfänger die Rechte aus dem Frachtvertrag gegen den
 Luftfrachtführer geltend machen.
 Artikel 14
 Der Absender und der Empfänger können, gleichviel ob sie für eigene oder fremde
@@ -241,21 +244,22 @@ Luftfahrt
 Zeitraum, während dessen das Reisegepäck oder die Güter sich in der Obhut des
 Luftfrachtführers auf einem Flughafen, an Bord eines Luftfahrzeugs oder, bei Landung ausserhalb eines Flughafens, an einem beliebigen Ort befinden.
 5. Der Zeitraum der Luftbeförderung umfasst nicht die Beförderung zu Land, zur
-See oder auf Binnengewässern ausserhalb eines Flughafens. Erfolgt jedoch eine solche Beförderung bei Ausführung des Luftbeförderungsvertrags zum Zweck der
+See oder auf Binnengewässern ausserhalb eines Flughafens. Erfolgt jedoch eine
+solche Beförderung bei Ausführung des Luftbeförderungsvertrags zum Zweck der
 Verladung, der Ablieferung oder der Umladung, so wird bis zum Beweis des Gegenteils vermutet, dass der Schaden durch ein während der Luftbeförderung eingetretenes Ereignis verursacht worden ist.»
 Art. V
 Artikel 20 des Abkommens erhält folgende Fassung:
 «Artikel 20
 Bei der Beförderung von Reisenden und Reisegepäck sowie im Fall von Schäden,
 die durch Verspätung bei der Beförderung von Gütern entstehen, haftet der Luftfrachtführer nicht, wenn er beweist, dass er und seine Leute alle erforderlichen
-Massnahmen zur Verhütung des Schadens getroffen haben oder dass sie diese
-Massnahmen nicht treffen konnten.»
+Massnahmen zur Verhütung des Schadens getroffen haben oder dass sie diese Massnahmen nicht treffen konnten.»
 Art. VI
 Artikel 21 des Abkommens erhält folgende Fassung:
 «Artikel 21
 1. Bei der Beförderung von Reisenden und Reisegepäck kann das Gericht, wenn der
 Luftfrachtführer beweist, dass ein eigenes Verschulden des Geschädigten den Schaden verursacht oder dazu beigetragen hat, nach Massgabe seines Rechtes entscheiden, dass der Luftfrachtführer nicht oder nur in vermindertem Umfang zum Schadenersatz verpflichtet ist.
-2. Bei der Beförderung von Gütern ist der Luftfrachtführer ganz oder teilweise insoweit von seiner Haftung befreit, als er beweist, dass ein Verschulden der Person,
+2. Bei der Beförderung von Gütern ist der Luftfrachtführer ganz oder teilweise
+insoweit von seiner Haftung befreit, als er beweist, dass ein Verschulden der Person,
 die den Anspruch erhebt, oder ihres Rechtsvorgängers den Schaden verursacht oder
 dazu beigetragen hat.»
 Art. VII
@@ -272,14 +276,14 @@ b)
 wird nach Absatz 2 Buchstabe a folgender Buchstabe b eingefügt:
 «b) Bei der Beförderung von Gütern haftet der Luftfrachtführer nur bis zu
 einem Betrag von 17 Sonderziehungsrechten für das Kilogramm; diese
-Beschränkung gilt nicht, wenn der Absender bei der Aufgabe des Stük-
+Beschränkung gilt nicht, wenn der Absender bei der Aufgabe des Stü-
 
 Vereinheitlichung von Regeln über die Beförderung
 im internationalen Luftverkehr – Prot. von Montreal Nr. 4
 
 0.748.410.6
 
-kes das Interesse an der Lieferung besonders deklariert und den etwa
+ckes das Interesse an der Lieferung besonders deklariert und den etwa
 vereinbarten Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des deklarierten Betrags Ersatz zu leisten, sofern er
 nicht beweist, dass dieser höher ist als das tatsächliche Interesse des
 Absenders an der Lieferung.»
@@ -291,37 +295,41 @@ d)
 
 wird nach Absatz 5 folgender Absatz eingefügt:
 
-«6. Die in diesem Artikel 42 angegebenen Beträge von Sonderziehungsrechten beziehen sich auf das vom Internationalen Währungsfonds festgelegte Sonderziehungsrecht. Die Umrechnung dieser Beträge in Landeswährungen erfolgt im Fall
+«6. Die in diesem Artikel 42 angegebenen Beträge von Sonderziehungsrechten
+beziehen sich auf das vom Internationalen Währungsfonds festgelegte Sonderziehungsrecht. Die Umrechnung dieser Beträge in Landeswährungen erfolgt im Fall
 eines gerichtlichen Verfahrens nach dem Wert dieser Währungen in Sonderziehungsrechten im Zeitpunkt der Entscheidung. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Hohen Vertragschliessenden Teiles, der
 Mitglied des Internationalen Währungsfonds ist, wird nach der vom Internationalen
 Währungsfonds angewendeten Bewertungsmethode errechnet, die im Zeitpunkt der
 Entscheidung für seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Hohen Vertragschliessenden
 Teiles, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von
 diesem Hohen Vertragschliessenden Teil bestimmte Weise errechnet.
-Dessen ungeachtet können Staaten, die nicht Mitglieder des Internationalen Währungsfonds sind und deren Recht die Anwendung des Artikels 22 Absatz 2 Buchstabe b nicht zulässt, bei der Ratifikation oder dem Beitritt oder jederzeit danach erklären, dass die Haftung des Luftfrachtführers in gerichtlichen Verfahren in ihrem Gebiet auf 250 Werteinheiten für das Kilogramm begrenzt ist; diese Werteinheit entspricht 651/2 Milligramm Gold von 900/1000 Feingehalt. Dieser Betrag kann in einen
-abgerundeten Betrag der Landeswährung umgerechnet werden. Die Umrechnung
-des Betrags in die Landeswährung erfolgt nach dem Recht des betreffenden Staates.»
+Dessen ungeachtet können Staaten, die nicht Mitglieder des Internationalen Währungsfonds sind und deren Recht die Anwendung des Artikels 22 Absatz 2 Buchstabe b nicht zulässt, bei der Ratifikation oder dem Beitritt oder jederzeit danach erklären, dass die Haftung des Luftfrachtführers in gerichtlichen Verfahren in ihrem
+Gebiet auf 250 Werteinheiten für das Kilogramm begrenzt ist; diese Werteinheit
+entspricht 651/2 Milligramm Gold von 900/1000 Feingehalt. Dieser Betrag kann in
+einen abgerundeten Betrag der Landeswährung umgerechnet werden. Die Umrechnung des Betrags in die Landeswährung erfolgt nach dem Recht des betreffenden
+Staates.»
 Art. VIII
 Artikel 24 des Abkommens erhält folgende Fassung:
 «Artikel 24
 1. Bei der Beförderung von Reisenden und Reisegepäck kann ein Anspruch auf
 Schadenersatz, auf welchem Rechtsgrund er auch beruht, nur unter den Voraussetzungen und mit den Beschränkungen geltend gemacht werden, die in diesem Abkommen vorgesehen sind; die Frage, welche Personen zur Klage berechtigt sind und
 was für Rechte ihnen zustehen, wird hierdurch nicht berührt.
-2. Bei der Beförderung von Gütern kann ein Anspruch auf Schadenersatz, auf welchem Rechtsgrund er auch beruht, sei es dieses Abkommen, ein Vertrag, eine unerlaubte Handlung oder ein sonstiger Rechtsgrund, nur unter den Voraussetzungen
-und mit den Beschränkungen geltend gemacht werden, die in diesem Abkommen
-vorgesehen sind; die Frage, welche Personen zur Klage berechtigt sind und was für
+2. Bei der Beförderung von Gütern kann ein Anspruch auf Schadenersatz, auf
+welchem Rechtsgrund er auch beruht, sei es dieses Abkommen, ein Vertrag, eine
+unerlaubte Handlung oder ein sonstiger Rechtsgrund, nur unter den Voraussetzungen und mit den Beschränkungen geltend gemacht werden, die in diesem Abkommen vorgesehen sind; die Frage, welche Personen zur Klage berechtigt sind und was
 7
 
 0.748.410.6
 
 Luftfahrt
 
-Rechte ihnen zustehen, wird hierdurch nicht berührt. Diese Haftungsbeschränkungen stellen Höchstgrenzen dar und dürfen, unabhängig von dem haftungsbegründenden Sachverhalt, nicht überschritten werden.»
+für Rechte ihnen zustehen, wird hierdurch nicht berührt. Diese Haftungsbeschränkungen stellen Höchstgrenzen dar und dürfen, unabhängig von dem haftungsbegründenden Sachverhalt, nicht überschritten werden.»
 Art. IX
 Artikel 25 des Abkommens erhält folgende Fassung:
 «Artikel 25
 Bei der Beförderung von Reisenden und Reisegepäck gelten die in Artikel 22 vorgesehenen Haftungsbeschränkungen nicht, wenn nachgewiesen wird, dass der Schaden
-durch eine Handlung oder Unterlassung des Luftfrachtführers oder seiner Leute verursacht worden ist, die entweder in der Absicht, Schaden herbeizuführen, oder
+durch eine Handlung oder Unterlassung des Luftfrachtführers oder seiner Leute
+verursacht worden ist, die entweder in der Absicht, Schaden herbeizuführen, oder
 leichtfertig und in dem Bewusstsein begangen wurde, dass ein Schaden mit Wahrscheinlichkeit eintreten werde; im Fall einer Handlung oder Unterlassung der Leute
 ist ausserdem zu beweisen, dass diese in Ausführung ihrer Verrichtungen gehandelt
 haben.»
@@ -337,8 +345,8 @@ Dieses Abkommen berührt nicht die Frage, ob die nach seinen Vorschriften schade
 Art. XII
 Artikel 33 des Abkommens erhält folgende Fassung:
 «Artikel 33
-Vorbehaltlich des Artikels 5 Absatz 3 hindert dieses Abkommen den Luftfrachtführer nicht daran, den Abschluss eines Beförderungsvertrags zu verweigern oder Beförderungsbedingungen festzusetzen, die nicht im Widerspruch zu dem Abkommen
-stehen.»
+Vorbehaltlich des Artikels 5 Absatz 3 hindert dieses Abkommen den Luftfrachtführer nicht daran, den Abschluss eines Beförderungsvertrags zu verweigern oder
+Beförderungsbedingungen festzusetzen, die nicht im Widerspruch zu dem Abkommen stehen.»
 
 8
 
@@ -387,11 +395,13 @@ Luftfahrt
 3. Die Ratifikationsurkunden werden bei der Regierung der Volksrepublik Polen
 hinterlegt.
 Art. XVIII
-1. Dieses Protokoll tritt, sobald es von dreissig Unterzeichnerstaaten ratifiziert worden ist, zwischen diesen Staaten am neunzigsten Tag nach der Hinterlegung der
+1. Dieses Protokoll tritt, sobald es von dreissig Unterzeichnerstaaten ratifiziert
+worden ist, zwischen diesen Staaten am neunzigsten Tag nach der Hinterlegung der
 dreissigsten Ratifikationsurkunde in Kraft. Für jeden Staat, der es später ratifiziert,
 tritt es am neunzigsten Tag nach der Hinterlegung seiner Ratifikationsurkunde in
 Kraft.
-2. Die Regierung der Volksrepublik Polen lässt dieses Protokoll sogleich nach seinem Inkrafttreten bei den Vereinten Nationen registrieren.
+2. Die Regierung der Volksrepublik Polen lässt dieses Protokoll sogleich nach
+seinem Inkrafttreten bei den Vereinten Nationen registrieren.
 Art. XIX
 1. Nach seinem Inkrafttreten steht dieses Protokoll allen Nichtunterzeichnerstaaten
 zum Beitritt offen.
@@ -408,7 +418,8 @@ Volksrepublik Polen gerichtete Notifikation kündigen.
 2. Die Kündigung wird sechs Monate nach Eingang der Notifikation bei der Regierung der Volksrepublik Polen wirksam.
 3. Die Kündigung des Warschauer Abkommens nach Artikel 39 des Abkommens
 oder des Protokolls von Den Haag nach Artikel XXIV des Protokolls gilt zwischen
-den Vertragsparteien dieses Protokolls nicht als Kündigung des Warschauer Abkommens in der Fassung von Den Haag 1955 und des Protokolls Nr. 4 von Montreal 1975.
+den Vertragsparteien dieses Protokolls nicht als Kündigung des Warschauer Abkommens in der Fassung von Den Haag 1955 und des Protokolls Nr. 4 von Montreal
+1975.
 Art. XXI
 1. Zu diesem Protokoll sind nur folgende Vorbehalte zulässig:
 a)
@@ -438,7 +449,8 @@ nicht gebunden ist, als es sich auf die Beförderung von Reisenden und Reisegep�
 ihn jederzeit durch eine an die Regierung der Volksrepublik Polen gerichtete Notifikation zurücknehmen.
 Art. XXII
 Die Regierung der Volksrepublik Polen benachrichtigt umgehend alle Staaten, die
-Vertragsparteien des Warschauer Abkommens oder dieses Abkommens in seiner geänderten Fassung sind, alle Staaten, die dieses Protokoll unterzeichnen oder ihm
+Vertragsparteien des Warschauer Abkommens oder dieses Abkommens in seiner
+geänderten Fassung sind, alle Staaten, die dieses Protokoll unterzeichnen oder ihm
 beitreten, sowie die Internationale Zivilluftfahrt-Organisation vom Zeitpunkt jeder
 Unterzeichnung, vom Zeitpunkt der Hinterlegung jeder Ratifikations- oder Beitrittsurkunde sowie vom Zeitpunkt des Inkrafttretens dieses Protokolls und übermittelt
 die sonstigen zweckdienlichen Angaben.
@@ -446,10 +458,11 @@ Art. XXIII
 Zwischen den Vertragsparteien dieses Protokolls, die auch Vertragsparteien des am
 18. September 19616 in Guadalajara unterzeichneten Zusatzabkommens zum Warschauer Abkommen zur Vereinheitlichung von Regeln über die von einem anderen
 als dem vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen
-Luftverkehr (im Folgenden als «Abkommen von Guadalajara» bezeichnet) sind, bedeutet jede in dem Abkommen von Guadalajara enthaltene Bezugnahme auf das
+Luftverkehr (im Folgenden als «Abkommen von Guadalajara» bezeichnet) sind,
+bedeutet jede in dem Abkommen von Guadalajara enthaltene Bezugnahme auf das
 «Warschauer Abkommen» eine Bezugnahme auf das Warschauer Abkommen in der
-Fassung von Den Haag 1955 und des Protokolls Nr. 4 von Montreal 1975, sofern
-die Beförderung aufgrund eines Vertrags im Sinne des Artikels 1 Buchstabe b des
+Fassung von Den Haag 1955 und des Protokolls Nr. 4 von Montreal 1975, sofern die
+Beförderung aufgrund eines Vertrags im Sinne des Artikels 1 Buchstabe b des
 Abkommens von Guadalajara unter dieses Protokoll fällt.
 Art. XXIV
 Sind zwei oder mehr Staaten sowohl Vertragsparteien dieses Protokolls als auch des
@@ -484,10 +497,9 @@ Montreal 1975 geschaffenen Regelung ergeben, den Vorschriften vor, die
 sich aus der durch dieses Protokoll geschaffenen Regelung ergeben.
 
 Art. XXV
-Dieses Protokoll liegt bis zum 1. Januar 1976 am Sitz der Internationalen Zivilluftfahrt-Organisation zur Unterzeichnung auf; danach liegt es bis zu seinem Inkrafttreten nach Artikel XVIII im Ministerium der Auswärtigen Angelegenheiten der Regierung der Volksrepublik Polen zur Unterzeichnung auf. Die Internationale Zivilluftfahrt-Organisation benachrichtigt umgehend die Regierung der Volksrepublik Polen
-von jeder Unterzeichnung und deren Zeitpunkt während des Zeitraums, innerhalb
-dessen das Protokoll am Sitz der Internationalen Zivilluftfahrt-Organisation zur
-Unterzeichnung aufliegt.
+Dieses Protokoll liegt bis zum 1. Januar 1976 am Sitz der Internationalen Zivilluftfahrt-Organisation zur Unterzeichnung auf; danach liegt es bis zu seinem Inkrafttreten nach Artikel XVIII im Ministerium der Auswärtigen Angelegenheiten der Regierung der Volksrepublik Polen zur Unterzeichnung auf. Die Internationale
+Zivilluftfahrt-Organisation benachrichtigt umgehend die Regierung der Volksrepublik Polen von jeder Unterzeichnung und deren Zeitpunkt während des Zeitraums,
+innerhalb dessen das Protokoll am Sitz der Internationalen ZivilluftfahrtOrganisation zur Unterzeichnung aufliegt.
 Zu Urkund dessen haben die unterzeichneten, gehörig befugten Bevollmächtigten
 dieses Protokoll unterschrieben.
 Geschehen zu Montreal am 25. September 1975 in vier verbindlichen Wortlauten in
@@ -503,14 +515,15 @@ der Wortlaut in französischer Sprache, in der auch das Warschauer Abkommen vom
 Vereinheitlichung von Regeln über die Beförderung
 im internationalen Luftverkehr – Prot. von Montreal Nr. 4
 
-I
-
-Geltungsbereich des Protokolls am 22. April 2002
+Geltungsbereich am 26. April 20078
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten
 Argentinien
@@ -518,6 +531,7 @@ Aserbaidschan
 Äthiopien
 Australien
 Bahrain
+Belgien
 Bosnien und Herzegowina
 Brasilien
 Dänemark
@@ -530,11 +544,11 @@ Guatemala
 Guinea
 Honduras
 Irland
+Island
 Israel
 Italien
 Japan
 Jordanien
-Jugoslawien
 Kanada*
 Kenia
 Kolumbien
@@ -544,175 +558,154 @@ Libanon
 Mauritius
 Mazedonien
 Nauru
-Neuseeland*
-Niederlande*
-Niger
-Norwegen
-Oman
-Portugal
-Schweden
+Neuseeland
+Tokelau
+Niederlande
+Niederländische Antillen
 
-17. November
+17. November 1978
 14. März
-24. Januar
-14. Juli
-13. Januar
-21. Januar
-3. März
-27. Juli
-4. Mai
-12. Februar
-16. März
-4. Mai
-11. August
-12. November
-3. Februar
-12. Februar
-14. Juni
-27. Juni
-16. Februar
-2. April
-20. Juni
-22. Juli
-18. Juli
-27. August
-6. Juli
-20. Mai
-14. Juli
-8. November
-4. August
-14. Juni
-1. September
-14. Juni
-3. Dezember
-7. Januar
-14. Juni
-4. Mai
-14. Juni
-7. April
-4. Mai
-
-In-Kraft-Treten
-
-1978
 1990
+24. Januar
 2000 B
+14. Juli
 1987
+13. Januar
 1997
+21. Januar
 1999 B
+19. März
+2003
+3. März
 1995 N
+27. Juli
 1979
+4. Mai
 1988
+12. Februar
 1999 B
+16. März
 1998
+4. Mai
 1988
+11. August
 1997
-1988
+12. November 1988
+3. Februar
 1997
+12. Februar
 1999 B
+14. Juni
 1998 B
+27. Juni
 1989
+28. Juni
+2004 B
+16. Februar
 1988
+2. April
 1985
+20. Juni
 2000 B
+22. Juli
 1999 B
-2001 N
+27. August
 1999
+6. Juli
 1999 B
+20. Mai
 1982
+14. Juli
 1993 N
-1996
+8. November 1996
+4. August
 2000 B
+14. Juni
 1998 B
-1994 N
+1. September 1994 N
+14. Juni
 1998 B
-1999 B
+1. Januar
+1000
+3. Dezember 1999 B
+7. Januar
 1983
-1998 B
-1988
-1998 B
-1982
-1988
+7. Januar
+1983
 
 14. Juni
+1998
 14. Juni
+1998
 23. April
+2000
 14. Juni
+1998
 14. Juni
+1998
 21. April
+1999
+17. Juni
+2003
 14. Juni
+1998
 14. Juni
+1998
 14. Juni
+1998
 12. Mai
+1999
 14. Juni
+1998
 14. Juni
+1998
 14. Juni
+1998
 14. Juni
+1998
 14. Juni
+1998
 12. Mai
-12. September
+1999
+12. September 1998
 14. Juni
+1998
+26. September 2004
 14. Juni
+1998
 14. Juni
-18. September
+1998
+18. September 2000
 20. Oktober
-14. Juni
-25. November
+1999
+25. November 1999
 4. Oktober
+1999
 14. Juni
+1998
 14. Juni
+1998
 14. Juni
-2. November
-12. September
+1998
+2. November 2000
+12. September 1998
 14. Juni
-12. September
+1998
+12. September 1998
+1. Januar
+1000
 2. März
+2000
 14. Juni
-12. September
+1998
 14. Juni
-12. September
-14. Juni
-14. Juni
+1998
 
-1998
-1998
-2000
-1998
-1998
-1999
-1998
-1998
-1998
-1999
-1998
-1998
-1998
-1998
-1998
-1999
-1998
-1998
-1998
-1998
-2000
-1999
-1998
-1999
-1999
-1998
-1998
-1998
-2000
-1998
-1998
-1998
-2000
-1998
-1998
-1998
-1998
-1998
-1998
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 13
 
 0.748.410.6
@@ -723,102 +716,226 @@ Luftfahrt
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Niger
+14. Juni
+1998 B
+Norwegen
+4. Mai
+1988
+Oman
+14. Juni
+1998 B
+Philippinen
+2. Juni
+1977
+Portugal
+7. April
+1982
+Schweden
+4. Mai
+1988
 Schweiz*
-9. Dezember
+9. Dezember 1987
+Serbien
+18. Juli
+2001
 Singapur
 14. Juni
+1998 B
 Slowenien
 7. August
+1998 N
 Spanien
 8. Januar
+1985
 Togo
 5. Mai
+1987
 Türkei
 14. Juni
+1998 B
 Ungarn
 30. Juni
+1987
 Usbekistan
 14. Juni
-Vereinigte Arabische Emirate 20. März
-Vereinigte Staaten
-4. Dezember
-Vereinigtes Königreich*
-5. Juli
-Zypern
-10. November
-*
-
-In-Kraft-Treten
-
-1987
 1998 B
-1998 N
-1985
-1987
-1998 B
-1987
-1998 B
+Vereinigte Arabische Emirate
+20. März
 2000 B
-1998
+Vereinigte Staaten
+4. Dezember 1998
+Vereinigtes Königreich
+5. Juli
 1984
-1992
-
-14. Juni
-12. September
-14. Juni
-14. Juni
-14. Juni
-12. September
-14. Juni
-12. September
-18. Juni
-4. März
-14. Juni
-14. Juni
-
-1998
-1998
-1998
-1998
-1998
-1998
-1998
-1998
-2000
-1999
-1998
-1998
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-II
-
-Vorbehalte und Erklärungen
-Kanada
-Die Regierung von Kanada hat gemäss Artikel XXI Absatz 1 Buchstabe a) des Protokolls Nr. 4 von Montreal folgenden angebracht: Kanada erklärt, dass das Warschauer Abkommen in der Haager Fassung von 1955 und des Protokolls Nr. 4 von
-Montreal keine Anwendung findet auf die Beförderung von Personen, Gepäck und
-Gütern von kanadischen Militärbehörden an Bord von Luftfahrzeugen, die in Kanada eingetragen sind und deren gesamter Laderaum von diesen Behörden oder für ihre Rechnung reserviert worden ist.
-Neuseeland
-Die Beitrittsurkunde betrifft Neuseeland und Takelau.
-Niederlande
-Das Protokoll wird ratifiziert für das Königreich in Europa und für die Niederländischen Antillen.
-Schweiz
-Das Protokoll ist unter dem in Artikel XXI Absatz 1b) genannten Vorbehalt ratifiziert worden.
+Akrotiri und Dhekelia
+5. Juli
+1984
+Anguilla
+5. Juli
+1984
+Bermudas
+5. Juli
+1984
+Britische Jungferninseln
+5. Juli
+1984
+Britisches Antarktis-Territorium 5. Juli
+1984
+Britisches Territorium im Indischen Ozean
+5. Juli
+1984
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
+5. Juli
+1984
+Gibraltar
+5. Juli
+1984
+Guernsey
+5. Juli
+1984
+Hongkong
+5. Juli
+1984
+Insel Man
+5. Juli
+1984
+Jersey
+5. Juli
+1984
+Kaimaninseln
+5. Juli
+1984
+Montserrat
+5. Juli
+1984
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+5. Juli
+1984
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+5. Juli
+1984
+Turks- und Caicosinseln
+5. Juli
+1984
 
 14
+
+Inkrafttreten
+
+12. September 1998
+14. Juni
+1998
+12. September 1998
+14. Juni
+1998
+14. Juni
+1998
+14. Juni
+1998
+14. Juni
+1998
+12. September 1998
+14. Juni
+1998
+14. Juni
+1998
+14. Juni
+1998
+12. September 1998
+14. Juni
+1998
+12. September 1998
+18. Juni
+2000
+4. März
+1999
+14. Juni
+1998
+14. Juni
+1998
+14. Juni
+1998
+14. Juni
+1998
+14. Juni
+1998
+14. Juni
+1998
+14. Juni
+
+1998
+
+14. Juni
+14. Juni
+14. Juni
+14. Juni
+14. Juni
+14. Juni
+14. Juni
+14. Juni
+
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+
+14. Juni
+
+1998
+
+14. Juni
+14. Juni
+
+1998
+1998
+
+0.748.410.6
 
 Vereinheitlichung von Regeln über die Beförderung
 im internationalen Luftverkehr – Prot. von Montreal Nr. 4
 
-0.748.410.6
+Vertragsstaaten
 
-Vereinigtes Königreich
-Grossbritannien hat das Abkommen für die folgenden Gebiete ratifiziert: Akrotiri
-und Dhekelia, Anguilla, Britisches Territorium im Indischen Ozean, Bermudas, Britisches Antarktis-Territorium, Britische Jungferninseln, Kaimaninseln, Falklandinseln und abhängige Gebiete, Guernsey, Gibraltar, Pitcairninseln, Henderson (Ducie
-und Oeno), Jersey, Insel Man, Montserrat, St. Helena und Ascension, Turks- und
-Caicosinseln.
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Zypern
+
+10. November 1992
+
+14. Juni
+
+*
+
+1998
+
+Vorbehalte und Erklärungen siehe hiernach.
+
+Vorbehalte und Erklärungen
+Kanada
+Die Regierung von Kanada hat gemäss Artikel XXI Absatz 1 Buchstabe a) des
+Protokolls Nr. 4 von Montreal folgenden angebracht: Kanada erklärt, dass das Warschauer Abkommen in der Haager Fassung von 1955 und des Protokolls Nr. 4 von
+Montreal keine Anwendung findet auf die Beförderung von Personen, Gepäck und
+Gütern von kanadischen Militärbehörden an Bord von Luftfahrzeugen, die in Kanada eingetragen sind und deren gesamter Laderaum von diesen Behörden oder für
+ihre Rechnung reserviert worden ist.
+Schweiz
+Das Protokoll ist unter dem in Artikel XXI Absatz 1b) genannten Vorbehalt ratifiziert worden.
 
 15
 
