@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l'enseignement secondaire"
 lang: "fr"
-version: "2006-09-07"
-source: "https://www.lexfind.ch/tolv/172708/fr"
+version: "2007-04-26"
+source: "https://www.lexfind.ch/tolv/172710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
 
 Règlement de l'enseignement secondaire
+(RES)
 
 C 1 10.24
 
@@ -64,7 +65,7 @@ c) planification des constructions scolaires, avec l'appui du service technique 
 d) établissement des normes budgétaires et d'équipement des écoles, avec l'appui des services spécialisés du département;
 e) programmes et méthodes.
 2 Le directeur général prend à cet effet toutes les mesures nécessaires, en liaison avec les directions d'écoles. Ils procède avec ces dernières à des études diverses, auxquelles il
-associe les représentants du corps enseignant – notamment ceux des associations professionnelles – chaque fois que celui-ci est concerné. Des commissions inter-écoles peuvent
+associe les représentants du corps enseignant - notamment ceux des associations professionnelles - chaque fois que celui-ci est concerné. Des commissions inter-écoles peuvent
 également être associées aux études de coordination.
 Art. 4 Conférence des directeurs
 1 Les directeurs des écoles secondaires sont réunis régulièrement en conférences générales ou sectorielles présidées par le directeur général ou son représentant.
@@ -96,8 +97,8 @@ conseil de direction.
 2 Les tâches du doyen sont définies dans un cahier des charges.
 
 Chapitre III Corps enseignant
-Art. 7 Mission du maître
 
+Art. 7 Mission du maître
 1 Le maître doit participer à l'éducation des élèves. Il est responsable de l'enseignement qui lui est confié. A cette fin, il reçoit des autorités scolaires les moyens nécessaires pour
 approfondir ses connaissances. Il applique les prescriptions légales et réglementaires.
 2 Dans le cadre des normes fédérales et cantonales, il participe à l'établissement des programmes d'études avec les collègues de sa discipline.
@@ -151,7 +152,7 @@ directeurs;
 b) par des réunions de parents par classe;
 c) par des réunions de parents dans le cadre d'une école ou d'une section;
 d) par une information écrite.
-4 Il incombe à l'école de communiquer aux parents – et, dans les écoles professionnelles, aux employeurs et aux commissaires d'apprentissage – régulièrement et dans des délais les
+4 Il incombe à l'école de communiquer aux parents - et, dans les écoles professionnelles, aux employeurs et aux commissaires d'apprentissage - régulièrement et dans des délais les
 plus brefs possibles, favorisant la recherche de solutions satisfaisantes, les informations concernant les résultats du travail, la conduite et la fréquentation des cours.
 5 Le département, par l'intermédiaire des directions d'écoles et des maîtres, encourage la création d'associations de parents et favorise leur activité, notamment en leur prêtant son
 appui technique et en mettant à leur disposition des locaux scolaires et des listes d'élèves.
@@ -189,8 +190,8 @@ Réserves
 a) les apprentis au bénéfice d'un contrat d'apprentissage dans une entreprise qui ont l'obligation de fréquenter l'enseignement professionnel obligatoire;
 b) les conventions entre la République et canton de Genève et les autres cantons suisses relatives à l'admission dans leurs écoles publiques respectives d'élèves domiciliés sur
 le territoire de l'autre canton;(8)
-c) les élèves dont l'un des répondants au moins jouit du statut de frontalier, assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée qu'il exerce de manière permanente
 
+c) les élèves dont l'un des répondants au moins jouit du statut de frontalier, assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée qu'il exerce de manière permanente
 dans le canton;
 d) les personnes qui remplissent les conditions particulières d'admission dans une filière professionnelle ou spécifique pour adultes.
 Exception
@@ -268,16 +269,14 @@ Art. 23A(8) Transfert
 1 Sous réserve des places disponibles, un transfert d'une filière à l'autre est possible.
 2 Un transfert peut entraîner des examens et/ou un rattrapage spécifique à la charge de l'élève.
 3 Les conditions de transfert sont réglées par des dispositions internes publiées chaque année par la direction générale de l'enseignement secondaire postobligatoire.
-4 Un transfert qui implique le triplement d'un degré scolaire n'est pas possible, sous réserve des dispositions de la loi fédérale sur la formation professionnelle pour les formations
-duales.
 Art. 24 Elèves quittant l'école
 1 L'école offre aide et conseil à l'élève qui interrompt ses études et quitte l'école dans sa recherche d'une nouvelle intégration scolaire ou professionnelle en collaboration avec les
 services compétents.
-2 L'année scolaire de l'élève qui a quitté l'école avant le 30 septembre n'est pas prise en considération dans l'application de l'article 22. (8)
+2 L'année scolaire de l'élève qui a quitté l'école avant le 31 janvier n'est pas prise en considération dans l'application de l'article 22. (9)
 
 Section 4 Obtention du certificat ou diplôme final
-
 Art. 25 Candidat ou candidate aux examens finals
+
 1 Sont admis aux examens finals les élèves qui ont suivi régulièrement les cours pendant toute la dernière année.
 2 Les élèves qui ne sont pas admis aux examens finals sont astreints à refaire l'année terminale avec toutes ses exigences. (6)
 Art. 26 Certificat ou diplôme final
@@ -366,6 +365,7 @@ cas échéant, leurs parents ou leur répondant.
 4 En principe, il est interdit de fumer dans les bâtiments scolaires.
 
 Titre IV Gratuité des études, taxes et fournitures scolaires, fonds spéciaux, prix et concours
+
 Art. 35 Enseignement secondaire, gratuité des études, taxes
 1 Bénéficient de la gratuité de la formation :
 a) les élèves du cycle d'orientation domiciliés dans le canton de Genève;
@@ -449,8 +449,8 @@ qui précise les conditions d'admission, d'évaluation du travail, de promotion 
 a) maturité gymnasiale;
 b) maturité professionnelle, sous réserve de l'alinéa 2 du présent article;
 c) maturité technique;
-
 d) culture générale menant au diplôme de culture générale;
+
 e) études commerciales menant au diplôme de commerce.
 2 Pour les formations d'horticulteur complet et de fleuriste, dispensées par le centre de Lullier, qui mènent chacune à un diplôme professionnel équivalant à un certificat fédéral de
 capacité, ces précisions figurent dans un règlement d'études soumis pour approbation préalable à la conseillère ou au conseiller d'Etat chargé du département et à l'autorité fédérale
@@ -480,7 +480,7 @@ Intitulé
 
 C 1 10.24
 
-R de l'enseignement secondaire
+R de l’enseignement secondaire
 
 14.10.1998
 
@@ -512,6 +512,10 @@ Entrée en vigueur
 02.04.2005
 07.09.2006
 
+18.04.2007
+
+26.04.2007
+
 Modifications :
 1. n.t. : 29-30, 33/6-7
 2. n.t. : 48
@@ -525,5 +529,4 @@ Modifications :
 15/4) 15/3; 23A, 35/1f;
 n.t. : 13, 15/2b, 19/3, 21/2-3, 22, 23/1, 24/2;
 a. :16/5-6
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+9. n.t. : 24/2; a. : 23A/4
