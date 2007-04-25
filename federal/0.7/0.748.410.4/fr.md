@@ -4,8 +4,8 @@ sr: "0.748.410.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/21"
 title: "Protocole additionnel n<sup>o</sup> 2 du 25 septembre 1975 portant modification de la Convention pour l'unification de certaines Règles relatives au transport aérien international signée à Varsovie le 12 octobre 1929 amendée par le Protocole fait à La Haye le 28 septembre 1955"
 lang: "fr"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/21/19960215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-21-19960215-fr-pdf-a.pdf"
+version: "2007-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/21/20070426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-21-20070426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblé fédéral le 9 juin 19871
 Ratification déposée par la Suisse le 9 décembre 1987
 Entré en vigueur pour la Suisse le 15 février 1996
 
-(Etat le 21 janvier 2003)
+(Etat le 26 avril 2007)
 
 Les Gouvernements soussignés,
 considérant qu’il est souhaitable d’amender la Convention pour l’unification de
@@ -70,13 +70,10 @@ livraison.
 b)
 
 En cas de perte, d’avarie ou de retard d’une partie des bagages enregistrés ou
-des marchandises, ou de tout objet qui y est contenu, seul le poids total du
-ou des colis dont il s’agit est pris en considération pour déterminer la limite
-de responsabilité du transporteur. Toutefois, lorsque la perte, l’avarie ou le
-retard d’une partie des bagages enregistrés ou des marchandises, ou d’un
-objet qui y est contenu, affecte la valeur d’autres colis couverts par le même
-bulletin de bagages ou la même lettre de transport aérien, le poids total de
-ces colis doit être pris en considération pour déterminer la limite de responsabilité.
+des marchandises, ou de tout objet qui y est contenu, seul le poids total du ou
+des colis dont il s’agit est pris en considération pour déterminer la limite de
+responsabilité du transporteur. Toutefois, lorsque la perte, l’avarie ou le retard d’une partie des bagages enregistrés ou des marchandises, ou d’un objet
+qui y est contenu, affecte la valeur d’autres colis couverts par le même bulletin de bagages ou la même lettre de transport aérien, le poids total de ces colis doit être pris en considération pour déterminer la limite de responsabilité.
 
 3. En ce qui concerne les objets dont le passager conserve la garde, la responsabilité
 du transporteur est limité à 332 Droits de Tirage spéciaux par passager.
@@ -88,19 +85,18 @@ a causé le dommage ou avant l’introduction de l’instance si celle-ci est po
 ce délai.
 5. Les sommes indiquées en Droits de Tirage spéciaux dans le présent article sont
 considérées comme se rapportant au Droit de Tirage spécial tel que défini par le
-Fonds monétaire international. La conversion de ces sommes en monnaies nationales s’effectuera en cas d’instance judiciaire suivant la valeur de ces monnaies en
-Droit de Tirage spécial à la date du jugement. La valeur, en Droit de Tirage spécial,
-d’une monnaie nationale d’une Haute Partie contractante qui est membre du Fonds
-monétaire international, est calculée selon la méthode d’évaluation appliquée par le
-Fonds monétaire international à la date du jugement pour ses propres opérations et
-transactions. La valeur, en Droit de Tirage spécial, d’une monnaie nationale d’une
-Haute Partie contractante qui n’est pas membre du Fonds monétaire international,
-est calculée de la façon déterminée par cette Haute Partie contractante.
+Fonds monétaire international. La conversion de ces sommes en monnaies nationales
+s’effectuera en cas d’instance judiciaire suivant la valeur de ces monnaies en Droit
+de Tirage spécial à la date du jugement. La valeur, en Droit de Tirage spécial, d’une
+monnaie nationale d’une Haute Partie contractante qui est membre du Fonds monétaire international, est calculée selon la méthode d’évaluation appliquée par le Fonds
+monétaire international à la date du jugement pour ses propres opérations et transactions. La valeur, en Droit de Tirage spécial, d’une monnaie nationale d’une Haute
+Partie contractante qui n’est pas membre du Fonds monétaire international, est
+calculée de la façon déterminée par cette Haute Partie contractante.
 Toutefois, les Etats qui ne sont pas membres du Fonds monétaire international et
 dont la législation ne permet pas d’appliquer les dispositions des al. 1, 2 a) et 3 de
 l’art. 22, peuvent au moment de la ratification ou de l’adhésion, ou à tout moment
-par la suite, déclarer que la limite de responsabilité du transporteur est fixée, dans
-les procédures judiciaires sur leur territoire, à la somme de 250 000 unités monétaires par passager en ce qui concerne l’al. 1 de l’art. 22; 250 unités monétaires par
+par la suite, déclarer que la limite de responsabilité du transporteur est fixée, dans les
+procédures judiciaires sur leur territoire, à la somme de 250 000 unités monétaires par passager en ce qui concerne l’al. 1 de l’art. 22; 250 unités monétaires par
 kilogramme en ce qui concerne l’al. 2 a) de l’art. 22; 5000 unités monétaires par
 passager en ce qui concerne l’al. 3 de l’art. 22. Cette unité monétaire correspond à
 2
@@ -114,12 +110,13 @@ sommes peuvent être converties dans la monnaie nationale concernée en chiffres
 ronds. La conversion de cette somme en monnaie nationale s’effectuera conformément à la législation de l’Etat en cause.»
 
 Chapitre II
-Champ d'application de la Convention amendée
+Champ d’application de la Convention amendée
 Art. III
 La Convention amendée à La Haye en 1955 et par le présent Protocole s’applique au
 transport international défini à l’art. 1 de la Convention lorsque les points de départ
 et de destination sont situés soit sur le territoire de deux Etats parties au présent
-Protocole, soit sur le territoire d’un seul Etat partie au présent Protocole si une escale est prévue sur le territoire d’un autre Etat.
+Protocole, soit sur le territoire d’un seul Etat partie au présent Protocole si une escale
+est prévue sur le territoire d’un autre Etat.
 
 Chapitre III
 Dispositions protocolaires
@@ -153,7 +150,8 @@ Art. VIII
 1. Après son entrée en vigueur, le présent Protocole sera ouvert à l’adhésion de tout
 Etat non signataire.
 2. L’adhésion au présent Protocole par un Etat qui n’est pas partie à la Convention
-de Varsovie ou par un Etat qui n’est pas partie à la Convention de Varsovie amendée à La Haye en 1955 emporte adhésion à la Convention de Varsovie amendée à La
+de Varsovie ou par un Etat qui n’est pas partie à la Convention de Varsovie amendée
+à La Haye en 1955 emporte adhésion à la Convention de Varsovie amendée à La
 Haye en 1955 et par le Protocole additionnel no 2 de Montréal de 1975.
 3. Les instruments d’adhésion seront déposés auprès du Gouvernement de la République populaire de Pologne et produiront leurs effets le quatre-vingt-dixième jour
 après la date de leur dépôt.
@@ -184,8 +182,9 @@ Art. XI
 Le Gouvernement de la République populaire de Pologne informera rapidement tous
 les Etats parties à la Convention de Varsovie ou à ladite Convention telle
 qu’amendée, tous les Etats qui signeront le présent Protocole ou y adhéreront, ainsi
-que l’Organisation de l’Aviation civile internationale, de la date de chaque signature, de la date du dépôt de chaque instrument de ratification ou d’adhésion, de la
-date d’entrée en vigueur du présent Protocole ainsi que de tous autres renseignements utiles.
+que l’Organisation de l’Aviation civile internationale, de la date de chaque signature,
+de la date du dépôt de chaque instrument de ratification ou d’adhésion, de la date
+d’entrée en vigueur du présent Protocole ainsi que de tous autres renseignements utiles.
 Art. XII
 Entre les Parties au présent Protocole qui sont également Parties à la Convention,
 complémentaire à la Convention de Varsovie pour l’unification de certaines règles
@@ -205,11 +204,7 @@ laquelle le Protocole sera ouvert à la signature au siège de l’Organisation 
 l’Aviation civile internationale.
 En foi de quoi les Plénipotentiaires soussignés, dûment autorisés, ont signé le
 présent Protocole.
-Fait à Montréal le vingt-cinquième jour du mois de septembre de l’année 1975, en
-quatre textes authentiques rédigés dans les langues française, anglaise, espagnole et
-russe. En cas de divergence, le texte en langue française, langue dans laquelle la
-Convention de Varsovie du 12 octobre 1929 avait été rédigée, fera foi.
-(Suivent les signatures)
+
 4
 
 RS 0.748.410.2
@@ -220,12 +215,19 @@ RS 0.748.410.2
 
 Aviation
 
-Champ d’application du protocole le 22 avril 2002
+Fait à Montréal le vingt-cinquième jour du mois de septembre de l’année 1975, en
+quatre textes authentiques rédigés dans les langues française, anglaise, espagnole et
+russe. En cas de divergence, le texte en langue française, langue dans laquelle la
+Convention de Varsovie du 12 octobre 1929 avait été rédigée, fera foi.
+(Suivent les signatures)
+
+Champ d'application le 26 avril 20075
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Argentine
 Azerbaïdjan
@@ -244,31 +246,18 @@ Espagne
 Estonie
 Ethiopie
 Finlande
+France
 Ghana
 Grèce
-France
 Guatemala
 Guinée
 Honduras
+Iraq
 Irlande
 Israël
 Italie
 Jordanie
 Kenya
-Koweït
-Liban
-Macédoine
-Mexique
-Niger
-Norvège
-Nouvelle-Zélande*
-Oman
-Ouzbékistan
-Pays-Bas*
-Pérou
-Portugal
-Royaume-Uni*
-Slovénie
 
 14 mars
 24 janvier
@@ -287,31 +276,20 @@ Slovénie
 16 mars
 14 juillet
 17 juin
+11 février
 11 août
 12 novembre
-11 février
 30 mai
 12 février
 15 février
+18 octobre
 27 juin
 16 février
 2 avril
 2 septembre
 6 juillet
-8 novembre
-4 août
-1er septembre
-18 mai
-15 février
-4 août
-3 décembre
-15 février
-27 février
-7 janvier
-4 juillet
-7 avril
-5 juillet
-7 août
+
+5
 
 6
 
@@ -334,117 +312,78 @@ Entrée en vigueur
 1998 A
 1987
 1980
+1982
 1997
 1988
-1982
 1997
 1999 A
 1996 A
+2002 A
 1989
 1979
 1985
 1999 A
 1999 A
-1996
-2000 A
-1994 S
-1984
-1996 A
-1983
-1999 A
-1996 A
-1997 A
-1983
-1997 A
-1982
-1984
-1998 S
 
 15 février
+1996
 23 avril
+2000
 10 juin
+1998
 15 février
+1996
 15 février
+1996
 15 février
+1996
 15 février
+1996
 15 février
+1996
 15 février
+1996
 15 février
+1996
 20 juillet
+1998
 15 février
+1996
 15 février
+1996
 15 février
+1996
 14 juin
+1998
 15 février
+1996
 15 février
-9 novembre
+1996
 15 février
+1996
+9 novembre 1997
 15 février
+1996
 28 août
+1997
 12 mai
+1999
 15 mai
+1996
+16 janvier
+2003
 15 février
+1996
 15 février
+1996
 15 février
-1er décembre
+1996
+1er décembre 1999
 4 octobre
-6 février
-2 novembre
-15 février
-15 février
-15 mai
-15 février
-2 mars
-15 mai
-28 mai
-15 février
-2 octobre
-15 février
-15 février
-15 février
+1999
 
-1996
-2000
-1998
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1998
-1996
-1996
-1996
-1998
-1996
-1996
-1997
-1996
-1996
-1997
-1999
-1996
-1996
-1996
-1996
-1999
-1999
-1997
-2000
-1996
-1996
-1996
-1996
-2000
-1996
-1997
-1996
-1997
-1996
-1996
-1996
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Unification de certaines règles relatives au transport aérien international Prot. add. no 2
 
@@ -452,45 +391,229 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
-Suède
-Suisse
-Togo
-Tunisie
-Venezuela
-Yougoslavie
-
-28 juin
-9 décembre
-5 mai
-28 mai
-14 juillet
+Koweït
+8 novembre 1996
+Liban
+4 août
+2000 A
+Macédoine
+1er septembre 1994 S
+Mexique
+18 mai
+1984
+Niger
+15 février
+1996 A
+Norvège
+4 août
+1983
+Nouvelle-Zélande
+3 décembre 1999 A
+Tokelau
+3 décembre 1999
+Oman
+15 février
+1996 A
+Ouzbékistan
+27 février
+1997 A
+Pays-Bas
+7 janvier
+1983
+Antilles néerlandaises
+7 janvier
+1983
+Pérou
+4 juillet
+1997 A
+Portugal
+7 avril
+1982
+Royaume-Uni
+5 juillet
+1984
+Akrotiri et Dhekelia
+5 juillet
+1984
+Anguilla
+5 juillet
+1984
+Bermudes
+5 juillet
+1984
+Gibraltar
+5 juillet
+1984
+Guernesey
+5 juillet
+1984
+Ile de Man
+5 juillet
+1984
+Iles Cayman
+5 juillet
+1984
+Iles Falkland et dépendances
+(Géorgie du Sud et îles Sandwich du Sud)
+5 juillet
+1984
+Iles Pitcairn (Ducie, Oeno, Hen5 juillet
+1984
+derson et Pitcairn)
+Iles Turques et Caïques
+5 juillet
+1984
+Iles Vierges britanniques
+5 juillet
+1984
+Jersey
+5 juillet
+1984
+Montserrat
+5 juillet
+1984
+Sainte-Hélène et dépendances
+(Ascension et Tristan da Cunha)
+5 juillet
+1984
+Territoire antarctique britannique 5 juillet
+1984
+Territoire britannique de l'Océan
+Indien
+5 juillet
+1984
+Serbie
 18 juillet
-
-*
+2001 S
+Slovénie
+7 août
+1998 S
+Suède
+28 juin
+1978
+Suisse
+9 décembre 1987
 
 0.748.410.4
 
 Entrée en vigueur
 
-1978
-1987
+6 février
+2 novembre
+15 février
+15 février
+15 mai
+15 février
+2 mars
+2 mars
+15 mai
+28 mai
+15 février
+15 février
+2 octobre
+15 février
+15 février
+15 février
+15 février
+15 février
+15 février
+15 février
+15 février
+15 février
+
+1997
+2000
+1996
+1996
+1996
+1996
+2000
+2000
+1996
+1997
+1996
+1996
+1997
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
+15 février
+
+1996
+
+15 février
+15 février
+15 février
+15 février
+15 février
+
+1996
+1996
+1996
+1996
+1996
+
+15 février
+15 février
+
+1996
+1996
+
+15 février
+15 février
+15 février
+15 février
+15 février
+
+1996
+1996
+1996
+1996
+1996
+
+7
+
+0.748.410.4
+
+Aviation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Togo
+Tunisie
+Venezuela
+
+5 mai
+28 mai
+14 juillet
+
+*
+
+Entrée en vigueur
+
 1987
 1985
 1978
-2001 S
 
 15 février
 15 février
 15 février
-15 février
-15 février
-15 février
 
-1996
-1996
-1996
 1996
 1996
 1996
@@ -508,24 +631,8 @@ par. 1, 2 et 3 ne seront pas appliquées aux procédés judiciaires pratiqués d
 territoire et qu’au lieu des celles-ci une limite de responsabilité du transporteur sera
 fixé au montant 125 000 unités monétaires par passager par rapport au par. 1 de
 l’art. 22; 250 unités monétaires par kilo par rapport au par. 2 de l’art. 22 et
-5000 unités monétaires par passager par rapport au par. 3. Le contenu du dernier paragraphe du numéral 4 de l’art. II du Protocole additionnel No 1 sera appliqué a cette
-unité monétaire.
-Nouvelle-Zélande
-L’instrument d’Adhésion concerne la Nouvelle-Zélande et le Takelau.
-Pays-Bas
-Le Protocole est ratifié pour le Royaume en Europe et les Antilles néerlandaises.
-Royaume-Uni
-Le présent Protocole est ratifié au nom des territoires suivants: le Bailliage de Jersey, le Bailliage de Guernesey, l’Ile de Man, Anguilla, les Iles Vierges britanniques,
-Bermudes, le territoire antarctique britannique, le Territoire britannique, le Territoire
-britannique de l’Océan Indien, les Iles Caïmans, les Iles Falkand et Dépendances,
-Gibraltar, Hong Kong, Montserrat, les Iles de Pitcairn (Henderson, Ducie et Oeno)
-Sainte-Hélène et Dépendances, les Iles Turques et Caïque, Akrotiri et Dhekelia sur
-l’île de Chypre.
-
-7
-
-0.748.410.4
+5000 unités monétaires par passager par rapport au par. 3. Le contenu du dernier
+paragraphe du numéral 4 de l’art. II du Protocole additionnel No 1 sera appliqué a
+cette unité monétaire.
 
 8
-
-Aviation

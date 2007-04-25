@@ -4,8 +4,8 @@ sr: "0.748.410.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/21"
 title: "Protocollo aggiuntivo n. 2 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929, emendata dal Protocollo fatto all'Aja il 28 settembre 1955"
 lang: "it"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/21/19960215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-21-19960215-it-pdf-a.pdf"
+version: "2007-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/21/20070426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-21-20070426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 9 giugno 19872
 Ratificato dalla Svizzera con strumento depositato il 9 dicembre 1987
 Entrato in vigore per la Svizzera il 15 febbraio 1996
 
-(Stato 21 marzo 2003)
+(Stato 26 aprile 2007)
 
 I Governi sottoscritti,
 considerando che è auspicabile modificare la Convenzione per l’unificazione di
@@ -66,8 +66,8 @@ Aviazione
 Nel trasporto di bagagli registrati e di merci, la responsabilità del trasportatore è limitata alla somma di 17 Diritti speciali di Prelievo per chilogrammo,
 a meno che non venga effettuata dal mittente al momento della rimessa dei
 colli al trasportatore una speciale dichiarazione di interesse alla consegna,
-con l’eventuale pagamento di una tassa supplementare. In tal caso, il trasportatore sarà tenuto a pagare fino alla concorrenza della somma dichiarata,
-a meno che non dimostri che essa è superiore all’interesse reale del mittente
+con l’eventuale pagamento di una tassa supplementare. In tal caso, il trasportatore sarà tenuto a pagare fino alla concorrenza della somma dichiarata, a
+meno che non dimostri che essa è superiore all’interesse reale del mittente
 alla consegna.
 
 b)
@@ -99,11 +99,7 @@ operazioni e transazioni. Il valore, in Diritti speciali di Prelievo, di una mon
 nazionale di un’Alta Parte Contraente che non sia membro del Fondo monetario
 internazionale, viene calcolato sulla base delle indicazioni fornite da tale Alta Parte
 Contraente.
-Tuttavia gli Stati che non siano membri del Fondo monetario internazionale e la cui
-legislazione non consente di applicare le disposizioni dei commi 1, 2 a) e 3
-dell’articolo 22, possono, al momento della ratifica o dell’adozione, o in qualsiasi
-altro momento successivo, dichiarare che il limite di responsabilità del trasportatore
-è fissato, nei procedimenti giudiziari sul proprio territorio, nella somma di
+
 2
 
 Unificazione di alcune norme relative al trasporto aereo internazionale –
@@ -111,6 +107,11 @@ Prot. agg. n.2
 
 0.748.410.4
 
+Tuttavia gli Stati che non siano membri del Fondo monetario internazionale e la cui
+legislazione non consente di applicare le disposizioni dei commi 1, 2 a) e 3
+dell’articolo 22, possono, al momento della ratifica o dell’adozione, o in qualsiasi
+altro momento successivo, dichiarare che il limite di responsabilità del trasportatore
+è fissato, nei procedimenti giudiziari sul proprio territorio, nella somma di
 250 000 unità monetarie per passeggero per quanto riguarda il comma 1 dell’articolo 22; di 250 unità monetarie per chilogrammo in relazione al comma 2 a)
 dell’articolo 22; di 5000 unità monetarie per passeggero per quanto riguarda il
 comma 3 dell’articolo 22. Tale unità monetaria corrisponde a sessantacinque milligrammi e mezzo di oro al titolo di novecento millesimi di fino. Tali somme possono
@@ -139,12 +140,6 @@ Il presente Protocollo resterà aperto alla firma di tutti gli Stati, fino alla 
 sua entrata in vigore conformemente alle disposizioni dell’articolo VII.
 Art. VI
 1. Il presente Protocollo sarà soggetto alla ratifica degli Stati firmatari.
-2. La ratifica del presente Protocollo da parte di uno Stato che non sia parte della
-Convenzione di Varsavia o della Convenzione di Varsavia emendata all’Aja nel
-1955, comporta adesione alla Convenzione di Varsavia emendata all’Aja nel 1955 e
-dal Protocollo aggiuntivo n. 2 di Montreal del 1975.
-3. Gli strumenti di ratifica saranno depositati presso il Governo della Repubblica
-Popolare di Polonia.
 
 3
 
@@ -152,14 +147,21 @@ Popolare di Polonia.
 
 Aviazione
 
+2. La ratifica del presente Protocollo da parte di uno Stato che non sia parte della
+Convenzione di Varsavia o della Convenzione di Varsavia emendata all’Aja nel
+1955, comporta adesione alla Convenzione di Varsavia emendata all’Aja nel 1955 e
+dal Protocollo aggiuntivo n. 2 di Montreal del 1975.
+3. Gli strumenti di ratifica saranno depositati presso il Governo della Repubblica
+Popolare di Polonia.
 Art. VII
 1. Allorché il presente Protocollo avrà raccolto le ratifiche di trenta Stati firmatari,
 esso entrerà in vigore tra questi Stati il novantesimo giorno successivo al deposito
 del trentesimo strumento di ratifica. Nei confronti di ogni Stato che lo ratificherà
 successivamente esso entrerà in vigore il novantesimo giorno successivo al deposito
 dello strumento di ratifica di tale Stato.
-2. Al momento della sua entrata in vigore il presente Protocollo sarà registrato presso l’Organizzazione delle Nazioni Unite dal Governo della Repubblica Popolare di
-Polonia.
+2. Al momento della sua entrata in vigore il presente Protocollo sarà registrato
+presso l’Organizzazione delle Nazioni Unite dal Governo della Repubblica Popolare
+di Polonia.
 Art. VIII
 1. Successivamente alla sua entrata in vigore il presente Protocollo resterà aperto
 all’adesione di ogni Stato non firmatario.
@@ -175,15 +177,10 @@ Art. IX
 2. La denuncia produrrà i suoi effetti sei mesi dopo la data di ricezione da parte del
 Governo della Repubblica Popolare di Polonia della notifica della denuncia.
 3. Tra le Parti del presente Protocollo, la denuncia della Convenzione di Varsavia
-da parte di una di esse, in virtù dell’articolo 39 della suddetta Convenzione o la denuncia del Protocollo dell’Aja in virtù dell’articolo XXIV del suddetto Protocollo
+da parte di una di esse, in virtù dell’articolo 39 della suddetta Convenzione o la
+denuncia del Protocollo dell’Aja in virtù dell’articolo XXIV del suddetto Protocollo
 non deve essere interpretata come una denuncia della Convenzione di Varsavia
 emendata all’Aja nel 1955 e dal Protocollo aggiuntivo n. 2 di Montreal del 1955.
-Art. X
-Non sarà ammessa alcuna riserva al presente Protocollo, tuttavia ogni Stato potrà in
-qualsiasi momento dichiarare, mediante notifica inoltrata al Governo della Repubblica Popolare di Varsavia che la Convenzione emendata dal presente Protocollo
-non si applicherà al trasporto di persone, merci e bagagli, effettuato per le proprie
-autorità militari a bordo di aeromobili immatricolati nel suddetto Stato e la cui intera
-capacità sia stata riservata da parte di tali autorità o per conto di esse.
 
 4
 
@@ -192,6 +189,11 @@ Prot. agg. n.2
 
 0.748.410.4
 
+Art. X
+Non sarà ammessa alcuna riserva al presente Protocollo, tuttavia ogni Stato potrà in
+qualsiasi momento dichiarare, mediante notifica inoltrata al Governo della Repubblica Popolare di Varsavia che la Convenzione emendata dal presente Protocollo non
+si applicherà al trasporto di persone, merci e bagagli, effettuato per le proprie autorità militari a bordo di aeromobili immatricolati nel suddetto Stato e la cui intera
+capacità sia stata riservata da parte di tali autorità o per conto di esse.
 Art. XI
 Il Governo della Repubblica Popolare di Polonia comunicherà sollecitamente a tutti
 gli Stati parti della Convenzione di Varsavia o della suddetta Convenzione emendata, nonché a tutti gli Stati che firmeranno il presente Protocollo o che vi aderiranno,
@@ -203,20 +205,16 @@ Tra le Parti del presente Protocollo che siano anche Parti della Convenzione
 complementare alla Convenzione di Varsavia per l’unificazione di alcune norme
 relative al trasporto aereo internazionale effettuato da persona diversa dal trasportatore contrattuale, firmata a Guadalajara il 18 settembre 19615 (qui appresso denominata «Convenzione di Guadalajara») ogni riferimento alla «Convenzione di Varsavia» contenuto nella Convenzione di Guadalajara si applica alla Convenzione di
 Varsavia emendata all’Aja nel 1955 e dal Protocollo aggiuntivo n. 2 di Montreal del
-1975, nel caso in cui il trasporto effettuato in virtù del contratto menzionato al paragrafo b) dell’articolo primo della Convenzione di Guadalajara sia regolato dal
+1975, nel caso in cui il trasporto effettuato in virtù del contratto menzionato al
+paragrafo b) dell’articolo primo della Convenzione di Guadalajara sia regolato dal
 presente Protocollo.
 Art. XIII
-Fino al 1o gennaio 1976 il presente Protocollo resterà aperto alla firma presso la sede dell’Organizzazione internazionale dell’Aviazione civile; successivamente e fino
+Fino al 1o gennaio 1976 il presente Protocollo resterà aperto alla firma presso la sede
+dell’Organizzazione internazionale dell’Aviazione civile; successivamente e fino
 alla sua entrata in vigore in virtù dell’articolo VII, presso il Ministero degli Affari
 Esteri del Governo della Repubblica Popolare di Polonia. L’Organizzazione internazionale dell’Aviazione civile comunicherà sollecitamente al Governo della Repubblica Popolare di Polonia ogni firma e la data di essa, durante il perido in cui il
-Protocollo resterà aperto alla firma presso la sede dell’Organizzazione internazionale dell’Aviazione civile.
-In fede di che i Plenipotenziari sottoscritti, debitamente autorizzati, hanno firmato il
-presente Protocollo.
-Fatto a Montreal il 25 settembre dell’anno 1975, in quattro testi autentici redatti
-nelle lingue francese, inglese, spagnola e russa. In caso di divergenze, farà fede il
-testo in francese, lingua nella quale era stata redatta la Convenzione di Varsavia del
-12 ottobre 1929.
-(Seguono le firme)
+Protocollo resterà aperto alla firma presso la sede dell’Organizzazione internazionale
+dell’Aviazione civile.
 
 5
 
@@ -228,15 +226,28 @@ RS 0.748.410.2
 
 Aviazione
 
-I
+In fede di che i Plenipotenziari sottoscritti, debitamente autorizzati, hanno firmato il
+presente Protocollo.
+Fatto a Montreal il 25 settembre dell’anno 1975, in quattro testi autentici redatti
+nelle lingue francese, inglese, spagnola e russa. In caso di divergenze, farà fede il
+testo in francese, lingua nella quale era stata redatta la Convenzione di Varsavia del
+12 ottobre 1929.
+(Seguono le firme)
 
-Campo di applicazione del Protocollo il 22 aprile 2002
+6
+
+Unificazione di alcune norme relative al trasporto aereo internazionale –
+Prot. agg. n.2
+
+0.748.410.4
+
+Campo d'applicazione il 26 aprile 20076
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione
-di successione (S)
+Dichiarazione di
+successione (S)
 
 Argentina
 Azerbaigian
@@ -261,10 +272,10 @@ Grecia
 Guatemala
 Guinea
 Honduras
+Iraq
 Irlanda
 Israele
 Italia
-Jugoslavia
 Kenya
 Kuwait
 Libano
@@ -272,12 +283,9 @@ Macedonia
 Messico
 Niger
 Norvegia
-Nuova Zelanda*
+Nuova Zelanda
+Tokelau
 Oman
-Paesi Bassi*
-Perù
-Portogallo
-Regno Unito*
 
 14 marzo
 24 gennaio
@@ -302,23 +310,20 @@ Regno Unito*
 30 maggio
 12 febbraio
 15 febbraio
+18 ottobre
 27 giugno
 16 febbraio
 2 aprile
-18 luglio
 6 luglio
 8 novembre
 4 agosto
-1o settembre
+1° settembre
 18 maggio
 15 febbraio
 4 agosto
 3 dicembre
+3 dicembre
 15 febbraio
-7 gennaio
-4 luglio
-7 aprile
-5 luglio
 
 6
 
@@ -347,10 +352,10 @@ Entrata in vigore
 1997
 1999 A
 1996 A
+2002 A
 1989
 1979
 1985
-2001 S
 1999 A
 1996
 2000 A
@@ -359,11 +364,8 @@ Entrata in vigore
 1996 A
 1983
 1999 A
+1999
 1996 A
-1983
-1997 A
-1982
-1984
 
 15 febbraio
 23 aprile
@@ -383,12 +385,12 @@ Entrata in vigore
 15 febbraio
 15 febbraio
 9 novembre
-1o dicembre
+1° dicembre
 15 febbraio
 28 agosto
 12 maggio
 15 maggio
-15 febbraio
+16 gennaio
 15 febbraio
 15 febbraio
 15 febbraio
@@ -400,87 +402,208 @@ Entrata in vigore
 15 maggio
 15 febbraio
 2 marzo
+2 marzo
 15 maggio
+
+1996
+2000
+1998
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1998
+1996
+1996
+1998
+1996
+1996
+1996
+1997
+1999
+1996
+1997
+1999
+1996
+2003
+1996
+1996
+1996
+1999
+1997
+2000
+1996
+1996
+1996
+1996
+2000
+2000
+1996
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+7
+
+0.748.410.4
+
+Stati partecipanti
+
+Aviazione
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Paesi Bassi
+7 gennaio
+Antille olandesi
+7 gennaio
+Perù
+4 luglio
+Portogallo
+7 aprile
+Regno Unito
+5 luglio
+Akrotiri e Dhekelia
+5 luglio
+Anguilla
+5 luglio
+Bermuda
+5 luglio
+Gibilterra
+5 luglio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+5 luglio
+Guernesey
+5 luglio
+Isola di Man
+5 luglio
+Isole Caimane
+5 luglio
+Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+del Sud)
+5 luglio
+Isole Turche e Caicos
+5 luglio
+Isole Vergini britanniche
+5 luglio
+Jersey
+5 luglio
+Montserrat
+5 luglio
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+5 luglio
+Terra antartica britannica
+5 luglio
+Territorio britannico dell'Oceano
+Indiano
+5 luglio
+Serbia
+18 luglio
+Slovenia
+7 agosto
+Spagna
+8 gennaio
+Svezia
+28 giugno
+Svizzera
+9 dicembre
+Togo
+5 maggio
+Tunisia
+28 maggio
+Uzbekistan
+27 febbraio
+Venezuela
+14 luglio
+*
+
+8
+
+Riserve e dichiarazioni, vedi qui appresso.
+
+Entrata in vigore
+
+1983
+1983
+1997 A
+1982
+1984
+1984
+1984
+1984
+1984
+
+15 febbraio
 15 febbraio
 2 ottobre
 15 febbraio
 15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
 
-1996
-2000
-1998
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1998
-1996
-1996
-1998
-1996
-1996
-1996
-1997
-1999
-1996
-1997
-1999
-1996
-1996
-1996
-1996
-1996
-1999
-1997
-2000
-1996
-1996
-1996
-1996
-2000
 1996
 1996
 1997
 1996
 1996
+1996
+1996
+1996
+1996
 
-Unificazione di alcune norme relative al trasporto aereo internazionale –
-Prot. agg. n.2
+1984
+1984
+1984
+1984
 
-Stati partecipanti
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
 
-Ratifica
-Adesione (A)
-Dichiarazione
-di successione (S)
+1996
+1996
+1996
+1996
 
-Slovenia
-Spagna
-Svezia
-Svizzera
-Togo
-Tunisia
-Uzbekistan
-Venezuela
+1984
+1984
+1984
+1984
+1984
 
-7 agosto
-8 gennaio
-28 giugno
-9 dicembre
-5 maggio
-28 maggio
-27 febbraio
-14 luglio
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
 
-*
+1996
+1996
+1996
+1996
+1996
 
-0.748.410.4
+1984
+1984
 
-Entrata in vigore
+15 febbraio
+15 febbraio
 
+1996
+1996
+
+1984
+2001 S
 1998 S
 1985
 1978
@@ -496,6 +619,8 @@ Entrata in vigore
 15 febbraio
 15 febbraio
 15 febbraio
+15 febbraio
+15 febbraio
 28 maggio
 15 febbraio
 
@@ -505,12 +630,15 @@ Entrata in vigore
 1996
 1996
 1996
+1996
+1996
 1997
 1996
 
-Riserve e dichiarazioni vedi qui appresso.
+Unificazione di alcune norme relative al trasporto aereo internazionale –
+Prot. agg. n.2
 
-II
+0.748.410.4
 
 Riserve e dichiarazioni
 Cuba
@@ -524,19 +652,11 @@ loro vece un limite di responsabilità del vettore sarà fissato a 125 000 unit�
 per chilogrammo in rapporto al paragrafo 2 dell’articolo 22 e 5000 unità monetarie
 per passeggero in rapporto al paragrafo 3. L’ultimo paragrafo del numero 4
 dell’articolo II del Protocollo aggiuntivo n. 1 sarà applicato a questa unità monetaria.
-Nuova Zelanda
-Lo strumento di adesione concerne la Nuova Zelanda e il Takelau.
-Paesi Bassi
-Il Protocollo è ratificato per il Regno in Europa e per le Antille olandesi.
-Regno Unito
-Il Protocollo è ratificato in nome dei territori seguenti: Baliaggio di Jersey, Baliaggio di Guernesey, Isola di Man, Anguilla, Isole Vergini britanniche, Bermuda,
-territorio antartico britannico, Territorio britannico, Territorio britannico
-dell’Oceano Indiano, Isole Cïamanes, Isole Falkland e Dipendenze, Gibilterra, Hong
-Kong, Montserrat, Isole di Pictcairn (Henderson, Ducie e Oeno), Sant’Elena e Dipendenze, Isole Turche e Caïques, Akrotiri e Dhekelia sull’Isola di Cipro.
-7
+
+9
 
 0.748.410.4
 
-8
+10
 
 Aviazione
