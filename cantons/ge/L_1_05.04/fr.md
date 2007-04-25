@@ -1,16 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "L 1 05.04"
-title: "Règlement sur les autorisations « à bien plaire » sur le lac"
+title: "Règlement sur l'occupation des eaux publiques"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/177372/fr"
+version: "2007-04-26"
+source: "https://www.lexfind.ch/tolv/177376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31595"
 format: "pdf"
 ---
 
-Règlement sur les autorisations « à bien plaire »
-sur le lac
+Règlement sur l'occupation
+des eaux publiques(6)
+(ROEP)
 
 L 1 05.04
 
@@ -19,31 +20,32 @@ du 15 décembre 1986
 (Entrée en vigueur : 1 er janvier 1987)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu les articles 1, 13, alinéa 1, 24 et 26 de la loi sur le domaine public, du 24 juin 1961;
-vu les articles 1, 2, 30 et 155, lettre b, de la loi sur les eaux, du 5 juillet 1961,
+vu les articles 1, 13, 24 et 26 de la loi sur le domaine public, du 24 juin 1961;
+vu les articles 3 et 5 de la loi sur les eaux, du 5 juillet 1961, (6)
 arrête :
 
-Chapitre I Autorisations « à bien plaire » dans les eaux cantonales et le lac
+Chapitre 1 Autorisations « à bien plaire » dans les eaux publiques(6)
 Art. 1 Conditions
-1 Toutes les installations sur le domaine public (eaux cantonales) ne sont autorisées qu'« à bien plaire ». Les autorisations sont personnelles et intransmissibles; elles ne sont délivrées
-que contre paiement d'une redevance annuelle établie conformément au tarif adopté par le Conseil d'Etat.(2)
+1 Toutes les installations sur les eaux publiques ne sont autorisées qu'« à bien plaire ». Les autorisations sont personnelles et intransmissibles; elles ne sont délivrées que contre
+paiement d'une redevance annuelle établie conformément au tarif adopté par le Conseil d'Etat. (6)
 2 Ces installations doivent être conformes aux conditions générales des lois et règlements sur les routes, la voirie et les cours d'eau.
 Art. 2 Requête
-1 Les demandes d'autorisation doivent être adressées au département des constructions et des technologies de l'information (ci-après : département).
+1 Les demandes d'autorisation doivent être adressées, en deux exemplaires, au département du territoire (ci-après : département). (6)
 2 Elles doivent être accompagnées des plans nécessaires.
-3 La requête et les plans sont déposés en 4 exemplaires.
+3 Est réservée la procédure en autorisation de construire prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988. (6)
 Art. 3 Compétence
 1 Les autorisations sont accordées :
 a) par le Conseil d'Etat pour toutes les installations présentant un caractère de fixité et de durée, telles que ports, digues, môles, jetées, enrochements ou débarcadères;
 b) par le département pour tous les autres ouvrages de moindre importance.
-2 Dans le premier cas, l'enquête publique de 30 jours aux frais du requérant est obligatoire; dans le second cas, elle est facultative. Le département demande le préavis des divers
-départements intéressés, de la commune du lieu de situation, des commissions consultatives, ainsi que celui de l'administration des douanes.
+2 Dans le premier cas, l'enquête publique de 30 jours aux frais du requérant est obligatoire; dans le second cas, elle est facultative. Le département sollicite, en cas de besoin, le
+préavis des divers intéressés, soit, cas échéant, celui des autres départements, de la commune du lieu de situation, des entreprises assurant un service public, des professionnels de la
+navigation et des Services industriels de Genève. (6)
 Art. 4 (4) Cadastre
 Les ouvrages prévus à l'article 3, alinéa 1, lettre a, sont cadastrés par les soins d'un spécialiste en mensuration au sens de l'article 3 du règlement sur la direction cantonale de la
 mensuration officielle, du 9 juin 1997, aux frais du requérant, dès l'achèvement des travaux. Une copie du tableau de cadastration est remise au département, afin de permettre le calcul
 de la redevance.
 Art. 5 (2) Redevances
-1 Les installations faites sur les eaux cantonales sont soumises au paiement des redevances suivantes :
+1 Les installations faites sur les eaux publiques sont soumises au paiement des redevances suivantes : (6)
 Redevance annuelle
 a) terrasses, abris, garages, par m2 de surface occupée
 
@@ -103,27 +105,15 @@ b) au large
 
 500 F
 
+3 Tout changement d'adresse du bénéficiaire doit être communiqué, dans les 14 jours, au département. (6)
+4 Les redevances prévues à l'article 20 du règlement fixant le tarif des empiètements sur ou sous le domaine public, du 21 décembre 1988, sont prélevées par le département. (6)
+
 Chapitre II Dispositions diverses
 Art. 6 (2)
-Art. 7 Place d'amarrage et place à terre
-1 Le détenteur d'un bateau ne peut en aucun cas occuper une place d'amarrage ou une place à terre sans avoir obtenu une autorisation du département.
-2 Les autorisations sont délivrées « à bien plaire » par le service des amarrages du département. Elles sont personnelles et intransmissibles. (2)
-3 Les places d'amarrage et les places à terre, gérées par le bureau des amarrages, sont attribuées en fonction des dimensions des bateaux (largeur, longueur, tirant d'eau).
-4 Lorsque le bénéficiaire d'une autorisation envisage d'acquérir un bateau dont les dimensions ne sont pas en rapport avec celles de la place d'amarrage qui lui est attribuée, il doit
-entreprendre des démarches en vue d'obtenir, si faire se peut, une nouvelle autorisation.(2)
-5 En cas de vente du bateau ou de renonciation à la place d'amarrage ou à la place à terre, le bénéficiaire de l'autorisation est tenu d'aviser immédiatement le service des amarrages;
-les alinéas 1 et 2 du présent article s'appliquent, le cas échéant, au nouveau détenteur de bateau.(2)
-
-Art. 8 (2) Responsabilité
-1 Le département décline toute responsabilité en cas de dégâts causés au bateau du bénéficiaire par suite de rupture des amarres, quelle qu'en puisse être la cause, ou résultant d'un
-amarrage non conforme aux directives édictées par le département.
-2 Le bénéficiaire de l'autorisation est responsable vis-à-vis des tiers de tous les dommages résultant d'une rupture d'amarre de son bateau ou d'un amarrage non conforme.
-Art. 9 (2)
-Les détenteurs de bateaux doivent maintenir en parfait état de propreté les emplacements qu'ils sont autorisés à occuper à terre.
+[Art. 7, 8, 9] (6)
 [Art. 10, 11, 12, 13] (2)
-Art. 14(2) Redevances pour l'utilisation des grues électriques
-1 L'utilisation des grues électriques des Eaux-Vives et de Choiseul est soumise au paiement d'une redevance de 50 F par heure ou fraction d'heure.
-2 L'utilisation des grues pour la trempe des bateaux (« gogeage ») est facturée à raison de 50 F.
+
+Art. 14(6)
 Art. 15(2) Emoluments
 Le département perçoit pour toute autorisation, permission ou concession délivrée en application du présent règlement un émolument calculé selon le tarif suivant :
 a) terrasses, abris, garages
@@ -153,7 +143,7 @@ Intitulé
 
 L 1 05.04
 
-R sur les autorisations « à bien plaire » sur le lac
+R sur l’occupation des eaux publiques
 
 Date d'adoption
 
@@ -172,10 +162,12 @@ Entrée en vigueur
 22.12.1993
 21.12.1998
 28.02.2006
+18.04.2007
 
 01.01.1994
 29.12.1998
 28.02.2006
+26.04.2007
 
 Modifications :
 1. n. : 5/2
@@ -184,5 +176,6 @@ a. : 6, 7/6-7, 10-13, 18
 3. n.t. : dénomination du département (2/1)
 4. n.t. : 4
 5. n.t. : rectification selon 7C/1, B 2 05 (2)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n. : 5/3, 5/4;
+n.t. : intitulé du règlement, 1°-2° cons., chap. I, 1/1, 2/1, 2/3, 3/2, 5/1 phr. 1;
+a. : 7, 8, 9, 14
