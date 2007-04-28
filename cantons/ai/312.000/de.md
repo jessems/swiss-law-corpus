@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "312.000"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/1910/de"
+version: "2007-04-29"
+source: "https://www.lexfind.ch/tolv/1924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/719"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
 312.000
@@ -54,14 +54,14 @@ Sie ermitteln die belastenden und entlastenden Umstände mit gleicher Sorgfalt.
 
 1 Mit Revisionen vom 26. April 1992, 25. April 1993, 30. April 1995, 28. April 1996 (Inkrafttreten:
 1. Januar 1997), 25. April 1999, 30. April 2000 (Inkrafttreten: 1. Juli 2000), 29. April 2001 (Inkrafttreten: 1. Oktober 2001), 28. April 2002 (Inkrafttreten: 1. Juni 2002), 24. April 2005 (gestaffeltes Inkrafttreten auf 24 April 2005, 1. Juli 2005 durch GrRB vom 27. Juni 2005 bzw. 1. Januar 2007 durch GrRB
-vom 23. Oktober 2006) und 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+vom 23. Oktober 2006), 30. April 2006 (Inkrafttreten: 1. Januar 2007) und 29. April 2007.
 2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 1999. Abgeändert (Abs. 1 und 2) durch LdsgB vom
 24. April 2005.
 
 Untersuchungsgrundsatz. Pflicht
 zur Wahrheit
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -122,7 +122,7 @@ und „Vertreter der Kriminalkommission“ sind durch LdsgB vom 30. April 2000 d
 (Abs. 4) durch LdsgB vom 24. April 2005.
 ** Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
 312.000
@@ -138,8 +138,7 @@ II. Richterliche Behörden
 Art. 7 3
 1
 
-Der Vorsitzende der Strafabteilung des Bezirksgerichtes Appenzell und der Präsident des Bezirksgerichtes Oberegg oder ihre Stellvertreter üben die Funktion des
-Einzelrichters aus.
+Der Bezirksgerichtspräsident übt die Funktion des Einzelrichters aus.
 
 Einzelrichter
 
@@ -173,14 +172,15 @@ Die kantonsgerichtliche Kommission für Entscheide in Strafsachen beurteilt:
 1995. Aufgehoben durch LdsgB vom 30. April 2000.
 2 Neue Fassung (Abs. 2) durch LdsgB vom 25. April 1993. Aufgehoben (bisheriger dritter Satz) durch
 LdsgB vom 24. April 2005.
-3 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
+3 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005. Abgeändert (Abs. 1) durch LdsgB vom 29.
+April 2007.
 4 Ergänzt (Abs. 1) durch LdsgB vom 26. April 1992. Aufgehoben und ersetzt durch LdsgB vom 25. April
 1993. Abgeändert durch LdsgB vom 30. April 2000. Abgeändert (Abs. 3) durch LdsgB vom 24. April
 2005.
 
 Kantonsgericht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -238,7 +238,7 @@ vom 24. April 2005. Abgeändert (lit. b) durch LdsgB vom 30. April 2006.
 2 Aufgehoben (Abs. 2 lit. b und c) durch LdsgB vom 25. April 1999. Abgeändert (Abs. 2) durch LdsgB
 vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
 312.000
@@ -306,7 +306,7 @@ Einvernahmeprotokolle in der
 Untersuchung,
 Poilzeirapporte
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -375,7 +375,7 @@ Die Mitteilungen sind unter Wahrung des Verfahrenszwecks und Schonung der
 1 Ergänzt (Abs. 2) durch LdsgB vom 25. April 1993.
 2 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 7
 
 312.000
@@ -430,7 +430,7 @@ a) als Einleitung
 
 Form
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -490,7 +490,7 @@ Kosten; vorbehalten bleibt Art. 251 Abs. 3 des Bundesgesetzes über die Bundesst
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 9
 
 312.000
@@ -542,7 +542,7 @@ Parteirechte,
 rechtliches
 Gehör
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -608,7 +608,7 @@ Eingriffen in seine persönlichen Rechte zu unterziehen.
 Verweigert der Beschuldigte die Mitwirkung, so ist das Verfahren ohne Rücksicht
 darauf weiterzuführen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 11
 
 312.000
@@ -667,7 +667,7 @@ erleiden.
 Erklärung des
 Geschädigten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -722,7 +722,7 @@ den Beschuldigten an, soweit dessen Zahlungsfähigkeit gegeben ist.
 LdsgB vom 24. April 2005.
 3 Abgeändert durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 13
 
 312.000
@@ -785,7 +785,7 @@ mit Rücksicht auf ihre Schweigepflicht
 
 Recht zur Zeugnisverweigerung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -848,7 +848,7 @@ c) zur Sache.
 1 Ergänzt (Abs. 3) durch LdsgB vom 25. April 1993. Abgeändert (Abs. 3) durch LdsgB vom 24. April
 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 15
 
 312.000
@@ -905,7 +905,7 @@ Die Vorschriften über die Einvernahme des Zeugen (Art. 39) gelten sinngemäss.
 
 Stellung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -973,7 +973,7 @@ werden.
 1 Ergänzt (Abs. 2) durch LdsgB vom 24. April 2005.
 2 Ergänzt (Abs. 2) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 17
 
 312.000
@@ -1030,7 +1030,7 @@ b) bei Beschuldigten, Zeugen oder Auskunftspersonen, die trotz zweimal zugestell
 
 Anwendungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -1100,7 +1100,7 @@ werde sich der Strafverfolgung entziehen;
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 19
 
 b)
@@ -1168,7 +1168,7 @@ Einzelrichters einzuholen. Dieser kann die Verlängerung für höchstens je eine
 
 Dauer
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -1228,7 +1228,7 @@ dem Strafvollzug entzieht.
 2 Abgeändert durch LdsgB vom 24. April 2005.
 3 Abgeändert (Abs. 4) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 21
 
 312.000
@@ -1295,7 +1295,7 @@ nicht zulässig.
 
 Umfang
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -1356,7 +1356,7 @@ Verhandlungs- oder Hafterstehungsfähigkeil bzw. der Massnahmenbedürftigkeit
 2 Aufgehoben durch Polizeigesetz vom 29. April 2001.
 3 Abgeändert (Abs. 3) durch LdsgB vom 30. April 2000 und 24. April 2005 (Abs. 2).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 23
 
 312.000
@@ -1416,7 +1416,7 @@ schweren Verbrechens hindeuten und dessen Verübung verhindert werden soll.
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -1481,7 +1481,7 @@ erhalten, die als Verbrechen im Sinne des StGB beurteilt werden könnte. Mitglie
 1 Aufgehoben durch LdsgB vom 24. April 2005.
 2 Eingefügt durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -1542,7 +1542,7 @@ werden.
 
 Aufgabe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -1595,7 +1595,7 @@ die Zuverlässigkeit und Vollständigkeit der Akten sowie des Geständnisses.
 
 1 Ergänzt (Abs. 2) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 27
 
 312.000
@@ -1644,7 +1644,7 @@ Bei der Kosten- und Rückerstattungspflicht mehrerer kann Solidarhaftung angeord
 
 Kosten und Entschädigung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -1708,7 +1708,7 @@ zehn Tage vor der Tagfahrt die Vorladungen ergehen.
 1 Ergänzt (Abs. 3) durch LdsgB vom 24. April 2005.
 2 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 29
 
 312.000
@@ -1775,7 +1775,7 @@ Das Gericht entscheidet darüber sofort. Der Entscheid kann nur mit der Hauptsac
 
 Anträge der Parteien
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -1844,7 +1844,7 @@ f) Zivilansprüche (Art. 29);
 1 Abgeändert (Abs. 3) durch LdsgB vom 24. April 2005.
 2 abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 31
 
 g)
@@ -1905,7 +1905,7 @@ Bei der Kosten- und Entschädigungspflicht mehrerer kann Solidarhaftung angeordn
 
 Kosten und Entschädigungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -1963,16 +1963,15 @@ unerlaubtes Entfernen aus der Sitzung.
 
 Der Verteidiger nimmt an den Verhandlungen teil.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 33
 
 312.000
 
-Art. 105
+Art. 105 1
 1
 
-Das Gericht kann das Verfahren aussetzen und den Angeklagten polizeilich ausschreiben lassen (Art. 103) oder ein Urteil oder einen Bescheid (Art. 20) fällen. Der
-Entscheid ist zu begründen.
+Das Gericht kann das Verfahren aussetzen und den Angeklagten polizeilich ausschreiben lassen (Art. 103) oder ein Urteil oder einen Bescheid (Art. 20) fällen.
 
 Entscheid
 
@@ -1983,7 +1982,7 @@ werden, wird das Dispositiv veröffentlicht.
 3
 
 Der Entscheid wird vollstreckt, soweit dies möglich ist.
-Art. 106 1
+Art. 106 2
 
 1
 
@@ -2011,14 +2010,14 @@ Bleibt der Angeklagte der neuen Verhandlung unentschuldigt oder ohne genügende
 Gründe fern, wird auf sein Begehren nicht eingetreten.
 II. Verfahren bei freiheitsentziehenden Massnahmen gegenüber
 Zurechnungsunfähigen
-Art. 107 2
+Art. 107 3
 Stellt die Staatsanwaltschaft die Untersuchung wegen Schuldunfähigkeit des Beschuldigten ein, hält sie jedoch freiheitsentziehende Massnahmen (Art. 59 - 61, 63
 und 64 StGB) für erforderlich, überweist sie die Akten dem Bezirksgericht mit einem
 Bericht und Antrag.
 
 Bericht und Antrag
 
-Art. 108 3
+Art. 108 4
 1
 
 Für das gerichtliche Verfahren gelten die Art. 89 ff. dieses Gesetzes entsprechend.
@@ -2027,14 +2026,15 @@ Für das gerichtliche Verfahren gelten die Art. 89 ff. dieses Gesetzes entsprech
 
 Das Gericht kann ohne die Teilnahme des Angeklagten verhandeln, wenn seine
 Anwesenheit infolge seines Zustandes unmöglich oder aus Gründen der öffentlichen Sicherheit und Ordnung unangebracht ist.
-1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
-2 Abgeändert durch LdsgB vom 24. April 2005.
-3 Ergänzt (Abs. 1) und abgeändert (Abs. 3) durch LdsgB vom 24. April 2005.
+1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2007.
+2 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
+3 Abgeändert durch LdsgB vom 24. April 2005.
+4 Ergänzt (Abs. 1) und abgeändert (Abs. 3) durch LdsgB vom 24. April 2005.
 
 Gerichtliches
 Verfahren, Entscheid
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -2096,7 +2096,7 @@ die Verpflichtung, umgangene Taxen und Gebühren nachzuzahlen,
 1 Abgeändert (Abs. 1 und 2) durch LdsgB vom 24. April 2005.
 2 Abgeändert (lit. e - k) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 35
 
 g)
@@ -2155,7 +2155,7 @@ April 2005.
 
 Rechtskraft
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -2216,7 +2216,7 @@ den Parteien zu unterzeichnen.
 1 Abgeändert durch LdsgB vom 24. April 2005.
 2 Eingefügt durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 37
 
 312.000
@@ -2276,7 +2276,7 @@ Untersuchung,
 Änderung des
 Leitscheines
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -2332,13 +2332,13 @@ Anwendungsbereich
 Als nachträgliche richterliche Anordnungen der früher urteilenden Behörde gelten
 Entscheide (Bescheid, Verfügung, Art. 20 lit. b und c)
 a) über den Vollzug oder die Anordnung von Ersatzmassnahmen gemäss Art. 46,
-Art. 59 Abs. 4, Art. 60 Abs. 4, Art. 62 Abs. 4, Art. 62a - 62d, Art. 63b, Art. 65,
-Art. 95 Abs. 4 und 5 sowie Art. 107 StGB;
+Art. 59 Abs. 4, Art. 60 Abs. 4, Art. 62 Abs. 4, Art. 62a, Art. 62c Abs. 6, Art. 63a
+Abs. 3, Art. 63b, Art. 65, Art. 95 Abs. 4 und 5 sowie Art. 107 StGB;
 
 1 Abgeändert (Abs. 1und 2) durch LdsgB vom 24. April 2005.
-2 Abgeändert durch LdsgB vom 24. April 2005.
+2 Abgeändert durch LdsgB vom 24. April 2005. Abgeändert (lit. a) durch LdsgB vom 29. April 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 39
 
 b)
@@ -2404,7 +2404,7 @@ Eine Entschädigung wird nicht ausgerichtet.
 
 Kosten, Entschädigung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -2472,7 +2472,7 @@ die Rückgriffsforderung ein.
 4 Abgeändert durch LdsgB vom 24. April 2005.
 5 Abgeändert durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 41
 
 312.000
@@ -2531,7 +2531,7 @@ BStP massgebende Eröffnung des Entscheides.
 Beginn der
 Rechtsmittelfrist
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -2591,7 +2591,7 @@ am gleichen Verfahren beteiligten Beschuldigter oder Verurteilter, die kein Rech
 April 2005. Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
 2 Aufgehoben durch LdsgB vom 30. April 2000.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 43
 
 312.000
@@ -2647,7 +2647,7 @@ Beschwerde in
 besonderen
 Fällen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -2709,7 +2709,7 @@ Der Entscheid ergeht auf Grund der Akten und allfälliger Erhebungen.
 Die Behörde, welche die Beschwerde für begründet hält, trifft die erforderlichen
 Anordnungen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 45
 
 312.000
@@ -2774,7 +2774,7 @@ LdsgB vom 24. April 2005.
 Überprüfungsbefugnis, Verbot
 der Schlechterstellung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -2832,7 +2832,7 @@ Kosten- und Entschädigungsfolgen (Art. 21 lit. c., Art. 101 und Art. 120), die 
 2 Abgeändert (Abs. 1) durch LdsgB vom 26. April 1992.
 3 Abgeändert durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 47
 
 312.000
@@ -2891,7 +2891,7 @@ werden soll. Die Gründe und die Beweismittel sind zu nennen und zu begründen.
 Gesuch um
 Wiederaufnahme
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 312.000
 
@@ -2953,21 +2953,27 @@ Zuständigkeit
 
 Im Rahmen des Strafvollzuges sind zuständig
 
-1 Abgeändert durch LdsgB vom 24. April 2005.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-49
-
 a)
 
-b)
+die Standeskommission für die Entlassung oder die Aufhebung von Massnah-
+
+1 Abgeändert durch LdsgB vom 24. April 2005. Abgeändert (Abs. 1) durch LdsgB vom 29. April 2007.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+49
 
 312.000
 
-die Standeskommission für die bedingte Entlassung oder die Aufhebung von
-Massnahmen einschliesslich eines allfälligen Widerrufes nach Art. 62d Abs. 1,
-Art. 64a Abs. 1 und Art. 86 - 89 StGB;
-der Landesfähnrich für den Straf- und Massnahmenvollzug (Art. 372 StGB) sowie die Durchführung der gemeinnützigen Arbeit (Art. 375 StGB).
+men einschliesslich eines allfälligen Widerrufes nach Art. 62b, Art. 62c Abs. 1 5, Art. 62d, Art. 63a Abs. 1 - 2, Art. 64a Abs. 1, Art. 64b Abs. 1 und Art. 86 - 89
+StGB,
+b)
+
+der Landesfähnrich für den Straf- und Massnahmenvollzug (Art. 372 StGB) sowie die Durchführung der gemeinnützigen Arbeit (Art. 375 StGB),
+
+c)
+
+die Staatsanwaltschaft für Geldstrafen, Bussen, Kosten und Einziehungen (Art.
+374 StGB).
 
 2
 
@@ -3003,31 +3009,30 @@ Der Landesfähnrich kann zum Zwecke des Strafvollzuges die Vorführung des Verur
 die Hausdurchsuchung zur Auffindung des versteckten Verurteilten (Art. 66) und die
 Gestellungsmassnahmen (Art. 103) anordnen.
 
+1 Ergänzt durch LdsgB vom 24. April2005.
+
 Zwangsmassnahmen
 
-Art. 162 2
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+312.000
+
+50
+
+Art. 162 1
+Kosten
+
 1
 
 Die Kosten des Vollzugs von Strafen und Massnahmen trägt der Staat nach Massgabe der Vorschriften des Bundesrechts sowie der Konkordate und Vereinbarungen.
 2
 
 Verurteilte und Zurechnungsunfähige (Art. 107 f.) und solange diese Personen unmündig sind, die Eltern, sind ganz oder teilweise zum Ersatz zu verpflichten, wenn
-1 Ergänzt durch LdsgB vom 24. April2005.
-2 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
-
-Kosten
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-312.000
-
-50
-
 es ihnen zumutbar ist.
 Dreizehnter Teil
 
 Begnadigung
-Art. 163 1
+Art. 163 2
 Zuständigkeit
 
 Das Recht der Begnadigung steht zu
@@ -3047,7 +3052,7 @@ Es hat keine aufschiebende Wirkung, soweit die Standeskommission ausnahmsweise n
 
 Die Standeskommission nimmt die erforderlichen Abklärungen vor und leitet bei
 dessen Zuständigkeit das Gesuch dem Grossen Rat mit Begründung und Antrag zu.
-Art. 165 2
+Art. 165 3
 Begnadigung,
 Mitteilung,
 Kosten
@@ -3068,18 +3073,18 @@ Art. 166
 
 Widerruf
 
-Wurde die Begnadigung auf Probezeit angeordnet (Art. 165 Abs. 1) kann die Standeskommission die Begnadigung widerrufen, wenn der Begnadigte während der
-Probezeit ein Verbrechen oder Vergehen verübt, wenn er die ihm erteilten Weisungen nicht einhält, sich beharrlich der angeordneten Schutzaufsicht entzieht oder auf
-andere Weise das in ihn gesetzte Vertrauen täuscht.
+Wurde die Begnadigung auf Probezeit angeordnet (Art. 165 Abs. 1) kann die Stan1 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
+2 Abgeändert durch LdsgB vom 24. April 2005.
+3 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
 
-1 Abgeändert durch LdsgB vom 24. April 2005.
-2 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 51
 
 312.000
 
+deskommission die Begnadigung widerrufen, wenn der Begnadigte während der
+Probezeit ein Verbrechen oder Vergehen verübt, wenn er die ihm erteilten Weisungen nicht einhält, sich beharrlich der angeordneten Schutzaufsicht entzieht oder auf
+andere Weise das in ihn gesetzte Vertrauen täuscht.
 Vierzehnter Teil
 
 Ergänzende Bestimmungen
@@ -3104,9 +3109,6 @@ Art. 168bis 1
 Vom Geschädigten, soweit er nicht gleichzeitig Opfer im Sinne des OHG ist, kann
 für die durch ihn veranlassten Untersuchungs- und Gerichtskosten, einschliesslich
 einer Entschädigung an den Beschuldigten, durch den Staatsanwalt bzw. den zuständigen Gerichtspräsidenten ein Kostenvorschuss verlangt werden.
-
-b. Vorschüsse
-
 2
 
 Entspricht der Betroffene trotz Hinweis auf die Säumnisfolgen der Aufforderung
@@ -3115,7 +3117,21 @@ Akten entschieden bzw. das Gerichtsverfahren abgeschrieben, wenn nicht öffentli
 3
 
 Ist der Geschädigte bedürftig und sein Begehren bzw. sein Rechtsmittel nicht aussichtslos, so erlässt ihm auf Gesuch hin der Staatsanwalt bzw. der zuständige Gerichtspräsident den Kostenvorschuss ganz oder teilweise.
-Art. 169 2
+
+1 Eingefügt durch LdsgB vom 30. April 2000.
+
+b. Vorschüsse
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+312.000
+
+52
+
+Art. 169 1
+Festsetzung von
+Gebühren, Entschädigungen
+
 1
 
 Der Grosse Rat regelt durch Verordnung
@@ -3130,23 +3146,11 @@ c)
 die an Zeugen (Art. 36 ff.), Auskunftspersonen (Art. 41 ff.) und Sachverständige
 (Art. 43 ff.) zu bezahlenden Entschädigungen.
 
-1 Eingefügt durch LdsgB vom 30. April 2000.
-2 Abgeändert durch LdsgB vom 24. April 2005.
-
-Festsetzung von
-Gebühren, Entschädigungen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-312.000
-
-52
-
 2
 
 Die gemäss Abs. 1 lit. a dieses Artikels festzusetzenden Ansätze bestimmen sich
 nach dem Umfang und der Schwierigkeit des Falles; in besonders weitläufigen Verfahren kann der Gebührenrahmen um die Hälfte erhöht werden.
-Art. 170 1
+Art. 170 2
 Bezug der
 Kosten,
 Verjährung, Verzinsung
@@ -3164,18 +3168,31 @@ Kostenerlass
 Die Standeskommission kann auf Antrag des Landesfähnrichs die einer Person
 auferlegten Kosten (Art. 168 ff.) ganz oder teilweise erlassen, wenn eine übermässige Belastung des Kostenpflichtigen besteht.
 III. Befugnisse des Grossen Rates und der Standeskommission
-Art. 172 2
+Art. 172 3
 
 Grosser Rat
 
 Der Grosse Rat erlässt eine Verordnung über den Straf- und Massnahmenvollzug.
-Art. 173 3
+Art. 173 4
 
 Standeskommission
 
 1
 
 Die Standeskommission erlässt die für die Anwendung des StGB und dieses Gesetzes notwendigen Bestimmungen.
+
+1 Abgeändert durch LdsgB vom 24. April 2005.
+2 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
+3 Abgeändert (lit. b) durch LdsgB vom 28. April 1996. Aufgehoben (lit. b) durch Polizeigesetz vom 29.
+April 2001. Neue Fassung durch LdsgB vom 24. April 2005.
+4 Ergänzt (Abs. 3) durch LdsgB vom 25. April 1993. Abgeändert (Abs. 2) durch LdsgB vom 30. April
+2000 und 24. April 2005.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+53
+
+312.000
+
 2
 
 Sie schliesst die für den ausserkantonalen Strafen- und Massnahmenvollzug erforderlichen Vereinbarungen ab. Vorbehalten bleibt die Zuständigkeit des Grossen
@@ -3186,22 +3203,11 @@ Sie sorgt für die Einrichtung einer oder mehrerer Beratungsstellen für Opfer i
 Art. 23 Abs. 2 und Art. 3 OHG. Sie kann zu diesem Zwecke Vereinbarungen mit
 anderen Kantonen oder privaten Institutionen abschliessen.
 IV. Schlussbestimmung
-Art. 174 4
-Inkrafttreten
-
+Art. 174 1
 Das Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
-1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
-2 Abgeändert (lit. b) durch LdsgB vom 28. April 1996. Aufgehoben (lit. b) durch Polizeigesetz vom 29.
-April 2001. Neue Fassung durch LdsgB vom 24. April 2005.
-3 Ergänzt (Abs. 3) durch LdsgB vom 25. April 1993. Abgeändert (Abs. 2) durch LdsgB vom 30. April
-2000 und 24. April 2005.
-4 Abgeändert durch LdsgB vom 24. April 2005.
+Art. 175 2
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-53
+1 Abgeändert durch LdsgB vom 24. April 2005.
+2 Aufgehoben durch LdsgB vom 24. April 2005.
 
-Art. 175 1
-
-1 Aufgehoben durch LdsgB vom 24. April 2005.
-
-312.000
+Inkrafttreten
