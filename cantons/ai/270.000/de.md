@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "270.000"
 title: "Gesetz über die Zivilprozessordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4579/de"
+version: "2007-04-29"
+source: "https://www.lexfind.ch/tolv/4581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1284"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
 270.000
@@ -39,7 +39,7 @@ Für Streitigkeiten aus kantonalem Privatrecht gelten die Bestimmungen des Bunde
 
 1 Mit Revisionen vom 29. April 1956, 27. April 1969, 30. April 1972, 29. April 1973, 24. April 1977,
 30. April 1978, 26. April 1981, 27. April 1986, 26. April 1987, 25. April 1993, 28. April 1996 (Genehmigungsbeschluss EJPD am 28. Juni 1996), 25. April 1999, 29. April 2001, 28. April 2002, 27. April
-2003, 25. April 2004, 24. April 2005 und 30. April 2006.
+2003, 25. April 2004, 24. April 2005, 30. April 2006 und 29. April 2007.
 2 Titel und Ingress abgeändert durch LdsgB vom 27. April 2003.
 3 Abgeändert (Abs. 2) durch StPO vom 27. April 1986. Aufgehoben (Abs. 2) durch LdsgB vom 29. April
 2001.
@@ -48,7 +48,7 @@ Für Streitigkeiten aus kantonalem Privatrecht gelten die Bestimmungen des Bunde
 
 Kantonales Privatrecht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -106,7 +106,7 @@ durch GOG vom 25. April 1999. Aufgehoben (Abs. 2 Ziff. 2) und abgeändert (Abs. 
 durch LdsgB vom 29. April 2001. Aufgehoben (Abs. 2 Ziff. 6 bisherige Alineae 2 - 4) durch LdsgB
 vom 27. April 2003. Eingefügt (Abs. 2. Ziff. 7) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
 7.
@@ -153,12 +153,12 @@ vom 25. April 1993 (vom BR genehmigt am 21. Juni 1993). Abgeändert (Ziff. 3) du
 28. April 1996 (Inkrafttreten: 1. Januar 1997). Aufgehoben (Ziff. 4) durch GOG vom 25. April 1999.
 Abgeändert (Ziff. 1 lit. a und b, Ziff. 4 und 8) und eingefügt (Ziff. 10) durch LdsgB vom 29. April 2001.
 Abgeändert (Ziff. 1 lit. b und Ziff. 2) und aufgehoben (Ziff. 7) durch LdsgB vom 27. April 2003. Neue
-Ziff. 3 eingefügt und bisherige Ziff. 3. - 6. werden zu Ziff. 4. - 7. durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+Ziff. 3 eingefügt und bisherige Ziff. 3. - 6. werden zu Ziff. 4. - 7. durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Ziff. 4 lit. d) durch LdsgB vom 29. April 2007.
 
 Bezirksgerichtspräsident:
 einzelne Fälle
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -202,7 +202,7 @@ Wertpapieren;
 Art. 194a EGZGB Gütertrennung auf Antrag der Gläubiger;
 Art. 194b EGZGB Sicherstellung des eingebrachten Frauengutes bei Güterverbindung;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
 270.000
@@ -240,7 +240,7 @@ Art. 697h Abs. 2 OR (Einsichtnahme der Gläubiger in die Jahres- und Konzernrech
 Art. 706a Abs. 2 OR (Bezeichnung eines Vertreters der Gesellschaft bei der Anfechtung von Generalversammlungsbeschlüssen durch den Verwaltungsrat);
 Art. 727e Abs. 3 und 727f Abs. 2 – 4 OR (Ernennung und Abberufung der Revisionsstelle);
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -290,7 +290,7 @@ Art. 148 (Kollokationsklage).
 c) Betreibung auf Pfandverwertung
 Art. 153a Abs. 1 (Rechtsöffnung bei Betreibung auf Pfandverwertung).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 7
 
 d)
@@ -312,7 +312,8 @@ Art. 170 (Vorsorgliche Anordnungen);
 Art. 171 (Ordentliche Konkurseröffnung);
 Art. 181 (Rechtsöffnung in der Wechselbetreibung);
 Art. 183 (Anordnung von vorsorglichen Massnahmen in der Wechselbetreibung);
-Art. 189 (Entscheid über Konkursbegehren in der Wechselbetreibung);
+Art. 189 (Entscheid über Konkursbegehren in der Wechselbetreibung als
+einzige Instanz);
 Art. 190 und 191 (Konkurseröffnung ohne vorgängige Betreibung);
 Art. 193 (Konkursamtliche Liquidation);
 Art. 195 (Widerruf des Konkurses);
@@ -347,7 +348,7 @@ Art. 334 (Stundung und Ernennung eines Sachwalters).
 Notstundung
 Art. 338 (Bewilligung Notstundung);
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -407,7 +408,7 @@ Im Weiteren ist der Bezirksgerichtspräsident erstinstanzlich zuständig in alle
 2001. Abs. 1 Ziff. 1. abgeändert, Ziff. 3. neu eingefügt und bisherige Ziff. 3. wird Ziff. 4. durch LdsgB
 vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 9
 
 270.000
@@ -475,7 +476,7 @@ vom 27. April 2003.
 
 Kantonsgericht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -527,7 +528,7 @@ wohl aber fällige Zinsen und andere Nebenforderungen.
 2002).
 2 Abgeändert durch LdsgB vom 29. April 1956. Aufgehoben durch GOG vom 25. April 1999.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 11
 
 270.000
@@ -591,7 +592,7 @@ angesetzten Frist behoben wird.
 
 Mängel
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -653,7 +654,7 @@ Erwerber nur mit Zustimmung der Gegenpartei in den Prozess eintreten.
 
 Bei Parteiwechsel haftet der Erwerber in jedem Falle neben der bisherigen Prozesspartei für die bereits erlaufenen Kosten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 13
 
 270.000
@@ -721,7 +722,7 @@ ergänzen. Das Vorgebrachte gilt als von der Hauptpartei vorgebracht, soweit es
 Rechtsstellung
 des Intervenienten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -779,7 +780,7 @@ Die Rechtsvertretung richtet sich nach den Art. 31 ff. des Gerichtsorganisations
 1 Abgeändert (Abs. 1) durch GOG vom 25. April 1999. Neue Fassung durch Anwaltsgesetz vom 28.
 April 2002 (Inkrafttreten: 1. Juni 2002).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 15
 
 270.000
@@ -835,7 +836,7 @@ durch LdsgB vom 29. April 2001. Aufgehoben (Art. 79) durch LdsgB vom 27. April 2
 
 Verschiebung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -888,7 +889,7 @@ die sie verursacht hat.
 2003.
 4 Neue Fassung (Abs. 1) durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 17
 
 270.000
@@ -947,7 +948,7 @@ vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
 Beklagter
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -1010,7 +1011,7 @@ durch Widerklage die Beurteilung des ganzen Anspruches verlangen.
 2 Aufgehoben durch GOG vom 25. April 1999.
 3 Aufgehoben durch GOG vom 25. April 1999.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 19
 
 270.000
@@ -1066,7 +1067,7 @@ nichts anderes vorschreibt oder ausdrücklich zulässt.
 
 Mündlichkeit
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -1129,7 +1130,7 @@ Fragen zu beheben.
 2 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 3 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 21
 
 270.000
@@ -1191,7 +1192,7 @@ Urteile und Bescheide sollen enthalten:
 Inhalt und Form:
 vollständige Ausfertigung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -1246,7 +1247,8 @@ Eröffnung und
 Mitteilung:
 Dispositiv
 
-Die richterlichen Erkenntnisse sind den anwesenden Parteien an Schranken mündlich im Dispositiv zu eröffnen.
+Die richterlichen Erkenntnisse sind in der Regel den anwesenden Parteien an
+Schranken mündlich im Dispositiv zu eröffnen.
 
 vollständige Ausfertigung
 
@@ -1264,9 +1266,9 @@ verlegt. Setzt der Berufungskläger die Berufung nach Empfang des vollständigen
 
 1 Abgeändert durch LdsgB vom 29. April 1973. Abgeändert (Abs. 2 und 6), aufgehoben (Abs. 8) durch
 GOG vom 25. April 1999. Abgeändert (Abs. 3) durch LdsgB vom 29. April 2001. Abgeändert (Abs. 3)
-durch LdsgB vom 27. April 2003.
+durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1) durch LdsgB vom 29. April 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 23
 
 270.000
@@ -1325,7 +1327,7 @@ Rechtskraft.
 
 Rechtskraft
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -1384,7 +1386,7 @@ Fällen von Abs. 2 mit der Einreichung des Klagebegehrens beim Richter.
 2; in Kraft seit 1. Juli 1996). Abgeändert (Abs. 2) durch GOG vom 25. April 1999. Abgeändert (Abs. 2)
 durch LdsgB vom 27. April 2003. Neuer Abs. 4 angefügt durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 25
 
 270.000
@@ -1453,7 +1455,7 @@ darf der Vermittler darüber auch nicht als Zeuge einvernommen werden. Gütliche
 
 Parteivorbringen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -1512,7 +1514,7 @@ rechtskräftigen gerichtlichen Urteilen gleichzuhalten.
 1 Abgeändert durch StPO vom 27. April 1986 (Abs. 2 Ziff. 3). Abgeändert (Abs. 2 Ziff. 3 und Abs. 3)
 durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 27
 
 270.000
@@ -1568,7 +1570,7 @@ den sich die Klage richtet.
 
 Anhängigmachung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -1631,7 +1633,7 @@ Im übrigen sind die Artikel 147 bis 151 auf den vom Gerichte angeordneten Schri
 
 1 Abgeändert durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 29
 
 270.000
@@ -1689,7 +1691,7 @@ das Recht auf eine Duplik zur Widerklage.
 
 Parteivorträge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -1748,7 +1750,7 @@ Werden mehrere Vorfragen angemeldet, so entscheidet der Gerichtspräsident über
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 31
 
 270.000
@@ -1808,7 +1810,7 @@ Kommission des Gerichts weisen. Diese kann die Parteien zur mündlichen Verhandl
 Kommissionen:
 Bestellung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -1869,7 +1871,7 @@ ausdrücklich zugegeben wird.
 1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001. Abgeändert (Abs. 1) durch LdsgB vom 27.
 April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 33
 
 270.000
@@ -1932,7 +1934,7 @@ Auch die gerichtlichen Kommissionen können im Beweisverfahren über die Abnahme
 
 Beweisverfahren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -2000,7 +2002,7 @@ Schriftproben
 Zum Beweise der Echtheit oder Unechtheit einer Urkunde kann der Richter eine
 Schriftvergleichung anordnen und den angeblichen Aussteller der Urkunde anhal-
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 35
 
 270.000
@@ -2062,7 +2064,7 @@ Gegners verunmöglicht hat.
 Bestreitung des
 Besitzes
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -2122,7 +2124,7 @@ Ablehnung
 Als befangen sind auf Antrag des Beweisgegners vom Zeugnis auszuschliessen:
 1 Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 37
 
 1.
@@ -2184,7 +2186,7 @@ LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
 Ausbleiben
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -2251,7 +2253,7 @@ Widersprechen sich die Aussagen verschiedener Zeugen, so können diese einander 
 1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001.
 2 Aufgehoben (Abs. 2) durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 39
 
 270.000
@@ -2314,7 +2316,7 @@ den Ausschluss des Gegners verfügen.
 Art der
 Vornahme
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -2371,7 +2373,7 @@ Art. 296 zulässig.
 1 Abgeändert durch LdsgB vom 29. April 2001.
 2 Ergänzt durch LdsgB vom 29. April 1973.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 41
 
 270.000
@@ -2445,7 +2447,7 @@ Mitteilung und
 Ergänzung des
 Gutachtens
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -2503,7 +2505,7 @@ entscheidet, wenn die Kostenfrage unerledigt ist, über diese mit summarischer B
 1 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003. Neuer Abs. 2 eingefügt durch LdsgB vom 25.
 April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 43
 
 270.000
@@ -2561,7 +2563,7 @@ LdsgB vom 30. April 2006.
 
 b) Bezirksgericht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -2622,7 +2624,7 @@ sich das Verfahren nach den allgemeinen Vorschriften dieses Gesetzes.
 1 Angefügt (Abs. 2) und abgeändert (Marginalie) durch LdsgB vom 30. April 2006 (Inkrafttreten:
 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 45
 
 270.000
@@ -2655,7 +2657,7 @@ Falle ist dem Beklagten eine kurze Frist anzusetzen zur gerichtlichen Geltendmac
 
 Gegenansprüche
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -2698,7 +2700,7 @@ Das summarische Verfahren findet Anwendung bei Verfügungen und Entscheidungen d
 2 Abgeändert (erster Satz) durch LdsgB vom 28. April 1996; Inkrafttreten: 1. Juli 1996. Aufgehoben
 (Ziff. 6 und 8) durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 47
 
 270.000
@@ -2767,7 +2769,7 @@ den Gerichtsschreiber beiziehen, doch dürfen dadurch die Kosten nicht erhöht w
 
 Entscheid
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -2841,7 +2843,7 @@ und Störungen, insbesondere zum Schutze des Besitzes und zur Wiedererlangung ve
 1 Neue Fassung (Abs. 2) durch LdsgB vom 29. April 2001.
 2 Abgeändert durch LdsgB vom 29. April 1973.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 49
 
 3.
@@ -2905,7 +2907,7 @@ Der durch vorsorgliche Verfügungen entstandene Schaden ist von der anbegehrende
 
 Schadenersatz
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -2965,7 +2967,7 @@ Wenn es nach den Umständen tunlich ist, ist der Gegenpartei Gelegenheit zur Ver
 2 Abgeändert durch LdsgB vom 29. April 1973.
 3 Abgeändert durch LdsgB vom 29. April 1973.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 51
 
 270.000
@@ -3018,7 +3020,7 @@ Die Vorschriften über das summarische Verfahren sind sinngemäss anwendbar.
 
 Tatbestandsfeststellung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -3079,7 +3081,7 @@ Soweit das Gesetz nichts anderes bestimmt, richtet sich das zweitinstanzliche Ve
 3 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 4 Aufgehoben (Abs. 2) durch GOG vom 25. April 1999.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 53
 
 270.000
@@ -3133,11 +3135,11 @@ Vom Eingang der Berufungsanmeldung ist der Gegenpartei sofort Kenntnis zu geben.
 1 Abgeändert durch LdsgB vom 29. April 1973. Abgeändert (Abs. 2 und 3) durch LdsgB vom 29. April
 2001.
 2 Abgeändert durch LdsgB vom 29. April 1973. Abgeändert (Abs. 2) durch LdsgB vom 29. April 2001.
-3 Abgeändert durch LdsgB vom 29. April 1973.
+3 Abgeändert durch LdsgB vom 29. April 1973. Abgeändert (Abs. 2) durch LdsgB vom 29. April 2007.
 
 Kenntnisgabe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -3145,8 +3147,8 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
 2
 
-Ebenso ist der Gegenpartei ein Doppel der Berufungsschrift samt der vollständigen
-Ausfertigung des erstinstanzlichen Erkenntnisses mit der Angabe über die gesetzliche Frist für die Berufungsantwort und die Anschlussberufung zuzustellen.
+Ebenso ist der Gegenpartei ein Doppel der Berufungsschrift mit der Angabe über
+die gesetzliche Frist für die Berufungsantwort und die Anschlussberufung zuzustellen.
 3
 
 Von der Vorinstanz werden die Akten eingeholt.
@@ -3203,7 +3205,7 @@ Kostenfrage oder auf Ordnungsbussen bezieht.
 2 Abgeändert durch LdsgB vom 29. April 2001.
 3 Abgeändert (Abs. 2) durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 55
 
 270.000
@@ -3251,7 +3253,7 @@ Im übrigen ist das erstinstanzliche Verfahren auch in der zweiten Instanz sinng
 
 Nach SchKG
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -3299,7 +3301,7 @@ Der Gerichtspräsident kann den Vollzug des früheren Urteils für die Dauer des
 2 Ergänzt (Abs. 2) durch LdsgB vom 29. April 2001.
 3 Neue Fassung durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 57
 
 270.000
@@ -3364,7 +3366,7 @@ der Sache selbst ebenfalls der Berufung unterliegt.
 Verhandlung und
 Weiterzug
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -3414,7 +3416,7 @@ auch der Gegenpartei unter Ansetzung einer angemessenen Frist zur Vernehmlassung
 1 Aufgehoben durch GOG vom 25. April 1999.
 2 Abgeändert (Abs. 1) durch GOG vom 25. April 1999.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 59
 
 270.000
@@ -3472,7 +3474,7 @@ f) entscheidet, inwieweit die Prozesshandlungen, bei denen ein ersetzter Schieds
 Zuständigkeit
 des Kantonsgerichtspräsidenten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 270.000
 
@@ -3531,7 +3533,7 @@ durch LdsgB vom 27. April 2003.
 4 Aufgehoben durch LdsgB vom 27. April 2003.
 5 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 61
 
 270.000
