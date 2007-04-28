@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4188/de"
+version: "2007-04-29"
+source: "https://www.lexfind.ch/tolv/4189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
 101.000
@@ -62,7 +62,7 @@ März 2001 (BBl 2001 1374);
 30. April 2000 (Art. 2 Abs. 3), Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374);
 29. April 2001 (Art. 37 Ziff. 2), Gewährleistungsbeschluss vom 23. September 2002 (BBl 2002 6596);
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 101.000
 
@@ -108,10 +108,11 @@ ist, dem Kanton zu.
 24. April 2005 (Art. 29bis, 33, 39 und Üb.), Gewährleistungsbeschluss vom 12 Juni 2006 (BBl 2006
 6127);
 30. April 2006 (Art. 30 Abs. 9).
+29. April 2007 (Art. 19 Abs. 3, Art. 27 Abs. 2, Art. 30 Abs. 9, Art. 33 Abs. 8 und Art. 46 Abs. 3).
 1 Abgeändert durch LdsgB vom 24. April 1966 (Abs. 3).
 2 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2000.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
 101.000
@@ -163,7 +164,7 @@ Abs. 6) und LdsgB vom 29. April 1979 (Art. 7ter Abs. 1). Revision durch LdsgB vo
 Abs. 1 bzw. neu Art. 7 keine Änderung; Abs. 2 aufgehoben, neue Fassung Art. 7bis Abs. 3–8; neue
 Art. Nr. Art. 7ter Abs. 1–6 keine Änderung.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 101.000
 
@@ -217,7 +218,7 @@ von wenigstens Fr. 200’000.— unterstehen dem obligatorischen Referendum.
 2 Abgeändert (Abs. 2) durch LdsgB vom 26. April 1992. Aufgehoben (Abs. 6) durch LdsgB vom
 30. April 1995 (Inkrafttreten: 1. Januar 1997). Abgeändert (Abs. 1) durch LdsgB vom 28. April 2002.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
 101.000
@@ -268,7 +269,7 @@ Die Verwaltung des Staatshaushaltes ist insoweit öffentlich, dass die Amtsrechn
 3 Aufgehoben (Abs. 4) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Aufgehoben
 (Abs. 2) und abgeändert (Abs. 3 wird Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 101.000
 
@@ -314,7 +315,7 @@ An Landsgemeinden und an Gemeindeversammlungen sind alle im Kanton wohnhaften Sc
 3 Abgeändert durch LdsgB vom 25. April 1971. Neue Fassung durch LdsgB vom 29. April 1979. Gemäss Entscheid des Bundesgerichtes vom 27. November 1990 stehen den Frauen die politischen
 Rechte im Kanton gestützt auf Art. 16 KV in Verbindung mit den Art. 8 Abs. 3 und Art. 51 BV zu. Abgeändert durch LdsgB vom 26. April 1992.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 7
 
 101.000
@@ -348,7 +349,7 @@ Der Grosse Rat ist Rekursbehörde.
 IV. Abschnitt
 
 Gesetzgebende Behörde
-Art. 19
+Art. 19 2
 1
 
 Die oberste Behörde des Landes ist die Landsgemeinde.
@@ -356,7 +357,22 @@ Die oberste Behörde des Landes ist die Landsgemeinde.
 2
 
 Sie versammelt sich regelmässig je am letzten Sonntag im April, ausserordentlicherweise auf Beschluss des Grossen Rates hin.
-Art. 20 2
+3
+
+Fällt Ostern auf den letzten Sonntag im April, findet die Landsgemeinde am ersten
+Sonntag im Mai statt.
+
+1 Ergänzt durch LdsgB vom 28. April 1946. Abgeändert (Abs. 2) durch LdsgB vom 24. April 1994 und
+LdsgB vom 27. April 2003 (Abs. 1 und 3).
+2 Eingefügt (Abs. 3) durch LdsgB vom 29. April 2007.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+101.000
+
+8
+
+Art. 20 1
 1
 
 Die Landsgemeinde ist die gesetzgebende Behörde und oberste Wahlbehörde.
@@ -365,31 +381,15 @@ Die Landsgemeinde ist die gesetzgebende Behörde und oberste Wahlbehörde.
 
 Sie wählt alljährlich:
 1. Die Standeskommission, bestehend aus sieben Mitgliedern:
-1 Ergänzt durch LdsgB vom 28. April 1946. Abgeändert (Abs. 2) durch LdsgB vom 24. April 1994 und
-LdsgB vom 27. April 2003 (Abs. 1 und 3).
-2 Aufgehoben (Abs. 2 Ziff. 3) durch LdsgB vom 24. April 1994. Abgeändert (Abs. 2 Ziff. 1) durch LdsgB
-vom 30. April 1995 (Inkrafttreten gemäss Art. 2 Abs. 3 Üb.).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-101.000
-
-8
-
-–
-
-2.
-
-dem regierenden Landammann, der als solcher nach zweijähriger Amtsdauer auf das folgende Jahr nicht wieder wählbar ist,
+– dem regierenden Landammann, der als solcher nach zweijähriger Amtsdauer auf das folgende Jahr nicht wieder wählbar ist,
 – dem stillstehenden Landammann,
 – sowie Statthalter, Säckelmeister, Landeshauptmann, Bauherr und Landesfähnrich.
-das Kantonsgericht, bestehend aus einem Präsidenten und zwölf Mitgliedern,
+2. das Kantonsgericht, bestehend aus einem Präsidenten und zwölf Mitgliedern,
 wobei jeder Bezirk mit einem Mitglied vertreten sein muss.
-Art. 20bis 1
-
+Art. 20bis 2
 Die ordentliche Landsgemeinde wählt in den Jahren der Gesamterneuerung des
 Nationalrates den Vertreter des Kantons im schweizerischen Ständerat.
-Art. 21 2
+Art. 21 3
 Über die Landsgemeinde gelten im weitern noch folgende Bestimmungen:
 1. sie nimmt einen Bericht über die kantonalen Amtsverwaltungen entgegen;
 2. ausserordentlich einberufene Landsgemeinden können nur über den oder die
@@ -399,30 +399,31 @@ V. Abschnitt
 Verwaltende Behörden
 1. Kantonsbehörden
 a) Grosser Rat
-Art. 22 3
+Art. 22 4
 1
 
 Jeder Bezirk wählt aus den in seinem Gebiet wohnhaften Stimmberechtigten je ein
 Mitglied auf 300 Bezirkseinwohner. Eine Bruchzahl von mehr als 150 Bezirkseinwohner berechtigt den Bezirk ebenfalls zu einem Vertreter.
+
+1 Aufgehoben (Abs. 2 Ziff. 3) durch LdsgB vom 24. April 1994. Abgeändert (Abs. 2 Ziff. 1) durch LdsgB
+vom 30. April 1995 (Inkrafttreten gemäss Art. 2 Abs. 3 Üb.).
+2 Neue Fassung durch LdsgB vom 27. April 2003.
+3 Abgeändert durch LdsgB vom 27. April 2003.
+4 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+9
+
+101.000
+
 2
 
 Massgebend für das Wahlberechtigungsverhältnis der Bezirke ist das Ergebnis der
 vorangegangenen eidgenössischen Volkszählung.
-Art. 23 4
+Art. 23 1
 1
 
 Der Grosse Rat versammelt sich ordentlicherweise fünfmal im Jahr.
-
-1 Neue Fassung durch LdsgB vom 27. April 2003.
-2 Abgeändert durch LdsgB vom 27. April 2003.
-3 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
-4 Ergänzt (Abs. 2) durch LdsgB vom 25. April 1982; Neue Fassung durch LdsgB vom 24. April 1994
-(Inkrafttreten: 30. April 1995).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-9
-
-101.000
 
 2
 
@@ -430,7 +431,7 @@ Er versammelt sich ausserordentlicherweise, wenn der Präsident des Grossen Rate
 3
 
 Sitzungsort ist Appenzell. Der Rat kann einen anderen Sitzungsort fallweise beschliessen.
-Art. 24 1
+Art. 24 2
 1
 
 Die Einberufung zur ersten Sitzung einer neuen Amtsdauer erfolgt durch die Standeskommission. Bis zur Wahl des Präsidenten des Grossen Rates leitet das älteste
@@ -443,11 +444,11 @@ Fällen auf Beschluss des Rates.
 3
 
 Der Grosse Rat erlässt auf dem Verordnungsweg ein Geschäftsreglement.
-Art. 25 2
+Art. 25 3
 
 Die Mitglieder der Standeskommission haben bei den Verhandlungen des Grossen
 Rates beratende Stimme und Antragsrecht.
-Art. 26 3
+Art. 26 4
 1
 
 Der Grosse Rat bestimmt die Geschäftsordnung der Landsgemeinde.
@@ -460,30 +461,34 @@ Stimmfähigen, sei es zur Erledigung durch den Rat oder zur Vorlage an die Lands
 
 Landsgemeindevorlagen sind dem Grossen Rat spätestens auf die drittletzte ordentliche Session vor der Landsgemeinde zu unterbreiten. Für dringliche oder einfache Vorlagen kann der Rat mit einer Mehrheit von zwei Dritteln seiner Mitglieder
 eine Ausnahme beschliessen.
-Art. 27 4
-1
-
-Der Grosse Rat erlässt Verordnungen und Reglemente zum Vollzug der Gesetzgebung des Kantons, in untergeordneten Fällen auch des Bundes.
-
-1 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
+1 Ergänzt (Abs. 2) durch LdsgB vom 25. April 1982; Neue Fassung durch LdsgB vom 24. April 1994
+(Inkrafttreten: 30. April 1995).
 2 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 3 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
-4 Abgeändert durch LdsgB vom 27. April 1941. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003.
+4 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 101.000
 
 10
 
+Art. 27 1
+1
+
+Der Grosse Rat erlässt Verordnungen und Reglemente zum Vollzug der Gesetzgebung des Kantons, in untergeordneten Fällen auch des Bundes.
 2
 
-Er beschliesst über den Beitritt zu Konkordaten, entscheidet über deren Abänderung und deren Kündigung.
+Er legt die Grenzen der Bezirke und Gemeinden fest.
+
 3
+
+Er beschliesst über den Beitritt zu Konkordaten, entscheidet über deren Abänderung und deren Kündigung.
+4
 
 Er entscheidet, ob namens des Kantons das Referendum (Art. 141 Abs. 1 BV) oder
 die Initiative (Art. 160 Abs. 1 BV) ergriffen werden soll.
-Art. 28 1
+Art. 28 2
 1
 
 Der Grosse Rat entscheidet über Gesuche um Begnadigung in den vom Gesetz
@@ -491,7 +496,7 @@ vorgesehenen Fällen.
 2
 
 Er erteilt das Landrecht.
-Art. 29 2
+Art. 29 3
 
 1
 
@@ -512,7 +517,7 @@ Verwaltungen und Gerichte auf je ein Verwaltungsjahr fest.
 5
 
 Er prüft und genehmigt alljährlich die Staatsrechnung.
-Art. 29bis 3
+Art. 29bis 4
 
 1
 
@@ -522,21 +527,24 @@ b) seine Kommissionen.
 2
 
 Er wählt den Präsidenten der Bezirksgerichte und erlässt für diesen eine Anstellungsordnung.
-3
 
-Weitere Wahlen nimmt er vor, soweit er nach Gesetz oder Verordnung zuständig
-ist.
-
-1 Abgeändert durch LdsgB vom 24. April 1949. Ergänzt durch LdsgB vom 24. April 1892. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
-2 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 4
+1 Abgeändert durch LdsgB vom 27. April 1941. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003. Abgeändert durch
+LdsgB vom 29. April 2007.
+2 Abgeändert durch LdsgB vom 24. April 1949. Ergänzt durch LdsgB vom 24. April 1892. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
+3 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 4
 und 5) durch LdsgB vom 27. April 2003.
-3 Eingefügt durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abs. 2 eingefügt und bisheriger Abs. 2 wird Abs. 3 durch LdsgB vom 24. April 2005.
+4 Eingefügt durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert durch LdsgB
+vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 11
 
 101.000
 
+3
+
+Weitere Wahlen nimmt er vor, soweit er nach Gesetz oder Verordnung zuständig
+ist.
 b) Standeskommission
 Art. 30 1
 1
@@ -571,39 +579,51 @@ Sie sorgt für beförderliche Erledigung der nach Massgabe der Gesetzgebung an s
 gerichteten Beschwerden bezüglich die Rechtspflege und die Tätigkeit der Ortsbehörden.
 9
 
+Sie schliesst Programmvereinbarungen mit dem Bund ab. Übersteigen die mit einer
+Programmvereinbarung einzugehenden finanziellen Verpflichtungen die Beträge
+von Art. 7ter der Kantonsverfassung oder macht der Abschluss einer Vereinbarung
+Verfassungs-, Gesetzes- oder Verordnungsänderungen notwendig, ist diese dem
+Grossen Rat bzw. der Landsgemeinde vorzulegen. Der Grosse Rat ist in diesen
+Fällen in die Verhandlungen miteinzubeziehen.
+10
+
 In die Standeskommission und die Gerichte können nicht zugleich Einsitz nehmen:
-– Zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft
+Zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft
 leben oder eine faktische Lebensgemeinschaft führen. Die Auflösung der Ehe
 bzw. der eingetragenen Partnerschaft hebt den Ausschliessungsgrund nicht
 auf;
 – Verwandte in gerader Linie oder bis zum zweiten Grade in der Seitenlinie;
-– Verschwägerte in gerader Linie.
-10
+–
+
+1 Ergänzt (Abs. 8) durch LdsgB vom 24. April 1949. Abgeändert (Abs. 9) durch LdsgB vom 26. April
+1992. Ergänzt (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert
+(Abs. 8) durch LdsgB vom 30. April 1995 (Inkrafttreten: 1. Januar 1997). Abgeändert (Abs. 1, 3 und 7
+- 10) durch LdsgB vom 27. April 2003. Neue Fassung (Abs. 9) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 29. April 2007.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+101.000
+
+–
+
+12
+
+Verschwägerte in gerader Linie.
+
+11
 
 In wichtigeren Fällen können die regierenden oder sämtliche Hauptleute der Bezirke beigezogen werden.
-Art. 31 2
+Art. 31 1
 
 1
 
 Sie versammelt sich, so oft es der regierende Landammann oder drei Mitglieder der
 Behörde als nötig erachten.
-1 Ergänzt (Abs. 8) durch LdsgB vom 24. April 1949. Abgeändert (Abs. 9) durch LdsgB vom 26. April
-1992. Ergänzt (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert
-(Abs. 8) durch LdsgB vom 30. April 1995 (Inkrafttreten: 1. Januar 1997). Abgeändert (Abs. 1, 3 und 7
-- 10) durch LdsgB vom 27. April 2003. Neue Fassung (Abs. 9) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-2 Abgeändert (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-101.000
-
-12
-
 2
 
 Zur gültigen Beschlussfassung ist die Anwesenheit von vier Mitgliedern erforderlich.
 c) Der Landammann
-Art. 32 1
+Art. 32 2
 
 1
 
@@ -621,8 +641,8 @@ Ausführung der von der Standeskommission gefassten Beschlüsse.
 
 In Verhinderungsfällen wird er durch den stillstehenden Landammann vertreten.
 2. Bezirksbehörden
-a) Bezirksgemeinde 2
-Art. 33 3
+a) Bezirksgemeinde 3
+Art. 33 4
 
 1
 
@@ -634,6 +654,18 @@ Sie wählt alljährlich am ersten Sonntag im Mai den regierenden und den stillst
 
 Sie wählt ferner die Mitglieder des Bezirksgerichtes. Der äussere Landesteil wählt
 die sechs Mitglieder des Bezirksgerichtes Oberegg. Im inneren Landesteil wählen
+1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
+2 Ergänzt durch LdsgB vom 30. April 1972. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003.
+3 Titel abgeändert durch LdsgB vom 27. April 2003.
+4 Ergänzt durch LdsgB vom 24. April 1949 und 30. April 1972. Neue Fassung durch LdsgB vom 29.
+April 1979. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Ergänzt mit
+Abs. 7 durch LdsgB vom 30. April 1995. Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 3) durch LdsgB vom 24. April 2005. Eingefügt (Abs. 8) durch LdsgB vom 29. April 2007.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+13
+
+101.000
+
 die Bezirke auf 1'500 und auf einen Bruchteil von mehr als 750 Einwohnern ein Mitglied ins Bezirksgericht Appenzell. Jeder Bezirk hat das Anrecht auf mindestens
 zwei Richter.
 4
@@ -645,18 +677,6 @@ vor.
 
 In Bezirken mit Urnenabstimmung finden die vorstehenden Wahlen spätestens am
 dritten Sonntag im Mai statt.
-
-1 Ergänzt durch LdsgB vom 30. April 1972. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003.
-2 Titel abgeändert durch LdsgB vom 27. April 2003.
-3 Ergänzt durch LdsgB vom 24. April 1949 und 30. April 1972. Neue Fassung durch LdsgB vom 29.
-April 1979. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Ergänzt mit
-Abs. 7 durch LdsgB vom 30. April 1995. Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 3) durch LdsgB vom 24. April 2005.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-13
-
-101.000
-
 6
 
 Ausscheidende Mitglieder des Grossen Rates sind sobald als möglich zu ersetzen.
@@ -664,6 +684,10 @@ Das neu gewählte Mitglied tritt in die Amtsdauer des ausscheidenden Mitgliedes 
 7
 
 Den Bezirken steht es frei, für die Wahl der Bezirksräte (Art. 33 Abs. 2), der Mitglieder der Bezirksgerichte (Art. 33 Abs. 3) und der Vermittler sowie deren Stellvertreter (Art. 38) eine höchstens vierjährige Amtsdauer zu beschliessen.
+8
+
+Findet die Landsgemeinde am ersten Sonntag im Mai statt (Art. 19 Abs. 3 KV), wird
+die Bezirksgemeinde am zweiten Sonntag im Mai durchgeführt.
 Art. 34
 Sie fasst alle wichtigeren Beschlussesnahmen, die nach Massgabe dieser Verfassung im Interesse des Gemeindewesens liegen.
 Art. 35
@@ -681,18 +705,17 @@ Die Bezirksgemeinde kann die weiteren Zuständigkeiten im Rahmen eines Reglement
 Art. 37 2
 Hauptleute und Räte sorgen für die Ausführung der hoheitlichen Verfügungen, die
 Vollstreckung der durch die Bezirksgemeinde ergangenen Beschlüsse sowie die
-Vorberatung der von der Behörde selbst oder von einzelnen an die Bezirksgemeinde zu bringenden Vorlagen.
-
 1 Ergänzt durch LdsgB vom 30. April 1972. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 2 Aufgehoben durch LdsgB vom 30. April 1995 (Ziff. 1; Inkrafttreten: 1. Januar 1997) und 29. April 2001
 (Ziff. 2). Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 101.000
 
 14
 
+Vorberatung der von der Behörde selbst oder von einzelnen an die Bezirksgemeinde zu bringenden Vorlagen.
 VI. Abschnitt
 
 Richterliche Behörden
@@ -726,6 +749,18 @@ Art. 43 5
 
 Die Verhandlungen der Gerichte und die Urteilseröffnung sind öffentlich, soweit die
 Gesetzgebung nichts anderes bestimmt.
+
+1 Ergänzt durch LdsgB vom 24. April 1949.
+2 Ergänzt durch LdsgB vom 24. April 1949. Abgeändert durch LdsgB vom 24. April 2005.
+3 Ergänzt durch LdsgB vom 24. April 1949. Abgeändert durch LdsgB vom 26. April 1998.
+4 Ergänzt durch LdsgB vom 24. April 1949. Aufgehoben durch LdsgB vom 26. April 1998.
+5 Ergänzt durch LdsgB vom 29. April 1949. Abgeändert (Abs. 1) durch LdsgB vom 27. April 1986.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+15
+
+101.000
+
 2
 
 Die Beschlussfähigkeit der Gerichte wird durch die Gesetzgebung geregelt.
@@ -733,17 +768,6 @@ Die Beschlussfähigkeit der Gerichte wird durch die Gesetzgebung geregelt.
 3
 
 Die Protokollführung und der Kanzleidienst bei den Gerichten wird durch die Gesetzgebung geregelt.
-1 Ergänzt durch LdsgB vom 24. April 1949.
-2 Ergänzt durch LdsgB vom 24. April 1949. Abgeändert durch LdsgB vom 24. April 2005.
-3 Ergänzt durch LdsgB vom 24. April 1949. Abgeändert durch LdsgB vom 26. April 1998.
-4 Ergänzt durch LdsgB vom 24. April 1949. Aufgehoben durch LdsgB vom 26. April 1998.
-5 Ergänzt durch LdsgB vom 29. April 1949. Abgeändert (Abs. 1) durch LdsgB vom 27. April 1986.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-15
-
-101.000
-
 Art. 44 1
 1
 
@@ -777,13 +801,24 @@ Sie versammeln sich ordentlicherweise einmal im Jahr; ausserordentlicherweise
 auf Einberufung ihrer Kirchen- und Schulräte hin.
 3
 
-Sie wählen die Kirchen- und Schulräte. Die definitive Wahl der weltlichen Lehrkräfte
-erfolgt durch die Schulgemeinde, sofern sie diese Befugnis nicht an den Schulrat
-delegiert hat. Für die provisorische Wahl der weltlichen Lehrkräfte ist der Schulrat
-zuständig.
+Sie wählen die Kirchen- und Schulräte.
+
 4
 
 Die Kirchen- und Schulräte bestehen aus fünf bis neun Mitgliedern.
+
+1 Ergänzt durch LdsgB vom 29. April 1949. Neue Fassung (Abs. 2) durch LdsgB vom 24. April 1994
+(Inkrafttreten: 30. April 1995).
+2 Ergänzt durch LdsgB vom 29. April 1949. Neue Fassung (Abs. 2) durch LdsgB vom 24. April 1994
+(Inkrafttreten: 30. April 1995).
+3 Ergänzt durch LdsgB vom 30. April 1967 (Abs. 3). Abgeändert durch LdsgB vom 29. April 1979. Aufgehoben (Abs. 4, zweiter Teilsatz) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 3) durch
+LdsgB vom 29. April 2007.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+101.000
+
+16
 
 5
 
@@ -791,18 +826,6 @@ Die Kirchgemeinden nehmen einen Jahresbericht über die Rechnungsführung ihrer
 Verwaltungen entgegen. Sie bestimmen ohne Angriff der Fonds über die Deckung
 der Ausgaben, welche aus den Einnahmen nicht bestritten werden können, ebenso
 über die Vornahme von wichtigeren Bauten.
-1 Ergänzt durch LdsgB vom 29. April 1949. Neue Fassung (Abs. 2) durch LdsgB vom 24. April 1994
-(Inkrafttreten: 30. April 1995).
-2 Ergänzt durch LdsgB vom 29. April 1949. Neue Fassung (Abs. 2) durch LdsgB vom 24. April 1994
-(Inkrafttreten: 30. April 1995).
-3 Ergänzt durch LdsgB vom 30. April 1967 (Abs. 3). Abgeändert durch LdsgB vom 29. April 1979. Aufgehoben (Abs. 4, zweiter Teilsatz) durch LdsgB vom 27. April 2003.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-101.000
-
-16
-
 6
 
 Durch ein Konkordat mit einem andern Stand kann bestimmt werden, dass Einwohner dieses Standes, die sich zur römisch-katholischen Religion bekennen, innerrhodischen Kirchgemeinden mit allen Rechten und Pflichten angehören.
@@ -835,30 +858,28 @@ angemessen verlängert werden.
 
 Total- und Teilrevisionen der Verfassung sind vom Grossen Rat in zwei Lesungen
 zu behandeln.
-Übergangsbestimmungen
-Art. 1 3
-1
-
-Vorliegende Verfassung tritt an der ordentlichen Landsgemeinde 1873, Sonntags,
-den 27. April, in Kraft.
 
 1 Abgeändert durch LdsgB vom 27. April 2003 und 25. April 2004.
 2 Abgeändert durch LdsgB vom 25. April 1982.
-3 Abgeändert (Abs. 3) durch LdsgB vom 25. April 1993. Aufgehoben (Abs. 2 und 4) durch LdsgB vom
-27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 17
 
 101.000
 
+Übergangsbestimmungen
+Art. 1 1
+1
+
+Vorliegende Verfassung tritt an der ordentlichen Landsgemeinde 1873, Sonntags,
+den 27. April, in Kraft.
 2
 
 Alle kantonalen Gesetze, Verordnungen und weiteren Erlasse mit rechtssetzendem
 allgemeinverbindlichem Inhalt sind in die Gesetzessammlung aufzunehmen. Sie
 gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.
-Art. 2 1
-Art. 3 2
+Art. 2 2
+Art. 3 3
 1
 
 Für ausscheidende Mitglieder der Bezirksgerichte findet keine Ersatzwahl statt, bis
@@ -872,5 +893,7 @@ Konstituierung.
 
 Die Standeskommission hebt diesen Artikel nach dessen Vollzug auf.
 
-1 Aufgehoben durch LdsgB vom 27. April 2003.
-2 Angefügt durch LdsgB vom 24. April 2005.
+1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 1993. Aufgehoben (Abs. 2 und 4) durch LdsgB vom
+27. April 2003.
+2 Aufgehoben durch LdsgB vom 27. April 2003.
+3 Angefügt durch LdsgB vom 24. April 2005.
