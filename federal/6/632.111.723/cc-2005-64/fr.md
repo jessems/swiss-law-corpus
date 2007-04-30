@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/64"
 title: "Ordonnance du 22 décembre 2004 réglant les contributions à l'exportation de produits agricoles transformés (Ordonnance sur les contributions à l'exportation)"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20060401-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de produits agricoles transformés
 632.111.723
 
 (Ordonnance sur les contributions à l’exportation)
-du 22 décembre 2004 (Etat le 21 mars 2006)
+du 22 décembre 2004 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse
 vu les art. 3 et 10 de la loi fédérale du 13 décembre 1974 sur l’importation et
@@ -319,9 +319,9 @@ Octroi des contributions
 1 Les contributions sont versées par la Direction générale des douanes, sur demande,
 
 au fabricant des produits transformés qui sont exportés.
-2 La date d’acceptation du document d’exportation par le bureau de douane déter-
+2 La date d’acceptation de la déclaration d’exportation par le bureau de douane
 
-mine le taux de contribution applicable.
+détermine le taux de contribution applicable.6
 3 Aucune contribution n’est versée pour les demandes portant sur une contribution
 
 totale à l’exportation inférieure à 300 francs.
@@ -340,11 +340,11 @@ membres de l’UE et celle allouée pour les exportations vers des pays tiers.
 contributions dans un délai de six mois à compter de l’exportation de Suisse. Ils
 doivent prouver d’une manière appropriée que les marchandises sont parvenues dans
 un pays tiers.
-Art. 12
+Art. 127
 
-Document d’exportation
+Déclaration d’exportation
 
-Le numéro du certificat de préfixation doit être mentionné dans le document
+Le numéro du certificat de préfixation doit être mentionné dans la déclaration
 d’exportation.
 Art. 13
 
@@ -357,6 +357,13 @@ d’autres formes.
 2 Le requérant doit présenter, avec la demande, les documents d’exportation et une
 
 récapitulation des envois exportés.
+6
+7
+
+Nouvelle teneur selon le ch. 16 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 16 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 5
 
@@ -446,15 +453,15 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 octobre 1995 réglant les contributions à l’exportation de produits agricoles transformés6 est abrogée.
+L’ordonnance du 18 octobre 1995 réglant les contributions à l’exportation de produits agricoles transformés8 est abrogée.
 Art. 22
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er février 2005.7
+La présente ordonnance entre en vigueur le 1er février 2005.9
 
-6
-7
+8
+9
 
 [RO 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579]
 L’arrêté de mise en vigueur fait l’objet d’une décision présidentielle le 26 janv. 2005.
