@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Ordonnance du 7 décembre 1998 sur la fixation de droits de douane et sur l'importation de céréales, de matières fourragères, de paille et de marchandises dont les déchets de transformation servent à l'alimentation des animaux (Ordonnance sur l'importation de céréales et de matières fourragères)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,43 +18,34 @@ de céréales, de matières fourragères, de paille
 et de marchandises dont les déchets de transformation
 servent à l’alimentation des animaux
 (Ordonnance sur l’importation de céréales et de matières fourragères)1
-du 7 décembre 1998 (Etat le 2 août 2006)
+du 7 décembre 1998 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
-vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)2,
-vu l’art. 18, al. 2, de la loi fédérale 1er octobre 1925 sur les douanes3,
+vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture2,3
 arrête:
 Art. 1
 
 Fixation des droits de douane
 
-1 L’office fédéral de l’agriculture (office) calcule les droits de douane applicables
+1 L’Office fédéral de l’agriculture (office) calcule comme suit les droits de douane
 
-aux produits figurant dans l’annexe comme suit:
-a.
-
-pour les marchandises avec prix-seuils, est déterminante la différence entre
-le prix-seuil ou la valeur indicative d’importation et le prix de la marchandise, non dédouanée, franco frontière suisse, majoré de la contribution au
-fond de garantie;
-
+applicables aux produits figurant dans l’annexe:4
+a.5 pour les marchandises avec prix-seuils, est déterminante la différence entre
+le prix-seuil ou la valeur indicative d’importation et le prix de la marchandise, non taxée, franco frontière suisse, ainsi que la contribution au fonds de
+garantie;
 b.
 
 pour les marchandises dont les déchets de transformation servent à l’alimentation des animaux, les droits de douane selon la let. a sont proportionnels
 (en pour-cent) à la part de déchets de transformation servant à l’alimentation
 des animaux.
 
-2 Simultanément à l’adaptation des droits de douane selon l’al. 1, le Département
+2 Simultanément à l’adaptation des taux des droits de douane visés à l’al. 1, la Direc-
 
-fédéral des finances fixe les droits de revers.
+tion générale des douanes adapte les taux des droits de douane visés à l’art. 14, al. 3,
+de la loi du 18 mars 2005 sur les douanes6.7
 3 Le Département fédéral de l’économie (DFE) peut fixer des valeurs de rendement
-
 pour les produits agricoles oléagineux et les produits transformés qui en sont issus
-en fonction de leur composition.4
-4 Le DFE peut prévoir que les droits de douane perçus sur les aliments composés
-
-pour animaux des numéros du tarif5 2309.9011, 2309.9081, 2309.9082 et 2309.9089
-seront fixés selon des recettes standard. Il peut prévoir qu’un supplément de 4 francs
-par 100 kg au plus en ce qui concerne les aliments composés pour animaux et de
+en fonction de leur composition.8
 
 RO 1998 3211
 1
@@ -63,11 +54,21 @@ le 1er juillet 2001 (RO 2001 326).
 2
 RS 910.1
 3
-RS 631.0
+Nouvelle teneur selon le ch. 52 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 4
-Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2521).
+Nouvelle teneur selon le ch. 52 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 5
-RS 632.10 annexe
+Nouvelle teneur selon le ch. 52 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+6
+RS 631.0
+7
+Nouvelle teneur selon le ch. 52 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+8
+Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2521).
 
 1
 
@@ -75,13 +76,18 @@ RS 632.10 annexe
 
 Agriculture
 
+4 Le DFE peut prévoir que les droits de douane perçus sur les aliments composés
+
+pour animaux des numéros du tarif9 2309.9011, 2309.9081, 2309.9082 et 2309.9089
+seront fixés selon des recettes standard. Il peut prévoir qu’un supplément de 4 francs
+par 100 kg au plus en ce qui concerne les aliments composés pour animaux et de
 8 francs par 100 kg au plus en ce qui concerne le lait pour les veaux du numéro du
-tarif 2309.9081 sera appliqué aux droits de douane ainsi calculés.6
+tarif 2309.9081 sera appliqué aux droits de douane ainsi calculés.10
 5
 
 Une fois fixé, un supplément pour aliments composés ne peut pas être augmenté.
 Le supplément pour aliments composés peut être prélevé jusqu’au 31 décembre
-2011.7
+2011.11
 
 Art. 2
 
@@ -113,24 +119,23 @@ d.
 offrent la garantie qu’ils fabriquent, avec un rendement usuel, des produits
 convenant à l’alimentation de l’homme;
 
-e.8 s’engagent à payer ultérieurement la différence des droits de douane dans la
+e.12 s’engagent à payer ultérieurement la différence des droits de douane dans la
 mesure où les valeurs de rendement ne sont pas atteintes; et
-f.9
-
-s’engagent à utiliser pour l’alimentation humaine au moins 15 % de l’avoine
+f.13 s’engagent à utiliser pour l’alimentation humaine au moins 15 % de l’avoine
 et de l’orge comestibles et au moins 45 % du maïs comestible.
-
 3 L’office se prononce par voie de décision sur les requêtes concernant le droit
 
 d’importer.
 
-6
-7
-8
 9
+10
+11
+12
+13
 
 2
 
+RS 632.10 annexe
 Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2521).
 Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2521).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
@@ -140,7 +145,7 @@ Introduite par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv.
 
 Importation de semences de céréales et de matières fourragères
 
-Art. 2a10
+Art. 2a14
 
 916.112.211
 
@@ -149,8 +154,8 @@ Contingent tarifaire de blé dur
 1 La répartition du contingent tarifaire no 26 (blé dur) n’est pas réglementée.
 2 Seules ont le droit d’importer du blé dur au taux du contingent, les personnes
 morales et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur
-l’approvisionnement du pays11, disposent d’un permis général d’importation délivré
-par la réservesuisse.12
+l’approvisionnement du pays15, disposent d’un permis général d’importation délivré
+par la réservesuisse.16
 3 Le blé dur importé au taux du contingent doit servir à fabriquer en moyenne, au
 
 cours d’un trimestre civil, au moins 64 % de produits de la mouture. Ces derniers
@@ -161,7 +166,7 @@ confection de pâtes alimentaires.
 4 Les importateurs et tous les preneurs ne sont autorisés à livrer du blé dur importé
 
 au taux du contingent qu’à des personnes qui se sont engagées envers l’Administration fédérale des douanes à respecter les exigences de l’al. 3.
-Art. 2b13
+Art. 2b17
 
 Contingent tarifaire de blé panifiable
 
@@ -170,35 +175,28 @@ Contingent tarifaire de blé panifiable
 attribuées dans l’ordre de réception des déclarations d’importation.
 2 A droit à une part de contingent tarifaire quiconque est titulaire d’un permis géné-
 
-ral d’importer délivré par réserve suisse, conformément à l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement du pays14.
+ral d’importer délivré par réserve suisse, conformément à l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement du pays18.
 3 L’office peut libérer par voie d’ordonnance le contingent tarifaire en plusieurs
 tranches, échelonnées dans le temps. Il consulte au préalable les milieux concernés.
 
-Art. 3
+Art. 319
+Art. 4
 
-Régime douanier préférentiel
+Paiement ultérieur de droits de douane
 
-1 Les marchandises figurant dans l’annexe peuvent être importées en franchise si
+1 Les marchandises figurant dans l’annexe 1 de l’ordonnance du 7 décembre 1998
 
-elles sont destinées à l’alimentation:
-
-10
-11
-12
-13
+sur les importations agricoles20 qui ne sont pas déclarées comme étant destinées à
+l’alimentation des animaux lors du placement sous régime douanier peuvent être
+utilisées pour l’affouragement de ces derniers, en moyenne d’une année civile, à
+raison de 10 kg au maximum par tranche entière de 100 kg brut de marchandise;
 14
-
-a.
-
-d’animaux détenus dans des jardins zoologiques ou des cirques;
-
-b.
-
-d’animaux utilisés à des fins scientifiques ou techniques;
-
-c.
-
-d’animaux vivant en liberté (y compris les oiseaux);
+15
+16
+17
+18
+19
+20
 
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
 (RO 2001 326).
@@ -208,78 +206,43 @@ matière d’approvisionnement économique du pays (RS 531.12).
 Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon le
 ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 3531).
 RS 531
+Abrogé par le ch. 52 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+avec effet au 1er mai 2007 (RS 631.01).
+RS 916.01
 
 3
 
 916.112.211
-d.
 
 Agriculture
 
-de poissons, de chiens, de chats; d’autres animaux détenus dans des appartements, des locaux annexes, des enclos, etc., non destinés à la production
-d’aliments. Font exception: les animaux des espèces chevaline, bovine, porcine, ovine et caprine, ainsi que les lapins et des volailles domestiques.
-
-2 Les marchandises figurant dans l’annexe, dont la teneur énergétique établie par la
-
-Station fédérale de recherches en production animale est inférieure à 0,5 % des
-besoins alimentaires quotidiens d’un animal, ne sont pas assujetties à des droits de
-douane.
-Art. 4
-
-Paiement ultérieur de droits de douane
-
-1 Les marchandises figurant dans l’annexe 1 de l’ordonnance générale du 7 décem-
-
-bre 1998 sur l’importation de produits agricoles15 qui ne sont pas déclarées comme
-étant destinées à l’alimentation des animaux lors du dédouanement peuvent être utilisées pour l’affouragement de ces derniers, en moyenne d’une année civile, à raison
-de 10 kg au maximum pour 100 kg brut de marchandise; sont exclus, les produits
-transformés pour lesquels le DFE a fixé des valeurs de rendement. Si la quantité
-maximale est dépassée, les droits de douane prévus doivent être payés sur la différence.
+sont exclus les produits transformés pour lesquels le DFE a fixé des valeurs de
+rendement. Si la quantité maximale est dépassée, les droits de douane prévus doivent
+être payés sur la différence.21
 1bis L’entreprise qui ne respecte pas les rendements prévus à l’art. 2, al. 2, let. f et à
 
 l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur le rendement minimal
 au taux hors contingent applicable au moment de la naissance de l’obligation de
 payer la somme due à titre de droits de douane. Si ce moment ne peut être déterminé,
 on prélève alors les droits de douane les plus élevés applicables au cours du trimestre
-civil concerné.16
+civil concerné.22
 1ter L’entreprise qui ne respecte pas, pour des raisons qualitatives, les rendements
 
 prévus à l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur la différence
-par rapport au rendement minimal, numéro de tarif 1101.005917, au taux applicable
+par rapport au rendement minimal, numéro de tarif 1101.005923, au taux applicable
 au moment de la naissance de l’obligation de payer la somme due à titre de droits de
 douane. Si ce moment ne peut être déterminé, on prélève alors les droits de douane
-les plus élevés applicables au cours du trimestre civil concerné.18
+les plus élevés applicables au cours du trimestre civil concerné.24
 2 L’Administration fédérale des douanes décide du paiement ultérieur sur la base des
 
 avis des entreprises de transformation ou des contrôles qu’elle y a effectués.
-Art. 5
+Art. 525
 
-Réserve pour paiement ultérieur
+Paiement subséquent de la dette douanière
 
-Si une moins-value résulte de la transformation, on réduit alors le paiement ultérieur
-de droits de douane proportionnellement à la moins-value de l’aliment pour animaux.
-15
-16
-17
-
-18
-
-4
-
-RS 916.01
-Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon
-le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4060).
-Nouveau numéro selon le ch. 6 de l’annexe à l’O du 1er mars 2006 modifiant les annexes
-de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression
-de la dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
-(RO 2001 326).
-
-Importation de semences de céréales et de matières fourragères
-
+Si une moins-value résulte de la transformation, on réduit alors le paiement subséquent de la dette douanière proportionnellement à la moins-value de l’aliment pour
+animaux.
 Art. 6
-
-916.112.211
 
 Exécution
 
@@ -288,15 +251,43 @@ Exécution
 n’en dispose pas autrement.
 2 L’exécution de l’ordonnance du DFE du 7 décembre 1998 sur le régime douanier
 
-préférentiel accordé aux aliments pour animaux et aux oléagineux19 incombe à
+préférentiel accordé aux aliments pour animaux et aux oléagineux26 incombe à
 l’Administration fédérale des douanes.
+
+21
+22
+23
+
+24
+25
+26
+
+4
+
+Nouvelle teneur selon le ch. 52 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon
+le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4060).
+Nouveau numéro selon le ch. 6 de l’annexe à l’O du 1er mars 2006 modifiant les annexes
+de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression
+de la dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
+Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
+(RO 2001 326).
+Nouvelle teneur selon le ch. 52 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+RS 916.112.231
+
+Importation de semences de céréales et de matières fourragères
+
 Art. 7
+
+916.112.211
 
 Disposition transitoire
 
 En ce qui concerne les marchandises dédouanées, entreposées comme réserves obligatoires avant le 1er juillet 1995, les suppléments de prix non acquittés doivent l’être
 au moment de la réduction. Le montant est calculé selon les droits de douane applicables à la date de la réduction.
-Art. 7a20
+Art. 7a27
 
 Disposition transitoire de la modification du 10 janvier 2001
 
@@ -308,10 +299,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-19
-20
+27
 
-RS 916.112.231
 Introduit par le ch. I de l’O du 15 juin 2001 (RO 2001 1658).
 
 5
@@ -320,7 +309,7 @@ Introduit par le ch. I de l’O du 15 juin 2001 (RO 2001 1658).
 
 Agriculture
 
-Annexe21
+Annexe28
 (art. 1, al. 1, 3, al. 1 et 2)
 
 Produits relevant de l’ordonnance
@@ -377,7 +366,7 @@ Légumes à cosse, écossés, même décortiqués ou cassés:
 2013
 2091
 2092
-21
+28
 
 6
 

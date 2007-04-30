@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Verordnung vom 7. Dezember 1998 über die Festlegung von Zollansätzen und die Einfuhr von Getreide, Futtermitteln, Stroh und Waren, bei deren Verarbeitung Futtermittel anfallen (Einfuhrverordnung Getreide und Futtermittel)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,10 @@ Verordnung
 die Einfuhr von Getreide, Futtermitteln, Stroh und
 Waren, bei deren Verarbeitung Futtermittel anfallen
 (Einfuhrverordnung Getreide und Futtermittel)1
-vom 7. Dezember 1998 (Stand am 2. August 2006)
+vom 7. Dezember 1998 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19982
-und auf Artikel 18 Absatz 2 des Zollgesetzes vom 1. Oktober 19253
+gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19982,3
 verordnet:
 Art. 1
 
@@ -30,29 +29,20 @@ Festlegung der Zollansätze
 1 Das Bundesamt für Landwirtschaft (Bundesamt) berechnet die Zollansätze für die
 
 im Anhang aufgeführten Erzeugnisse wie folgt:
-a.
-
-Für Waren mit Schwellenpreisen ist die Differenz zwischen dem Schwellenpreis oder dem Importrichtwert und dem Warenpreis franko Schweizergrenze unverzollt sowie dem Garantiefondsbeitrag massgebend.
-
+a.4 Für Waren mit Schwellenpreisen ist die Differenz zwischen dem Schwellenpreis oder dem Importrichtwert und dem Warenpreis franko Schweizergrenze unverzollt sowie dem Garantiefondsbeitrag massgebend.
 b.
 
 Für Waren, bei deren Verarbeitung Futtermittel anfallen, ist der Zollansatz
 von Buchstabe a mit dem bei der Verarbeitung anfallenden Futtermittelanteil
 (in Prozent) zu multiplizieren.
 
-2 Gleichzeitig mit der Anpassung der Zollansätze nach Absatz 1 setzt das Eidgenös-
+2 Die Oberzolldirektion passt gleichzeitig mit der Anpassung der Zollansätze nach
 
-sische Finanzdepartement die entsprechenden Revers-Zollansätze fest.
+Absatz 1 die Zollansätze nach Artikel 14 Absatz 3 des Zollgesetzes vom 18. März
+20055 an.6
 3 Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann für ölhaltige land-
 
-wirtschaftliche Erzeugnisse und Verarbeitungsprodukte aufgrund deren Zusammensetzung Ausbeuteziffern festlegen.4
-4 Das
-
-EVD kann für Mischfutter der Tarifnummern5 2309.9011, 2309.9081,
-2309.9082 und 2309.9089 vorsehen, dass die Zollansätze aufgrund von Standardrezepturen bestimmt werden. Es kann vorsehen, dass die so berechneten Zollansätze
-um einen Zuschlag von maximal 4 Franken je 100 kg für Mischfutter und von
-maximal 8 Franken je 100 kg für Kälbermilch der Tarifnummer 2309.9081 erhöht
-werden.6
+wirtschaftliche Erzeugnisse und Verarbeitungsprodukte aufgrund deren Zusammensetzung Ausbeuteziffern festlegen.7
 
 AS 1998 3211
 1
@@ -60,12 +50,17 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001 (AS 
 2
 SR 910.1
 3
-SR 631.0
+Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 4
-Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2521).
+Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 5
-SR 632.10 Anhang
+SR 631.0
 6
+Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+7
 Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2521).
 
 1
@@ -74,9 +69,17 @@ Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2521).
 
 Landwirtschaft
 
+4 Das
+
+EVD kann für Mischfutter der Tarifnummern8 2309.9011, 2309.9081,
+2309.9082 und 2309.9089 vorsehen, dass die Zollansätze aufgrund von Standardrezepturen bestimmt werden. Es kann vorsehen, dass die so berechneten Zollansätze
+um einen Zuschlag von maximal 4 Franken je 100 kg für Mischfutter und von
+maximal 8 Franken je 100 kg für Kälbermilch der Tarifnummer 2309.9081 erhöht
+werden.9
+
 5 Ein einmal festgelegter Zuschlag für Mischfutter kann nicht erhöht werden. Der
 
-Zuschlag für Mischfutter kann bis zum 31. Dezember 2011 erhoben werden.7
+Zuschlag für Mischfutter kann bis zum 31. Dezember 2011 erhoben werden.10
 Art. 2
 
 Einfuhr von Grobgetreide zur menschlichen Ernährung
@@ -105,41 +108,33 @@ d.
 
 Gewähr dafür bieten, dass bei üblicher Ausbeute Produkte hergestellt werden, die sich zur menschlichen Ernährung eignen;
 
-e.8 sich verpflichten, die Zolldifferenz nachzuzahlen, sofern die festgelegten
+e.11 sich verpflichten, die Zolldifferenz nachzuzahlen, sofern die festgelegten
 Ausbeuteziffern nicht erreicht werden; und
-f.9
-
-sich verpflichten, bei Speisehafer und Speisegerste mindestens 15 Prozent
+f.12 sich verpflichten, bei Speisehafer und Speisegerste mindestens 15 Prozent
 und bei Essmais mindestens 45 Prozent für die menschliche Ernährung zu
 verwenden.
-
 3 Das Bundesamt entscheidet mittels Verfügung über das Gesuch um die Berechti-
 
 gung.
-Art. 2a10
+Art. 2a13
 
 Zollkontingent Hartweizen
 
 1 Beim Zollkontingent Nr. 26 (Hartweizen) wird auf eine Regelung zur Verteilung
 
 verzichtet.
-2 Zur Einfuhr von Hartweizen zum Zollkontingentsansatz ist berechtigt, wer über
 
-eine Generaleinfuhrbewilligung der réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198211 verfügt.12
-3 Aus dem zum Zollkontingentsansatz eingeführten Hartweizen müssen im Durch-
-
-schnitt eines Kalenderquartals mindestens zu 64 Prozent Mahlprodukte hergestellt
-werden. Die Mahlprodukte müssen als Kochgriess zur menschlichen Ernährung oder
-als Dunst zur Herstellung von Teigwaren verwendet werden; der Dunst muss im
-7
 8
 9
 10
 11
 12
+13
 
 2
 
+SR 632.10 Anhang
+Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2521).
 Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2521).
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4060).
@@ -147,19 +142,25 @@ Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4060).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001
 (AS 2001 326).
-SR 531
-Fassung gemäss Anhang Ziff. 11 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
 916.112.211
 
+2 Zur Einfuhr von Hartweizen zum Zollkontingentsansatz ist berechtigt, wer über
+
+eine Generaleinfuhrbewilligung der réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198214 verfügt.15
+3 Aus dem zum Zollkontingentsansatz eingeführten Hartweizen müssen im Durch-
+
+schnitt eines Kalenderquartals mindestens zu 64 Prozent Mahlprodukte hergestellt
+werden. Die Mahlprodukte müssen als Kochgriess zur menschlichen Ernährung oder
+als Dunst zur Herstellung von Teigwaren verwendet werden; der Dunst muss im
 Durchschnitt eines Kalenderquartals zu mindestens 96 Prozent zur Teigwarenherstellung verwendet werden.
 4 Die Importeure und alle Abnehmer dürfen zum Zollkontingentsansatz eingeführten
 
 Hartweizen nur an Personen weiter liefern, die sich gegenüber der Zollverwaltung
 zur Einhaltung der Anforderungen nach Absatz 3 verpflichtet haben.
-Art. 2b13
+Art. 2b16
 
 Zollkontingent Brotgetreide
 
@@ -169,57 +170,41 @@ am Zollkontingent Brotgetreide (Zollkontingent Nr. 27)
 werden in der Reihenfolge der Annahme der Einfuhrdeklarationen zugeteilt.
 2 Zollkontingentanteilsberechtigt ist, wer über eine Generaleinfuhrbewilligung der
 
-réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198214
+réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198217
 verfügt.
 3 Das Bundesamt kann das Zollkontingent durch Verordnung in mehreren Tranchen
 
 zeitlich gestaffelt freigeben. Es hört die interessierten Kreise vorgängig an.
-Art. 3
-
-Zollbegünstigung
-
-1 Die im Anhang aufgeführten Waren können zollfrei eingeführt werden, wenn sie
-
-an die folgenden Tiere verfüttert werden:
-a.
-
-Tiere, die in zoologischen Gärten oder Zirkussen gehalten werden;
-
-b.
-
-Tiere, die wissenschaftlichen oder technischen Zwecken dienen;
-
-c.
-
-Tiere in freier Wildbahn (einschliesslich Vögel);
-
-d.
-
-Fische, Hunde, Katzen und andere Tiere, die in Wohnungen, Nebenräumen,
-Gehegen usw. nicht zum Zwecke der Nahrungsmittelproduktion gehalten
-werden. Von dieser Zollbefreiung sind die Tiere der Pferde-, Rindvieh-,
-Schweine-, Schaf- und Ziegengattung sowie die Kaninchen und das Hausgeflügel ausgeschlossen.
-
-2 Für die im Anhang aufgeführten Waren werden keine Zölle erhoben, wenn die
-
-Analyse durch die Eidgenössische Forschungsanstalt für landwirtschaftliche Nutztiere einen energetischen Gehalt von weniger als 0,5 Prozent des täglichen Futterbedarfes eines Tieres ergibt.
+Art. 318
 Art. 4
 
 Zollnachzahlung
 
-1 Werden die im Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 199815
+1 Werden die im Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 199819
 
-aufgeführten Waren bei der Verzollung nicht zu Futterzwecken deklariert, so dürfen
-im Durchschnitt eines Kalenderjahres je ganze 100 kg brutto Importware maximal
-10 kg zu Futterzwecken verwendet werden; hiervon sind diejenigen Verarbeitungsprodukte ausgenommen, für die das EVD Ausbeuteziffern festgelegt hat. Wird die
-13
+aufgeführten Waren bei der Veranlagung nicht zu Futterzwecken angemeldet, so
+dürfen im Durchschnitt eines Kalenderjahres je ganze 100 kg brutto Importware
+maximal 10 kg zu Futterzwecken verwendet werden; hiervon sind diejenigen Verarbeitungsprodukte ausgenommen, für die das EVD Ausbeuteziffern festgelegt hat.
+Wird die maximale Menge überschritten, so ist auf der Differenzmenge der massgebende Zoll nachzuzahlen.20
+
 14
 15
+16
+17
+18
+19
+20
 
+SR 531
+Fassung gemäss Anhang Ziff. 11 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 326). Fassung gemäss Ziff. I
 der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3531).
 SR 531
+Aufgehoben durch Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, mit Wirkung
+seit 1. Mai 2007 (SR 631.01).
 SR 916.01
+Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 3
 
@@ -227,24 +212,22 @@ SR 916.01
 
 Landwirtschaft
 
-maximale Menge überschritten, so ist auf der Differenzmenge der massgebende Zoll
-nachzuzahlen.
 1bis Hält ein Verarbeitungsbetrieb die in Artikel 2 Absatz 2 Buchstabe f und in Artikel 2a Absatz 3 festgelegten Ausbeuten nicht ein, so ist der Zoll auf der Differenz
 zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig
 gewesenen Ausserkontingentszollansatz nachzuzahlen. Ist dieser Zeitpunkt nicht
-feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.16
+feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.21
 1ter Erreicht ein Verarbeitungsbetrieb die in Artikel 2a Absatz 3 festgelegten Ausbeuten aus qualitativen Gründen nicht, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen
-Zollansatz der Tarif-Nr. 1101.005917 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.18
+Zollansatz der Tarif-Nr. 1101.005922 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.23
 2 Die Eidgenössische Zollverwaltung entscheidet über die Nachzahlung auf Grund
 
 der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen
 in den Verarbeitungsbetrieben.
-Art. 5
+Art. 524
 
-Vorbehalt für Zollnachzahlung
+Nachträgliche Bezahlung der Zollschuld
 
-Entsteht bei der Verarbeitung ein Minderwert, so wird die Zollnachzahlungspflicht
-entsprechend dem Minderwert des Futtermittels reduziert.
+Entsteht bei der Verarbeitung ein Minderwert, so wird die nachträgliche Bezahlung
+der Zollschuld entsprechend dem Minderwert des Futtermittels reduziert.
 Art. 6
 
 Vollzug
@@ -254,7 +237,7 @@ Vollzug
 betraut sind.
 2 Die Eidgenössische Zollverwaltung vollzieht die Verordnung des EVD vom 7. De-
 
-zember 199819 über die Zollbegünstigung für Futtermittel und Ölsaaten.
+zember 199825 über die Zollbegünstigung für Futtermittel und Ölsaaten.
 Art. 7
 
 Übergangsbestimmung
@@ -263,11 +246,12 @@ Für verzollte Waren, die vor dem 1. Juli 1995 auf Pflichtlager gelegt wurden, s
 die nicht bezahlten Preiszuschläge im Zeitpunkt der Reduktion zu entrichten. Der
 Betrag entspricht dem im Zeitpunkt der Reduktion gültigen Zollansatz.
 
-16
-17
+21
+22
 
-18
-19
+23
+24
+25
 
 4
 
@@ -278,11 +262,13 @@ Anhänge zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfal
 der Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001
 (AS 2001 326).
+Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 SR 916.112.231
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
-Art. 7a20
+Art. 7a26
 
 916.112.211
 
@@ -296,7 +282,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-20
+26
 
 Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1658).
 
@@ -306,7 +292,7 @@ Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1658).
 
 Landwirtschaft
 
-Anhang21
+Anhang27
 (Art. 1 Abs. 1, Art. 3 Abs. 1 und 2)
 
 Unterstellte Waren
@@ -365,7 +351,7 @@ Trockene Hülsenfrüchte, ausgelöste, auch geschält oder zerkleinert:
 2013
 2091
 2092
-21
+27
 
 6
 
