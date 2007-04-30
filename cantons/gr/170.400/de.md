@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49934/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/49947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -16,9 +16,11 @@ gestützt auf Art. 31 und Art. 50 der Kantonsverfassung 2 ,
 nach Einsicht in die Botschaft der Regierung vom 7. März 2006 3 ,
 beschliesst:
 I.
-Art.
 
 Allgemeine Bestimmungen
+
+Art.
+
 1
 
 Personalpolitik
@@ -67,9 +69,8 @@ Subsidiäres und abweichendes Recht
 1 Kann diesem Gesetz oder seinen Ausführungserlassen keine Vorschrift entnommen werden, gelten ergänzend die
 
 Bestimmungen des Obligationenrechts.
-2 Zur befristeten Erprobung neuer Verwaltungsführungsmodelle kann die Regierung für einzelne Dienststellen von den
+2 ... 4
 
-Bestimmungen des Personalgesetzes abweichen.
 II.
 Art.
 
@@ -103,6 +104,7 @@ werden.
 3 Ist für die Ausübung einer bestimmten Tätigkeit eine Ausbildung erforderlich, kann die Probezeit bis zu deren Abschluss
 
 verlängert werden.
+
 4 Bei Arbeitsverhältnissen, die nicht auf Dauer ausgerichtet sind oder einen kleinen Arbeitsumfang aufweisen, können
 
 kürzere Probezeiten festgelegt werden.
@@ -172,7 +174,7 @@ Art.
 
 Folgen bei missbräuchlicher oder ungerechtfertigter Kündigung
 
-Bei missbräuchlicher oder ungerechtfertigter Kündigung im Sinne des Obligationenrechts 4 oder von Artikel 9 Absatz 2
+Bei missbräuchlicher oder ungerechtfertigter Kündigung im Sinne des Obligationenrechts 5 oder von Artikel 9 Absatz 2
 beträgt die Entschädigung maximal zwölf Monatslöhne.
 Art.
 
@@ -207,6 +209,7 @@ nicht zu Mehrkosten führen.
 4 Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahres ist nur in Ausnahmefällen möglich und sofern eine
 
 solche im besonderen Interesse des Kantons liegt.
+
 Art.
 
 16
@@ -312,6 +315,7 @@ Teuerungsausgleich
 1 Die Regierung gleicht die Teuerung jeweils Ende Jahr für das folgende Kalenderjahr aus. Der Stand des
 
 Landesindexes der Konsumentenpreise per Ende November ist dabei richtungsweisend. In Zeiten schwacher
+
 Wirtschaftslage und angespannter Kantonsfinanzen kann vom vollen Teuerungsausgleich abgewichen werden. Bei
 veränderten Verhältnissen kann die Regierung die nicht ausgeglichene Teuerung zu einem späteren Zeitpunkt ganz
 oder teilweise wieder in den Grundlohn einbauen.
@@ -417,7 +421,6 @@ einschliesslich der Funktionszulagen gemäss Artikel 26.
 3 Die Regierung kann den 13. Monatslohn kürzen, streichen oder sistieren, wenn die Leistungen ungenügend sind oder
 
 wenn das Verhalten nicht befriedigt.
-
 Art.
 
 26
@@ -524,9 +527,11 @@ c)
 Arbeitslokale und -einrichtungen in Privaträumen der Mitarbeitenden.
 
 4.
-Art.
 
 ENTLÖHNUNG WÄHREND DER VERHINDERUNG AN DER ARBEITSLEISTUNG, BERUFLICHE VORSORGE
+
+Art.
+
 35
 
 Lohnzahlung während Militär-, Zivil- und Zivilschutzdienst
@@ -577,7 +582,8 @@ Art.
 
 37
 
-Lohnzahlung während Berufs- und Nichtberufsunfalls
+Lohnzahlung während
+Berufs- und Nichtberufsunfalls
 
 1 Während nachgewiesener Arbeitsunfähigkeit zufolge Berufs- und Nichtberufsunfalls wird der volle Lohn bis zur
 
@@ -600,7 +606,8 @@ Art.
 
 38
 
-Lohnzahlung während der Schwangerschaft und nach der Niederkunft
+Lohnzahlung während der Schwangerschaft und nach der
+Niederkunft
 
 1 Während der Zeit, für die der Kanton eine Mutterschaftsentschädigung gemäss Bundesgesetz erhält, beträgt die
 
@@ -771,7 +778,8 @@ Art.
 
 50
 
-Geheimhaltungspflicht, Aktenedition, Zeugnis vor Gericht, Information der Medien
+Geheimhaltungspflicht, Aktenedition, Zeugnis vor Gericht,
+Information der Medien
 
 1 Die Mitarbeitenden sind gegenüber Dritten zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer
 
@@ -949,6 +957,7 @@ Art.
 2. Zusammensetzung und Wahl
 
 1 Die Personalkommission besteht aus elf Mitgliedern und zehn Stellvertretenden.
+
 2 Die Vorsteherin oder der Vorsteher des Finanzdepartements übt das Präsidium aus. Die Regierung wählt die übrigen
 
 Mitglieder, die Stellvertretenden und das Aktuariat.
@@ -1084,7 +1093,8 @@ Art.
 
 68
 
-Verfahren bei sofortigem Entscheid
+Verfahren bei sofortigem
+Entscheid
 
 Ist ein sofortiger Entscheid im öffentlichen Interesse notwendig, kann er vorläufig gefällt werden. Die Gewährung des
 rechtlichen Gehörs ist sobald wie möglich nachzuholen.
@@ -1168,7 +1178,6 @@ Franken
 2 In begründeten Fällen kann die Regierung die Entschädigungen gemäss Absatz 1 um höchstens 50 Prozent erhöhen
 
 oder Zwischenstufen einfügen. In besonderen Ausnahmesituationen kann die Regierung von diesen Ansätzen
-
 abweichen.
 3 Die Regierung kann diese Ansätze periodisch der Teuerung anpassen.
 
@@ -1183,56 +1192,74 @@ Art.
 Änderung bisherigen Rechts
 
 Mit In-Kraft-Treten dieses Gesetzes werden nachstehende Erlasse wie folgt geändert:
-1.
+1. Das Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch
+behinderte Menschen des Kantons Graubünden (Psychiatrie-Organisationsgesetz) vom 10. Juni 2001 (BR 500.900)
+Art.
 
-Das Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch
-behinderte Menschen des Kantons Graubünden (Psychiatrie-Organisationsgesetz) vom 10. Juni 2001 (BR
-500.900)
-Art. 12 Personal
+12
+
+Personal
 1. Im Allgemeinen
+
 Die Arbeitsverhältnisse sind öffentlich-rechtlich und richten sich nach dem Gesetz über das Arbeitsverhältnis der
 Mitarbeitenden des Kantons Graubünden (Personalgesetz, PG).
-Art. 12a 2. Anfechtbarkeit personalrechtlicher Entscheide
+Art.
+
+12a
+
+2. Anfechtbarkeit personalrechtlicher Entscheide
+
 1 Bei der Verwaltungskommission können mit Verwaltungsbeschwerde angefochten werden
 
 a)
 
-personalrechtliche Entscheide des Präsidiums der Verwaltungskommission und der Direktion;
+personalrechtliche Entscheide des Präsidiums der Verwal-
+
+tungskommission und der Direktion;
 
 b)
 
-personalrechtliche Entscheide, bei denen der Weiterzug an das Verwaltungsgericht zulässig ist.
+personalrechtliche Entscheide, bei denen der Weiterzug an
+
+das
+
+Verwaltungsgericht zulässig ist.
 
 2 Personalrechtliche Entscheide der oder des Vorsitzenden der Direktion, gegen welche ein Weiterzug an die
 
 Verwaltungskommission ausgeschlossen ist, sind an das Präsidium der Verwaltungskommission weiterziehbar.
 3 Personalrechtliche Entscheide der übrigen Mitarbeitenden, gegen welche ein Weiterzug an die
-
 Verwaltungskommission ausgeschlossen ist, sind erstinstanzlich bei der oder dem Vorsitzenden der Direktion und
 zweitinstanzlich beim Präsidium der Verwaltungskommission anfechtbar.
-2.
 
-Das Gesetz über den Finanzhaushalt des Kantons Graubünden (Finanzhaushaltsgesetz) vom 18. Juni 2004 (BR
+2. Das Gesetz über den Finanzhaushalt des Kantons Graubünden (Finanzhaushaltsgesetz) vom 18. Juni 2004 (BR
 710.100)
-Art. 20 Abs. 2 lit. h)
+Art.
+
+20 Abs. 2 lit. h)
+
 Für Kreditumlagerungen im Bereich der Personalaufwendungen der kantonalen Verwaltung sowie jeweils innerhalb
 der Sachaufwandkredite einer Dienststelle und der Ausbaukredite der einzelnen Strassenkategorien;
-
-3.
-
-Das Gesetz über die Unvereinbarkeit von Ämtern im Kanton Graubünden (Unvereinbarkeitsgesetz) vom 3. März
+3. Das Gesetz über die Unvereinbarkeit von Ämtern im Kanton Graubünden (Unvereinbarkeitsgesetz) vom 3. März
 1968 (BR 170.010)
-Art. 3
-Aufgehoben
-Art. 4
-Aufgehoben
+Art.
 
+3
+
+Aufgehoben
+Art.
+
+4
+
+Aufgehoben
 4.
 
 Das Gesetz über die Kantonale Pensionskasse Graubünden (PKG) vom 16. Juni 2005 (BR 170.450)
-Art. 30
-Aufgehoben
+Art.
 
+30
+
+Aufgehoben
 Art.
 
 72
@@ -1241,24 +1268,24 @@ Art.
 
 1 Dieses Gesetz gilt auch für hängige Verfahren. Soweit die Behörde oder Dienststelle mit einer Angelegenheit bereits
 
-befasst ist, bleibt ihre Zuständigkeit bestehen.
+befasst ist, bleibt ihre Zustän-digkeit bestehen.
 2 Für die Feststellung der individuellen Entlöhnung für das Jahr 2007 gelten die Bestimmungen der mit diesem Gesetz
 
 aufgehobenen Personalverordnung, insbesondere Artikel 14 Absätze 3 bis 5.
-3 Mitarbeitende, die vor dem In-Kraft-Treten dieses Gesetzes in eine Behörde gewählt worden sind, deren Mandat mit
+
+3 Mitarbeitende, die vor dem In-Kraft-Treten dieses Gesetzes in eine Be-hörde gewählt worden sind, deren Mandat mit
 
 der Anstellung beim Kanton gemäss Artikel 58 unvereinbar ist, dürfen das Mandat bis zum Ablauf der Amtsperiode
 ausüben.
-
 Art.
 
 73
 
 Referendum und In-Kraft-Treten
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum 5 .
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 6 dieses Gesetzes.
-3 Artikel 65 Absatz 5 tritt nur in Kraft, wenn die Teilrevision von Artikel 50 der Kantonsverfassung angenommen wird 7 .
+1 Dieses Gesetz untersteht dem fakultativen Referendum 6 .
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 7 dieses Ge-setzes.
+3 Artikel 65 Absatz 5 tritt nur in Kraft, wenn die Teilrevision von Artikel 50 der Kantonsverfassung angenommen wird 8 .
 
 Endnoten
 1
@@ -1275,16 +1302,21 @@ Seite 1989
 
 4
 
-SR 220
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
 
 5
 
-Die Referendumsfrist ist am 27. Dezember 2006 unbenutzt abgelaufen.
+SR 220
 
 6
 
-Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Die Referendumsfrist ist am 27. Dezember 2006 unbenutzt abgelaufen.
 
 7
+
+Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+8
 
 Die Teilrevision wurde am 24. September 2006 vom Volke angenommen
