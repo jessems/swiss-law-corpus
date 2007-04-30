@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV)"
 short: "MSchV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Markenschutzverordnung
 232.111
 
 (MSchV)
-vom 23. Dezember 1992 (Stand am 21. November 2006)
+vom 23. Dezember 1992 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 38 Absätze 2 und 3, 39 Absatz 3, 51 und 73
@@ -1214,30 +1214,37 @@ zeichen zu und führt ein entsprechendes Register.
 tenkennzeichen.
 
 8. Kapitel: Hilfeleistung der Zollverwaltung
-Art. 54
+Art. 5476
 
-Zolllager
+Zolllager und Zollfreilager
 
 Die Hilfeleistung der Zollverwaltung erstreckt sich auf die Ein- und Ausfuhr von
 widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren
-sowie auf die Lagerung solcher Waren in einem Zolllager.
-Art. 55
+sowie auf die Lagerung solcher Waren in einem offenen Zolllager, einem Lager für
+Massengüter oder einem Zollfreilager.
 
-Antrag auf Hilfeleistung
-
-1 Der Berechtigte muss den Antrag auf Hilfeleistung bei der Oberzolldirektion stel-
-
-len. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt werden,
-bei dem widerrechtlich gekennzeichnete Waren ein- oder ausgeführt werden sollen.
 75
+76
 
 SR 232.119
+Fassung gemäss Anhang 4 Ziff. 3 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 17
 
 232.111
+Art. 55
 
 Gewerblicher Rechtsschutz
+
+Antrag auf Hilfeleistung
+
+1 Der
+
+Berechtigte muss den Antrag auf Hilfeleistung bei der Oberzolldirektion
+stellen. In dringenden Fällen kann der Antrag unmittelbar bei der Zollstelle gestellt
+werden, bei der widerrechtlich gekennzeichnete Waren ein- oder ausgeführt werden
+sollen.77
 
 2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
@@ -1246,9 +1253,9 @@ Art. 56
 
 Zurückbehalten von Waren
 
-1 Behält das Zollamt Waren zurück, so verwahrt es sie gegen Gebühr selbst oder gibt
+1 Behält die Zollstelle Waren zurück, so verwahrt sie sie gegen Gebühr selbst oder
 
-sie auf Kosten des Antragstellers einer Drittperson in Verwahrung.
+gibt sie auf Kosten des Antragstellers einer Drittperson in Verwahrung.78
 2 Der Antragsteller ist berechtigt, die zurückbehaltenen Waren zu besichtigen. Der
 
 zur Verfügung über die Ware Berechtigte kann an der Besichtigung teilnehmen.
@@ -1256,13 +1263,33 @@ zur Verfügung über die Ware Berechtigte kann an der Besichtigung teilnehmen.
 
 schon vor Ablauf der Frist nach Artikel 72 Absatz 2 beziehungsweise
 Absatz 2bis MSchG fest, dass der Antragsteller vorsorgliche Massnahmen nicht
-erwirken kann, so werden die Waren sogleich freigegeben.76
+erwirken kann, so werden die Waren sogleich freigegeben.79
 Art. 57
 
 Gebühren
 
 Die Gebühren für die Behandlung des Antrags auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Waren richten sich nach der Verordnung vom 22. August
-198477 über die Gebühren der Zollverwaltung.
+198480 über die Gebühren der Zollverwaltung.
+
+77
+78
+79
+80
+
+18
+
+Fassung gemäss Anhang 4 Ziff. 3 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 3 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1783).
+[AS 1984 960, 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007
+(SR 631.035).
+
+Markenschutzverordnung
+
+232.111
 
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
@@ -1270,11 +1297,11 @@ Art. 58
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 24. April 192978 über den Schutz der Fabrik- und Handelsmarken (MSchV);
+die Verordnung vom 24. April 192981 über den Schutz der Fabrik- und Handelsmarken (MSchV);
 
 b.
 
-der Bundesratsbeschluss vom 4. November 196679 betreffend die Ausführung des Madrider Abkommens über die internationale Registrierung von
+der Bundesratsbeschluss vom 4. November 196682 betreffend die Ausführung des Madrider Abkommens über die internationale Registrierung von
 Fabrik- und Handelsmarken.
 
 2. Abschnitt: Übergangsbestimmungen
@@ -1284,26 +1311,7 @@ Fristen
 
 Vom Institut angesetzte Fristen, die am Tag des Inkrafttretens dieser Verordnung
 laufen, bleiben unverändert.
-
-76
-77
-78
-79
-
-18
-
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1783).
-SR 631.152.1
-[BS 2 856; AS 1951 905, 1959 2100, 1962 1060, 1968 601, 1972 2444, 1977 1989,
-1983 1478 Ziff. III 2, 1986 526]
-[AS 1966 1413, 1973 1839, 1977 1992]
-
-Markenschutzverordnung
-
 Art. 60
-
-232.111
 
 Gebrauchspriorität
 
@@ -1316,25 +1324,30 @@ Angabe gegenüber dem Institut bis zum Ende des Monats der Veröffentlichung der
 internationalen Registrierung zu machen; der Zeitpunkt, in dem die Marke in
 Gebrauch genommen wurde, wird in einem besonderen Register eingetragen und
 veröffentlicht.
-Art. 60a80
+Art. 60a83
 
 Übergangsbestimmung zur Änderung vom 18. Oktober 2006
 
 Bei einem Gesuch um Akteneinsicht sondert das Institut Beweisurkunden, die
 Fabrikations- und Geschäftsgeheimnisse offenbaren, bis zum 30. Juni 2007 weiterhin von Amtes wegen aus.
 
-3. Abschnitt: Inkrafttreten
-Art. 61
-Diese Verordnung tritt am 1. April 1993 in Kraft.
+81
+82
+83
 
-80
-
+[BS 2 856; AS 1951 905, 1959 2100, 1962 1060, 1968 601, 1972 2444, 1977 1989,
+1983 1478 Ziff. III 2, 1986 526]
+[AS 1966 1413, 1973 1839, 1977 1992]
 Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4479).
 
 19
 
 232.111
+
+3. Abschnitt: Inkrafttreten
+Art. 61
+Diese Verordnung tritt am 1. April 1993 in Kraft.
 
 20
 
