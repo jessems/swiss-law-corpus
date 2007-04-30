@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/64"
 title: "Verordnung vom 22. Dezember 2004 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten (Ausfuhrbeitragsverordnung)"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20060401-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ aus Landwirtschaftsprodukten
 632.111.723
 
 (Ausfuhrbeitragsverordnung)
-vom 22. Dezember 2004 (Stand am 21. März 2006)
+vom 22. Dezember 2004 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 10 des Bundesgesetzes vom 13. Dezember 19741
@@ -301,7 +301,7 @@ tungserzeugnisse von der Oberzolldirektion ausgerichtet.
 2 Massgebend
 
 für den anzuwendenden Ausfuhrbeitragsansatz ist das Datum der
-Annahme des Ausfuhrdokumentes durch das Zollamt.
+Annahme der Ausfuhrzollanmeldung durch die Zollstelle.6
 
 3 Bei Gesuchen mit einem Ausfuhrbeitrag von insgesamt weniger als 300 Franken
 
@@ -322,12 +322,12 @@ Verkehr der EU gelangt zu sein, wird die Differenz zwischen dem Beitrag für Aus
 Beiträge innerhalb von 6 Monaten seit der Ausfuhr aus der Schweiz stellen. Sie
 müssen in geeigneter Weise nachweisen, dass die Waren in ein Drittland gelangt
 sind.
-Art. 12
+Art. 127
 
-Ausfuhrdokument
+Ausfuhrzollanmeldung
 
-Im Ausfuhrdokument ist die Nummer der Vorausfestsetzungsbescheinigung zu
-vermerken.
+In der Ausfuhrzollanmeldung ist die Nummer der Vorausfestsetzungsbescheinigung
+zu vermerken.
 Art. 13
 
 Gesuch um Beiträge
@@ -338,20 +338,27 @@ ausgefüllten amtlichen Formular bei der Oberzolldirektion einzureichen. Die Obe
 2 Der Gesuchsteller muss zusammen mit dem Gesuch die Ausfuhrdokumente sowie
 
 eine Zusammenfassung der Ausfuhrsendungen einreichen.
+
+6
+7
+
+Fassung gemäss Anhang 4 Ziff. 16 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 16 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+
+5
+
+632.111.723
 Art. 14
+
+Schweizerischer Zolltarif
 
 Gesuchsperiode und Verwirkungsfrist
 
 1 Gesuche um Ausfuhrbeiträge betreffend Ausfuhren der Monate Januar bis Novem-
 
 ber müssen spätestens im Dezember des gleichen Kalenderjahres eingereicht werden, und solche für Ausfuhren im Dezember im nachfolgenden Januar.
-
-5
-
-632.111.723
-
-Schweizerischer Zolltarif
-
 2 Für nicht nach Absatz 1 eingereichte Gesuche besteht kein Anspruch auf Ausfuhr-
 
 beiträge. Im Einzelfall kann die Oberzolldirektion Ausfuhrbeiträge vorsehen, sofern
@@ -392,7 +399,14 @@ Zollpersonal ist zur Ausübung der Kontrolle jederzeit Einsicht in den
 Geschäftsbetrieb sowie in die einschlägigen Belege zu gewähren, und es ist ihnen
 jede benötigte Auskunft zu erteilen; bei der Kontrolle haben der Gesuchsteller und
 seine Angestellten in der vom Zollpersonal verlangten Weise mitzuwirken.
+
+6
+
+Ausfuhrbeitragsverordnung
+
 Art. 18
+
+632.111.723
 
 Mangelnde Nachweise
 
@@ -404,11 +418,6 @@ Art. 19
 Gebühr
 
 Die Oberzolldirektion erhebt eine Gebühr von 5 Prozent des auszurichtenden Ausfuhrbeitrages, im Minimum 30 Franken und im Maximum 1000 Franken je Gesuch.
-6
-
-Ausfuhrbeitragsverordnung
-
-632.111.723
 
 5. Abschnitt: Schlussbestimmungen
 Art. 20
@@ -420,16 +429,16 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Oktober 19956 über die Ausfuhrbeiträge für Erzeugnisse
+Die Verordnung vom 18. Oktober 19958 über die Ausfuhrbeiträge für Erzeugnisse
 aus Landwirtschaftsprodukten wird aufgehoben.
 Art. 22
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Februar 2005 in Kraft.7
+Diese Verordnung tritt am 1. Februar 2005 in Kraft.9
 
-6
-7
+8
+9
 
 [AS 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579]
 Der Beschluss über das Inkrafttreten erfolgte mit Präsidialentscheid vom 26. Jan. 2005.
