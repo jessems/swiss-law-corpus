@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)"
 short: "BetmG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -271,7 +271,7 @@ Rauchopium und die bei seiner Herstellung oder seinem Gebrauch entstehenden Rüc
 
 b.
 
-Diacetylmorphin und seine Salze;
+Diazetylmorphin und seine Salze;
 
 c.
 
