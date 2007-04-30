@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "708.15"
 title: "Verordnung des Regierungsrates über den Maximaltarif für Kaminfegerarbeiten"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/90238/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/90240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18182"
 format: "pdf"
 ---
@@ -17,9 +17,12 @@ vom 12. September 1995
 
 I. Allgemeine Bestimmungen
 § 1
-1 Dieser Tarif regelt Vorgabezeiten, Stundenansätze und Rechnungsstellung für Kaminfegerarbeiten.
-2 Struktur und Vorgabezeiten sind verbindlich.
-3 Die Gemeinde setzt die Stundenansätze im Rahmen dieses Tarifs fest.
+1
+Dieser Tarif regelt Vorgabezeiten, Stundenansätze und Rechnungsstellung für Kaminfegerarbeiten.
+2
+Struktur und Vorgabezeiten sind verbindlich.
+3
+Die Gemeinde setzt die Stundenansätze im Rahmen dieses Tarifs fest.
 § 2
 Die Gemeinde kann für die Anwendung dieses Tarifs Weisungen erteilen.
 § 3
@@ -39,14 +42,13 @@ II. Entschädigung
 Die Entschädigung bemisst sich nach Vorgabezeiten und Grundtaxe oder
 nach effektivem Zeitaufwand und Grundtaxe.
 § 5
-1 Mit der Vorgabezeit werden die objektbezogenen Reinigungskosten
+1
+Mit der Vorgabezeit werden die objektbezogenen Reinigungskosten
 einschliesslich die Benützung von Geräten, Werkzeugen und Maschinen
 abgegolten. Die Vorgabezeiten entsprechen einem durchschnittlichen
 Zeitaufwand bei einem normalen Verschmutzungsgrad.
-2 Beratung, Inkasso sowie allfällige Feuerpolizeimeldungen sind darin
-eingeschlossen.
 
-3/2002
+2/2007
 
 Grundsatz
 
@@ -57,12 +59,15 @@ Vorgabezeit
 
 708.15
 
-Maximaltarif für Kaminfegerarbeiten – RRV
+Maximaltarif für Kaminfegerarbeiten - RRV
 
+Beratung, Inkasso sowie allfällige Feuerpolizeimeldungen sind darin
+eingeschlossen.
+3
 Bei der Rechnungsstellung nach Vorgabezeit ist es unerheblich, ob die
 Arbeit durch den Meister, den Gesellen oder den beaufsichtigten Lehrling
 ausgeführt wird.
-3
+2
 
 Ausnahme
 
@@ -78,12 +83,15 @@ Wird die Vorgabezeit aus Gründen, die in der Anlage liegen, um mehr als
 20 %, mindestens aber 10 Minuten über- oder unterschritten, so ist nach
 effektivem Zeitaufwand und Grundtaxe abzurechnen.
 § 7
-1 Mit dem Tarif nach Aufwand werden die Reinigungskosten nach dem
+1
+Mit dem Tarif nach Aufwand werden die Reinigungskosten nach dem
 reinen Zeitaufwand für die Arbeiten an der Feuerungsanlage einschliesslich Beratung und Inkasso sowie allfällige Feuerpolizeimeldungen abgegolten.
-2 Der Tarif nach Aufwand darf nur für Arbeiten angewendet werden, für
+2
+Der Tarif nach Aufwand darf nur für Arbeiten angewendet werden, für
 die keine Vorgabezeit vorgesehen ist.
 § 8
-1 Mit der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem
+1
+Mit der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem
 einzelnen Reinigungsobjekt nicht direkt zugerechnet werden können
 (Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen, Feuerpolizeirapportwesen, Bereitstellen und Versorgen der
 Geräte, Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und persönliche Reinigung des Kaminfegers oder der Kaminfegerin gemäss Gesamtarbeitsvertrag).
@@ -96,38 +104,23 @@ Zusatzarbeiten dürfen nur mit dem Einverständnis der Eigentümer oder
 der sie vertretenden Personen ausgeführt werden. Zusatzarbeiten sind
 freiwillig.
 
-1) Fassung gemäss RRV vom 11. Juni 2002, in Kraft gesetzt auf den 1. April
-
-2002.
+1) Fassung gemäss RRV vom 11. Juni 2002, in Kraft gesetzt auf den 1. April 2002.
 
 2
 
-3/2002
+2/2007
 
-Maximaltarif für Kaminfegerarbeiten – RRV
+Maximaltarif für Kaminfegerarbeiten - RRV
 
 § 10
-Die alkalische Heizkesselbehandlung, die aus Umweltschutz- und
-Energiespargründen empfohlen wird, erfolgt nur nach Absprache mit dem
+Die alkalische Heizkesselbehandlung, die aus Umweltschutz- und Energiespargründen empfohlen wird, erfolgt nur nach Absprache mit dem
 Anlagebesitzer.
-
-708.15
-
-Alkalische
-Heizkesselbehandlung
-
 § 11
 Für Arbeiten ausserhalb des ordentlichen Turnusses oder des zugeteilten
 Gebietes kann die Grundtaxe angemessen erhöht werden.
-
-Besondere Fälle
-
 § 12
 Kann die ordentlich angekündigte Reinigung aus Verschulden der Eigentümer oder der Mieter nicht erfolgen, kann die Grundtaxe verrechnet
 werden.
-
-Extragang
-
 § 13
 Für angeforderte Arbeiten ausserhalb der ordentlichen Arbeitszeit sind
 über die tarifmässig berechneten Taxen hinaus folgende Zuschläge zu
@@ -138,42 +131,59 @@ Samstags- und Nachtarbeit (20 bis 6 Uhr)
 50 %
 Sonntagsarbeit
 100 %
-
-Überzeit
-
 § 14
 Der Kaminfeger oder die Kaminfegerin ist verpflichtet, der Kundschaft
 einen detaillierten Arbeitsrapport auszuhändigen. Dieser enthält den
 Zeitaufwand, den Rechnungsbetrag und Grundsätze des Tarifs.
-
-Rechnungsstellung
-
 § 15
 Rekurse gegen die Anwendung dieses Tarifs sind innert 20 Tagen seit
 erfolgter Rechnungsstellung der Gemeinde unter Beilage der Rechnung
 einzureichen.
 
+2/2007
+
+708.15
+
+Alkalische
+Heizkesselbehandlung
+
+Besondere Fälle
+
+Extragang
+
+Überzeit
+
+Rechnungsstellung
+
 Rechtsmittel
-
-III. Schlussbestimmungen
-§ 16
-Diese Verordnung tritt auf den 1. Oktober 1995 in Kraft.
-§ 17
-Die Verordnung des Regierungsrates über den Kaminfegertarif vom
-31. Oktober 1983 wird aufgehoben.
-3/2002
-
-Inkrafttreten
-
-Aufhebung
-bisherigen
-Rechtes
 
 3
 
 708.15
 
-Maximaltarif für Kaminfegerarbeiten – RRV
+Maximaltarif für Kaminfegerarbeiten - RRV
+
+III. Schlussbestimmungen
+Inkrafttreten
+
+§ 16
+Diese Verordnung tritt auf den 1. Oktober 1995 in Kraft.
+
+Aufhebung
+bisherigen
+Rechtes
+
+§ 17
+Die Verordnung des Regierungsrates über den Kaminfegertarif vom
+31. Oktober 1983 wird aufgehoben.
+
+4
+
+2/2007
+
+708.15
+
+Maximaltarif für Kaminfegerarbeiten - RRV
 
 Anhang
 Vorgabezeiten
@@ -204,34 +214,7 @@ in kW
 800.1
 900.1
 
-4
-
 in kcal/h (1 kW = 860 kcal/h)
-
-0030
-– 0040
-– 005000
-– 0060
-– 0070
-– 0080
-– 0090
-– 0100
-– 0150
-– 0200
-– 0250
-– 0300
-– 0350
-– 0400
-– 0450
-– 0500
-– 0600
-– 0700
-– 0800
-– 0900
-– 1000
-
-Vorgabezeit
-in Minuten
 
 0bis
 0 025 800
@@ -282,31 +265,47 @@ Anlagen mit einer Leistung von über 1000 kW
 
 nach Aufwand
 
-3/2002
+2/2007
+
+0030
+– 0040
+– 005000
+– 0060
+– 0070
+– 0080
+– 0090
+– 0100
+– 0150
+– 0200
+– 0250
+– 0300
+– 0350
+– 0400
+– 0450
+– 0500
+– 0600
+– 0700
+– 0800
+– 0900
+– 1000
+
+Vorgabezeit
+in Minuten
+
+5
 
 708.15
 
-Maximaltarif für Kaminfegerarbeiten – RRV
+Maximaltarif für Kaminfegerarbeiten - RRV
 
 1.2 Zuschlag für Verbrennungshilfen und Einbauten
 bis 5 in der Heizungsvorgabezeit inbegriffen
 ab 6 1/10 Heizungsvorgabezeit
 1.3 Reinigung von Filteranlagen
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-
-7.
 
 nach Aufwand
 
-Kochherd-, Kachel- und Backofenzentralheizungen,
+2. 1) Kochherd-, Kachel- und Backofenzentralheizungen,
 inklusive drei Züge
 bis 20 kW (17 200 kcal/h)
 ab 20.1 kW (17 201 kcal/h)
@@ -314,17 +313,19 @@ Zuschlag für jeden weiteren Zug (2 Züge unter je 50 cm
 gelten als 1 Zug)
 Zuschlag für Bratöfen
 
-40
-50
+45
+55
 
-Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und
+3. 1) Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und
 dergleichen Anlagen
 Grundsatz inklusive ein Zug
 Zuschlag für jeden weiteren Zug (2 Züge unter je 50 cm
 gelten als 1 Zug)
 Zuschlag je Aufsatz
 
-10
+12
+
+4.
 
 Lochherde
 Grundsatz inklusive 3 Kochlöcher
@@ -333,27 +334,12 @@ gelten auch Bratöfen, aushebbare und eingebaute Schiffe
 und Kochplatten)
 Zuschlag für Warmwasser- und Boilereinbauten
 
-4
-4
-
-4
-6
-
-10
-
-4
-4
-
-Plattenherde
+5. 1) Plattenherde
 bis 30 dm2 Herdoberfläche
 Zuschlag für weitere 10 dm2 je
 Zuschlag für Warmwasser und Boilereinbauten
 Zuschlag für Bratöfen
-
-16
-4
-4
-4
+6.
 
 Ölöfen
 bis 10 kW (8600 kcal/h), 1 Brenner
@@ -361,24 +347,45 @@ ab 10.1 kW (8601 kcal/h), 1 Brenner
 Zuschlag für Ein- und Ausbau elektrischer Zündung
 Verbrennungsluftventilator
 
+4
+4
+
+4
+6
+
+10
+4
+4
+
+18
+4
+4
+4
+
 20
 25
 5
 10
 
-Cheminées, Rauchkammern, Rauchküchen und dergleichen Anlagen
+1) Fassung gemäss RRV vom 27. Februar 2007, in Kraft gesetzt auf den 1. Mai
 
-nach Aufwand
+2007.
 
-3/2002
+6
 
-5
+2/2007
 
 708.15
 
-Maximaltarif für Kaminfegerarbeiten – RRV
+Maximaltarif für Kaminfegerarbeiten - RRV
+
+7.
 
 8.
+
+Cheminées, Rauchkammern, Rauchküchen und dergleichen Anlagen
+
+nach Aufwand
 
 Kamine und Verbindungswege
 Bei Zentralheizungen (Ziffer 1) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in
@@ -419,35 +426,34 @@ nach Aufwand
 Gasfeuerungen
 Feuerungs- und Rauchabzugsanlagen
 
-nach Aufwand
-
 10. Gewerbliche Feuerungsanlagen
 Nicht der Raumheizung dienend, in gewerblichen,
 industriellen und dergleichen Betrieben
 
+2/2007
+
 nach Aufwand
+
+nach Aufwand
+
+7
+
+708.15
+
+Maximaltarif für Kaminfegerarbeiten - RRV
 
 11. Kontrollarbeiten
 
 nach Aufwand
 
-12. Grundtaxe
+12. 1)Grundtaxe
 
-12
+17
 
 13. Reinigung mit alkalischen Hilfsmitteln
 Die Mehrkosten dürfen 50 % der Kosten der mechanischen
 Reinigung ohne Grundtaxe betragen. In den Kosten sind
 der zeitliche Mehraufwand, das Material und die Entsorgungskosten eingeschlossen.
-
-6
-
-3/2002
-
-708.15
-
-Maximaltarif für Kaminfegerarbeiten – RRV
-
 14. Stundenansatz (ohne Mehrwertsteuer) 1)
 Zeitaufwand
 
@@ -469,44 +475,44 @@ Minuten
 Minuten
 
 Fr.
-5.70
-11.40
-17.–
-22.70
-28.40
-34.–
-39.70
-45.40
-51.–
-56.70
-62.40
-68.–
+5.90
+11.80
+17.70
+23.70
+29.60
+35.50
+41.40
+47.30
+53.20
+59.20
+65.10
+71.00
 
 Fr.
-2.20
-4.40
-6.50
-8.70
-10.90
-13.–
-15.20
-17.40
-19.50
-21.70
-23.90
-26.–
+2.30
+4.70
+7.00
+9.30
+11.70
+14.00
+16.30
+18.60
+21.00
+23.30
+25.60
+28.00
 
 über 60 Minuten: pro Minute
 
-1.133
+1.183
 
-0.433
+0.466
 
 Maximalansatz pro Stunde
 
-68.–
+71.00
 
-26.–
+28.00
 
 bis 5
 05 – 10
@@ -521,8 +527,10 @@ bis 5
 50 – 55
 55 – 60
 
-1) Fassung gemäss RRV vom 19. März 2002.
+1) Fassung gemäss RRV vom 27. Februar 2007, in Kraft gesetzt auf den 1. Mai
 
-3/2002
+2007.
 
-7
+8
+
+2/2007
