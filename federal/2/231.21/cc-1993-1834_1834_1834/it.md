@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Ordinanza del 26 aprile 1993 sulla protezione delle topografie di prodotti a semiconduttori (Ordinanza sulle topografie, OTo)"
 short: "OTo"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ a semiconduttori
 231.21
 
 (Ordinanza sulle topografie, OTo)
-del 26 aprile 1993 (Stato 21 novembre 2006)
+del 26 aprile 1993 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 12 e 18 della legge federale del 9 ottobre 19921
@@ -329,8 +329,10 @@ Art. 1619
 Portata
 
 L’intervento dell’Amministrazione delle dogane copre l’importazione e l’esportazione di prodotti a semiconduttori in merito ai quali esiste il sospetto che la messa in
-circolazione violi la legislazione vigente in Svizzera relativa alla protezione di topografie di prodotti a semiconduttori, nonché l’immagazzinamento di siffatti prodotti
-in un deposito doganale.
+circolazione violi la legislazione vigente in Svizzera relativa alla protezione di
+topografie di prodotti a semiconduttori, nonché l’immagazzinamento di siffatti
+prodotti in un deposito doganale aperto, in un deposito di merci di gran consumo o
+in un deposito franco doganale.
 Art. 17
 
 Domanda d’intervento
@@ -350,8 +352,8 @@ ta una durata inferiore. La domanda è rinnovabile.
 
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4477).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1779).
+Nuovo testo giusta il n. 2 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
 (RU 1995 1779).
 
@@ -399,4 +401,5 @@ RS 231.1
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
 (RU 1995 1779).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5037).
-RS 631.152.1
+[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi attualmente l’O del 4 apr. 2007 sugli
+emolumenti dell’Amministrazione federale delle dogane (RS 631.035).

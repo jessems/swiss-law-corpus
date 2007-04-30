@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Verordnung vom 26. April 1993 über den Schutz von Topographien von Halbleitererzeugnissen (Topographienverordnung, ToV)"
 short: "ToV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Halbleitererzeugnissen
 231.21
 
 (Topographienverordnung, ToV)
-vom 26. April 1993 (Stand am 21. November 2006)
+vom 26. April 1993 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 12 und 18 des Topographiengesetzes vom
@@ -337,7 +337,8 @@ Umfang
 Die Hilfeleistung der Zollverwaltung erstreckt sich auf die Ein- und Ausfuhr von
 Halbleitererzeugnissen, bei denen der Verdacht besteht, dass ihre Verbreitung gegen
 die in der Schweiz geltende Gesetzgebung über den Schutz von Topographien von
-Halbleitererzeugnissen verstösst, sowie auf die Lagerung solcher Halbleitererzeugnisse in einem Zolllager.
+Halbleitererzeugnissen verstösst, sowie auf die Lagerung solcher Halbleitererzeugnisse in einem offenen Zolllager, in einem Lager für Massengüter oder in einem
+Zollfreilager.
 
 17
 18
@@ -347,8 +348,8 @@ Eingefügt durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037). Aufgehoben durch
 der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4477).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4477).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1779).
+Fassung gemäss Anhang 4 Ziff. 2 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 5
 
@@ -405,4 +406,5 @@ Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 SR 231.1
 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 (AS 1995 1779).
-SR 631.152.1
+[AS 1984 960, 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007
+(SR 631.035).
