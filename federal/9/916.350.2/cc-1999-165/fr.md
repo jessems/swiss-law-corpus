@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordonnance du 7 décembre 1998 concernant les suppléments et les aides dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine du lait
 916.350.2
 
 (Ordonnance sur le soutien du prix du lait, OSL)1
-du 7 décembre 1998 (Etat le 21 mars 2006)
+du 7 décembre 1998 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 38, al. 2, 39, al. 2, 40, al. 2, 41, al. 3, 43, al. 1, et 177 de la loi du
@@ -378,8 +378,8 @@ Agriculture
 
 4 La demande doit être accompagnée de la décision de l’office visée à l’al. 3 et de la
 
-déclaration d’exportation des autorités douanières suisses.
-5 ...18
+déclaration d’exportation de l'administration suisse des douanes.18
+5 ...19
 
 Art. 16
 
@@ -443,13 +443,16 @@ Mandat de prestations
 
 portée, la procédure, les conditions et la rétribution des prestations exigées font
 l’objet d’un contrat.
-2 Le mandat de prestations est adjugé conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics19.
+2 Le mandat de prestations est adjugé conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics20.
 
 18
 19
+20
 
 6
 
+Nouvelle teneur selon le ch. 57 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 Abrogé par le ch. I de l’O du 28 août 2002 (RO 2002 3050).
 RS 172.056.1
 
@@ -509,7 +512,7 @@ vendues sans transformation;
 
 c.
 
-transformées dans l’entreprise.20
+transformées dans l’entreprise.21
 
 2bis Quant à la quantité de matière première transformée dans l’entreprise, il convient
 
@@ -524,15 +527,15 @@ le type de produits fabriqué;
 
 c.
 
-la quantité de produits fabriquée.21
+la quantité de produits fabriquée.22
 
 2ter Les données sont communiquées conformément à la structure de saisie prédéfinie
 
-par le service administratif.22
+par le service administratif.23
 
-20
 21
 22
+23
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
@@ -550,8 +553,8 @@ Agriculture
 3 L’utilisateur de lait est tenu de conserver pendant au moins trois ans les enregis-
 
 trements, rapports et justificatifs concernant les aides et les suppléments qui sont
-nécessaires aux contrôles.23
-Art. 21a24
+nécessaires aux contrôles.24
+Art. 21a25
 
 Mention d’utilisation
 
@@ -575,8 +578,8 @@ Exécution
 1 L’office est chargé de l’exécution de la présente ordonnance.
 2 L’office effectue des contrôles par sondage et ouvre une enquête s’il soupçonne
 
-des infractions.25
-3 Il ordonne des mesures administratives en vertu des art. 169 à 171 LAgr.26
+des infractions.26
+3 Il ordonne des mesures administratives en vertu des art. 169 à 171 LAgr.27
 
 Art. 23
 
@@ -585,10 +588,10 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 1er mai 1999.
 2 Elle a effet jusqu’au 30 avril 2009.
 
-23
 24
 25
 26
+27
 
 8
 
@@ -602,7 +605,7 @@ Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 2545).
 
 Soutien du prix du lait
 
-Annexe 127
+Annexe 128
 (art. 7, al. 4)
 
 Exigences qualitatives pour la poudre de lait écrémé servant
@@ -618,7 +621,7 @@ pH
 Solubilité
 Epreuve de filtration
 
-27
+28
 
 Exigence
 
@@ -648,7 +651,7 @@ Anciennement Annexe.
 
 Agriculture
 
-Annexe 228
+Annexe 229
 (art. 2, al. 2)
 
 Facteurs de conversion servant au calcul des suppléments
@@ -694,7 +697,7 @@ Facteur
 1.003
 1.000
 
-28
+29
 
 10
 
