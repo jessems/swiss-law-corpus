@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordonnance du 4 novembre 1987 sur la tare"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la tare
 
 632.13
 
-du 4 novembre 1987 (Etat le 2 août 2006)
+du 4 novembre 1987 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2, al. 2, de la loi du 9 octobre 1986 sur le tarif des douanes1,
@@ -37,11 +37,11 @@ emballages servant uniquement ou essentiellement à protéger la marchandise pen
 tare).
 Art. 2
 
-Dédouanement d’après le poids brut
+Taxation d’après le poids brut4
 
 1 Les marchandises dont l’emballage offre une protection suffisante contre les dom-
 
-mages consécutifs au transport sont dédouanées d’après le poids brut.
+mages consécutifs au transport sont taxées d’après le poids brut.5
 2 Les marchandises non emballées, ou dont l’emballage n’offre pas une protection
 
 suffisante contre les dommages consécutifs au transport, sont soumises à une tare
@@ -50,7 +50,7 @@ additionnelle. Les taux pour le calcul de la tare additionnelle figurent dans l�
 
 déterminer si un emballage est suffisant pour protéger une marchandise
 contre les dommages consécutifs au transport, on se fonde sur les exigences du
-genre de transport concerné.4
+genre de transport concerné.6
 
 RO 1987 2652
 1
@@ -62,15 +62,22 @@ Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2981).
 4
+Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+5
+Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+6
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2981).
 
 1
 
 632.13
-Art. 35
 
 Tarif douanier suisse
+
+Art. 37
 
 Non-application de la tare additionnelle
 
@@ -85,10 +92,9 @@ b.
 
 les marchandises importées en petites quantités dans le trafic des voyageurs.
 
-2 Les envois suivants peuvent être dédouanés d’après le poids net ou le poids effec-
+2 Les envois suivants peuvent être taxés d’après le poids net ou le poids effectif, sans
 
-tif, sans tare additionnelle, même s’ils sont placés sous contrôle douanier à l’état
-emballé:
+tare additionnelle, même s’ils sont conduits, présentés en douane et déclarés sommairement à l’état emballé:8
 a.
 
 les envois pour lesquels les conditions d’admission en franchise de droits
@@ -101,9 +107,9 @@ publiques.
 
 Art. 4
 
-Dédouanement des emballages et des supports
+Taxation des emballages et des supports9
 
-Les emballages et les supports sont dédouanés séparément:
+Les emballages et les supports sont taxés séparément:10
 a.
 
 s’ils sont grevés de droits d’entrée sensiblement plus élevés que la marchandise même et que, eu égard à leur nature, leur réutilisation ultérieure ne
@@ -114,20 +120,44 @@ b.
 lorsque les circonstances font clairement apparaître l’intention d’éluder les
 droits d’entrée plus élevés dont ils sont grevés.
 
-Art. 56
+Art. 511
 
-Dédouanement d’après le poids net
+Taxation d’après le poids net
 
-1 A la demande du conducteur de la marchandise, les marchandises sont dédouanées,
+1 A la demande du conducteur de la marchandise, les marchandises sont taxées, au
 
-dans les bureaux de douane principaux, d’après le poids net, avec tare additionnelle.
-2 Lorsque des marchandises, pour lesquelles aucun taux de tare n’est fixé dans
+bureau de douane compétent, d’après le poids net, avec tare additionnelle.
+2 Lorsque
 
-l’annexe, sont déclarées en vue du dédouanement d’après le poids net, ou sont
-dépouillées de leur emballage dans un port franc, un entrepôt fédéral ou un entrepôt
-douanier ouvert puis présentées non emballées aux fins de dédouanement, elles sont
-soumises à une tare additionnelle équivalant à 10 % du poids net.
+des marchandises pour lesquelles aucun taux de tare n’est fixé dans
+l’annexe sont déclarées en vue de la taxation d’après le poids net ou sont dépouillées
+de leur emballage dans un entrepôt douanier ouvert, dans un entrepôt de marchandises de grande consommation ou dans un dépôt franc sous douane puis déclarées non
+emballées aux fins de taxation, elles sont soumises à une tare additionnelle équivalant à 10 % du poids net.
+
+7
+8
+9
+10
+11
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2981).
+Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+
+Ordonnance sur la tare
+
 Art. 6
+
+632.13
 
 Taux de tare
 
@@ -137,28 +167,14 @@ nés dans l’annexe.
 2 Le Département fédéral des finances peut modifier les taux de tare ou compléter
 
 l’annexe si des changements dans le mode d’emballage des marchandises le justifient ou s’il y a lieu de parer à des abus ou à des situations contraires à l’équité.
-5
-6
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2981).
-Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2981).
-
-Ordonnance sur la tare
-
 Art. 7
-
-632.13
 
 Abrogation du droit en vigueur et entrée en vigueur
 
-1 L’ordonnance du 1er décembre 19597 sur la tare est abrogée.
+1 L’ordonnance du 1er décembre 195912 sur la tare est abrogée.
 2 La présente ordonnance entre en vigueur le 1er janvier 1988.
 
-7
+12
 
 [RO 1959 1663, 1960 616, 1961 268 416, 1963 150, 1965 15, 1968 974, 1969 1281,
 1972 133 ch. Ib 1975 914, 1976 1121, 1977 2325 ch. I 11, 1979 2634 art. 2 ch. 1,
@@ -170,14 +186,15 @@ Abrogation du droit en vigueur et entrée en vigueur
 
 Tarif douanier suisse
 
-Annexe8
+Annexe13
 
-8
+13
 
 4
 
-Nouvelle teneur selon le ch. II 5 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 2995).
+Nouvelle teneur selon le ch. II 5 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995).
+Mise à jour selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 632.13
 
@@ -254,10 +271,10 @@ de tare
 10
 5
 10
-1521
-2021
+1514
+2014
 10
-2021
+2014
 10
 20
 10
@@ -352,7 +369,7 @@ de tare
 1108.2010/1109.000
 1301.9010
 1302.1100/1900
-22 1302.2011/2029
+15 1302.2011/2029
 10 1302.2090
 5 1302.3100
 
@@ -400,19 +417,19 @@ de tare
 1
 10
 10
-23
+16
 
 10
-23
+16
 
 10
-23
+16
 
 10
-23
+16
 
 10
-23
+16
 
 10
 10
@@ -488,8 +505,8 @@ de tare
 5
 1
 5
-24
-25
+17
+18
 
 1
 5
@@ -620,7 +637,7 @@ de tare
 10
 5
 10
-26
+19
 
 5
 10
@@ -652,20 +669,20 @@ de tare
 3
 3
 3
-3027
-1027
-28
+3020
+1020
+21
 
-1527
-327
+1520
+320
 1527
 3
 10
-29
+22
 
 5
 
-30
+23
 
 20
 100
@@ -737,19 +754,19 @@ de tare
 10
 100
 10
-31
+24
 
 10
 100
 10
-32
+25
 
 10
-33
+26
 
 100
-33
-33
+26
+26
 
 10
 100
@@ -761,7 +778,7 @@ de tare
 10
 5
 10
-34
+27
 
 100
 15
@@ -769,35 +786,35 @@ de tare
 15
 100
 15
-33
+26
 
 15
-33
+26
 
 15
-33
+26
 
-15
-10
 15
 10
 15
 10
 15
 10
-33
+15
+10
+26
 
 10
-33
+26
 
 10
-33
+26
 
 10
-33
+26
 
 10
-33
+26
 
 10
 
@@ -860,13 +877,13 @@ de tare
 
 Taux
 de tare
-33
+26
 
 10
-33
+26
 
 10
-33
+26
 
 100
 10
@@ -887,7 +904,7 @@ de tare
 10
 15
 10
-33
+26
 
 10
 20
@@ -992,7 +1009,7 @@ de tare
 10
 5
 10
-35
+28
 
 10
 20
@@ -1017,7 +1034,7 @@ de tare
 10
 20
 10
-33
+26
 
 5
 20
@@ -1233,83 +1250,83 @@ de tare
 10
 5
 10
-36
+29
 
 10
 15
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 5
@@ -1407,7 +1424,7 @@ de tare
 5
 10
 5
-38
+31
 
 10
 5
@@ -1432,7 +1449,7 @@ de tare
 60
 10
 20
-39
+32
 
 5
 30
@@ -1442,7 +1459,7 @@ de tare
 10
 15
 10
-1040
+1033
 10
 20
 15
@@ -1508,16 +1525,16 @@ Taux No du tarif
 de tare
 
 20
-1540
-1540
+1533
+1533
 15
-1540
-1540
+1533
+1533
 15
 10
 40
 5
-1540
+1533
 15
 10
 15
@@ -1630,10 +1647,10 @@ de tare
 10
 5
 10
-41
-41
-41
-41
+34
+34
+34
+34
 
 5
 10
@@ -1667,7 +1684,7 @@ de tare
 15
 5
 15
-42
+35
 
 5
 20
@@ -1680,7 +1697,7 @@ de tare
 20
 15
 10
-43
+36
 
 10
 
@@ -1775,7 +1792,7 @@ de tare
 10
 15
 10
-44
+37
 
 15
 10
@@ -1792,7 +1809,7 @@ de tare
 10
 20
 10
-45
+38
 
 10
 20
@@ -1980,7 +1997,7 @@ de tare
 9031.8000
 9031.9010/9032.1000
 9032.2000
-45 9032.8100
+38 9032.8100
 
 Taux
 de tare
@@ -2028,7 +2045,7 @@ de tare
 25
 20
 15
-46
+39
 
 15
 20
@@ -2088,6 +2105,13 @@ No du tarif
 9306.9090
 9307.0000
 9401.1010/2090
+14
+15
+16
+17
+18
+19
+20
 21
 22
 23
@@ -2095,13 +2119,6 @@ No du tarif
 25
 26
 27
-28
-29
-30
-31
-32
-33
-34
 
 10
 
@@ -2132,7 +2149,7 @@ de tare
 40
 20
 20
-47
+40
 
 25
 20
@@ -2267,7 +2284,7 @@ de tare
 9701.9010
 9701.9090
 9702.0000
-48 9703.0010
+41 9703.0010
 10 9703.0020/0090
 15
 
@@ -2315,7 +2332,7 @@ de tare
 
 avec indication de la masse effective = 400 % sur la masse effective
 en régimes = 5 %; autres = 10 %
-dédouanement comme allégement douanier CA 02 ou CA 03 = 0 %; autres = 10 %
+Taxation bénéficiant d’un allégement douanier selon l’emploi = 0 %; autres = 10 %
 sucre cristallisé importé en vrac = 0,5 %; autres produits = 1 %
 à l’état solide = 1 %; à l’état de sirop = 10 %
 jus de fruits à pépins = 10 %; autres produits = 5 %
@@ -2332,21 +2349,21 @@ air liquide ou comprimé = 100 %; autres = 10 %
 
 Ordonnance sur la tare
 
+28
+29
+30
+31
+32
+33
+
+34
 35
 36
 37
 38
 39
 40
-
 41
-42
-43
-44
-45
-46
-47
-48
 
 632.13
 

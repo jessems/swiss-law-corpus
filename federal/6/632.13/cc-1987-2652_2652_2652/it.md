@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordinanza del 4 novembre 1987 sulla tara"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza
 sulla tara
-del 4 novembre 1987 (Stato 2 agosto 2006)
+del 4 novembre 1987 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 capoverso 2 della legge del 9 ottobre 19861
@@ -37,18 +37,18 @@ il cui unico o precipuo scopo è di proteggere la merce durante il trasporto.3
 tara).
 Art. 2
 
-Sdoganamento secondo il peso lordo
+Imposizione secondo il peso lordo4
 
 1 Le merci il cui imballaggio offre sufficiente riparo contro i danni di trasporto sono
 
-sdoganate in base al peso lordo.
+tassate in base al peso lordo.5
 2 Le merci non imballate e le merci il cui imballaggio non offre sufficiente riparo
 
 contro i danni di trasporto sono soggette ad una tara addizionale. Le aliquote per il
 computo della tara addizionale sono desumibili dall’allegato.
 3 Per giudicare se un imballaggio offre sufficiente riparo contro i danni di trasporto,
 
-bisogna fondarsi sulle esigenze del rispettivo genere di trasporto.4
+bisogna fondarsi sulle esigenze del rispettivo genere di trasporto.6
 
 RU 1987 2652
 1
@@ -60,6 +60,12 @@ Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2981).
 4
+Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+5
+Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+6
 Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2981).
 
@@ -69,7 +75,7 @@ Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 200
 
 Tariffe doganali
 
-Art. 35
+Art. 37
 
 Esenzione dalla tara addizionale
 
@@ -83,10 +89,10 @@ b.
 
 le merci importate nel traffico viaggiatori in piccole quantità.
 
-2 I seguenti invii possono essere sdoganati secondo il peso netto o il peso effettivo,
+2 I I seguenti invii possono essere tassati secondo il peso netto o il peso effettivo,
 
-senza la tara addizionale, anche se sono sottoposti al controllo doganale col loro
-imballaggio:
+senza la tara addizionale, anche se sono presentati e dichiarati sommariamente con il
+loro imballaggio:8
 a.
 
 gli invii che adempiono quasi integralmente le condizioni per l’ammissione
@@ -98,9 +104,9 @@ gli invii destinati a scopi ufficiali, di utilità pubblica o di assistenza pubb
 
 Art. 4
 
-Sdoganamento degli imballaggi e dei supporti delle merci
+Imposizione degli imballaggi e dei supporti delle merci9
 
-Gli imballaggi e i supporti delle merci sono sdoganati a parte:
+Gli imballaggi e i supporti delle merci sono tassati a parte:10
 a.
 
 se essi sono soggetti a dazi molto più elevati di quelli applicati alla merce e,
@@ -111,18 +117,18 @@ b.
 se dalle circostanze risulta chiaramente l’intenzione di eludere i dazi più alti
 cui sono assoggettati.
 
-Art. 56
+Art. 511
 
-Sdoganamento secondo il peso netto
+Imposizione secondo il peso netto
 
-1 A richiesta del vettore, presso gli uffici doganali principali le merci sono sdoganate
+1 A richiesta del vettore, presso l’ufficio doganale competente le merci sono tassate
 
 secondo il peso netto, con tara addizionale.
 2 Le merci per le quali nell’allegato non è prevista alcuna aliquota di tara, che sono
 
-dichiarate per lo sdoganamento secondo il peso netto o spogliate del loro imballaggio in un punto franco doganale, un magazzino di deposito federale oppure in un
-deposito doganale aperto e poi presentate per lo sdoganamento senza imballaggio,
-sono soggette ad una tara addizionale pari al 10 per cento del peso netto.
+dichiarate per l’imposizione secondo il peso netto o spogliate del loro imballaggio in
+un deposito doganale aperto, in un deposito di merci di gran consumo o in un deposito franco doganale e poi presentate per l’imposizione senza imballaggio, sono
+soggette ad una tara addizionale pari al 10 per cento del peso netto.
 Art. 6
 
 Aliquote di tara
@@ -130,33 +136,41 @@ Aliquote di tara
 1 Le aliquote di tara addizionale, espresse in per cento del peso netto, sono indicate
 
 nell’allegato.
-2 Il Dipartimento federale delle finanze può modificare le aliquote di tara o comple-
 
-tare l’allegato qualora si rivelasse necessario in seguito a cambiamenti nel modo
-dell’imballaggio delle merci oppure per evitare abusi e ingiustizie.
-
-5
-6
+7
+8
+9
+10
+11
 
 2
 
 Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2981).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2981).
+Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 Ordinanza sulla tara
 
-Art. 7
-
 632.13
+
+2 Il Dipartimento federale delle finanze può modificare le aliquote di tara o completare l’allegato qualora si rivelasse necessario in seguito a cambiamenti nel modo
+dell’imballaggio delle merci oppure per evitare abusi e ingiustizie.
+
+Art. 7
 
 Abrogazione del diritto vigente e entrata in vigore
 
-1 L’ordinanza sulla tara del 1° dicembre 19597 è abrogata.
+1 L’ordinanza sulla tara del 1° dicembre 195912 è abrogata.
 2 La presente ordinanza entra in vigore il 1° gennaio 1988.
 
-7
+12
 
 [RU 1959 1663, 1960 601, 1961 272 426, 1963 158, 1965 15, 1968 890, 1969 1284,
 1972 133 n. I b, 1975 914, 1976 1121, 1977 2325 n. I 11, 1979 2633 art. 2 n. 1,
@@ -168,14 +182,15 @@ Abrogazione del diritto vigente e entrata in vigore
 
 Tariffe doganali
 
-Allegato8
+Allegato13
 
-8
+13
 
 4
 
 Nuovo testo giusta il n. II 5 dell’all. 4 all’O del 28 giu. 2006 in vigore dal 1° gen. 2007
-(RU 2006 2995).
+(RU 2006 2995). Aggiornato dal n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in
+vigore dal 1° mag. 2007 (RS 631.01).
 
 632.13
 
@@ -253,11 +268,11 @@ di tara
 10
 5
 10
-21
+14
 15
-2021
+2014
 10
-2021
+2014
 10
 20
 10
@@ -352,7 +367,7 @@ di tara
 1108.2010/1109.000
 1301.9010
 1302.1100/1900
-22 1302.2011/2029
+15 1302.2011/2029
 10 1302.2090
 5 1302.3100
 
@@ -401,19 +416,19 @@ di tara
 1
 10
 10
-23
+16
 
 10
-23
+16
 
 10
-23
+16
 
 10
-23
+16
 
 10
-23
+16
 
 10
 10
@@ -489,8 +504,8 @@ di tara
 5
 1
 5
-24
-25
+17
+18
 
 1
 5
@@ -622,7 +637,7 @@ di tara
 10
 5
 10
-26
+19
 
 5
 10
@@ -654,22 +669,22 @@ di tara
 3
 3
 3
-27
+20
 30
-27
+20
 10
-28
+21
 
-1527
-327
-1527
+1520
+320
+1520
 3
 10
-29
+22
 
 5
 
-30
+23
 
 20
 100
@@ -742,19 +757,19 @@ di tara
 10
 100
 10
-31
+24
 
 10
 100
 10
-32
+25
 
 10
-33
+26
 
 100
-33
-33
+26
+26
 
 10
 100
@@ -766,7 +781,7 @@ di tara
 10
 5
 10
-34
+27
 
 100
 15
@@ -774,35 +789,35 @@ di tara
 15
 100
 15
-33
+26
 
 15
-33
+26
 
 15
-33
+26
 
-15
-10
 15
 10
 15
 10
 15
 10
-33
+15
+10
+26
 
 10
-33
+26
 
 10
-33
+26
 
 10
-33
+26
 
 10
-33
+26
 
 10
 
@@ -865,13 +880,13 @@ di tara
 
 Aliquota
 di tara
-33
+26
 
 10
-33
+26
 
 10
-33
+26
 
 100
 10
@@ -892,7 +907,7 @@ di tara
 10
 15
 10
-33
+26
 
 10
 20
@@ -998,7 +1013,7 @@ di tara
 10
 5
 10
-35
+28
 
 10
 20
@@ -1023,7 +1038,7 @@ di tara
 10
 20
 10
-33
+26
 
 5
 20
@@ -1240,83 +1255,83 @@ di tara
 10
 5
 10
-36
+29
 
 10
 15
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 5
@@ -1415,7 +1430,7 @@ di tara
 5
 10
 5
-38
+31
 
 10
 5
@@ -1440,7 +1455,7 @@ di tara
 60
 10
 20
-39
+32
 
 5
 30
@@ -1450,7 +1465,7 @@ di tara
 10
 15
 10
-1040
+1033
 10
 20
 15
@@ -1517,16 +1532,16 @@ quota
 di tara
 
 20
-1540
-1540
+1533
+1533
 15
-1540
-1540
+1533
+1533
 15
 10
 40
 5
-1540
+1533
 15
 10
 15
@@ -1639,10 +1654,10 @@ di tara
 10
 5
 10
-41
-41
-41
-41
+34
+34
+34
+34
 
 5
 10
@@ -1676,7 +1691,7 @@ di tara
 15
 5
 15
-42
+35
 
 5
 20
@@ -1689,7 +1704,7 @@ di tara
 20
 15
 10
-43
+36
 
 10
 
@@ -1785,7 +1800,7 @@ di tara
 10
 15
 10
-44
+37
 
 15
 10
@@ -1802,7 +1817,7 @@ di tara
 10
 20
 10
-45
+38
 
 10
 20
@@ -1991,7 +2006,7 @@ di tara
 9031.8000
 9031.9010/9032.1000
 9032.2000
-45 9032.8100
+38 9032.8100
 
 Aliquota
 di tara
@@ -2039,7 +2054,7 @@ di tara
 25
 20
 15
-46
+39
 
 15
 20
@@ -2099,6 +2114,13 @@ Voce di tariffa
 9306.9090
 9307.0000
 9401.1010/2090
+14
+15
+16
+17
+18
+19
+20
 21
 22
 23
@@ -2108,12 +2130,6 @@ Voce di tariffa
 27
 28
 29
-30
-31
-32
-33
-34
-35
 
 10
 
@@ -2145,7 +2161,7 @@ di tara
 40
 20
 20
-47
+40
 
 25
 20
@@ -2281,7 +2297,7 @@ di tara
 9701.9010
 9701.9090
 9702.0000
-48 9703.0010
+41 9703.0010
 10 9703.0020/0090
 15
 
@@ -2342,27 +2358,26 @@ Cloruro di idrogeno liquido o in forma di gas = 100 %; acido cloridrico = 10 %
 Gas compressi, liquefatti o disciolti sotto pressione = 100 %; altri 10 %
 Aria liquida o compressa = 100 %; altri = 10 %
 In polvere = 1 %; altri = 10 %
+Confezionati per la vendita al minuto = 15 %; altri = 10 %
 
 Ordinanza sulla tara
 
+30
+31
+32
+33
+
+34
+35
 36
 37
 38
 39
 40
-
 41
-42
-43
-44
-45
-46
-47
-48
 
 632.13
 
-Confezionati per la vendita al minuto = 15 %; altri = 10 %
 Greggi = 0 %; imbianchiti = 5 %
 Con asfalto, catrame o materie simili = 0 %; altri =5 %
 Di pietre naturali = 0%; altri = 5 %
