@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Ordonnance du 25 avril 2001 sur le stockage obligatoire de céréales, de céréales spéciales, ainsi que d'aliments riches en énergie et en protéines à l'affouragement (Ordonnance sur le stockage obligatoire de céréales)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le stockage obligatoire de céréales,
 de céréales spéciales, ainsi que d’aliments riches
 en énergie et en protéines destinés à l’affouragement
 (Ordonnance sur le stockage obligatoire de céréales)
-du 25 avril 2001 (Etat le 2 août 2006)
+du 25 avril 2001 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 52, 53, 55 et 57 de la loi du 8 octobre 1982
@@ -49,10 +49,7 @@ a.
 
 les marchandises dont le poids brut est inférieur à 20 kg;
 
-b.
-
-les marchandises destinées à l’usage personnel, dans le trafic des voyageurs
-et le trafic frontalier.
+b.3 les marchandises destinées à l’usage personnel, dans le trafic touristique.
 
 RO 2001 1451
 1
@@ -60,6 +57,9 @@ RS 531
 2
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
 matière d’approvisionnement économique du pays (RS 531.12).
+3
+Nouvelle teneur selon le ch. 12 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 1
 
@@ -78,7 +78,7 @@ contrat aux termes duquel l’importateur s’engage à constituer, à l’inté
 de l’obligation de conclure un contrat de stockage (art. 7) ou qui importent des marchandises non soumises à ce stockage (art. 9) si ceux-ci s’engagent, par écrit, à
 assumer les mêmes charges financières que celles qui résulteraient pour eux d’un
 contrat de stockage.
-Art. 43
+Art. 44
 
 Retrait et refus de permis d’importation généraux
 
@@ -105,23 +105,24 @@ douanier suisse et pendant la durée du contrat, une réserve obligatoire pour l
 3 Les enclaves douanières étrangères sont assimilées au territoire national suisse,
 
 mais pas les enclaves douanières suisses.
-4 Les céréales visées par l’al. 1 et produites dans les zones douanières limitrophes
+4 Les céréales visées à l’al. 1 et produites dans les zones frontières sises hors du
 
-(art. 58 de la loi du 1er oct. 1925 sur les douanes4), sont considérées comme des
-marchandises suisses dans la mesure où elles sont mises en circulation en Suisse.
+territoire douanier sont considérées comme des marchandises indigènes dans la
+mesure où elles sont mises en circulation en Suisse.5
 
-3
 4
+5
 
 2
 
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
 matière d’approvisionnement économique du pays (RS 531.12).
-RS 631.0
+Nouvelle teneur selon le ch. 12 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 Stockage obligatoire de céréales
 
-Art. 65
+Art. 66
 
 531.215.17
 
@@ -176,7 +177,7 @@ Volume et qualité des réserves obligatoires
 Après avoir consulté les milieux économiques intéressés, le Département fédéral de
 l’économie (DFE) détermine:
 
-5
+6
 
 a.
 
@@ -213,7 +214,7 @@ droit d’examiner et de contrôler les documents commerciaux, les divers locaux
 entrepôts, les silos et les moyens de transport dans chaque entreprise ou exploitation.
 2 L’OFAE peut charger la réservesuisse ou des tiers d’examiner les conditions régis-
 
-sant l’obligation de constituer des réserves et leur déléguer les pouvoirs y afférents.6
+sant l’obligation de constituer des réserves et leur déléguer les pouvoirs y afférents.7
 
 Section 5
 
@@ -233,8 +234,8 @@ Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de denrées fourragères ainsi que d’avoine, d’orge et de maïs pour la mouture7 est abrogée.
-Art. 148
+L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de denrées fourragères ainsi que d’avoine, d’orge et de maïs pour la mouture8 est abrogée.
+Art. 149
 
 Dispositions transitoires
 
@@ -246,9 +247,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2001.
 
-6
 7
 8
+9
 
 4
 
@@ -261,13 +262,13 @@ matière d’approvisionnement économique du pays (RS 531.12).
 Stockage obligatoire de céréales
 
 531.215.17
-Annexe 19
+Annexe 110
 (art. 1, al. 1)
 
 Liste de marchandises
 1. Céréales
 Numéro du tarif Description de la marchandise
-douanier10
+douanier11
 
 1001.
 
@@ -285,9 +286,9 @@ douanier10
 
 Froment (blé) et méteil:
 – froment (blé) dur, pour l’alimentation humaine, importé dans les limites du
-contingent tarifaire (c. no 26)11
+contingent tarifaire (c. no 26)12
 – autres, pour l’alimentation humaine, importé dans les limites du contingent
-tarifaire (c. no 27)12
+tarifaire (c. no 27)13
 Seigle, pour l’alimentation humaine, importé dans les limites du contingent
 tarifaire (c. no 27)12
 Sorgho à grains, pour l’alimentation humaine, importé dans les limites
@@ -300,15 +301,15 @@ tarifaire (c. no 27)12
 – Triticale, pour l’alimentation humaine, importée dans les limites du
 contingent tarifaire (c. no 27)12
 – Autres céréales, pour l’alimentation humaine, importées dans les limites du
-contingent tarifaire (c. no 27)12
+contingent tarifaire (c. no 27)13
 
 2. ...
 
-9
-
 10
+
 11
 12
+13
 
 Mise à jour selon le ch. 4 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I
 des O du DFE du 21 janv. 2004 (RO 2004 639), du 5 juillet 2004 (RO 2004 3865),
@@ -1657,7 +1658,7 @@ pour l’alimentation des animaux
 
 Défense économique
 
-Annexe 213
+Annexe 214
 (art. 7)
 
 Quantités permettant une libération de l’obligation de
@@ -1679,7 +1680,7 @@ selon l’art. 5, al. 1.
 Est libérée de l’obligation de conclure un contrat de stockage obligatoire toute personne qui, en qualité d’importateur et par année civile, importe moins de 2000 t
 d’aliments riches en énergie et en protéines selon l’annexe 1, ch. 3.
 
-13
+14
 
 20
 
