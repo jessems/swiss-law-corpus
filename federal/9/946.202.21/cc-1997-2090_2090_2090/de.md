@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2090_2090_2090"
 title: "Verordnung vom 3. September 1997 über die Kontrolle von Chemikalien mit ziviler und militärischer Verwendungsmöglichkeit (Chemikalienkontrollverordnung, ChKV)"
 short: "ChKV"
 lang: "de"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2090_2090_2090/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2090_2090_2090-20010201-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2090_2090_2090/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2090_2090_2090-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und militärischer Verwendungsmöglichkeit
 946.202.21
 
 (Chemikalienkontrollverordnung, ChKV)
-vom 3. September 1997 (Stand am 13. Februar 2001)
+vom 3. September 1997 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4, 11 und 22 Absatz 1 des Güterkontrollgesetzes vom
@@ -43,7 +43,9 @@ Produktion: die Bildung einer Chemikalie durch chemische oder biochemische Reakt
 
 b.
 
-Verarbeitung: ein physikalischer Prozess, wie z. B. Formulieren, Extrahieren oder Reinigen, in dem eine Chemikalie nicht in eine andere umgewandelt wird;
+Verarbeitung: ein physikalischer Prozess, wie z. B. Formulieren, Extrahieren
+oder Reinigen, in dem eine Chemikalie nicht in eine andere umgewandelt
+wird;
 
 c.
 
@@ -65,8 +67,8 @@ f.
 Anlage: die für die Produktion, Verarbeitung oder Verbrauch einer Chemikalie notwendige Kombination von Anlageteilen und Ausrüstungen;
 
 AS 1997 2090
-1
 SR 946.202
+1
 2
 SR 0.515.08
 
@@ -214,16 +216,19 @@ a.
 
 Angaben über das Werk, seinen genauen Standort mit Anschrift und die Bezeichnung der Firma, die es betreibt;
 
-b. Angaben über alle Betriebe innerhalb des Werkes, in denen eine meldepflichtige Tätigkeit nach Absatz 1 durchgeführt wurde oder voraussichtlich
 3
 
 946.202.21
 
 Aussenhandel
 
+b.
+
+Angaben über alle Betriebe innerhalb des Werkes, in denen eine meldepflichtige Tätigkeit nach Absatz 1 durchgeführt wurde oder voraussichtlich
 durchgeführt werden wird, mit Bezeichnung der genauen Standorte und der
 Firmen, die sie betreiben, sowie ihre hauptsächlichen Tätigkeiten und die
 Produktionskapazitäten für die gemeldeten Chemikalien;
+
 c.
 
 die genaue Bezeichnung der Chemikalien, mit Angaben der jeweiligen Mengen und Verwendungszwecke;
@@ -279,14 +284,9 @@ spätestens 90 Tage vor Jahresbeginn eine Meldung über die voraussichtlichen T�
 
 3 Die jährlichen Meldungen enthalten mindestens folgende Angaben:
 
-a.
-
 5
 
 4
-
-Angaben über das Werk, seinen genauen Standort mit Anschrift sowie die
-Bezeichnung der Firma, die es betreibt;
 
 Fassung gemäss Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 (AS 2001 316).
@@ -294,6 +294,11 @@ Fassung gemäss Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 Chemikalienkontrollverordnung
 
 946.202.21
+
+a.
+
+Angaben über das Werk, seinen genauen Standort mit Anschrift sowie die
+Bezeichnung der Firma, die es betreibt;
 
 b.
 
@@ -342,6 +347,9 @@ fe oder Kohlenwasserstoffverbindungen produzieren.
 3 Die Meldungen haben spätestens 60 Tage nach Jahresende zu erfolgen und minde-
 
 stens folgende Angaben zu enthalten:
+
+6
+
 a.
 
 Angaben über das Werk, seinen genauen Standort mit Anschrift, die Bezeichnung der Firma, die es betreibt und seine hauptsächlichen Tätigkeiten;
@@ -355,24 +363,21 @@ c.
 die Anzahl der Betriebe im Werk, welche über 30 t einer PSF-Chemikalie
 produzierten, mit Angabe der Produktionsmengen.
 
-Art. 12
-
-Meldepflichten für Mittel zur Bekämpfung von Unruhen
-
-1 Der Erwerb von Mitteln zur Bekämpfung von Unruhen, d. h. Mittel, welche Che-
-
-mikalien enthalten, die den Menschen spontan und für kurze Zeit irritieren oder
-6
-
 Fassung gemäss Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 (AS 2001 316).
 
 5
 
 946.202.21
+Art. 12
 
 Aussenhandel
 
+Meldepflichten für Mittel zur Bekämpfung von Unruhen
+
+1 Der Erwerb von Mitteln zur Bekämpfung von Unruhen, d. h. Mittel, welche Che-
+
+mikalien enthalten, die den Menschen spontan und für kurze Zeit irritieren oder
 handlungsunfähig machen («Tränengas»), ist spätestens nach zehn Tagen zu melden,
 unter Angabe der chemischen Bezeichnung der aktiven Komponente(n) und der entsprechenden CAS-Nummer(n).
 2 Von der Meldepflicht ausgenommen sind Mittel, die als aktive Komponenten aus-
@@ -413,6 +418,12 @@ Chemikalien der Liste 1 ohne Rücksicht auf deren Konzentration.8
 2 Das Gesuch für eine Bewilligung ist spätestens 40 Tage vor der Ein- oder Ausfuhr
 
 einzureichen und enthält folgende Angaben:
+
+7
+8
+
+6
+
 a.
 
 die chemische Bezeichnung mit CAS-Nummer und die genaue Menge der
@@ -431,19 +442,6 @@ d.
 eine Bestätigung, dass die Chemikalie ausschliesslich für Zwecke der Forschung, der Medizin, der Pharmazeutik oder für Schutzzwecke verwendet
 wird;
 
-e.
-
-eine Bestätigung, dass die Chemikalie nicht wieder ausgeführt wird.
-
-3 Bei einer Ausfuhr hat der Exporteur die Angaben nach Absatz 2 vom Empfangs-
-
-staat bescheinigen zu lassen.
-
-7
-8
-
-6
-
 Eingefügt durch Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 (AS 2001 316).
 Fassung gemäss Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
@@ -451,8 +449,15 @@ Fassung gemäss Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 
 Chemikalienkontrollverordnung
 
+e.
+
 946.202.21
 
+eine Bestätigung, dass die Chemikalie nicht wieder ausgeführt wird.
+
+3 Bei einer Ausfuhr hat der Exporteur die Angaben nach Absatz 2 vom Empfangs-
+
+staat bescheinigen zu lassen.
 4 Der Inhaber einer Bewilligung hat spätestens 60 Tage nach Jahresende eine Mel-
 
 dung über die effektiv ein- und ausgeführten Mengen je Herkunfts- oder Bestimmungsland zu erstatten. Bei Mischungen ist der entsprechende Anteil der bewilligungspflichtigen Chemikalie anzugeben.
@@ -470,8 +475,9 @@ gegenüber Nichtvertragsstaaten
 1 Die Ein- und Ausfuhr von Chemikalien der Liste 2 von und nach Nichtvertrags-
 
 staaten ist verboten.
-2 Dieses Verbot gilt auch für Mischungen mit Chemikalien der Liste 2 mit Ausnahme von:
+2 Dieses Verbot gilt auch für Mischungen mit Chemikalien der Liste 2 mit Aus-
 
+nahme von:
 a.
 
 Produkten, die weniger als 1 Gewichtsprozent einer Chemikalie der Liste 2A
@@ -497,6 +503,10 @@ nach Vertragsstaaten
 ligung.
 2 Die Bewilligungspflicht gilt auch für:
 
+9
+10
+11
+
 a.
 
 Chemikalien der Liste 2A in Mischungen mit einer Konzentration von über
@@ -507,22 +517,9 @@ b.
 Chemikalien der Liste 2B in Mischungen mit einer Konzentration von über
 30 Gewichtsprozent.
 
-Art. 14b12
-
-Bewilligungspflicht für die Ausfuhr von Chemikalien der Liste 3
-
-1 Die Ausfuhr von Chemikalien der Liste 3 bedarf einer Bewilligung.
-
-9
-10
-11
-12
-
 Eingefügt durch Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 (AS 2001 316).
 Fassung gemäss Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
-(AS 2001 316).
-Eingefügt durch Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 (AS 2001 316).
 Eingefügt durch Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 (AS 2001 316).
@@ -530,11 +527,14 @@ Eingefügt durch Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 7
 
 946.202.21
+Art. 14b12
 
 Aussenhandel
 
-2 Die Bewilligungspflicht gilt auch für Chemikalien der Liste 3 in Mischungen mit
+Bewilligungspflicht für die Ausfuhr von Chemikalien der Liste 3
 
+1 Die Ausfuhr von Chemikalien der Liste 3 bedarf einer Bewilligung.
+2 Die Bewilligungspflicht gilt auch für Chemikalien der Liste 3 in Mischungen mit
 einer Konzentration von über 30 Gewichtsprozent.
 3 Für die Ausfuhr von Chemikalien der Liste 3 an Nichtvertragsstaaten hat der
 
@@ -571,10 +571,10 @@ dung über die effektiv ausgeführten Mengen an Chemikalien der Listen 2 und 3 j
 Bestimmungsland zu erstatten. Bei Mischungen ist der Anteil der meldepflichtigen
 Chemikalie anzugeben.
 2 Die Einfuhr von Chemikalien der Listen 2 und 3 unterliegt der Meldepflicht. Der
+
 Importeur hat spätestens 60 Tage nach Jahresende eine Meldung über die effektiv
 eingeführten Mengen an Chemikalien der Listen 2 und 3 je Herkunftsland zu erstatten. Diese Meldepflicht gilt auch für die in den Artikeln 14a Absatz 2 und 14b
 Absatz 2 genannten Mischungen. Bei Mischungen ist der Anteil der meldepflichtigen Chemikalie anzugeben.
-
 Art. 15
 
 Diplomatische oder konsularische Vertretungen und internationale
@@ -582,35 +582,36 @@ Organisationen
 
 Lieferungen von und an diplomatische oder konsularische Vertretungen sowie von
 und an internationale Organisationen in der Schweiz und im Fürstentum Liechtenstein sind den Ein- und Ausfuhren gleichgestellt und unterliegen denselben Bewilligungs- und Meldepflichten.
-Art. 16
 
-Nachweis der bewilligungsfreien Ausfuhr
-
-1 Wer Chemikalien ausführt, die unter die Zolltarifkapitel15 28, 29, 30 (nur die Tarif-
-
-nummern 3002.1000/9000), 34, 36–40 und 81 fallen und deren Ausfuhr nicht der
-
+12
 13
 14
-15
 
 8
 
+Eingefügt durch Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
+(AS 2001 316).
 SR 0.515.08
 Eingefügt durch Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 (AS 2001 316).
-SR 632.10 Anhang
-
-946.202.21
 
 Chemikalienkontrollverordnung
 
-Bewilligungspflicht unterliegt, muss auf der Ausfuhrdeklaration den Vermerk
-«bewilligungsfrei» anbringen.
-2 Auf Verlangen des Staatssekretariats für Wirtschaft (seco)16 muss mit entsprechen-
+Art. 1615
 
-den Unterlagen jederzeit nachgewiesen werden können, dass der Export zu Recht
-bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der zollamtlichen Abfertigung.
+946.202.21
+
+Nachweis der bewilligungsfreien Ausfuhr
+
+1 Wer Chemikalien ausführt, die unter die Zolltarifkapitel15 28, 29, 30 (nur die
+
+Tarifnummern 3002.1000/9000), 34, 36–40 und 81 fallen und deren Ausfuhr nicht
+der Bewilligungspflicht unterliegt, muss auf der Ausfuhrzollanmeldung den Vermerk «bewilligungsfrei» anbringen.
+2 Auf Verlangen des Staatssekretariats für Wirtschaft (SECO) muss mit entspre-
+
+chenden Unterlagen jederzeit nachgewiesen werden können, dass der Export zu
+Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der
+Zollveranlagung.
 Art. 17
 
 Durchfuhr
@@ -620,80 +621,68 @@ Durchfuhr
 Abklärungen anhalten.
 2 Soweit das Ursprungsland die Ausfuhr von Chemikalien der Listen 1 bis 3 be-
 
-schränkt, ist deren Durchfuhr verboten, wenn die verfügungsberechtigte Person
-nicht einen nach den Vorschriften des Ursprungslandes rechtmässigen Versand nach
-dem neuen Bestimmungsland nachweisen kann.
+schränkt, ist deren Durchfuhr verboten, wenn die verfügungsberechtigte Person nicht
+einen nach den Vorschriften des Ursprungslandes rechtmässigen Versand nach dem
+neuen Bestimmungsland nachweisen kann.
 Der Nachweis über den rechtmässigen Versand nach dem neuen Bestimmungsland
 ist beim Eintritt der Chemikalie in das schweizerische Zollgebiet zu erbringen. In
 begründeten Fällen kann eine Nachfrist gewährt werden.
 
 3
 
-4 Besteht Grund zur Annahme, dass eine Durchfuhr dem CWÜ widerspricht, so verbietet das seco die Durchfuhr.
-5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem Zollager.
+4 Besteht Grund zur Annahme, dass eine Durchfuhr dem CWÜ widerspricht, so ver-
+
+bietet das SECO die Durchfuhr.
+5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem offenen Zolllager,
+
+einem Lager für Massengüter oder einem Zollfreilager.16
 
 4. Abschnitt: Bewilligungs- und Meldeverfahren
 Art. 18
 
 Bewilligungsstelle
 
-Bewilligungsstelle ist das seco im EVD.
+Bewilligungsstelle ist das SECO im EVD.
 Art. 19
 
 Zuzug von Experten zur technischen Beratung
 
-1 Das seco
+1 Das SECO kann zur technischen Beratung andere Bundesstellen, namentlich das
 
-kann zur technischen Beratung andere Bundesstellen, namentlich das
 AC-Laboratorium Spiez (ACLS), die Schweizerische Gesellschaft für Chemische
 Industrie (SGCI) oder andere fachkundige Organisationen sowie Experten beiziehen.
 
-2 Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung
-
-des Amtsgeheimnisses
-buches17 verpflichtet.
-
+15
 16
-17
 
-im
-
-Sinne
-
-von
-
-Artikel
-
-320
-
-des
-
-Strafgesetz-
-
-Ausdruck gemäss Art. 21 Ziff. 12 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
-(AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
-SR 311.0
+Fassung gemäss Anhang 4 Ziff. 64 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 64 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 9
 
 946.202.21
 
-Art. 20
-
 Aussenhandel
+
+2 Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung
+des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches17 verpflichtet.
+
+Art. 20
 
 Gesuche von grundsätzlicher Tragweite
 
 1 Über Gesuche von grundsätzlicher, insbesondere politischer Tragweite entscheidet
 
-das seco im Einvernehmen mit den zuständigen Stellen des EDA und des VBS sowie nach Anhören der zuständigen Stelle des Eidgenössischen Justiz- und Polizeidepartementes.
+das SECO im Einvernehmen mit den zuständigen Stellen des EDA und des VBS sowie nach Anhören der zuständigen Stelle des Eidgenössischen Justiz- und Polizeidepartementes.
 2 Kommt keine Einigung zustande, entscheidet auf Antrag des EVD der Bundesrat.
 
 Art. 21
 
 Meldestelle
 
-Meldestelle ist das ACLS, das als Fachstelle im Auftrag des seco die Meldungen
+Meldestelle ist das ACLS, das als Fachstelle im Auftrag des SECO die Meldungen
 sammelt, überprüft und nach Massgabe des CWÜ18 zusammenstellt.
 Art. 22
 
@@ -729,21 +718,15 @@ Verweigerung der Bewilligung
 1 Bewilligungen werden verweigert, wenn die beabsichtigte Tätigkeit dem CWÜ20
 
 widerspricht.
-2 Die
 
-Bewilligung für Produktion, Verarbeitung, Verbrauch oder Lagerung von
-Chemikalien der Liste 1 wird insbesondere verweigert, wenn:
-a.
-
+17
 18
 19
 20
 
 10
 
-die beabsichtigte Tätigkeit nicht Zwecken der Forschung, der Medizin oder
-der Pharmazeutik dient;
-
+SR 311.0
 SR 0.515.08
 Fassung gemäss Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
 (AS 2001 316).
@@ -752,6 +735,15 @@ SR 0.515.08
 Chemikalienkontrollverordnung
 
 946.202.21
+
+2 Die
+
+Bewilligung für Produktion, Verarbeitung, Verbrauch oder Lagerung von
+Chemikalien der Liste 1 wird insbesondere verweigert, wenn:
+a.
+
+die beabsichtigte Tätigkeit nicht Zwecken der Forschung, der Medizin oder
+der Pharmazeutik dient;
 
 b.
 
@@ -781,7 +773,7 @@ dritten Staat wieder ausgeführt werden sollen;
 b.
 
 Chemikalien der Listen 2 und 3 für andere als für industrielle, landwirtschaftliche, forschungsbezogene, medizinische, pharmazeutische oder
-sontige friedliche Zwecke bestimmt sind;
+sonstige friedliche Zwecke bestimmt sind;
 
 c.
 
@@ -810,7 +802,6 @@ erfüllt sind.
 3 Bewilligungen können widerrufen werden, wenn die daran geknüpften Bedingun-
 
 gen und Auflagen nicht eingehalten werden.
-
 21
 
 Fassung gemäss Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
@@ -837,7 +828,8 @@ Inspektionsteam und Begleitequipe
 
 Inspektionen durch Vertreter der Organisation (Inspektionsteam) finden in Anwesenheit einer Begleitequipe statt. Diese setzt sich aus Vertretern der Bundesbehörden
 zusammen. Die Begleitequipe arbeitet eng mit den Vertretern der Inspektionsstätten
-zusammen. Die Leitung der Begleitequipe obliegt dem seco, mit Ausnahme von Inspektionen im Verantwortungsbereich des VBS und im Umfeld von militärischen
+zusammen. Die Leitung der Begleitequipe obliegt dem SECO, mit Ausnahme von
+Inspektionen im Verantwortungsbereich des VBS und im Umfeld von militärischen
 Anlagen. In diesen Fällen wird die Begleitequipe vom Generalstab VBS geleitet.
 Art. 30
 
@@ -877,8 +869,7 @@ a.
 12
 
 eine Person zu benennen, die befugt ist, alle zur Durchführung der Inspektion erforderlichen betriebsinternen Anweisungen zu geben, Entscheidungen
-im Namen der Verpflichteten zu treffen, sowie die für die Erfüllung der
-Duldungs- und Mitwirkungspflichten verantwortlich ist;
+im Namen der Verpflichteten zu treffen, sowie die für die Erfüllung der Duldungs- und Mitwirkungspflichten verantwortlich ist;
 
 Chemikalienkontrollverordnung
 
@@ -919,9 +910,8 @@ zu unterstützen;
 h.
 
 dem Inspektionsteam durch Vorlage geeigneter Unterlagen oder auf sonstige
-Weise darzulegen, dass Teile und Gegenstände der Inspektionsstätte, zu denen im Laufe der Inspektion oder Untersuchung kein Zugang gewährt
-wurde, nicht für Zwecke verwendet wurden oder werden, die nach dem
-CWÜ verboten sind;
+Weise darzulegen, dass Teile und Gegenstände der Inspektionsstätte, zu denen im Laufe der Inspektion oder Untersuchung kein Zugang gewährt wurde, nicht für Zwecke verwendet wurden oder werden, die nach dem CWÜ
+verboten sind;
 
 i.
 
@@ -936,9 +926,19 @@ den Bundesbehörden die für die Aushandlung und den Abschluss von Inspektionsve
 
 Auslagen für Fernmeldeverbindungen, Dolmetscherdienste, Beförderungsmittel, Arbeitsräume, Unterkunft, Verpflegung und ärztliche Betreuung, die
 den Verpflichteten durch Kontrollmassnahmen der Organisation entstehen, werden
-von dieser zurückerstattet. Entsprechende Anträge können beim seco eingereicht
+von dieser zurückerstattet. Entsprechende Anträge können beim SECO eingereicht
 werden.
+
+22
+
+SR 0.515.08
+
+13
+
+946.202.21
 Art. 32
+
+Aussenhandel
 
 Inspektionsbefugnisse
 
@@ -947,21 +947,9 @@ Inspektionsbefugnisse
 CWÜ23 erforderlich ist, ist das Inspektionsteam insbesondere befugt:
 a.
 
-22
-23
-
 Grundstücke und Räume während der üblichen Betriebs- und Geschäftszeiten zu betreten und zu besichtigen;
 
-SR 0.515.08
-SR 0.515.08
-
-13
-
-946.202.21
-
 b.
-
-Aussenhandel
 
 die nach dem CWÜ zugelassene Ausrüstung unter Berücksichtigung der in
 der Anlage bestehenden Sicherheitsvorschriften zu benützen;
@@ -1012,6 +1000,8 @@ Inspektionsbegleitung
 
 rung einer wirksamen und fristgerechten Inspektion unter Wahrung der schutzwürdigen Interessen der Verpflichteten. Ihre Verantwortung umfasst insbesondere:
 
+23
+
 14
 
 a.
@@ -1032,6 +1022,12 @@ d.
 nach Absprache mit den Verpflichteten über die Verfügbarkeit vertraulicher
 Informationen für die Inspektoren zu entscheiden;
 
+SR 0.515.08
+
+Chemikalienkontrollverordnung
+
+946.202.21
+
 e.
 
 auf Verlangen der Verpflichteten dafür zu sorgen, dass bestimmte Informationen den inspizierten Bereich nicht verlassen;
@@ -1048,10 +1044,6 @@ g.
 h.
 
 den Bericht mit den vorläufigen Feststellungen des Inspektionsteams entgegenzunehmen und den Verpflichteten eine Kopie zugänglich zu machen.
-
-Chemikalienkontrollverordnung
-
-946.202.21
 
 2 Die Haftung für Schäden, die auf widerrechtliches Verhalten der Bundesvertreter
 
@@ -1074,6 +1066,11 @@ Durchsetzung ihrer Rechtsansprüche.
 Art. 34a
 Nach Artikel 15 des Güterkontrollgesetzes vom 13. Dezember 199626 wird mit Haft
 oder Busse bis zu 100 000 Franken bestraft:
+
+24
+25
+26
+
 a.
 
 wer vorsätzlich oder fahrlässig gegen die Meldepflicht in den Artikeln 5, 7,
@@ -1085,6 +1082,17 @@ b.
 
 wer Inspektionen nach Artikel 31 dieser Verordnung verhindert oder sich
 weigert, seine Mitwirkungspflicht bei solchen Inspektionen zu erfüllen.
+
+SR 170.32
+Eingefügt durch Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
+(AS 2001 316).
+SR 946.202
+
+15
+
+946.202.21
+
+Aussenhandel
 
 7. Abschnitt: Schlussbestimmungen27
 Art. 35
@@ -1100,25 +1108,6 @@ Art. 36
 
 keiten im abgelaufenen Kalenderjahr sind erstmals in Bezug auf das Jahr 1997 zu
 machen.
-24
-25
-26
-27
-28
-
-SR 170.32
-Eingefügt durch Ziff. I der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001
-(AS 2001 316).
-SR 946.202
-Ursprünglich 6. Abschnitt
-[AS 1997 17 916]
-
-15
-
-946.202.21
-
-Aussenhandel
-
 2 Die jährlichen Meldungen nach den Artikeln 5, 7 und 9 betreffend die voraussicht-
 
 lichen Tätigkeiten im kommenden Kalenderjahr sind erstmals in Bezug auf das Jahr
@@ -1129,4 +1118,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1997 in Kraft.
 
+27
+28
+
 16
+
+Ursprünglich 6. Abschnitt
+[AS 1997 17 916]
