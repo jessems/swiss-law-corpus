@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/43674/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/43680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -16,18 +16,26 @@ gestützt auf Art. 31 Abs. 1 der Kantonsverfassung 1 ,
 nach Einsicht in die Botschaft der Regierung vom 2. März 2004 2 ,
 beschliesst 3 :
 I.
-Art.
 
 Geltungsbereich und Haushaltsgrundsätze
+
+Art.
+1
+
 1
 
 Geltungsbereich
 
-1 Dieses Gesetz regelt insbesondere die Führung des Finanzhaushaltes.
-2 Es gilt für die kantonale Verwaltung sowie für deren unselbständige Anstalten und die kantonalen Gerichte.
-3 Für die Gemeinden und die selbständigen öffentlich-rechtlichen Anstalten sowie für die Kantonale Pensionskasse und
+4 Dieses Gesetz regelt insbesondere die Führung des Finanzhaushaltes sowie die wirkungsorientierte Steuerung der
 
-die kantonale Arbeitslosenkasse gilt es sinngemäss, soweit nicht besondere Bestimmungen vorliegen.
+staatlichen Leistungen.
+2 Es gilt für die kantonale Verwaltung sowie für deren unselbständige Anstalten und die kantonalen Gerichte.
+3
+
+5 Für die Gemeinden und die selbständigen öffentlich-rechtlichen Anstalten sowie für die Kantonale Pensionskasse
+
+und die kantonale Arbeitslosenkasse gelten die Vorgaben über die Führung des Finanzhaushaltes sinngemäss, soweit
+nicht besondere Bestimmungen und Verhältnisse vorliegen.
 Art.
 
 2
@@ -132,12 +140,11 @@ Verpflichtungen für Spezialfinanzierungen sowie das Eigenkapital ausgewiesen.
 Aufwandüberschüssen der Laufenden Rechnung verwendet.
 Art.
 
-8
+8 6
 
 Kosten- und Leistungsrechnung
 
-Für die Ermittlung von Leistungsentgelten oder zur wirtschaftlichen Aufgabenerfüllung sind, soweit erforderlich und für
-die betriebliche Steuerung zweckmässig, Kosten- und Leistungsrechnungen zu führen.
+Die Dienststellen führen eine zweckmässige Kosten- und Leistungsrechnung.
 Art.
 
 9
@@ -161,10 +168,10 @@ Landerwerbungen, sofern diese veräusserlich sind.
 
 steht in eigener Kompetenz der Regierung zu. Sie kann diese Kompetenz für Geschäfte von geringerer Tragweite an das
 Finanzdepartement delegieren.
-3 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar und auf längere Zeit der
+3 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar und auf längere Zeit der Erfüllung
 
-Erfüllung öffentlicher Aufgaben dienen. Es besteht insbesondere aus Sachanlagen, Investitionsbeiträgen sowie Darlehen
-und Beteiligungen, wenn damit eine Einflussnahme im kantonalen Interesse beabsichtigt ist.
+öffentlicher Aufgaben dienen. Es besteht insbesondere aus Sachanlagen, Investitionsbeiträgen sowie Darlehen und
+Beteiligungen, wenn damit eine Einflussnahme im kantonalen Interesse beabsichtigt ist.
 4 Wird ein Vermögenswert für die Erfüllung einer öffentlichen Aufgabe dauernd nicht mehr benötigt, überträgt ihn die
 
 Regierung ins Finanzvermögen.
@@ -265,22 +272,39 @@ jährlichen Budgets fest.
 Ergebnisse sind dem Grossen Rat zur Kenntnis zu bringen.
 Art.
 
-18
+18 7
 
 Budget
 
-1 Das Budget ist nach dem organisatorischen Aufbau der Verwaltung und dem Kontenrahmen für die
+1 Das Budget ist nach dem organisatorischen Aufbau der Verwaltung und der Struktur der Produktgruppen gegliedert.
+2 Der Grosse Rat legt die Globalbudgets für die Dienststellen fest 8
+3 Er beschliesst als separate Kredite:
 
-Verwaltungsrechnung zu gliedern.
-2 Fehlt zur Zeit der Budgetierung für eine voraussehbare Ausgabe oder Einnahme noch die rechtskräftige Bewilligung
+a)
+
+die Beiträge der Laufenden Rechnung und der Investitionsrechnung;
+
+b)
+
+besondere Ausgaben- und Einnahmen-Rubriken ausserhalb der Dienststellen;
+
+c)
+
+Investitionsausgaben für kantonseigene Hochbauten und für den Strassenbau;
+
+d)
+
+Darlehen und Beteiligungen.
+
+4 Fehlt zur Zeit der Budgetierung für eine voraussehbare Ausgabe oder Einnahme noch die rechtskräftige Bewilligung
 
 des Volkes, des Parlamentes oder des Bundes, sind die dafür bestimmten Kredite mit einem Sperrvermerk zu versehen.
 Sie bleiben gesperrt, bis die Rechtsgrundlage in Kraft ist.
-3 Vom Grossen Rat allfällig vorgenommene globale Kreditkürzungen bestimmter Aufwandgruppen,
+5 Vom Grossen Rat allfällig vorgenommene globale Kreditkürzungen bestimmter Organisationseinheiten oder
 
-Organisationseinheiten oder Aufgabenbereiche sind von der Regierung kontengenau festzulegen. Diese Konkretisierung
-bedarf der Genehmigung durch die Geschäftsprüfungskommission.
-4 Genehmigt der Grosse Rat das Budget in Teilbereichen oder als Ganzes bis am 31. Dezember des Vorjahres nicht, gilt
+Aufgabenbereiche sind von der Regierung kreditbezogen festzulegen. Diese Konkretisierung bedarf der Genehmigung
+durch die Geschäftsprüfungskommission.
+6 Genehmigt der Grosse Rat das Budget in Teilbereichen oder als Ganzes bis am 31. Dezember des Vorjahres nicht, gilt
 
 für die noch nicht genehmigten Bereiche der Antrag der Regierung. Bis zur vollständigen Genehmigung des Budgets
 dürfen nur die notwendigen und dringenden Ausgaben getätigt werden.
@@ -342,18 +366,24 @@ für jährliche Mehrausgaben bis 20 Prozent eines Verpflichtungskredites;
 
 h)
 
-4 Für Kreditumlagerungen im Bereich der Personalaufwendungen der kantonalen Verwaltung sowie jeweils
+9 für Mehrausgaben im Rahmen eines Verpflichtungskredites zur Erfüllung mehrjähriger Leistungsaufträge des
 
-innerhalb der Sachaufwandkredite einer Dienststelle und der Ausbaukredite der einzelnen Strassenkategorien;
+Bundes oder des Grossen Rates;
+10 für Kreditumlagerungen im Bereich der Personalaufwendungen der kantonalen Verwaltung sowie zwischen
+
 i)
 
-für Ausgaben, welche die Regierung in eigener Kompetenz beschliessen kann.
+Globalbudgets einer Dienststelle und der Ausbaukredite der einzelnen Strassenkategorien;
+k)
+3
 
-3 Die Regierung legt für die Ausgaben nach Absatz 2 Buchstabe d) bis i) stufengerechte Bewilligungsverfahren fest.
+11 für Ausgaben, welche die Regierung in eigener Kompetenz beschliessen kann.
+
+12 Die Regierung legt für die Ausgaben nach Absatz 2 Buchstabe d) bis k) stufengerechte Bewilligungsverfahren fest.
 
 Art.
 
-21 5
+21 13
 
 Kantons- und Verwaltungsgericht
 
@@ -409,7 +439,7 @@ Art.
 
 Ausgabenkompetenzen
 
-1 Für die Kompetenz zur Bewilligung neuer Ausgaben gelten die Bestimmungen über das Finanzreferendum 6 . Werden
+1 Für die Kompetenz zur Bewilligung neuer Ausgaben gelten die Bestimmungen über das Finanzreferendum 14 . Werden
 
 die Grenzen des fakultativen Finanzreferendums erreicht, ist eine besondere Botschaft an den Grossen Rat zu richten.
 2 Gebundene Ausgaben bewilligt der Grosse Rat
@@ -430,7 +460,12 @@ Verpflichtungen einzugehen.
 
 Dritter in ihrer Höhe rechtskräftig zugesichert sind oder wenn er vorbehaltlich bestimmter Leistungen Dritter bewilligt
 wird.
-3 Die jährlichen Leistungen richten sich nach den im Budget bereitgestellten Mitteln.
+3
+
+15 Die jährlichen Leistungen richten sich grundsätzlich nach den im Budget bereitgestellten Mitteln. Die Budgetkredite
+
+werden auf separaten Konten erfasst. Liegt ein mehrjähriger Leistungsauftrag des Bundes oder des Grossen Rates vor,
+richtet sich die jährliche Leistung nach dem Auftragsfortschritt.
 4 Der Verpflichtungskredit verfällt, wenn er nicht beansprucht wird oder sein Zweck erfüllt ist.
 5 Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit nicht ausreicht,
 
@@ -465,6 +500,7 @@ Beschluss oder Verfügung der zuständigen Instanz gewährt.
 2 Die Beiträge können soweit zweckmässig durch einen öffentlich-rechtlichen Vertrag gewährt und mit einem
 
 Leistungsauftrag verbunden werden. Solche Verträge müssen eine Kündigungsklausel enthalten.
+
 Art.
 
 27
@@ -496,9 +532,11 @@ b)
 ausreichende Eigenleistungen der Beitragsempfänger sicherzustellen;
 
 c)
-Art.
 
 die Beitragszusicherungen oder die Leistungsaufträge zeitlich zu befristen.
+
+Art.
+
 29
 
 Anrechenbare Aufwendungen und Pauschalierung
@@ -567,6 +605,7 @@ Kürzung und Rückerstattung
 
 oder zurückzufordern.
 2 Unrechtmässig bezogene oder zweckentfremdete oder nicht benötigte Beiträge sind mit Zinsen zurückzuerstatten.
+
 3 Die Rückforderung kann innerhalb eines Jahres seit der Feststellung geltend gemacht werden. Der
 
 Rückforderungsanspruch verjährt 20 Jahre nach Ausrichtung der Beiträge. Vorbehalten bleiben längere gesetzliche
@@ -596,25 +635,49 @@ Beitragscontrolling
 Die Regierung sorgt für ein zweckmässiges Beitragscontrolling. Der Grosse Rat ist regelmässig über die Ergebnisse zu
 orientieren.
 V.
-Art.
 
 Wirkungsorientierte Verwaltungsführung
-35
 
-Pilotprojekte
+Art.
 
-1 Zur befristeten Erprobung neuer Verwaltungsführungsmodelle (Pilotprojekte) kann der Grosse Rat für einzelne
+35 16
 
-Dienststellen und subventionierte Betriebe Abweichungen von den Bestimmungen dieses Gesetzes beschliessen. Die
-Grundsätze nach Artikel 2 bis Artikel 5 gelten uneingeschränkt.
-2 Der Grosse Rat verbindet die Kreditgewährung für Pilotprojekte mit übergeordneten Leistungs- und Wirkungsvorgaben.
-3 Die Regierung kann im Rahmen von Pilotprojekten Leistungsaufträge erteilen. Diese enthalten mindestens die
+Art.
 
+35a 17
+
+Grundsätze der Steuerung von Leistungen und Finanzen
+
+Für die Steuerung von Leistungen und Finanzen auf Verwaltungsebene gelten neben den allgemeinen
+Haushaltsgrundsätzen insbesondere die folgenden betriebswirtschaftlichen Grundsätze:
+a)
+
+Ausrichtung auf Wirkungen;
+
+b)
+
+Festlegung der zu erbringenden Leistungen in Form von Produkten und Produktgruppen:
+
+c)
+
+Verbindung der Leistungen in Form von Produktgruppen mit den finanziellen Mitteln.
+
+Art.
+
+35b 18
+
+Globalbudget
+
+Der Grosse Rat legt für jede Produktgruppe unter Berücksichtigung seiner Wirkungsvorgaben Globalbudgets fest.
+Art.
+
+35c 19
+
+Leistungsvereinbarungen
+
+Die Departemente schliessen mit den Dienststellen Leistungsvereinbarungen ab. Diese enthalten mindestens die
 Qualitäts-, Quantitäts- und zeitlichen Ziele, die zugeteilten Mittel, die Kriterien für die Leistungsmessung sowie die
-Instrumente der Kontrolle und Berichterstattung.
-4 Die Regierung orientiert jährlich den Grossen Rat über den Verlauf der Pilotprojekte und die daraus gewonnenen
-
-Erkenntnisse.
+Instrumente der Kontrolle und der Berichterstattung.
 VI.
 Art.
 
@@ -646,6 +709,7 @@ am massgebenden Stichtag.
 
 Bildungszentrums für Gesundheit und Soziales sowie einen Teil am Gemeindeanteil für die versicherten Lehrkräfte und
 Förster.
+
 Art.
 
 38
@@ -685,7 +749,6 @@ Art.
 
 er der Kantonalen Pensionskasse zum Aufbau von Wertschwankungsreserven während längstens 10 Jahren eine
 Garantie von höchstens 15 Prozent des Deckungskapitals. Erreichen die kasseneigenen Reserven 15 Prozent des
-
 Deckungskapitals, entfällt die Staatsgarantie endgültig.
 2 Nach erfolgter Ausfinanzierung überführt der Grosse Rat die Kantonale Pensionskasse in eine selbständige öffentlich-
 
@@ -725,7 +788,7 @@ die Regierung bei ihrer Finanzaufsicht über die kantonale Verwaltung.
 
 Finanz- und Verwaltungskontrolle.
 5 Sie bildet administrativ eine Dienststelle des Finanz- und Militärdepartementes.
-6 Der Grosse Rat erlässt nähere Bestimmungen zur Finanzkontrolle in einer Verordnung. 7
+6 Der Grosse Rat erlässt nähere Bestimmungen zur Finanzkontrolle in einer Verordnung. 20
 
 Art.
 
@@ -736,9 +799,9 @@ Prüfungskriterien und Aufgaben
 1 Die Finanzkontrolle übt ihre Finanzaufsicht nach den Kriterien der Ordnungsmässigkeit, der Rechtmässigkeit und der
 
 Wirtschaftlichkeit aus. Die Prüfung erfolgt nach allgemein anerkannten Revisionsgrundsätzen.
-2 Sie überprüft den gesamten Finanzhaushalt auf allen Stufen des Vollzugs. Dazu gehören unter anderem folgende
+2 Sie überprüft den gesamten Finanzhaushalt auf allen Stufen des Vollzugs.
 
-Aufgaben:
+Dazu gehören unter anderem folgende Aufgaben:
 a)
 
 die Überwachung der von den Dienststellen zu bewirtschaftenden und zu kontrollierenden Kredite;
@@ -761,21 +824,21 @@ Art.
 
 Ausführungsbestimmungen
 
-Die Regierung erlässt die Ausführungsbestimmungen. 8
+Die Regierung erlässt die Ausführungsbestimmungen. 21
 Art.
 
 45
 
 Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzhaushalt vom 7. Juni 1998 9 aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzhaushalt vom 7. Juni 1998 22 aufgehoben.
 Art.
 
 46
 
 Änderung von Erlassen
 
-Das Wasserrechtsgesetz vom 12. März 1995 10 wird wie folgt geändert:
+Das Wasserrechtsgesetz vom 12. März 1995 23 wird wie folgt geändert:
 Art. 13
 
 Beteiligungen des Kantons an Kraft-werkunternehmen
@@ -790,15 +853,26 @@ b)
 Im Falle der Aufstockung einer bestehenden Beteiligung: die Regierung. Dieser Entscheid ist endgültig.
 
 Art.
+1
 
 47
 
 Übergangsrecht
 
-Die mit In-Kraft-Treten dieses Gesetzes erforderlichen Überführungen von Vermögenswerten vom Finanz- ins
+24 Die wirkungsorientierte Verwaltungsführung wird in Etappen innerhalb von längstens fünf Jahren nach In-Kraft-
 
-Verwaltungsvermögen werden ohne weiteres Ausgabenbewilligungsverfahren über die Bestandesrechnung
-vorgenommen.
+Treten dieser Revision eingeführt. Die Departemente bestimmen, welche ihrer Dienststellen in welcher Etappe
+umstellen.
+2
+
+25 Bis zur Umstellung bleibt für die betroffenen Dienststellen das Finanzhaushaltsgesetz in der Fassung vom 18. Juni
+
+2004 gültig. Wirksam sind hingegen Revisionen, die unabhängig von der wirkungsorientierten Verwaltungsführung
+vorgenommen werden.
+26 Das Kantons- und das Verwaltungsgericht führen die wirkungsorientierte Verwaltungsführung nach GRiforma
+Grundsätzen innert fünf Jahren seit In-Kraft-Treten dieser Teilrevision ein.
+3
+
 Art.
 
 48
@@ -806,10 +880,10 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 11
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 27
 3 Artikel 10 Absatz 2, Artikel 18 Absatz 3, Artikel 20 Absatz 1 und Absatz 2 Buchstabe i), Artikel 21 und Artikel 46 treten
 
-nur in Kraft, wenn die Revision von Artikel 35 der Kantonsverfassung angenommen worden ist. 12
+nur in Kraft, wenn die Revision von Artikel 35 der Kantonsverfassung angenommen worden ist. 28
 4 Sofern die Revision von Artikel 35 der Kantonsverfassung abgelehnt wird, bleiben Artikel 9 Absatz 3, Artikel 18 Absatz
 
 1 und Artikel 20 des Finanzhaushaltsgesetzes vom 7. Juni 1998 unverändert in Kraft.
@@ -824,37 +898,117 @@ GRP 2004/05, 137
 
 4
 
-Fassung gemäss Art. 71, Ziff. 2 Personalgesetz, BR 170.400; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April 2007
+auf den 1. Mai 2007 in Kraft gesetzt.
 
 5
 
-Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Art. 1, Ziff. 11, AGS 2006, KA 4584; am 1. April 2007 in Kraft
-getreten.
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April 2007
+auf den 1. Mai 2007 in Kraft gesetzt.
 
 6
 
-Art. 16 Ziff. 4 KV, BR 110.100
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April 2007
+auf den 1. Mai 2007 in Kraft gesetzt.
 
 7
 
-BR 710.300
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April 2007
+auf den 1. Mai 2007 in Kraft gesetzt.
 
 8
 
-BR 710.110
+Im Sinne von Art. 35b
 
 9
 
-AGS 1998, 4099
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April 2007
+auf den 1. Mai 2007 in Kraft gesetzt.
 
 10
 
-BR 810.100
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
 
 11
 
-Mit RB vom 14. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
 
 12
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+13
+
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Art. 1, Ziff. 11, AGS 2006, KA 4584; am 1. April 2007 in
+Kraft getreten.
+
+14
+
+Art. 16 Ziff. 4 KV, BR 110.100
+
+15
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+16
+
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+17
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+18
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+19
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+20
+
+BR 710.300
+
+21
+
+BR 710.110
+
+22
+
+AGS 1998, 4099
+
+23
+
+BR 810.100
+
+24
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+25
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+26
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+27
+
+Mit RB vom 14. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
+
+28
 
 Die Revision von Art. 35 KV wurde mit Volksbeschluss vom 26. September 2004 angenommen.
