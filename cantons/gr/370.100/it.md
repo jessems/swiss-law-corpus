@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51018/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/51037/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -520,7 +520,7 @@ Termine
 1 Il ricorso deve essere inoltrato per iscritto all'autorità di ricorso entro 30 giorni dalla comunicazione della decisione
 
 impugnata.
-2 Il termine per il ricorso di disposizioni determinanti il corso della procedura e misure provvisionali è di dieci giorni.
+2 Il termine per l'impugnazione di disposizioni determinanti il corso della procedura e misure provvisionali è di dieci giorni.
 
 B.
 Art.
@@ -1053,19 +1053,24 @@ controversie derivanti da contratti di diritto pubblico;
 
 c)
 
-pretese di indennizzo risultanti da operazioni legittime di enti e istituti di diritto pubblico, se vi è una base legale per
-farlo e nessun'altra autorità è competente a giudicare;
+5 pretese di indennizzo risultanti dalla legge sulla responsabilità dello Stato;
 
 d)
 
-pretese pecuniarie risultanti da un rapporto di servizio pubblico, se nessun'altra autorità è competente a giudicare;
+6 pretese di indennizzo risultanti da operazioni legittime di enti e istituti di diritto pubblico, se vi è una base legale
+
+per farlo e nessun'altra autorità è competente a giudicare;
 
 e)
+
+pretese pecuniarie risultanti da un rapporto di servizio pubblico, se nessun'altra autorità è competente a giudicare;
+
+f)
 
 controversie di diritto pubblico e amministrativo assegnate per il giudizio al Tribunale amministrativo da una norma
 speciale;
 
-f)
+g)
 
 controversie a cui partecipano le Chiese riconosciute dallo Stato o i loro comuni parrocchiali, se sono assegnate al
 Tribunale amministrativo dalle Chiese di Stato o se viene invocato il diritto cantonale;
@@ -1075,11 +1080,11 @@ Tribunale amministrativo dalle Chiese di Stato o se viene invocato il diritto ca
 a)
 
 controversie ai sensi dell'articolo 73 della legge federale sulla previdenza professionale per la vecchiaia, i superstiti
-e l'invalidità (LPP) 5 ;
+e l'invalidità (LPP) 7 ;
 
 b)
 
-controversie ai sensi dell'articolo 47 della legge sulla sorveglianza degli assicuratori (LSA) 6 .
+controversie ai sensi dell'articolo 47 della legge sulla sorveglianza degli assicuratori (LSA) 8 .
 
 Art.
 
@@ -1169,7 +1174,6 @@ Oggetto
 1 Possono essere oggetto del ricorso di vigilanza atti o omissioni da parte di autorità amministrative, enti e istituti di diritto
 
 pubblico cantonale sottoposti alla vigilanza del Governo.
-
 2 Il ricorso è ricevibile solo se l'asserita violazione del diritto non può essere denunciata mediante rimedi giuridici o
 
 azione al Tribunale amministrativo o al Governo.
@@ -1267,10 +1271,11 @@ esborsi in contanti.
 nonché in base all'interesse e alle risorse economiche di chi deve assumersi le spese. In procedure dinanzi al Tribunale
 amministrativo che causano spese particolarmente elevate il limite delle tasse aumenta a 100 000 franchi. In caso di
 rinuncia ad una sentenza interamente motivata, la tassa di Stato viene adeguatamente ridotta.
-3 Per procedure dinanzi ad autorità amministrative cantonali, il Governo disciplina tramite ordinanza 7 le aliquote per la
+3 Per procedure dinanzi ad autorità amministrative cantonali, il Governo disciplina tramite ordinanza 9 le aliquote per la
 
 tassa di Stato, l'ammontare delle tasse per compilazioni e comunicazioni, nonché il rimborso degli esborsi in contanti.
-4 Per procedure dinanzi al Tribunale amministrativo, il Tribunale amministrativo disciplina tramite ordinanza 8
+
+4 Per procedure dinanzi al Tribunale amministrativo, il Tribunale amministrativo disciplina tramite ordinanza 10
 
 l'ammontare delle tasse per compilazioni e comunicazioni, nonché il rimborso degli esborsi in contanti.
 Art.
@@ -1368,7 +1373,7 @@ Mezzi coercitivi e comminatoria coercitiva
 
 a)
 
-esecuzione ai sensi della legge federale sull'esecuzione e sul fallimento 9 , se esse si riferiscono a pagamenti in
+esecuzione ai sensi della legge federale sull'esecuzione e sul fallimento 11 , se esse si riferiscono a pagamenti in
 denaro o a prestazioni di garanzia;
 
 b)
@@ -1381,7 +1386,7 @@ coercizione diretta contro l'obbligato o i suoi beni.
 
 2 È fatta salva l'azione penale contro l'obbligato, se essa è prevista dalla legge o è stata comminata dall'autorità
 
-conformemente all'articolo 292 del Codice penale svizzero 10 .
+conformemente all'articolo 292 del Codice penale svizzero 12 .
 3 Prima che l'autorità disponga l'esecuzione sostitutiva o la coercizione diretta, all'obbligato deve essere concesso un
 
 termine adeguato per l'adempimento dei suoi obblighi, facendogli esplicitamente presente le conseguenze in caso di
@@ -1402,11 +1407,11 @@ Abrogazioni
 
 a)
 
-Legge sulla giustizia amministrativa nel Cantone dei Grigioni del 9 aprile 1967 11 ;
+Legge sulla giustizia amministrativa nel Cantone dei Grigioni del 9 aprile 1967 13 ;
 
 b)
 
-Legge sulla procedura nelle pratiche amministrative e costituzionali del 3 ottobre 1982 12 .
+Legge sulla procedura nelle pratiche amministrative e costituzionali del 3 ottobre 1982 14 .
 
 2 Se atti normativi vigenti rinviano a disposizioni che vengono sostituite dalla presente legge, vengono applicate le
 
@@ -1417,10 +1422,10 @@ Art.
 
 Modifica del diritto previgente
 
-1 La modifica di leggi è disciplinata nell'appendice 13 .
+1 La modifica di leggi è disciplinata nell'appendice 15 .
 2 Se ordinanze emanate dal Gran Consiglio che non corrispondono alle disposizioni dell'articolo 32 capoverso 1 della
 
-Costituzione cantonale 14 sono in contraddizione con la presente legge per quanto attiene alla terminologia, al termine
+Costituzione cantonale 16 sono in contraddizione con la presente legge per quanto attiene alla terminologia, al termine
 d'impugnazione o alla garanzia delle vie di diritto, il Gran Consiglio può adeguarle alla presente legge tramite ordinanza.
 Art.
 
@@ -1435,9 +1440,9 @@ costituzionali del 3 ottobre 1982:
 
 Art. 36:
 1 Le autorità possono addebitare agli interessati spese per i loro atti d'ufficio.
-2 Se parecchi interessati insieme hanno chiesto o indotto ad un atto d'ufficio, essi rispondono solidalmente delle spese,
+2 Se parecchi interessati insieme hanno chiesto o indotto ad un atto d'ufficio, essi rispondono solidalmente delle
 
-per quanto l'autorità non decida diversamente.
+spese, per quanto l'autorità non decida diversamente.
 3 Le spese si ripartiscono in:
 
 2.
@@ -1456,9 +1461,9 @@ denaro sborsato in contanti, che comprende in modo particolare spese di traduzio
 spese procurate dalla procedura.
 
 Art. 40:
-1 La tassa di Stato varia da 10 a 20 000 franchi. L'ammontare delle tasse di compilazione e di comunicazione nonché il
+1 La tassa di Stato varia da 10 a 20 000 franchi. L'ammontare delle tasse di compilazione e di comunicazione nonché
 
-rimborso del denaro versato in contanti vengono regolati dal Governo mediante un'ordinanza.
+il rimborso del denaro versato in contanti vengono regolati dal Governo mediante un'ordinanza.
 2 Entro i limiti stabiliti per le tasse, la tassa di Stato va calcolata in base al volume e alla difficoltà della pratica nonché
 
 in base all'interesse e alle risorse economiche dell'obbligato ad assumersi le tasse.
@@ -1483,11 +1488,11 @@ Art.
 
 Referendum ed entrata in vigore
 
-1 La presente legge è soggetta a referendum facoltativo 15 .
-2 Il Governo stabilisce l'entrata in vigore 16 .
+1 La presente legge è soggetta a referendum facoltativo 17 .
+2 Il Governo stabilisce l'entrata in vigore 18 .
 3
 
-17 L'articolo 75 capoverso 4 entra in vigore soltanto quando sarà stata approvata la revisione parziale della
+19 L'articolo 75 capoverso 4 entra in vigore soltanto quando sarà stata approvata la revisione parziale della
 
 Costituzione cantonale del 31 agosto 2006. Se viene rifiutata, il testo della disposizione sarà modificato come segue: Per
 procedure dinanzi al Tribunale amministrativo, il Governo disciplina tramite ordinanza l'ammontare delle tasse per
@@ -1507,56 +1512,66 @@ Pagina 457
 
 4
 
-CSC 310.000
+CSC 173.000
 
 5
 
-RS 831.40
+Introduzione giusta l'art. 17, n. 3 della legge sulla responsabilità dello Stato, CSC 170.050; entrata in vigore il
+1° mag. 2007
 
 6
 
-RS 961.01
+Nuova numerazione delle lett. d - g giusta l'art. 17, n. 3 della legge sulla responsabilità dello Stato, CSC170.050; entrata
+in vigore il 1° mag. 2007
 
 7
 
-CSC 370.120
+RS 831.40
 
 8
 
-CSC 370.110
+RS 961.01
 
 9
 
-RS 281.11
+CSC 370.120
 
 10
 
-RS 311
+CSC 370.110
 
 11
 
-AGS 1967, 339; AGS 1985, 1569; AGS 1995, 3407 e AGS 2006, FUC 2006_702; CSC 370.100
+RS 281.1
 
 12
 
-AGS 1982, 1021 e AGS 2006, FUC 2006_703; CSC 370.500
+RS 311
 
 13
 
-L'appendice non è pubblicata nel CSC; vedi AGS 2006, FUC 2006_3402 e segg.
+AGS 1967, 339; AGS 1985, 1569; AGS 1995, 3407 e AGS 2006, FUC 2006_702; CSC 370.100
 
 14
 
-CSC 110.100
+AGS 1982, 1021 e AGS 2006, FUC 2006_703; CSC 370.500
 
 15
 
-Il termine di referendum è scaduto inutilizzato il 13 dic. 2006.
+L'appendice non è pubblicata nel CSC; vedi AGS 2006, FUC 2006_3402 e segg.
 
 16
 
-Posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+CSC 110.100
 
 17
+
+Il termine di referendum è scaduto inutilizzato il 13 dic. 2006.
+
+18
+
+Posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
+19
 
 La revisione parziale della Costituzione cantonale del 31 ago. 2006 è stata accettata dal Popolo il 26 nov. 2006.

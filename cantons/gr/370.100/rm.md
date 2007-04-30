@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51018/rm"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/51037/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -82,7 +82,7 @@ Ordinaziuns proceduralas e mesiras preventivas
 1 Per la durada da la procedura relascha l'autoritad – d'uffizi u sin dumonda – las ordinaziuns proceduralas e las mesiras
 
 preventivas necessarias per proteger ils dretgs ed ils interess dispitaivels da las persunas participadas.
-2 En cas d'ina autoritad collegiala è questa cumpetenza tar la parsura u tar il parsura ubain tar ina commembra u tar in
+2 En cas d'ina autoritad colleghiala è questa cumpetenza tar la parsura u tar il parsura ubain tar ina commembra u tar in
 
 commember ch'ella u ch'el ha designà.
 Art.
@@ -147,7 +147,7 @@ Prolungaziun
 
 1 Termins per meds legals sco er termins che vegnan designads en la lescha u tar la fixaziun expressivamain sco
 
-peremtoris, na pon betg vegnir prolungads.
+peremtorics, na pon betg vegnir prolungads.
 2 Auters termins pon per regla vegnir prolungads ina giada, sche motivs suffizients èn avant maun. La dumonda sto
 
 vegnir fatga avant la scadenza dal termin.
@@ -159,7 +159,7 @@ Restabiliment
 
 1 Termins negligids pon vegnir restabilids mo, sche la partida po cumprovar ch'i na saja betg stà pussaivel per ella u per
 
-sia represchentanta u per ses represchentant d'observar il termin pervi d'in impediment, dal qual els n'èn betg la culpa.
+sia represchentanta u per ses represchentant d'observar il termin pervia d'in impediment, dal qual els n'èn betg la culpa.
 2 La dumonda da restabiliment sto vegnir inoltrada entaifer 10 dis suenter la scadenza da l'impediment.
 
 2.
@@ -294,7 +294,7 @@ mintga entardament.
 2 Sche la procedura vegn introducida u manada da levsenn sco er sch'il bun cumportament envers las autoritads u
 
 envers las persunas cunparticipadas vegn violà grevamain, chastia l'autoritad che decida sezza en chaussa, e quai cun
-ina reprimanda u cun ina multa disciplinara fin a 1'000 francs.
+ina reprimanda u cun ina multa disciplinara fin a 1 000 francs.
 
 4.
 Art.
@@ -304,7 +304,7 @@ LIQUIDAZIUN
 
 Enclegientscha
 
-Per liquidar cumplettamain u parzialamain la procedura pon las partidas far in'enclegientscha, uschenavant ch'ellas
+Per liquidar cumplettamain u parzialmain la procedura pon las partidas far in'enclegientscha, uschenavant ch'ellas
 disponan da l'object da dispita u d'ina libertad da decider.
 Art.
 
@@ -314,7 +314,7 @@ Stritgada
 
 1 Sche l'interess giuridicamain relevant per relaschar ina decisiun en chaussa scada en il decurs da la procedura,
 
-spezialmain pervi da la retratga da las dumondas, pervi da la revocaziun da la decisiun contestada u pervi d'ina
+spezialmain pervia da la retratga da las dumondas, pervia da la revocaziun da la decisiun contestada u pervia d'ina
 enclegientscha, stritga l'autoritad la procedura sco liquidada.
 2 En la disposiziun da stritgada decida l'autoritad davart l'adossament dals custs uffizials ed extrauffizials, sche las
 
@@ -338,7 +338,7 @@ Cuntegn da la decisiun
 1 Decisiuns ston vegnir motivadas e ston cuntegnair in dispositiv cun la sentenzia, cun la regulaziun dals custs sco er
 
 cun l'indicaziun davart la pussaivladad e davart il termin da far recurs en moda ordinaria.
-2 Sche l'indicaziun dals meds legals n'ha betg gì lieu, èsi admissibel da recurrer entaifer dus mais dapi la communicaziun
+2 Sche l'indicaziun dals meds legals n'ha betg gì lieu, èsi admissibel da recurrer entaifer 2 mais dapi la communicaziun
 
 da la decisiun.
 Art.
@@ -487,7 +487,7 @@ b)
 vegnan relaschadas expressivamain sco contestablas en moda independenta, en cas che la procedura sa lascha
 eventualmain simplifitgar tras quai.
 
-2 En la procedura davant autoritads collegialas pon ordinaziuns proceduralas e mesiras preventivas – cun resalva da
+2 En la procedura davant autoritads colleghialas pon ordinaziuns proceduralas e mesiras preventivas – cun resalva da
 
 l'alinea 1 – vegnir contestadas tar quellas.
 Art.
@@ -552,7 +552,7 @@ Effect suspensiv
 
 1 Il recurs n'ha betg in effect suspensiv.
 2 Sin dumonda u d'uffizi po l'autoritad dar in effect suspensiv al recurs en il cas singul.
-3 En cas d'ina autoritad collegiala è questa cumpetenza tar la parsura u tar il parsura ubain tar ina commembra u tar in
+3 En cas d'ina autoritad colleghiala è questa cumpetenza tar la parsura u tar il parsura ubain tar ina commembra u tar in
 
 commember ch'ella u ch'el ha designà.
 Art.
@@ -631,7 +631,7 @@ Vacanzas da dretgira
 
 a)
 
-dal settavel di avant Pasca fin e cun il settavel di suenter Pasca;
+dal 7avel di avant Pasca fin e cun il 7avel di suenter Pasca;
 
 b)
 
@@ -702,7 +702,7 @@ recurs cunter relaschs legislativs.
 
 3 Ella decida en cumpetenza da derschadra singula respectivamain da derschader singul, sche la valur en dispita na
 
-surpassa betg 5'000 francs e sch'i na ston betg vegnir giuditgadas dumondas giuridicas d'impurtanza fundamentala.
+surpassa betg 5 000 francs e sch'i na ston betg vegnir giuditgadas dumondas giuridicas d'impurtanza fundamentala.
 L'alinea 2 resta resalvà.
 Art.
 
@@ -806,7 +806,7 @@ tenor il dretg chantunal u federal;
 e)
 
 decisiuns che na pon – cuntrari a las prescripziuns generalas da cumpetenza – betg vegnir examinadas da la
-regenza pervi d'implitgadadad u pervi d'auters motivs;
+regenza pervia d'implitgadadad u pervia d'auters motivs;
 
 f)
 
@@ -980,7 +980,7 @@ en ses interess degns da vegnir protegids tras l'applicaziun da la prescripziun 
 2 La legitimaziun da far recurs cunter intervenziuns en il dretg da votar sco er cunter elecziuns e cunter votaziuns ha
 
 quella persuna che ha il dretg da votar en il circul d'elecziun u da votaziun respectiv.
-3 La legitimaziun da far recurs pervi da violaziun da sia autonomia ha mo la corporaziun respectiva.
+3 La legitimaziun da far recurs pervia da violaziun da sia autonomia ha mo la corporaziun respectiva.
 4 La legitimaziun da far recurs ha dal rest quella persuna ch'è pertutgada dal relasch contestà u da la decisiun
 
 contestada e che ha in interess degn da vegnir protegì per abolir u per midar il relasch u la decisiun.
@@ -1064,25 +1064,29 @@ posiziun in envers l'auter;
 
 b)
 
-dispitas pervi da contracts da dretg public;
+dispitas pervia da contracts da dretg public;
 
 c)
 
-pretensiuns d'indemnisaziun che resultan dad acts legitims da corporaziuns e d'instituts da dretg public,
-uschenavant ch'igl exista ina basa legala respectiva ed uschenavant che naginas autras autoritads n'èn
-determinadas;
+5 pretensiuns d'indemnisaziun che resultan da la lescha davart la responsabladad dal stadi;
 
 d)
+
+6 pretensiuns d'indemnisaziun che resultan dad acts legitims da corporaziuns e d'instituts da dretg public,
+
+uschenavant ch'igl exista ina basa legala respectiva ed uschenavant che naginas autras autoritads n'èn
+determinadas;
+e)
 
 pretensiuns da dretg patrimonial or d'ina relaziun da servetsch publica, uschenavant che naginas autras autoritads
 n'èn determinadas;
 
-e)
+f)
 
 dispitas da dretg public ed administrativ ch'èn vegnidas assegnadas tenor ina prescripziun speziala a la dretgira
 administrativa per las laschar giuditgar;
 
-f)
+g)
 
 dispitas, a las qualas las baselgias chantunalas renconuschidas u lur cumins-baselgia èn participads, uschenavant
 che quellas èn assegnadas da las baselgias chantunalas a la dretgira administrativa u uschenavant ch'il dretg
@@ -1093,11 +1097,11 @@ relaschà dal stadi vegn appellà.
 a)
 
 dispitas en il senn da l'artitgel 73 da la lescha federala davart la prevenziun professiunala per vegliadetgna,
-survivents ed invaliditad (LPP) 5 ;
+survivents ed invaliditad (LPP) 7 ;
 
 b)
 
-dispitas en il senn da l'artitgel 47 da la lescha davart la surveglianza da las assicuranzas (LSA) 6 .
+dispitas en il senn da l'artitgel 47 da la lescha davart la surveglianza da las assicuranzas (LSA) 8 .
 
 Art.
 
@@ -1173,9 +1177,9 @@ singuls puncts da la pretensiun da dretg n'èn betg vegnids giuditgads.
 2 Ina dumonda da revisiun sto vegnir inoltrada tar l'ultima instanza, e quai entaifer 90 dis dapi l'enconuschientscha dal
 
 motiv da revisiun. L'ultima instanza po conceder in effect suspensiv a la dumonda.
-3 Suenter la scadenza da diesch onns dapi la communicaziun da la decisiun è admissibla ina dumonda da revisiun mo pli
+3 Suenter la scadenza da 10 onns dapi la communicaziun da la decisiun è admissibla ina dumonda da revisiun mo pli sin
 
-sin basa da l'alinea 1 litera b.
+basa da l'alinea 1 litera b.
 
 2.
 Art.
@@ -1255,11 +1259,12 @@ Art.
 
 Pajament anticipà dals custs
 
-1 L'autoritad po pretender da la partida petenta, recurrenta u atgisanta da pajar anticipamain ils custs.
-2 I sto vegnir fixà in termin adequat per la partida per pajar anticipamain ils custs.
-3 Sche la partida na paja betg anticipamain ils custs entaifer il termin fixà malgrà la smanatscha da las consequenzas da
+1 L'autoritad po pretender da la partida petenta, recurrenta u accusanta da pajar anticipadamain ils custs.
+2 I sto vegnir fixà in termin adequat per la partida per pajar anticipadamain ils custs.
 
-negligientscha, na sto betg vegnir entrà en sia dumonda.
+3 Sche la partida na paja betg anticipadamain ils custs entaifer il termin fixà malgrà la smanatscha da las consequenzas
+
+da negligientscha, na sto betg vegnir entrà en sia dumonda.
 Art.
 
 75
@@ -1280,18 +1285,18 @@ c)
 
 las expensas en daner blut.
 
-2 La taxa dal stadi importa maximalmain 20'000 francs. Ella sa drizza tenor la dimensiun e la difficultad da la chaussa
+2 La taxa dal stadi importa maximalmain 20 000 francs. Ella sa drizza tenor la dimensiun e la difficultad da la chaussa
 
 sco er tenor l'interess e la capacitad economica da las persunas ch'èn obligadas da surpigliar ils custs. En proceduras
-davant la dretgira administrativa che chaschunan custs spezialmain gronds s'augmenta il rom da las taxas a 100'000
+davant la dretgira administrativa che chaschunan custs spezialmain gronds s'augmenta il rom da las taxas a 100 000
 francs. Sch'i vegn desistì d'ina sentenzia motivada cumplettamain, vegn reducida adequatamain la taxa dal stadi.
-3 Per proceduras davant autoritads administrativas chantunalas regla la regenza tras in'ordinaziun 7 las tariffas per la
+3 Per proceduras davant autoritads administrativas chantunalas regla la regenza tras in'ordinaziun 9 las tariffas per la
 
 taxa dal stadi, l'autezza da las taxas per emetter e per communitgar la decisiun sco er l'indemnisaziun da las expensas
 en daner blut.
 4 Per proceduras davant la dretgira administrativa regla la dretgira administrativa tras in'ordinaziun l'autezza da las taxas
 
-per emetter e per communitgar la decisiun sco er l'indemnisaziun da las expensas en daner blut 8 .
+per emetter e per communitgar la decisiun sco er l'indemnisaziun da las expensas en daner blut 10 .
 Art.
 
 76
@@ -1361,9 +1366,11 @@ b)
 decisiuns da stritgada;
 
 c)
-Art.
 
 disposiziuns preventivas e proceduralas.
+
+Art.
+
 80
 
 Cumpetenza
@@ -1389,7 +1396,7 @@ Meds da sforz e smanatscha da sforz
 
 a)
 
-la scussiun tenor la lescha federala davart scussiun e concurs 9 , sche las decisiuns prevesan in pajament u ina
+la scussiun tenor la lescha federala davart scussiun e concurs 11 , sche las decisiuns prevesan in pajament u ina
 prestaziun da garanzia;
 
 b)
@@ -1402,7 +1409,7 @@ in sforz direct cunter la persuna obligada u vi da sias chaussas.
 
 2 La persecuziun penala d'ina persuna obligada resta resalvada, uschenavant che quai è previs en la lescha u
 
-uschenavant che quai è vegnì smanatschà da l'autoritad tenor l'artitgel 292 dal cudesch penal svizzer 10 .
+uschenavant che quai è vegnì smanatschà da l'autoritad tenor l'artitgel 292 dal cudesch penal svizzer 12 .
 3 Avant che l'autoritad ordinescha in'execuziun d'uffizi u in sforz direct, sto vegnir fixà per la persuna obligada in termin
 
 adequat per ademplir l'obligaziun, e quai cun renviar expressivamain a las consequenzas en cas da refusa. I po mo
@@ -1423,11 +1430,11 @@ Aboliziun da relaschs
 
 a)
 
-lescha davart la giurisdicziun administrativa en il chantun Grischun dals 9 d'avrigl 1967 11 ;
+lescha davart la giurisdicziun administrativa en il chantun Grischun dals 9 d'avrigl 1967 13 ;
 
 b)
 
-lescha davart la procedura en fatgs administrativs e constituziunals dals 3 d'october 1982 12 .
+lescha davart la procedura en fatgs administrativs e constituziunals dals 3 d'october 1982 14 .
 
 2 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa lescha, vegnan applitgadas las
 
@@ -1438,10 +1445,10 @@ Art.
 
 Midada dal dretg vertent
 
-1 La midada da leschas vegn reglada en l'agiunta 13 .
+1 La midada da leschas vegn reglada en l'agiunta 15 .
 2 Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas da l'artitgel 32 alinea 1 da la constituziun
 
-chantunala 14 e cuntrafan a questa lescha areguard la terminologia, areguard il termin per meds legals u areguard la
+chantunala 16 e cuntrafan a questa lescha areguard la terminologia, areguard il termin per meds legals u areguard la
 garanzia da la via giudiziala, las po il cussegl grond adattar a questa lescha tras in'ordinaziun.
 Art.
 
@@ -1455,12 +1462,14 @@ che disposiziuns legalas correspundentas entran en vigur:
 1.
 
 Art. 36:
-
 1 Las autoritads pon adossar a las persunas participadas ils custs per lur acts uffizials.
-2 Sche pliras persunas participadas han pretendì u chaschunà communablamain in act uffizial, stattan ellas bunas per ils
+2 Sche pliras persunas participadas han pretendì u chaschunà communablamain in act uffizial, stattan ellas bunas per
 
-custs en moda solidara, uschenavant che l'autoritad na decida nagut auter.
+ils custs en moda solidara, uschenavant che l'autoritad na decida nagut auter.
+
 3 Ils custs sa dividan en:
+
+2.
 
 a)
 
@@ -1472,19 +1481,17 @@ las expensas da la chanzlia per emissiuns e per communicaziuns ch'èn colliadas 
 
 c)
 
-las expensas en daner blut che cumpiglian cunzunt ils custs da translaziuns, ils onuraris d'expertas e d'experts ed
-autras expensas che vegnan chaschunadas tras la procedura.
-
-2.
+las expensas en daner blut che cumpiglian cunzunt ils custs da translaziuns, ils onuraris d'expertas e
+d'experts ed autras expensas che vegnan chaschunadas tras la procedura.
 
 Art. 40:
-
 1 Il rom per la taxa dal stadi sa chatta tranter 10 francs e 20 000 francs. L'autezza da las taxas per emissiuns e per
 
-communicaziuns sco er l'indemnisaziun da las expensas en daner blut vegnan regladas da la regenza en l'ordinaziun.
-2 Entaifer il rom da las taxas sto la taxa dal stadi vegnir calculada tenor la dimensiun e tenor la difficultad da la chaussa
+communicaziuns sco er l'indemnisaziun da las expensas en daner blut vegnan regladas da la regenza en
+l'ordinaziun.
+2 Entaifer il rom da las taxas sto la taxa dal stadi vegnir calculada tenor la dimensiun e tenor la difficultad da la
 
-sco er tenor l'interess e tenor la capacitad economica da la persuna ch'è obligada da surpigliar ils custs.
+chaussa sco er tenor l'interess e tenor la capacitad economica da la persuna ch'è obligada da surpigliar ils custs.
 Art.
 
 85
@@ -1505,15 +1512,15 @@ Art.
 
 Referendum ed entrada en vigur
 
-1 Questa lescha è suttamessa al referendum facultativ 15 .
-2 La regenza fixescha il termin da l'entrada en vigur 16 .
+1 Questa lescha è suttamessa al referendum facultativ 17 .
+2 La regenza fixescha il termin da l'entrada en vigur 18 .
 3
 
-17 L'artitgel 75 alinea 4 entra en vigur mo, sche la revisiun parziala da la constituziun chantunala dals 31 d'avust 2006
+19 L'artitgel 75 alinea 4 entra en vigur mo, sche la revisiun parziala da la constituziun chantunala dals 31 d'avust
 
-è vegnida acceptada. Sch'ella vegn refusada, survegn la disposiziun la suandanta formulaziun: Per proceduras davant la
-dretgira administrativa regla la regenza tras in'ordinaziun l'autezza da las taxas per emetter e per communitgar la
-decisiun sco er l'indemnisaziun da las expensas en daner blut.
+2006 è vegnida acceptada. Sch'ella vegn refusada, survegn la disposiziun la suandanta formulaziun: Per proceduras
+davant la dretgira administrativa regla la regenza tras in'ordinaziun l'autezza da las taxas per emetter e per communitgar
+la decisiun sco er l'indemnisaziun da las expensas en daner blut.
 annotaziun finala
 1
 
@@ -1529,57 +1536,67 @@ pagina 457
 
 4
 
-DG 310.000
+DG 173.000
 
 5
 
-CS 831.40
+integraziun tenor l'art. 17 cifra 3 da la lescha davart la responsabladad dal stadi, DG 170.050; entrà en vigur il 1. da matg
+2007
 
 6
 
-CS 961.01
+nova numeraziun da las lit. d – g tenor l'art. 17 cifra 3 da la lescha davart la responsabladad dal stadi, DG170.050; entrà
+en vigur il 1. da matg 2007
 
 7
 
-DG 370.120
+CS 831.40
 
 8
 
-DG 370.110
+CS 961.01
 
 9
 
-CS 281.11
+DG 370.120
 
 10
 
-CS 311
+DG 370.110
 
 11
 
-CUL 1967, 339; CUL 1985, 1569; CUL 1995, 3407 e CUL 2006, FUC 2006_689; DG 370.100
+CS 281.1
 
 12
 
-CUL 1982, 1021 e CUL 2006, FUC 2006_689; DG 370.500
+CS 311
 
 13
 
-l'agiunta n'è betg publitgada en il DG; vesair CUL 2006, FUC 2006_3308 ss.
+CUL 1967, 339; CUL 1985, 1569; CUL 1995, 3407 e CUL 2006, FUC 2006 689; DG 370.100
 
 14
 
-DG 110.100
+CUL 1982, 1021 e CUL 2006, FUC 2006 689; DG 370.500
 
 15
 
-il termin da referendum è scadì ils 13 da december 2006 senza ch'el saja vegnì duvrà
+l'agiunta n'è betg publitgada en il DG; vesair CUL 2006, FUC 2006 3308 ss.
 
 16
 
-messa en vigur cun CR dals 12 da december2006 per il 1. da schaner 2007
+DG 110.100
 
 17
+
+il termin da referendum è scadì ils 13 da december 2006 senza ch'el saja vegnì duvrà
+
+18
+
+messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
+
+19
 
 la revisiun parziala da la constituziun chantunala dals 31 d'avust 2006 è vegnida acceptada dal pievel ils 26 da
 november 2006
