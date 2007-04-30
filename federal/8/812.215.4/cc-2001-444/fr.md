@@ -4,8 +4,8 @@ sr: "812.215.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/444"
 title: "Ordonnance du 28 septembre 2001 sur le personnel de l'Institut suisse des produits thérapeutiques"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des produits thérapeutiques
 
 812.215.4
 
-du 28 septembre 2001 (Etat le 5 décembre 2006)
+du 28 septembre 2001 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 2, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -504,6 +504,20 @@ selon le principe de la primauté des cotisations conformément aux dispositions
 l’ordonnance du 25 avril 2001 relative à l’assurance dans le plan complémentaire de
 la Caisse fédérale de pensions (OCFP 2)6. Les personnes engagées pour une durée
 déterminée peuvent être assurées selon le principe de la primauté des cotisations.
+Art. 24a7
+
+Organe paritaire de la caisse de prévoyance
+
+1 L’institut règle la composition, la procédure d’élection et l’organisation de l’organe
+
+paritaire de sa caisse de prévoyance. Dans le cas des caisses de prévoyance communes, les employeurs doivent se concerter sur leurs réglementations.
+2 Seules peuvent être élues membres de l’organe paritaire des personnes compéten-
+
+tes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible,
+les sexes et les langues officielles doivent être représentés équitablement.
+3 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
+
+mission de la caisse de PUBLICA.
 
 Section 2
 
@@ -525,7 +539,25 @@ l’Ascension, le lundi de Pentecôte, le 1er août, les 24, 25 et 26 décembre 
 4 L’institut règle l’octroi des congés payés et des congés non payés, en particulier le
 
 congé parental et tout autre congé pour obligations familiales.
+
+4
+5
+6
+7
+
+8
+
+RS 172.222.0
+RS 172.222.034.1
+RS 172.222.034.2
+Introduit par le ch. 2 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RS 172.220.141).
+
+Personnel de l'Institut suisse des produits thérapeutiques
+
 Art. 26
+
+812.215.4
 
 Entretien d’évaluation
 
@@ -536,12 +568,6 @@ hiérarchiques et chacun de leurs collaborateurs.
 
 collaborateur et à évaluer ses prestations; il doit également permettre au collaborateur de se prononcer sur la façon dont son responsable hiérarchique dirige son unité.
 3 L’entretien porte notamment sur:
-
-4
-5
-6
-
-8
 
 a.
 
@@ -555,14 +581,6 @@ les conditions de travail;
 c.
 
 les possibilités et les mesures de valorisation des compétences.
-
-RS 172.222.0
-RS 172.222.034.1
-RS 172.222.034.2
-
-Personnel de l'Institut suisse des produits thérapeutiques
-
-812.215.4
 
 4 Les prestations du collaborateur sont évaluées en fonction de critères d’appré-
 
@@ -603,6 +621,13 @@ Ces renseignements lui sont fournis gratuitement.
 
 sulter son dossier ou de demander des renseignements sur les données traitées à son
 sujet.
+
+9
+
+812.215.4
+
+Substances thérapeutiques
+
 3 S’il appert que des données sont inexactes ou incomplètes ou qu’elles dérogent au
 
 but du traitement, le détenteur du fichier doit les rectifier ou les détruire immédiatement.
@@ -616,13 +641,6 @@ Publication et communication de données
 1 Le consentement écrit des employés concernés doit être requis avant toute publi-
 
 cation, dans Intranet, dans un organe interne ou sur un panneau d’affichage, de données relevant de la sphère privée.
-
-9
-
-812.215.4
-
-Substances thérapeutiques
-
 2 Aucune donnée ne peut être communiquée à des tiers, en particulier aux nouveaux
 
 employeurs, aux instituts bancaires, aux instituts de crédit et aux bailleurs, sans le
@@ -667,32 +685,26 @@ moins que la personne concernée n’ait consenti par écrit à une durée de co
 5 Dans des cas justifiés, le conseil de l’institut peut, à la demande du service com-
 
 pétent, proroger les délais prévus à l’al. 4.
-6 Après expiration du délai de conservation, les données archivées doivent être trai-
-
-tées conformément à l’art. 21 de la loi du 19 juin 1992 sur la protection des données
-(LPD)7.
-7 En cas de rejet d’une candidature, toutes les données concernant le candidat lui
-
-sont renvoyées, à l’exception de la lettre de candidature. Sont réservées les dispositions contraires convenues par écrit avec le candidat. Ces données peuvent être conservées plus longtemps si elles sont nécessaires au traitement des recours visés à
-l’art. 13, al. 2, de la loi du 24 mars 1995 sur l’égalité8.
-
-7
-8
 
 10
 
-RS 235.1
-RS 151.1
-
 Personnel de l'Institut suisse des produits thérapeutiques
-
-Art. 31
 
 812.215.4
 
+6 Après expiration du délai de conservation, les données archivées doivent être trai-
+
+tées conformément à l’art. 21 de la loi du 19 juin 1992 sur la protection des données
+(LPD)8.
+7 En cas de rejet d’une candidature, toutes les données concernant le candidat lui
+
+sont renvoyées, à l’exception de la lettre de candidature. Sont réservées les dispositions contraires convenues par écrit avec le candidat. Ces données peuvent être conservées plus longtemps si elles sont nécessaires au traitement des recours visés à
+l’art. 13, al. 2, de la loi du 24 mars 1995 sur l’égalité9.
+Art. 31
+
 Accès aux données par procédure d’appel
 
-A l’exception des données personnelles sensibles au sens de l’art. 3, let. c, LPD9 et
+A l’exception des données personnelles sensibles au sens de l’art. 3, let. c, LPD10 et
 des profils de personnalité au sens de l’art. 3, let. d, LPD, l’accès aux données par
 procédure d’appel peut être envisagé pour:
 a.
@@ -732,6 +744,21 @@ de travail. Le dossier médical est conservé auprès du service médical.
 automatisée à des fins de facturation ou de statistique. Le système automatisé de
 traitement des données médicales doit rester un système clos; il ne doit être relié à
 aucun autre système électronique de traitement des données.
+
+8
+9
+10
+
+RS 235.1
+RS 151.1
+RS 235.1
+
+11
+
+812.215.4
+
+Substances thérapeutiques
+
 4 Seule l’appréciation du service médical est communiquée au service du personnel.
 
 Le contenu du dossier médical n’est communiqué au service du personnel ou à des
@@ -749,17 +776,7 @@ Devoirs de diligence et de fidélité
 
 Les employés sont tenus d’accomplir avec soin les tâches qui leur sont confiées et de
 sauvegarder fidèlement et consciencieusement les intérêts légitimes de l’institut.
-
-9
-
-RS 235.1
-
-11
-
-812.215.4
 Art. 35
-
-Substances thérapeutiques
 
 Temps de travail
 
@@ -791,7 +808,14 @@ compensées sont avec moyennant un supplément de 25 %.
 5 La non-rétribution des heures d’appoint et des heures supplémentaires peut être
 
 prévue dans le contrat de travail des cadres.
+
+12
+
+Personnel de l'Institut suisse des produits thérapeutiques
+
 Art. 37
+
+812.215.4
 
 Travail de nuit ou pendant les jours chômés
 
@@ -814,14 +838,7 @@ témoin, de partie ou d’expert judiciaire qu’avec l’autorisation du servic
 3 Le service compétent peut refuser d’octroyer cette autorisation lorsque des intérêts
 
 publics ou privés prépondérants l’exigent.
-
-12
-
-Personnel de l'Institut suisse des produits thérapeutiques
-
 Art. 39
-
-812.215.4
 
 Activités exercées en dehors des rapports de travail
 
@@ -866,7 +883,12 @@ c.
 s’ils ont agi dans la même affaire pour la partie directement concernée par la
 décision;
 
+13
+
+812.215.4
 d.
+
+Substances thérapeutiques
 
 si, pour d’autres raisons, ils pourraient donner l’apparence de prévention en
 faveur de l’une des parties.
@@ -880,20 +902,10 @@ Responsabilité et poursuite pénale
 
 1 La responsabilité et la poursuite pénale sont régies par la loi du 14 mars 1958 sur la
 
-responsabilité10.
+responsabilité11.
 2 Si l’institut est tenu de porter plainte, il demande l’autorisation requise au Dépar-
 
 tement fédéral de justice et police.
-
-10
-
-RS 170.32
-
-13
-
-812.215.4
-
-Substances thérapeutiques
 
 Chapitre 5
 
@@ -901,13 +913,13 @@ Juridiction
 
 Art. 43
 
-Procédure11
+Procédure12
 
 1 Lorsque les parties ne parviennent pas à s’entendre en cas de litige, l’institut rend
 
 une décision. Les cas touchant au personnel relèvent du directeur; les cas touchant
 aux membres de la direction relèvent du conseil de l’institut.
-2 et 3 ...12
+2 et 3 ...13
 
 Art. 44
 
@@ -930,6 +942,23 @@ long.
 
 pas annoncées dans les six mois suivant la fin des rapports de travail.
 
+11
+12
+
+13
+
+14
+
+RS 170.32
+Nouvelle teneur selon le ch. II 79 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+Abrogés par le ch. II 79 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+
+Personnel de l'Institut suisse des produits thérapeutiques
+
 Chapitre 6
 
 Dispositions finales
@@ -937,6 +966,8 @@ Dispositions finales
 Art. 45
 
 Règlements de l’institut
+
+812.215.4
 
 Le directeur édicte les règlements d’exécution de la présente ordonnance et règle si
 nécessaire les autres détails concernant le personnel de l’institut.
@@ -952,25 +983,7 @@ peut prolonger ce délai pour les personnes ayant atteint un âge déterminé ou
 2 Le calcul de la prime de fidélité tiendra compte des années de travail reconnues
 
 selon l’ancien droit.
-
-11
-
-12
-
-14
-
-Nouvelle teneur selon le ch. II 79 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-Abrogés par le ch. II 79 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-
-Personnel de l'Institut suisse des produits thérapeutiques
-
 Art. 47
-
-812.215.4
 
 Entrée en vigueur
 
