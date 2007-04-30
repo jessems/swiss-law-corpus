@@ -3,96 +3,103 @@ jurisdiction: "AR"
 number: "861.4"
 title: "Kaminfegertarif"
 lang: "de"
-version: "1995-10-01"
-source: "https://www.lexfind.ch/tolv/6575/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/6578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1775"
 format: "pdf"
 ---
 
-568 a)
-
-Ausserrhodische Gesetzessammlung
-
 861.4
 
-Kaminfegertarif 1)
-vom 19. September 1995
+Kaminfegertarif
+vom 23. Januar 2007 (Stand 1. Mai 2007)
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 39 Abs. 2 der Brandschutzverordnung vom 12. Dezember
-19912),
+Der Regierungsrat von Appenzell Ausserrhoden,
+gestützt auf Art. 17 Abs. 2 der Verordnung vom 23. Oktober 1995 über den
+Feuerschutz1)
 verordnet:
-1. Allgemeine Bestimmungen
+
+I. Allgemeine Bestimmungen
 Art. 1
+
+(1.)
 
 Zweck
 
-Dieser Tarif bezweckt die Abgeltung der Leistungen des Kaminfegers und der
-Kaminfegerin für ihre Reinigungsarbeiten.
+1
+
+Dieser Tarif bezweckt die Abgeltung der Leistungen der Kaminfegerin oder
+des Kaminfegers für ihre oder seine Reinigungsarbeiten.
 Art. 2
 
 Geltungsbereich
 
-Dieser Tarif ordnet die Entschädigung für die dem Kaminfegermeister oder der
-Kaminfegermeisterin von der zuständigen Behörde übertragenen Reinigungsarbeiten, einschliesslich der mit dieser Aufgabe verbundenen Meldung
-von feuerpolizeilichen Mängeln.
+1
+
+Dieser Tarif ordnet die Entschädigung für die der Kaminfegermeisterin oder
+dem Kaminfegermeister von der zuständigen Behörde übertragenen Reinigungsarbeiten, einschliesslich der mit dieser Aufgabe verbundenen Meldung
+von brandschutztechnischen Mängeln.
 Art. 3
 
 Reinigungsmethode
 
 1
 
-Der Kaminfeger oder die Kaminfegerin hat jene Reinigungsmethode anzuwenden, welche unter den gegebenen Umständen eine fachgemässe Reinigung gewährleistet.
-2
-In besonderen Fällen kann die zuständige Behörde die Reinigungsmethode
-vorschreiben.
-2. Entschädigung
-Art. 4
-Bemessung der Entschädigung
-1
-Die Entschädigung für Kaminfegerarbeiten bemisst sich nach Vorgabezeiten und Grundtaxe oder nach effektivem Zeitaufwand und Grundtaxe.
+Die Kaminfegerin oder der Kaminfeger hat jene Reinigungsmethode anzuwenden, welche unter den gegebenen Umständen eine fachgemässe Reinigung gewährleistet.
+
 1)
 
-2)
+Feuerschutzverordnung (bGS 861.1)
 
-Dieser Tarif entspricht dem Richttarif für Kaminfegerarbeiten (Ausgabe 1995) der Vereinigung Kantonaler Feuerversicherungen.
-bGS 861.1
+974
 
 1
 
 861.4
 
-Kaminfegertarif
+Ausserrhodische Gesetzessammlung
 
-568 a)
+II. Entschädigung
+Art. 4
 
+(2.)
+
+Bemessung der Entschädigung
+
+1
+
+Die Entschädigung für Kaminfegerarbeiten bemisst sich nach Richtzeiten
+und Grundtaxe oder nach effektivem Zeitaufwand und Grundtaxe.
 2
-Der Stundenansatz wird von der kantonalen Behörde für Meister (Meisterin), Gesellen und Lehrlinge festgelegt.
+
+Der Stundenansatz wird von der kantonalen Behörde für Meisterin/Meister,
+Facharbeiterinnen/Facharbeiter und Lernende festgelegt.
 3
-Bei der Rechnungsstellung nach Vorgabezeit ist es unerheblich, ob die Arbeit durch den Meister oder die Meisterin, Gesellen oder Lehrlinge ausgeführt
-wird.
+
+Bei der Rechnungsstellung nach Richtzeiten ist es unerheblich, welche
+Fachkraft die Arbeit ausführt.
 4
-Hinzu kommen allfällige Sonderkosten gemäss Art. 14.
+
+Hinzu kommen allfällige Zusatzkosten gemäss Art. 9.
 
 Art. 5
 
-Tarif nach Vorgabezeit
+Tarif nach Richtzeit
 a) Grundsatz
 
 1
-Mit der Vorgabezeit werden die objektbezogenen Reinigungskosten einschliesslich die Benützung von Geräten, Werkzeugen und Maschinen abgegolten. Die Vorgabezeiten entsprechen einem durchschnittlichen Zeitaufwand
-bei einem normalen Verschmutzungsgrad.
-2
-Beratung, Inkasso sowie allfällige Feuerpolizeimeldungen gemäss Art. 2
-sind darin eingeschlossen.
 
+Mit den Richtzeiten werden die objektbezogenen Reinigungskosten einschliesslich die Benützung von Geräten, Werkzeugen und Maschinen abgegolten. Die Richtzeiten entsprechen einem durchschnittlichen Zeitaufwand bei
+einem normalen Verschmutzungsgrad. Beratung, Inkasso sowie die gesetzlich vorgeschriebenen Brandschutzkontrollen sind darin eingeschlossen.
 Art. 6
 
 b) Ausnahme
 
-Wird die Vorgabezeit aus Gründen, die in der Anlage liegen, um mehr als 20 %,
-mindestens aber 10 Minuten über- oder unterschritten, so ist nach effektivem
-Zeitaufwand und Grundtaxe abzurechnen (Art. 7).
+1
+
+Wird die Richtzeit bei übermässigen oder unterdurchschnittlichen Anlagen
+bedingten Verschmutzungen um mehr als 20 Prozent, mindestens aber 10
+Minuten unter- oder überschritten, so ist nach effektivem Zeitaufwand abzurechnen (Art. 7).
 Art. 7
 
 Tarif nach Aufwand
@@ -100,120 +107,406 @@ Tarif nach Aufwand
 1
 
 Mit dem Tarif nach effektivem Aufwand werden die Reinigungskosten nach
-Zeitaufwand pro Person im Objekt für die Arbeiten an der Feuerungsanlage,
-einschliesslich Beratung und Inkasso sowie allfällige Feuerpolizeimeldungen
-gemäss Art. 2 abgegolten.
+tatsächlich erbrachter Arbeitszeit im Objekt für die Arbeiten an der wärmetechnischen Anlage, einschliesslich Beratung und Inkasso sowie die gesetzlich vorgeschriebenen Brandschutzkontrollen gemäss Art. 2 abgegolten.
 2
-Der Tarif nach Aufwand darf nur für Arbeiten angewendet werden, für die
-keine feste Vorgabezeit vorgesehen ist (Art. 5 und 6).
+
+Der Tarif nach Aufwand wird für Arbeiten angewendet, für welche keine
+Richtzeiten definiert sind oder welche auf Grund des Verschmutzungsgrades
+der Anlagen geringe oder übermässige Aufwände verursachen (Art. 6) oder
+welche ausserhalb des ordentlichen Turnus oder des zugeteilten Gebietes
+auszuführen sind (Art. 12).
+2
+
+Ausserrhodische Gesetzessammlung
+
 Art. 8
-1
-
-Grundtaxe
-
-Mit der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem einzelnen Reinigungsobjekt nicht direkt zugerechnet werden können (Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen,
-Feuerpolizeirapportwesen, Bereitstellen und Versorgen der Geräte, Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und persönliche
-Reinigung des Kaminfegers gemäss Gesamtarbeitsvertrag).
-2
-Die Grundtaxe darf nur einmal pro selbständigen Haushalt verrechnet werden. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen Arbeitsgang gereinigt werden, beträgt die Grundtaxe fünf Minuten pro Wohnung,
-mindestens aber 15 Minuten pro Haus.
-2
-
-568 a)
-Art. 9
-
-Kaminfegertarif
 
 861.4
 
-Zusatzarbeiten
+Grundtaxe
+
+1
+
+Mit der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem einzelnen Reinigungsobjekt nicht direkt zugerechnet werden können (Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen, Bereitstellen und Versorgen der Fahrzeuge, allgemeine Werkzeuge und Maschinen, Reinigung der Betriebsräume, Abrechnung, Arbeitspausen und persönliche Reinigung der Kaminfegerin oder des Kaminfegers gemäss Gesamtarbeitsvertrag).
+2
+
+Die Grundtaxe darf nur einmal pro selbständigen Haushalt verrechnet werden. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen Arbeitsgang gereinigt werden, beträgt die Grundtaxe 5 Minuten pro Wohnung, mindestens aber 17 Minuten pro Haus.
+Art. 9
+
+Zusätzliche Aufwendungen
+
+1
+
+Gesamtarbeitsvertraglich vereinbarte und von der zuständigen Behörde
+anerkannte Sonderentschädigungen für spezielle Arbeiten, wie etwa Einsteigen in Kessel, werden zusätzlich verrechnet.
+2
+
+Das für die Reinigung benötigte Verbrauchsmaterial ist im Stundenansatz
+eingeschlossen. Davon ausgenommen sind die objektbezogenen Kosten für
+Gas, Schlämmmaterial, Konservierungsmittel und dergleichen.
+Art. 10
+
+Freiwillige Zusatzarbeiten
 a) Grundsatz
 
-Zusatzarbeiten dürfen nur mit dem Einverständnis von Eigentümer, Mieter
-oder Vertretern ausgeführt werden. Zusatzarbeiten sind freiwillig.
-Art. 10
+1
+
+Zusatzarbeiten dürfen nur mit dem Einverständnis von Eigentümerin/Eigentümer, Mieterin/Mieter oder Vertreterinnen/Vertretern ausgeführt werden. Zusatzarbeiten sind freiwillig.
+Art. 11
 
 b) Alkalische Heizkesselreinigung
 
-Die alkalische Heizkesselreinigung, die aus Umweltschutz- und Energiespargründen empfohlen wird, erfolgt nur nach Absprache mit dem Anlagebesitzer.
-Art. 11
+1
+
+Die alkalische Heizkesselreinigung, die aus Umweltschutz- und Energiespargründen empfohlen wird, erfolgt nur nach Absprache mit der Anlagebesitzerin oder dem Anlagebesitzer.
+
+3
+
+861.4
+Art. 12
+
+Ausserrhodische Gesetzessammlung
 
 Besondere Fälle
 
 1
 
-Für Arbeiten ausserhalb des ordentlichen Turnus oder des zugeteilten Gebietes kann die Grundtaxe angemessen erhöht werden.
-2
-Bei Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen befahrbaren Strassen kann die entsprechende Fusswegzeit nach Aufwand berechnet werden. Die aufgewendete Zeit ist auf die gereinigten Objekte im Verhältnis aufzuteilen. Dasselbe gilt auch für allfällige Fahrbewilligungsgebühren
-und Transportkosten.
-Art. 12
+Arbeiten ausserhalb des ordentlichen Turnus oder des zugeteilten Gebietes werden in Regie verrechnet. Mit dem Fahrzeug schwer zugängliche Liegenschaften sowie allfällige Fahrbewilligungsgebühren und Transportkosten
+werden im Aufwand verrechnet.
+Art. 13
 
 Unmöglichkeit der Reinigung
 
-Kann die ordentlich angekündigte Reinigung aus Verschulden des Eigentümers oder des Mieters nicht erfolgen, kann die Grundtaxe verrechnet werden.
-Art. 13
+1
+
+Kann die ordentlich angekündigte Reinigung aus Verschulden der Eigentümerin/des Eigentümers oder der Mieterin/des Mieters nicht erfolgen, kann
+die Grundtaxe verrechnet werden.
+Art. 14
 
 Überzeit
 
-Für vom Kunden angeforderte Arbeiten ausserhalb der ordentlichen Arbeitszeit sind über die tarifmässig berechneten Taxen hinaus folgende Zuschläge
-zu entrichten:
-Überzeit (18.00–20.00, 06.00–07.00 Uhr)
-+ 25%
-Samstags- und Nachtarbeit (20.00–06.00 Uhr)
-+ 50%
-Sonntagsarbeit
-+ 100%
-Art. 14
-
-Sonderkosten
-
 1
 
-Gesamtarbeitsvertraglich vereinbarte und von der zuständigen Behörde anerkannte Sonderentschädigungen für spezielle Arbeiten (wie Einsteigen in
-Kessel) dürfen zusätzlich verrechnet werden.
-2
-Das für die Reinigung benötigte Verbrauchsmaterial ist im Stundenansatz
-eingeschlossen. Davon ausgenommen sind die objektbezogenen Kosten für
-Gas, Schlämmaterial, Konservierungsmittel und dergleichen.
-3
+Für von der Kundin oder vom Kunden angeforderte Arbeiten ausserhalb
+der ordentlichen Arbeitszeit sind über die tarifmässig berechneten Taxen
+hinausfolgende Zuschläge zu entrichten:
+a)
+b)
+c)
 
-861.4
+Überzeit (18.00–20.00, 06.00–07.00 Uhr)
+Samstags- und Nachtarbeit (20.00–06.00 Uhr)
+Sonntagsarbeit
+
 Art. 15
 
-Kaminfegertarif
-
-568 a)
++ 25 %
++ 50 %
++ 100 %
 
 Rechnungsstellung
 
-Der Kaminfeger oder die Kaminfegerin ist verpflichtet, dem Kunden einen
-detaillierten Arbeitsrapport auszuhändigen. Dieser enthält den Zeitaufwand,
-den Rechnungsbetrag und Grundsätze des Tarifs. Reklamationen gegen
-Rechnungsstellung und Arbeitsausführung sind beim zuständigen Kaminfegermeister(-meisterin) anzubringen.
+1
 
-3. Schlussbestimmungen
+Die Kaminfegerin oder der Kaminfeger ist verpflichtet, der Kundin oder dem
+Kunden einen detaillierten Arbeitsrapport auszuhändigen. Dieser enthält die
+Richtzeit, zusätzliche Aufwendungen, den Rechnungsbetrag und die Grundsätze des Tarifs. Reklamationen gegen Rechnungsstellung und Arbeitsausführung sind bei der/beim zuständigen Kaminfegermeisterin/Kaminfegermeister anzubringen.
+
+III. Schlussbestimmungen
 Art. 16
+1
+
+(3.)
 
 Vollzug
 
-Das Kantonale Feuerschutzamt kann für die Anwendung dieses Tarifes Weisungen erteilen.
-Art. 17
-
-Rechtspflege
-
-Beschwerden bezüglich Anwendung dieses Tarifes sind innert 20 Tagen seit
-erfolgter Rechnungsstellung der Feuerschutzkommission der Gemeinde unter Beilage der Rechnung einzureichen.
-Art. 18
-1
-2
-
-1)
+Das kantonale Feuerschutzamt kann für die Anwendung dieses Tarifes
+Weisungen erteilen.
 
 4
 
+Ausserrhodische Gesetzessammlung
+
+Art. 17
+
+861.4
+
+Verfahren
+
+1
+
+Beschwerden bezüglich Anwendung dieses Tarifes sind innert 20 Tagen
+seit erfolgter Rechnungsstellung der Feuerschutzkommission der Gemeinde
+unter Beilage der Rechnung einzureichen.
+Art. 18
+
 Inkrafttreten
 
-Dieser Tarif samt Anhang tritt auf den 1. Oktober 1995 in Kraft.
-Gleichzeitig wird der Kaminfegertarif vom 31. Mai 19881) aufgehoben.
+1
 
-bGS 861.4 (lf. Nrn. 280, 363, 475)
+Dieser Tarif samt Anhang tritt auf den 1. Mai 2007 in Kraft.
+
+2
+
+Der Kaminfegertarif1) vom 19. September 1995 wird aufgehoben.
+
+1)
+
+bGS 861.4 (lf. Nr. 568a)
+
+5
+
+Anhang
+
+861.4
+
+Anhang: Richtzeiten
+1. Zentralheizungen
+(inkl. Abgasanlage und Verbindungswege bis zu 3 m Länge)
+Heizkessel-Leistung in kW
+bis 30
+30.1 bis 40
+40.1 bis 50
+50.1 bis 60
+60.1 bis 70
+70.1 bis 80
+80.1 bis 90
+90.1 bis 100
+100.1 bis 150
+150.1 bis 200
+200.1 bis 250
+250.1 bis 300
+300.1 bis 350
+350.1 bis 400
+400.1 bis 450
+450.1 bis 500
+500.1 bis 600
+600.1 bis 700
+700.1 bis 800
+800.1 bis 900
+900.1 bis 1000
+Anlagen mit einer Leistung
+von über 1000 kW
+
+Richtzeit Minuten
+50
+60
+65
+70
+75
+80
+85
+90
+110
+125
+140
+155
+170
+180
+190
+200
+210
+220
+230
+240
+250
+nach Aufwand
+
+1
+
+861.4
+
+Anhang
+
+1.2 Zuschlag für Verbrennungshilfen und Einbauten
+–
+–
+
+bis 5
+ab 6
+
+in den Richtzeiten Heizkessel inbegriffen
+1
+/10 der Richtzeit Heizkessel
+
+1.3 Reinigung von Filteranlagen
+
+nach Aufwand
+
+2. Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei Züge
+–
+–
+–
+–
+
+bis 20 kW
+ab 20.1 kW
+Zuschlag für jeden weiteren Zug
+(2 Züge unter je 50 cm gelten als 1 Zug)
+Zuschlag für Bratöfen
+
+45
+55
+4
+4
+
+3. Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und dergleiche Anlagen
+–
+–
+–
+
+Grundansatz inkl. ein Zug
+Zuschlag für jeden weiteren Zug
+(2 Züge unter je 50 cm gelten als 1 Zug)
+Zuschlag je Aufsatz
+
+12
+4
+6
+
+4. Lochherde
+–
+–
+
+–
+
+Grundansatz inkl. 3 Kochlöcher
+Zuschlag für jedes weitere Kochloch (als ein Kochloch
+gelten auch Bratöfen, aushebbare und eingebaute Schiffe
+und Kochplatten)
+Zuschlag für Warmwasser- und Boilereinbauten
+
+10
+
+4
+4
+
+5. Plattenherde
+–
+–
+–
+–
+
+Bis 30 dm² Herdoberfläche
+Zuschlag für weitere 10 dm² je
+Zuschlag für Warmwasser- und Boilereinbauten
+Zuschlag für Bratöfen
+
+18
+4
+4
+4
+
+6. Ölöfen
+–
+2
+
+Bis 10 kW, 1 Brenner
+
+20
+
+Anhang
+
+–
+–
+–
+
+Ab 10.1 kW, 1 Brenner
+Zuschlag für Ein- und Ausbau elektrische Zündung
+Verbrennungsluftventilator
+
+7. Cheminées, Rauchkammern, Rauchküchen
+und dergleiche Anlagen
+
+861.4
+25
+5
+10
+
+nach Aufwand
+
+8. Abgasanlagen und Verbindungswege
+Bei Zentralheizungen (Ziffer 1) sind Kontrolle und Reinigung der Abgasanlagen und bis 3 m lange Verbindungswege in der entsprechenden Vorgabezeit
+eingeschlossen. Längere Verbindungswege werden nach Ziffer 8.4 verrechnet. Bei allen speziellen Zentralheizungen (Ziffer 2) und Einzelfeuerstellen
+(Ziffer 3–7) werden Kontrolle und Reinigung der Abgasanlage und der Verbindungswege separat berechnet.
+8.1 Abgasanlagen
+–
+–
+–
+
+bis 9.00 m Länge
+9.01 bis 15.00 m Länge
+15.01 und mehr m Länge
+
+12
+16
+20
+
+8.2 Steigbare Abgasanlagen
+–
+
+Abgasanlagen, die zur Reinigung innen bestiegen
+werden müssen
+
+8.3 Ausbrennen
+
+nach Aufwand
+nach Aufwand
+
+8.4 Verbindungswege von Einzelfeuerstellen
+–
+–
+–
+–
+
+1.00 bis 5.00 m Länge
+6
+5.01 bis 8.00 m Länge
+10
+8.01 und mehr m Länge
+nach Aufwand
+(für die Berechnung gelten zwei Winkel als 1 m Länge)
+
+9. Gasfeuerungen
+–
+
+Feuerungs- und Abgasanlagen
+
+nach Aufwand
+
+3
+
+861.4
+
+Anhang
+
+10. Gewerbliche Feuerungsanlagen
+–
+
+Nicht der Raumheizung dienend, in gewerblichen,
+industriellen und dergleichen Betrieben
+
+11. Kontrollarbeiten
+
+nach Aufwand
+nach Aufwand
+
+12. Grundtaxe
+
+17
+
+13. Reinigung mit alkalischen Hilfsmitteln
+Die Mehrkosten dürfen ca. 50 % der Kosten der mechanischen Reinigung
+ohne Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand
+und das Material eingeschlossen.
+14. Stundenansatz (ohne Mehrwertsteuer)
+Meister/Facharbeiter
+Lehrling
+
+4
+
+Fr. 73.30
+Fr. 28.90
+
+Fr. 1.22/min
+Fr. 0.48/min
