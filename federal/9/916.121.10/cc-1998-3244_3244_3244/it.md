@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070201-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,14 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 16 gennaio 2007)
+del 7 dicembre 1998 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
 capoverso 3 della legge del 29 aprile 19981 sull’agricoltura;
-visto l’articolo 3 della legge federale del 25 giugno 19822 sulle misure economiche
-esterne,3
+visto l’articolo 15 capoverso 2 della legge del 18 marzo 20052 sulle dogane;
+visto l’articolo 3 della legge federale del 25 giugno 19823 sulle misure economiche
+esterne,4
 ordina:
 
 Capitolo 1
@@ -43,7 +44,7 @@ Permesso generale d’importazione
 
 Un permesso generale d’importazione (PGI) è necessario soltanto per l’importazione
 delle merci enumerate nell’allegato 1.
-Art. 34
+Art. 35
 
 Condizione particolare per l’attribuzione di una
 quota del contingente doganale
@@ -51,20 +52,22 @@ quota del contingente doganale
 È attribuita una quota del contingente doganale soltanto a persone che importano
 merci a titolo professionale nel settore considerato. Fanno eccezione le importazioni
 nel quadro del contingente doganale n. 104 secondo l’allegato 2 dell’ordinanza
-dell’8 marzo 20025 sul libero scambio.
+dell’8 marzo 20026 sul libero scambio.
 
 RU 1998 3244
 1
 RS 910.1
 2
-RS 946.201
+RS 631.0
 3
-Per. introdotto dal n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
+RS 946.201
 4
+Nuovo testo giusta il n. 51 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+5
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
 (RU 2004 3443).
-5
+6
 RS 632.421.0
 
 1
@@ -90,7 +93,7 @@ abbia liberato parti del contingente doganale per l’importazione:
 a.
 
 durante il periodo per il quale non è stata fissata un’aliquota di dazio fuori
-del contingente (ADFC) conformemente all’allegato 1 della tariffa doganale6;
+del contingente (ADFC) conformemente all’allegato 1 della tariffa doganale7;
 
 b.
 
@@ -98,7 +101,7 @@ durante il periodo per il quale è stata fissata un’ADFC (periodo amministrato
 stabilite dall’Ufficio federale e sino alle stesse. Queste ultime sono determinate in base all’offerta presunta di merce indigena dello stesso genere e di
 qualità commerciale. Sono considerate merci dello stesso genere, indipendentemente dal tipo d’imballaggio, i prodotti che figurano nella stessa voce
 di tariffa, nello stesso gruppo di cui all’allegato 3 e, all’occorrenza, nella
-stessa chiave statistica.7
+stessa chiave statistica.8
 
 2 Al di fuori dei periodi di cui al capoverso 1 lettere a e b, la verdura e la frutta fre-
 
@@ -113,20 +116,20 @@ Liberazione di parti del contingente doganale per l’importazione
 zione della domanda da soddisfare, se l’offerta di merce indigena dello stesso genere
 e di qualità commerciale non basta a coprire il fabbisogno settimanale presunto. Per
 la liberazione la chiave statistica serve da criterio per indicare che una merce è dello
-stesso genere soltanto per i prodotti delle voci di tariffa 0705.1911 e 0709.9041.8
+stesso genere soltanto per i prodotti delle voci di tariffa 0705.1911 e 0709.9041.9
 2 Esso non libera parti del contingente doganale per l’importazione, se l’offerta di
 
 merce indigena dello stesso genere e di qualità commerciale basta a coprire il fabbisogno settimanale presunto. In questo periodo è applicata l’ADFC ridotta di cui
-nell’allegato 1 dell’ordinanza del 7 dicembre 19989 sulle importazioni agricole. Essa
-può essere modificata dal Dipartimento federale dell’economia (Dipartimento).
+nell’allegato 1 dell’ordinanza del 7 dicembre 199810 sulle importazioni agricole.
+Essa può essere modificata dal Dipartimento federale dell’economia (Dipartimento).
 3 In deroga al capoverso 2, l’Ufficio federale può liberare per l’importazione:
 
 a.
 
-6
 7
 8
 9
+10
 
 2
 
@@ -147,7 +150,7 @@ b.
 
 dal 1° aprile al 14 giugno, parti del contingente doganale di mele delle voci
 di tariffa 0808.1022 e 0808.1032, nel limite di 2500 t, per ampliare la varietà
-dell’offerta.10
+dell’offerta.11
 
 Art. 6
 
@@ -169,27 +172,28 @@ all’interno del Paese entro i termini stabiliti dall’Ufficio federale;
 b.
 
 le altre merci: in funzione delle importazioni all’ADC e all’ADFC effettuate
-dagli aventi diritto nell’anno precedente.11
+dagli aventi diritto nell’anno precedente.12
 
 2 Le parti di contingente doganale liberate per l’importazione secondo l’articolo 5
 
-capoverso 3 lettera a sono assegnate proporzionalmente ai quantitativi richiesti.12
+capoverso 3 lettera a sono assegnate proporzionalmente ai quantitativi richiesti.13
 L’Ufficio federale può vincolare l’assegnazione delle quote a oneri intesi a garantire
 che le merci importate siano destinate alla trasformazione industriale. Le importazioni effettuate seguendo la suddivisione in funzione dei quantitativi richiesti non
 sono tenute in considerazione ai fini della ripartizione secondo i criteri di cui al
 capoverso 1.
-Art. 713
+Art. 714
 
-Oneri
+Prodotti agricoli in commercio all’inizio del periodo amministrato
 
-1 Il titolare di un PGI è tenuto ad organizzare le proprie importazioni al fine di evi-
+1 Per prodotti agricoli in commercio all’inizio del periodo amministrato ai sensi
 
-tare che partite di merce importata siano ancora disponibili:
+dell’articolo 15 della legge del 18 marzo 2005 sulle dogane si intendono quantitativi
+di frutta fresca e di verdura fresca in commercio:
 
-10
 11
 12
 13
+14
 
 a.
 
@@ -206,32 +210,51 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 200
 (RU 2004 3443).
 Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 936).
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000
-(RU 2000 392).
+Nuovo testo giusta il n. 51 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 3
 
 916.121.10
+c.
 
 Agricoltura
 
-c.14 il giorno seguente la fine del periodo, di durata limitata, durante il quale
-l’importazione della parte di contingente doganale è autorizzata senza attribuzioni (allegato 2 dell’O del 12 gen. 200015 sulla liberazione secondo
-l’OIEVFF).
-2 Per quantità di merce disponibile si intendono quelle in commercio al momento
+il giorno seguente la fine del periodo, di durata limitata, durante il quale
+l’importazione della parte di contingente doganale è autorizzata senza attribuzioni (allegato 2 dell’ordinanza del 12 gennaio 200015 sulla liberazione
+secondo l’OIEVFF).
 
-considerato; non sono considerate le quantità di merce situate nei locali di vendita
-per il consumo finale dei commerci al dettaglio e le scorte che coprono il fabbisogno
-di due giorni al massimo. Tali scorte devono tuttavia essere esaurite in due giorni. Il
-fabbisogno è calcolato in base alle importazioni effettuate nel periodo di un mese al
-massimo precedente il momento considerato.
+2 Dai quantitativi di cui al capoverso 1 sono detratti i quantitativi di merce situati nei
+
+locali di vendita per il consumo finale dei commerci al dettaglio.
+3 Le scorte presso gli importatori di cui all’articolo 6 dell’ordinanza del 5 dicembre
+
+198816 sulla statistica del commercio esterno, che coprono il fabbisogno di al massimo due giorni, sono detratte, per quanto siano esaurite in questo termine. Il fabbisogno è calcolato in base alle importazioni effettuate dall’importatore secondo il
+proprio PGI nel periodo di un mese al massimo precedente il momento considerato.
+Art. 7a17
+
+Computo sulle quote del contingente doganale dei prodotti agricoli
+in commercio all’inizio del periodo amministrato
+
+1 La persona soggetta all’obbligo di dichiarazione secondo l’articolo 55 dell’ordi-
+
+nanza del 1° novembre 200618 sulle dogane, che è titolare di quote di contingenti
+doganali, può fare computare sulla sua quota del contingente doganale, all’inizio del
+periodo corrispondente di cui all’articolo 7 capoverso 1, prodotti agricoli importati
+durante il periodo non amministrato e ancora in commercio presso di essa all’inizio
+del periodo amministrato.
+2 Il titolare delle quote di contingenti doganali deve annullare via Internet mediante
+un’applicazione sicura il quantitativo di merce computabile prima di presentare la
+dichiarazione doganale di cui all’articolo 59 dell’ordinanza del 1° novembre 2006
+sulle dogane.
+
 Art. 8
 
 Particolari margini di tolleranza all’importazione per gli invii
 
 Quantitativi di frutta e verdura fresche sino a 20 kg lordi possono essere importati
 senza PGI e all’ADC in tutti i tipi di traffico, se sono destinati al consumo personale.
-Art. 916
+Art. 919
 
 Controllo della conformità per l’esportazione
 
@@ -243,6 +266,26 @@ Essa sottostà al controllo della conformità.
 
 giusta l’articolo 20 il luogo di controllo e la voce di tariffa del prodotto, la quantità
 nonché la data prevista per la spedizione.
+15
+16
+17
+18
+19
+
+4
+
+RS 916.121.100
+RS 632.14
+Introdotto dal n. 51 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+RS 631.01
+Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 936).
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
 3 L’Ufficio federale può adeguare le indicazioni dell’allegato 2 allo stato in vigore
 dei regolamenti della Comunità europea.
 
@@ -255,13 +298,6 @@ Art. 10
 Aumento del contingente doganale
 
 L’Ufficio federale può aumentare temporaneamente il contingente doganale numero 16 :
-
-14
-15
-16
-
-4
-
 a.
 
 per speciali varietà o qualità di piselli, fagioli, carote e spinaci in funzione
@@ -276,17 +312,8 @@ alla conservazione hanno subito perdite;
 c.
 
 per garantire l’assegnazione di un quantitativo minimo a nuovi richiedenti.
-Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001
-(RU 2001 330).
-RS 916.121.100
-Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
 
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
-
-Art. 1117
-
-916.121.10
+Art. 1120
 
 Attribuzione di quote del contingente doganale
 
@@ -315,57 +342,49 @@ Contingente doganale
 1 Il periodo di contingente va dal 1° maggio al 25 ottobre.
 1bis Per lo scaglionamento temporale (art. 13) e per la ripartizione (art. 14), i contin-
 
-genti doganali n. 13 e n. 105 secondo l’allegato 2 dell’ordinanza dell’8 marzo 200218
-sul libero scambio sono computati assieme (parte di contingente doganale aggregata).19
-2 I fiori freschi recisi possono essere importati all’ADC, sempre che l’Ufficio fede-
+genti doganali n. 13 e n. 105 secondo l’allegato 2 dell’ordinanza dell’8 marzo 200221
 
-rale liberi parti del contingente doganale per l’importazione.
-3 A seconda del fabbisogno del mercato e dell’offerta indigena, l’Ufficio federale
-
-può aumentare il contingente doganale n. 13.
-4 ...20
-
-Art. 1321
-
-Scaglionamento temporale del contingente doganale
-
-L’Ufficio federale ripartisce la parte di contingente doganale aggregata su periodi di
-7–14 giorni.
-
-17
-18
-19
 20
 21
 
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ott. 2006
 (RU 2006 2527).
 RS 632.421.0
-Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
-dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
-Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Abrogato n. III 2 dell’O
-del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4599).
-Nuovo testo giusta il n. I dell’O dell’ 8 marzo 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
 
 5
 
 916.121.10
-Art. 14
 
 Agricoltura
+
+sul libero scambio sono computati assieme (parte di contingente doganale aggregata).22
+2 I fiori freschi recisi possono essere importati all’ADC, sempre che l’Ufficio fede-
+
+rale liberi parti del contingente doganale per l’importazione.
+3 A seconda del fabbisogno del mercato e dell’offerta indigena, l’Ufficio federale
+
+può aumentare il contingente doganale n. 13.
+4 ...23
+
+Art. 1324
+
+Scaglionamento temporale del contingente doganale
+
+L’Ufficio federale ripartisce la parte di contingente doganale aggregata su periodi di
+7–14 giorni.
+Art. 14
 
 Ripartizione delle quote del contingente doganale
 
 1 L’Ufficio federale assegna la parte di contingente doganale aggregata agli aventi
 
 diritto a quote di contingente doganale in base alle importazioni all’ADC e
-all’ADFC da essi effettuate durante i periodi dell’anno precedente fissati nell’articolo 13.22
+all’ADFC da essi effettuate durante i periodi dell’anno precedente fissati nell’articolo 13.25
 2 Esso attribuisce le quote del contingente doganale n. 13 nel corso del mese di
 
 aprile. Se il peso totale delle quote di un avente diritto è inferiore a 3000 kg lordi,
 queste possono essere utilizzate liberamente nel periodo dal 1° maggio al 25 ottobre.
-3 ...23
+3 ...26
 4 I quantitativi supplementari di cui all’articolo 12 capoverso 3 sono ripartiti in
 
 funzione:
@@ -376,13 +395,38 @@ della procedura di aggiudicazione per 200 tonnellate lorde;
 b.
 
 della prestazione all’interno del Paese; l’Ufficio federale stabilisce una chiave di riparto delle quote del contingente doganale per contratti di compravendita di merci svizzere relativi al periodo di contingentamento in questione; i contratti di compra-vendita devono pervenire all’Ufficio federale entro
-un termine fissato dallo stesso.24
+un termine fissato dallo stesso.27
 
 5 Se la somma delle quote di contingente doganale assegnate ai sensi dei capoversi 1
 
 e 4 lettera b, addizionata di 200 tonnellate lorde, è inferiore alla media delle importazioni all’ADC e all’ADFC dei tre periodi di contingentamento precedenti, la
+22
+23
+24
+25
+26
+27
+
+6
+
+Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
+dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
+Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Abrogato n. III 2 dell’O
+del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4599).
+Nuovo testo giusta il n. I dell’O dell’ 8 marzo 2002, in vigore dal 1° giu. 2002
+(RU 2002 936).
+Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 936).
+Abrogato n. I dell’O del 23 giu. 2004, con effetto dal 1° nov. 2004 (RU 2004 3443).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
+(RU 2004 3443).
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
 differenza viene compensata con un aumento del quantitativo fissato nel capoverso 4
-lettera a. Il quantitativo supplementare è assegnato secondo la procedura d’aggiudicazione.25
+lettera a. Il quantitativo supplementare è assegnato secondo la procedura d’aggiudicazione.28
 
 Sezione 4
 
@@ -401,26 +445,7 @@ mercato.
 3 I quantitativi supplementari sono ripartiti secondo i criteri applicati per la riparti-
 
 zione dei contingenti doganali.
-
-22
-23
-24
-25
-
-6
-
-Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
-Abrogato n. I dell’O del 23 giu. 2004, con effetto dal 1° nov. 2004 (RU 2004 3443).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
-(RU 2004 3443).
-Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
-
 Art. 16
-
-916.121.10
 
 Attribuzione delle quote dei contingenti doganali n. 20 e 21
 
@@ -429,8 +454,8 @@ Attribuzione delle quote dei contingenti doganali n. 20 e 21
 d’asta.
 2 Esso attribuisce le quote del contingente doganale n. 20 nel corso del secondo
 
-semestre.26
-Art. 1727
+semestre.29
+Art. 1730
 
 Attribuzione delle quote del contingente doganale n. 31
 
@@ -442,17 +467,35 @@ prestazione all’interno del Paese fornita nell’ambito dell’esportazione.
 hanno effettuato preliminarmente e per proprio conto le esportazioni compensatorie
 richieste.
 
+28
+29
+30
+
+Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5551).
+Nuovo testo giusta il n. 7 dell’all. all’O del 22 dic. 2004 concernente la modifica della
+tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con
+l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati,
+in vigore dal 1° feb. 2005 (RU 2005 503).
+
+7
+
+916.121.10
+
 Sezione 5
+
+Agricoltura
 
 Piantimi di alberi da frutta
 
-Art. 1828
-Art. 18a29
+Art. 1831
+Art. 18a32
 
 Liberazione del contingente di piantimi di alberi da frutta
 
 Il contingente doganale n. 104 (piantimi di alberi da frutta) secondo l’allegato 2
-dell’ordinanza dell’8 marzo 200230 sul libero scambio è liberato per l’importazione
+dell’ordinanza dell’8 marzo 200233 sul libero scambio è liberato per l’importazione
 nella misura delle parti seguenti:
 Parte del contingente doganale
 
@@ -474,53 +517,52 @@ Periodo per l’importazione all’aliquota di dazio del contingente
 
 1° dicembre al 31 dicembre
 
-26
-27
-
-28
-29
-30
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5551).
-Nuovo testo giusta il n. 7 dell’all. all’O del 22 dic. 2004 concernente la modifica della
-tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con
-l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati,
-in vigore dal 1° feb. 2005 (RU 2005 503).
-Abrogato dal n. I dell’O del 26 giu. 2002 (RU 2002 2509).
-Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
-dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5551).
-RS 632.421.0
-
-7
-
-916.121.10
-
-Agricoltura
-
 Capitolo 3
 Sezione 1
 
 Disposizioni d’esecuzione
 Compiti e competenze
 
-Art. 19
+Art. 1934
 
-Ufficio federale dell’agricoltura
+Ufficio federale dell'agricoltura
 
 L’Ufficio federale fissa in un’ordinanza le date previste negli articoli 4 capoverso 1
-lettera b, 6 capoverso 1 lettera a, 11 lettera b e 14 capoverso 4 nonché le parti dei
-contingenti doganali previsti nell’articolo 5 capoversi 1 e 3 lettera b e nell’articolo
-12 capoverso 3.31 Pubblica il contenuto della presente ordinanza e le relative modifiche presso gli uffici doganali. Può inoltre diffonderle mediante mezzi elettronici. Le
-modifiche dell’ordinanza non sono pubblicate nella Raccolta ufficiale delle leggi
-federali, ma vi sono menzionate a scadenze mensili. Il testo completo delle modifiche può essere consultato o ottenuto presso l’Ufficio federale.
+lettera b, 6 capoverso 1 lettera a e 14 capoverso 4 nonché le parti dei contingenti
+doganali previsti nell’articolo 5 capoversi 1 e 3 lettera b e nell’articolo 12 capoverso 3. Pubblica il contenuto della presente ordinanza e le relative modifiche presso gli
+uffici doganali. Può inoltre diffonderle mediante mezzi elettronici. Le modifiche
+dell’ordinanza non sono pubblicate nella Raccolta ufficiale delle leggi federali, ma
+vi sono menzionate a scadenze mensili. Il testo completo delle modifiche può essere
+consultato o ottenuto presso l’Ufficio federale.
 Art. 20
 
 Servizio del controllo di conformità
 
 1 L’Ufficio federale affida ad un’organizzazione privata l’esecuzione del controllo di
 
-conformità alle norme della Comunità europea.32
+conformità alle norme della Comunità europea.35
+
+31
+32
+33
+34
+35
+
+8
+
+Abrogato dal n. I dell’O del 26 giu. 2002 (RU 2002 2509).
+Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
+dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5551).
+RS 632.421.0
+Nuovo testo giusta il n. 51 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 936).
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
 2 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un mandato di
@@ -543,7 +585,7 @@ Art. 21
 
 Rilevazione dei dati
 
-I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 199833 sulle importazioni agricole.
+I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 199836 sulle importazioni agricole.
 Art. 22
 
 Servizi di coordinazione
@@ -551,26 +593,9 @@ Servizi di coordinazione
 1 L’Ufficio federale può incaricare determinati servizi di coordinare l’attività dei
 
 Cantoni conformemente all’articolo 21 e assegnare loro altri compiti.
-
-31
-32
-33
-
-8
-
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ott. 2006
-(RU 2006 2527).
-Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
-RS 916.01
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
-
-916.121.10
-
 2 Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente
 
-all’articolo 28 dell’ordinanza del 7 dicembre 199834 sulle importazioni agricole.
+all’articolo 28 dell’ordinanza del 7 dicembre 199837 sulle importazioni agricole.
 3 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato
@@ -582,25 +607,24 @@ Sezione 3
 
 Provvedimenti amministrativi
 
-Art. 23
-1 Fatti salvi altri provvedimenti, il titolare di un PGI, che non osserva gli oneri di cui
+Art. 2338
+Il titolare del PGI che non osserva gli oneri di cui all’articolo 6 capoverso 2 deve
+versare l’ADFC sulla merce importata.
 
-agli articoli 6 capoverso 2 e 7, può essere tenuto a:
-a.
+36
+37
+38
 
-riprendere la merce importata in eccesso e ad allontanarla dal mercato
-mediante adeguati provvedimenti, o
+RS 916.01
+RS 916.01
+Nuovo testo giusta il n. 51 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
-b.
+9
 
-versare sulla merce importata in eccesso l’ADFC.
+916.121.10
 
-2 Se si rifiuta o non è in grado di identificare il titolare del PGI che ha importato le
-
-quantità di merci ancora disponibili di cui all’articolo 7 capoverso 2, il proprietario
-di dette quantità di merci è tenuto, giusta il capoverso 1 lettera a, ad allontanarle egli
-stesso dal mercato o, giusta la lettera b, a versare sulle stesse la corrispondente
-ADFC.35
+Agricoltura
 
 Sezione 4
 
@@ -611,7 +635,7 @@ Art. 24
 Esecuzione
 
 L’Ufficio federale è incaricato di eseguire la presente ordinanza.
-Art. 2536
+Art. 2539
 
 Disposizione transitoria della modifica del 23 giugno 2004
 
@@ -623,22 +647,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-34
-35
-36
+39
 
-RS 916.01
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4907).
+10
+
 Abrogato dal n. I dell’O del 26 nov. 2003 (RU 2003 4907). Nuovo testo giusta il n. I
 dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
 
-9
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-Agricoltura
-
-Allegato 137
+Allegato 140
 (art. 1 e 2)
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -692,9 +712,7 @@ Fiori recisi
 
 0603.1911
 
-37
-
-10
+40
 
 Fiori e boccioli di fiori, recisi, per mazzi o per ornamento, freschi,
 essiccati, imbianchiti, tinti, impregnati o altrimenti preparati:
@@ -718,9 +736,11 @@ dal n. 4 dell’all. all’O del 22 dic. 2004 (RU 2005 503), dal n. II cpv. 1 de
 9 giu. 2006 (RU 2006 2527) e dal n. II 14 dell’all. 4 all’O del 28 giu. 2006, in vigore dal
 1° gen. 2007 (RU 2006 2995).
 
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+11
 
 916.121.10
+
+Agricoltura
 
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -817,11 +837,11 @@ refrigerate:
 0705.1191/1199
 – – – altre
 
-11
+12
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
-
-Agricoltura
 
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -865,8 +885,6 @@ Voce di tariffa
 0708.9080/9089
 0709.
 0709.2010/2019
-
-12
 
 – – altre:
 – – – lattuga romana
@@ -924,9 +942,11 @@ Altri ortaggi, freschi o refrigerati:
 – asparagi:
 – – asparagi verdi
 
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+13
 
 916.121.10
+
+Agricoltura
 
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -1021,11 +1041,11 @@ scorzonera, coste, lattuga romana, porri, rabarbaro, sedano,
 cipolle mangerecce e zucchine
 – miscele di ortaggi o di legumi:
 
-13
+14
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
-
-Agricoltura
 
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -1108,13 +1128,13 @@ e di bevande non alcoliche, non nominati né compresi altrove:
 2206.0011/0019
 – sidro di mele o di pere
 
-14
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+15
 
 916.121.10
 
-Allegato 238
+Agricoltura
+
+Allegato 241
 (art. 1 e 9)
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1172,16 +1192,16 @@ di Bruxelles, i sedani da coste e gli spinaci (GU L 146
 Modificato l’ultima volta dal regolamento n. 634/2006
 (GU L 112 26.04.06 pag. 3)
 
-38
+41
+
+16
 
 Nuovo testo giusta il n. I dell’O dell’UFAG del 26 ott. 2006, in vigore dal 1° feb. 2007
 (RU 2007 127).
 
-15
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
-
-Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1247,11 +1267,11 @@ n. 963/98 (GU L 210 20.08.03 pag. 6).
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
-16
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+17
 
 916.121.10
+
+Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1313,11 +1333,11 @@ commercializzazione applicabile alle noci comuni con guscio
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
-17
+18
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
-
-Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1379,11 +1399,11 @@ del 6 febbraio 2004, che stabilisce la norma di commercializzazione applicabile 
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
-18
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+19
 
 916.121.10
+
+Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1424,13 +1444,13 @@ miscugli di ortofrutticoli freschi di specie differenti contenuti
 in uno stesso imballaggio di vendita
 (GU L 7 11.01.03 pag. 65)
 
-19
+20
 
 916.121.10
 
-Agricoltura
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
-Allegato 339
+Allegato 342
 (art. 4)
 Organizzazione del mercato
 Gruppo delle voci di tariffa (designazione)
@@ -1458,9 +1478,15 @@ Legumi freschi e frutti freschi
 0709.4010/4019
 0709.4020/4029
 
-39
-
-20
+42
 
 Introdotto dal n. II cpv. 2 dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
 (RU 2006 2527).
+
+21
+
+916.121.10
+
+22
+
+Agricoltura
