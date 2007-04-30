@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535"
 title: "Bundesgesetz vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG)"
 short: "WG"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20020301-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 514.54
 
 (Waffengesetz, WG)
-vom 20. Juni 1997 (Stand am 19. Februar 2002)
+vom 20. Juni 1997 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 40bis der Bundesverfassung1,2
@@ -29,9 +29,8 @@ Art. 1
 
 Zweck und Gegenstand
 
-1 Dieses
+1 Dieses Gesetz hat zum Zweck, die missbräuchliche Verwendung von Waffen,
 
-Gesetz hat zum Zweck, die missbräuchliche Verwendung von Waffen,
 Waffenzubehör und Munition zu bekämpfen.
 2 Es regelt den Erwerb, die Ein-, Aus- und Durchfuhr, das Aufbewahren, das Tragen,
 
@@ -61,16 +60,17 @@ AS 1998 2535
 [AS 1993 3040]. Der genannten Bestimmung entspricht heute Art. 107 Abs. 1 der BV
 vom 18. April 1999 (SR 101).
 2
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
 3
 BBl 1996 I 1053
 4
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
 
 1
 
 514.54
-
 c.
 
 Ausrüstung
@@ -97,8 +97,7 @@ oder Gegenstände, die zu solchen Geräten umgebaut werden können (Handund Faus
 
 b.
 
-Geräte, die dazu bestimmt sind, durch Versprühen oder Zerstäuben von
-Stoffen die Gesundheit von Menschen auf Dauer zu schädigen;
+Geräte, die dazu bestimmt sind, durch Versprühen oder Zerstäuben von Stoffen die Gesundheit von Menschen auf Dauer zu schädigen;
 
 c.
 
@@ -126,7 +125,9 @@ Laser- und Nachtsichtzielgeräte.
 3 Der Bundesrat bestimmt, welche Gegenstände als wesentliche und welche als be-
 
 sonders konstruierte Waffenbestandteile zu betrachten sind.7
-4 Als Munition gilt Schiessmaterial mit einer Treibladung, deren Energie durch Zündung in einer Hand- oder einer Faustfeuerwaffe auf ein Geschoss übertragen wird.
+4 Als Munition gilt Schiessmaterial mit einer Treibladung, deren Energie durch Zün-
+
+dung in einer Hand- oder einer Faustfeuerwaffe auf ein Geschoss übertragen wird.
 
 5
 6
@@ -136,8 +137,10 @@ sonders konstruierte Waffenbestandteile zu betrachten sind.7
 2
 
 SR 922.0
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
 
 514.54
 
@@ -181,7 +184,7 @@ b.
 vom Verbot des Schiessens mit Seriefeuerwaffen.10
 
 3bis Die Zentralstelle kann Ausnahmen vom Einfuhrverbot bewilligen.11
-4 Der Bundesrat bezeichnet im einzelnen die nach Absatz 1 Buchstabe b verbotenen
+4 Der Bundesrat bezeichnet im Einzelnen die nach Absatz 1 Buchstabe b verbotenen
 
 Waffen. Er kann Ausnahmen vorsehen.
 5 Zu halbautomatischen Handfeuerwaffen abgeänderte schweizerische Ordonnanz-
@@ -206,14 +209,14 @@ Artikel 4 Absatz 1 Buchstabe b sowie von Munitionsarten und Munitionsbestandteil
 
 11
 
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-Eingefügt durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Eingefügt durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
 
 3
 
@@ -274,21 +277,22 @@ wegen einer Handlung, die eine gewalttätige oder gemeingefährliche Gesinnung b
 3 Der Waffenerwerbsschein wird von der zuständigen Behörde des Wohnsitzkantons
 
 oder für schweizerische Staatsangehörige mit Wohnsitz im Ausland von der zuständigen Behörde des Kantons, wo die Waffe erworben wird, erteilt. Er gilt für die gesamte Schweiz.
-4 Er ermächtigt zum Erwerb einer einzigen Waffe oder eines einzigen wesentlichen
-Waffenbestandteils. Der Bundesrat sieht Ausnahmen vor, insbesondere für den Erwerb von mehreren Waffen oder wesentlichen Waffenbestandteilen bei der gleichen
-Person oder für die Ersetzung von wesentlichen Waffenbestandteilen einer rechtlich
-zugelassenen Waffe.
+
 12
 
 4
 
-Aufgehoben durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter (AS 2002 248; BBl 2000 3369).
+Aufgehoben durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369).
 
 514.54
 
 Waffengesetz
 
+4 Er ermächtigt zum Erwerb einer einzigen Waffe oder eines einzigen wesentlichen
+
+Waffenbestandteils. Der Bundesrat sieht Ausnahmen vor, insbesondere für den Erwerb von mehreren Waffen oder wesentlichen Waffenbestandteilen bei der gleichen
+Person oder für die Ersetzung von wesentlichen Waffenbestandteilen einer rechtlich
+zugelassenen Waffe.
 5 Der Waffenerwerbsschein gilt sechs Monate. Die zuständige Behörde kann seine
 
 Gültigkeit um längstens drei Monate verlängern.
@@ -318,9 +322,8 @@ einschüssigen und mehrläufigen Gewehren sowie Nachbildungen von einschüssigen
 b.
 
 vom Bundesrat bezeichneten Repetiergewehren, die im ausserdienstlichen
-und sportlichen Schiesswesen der nach dem Militärgesetz13 anerkannten
-Schiessvereine sowie für Jagdzwecke im Inland üblicherweise verwendet
-werden.
+und sportlichen Schiesswesen der nach dem Militärgesetz vom 3. Februar
+199513 anerkannten Schiessvereine sowie für Jagdzwecke im Inland üblicherweise verwendet werden.
 
 2 Eine Waffe nach Absatz 1 Buchstaben a und b darf nur übertragen werden, wenn
 
@@ -340,11 +343,18 @@ Vertrag abzuschliessen. Jede Vertragspartei hat den Vertrag mindestens zehn Jahr
 lang aufzubewahren.
 2 Der Vertrag muss folgende Angaben enthalten:
 
-13
-
 a.
 
+13
+
 Namen, Vornamen, Geburtsdatum, Wohnadresse und Unterschrift der Person, welche die Waffe überträgt;
+SR 510.10
+
+5
+
+514.54
+
+Ausrüstung
 
 b.
 
@@ -354,14 +364,6 @@ c.
 
 Waffenart, Hersteller oder Herstellerin, Bezeichnung, Waffennummer sowie
 Datum und Ort der Übertragung.
-
-SR 510.10
-
-5
-
-514.54
-
-Ausrüstung
 
 2. Abschnitt:
 Erwerb durch ausländische Staatsangehörige ohne
@@ -389,7 +391,8 @@ Meldepflicht der kantonalen Behörde
 Die zuständige kantonale Behörde meldet alle drei Monate der Zentralstelle:
 a.
 
-die Identität von Personen nach Artikel 12, die auf dem Gebiet ihres Kantons eine Waffe oder einen wesentlichen Waffenbestandteil erworben haben;
+die Identität von Personen nach Artikel 12, die auf dem Gebiet ihres Kantons
+eine Waffe oder einen wesentlichen Waffenbestandteil erworben haben;
 
 b.
 
@@ -407,6 +410,12 @@ gister.
 werbers oder der Erwerberin regelmässig einen Ausdruck daraus zustellen.
 3 Das zuständige Bundesamt erlässt für die Führung des Registers Weisungen.
 
+6
+
+514.54
+
+Waffengesetz
+
 3. Kapitel: Erwerb von Munition und Munitionsbestandteilen
 Art. 15
 
@@ -416,13 +425,6 @@ Grundsatz
 
 welche die Voraussetzungen für die Erteilung des Waffenerwerbsscheins (Art. 8
 Abs. 2) erfüllen.
-
-6
-
-514.54
-
-Waffengesetz
-
 2 Sie dürfen nur übertragen werden, wenn die übertragende Person nach den Um-
 
 ständen annehmen darf, dass dem Erwerb kein Hinderungsgrund nach Artikel 8 Absatz 2 entgegensteht. Die übertragende Person muss Identität und Alter des Erwerbers oder der Erwerberin anhand eines amtlichen Ausweises überprüfen.
@@ -446,6 +448,7 @@ Art. 17
 gewerbsmässig Waffen, wesentliche Waffenbestandteile, Munition oder
 Munitionsbestandteile erwirbt, anbietet, weitergibt oder vermittelt, benötigt eine
 Waffenhandelsbewilligung.
+
 2 Eine Waffenhandelsbewilligung erhält, wer:
 
 a.
@@ -464,9 +467,8 @@ Munitionsarten sowie der gesetzlichen Bestimmungen ausgewiesen hat;
 
 d.
 
-über besondere Geschäftsräume verfügt, in denen Waffen, wesentliche
-Waffenbestandteile, Waffenzubehör, Munition und Munitionsbestandteile
-sicher aufbewahrt werden können;
+über besondere Geschäftsräume verfügt, in denen Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und Munitionsbestandteile sicher
+aufbewahrt werden können;
 
 e.
 
@@ -478,15 +480,15 @@ ihrem Unternehmen für alle Belange nach diesem Gesetz verantwortlich ist.
 4 Das zuständige Departement erlässt das Prüfungsreglement und legt die Mindest-
 
 anforderungen für Geschäftsräume fest.
-5 Die Waffenhandelsbewilligung wird von der zuständigen Behörde des Kantons
-
-erteilt, in dem sich die geschäftliche Niederlassung des Gesuchstellers oder der Gesuchstellerin befindet. Ausserkantonale Filialen benötigen eine eigene Waffenhandelsbewilligung.
-
 7
 
 514.54
 
 Ausrüstung
+
+5 Die Waffenhandelsbewilligung wird von der zuständigen Behörde des Kantons
+
+erteilt, in dem sich die geschäftliche Niederlassung des Gesuchstellers oder der Gesuchstellerin befindet. Ausserkantonale Filialen benötigen eine eigene Waffenhandelsbewilligung.
 
 2. Abschnitt: Waffenherstellung
 Art. 18
@@ -524,21 +526,23 @@ Buchführung
 
 über Herstellung, Beschaffung, Verkauf oder sonstigen Vertrieb von Waffen, wesentlichen Waffenbestandteilen, Munition und Munitionsbestandteilen Buch zu führen.
 2 Die Bücher nach Absatz 1 und die Kopien der Waffenerwerbsscheine und der
+
 Ausnahmebewilligungen sind während zehn Jahren aufzubewahren und danach der
 zuständigen kantonalen Behörde zu übergeben.
-
-Art. 22
-
-Auskunftspflicht
-
-Die Inhaber oder Inhaberinnen von Waffenhandelsbewilligungen und deren Personal sind verpflichtet, den Kontrollbehörden alle Auskünfte zu erteilen, die für eine
-sachgemässe Kontrolle erforderlich sind.
 
 8
 
 514.54
 
 Waffengesetz
+
+Art. 22
+
+Auskunftspflicht
+
+Die Inhaber oder Inhaberinnen von Waffenhandelsbewilligungen und deren Personal
+sind verpflichtet, den Kontrollbehörden alle Auskünfte zu erteilen, die für eine
+sachgemässe Kontrolle erforderlich sind.
 
 5. Kapitel: Auslandsgeschäfte14
 Art. 22a15
@@ -551,37 +555,26 @@ im Ausland und der Handel im Ausland von schweizerischem Territorium aus mit
 Waffen, Waffenbestandteilen, Waffenzubehör, Munition oder Munitionsbestandteilen richten sich:
 a.
 
-nach der Kriegsmaterialgesetzgebung, wenn das Gut auch von dieser erfasst ist;
+nach der Kriegsmaterialgesetzgebung, wenn das Gut auch von dieser erfasst
+ist;
 
 b.
 
 nach der Güterkontrollgesetzgebung, wenn das Gut nicht auch von der
 Kriegsmaterialgesetzgebung erfasst ist.
 
-2 Für die Durchfuhr im Reisendenverkehr bleibt Artikel 23 vorbehalten.
+2 Für die Durchfuhr im Reiseverkehr bleibt Artikel 23 vorbehalten.16
 
 Art. 23
 
-Meldepflicht
+Anmeldepflicht17
 
-1 Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und Muniti-
+1 Waffen,
 
-onsbestandteile sind bei der Einfuhr sowie bei der Durchfuhr im Reisendenverkehr
-nach Artikel 6 des Zollgesetzes vom 1. Oktober 192516 anzumelden.17
+wesentliche Waffenbestandteile, Waffenzubehör, Munition und Munitionsbestandteile sind bei der Einfuhr sowie bei der Durchfuhr im Reiseverkehr nach
+Artikel 25 des Zollgesetzes vom 18. März 200518 anzumelden.19
+
 2 Der Bundesrat bestimmt die Ausnahmen.
-
-Art. 24
-
-Gewerbsmässige Einfuhr18
-
-1 Wer gewerbsmässig Waffen, wesentliche Waffenbestandteile, Munition und Muni-
-
-tionsbestandteile einführen will, benötigt eine Bewilligung.19
-2 Die Bewilligung wird erteilt, wenn die antragstellende Person eine Waffenhan-
-
-delsbewilligung (Art. 17) besitzt.
-3 Die Bewilligung ermächtigt den Inhaber oder die Inhaberin zur unbeschränkten
-Einfuhr von Waffen, wesentlichen Waffenbestandteilen, Munition oder Munitionsbestandteilen.20
 
 14
 
@@ -589,51 +582,90 @@ Einfuhr von Waffen, wesentlichen Waffenbestandteilen, Munition oder Munitionsbes
 
 16
 17
-
 18
-
 19
-
-20
 
 Ursprünglich vor Art. 23. Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die
 Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil
 und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248).
-Eingefügt durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Eingefügt durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
+Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
 SR 631.0
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
 
 9
 
 514.54
+Art. 24
 
 Ausrüstung
 
-4 ... 21
+Gewerbsmässige Einfuhr20
+
+1 Wer gewerbsmässig Waffen, wesentliche Waffenbestandteile, Munition und Muni-
+
+tionsbestandteile einführen will, benötigt eine Bewilligung.21
+2 Die Bewilligung wird erteilt, wenn die antragstellende Person eine Waffenhan-
+
+delsbewilligung (Art. 17) besitzt.
+3 Die Bewilligung ermächtigt den Inhaber oder die Inhaberin zur unbeschränkten
+
+Einfuhr von Waffen, wesentlichen Waffenbestandteilen, Munition oder Munitionsbestandteilen.22
+4 ... 23
 5 Die Bewilligung wird von der Zentralstelle erteilt und ist zu befristen.
 
 Art. 25
 
-Nichtgewerbsmässige Einfuhr22
+Nichtgewerbsmässige Einfuhr24
 
 1 Wer Waffen, wesentliche Waffenbestandteile, Munition oder Munitionsbestand-
 
 teile nichtgewerbsmässig einführen will, benötigt eine Bewilligung. Diese wird erteilt, wenn die antragstellende Person zum Erwerb des betreffenden Gegenstandes
 berechtigt ist.
-2 ... 23
-3 Die Bewilligung wird von der Zentralstelle erteilt und ist zu befristen.24
+2 ... 25
+3 Die Bewilligung wird von der Zentralstelle erteilt und ist zu befristen.26
 4 Der Bundesrat kann Ausnahmen festlegen, insbesondere für Waffen, wesentliche
 
 Waffenbestandteile, Munition und Munitionsbestandteile, die für die Jagd oder das
 Sportschiessen bestimmt sind.
+
+20
+
+21
+
+22
+
+23
+
+24
+
+25
+
+26
+
+10
+
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Aufgehoben durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Aufgehoben durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+
+514.54
+
+Waffengesetz
 
 6. Kapitel:
 Aufbewahren, Tragen und Mitführen von Waffen, wesentlichen
@@ -657,30 +689,6 @@ Waffentragen
 
 gung. Diese ist mitzuführen und auf Verlangen den Polizei- oder den Zollorganen
 vorzuweisen.
-
-21
-
-22
-
-23
-
-24
-
-10
-
-Aufgehoben durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter (AS 2002 248; BBl 2000 3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-Aufgehoben durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter (AS 2002 248; BBl 2000 3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
-
-514.54
-
-Waffengesetz
-
 2 Eine Waffentragbewilligung erhält, wer:
 
 a.
@@ -707,7 +715,7 @@ Ausland erhalten sie von der zuständigen Behörde des Einreisekantons.
 
 Jagdaufseher oder Jagdaufseherinnen und Wildhüter oder Wildhüterinnen für das
 Tragen von Waffen im Rahmen ihrer entsprechenden Tätigkeiten.
-5 Der Bundesrat regelt die Erteilung von Tragbewilligungen im einzelnen, insbeson-
+5 Der Bundesrat regelt die Erteilung von Tragbewilligungen im Einzelnen, insbeson-
 
 dere jene an ausländische Mitglieder des Personals der diplomatischen Missionen,
 der ständigen Missionen bei den internationalen Organisationen, der konsularischen
@@ -726,6 +734,12 @@ und militärischen Vereinigungen oder Verbänden;
 b.
 
 vom und zum Zeughaus;
+
+11
+
+514.54
+
+Ausrüstung
 
 c.
 
@@ -748,13 +762,7 @@ rinnen von Waffenhandelsbewilligungen während der üblichen Arbeitszeit ohne
 Voranmeldung zu besichtigen und die einschlägigen Akten einzusehen.
 2 Sie stellen belastendes Material sicher.
 
-11
-
-514.54
-
 Art. 30
-
-Ausrüstung
 
 Entzug von Bewilligungen
 
@@ -783,7 +791,7 @@ Waffen, die von Personen ohne Berechtigung getragen werden;
 b.
 
 Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und
-Munitionsbestandteile aus dem Besitz von Personen, bei denen ein Hinderungsgrund nach Artikel8 Absatz2 besteht.
+Munitionsbestandteile aus dem Besitz von Personen, bei denen ein Hinderungsgrund nach Artike l8 Absatz 2 besteht.
 2 Werden Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition oder
 Munitionsbestandteile aus dem Besitz einer Person beschlagnahmt, die nicht eigentumsberechtigt ist, so sind sie dem Eigentümer oder der Eigentümerin zurückzugeben, wenn kein Hinderungsgrund nach Artikel 8 Absatz 2 besteht.
 3 Die beschlagnahmten Gegenstände werden definitiv eingezogen, wenn die Gefahr
@@ -795,6 +803,9 @@ Art. 32
 Gebühren
 
 Der Bundesrat legt die Gebühren fest für:
+
+12
+
 a.
 
 kantonale Bewilligungen nach diesem Gesetz;
@@ -803,29 +814,19 @@ b.
 
 das Aufbewahren beschlagnahmter Waffen.
 
-8. Kapitel: Strafbestimmungen
+514.54
+
+Waffengesetz
+
+8. Kapitel: Strafbestimmungen27
 Art. 33
 
 Vergehen
 
 1 Mit Gefängnis oder Busse wird bestraft, wer vorsätzlich:
 
-a.25 ohne Berechtigung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile überträgt, vermittelt, erwirbt, herstellt, abändert, trägt oder einführt;
-
-25
-
-12
-
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der
-Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und
-militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000
-3369).
-
-514.54
-
-Waffengesetz
-
-b.26 als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile nicht zur Einfuhr anmeldet oder bei der
+a.28 ohne Berechtigung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile überträgt, vermittelt, erwirbt, herstellt, abändert, trägt oder einführt;
+b.29 als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile nicht zur Einfuhr anmeldet oder bei der
 Einfuhr unrichtig deklariert;
 c.
 
@@ -844,21 +845,44 @@ als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Waffen, wesentliche Wa
 leichten Fällen kann von einer Bestrafung abgesehen werden.
 3 Mit Gefängnis bis zu fünf Jahren oder mit Busse bis zu 100 000 Franken wird be-
 
-straft, wer vorsätzlich und gewerbsmässig ohne Berechtigung:27
-a.28 Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile überträgt, vermittelt, einführt oder herstellt;
+straft, wer vorsätzlich und gewerbsmässig ohne Berechtigung:30
+a.31 Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile überträgt, vermittelt, einführt oder herstellt;
 b.
-Art. 34
-
-Waffen an wesentlichen Bestandteilen abändert.
-Übertretungen
-
-1 Mit Haft oder Busse wird bestraft, wer:
-
-26
 
 27
 
 28
+
+29
+
+30
+
+31
+
+Waffen an wesentlichen Bestandteilen abändert.
+
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
+
+13
+
+514.54
+Art. 34
+
+Ausrüstung
+
+Übertretungen
+
+1 Mit Haft oder Busse wird bestraft, wer:
 
 a.
 
@@ -880,34 +904,16 @@ d.
 
 seinen Pflichten nach Artikel 11 nicht nachkommt oder auf dem Vertrag falsche oder unvollständige Angaben macht;
 
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der
-Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und
-militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000
-3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der
-Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und
-militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000
-3369).
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der
-Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und
-militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000
-3369).
-
-13
-
-514.54
-
 e.
-
-Ausrüstung
 
 als Privatperson Waffen, wesentliche Waffenbestandteile, Waffenzubehör,
 Munition oder Munitionsbestandteile nicht sorgfältig aufbewahrt (Art. 26
 Abs. 1);
 
-f. 29 als Privatperson Waffen, wesentliche Waffenbestandteile, Waffenzubehör,
+f.32 als Privatperson Waffen, wesentliche Waffenbestandteile, Waffenzubehör,
 Munition oder Munitionsbestandteile nicht zur Einfuhr oder Durchfuhr im
-Reisendenverkehr anmeldet oder bei der Einfuhr oder Durchfuhr im Reisendenverkehr unrichtig deklariert;
+Reiseverkehr anmeldet oder bei der Einfuhr oder Durchfuhr im Reiseverkehr
+unrichtig anmeldet;
 g.
 
 den Verlust von Waffen nicht sofort der Polizei meldet (Art. 26 Abs. 2);
@@ -922,7 +928,7 @@ Art. 35
 
 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes30.
+Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197433.
 Art. 36
 
 Strafverfolgung
@@ -932,38 +938,33 @@ Strafverfolgung
 Koordination der Strafverfolgung zwischen den Kantonen.
 2 Die Zollverwaltung untersucht und beurteilt Übertretungen dieses Gesetzes bei der
 
-Durchfuhr im Reisendenverkehr und bei der Einfuhr von Waffen.31
+Durchfuhr im Reiseverkehr und bei der Einfuhr von Waffen.34
 3 Stellt eine Übertretung nach Absatz 2 gleichzeitig eine Widerhandlung gegen die
 
 Zollgesetzgebung oder die Mehrwertsteuergesetzgebung dar, so wird die für die
 schwerere Widerhandlung vorgesehene Strafe angewendet; diese kann angemessen
 erhöht werden.
+32
+33
+34
+
+14
+
+Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
+SR 313.0
+Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
+
+514.54
+
+Waffengesetz
+
 Art. 37
 
 Verjährung
 
 Die Verfolgung einer Übertretung verjährt in zwei Jahren, die Strafe für eine Übertretung in fünf Jahren.
-
-29
-
-30
-31
-
-14
-
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der
-Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und
-militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000
-3369).
-SR 313.0
-Fassung gemäss Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der
-Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und
-militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000
-3369).
-
-514.54
-
-Waffengesetz
 
 9. Kapitel: Schlussbestimmungen
 Art. 38
@@ -994,7 +995,7 @@ b.
 
 Sie koordiniert deren Tätigkeiten.
 
-3 Der Bundesrat regelt die Tätigkeit der Zentralstelle im einzelnen.
+3 Der Bundesrat regelt die Tätigkeit der Zentralstelle im Einzelnen.
 
 Art. 40
 
@@ -1013,20 +1014,13 @@ Art. 41
 
 Änderung bisherigen Rechts
 
-1 Das Strafgesetzbuch32 wird wie folgt geändert:
+1 Das Strafgesetzbuch35 wird wie folgt geändert:
 
 Art. 260quater
 ...
-2 Das Zollgesetz vom 1. Oktober 192533 wird wie folgt geändert:34
-
-32
-33
-34
+35
 
 SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 631.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Eingefügt durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
 
 15
 
@@ -1034,10 +1028,12 @@ verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369)
 
 Ausrüstung
 
+2 Das Zollgesetz vom 1. Oktober 192536 wird wie folgt geändert:37
+
 Ingress
 ...
 Art. 36 Abs. 3bis
-... .
+...
 Art. 42
 
 Übergangsbestimmung
@@ -1046,8 +1042,10 @@ Art. 42
 
 deln darf und dieses Recht behalten will, muss innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes ein Gesuch um die entsprechende Bewilligung stellen.
 2 Das Recht bleibt bestehen, bis über das Gesuch entschieden ist.
-3 Ein-, Aus- und Durchfuhrbewilligungen nach dem Kriegsmaterialgesetz vom
-30. Juni 197235 und vom 13. Dezember 199636 behalten ihre Gültigkeit.
+3 Ein-,
+
+Aus- und Durchfuhrbewilligungen nach dem Kriegsmaterialgesetz vom
+30. Juni 197238 und vom 13. Dezember 199639 behalten ihre Gültigkeit.
 
 Art. 43
 
@@ -1056,14 +1054,24 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttreten: 1. Januar 199937
+Datum des Inkrafttreten: 1. Januar 199940
 
-35
 36
+
 37
+
+38
+39
+40
 
 16
 
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
+7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 9941634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 3, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
+Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411
+Art. 131 Abs. 1]. Heute: Zollgesetz vom 18. März 2005 (SR 631.0).
+Eingefügt durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248 257; BBl 2000 3369).
 [AS 1973 108. AS 1998 794 Art. 44]
 SR 514.51
-BRB vom 21. Sept 1998 (AS 1998 2547)
+BRB vom 21. Sept. 1998 (AS 1998 2547)

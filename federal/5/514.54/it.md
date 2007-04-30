@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535"
 title: "Legge federale del 20 giugno 1997 sulle armi, gli accessori di armi e le munizioni (Legge sulle armi, LArm)"
 short: "LArm"
 lang: "it"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20020301-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle armi, gli accessori di armi e le munizioni
 514.54
 
 (Legge sulle armi, LArm)
-del 20 giugno 1997 (Stato 19 febbraio 2002)
+del 20 giugno 1997 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 40bis della Costituzione federale1;2
@@ -33,8 +33,8 @@ Scopo e oggetto
 
 cessori di armi e munizioni.
 2 Essa disciplina l’acquisto, l’importazione, l’esportazione, il transito, la custodia, il
-porto, il trasporto, la mediazione, la fabbricazione e il commercio di:
 
+porto, il trasporto, la mediazione, la fabbricazione e il commercio di:
 a.4 armi, parti di armi essenziali o costruite appositamente e accessori di armi;
 b.
 
@@ -77,7 +77,6 @@ utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 
 1
 
 514.54
-
 c.
 
 Equipaggiamento
@@ -133,8 +132,10 @@ b.
 laser e dispositivi di puntamento notturno.
 
 3 Il Consiglio federale determina quali oggetti sono considerati parti essenziali e
+
 quali sono considerati parti costruite appositamente.7
 4 Per munizione s’intende il materiale esplosivo con carica propulsiva la cui energia
+
 liberata mediante accensione in un’arma da fuoco portatile è trasferita a un proiettile.
 
 5
@@ -197,9 +198,9 @@ divieto di tiro con armi da fuoco per il tiro a raffica.10
 
 3bis L’Ufficio centrale può autorizzare eccezioni al divieto d’importazione.11
 4 Il Consiglio federale designa le armi vietate secondo il capoverso 1 lettera b. Può
-
 prevedere eccezioni.
 5 L’arma da fuoco di ordinanza svizzera per il tiro a raffica modificata in arma da
+
 fuoco portatile semiautomatica non è considerata arma ai sensi del capoverso 1 lettera a.
 6 Le armi e gli accessori di armi menzionati nel capoverso 1 possono essere acqui-
 
@@ -232,7 +233,6 @@ utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 
 3
 
 514.54
-
 Art. 6
 
 Equipaggiamento
@@ -295,8 +295,8 @@ in ragione di una condanna per reati che denotano carattere violento o pericolos
 
 domicilio o, per gli Svizzeri domiciliati all’estero, dall’autorità competente del Cantone in cui l’arma è acquistata. È valido in tutta la Svizzera.
 4 Il permesso d’acquisto di armi autorizza l’acquisto di un’unica arma o di un’unica
-parte essenziale di arma. Il Consiglio federale prevede eccezioni, segnatamente per
 
+parte essenziale di arma. Il Consiglio federale prevede eccezioni, segnatamente per
 12
 
 4
@@ -322,18 +322,18 @@ Acquisto tra privati
 
 non necessita del permesso d’acquisto di armi.
 2 Un’arma o parte essenziale di arma può essere alienata soltanto ove l’alienante sia
+
 in grado di ritenere, secondo le circostanze, che non sussiste alcun motivo d’impedimento giusta l’articolo 8 capoverso 2 per quanto concerne l’acquisto. L’alienante
 deve controllare identità ed età dell’acquirente sulla base di un documento ufficiale
 di legittimazione.
-
 Art. 10
 
 Armi per il cui acquisto non è necessario il permesso d’acquisto
 di armi
 
 1 Le persone che hanno compiuto 18 anni non necessitano del permesso d’acquisto
-per acquistare:
 
+per acquistare:
 a.
 
 fucili a colpo singolo o a più canne nonché repliche di armi ad avancarica a
@@ -341,13 +341,14 @@ colpo singolo;
 
 b.
 
-fucili a ripetizione, designati dal Consiglio federale, del tipo utilizzato normalmente per la caccia in Svizzera o per il tiro sportivo e fuori servizio organizzato da società di tiro riconosciute secondo la legge militare13.
+fucili a ripetizione, designati dal Consiglio federale, del tipo utilizzato normalmente per la caccia in Svizzera o per il tiro sportivo e fuori servizio organizzato da società di tiro riconosciute secondo la legge militare del 3 febbraio 199513.
 
 2 Un’arma ai sensi del capoverso 1 lettere a e b può essere alienata soltanto ove
 
 l’alienante sia in grado di ritenere, secondo le circostanze, che non sussiste alcun
 motivo d’impedimento all’acquisto giusta l’articolo 8 capoverso 2. L’alienante deve
-controllare identità ed età dell’acquirente sulla base di un documento ufficiale di legittimazione.
+controllare identità ed età dell’acquirente sulla base di un documento ufficiale di
+legittimazione.
 3 Il Consiglio federale può prevedere ulteriori eccezioni.
 
 Art. 11
@@ -376,12 +377,12 @@ RS 510.10
 5
 
 514.54
-
 c.
 
 Equipaggiamento
 
-tipo, fabbricante, designazione, numero dell’arma, nonché data e luogo dell’alienazione.
+tipo, fabbricante, designazione, numero dell’arma, nonché data e luogo
+dell’alienazione.
 
 Sezione 2:
 Acquisto da parte di cittadini stranieri senza permesso di domicilio
@@ -397,10 +398,13 @@ dell’articolo 8.
 
 Cantone in cui acquistano l’arma o la parte essenziale di arma.
 3 Devono presentare all’autorità un’attestazione ufficiale del Paese di domicilio o di
-cui possiedono la cittadinanza che li autorizza ad acquistare un’arma o una parte essenziale di arma.
-4 Se l’autenticità dell’attestazione è dubbia o se quest’ultima non può essere prodotta, i Cantoni trasmettono i documenti all’autorità federale competente (Ufficio
-centrale). Quest’ultima verifica l’attestazione o, se necessario, la rilascia.
 
+cui possiedono la cittadinanza che li autorizza ad acquistare un’arma o una parte
+essenziale di arma.
+4 Se l’autenticità dell’attestazione è dubbia o se quest’ultima non può essere pro-
+
+dotta, i Cantoni trasmettono i documenti all’autorità federale competente (Ufficio
+centrale). Quest’ultima verifica l’attestazione o, se necessario, la rilascia.
 Art. 13
 
 Obbligo di notificazione dell’autorità cantonale
@@ -447,7 +451,8 @@ Armi, accessori di armi e munizioni - LF
 
 l’alienante sia in grado di ritenere, secondo le circostanze, che non sussiste alcun
 motivo d’impedimento all’acquisto giusta l’articolo 8 capoverso 2. L’alienante deve
-controllare identità e l’età dell’acquirente sulla base di un documento ufficiale di legittimazione.
+controllare identità e l’età dell’acquirente sulla base di un documento ufficiale di
+legittimazione.
 Art. 16
 
 Acquisto in occasione di manifestazioni di tiro
@@ -471,8 +476,8 @@ patente di commercio di armi.
 
 a.
 
-adempie le condizioni per il rilascio di un permesso d’acquisto di armi (art.
-8 cpv. 2);
+adempie le condizioni per il rilascio di un permesso d’acquisto di armi (art. 8
+cpv. 2);
 
 b.
 
@@ -485,8 +490,8 @@ materia;
 
 d.
 
-dispone di locali commerciali particolari nei quali possono essere custoditi
-in modo sicuro armi, parti essenziali di armi, accessori di armi, munizioni ed
+dispone di locali commerciali particolari nei quali possono essere custoditi in
+modo sicuro armi, parti essenziali di armi, accessori di armi, munizioni ed
 elementi di munizioni;
 
 e.
@@ -550,8 +555,8 @@ Contabilità
 cazione, acquisto, vendita o a ogni altro commercio di armi, parti essenziali di armi,
 munizioni ed elementi di munizioni.
 2 La contabilità ai sensi del capoverso 1 e le copie dei permessi d’acquisto di armi e
-delle autorizzazioni d’eccezione sono conservati per un periodo di dieci anni, dopodiché sono rimessi all’autorità cantonale competente.
 
+delle autorizzazioni d’eccezione sono conservati per un periodo di dieci anni, dopodiché sono rimessi all’autorità cantonale competente.
 Art. 22
 
 Obbligo d’informare
@@ -583,38 +588,39 @@ b.
 
 legislazione sul controllo dei beni a duplice impiego, se il bene non è contemplato anche dalla legislazione sul materiale bellico.
 
-2 Per il transito nel traffico viaggiatori è fatto salvo l’articolo 23.
+2 Per il transito nel traffico turistico è fatto salvo l’articolo 23.16
 
 Art. 23
 
-Obbligo di denunzia
+Obbligo di dichiarazione17
 
 1 Armi, parti essenziali di armi, accessori di armi, munizioni ed elementi di muni-
 
-zioni sono denunziati in occasione dell’importazione nonché del transito nel traffico
-viaggiatori conformemente all’articolo 6 della legge federale del 1° ottobre 192516
-sulle dogane.17
+zioni sono dichiarati in occasione dell’importazione nonché del transito nel traffico turistico conformemente all’articolo 25 della legge del 18 marzo 200518 sulle
+dogane.19
 2 Il Consiglio federale stabilisce le eccezioni.
 
 Art. 24
 
-Importazione a titolo professionale18
+Importazione a titolo professionale20
 
 1 Chiunque, a titolo professionale, intenda importare armi, parti essenziali di armi,
-munizioni ed elementi di munizioni necessita di un’autorizzazione.19
-2 L’autorizzazione è rilasciata se il richiedente è titolare di una patente di commercio
-di armi (art. 17).
 
+munizioni ed elementi di munizioni necessita di un’autorizzazione.21
+2 L’autorizzazione è rilasciata se il richiedente è titolare di una patente di commercio
+
+di armi (art. 17).
 14
 
 15
 
 16
 17
-
 18
-
 19
+20
+
+21
 
 Originariamente prima dell’art. 23. Nuovo testo giusta il n. I 1 della LF del 22 giu. 2001
 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico,
@@ -623,11 +629,13 @@ sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 
 Introdotto dal n. I 1 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
 2971).
+Nuovo testo giusta il n. 6 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+Nuovo testo giusta il n. 6 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 RS 631.0
-Nuovo testo giusta il n. I 1 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+Nuovo testo giusta il n. 6 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 Nuovo testo giusta il n. I 1 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
@@ -644,19 +652,20 @@ utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 
 Equipaggiamento
 
 3 L’autorizzazione conferisce al titolare il diritto illimitato di importare armi, parti
-essenziali di armi, munizioni o elementi di munizioni.20
-4 ...21
+
+essenziali di armi, munizioni o elementi di munizioni.22
+4 ...23
 5 L’autorizzazione è rilasciata dall’Ufficio centrale e ha durata limitata.
 
 Art. 25
 
-Importazione a titolo non professionale22
+Importazione a titolo non professionale24
 
 1 Chiunque, a titolo non professionale, intende importare armi, parti essenziali di
 
 armi, munizioni o elementi di munizioni necessita di un’autorizzazione. Quest’ultima è rilasciata ove il richiedente sia autorizzato all’acquisto del relativo oggetto.
-2 ...23
-3 L’autorizzazione è rilasciata dall’Ufficio centrale e ha durata limitata.24
+2 ...25
+3 L’autorizzazione è rilasciata dall’Ufficio centrale e ha durata limitata.26
 4 Il Consiglio federale può prevedere le eccezioni, segnatamente per armi, parti es-
 
 senziali di armi, munizioni ed elementi di munizioni destinati alla caccia o al tiro
@@ -675,15 +684,15 @@ zioni devono essere custoditi con diligenza e non devono essere accessibili a te
 non autorizzati.
 2 Ogni perdita di armi dev’essere segnalata immediatamente alla polizia.
 
-20
-
-21
-
 22
 
 23
 
 24
+
+25
+
+26
 
 10
 
@@ -722,8 +731,8 @@ polizia o di dogana.
 
 a.
 
-adempie le condizioni per il rilascio di un permesso d’acquisto di armi
-(art. 8 cpv. 2);
+adempie le condizioni per il rilascio di un permesso d’acquisto di armi (art. 8
+cpv. 2);
 
 b.
 
@@ -736,14 +745,16 @@ ha superato un esame nel quale ha dato prova di saper maneggiare le armi e
 di conoscere le disposizioni legali concernenti l’uso delle armi. Il Dipartimento competente emana un regolamento d’esame.
 
 3 Il permesso è rilasciato dall’autorità competente del Cantone di domicilio per un
+
 determinato tipo di arma e per la durata massima di cinque anni. È valido per tutto il
-territorio svizzero e può essere gravato da oneri. Le persone domiciliate all’estero richiedono il permesso all’autorità competente del Cantone d’entrata.
+territorio svizzero e può essere gravato da oneri. Le persone domiciliate all’estero
+richiedono il permesso all’autorità competente del Cantone d’entrata.
 4 Sono dispensati dal permesso i titolari di una licenza di caccia nonché i guardia-
 
 caccia e i badatori per il porto di armi nell’ambito delle relative attività.
-5 Il Consiglio federale disciplina in dettaglio il rilascio del permesso di porto di ar-
+5 Il Consiglio federale disciplina in dettaglio il rilascio del permesso di porto di armi,
 
-mi, in particolare ai membri stranieri del personale delle missioni diplomatiche, delle
+in particolare ai membri stranieri del personale delle missioni diplomatiche, delle
 missioni permanenti presso le organizzazioni internazionali, dei posti consolari e
 delle missioni speciali.
 Art. 28
@@ -783,9 +794,9 @@ Art. 29
 
 Controllo
 
-1 Le autorità di controllo sono autorizzate a ispezionare durante le ore normali di la-
+1 Le autorità di controllo sono autorizzate a ispezionare durante le ore normali di
 
-voro e senza preavviso i locali commerciali dei titolari di patenti di commercio di
+lavoro e senza preavviso i locali commerciali dei titolari di patenti di commercio di
 armi e a prendere visione dei documenti pertinenti.
 2 Gli organi di controllo procedono al sequestro del materiale probatorio.
 
@@ -823,6 +834,7 @@ munizioni in possesso di persone in merito alle quali è dato un motivo
 d’impedimento ai sensi dell’articolo 8 capoverso 2.
 
 2 Armi, parti essenziali di armi, accessori di armi, munizioni o elementi di munizioni
+
 sequestrati a una persona non legittimata devono essere restituiti al proprietario
 qualora non sia dato un motivo d’impedimento ai sensi dell’articolo 8 capoverso 2.
 3 Gli oggetti sequestrati sono ritirati definitivamente in caso di rischio di utilizza-
@@ -851,16 +863,16 @@ Armi, accessori di armi e munizioni - LF
 
 514.54
 
-Capitolo 8: Disposizioni penali
+Capitolo 8: Disposizioni penali27
 Art. 33
 
 Delitti
 
 1 È punito con la detenzione o con la multa chiunque intenzionalmente:
 
-a.25 senza diritto aliena, procura per mediazione, acquista, fabbrica, modifica,
+a.28 senza diritto aliena, procura per mediazione, acquista, fabbrica, modifica,
 porta o importa armi, parti di armi essenziali o costruite appositamente, accessori di armi, munizioni o elementi di munizioni;
-b.26 in qualità di titolare di una patente di commercio di armi non denunzia armi,
+b.29 in qualità di titolare di una patente di commercio di armi non denunzia armi,
 parti di armi essenziali o costruite appositamente, accessori di armi, munizioni o elementi di munizioni oppure fornisce false dichiarazioni in occasione dell’importazione;
 c.
 
@@ -873,29 +885,33 @@ viola l’obbligo di tenere una contabilità secondo l’articolo 21;
 e.
 
 in qualità di titolare di una patente di commercio di armi non custodisce in
-modo sicuro armi, parti essenziali di armi, accessori di armi, munizioni o
-elementi di munizioni (art. 17 cpv. 2 lett. d).
+modo sicuro armi, parti essenziali di armi, accessori di armi, munizioni o elementi di munizioni (art. 17 cpv. 2 lett. d).
 
 2 Chi ha agito per negligenza è punito con l’arresto o con la multa. Nei casi di poca
 
 gravità si può prescindere da ogni pena.
 3 È punito con la detenzione fino a cinque anni o con la multa fino a 100 000 franchi
-chiunque senza diritto, intenzionalmente e per mestiere:27
 
-a.28 aliena, procura per mediazione, importa o fabbrica armi, parti di armi essenziali o costruite appositamente, accessori di armi, munizioni o elementi di
+chiunque senza diritto, intenzionalmente e per mestiere:30
+a.31 aliena, procura per mediazione, importa o fabbrica armi, parti di armi essenziali o costruite appositamente, accessori di armi, munizioni o elementi di
 munizioni;
 b.
-
-25
-
-26
 
 27
 
 28
 
+29
+
+30
+
+31
+
 modifica parti rilevanti di armi,
 
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 Nuovo testo giusta il n. I 1 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
@@ -916,7 +932,6 @@ utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 
 13
 
 514.54
-
 Art. 34
 
 Equipaggiamento
@@ -928,8 +943,7 @@ Contravvenzioni
 a.
 
 ottiene o cerca di ottenere fraudolentemente un permesso d’acquisto di armi
-o un permesso di porto di armi fornendo informazioni false o incomplete
-oppure si rende complice del reato, senza che sia adempiuta una fattispecie
+o un permesso di porto di armi fornendo informazioni false o incomplete oppure si rende complice del reato, senza che sia adempiuta una fattispecie
 dell’articolo 33 capoverso 1 lettera a;
 
 b.
@@ -951,13 +965,13 @@ e.
 in qualità di privato non custodisce diligentemente armi, parti essenziali di
 armi, accessori di armi, munizioni o elementi di munizioni (art. 26 cpv. 1);
 
-f.29 in qualità di privato non denunzia armi, parti essenziali di armi, accessori di
+f.32 in qualità di privato non dichiara armi, parti essenziali di armi, accessori di
 armi, munizioni o elementi di munizioni oppure fornisce false dichiarazioni
-in occasione dell’importazione o del transito nel traffico viaggiatori;
+all’atto dell’importazione o del transito nel traffico turistico;
 g.
 
-non segnala immediatamente alle autorità di polizia la perdita di armi (art.
-26 cpv. 2);
+non segnala immediatamente alle autorità di polizia la perdita di armi (art. 26
+cpv. 2);
 
 h.
 
@@ -970,7 +984,7 @@ Art. 35
 Infrazioni commesse nell’azienda
 
 Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge
-federale sul diritto penale amministrativo30.
+federale del 22 marzo 197433 sul diritto penale amministrativo.
 Art. 36
 
 Perseguimento penale
@@ -980,34 +994,29 @@ Perseguimento penale
 sostiene il coordinamento del procedimento tra i Cantoni.
 2 L’Amministrazione delle dogane è competente per il procedimento e il giudizio
 
-delle contravvenzioni alla presente legge in materia di transito nel traffico viaggiatori e d’importazione di armi.31
+delle contravvenzioni alla presente legge in materia di transito nel traffico turistico e
+d’importazione di armi.34
+3 Se una contravvenzione secondo il capoverso 2 è parimenti un’infrazione contro la
 
-29
-
-30
-31
+legislazione sulle dogane o la legislazione relativa all’imposta sul valore aggiunto, la
+pena è quella prevista per l’infrazione più grave; può essere aumentata in modo appropriato.
+32
+33
+34
 
 14
 
-Nuovo testo giusta il n. I 1 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+Nuovo testo giusta il n. 6 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 RS 313.0
-Nuovo testo giusta il n. I 1 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+Nuovo testo giusta il n. 6 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 
 Armi, accessori di armi e munizioni - LF
 
-514.54
-
-3 Se una contravvenzione secondo il capoverso 2 è parimenti un’infrazione contro la
-legislazione sulle dogane o la legislazione relativa all’imposta sul valore aggiunto, la
-pena è quella prevista per l’infrazione più grave; può essere aumentata in modo appropriato.
-
 Art. 37
+
+514.54
 
 Prescrizione
 
@@ -1021,16 +1030,17 @@ Esecuzione da parte dei Cantoni
 1 I Cantoni applicano la presente legge, nella misura in cui la stessa non dichiari
 
 competente la Confederazione.
-2 Essi emanano le disposizioni per l’esecuzione cantonale e le comunicano alle autorità federali.
+2 Essi emanano le disposizioni per l’esecuzione cantonale e le comunicano alle auto-
 
+rità federali.
 Art. 39
 
 Ufficio centrale
 
 1 Il Consiglio federale designa l’Ufficio centrale che assiste le autorità d’esecuzione.
-2 All’Ufficio centrale competono oltre ai compiti inerenti al suo mandato secondo
+2 All’Ufficio centrale competono oltre ai compiti inerenti al suo mandato secondo gli
 
-gli articoli 12 capoverso 4, 14 e 24 segnatamente quelli di:
+articoli 12 capoverso 4, 14 e 24 segnatamente quelli di:
 a.
 
 fornire consulenza alle altre autorità d’esecuzione;
@@ -1045,30 +1055,37 @@ Art. 40
 
 Disposizioni d’esecuzione del Consiglio federale
 
-1 Il Consiglio federale emana le disposizioni d’esecuzione relative alla presente leg-
+1 Il
 
-ge.
+Consiglio federale emana le disposizioni d’esecuzione relative alla presente
+legge.
+
 2 Disciplina segnatamente forma e contenuto delle autorizzazioni.
 3 Disciplina la responsabilità concernente il trattamento dei dati, le categorie dei dati
+
 da rilevare, la durata di conservazione dei dati e la collaborazione con i Cantoni. Esso designa le autorità autorizzate a iscrivere e a consultare direttamente dati nel registro automatizzato o alle quali possono essere comunicati dati nel singolo caso.
 4 Può deferire compiti d’esecuzione all’Amministrazione delle dogane.
+
+Art. 41
+
+Modifica del diritto vigente
+
+1 Il Codice penale35 è modificato come segue:
+
+Art. 260quater
+...
+
+35
+
+RS 311.0. La modifica qui appresso è stata inserita nel testo menzionato.
 
 15
 
 514.54
 
-Art. 41
-
 Equipaggiamento
 
-Modifica del diritto vigente
-
-1 Il Codice penale32 è modificato come segue:
-
-Art. 260quater
-...
-
-2 La legge federale del 1° ottobre 192533 sulle dogane è modificata come segue:34
+2 La legge federale del 1° ottobre 192536 sulle dogane è modificata come segue:37
 
 Ingresso
 ...
@@ -1084,8 +1101,8 @@ commerciare in armi e intende conservare tale diritto, deve presentare una doman
 d’autorizzazione entro il termine di un anno a partire dall’entrata in vigore della presente legge.
 2 I diritti acquisiti sono garantiti fino alla decisione in merito alla domanda.
 3 Restano valide le autorizzazioni d’importazione, esportazione e transito rilasciate
-secondo la legge federale del 30 giugno 197235 e del 13 dicembre 199636 sul materiale bellico.
 
+secondo la legge federale del 30 giugno 197238 e del 13 dicembre 199639 sul materiale bellico.
 Art. 43
 
 Referendum ed entrata in vigore
@@ -1093,20 +1110,22 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199937
+Data dell’entrata in vigore: 1° gennaio 199940
 
-32
-33
-34
-
-35
 36
+
 37
+
+38
+39
+40
 
 16
 
-RS 311.0. La modificazione qui appresso è stata inserita nel testo menzionato.
-RS 631.0. Le modificazioni qui appresso sono inserite nella L menzionata.
+[RS 6 475; RU 1956 639, 1959 1397 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
+1793, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all.
+n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2005
+2293, 2006 2197all. n. 50. RU 2007 1411 art. 131 cpv. 1].
 Nuovo testo giusta il n. I 1 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
