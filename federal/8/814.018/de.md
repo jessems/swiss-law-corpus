@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organischen Verbindungen
 814.018
 
 (VOCV)
-vom 12. November 1997 (Stand am 2. August 2006)
+vom 12. November 1997 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35a und 35c des Umweltschutzgesetzes
@@ -313,9 +313,14 @@ Verjährung der Abgabeforderung
 1 Die Abgabeforderung verjährt zehn Jahre nach Ablauf des Kalenderjahres, in dem
 
 sie entstanden ist.
+2 Die Verjährung wird unterbrochen:
+
+a.
 
 7
 8
+
+wenn die abgabepflichtige Person die Abgabeforderung anerkennt;
 
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 Eingefügt durch Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
@@ -323,16 +328,9 @@ Eingefügt durch Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 5
 
 814.018
+b.
 
 Schutz des ökologischen Gleichgewichts
-
-2 Die Verjährung wird unterbrochen:
-
-a.
-
-wenn die abgabepflichtige Person die Abgabeforderung anerkennt;
-
-b.
 
 durch jede Amtshandlung, mit der die Abgabeforderung bei der abgabepflichtigen Person geltend gemacht wird.
 
@@ -380,9 +378,6 @@ Antrag auf Rückerstattung
 1 Für die Rückerstattung der Abgabe ist ein Antrag auf amtlichem Formular zu stel-
 
 len und einzureichen bei:
-
-6
-
 a.
 
 den kantonalen Behörden;
@@ -391,16 +386,18 @@ b.
 
 der Oberzolldirektion für ausgeführte VOC.
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
-
-814.018
-
 2 Der Antrag für ausgeführte VOC muss enthalten:
 
 a.
 
+6
+
 die auf den Ausfuhrdokumenten deklarierte Menge VOC, die während
 höchstens zwölf Monaten ausgeführt worden ist;
+
+Lenkungsabgabe auf flüchtige organische Verbindungen
+
+814.018
 
 b.
 
@@ -452,6 +449,10 @@ Abrechnung
 1 Wer eine Bewilligung nach Artikel 21 hat, muss die VOC-Bilanz spätestens sechs
 
 Monate nach Abschluss des Geschäftsjahres der kantonalen Behörde einreichen.
+2 Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind,
+
+muss die Abgabe nachbezahlt werden.
+
 9
 10
 11
@@ -472,21 +473,26 @@ Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002
 
 Schutz des ökologischen Gleichgewichts
 
-2 Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind,
-
-muss die Abgabe nachbezahlt werden.
 3 Wer die VOC-Bilanz nicht vollständig oder fristgerecht einreicht, muss für alle
 
 vorläufig von der Abgabe befreiten VOC die Abgabe samt Verzugszins nachzahlen.
 4 Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC
 
 sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.14
+Art. 22a15
+
+Berichtigung der Zollanmeldung
+
+Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absatz
+3 des Zollgesetzes vom 18. März 200516 beantragt, muss nachweisen, dass zum
+Zeitpunkt der ursprünglichen Zollanmeldung eine Bewilligung zum Bezug von
+vorläufig abgabebefreiten VOC vorhanden war.
 
 8. Abschnitt: Verteilung des Abgabeertrages
-Art. 2315
+Art. 2317
 1 Die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz
 
-vom 18. März 199416 über die Krankenversicherung (KVG) verteilen im Auftrag
+vom 18. März 199418 über die Krankenversicherung (KVG) verteilen im Auftrag
 und unter Aufsicht des Bundesamtes den Abgabeertrag an die Bevölkerung. Der
 Abgabeertrag wird jährlich als Jahresertrag im Umfang der Einnahmen per
 31. Dezember einschliesslich Zinsen verteilt. Die Verteilung erfolgt jeweils im
@@ -503,19 +509,23 @@ der Versicherungspflicht nach dem KVG unterstehen; und
 b. ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
 3 Die Versicherer melden die Anzahl der Personen, welche die Voraussetzungen
 nach Absatz 2 erfüllen, bis zum 20. März des Verteilungsjahres dem Bundesamt für
-Gesundheit17.
+Gesundheit19.
 4 Der Abgabeertrag wird den Versicherern jeweils bis zum 30. April des Verteilungsjahres anteilsmässig ausgerichtet. Die Versicherer werden für ihren Aufwand
 mit dem Zinsvorteil entschädigt, der ihnen durch die vorzeitige Ausrichtung ihres
 Anteils am Abgabeertrag zugute kommt.
-
 14
 15
 16
 17
+18
+19
 
 8
 
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
+Eingefügt durch Anhang 4 Ziff. 43 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+SR 631.0
 Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3117).
 SR 832.10
@@ -537,9 +547,9 @@ Art. 25
 Inkrafttreten und erstmalige Erhebung der Lenkungsabgabe
 
 1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.18
+2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.20
 
-18
+20
 
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 
@@ -549,12 +559,12 @@ Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 119
+Anhang 121
 (Art. 2 Bst. a)
 
 Stoff-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.20
+Zolltarif-Nr.22
 
 2914.1100
 2707.5090
@@ -578,9 +588,9 @@ ex 2902.9099 + ex 3805.9000
 2903.1200
 ex 2909.1999
 
-19
+21
 
-20
+22
 *
 
 10
@@ -889,12 +899,12 @@ diverse
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
-Anhang 221
+Anhang 223
 (Art. 2 Bst. b)
 
 Produkte-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.22
+Zolltarif-Nr.24
 
 Produkt(e)/Produktegruppe(n)
 
@@ -961,9 +971,9 @@ ex 2208.
 0010
 0090
 
-21
+23
 
-22
+24
 
 Vom Bundesamt für Umwelt gemäss internationaler Nomenklatur des Weltzollrates
 angepasste Fassung, in Kraft seit 1. Jan. 2002 (AS 2001 2834). Bereinigt gemäss
