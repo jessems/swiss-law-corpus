@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/11718/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/11720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "pdf"
 ---
@@ -80,7 +80,7 @@ Erhalten Mitarbeitende für die Ausübung eines Nebenamtes oder die Tätigkeit
 GS 33.1248, SGS 150.1
 Fassung vom 21. Dezember 2004 (GS 35.438), in Kraft seit 1. Januar 2005.
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 §5
 Vergütung von Pikettdienst
@@ -237,7 +237,7 @@ c. für die Übernahme des Vorsitzes zusätzlich zum ordentlichen Stundenansatz
 § 17a 1
 1
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 Schulräte der Sekundarstufe I
 
@@ -325,7 +325,7 @@ pro Stunde:
 a. Prüfungskommission für Naturärztinnen und -ärzte
 b. Fachkommission für Psychotherapeuten beider Basel
 c. Kommission zur Beurteilung von Risikoermittlungen
-d. Expertenkommission für Umwelttechnik
+d. ...2
 
 1
 
@@ -358,11 +358,13 @@ Fassung vom 18. Oktober 2005 (GS 35.705), rückwirkend in Kraft seit 1. Januar 2
 Fassung vom 18. Oktober 2005 (GS 35.705), rückwirkend in Kraft seit 1. Januar 2005.
 Ergänzung vom 18. Oktober 2005 (GS 35.705), rückwirkend in Kraft seit 1. Januar 2005.
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 1
+2
 
 Ergänzung vom 19. April 2005 (GS 35.529), rückwirkend in Kraft seit 1. Januar 2005.
+Aufgehoben am 3. April 2007 (GS 36.93), mit Wirkung ab 1. Mai 2007.
 
 158.12
 
@@ -398,8 +400,6 @@ pro Stunde.
 
 D.
 
-§ 23
-
 Lehrlingskommission für Forstwartinnen und Forstwarte und
 Forstliche Investitionskommission
 1
@@ -422,6 +422,8 @@ keine andere Regelung trifft.
 Der Entscheid ist durch die Anstellungsbehörde zu begründen.
 
 1
+
+§ 23
 
 § 30
 Kommissionsart
@@ -454,7 +456,7 @@ anerkannten Familienausgleichskassen eine pauschale Jahresvergütung von
 GS 33.505, SGS 570.11
 GS 33.505, SGS 570.11
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 E.
 
@@ -501,4 +503,4 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 GS 30.620, SGS 158.30
 
-76 - 1.1.2006
+79 - 1.9.2007
