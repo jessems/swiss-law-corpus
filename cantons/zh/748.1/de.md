@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "748.1"
 title: "Gesetz über den Flughafen Zürich"
 lang: "de"
-version: "2003-01-01"
-source: "https://zh.odat.ch/cc/748.1-039.html"
+version: "2007-05-01"
+source: "https://zh.odat.ch/cc/748.1-057.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22467"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,15 +28,15 @@ Der Staat fördert den Flughafen Zürich zur Sicherstellung seiner volks- und ve
 
 ###### § 2 Rechtsform
 
-Der Flughafen Zürich wird einer Aktiengesellschaft gemäss Art. 762 OR[^4] übertragen, die den Anforderungen dieses Gesetzes genügt.
+<sup>1</sup> Der Flughafen Zürich wird einer Aktiengesellschaft gemäss Art. 762 OR[^4] übertragen, die den Anforderungen dieses Gesetzes genügt.
 
-Vorbehalten bleibt die Zustimmung der Bundesbehörde zur Übertragung der Konzessionen.
+<sup>2</sup> Vorbehalten bleibt die Zustimmung der Bundesbehörde zur Übertragung der Konzessionen.
 
 ###### § 3 Fluglärmbekämpfung
 
-Dem Staat obliegt die Aufsicht über die Einhaltung der An- und Abflugrouten und der Nachtflugordnung des Flughafens Zürich. Er meldet Übertretungen der Aufsichtsbehörde des Bundes.
+<sup>1</sup> Dem Staat obliegt die Aufsicht über die Einhaltung der An- und Abflugrouten und der Nachtflugordnung des Flughafens Zürich. Er meldet Übertretungen der Aufsichtsbehörde des Bundes.
 
-Die Gesellschaft stellt die im öffentlichen Interesse liegenden Daten zur Verfügung.
+<sup>2</sup> Die Gesellschaft stellt die im öffentlichen Interesse liegenden Daten zur Verfügung.
 
 ###### § 4 Informations- und Meinungsaustausch
 
@@ -44,19 +44,19 @@ Für die Diskussion von Flughafenfragen besteht eine konsultative Konferenz unte
 
 ###### § 5 Flughafensicherheit
 
-Der Kantonspolizei Zürich obliegt die Gewährleistung der Sicherheitsmassnahmen gemäss Sicherheitsprogramm für den Flughafen Zürich.
+<sup>1</sup> Der Kantonspolizei Zürich obliegt die Gewährleistung der Sicherheitsmassnahmen gemäss Sicherheitsprogramm für den Flughafen Zürich.
 
-Eine Leistungsvereinbarung regelt die besonderen Aufgaben und deren Abgeltung.
+<sup>2</sup> Eine Leistungsvereinbarung regelt die besonderen Aufgaben und deren Abgeltung.
 
 # II. Voraussetzungen für die Verselbstständigung
 
 ###### § 6 Zweck und Sitz
 
-Der Zweck der Gesellschaft umfasst den Bau und Betrieb des Flughafens Zürich unter Wahrung der gesetzlichen Nachtflugordnung und unter Berücksichtigung der Anliegen der Bevölkerung um den Flughafen.
+<sup>1</sup> Der Zweck der Gesellschaft umfasst den Bau und Betrieb des Flughafens Zürich unter Wahrung der gesetzlichen Nachtflugordnung und unter Berücksichtigung der Anliegen der Bevölkerung um den Flughafen.
 
-Die Gesellschaft kann auch andere Aufgaben wahrnehmen.
+<sup>2</sup> Die Gesellschaft kann auch andere Aufgaben wahrnehmen.
 
-Die Statuten sehen den Sitz der Gesellschaft im Kanton Zürich vor.
+<sup>3</sup> Die Statuten sehen den Sitz der Gesellschaft im Kanton Zürich vor.
 
 ###### § 7 Vertretung im Verwaltungsrat
 
@@ -80,9 +80,9 @@ Forderungen aus formellen Enteignungstatbeständen und passiven Schallschutzmass
 
 ###### § 12 Personal der Flughafendirektion
 
-Die Arbeitsverhältnisse des Personals der Flughafendirektion Zürich werden in privatrechtliche Anstellungsverhältnisse mit der Gesellschaft umgewandelt.
+<sup>1</sup> Die Arbeitsverhältnisse des Personals der Flughafendirektion Zürich werden in privatrechtliche Anstellungsverhältnisse mit der Gesellschaft umgewandelt.
 
-Die Gesellschaft schliesst den Anschlussvertrag mit der Versicherungskasse des Staates ab.
+<sup>2</sup> Die Gesellschaft schliesst den Anschlussvertrag mit der Vorsorgeeinrichtung für das Staatspersonal[^6] ab.
 
 ###### § 13 Gründungs- oder Fusionskosten
 
@@ -96,9 +96,9 @@ Der Regierungsrat ist ermächtigt, alle Rechtshandlungen vorzunehmen, um die Flu
 
 ###### § 15 Haftung des Staates
 
-Der Staat bleibt für seine Verbindlichkeiten als Flughafenhalter haftbar, soweit sie vor der amtlichen Veröffentlichung der Neugründung der Gesellschaft oder ihrer Bildung aus einer bestehenden Aktiengesellschaft begründet worden sind oder ihren Entstehungsgrund vor diesem Zeitpunkt haben.
+<sup>1</sup> Der Staat bleibt für seine Verbindlichkeiten als Flughafenhalter haftbar, soweit sie vor der amtlichen Veröffentlichung der Neugründung der Gesellschaft oder ihrer Bildung aus einer bestehenden Aktiengesellschaft begründet worden sind oder ihren Entstehungsgrund vor diesem Zeitpunkt haben.
 
-Die Ansprüche gegen den Staat verjähren spätestens fünf Jahre nach dieser Veröffentlichung. Wird die Forderung erst nach der Veröffentlichung fällig, so beginnt der Lauf der Verjährungsfrist mit der Fälligkeit.
+<sup>2</sup> Die Ansprüche gegen den Staat verjähren spätestens fünf Jahre nach dieser Veröffentlichung. Wird die Forderung erst nach der Veröffentlichung fällig, so beginnt der Lauf der Verjährungsfrist mit der Fälligkeit.
 
 ###### § 16 Gesuch um Konzessionsübertragung
 
@@ -116,9 +116,9 @@ Der Regierungsrat ernennt die Vertreterinnen und Vertreter des Staates im Verwal
 
 ###### § 19 Weisungsrecht des Staates
 
-Für Beschlüsse des Verwaltungsrates, welche Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^5] mit wesentlichen Auswirkungen auf die Fluglärmbelastung betreffen, erteilt der Regierungsrat der Staatsvertretung im Verwaltungsrat Weisungen.
+<sup>1</sup> Für Beschlüsse des Verwaltungsrates, welche Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^5] mit wesentlichen Auswirkungen auf die Fluglärmbelastung betreffen, erteilt der Regierungsrat der Staatsvertretung im Verwaltungsrat Weisungen.
 
-Weisungen betreffend die Zustimmung zu Gesuchen an den Bund über die Änderung der Lage und Länge der Pisten genehmigt der Kantonsrat in der Form des referendumsfähigen Beschlusses.[^6]
+<sup>2</sup> Weisungen betreffend die Zustimmung zu Gesuchen an den Bund über die Änderung der Lage und Länge der Pisten genehmigt der Kantonsrat in der Form des referendumsfähigen Beschlusses.[^7]
 
 ###### § 20 Anteile im Eigentum des Staates
 
@@ -132,7 +132,7 @@ Die Regierungsvertretung im Verwaltungsrat informiert die zuständige Sachkommis
 
 ###### § 22
 
-Das Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993 wird wie folgt geändert: . . .[^7]
+Das Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993 wird wie folgt geändert: . . .[^8]
 
 # VI. Übergangsbestimmungen
 
@@ -142,14 +142,15 @@ Der Staat verfügt so lange über eine Beteiligung von mehr als 50 Prozent des s
 
 ###### § 24 Pistenverlängerung
 
-Über eine Verlängerung der Piste 16 nach Norden entscheidet der Kantonsrat auf Antrag des Regierungsrates, sofern der entsprechende Antrag vor der Übertragung der Betriebskonzession an die Gesellschaft erfolgt.
+<sup>1</sup> Über eine Verlängerung der Piste 16 nach Norden entscheidet der Kantonsrat auf Antrag des Regierungsrates, sofern der entsprechende Antrag vor der Übertragung der Betriebskonzession an die Gesellschaft erfolgt.
 
-Eine Vereinbarung regelt die Abgeltung durch die Gesellschaft.
+<sup>2</sup> Eine Vereinbarung regelt die Abgeltung durch die Gesellschaft.
 
 [^1]: OS 56, 29.
 [^2]: In Kraft seit 1. März 2000 (OS 56, 55).
 [^3]: ABl 1998, 967.
 [^4]: SR 220.
 [^5]: Aufgehoben; OS 52, 376.
-[^6]: Fassung gemäss G vom 4. März 2002 (OS 57, 246). In Kraft seit 1. Januar 2003 (OS 57, 342).
-[^7]: Text siehe OS 56, 32.
+[^6]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
+[^7]: Fassung gemäss G vom 4. März 2002 (OS 57, 246). In Kraft seit 1. Januar 2003 (OS 57, 342).
+[^8]: Text siehe OS 56, 32.
