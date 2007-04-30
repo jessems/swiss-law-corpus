@@ -4,15 +4,15 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070130-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.16
 Ordinanza
 che istituisce provvedimenti nei confronti della Liberia
-del 19 gennaio 2005 (Stato 30 gennaio 2007)
+del 19 gennaio 2005 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -136,15 +136,18 @@ RS 514.51
 
 Provvedimenti nei confronti della Liberia
 
-Art. 4
+Art. 48
 
 946.231.16
 
 Divieto di importazione e di transito di diamanti grezzi
 
 Sono vietati l’importazione e il transito, nonché il magazzinaggio in depositi doganali
-o l’uscita da depositi doganali di diamanti grezzi provenienti direttamente o indirettamente dalla Liberia, a prescindere dal loro Paese d’origine.
-Art. 58
+aperti, in depositi di merci di gran consumo e in depositi franchi doganali o l’uscita da
+depositi doganali aperti, da depositi di merci di gran consumo e da depositi franchi
+doganali di diamanti grezzi provenienti direttamente o indirettamente dalla Liberia, a
+prescindere dal loro Paese d’origine.
+Art. 59
 Art. 6
 
 Divieto di entrata e di transito
@@ -162,7 +165,7 @@ Art. 7
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 2 e 4.9
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 2 e 4.10
 2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di
 
 transito di cui all’articolo 6.
@@ -184,27 +187,28 @@ SECO.
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
-Art. 9
 
-Disposizioni penali
-
-1 Chiunque viola gli articoli 1, 2, 4 o 6 della presente ordinanza è punito conforme-
-
-mente all’articolo 9 LEmb.10
 8
 9
 10
 
+Nuovo testo giusta il n. 67 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Abrogato dal n. I dell’O del 15 nov. 2006 (RU 2006 4687).
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
 
 3
 
 946.231.16
+Art. 9
 
 Commercio con l’estero
 
+Disposizioni penali
+
+1 Chiunque viola gli articoli 1, 2, 4 o 6 della presente ordinanza è punito conforme-
+
+mente all’articolo 9 LEmb.11
 2 Chiunque
 
 viola l’articolo 8 della presente ordinanza è punito conformemente
@@ -219,7 +223,7 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 giugno 200111 che istituisce provvedimenti nei confronti della
+L’ordinanza del 27 giugno 200112 che istituisce provvedimenti nei confronti della
 Liberia è abrogata.
 Art. 11
 
@@ -228,9 +232,11 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 20 gennaio 2005.
 
 11
+12
 
 4
 
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
 [RU 2001 1686, 2002 3964, 2003 2185 2186]
 
 Viktor
@@ -277,7 +283,7 @@ Cyril
 
 ALLEN
 
-12
+13
 
 FIRST NAME
 
@@ -324,7 +330,7 @@ Businessman.
 
 DESIGNATION/JUSTIFICATION
 
-Allegato 112
+Allegato 113
 (art. 2 cpv. 1)
 
 946.231.16
@@ -852,13 +858,6 @@ Benjamin D.
 YEATEN
 (YEATON)
 
-12
-
-FIRST NAME
-
-LAST NAME
-
-946.231.16
 ALIAS
 
 (29 FEB 1969)
@@ -869,35 +868,12 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Liberian Diplomatic Passport:
-D00123299
-valid 10/02/99-09/02/01
-DOB: 29 FEB 1969
-POB: Tiaplay, Nimba County
+12
 
-PASSPORT/IDENTIFYING
-INFORMATION
+ABIDJAN FREIGHT
+AIR CESS
 
-Former head of the Special
-Security Unit in Liberia.
-Ex-Director, Special Security
-Services.
-
-DESIGNATION/JUSTIFICATION
-
-Commercio con l’estero
-
-Air Bas
-Air Bass
-Airbas Transportation, Inc.
-Aviabas
-
-AIRBAS TRANSPORTATION FZE
-
-13
-
-Air Zori
-Air Zori, Ltd.
+COMPANY NAME
 
 Air Cess Equatorial Guinea
 Air Cess Holdings, Ltd.
@@ -914,21 +890,6 @@ Cessavia
 
 ALIAS
 
-AIR ZORY
-
-ABIDJAN FREIGHT
-AIR CESS
-
-COMPANY NAME
-
-54 G.M. Dimitrov Blvd., BG-1125,
-Sofia, Bulgaria
-6 Zenas Kanther Str., 1065 Nicosia,
-Cyprus
-P.O. Box 8299, Sharjah, UAE
-811 S. Central Expressway, Suite 210
-Richardson, Texas 75080, USA
-
 Abidjan, Ivory Coast
 Malabo, Equatorial Guinea
 P.O. Box 7837, Sharjah, UAE
@@ -938,16 +899,14 @@ Entebbe, Uganda
 
 ADDRESS
 
-Imprese e organizzazioni alle quali si applicano le misure di cui all’articolo 2
+Former head of the Special
+Security Unit in Liberia.
+Ex-Director, Special Security
+Services.
 
-Provvedimenti nei confronti della Liberia
+DESIGNATION/JUSTIFICATION
 
-Airbas is a commercial charter company which is run by Viktor and Sergei
-Bout. Sergei Bout has power of
-attorney for all transactions. According
-to a UN report, payments for Airbas are
-made to the accounts of Irbis,
-a Viktor Bout company.
+Commercio con l’estero
 
 Company set up by Sanjivan Ruprah
 Air Cess is the only firm in Viktor
@@ -963,9 +922,91 @@ Bout transferred daily operational
 control of Air Cess to his brother,
 Sergei Bout, some time during the
 1990s. This entity can thus be considered to be owned or controlled by
-either Viktor Bout and/or Sergei Bout.
+
+DESIGNATION/JUSTIFICATION
+
+Liberian Diplomatic Passport:
+D00123299
+valid 10/02/99-09/02/01
+DOB: 29 FEB 1969
+POB: Tiaplay, Nimba County
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Imprese e organizzazioni alle quali si applicano le misure di cui all’articolo 2
+
+FIRST NAME
+
+LAST NAME
+
+946.231.16
+
+13
+
+Democratic Republic of the Congo
+
+BUKAVU AVIATION TRANSPORT
+
+Air Bas
+Air Bass
+Airbas Transportation, Inc.
+Aviabas
+
+AIRBAS TRANSPORTATION FZE
+
+54 G.M. Dimitrov Blvd., BG-1125,
+Sofia, Bulgaria
+6 Zenas Kanther Str., 1065 Nicosia,
+Cyprus
+P.O. Box 8299, Sharjah, UAE
+811 S. Central Expressway, Suite 210
+Richardson, Texas 75080, USA
+
+Gibraltar, U.K.
+
+Air Zori
+Air Zori, Ltd.
+
+AIR ZORY
+
+ADDRESS
+
+ATC, Ltd
+
+ALIAS
+
+COMPANY NAME
+
+Provvedimenti nei confronti della Liberia
+
+Airbas is a commercial charter company which is run by Viktor and Sergei
+Bout. Sergei Bout has power of
+attorney for all transactions. According
+to a UN report, payments for Airbas are
+made to the accounts of Irbis,
+a Viktor Bout company.
+According to the UN, ATC, Ltd. is a
+Viktor Bout-controlled firm and is a
+major shareholder in one of Viktor
+Bout’s companies, Centrafrican
+Airlines. In addition, when Bout
+registered Centrafrican Airlines in
+1998, the registration itself indicated
+that ATC was one of the principal
+shareholders of Centrafrican and that it
+was controlled by Viktor Bout.
+Bukavu Aviation Transport has been
+identified by the «UN Panel of Experts
+on the Illegal Exploitation of Natural
+Resources and other Forms of Wealth
+of DR Congo» as a DRC firm in which
+Viktor Bout is the principal officer.
+
 Sergei Bout controls Air Zory as the
 majority shareholder.
+
+either Viktor Bout and/or Sergei Bout.
 
 DESIGNATION/JUSTIFICATION
 
@@ -973,13 +1014,14 @@ DESIGNATION/JUSTIFICATION
 
 14
 
+CET Aviation Enterprise (FZE)
+
+CENTRAL AFRICA
+DEVELOPMENT FUND
+
 CENTRAFRICAN AIRLINES
 
 BUSINESS AIR SERVICES
-
-BUKAVU AVIATION TRANSPORT
-
-ATC, Ltd
 
 COMPANY NAME
 
@@ -994,24 +1036,6 @@ ALIAS
 
 DESIGNATION/JUSTIFICATION
 
-According to the UN, ATC, Ltd. is a
-Viktor Bout-controlled firm and is a
-major shareholder in one of Viktor
-Bout’s companies, Centrafrican
-Airlines. In addition, when Bout
-registered Centrafrican Airlines in
-1998, the registration itself indicated
-that ATC was one of the principal
-shareholders of Centrafrican and that it
-was controlled by Viktor Bout.
-Democratic Republic of the Congo
-Bukavu Aviation Transport has been
-identified by the «UN Panel of Experts
-on the Illegal Exploitation of Natural
-Resources and other Forms of Wealth
-of DR Congo» as a DRC firm in which
-Viktor Bout is the principal officer.
-Democratic Republic of the Congo
 Business Air Services has been identified by the «UN Panel of Experts on the
 Illegal Exploitation of Natural Resources and other Forms of Wealth of
 DR Congo» as a DRC firm in which
@@ -1029,8 +1053,25 @@ purchase of aircraft, as well as leasing
 documents, for the company.
 Kigali, Rwanda
 Ras-al-Khaimah, UAE
+811 S. Central Expressway, Suite 210, The Central Africa Development Fund
+Richardson, Texas 75080, USA
+is a non-profit entity located at the
+same address in Richardson, Texas as
+P.O. Box 850431, Richardson, Texas
+Richard Chichakli’s accounting firm.
+75085, USA
+P.O. Box 932 – C20, Ajman, UAE
+Viktor Bout reorganized his holds in
+the UAE so that two of his older firms –
+Equatorial Guinea
+Centrafrican Airlines and San Air
+General Trading – became part of a
+holding company called CET Aviation
+Enterprise. Press reports identify CET
+as a company controlled by Viktor
+Bout.
 
-Gibraltar, U.K.
+Democratic Republic of the Congo
 
 ADDRESS
 
@@ -1039,6 +1080,8 @@ Commercio con l’estero
 ALIAS
 
 15
+
+DHH ENTERPRISES, INC.
 
 DAYTONA POOLS, INC.
 
@@ -1051,32 +1094,13 @@ CHICHAKLI & ASSOCIATES, PLLC Chichakli Hickman-Riggs & Riggs,
 PLLC
 Chichakli Hickmanriggs & Riggs
 
-CET Aviation Enterprise (FZE)
-
-CENTRAL AFRICA
-DEVELOPMENT FUND
-
 COMPANY NAME
 
 Provvedimenti nei confronti della Liberia
 
-The Central Africa Development Fund
-is a non-profit entity located at the
-same address in Richardson, Texas as
-Richard Chichakli’s accounting firm.
-
 DESIGNATION/JUSTIFICATION
 
-Viktor Bout reorganized his holds in
-the UAE so that two of his older firms –
-Centrafrican Airlines and San Air
-General Trading – became part of a
-holding company called CET Aviation
-Enterprise. Press reports identify CET
-as a company controlled by Viktor
-Bout.
-811 S. Central Expressway, Suite 210, This company is an accounting and
-Richardson, Texas 75080, USA
+This company is an accounting and
 auditing firm. Richard Chichakli,
 Viktor Bout’s Chief Financial Officer,
 is listed as the managing partner and is
@@ -1096,55 +1120,11 @@ Gloria Chichakli, wife of Richard
 Chichakli. However, a few years later,
 the company’s annual fillings indicated
 that Richard Chichakli was the President, and Gloria Chichakli was
-
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-P.O. Box 850431, Richardson, Texas
-75085, USA
-P.O. Box 932 – C20, Ajman, UAE
-Equatorial Guinea
-
-ADDRESS
-
-946.231.16
-
-UL Furmanova 65, Office 317,
-Almaty, Khazakhstan 48004
-
-IRBIS AIR COMPANY
-
-16
-
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-
-IB OF AMERICA HOLDINGS, INC.
-
-State House, Banjul, Gambia
-
-Gambia New Millennium Air
-Gambia Millennium Airline
-
-GAMBIA NEW MILLENNIUM AIR
-COMPANY
-
-ADDRESS
-
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-
-ALIAS
-
-DHH ENTERPRISES, INC.
-
-COMPANY NAME
-
-946.231.16
-
 Vice-President. The company is
 located at the same address in Richardson, Texas as Richard Chichakli’s
 accounting firm.
-Corporate registration documents list
+811 S. Central Expressway, Suite 210, Corporate registration documents list
+Richardson, Texas 75080, USA
 Richard Chichakli, Viktor Bout’s Chief
 Financial Officer, as CEO, Director,
 and President of this
@@ -1153,6 +1133,47 @@ owns 100 % of the capital stock. The
 company is located at the same
 address in Richardson, Texas as
 Richard Chichakli’s accounting firm.
+
+811 S. Central Expressway, Suite 210,
+Richardson, Texas 75080, USA
+
+ADDRESS
+
+946.231.16
+
+Aeroport MD-2026, Chisinau,
+Moldova
+
+MOLDTRANSAVIA SRL
+
+16
+
+UL Furmanova 65, Office 317,
+Almaty, Khazakhstan 48004
+
+IRBIS AIR COMPANY
+
+State House, Banjul, Gambia
+
+ADDRESS
+
+811 S. Central Expressway, Suite 210,
+Richardson, Texas 75080, USA
+
+Gambia New Millennium Air
+Gambia Millennium Airline
+
+GAMBIA NEW MILLENNIUM AIR
+COMPANY
+
+IB OF AMERICA HOLDINGS, INC.
+
+ALIAS
+
+COMPANY NAME
+
+946.231.16
+
 The Director of this firm is Baba Jobe.
 Its one aircraft, a Russian-made
 passenger jet, was acquired from
@@ -1172,39 +1193,6 @@ that Irbis forms an Eastern European
 office for Viktor Bout.» Press reports
 further indicated that the company is
 owned by Viktor Bout.
-
-DESIGNATION/JUSTIFICATION
-
-Commercio con l’estero
-
-17
-
-Okapi Air
-
-ODESSA AIR
-
-Entebbe, Uganda
-
-9 Fredrick J. Curie Street, Sofia,
-Bulgaria 1113
-
-Nordik Limited EOOD
-
-NORDIC, LTD.
-
-ADDRESS
-
-Aeroport MD-2026, Chisinau,
-Moldova
-
-ALIAS
-
-MOLDTRANSAVIA SRL
-
-COMPANY NAME
-
-Provvedimenti nei confronti della Liberia
-
 This company is owned and managed
 by an admitted employee of Viktor
 Bout who is a longtime former agent of
@@ -1213,6 +1201,48 @@ owned by Viktor Bout and is insured by
 a Viktor Bout company, San Air
 General Trading. As such, Moldstransavia is indirectly controlled by Viktor
 Bout.
+
+DESIGNATION/JUSTIFICATION
+
+Commercio con l’estero
+
+Nordik Limited EOOD
+
+Okapi Air
+
+Orient Star Aviation
+
+NORDIC, LTD.
+
+ODESSA AIR
+
+ORIENT STAR COOPERATION
+
+17
+
+RICHARD A. CHICHAKLI, P.C.
+
+ALIAS
+
+COMPANY NAME
+
+Provvedimenti nei confronti della Liberia
+
+811 S. Central Expressway, Suite 210,
+Richardson, Texas 75080, USA
+P.O. Box 850432, Richardson, Texas
+75085, USA
+
+811 S. Central Expressway, Suite 210,
+Richardson, Texas 75080, USA
+
+Entebbe, Uganda
+
+9 Fredrick J. Curie Street, Sofia,
+Bulgaria 1113
+
+ADDRESS
+
 According to a local cooperate registry,
 Sergei Bout is the sole owner and CEO
 of Nordic, Ltd., incorporated in
@@ -1230,49 +1260,6 @@ that Odessa Air is one of several
 aviation firms that Viktor Bout
 registered in Uganda and the Civil
 Aviation Authority.
-
-DESIGNATION/JUSTIFICATION
-
-946.231.16
-
-18
-
-SAN AIR GENERAL TRADING FZE San Air General Trading, LLC
-
-P.O. Box 932-20C, Ajman, UAE
-P.O. Box 2190, Ajman, UAE
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-
-9 Fredrick J. Curie Street, Sofia,
-Bulgaria 1113
-
-Rokman EOOD
-
-ROCKMAN, LTD.
-
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-
-ADDRESS
-
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-P.O. Box 850432, Richardson, Texas
-75085, USA
-
-Orient Star Aviation
-
-ORIENT STAR COOPERATION
-
-RICHARD A. CHICHAKLI, P.C.
-
-ALIAS
-
-COMPANY NAME
-
-946.231.16
-
 Texas State corporate records show
 Richard Chichakli, Viktor Bout’s Chief
 Financial Officer, as the sole director of
@@ -1287,6 +1274,35 @@ Financial Officer, is listed on corporate
 documents as the sole director and
 president of this company. The company is located at the same address in
 Richardson, Texas as Richard Chichakli’s accounting firm.
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
+
+Rokman EOOD
+
+ROCKMAN, LTD.
+
+18
+
+SAN AIR GENERAL TRADING FZE San Air General Trading, LLC
+
+ALIAS
+
+COMPANY NAME
+
+946.231.16
+
+P.O. Box 932-20C, Ajman, UAE
+P.O. Box 2190, Ajman, UAE
+811 S. Central Expressway, Suite 210,
+Richardson, Texas 75080, USA
+
+9 Fredrick J. Curie Street, Sofia,
+Bulgaria 1113
+
+ADDRESS
+
 According to a local corporate
 registry, Sergei Bout is the sole owner
 and CEO of Rockman, Ltd.,
@@ -1304,10 +1320,27 @@ General Manager of San Air is Serguei
 Denissenko. In addition, the UN has
 identified Richard Chichakli as the
 Chief Financial Officer for San Air
+General Trading in the UAE, and
+Richard Chichakli has admitted in
+media interviews that he «set (San Air)
+up for Viktor (Bout).» As such, San Air
+is owned by Viktor Bout and controlled
+by Viktor Bout, Serguei Denissenko
+and Richard Chichakli.
 
 DESIGNATION/JUSTIFICATION
 
 Commercio con l’estero
+
+1304 Boorj Building, Bank Street,
+Sharjah, UAE
+P.O. Box 3962, Sharjah, UAE
+P.O. Box 2190, Ajman, UAE
+Ostende Airport, Belgium
+
+TRANSAVIA NETWORK
+
+19
 
 811 S. Central Expressway, Suite 210,
 Richardson, Texas 75080, USA
@@ -1315,7 +1348,11 @@ Richardson, Texas 75080, USA
 TRANS AVIATION GLOBAL
 GROUP, INC.
 
-19
+NV Trans Aviation Network Group
+TAN Group
+Trans Aviation
+Transavia Travel Agency
+Transavia Travel Cargo
 
 P.O. Box 398, Suite 52 and 553
 Monrovia House, 26 Main Street,
@@ -1337,13 +1374,6 @@ COMPANY NAME
 
 Provvedimenti nei confronti della Liberia
 
-General Trading in the UAE, and
-Richard Chichakli has admitted in
-media interviews that he «set (San Air)
-up for Viktor (Bout).» As such, San Air
-is owned by Viktor Bout and controlled
-by Viktor Bout, Serguei Denissenko
-and Richard Chichakli.
 Santa Cruz Imperial has been identified
 by various sources as being owned or
 controlled by Viktor Bout and/or
@@ -1365,6 +1395,9 @@ president and director of this company.
 The company is located at the same
 address in Richardson, Texas as
 Richard Chichakli’s accounting firm.
+Transavia Network is one of Viktor
+Bout’s oldest companies (it first
+appeared in Belgium in 1995).
 
 DESIGNATION/JUSTIFICATION
 
@@ -1376,27 +1409,13 @@ P.O. Box 399, 26 Main Street, Gibraltar, UK
 
 WESTBOUND, LTD.
 
-1304 Boorj Building, Bank Street,
-Sharjah, UAE
-P.O. Box 3962, Sharjah, UAE
-P.O. Box 2190, Ajman, UAE
-Ostende Airport, Belgium
-
 ADDRESS
 
 Delaware, USA
 
-NV Trans Aviation Network Group
-TAN Group
-Trans Aviation
-Transavia Travel Agency
-Transavia Travel Cargo
-
-TRANSAVIA NETWORK
+ALIAS
 
 VIAL COMPANY
-
-ALIAS
 
 COMPANY NAME
 
@@ -1418,17 +1437,13 @@ principal shareholders were Westbound, Southbound, and ATC Ltd.,
 all of Gibraltar. Accordingly, Westbound is indirectly controlled by
 Viktor Bout.
 
-Transavia Network is one of Viktor
-Bout’s oldest companies (it first
-appeared in Belgium in 1995).
-
 DESIGNATION/JUSTIFICATION
 
 Commercio con l’estero
 
 21
 
-13
+14
 
 29 AUG 1948
 29 March 1959
@@ -1521,7 +1536,7 @@ Patriotic Party.
 
 DESIGNATION/JUSTIFICATION
 
-Allegato 213
+Allegato 214
 (art. 6 cpv. 1)
 
 946.231.16

@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070130-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 30 janvier 2007)
+du 19 janvier 2005 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -51,8 +51,8 @@ a.
 pour des fournitures destinées exclusivement à la Mission des Nations Unies
 au Libéria (MINUL);
 
-b.4 pour des fournitures destinées exclusivement aux membres des forces de
-police et de sécurité du Gouvernement libérien qui ont été contrôlés et formés depuis le début de la MINUL en octobre 2003;
+b.4 pour des fournitures destinées exclusivement aux membres des forces de police et de sécurité du Gouvernement libérien qui ont été contrôlés et formés
+depuis le début de la MINUL en octobre 2003;
 c.
 
 pour la fourniture de matériel militaire non létal destiné exclusivement à un
@@ -116,14 +116,11 @@ a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et
-titres de dette, les certificats de titres, les obligations, les titres de créances,
-les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
-les crédits, les droits à des compensations, les cautions, les garanties
-d’exécution de contrats ou autres engagements financiers; les accréditifs, les
-connaissements, les contrats d’assurance, les documents de titrisation de
-parts à des fonds ou à d’autres ressources financières et tout autre instrument
-de financement des exportations;
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
+options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
+ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
+de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
+fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 
 b.
 
@@ -145,16 +142,15 @@ RS 514.51
 
 Mesures à l'encontre du Libéria
 
-Art. 4
+Art. 47
 
 946.231.16
 
 Interdiction d’importation et de transit de diamants bruts
 
-L’importation, le transit, la mise en entrepôts douaniers et la sortie d’entrepôts
-douaniers de diamants bruts provenant directement ou indirectement du Libéria,
-indépendamment de leur pays d’origine, sont interdits.
-Art. 57
+L’importation, le transit, la mise en entrepôt douanier ouvert, en entrepôt de marchandises de grande consommation ou en dépôt franc sous douane ainsi que la sortie
+d’un de ceux-ci de diamants bruts provenant directement ou indirectement du Libéria, indépendamment de leur pays d’origine, sont interdits.
+Art. 58
 Art. 6
 
 Interdiction d’entrée en Suisse et de transit par la Suisse
@@ -175,7 +171,7 @@ Art. 7
 
 Contrôle et exécution
 
-1 Le SECO surveille l’exécution des mesures de coercition au sens des art. 1, 2 et 4.8
+1 Le SECO surveille l’exécution des mesures de coercition au sens des art. 1, 2 et 4.9
 2 L’Office fédéral des migrations surveille l’exécution de l’interdiction d’entrée et
 
 de transit selon l’art. 6.
@@ -194,28 +190,28 @@ coup du gel selon l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
-Art. 9
-
-Dispositions pénales
-
-1 Quiconque viole les dispositions des art. 1, 2, 4 ou 6 est puni conformément à
-
-l’art. 9 LEmb.9
 
 7
 8
 9
 
+Nouvelle teneur selon le ch. 67 de l'annexe 4 à l'O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.01).
 Abrogé par le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
 
 3
 
 946.231.16
+Art. 9
 
 Commerce extérieur
 
+Dispositions pénales
+
+1 Quiconque viole les dispositions des art. 1, 2, 4 ou 6 est puni conformément à
+
+l’art. 9 LEmb.10
 2 Quiconque viole les dispositions de l’art. 8 est puni conformément à l’art. 10
 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
@@ -230,7 +226,7 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juin 2001 instituant des mesures à l’encontre du Libéria10 est
+L’ordonnance du 27 juin 2001 instituant des mesures à l’encontre du Libéria11 est
 abrogée.
 Art. 11
 
@@ -239,9 +235,11 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 20 janvier 2005.
 
 10
+11
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
 [RO 2001 1686, 2002 3964, 2003 2185 2186]
 
 Viktor
@@ -288,7 +286,7 @@ Cyril
 
 ALLEN
 
-11
+12
 
 FIRST NAME
 
@@ -333,7 +331,7 @@ Businessman.
 
 DESIGNATION/JUSTIFICATION
 
-Annexe 111
+Annexe 112
 (art. 2, al. 1)
 
 946.231.16
@@ -747,7 +745,8 @@ INFORMATION
 
 Director of Lonestar Airways. Associated with Lone
 Star Communications
-Cooperation. Former economic adviser to exPresident Taylor.
+Cooperation. Former economic adviser to ex-President
+Taylor.
 Representative, Liberian
 House of Representatives.
 Managing Director of the
@@ -759,11 +758,10 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Agnes Reeves
+11
 
-Charles
-«Chuckie»
-(Junior)
+Benoni
+
 Charles
 Ghankay
 (Charles
@@ -772,21 +770,21 @@ Jewel Howard
 
 TAYLOR
 
-TAYLOR
-
-Benoni
-
 UREY
 
-11
+Charles «Chuckie» (Junior)
+
+TAYLOR
 
 Tupee Enid
+
+Agnes Reeves
+
+TAYLOR
 
 TAYLOR
 (HOWARD
 TAYLOR)
-TAYLOR
-
 TAYLOR
 
 FIRST NAME
@@ -1120,8 +1118,7 @@ The president of this company is
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer. The company
 is located at the same address in
-Richardson, Texas as Richard
-Chichakli’s accounting firm.
+Richardson, Texas as Richard Chichakli’s accounting firm.
 Daytona Pools was incorporated by
 Gloria Chichakli, wife of Richard
 Chichakli. However, a few years later,
@@ -1171,9 +1168,7 @@ COMPANY NAME
 Commerce extérieur
 
 Vice-President. The company is
-located at the same address in
-Richardson, Texas as Richard
-Chichakli’s accounting firm.
+located at the same address in Richardson, Texas as Richard Chichakli’s accounting firm.
 Corporate registration documents list
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer, as CEO,
@@ -1305,11 +1300,10 @@ Commerce extérieur
 Texas State corporate records show
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer, as the sole
-director of this firm. Richard
-Chichakli identified himself in a 2004
-filling as the firm’s president. The
-company is located at the same address in Richardson, Texas as Richard
-Chichakli’s accounting firm.
+director of this firm. Richard Chichakli identified himself in a 2004 filling
+as the firm’s president. The company
+is located at the same address in
+Richardson, Texas as Richard Chichakli’s accounting firm.
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer, is listed on
 corporate documents as the sole
@@ -1456,7 +1450,7 @@ DESIGNATION/JUSTIFICATION
 
 21
 
-12
+13
 
 29 AUG 1948
 29 March 1959
@@ -1549,7 +1543,7 @@ Patriotic Party.
 
 DESIGNATION/JUSTIFICATION
 
-Annexe 212
+Annexe 213
 (art. 6, al. 1)
 
 946.231.16
