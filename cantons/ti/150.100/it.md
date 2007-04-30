@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "150.100"
 title: "Legge sull’esercizio dei diritti politici"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/117710/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/117712/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21400"
 format: "pdf"
 ---
@@ -1135,11 +1135,16 @@ diecimila cittadini.
 4Le date d’inizio e di scadenza dei termini sono pubblicate nel Foglio uﬃciale contemporaneamente alla
 domanda.
 Apposizione della firma
-1L’avente diritto di voto deve scrivere a mano ed in modo leggibile le proprie generalità su una
+1
 Art. 120
-lista intestata al proprio Comune di domicilio ed apporvi anche la firma.
+L’avente diritto di voto appone la propria ﬁrma autografa accanto alle sue generalità, le quali
+devono figurare scritte a mano e leggibili su una lista intestata al proprio Comune di domicilio.
+L’avente diritto di voto incapace di scrivere può fare iscrivere il proprio nome e cognome da una persona di
+sua scelta. Questi ﬁrma in nome dell’incapace e mantiene il silenzio sul contenuto delle istruzioni ricevute;
+in questo caso nella colonna «ﬁrma autografa», iscrive in stampatello il proprio nome con l’indicazione «per
+ordine» e appone la propria firma.49)
 2
-Egli può firmare una sola volta la stessa domanda. 49)
+Egli può firmare una sola volta la stessa domanda. 50)
 3Chiunque contravviene a quanto prescritto dal cpv. 2 è punito dalla Cancelleria dello Stato con una multa
 fino ad un massimo di fr. 1’000.--, riservate le penalità previste dal Codice penale.
 Raccolta delle firme
@@ -1148,9 +1153,12 @@ Art. 121 1La raccolta delle firme è libera.
 nelle ore di apertura della cancelleria comunale.
 3Il Sindaco annuncia entro ventiquattro ore l’avvenuto deposito, nonché gli orari di apertura della cancelleria
 comunale, mediante pubblicazione all’albo.
-4L’uso del suolo pubblico per la raccolta organizzata delle ﬁrme, in specie in occasione di votazioni o
+4
+L’uso del suolo pubblico per la raccolta organizzata delle ﬁrme, in specie in occasione di votazioni o
 elezioni, richiede l’autorizzazione preventiva del Municipio, che stabilisce le condizioni di tempo e di luogo
 per la raccolta.
+L’uso del suolo pubblico a tal scopo, come pure il rilascio della necessaria autorizzazione, sono esentati da
+qualsiasi emolumento.51)
 Attestazione di validità delle firme
 1Il funzionario attestatore esamina se le ﬁrme apposte su ogni lista sono di cittadini aventi diritto
 Art. 122
@@ -1173,12 +1181,12 @@ presso le cancellerie comunali entro le ore 18.00 dell’ultimo giorno valido pe
 ritirate, il Municipio deve trasmettere entro cinque giorni direttamente alla Cancelleria dello Stato tutte quelle
 consegnate entro le ore 18.00 dell’ultimo giorno utile per la raccolta delle firme.
 3Liste depositate dopo le ore 18.00 dell’ultimo giorno valido per la raccolta delle ﬁrme non possono più
+
 essere considerate.
 Accertamento del risultato
 Art. 124 1La Cancelleria dello Stato, entro trenta giorni dalla scadenza del termine di raccolta delle ﬁrme,
 accerta se la domanda d’iniziativa ha raggiunto il numero prescritto di firme valide.
 2Essa può procedere presso l’interessato a controlli dell’effettiva, personale sottoscrizione della lista.
-
 Pubblicazione del risultato
 1La Cancelleria dello Stato pubblica nel Foglio uﬃciale il risultato della domanda. Se la
 Art. 125
@@ -1231,15 +1239,15 @@ domanda.
 Esso si avvale del Consiglio di Stato, che in ogni caso può presentare un rapporto.
 3È però in sua facoltà di contrapporre al progetto di iniziativa popolare un progetto proprio sulla stessa
 materia, da sottoporre contemporaneamente alla votazione popolare.
+
 4Nel secondo caso se il Gran Consiglio aderisce al progetto, esso viene sottoposto alla votazione popolare
+
 per l’accettazione o il rifiuto.
 5Se non vi aderisce, può elaborare un progetto proprio sulla stessa materia, da sottoporre alla votazione
 popolare contemporaneamente a quello dei promotori dell’iniziativa.
 6Se il Consiglio di Stato non dà la sua adesione al controprogetto, esso dovrà essere sottoposto a una
 seconda lettura a norma della Costituzione.
-
 7In ogni caso il Gran Consiglio dovrà elaborare un progetto nel senso della domanda di iniziativa, dichiarare
-
 di accogliere o di respingere la domanda di iniziativa od opporvi un suo controprogetto entro due anni dalla
 pubblicazione nel Foglio ufficiale dei risultati relativi alla domanda di iniziativa.
 b) caso particolare: con varianti
@@ -1290,15 +1298,14 @@ oppure
 b) volete che il progetto sia elaborato dalla Costituente?
 3Se la maggioranza si pronuncia in favore della Costituente, il Consiglio di Stato convoca le assemblee per
 l’elezione della Costituente secondo le modalità per l’elezione del Gran Consiglio.
+
 Domanda di riforma parziale della Costituzione
 e di iniziativa legislativa: votazione
 1La votazione sulla domanda di riforma parziale della Costituzione e sulla domanda di iniziativa
 Art. 137
 legislativa deve avvenire entro sessanta giorni dalla pubblicazione dei risultati delle deliberazioni del Gran
 Consiglio.
-
 2Se all’iniziativa popolare il Gran Consiglio contrappone un proprio progetto, i cittadini aventi diritto di voto
-
 devono decidere, in un’unica votazione, se preferiscono l’iniziativa o il controprogetto rispetto al diritto
 vigente; hanno pure la facoltà di accettare o respingere entrambe le proposte e di esprimere la loro
 preferenza nel caso in cui iniziativa e controprogetto vengano accettati.
@@ -1349,16 +1356,19 @@ Requisiti della lista
 Art. 143 La lista delle firme deve contenere le seguenti indicazioni:
 a) la denominazione del Comune nel quale i firmatari della lista hanno diritto di voto;
 b) il titolo dell’atto contro il quale il referendum è proposto;
-c) l’indicazione, con data e numero del Foglio ufficiale, nel quale il testo è stato pubblicato;
-d) il testo dell’art. 120.
+
+c)
+d)
+
+l’indicazione, con data e numero del Foglio ufficiale, nel quale il testo è stato pubblicato;
+il testo dell’art. 120.
+
 Procedura: norme applicabili
 1La raccolta delle ﬁrme, l’attestazione municipale, l’accertamento e il controllo delle ﬁrme
 Art. 144
 avvengono nei modi e nelle forme prescritti per le iniziative.
-
 2I motivi di nullità delle firme sono quelli stabiliti per le iniziative.
 3Non è ammesso il ritiro della domanda di referendum.
-
 Pubblicazione del risultato
 Art. 145 1La Cancelleria dello Stato pubblica nel Foglio ufficiale il risultato della domanda.
 2Se il numero prescritto di firme non è raggiunto, la domanda è dichiarata non riuscita.
@@ -1406,11 +1416,11 @@ Art. 152 1Valgono per analogia le norme dei Titoli VI e VII.
 TITOLO IX
 Della revoca del Consiglio di Stato
 Procedura preliminare
+
 Art. 153 1La domanda di revoca del Consiglio di Stato deve raccogliere l’adesione di almeno quindicimila
 cittadini nel termine di sessanta giorni dalla sua pubblicazione nel Foglio ufficiale.
 2La domanda deve essere diretta all’uﬃcio presidenziale del Gran Consiglio che accerta e pubblica il
 risultato, applicando per analogia gli art. 124 e 125.
-
 Tempo della presentazione
 1La domanda di revoca non può essere presentata prima che sia trascorso un anno né dopo
 Art. 154
@@ -1464,11 +1474,11 @@ elettorale federale, cantonale e comunale del proprio Comune.
 2Contro le decisioni del Consiglio di Stato in materia di catalogo elettorale federale è riservato il ricorso ai
 sensi della legislazione federale.
 b) termini
+
 Art. 162 Contro il catalogo elettorale si può ricorrere entro i seguenti termini:
 a) nel caso di pubblicazione annuale, durante il periodo di esposizione;
 b) nel caso di variazione, durante l’intero periodo di pubblicazione della variante medesima.
 2. contro gli atti della procedura preparatoria
-
 Art. 163 1Contro ogni atto nella procedura preparatoria delle votazioni o elezioni come pure di raccolta di
 firme per iniziative o referendum può essere interposto ricorso al Consiglio di Stato.
 2Per atti di procedura preparatoria si intendono quelli compresi tra la convocazione delle assemblee e la
@@ -1522,6 +1532,7 @@ Disposizione finale
 Art. 171
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, unitamente al suo
 allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
+
 Il Consiglio di Stato ne fissa la data dell’entrata in vigore.
 
 Per il Gran Consiglio
@@ -1534,7 +1545,7 @@ IL CONSIGLIO DI STATO, visto l’art. 171 della legge che precede;
 vista l’approvazione federale del 18 novembre 1998,
 o r d i n a :
 La legge sull’esercizio dei diritti politici del 7 ottobre 1998 è pubblicata nel Bollettino uﬃciale delle leggi e
-degli atti esecutivi ed entra in vigore il 1° gennaio 1999 - BU 1998, 394.50)
+degli atti esecutivi ed entra in vigore il 1° gennaio 1999 - BU 1998, 394.52)
 
 Bellinzona, 30 novembre 1998
 
@@ -1604,6 +1615,7 @@ Cpv. modificato dalla L 3.6.2002; in vigore dal 1.1.2007 - BU 2002, 306 e BU 200
 15)
 Cpv. modiﬁcato dalla L 14.12.2005; in vigore dal 1.1.2007 - BU 2006, 44; precedente modiﬁca:
 BU 2002, 305.
+
 16)
 
 Cpv. abrogato dalla L 28.2.2000; in vigore dal 14.4.2000 - BU 2000, 119.
@@ -1611,7 +1623,6 @@ Cpv. abrogato dalla L 28.2.2000; in vigore dal 14.4.2000 - BU 2000, 119.
 17)
 Lett. reintrodotta dalla L 3.6.2002; in vigore dal 1.1.2007 - BU 2002, 306 e BU 2005, 77;
 precedente abrogazione: FU 1999, 5138.
-
 18)
 Cpv. reintrodotto dalla L 3.6.2002; in vigore dal 1.1.2007 - BU 2002, 306 e BU 2005, 77;
 precedente abrogazione: FU 1999, 5138.
@@ -1722,7 +1733,6 @@ Cpv. modificato dalla L 4.11.2002; in vigore dal 1.2.2003 - BU 2003, 5.
 46)
 Art. abrogato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 60; introdotto dalla L
 31.1.2000; in vigore dal 7.4.2000 - BU 2000, 107.
-
 47)
 
 Art. introdotto dalla L 4.11.2002; in vigore dal 31.12.2002 - BU 2002, 502.
@@ -1734,8 +1744,16 @@ Cpv. abrogato dalla sentenza 1.7.1999 del Tribunale federale; in vigore dal 1.7.
 
 49)
 
-Cpv. modificato dalla L 19.9.2006; in vigore dal 1.1.2007 - BU 2006, 481.
+Cpv. modificato dalla L 13.12.2006; in vigore dal 1.3.2007 - BU 2007, 61.
 
 50)
+
+Cpv. modificato dalla L 19.9.2006; in vigore dal 1.1.2007 - BU 2006, 481.
+
+51)
+
+Cpv. modificato dalla L 26.2.2007; in vigore dal 1.5.2007 - BU 2007, 143.
+
+52)
 
 L sospesa dal Tribunale federale dal 4.2.1999 al 1.6.1999.
