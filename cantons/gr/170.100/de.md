@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50201/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/50209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -485,7 +485,8 @@ Art.
 
 34
 
-Kommission für Justiz und Sicherheit; besondere Informationsrechte
+Kommission für Justiz und Sicherheit;
+besondere Informations-rechte
 
 1 Die Kommission für Justiz und Sicherheit kann im Rahmen ihrer Aufsicht bezüglich Geschäftsführung und
 
@@ -499,8 +500,8 @@ schriftliche Berichte verlangen;
 b)
 
 die Präsidentinnen oder die Präsidenten zu den Beratungen beiziehen und zu den Rechenschaftsberichten
-
 befragen;
+
 c)
 
 die Herausgabe von Akten verlangen und in sämtliche Akten Einsicht nehmen;
@@ -751,15 +752,15 @@ werden.
 BESCHWERDEN
 
 Art.
-1
 
 52
 
 Zuständigkeit
 
 5 Der Grosse Rat beurteilt die Beschwerden, welche ihm durch das Gesetz ausdrücklich zugewiesen sind. Auf das
-
 Verfahren finden die Bestimmungen des Verwaltungsrechtspflegegesetzes sinngemäss Anwendung.
+1
+
 2 Die Instruktion obliegt der Kommission für Justiz und Sicherheit.
 
 Art.
@@ -839,9 +840,11 @@ Geheime Wahl
 Rates. Für sie gilt das offene Handmehr, sofern nicht mehr Wahlvorschläge vorliegen, als Sitze zu besetzen sind.
 
 5.
-Art.
 
 RESOLUTION
+
+Art.
+
 59
 
 Voraussetzungen und Verfahren
@@ -883,12 +886,15 @@ Regierungsprogramm und Finanzplan.
 
 zugrunde zu legen.
 Art.
+1
 
 62
 
 2. Regierungsprogramm und Finanzplan
 
-1 Regierungsprogramm und Finanzplan sind als rollende integrierte Aufgaben- und Finanzplanung auszugestalten.
+8 Regierungsprogramm und Finanzplan legen die Schwerpunkte sowie den finanziellen Rahmen für die
+
+Planungsperiode fest.
 2 Die Regierung beantragt dem Grossen Rat vor jeder Planungsperiode für den Finanzplan die Gliederung der
 
 Produktegruppen im Globalbudget.
@@ -897,18 +903,30 @@ Produktegruppen im Globalbudget.
 
 Art.
 
-63
+62a 9
 
-3. Überprüfung
+3. IAFP
 
-Der Grosse Rat legt in seiner Planung den Nutzen fest und überprüft diesen.
+Der Integrierte Aufgaben- und Finanzplan (IAFP) wird gestützt auf das Regierungsprogramm und den Finanzplan
+erarbeitet. Er verknüpft im Sinne einer Gesamtschau Aufgaben und Finanzen und wird als rollende Planung jährlich
+überarbeitet.
+Art.
+
+63 10
+
+4. Wirkung
+
+1 Der Grosse Rat definiert periodisch die Wirkung für jede im Globalbudget festgelegte Produktgruppe.
+2 Der Grosse Rat legt damit den beabsichtigten Nutzen fest und überprüft diesen.
+
 Art.
 
 64
 
-4. Beschlussfassung und Aufträge
+5. Beschlussfassung und Aufträge 11
 
 1 Die politischen Planungen der Regierung werden vom Grossen Rat zur Kenntnis genommen.
+
 2 Der Grosse Rat kann zur Weiterführung der Planungen und zur inhaltlichen Koordination Beschlüsse fassen und der
 
 Regierung Aufträge erteilen.
@@ -949,11 +967,9 @@ Würdigung und zu einzelnen Teilen Stellung nehmen.
 Stellungnahme Kenntnis.
 
 3.
-
-AUSSENBEZIEHUNGEN
-
 Art.
 
+AUSSENBEZIEHUNGEN
 67
 
 Information
@@ -982,7 +998,7 @@ Art.
 
 Geschäftsordnung
 
-Der Grosse Rat erlässt eine Geschäftsordnung 8 für den Ratsbetrieb und zur näheren Ausführung der Bestimmungen
+Der Grosse Rat erlässt eine Geschäftsordnung 12 für den Ratsbetrieb und zur näheren Ausführung der Bestimmungen
 dieses Gesetzes.
 Art.
 
@@ -1013,7 +1029,8 @@ Art.
 Aufhebung bisherigen Rechts
 
 Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Vertretung der Kreise im Grossen Rat des Kantons
-Graubünden vom 4. Juni 1972 9 aufgehoben.
+Graubünden vom 4. Juni 1972 13 aufgehoben.
+
 Art.
 
 73
@@ -1057,8 +1074,28 @@ BR 110.100
 
 8
 
-BR 170.140
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April 2007
+auf den 1. Mai 2007 in Kraft gesetzt.
 
 9
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+10
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+11
+
+Neue Nummerierung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom
+16. April 2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+12
+
+BR 170.140
+
+13
 
 AGS 1972, 141 und AGS 1995, 3426
