@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Taraverordnung vom 4. November 1987"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Taraverordnung
 
 632.13
 
-vom 4. November 1987 (Stand am 2. August 2006)
+vom 4. November 1987 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 Absatz 2 des Zolltarifgesetzes vom 9. Oktober 19861,
@@ -35,18 +35,18 @@ während des Transportes dient.3
 satz).
 Art. 2
 
-Bruttoverzollung
+Bruttoveranlagung4
 
 1 Waren, die durch ihre Verpackung genügend gegen Transportschäden geschützt
 
-sind, werden nach dem Bruttogewicht verzollt.
+sind, werden nach dem Bruttogewicht veranlagt.5
 2 Waren, die unverpackt sind oder deren Verpackung keinen genügenden Schutz
 
 gegen Transportschäden bietet, unterliegen einem Tarazuschlag. Die Sätze für die
 Berechnung des Tarazuschlages sind im Anhang aufgeführt.
 3 Ob eine Verpackung einen genügenden Schutz gegen Transportschäden bietet,
 
-wird nach den Anforderungen der betreffenden Transportart beurteilt.4
+wird nach den Anforderungen der betreffenden Transportart beurteilt.6
 
 AS 1987 2652
 1
@@ -58,16 +58,22 @@ Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2981).
 4
+Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+5
+Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+6
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2981).
 
-5
+1
 
 632.13
 
 Schweizerischer Zolltarif
 
-Art. 35
+Art. 37
 
 Befreiung vom Tarazuschlag
 
@@ -81,9 +87,11 @@ b.
 
 Waren, die im Reisendenverkehr in kleinen Mengen eingeführt werden.
 
-2 Folgende Sendungen können auf Grund des Netto- oder Eigengewichts ohne Tara-
+2 Folgende
 
-zuschlag verzollt werden, auch wenn sie verpackt unter Zollkontrolle gestellt werden:
+Sendungen können auf Grund des Netto- oder Eigengewichts ohne
+Tarazuschlag veranlagt werden, auch wenn sie verpackt zugeführt, gestellt und
+summarisch angemeldet werden:8
 a.
 
 Sendungen, bei denen die Voraussetzungen für eine Zollbefreiung bis auf
@@ -95,9 +103,9 @@ Sendungen für öffentliche, gemeinnützige oder Fürsorgezwecke.
 
 Art. 4
 
-Verzollung von Verpackungen und Warenträgern
+Veranlagung von Verpackungen und Warenträgern9
 
-Verpackungen und Warenträger werden gesondert verzollt, wenn:
+Verpackungen und Warenträger werden gesondert veranlagt, wenn:10
 a.
 
 sie einem erheblich höheren Zoll unterliegen als die Ware selbst und ihre
@@ -108,19 +116,42 @@ b.
 aus den Umständen eindeutig hervorgeht, dass der höhere Zoll für sie
 umgangen werden soll.
 
-Art. 56
+Art. 511
 
-Nettoverzollung
+Nettoveranlagung
 
-1 Auf Antrag des Warenführers werden Waren bei Hauptzollämtern auf Grund des
+1 Auf Antrag des Warenführers werden Waren bei der zuständigen Zollstelle auf
 
-Nettogewichts mit Tarazuschlag verzollt.
-2 Ist für Waren, die zur Nettoverzollung angemeldet oder in einem Zollfreilager,
+Grund des Nettogewichts mit Tarazuschlag veranlagt.
+2 Ist für Waren, die zur Nettoveranlagung angemeldet oder in einem offenen Zoll-
 
-einem eidgenössischen Niederlagshaus oder einem offenen Zolllager ausgepackt und
-alsdann unverpackt zur Verzollung angemeldet werden, im Anhang kein Tarasatz
+lager, einem Lager für Massengüter oder einem Zollfreilager ausgepackt und alsdann unverpackt zur Veranlagung angemeldet werden, im Anhang kein Tarasatz
 vorgesehen, so wird auf ihrem Nettogewicht ein Tarazuschlag von 10 Prozent
 berechnet.
+
+7
+8
+9
+10
+11
+
+2
+
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2981).
+Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+
+632.13
+
+Taraverordnung
+
 Art. 6
 
 Tarasätze
@@ -132,48 +163,34 @@ angegeben.
 
 Eidgenössische Finanzdepartement kann die Tarasätze ändern oder den
 Anhang ergänzen, wenn dies wegen veränderter Verhältnisse in Bezug auf die Verpackungen nötig ist oder Missbräuche und Unbilligkeiten vermieden werden sollen.
-
-5
-6
-
-6
-
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2981).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2981).
-
-632.13
-
-Taraverordnung
-
 Art. 7
 
 Aufhebung bisherigen Rechts und Inkrafttreten
 
-1 Die Taraverordnung vom 1. Dezember 19597 wird aufgehoben.
+1 Die Taraverordnung vom 1. Dezember 195912 wird aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 1988 in Kraft.
 
-7
+12
 
 [AS 1959 1609, 1960 572, 1961 262 406, 1963 154, 1965 15, 1968 933, 1969 1268,
 1972 129 Ziff. I Bst. b, 1975 914, 1976 1121, 1977 2325 Ziff. I 11, 1979 2626 Art. 2
 Ziff. 1, 1981 335 Ziff. II 4 340 Ziff. II 4, 1985 870 Ziff. I 3, 1986 2131 Ziff. II 3]
 
-7
+3
 
 632.13
 
 Schweizerischer Zolltarif
 
-Anhang8
+Anhang13
 
-8
+13
 
-8
+4
 
-Fassung gemäss Anhang 4 Ziff. II 5 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2995).
+Fassung gemäss Anhang 4 Ziff. II 5 der V vom 28. Juni 2006 (AS 2006 2995). Bereinigt
+gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 632.13
 
@@ -249,10 +266,10 @@ Tarasatz
 10
 5
 10
-1521
-2021
+1514
+2014
 10
-2021
+2014
 10
 20
 10
@@ -349,7 +366,7 @@ Tarifnummer
 1108.2010/1109.000
 1301.9010
 1302.1100/1900
-22 1302.2011/2029
+15 1302.2011/2029
 10 1302.2090
 5 1302.3100
 
@@ -396,19 +413,19 @@ Tarasatz
 1
 10
 10
-23
+16
 
 10
-23
+16
 
 10
-23
+16
 
 10
-23
+16
 
 10
-23
+16
 
 10
 10
@@ -485,8 +502,8 @@ Tarasatz
 5
 1
 5
-24
-25
+17
+18
 
 1
 5
@@ -536,7 +553,7 @@ Tarasatz
 10
 5
 
-9
+5
 
 632.13
 
@@ -599,7 +616,7 @@ Tarifnummer
 2705.0000
 2706.0000/2707.9990
 
-10
+6
 
 Schweizerischer Zolltarif
 
@@ -616,7 +633,7 @@ Tarasatz
 10
 5
 10
-26
+19
 
 5
 10
@@ -648,20 +665,20 @@ Tarasatz
 3
 3
 3
-3027
-1027
-28
+3020
+1020
+21
 
-1527
-327
-1527
+1520
+320
+1520
 3
 10
-29
+22
 
 5
 
-30
+23
 
 20
 100
@@ -794,19 +811,19 @@ Tarifnummer
 3207.1000/3215.1100
 3215.1900
 
-31
+24
 
 10
 100
 10
-32
+25
 
 10
-33
+26
 
 100
-33
-33
+26
+26
 
 10
 100
@@ -818,7 +835,7 @@ Tarifnummer
 10
 5
 10
-34
+27
 
 100
 15
@@ -826,46 +843,46 @@ Tarifnummer
 15
 100
 15
-33
+26
 
 15
-33
+26
 
 15
-33
+26
 
-15
-10
 15
 10
 15
 10
 15
 10
-33
+15
+10
+26
 
 10
-33
+26
 
 10
-33
+26
 
 10
-33
+26
 
 10
-33
+26
 
 10
 
 Tarasatz
-33
+26
 
 10
-33
+26
 
 10
-33
+26
 
 100
 10
@@ -886,7 +903,7 @@ Tarasatz
 10
 15
 10
-33
+26
 
 10
 20
@@ -990,7 +1007,7 @@ Tarasatz
 10
 5
 10
-35
+28
 
 10
 20
@@ -1015,7 +1032,7 @@ Tarasatz
 10
 20
 10
-33
+26
 
 5
 20
@@ -1233,83 +1250,83 @@ Tarasatz
 10
 5
 10
-36
+29
 
 10
 15
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 
-37
+30
 
 5
 5
@@ -1318,7 +1335,7 @@ Tarasatz
 10
 10
 
-11
+7
 
 632.13
 
@@ -1381,7 +1398,7 @@ Tarifnummer
 7005.1000/3000
 7006.0000
 
-12
+8
 
 Schweizerischer Zolltarif
 
@@ -1406,7 +1423,7 @@ Tarasatz
 5
 10
 5
-38
+31
 
 10
 5
@@ -1431,7 +1448,7 @@ Tarasatz
 60
 10
 20
-39
+32
 
 5
 30
@@ -1441,7 +1458,7 @@ Tarasatz
 10
 15
 10
-1040
+1033
 10
 20
 15
@@ -1510,16 +1527,16 @@ Tarifnummer
 7324.9033/9039
 
 20
-1540
-1540
+1533
+1533
 15
-1540
-1540
+1533
+1533
 15
 10
 40
 5
-1540
+1533
 15
 10
 15
@@ -1631,10 +1648,10 @@ Tarasatz
 10
 5
 10
-41
-41
-41
-41
+34
+34
+34
+34
 
 5
 10
@@ -1668,7 +1685,7 @@ Tarasatz
 15
 5
 15
-42
+35
 
 5
 20
@@ -1681,7 +1698,7 @@ Tarasatz
 20
 15
 10
-43
+36
 
 10
 
@@ -1775,7 +1792,7 @@ Tarasatz
 10
 15
 10
-44
+37
 
 15
 10
@@ -1792,7 +1809,7 @@ Tarasatz
 10
 20
 10
-45
+38
 
 10
 20
@@ -1983,7 +2000,7 @@ Tarifnummer
 9031.8000
 9031.9010/9032.1000
 9032.2000
-45 9032.8100
+38 9032.8100
 
 Tarasatz
 
@@ -2030,7 +2047,7 @@ Tarasatz
 25
 20
 15
-46
+39
 
 15
 20
@@ -2045,7 +2062,7 @@ Tarasatz
 15
 20
 
-13
+9
 
 632.13
 
@@ -2090,6 +2107,13 @@ Tarifnummer
 9306.9090
 9307.0000
 9401.1010/2090
+14
+15
+16
+17
+18
+19
+20
 21
 22
 23
@@ -2097,15 +2121,8 @@ Tarifnummer
 25
 26
 27
-28
-29
-30
-31
-32
-33
-34
 
-14
+10
 
 Schweizerischer Zolltarif
 
@@ -2133,7 +2150,7 @@ Tarasatz
 40
 20
 20
-47
+40
 
 25
 20
@@ -2271,13 +2288,13 @@ Tarifnummer
 9701.9010
 9701.9090
 9702.0000
-48 9703.0010
+41 9703.0010
 10 9703.0020/0090
 15
 
 mit Angabe der Eigenmasse = 400 % auf der Eigenmasse
 am Strunk 5 %; andere 10 %
-zollbegünstigte Abfertigung ZC 02 oder ZC 03 = 0 %, andere = 10 %
+zollerleichterte Veranlagung nach Verwendungszweck 0 %, andere 10 %
 lose eingeführte Kristallzucker = 0,5 %; andere Waren = 1 %
 fest = 1 %; in Sirupform = 10 %
 Kernobstsaft = 10 %; andere Waren = 5 %
@@ -2335,21 +2352,21 @@ Tarasatz
 
 Taraverordnung
 
+28
+29
+30
+31
+32
+33
+
+34
 35
 36
 37
 38
 39
 40
-
 41
-42
-43
-44
-45
-46
-47
-48
 
 632.13
 
@@ -2372,10 +2389,10 @@ im Stückgewicht von mehr als 20 kg = 0 %; andere = 10 %
 Blockflöten = 10 %; andere = 40 %
 Sportschlitten = 0 %; andere 10 %
 
-15
+11
 
 632.13
 
-16
+12
 
 Schweizerischer Zolltarif
