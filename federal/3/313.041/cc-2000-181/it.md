@@ -4,8 +4,8 @@ sr: "313.041"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/181"
 title: "Ordinanza del 6 marzo 2000 sul sistema informatico dell'Amministrazione federale delle dogane in materia penale"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20050101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,14 +13,15 @@ format: "pdf"
 Ordinanza
 sul sistema informatico dell’Amministrazione federale
 delle dogane in materia penale
-del 6 marzo 2000 (Stato 16 novembre 2004)
+del 6 marzo 2000 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 107 della legge federale del 22 marzo 19741 sul diritto penale
 amministrativo (DPA);
 visto l’articolo 111 della legge del 20 marzo 19812 sull’assistenza in materia penale
 (AIMP);
-visti gli articoli 27, 128, 141a e 142 delle legge del 1° ottobre 19253 sulle dogane,4
+visti gli articoli 110 capoverso 3, 112 capoverso 5 e 130 della legge del
+18 marzo 20053 sulle dogane,4
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -28,7 +29,8 @@ Art. 1
 
 Oggetto
 
-La presente ordinanza disciplina l’esercizio e l’impiego del sistema informatico dell’Amministrazione federale delle dogane (AFD) in materia penale (Sistema Informatico per il Servizio Inquirente, SISI).
+La presente ordinanza disciplina l’esercizio e l’impiego del sistema informatico
+dell’Amministrazione federale delle dogane (AFD) in materia penale (Sistema Informatico per il Servizio Inquirente, SISI).
 Art. 2
 
 Compiti del sistema informatico
@@ -58,8 +60,8 @@ RS 351.1
 3
 RS 631.0
 4
-Nuovo testo giusta il n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4559).
+Nuovo testo giusta il n. 5 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 5
 Nuovo testo giusta il n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4559).
@@ -69,13 +71,10 @@ Abrogata dal n. I dell’O del 20 ott. 2004, con effetto dal 1° gen. 2005 (RU 2
 1
 
 313.041
-e.
 
 Diritto penale amministrativo
 
-strutturare metodicamente i controlli doganali al confine in base a valutazioni
-statistiche.
-
+e.7 strutturare metodicamente la vigilanza e i controlli doganali in base a valutazioni statistiche.
 Art. 3
 
 Contenuto del sistema informatico
@@ -104,19 +103,19 @@ d.
 
 le indicazioni concernenti il sospetto, l’accusa o la condanna;
 
-e.7 i numeri delle pratiche e, se del caso, i riferimenti ad altre pratiche;
-f.
+e.8 i numeri delle pratiche e, se del caso, i riferimenti ad altre pratiche;
+f.9
 
-il genere delle infrazioni, le fattispecie penali applicabili, la procedura di
-sdoganamento, i generi di traffico, il luogo, la data e l’ora dei reati commessi,
-i nascondigli, i mezzi di trasporto impiegati nonché il Paese di provenienza o
-di origine o il luogo di destinazione delle merci;
+il genere delle infrazioni, le fattispecie penali applicabili, i regimi doganali, i
+generi di traffico, il luogo, la data e l’ora dei reati commessi, i nascondigli, i
+mezzi di trasporto impiegati nonché il Paese di provenienza o di origine o il
+luogo di destinazione delle merci;
 
 g.
 
-...8
+...10
 
-h.9 il giornale d’inchiesta concernente lo svolgimento dell’istruttoria e l’elenco
+h.11 il giornale d’inchiesta concernente lo svolgimento dell’istruttoria e l’elenco
 degli atti concernenti lo svolgimento ulteriore della procedura penale e
 dell’esecuzione;
 i.
@@ -131,21 +130,25 @@ k.
 
 i controlli dei termini;
 
-l.10 nei casi di assistenza amministrativa e giudiziaria: le indicazioni secondo le
+l.12 nei casi di assistenza amministrativa e giudiziaria: le indicazioni secondo le
 lettere a–c, e, h–k nonché le indicazioni concernenti l’autorità richiedente, la
 data, l’oggetto della richiesta e il genere dei provvedimenti;
-m. le indicazioni concernenti la riscossione e l’esecuzione di tributi, spese, multe
-e relative garanzie.
 
 7
 8
 9
 10
+11
+12
 
 2
 
+Nuovo testo giusta il n. 5 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4559).
+Nuovo testo giusta il n. 5 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Abrogata dal n. I dell’O del 20 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4559).
 Nuovo testo giusta il n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4559).
@@ -157,6 +160,8 @@ delle dogane in materia penale
 
 313.041
 
+m. le indicazioni concernenti la riscossione e l’esecuzione di tributi, spese, multe
+e relative garanzie.
 2 I numeri delle pratiche informano circa il genere di affare (ricerca, inchiesta, assi-
 
 stenza amministrativa, assistenza giudiziaria), l’ufficio di servizio che ha aperto la
@@ -169,15 +174,14 @@ Principio
 
 I dati memorizzati nel sistema informatico possono essere trattati solo nell’ambito
 dell’impiego previsto (art. 2).
-Art. 511
+Art. 513
 
-Consultazione da parte dei servizi doganali
+Consultazione da parte degli uffici doganali14
 
-1 I collaboratori di un servizio doganale (ufficio doganale o posto guardie di confine)
+1 I collaboratori di un ufficio doganale possono consultare sul sistema, nell’ambito
 
-possono consultare sul sistema, nell’ambito dell’articolo 2 lettera a, in base ai dati
-personali (cognome o cognome e nome), tutti i dati giusta l’articolo 3 capoverso 1
-lettere a, b e d–f:
+dell’articolo 2 lettera a, in base ai dati personali (cognome o cognome e nome), tutti i
+dati giusta l’articolo 3 capoverso 1 lettere a, b e d–f:15
 a.
 
 per due anni al massimo a decorrere dalla chiusura della pratica, se la procedura si è conclusa senza condanna o con la condanna a una multa sino a
@@ -188,15 +192,17 @@ b.
 per cinque anni al massimo a decorrere dalla chiusura della pratica, se la pena
 è superiore.
 
-Art. 612
+Art. 616
 
 Trattamento da parte della sezione Servizio inquirente
 di un circondario doganale
 
 I collaboratori della sezione Servizio inquirente di un circondario doganale possono:
 
-11
-12
+13
+14
+15
+16
 
 a.
 
@@ -207,23 +213,27 @@ b.
 consultare i dati di una pratica aperta della sezione Servizio inquirente unicamente se la competenza per il trattamento di quest’ultima è passata a un
 altro circondario;
 
-c.
-
-consultare nell’ambito dell’articolo 2 lettere a e b, in base ai dati personali,
-tutti i dati giusta l’articolo 3 capoverso 1, ad eccezione di quelli secondo la
-lettera k.
-
 Nuovo testo giusta il n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4559).
+Nuovo testo giusta il n. 5 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 5 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4559).
 
 3
 
 313.041
-Art. 713
+c.
 
 Diritto penale amministrativo
+
+consultare nell’ambito dell’articolo 2 lettere a e b, in base ai dati personali,
+tutti i dati giusta l’articolo 3 capoverso 1, ad eccezione di quelli secondo la
+lettera k.
+
+Art. 717
 
 Trattamento da parte degli altri servizi dell’AFD
 
@@ -250,11 +260,11 @@ Comunicazione di dati ad altre autorità
 1 In casi particolari, l’AFD comunica dati contenuti nel sistema informatico ad altre
 
 autorità in Svizzera, se un simile obbligo d’informazione è previsto legalmente. La
-DGD disciplina la competenza in materia di comunicazione dei dati.14
+DGD disciplina la competenza in materia di comunicazione dei dati.18
 2 I dati contenuti nel sistema informatico possono essere comunicati ad autorità estere
 
 e internazionali nell’ambito di accordi internazionali. La DGD disciplina la competenza in materia di comunicazione dei dati.
-Art. 9a15
+Art. 9a19
 
 Trattamento dei dati in un sistema di analisi esterno
 
@@ -270,12 +280,10 @@ necessitano del consenso del consulente in materia di protezione dei dati della 
 colo 12 capoverso 3.
 4 La DGD disciplina i dettagli del trattamento dei dati in un regolamento per il
 
-trattamento secondo l’articolo 21 dell’ordinanza del 14 giugno 199316 sulla protezione dei dati.
-
-13
-14
-15
-16
+trattamento secondo l’articolo 21 dell’ordinanza del 14 giugno 199320 sulla protezione dei dati.
+17
+18
+19
 
 4
 
@@ -284,7 +292,6 @@ Nuovo testo giusta il n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4559).
 Introdotto dal n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4559).
-RS 235.11
 
 Sistema informatico dell’Amministrazione federale
 delle dogane in materia penale
@@ -303,13 +310,13 @@ Diritti delle persone interessate
 
 1 Per le procedure penali sbrigate, i diritti delle persone interessate, segnatamente il
 
-diritto di informazione, di rettificazione e di cancellazione, sono retti dalle disposizioni concernenti la legge del 19 giugno 199217 sulla protezione dei dati e dalle relative prescrizioni esecutive, nonché dalla DPA.
+diritto di informazione, di rettificazione e di cancellazione, sono retti dalle disposizioni concernenti la legge del 19 giugno 199221 sulla protezione dei dati e dalle relative prescrizioni esecutive, nonché dalla DPA.
 2 Per le procedure penali pendenti, tali diritti sono retti dall’articolo 36 DPA concernente il diritto di esame degli atti.
 3 Per le domande di assistenza amministrativa tali diritti sono retti dalle disposizioni
 
-della legge federale del 20 dicembre 196818 sulla procedura amministrativa e, per le
+della legge federale del 20 dicembre 196822 sulla procedura amministrativa e, per le
 domande di assistenza giudiziaria, da quelle dell’AIMP.
-Art. 1219
+Art. 1223
 
 Conservazione e cancellazione dei dati
 
@@ -335,14 +342,16 @@ Art. 13
 Archiviazione dei dati
 
 La trasmissione all’Archivio federale di dati contenuti nel sistema informatico è retta
-dalle disposizioni della legge federale del 26 giugno 199820 sull’archiviazione (legge
+dalle disposizioni della legge federale del 26 giugno 199824 sull’archiviazione (legge
 sull’archiviazione) e dalle relative prescrizioni esecutive.
 
-17
-18
-19
 20
+21
+22
+23
+24
 
+RS 235.11
 RS 235.1
 RS 172.021
 Nuovo testo giusta il n. I dell’O del 20 ott. 2004, in vigore dal 1° gen. 2005
@@ -373,9 +382,8 @@ Sicurezza dei dati
 
 1 Per garantire la sicurezza dei dati sono applicabili gli articoli 20 e 21 dell’ordinanza
 
-del 14 giugno 199321 relativa alla legge sulla protezione dei dati e le disposizioni
-dell’ordinanza del 26 settembre 2003 22 sull’informatica nell’Amministrazione
-federale.23
+del 14 giugno 199325 relativa alla legge sulla protezione dei dati e le disposizioni
+dell’ordinanza del 26 settembre 200326 sull’informatica nell’Amministrazione federale.27
 2 I dati, i programmi e le relative documentazioni devono essere protetti contro il
 
 trattamento non autorizzato nonché contro la distruzione e il furto. Essi devono poter
@@ -408,9 +416,9 @@ Disposizione transitoria
 
 casi penali sono conservate come controllo di gestione o sotto forma di registro. In tali
 raccolte di dati non saranno effettuate nuove registrazioni.
-21
-22
-23
+25
+26
+27
 
 6
 
