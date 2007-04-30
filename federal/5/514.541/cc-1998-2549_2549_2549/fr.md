@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549"
 title: "Ordonnance du 21 septembre 1998 sur les armes, les accessoires d'armes et les munitions (Ordonnance sur les armes, OArm)"
 short: "OArm"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20050801-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les armes, les accessoires d’armes et les munitions
 (Ordonnance sur les armes, OArm)
-du 21 septembre 1998 (Etat le 12 juillet 2005)
+du 21 septembre 1998 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu la loi du 20 juin 1997 sur les armes (LArm, loi)1,
@@ -32,7 +32,7 @@ Art. 15
 Art. 2
 
 Armes anciennes
-(Art. 2, al. 2, let. a, LArm)
+(art. 2, al. 2, let. a, LArm)
 
 Par armes anciennes, on entend:
 a.
@@ -46,7 +46,7 @@ les armes blanches ou autres armes fabriquées avant 1900.
 Art. 36
 
 Sprays
-(Art. 4, al. 1, let. b, LArm)
+(art. 4, al. 1, let. b, LArm)
 
 Les sprays d’autodéfense contenant des substances irritantes au sens de l’annexe 2
 sont considérés comme des armes.
@@ -77,7 +77,7 @@ Art. 47
 Equipement
 
 Appareils à électrochocs
-(Art. 4, al. 1, let. e, LArm)
+(art. 4, al. 1, let. e, LArm)
 
 Les appareils produisant des électrochocs sont considérés comme des armes s’ils ne
 sont pas soumis aux dispositions de l’ordonnance du 9 avril 1997 sur les matériels
@@ -86,7 +86,7 @@ décision.
 Art. 5
 
 Eléments essentiels d’armes
-(Art. 4, al. 3, LArm)
+(art. 4, al. 3, LArm)
 
 Par éléments essentiels d’armes, on entend:
 a.
@@ -143,7 +143,7 @@ Ordonnance sur les armes
 Art. 613
 
 Couteaux et poignards
-(Art. 4, al. 1, let. c, LArm)
+(art. 4, al. 1, let. c, LArm)
 
 1 Sont considérés comme des armes les couteaux:
 
@@ -239,7 +239,7 @@ Abrogé
 Art. 9
 
 Interdiction pour les ressortissants de certains Etats
-(Art. 7, al. 1, LArm)
+(art. 7, al. 1, LArm)
 
 1 Sont interdits l’acquisition d’armes, d’éléments essentiels d’armes, d’accessoires
 
@@ -316,7 +316,7 @@ Art. 10
 Acquisition d’armes
 Acquisition nécessitant un permis d’acquisition d’armes
 Demande d’octroi d’un permis d’acquisition d’armes
-(Art. 8 LArm)
+(art. 8 LArm)
 
 1 Toute personne qui veut obtenir un permis d’acquisition d’armes ou d’éléments
 
@@ -351,7 +351,7 @@ arme ou élément essentiel d’armes.
 Art. 12
 
 Renvoi du permis d’acquisition d’armes
-(Art. 8 LArm)
+(art. 8 LArm)
 
 L’aliénateur doit renvoyer une copie du permis d’acquisition d’armes à l’autorité
 compétente au plus tard un mois après l’aliénation.
@@ -407,7 +407,7 @@ les informations nécessaires aux autorités ou aux personnes compétentes.
 Art. 14
 
 Fusils à répétition
-(Art. 10, al. 1, let. b, LArm)
+(art. 10, al. 1, let. b, LArm)
 
 1 Peuvent être acquis sans permis d’acquisition d’armes les fusils à répétition sui-
 
@@ -439,7 +439,7 @@ système à pompe ou à levier de sous-garde doit être titulaire d’un permis 
 
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009).
-RS 311.0
+RS 311.0. Actuellement "art. 110 al. 1 et 2".
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009).
 
@@ -450,7 +450,7 @@ Art. 15
 514.541
 
 Exceptions au régime du permis
-(Art. 8, al. 4, LArm)
+(art. 8, al. 4, LArm)
 
 1 Toute personne qui fait réparer son arme auprès d’un commerçant d’armes n’a pas
 
@@ -469,7 +469,7 @@ Art. 16
 
 Examen approfondi destiné à déterminer les armes à feu automatiques et les armes à feu automatiques transformées en armes à feu à
 épauler ou de poing semi-automatiques
-(Art. 5, al. 1, let. a, LArm)
+(art. 5, al. 1, let. a, LArm)
 
 1 Un examen approfondi doit être requis auprès de l’Office central des armes s’il
 
@@ -491,7 +491,7 @@ commerce.
 Art. 17
 
 Munitions soumises à interdiction
-(Art. 6 LArm)
+(art. 6 LArm)
 
 1 Sont interdites l’acquisition, la fabrication et l’importation des munitions suivantes:
 
@@ -514,15 +514,14 @@ Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1e
 
 Equipement
 
-c.24 munitions, à un ou plusieurs projectiles, libérant des substances portant
-atteinte à la santé humaine à long terme, en particulier des substances irritantes au sens de l’annexe 2.
+c.24 munitions, à un ou plusieurs projectiles, libérant des substances portant atteinte à la santé humaine à long terme, en particulier des substances irritantes
+au sens de l’annexe 2.
 2 Le Département fédéral de justice et police détermine quelles autres munitions spé-
 
 ciales sont également soumises à interdiction.
-3 L’Office
+3 L’Office central des armes peut autoriser des exceptions à cette interdiction, no-
 
-central des armes peut autoriser des exceptions à cette interdiction,
-notamment à des fins industrielles ou pour des collections. L’autorisation doit être
+tamment à des fins industrielles ou pour des collections. L’autorisation doit être
 limitée dans le temps et peut être assortie de charges.25
 
 Chapitre 4
@@ -532,7 +531,7 @@ Commerce d’armes
 Art. 18
 
 Demande d’octroi d’une patente de commerce d’armes
-(Art. 17 LArm)
+(art. 17 LArm)
 
 1 Toute personne qui veut obtenir une patente de commerce d’armes doit remplir le
 
@@ -600,7 +599,7 @@ besoin d’une patente de commerce d’armes suisse pour la durée de la manifes
 Art. 19
 
 Personnes morales
-(Art. 17, al. 3, LArm)
+(art. 17, al. 3, LArm)
 
 1 Le membre de la direction d’une personne morale, responsable de toutes les questions relevant de la loi, doit être titulaire d’une patente de commerce d’armes.
 2 Il doit s’assurer que les dispositions légales sont respectées en permanence.
@@ -608,7 +607,7 @@ Personnes morales
 Art. 20
 
 Inventaire comptable
-(Art. 21 LArm)
+(art. 21 LArm)
 
 1 Les titulaires de la patente de commerce d’armes sont tenus de conserver soigneu-
 
@@ -621,9 +620,7 @@ d’accessoires d’armes, de munitions et d’éléments de munitions, dans leq
 être indiqués:
 a.
 
-la quantité, le type, la désignation et le numéro des armes, des éléments
-essentiels d’armes et des accessoires d’armes fabriqués, acquis ou aliénés,
-ainsi que la date de l’acquisition, de la fabrication ou de l’aliénation;
+la quantité, le type, la désignation et le numéro des armes, des éléments essentiels d’armes et des accessoires d’armes fabriqués, acquis ou aliénés, ainsi que la date de l’acquisition, de la fabrication ou de l’aliénation;
 
 b.
 
@@ -642,72 +639,58 @@ le stock.
 
 quel moment. La consultation doit être refusée aux tiers.
 
-Chapitre 5
-Art. 21
-
-Importation30
-Trafic d’entrepôt
-(Art. 24 LArm)
-
-Le trafic d’entrepôt est assimilable à l’importation.
-
 29
-30
 
 Introduit par le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
 
 9
 
 514.541
-Art. 22
 
 Equipement
 
-Autorisation d’importation à titre professionnel31
-(Art. 24 LArm)
+Chapitre 5
+
+Importation30
+
+Art. 2131
+
+Entrepôts douaniers et dépôts francs sous douane
+(art. 24 LArm)
+
+Le trafic à l’entrée et à la sortie d’entrepôts douaniers ouverts, d’entrepôts de marchandises de grande consommation et de dépôts francs sous douane est assimilable à
+l’importation.
+Art. 22
+
+Autorisation d’importation à titre professionnel32
+(art. 24 LArm)
 
 1 La demande d’autorisation d’importation à titre professionnel pour des armes, des
 
 éléments essentiels d’armes, des munitions ou des éléments de munitions doit être
 remise à l’Office central des armes, accompagnée du formulaire prévu à cet effet et
-d’une copie de la patente de commerce d’armes.32
+d’une copie de la patente de commerce d’armes.33
 2 L’Office central des armes examine si les conditions pour l’octroi de l’autorisation
 
-sont remplies.33
+sont remplies.34
 3 L’autorisation est valable pendant un an.
 
-Art. 2334
+Art. 2335
 
-...35
+...36
 Art. 24
 
-Autorisation d’importation à titre non professionnel36
-(Art. 25, al 1, LArm)
+Autorisation d’importation à titre non professionnel37
+(art. 25, al 1, LArm)
 
 1 La demande d’autorisation d’importation à titre non professionnel pour des armes,
 
 des éléments essentiels d’armes, des munitions ou des éléments de munitions doit
 être remise à l’Office central des armes, accompagnée du formulaire prévu à cet
-effet et des documents suivants:37
+effet et des documents suivants:38
 a.
-
-un extrait du casier judiciaire central ne datant pas de plus de trois mois;
-
-b.
-
-une copie d’une pièce d’identité officielle;
-
-c.38 une copie du permis d’acquisition d’armes établi par les autorités cantonales
-compétentes, si l’acquisition de l’objet à importer est soumise au régime du
-permis.
-2 Les ressortissants étrangers non titulaires d’un permis d’établissement sont tenus
-
-de joindre à leur demande l’attestation prévue à l’art. 12, al. 3, de la loi.
-3 ...39
-
+30
 31
 32
 33
@@ -716,10 +699,14 @@ de joindre à leur demande l’attestation prévue à l’art. 12, al. 3, de la 
 36
 37
 38
-39
 
 10
 
+un extrait du casier judiciaire central ne datant pas de plus de trois mois;
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Nouvelle teneur selon le ch. 11 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
@@ -732,19 +719,27 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 319).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
 
 Ordonnance sur les armes
 
+b.
+
 514.541
 
+une copie d’une pièce d’identité officielle;
+
+c.39 une copie du permis d’acquisition d’armes établi par les autorités cantonales
+compétentes, si l’acquisition de l’objet à importer est soumise au régime du
+permis.
+2 Les ressortissants étrangers non titulaires d’un permis d’établissement sont tenus
+
+de joindre à leur demande l’attestation prévue à l’art. 12, al. 3, de la loi.
+3 ...40
 4 L’autorisation donne droit à l’importation simultanée de trois armes ou éléments
 
 essentiels d’armes au plus. Elle est valable six mois et peut être prolongée de trois
 mois au plus.
-Art. 24a40
+Art. 24a41
 
 Autorisation d’importation d’armes requérant une autorisation
 exceptionnelle
@@ -766,10 +761,10 @@ c.
 
 une copie d’une pièce d’identité officielle.
 
-Art. 2541
+Art. 2542
 Art. 25a
 
-Autorisation d’importation pour les agents de sécurité42
+Autorisation d’importation pour les agents de sécurité43
 
 1 Toute personne qui, dans le cadre de son activité de convoyeur de fonds ou de
 
@@ -779,68 +774,60 @@ avec les munitions correspondantes, a besoin uniquement d’une autorisation d�
 
 d’une seule arme avec les munitions correspondantes. L’autorisation est valable une
 année.
-3 ...43
-
-Art. 26
-
-Exceptions au régime de l’autorisation
-(art. 25, al. 4, LArm)
-
-Aucune autorisation d’importation n’est requise pour:44
-a.
-
+3 ...44
+39
 40
 41
 42
 43
 44
 
-les membres étrangers des représentations diplomatiques et consulaires, des
-missions permanentes et des missions spéciales;
-
+Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
 Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
 Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
 
 11
 
 514.541
+Art. 26
 
 Equipement
 
-b.45 les agents de sécurité engagés par des Etats étrangers pour des visites officielles annoncées, s’ils réexportent ensuite les mêmes armes;
-c.46 les agents de sécurité engagés par la Suisse, lorsqu’ils réimportent, après des
-visites officielles annoncées à l’étranger, les mêmes armes;
-d.47 les personnes qui ont manifestement besoin de leurs armes et des munitions
-afférentes pour la chasse ou le tir sportif ou des sports de combat en Suisse,
-et qu’elles réexportent ensuite ces mêmes armes;
-e.48 les personnes qui ont manifestement eu besoin de leurs armes et des munitions afférentes pour la chasse ou le tir sportif ou des sports de combat à
-l’étranger et qu’il s’agisse des mêmes armes que celles exportées;
-f.49 les troupes étrangères et leurs membres qui entrent en Suisse pour y suivre
-une formation, s’ils réexportent ensuite les mêmes armes;
-g.50 les troupes suisses et leurs membres qui reviennent en Suisse à la suite d’un
-engagement international ou d’une formation à l’étranger.
-Art. 27
+Exceptions au régime de l’autorisation
+(art. 25, al. 4, LArm)
 
-Exception au devoir d’annonce à l’importation51
-(art. 23 LArm)
-
-Sont libérés du devoir d’annonce conformément à l’art. 6 de la loi du 1er octobre
-1925 sur les douanes52:
+Aucune autorisation d’importation n’est requise pour:45
 a.
 
 les membres étrangers des représentations diplomatiques et consulaires, des
-missions permanentes et des missions spéciales, si les armes, les éléments
-essentiels d’armes, les munitions et les éléments de munitions sont considérés comme des objets à usage personnel au sens de la Convention du 26 juin
-1990 relative à l’admission temporaire53;
+missions permanentes et des missions spéciales;
 
-b.54 les agents de sécurité engagés par des Etats étrangers lors de visites officielles annoncées, s’ils importent leurs armes et les munitions nécessaires à leur
-chargement;
+b.46 les agents de sécurité engagés par des Etats étrangers pour des visites officielles annoncées, s’ils réexportent ensuite les mêmes armes;
+c.47 les agents de sécurité engagés par la Suisse, lorsqu’ils réimportent, après des
+visites officielles annoncées à l’étranger, les mêmes armes;
+d.48 les personnes qui ont manifestement besoin de leurs armes et des munitions
+afférentes pour la chasse ou le tir sportif ou des sports de combat en Suisse,
+et qu’elles réexportent ensuite ces mêmes armes;
+e.49 les personnes qui ont manifestement eu besoin de leurs armes et des munitions afférentes pour la chasse ou le tir sportif ou des sports de combat à
+l’étranger et qu’il s’agisse des mêmes armes que celles exportées;
+f.50 les troupes étrangères et leurs membres qui entrent en Suisse pour y suivre
+une formation, s’ils réexportent ensuite les mêmes armes;
+g.51 les troupes suisses et leurs membres qui reviennent en Suisse à la suite d’un
+engagement international ou d’une formation à l’étranger.
+Art. 27
+
+Exceptions à l’obligation de conduire les marchandises
+et à l’obligation de déclarer à l’importation52
+
+Sont libérés de l’obligation de conduire les marchandises au sens de l’art. 21 de la
+loi du 18 mars 2005 sur les douanes53, et de l’obligation de déclarer au sens de
+l’art. 25, de ladite loi:54
 
 45
 46
@@ -861,28 +848,38 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 319).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
+Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Nouvelle teneur selon le ch. 11 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 RS 631.0
-RS 0.631.24
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
+Nouvelle teneur selon le ch. 11 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 Ordonnance sur les armes
 
+a.
+
 514.541
 
-c.55 les agents de sécurité engagés par la Suisse lors de visites officielles annoncées à l’étranger, s’ils réimportent leurs armes et les munitions nécessaires à
+les membres étrangers des représentations diplomatiques et consulaires, des
+missions permanentes et des missions spéciales, si les armes, les éléments
+essentiels d’armes, les munitions et les éléments de munitions sont considérés comme des objets à usage personnel au sens de la Convention du 26 juin
+1990 relative à l’admission temporaire55;
+
+b.56 les agents de sécurité engagés par des Etats étrangers lors de visites officielles annoncées, s’ils importent leurs armes et les munitions nécessaires à leur
+chargement;
+c.57 les agents de sécurité engagés par la Suisse lors de visites officielles annoncées à l’étranger, s’ils réimportent leurs armes et les munitions nécessaires à
 leur chargement;
-d.56 les personnes qui ont manifestement eu besoin de leurs armes et des munitions afférentes pour la chasse ou le tir sportif ou des sports de combat à
+d.58 les personnes qui ont manifestement eu besoin de leurs armes et des munitions afférentes pour la chasse ou le tir sportif ou des sports de combat à
 l’étranger et qu’il s’agisse des mêmes armes que celles exportées;
-e.57 les personnes qui ont manifestement besoin de leurs armes et des munitions
+e.59 les personnes qui ont manifestement besoin de leurs armes et des munitions
 afférentes pour la chasse ou le tir sportif ou des sports de combat en Suisse
 et qu’elles réexportent ensuite ces mêmes armes.
 
@@ -893,19 +890,43 @@ Conservation, port et transport d’armes et de munitions
 Conservation
 
 Art. 28
-(Art. 26 LArm)
+(art. 26 LArm)
 1 La culasse d’une arme à feu automatique ou d’une arme à feu automatique trans-
 
 formée en arme à feu semi-automatique doit être conservée séparément du reste de
 l’arme et sous clef.
 2 Sont réservées les dispositions spéciales de la législation militaire.
 
-Section 258
-Art. 29
+55
+56
+57
+58
+59
+
+RS 0.631.24
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+
+13
+
+514.541
+
+Equipement
+
+Section 260
 
 Port d’armes
+
+Art. 29
+
 Permis de port d’armes
-(Art. 27 LArm)
+(art. 27 LArm)
 
 1 Toute personne qui veut obtenir un permis de port d’armes doit remplir le formu-
 
@@ -925,34 +946,13 @@ deux photographies récentes de format passeport.
 2 L’autorité examine si les conditions, en particulier la clause du besoin, sont rem-
 
 plies. Si elles le sont, les candidats sont admis aux examens.
-
-55
-56
-57
-58
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
-
-13
-
-514.541
-
-Equipement
-
 3 L’examen pratique doit être accompli pour les armes à feu de poing et les armes à
 
 feu à épauler.
 4 La personne qui veut faire renouveler son permis de port d’armes n’a pas besoin de
 
 repasser l’examen pratique si la réussite de cet examen remonte à moins de trois ans.
-Elles n’aura pas besoin de repasser l’examen théorique, à cette même condition, s’il
+Elle n’aura pas besoin de repasser l’examen théorique, à cette même condition, s’il
 ne fait aucun doute qu’elle dispose de connaissances suffisantes sur les conditions
 juridiques d’utilisation d’une arme, et si les dispositions légales n’ont pas été modifiées de façon significative.
 Art. 30
@@ -974,6 +974,11 @@ octroyés par l’Office fédéral de la police.
 
 autorisations générales régissant l’exercice des fonctions de sécurité. Ces autorisations générales règlent les lieux d’engagement, le type d’armes, la collaboration avec
 les autorités locales et l’étendue des fonctions de sécurité, notamment:
+
+60
+
+14
+
 a.
 
 l’exercice des fonctions de sécurité dans les aéroports;
@@ -982,6 +987,13 @@ b.
 
 la protection des équipages des compagnies aériennes sur le trajet jusqu’à
 leur lieu d’hébergement et sur le trajet de retour;
+
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
+
+Ordonnance sur les armes
+
+514.541
 
 c.
 
@@ -1001,17 +1013,10 @@ Section 3
 Transport d’armes
 
 Art. 31
-(Art. 28 LArm)
+(art. 28 LArm)
 1 Une arme ne peut être transportée plus longtemps que l’activité qui s’y rapporte ne
 
 peut raisonnablement le justifier.
-
-14
-
-Ordonnance sur les armes
-
-514.541
-
 2 Lors du transport d’armes à feu à épauler ou de poing, les magasins ne doivent pas
 
 contenir de munitions.
@@ -1021,7 +1026,7 @@ Art. 32
 
 Autorisations, surveillance et sanctions administratives
 Conditions générales relatives aux autorisations; formulaires
-(Art. 40, 2e al., LArm)
+(art. 40, al. 2, LArm)
 
 1 Les autorisations au sens de la loi sont octroyées si le requérant, entre autres:
 
@@ -1050,18 +1055,28 @@ fournit les attestations de capacité prévues par la loi.
 
 demandes et aux autorisations (art. 10, al. 1, art. 18, al. 1, art. 22, al. 1, art. 23, al. 1,
 art. 24, al. 1, art. 25, al. 1, art. 25a, al. 1, art. 29, al. 1, et art. 47, al. 4). Ces formulaires peuvent être obtenus auprès des autorités cantonales compétentes ou auprès de
-l’Office fédéral des constructions et de la logistique.59
+l’Office fédéral des constructions et de la logistique.61
 3 Les formulaires qui sont remis ou retournés aux autorités compétentes doivent être
 détruits après quinze ans.
 
+61
+
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
+
+15
+
+514.541
 Art. 33
 
+Equipement
+
 Surveillance
-(Art. 29 LArm)
+(art. 29 LArm)
 
 1 L’autorité cantonale compétente exerce la surveillance sur la fabrication, l’acqui-
 
-sition, le commerce et le courtage d’armes, d’éléments essentiels d’armes, d’éléments d’armes de conception spéciale, d’accessoires d’armes, de munitions et d’éléments de munitions.60
+sition, le commerce et le courtage d’armes, d’éléments essentiels d’armes, d’éléments d’armes de conception spéciale, d’accessoires d’armes, de munitions et d’éléments de munitions.62
 2 Elle doit notamment veiller à ce que les commerces d’armes soient gérés confor-
 
 mément aux dispositions de la loi et de la présente ordonnance, aux exigences minimales relatives aux locaux commerciaux fixées par le Département fédéral de justice
@@ -1069,39 +1084,20 @@ et police, ainsi qu’aux conditions et charges relatives à l’octroi de l’a
 3 L’Office
 
 central des armes exerce la surveillance sur l’importation d’armes,
-d’éléments essentiels d’armes, d’éléments d’armes de conception spéciale mentionnés à l’art. 5, al. 1, let. a, de la loi, de munitions et d’éléments de munitions.61
+d’éléments essentiels d’armes, d’éléments d’armes de conception spéciale mentionnés à l’art. 5, al. 1, let. a, de la loi, de munitions et d’éléments de munitions.63
 
-59
-60
-61
-
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-
-15
-
-514.541
 Art. 34
-
-Equipement
 
 Procédure après séquestre s’il n’y a pas de confiscation
 et si la restitution n’est pas possible
-(Art. 31, al. 4, LArm)
+(art. 31, al. 4, LArm)
 
 1 Si l’acquisition d’un objet mis sous séquestre au sens de l’art. 31 de la loi n’est pas
 
 interdite, l’autorité compétente peut en disposer librement.
-2 Si
+2 Si l’acquisition est interdite, l’autorité compétente peut conserver l’objet, le dé-
 
-l’acquisition est interdite, l’autorité compétente peut conserver l’objet, le
-détruire ou le remettre à un service scientifique de police criminelle ou à un musée
-appartenant à une collectivité publique.
-
+truire ou le remettre à un service scientifique de police criminelle ou à un musée appartenant à une collectivité publique.
 3 Le propriétaire doit être indemnisé si l’objet a été légalement acquis et s’il ne peut
 
 lui être restitué, notamment pour l’une des raisons suivantes:
@@ -1122,29 +1118,6 @@ Dans les autres cas, elle correspond à la valeur effective de l’objet. Les fr
 priétaire est inconnu ou a disparu, le produit de la réalisation éventuelle de l’objet est
 dévolu à l’Etat.
 
-Chapitre 8
-Section 1
-
-Emoluments
-Fixation des émoluments
-
-Art. 3562
-(Art. 32 LArm)
-
-Pour le traitement des demandes de permis, d’autorisations et de patentes, ainsi que
-pour la conservation des armes mises sous séquestre, sont perçus les émoluments
-mentionnés en annexe63.
-
-Section 2
-Procédure applicable pour la perception des émoluments
-par les autorités fédérales
-Art. 36
-
-Décision
-(Art. 32 LArm)
-
-L’autorité compétente fixe l’émolument sitôt la prestation fournie.
-
 62
 63
 
@@ -1152,16 +1125,39 @@ L’autorité compétente fixe l’émolument sitôt la prestation fournie.
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Actuellement «annexe 1».
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
 
 Ordonnance sur les armes
 
-Art. 37
+Chapitre 8
+Section 1
 
 514.541
 
+Emoluments
+Fixation des émoluments
+
+Art. 3564
+(art. 32 LArm)
+
+Pour le traitement des demandes de permis, d’autorisations et de patentes, ainsi que
+pour la conservation des armes mises sous séquestre, sont perçus les émoluments
+mentionnés en annexe65.
+
+Section 2
+Procédure applicable pour la perception des émoluments
+par les autorités fédérales
+Art. 36
+
+Décision
+(art. 32 LArm)
+
+L’autorité compétente fixe l’émolument sitôt la prestation fournie.
+Art. 37
+
 Echéance
-(Art. 32 LArm)
+(art. 32 LArm)
 
 1 L’émolument est dû:
 
@@ -1178,32 +1174,43 @@ si la décision est attaquée, dès l’entrée en force de la décision sur rec
 Art. 38
 
 Encaissement
-(Art. 32 LArm)
+(art. 32 LArm)
 
 Les émoluments jusqu’à concurrence de 200 francs peuvent être perçus d’avance ou
 contre remboursement.
 Art. 39
 
 Prescription
-(Art. 32 LArm)
+(art. 32 LArm)
 
 1 La créance d’émolument se prescrit par cinq ans.
 2 La prescription est interrompue par tout acte administratif invoquant la créance
 
 auprès de l’assujetti.
 
+64
+65
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Actuellement «annexe 1».
+
+17
+
+514.541
+
+Equipement
+
 Chapitre 9
 
 Office central des armes
 
-Art. 4064
+Art. 4066
 
 Tâches
 (art. 39 LArm)
 
 1 L’Office central des armes est notamment chargé:
-
-64
 
 a.
 
@@ -1212,8 +1219,7 @@ LArm);
 
 b.
 
-de gérer un fichier relatif à la révocation d’autorisations et à la mise sous
-séquestre d’armes (DEBBWA, art. 30 et 31 LArm);
+de gérer un fichier relatif à la révocation d’autorisations et à la mise sous séquestre d’armes (DEBBWA, art. 30 et 31 LArm);
 
 c.
 
@@ -1228,25 +1234,12 @@ e.
 
 d’octroyer les attestations prévues à l’art. 12, al. 4, de la loi;
 
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009). Les dispositions relatives au fichier DEBBWA mentionné à l’al. 1 let. b
-s’appliquent jusqu’à l’entrée en vigueur de la révision de la loi du 20 juin 1997 sur les
-armes, mais au plus tard jusqu’au 31 déc. 2006 (ch. II al. 2 de ladite modification, dans la
-teneur du 15 déc. 2003 – RO 2003 5143).
-
-17
-
-514.541
-
-Equipement
-
-f.65 d’octroyer et de renouveler les autorisations pour l’importation d’armes,
+f.67 d’octroyer et de renouveler les autorisations pour l’importation d’armes,
 d’éléments essentiels d’armes, d’éléments et d’accessoires d’armes de conception spéciale mentionnés à l’art. 4 et à l’art. 5, al. 1, let. a, de la loi, de
 munitions et d’éléments de munitions (art. 24, al. 5, et art. 25, al. 3, LArm);
 g.
 
-d’octroyer les autorisations prévues à l’art. 30, al. 3 et 4, de la présente
-ordonnance;
+d’octroyer les autorisations prévues à l’art. 30, al. 3 et 4, de la présente ordonnance;
 
 h.
 
@@ -1274,19 +1267,37 @@ m. d’édicter des directives et d’élaborer les documents en vue des examens
 la patente de commerce d’armes et pour le permis de port d’armes;
 n.
 
+66
+
+67
+
+18
+
 de mettre à la disposition de l’Office fédéral des constructions et de la logistique et des autorités cantonales compétentes, sous forme informatisée, tous
 les formulaires prévus par la loi;
+
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009). Les dispositions relatives au fichier DEBBWA mentionné à l’al. 1 let. b
+s’appliquent jusqu’à l’entrée en vigueur de la révision de la loi du 20 juin 1997 sur les
+armes, mais au plus tard jusqu’au 31 déc. 2006 (ch. II al. 2 de ladite modification, dans la
+teneur du 15 déc. 2003 – RO 2003 5143).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+
+Ordonnance sur les armes
+
+514.541
 
 2 Il peut déléguer les tâches prévues à l’al. 1, let. c, d et j. Il peut s’entourer d’experts
 et conclure des contrats avec des services spécialisés.
 
-Art. 4166
+Art. 4168
 
 Droit d’accès aux données de DEWA et de DEBBWA
 (art. 14 et 39 LArm)
 
 Seul l’Office central des armes a accès aux données de DEWA et de DEBBWA.
-Art. 4267
+Art. 4269
 
 Contenu de DEWA et de DEBBWA
 (art. 14 et 39 LArm)
@@ -1295,31 +1306,8 @@ Contenu de DEWA et de DEBBWA
 
 a.
 
-65
-66
-
-67
-
-18
-
 le nom, le prénom, le nom de naissance, la date de naissance, l’adresse, la
 nationalité et le numéro de fichier de l’acquéreur;
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009). Les dispositions relatives au fichier DEBBWA s’appliquent jusqu’à
-l’entrée en vigueur de la révision de la loi du 20 juin 1997 sur les armes, mais au plus tard
-jusqu’au 31 déc. 2006 (ch. II al. 2 de ladite modification, dans la teneur du 15 déc. 2003 –
-RO 2003 5143).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009). Les dispositions relatives au fichier DEBBWA s’appliquent jusqu’à
-l’entrée en vigueur de la révision de la loi du 20 juin 1997 sur les armes, mais au plus tard
-jusqu’au 31 déc. 2006 (ch. II al. 2 de ladite modification, dans la teneur du 15 déc. 2003 –
-RO 2003 5143).
-
-Ordonnance sur les armes
-
-514.541
 
 b.
 
@@ -1347,11 +1335,19 @@ les autres décisions relatives à la mise sous séquestre d’armes.
 
 Art. 43
 
-Communication des données de DEWA et de DEBBWA68
-(Art. 14 et 39 LArm)
+Communication des données de DEWA et de DEBBWA70
+(art. 14 et 39 LArm)
 
 Les données de DEWA et de DEBBWA peuvent être communiquées aux autorités
-suivantes si elles en ont besoin pour accomplir leurs tâches légales:69
+suivantes si elles en ont besoin pour accomplir leurs tâches légales:71
+
+68
+
+69
+
+70
+71
+
 a.
 
 autorités compétentes du pays de domicile ou d’origine;
@@ -1360,50 +1356,18 @@ b.
 
 postes frontières;
 
-c.
-
-organes Interpol de l’étranger;
-
-d.
-
-autres autorités judiciaires et administratives, y compris la police.
-
-Art. 44
-
-Droits des personnes concernées
-(Art. 14 et 39 LArm)
-
-Les droits des personnes concernées sont régis par les dispositions de la loi fédérale
-du 19 juin 199270 sur la protection des données.
-Art. 45
-
-Durée de conservation des données
-(Art. 14 et 39 LArm)
-
-Sont radiées de DEWA et de DEBBWA les données concernant les personnes:71
-
-68
-69
-
-70
-71
-
-a.
-
-dont le décès a été annoncé par une autorité;
-
-b.
-
-qui ont 90 ans révolus.
-
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009). Les dispositions relatives au fichier DEBBWA s’appliquent jusqu’à
 l’entrée en vigueur de la révision de la loi du 20 juin 1997 sur les armes, mais au plus tard
 jusqu’au 31 déc. 2006 (ch. II al. 2 de ladite modification, dans la teneur du 15 déc. 2003 –
 RO 2003 5143).
-RS 235.1
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009). Les dispositions relatives au fichier DEBBWA s’appliquent jusqu’à
+l’entrée en vigueur de la révision de la loi du 20 juin 1997 sur les armes, mais au plus tard
+jusqu’au 31 déc. 2006 (ch. II al. 2 de ladite modification, dans la teneur du 15 déc. 2003 –
+RO 2003 5143).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009). Les dispositions relatives au fichier DEBBWA s’appliquent jusqu’à
 l’entrée en vigueur de la révision de la loi du 20 juin 1997 sur les armes, mais au plus tard
@@ -1416,30 +1380,86 @@ RO 2003 5143).
 
 Equipement
 
+c.
+
+organes Interpol de l’étranger;
+
+d.
+
+autres autorités judiciaires et administratives, y compris la police.
+
+Art. 44
+
+Droits des personnes concernées
+(art. 14 et 39 LArm)
+
+Les droits des personnes concernées sont régis par les dispositions de la loi fédérale
+du 19 juin 199272 sur la protection des données.
+Art. 45
+
+Durée de conservation des données
+(art. 14 et 39 LArm)
+
+Sont radiées de DEWA et de DEBBWA les données concernant les personnes:73
+a.
+
+dont le décès a été annoncé par une autorité;
+
+b.
+
+qui ont 90 ans révolus.
+
 Chapitre 10 Dispositions finales
 Art. 46
 
 Exécution par les autorités douanières
-(Art. 40, al. 4, LArm)
+(art. 40, al. 4, LArm)
 
-1 L’accomplissement des formalités douanières est régi par les dispositions de la
+1 Le placement sous régime douanier est régi par les dispositions de la législation
 
-législation sur les douanes.72
+douanière.74
 2 Les
 
 autorités douanières annoncent à l’autorité qui a octroyé les autorisations
 d’importation celles dont elles ont donné entière décharge. Si l’autorité qui a octroyé
 les autorisations leur en fait la demande, elles lui communiquent des renseignements
-sur l’importation d’armes.73
+sur l’importation d’armes.75
 
 3 Si les autorités douanières constatent lors de contrôles que des infractions au sens
 
 de l’art. 33 de la loi ont été commises, elles empêchent la personne de continuer sa
-route et font appel à la police cantonale compétente.74
+route et font appel à la police cantonale compétente.76
+
+72
+73
+
+74
+75
+76
+
+20
+
+RS 235.1
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009). Les dispositions relatives au fichier DEBBWA s’appliquent jusqu’à
+l’entrée en vigueur de la révision de la loi du 20 juin 1997 sur les armes, mais au plus tard
+jusqu’au 31 déc. 2006 (ch. II al. 2 de ladite modification, dans la teneur du 15 déc. 2003 –
+RO 2003 5143).
+Nouvelle teneur selon le ch. 11 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
+
+Ordonnance sur les armes
+
+514.541
+
 4 Si l’intervention de la police cantonale n’est pas possible ou opportune, les autori-
 
 tés douanières, après l’avoir informée des faits, établissent le procès-verbal de constat et le remettent, avec les objets mis sous séquestre, aux autorités d’instruction
-compétentes en vue de l’ouverture d’une procédure pénale.75
+compétentes en vue de l’ouverture d’une procédure pénale.77
 Art. 47
 
 Annonces à l’Office central des armes
@@ -1449,52 +1469,30 @@ Annonces à l’Office central des armes
 des armes.
 2 Les retraits d’autorisations cantonales et les mises sous séquestre d’armes doivent
 
-être immédiatement annoncés à l’Office central des armes.76
+être immédiatement annoncés à l’Office central des armes.78
 3 L’octroi et le retrait de patentes de commerce d’armes doivent être annoncés sur-
 
 le-champ à l’Office central des armes. Celui-ci informe l’autorité fédérale chargée
-de l’exécution de la législation sur le matériel de guerre.77
+de l’exécution de la législation sur le matériel de guerre.79
 4 Le formulaire officiel doit être utilisé pour les annonces prévues à l’art. 13 de la
-loi.78
-
-72
-73
-74
-75
-76
-77
-78
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
-Introduit par le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
-
-Ordonnance sur les armes
+loi.80
 
 Art. 48
 
-514.541
-
-Autorisations exceptionnelles79
+Autorisations exceptionnelles81
 
 1 Les autorisations cantonales exceptionnelles (art. 5, al. 3, 19, al. 2 et 20, al. 2,
 
 LArm) ne peuvent être octroyées que si les circonstances le justifient, pour une personne déterminée et, en principe, pour une seule arme, pour un seul élément essentiel d’armes, pour un seul élément d’armes de conception spéciale mentionné à
-l’art. 5, al. 1, let. a, de la loi ou pour un seul accessoire d’une arme d’un type déterminé. Elles doivent être limitées dans le temps et peuvent être assorties de charges.80
+l’art. 5, al. 1, let. a, de la loi ou pour un seul accessoire d’une arme d’un type déterminé. Elles doivent être limitées dans le temps et peuvent être assorties de charges.82
 2 Les cantons octroient des autorisations exceptionnelles notamment pour:
+
+77
+78
+79
+80
+81
+82
 
 a.
 
@@ -1505,11 +1503,30 @@ b.
 
 les couteaux soumis à interdiction qui sont utilisés par des personnes handicapées et certaines catégories professionnelles.
 
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
+Introduit par le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+
+21
+
+514.541
+
+Equipement
+
 3 Une autorisation pour l’importation ou le courtage en Suisse de plus d’une arme,
 
 de plus d’un élément essentiel d’armes, de plus d’un élément d’armes de conception
 spéciale mentionné à l’art. 5, al. 1, let. a de la loi ou de plus d’un accessoire d’armes
-peut être délivrée à des personnes titulaires d’une patente de commerce d’armes:81
+peut être délivrée à des personnes titulaires d’une patente de commerce d’armes:83
 a.
 
 si ces personnes peuvent prouver que cette autorisation est nécessaire pour
@@ -1519,68 +1536,67 @@ loi, ou des entreprises de sécurité, ou
 b.
 
 si ces personnes peuvent prouver que ceux qui passent des commandes sont
-titulaires d’une autorisation exceptionnelle pour les armes, les éléments
-essentiels d’armes ou les accessoires d’armes correspondants.82
+titulaires d’une autorisation exceptionnelle pour les armes, les éléments essentiels d’armes ou les accessoires d’armes correspondants.84
 
 Art. 49
 
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-79
-80
-81
-82
-83
-84
-
 a.
 
-l’ordonnance du 30 juin 199383 sur l’acquisition et le port d’armes à feu par
+l’ordonnance du 30 juin 199385 sur l’acquisition et le port d’armes à feu par
 des ressortissants turcs;
 
 b.
 
-l’ordonnance du 18 décembre 199184 sur l’acquisition et le port d’armes à
+l’ordonnance du 18 décembre 199186 sur l’acquisition et le port d’armes à
 feu par des ressortissants yougoslaves;
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-Introduit par le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
-[RO 1993 2045 2410, 1996 3117]
-[RO 1992 23, 1994 2996, 1996 3118]
-
-21
-
-514.541
-
-Equipement
 
 c.
 
-l’ordonnance du 3 juin 199685 sur l’acquisition et le port d’armes à feu par
+l’ordonnance du 3 juin 199687 sur l’acquisition et le port d’armes à feu par
 des ressortissants sri-lankais;
 
 d.
 
-l’ordonnance du 3 mars 199786 sur l’acquisition et le port d’armes à feu et de
+l’ordonnance du 3 mars 199788 sur l’acquisition et le port d’armes à feu et de
 munitions par des ressortissants algériens.
 
 Art. 50
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 23 décembre 197187 sur l’interdiction de substances
+1. L’ordonnance du 23 décembre 197189 sur l’interdiction de substances
 toxiques est modifiée comme suit:
 Art. 13
 Abrogé
-2. L’ordonnance du 25 février 199888 sur le matériel de guerre
+
+83
+84
+85
+86
+87
+88
+89
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 319).
+Introduit par le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
+[RO 1993 2045 2410, 1996 3117]
+[RO 1992 23, 1994 2996, 1996 3118]
+[RO 1996 1861 2432]
+[RO 1997 808]
+[RO 1972 482 799, 1973 962, 1984 1521, 1986 208, 1998 2549. RO 2005 2695 ch. I 2]
+
+Ordonnance sur les armes
+
+514.541
+
+2. L’ordonnance du 25 février 199890 sur le matériel de guerre
 est modifiée comme suit:
 Art. 13, al. 1
 ...
@@ -1588,45 +1604,30 @@ Art. 13, al. 2bis
 ...
 Art. 21
 ...
-3.89 L’ordonnance du 25 février 1998 sur le matériel de guerre90
+3.91 L’ordonnance du 25 février 1998 sur le matériel de guerre92
 est modifiée comme suit:
 Art. 9a
 ...
 Art. 9b
 ...
-
-85
-86
-87
-88
-89
-90
-
-22
-
-[RO 1996 1861 2432]
-[RO 1997 808]
-RS 813.39
-RS 514.511. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-Introduit par le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1009).
-RS 514.511. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Ordonnance sur les armes
-
-514.541
-
-Art. 5191
+Art. 5193
 Art. 52
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
+90
 91
+92
+93
 
+RS 514.511. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+Introduit par le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1009).
+RS 514.511. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
 
 23
@@ -1635,7 +1636,7 @@ Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
 
 Equipement
 
-Annexe 192
+Annexe 194
 (art. 35)
 
 Emoluments perçus pour le traitement des demandes de permis,
@@ -1653,7 +1654,7 @@ d.
 e.
 f.
 g.
-92
+94
 
 24
 
@@ -1814,12 +1815,12 @@ permis de port d’armes pour les employés des compagnies aériennes étrangèr
 
 Equipement
 
-Annexe 293
+Annexe 295
 
 Substances irritantes
 Sont réputées irritantes les substances suivantes:
 
-93
+95
 
 26
 
