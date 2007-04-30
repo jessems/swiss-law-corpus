@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Legge federale dell' 8 ottobre 1999 sulla riduzione delle emissioni di CO<sub>2</sub> (Legge sul CO<sub>2</sub>)"
 lang: "it"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20000501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20000501-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.71
 
 (Legge sul CO2)
-dell’8 ottobre 1999 (Stato 18 aprile 2000)
+dell’8 ottobre 1999 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 74 e 89 della Costituzione federale1;
@@ -38,12 +38,14 @@ Obiettivo di riduzione
 
 energetici fossili devono diminuire globalmente del 10 per cento rispetto al 1990.
 Determinante ai fini dell’obiettivo è il valore medio conseguito fra il 2008 e il 2012.
+
 2 Le emissioni derivanti dall’utilizzazione energetica di combustibili fossili devono
 diminuire del 15 per cento in totale e quelle derivanti dai carburanti fossili (esclusi i
 carburanti per aerei utilizzati nei voli internazionali) dell’8 per cento in totale.
 3 Il Consiglio federale si impegna a favore di una limitazione delle emissioni deri-
 
-vanti dai carburanti per aerei utilizzati nei voli internazionali e la disciplina mediante accordi internazionali.
+vanti dai carburanti per aerei utilizzati nei voli internazionali e la disciplina mediante
+accordi internazionali.
 4 La quantità totale delle emissioni è calcolata in funzione degli agenti energetici
 
 fossili messi in commercio in Svizzera allo scopo di utilizzarne l’energia.
@@ -51,8 +53,8 @@ fossili messi in commercio in Svizzera allo scopo di utilizzarne l’energia.
 
 laborazione con gli ambienti interessati.
 6 Il Consiglio federale sottopone per tempo all’Assemblea federale proposte relative
-agli obiettivi di riduzione da attuare dopo il 2010. Consulta dapprima le cerchie interessate.
 
+agli obiettivi di riduzione da attuare dopo il 2010. Consulta dapprima le cerchie interessate.
 RU 2000 979
 1
 RS 101
@@ -77,12 +79,14 @@ Mezzi
 
 menti di politica energetica, dei trasporti, ambientale e finanziaria nonché mediante
 provvedimenti volontari.
-2 Se tali provvedimenti, da soli, non permettono di raggiungere l’obiettivo di riduzione, la Confederazione riscuote una tassa di incentivazione sugli agenti energetici
+2 Se tali provvedimenti, da soli, non permettono di raggiungere l’obiettivo di ridu-
+
+zione, la Confederazione riscuote una tassa di incentivazione sugli agenti energetici
 fossili (tassa CO2).
 3 Determinati consumatori di combustibili e di carburanti fossili possono essere
-
 esentati dalla tassa CO2 dietro impegno formale nei confronti della Confederazione a
 limitare le emissioni di CO2 (art. 9).
+
 Art. 4
 
 Provvedimenti volontari
@@ -100,7 +104,8 @@ Valutazione
 
 1 Il Consiglio federale valuta regolarmente l’efficacia dei provvedimenti adottati e
 
-previsti quanto alla riduzione delle emissioni di CO2. Tiene conto in particolare dell’evoluzione delle principali condizioni quadro, quali l’incremento demografico,
+previsti quanto alla riduzione delle emissioni di CO2. Tiene conto in particolare
+dell’evoluzione delle principali condizioni quadro, quali l’incremento demografico,
 economico e del traffico.
 2 Per la valutazione si basa su rilevazioni statistiche.
 
@@ -137,17 +142,18 @@ della capacità concorrenziale dell’economia e di singoli settori.
 641.71
 
 3 Il Consiglio federale può introdurre la tassa al più presto nel 2004.
-4 Può introdurre la tassa in modo graduale. Stabilisce in anticipo la data d’applicazione delle singole fasi.
+4 Può introdurre la tassa in modo graduale. Stabilisce in anticipo la data d’applica-
 
+zione delle singole fasi.
 Art. 7
 
 Oggetto e aliquota della tassa
 
 1 Sono sottoposte alla tassa CO2 la produzione o l’estrazione e l’importazione di
 
-carbone nonché di combustibili e carburanti fossili ai sensi dell’articolo 2 della
-legge federale del 21 giugno 19963 sull’imposizione degli oli minerali, nella misura
-in cui detti agenti energetici siano commercializzati a fini d’utilizzazione energetica.
+carbone nonché di combustibili e carburanti fossili ai sensi dell’articolo 2 della legge
+federale del 21 giugno 19963 sull’imposizione degli oli minerali, nella misura in cui
+detti agenti energetici siano commercializzati a fini d’utilizzazione energetica.
 2 L’aliquota della tassa ammonta al massimo a 210 franchi per tonnellata di CO2.
 3 Il Consiglio federale può fissare aliquote differenziate per i combustibili e i carbu-
 
@@ -160,17 +166,15 @@ Art. 8
 Assoggettamento alla tassa
 
 Sono assoggettati alla tassa:
-a.
-
-per la tassa sul carbone: gli assoggettati all’obbligo di pagare il dazio all’importazione conformemente alla legge federale del 1° ottobre 19254 sulle dogane, nonché gli estrattori e i produttori in Svizzera;
-
+a.4 per la tassa sul carbone: gli assoggettati all’obbligo di pagare il dazio
+all’importazione conformemente alla legge federale del 18 marzo 20055
+sulle dogane, nonché gli estrattori e i produttori in Svizzera;
 b.
-
-per la tassa sugli altri agenti energetici fossili: gli assoggettati all’obbligo di
-pagare l’imposta giusta la legge federale del 21 giugno 19965 sull’imposizione degli oli minerali.
 
 Art. 9
 
+per la tassa sugli altri agenti energetici fossili: gli assoggettati all’obbligo di
+pagare l’imposta giusta la legge federale del 21 giugno 19966 sull’imposizione degli oli minerali.
 Esenzione dalla tassa
 
 1 Chi consuma grandi quantità di combustibili o carburanti fossili o chi, in seguito
@@ -181,6 +185,7 @@ all’introduzione della tassa CO2, si trovi svantaggiato nella concorrenza inte
 3
 4
 5
+6
 
 a.
 
@@ -190,20 +195,21 @@ b.
 
 diversi consumatori di combustibili e carburanti fossili insieme;
 
-c.
-
-le imprese a elevata intensità energetica quando l’onere derivante dalla tassa
-CO2 è superiore all’1 per cento del valore di produzione lordo.
-
 RS 641.61
+Nuovo testo giusta il n. 10 dell'all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 RS 631.0
 RS 641.61
 
 3
 
 641.71
+c.
 
 Imposte
+
+le imprese a elevata intensità energetica quando l’onere derivante dalla tassa
+CO2 è superiore all’1 per cento del valore di produzione lordo.
 
 3 L’impegno formale comprende almeno:
 
@@ -270,13 +276,15 @@ fisiche. Il Consiglio federale disciplina le modalità e la procedura di distrib
 Può incaricare della distribuzione i Cantoni, enti di diritto pubblico o privati, contro
 adeguato indennizzo.
 4 La quota destinata all’economia è versata ai datori di lavoro in funzione della
-massa salariale determinante dei dipendenti (art. 5 LAVS6) per il tramite delle Casse
-di compensazione AVS. Queste ultime vengono adeguatamente indennizzate.
+
+massa salariale determinante dei dipendenti (art. 5 LF del 20 dic. 19467 su
+l’assicurazione per la vecchiaia e per i superstiti, LAVS) per il tramite delle Casse di
+compensazione AVS. Queste ultime vengono adeguatamente indennizzate.
 5 Chi è esentato dalla tassa sul CO2 in virtù dell’articolo 9 non ha diritto a restitu-
 
 zioni ai sensi del capoverso 4.
 
-6
+7
 
 4
 
@@ -294,8 +302,7 @@ Procedura
 
 della tassa sul carbone. Per l’importazione e l’esportazione si applicano le disposizioni procedurali della legislazione doganale.
 2 La riscossione e la restituzione della tassa sugli altri agenti energetici fossili sono
-
-disciplinate dalle disposizioni procedurali della legge federale del 21 giugno 19967
+disciplinate dalle disposizioni procedurali della legge federale del 21 giugno 19968
 sull’imposizione degli oli minerali.
 3 Il Consiglio federale può delegare a organizzazioni idonee compiti esecutivi in re-
 
@@ -329,9 +336,8 @@ in violazione della legge, non si annuncia come assoggettato alla tassa;
 
 b.
 
-non tiene, non stabilisce, non conserva o non presenta correttamente i libri
-di commercio, i giustificativi, le carte d’affari e altre registrazioni o non
-adempie il suo obbligo di informare;
+non tiene, non stabilisce, non conserva o non presenta correttamente i libri di
+commercio, i giustificativi, le carte d’affari e altre registrazioni o non adempie il suo obbligo di informare;
 
 c.
 
@@ -346,16 +352,15 @@ la riscossione della tassa,
 è punito con la multa sino a 100 000 franchi in quanto per il fatto non sia comminata
 una pena più severa da un’altra disposizione.
 2 In casi gravi o di recidiva può essere pronunciata la multa sino a 30 000 franchi o
-sino al valore della tassa messa in pericolo, purché ne risulti un importo più elevato.
 
-7
+sino al valore della tassa messa in pericolo, purché ne risulti un importo più elevato.
+8
 
 RS 641.61
 
 5
 
 641.71
-
 Art. 14
 
 Imposte
@@ -364,7 +369,7 @@ Rapporto con la legge federale sul diritto penale amministrativo
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22
 
-marzo 19748 sul diritto penale amministrativo.
+marzo 19749 sul diritto penale amministrativo.
 2 L’Amministrazione federale delle dogane è l’autorità competente per il persegui-
 
 mento e il giudizio delle infrazioni.
@@ -399,10 +404,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 20009
+Data dell’entrata in vigore: 1° gennaio 200010
 
-8
 9
+10
 
 6
 
