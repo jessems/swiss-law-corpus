@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Verordnung vom 30. September 1996 über das Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum (IGE-PersV)"
 short: "IGE-PersV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über das Statut des Personals des
 Eidgenössischen Instituts für Geistiges Eigentum
 (IGE-PersV)
-vom 30. September 1996 (Stand am 5. Dezember 2006)
+vom 30. September 1996 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 8 Absatz 1 des Bundesgesetzes vom 24. März 19951 über Statut
@@ -207,13 +207,7 @@ der persönlichen Qualifikation der Angestellten für die jeweilige Zusatzfunkti
 3 Die Direktion bestimmt, wer im Einzelfall die Funktionszulage festlegt. Sie sorgt
 
 für die Gleichbewertung von gleichwertigen Funktionen und Qualifikationen.
-Art. 9
 
-Neubewertungen
-
-1 In den Verträgen sind für die einzelnen Lohnkomponenten wie folgt Neubewer-
-
-tungen vorzubehalten:
 4
 5
 
@@ -225,9 +219,15 @@ Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Okt. 2002
 3
 
 172.010.321
+Art. 9
 
 Organisation der Bundesverwaltung
 
+Neubewertungen
+
+1 In den Verträgen sind für die einzelnen Lohnkomponenten wie folgt Neubewer-
+
+tungen vorzubehalten:
 a.
 
 Basis- und Qualifikationskomponente wenigstens zweijährlich, in jedem Fall
@@ -244,12 +244,43 @@ passt.
 
 3. Abschnitt: Sozialversicherung
 Art. 10
+
+Berufliche Vorsorge6
+
 1 Die Angestellten des Instituts sind bei der Pensionskasse des Bundes versichert.
 2 Sofern es die unternehmerischen Rahmenbedingungen des Instituts erfordern, kann
 
 die Direktion mit Zustimmung des Bundesrates und der Mehrheit von zwei Dritteln
 der im schriftlichen Verfahren abgegebenen Stimmen des Personals beschliessen,
 das Institut einer anderen Pensionskasse anzuschliessen.
+Art. 10a7
+
+Paritätisches Organ des Vorsorgewerks
+
+1 Das Institut regelt die Zusammensetzung und das Wahlverfahren sowie die Organi-
+
+sation des paritätischen Organs für sein Vorsorgewerk. Bei gemeinschaftlichen
+Vorsorgewerken legen die Arbeitgeber ihre Regelungen gemeinsam fest.
+2 Zu Mitgliedern des paritätischen Organs dürfen nur fachkundige und zur Wahr-
+
+nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit möglich sollen die Geschlechter und Amtssprachen angemessen vertreten sein.
+3 Die Entschädigungen an die Mitglieder des paritätischen Organs werden von der
+
+Kassenkommission von PUBLICA festgelegt.
+
+6
+7
+
+4
+
+Eingefügt durch Anhang Ziff. 1 der V vom 2. Mai 2007 über das paritätische Organ des
+Vorsorgewerks Bund (SR 172.220.141).
+Eingefügt durch Anhang Ziff. 1 der V vom 2. Mai 2007 über das paritätische Organ des
+Vorsorgewerks Bund (SR 172.220.141).
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
+172.010.321
 
 4. Abschnitt: Beendigung des Anstellungsverhältnisses
 Art. 11
@@ -286,13 +317,7 @@ ab dem 6. Anstellungsjahr drei Monate.
 
 3 Das gekündigte Anstellungsverhältnis endet am Ende eines Kalendermonats.
 
-4
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
 Art. 13
-
-172.010.321
 
 Ausserordentliche Kündigung
 
@@ -319,7 +344,12 @@ Berechnungsperiode geschuldeten Jahreslohn. Die Wiedereinstellung in einer ander
 Verwaltungseinheit des Bundes bleibt vorbehalten.
 4 Schadenersatzansprüche aus andern Rechtstiteln bleiben vorbehalten.
 
+5
+
+172.010.321
 Art. 14
+
+Organisation der Bundesverwaltung
 
 Verjährung und Verwirkung
 
@@ -361,12 +391,6 @@ c.
 
 ab dem 4. Anstellungsjahr für zwölf Monate.
 
-5
-
-172.010.321
-
-Organisation der Bundesverwaltung
-
 2 Unverschuldete
 
 Gründe sind insbesondere Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, freiwilliger schweizerischer Militär- oder Zivilschutzdienst, Rotkreuzdienst oder Ausübung eines öffentlichen Amtes. Die Dauer für mehrere Verhinderungsgründe pro Anstellungsjahr wird zusammengezählt; ausgenommen ist die
@@ -383,6 +407,12 @@ Ausnahme
 
 Obligatorische gesetzliche Versicherungsleistungen sind an die Lohnfortzahlung
 anzurechnen.
+
+6
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
+172.010.321
 
 2. Abschnitt: Arbeits- und Ruhezeit; Ferien; Mutterschaftsurlaub
 Art. 17
@@ -418,14 +448,7 @@ Ferien
 
 dem Kalenderjahr, in dem das 50. Altersjahr vollendet wird, beträgt der Ferienanspruch fünf Wochen; ab dem Kalenderjahr, in dem das 60. Altersjahr vollendet
 wird, beträgt er sechs Wochen pro Kalenderjahr.
-
-6
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
 Art. 21
-
-172.010.321
 
 Mutterschaftsurlaub
 
@@ -447,6 +470,12 @@ a.
 aus Gründen, die in der Persönlichkeit der angestellten Person liegen, soweit
 diese Gründe ohne Bezug zum Anstellungsverhältnis bestehen und das
 Anstellungsverhältnis nicht wesentlich beeinträchtigen;
+
+7
+
+172.010.321
+
+Organisation der Bundesverwaltung
 
 b.
 
@@ -486,12 +515,7 @@ einer andern Verwaltungseinheit des Bundes bleibt vorbehalten.
 
 4 Schadenersatzansprüche aus andern Rechtstiteln bleiben vorbehalten.
 
-7
-
-172.010.321
 Art. 23
-
-Organisation der Bundesverwaltung
 
 Kündigung zur Unzeit
 
@@ -500,6 +524,8 @@ Kündigung zur Unzeit
 gesprochenen Kündigung steht während einer Sperrfrist still und erstreckt sich bis
 zum Ende des Monats, in dem diese endet.
 2 Sperrfristen bestehen:
+
+8
 
 a.
 
@@ -522,6 +548,10 @@ d.
 
 bei vom Institut bewilligten Hilfsaktionen im Ausland: während der Dauer
 der Arbeitsverhinderung.
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
+172.010.321
 
 4. Abschnitt: Personalförderung
 Art. 24
@@ -562,12 +592,6 @@ festgehalten.
 2 Das Verfahren für die Leistungsbeurteilung wird durch die Direktion bestimmt.
 3 Bei Differenzen haben die Angestellten ein Weiterzugsrecht an die Direktion.
 
-8
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
-172.010.321
-
 4. Kapitel:
 Verhältnis zum Bund und zu Dritten; Personalvertretung
 1. Abschnitt:
@@ -577,17 +601,30 @@ Art. 26
 Geheimhaltungs- und Treuepflicht
 
 Die Anstellungsverträge verpflichten die Angestellten, im Verhältnis zum Bund die
-Geheimhaltungs- und Treuepflichten nach den Artikeln 22 und 25–28 des Beamtengesetzes6 einzuhalten.
+Geheimhaltungs- und Treuepflichten nach den Artikeln 22 und 25–28 des Beamtengesetzes8 einzuhalten.
 Art. 27
 
 Haftung und strafrechtliche Verfolgung
 
 1 Die Haftung und die strafrechtliche Verfolgung richten sich nach dem Verant-
 
-wortlichkeitsgesetz vom 14. März 19587.
+wortlichkeitsgesetz vom 14. März 19589.
 2 Soweit das Institut zum Strafantrag verpflichtet ist, holt es vom Eidgenössischen
 
 Justiz- und Polizeidepartement die erforderliche Ermächtigung ein.
+
+8
+9
+
+SR 172.221.10. Diese Art. sind heute aufgehoben. Siehe das Bundespersonalgesetz vom
+24. März 2000 (SR 172.220.1).
+SR 170.32
+
+9
+
+172.010.321
+
+Organisation der Bundesverwaltung
 
 2. Abschnitt: Berichterstattung des Instituts
 Art. 28
@@ -608,24 +645,9 @@ Stimmberechtigten erlassen. Der Rat setzt sich zusammen aus drei von der Belegsc
 seiner Mitte den Vorsitz übernimmt.
 3 Bis zum Inkrafttreten des Reglements gilt für den Personalausschuss die Verord-
 
-nung vom 3. September 19758 über die Personalausschüsse in der allgemeinen Bundesverwaltung; bis zum Inkrafttreten eines revidierten Reglements gilt das jeweils
+nung vom 3. September 197510 über die Personalausschüsse in der allgemeinen Bundesverwaltung; bis zum Inkrafttreten eines revidierten Reglements gilt das jeweils
 vorhergehende Reglement.
-
-6
-7
-8
-
-SR 172.221.10. Diese Art. sind heute aufgehoben. Siehe das Bundespersonalgesetz vom
-24. März 2000 (SR 172.220.1).
-SR 170.32
-[AS 1975 1695, 1984 334, 1993 2772. AS 2001 2197 Anhang Ziff. I 25]
-
-9
-
-172.010.321
 Art. 30
-
-Organisation der Bundesverwaltung
 
 Personalverbände
 
@@ -642,6 +664,16 @@ Stellungnahme unterbreitet.
 
 jährlichen Teuerung nicht angepasst werden, so sind die Personalverbände zu konsultieren.
 
+10
+
+10
+
+[AS 1975 1695, 1984 334, 1993 2772. AS 2001 2197 Anhang Ziff. I 25]
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
+172.010.321
+
 5. Kapitel: Rechtsschutz und Verfahren
 Art. 31
 1 Einigen sich die Parteien im Streitfall nicht, so erlässt das Institut eine Verfügung.
@@ -649,7 +681,7 @@ Art. 31
 Zuständig ist die Direktion, für die Direktionsmitglieder der Institutsrat.
 2 Die Verfügung unterliegt der Beschwerde nach den allgemeinen Bestimmungen
 
-über die Bundesrechtspflege.9
+über die Bundesrechtspflege.11
 
 6. Kapitel: Schlussbestimmungen
 Art. 32
@@ -669,23 +701,16 @@ Monate; Änderungen im Beschäftigungsgrad werden berücksichtigt.
 3 Die Lohngarantie nach Absatz 2 entfällt bei einem Funktionswechsel nach Inkraft-
 
 treten dieser Verordnung.
-
-9
-
-10
-
-Fassung gemäss Ziff. II 9 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
 Art. 33
-
-172.010.321
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
+
+11
+
+Fassung gemäss Ziff. II 9 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 11
 

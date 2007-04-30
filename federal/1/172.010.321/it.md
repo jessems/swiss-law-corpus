@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Ordinanza del 30 settembre 1996 sullo statuto del personale dell'Istituto federale della proprietà intellettuale (OPer-IPI)"
 short: "OPer-IPI"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sullo statuto del personale
 dell’Istituto federale della proprietà intellettuale
 (OPer-IPI)
-del 30 settembre 1996 (Stato 5 dicembre 2006)
+del 30 settembre 1996 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 8 capoverso 1 della legge federale del 24 marzo 19951
@@ -250,6 +250,9 @@ delle prestazioni (art. 25).
 
 Sezione 3: Assicurazioni sociali
 Art. 10
+
+Previdenza professionale6
+
 1 Gli impiegati dell’Istituto sono assicurati presso la Cassa pensioni della Confede-
 
 razione.
@@ -257,6 +260,34 @@ razione.
 
 approvazione del Consiglio federale e della maggioranza dei due terzi dei voti del
 personale espressi per scritto, può decidere di affiliare l’Istituto a un’altra cassa pensione.
+Art. 10a7
+
+Organo paritetico della cassa di previdenza
+
+1 L’Istituto disciplina la composizione e la procedura di elezione nonché l’orga-
+
+nizzazione dell’organo paritetico della sua cassa di previdenza. Per le casse di previdenza comuni, i datori di lavoro fissano in comune le proprie regole.
+2 Possono essere eletti membri dell’organo paritetico solo persone competenti e
+
+idonee a svolgere il loro compito dirigenziale. Nella misura del possibile i sessi e le
+lingue ufficiali devono essere rappresentati in modo adeguato.
+3 Le indennità erogate ai membri dell’organo paritetico sono stabilite dalla Commis-
+
+sione della Cassa di PUBLICA.
+
+6
+7
+
+4
+
+Introdotto dal n. 1 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della
+cassa di previdenza della Confederazione (RS 172.220.141).
+Introdotto dal n. 1 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della
+cassa di previdenza della Confederazione (RS 172.220.141).
+
+Statuto del personale dell’Istituto federale della proprietà intellettuale
+
+172.010.321
 
 Sezione 4: Fine del rapporto d’impiego
 Art. 11
@@ -292,13 +323,7 @@ tre mesi dal 6° anno d’impiego in poi.
 
 3 Il rapporto d’impiego disdetto cessa alla fine di un mese civile.
 
-4
-
-Statuto del personale dell’Istituto federale della proprietà intellettuale
-
 Art. 13
-
-172.010.321
 
 Disdetta straordinaria
 
@@ -331,6 +356,13 @@ Prescrizione e perenzione
 1 Indipendentemente dalla data di cessazione del rapporto d’impiego, i crediti deri-
 
 vanti dal rapporto d’impiego si prescrivono:
+
+5
+
+172.010.321
+
+Organizzazione dell’Amministrazione federale
+
 a.
 
 in generale, decorsi cinque anni dall’esigibilità della pretesa;
@@ -369,12 +401,6 @@ dodici mesi a contare dal 4° anno d’impiego.
 2 Per impedimenti non imputabili all’impiegato s’intendono segnatamente malattia,
 
 infortunio, adempimento di obblighi legali, servizio militare volontario nell’esercito
-5
-
-172.010.321
-
-Organizzazione dell’Amministrazione federale
-
 svizzero o servizio volontario di protezione civile, servizio nella Croce Rossa o
 adempimento di una funzione pubblica. Le durate di più impedimenti al lavoro nel
 corso di un anno d’impiego vanno sommate, eccettuata quella dell’adempimento del
@@ -395,7 +421,14 @@ Art. 17
 Durata normale del lavoro
 
 La durata settimanale del lavoro è normalmente di 41 ore.
+
+6
+
+Statuto del personale dell’Istituto federale della proprietà intellettuale
+
 Art. 18
+
+172.010.321
 
 Ore supplementari
 
@@ -426,14 +459,7 @@ vacanza per anno civile.
 
 contare dall’inizio dell’anno civile in cui ne compie 50, il diritto alle vacanze è di
 cinque settimane; nell’anno civile in cui compie 60 anni, tale diritto sale a sei settimane per anno civile.
-
-6
-
-Statuto del personale dell’Istituto federale della proprietà intellettuale
-
 Art. 21
-
-172.010.321
 
 Congedo maternità
 
@@ -461,6 +487,12 @@ b.
 perché l’impiegato esercita un diritto costituzionale, in quanto l’esercizio di
 tale diritto non leda alcun obbligo dell’impiegato e non pregiudichi in modo
 essenziale la collaborazione;
+
+7
+
+172.010.321
+
+Organizzazione dell’Amministrazione federale
 
 c.
 
@@ -502,12 +534,6 @@ Disdetta in tempo inopportuno
 
 il termine è sospeso durante il periodo di divieto e si protrae sino alla fine del mese
 nel quale giunge a scadenza.
-7
-
-172.010.321
-
-Organizzazione dell’Amministrazione federale
-
 2 Periodi di divieto di disdetta sussistono:
 
 a.
@@ -538,6 +564,12 @@ Personalità degli impiegati
 
 L’Istituto promuove lo sviluppo della personalità dei suoi impiegati segnatamente
 con i mezzi seguenti:
+8
+
+Statuto del personale dell’Istituto federale della proprietà intellettuale
+
+172.010.321
+
 a.
 
 allestisce l’ambiente di lavoro tenendo conto nel limite del possibile delle
@@ -570,12 +602,6 @@ valutazione.
 2 La direzione fissa la procedura di valutazione.
 3 In caso di divergenze gli impiegati hanno diritto di ricorrere presso la direzione.
 
-8
-
-Statuto del personale dell’Istituto federale della proprietà intellettuale
-
-172.010.321
-
 Capitolo 4:
 Rapporti con la Confederazione e con terzi; rappresentanza
 del personale
@@ -585,7 +611,7 @@ Art. 26
 
 Obbligo del segreto e di fedeltà
 
-In virtù dei contratti d’assunzione, gli impiegati sono tenuti nei confronti della Confederazione al segreto e alla fedeltà secondo gli articoli 22 e 25 a 28 dell’ordinamento dei funzionari del 30 giugno 19276.
+In virtù dei contratti d’assunzione, gli impiegati sono tenuti nei confronti della Confederazione al segreto e alla fedeltà secondo gli articoli 22 e 25 a 28 dell’ordinamento dei funzionari del 30 giugno 19278.
 Art. 27
 
 Responsabilità civile e perseguimento penale
@@ -593,11 +619,24 @@ Responsabilità civile e perseguimento penale
 1 Responsabilità
 
 civile e perseguimento penale sono disciplinati dalla legge del
-14 marzo 19587 sulla responsabilità.
+14 marzo 19589 sulla responsabilità.
 
 2 Occorre un’autorizzazione del Dipartimento federale di giustizia e polizia qualora
 
 l’Istituto fosse obbligato a sporgere denuncia penale.
+
+8
+9
+
+RS 172.221.10. Questi art. sono abrogati. Vedi ora la L del 24 mar. 2000 sul personale
+federale (RS 172.220.1).
+RS 170.32
+
+9
+
+172.010.321
+
+Organizzazione dell’Amministrazione federale
 
 Sezione 2: Rapporto annuale dell’Istituto
 Art. 28
@@ -619,23 +658,9 @@ personale e di tre rappresentanti nominati dalla direzione; il consiglio elegge 
 seno un presidente.
 3 Sino all’entrata in vigore del regolamento, per la commissione del personale fa
 
-stato l’ordinanza del 3 settembre 19758 concernente le commissioni del personale
+stato l’ordinanza del 3 settembre 197510 concernente le commissioni del personale
 nell’Amministrazione generale della Confederazione; il regolamento permane applicabile sino all’entrata in vigore di un nuovo regolamento riveduto.
-6
-7
-8
-
-RS 172.221.10. Questi art. sono abrogati. Vedi ora la L del 24 mar. 2000 sul personale
-federale (RS 172.220.1).
-RS 170.32
-[RU 1975 1695, 1984 334, 1993 2772. RU 2001 2197 all. n. I 25]
-
-9
-
-172.010.321
 Art. 30
-
-Organizzazione dell’Amministrazione federale
 
 Associazioni del personale
 
@@ -658,9 +683,20 @@ Art. 31
 
 zione è competente per il personale; il Consiglio dell’istituto, per i membri della
 direzione.
+
+10
+
+10
+
+[RU 1975 1695, 1984 334, 1993 2772. RU 2001 2197 all. n. I 25]
+
+Statuto del personale dell’Istituto federale della proprietà intellettuale
+
+172.010.321
+
 2 La decisione soggiace a ricorso secondo le disposizioni generali sull’organizzazio-
 
-ne giudiziaria.9
+ne giudiziaria.11
 
 Capitolo 6: Disposizioni finali
 Art. 32
@@ -680,24 +716,17 @@ d’occupazione.
 3 La garanzia del salario secondo il capoverso 2 decade in caso di cambiamento di
 
 funzione dopo l’entrata in vigore della presente ordinanza.
-
-9
-
-10
-
-Nuovo testo giusta il n. II 9 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-
-Statuto del personale dell’Istituto federale della proprietà intellettuale
-
 Art. 33
-
-172.010.321
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1997.
+
+11
+
+Nuovo testo giusta il n. II 9 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 11
 
