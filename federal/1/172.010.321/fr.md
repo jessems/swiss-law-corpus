@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Ordonnance du 30 septembre 1996 sur le statut du personnel de l'Institut Fédéral de la Propriété Intellectuelle (OPer-IPI)"
 short: "Oper-IPI"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Propriété intellectuelle
 172.010.321
 
 (OPer-IPI)
-du 30 septembre 1996 (Etat le 5 décembre 2006)
+du 30 septembre 1996 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 8, al. 1, de la loi fédérale du 24 mars 19951 sur le statut et les tâches de
@@ -261,8 +261,26 @@ Section 3
 Assurances sociales
 
 Art. 10
+
+Prévoyance professionnelle6
+
 1 Le personnel de l’Institut est assuré auprès de la Caisse fédérale de pensions.
 2 Si les conditions d’activité de l’Institut l’exigent, la direction peut, avec l’approbation du Conseil fédéral et de la majorité des deux tiers des voix du personnel exprimées par scrutin écrit, rattacher l’Institut à une autre caisse de pension.
+
+Art. 10a7
+
+Organe paritaire de la caisse de prévoyance
+
+1 L’institut règle la composition, la procédure d’élection et l’organisation de l’organe
+
+paritaire de sa caisse de prévoyance. Dans le cas des caisses de prévoyance communes, les employeurs doivent se concerter sur leurs réglementations.
+2 Seules peuvent être élues membres de l’organe paritaire des personnes compétentes
+
+et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible, les
+sexes et les langues officielles doivent être représentés équitablement.
+3 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
+
+mission de la caisse de PUBLICA.
 
 Section 4
 
@@ -278,7 +296,21 @@ délai convenu ou par la résiliation volontaire, la retraite, la résiliation p
 d’invalidité ou le décès de l’employé.
 2 La résiliation doit être motivée par écrit.
 
+6
+7
+
+4
+
+Introduit par le ch. 1 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RS 172.220.141).
+Introduit par le ch. 1 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RS 172.220.141).
+
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
+
 Art. 12
+
+172.010.321
 
 Résiliation ordinaire
 
@@ -302,13 +334,7 @@ de trois mois dès la 6e année de service.
 
 3 Les rapports de services résiliés s’éteignent à la fin d’un mois civil.
 
-4
-
-Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
-
 Art. 13
-
-172.010.321
 
 Résiliation extraordinaire
 
@@ -354,6 +380,12 @@ infraction pour laquelle un délai de prescription plus long est prévu.
 
 droit ne les a pas fait valoir dans les six mois suivant la fin des rapports de service.
 
+5
+
+172.010.321
+
+Organisation de l’administration fédérale
+
 Chapitre 3
 Section 1
 
@@ -383,12 +415,6 @@ douze mois dès la quatrième année de service.
 
 dent, l’accomplissement d’une obligation légale, le service militaire facultatif dans
 l’armée suisse, le service facultatif dans la protection civile ou le service pour la
-5
-
-172.010.321
-
-Organisation de l’administration fédérale
-
 Croix-Rouge, ou l’exercice d’une fonction publique. Les durées d’empêchement au
 cours d’une année civile sont additionnées, à l’exception de l’accomplissement du
 service militaire suisse.
@@ -430,7 +456,13 @@ Travail de nuit et le dimanche
 pensé par un congé.
 2 Est réputé travail de nuit le travail fourni entre 22 heures et 6 heures.
 
+6
+
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
+
 Art. 20
+
+172.010.321
 
 Vacances
 
@@ -450,10 +482,6 @@ L’employée a droit à un congé payé de maternité de deux mois, ou de quatr
 dès le 3e année de service; la date de l’accouchement est déterminante. Le congé ne
 peut débuter qu’un mois au plus avant l’accouchement.
 
-6
-
-Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
-
 Section 3
 
 Protection contre la résiliation
@@ -461,8 +489,6 @@ Protection contre la résiliation
 Art. 22
 
 Résiliation abusive
-
-172.010.321
 
 1 En cas de résiliation abusive, la partie adverse peut faire opposition par écrit auprès
 
@@ -508,6 +534,12 @@ g.
 parce que l’autre partie fait valoir de bonne foi des prétentions résultant des
 rapports de service.
 
+7
+
+172.010.321
+
+Organisation de l’administration fédérale
+
 3 A défaut d’accord entre les parties, celle qui a reçu le congé peut exiger une
 
 indemnité par voie de droit. Son montant ne peut dépasser le salaire annuel dû pour
@@ -531,12 +563,6 @@ facultatif dans l’armée suisse, d’un service facultatif dans la protection 
 ou d’un service pour la Croix-Rouge, la période durant laquelle l’employé
 est empêché de travailler, ainsi que les quatre semaines qui précèdent et qui
 suivent ce service si celui-ci a duré plus de deux semaines ouvrables;
-
-7
-
-172.010.321
-
-Organisation de l’administration fédérale
 
 b.
 
@@ -563,6 +589,9 @@ Art. 24
 Personnalité de l’employé
 
 L’Institut encourage le développement de la personnalité de ses employés notamment par les moyens suivants:
+
+8
+
 a.
 
 il aménage les conditions de travail en s’inspirant autant que possible des
@@ -585,7 +614,11 @@ e.
 il veille autant que possible à la réadaptation professionnelle des employés
 atteints passagèrement d’une incapacité de travail partielle ou totale.
 
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
+
 Art. 25
+
+172.010.321
 
 Appréciation des prestations
 
@@ -594,12 +627,6 @@ Appréciation des prestations
 année.
 2 La direction détermine la procédure.
 3 En cas de divergences, l’employé peut saisir la direction.
-
-8
-
-Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
-
-172.010.321
 
 Chapitre 4
 Rapports vis-à-vis de la Confédération et des tiers;
@@ -612,14 +639,14 @@ Obligation de garder le secret et devoir de fidélité
 
 En vertu de son contrat d’engagement, l’employé est tenu de servir fidèlement la
 Confédération et de garder le secret professionnel, conformément aux art. 22 et 25 à
-28 du statut des fonctionnaires6.
+28 du statut des fonctionnaires8.
 Art. 27
 
 Responsabilité civile et poursuite pénale
 
 1 La responsabilité civile et la poursuite pénale sont réglées par la loi du 14 mars
 
-1958 sur la responsabilité7.
+1958 sur la responsabilité9.
 2 Lorsque l’Institut est tenu de déposer une plainte pénale, il doit requérir l’autorisa-
 
 tion nécessaire auprès du Département fédéral de justice et police.
@@ -642,30 +669,30 @@ Commission du personnel
 1 La commission du personnel défend les intérêts du personnel. Un règlement fixe sa
 
 composition et ses tâches.
+
+8
+9
+
+RS 172.221.10. Ces articles sont abrogés. Voir actuellement la loi du 24 mars 2000 sur le
+personnel de la Confédération (RS 172.220.1).
+RS 170.32
+
+9
+
+172.010.321
+
+Organisation de l’administration fédérale
+
 2 Le règlement est édicté par un conseil, qui se prononce à la majorité des deux tiers
 
 des personnes ayant droit de vote. Le conseil se compose de trois représentants désignés par le personnel et de trois représentants désignés par la direction; le conseil
 choisit un président en son sein.
 3 Jusqu’à l’entrée en vigueur du règlement, la commission du personnel est régie par
 
-l’ordonnance du 3 septembre 19758 concernant les commissions du personnel dans
+l’ordonnance du 3 septembre 197510 concernant les commissions du personnel dans
 l’administration générale de la Confédération; le règlement en vigueur est applicable
 jusqu’à l’entrée en vigueur d’un règlement révisé.
-6
-7
-8
-
-RS 172.221.10. Ces articles sont abrogés. Voir actuellement la loi du 24 mars 2000 sur le
-personnel de la Confédération (RS 172.220.1).
-RS 170.32
-[RO 1975 1695, 1984 334, 1993 2772. RO 2001 2197 annexe ch. I 25]
-
-9
-
-172.010.321
 Art. 30
-
-Organisation de l’administration fédérale
 
 Organisations du personnel
 
@@ -693,7 +720,7 @@ une décision. La direction est compétente pour le personnel, le Conseil de l�
 pour les membres de la direction.
 2 La décision est sujette à recours conformément aux dispositions générales de la
 
-procédure fédérale.9
+procédure fédérale.11
 
 Chapitre 6
 
@@ -707,6 +734,21 @@ Dispositions transitoires
 
 rapports de service existants à la présente ordonnance, conformément à l’art. 18,
 al. 3, LIPI.
+
+10
+11
+
+10
+
+[RO 1975 1695, 1984 334, 1993 2772. RO 2001 2197 annexe ch. I 25]
+Nouvelle teneur selon le ch. II 9 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
+
+172.010.321
+
 2 Si la somme des éléments de salaire, au sens des art. 5 à 7, de l’employé qui était
 
 occupé par l’Institut avant l’entrée en vigueur de la présente ordonnance est inférieure au salaire nominal de l’année 1996, la différence est compensée jusqu’à la
@@ -716,20 +758,7 @@ compte des modifications affectant le degré d’occupation.
 3 La garantie de salaire au sens de l’al. 2 devient caduque en cas de changement de
 
 fonction après l’entrée en vigueur de la présente ordonnance.
-
-9
-
-10
-
-Nouvelle teneur selon le ch. II 9 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-
-Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
-
 Art. 33
-
-172.010.321
 
 Entrée en vigueur
 
