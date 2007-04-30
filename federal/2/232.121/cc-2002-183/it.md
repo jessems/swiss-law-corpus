@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordinanza dell' 8 marzo 2002 sulla protezione del design (Ordinanza sul design, ODes)"
 short: "ODes"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione del design
 232.121
 
 (Ordinanza sul design, ODes)
-dell’8 marzo 2002 (Stato 21 novembre 2006)
+dell’8 marzo 2002 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoverso 2, 23 capoverso 2, 24 capoversi 2 e 4, 27 capoversi 2
@@ -783,10 +783,8 @@ a.
 
 all’importazione, esportazione e transito di oggetti prodotti illecitamente;
 
-b.
-
-al deposito di tali oggetti in un deposito doganale.
-
+b.25 al deposito di tali oggetti in un deposito doganale aperto, in un deposito di
+merci di gran consumo o in un deposito franco doganale.
 Art. 38
 
 Domanda d’intervento
@@ -804,10 +802,12 @@ registro e esporre il suo interesse al diritto di protezione.
 3 La domanda rimane valida per due anni, qualora non sia stata posta per una durata
 
 di validità più breve. Può essere rinnovata.
-
 24
+25
 
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5023).
+Nuovo testo giusta il n. 4 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 11
 
@@ -833,14 +833,14 @@ Art. 40
 Tasse
 
 Le tasse per il trattamento della domanda d’intervento e per la custodia delle merci
-trattenute sono rette dall’ordinanza del 22 agosto 198425 sulle tasse dell’Amministrazione delle dogane.
+trattenute sono rette dall’ordinanza del 22 agosto 198426 sulle tasse dell’Amministrazione delle dogane.
 
 Capitolo 6: Disposizioni finali
 Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 luglio 190026 sui disegni e modelli industriali è abrogata.
+L’ordinanza del 27 luglio 190027 sui disegni e modelli industriali è abrogata.
 Art. 42
 
 Modifica del diritto vigente
@@ -852,7 +852,7 @@ Disposizione transitoria sui termini in corso
 
 I termini fissati dall’Istituto e in corso il giorno dell’entrata in vigore della presente
 ordinanza restano immutati.
-Art. 43a27
+Art. 43a28
 
 Disposizione transitoria relativa alla modifica del 18 ottobre 2006
 
@@ -866,13 +866,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
 
-25
 26
 27
+28
 
 12
 
-RS 631.152.1
+[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007 sugli
+emolumenti dell’Amministrazione federale delle dogane (RS 631.035).
 [CS 2 885; RU 1956 874, 1962 481, 1968 619, 1972 2277, 1977 1994, 1995 1789 5161,
 1996 1340]
 Introdotto n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
@@ -886,14 +887,14 @@ Allegato
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 26 aprile 199328 sulla protezione delle topografie di
+1. Ordinanza del 26 aprile 199329 sulla protezione delle topografie di
 prodotti a semiconduttori (Ordinanza sulle topografie, OTo)
 Art. 7 lett. g
 ...
 Art. 11
 ...
 
-2. Ordinanza del 19 ottobre 197729 relativa ai brevetti d’invenzione
+2. Ordinanza del 19 ottobre 197730 relativa ai brevetti d’invenzione
 (Ordinanza sui brevetti, OBI)
 Art. 6
 ...
@@ -904,8 +905,8 @@ Art. 109 cpv. 1, secondo periodo
 Art. 121 cpv. 2, secondo periodo
 ...
 
-28
 29
+30
 
 RS 231.21. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 232.141. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -916,11 +917,11 @@ RS 232.141. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Proprietà industriale
 
-3. Ordinanza dell’11 maggio 197730 sulla protezione delle varietà
+3. Ordinanza dell’11 maggio 197731 sulla protezione delle varietà
 Art. 40 cpv. 1, frase introduttiva, nonché cpv. 2 e 3
 ...
 
-30
+31
 
 14
 
