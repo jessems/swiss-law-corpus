@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli oli minerali (LIOm)"
 short: "LIOm"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione degli oli minerali
 641.61
 
 (LIOm)
-del 21 giugno 1996 (Stato 2 agosto 2006)
+del 21 giugno 1996 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 36ter capoverso 2 e 41ter capoversi 1 e 4 lettera a
@@ -65,7 +65,7 @@ RU 1996 3371
 2
 FF 1995 III 137
 3
-RS 632.10 allegato
+RS 632.10 all.
 4
 Nuovo testo giusta il n. 1 dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2001
 (RU 2001 2091).
@@ -576,7 +576,7 @@ se il diritto all’imposta appare compromesso per altri motivi.
 
 2 La decisione concernente la prestazione di garanzie è immediatamente esecutoria.
 
-Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 19895 sull’esecuzione e sul fallimento; l’opposizione al decreto di
+Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 18895 sull’esecuzione e sul fallimento; l’opposizione al decreto di
 sequestro è esclusa.
 Art. 24
 
@@ -831,7 +831,7 @@ con effetto dal 1° gen. 2007 (RS 173.32).
 Abrogato dal n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
 RS 313.0
 
@@ -878,12 +878,7 @@ Relazione con la legge federale sul diritto penale amministrativo
 2 L’autorità competente per perseguire e giudicare è l’Amministrazione federale
 
 delle dogane.
-Art. 43
-
-Impiego delle multe
-
-Per l’impiego del prodotto delle multe, sono applicabili le relative disposizioni della
-legge del 1° ottobre 192513 sulle dogane.
+Art. 4313
 
 12
 13
@@ -891,7 +886,8 @@ legge del 1° ottobre 192513 sulle dogane.
 12
 
 RS 313.0
-RS 631.0
+Abrogato dal n. 9 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
+1° mag. 2007 (RS 631.0).
 
 Imposizione degli oli minerali – LF
 
@@ -1259,7 +1255,6 @@ a 15 °C
 4110
 4210
 4310
-4410
 
 Idrocarburi aciclici:
 – saturi:
@@ -1302,7 +1297,6 @@ Idrocarburi ciclici:
 – – p-xilene:
 – – – destinato a essere utilizzato come carburante
 – – miscele di isomeri dello xilene:
-– – – destinate a essere utilizzate come carburante
 
 209.10
 439.80
@@ -1314,7 +1308,6 @@ Idrocarburi ciclici:
 209.10
 439.80
 
-439.80
 439.80
 439.80
 439.80
@@ -1329,6 +1322,7 @@ Idrocarburi ciclici:
 
 Voce di tariffa
 
+4410
 6010
 7010
 9010
@@ -1357,6 +1351,11 @@ Imposte
 
 Designazione della merce
 
+Aliquota
+di dazio
+Fr.
+
+– – – destinate a essere utilizzate come carburante
 – etilbenzene:
 – – destinato a essere utilizzato come carburante
 – cumene:
@@ -1406,11 +1405,10 @@ dietilenglicole:
 – – – destinati a essere utilizzati come carburante
 – – altri:
 – – – destinati a essere utilizzati come carburante
+– eteri-fenoli, eteri-alcoli-fenoli e loro derivati
+alogenati, solfonati, nitrati o nitrosi:
 
-Aliquota
-di dazio
-Fr.
-
+439.80
 439.80
 439.80
 439.80
@@ -1437,18 +1435,12 @@ Imposizione degli oli minerali – LF
 
 Voce di tariffa
 
+Designazione della merce
+
 Aliquota
 di dazio
 Fr.
 
-5010
-
-6010
-
-Designazione della merce
-
-– eteri-fenoli, eteri-alcoli-fenoli e loro derivati
-alogenati, solfonati, nitrati o nitrosi:
 – – destinati a essere utilizzati come carburante
 – perossidi di alcoli, perossidi di eteri, perossidi di
 chetoni, e loro derivati alogenati, solfonati, nitrati o
@@ -1456,6 +1448,10 @@ nitrosi:
 – – destinati a essere utilizzati come carburante
 
 420.60
+
+5010
+
+6010
 
 420.60
 per 1000 kg
@@ -1563,13 +1559,17 @@ Art. 4 cpv. 3
 
 16
 17
+
 18
 19
 
 20
 
 RS 531. La modifica qui appresso è stata inserita nel testo menzionato.
-RS 631.0
+[RS 6 475; RU 1956 639, 1959 1397 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
+1793, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all.
+n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2005
+2293, 2006 2197all. n. 50. RU 2007 1411 art. 131 cpv. 1].
 RS 632.10, All. La modifica qui appresso è stata inserita nel testo menzionato.
 [RU 1985 829, 1987 2325. RU 1999 2498 II lett. a]
 

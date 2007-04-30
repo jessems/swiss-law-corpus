@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin)"
 short: "Limpmin"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’imposition des huiles minérales
 641.61
 
 (Limpmin)
-du 21 juin 1996 (Etat le 2 août 2006)
+du 21 juin 1996 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 36ter, al. 2, et 41ter, al. 1 et 4, let. a, de la constitution1,
@@ -833,7 +833,7 @@ Mise en péril ou soustraction de l’impôt
 
 en péril, se sera procuré ou aura procuré à un tiers, ou aura tenté de le faire, un
 avantage fiscal illicite, sera puni d’une amende pouvant aller jusqu’au quintuple de
-l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des
+
 6
 7
 8
@@ -848,7 +848,7 @@ fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Abrogé par le ch. 55 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
 
 11
@@ -857,6 +857,7 @@ de la LF du 13 déc. 2002 (RO 2006 3459).
 
 Impôts
 
+l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des
 art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif11 est
 réservée.
 2 En cas de circonstances aggravantes, le maximum de l’amende est augmenté de
@@ -915,7 +916,6 @@ infractions sont poursuivies et jugées conformément à la loi fédérale du
 2 L’autorité compétente pour poursuivre et juger est l’Administration fédérale des
 
 douanes.
-
 11
 12
 
@@ -926,14 +926,9 @@ RS 313.0
 
 Imposition des huiles minérales – LF
 
-Art. 43
-
 641.61
 
-Affectation du produit des amendes
-
-Pour ce qui est de l’affectation du produit des amendes, les dispositions de la loi
-fédérale du 1er octobre 1925 sur les douanes13 sont applicables.
+Art. 4313
 
 Section 10
 
@@ -982,22 +977,22 @@ et lourde.
 
 douanier sont dispensés de l’obligation prévue à l’al. 1; les dispositions du droit
 douanier leur restent applicables.
-
-13
-
-RS 631.0
-
-13
-
-641.61
-
-Impôts
-
 3 L’autorité fiscale peut renoncer à la perception subséquente de l’impôt auprès des
 
 consommateurs assujettis au revers en vertu du droit douanier, dans la mesure où ces
 derniers s’engagent à utiliser eux-mêmes la marchandise aux fins de combustion.
+
+13
+
+Abrogé par le ch. 9 de l'annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
+1er mai 2007 (RS 631.0).
+
+13
+
+641.61
 Art. 48
+
+Impôts
 
 Remboursements
 
@@ -1652,11 +1647,15 @@ Art. 4, al. 3
 
 16
 17
+
 18
 19
 
 RS 531. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 631.0
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1997 2465 appendice ch. 13,
+2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006
+2197annexe ch. 50. RO 2007 1411 art. 131 al. 1].
 RS 632.10 annexe. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [RO 1985 829, 1987 2325. RO 1999 2498 ch. II let. a]
 
