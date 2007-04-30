@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "it"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/49178/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/49187/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -792,22 +792,37 @@ Diritto penale
 
 La responsabilità di diritto penale della notaia o del notaio si conforma alle prescrizioni del Codice penale svizzero 8 .
 Art.
+1
 
 43
 
 Risarcimento danni
 
-1 La responsabilità di diritto patrimoniale della notaia o del notaio e dei comuni per le legalizzazioni eseguite dai loro
+9 Per danni causati illecitamente nell'ambito di un'attività notarile risponde:
 
-segretari comunali si conforma alle disposizioni della legge cantonale sulla responsabilità delle autorità 9 .
-2 Il Cantone si assicura contro pretese di risarcimento danni sollevate nei suoi confronti secondo la legge cantonale sulla
+1.
 
-responsabilità delle autorità, a causa dell’attività delle notaie e dei notai. Viene coassicurata la responsabilità personale
-delle notaie e dei notai con patente, delle e degli ufficiali del registro fondiario e delle e dei loro supplenti.
-3 I circoli sono tenuti ad assicurarsi contro le pretese di risarcimento danni che giusta la legge cantonale sulla
+il Cantone per notai con patente e per gli ufficiali del registro fondiario;
 
-responsabilità vengono sollevate nei loro confronti a causa dell’attività delle notaie e dei notai di circolo.
-4 Il Governo fissa nell’ordinanza d’esecuzione 10 le esigenze minime per l’assicurazione, determinanti per tutte le notaie
+2.
+
+il circolo per i notai di circolo;
+
+3.
+
+il comune per i segretari comunali.
+
+2
+
+10 Per il resto, la responsabilità di diritto patrimoniale si conforma alle disposizioni della legge cantonale sulla
+
+responsabilità dello Stato.
+3
+
+11 Il Cantone e i circoli si assicurano contro pretese di risarcimento danni sollevate nei loro confronti a causa dell'attività
+
+dei notai. Viene coassicurata la responsabilità personale di questi ultimi.
+4 Il Governo fissa nell’ordinanza d’esecuzione 12 le esigenze minime per l’assicurazione, determinanti per tutte le notaie
 
 e tutti i notai.
 Art.
@@ -874,11 +889,9 @@ Uso illecito del titolo ed esercizio illegale dell’attività di notaio
 Chi si fregia illecitamente del titolo di "notaia o notaio" oppure di "notaia o notaio di circolo" oppure esercita illegalmente
 l’attività di notaia o notaio, viene punito dalla Commissione notarile con una multa fino a 5'000 franchi.
 IX.
-
-Disposizioni finali
-
 Art.
 
+Disposizioni finali
 49
 
 Tasse
@@ -901,11 +914,10 @@ Art.
 Modifica del diritto previgente
 
 I seguenti atti normativi vengono modificati come segue:
-Legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico 11
-
 1.
 Art.
 
+Legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico 13
 5bis
 
 Concerne solo il testo tedesco
@@ -915,9 +927,9 @@ Art. 9bis cpv. 1 e 3 (nuovo)
 registro fondiario nella loro qualità di funzionari notarili all'atto di eseguire documentazioni pubbliche.
 3 I comuni sono responsabili in egual misura all'atto di far eseguire legalizzazioni da parte dei segretari comunali.
 
-Legge d’introduzione al Codice civile svizzero 12
-
 2.
+
+Legge d’introduzione al Codice civile svizzero 14
 
 Titolo prima dell’art. 17
 
@@ -934,10 +946,11 @@ Art.
 Referendum, entrata in vigore, diritto transitorio
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore 13 della presente legge.
+2 Il Governo stabilisce l'entrata in vigore 15 della presente legge.
 3 Alle procedure in sospeso dinanzi alla Commissione notarile deve essere applicato il nuovo diritto. Fanno eccezione le
 
 procedure disciplinari, se il vecchio diritto risulta più favorevole per gli interessati.
+
 Note finali
 1
 
@@ -976,21 +989,29 @@ RS 311.0
 
 9
 
-CSC 170.050
+Testo giusta l'art. 17, n. 2 della legge sulla responsabilità dello Stato, CSC 170.050; entrato in vigore il 1° mag. 2007
 
 10
 
-CSC 210.350
+Testo giusta l'art. 17, n. 2 della legge sulla responsabilità dello Stato, CSC 170.050; entrato in vigore il 1° mag. 2007
 
 11
 
-CSC 170.050
+Testo giusta l'art. 17, n. 2 della legge sulla responsabilità dello Stato, CSC 170.050; entrato in vigore il 1° mag. 2007
 
 12
 
-CSC 210.100
+CSC 210.350
 
 13
+
+CSC 170.050
+
+14
+
+CSC 210.100
+
+15
 
 Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 con effetto
 retroattivo al 1° gen. 2005.
