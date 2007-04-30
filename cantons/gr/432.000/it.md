@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.000"
 title: "Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "it"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/46466/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/46470/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8712"
 format: "pdf"
 ---
@@ -153,12 +153,14 @@ l’ufficio di revisione.
 2 Il Governo nomina l'ufficio di revisione e il consiglio scolastico, del quale designa anche la presidenza.
 
 Art.
+1
 
 10
 
 Consiglio scolastico
 
-1 Il Consiglio scolastico è l'organo supremo. È composto al massimo di sette persone.
+Il Consiglio scolastico è l'organo supremo. È composto al massimo di sette persone.
+
 2 In particolare ha i seguenti compiti:
 
 a)
@@ -263,16 +265,10 @@ Vigilanza
 2 Il Gran Consiglio deve essere messo a conoscenza del rapporto annuale e del conto annuale.
 
 Art.
-
-17
-
-Responsabilità
-
-La responsabilità del Centro di formazione si conforma alla legislazione cantonale sulla responsabilità. Essa si estende
-anche alla negligenza lieve.
 III.
 Art.
 
+17 2
 Altri istituti di formazione nel Cantone
 18
 
@@ -343,7 +339,6 @@ rapporti d'impiego devono essere ridefiniti nella nuova forma entro un anno dall
 3 Ad ordinanze emanate prima dell'entrata in vigore di questa legge così come a procedimenti e rimedi giuridici pendenti
 
 si applica per analogia il diritto previgente.
-
 Art.
 
 24
@@ -366,11 +361,9 @@ Cambiamento del diritto previgente
 
 Le leggi qui sotto elencate vengono modificate come segue:
 1.
-
-Legge sull'igiene pubblica del Cantone dei Grigioni (CSC 500.000)
-
 Art.
 
+Legge sull'igiene pubblica del Cantone dei Grigioni (CSC 500.000)
 6 cpv. 3 lett. a
 
 la vigilanza sugli ospedali, le cliniche e gli stabilimenti termali, le offerte di servizi stazionari per la cura e l'assistenza di
@@ -390,50 +383,72 @@ Art.
 La costruzione e l'esercizio di laboratori privati nonché di istituti di medicina richiedono un'autorizzazione del
 Dipartimento.
 2.
+Art.
 
 Legge sulla promozione della cura degli ammalati (CSC 506.000)
-Art. 3 cpv. 1 lett. a
+3 cpv. 1 lett. a
+
 la costruzione, le infrastrutture e l'esercizio di ospedali riconosciuti nonché di offerte di servizi stazionari per la cura e
 l'assistenza di pazienti lungodegenti e di persone anziane;
-Art. 7 cpv. 1 lett. c e d, nonché cpv. 2 lett. b e c
+Art.
+
+7 cpv. 1 lett. c e d, nonché cpv. 2 lett. b e c
+
 Abrogato
 Titolo intermedio che precede l’art. 22
 V. Posti di formazione per scuole in campo sanitario e sociale
-Art. 22 Posti di formazione
+Art.
+
+22
+
+Posti di formazione
+
 1 Le istituzioni in campo sanitario e sociale aventi diritto a sussidi sono tenute a mettere a disposizione degli istituti di
 
-formazione situati fuori del Cantone un numero di posti di formazione per professioni sociosanitarie adeguato
-all'effettivo degli occupati all'interno del Cantone e nell'interesse del Cantone.
+formazione situati fuori del Cantone un numero di posti di formazione per professioni sociosanitarie adeguato all'effettivo
+degli occupati all'interno del Cantone e nell'interesse del Cantone.
 2 Il Governo può fissare il numero di posti di formazione per ciascuna azienda di formazione. Esso stabilisce i requisiti
 
 per i posti di formazione.
-Art. 23 Riduzione, negazione e restituzione di sussidi
-Agli istituti in campo sanitario aventi diritto a sussidi che non soddisfano i requisiti fissati dal Governo in termini di
-posti di formazione o non mettono a disposizione il numero di posti fissati dal Governo, possono venir ridotti o
-negati i sussidi d'esercizio e i sussidi agli investimenti del Cantone. Può essere chiesta la restituzione di sussidi
-già versati.
-Art. 24 Remunerazione della prestazione lavorativa
+Art.
+
+23
+
+Riduzione, negazione e restituzione di sussidi
+
+Agli istituti in campo sanitario aventi diritto a sussidi che non soddisfano i requisiti fissati dal Governo in termini di posti di
+formazione o non mettono a disposizione il numero di posti fissati dal Governo, possono venir ridotti o negati i sussidi
+d'esercizio e i sussidi agli investimenti del Cantone. Può essere chiesta la restituzione di sussidi già versati.
+Art.
+
+24
+
+Remunerazione della prestazione lavorativa
+
 1 Le prestazioni lavorative delle persone in formazione di norma sono remunerate.
 2 Il Governo può fissare il sistema e l'ammontare della remunerazione.
 
-Art. 25 e 25bis
-Abrogati
-
 Art.
 
-26 2
+25 e 25bis
+
+Abrogati
+Art.
+
+26 3
 
 Abrogazione del diritto previgente
 
-La legge per l'incremento dell'istruzione femminile nel Cantone dei Grigioni (Legge per l'istruzione femminile) 3 viene
+La legge per l'incremento dell'istruzione femminile nel Cantone dei Grigioni (Legge per l'istruzione femminile) 4 viene
 abrogata.
+
 Art.
 
 27
 
 Entrata in vigore
 
-La presente legge è posta in vigore 4 dal Governo dopo l’accettazione da parte del Popolo.
+La presente legge è posta in vigore 5 dal Governo dopo l’accettazione da parte del Popolo.
 Note finali
 1
 
@@ -441,13 +456,18 @@ Messaggio del 5 feb. 2002, 57; PGC 2002/2003, 116
 
 2
 
-Posto in vigore il 1° set. 2005 con DG del 23 ago. 2005.
+Abrogazione giusta l'art. 17, n. 4 della legge sulla responsabilità dello Stato, CSC170.050; entrata in vigore il
+1° mag. 2007.
 
 3
 
-AGS 1967, 384; AGS 1977, 169 e AGS 1995, 3371
+Posto in vigore il 1° set. 2005 con DG del 23 ago. 2005.
 
 4
+
+AGS 1967, 384; AGS 1977, 169 e AGS 1995, 3371
+
+5
 
 Con DG del 24 set. 2002 la legge viene posta in vigore per il 1° gen. 2003, ad eccezione dell'art. 21 cpv. 1 e dell’art. 26.
 L’art. 21 cpv. 1 viene posto in vigore per il 22 set. 2002.
