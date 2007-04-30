@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070301-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,19 @@ mit Rohdiamanten
 946.231.11
 
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 27. Februar 2007)
+vom 29. November 2002 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
 in Ausführung des Beschlusses der Kimberley-Prozess-Konferenz
 vom 5. November 20022,
 verordnet:
-Art. 1
+Art. 13
 
 Gegenstand
 
 Diese Verordnung regelt die Ein-, Aus- und Durchfuhr von Rohdiamanten sowie
-den Zolllagerverkehr mit solchen.
+den Zolllager- und Zollfreilagerverkehr mit solchen.
 Art. 2
 
 Begriffe
@@ -49,7 +49,7 @@ Dokument, das eine Rohdiamantensendung als mit dem KP-Zertifizierungssystem in E
 
 d.
 
-«Rohdiamanten»: Diamanten der Zolltarifnummern3 7102.10, 7102.21 und
+«Rohdiamanten»: Diamanten der Zolltarifnummern4 7102.10, 7102.21 und
 7102.31.
 
 Art. 3
@@ -66,23 +66,25 @@ b.
 
 die Rohdiamanten sich in Behältnissen befinden, die gegen Eingriffe geschützt sowie versiegelt sind; und
 
-c.
-
-klar ersichtlich ist, dass das Zertifikat zur Sendung gehört.
-
 AS 2002 4357
 1
 SR 946.231
 2
 BBl 2003 3769
 3
+Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+4
 SR 632.10 Anhang
 
 1
 
 946.231.11
+c.
 
 Aussenhandel
+
+klar ersichtlich ist, dass das Zertifikat zur Sendung gehört.
 
 2 Unregelmässigkeiten werden von den Zollbehörden dem SECO gemeldet.
 
@@ -128,43 +130,52 @@ Art. 5
 Vorübergehende Ein- und Ausfuhr
 
 Die Vorschriften für die Ein- und Ausfuhr gelten auch für die vorübergehende Einund Ausfuhr von Rohdiamanten.
-Art. 6
+Art. 65
 
 Durchfuhr
 
-Solange die Rohdiamanten bei der Durchfuhr unter Zollkontrolle stehen, sind die
-Artikel 3 und 4 nicht anwendbar.
-Art. 7
+Solange die Rohdiamanten bei der Durchfuhr unter Zollüberwachung stehen, sind
+die Artikel 3 und 4 nicht anwendbar.
+Art. 76
 
 Zolllagerverkehr
 
 Die Vorschriften für die Ein- und Ausfuhr gelten auch für die Einlagerung in ein
-Zolllager und die Auslagerung aus einem solchen.
-Art. 8
+offenes Zolllager, in ein Lager für Massengüter oder in ein Zollfreilager und die
+Auslagerung aus einem solchen.
 
-Zuständige Zollämter
+5
+6
 
-1 Die
+2
 
-Rohdiamanten dürfen nur bei den Flughafen-Zollämtern Basel, Genf und
-Zürich abgefertigt werden.
+Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
-2 Die Oberzolldirektion kann im Einvernehmen mit dem SECO weitere Zollämter
+Diamantenverordnung
 
-zur Abfertigung von Rohdiamanten zuständig erklären.
-Art. 9
+Art. 87
+
+946.231.11
+
+Zuständige Zollstellen
+
+1 Die Rohdiamanten dürfen nur bei der Zollstelle der Flughäfen Basel, Genf und
+
+Zürich veranlagt werden.
+2 Die Oberzolldirektion kann im Einvernehmen mit dem SECO weitere Zollstellen
+
+zur Zollveranlagung von Rohdiamanten zuständig erklären.
+Art. 98
 
 Aufbewahrung von Unterlagen
 
 Alle für den Handel mit Rohdiamanten wesentlichen Unterlagen sind während fünf
-Jahren vom Datum der zollamtlichen Abfertigung an aufzubewahren und den zuständigen Behörden auf Verlangen auszuhändigen.
-2
-
-Diamantenverordnung
-
+Jahren vom Datum der Zollveranlagung an aufzubewahren und den zuständigen
+Behörden auf Verlangen auszuhändigen.
 Art. 10
-
-946.231.11
 
 Kontrollen
 
@@ -196,11 +207,28 @@ Art. 12
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 25. November 19984 über Massnahmen gegenüber
+1. Verordnung vom 25. November 19989 über Massnahmen gegenüber
 der UNITA
 Art. 5
 ...
-2. Verordnung vom 8. Dezember 19975 über Massnahmen gegenüber
+
+7
+8
+9
+
+Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+[AS 1999 151, 2000 187 Art. 21 Ziff. 14, 2001 3583, 2002 1947 3957. AS 2003 133]
+
+3
+
+946.231.11
+
+Aussenhandel
+
+2. Verordnung vom 8. Dezember 199710 über Massnahmen gegenüber
 Sierra Leone
 Art. 2a
 ...
@@ -216,19 +244,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-4
-5
+10
 
-[AS 1999 151, 2000 187 Art. 21 Ziff. 14, 2001 3583, 2002 1947 3957. AS 2003 133]
+4
+
 SR 946.209. Dieser Art. ist heute aufgehoben.
 
-3
+Diamantenverordnung
 
 946.231.11
-
-Aussenhandel
-
-Anhang6
+Anhang11
 (Art. 2 Bst. b)
 
 Liste der Teilnehmer
@@ -281,9 +306,7 @@ Zentralafrikanische Republik
 
 Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 
-6
-
-4
+11
 
 Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200). Bereinigt
 gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
@@ -291,3 +314,11 @@ gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
 4. Mai 2004 (AS 2004 2415), 30. Juni 2004 (AS 2004 3387), 13. Juli 2004
 (AS 2004 3449), 15. Aug. 2005 (AS 2005 4389), 28. Sept. 2005 (AS 2005 4699),
 28. Nov. 2006 (AS 2006 4865) und 19. Febr. 2007 (AS 2007 509).
+
+5
+
+946.231.11
+
+6
+
+Aussenhandel
