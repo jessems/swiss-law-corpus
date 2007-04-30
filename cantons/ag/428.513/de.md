@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4361/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/4363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "pdf"
 ---
@@ -518,8 +518,8 @@ Abklärung
 2
 Die Zuweisung zur Logopädie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus.
 3
-Die Zuweisung zur Legasthenietherapie setzt eine Abklärung durch eine
-Sprachheilfachperson voraus.
+Die Zuweisung zur Legasthenietherapie setzt eine Abklärung durch den
+Kantonalen Schulpsychologischen Dienst voraus. 1)
 4
 Bei allgemeinen Lernstörungen und bei schwerer Behinderung der Sprache oder des Sprechens erfolgen die Abklärungen durch den Kantonalen
 Schulpsychologischen Dienst.
@@ -547,9 +547,13 @@ unterricht
 einer erheblichen Störung der Sprache oder des Sprechens ein Pensenpool
 zur Verfügung.
 2
-Auf jeweils 100 Kinder, die den Regelkindergarten, die Volksschule
-oder eine Privatschule in der Gemeinde besuchen, werden der Gemeinde
-oder dem Sprachheilverband pro Schuljahr 4,75 Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs.
+Auf jeweils 100 Kinder, die den Regelkindergarten, die Primarschule
+oder ein entsprechendes Angebot einer Privatschule in der Gemeinde
+besuchen, werden der Gemeinde oder dem Sprachheilverband pro
+
+1) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+
+(AGS 2007 S. 29).
 
 11
 
@@ -557,9 +561,11 @@ oder dem Sprachheilverband pro Schuljahr 4,75 Wochenlektionen zugesprochen. Basi
 
 V Sonderschulung
 
+Schuljahr 8 Wochenlektionen zugesprochen. Basis für die Berechnung
+bilden die Schülerzahlen des Vorjahrs. 1)
+3
 Die Schulpflege beziehungsweise das zuständige Organ des Sprachheilverbands entscheidet in Rücksprache mit den Sprachheilfachpersonen
 über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
-3
 
 Berichterstattung
 zum Sprachheilunterricht
@@ -599,27 +605,29 @@ Nachweis des
 genügenden
 Unterrichts
 
-12
-
 § 37
 1
 Bei privater Schulung schulpflichtiger Kinder und Jugendlicher mit
 Behinderungen oder erheblichen sozialen Beeinträchtigungen im Sinne
 von § 15 Abs. 2 wird der Nachweis des genügenden Unterrichts gemäss
+
+1) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+
+(AGS 2007 S. 29).
+
+12
+
+V Sonderschulung
+
+428.513
+
 § 58 Abs. 3 des Schulgesetzes von den Eltern gegenüber der zuständigen
 Schulpflege erbracht, wenn
 a) die Bildungsziele behinderungsspezifisch jenen der Sonderschulen
 entsprechen,
 b) die unterrichtende Person im selben Semester nicht mehr als drei
 Kinder unterrichtet, ausser diese stammen aus derselben Familie,
-
-V Sonderschulung
-
-428.513
-
-c)
-
-auf der Primarstufe ein Kind oder eine Gruppe von zwei Kindern
+c) auf der Primarstufe ein Kind oder eine Gruppe von zwei Kindern
 mindestens zwei Stunden und eine Gruppe von drei Kindern mindestens drei Stunden täglich fünf Mal pro Woche strukturierten
 Unterricht erhalten,
 d) auf der Oberstufe ein Kind oder eine Gruppe von zwei Kindern mindestens drei Stunden und eine Gruppe von drei Kindern mindestens
@@ -652,20 +660,22 @@ Das Departement Bildung, Kultur und Sport teilt den einzelnen Sonderkindergärte
 sowie beim Sprachheilunterricht den Sprachheilfachpersonen und bei
 privater Schulung den Eltern oder Lehrpersonen die für sie zuständigen
 Inspektorinnen und Inspektoren zu.
-4
-Die pädagogische und fachliche Aufsicht über die integrative Schulung
-von Kindern und Jugendlichen mit Behinderungen oder erheblicher sozialer Beeinträchtigung wird vom Inspektorat für den Kindergarten und die
-Volksschule ausgeübt.
 
 13
 
 428.513
 
+V Sonderschulung
+
+Die pädagogische und fachliche Aufsicht über die integrative Schulung
+von Kindern und Jugendlichen mit Behinderungen oder erheblicher sozialer Beeinträchtigung wird vom Inspektorat für den Kindergarten und die
+Volksschule ausgeübt.
+
+4
+
 Rechte der
 Inspektorinnen
 und Inspektoren
-
-V Sonderschulung
 
 § 39
 Die Inspektorinnen und Inspektoren haben das Recht, unmittelbar von
@@ -699,9 +709,6 @@ Fachpersonen
 
 1
 
-Beratung der
-Einrichtungen
-
 14
 
 § 41
@@ -720,14 +727,17 @@ betroffenen Person vorgängig zu erläutern.
 Die Inspektorinnen und Inspektoren beraten und unterstützen die Lehrpersonen und die Fachpersonen auf deren Ersuchen hin.
 2
 Sie können weitere Fachpersonen beiziehen oder vermitteln.
-§ 43
-Die Inspektorinnen und Inspektoren beraten und unterstützen die Leitungen, Schulpflegen und Trägerschaften
-a) bei der Schul- und Organisationsentwicklung,
-b) bei der Bewältigung schwieriger Situationen.
 
 V Sonderschulung
 
 428.513
+
+§ 43
+Die Inspektorinnen und Inspektoren beraten und unterstützen die Leitun- Beratung der
+Einrichtungen
+gen, Schulpflegen und Trägerschaften
+a) bei der Schul- und Organisationsentwicklung,
+b) bei der Bewältigung schwieriger Situationen.
 
 7. Übergangs- und Schlussbestimmungen
 § 44
