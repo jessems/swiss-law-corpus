@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.11"
 title: "Gesetz über die evangelisch-reformierte Landeskirche"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/120556/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/120559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21822"
 format: "pdf"
 ---
@@ -21,23 +21,22 @@ Gesetz
 rich besteht auf Grund des Evangeliums und der von Huldrych Zwingli
 begonnenen und gemäss den Beschlüssen des zürcherischen Rates
 durchgeführten Reformation.
-§ 2. Die Landeskirche baut sich auf den Kirchgemeinden auf.
-II. RechtsLandeskirche und Kirchgemeinden sind staatlich anerkannte Per- persönlichkeit
+§ 2. 1 Die Landeskirche baut sich auf den Kirchgemeinden auf.
+II. Rechts2 Landeskirche und Kirchgemeinden sind staatlich anerkannte Per- persönlichkeit
 sonen des öffentlichen Rechts.
-§ 3. Die Landeskirche organisiert sich im Rahmen dieses Ge- III. Autonomie
+§ 3. 1 Die Landeskirche organisiert sich im Rahmen dieses Ge- III. Autonomie
 setzes.
-Ihre innerkirchlichen Angelegenheiten ordnet sie selbständig und
+2 Ihre innerkirchlichen Angelegenheiten ordnet sie selbständig und
 gibt sich zu diesem Zwecke eine Kirchenordnung8.
-Zu den innerkirchlichen Angelegenheiten der Landeskirche gehören namentlich die gottesdienstlichen Veranstaltungen, die kirchliche
-Unterweisung, die Seelsorge, die Liebestätigkeit sowie die innere und
-äussere Mission.
-§ 4. Die Oberaufsicht des Staates wird durch den Kantonsrat aus- IV. Staatliche
-geübt. Die Jahresberichte des Kirchenrates und der Rekurskommis- Oberaufsicht
-sion sowie die Protokolle über die Verhandlungen der Kirchensynode
-sind dem Regierungsrat zuzustellen. Dieser erstattet darüber Bericht
-an den Kantonsrat.
-Die Kirchenordnung8 ist dem Regierungsrat zur Prüfung ihrer Verfassungs- und Gesetzmässigkeit vorzulegen.
-§ 5. Der Staat übernimmt, unter Vorbehalt der näheren Bestim- V. Finanzen
+3 Zu den innerkirchlichen Angelegenheiten der Landeskirche gehören namentlich die gottesdienstlichen Veranstaltungen, die kirchliche Unterweisung, die Seelsorge, die Liebestätigkeit sowie die innere
+und äussere Mission.
+§ 4. 1 Die Oberaufsicht des Staates wird durch den Kantonsrat IV. Staatliche
+ausgeübt. Die Jahresberichte des Kirchenrates und der Rekurskom- Oberaufsicht
+mission sowie die Protokolle über die Verhandlungen der Kirchensynode sind dem Regierungsrat zuzustellen. Dieser erstattet darüber
+Bericht an den Kantonsrat.
+2 Die Kirchenordnung8 ist dem Regierungsrat zur Prüfung ihrer
+Verfassungs- und Gesetzmässigkeit vorzulegen.
+§ 5. 1 Der Staat übernimmt, unter Vorbehalt der näheren Bestim- V. Finanzen
 mungen dieses Gesetzes und der Verpflichtungen Dritter, insbeson- 1. Staatliche
 dere die folgenden Leistungen für die ökonomischen Bedürfnisse der Mittel
 Landeskirche:25
@@ -45,7 +44,7 @@ Landeskirche:25
 2.25 einen Beitrag von 7% seiner Leistungen gemäss Ziffer 1 an die
 Aufwendungen der Landeskirche, insbesondere für die Kirchensynode, den Kirchenrat und sein Sekretariat sowie für die Bezirkskirchenpflegen.
 
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 1
 
@@ -53,24 +52,27 @@ Aufwendungen der Landeskirche, insbesondere für die Kirchensynode, den Kirchenr
 
 Gesetz über die evangelisch-reformierte Landeskirche
 
-Der Kantonsrat eröffnet hiefür dem Kirchenrat alljährlich den
+2 Der Kantonsrat eröffnet hiefür dem Kirchenrat alljährlich den
 erforderlichen Kredit.
-Anordnungen von Organen der Landeskirche, welche die Finanzen des Staates in Anspruch nehmen, bedürfen der Zustimmung der
+3 Anordnungen von Organen der Landeskirche, welche die Finanzen des Staates in Anspruch nehmen, bedürfen der Zustimmung der
 staatlichen Behörden.
+
 2. Landeskirchliche
 Mittel;
 Finanzausgleich
 
-§ 6.20 Der Landeskirche stehen zur Lösung von Aufgaben, die
-nicht aus Staatsmitteln erfüllt werden können, die Mittel der landeskirchlichen Zentralkasse zur Verfügung. Die Landeskirche verfügt ferner über Spezialfonds für kirchliche Zwecke nach den für diese bestehenden Vorschriften. Die Verwaltung der Zentralkasse und der Fonds
-ist Sache der Landeskirche.
-Die Zentralkasse wird durch die Beiträge der Kirchgemeinden,
+§ 6.20 1 Der Landeskirche stehen zur Lösung von Aufgaben, die
+nicht aus Staatsmitteln erfüllt werden können, die Mittel der landeskirchlichen Zentralkasse zur Verfügung. Die Landeskirche verfügt
+ferner über Spezialfonds für kirchliche Zwecke nach den für diese
+bestehenden Vorschriften. Die Verwaltung der Zentralkasse und der
+Fonds ist Sache der Landeskirche.
+2 Die Zentralkasse wird durch die Beiträge der Kirchgemeinden,
 den Beitrag des Staates gemäss § 5 Abs. 1 Ziffer 2 sowie durch Schenkungen, Vermächtnisse und andere Zuwendungen gespeist.25
-Die Kirchensynode setzt die Beiträge der Kirchgemeinden in
+3 Die Kirchensynode setzt die Beiträge der Kirchgemeinden in
 Steuerprozenten fest.
-Aus der Zentralkasse werden an Kirchgemeinden Finanzausgleichs- und Baukostenbeiträge ausgerichtet. Diese sind so zu bemessen, dass die Kirchensteuersätze nicht mehr als drei Steuerprozente
+4 Aus der Zentralkasse werden an Kirchgemeinden Finanzausgleichs- und Baukostenbeiträge ausgerichtet. Diese sind so zu bemessen, dass die Kirchensteuersätze nicht mehr als drei Steuerprozente
 über dem gewogenen Mittel der evangelisch-reformierten Kirchensteuersätze liegen.
-Die Kirchenordnung8 regelt die Grundzüge zur Ausgestaltung des
+5 Die Kirchenordnung8 regelt die Grundzüge zur Ausgestaltung des
 kirchlichen Finanzwesens und Finanzausgleichs sowie die Abgrenzung
 der Zuständigkeit für Ausgabenbewilligungen zwischen Kirchensynode und Kirchenrat.
 
@@ -81,12 +83,11 @@ nach den Bestimmungen der Steuergesetzgebung.
 
 VI. Mitgliedschaft
 
-§ 8. Als Glied der Landeskirche wird jeder evangelische Einwohner des Kantons betrachtet, der die in der Kirchenordnung8 umschriebenen kirchlichen Erfordernisse erfüllt und nicht ausdrücklich seinen
-Austritt oder seine Nichtzugehörigkeit erklärt hat.
-Über die Zugehörigkeit der Kinder unter 16 Jahren zur Landeskirche bestimmen die Inhaber der elterlichen oder vormundschaftlichen
-Gewalt. Vom erfüllten 16. Altersjahr an steht es jedem Urteilsfähigen
-frei, über seine Zugehörigkeit zur Landeskirche selbständig zu entscheiden.
-Erklärungen über den Austritt oder die Nichtzugehörigkeit sind
+§ 8. 1 Als Glied der Landeskirche wird jeder evangelische Einwohner des Kantons betrachtet, der die in der Kirchenordnung8 umschriebenen kirchlichen Erfordernisse erfüllt und nicht ausdrücklich
+seinen Austritt oder seine Nichtzugehörigkeit erklärt hat.
+2 Über die Zugehörigkeit der Kinder unter 16 Jahren zur Landeskirche bestimmen die Inhaber der elterlichen oder vormundschaftlichen Gewalt. Vom erfüllten 16. Altersjahr an steht es jedem Urteilsfähigen frei, über seine Zugehörigkeit zur Landeskirche selbständig zu
+entscheiden.
+3 Erklärungen über den Austritt oder die Nichtzugehörigkeit sind
 der Kirchenpflege des Wohnsitzes schriftlich einzureichen.
 
 2
@@ -95,37 +96,35 @@ Gesetz über die evangelisch-reformierte Landeskirche
 
 181.11
 
-§ 9. Stimmberechtigt und wählbar sind die nach der Staats- VII. Stimmverfassung2 zur Ausübung politischer Rechte in kirchlichen Angele- und Wahlrecht
+§ 9. 1 Stimmberechtigt und wählbar sind die nach der Staats- VII. Stimmverfassung2 zur Ausübung politischer Rechte in kirchlichen Angele- und Wahlrecht
 1. Berechtigung
 genheiten befugten Glieder der Landeskirche.
-Die Wählbarkeit für das Pfarramt wird durch die Kirchenordnung8
-bestimmt.
-§ 9 a.20 Erlass und Gesamtrevisionen der Kirchenordnung8 unter- 2. Inhalt
+2 Die Wählbarkeit für das Pfarramt wird durch die Kirchenordnung8 bestimmt.
+§ 9 a.20 1 Erlass und Gesamtrevisionen der Kirchenordnung8 unter- 2. Inhalt
 stehen dem obligatorischen Referendum, ebenso Teilrevisionen, welche des Stimmrechts
 die Befugnisse der Stimmberechtigten betreffen; andere Teilrevisionen unterstehen dem fakultativen Referendum. Die Kirchenordnung8
 bestimmt die weiteren Beschlüsse der Synode, insbesondere Ausgabenbewilligungen, welche dem fakultativen Referendum unterstehen. Sie bestimmt, welche Mindestzahl von Stimmberechtigten oder
 Mitgliedern der Synode und welche Behörden zur Ergreifung des
 Referendums berechtigt sind.
-Die Kirchenordnung8 bestimmt die Gegenstände und die Berechtigten für die Initiative im Bereich der Landeskirche.
-Im übrigen gelten für Referendum und Initiative sinngemäss die
+2 Die Kirchenordnung8 bestimmt die Gegenstände und die Berechtigten für die Initiative im Bereich der Landeskirche.
+3 Im Übrigen gelten für Referendum und Initiative sinngemäss die
 Bestimmungen über die Ausübung der politischen Rechte.
-Für die Befugnisse der Stimmberechtigten in den Kirchgemeinden
-gilt das Gemeindegesetz3.
-§ 10.30 Soweit dieses Gesetz nichts anderes bestimmt, gelten für VIII. Anwendie Organisation und Geschäftsführung der kirchlichen Behörden und dung staatlichen
+4 Für die Befugnisse der Stimmberechtigten in den Kirchgemeinden gilt das Gemeindegesetz3.
+§ 10.30 1 Soweit dieses Gesetz nichts anderes bestimmt, gelten für VIII. Anwendie Organisation und Geschäftsführung der kirchlichen Behörden und dung staatlichen
 Angestellten, für die Beschränkungen der Wählbarkeit infolge Unver- Rechts
 einbarkeit von Ämtern und wegen Verwandtschaft, für die Verwaltung
 der Kirchgemeindegüter und für die Erhebung von Kirchgemeindesteuern die gesetzlichen Vorschriften.
-Die Kirchenordnung8 kann Abweichungen vom Personalgesetz6
+2 Die Kirchenordnung8 kann Abweichungen vom Personalgesetz6
 festlegen. Der Kirchenrat regelt in einer Personalverordnung die Einzelheiten. Diese bedarf der Genehmigung durch die Kirchensynode
 und zusätzlich der Genehmigung des Regierungsrates, soweit staatliche Mittel für Besoldungen eingesetzt werden, und soweit die vom
 Gesetz eingeräumte Autonomie der Kirchgemeinden eingeschränkt
 wird.29
 
 2. Abschnitt: Die Kirchgemeinden
-§ 11. Im Kanton Zürich bestehen die im Anhang zu diesem Ge- I. Bestand
-setz aufgeführten evangelisch-reformierten Kirchgemeinden.
+§ 11. 1 Im Kanton Zürich bestehen die im Anhang zu diesem I. Bestand
+Gesetz aufgeführten evangelisch-reformierten Kirchgemeinden.
 
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 3
 
@@ -133,50 +132,52 @@ setz aufgeführten evangelisch-reformierten Kirchgemeinden.
 
 Gesetz über die evangelisch-reformierte Landeskirche
 
-Für die Neubildung, Aufhebung und Vereinigung von Kirchgemeinden sowie für Grenzveränderungen gelten die Bestimmungen
+2 Für die Neubildung, Aufhebung und Vereinigung von Kirchgemeinden sowie für Grenzveränderungen gelten die Bestimmungen
 des Gemeindegesetzes3.
-Veränderungen im Bestand sind im Anhang nachzutragen.
+3 Veränderungen im Bestand sind im Anhang nachzutragen.
+
 II. Gemeindezugehörigkeit;
 Autonomie
 
-§ 12. Jede Kirchgemeinde umfasst die auf ihrem Gebiet wohnhaften Glieder der Landeskirche.
-Vorbehalten bleiben die besonderen Bestimmungen über die französischen Kirchgemeinschaften.
-Im Rahmen der Gesetzgebung und der Kirchenordnung8 ordnen
+§ 12. 1 Jede Kirchgemeinde umfasst die auf ihrem Gebiet wohnhaften Glieder der Landeskirche.
+2 Vorbehalten bleiben die besonderen Bestimmungen über die
+französischen Kirchgemeinschaften.
+3 Im Rahmen der Gesetzgebung und der Kirchenordnung8 ordnen
 die Kirchgemeinden ihre Angelegenheiten selbständig.
 
 III. Aufgaben
 
-§ 13. Die kirchlichen Dienste werden nach Massgabe der
+§ 13. 1 Die kirchlichen Dienste werden nach Massgabe der
 Kirchenordnung8 in erster Linie von den Kirchgemeinden geleistet.
-An die Kosten der Ausbildung kirchlicher Gemeindehilfen kann
+2 An die Kosten der Ausbildung kirchlicher Gemeindehilfen kann
 der Staat Beiträge gewähren.
 
 IV. Vereinbarungen
 zwischen Kirchgemeinden
 
-§ 14. Die Kirchgemeinden sind berechtigt, neben Zweckverbänden auch andere Vereinbarungen untereinander zu schliessen, insbesondere zum Ausgleich der Steuerlasten oder der dienstlichen
+§ 14. 1 Die Kirchgemeinden sind berechtigt, neben Zweckverbänden auch andere Vereinbarungen untereinander zu schliessen, insbesondere zum Ausgleich der Steuerlasten oder der dienstlichen
 Beanspruchung der Pfarrer und ihrer Vertreter.
-Solche Vereinbarungen unterliegen der Genehmigung des Kirchenrates. Die Befugnisse des Kantonsrates und des Regierungsrates
+2 Solche Vereinbarungen unterliegen der Genehmigung des Kirchenrates. Die Befugnisse des Kantonsrates und des Regierungsrates
 gemäss § 7 des Gemeindegesetzes3 bleiben vorbehalten.
 
 V. Organisation
 
-§ 15. Die Kirchgemeinde übt ihre Befugnisse nach den Bestimmungen des Gemeindegesetzes3 aus:
+§ 15. 1 Die Kirchgemeinde übt ihre Befugnisse nach den Bestimmungen des Gemeindegesetzes3 aus:
 1. durch die Gemeindeversammlung, der alle Stimmberechtigten angehören; die Bestimmungen der §§ 116 und 117 des Gemeindegesetzes3 bleiben vorbehalten;
 2. durch eine von den Stimmberechtigten auf Amtsdauer gewählte
 Kirchenpflege von mindestens fünf Mitgliedern.
-Für die von den Stimmberechtigten zu treffenden Wahlen gelten,
+2 Für die von den Stimmberechtigten zu treffenden Wahlen gelten,
 soweit dieses Gesetz nichts anderes bestimmt, die Vorschriften des
 Gesetzes über die politischen Rechte4, 31.
-Die kirchlichen Aufgaben der Kirchgemeindeversammlung und
+3 Die kirchlichen Aufgaben der Kirchgemeindeversammlung und
 der Kirchenpflege werden durch die Kirchenordnung8 bestimmt.
 
 VI. Gemeindepfarrer
 1. Neuwahl
 
-§ 16. Jede Kirchgemeinde wählt einen oder mehrere Pfarrer auf
+§ 16. 1 Jede Kirchgemeinde wählt einen oder mehrere Pfarrer auf
 Amtsdauer.
-Die während einer Amtsperiode gewählten Pfarrer sind für den
+2 Die während einer Amtsperiode gewählten Pfarrer sind für den
 Rest der laufenden Amtsdauer gewählt.
 
 4
@@ -185,42 +186,43 @@ Gesetz über die evangelisch-reformierte Landeskirche
 
 181.11
 
-Das Verfahren bei Neuwahlen von Pfarrern wird durch eine
+3 Das Verfahren bei Neuwahlen von Pfarrern wird durch eine
 Verordnung des Kirchenrates14 geregelt, die der Genehmigung des
 Regierungsrates bedarf.
+
 § 17. Die Pfarrer der Kirchgemeinden unterliegen alle sechs 2. Bestätigungswahl
 Jahre der Bestätigungswahl.
 § 18. Neue Pfarrstellen werden auf Antrag des Kirchenrates vom 3. Errichtung
 Regierungsrat errichtet, wenn in einer Kirchgemeinde auf einen Pfar- neuer
 rer mehr als 3000 Gemeindeglieder entfallen und die Kirchgemeinde Pfarrstellen
 sich zur Übernahme der gesetzlichen Leistungen gemäss § 52 verpflichtet hat.
-§ 19.20 Liegen in einer Kirchgemeinde für die pfarramtliche Tä- 4. Befristete
-tigkeit besonders erschwerende Verhältnisse vor, kann der Kirchenrat Pfarrstellen
-zusätzlich eine zeitlich befristete Pfarrstelle errichten, sofern sich die
-Kirchgemeinde zur Übernahme der gesetzlichen Leistungen gemäss
+§ 19.20 1 Liegen in einer Kirchgemeinde für die pfarramtliche 4. Befristete
+Tätigkeit besonders erschwerende Verhältnisse vor, kann der Kirchen- Pfarrstellen
+rat zusätzlich eine zeitlich befristete Pfarrstelle errichten, sofern sich
+die Kirchgemeinde zur Übernahme der gesetzlichen Leistungen gemäss
 § 52 verpflichtet hat. Ausnahmsweise können Teilzeitstellen errichtet
 werden.
-Der Kirchenrat wählt die Inhaber auf die Dauer dieser Stellen auf
+2 Der Kirchenrat wählt die Inhaber auf die Dauer dieser Stellen auf
 Vorschlag der Kirchenpflege und setzt die Grundbesoldung fest.
-Die staatlichen Aufwendungen für diese Stellen sind durch den
+3 Die staatlichen Aufwendungen für diese Stellen sind durch den
 Voranschlagskredit begrenzt. Der Betrag richtet sich nach der Mitgliederzahl der Landeskirche und den Lebenskosten.
-Der Kirchenrat erlässt eine Verordnung über Errichtung, Dauer
+4 Der Kirchenrat erlässt eine Verordnung über Errichtung, Dauer
 und Aufhebung von zeitlich befristeten Pfarrstellen15, die der Genehmigung der Kirchensynode bedarf.
-§ 20. Erstellung und Unterhalt der Kirchen, Kirchgemeinde- VII. Kirchliche
+§ 20. 1 Erstellung und Unterhalt der Kirchen, Kirchgemeinde- VII. Kirchliche
 häuser, Pfarrhäuser und der Unterrichtslokale sind Sache der Kirch- Gebäude
 gemeinden, sofern sie nicht kraft bestehender Rechtsverhältnisse dem 1. Erstellung
 und Unterhalt
 Staat oder Dritten obliegen.
-Soweit solche besondere Rechtsverhältnisse zwischen dem Staat
+2 Soweit solche besondere Rechtsverhältnisse zwischen dem Staat
 und einzelnen Kirchgemeinden über staatliche Leistungen für kirchliche
 Zwecke bestehen, kann von beiden Teilen jederzeit deren Ablösung
 verlangt werden. Im Streitfall entscheidet das Verwaltungsgericht.
-An Neubauten und Hauptreparaturen von Kirchen und Pfarrwohnungen leistet der Staat angemessene Beiträge. Der Regierungsrat
+3 An Neubauten und Hauptreparaturen von Kirchen und Pfarrwohnungen leistet der Staat angemessene Beiträge. Der Regierungsrat
 erlässt hierüber eine Verordnung18.
-§ 21. Die Kirchenpflegen können die Benützung von Kirchen 2. Benützung
+§ 21. 1 Die Kirchenpflegen können die Benützung von Kirchen 2. Benützung
 und Kircheneinrichtungen zu anderen Zwecken gestatten, sofern
 deren kirchliche Zweckbestimmung nicht beeinträchtigt wird. Rekurse gegen solche Beschlüsse entscheidet erstinstanzlich die Bezirkskirchenpflege.
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 5
 
@@ -228,38 +230,38 @@ deren kirchliche Zweckbestimmung nicht beeinträchtigt wird. Rekurse gegen solch
 
 Gesetz über die evangelisch-reformierte Landeskirche
 
-Die Benützung der Kirchen und der dazugehörenden Einrichtungen durch die politischen Gemeinden richtet sich nach § 17 des
+2 Die Benützung der Kirchen und der dazugehörenden Einrichtungen durch die politischen Gemeinden richtet sich nach § 17 des
 Gemeindegesetzes3.
+
 VIII. Kirchliche
 Minderheiten
 
-§ 22. Verbindet sich infolge abweichender religiöser Richtung
+§ 22. 1 Verbindet sich infolge abweichender religiöser Richtung
 eine Minderheit der Kirchgemeinde zu einer kirchlichen Gemeinschaft mit gesondertem Gottesdienst und Religionsunterricht und mit
 eigener Seelsorge, ohne aus der Landeskirche auszutreten, so hat diese
 Minderheit, falls sie mindestens den fünften Teil der Stimmberechtigten umfasst, unter Wahrung des Vorrechts der kirchlichen Mehrheit
 das Recht zu unentgeltlicher Benützung der Kirche und ihrer sämtlichen Kultusgeräte.
-Dieses Recht ist an die Bedingungen geknüpft, dass die Mitglieder
-ihre Steuerpflicht gegenüber der Landeskirche erfüllen, dass sie sich in
-den kirchlichen Funktionen an die Bestimmungen der Kirchenordnung8 halten, dass sie auf eigene Kosten einen in der Landeskirche
-wählbaren Pfarrer bestellen und sich den kirchlichen Visitationen unterziehen.
+2 Dieses Recht ist an die Bedingungen geknüpft, dass die Mitglieder ihre Steuerpflicht gegenüber der Landeskirche erfüllen, dass
+sie sich in den kirchlichen Funktionen an die Bestimmungen der
+Kirchenordnung8 halten, dass sie auf eigene Kosten einen in der Landeskirche wählbaren Pfarrer bestellen und sich den kirchlichen Visitationen unterziehen.
 
 IX. Französische
 Kirchgemeinschaften
 
-§ 23. Die der Landeskirche angehörenden Personen, deren Umgangssprache die französische Sprache ist, bilden zwei französische
+§ 23. 1 Die der Landeskirche angehörenden Personen, deren Umgangssprache die französische Sprache ist, bilden zwei französische
 Kirchgemeinschaften, die im Anhang zu diesem Gesetz aufgeführt
 sind. Die französischen Kirchgemeinschaften sind staatlich anerkannte
 Personen des öffentlichen Rechts. Sie sind steuerfrei nach den Bestimmungen der Steuergesetzgebung.
-Die französischen Kirchgemeinschaften organisieren sich in ähnlicher Weise wie eine Kirchgemeinde. Oberstes Organ ist die Versammlung der stimmberechtigten Mitglieder. Die Mitgliederversammlung erlässt ein Statut7, das der Genehmigung des Regierungsrates
+2 Die französischen Kirchgemeinschaften organisieren sich in ähnlicher Weise wie eine Kirchgemeinde. Oberstes Organ ist die Versammlung der stimmberechtigten Mitglieder. Die Mitgliederversammlung erlässt ein Statut7, das der Genehmigung des Regierungsrates
 bedarf. Durch das Statut können besondere Verwaltungskreise mit
 dem Recht eigener Pfarrwahl bestimmt werden.
-Der Beitritt zu einer französischen Kirchgemeinschaft und der
+3 Der Beitritt zu einer französischen Kirchgemeinschaft und der
 Austritt aus ihr erfolgen durch schriftliche Erklärung an die Vorsteherschaft. Diese gibt davon der Kirchenpflege der Kirchgemeinde, in
 deren Gebiet der Betreffende wohnt, unverzüglich Kenntnis.
-Die französischen Kirchgemeinschaften erheben von ihren Mitgliedern zur Deckung der Ausgaben die erforderlichen Beiträge. Die
+4 Die französischen Kirchgemeinschaften erheben von ihren Mitgliedern zur Deckung der Ausgaben die erforderlichen Beiträge. Die
 Mitglieder sind berechtigt, diese Beiträge von den Kirchensteuern
 ihres Wohnortes in Abzug zu bringen.
-Die Bestimmungen dieses Gesetzes über die ökonomischen Leistungen des Staates an die Kirchgemeinden und über die Pfarrer finden
+5 Die Bestimmungen dieses Gesetzes über die ökonomischen Leistungen des Staates an die Kirchgemeinden und über die Pfarrer finden
 für die französischen Kirchgemeinschaften ebenfalls Anwendung.
 
 6
@@ -269,40 +271,38 @@ Gesetz über die evangelisch-reformierte Landeskirche
 181.11
 
 3. Abschnitt: Die kirchlichen Bezirke
-§ 24. Die kirchlichen Bezirke umfassen die Kirchgemeinden der I. Einteilung
+§ 24. 1 Die kirchlichen Bezirke umfassen die Kirchgemeinden der I. Einteilung
 staatlichen Bezirke.
-Der Bezirk Zürich jedoch ist in zwei selbständige kirchliche Bezirke aufgeteilt, von denen der erste die Kirchgemeinden der Stadt
+2 Der Bezirk Zürich jedoch ist in zwei selbständige kirchliche Bezirke aufgeteilt, von denen der erste die Kirchgemeinden der Stadt
 Zürich links der Limmat, der zweite die Kirchgemeinden rechts der
 Limmat umfasst.23
-Die Kirchenordnung bestimmt, welchen kirchlichen Bezirken die
+3 Die Kirchenordnung bestimmt, welchen kirchlichen Bezirken die
 französischen Kirchgemeinschaften Zürich und Winterthur zugeteilt
 werden.22
-§ 25. Jeder kirchliche Bezirk wählt eine Bezirkskirchenpflege von II. Bezirksmindestens fünf Mitgliedern. Der Regierungsrat setzt nach Anhören kirchenpflege
-des Kirchenrates die Mitgliederzahl der einzelnen Bezirkskirchen- 1. Zusammenpflegen fest. Die Mehrheit der Mitglieder darf nicht dem Pfarrerstand setzung
+§ 25. 1 Jeder kirchliche Bezirk wählt eine Bezirkskirchenpflege II. Bezirksvon mindestens fünf Mitgliedern. Der Regierungsrat setzt nach Anhö- kirchenpflege
+ren des Kirchenrates die Mitgliederzahl der einzelnen Bezirkskirchen- 1. Zusammenpflegen fest. Die Mehrheit der Mitglieder darf nicht dem Pfarrerstand setzung
 angehören.
-Die Bezirkskirchenpflege wird von den Stimmberechtigten des
+2 Die Bezirkskirchenpflege wird von den Stimmberechtigten des
 Bezirkes auf Amtsdauer gewählt. Sie konstituiert sich selbst.
-§ 26. Die Bezirkskirchenpflege beaufsichtigt die Kirchgemein- 2. Aufgaben
+§ 26. 1 Die Bezirkskirchenpflege beaufsichtigt die Kirchgemein- 2. Aufgaben
 den und ihre Organe hinsichtlich der Erfüllung ihrer kirchlichen Aufgaben sowie die Amtsführung der Pfarrer und ihrer Vertreter. Sie
 überwacht das kirchliche Leben im Bezirk.
-Sie entscheidet Rekurse gegen Beschlüsse kirchlicher Natur der
+2 Sie entscheidet Rekurse gegen Beschlüsse kirchlicher Natur der
 Kirchgemeinden und der Kirchenpflegen.
 § 27. Die Regelung der Organisation und der Aufgaben kirch- III. Bezirkslicher Bezirksversammlungen und der Pfarrkapitel bleibt der Kirchen- versammlungen
 und Pfarrkapitel
 ordnung8 überlassen.
 
 4. Abschnitt: Die Kirchensynode
-§ 28. Die Kirchensynode ist die Vertretung der gesamten Landes- I. Zusammenkirche. Sie besteht aus 180 von den Stimmberechtigten in den Synodal- setzung und
+§ 28. 1 Die Kirchensynode ist die Vertretung der gesamten Lan- I. Zusammendeskirche. Sie besteht aus 180 von den Stimmberechtigten in den setzung und
 Wahlart
-wahlkreisen gewählten Mitgliedern.
-Als Synodalwahlkreise gelten in der Regel die kirchlichen Bezirke
-sowie die französischen Kirchgemeinschaften als Ganzes. Volksreiche
-Bezirke können in mehrere Wahlkreise aufgeteilt werden.
-Die Aufteilung in Wahlkreise und die Verteilung der Mandate auf
+Synodalwahlkreisen gewählten Mitgliedern.
+2 Als Synodalwahlkreise gelten in der Regel die kirchlichen Bezirke sowie die französischen Kirchgemeinschaften als Ganzes. Volksreiche Bezirke können in mehrere Wahlkreise aufgeteilt werden.
+3 Die Aufteilung in Wahlkreise und die Verteilung der Mandate auf
 die einzelnen Wahlkreise erfolgen nach Anhören des Kirchenrates
 durch den Regierungsrat. Die Sitze werden auf die Wahlkreise im Ver-
 
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 7
 
@@ -313,18 +313,18 @@ Gesetz über die evangelisch-reformierte Landeskirche
 hältnis zur evangelisch-reformierten Wohnbevölkerung, wie sie durch
 das Statistische Amt zuletzt ermittelt worden ist, verteilt. Dem Wahlkreis der französischen Kirchgemeinschaften stehen mindestens zwei
 Sitze zu.27
-Die Mitglieder der Synode werden nach den Bestimmungen des
+4 Die Mitglieder der Synode werden nach den Bestimmungen des
 Gesetzes über die politischen Rechte4, 31 an der Urne gewählt.21
-Die Mehrheit der Mitglieder eines Wahlkreises darf nicht dem
+5 Die Mehrheit der Mitglieder eines Wahlkreises darf nicht dem
 Pfarrerstand angehören.
 II. Amtsdauer;
 Sitzungen
 
-§ 29. Die Synode konstituiert sich selbst. Ihre Amtsdauer fällt mit
-der des Kantonsrates zusammen.
-Ordentlicherweise hält die Synode jährlich zwei Sitzungen ab, die
+§ 29. 1 Die Synode konstituiert sich selbst. Ihre Amtsdauer fällt
+mit der des Kantonsrates zusammen.
+2 Ordentlicherweise hält die Synode jährlich zwei Sitzungen ab, die
 in der Regel im Frühling und im Herbst stattfinden.
-Ausserordentlicherweise wird die Synode einberufen:
+3 Ausserordentlicherweise wird die Synode einberufen:
 1. auf Verlangen des Kirchenrates;
 2. auf Begehren von mindestens einem Fünftel ihrer Mitglieder;
 3. auf Anordnung ihres Präsidenten.
@@ -332,7 +332,7 @@ Ausserordentlicherweise wird die Synode einberufen:
 III. Pflichten
 und Befugnisse
 
-§ 30. Die Synode hat namentlich folgende Pflichten und Befugnisse:
+§ 30. 1 Die Synode hat namentlich folgende Pflichten und Befugnisse:
 1. sie wacht über den Anliegen der Landeskirche und ihrer Glieder;
 2. sie erlässt die Kirchenordnung8, fasst für alle Kirchgemeinden verbindliche Beschlüsse und bestimmt ihre Bekanntgabe im kantonalen Amtsblatt;
 3. sie hat das Begutachtungs- und Antragsrecht für die zu erlassenden
@@ -345,35 +345,36 @@ kirchlichen Finanzausgleich10; sie setzt die Beiträge der Kirchgemeinden in Ste
 7. sie entscheidet über die Zugehörigkeit der Landeskirche zum
 Schweizerischen Evangelischen Kirchenbund und über die Beziehungen zu anderen Kirchen;
 8. sie wählt nach ihrer Erneuerungswahl auf Amtsdauer:
-a) die Mitglieder des Kirchenrates;
-b) die Mitglieder und Ersatzmitglieder der Rekurskommission;
-c) den Abgeordneten in die interkantonale Prüfungsbehörde und
-seinen Stellvertreter;
+a. die Mitglieder des Kirchenrates;
+b. die Mitglieder und Ersatzmitglieder der Rekurskommission;
+
 8
 
 Gesetz über die evangelisch-reformierte Landeskirche
 
 181.11
 
-d) die Vertreter für die Abgeordnetenversammlung des Schweizerischen Evangelischen Kirchenbundes.
-Die Kirchenordnung kann der Synode weitere in den Aufgabenkreis der Landeskirche fallende Obliegenheiten übertragen.
-§ 31. Die Synode gibt sich eine Geschäftsordnung11. Ihre Ver- IV. Geschäftsordnung
+c. den Abgeordneten in die interkantonale Prüfungsbehörde und
+seinen Stellvertreter;
+d. die Vertreter für die Abgeordnetenversammlung des Schweizerischen Evangelischen Kirchenbundes.
+2 Die Kirchenordnung kann der Synode weitere in den Aufgabenkreis der Landeskirche fallende Obliegenheiten übertragen.
+§ 31. 1 Die Synode gibt sich eine Geschäftsordnung11. Ihre Ver- IV. Geschäftsordnung
 handlungen sind in der Regel öffentlich.
-. . .24
+2 . . .24
 § 32.
 
 5. Abschnitt: Der Kirchenrat
-§ 33. Der Kirchenrat besteht aus sieben durch die Synode aus den I. Zusammenstimmberechtigten Gliedern der Landeskirche gewählten Mitgliedern. setzung
-Die Kirchenordnung8 bestimmt seine Konstituierung.
-Die Mitgliedschaft in einer Kirchenpflege, in einer Bezirkskirchenpflege und in der Synode sind mit der Mitgliedschaft im Kirchenrat
-unvereinbar.
-§ 34. Soweit dieses Gesetz oder die Kirchenordnung8 nichts ande- II. Pflichten
-res bestimmt, steht dem Kirchenrat die Vertretung der Landeskirche und Befugnisse
+§ 33. 1 Der Kirchenrat besteht aus sieben durch die Synode aus I. Zusammenden stimmberechtigten Gliedern der Landeskirche gewählten Mitglie- setzung
+dern. Die Kirchenordnung8 bestimmt seine Konstituierung.
+2 Die Mitgliedschaft in einer Kirchenpflege, in einer Bezirkskirchenpflege und in der Synode sind mit der Mitgliedschaft im
+Kirchenrat unvereinbar.
+§ 34. 1 Soweit dieses Gesetz oder die Kirchenordnung8 nichts an- II. Pflichten
+deres bestimmt, steht dem Kirchenrat die Vertretung der Landeskirche und Befugnisse
 nach aussen, insbesondere gegenüber den staatlichen Behörden, zu.
-Der Kirchenrat vollzieht die Beschlüsse der Synode und übt die
+2 Der Kirchenrat vollzieht die Beschlüsse der Synode und übt die
 Oberaufsicht über das kirchliche Leben der Bezirke und Gemeinden
 aus. Er erstattet jährlich einen Bericht über seine Tätigkeit.
-Insbesondere stehen dem Kirchenrat zu:
+3 Insbesondere stehen dem Kirchenrat zu:
 1. Prüfung und Ordination von Pfarramtskandidaten, soweit nicht
 interkantonale Vereinbarungen bestehen;
 2. Erteilung des Rechts zur Aushilfe im Pfarrdienst;
@@ -385,8 +386,7 @@ und Vikaren;
 6. Vorschlagsrecht für die Ernennung von Feldpredigern;
 7. Begutachtung der Berufung von Professoren an die Theologische
 Fakultät der Universität;
-
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 9
 
@@ -401,26 +401,26 @@ Landeskirche, soweit staatliche Leistungen beansprucht werden;
 11. Vernehmlassung zuhanden der staatlichen Behörden bei Grenzveränderungen und Änderungen im Bestand der Kirchgemeinden sowie bei der Bildung von Zweckverbänden;
 12. Letztinstanzliche Beurteilung von Rekursen gegen Beschlüsse
 der Bezirkskirchenpflegen.
-Die Kirchenordnung8 bestimmt im Rahmen des Gesetzes die nähere
-Umschreibung der Obliegenheiten des Kirchenrates. Dieser gibt sich
-eine Geschäftsordnung12 und bestellt sein Sekretariat.
+4 Die Kirchenordnung8 bestimmt im Rahmen des Gesetzes die
+nähere Umschreibung der Obliegenheiten des Kirchenrates. Dieser
+gibt sich eine Geschäftsordnung12 und bestellt sein Sekretariat.
 III. Stellung
 gegenüber
 den staatlichen
 Behörden
 
-§ 35. Aufträge des Regierungsrates und seiner Direktionen an
+§ 35. 1 Aufträge des Regierungsrates und seiner Direktionen an
 kirchliche Behörden und Beamte werden durch Vermittlung des
 Kirchenrates erteilt.
-Bei der Behandlung von Geschäften, welche die Landeskirche berühren, geben die staatlichen Behörden dem Kirchenrat Gelegenheit
-zur Stellungnahme.
+2 Bei der Behandlung von Geschäften, welche die Landeskirche
+berühren, geben die staatlichen Behörden dem Kirchenrat Gelegenheit zur Stellungnahme.
 
 IV. Massnahmen gegen
 Kirchgemeinden
 
-§ 36. Der Kirchenrat trifft nach fruchtlosen Bemühungen der Bezirkskirchenpflege die nötigen Massnahmen, wenn Kirchgemeinden
-trotz Verwarnung schwere Missstände dulden.
-Vorbehalten bleiben die Einstellung im Amt oder Abberufung der
+§ 36. 1 Der Kirchenrat trifft nach fruchtlosen Bemühungen der
+Bezirkskirchenpflege die nötigen Massnahmen, wenn Kirchgemeinden trotz Verwarnung schwere Missstände dulden.
+2 Vorbehalten bleiben die Einstellung im Amt oder Abberufung der
 mit kirchlichen Funktionen betrauten Personen durch den Kirchenrat
 gemäss §§ 47 ff.
 
@@ -428,12 +428,12 @@ gemäss §§ 47 ff.
 I. Zusammensetzung;
 Aufgaben
 
-§ 37. Die von der Synode gewählte Rekurskommission besteht
+§ 37. 1 Die von der Synode gewählte Rekurskommission besteht
 aus fünf Mitgliedern und drei Ersatzmitgliedern. Sie konstituiert sich
 selbst und amtet in der Besetzung von fünf Mitgliedern.
-Wählbar sind alle stimmberechtigten Glieder der Landeskirche,
+2 Wählbar sind alle stimmberechtigten Glieder der Landeskirche,
 mit Ausnahme der Mitglieder des Kirchenrates und der Bezirkskirchenpflegen.
-Die Rekurskommission beurteilt Rekurse gegen erstinstanzliche
+3 Die Rekurskommission beurteilt Rekurse gegen erstinstanzliche
 Entscheidungen des Kirchenrates, soweit diese nicht an das Verwaltungsgericht weitergezogen werden können.
 
 10
@@ -442,36 +442,38 @@ Gesetz über die evangelisch-reformierte Landeskirche
 
 181.11
 
-§ 38. Das kirchliche Rekursverfahren richtet sich nach den Be- II. Verfahren
-stimmungen des Verwaltungsrechtspflegegesetzes5.
-Ein Mitglied der Rekurskommission hat in Angelegenheiten der
+§ 38. 1 Das kirchliche Rekursverfahren richtet sich nach den II. Verfahren
+Bestimmungen des Verwaltungsrechtspflegegesetzes5.
+2 Ein Mitglied der Rekurskommission hat in Angelegenheiten der
 eigenen Kirchgemeinde in Ausstand zu treten.
-Die Rekurskommission erstattet der Synode jährlich Bericht über
+3 Die Rekurskommission erstattet der Synode jährlich Bericht über
 ihre Tätigkeit.
 
 7. Abschnitt: Die Pfarrer
-§ 39. Zur Führung des Pfarramtes berechtigt sind die nach den I. Wählbarkeit
+§ 39. 1 Zur Führung des Pfarramtes berechtigt sind die nach den I. Wählbarkeit
 Bestimmungen der Kirchenordnung8 ordinierten oder durch den
 Kirchenrat als wahlfähig bezeichneten Personen.
-Ausnahmsweise kann der Kirchenrat auch ausländische Staatsangehörige als wahlfähig bezeichnen.
+2 Ausnahmsweise kann der Kirchenrat auch ausländische Staatsangehörige als wahlfähig bezeichnen.
 § 40.20 Die Kirchenordnung8 bestimmt die Obliegenheiten der II. AmtsGemeindepfarrer und ihrer Vertreter sowie die besondern Aufgaben pflichten
 der nicht im Gemeindedienst stehenden Pfarrer. Vorbehalten bleibt
 die Gesetzgebung über das Schulwesen.
-§ 41. Ein Vikariat wird bei Militärdienst, Krankheit und Unfall III. Vikariate
+§ 41. 1 Ein Vikariat wird bei Militärdienst, Krankheit und Unfall III. Vikariate
 oder zur vorübergehenden Entlastung eines Pfarrers errichtet. Die
 Vikare werden vom Kirchenrat abgeordnet und vom Staat besoldet.
 Die Kirchgemeinde sorgt für die Bereitstellung eines geeigneten Audienzzimmers.
-Für die Besoldung des Pfarrers während seiner Beurlaubung sind
+2 Für die Besoldung des Pfarrers während seiner Beurlaubung sind
 die für die Beamten der Verwaltung geltenden Bestimmungen massgebend.
-Beurlaubungen aus anderen Gründen als Militärdienst, Krankheit
-oder Unfall können vom Kirchenrat nur nach Anhören der Kirchenpflege bewilligt werden. Über die Regelung der Besoldung (Übernahme der Kosten der Stellvertretung, teilweise oder völlige Sistierung
-der Besoldung) holt der Kirchenrat die Zustimmung des Regierungsrates ein.
+3 Beurlaubungen aus anderen Gründen als Militärdienst, Krankheit oder Unfall können vom Kirchenrat nur nach Anhören der
+Kirchenpflege bewilligt werden. Über die Regelung der Besoldung
+(Übernahme der Kosten der Stellvertretung, teilweise oder völlige
+Sistierung der Besoldung) holt der Kirchenrat die Zustimmung des
+Regierungsrates ein.
 § 42.20 Der Kirchenrat ordnet an eine freie Pfarrstelle bis zu ihrer IV. VerBesetzung oder Wiederbesetzung einen Verweser ab. Eine Verweserei wesereien
 soll in der Regel längstens zwei Jahre dauern.
 § 43. Der Kirchenrat ist ermächtigt, Theologen, die nach der V. Lernvikariate
 Ordination noch keine Anstellung haben, im Einvernehmen mit den
 Kirchenpflegen Pfarrern zur weiteren Einführung ins Pfarramt zuzuweisen. Ein Lernvikariat soll in der Regel längstens ein Jahr dauern.
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 11
 
@@ -492,9 +494,10 @@ Pfarrämter
 für besondere
 Dienste
 
-§ 45. Die Pfarrer an den kantonalen Kranken-, Pflege- und Strafanstalten sowie die Seelsorger an den Bezirksgefängnissen werden
-vom Regierungsrat nach Anhören des Kirchenrates gewählt. Der Regierungsrat setzt die Besoldungen fest.
-Pfarrämter für besondere Dienste der Landeskirche können auf
+§ 45. 1 Die Pfarrer an den kantonalen Kranken-, Pflege- und
+Strafanstalten sowie die Seelsorger an den Bezirksgefängnissen werden vom Regierungsrat nach Anhören des Kirchenrates gewählt. Der
+Regierungsrat setzt die Besoldungen fest.
+2 Pfarrämter für besondere Dienste der Landeskirche können auf
 Antrag der Synode durch den Regierungsrat geschaffen werden.
 
 VIII. Vorzeitige
@@ -509,8 +512,8 @@ im Amt
 
 § 47. Der Kirchenrat kann Pfarrer und andere mit kirchlichen
 Funktionen betraute Personen (Mitglieder von Bezirks- und Gemeindekirchenpflegen, Angestellte von Kirchgemeinden), die
-a) ihre kirchlichen Obliegenheiten auch nach Ermahnung schwer vernachlässigen oder
-b) in Strafuntersuchung gezogen sind,
+a. ihre kirchlichen Obliegenheiten auch nach Ermahnung schwer vernachlässigen oder
+b. in Strafuntersuchung gezogen sind,
 vorübergehend, jedoch längstens bis zum Ablauf der Amtsdauer, in
 ihren dienstlichen Verrichtungen einstellen. Über die Regelung der
 Besoldung während der Amtseinstellung (Übernahme der Kosten der
@@ -541,40 +544,38 @@ Gesetz über die evangelisch-reformierte Landeskirche
 
 181.11
 
-§ 50. Die Pfarrer sind verpflichtet, auf das der Vollendung des XII. Rücktritt
+§ 50. 1 Die Pfarrer sind verpflichtet, auf das der Vollendung des XII. Rücktritt
 65. Altersjahres folgende Frühjahr vom Amt zurückzutreten. Bei
 Pfarrermangel kann ein Pfarrer mit Zustimmung der Kirchenpflege
 und des Kirchenrates sein Amt bis zur Vollendung des 70. Altersjahres
 bekleiden.
-Beim Tod eines im Amt stehenden Pfarrers wird die Barbesoldung
-noch für den laufenden und den folgenden Monat ausgerichtet. Die
-Familie des verstorbenen Pfarrers ist berechtigt, die Amtswohnung
-während eines halben Jahres weiterzubenützen.
-§ 51.20 Die Besoldungen der Pfarrer gemäss §§ 18 und 19, der XIII. Besoldung
+2 Beim Tod eines im Amt stehenden Pfarrers wird die Barbesoldung noch für den laufenden und den folgenden Monat ausgerichtet.
+Die Familie des verstorbenen Pfarrers ist berechtigt, die Amtswohnung während eines halben Jahres weiterzubenützen.
+§ 51.20 1 Die Besoldungen der Pfarrer gemäss §§ 18 und 19, der XIII. Besoldung
 Verweser sowie die Entschädigungen der Vikare, Lernvikare und
 Hilfsprediger werden nach Anhören des Kirchenrates durch Verordnung des Regierungsrates17 festgesetzt. Die Verordnung regelt auch
 die Ferien.
-Der Kirchenrat ist berechtigt, Pfarrern kleiner Kirchgemeinden
+2 Der Kirchenrat ist berechtigt, Pfarrern kleiner Kirchgemeinden
 ohne Gewährung von Besoldungszulagen zusätzliche Funktionen im
 Dienst der Landeskirche zu übertragen.
-Die Pfarrer gehören der kantonalen Beamtenversicherungskasse
-an. Über Ausnahmen entscheidet der Regierungsrat.
-§ 52.20 Die Pfarrer sind verpflichtet, in ihrer Kirchgemeinde zu XIV. Amtswohnen. Eine geeignete Amtswohnung ist ihnen unentgeltlich zur Ver- wohnung
+3 Die Pfarrer gehören der Vorsorgeeinrichtung für das Staatsperso32
+nal an. Über Ausnahmen entscheidet der Regierungsrat.
+§ 52.20 1 Die Pfarrer sind verpflichtet, in ihrer Kirchgemeinde zu XIV. Amtswohnen. Eine geeignete Amtswohnung ist ihnen unentgeltlich zur Ver- wohnung
 fügung zu stellen. Wo kein Pfarrhaus vorhanden ist, sorgt die Kirch- 1. Wohnsitz
 gemeinde für eine Amtswohnung oder richtet eine angemessene Entschädigung für die Mietkosten aus.
-Die Bezirkskirchenpflege entscheidet, ob die angebotene Amtswohnung oder die Entschädigung für die Mietkosten den Anforderungen genüge.
-Hinsichtlich der Amtswohnungen von Pfarrern, die in mehr als
+2 Die Bezirkskirchenpflege entscheidet, ob die angebotene Amtswohnung oder die Entschädigung für die Mietkosten den Anforderungen genüge.
+3 Hinsichtlich der Amtswohnungen von Pfarrern, die in mehr als
 einer Kirchgemeinde pfarramtliche Tätigkeiten ausüben oder eine
 zeitlich befristete Pfarrstelle innehaben, bestimmt der Kirchenrat das
 Erforderliche.20
-§ 53. Die Amtswohnungen sind von ihren Benützern sorgfältig zu 2. Verwaltung
-verwalten und instand zu halten. Kleinere Ausbesserungen sind von und Unterhalt
+§ 53. 1 Die Amtswohnungen sind von ihren Benützern sorgfältig 2. Verwaltung
+zu verwalten und instand zu halten. Kleinere Ausbesserungen sind von und Unterhalt
 ihnen auf eigene Kosten zu besorgen; Kosten für grössere Reparaturen
 und für den Gebäudeunterhalt trägt der Eigentümer.
-Der Regierungsrat erlässt nach Anhören des Kirchenrates eine
+2 Der Regierungsrat erlässt nach Anhören des Kirchenrates eine
 Verordnung über die Amtswohnungen der Pfarrer19.
 
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 13
 
@@ -587,19 +588,20 @@ I. Aufhebung
 bisherigen
 Rechts
 
-§ 54. Durch dieses Gesetz werden alle ihm widersprechenden
+§ 54. 1 Durch dieses Gesetz werden alle ihm widersprechenden
 Vorschriften früherer Gesetze aufgehoben, insbesondere das Gesetz
 betreffend die Organisation der evangelischen Landeskirche des Kantons Zürich vom 26. Oktober 1902 mit den seitherigen Abänderungen.
-Die Fortführung des Konkordates13 betreffend gegenseitige Zulassung evangelisch-reformierter Pfarrer in den Kirchendienst vom
+2 Die Fortführung des Konkordates13 betreffend gegenseitige Zulassung evangelisch-reformierter Pfarrer in den Kirchendienst vom
 22. Februar 1923 bleibt nach dem Inkrafttreten dieses Gesetzes der
 Landeskirche überlassen.
 
 II. Übergangsbestimmungen
 
-§ 55. Bis zum Erlass der neuen Kirchenordnung8, die der Urnenabstimmung durch die Stimmberechtigten der Landeskirche unterliegt, findet die bisherige Kirchenordnung Anwendung, soweit sie den
+§ 55. 1 Bis zum Erlass der neuen Kirchenordnung8, die der Urnenabstimmung durch die Stimmberechtigten der Landeskirche unterliegt, findet die bisherige Kirchenordnung Anwendung, soweit sie den
 Bestimmungen dieses Gesetzes nicht widerspricht.
-Der Kirchenrat legt der Synode spätestens ein Jahr nach dem Inkrafttreten dieses Gesetzes den Entwurf zu einer neuen Kirchenordnung vor.
-Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden
+2 Der Kirchenrat legt der Synode spätestens ein Jahr nach dem
+Inkrafttreten dieses Gesetzes den Entwurf zu einer neuen Kirchenordnung vor.
+3 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden
 kirchlichen Behörden beenden die begonnene Amtsdauer. Die Bezirkskirchenpflegen im Gebiete des staatlichen Bezirks Zürich sind
 jedoch sofort neu zu wählen. Die drei neugewählten Bezirkskirchenpflegen treten in den ordentlichen Turnus der Gesamterneuerung der
 Bezirkskirchenpflegen ein.
@@ -685,7 +687,7 @@ Bonstetten
 Hausen a. A.
 Hedingen
 
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 15
 
@@ -859,7 +861,7 @@ Dällikon
 Dielsdorf
 Niederhasli-Niederglatt
 
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 17
 
@@ -882,23 +884,24 @@ evangelisch-reformierten Landeskirche in den staatlichen Bezirken Hinwil, Pfäff
 1
 
 OS 41, 460 und GS I, 595.
-101.
-3 131.1.
-4 161.
-5 175.2.
-6 177.10.
-7 181.111 und 181.112.
-8 181.12.
-9 181.13.
-10 181.14.
-11 181.21.
-12 181.22.
-13 181.41.
-14 181.42.
-15 181.421.
-16 181.422.
-17 181.45.
-18 181.61.
+LS 101.
+3 LS 131.1.
+4 LS 161.
+5 LS 175.2.
+6 LS 177.10.
+7 LS 181.111 und LS 181.112.
+8 LS 181.12.
+9 LS 181.13.
+10 LS 181.14.
+11 LS 181.21.
+12 LS 181.22.
+13 LS 181.41.
+14 LS 181.42.
+15 LS 181.421.
+16 LS 181.422.
+17 LS 181.45.
+18 LS 181.61.
+19 LS 181.62.
 2
 
 18
@@ -907,9 +910,8 @@ Gesetz über die evangelisch-reformierte Landeskirche
 
 181.11
 
-19
+20
 
-181.62.
 Fassung gemäss G vom 8. Juni 1980 (OS 47, 529). In Kraft seit 1. Januar 1981
 (OS 47, 538).
 21 Fassung gemäss Wahlgesetz vom 4. September 1983, § 136 (OS 48, 785). In
@@ -931,8 +933,10 @@ Kraft seit 1. Januar 1985 (OS 49, 140).
 1999 (OS 55, 62).
 31 Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003
 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-20
+32 Fassung gemäss G über die Verselbstständigung der Versicherungskasse für
+das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft
+seit 1. Mai 2007 (OS 62, 152).
 
-1. 1. 05 - 47
+1. 7. 07 - 57
 
 19
