@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/746"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20070401-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Gebrauchsgegenständeverordnung
 817.02
 
 (LGV)
-vom 23. November 2005 (Stand am 1. April 2007)
+vom 23. November 2005 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz vom 9. Oktober 19921 (LMG),
@@ -2077,21 +2077,46 @@ Ein-, Durch- und Ausfuhr von Lebensmitteln und
 Gebrauchsgegenständen
 Art. 67
 
-Zollabfertigung
+Zollveranlagung41
 
 1 Lebensmittel, Gebrauchsgegenstände, Rohstoffe, Zwischenprodukte und Halbfab-
 
 rikate, Ausgangsprodukte und Stoffe, die zur Lebensmittelproduktion bestimmt sind,
 müssen bei der Ein-, Durch- und Ausfuhr bei den Zollbehörden angemeldet werden.
 Vorbehalten bleiben besondere Bestimmungen in völkerrechtlichen Verträgen.
-2 Die Einfuhr in ein Zolllager gilt als Durchfuhr.
-3 Die Zollämter nehmen die notwendigen Kontrollen vor. Vorbehalten bleibt die
+2 Die Einlagerung in ein offenes Zolllager, in ein Lager für Massengüter oder in ein
 
-Zuständigkeit nach der Verordnung vom 20. April 198841 über die Ein-, Durch- und
-Ausfuhr von Tieren und Tierprodukten.
-4 Die Zollämter können für ihre Tätigkeit die kantonalen Vollzugsbehörden beizie-
+Zollfreilager gilt als Einfuhr.42
+3 Die Zollstellen nehmen die notwendigen Kontrollen vor. Vorbehalten bleibt die
 
-hen.
+Zuständigkeit nach der Verordnung vom 20. April 198843 über die Ein-, Durch- und
+Ausfuhr von Tieren und Tierprodukten.44
+4 Die Zollstellen können für ihre Tätigkeit die kantonalen Vollzugsbehörden beizie-
+
+hen.45
+
+41
+42
+43
+44
+45
+
+28
+
+Fassung gemäss Anhang 4 Ziff. 47 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 47 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+SR 916.443.11
+Fassung gemäss Anhang 4 Ziff. 47 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 47 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+
+817.02
+
+Verordnung
+
 Art. 68
 
 Konformitätsbescheinigungen, Gesundheits- und
@@ -2101,22 +2126,11 @@ Genusstauglichkeitszeugnis
 
 dürfen, wenn die zuständige Behörde des Ausfuhrlandes oder eine akkreditierte Stelle
 die Übereinstimmung des Lebensmittels mit der schweizerischen Lebensmittelgesetzgebung bescheinigt.
+2 Sendungen von Lebensmitteln, die von Tieren der Rinder-, Schaf- und Ziegengat-
 
-41
-
-28
-
-SR 916.443.11
-
-817.02
-
-Verordnung
-
-2 Einfuhrsendungen
-
-von Lebensmitteln, die von Tieren der Rinder-, Schaf- und
-Ziegengattung gewonnen wurden, müssen von einem Gesundheits- und Genusstauglichkeitszeugnis einer Behörde oder einer akkreditierten Stelle begleitet sein. Dieses
-Zeugnis muss enthalten:
+tung gewonnen wurden, müssen bei der Einfuhr von einem Gesundheits- und
+Genusstauglichkeitszeugnis einer Behörde oder einer akkreditierten Stelle begleitet
+sein. Dieses Zeugnis muss enthalten:
 a.
 
 Angaben zur Identifizierung des Lebensmittels;
@@ -2137,29 +2151,51 @@ e.
 
 eine Bestätigung, dass das Fleisch oder Fleischerzeugnis kein spezifiziertes
 Risikomaterial nach den Artikeln 179d Absatz 1 und 180c Absatz 1 der
-Tierseuchenverordnung vom 27. Juni 199542 enthält.
+Tierseuchenverordnung vom 27. Juni 199546 enthält.47
 
-3 Einfuhrsendungen, für welche die geforderten Dokumente nicht vorgelegt werden
+3 Sendungen, für welche die geforderten Dokumente bei der Einfuhr nicht vorgelegt
 
-können, werden zurückgewiesen.
-4 Das Bundesamt für Veterinärwesen kann Einfuhrsendungen nach Absatz 2 vom
+werden können, werden zurückgewiesen.48
+4 Das Bundesamt für Veterinärwesen kann Sendungen nach Absatz 2 bei der Einfuhr
 
-Erfordernis eines Gesundheits- und Genusstauglichkeitszeugnisses ausnehmen, wenn
-sie aus Ländern stammen, aus denen Lebensmittel von Tieren der Rinder-, Schaf- und
-Ziegengattung bedenkenlos eingeführt werden können. Es veröffentlicht im Internet
-eine Liste dieser Länder und aktualisiert sie regelmässig.
+vom Erfordernis eines Gesundheits- und Genusstauglichkeitszeugnisses ausnehmen,
+wenn sie aus Ländern stammen, aus denen Lebensmittel von Tieren der Rinder-,
+Schaf- und Ziegengattung bedenkenlos eingeführt werden können. Es veröffentlicht
+im Internet eine Liste dieser Länder und aktualisiert sie regelmässig.49
 Art. 69
 
 Ausfuhr von Lebensmitteln und Gebrauchsgegenständen
 
 1 Lebensmittel und Gebrauchsgegenstände, welche den Anforderungen von Arti-
 
-kel 13 beziehungsweise 14 LMG nicht entsprechen, dürfen nicht ausgeführt werden.43
+kel 13 beziehungsweise 14 LMG nicht entsprechen, dürfen nicht ausgeführt werden.50
 2 Für die Ausfuhr bestimmte Lebensmittel und Gebrauchsgegenstände dürfen von den
 
 Vorschriften der schweizerischen Lebensmittelgesetzgebung abweichen, sofern die
 Vorschriften des Bestimmungslandes dies verlangen oder zulassen; vorbehalten
 bleibt Absatz 3. Solche Waren sind deutlich als für die Ausfuhr bestimmt zu kennzeichnen.
+46
+47
+48
+49
+50
+
+SR 916.401
+Fassung gemäss Anhang 4 Ziff. 47 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 47 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 47 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4909).
+
+29
+
+817.02
+
+Lebensmittel- und Gebrauchsgegenstände
+
 3 Erzeugnisse, die mit einer nach schweizerischem Recht geschützten geografischen
 
 Herkunftsangabe ausgeführt werden, müssen den schweizerischen Vorschriften über
@@ -2170,10 +2206,6 @@ die Lebensmittel und Gebrauchsgegenstände herstellen, verarbeiten,
 behandeln, lagern oder transportieren, die für die Ausfuhr bestimmt sind und die die
 Vorschriften der schweizerischen Lebensmittelgesetzgebung nicht erfüllen, haben der
 zuständigen kantonalen Vollzugsbehörde zu melden:
-
-42
-43
-
 a.
 
 die Art und die Menge der zur Ausfuhr bestimmten Waren;
@@ -2183,26 +2215,17 @@ b.
 inwiefern die betreffenden Waren von der schweizerischen Gesetzgebung
 abweichen.
 
-SR 916.401
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4909).
-
-29
-
-817.02
-
-Lebensmittel- und Gebrauchsgegenstände
-
 5 Das BAG kann einen Betrieb amtlich als Ausfuhrbetrieb anerkennen, wenn dies das
 Bestimmungsland für eine Einfuhr verlangt. Der Betrieb hat seinem Gesuch die
 gesetzlichen Vorschriften des Bestimmungslandes beizulegen.
 6 Die zuständige kantonale Vollzugsbehörde überwacht die Ausfuhrbetriebe.
 
-Art. 70
+Art. 7051
 
 Departementsverordnungen
 
-Das EDI regelt die Form der Kontrolltätigkeiten, die Massnahmen bei Beanstandungen sowie die weiteren Einzelheiten des Ein-, Durch- und Ausfuhrverfahrens.
+Das EDI regelt die Form der Kontrolltätigkeiten, die Massnahmen bei Beanstandungen sowie die weiteren Einzelheiten bei Veranlagungen zur Einfuhr, Durchfuhr
+und Ausfuhr.
 
 7. Kapitel: Gebühren
 1. Abschnitt: Gebühren der Bundesbehörden
@@ -2222,7 +2245,21 @@ und Gemeinden müssen keine Gebühren bezahlen, wenn sie Dienstleistungen für s
 selbst in Anspruch nehmen.
 4 Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die
 
-Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200444.
+Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200452.
+
+51
+52
+
+30
+
+Fassung gemäss Anhang 4 Ziff. 47 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+SR 172.041.1
+
+817.02
+
+Verordnung
+
 Art. 72
 
 Gebührenbemessung
@@ -2242,26 +2279,15 @@ nicht in Rechnung gestellt.
 
 Arbeitszeit verrichtet werden, können Zuschläge bis zu 50 Prozent der ordentlichen
 Gebühr erhoben werden.
-
-44
-
-30
-
-SR 172.041.1
-
-817.02
-
-Verordnung
-
 Art. 73
 
 Auslagen
 
 Als Auslagen gelten die Kosten, die für die einzelnen Kontrollen oder Dienstleistungen zusätzlich anfallen; über die Kosten nach Artikel 6 Absatz 2 der Allgemeinen
-Gebührenverordnung vom 8. September 200445 hinaus sind dies namentlich:
+Gebührenverordnung vom 8. September 200453 hinaus sind dies namentlich:
 a.
 
-Honorare für Kommissionsmitglieder nach der Verordnung vom 12. Dezember 199646 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
+Honorare für Kommissionsmitglieder nach der Verordnung vom 12. Dezember 199654 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
 
 b.
 
@@ -2296,18 +2322,8 @@ für Probenuntersuchungen: höchstens 6000 Franken pro Probe.
 2 Bei der Festsetzung der einzelnen Gebühren ist dem Aufwand an Zeit, eingesetzten
 
 Apparaten und Material Rechnung zu tragen.
-3 Für
-
-besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen
-durchgeführt werden und die mit einem Aufwand verbunden sind, der über die
-übliche Kontrolltätigkeit hinausgeht, werden die Gebühren nach dem Grundsatz von
-Absatz 2 bemessen.
-
-4 Der Stundenansatz bestimmt sich nach kantonalem Recht.
-5 Auslagen können gesondert verrechnet werden.
-
-45
-46
+53
+54
 
 SR 172.041.1
 SR 172.311
@@ -2317,6 +2333,16 @@ SR 172.311
 817.02
 
 Lebensmittel- und Gebrauchsgegenstände
+
+3 Für
+
+besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen
+durchgeführt werden und die mit einem Aufwand verbunden sind, der über die
+übliche Kontrolltätigkeit hinausgeht, werden die Gebühren nach dem Grundsatz von
+Absatz 2 bemessen.
+
+4 Der Stundenansatz bestimmt sich nach kantonalem Recht.
+5 Auslagen können gesondert verrechnet werden.
 
 8. Kapitel:
 Übertragung der Rechtsetzungskompetenz und Entscheidverfahren
@@ -2373,6 +2399,10 @@ d.
 gemeldete Betriebe und Betriebsbewilligungen sowie die Tätigkeiten der
 gemeldeten oder bewilligten Betriebe (Art. 12 und 13);
 
+817.02
+
+Verordnung
+
 e.
 
 bewilligte technologische Verfahren (Art. 20);
@@ -2397,10 +2427,6 @@ j.
 
 akkreditierte Laboratorien und Inspektorate (Art. 62);
 
-817.02
-
-Verordnung
-
 k.
 
 Ausbildungen, Prüfungen und Weiterbildungen von Personen, die mit dem
@@ -2424,7 +2450,7 @@ Antworten auf Anfragen über die Auslegung der Lebensmittelgesetzgebung.
 Bundesamt für Veterinärwesen, dem Bundesamt für Landwirtschaft, Swissmedic und
 der Zollverwaltung zur Verfügung gestellt. Diese Stellen können sich ihre Daten
 gegenseitig im Abrufverfahren zugänglich machen.
-4 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199247 über
+4 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199255 über
 den Datenschutz.
 
 10. Kapitel: Schlussbestimmungen
@@ -2447,17 +2473,9 @@ Artikel 49–55 umsetzt. Vorbehalten bleibt Absatz 2.
 
 Kuhmilchprodukte herstellen, verarbeiten, behandeln, lagern oder abgeben, müssen
 das Bewilligungsgesuch bis 30. Juni 2006 einreichen. Verfügen solche Betriebe am
-1. Januar 2006 bereits über eine Betriebszulassung nach Artikel 5 der Milchqualitätsverordnung vom 7. Dezember 1998 48 , so überprüft die zuständige kantonale
-Vollzugsbehörde diese bis zum 30. Juni 2006 von Amtes wegen. Sie kann Anpassungen und zusätzliche Nachweise verlangen.
-3 Die kantonale Vollzugsbehörde prüft das Bewilligungsgesuch nach Absatz 1 oder 2
-
-unmittelbar nach dessen Eingang auf Vollständigkeit und formale Richtigkeit. Ist das
-Gesuch nicht offensichtlich abzulehnen, so teilt die kantonale Vollzugsbehörde dem
-Betrieb unverzüglich eine Bewilligungsnummer zu. Ein Betrieb, der eine solche
-Bewilligungsnummer erhalten hat, darf seine Tätigkeit über die Frist nach Absatz 1
-beziehungsweise 2 hinaus bis zum definitiven Entscheid über das Gesuch fortsetzen.
-47
-48
+1. Januar 2006 bereits über eine Betriebszulassung nach Artikel 5 der Milchqualitätsverordnung vom 7. Dezember 1998 56 , so überprüft die zuständige kantonale
+55
+56
 
 SR 235.1
 [AS 1999 1157, 2002 1409. AS 2005 5567 Art. 17]
@@ -2468,6 +2486,14 @@ SR 235.1
 
 Lebensmittel- und Gebrauchsgegenstände
 
+Vollzugsbehörde diese bis zum 30. Juni 2006 von Amtes wegen. Sie kann Anpassungen und zusätzliche Nachweise verlangen.
+3 Die kantonale Vollzugsbehörde prüft das Bewilligungsgesuch nach Absatz 1 oder 2
+
+unmittelbar nach dessen Eingang auf Vollständigkeit und formale Richtigkeit. Ist das
+Gesuch nicht offensichtlich abzulehnen, so teilt die kantonale Vollzugsbehörde dem
+Betrieb unverzüglich eine Bewilligungsnummer zu. Ein Betrieb, der eine solche
+Bewilligungsnummer erhalten hat, darf seine Tätigkeit über die Frist nach Absatz 1
+beziehungsweise 2 hinaus bis zum definitiven Entscheid über das Gesuch fortsetzen.
 4 Die Vollzugsbehörde führt, bevor sie die definitive Bewilligung erteilt, sobald als
 
 möglich eine Inspektion an Ort und Stelle durch. Werden dabei Mängel festgestellt,
@@ -2479,7 +2505,7 @@ dem 1. Januar 2006 aufgenommen haben, müssen ihre Tätigkeit der zuständigen
 kantonalen Vollzugsbehörde bis zum 30. Juni 2006 melden.
 6 Gegen Einspracheentscheide der Zollämter kann bis zum Inkrafttreten des Ver-
 
-waltungsgerichtsgesetzes vom 17. Juni 2005 49 beim BAG Beschwerde erhoben
+waltungsgerichtsgesetzes vom 17. Juni 2005 57 beim BAG Beschwerde erhoben
 werden. Die Beschwerdefrist richtet sich nach Artikel 55 Absatz 2 LMG.
 7 Ungeachtet der Vorschriften dieser sowie der sich darauf stützenden Verordnungen
 
@@ -2513,7 +2539,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-49
+57
 
 34
 
@@ -2556,11 +2582,11 @@ Franken
 1.8
 1.9
 
-50
-51
-52
-53
-54
+58
+59
+60
+61
+62
 
 Lebensmittel
 Lebensmittel nach Artikel 5 Absatz 1
@@ -2568,19 +2594,19 @@ Beurteilung, Festlegung der Sachbezeichnung und Zulassung
 Markttests nach Artikel 7
 Behandlung von Lebensmitteln nach Artikel 20
 Bewilligung neuer Zusätze nach Artikel 20 Absatz 10 der
-Verordnung des EDI vom 23. November 200550 über Speziallebensmittel
+Verordnung des EDI vom 23. November 200558 über Speziallebensmittel
 Prüfung der Zusammensetzung, Bewilligung zum Inverkehrbringen sowie Beurteilung und Bewilligung der Anpreisung
 Bewilligung nach Artikel 22 Absatz 1
 Bewilligungen nach Artikel 6 Absatz 5 der Verordnung
-des EDI vom 23. November 200551 über Trink-, Quell- und
+des EDI vom 23. November 200559 über Trink-, Quell- und
 Mineralwasser
 Bewilligungen nach Artikel 7 der Verordnung des EDI vom
-23. November 200552 über den Zusatz essentieller oder
+23. November 200560 über den Zusatz essentieller oder
 physiologisch nützlicher Stoffe zu Lebensmitteln
 Bewilligungen nach Artikel 3 Absatz 2 der Verordnung
-des EDI vom 23. November 200553 über Speisepilze und Hefe
+des EDI vom 23. November 200561 über Speisepilze und Hefe
 Bewilligungen nach Artikel 5 Absatz 2 der Verordnung des
-EDI vom 23. November 200554 über alkoholische Getränke
+EDI vom 23. November 200562 über alkoholische Getränke
 
 200–3500
 200–2500
@@ -2632,18 +2658,18 @@ Gebrauchsgegenstände
 Versuchsbewilligung nach Artikel 32 Absatz 1
 Bewilligung von Stoffen oder Erzeugnissen nach den
 Artikeln 8 Absatz 1, 10 Absatz 1, 17 Absatz 1 und 21 Absatz 3
-der Verordnung des EDI vom 23. November 200555 über
+der Verordnung des EDI vom 23. November 200563 über
 Bedarfsgegenstände
 Bewilligung eines Treibmittels für Druckgaspackungen
 Bewilligung von Spielzeug, das Stoffe oder Zubereitungen
 in Mengen enthält, welche für Kinder gesundheitlich nicht
 unbedenklich sind
 Bewilligung von Stoffen nach Artikel 2 Absatz 6 der
-Verordnung des EDI vom 23. November 200556 über
+Verordnung des EDI vom 23. November 200564 über
 kosmetische Mittel
 Tabak und Tabakersatzstoffe
 Bewilligung für Erzeugnisse nach Artikel 3 Absatz 1
-der Tabakverordnung vom 27. Oktober 200457
+der Tabakverordnung vom 27. Oktober 200465
 
 200–6000
 300–3500
@@ -2662,9 +2688,9 @@ Franken
 
 2
 
-55
-56
-57
+63
+64
+65
 
 36
 
@@ -2702,59 +2728,59 @@ I
 Es werden aufgehoben:
 1.
 
-Lebensmittelverordnung vom 1. März 199558;
+Lebensmittelverordnung vom 1. März 199566;
 
 2.
 
-Bundesratsbeschluss vom 6. Juli 1937 59 betreffend das Schweizerische
+Bundesratsbeschluss vom 6. Juli 1937 67 betreffend das Schweizerische
 Lebensmittelbuch;
 
 3.
 
-Bundesratsbeschluss vom 14. Dezember 196460 betreffend das Schweizerische Lebensmittelbuch;
+Bundesratsbeschluss vom 14. Dezember 196468 betreffend das Schweizerische Lebensmittelbuch;
 
 4.
 
-Bundesratsbeschluss vom 29. September 194461 betreffend Ernennung einer
+Bundesratsbeschluss vom 29. September 194469 betreffend Ernennung einer
 Lebensmittelbuch-Kommission;
 
 5.
 
-Verordnung vom 1. März 199562 über Gebrauchsgegenstände;
+Verordnung vom 1. März 199570 über Gebrauchsgegenstände;
 
 6.
 
-Verordnung vom 1. März 199563 über die Einfuhr, Durchfuhr und Ausfuhr
+Verordnung vom 1. März 199571 über die Einfuhr, Durchfuhr und Ausfuhr
 von Lebensmitteln und Gebrauchsgegenständen;
 
 7.
 
-Verordnung vom 1. März 199564 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure;
+Verordnung vom 1. März 199572 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure;
 
 8.
 
-Verordnung vom 1. März 199565 über die Gebühren für die Lebensmittelkontrolle;
+Verordnung vom 1. März 199573 über die Gebühren für die Lebensmittelkontrolle;
 
 9.
 
-Verordnung vom 17. April 1991 66 über das eidgenössische Lebensmittelchemikerdiplom;
+Verordnung vom 17. April 1991 74 über das eidgenössische Lebensmittelchemikerdiplom;
 
-10. Verordnung vom 17. April 1991 67 über das eidgenössische Lebensmittelinspektordiplom;
-11. Verordnung vom 4. Juni 198468 über die Probenerhebung von Lebensmitteln
+10. Verordnung vom 17. April 1991 75 über das eidgenössische Lebensmittelinspektordiplom;
+11. Verordnung vom 4. Juni 198476 über die Probenerhebung von Lebensmitteln
 und Gebrauchsgegenständen.
 
-58
-
-59
-60
-61
-62
-63
-64
-65
 66
+
 67
 68
+69
+70
+71
+72
+73
+74
+75
+76
 
 [AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108,
 1999 303 Ziff. I 8 1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1,
@@ -2779,7 +2805,7 @@ Lebensmittel- und Gebrauchsgegenstände
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Tierarzneimittelverordnung vom 18. August 200469:
+1. Tierarzneimittelverordnung vom 18. August 200477:
 Art. 3 Abs. 1 Bst. a
 ...
 Art. 8 Abs. 3 erster Satz
@@ -2799,7 +2825,7 @@ Art. 26 Bst. c
 Art. 39 Abs. 1 und 3
 Aufgehoben
 
-69
+77
 
 38
 
@@ -2812,7 +2838,7 @@ Verordnung
 Anhang 4
 ...
 
-2. Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200570
+2. Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200578
 Anhang 1.3 Ziff. 2 Bst. b
 ...
 Anhang 1.7 Ziff. 3.1 Abs. 1 Bst. c
@@ -2824,7 +2850,7 @@ Anhang 1.10 Ziff. 3 Abs. 2
 Anhang 1.13 Ziff. 3 Abs. 2
 ...
 
-3. Die Tabakverordnung vom 27. Oktober 200471
+3. Die Tabakverordnung vom 27. Oktober 200479
 Art. 1
 ...
 Art. 6 Abs. 1 Bst. a Ziff. 1 und 4
@@ -2832,8 +2858,8 @@ Art. 6 Abs. 1 Bst. a Ziff. 1 und 4
 Art. 11 Bst. a
 ...
 
-70
-71
+78
+79
 
 SR 814.81. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 817.06. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
