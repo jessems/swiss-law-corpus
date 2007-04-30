@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Verordnung vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"
 short: "LBV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über landwirtschaftliche Begriffe und die Anerkennung
 von Betriebsformen
 (Landwirtschaftliche Begriffsverordnung, LBV)
-vom 7. Dezember 1998 (Stand am 5. Dezember 2006)
+vom 7. Dezember 1998 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftgesetzes vom 29. April 19981
@@ -652,14 +652,15 @@ Landwirtschaftliche Begriffsverordnung
 
 b.
 
-Art. 17
-
 910.91
 
 für Flächen nach Absatz 1 Buchstaben e und f ein schriftlicher Pachtvertrag
 gemäss den massgebenden Bestimmungen des LPG26 abgeschlossen ist und
 die vom Bewirtschafter oder von der Bewirtschafterin zusammenhängend
 bewirtschaftete Fläche mindestens 25 Aren misst.27
+
+Art. 1728
+
 Flächen im Ausland
 
 1 Im
@@ -668,8 +669,8 @@ Ausland gelegene Flächen gelten als landwirtschaftliche Nutzfläche eines
 Betriebes, wenn:
 a.
 
-sie in der ausländischen Wirtschaftszone nach Artikel 28 des Zollgesetzes
-vom 1. Oktober 192528 liegen;
+sie in der ausländischen Grenzzone nach Artikel 43 des Zollgesetzes vom
+18. März 200529 liegen;
 
 b.
 
@@ -678,15 +679,15 @@ Produkte erfüllt sind; und
 
 c.
 
-das Betriebszentrum in der schweizerischen Wirtschaftszone liegt.
+das Betriebszentrum in der schweizerischen Grenzzone liegt.
 
 2 Als angestammte Flächen gelten Flächen, die mindestens seit dem 1. Mai 1984
 
-ununterbrochen von einem in der schweizerischen Wirtschaftszone wohnenden Produzenten bewirtschaftet werden.
+ununterbrochen von einem in der schweizerischen Grenzzone wohnenden Produzenten bewirtschaftet werden.
 3 Bei Abtretung einer angestammten Fläche kann diese durch eine gleich grosse,
 
 bisher nicht angestammt gewesene Fläche ersetzt werden, sofern die abgetretene
-Fläche nicht an einen Produzenten übergeht, der einen Betrieb in der schweizerischen Wirtschaftszone bewirtschaftet.
+Fläche nicht an einen Produzenten übergeht, der einen Betrieb in der schweizerischen Grenzzone bewirtschaftet.
 4 Die Kantone führen ein Verzeichnis der angestammten Flächen im Ausland.
 
 Art. 18
@@ -710,17 +711,18 @@ Dauergrünfläche
 1 Als Dauergrünfläche gilt die mit Gräsern und Kräutern bewachsene Fläche ausser-
 
 halb der Sömmerungsflächen (Art. 24). Sie besteht seit mehr als sechs Jahren als
-Dauerwiese oder als Dauerweide.29
-2 Als Dauerwiese gilt die Fläche, die jährlich mindestens ein Mal zur Futtergewin-
+Dauerwiese oder als Dauerweide.30
 
-nung gemäht wird.
 26
 27
 28
 29
+30
 
 SR 221.213.2
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+Fassung gemäss Anhang 4 Ziff. 50 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 SR 631.0
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
 
@@ -730,15 +732,18 @@ Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2
 
 Landwirtschaft
 
+2 Als Dauerwiese gilt die Fläche, die jährlich mindestens ein Mal zur Futtergewin-
+
+nung gemäht wird.
 3 Als Dauerweide gilt die Fläche mit ausschliesslicher Weidenutzung. Verbuschte
 
 oder unproduktive Teile einer Weide sind nicht anrechenbar. Anrechenbar sind hingegen die Weideflächen von Waldweiden ausserhalb der Sömmerungsfläche.
 4 Als Waldweiden gelten die bestockten Weiden (Wytweiden) nach Artikel 2 der
 
-Waldverordnung vom 30. November 199230.
+Waldverordnung vom 30. November 199231.
 5 Heuwiesen im Sömmerungsgebiet gehören zur Dauergrünfläche, wenn:
 
-a.31 sie jährlich gemäht werden und diese Nutzung auf ununterbrochener, langjähriger Tradition beruht; und
+a.32 sie jährlich gemäht werden und diese Nutzung auf ununterbrochener, langjähriger Tradition beruht; und
 b.
 
 das geerntete Raufutter zur Winterfütterung auf dem Betrieb verwendet
@@ -778,8 +783,8 @@ Fläche mit Dauerkulturen
 
 1 Als Dauerkulturen gelten:
 
-30
 31
+32
 
 10
 
@@ -803,10 +808,6 @@ e.
 
 Hopfen;
 
-f.
-
-mehrjährige Gemüsekulturen wie Spargeln und Rhabarber;
-
 SR 921.01
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
@@ -814,6 +815,10 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 Landwirtschaftliche Begriffsverordnung
 
 910.91
+
+f.
+
+mehrjährige Gemüsekulturen wie Spargeln und Rhabarber;
 
 g.
 
@@ -896,10 +901,10 @@ verwendet wird.
 
 2 Die Flächen im Sömmerungsgebiet nach Artikel 1 Absatz 2 der Landwirtschaft-
 
-lichen Zonen-Verordnung vom 7. Dezember 199832 gelten als Sömmerungsflächen,
+lichen Zonen-Verordnung vom 7. Dezember 199833 gelten als Sömmerungsflächen,
 auch wenn sie anders genutzt werden.
 
-32
+33
 
 SR 912.1
 
@@ -954,9 +959,9 @@ b.
 im eigenen Betrieb oder Sömmerungsbetrieb zu Produkten verarbeitet wird,
 die nicht der Selbstversorgung dienen.
 
-Art. 2933
+Art. 2934
 
-33
+34
 
 12
 
@@ -968,8 +973,8 @@ Landwirtschaftliche Begriffsverordnung
 
 3. Kapitel:
 Anerkennung der Betriebs- und Gemeinschaftsformen,
-Flächenüberprüfung34
-Art. 29a35
+Flächenüberprüfung35
+Art. 29a36
 
 Anerkennung der Betriebsformen (Art. 6–9),
 der Betriebsgemeinschaften (Art. 10),
@@ -982,28 +987,28 @@ sowie Betriebs- und Betriebszweiggemeinschaften müssen von der zuständigen kan
 
 2 Auf einem landwirtschaftlichen Gewerbe nach dem Bundesgesetz vom 4. Oktober
 
-199136 über das bäuerliche Bodenrecht (BGBB) kann nur ein Betrieb anerkannt
+199137 über das bäuerliche Bodenrecht (BGBB) kann nur ein Betrieb anerkannt
 werden.
-3 Die Miete oder Pacht einer Stallung nach Artikel 6 Absatz 2bis bedarf der Zustimmung durch die nach Artikel 32 zuständige Stelle.37
+3 Die Miete oder Pacht einer Stallung nach Artikel 6 Absatz 2bis bedarf der Zustimmung durch die nach Artikel 32 zuständige Stelle.38
 
-Art. 29b38
+Art. 29b39
 
 Anerkennung bei Betriebsteilungen
 
 Betriebe, die aus der Aufteilung eines bestehenden Betriebes hervorgehen, können
 anerkannt werden, wenn:
 
-34
 35
 36
 37
 38
 39
+40
 
 a.
 
 der aufgeteilte Betrieb:
-1. bisher mehrere Gewerbe nach BGBB39 umfasste und entsprechend dieser Gewerbe aufgeteilt wird, oder
+1. bisher mehrere Gewerbe nach BGBB40 umfasste und entsprechend dieser Gewerbe aufgeteilt wird, oder
 2. ein Gewerbe umfasste, das mit Zustimmung der zuständigen Stelle
 definitiv in mehrere Gewerbe aufgeteilt wird; und
 
@@ -1033,19 +1038,19 @@ Landwirtschaft
 
 Art. 30
 
-Anerkennungsverfahren40
+Anerkennungsverfahren41
 
 1 Die
 
 Anerkennungsgesuche sind mit den nötigen Unterlagen dem zuständigen
-Kanton einzureichen. Der Kanton prüft, ob die Voraussetzungen nach den Artikeln 6–12 erfüllt sind.41
+Kanton einzureichen. Der Kanton prüft, ob die Voraussetzungen nach den Artikeln 6–12 erfüllt sind.42
 
 2 Der Anerkennungsentscheid gilt ab dem Datum der Gesuchseinreichung. Wurde
 
 für eine Gemeinschaftsform ein späterer Vertragsbeginn vereinbart, so gilt der Anerkennungsentscheid ab dem Datum des Vertragsbeginns.
-3 ...42
+3 ...43
 
-Art. 30a43
+Art. 30a44
 
 Überprüfung der Anerkennung
 
@@ -1081,10 +1086,10 @@ angaben und die Abgrenzung der Flächen.
 tatsächliche Nutzung.
 3 Fehlt die amtliche Vermessung, so erhebt der Kanton die Flächen.
 
-40
 41
 42
 43
+44
 
 14
 
@@ -1106,7 +1111,7 @@ Zuständigkeit
 1 Zuständig für die Anerkennung der Betriebs- und Gemeinschaftsformen und die
 
 Überprüfung der Flächen ist der Kanton, in dessen Gebiet der Betrieb, der Gemeinschaftsweidebetrieb, der Hirtenbetrieb, der Sömmerungsbetrieb, die Betriebs- oder
-Betriebszweiggemeinschaft oder die Fläche liegt.44
+Betriebszweiggemeinschaft oder die Fläche liegt.45
 2 Besteht zwischen Betrieben in verschiedenen Kantonen eine Abhängigkeit, so ist
 
 für die Prüfung und Anerkennung derjenige Kanton zuständig, in dem sich das
@@ -1115,7 +1120,7 @@ Betriebszentrum des grösseren Betriebes befindet.
 
 schaft oder einer Betriebszweiggemeinschaft zusammen, so ist für die Anerkennung
 derjenige Kanton zuständig, in dem sich das Mitglied befindet, das die Gemeinschaft
-gegen aussen vertritt.45
+gegen aussen vertritt.46
 
 4. Kapitel: Schlussbestimmungen
 Art. 33
@@ -1125,8 +1130,8 @@ Vollzug
 1 Die Kantone vollziehen diese Verordnung.
 2 Das Bundesamt für Landwirtschaft beaufsichtigt den Vollzug.
 
-Art. 3446
-Art. 34a47
+Art. 3447
+Art. 34a48
 
 Übergangsbestimmung zur Änderung vom 26. November 2003
 
@@ -1138,10 +1143,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-44
 45
 46
 47
+48
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
@@ -1158,7 +1163,7 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaft
 
-Anhang48
+Anhang49
 (Art. 27)
 
 Faktoren für die Umrechnung des Tierbestandes
@@ -1220,7 +1225,7 @@ eingerechnet)
 Weidelämmer (Mast) unter 1/2-jährig, welche nicht den Muttertieren
 anzurechnen sind (ganzjährige Weidelämmermast)
 
-48
+49
 
 16
 
