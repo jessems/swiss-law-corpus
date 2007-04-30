@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordonnance du 26 novembre 2003 sur le marché des ufs (Ordonnance sur les ufs, OO)"
 short: "OO"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20050101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le marché des œufs
 916.371
 
 (Ordonnance sur les œufs, OO)
-du 26 novembre 2003 (Etat le 7 décembre 2004)
+du 26 novembre 2003 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -52,7 +52,7 @@ Art. 3
 
 Importation de produits à base d’œufs
 
-L’attribution des contingents no 10 (produits à base d’œufs séchés) et 11 (produits à
+L’attribution des contingents nos 10 (produits à base d’œufs séchés) et 11 (produits à
 base d’œufs autres que séchés) n’est pas réglementée.
 
 RO 2003 4947
@@ -61,7 +61,7 @@ RS 910.1
 2
 RS 817.0
 3
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4923).
 4
 RS 632.10 annexe
@@ -73,12 +73,13 @@ Art. 4
 
 Agriculture
 
-Marché et colportage
+Trafic de marché5
 
 1 Peuvent être admis au TC, sans permis général d’importation (PGI) et sans être
 
-imputés au contingent tarifaire partiel, au maximum 50 kilos brut d’œufs de consommation par personne et par jour de marché, provenant des zones frontalières, et
-importés par la route pour le marché et le colportage.
+imputés au contingent tarifaire partiel, au maximum 50 kilos brut d’œufs de
+consommation par personne et par jour de marché, provenant des zones frontières et
+destinés au trafic de marché.6
 2 Les œufs de consommation provenant des zones franches de Haute-Savoie et du
 
 Pays de Gex qui, dans le cadre du règlement relatif à l’arbitrage de Territet, sont
@@ -86,13 +87,15 @@ importés en franchise, ne nécessitent pas de PGI et ne sont pas imputés au co
 3 L’Administration fédérale des douanes est chargée de l’exécution de ces disposi-
 
 tions.
-Art. 5
+Art. 57
 
-Dispositions réversales pour les œufs de fabrication
+Dispositions pour les œufs de fabrication taxés en fonction
+de leur emploi
 
 Les œufs de fabrication importés au TC doivent être transformés en produits à base
-d’œufs, preuves à l’appui. Concernant les importations, les dispositions réversales
-figurant à l’art. 18 de la loi fédérale du 1er octobre 1925 sur les douanes5 sont applicables par analogie.
+d’œufs, preuves à l’appui. Concernant les importations, les dispositions figurant à
+l’art. 14 de la loi du 18 mars 2005 sur les douanes8 et aux art. 50 ss de l’ordonnance
+du 1er novembre 2006 sur les douanes9 sont applicables par analogie.
 
 Section 3
 
@@ -103,24 +106,30 @@ Art. 6
 
 étrangers avant leur importation. Une exception est admise pour les œufs à couver,
 pour les œufs que le producteur vend directement au consommateur et pour les œufs
-entièrement teints.6
+entièrement teints.10
 2 L’estampillage comprend le nom complet ou abrégé correctement du pays
 d’origine, en lettres latines d’au moins 2 mm de hauteur. Seul le code d’abréviation
 ISO 2 conforme au registre des pays pour la statistique du commerce extérieur dans
-le tarif d’usage7, tel qu’il figure dans la version du 1er janvier 2004, est autorisé.
-3 La mise en œuvre de ces dispositions est régie par la législation sur les denrées
-
-alimentaires. Elle incombe à l’Administration fédérale des douanes dans le cadre des
-formalités douanières et aux autorités cantonales chargées du contrôle des denrées
-alimentaires dans les autres cas.
+le tarif d’usage11, tel qu’il figure dans la version du 1er janvier 2004, est autorisé.
 
 5
 6
 7
+8
+9
+10
+11
 
 2
 
+Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 RS 631.0
+RS 631.01
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004 (RO 2004 3061).
 Le tarif d’usage peut être obtenu auprès de la Direction générale des douanes,
 Monbijoustrasse 40, 3003 Berne.
@@ -128,6 +137,12 @@ Monbijoustrasse 40, 3003 Berne.
 916.371
 
 Marché des œufs
+
+3 La mise en œuvre de ces dispositions est régie par la législation sur les denrées
+
+alimentaires. Elle incombe à l’Administration fédérale des douanes dans le cadre du
+placement sous régime douanier et aux autorités cantonales chargées du contrôle des
+denrées alimentaires dans les autres cas.12
 
 Section 4
 
@@ -159,31 +174,26 @@ Contribution à l’investissement
 
 1 Sur demande, les producteurs ayant droit à des paiements directs conformément à
 
-l’art. 2 de l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)8, et
+l’art. 2 de l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)13, et
 satisfaisant aux exigences prévues au titre 3a de ladite ordonnance, touchent une
 contribution à l’investissement pour la transformation ou la construction d’un poulailler. Cette contribution est allouée uniquement pour les poulaillers destinés aux
 poules pondeuses, poulettes, jeunes coqs et poussins (à l’exception des poulets de
-chair), ainsi qu’aux poules et coqs d’élevage (souches ponte et engraissement).9
+chair), ainsi qu’aux poules et coqs d’élevage (souches ponte et engraissement).14
 2 Les producteurs ne touchent pas de contribution à l’investissement si la capacité du
 
 poulailler est inférieure à une unité de gros bétail (UGB) et si un crédit d’investissement a été accordé pour sa transformation ou sa construction, conformément à
-l’ordonnance du 7 décembre 1998 sur les améliorations structurelles10.
+l’ordonnance du 7 décembre 1998 sur les améliorations structurelles15.
 3 La contribution à l’investissement s’élève à 600 francs par UGB, mais équivaut au
 
 maximum à la moitié des coûts de construction.
-4 La demande doit être présentée à l’office avant le début des travaux de construc-
 
-tion au moyen du formulaire prévu à cet effet et comporter les indications utiles. A
-partir du 1er octobre 2006, il ne sera plus possible de présenter des demandes.
-5 L’office verse 50 % de la contribution à l’investissement avant le début des travaux
+12
+13
+14
+15
 
-de construction et 50 % après l’achèvement du projet. Le requérant doit prouver à
-l’office, par une attestation écrite de l’autorité communale compétente, que les travaux de construction ont commencé et que le projet est achevé.
-
-8
-9
-10
-
+Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 RS 910.13
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004 (RO 2004 3061).
 RS 913.1
@@ -193,6 +203,15 @@ RS 913.1
 916.371
 
 Agriculture
+
+4 La demande doit être présentée à l’office avant le début des travaux de construc-
+
+tion au moyen du formulaire prévu à cet effet et comporter les indications utiles. A
+partir du 1er octobre 2006, il ne sera plus possible de présenter des demandes.
+5 L’office verse 50 % de la contribution à l’investissement avant le début des travaux
+
+de construction et 50 % après l’achèvement du projet. Le requérant doit prouver à
+l’office, par une attestation écrite de l’autorité communale compétente, que les travaux de construction ont commencé et que le projet est achevé.
 
 Section 5
 
@@ -219,14 +238,14 @@ Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur le marché des œufs11 est abrogée.
+L’ordonnance du 7 décembre 1998 sur le marché des œufs16 est abrogée.
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-11
+16
 
 4
 
