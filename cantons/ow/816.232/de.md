@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "816.232"
 title: "GEBÜHREN für die Kunden des Veterinäramtes der Urkantone"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/68274/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/68275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13319"
 format: "pdf"
 ---
@@ -14,20 +14,14 @@ format: "pdf"
 GEBÜHREN
 für die Kunden des Veterinäramtes der Urkantone
 
-Gültig ab 1. Januar 2005
+Vom 1. Januar 20051
+Stand 1. Mai 20072
 
-Inhaltsverzeichnis
+1
+2
 
-Seite
-I. Allgemeines
-1. Berechnungsbasis............................................................... 2
-2. Kostenfaktor ........................................................................ 2
-3. Spesen ................................................................................ 2
-4. Zahlungsbedingungen......................................................... 3
-II. Gebühren
-1. Inspektionen ........................................................................ 3
-2. Begutachtungen, Bewilligungen, Zertifikate ........................ 3
-3. Fleischhygiene ................................................................... .3
+ABl 2004, 1571
+ABl 2007, 680
 
 I. Allgemeines
 1. Berechnungsbasis
@@ -37,77 +31,82 @@ Gebühren sind nicht mehrwertsteuerpflichtig.
 Berechnungen:
 • Gebühren werden nach Aufwandpunkten (AP) berechnet. Ein Aufwandpunkt
 entspricht dem Arbeitsaufwand von einer Minute.
-
-Seite 2 von 5
-
-•
-
-Es wird unterschieden zwischen Aufwandpunkten für Administration
+• Es wird unterschieden zwischen Aufwandpunkten für Administration
 (Begutachtungen, Administrativarbeiten im Veterinäramt etc.) und Extern
 (Inspektionen, Kontrollen, Probeentnahmen, Aussendienst).
 • Gebühren ergeben sich aus den Aufwandpunkten multipliziert mit dem Kostenfaktor
 zuzüglich allfälligen Laborkosten.
 2. Kostenfaktor
 Gemäss Artikel 5 Konkordat setzt die Aufsichtskommission den Kostenfaktor fest.
-Im Jahr 2005 gelten die folgenden Kostenfaktoren:
+Es gelten die folgenden Kostenfaktoren:
 Kostenfaktor ‚Administration’
 KFAdmin
-= 1.5
 Kostenfaktor ,Extern’
 KFExtern
+
+= 1.5
 = 2.2
-Im Jahr 2005 gelten somit die folgenden Stundenansätze:
-Stundenlohn Admin = Fr. 90.--/Std. ( = Fr. 1.5xAufwandpunkt)
-StundenlohnExtern = Fr. 132.--/Std. ( = Fr. 2.2xAufwandpunkt)
+
+Es gelten somit die folgenden Stundenansätze:
+Stundenlohn Admin = Fr. 90.–/Std. ( = Fr. 1.5 x Aufwandpunkt)
+StundenlohnExtern = Fr. 132.–/Std. ( = Fr. 2.2 x Aufwandpunkt)
 3. Spesen
-Spesen werden gemäss Spesentarif Kanton Schwyz verrechnet.
-Im Jahr 2005 gelten die folgenden Ansätze:
-§ Bahn:
+Es gelten die folgenden Ansätze:
+Bahn:
 Volltarif
-§ Auto:
-Fr. --.70/km
-§ Halbtagesentschädigung:
-Fr. 5.-§ Mittag-/bzw. Nachtessen
-Fr. 20.-§ Übernachtungen
+Auto:
+Fr. 0.70/km
+Halbtagesentschädigung:
+Fr. 5.–
+Mittag-/bzw. Nachtessen
+Fr. 20.–
+Übernachtungen
 gemäss Hotelbeleg
-§ Porto, Telefon
+Porto, Telefon
 nach Aufwand
-4. Zahlungsbedinungen
-§ Zahlungen sind 30 Tage nach Rechnungsstellung fällig.
-§ Die erste Mahnung erfolgt 60 Tage nach Rechnungsstellung.
-§ Die zweite Mahnung erfolgt 90 Tage nach Rechnungsstellung mit einer zusätzlichen
-Mahngebühr von Fr. 10.--.
-§ Die dritte Mahnung erfolgt 120 Tage nach Rechnungsstellung mit einer zusätzlichen
-Mahngebühr von Fr. 20.--.
-§ Skontoabzüge sind nicht gestattet und werden nachbelastet.
+Kopien
+Fr. 0.30 pro Kopie
+
+4. Zahlungsbedingungen
+Zahlungen sind 30 Tage nach Rechnungsstellung fällig.
+Die erste Mahnung erfolgt 60 Tage nach Rechnungsstellung.
+Die zweite Mahnung erfolgt 90 Tage nach Rechnungsstellung mit einer zusätzlichen
+Mahngebühr von Fr. 10.–.
+Die dritte Mahnung erfolgt 120 Tage nach Rechnungsstellung mit einer zusätzlichen
+Mahngebühr von Fr. 20.–.
+Skontoabzüge sind nicht gestattet und werden nachbelastet.
+
+Seite 2 von 5
 
 II. Gebühren
 1. Inspektionen und Betriebskontrollen
-§ Die Erstinspektion/Betriebskontrolle ist grundsätzlich kostenlos. Eine Gebühr kann
+Die Erstinspektion/Betriebskontrolle ist grundsätzlich kostenlos. Eine Gebühr kann
 trotzdem bei schweren Verstössen verrechnet werden.
-§ Für Nachkontrollen bei erneuten Beanstandungen werden Gebühren erhoben:
+Für Nachkontrollen bei erneuten Beanstandungen werden Gebühren erhoben:
 o Besuchsgebühr pauschal
 50 AP (KFExtern)
 o Administrationsgebühr
 40 AP (KFAdmin)
 o Zeitaufwand vor Ort, je Viertelstunde 15 AP (KFExtern)
 2. Begutachtungen, Bewilligungen und Zertifikate
-§ Begutachtungen:
+Begutachtungen:
 o Besuchsgebühr pauschal
-50 AP (KFExtern)
 o Zeitaufwand, je Minute
-1 AP (KFAdmin) (mind. 40 AP)
-Seite 3 von 5
 
-§ Standardbewilligung
+50 AP (KFExtern)
+1 AP (KFAdmin) (mind. 40 AP)
+
+Standardbewilligung
 o Besuchsgebühr pauschal
 o Administrationsgebühr
-§ Zeugnisse (Export, Import)
-o Administrationsgebühr
-o Zusätzlicher Zeitaufwand, je Minute
 
 50 AP (KFExtern)
 40 AP (KFAdmin)
+
+Zeugnisse (Export, Import)
+o Administrationsgebühr
+o Zusätzlicher Zeitaufwand, je Minute
+
 18 AP (KFAdmin)
 1 AP (KFAdmin)
 
@@ -116,110 +115,122 @@ o Zusätzlicher Zeitaufwand, je Minute
 
 Schlachttieruntersuchung
 
-.11
+Fr.
+
+3.11
 
 Grundtaxe pro Gang
 
-20.--
+20.–
 
-.12
+3.12
 
 Rindvieh älter als 6 Monate
 
-4.--
+4.–
 
-.13
+3.13
 
 Schafe und Ziegen älter als 12 Monate
 
-3.--
+3.–
 
 3.20
 
 Fleischuntersuchung
 
-.21
+Fr.
+
+3.21
 
 Grundtaxe pro Gang
 
-20.--
+20.–
 
-.22
+3.22
 
 Grossvieh, Pferde
 
-8.--
+8.–
 
-.23
+3.23
 
 Kalb bis 6 Monate, Schwein
 
-6.--
+6.–
 
-.24
+3.24
 
 Schaf, Ziege
 
-5.--
+5.–
 
-.25
+3.25
 
 Schweine in Betrieben mit Schlachtstrasse mit mehr als
-100`000 Schlachtungen
+100’000 Schlachtungen
 
 3.50
 
-.26
+3.26
 
 Anderes Schlachtvieh
 
-5.--
+5.–
 
-.27
+3.27
 
 Hausgeflügel, Hauskaninchen, Fische: nach Aufwand
 Je Stunde
 
+132.–
+Seite 3 von 5
+
+In Schlachtbetrieben werden die Kosten für die Schlachttieruntersuchung und die
+Fleischkontrolle nach Aufwand verrechnet, wenn:
+der Fleischkontrolleur ausserhalb der gemeinsam vereinbarten Termine aufgeboten
+werden muss
+der Fleischkontrolleur ausserhalb der ordentlichen Arbeitszeiten aufgeboten werden
+muss
 3.30
 
 Feststellung des Schlachtgewichts einschliesslich der
 amtlichen Bescheinigung
 
-.31
+Fr.
+
+3.31
 
 in Betrieben mit Hängebahn-Waage, je Tier
 
-4.--
+4.–
 
-.32
+3.32
 
 Ohne Hängebahn-Waage, je Grossvieh
 
-5.--
+5.–
 
-.33
+3.33
 
 Ohne Hängebahn-Waage, je Kleinvieh
 
-4.--
-
-132.--
+4.–
 
 4. Viehhandel
 4.10
-
-Grundgebühren
-Seite 4 von 5
-
 4.11
 4.12
 
+Grundgebühren
 Für den Handel mit Pferden, Maultieren, Eseln und
 Grossvieh (Rindvieh über 3 Monate)
 Für den Handel mit Kleinvieh (Kälber unter 3 Monaten,
 Schafe, Ziegen, Schweine)
 
-200.-100.--
+Fr.
+200.–
+100.–
 
 4.20
 
@@ -229,23 +240,25 @@ Umsatzgebühren
 
 Für Pferde, Maultiere, Esel, je Tier
 
-4.--
+4.–
 
 4.22
 
 Für Fohlen bis ein Jahr, je Tier
 
-4.--
+4.–
 
 4.23
 
 Für Rinder über 3 Monate, je Tier
 
-2.--
+2.–
 
 4.24
 
 Für Kleinvieh (Kälber bis 3 Monate, Schafe und Ziegen)
+
+1.–
 
 4.25
 
@@ -257,13 +270,55 @@ Für Schweine
 
 Kanzleigebühr für Ausstellung des Viehhandelspatentes
 
-20.--
+20.–
 
 4.40
 
-Kautionsgebühr gemäss Angabe des
-Viehhandelskonkordates oder des SVV
+Kautionsgebühr gemäss Angabe des Viehhandelskonkordates oder des SVV
 
-1.--
+5. Exportkontrolle lebende Tiere
+5.10
+
+Grundgebühren
+
+Fr.
+
+5.11
+
+1. Tier
+
+137.–
+
+5.12
+
+Weitere Tiere
+
+60.–
+
+Seite 4 von 5
+
+6. Amtstierärztliche Kontrolle (Blaue Kontrolle)
+6.10
+
+Grundgebühren
+
+Fr.
+
+6.11
+
+Nachkontrolle
+
+335.–
+
+6.12
+
+Teilkontrolle
+
+236.–
+
+Die Erstkontrolle ist kostenlos, wenn keine gravierenden Mängel festgestellt werden.
+
+7. Erlass von Verfügungen
+nach Zeitaufwand X AP (KFAdmin)
 
 Seite 5 von 5
