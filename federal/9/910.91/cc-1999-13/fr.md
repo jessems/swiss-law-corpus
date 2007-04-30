@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordonnance du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation (Ordonnance sur la terminologie agricole, OTerm)"
 short: "OTerm"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des formes d’exploitation
 910.91
 
 (Ordonnance sur la terminologie agricole, OTerm)
-du 7 décembre 1998 (Etat le 5 décembre 2006)
+du 7 décembre 1998 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,2
@@ -692,35 +692,36 @@ b.
 si un bail à ferme au sens de la LBFA27 a été conclu par écrit pour les surfaces selon l’al. 1, let. e et f, et que la surface utilisée d’un seul tenant par
 l’exploitant a une superficie de 25 ares au moins.28
 
-Art. 17
+Art. 1729
 
 Surfaces à l’étranger
 
 1 Les surfaces exploitées à l’étranger sont comptées dans la surface agricole utile de
 
-l’exploitation si:
+l’exploitation:
 a.
 
-elles sont situées dans la zone limitrophe étrangère définie à l’art. 28 de la
-loi fédérale du 1er octobre 1925 sur les douanes29;
+si elles sont situées dans la zone frontière étrangère définie à l’art. 43 de la
+loi du 18 mars 2005 sur les douanes30;
 
 b.
 
-les conditions requises pour l’importation en franchise des denrées produites
-sur ces surfaces sont remplies, et
+si les conditions requises pour l’importation en franchise des denrées produites sur ces surfaces sont remplies, et
 
 c.
 
-le centre de l’exploitation est situé dans la zone limitrophe suisse.
+si le centre de l’exploitation est situé dans la zone frontière suisse.
 
 2 Par surfaces cultivées par tradition, on entend les surfaces exploitées sans interrup-
 
 tion au moins depuis le 1er mai 1984 par des producteurs domiciliés dans la zone
-limitrophe suisse.
-3 Lorsqu’une surface cultivée à l’étranger par tradition est cédée, elle peut être rem-
+frontière suisse.
 
-placée par une surface d’étendue égale, même si celle-ci n’y est pas cultivée par tradition, à condition que la première ne soit pas reprise par un producteur gérant une
-exploitation dans la zone limitrophe suisse.
+3 Lorsqu’une surface cultivée à l’étranger par tradition est cédée, elle peut être
+
+remplacée par une surface d’étendue égale, même si celle-ci n’y est pas cultivée par
+tradition, à condition que la première ne soit pas reprise par un producteur gérant
+une exploitation dans la zone frontière suisse.
 4 Les cantons tiennent un registre des surfaces exploitées par tradition à l’étranger.
 
 Art. 18
@@ -742,10 +743,13 @@ pendant un cycle de végétation au moins dans le cadre de l’assolement.
 27
 28
 29
+30
 
 RS 221.213.2
 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2493).
+Nouvelle teneur selon le ch. 50 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 RS 631.0
 
 9
@@ -760,7 +764,7 @@ Surfaces herbagères permanentes
 1 Par surfaces herbagères permanentes, on entend les surfaces couvertes de grami-
 
 nées et d’herbacées qui sont situées en dehors des surfaces d’estivage (art. 24). Elles
-existent sous la forme de prairies ou de pâturages depuis plus de six ans.30
+existent sous la forme de prairies ou de pâturages depuis plus de six ans.31
 2 Par prairies permanentes, on entend les surfaces qui sont fauchées au moins une
 
 fois par an pour la production de fourrages.
@@ -771,11 +775,11 @@ surfaces. En revanche, les surfaces de pâturages boisés servant au pacage sont
 4 Les pâturages boisés sont des surfaces sur lesquelles alternent des peuplements
 
 boisés et des pâturages sans couvert au sens de l’art. 2 de l’ordonnance du
-30 novembre 1992 sur les forêts31.
+30 novembre 1992 sur les forêts32.
 5 Les prairies de fauche situées dans la région d’estivage font partie des surfaces
 
 herbagères permanentes si:
-a.32 elles sont fauchées chaque année et que ce mode d’utilisation répond à une
+a.33 elles sont fauchées chaque année et que ce mode d’utilisation répond à une
 longue tradition ininterrompue, et
 b.
 
@@ -810,9 +814,9 @@ Surfaces à litière
 Par surfaces à litière, on entend les surfaces cultivées d’une manière extensive et
 situées dans des lieux humides et marécageux, qui sont fauchées une fois par an au
 plus et tous les trois ans au moins, et dont la récolte n’est utilisée qu’exceptionnellement comme fourrage dans l’exploitation.
-30
 31
 32
+33
 
 10
 
@@ -944,7 +948,7 @@ l’estivage.
 2 Les
 
 surfaces situées dans la région d’estivage définie à l’art. 1, al. 2, de
-l’ordonnance du 7 décembre 1998 sur les zones agricoles33 sont également considérées comme surfaces d’estivage même si elles sont utilisées à d’autres fins.
+l’ordonnance du 7 décembre 1998 sur les zones agricoles34 sont également considérées comme surfaces d’estivage même si elles sont utilisées à d’autres fins.
 Art. 25
 
 Pâturages communautaires
@@ -977,7 +981,7 @@ bétail consommant des fourrages grossiers (UGBFG).
 
 des animaux selon les classes d’âge.
 
-33
+34
 
 12
 
@@ -1005,12 +1009,12 @@ b.
 
 est transformé dans l’exploitation ou dans l’exploitation d’estivage en produits qui ne sont pas destinés à la consommation propre du producteur.
 
-Art. 2934
+Art. 2935
 
-Chapitre 335
+Chapitre 336
 Reconnaissance des formes d’exploitations et de communautés,
 vérification des surfaces
-Art. 29a36
+Art. 29a37
 
 Reconnaissance des formes d’exploitations (art. 6 à 9),
 des communautés d’exploitation (art. 10) et des communautés
@@ -1022,11 +1026,11 @@ d’estivage, ainsi que les communautés d’exploitation et les communautés pa
 d’exploitation doivent être reconnues par l’autorité cantonale compétente.
 2 Dans une entreprise agricole au sens de la loi fédérale du 4 octobre 1991 sur le
 
-droit foncier rural37 (LDFR), seule une exploitation peut être reconnue.
+droit foncier rural38 (LDFR), seule une exploitation peut être reconnue.
 3 Le loyer ou le fermage d’un local de stabulation au sens de l’art. 6, al. 2bis, requiert
 
-l’accord de l’autorité compétente en vertu de l’art. 32.38
-Art. 29b39
+l’accord de l’autorité compétente en vertu de l’art. 32.39
+Art. 29b40
 
 Reconnaissance des partages d’exploitation
 
@@ -1034,16 +1038,16 @@ Les exploitations issues du partage d’une entreprise existante peuvent être r
 dans les conditions suivantes:
 a.
 
-34
 35
 36
 37
 38
 39
+40
 
 l’exploitation divisée
 
-Abrogé par l'art. 14 de l'O du 8 nov. 2006 sur les désignations «montagne» et «alpage»,
+Abrogé par l’art. 14 de l’O du 8 nov. 2006 sur les désignations «montagne» et «alpage»,
 avec effet au 1er janv. 2007 (RS 910.19).
 Anciennement avant l’art. 30. Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en
 vigueur depuis le 1er janv. 2004 (RO 2003 4873).
@@ -1065,7 +1069,7 @@ Agriculture
 2.
 b.
 
-englobait jusqu’à présent plusieurs entreprises au sens de la LDFR40 et
+englobait jusqu’à présent plusieurs entreprises au sens de la LDFR41 et
 le partage a été effectué en fonction de ces entreprises, ou
 comprenait une entreprise qui, avec l’accord de l’autorité compétente, a
 été définitivement partagée en plusieurs entreprises, et
@@ -1079,19 +1083,19 @@ l’exploitation à titre personnel.
 
 Art. 30
 
-Procédure de reconnaissance41
+Procédure de reconnaissance42
 
 1 L’exploitant doit adresser la demande de reconnaissance, accompagnée de tous les
 
 documents requis, au canton compétent. Ce dernier vérifie ensuite si les conditions
-énoncées aux art. 6 à 12 sont remplies. 42
+énoncées aux art. 6 à 12 sont remplies. 43
 2 La décision de reconnaissance prend effet à la date du dépôt de la demande. Lors-
 
 qu’une date ultérieure a été convenue pour l’entrée en vigueur du contrat instituant
 une communauté, la décision de reconnaissance prend effet à la date convenue.
-3 ...43
+3 ...44
 
-Art. 30a44
+Art. 30a45
 
 Vérification de la reconnaissance
 
@@ -1106,11 +1110,11 @@ ment en cas de changement des exploitants impliqués ou si, pour les unités de 
 la reconnaissance ou si les contrats de bail à ferme agricole existant au moment de la
 reconnaissance sont modifiés. La reconnaissance est révoquée en particulier:
 
-40
 41
 42
 43
 44
+45
 
 14
 
@@ -1158,7 +1162,7 @@ Compétence
 1 Est compétent pour la reconnaissance des formes d’exploitation et de communau-
 
 tés et pour le contrôle des surfaces le canton dans lequel sont situées l’exploitation,
-l’exploitation de pâturages communautaires, de pâturage ou d’estivage, la communauté d’exploitation ou la communauté partielle d’exploitation ou la surface visée.45
+l’exploitation de pâturages communautaires, de pâturage ou d’estivage, la communauté d’exploitation ou la communauté partielle d’exploitation ou la surface visée.46
 2 S’il existe un lien entre des exploitations se trouvant dans des cantons différents, la
 
 reconnaissance et le contrôle relèvent de la compétence du canton où est situé le
@@ -1166,7 +1170,7 @@ centre d’exploitation de l’exploitation la plus grande.
 3 Lorsque des exploitations de différents cantons se regroupent pour former une
 
 communauté d’exploitation ou une communauté partielle d’exploitation, la reconnaissance relève du canton où est située l’exploitation du membre ayant été désigné
-pour représenter la communauté.46
+pour représenter la communauté.47
 
 Chapitre 4
 
@@ -1179,8 +1183,8 @@ Exécution
 1 Les cantons sont chargés de l’exécution de la présente ordonnance.
 2 L’Office fédéral de l’agriculture surveille l’application de la présente ordonnance.
 
-Art. 3447
-Art. 34a48
+Art. 3448
+Art. 34a49
 
 Disposition transitoire concernant la modification
 du 26 novembre 2003
@@ -1188,10 +1192,10 @@ du 26 novembre 2003
 Les communautés d’élevage reconnues jusqu’au 31 décembre 2003 sont assimilées
 aux communautés partielles d’exploitation selon l’art. 12.
 
-45
 46
 47
 48
+49
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
@@ -1217,7 +1221,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 Terminologie agricole
 
 910.91
-Annexe49
+Annexe50
 (art. 27)
 
 Coefficients de conversion des animaux en unités
@@ -1278,7 +1282,7 @@ Agneaux de moins d’un an (compris dans le coefficient des brebis)
 Agneaux de pâturage (engraissement) de moins de six mois, non
 imputables aux mères (engraissement à l’année d’agneaux sur pâturage)
 
-49
+50
 
 0,25
 0,17
