@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/56"
 title: "Ordonnance du 11 décembre 2000 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 11 décembre 2000 (Etat le 5 décembre 2006)
+du 11 décembre 2000 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -638,11 +638,17 @@ Arrondissements de douane
 
 Organisation du DFF
 
+Art. 20a16
+
 172.215.1
+
+Corps des gardes-frontière
+
+Le département règle les fonctions et les grades du Corps des gardes-frontière.
 
 Section 7
 Office fédéral de l’informatique et de la télécommunication
-Art. 2116
+Art. 2117
 
 Objectifs
 
@@ -669,11 +675,15 @@ e.
 assurer la transparence des coûts et fournir ses prestations à des conditions
 concurrentielles.
 
-Art. 2217
+Art. 2218
 
 Tâches particulières
 
 1 L’OFIT assume en particulier les tâches suivantes:
+
+16
+17
+18
 
 a.
 
@@ -709,17 +719,8 @@ g.
 prévenir les catastrophes et exploiter les centres de calcul de secours de
 haute et moyenne disponibilité pour l’ensemble de l’administration fédérale.
 
-h.
-
-représenter la Confédération au sein des organisations qui traitent des questions de fourniture de prestations.
-
-2 Il est le fournisseur interne de prestations pour le département et la Chancellerie
-
-fédérale.
-
-16
-17
-
+Introduit par le ch. I de l'O du 14 fév. 2007, en vigueur depuis le 1er mai 2007
+(RO 2007 1409).
 Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
 dans l’administration fédérale (RS 172.010.58).
 Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
@@ -728,9 +729,15 @@ dans l’administration fédérale (RS 172.010.58).
 9
 
 172.215.1
+h.
 
 Chancellerie fédérale et départements fédéraux
 
+représenter la Confédération au sein des organisations qui traitent des questions de fourniture de prestations.
+
+2 Il est le fournisseur interne de prestations pour le département et la Chancellerie
+
+fédérale.
 3 Il peut également proposer ses services aux cantons et à des institutions proches de
 
 l’administration qui poursuivent un but d’intérêt public.
@@ -790,9 +797,9 @@ Art. 24
 Tâches particulières
 
 Les tâches particulières assumées par l’OFCL sont définies dans l’ordonnance du
-14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération18.
+14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération19.
 
-18
+19
 
 10
 
@@ -800,7 +807,7 @@ RS 172.010.21
 
 Organisation du DFF
 
-Section 919
+Section 920
 
 Office fédéral des assurances privées
 
@@ -852,7 +859,7 @@ Tâches particulières
 
 Outre ces fonctions centrales, l’OFAP accomplit les tâches suivantes:
 
-19
+20
 
 a.
 
@@ -985,17 +992,17 @@ Section 3
 Commission fédérale des banques
 
 Art. 30
-La Commission fédérale des banques (CFB) surveille de manière autonome, conformément aux lois spéciales en vigueur20, les banques, les bourses, les négociants
+La Commission fédérale des banques (CFB) surveille de manière autonome, conformément aux lois spéciales en vigueur21, les banques, les bourses, les négociants
 en valeurs mobilières, la publication des participations importantes, les offres publiques d’acquisition, les fonds de placement et les lettres de gage.
 
-Section 421
+Section 422
 
 Caisse fédérale de pensions PUBLICA
 
 Art. 30a
 1 La caisse fédérale de pensions PUBLICA gère la prévoyance sociale de ses mem-
 
-bres selon la loi du 23 juin 2000 sur la CFP22.
+bres selon la loi du 23 juin 2000 sur la CFP23.
 2 Elle remplit les tâches que lui confie le Conseil fédéral en vertu de l’art. 8, al. 4, de
 
 la loi du 23 juin 2000 sur la CFP.
@@ -1010,18 +1017,11 @@ Règlement d’organisation
 
 Le département édicte un règlement d’organisation, conformément à l’art. 29
 OLOGA.
-Art. 32
 
-Abrogation du droit en vigueur
-
-Sont abrogés:
-a.
-
-20
 21
 22
+23
 
-l’ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements et des offices23;
 RS 211.423.4, 951.31, 952.0, 954.1
 Introduite par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
 RS 172.222.0
@@ -1029,45 +1029,53 @@ RS 172.222.0
 13
 
 172.215.1
+Art. 32
 
 Chancellerie fédérale et départements fédéraux
 
+Abrogation du droit en vigueur
+
+Sont abrogés:
+a.
+
+l’ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements et des offices24;
+
 b.
 
-l’ordonnance du 16 février 1983 concernant les modifications d’actes législatifs en rapport avec la réorganisation de l’administration fédérale24;
+l’ordonnance du 16 février 1983 concernant les modifications d’actes législatifs en rapport avec la réorganisation de l’administration fédérale25;
 
 c.
 
-l’ordonnance du 28 mars 1990 sur la délégation de compétences25;
+l’ordonnance du 28 mars 1990 sur la délégation de compétences26;
 
 d.
 
 l’arrêté du Conseil fédéral du 13 octobre 1951 retirant aux services de
-l’administration la compétence d’édicter des dispositions ayant force obligatoire générale26;
+l’administration la compétence d’édicter des dispositions ayant force obligatoire générale27;
 
 e.
 
 l’arrêté du Conseil fédéral du 30 octobre 1975 concernant l’organisation de
 la Caisse fédérale d’assurance au sein du Département fédéral des finances
-et des douanes27;
+et des douanes28;
 
 f.
 
-l’arrêté du Conseil fédéral du 2 avril 1969 sur l’organisation de l’Administration fédérale des contributions28;
+l’arrêté du Conseil fédéral du 2 avril 1969 sur l’organisation de l’Administration fédérale des contributions29;
 
 g.
 
 l’ordonnance du 8 novembre 1946 sur l’organisation de l’Administration des
-douanes29;
+douanes30;
 
 h.
 
 l’ordonnance du 31 août 1994 relative à la répartition des arrondissements de
-douane30;
+douane31;
 
 i.
 
-l’ordonnance du 21 août 1962 sur les normes de construction31.
+l’ordonnance du 21 août 1962 sur les normes de construction32.
 
 Art. 33
 
@@ -1075,16 +1083,12 @@ Modification du droit en vigueur
 
 Les actes législatifs ci-après sont modifiés comme suit:
 1. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration32
+l’administration33
 Annexe
 ...
-2. Ordonnance du 11 juin 1990 sur les finances de la Confédération33
-Art. 14, al. 2
-...
-
-23
 
 24
+
 25
 26
 27
@@ -1110,14 +1114,15 @@ annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1]
 [RO 1994 2068]
 [RO 1962 941, 1997 2779 ch. II 40]
 RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
-annexe ch. 5, 2000 198 art. 32 ch. 1, 2003 537, 2004 4471 art. 15. RO 2006 1295 art. 76]
 
 Organisation du DFF
 
 172.215.1
 
-3. Ordonnance du 10 juillet 1926 relative à la loi sur les douanes34
+2. Ordonnance du 11 juin 1990 sur les finances de la Confédération34
+Art. 14, al. 2
+...
+3. Ordonnance du 10 juillet 1926 relative à la loi sur les douanes35
 Art. 3, al. 2, 2bis et 2ter
 ...
 Art. 34
@@ -1127,9 +1132,13 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er février 2001.
 
 34
+35
 
-RS 631.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2003 537, 2004 4471 art. 15. RO 2006 1295 art. 76]
+[RS 6 517; RO 1957 1016, 1960 272, 1961 1200, 1965 923, 1972 160, 1973 650,
+1974 1949, 1976 2086, 1993 1054, 1995 1818, 1997 1630 2779 ch. II 35, 1999 704 ch. II
+15, 2001 267 art. 33 ch. 3, 2002 326 328 annexe 2 ch. 1. RO 2007 1469 annexe 3 ch. 1]
 
 15
 

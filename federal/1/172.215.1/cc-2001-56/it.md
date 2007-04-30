@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/56"
 title: "Ordinanza dell' 11 dicembre 2000 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale delle finanze
 (Org-DFF)
-dell’11 dicembre 2000 (Stato 5 dicembre 2006)
+dell’11 dicembre 2000 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
@@ -608,10 +608,16 @@ Circondari doganali
 
 Organizzazione del DFF
 
+Art. 20a16
+
 172.215.1
 
+Corpo delle guardie di confine
+
+Il Dipartimento disciplina le funzioni e i gradi del Corpo delle guardie di confine.
+
 Sezione 7: Ufficio federale dell’informatica e della telecomunicazione
-Art. 2116
+Art. 2117
 
 Obiettivi
 
@@ -639,11 +645,15 @@ e.
 
 garantisce la trasparenza dei costi e fornisce prestazioni informatiche a condizioni concorrenziali.
 
-Art. 2217
+Art. 2218
 
 Compiti speciali
 
 1 L’UFIT adempie in particolare i compiti seguenti:
+
+16
+17
+18
 
 a.
 
@@ -681,16 +691,7 @@ h.
 rappresenta la Confederazione e il dipartimento in seno a organizzazioni, che
 si occupano di questioni legate alla fornitura di prestazioni informatiche.
 
-2 Esso è il fornitore di prestazioni interno per il Dipartimento e la Cancelleria federa-
-
-le.
-3 Esso può offrire le sue prestazioni anche ai Cantoni e a istituzioni con scopi pub-
-
-blici vicine alla Confederazione.
-
-16
-17
-
+Introdotto dal n. I dell’O del 14 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1409).
 Nuovo testo giusta il n. II 1 dell’all. all’O del 26 set. 2003 sull’informatica
 nell’amministrazione federale (RS 172.010.58).
 Nuovo testo giusta il n. II 1 dell’all. all’O del 26 set. 2003 sull’informatica
@@ -702,7 +703,14 @@ nell’amministrazione federale (RS 172.010.58).
 
 Cancelleria federale e Dipartimenti federali
 
+2 Esso è il fornitore di prestazioni interno per il Dipartimento e la Cancelleria federa-
+
+le.
+3 Esso può offrire le sue prestazioni anche ai Cantoni e a istituzioni con scopi pub-
+
+blici vicine alla Confederazione.
 4 Esso collabora nel suo settore di competenza con le organizzazioni informatiche
+
 dei Cantoni e altre amministrazioni pubbliche.
 5 Se è provato che una soluzione presenta la massima economicità (migliore rappor-
 
@@ -751,10 +759,20 @@ Art. 24
 
 Compiti speciali
 
-I compiti speciali dell’UFCL sono definiti nell’ordinanza del 14 dicembre 199818
+I compiti speciali dell’UFCL sono definiti nell’ordinanza del 14 dicembre 199819
 sulla gestione immobiliare e la logistica della Confederazione.
 
-Sezione 9:19 Ufficio federale delle assicurazioni private
+19
+
+10
+
+RS 172.010.21
+
+Organizzazione del DFF
+
+172.215.1
+
+Sezione 9:20 Ufficio federale delle assicurazioni private
 Art. 24a
 
 Obiettivi e funzioni
@@ -763,18 +781,6 @@ Obiettivi e funzioni
 
 della Confederazione per le questioni concernenti le assicurazioni private, persegue
 in particolare gli obiettivi seguenti:
-18
-19
-
-10
-
-RS 172.010.21
-Introdotta dal n. I dell’O del 25 giu. 2003 (RU 2003 2122).
-
-Organizzazione del DFF
-
-172.215.1
-
 a.
 
 vegliare affinché gli istituti d’assicurazione sottoposti alla sorveglianza degli
@@ -814,6 +820,9 @@ Art. 24b
 Compiti speciali
 
 Oltre alle sue funzioni principali, l’UFAP svolge i compiti seguenti:
+
+20
+
 a.
 
 pubblica annualmente un rapporto sui risultati degli istituti d’assicurazione
@@ -832,6 +841,14 @@ d.
 rappresenta la Svizzera in seno all’Associazione internazionale delle autorità
 di sorveglianza assicurativa e partecipa all’elaborazione di norme internazionali nel settore della sorveglianza delle assicurazioni.
 
+Introdotta dal n. I dell’O del 25 giu. 2003 (RU 2003 2122).
+
+11
+
+172.215.1
+
+Cancelleria federale e Dipartimenti federali
+
 Capitolo 3:
 Unità amministrative dell’Amministrazione federale decentralizzata
 Sezione 1: Regìa federale degli alcool
@@ -845,13 +862,8 @@ a.
 
 impone, mediante i suoi controlli della produzione, importazione e utilizzazione delle bevande distillate, i diritti fiscali della Confederazione sugli
 alcool destinati al consumo;
-11
-
-172.215.1
 
 b.
-
-Cancelleria federale e Dipartimenti federali
 
 assicura che nel settore delle bevande distillate vi siano condizioni quadro
 compatibili con le esigenze dell’economia e che favoriscono la concorrenza.
@@ -902,6 +914,9 @@ Obiettivi e funzioni
 1 Il Controllo federale delle finanze (CFF) è l’organo supremo di vigilanza finanzia-
 
 ria della Confederazione. Esso adempie i suoi compiti in modo autonomo e indipendente, nel quadro della legislazione. Mediante i suoi esami e pareri, esso coadiuva:
+
+12
+
 a.
 
 il Consiglio federale nella sua vigilanza sull’Amministrazione;
@@ -909,6 +924,10 @@ il Consiglio federale nella sua vigilanza sull’Amministrazione;
 b.
 
 il Parlamento nella sua alta vigilanza sull’Amministrazione e la giustizia.
+
+Organizzazione del DFF
+
+172.215.1
 
 2 Esaminando la gestione finanziaria della Confederazione a ogni fase dell’esecu-
 
@@ -921,23 +940,17 @@ Disposizioni particolari
 Nell’ambito della procedura di corapporto il CFF può formulare autonomamente
 pareri destinati al Consiglio federale.
 
-12
-
-Organizzazione del DFF
-
-172.215.1
-
 Sezione 3: Commissione federale delle banche
 Art. 30
-La Commissione federale delle banche (CFB) esercita in modo autonomo, conformemente alle leggi speciali20, la vigilanza sulle banche, le borse e i commercianti di
+La Commissione federale delle banche (CFB) esercita in modo autonomo, conformemente alle leggi speciali21, la vigilanza sulle banche, le borse e i commercianti di
 valori mobiliari, la pubblicazione di partecipazioni importanti, le offerte pubbliche
 d’acquisto, i fondi d’investimento e le obbligazioni fondiarie.
 
-Sezione 4:21 Cassa pensioni della Confederazione PUBLICA
+Sezione 4:22 Cassa pensioni della Confederazione PUBLICA
 Art. 30a
 1 La Cassa pensioni della Confederazione PUBLICA attua per i suoi membri la
 
-previdenza professionale secondo la legge federale del 23 giugno 200022 sulla CPC.
+previdenza professionale secondo la legge federale del 23 giugno 200023 sulla CPC.
 2 Essa
 
 adempie gli altri compiti che il Consiglio federale le affida in virtù
@@ -950,76 +963,66 @@ Regolamento interno
 
 Il Dipartimento emana un regolamento interno conformemente all’articolo 29
 OLOGA.
-Art. 32
 
-Diritto previgente: abrogazione
-
-Sono abrogati:
-
-20
 21
 22
 23
 
-24
-25
-
-a.
-
-l’ordinanza del 9 maggio 197923 sui compiti dei dipartimenti, dei gruppi e
-degli uffici;
-
-b.
-
-l’ordinanza del 16 febbraio 198324 concernente la modificazione di normative connesse con la riorganizzazione dell’amministrazione federale;
-
-c.
-
-l’ordinanza del 28 marzo 199025 sulla delega di competenze;
-
 RS 211.423.4, 951.31, 952.0, 954.1
 Introdotta dal n. I dell’O del 25 giu. 2003 (RU 2003 2122)
 RS 172.222.0
-[RU 1979 684, 1983 1051, 1987 1026, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2
-lett. b 366 art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2,
-2000 243 all. n. 3 291 all. n. II 2 330 art. 18 cpv. 2 1244 art. 12 n. 1 1837 art. 19 n. 1]
-[RU 1983 1055 1714]
-[RU 1990 606 1591 n. I 3, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3,
-2000 243 all. n. 4 291 all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2]
 
 13
 
 172.215.1
 
+Art. 32
+
 Cancelleria federale e Dipartimenti federali
+
+Diritto previgente: abrogazione
+
+Sono abrogati:
+a.
+
+l’ordinanza del 9 maggio 197924 sui compiti dei dipartimenti, dei gruppi e
+degli uffici;
+
+b.
+
+l’ordinanza del 16 febbraio 198325 concernente la modificazione di normative connesse con la riorganizzazione dell’amministrazione federale;
+
+c.
+
+l’ordinanza del 28 marzo 199026 sulla delega di competenze;
 
 d.
 
-il decreto del Consiglio federale del 13 ottobre 195126 che revoca la competenza di servizi dell’amministrazione a emanare disposizioni di carattere
+il decreto del Consiglio federale del 13 ottobre 195127 che revoca la competenza di servizi dell’amministrazione a emanare disposizioni di carattere
 obbligatorio generale;
 
 e.
 
-il decreto del Consiglio federale del 30 ottobre 197527 sull’organizzazione
+il decreto del Consiglio federale del 30 ottobre 197528 sull’organizzazione
 della Cassa federale d’assicurazione del Dipartimento federale delle finanze
 e delle dogane;
 
 f.
 
-il decreto del Consiglio federale del 2 aprile 196928 sull’organizzazione
+il decreto del Consiglio federale del 2 aprile 196929 sull’organizzazione
 dell’Amministrazione federale delle contribuzioni;
 
 g.
 
-l’ordinanza dell’8 novembre 194629 sull’organizzazione dell’Amministrazione delle dogane;
+l’ordinanza dell’8 novembre 194630 sull’organizzazione dell’Amministrazione delle dogane;
 
 h.
 
-l’ordinanza del 31 agosto 199430 sulla suddivisione dei circondari doganali;
+l’ordinanza del 31 agosto 199431 sulla suddivisione dei circondari doganali;
 
 i.
 
-l’ordinanza del 21 agosto 196231 concernente il calcolo, l’esecuzione e la
+l’ordinanza del 21 agosto 196232 concernente il calcolo, l’esecuzione e la
 manutenzione delle costruzioni sottoposte alla vigilanza della Confederazione (ordinanza sulle norme edilizie).
 
 Art. 33
@@ -1027,21 +1030,14 @@ Art. 33
 Modifica del diritto vigente
 
 I seguenti atti normativi sono modificati come segue:
-1. Ordinanza del 25 novembre 199832 sulla riforma del Governo e
+1. Ordinanza del 25 novembre 199833 sulla riforma del Governo e
 dell’Amministrazione
 Allegato
 ...
-2. Ordinanza dell’11 giugno 199033 sulle finanze della Confederazione
-Art. 14 cpv. 2
-...
-3. Ordinanza del 10 luglio 192634 della legge sulle dogane
-Art. 3 cpv. 2, 2bis e 2ter
-...
-Art. 34
 
-Entrata in vigore
+24
 
-La presente ordinanza entra in vigore il 1° febbraio 2001.
+25
 26
 27
 28
@@ -1050,10 +1046,15 @@ La presente ordinanza entra in vigore il 1° febbraio 2001.
 31
 32
 33
-34
 
 14
 
+[RU 1979 684, 1983 1051, 1987 1026, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2
+lett. b 366 art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2,
+2000 243 all. n. 3 291 all. n. II 2 330 art. 18 cpv. 2 1244 art. 12 n. 1 1837 art. 19 n. 1]
+[RU 1983 1055 1714]
+[RU 1990 606 1591 n. I 3, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3,
+2000 243 all. n. 4 291 all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2]
 [RU 1951 996]
 [RU 1975 2301]
 [RU 1969 357]
@@ -1061,6 +1062,36 @@ La presente ordinanza entra in vigore il 1° febbraio 2001.
 [RU 1994 2068]
 [RU 1962 942, 1997 2779 n. II 40]
 RS 172.010.1. La modifica qui appresso è inserita nell’O menzionata.
+
+Organizzazione del DFF
+
+172.215.1
+
+2. Ordinanza dell’11 giugno 199034 sulle finanze della Confederazione
+Art. 14 cpv. 2
+...
+3. Ordinanza del 10 luglio 192635 della legge sulle dogane
+Art. 3 cpv. 2, 2bis e 2ter
+...
+Art. 34
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° febbraio 2001.
+
+34
+35
+
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
 2000 198 art. 32 n. 1, 2003 537, 2004 4471 art. 15. RU 2006 1295 art. 76].
-RS 631.01. La modifica qui appresso è inserita nell’O menzionata.
+[CS 6 523; RU 1957 1040, 1960 267, 1961 1226, 1965 917, 1972 160, 1973 651, 1974
+1949, 1975 1209, 1993 1054, 1995 1818, 1997 1630 2779 n. II 35, 1999 704 n. II 15,
+2002 326 328 all. 2 n. 1. RU 2007 1469 all. 3 n. 1].
+
+15
+
+172.215.1
+
+16
+
+Cancelleria federale e Dipartimenti federali
