@@ -4,8 +4,8 @@ sr: "732.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/41"
 title: "Ordinanza del 18 agosto 2004 sull'applicazione delle garanzie"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/41/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-41-20050201-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/41/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-41-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’applicazione delle garanzie
 
 732.12
 
-del 18 agosto 2004 (Stato 25 gennaio 2005)
+del 18 agosto 2004 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 101 capoverso 1 della legge federale del 21 marzo 20031
@@ -100,9 +100,10 @@ e.
 
 particolari misure di garanzia.
 
-2 L’ordinanza si applica al territorio doganale svizzero, ai depositi doganali svizzeri e
+2 L’ordinanza si applica al territorio doganale svizzero, ai depositi doganali aperti
 
-alle enclavi doganali svizzere.
+svizzeri, ai depositi di merci di gran consumo svizzeri e ai depositi franchi doganali
+svizzeri, nonché alle enclavi doganali svizzere.6
 Art. 4
 
 Competenze
@@ -115,12 +116,12 @@ misure previste nelle sezioni 2 e 3 e dagli articoli 15 e 16;
 
 b.
 
-il Segretariato di Stato dell’economia (Seco), per quel che riguarda le misure
+la Segreteria di Stato dell’economia (SECO)7, per quel che riguarda le misure
 previste nella sezione 4 e dagli articoli 17 e 18;
 
 c.
 
-l’Ufficio federale o il Seco, secondo intesa, per quel che riguarda le misure
+l’Ufficio federale o la SECO, secondo intesa, per quel che riguarda le misure
 previste nella sezione 6.
 
 Sezione 2:
@@ -134,6 +135,22 @@ Responsabile delle garanzie
 2003 sull’energia nucleare (Obbligo di licenza) designa un responsabile delle misure
 di garanzia ed un supplente (responsabili delle garanzie) cui attribuisce le competenze
 e i mezzi necessari.
+
+6
+7
+
+2
+
+Nuovo testo giusta il n. 32 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+
+Applicazione delle garanzie
+
+732.12
+
 2 I responsabili delle garanzie devono conoscere gli obblighi derivanti dagli accordi e
 
 dalle convenzioni determinanti conclusi tra la Svizzera e l’Agenzia internazionale
@@ -145,16 +162,10 @@ Definizione delle zone di bilancio materie
 1 Il titolare di una licenza d’esercizio è tenuto a definire zone di bilancio materie per i
 
 settori in cui si trovano materiali nucleari.
-2
-
-Applicazione delle garanzie
-
-732.12
-
 2 Il titolare di una licenza d’esercizio è tenuto a definire una zona di bilancio materie
+
 in modo che lo stock e il trasporto di materiali nucleari oltre i confini della zona
 possano essere constatati in ogni momento.
-
 Art. 7
 
 Contabilità obbligatoria
@@ -207,7 +218,13 @@ sono svolte attività di ricerca e sviluppo sul ciclo del combustibile (art. 3 c
 2 Una zona deve comprendere tutte le parti dell’impianto necessarie all’approvvigio-
 
 namento e all’esercizio.
+
+3
+
+732.12
 Art. 11
+
+Energia
 
 Rapporti
 
@@ -219,12 +236,6 @@ Ispezioni
 
 Le ispezioni conformemente all’allegato 8 possono essere effettuate per verificare
 segnatamente se:
-3
-
-732.12
-
-Energia
-
 a.
 
 i rapporti sono stati redatti secondo le regole;
@@ -245,9 +256,10 @@ Misure di garanzia concernenti la produzione, il montaggio e la
 costruzione di determinati equipaggiamenti nucleari e la produzione e
 l’arricchimento dell’acqua pesante e del deuterio
 Art. 14
-1 Chi esercita attività ai sensi dell’allegato 2 è tenuto ad informarne ogni anno il Seco.
+1 Chi esercita attività ai sensi dell’allegato 2 è tenuto ad informarne ogni anno la
 
-Le dichiarazioni annue devono essere inoltrate entro 90 giorni dalla fine dell’anno.
+SECO. Le dichiarazioni annue devono essere inoltrate entro 90 giorni dalla fine
+dell’anno.
 2 Le dichiarazioni devono riportare i dati sul luogo, sul tipo e sulla portata delle
 
 attività.
@@ -267,7 +279,13 @@ intervalli di tre mesi. Queste dichiarazioni devono essere fatte entro 30 giorni
 fine del trimestre.
 2 Possono essere effettuate ispezioni per verificare l’esattezza delle dichiarazioni.
 
+4
+
+Applicazione delle garanzie
+
 Art. 16
+
+732.12
 
 Contabilità del materiale nucleare all’estero
 
@@ -287,20 +305,14 @@ il luogo di custodia o l’indirizzo della persona responsabile della custodia.
 federale gli stock di cui dispone al termine dell’anno civile.
 3 Possono essere effettuate ispezioni per verificare l’esattezza delle dichiarazioni.
 
-4
-
-Applicazione delle garanzie
-
 Art. 17
-
-732.12
 
 Misure di garanzia per l’esportazione di equipaggiamenti nucleari
 
 1 Chi esporta equipaggiamenti nucleari ai sensi dell’allegato 3 deve dichiarare ogni tre
 
-mesi queste esportazioni al Seco. Le dichiarazioni devono essere fatte entro 30 giorni
-dalla fine del trimestre.
+mesi queste esportazioni alla SECO. Le dichiarazioni devono essere fatte entro
+30 giorni dalla fine del trimestre.
 2 Le
 
 dichiarazioni riportano dati sul tipo, sulla quantità, sul luogo previsto per
@@ -309,13 +321,13 @@ dell’esportazione.
 
 3 Le dichiarazioni di cui al capoverso 1 non esonerano l’esportatore dall’obbligo di
 
-chiedere al Seco il permesso di esportare beni ai sensi dell’allegato 2 parte 1
-dell’ordinanza del 25 giugno 19976 sul controllo dei beni a duplice impiego.
+chiedere alla SECO il permesso di esportare beni ai sensi dell’allegato 2 parte 1
+dell’ordinanza del 25 giugno 19978 sul controllo dei beni a duplice impiego.
 Art. 18
 
 Controllo dell’importazione di equipaggiamenti nucleari
 
-1 Dietro richiesta dell’IAEA, il Seco può svolgere accertamenti sulla destinazione
+1 Dietro richiesta dell’IAEA, la SECO può svolgere accertamenti sulla destinazione
 
 finale dei beni ai sensi dell’allegato 3 importati in Svizzera.
 2 Gli importatori e gli utilizzatori finali di questi beni devono fornire, su richiesta, la
@@ -324,14 +336,36 @@ prova dell’importazione secondo le regole e della destinazione finale.
 3 I terreni ed i locali degli importatori e degli utilizzatori finali possono essere
 
 sottoposti ad ispezione.
-Art. 19
+Art. 199
 
-Rappresentanze diplomatiche o consolari,
-organizzazioni internazionali, depositi doganali e enclavi doganali
+Rappresentanze diplomatiche o consolari, organizzazioni
+internazionali, depositi doganali ed enclavi doganali
 
-Le forniture in provenienza o a destinazione di rappresentanze diplomatiche o
-consolari, organizzazioni internazionali, depositi doganali o enclavi doganali sono
-equiparate alle importazioni e alle esportazioni.
+Sono equiparate a importazioni ed esportazioni le forniture:
+a.
+
+in provenienza o a destinazione di rappresentanze diplomatiche o consolari;
+
+b.
+
+in provenienza o a destinazione di organizzazioni internazionali;
+
+c.
+in provenienza o a destinazione di depositi doganali aperti, depositi di merci
+di gran consumo, depositi franchi doganali o enclavi doganali.
+
+8
+9
+
+RS 946.202.1
+Nuovo testo giusta il n. 32 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+
+5
+
+732.12
+
+Energia
 
 Sezione 6:
 
@@ -351,16 +385,6 @@ b.
 dichiarare l’identità delle persone che svolgono queste attività.
 
 2 Queste informazioni possono essere verificate mediante ispezioni.
-
-6
-
-RS 946.202.1
-
-5
-
-732.12
-
-Energia
 
 Sezione 7:
 
@@ -382,7 +406,7 @@ controllo.
 3 L’autorità di controllo può avvalersi di altri uffici federali, organizzazioni specia-
 
 lizzate ed esperti. Il personale delle organizzazioni specializzate e gli esperti sono
-tenuti al segreto d’ufficio ai sensi dell’articolo 320 del Codice penale7.
+tenuti al segreto d’ufficio ai sensi dell’articolo 320 del Codice penale10.
 Art. 22
 
 Tolleranza delle ispezioni e collaborazione
@@ -413,10 +437,15 @@ Art. 23
 Competenze in materia di ispezioni
 
 Durante le ispezioni è segnatamente possibile:
-
-7
+10
 
 6
+
+RS 311.0
+
+Applicazione delle garanzie
+
+732.12
 
 a.
 
@@ -449,13 +478,7 @@ previa consultazione tra la Svizzera e l’IAEA, attuare misure oggettive la cui
 fattibilità tecnica è provata e la cui esecuzione è stata approvata dal Consiglio
 dei governatori dell’IAEA.
 
-RS 311.0
-
-Applicazione delle garanzie
-
 Art. 24
-
-732.12
 
 Principi da rispettare durante le ispezioni
 
@@ -513,6 +536,13 @@ Rimborso delle spese, assistenza in caso di danni
 espressa dell’IAEA, queste spese sono rimborsate dall’IAEA se quest’ultima si era
 precedentemente impegnata a farlo. Le relative domande devono essere inviate
 all’autorità di controllo.
+
+7
+
+732.12
+
+Energia
+
 2 Se qualcuno subisce un danno durante un’ispezione, la Confederazione, nell’ambito
 
 delle sue competenze legali, sostiene la persona colpita nell’attuazione delle sue
@@ -536,11 +566,6 @@ b.
 
 chiunque contravviene all’obbligo di tenere la contabilità, di redigere rapporti
 o di notifica conformemente agli articoli 7, 8, 11, 15 e 16;
-7
-
-732.12
-
-Energia
 
 c.
 
@@ -569,6 +594,9 @@ Art. 30
 Punibilità ai sensi della legge sulla radioprotezione
 
 In virtù dell’articolo 44 capoverso 1 della legge del 22 marzo 1991 sulla radioprotezione è punito
+
+8
+
 a.
 
 chiunque contravviene all’obbligo di fornire dati ai sensi dell’articolo 20
@@ -580,6 +608,10 @@ chiunque impedisce le ispezioni ai sensi dell’articolo 20 capoverso 2 o
 contravviene all’obbligo di tolleranza e di collaborazione di cui all’articolo
 22.
 
+Applicazione delle garanzie
+
+732.12
+
 Sezione 9:
 
 Disposizioni finali
@@ -589,7 +621,7 @@ Art. 31
 Direttive sulle conoscenze richieste ai responsabili delle garanzie,
 contabilità, rapporti e notifiche
 
-In base alle rispettive competenze ai sensi dell’articolo 4, l’Ufficio federale o il Seco
+In base alle rispettive competenze ai sensi dell’articolo 4, l’Ufficio federale o la SECO
 emanano direttive sulle esigenze specifiche poste alle conoscenze richieste ai
 responsabili delle garanzie, sulla contabilità, sui rapporti e sulle notifiche.
 Art. 32
@@ -598,9 +630,6 @@ Adeguamento degli allegati
 
 Se gli impegni internazionali della Svizzera nell’ambito delle misure di garanzia lo
 esigono, sono adeguati
-
-8
-
 a.
 
 l’allegato 1, di comune accordo dal Dipartimento federale dell’economia
@@ -615,11 +644,7 @@ c.
 
 gli allegati 4–8, dal DATEC.
 
-Applicazione delle garanzie
-
 Art. 33
-
-732.12
 
 Disposizione transitoria
 
@@ -709,7 +734,7 @@ nucleare.
 
 Energia
 
-Allegato 28
+Allegato 211
 (art. 3 cpv. 1 lett. c)
 Allegato 3
 (art. 3 cpv. 1 lett. d)
@@ -724,7 +749,7 @@ Allegato 7
 Allegato 8
 (art. 12)
 
-8
+11
 
 12
 
