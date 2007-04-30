@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "780"
 title: "Umweltschutzgesetz Basel-Landschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/15180/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/15181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3592"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ In der Volksabstimmung vom 2. Juni 1991 angenommen.
 GS 29.276, SGS 100
 SR 814.01
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 780
 
@@ -181,7 +181,7 @@ Absatz 1 gilt nicht für Anlagen, deren Ausstoss an Schwefeldioxid und Stickoxid
 Steht fest oder ist zu erwarten, dass in den Kantonen Basel-Landschaft oder
 Basel-Stadt ein Immissionsgrenzwert für Schwefeldioxid oder Stickstoffdioxid
 überschritten wird, so ordnet die kantonale Behörde an, dass in Neubauten und
-beim Ersatz von bestehenden Anlagen schadstoffarme Heizungsanlagen einge78 - 1.1.2007
+beim Ersatz von bestehenden Anlagen schadstoffarme Heizungsanlagen einge79 - 1.9.2007
 
 4
 
@@ -336,7 +336,7 @@ Wohnräumen gestatten.
 
 GS 23.607, SGS 400
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 § 18
 Parkplätze für öffentlichen Gebrauch
@@ -456,7 +456,7 @@ Abfällen getroffen hat.
 Fassung vom 10. April 2003 (GS 34.1294), in Kraft seit 1. Januar 2004.
 Fassung vom 10. April 2003 (GS 34.1294), in Kraft seit 1. Januar 2004.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 1
 
@@ -550,7 +550,7 @@ Vom Bundesrat am 24. Oktober 1991 unter dem Vorbehalt genehmigt, "dass der Passu
 ausgelegt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen
 oder gesamtschweizerischen Bedürfnis entspricht und der vorgesehene Standort geeignet ist".
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 3
 In begründeten Fällen kann die kantonale Behörde anordnen, dass einzelne
@@ -671,7 +671,7 @@ Bodenuntersuchungen
 1
 Landwirtschaftliche Betriebe und gewerbsmässige Gärtnereien müssen den
 Boden, den sie bewirtschaften, regelmässig auf wesentliche Bodeneigenschaften
-78 - 1.1.2007
+79 - 1.9.2007
 
 § 36
 Verunreinigter Aushub
@@ -750,7 +750,7 @@ Fragen der Umwelt und die Motivation zu umweltgerechtem Verhalten durch
 
 1
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 14
 
@@ -804,20 +804,22 @@ unterliegt, und
 
 780
 
+16
+
 c.
 
 die Umweltschutzorganisation schon in erster Instanz am Verfahren mitgewirkt hat.
 
-§ 47
-Expertenkommission für Umwelttechnik
-Hängt der Entscheid in einem Beschwerdeverfahren von der Beurteilung umwelttechnischer Fragen ab, so können die kantonalen Beschwerdeinstanzen von
-sich aus oder auf Antrag einer Partei die Stellungnahme einer Expertenkommission einholen.
+d.
+e.
+
+780
+die Ergebnisse der getroffenen Massnahmen,
+die mittel- und langfristigen Ziele der Umweltpolitik.
+
 2
-Die Expertenkommission besteht aus höchstens fünf Mitgliedern, die spezielle
-Kenntnisse auf dem Gebiet der Umweltschutztechnik haben und nicht der kantonalen Verwaltung angehören.
-3
-Der Regierungsrat wählt die Mitglieder der Expertenkommission und regelt
-deren Organisation.
+
+§ 47
 
 1
 
@@ -851,21 +853,21 @@ f. vermeiden unnötige Abfälle.
 
 Behörden, die Privaten Aufträge erteilen oder Beiträge gewähren, verpflichten
 diese soweit möglich auf die gleichen Grundsätze.
-
 § 50
 Berichterstattung der Regierung
+1
 Der Regierungsrat erstellt alle fünf Jahre einen Umwelt-Bericht, wenn möglich
 in Koordination mit dem Kanton Basel-Stadt. Er gibt darin Auskunft über:
 a. den Stand der Umweltbelastung im Kanton,
 b. die Probleme des Umweltschutzes im Kanton,
 c. die getroffenen und die beabsichtigten Massnahmen zur Verminderung der
 Umweltbelastung,
-d. die Ergebnisse der getroffenen Massnahmen,
-e. die mittel- und langfristigen Ziele der Umweltpolitik.
 
 1
 
-2
+Aufgehoben am 13. Dezember 2006 (GS 36.89), mit Wirkung ab 1. Mai 2007.
+
+79 - 1.9.2007
 
 Der Regierungsrat berichtet in den Vorlagen an den Landrat jeweils auch über
 die Bedeutung eines Vorhabens für die Umwelt.
@@ -894,50 +896,25 @@ seine Auswirkungen nicht ordentlich berichtet (§ 27);
 k. wer Abfälle nicht der von der kantonalen Behörde zugewiesenen Abfallanlage zuführt (§ 28);
 l. wer Böden wiederholt oder in schwerwiegender Weise schädigt (§ 33);
 m. wer die vorgeschriebenen Bodenuntersuchungen nicht durchführt (§ 34);
-
-1
-
-1
-
-78 - 1.1.2007
-
-780
-
-16
-
-Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.
-
-17
-
-780
-
-18
-
-780
-
-n.
-
-wer flächenweise Ernterückstände auf landwirtschaftlichen Nutzflächen
+n. wer flächenweise Ernterückstände auf landwirtschaftlichen Nutzflächen
 abbrennt und wer Hecken, Feldgehölze oder Böschungen abbrennt (§ 35);
-wer gegen die Bestimmungen über die Untersuchung, Meldung und Behandlung von verunreinigtem Aushub verstösst (§ 36);
-wer vorschriftswidrig Auftaumittel verwendet (§ 38).
+o. wer gegen die Bestimmungen über die Untersuchung, Meldung und Behandlung von verunreinigtem Aushub verstösst (§ 36);
+p. wer vorschriftswidrig Auftaumittel verwendet (§ 38).
 
-b.
-
-das Gesetz vom 5. Dezember 197411 über die Verwertung und Beseitigung
-von Abfällen (Abfallgesetz).
-
-o.
-p.
-
-I.
-
-Schlussbestimmungen
+1
 
 2
 
 Die Richterin oder der Richter ist an den gesetzlichen Bussenrahmen nicht
 gebunden, wenn Gewinnsucht im Spiel ist. Fahrlässige Übertretungen werden mit
+1
+
+Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.
+
+780
+
+17
+
 Busse bis zu 10'000 Franken bestraft.1
 3
 Versuch und Gehilfenschaft sind strafbar.
@@ -949,15 +926,15 @@ H.
 
 Änderung und Aufhebung bisherigen Rechts
 
-§ 56
-Übergangsbestimmungen
+18
+
 Die Gemeinden müssen innert zwei Jahren nach Inkrafttreten dieses Gesetzes
 Reglemente über Abfälle schaffen, die dem neuen Recht entsprechen.
 § 57
 Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 2 , nachdem der
-Bundesrat die Bestimmungen genehmigt hat, welche nach Artikel 37 des Bundesgesetzes vom 7. Oktober 1983 3 über den Umweltschutz der Genehmigung
-unterliegen.4
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 1 , nachdem der
+Bundesrat die Bestimmungen genehmigt hat, welche nach Artikel 37 des Bundesgesetzes vom 7. Oktober 1983 2 über den Umweltschutz der Genehmigung
+unterliegen.3
 
 § 52
 Änderung des Steuer- und Finanzgesetzes
@@ -977,6 +954,14 @@ wird wie folgt geändert: ...9
 Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a. das Gesetz vom 5. März 1973 10 über die Lufthygiene,
+b. das Gesetz vom 5. Dezember 1974 11 über die Verwertung und Beseitigung
+von Abfällen (Abfallgesetz).
+
+I.
+§ 56
+
+Schlussbestimmungen
+Übergangsbestimmungen
 
 1 Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.
 2 SR 313.0
@@ -988,15 +973,16 @@ a. das Gesetz vom 5. März 1973 10 über die Lufthygiene,
 8 GS 19.363, SGS 515 B
 9 GS 30.803
 10 GS 25.127, SGS 786
+11 GS 25.771, SGS 784
 
-78 - 1.1.2007
+79 - 1.9.2007
+
+780
 
 1
 2
 3
-4
 
-GS 25.771, SGS 784
 Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
 SR 814.01
 Vom Bundesrat am 24. Oktober 1991 genehmigt.
