@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "de"
-version: "2007-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070124/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070124-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19962
 Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997
 In Kraft getreten für die Schweiz am 26. März 1997
 
-(Stand am 20. Februar 2007)
+(Stand am 1. Mai 2007)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens –
@@ -405,8 +405,8 @@ Betreuung an und treten dafür ein und stellen sicher, dass dem behinderten Kind
 Menschenrechte und Grundfreiheiten
 
 den für seine Betreuung Verantwortlichen im Rahmen der verfügbaren Mittel auf
-Antrag die Unterstützung zuteil wird, die dem Zustand des Kindes sowie den Lebensumständen der Eltern oder anderer Personen, die das Kind betreuen, angemessen
-ist.
+Antrag die Unterstützung zuteil wird, die dem Zustand des Kindes sowie den
+Lebensumständen der Eltern oder anderer Personen, die das Kind betreuen, angemessen ist.
 (3) In Anerkennung der besonderen Bedürfnisse eines behinderten Kindes ist die
 nach Absatz 2 gewährte Unterstützung soweit irgend möglich und unter Berücksichtigung der finanziellen Mittel der Eltern oder anderer Personen, die das Kind
 betreuen, unentgeltlich zu leisten und so zu gestalten, dass sichergestellt ist, dass
@@ -620,7 +620,8 @@ Die Vertragsstaaten verpflichten sich, das Kind vor allen Formen sexueller Ausbe
 Massnahmen, um zu verhindern, dass Kinder
 a)
 
-zur Beteiligung an rechtswidrigen sexuellen Handlungen verleitet oder gezwungen werden;
+zur Beteiligung an rechtswidrigen sexuellen Handlungen verleitet oder
+gezwungen werden;
 
 b)
 
@@ -977,7 +978,10 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan*
 Ägypten*
@@ -1020,168 +1024,141 @@ Dänemark* **
 Deutschland* **
 
 28. März
+1994
 6. Juli
+1990
 27. Februar
+1992
 16. April
+1993
 2. Januar
-5. Dezember
-5. Oktober
-15. Juni
-4. Dezember
-23. Juni
-13. August
-14. Mai
-17. Dezember
-20. Februar
-13. Februar
-3. August
-9. Oktober
-1. Oktober
-16. Dezember
-2. Mai
-3. August
-1. August
-26. Juni
-1. September
-14. März
-24. September
-27. Dezember
-3. Juni
-31. August
-19. Oktober
-13. August
-2. März
-7. September
-19. Oktober
-6. Juni
-21. August
-4. Februar
-19. Juli
-6. März
-
-6
-
-In-Kraft-Treten
-
-1994
-1990
-1992
-1993
 1996
-1990
+5. Dezember 1990
+5. Oktober
 1993
+15. Juni
 1992 B
-1990
+4. Dezember 1990
+23. Juni
 1993 B
+13. August
 1992 B
+14. Mai
 1991 B
-1990
+17. Dezember 1990
+20. Februar
 1991
+13. Februar
 1992 B
+3. August
 1990
+9. Oktober
 1990
+1. Oktober
 1990
-1991
+16. Dezember 1991
+2. Mai
 1990
+3. August
 1990
+1. August
 1990
+26. Juni
 1990
-1993 N
+1. September 1993 N
+14. März
 1995 B
-1990
-1995 B
+24. September 1990
+27. Dezember 1995 B
+3. Juni
 1991
+31. August
 1990
+19. Oktober
 1990
+13. August
 1990
+2. März
 1992
-1994
+7. September 1994
+19. Oktober
 1999
+6. Juni
 1997 B
+21. August
 1990
+4. Februar
 1991
+19. Juli
 1991
+6. März
 1992
 
 27. April
-2. September
+1994
+2. September 1990
 28. März
+1992
 16. Mai
+1993
 1. Februar
+1996
 4. Januar
-4. November
+1991
+4. November 1993
 15. Juli
+1992
 3. Januar
+1991
 23. Juli
-12. September
+1993
+12. September 1992
 13. Juni
+1991
 16. Januar
+1991
 22. März
+1991
 14. März
-2. September
-8. November
+1992
+2. September 1990
+8. November 1990
 31. Oktober
+1990
 15. Januar
-2. September
-2. September
-2. September
-2. September
+1992
+2. September 1990
+2. September 1990
+2. September 1990
+2. September 1990
 6. März
+1992
 13. April
-24. Oktober
-26. Januar
-3. Juli
-30. September
-18. November
-12. September
-1. April
-7. September
-20. Dezember
-6. Juli
-20. September
-6. März
-18. August
-5. April
-
-1994
-1990
-1992
-1993
-1996
-1991
-1993
-1992
-1991
-1993
-1992
-1991
-1991
-1991
-1992
-1990
-1990
-1990
-1992
-1990
-1990
-1990
-1990
-1992
 1995
+24. Oktober
 1990
+26. Januar
 1996
+3. Juli
 1991
-1990
-1990
-1990
+30. September 1990
+18. November 1990
+12. September 1990
+1. April
 1992
-1994
-1999
+7. September 1994
+20. Dezember 1999
+6. Juli
 1997
-1990
+20. September 1990
+6. März
 1991
+18. August
 1991
+5. April
 1992
+
+6
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
@@ -1196,7 +1173,10 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Dominica
 Dominikanische Republik
@@ -1244,188 +1224,156 @@ Kirgisistan
 Kiribati*
 
 13. März
+1991
 11. Juni
-6. Dezember
+1991
+6. Dezember 1990
 23. März
+1990
 10. Juli
+1990
 3. August
+1994
 21. Oktober
-13. August
-20. Juni
-7. August
-9. Februar
-8. August
-2. Juni
-5. Februar
-5. November
-11. Mai
-6. Juni
-13. Juli
-20. August
-14. Januar
-8. Juni
-20. April
-10. August
-11. Dezember
-5. September
-15. Juni
-13. Juli
-28. September
-28. Oktober
-5. September
-3. Oktober
-14. Mai
-22. April
-1. Mai
-24. Mai
-15. Oktober
-11. Januar
-13. Dezember
-4. Juni
-12. August
-3. April
-30. Juli
-7. Oktober
-11. Dezember
-
-24
-
-In-Kraft-Treten
-
-1991
-1991
-1990
-1990
-1990
-1994
 1991 B
+13. August
 1993
+20. Juni
 1991
+7. August
 1990
+9. Februar
 1994
+8. August
 1990
+2. Juni
 1994 B
+5. Februar
 1990
-1990
+5. November 1990
+11. Mai
 1993
+6. Juni
 1990
+13. Juli
 1990 B
+20. August
 1990
+14. Januar
 1991
+8. Juni
 1995
+20. April
 1990
+10. August
 1990
-1992 B
-1990
+11. Dezember 1992 B
+5. September 1990
+15. Juni
 1994 B
+13. Juli
 1994
+28. September 1992
+28. Oktober
 1992
-1992
+5. September 1991
+3. Oktober
 1991
+14. Mai
 1991
-1991
+22. April
 1994
+1. Mai
 1991
+24. Mai
 1991
+15. Oktober
 1992 B
+11. Januar
 1993
-1991
+13. Dezember 1991
+4. Juni
 1992 B
+12. August
 1994
+3. April
 1995
+30. Juli
 1990
+7. Oktober
 1994 B
-1995 B
+11. Dezember 1995 B
 
 12. April
+1991
 11. Juli
+1991
 5. Januar
-2. September
-2. September
-2. September
-20. November
-12. September
+1991
+2. September 1990
+2. September 1990
+2. September 1994
+20. November 1991
+12. September 1993
 20. Juli
-6. September
+1991
+6. September 1990
 11. März
-7. September
+1994
+7. September 1990
 2. Juli
-2. September
-5. Dezember
+1994
+2. September 1990
+5. Dezember 1990
 10. Juni
-2. September
-2. September
-19. September
+1993
+2. September 1990
+2. September 1990
+19. September 1990
 13. Februar
+1991
 8. Juli
-2. September
-9. September
+1995
+2. September 1990
+9. September 1990
 10. Januar
+1993
 5. Oktober
+1990
 15. Juli
+1994
 12. August
+1994
 28. Oktober
-27. November
+1992
+27. November 1992
 5. Oktober
-2. November
+1991
+2. November 1991
 13. Juni
+1991
 22. Mai
+1994
 31. Mai
+1991
 23. Juni
-14. November
+1991
+14. November 1992
 10. Februar
+1993
 12. Januar
+1992
 4. Juli
-11. September
+1992
+11. September 1994
 3. Mai
-2. September
-6. November
+1995
+2. September 1990
+6. November 1994
 10. Januar
-
-1991
-1991
-1991
-1990
-1990
-1994
-1991
-1993
-1991
-1990
-1994
-1990
-1994
-1990
-1990
-1993
-1990
-1990
-1990
-1991
-1995
-1990
-1990
-1993
-1990
-1994
-1994
-1992
-1992
-1991
-1991
-1991
-1994
-1991
-1991
-1992
-1993
-1992
-1992
-1994
-1995
-1990
-1994
 1996
+
+24
 
 0.107
 
@@ -1435,7 +1383,10 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Kolumbien*
 Komoren
@@ -1481,415 +1432,362 @@ Neuseeland*
 Nicaragua
 
 28. Januar
+1991
 22. Juni
+1993
 14. Oktober
-27. September
-21. September
-20. November
+1993 B
+27. September 1990
+21. September 1990
+20. November 1991
 12. Oktober
-21. August
-21. Oktober
-8. Mai
-10. März
-14. April
-14. Mai
-4. Juni
-15. April
-22. Dezember
-31. Januar
-7. März
-19. März
-2. Januar
-17. Februar
-11. Februar
-20. September
-30. September
-21. Juni
-4. Oktober
-16. Mai
-26. Juli
-2. Dezember
-21. September
-5. Mai
-26. Januar
-21. Juni
-5. Juli
-23. Oktober
-26. April
-15. Juli
-30. September
-27. Juli
-14. September
-6. April
-5. Oktober
-
-In-Kraft-Treten
-
-1991
-1993
-1993 B
-1990
-1990
-1991
 1992 N
+21. August
 1991
+21. Oktober
 1991
+8. Mai
 1991 B
+10. März
 1992
+14. April
 1992 B
+14. Mai
 1991
+4. Juni
 1993
+15. April
 1993 B
-1995
+22. Dezember 1995
+31. Januar
 1992 B
+7. März
 1994
+19. März
 1991
+2. Januar
 1991 B
+17. Februar
 1995 B
+11. Februar
 1991
-1990
-1990
+20. September 1990
+30. September 1990
+21. Juni
 1993
+4. Oktober
 1993
+16. Mai
 1991
+26. Juli
 1990 B
-1993 N
+2. Dezember 1993 N
+21. September 1990
+5. Mai
+1993 B
+26. Januar
+1993 B
+21. Juni
+1993 B
+5. Juli
 1990
-1993 B
-1993 B
-1993 B
-1990
+23. Oktober
 2006 N
+26. April
 1994
+15. Juli
 1991 B
-1990
+30. September 1990
+27. Juli
 1994 B
-1990
+14. September 1990
+6. April
 1993
+5. Oktober
 1990
 
 27. Februar
+1991
 22. Juli
-13. November
+1993
+13. November 1993
 27. Oktober
+1990
 21. Oktober
-20. Dezember
+1990
+20. Dezember 1991
 8. Oktober
-20. September
-20. November
+1991
+20. September 1991
+20. November 1991
 7. Juni
+1991
 9. April
+1992
 14. Mai
+1992
 13. Juni
+1991
 4. Juli
+1993
 15. Mai
+1993
 21. Januar
-1. März
-6. April
-18. April
-1. Februar
-19. März
-13. März
-20. Oktober
-30. Oktober
-21. Juli
-3. November
-15. Juni
-2. September
-17. September
-21. Oktober
-4. Juni
-25. Februar
-21. Juli
-2. September
-3. Juni
-26. Mai
-14. August
-30. Oktober
-26. August
-14. Oktober
-6. Mai
-4. November
-
-1991
-1993
-1993
-1990
-1990
-1991
-1991
-1991
-1991
-1991
-1992
-1992
-1991
-1993
-1993
 1996
+1. März
 1992
+6. April
 1994
+18. April
 1991
+1. Februar
 1991
+19. März
 1995
+13. März
 1991
+20. Oktober
 1990
+30. Oktober
 1990
+21. Juli
 1993
-1993
+3. November 1993
+15. Juni
 1991
+2. September 1990
+17. September 1991
+21. Oktober
 1990
-1991
-1990
+4. Juni
 1993
+25. Februar
 1993
+21. Juli
 1993
-1990
+2. September 1990
+3. Juni
 2006
+26. Mai
 1994
+14. August
 1991
+30. Oktober
 1990
+26. August
 1994
+14. Oktober
 1990
+6. Mai
 1993
-1990
+4. November 1990
 
 25
 
 0.107
 
-Vertragsstaaten
-
 Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Niederlande* **
-6. Februar
 Aruba*
-18. Dezember
-Niederländische Antillen* 17. Dezember
+Niederländische Antillen*
 Niger
-30. September
 Nigeria
-19. April
 Niue
-20. Dezember
 Norwegen* **
-8. Januar
 Oman*
-9. Dezember
 Österreich* **
-6. August
 Pakistan
-12. November
 Palau
-4. August
 Panama
-12. Dezember
 Papua-Neuguinea
-2. März
 Paraguay
-25. September
 Peru
-4. September
 Philippinen
-21. August
 Polen*
-7. Juni
 Portugal* **
-21. September
 Ruanda
-24. Januar
 Rumänien
-28. September
 Russland
-16. August
 Salomoninseln
-10. April
 Sambia
-6. Dezember
 Samoa*
-29. November
 San Marino
-25. November
 São Tomé und Príncipe
-14. Mai
 Saudi-Arabien*
-26. Januar
 Schweden**
-29. Juni
 Schweiz*
-24. Februar
 Senegal
-31. Juli
 Serbien
-12. März
 Seychellen
-7. September
 Sierra Leone
-18. Juni
 Simbabwe
-11. September
 Singapur*
-5. Oktober
 Slowakei* **
-28. Mai
 Slowenien*
-6. Juli
 Spanien*
-6. Dezember
 Sri Lanka
-12. Juli
 St. Kitts und Nevis
-24. Juli
 St. Lucia
-16. Juni
-St. Vincent und die Grenadinen 26. Oktober
+St. Vincent und die Grenadinen
 Südafrika
-16. Juni
 Sudan
-3. August
-26
 
-In-Kraft-Treten
-
+6. Februar
 1995
-2000
-1997
-1990
+18. Dezember 2000
+17. Dezember 1997
+30. September 1990
+19. April
 1991
-1995 B
+20. Dezember 1995 B
+8. Januar
 1991
-1996 B
+9. Dezember 1996 B
+6. August
 1992
-1990
+12. November 1990
+4. August
 1995 B
-1990
+12. Dezember 1990
+2. März
 1993
+25. September 1990
+4. September 1990
+21. August
 1990
-1990
-1990
+7. Juni
 1991
-1990
+21. September 1990
+24. Januar
 1991
+28. September 1990
+16. August
 1990
-1990
+10. April
 1995 B
-1991
-1994
+6. Dezember 1991
+29. November 1994
+25. November 1991 B
+14. Mai
 1991 B
-1991 B
+26. Januar
 1996 B
+29. Juni
 1990
+24. Februar
 1997
+31. Juli
 1990
+12. März
 2001 N
-1990 B
+7. September 1990 B
+18. Juni
 1990
-1990
+11. September 1990
+5. Oktober
 1995 B
+28. Mai
 1993 N
+6. Juli
 1992 N
-1990
+6. Dezember 1990
+12. Juli
 1991
+24. Juli
 1990
+16. Juni
 1993
+26. Oktober
 1993
+16. Juni
 1995
+3. August
 1990
 
 8. März
-18. Dezember
-17. Dezember
+1995
+18. Dezember 2000
+17. Dezember 1997
 30. Oktober
+1990
 19. Mai
+1991
 19. Januar
+1996
 7. Februar
+1991
 8. Januar
-5. September
-12. Dezember
-3. September
+1997
+5. September 1992
+12. Dezember 1990
+3. September 1995
 11. Januar
+1991
 1. April
+1993
 25. Oktober
+1990
 4. Oktober
-20. September
+1990
+20. September 1990
 7. Juli
+1991
 21. Oktober
+1990
 23. Februar
+1991
 28. Oktober
-15. September
+1990
+15. September 1990
 10. Mai
+1995
 5. Januar
-29. Dezember
-25. Dezember
+1992
+29. Dezember 1994
+25. Dezember 1991
 13. Juni
+1991
 25. Februar
-2. September
+1996
+2. September 1990
 26. März
-2. September
+1997
+2. September 1990
 27. April
+1992
 7. Oktober
-2. September
+1990
+2. September 1990
 11. Oktober
-4. November
+1990
+4. November 1995
 1. Januar
+1993
 25. Juni
+1991
 5. Januar
+1991
 11. August
-2. September
+1991
+2. September 1990
 16. Juli
-25. November
+1993
+25. November 1993
 16. Juli
-2. September
+1995
+2. September 1990
 
-1995
-2000
-1997
-1990
-1991
-1996
-1991
-1997
-1992
-1990
-1995
-1991
-1993
-1990
-1990
-1990
-1991
-1990
-1991
-1990
-1990
-1995
-1992
-1994
-1991
-1991
-1996
-1990
-1997
-1990
-1992
-1990
-1990
-1990
-1995
-1993
-1991
-1991
-1991
-1990
-1993
-1993
-1995
-1990
+26
 
 0.107
 
@@ -1899,202 +1797,164 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Suriname
-1. März
 Swasiland*
-7. September
 Syrien*
-15. Juli
 Tadschikistan
-26. Oktober
 Tansania
-10. Juni
 Thailand*
-27. März
 Timor-Leste
-16. April
 Togo
-1. August
 Tonga
-6. November
 Trinidad und Tobago
-5. Dezember
 Tschad
-2. Oktober
 Tschechische Republik*
-22. Februar
 Tunesien*
-30. Januar
 Türkei*
-4. April
 Turkmenistan
-20. September
 Tuvalu
-22. September
 Uganda
-17. August
 Ukraine
-28. August
 Ungarn
-7. Oktober
 Uruguay*
-20. November
 Usbekistan
-29. Juni
 Vanuatu
-7. Juli
 Venezuela*
-13. September
-Vereinigte Arabische Emirate* 3. Januar
+Vereinigte Arabische Emirate*
 Vereinigtes Königreich*
-16. Dezember
 Anguilla*
-7. September
 Bermudas*
-7. September
 Britische Jungferninseln*
-7. September
 Falklandinseln*
-7. September
 Insel Man*
-7. September
 Kaimaninseln*
-7. September
 Montserrat*
-7. September
 Pitcairn-Inseln (Ducie,
 Oeno, Henderson und
 Pitcairn)*
-7. September
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)*
-7. September
 Turks- und Caicosinseln*
-7. September
 Vietnam
-28. Februar
 
-In-Kraft-Treten
-
+1. März
 1993
-1995
+7. September 1995
+15. Juli
 1993
+26. Oktober
 1993 B
+10. Juni
 1991
+27. März
 1992 B
+16. April
 2003 B
+1. August
 1990
-1995 B
-1991
+6. November 1995 B
+5. Dezember 1991
+2. Oktober
 1990
+22. Februar
 1993 N
+30. Januar
 1992
+4. April
 1995
-1993 B
-1995 B
+20. September 1993 B
+22. September 1995 B
+17. August
 1990
+28. August
 1991
+7. Oktober
 1991
-1990
+20. November 1990
+29. Juni
 1994 B
+7. Juli
 1993
-1990
+13. September 1990
+3. Januar
 1997 B
-1991
-1994
-1994
-1994
-1994
-1994
-1994
-1994
+16. Dezember 1991
+7. September 1994
+7. September 1994
+7. September 1994
+7. September 1994
+7. September 1994
+7. September 1994
+7. September 1994
 
 31. März
+1993
 7. Oktober
+1995
 14. August
-25. November
+1993
+25. November 1993
 10. Juli
+1991
 26. April
+1992
 16. Mai
-2. September
-6. Dezember
-4. Januar
-1. November
-1. Januar
-29. Februar
-4. Mai
-20. Oktober
-22. Oktober
-16. September
-27. September
-6. November
-20. Dezember
-29. Juli
-6. August
-13. Oktober
-2. Februar
-15. Januar
-7. September
-7. September
-7. September
-7. September
-7. September
-7. September
-7. September
-
-1993
-1995
-1993
-1993
-1991
-1992
 2003
-1990
-1995
+2. September 1990
+6. Dezember 1995
+4. Januar
 1992
-1990
+1. November 1990
+1. Januar
 1993
+29. Februar
 1992
+4. Mai
 1995
+20. Oktober
 1993
+22. Oktober
 1995
-1990
-1991
-1991
-1990
+16. September 1990
+27. September 1991
+6. November 1991
+20. Dezember 1990
+29. Juli
 1994
+6. August
 1993
+13. Oktober
 1990
+2. Februar
 1997
+15. Januar
 1992
-1994
-1994
-1994
-1994
-1994
-1994
-1994
+7. September 1994
+7. September 1994
+7. September 1994
+7. September 1994
+7. September 1994
+7. September 1994
+7. September 1994
 
-1994
+7. September 1994
 
-7. September
+7. September 1994
 
-1994
-
-1994
-1994
+7. September 1994
+7. September 1994
+28. Februar
 1990
 
-7. September
-7. September
-2. September
-
-1994
-1994
-1990
+7. September 1994
+7. September 1994
+2. September 1990
 
 27
 
@@ -2106,7 +1966,8 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
 Zentralafrikanische Republik
 Zypern
@@ -2119,7 +1980,7 @@ Zypern
 
 28
 
-In-Kraft-Treten
+Inkrafttreten
 
 1992
 1991
@@ -2147,11 +2008,8 @@ Die Schweiz weist ausdrücklich auf die Pflicht eines jeden Staates hin, die Nor
 des humanitären Völkerrechts und des innerstaatlichen Rechts anzuwenden, soweit
 diese für das Kind einen besseren Schutz und Beistand in bewaffneten Konflikten
 gewährleisten.
-Artikel 5
-...8
-Artikel 7
-Die schweizerische Bürgerrechtsgesetzgebung, die keinen Anspruch auf Erwerb der
-schweizerischen Staatsangehörigkeit einräumt, bleibt vorbehalten.
+Artikel 58
+Artikel 79
 Artikel 10 Absatz 1
 Die schweizerische Gesetzgebung, die bestimmten Kategorien von Ausländerinnen
 und Ausländern keinen Familiennachzug gewährt, bleibt vorbehalten.
@@ -2162,18 +2020,19 @@ Artikel 40
 Das schweizerische Jugendstrafverfahren, das weder einen bedingungslosen
 Anspruch auf einen Beistand noch die organisatorische und personelle Trennung
 zwischen untersuchenden und urteilenden Behörden sicherstellt, bleibt vorbehalten.
-Die Bundesgesetzgebung über die Organisation der Strafrechtspflege, die im Fall der
-erstinstanzlichen Beurteilung durch das oberste Gericht eine Ausnahme vom Recht
-vorsieht, einen Schuldspruch oder eine Verurteilung von einer höheren Instanz
-überprüfen zu lassen, bleibt vorbehalten.
-...9
+...10
+...11
 
 7
 8
 9
+10
+11
 
 Art. 1 Abs. 1 des BB vom 13. Dez. 1996 (AS 1998 2053)
 AS 2004 3877
+AS 2007 3839
+AS 2007 3839
 AS 2004 339 813
 
 29
