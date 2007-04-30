@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1679_1679_1679"
 title: "Ordinanza del 29 maggio 1996 sugli stupefacenti e le sostanze psicotrope (Ordinanza sugli stupefacenti, O Stup)"
 short: "O Stup"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1679_1679_1679/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1679_1679_1679-20040901-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1679_1679_1679/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1679_1679_1679-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli stupefacenti e le sostanze psicotrope
 812.121.1
 
 (Ordinanza sugli stupefacenti, O Stup)
-del 29 maggio 1996 (Stato 7 settembre 2004)
+del 29 maggio 1996 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 e 31 della legge del 3 ottobre 19511 sugli stupefacenti (LStup),2
@@ -56,17 +56,17 @@ RU 1996 1679
 1
 RS 812.121
 2
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 3
-Nuovo termine giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuovo termine giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 4
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 5
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 
 1
 
@@ -118,7 +118,8 @@ stupefacenti) autorizzati dal Cantone a procurarsi, detenere e utilizzare stupef
 k.
 
 degli istituti scientifici autorizzati dal Cantone a coltivare piante o funghi per
-estrarne stupefacenti e a procurarsi, detenere e utilizzare stupefacenti nel limite del loro fabbisogno, con i loro numeri di identificazione EAN-L e il
+estrarne stupefacenti e a procurarsi, detenere e utilizzare stupefacenti nel
+limite del loro fabbisogno, con i loro numeri di identificazione EAN-L e il
 nome del responsabile degli stupefacenti (art. 14 cpv. 2 LStup);
 
 l.
@@ -134,15 +135,16 @@ Eccezioni
 1 Gli stupefacenti parzialmente esclusi dal controllo (art. 3 lett. b), nonché gli stu-
 
 pefacenti ottenibili in piccoli quantitativi senza prescrizione medica (art. 3 lett. c)
-non sono soggetti alle restrizioni previste per gli altri stupefacenti dagli articoli seguenti:
+non sono soggetti alle restrizioni previste per gli altri stupefacenti dagli articoli
+seguenti:
 6
 7
 
 2
 
-Nuovo testo giusta il n. I1 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I1 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 
 812.121.1
 
@@ -222,31 +224,29 @@ Domande
 
 1 Le ditte e le persone che intendono coltivare piante o funghi per estrarre stupefa-
 
-centi, fabbricare, trasformare stupefacenti o farne commercio devono chiedere all’Istituto l’autorizzazione prescritta dall’articolo 4 LStup, fornendo le indicazioni e i
-documenti seguenti:
-a.
+centi, fabbricare, trasformare stupefacenti o farne commercio devono chiedere
+all’Istituto l’autorizzazione prescritta dall’articolo 4 LStup, fornendo le indicazioni e
+i documenti seguenti:
 
 8
 
-1.
-
-società con o senza personalità giuridica:
-– designazione della ditta,
-
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 
 3
 
 812.121.1
+a.
 
-Sostanze terapeutiche
-
-–
+1.
 
 2.
 
-nome e cognome della persona responsabile dell’esercizio tecnico
+Sostanze terapeutiche
+
+società con o senza personalità giuridica:
+– designazione della ditta,
+– nome e cognome della persona responsabile dell’esercizio tecnico
 e del commercio di stupefacenti, o
 persone fisiche: nome e cognome;
 
@@ -284,10 +284,10 @@ i.
 
 descrizione della superficie coltivata, dei locali e delle installazioni.
 
-2 Gli intermediari (mediatori, agenti di cambio, agenti) che trattano stupefacenti de-
+2 Gli intermediari (mediatori, agenti di cambio, agenti) che trattano stupefacenti
 
-vono richiedere un’autorizzazione all’Istituto, fornendo le indicazioni previste dal
-capoverso 1 lettere a-e, g e h.
+devono richiedere un’autorizzazione all’Istituto, fornendo le indicazioni previste dal
+capoverso 1 lettere a–e, g e h.
 Art. 6
 
 Fabbricazione
@@ -315,25 +315,24 @@ rilasciati da scuole universitarie svizzere o estere, se le necessarie conoscenz
 
 rilasciata solamente ai titolari di un’autorizzazione di fabbricare e di trasformare
 stupefacenti, agli istituti scientifici o alle persone da essi incaricate della coltivazione
-sulla base di un contratto scritto. Tale contratto deve contenere indicazioni precise
-circa la specie di piante o di funghi e la grandezza della superficie coltivata, nonché
-prevedere l’obbligo per il committente di acquistare l’intero raccolto del mandatario.
 9
 
 4
 
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 
 812.121.1
 
 Stupefacenti - O
 
+sulla base di un contratto scritto. Tale contratto deve contenere indicazioni precise
+circa la specie di piante o di funghi e la grandezza della superficie coltivata, nonché
+prevedere l’obbligo per il committente di acquistare l’intero raccolto del mandatario.
 Un esemplare del contratto, firmato dalle due parti, deve essere presentato
 all’Istituto con la domanda di autorizzazione.10
-5 L’autorizzazione
+5 L’autorizzazione a fabbricare e lavorare stupefacenti include l’autorizzazione a
 
-a fabbricare e lavorare stupefacenti include l’autorizzazione a
 farne commercio, se il responsabile dell’esercizio tecnico risponde ugualmente del
 commercio di stupefacenti. In caso contrario, deve essere designato un responsabile
 in conformità con l’articolo 7 capoverso 2.
@@ -343,7 +342,8 @@ Commercio
 
 1 L’autorizzazione a commerciare stupefacenti è rilasciata alle ditte e alle persone
 
-che sono iscritte nel registro principale di commercio (libro delle ditte) e che si occupano prevalentemente di commercio di medicamenti o di prodotti chimici.
+che sono iscritte nel registro principale di commercio (libro delle ditte) e che si
+occupano prevalentemente di commercio di medicamenti o di prodotti chimici.
 2 Il responsabile del commercio di stupefacenti deve possedere uno dei titoli scienti-
 
 fici previsti nell’articolo 6 capoverso 3.11
@@ -357,21 +357,29 @@ Art. 9
 
 Fornitura
 
-1 Le ditte e le persone autorizzate a commerciare stupefacenti possono fornirli su or-
+1 Le ditte e le persone autorizzate a commerciare stupefacenti possono fornirli su
 
-dinazione scritta o effettuata in un’altra forma approvata dall’Istituto13:
+ordinazione scritta o effettuata in un’altra forma approvata dall’Istituto13:
+
+10
+11
+12
+13
+
 a.
 
 alle ditte e alle persone titolari dell’autorizzazione di cui all’articolo 13;
 
 b.
 
-ai farmacisti responsabili di una farmacia pubblica o di una farmacia di ospedale (art. 9 LStup);
+ai farmacisti responsabili di una farmacia pubblica o di una farmacia di
+ospedale (art. 9 LStup);
 
 c.
 
 ai medici, dentisti e veterinari abilitati all’esercizio della loro professione, a
-condizione che il loro diritto di procurarsi stupefacenti non sia limitato da disposizioni cantonali;
+condizione che il loro diritto di procurarsi stupefacenti non sia limitato da
+disposizioni cantonali;
 
 d.
 
@@ -381,23 +389,14 @@ e.
 
 alle organizzazioni nazionali o internazionali titolari dell’autorizzazione di
 cui all’articolo 16.
-
-2 Durante i due anni che seguono l’immissione sul mercato di un preparato conte-
-
-nente uno stupefacente, le ditte e le persone possono fornire, su ordinazione scritta
-10
-11
-12
-13
-
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo termine giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo termine giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 5
 
@@ -405,6 +404,9 @@ Nuovo termine giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2
 
 Sostanze terapeutiche
 
+2 Durante i due anni che seguono l’immissione sul mercato di un preparato conte-
+
+nente uno stupefacente, le ditte e le persone possono fornire, su ordinazione scritta
 firmata da un medico, da un dentista o da un veterinario, un campione della confezione più piccola commercializzata e approvata dall’Istituto.
 3 Esse possono consegnare a stabilimenti ospedalieri e istituti scientifici, su ordina-
 
@@ -412,7 +414,6 @@ zione scritta del responsabile, i quantitativi di stupefacenti necessari all’e
 di uno studio clinico approvato da un comitato etico e realizzato nel rispetto delle
 buone pratiche cliniche. Alle stesse condizioni, gli stupefacenti menzionati nell’articolo 3 lettera c possono anche essere inviati ai medici.
 4 I campioni e gli stupefacenti destinati a studi clinici sono designati come tali sui
-
 formulari di notifica (art. 57).
 5 Prima di fornire stupefacenti, le ditte e le persone autorizzate devono verificare che
 
@@ -453,8 +454,8 @@ centi, di fabbricare, trasformare stupefacenti (art. 6), di farne il commercio (
 
 6
 
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 
 812.121.1
 
@@ -462,9 +463,10 @@ Stupefacenti - O
 
 di praticarne l’intermediazione (art. 8), intestandola alla ditta o alla persona che ne
 ha fatto domanda.15
-2 L’autorizzazione menziona il nome del responsabile dell’azienda agricola o del-
+2 L’autorizzazione
 
-l’azienda di fabbricazione o di commercio. Qualora non valga per tutti gli stupefacenti, l’autorizzazione indica gli stupefacenti o i gruppi di stupefacenti ammessi
+menziona il nome del responsabile dell’azienda agricola o
+dell’azienda di fabbricazione o di commercio. Qualora non valga per tutti gli stupefacenti, l’autorizzazione indica gli stupefacenti o i gruppi di stupefacenti ammessi
 (compresi i nomi delle sostanze o delle marche).
 Art. 14
 
@@ -497,10 +499,10 @@ Art. 17
 
 Rilascio dei numeri d’identificazione EAN-L
 
-1 Se le ditte, le persone, gli stabilimenti ospedalieri e gli istituti scientifici che ri-
+1 Se le ditte, le persone, gli stabilimenti ospedalieri e gli istituti scientifici che richie-
 
-chiedono un’autorizzazione conformemente agli articoli 13 a 15 non dispongono di
-un numero di identificazione EAN-L, quest’ultimo è attribuito dall’Istituto.16
+dono un’autorizzazione conformemente agli articoli 13 a 15 non dispongono di un
+numero di identificazione EAN-L, quest’ultimo è attribuito dall’Istituto.16
 2 Se le organizzazioni nazionali o internazionali che richiedono un’autorizzazione
 
 conformemente all’articolo 16 non dispongono di un numero di identificazione
@@ -512,10 +514,10 @@ pefacenti indicato nell’autorizzazione.
 15
 16
 
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 
 7
 
@@ -527,7 +529,6 @@ Sostanze terapeutiche
 Durata di validità
 
 1 La durata di validità di un’autorizzazione è di cinque anni al massimo.
-
 2 Se le condizioni sono soddisfatte, l’autorizzazione può essere rinnovata per altri
 cinque anni.
 3 ...17
@@ -547,7 +548,8 @@ Art. 20
 
 Revoca
 
-L’autorizzazione può essere revocata temporaneamente o definitivamente se il responsabile menzionato nella stessa ha commesso un’infrazione intenzionale o ripetute infrazioni colpose a disposizioni della LStup o delle sue ordinanze.
+L’autorizzazione può essere revocata temporaneamente o definitivamente se il
+responsabile menzionato nella stessa ha commesso un’infrazione intenzionale o ripetute infrazioni colpose a disposizioni della LStup o delle sue ordinanze.
 Art. 21
 
 Procedura in caso di estinzione, annullamento o revoca
@@ -579,10 +581,10 @@ per estrarne stupefacenti o alla fabbricazione, trasformazione, commercio o util
 8
 
 Abrogato dal n. I dell’O del 17 ott. 2001 (RU 2001 3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 
 812.121.1
 
@@ -629,11 +631,11 @@ Art. 24
 Nuove sostanze, nuove forme farmaceutiche, nuovi dosaggi
 o grandezze delle confezioni
 
-1 L’autorizzazione
+1 L’autorizzazione prevista dall’articolo 7 LStup deve essere richiesta all’Istituto
 
-prevista dall’articolo 7 LStup deve essere richiesta all’Istituto
 prima che la sostanza o il preparato siano fabbricati, importati, depositati, esportati o
-messi in commercio. Questa disposizione si applica anche alle nuove forme farmaceutiche, ai nuovi dosaggi o alle nuove grandezze di confezione di preparati già autorizzati.
+messi in commercio. Questa disposizione si applica anche alle nuove forme farmaceutiche, ai nuovi dosaggi o alle nuove grandezze di confezione di preparati già
+autorizzati.
 
 20
 
@@ -650,7 +652,8 @@ Sostanze terapeutiche
 l’indicazione della composizione qualitativa e della destinazione d’uso.
 3 Se una nuova sostanza, forma farmaceutica, dosaggio o grandezza di confezione
 
-non dispone di un numero d’identificazione EAN-A (art. 3 lett. a), quest’ultimo è rilasciato e pubblicato dall’Istituto.
+non dispone di un numero d’identificazione EAN-A (art. 3 lett. a), quest’ultimo è
+rilasciato e pubblicato dall’Istituto.
 Art. 25
 
 Divieti
@@ -707,7 +710,6 @@ Art. 2821
 Durata di validità dell’autorizzazione d’importazione
 
 1 L’autorizzazione unica è valida al massimo tre mesi e non può essere ceduta.
-
 2 L’autorizzazione generale d’importazione è valida fino alla fine dell’anno civile in
 
 corso e non può essere ceduta. Alla fine dell’anno, il titolare dell’autorizzazione si
@@ -717,12 +719,13 @@ Art. 2922
 Rilascio dell’autorizzazione d’importazione
 
 L’Istituto trasmette al richiedente il numero necessario di copie dell’autorizzazione
-d’importazione unica o generale, in modo da permettergli di attestare, presso la dogana e le autorità del Paese d’esportazione, il diritto d’importazione. Informa
+d’importazione unica o generale, in modo da permettergli di attestare, presso la
+dogana e le autorità del Paese d’esportazione, il diritto d’importazione. Informa
 l’autorità competente del Paese d’esportazione con una copia dell’autorizzazione.
 Stabilisce le direttive che fissano le modalità d’importazione.
 Art. 3023
 
-Sdoganamento
+Imposizione doganale24
 
 1 L’Ufficio doganale comunica l’importazione all’Istituto.
 2 Quando l’importazione avviene sulla base di un’autorizzazione unica, l’Ufficio
@@ -738,7 +741,8 @@ Prelevamento di campioni
 
 1 In presenza di un funzionario designato dall’Istituto, il destinatario preleva due
 
-campioni tipo da ogni importazione di oppio greggio. Uno di essi serve ad un laboratorio riconosciuto dall’Istituto per determinarne il tenore in morfina; l’altro è inviato all’Istituto. Il risultato dell’analisi è comunicato all’Istituto.
+campioni tipo da ogni importazione di oppio greggio. Uno di essi serve ad un laboratorio riconosciuto dall’Istituto per determinarne il tenore in morfina; l’altro è
+inviato all’Istituto. Il risultato dell’analisi è comunicato all’Istituto.
 2 Tale misura può essere applicata per analogia agli invii di foglie di coca, di cocaina
 
 greggia e di olio greggio di coca, nonché ad altri stupefacenti il cui tenore può essere
@@ -747,13 +751,16 @@ messo in dubbio.
 21
 22
 23
+24
 
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. 38 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 11
 
@@ -769,58 +776,60 @@ Condizioni e durata di validità dell’autorizzazione d’esportazione
 1 L’autorizzazione d’esportazione è rilasciata soltanto su presentazione, da parte del
 
 richiedente, dell’autorizzazione d’importazione del Paese di destinazione. Se dubita
-dell’autenticità dell’autorizzazione d’importazione, l’Istituto procede ai necessari accertamenti.
+dell’autenticità dell’autorizzazione d’importazione, l’Istituto procede ai necessari
+accertamenti.
 2 Per il rilascio di un’autorizzazione speciale a scopo umanitario l’Istituto può dero-
 
 gare alle prescrizioni del capoverso 1.
-3 L’autorizzazione d’esportazione unica è valida al massimo tre mesi e non può es-
+3 L’autorizzazione d’esportazione unica è valida al massimo tre mesi e non può
 
-sere ceduta. La durata di validità dell’autorizzazione d’esportazione non può superare quella dell’autorizzazione d’importazione del Paese destinatario.24
+essere ceduta. La durata di validità dell’autorizzazione d’esportazione non può superare quella dell’autorizzazione d’importazione del Paese destinatario.25
 4 L’autorizzazione generale d’esportazione è valida fino alla fine dell’anno civile in
 
 corso e non può essere ceduta. La durata di validità dell’autorizzazione di esportazione non può superare quella dell’autorizzazione d’importazione del Paese destinatario. Alla fine dell’anno, il titolare dell’autorizzazione si impegna a notificare il
-quantitativo esportato all’Istituto.25
-Art. 3326
+quantitativo esportato all’Istituto.26
+Art. 3327
 
 Rilascio dell’autorizzazione d’esportazione
 
 L’Istituto rilascia al richiedente il numero necessario di copie dell’autorizzazione
-unica o generale d’esportazione, in modo da permettergli di attestare presso la dogana il diritto d’esportazione. Informa l’autorità competente del Paese d’importazione per mezzo di una copia dell’autorizzazione. Stabilisce le direttive fissando le modalità d’esportazione.
-Art. 3427
+unica o generale d’esportazione, in modo da permettergli di attestare presso la dogana il diritto d’esportazione. Informa l’autorità competente del Paese d’importazione
+per mezzo di una copia dell’autorizzazione. Stabilisce le direttive fissando le modalità d’esportazione.
+Art. 3428
 
-Sdoganamento
+Imposizione doganale29
 
 L’Ufficio doganale comunica l’esportazione all’Istituto.
 
-Sezione 4: Disposizioni generali
-Art. 3528
-
-Autorizzazioni inutilizzate
-
-Le autorizzazioni d’importazione e d’esportazione inutilizzate devono essere rimandate all’Istituto nei 15 giorni che seguono la loro scadenza.
-24
 25
 26
 27
 28
+29
 
 12
 
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. 38 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 812.121.1
 
 Stupefacenti - O
 
+Sezione 4: Disposizioni generali
+Art. 3530
+
+Autorizzazioni inutilizzate
+
+Le autorizzazioni d’importazione e d’esportazione inutilizzate devono essere rimandate all’Istituto nei 15 giorni che seguono la loro scadenza.
 Art. 36
 
 Importazione ed esportazione senza autorizzazione
@@ -833,7 +842,7 @@ informa i trasportatori delle merci.
 
 nonché della sua utilizzazione o della sua distruzione (art. 71) e ne informa l’autorità
 cantonale competente.
-Art. 36a29
+Art. 36a31
 
 Trasmissione elettronica di documenti
 
@@ -841,7 +850,8 @@ D’intesa con l’organizzazione internazionale delle Nazioni Unite competente 
 controllo degli stupefacenti « International Narcotics Control Board» (INCB) e con
 la «United Nations Drug Control Programme» (UNDCP), con le autorità competenti
 dei Paesi interessati, nonché con la Direzione generale delle dogane, l’Istituto può
-introdurre la trasmissione elettronica di documenti, per quanto la protezione e la sicurezza dei dati siano garantite.
+introdurre la trasmissione elettronica di documenti, per quanto la protezione e la
+sicurezza dei dati siano garantite.
 Art. 37
 
 Importazione ed esportazione tramite la posta-lettere
@@ -854,19 +864,35 @@ Transito
 1 Il transito di stupefacenti è ammesso se la persona abilitata a disporne può provare
 
 che la spedizione è conforme alle prescrizioni legali del Paese di provenienza e del
-Paese di destinazione.30
+Paese di destinazione.32
 2 La prova che la spedizione verso il nuovo Paese di destinazione è conforme alle
 
 prescrizioni legali dev’essere fornita al momento dell’entrata della merce nel territorio doganale svizzero. In casi giustificati può essere accordato un termine supplementare.
 3 Se la prova non può essere fornita, la merce è trattenuta in conformità con l’arti-
 
 colo 36.
-Art. 39
+
+30
+31
+32
+
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+
+13
+
+812.121.1
+Art. 3933
+
+Sostanze terapeutiche
 
 Punti di controllo
 
 L’importazione, l’esportazione e il transito di stupefacenti devono essere effettuati
-agli uffici doganali principali.
+da determinati uffici doganali designati dall’Amministrazione delle dogane.
 Art. 40
 
 Viaggiatori malati
@@ -875,19 +901,6 @@ Viaggiatori malati
 
 zione, al massimo gli stupefacenti necessari per un mese di cura. Se il loro soggiorno
 in Svizzera dura più di un mese, devono rivolgersi a un medico abilitato all’esercizio
-29
-30
-
-Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-
-13
-
-812.121.1
-
-Sostanze terapeutiche
-
 della professione in Svizzera al fine di ottenere una ricetta per gli stupefacenti necessari.
 2 Essi possono esportare, senza autorizzazione d’esportazione, al massimo gli stupe-
 
@@ -897,7 +910,7 @@ del Paese di destinazione.
 3 Gli stupefacenti di cui all’articolo 8 capoverso 1 LStup sono esclusi dalle agevola-
 
 zioni di cui ai capoversi 1 e 2.
-Art. 40a31
+Art. 40a34
 
 Equipaggiamento d’emergenza
 
@@ -913,9 +926,8 @@ Art. 41
 
 Acquisizione di stupefacenti
 
-1I
+1 I medici, i dentisti e i veterinari abilitati all’esercizio della professione (art. 9
 
-medici, i dentisti e i veterinari abilitati all’esercizio della professione (art. 9
 LStup) possono procurarsi in Svizzera gli stupefacenti di cui hanno bisogno presso
 una farmacia pubblica, oppure presso una ditta o persona autorizzata a commerciare
 stupefacenti, presentando un’ordinazione scritta e firmata di proprio pugno o in
@@ -924,26 +936,29 @@ da disposizioni cantonali. La prima ordinazione presso un fornitore deve essere
 provvista del numero d’identificazione EAN-L e del timbro del medico, del dentista
 o del veterinario.
 
-2 Durante i due anni che seguono l’immissione in commercio di un preparato conte-
-
-nente uno stupefacente commercializzato il cui imballaggio è stato approvato dall’Istituto, i medici, i dentisti e i veterinari possono ordinare come campione una
-volta all’anno presso una fabbrica o una ditta commerciale un campione della confezione più piccola commercializzata.
-3 Con un modulo ufficiale per le ricette (art. 43), i medici e i veterinari possono or-
-
-dinare stupefacenti al fine di costituire scorte per il loro equipaggiamento d’emergenza per casi urgenti in infermerie e per servizi di salvataggio e pronto soccorso
-non collegati a istituti ospedalieri e per cliniche veterinarie riconosciute dall’autorità
-cantonale competente. La ricetta per stupefacenti deve contenere:
-
-31
+33
+34
 
 14
 
+Nuovo testo giusta il n. 38 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
 
 812.121.1
 
 Stupefacenti - O
 
+2 Durante i due anni che seguono l’immissione in commercio di un preparato conte-
+
+nente uno stupefacente commercializzato il cui imballaggio è stato approvato
+dall’Istituto, i medici, i dentisti e i veterinari possono ordinare come campione una
+volta all’anno presso una fabbrica o una ditta commerciale un campione della confezione più piccola commercializzata.
+3 Con un modulo ufficiale per le ricette (art. 43), i medici e i veterinari possono
+
+ordinare stupefacenti al fine di costituire scorte per il loro equipaggiamento d’emergenza per casi urgenti in infermerie e per servizi di salvataggio e pronto soccorso
+non collegati a istituti ospedalieri e per cliniche veterinarie riconosciute dall’autorità
+cantonale competente. La ricetta per stupefacenti deve contenere:
 a.
 
 il nome, l’indirizzo, la firma autografa e il timbro del medico o veterinario
@@ -963,7 +978,7 @@ il nome dello stupefacente, il dosaggio e la forma farmaceutica;
 
 e.
 
-il quantitativo.32
+il quantitativo.35
 
 4 Le scorte di cui al capoverso 3 possono essere utilizzate soltanto su prescrizione
 
@@ -986,17 +1001,26 @@ Prescrizione
 
 1 I medici e i veterinari possono prescrivere stupefacenti soltanto ai pazienti o agli
 
-animali che hanno essi stesso visitato.33
+animali che hanno essi stesso visitato.36
 2 Per i pazienti ambulatoriali gli stupefacenti possono essere prescritti solamente
 
 mediante i moduli ufficiali per ricette. La ricetta per stupefacenti indica:
-
-32
-33
-
 a.
 
+35
+36
+
 il nome, l’indirizzo, la firma autografa e il timbro del medico che ha prescritto lo stupefacente;
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+
+15
+
+812.121.1
+
+Sostanze terapeutiche
 
 b.
 
@@ -1018,20 +1042,10 @@ f.
 
 le istruzioni per l’uso.
 
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-
-15
-
-812.121.1
-
-Sostanze terapeutiche
-
 3 La prescrizione di stupefacenti deve essere vistata di proprio pugno dal medico o
 
-veterinario e il documento corrispondente deve essere conservato nella cartella medica del paziente o dell’animale.34
+veterinario e il documento corrispondente deve essere conservato nella cartella
+medica del paziente o dell’animale.37
 4 Le ricette ufficiali per stupefacenti rilasciate dai veterinari indicano:
 
 a.
@@ -1071,44 +1085,42 @@ della cura.
 6 Negli istituti ospedalieri, nelle infermerie o nei servizi di salvataggio e di pronto
 
 soccorso non collegati a istituti ospedalieri e nelle cliniche veterinarie, il medico o il
-veterinario responsabile può delegare al personale qualificato la competenza di dispensare medicamenti sotto la propria responsabilità in situazioni d’emergenza. Il
+veterinario responsabile può delegare al personale qualificato la competenza di
+dispensare medicamenti sotto la propria responsabilità in situazioni d’emergenza. Il
 personale qualificato ne informa quanto rapidamente possibile il medico o veterinario responsabile. Le modalità corrispondenti devono essere fissate per scritto dalla
 persona responsabile. Il personale interessato deve esserne messo al corrente in
-modo adeguato.35
+modo adeguato.38
 7 L’Istituto fornisce, al prezzo ufficiale, i moduli per ricette per stupefacenti ai Can-
 
-toni, che li trasmettono ai medici e ai veterinari abilitati.36
+toni, che li trasmettono ai medici e ai veterinari abilitati.39
+
+37
+38
+39
+
+16
+
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
+
+812.121.1
+
+Stupefacenti - O
+
 Art. 44
 
 Prescrizione semplificata
 
 1 Gli stupefacenti che figurano negli elenchi di cui nell’articolo 3 lettere b e c sono
 
-prescritti mediante ricetta normale.37
+prescritti mediante ricetta normale.40
 2 Il quantitativo prescritto non deve eccedere quanto è necessario per un mese di
 
 cura. Se le circostanze lo giustificano e nel rispetto dell’articolo 11 LStup, questa
 durata può essere prolungata fino ad una durata massima di sei mesi. In tal caso, il
-
-34
-35
-36
-37
-
-16
-
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-
-812.121.1
-
-Stupefacenti - O
-
 medico che prescrive lo stupefacente deve indicare sulla ricetta la durata precisa
 della cura. Oltre questo termine è necessaria una nuova ricetta.
 
@@ -1142,9 +1154,12 @@ su ricetta di un medico o di un veterinario straniero abilitato all’esercizio
 della professione nella zona di confine, se la farmacia si trova in questa zona
 (art. 10 cpv. 2 LStup).
 
-3 Se il medico non dispone altrimenti, è vietato ripetere la dispensa degli stupefacenti
+3 Se il medico non dispone altrimenti, è vietato ripetere la dispensa degli stupefa-
 
-figuranti in una ricetta. Alle seguenti condizioni, è fatta eccezione per:
+centi figuranti in una ricetta. Alle seguenti condizioni, è fatta eccezione per:
+
+40
+
 a.
 
 la ripetizione della dispensa di stupefacenti di cui all’articolo 3 lettera b durante un mese al massimo dalla data di compilazione della ricetta. In tal caso
@@ -1159,12 +1174,8 @@ la ripetizione della dispensa di stupefacenti di cui all’articolo 3 lettera c,
 condizione che il quantitativo dispensato non ecceda quanto è necessario per
 un mese di cura.
 
-4 I farmacisti possono dispensare senza ricetta gli stupefacenti di cui all’articolo 3
-
-lettera c nel quantitativo necessario per una settimana di cura. Se la forma farmaceutica rende improbabile un abuso, possono derogare alla restrizione della durata.
-5 Se le circostanze relative al commercio di stupefacenti destano il sospetto di un
-
-abuso, il farmacista, eventualmente assieme al medico o al veterinario che ha prescritto gli stupefacenti o all’autorità cantonale competente, procede ai necessari
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 
 17
 
@@ -1172,13 +1183,19 @@ abuso, il farmacista, eventualmente assieme al medico o al veterinario che ha pr
 
 Sostanze terapeutiche
 
+4 I farmacisti possono dispensare senza ricetta gli stupefacenti di cui all’articolo 3
+lettera c nel quantitativo necessario per una settimana di cura. Se la forma farmaceutica rende improbabile un abuso, possono derogare alla restrizione della durata.
+5 Se le circostanze relative al commercio di stupefacenti destano il sospetto di un
+
+abuso, il farmacista, eventualmente assieme al medico o al veterinario che ha prescritto gli stupefacenti o all’autorità cantonale competente, procede ai necessari
 chiarimenti. In un caso siffatto gli stupefacenti possono essere forniti soltanto se i
-chiarimenti lasciano apparire infondato il sospetto.38
+chiarimenti lasciano apparire infondato il sospetto.41
 Art. 46
 
 Durata di validità delle ricette mediche
 
-Una ricetta per stupefacenti è valida al massimo un mese a partire dalla data di compilazione, salvo se il medico o il veterinario ha prescritto gli stupefacenti per una durata più lunga (art. 43 cpv. 5 e art. 44 cpv. 2).
+Una ricetta per stupefacenti è valida al massimo un mese a partire dalla data di compilazione, salvo se il medico o il veterinario ha prescritto gli stupefacenti per una
+durata più lunga (art. 43 cpv. 5 e art. 44 cpv. 2).
 Art. 47
 
 Ricette di medici o veterinari non abilitati ad esercitare
@@ -1207,23 +1224,16 @@ Art. 49
 
 Altre forniture dei farmacisti
 
-1 Prima di fornire stupefacenti a medici, dentisti o veterinari i farmacisti devono ac-
+1 Prima di fornire stupefacenti a medici, dentisti o veterinari i farmacisti devono
 
-certarsi che essi abbiano il diritto di acquisirli.
+accertarsi che essi abbiano il diritto di acquisirli.
 2 I farmacisti che forniscono stupefacenti a titolo professionale ad altri farmacisti, ad
 
 istituti scientifici oppure a organizzazioni nazionali o internazionali sono parificati ai
 titolari di un’autorizzazione per il commercio di stupefacenti e devono attenersi a
 tutte le disposizioni ad essi applicabili.
 
-Sezione 3: Altre istituzioni e organizzazioni
-Art. 50
-
-Stabilimenti ospedalieri
-
-1 Gli stabilimenti ospedalieri autorizzati (art. 14) possono procurarsi gli stupefacenti
-
-presso una ditta di fabbricazione o di commercio, una farmacia pubblica o una far38
+41
 
 18
 
@@ -1233,11 +1243,19 @@ Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2
 
 Stupefacenti - O
 
-macia di ospedale autorizzata, mediante un’ordinazione scritta o in un’altra forma
-approvata dall’Istituto.
-2 Il responsabile degli stupefacenti (art. 14) provvede all’organizzazione interna del-
+Sezione 3: Altre istituzioni e organizzazioni
+Art. 50
 
-l’acquisizione, dello stoccaggio, della consegna e del controllo degli stupefacenti.
+Stabilimenti ospedalieri
+
+1 Gli stabilimenti ospedalieri autorizzati (art. 14) possono procurarsi gli stupefacenti
+
+presso una ditta di fabbricazione o di commercio, una farmacia pubblica o una farmacia di ospedale autorizzata, mediante un’ordinazione scritta o in un’altra forma
+approvata dall’Istituto.
+2 Il
+
+responsabile degli stupefacenti (art. 14) provvede all’organizzazione interna
+dell’acquisizione, dello stoccaggio, della consegna e del controllo degli stupefacenti.
 Art. 51
 
 Istituti scientifici
@@ -1271,22 +1289,18 @@ sottostanno alle disposizioni del capoverso 1. Vanno depositati in modo da esser
 inaccessibili alle persone non autorizzate.
 Art. 54
 
-Deposito doganale
+Depositi doganali e depositi franchi doganali42
 
-1 Il deposito di stupefacenti in un deposito doganale è permesso soltanto con un’au-
+1 Il deposito di stupefacenti in un deposito doganale aperto o in un deposito franco
 
-torizzazione dell’Istituto.
-2 Per esportare gli stupefacenti che vi sono depositati occorre ottenere l’autorizza-
+doganale è permesso soltanto con un’autorizzazione dell’Istituto.43
+42
+43
 
-zione dell’Istituto.
-Art. 55
-
-Designazione ed etichettatura
-
-1 Gli stupefacenti possono essere messi in commercio in Svizzera soltanto con l’indi-
-
-cazione della loro DCI (denominazione comune internazionale) o del nome di marca. L’etichetta deve pure indicare il dosaggio o il tenore nonché il quantitativo di
-stupefacente contenuto in ogni confezione. Nel foglietto illustrativo devono essere
+Nuovo testo giusta il n. 38 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 38 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 19
 
@@ -1294,10 +1308,23 @@ stupefacente contenuto in ogni confezione. Nel foglietto illustrativo devono ess
 
 Sostanze terapeutiche
 
-riportate le indicazioni relative alle precauzioni da prendere e le avvertenze necessarie alla sicurezza dei pazienti.
-2 Le confezioni di stupefacenti destinate ad essere immesse sul mercato svizzero de-
+2 Per esportare gli stupefacenti che vi sono depositati occorre ottenere l’autorizza-
 
-vono essere provviste di un contrassegno rilasciato dall’Istituto. Con il consenso dell’Istituto, è sufficiente una riproduzione fedele del contrassegno.
+zione dell’Istituto.
+Art. 55
+
+Designazione ed etichettatura
+
+1 Gli stupefacenti possono essere messi in commercio in Svizzera soltanto con l’in-
+
+dicazione della loro DCI (denominazione comune internazionale) o del nome di
+marca. L’etichetta deve pure indicare il dosaggio o il tenore nonché il quantitativo di
+stupefacente contenuto in ogni confezione. Nel foglietto illustrativo devono essere
+riportate le indicazioni relative alle precauzioni da prendere e le avvertenze necessarie alla sicurezza dei pazienti.
+2 Le confezioni di stupefacenti destinate ad essere immesse sul mercato svizzero
+
+devono essere provviste di un contrassegno rilasciato dall’Istituto. Con il consenso
+dell’Istituto, è sufficiente una riproduzione fedele del contrassegno.
 3 Nel commercio internazionale gli stupefacenti devono essere designati con la loro
 DCI (denominazione comune internazionale) oppure, in sua mancanza, con il nome
 utilizzato nelle convenzioni internazionali ratificate dalla Svizzera.
@@ -1309,11 +1336,12 @@ Pubblicità e informazione
 1 È vietata ogni pubblicità di stupefacenti rivolta al pubblico (media, vetrine, punti
 
 vendita).
-2 L’informazione professionale e la pubblicità rivolte al personale medico non de-
+2 L’informazione
 
-vono contenere informazioni false o ingannevoli. Il preparato raccomandato deve
+professionale e la pubblicità rivolte al personale medico non
+devono contenere informazioni false o ingannevoli. Il preparato raccomandato deve
 essere designato in modo esplicito e ben visibile come un medicamento sottoposto al
-controllo previsto dalla LStup.39
+controllo previsto dalla LStup.44
 
 Capitolo 7: Controllo
 Sezione 1: In generale
@@ -1327,34 +1355,37 @@ persone indicate nell’articolo 4 LStup, come pure le forniture dei farmacisti 
 all’Istituto mediante un formulario ufficiale di notifica. Sono pure soggetti a questa
 disposizione i campioni di stupefacenti, nonché i ritorni ai fornitori o all’autorità
 cantonale competente. Per gli invii di stupefacenti da distruggere, l’autorità cantonale competente può accettare modi di notifica diversi.
-2 La notifica deve essere effettuata nei trenta giorni dalla fornitura.40
-3 La notifica deve indicare:
+2 La notifica deve essere effettuata nei trenta giorni dalla fornitura.45
 
-39
-40
+44
+45
 
 20
 
-a.
-
-la ragione sociale, il numero d’identificazione EAN-L (art. 3 lett. g-l), il codice di avviamento postale e il domicilio commerciale del fornitore;
-
-b.
-
-la ragione sociale, il numero d’identificazione EAN-L (art. 3 lett. g-l), il codice di avviamento postale e il domicilio commerciale del destinatario;
-
-c.
-
-la data di fornitura;
-
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
 
 812.121.1
 
 Stupefacenti - O
+
+3 La notifica deve indicare:
+
+a.
+
+la ragione sociale, il numero d’identificazione EAN-L (art. 3 lett. g-l), il
+codice di avviamento postale e il domicilio commerciale del fornitore;
+
+b.
+
+la ragione sociale, il numero d’identificazione EAN-L (art. 3 lett. g-l), il
+codice di avviamento postale e il domicilio commerciale del destinatario;
+
+c.
+
+la data di fornitura;
 
 d.
 
@@ -1362,7 +1393,7 @@ la designazione della merce fornita, con i corrispondenti numeri d’identificaz
 
 e.
 
-il quantitativo esatto in peso o in unità.41
+il quantitativo esatto in peso o in unità.46
 
 4 Deve essere effettuata una notifica separata per ogni genere di stupefacente, gran-
 
@@ -1378,15 +1409,15 @@ Bollettini di consegna
 Il fornitore di stupefacenti spedisce la merce con un bollettino di consegna.
 Art. 59
 
-Contabilità e rendiconto42
+Contabilità e rendiconto47
 
 1 Per ogni stupefacente o per ogni preparato che contiene stupefacenti sono prescritte
 
-le seguenti indicazioni secondo l’articolo 17 LStup relativo alla contabilità, prendendo in considerazione il diverso dosaggio o la diversa formula farmaceutica:43
+le seguenti indicazioni secondo l’articolo 17 LStup relativo alla contabilità, prendendo in considerazione il diverso dosaggio o la diversa formula farmaceutica:48
 
-41
-42
-43
+46
+47
+48
 
 a.
 
@@ -1403,32 +1434,38 @@ fabbricazione:
 3. acquisto in Svizzera,
 4. fabbricazione,
 5. esportazione,
-6. vendita in Svizzera,
-7. fabbricazione di:
+
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+
+21
+
+812.121.1
+
+Sostanze terapeutiche
+
+6.
+7.
+
+vendita in Svizzera,
+fabbricazione di:
 – sostanze soggette al controllo (designazione, indicazione della base
 o del sale)
 – preparati soggetti al controllo (designazione, dosaggio in mg)
 – sostanze non soggette al controllo (designazione, indicazione della
 base o del sale)
 – preparati non soggetti al controllo (designazione, dosaggio in mg),
+studi, perdite, eliminazione,
+scorte alla fine dell’anno;
 
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-
-21
-
-812.121.1
 8.
 9.
 
-Sostanze terapeutiche
-
-studi, perdite, eliminazione,
-scorte alla fine dell’anno;
+22
 
 c.
 
@@ -1468,31 +1505,31 @@ transazione:
 3. nome e indirizzo del destinatario,
 4. designazione dei prodotti,
 5. quantitativi,
-6. copie delle autorizzazioni di importazione e di esportazione dei Paesi
-interessati.
-
-2 Su richiesta devono essere fornite all’Istituto informazioni più dettagliate sui dati di
-
-cui al capoverso 1.
-3 Se la data sul bollettino di consegna non corrisponde a quella di ricezione delle
-
-merci, l’iscrizione contabile riprende esclusivamente la data figurante sul bollettino
-di consegna.
-
-22
 
 812.121.1
 
 Stupefacenti - O
 
-Art. 6044
+6.
+
+copie delle autorizzazioni di importazione e di esportazione dei Paesi
+interessati.
+
+2 Su richiesta devono essere fornite all’Istituto informazioni più dettagliate sui dati
+
+di cui al capoverso 1.
+3 Se la data sul bollettino di consegna non corrisponde a quella di ricezione delle
+
+merci, l’iscrizione contabile riprende esclusivamente la data figurante sul bollettino
+di consegna.
+Art. 6049
 
 Contabilità/Inventario
 
-1 Le ditte e le persone autorizzate a coltivare piante e funghi per estrarne stupefacenti
+1 Le ditte e le persone autorizzate a coltivare piante e funghi per estrarne stupefa-
 
-devono contabilizzare la coltivazione alla fine di ogni anno e comunicare il risultato
-all’Istituto nella forma prescritta.
+centi devono contabilizzare la coltivazione alla fine di ogni anno e comunicare il
+risultato all’Istituto nella forma prescritta.
 2 Le ditte e le persone autorizzate a fabbricare e a trasformare stupefacenti devono
 
 contabilizzare la fabbricazione alla fine di ogni anno e comunicare il risultato
@@ -1522,12 +1559,21 @@ attesti l’acquisizione e la dispensa di stupefacenti.
 
 le dispense mediante le ricette o ordinazioni scritte dei medici, dei dentisti, dei veterinari o dei responsabili degli istituti scientifici e delle organizzazioni nazionali o
 internazionali; le uscite di stupefacenti preparati in farmacia o dispensati conformemente all’articolo 48 devono essere registrate mediante una corrispondente annotazione.
+
+49
+
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+
+23
+
+812.121.1
+
+Sostanze terapeutiche
+
 3 Per ogni stupefacente e per ogni preparato che contiene stupefacenti si tiene una
 
 contabilità che, tenuto conto del diverso dosaggio e della diversa forma farmaceutica, concerne:
-
-44
-
 a.
 
 le scorte all’inizio dell’anno;
@@ -1544,15 +1590,6 @@ d.
 
 le esportazioni;
 
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-
-23
-
-812.121.1
-
-Sostanze terapeutiche
-
 e.
 
 la dispensazione, la fabbricazione di preparati soggetti a controllo o la vendita;
@@ -1563,21 +1600,21 @@ le perdite, l’eliminazione;
 
 g.
 
-le scorte alla fine dell’anno.45
+le scorte alla fine dell’anno.50
 
 Art. 62
 
 Medici, dentisti e veterinari
 
-1 I medici, i dentisti e i veterinari devono essere in grado di produrre in ogni mo-
+1 I medici, i dentisti e i veterinari devono essere in grado di produrre in ogni momen-
 
-mento un documento che attesti le loro acquisizioni di stupefacenti, nonché l’utilizzazione che ne hanno fatto.
+to un documento che attesti le loro acquisizioni di stupefacenti, nonché l’utilizzazione che ne hanno fatto.
 2 I medici e i veterinari sono tenuti a registrare per scritto l’utilizzazione degli stu-
 
-pefacenti da loro ordinati come scorte per casi urgenti in infermerie e servizi di salvataggio e di pronto soccorso e in cliniche veterinarie (art. 41 cpv. 3).46
-3 Per i medici e i veterinari autorizzati a dispensare direttamente stupefacenti se-
+pefacenti da loro ordinati come scorte per casi urgenti in infermerie e servizi di salvataggio e di pronto soccorso e in cliniche veterinarie (art. 41 cpv. 3).51
+3 Per i medici e i veterinari autorizzati a dispensare direttamente stupefacenti secon-
 
-condo le disposizioni cantonali sono applicabili per analogia le disposizioni dell’articolo 61.47
+do le disposizioni cantonali sono applicabili per analogia le disposizioni dell’articolo 61.52
 Art. 63
 
 Stabilimenti ospedalieri
@@ -1603,10 +1640,9 @@ nei blocchi operatori, se ve ne sono, per l’utilizzazione quotidiana.
 deposito nella farmacia degli istituti ospedalieri, si tiene una contabilità che, tenuto
 conto del diverso dosaggio o della diversa forma farmaceutica, concerne:
 
-45
-46
-47
-48
+50
+51
+52
 
 24
 
@@ -1617,6 +1653,15 @@ le scorte all’inizio dell’anno;
 b.
 
 le importazioni;
+
+Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
+
+812.121.1
+
+Stupefacenti - O
 
 c.
 
@@ -1636,17 +1681,7 @@ le perdite, l’eliminazione;
 
 g.
 
-le scorte alla fine dell’anno.48
-
-Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
-Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
-
-812.121.1
-
-Stupefacenti - O
+le scorte alla fine dell’anno.53
 
 Art. 64
 
@@ -1684,7 +1719,7 @@ le perdite, l’eliminazione;
 
 g.
 
-le scorte alla fine dell’anno.49
+le scorte alla fine dell’anno.54
 
 Art. 65
 
@@ -1699,31 +1734,30 @@ Proprietari di coltivazioni di canapa
 Su richiesta dell’autorità cantonale competente, i proprietari di coltivazioni di canapa sono tenuti a fornire tutte le indicazioni necessarie sul tipo di canapa coltivata
 nonché sulla sua utilizzazione.
 
-Sezione 3: Conservazione dei documenti, controllo dei Cantoni
-Art. 6750
-
-Conservazione dei documenti e dei supporti di dati
-
-1 I documenti e i dati concernenti la prescrizione e il commercio di stupefacenti de-
-
-vono essere conservati dieci anni.
-2 Il capoverso 1 non si applica alla prescrizione e al commercio al dettaglio degli
-
-stupefacenti che figurano nell’elenco di cui nell’articolo 3 lettere b e c.
-
-49
-50
+53
+54
 
 Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
+Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
 
 25
 
 812.121.1
-Art. 6851
 
 Sostanze terapeutiche
+
+Sezione 3: Conservazione dei documenti, controllo dei Cantoni
+Art. 6755
+
+Conservazione dei documenti e dei supporti di dati
+
+1 I documenti e i dati concernenti la prescrizione e il commercio di stupefacenti
+
+devono essere conservati dieci anni.
+2 Il capoverso 1 non si applica alla prescrizione e al commercio al dettaglio degli
+
+stupefacenti che figurano nell’elenco di cui nell’articolo 3 lettere b e c.
+Art. 6856
 
 Controllo da parte dell’Istituto
 
@@ -1742,21 +1776,44 @@ incaricare l’autorità cantonale competente di eseguire speciali controlli.
 5 L’Istituto può prelevare gratuitamente a scopi di analisi campioni di prodotti che
 
 possono contenere stupefacenti sottoposti al controllo. Rilascia una ricevuta al proprietario.
-6 L’Ufficio federale della sanità pubblica può incaricare l’Istituto di controllare se-
+6 L’Ufficio
 
-condo l’articolo 8 LStup gli stupefacenti per i quali abbia rilasciato un’autorizzazione straordinaria e consultarlo nel rilascio di siffatte autorizzazioni. L’Istituto
+federale della sanità pubblica può incaricare l’Istituto di controllare
+secondo l’articolo 8 LStup gli stupefacenti per i quali abbia rilasciato un’autorizzazione straordinaria e consultarlo nel rilascio di siffatte autorizzazioni. L’Istituto
 può associare le autorità cantonali competenti a detto controllo.
-7 L’Istituto è autorizzato in ogni momento a controllare gli stupefacenti conservati in
 
-magazzini doganali o di transito e a decidere provvedimenti in caso di discordanze.
-Ne può incaricare le autorità cantonali competenti.
-Art. 68a52
+7 L’Istituto è autorizzato in ogni momento a controllare gli stupefacenti sottoposti a
+
+vigilanza doganale, segnatamente quelli conservati in depositi doganali aperti, in
+depositi di merci di gran consumo o in depositi franchi doganali e a decidere provvedimenti in caso di discordanze. Ne può incaricare le autorità cantonali competenti.57
+Art. 68a58
 
 Controllo da parte delle autorità cantonali
 
-1 Le autorità cantonali competenti controllano le operazioni degli aventi diritto se-
+1 Le
 
-condo l’articolo 3 lettere e a l.
+autorità cantonali competenti controllano le operazioni degli aventi diritto
+secondo l’articolo 3 lettere e a l.
+
+55
+56
+57
+58
+
+26
+
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. 38 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
+
+Stupefacenti - O
+
+812.121.1
+
 2 Le autorità cantonali possono prelevare gratuitamente a scopi di analisi campioni
 
 di stupefacenti sottoposti al controllo. Rilasciano una ricevuta al proprietario.
@@ -1766,25 +1823,10 @@ nale competente può prendere nel proprio Cantone provvedimenti più rigorosi di
 quelli previsti dalla presente ordinanza.
 4 Il funzionario incaricato del controllo di stupefacenti dall’autorità cantonale competente non può controllare se stesso se esercita contemporaneamente un’attività
 come persona responsabile ai sensi dell’articolo 9 LStup.
-5 Sono fatte salve le disposizioni dell’ordinanza del 17 ottobre 200153 sull’autorizzazione dei medicamenti.
-
-51
-52
-53
-
-26
-
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
-RS 812.212.1
-
-812.121.1
-
-Stupefacenti - O
+5 Sono fatte salve le disposizioni dell’ordinanza del 17 ottobre 200159 sull’autorizzazione dei medicamenti.
 
 Capitolo 8: Emolumenti
-Art. 6954
+Art. 6960
 L’Istituto stabilisce gli emolumenti per il rilascio di autorizzazioni secondo la presente ordinanza.
 
 Capitolo 9: Comunicazioni, sanzioni e disposizioni finali
@@ -1803,6 +1845,19 @@ mento dei suoi compiti quale ufficio centrale incaricato di reprimere il traffic
 
 relazione alla LStup.
 
+59
+60
+
+RS 812.212.1
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+
+27
+
+812.121.1
+
+Sostanze terapeutiche
+
 Sezione 2: Sanzioni
 Art. 71
 
@@ -1817,29 +1872,13 @@ proprietario.
 1bis L’Istituto è autorizzato a eliminare in modo adeguato stupefacenti modificati,
 scaduti o non più utilizzati secondo l’articolo 8 capoverso 1 LStup, impiegati in base
 a un’autorizzazione secondo l’articolo 8 capoversi 5 o 6 LStup. Ne può incaricare
-l’autorità cantonale competente.55
+l’autorità cantonale competente.61
 2 L’autorità cantonale competente elimina in modo adeguato gli altri stupefacenti
 
-modificati, scaduti o non più utilizzati o sequestrati dalla polizia.56
-54
-55
-56
-
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-
-27
-
-812.121.1
-
-Sostanze terapeutiche
-
+modificati, scaduti o non più utilizzati o sequestrati dalla polizia.62
 3 L’eliminazione di stupefacenti deve avvenire sotto la sorveglianza di due persone
 designate dall’Istituto o dall’autorità cantonale competente. Sull’eliminazione viene
-tenuto un verbale.57
+tenuto un verbale.63
 
 Art. 72
 
@@ -1850,71 +1889,80 @@ Infrazioni
 con le disposizioni penali LStup.
 2 Il ricavo dell’eventuale vendita di stupefacenti confiscati è versato all’autorità
 
-competente per il controllo, sempre che non spetti al precedente proprietario per decisione giudiziaria.58
+competente per il controllo, sempre che non spetti al precedente proprietario per decisione giudiziaria.64
 Art. 73
 
 Utilizzazione e eliminazione di stupefacenti provenienti da infrazioni
 
-1 Gli stupefacenti confiscati nel perseguimento penale di infrazioni (art. 58 CP59)
+1 Gli stupefacenti confiscati nel perseguimento penale di infrazioni (art. 58 CP65)
 
 possono, in conformità con le disposizioni dell’articolo 71, essere destinati ad
 un’utilizzazione conforme alla legge oppure sono eliminati a regola d’arte.
 2 Il ricavo dell’eventuale vendita di stupefacenti confiscati è versato all’autorità
 
-competente per il controllo, sempre che non spetti al precedente proprietario per decisione giudiziaria.60
+competente per il controllo, sempre che non spetti al precedente proprietario per
+decisione giudiziaria.66
+
+61
+62
+63
+64
+65
+66
+
+28
+
+Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
+RS 311.0. Ora art. 69.
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+
+812.121.1
+
+Stupefacenti - O
 
 Sezione 3: Disposizioni finali
 Art. 74
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 4 marzo 195261 sugli stupefacenti è abrogata.
-Art. 7562
+L’ordinanza del 4 marzo 195267 sugli stupefacenti è abrogata.
+Art. 7568
 
 Disposizioni transitorie
 
 1 Le autorizzazioni rilasciate dai Cantoni prima del 1° gennaio 2002 continuano ad
 
 essere valide conformemente all’articolo 95 capoverso 5 della legge del 15 dicembre
-200063 sugli agenti terapeutici.
-2 A decorrere dal 1° gennaio 2002, l’Istituto è l’autorità competente in caso di modifiche delle autorizzazioni di cui nel capoverso 1.
+200069 sugli agenti terapeutici.
+2 A decorrere dal 1° gennaio 2002, l’Istituto è l’autorità competente in caso di modi-
+
+fiche delle autorizzazioni di cui nel capoverso 1.
 3 L’Istituto e le autorità cantonali disciplinano la trasmissione reciproca di docu-
 
 menti che risulta dai cambiamenti delle competenze il 1° gennaio 2002.
-57
-58
-59
-60
-61
-62
-63
-
-28
-
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-Introdotto dal n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3133).
-RS 311.0
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-[RU 1952 256, 1953 493, 1970 14, 1972 1952, 1984 159, 1992 1168, 1618 all. n. 9]
-Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3133).
-RS 812.21
-
-812.121.1
-
-Stupefacenti - O
-
 Art. 76
 
 Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 1996.
-
 2 Per quanto riguarda gli stupefacenti di cui all’articolo 3 lettera b, le disposizioni del
 
 capitolo 4 entrano in vigore il 1° gennaio 1997.
+
+67
+68
+69
+
+[RU 1952 256, 1953 493, 1970 14, 1972 1952, 1984 159, 1992 1168, 1618 all. n. 9]
+Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3133).
+RS 812.21
 
 29
 
