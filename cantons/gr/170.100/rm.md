@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50201/rm"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/50209/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -82,7 +82,8 @@ Art.
 
 4
 
-Suppleantas e suppleants
+Suppleantas
+e suppleants
 
 Mintga circul elegia tantas suppleantas e tants suppleants sco quai ch'el ha d'eleger commembras e commembers dal
 cussegl grond, sin il pli dentant diesch.
@@ -285,9 +286,9 @@ regenza en il senn da l'urden da recusaziun.
 
 lescha u tras in'ordinaziun.
 3 La durada d'uffizi da las commembras e dals commembers da la cumissiun importa quatter onns.
-4 Per las presidentas u per ils presdidents da cumissiun importa la perioda d'uffizi maximalmain dus onns. Las
+4 Per las presidentas u per ils presidents da cumissiun importa la perioda d'uffizi maximalmain dus onns. Las cumissiuns
 
-cumissiuns permanentas sa constitueschan sezzas.
+permanentas sa constitueschan sezzas.
 Art.
 
 19
@@ -353,7 +354,8 @@ Art.
 
 25
 
-Schurnadas, indemnisaziuns da las spesas ed indemnisaziuns a las fracziuns
+Schurnadas, indemnisaziuns da las spesas ed indemnisaziuns
+a las fracziuns
 
 L'autezza da las schurnadas e da las indemnisaziuns da las spesas per la presidenta u per il president e per las
 commembras u per ils commembers sco er la contribuziun respectiva als custs da las fracziuns per las lavurs da
@@ -395,8 +397,8 @@ En general
 1 Per giuditgar las fatschentas assegnadas ad ellas han las cumissiuns il dretg da sa procurar las infurmaziuns
 
 cunvegnentas e da prender invista da las actas uffizialas necessarias suenter avair consultà la regenza, las autoritads
-giudizialas supremas u las cumissiuns da surveglianza per las notaras e per ils notars e per las advocatas e per ils
 
+giudizialas supremas u las cumissiuns da surveglianza per las notaras e per ils notars e per las advocatas e per ils
 advocats.
 2 Ils dretgs d'infurmaziun e da controlla ch'existan tenor questa part envers las dretgiras ed envers las cumissiuns da
 
@@ -484,9 +486,9 @@ Art.
 
 1 Per sclerir cas grevs ed impurtants po la cumissiun da gestiun – suenter avair orientà la scheffa u il schef dal
 
-departament cumpetent – interrogar mintga persuna da l'administraziun ed ulteriuras persunas, uschenavant che quellas
-èn incaricadas directamain cun incumbensas da dretg public dal chantun. Sin dumonda po quai esser il cas er senza la
-preschientscha d'ina persuna superiura.
+departament cumpetent – interrogar mintga persuna da l'administraziun ed ulteriuras persunas, uschenavant che
+quellas èn incaricadas directamain cun incumbensas da dretg public dal chantun. Sin dumonda po quai esser il cas er
+senza la preschientscha d'ina persuna superiura.
 2 Da las decleraziuns vardaivlas na dastgan resultar nagins dischavantatgs per las persunas interrogadas.
 
 Art.
@@ -499,8 +501,8 @@ Cumissiun per giustia e segirezza; dretgs spezials da survegnir infurmaziuns
 
 advocatas e per ils advocats po la cumissiun per giustia e segirezza – en il rom da sia surveglianza concernent la
 gestiun e l'administraziun giudiziala, sche quai è d'impurtanza per ademplir sias incumbensas, ed ultra dals dretgs
-generals da survegnir infurmaziuns ch'èn previs per las cumissiuns spezialas – cunzunt:
 
+generals da survegnir infurmaziuns ch'èn previs per las cumissiuns spezialas – cunzunt:
 a)
 
 pretender rapports en scrit;
@@ -612,6 +614,7 @@ Substituziun
 Sch'ina commembra u sch'in commember è impedì da prender part d'ina sessiun dal cussegl grond, po ella u el vegnir
 remplazzà d'ina suppleanta u d'in suppleant. Davart l'admissiun decida il cussegl grond, sch'i vegn fatg recurs cunter
 quai.
+
 Art.
 
 41
@@ -716,6 +719,7 @@ b)
 da prender sezza mesiras.
 
 L'incumbensa tenor la litera a ha l'effect d'ina instrucziun, quella tenor la litera b l'effect d'ina directiva.
+
 2 Cumissiuns, fracziuns u almain 20 commembras u commembers dal cussegl grond pon inoltrar ina incumbensa.
 
 Art.
@@ -823,9 +827,11 @@ proxima sessiun.
 administrativa.
 
 4.
-Art.
 
 ELECZIUNS
+
+Art.
+
 57
 
 Cumpetenzas electoralas
@@ -846,9 +852,11 @@ quellas vala la votaziun averta, premess ch'i n'èn betg avant maun pli bleras p
 vegnir occupads.
 
 5.
-Art.
 
 RESOLUZIUN
+
+Art.
+
 59
 
 Premissas e procedura
@@ -890,14 +898,15 @@ finamiras e princips politics surordinads.
 
 finanzas.
 Art.
+1
 
 62
 
 2. program da la regenza e plan da finanzas
 
-1 Il program da la regenza ed il plan da finanzas ston vegnir concepids sco planisaziun successiva ed integrada da las
+8 Il program da la regenza ed il plan da finanzas fixeschan ils puncts centrals sco er il rom finanzial per la perioda da
 
-incumbensas e da las finanzas.
+planisaziun.
 2 Avant mintga perioda da planisaziun per il plan da finanzas propona la regenza al cussegl grond la classificaziun da las
 
 gruppas da products en il preventiv global.
@@ -906,16 +915,27 @@ gruppas da products en il preventiv global.
 
 Art.
 
-63
+62a 9
 
-3. examinaziun
+3. PIFI
 
-Il cussegl grond fixescha en sia planisaziun il niz e controllescha quel.
+Sa basond sin il program da la regenza e sin il plan da finanzas vegn elavurà il plan d'incumbensas e da finanzas integrà
+(PIFI). En il senn d'ina vista cumplessiva collia el las incumbensas e las finanzas e vegn repassà annualmain sco
+planisaziun successiva.
+Art.
+
+63 10
+
+4. effect
+
+1 Il cussegl grond definescha periodicamain l'effect per mintga gruppa da products ch'è fixada en il preventiv global.
+2 Il cussegl grond fixescha uschia il niz intenziunà e controllescha tal.
+
 Art.
 
 64
 
-4. conclus ed incumbensas
+5. conclus ed incumbensas 11
 
 1 Il cussegl grond prenda enconuschientscha da las planisaziuns politicas da la regenza.
 2 Il cussegl grond po prender conclus per cuntinuar cun las planisaziuns e per las coordinar areguard il cuntegn e po dar
@@ -923,11 +943,9 @@ Art.
 incumbensas a la regenza.
 
 2.
-
-RAPPORTS SPEZIALS
-
 Art.
 
+RAPPORTS SPEZIALS
 65
 
 Geners
@@ -991,7 +1009,7 @@ Art.
 
 Urden da gestiun
 
-Il cussegl grond relascha in urden da gestiun 8 davart il manaschi dal cussegl grond e per precisar las disposiziuns da
+Il cussegl grond relascha in urden da gestiun 12 davart il manaschi dal cussegl grond e per precisar las disposiziuns da
 questa lescha.
 Art.
 
@@ -1021,7 +1039,7 @@ Art.
 Aboliziun dal dretg vertent
 
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la represchentanza dals circuls en il cussegl grond
-dal chantun Grischun dals 4 da zercladur 1972 9 .
+dal chantun Grischun dals 4 da zercladur 1972 13 .
 Art.
 
 73
@@ -1065,8 +1083,28 @@ DG 110.100
 
 8
 
-DG 170.140
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 9
+
+integraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+10
+
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+11
+
+nova numeraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en
+vigur cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+12
+
+DG 170.140
+
+13
 
 CUL 1972, 141 e CUL 1995, 3426

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50201/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/50209/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -868,9 +868,10 @@ Art.
 
 2. Programma di Governo e piano finanziario
 
-1 Il programma di Governo ed il piano finanziario devono essere configurati come pianificazione continua integrata dei
+8 Il programma di Governo ed il piano finanziario fissano le priorità e il quadro finanziario per il periodo di
+pianificazione.
+1
 
-compiti e finanziaria.
 2 Prima di ogni periodo di pianificazione del piano finanziario il Governo chiede al Gran Consiglio l'articolazione dei
 
 gruppi di prodotti nel preventivo globale.
@@ -879,16 +880,27 @@ gruppi di prodotti nel preventivo globale.
 
 Art.
 
-63
+62a 9)
 
-3. Verifica
+3. PCFI
 
-Nella sua pianificazione il Gran Consiglio determina e verifica l'utilità.
+Il piano dei compiti e delle finanze integrato (PCFI) viene elaborato sulla base del programma di Governo e del piano
+finanziario. Esso unisce compiti e finanze ai sensi di un quadro globale e quale pianificazione continua viene riveduto
+annualmente.
+Art.
+
+63 10
+
+4. Efficacia
+
+1 Il Gran Consiglio definisce regolarmente l'efficacia per ogni gruppo di prodotti stabilito nel preventivo globale.
+2 In questo modo il Gran Consiglio determina e verifica l'utilità auspicata.
+
 Art.
 
 64
 
-4. Decisioni e incarichi
+5. Decisioni e incarichi 11
 
 1 Il Gran Consiglio prende atto delle pianificazioni politiche del Governo.
 2 Per portare avanti le pianificazioni e per il coordinamento contenutistico, il Gran Consiglio può prendere decisioni e
@@ -965,7 +977,7 @@ Art.
 
 Regolamento organico
 
-Il Gran Consiglio emana un regolamento organico 8 relativo all'attività del Parlamento e all'attuazione dettagliata delle
+Il Gran Consiglio emana un regolamento organico 12 relativo all'attività del Parlamento e all'attuazione dettagliata delle
 disposizioni contenute nella presente legge.
 Art.
 
@@ -995,7 +1007,7 @@ Art.
 Abrogazione del diritto previgente
 
 Con l'entrata in vigore della presente legge viene abrogata la legge sulla rappresentanza dei circoli nel Gran Consiglio
-del Cantone dei Grigioni del 4 giugno 1972 9 .
+del Cantone dei Grigioni del 4 giugno 1972 13 .
 Art.
 
 73
@@ -1039,8 +1051,28 @@ CSC 110.100
 
 8
 
-CSC 170.140
+Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
 
 9
+
+Introduzione giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag. 2007
+con DG del 16 apr. 2007
+
+10
+
+Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
+
+11
+
+Nuova numerazione giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag.
+2007 con DG del 16 apr. 2007
+
+12
+
+CSC 170.140
+
+13
 
 AGS 1972, 141 e AGS 1995, 3426
