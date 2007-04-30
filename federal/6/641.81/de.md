@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz, SVAG)"
 short: "SVAG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.81
 
 (Schwerverkehrsabgabegesetz, SVAG)
-vom 19. Dezember 1997 (Stand am 13. Juni 2006)
+vom 19. Dezember 1997 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24septies, 36quater, 36sexies der Bundesverfassung und
@@ -252,14 +252,8 @@ Besondere Verfahrensbestimmungen
 
 Bundesrat kann Vorauszahlungen, Sicherheitsleistungen, Sicherungsmassnahmen und vereinfachte Verfahren vorsehen.
 
-2 Die Artikel 123 und 124 des Zollgesetzes vom 1. Oktober 19256 betreffend Siche-
-
-rungsmassnahmen sind sinngemäss anwendbar.
-3 Die
-
-rechtskräftigen Verfügungen der Abgabeforderung sind vollstreckbaren
-gerichtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes vom 11. April
-18897 über Schuldbetreibung und Konkurs gleichgestellt.
+2 Artikel 76 des Zollgesetzes vom 18. März 20056 betreffend Sicherstellung von
+Zollforderungen ist sinngemäss anwendbar.7
 
 5
 6
@@ -270,13 +264,19 @@ gerichtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes vom 11. Ap
 Eingefügt durch Art. 6 Ziff. 1 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999,
 in Kraft seit 1. Jan. 2001 (SR 740.1).
 SR 631.0
-SR 281.1
+Fassung gemäss Anhang Ziff. 11 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
 
 Schwerverkehrsabgabegesetz
 
-Art. 15
-
 641.81
+
+3 Die
+
+rechtskräftigen Verfügungen der Abgabeforderung sind vollstreckbaren
+gerichtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes vom 11. April
+18898 über Schuldbetreibung und Konkurs gleichgestellt.
+Art. 15
 
 Verjährung
 
@@ -309,7 +309,7 @@ eine Widerhandlung wahrnehmen oder von einer solchen Kenntnis erhalten, sind
 verpflichtet, sie der für die Veranlagung zuständigen Behörde anzuzeigen.
 4 Die Gewährung der Amtshilfe in Strafsachen zwischen Bundes- und kantonalen
 
-Behörden richtet sich nach Artikel 30 des Bundesgesetzes vom 22. März 19748 über
+Behörden richtet sich nach Artikel 30 des Bundesgesetzes vom 22. März 19749 über
 das Verwaltungsstrafrecht.
 Art. 17
 
@@ -323,21 +323,23 @@ Härte bedeuten würde, die geschuldeten Beträge ganz oder teilweise erlassen.
 
 schriftlich begründet bei der zuständigen Behörde eingereicht werden. Der Entscheid
 dieser Behörde kann an die Eidgenössische Oberzolldirektion weitergezogen werden.
-Art. 18
-
-Statistik
-
-Die Daten über die ermittelten Fahrleistungen können unter Wahrung des Datenschutzes für statistische Zwecke verwendet werden.
 
 8
+9
 
+SR 281.1
 SR 313.0
 
 5
 
 641.81
+Art. 18
 
 Steuern
+
+Statistik
+
+Die Daten über die ermittelten Fahrleistungen können unter Wahrung des Datenschutzes für statistische Zwecke verwendet werden.
 
 5. Abschnitt: Abgabeverwendung
 Art. 19
@@ -346,7 +348,7 @@ Art. 19
 wiesen und verbleibt zu zwei Dritteln beim Bund.
 2 Der Bund verwendet seinen Anteil am Reinertrag vorab zur Finanzierung der
 
-Eisenbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung9 sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im
+Eisenbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung10 sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im
 Zusammenhang mit dem Strassenverkehr.
 3 Die Kantone verwenden ihren Anteil am Reinertrag vorab für den Ausgleich der
 
@@ -383,15 +385,9 @@ macht, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten
 Abgabe oder des unrechtmässigen Vorteils bestraft. Bei fahrlässiger Begehung
 beträgt die Busse bis zum Dreifachen der hinterzogenen oder gefährdeten Abgabe
 oder des unrechtmässigen Vorteils. Vorbehalten bleiben die Artikel 14–16 des
-Bundesgesetzes vom 22. März 197410 über das Verwaltungsstrafrecht. Die Mindestbusse beträgt 100 Franken.
-2 Kann der gefährdete oder hinterzogene Abgabebetrag nicht genau ermittelt werden,
-
-so wird er geschätzt.
-3 Versuch und Gehilfenschaft sind strafbar.
-4 Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinter-
-
-ziehung der Abgabe und einer durch die Eidgenössische Zollverwaltung zu verfol9
+Bundesgesetzes vom 22. März 197411 über das Verwaltungsstrafrecht. Die Mindestbusse beträgt 100 Franken.
 10
+11
 
 6
 
@@ -402,12 +398,18 @@ Schwerverkehrsabgabegesetz
 
 641.81
 
-genden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese ist angemessen zu erhöhen.
+2 Kann der gefährdete oder hinterzogene Abgabebetrag nicht genau ermittelt werden,
+
+so wird er geschätzt.
+3 Versuch und Gehilfenschaft sind strafbar.
+4 Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinter-
+
+ziehung der Abgabe und einer durch die Eidgenössische Zollverwaltung zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese ist angemessen zu erhöhen.
 Art. 21
 
 Andere strafbare Handlungen
 
-Die Artikel 14–17 des Bundesgesetzes vom 22. März 197411 über das Verwaltungsstrafrecht sind auch im kantonalen Verfahren anwendbar.
+Die Artikel 14–17 des Bundesgesetzes vom 22. März 197412 über das Verwaltungsstrafrecht sind auch im kantonalen Verfahren anwendbar.
 Art. 22
 
 Strafverfolgung
@@ -417,7 +419,7 @@ Strafverfolgung
 zeuge betreffen, ist Sache der Kantone.
 2 Widerhandlungen, die ausländische Fahrzeuge betreffen, werden nach dem Bun-
 
-desgesetz vom 22. März 197412 über das Verwaltungsstrafrecht durch die Eidgenössische Zollverwaltung verfolgt und beurteilt.
+desgesetz vom 22. März 197413 über das Verwaltungsstrafrecht durch die Eidgenössische Zollverwaltung verfolgt und beurteilt.
 Art. 23
 
 Rechtsmittel
@@ -434,22 +436,12 @@ werden.
 
 erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von
 30 Tagen Einsprache erhoben werden; ausgenommen sind Verfügungen über die
-Sicherstellung.13
+Sicherstellung.14
 
 4 Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen
 
-über die Bundesrechtspflege.14
+über die Bundesrechtspflege.15
 
-7. Abschnitt: Schlussbestimmungen
-Art. 24
-
-Aufhebung bisherigen Rechts
-
-1 Auf die Abgabe nach Artikel 21 der Übergangsbestimmungen der Bundesverfas-
-
-sung15 wird, gestützt auf dessen Absatz 8, verzichtet.
-
-11
 12
 13
 14
@@ -461,8 +453,6 @@ Fassung gemäss Anhang Ziff. 56 des Verwaltungsgerichtsgesetzes vom 17. Juni 200
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Anhang Ziff. 56 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
-[AS 1994 1099, 1999 741]. Siehe heute Art. 196 Ziff. 2 der BV vom 18. April 1999
-(SR 101).
 
 7
 
@@ -470,7 +460,15 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Steuern
 
-2 Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 199416 wird mit dem
+7. Abschnitt: Schlussbestimmungen
+Art. 24
+
+Aufhebung bisherigen Rechts
+
+1 Auf die Abgabe nach Artikel 21 der Übergangsbestimmungen der Bundesverfas-
+
+sung16 wird, gestützt auf dessen Absatz 8, verzichtet.
+2 Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 199417 wird mit dem
 Inkrafttreten des Gesetzes aufgehoben.
 
 Art. 25
@@ -478,7 +476,7 @@ Art. 25
 Übergangsbestimmung
 
 Bis zum Inkrafttreten einer Verfassungsgrundlage für die Abgabeverwendung im
-Sinn von Artikel 19 Absatz 2 wird der Ertrag der Abgabe nach Vorgabe von Artikel 36quater der Bundesverfassung17 verwendet.
+Sinn von Artikel 19 Absatz 2 wird der Ertrag der Abgabe nach Vorgabe von Artikel 36quater der Bundesverfassung18 verwendet.
 Art. 26
 
 Referendum und Inkrafttreten
@@ -486,18 +484,21 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200118
-Artikel 11 Absatz 2: 1. Februar 200019
-Artikel 23: 1. April 200020
+Datum des Inkrafttretens: 1. Januar 200119
+Artikel 11 Absatz 2: 1. Februar 200020
+Artikel 23: 1. April 200021
 
 16
 17
 18
 19
 20
+21
 
 8
 
+[AS 1994 1099, 1999 741]. Siehe heute Art. 196 Ziff. 2 der BV vom 18. April 1999
+(SR 101).
 [AS 1994 2509, 1995 4425 Anhang 1 Ziff. II 12, 1998 1796 Art. 1 Ziff. 19,
 1999 1750 3585]
 [AS 1994 1096]. Siehe heute Art. 85 der BV vom 18. April 1999 (SR 101).
