@@ -4,8 +4,8 @@ sr: "812.215.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/444"
 title: "Ordinanza del 28 settembre 2001 sul personale dell'Istituto svizzero per gli agenti terapeutici"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per gli agenti terapeutici
 
 812.215.4
 
-del 28 settembre 2001 (Stato 5 dicembre 2006)
+del 28 settembre 2001 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 2 della legge federale del 15 dicembre 20001
@@ -494,6 +494,20 @@ Confederazione (OCPC 1) con il sistema del primato di prestazioni ed eventualmen
 l’assicurazione nel piano complementare della Cassa pensioni della Confederazione
 (OCPC 2) con il sistema del primato dei contributi. Le persone impiegate a tempo
 determinato possono essere assicurate con il sistema del primato dei contributi.
+Art. 24a7
+
+Organo paritetico della cassa di previdenza
+
+1 L’Istituto disciplina la composizione e la procedura di elezione nonché l’orga-
+
+nizzazione dell’organo paritetico della sua cassa di previdenza. Per le casse di previdenza comuni, i datori di lavoro fissano in comune le proprie regole.
+2 Possono essere eletti membri dell’organo paritetico solo persone competenti e
+
+idonee a svolgere il loro compito dirigenziale. Nella misura del possibile i sessi e le
+lingue ufficiali devono essere rappresentati in modo adeguato.
+3 Le indennità erogate ai membri dell’organo paritetico sono stabilite dalla Commis-
+
+sione della Cassa di PUBLICA.
 
 Sezione 2: Vacanze e colloquio con il personale
 Art. 25
@@ -508,6 +522,24 @@ mane di vacanze per anno civile.
 
 tivi: Capodanno, 2 gennaio, venerdì santo, lunedì di Pasqua, Ascensione, lunedì di
 Pentecoste, 1° agosto, dal 24 al 26 dicembre e 31 dicembre.
+
+4
+5
+6
+7
+
+8
+
+RS 172.222.0
+RS 172.222.034.1
+RS 172.222.034.2
+Introdotto dal n. 2 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della
+cassa di previdenza della Confederazione (RS 172.220.141).
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
+812.215.4
+
 4 L’Istituto disciplina la concessione di congedi pagati e non pagati, segnatamente in
 
 relazione con le responsabilità genitoriali e altri obblighi familiari.
@@ -526,19 +558,8 @@ collaboratore di pronunciarsi sul modo in cui il suo superiore dirige l’unità
 
 a.
 
-4
-5
-6
-
-8
-
 la concertazione degli obiettivi del collaboratore e dei criteri per verificarne
 il raggiungimento;
-RS 172.222.0
-RS 172.222.034.1
-RS 172.222.034.2
-
-Personale dell’Istituto svizzero degli agenti terapeutici
 
 b.
 
@@ -547,8 +568,6 @@ la situazione sul piano del lavoro;
 c.
 
 le possibilità evolutive e le relative misure.
-
-812.215.4
 
 4 La prestazione del collaboratore è valutata sulla base di criteri prestabiliti.
 5 In caso di divergenze nella valutazione della prestazione, il collaboratore ha il
@@ -585,6 +604,12 @@ tenuti in una determinata collezione di dati. Le informazioni sono fornite gratu
 2 Mediante procura scritta, possono conferire la facoltà a un mandatario di consul-
 
 tare i loro atti o di domandare informazioni relative a dati trattati che li concernono.
+9
+
+812.215.4
+
+Sostanze terapeutiche
+
 3 Qualora risulti che dati siano inesatti o incompleti o che non corrispondono allo
 
 scopo del trattamento, il detentore della collezione di dati è tenuto a rettificarli o
@@ -603,12 +628,6 @@ con il consenso scritto dell’interessato.
 2 È lecito trasmettere dati a terzi, segnatamente a nuovi datori di lavoro, a istituti
 
 bancari o di credito o a locatori, soltanto con il consenso scritto del collaboratore
-9
-
-812.215.4
-
-Sostanze terapeutiche
-
 interessato. Si considera che il consenso è fornito se il collaboratore ha designato
 l’Istituto quale referenza per eventuali informazioni sul proprio conto.
 3 La trasmissione di dati si limita alle informazioni necessarie per lo scopo della
@@ -650,33 +669,27 @@ persona interessata non ha dato il consenso scritto per una proroga del termine 
 
 5 In singoli casi motivati e su domanda del servizio competente, il Consiglio
 d’Istituto può prorogare i termini di cui al capoverso 4.
+
+10
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
+812.215.4
+
 6 Una volta scaduto il termine di conservazione, è applicabile la procedura di cui
 
-all’articolo 21 della legge federale del 19 giugno 19927 sulla protezione dei dati
+all’articolo 21 della legge federale del 19 giugno 19928 sulla protezione dei dati
 (LPD).
 7 I dati relativi alle candidature respinte, ad eccezione della lettera di candidatura,
 
 sono restituiti ai candidati al termine della procedura di selezione, sempre che non
 sia stato convenuto altrimenti. Possono essere conservati più a lungo se sono necessari al trattamento dei ricorsi secondo l’articolo 13 capoverso 2 della legge federale
-del 24 marzo 19958 sulla parità dei sessi.
-
-7
-8
-
-10
-
-RS 235.1
-RS 151.1
-
-Personale dell’Istituto svizzero degli agenti terapeutici
-
+del 24 marzo 19959 sulla parità dei sessi.
 Art. 31
-
-812.215.4
 
 Accesso ai dati con la procedura di richiamo
 
-Ad eccezione dei dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c LPD9 e dei profili della personalità di cui all’articolo 3 lettera d LPD,
+Ad eccezione dei dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c LPD10 e dei profili della personalità di cui all’articolo 3 lettera d LPD,
 può essere previsto l’accesso ai dati con la procedura di richiamo per:
 a.
 
@@ -717,6 +730,21 @@ non può essere connesso con nessun altro sistema elettronico di trattamento di 
 
 contenuto degli incarti medici è trasmesso al servizio del personale o a terzi soltanto
 se la persona interessata ha dato il suo consenso. Se manca il consenso della persona
+
+8
+9
+10
+
+RS 235.1
+RS 151.1
+RS 235.1
+
+11
+
+812.215.4
+
+Sostanze terapeutiche
+
 interessata, l’autorizzazione per la trasmissione di dati concernenti la salute può
 essere rilasciata dall’Istituto.
 
@@ -727,17 +755,7 @@ Obbligo di diligenza e di fedeltà
 
 I collaboratori hanno l’obbligo di eseguire con diligenza i compiti loro affidati e di
 tutelare in buona fede e coscienza gli interessi legittimi dell’Istituto.
-
-9
-
-RS 235.1
-
-11
-
-812.215.4
 Art. 35
-
-Sostanze terapeutiche
 
 Tempo di lavoro
 
@@ -778,7 +796,13 @@ tempo di lavoro è moltiplicato per il fattore 1,25; esso è compensato con temp
 libero.
 2 Per lavoro notturno s’intende il lavoro prestato tra le 22.00 e le 06.00.
 
+12
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
 Art. 38
+
+812.215.4
 
 Segreto professionale, di affari e d’ufficio
 
@@ -799,13 +823,6 @@ Attività al di fuori del rapporto di lavoro
 1 Per l’esercizio di un’attività o di una funzione pubblica al di fuori del rapporto di
 
 lavoro i collaboratori necessitano l’autorizzazione dell’Istituto quando sussiste la
-
-12
-
-Personale dell’Istituto svizzero degli agenti terapeutici
-
-812.215.4
-
 possibilità di un conflitto di interessi o quando può essere pregiudicata l’esecuzione
 dei loro compiti al servizio dell’Istituto.
 2 In caso di dubbio i collaboratori informano i loro superiori.
@@ -851,37 +868,33 @@ potrebbero essere prevenuti nell’affare per altri motivi.
 2 Chi ha l’obbligo di ricusazione è tenuto a indicare di propria iniziativa le sue rela-
 
 zioni d’interesse e di rimettere, se del caso, la pratica al proprio diretto superiore.
+
+13
+
+812.215.4
 Art. 42
+
+Sostanze terapeutiche
 
 Responsabilità e perseguimento penale
 
 1 La responsabilità e il perseguimento penale sono retti dalla legge del 14 marzo
 
-195810 sulla responsabilità.
+195811 sulla responsabilità.
 2 Qualora
 
 l’Istituto sia obbligato a sporgere denuncia penale, richiede l’autorizzazione necessaria al Dipartimento federale di giustizia e polizia.
 
-10
-
-RS 170.32
-
-13
-
-812.215.4
-
-Sostanze terapeutiche
-
 Capitolo 5: Protezione giuridica
 Art. 43
 
-Procedura11
+Procedura12
 
 1 Se in caso di lite le parti non si accordano l’Istituto emette una decisione formale in
 
 merito. La competenza spetta al direttore, per i membri della Direzione al Consiglio
 d’Istituto.
-2 e 3 ...12
+2 e 3 ...13
 
 Art. 44
 
@@ -917,6 +930,24 @@ Disposizioni transitorie
 1 I collaboratori che si trasferiscono all’Istituto secondo l’articolo 92 capoverso 3
 
 LATer e il cui stipendio nominale nell’anno 2001 è superiore allo stipendio stabilito
+11
+12
+
+13
+
+14
+
+RS 170.32
+Nuovo testo giusta il n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
+812.215.4
+
 dalle nuove disposizioni, hanno diritto durante due anni, a partire dall’entrata in
 vigore della presente ordinanza, allo stipendio precedente. L’Istituto può prorogare
 questo termine per le persone che hanno raggiunto una certa età o per evitare casi di
@@ -924,24 +955,7 @@ rigore.
 2 Per il versamento di premi di fedeltà gli anni di servizio riconosciuti secondo il
 
 diritto anteriore sono computati come anni d’impiego presso l’Istituto.
-
-11
-
-12
-
-14
-
-Nuovo testo giusta il n. II 79 dell'O dell'8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Abrogati dal n. II 79 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-
-Personale dell’Istituto svizzero degli agenti terapeutici
-
 Art. 47
-
-812.215.4
 
 Entrata in vigore
 
