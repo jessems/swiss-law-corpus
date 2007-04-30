@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070130-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 30. Januar 2007)
+vom 19. Januar 2005 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -121,32 +121,31 @@ b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 
+SR 946.202
+SR 514.51
+
+Massnahmen gegenüber Liberia
+
+946.231.16
+
 c.
 
 wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
 ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
 Buchstabe a;
 
-SR 946.202
-SR 514.51
-
-Massnahmen gegenüber Liberia
-
 d.
-
-Art. 4
-
-946.231.16
 
 Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
 zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
 Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
+
+Art. 48
+
 Ein- und Durchfuhrverbot für Rohdiamanten
 
-Die Ein- und Durchfuhr sowie die Ein- und Auslagerung in und aus Zolllagern von
-Rohdiamanten, die, unabhängig von deren Ursprung, direkt oder indirekt aus Liberia
-stammen, sind verboten.
-Art. 58
+Die Ein- und Durchfuhr sowie die Ein- und Auslagerung in und aus offenen Zolllagern, Lagern für Massengüter und Zollfreilagern von Rohdiamanten, die, unabhängig von deren Ursprung, direkt oder indirekt aus Liberia stammen, sind verboten.
+Art. 59
 Art. 6
 
 Ein- und Durchreiseverbot
@@ -166,7 +165,7 @@ Kontrolle und Vollzug
 
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1, 2
 
-und 4.9
+und 4.10
 2 Das Bundesamt für Migration überwacht den Vollzug des Ein- und Durchreisever-
 
 bots nach Artikel 6.
@@ -175,7 +174,22 @@ bots nach Artikel 6.
 
 rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
 Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
+
+8
+9
+10
+
+Fassung gemäss Anhang 4 Ziff. 67 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
+
+3
+
+946.231.16
 Art. 8
+
+Aussenhandel
 
 Meldepflichten
 
@@ -186,23 +200,11 @@ nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
-
-8
-9
-
-Aufgehoben durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
-
-3
-
-946.231.16
 Art. 9
-
-Aussenhandel
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.10
+1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.11
 2 Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
@@ -213,15 +215,15 @@ Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Juni 200111 über Massnahmen gegenüber Liberia wird aufgehoben.
+Die Verordnung vom 27. Juni 200112 über Massnahmen gegenüber Liberia wird aufgehoben.
 Art. 11
 
 Inkrafttreten
 
 Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 
-10
 11
+12
 
 4
 
@@ -272,7 +274,7 @@ Cyril
 
 ALLEN
 
-12
+13
 
 FIRST NAME
 
@@ -317,7 +319,7 @@ Businessman.
 
 DESIGNATION/JUSTIFICATION
 
-Anhang 112
+Anhang 113
 (Art. 2 Abs. 1)
 
 946.231.16
@@ -1435,7 +1437,7 @@ DESIGNATION/JUSTIFICATION
 
 21
 
-13
+14
 
 29 AUG 1948
 29 March 1959
@@ -1528,7 +1530,7 @@ Patriotic Party.
 
 DESIGNATION/JUSTIFICATION
 
-Anhang 213
+Anhang 214
 (Art. 6 Abs. 1)
 
 946.231.16
