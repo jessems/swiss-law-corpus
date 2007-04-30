@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947"
 title: "Ordonnance du 22 juin 1994 sur la radioprotection (ORaP)"
 short: "ORaP"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1947_1947_1947-20050701-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1947_1947_1947-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la radioprotection
 814.501
 
 (ORaP)
-du 22 juin 1994 (Etat le 12 juillet 2005)
+du 22 juin 1994 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 47, al. 1, de la loi du 22 mars 1991 sur la radioprotection (LRaP)1,
@@ -1077,23 +1077,21 @@ si les conditions relatives à l’agrément sont remplies. Elle peut confier ce
 des tiers.
 2 La traçabilité selon l’art. 45, al. 2, let. c, est fixée par l’Office fédéral de métrologie
 
-et d’accréditation (metas)22 dans chaque cas particulier et vérifiée par un service
-agréé par lui.
+(METAS)22 dans chaque cas particulier et vérifiée par un service agréé par lui.
+3 L’agrément est valable cinq ans.
 22
 
 16
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Il a été tenu compte de cette modification dans tout le présent texte.
 
 Radioprotection - O
 
-814.501
-
-3 L’agrément est valable cinq ans.
-
 Art. 47
+
+814.501
 
 Autorités habilitées à agréer
 
@@ -1142,13 +1140,7 @@ doit l’annoncer au titulaire de l’autorisation et à l’autorité de survei
 simétrie individuelle doit communiquer le résultat au titulaire de l’autorisation dans
 les 24 heures. Si la dose excède la valeur limite fixée à l’art. 35 ou 36, il doit en informer sans délai l’autorité de surveillance compétente. Il doit également informer la
 CNA lorsqu’il s’agit d’un travailleur.
-
-17
-
-814.501
 Art. 50
-
-Protection de l'équilibre écologique
 
 Devoirs incombant au service de dosimétrie individuelle
 
@@ -1156,6 +1148,12 @@ Devoirs incombant au service de dosimétrie individuelle
 
 les avoir transmises au registre dosimétrique central, les valeurs des doses et l’identité des personnes qui les ont reçues, ainsi que toutes les données brutes nécessaires
 au calcul ultérieur des doses à déclarer.
+17
+
+814.501
+
+Protection de l'équilibre écologique
+
 2 Il est tenu de participer, à ses propres frais, à des mesures d’intercomparaison selon
 
 les instructions données par l’autorité habilitée à agréer.
@@ -1175,9 +1173,9 @@ Art. 52
 
 Dispositions techniques
 
-1 Le DFI et le DETEC édictent en commun, après avoir pris l’avis du metas, des dis-
+1 Le DFI et le DETEC édictent en commun, après avoir pris l’avis du METAS, des
 
-positions techniques concernant la dosimétrie individuelle.
+dispositions techniques concernant la dosimétrie individuelle.
 2 Les dispositions techniques porteront notamment sur les éléments suivants:
 
 a.
@@ -1208,14 +1206,9 @@ Registre dosimétrique central
 1 L’OFSP tient un registre central des doses accumulées par les personnes exposées
 
 aux rayonnements dans l’exercice de leur profession en Suisse (registre dosimétrique central).
+2 Le registre dosimétrique central a pour but:
 
 18
-
-Radioprotection - O
-
-814.501
-
-2 Le registre dosimétrique central a pour but:
 
 a.
 
@@ -1230,7 +1223,11 @@ c.
 
 d’assurer la conservation des données.
 
+Radioprotection - O
+
 Art. 54
+
+814.501
 
 Données traitées
 
@@ -1294,13 +1291,6 @@ communiquer à des tiers à cette fin.
 2 L’OFSP fournit les données uniquement sous une forme anonyme, à moins que la
 
 communication des données personnelles ne soit indispensable pour mener les recherches.
-
-19
-
-814.501
-
-Protection de l'équilibre écologique
-
 3 Les données sont fournies si:
 
 a.
@@ -1317,7 +1307,12 @@ n’a le droit de les transmettre à des tiers que dans le cadre de celles-ci.
 5 Le destinataire doit rendre les données anonymes ou les détruire dès qu’il n’en a
 
 plus besoin pour ses recherches. Si des recherches ultérieures sont prévues, les données doivent être déposées à l’OFSP.
+19
+
+814.501
 Art. 57
+
+Protection de l'équilibre écologique
 
 Document dosimétrique personnel
 
@@ -1349,12 +1344,6 @@ dans celles-ci.
 
 dans les zones contrôlées.
 
-20
-
-Radioprotection - O
-
-814.501
-
 Section 2
 Blindage et emplacement des installations et des sources radioactives
 Art. 59
@@ -1363,6 +1352,9 @@ Blindage
 
 Le local ou la zone dans lesquels sont utilisées ou entreposées des installations fixes
 ou des sources radioactives doivent être conçus ou blindés de façon que, compte tenu de la fréquence d’exploitation:
+
+20
+
 a.
 
 à aucun endroit en dehors des zones contrôlées, situées à l’intérieur de l’enceinte de l’entreprise et où peuvent séjourner des personnes exposées aux
@@ -1373,7 +1365,11 @@ b.
 
 à aucun endroit situé à l’extérieur de l’enceinte de l’entreprise les valeurs limites d’immissions fixées à l’art. 102 ne soient dépassées.
 
+Radioprotection - O
+
 Art. 60
+
+814.501
 
 Emplacement des installations et des sources radioactives à usage
 non médical
@@ -1409,13 +1405,7 @@ l’aide d’une tierce personne.
 des sources radioactives scellées destinées à des mesures radiométriques, telles que
 les indicateurs de niveau, les régulateurs de niveau et les appareils de mesure
 d’épaisseur de couches, doivent être aménagés dans une zone contrôlée ou être équipés d’un dispositif de protection totale.
-
-21
-
-814.501
 Art. 61
-
-Protection de l'équilibre écologique
 
 Emplacement des installations et des sources radioactives à usage
 médical
@@ -1438,7 +1428,12 @@ b.
 les mesures de protection contre les rayonnements ayant trait aux soins dispensés aux patients soumis à un traitement radiothérapeutique ainsi qu’au
 lieu où ils sont placés.
 
+21
+
+814.501
 Art. 62
+
+Protection de l'équilibre écologique
 
 Exigences techniques
 
@@ -1470,14 +1465,7 @@ d’un local d’irradiation, le personnel d’exploitation doit disposer, en pl
 qu’une zone contrôlée doit être délimitée par des paravents, on doit disposer à
 proximité de l’installation d’au moins un instrument de mesure des rayonnements à
 lecture directe pour déterminer le débit de dose ambiante.
-
-22
-
-Radioprotection - O
-
 Art. 64
-
-814.501
 
 Contrôle et vérification des instruments de mesure des rayonnements
 
@@ -1490,15 +1478,20 @@ appropriées.
 des mesures d’intercomparaison.
 3 Elle peut exiger que les instruments de mesure des rayonnements et les instruments
 
-pour la détermination des activités soient contrôlés et vérifiés par le metas ou par un
-service agréé par lui.
+pour la détermination des activités soient contrôlés et vérifiés par le METAS ou par
+un service agréé par lui.
 4 Les systèmes de mesure de référence mobiles utilisés pour le contrôle des installa-
 
-tions radiologiques à usage thérapeutique doivent être vérifiés + et leur fonctionnement contrôlé + à intervalles réguliers par le metas ou par un service agréé par lui.
-5 Après avoir pris l’avis de l’autorité de surveillance, le metas fixe dans les cas d’es-
+tions radiologiques à usage thérapeutique doivent être vérifiés + et leur fonctionnement contrôlé + à intervalles réguliers par le METAS ou par un service agréé par lui.
+5 Après avoir pris l’avis de l’autorité de surveillance, le METAS fixe dans les cas
 
-pèce les exigences auxquelles doivent satisfaire les systèmes de mesure de référence
-et les intervalles auxquels doivent avoir lieu les contrôles périodiques.
+d’espèce les exigences auxquelles doivent satisfaire les systèmes de mesure de référence et les intervalles auxquels doivent avoir lieu les contrôles périodiques.
+
+22
+
+Radioprotection - O
+
+814.501
 
 Section 4
 Construction et marquage des sources radioactives scellées
@@ -1532,13 +1525,6 @@ Contrôle
 1 Toute source radioactive scellée doit être soumise à un contrôle d’étanchéité et
 
 d’absence de contamination superficielle, lequel doit être effectué par un service accrédité pour cette activité ou agréé par l’autorité de surveillance.
-
-23
-
-814.501
-
-Protection de l'équilibre écologique
-
 2 Toute source radioactive scellée dont l’activité excède le centuple de la valeur de la
 limite d’autorisation indiquée à l’annexe 3, colonne 10, doit être soumise à un essai
 de type selon les normes ISO et classée en conséquence.
@@ -1559,6 +1545,12 @@ présenter, en blindage fermé, un débit de dose ambiante excédant 0,1 mSv par
 contrôle non destructif de matériaux doivent être conservées dans un récipient de
 protection (unité d’irradiation). Le rayonnement primaire de la source radioactive
 sortie du récipient doit être diaphragmé, à l’aide d’un collimateur, sur le champ nécessaire.
+
+23
+
+814.501
+
+Protection de l'équilibre écologique
 
 Section 5
 Secteurs de travail destinés à l’utilisation de sources
@@ -1598,14 +1590,7 @@ peut fixer au cas par cas le type de secteur de travail en fonction du risque d�
 5 Le DFI et le DETEC arrêtent les prescriptions relatives aux mesures de protection
 
 à prendre dans les secteurs de travail.
-
-24
-
-Radioprotection - O
-
 Art. 70
-
-814.501
 
 Exceptions
 
@@ -1627,6 +1612,13 @@ Valeurs directrices applicables aux contaminations
 
 contaminations maximales de la peau, du linge, des vêtements, des matériaux et des
 surfaces en dehors de zones contrôlées.
+
+24
+
+Radioprotection - O
+
+814.501
+
 2 Une décontamination doit être effectuée ou d’autres mesures de protection appro-
 
 priées prises si la contamination de matériaux et de surfaces dans les secteurs accessibles de zones contrôlées excède le décuple de la valeur directrice indiquée à l’annexe 3, colonne 12.
@@ -1650,12 +1642,6 @@ sures qu’il a prises en vertu de l’al. 1.
 3 Il ne peut utiliser à d’autres fins les secteurs de travail en question que lorsque
 
 l’autorité de surveillance aura donné son accord.
-
-25
-
-814.501
-
-Protection de l'équilibre écologique
 
 Section 6
 Révision et entretien des installations et des sources radioactives
@@ -1683,6 +1669,13 @@ de réception avant d’être utilisés pour la première fois.
 2 Après la mise en service de toute installation médicale ou de tout appareil médical
 
 contenant des sources radioactives scellées, le titulaire de l’autorisation doit appliquer régulièrement un programme d’assurance de qualité.
+
+25
+
+814.501
+
+Protection de l'équilibre écologique
+
 3 Toute installation médicale à rayons ou tout appareil médical contenant des sources
 
 radioactives scellées doivent être révisés au moins tous les trois ans, les petites installations à usage médico-dentaire au moins tous les six ans, les installations à usage
@@ -1700,17 +1693,6 @@ ainsi que la dosimétrie en rapport avec les plans d’irradiation, le titulaire
 6 Le DFI fixe l’étendue minimale du test de réception et du programme d’assurance
 
 de qualité en tenant compte des normes internationales d’assurance de qualité en vigueur.
-
-23
-
-26
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le
-1er janv. 2000 (RO 2000 107).
-
-Radioprotection - O
-
-814.501
 
 Section 7
 Stockage, transport, importation, exportation et transit
@@ -1737,6 +1719,18 @@ transport des marchandises dangereuses.
 2 Elle doit prouver qu’elle dispose d’un programme approprié d’assurance de qualité
 
 et l’appliquer.
+
+23
+
+26
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 107).
+
+Radioprotection - O
+
+814.501
+
 3 L’expéditeur et le transporteur de sources radioactives doivent désigner un respon-
 
 sable de l’assurance de qualité et consigner par écrit les mesures d’assurance de qualité à prendre.
@@ -1754,13 +1748,14 @@ Art. 77
 Transport à l’intérieur de l’enceinte de l’entreprise
 
 Le DFI et le DETEC fixent les exigences auxquelles doivent satisfaire les emballages des sources radioactives transportées à l’intérieur de l’enceinte de l’entreprise.
-Art. 78
+Art. 7824
 
 Importation, exportation et transit
 
 1 Les sources radioactives peuvent être importées, exportées et passées en transit
 
-uniquement par les bureaux de douane principaux.
+uniquement par l’un des bureaux de douane désignés par la Direction générale des
+douanes.
 2 La déclaration en douane pour les importations et les exportations doit contenir les
 
 indications suivantes:
@@ -1772,12 +1767,6 @@ b.
 
 les radionucléides;
 
-27
-
-814.501
-
-Protection de l'équilibre écologique
-
 c.
 
 l’activité totale par radionucléide en becquerels;
@@ -1786,9 +1775,20 @@ d.
 
 le numéro de l’autorisation du destinataire ou de l’expéditeur en Suisse.
 
-3 Pour le stockage dans un dépôt douanier, une autorisation particulière est néces-
+3 Pour le stockage dans un entrepôt douanier ouvert ou dans un dépôt franc sous
 
-saire. Elle doit être présentée au bureau de douane.
+douane, une autorisation particulière est nécessaire. Elle doit être présentée au bureau de douane.
+
+24
+
+Nouvelle teneur selon le ch. 44 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+
+27
+
+814.501
+
+Protection de l'équilibre écologique
 
 Chapitre 6
 Section 1
@@ -1841,6 +1841,7 @@ Rejet de déchets solides
 Les déchets radioactifs solides ayant des activités spécifiques ne dépassant pas le
 centuple de la limite d’exemption fixée à l’annexe 3, colonne 9, peuvent, exceptionnellement et avec l’assentiment de l’autorité qui délivre les autorisations, être rejetés
 dans l’environnement si on a la garantie qu’en les mélangeant avec des matériaux inactifs, les valeurs indiquées à l’annexe 2 ne seront pas dépassées.
+
 28
 
 Radioprotection - O
@@ -1853,8 +1854,8 @@ Incinération de déchets dans les entreprises
 
 1 Les déchets biologiques ou chimico-organiques peuvent être incinérés dans l’en-
 
-treprise où ils ont été produits ou dans d’autres entreprises titulaires d’une autorisation si celles-ci sont équipées d’une installation d’incinération appropriée selon l’ordonnance du 16 décembre 1985 sur la protection de l’air24 et l’ordonnance du
-10 décembre 1990 sur le traitement des déchets25.
+treprise où ils ont été produits ou dans d’autres entreprises titulaires d’une autorisation si celles-ci sont équipées d’une installation d’incinération appropriée selon l’ordonnance du 16 décembre 1985 sur la protection de l’air25 et l’ordonnance du
+10 décembre 1990 sur le traitement des déchets26.
 2 Les déchets ne doivent contenir que les radionucléides H-3, C-14 ou S-35. Lorsque
 
 les circonstances le justifient et avec l’assentiment de l’autorité de surveillance, des
@@ -1890,6 +1891,11 @@ défini à l’art. 1 ou au-dessous du taux de rejet autorisé par l’art. 80.
 
 maximum après leur production, sous le coup de l’art. 1 doivent être séparés des déchets radioactifs s’il n’existe pas d’autre solution globalement plus favorable pour
 l’homme et pour l’environnement. En cas de séparation, il faut:
+
+25
+26
+27
+
 a.
 
 les emballer et les conserver de manière à empêcher le rejet incontrôlé de
@@ -1897,14 +1903,7 @@ substances radioactives et le risque d’incendie;
 
 b.
 
-les marquer et les assortir d’une documentation indiquant leur type et leur teneur en radioactivité.26
-
-3 L’activité des déchets doit être contrôlée d’une manière appropriée immédiatement
-
-avant leur élimination.27
-24
-25
-26
+les marquer et les assortir d’une documentation indiquant leur type et leur teneur en radioactivité.27
 
 RS 814.318.142.1
 RS 814.600
@@ -1917,10 +1916,13 @@ en vigueur depuis le 1er fév. 2005 (RS 732.11).
 
 Protection de l'équilibre écologique
 
+3 L’activité des déchets doit être contrôlée d’une manière appropriée immédiatement
+
+avant leur élimination.28
 4 Le titulaire de l’autorisation doit veiller à ce que les étiquettes, les signes de danger
 
 et autres inscriptions indiquant la radioactivité soient enlevés après décroissance de
-celle-ci, mais avant que les déchets ne soient éliminés en tant que déchets inactifs.28
+celle-ci, mais avant que les déchets ne soient éliminés en tant que déchets inactifs.29
 Art. 86
 
 Gaz, poussières, aérosols et liquides
@@ -1939,7 +1941,7 @@ Section 3
 
 Livraison
 
-Art. 8729
+Art. 8730
 
 Déchets radioactifs à livrer
 
@@ -1960,21 +1962,16 @@ les déchets radioactifs de courte période visés à l’art. 85.
 4 Le DFI règle les modalités techniques du traitement des déchets radioactifs à livrer
 
 en attendant leur prise en charge par le centre fédéral de ramassage.
-Art. 87a30
+Art. 87a31
 
 Tâches de l’IPS
 
 L’IPS prend en charge les déchets radioactifs devant lui être livrés et veille à ce
 qu’ils soient emmagasinés, traités et entreposés.
-Art. 87b31 Commission de coordination
-Une commission de coordination composée de représentants de l’OFSP, de la DSN
-et de l’IPS établit, à l’intention des autorités de surveillance et des autorités délivrant
 
-27
 28
 29
 30
-
 31
 
 30
@@ -1986,26 +1983,27 @@ en vigueur depuis le 1er fév. 2005 (RS 732.11).
 Introduit par le ch. I de l’O du 3 juin 1996 (RO 1996 2129). Nouvelle teneur selon
 le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire, en vigueur depuis
 le 1er fév. 2005 (RS 732.11).
-Introduit par le ch. I de l’O du 3 juin 1996, en vigueur depuis le 1er août 1996
-(RO 1996 2129).
 
 Radioprotection - O
 
 814.501
 
+Art. 87b32 Commission de coordination
+Une commission de coordination composée de représentants de l’OFSP, de la DSN
+et de l’IPS établit, à l’intention des autorités de surveillance et des autorités délivrant
 les autorisations, des recommandations sur la procédure à suivre lorsqu’il est nécessaire d’octroyer des autorisations ou des permis nouveaux ou supplémentaires.
 
 Section 4
 
 ...
 
-Art. 88 à 9232
+Art. 88 à 9233
 
 Section 5
 
 ...
 
-Art. 9333
+Art. 9334
 
 Chapitre 7
 Section 1
@@ -2022,24 +2020,21 @@ Prévention
 toute défaillance.
 2 L’exploitation doit être conçue de façon que la valeur directrice de dose liée à la
 
-source visée à l’art. 7 puisse aussi être respectée lors des défaillances dont la fréquence est supérieure à 10-1 par année.34
+source visée à l’art. 7 puisse aussi être respectée lors des défaillances dont la fréquence est supérieure à 10-1 par année.35
 3 Pour les défaillances dont la fréquence est située entre 10-1 et 10-2 par année,
 
 l’exploitation doit être conçue de façon qu’une défaillance ne génère pas une dose
 supplémentaire excédant la valeur directrice de dose annuelle liée à la source fixée
-pour l’exploitation.35
-4 Pour les défaillances dont la fréquence est située entre 10-2 et 10-4 par année,
-l’exploitation doit être conçue de façon qu’une défaillance isolée ne génère pas de
-dose supérieure à 1 mSv pour les personnes non exposées aux radiations dans
-l’exercice de leur profession.36
-5 Pour les défaillances dont la fréquence est située entre 10-4 et 10-6 par année,
-l’exploitation doit être conçue de façon qu’une défaillance isolée ne génère pas de
+pour l’exploitation.36
+
 32
 33
 34
 35
 36
 
+Introduit par le ch. I de l’O du 3 juin 1996, en vigueur depuis le 1er août 1996
+(RO 1996 2129).
 Abrogés par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
 avec effet au 1er fév. 2005 (RS 732.11).
 Abrogé par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
@@ -2048,8 +2043,6 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1e
 (RO 2000 2894).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2894).
-Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
 
 31
 
@@ -2057,19 +2050,25 @@ en vigueur depuis le 1er fév. 2005 (RS 732.11).
 
 Protection de l'équilibre écologique
 
+4 Pour les défaillances dont la fréquence est située entre 10-2 et 10-4 par année,
+l’exploitation doit être conçue de façon qu’une défaillance isolée ne génère pas de
+dose supérieure à 1 mSv pour les personnes non exposées aux radiations dans
+l’exercice de leur profession.37
+5 Pour les défaillances dont la fréquence est située entre 10-4 et 10-6 par année,
+l’exploitation doit être conçue de façon qu’une défaillance isolée ne génère pas de
 dose supérieure à 100 mSv pour les personnes non exposées aux radiations dans
 l’exercice de leur profession. L’autorité habilitée à délivrer les autorisations peut
-fixer dans certains cas une dose moins élevée.37
+fixer dans certains cas une dose moins élevée.38
 6 L’exploitation doit être conçue de façon que seul un faible nombre de défaillances
 
-visées aux al. 4 et 5 puisse survenir.38
+visées aux al. 4 et 5 puisse survenir.39
 7 Pour les défaillances visées aux al. 4 et 5 et pour les défaillances dont la fréquence
 
 est inférieure à 10-6 par année mais dont les conséquences peuvent être graves,
-l’autorité de surveillance exigera les mesures préventives nécessaires.39
+l’autorité de surveillance exigera les mesures préventives nécessaires.40
 8 L’autorité de surveillance fixe dans les cas d’espèce la méthode et les conditions de
 
-l’analyse des défaillances.40
+l’analyse des défaillances.41
 Art. 95
 
 Rapport de sécurité
@@ -2103,7 +2102,29 @@ la population en cas d’urgence.
 
 3 L’autorité de surveillance peut exiger d’autres documents.
 
+37
+38
+39
+40
+41
+
+32
+
+Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+Introduit par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+Introduit par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+Anciennement al. 6.
+
+Radioprotection - O
+
 Art. 96
+
+814.501
 
 Mesures préventives
 
@@ -2115,26 +2136,6 @@ son entreprise pour parer à toute défaillance.
 
 temps à disposition. Cette prescription s’applique également à la lutte contre le feu
 dans les locaux où sont utilisées des substances radioactives.
-
-37
-38
-39
-40
-
-32
-
-Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-Introduit par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-Introduit par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-Anciennement al. 6.
-
-Radioprotection - O
-
-814.501
-
 4 Il doit veiller à ce que le personnel reçoive régulièrement des instructions sur le
 
 comportement à adopter, dispose d’une formation sur les mesures à prendre en cas
@@ -2153,7 +2154,7 @@ suivre le déroulement de l’accident, pour établir des diagnostics et des pr�
 
 b.
 
-que ces paramètres soient transmis continuellement aux autorités de surveillance au moyen d’un réseau résistant aux défaillances.41
+que ces paramètres soient transmis continuellement aux autorités de surveillance au moyen d’un réseau résistant aux défaillances.42
 
 6 L’autorité
 
@@ -2164,6 +2165,17 @@ Elle peut organiser elle-même des exercices.
 7 Le titulaire de l’autorisation doit renseigner les organes cantonaux compétents et
 
 les services d’intervention sur les sources de rayonnements présentes dans son entreprise.
+
+42
+
+Introduit par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+
+33
+
+814.501
+
+Protection de l'équilibre écologique
 
 Section 2
 
@@ -2177,8 +2189,6 @@ Mesures d’urgence
 
 lance.
 2 Il doit, sans délai, notamment:
-
-41
 
 a.
 
@@ -2199,15 +2209,6 @@ d.
 
 recenser toutes les personnes ayant participé à l’intervention, contrôler leurs
 contaminations et incorporations et procéder au besoin à la décontamination.
-
-Introduit par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-
-33
-
-814.501
-
-Protection de l'équilibre écologique
 
 3 Il doit le plus tôt possible:
 
@@ -2255,12 +2256,19 @@ semblables défaillances.
 3 Le titulaire de l’autorisation doit remettre le rapport à l’autorité de surveillance au
 
 plus tard six semaines après la défaillance.
+
+34
+
+Radioprotection - O
+
 Art. 100
+
+814.501
 
 Information concernant les défaillances
 
 L’autorité de surveillance veille à ce que la population et les cantons concernés
-soient informés à temps de toute défaillance technique ou de tout incident radiologique. L’art. 16 de l’ordonnance du 26 juin 1991 relative à l’organisation d’intervention en cas d’augmentation de la radioactivité (OROIR)42 est réservé.
+soient informés à temps de toute défaillance technique ou de tout incident radiologique. L’art. 16 de l’ordonnance du 26 juin 1991 relative à l’organisation d’intervention en cas d’augmentation de la radioactivité (OROIR)43 est réservé.
 
 Section 3
 
@@ -2270,16 +2278,6 @@ Art. 101
 1 S’agissant des entreprises dans lesquelles une défaillance peut donner lieu à un dé-
 
 passement de la valeur limite de dose fixée à l’art. 37, l’autorité qui délivre les autorisations fixe dans quelle mesure ces entreprises doivent participer à la préparation et
-42
-
-34
-
-RS 732.32
-
-Radioprotection - O
-
-814.501
-
 à l’exécution de mesures à prendre en cas d’urgence dans leur voisinage ou prendre
 elles-mêmes de telles dispositions.
 2 L’autorité qui délivre les autorisations fait appel aux organes cantonaux compé-
@@ -2288,9 +2286,9 @@ tents et aux services d’intervention pour la préparation des mesures à prend
 d’urgence et les informe des mesures prises.
 3 L’ordonnance du 28 novembre 1983 sur la protection en cas d’urgence au voisi-
 
-nage des installations nucléaires43 ainsi que l’ordonnance du 5 décembre 2003 sur
-l’alarme44 sont applicables à l’alerte et à l’alarme ainsi qu’à la préparation et à
-l’exécution des mesures de protection à prendre en cas d’augmentation de la radioactivité au voisinage de ces installations.45
+nage des installations nucléaires44 ainsi que l’ordonnance du 5 décembre 2003 sur
+l’alarme45 sont applicables à l’alerte et à l’alarme ainsi qu’à la préparation et à
+l’exécution des mesures de protection à prendre en cas d’augmentation de la radioactivité au voisinage de ces installations.46
 
 Chapitre 8
 Surveillance de l’environnement et des denrées alimentaires
@@ -2308,6 +2306,24 @@ valeur directrice indiquée à l’annexe 3, colonne 11.
 
 doivent pas excéder, en moyenne par semaine, un cinquantième de la limite
 d’exemption applicable à l’activité spécifique, indiquée à l’annexe 3, colonne 9.
+
+43
+44
+45
+46
+
+RS 732.32
+RS 732.33
+RS 520.12
+Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+
+35
+
+814.501
+
+Protection de l'équilibre écologique
+
 3 Le rayonnement direct ne doit pas donner lieu en dehors de l’enceinte de l’entre-
 
 prise à des doses ambiantes excédant, par année, 1 mSv dans les locaux d’habitation,
@@ -2324,22 +2340,7 @@ surveillance.
 2 Le titulaire de l’autorisation peut faire appel à des services externes agréés par
 
 l’autorité de surveillance pour effectuer les mesures de surveillance.
-
-43
-44
-45
-
-RS 732.33
-RS 520.12
-Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-
-35
-
-814.501
 Art. 104
-
-Protection de l'équilibre écologique
 
 Surveillance de la radioactivité dans l’environnement
 
@@ -2377,7 +2378,14 @@ dans le cadre de la surveillance.
 2 Sur la base de ces données, l’OFSP établit chaque année un rapport sur les résultats
 
 de la surveillance de la radioactivité et sur les doses de rayonnements qui en résultent pour la population. Il publie le rapport.
-Art. 10746
+
+36
+
+Radioprotection - O
+
+814.501
+
+Art. 10747
 
 Section 2
 
@@ -2389,23 +2397,8 @@ Valeurs limites et valeurs de tolérance pour les radionucléides dans
 les denrées alimentaires
 
 Les valeurs limites et les valeurs de tolérance fixées par l’ordonnance du 27 février
-1986 sur les substances étrangères et les composants47 sont applicables aux radionucléides dans les denrées alimentaires.
-
-46
-47
-
-36
-
-Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 2894).
-[RO 1986 647, 1987 1288, 1988 1235, 1989 1197, 1990 1094, 1991 1878, 1994 2051 art.
-2. RO 1995 2893 art. 6 let. a]. Voir actuellement l’O du 26 juin 1995 sur les substances
-étrangères et les composants (RS 817.021.23).
-
-Radioprotection - O
-
+1986 sur les substances étrangères et les composants48 sont applicables aux radionucléides dans les denrées alimentaires.
 Art. 109
-
-814.501
 
 Information
 
@@ -2440,7 +2433,21 @@ de la dose annuelle admise fixée à l’art. 35.
 
 valeur directrice de 400 Bq/m3 est applicable en matière de construction ou de transformation de bâtiments (art. 114) ainsi que d’assainissement de bâtiments (art. 113
 et 116).
+
+47
+48
+
+Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 2894).
+[RO 1986 647, 1987 1288, 1988 1235, 1989 1197, 1990 1094, 1991 1878, 1994 2051 art.
+2. RO 1995 2893 art. 6 let. a]. Voir actuellement l’O du 26 juin 1995 sur les substances
+étrangères et les composants (RS 817.021.23).
+
+37
+
+814.501
 Art. 111
+
+Protection de l'équilibre écologique
 
 Mesures
 
@@ -2461,19 +2468,15 @@ régions à concentrations accrues de radon selon l’art. 115.
 res.
 6 Le propriétaire assume les frais des mesures ordonnées par le canton.
 
-37
-
-814.501
 Art. 112
-
-Protection de l'équilibre écologique
 
 Agrément des services de mesure et devoirs leur incombant
 
 1 Les services de mesure sont agréés par l’OFSP si le système de mesure prévu est
 
 conforme à l’état de la technique et raccordé à des étalons nationaux ou internationaux (traçabilité).
-2 La traçabilité est fixée par le metas dans chaque cas particulier et vérifiée par un
+2 La traçabilité est fixée par le METAS dans chaque cas particulier et vérifiée par un
+
 service agréé par lui.
 3 Les services de mesure sont tenus de communiquer les résultats des mesures au
 
@@ -2493,8 +2496,19 @@ celle-ci un délai de trois ans au plus selon l’urgence du cas.
 3 Le propriétaire assume les frais des assainissements.
 4 Les mesures d’assainissement ordonnées par la CNA conformément à la loi fédé-
 
-rale du 20 mars 1981 sur l’assurance-accidents48 sont réservées.
+rale du 20 mars 1981 sur l’assurance-accidents49 sont réservées.
+
+49
+
+38
+
+RS 832.20
+
+Radioprotection - O
+
 Art. 114
+
+814.501
 
 Prescriptions en matière de construction
 
@@ -2521,17 +2535,6 @@ veillent à ce qu’il soit mis à jour en fonction des données fournies par le
 
 res soient effectuées dans un nombre suffisant de locaux d’habitation, de séjour et de
 travail dans les bâtiments publics.
-
-48
-
-38
-
-RS 832.20
-
-Radioprotection - O
-
-814.501
-
 4 Toute personne peut consulter les cadastres des régions à concentrations accrues de
 
 radon.
@@ -2571,8 +2574,12 @@ a.
 
 il fait régulièrement, en collaboration avec les cantons, des recommandations
 et des campagnes de mesures;
+39
 
+814.501
 b.
+
+Protection de l'équilibre écologique
 
 il conseille les cantons, les propriétaires et autres intéressés en cas de problèmes liés au radon;
 
@@ -2602,19 +2609,13 @@ il remet régulièrement aux cantons un état des cadastres de radon qui lui ont
 tées.
 4 Il peut organiser des cours de formation.
 
-39
-
-814.501
-
-Protection de l'équilibre écologique
-
 Chapitre 9
 Protection de la population en cas d’augmentation de la radioactivité
 Section 1
 Organisation d’intervention
 Art. 119
 Dans le cas d’événements pouvant présenter pour la population un danger lié à une
-augmentation de la radioactivité, l’OROIR49 est applicable en plus des dispositions
+augmentation de la radioactivité, l’OROIR50 est applicable en plus des dispositions
 de la présente ordonnance.
 
 Section 2
@@ -2628,6 +2629,11 @@ Catégories de personnes
 1 En cas de danger dû à une augmentation de la radioactivité, peuvent être astreints à
 
 accomplir les tâches mentionnées à l’art. 20, al. 2, let. b, LRaP:
+
+50
+
+40
+
 a.
 
 des personnes et des entreprises tels qu’équipes de mesure et de protection
@@ -2642,6 +2648,12 @@ c.
 des personnes et des entreprises, pour parer aux dommages indirects, par
 exemple prendre des mesures à la source en vue d’empêcher une extension
 de la contamination du voisinage;
+
+RS 732.32
+
+Radioprotection - O
+
+814.501
 
 d.
 
@@ -2664,19 +2676,7 @@ Protection de la santé
 vaux à la suite desquels il n’y a pas lieu de s’attendre à ce qu’elles accumulent, dans
 la première année qui suit l’événement, une dose effective excédant 50 mSv ou, s’il
 s’agit de sauver des vies humaines, 250 mSv.
-2 La personne astreinte qui a reçu une dose effective excédant 250 mSv doit être placée sous contrôle médical. Le médecin communique le résultat de l’examen à la per-
-
-49
-
-40
-
-RS 732.32
-
-Radioprotection - O
-
-814.501
-
-sonne concernée et à l’OFSP, avec une proposition quant aux mesures à prendre. Il
+2 La personne astreinte qui a reçu une dose effective excédant 250 mSv doit être placée sous contrôle médical. Le médecin communique le résultat de l’examen à la personne concernée et à l’OFSP, avec une proposition quant aux mesures à prendre. Il
 informe la CNA s’il s’agit d’un travailleur.
 3 La communication des données par le médecin est régie par l’art. 39, al. 3.
 4 La dose de rayonnements reçue par les personnes astreintes doit être déterminée à
@@ -2694,8 +2694,10 @@ Equipement
 
 d’intervention en cas d’augmentation de la radioactivité (OIR)
 ainsi que les organes de la Confédération et des cantons tenus de collaborer en vertu
-de l’art. 2 OROIR50 pourvoient à ce que les personnes astreintes disposent de l’équipement nécessaire à l’exécution de leur tâche et à la protection de leur santé.
+de l’art. 2 OROIR51 pourvoient à ce que les personnes astreintes disposent de l’équipement nécessaire à l’exécution de leur tâche et à la protection de leur santé.
 2 Font partie de l’équipement nécessaire, notamment:
+
+51
 
 a.
 
@@ -2706,13 +2708,20 @@ b.
 
 des moyens de protection contre les incorporations et les contaminations.
 
+RS 732.32
+
+41
+
+814.501
 Art. 123
+
+Protection de l'équilibre écologique
 
 Instruction et formation
 
 1 L’OIR ainsi que les organes de la Confédération et des cantons tenus de collaborer
 
-en vertu de l’art. 2 OROIR51 pourvoient à ce que les personnes astreintes soient dûment instruites avant d’accomplir leurs tâches et informées des dangers que celles-ci
+en vertu de l’art. 2 OROIR52 pourvoient à ce que les personnes astreintes soient dûment instruites avant d’accomplir leurs tâches et informées des dangers que celles-ci
 présentent.
 2 L’instruction doit porter au moins sur les éléments suivants:
 
@@ -2739,20 +2748,8 @@ Couverture d’assurance et indemnisation
 contre les accidents et la maladie. Si l’assurance obligatoire en cas d’accidents et les
 assurances privées n’offrent pas une couverture suffisante, la Confédération garantit
 l’octroi des prestations selon les dispositions de la loi fédérale du 19 juin 1992 sur
-50
-51
-
-RS 732.32
-RS 732.32
-
-41
-
-814.501
-
-Protection de l'équilibre écologique
-
-l’assurance militaire52. On pourra au besoin faire appel à l’assurance militaire pour
-l’exécution.53
+l’assurance militaire53. On pourra au besoin faire appel à l’assurance militaire pour
+l’exécution.54
 2 Les personnes et les entreprises astreintes qui, du fait de leur activité, doivent as-
 
 sumer des frais non couverts seront dédommagées par la Confédération. Le DFI règle les modalités d’octroi des indemnités.
@@ -2768,58 +2765,42 @@ Régime de l’autorisation
 2 Le régime de l’autorisation s’applique également à quiconque emploie des person-
 
 nes intervenant en tant que personnes exposées aux rayonnements dans l’exercice de
-leur profession dans une autre entreprise.54
+leur profession dans une autre entreprise.55
+
+52
+53
+54
+55
+
+42
+
+RS 732.32
+RS 833.1
+Nouvelle teneur de la phrase selon le ch. 7 de l’annexe à l’O du 27 avril 2005, en vigueur
+depuis le 1er juillet 2005 (RO 2005 2885).
+Nouvelle teneur selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 107).
+
+Radioprotection - O
+
+814.501
+
 3 Sont soustraits au régime de l’autorisation:
 
-a.55 les travaux avec des substances radioactives dont l’activité appliquée ou utilisée par jour ne dépasse pas la limite d’autorisation indiquée à l’annexe 3,
+a.56 les travaux avec des substances radioactives dont l’activité appliquée ou utilisée par jour ne dépasse pas la limite d’autorisation indiquée à l’annexe 3,
 colonne 10;
 b.
 
 l’utilisation de sources de rayonnements admises selon l’art. 128, hormis la
 commercialisation;
 
-c.56 la commercialisation, l’utilisation, le stockage, le transport, l’élimination,
+c.57 la commercialisation, l’utilisation, le stockage, le transport, l’élimination,
 l’importation, l’exportation et le transit de montres prêtes à l’usage contenant des substances radioactives, si elles satisfont aux normes ISO 3157 et
-416857, et de 1000 composants de montres au plus contenant de la peinture
+416858, et de 1000 composants de montres au plus contenant de la peinture
 luminescente radioactive;
-d.58 le transport de substances radioactives dans des colis exceptés (numéros UN
-2908, 2909, 2910 et 2911, selon annexe A, al. 3.2.1, tab. A ADR59/SDR60,
-52
-53
-54
-55
-56
-
-57
-58
-
-59
-60
-
-42
-
-RS 833.1
-Nouvelle teneur de la phrase selon le ch. 7 de l'annexe à l'O du 27 avril 2005, en vigueur
-depuis le 1er juillet 2005 (RO 2005 2885).
-Nouvelle teneur selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 107).
-Nouvelle teneur selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 107).
-Introduite par le ch. I de l’O du 3 juin 1996 (RO 1996 2129). Nouvelle teneur selon le
-ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire, en vigueur depuis le
-1er fév. 2005 (RS 732.11).
-Elles s’obtiennent à l’Association Suisse de Normalisation, 8008 Zurich
-Introduite par le ch. I de l’O du 17 nov. 1999 (RO 2000 107). Nouvelle teneur selon le
-ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire, en vigueur depuis le
-1er fév. 2005 (RS 732.11).
-RS 0.741.621
-RS 741.621
-
-Radioprotection - O
-
-814.501
-
-RID/RSD61, RTA62, de l’O du 10 janv. 1973 sur le transport de marchandises dangereuses par mer63, ADNR64).
+d.59 le transport de substances radioactives dans des colis exceptés (numéros UN
+2908, 2909, 2910 et 2911, selon annexe A, al. 3.2.1, tab. A ADR60/SDR61,
+RID/RSD62, RTA63, de l’O du 10 janv. 1973 sur le transport de marchandises dangereuses par mer64, ADNR65).
 Art. 126
 
 Délivrance et validité limitée de l’autorisation
@@ -2837,8 +2818,45 @@ seule et unique importation ou exportation.
 4 L’autorité qui délivre les autorisations communique sa décision aux cantons con-
 
 cernés, à l’autorité de surveillance et, lorsqu’il s’agit d’entreprises assujetties à la loi
-du 13 mars 1964 sur le travail65, à l’Inspection fédérale du travail compétente.
+du 13 mars 1964 sur le travail66, à l’Inspection fédérale du travail compétente.
+
+56
+57
+
+58
+59
+
+60
+61
+62
+63
+64
+65
+66
+
+Nouvelle teneur selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 107).
+Introduite par le ch. I de l’O du 3 juin 1996 (RO 1996 2129). Nouvelle teneur selon le
+ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire, en vigueur depuis le
+1er fév. 2005 (RS 732.11).
+Elles s’obtiennent à l’Association Suisse de Normalisation, 8008 Zurich
+Introduite par le ch. I de l’O du 17 nov. 1999 (RO 2000 107). Nouvelle teneur selon le
+ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire, en vigueur depuis le
+1er fév. 2005 (RS 732.11).
+RS 0.741.621
+RS 741.621
+RS 742.401.6
+RS 748.411
+RS 747.354.3
+RS 747.224.141.1
+RS 822.11
+
+43
+
+814.501
 Art. 127
+
+Protection de l'équilibre écologique
 
 Autorités habilitées à délivrer les autorisations
 
@@ -2850,55 +2868,18 @@ les activités exercées dans les installations nucléaires;
 
 b.
 
-... 66
+... 67
 
 c.
 
-...67
+...68
 
-d.68
-
-les essais avec des substances radioactives dans le cadre des études géologiques au sens de l’art. 35 de la loi du 21 mars 2003 sur l’énergie nucléaire69;
-
-e.70 l’importation ou l’exportation de substances radioactives en provenance ou à
+d.69 les essais avec des substances radioactives dans le cadre des études géologiques au sens de l’art. 35 de la loi du 21 mars 2003 sur l’énergie nucléaire70;
+e.71 l’importation ou l’exportation de substances radioactives en provenance ou à
 destination d’installations nucléaires;
-f.71 le transport de substances radioactives en provenance ou à destination
+f.72 le transport de substances radioactives en provenance ou à destination
 d’installations nucléaires.
 2 L’OFSP est l’autorité habilitée à délivrer les autorisations dans tous les autres cas.
-
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-
-RS 742.401.6
-RS 748.411
-RS 747.354.3
-RS 747.224.141.1
-RS 822.11
-Abrogée par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-avec effet au 1er fév. 2005 (RS 732.11).
-Abrogée par le ch. II 2 de l’O du 15 nov. 1995 (RO 1995 4959).
-Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-RS 732.1
-Introduite par le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 107).
-Introduite par le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 107).
-
-43
-
-814.501
-
-Protection de l'équilibre écologique
 
 Section 2
 
@@ -2916,7 +2897,7 @@ a.
 des mesures touchant la construction empêchent que des personnes soient
 exposées aux rayonnements ou contaminées de façon inadmissible;
 
-b.72 la livraison au centre fédéral de ramassage à titre de déchets radioactifs, qui
+b.73 la livraison au centre fédéral de ramassage à titre de déchets radioactifs, qui
 pourrait être éventuellement nécessaire à l’issue de la durée d’utilisation, est
 assurée;
 c.
@@ -2927,7 +2908,35 @@ par 1 μSv par heure.
 2 Le DFI peut édicter des prescriptions concernant l’homologation d’installations et
 
 de sources radioactives déterminées.
+
+67
+68
+69
+70
+71
+72
+73
+
+44
+
+Abrogée par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+avec effet au 1er fév. 2005 (RS 732.11).
+Abrogée par le ch. II 2 de l’O du 15 nov. 1995 (RO 1995 4959).
+Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+RS 732.1
+Introduite par le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 107).
+Introduite par le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 107).
+Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+
+Radioprotection - O
+
 Art. 129
+
+814.501
 
 Essai de type
 
@@ -2946,7 +2955,7 @@ a.
 les conditions auxquelles les sources radioactives peuvent être utilisées
 comme des substances inactives;
 
-b.73 de quelle manière les sources radioactives, à l’issue de la durée d’utilisation,
+b.74 de quelle manière les sources radioactives, à l’issue de la durée d’utilisation,
 doivent le cas échéant être livrées au centre fédéral de ramassage au titre de
 déchets radioactifs;
 c.
@@ -2956,21 +2965,7 @@ mise en garde.
 
 3 Il limite à dix ans au maximum la durée de validité de l’homologation.
 
-72
-73
-
-44
-
-Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-
-Radioprotection - O
-
 Art. 131
-
-814.501
 
 Devoirs incombant au bénéficiaire de l’homologation
 
@@ -2998,6 +2993,18 @@ méthodes de travail et les mesures de protection à prendre et surveiller leur 
 2 Il fixe par écrit les attributions des différents supérieurs hiérarchiques et des experts en radioprotection ainsi que celles des personnes qui utilisent des sources de
 rayonnements. Il donne aux experts en radioprotection la compétence d’intervenir
 lorsque des motifs liés à la protection le commandent.
+
+74
+
+Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+
+45
+
+814.501
+
+Protection de l'équilibre écologique
+
 3 Il doit pourvoir à ce que toutes les personnes occupées dans son entreprise soient
 dûment informées des dangers que le travail avec des rayonnements ionisants peut
 présenter pour leur santé.
@@ -3028,13 +3035,6 @@ le remplacement de l’expert en radioprotection.
 2 Il doit annoncer chaque année à l’autorité de surveillance l’emplacement exact de
 
 chaque source radioactive ayant une activité supérieure à 20 000 000 de fois la limite d’autorisation selon l’annexe 3, colonne 10.
-
-45
-
-814.501
-
-Protection de l'équilibre écologique
-
 3 Toute perte de source radioactive ayant une activité supérieure à la limite d’autori-
 
 sation selon l’annexe 3, colonne 10, doit être annoncée sans délai à l’autorité de surveillance.
@@ -3051,6 +3051,9 @@ rieure à la limite d’autorisation selon l’annexe 3, colonne 10, doit en ten
 3 Quiconque commercialise des sources de rayonnements doit indiquer ce qui suit
 
 dans son rapport de fin d’année à l’autorité qui délivre les autorisations:
+
+46
+
 a.
 
 la désignation des radionucléides ainsi que leur forme chimique et physique;
@@ -3070,6 +3073,10 @@ les adresses des fournisseurs en Suisse;
 e.
 
 les adresses des acquéreurs en Suisse ainsi que l’activité des différents radionucléides acquis.
+
+Radioprotection - O
+
+814.501
 
 4 Pour toutes les autres formes d’utilisation, l’obligation de tenir un registre et de
 
@@ -3101,27 +3108,21 @@ tout de protéger le public, notamment les entreprises médicales et les institu
 tout de protéger les travailleurs, notamment les entreprises industrielles et artisanales.
 4 La DSN exerce la surveillance sur:
 
-46
-
-Radioprotection - O
-
 a.
-
-814.501
 
 les installations nucléaires;
 
-b.74 les études géologiques visées à l’art. 35 de la loi du 21 mars 2003 sur
-l’énergie nucléaire75;
+b.75 les études géologiques visées à l’art. 35 de la loi du 21 mars 2003 sur
+l’énergie nucléaire76;
 c.
-
-... 76
-
-d.
 
 ... 77
 
-e.78 la réception et l’expédition de substances radioactives en provenance ou à
+d.
+
+... 78
+
+e.79 la réception et l’expédition de substances radioactives en provenance ou à
 destination d’installations nucléaires.
 5 Si la situation n’est pas claire en ce qui concerne la compétence, les autorités de
 
@@ -3129,6 +3130,27 @@ surveillance se concertent.
 6 Les autorités de surveillance considèrent que le titulaire de l’autorisation respecte
 
 ses obligations en matière d’organisation, fixées à l’art. 132, s’il dispose d’un système de contrôle de qualité certifié par un service accrédité.
+75
+76
+77
+78
+79
+
+Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+RS 732.1
+Abrogée par le ch. I de l’O du 17 nov. 1999 (RO 2000 107).
+Abrogée par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+avec effet au 1er fév. 2005 (RS 732.11).
+Introduite par le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 107).
+
+47
+
+814.501
+
+Protection de l'équilibre écologique
+
 Art. 137
 
 Contrôle des installations médicales et appareils médicaux contenant
@@ -3155,40 +3177,34 @@ Contrôle des importations, des exportations et du transit
 1 La Direction générale des douanes, après entente avec l’OFSP et l’OFEN, établit
 
 des directives concernant le contrôle des importations, des exportations et du transit
-de sources radioactives.79
-74
-75
-76
-77
-78
-79
-
-Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-RS 732.1
-Abrogée par le ch. I de l’O du 17 nov. 1999 (RO 2000 107).
-Abrogée par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-avec effet au 1er fév. 2005 (RS 732.11).
-Introduite par le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 107).
-Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-
-47
-
-814.501
-
-Protection de l'équilibre écologique
-
+de sources radioactives.80
 2 Les bureaux de douane envoient à l’OFSP une copie de chaque déclaration en
-douane selon l’art. 78, al. 2, ou une notification. En cas de stockage dans un dépôt
-douanier, ils déchargent l’autorisation et la transmettent à l’OFSP.
+douane au sens de l’art. 78, al. 2, ou une notification. En cas de stockage dans un
+entrepôt douanier ouvert ou dans un dépôt franc sous douane, ils déchargent
+l’autorisation et la transmettent à l’OFSP.81
 3 Lors de l’importation et du transit, les bureaux de douane vérifient, dans le cadre
 
 de leurs contrôles, si l’OFSP a délivré une autorisation de transport.
 4 L’OFSP décide de l’approbation de la convention réglant la reprise de déchets ra-
 
-dioactifs visée à l’art. 25, al. 3, let. d, LRaP.80
+dioactifs visée à l’art. 25, al. 3, let. d, LRaP.82
+
+80
+81
+82
+
+48
+
+Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+Nouvelle teneur selon le ch. 44 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Introduit par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.11).
+
+Radioprotection - O
+
+814.501
 
 Chapitre 11 Dispositions pénales et finales
 Art. 139
@@ -3204,7 +3220,7 @@ aura, sans l’assentiment de l’autorité de surveillance, mélangé des maté
 inactifs à des substances radioactives dans le seul but de soustraire celles-ci
 à la présente ordonnance (art. 3, al. 1);
 
-b. 81 aura exercé, sans posséder la formation requise par les art. 10 à 18, des activités pouvant présenter un danger dû à des rayonnements ionisants;
+b. 83 aura exercé, sans posséder la formation requise par les art. 10 à 18, des activités pouvant présenter un danger dû à des rayonnements ionisants;
 c.
 
 aura mis sur le marché ou appliqué à l’homme des produits radiopharmaceutiques non admis par l’OFSP (art. 30, al. 1);
@@ -3234,12 +3250,6 @@ aura causé une défaillance lors de l’exercice d’une activité.
 2 Sera puni des arrêts ou de l’amende jusqu’à concurrence de 20 000 francs celui
 
 qui, intentionnellement ou par négligence:
-
-80
-81
-
-48
-
 a.
 
 n’aura pas assumé les tâches qui lui auront été assignées en vertu de
@@ -3250,35 +3260,42 @@ b.
 n’aura pas participé, sans s’être excusé, à des exercices auxquels il avait été
 convoqué en vertu de l’art. 123, al. 3.
 
-Introduit par le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
-Nouvelle teneur selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 107).
-
-Radioprotection - O
-
 Art. 140
-
-814.501
 
 Abrogation et modification du droit en vigueur
 
 1 Sont abrogées:
 
+83
+84
+85
+
 1.
 
-l’ordonnance du 30 juin 1976 concernant la protection contre les radiations82;
+l’ordonnance du 30 juin 1976 concernant la protection contre les radiations84;
 
 2.
 
-l’ordonnance du 11 novembre 1981 sur la dosimétrie83;
+l’ordonnance du 11 novembre 1981 sur la dosimétrie85;
 
 3.
 
 l’ordonnance du 30 août 1978 concernant la formation du personnel dans le
-domaine de la radioprotection et le perfectionnement de ses connaissances84.
+domaine de la radioprotection et le perfectionnement de ses connaissances86.
 
-2 L’ordonnance du 19 décembre 1983 sur la prévention des accidents85 est modifiée
+Nouvelle teneur selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 107).
+[RO 1976 1573 1961, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 art. 21 ch. 4,
+1988 1561, 1991 1459 art. 22 ch. 2]
+[RO 1981 1872]
+
+49
+
+814.501
+
+Protection de l'équilibre écologique
+
+2 L’ordonnance du 19 décembre 1983 sur la prévention des accidents87 est modifiée
 
 comme il suit:
 Art. 78, al. 3
@@ -3314,30 +3331,31 @@ cien sont valables jusqu’au 30 septembre 1999.
 
 sées doivent être conformes aux art. 59 et 60 à partir du 1er octobre 2004 au plus
 tard.
-
-82
-83
-84
-85
-
-[RO 1976 1573 1961, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 art. 21 ch. 4,
-1988 1561, 1991 1459 art. 22 ch. 2]
-[RO 1981 1872]
-[RO 1978 1404]
-RS 832.30
-
-49
-
-814.501
-
-Protection de l'équilibre écologique
-
 6 Des radioscopies peuvent être effectuées au moyen d’installations sans amplificateur de luminance ni réglage automatique du débit de dose au plus tard jusqu’au
 30 septembre 1996.
 7 Des examens de dépistage peuvent être effectués au moyen d’installations de ra-
 
 diophotographie sans amplificateur de luminance, dûment autorisées, jusqu’au
-30 septembre 1999 au plus tard.86 L’art. 27, al. 1, est applicable aux examens de dépistage sur le thorax au moyen de systèmes à amplificateur de luminance ou à plaques photostimulables.87
+30 septembre 1999 au plus tard.88 L’art. 27, al. 1, est applicable aux examens de dépistage sur le thorax au moyen de systèmes à amplificateur de luminance ou à plaques photostimulables.89
+
+86
+87
+88
+89
+
+50
+
+[RO 1978 1404]
+RS 832.30
+Nouvelle teneur selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 107).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 1996, en vigueur depuis le 1er août 1996
+(RO 1996 2129).
+
+Radioprotection - O
+
+814.501
+
 8 Les autorisations d’une durée illimitée, les agréments selon l’art. 45 ou les homo-
 
 logations selon l’art. 128 accordés en vertu de l’ancien droit restent valables jusqu’au 30 septembre 2004. Les al. 6 et 7 sont réservés.
@@ -3376,20 +3394,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1994.
 
-86
-87
-
-50
-
-Nouvelle teneur selon le ch. I de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 107).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 1996, en vigueur depuis le 1er août 1996
-(RO 1996 2129).
-
-Radioprotection - O
+51
 
 814.501
-Annexe 188
+
+Protection de l'équilibre écologique
+
+Annexe 190
 (art. 4)
 
 Définitions
@@ -3416,17 +3427,18 @@ Contrôle d’état
 Contrôle de l’état d’un produit durant son utilisation pour s’assurer qu’il satisfait aux
 exigences requises.
 
-88
+90
+
+52
 
 Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999 (RO 2000 107). Mise à jour selon
-le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire, en vigueur depuis le
-1er fév. 2005 (RS 732.11).
+le ch. 3 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire (RS 732.11) et le
+ch. 44 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le
+1er mai 2007 (RS 631.01).
 
-51
+Radioprotection - O
 
 814.501
-
-Protection de l'équilibre écologique
 
 Contrôle de stabilité
 Contrôle, à intervalles réguliers, de paramètres dans le but de mettre en évidence des
@@ -3472,11 +3484,11 @@ a. la grandeur H*(10) (dose équivalente ambiante) dans le cas d’un rayonnemen
 b. la grandeur H’(0,07) (dose équivalente directionnelle) dans le cas d’un
 rayonnement peu pénétrant.
 
-52
+53
 
 814.501
 
-Radioprotection - O
+Protection de l'équilibre écologique
 
 Dose effective E
 Somme des doses équivalentes reçue par tous les tissus et organes, pondérées à
@@ -3552,11 +3564,11 @@ Dose équivalente H
 Produit de la dose absorbée DT,R dans le tissu T due à un rayonnement R et du facteur
 de pondération wR (voir la définition de la dose effective); l’unité de la dose équivalente est le sievert (Sv); 1 Sv = 1 J/kg.
 HT,R = wR . DT,R; pour un mélange de rayonnements : HT = ΣR wR . DT,R
-53
+54
+
+Radioprotection - O
 
 814.501
-
-Protection de l'équilibre écologique
 
 Dose équivalente ambiante H*(10)
 En un point dans un champ de rayonnements, dose équivalente produite à 10 mm de
@@ -3587,17 +3599,17 @@ Générateur de radionucléides
 Source radioactive comportant un nucléide mère fixé chimiquement qui produit un
 nucléide fille que l’on peut extraire par élution ou par un autre procédé.
 
-54
-
-Radioprotection - O
+55
 
 814.501
+
+Protection de l'équilibre écologique
 
 Gray (Gy)
 Nom de l’unité de la dose absorbée; 1 Gy = 1 J/kg.
 Importation/Exportation
 Importation ou exportation, qu’elle soit temporaire ou définitive. Le stockage dans
-un dépôt douanier est aussi considéré comme une importation.
+un entrepôt douanier ouvert, dans un entrepôt de marchandises de grande consommation ou dans un dépôt franc sous douane est aussi considéré comme une importation.
 Incorporation
 Absorption de substances radioactives dans l’organisme humain par ingestion, inhalation ou pénétration à travers la peau ou par une blessure.
 Ingestion
@@ -3622,11 +3634,11 @@ excédant 1 mSv par année, ou
 b. qui séjournant régulièrement dans des zones contrôlées, pour leur travail ou
 leur formation.
 
-55
+56
+
+Radioprotection - O
 
 814.501
-
-Protection de l'équilibre écologique
 
 Personnes exposées aux rayonnements dans des circonstances non liées à
 l’exercice de leur profession
@@ -3665,11 +3677,11 @@ Rayonnement parasite
 Rayonnement ionisant émis par un instrument qui n’a pas pour fonction primaire la
 production de rayonnements ionisants ou par ses composants, en tant qu’effet secondaire lors de son fonctionnement ou suite à une défectuosité.
 
-56
-
-Radioprotection - O
+57
 
 814.501
+
+Protection de l'équilibre écologique
 
 Règle d’addition
 Règle permettant de contrôler le respect de valeurs limites d’activité dans le cas d’un
@@ -3721,11 +3733,11 @@ Source radioactive non scellée
 Source de rayonnements qui contient des substances radioactives et qui peuvent se
 disperser et provoquer une contamination.
 
-57
+58
+
+Radioprotection - O
 
 814.501
-
-Protection de l'équilibre écologique
 
 Source radioactive scellée
 Source de rayonnements qui renferme des substances radioactives et qui est construite de manière à empêcher tout échappement de substances radioactives dans les
@@ -3757,11 +3769,11 @@ La valeur directrice pour les concentrations de gaz radon est la valeur qu’il 
 d’atteindre. Son dépassement n’entraîne aucune conséquence d’ordre juridique.
 Vérification
 Contrôle officiel et confirmation qu’un instrument de mesure de rayonnements (dispositif de mesure) correspond aux prescriptions légales.
-58
-
-Radioprotection - O
+59
 
 814.501
+
+Protection de l'équilibre écologique
 
 Zone contrôlée
 Sont des zones contrôlées:
@@ -3774,13 +3786,13 @@ d. les zones dans lesquelles des personnes peuvent accumuler une dose effective 
 e. les zones dans lesquelles sont exploitées des installations dépourvues de dispositif de protection totale;
 f. les zones désignées comme telles par l’autorité de surveillance.
 
-59
+60
 
 814.501
 
-Protection de l'équilibre écologique
+Radioprotection - O
 
-Annexe 289
+Annexe 291
 (art. 1, al. 1, et 2, al. 1)
 
 Champ d’application
@@ -3847,7 +3859,7 @@ Denrées alimentaires Valeurs de tolérance et
 valeurs limites selon
 l’ordonnance du 26 juin
 1995 sur les substances
-étrangères et les composants90
+étrangères et les composants92
 Objets usuels
 1 % de la limite
 Limite d’exemption
@@ -3863,18 +3875,18 @@ d’exemption selon
 100 g d’uranium nat.
 pierres
 annexe 3, colonne 9
-89
-90
-
-60
+91
+92
 
 Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 107).
 RS 817.021.23
 
+61
+
 814.501
 
-Radioprotection - O
+Protection de l'équilibre écologique
 
 2. Déchets et eaux usées
 L’ordonnance est applicable aux déchets et aux eaux usées lorsque toutes les valeurs
@@ -3928,6 +3940,8 @@ travail)
 Déchets sous forme
 gazeuse (enfermés)
 
+62
+
 Contamination,
 débit de dose
 
@@ -3943,8 +3957,6 @@ par mois
 Limite d’autorisation
 selon annexe 3,
 colonne 10
-
-61
 
 12.35 a
 12.35 a
@@ -3980,7 +3992,7 @@ F-18
 Na-22
 Na-24
 
-62
+63
 
 β
 β−
@@ -4191,7 +4203,7 @@ CS
 Nucléide de filiation
 Bq/cm2 instable
 
-Annexe 391
+Annexe 393
 
 814.501
 
@@ -4202,7 +4214,7 @@ Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999 (RO 2000 107). Mise à 
 
 1
 
-91
+93
 
 Période
 
@@ -4218,7 +4230,7 @@ Grandeurs d’appréciation
 
 Données pour la radioprotection opérationnelle
 
-Protection de l'équilibre écologique
+Radioprotection - O
 
 2
 
@@ -4274,13 +4286,11 @@ Ca-41
 Ca-45
 Ca-47
 
-63
+64
 
 Période
 
 Nucléide
-
-Radioprotection - O
 
 eing
 Sv/Bq
@@ -4364,6 +4374,9 @@ rayonnement
 ε
 β−, γ
 β−, γ
+
+Protection de l'équilibre écologique
+
 0.529
 0.382
 <0.001
@@ -4639,11 +4652,13 @@ Fe-55
 Fe-59
 Fe-60
 
-64
+65
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 5
 
@@ -4736,8 +4751,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 0.174
 0.324
@@ -5017,7 +5030,7 @@ Zn-62 / Cu-62
 Zn-63
 Zn-65
 
-65
+66
 
 RO 2000 934
 
@@ -5025,13 +5038,11 @@ RO 2000 934
 
 1
 
-92
+94
 
 Période
 
 Nucléide
-
-Radioprotection - O
 
 ε, β+, γ
 8.3 E-10
@@ -5118,6 +5129,8 @@ désintégra- Sv/Bq
 tion/ de
 rayonnement
 
+Protection de l'équilibre écologique
+
 0.302
 0.485
 0.021
@@ -5200,7 +5213,7 @@ rayonnement
 5 E+04 8 E+06
 1 E+04 3 E+06
 4 E+05 3 E+08
-1 E+0392 9 E+04
+1 E+0394 9 E+04
 6 E+06 4 E+09
 1 E+05 7 E+07
 2 E+05 1 E+08
@@ -5366,11 +5379,13 @@ As-74
 As-76
 As-77
 
-66
+67
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 β ,γ
 4.3 E-11
@@ -5478,8 +5493,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 <0.001
 0.067
@@ -5787,13 +5800,11 @@ Kr-87
 Kr-88
 Kr-89
 
-67
+68
 
 Période
 
 Nucléide
-
-Radioprotection - O
 
 β ,γ
 1.4 E-10
@@ -5879,6 +5890,8 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
+
+Protection de l'équilibre écologique
 
 0.804
 0.158
@@ -6173,11 +6186,13 @@ Y-88
 Y-90
 Y-90m
 
-68
+69
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 ε, β+, γ
 3.0 E-11
@@ -6279,8 +6294,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 0.217
 0.101
@@ -6588,13 +6601,11 @@ Nb-97
 Nb-98
 Mo-90
 
-69
+70
 
 Période
 
 Nucléide
-
-Radioprotection - O
 
 β ,γ
 γ
@@ -6696,6 +6707,8 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
+
+Protection de l'équilibre écologique
 
 1000
 70
@@ -6995,11 +7008,13 @@ Rh-99
 Rh-99m
 Rh-100
 
-70
+71
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 5
 
@@ -7098,8 +7113,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 0.016
 0.330
@@ -7351,7 +7364,7 @@ Bq/cm2 instable
 
 1
 
-71
+72
 
 Rh-101
 3.200 a
@@ -7409,8 +7422,6 @@ Cd-107
 Période
 
 Nucléide
-
-Radioprotection - O
 
 ε, γ
 3.1 E-09
@@ -7511,6 +7522,8 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
+
+Protection de l'équilibre écologique
 
 0.062
 0.066
@@ -7818,11 +7831,13 @@ Sn-119m
 Sn-121
 Sn-121m
 
-72
+73
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 ε, γ
 9.6 E-09
@@ -7929,8 +7944,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 0.027
 <0.001
@@ -8238,13 +8251,11 @@ Sb-130
 Sb-131
 Te-116
 
-73
+74
 
 Période
 
 Nucléide
-
-Radioprotection - O
 
 β ,γ
 β−, γ
@@ -8346,6 +8357,8 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
+
+Protection de l'équilibre écologique
 
 0.001
 0.024
@@ -8655,11 +8668,13 @@ I-130
 I-131
 I-132
 
-74
+75
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 ε, β , γ
 6.3 E-10
@@ -8774,8 +8789,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 0.104
 0.043
@@ -9087,13 +9100,11 @@ Cs-135
 Cs-135m
 Cs-136
 
-75
+76
 
 Période
 
 Nucléide
-
-Radioprotection - O
 
 β ,γ
 1.1 E-10
@@ -9171,6 +9182,8 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
+
+Protection de l'équilibre écologique
 
 0.055
 0.093
@@ -9403,7 +9416,7 @@ Bq/cm2 instable
 
 814.501
 
-76
+77
 
 30.0 a
 β ,γ
@@ -9554,17 +9567,17 @@ Ce-139
 eing
 Sv/Bq
 
-Période
-
-Nucléide
-
 Type de
 einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
 
-Protection de l'équilibre écologique
+Période
+
+Nucléide
+
+Radioprotection - O
 
 0.092
 0.445
@@ -9872,13 +9885,11 @@ Pm-144
 Pm-145
 Pm-146
 
-77
+78
 
 Période
 
 Nucléide
-
-Radioprotection - O
 
 β ,γ
 β−, γ
@@ -9980,6 +9991,8 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
+
+Protection de l'équilibre écologique
 
 2000
 1000
@@ -10226,7 +10239,7 @@ Bq/cm2 instable
 
 814.501
 
-78
+79
 
 4
 
@@ -10379,17 +10392,17 @@ Eu-155
 eing
 Sv/Bq
 
-Période
-
-Nucléide
-
 Type de
 einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
 
-Protection de l'équilibre écologique
+Période
+
+Nucléide
+
+Radioprotection - O
 
 <0.001
 0.091
@@ -10637,7 +10650,7 @@ Bq/cm2 instable
 
 814.501
 
-79
+80
 
 15.19 d
 β ,γ
@@ -10792,17 +10805,17 @@ Dy-155
 eing
 Sv/Bq
 
+Période
+
+Nucléide
+
 Type de
 einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
 
-Période
-
-Nucléide
-
-Radioprotection - O
+Protection de l'équilibre écologique
 
 0.188
 0.049
@@ -11107,11 +11120,13 @@ Tm-171
 Tm-172
 Tm-173
 
-80
+81
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 5
 
@@ -11210,8 +11225,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 0.065
 0.015
@@ -11459,7 +11472,7 @@ Bq/cm2 instable
 
 814.501
 
-81
+82
 
 15.2 m
 β ,γ
@@ -11614,17 +11627,17 @@ Hf-177m
 eing
 Sv/Bq
 
+Période
+
+Nucléide
+
 Type de
 einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
 
-Période
-
-Nucléide
-
-Radioprotection - O
+Protection de l'équilibre écologique
 
 0.160
 0.027
@@ -11932,11 +11945,13 @@ Ta-186
 W-176
 W-177
 
-82
+83
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 eing
 Sv/Bq
@@ -12035,9 +12050,6 @@ rayonnement
 β−, γ
 ε, γ
 ε, β+, γ
-
-Protection de l'équilibre écologique
-
 0.378
 0.149
 0.166
@@ -12343,13 +12355,11 @@ Os-189m
 Os-191
 Os-191m
 
-83
+84
 
 Période
 
 Nucléide
-
-Radioprotection - O
 
 5
 
@@ -12448,6 +12458,8 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
+
+Protection de l'équilibre écologique
 
 20
 10
@@ -12754,11 +12766,13 @@ Pt-190
 Pt-191
 Pt-193
 
-84
+85
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 6.8 E-10
 4.2 E-08
@@ -12859,8 +12873,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 800
 200
@@ -13166,13 +13178,11 @@ Hg-203
 Tl-194
 Tl-194m
 
-85
+86
 
 Période
 
 Nucléide
-
-Radioprotection - O
 
 5
 
@@ -13271,6 +13281,8 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
+
+Protection de l'équilibre écologique
 
 2000
 2000
@@ -13578,11 +13590,13 @@ Bi-200
 Bi-201
 Bi-202
 
-86
+87
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 5
 
@@ -13682,8 +13696,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 0.159
 0.065
@@ -13930,7 +13942,7 @@ Bq/cm2 instable
 
 814.501
 
-87
+88
 
 19.9 m
 36.7 m
@@ -14076,17 +14088,17 @@ Fr-223
 eing
 Sv/Bq
 
+Période
+
+Nucléide
+
 Type de
 einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
 
-Période
-
-Nucléide
-
-Radioprotection - O
+Protection de l'équilibre écologique
 
 1000
 1000
@@ -14368,11 +14380,13 @@ Th nat (+ filles)
 Pa-227
 Pa-228
 
-88
+89
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 5
 
@@ -14463,8 +14477,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 <0.001
 0.145
@@ -14701,7 +14713,7 @@ Bq/cm2 instable
 
 814.501
 
-89
+90
 
 α, γ
 β−, γ
@@ -14850,17 +14862,17 @@ Pa-230
 eing
 Sv/Bq
 
+Période
+
+Nucléide
+
 Type de
 einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
 
-Période
-
-Nucléide
-
-Radioprotection - O
+Protection de l'équilibre écologique
 
 0.020
 0.151
@@ -15166,11 +15178,13 @@ Am-244m
 Am-245
 Am-246
 
-90
+91
 
 Période
 
 Nucléide
+
+Radioprotection - O
 
 5
 
@@ -15274,8 +15288,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 0.073
 0.145
@@ -15583,7 +15595,7 @@ Cf-252
 Cf-253
 Cf-254
 
-91
+92
 
 25.0 m
 
@@ -15610,8 +15622,6 @@ Am-246m
 Période
 
 Nucléide
-
-Radioprotection - O
 
 5
 
@@ -15718,6 +15728,8 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
+
+Protection de l'équilibre écologique
 
 0.021
 0.003
@@ -15996,7 +16008,7 @@ Es-254m
 Md-257
 Md-258
 
-92
+93
 
 Fm-252
 Fm-253
@@ -16007,6 +16019,8 @@ Fm-257
 Période
 
 Nucléide
+
+Radioprotection - O
 
 5
 
@@ -16063,8 +16077,6 @@ einh
 désintégra- Sv/Bq
 tion/ de
 rayonnement
-
-Protection de l'équilibre écologique
 
 0.027
 0.007
@@ -16213,9 +16225,9 @@ Bq/cm2 instable
 
 814.501
 
-Radioprotection - O
-
 814.501
+
+Protection de l'équilibre écologique
 
 Explication concernant les différentes colonnes
 1-3
@@ -16281,11 +16293,11 @@ directionnelle) à 10 cm de distance d’une source radioactive ayant une activi
 Grandeur d’appréciation pour la contamination de la peau. Une contamination de la peau de 1 kBq/cm2 (moyenne sur 100 cm2) provoque le débit de
 dose indiqué (débit de dose équivalente directionnelle).
 
-93
+94
+
+Radioprotection - O
 
 814.501
-
-Protection de l'équilibre écologique
 
 9 - 12 Limite d’exemption, limite d’autorisation et valeurs directrices
 9
@@ -16325,8 +16337,6 @@ peau en cas d’immersion.
 
 12
 
-94
-
 Valeur directrice pour la contamination surfacique en dehors de zones contrôlées, moyenne sur 100 cm2. Pour calculer les valeurs, on a pris en considération l’irradiation de la peau, une incorporation ainsi que la limite
 d’autorisation (calculée par rapport à l’inhalation) et tenu compte du cas le
 plus défavorable:
@@ -16337,9 +16347,11 @@ dixième de la valeur limite pour la peau, correspondant à une dose effective d
 mSv par année.
 – CSinh = LA / 100 cm2 = 5 mSv / (1000 . mSv/Sv.einh) / 100cm2.
 
-Radioprotection - O
+95
 
 814.501
+
+Protection de l'équilibre écologique
 
 13
 
@@ -16374,11 +16386,11 @@ Mélanges de nucléides
 Dans le cas de mélanges de nucléides, la règle de l’addition figurant dans l’annexe 1
 est applicable aux colonnes 9, 11 et 12.
 
-95
-
 96
 
-93
+97
+
+95
 
 4.8 E-11
 1.1 E-10
@@ -16555,7 +16567,7 @@ Nucléide
 
 Facteurs de dose pour différentes classes d’âge
 
-Protection de l'équilibre écologique
+Radioprotection - O
 
 1.8 E-11
 4.1 E-11
@@ -16630,12 +16642,12 @@ Lu
 
 organe
 
-Annexe 493
+Annexe 495
 (art. 44, al. 3)
 
 814.501
 
-97
+98
 
 Mo-99
 Tc-99m
@@ -16672,8 +16684,6 @@ Ra-224
 Ra-226
 
 Nucléide
-
-Radioprotection - O
 
 4.4 E-09
 9.9 E-11
@@ -16824,6 +16834,8 @@ hinh, organe
 Sv/Bq
 
 Enfant en bas âge (1a)
+
+Protection de l'équilibre écologique
 
 7.2 E-09
 4.3 E-10
@@ -17012,7 +17024,7 @@ organe
 
 814.501
 
-98
+99
 
 [1]
 [2]
@@ -17040,6 +17052,24 @@ Cm-242
 Cm-244
 
 Nucléide
+
+3.0 E-05
+1.3 E-04
+3.5 E-05
+5.0 E-05
+2.3 E-04
+1.1 E-05
+1.0 E-05
+9.4 E-06
+4.0 E-05
+4.2 E-09
+7.4 E-05
+7.7 E-05
+7.7 E-05
+9.7 E-07
+6.9 E-05
+1.8 E-05
+5.7 E-05
 
 2.5 E-04
 1.1 E-03
@@ -17094,6 +17124,20 @@ KH
 4.0 E-05
 7.3 E-06
 2.7 E-05
+
+Enfant (10 a)
+einh
+Sv/Bq
+
+organe
+
+einh
+Sv/Bq
+
+hinh, organe
+Sv/Bq
+
+Enfant en bas âge (1a)
 
 1.2 E-04
 4.5 E-04
@@ -17209,43 +17253,11 @@ Facteurs de dose tirés du CD-ROM de l’ICRP (AMAD=1μm)
 Sous forme d’eau évaporée
 Tritium lié organiquement
 
-3.0 E-05
-1.3 E-04
-3.5 E-05
-5.0 E-05
-2.3 E-04
-1.1 E-05
-1.0 E-05
-9.4 E-06
-4.0 E-05
-4.2 E-09
-7.4 E-05
-7.7 E-05
-7.7 E-05
-9.7 E-07
-6.9 E-05
-1.8 E-05
-5.7 E-05
-
-Enfant (10 a)
-einh
-Sv/Bq
-
-organe
-
-einh
-Sv/Bq
-
-hinh, organe
-Sv/Bq
-
-Enfant en bas âge (1a)
-
-Protection de l'équilibre écologique
+Radioprotection - O
 
 814.501
 
-99
+100
 
 H-3, HTO
 H-3, OBT [2]
@@ -17281,8 +17293,6 @@ Sb-127
 Nucléide
 
 2. Ingestion
-
-Radioprotection - O
 
 4.8E-11
 1.2E-10
@@ -17421,6 +17431,8 @@ hing, organe
 Sv/Bq
 
 Enfant en bas âge (1a)
+
+Protection de l'équilibre écologique
 
 2.3E-11
 6.7E-11
@@ -17594,7 +17606,7 @@ organe
 
 814.501
 
-100
+101
 
 Te-125m
 Te-127m
@@ -17631,6 +17643,8 @@ Np-237
 Np-239
 
 Nucléide
+
+Radioprotection - O
 
 6.3E-09
 1.8E-08
@@ -17781,8 +17795,6 @@ hing, organe
 Sv/Bq
 
 Enfant en bas âge (1a)
-
-Protection de l'équilibre écologique
 
 3.4E-08
 5.5E-08
@@ -17971,7 +17983,7 @@ organe
 
 814.501
 
-101
+102
 
 [2]
 
@@ -17988,14 +18000,6 @@ Cm-242
 Cm-244
 
 Nucléide
-
-4.0E-07
-4.2E-07
-4.2E-07
-5.7E-09
-3.7E-07
-7.6E-08
-2.9E-07
 
 6.9E-06
 7.6E-06
@@ -18020,20 +18024,6 @@ KH
 2.2E-07
 2.4E-08
 1.4E-07
-
-Enfant (10 a)
-eing
-Sv/Bq
-
-organe
-
-eing
-Sv/Bq
-
-hing, organe
-Sv/Bq
-
-Enfant en bas âge (1a)
 
 5.9E-06
 6.8E-06
@@ -18098,15 +18088,37 @@ extrathoraciques, Ut: Utérus; Ni: reins, Mi: rate, . . .)).
 Facteurs de dose tirés du CD-ROM de l’ICRP (AMAD=1μm)
 Tritium lié organiquement
 
-Radioprotection - O
+4.0E-07
+4.2E-07
+4.2E-07
+5.7E-09
+3.7E-07
+7.6E-08
+2.9E-07
 
-814.501
+Enfant (10 a)
+eing
+Sv/Bq
 
-814.501
+organe
+
+eing
+Sv/Bq
+
+hing, organe
+Sv/Bq
+
+Enfant en bas âge (1a)
 
 Protection de l'équilibre écologique
 
-Annexe 594
+814.501
+
+814.501
+
+Radioprotection - O
+
+Annexe 596
 (art. 1, al. 2, 42 et 44)
 
 Méthode de détermination de la dose de rayonnements
@@ -18142,6 +18154,9 @@ En cas d’irradiation externe, la dose équivalente délivrée à la peau est r
 à la dose individuelle en surface Hp(0,07) ou à la dose équivalente directionnelle
 H’(0,07).
 La dose effective est réputée égale à la somme:
+
+96
+
 a.
 
 de la dose individuelle en profondeur Hp(10) ou de la dose équivalente ambiante H*(10), et
@@ -18150,22 +18165,20 @@ b.
 
 de la dose effective engagée E50.
 
+Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 107).
+
+103
+
+814.501
+
+Protection de l'équilibre écologique
+
 4. Doses individuelles supérieures aux valeurs limites correspondantes
 Dans le cas où les valeurs de doses déterminées selon le ch. 3 sont supérieures aux
 valeurs limites correspondantes, la dose effective et les doses délivrées aux organes
 doivent être déterminées individuellement pour la personne concernée, par un expert
-et en collaboration avec l’autorité de surveillance, d’après les connaissances actuel94
-
-102
-
-Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 107).
-
-Radioprotection - O
-
-814.501
-
-les de la science et de la technique. La valeur ainsi déterminée indique si une valeur
+et en collaboration avec l’autorité de surveillance, d’après les connaissances actuelles de la science et de la technique. La valeur ainsi déterminée indique si une valeur
 limite de dose est effectivement dépassée.
 5. Dosimétrie d’ambiance
 Lorsque la dose ambiante est limitée dans le cadre de la présente ordonnance, on
@@ -18179,13 +18192,12 @@ b.
 la grandeur H’(0,07) (dose équivalente directionnelle) dans le cas d’un
 rayonnement peu pénétrant.
 
-103
+104
+
+Radioprotection - O
 
 814.501
-
-Protection de l'équilibre écologique
-
-Annexe 695
+Annexe 697
 (art. 30 et 58)
 
 Signalisation des zones contrôlées
@@ -18231,6 +18243,9 @@ c.
 le signe de danger.
 
 3. Installations (p. ex. installations à rayons X, accélérateurs):
+
+97
+
 a.
 
 la désignation de l’installation;
@@ -18248,23 +18263,14 @@ d.
 
 le signe de danger.
 
-95
-
-104
-
 Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 107).
-
-Radioprotection - O
-
-814.501
-
-Signe de danger:
-Rapport des rayons: 1 : 1,5 : 5
 
 105
 
 814.501
+Signe de danger:
+Rapport des rayons: 1 : 1,5 : 5
 
 106
 
