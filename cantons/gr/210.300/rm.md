@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "rm"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/49178/rm"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/49187/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -215,7 +215,7 @@ meds legals
 
 1 Uschenavant che questa lescha na cuntegna naginas disposiziuns spezialas, vala la lescha davart la giurisdicziun
 
-administrativa confurm al senn.
+administrativa 5 confurm al senn.
 2 Cunter decisiuns da la cumissiun da notariat, cun excepziun da quellas tenor l'artitgel 10 alinea 2, po vegnir fatg recurs
 
 tar la dretgira administrativa.
@@ -301,7 +301,7 @@ Retratga da la patenta
 La patenta da notariat po vegnir retratga:
 a)
 
-tras in'ordinaziun d'ina derschadra u d'in derschader tenor il cudesch penal svizzer 5 ;
+tras in'ordinaziun d'ina derschadra u d'in derschader tenor il cudesch penal svizzer 6 ;
 
 b)
 
@@ -325,7 +325,6 @@ Elecziun
 1 Mintga cussegl cirquital elegia ina u duas notaras cirquitalas u in u dus notars cirquitals per ina perioda d'uffizi da
 
 quatter onns.
-
 2 Elegiblas èn sulettamain persunas che adempleschan las pretensiuns da l'artitgel 12 literas b fin e, e che san las
 
 linguas uffizialas da lur circul. Per regla duain vegnir elegids notaras patentadas e notars patentads che han lur lieu da
@@ -435,9 +434,11 @@ a)
 ina realisaziun a temp è difficila per ella e po vegnir garantida en autra moda;
 
 b)
-Art.
 
 in pajament anticipà dals custs ch'ella ha pretendì e ch'è giustifitgà na vegn betg prestà.
+
+Art.
+
 22
 
 Recusaziun
@@ -447,7 +448,7 @@ Recusaziun
 participada activamain u passivamain, spezialmain:
 a)
 
-6 sch'ella sezza, sche ses consort, sche sia consorta, sche ses partenari registrà, sche sia partenaria registrada u
+7 sch'ella sezza, sche ses consort, sche sia consorta, sche ses partenari registrà, sche sia partenaria registrada u
 
 sch'ina persuna, cun la quala ella maina facticamain ina communitad da vita, sche sias parentas u sche ses
 parents en lingia directa, sche ses fragliuns u sch'ils conjugals da questas persunas èn participads directamain
@@ -474,7 +475,7 @@ fatschenta da documentaziun u che na garanteschan betg in'administraziun objecti
 
 2 Per far valair u per contestar in motiv da recusaziun valan las disposiziuns da procedura dals artitgels 19 fin 21 da la
 
-lescha constituziunala da las dretgiras 7 confurm al senn.
+lescha constituziunala da las dretgiras 8 confurm al senn.
 Art.
 
 23
@@ -538,7 +539,6 @@ Suttascripziun, segn a maun
 
 saja succedì u vegnia renconuschì en sia preschientscha u che l'autenticitad da quel saja cleramain avant maun per ella
 en autra moda.
-
 2 La persuna da notariat fixescha en la furmla da legalisaziun che la persuna pertutgada saja gia enconuschenta ad ella
 
 u che l'identitad saja vegnida constatada.
@@ -736,11 +736,11 @@ notariat da menziunar il motiv en la furmla da documentaziun.
 3 Sch'ina partida è mitta, sto ella confermar cun sia suttascripziun sin il document public che quel correspundia a sia
 
 voluntad.
+
 4 Sch'ina partida è surd-mitta, valan ils alineas 2 e 3 en moda cumulativa.
 5 Sch'ina partida è tschorva, sto ella – avant che suttascriver – declerar expressivamain a la persuna da notariat ch'ella
 
 haja chapì exactamain il cuntegn dal document public prelegì.
-
 6 Sch'ina partida ha plirs impediments surmenziunads, sto la persuna da notariat proceder en moda adattada e consultar
 
 persunas cumpetentas en cas da basegn. Per talas persunas cumpetentas vala l'artitgel 38 alineas 3 e 4 confurm al
@@ -802,26 +802,39 @@ Art.
 Dretg penal
 
 La responsabladad da dretg penal da la persuna da notariat sa drizza tenor las prescripziuns dal cudesch penal
-svizzer 8 .
+svizzer 9 .
 Art.
 
 43
 
 Indemnisaziun
 
-1 La responsabladad da dretg patrimonial da la persuna da notariat e da las vischnancas per las legalisaziuns da lur
+1
 
-chanzlistas communalas e da lur chanzlists communals sa drizza tenor las prescripziuns da la lescha chantunala da
-responsabladad 9 .
-2 Il chantun s'assicurescha cunter dretgs d'indemnisaziun che vegnan fatgs valair cunter el tenor la lescha chantunala da
+10 Per donns ch'èn vegnids chaschunads illegalmain en il rom d'ina activitad notariala stat buna respectivamain bun:
 
-responsabladad pervia da l'activitad da las persunas da notariat. La responsabladad persunala da las notaras
-patentadas e dals notars patentads, da las administraturas e dals administraturs dal register funsil sco er da lur
-substitutas e da lur substituts vegn conassicurada.
-3 Ils circuls èn obligads da s'assicurar cunter dretgs d'indemnisaziun che vegnan fatgs valair cunter els tenor la lescha
+1.
 
-chantunala da responsabladad pervia da l'activitad da las notaras cirquitalas e dals notars cirquitals.
-4 En l'ordinaziun executiva 10 fixescha la regenza las pretensiuns minimalas decisivas per l'assicuranza da tut las
+il chantun tar persunas da notariat patentadas sco er tar administraturas e tar administraturs dal register funsil;
+
+2.
+
+il circul tar notaras cirquitalas e tar notars cirquitals;
+
+3.
+
+la vischnanca tar chanzlistas communalas e tar chanzlists communals.
+
+11 Dal rest sa drizza la responsabladad da dretg patrimonial tenor las disposiziuns da la lescha chantunala davart la
+responsabladad dal stadi.
+2
+
+3
+
+12 Il chantun ed ils circuls s'assicureschan cunter pretensiuns d'indemnisaziun che vegnan fatgas valair cunter els
+
+pervia da l'activitad notariala da las persunas da notariat. Lur responsabladad persunala na vegn betg conassicurada.
+4 En l'ordinaziun executiva 13 fixescha la regenza las pretensiuns minimalas decisivas per l'assicuranza da tut las
 
 persunas da notariat.
 Art.
@@ -891,11 +904,9 @@ Purtar nunautorisadamain il titel e pratitgar l'activitad da notariat
 Tgi che porta nunautorisadamain il titel "notara u notar" u "notara cirquitala u notar cirquital" u tgi che pratitgescha
 l'activitad da notariat, vegn chastià da la cumissiun da notariat cun ina multa fin 5 000 francs.
 IX.
-
-Disposiziuns finalas
-
 Art.
 
+Disposiziuns finalas
 49
 
 Taxas
@@ -920,7 +931,7 @@ Midada dal dretg vertent
 
 Ils relaschs qua sutvart vegnan midads sco suonda:
 1. Lescha davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg
-public 11
+public 14
 Art. 5bis
 Ils notars patentads sco er ils administraturs dal register funsil en lur funcziun sco persunas da notariat èn responsabels
 envers il chantun per mintga donn chaschunà illegalmain e culpaivlamain.
@@ -932,13 +943,12 @@ funsil en lur funcziun sco persunas da notariat han chaschunà illegalmain e cul
 
 2.
 
-Lescha introductiva tar il cudesch civil svizzer 12
+Lescha introductiva tar il cudesch civil svizzer 15
 
 Titel avant l'art. 17
 
 2. PUBLICAZIUNS
 Art. 17
-
 abolì
 Art.
 
@@ -947,7 +957,7 @@ Art.
 Referendum, entrada en vigur, dretg transitoric
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur 13 da questa lescha.
+2 La regenza fixescha il termin da l'entrada en vigur 16 da questa lescha.
 3 Per proceduras pendentas davant la cumissiun da notariat sto vegnir applitgà il dretg nov. Exceptadas da quai èn
 
 proceduras disciplinaras, uschenavant ch'il dretg vegl è pli favuraivel per las persunas pertutgadas.
@@ -972,38 +982,53 @@ versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA
 
 5
 
-CS 311.0
+DG 370.100
 
 6
+
+CS 311.0
+
+7
 
 versiun tenor l'art. 1 cifra 5 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà da
 pèrs da la medema schlattaina, CUL 2006, FUC 4891; entrà en vigur il 1. d'avrigl 2007
 
-7
+8
 
 DG 310.000
 
-8
+9
 
 CS 311.0
 
-9
-
-DG 170.050
-
 10
 
-DG 210.350
+versiun tenor l'art. 17 cifra 2 da la lescha davart la responsabladad dal stadi, DG 170.050; entrà en vigur il 1. da matg
+2007
 
 11
 
-DG 170.050
+versiun tenor l'art. 17 cifra 2 da la lescha davart la responsabladad dal stadi, DG 170.050; entrà en vigur il 1. da matg
+2007
 
 12
 
-DG 210.100
+versiun tenor l'art. 17 cifra 2 da la lescha davart la responsabladad dal stadi, DG 170.050; entrà en vigur il 1. da matg
+2007
 
 13
+
+DG 210.350
+
+14
+
+DG 170.050
+
+15
+
+DG 210.100
+
+16
 
 il termin da referendum è scadì ils 26 da schaner 2005 senza esser vegnì duvrà; mess en vigur retroactivamain cun CR
 dal 1. da favrer 2005 per il 1. da schaner 2005

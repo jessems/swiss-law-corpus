@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/49178/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/49187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -217,19 +217,24 @@ Verfahren, Rechtsmittel
 
 Verwaltungsgericht weitergezogen werden.
 II.
-Art.
 
 Patentierte Notarinnen und Notare
+
+Art.
+
 10
 
 Prüfung
 
 1 Zur Notariatsprüfung zugelassen wird, wer den Fähigkeitsausweis für Rechtsanwältinnen und Rechtsanwälte besitzt.
-2 Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird von drei Mitgliedern der
+2
 
+Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird von drei Mitgliedern der
 Notariatskommission, die über den Fähigkeitsausweis für Notariatspersonen verfügen müssen, durchgeführt und
 beurteilt.
-3 Wer die Prüfung zum dritten Mal nicht besteht, kann nicht mehr zu einer weiteren Prüfung zugelassen werden.
+3
+
+Wer die Prüfung zum dritten Mal nicht besteht, kann nicht mehr zu einer weiteren Prüfung zugelassen werden.
 
 Art.
 
@@ -502,7 +507,8 @@ Art.
 
 25
 
-Registrierung und Aktenaufbewahrung
+Registrierung
+und Aktenaufbewahrung
 
 1 Jede Notariatsperson führt Register, in welche fortlaufend alle ihre Beglaubigungen und Beurkundungen einzutragen
 
@@ -666,9 +672,9 @@ Art.
 
 Andere Sachbeurkundungen
 
-1 Die Notariatsperson hat den zu beurkundenden Vorgang oder Zustand möglichst genau in einem Protokoll
+1 Die Notariatsperson hat den zu beurkundenden Vorgang oder Zustand möglichst genau in einem Protokoll als
 
-als öffentliche Urkunde festzustellen.
+öffentliche Urkunde festzustellen.
 2 Das Protokoll muss mindestens enthalten:
 
 a)
@@ -800,24 +806,37 @@ Strafrecht
 Die strafrechtliche Verantwortlichkeit der Notariatsperson richtet sich nach den Vorschriften des Schweizerischen
 Strafgesetzbuches 8 .
 Art.
+1
 
 43
 
 Schadenersatz
 
-1 Die vermögensrechtliche Verantwortlichkeit der Notariatsperson und der Gemeinden für die Beglaubigungen ihrer
+9 Für Schäden, die im Rahmen einer notariellen Tätigkeit widerrechtlich verursacht worden sind, haftet:
 
-Gemeindeschreiberinnen und Gemeindeschreiber richtet sich nach den Bestimmungen des kantonalen
-Verantwortlichkeitsgesetzes 9 .
-2 Der Kanton versichert sich gegen Schadenersatzansprüche, die gemäss kantonalem Verantwortlichkeitsgesetz gegen
+1.
 
-ihn erhoben werden wegen der Tätigkeit von Notariatspersonen. Die persönliche Haftpflicht der patentierten Notarinnen
-und Notare, der Grundbuchverwalterinnen und Grundbuchverwalter sowie deren Stellvertreterinnen und Stellvertreter
-wird mitversichert.
-3 Die Kreise sind verpflichtet, sich gegen Schadenersatzansprüche zu versichern, die gemäss kantonalem
+der Kanton bei patentierten Notariatspersonen sowie bei Grundbuchverwalterinnen und Grundbuchverwaltern;
 
-Verantwortlichkeitsgesetz gegen sie wegen der Tätigkeit der Kreisnotarinnen und Kreisnotare erhoben werden.
-4 Die Regierung setzt in der Ausführungsverordnung 10 die für alle Notariatspersonen massgeblichen
+2.
+
+der Kreis bei Kreisnotarinnen und Kreisnotaren;
+
+3.
+
+die Gemeinde bei Gemeindeschreiberinnen und Gemeindeschreibern.
+
+2
+
+10 Im Übrigen richtet sich die vermögensrechtliche Verantwortlichkeit nach den Bestimmungen des kantonalen
+
+Staatshaftungsgesetzes.
+3
+
+11 Der Kanton und die Kreise versichern sich gegen Schadenersatzansprüche, die wegen der notariellen Tätigkeit von
+
+Notariatspersonen gegen sie erhoben werden. Deren persönliche Haftpflicht wird mitversichert.
+4 Die Regierung setzt in der Ausführungsverordnung 12 die für alle Notariatspersonen massgeblichen
 
 Mindestanforderungen für die Versicherung fest.
 Art.
@@ -886,11 +905,9 @@ Unbefugtes Verwenden des Titels und Ausüben der Notariatstätigkeit
 Wer unbefugterweise den Titel "Notarin oder Notar" oder "Kreisnotarin oder Kreisnotar" verwendet oder eine
 Notariatstätigkeit ausübt, wird von der Notariatskommission mit Busse bis 5'000 Franken bestraft.
 IX.
-
-Schlussbestimmungen
-
 Art.
 
+Schlussbestimmungen
 49
 
 Gebühren
@@ -914,14 +931,12 @@ Art.
 Änderung bisherigen Rechts
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
-1.
-
-Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich-rechtlichen
-Körperschaften 11
+1. Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich-rechtlichen
+Körperschaften 13
 Art. 5bis
 Die patentierten Notarinnen und Notare sowie die Grundbuchverwalterinnen und Grundbuchverwalter in ihrer
-Eigenschaft als Notariatspersonen haften gegenüber dem Kanton für jeden widerrechtlich und schuldhaft
-verursachten Schaden.
+Eigenschaft als Notariatspersonen haften gegenüber dem Kanton für jeden widerrechtlich und schuldhaft verursachten
+Schaden.
 Art. 9bis Abs. 1 und 3 (neu)
 1 Der Kanton ist verpflichtet, Dritten Ersatz zu leisten für Schäden, den patentierte Notarinnen und Notare sowie die
 
@@ -932,11 +947,12 @@ widerrechtlich und schuldhaft verursacht haben.
 Gemeindeschreiber.
 2.
 
-Einführungsgesetz zum Zivilgesetzbuch 12
-Titel vor Art. 17
-2. Veröffentlichungen
-Art. 17
+Einführungsgesetz zum Zivilgesetzbuch 14
 
+Titel vor Art. 17
+
+2. VERÖFFENTLICHUNGEN
+Art. 17
 Aufgehoben
 Art.
 
@@ -945,7 +961,7 @@ Art.
 Referendum, In-Kraft-Treten, Übergangsrecht
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 13 dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 15 dieses Gesetzes.
 3 Auf hängige Verfahren vor der Notariatskommission ist neues Recht anzuwenden. Davon ausgenommen sind
 
 Disziplinarverfahren, soweit das alte Recht für die Betroffenen günstiger ist.
@@ -987,21 +1003,29 @@ SR 311.0
 
 9
 
-BR 170.050
+Fassung gemäss Art. 17, Ziff. 2 des Gesetzes über die Staatshaftung, BR 170.050; am 1. Mai 2007 in Kraft getreten.
 
 10
 
-BR 210.350
+Fassung gemäss Art. 17, Ziff. 2 des Gesetzes über die Staatshaftung, BR 170.050; am 1. Mai 2007 in Kraft getreten.
 
 11
 
-BR 170.050
+Fassung gemäss Art. 17, Ziff. 2 des Gesetzes über die Staatshaftung, BR 170.050; am 1. Mai 2007 in Kraft getreten.
 
 12
 
-BR 210.100
+BR 210.350
 
 13
+
+BR 170.050
+
+14
+
+BR 210.100
+
+15
 
 Die Referendumsfrist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1.
 Januar 2005 in Kraft gesetzt.
