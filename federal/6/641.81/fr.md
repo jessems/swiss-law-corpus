@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids lourds liée aux prestations (Loi relative à une redevance sur le trafic des poids lourds, LRPL)"
 short: "LRPL"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des poids lourds liée aux prestations
 641.81
 
 (Loi relative à une redevance sur le trafic des poids lourds, LRPL)
-du 19 décembre 1997 (Etat le 13 juin 2006)
+du 19 décembre 1997 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24septies, 36quater et 36sexies de la constitution, ainsi que l’art. 23
@@ -270,13 +270,9 @@ Dispositions particulières relatives à la procédure
 1 Le Conseil fédéral peut prévoir le paiement anticipé, la fourniture de sûretés ou de
 
 garanties ainsi que des procédures simplifiées.
-2 Les art. 123 et 124 de la loi fédérale du 1er octobre 1925 sur les douanes6 concer-
+2 L’art. 76 de la loi du 18 mars 2005 sur les douanes6 concernant la garantie de la
 
-nant le dépôt de sûretés sont applicables par analogie.
-3 Les décisions entrées en force concernant la créance fiscale sont assimilées à des
-
-jugements exécutoires au sens des art. 80 ss de la loi fédérale du 11 avril 1889 sur la
-poursuite pour dettes et la faillite7.
+créance douanière s’applique par analogie.7
 
 5
 6
@@ -287,13 +283,18 @@ poursuite pour dettes et la faillite7.
 Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur
 depuis le 1er janv. 2001 (RS 740.1).
 RS 631.0
-RS 281.1
+Nouvelle teneur selon le ch. 11 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 Redevance sur le trafic des poids lourds - LF
 
-Art. 15
-
 641.81
+
+3 Les décisions entrées en force concernant la créance fiscale sont assimilées à des
+
+jugements exécutoires au sens des art. 80 ss de la loi fédérale du 11 avril 1889 sur la
+poursuite pour dettes et la faillite8.
+Art. 15
 
 Prescription
 
@@ -329,7 +330,7 @@ dénoncer à l’autorité de taxation.
 4 L’assistance
 
 judiciaire entre les autorités fédérales et cantonales se fonde sur
-l’art. 30 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif8.
+l’art. 30 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif9.
 Art. 17
 
 Remise de la redevance
@@ -348,9 +349,10 @@ Statistique
 
 Les données relatives au kilométrage peuvent être utilisées à des fins statistiques
 dans le respect de la protection des données.
-
 8
+9
 
+RS 281.1
 RS 313.0
 
 5
@@ -370,7 +372,7 @@ que les deux autres tiers restent acquis à la Confédération.
 2 La part de la Confédération au produit net est destinée en premier lieu au finance-
 
 ment des grands projets ferroviaires, au sens de l’art. 23 des dispositions transitoires
-de la constitution fédérale9, ainsi qu’à la couverture des coûts non couverts du trafic
+de la constitution fédérale10, ainsi qu’à la couverture des coûts non couverts du trafic
 routier qu’elle supporte.
 3 Les cantons utilisent en priorité leur part au produit net pour couvrir leurs dépenses
 
@@ -411,15 +413,15 @@ obtient indûment un avantage ou un remboursement ou communique des informations
 jusqu’à cinq fois le montant de la redevance soustraite ou mise en péril ou de
 l’avantage illicitement obtenu. En cas de négligence, l’amende va jusqu’à trois fois
 le montant de la redevance soustraite ou mise en péril ou de l’avantage illicite. Les
-art. 14 à 16 du droit pénal administratif du 22 mars 197410 sont réservés. L’amende
+art. 14 à 16 du droit pénal administratif du 22 mars 197411 sont réservés. L’amende
 se monte à 100 francs au moins.
 2 Si le montant soustrait ou mis en péril ne peut pas être établi avec certitude, il sera
 
 procédé à une estimation d’office.
 3 La tentative et la complicité sont punissables.
 
-9
 10
+11
 
 6
 
@@ -440,7 +442,7 @@ Art. 21
 
 Autres infractions
 
-Les art. 14 à 17 du droit pénal administratif du 22 mars 197411 sont également
+Les art. 14 à 17 du droit pénal administratif du 22 mars 197412 sont également
 applicables dans le cas de la procédure cantonale.
 Art. 22
 
@@ -452,7 +454,7 @@ bent aux autorités cantonales.
 2 L’Administration fédérale des douanes poursuit et juge les infractions impliquant
 
 des véhicules étrangers conformément à la loi fédérale du 22 mars 1974 sur le droit
-pénal administratif12.
+pénal administratif13.
 Art. 23
 
 Voies de droit
@@ -468,15 +470,15 @@ des douanes dans un délai de 30 jours.
 3 Les décisions rendues en première instance par la Direction générale des douanes,
 
 à l’exception des demandes de sûretés, sont sujettes à opposition dans un délai de
-30 jours.13
+30 jours.14
 4 Au surplus, les voies de droit sont régies par les dispositions générales de la procé-
 
-dure fédérale.14
+dure fédérale.15
 
-11
 12
 13
 14
+15
 
 RS 313.0
 RS 313.0
@@ -501,16 +503,16 @@ Abrogation du droit en vigueur
 
 1 La redevance prévue à l’art. 21 des dispositions transitoires de la constitution
 
-fédérale15 est supprimée conformément à l’al. 8 de cette disposition.
+fédérale16 est supprimée conformément à l’al. 8 de cette disposition.
 2 L’entrée en vigueur de la loi entraîne l’abrogation de l’ordonnance du 26 octobre
 
-199416 réglant la redevance sur le trafic des poids lourds.
+199417 réglant la redevance sur le trafic des poids lourds.
 Art. 25
 
 Disposition transitoire
 
 Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l’utilisation prévue à l’art. 19, al. 2, du produit de la redevance, cette utilisation est régie par
-l’art. 36quater de la constitution fédérale17.
+l’art. 36quater de la constitution fédérale18.
 Art. 26
 
 Référendum et entrée en vigueur
@@ -518,16 +520,16 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur: 1er janvier 200118
-Art. 11 al. 2: 1er février 200019
-Art. 23: 1er avril 200020
+Entrée en vigueur: 1er janvier 200119
+Art. 11 al. 2: 1er février 200020
+Art. 23: 1er avril 200021
 
-15
 16
 17
 18
 19
 20
+21
 
 8
 
