@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la formazione professionale
 412.106.1
 
 (Ordinanza IUFFP)
-del 14 settembre 2005 (Stato 27 settembre 2005)
+del 14 settembre 2005 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 4 della legge federale del 13 dicembre 20021
@@ -237,7 +237,7 @@ adempie altri compiti conformemente al regolamento interno.
 
 4 Per il resto il Consiglio dello IUFFP adempie i compiti di cui agli articoli 9, 15, 16,
 
-21, 26, 33 e 34.
+18a, 21, 26, 33 e 34.4
 Art. 12
 
 Direttore
@@ -279,6 +279,8 @@ Sono membri dell’Istituto universitario:
 
 4
 
+4
+
 a.
 
 i membri della direzione dell’Istituto universitario;
@@ -302,6 +304,9 @@ il personale amministrativo e il personale tecnico;
 f.
 
 gli studenti.
+
+Nuovo testo giusta il n. 4 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico
+della cassa di previdenza della Confederazione (RS 172.220.141).
 
 Ordinanza IUFFP
 
@@ -327,7 +332,7 @@ Rapporti di lavoro e di mandato
 
 a.
 
-dalla legge del 24 marzo 20004 sul personale federale (LPers) e
+dalla legge del 24 marzo 20005 sul personale federale (LPers) e
 
 b.
 
@@ -339,7 +344,7 @@ d’esecuzione della LPers applicabili al personale dell’Amministrazione feder
 
 concernenti il rapporto di lavoro nel quadro della LPers e della presente ordinanza
 con riserva dell’approvazione del Consiglio federale.
-3 Il Consiglio dello IUFFP è l’organo competente ai sensi dell’articolo 2 dell’ordinanza del 3 luglio 20015 sul personale federale (OPers). È pure competente per tutte
+3 Il Consiglio dello IUFFP è l’organo competente ai sensi dell’articolo 2 dell’ordinanza del 3 luglio 20016 sul personale federale (OPers). È pure competente per tutte
 le decisioni concernenti la valutazione di funzioni e la classificazione secondo gli
 articoli da 52 a 54 OPers nonché per il disciplinamento del rimborso delle spese di
 cui all’articolo 72 OPers.
@@ -359,11 +364,11 @@ Previdenza professionale
 Le persone aventi un rapporto di lavoro con l’Istituto universitario sono assicurate
 presso la Cassa pensioni della Confederazione secondo la legislazione in materia.
 L’Istituto universitario è un datore di lavoro conformemente all’articolo 3 lettera c
-della legge del 23 giugno 20006 sulla CPC.
+della legge del 23 giugno 20007 sulla CPC.
 
-4
 5
 6
+7
 
 RS 172.220.1
 RS 172.220.111.3
@@ -372,9 +377,25 @@ RS 172.222.0
 5
 
 412.106.1
-Art. 19
+Art. 18a8
 
 Istruzione speciale
+
+Organo paritetico della cassa di previdenza
+
+1 Il Consiglio dello IUFFP disciplina la composizione e la procedura di elezione
+
+nonché l’organizzazione dell’organo paritetico della cassa di previdenza dell’Istituto
+universitario. Per le casse di previdenza comuni, i datori di lavoro fissano in comune
+le proprie regole.
+2 Possono essere eletti membri dell’organo paritetico solo persone competenti e
+
+idonee a svolgere il loro compito dirigenziale. Nella misura del possibile i sessi e le
+lingue ufficiali devono essere rappresentati in modo adeguato.
+3 Le indennità erogate ai membri dell’organo paritetico sono stabilite dalla Commis-
+
+sione della Cassa di PUBLICA.
+Art. 19
 
 Diritti su beni immateriali
 
@@ -410,6 +431,18 @@ Attività esterne all’Istituto universitario
 
 sionale esterna a nome proprio, per proprio conto e sulla propria responsabilità,
 segnatamente come periti.
+
+8
+
+6
+
+Introdotto dal n. 4 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della
+cassa di previdenza della Confederazione (RS 172.220.141).
+
+Ordinanza IUFFP
+
+412.106.1
+
 2 Se il direttore lo richiede, per le attività di cui al capoverso 1 i docenti devono
 
 ottenere l’autorizzazione del Consiglio dello IUFFP. L’autorizzazione è concessa se
@@ -430,12 +463,6 @@ di una scuola universitaria e ha capacità pedagogiche per la formazione profess
 
 provare un’attività didattica superiore a cinque anni nel campo della formazione
 professionale.
-
-6
-
-Ordinanza IUFFP
-
-412.106.1
 
 Sezione 3: Collaboratori scientifici
 Art. 23
@@ -472,7 +499,12 @@ contenuti.
 4 Il Dipartimento consulta la Commissione federale della formazione professionale
 
 per quanto concerne gli obiettivi determinanti per le prestazioni.
+7
+
+412.106.1
 Art. 26
+
+Istruzione speciale
 
 Resoconto
 
@@ -490,18 +522,12 @@ vista del rinnovo del mandato di prestazioni.
 
 Commissione federale della formazione professionale redige un parere
 all’attenzione del Consiglio federale.
-
-7
-
-412.106.1
 Art. 27
-
-Istruzione speciale
 
 Dati statistici
 
 L’Istituto universitario fornisce al Dipartimento o ai servizi designati dal medesimo
-tutti i documenti e i dati necessari all’esecuzione della legge del 9 ottobre 19927
+tutti i documenti e i dati necessari all’esecuzione della legge del 9 ottobre 19929
 sulla statistica federale.
 Art. 28
 
@@ -549,7 +575,17 @@ mandato di prestazioni.
 4 L’Istituto universitario si impegna attivamente per l’ottenimento di entrate e di
 
 mezzi di terzi.
+9
+
+8
+
+RS 431.01
+
+Ordinanza IUFFP
+
 Art. 30
+
+412.106.1
 
 Tesoreria
 
@@ -564,18 +600,7 @@ federazione.
 3 I particolari sono disciplinati in un accordo tra l’Istituto universitario e l’Ammi-
 
 nistrazione federale delle finanze.
-
-7
-
-8
-
-RS 431.01
-
-Ordinanza IUFFP
-
 Art. 31
-
-412.106.1
 
 Compilazione dei conti
 
@@ -585,7 +610,7 @@ situazione patrimoniale, finanziaria e di reddito.
 2 Essa segue i principi generali dell’importanza, della comprensibilità, della conti-
 
 nuità e dell’espressione al lordo e si basa sugli standard per la compilazione dei
-conti menzionati nella legge federale del 6 ottobre 19898 sulle finanze della Confederazione.
+conti menzionati nella legge federale del 6 ottobre 198910 sulle finanze della Confederazione.
 Art. 32
 
 Riserve
@@ -620,9 +645,21 @@ effettuate in previsione dell’esercizio di un’attività d’interesse pubbli
 
 a.
 
+10
+
 fissa, con riserva dell’approvazione del Consiglio federale, il relativo tariffario nel regolamento sugli emolumenti;
 
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]. Vedi
+ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
+
+9
+
+412.106.1
 b.
+
+Istruzione speciale
 
 stabilisce nel regolamento sugli emolumenti, con riserva dell’approvazione
 del Consiglio federale, i casi in cui si rinuncia alla riscossione di emolumenti
@@ -631,19 +668,7 @@ cicli di formazione di cui agli articoli 6 e 8.
 
 4 In tutti gli altri casi si applicano le disposizioni dell’ordinanza generale dell’8
 
-settembre 20049 sugli emolumenti (OgeEm).
-
-8
-9
-
-RS 611.0
-RS 172.041.1
-
-9
-
-412.106.1
-
-Istruzione speciale
+settembre 200411 sugli emolumenti (OgeEm).
 
 Capitolo 7: Diritto disciplinare
 Art. 34
@@ -691,9 +716,22 @@ Art. 35
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 settembre 198310 concernente l’Istituto pedagogico svizzero di
+L’ordinanza del 7 settembre 198312 concernente l’Istituto pedagogico svizzero di
 formazione professionale è abrogata.
+
+11
+12
+
+10
+
+RS 172.041.1
+[RU 1983 1251, 1993 879 all. 3 n. 6, 1998 1822 art. 24 cpv. 1 lett. b, 2001 979]
+
+Ordinanza IUFFP
+
 Art. 36
+
+412.106.1
 
 Modifica del diritto vigente
 
@@ -707,16 +745,6 @@ Costituzione dell’Istituto universitario
 1 L’Istituto universitario consegue la personalità giuridica con l’entrata in vigore
 
 della presente ordinanza. Esso sostituisce l’Istituto pedagogico svizzero di formazione professionale (ISPFP).
-10
-
-10
-
-[RU 1983 1251, 1993 879 all. 3 n. 6, 1998 1822 art. 24 cpv. 1 lett. b, 2001 979]
-
-Ordinanza IUFFP
-
-412.106.1
-
 2 Con il conseguimento della personalità giuridica l’Istituto universitario rileva gli
 
 attivi e i passivi dell’ISPFP nonché i diritti e i doveri di quest’ultimo. Il trasferimento e le registrazioni necessarie sono esenti da imposte ed emolumenti.
@@ -772,7 +800,6 @@ Beni immobili
 
 Fino al 2011 la Confederazione mette a disposizione dell’Istituto universitario i beni
 immobili finora utilizzati a Zollikofen, Lugano e Losanna.
-
 11
 
 412.106.1
@@ -804,23 +831,23 @@ Allegato
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 14 giugno 199911 sull’organizzazione del
+1. Ordinanza del 14 giugno 199913 sull’organizzazione del
 Dipartimento federale dell’economia
 Art. 6 cpv. 4
 ...
 Art. 15a
 ...
 
-2. Ordinanza quadro del 20 dicembre 200012 relativa alla legge
+2. Ordinanza quadro del 20 dicembre 200014 relativa alla legge
 sul personale federale
 Art. 2 cpv. 4
 ...
 
-11
-12
+13
+14
 
-RS 172.216.1. Le modificazioni qui appresso sono state inserite nell’O menzionata.
-RS 172.220.11. La modificazione qui appresso é stata inserita nell’O menzionata.
+RS 172.216.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 172.220.11. La modifica qui appresso é inserita nell’O menzionata.
 
 13
 
