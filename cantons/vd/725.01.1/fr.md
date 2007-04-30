@@ -3,273 +3,164 @@ jurisdiction: "VD"
 number: "725.01.1"
 title: "RÈGLEMENT d'application de la loi du 10 décembre 1991 sur les routes"
 lang: "fr"
-version: "2004-12-24"
-source: "https://www.lexfind.ch/tolv/97581/fr"
+version: "2007-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/725.01.1?id=8ed81b0c-0deb-47ec-9f9e-612f3c2e6aea"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19161"
-format: "pdf"
+format: "portal-html"
 ---
 
-725.01.1
 RÈGLEMENT
+
 d'application de la loi du 10 décembre 1991 sur les routes
+
 (RLRou)
-du 19 janvier 1994 (état: 24.12.2004)
+
+du 19 janvier 1994
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 10 décembre 1991 sur les routes A
-vu le préavis du Département des travaux publics, de l'aménagement et des
-transports B
+vu la loi du 10 décembre 1991 sur les routes[^1]
+
+vu le préavis du Département des travaux publics, de l'aménagement et des transports[^2]
+
 arrête
 
-Chapitre I
+# Chapitre I Dispositions générales
 
-Dispositions générales
+###### Art. 1 Arrondissements de voyers (art. 3a LRou)[^3]
 
-Art. 1 1
+<sup>1</sup> Le canton est divisé en 4 arrondissements.
 
-...
+<sup>2</sup> Les limites des arrondissements sont fixées par arrêté du Conseil d'Etat[^4] .
 
-Art. 2
+###### Art. 2 Classification des routes communales (art. 6 LR)
 
-Classification des routes communales (art. 6 LR)
+<sup>1</sup> Après avoir requis l'avis du Département des travaux publics, de l'aménagement et des transports (ci-après: le département), la municipalité fixe la répartition des routes communales dans les classes prévues à l'article 6 de la loi[^1] .
 
-1
+<sup>2</sup> Cette répartition est établie sur la base d'un plan d'ensemble. Les servitudes de passage public sont différenciées des autres voies publiques et peuvent figurer sur un document distinct.
 
-Après avoir requis l'avis du Département des travaux publics, de l'aménagement
-et des transports A (ci-après: le département), la municipalité fixe la répartition des
-routes communales dans les classes prévues à l'article 6 de la loi B.
+# Chapitre II Planification et construction des routes
 
-2
+###### Art. 3 Dossier d'enquête (art. 13 LR)
 
-Cette répartition est établie sur la base d'un plan d'ensemble. Les servitudes de
-passage public sont différenciées des autres voies publiques et peuvent figurer sur
-un document distinct.
+<sup>1</sup> Les pièces du dossier relatif à l'exécution des travaux sont établies sur la base des normes de l'Union des professionnels suisses de la route. Ce dossier doit comprendre au moins un plan de situation extrait du plan cadastral, avec mention des propriétaires riverains, le profil en long, les profils en travers, un tableau des propriétaires aux droits desquels les travaux porteront atteinte et un descriptif permettant une bonne compréhension du projet.
 
-Chapitre II
-Art. 3
-1
+<sup>2</sup> Les travaux d'adaptation et d'entretien sur le domaine public ne sont pas soumis à l'enquête publique.
 
-Planification et construction des routes
-Dossier d'enquête (art. 13 LR)
+# Chapitre III Entretien des routes
 
-Les pièces du dossier relatif à l'exécution des travaux sont établies sur la base des
-normes de l'Union des professionnels suisses de la route. Ce dossier doit comprendre au moins un plan de situation extrait du plan cadastral, avec mention des propriétaires riverains, le profil en long, les profils en travers, un tableau des
-propriétaires aux droits desquels les travaux porteront atteinte et un descriptif permettant une bonne compréhension du projet.
+###### Art. 4 Entretien (art. 20 LR)
 
-725.01.1
+<sup>1</sup> L'entretien comprend la maintenance et le renouvellement des ouvrages et installations définis à l'article 2 de la loi[^1] , ainsi que le service hivernal.
 
-R. d'applic. LRoutes
+###### Art. 5 Service hivernal (art. 23 LR)
 
-2
+<sup>1</sup> Sous réserve des articles 22 et 23 de la loi[^1] , le voyer, s'il s'agit d'une route cantonale hors traversée de localité, ou la municipalité, s'il s'agit d'une route cantonale en traversée ou d'une route communale, fait procéder à l'entretien hivernal selon les normes professionnelles en vigueur.
 
-Les travaux d'adaptation et d'entretien sur le domaine public ne sont pas soumis
-à l'enquête publique.
+<sup>2</sup> Lors du déblaiement des routes, l'Etat ou les communes ne sont pas tenus de procéder à l'enlèvement des amas de neige accumulés devant les entrées, les places de parc et autres aménagements des propriétés privées. Les riverains ne sont pas autorisés à repousser la neige sur la route, ni à y déverser celle des toits.
 
-Chapitre III
-Art. 4
+<sup>3</sup> Les riverains sont tenus de prendre toute mesure utile pour éviter la formation de glaçons menaçant la sécurité des usagers de la route et des trottoirs.
 
-Entretien des routes
+# Chapitre IV Les routes et leurs abords
 
-Entretien (art. 20 LR)
+###### Art. 6 Limite des constructions (art. 36 LR)[^5]
 
-1
+<sup>1</sup> Pour les routes cantonales, la limite de localité déterminant les distances minima de l'article 36 de la loi[^1] est définie conformément à l'article 3, alinéa 4, de celle-ci.
 
-L'entretien comprend la maintenance et le renouvellement des ouvrages et installations définis à l'article 2 de la loi A, ainsi que le service hivernal.
-Art. 5
+<sup>2</sup> Pour les routes communales, la limite de localité est fixée en fonction des zones constructibles définies par les plans d'affectation légalisés.
 
-Service hivernal (art. 23 LR)
+###### Art. 7 (art. 37)
 
-1
+<sup>1</sup> Les constructions s'ouvrant directement sur la route, telles que garages, dépôts, etc., seront implantées à 5 mètres au moins du bord de la chaussée ou du trottoir.
 
-Sous réserve des articles 22 et 23 de la loi A, le voyer, s'il s'agit d'une route cantonale hors traversée de localité, ou la municipalité, s'il s'agit d'une route cantonale
-en traversée ou d'une route communale, fait procéder à l'entretien hivernal selon
-les normes professionnelles en vigueur.
-2
+###### Art. 8 Murs, clôtures, plantations (art. 39 LR)
 
-Lors du déblaiement des routes, l'Etat ou les communes ne sont pas tenus de procéder à l'enlèvement des amas de neige accumulés devant les entrées, les places de
-parc et autres aménagements des propriétés privées. Les riverains ne sont pas autorisés à repousser la neige sur la route, ni à y déverser celle des toits.
-3
+<sup>1</sup> Les ouvrages, plantations, cultures ou aménagements extérieurs importants ne doivent pas diminuer la visibilité ni gêner la circulation et l'entretien ni compromettre la réalisation des corrections prévues de la route.
 
-Les riverains sont tenus de prendre toute mesure utile pour éviter la formation de
-glaçons menaçant la sécurité des usagers de la route et des trottoirs.
+<sup>2</sup> Les hauteurs maxima admissibles, mesurées depuis les bords de la chaussée, sont les suivantes:
 
-Chapitre IV
-Art. 6
+- a. 60 centimètres lorsque la visibilité doit être maintenue;
+- b. 2 mètres dans les autres cas.
 
-Les routes et leurs abords
+<sup>3</sup> Cependant, lorsque les conditions de sécurité de la route risquent d'être affectées, le département ou la municipalité pour les routes relevant de leurs compétences respectives, peut prescrire un mode de clôture, des hauteurs et des distances différentes de celles indiquées ci-dessus.
 
-Limite des constructions (art. 36 LR) 1
+<sup>4</sup> Il ne peut être établi en bordure des routes des clôtures en ronces artificielles ou présentant des parties acérées de nature à entraîner un danger pour les usagers de la route.
 
-1
-Pour les routes cantonales, la limite de localité déterminant les distances minima
-de l'article 36 de la loi A est définie conformément à l'article 3, alinéa 4, de celle-ci.
-2
+###### Art. 9
 
-Pour les routes communales, la limite de localité est fixée en fonction des zones
-constructibles définies par les plans d'affectation légalisés.
-Art. 7
+<sup>1</sup> Les haies ne seront pas plantées à moins d'1 mètre de la limite du domaine public.
 
-(art. 37)
+<sup>2</sup> Les haies existantes lors de l'entrée en vigueur du présent règlement peuvent être maintenues, mais taillées selon les prescriptions de l'article 8. Les branches ne doivent pas empiéter sur le domaine public.
 
-1
+###### Art. 10
 
-Les constructions s'ouvrant directement sur la route, telles que garages, dépôts,
-etc., seront implantées à cinq mètres au moins du bord de la chaussée ou du trottoir.
-Art. 8
+<sup>1</sup> Aucun arbre ne peut être planté sur les fonds riverains de toutes les routes cantonales et des routes communales de première classe à moins de 6 mètres de la limite du domaine public.
 
-Murs, clôtures, plantations (art. 39 LR)
+<sup>2</sup> Le code rural et foncier[^6] est applicable aux autres routes communales.
 
-1
+<sup>3</sup> Des mesures plus restrictives peuvent être prises lorsque la visibilité doit être assurée, en particulier aux carrefours.
 
-Les ouvrages, plantations, cultures ou aménagements extérieurs importants ne
-doivent pas diminuer la visibilité ni gêner la circulation et l'entretien ni compromettre la réalisation des corrections prévues de la route.
+<sup>4</sup> Les branches des arbres s'étendant au-dessus des routes cantonales et communales doivent être élaguées de la façon suivante :
 
-2
+- au bord des chaussées : à 5 mètres de hauteur et 1 mètre à l'extérieur ;
+- au bord des trottoirs : à 2,50 mètres de hauteur et à la limite de la propriété.
 
-Les hauteurs maxima admissibles, mesurées depuis les bords de la chaussée, sont
-les suivantes:
-a.
+###### Art. 11
 
-60 centimètres lorsque la visibilité doit être maintenue;
+<sup>1</sup> L'abattage des arbres peu stables menaçant la sécurité est décidé par le voyer ou la municipalité pour les routes de leur ressort respectif. La législation forestière[^7] et celle sur la protection de la nature, des monuments et des sites[^8] sont applicables.
 
-Routes et voies de communications en général
+<sup>2</sup> En cas de divergence, la loi sur l'expropriation[^9] est applicable pour fixer le montant de l'indemnité.
 
-725.01.1
+###### Art. 12 Conduites aériennes (art. 29 LR)
 
-b.
-2 mètres dans les autres cas.
-Cependant, lorsque les conditions de sécurité de la route risquent d'être affectées,
-le département ou la municipalité pour les routes relevant de leurs compétences
-respectives, peut prescrire un mode de clôture, des hauteurs et des distances différentes de celles indiquées ci-dessus.
-3
+<sup>1</sup> Les conduites aériennes ne peuvent passer au-dessus d'une route, à moins de 6 mètres du niveau de la chaussée. La législation fédérale sur les installations à courant fort[^10] est réservée.
 
-4
+###### Art. 13 Chantiers au voisinage des routes (art. 30 LR)
 
-Il ne peut être établi en bordure des routes des clôtures en ronces artificielles ou
-présentant des parties acérées de nature à entraîner un danger pour les usagers de
-la route.
-Art. 9
+<sup>1</sup> Le voyer ou la municipalité, pour les routes de leurs compétences respectives, peut imposer l'installation d'un dispositif de nettoyage sur les chantiers pouvant souiller une voie publique.
 
-1
+###### Art. 14 Grues (art. 28 LR)
 
-Les haies ne seront pas plantées à moins d'un mètre de la limite du domaine public.
-2
+<sup>1</sup> Sur les chantiers en bordure des routes, l'utilisation de grues est soumise aux conditions suivantes:
 
-Les haies existantes lors de l'entrée en vigueur du présent règlement peuvent être
-maintenues, mais taillées selon les prescriptions de l'article 8. Les branches ne doivent pas empiéter sur le domaine public.
-Art. 10
-1
+- a. la flèche doit être mise en giration libre lorsque l'engin n'est pas à l'emploi;
+- b. un espace libre de 8 mètres au moins sous crochet et contrepoids doit être maintenu;
+- c. la manutention de charges est interdite au-dessus de la route sans une protection adéquate.
 
-Aucun arbre ne peut être planté sur les fonds riverains de toutes les routes cantonales et des routes communales de première classe à moins de 6 mètres de la limite
-du domaine public.
-2
+###### Art. 15
 
-Le code rural et foncier A est applicable aux autres routes communales.
+<sup>1</sup> Les riverains sont tenus au respect des obligations découlant du présent chapitre.
 
-3
-Des mesures plus restrictives peuvent être prises lorsque la visibilité doit être assurée, en particulier aux carrefours.
-4
+<sup>2</sup> Après sommation écrite ou en cas d'urgence, le voyer ou la municipalité peut faire exécuter d'office, aux frais des intéressés, les travaux nécessaires pour rétablir la sécurité ou la conformité des aménagements aux abords des routes.
 
-Les branches des arbres s'étendant au-dessus des routes cantonales et communales doivent être élaguées de la façon suivante:
--
+# Chapitre V Dispositions financières
 
-au bord des chaussées: à 5 mètres de hauteur et 1 mètre à l'extérieur;
-au bord des trottoirs: à 2,50 mètres de hauteur et à la limite de la propriété.
+###### Art. 16 Demande de subvention dossier (art. 54, 56 et 57 LR)
 
-Art. 11
-1
+<sup>1</sup> Pour bénéficier des subventions selon les articles 54, 56 et 57 de la loi[^1] , la municipalité adresse sa demande au département, par l'intermédiaire du voyer, avant le début des travaux. Le dossier de demande comprend un descriptif de ceux-ci, un devis détaillé et les plans d'exécution.
 
-L'abattage des arbres peu stables menaçant la sécurité est décidé par le voyer ou
-la municipalité pour les routes de leur ressort respectif. La législation forestière A
-et celle sur la protection de la nature, des monuments et des sites B sont applicables.
-2
+# Chapitre VI Dispositions finales
 
-En cas de divergence, la loi sur l'expropriation C est applicable pour fixer le montant de l'indemnité.
-Art. 12
-1
+###### Art. 17
 
-Conduites aériennes (art. 29 LR)
+<sup>1</sup> Les compétences déléguées aux voyers par le présent règlement le sont aussi aux chefs des centres d'entretien pour ce qui concerne les routes nationales.
 
-Les conduites aériennes ne peuvent passer au-dessus d'une route, à moins de six
-mètres du niveau de la chaussée. La législation fédérale sur les installations à courant fort A est réservée.
+###### Art. 18
 
-725.01.1
+<sup>1</sup> Le règlement du 24 décembre 1965 d'application de la loi du 25 mai 1964 sur les routes est abrogé.
 
-R. d'applic. LRoutes
+###### Art. 19
 
-Art. 13
+<sup>1</sup> Le Département des travaux publics, de l'aménagement et des transports est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
-Chantiers au voisinage des routes (art. 30 LR)
-
-1
-Le voyer ou la municipalité, pour les routes de leurs compétences respectives,
-peut imposer l'installation d'un dispositif de nettoyage sur les chantiers pouvant
-souiller une voie publique.
-
-Art. 14
-
-Grues (art. 28 LR)
-
-1
-
-Sur les chantiers en bordure des routes, l'utilisation de grues est soumise aux conditions suivantes:
-a.
-
-la flèche doit être mise en giration libre lorsque l'engin n'est pas à l'emploi;
-
-b.
-
-un espace libre de 8 mètres au moins sous crochet et contrepoids doit être
-maintenu;
-
-c.
-
-la manutention de charges est interdite au-dessus de la route sans une protection adéquate.
-
-Art. 15
-1
-
-Les riverains sont tenus au respect des obligations découlant du présent chapitre.
-
-2
-
-Après sommation écrite ou en cas d'urgence, le voyer ou la municipalité peut faire
-exécuter d'office, aux frais des intéressés, les travaux nécessaires pour rétablir la
-sécurité ou la conformité des aménagements aux abords des routes.
-
-Chapitre V
-Art. 16
-
-Dispositions financières
-Demande de subvention dossier (art. 54, 56 et 57 LR)
-
-1
-Pour bénéficier des subventions selon les articles 54, 56 et 57 de la loi A, la municipalité adresse sa demande au département, par l'intermédiaire du voyer, avant le
-début des travaux. Le dossier de demande comprend un descriptif de ceux-ci, un
-devis détaillé et les plans d'exécution.
-
-Chapitre VI
-
-Dispositions finales
-
-Art. 17
-1
-
-Les compétences déléguées aux voyers par le présent règlement le sont aussi aux
-chefs des centres d'entretien pour ce qui concerne les routes nationales.
-Art. 18
-1
-
-Le règlement du 24 décembre 1965 d'application de la loi du 25 mai 1964 sur les
-routes est abrogé.
-
-Routes et voies de communications en général
-
-725.01.1
-
-Art. 19
-1
-
-Le Département des travaux publics, de l'aménagement et des transports A est
-chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
+[^1]: Loi du 10.12.1991 sur les routes (BLV 725.01)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 23.12.2004 (Abrogation Art. 1; entrée en vigueur au 24.12.2004) / Modif. 2 du 02.05.2007 (Modification Al. 1-2; entrée en vigueur au 01.05.2007)
+[^4]: Arrêté du 02.05.2007 fixant les limites des arrondissements des voyers (BLV 725.21.2)
+[^5]: Historique: Modif. 1 du 23.12.2004 (Modification Al. 1; entrée en vigueur au 24.12.2004)
+[^6]: Code rural et foncier du 08.12.1987 (BLV 211.41)
+[^7]: Loi forestière du 08.05.2012 (BLV 921.01)
+[^8]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
+[^9]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^10]: Loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS 734.0)
+[^11]: Voir loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS 734.0), ordonnance du 30.03.1994 sur les installations électriques à courant faible (RS 734.1) et ordonnance du 30.03.1994 sur les installations électriques à courant fort (RS 734.2)
