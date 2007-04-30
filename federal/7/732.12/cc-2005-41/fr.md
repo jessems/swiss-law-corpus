@@ -4,8 +4,8 @@ sr: "732.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/41"
 title: "Ordonnance du 18 août 2004 sur l'application de garanties"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/41/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-41-20050201-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/41/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-41-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’application de garanties
 
 732.12
 
-du 18 août 2004 (Etat le 25 janvier 2005)
+du 18 août 2004 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 101, al. 1, de la loi du 21 mars 2003 sur l’énergie nucléaire1,
@@ -101,7 +101,8 @@ aux mesures de garantie particulières.
 2 L’ordonnance
 
 s’applique au territoire douanier suisse, aux entrepôts douaniers
-suisses et aux enclaves douanières suisses.
+ouverts suisses, aux entrepôts suisses de marchandises de grande consommation, aux
+dépôts francs sous douane suisses et aux enclaves douanières suisses.6
 Art. 4
 
 Compétences
@@ -113,11 +114,13 @@ de l’Office fédéral de l’énergie (office), pour les mesures prévues aux 
 
 b.
 
-du Secrétariat d’Etat à l’économie (seco), pour les mesures prévues à la section 4 et aux art. 17 et 18;
+du Secrétariat d’Etat à l’économie (SECO), pour les mesures prévues à la
+section 4 et aux art. 17 et 18;
 
 c.
 
-de l’office ou du seco, selon entente, pour les mesures prévues à la section 6.
+de l’office ou du SECO, selon entente, pour les mesures prévues à la
+section 6.
 
 Section 2
 Mesures de garantie pour des installations abritant des matières
@@ -134,7 +137,19 @@ des moyens nécessaires.
 2 Les responsables des garanties sont tenus de connaître les obligations découlant
 
 des accords et conventions déterminants passés entre la Suisse et l’Agence internationale de l’énergie atomique (AIEA).
+
+6
+
+2
+
+Nouvelle teneur selon le ch. 32 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+
+Application de garanties
+
 Art. 6
+
+732.12
 
 Définition de zones de bilan matières
 
@@ -145,13 +160,7 @@ bilan matières pour les domaines dans lesquels se trouvent des matières nuclé
 
 bilan matières de façon que le stock et les transports de matières nucléaires au-delà
 des limites de la zone puissent être constatés en tout temps.
-2
-
-Application de garanties
-
 Art. 7
-
-732.12
 
 Obligation de tenir une comptabilité
 
@@ -209,6 +218,12 @@ Art. 11
 Rapports
 
 L’ayant droit a est tenu de remettre à l’office les rapports mentionnés à l’annexe 7.
+3
+
+732.12
+
+Energie
+
 Art. 12
 
 Inspections
@@ -222,12 +237,6 @@ les rapports ont été établis en bonne et due forme;
 b.
 
 des matières nucléaires sont présentes.
-
-3
-
-732.12
-
-Energie
 
 Art. 13
 
@@ -244,7 +253,7 @@ production et de l’enrichissement d’eau lourde et de deutérium
 Art. 14
 1 Quiconque exerce des activités conformément à l’annexe 2 est tenu d’en informer
 
-le seco chaque année. Les déclarations annuelles doivent être faites au plus tard
+le SECO chaque année. Les déclarations annuelles doivent être faites au plus tard
 90 jours après la fin de l’année civile.
 2 Les déclarations doivent contenir des données relatives au lieu, au type et à
 l’ampleur des activités.
@@ -274,6 +283,12 @@ Comptabilité des matières nucléaires à l’étranger
 1 Le propriétaire de matières nucléaires qui se trouvent à l’étranger a l’obligation de
 
 tenir une comptabilité de ses stocks à l’étranger. Il est tenu de déclarer:
+4
+
+Application de garanties
+
+732.12
+
 a.
 
 la quantité de matières nucléaires;
@@ -287,19 +302,13 @@ le lieu de stockage ou l’adresse de la personne responsable de l’entreposage
 de l’année suivante au plus tard.
 3 Des inspections peuvent être effectuées pour vérifier les déclarations.
 
-4
-
-Application de garanties
-
 Art. 17
-
-732.12
 
 Mesures de garantie pour l’exportation d’équipements nucléaires
 
 1 Quiconque exporte des équipements nucléaires visés à l’annexe 3 est tenu de
 
-l’annoncer tous trimestriellement au seco. Ces déclarations sont faites au plus tard
+l’annoncer tous trimestriellement au SECO. Ces déclarations sont faites au plus tard
 30 jours après la fin du trimestre.
 2 Les déclarations comprennent des données sur le type, la quantité, l’emplacement
 
@@ -307,13 +316,13 @@ prévu pour l’utilisation des équipements nucléaires dans l’Etat importate
 d’exportation.
 3 Les déclarations visées à l’al. 1 ne libèrent pas l’exportateur de l’obligation de
 
-demander une autorisation d’exportation auprès du seco pour les biens visés à
-l’annexe 2, partie 1, de l’ordonnance du 25 juin 1997 sur le contrôle des biens6.
+demander une autorisation d’exportation auprès du SECO pour les biens visés à
+l’annexe 2, partie 1, de l’ordonnance du 25 juin 1997 sur le contrôle des biens7.
 Art. 18
 
 Contrôle de l’importation d’équipements nucléaires
 
-1 Sur demande de l’AIEA, le seco peut procéder à des investigations au sujet de la
+1 Sur demande de l’AIEA, le SECO peut procéder à des investigations au sujet de la
 
 destination finale des biens visés à l’annexe 3 importés en Suisse.
 2 Les importateurs et les utilisateurs finaux de ces biens ont, sur demande, l’obliga-
@@ -322,14 +331,39 @@ tion d’apporter la preuve de leur importation en bonne et due forme et de leur
 3 Les biens-fonds et les locaux des importateurs et des utilisateurs finaux peuvent
 
 être soumis à des inspections.
-Art. 19
+Art. 198
 
-Représentations diplomatiques ou consulaires, organisations
-internationales, entrepôts douaniers et enclaves douanières
+Représentations diplomatiques ou consulaires,
+organisations internationales, entrepôts douaniers et enclaves douanières
 
-Les livraisons en provenance ou à destination de représentations diplomatiques ou
-consulaires, d’organisations internationales et d’entrepôts douaniers ou d’enclaves
-douanières sont assimilées aux importations ou aux exportations.
+Sont assimilées aux importations ou aux exportations les livraisons en provenance
+ou à destination:
+
+7
+8
+
+a.
+
+de représentations diplomatiques ou consulaires;
+
+b.
+
+d’organisations internationales;
+
+c.
+
+d’entrepôts douaniers ouverts, d’entrepôts de marchandises de grande
+consommation, de dépôts francs sous douane ou d’enclaves douanières.
+
+RS 946.202.1
+Nouvelle teneur selon le ch. 32 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+
+5
+
+732.12
+
+Energie
 
 Section 6
 
@@ -350,16 +384,6 @@ b.
 
 2 Ces informations peuvent être vérifiées par des inspections.
 
-6
-
-RS 946.202.1
-
-5
-
-732.12
-
-Energie
-
 Section 7
 
 Mesures de contrôle et coopération
@@ -377,7 +401,7 @@ tions visées à l’art. 9 peuvent être effectuées en absence de l’autorit�
 3 L’autorité de contrôle peut faire appel à d’autres organes fédéraux, à des organisa-
 
 tions compétentes ou à des experts. Le personnel des organisations compétentes et
-les experts sont tenus au secret de fonction au sens de l’art. 320 du code pénal7.
+les experts sont tenus au secret de fonction au sens de l’art. 320 du code pénal9.
 Art. 22
 
 Coopération
@@ -408,9 +432,15 @@ Compétences lors des inspections
 
 Lors des inspections, il doit notamment être possible:
 
-7
+9
 
 6
+
+RS 311.0
+
+Application de garanties
+
+732.12
 
 a.
 
@@ -443,13 +473,7 @@ de mettre en œuvre, après consultation entre la Suisse et l’AIEA, d’autres
 mesures objectives, dont il est prouvé qu’elles sont techniquement possibles
 et dont le Conseil des gouverneurs de l’AIEA a approuvé l’application.
 
-RS 311.0
-
-Application de garanties
-
 Art. 24
-
-732.12
 
 Principes régissant les inspections
 
@@ -505,6 +529,12 @@ Remboursement des frais, assistance en cas de dommage
 
 remboursés par l’agence, dans la mesure où celle-ci s’y était préalablement engagée.
 Les demandes correspondantes peuvent être adressées à l’autorité de contrôle.
+7
+
+732.12
+
+Energie
+
 2 En cas de dommage lors d’une inspection, la Confédération assiste la personne
 
 pour faire valoir ses droits dans les limites des dispositions légales.
@@ -527,12 +557,8 @@ b.
 quiconque contreviendra à l’obligation de tenir une comptabilité, d’établir
 des rapports ou de faire des déclarations conformément aux art. 7, 8, 11, 15
 et 16;
-7
 
-732.12
 c.
-
-Energie
 
 quiconque entravera les inspections au sens des art. 9, 12 et 15, al. 2, de la
 présente ordonnance ou refusera de prêter son concours conformément à
@@ -578,18 +604,21 @@ Art. 31
 Connaissances requises de la part des responsables des garanties,
 comptabilité, rapports et notifications
 
-L’office ou le seco édictent des directives détaillant les exigences quant aux
+L’office ou le SECO édictent des directives détaillant les exigences quant aux
 connaissances requises de la part du responsable des garanties, à la comptabilité, aux
 rapports et aux notifications.
+8
+
+Application de garanties
+
 Art. 32
+
+732.12
 
 Adaptation des annexes
 
 Si les engagements internationaux de la Suisse dans le domaine des mesures de
 garantie l’exigent, seront adaptées:
-
-8
-
 a.
 
 l’annexe 1, par le Département fédéral de l’économie (DFE) et le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) agissant d’un commun accord;
@@ -602,11 +631,7 @@ c.
 
 les annexes 4 à 8, par le DETEC.
 
-Application de garanties
-
 Art. 33
-
-732.12
 
 Disposition transitoire
 
@@ -699,7 +724,7 @@ l’utilisation de matières nucléaires.
 
 Energie
 
-Annexe 28
+Annexe 210
 (art. 3, al. 1, let. c)
 Annexe 3
 (art. 3, al. 1, let. d)
@@ -714,7 +739,7 @@ Annexe 7
 Annexe 8
 (art. 12)
 
-8
+10
 
 12
 

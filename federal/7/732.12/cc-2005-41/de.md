@@ -4,8 +4,8 @@ sr: "732.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/41"
 title: "Safeguardsverordnung vom 18. August 2004"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/41/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-41-20050201-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/41/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-41-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Safeguardsverordnung
 
 732.12
 
-vom 18. August 2004 (Stand am 25. Januar 2005)
+vom 18. August 2004 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 101 Absatz 1 des Kernenergiegesetzes vom 21. März 20031,
@@ -89,9 +89,11 @@ e.
 
 besondere Safeguardsmassnahmen.
 
-2 Die Verordnung gilt für das schweizerische Zollgebiet, die schweizerischen Zoll-
+2
 
-lager und die schweizerischen Zollausschlussgebiete.
+Die Verordnung gilt für das schweizerische Zollgebiet, die schweizerischen offenen Zolllager, Lager für Massengüter und Zollfreilager sowie die schweizerischen
+Zollausschlussgebiete.6
+
 Art. 4
 
 Zuständigkeiten
@@ -104,12 +106,12 @@ dem 3. Abschnitt sowie nach Artikel 15 und 16;
 
 b.
 
-das Staatssekretariat für Wirtschaft (seco) für Massnahmen nach dem
+das Staatssekretariat für Wirtschaft (SECO) für Massnahmen nach dem
 4. Abschnitt sowie nach Artikel 17 und 18;
 
 c.
 
-nach Absprache das Bundesamt oder das seco für Massnahmen nach dem
+nach Absprache das Bundesamt oder das SECO für Massnahmen nach dem
 6. Abschnitt.
 
 2. Abschnitt: Safeguardsmassnahmen für Anlagen mit Kernmaterialien
@@ -123,20 +125,25 @@ vom 21. März 2003 (Bewilligungsinhaber) hat einen Verantwortlichen für Safegua
 2 Die Safeguardsverantwortlichen müssen die Verpflichtungen aus den massgeb-
 
 lichen Abkommen und Vereinbarungen zwischen der Schweiz und der Internationalen Atomenergieorganisation (IAEO) kennen.
+
+6
+
+2
+
+Fassung gemäss Anhang 4 Ziff. 32 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+
+Safeguardsverordnung
+
 Art. 6
+
+732.12
 
 Festlegung von Materialbilanzzonen
 
 1 Der Bewilligungsinhaber hat für diejenigen Bereiche, in denen sich Kernmateria-
 
 lien befinden, Materialbilanzzonen festzulegen.
-
-2
-
-Safeguardsverordnung
-
-732.12
-
 2 Der Bewilligungsinhaber hat eine Materialbilanzzone derart zu begrenzen, dass
 
 Bestand und Transporte von Kernmaterialien über die Zonengrenzen jederzeit festgestellt werden können.
@@ -230,9 +237,9 @@ Safeguardsmassnahmen bei Herstellung, Montage und Bau
 bestimmter kerntechnischer Ausrüstungen sowie Herstellung und
 Anreicherung von Schwerwasser und Deuterium
 Art. 14
-1 Wer Tätigkeiten nach Anhang 2 ausübt, hat dies jährlich dem seco zu melden. Die
+1 Wer Tätigkeiten nach Anhang 2 ausübt, hat dies jährlich dem SECO zu melden.
 
-jährlichen Meldungen müssen spätestens 90 Tage nach Jahresende erfolgen.
+Die jährlichen Meldungen müssen spätestens 90 Tage nach Jahresende erfolgen.
 2 Die Meldungen müssen Angaben zu Ort, Art und Umfang der Tätigkeiten enthal-
 
 ten.
@@ -284,8 +291,8 @@ Ausrüstungen
 
 1 Wer kerntechnische Ausrüstungen nach Anhang 3 ausführt, hat diese Ausfuhren
 
-vierteljährlich dem seco zu melden. Die Meldungen müssen spätestens 30 Tage nach
-Ablauf des Quartals erfolgen.
+vierteljährlich dem SECO zu melden. Die Meldungen müssen spätestens 30 Tage
+nach Ablauf des Quartals erfolgen.
 2 Die Meldungen müssen Angaben über die Art, die Menge, den geplanten Ort der
 
 Verwendung der kerntechnischen Ausrüstungen im Empfängerstaat und das Datum
@@ -293,12 +300,12 @@ der Ausfuhr enthalten.
 3 Die Meldungen nach Absatz 1 entbinden den Exporteur nicht von der Pflicht, für
 
 die Ausfuhr von Gütern des Anhangs 2, Teil 1 der Güterkontrollverordnung vom
-25. Juni 19976 eine Ausfuhrbewilligung des seco einzuholen.
+25. Juni 19977 eine Ausfuhrbewilligung des SECO einzuholen.
 Art. 18
 
 Überprüfung der Einfuhr von kerntechnischen Ausrüstungen
 
-1 Auf Verlangen der IAEO kann das seco Nachforschungen über den Endverbleib
+1 Auf Verlangen der IAEO kann das SECO Nachforschungen über den Endverbleib
 
 von eingeführten Gütern nach Anhang 3 anstellen.
 2 Die Importeure und Endverwender dieser Güter haben auf Anfrage den Nachweis
@@ -307,14 +314,38 @@ von eingeführten Gütern nach Anhang 3 anstellen.
 3 Die Grundstücke und Räumlichkeiten der Importeure und Endverwender können
 
 durch Inspektionen überprüft werden.
-Art. 19
+Art. 198
 
-Diplomatische oder konsularische Vertretungen,
-internationale Organisationen, Zolllager und Zollausschlussgebiete
+Diplomatische oder konsularische Vertretungen, internationale
+Organisationen, Zolllager und Zollausschlussgebiete
 
-Lieferungen von und an diplomatische oder konsularische Vertretungen, von und an
-internationale Organisationen, in Zolllager oder Zollausschlussgebiete sowie aus
-Zolllagern oder aus Zollausschlussgebieten sind den Ein- und Ausfuhren gleichgestellt.
+Den Ein- und Ausfuhren gleichgestellt sind Lieferungen:
+
+7
+8
+
+a.
+
+von und an diplomatische oder konsularische Vertretungen;
+
+b.
+
+von und an internationale Organisationen;
+
+c.
+
+in oder aus offenen Zolllagern, Lagern für Massengüter, Zollfreilagern oder
+Zollausschlussgebieten.
+
+SR 946.202.1
+Fassung gemäss Anhang 4 Ziff. 32 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+
+5
+
+732.12
+
+Energie
 
 6. Abschnitt: Besondere Safeguardsmassnahmen
 Art. 20
@@ -323,17 +354,6 @@ Art. 20
 Behörden (Kontrollbehörden) Personen, die Tätigkeiten durchführen, die nach
 Ansicht der IAEO funktionsmässig mit einer Anlage in Verbindung stehen könnten,
 dazu anhalten:
-
-6
-
-SR 946.202.1
-
-5
-
-732.12
-
-Energie
-
 a.
 
 eine allgemeine Beschreibung dieser Tätigkeiten vorzulegen;
@@ -359,13 +379,18 @@ zusammen mit Vertretern der IAEO (Inspektoren).
 Anlage und der Kontrollbehörde ohne Anwesenheit der Kontrollbehörde stattfinden.
 3 Die Kontrollbehörde kann andere Bundesstellen, fachkundige Organisationen und
 
-Experten beiziehen. Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches7 verpflichtet.
+Experten beiziehen. Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches9 verpflichtet.
 Art. 22
 
 Duldung von Inspektionen und Mitwirkung
 
 Die Verfügungsberechtigten über Grundstücke oder Räume jeder Art, welche der
 Inspektionspflicht unterstellt sind, haben Inspektionen zu dulden und dabei mitzuwirken. Sie haben insbesondere:
+
+9
+
+6
+
 a.
 
 eine Person zu benennen, die befugt ist, alle zur Durchführung der Inspektion erforderlichen betriebsinternen Anweisungen zu geben und Entscheidungen im Namen der Verfügungsberechtigten zu treffen;
@@ -381,16 +406,17 @@ Fernmeldeeinrichtungen, Arbeitsräume mit elektrischen Anschlüssen und
 Transportmittel innerhalb der Inspektionsstätte zur Verfügung zu stellen,
 soweit dies für die ordnungsgemässe Durchführung der Inspektion erforderlich ist.
 
+SR 311.0
+
+Safeguardsverordnung
+
 Art. 23
+
+732.12
 
 Inspektionsbefugnisse
 
 Bei Inspektionen können insbesondere:
-
-7
-
-6
-
 a.
 
 Grundstücke und Räume während der üblichen Betriebs- und Geschäftszeiten betreten und besichtigt werden;
@@ -402,11 +428,6 @@ Siegel und Kameras angebracht werden;
 c.
 
 visuelle Beobachtungen vorgenommen werden;
-SR 311.0
-
-Safeguardsverordnung
-
-732.12
 
 d.
 
@@ -475,7 +496,13 @@ Ankündigung einer Inspektion
 Die Kontrollbehörde unterrichtet die Verfügungsberechtigten unverzüglich über die
 von der IAEO angekündigte Inspektion. Sie gibt Zeitpunkt, Ort und Teilnehmer der
 Inspektion bekannt.
+
+7
+
+732.12
 Art. 27
+
+Energie
 
 Rückerstattung von Kosten, Unterstützung im Schadenfall
 
@@ -487,11 +514,6 @@ bei der Kontrollbehörde eingereicht werden.
 2 Wird jemand während Inspektionen geschädigt, unterstützt der Bund diese Person
 
 im Rahmen seiner gesetzlichen Befugnisse bei der Durchsetzung ihrer Rechtsansprüche.
-7
-
-732.12
-
-Energie
 
 8. Abschnitt: Strafbestimmungen
 Art. 28
@@ -533,6 +555,9 @@ Strafbarkeit nach dem Strahlenschutzgesetz
 
 Nach Artikel 44 Absatz 1 des Strahlenschutzgesetzes vom 22. März 1991 wird
 bestraft, wer:
+
+8
+
 a.
 
 gegen die Pflicht zur Lieferung von Angaben nach Artikel 20 Absatz 1 verstösst;
@@ -542,25 +567,23 @@ b.
 Inspektionen nach Artikel 20 Absatz 2 verhindert oder gegen Duldungs- und
 Mitwirkungspflichten nach Artikel 22 verstösst.
 
+Safeguardsverordnung
+
+732.12
+
 9. Abschnitt: Schlussbestimmungen
 Art. 31
 
 Richtlinien über Kenntnisse des Safeguardsverantwortlichen,
 Buchführung, Berichte und Meldungen
 
-Das Bundesamt oder das seco erlassen entsprechend ihrer Zuständigkeit nach Artikel 4 Richtlinien über die detaillierten Anforderungen an Kenntnisse des Safeguardsverantwortlichen, Buchführung, Berichte und Meldungen.
+Das Bundesamt oder das SECO erlassen entsprechend ihrer Zuständigkeit nach
+Artikel 4 Richtlinien über die detaillierten Anforderungen an Kenntnisse des Safeguardsverantwortlichen, Buchführung, Berichte und Meldungen.
 Art. 32
 
 Anpassung der Anhänge
 
 Wenn internationale Verpflichtungen der Schweiz auf dem Gebiet der Safeguardsmassnahmen es erfordern, werden angepasst:
-
-8
-
-Safeguardsverordnung
-
-732.12
-
 a.
 
 der Anhang 1 durch das Eidgenössische Volkswirtschaftsdepartement
@@ -623,8 +646,7 @@ d.
 Kernmaterialien: umfassen:
 1. Ausgangsmaterialien:
 – Natururan, d.h. Uran mit der in der Natur auftretenden Isotopenmischung;
-– abgereichertes Uran, d.h. Uran, das einen geringeren Anteil an
-Uran 235 hat als Natururan;
+– abgereichertes Uran, d.h. Uran, das einen geringeren Anteil an Uran 235 hat als Natururan;
 – Thorium;
 – Stoffe, welche die genannten Materialien in irgendeiner Form enthalten.
 2. die besonderen spaltbaren Materialien:
@@ -662,7 +684,7 @@ benutzt werden können.
 
 Energie
 
-Anhang 28
+Anhang 210
 (Art. 3 Abs. 1 Bst. c)
 Anhang 3
 (Art. 3 Abs. 1 Bst. d)
@@ -677,7 +699,7 @@ Anhang 7
 Anhang 8
 (Art. 12)
 
-8
+10
 
 12
 
