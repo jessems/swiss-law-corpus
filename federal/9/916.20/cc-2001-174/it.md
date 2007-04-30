@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV)"
 short: "OPV"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20060701-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei vegetali
 916.20
 
 (OPV)
-del 28 febbraio 2001 (Stato 27 giugno 2006)
+del 28 febbraio 2001 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 149 capoverso 2, 152, 153, 168, 177 e 180 capoverso 3 della legge
@@ -347,11 +347,8 @@ ottengono il benestare unicamente quando sono noti i risultati del controllo fit
 
 misura in cui è competente per l’esecuzione della presente ordinanza,
 l’UFAG può stabilire facilitazioni:
-a.
-
-per le merci importate nel quadro del traffico viaggiatori e del traffico di
-confine;
-
+a.22 per le merci importate nel quadro del traffico turistico e del traffico nella
+zona di confine;
 b.
 
 per le merci provenienti da Paesi membri della Comunità europea; o
@@ -359,7 +356,7 @@ per le merci provenienti da Paesi membri della Comunità europea; o
 c.
 
 in casi particolari, per le merci importate nel quadro del traffico di merci che
-beneficiano di riduzioni del dazio o che sono esenti da dazio.22
+beneficiano di riduzioni del dazio o che sono esenti da dazio.23
 
 Art. 6
 
@@ -373,12 +370,14 @@ a.
 
 21
 22
+23
 
 siano destinati alla ricerca, alla selezione, alla moltiplicazione o alla
 diagnosi;
-
 Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
+Nuovo testo giusta il n. 55 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
@@ -390,7 +389,7 @@ b.
 Agricoltura
 
 siano oggetto, nella Comunità europea, di una deroga temporanea alle regole
-di importazione.23
+di importazione.24
 
 2 Può vincolare la deroga a oneri e condizioni. In particolare può esigere la presenta-
 
@@ -399,7 +398,7 @@ quarantena.
 3 Trattandosi dell’importazione di organismi geneticamente modificati destinati a
 
 essere utilizzati nell’ambiente, la deroga è accordata dall’autorità competente in
-virtù dell’ordinanza del 25 agosto 199924 sull’emissione deliberata nell’ambiente
+virtù dell’ordinanza del 25 agosto 199925 sull’emissione deliberata nell’ambiente
 (OEDA), d’intesa con l’ufficio competente di cui al capoverso 1.
 Art. 7
 
@@ -409,12 +408,12 @@ Importazione di organismi nocivi
 
 in qualsiasi forma e stadio, è soggetta ad autorizzazione. L’ufficio competente
 rilascia l’autorizzazione su domanda.
-2 Nei casi in cui sono applicabili le disposizioni dell’OEDA25, l’ufficio competente
-conformemente al capoverso 1, d’intesa con l’Ufficio federale dell’ambiente, delle
-foreste e del paesaggio (UFAFP), accorda l’autorizzazione di importazione anche
-per l’utilizzazione nell’ambiente, sempreché siano soddisfatte anche le esigenze
-dell’OEDA. In tal caso, la documentazione relativa alla domanda contiene anche i
-dati di cui all’articolo 14 OEDA.
+2 Nei casi in cui sono applicabili le disposizioni dell’OEDA26, l’ufficio competente
+conformemente al capoverso 1, d’intesa con l’Ufficio federale dell’ambiente
+(UFAM)27, accorda l’autorizzazione di importazione anche per l’utilizzazione
+nell’ambiente, sempreché siano soddisfatte anche le esigenze dell’OEDA. In tal
+caso, la documentazione relativa alla domanda contiene anche i dati di cui
+all’articolo 14 OEDA.
 3 Trattandosi dell’importazione di organismi geneticamente modificati destinati a
 
 essere utilizzati nell’ambiente, la deroga è accordata dall’autorità competente in
@@ -434,34 +433,39 @@ di cui all’allegato 4, parte A, sezione I, e parte B, l’ufficio competente p
 che il certificato fitosanitario sia completato con una dichiarazione secondo cui la
 merce, il suo imballaggio nonché il suo luogo di origine e i dintorni di tale luogo
 sono liberi di organismi nocivi particolarmente pericolosi.
-3 Le merci per le quali è richiesto un certificato fitosanitario e che sono state sdoga-
+3 Le merci per le quali è richiesto un certificato fitosanitario e che sono state tassate
 
-nate, suddivise in partite, depositate o fornite in nuovo imballaggio in un Paese
-terzo, sono accompagnate, all’atto dell’importazione, da un certificato fitosanitario
-di riesportazione che soddisfa le esigenze di cui all’allegato 7 nonché da un certificato fitosanitario del Paese d’origine o da una copia certificata conforme.
-
-23
+conformemente alla legislazione doganale di un Paese terzo, suddivise in partite,
+depositate o fornite in nuovo imballaggio in detto Paese terzo, sono accompagnate,
 24
 25
+26
+27
 
 6
 
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003 (RU 2003 1858).
 RS 814.911
 RS 814.911
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 Protezione dei vegetali
 
-Art. 9
-
 916.20
+
+all’atto dell’importazione, da un certificato fitosanitario di riesportazione che soddisfa le esigenze di cui all’allegato 7 nonché da un certificato fitosanitario del Paese
+d’origine o da una copia certificata conforme.28
+Art. 9
 
 Notifica, luoghi e orari d’entrata
 
-1 Le persone soggette al controllo doganale notificano le merci menzionate nell’alle-
+1 Le persone soggette all’obbligo di dichiarazione notificano le merci menzionate
 
-gato 5, parte B all’ufficio competente al più tardi un giorno feriale prima dell’importazione. Il presente obbligo si applica parimenti alle merci provenienti da Paesi
-membri della Comunità europea.26
+nell’allegato 5, parte B all’ufficio competente al più tardi un giorno feriale prima
+dell’importazione. Il presente obbligo si applica parimenti alle merci provenienti da
+Paesi membri della Comunità europea.29
 2 L’UFAG,
 
 d’intesa con l’Amministrazione federale delle dogane, pubblica nel
@@ -470,9 +474,8 @@ disinfezione aperti per il controllo fitosanitario e i relativi orari di apertur
 
 3 L’ufficio competente può, su domanda, eseguire il controllo al domicilio del desti-
 
-natario se quest’ultimo dispone di un’autorizzazione conformemente all’ordinanza
-del 13 gennaio 199327 concernente la procedura doganale applicabile agli speditori e
-ai destinatari autorizzati.
+natario se quest’ultimo dispone di un’autorizzazione conformemente agli articoli
+100–112 dell’ordinanza del 1° novembre 200630 sulle dogane.31
 4 L’ufficio competente può, d’intesa con l’ufficio doganale, eseguire il controllo al
 
 luogo di destinazione dell’invio o in un altro luogo idoneo se l’esecuzione del
@@ -484,7 +487,7 @@ Esecuzione del controllo
 
 1 L’ufficio competente verifica se la merce importata:
 
-a. 28 la merce importata è accompagnata dal certificato fitosanitario o, per i Paesi
+a. 32 la merce importata è accompagnata dal certificato fitosanitario o, per i Paesi
 membri della Comunità europea, dal passaporto delle piante di cui
 all’allegato 8 o se, in caso di materiali da imballaggio in legno non lavorato,
 detta merce è marchiata in conformità all’allegato 8a;
@@ -495,28 +498,27 @@ Paesi membri della Comunità europea, al passaporto delle piante;
 
 c.
 
-soddisfa le esigenze fitosanitarie di cui all’articolo 5.29
+soddisfa le esigenze fitosanitarie di cui all’articolo 5.33
 
 2 Le parti dell’invio sottoposte ad esame sono designate espressamente se il control-
 
 lo avviene per sondaggi. Il controllo può essere esteso anche all’imballaggio e al
 mezzo di trasporto.
-3 L’ufficio competente esegue un controllo approfondito se sospetta che la merce sia
 
-contaminata da un organismo nocivo particolarmente pericoloso. Può prelevare
-campioni e analizzarli o farli analizzare.
-4 Le operazioni di scarico e ricarico, di apertura e richiusura dei colli nonché gli altri
-
-maneggi necessari per il controllo incombono al vettore.
-
-26
-27
 28
 29
+30
+31
+32
+33
 
-Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1435).
-RS 631.242.04
+Nuovo testo giusta il n. 55 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 55 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+RS 631.01
+Nuovo testo giusta il n. 55 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
@@ -527,6 +529,13 @@ Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 200
 
 Agricoltura
 
+3 L’ufficio competente esegue un controllo approfondito se sospetta che la merce sia
+
+contaminata da un organismo nocivo particolarmente pericoloso. Può prelevare
+campioni e analizzarli o farli analizzare.
+4 Le operazioni di scarico e ricarico, di apertura e richiusura dei colli nonché gli altri
+
+maneggi necessari per il controllo incombono al vettore.
 5 Se il controllo dura più di 24 ore, l’invio deve essere posto in quarantena, in un
 
 luogo adeguato, fino al momento in cui sia noto l’esito dell’esame. Le disposizioni
@@ -550,7 +559,7 @@ zione di singoli invii e vincolarne invece l’importazione a determinate condiz
 in virtù della regione di provenienza della merce importata o della categoria di merci
 di cui fa parte, non vi è da temere l’introduzione di organismi nocivi particolarmente
 pericolosi.
-4 L’UFAFP può esigere la scortecciatura del legno, la distruzione della corteccia o
+4 L’UFAM può esigere la scortecciatura del legno, la distruzione della corteccia o
 
 altri provvedimenti, a spese dell’importatore, se vi è il rischio che organismi nocivi
 particolarmente pericolosi siano introdotti a seguito dell’importazione di legno con
@@ -570,15 +579,22 @@ all’ufficio doganale, a condizione che non vi sia motivo per temere la diffusi
 un organismo nocivo particolarmente pericoloso. Se la merce è deperibile, l’ufficio
 competente può, su domanda dell’importatore, autorizzarne l’introduzione se un
 controllo fitosanitario approfondito permette di escludere qualsiasi diffusione di
-organismi nocivi particolarmente pericolosi.30
-3 Le merci di cui è vietata l’importazione sono distrutte a spese dell’importatore,
+organismi nocivi particolarmente pericolosi.34
 
-sotto il controllo dell’ufficio competente, se:
-
-30
+34
 
 8
 
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+(RU 2004 1435).
+
+Protezione dei vegetali
+
+916.20
+
+3 Le merci di cui è vietata l’importazione sono distrutte a spese dell’importatore,
+
+sotto il controllo dell’ufficio competente, se:
 a.
 
 non sono state notificate conformemente all’articolo 9; o
@@ -587,13 +603,6 @@ b.
 
 non sono state oggetto di una dichiarazione doganale o tale dichiarazione
 contiene indicazioni false.
-
-Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1435).
-
-Protezione dei vegetali
-
-916.20
 
 Sezione 2: Esportazione e transito
 Art. 13
@@ -625,27 +634,18 @@ le quali è stato rilasciato un certificato fitosanitario soddisfano le esigenze
 all’articolo 13 o, in caso di materiali da imballaggio in legno non lavorato, se dette
 merci sono marchiate in conformità all’allegato 8a. Su domanda, l’esportatore
 segnala previamente all’ufficio federale competente l’ufficio doganale e la data
-scelti per l’esportazione.31
+scelti per l’esportazione.35
 2 Se in occasione del controllo si constata che la merce non corrisponde più al certificato fitosanitario, quest’ultimo è confiscato.
 
-Art. 14a32
+Art. 14a36
 
 Trattamento e marchiatura di materiali da imballaggio in legno non
 lavorato destinati all’esportazione
 
 Laddove la circolazione transfrontaliera delle merci lo esige, i materiali da imballaggio in legno non lavorato devono essere trattati e marchiati in conformità
 all’allegato 8a.
-Art. 15
-
-Transito
-
-1 Se vi è il rischio che organismi nocivi particolarmente pericolosi siano introdotti
-
-durante il transito di merci, l’ufficio competente può vincolare il transito a condizioni volte a escludere la diffusione di tali organismi.
-2 Il transito è vietato se una diffusione non può essere esclusa.
-
-31
-32
+35
+36
 
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
@@ -653,8 +653,16 @@ Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 9
 
 916.20
+Art. 15
 
 Agricoltura
+
+Transito
+
+1 Se vi è il rischio che organismi nocivi particolarmente pericolosi siano introdotti
+
+durante il transito di merci, l’ufficio competente può vincolare il transito a condizioni volte a escludere la diffusione di tali organismi.
+2 Il transito è vietato se una diffusione non può essere esclusa.
 
 Capitolo 3: Messa in commercio
 Art. 16
@@ -722,6 +730,12 @@ Deroghe
 1 L’ufficio competente può autorizzare a scopo scientifico e diagnostico la messa in
 
 commercio e lo spostamento di organismi nocivi particolarmente pericolosi, delle
+10
+
+Protezione dei vegetali
+
+916.20
+
 merci di cui all’articolo 16 e delle merci che non soddisfano le condizioni di cui
 all’articolo 17, se è esclusa la diffusione di organismi nocivi particolarmente
 pericolosi.
@@ -729,14 +743,8 @@ pericolosi.
 
 a.
 
-10
-
 per lo spostamento di merci che costituiscono masserizie di trasloco o
 oggetti ereditati;
-
-Protezione dei vegetali
-
-916.20
 
 b.
 
@@ -753,7 +761,7 @@ per la messa in commercio di merci da parte delle aziende di cui all’articolo
 
 della messa in commercio di organismi geneticamente modificati
 destinati a essere utilizzati nell’ambiente, la deroga è accordata dall’autorità
-competente in virtù dell’OEDA33, d’intesa con l’ufficio competente di cui al capoverso 1.
+competente in virtù dell’OEDA37, d’intesa con l’ufficio competente di cui al capoverso 1.
 Art. 19
 
 Misure in caso di mancato rispetto delle condizioni per la messa
@@ -795,23 +803,12 @@ a.
 le parcelle di produzione sono state previamente annunciate in quanto tali da
 un’azienda omologata;
 
-b.34 le colture e le merci che ne sono ricavate non sono contaminate dagli organismi nocivi particolarmente pericolosi menzionati nell’allegato 1, parte A;
-c.35 le colture e le merci che ne sono ricavate non sono contaminate dagli organismi nocivi particolarmente pericolosi menzionati nell’allegato 2, parte A;
-d.
+b.38 le colture e le merci che ne sono ricavate non sono contaminate dagli organismi nocivi particolarmente pericolosi menzionati nell’allegato 1, parte A;
 
-le merci o le condizioni in cui sono prodotte soddisfanno le esigenze di cui
-all’allegato 4, parte A, sezione II.
-
-2 Se la merce è destinata a essere messa in commercio in una zona protetta, il
-
-controllo di cui al capoverso 1 verte inoltre:
-33
-34
-35
+37
+38
 
 RS 814.911
-Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1435).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
@@ -821,6 +818,15 @@ Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 200
 
 Agricoltura
 
+c.39 le colture e le merci che ne sono ricavate non sono contaminate dagli organismi nocivi particolarmente pericolosi menzionati nell’allegato 2, parte A;
+d.
+
+le merci o le condizioni in cui sono prodotte soddisfanno le esigenze di cui
+all’allegato 4, parte A, sezione II.
+
+2 Se la merce è destinata a essere messa in commercio in una zona protetta, il
+
+controllo di cui al capoverso 1 verte inoltre:
 a.
 
 sugli organismi nocivi particolarmente pericolosi menzionati nell’allegato 1,
@@ -854,10 +860,10 @@ ai capoversi 1–3.
 Art. 21
 
 Passaporto delle piante per le merci importate da Paesi non membri
-della Comunità europea36
+della Comunità europea40
 
 1 Un passaporto delle piante è rilasciato per le merci importate da Paesi non membri
-della Comunità europea se in occasione del controllo di cui all’articolo 10 è constatato che le condizioni di importazione sono soddisfatte.37
+della Comunità europea se in occasione del controllo di cui all’articolo 10 è constatato che le condizioni di importazione sono soddisfatte.41
 2 Se la merce importata è destinata a essere messa in circolazione in una zona
 
 protetta, il passaporto delle piante speciale per le zone protette è rilasciato unicamente se sono soddisfatte le esigenze di cui all’articolo 17 capoverso 2.
@@ -869,16 +875,15 @@ Rilascio di un passaporto sostitutivo
 
 invii diversi sono riuniti o se lo status fitosanitario di una merce deve essere modificato, il passaporto delle piante è sostituito con uno o più passaporti sostitutivi recanti
 l’indicazione «RP» conformemente all’allegato 8.
-2 Il passaporto sostitutivo è rilasciato unicamente se è garantita l’identità della merce
 
-e se non vi è rischio di contaminazione con gli organismi nocivi particolarmente
-pericolosi menzionati negli allegati 1 e 2.
-
-36
-37
+39
+40
+41
 
 12
 
+Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
+(RU 2004 1435).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
@@ -888,9 +893,14 @@ Protezione dei vegetali
 
 916.20
 
+2 Il passaporto sostitutivo è rilasciato unicamente se è garantita l’identità della merce
+
+e se non vi è rischio di contaminazione con gli organismi nocivi particolarmente
+pericolosi menzionati negli allegati 1 e 2.
+
 Capitolo 4: Omologazione e obblighi delle aziende
 Sezione 1:
-Omologazione per produzione, importazione e messa in commercio38
+Omologazione per produzione, importazione e messa in commercio42
 Art. 23
 
 Omologazione
@@ -929,7 +939,7 @@ Obblighi
 
 1 Le aziende:
 
-38
+42
 
 a.
 
@@ -945,6 +955,14 @@ conformemente agli articoli 17 e 20–22, conservano durante almeno tre anni
 i passaporti delle piante ottenuti e li consegnano, su domanda, all’ufficio
 competente unitamente alle informazioni registrate;
 
+Introdotta dal n. I dell’O dell’11 mar.2005 (RU 2005 1443).
+
+13
+
+916.20
+
+Agricoltura
+
 c.
 
 annunciano all’ufficio competente l’importazione delle merci menzionate
@@ -954,14 +972,7 @@ d.
 
 applicano le istruzioni emanate dall’ufficio competente in virtù dell’articolo 19 e le misure di lotta di cui all’articolo 29;
 
-Introdotta dal n. I dell’O dell’11 mar.2005 (RU 2005 1443).
-
-13
-
-916.20
 e.
-
-Agricoltura
 
 annunciano ogni modifica delle informazioni comunicate all’atto dell’omologazione, in particolare segnalano le merci nuove che intendono importare,
 produrre o mettere in commercio.
@@ -971,7 +982,7 @@ produrre o mettere in commercio.
 dipartimenti competenti emanano le prescrizioni di esecuzione concernenti
 l’obbligo di tenere il registro di cui al capoverso 1 lettera b.
 
-Sezione 2:39
+Sezione 2:43
 Omologazione per il trattamento e la marchiatura di materiali
 da imballaggio in legno non lavorato
 Art. 24a
@@ -993,7 +1004,7 @@ Obblighi
 
 Le aziende:
 
-39
+43
 
 14
 
@@ -1025,10 +1036,10 @@ Protezione dei vegetali
 
 916.20
 
-Sezione 3: Revoca e oneri40
+Sezione 3: Revoca e oneri44
 Art. 25
 
-...41
+...45
 
 L’ufficio competente revoca l’omologazione o vincola il suo mantenimento a oneri
 se:
@@ -1066,7 +1077,7 @@ vegetali o di parti di vegetali particolarmente sensibili a organismi nocivi par
 
 Art. 27
 
-Obbligo di adottare misure e di notificare42
+Obbligo di adottare misure e di notificare46
 
 1 Chiunque produce, importa, mette in commercio o coltiva merci suscettibili di
 
@@ -1077,13 +1088,13 @@ il sospetto della loro presenza.
 2 In una zona contaminata l’ufficio competente può abrogare l’obbligo di dichiarare
 
 la presenza di un organismo determinato nelle colture.
-40
-41
-42
+44
+45
+46
 
 Introdotta dal n. I dell’O dell’11 mar.2005 (RU 2005 1443).
 Abrogata dal n. I dell’O dell’11 mar.2005 (RU 2005 1443).
-Nuovo testo giusta il n. I dell'O del 9 giu. 2006 (RU 2006 2531).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006 (RU 2006 2531).
 
 15
 
@@ -1094,7 +1105,7 @@ Agricoltura
 3 L’obbligo di adottare le misure necessarie e di notificare al servizio cantonale, di
 
 cui al capoverso 1, si applica anche alle specie di piante infestanti particolarmente
-pericolose di cui all’allegato 10.43
+pericolose di cui all’allegato 10.47
 Art. 28
 
 Sorveglianza del territorio
@@ -1108,11 +1119,11 @@ allegati 1 e 2. A tale scopo seguono le istruzioni dell’ufficio competente, cu
 
 2 Il capoverso 1 si applica per analogia alla sorveglianza delle specie di piante infe-
 
-stanti di cui all’allegato 10.44
+stanti di cui all’allegato 10.48
 3 L’ufficio competente può organizzare, d’intesa con i Cantoni, campagne di sorve-
 
 glianza volte a chiarire la situazione fitosanitaria relativa a determinati organismi
-nocivi o piante infestanti particolarmente pericolosi o che possono essere particolarmente pericolosi.45
+nocivi o piante infestanti particolarmente pericolosi o che possono essere particolarmente pericolosi.49
 Art. 29
 
 Misure di lotta
@@ -1131,9 +1142,9 @@ mente pericolosi menzionati negli allegati 1, parte B, e 2, parte B, sono adotta
 misure di cui al capoverso 1.
 3 I Cantoni possono segnatamente:
 
-43
-44
-45
+47
+48
+49
 
 16
 
@@ -1157,9 +1168,9 @@ d.
 vietare la coltivazione o la piantagione di vegetali particolarmente sensibili a
 organismi nocivi particolarmente pericolosi;
 
-Introdotto dal n. I dell'O del 9 giu. 2006 (RU 2006 2531).
-Nuovo testo giusta il n. I dell'O del 9 giu. 2006 (RU 2006 2531).
-Introdotto dal n. I dell'O del 9 giu. 2006 (RU 2006 2531).
+Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2531).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006 (RU 2006 2531).
+Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2531).
 
 Protezione dei vegetali
 
@@ -1189,7 +1200,7 @@ organismi nocivi particolarmente pericolosi, l’ufficio competente emana dirett
 d’intesa con i servizi cantonali coinvolti.
 6 I capoversi da 1 a 5 si applicano per analogia alla lotta contro le specie di piante
 
-infestanti particolarmente pericolose di cui all'allegato 10.46
+infestanti particolarmente pericolose di cui all’allegato 10.50
 Art. 30
 
 Delimitazione delle zone contaminate
@@ -1220,9 +1231,9 @@ Utilizzazione o distruzione sotto sorveglianza ufficiale
 Le merci contaminate da organismi nocivi particolarmente pericolosi o presunte tali
 sono utilizzate, sotto sorveglianza ufficiale, in maniera da impedire qualsiasi introduzione o diffusione. Sono distrutte se non ne è possibile l’utilizzazione adeguata.
 
-46
+50
 
-Introdotto dal n. I dell'O del 9 giu. 2006 (RU 2006 2531).
+Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2531).
 
 17
 
@@ -1292,12 +1303,12 @@ Disposizioni particolari applicabili all’agricoltura e all’orticoltura
 produttrice
 Art. 36
 
-Indennità per danni causati da misure della Confederazione47
+Indennità per danni causati da misure della Confederazione51
 
 1 Per i danni causati da misure adottate dall’UFAG in virtù della presente ordinanza
 
 sono versate indennità unicamente nei casi particolarmente gravi. Non sono versate
-indennità se il richiedente non si è attenuto alle disposizioni della presente ordinanza. Sono salve le prescrizioni della legge federale del 14 marzo 195848 sulla responsabilità.49
+indennità se il richiedente non si è attenuto alle disposizioni della presente ordinanza. Sono salve le prescrizioni della legge federale del 14 marzo 195852 sulla responsabilità.53
 2 Le
 
 domande di indennizzo, debitamente motivate, sono indirizzate all’UFAG
@@ -1325,30 +1336,30 @@ b.
 
 altre spese causate dalle misure di prevenzione e di lotta;
 
-c.50 indennità versate ai proprietari di oggetti il cui valore è ridotto o annullato a
+c.54 indennità versate ai proprietari di oggetti il cui valore è ridotto o annullato a
 seguito di misure di lotta ordinate conformemente all’articolo 29 capoversi 3
 e 6.
 3 Le indennità del personale ausiliario sono stabilite nell’ordinanza del 6 dicembre
 
-199451 sulle indennità nell’agricoltura.
+199455 sulle indennità nell’agricoltura.
 4 Il Dipartimento federale dell’economia (DFE) può stabilire le aliquote dell’in-
 
 dennità per le colture o i vegetali interessati dalle misure di lotta. Può limitare il
 versamento di indennità alle perdite causate dalla distruzione di vegetali contaminati, segnatamente se sono possibili misure diverse dalla distruzione.
 5 La Confederazione non versa nessun’indennità ai Cantoni:
 
-47
-48
-49
-50
 51
+52
+53
+54
+55
 
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4925).
 RS 170.32
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4925).
-Nuovo testo giusta il n. I dell'O del 9 giu. 2006 (RU 2006 2531).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006 (RU 2006 2531).
 RS 916.013
 
 19
@@ -1396,11 +1407,11 @@ della misura che ha causato il danno.
 
 apparizione di un organismo nocivo particolarmente pericoloso, il pericolo di diffusione di questo organismo è particolarmente elevato e la probabilità di eliminarlo è
 nel caso in questione ancora elevata.
-Art. 3852
+Art. 3856
 
 Sezione 3: Disposizioni particolari applicabili alle foreste
 Art. 39
-Gli aiuti finanziari per le misure di protezione delle essenze forestali sono disciplinati dagli articoli 44 e 45 dell’ordinanza del 30 novembre 199253 sulle foreste.
+Gli aiuti finanziari per le misure di protezione delle essenze forestali sono disciplinati dagli articoli 44 e 45 dell’ordinanza del 30 novembre 199257 sulle foreste.
 
 Capitolo 7: Organizzazione ed esecuzione
 Art. 40
@@ -1410,8 +1421,8 @@ Competenza dei Dipartimenti federali
 1 Il DFE è competente per gli ambiti delle piante agricole coltivate e dell’orticoltura
 
 produttrice.
-52
-53
+56
+57
 
 20
 
@@ -1429,7 +1440,7 @@ cazioni (DATEC) è competente per gli ambiti degli alberi e degli arbusti forest
 all’interno e all’esterno delle foreste e delle piante selvatiche minacciate.
 3 Il DFE o il DATEC, a seconda delle competenze stabilite ai capoversi 1 e 2, ade-
 
-gua gli allegati 1–8a al fine di:54
+gua gli allegati 1–8a al fine di:58
 a.
 
 impedire l’introduzione o la diffusione in Svizzera di un nuovo organismo
@@ -1450,7 +1461,7 @@ tenere conto dell’evoluzione della situazione fitosanitaria in Svizzera.
 4 Nei casi in cui il DFE e il DATEC siano egualmente competenti per gli adegua-
 
 menti di cui al capoverso 3, il DFE modifica gli allegati 1–8a d’intesa con il
-DATEC.55
+DATEC.59
 5 Il DFE e il DATEC coordinano le loro attività nell’applicazione della presente
 
 ordinanza.
@@ -1462,19 +1473,19 @@ Competenze degli uffici federali
 
 zioni che ne derivano negli ambiti delle piante agricole coltivate e dell’orticoltura
 produttrice.
-2 L’UFAFP è competente per l’applicazione della presente ordinanza e delle dispo-
+2 L’UFAM è competente per l’applicazione della presente ordinanza e delle disposi-
 
-sizioni che ne derivano negli ambiti degli alberi e degli arbusti forestali all’interno e
+zioni che ne derivano negli ambiti degli alberi e degli arbusti forestali all’interno e
 all’esterno delle foreste nonché delle piante selvatiche minacciate.
 3 Nei casi in cui le decisioni di applicazione concernono ambedue gli ambiti di
 
-competenza menzionati ai capoversi 1 e 2, l’UFAG decide d’intesa con l’UFAFP.
+competenza menzionati ai capoversi 1 e 2, l’UFAG decide d’intesa con l’UFAM.
 4 L’UFAG assicura la coordinazione e i contatti nelle questioni d’ordine fitosanitario
 
 a livello internazionale.
 5 L’UFAG
 
-e l’UFAFP collaborano per assicurare un’applicazione uniforme e
+e l’UFAM collaborano per assicurare un’applicazione uniforme e
 coerente della presente ordinanza.
 
 6 L’ufficio competente può prescrivere l’adozione di misure preventive come quelle
@@ -1484,10 +1495,10 @@ particolarmente pericolosi non menzionati negli allegati 1 o 2 appaiono per la p
 volta o se, in seguito a un inasprimento della situazione fitosanitaria in un Paese
 dovuto alla presenza di un organismo nocivo particolarmente pericoloso, l’importazione di determinate merci originarie di tale Paese comporta un pericolo fitosanitario
 per la Svizzera intera o per una parte della Svizzera. Una proposta di adeguamento
-degli allegati interessati è sottoposta il più presto possibile al dipartimento competente.56
-54
-55
-56
+degli allegati interessati è sottoposta il più presto possibile al dipartimento competente.60
+58
+59
+60
 
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1443).
@@ -1496,10 +1507,9 @@ Nuovo testo giusta il n. I dell’O del 16 giu. 2003 (RU 2003 1858).
 21
 
 916.20
+Art. 42
 
 Agricoltura
-
-Art. 42
 
 Compiti degli uffici federali
 
@@ -1540,9 +1550,9 @@ Art. 43
 
 Servizio fitosanitario federale
 
-1 L’UFAG e l’UFAFP designano in comune il Servizio fitosanitario federale. Stabi-
+1 L’UFAG e l’UFAM designano in comune il Servizio fitosanitario federale. Stabili-
 
-liscono:
+scono:
 a.
 
 il suo regolamento interno;
@@ -1554,7 +1564,7 @@ le attività che gli sono delegate.
 2 Il
 
 Servizio fitosanitario federale si compone di collaboratori dell’UFAG e
-dell’UFAFP.
+dell’UFAM.
 Art. 44
 
 Istituto federale di ricerca per la foresta, la neve e il paesaggio
@@ -1645,7 +1655,7 @@ all’articolo 10 capoverso 1;
 
 Agricoltura
 
-b.57 organizzazioni di controllo indipendenti di cui all’articolo 180 della legge
+b.61 organizzazioni di controllo indipendenti di cui all’articolo 180 della legge
 sull’agricoltura o all’articolo 32 della legge sulle foreste: controlli delle parcelle di produzione e rilascio dei passaporti delle piante di cui all’articolo 20
 e controlli delle aziende di cui all’articolo 24a;
 c.
@@ -1663,7 +1673,7 @@ Tasse
 
 1 L’ufficio competente riscuote una tassa compresa fra i 90 e i 150 franchi per ora di
 
-lavoro:58
+lavoro:62
 a.
 
 se il controllo di cui all’articolo 10 è eseguito eccezionalmente al di fuori
@@ -1690,7 +1700,7 @@ f.
 per i controlli approfonditi di cui all’articolo 20 capoversi 2 e 3, se vi è il
 sospetto che la merce sia contaminata;
 
-g.59 se vengono controllate le esigenze per l’omologazione delle aziende di cui
+g.63 se vengono controllate le esigenze per l’omologazione delle aziende di cui
 all’articolo 24a.
 2 Se deve essere svolta un’analisi conformemente all’articolo 10 capoverso 3, le
 
@@ -1706,9 +1716,9 @@ re le tasse di cui al capoverso 1.
 
 controlli supplementari, per la concessione dell’autorizzazione di importazione di
 cui all’articolo 5.
-57
-58
-59
+61
+62
+63
 
 24
 
@@ -1724,13 +1734,13 @@ Protezione dei vegetali
 
 a.
 
-l’ordinanza del 18 ottobre 200060 concernente le tasse dell’Ufficio federale
+l’ordinanza del 18 ottobre 200064 concernente le tasse dell’Ufficio federale
 dell’agricoltura, negli ambiti di esecuzione di detto Ufficio (art. 41 cpv. 1);
 
 b.
 
-l’ordinanza del 3 giugno 200561 sugli emolumenti dell’UFAFP, negli ambiti
-di esecuzione di detto Ufficio (art. 41 cpv. 2).62
+l’ordinanza del 3 giugno 200565 sugli emolumenti dell’UFAM, negli ambiti
+di esecuzione di detto Ufficio (art. 41 cpv. 2).66
 
 Capitolo 8: Procedura di opposizione
 Art. 49
@@ -1744,47 +1754,48 @@ Diritto previgente: abrogazione
 
 Sono abrogati i seguenti atti normativi:
 
-60
-61
-62
-63
-
 64
 65
 66
 67
+
 68
+69
+70
+71
+72
 
 1.
 
-l’ordinanza del 5 marzo 196263 sulla protezione dei vegetali;
+l’ordinanza del 5 marzo 196267 sulla protezione dei vegetali;
 
 2.
 
-l’ordinanza del DFE del 25 gennaio 198264 concernente l’obbligo di segnalare i fitofagi e le malattie di pericolo generale;
+l’ordinanza del DFE del 25 gennaio 198268 concernente l’obbligo di segnalare i fitofagi e le malattie di pericolo generale;
 
 3.
 
-il decreto del Consiglio federale del 5 marzo 196265 concernente la lotta
+il decreto del Consiglio federale del 5 marzo 196269 concernente la lotta
 contro la rogna nera e il nematode delle patate;
 
 4.
 
-l’ordinanza del 28 aprile 198266 sulla lotta contro la cocciniglia di San José,
+l’ordinanza del 28 aprile 198270 sulla lotta contro la cocciniglia di San José,
 la necrosi batterica e le virosi degli alberi da frutta, di generale pericolo;
 
 5.
 
-l’ordinanza del DFE del 17 giugno 198767 che stabilisce la tolleranza e la
+l’ordinanza del DFE del 17 giugno 198771 che stabilisce la tolleranza e la
 campionatura applicabili al momento del controllo fitosanitario di lotti di
 frutta importata dall’Italia, ai fini di scoprire l’eventuale contaminazione da
 cocciniglia di San José;
 
 6.
 
-l’ordinanza del 30 novembre 199268 sulla protezione delle essenze forestali.
+l’ordinanza del 30 novembre 199272 sulla protezione delle essenze forestali.
 
-RS 910.11
+[RU 2000 2698, 2001 1191 art. 51 n. 5, 2003 152 II 5319, 2005 3035 art. 69 n. 1. RU
+2006 2689 art. 6]. Vedi ora l’O del 16 giu. 2006 sulle tasse UFAG (RS 910.11).
 RS 814.014
 Nuovo testo giusta l’art. 8 n. 2 dell’O del 3 giu. 2005 sugli emolumenti dell’UFAFP,
 in vigore dal 1° ago. 2005 (RS 814.014).
@@ -1808,44 +1819,44 @@ Agricoltura
 Diritto vigente: modifiche
 
 Gli atti normativi seguenti sono modificati come segue:
-1. Ordinanza del 19 agosto 1981 69 sulla conservazione delle specie
+1. Ordinanza del 19 agosto 1981 73 sulla conservazione delle specie
 Art. 2 cpv. 1
 ...
-2. Ordinanza del 25 agosto 1999 70 sull’emissione deliberata nell’ambiente
+2. Ordinanza del 25 agosto 1999 74 sull’emissione deliberata nell’ambiente
 Art. 2 cpv. 5
 ...
 Art. 13 cpv. 2 lett. c, i e j
 ...
 Art. 28 cpv. 1 lett. c e i
 ...
-3. Ordinanza del 30 novembre 1992 71 sulle foreste
+3. Ordinanza del 30 novembre 1992 75 sulle foreste
 Art. 22 cpv. 2 bis
 ...
 Art. 30 cpv. 4
 ...
-4. Ordinanza del 6 dicembre 1994 72 sulle indennità nell’agricoltura
+4. Ordinanza del 6 dicembre 1994 76 sulle indennità nell’agricoltura
 Art. 1 lett. d
 ...
 Art. 13 cpv. 1 bis
 ...
-5. Ordinanza del 18 ottobre 2000 73 concernente le tasse dell’Ufficio federale
+5. Ordinanza del 18 ottobre 2000 77 concernente le tasse dell’Ufficio federale
 dell’agricoltura
 Art. 2 cpv. 2 bis
 ...
 
-69
-70
-71
-72
 73
+74
+75
+76
+77
 
 26
 
-RS 453. La modificazione qui appresso è inserita nell’O menzionata.
-RS 814.911. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 921.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 916.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 910.11. La modificazione qui appresso è inserita nell’O menzionata.
+RS 453. La modifica qui appresso è inserita nell’O menzionata.
+RS 814.911. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 921.01. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 916.013. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 2000 2698, 2003 152 II 5319, 2005 3035 art. 69 n. 1. RU 2006 2689 art. 6].
 
 Protezione dei vegetali
 
@@ -1874,13 +1885,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2001.
 
-Disposizione finali della modifica del 20 aprile 200474
+Disposizione finali della modifica del 20 aprile 200478
 I vegetali di cui al punto 21 parte B dell’allegato 4, che erano prodotti e mantenuti in
 campi situati in una zona ufficialmente dichiarata «zona di sicurezza» giusta il
 diritto previgente possono essere introdotti e messi in commercio nelle zone protette
 definite al punto 21 parte B del suddetto allegato fino al 1° aprile 2005.
 
-74
+78
 
 RU 2004 2201
 
@@ -1890,7 +1901,7 @@ RU 2004 2201
 
 Agricoltura
 
-Allegato 175
+Allegato 179
 (art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 e 46)
 
 Parte A
@@ -1972,7 +1983,7 @@ Diabrotica virgifera Le Conte
 
 Heliothis zea (Boddie)
 
-75
+79
 
 28
 
@@ -2349,7 +2360,7 @@ Zona(e) protetta(e)
 
 Protezione dei vegetali
 
-Allegato 276
+Allegato 280
 (art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 e 46)
 
 Parte A
@@ -2438,7 +2449,7 @@ Sementi di Cruciferae, Graminae e Trifolium spp.,
 originarie di Argentina, Australia, Bolivia, Cile,
 Nuova Zelanda e Uruguay
 
-76
+80
 
 Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945), il n. I cpv. 1
 dell’O del DFE del 13 mar. 2003 (RU 2003 548), il n. II dell’O del 16 giu. 2003
@@ -3046,7 +3057,7 @@ b. Batteri
 
 Agricoltura
 
-Allegato 377
+Allegato 381
 (art. 4 e 40)
 
 Parte A
@@ -3067,7 +3078,7 @@ Merci di cui è vietata l’importazione
 
 9.2
 
-77
+81
 
 40
 
@@ -3302,7 +3313,7 @@ dei Paesi membri della Comunità europea.
 
 Agricoltura
 
-Allegato 478
+Allegato 482
 (art. 5, 8, 11, 17, 20 e 40)
 
 Parte A
@@ -3358,26 +3369,25 @@ conformemente agli usi commerciali correnti, e sui certificati di cui all’arti
 presente ordinanza,
 oppure
 b) adeguata fumigazione secondo una specifica
-approvata dall’UFAFP. Constatazione,
-comprovata da relativa indicazione, sui certificati di cui all’articolo 8 della presente
-ordinanza, del principio attivo, della temperatura minima del legname, del dosaggio
-(g/m3) e del tempo d’esposizione (ore),
+approvata dall’UFAM. Constatazione, comprovata da relativa indicazione, sui certificati di cui all’articolo 8 della presente ordinanza, del principio attivo, della temperatura
+minima del legname, del dosaggio (g/m3) e
+del tempo d’esposizione (ore),
 oppure
 c) adeguata impregnazione chimica sotto
 pressione con un prodotto approvato
-dall’UFAFP. Constatazione, comprovata da
+dall’UFAM. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della pressione (psi o kPa) e
 della concentrazione (%).
 
-78
+82
 
 Aggiornato giusta i n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
 13 mar. 2003 (RU 2003 548), i n. II delle O del 16 giu. 2003 (RU 2003 1858), del
 16 giu. 2003 (RU 2004 1435), il n. I cpv. 1 dell’O del DFE del 20 apr. 2004
 (RU 2004 2201) ed n. I dell’O del DFE del 14 feb. 2004 (RU 2005 1103). Vedi anche le
-disp. fin. della modificazione del 20 apr. 2004 qui avanti.
+disp. fin. della modifica del 20 apr. 2004 qui avanti.
 
 44
 
@@ -3437,8 +3447,7 @@ certificati conformemente all’articolo 8 della
 presente ordinanza,
 oppure
 b) adeguata fumigazione secondo una specifica
-approvata dall’UFAFP. Constatazione,
-comprovata da relativa indicazione, sui
+approvata dall’UFAM. Constatazione, comprovata da relativa indicazione, sui
 certificati di cui all’articolo 8 della presente
 ordinanza, del principio attivo, della temperatura minima del legname, del dosaggio
 (g/m3) e del tempo d’esposizione (ore).
@@ -3464,13 +3473,13 @@ agli usi commerciali correnti, e sui certificati
 di cui all’articolo 8 della presente ordinanza,
 oppure
 d) è stato sottoposto a una adeguata fumigazione secondo una specifica approvata
-dall’UFAFP. Constatazione, comprovata da
+dall’UFAM. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della temperatura minima
 del legname, del dosaggio (g/m3) e del tempo d’esposizione (ore),
 oppure
-e) è stato sottoposto a una adeguata impregnazione chimica sotto pressione con un prodotto approvato dall’UFAFP. Constatazione,
+e) è stato sottoposto a una adeguata impregnazione chimica sotto pressione con un prodotto approvato dall’UFAM. Constatazione,
 comprovata da relativa indicazione, sui
 certificati di cui all’articolo 8 della presente
 ordinanza, del principio attivo, della pressione (psi o kPa) e della concentrazione (%).
@@ -3529,7 +3538,7 @@ corso del trattamento, effettuato secondo
 norme adeguate in materia di tempo e temperatura,
 oppure
 c) è stato sottoposto a una adeguata fumigazione secondo una specifica approvata
-dall’UFAFP. Constatazione, comprovata da
+dall’UFAM. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della temperatura minima
@@ -3613,13 +3622,13 @@ agli usi commerciali correnti, e sui certificati
 di cui all’articolo 8 della presente ordinanza,
 oppure
 e) è stato sottoposto a una adeguata fumigazione secondo una specifica approvata
-dall’UFAFP. Constatazione, comprovata da
+dall’UFAM. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della temperatura minima
 del legname, del dosaggio (g/m3) e del tempo d’esposizione (ore),
 oppure
-f) è stato sottoposto a una adeguata impregnazione chimica sotto pressione con un prodotto approvato dall’UFAFP. Constatazione,
+f) è stato sottoposto a una adeguata impregnazione chimica sotto pressione con un prodotto approvato dall’UFAM. Constatazione,
 comprovata da relativa indicazione, sui certificati di cui all’articolo 8 della presente
 ordinanza, del principio attivo, della pressione (psi o kPa) e della concentrazione (%).
 Constatazione ufficiale che il legname:
@@ -3638,13 +3647,13 @@ marchio internazionalmente riconosciuto,
 apposto sul legno o sul suo imballaggio conformemente agli usi commerciali correnti,
 oppure
 c) è stato sottoposto a una adeguata fumigazione secondo una specifica approvata
-dall’UFAFP. Constatazione, comprovata da
+dall’UFAM. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della temperatura minima
 del legname, del dosaggio (g/m3) e del tempo d’esposizione (ore),
 oppure
-d) è stato sottoposto a una adeguata impregnazione chimica sotto pressione con un prodotto approvato dall’UFAFP. Constatazione,
+d) è stato sottoposto a una adeguata impregnazione chimica sotto pressione con un prodotto approvato dall’UFAM. Constatazione,
 comprovata da relativa indicazione, sui certificati di cui all’articolo 8 della presente
 
 47
@@ -3712,7 +3721,7 @@ corso del trattamento, effettuato secondo
 norme adeguate in materia di tempo e temperatura,
 oppure
 d) è stato sottoposto a una adeguata fumigazione secondo una specifica approvata
-dall’UFAFP. Constatazione, comprovata da
+dall’UFAM. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della temperatura minima
@@ -3914,7 +3923,7 @@ corso del trattamento, effettuato secondo
 norme adeguate in materia di tempo e temperatura,
 oppure
 c) è stato sottoposto a una adeguata fumigazione secondo una specifica approvata
-dall’UFAFP. Constatazione, comprovata da
+dall’UFAM. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della temperatura minima
@@ -3962,7 +3971,7 @@ corso del trattamento, effettuato secondo
 norme adeguate in materia di tempo e temperatura,
 oppure
 b) è stato sottoposto a una adeguata fumigazione secondo una specifica approvata
-dall’UFAFP. Constatazione, comprovata da
+dall’UFAM. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della temperatura minima
@@ -3975,7 +3984,7 @@ del legname è stata mantenuta per almeno
 56 °C, da indicare sui certificati conformemente all’articolo 8 della presente ordinanza.
 Constatazione ufficiale che la corteccia separata dal tronco:
 a) è stata sottoposta a una adeguata fumigazione secondo una specifica approvata
-dall’UFAFP. Constatazione, comprovata da
+dall’UFAM. Constatazione, comprovata da
 relativa indicazione, sui certificati di cui
 all’articolo 8 della presente ordinanza, del
 principio attivo, della temperatura minima
@@ -6349,7 +6358,7 @@ destinati alla piantagione, ad
 eccezione di quelli delle varietà
 ufficialmente ammesse
 
-79
+83
 
 Esigenze particolari
 
@@ -6375,7 +6384,7 @@ della superficie esterna e di tuberi sezionati, in periodi appropriati e comunqu
 all’atto della chiusura delle confezioni o
 dei contenitori prima della commercializzazione, conformemente alle disposizioni
 in materia di chiusura dell’ordinanza del
-DFE del 7 dicembre 199879 sulle sementi
+DFE del 7 dicembre 199883 sulle sementi
 e i tuberi-seme, e che non è stato osservato nessun indizio di Meloidogyne chitwoodi Golden et al. (tutte le popolazioni) e
 di Meloidogyne fallax Karssen.
 Fermi restando i requisiti particolari applicabili
@@ -7035,7 +7044,7 @@ e GR
 
 Agricoltura
 
-Allegato 580
+Allegato 584
 (art. 5, 9, 17, 23, 24 e 40)
 
 Parte A
@@ -7083,7 +7092,7 @@ Codice NC
 ex 4401.30 00
 4403.10 00
 
-80
+84
 
 92
 
@@ -7457,7 +7466,7 @@ Mespilus L., Pyracantha Roem., Pyrus L. e Sorbus L.
 
 Protezione dei vegetali
 
-Allegato 681
+Allegato 685
 (art. 8)
 
 Certificato fitosanitario (modello)
@@ -7513,7 +7522,7 @@ dell’Organizzazione
 
 17 Informazioni supplementari
 
-81
+85
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 20 apr. 2004 (RU 2004 2201).
 
@@ -7523,7 +7532,7 @@ Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 20 apr. 2004 (RU 2004 220
 
 Agricoltura
 
-Allegato 782
+Allegato 786
 (art. 8)
 
 Certificato fitosanitario di riesportazione (modello)
@@ -7591,7 +7600,7 @@ dell’Organizzazione
 
 17 Informazioni supplementari
 
-82
+86
 
 100
 
@@ -7600,7 +7609,7 @@ Nuovo testo giusta n. I cpv. 2 dell’O del DFE del 20 apr. 2004 (RU 2004 2201).
 Protezione dei vegetali
 
 916.20
-Allegato 883
+Allegato 887
 (art. 10, 17, 21, 22 e 40)
 
 Passaporto delle piante
@@ -7628,7 +7637,7 @@ caso, il numero del produttore o dell’importatore originariamente registrato
 10. Per le merci provenienti da Paesi non membri della Comunità europea, il
 nome del Paese d’origine o del Paese di provenienza
 
-83
+87
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
@@ -7639,12 +7648,12 @@ Nuovo testo giusta il n. II cpv. 1 dell’O del 16 giu. 2003, in vigore dal 1° 
 
 Agricoltura
 
-Allegato 8a84
+Allegato 8a88
 (art. 5, 10, 14, 14a, 24a e 24b)
 
 Esigenze per il trattamento e la marchiatura dei materiali
 da imballaggio in legno non lavorato
-(secondo lo standard internazionale per le misure fitosanitarie n. 15 della FAO85)
+(secondo lo standard internazionale per le misure fitosanitarie n. 15 della FAO89)
 
 1
 
@@ -7691,8 +7700,8 @@ Deve essere apposta in maniera chiaramente visibile.
 
 Non deve contenere i colori rosso ed arancione.
 
-84
-85
+88
+89
 
 102
 
@@ -7796,17 +7805,17 @@ ciliegio
 Protezione dei vegetali
 
 916.20
-Allegato 1086
+Allegato 1090
 (art. 27–29)
 
 Specie di piante infestanti particolarmente pericolose
 1.
 
-86
+90
 
 Ambrosia artemisiifolia L.
 
-Introdotto dal n. II dell'O del 9 giu. 2006 (RU 2006 2531).
+Introdotto dal n. II dell’O del 9 giu. 2006 (RU 2006 2531).
 
 105
 

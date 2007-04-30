@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Verordnung vom 28. Februar 2001 über Pflanzenschutz (Pflanzenschutzverordnung, PSV)"
 short: "PSV"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20060701-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.20
 
 (Pflanzenschutzverordnung, PSV)
-vom 28. Februar 2001 (Stand am 27. Juni 2006)
+vom 28. Februar 2001 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 149 Absatz 2, 152, 153, 168, 177 und 180 Absatz 3 des
@@ -334,14 +334,12 @@ Kontrollergebnisse vorliegen.
 6 Soweit das BLW für den Vollzug dieser Verordnung zuständig ist, kann es Erleich-
 
 terungen festlegen:
+a.22 für im Reise- und Grenzzonenverkehr eingeführte Waren;
 
 20
 21
 22
-
-a
-
-für im Reisenden- und Grenzverkehr eingeführte Waren;
+23
 
 b.
 
@@ -350,12 +348,14 @@ für Waren aus Mitgliedstaaten der Europäischen Gemeinschaft; oder
 c.
 
 in besonderen Fällen für im Warenverkehr eingeführte Waren, für welche
-Zollreduktionen oder Zollfreiheit vorgesehen sind.22
+Zollreduktionen oder Zollfreiheit vorgesehen sind.23
 
 Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1435).
 Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1435).
+Fassung gemäss Anhang 4 Ziff. 55 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1435).
 
@@ -379,7 +379,7 @@ für die Forschung, Zucht, Vermehrung oder Diagnose bestimmt sind;
 
 b.
 
-in der Europäischen Gemeinschaft von den Einfuhrregelungen vorübergehend ausgenommen sind.23
+in der Europäischen Gemeinschaft von den Einfuhrregelungen vorübergehend ausgenommen sind.24
 
 2 Es kann die Bewilligung mit Auflagen versehen und an Bedingungen knüpfen.
 
@@ -388,7 +388,7 @@ eingeführte Ware unter Quarantäne gestellt wird.
 3 Bei der Einfuhr gentechnisch veränderter Organismen für den Umgang in der
 
 Umwelt wird die Ausnahmebewilligung durch die nach der Freisetzungsverordnung
-vom 25. August 199924 zuständige Behörde erteilt. Diese holt vorgängig die Zustimmung des nach Absatz 1 zuständigen Bundesamtes ein.
+vom 25. August 199925 zuständige Behörde erteilt. Diese holt vorgängig die Zustimmung des nach Absatz 1 zuständigen Bundesamtes ein.
 Art. 7
 
 Einfuhr von Schadorganismen
@@ -397,11 +397,11 @@ Einfuhr von Schadorganismen
 
 stabe a in allen ihren Formen und Stadien ist bewilligungspflichtig. Das zuständige
 Bundesamt erteilt die Bewilligung auf Gesuch hin.
-2 Finden die Bestimmungen der Freisetzungsverordnung vom 25. August 199925
+2 Finden die Bestimmungen der Freisetzungsverordnung vom 25. August 199926
 
 Anwendung, so erteilt das nach Absatz 1 zuständige Bundesamt die Einfuhrbewilligung auch für den Umgang in der Umwelt, wenn die Anforderungen der Freisetzungsverordnung vom 25. August 1999 ebenfalls erfüllt sind und das Bundesamt für
-Umwelt, Wald und Landschaft (BUWAL) zustimmt. Die Gesuchsunterlagen müssen
-in diesem Fall zusätzlich die Anforderungen nach Artikel 14 der Freisetzungsverordnung vom 25. August 1999 erfüllen.
+Umwelt (BAFU)27 zustimmt. Die Gesuchsunterlagen müssen in diesem Fall zusätzlich die Anforderungen nach Artikel 14 der Freisetzungsverordnung vom 25. August
+1999 erfüllen.
 3 Bei der Einfuhr gentechnisch veränderter Organismen für den Umgang in der
 
 Umwelt wird die Ausnahmebewilligung von der nach der Freisetzungsverordnung
@@ -414,70 +414,82 @@ Pflanzenschutzzeugnis für die Einfuhr
 1 Das Pflanzenschutzzeugnis muss die Angaben nach Anhang 6 enthalten und in
 
 deutscher, französischer, italienischer oder englischer Sprache abgefasst sein; bei
-Pflanzenschutzzeugnissen in einer andern Sprache kann das zuständige Bundesamt
-eine beglaubigte Übersetzung in eine dieser Sprachen verlangen.
 
-23
 24
 25
+26
+27
 
 6
 
 Fassung gemäss Ziff. I der V vom 16. Juni 2003 (AS 2003 1858).
 SR 814.911
 SR 814.911
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
 
 Pflanzenschutzverordnung
 
 916.20
 
+Pflanzenschutzzeugnissen in einer andern Sprache kann das zuständige Bundesamt
+eine beglaubigte Übersetzung in eine dieser Sprachen verlangen.
 2 Bei Ausnahmebewilligungen und besonderen phytosanitären Anforderungen nach
 
 Anhang 4, Teil A, Abschnitt I, und Teil B kann das zuständige Bundesamt verlangen, dass das Pflanzenschutzzeugnis mit einer zusätzlichen Erklärung versehen wird,
 die bestätigt, dass die Ware, ihre Verpackung sowie ihr Ursprungsort und dessen
 Umgebung frei von bestimmten besonders gefährlichen Schadorganismen sind.
-3 Wurden Waren, für die ein Pflanzenschutzzeugnis verlangt wird, in einem Dritt-
+3
 
-land verzollt, in Lose aufgeteilt, gelagert oder neu verpackt, so müssen sie bei der
-Einfuhr von einem Pflanzenschutzzeugnis für die Wiederausfuhr nach Anhang 7 und
-vom Pflanzenschutzzeugnis des Ursprungslandes oder einer beglaubigten Kopie
-davon begleitet sein.
-Art. 9
+Wurden Waren, für die ein Pflanzenschutzzeugnis verlangt wird, in einem Drittland nach der Zollgesetzgebung veranlagt, in Lose aufgeteilt, gelagert oder neu
+verpackt, so müssen sie bei der Einfuhr von einem Pflanzenschutzzeugnis für die
+Wiederausfuhr nach Anhang 7 und vom Pflanzenschutzzeugnis des Ursprungslandes
+oder einer beglaubigten Kopie davon begleitet sein.28
+
+Art. 929
 
 Anmeldung, Ort und Zeit der Einfuhr
 
-1 Die Zollmeldepflichtigen müssen Waren des Anhangs 5, Teil B dem zuständigen
+1 Die
 
-Bundesamt mindestens einen Werktag vor der Einfuhr anmelden. Diese Pflicht gilt
-auch für Waren aus Mitgliedstaaten der Europäischen Gemeinschaft.26
+anmeldepflichtigen Personen müssen Waren des Anhangs 5, Teil B dem
+zuständigen Bundesamt mindestens einen Werktag vor der Einfuhr anmelden. Diese
+Pflicht gilt auch für Waren aus Mitgliedstaaten der Europäischen Gemeinschaft.
+
 2 Das BLW veröffentlicht im Einvernehmen mit der Eidgenössischen Zollverwal-
 
-tung im Schweizerischen Handelsamtsblatt eine Liste der Zollämter und Desinfektionsstellen, die für die Pflanzenschutzkontrolle geöffnet sind, sowie die entsprechenden Öffnungszeiten.
+tung im Schweizerischen Handelsamtsblatt eine Liste der Zollstellen und Desinfektionsstellen, die für die Pflanzenschutzkontrolle geöffnet sind, sowie die entsprechenden Öffnungszeiten.
 3 Auf Gesuch hin kann das zuständige Bundesamt die Kontrolle auch am Wohnsitz
 
-des Empfängers durchführen, wenn dieser über eine Bewilligung im Sinne der Verordnung vom 13. Januar 199327 über das Zollverfahren für zugelassene Versender
-und Empfänger verfügt.
+des Empfängers durchführen, wenn dieser über eine Bewilligung im Sinne der
+Artikel 100–112 der Zollverordnung vom 1. November 200630 verfügt.
 4 Ist aufgrund der Zusammensetzung einer Sendung oder besonderer Eigenschaften
 
-der Ware die Durchführung der Kontrolle an der Grenze mit technischen Schwierigkeiten verbunden, so kann das zuständige Bundesamt die Kontrolle im Einvernehmen mit dem Zollamt am Bestimmungsort der Sendung oder an einem anderen
+der Ware die Durchführung der Kontrolle an der Grenze mit technischen Schwierigkeiten verbunden, so kann das zuständige Bundesamt die Kontrolle im Einvernehmen mit der Zollstelle am Bestimmungsort der Sendung oder an einem anderen
 geeigneten Ort vornehmen.
 Art. 10
 
 Durchführung der Kontrolle
 
-1 Das zuständige Bundesamt überprüft, ob:
+1 Das zuständige Bundesamt überprüft, ob die eingeführte Ware:
 
-a.28 die eingeführte Ware vom Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen Gemeinschaft, vom Pflanzenpass nach Anhang 8
-begleitet ist oder, soweit es sich um Verpackungsmaterialien aus unverarbeitetem Holz handelt, nach Anhang 8a gekennzeichnet ist;
+a.
 
-26
-27
 28
+29
+30
 
-Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1435).
-SR 631.242.04
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
+vom Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen
+Gemeinschaft, vom Pflanzenpass nach Anhang 8 begleitet ist oder, soweit es
+sich um Verpackungsmaterialien aus unverarbeitetem Holz handelt, nach
+Anhang 8a gekennzeichnet ist;
+
+Fassung gemäss Anhang 4 Ziff. 55 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 55 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+SR 631.01
 
 7
 
@@ -487,11 +499,11 @@ Landwirtschaft
 
 b.
 
-sie der Zolldeklaration und dem Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen Gemeinschaft, dem Pflanzenpass entspricht;
+der Zollanmeldung und dem Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen Gemeinschaft, dem Pflanzenpass entspricht;
 
 c.
 
-sie die Pflanzenschutzanforderungen nach Artikel 5 erfüllt.29
+die Pflanzenschutzanforderungen nach Artikel 5 erfüllt.31
 
 2 Soweit
 
@@ -533,9 +545,7 @@ dass besonders gefährliche Schadorganismen eingeschleppt werden, so kann das
 zuständige Bundesamt zu bestimmten Zeiten des Jahres auf die Desinfektion einzelner Sendungen verzichten und an deren Stelle die Einfuhr mit Auflagen verbinden.
 4 Besteht die Gefahr, dass mit der Einfuhr von Holz in Rinde besonders gefährliche
 
-Schadorganismen eingeschleppt werden, so kann das BUWAL auf Kosten des
-Importeurs die Entrindung und die Vernichtung der Rindenabfälle oder andere
-Massnahmen verlangen.
+Schadorganismen eingeschleppt werden, so kann das BAFU auf Kosten des Importeurs die Entrindung und die Vernichtung der Rindenabfälle oder andere Massnahmen verlangen.
 Art. 12
 
 Rückweisung, Vernichtung
@@ -543,28 +553,25 @@ Rückweisung, Vernichtung
 1 Sind die Voraussetzungen für die Einfuhr einer Warensendung nicht erfüllt, so
 
 wird sie zurückgewiesen.
+2 Fehlt das Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen
 
-29
+Gemeinschaft, der Pflanzenpass oder sind diese Dokumente in wesentlichen Punkten
+31
 
 8
 
-Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1435).
+Fassung gemäss Anhang 4 Ziff. 55 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 Pflanzenschutzverordnung
 
 916.20
 
-2 Fehlt das Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen
-
-Gemeinschaft, der Pflanzenpass oder sind diese Dokumente in wesentlichen Punkten
-unvollständig, offensichtlich unrichtig oder korrigiert, kann ein ordnungsgemässes
-Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen Gemeinschaft,
-ein Pflanzenpass abgewartet und hierauf dem Zollamt spätestens mit dem Abfertigungsantrag vorgelegt werden, sofern keine Ausbreitung besonders gefährlicher
-Schadorganismen zu befürchten ist. Bei leicht verderblichen Waren kann das
+unvollständig, offensichtlich unrichtig oder korrigiert, so kann ein ordnungsgemässes Pflanzenschutzzeugnis oder, für die Mitgliedstaaten der Europäischen Gemeinschaft, ein Pflanzenpass abgewartet und hierauf der Zollstelle spätestens mit dem
+Abfertigungsantrag vorgelegt werden, sofern keine Ausbreitung besonders gefährlicher Schadorganismen zu befürchten ist. Bei leicht verderblichen Waren kann das
 zuständige Bundesamt auf Gesuch des Importeurs die Einfuhr bewilligen, wenn auf
 Grund einer eingehenden Pflanzenschutzkontrolle die Ausbreitung besonders
-gefährlicher Schadorganismen ausgeschlossen ist.30
+gefährlicher Schadorganismen ausgeschlossen ist.32
 3 Waren, deren Einfuhr verboten ist, werden auf Kosten des Importeurs und unter
 
 Überwachung des zuständigen Bundesamtes vernichtet, wenn:
@@ -572,9 +579,7 @@ a.
 
 sie nicht gemäss Artikel 9 angemeldet wurden; oder
 
-b.
-
-nicht Gegenstand einer Zolldeklaration waren bzw. diese letztere falsche
+b.33 nicht Gegenstand einer Zollanmeldung waren bzw. diese letztere falsche
 Angaben enthält.
 
 2. Abschnitt: Aus- und Durchfuhr
@@ -611,10 +616,13 @@ Waren, für die ein Pflanzenschutzzeugnis ausgestellt wurde, die Voraussetzungen
 nach Artikel 13 erfüllen oder ob, soweit es sich um Verpackungsmaterialien aus
 unverarbeitetem Holz handelt, diese nach Anhang 8a gekennzeichnet sind. Der
 
-30
+32
+33
 
-Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1435).
+Fassung gemäss Anhang 4 Ziff. 55 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 55 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 9
 
@@ -622,12 +630,12 @@ Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
 
 Landwirtschaft
 
-Exporteur hat dem Bundesamt auf Verlangen das Zollamt und den Zeitpunkt der
-Ausfuhr im Voraus zu melden.31
+Exporteur hat dem Bundesamt auf Verlangen die Zollstelle und den Zeitpunkt der
+Ausfuhr im Voraus zu melden.34
 2 Wird festgestellt, dass die Ware dem Pflanzenschutzzeugnis nicht entspricht, wird
 
 das Pflanzenschutzzeugnis beschlagnahmt.
-Art.14a32
+Art.14a35
 
 Behandlung und Kennzeichnung von Verpackungsmaterialien aus
 unverarbeitetem Holz für die Ausfuhr
@@ -680,29 +688,29 @@ Teil A, und 2, Teil A, befallen sind.
 2 Waren nach Anhang 5, Teil A, Abschnitt II, dürfen in einem Schutzgebiet in
 
 Verkehr gebracht werden, wenn sie:
+a.
 
-31
-32
+34
+35
 
 10
 
-a.
-
 von einem Pflanzenpass mit dem Vermerk «ZP» entsprechend Anhang 8
 begleitet sind;
+
+Fassung gemäss Anhang 4 Ziff. 55 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
+
+Pflanzenschutzverordnung
+
+916.20
 
 b.
 
 die im Anhang 4, Teile A und B, aufgeführten Anforderungen erfüllen;
 
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
-
-Pflanzenschutzverordnung
-
 c.
-
-916.20
 
 nicht durch besonders gefährliche Schadorganismen nach den Anhängen 1,
 Teile A und B, sowie 2, Teile A und B, befallen sind.
@@ -739,7 +747,7 @@ Absatz 4 Buchstabe a.
 3 Beim
 
 Inverkehrbringen von gentechnisch veränderten Organismen für den
-Umgang in der Umwelt wird die Ausnahmebewilligung durch die nach der Freisetzungsverordnung vom 25. August 199933 zuständige Behörde erteilt. Diese holt
+Umgang in der Umwelt wird die Ausnahmebewilligung durch die nach der Freisetzungsverordnung vom 25. August 199936 zuständige Behörde erteilt. Diese holt
 vorgängig die Zustimmung des nach Absatz 1 zuständigen Bundesamtes ein.
 Art. 19
 
@@ -749,7 +757,7 @@ für das Inverkehrbringen
 Sind die Voraussetzungen für das Inverkehrbringen einer Ware nicht erfüllt, so
 ordnet das zuständige Bundesamt zu Lasten des oder der Inverkehrbringenden folgende Massnahmen an:
 
-33
+36
 
 a.
 
@@ -769,17 +777,18 @@ d.
 Verbringung der Ware unter offizieller Kontrolle an Orte mit industrieller
 Verarbeitung; oder
 
-e.
-
-Vernichtung der Ware unter amtlicher Kontrolle.
 SR 814.911
 
 11
 
 916.20
-Art. 20
+e.
 
 Landwirtschaft
+
+Vernichtung der Ware unter amtlicher Kontrolle.
+
+Art. 20
 
 Pflanzenpass für in der Schweiz produzierte Waren
 
@@ -789,10 +798,10 @@ a.
 
 die Produktionsparzellen vorgängig von einem zugelassenen Betrieb als solche angemeldet wurden;
 
-b.34 die Kulturen beziehungsweise die daraus gewonnenen Waren nicht von
+b.37 die Kulturen beziehungsweise die daraus gewonnenen Waren nicht von
 besonders gefährlichen Schadorganismen nach Anhang 1, Teil A befallen
 sind;
-c.35 die Kulturen beziehungsweise die daraus gewonnenen Waren nicht von
+c.38 die Kulturen beziehungsweise die daraus gewonnenen Waren nicht von
 besonders gefährlichen Schadorganismen nach Anhang 2, Teil A befallen
 sind;
 d.
@@ -833,19 +842,9 @@ sicherzustellen, dass eine Ausbreitung besonders gefährlicher Schadorganismen a
 
 zuständige Bundesamt kann technische Bestimmungen für die nach den
 Absätzen 1–3 vorgesehenen Kontrollen erlassen.
-Art. 21
 
-Pflanzenpass für Waren aus Nichtmitgliedstaaten
-der Europäischen Gemeinschaft36
-
-1 Ein Pflanzenpass für aus Nichtmitgliedstaaten der Europäischen Gemeinschaft
-eingeführte Waren wird ausgestellt, wenn anlässlich der Kontrolle nach Artikel 10
-festgestellt wird, dass die Importanforderungen erfüllt sind.37
-
-34
-35
-36
 37
+38
 
 12
 
@@ -853,15 +852,19 @@ Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1435).
 Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1435).
-Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1435).
-Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1435).
 
 Pflanzenschutzverordnung
 
+Art. 21
+
 916.20
 
+Pflanzenpass für Waren aus Nichtmitgliedstaaten
+der Europäischen Gemeinschaft39
+
+1 Ein Pflanzenpass für aus Nichtmitgliedstaaten der Europäischen Gemeinschaft
+eingeführte Waren wird ausgestellt, wenn anlässlich der Kontrolle nach Artikel 10
+festgestellt wird, dass die Importanforderungen erfüllt sind.40
 2 Wenn die Waren für das Inverkehrbringen in ein Schutzgebiet bestimmt sind, wird
 
 der spezielle Pflanzenpass für Schutzgebiete nur ausgestellt, sofern die Anforderungen nach Artikel 17 Absatz 2 erfüllt sind.
@@ -880,7 +883,7 @@ Anhängen 1 und 2 besteht.
 
 4. Kapitel: Zulassung und Pflichten der Betriebe
 1. Abschnitt: Zulassung für Produktion, Einfuhr und
-Inverkehrbringen38
+Inverkehrbringen41
 Art. 23
 
 Zulassung
@@ -900,10 +903,24 @@ Absatz 1 anmelden.
 
 a.
 
+39
+40
+41
+
 Betriebe, deren Gesamtproduktion für den Verkauf auf dem Lokalmarkt an
 Endverbraucher bestimmt ist, die nicht gewerblich in der Pflanzenproduktion tätig sind;
+Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
+(AS 2004 1435).
+Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. April 2004
+(AS 2004 1435).
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
 
+13
+
+916.20
 b.
+
+Landwirtschaft
 
 Produzenten, die Waren zum Eigenverbrauch produzieren und diese im
 eigenen Betrieb verwenden.
@@ -912,17 +929,6 @@ eigenen Betrieb verwenden.
 
 kann das zuständige Bundesamt die Zulassungspflicht für einen Betrieb nach
 Absatz 4 anordnen.
-
-38
-
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
-
-13
-
-916.20
-
-Landwirtschaft
-
 Art. 24
 
 Pflichten
@@ -961,7 +967,7 @@ zu melden, insbesondere die neuen Waren, die sie einzuführen, zu produzieren od
 
 Absatz 1 Buchstabe b erwähnten Aufzeichnungspflicht.
 
-2. Abschnitt:39
+2. Abschnitt:42
 Zulassung für die Behandlung und Kennzeichnung
 von Verpackungsmaterialien aus unverarbeitetem Holz
 Art. 24a
@@ -977,26 +983,26 @@ Verpackungsmaterialien aus unverarbeitetem Holz gemäss den Anforderungen nach
 Anhang 8a verfügen.
 3 Das zuständige Bundesamt teilt den Betrieben eine Zulassungsnummer zu.
 
+42
+
+14
+
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
+
+Pflanzenschutzverordnung
+
 Art. 24b
+
+916.20
 
 Pflichten
 
 Die Betriebe müssen:
 a.
 
-39
-
-14
-
 bei der Herstellung von Verpackungsmaterialien aus unverarbeitetem Holz
 zugekaufte Ware nach den Anforderungen gemäss Anhang 8a behandeln
 oder von einem nach Artikel 24a zugelassenen Betrieb beziehen;
-
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
-
-Pflanzenschutzverordnung
-
-916.20
 
 b.
 
@@ -1018,10 +1024,10 @@ e.
 eine Person bezeichnen, die für die Einhaltung der Anforderungen nach
 Anhang 8a verantwortlich ist.
 
-3. Abschnitt: Widerruf und Auflagen40
+3. Abschnitt: Widerruf und Auflagen43
 Art. 25
 
-...41
+...44
 
 Das zuständige Bundesamt widerruft die Zulassung oder knüpft ihre Beibehaltung
 an Bedingungen, wenn:
@@ -1048,14 +1054,9 @@ verboten.
 
 nach den Anhängen 1, Teil B, und 2, Teil B, in allen ihren Formen und Stadien ist in
 den Schutzgebieten verboten.
-3 Das Halten, Vermehren oder Verbreiten von Pflanzen oder Pflanzenteilen, die von
 
-Organismen nach Absatz 1 befallen sind, ist verboten. In den Schutzgebieten gilt
-diese Bestimmung sinngemäss für Pflanzen, die von Organismen nach Absatz 2
-befallen sind.
-
-40
-41
+43
+44
 
 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
 Aufgehoben durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
@@ -1066,6 +1067,11 @@ Aufgehoben durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
 
 Landwirtschaft
 
+3 Das Halten, Vermehren oder Verbreiten von Pflanzen oder Pflanzenteilen, die von
+
+Organismen nach Absatz 1 befallen sind, ist verboten. In den Schutzgebieten gilt
+diese Bestimmung sinngemäss für Pflanzen, die von Organismen nach Absatz 2
+befallen sind.
 4 Das zuständige Departement kann den Anbau und das Inverkehrbringen von Pflan-
 
 zen und Pflanzenteilen verbieten, die gegenüber einem besonders gefährlichen
@@ -1075,7 +1081,7 @@ Schadorganismus stark anfällig sind oder dessen Verbreitung offensichtlich beg�
 men bewilligen.
 Art. 27
 
-Handlungs- und Meldepflicht42
+Handlungs- und Meldepflicht45
 
 1 Wer Waren produziert, importiert, in Verkehr bringt oder anbaut, die von beson-
 
@@ -1088,7 +1094,7 @@ bestimmten Organismus in den Kulturen aufheben.
 3 Die
 
 Handlungs- und Meldepflicht nach Absatz 1 gilt ebenfalls für besonders
-gefährliche Unkräuter nach Anhang 10.43
+gefährliche Unkräuter nach Anhang 10.46
 
 Art. 28
 
@@ -1101,26 +1107,18 @@ Bundesamts, welchem sie ihre Beobachtungen bekannt geben.
 2 Absatz
 
 1 gilt sinngemäss für die Überwachung von besonders gefährlichen
-Unkräutern nach Anhang 10.44
+Unkräutern nach Anhang 10.47
 
 3 Das
 
 zuständige Bundesamt kann mit den Kantonen Überwachungskampagnen
 organisieren, um die Pflanzenschutzlage bezüglich bestimmter besonders gefährlicher oder potenziell besonders gefährlicher Schadorganismen oder Unkräuter
-abzuklären.45
-Art. 29
+abzuklären.48
 
-Bekämpfungsmassnahmen
-
-1 Werden besonders gefährliche Schadorganismen nach den Anhängen 1, Teil A und
-
-2, Teil A im Inland festgestellt, einschliesslich in den Produktionsparzellen von
-Waren, die den Bestimmungen über den Pflanzenpass unterliegen, hat der zuständige kantonale Dienst gemäss Anweisungen des zuständigen Bundesamts geeignete
-Massnahmen zur Tilgung der Einzelherde zu ergreifen. Falls eine Tilgung nicht
-42
-43
-44
 45
+46
+47
+48
 
 16
 
@@ -1131,8 +1129,17 @@ Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2531).
 
 Pflanzenschutzverordnung
 
+Art. 29
+
 916.20
 
+Bekämpfungsmassnahmen
+
+1 Werden besonders gefährliche Schadorganismen nach den Anhängen 1, Teil A und
+
+2, Teil A im Inland festgestellt, einschliesslich in den Produktionsparzellen von
+Waren, die den Bestimmungen über den Pflanzenpass unterliegen, hat der zuständige kantonale Dienst gemäss Anweisungen des zuständigen Bundesamts geeignete
+Massnahmen zur Tilgung der Einzelherde zu ergreifen. Falls eine Tilgung nicht
 möglich ist, sind Vorkehrungen zur Verhinderung einer weiteren Ausbreitung zu
 treffen. Die Bestimmungen von Artikel 19 bleiben vorbehalten.
 2 Die Massnahmen nach Absatz 1 werden in Schutzgebieten getroffen, wenn beson-
@@ -1189,7 +1196,18 @@ Durchführung der Massnahmen zur Bekämpfung besonders gefährlicher Schadorgani
 
 6 Die Absätze 1–5 gelten sinngemäss für die Bekämpfung von besonders gefähr-
 
-lichen Unkräutern nach Anhang 10.46
+lichen Unkräutern nach Anhang 10.49
+
+49
+
+Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2531).
+
+17
+
+916.20
+
+Landwirtschaft
+
 Art. 30
 
 Ausscheidung von Befallszonen
@@ -1202,17 +1220,7 @@ oder Anhang 2 Befallszonen ausscheiden.
 
 sind im Schweizerischen Handelsamtsblatt oder auf eine andere
 geeignete Weise zu veröffentlichen.
-
-46
-
-Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2531).
-
-17
-
-916.20
 Art. 31
-
-Landwirtschaft
 
 Beschlagnahme
 
@@ -1265,6 +1273,8 @@ b.
 
 die Bekämpfung dieses Organismus als obligatorisch erklären;
 
+Pflanzenschutzverordnung
+
 c.
 
 die Vernichtung der Befallsherde anordnen;
@@ -1276,8 +1286,6 @@ den Anbau der Wirtspflanzen verbieten;
 e.
 
 die Rodung der Wirtspflanzen anordnen.
-
-Pflanzenschutzverordnung
 
 916.20
 
@@ -1293,13 +1301,13 @@ Besondere Bestimmungen für die Landwirtschaft
 und den produzierenden Gartenbau
 Art. 36
 
-Abfindungen für Schäden durch Massnahmen des Bundes47
+Abfindungen für Schäden durch Massnahmen des Bundes50
 
 1 Für Schäden, die sich aus den vom BLW auf Grund dieser Verordnung getroffenen
 
 Massnahmen ergeben, wird nur in besonderen Härtefällen eine Entschädigung
 geleistet. Keine Entschädigung wird gewährt, wenn sich der Gesuchsteller nicht an
-die Bestimmungen dieser Verordnung gehalten hat. Die Vorschriften des Verantwortlichkeitsgesetzes vom 14. März 195848 bleiben vorbehalten.49
+die Bestimmungen dieser Verordnung gehalten hat. Die Vorschriften des Verantwortlichkeitsgesetzes vom 14. März 195851 bleiben vorbehalten.52
 2 Begehren um Entschädigung sind sofort nach Feststellung der Schädigung, spä-
 
 testens aber ein Jahr nach der Durchführung der schädigenden Massnahmen, dem
@@ -1315,19 +1323,9 @@ keine direkten Beiträge an ihre Kosten aus.
 2 Als anerkannte Kosten gelten die nachstehenden Aufwendungen für Massnahmen,
 
 die sich auf die Artikel 28 und 29 stützen, inklusive gegen Organismen nach Artikel 41 Absatz 6:
-
-47
-48
-49
-
-a.
-
-Besoldungen, Taggelder, Honorare und Reisekosten der Hilfskräfte, welche
-die Kantone für Bekämpfungsmassnahmen anstellen;
-
-b.
-
-weitere Kosten der Durchführung von Vorbeuge- und Bekämpfungsmassnahmen;
+50
+51
+52
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4925).
@@ -1341,12 +1339,21 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaft
 
-c.50 Abfindungen an Eigentümer von Gegenständen, die auf Grund angeordneter
+a.
+
+Besoldungen, Taggelder, Honorare und Reisekosten der Hilfskräfte, welche
+die Kantone für Bekämpfungsmassnahmen anstellen;
+
+b.
+
+weitere Kosten der Durchführung von Vorbeuge- und Bekämpfungsmassnahmen;
+
+c.53 Abfindungen an Eigentümer von Gegenständen, die auf Grund angeordneter
 Bekämpfungsmassnahmen nach Artikel 29 Absätze 3 und 6 in ihrem Wert
 verringert oder vernichtet werden.
 3 Die Entschädigungsansätze für Hilfskräfte sind in der landwirtschaftlichen Vergü-
 
-tungsverordnung vom 6. Dezember 199451 festgelegt.
+tungsverordnung vom 6. Dezember 199454 festgelegt.
 4 Das
 
 Eidgenössische Volkswirtschaftsdepartement (EVD) kann die Ansätze der
@@ -1395,26 +1402,24 @@ der schädigenden Massnahmen eingereicht werden.
 6 Der Bund vergütet 75 Prozent der anerkannten Kosten beim erstmaligen Auftreten
 
 von besonders gefährlichen Schadorganismen, wenn die Verbreitungsgefahr besonders hoch, die Tilgung in den betreffenden Situationen aber noch aussichtsreich ist.
-Art. 3852
 
-50
-51
-52
+53
+54
 
 20
 
 Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2531).
 SR 916.013
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4925).
 
 Pflanzenschutzverordnung
 
 916.20
 
+Art. 3855
+
 3. Abschnitt: Besondere Bestimmung für den Wald
 Art. 39
-Die Förderung forstlicher Pflanzenschutzmassnahmen richtet sich nach den Artikeln 44 und 45 der Waldverordnung vom 30. November 199253.
+Die Förderung forstlicher Pflanzenschutzmassnahmen richtet sich nach den Artikeln 44 und 45 der Waldverordnung vom 30. November 199256.
 
 7. Kapitel: Organisation und Vollzug
 Art. 40
@@ -1430,7 +1435,7 @@ tion (UVEK) ist für die Bereiche Waldbäume und -sträucher inner- und ausserha
 des Waldareals sowie gefährdete, wild lebende Pflanzen zuständig.
 3 Das EVD und das UVEK passen je nach Zuständigkeit gemäss den Absätzen 1 und
 
-2 die Anhänge 1–8a an, um:54
+2 die Anhänge 1–8a an, um:57
 a.
 
 zu verhindern, dass ein neuer Schadorganismus, der für Pflanzen in der
@@ -1450,7 +1455,7 @@ der Entwicklung der Pflanzenschutzlage in der Schweiz Rechnung zu tragen.
 
 4 Sind für die nach Absatz 3 notwendigen Anpassungen sowohl das EVD als auch
 
-das UVEK zuständig, so passt das EVD mit Zustimmung des UVEK die Anhänge 1–8a an.55
+das UVEK zuständig, so passt das EVD mit Zustimmung des UVEK die Anhänge 1–8a an.58
 5 Das EVD und das UVEK koordinieren ihre Bestrebungen für den Vollzug dieser
 
 Verordnung.
@@ -1461,16 +1466,14 @@ Zuständigkeit der Bundesämter
 1 Das BLW ist für den Vollzug dieser Verordnung und der gestützt darauf erlassenen
 
 Vorschriften in den Bereichen landwirtschaftliche Kulturpflanzen und produzierender Gartenbau zuständig.
-2 Das BUWAL ist für den Vollzug dieser Verordnung und der gestützt darauf erlas-
 
-senen Vorschriften für Waldbäume und -sträucher inner- und ausserhalb des Waldareals sowie gefährdete, wild lebende Pflanzen zuständig.
-3 Sind im Vollzug die Zuständigkeitsbereiche nach den Absätzen 1 und 2 betroffen,
-
-so entscheidet das BLW mit Zustimmung des BUWAL.
-53
-54
 55
+56
+57
+58
 
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4925).
 SR 921.01
 Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
 Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
@@ -1481,18 +1484,24 @@ Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
 
 Landwirtschaft
 
+2 Das BAFU ist für den Vollzug dieser Verordnung und der gestützt darauf erlas-
+
+senen Vorschriften für Waldbäume und -sträucher inner- und ausserhalb des Waldareals sowie gefährdete, wild lebende Pflanzen zuständig.
+3 Sind im Vollzug die Zuständigkeitsbereiche nach den Absätzen 1 und 2 betroffen,
+
+so entscheidet das BLW mit Zustimmung des BAFU.
 4 Das BLW gewährleistet die Koordination und die Kontakte im Pflanzenschutz-
 
 bereich auf internationaler Ebene.
-5 Das BLW und das BUWAL arbeiten zusammen, um eine einheitliche und kohä-
+5 Das BLW und das BAFU arbeiten zusammen, um eine einheitliche und kohärente
 
-rente Umsetzung der vorliegenden Verordnung zu gewährleisten.
+Umsetzung der vorliegenden Verordnung zu gewährleisten.
 6 Falls neue, besonders gefährliche Schadorganismen auftauchen, die nicht in den
 
 Anhängen 1 oder 2 aufgeführt sind, oder falls sich wegen eines besonders gefährlichen Schadorganismus die phytosanitäre Situation in einem Land verschlechtert
 und die Einfuhr bestimmter Waren aus diesem Land für einen Teil oder die ganze
 Schweiz ein phytosanitäres Risiko birgt, kann das zuständige Bundesamt vorsorgliche Massnahmen nach den Artikeln 4, 5, 16, 17, 26, 27, 28, 29, 31 und 32 anordnen. Der Antrag zur Anpassung der betroffenen Anhänge muss sobald als möglich
-dem zuständigen Departement unterbreitet werden.56
+dem zuständigen Departement unterbreitet werden.59
 Art. 42
 
 Aufgaben der Bundesämter
@@ -1535,15 +1544,8 @@ der im Rahmen dieser Verordnung beauftragten Stellen aus.
 2 Wenn ein Betrieb gleichzeitig landwirtschaftliche Pflanzen und Zier- bzw. Wald-
 
 pflanzen produziert, sollen die Bundesämter Doppelkontrollen vermeiden.
-Art. 43
 
-Eidgenössischer Pflanzenschutzdienst
-
-1 Das BLW und das BUWAL bezeichnen gemeinsam den Eidgenössischen Pflan-
-
-zenschutzdienst. Sie legen fest:
-
-56
+59
 
 22
 
@@ -1551,6 +1553,15 @@ Fassung gemäss Ziff. I der V vom 16. Juni 2003 (AS 2003 1858).
 
 Pflanzenschutzverordnung
 
+Art. 43
+
+916.20
+
+Eidgenössischer Pflanzenschutzdienst
+
+1 Das BLW und das BAFU bezeichnen gemeinsam den Eidgenössischen Pflanzen-
+
+schutzdienst. Sie legen fest:
 a.
 
 seine Geschäftsordnung;
@@ -1559,12 +1570,10 @@ b.
 
 die Aufgaben, die sie diesem Dienst übertragen.
 
-916.20
-
 2 Der
 
 Eidgenössische Pflanzenschutzdienst setzt sich aus Mitarbeiterinnen und
-Mitarbeitern des BLW und des BUWAL zusammen.
+Mitarbeitern des BLW und des BAFU zusammen.
 Art. 44
 
 Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft
@@ -1614,10 +1623,6 @@ Erhebungen und Kontrollmassnahmen
 
 schutzmassnahmen betrauten Organe befugt, Erhebungen und Kontrollmassnahmen
 anzuordnen, die für den Vollzug dieser Verordnung notwendig sind.
-2 Zu diesem Zwecke sind die genannten Organe oder ihre Beauftragten ermächtigt,
-die erforderlichen Auskünfte einzuholen. Es ist ihnen Zutritt zu den Kulturen,
-Betrieben, Grundstücken, Geschäfts- und Lagerräumen und nötigenfalls Einsicht in
-Bücher und Korrespondenzen zu gewähren.
 
 23
 
@@ -1625,6 +1630,10 @@ Bücher und Korrespondenzen zu gewähren.
 
 Landwirtschaft
 
+2 Zu diesem Zwecke sind die genannten Organe oder ihre Beauftragten ermächtigt,
+die erforderlichen Auskünfte einzuholen. Es ist ihnen Zutritt zu den Kulturen,
+Betrieben, Grundstücken, Geschäfts- und Lagerräumen und nötigenfalls Einsicht in
+Bücher und Korrespondenzen zu gewähren.
 3 Die genannten Organe oder ihre Beauftragten sind auch berechtigt zu prüfen, ob
 
 die Massnahmen und Anordnungen über den Pflanzenschutz eingehalten sind bei
@@ -1650,7 +1659,7 @@ a.
 Eidgenössische Zollverwaltung: Kontrollen bei der Einfuhr nach Artikel 10
 Absatz 1;
 
-b.57 unabhängige Kontrollorganisationen nach Artikel 180 des Landwirtschaftsgesetzes bzw. Artikel 32 des Waldgesetzes: Kontrollen der Produktionsparzellen und Ausstellen von Pflanzenpässen nach Artikel 20 und Kontrollen
+b.60 unabhängige Kontrollorganisationen nach Artikel 180 des Landwirtschaftsgesetzes bzw. Artikel 32 des Waldgesetzes: Kontrollen der Produktionsparzellen und Ausstellen von Pflanzenpässen nach Artikel 20 und Kontrollen
 der Betriebe nach Artikel 24a;
 c.
 
@@ -1674,10 +1683,10 @@ Gebühren
 1 Das
 
 zuständige Bundesamt erhebt eine Gebühr von 90 bis 150 Franken pro
-Arbeitsstunde, wenn:58
+Arbeitsstunde, wenn:61
 
-57
-58
+60
+61
 
 24
 
@@ -1692,6 +1701,12 @@ die Ware gemäss Artikel 10 Absatz 3 einer eingehenden Kontrolle unterzogen wird
 c.
 
 das zuständige Bundesamt ausserordentliche Massnahmen, wie Quarantänemassnahmen nach den Artikeln 5 Absatz 4 und 10 Absatz 5 anordnet;
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
+
+Pflanzenschutzverordnung
+
+916.20
 
 d.
 
@@ -1701,19 +1716,12 @@ e.
 
 für die Ausstellung des Austauschpasses nach Artikel 22;
 
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1443).
-
-Pflanzenschutzverordnung
-
 f.
-
-916.20
 
 für eingehende Kontrollen nach Artikel 20 Absätze 2 und 3, wenn ein
 Befallsverdacht besteht.
 
-g.59 die Anforderungen an die Zulassung der Betriebe nach Artikel 24a kontrolliert werden.
+g.62 die Anforderungen an die Zulassung der Betriebe nach Artikel 24a kontrolliert werden.
 2 Wenn eine Untersuchung nach Artikel 10 Absatz 3 angeordnet wird, gehen die
 
 gesamten Kosten zu Lasten des Importeurs.
@@ -1722,9 +1730,9 @@ gesamten Kosten zu Lasten des Importeurs.
 Gebühr von 20 Franken sowie eine Gebühr von 50 Rappen pro Kilometer für die
 Transportkosten erhoben. Wenn die Arbeitsdauer mehr als eine Stunde beträgt,
 berechnet sich die Gebühr nach Absatz 1.
-4 Für die im Rahmen der Einfuhr durchgeführte Tätigkeit kann das Zollamt die in
+4 Für die im Rahmen der Einfuhr durchgeführte Tätigkeit kann die Zollstelle die in
 
-Absatz 1 erwähnten Gebühren erheben.
+Absatz 1 erwähnten Gebühren erheben.63
 5 Eine Gebühr von 20 Franken wird unter Vorbehalt der Bestimmungen einer zusätz-
 
 lichen Kontrolle für die Erteilung der Einfuhrbewilligung nach Artikel 5 erhoben.
@@ -1732,17 +1740,38 @@ lichen Kontrolle für die Erteilung der Einfuhrbewilligung nach Artikel 5 erhobe
 
 a.
 
-die Verordnung vom 18. Oktober 200060 über Gebühren des Bundesamtes
+die Verordnung vom 18. Oktober 200064 über Gebühren des Bundesamtes
 für Landwirtschaft in den Vollzugsbereichen des BLW (Art. 41 Abs. 1);
 
 b.
 
-die Gebührenverordnung BUWAL vom 3. Juni 200561 in den Vollzugsbereichen des BUWAL (Art. 41 Abs. 2).62
+die Gebührenverordnung BAFU vom 3. Juni 200565 in den Vollzugsbereichen des BAFU (Art. 41 Abs. 2).66
 
 8. Kapitel: Einspracheverfahren
 Art. 49
 Gegen Verfügungen, die gestützt auf Artikel 41 Absätze 1 und 3 erlassen werden,
 kann innert zehn Tagen beim BLW Einsprache erhoben werden.
+
+62
+63
+64
+65
+66
+
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
+Fassung gemäss Anhang 4 Ziff. 55 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+[AS 2000 2698, 2001 1191 Art. 51 Ziff. 5, 2003 152 Ziff. II 5319, 2005 3035 Art. 69
+Ziff. 1. AS 2006 2689 Art. 6]. Siehe heute die V vom 16. Juni 2006 (SR 910.11).
+SR 814.014
+Fassung gemäss Art. 8 Ziff. 2 der Gebührenverordnung BAFU vom 3. Juni 2005, in Kraft
+seit 1. Aug. 2005 (SR 814.014).
+
+25
+
+916.20
+
+Landwirtschaft
 
 9. Kapitel: Schlussbestimmungen
 Art. 50
@@ -1751,83 +1780,61 @@ Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 1.
-59
-60
-61
-62
-63
 
-die Verordnung vom 5. März 196263 über Pflanzenschutz;
-
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1443).
-SR 910.11
-SR 814.014
-Fassung gemäss Art. 8 Ziff. 2 der Gebührenverordnung BUWAL vom 3. Juni 2005, in
-Kraft seit 1. Aug. 2005 (SR 814.014).
-[AS 1962 205 760, 1968 1485 Ziff. II Abs. 2 Ziff. 9, 1972 2868, 1974 1227, 1977 931,
-1979 750, 1982 1508, 1984 298, 1985 670 Ziff. I 9,1986 1420, 1989 86 300, 1990 770,
-1993 104 Art. 43 Ziff. 1, 1995 2006 4932 Art. 3 Ziff. 16 5627, 1997 1219,
-1999 303 Ziff. I 15, 2000 312 Ziff. I Art. 24]
-
-25
-
-916.20
-
-Landwirtschaft
+die Verordnung vom 5. März 196267 über Pflanzenschutz;
 
 2.
 
-die Verordnung des EVD vom 25. Januar 198264 über die Meldung von
+die Verordnung des EVD vom 25. Januar 198268 über die Meldung von
 gemeingefährlichen Schädlingen und Krankheiten;
 
 3.
 
-der Bundesratsbeschluss vom 5. März 196265 über die Bekämpfung des Kartoffelkrebses und des Kartoffelnematoden;
+der Bundesratsbeschluss vom 5. März 196269 über die Bekämpfung des Kartoffelkrebses und des Kartoffelnematoden;
 
 4.
 
-die Verordnung vom 28. April 198266 über die Bekämpfung der San-JoséSchildlaus, des Feuerbrandes und der gemeingefährlichen Obstvirosen;
+die Verordnung vom 28. April 198270 über die Bekämpfung der San-JoséSchildlaus, des Feuerbrandes und der gemeingefährlichen Obstvirosen;
 
 5.
 
-die Verordnung des EVD vom 17. Juni 198767 über die Festsetzung eines
+die Verordnung des EVD vom 17. Juni 198771 über die Festsetzung eines
 Schwellenwertes und eines Stichprobeverfahrens, die bei der Kontrolle
 importierter Früchtepartien in Bezug auf einen allfälligen Befall mit SanJosé-Schildlaus angewendet werden.
 
 6.
 
-die Verordnung vom 30. November 199268 über den forstlichen Pflanzenschutz im Zusammenhang mit dem grenzüberschreitenden Warenverkehr;
+die Verordnung vom 30. November 199272 über den forstlichen Pflanzenschutz im Zusammenhang mit dem grenzüberschreitenden Warenverkehr;
 
 Art. 51
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Artenschutzverordnung vom 19. August 198169
+1. Artenschutzverordnung vom 19. August 198173
 Art. 2 Abs. 1
 ...
-2. Freisetzungsverordnung vom 25. August 199970
+2. Freisetzungsverordnung vom 25. August 199974
 Art. 2 Abs. 5
 ...
 Art. 13 Abs. 2 Bst. c, i sowie j
 ...
-Art. 28 Abs. 1 Bst. c und i
-...
-3. Waldverordnung vom 30. November 199271
-Art. 22 Abs. 2bis
-...
-
-64
-65
-66
 67
+
 68
 69
 70
 71
+72
+73
+74
 
 26
 
+[AS 1962 205 760, 1968 1485 Ziff. II Abs. 2 Ziff. 9, 1972 2868, 1974 1227, 1977 931,
+1979 750, 1982 1508, 1984 298, 1985 670 Ziff. I 9,1986 1420, 1989 86 300, 1990 770,
+1993 104 Art. 43 Ziff. 1, 1995 2006 4932 Art. 3 Ziff. 16 5627, 1997 1219,
+1999 303 Ziff. I 15, 2000 312 Ziff. I Art. 24]
 [AS 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407 Ziff. I 3]
 [AS 1962 235, 1968 1485 Ziff. II Abs. 2 Ziff. 11, 1972 2919 Ziff. II, 1999 303 Ziff. I 16]
 [AS 1982 707, 1991 1066, 1995 5630, 1996 1036, 1997 1223, 1999 303 Ziff. I 17]
@@ -1835,20 +1842,24 @@ Art. 22 Abs. 2bis
 [AS 1993 104, 1995 4932 Art. 3 Ziff. 19, 2000 703 Ziff. II 18]
 SR 453. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 814.911. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 921.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Pflanzenschutzverordnung
 
 916.20
 
+Art. 28 Abs. 1 Bst. c und i
+...
+3. Waldverordnung vom 30. November 199275
+Art. 22 Abs. 2bis
+...
 Art. 30 Abs. 4
 ...
-4. Landwirtschaftliche Vergütungsverordnung vom 6. Dezember 199472
+4. Landwirtschaftliche Vergütungsverordnung vom 6. Dezember 199476
 Art. 1 Bst. d
 ...
 Art. 13 Abs. 1bis
 ...
-5. Verordnung vom 18. Oktober 200073 über Gebühren des Bundesamtes
+5. Verordnung vom 18. Oktober 200077 über Gebühren des Bundesamtes
 für Landwirtschaft
 Art. 2 Abs. 2bis
 ...
@@ -1867,33 +1878,43 @@ einreichen.
 
 die nach Artikel 17 Absatz 2 einen Pflanzenpass benötigen und in einem Schutzgebiet in Verkehr gebracht werden sollen, dürfen bis zum 15. September 2001 ohne
 Pass in Verkehr gebracht werden. Die Betriebe, die solche Waren in Verkehr bringen, müssen ihr Zulassungsgesuch bis zum 15. Juli 2001 einreichen.
+
+75
+76
+77
+
+SR 921.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 916.013. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 910.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+27
+
+916.20
 Art. 53
+
+Landwirtschaft
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2001 in Kraft.
 
-Schlussbestimmung zur Änderung vom 20. April 200474
+Schlussbestimmung zur Änderung vom 20. April 200478
 Pflanzen nach Punkt 21 Teil B des Anhangs 4, die auf Feldern erzeugt und erhalten
 wurden, die sich in nach altem Recht amtlich ausgewiesenen Sicherheitszonen
 befinden, können in die in Punkt 21 Teil B dieses Anhangs definierten Schutzgebiete
 bis 1. April 2005 eingeführt und in Verkehr gebracht werden.
 
-72
-73
-74
+78
 
-SR 916.013. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 910.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+28
+
 AS 2004 2201
-
-27
 
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
-Anhang 175
+Anhang 179
 (Art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 und 46)
 
 Teil A
@@ -1973,15 +1994,15 @@ Diabrotica undecimpunctata howardi Barber
 
 Diabrotica undecimpunctata undecimpunctata Mannerheim
 
-75
-
-28
+79
 
 Bereinigt durch Ziff. II der V vom 16. Juni 2003 (AS 2003 1858).
 
-Pflanzenschutzverordnung
+29
 
 916.20
+
+Landwirtschaft
 
 10.4
 
@@ -2090,15 +2111,16 @@ Pardalaspis cyanescens Bezzi
 Rhagoletis indifferens Curran
 (t)
 Rhagoletis mendax Curran
-29
 
-916.20
+30
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 (u)
 (v)
 (w)
+
+916.20
 
 Rhagoletis pomonella (Walsh)
 Rhagoletis ribicola Doane
@@ -2212,18 +2234,17 @@ Elm phloem necrosis mycoplasm
 Viren und virusähnliche Krankheitserreger der Kartoffel wie
 (a) Andean potato latent virus
 (b) Andean potato mottle virus
+31
 
-30
+916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
 (c)
 (d)
 (e)
 (f)
 (g)
-
-916.20
 
 Arracacha virus B, oca strain
 Potato black ringspot virus
@@ -2280,13 +2301,13 @@ Euphorbia mosaic virus
 e. Parasitäre Pflanzen
 1.
 
-Arceuthobium spp. (aussereuropäische Arten)
+32
 
-31
+Arceuthobium spp. (aussereuropäische Arten)
 
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Abschnitt II
 Besonders gefährliche Schadorganismen, deren Auftreten in der
@@ -2351,17 +2372,17 @@ Besonders gefährliche Schadorganismen, deren Einschleppung
 und Ausbreitung in bestimmte(n) Schutzgebiete(n) verboten ist
 Art
 
+Schutzgebiete
+
 ...
 
-32
-
-Schutzgebiete
+33
 
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
-Anhang 276
+Anhang 280
 (Art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 und 46)
 
 Teil A
@@ -2442,18 +2463,18 @@ Pflanzen von Cydonia Mill., Malus Mill., Prunus L.
 und Pyrus L., ausser Samen, mit Ursprung in
 aussereuropäischen Ländern
 
-76
+80
+
+34
 
 Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945),
 vom 13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858),
 Ziff. I Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201) und Ziff. I der V des
 EVD vom 14. Febr. 2005 (AS 2005 1103).
 
-33
-
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Art
 
@@ -2546,8 +2567,6 @@ c. Pilze
 1.
 1.1
 
-34
-
 Art
 
 Befallsgegenstand
@@ -2565,9 +2584,9 @@ Pflanzen von Corylus L., zum Anpflanzen
 bestimmt, ausser Samen, mit Ursprung in Kanada
 und den USA.
 
-916.20
+35
 
-Pflanzenschutzverordnung
+916.20
 
 2.
 3.
@@ -2630,6 +2649,8 @@ Yamamoto
 
 15.
 
+Landwirtschaft
+
 Pflanzen von Pyrus L., zum Anpflanzen bestimmt,
 ausser Samen, mit Ursprung in aussereuropäischen
 Ländern
@@ -2684,11 +2705,11 @@ virus (**)
 Cherry leaf roll virus tritt in der Schweiz auf Rubus L. nicht auf.
 Prunus necrotic ringspot virus tritt in der Schweiz auf Rubus L. nicht auf
 
-35
+36
 
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Abschnitt II
 Besonders gefährliche Schadorganismen, deren Auftreten
@@ -2760,11 +2781,11 @@ Anpflanzen bestimmt, ausser
 – Rhizomen,
 – Samen.
 
-36
+37
 
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
 b. Bakterien
 
@@ -2843,10 +2864,12 @@ Art
 5.
 7.
 
-Befallsgegenstand
+38
 
 Ceratocystis fimbriata f. sp.
 Platani Walter
+
+Befallsgegenstand
 
 Pflanzen von Platanus L., zum Anpflanzen
 bestimmt, ausser Samen und Holz von Platanus L.,
@@ -2873,11 +2896,9 @@ Phytophthora fragariae Hickman Pflanzen von Fragaria L.,
 var. fragariae
 zum Anpflanzen bestimmt, ausser Samen
 
-37
-
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Art
 
@@ -2991,11 +3012,11 @@ Pflanzen von Lycopersicon lycopersicum (L.)
 Karsten ex Farw., zum Anpflanzen bestimmt,
 ausser Samen
 
-38
+39
 
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
 Teil B
 Besonders gefährliche Schadorganismen, deren Einschleppung
@@ -3039,13 +3060,13 @@ b. Bakterien
 
 2.
 
-39
+40
 
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
-Anhang 377
+Anhang 381
 (Art. 4 und 40)
 
 Teil A
@@ -3066,9 +3087,7 @@ Waren, deren Einfuhr verboten ist
 9.2
 10.
 
-77
-
-40
+81
 
 Bezeichnung
 
@@ -3129,9 +3148,9 @@ Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945), vom
 Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201) und Ziff. I der V des EVD
 vom 14. Febr. 2005 (AS 2005 1103).
 
-916.20
+41
 
-Pflanzenschutzverordnung
+916.20
 
 11.
 
@@ -3185,6 +3204,10 @@ Hakonechloa Mak. ex Honda, Hystrix, Molinia, Phalaris L., Shibataea, Spartina Sc
 Stipa L. und Uniola L., zum Anpflanzen
 bestimmt, ausser Samen
 
+42
+
+Landwirtschaft
+
 Unbeschadet der besonderen Anforderungen, die für die Kartoffelknollen
 gemäss Anhang 4 Teil A Abschnitt I
 gelten, alle Länder mit Ausnahme
@@ -3211,18 +3234,14 @@ Neuseeland, Kanada und die festländischen Bundesstaaten der Vereinigten
 Staaten von Amerika
 Alle Länder, ausgenommen europäische Länder und Länder des Mittelmeerraums
 
-41
-
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Teil B
 Waren, deren Einfuhr in Schutzgebiete verboten ist
 
 1.
-
-42
 
 Bezeichnung
 
@@ -3260,11 +3279,13 @@ zugelassen sind.
 Kantone VD, VS, FR, BE (ausgenommen die Bezirke Signau und
 Trachselwald) und GR
 
+43
+
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
-Anhang 478
+Anhang 482
 (Art. 5, 8, 11, 17, 20 und 40)
 
 Teil A
@@ -3315,7 +3336,7 @@ dass die Kennzeichnung «HT» nach
 seiner Verpackung und in dem Pflanzenschutzzeugnis nach Artikel 8 dieser Verordnung angegeben wird,
 oder
 b) sachgerechte Begasung gemäss einer vom
-BUWAL zugelassenen Spezifikation; dies
+BAFU zugelassenen Spezifikation; dies
 muss dadurch nachgewiesen werden, dass in
 dem Pflanzenschutzzeugnis nach Artikel 8
 dieser Verordnung der Wirkstoff, die
@@ -3324,13 +3345,13 @@ Dosierung (g/m3) und die Expositionsdauer
 (Std.) angegeben werden,
 oder
 c) sachgerechte Kesseldrucktränkung mit
-einem vom BUWAL zugelassenenProdukt.
+einem vom BAFU zugelassenenProdukt.
 Dies muss dadurch nachgewiesen werden,
 dass in dem Pflanzenschutzzeugnis ach
 Artikel 8 dieser Verordnung der Wirkstoff,
 der Druck (psi oder kPa) und die Konzentration (%) angegeben werden.
 
-78
+82
 
 Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945),
 vom 13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858),
@@ -3338,11 +3359,11 @@ Ziff. II Abs. 1 der V vom 16. Juni 2003 (AS 2004 1435), Ziff. I Abs. 1 der V des
 vom 20. April 2004 (AS 2004 2201) und Ziff. I der V des EVD vom 14. Febr. 2005
 (AS 2005 1103). Siehe auch die SchlB Änd. vom 20. 4. 2004 hievor.
 
-43
+44
 
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Waren
 
@@ -3388,10 +3409,10 @@ letzteres ist in dem Pflanzenschutzzeugnis
 nach Artikel 8 dieser Verordnung anzugeben,
 oder
 b) sachgerechte Begasung gemäss einer vom
-BUWAL zugelassene Spezifikation; dies
-muss dadurch nachgewiesen werden, dass in
-dem Pflanzenschutzzeugnis nach Artikel 8
-dieser Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die
+BAFU zugelassene Spezifikation; dies muss
+dadurch nachgewiesen werden, dass in dem
+Pflanzenschutzzeugnis nach Artikel 8 dieser
+Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die
 Dosierung (g/m3) und die Expositionsdauer
 (Std.) angegeben werden.
 Amtliche Feststellung, dass das Holz
@@ -3415,19 +3436,16 @@ Umhüllung und in dem Pflanzenschutzzeugnis nach Artikel 8 dieser Verordnung
 angegeben wird,
 oder
 d) einer sachgerechten Begasung gemäss einer
-vom BUWAL zugelassenen Spezifikation
-unterzogen worden ist; dies muss dadurch
+vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
 nachgewiesen werden, dass in dem Pflanzenschutzzeugnis nach Artikel 8 dieser
 Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3)
 und die Expositionsdauer (Std.) angegeben
 werden,
 oder
 
-44
+45
 
 916.20
-
-Pflanzenschutzverordnung
 
 Waren
 
@@ -3464,10 +3482,14 @@ Abstützen der nicht aus Holz bestehenden Ladung verwendet wird,
 auch ohne seine natürliche Oberflächenrundung, mit Ursprung in
 Russland, Kasachstan und der Türkei
 
+46
+
+Landwirtschaft
+
 Besondere Anforderungen
 
 e) einer sachgerechten Kesseldrucktränkung
-mit einem vom BUWAL zugelassenen
+mit einem vom BAFU zugelassenen
 Erzeugnis unterzogen worden ist; dies muss
 dadurch nachgewiesen werden, dass in dem
 Pflanzenschutzzeugnis nach Artikel 8 dieser
@@ -3482,8 +3504,7 @@ Feuchtigkeitsgehalt von weniger als 20 %
 TS unterzogen worden ist,
 oder
 c) einer sachgerechten Begasung gemäss einer
-vom BUWAL zugelassenen Spezifikation
-unterzogen worden ist; dies muss dadurch
+vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
 nachgewiesen werden, dass in dem Pflanzenschutzzeugnis nach Artikel 8 dieser
 Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3)
 und die Expositionsdauer (Std.) angegeben
@@ -3519,15 +3540,13 @@ TS unterzogen worden ist; dies muss
 dadurch nachgewiesen werden, dass die
 Markierung «Kiln-dried», «KD» oder eine
 
-45
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
 1.6
-
-46
 
 Gegebenenfalls in den HS-Codes von
 Anhang 5 Teil B aufgeführtes Holz
@@ -3547,8 +3566,6 @@ Abstützen der nicht aus Holz bestehenden Ladung verwendet wird,
 auch ohne natürliche Oberflächenrundung des Holzes, mit Ursprung in
 anderen Ländern als:
 
-Landwirtschaft
-
 Besondere Anforderungen
 
 andere international anerkannte Markierung
@@ -3565,8 +3582,7 @@ Umhüllung und in dem Pflanzenschutzzeugnis nach Artikel 8 dieser Verordnung
 angegeben wird,
 oder
 e) einer sachgerechten Begasung gemäss einer
-vom BUWAL zugelassenen Spezifikation
-unterzogen worden ist; dies muss dadurch
+vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
 nachgewiesen werden, dass in dem
 Pflanzenschutzzeugnis nach Artikel 8 dieser
 Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3)
@@ -3574,7 +3590,7 @@ und die Expositionsdauer (Std.) angegeben
 werden,
 oder
 f) einer sachgerechten Kesseldrucktränkung
-mit einem vom BUWAL zugelassenen
+mit einem vom BAFU zugelassenen
 Erzeugnis unterzogen worden ist; dies muss
 dadurch nachgewiesen werden, dass in dem
 Pflanzenschutzzeugnis nach Artikel 8 dieser
@@ -3597,16 +3613,19 @@ nach üblichem Handelsbrauch auf dem Holz
 oder jeglicher Umhüllung angebracht wird,
 oder
 c) einer sachgerechten Begasung gemäss einer
-vom BUWAL zugelassenen Spezifikation
-unterzogen worden ist; dies muss dadurch
+vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
 nachgewiesen werden, dass in dem Pflanzenschutzzeugnis nach Artikel 8 dieser
 Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3)
 
+47
+
 916.20
 
-Pflanzenschutzverordnung
-
 1.7
+
+48
+
+Landwirtschaft
 
 Waren
 
@@ -3625,12 +3644,10 @@ und die Expositionsdauer (Std.) angegeben
 werden,
 oder
 d) einer sachgerechten Kesseldrucktränkung
-mit einem vom BUWAL zugelassenen
-Produkt unterzogen worden ist; dies muss
-dadurch nachgewiesen werden, dass in dem
-Pflanzenschutzzeugnis nach Artikel 8 dieser
-Verordnung der Wirkstoff, der Druck (psi
-oder kPa) und die Konzentration (%)
+mit einem vom BAFU zugelassenen Produkt
+unterzogen worden ist; dies muss dadurch
+nachgewiesen werden, dass in dem Pflanzenschutzzeugnis nach Artikel 8 dieser Verordnung der Wirkstoff, der Druck (psi oder
+kPa) und die Konzentration (%)
 angegeben werden
 oder
 e) einer sachgerechten Erhitzung auf eine
@@ -3663,8 +3680,7 @@ Feuchtigkeitsgehalt von weniger als 20 %
 TS unterzogen worden ist,
 oder
 d) einer sachgerechten Begasung gemäss einer
-vom BUWAL zugelassenen Spezifikation
-unterzogen worden ist; dies muss dadurch
+vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
 nachgewiesen werden, dass in dem Pflanzenschutzzeugnis nach Artikel 8 dieser
 Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3)
 und die Expositionsdauer (Std.) angegeben
@@ -3691,11 +3707,9 @@ das Auftreten von Bursaphelenchus
 xylophilus (Steiner & Bührer)
 Nickle et al. bekannt ist
 
-47
-
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Waren
 
@@ -3786,11 +3800,9 @@ a) bis zur völligen Beseitigung der Rundungen
 abgeviert wurde
 oder
 
-48
+49
 
 916.20
-
-Pflanzenschutzverordnung
 
 Waren
 
@@ -3857,6 +3869,10 @@ USA oder Armenien,
 – Populus L., mit Ursprung auf dem
 amerikanischen Kontinent gewonnen wurde
 
+50
+
+Landwirtschaft
+
 Amtliche Feststellung, dass das Holz einer
 künstlichen Trocknung bei geeigneter Temperatur/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS unterzogen
 worden ist; dies muss dadurch nachgewiesen
@@ -3886,13 +3902,12 @@ Feuchtigkeitsgehalt von weniger als 20 %
 TS unterzogen worden ist
 oder
 c) einer sachgerechten Begasung gemäss einer
-vom BUWAL zugelassenen Spezifikation
-unterzogen worden ist; dies muss dadurch
+vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
 nachgewiesen werden, dass in dem Pflanzenschutzzeugnis nach Artikel 8 dieser Verordnung der Wirkstoff, die Mindesttempera-
 
-49
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -3921,10 +3936,6 @@ Leim, Hitze und Druck oder einer
 Kombination davon hergestellt wurde,
 ausländischen Ursprungs aus Nichtmitgliedstaaten der Europäischen
 
-50
-
-Landwirtschaft
-
 Besondere Anforderungen
 
 tur des Holzes, die Dosierung (g/m3) und die
@@ -3941,8 +3952,7 @@ Feuchtigkeitsgehalt von weniger als 20 %
 TS unterzogen worden ist,
 oder
 b) einer sachgerechten Begasung gemäss einer
-vom BUWAL zugelassenen Spezifikation
-unterzogen worden ist; dies muss dadurch
+vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
 nachgewiesen werden, dass in dem
 Pflanzenschutzzeugnis nach Artikel 8 dieser
 Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3)
@@ -3956,8 +3966,7 @@ ist in dem Pflanzenschutzzeugnis nach
 Artikel 8 dieser Verordnung anzugeben.
 Amtliche Feststellung, dass die lose Rinde
 a) einer sachgerechten Begasung gemäss einer
-vom BUWAL zugelassenen Spezifikation
-unterzogen worden ist; dies muss dadurch
+vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
 nachgewiesen werden, dass in dem
 Pflanzenschutzzeugnis nach Artikel 8 dieser
 Verordnung der Wirkstoff, die Mindesttemperatur der Rinde, die Dosierung (g/m3)
@@ -3978,9 +3987,9 @@ Standards für Phytosanitäre Massnahmen
 Nr. 15 der FAO (Guidelines for regulating wood packaging material in international trade) unterzogen worden sein
 und
 
-916.20
+51
 
-Pflanzenschutzverordnung
+916.20
 
 Waren
 
@@ -4058,9 +4067,13 @@ Pflanzen von Abies Mill., Larix Mill.,
 Picea A. Dietr., Pinus L., Pseudotsuga
 Carr. und Tsuga Carr., zum Anpflanzen bestimmt, ausser Samen
 
-51
+52
+
+Landwirtschaft
 
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -4080,10 +4093,6 @@ bestimmt, ausser Samen
 Anpflanzen bestimmt, ausser
 Samen, mit Ursprung in Kanada
 und den USA
-
-52
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -4133,9 +4142,9 @@ dieser Verordnung in der Rubrik «Zusätzliche Erklärung» aufgeführt ist und 
 von Anisogramma anomala (Peck)
 E. Müller befunden wurde.
 
-916.20
+53
 
-Pflanzenschutzverordnung
+916.20
 
 12.
 
@@ -4230,9 +4239,13 @@ Vom 15. Februar bis
 Prunus L., mit Ursprung in
 aussereuropäischen Ländern
 
-53
+54
+
+Landwirtschaft
 
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -4265,10 +4278,6 @@ Rubus L., zum Anpflanzen
 bestimmt, ausser Samen, mit Ursprung
 in Ländern, in denen das Auftreten der
 betreffenden besonders gefährlichen
-
-54
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -4325,9 +4334,9 @@ Nummern 15 und 17 gelten, amtliche Feststellung, dass auf der Anbaufläche seit 
 der letzten abgeschlossenen Vegetationsperiode
 keine Anzeichen von Krankheiten festgestellt
 
-916.20
+55
 
-Pflanzenschutzverordnung
+916.20
 
 20.
 
@@ -4388,6 +4397,10 @@ Die betreffenden besonders
 gefährlichen Schadorganismen
 sind:
 
+56
+
+Landwirtschaft
+
 Unbeschadet der Bestimmungen, die für die
 Pflanzen gemäss Anhang 3 Teil A Nummern 9
 und 18 und Anhang 4 Teil A Abschnitt I
@@ -4405,9 +4418,9 @@ Pflanzgut,
 – entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden,
 das voraussetzt, dass sie in direkter Linie
 
-55
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -4462,13 +4475,9 @@ Anpflanzen bestimmt, ausser
 Samen, mit Ursprung in Ländern, in
 denen das Auftreten von Aphelenchoides besseyi Christie bekannt ist
 
-56
-
-Landwirtschaft
+57
 
 916.20
-
-Pflanzenschutzverordnung
 
 Waren
 
@@ -4491,6 +4500,10 @@ Samen, mit Ursprung in Ländern, in
 denen das Auftreten von
 Apple proliferation mycoplasm
 bekannt ist
+
+58
+
+Landwirtschaft
 
 Besondere Anforderungen
 
@@ -4540,9 +4553,9 @@ Anhang 4 Teil A Abschnitt I Nummern 15, 17,
 19.2 und 22.1 gelten, amtliche Feststellung,
 dass
 
-57
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -4564,10 +4577,6 @@ L.,
 C.K. Schneid.,
 – Prunus domestica ssp. italica
 (Borkh.) Hegi,
-
-58
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -4611,9 +4620,11 @@ virus, unterzogen wurde und sich dabei
 als frei von diesem besonders gefährlichen Schadorganismus erwiesen hat,
 oder
 
+59
+
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
 Waren
 
@@ -4713,15 +4724,13 @@ genannten Fall:
 (amerikanische Erreger),
 – Peach phony rickettsia,
 
-59
+60
 
 916.20
 
+Pflanzenschutzverordnung
+
 24.
-
-60
-
-Landwirtschaft
 
 Waren
 
@@ -4798,9 +4807,9 @@ keine Anzeichen von Krankheiten festgestellt wurden, die durch die betreffenden
 besonders gefährlichen Schadorganismen
 verursacht werden.
 
-916.20
+61
 
-Pflanzenschutzverordnung
+916.20
 
 Waren
 
@@ -4820,6 +4829,10 @@ das Auftreten von Potato spindle
 tuber viroid bekannt ist
 25.4 Knollen von Solanum tuberosum L.,
 zum Anpflanzen bestimmt
+
+62
+
+Landwirtschaft
 
 Besondere Anforderungen
 
@@ -4872,9 +4885,9 @@ Auftreten von Pseudomonas solanacearum
 (Smith) Smith bekannt ist, von einer Anbaufläche stammen, die infolge der Anwendung
 eines vom BLW anerkannten Verfahrens zur
 
-61
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -4888,10 +4901,6 @@ mycoplasm bekannt ist
 von Solanum tuberosum L. und Samen
 von Lycopersicon lycopersicum (L.)
 Karsten ex. Farw., mit Ursprung in
-
-62
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -4942,9 +4951,9 @@ Pflanzen gemäss Anhang 3 Teil A Nummern
 11 und 13 und Anhang 4 Teil A Abschnitt I
 Nummer 25.5 gelten, gegebenenfalls amtliche
 
-916.20
+63
 
-Pflanzenschutzverordnung
+916.20
 
 Waren
 
@@ -5027,9 +5036,13 @@ bestimmt, ausser Samen
 Dianthus L. und Pelargonium L’Hérit.
 ex Ait., ausser Samen
 
-63
+64
+
+Landwirtschaft
 
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -5043,10 +5056,6 @@ ausser Samen
 
 Pflanzen von Dianthus L., zum
 Anpflanzen bestimmt, ausser Samen
-
-64
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5093,9 +5102,9 @@ dianthicola (Hellmers) Dickey, Pseudomonas caryophylli (Burkholder) Starr & Burk
 – keine Anzeichen der vorgenannten besonders gefährlichen Schadorganismen an den
 Pflanzen festgestellt wurden.
 
-916.20
+65
 
-Pflanzenschutzverordnung
+916.20
 
 30.
 
@@ -5148,6 +5157,10 @@ Liriomyza sativae (Blanchard)
 und Amauromyza maculosa
 (Malloch) bekannt ist
 
+66
+
+Landwirtschaft
+
 Unbeschadet der Anforderungen, die für die
 Pflanzen gemäss Anhang 4 Teil A Abschnitt I
 Nummern 27.1 und 27.2 gelten,
@@ -5189,9 +5202,9 @@ den einschlägigen internationalen Normen
 für Pflanzenschutzmassnahmen als frei von
 Liriomyza sativae (Blanchard) und Amauromyza maculosa (Malloch) befunden
 
-65
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -5212,10 +5225,6 @@ Gramineae,
 – Rhizomen,
 – Samen,
 – Knollen
-
-66
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5263,9 +5272,11 @@ amtlich untersucht und als frei von Liriomyza huidobrensis (Blanchard) und Lirio
 trifolii (Burgess) befunden und einer geeigneten Behandlung gegen Liriomyza huidobrensis (Blanchard) und Liriomyza trifolii
 (Burgess) unterzogen worden sind.
 
+67
+
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
 Waren
 
@@ -5349,9 +5360,11 @@ mit Ursprung in Ländern, in denen
 das Auftreten von Beet leaf curl virus
 bekannt ist
 
-67
+68
 
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -5370,10 +5383,6 @@ Solanum melongena L.
 38.1 Pflanzen von Camellia L., zum
 Anpflanzen bestimmt, ausser
 Samen, mit Ursprung in aussereuropäischen Ländern
-
-68
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5428,9 +5437,9 @@ Vegetationsperiode keine Anzeichen von
 Ciborinia camelliae Kohn festgestellt
 wurden.
 
-916.20
+69
 
-Pflanzenschutzverordnung
+916.20
 
 Waren
 
@@ -5461,6 +5470,10 @@ ausser Gramineae, zum Anpflanzen
 bestimmt, ausser Samen, mit Ursprung
 in Ländern ausserhalb Europas und
 des Mittelmeerraums
+
+70
+
+Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5513,9 +5526,9 @@ und
 – sich entweder als frei von Anzeichen
 schädlicher Nematoden, Insekten, Milben
 
-69
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -5540,10 +5553,6 @@ kleinwüchsig gehaltene Pflanzen, zum
 Anpflanzen bestimmt, ausser Samen,
 mit Ursprung in aussereuropäischen
 Ländern
-
-70
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5594,11 +5603,13 @@ Behandlungen sind unter der Rubrik
 «Entseuchung und/oder Desinfizierung» in dem in Artikel 8 dieser
 Verordnung genannten Pflanzenschutzzeugnis anzugeben,
 
+71
+
 916.20
 
-Pflanzenschutzverordnung
-
 Waren
+
+Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5646,9 +5657,11 @@ Wasser gewaschen, um das
 ursprüngliche Kultursubstrat zu
 entfernen, und dann in Kultursubstrat wieder angepflanzt, das den
 
-71
+72
 
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -5672,10 +5685,6 @@ bestimmt, ausser Zwiebeln,
 Kormi, Rhizomen, Samen und
 Knollen, mit Ursprung in
 aussereuropäischen Ländern
-
-72
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5724,9 +5733,9 @@ im Ausfuhrland vom nationalen Pflanzenschutzdienst dieses Landes gemäss den ein
 Pflanzenschutzmassnahmen als frei von
 Bemisia tabaci Genn. (aussereuropäische
 
-916.20
+73
 
-Pflanzenschutzverordnung
+916.20
 
 Waren
 
@@ -5736,6 +5745,10 @@ Rosa L., Solidago L.,
 Trachelium L. und Blattgemüse von
 Ocimum L., mit Ursprung
 in aussereuropäischen Ländern
+
+74
+
+Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5780,9 +5793,9 @@ oder
 (ausser-europäische Populationen) befunden
 worden sind.
 
-73
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -5799,8 +5812,6 @@ Bemisia tabaci Genn.
 bekannt ist
 
 46.
-
-74
 
 Pflanzen, zum Anpflanzen bestimmt,
 ausser Samen, Zwiebeln, Knollen,
@@ -5826,8 +5837,6 @@ b) Länder, in denen das Auftreten von
 Bemisia tabaci Genn. (aussereuropäische Populationen) oder anderer
 Vektoren der betreffenden
 Erreger bekannt ist
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5873,9 +5882,9 @@ während eines angemessenen Zeitraumes keine
 Anzeichen der betreffenden besonders gefährlichen Schadorganismen festgestellt wurden
 und
 
-916.20
+75
 
-Pflanzenschutzverordnung
+916.20
 
 Waren
 
@@ -5890,6 +5899,10 @@ Samen von Lycopersicon
 lycopersicum (L.) Karsten ex Farw.
 
 49.1 Samen von Medicago sativa L.
+
+76
+
+Landwirtschaft
 
 Besondere Anforderungen
 
@@ -5942,9 +5955,9 @@ Anzeichen von Ditylenchus dipsaci (Kühn)
 Filipjev festgestellt wurden und dass bei
 Labortests an repräsentativen Proben
 
-75
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -5961,10 +5974,6 @@ Samen von Phaseolus L.
 52.
 
 Samen von Zea mays L.
-
-76
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -6014,13 +6023,15 @@ b) eine repräsentative Probe der Samen getestet
 wurde und sich dabei als frei von Erwinia
 stewartii (Smith) Dye erwiesen hat.
 
-916.20
+77
 
-Pflanzenschutzverordnung
+916.20
 
 53.
 
 54.
+
+Landwirtschaft
 
 Waren
 
@@ -6077,6 +6088,8 @@ Pflanzen von Pinus L., zum
 Anpflanzen bestimmt, ausser
 Samen
 
+78
+
 Besondere Anforderungen
 
 a) Amtliche Feststellung, dass das Holz seinen
@@ -6095,11 +6108,9 @@ Amtliche Feststellung, dass auf der Anbaufläche oder in deren unmittelbarer Umg
 seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Scirrhia
 pini Funk & Parker festgestellt wurden.
 
-77
-
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Waren
 
@@ -6195,11 +6206,9 @@ seit Beginn der letzten abgeschlossenen
 Vegetationsperiode einem amtlichen nematologischen Test, zumindest auf Radopholus
 similis (Cobb) Thorne, unterzogen wurden
 
-78
+79
 
 916.20
-
-Pflanzenschutzverordnung
 
 Waren
 
@@ -6208,6 +6217,8 @@ Waren
 13.
 
 14.
+
+80
 
 Pflanzen von Fragaria L.,
 Prunus L. und Rubus L., zum
@@ -6249,6 +6260,8 @@ Samen
 Pflanzen von Fragaria L., zum
 Anpflanzen bestimmt, ausser Samen
 
+Landwirtschaft
+
 Besondere Anforderungen
 
 und sich dabei als frei von diesem Schadorganismus erwiesen haben.
@@ -6280,21 +6293,17 @@ Unbeschadet der Anforderungen, die für die
 Pflanzen gemäss Anhang 4 Teil A Abschnitt II
 Nummer 12 gelten, amtliche Feststellung, dass
 
-79
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
 15.
 
-80
-
 Pflanzen von Malus Mill.,
 zum Anpflanzen bestimmt,
 ausser Samen
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -6340,9 +6349,9 @@ Umgebung seit Beginn der letzten drei
 abgeschlossenen Vegetationsperioden
 keine Anzeichen von Krankheiten festgestellt wurden, die durch Apple proliferation mycoplasm verursacht werden.
 
-916.20
+81
 
-Pflanzenschutzverordnung
+916.20
 
 16.
 
@@ -6438,13 +6447,15 @@ ausser Samen und Früchten
 tuberosum L., zum Anpflanzen
 bestimmt
 
-81
+82
+
+Landwirtschaft
 
 916.20
 
-Waren
+Pflanzenschutzverordnung
 
-Landwirtschaft
+Waren
 
 Besondere Anforderungen
 
@@ -6493,11 +6504,9 @@ fallax Karssen erwiesen hat,
 oder
 – nach der Ernte zufällige Proben der Knollen genommen und entweder nach einer
 
-82
+83
 
 916.20
-
-Pflanzenschutzverordnung
 
 Waren
 
@@ -6514,7 +6523,13 @@ oder 18.2 genannten Knollen von
 Solanum tuberosum L. sowie Erhaltungszüchtungsmaterial in Genbanken
 oder Genmaterialsammlungen
 
-79
+83
+
+84
+
+SR 916.151.1
+
+Landwirtschaft
 
 Besondere Anforderungen
 
@@ -6525,7 +6540,7 @@ Zeitpunkten und auf jeden Fall bei der
 Verschliessung der Verpackungen oder
 Behälter vor dem Inverkehrbringen
 gemäss den Bestimmungen über das Verschliessen in der Saat- und PflanzgutVerordnung des EVD vom 7. Dezember
-199879 unterzogen wurden und keine
+199883 unterzogen wurden und keine
 Anzeichen von Meloidogyne chitwoodi
 Golden et al. (alle Populationen) und
 Meloidogyne fallax Karssen festgestellt
@@ -6563,11 +6578,9 @@ gefährlichen Schadorganismen bieten;
 cc) durchgeführt an jeder Materialpartie
 durch
 
-SR 916.151.1
-
-83
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -6581,10 +6594,6 @@ tuberosum L., ausser den in
 Anhang 4 Teil A Abschnitt II
 Nummer 18.1, 18.2, 18.3
 oder 18.4 genannten Knollen
-
-84
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -6634,9 +6643,9 @@ nachzuweisen, dass die Kartoffeln von einem
 amtlich zugelassenen Erzeuger angebaut
 wurden oder aus amtlich zugelassenen
 
-916.20
+85
 
-Pflanzenschutzverordnung
+916.20
 
 Waren
 
@@ -6667,6 +6676,10 @@ Pflanzen von Dendranthema
 und Pelargonium l’Herit,
 ex Ait., zum Anpflanzen
 bestimmt, ausser Samen
+
+86
+
+Landwirtschaft
 
 Besondere Anforderungen
 
@@ -6715,9 +6728,9 @@ b) die Pflanzen einer geeigneten Behandlung
 gegen diese Organismen unterzogen
 wurden.
 
-85
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -6729,10 +6742,6 @@ ausser Samen
 21.2 Pflanzen von Dianthus L.,
 zum Anpflanzen bestimmt,
 ausser Samen
-
-86
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -6777,9 +6786,9 @@ dianthicola (Hellmers) Dickey, Pseudomonas caryophylli (Burkholder) Starr & Burk
 – keine Anzeichen der vorgenannten Schadorganismen auf den Pflanzen festgestellt
 wurden.
 
-916.20
+87
 
-Pflanzenschutzverordnung
+916.20
 
 22.
 
@@ -6827,6 +6836,10 @@ ausser Samen
 
 Samen von Helianthus annuus L.
 
+88
+
+Landwirtschaft
+
 Unbeschadet der Bestimmungen, die für die
 Pflanzen in Anhang 4 Teil A Abschnitt II
 Nummern 20, 21.1 oder 21.2 gelten, amtliche
@@ -6870,9 +6883,9 @@ haben, die als frei von Plasmopara halstedii
 (Farlow) Berl. & de Toni bekannt sind,
 oder
 
-87
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
@@ -6883,13 +6896,9 @@ bestimmt, ausser Samen
 
 27.
 
-88
-
 Samen von Lycopersicon
 lycopersicum (L.) Karsten
 ex Farw.
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -6937,15 +6946,19 @@ diese Schadorganismen verursachten
 Krankheiten festgestellt wurden
 oder
 
-916.20
+89
 
-Pflanzenschutzverordnung
+916.20
 
 Waren
 
 28.1 Samen von Medicago sativa L.
 
 28.2 Samen von Medicago sativa L.
+
+90
+
+Landwirtschaft
 
 Besondere Anforderungen
 
@@ -6996,19 +7009,15 @@ den letzten beiden dieser Perioden weder
 auf der Anbaufläche noch auf einer
 benachbarten Kultur von Medicago sativa L. Anzeichen von Clavibacter michiganensis ssp. insidiosus Davis et al. festgestellt wurden,
 
-89
-
 916.20
+
+Pflanzenschutzverordnung
 
 Waren
 
 29.
 
-90
-
 Samen von Phaseolus L.
-
-Landwirtschaft
 
 Besondere Anforderungen
 
@@ -7023,9 +7032,11 @@ b) eine repräsentative Probe der Samen getestet
 wurde und sich dabei als frei von Xanthomonas campestris pv. phaseoli (Smith) Dye
 erwiesen hat.
 
+91
+
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
 Teil B
 Besondere Anforderungen für das Inverkehrbringen von Waren
@@ -7033,6 +7044,8 @@ in und innerhalb von Schutzgebieten
 Waren
 
 21.
+
+92
 
 Besondere Anforderungen
 
@@ -7087,11 +7100,9 @@ Signau und
 Trachselwald)
 und GR
 
-91
-
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Waren
 
@@ -7100,9 +7111,9 @@ Ursprung
 – Mitgliedstaaten der
 europäischen Gemeinschaft
 
-92
-
 Besondere Anforderungen
+
+Schutzgebiete
 
 seit Beginn der letzten vollständigen
 Vegetationsperiode zum geeignetsten
@@ -7144,11 +7155,11 @@ oder
 – die Pflanzen auf einer Fläche erzeugt
 wurden bzw. bei Verbringung in eine
 
-Schutzgebiete
+93
 
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
 Waren
 
@@ -7156,6 +7167,8 @@ Waren
 
 21.3 Bienenstöcke, vom
 15. März bis 30. Juni
+
+94
 
 Besondere Anforderungen
 
@@ -7208,13 +7221,11 @@ Signau und
 Trachselwald)
 und GR
 
-93
-
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
-Anhang 580
+Anhang 584
 (Art. 5, 9, 17, 23, 24 und 40)
 
 Teil A
@@ -7264,9 +7275,7 @@ HS-Code
 ex 4401.30 00
 4403.10 00
 
-80
-
-94
+84
 
 Warenbezeichnung
 
@@ -7284,9 +7293,11 @@ vom 16. Juni 2003 (AS 2003 1858), Ziff. II Abs. 1 der V vom 16. Juni 2003
 (AS 2004 1435), Ziff. I Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201) und
 Ziff. I der V des EVD vom 14. Febr. 2005 (AS 2005 1103).
 
+95
+
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
 HS-Code
 
@@ -7355,13 +7366,13 @@ Samen und Zwiebeln von Allium ascalonicum L., Allium cepa L. und Allium
 schoenoprasum L., zum Anpflanzen bestimmt, und Pflanzen von Allium
 porrum L., zum Anpflanzen bestimmt.
 
-95
+96
 
-916.20
+Pflanzenschutzverordnung
 
 3.
 
-Landwirtschaft
+916.20
 
 Zum Anpflanzen bestimmte Zwiebeln und Knollen von Erzeugern mit
 Genehmigung für Erzeugung und Verkauf an Personen, die sich mit
@@ -7399,11 +7410,11 @@ Befruchtungsfähiger Pollen zur Bestäubung von Amelanchier Med.,
 Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
 Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
 
-96
-
-Pflanzenschutzverordnung
+97
 
 916.20
+
+Landwirtschaft
 
 Teil B
 Waren ausländischen Ursprungs aus Nichtmitgliedstaaten
@@ -7456,13 +7467,13 @@ Lose Rinde von:
 – Acer saccharum Marsh., Populus L. und Quercus L., ausser Quercus
 suber L.
 
-97
+98
 
 916.20
 
-6.
+Pflanzenschutzverordnung
 
-Landwirtschaft
+6.
 
 Holz, das
 a) ganz oder teilweise aus einer der folgenden Gattungen und Arten
@@ -7502,8 +7513,6 @@ ex
 
 4403.91
 
-98
-
 Warenbezeichnung
 
 Brennholz in Form von Rundlingen, Scheiten, Zweigen,
@@ -7525,9 +7534,11 @@ Eichenholz (Quercus spp.), roh, auch entrindet, vom Splint
 befreit oder zwei- oder vierseitig grob zugerichtet, nicht
 mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
 
+99
+
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
 HS-Code
 
@@ -7588,6 +7599,8 @@ ex
 
 8.
 
+100
+
 a)
 
 Erde und Kultursubstrat als solches, das ganz oder teilweise aus Erde
@@ -7608,11 +7621,9 @@ Körner der Gattungen Triticum, Secale und X Triticosecale mit Ursprung in
 Afghanistan, Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und den
 USA.
 
-99
+Pflanzenschutzverordnung
 
 916.20
-
-Landwirtschaft
 
 Abschnitt II
 Waren, die für Schutzgebiete möglicherweise besonders gefährlichen
@@ -7630,13 +7641,13 @@ Teile von Pflanzen, ausser Samen und Früchte, von Amelanchier Med.,
 Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
 Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
 
-100
+101
 
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaft
 
-Anhang 681
+Anhang 685
 (Art. 8)
 
 Muster für Pflanzenschutzzeugnis
@@ -7681,24 +7692,23 @@ amtlichen Beauftragten
 15 Konzentration
 
 14 Dauer und Temperatur
-
-Dienstsiegel
-
 16 Datum
 
 17 Sonstige Angaben
 
-81
+85
+
+102
 
 Fassung gemäss Ziff. II der V vom 16. Juni 2003 (AS 2003 1858).
 
-101
+Dienstsiegel
 
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
-Anhang 782
+Anhang 786
 (Art. 8)
 
 Muster für Pflanzenschutzzeugnis für die Wiederausfuhr
@@ -7754,22 +7764,24 @@ amtlichen Beauftragten
 15 Konzentration
 
 14 Dauer und Temperatur
+
+Dienstsiegel
+
 16 Datum
 
 17 Sonstige Angaben
 
-82
-
-102
+86
 
 Fassung gemäss Ziff. II der V vom 16. Juni 2003 (AS 2003 1858).
 
-Dienstsiegel
-
-Pflanzenschutzverordnung
+103
 
 916.20
-Anhang 883
+
+Landwirtschaft
+
+Anhang 887
 (Art. 10, 17, 21, 22 und 40)
 
 Pflanzenpass
@@ -7797,23 +7809,23 @@ Bei Austausch eines Pflanzenpasses die Kennzeichnung «RP» und gegebenenfalls d
 10. Bei ausländischen Waren mit Herkunft aus Nichtmitgliedstaaten der
 Europäischen Gemeinschaft, Name des Ursprungs- oder des Absenderlandes
 
-83
+87
+
+104
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 16. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1435).
 
-103
-
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
-Anhang 8a84
+Anhang 8a88
 (Art. 5, 10, 14, 14a, 24a und 24b)
 
 Anforderungen an die Behandlung und Kennzeichnung
 von Verpackungsmaterialien aus unverarbeitetem Holz
-(gemäss Internationalem Standard für Phytosanitäre Massnahmen Nr. 15 der FAO85)
+(gemäss Internationalem Standard für Phytosanitäre Massnahmen Nr. 15 der FAO89)
 
 1
 
@@ -7856,31 +7868,30 @@ Sie ist deutlich sichtbar anzubringen.
 
 Als Farben dürfen weder Rot noch Orange verwendet werden.
 
-84
-85
-
-104
+88
+89
 
 Eingefügt durch Ziff. II der V vom 11. März 2005 (AS 2005 1443).
 Guidelines for regulating wood packaging material in international trade (Leitlinien für
 Verpackungsmaterial aus Holz im internationalen Handel), siehe www.ippc.int
 
+105
+
 916.20
-
-Pflanzenschutzverordnung
-
 2.4
+
+Landwirtschaft
 
 Gestaltung der Kennzeichnung:
 
 CH - XXXXX
 HT - DB
 
-105
+106
 
 916.20
 
-Landwirtschaft
+Pflanzenschutzverordnung
 
 Anhang 9
 (Art. 3)
@@ -7945,9 +7956,6 @@ Ulmus
 
 Zu den Waldbäumen und Waldsträuchern werden folgende Gattungen und Arten
 gezählt, sofern sie im Wald gepflanzt werden:
-
-106
-
 Botanischer Name
 
 Deutsche Bezeichnung
@@ -7960,25 +7968,22 @@ Walnuss
 Schwarznuss
 Kirschbäume
 
-Pflanzenschutzverordnung
+107
 
 916.20
-Anhang 1086
+
+Landwirtschaft
+
+Anhang 1090
 (Art. 27–29)
 
 Besonders gefährliche Unkräuter
 1.
 
-86
+90
+
+108
 
 Ambrosia artemisiifolia L.
 
 Eingefügt durch Ziff. II der V vom 9. Juni 2006 (AS 2006 2531).
-
-107
-
-916.20
-
-108
-
-Landwirtschaft
