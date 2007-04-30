@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.12"
 title: "Verordnung über die Entschädigungen der Kaminfeger"
 lang: "de"
-version: "2002-05-01"
-source: "https://www.lexfind.ch/tolv/70985/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/70987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14059"
 format: "pdf"
 ---
@@ -235,8 +235,7 @@ bis
 800,1 bis
 900
 688 001 bis
-900,1 bis
-1000
+900,1 bis 1000
 774 001 bis
 Anlagen mit einer Leistung von über 1000 kW
 
@@ -305,15 +304,21 @@ Reinigung von Filteranlagen
 2.
 Kochherd-, Kachel- und
 Backofenzentralheizungen, einschliesslich 3 Züge
+Vorgabezeit
+in Minuten
 
 bis 20 kW (17 200 kcal/h)
+
+459
+
 ab 20,1 kW (17 201 kcal/h)
+
+5510
+
 Zuschlag für jeden weiteren Zug (2 Züge unter je 50 cm
 gelten als 1 Zug)
 Zuschlag für Bratöfen
 
-40
-50
 4
 4
 
@@ -326,7 +331,7 @@ Zuschlag für jeden weiteren Zug (2 Züge unter je 50 cm
 gelten als 1 Zug)
 Zuschlag je Aufsatz
 
-10
+1211
 4
 6
 
@@ -349,7 +354,7 @@ Plattenherde
 
 bis 30 dm2 Herdoberfläche
 
-16
+1812
 
 Zuschlag für weitere 10 dm2 je
 
@@ -369,16 +374,18 @@ ab 10,1 kW (8601 kcal/h), 1 Brenner
 Zuschlag für Ein- und Ausbau elektrische Zündung
 Verbrennungsluftventilator
 
-7.
-Cheminées, Rauchkammern, Rauchküchen und
-dergleiche Anlagen
-
 20
 25
 5
 10
+
+7.
+
 nach
 Aufwand
+
+Cheminées, Rauchkammern, Rauchküchen und
+dergleiche Anlagen
 
 8.
 Kamine und Verbindungswege
@@ -435,11 +442,11 @@ Gasfeuerungen
 
 Feuerungs- und Rauchabzugsanlagen
 
-nach
-Aufwand
-
 10.
 Gewerbliche Feuerungsanlagen
+
+nach
+Aufwand
 
 Nicht der Raumheizung dienend, in gewerblichen,
 industriellen und dergleichen
@@ -447,21 +454,18 @@ industriellen und dergleichen
 nach
 Aufwand
 
+11.
+
 nach
 Aufwand
 
-11.
 Kontrollarbeiten
 
 12.
 Grundtaxe
 
-bis 31. Dezember 1997
-ab 1. Januar 1998
-ab 1. Mai 20029
+ab 1. Mai 200713
 
-12
-15
 17
 
 13.
@@ -484,39 +488,23 @@ Fr.
 
 je Minute
 
-bis 31. Dezember 1996
-bis 31. Dezember 1997
-ab 1. Januar 1998
-ab 1. Mai 200210
+ab 1. Mai 200714
 
-1.03
-1.05
-1.08
-1.13
+1.18
 
---.39
---.40
---.41
---.44
+-.47
 
 je Stunde
 
-bis 31. Dezember 1996
-bis 31. Dezember 1997
-ab 1. Januar 1998
-ab 1. Mai 200211
+ab 1. Mai 200715
 
-61.70
-63.30
-65.-68.--
+71.-
 
-23.40
-24.-24.60
-26.20
+28.-
 
 1 nGS 30-99. Im Amtsblatt veröffentlicht am 25. September 1995, ABl
 1995, 2194; in Vollzug ab 1. Oktober 1995. Geändert durch Nachtrag vom
-18. November 1997, nGS 32-111; II. Nachtrag vom 12. März 2002, nGS 3732.
+18. November 1997, nGS 32-111; II. Nachtrag vom 12. März 2002, nGS 3732; III. Nachtrag vom 30. Januar 2007, nGS 42-53.
 2 sGS 871.1.
 3 Abs. 2 und 3 eingefügt durch Nachtrag.
 4 sGS 871.1.
@@ -525,6 +513,10 @@ ab 1. Mai 200211
 1. Mai 2002 neu 17.
 7 Art. 34 Abs. 2 der VV zum FSG, sGS 871.11.
 8 nGS 26-63 (sGS 871.12).
-9 Fassung gemäss II. Nachtrag.
-10 Fassung gemäss II. Nachtrag.
-11 Fassung gemäss II. Nachtrag.
+9 Fassung gemäss III. Nachtrag.
+10 Fassung gemäss III. Nachtrag.
+11 Fassung gemäss III. Nachtrag.
+12 Fassung gemäss III. Nachtrag.
+13 Fassung gemäss III. Nachtrag.
+14 Fassung gemäss III. Nachtrag.
+15 Fassung gemäss III. Nachtrag.
