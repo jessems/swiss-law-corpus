@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV)"
 short: "DesV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 232.121
 
 (Designverordnung, DesV)
-vom 8. März 2002 (Stand am 21. November 2006)
+vom 8. März 2002 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 2, 23 Absatz 2, 24 Absätze 2 und 4, 27 Absätze 2
@@ -815,10 +815,8 @@ a.
 
 die Ein-, Aus- oder Durchfuhr von widerrechtlich hergestellten Gegenständen;
 
-b.
-
-die Lagerung solcher Gegenstände in einem Zolllager.
-
+b.25 die Lagerung solcher Gegenstände in einem offenen Zolllager, einem Lager
+für Massengüter oder einem Zollfreilager.
 Art. 38
 
 Antrag auf Hilfeleistung
@@ -826,8 +824,7 @@ Antrag auf Hilfeleistung
 1 Die Rechtsinhaberin oder Lizenznehmerin (Antragstellerin) muss den Antrag auf
 
 Hilfeleistung bei der Oberzolldirektion stellen. In dringenden Fällen kann der Antrag
-unmittelbar beim Zollamt gestellt werden, bei dem die widerrechtlich hergestellten
-Gegenstände ein-, aus- oder durchgeführt werden sollen.
+unmittelbar bei der Zollstelle gestellt werden, bei der die widerrechtlich hergestellten Gegenstände ein-, aus- oder durchgeführt werden sollen.26
 2 Die Antragstellerin muss ihre Berechtigung mittels Registerauszug belegen und ihr
 
 Rechtsschutzinteresse darlegen.
@@ -838,9 +835,9 @@ Art. 39
 
 Zurückbehaltung der Gegenstände
 
-1 Behält das Zollamt Gegenstände zurück, so verwahrt es sie gegen Gebühr selbst
+1 Behält die Zollstelle Gegenstände zurück, so verwahrt sie sie gegen Gebühr selbst
 
-oder gibt sie auf Kosten der Antragstellerin einer Drittperson in Verwahrung.
+oder gibt sie auf Kosten der Antragstellerin einer Drittperson in Verwahrung.27
 2 Die Antragstellerin ist berechtigt, die zurückbehaltenen Gegenstände zu besichti-
 
 gen. Die zur Verfügung über die Gegenstände berechtigte Person kann an der
@@ -854,25 +851,35 @@ Art. 40
 Gebühren
 
 Die Gebühren für die Behandlung des Antrages auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Waren richten sich nach der Verordnung vom 22. August
-198425 über die Gebühren der Zollverwaltung.
+198428 über die Gebühren der Zollverwaltung.
+
+25
+26
+27
+28
+
+12
+
+Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+[AS 1984 960, 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007
+(SR 631.035).
+
+232.121
+
+Designverordnung
 
 6. Kapitel: Schlussbestimmungen
 Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Juli 190026 über die gewerblichen Muster und Modelle
+Die Verordnung vom 27. Juli 190029 über die gewerblichen Muster und Modelle
 wird aufgehoben.
-25
-
-12
-
-SR 631.152.1
-
-232.121
-
-Designverordnung
-
 Art. 42
 
 Änderung bisherigen Rechts
@@ -884,7 +891,7 @@ Art. 43
 
 Fristen, die vom Institut angesetzt wurden und die am Tag des Inkrafttretens dieser
 Verordnung laufen, bleiben unverändert.
-Art. 43a27
+Art. 43a30
 
 Übergangsbestimmung zur Änderung vom 18. Oktober 2006
 
@@ -898,8 +905,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-26
-27
+29
+30
 
 [BS 2 881; AS 1956 806, 1962 460, 1968 603, 1972 2447, 1977 1994, 1978 20,
 1995 1789 5161]
@@ -918,14 +925,14 @@ Anhang
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Verordnung vom 26. April 199328 über den Schutz von Topographien
+1. Verordnung vom 26. April 199331 über den Schutz von Topographien
 von Halbleitererzeugnissen (Topographienverordnung, ToV)
 Art. 7 Bst. g
 ...
 Art. 11
 ...
 
-2. Verordnung vom 19. Oktober 197729 über die Erfindungspatente
+2. Verordnung vom 19. Oktober 197732 über die Erfindungspatente
 (Patentverordnung, PatV)
 Art. 6
 ...
@@ -936,8 +943,8 @@ Art. 109 Abs. 1 zweiter Satz
 Art. 121 Abs. 2 zweiter Satz
 ...
 
-28
-29
+31
+32
 
 14
 
@@ -948,11 +955,11 @@ Designverordnung
 
 232.121
 
-3. Sortenschutzverordnung vom 11. Mai 197730
+3. Sortenschutzverordnung vom 11. Mai 197733
 Art. 40 Abs. 1 Einleitungssatz sowie Abs. 2 und 3
 ...
 
-30
+33
 
 SR 232.161. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 

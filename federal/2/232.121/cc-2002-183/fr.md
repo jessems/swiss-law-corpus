@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes)"
 short: "ODes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.121
 
 (Ordonnance sur les designs, ODes)
-du 8 mars 2002 (Etat le 21 novembre 2006)
+du 8 mars 2002 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 2, 23, al. 2, 24, al. 2 et 4, et 27, al. 2 et 3, de la loi fédérale
@@ -816,10 +816,9 @@ a.
 
 en cas d’importation, d’exportation ou de transit d’objets fabriqués illicitement;
 
-b.
-
-en cas de stockage de tels objets dans un entrepôt douanier.
-
+b.27 en cas de stockage de tels objets dans un entrepôt douanier ouvert, dans un
+entrepôt de marchandises de grande consommation ou dans un dépôt franc
+sous douane.
 Art. 38
 
 Demande d’intervention
@@ -851,24 +850,25 @@ disposer peut assister à l’inspection.
 
 designs, que le requérant ne pourra pas obtenir des mesures provisionnelles, les
 objets doivent être restitués sans délai.
-Art. 40
-
-Taxes
-
-L’ordonnance du 22 août 1984 sur les taxes de l’Administration des douanes27 fixe
-les taxes de traitement de la demande d’intervention et de stockage des objets retenus.
 
 26
 27
 
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-RS 631.152.1
+Nouvelle teneur selon le ch. 4 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 11
 
 232.121
+Art. 40
 
 Propriété industrielle
+
+Taxes
+
+L’ordonnance du 22 août 1984 sur les taxes de l’Administration des douanes28 fixe
+les taxes de traitement de la demande d’intervention et de stockage des objets retenus.
 
 Chapitre 6
 
@@ -878,7 +878,7 @@ Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels28 est abrogée.
+L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels29 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
@@ -890,7 +890,7 @@ Disposition transitoire pour les délais en cours
 
 Les délais impartis par l’Institut qui courent au moment de l’entrée en vigueur de la
 présente ordonnance restent inchangés.
-Art. 43a29
+Art. 43a30
 
 Disposition transitoire de la modification du 18 octobre 2006
 
@@ -905,9 +905,12 @@ La présente ordonnance entre en vigueur le 1er juillet 2002.
 
 28
 29
+30
 
 12
 
+[RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avril 2007
+sur les émoluments de l’Administration fédérale des douanes (RS 631.035).
 [RS 2 874; RO 1956 863, 1962 467, 1968 627, 1970 256, 1972 2501, 1977 1994,
 1978 20, 1995 1789 5161]
 Introduit par le le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
@@ -923,14 +926,14 @@ Modifications du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
 
 1. Ordonnance du 26 avril 1993 sur la protection des topographies de
-produits semi-conducteurs (Ordonnance sur les topographies, OTo)30
+produits semi-conducteurs (Ordonnance sur les topographies, OTo)31
 Art. 7, let. g
 ...
 Art. 11
 ...
 
 2. Ordonnance du 19 octobre 1977 relative aux brevets d’invention
-(Ordonnance sur les brevets, OBI)31
+(Ordonnance sur les brevets, OBI)32
 Art. 6
 ...
 Art. 108, al. 1
@@ -940,8 +943,8 @@ Art. 109, al. 1, 2e phrase
 Art. 121, al. 2, 2e phrase
 ...
 
-30
 31
+32
 
 RS 231.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -954,11 +957,11 @@ ordonnance.
 
 Propriété industrielle
 
-3. Ordonnance du 11 mai 1977 sur la protection des variétés32
+3. Ordonnance du 11 mai 1977 sur la protection des variétés33
 Art. 40, al. 1, phrase introductive, al. 2 et 3
 ...
 
-32
+33
 
 14
 
