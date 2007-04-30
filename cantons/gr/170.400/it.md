@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49934/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/49947/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -69,9 +69,8 @@ Diritto sussidiario e divergente
 1 Per le questioni non contemplate nella presente legge o nei suoi atti normativi esecutivi fanno stato a titolo
 
 complementare le disposizioni del Codice delle obbligazioni.
-2 Per la sperimentazione limitata nel tempo di nuovi modelli di gestione dell'Amministrazione il Governo può decidere
+2 ... 4
 
-deroghe alle disposizioni della legge sul personale per singoli servizi.
 II.
 
 Costituzione e cessazione dei rapporti di lavoro
@@ -107,6 +106,7 @@ mesi.
 3 Se per esercitare una determinata attività è necessaria una formazione, il periodo di prova può essere prolungato fino
 
 alla conclusione della stessa.
+
 4 Per rapporti di lavoro temporanei o con un volume di lavoro modesto possono essere stabiliti periodi di prova più brevi.
 
 Art.
@@ -176,7 +176,7 @@ Art.
 
 Conseguenze in caso di disdetta abusiva o ingiustificata
 
-In caso di disdetta abusiva o ingiustificata ai sensi del Codice delle obbligazioni 4 o dell'articolo 9 capoverso 2 l'indennità
+In caso di disdetta abusiva o ingiustificata ai sensi del Codice delle obbligazioni 5 o dell'articolo 9 capoverso 2 l'indennità
 massima è di dodici stipendi mensili.
 Art.
 
@@ -210,7 +210,6 @@ spese supplementari.
 4 Una continuazione del rapporto di lavoro dopo il compimento del 65° anno di età è possibile soltanto in casi eccezionali
 
 e nella misura in cui sia di particolare interesse del Cantone.
-
 Art.
 
 16
@@ -315,8 +314,8 @@ Indennità di rincaro
 
 nazionale dei prezzi al consumo di fine novembre. In tempi di bassa congiuntura e di situazione precaria delle finanze
 cantonali è possibile rinunciare all'indennità totale di rincaro. In caso di mutamento delle condizioni il Governo può, in un
-
 secondo tempo, reintegrare totalmente o parzialmente nello stipendio base il rincaro non compensato.
+
 2 Il Governo fissa ogni anno l'importo minimo e massimo di ogni classe di stipendio. Questi consistono negli importi
 
 secondo le disposizioni degli articoli 18 e 19, nonché nell'indennità di rincaro integrata.
@@ -429,6 +428,7 @@ assunzione può concedere un'indennità di funzione, pari al massimo al dieci pe
 2 In casi eccezionali l'autorità di assunzione può superare lo stipendio base per assicurarsi o conservare collaboratori
 
 particolarmente capaci.
+
 Art.
 
 27
@@ -534,6 +534,7 @@ Versamento dello stipendio durante il servizio militare, civile e di protezione 
 1 Durante il servizio militare, civile e di protezione civile obbligatori viene corrisposto l'intero stipendio. Sono fatte salve le
 
 disposizioni speciali per il servizio attivo e la scuola reclute.
+
 2 In caso di disdetta del rapporto di lavoro può essere pretesa la parziale restituzione dello stipendio corrisposto durante i
 
 servizi di avanzamento.
@@ -747,7 +748,6 @@ Obblighi generali di servizio
 1 I collaboratori devono tutelare gli interessi pubblici. Essi devono astenersi da qualsiasi azione che comprometta questi
 
 ultimi.
-
 2 Se risulta necessario dal punto di vista aziendale, i collaboratori sono tenuti a prestare ore supplementari e ad
 
 assumere supplenze. Possono venire loro affidati anche lavori esigibili che non rientrano nella loro particolare sfera di
@@ -857,6 +857,7 @@ Art.
 Uso di veicoli a motore privati per trasferte di servizio
 
 I collaboratori possono essere obbligati ad usare dietro indennizzo i propri veicoli a motore privati per trasferte di
+
 servizio.
 V.
 
@@ -959,7 +960,6 @@ l'attuario.
 3 Le associazioni del personale hanno un diritto di proposta vincolante per la nomina di sei membri e di sei supplenti. Se
 
 non si giunge ad un accordo sulla distribuzione dei seggi, il Governo decide in via definitiva.
-
 4 Le associazioni del personale possono essere invitate a partecipare alle sedute in qualità di osservatrici.
 
 VI.
@@ -1183,31 +1183,41 @@ Art.
 Modifica del diritto previgente
 
 Con l'entrata in vigore della presente legge i seguenti atti normativi vengono modificati come segue:
-1.
-
-La legge sull'organizzazione dei servizi psichiatrici e dei pensionati cantonali per persone portatrici di handicap
+1. La legge sull'organizzazione dei servizi psichiatrici e dei pensionati cantonali per persone portatrici di handicap
 psichici del Cantone dei Grigioni (Legge sull'organizzazione della psichiatria) del 10 giugno 2001 (CSC 500.900)
-Art. 12 Personale
+Art.
+
+12
+
+Personale
 1. In generale
+
 I rapporti di lavoro sono di diritto pubblico e si conformano alla legge sul rapporto di lavoro dei collaboratori del
 Cantone dei Grigioni (Legge sul personale, LCPers).
-Art. 12a 2. Impugnabilità di decisioni in materia di diritto del personale
+Art.
+
+12a
+
+2. Impugnabilità di decisioni in materia di diritto del personale
+
 1 Dinanzi alla Commissione amministrativa possono essere impugnate con ricorso amministrativo
 
 a)
 
-decisioni in materia di diritto del personale della presidenza della Commissione amministrativa e dalla
+decisioni in materia di diritto del personale della presidenza
 Direzione;
 
 b)
 
-decisioni in materia di diritto del personale per le quali è ammessa l'impugnazione dinanzi al Tribunale
+decisioni in materia di diritto del personale per le quali è
 amministrativo.
+
+della Commissione amministrativa e dalla
+ammessa l'impugnazione dinanzi al Tribunale
 
 2 Le decisioni in materia di diritto del personale del Presidente della Direzione, che non sono impugnabili dinanzi alla
 
-Commissione amministrativa, devono essere impugnate dinanzi alla presidenza della Commissione
-amministrativa.
+Commissione amministrativa, devono essere impugnate dinanzi alla presidenza della Commissione amministrativa.
 3 Le decisioni in materia di diritto del personale degli altri collaboratori, che non sono impugnabili dinanzi alla
 
 Commissione amministrativa, devono essere impugnate in prima istanza dinanzi al Presidente della Direzione e in
@@ -1215,26 +1225,32 @@ seconda istanza dinanzi alla presidenza della Commissione amministrativa.
 2.
 
 La legge sulla gestione finanziaria del Cantone dei Grigioni del 18 giugno 2004 (CSC 710.100)
-Art. 20 cpv. 2 lett. h)
+Art.
+
+20 cpv. 2 lett. h)
+
 per gli spostamenti di crediti nell'ambito delle spese per il personale dell'Amministrazione cantonale, nonché
-all'interno dei crediti per le spese per il materiale di un servizio e dei crediti di sviluppo delle singole categorie di
-strade;
-
-3.
-
-La legge sull'incompatibilità di funzionari ufficiali nel Cantone dei Grigioni (Legge sull'incompatibilità) del 3 marzo
+all'interno dei crediti per le spese per il materiale di un servizio e dei crediti di sviluppo delle singole categorie di strade;
+3. La legge sull'incompatibilità di funzionari ufficiali nel Cantone dei Grigioni (Legge sull'incompatibilità) del 3 marzo
 1968 (CSC 170.010)
-Art. 3
-Abrogato
-Art. 4
-Abrogato
+Art.
 
+3
+
+Abrogato
+Art.
+
+4
+
+Abrogato
 4.
 
 La legge sulla Cassa cantonale pensioni dei Grigioni (LCPG) del 16 giugno 2005 (CSC 170.450)
-Art. 30
-Abrogato
+Art.
 
+30
+
+Abrogato
 Art.
 
 72
@@ -1247,22 +1263,21 @@ affare, la loro competenza permane.
 2 Per la determinazione della retribuzione individuale per il 2007 fanno stato le disposizioni dell'ordinanza sul personale
 
 abrogate con la presente legge, in particolare l'articolo 14 capoversi da 3 a 5.
-3 I collaboratori che sono stati nominati in un'autorità prima dell'entrata in vigore della presente legge, il cui mandato non
+3 I collaboratori che sono stati nominati in un'autorità prima dell'entrata in vigore della presente legge, il cui mandato
 
-è compatibile con l'assunzione presso il Cantone secondo l'articolo 58, possono esercitare il mandato fino allo scadere
-del periodo di carica.
-
+non è compatibile con l'assunzione presso il Cantone secondo l'articolo 58, possono esercitare il mandato fino allo
+scadere del periodo di carica.
 Art.
 
 73
 
 Referendum ed entrata in vigore
 
-1 La presente legge è soggetta a referendum facoltativo 5 .
-2 Il Governo stabilisce l'entrata in vigore 6 della presente legge.
+1 La presente legge è soggetta a referendum facoltativo 6 .
+2 Il Governo stabilisce l'entrata in vigore 7 della presente legge.
 3 L'articolo 65 capoverso 5 entra in vigore soltanto se viene approvata la revisione parziale dell'articolo 50 della
 
-Costituzione cantonale 7 .
+Costituzione cantonale 8 .
 Note finali
 1
 
@@ -1278,16 +1293,21 @@ Pagina 1989
 
 4
 
-RS 220
+Abrogazione giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag. 2007
+con DG del 16 apr. 2007
 
 5
 
-Il termine di referendum è scaduto inutilizzato il 27 dic. 2006.
+RS 220
 
 6
 
-Posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Il termine di referendum è scaduto inutilizzato il 27 dic. 2006.
 
 7
+
+Posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
+8
 
 La revisione parziale è stata accettata dal Popolo il 24 sett. 2006

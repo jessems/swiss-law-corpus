@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49934/rm"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/49947/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -17,9 +17,11 @@ sa basond sin ils art. 31 e 50 da la constituziun chantunala 2 ,
 suenter avair gì invista da la missiva da la regenza dals 7 da mars 2006 3 ,
 concluda:
 I.
-Art.
 
 Disposiziuns generalas
+
+Art.
+
 1
 
 Politica da persunal
@@ -70,9 +72,8 @@ Dretg subsidiar e dretg divergent
 1 Sch'i na po betg vegnir prendida ina prescripziun or da questa lescha u or da sias disposiziuns executivas, valan
 
 cumplementarmain las disposiziuns dal dretg d'obligaziuns.
-2 Per empruvar durant in temp limità novs models da gestiun publica po la regenza divergiar da las disposiziuns da la
+2 ... 4
 
-lescha dal persunal per singuls posts da servetsch.
 II.
 Art.
 
@@ -88,7 +89,8 @@ Art.
 
 6
 
-Natira giuridica e spezia d'engaschament
+Natira giuridica
+e spezia d'engaschament
 
 Las relaziuns da lavur vegnan cumenzadas cun in contract da dretg public.
 Art.
@@ -177,7 +179,7 @@ Art.
 
 Consequenzas en cas d'ina desditga abusiva u nungiustifitgada
 
-En cas d'ina desditga abusiva u nungiustifitgada en il senn dal dretg d'obligaziuns 4 u da l'artitgel 9 alinea 2 importa
+En cas d'ina desditga abusiva u nungiustifitgada en il senn dal dretg d'obligaziuns 5 u da l'artitgel 9 alinea 2 importa
 l'indemnisaziun maximalmain dudesch salaris mensils.
 Art.
 
@@ -655,13 +657,15 @@ fin al 49avel onn da vegliadetgna
 
 b)
 
-dal 50avel fin al 59avel onn da vegliadetgna
+dal 50avel fin al 59avel onn da
+vegliadetgna
 
 5 emnas
 
 c)
 
-a partir dal 60avel onn da vegliadetgna
+a partir dal 60avel onn da
+vegliadetgna
 
 6 emnas
 
@@ -848,9 +852,11 @@ a)
 prender domicil en in tschert lieu u en in tschert territori;
 
 b)
-Art.
 
 retrair in'abitaziun da servetsch.
+
+Art.
+
 54
 
 Vestgadira da lavur e da protecziun
@@ -948,6 +954,7 @@ Cumissiun dal persunal
 1. incumbensas
 
 1 La cumissiun dal persunal è l'interlocutura e l'organ consultativ da la regenza en chaussas dal persunal.
+
 2 Ad ella vegnan suttamessas fatschentas dal persunal impurtantas sco midadas da la lescha dal persunal e da
 
 l'ordinaziun dal persunal e la fixaziun da la cumpensaziun da chareschia.
@@ -955,7 +962,8 @@ Art.
 
 62
 
-2. cumposiziun ed elecziun
+2. cumposiziun
+ed elecziun
 
 1 La cumissiun dal persunal sa cumpona dad indesch commembras e commembers e da diesch substitutas e substituts.
 2 La scheffa u il schef dal departament da finanzas maina il presidi. La regenza elegia las ulteriuras commembras ed ils
@@ -979,7 +987,8 @@ Art.
 
 63
 
-Cumpetenzas d'engaschament e da desditga
+Cumpetenzas d'engaschament
+e da desditga
 
 1 Cun resalva d'autras disposiziuns èn cumpetents per ils engaschaments e per las desditgas:
 
@@ -1055,7 +1064,6 @@ Contestabladad da decisiuns concernent il dretg da persunal
 1 Cunter decisiuns dals departaments, da la chanzlia chantunala e dals posts da servetsch concernent il dretg da
 
 persunal po vegnir fatg recurs administrativ.
-
 2 Cunter decisiuns dals posts da servetsch concernent il dretg da persunal po vegnir fatg recurs tar ils departaments,
 
 cunter decisiuns dals departaments e da la chanzlia chantunala concernent il dretg da persunal po vegnir fatg recurs tar
@@ -1194,22 +1202,30 @@ Art.
 Midada dal dretg vertent
 
 Cun l'entrada en vigur da questa lescha vegnan midads ils relaschs qua sutvart sco suonda:
-1.
-
-Lescha davart l'organisaziun dals servetschs psichiatrics chantunals e da las chasas chantunalas da
+1. Lescha davart l'organisaziun dals servetschs psichiatrics chantunals e da las chasas chantunalas da
 dimora per persunas cun impediments psichics dal chantun Grischun (lescha davart l'organisaziun da la
 psichiatria) dals 10 da zercladur 2001 (DG 500.900)
-Art. 12 Persunal
+Art.
+
+12
+
+Persunal
 1. en general
+
 Las relaziuns da lavur èn da natira da dretg public e sa drizzan tenor la lescha davart la relaziun da lavur da las
 collavuraturas e dals collavuraturs dal chantun Grischun (lescha dal persunal, LP).
-Art. 12a 2. contestabladad da decisiuns concernent il dretg da persunal
+Art.
+
+12a
+
+2. contestabladad da decisiuns concernent il dretg da persunal
+
 1 Tar la cumissiun administrativa po vegnir fatg recurs administrativ cunter:
 
 a)
 
-decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas dal presidi da la cumissiun
-administrativa e da la direcziun;
+decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas dal presidi da la cumissiun administrativa e da
+la direcziun;
 
 b)
 
@@ -1218,36 +1234,43 @@ administrativa.
 
 2 Cunter decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas da la presidenta u dal president da la
 
-direcziun, cunter las qualas in recurs tar la cumissiun administrativa è exclus, po vegnir fatg recurs tar il presidi da
-la cumissiun administrativa.
+direcziun, cunter las qualas in recurs tar la cumissiun administrativa è exclus, po vegnir fatg recurs tar il presidi da la
+cumissiun administrativa.
 3 Decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas da las ulteriuras collavuraturas e dals ulteriurs
 
-collavuraturs, cunter las qualas in recurs tar la cumissiun administrativa è exclus, pon vegnir contestadas en
-emprima instanza tar la presidenta u tar il president da la direcziun ed en segunda instanza tar il presidi da la
-cumissiun administrativa.
+collavuraturs, cunter las qualas in recurs tar la cumissiun administrativa è exclus, pon vegnir contestadas en emprima
+instanza tar la presidenta u tar il president da la direcziun ed en segunda instanza tar il presidi da la cumissiun
+administrativa.
 2.
+Art.
 
 Lescha davart las finanzas dal chantun Grischun dals 18 da zercladur 2004 (DG 710.100)
-Art. 20 al. 2 lit. h
-per spustaments da credits en il sectur dals custs da persunal da l'administraziun chantunala sco er mintgamai
-entaifer ils credits dals custs reals d'in post da servetsch ed entaifer ils credits da cumplettaziun da las singulas
-categorias da vias;
+20 al. 2 lit. h
 
-3.
-
-Lescha davart l'incumpatibilitad d'uffizis en il chantun Grischun (lescha d'incumpatibilitad) dals 3 da mars
+per spustaments da credits en il sectur dals custs da persunal da l'administraziun chantunala sco er mintgamai entaifer
+ils credits dals custs reals d'in post da servetsch ed entaifer ils credits da cumplettaziun da las singulas categorias da
+vias;
+3. Lescha davart l'incumpatibilitad d'uffizis en il chantun Grischun (lescha d'incumpatibilitad) dals 3 da mars
 1968 (DG 170.010)
-Art. 3
-abolì
-Art. 4
-abolì
+Art.
 
+3
+
+abolì
+Art.
+
+4
+
+abolì
 4.
 
 Lescha davart la cassa da pensiun chantunala dal Grischun (LCPG) dals 16 da zercladur 2005 (DG 170.450)
-Art. 30
-abolì
 
+Art.
+
+30
+
+abolì
 Art.
 
 72
@@ -1270,11 +1293,11 @@ Art.
 
 Referendum ed entrada en vigur
 
-1 Questa lescha è suttamessa al referendum facultativ 5 .
-2 La regenza fixescha il termin da l'entrada en vigur 6 da questa lescha.
+1 Questa lescha è suttamessa al referendum facultativ 6 .
+2 La regenza fixescha il termin da l'entrada en vigur 7 da questa lescha.
 3 L'artitgel 65 alinea 5 entra mo en vigur, sche la revisiun parziala da l'artitgel 50 da la constituziun chantunala vegn
 
-acceptada 7 .
+acceptada 8 .
 annotaziun finala
 1
 
@@ -1290,16 +1313,21 @@ pagina 1989
 
 4
 
-CS 220
+abolì tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 5
 
-il termin da referendum è scadì ils 27 da december 2006 senza esser vegnì duvrà
+CS 220
 
 6
 
-messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
+il termin da referendum è scadì ils 27 da december 2006 senza esser vegnì duvrà
 
 7
+
+messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
+
+8
 
 questa revisiun parziala è vegnida acceptada dal pievel ils 24 da settember 2006
