@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Gesetz)"
 lang: "de"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20000501-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 641.71
 
 (CO2-Gesetz)
-vom 8. Oktober 1999 (Stand am 18. April 2000)
+vom 8. Oktober 1999 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 74 und 89 der Bundesverfassung1,
@@ -38,9 +38,8 @@ Reduktionsziel
 1 Die CO2-Emissionen aus der energetischen Nutzung fossiler Energieträger sind bis
 
 zum Jahr 2010 gegenüber 1990 gesamthaft um 10 Prozent zu vermindern. Massgebend für die Erreichung dieses Ziels ist der Durchschnitt der Jahre 2008 bis 2012.
-2 Die Emissionen aus der energetischen Nutzung fossiler Brennstoffe sind gesamt-
 
-haft um 15 Prozent und die Emissionen aus fossilen Treibstoffen (ohne Flugtreibstoffe für internationale Flüge) sind gesamthaft um 8 Prozent zu vermindern.
+2 Die Emissionen aus der energetischen Nutzung fossiler Brennstoffe sind gesamthaft um 15 Prozent und die Emissionen aus fossilen Treibstoffen (ohne Flugtreibstoffe für internationale Flüge) sind gesamthaft um 8 Prozent zu vermindern.
 3 Der Bundesrat setzt sich für eine Begrenzung der Emissionen aus Flugtreibstoffen
 
 für internationale Flüge ein und regelt sie im Rahmen internationaler Abkommen.
@@ -48,6 +47,7 @@ für internationale Flüge ein und regelt sie im Rahmen internationaler Abkommen
 
 Gesamtmenge der Emissionen berechnet sich nach Massgabe der in der
 Schweiz für die energetische Nutzung in Verkehr gebrachten fossilen Energieträger.
+
 5 Der Bundesrat kann in Zusammenarbeit mit den betroffenen Kreisen Ziele für ein-
 
 zelne Bereiche der Volkswirtschaft festlegen.
@@ -114,11 +114,9 @@ Art. 6
 
 Einführung der Abgabe
 
-1 Ist
+1 Ist absehbar, dass das Reduktionsziel mit den Massnahmen nach Artikel 3 Absatz 1
 
-absehbar, dass das Reduktionsziel mit den Massnahmen nach Artikel 3
-Absatz 1 allein nicht erreicht wird, führt der Bundesrat die CO2-Abgabe ein.
-
+allein nicht erreicht wird, führt der Bundesrat die CO2-Abgabe ein.
 2 Er berücksichtigt dabei insbesondere:
 
 2
@@ -169,18 +167,14 @@ Art. 8
 Abgabepflicht
 
 Abgabepflichtig sind:
-a.
-
-für die Abgabe auf Kohle: die bei der Einfuhr nach dem Zollgesetz vom
-1. Oktober 19254 Zahlungspflichtigen sowie die Hersteller und Erzeuger im
+a.4 für die Abgabe auf Kohle: die bei der Einfuhr nach dem Zollgesetz vom
+18. März 20055 Zahlungspflichtigen sowie die Hersteller und Erzeuger im
 Inland;
-
 b.
-
-für die Abgabe auf den übrigen fossilen Energieträgern: die nach dem Mineralölsteuergesetz vom 21. Juni 19965 steuerpflichtigen Personen.
 
 Art. 9
 
+für die Abgabe auf den übrigen fossilen Energieträgern: die nach dem Mineralölsteuergesetz vom 21. Juni 19966 steuerpflichtigen Personen.
 Abgabebefreiung
 
 1 Wer grosse Mengen von fossilem Brenn- oder Treibstoff verbraucht oder wer
@@ -199,21 +193,15 @@ mehrere Verbraucher von fossilen Brenn- und Treibstoffen gemeinsam;
 
 c. energieintensive Unternehmen, wenn ihre Belastung durch die CO2-Abgabe
 mehr als 1 Prozent ihres Bruttoproduktionswertes beträgt.
-3 Die Verpflichtung umfasst mindestens:
 
 3
 4
 5
-
-a.
-
-eine CO2-Begrenzung bis zum Jahr 2010;
-
-b.
-
-die Erstellung eines Massnahmenplanes;
+6
 
 SR 641.61
+Fassung gemäss Anhang Ziff. 10 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
 SR 631.0
 SR 641.61
 
@@ -222,6 +210,16 @@ SR 641.61
 641.71
 
 Steuern
+
+3 Die Verpflichtung umfasst mindestens:
+
+a.
+
+eine CO2-Begrenzung bis zum Jahr 2010;
+
+b.
+
+die Erstellung eines Massnahmenplanes;
 
 c.
 
@@ -262,7 +260,7 @@ gemessen an ihrem Betrag einen unverhältnismässigen Aufwand erfordern würde.
 
 die Abgabe, von der er befreit wurde, einschliesslich Zinsen nachzuzahlen. Diese
 Nachzahlungspflicht verjährt fünf Jahre nach Festlegung der Abgabepflicht. Im
-weiteren kann die Steuerbehörde jederzeit Sicherstellung verlangen.
+Weiteren kann die Steuerbehörde jederzeit Sicherstellung verlangen.
 Art. 10
 
 Verwendung des Abgabeertrags
@@ -281,20 +279,11 @@ teilt. Der Bundesrat regelt Art und Verfahren der Verteilung. Er kann die Kanton
 mit der Verteilung beauftragen.
 4 Der Anteil der Wirtschaft wird an die Arbeitgeber und Arbeitgeberinnen entspre-
 
-chend dem abgerechneten massgebenden Lohn der Arbeitnehmer und Arbeitnehmerinnen (Art. 5 AHVG6) über die AHV-Ausgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
+chend dem abgerechneten massgebenden Lohn der Arbeitnehmer und Arbeitnehmerinnen (Art. 5 AHVG7) über die AHV-Ausgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
 5 Wer nach Artikel 9 von der CO2-Abgabe befreit ist, erhält keine Rückerstattung
-
 nach Absatz 4.
-Art. 11
 
-Verfahren
-
-1 Der Bundesrat regelt das Verfahren für die Erhebung und die Rückerstattung der
-
-Abgabe auf Kohle. Bei der Ein- und Ausfuhr gelten die Verfahrensbestimmungen
-der Zollgesetzgebung.
-
-6
+7
 
 4
 
@@ -304,6 +293,14 @@ SR 831.10
 
 CO2-Gesetz
 
+Art. 11
+
+Verfahren
+
+1 Der Bundesrat regelt das Verfahren für die Erhebung und die Rückerstattung der
+
+Abgabe auf Kohle. Bei der Ein- und Ausfuhr gelten die Verfahrensbestimmungen
+der Zollgesetzgebung.
 2 Für die Erhebung und die Rückerstattung der Abgabe auf den übrigen fossilen
 
 Energieträgern gelten die Verfahrensbestimmungen der Mineralölsteuergesetzgebung.
@@ -312,7 +309,7 @@ Energieträgern gelten die Verfahrensbestimmungen der Mineralölsteuergesetzgebu
 Vollzugsaufgaben auf geeignete Organisationen übertragen.
 4 Der Rechtsmittelweg richtet sich nach Artikel 34 ff. des Mineralölsteuergesetzes
 
-vom 21. Juni 19967.
+vom 21. Juni 19968.
 
 3. Abschnitt: Straf- und Schlussbestimmungen
 Art. 12
@@ -324,9 +321,10 @@ Abgabenhinterziehung
 verschafft, namentlich die CO2-Abgabe hinterzieht oder eine unrechtmässige Befreiung, Vergütung oder Rückerstattung von Abgaben erwirkt, wird mit Busse bis
 zum Dreifachen des unrechtmässigen Vorteils bestraft.
 2 Versuch und Gehilfenschaft sind strafbar.
-3 Wer durch fahrlässiges Verhalten für sich oder einen anderen einen unrechtmässigen Abgabevorteil erwirkt, wird mit Busse bis zum Einfachen des unrechtmässigen
-Vorteils bestraft.
+3 Wer durch fahrlässiges Verhalten für sich oder einen anderen einen unrechtmäs-
 
+sigen Abgabevorteil erwirkt, wird mit Busse bis zum Einfachen des unrechtmässigen
+Vorteils bestraft.
 Art. 13
 
 Abgabegefährdung
@@ -348,14 +346,9 @@ c.
 in einem Antrag auf Befreiung, Vergütung oder Rückerstattung von Abgaben oder als auskunftspflichtige Person unwahre Angaben macht, erhebliche
 Tatsachen verschweigt, über solche Tatsachen unwahre Belege vorlegt; oder
 
-d. für die Abgabeerhebung massgebende Daten und Gegenstände nicht oder
-unrichtig deklariert.
-2 In schweren Fällen oder bei Rückfall kann eine Busse bis zu 30 000 Franken oder,
+d. für die Abgabeerhebung massgebende Daten und Gegenstände nicht oder unrichtig deklariert.
 
-sofern dies einen höheren Betrag ergibt, bis zum Einfachen der gefährdeten Abgabe
-ausgesprochen werden.
-
-7
+8
 
 SR 641.61
 
@@ -363,15 +356,19 @@ SR 641.61
 
 641.71
 
-Art. 14
-
 Steuern
+
+2 In schweren Fällen oder bei Rückfall kann eine Busse bis zu 30 000 Franken oder,
+
+sofern dies einen höheren Betrag ergibt, bis zum Einfachen der gefährdeten Abgabe
+ausgesprochen werden.
+Art. 14
 
 Verhältnis zum Verwaltungsstrafrechtsgesetz
 
 1 Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März
 
-19748 verfolgt und beurteilt.
+19749 verfolgt und beurteilt.
 2 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
 3 Erfüllt eine Handlung zugleich den Tatbestand einer Widerhandlung nach Absatz 1
 
@@ -404,12 +401,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2000 9
+Datum des Inkrafttretens: 1. Mai 2000 10
 
-8
 9
+10
 
 6
 
 SR 313.0
-BRB vom 5. April 2000 (jAS 2000 985).
+BRB vom 5. April 2000 (AS 2000 985).
