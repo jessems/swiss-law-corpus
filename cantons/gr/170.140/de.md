@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50112/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/50117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -131,7 +131,8 @@ Art.
 
 8
 
-Feier Standespräsidentin, -präsident
+Feier Standespräsidentin,
+-präsident
 
 1 Die Feier zur Wahl der Standespräsidentin oder des Standespräsidenten findet am letzten Tag der Augustsession statt.
 2 Der Kanton beteiligt sich mit einem angemessenen Beitrag an den Kosten der Feier.
@@ -206,8 +207,8 @@ Verfahren bei Abstimmungen selbstständig.
 a)
 
 die Koordination der Ratsarbeit, insbesondere die Gewährleistung der Zusammenarbeit und der Information der
-
 Kommissionen;
+
 b)
 
 die Zuweisung von Geschäften zur Vorbereitung an die Kommissionen;
@@ -516,7 +517,7 @@ Arbeiten;
 
 c)
 
-berät den Landesbericht und weitere Berichte zuhanden des Grossen Rates vor;
+6 berät weitere Berichte zuhanden des Grossen Rates vor;
 
 d)
 
@@ -529,7 +530,7 @@ e)
 
 f)
 
-instruiert im Sinne von Artikel 56 des Grossratsgesetzes 6 an den Grossen Rat gerichtete Aufsichtsbeschwerden
+instruiert im Sinne von Artikel 56 des Grossratsgesetzes 7 an den Grossen Rat gerichtete Aufsichtsbeschwerden
 gegen die Regierung.
 
 3 Die Geschäftsprüfungskommission als Finanzprüfungsinstanz:
@@ -540,7 +541,7 @@ a)
 
 b)
 
-prüft das Budget, die Nachtragskreditgesuche und die Staatsrechnung;
+8 prüft das Budget, die Nachtragskreditgesuche und den Geschäftsbericht;
 
 c)
 
@@ -559,7 +560,7 @@ vorlegen will.
 
 a)
 
-…7
+…9
 
 b)
 
@@ -643,7 +644,7 @@ Erwahrung der Regierungsratswahlen;
 
 c)
 
-Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz 8 ;
+Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz 10 ;
 
 d)
 
@@ -935,8 +936,8 @@ Amtsjahr als Präsidialzulage.
 2 Die Spesenentschädigung beträgt für die Teilnahme an Kommissionssitzungen ausserhalb der Session 60 Franken.
 
 Kann der Wohnsitz nach Schluss der Kommissionssitzung bei Benützung der öffentlichen Verkehrsmittel nicht erreicht
-werden, beträgt die Spesenentschädigung 210 Franken. Das Gleiche gilt, wenn ein Ratsmitglied bei Benützung
-der öffentlichen Verkehrsmittel nicht rechtzeitig zur Kommissionssitzung erscheinen kann.
+werden, beträgt die Spesenentschädigung 210 Franken. Das Gleiche gilt, wenn ein Ratsmitglied bei Benützung der
+öffentlichen Verkehrsmittel nicht rechtzeitig zur Kommissionssitzung erscheinen kann.
 3 Für die Reise zu solchen Sitzungen haben die Mitglieder Anspruch auf eine Kilometerentschädigung nach den für das
 
 kantonale Personal geltenden Bestimmungen.
@@ -987,17 +988,18 @@ Art.
 
 44
 
-Sitzungsort und -zeiten
+Sitzungsort und
+-zeiten
 
 1 Der Grosse Rat versammelt sich ordentlicherweise in der Stadt Chur.
 2 Der Vormittag des ersten Tages der Session steht gewöhnlich für Fraktionssitzungen zur Verfügung.
 3 Die Ratssitzungen dauern in der Regel:
 
-–
+-
 
 Vormittag von 08.15 bis 12.00 Uhr
 
-–
+-
 
 Nachmittag von 14.00 bis 18.00 Uhr.
 
@@ -1072,8 +1074,8 @@ Eintreten
 
 Bei Sachvorlagen behandelt der Rat zunächst die Eintretensfrage. Liegt kein begründeter Antrag der Regierung oder bei
 Vorlagen über Anträge auf Direktbeschluss und parlamentarische Initiativen der zuständigen Vorberatungskommission
-vor, kann Eintreten nur mit Zweidrittelmehrheit beschlossen werden.
 
+vor, kann Eintreten nur mit Zweidrittelmehrheit beschlossen werden.
 Art.
 
 50
@@ -1174,7 +1176,6 @@ Diskussionspunkt sprechen.
 
 Zweidrittelmehrheit zu, so erhalten nur noch bereits angemeldete Rednerinnen und Redner und die Mitglieder der
 Regierung das Wort. Artikel 57 bleibt vorbehalten.
-
 3 Ausnahmen von den in Absatz 1 genannten Einschränkungen kann der Rat mit Zweidrittelmehrheit beschliessen.
 4 Die Bestimmungen dieses Artikels gelten nicht für die Behandlung von Beschwerden.
 5 Es ist stets gestattet, das Wort zu begehren, um die Beachtung der Geschäftsordnung zu verlangen, Ordnungsanträge
@@ -1259,6 +1260,7 @@ Stichentscheid
 
 Die Präsidentin oder der Präsident stimmt mit. Stehen die Stimmen ein, so entscheidet sie oder er, und zwar ohne
 Rücksicht auf die schon abgegebene Stimme.
+
 4.
 Art.
 
@@ -1309,7 +1311,7 @@ sie nicht die richtige Form aufweisen;
 b)
 
 der Gegenstand des Vorstosses in der laufenden Legislaturperiode schon einmal beraten wurde und die Sachlage
-sich in der Zwischenzeit nicht geändert hat;
+sich in der Zwischenzeit nicht geändert hat ;
 
 c)
 
@@ -1456,11 +1458,11 @@ der Gegenstand von der Regierung als Vorlage vorbereitet und innerhalb eines hal
 vorgelegt wird.
 
 4 Wenn die Rückweisung nicht akzeptiert wird, entscheidet der Grosse Rat endgültig.
+
 5 Die Standespräsidentin oder der Standespräsident stellt nach der Beratung durch Abstimmung fest, ob die
 
 parlamentarische Initiative von der Mehrheit der anwesenden Ratsmitglieder vorläufig unterstützt wird. Trifft dies zu, wird
 die Initiative einer Kommission zur Vorberatung überwiesen.
-
 Art.
 
 74
@@ -1505,7 +1507,7 @@ Wahlvorbereitung
 
 1 Die Präsidentenkonferenz nimmt die notwendigen Abklärungen zur Besetzung der Ämter gemäss Artikel 36 Ziffern 3
 
-und 4 der Kantonsverfassung 9 vor.
+und 4 der Kantonsverfassung 11 vor.
 2 Vorschläge müssen der Konferenz in der Regel bis zwei Monate vor der Wahl schriftlich eingereicht werden. Als
 
 Unterlagen sind ein Lebenslauf der kandidierenden Person sowie Angaben zu Ausbildung, Beruf und spezifischer
@@ -1556,7 +1558,7 @@ Art.
 Anwendbares Recht
 
 Fragen, die in der Geschäftsordnung des Grossen Rates nicht geregelt sind, beurteilen sich sinngemäss nach den
-Bestimmungen des Gesetzes über die Ausübung der politischen Rechte im Kanton Graubünden 10 .
+Bestimmungen des Gesetzes über die Ausübung der politischen Rechte im Kanton Graubünden 12 .
 Art.
 
 81
@@ -1619,19 +1621,19 @@ Aufhebung bisherigen Rechts
 Mit dem In-Kraft-Treten dieser Geschäftsordnung werden nachfolgende Erlasse aufgehoben:
 1.
 
-Geschäftsordnung des Grossen Rates vom 29. Mai 1956 11 ;
+Geschäftsordnung des Grossen Rates vom 29. Mai 1956 13 ;
 
 2.
 
-Verordnung über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 31. Mai 1972 12 ;
+Verordnung über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 31. Mai 1972 14 ;
 
 3.
 
-Reglement für die Geschäftsprüfungskommission des Grossen Rates vom 26. September 1994 13 ;
+Reglement für die Geschäftsprüfungskommission des Grossen Rates vom 26. September 1994 15 ;
 
 4.
 
-Reglement für die Justizkommission des Grossen Rates vom 5. Oktober 1998 14 .
+Reglement für die Justizkommission des Grossen Rates vom 5. Oktober 1998 16 .
 
 Art.
 
@@ -1663,36 +1665,46 @@ BR 170.100
 
 6
 
-BR 170.100
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; am 1. Mai 2007 in Kraft
+getreten.
 
 7
 
-Aufgehoben gemäss GRP 2005/2006, 1299; B vom 7. März 2006; 1200; am 1. Januar 2007 in Kraft getreten.
+BR 170.100
 
 8
 
-BR 170.100
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; am 1. Mai 2007 in Kraft
+getreten.
 
 9
 
-BR 110.100
+Aufgehoben gemäss GRP 2005/2006, 1299; B vom 7. März 2006; 1200; am 1. Januar 2007 in Kraft getreten.
 
 10
 
-BR 150.100
+BR 170.100
 
 11
 
-aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 und 116 sowie weitere Änderungen gemäss Register AGS
+BR 110.100
 
 12
 
-AGS 1972, 136, AGS 1974, 658 und weitere Änderungen gemäss Register AGS
+BR 150.100
 
 13
 
-AGS 1994, 3205
+aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 und 116 sowie weitere Änderungen gemäss Register AGS
 
 14
+
+AGS 1972, 136, AGS 1974, 658 und weitere Änderungen gemäss Register AGS
+
+15
+
+AGS 1994, 3205
+
+16
 
 KA 2000, 658 und AGS 2003, 1490
