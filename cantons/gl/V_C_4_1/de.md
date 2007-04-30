@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/4/1"
 title: "Kaminfegertarif"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/34028/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/34030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6900"
 format: "pdf"
 ---
@@ -31,29 +31,29 @@ Der Kaminfeger wendet jene Reinigungsmethode an, die eine fachgemässe
 Reinigung gewährleistet.
 
 II. Entschädigung
-Art. 3
+Art. 3*
 Bemessung der Entschädigung
-Die Entschädigung bemisst sich nach Vorgabezeiten und Grundtaxe oder
-nach effektivem Zeitaufwand und Grundtaxe.
-Art. 4
-Tarif nach Vorgabezeit
+Die Entschädigung bemisst sich nach Richtzeiten und Grundtaxe oder nach
+effektivem Zeitaufwand und Grundtaxe.
+Art. 4*
+Tarif nach Richtzeit
 1
-Die Vorgabezeit entspricht einem durchschnittlichen Zeitaufwand bei
-einem normalen Verschmutzungsgrad. Mit der Vorgabezeit werden abgegolten:
+Die Richtzeit entspricht einem durchschnittlichen Zeitaufwand bei einem
+normalen Verschmutzungsgrad. Mit der Richtzeit werden abgegolten:
 a. objektbezogene Reinigungskosten;
 b. Benützung von Geräten, Werkzeugen und Maschinen;
 c. Beratung und Inkasso;
 d. Meldungen nach Artikel 19 des Brandschutzgesetzes.
 2
-Wird die Vorgabezeit aus Gründen, die in der Anlage liegen, um mehr als
-20 Prozent, mindestens aber 10 Minuten, über- oder unterschritten, so ist
-nach effektivem Zeitaufwand und Grundtaxe abzurechnen.
+Wird die Richtzeit aus Gründen, die in der Anlage liegen, um mehr als 20
+Prozent, mindestens aber 10 Minuten, über- oder unterschritten, so ist nach
+effektivem Zeitaufwand und Grundtaxe abzurechnen.
 
 1)
 
 GS V C/1/1
 
-1. 7. 2002 – 27
+1. 7. 2007– 32
 
 1
 
@@ -61,10 +61,11 @@ V C/4/1
 
 Kaminfegertarif
 
-Art. 5
-Tarif nach effektivem Zeitaufwand
+Art. 5*
+Tarif nach Aufwand
 Die Entschädigung nach Aufwand wird für Arbeiten angewendet, für die
-keine feste Vorgabezeit vorgesehen ist. Mit der Entschädigung nach effektivem Zeitaufwand werden abgegolten:
+keine feste Richtzeit vorgesehen ist. Mit der Entschädigung nach effektivem
+Zeitaufwand werden abgegolten:
 a. Reinigungskosten je Person im Objekt für Arbeiten an der Feuerungsanlage;
 b. Benützung von Geräten, Werkzeugen und Maschinen;
 c. Beratung und Inkasso;
@@ -72,10 +73,16 @@ d. Meldungen nach Artikel 19 des Brandschutzgesetzes.
 
 Art. 6
 Grundtaxe
-1 Mit der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem einzelnen Reinigungsobjekt nicht direkt zugerechnet werden können (Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen,
-Feuerpolizeirapportwesen, Bereitstellen und Versorgen der Geräte, Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und persönliche Reinigung des Kaminfegers gemäss Gesamtarbeitsvertrag).
+1 Mit
+
+der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem
+einzelnen Reinigungsobjekt nicht direkt zugerechnet werden können
+(Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen, Feuerpolizeirapportwesen, Bereitstellen und Versorgen der Geräte,
+Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und
+persönliche Reinigung des Kaminfegers gemäss Gesamtarbeitsvertrag).
 2
-Die Grundtaxe darf nur einmal pro selbständigen Haushalt verrechnet werden. Sie beträgt:
+Die Grundtaxe darf nur einmal pro selbstständigen Haushalt verrechnet
+werden. Sie beträgt:
 ab 1. Januar 1996 5 Minuten pro Haus
 ab 1. Januar 1997 10 Minuten pro Haus
 ab 1. Januar 1998 15 Minuten1) pro Haus
@@ -92,7 +99,7 @@ oder deren Vertreter ausgeführt werden. Zusatzarbeiten sind nicht vorgeschriebe
 2 Alkalische Heizkesselreinigungen, die aus Umweltschutz- und Energiespargründen empfohlen werden, erfolgen nur nach Absprache mit dem
 Anlagebesitzer.
 
-1) Gemäss Aenderung des Tarifanhangs vom 11. Juni 2002 ab 1. Juli 2002 17 Minuten
+1) Gemäss Änderung des Tarifanhangs vom 11. Juni 2002 ab 1. Juli 2002 17 Minuten
 
 2
 
@@ -102,7 +109,10 @@ V C/4/1
 
 Art. 8
 Besondere Fälle
-Bei Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen befahrbaren Strassen kann die benötigte Fusswegzeit nach Aufwand berechnet werden. Die aufgewendete Zeit wird auf die gereinigten Objekte aufgeteilt. Dasselbe gilt für Fahrbewilligungsgebühren und Transportkosten.
+Bei Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen
+befahrbaren Strassen kann die benötigte Fusswegzeit nach Aufwand
+berechnet werden. Die aufgewendete Zeit wird auf die gereinigten Objekte
+aufgeteilt. Dasselbe gilt für Fahrbewilligungsgebühren und Transportkosten.
 
 Art. 9
 Unmöglichkeit der Reinigung
@@ -110,10 +120,10 @@ Kann die ordentlich angekündigte Reinigung aus Verschulden des Eigentümers ode
 werden.
 
 Art. 10
-Ueberzeit
+Überzeit
 Für angeforderte Arbeiten ausserhalb der ordentlichen Arbeitszeit können
 folgende Zuschläge erhoben werden:
-Ueberzeit (18.00 –20.00, 6.00 –7.00 Uhr): 25 Prozent der Entschädigung nach
+Überzeit (18.00 –20.00, 6.00 –7.00 Uhr): 25 Prozent der Entschädigung nach
 Tarif; Samstags- und Nachtarbeit (20.00 – 6.00 Uhr): 50 Prozent der Entschädigung nach Tarif; Sonntagsarbeit: 100 Prozent der Entschädigung nach
 Tarif.
 
@@ -125,13 +135,13 @@ Brandschutz und Feuerwehr anerkannte Sonderentschädigungen für spezielle Arbei
 verrechnet werden.
 2
 Das benötigte Verbrauchsmaterial ist in der Entschädigung eingeschlossen; ausgenommen sind objektbezogene Kosten, insbesondere für Gas,
-Schlämmaterial und Konservierungsmittel.
+Schlämmmaterial und Konservierungsmittel.
 
 Art. 12
 Rechnungsstellung
 Der Kaminfeger muss dem Kunden eine detaillierte Rechnung bzw. einen
 detaillierten Arbeitsrapport aushändigen. Dieses Formular muss den Richtlinien der Glarner Fachstelle für Brandschutz und Feuerwehr entsprechen.
-1. 7. 2002 – 27
+1. 7. 2007– 32
 
 3
 
@@ -158,6 +168,10 @@ Art. 16
 Inkrafttreten
 Dieser Tarif samt Tarifanhang tritt auf den 1. Januar 1996 in Kraft. Er ersetzt
 den Kaminfegertarif vom 11. September 1993.
+Änderung des Tarifs:
+RR 1. Mai 2007
+(SBE 10. Bd. Heft 4 S. 205)
+Art. 3, 4, 5 Sachüberschrift und Ingress in Kraft ab 1. Mai 2007
 
 1)
 
@@ -165,137 +179,101 @@ den Kaminfegertarif vom 11. September 1993.
 
 GS III G/1
 
-V C/4/1
-
 Kaminfegertarif
 
+V C/4/1
+
 Tarifanhang
-(Ausgabe 1996)
-Vorgabezeiten
+(Ausgabe 2007)
+Richtzeiten
 1.
 
 Zentralheizungen
 (inkl. Kamin und Verbindungswege bis zu 3 m Länge)
 
-1.1. Leistung
+1.1.* Leistung
 kW
 
-kcal/h (1 kW = 860 kcal/h)
-
-Vorgabezeit in Minuten
+Richtzeit in Minuten
 
 bis
 30
+50
 30,1 – 40
-40,1 – 50
-50,1 – 60
-60,1 – 70
-70,1 – 80
-80,1 – 90
-90,1 – 100
-100,1 – 150
-150,1 – 200
-200,1 – 250
-250,1 – 300
-300,1 – 350
-350,1 – 400
-400,1 – 450
-450,1 – 500
-500,1 – 600
-600,1 – 700
-700,1 – 800
-800,1 – 900
-900,1 – 1000
-
-bis
-25 800
-25 801 – 34 400
-34 401 – 43 000
-43 001 – 51 600
-51 601 – 60 200
-60 201 – 68 800
-68 801 – 77 400
-77 401 – 86 000
-86 001 – 129 000
-129 001 – 172 000
-172 001 – 215 000
-215 001 – 258 000
-258 001 – 301 000
-301 001 – 344 000
-344 001 – 387 000
-387 001 – 430 000
-430 001 – 516 000
-516 001 – 602 000
-602 001 – 688 000
-688 001 – 774 000
-774 001 – 860 000
-
-50
 60
+40,1 – 50
 65
+50,1 – 60
 70
+60,1 – 70
 75
+70,1 – 80
 80
+80,1 – 90
 85
+90,1 – 100
 90
+100,1 – 150
 110
+150,1 – 200
 125
+200,1 – 250
 140
+250,1 – 300
 155
+300,1 – 350
 170
+350,1 – 400
 180
+400,1 – 450
 190
+450,1 – 500
 200
+500,1 – 600
 210
+600,1 – 700
 220
+700,1 – 800
 230
+800,1 – 900
 240
+900,1 – 1000
 250
-
 Anlagen mit einer Leistung von über 1000 kW
-
 nach Aufwand
-
-1.2. Zuschlag für Verbrennungshilfen und Einbauten
+1.2.* Zuschlag für Verbrennungshilfen und Einbauten
 bis 5:
-in der Heizungsvorgabezeit inbegriffen
-1/ Heizungsvorgabezeit
+in den Richtzeiten Heizkessel inbegriffen
+1
+⁄10 der Richtzeit Heizkessel
 ab 6:
-10
 1.3. Reinigung von Filteranlagen
-2.
-
 nach Aufwand
-
-Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei Züge
-bis 20 kW (17 200 kcal/h)
-ab 20,1 kW (17201 kcal/h)
-Zuschlag für jeden weiteren Zug (2 Züge unter je 50 cm
-gelten als 1 Zug)
+2.* Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei Züge
+bis 20 kW
+45
+ab 20,1 kW
+55
+Zuschlag für jeden weiteren Zug (2 Züge unter je 50 cm gelten
+als 1 Zug)
+4
 Zuschlag für Bratöfen
-
-1. 7. 2002 – 27
-
-40
-50
 4
-4
-5
-
-V C/4/1
-
-Kaminfegertarif
-
-3.
-
-Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und dergleiche Anlagen
-Grundansatz inkl. ein Zug
-10
+3.* Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und dergleiche Anlagen
+Grundansatz inkl. einen Zug
+12
 Zuschlag für jeden weiteren Zug (2 Züge unter je 50 cm gelten
 als 1 Zug)
 4
 Zuschlag je Aufsatz
 6
+1. 7. 2007– 32
+
+5
+
+V C/4/1
+
+Kaminfegertarif
 
 4.
 
@@ -305,46 +283,42 @@ Zuschlag für jedes weitere Kochloch (als ein Kochloch gelten
 auch Bratöfen, aushebbare und eingebaute Schiffe und
 Kochplatten)
 Zuschlag für Warmwasser- und Boilereinbauten
-
-5.
-
-6.
-
-7.
-
-10
-4
-4
-
-Plattenherde
+5.* Plattenherde
 bis 30 dm2 Herdoberfläche
 Zuschlag für weitere 10 dm2 je
 Zuschlag für Warmwasser- und Boilereinbauten
 Zuschlag für Bratöfen
 
-16
-4
-4
-4
+6.
 
-Oelöfen
+Ölöfen
 bis 10 kW (8600 kcal/h), 1 Brenner
 ab 10,1 kW (8601 kcal/h), 1 Brenner
 Zuschlag für Ein- und Ausbau elektrische Zündung
 Verbrennungsluftventilator
 
+10
+4
+4
+18
+4
+4
+4
 20
 25
 5
 10
 
+7.
+
 Cheminées, Rauchkammern, Rauchküchen und dergleiche Anlagen
 nach Aufwand
-8. Kamine und Verbindungswege
-Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Kamine
-und bis 3 m lange Verbindungswege in der entsprechenden Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 8.4.
-verrechnet. Bei allen speziellen Zentralheizungen (Ziff. 2) und Einzelfeuerstellen (Ziff. 3 –7) werden Kontrolle und Reinigung des Kamins und
-von über 3 m langen Verbindungswegen separat berechnet.
+8.* Abgasanlagen und Verbindungswege
+Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Abgasanlage und bis 3 m lange Verbindungswege in der entsprechenden
+Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach
+Position 8.4. verrechnet. Bei allen speziellen Zentralheizungen (Ziff. 2)
+und Einzelfeuerstellen (Ziff. 3–7) werden Kontrolle und Reinigung der
+Abgasanlage und der Verbindungswege separat berechnet.
 8.1. Kamine
 bis 9,00 m Länge
 12
@@ -358,32 +332,31 @@ werden müssen
 nach Aufwand
 8.3. Ausbrennen
 nach Aufwand
-8.4. Verbindungswege
-3,00–5,00 m Länge
+8.4.* Verbindungswege von Einzelfeuerstellen
+1,00 – 5,00 m Länge
 6
-5,01–8,00 m Länge
+5,01 – 8,00 m Länge
 10
 8,01 und mehr m Länge
 nach Aufwand
 (für die Berechnung gelten zwei Winkel als 1 m Länge)
-6
-
-V C/4/1
-
-Kaminfegertarif
-
 9.
 
 Gasfeuerungen
 Feuerungs- und Rauchabzugsanlagen
 
-nach Aufwand
-
 10. Gewerbliche Feuerungsanlagen
 Nicht der Raumheizung dienend, in gewerblichen,
 industriellen und dergleichen Betrieben
+6
 
 nach Aufwand
+
+nach Aufwand
+
+V C/4/1
+
+Kaminfegertarif
 
 11. Kontrollarbeiten
 
@@ -407,15 +380,18 @@ Lehrlinge
 Fr. pro Minute
 Fr. pro Stunde
 
-1.13
-68. —
+1.18
+71. —
 
 –.44
 26.20
 
-Aenderung des Tarifanhangs:
+Änderungen des Tarifanhangs:
 RR 19. Februar/11. Juni 2002 (SBE 8. Bd. Heft 5 S. 285)
-Ziff. 12, 14 in Kraft ab 1. Juli 2002
+Ziff. 12, (14) in Kraft ab 1. Juli 2002
+RR 1. Mai 2007
+(SBE 10. Bd. Heft 4 S. 205)
+Ziff. 1.1., 1.2., 2, 3, 5, 8, 8.4., 14 in Kraft ab 1. Mai 2007
 
 1. 7. 2002 – 27
 
