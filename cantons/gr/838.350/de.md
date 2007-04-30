@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "838.350"
 title: "Kaminfegertarif"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/41028/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/41031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7870"
 format: "pdf"
 ---
@@ -158,23 +158,22 @@ a)
 
 Überzeit (18.00–20.00, 06.00–07.00 Uhr)
 
-+025 Prozent
-
 b)
 
 Samstags- und Nachtarbeit (20.00–06.00 Uhr)
-
-+050 Prozent
 
 c)
 
 Sonntagsarbeit
 
-+100 Prozent
-
 Art.
 
 14
+
++025 Prozent
++050 Prozent
+
++100 Prozent
 
 Sonderkosten
 
@@ -200,21 +199,22 @@ III.
 Art.
 
 Schlussbestimmungen
-16
+16 3
 
 Vollzug
 
-Das Feuerpolizeiamt Graubünden kann für die Anwendung dieses Tarifes Weisungen erteilen.
+Die Feuerpolizei kann für die Anwendung dieses Tarifes Weisungen erteilen.
 Art.
+1
 
 17
 
 Schlichtung von Streitigkeiten
 
-1 Beanstandungen von Rechnungen, die aufgrund dieses Tarifes gestellt worden sind, können innert 30 Tagen seit der
+4 Beanstandungen von Rechnungen, die aufgrund dieses Tarifes gestellt worden sind, können innert 30 Tagen seit der
 
-Rechnungsstellung durch den Kaminfeger dem kantonalen Feuerpolizeiamt zwecks Überprüfung und Schlichtung von
-Streitigkeiten eingereicht werden.
+Rechnungsstellung durch den Kaminfeger der Feuerpolizei zwecks Überprüfung und Schlichtung von Streitigkeiten
+eingereicht werden.
 2 Die Zuständigkeit des Zivilrichters bleibt vorbehalten.
 
 Art.
@@ -224,7 +224,7 @@ Art.
 Inkrafttreten
 
 Dieser Tarif samt Anhang tritt auf den 1. November 1995 in Kraft. Er ersetzt den Kaminfegertarif vom 27. Februar
-1984. 3
+1984. 5
 Tarifanhang
 I.
 
@@ -235,144 +235,310 @@ Vorgabezeiten
 ZENTRALHEIZUNGEN (INKL. KAMIN UND VERBINDUNGSWEGE BIS ZU 3 M LÄNGE)
 
 Leistung
-kW
+kw
 
 kcal/h (1 kW = 860 kcal/h)
 
 Vorgabezeit in Minuten
 
-bis – 30
-
-bis – 25 800
+25 800
 
 50
 
-30,1 – 40
+bis
 
-25 801 – 34 400
+–
+
+30
+
+bis
+
+30,1
+
+–
+
+40
+
+25 801
+
+–
+
+34 400
 
 60
 
-40,1 – 50
+40,1
 
-34 401 – 43 000
+–
+
+50
+
+34 401
+
+–
+
+43 000
 
 65
 
-50,1 – 60
+50,1
 
-43 001 – 51 600
+–
+
+60
+
+43 001
+
+–
+
+51 600
 
 70
 
-60,1 – 70
+60,1
 
-51 601 – 60 200
+–
+
+70
+
+51 601
+
+–
+
+60 200
 
 75
 
-70,1 – 80
+70,1
 
-60 201 – 68 800
+–
 
 80
 
-80,1 – 90
+60 201
 
-68 801 – 77 400
+–
 
-85
+68 800
 
-90,1 – 100
+80
 
-77 401 – 86 000
+80,1
+
+–
 
 90
 
-100,1 – 150
+68 801
 
-86 001 – 129 000
+–
+
+77 400
+
+85
+
+90,1
+
+–
+
+100
+
+77 401
+
+–
+
+86 000
+
+90
+
+100,1
+
+–
+
+150
+
+86 001
+
+–
+
+129 000
 
 110
 
-150,1 – 200
+150,1
 
-129 001 – 172 000
-
-125
-
-200,1 – 250
-
-172 001 – 215 000
-
-140
-
-250,1 – 300
-
-215 001 – 258 000
-
-155
-
-300,1 – 350
-
-258 001 – 301 000
-
-170
-
-350,1 – 400
-
-301 001 – 344 000
-
-180
-
-400,1 – 450
-
-344 001 – 387 000
-
-190
-
-450,1 – 500
-
-387 001 – 430 000
+–
 
 200
 
-500,1 – 600
+129 001
 
-430 001 – 516 000
+–
+
+172 000
+
+125
+
+200,1
+
+–
+
+250
+
+172 001
+
+–
+
+215 000
+
+140
+
+250,1
+
+–
+
+300
+
+215 001
+
+–
+
+258 000
+
+155
+
+300,1
+
+–
+
+350
+
+258 001
+
+–
+
+301 000
+
+170
+
+350,1
+
+–
+
+400
+
+301 001
+
+–
+
+344 000
+
+180
+
+400,1
+
+–
+
+450
+
+344 001
+
+–
+
+387 000
+
+190
+
+450,1
+
+–
+
+500
+
+387 001
+
+–
+
+430 000
+
+200
+
+500,1
+
+–
+
+600
+
+430 001
+
+–
+
+516 000
 
 210
 
-600,1 – 700
+600,1
 
-516 001 – 602 000
+–
+
+700
+
+516 001
+
+–
+
+602 000
 
 220
 
-700,1 – 800
+700,1
 
-602 001 – 688 000
+–
+
+800
+
+602 001
+
+–
+
+688 000
 
 230
 
-800,1 – 900
+800,1
 
-688 001 – 774 000
+–
+
+900
+
+688 001
+
+–
+
+774 000
 
 240
 
-900,1 – 1000
+900,1
 
-774 001 – 860 000
+–
+
+1000
+
+774 001
+
+–
+
+860 000
 
 250
 
 Anlagen mit einer Leistung von über 1000 kW
 1.2
 
-Zuschlag für Verbrennungshilfen und Einbauten bis 5
-in der Heizungsvorgabezeit inbegriffen ab 6 1/10
-Heizungsvorgabezeit
+Zuschlag für Verbrennungshilfen und Einbauten
+bis 5 in der Heizungsvorgabezeit inbegriffen
+ab 6 1/10 Heizungsvorgabezeit
 
 1.3
 
@@ -384,65 +550,71 @@ nach Aufwand
 
 nach Aufwand
 
-KOCHHERD-, KACHEL- UND BACKOFENZENTRALHEIZUNGEN, INKL. DREI ZÜGE
+6 Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei Züge
 
-bis 20 kW (17200 kcal/h)
+bis 20 kW
 
-40
+(17200 kcal/h)
 
-ab 20,1 kW (17201 kcal/h)
+45
 
-50
+ab 20,1 kW
 
-Zuschlag für jeden weiteren Zug (2 Züge unter je 50 cm gelten
-als 1 Zug)
+(17201 kcal/h)
+
+55
+
+Zuschlag für jeden weiteren Zug
+
+(2 Züge unter je 50 cm gelten als 1 Zug)
 
 4
 
 Zuschlag für Bratöfen
 
-4
-
 3.
 
-HEIZ-, SITZ-, TRAG-, KACHEL-, BADE-, BACKÖFEN UND DERGLEICHEN ANLAGEN
+4
+
+7 Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und dergleichen Anlagen
 
 Grundansatz inkl. 1 Zug
+Zuschlag für jeden weiteren Zug
 
-10
-
-Zuschlag für jeden weiteren Zug (2 Züge unter je 50 cm gelten
-als 1 Zug)
-Zuschlag je Aufsatz
-
-4.
+12
+(2 Züge unter je 50 cm gelten als 1 Zug)
 
 4
+
+Zuschlag je Aufsatz
+4.
+
 6
 
 LOCHHERDE
 
 Grundansatz inkl. 3 Kochlöcher
+Zuschlag für jedes weitere
+Kochloch
 
 10
-
-Zuschlag für jedes weitere Kochloch (als ein Kochloch gelten
-auch Bratöfen, aushebbare und eingebaute Schiffe und
+(als ein Kochloch gelten auch Bratöfen,
+aushebbare und eingebaute Schiffe und
 Kochplatten)
 
-4
-
-Zuschlag für Warmwasser- und Boilereinbauten
-
-4
+Zuschlag für Warmwasser- und
+Boilereinbauten
 
 5.
 
-PLATTENHERDE
+4
+4
+
+8 Plattenherde
 
 bis 30 dm2 Herdoberfläche
 
-16
+18
 
 Zuschlag für weitere 10 dm2 je
 
@@ -478,17 +650,18 @@ Verbrennungsluftventilator
 
 7.
 
-Cheminées, Rauchkammern, Rauchküchen und dergleichen Anlagen
+CHEMINéES, RAUCHKAMMERN, RAUCHKÜCHEN UND DERGLEICHEN ANLAGEN
 nach Aufwand
 
 8.
 
 KAMINE UND VERBINDUNGSWEGE
 
-Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in der
+9 Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in der
 entsprechenden Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 8.4 verrechnet. Bei allen
 speziellen Zentralheizungen (Ziff. 2) und Einzelfeuerstellen (Ziff. 3–7) werden Kontrolle und Reinigung des Kamins und
-von über 3 m langen Verbindungswegen separat berechnet.
+von über 1 m langen Verbindungswegen separat berechnet.
+
 8.1
 
 8.2
@@ -507,8 +680,7 @@ bis 9,00 m Länge
 20
 
 Steigbare Kamine
-Kamine, die zur Reinigung innen bestiegen werden
-müssen
+Kamine, die zur Reinigung innen bestiegen werden müssen
 
 nach Aufwand
 
@@ -520,8 +692,9 @@ nach Aufwand
 
 8.4
 
-Verbindungswege
-3,00–5,00 m Länge
+10 Verbindungswege
+
+1,00–5,00 m Länge
 
 06
 
@@ -530,12 +703,11 @@ Verbindungswege
 10
 
 8,01 und mehr m Länge
-
-nach Aufwand
-
 (für die Berechnung gelten zwei Winkel als 1 m Länge)
 
 9.
+
+nach Aufwand
 
 GASFEUERUNGEN
 
@@ -547,8 +719,8 @@ nach Aufwand
 
 GEWERBLICHE FEUERUNGSANLAGEN
 
-Nicht der Raumheizung dienend, in gewerblichen,industriellen
-und dergleichen Betrieben
+Nicht der Raumheizung dienend, in gewerblichen,industriellen und
+dergleichen Betrieben
 
 11.
 
@@ -569,21 +741,18 @@ ab 01.01.1998
 
 15
 
+11 Reinigung mit alkalischen Hilfsmitteln
+
 III.
 
-Reinigung mit alkalischen Hilfsmitteln
-
-Die Mehrkosten dürfen max. 50% der Kosten der mechanischen Reinigung ohne Grundtaxe betragen. In den Kosten
-sind der zeitliche Mehraufwand, das Material und die Entsorgungskosten eingeschlossen.
-4 Entschädigungsansätze (ohne Mehrwertsteuer)
+Die Mehrkosten der Reinigung mit alkalischen Hilfsmitteln dürfen max. 50 Prozent der Kosten der mechanischen
+Reinigung ohne Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand und das Material eingeschlossen.
+Die Entsorgungskosten können zu Selbstkosten verrechnet werden.
+12 Entschädigungsansätze (ohne Mehrwertsteuer)
 
 IV.
 
 Zeitaufwand
-
-pro Minute
-
-pro Stunde
 
 Meister und Geselle
 
@@ -593,55 +762,18 @@ Fr.
 
 Fr.
 
-bis 31.12.1996
+pro Minute
 
-1.03
+1.183
 
-–.39
+–.467
 
-bis 31.12.1997
+pro Stunde
 
-1.05
+71.–
 
-–.40
+28.–
 
-ab 01.01.1998
-
-1.08
-
-–.41
-
-ab 01.04.2002
-
-1.134
-
-–.43
-
-bis 31.12.1996
-
-61.70
-
-23.40
-
-bis 31.12.1997
-
-63.30
-
-24.–
-
-ab 01.01.1998
-
-65.–
-
-24.60
-
-ab 01.04.2002
-
-68.–
-
-25.80
-
-Die schrittweise jährliche Tariferhöhung darf auf Weisung des Preisüberwachers jeweils 10% nicht übersteigen.
 Endnoten
 1
 
@@ -653,8 +785,40 @@ Fassung gemäss RB vom 14. Februar 2002; am 1. April 2002 in Kraft getreten
 
 3
 
-AGS 1984, 1248 und Änderungen gemäss Sachwortregister BR
+Fassung gemäss RB vom 24. April 2007; am 1. Mai 2007 in Kraft getreten
 
 4
 
-Fassung gemäss RB vom 14. Februar 2002; am 1. April 2002 in Kraft getreten
+Fassung gemäss RB vom 24. April 2007; am 1. Mai 2007 in Kraft getreten
+
+5
+
+AGS 1984, 1248 und Änderungen gemäss Sachwortregister BR
+
+6
+
+Fassung gemäss RB vom 24. April 2007; am 1. Mai 2007 in Kraft getreten
+
+7
+
+Fassung gemäss RB vom 24. April 2007; am 1. Mai 2007 in Kraft getreten
+
+8
+
+Fassung gemäss RB vom 24. April 2007; am 1. Mai 2007 in Kraft getreten
+
+9
+
+Fassung gemäss RB vom 24. April 2007; am 1. Mai 2007 in Kraft getreten
+
+10
+
+Fassung gemäss RB vom 24. April 2007; am 1. Mai 2007 in Kraft getreten
+
+11
+
+Fassung gemäss RB vom 24. April 2007; am 1. Mai 2007 in Kraft getreten
+
+12
+
+Fassung gemäss RB vom 24. April 2007; am 1. Mai 2007 in Kraft getreten
