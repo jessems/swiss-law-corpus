@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordinanza del 28 maggio 1997 sull'approntamento delle prove d'origine"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20060101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,11 @@ sull’approntamento delle prove d’origine
 
 632.411.3
 
-del 28 maggio 1997 (Stato 4 aprile 2006)
+del 28 maggio 1997 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
-visto l’articolo 7 capoverso 2 della legge federale del 1° ottobre 19921 sulle dogane;
-visti gli articoli 4 e 5 della legge federale del 25 giugno 19822
-sulle misure economiche esterne,
+visti gli articoli 4, 5 e 7 capoverso 5 della legge federale del 25 giugno 19821 sulle
+misure economiche esterne,2
 ordina:
 Art. 1
 
@@ -54,9 +53,10 @@ i certificati d’origine sostitutivi modulo A;
 
 RU 1997 1382
 1
-RS 631.0
-2
 RS 946.201
+2
+Nuovo testo giusta il n. 21 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 3
 RS 632.421.0
 4
@@ -109,9 +109,9 @@ Esame preliminare
 
 1 L’esportatore può sottoporre, per esame preliminare, la richiesta di rilascio di un
 
-certificato di circolazione delle merci EUR.1 o EUR-MED alla competente Direzione di circondario delle dogane, a un ispettorato doganale designato dalla Direzione
-generale delle dogane, alla competente camera di commercio o alla Camera
-dell’industria e del commercio del Liechtenstein.12
+certificato di circolazione delle merci EUR.1 alla competente Direzione di circondario delle dogane, a un ufficio doganale designato dalla Direzione generale delle
+dogane, alla competente camera di commercio o alla Camera dell’industria e del
+commercio del Liechtenstein.12
 2 L’ufficio consultato esamina gli elementi determinanti.
 3 Se le condizioni per il rilascio del certificato di circolazione delle merci sono
 
@@ -142,11 +142,12 @@ come pure di tutti coloro che partecipano all’esportazione domiciliati in Sviz
 2
 
 Introdotta dal n. I dell’O del 17 mar. 2006, in vigore dal 1° gen. 2006 (RU 2006 1079).
-Non pubblicato nella RU; il Prot. può essere consultato sulle pagine internet del segretariato dell’AELS (http://secretariat.efta.int) in francese o in inglese oppure su quelle
+Non pubblicato nella RU; il Prot. può essere consultato sulle pagine Internet del
+segretariato dell’AELS (http://secretariat.efta.int) in francese o in inglese oppure su quelle
 dell’amministrazione delle dogane (http://www.ezv.admin.ch).
 RS 0.632.317.581
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 1° gen. 2006
-(RU 2006 1079).
+Nuovo testo giusta il n. 21 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 Approntamento delle prove d’origine
 
@@ -207,23 +208,23 @@ sulle tasse dell’amministrazione delle dogane.
 commercio riscuotono tasse conformemente all’ordinanza del 22 agosto 1984 sulle
 tasse dell’amministrazione delle dogane.
 
-Art. 11
-
-Infrazioni
-
-1 È punito con la multa fino a 40 000 franchi chiunque:
-
 13
 14
 
 RS 946.201
-RS 631.152.1
+[RU 1984 960, 2003 1126. RU 2007 1691 art. 6]. Vedi ora l’O del 4 apr. 2007 sugli
+emolumenti dell'Amministrazione federale delle dogane (RS 631.035).
 
 3
 
 632.411.3
+Art. 11
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Infrazioni
+
+1 È punito con la multa fino a 40 000 franchi chiunque:
 
 a.15 in un procedimento di rilascio di un certificato di circolazione delle merci
 EUR.1 o EUR-MED oppure di un certificato d’origine sostitutivo modulo A
@@ -274,7 +275,6 @@ Modifica del diritto vigente
 
 L’appendice (tariffa delle tasse) dell’ordinanza del 22 agosto 198418 sulle tasse
 dell’amministrazione delle dogane è modificata come segue:
-
 15
 16
 17
@@ -289,7 +289,7 @@ RS 313.0
 [RU 1973 703, 1974 1954, 1987 2665, 1992 823 art. 5 n. 1 1315 art. 5 n. 1, 1993 18
 art. 5 n. 1 1319 art. 5 1482 art. 5 n. 1 2272 art. 5 n. 1 2773 art. 5 2970 art. 5, 1994 670
 art. 3]
-RS 631.152.1. La modificazione qui appresso è inserita nell’O menzionata.
+[RU 1984 960, 2003 1126. RU 2007 1691 art. 6]
 
 Approntamento delle prove d’origine
 

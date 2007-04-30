@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Verordnung vom 28. Mai 1997 über die Ausstellung von Ursprungsnachweisen"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20060101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,11 @@ Verordnung
 
 632.411.3
 
-vom 28. Mai 1997 (Stand am 4. April 2006)
+vom 28. Mai 1997 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 7 Absatz 2 des Zollgesetzes1
-sowie auf die Artikel 4 und 5 des Bundesgesetzes vom 25. Juni 19822
-über aussenwirtschaftliche Massnahmen,
+gestützt auf die Artikel 4, 5 und 7 Absatz 5 des Bundesgesetzes vom
+25. Juni 19821 über aussenwirtschaftliche Massnahmen,2
 verordnet:
 Art. 1
 
@@ -46,15 +45,13 @@ Als Ursprungsnachweise im Sinne dieser Verordnung gelten:
 a.7 Warenverkehrsbescheinigungen EUR.1 und EUR-MED;
 b.8 Erklärungen auf der Rechnung und Erklärungen auf der Rechnung
 EUR-MED;
-c.
-
-Ersatzursprungszeugnisse nach Formular A;
 
 AS 1997 1382
 1
-SR 631.0
-2
 SR 946.201
+2
+Fassung gemäss Anhang 4 Ziff. 21 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 3
 SR 632.421.0
 4
@@ -74,9 +71,14 @@ Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 1. Jan. 2006
 1
 
 632.411.3
-d.
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+
+c.
+
+Ersatzursprungszeugnisse nach Formular A;
+
+d.
 
 Erklärungen, die inländische Lieferanten ihren inländischen Abnehmern
 über die Ursprungseigenschaft von Waren abgeben (Lieferantenerklärungen);
@@ -104,8 +106,7 @@ Vorprüfung
 
 1 Der Exporteur kann den Antrag auf Erteilung einer Warenverkehrsbescheinigung
 
-EUR.1 oder EUR-MED der zuständigen Zollkreisdirektion, einem von der Oberzolldirektion bezeichneten Zollinspektorat, der zuständigen Handelskammer oder
-der liechtensteinischen Industrie- und Handelskammer zur Vorprüfung unterbreiten.12
+EUR.1 oder EUR-MED der zuständigen Zollkreisdirektion, einer von der Oberzolldirektion bezeichneten Zollstelle, der zuständigen Handelskammer oder der liechtensteinischen Industrie- und Handelskammer zur Vorprüfung unterbreiten.12
 2 Die betreffende Stelle überprüft die massgeblichen Tatsachen.
 3 Sie bringt auf dem Antragsformular ein Visum an, wenn die Voraussetzungen für
 
@@ -135,8 +136,8 @@ Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 1. Jan. 2006
 In der AS nicht veröffentlicht; das Protokoll kann auf den Internetseiten des EFTASekretariats http://secretariat.efta.int in französischer oder englischer Sprache oder der
 Zollverwaltung http://www.ezv.admin.ch konsultiert werden.
 SR 0.632.317.581
-Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 1. Jan. 2006
-(AS 2006 1079).
+Fassung gemäss Anhang 4 Ziff. 21 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 Ausstellung von Ursprungsnachweisen
 
@@ -199,7 +200,8 @@ Verordnung Gebühren nach der Verordnung vom 22. August 1984 über die Gebühren
 
 13
 
-SR 631.152.1
+[AS 1984 960, 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007
+(SR 631.035).
 
 3
 
@@ -290,7 +292,7 @@ Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
 17
 
-SR 631.152.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+[AS 1984 960, 2003 1126. AS 2007 1691 Art. 6]
 
 5
 
