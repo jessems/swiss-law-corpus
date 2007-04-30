@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Ordonnance du 13 avril 2005 sur le transfert international des biens culturels (Ordonnance sur le transfert des biens culturels, OTBC)"
 short: "OTBC"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20050601-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transfert international des biens culturels
 444.11
 
 (Ordonnance sur le transfert des biens culturels, OTBC)
-du 13 avril 2005 (Etat le 3 mai 2005)
+du 13 avril 2005 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 31 de la loi du 20 juin 2003 sur le transfert des biens culturels (LTBC)1,
@@ -561,18 +561,19 @@ Section 8
 
 Procédure douanière
 
-Art. 23
+Art. 236
 
-Dédouanement
-(art. 19 LTBC)
+Placement sous régime douanier
 
-Le dédouanement s’effectue conformément à la législation douanière.
-
+Le placement sous régime douanier est régi par la législation douanière.
 5
+6
 
 8
 
 RS 172.021
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 Ordonnance sur le transfert des biens culturels
 
@@ -599,12 +600,12 @@ l’exportation de tels biens culturels à autorisation, celle-ci doit être pr�
 autorités douanières.
 Art. 25
 
-Déclaration douanière
+Déclaration en douane7
 (art. 19 LTBC)
 
 1 Quiconque importe, fait transiter ou exporte un bien culturel est tenu, dans la
 
-déclaration douanière:
+déclaration en douane:8
 a.
 
 d’indiquer le type d’objet;
@@ -614,28 +615,41 @@ b.
 de fournir des informations aussi précises que possible sur le lieu de sa
 fabrication ou, s’il s’agit du produit de fouilles ou de découvertes archéologiques ou paléontologiques, sur le lieu de sa découverte.
 
-2 Quiconque importe ou fait transiter un bien culturel est tenu de confirmer dans la
+2 Quiconque importe ou fait transiter un bien culturel est tenu d’indiquer dans la
 
-déclaration douanière que l’exportation hors d’un Etat partie du bien culturel n’est
-pas soumise à autorisation selon la législation de cet Etat.
+déclaration en douane si l’exportation du bien culturel hors d’un Etat partie est
+soumise à autorisation selon la législation de cet Etat.9
 3 Si l’importation, le transit ou l’exportation d’un bien culturel sont soumis à autori-
 
 sation conformément à l’art. 24, celle-ci doit être présentée aux autorités douanières.
-Art. 26
 
-Port franc
-(art. 19, al. 3, LTBC)
+7
+8
+9
 
-1 La personne assujettie au contrôle douanier annonce l’entreposage de biens cultu-
-
-rels par écrit au bureau de douane.
-2 L’annonce contient les documents et les informations requis à l’art. 25.
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 9
 
 444.11
 
 Langues. Arts. Culture
+
+Art. 26
+
+Entrepôts douaniers et dépôts francs sous douane10
+
+1 La personne assujettie à l’obligation de déclarer annonce par écrit au bureau de
+
+douane l’entreposage de biens culturels dans un entrepôt douanier ouvert, dans un
+entrepôt de marchandises de grande consommation ou dans un dépôt franc sous
+douane.11
+2 L’annonce contient les documents et les informations requis à l’art. 25.
 
 Section 9
 
@@ -669,7 +683,7 @@ Art. 28
 
 Modification du droit en vigueur
 
-L’ordonnance du 28 juin 2000 sur l’organisation du Département fédéral de l’intérieur6 est modifiée comme suit:
+L’ordonnance du 28 juin 2000 sur l’organisation du Département fédéral de l’intérieur12 est modifiée comme suit:
 Art. 6, al. 3, let. d
 ...
 Art. 29
@@ -678,8 +692,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 2005.
 
-6
+10
+11
+12
 
 10
 
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 RS 172.212.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.

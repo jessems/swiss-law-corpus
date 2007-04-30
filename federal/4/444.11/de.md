@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Verordnung vom 13. April 2005 über den internationalen Kulturgütertransfer (Kulturgütertransferverordnung, KGTV)"
 short: "KGTV"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20050601-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 444.11
 
 (Kulturgütertransferverordnung, KGTV)
-vom 13. April 2005 (Stand am 3. Mai 2005)
+vom 13. April 2005 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 31 des Kulturgütertransfergesetzes (KGTG) vom 20. Juni 20031,
@@ -48,7 +48,7 @@ c.
 Institutionen des Bundes:
 1. das Schweizerische Landesmuseum mit seiner Zweigstelle und den
 Aussenstellen,
-2. die Schweizerische Landesbibliothek sowie das Schweizerische Literaturarchiv und das Centre Dürrenmatt,
+2. die Schweizerische Nationalbibliothek2 sowie das Schweizerische Literaturarchiv und das Centre Dürrenmatt,
 3. die Sammlung Oskar Reinhart «Am Römerholz» in Winterthur,
 4. das Museo Vela in Ligornetto,
 5. die Graphische Sammlung der Eidgenössischen Technischen Hochschule in Zürich,
@@ -58,6 +58,9 @@ Keller-Stiftung,
 AS 2005 1883
 1
 SR 444.1
+2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 1
 
@@ -101,7 +104,7 @@ einliefernde Person: Person, die eine andere, im Kunsthandel und im Auktionswese
 i.
 
 ausserordentliche Ereignisse:
-1. bewaffnete Konflikte nach Artikel 3 des Bundesgesetzes vom 6. Oktober 19662 über den Schutz der Kulturgüter bei bewaffneten Konflikten,
+1. bewaffnete Konflikte nach Artikel 3 des Bundesgesetzes vom 6. Oktober 19663 über den Schutz der Kulturgüter bei bewaffneten Konflikten,
 2. Naturkatastrophen,
 3. andere ausserordentliche Ereignisse, die das kulturelle Erbe eines Staates gefährden.
 
@@ -115,7 +118,7 @@ Inhalt der kantonalen Verzeichnisse wird nicht in das Bundesverzeichnis
 integriert. Die Verbindung mit dem Bundesverzeichnis erfolgt durch einen Link.
 Das Bundesamt für Kultur (BAK) regelt die Modalitäten der Verbindung im Einvernehmen mit den Kantonen.
 
-2
+3
 
 2
 
@@ -308,8 +311,8 @@ sind; und
 b.
 
 ihre Tätigkeit nach den deontologischen Regeln der Museumsfachwelt wie
-zum Beispiel dem ICOM3-Kodex der ethischen Richtlinien für Museen vom
-4. November 1986 (ergänzt am 6. Juli 2001 und überarbeitet im Okt. 2004)4
+zum Beispiel dem ICOM4-Kodex der ethischen Richtlinien für Museen vom
+4. November 1986 (ergänzt am 6. Juli 2001 und überarbeitet im Okt. 2004)5
 richten, insbesondere was ihre Ankaufs- und Ausstellungspolitik betrifft.
 
 Art. 12
@@ -325,8 +328,8 @@ unterstützt. Der Beitrag kann in Raten ausbezahlt werden.
 
 ments des Innern einen Betrag von maximal einer Million Franken sprechen.
 
-3
 4
+5
 
 Internationaler Museumsrat
 Zu beziehen beim BAK, Fachstelle Kulturgütertransfer, Hallwylstrasse 15, 3003 Bern.
@@ -525,7 +528,7 @@ entzogen werden.
 sehen.
 3 Im Übrigen richten sich die Kontrollen vor Ort nach dem Bundesgesetz vom
 
-20. Dezember 19685 über das Verwaltungsverfahren.
+20. Dezember 19686 über das Verwaltungsverfahren.
 Art. 21
 
 Datenschutz
@@ -545,7 +548,7 @@ Art. 22
 1 Das BAK führt die Fachstelle.
 2 Die Fachstelle nimmt auch die Aufgaben der Anlaufstelle Raubkunst wahr.
 
-5
+6
 
 8
 
@@ -555,17 +558,16 @@ Kulturgütertransferverordnung
 
 444.11
 
-8. Abschnitt: Zollverfahren
-Art. 23
+8. Abschnitt: Zollveranlagungsverfahren7
+Art. 238
 
 Zollabfertigung
-(Art. 19 KGTG)
 
-Die Zollabfertigung richtet sich nach den Bestimmungen der Zollgesetzgebung.
+Die Zollveranlagung richtet sich nach den Bestimmungen der Zollgesetzgebung.
 Art. 24
 
 Bewilligungspflicht
-(Art. 5 und Art. 7 KGTG)
+(Art. 5 und 7 KGTG)
 
 1 Wer Kulturgüter, die im Bundesverzeichnis nach Artikel 3 Absatz 1 KGTG ein-
 
@@ -580,10 +582,10 @@ in die Schweiz einführt oder durch sie durchführt, hat den Zollbehörden nachz
 sind. Verlangt der ausländische Vertragsstaat für die Ausfuhr von solchen Kulturgütern eine Bewilligung, so ist diese den Zollbehörden vorzulegen.
 Art. 25
 
-Zolldeklaration
+Zollanmeldung9
 (Art. 19 KGTG)
 
-1 Wer Kulturgüter ein-, durch- oder ausführt, hat bei der Zolldeklaration anzugeben:
+1 Wer Kulturgüter ein-, durch- oder ausführt, hat in der Zollanmeldung anzugeben:10
 
 a.
 
@@ -594,30 +596,48 @@ b.
 möglichst genaue Angaben zum Herstellungsort oder, wenn es sich um ein
 Ergebnis archäologischer oder paläontologischer Ausgrabungen oder Entdeckungen handelt, zum Fundort des Kulturguts.
 
-2 Wer Kulturgüter ein- oder durchführt, hat bei der Zolldeklaration anzugeben, dass
+2 Wer Kulturgüter ein- oder durchführt, hat in der Zollanmeldung anzugeben, ob die
 
-die Ausfuhr des Kulturguts aus einem Vertragsstaat gemäss der Gesetzgebung dieses
-Staates keiner Bewilligung unterliegt.
+Ausfuhr des Kulturguts aus einem Vertragsstaat gemäss der Gesetzgebung dieses
+Staates einer Bewilligung unterliegt.11
 3 Falls für die Ein-, Durch- oder Ausfuhr eines Kulturguts eine Bewilligung nach
 
 Artikel 24 erforderlich ist, so ist diese den Zollbehörden vorzulegen.
-Art. 26
 
-Zolllager
-(Art. 19 Abs. 3 KGTG)
+7
+8
+9
+10
+11
 
-1 Die zollmeldepflichtige Person meldet dem Zollamt die Einlagerung von Kultur-
-
-gütern schriftlich an.
-2 Die Anmeldung muss die nach Artikel 25 verlangten Dokumente und Angaben
-
-enthalten.
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 9
 
 444.11
 
 Sprache. Kunst. Kultur
+
+Art. 26
+
+Zolllager und Zollfreilager12
+(Art. 19 Abs. 3 KGTG)
+
+1 Die anmeldepflichtige Person meldet der Zollstelle die Einlagerung von Kultur-
+
+gütern in ein offenes Zolllager, in ein Lager für Massengüter oder in ein Zollfreilager schriftlich an.13
+2 Die Anmeldung muss die nach Artikel 25 verlangten Dokumente und Angaben
+
+enthalten.
 
 9. Abschnitt: Einziehung von Kulturgütern und Vermögenswerten
 (Art. 28 KGTG)
@@ -648,7 +668,7 @@ Art. 28
 Änderung bisherigen Rechts
 
 Die Organisationsverordnung für das Eidgenössische Departement des Innern vom
-28. Juni 20006 wird wie folgt geändert:
+28. Juni 200014 wird wie folgt geändert:
 Art. 6 Abs. 3 Bst. d
 ...
 Art. 29
@@ -656,9 +676,14 @@ Art. 29
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2005 in Kraft.
-
-6
+12
+13
+14
 
 10
 
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 SR 172.212.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Ordinanza del 13 aprile 2005 sul trasferimento internazionale dei beni culturali (Ordinanza sul trasferimento dei beni culturali, OTBC)"
 short: "OTBC"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20050601-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasferimento internazionale dei beni culturali
 444.11
 
 (Ordinanza sul trasferimento dei beni culturali, OTBC)
-del 13 aprile 2005 (Stato 3 maggio 2005)
+del 13 aprile 2005 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 31 della legge del 20 giugno 20031 sul trasferimento dei beni
@@ -138,9 +138,8 @@ Art. 3
 Domanda di autorizzazione per l’esportazione temporanea
 (art. 5 LTBC)
 
-1 La domanda di autorizzazione per l’esportazione di un bene culturale iscritto nel-
-
-l’Elenco federale deve essere presentata al Servizio specializzato almeno 30 giorni
+1 La domanda di autorizzazione per l’esportazione di un bene culturale iscritto
+nell’Elenco federale deve essere presentata al Servizio specializzato almeno 30 giorni
 prima della prevista esportazione dalla Svizzera.
 2 La domanda deve indicare:
 
@@ -178,11 +177,9 @@ Art. 5
 Pretese di rimpatrio della Svizzera
 (art. 6 LTBC)
 
-1 Il
+1 Il Servizio specializzato è competente per far valere le pretese di rimpatrio con-
 
-Servizio specializzato è competente per far valere le pretese di rimpatrio
-conformemente all’articolo 6 LTBC.
-
+formemente all’articolo 6 LTBC.
 2 Il Servizio specializzato avvia d’intesa con le autorità cantonali competenti le
 
 procedure volte a far valere le pretese di rimpatrio di beni culturali protetti dal diritto
@@ -551,14 +548,30 @@ Art. 22
 2 Il Servizio specializzato assume anche le mansioni dell’Ente opere d’arte frutto di
 spoliazioni.
 
-Sezione 8: Procedura doganale
-Art. 23
+Sezione 8: Procedura d’imposizione doganale6
+Art. 237
 
-Sdoganamento
-(art. 19 LTBC)
+Imposizione doganale
 
-Lo sdoganamento si svolge secondo le disposizioni della legislazione doganale.
+L’imposizione doganale si svolge secondo le disposizioni della legislazione doganale.
+
+5
+6
+7
+
+8
+
+RS 172.021
+Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+
+Ordinanza sul trasferimento dei beni culturali
+
 Art. 24
+
+444.11
 
 Obbligo di autorizzazione
 (art. 5 e 7 LTBC)
@@ -567,17 +580,6 @@ Obbligo di autorizzazione
 
 sensi dell’articolo 3 capoverso 1 LTBC deve ottenere l’autorizzazione del Servizio
 specializzato.
-
-5
-
-8
-
-RS 172.021
-
-Ordinanza sul trasferimento dei beni culturali
-
-444.11
-
 2 Chi intende esportare dalla Svizzera beni culturali iscritti negli elenchi cantonali ai
 sensi dell’articolo 4 capoverso 1 LTBC deve ottenere un’autorizzazione delle autorità
 cantonali competenti, se le pertinenti disposizioni cantonali lo richiedono.
@@ -607,8 +609,8 @@ bene culturale.
 
 2 Chi intende importare o fare transitare un bene culturale deve indicare nella di-
 
-chiarazione doganale che l’esportazione del bene culturale da uno Stato contraente
-non è soggetta ad autorizzazione secondo la legislazione di tale Stato.
+chiarazione doganale se l’esportazione del bene culturale da uno Stato contraente è
+soggetta ad autorizzazione secondo la legislazione di tale Stato.8
 3 Alle
 
 autorità doganali deve essere presentata l’autorizzazione eventualmente
@@ -616,13 +618,30 @@ necessaria ai sensi dell’articolo 24 per l’importazione, il transito o l’e
 un bene culturale.
 Art. 26
 
-Depositi doganali
-(art. 19 cpv. 3 LTBC)
+Depositi doganali e depositi franchi doganali9
 
-1 Chi è soggetto all’obbligo della denunzia doganale notifica per scritto all’ufficio
+1 La persona soggetta all’obbligo di dichiarazione notifica per scritto all’ufficio
 
-doganale l’immagazzinamento di beni culturali.
+doganale l’immagazzinamento di beni culturali in un deposito doganale aperto, in un
+deposito di merci di gran consumo o in un deposito franco doganale.10
 2 La notifica deve comprendere i documenti e le indicazioni di cui all’articolo 25.
+
+8
+9
+10
+
+Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+
+9
+
+444.11
+
+Lingue. Arti. Cultura
 
 Sezione 9: Confisca di beni culturali e valori patrimoniali
 (art. 28 LTBC)
@@ -636,13 +655,6 @@ quest’ultimo non rappresenti più un pericolo per il bene culturale.
 
 nazionale svizzero o in un’altra istituzione adeguata. L’UFC decide in quale luogo
 debbano essere conservati.
-
-9
-
-444.11
-
-Lingue. Arti. Cultura
-
 4 I valori patrimoniali confiscati sono impiegati dall’UFC per:
 
 a.
@@ -659,7 +671,7 @@ Art. 28
 
 Modifica del diritto vigente
 
-L’ordinanza del 28 giugno 2000 6 sull’organizzazione del Dipartimento federale
+L’ordinanza del 28 giugno 2000 11 sull’organizzazione del Dipartimento federale
 dell’interno è modificata come segue:
 Art. 6 cpv. 3 lett. d
 ...
@@ -669,8 +681,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2005.
 
-6
+11
 
 10
 
-RS 172.212.1. La modificazione qui appresso é stata inserita nell’O menzionata.
+RS 172.212.1. La modifica qui appresso é inserita nell’O menzionata.
