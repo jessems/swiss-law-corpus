@@ -1,381 +1,282 @@
 ---
 jurisdiction: "GR"
 number: "170.050"
-title: "Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich- rechtlichen Körperschaften"
+title: "Gesetz über die Staatshaftung"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/50285/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/50297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
 format: "pdf"
 ---
 
-170.050 Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlichrechtlichen Körperschaften
-Vom Volke angenommen am 29. Oktober 1944 1
-Art.
+170.050
+
+Gesetz über die Staatshaftung (SHG)
+Vom 5. Dezember 2006
+Der Grosse Rat des Kantons Graubünden 1),
+gestützt auf Art. 26 und 31 der Kantonsverfassung 2),
+nach Einsicht in die Botschaft der Regierung vom 22. August 2006 3),
+beschliesst:
+
+I.
+
+Allgemeine Bestimmungen
+
+Art. 1
+1
+Geltungsbereich
+Diesem Gesetz unterstehen:
+a) der Kanton, die Bezirke, Kreise und Gemeinden sowie die übrigen
+öffentlich-rechtlichen Körperschaften und deren selbstständige Anstalten (Gemeinwesen);
+b) die Organe dieser Gemeinwesen;
+c) die im Dienste dieser Gemeinwesen stehenden Personen bei der Ausübung dienstlicher Tätigkeiten.
+2
+Vorbehalten sind die haftpflichtrechtlichen Bestimmungen des Obligationenrechts für gewerbliche Tätigkeiten sowie die besonderen Haftungsbestimmungen anderer Gesetze.
+3
+Soweit dieses Gesetz keine Vorschriften enthält, sind die Bestimmungen
+des Abschnitts des Obligationenrechts über die Entstehung durch unerlaubte Handlungen (Art. 41 ff.) 4) anwendbar.
+Art. 2
+1
+Als Organe (Art. 1 Abs. 1 Lit. b) gelten die Behörden dieser Gemeinwe- Begriffe
+sen sowie die Gerichte.
+2
+Als im Dienste dieser Gemeinwesen stehende Personen (Art. 1 Abs. 1
+Lit. c) gelten
+a) alle mit diesen in einem Arbeitsverhältnis stehenden Personen;
+
+1) GRP 2006/2007, 665
+2) BR 110.100
+3) Seite 1347
+4) SR 220
+
+1.07.2007
 
 1
 
-I. Geltungsbereich
-1. sachlicher
+170.050
 
-1 Die Behörden und Beamten des Kantons, der Bezirke, Kreise und Gemeinden sowie der übrigen öffentlich-rechtlichen
+Gesetz über die Staatshaftung (SHG)
+b)
 
-Körperschaften und selbständigen Anstalten sind verpflichtet, die ihnen gemäss Verfassung und Gesetz sowie durch
-sonstige Vorschriften oder spezielle Weisungen auferlegten Pflichten gewissenhaft zu erfüllen.
-2 Für eine Verletzung ihrer Amtspflichten sind sie nach den Bestimmungen dieses Gesetzes verantwortlich.
-3 Die strafrechtliche Verantwortlichkeit beurteilt sich nach dem Strafrecht des Bundes und des Kantons.
-4 Für die disziplinarische Verantwortlichkeit gelten die Vorschriften der bezüglichen Spezialgesetze und -erlasse. 2
+II.
+Widerrechtliche
+Schädigung
 
-Art.
+Rechtmässige
+Schädigung
 
-1a 3
+Genugtuung
 
-Gleichstellung der Geschlechter
+Zuständigkeit und
+Verfahren
 
-Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz beziehen sich auf beide Geschlechter, soweit sich
-aus dem Sinn des Gesetzes nicht etwas anderes ergibt.
-Art.
+Reduktion und
+Ausschluss des
+Anspruchs
+
+Personen, denen von diesen die Erfüllung von Aufgaben übertragen
+worden ist.
+
+Haftung des Gemeinwesens
+
+Art. 3
+Die Gemeinwesen haften für Schaden, der Dritten durch ihre Organe und
+in ihrem Dienst stehende Personen bei der Ausübung dienstlicher Tätigkeiten widerrechtlich zugefügt wird.
+Art. 4
+1
+Die Gemeinwesen haften für rechtmässig zugefügten Schaden, wenn einzelnen oder wenigen Personen ein unverhältnismässig schwerer Schaden
+zugefügt wird und es nicht zumutbar ist, dass die oder der Geschädigte
+den Schaden selbst trägt.
+2
+Die Haftung der Gemeinwesen für rechtmässiges Handeln entfällt insbesondere, wenn
+a) die Gemeinwesen gewerblich gehandelt haben;
+b) die geschädigte Person durch eigenes Handeln Anlass zur Schädigung gegeben hat.
+3
+Wo spezialgesetzliche Regelungen bestehen, gehen diese vor.
+Art. 5
+Die Gemeinwesen haben auch Genugtuungsleistungen zu übernehmen,
+falls die Voraussetzungen hierfür (Art. 49 OR) 1) gegeben sind.
+Art. 6
+1
+Ansprüche aus diesem Gesetz beurteilt das Verwaltungsgericht im Klageverfahren.
+2
+Die Parteien haben dem Gericht den Sachverhalt des Rechtsstreits darzulegen. Das Gericht legt seinem Verfahren nur rechtzeitig geltend gemachte Tatsachen zugrunde.
+Art. 7
+Sofern die oder der Geschädigte den Schaden durch die Anwendung von
+Rechtsmitteln oder Rechtsbehelfen hätte verhindern, reduzieren oder gutmachen können und dies unterlassen hat, bestimmt das Gericht nach
+freiem Ermessen, ob und in welchem Umfang die Klage zu schützen ist.
+
+1
+
+1) SR 220
 
 2
 
-2. persönlicher
+1.07.2007
 
-Als Beamte im Sinne dieses Gesetzes gelten alle Personen, die auf Grund eines öffentlich-rechtlichen Aktes zur
-Ausübung amtlicher Funktionen berufen sind.
-Art.
+Gesetz über die Staatshaftung (SHG)
 
+170.050
+
+Wird eine Verfügung, ein Entscheid oder ein Urteil im Rechtsmittelverfahren oder im Aufsichtsverfahren geändert, haftet das Gemeinwesen nur
+bei Vorsatz oder grober Fahrlässigkeit der unteren Instanz.
 3
-
-II. Parlamentarische Immunität
-
-Die Mitglieder des Grossen Rates sind für ihre im Rate oder in dessen Kommissionen abgegebenen Voten und ihre
-Stimmgebung nicht verantwortlich.
-Art.
-
+Für Schaden aus falscher Auskunft haften die Gemeinwesen nur bei Vorsatz und grober Fahrlässigkeit.
 4
-
-III. Haftung der Beamten gegenüber den Körperschaften
-1. Bei Kanton und Bezirken
-
-Die Behörden und Beamten des Kantons, der kantonalen Anstalten und der Bezirke sind diesen für den Schaden aus
-schuldhafter Verletzung oder Vernachlässigung ihrer Dienstpflicht haftbar.
-Art.
-
-5
-
-2. bei den übrigen Körperschaften
-
-1 Die Behörden und Beamten der Kreise, Gemeinden und der übrigen selbständigen öffentlich-rechtlichen
-
-Körperschaften und Anstalten sind diesen für den Schaden aus absichtlicher oder grobfahrlässiger Verletzung oder
-Vernachlässigung ihrer Dienstpflicht haftbar.
-2 Die Kreise, Gemeinden und übrigen selbständigen öffentlich-rechtlichen Körperschaften können auf dem Wege der
-
-Gesetzgebung oder durch die Statuten die Verantwortlichkeit ihrer Behörden und Beamten auch auf leichte
-Fahrlässigkeit ausdehnen.
-Art.
-
-5bis 4
-
-3. Haftung der Notariatspersonen
-
-Die patentierten Notarinnen und Notare sowie die Grundbuchverwalterinnen und Grundbuchverwalter in ihrer
-Eigenschaft als Notariatspersonen haften gegenüber dem Kanton für jeden widerrechtlich und schuldhaft verursachten
-Schaden.
-Art.
-
-6
-
-4. Haftung bei fehlender Urteilsfähigkeit
-
-Die Mitglieder von Behörden und Beamte können aus Billigkeit auch bei nachträglich festgestellter Urteilsunfähigkeit zu
-teilweisem oder vollständigem Ersatz des verursachten Schadens verurteilt werden.
-Art.
-
-7
-
-5. Deckung des Schadens
-
-1 Zur Deckung des Schadens dienen in erster Linie Amtskautionen und sonstige Sicherheitsleistungen.
-2 Ansprüche auf Lohn und lohnähnliche Zahlungen können verrechnet werden.
-3 Die geschädigte Körperschaft, die für den Ersatzpflichtigen Beiträge an eine Versicherungskasse geleistet hat, ist
-
-ferner berechtigt, auf dessen Guthaben gegenüber der Kasse, wie laufende und anwartschaftliche Renten,
-Sparguthaben, Abfindungssummen, Rückkaufswerte usw. zu greifen. 5
-
-Art.
-
-8
-
-IV. Haftung der Körperschaften
-1. des Kantons und der Bezirke
-
-Der Kanton, die kantonalen Anstalten und die Bezirke sind pflichtig, für Schaden Ersatz zu leisten, der Dritten durch ihre
-Behörden und Beamten in Ausübung ihres Dienstes widerrechtlich, sei es absichtlich, sei es fahrlässig, zugefügt wird.
-Art.
-
-9
-
-2. der übrigen Körperschaften
-
-1 Die Kreise, Gemeinden und übrigen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten sind pflichtig, für
-
-den Schaden Ersatz zu leisten, der Dritten durch ihre Behörden und Beamten in Ausübung ihres Dienstes absichtlich
-oder grobfahrlässig zugefügt wird.
-2 Sie können auf dem Wege der Gesetzgebung oder durch die Statuten ihre eigene Verantwortlichkeit auch auf leichte
-
-Fahrlässigkeit ausdehnen.
-Art.
-1
-
-9bis
-
-3. Haftung in Notariatssachen
-
-6 Der Kanton ist verpflichtet, Dritten Ersatz zu leisten für Schäden, den patentierte Notarinnen und Notare sowie die
-
-Grundbuchverwalterinnen und Grundbuchverwalter in ihrer Eigenschaft als Notariatspersonen bei Beurkundungen
-widerrechtlich und schuldhaft verursacht haben.
-2 Die Kreise haften im gleichen Umfange bei Beurkundungen durch Kreisnotare.
-3
-
-7 Die Gemeinden haften im gleichen Umfang bei Beglaubigungen durch ihre Gemeindeschreiberinnen und
-
-Gemeindeschreiber.
-Art.
-
-10
-
-4. Genugtuungsleistungen
-
-Die öffentlich-rechtlichen Körperschaften haben auch Genugtuungsleistungen zu übernehmen, falls die
-Voraussetzungen hiefür (Art. 49 OR) 8 gegeben sind.
-Art.
-
-11
-
-5. Ausschluss des direkten Klagerechts
-
-Das direkte Klagerecht des geschädigten Dritten gegen die fehlbaren Behörden und Beamten ist ausgeschlossen.
-Art.
-
-12
-
-V. Rückgriff
-
-1 Den öffentlich-rechtlichen Körperschaften steht gegenüber ihren Behörden und Beamten das Rückgriffsrecht zu.
-2 Sie besitzen dabei das Recht, zu ihrer Deckung Vermögenswerte des fehlbaren Behördemitgliedes oder Beamten im
-
-Sinne von Artikel 7 heranzuziehen.
-3 Das nämliche Rückgriffsrecht der öffentlich-rechtlichen Körperschaften besteht gegenüber ihren Vertretern im
-
-Verwaltungsrat und in der Kontrollstelle von Aktiengesellschaften und Genossenschaften im Sinne der Artikel 762 und
-926 OR. 9
-Art.
-
-13
-
-VI. Verjährung
-1. der Haftpflicht
-
-1 Der Anspruch auf Schadenersatz verjährt in einem Jahr von dem Tage an, da der Geschädigte Kenntnis von der
-
-Schädigung erlangt hat, jedenfalls aber mit dem Ablauf von zehn Jahren vom Tage der schädigenden
-Amtspflichtverletzung an gerechnet.
-2 Wird jedoch die Klage aus einer strafbaren Handlung hergeleitet, für die das Strafrecht 10 eine längere Verjährung
-
-vorschreibt, so gilt diese auch für den Zivilanspruch.
-Art.
-
-14
-
-2. des Rückgriffs
-
-Das Rückgriffsrecht der öffentlich-rechtlichen Körperschaften gegenüber den Behördenmitgliedern und Beamten verjährt
-mit Ablauf eines Jahres, nachdem die Haftbarkeit der öffentlich-rechtlichen Körperschaft durch Gerichtsurteil oder
-gerichtlichen Vergleich ermittelt ist, jedenfalls aber mit dem Ablauf von zehn Jahren von der Feststellung oder
-Anerkennung der Haftbarkeit an.
-Art.
-
-15
-
-VII. Reduktion der Haftung durch den Richter
-1. bei Mitverschulden des Geschädigten
-
-Sofern der Geschädigte den Schaden durch die Anwendung von Rechtsmitteln oder Rechtsbehelfen hätte verhindern
-oder gutmachen können und dies unterlassen hat, bestimmt der Richter nach freiem Ermessen, ob und in welchem
-Umfang die Klage zu schützen ist.
-
-Art.
-
-16
-
-2. aus Billigkeit
-
-Der Richter kann, wenn die Umstände es rechtfertigen, die Ersatzpflicht der Behördemitglieder und Beamten
-ermässigen, besonders bei leichtem Verschulden oder wenn der Haftbare durch den Ersatz des gesamten Schadens in
-eine Notlage geraten würde.
-Art.
-
-17
-
-VIII. Besondere Fälle
-1. Haftung von Kollegialbehörde
-
-1 Für den durch eine Kollegialbehörde verursachten Schaden haften die beteiligten Mitglieder persönlich.
-2 Der Umfang der Haftung eines jeden Mitgliedes bestimmt sich nach dem Grade seines Verschuldens.
-3 Jedes Mitglied ist berechtigt, zu Protokoll zu erklären, dass es einem Beschluss nicht zugestimmt hat.
-
-Art.
-
-18
-
-2. Haftung mehrerer
-
-1 Haben mehrere Behörden, Behördemitglieder oder Beamte den Schaden durch bewusstes Zusammenwirken
-
-gemeinsam verschuldet, so haften sie solidarisch.
-2 In allen übrigen Fällen haftet jeder von ihnen für den dem Grad seines Verschuldens entsprechenden Anteil.
-3 Bei solidarischer Haftbarkeit bestimmt der Richter nach seinem Ermessen, ob und in welchem Umfang die Beteiligten
-
-Rückgriff gegeneinander haben.
-Art.
-
-19
-
-IX. Verfahren
-1. Intervention
-
-Den vom Rückgriff bedrohten Behördemitgliedern und Beamten steht im Prozess des geschädigten Dritten gegen
-die öffentlich-rechtliche Körperschaft das Recht der Intervention zu. 11
-Art.
-
-20
-
-2. Gerichtsstand
-
-1 Alle Klagen aus diesem Gesetz werden im Zivilprozessverfahren durchgeführt. 12
-2 13 Ebenso gelten für die Gerichtszuständigkeit die Bestimmungen der Zivilprozessordnung, jedoch mit der Ausnahme,
-
-dass Klagen, die gegen die Regierung, das Verwaltungsgericht, die Bezirksgerichte und die Kreisbehörden sowie gegen
-einzelne Mitglieder dieser Behörden erhoben werden, vom Kantonsgericht und Klagen, die gegen letzteres oder einzelne
-Mitglieder desselben geführt werden, vom Bundesgericht zu entscheiden sind.
-Absatz 3 unverändert.
-3 Bildet eine Amtspflichtverletzung den Gegenstand eines Strafprozesses, so kann die Beurteilung der
-
-vermögensrechtlichen Ansprüche durch das Strafgericht adhäsionsweise erfolgen. 14
-Art.
-
-21
-
-X. Schlussbestimmungen
-1. Subsidiäres Recht
-
-Soweit dieses Gesetz keine Vorschriften aufstellt, findet der Abschnitt des Obligationenrechtes über die unerlaubten
-Handlungen (Art. 41 ff. 15 ) ergänzende Anwendung.
-Art.
-
-22
-
-2. Vorbehalt eidgenössischen und kantonalen Rechts
-
-1 Die durch Artikel 83 des Einführungsgesetzes zum Strafgesetzbuch 16 vorgesehene Haftung des Staates gegenüber
-
-unbegründet in Untersuchungshaft Gezogenen wird durch das vorliegende Gesetz nicht berührt.
-2 Vorbehalten sind auch die Vorschriften des Bundesrechts, welche eine vermögensrechtliche Haftung der Behörden und
-
-Beamten für ihre Amtshandlungen sowie eine Haftung des Kantons, der Kreise und Gemeinden für ihre Behörden und
-Beamten vorsehen. 17
-Art.
-
-23
-
-3. Aufhebung bisherigen Rechts
-
-Das Gesetz über die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten vom 16. November
-1902 18 sowie alle kantonalen Vorschriften, welche mit den Bestimmungen des vorliegenden Gesetzes im Widerspruch
-stehen, werden mit seinem Inkrafttreten aufgehoben.
-Art.
-
-24
-
-4. Inkrafttreten
-
-Dieses Gesetz tritt mit seiner Annahme durch das Volk in Kraft.
-
-Endnoten
-1
-
-B vom 13. März 1942, 1; GRP Frühjahr 1944, 320, 336, 361
-
+Für Schäden aus dem Rechtsetzungsverfahren besteht keine Staatshaftung.
 2
 
-In bezug auf Beamte des Kantons siehe Art. 28 ff. der Personalverordnung, BR 170.400
+Art. 8
+1
+Der Anspruch auf Schadenersatz verjährt in einem Jahr von dem Tage Verjährung
+an, da die oder der Geschädigte Kenntnis vom Schaden und der oder des
+Ersatzpflichtigen erlangt hat, jedenfalls aber mit dem Ablauf von zehn
+Jahren vom Tage der schädigenden Handlung an gerechnet.
+2
+Wird die Klage aus einer strafbaren Handlung hergeleitet, für die das
+Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für den
+Zivilanspruch.
+Art. 9
+Haben mehrere Gemeinwesen einer oder einem Dritten gemeinsam und Mehrere
+Gemeinwesen
+widerrechtlich Schaden zugefügt, haften sie solidarisch.
+
+III.
+
+Haftung der Organe und der im Dienste stehenden
+Personen
+
+Art. 10
+Das direkte Klagerecht der oder des geschädigten Dritten gegen die fehl- Ausschluss des
+direkten
+baren Organe und Personen ist ausgeschlossen.
+Klagerechts
+Art. 11
+Die Organe und die im Dienste der Gemeinwesen stehenden Personen Schädigung des
+sind diesen für den Schaden haftbar, den sie bei der Ausübung dienstlicher Gemeinwesens
+Tätigkeiten durch vorsätzliche oder grobfahrlässige Verletzung ihrer
+Dienstpflicht widerrechtlich verursachen.
+Art. 12
+1
+Für gemeinsam verursachten Schaden haften die Organe der Gemeinwe- Gemeinsame
+Schadenssen und die in ihrem Dienst stehenden Personen gemeinsam.
+verursachung
+2
+Die Ansprüche werden nach Massgabe des Verschuldens geltend gemacht.
+
+1.07.2007
 
 3
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000; B vom 23. Februar 1999, 57; GRP 1999/2000, 179 (1. Lesung),
-417 (2. Lesung)
+170.050
+
+Reduktion der
+Ersatzforderung,
+Verzicht
+
+Zuständigkeit und
+Verfahren
+
+Verjährung
+
+Gesetz über die Staatshaftung (SHG)
+
+Art. 13
+Die Ersatzforderung kann reduziert oder es kann ganz auf sie verzichtet
+werden, wenn die oder der Haftpflichtige durch den Ersatz des gesamten
+Schadens in eine Notlage geraten würde.
+Art. 14
+1
+Ansprüche aus diesem Gesetz gegen Organe der Gemeinwesen und in
+ihrem Dienst stehende Personen beurteilt das Verwaltungsgericht im Klageverfahren.
+2
+Die Adhäsionsklage im Sinne von Art. 129 ff. StPO 1) ist zulässig.
+Art. 15
+Das Rückgriffsrecht verjährt mit Ablauf eines Jahres seitdem die Haftpflicht durch Gerichtsurteil oder gerichtlichen Vergleich ermittelt ist, jedenfalls aber mit dem Ablauf von fünf Jahren von der Feststellung oder
+Anerkennung der Haftpflicht an gerechnet.
+
+IV.
+Aufhebung von
+Erlassen
+
+Änderung
+bisherigen Rechts
+
+Schlussbestimmungen
+
+Art. 16
+Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich-rechtlichen
+Körperschaften vom 29. Oktober 1944 2) aufgehoben.
+Art. 17
+Mit Inkrafttreten dieses Gesetzes werden die nachstehenden Gesetze wie
+folgt geändert:
+1.
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom
+12. Juni 1994 (EGzZGB, BR 210.100)
+Art. 163 Ziff. 1
+Aufgehoben
+
+2.
+
+Notariatsgesetz vom 18. Oktober 2004 (BR 210.300)
+Art. 43 Abs. 1 bis 3
+1
+Für Schäden, die im Rahmen einer notariellen Tätigkeit widerrechtlich verursacht worden sind, haftet:
+
+1) BR 350.000
+2) aRB 57 und AGS 1994, 3001
 
 4
 
-Fassung gemäss Art. 51 des Notariatsgesetzes, BR 210.300; am 1. Mai 2005 in Kraft getreten
+1.07.2007
+
+Gesetz über die Staatshaftung (SHG)
+
+170.050
+
+1. der Kanton bei patentierten Notariatspersonen sowie bei
+Grundbuchverwalterinnen und Grundbuchverwaltern;
+2. der Kreis bei Kreisnotarinnen und Kreisnotaren;
+3. die Gemeinde bei Gemeindeschreiberinnen und Gemeindeschreibern.
+2
+Im Übrigen richtet sich die vermögensrechtliche Verantwortlichkeit
+nach den Bestimmungen des kantonalen Staatshaftungsgesetzes.
+3
+Der Kanton und die Kreise versichern sich gegen Schadenersatzansprüche, die wegen der notariellen Tätigkeit von Notariatspersonen
+gegen sie erhoben werden. Deren persönliche Haftpflicht wird mitversichert.
+3.
+
+Gesetz über die Verwaltungsrechtspflege vom 31. August 2006
+(VRG, BR 370.100)
+Art.
+63 Abs. 1 Lit. c
+c)
+Entschädigungsansprüche aus dem Staatshaftungsgesetz;
+Lit. c - f werden zu Lit. d - g
+
+4.
+
+Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen
+vom 22. September 2002 (AGSG, BR 432.000)
+Art. 17
+Aufgehoben
+
+Art. 18
+Für die im Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes hängi- Übergangsrecht
+gen Verfahren gilt das Verfahren nach bisherigem Recht.
+Art. 19
+Dieses Gesetz untersteht dem fakultativen Referendum 1).
+2
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2).
+1
+
+Referendum und
+Inkrafttreten
+
+1) Die Referendumsfrist ist am 14. März 2007 unbenutzt abgelaufen.
+2) Mit RB vom 16. April 2007 auf den 1. Mai 2007 in Kraft gesetzt.
+
+1.07.2007
 
 5
-
-Regressrecht des Kantons siehe Pensionskassenverordnung Art. 19 (Pensionskasse) und Art. 61 Abs. 3 und 4
-(Sparversicherung), BR 170.450, sowie Personalverordnung Art. 64 Abs. 6 (Sparkasse für Hilfsangestellte), BR 150.410
-
-6
-
-Fassung gemäss Art. 51 des Notariatsgesetzes, BR 210.300; am 1. Mai 2005 in Kraft getreten
-
-7
-
-Einfügung gemäss Art. 51 des Notariatsgesetzes, BR 210.300; am 1. Mai 2005 in Kraft getreten
-
-8
-
-Eingefügt durch Art. 163 Ziff. 1 EGzZGB, BR 210.100
-
-9
-
-SR 220
-
-10
-
-Verjährung im Strafrecht siehe Art. 70 ff. und 109 StGB, SR 311.0
-
-11
-
-Gemäss Art. 49 ZPO, BR 320.000
-
-12
-
-BR 320.000
-
-13
-
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
-
-14
-
-Siehe Art. 129 ff. StPO, BR 350.000
-
-15
-
-SR 220
-
-16
-
-Nunmehr Art. 161 StPO, BR 350.000
-
-17
-
-Siehe insbesondere ZGB Art. 42 (Zivilstandsorgane), 426 ff. (vormundschaftliche Organe) und 955 (Grundbuch), SR
-210, Art. 928 OR (Handelsregister), SR 220, sowie Art. 5 ff. SchKG, SR 281.1, und BG über die Verantwortlichkeit des
-Bundes sowie seiner Behördenmitglieder und Beamten, SR 170.32, und VV dazu, SR 170.321
-
-18
-
-AGS VI, 276
