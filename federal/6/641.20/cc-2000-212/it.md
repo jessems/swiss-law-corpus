@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/212"
 title: "Legge federale del 2 settembre 1999 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA)"
 short: "LIVA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/212/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-212-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/212/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-212-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’imposta sul valore aggiunto
 641.20
 
 (Legge sull’IVA, LIVA)
-del 2 settembre 1999 (Stato 19 dicembre 2006)
+del 2 settembre 1999 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 130 della Costituzione federale1;
@@ -52,11 +52,7 @@ Nozione di «territorio svizzero» ed «estero»
 
 1 Per «territorio svizzero» s’intendono:
 
-a.
-
-il territorio della Svizzera, esclusi i distretti franchi (punti franchi e porti
-franchi);
-
+a.4 il territorio della Svizzera;
 b.
 
 i territori esteri conformemente alle convenzioni internazionali.
@@ -70,6 +66,9 @@ dell’Assemblea federale (FF 2000 2590).
 FF 1996 V 581
 3
 FF 1997 II 306
+4
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 
 1
 
@@ -492,11 +491,11 @@ le operazioni di assistenza all’infanzia e alla gioventù effettuate da istitu
 10. le operazioni strettamente vincolate al promovimento della cultura e alla
 formazione dei giovani effettuate da istituzioni di utilità pubblica nell’ambito di scambi di giovani. Sono giovani ai sensi di questa disposizione tutte
 le persone sino al compimento di 25 anni di età;
-11.4 le seguenti operazioni nell’ambito dell’educazione e della formazione, escluse le prestazioni di vitto e alloggio ad esse relative:
+11.5 le seguenti operazioni nell’ambito dell’educazione e della formazione, escluse le prestazioni di vitto e alloggio ad esse relative:
 a. le operazioni nell’ambito dell’educazione dell’infanzia e della gioventù,
 dell’insegnamento, della formazione, del perfezionamento e della riqualificazione professionale, compreso l’insegnamento impartito da insegnanti privati e scuole private,
 
-4
+5
 
 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° lug. 2002
 (RU 2002 1480 1481; FF 2001 2827 5359).
@@ -582,7 +581,7 @@ e. le operazioni (operazioni in contanti e operazioni a termine), compresa
 la mediazione, relative a cartevalori, diritti-valore e derivati, nonché a
 quote di società e di altre associazioni; sono invece imponibili la custodia e la gestione di cartevalori, diritti-valore e derivati nonché di quote
 (depositi ecc.), compresi i collocamenti fiduciari;
-f.5 la distribuzione di quote e la gestione di investimenti collettivi di capitale ai sensi della legge del 23 giugno 20066 sugli investimenti collettivi
+f.6 la distribuzione di quote e la gestione di investimenti collettivi di capitale ai sensi della legge del 23 giugno 20067 sugli investimenti collettivi
 (LICol) da parte di persone che li gestiscono o li custodiscono, nonché
 da parte delle direzioni dei fondi, delle banche depositarie e dei loro
 mandatari; si considerano mandatari tutte le persone fisiche o giuridiche
@@ -592,10 +591,10 @@ società di investimento a capitale fisso ai sensi dell’articolo 110 LICol
 sono disciplinate dalla lettera e;
 g. la custodia di depositi lombard da parte della Banca nazionale svizzera;
 20. il trasferimento e la costituzione di diritti reali su fondi, nonché le prestazioni effettuate da comunioni di comproprietari di proprietà per piani ai propri membri, nella misura in cui tali prestazioni consistano nella messa a
-5
 6
+7
 
-Nuovo testo giusta il n. II 5 dell'all. alla L del 23 giu. 2006 sugli investimenti collettivi, in
+Nuovo testo giusta il n. II 5 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in
 vigore dal 1° gen. 2007 (RS 951.31).
 RS 951.31
 
@@ -629,14 +628,14 @@ escluse dall’imposta secondo il presente articolo, nella misura in cui questi
 beni siano stati gravati dall’imposta sulla cifra d’affari o che il loro ottenimento non abbia dato diritto alla deduzione dell’imposta precedente, come
 pure le forniture di beni usati nell’azienda e il cui ottenimento non ha dato
 diritto a tale deduzione;
-25.7 le operazioni delle casse di compensazione effettuate fra di loro e le operazioni per i compiti affidati alle casse di compensazione conformemente alla
-legge federale del 20 dicembre 19468 sull’assicurazione per la vecchiaia e
+25.8 le operazioni delle casse di compensazione effettuate fra di loro e le operazioni per i compiti affidati alle casse di compensazione conformemente alla
+legge federale del 20 dicembre 19469 sull’assicurazione per la vecchiaia e
 per i superstiti o alle casse per la gestione degli assegni familiari in virtù del
 diritto applicabile e che sono inerenti all’assicurazione sociale o servono alla
 previdenza professionale e sociale, come pure alla formazione e al perfezionamento professionali.
 
-7
 8
+9
 
 10
 
@@ -670,11 +669,8 @@ la messa a disposizione per l’uso o il godimento (segnatamente la locazione
 o il noleggio) di veicoli ferroviari e aeromobili, purché il beneficiario della
 fornitura li utilizzi prevalentemente all’estero;
 
-3.
-
-le forniture sul territorio svizzero di beni d’origine estera, se è comprovato
-che tali beni sono rimasti sotto controllo doganale;
-
+3.10 le forniture sul territorio svizzero di beni d’origine estera, se è comprovato
+che essi sono rimasti sotto vigilanza doganale;
 4.
 
 ogni altro trasporto o spedizione di beni all’estero che non sia in relazione
@@ -684,11 +680,12 @@ con una fornitura d’esportazione, segnatamente il trasporto di attrezzi all’
 
 il trasporto o la spedizione di beni oltre confine in relazione a un’esportazione o importazione di beni e tutte le altre prestazioni connesse;
 
-6.
-
-il trasporto di beni sul territorio svizzero e tutte le altre prestazioni connesse,
-se tali beni sono sotto controllo doganale e sono destinati all’esportazione
+6.11 il trasporto di beni sul territorio svizzero e tutte le altre prestazioni connesse,
+se tali beni sono sotto vigilanza doganale e sono destinati all’esportazione
 (merci in transito non sdoganate);
+
+10
+11
 
 7.
 
@@ -709,17 +706,22 @@ l’operazione oggetto della mediazione è effettuata sia sul territorio svizzer
 sia all’estero, soltanto la quota di mediazione concernente l’operazione
 all’estero è esente da imposta;
 
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+
+11
+
+641.20
 9.
+
+Imposte
 
 le prestazioni di servizi effettuate in nome proprio da agenzie di viaggio,
 purché queste si avvalgano di forniture e di prestazioni di servizi che terzi
 prestano all’estero. Se tali operazioni sono effettuate sia sul territorio svizzero, sia all’estero, soltanto la quota della prestazione di servizi dell’agenzia
 di viaggio concernente l’operazione all’estero è esente da imposta.
-11
-
-641.20
-
-Imposte
 
 3 Per
 
@@ -763,28 +765,30 @@ lucrativa dipendente l’attività di consigli di amministrazione, di consigli d
 2 Sono in particolare contribuenti le persone fisiche, le società di persone, le persone
 
 giuridiche di diritto privato e di diritto pubblico, gli stabilimenti pubblici non autonomi, nonché le comunità di persone senza capacità giuridica che eseguono operazioni sotto una ragione sociale comune.
+
+12
+
+641.20
+
+Legge sull’IVA
+
 3 La cifra d’affari determinante ai fini dell’assoggettamento giusta il capoverso 1 si
 
 calcola:
 a.
 
-12
-
 per le forniture e le prestazioni di servizi che soggiacciono all’imposta:
 secondo le controprestazioni ricevute;
-
-641.20
-
-Legge sull’IVA
 
 b.
 
 per il consumo proprio ai sensi dell’articolo 9 capoverso 2: secondo il valore
 dei lavori effettuati su costruzioni per scopi che escludono la deduzione
 dell’imposta precedente.
-Imposizione di gruppo
 
 Art. 22
+
+Imposizione di gruppo
 
 1 Su richiesta, le persone giuridiche, le società di persone e le persone fisiche che
 
@@ -823,6 +827,12 @@ ricavato di tasse turistiche di diritto pubblico.
 2 Sono considerate professionali o commerciali, e pertanto imponibili, le seguenti
 
 attività:
+13
+
+641.20
+
+Imposte
+
 a.
 
 le telecomunicazioni;
@@ -838,11 +848,6 @@ il trasporto di beni e di persone;
 d.
 
 le prestazioni di servizi portuali e aeroportuali;
-13
-
-641.20
-
-Imposte
 
 e.
 
@@ -913,6 +918,13 @@ capoverso 1, l’assoggettamento è limitato a tali prestazioni. L’importo min
 10 000 franchi per anno civile vale anche per chi è contribuente ai sensi dell’articolo
 21 capoverso 1; sussiste tuttavia l’obbligo di dichiarare ogni prestazione ottenuta
 (art. 38 cpv. 1 lett. b).
+
+14
+
+641.20
+
+Legge sull’IVA
+
 Art. 25
 
 Eccezioni
@@ -921,14 +933,8 @@ Eccezioni
 
 a.
 
-14
-
 le imprese la cui cifra d’affari annua ai sensi dell’articolo 21 capoverso 3
 non supera 250 000 franchi, a condizione che il saldo di imposta dopo deduzione dell’imposta precedente non superi regolarmente 4000 franchi annui;
-
-641.20
-
-Legge sull’IVA
 
 b.
 
@@ -984,7 +990,13 @@ optare singolarmente per oggetto.
 
 caso di fine dell’opzione rimane salva l’imposizione del consumo proprio
 secondo l’articolo 9.
+
+15
+
+641.20
 Art. 27
+
+Imposte
 
 Opzioni per l’assoggettamento
 
@@ -992,13 +1004,6 @@ Opzioni per l’assoggettamento
 
 posta, le imprese che non adempiono le condizioni d’assoggettamento di cui all’articolo 21 capoverso 1 o che non sono assoggettate ai sensi dell’articolo 25 capoverso
 1 possono assoggettarsi volontariamente alle condizioni stabilite dall’Amministrazione federale delle contribuzioni.
-
-15
-
-641.20
-
-Imposte
-
 2 Hanno inoltre diritto all’assoggettamento volontario le imprese che hanno iniziato
 
 un’attività volta a realizzare regolarmente, al più tardi nei successivi cinque anni e
@@ -1045,17 +1050,17 @@ b.
 alla fine dell’anno civile in cui gli importi determinanti per l’assoggettamento non sono più stati superati e se è presumibile che non siano superati
 nel corso dell’anno civile successivo. È fatto salvo l’articolo 27;
 
+641.20
+
+Legge sull’IVA
+
 c.
 
 al momento stabilito dall’Amministrazione federale delle contribuzioni in
 caso di opzione per l’assoggettamento come pure in caso di cancellazione
 dal registro dei contribuenti.
 
-641.20
-
-Legge sull’IVA
-
-Art. 29bis 9
+Art. 29bis 12
 
 Fine dell’assoggettamento per gli impianti nucleari
 
@@ -1085,6 +1090,8 @@ Responsabilità solidale
 
 1 Sono solidalmente responsabili con il contribuente:
 
+12
+
 a.
 
 i soci di una società semplice, di una società in nome collettivo o in accomandita nell’ambito della loro responsabilità di diritto civile;
@@ -1108,17 +1115,8 @@ e.
 
 per tutte le imposte dovute dal gruppo: ogni persona o comunità di persone
 partecipante ad un’imposizione di gruppo.
-
-2 È fatta salva la responsabilità giusta l’articolo 12 della legge federale del 22 marzo
-
-197410 sul diritto penale amministrativo (DPA).
-
-9
-10
-
 Introdotto dal n. 5 II dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal
 1° feb. 2005 (RS 732.1).
-RS 313.0
 
 17
 
@@ -1126,6 +1124,9 @@ RS 313.0
 
 Imposte
 
+2 È fatta salva la responsabilità giusta l’articolo 12 della legge federale del 22 marzo
+
+197413 sul diritto penale amministrativo (DPA).
 3 Le persone menzionate nel capoverso 1 lettere c e d rispondono unicamente dei
 
 crediti di imposta, degli interessi e delle spese sorti o scaduti durante la loro gestione; la loro responsabilità non è in causa se comprovano d’aver fatto tutto il possibile
@@ -1157,6 +1158,8 @@ lavoro eseguito.
 posta stessa dovuta sulla fornitura o sulla prestazione di servizi.
 6 Non fanno parte della controprestazione:
 
+13
+
 18
 
 a.
@@ -1171,16 +1174,17 @@ i sussidi e gli altri contributi dei poteri pubblici, anche se erogati sulla bas
 di un contratto di prestazione, nonché gli importi versati per il deposito di
 imballaggi;
 
-c.
-
-i contributi volti a sostenere la ricerca e lo sviluppo scientifici, versati segnatamente alle università e a istituzioni di ricerca analoghe, purché il beneficiario non effettui la ricerca o lo sviluppo su mandato e per i bisogni di chi
-versa i contributi. Menzionare nei comunicati relativi alla ricerca e allo svi-
+RS 313.0
 
 641.20
 
 Legge sull’IVA
 
-luppo in questione il nome di chi versa i contributi non costituisce una controprestazione;
+c.
+
+i contributi volti a sostenere la ricerca e lo sviluppo scientifici, versati segnatamente alle università e a istituzioni di ricerca analoghe, purché il beneficiario non effettui la ricerca o lo sviluppo su mandato e per i bisogni di chi
+versa i contributi. Menzionare nei comunicati relativi alla ricerca e allo sviluppo in questione il nome di chi versa i contributi non costituisce una controprestazione;
+
 d.
 
 le tasse cantonali a favore del fondo di approvvigionamento idrico, di trattamento delle acque di scarico e di smaltimento dei rifiuti incluse nel prezzo
@@ -1188,7 +1192,7 @@ delle prestazioni di eliminazione e di erogazione, purché tale fondo versi
 contributi alle aziende di smaltimento dei rifiuti e alle aziende fornitrici
 d’acqua. Il Consiglio federale disciplina i dettagli.
 
-Art. 33a11
+Art. 33a14
 
 Contributi versati a o da organizzazioni di utilità pubblica
 
@@ -1205,6 +1209,8 @@ pubblica comprende la ditta di un’impresa, non costituisce controprestazione n
 3 I principi di cui ai capoversi 1 e 2 si applicano anche se l’aiuto è fornito in forma di
 prestazioni valutabili in denaro quali le liberalità in natura.
 4 Un’organizzazione è considerata di utilità pubblica se:
+
+14
 
 a.
 
@@ -1225,25 +1231,21 @@ d.
 
 esercita tale attività in modo disinteressato.
 
-Art. 34
-
-Base di calcolo per l’imposta sul consumo proprio
-
-1 In caso di prelievo durevole di beni mobili per il consumo proprio ai sensi dell’ar-
-
-ticolo 9 capoversi 1 o 3 oppure di cessazione dell’assoggettamento, l’imposta è calcolata:
-
-11
-
 Nuovo testo giusta il n. 2 dell’all. alla LF dell’8 ott. 2004 (diritto delle fondazioni),
 in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 19
 
 641.20
+Art. 34
 
 Imposte
 
+Base di calcolo per l’imposta sul consumo proprio
+
+1 In caso di prelievo durevole di beni mobili per il consumo proprio ai sensi dell’ar-
+
+ticolo 9 capoversi 1 o 3 oppure di cessazione dell’assoggettamento, l’imposta è calcolata:
 a.
 
 per i beni nuovi: sul prezzo d’acquisto di questi beni o delle loro parti costitutive;
@@ -1290,55 +1292,39 @@ federale definisce questi beni in dettaglio.
 l’imposta sulla loro vendita può essere calcolata, alle condizioni fissate in dettaglio
 dal Consiglio federale, sulla differenza tra il prezzo complessivo d’acquisto e il
 prezzo complessivo di vendita.
+
+20
+
+641.20
+
+Legge sull’IVA
+
 Art. 36
 
 Aliquote d’imposta
 
-1 L’imposta ammonta al 2,4 per cento:12
+1 L’imposta ammonta al 2,4 per cento:15
 
 a.
 
-12
-
-20
-
 sulle forniture e sul consumo proprio dei beni seguenti:
 1. acqua trasportata in condotte;
-Nuovo testo giusta il n. I dell’O del 23 dic. 1999 sull’aumento delle aliquote dell’imposta
-sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1° gen. 2001
-(RU 2000 1134).
-
-Legge sull’IVA
-
-2.
-
-3.
-4.
-5.
-
-6.
-7.
-8.
-9.
-
-641.20
-
-prodotti commestibili e bevande, eccettuate le bevande alcoliche; l’aliquota del 2,4 per cento non si applica a prodotti commestibili e a
-bevande offerti nell’ambito di prestazioni della ristorazione.13 È considerata prestazione della ristorazione la fornitura di prodotti commestibili e bevande quando il contribuente li prepara e li serve direttamente
+2. prodotti commestibili e bevande, eccettuate le bevande alcoliche; l’aliquota del 2,4 per cento non si applica a prodotti commestibili e a
+bevande offerti nell’ambito di prestazioni della ristorazione.16 È considerata prestazione della ristorazione la fornitura di prodotti commestibili e bevande quando il contribuente li prepara e li serve direttamente
 presso il cliente oppure tiene a disposizione impianti particolari per il
 consumo sul posto; è applicabile l’aliquota ridotta se i prodotti commestibili e le bevande sono destinati a essere asportati o forniti, e a tale
 scopo sono stati adottati provvedimenti organizzativi adeguati;
-bestiame, pollame, pesci;
-cereali;
-sementi, bulbi e cipolle da trapianto, piante vive, talee, innesti, fiori
+3. bestiame, pollame, pesci;
+4. cereali;
+5. sementi, bulbi e cipolle da trapianto, piante vive, talee, innesti, fiori
 recisi e rami, anche in arrangiamenti, mazzi, corone e simili. Purché
 venga allestita una fattura separata, la fornitura di questi beni è imponibile con l’aliquota ridotta anche se è stata effettuata in combinazione
 con una prestazione imponibile con l’aliquota normale;
-alimenti e strame per animali, acidi per l’insilamento, concimi;
-preparati fitosanitari, materiali di pacciamatura e altri materiali vegetali
+6. alimenti e strame per animali, acidi per l’insilamento, concimi;
+7. preparati fitosanitari, materiali di pacciamatura e altri materiali vegetali
 di copertura;
-medicinali;
-giornali, riviste, libri e altri stampati senza carattere pubblicitario, del
+8. medicinali;
+9. giornali, riviste, libri e altri stampati senza carattere pubblicitario, del
 genere definito dal Consiglio federale;
 
 b.
@@ -1359,25 +1345,21 @@ suolo adibito alla produzione naturale.
 2 L’imposta ammonta al 3,6 per cento sulle prestazioni nel settore alberghiero, sino
 
 al 31 dicembre 2010. Si considera prestazione del settore alberghiero l’alloggio con
-prima colazione, anche se questa è fatturata separatamente.14
-3 L’imposta ammonta al 7,6 per cento su tutte le altre operazioni imponibili.15
-4 Le prestazioni che dal profilo economico sono strettamente legate e che si intrecciano
-
-al punto da dover essere considerate come un tutto indivisibile, valgono come operazione economica unica; nella misura in cui la presente legge non disponga altrimenti,
-
-13
-
-14
+prima colazione, anche se questa è fatturata separatamente.17
 15
 
+16
+
+17
+
+Nuovo testo giusta il n. I dell’O del 23 dic. 1999 sull’aumento delle aliquote dell’imposta
+sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1° gen. 2001
+(RU 2000 1134).
 Nuovo testo giusta il n. I dell’O del 23 dic. 1999 sull’aumento delle aliquote dell’imposta
 sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1° gen. 2001
 (RU 2000 1134).
 Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
 (RU 2006 2673 2674; FF 2005 5129 5141).
-Nuovo testo giusta il n. I dell’O del 23 dic. 1999 sull’aumento delle aliquote dell’imposta
-sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1° gen. 2001
-(RU 2000 1134).
 
 21
 
@@ -1385,6 +1367,10 @@ sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1
 
 Imposte
 
+3 L’imposta ammonta al 7,6 per cento su tutte le altre operazioni imponibili.18
+4 Le prestazioni che dal profilo economico sono strettamente legate e che si intrecciano
+
+al punto da dover essere considerate come un tutto indivisibile, valgono come operazione economica unica; nella misura in cui la presente legge non disponga altrimenti,
 una simile operazione è imponibile nel suo insieme all’aliquota normale. Le prestazioni accessorie seguono invece il destino fiscale della prestazione principale.
 5 Gli imballaggi che il fornitore consegna con il bene sottostanno alla medesima ali-
 
@@ -1438,18 +1424,24 @@ beni ai sensi dell’articolo 35 non è autorizzato a indicare l’imposta né s
 sui listini di prezzi o su offerte analoghe, né sulle fatture. Inoltre, ogni contribuente
 che applica la procedura di notifica ai sensi dell’articolo 47 capoverso 3 non ha il
 diritto di menzionare l’imposta nel contratto o sulla fattura.
+18
+
+22
+
+Nuovo testo giusta il n. I dell’O del 23 dic. 1999 sull’aumento delle aliquote dell’imposta
+sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1° gen. 2001
+(RU 2000 1134).
+
+641.20
+
+Legge sull’IVA
+
 5 Se le controprestazioni per forniture di beni e prestazioni di servizi imposte con
 
 aliquote diverse sono rimborsate insieme (p. es. abbuoni e ristorni annuali), il fornitore o prestatore contribuente deve rilasciare al destinatario contribuente un giustificativo indicante la ripartizione del rimborso secondo le diverse aliquote.
 6 I tribunali civili sono competenti per giudicare le contestazioni in materia di trasfe-
 
 rimento dell’imposta.
-
-22
-
-641.20
-
-Legge sull’IVA
 
 Capitolo 4: Deduzione dell’imposta precedente
 Art. 38
@@ -1504,18 +1496,7 @@ private, nonché le operazioni effettuate nell’ambito della sovranità pubblic
 degli ammontari d’imposta concernenti spese di vitto e bevande.
 6 Il contribuente può dedurre a titolo di imposta precedente il 2,4 per cento dell’im-
 
-porto fatturato se ha acquistato presso agricoltori, selvicoltori, orticoltori, commercianti di bestiame e centri collettori di latte non assoggettati all’imposta.16 L’articolo 37 capoverso 1 lettere a-e e capoverso 3 è applicabile.
-7 Il diritto alla deduzione sorge:
-
-a.
-
-16
-
-per l’imposta trasferita da altri contribuenti: alla fine del periodo di rendiconto nel corso del quale il contribuente ha ricevuto la fattura (rendiconto
-
-Nuovo testo giusta il n. I dell’O del 23 dic. 1999 sull’aumento delle aliquote dell’imposta
-sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1° gen. 2001
-(RU 2000 1134).
+porto fatturato se ha acquistato presso agricoltori, selvicoltori, orticoltori, commer-
 
 23
 
@@ -1523,20 +1504,24 @@ sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1
 
 Imposte
 
+cianti di bestiame e centri collettori di latte non assoggettati all’imposta.19 L’articolo 37 capoverso 1 lettere a-e e capoverso 3 è applicabile.
+7 Il diritto alla deduzione sorge:
+
+a.
+
+per l’imposta trasferita da altri contribuenti: alla fine del periodo di rendiconto nel corso del quale il contribuente ha ricevuto la fattura (rendiconto
 secondo le controprestazioni convenute) o ha pagato la fattura (rendiconto
 secondo le controprestazioni ricevute);
+
 b.
 
 per l’imposta sull’ottenimento di prestazioni di servizi da imprese con sede
 all’estero: al momento in cui il contribuente dichiara questa imposta nel suo
 rendiconto all’Amministrazione federale delle contribuzioni;
 
-c.
-
-per l’imposta sull’importazione secondo il capoverso 1 lettera c: alla fine del
-periodo di rendiconto in cui è stata accettata la dichiarazione doganale e il
-contribuente dispone dell’originale dei documenti d’importazione.
-
+c.20 per l’imposta sull’importazione secondo il capoverso 1 lettera c: alla fine del
+periodo di rendiconto in cui è stata fissata l’imposta e il contribuente dispone
+dell’originale dei documenti d’importazione.
 8 La deduzione dell’imposta precedente deve essere ridotta proporzionalmente se il
 
 contribuente riceve doni che non possono essere considerati controprestazione di
@@ -1566,6 +1551,23 @@ Se le controprestazioni versate dal contribuente sono inferiori a quelle convenu
 se ha beneficiato di un rimborso, l’imposta precedente deve essere calcolata soltanto
 sulla controprestazione effettivamente versata oppure essere ridotta nel rendiconto
 del periodo in cui si è verificata la diminuzione della controprestazione.
+
+19
+
+20
+
+24
+
+Nuovo testo giusta il n. I dell’O del 23 dic. 1999 sull’aumento delle aliquote dell’imposta
+sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1° gen. 2001
+(RU 2000 1134).
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+
+641.20
+
+Legge sull’IVA
+
 Art. 41
 
 Doppia utilizzazione
@@ -1577,13 +1579,6 @@ che danno diritto alla deduzione dell’imposta precedente, sia per altri scopi,
 
 principalmente per operazioni imponibili, l’imposta precedente può venir dedotta
 interamente e il consumo proprio può essere imposto una volta all’anno.
-
-24
-
-641.20
-
-Legge sull’IVA
-
 Art. 42
 
 Nascita successiva del diritto alla deduzione dell’imposta precedente
@@ -1631,6 +1626,12 @@ ventesimo per i beni immobili. Per le prestazioni di servizi utilizzate parzialm
 prima che le condizioni legittimanti la deduzione dell’imposta precedente fossero
 adempite, l’imposta deducibile è calcolata sul valore della quota non ancora utilizzata.
 
+25
+
+641.20
+
+Imposte
+
 Capitolo 5:
 Nascita del credito fiscale, tassazione e pagamento dell’imposta
 Art. 43
@@ -1649,12 +1650,8 @@ pagamento parziale;
 3. in caso di pagamenti anticipati come pure di forniture e prestazioni di
 servizi senza emissione di fattura o con emissione tardiva della fattura:
 al momento dell’incasso della controprestazione;
-25
 
-641.20
 b.
-
-Imposte
 
 in caso di allestimento del rendiconto secondo le controprestazioni ricevute:al momento dell’incasso della controprestazione; questo vale anche per i
 pagamenti anticipati.
@@ -1686,6 +1683,12 @@ deve tener conto di tale differenza nel rendiconto del periodo in cui la controp
 4 L’Amministrazione federale delle contribuzioni può autorizzare il contribuente che
 
 lo richiede ad allestire il rendiconto secondo le controprestazioni ricevute, se per
+26
+
+641.20
+
+Legge sull’IVA
+
 ragioni inerenti alla sua contabilità questo sistema gli è più semplice. Essa ne stabilisce le condizioni in modo tale da non arrecare né vantaggi né svantaggi al contribuente.
 5 L’Amministrazione federale delle contribuzioni può obbligare il contribuente che
 incassa una parte importante delle controprestazioni prima di aver eseguito la fornitura di beni o la prestazione di servizi oppure di avere emesso le relative fatture ad
@@ -1696,8 +1699,6 @@ Art. 45
 Periodo di rendiconto
 
 1 Il periodo di rendiconto dell’imposta è:
-
-26
 
 a.
 
@@ -1712,10 +1713,6 @@ c.
 
 in caso di ottenimento di prestazioni di servizi da imprese con sede all’estero
 (art. 24), l’anno civile.
-
-641.20
-
-Legge sull’IVA
 
 2 Su richiesta, l’Amministrazione federale delle contribuzioni può autorizzare, in
 
@@ -1750,6 +1747,13 @@ Restituzione dell’imposta
 1 Se le imposte precedenti deducibili superano l’imposta dovuta, l’eccedenza è ver-
 
 sata al contribuente.
+
+27
+
+641.20
+
+Imposte
+
 2 È fatta salva la compensazione di questa eccedenza con crediti d’imposta sull’im-
 
 portazione, anche se non sono ancora scaduti.
@@ -1770,13 +1774,6 @@ Prescrizione del credito fiscale
 sorto.
 2 La prescrizione è interrotta da qualsiasi atto d’esazione o di rettifica da parte
 dell’autorità competente; è sospesa finché il contribuente non può essere escusso sul
-
-27
-
-641.20
-
-Imposte
-
 territorio svizzero oppure, nel calcolo dell’imposta secondo le controprestazioni
 ricevute, finché la controprestazione non è incassata.
 3 L’interruzione e la sospensione hanno effetto nei confronti di tutte le persone
@@ -1809,6 +1806,12 @@ Condono dell’imposta
 
 L’Amministrazione federale delle contribuzioni può accordare un condono dell’imposta nell’ambito di una procedura di concordato giudiziale.
 
+28
+
+641.20
+
+Legge sull’IVA
+
 Capitolo 6: Autorità
 Art. 52
 
@@ -1832,12 +1835,6 @@ disposizioni concernenti l’assistenza amministrativa e il segreto previste neg
 la gestione dell’archivio e della documentazione automatizzati, gli schedari dei dati
 da raccogliere, l’accesso ai dati, le autorizzazioni al trattamento dei dati, la durata di
 conservazione dei dati nonché la loro archiviazione e cancellazione.
-28
-
-641.20
-
-Legge sull’IVA
-
 Art. 54
 
 Assistenza amministrativa
@@ -1854,11 +1851,18 @@ all’Amministrazione federale delle contribuzioni se le informazioni domandate 
 riscossione dell’imposta; tali informazioni sono gratuite. Un’informazione può
 essere negata soltanto se sussistono interessi pubblici importanti, in particolare la
 sicurezza interna o esterna della Confederazione o dei Cantoni, oppure se l’informazione intralcia in misura notevole lo svolgimento dei compiti dell’autorità sollecitata. Il segreto postale e delle telecomunicazioni deve essere tutelato.
+
+29
+
+641.20
+
+Imposte
+
 3 Le controversie sull’obbligo delle autorità amministrative federali di fornire infor-
 
 mazioni sono giudicate dal Consiglio federale; quelle sul medesimo obbligo delle
 autorità dei Cantoni, distretti, circoli e Comuni sono giudicate dal Tribunale federale, se il Governo cantonale ha respinto la domanda d’informazioni (art. 120 della L
-del 17 giu. 200517 sul Tribunale federale).18
+del 17 giu. 200521 sul Tribunale federale).22
 4 Le organizzazioni alle quali sono affidati compiti di diritto pubblico hanno, nei
 
 limiti di questi compiti, lo stesso obbligo di fornire informazioni delle autorità; il
@@ -1877,9 +1881,6 @@ persone private su quanto apprende nell’esercizio delle sue funzioni e a negar
 consultazione di atti ufficiali.
 2 L’obbligo del segreto non è dato:
 
-17
-18
-
 a.
 
 in caso di assistenza conformemente all’articolo 54 o di obbligo di denunciare gli atti punibili;
@@ -1888,16 +1889,6 @@ b.
 
 nei confronti degli organi giudiziari o amministrativi autorizzati dal Dipartimento federale delle finanze a chiedere informazioni ufficiali alle autorità
 incaricate dell’esecuzione della presente legge;
-
-RS 173.110
-Nuovo testo giusta il n. 52 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-29
-
-641.20
-
-Imposte
 
 c.
 
@@ -1923,6 +1914,19 @@ viene registrato.
 deve essere avvisata tempestivamente per scritto nei casi previsti dall’articolo 29
 lettere a e b. Lo stesso vale se le condizioni di un’opzione per l’assoggettamento
 cadono.
+21
+22
+
+30
+
+RS 173.110
+Nuovo testo giusta il n. 52 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+641.20
+
+Legge sull’IVA
+
 3 Si considera che opti per l’assoggettamento colui che, non conseguendo più la cifra
 
 d’affari determinante (art. 29 lett. b), omette di annunciarlo.
@@ -1944,7 +1948,7 @@ osservare il segreto professionale hanno l’obbligo di presentare i loro libri 
 annotazioni, ma possono celare i nomi dei clienti o sostituirli con codici. Nei casi
 dubbi, il presidente del Tribunale amministrativo federale può, su richiesta
 dell’Amministrazione federale delle contribuzioni o del contribuente, designare
-esperti neutri come organi di controllo.19
+esperti neutri come organi di controllo.23
 Art. 58
 
 Contabilità
@@ -1954,23 +1958,11 @@ Contabilità
 facilmente e con sicurezza i fatti importanti per determinare l’assoggettamento, per
 il calcolo dell’imposta e delle imposte precedenti deducibili. L’Amministrazione
 federale delle contribuzioni può emanare prescrizioni speciali in merito. Queste
-
-19
-
-30
-
-Nuovo testo del per. giusta giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul
-Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-641.20
-
-Legge sull’IVA
-
 prescrizioni possono andare oltre quanto previsto dal diritto commerciale soltanto se
 ciò è indispensabile alla corretta riscossione dell’IVA.
 2 Il contribuente deve conservare debitamente per dieci anni i suoi libri contabili, i
 
-giustificativi, le carte d’affari e altri documenti. È fatto salvo l’articolo 962 capoverso 2 del Codice delle obbligazioni20. I giustificativi relativi ai beni immobiliari
+giustificativi, le carte d’affari e altri documenti. È fatto salvo l’articolo 962 capoverso 2 del Codice delle obbligazioni24. I giustificativi relativi ai beni immobiliari
 devono invece essere conservati durante venti anni. Se allo scadere del termine di
 conservazione il credito fiscale a cui si riferiscono i libri contabili, i giustificativi, le
 carte d’affari e gli altri documenti non è ancora prescritto, l’obbligo di conservare i
@@ -1981,6 +1973,20 @@ eccessivamente il contribuente, l’Amministrazione federale delle contribuzioni
 accorda facilitazioni e ammette una valutazione approssimativa dell’imposta, purché
 non ne risultino notevoli diminuzioni o aumenti dell’imposta, non si verifichi
 un’importante distorsione della concorrenza e non diventino eccessivamente difficoltosi l’allestimento dei rendiconti di altri contribuenti e i controlli fiscali.
+
+23
+24
+
+Nuovo testo del per. giusta giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul
+Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 220
+
+31
+
+641.20
+
+Imposte
+
 Art. 59
 
 Metodo dell’aliquota saldo
@@ -2006,17 +2012,6 @@ Tassazione d’ufficio
 
 Se i documenti contabili non esistono o sono incompleti o se le indicazioni presentate dal contribuente non corrispondono manifestamente alla realtà, l’Amministrazione federale delle contribuzioni esegue una tassazione d’ufficio nei limiti del suo
 potere d’apprezzamento.
-
-20
-
-RS 220
-
-31
-
-641.20
-
-Imposte
-
 Art. 61
 
 Obbligo di terzi di fornire informazioni
@@ -2046,6 +2041,12 @@ che hanno ricevuto o effettuato forniture di beni o prestazioni di servizi.
 tante in una società sottoposta all’imposizione di gruppo.
 4 È fatto salvo il segreto professionale tutelato dalla legge.
 
+32
+
+641.20
+
+Legge sull’IVA
+
 Art. 62
 
 Verifica
@@ -2061,7 +2062,7 @@ tenuti a fornire informazioni. Se sussiste un rischio di collusione non è neces
 annunciare i controlli in anticipo.
 3 Gli accertamenti concernenti terzi fatti in occasione di un controllo secondo il
 
-capoverso 1 o 2 presso una banca o una cassa di risparmio ai sensi della legge federale dell’8 novembre 193421 su le banche e le casse di risparmio, presso la Banca
+capoverso 1 o 2 presso una banca o una cassa di risparmio ai sensi della legge federale dell’8 novembre 193425 su le banche e le casse di risparmio, presso la Banca
 nazionale svizzera oppure presso una centrale d’emissione di obbligazioni fondiarie
 possono essere utilizzati esclusivamente per l’applicazione dell’IVA. Il segreto
 bancario deve essere tutelato.
@@ -2072,11 +2073,6 @@ Decisioni dell’Amministrazione federale delle contribuzioni
 1 D’ufficio o su richiesta del contribuente, l’Amministrazione federale delle contri-
 
 buzioni prende tutte le decisioni concernenti la riscossione dell’imposta, in particolare se:
-
-21
-
-32
-
 a.
 
 l’esistenza o l’estensione dell’assoggettamento è contestata;
@@ -2084,12 +2080,6 @@ l’esistenza o l’estensione dell’assoggettamento è contestata;
 b.
 
 l’iscrizione o la cancellazione nel registro dei contribuenti è contestata;
-
-RS 952.0
-
-641.20
-
-Legge sull’IVA
 
 c.
 
@@ -2114,7 +2104,7 @@ dell’imposta precedente, le basi di calcolo dell’imposta, l’aliquota appli
 
 2 Per il rimanente sono applicabili le disposizioni della legge federale del 20 dicem-
 
-bre 196822 sulla procedura amministrativa.
+bre 196826 sulla procedura amministrativa.
 Art. 64
 
 Reclamo
@@ -2122,10 +2112,22 @@ Reclamo
 1 Le decisioni dell’Amministrazione federale delle contribuzioni sono impugnabili
 
 con reclamo entro il termine di 30 giorni dalla notificazione.
-2 Se il reclamo è presentato contro una decisione già motivata dell’Amministrazione
 
+25
+26
+
+RS 952.0
+RS 172.021
+
+33
+
+641.20
+
+Imposte
+
+2 Se il reclamo è presentato contro una decisione già motivata dell’Amministrazione
 federale delle contribuzioni, questa, su richiesta o con l’accordo del contribuente,
-può trasmetterlo come ricorso al Tribunale amministrativo federale.23
+può trasmetterlo come ricorso al Tribunale amministrativo federale.27
 3 Il reclamo deve essere presentato per scritto all’Amministrazione federale delle
 
 contribuzioni; esso deve contenere le conclusioni, i motivi, l’indicazione dei mezzi
@@ -2147,30 +2149,16 @@ determinanti disposizioni di legge.
 7 Il reclamo deve esser trattato sollecitamente. La decisione su reclamo deve essere
 
 motivata e indicare i rimedi giuridici.
-
-22
-23
-
-RS 172.021
-Nuovo testo giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-33
-
-641.20
-
-Imposte
-
-Art. 65 e 6624
+Art. 65 e 6628
 Art. 67
 
-Revisione25
+Revisione29
 
-1 Gli articoli 66–68 della legge federale del 20 dicembre 196826 sulla procedura
+1 Gli articoli 66–68 della legge federale del 20 dicembre 196830 sulla procedura
 
 amministrativa sono applicabili alla revisione di decisioni e di decisioni su reclamo
 dell’Amministrazione federale delle contribuzioni.
-2 e 3 ...27
+2 e 3 ...31
 
 Art. 68
 
@@ -2182,6 +2170,28 @@ assegnati ripetibili alle parti.
 2 Qualunque sia l’esito della procedura, le spese di inchiesta possono essere addos-
 
 sate a chi le ha provocate per sua propria colpa.
+27
+28
+29
+30
+31
+
+34
+
+Nuovo testo giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogati dal n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 172.021
+Abrogati dal n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+
+641.20
+
+Legge sull’IVA
+
 Art. 69
 
 Esecuzione
@@ -2196,7 +2206,7 @@ giudicato e sono contestati, la loro collocazione definitiva non si opera finch�
 esista una decisione passata in giudicato.
 3 L’Amministrazione federale delle contribuzioni è competente per la procedura di
 
-rigetto dell’opposizione. In caso di decisione passata in giudicato che rigetta l’opposizione ai sensi dell’articolo 80 della legge federale dell’11 aprile 188928 sulla esecuzione e sul fallimento è invece competente il giudice cantonale del rigetto
+rigetto dell’opposizione. In caso di decisione passata in giudicato che rigetta l’opposizione ai sensi dell’articolo 80 della legge federale dell’11 aprile 188932 sulla esecuzione e sul fallimento è invece competente il giudice cantonale del rigetto
 dell’opposizione.
 4 Le decisioni passate in giudicato dell’Amministrazione federale delle contribuzioni
 
@@ -2205,28 +2215,6 @@ giudiziarie ai sensi dell’articolo 80 della legge federale sulla esecuzione e 
 5 Il credito fiscale esiste indipendentemente dal fatto di essere prodotto in un inven-
 
 tario pubblico o insinuato in una diffida pubblica ai creditori.
-
-24
-25
-26
-27
-28
-
-34
-
-Abrogati dal n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-RS 172.021
-Abrogati dal n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
-RS 281.1
-
-641.20
-
-Legge sull’IVA
-
 Art. 70
 
 Garanzie
@@ -2252,12 +2240,28 @@ d.
 il contribuente assume in tutto o in parte l’attività commerciale di un’impresa in fallimento.
 
 2 La richiesta di garanzie deve indicarne la causa giuridica, l’importo da garantire e
-l’ufficio incaricato di riceverle; essa vale come decreto di sequestro ai sensi dell’articolo 274 della legge federale dell’11 aprile 188929 sulla esecuzione e sul fallimento. L’opposizione al decreto di sequestro non è ammessa.
+l’ufficio incaricato di riceverle; essa vale come decreto di sequestro ai sensi dell’articolo 274 della legge federale dell’11 aprile 188933 sulla esecuzione e sul fallimento. L’opposizione al decreto di sequestro non è ammessa.
 3 Le richieste di garanzie dell’Amministrazione federale delle contribuzioni possono
 
-essere impugnate mediante ricorso al Tribunale amministrativo federale.30
-4 Il ricorso contro la richiesta di garanzia non ha effetto sospensivo.31
-5 ...32
+essere impugnate mediante ricorso al Tribunale amministrativo federale.34
+
+32
+33
+34
+
+RS 281.1
+RS 281.1
+Nuovo testo giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+35
+
+641.20
+
+Imposte
+
+4 Il ricorso contro la richiesta di garanzia non ha effetto sospensivo.35
+5 ...36
 6 La notificazione della decisione concernente il credito vale come inizio dell’azione
 
 ai sensi dell’articolo 279 della legge federale dell’11 aprile 1889 sulla esecuzione e
@@ -2272,11 +2276,6 @@ Altri provvedimenti di garanzia
 
 1 L’eccedenza delle imposte precedenti deducibili sull’imposta dovuta può essere:
 
-29
-30
-31
-32
-
 a.
 
 destinata alla compensazione di debiti di periodi precedenti; oppure
@@ -2288,20 +2287,6 @@ regolarmente in ritardo con i pagamenti o per altri motivi il credito fiscale
 appare verosimilmente messo in grave pericolo. L’importo accreditato frutta
 interesse, allo stesso tasso di quello moratorio, a contare dal 61esimo giorno
 dopo la ricezione del rendiconto da parte dell’Amministrazione federale delle contribuzioni e sino al momento della compensazione.
-
-RS 281.1
-Nuovo testo giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
-
-35
-
-641.20
-
-Imposte
 
 2 I contribuenti senza domicilio o sede sociale sul territorio svizzero devono desi-
 
@@ -2318,6 +2303,20 @@ zioni può obbligare in avvenire il contribuente a dichiarare e pagare l’impos
 lato dal registro svizzero di commercio soltanto se l’Amministrazione federale delle
 contribuzioni ha comunicato all’ufficio incaricato della tenuta del registro che le
 pretese in virtù della presente legge sono estinte o coperte da garanzie.
+
+35
+36
+
+36
+
+Nuovo testo giusta il n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. 52 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+
+641.20
+
+Legge sull’IVA
 
 Titolo terzo: Imposta sull’importazione
 Art. 72
@@ -2346,88 +2345,88 @@ l’energia elettrica, il gas, il calore, il freddo e simili.
 3 Se al momento dell’importazione di un supporto dati non è possibile stabilirne un
 
 valore di mercato, il valore del supporto dati, comprese le relative prestazioni di servizi, è oggetto dell’imposta sul territorio svizzero (art. 24).
-Art. 74
+Art. 7437
 
-Importazioni esenti d’imposta
+Importazioni esenti da imposta
 
-È esente d’imposta l’importazione di:
+1 È esente d’imposta l’importazione di:
 
-36
+37
+38
 
 1.
 
 beni in piccole quantità, di valore minimo o il cui ammontare d’imposta è
-irrilevante, secondo i dettagli disciplinati dal Dipartimento federale delle
-finanze;
+irrilevante, secondo i dettagli disciplinati dal Dipartimento federale delle finanze;
 
 2.
 
-mezzi legali di pagamento (banconote e monete svizzere o estere), ad eccezione dei pezzi da collezione che normalmente non sono utilizzati come
-mezzo legale di pagamento; cartevalori, manoscritti (anche di autori, scrittori
-e compositori) e documenti senza valore di collezione; francobolli valevoli
-per l’affrancatura sul territorio svizzero e altri valori di bollo ufficiali, al
-
-641.20
-
-Legge sull’IVA
-
-massimo al valore facciale; titoli di trasporto di imprese di trasporto pubbliche estere;
-3.
-
 organi umani da parte di istituzioni riconosciute a livello medico e da ospedali, nonché sangue umano intero da parte di titolari dell’apposita licenza;
 
-4.
+3.
 
 opere d’arte create personalmente da pittori e scultori e importate sul territorio svizzero dagli stessi o su loro ordine, tranne la controprestazione ai sensi
 dell’articolo 76 capoverso 1 lettera d;
 
+4.
+
+beni ammessi in franchigia doganale in virtù dell’articolo 8 capoverso 2
+lettere b–d, g e i–l della legge del 18 marzo 200538 sulle dogane (LD);
+
 5.
 
-beni ammessi in franchigia doganale in virtù dell’articolo 14 numeri 4–16 e
-18–24 della legge federale del 1° ottobre 192533 sulle dogane (LD) o per i
-quali i dazi d’entrata sono ridotti conformemente al numero 24, tranne i beni
-menzionati nel numero 14 destinati all’insegnamento e alla ricerca, gli strumenti e apparecchi impiegati per l’esame e il trattamento di pazienti, nonché
-i veicoli a motore per invalidi menzionati nel numero 11;
+beni esportati dal territorio doganale in ammissione temporanea a tenore degli articoli 9 e 58 LD o per il perfezionamento passivo a tenore degli articoli 13 e 60 LD, ad eccezione della controprestazione secondo l’articolo 76 capoverso 1 lettera e;
 
 6.
 
-beni sdoganati temporaneamente all’esportazione con carta di passo, tranne
-la controprestazione ai sensi dell’articolo 76 capoverso 1 lettera e;
+beni comprovatamente destinati al libero traffico interno che sono stati esportati provvisoriamente per riparazione o lavorazione nell’ambito di un
+contratto d’appalto e ritornati al mittente sul territorio svizzero, ad eccezione
+della controprestazione ai sensi dell’articolo 76 capoverso 1 lettera f;
+
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+RS 631.0
+
+37
+
+641.20
+
+Imposte
 
 7.
 
-beni comprovatamente destinati al libero traffico interno che sono stati
-esportati provvisoriamente per riparazione o lavorazione nell’ambito di un
-contratto d’appalto e ritornati al mittente sul territorio svizzero, tranne la
-controprestazione ai sensi dell’articolo 76 capoverso 1 lettera f;
+beni importati nel territorio doganale in ammissione temporanea a tenore
+degli articoli 9 e 58 LD o per il perfezionamento attivo a tenore degli articoli 12 e 59 LD nel regime con diritto alla restituzione, ad eccezione della
+controprestazione ai sensi dell’articolo 76 capoverso 1 lettera g;
 
 8.
 
-beni sdoganati temporaneamente all’importazione con carta di passo, tranne
-la controprestazione ai sensi dell’articolo 76 capoverso 1 lettera g;
+beni svizzeri di ritorno, tolti dal libero traffico interno per esportazione e
+rispediti intatti al mittente, purché non siano stati esentati dall’imposta per
+effetto dell’esportazione; se l’imposta è rilevante, l’esenzione avviene per
+via di restituzione; le disposizioni dell’articolo 80 sono applicabili per analogia;
 
 9.
 
-beni di ritorno di origine svizzera, tolti dal libero traffico interno per esportazione e rispediti intatti al mittente, purché non siano stati esentati dall’imposta per effetto dell’esportazione. Se l’imposta è rilevante, l’esenzione
-avviene per via di restituzione; le disposizioni dell’articolo 80 sono applicabili per analogia;
+beni importati temporaneamente dal contribuente nel territorio doganale per
+riparazione o lavorazione secondo gli articoli 12 e 59 LD nell’ambito di un
+contratto d’appalto secondo la procedura dell’obbligo di pagamento condizionato (regime di non riscossione) a tenore degli articoli 21, 26 e 27;
 
-10. beni ai sensi dell’articolo 17 capoverso 1 della legge sulle dogane, importati
-provvisoriamente da un contribuente per riparazione o per lavorazione
-nell’ambito di un contratto d’appalto;
-11. beni per i quali le operazioni sul territorio svizzero sono esenti dall’imposta
-in virtù dell’articolo 19 capoverso 2 numero 7.
+10. beni per i quali le operazioni sul territorio svizzero sono esenti dall’imposta
+in virtù dell’articolo 19 capoverso 2 numero 7;
+11. beni dichiarati esenti da imposta nei trattati internazionali.
+2 Il Consiglio federale può esentare dall’imposta all’importazione i beni che ha
+
+dichiarato esenti da dazio conformemente all’articolo 8 capoverso 2 lettera a LD.
 Art. 75
 
 Assoggettamento
 
 1 Sono contribuenti tutte le persone o società soggette all’obbligo di pagare il dazio.
-2 La responsabilità solidale ai sensi dell’articolo 13 LD34 è soppressa per chi esercita
+2 La responsabilità solidale ai sensi dell’articolo 70 capoverso 3 LD39 è soppressa
 
-la professione di dichiarante in dogana (art. 31 cpv. 3 LD) se l’importatore:
-
-33
-34
-
+per le persone che allestiscono professionalmente dichiarazioni doganali (art. 109
+LD) se l’importatore:40
 a.
 
 ha diritto alla deduzione dell’imposta precedente (art. 38);
@@ -2437,28 +2436,36 @@ b.
 ha fornito garanzie all’Amministrazione federale delle dogane per gli
 ammontari d’imposta (art. 78 cpv. 2);
 
-RS 631.0
-RS 631.0
-
-37
-
-641.20
-
-Imposte
-
 c.
 
 ha ricevuto la fattura d’imposta da parte dell’Amministrazione federale delle
 dogane; e
 
-d.
+d.41 ha conferito un mandato di rappresentanza diretta alla persona che allestisce
+professionalmente dichiarazioni doganali.
+3 L’Amministrazione federale delle dogane può esigere dalla persona che allestisce
 
-ha conferito un mandato di rappresentanza diretta al dichiarante in dogana
-professionista.
+professionalmente dichiarazioni doganali la prova del suo potere di rappresentanza.42
 
-3 L’Amministrazione federale delle dogane può esigere dal dichiarante in dogana la
+39
+40
+41
+42
 
-prova del suo potere di rappresentanza.
+38
+
+RS 631.0
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+
+641.20
+
+Legge sull’IVA
+
 Art. 76
 
 Base del calcolo d’imposta
@@ -2489,23 +2496,18 @@ sulla controprestazione di lavori commissionati da pittori e scultori ed eseguit
 le opere d’arte siano state create personalmente da questi artisti e siano state
 importate sul territorio svizzero da loro stessi o su loro ordine;
 
-e.
-
-sulla controprestazione di lavori eseguiti all’estero su beni (art. 6 cpv. 2
-lett. a) sdoganati temporaneamente all’esportazione con carta di passo;
-
+e.43 sulla controprestazione di lavori eseguiti all’estero su beni (art. 6 cpv. 2
+lett. a) esportati per il perfezionamento passivo ai sensi degli articoli 13
+e 60 LD44;
 f.
 
 sulla controprestazione di lavori eseguiti all’estero su beni (art. 6 cpv. 2
 lett. a), purché questi beni, comprovatamente destinati al libero traffico
 interno, siano provvisoriamente stati esportati per riparazione o per lavorazione nell’ambito di un contratto d’appalto e ritornati al mittente svizzero;
 
-g.
-
-sulla controprestazione per l’uso di beni, che erano stati sdoganati temporaneamente all’importazione con carta di passo, purché l’imposta su tale controprestazione sia rilevante. Se l’uso temporaneo è gratuito o se l’indennità
-richiesta è ridotta, fa stato la controprestazione che sarebbe calcolata a un
-terzo indipendente.
-
+g.45 sulla controprestazione per l’uso di beni che erano stati importati in ammissione temporanea secondo gli articoli 9 e 58 LD, purché l’imposta su tale
+controprestazione sia rilevante. Se l’uso temporaneo è gratuito o se l’indennità richiesta è ridotta, fa stato la controprestazione che sarebbe calcolata a
+un terzo indipendente.
 2 Se il calcolo dell’imposta è stato effettuato sulla base della controprestazione, è
 
 determinante la controprestazione ai sensi dell’articolo 33 pagata o da pagare
@@ -2513,33 +2515,46 @@ dall’importatore. In caso di modifica successiva della controprestazione si ap
 per analogia l’articolo 44 capoversi 2 e 3.
 3 Nella base di calcolo devono essere integrati, se non sono già compresi:
 
-a.
+43
+44
+45
 
-38
+a.
 
 le imposte, i dazi e altre tasse dovuti fuori dal Paese d’importazione e per
 l’importazione, tranne l’IVA da riscuotere;
 
-641.20
-
-Legge sull’IVA
-
 b.
 
 le spese accessorie come provvigioni, costi di imballaggio, spese di trasporto
-e d’assicurazione che sorgono sino al primo luogo di destinazione sul territorio svizzero. Per primo luogo di destinazione s’intende quello dove il bene
+e d’assicurazione che sorgono sino al primo luogo di destinazione sul terri-
+
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+RS 631.0
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+
+39
+
+641.20
+
+Imposte
+
+torio svizzero. Per primo luogo di destinazione s’intende quello dove il bene
 deve essere spedito al momento della nascita del credito fiscale. In mancanza di indicazione, vale come primo luogo di destinazione quello in cui il
 bene viene scaricato sul territorio svizzero.
+4 Se
 
-4 Se sussistono dubbi circa l’esattezza della dichiarazione o mancano indicazioni del
+sussistono dubbi circa l’esattezza della dichiarazione doganale o mancano
+indicazioni del valore, l’Amministrazione federale delle dogane può procedere alla
+stima della base di calcolo dell’imposta, entro i limiti del suo potere d’apprezzamento.46
 
-valore, l’Amministrazione federale delle dogane può procedere alla stima della base
-di calcolo dell’imposta, entro i limiti del suo potere d’apprezzamento.
 5 Per la determinazione della base di calcolo dell’imposta i prezzi o valori in valuta
 
 estera devono essere convertiti in franchi svizzeri al corso del cambio (vendita) in
 borsa la vigilia della nascita dell’obbligo del pagamento dell’imposta.
-Art. 7735
+Art. 7747
 
 Aliquote d’imposta
 
@@ -2556,10 +2571,10 @@ Art. 78
 
 Nascita e scadenza del credito fiscale
 
-1 Il credito fiscale nasce simultaneamente all’obbligo di pagare il dazio.
+1 Il credito fiscale nasce simultaneamente all’obbligazione doganale.48
 2 Il contribuente che ha prestato garanzie per gli importi d’imposta può versare
-l’imposta entro il termine di 60 giorni dalla fatturazione da parte dell’Amministrazione federale delle dogane; fanno eccezione le spedizioni nel traffico postale come
-pure le importazioni dichiarate oralmente allo sdoganamento.
+l’imposta entro il termine di 60 giorni dalla fatturazione da parte dell’Amministrazione federale delle dogane; fanno eccezione le spedizioni nel traffico postale
+come pure le importazioni dichiarate verbalmente per l’imposizione doganale.49
 3 Per quanto concerne la costituzione di garanzie possono essere consentite agevola-
 
 zioni, purché la riscossione dell’imposta non venga pregiudicata.
@@ -2574,24 +2589,35 @@ duto.
 
 dell’autorità competente. È sospesa finché il contribuente non può essere escusso sul
 territorio svizzero oppure finché il credito è oggetto di una procedura di ricorso.
+
+46
+47
+
+48
+49
+
+40
+
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+Nuovo testo giusta il n. I dell’O del 23 dic. 1999 sull’aumento delle aliquote dell’imposta
+sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1° gen. 2001
+(RU 2000 1134).
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+
+641.20
+
+Legge sull’IVA
+
 3 L’interruzione e la sospensione hanno effetto nei confronti di tutte le persone
 
 tenute al pagamento.
 4 Il credito fiscale si prescrive in tutti i casi in quindici anni dalla fine dell’anno
 
 civile in cui è sorto.
-35
-
-Nuovo testo giusta il n. I dell’O del 23 dic. 1999 sull’aumento delle aliquote dell’imposta
-sul valore aggiunto per finanziare i grandi progetti ferroviari, in vigore dal 1° gen. 2001
-(RU 2000 1134).
-
-39
-
-641.20
-
-Imposte
-
 Art. 80
 
 Prescrizione del diritto al rimborso
@@ -2599,10 +2625,12 @@ Prescrizione del diritto al rimborso
 1 Il diritto al rimborso degli ammontari d’imposta riscossi in eccedenza o d’imposte
 
 non dovute si prescrive in cinque anni dalla fine dell’anno civile in cui è sorto.
-2 Non sono restituiti gli importi d’imposta riscossi in eccedenza, quando il contri-
+2 Non vengono rimborsati gli importi d’imposta riscossi in eccedenza, non dovuti o
 
-buente ai sensi degli articoli 21 e 26 può dedurre l’imposta versata all’importazione
-a titolo d’imposta precedente giusta l’articolo 38.
+non più dovuti a causa dell’imposizione dei beni conformemente agli articoli 34 e 51
+capoverso 3 LD50 o di riesportazione secondo gli articoli 49 capoverso 4, 51 capoverso 3, 58 capoverso 3 e 59 capoverso 4 LD, se il contribuente giusta gli articoli 21,
+26 e 27 può dedurre come imposta precedente a tenore dell’articolo 38 l’imposta
+pagata all’importazione.51
 3 La
 
 prescrizione è interrotta da qualsiasi esercizio di tale diritto nei confronti
@@ -2628,20 +2656,32 @@ a.
 il bene è riesportato inalterato senza essere stato oggetto di una precedente
 fornitura sul territorio svizzero e senza essere stato utilizzato; oppure se
 
-b.
-
-il bene, pur essendo stato utilizzato sul territorio svizzero, è successivamente
-riesportato in seguito all’annullamento della fornitura. In tal caso la restituzione è ridotta dell’importo corrispondente all’imposta sulla controprestazione dovuta per l’utilizzazione del bene o sulla perdita di valore subita in
-seguito all’utilizzazione e al dazio d’entrata non restituito.
-
+b.52 il bene, pur essendo stato utilizzato sul territorio svizzero, è riesportato in
+seguito all’annullamento della fornitura; in tal caso la restituzione è ridotta
+dell’importo corrispondente all’imposta sulla controprestazione dovuta per
+l’utilizzazione del bene o sulla perdita di valore subita in seguito all’utilizzazione, nonché sui tributi doganali all’importazione non restituiti e sui tributi derivanti da leggi federali di natura non doganale.
 2 La restituzione è concessa soltanto se:
 
 a.
 
+50
+51
+52
+
 la riesportazione avviene nel termine di cinque anni a contare dalla fine
 dell’anno civile in cui l’imposta è stata riscossa; e
+RS 631.0
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 
+41
+
+641.20
 b.
+
+Imposte
 
 è comprovata l’identità del bene riesportato con quello importato in precedenza.
 
@@ -2650,11 +2690,11 @@ b.
 determinati casi la restituzione può essere fatta dipendere da una regolare
 dichiarazione all’estero.
 
-4 Le domande di restituzione devono essere presentate al momento dello sdogana-
+4 Le domande di restituzione devono essere presentate al momento della dichiara-
 
-mento all’esportazione. Domande di restituzione presentate successivamente possono essere prese in considerazione se sono presentate per scritto alla direzione del
-circondario doganale in cui è avvenuta la riesportazione, entro 60 giorni a contare
-dallo sdoganamento all’esportazione.
+zione per il regime d’esportazione. Le domande di restituzione presentate successivamente possono essere prese in considerazione se sono presentate per scritto
+alla direzione del circondario doganale in cui è avvenuta la riesportazione, entro
+60 giorni dalla dichiarazione per il regime d’esportazione.53
 Art. 82
 
 Autorità
@@ -2662,12 +2702,6 @@ Autorità
 1 L’imposta sull’importazione è riscossa dall’Amministrazione federale delle doga-
 
 ne. Essa emana le disposizioni e decisioni necessarie.
-40
-
-641.20
-
-Legge sull’IVA
-
 2 Gli organi dell’Amministrazione federale delle dogane hanno la facoltà di proce-
 
 dere a tutti gli accertamenti necessari alla verifica dei fatti determinanti per la tassazione. Gli articoli 54 e 55, nonché 57–61 sono applicabili per analogia. Previa intesa,
@@ -2688,48 +2722,54 @@ di imposta precedente.
 ulteriormente lavorati o trasformati in Svizzera, l’Amministrazione federale delle
 contribuzioni può autorizzare i contribuenti a fornire detti beni lavorati o trasformati
 ad altri contribuenti senza calcolare l’imposta.
-Art. 84
+Art. 8454
 
 Condono
 
 1 L’imposta sull’importazione di beni può essere condonata in tutto o in parte se:
 
+53
+54
+
+42
+
 a.
 
-un bene sdoganato provvisoriamente o definitivamente all’importazione, ma
-ancora sotto controllo ufficiale o giacente in un magazzino di deposito federale, è totalmente o parzialmente distrutto per caso fortuito, per forza maggiore o per disposizione dell’autorità, oppure è respinto oltre confine;
+beni sotto custodia doganale o in regime di transito, di deposito doganale, di
+perfezionamento attivo oppure di ammissione temporanea sono totalmente o
+parzialmente distrutti per caso fortuito, per forza maggiore o con il consenso
+delle autorità;
 
 b.
 
-un bene trattato con bolletta di cauzione o con carta di passo è totalmente o
-parzialmente distrutto nel termine di validità della bolletta doganale, per
-incidente, per caso fortuito, per forza maggiore oppure per disposizione
-dell’autorità, purché questi fatti siano ufficialmente constatati dalle dogane o
-debitamente comprovati da una dichiarazione delle Ferrovie federali svizzere o di un’autorità federale, cantonale o comunale;
+beni in libera pratica doganale sono totalmente o parzialmente distrutti oppure riesportati dal territorio doganale in virtù di una decisione delle autorità;
+
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+
+641.20
+
+Legge sull’IVA
 
 c.
 
-date le particolari circostanze, una riscossione posticipata graverebbe in
-modo iniquo il contribuente;
+date le circostanze particolari, una riscossione posticipata graverebbe in modo sproporzionato il contribuente;
 
 d.
 
-l’incaricato dello sdoganamento (p. es. lo speditore) non può trasferire l’imposta a causa dell’insolvibilità dell’importatore e se, all’epoca dello sdoganamento, quest’ultimo era iscritto nel registro dei contribuenti presso l’Amministrazione federale delle contribuzioni. L’insolvibilità dell’importatore è
-data quando la riscossione da parte dell’incaricato appare seriamente messa
-in pericolo.
+l’incaricato della dichiarazione doganale (p. es. lo spedizioniere) non può
+trasferire l’imposta a causa dell’insolvibilità dell’importatore e, al momento
+dell’accettazione della dichiarazione doganale, questi era iscritto nel registro
+dei contribuenti presso l’Amministrazione federale delle contribuzioni; l’insolvibilità dell’importatore è data quando la riscossione da parte dell’incaricato appare seriamente messa in pericolo.
 
 2 La Direzione generale delle dogane decide in merito al condono dell’imposta su
 
 domanda scritta, corredata dei necessari documenti giustificativi. Il termine per la
 presentazione di domande di condono dell’imposta è di un anno a contare dalla
-determinazione dei tributi; in caso di sdoganamento intermedio, il termine decorre a
-contare dalla scadenza del termine di validità di tale sdoganamento.
-
-41
-
-641.20
-
-Imposte
+determinazione dei tributi; in caso di imposizione con obbligo fiscale condizionale,
+il termine decorre dalla scadenza della durata di validità del regime doganale scelto.
 
 Titolo quarto: Disposizioni penali
 Art. 85
@@ -2778,7 +2818,12 @@ f.
 rende difficile, intralcia o rende impossibile la regolare esecuzione di un
 controllo; o
 
+43
+
+641.20
 g.
+
+Imposte
 
 omette di dichiarare o dichiara in modo inesatto dati e beni determinanti per
 la riscossione dell’imposta,
@@ -2794,24 +2839,13 @@ Art. 87
 Infrazioni commesse nell’azienda
 
 Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle
-persone punibili secondo l’articolo 6 DPA36 esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette
-36
-
-42
-
-RS 313.0
-
-641.20
-
-Legge sull’IVA
-
-persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 della
-legge federale sul diritto penale amministrativo).
+persone punibili secondo l’articolo 6 DPA55 esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette
+persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 Art. 88
 
 Rapporto con la legge federale sul diritto penale amministrativo
 
-1 La legge federale del 22 marzo 197437 sul diritto penale amministrativo è applica-
+1 La legge federale del 22 marzo 197456 sul diritto penale amministrativo è applica-
 
 bile.
 2 Il perseguimento delle infrazioni commesse sul territorio svizzero in materia di
@@ -2820,18 +2854,34 @@ imposte spetta all’Amministrazione federale delle contribuzioni e quello in ma
 di imposta sull’importazione all’Amministrazione federale delle dogane.
 3 Il disciplinamento delle competenze di cui al capoverso 2 si applica anche al per-
 
-seguimento della disobbedienza a decisioni dell’autorità (art. 292 del Codice penale38).
+seguimento della disobbedienza a decisioni dell’autorità (art. 292 del Codice penale57).
 Art. 89
 
 Concorso di disposizioni penali
 
-1 La condanna per reati secondo l’articolo 14 DPA39 esclude un’ulteriore condanna
+1 La condanna per reati secondo l’articolo 14 DPA58 esclude un’ulteriore condanna
 
 per la medesima fattispecie di cui all’articolo 85 della presente legge.
 2 Se un atto costituisce contemporaneamente una sottrazione o messa in pericolo
 
 dell’imposta all’importazione e un’infrazione contro altri decreti federali in materia
 di tasse perseguibili da parte dell’Amministrazione federale delle dogane, si commina la pena corrispondente all’infrazione più grave; la pena può essere adeguatamente aumentata.
+
+55
+56
+57
+58
+
+44
+
+RS 313.0
+RS 313.0
+RS 311.0
+RS 313.0
+
+Legge sull’IVA
+
+641.20
 
 Titolo quinto: Disposizioni finali
 Capitolo 1: Disposizioni d’esecuzione
@@ -2840,10 +2890,6 @@ Art. 90
 
 cuzione; deve consultare previamente le cerchie interessate.
 2 Può in particolare:
-
-37
-38
-39
 
 a.
 
@@ -2854,16 +2900,6 @@ b.
 disciplinare a quali condizioni l’imposta gravante forniture di beni o prestazioni di servizi eseguite sul territorio svizzero a destinatari con domicilio o
 sede all’estero può essere loro rimborsata, purché la reciprocità (da parte del
 loro Paese di domicilio o di sede) sia garantita;
-
-RS 313.0
-RS 311.0
-RS 313.0
-
-43
-
-641.20
-
-Imposte
 
 c.
 
@@ -2900,40 +2936,31 @@ disciplinare i dettagli del regime transitorio.
 
 3 Il Dipartimento federale delle finanze è competente per:
 
-a.
-
-accordare, a determinate condizioni, l’esenzione fiscale per forniture sul territorio svizzero in vista dell’esportazione nel traffico viaggiatori e di confine;
-
+a.59 accordare, a determinate condizioni, l’esenzione fiscale per forniture di beni
+sul territorio svizzero in vista dell’esportazione nel traffico turistico;
 b.
+
+59
 
 stabilire i tassi d’interesse moratorio e rimuneratorio.
 
-Capitolo 2: Diritto previgente. Abrogazione e modifica
-Art. 91
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 
-Abrogazione del diritto previgente
-
-Il decreto federale del 22 marzo 199640 che istituisce un’aliquota speciale sul valore
-aggiunto per le prestazioni del settore alberghiero è abrogato.
-Art. 92
-
-Modifica del diritto previgente
-
-La legge federale del 1° ottobre 192541 sulle dogane è modificata come segue:
-Art. 109 cpv. 1 lett. c numero 5
-...
-
-40
-41
-
-44
-
-[RU 1996 2379]
-RS 631.0. La modifica qui appresso è inserita nella L menzionata.
+45
 
 641.20
 
-Legge sull’IVA
+Imposte
+
+Capitolo 2: Diritto previgente, abrogazione60
+Art. 91
+
+...61
+
+Il decreto federale del 22 marzo 199662 che istituisce un’aliquota speciale sul valore
+aggiunto per le prestazioni del settore alberghiero è abrogato.
+Art. 9263
 
 Capitolo 3: Disposizioni transitorie
 Art. 93
@@ -2968,6 +2995,25 @@ forniture di beni e le prestazioni di servizi effettuate parzialmente prima
 dell’entrata in vigore della presente legge sono imponibili secondo il diritto anteriore. Il nuovo diritto si applica alla parte di forniture e di prestazioni di servizi
 effettuata dopo la sua entrata in vigore.
 
+60
+61
+62
+63
+
+46
+
+Nuovo testo giusta il n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+Abrogata dal n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
+1° mag. 2007 (RS 631.0).
+[RU 1996 2379]
+Abrogato dal n. 7 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
+1° mag. 2007 (RS 631.0).
+
+641.20
+
+Legge sull’IVA
+
 4 Le disposizioni sullo sgravio ulteriore dell’imposta precedente ai sensi dell’articolo
 
 42 si applicano anche se, in virtù del diritto anteriore, le condizioni di tale deduzione
@@ -2991,20 +3037,15 @@ Termini
 Con l’entrata in vigore della presente legge i contribuenti possono di nuovo avvalersi delle possibilità di scelta previste negli articoli 26 e 59. Nella misura in cui
 siano previsti a questo proposito, i termini ricominciano a decorrere a contare dalla
 data dell’entrata in vigore della presente legge.
-45
-
-641.20
-
-Imposte
 
 Capitolo 4: Referendum e entrata in vigore
 Art. 97
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200142
+Data dell’entrata in vigore: 1° gennaio 200164
 
-Disposizioni finali della modificazione del 23 dicembre 199943
+Disposizioni finali della modifica del 23 dicembre 199965
 1 Le aliquote previgenti si applicano alle operazioni e parti di operazioni effettuate
 
 prima del 1° gennaio 2001, per quanto fatturate entro il 31 marzo 2001. Per le
@@ -3014,6 +3055,19 @@ base alle aliquote previgenti è prorogato fino al 30 giugno 2001.
 2 Le nuove aliquote si applicano alle operazioni e parti di operazioni effettuate a
 
 partire dal 1° gennaio 2001.
+
+64
+65
+
+DCF del 29 mar. 2000 (RU 2000 1344)
+RU 2000 1134
+
+47
+
+641.20
+
+Imposte
+
 3 L’importazione di beni è sottoposta alle nuove aliquote se i beni sono stati sdoga-
 
 nati all’importazione a partire dal 1° gennaio 2001.
@@ -3022,10 +3076,4 @@ nati all’importazione a partire dal 1° gennaio 2001.
 naio 2001 è sottoposta a un’aliquota maggiorata dalla presente modifica, salvo
 diversa stipulazione il fornitore della prestazione può esigere dall’acquirente il pagamento del supplemento d’imposta che ne risulta.
 
-42
-43
-
-46
-
-DCF del 29 mar. 2000 (RU 2000 1344)
-RU 2000 1134
+48
