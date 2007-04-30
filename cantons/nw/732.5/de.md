@@ -1,239 +1,178 @@
 ---
 jurisdiction: "NW"
 number: "732.5"
-title: "Interkantonale Vereinbarung über den Vollzug des Entsendegesetzes"
+title: "Interkantonale Vereinbarung über den Vollzug des Entsendegesetzes und des Bundesgesetzes gegen die Schwarzarbeit"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/64318/de"
+version: "2007-05-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/732.5/versions/721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12318"
-format: "pdf"
+format: "lexwork"
 ---
 
-732.5 Interkantonale Vereinbarung über den Vollzug des Entsendegesetzes
-vom 24. Juni 2003 1
+732.5
+
+Interkantonale Vereinbarung<br>über den Vollzug des Entsendegesetzes und des Bundesgesetzes gegen die Schwarzarbeit \*
+
+vom 24.06.2003 (Stand 01.05.2007)
+
 Die Kantone Uri, Obwalden und Nidwalden,
-in Ausführung des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte
-Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (Entsendegesetz) vom 8. Oktober 1999 2 sowie
-von Artikel 360b des Schweizerischen Obligationenrechts (OR) vom 30. März 1911 3 ,
+
+in Ausführung des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (Entsendegesetz) vom 8. Oktober 1999[^1] sowie von Artikel 360b des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^2] und des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA) vom 17. Juni 2005[^3], \*
+
 vereinbaren:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Art. 1
+###### Art. 1 Zweck
 
-Zweck
+<sup>1</sup> Die Vereinbarungskantone regeln gemeinsam den Vollzug des Entsendegesetzes, der Artikel 360a ff. OR und des Bundesgesetzes gegen die Schwarzarbeit. \*
 
-1 Die Vereinbarungskantone regeln den Vollzug des Entsendegesetzes und der Art. 360a ff. OR gemeinsam.
-2 Sie setzen eine tripartite Kommission im Sinne von Art. 360b OR (tripartite Arbeitsmarktkommission) ein.
+<sup>2</sup> Sie setzen eine tripartite Kommission im Sinne von Art. 360b OR (tripartite Arbeitsmarktkommission) ein.
 
-Art. 2
+###### Art. 2 Arbeitsmarktregion
 
-Arbeitsmarktregion
+<sup>1</sup> Das Gebiet der Vereinbarungskantone bildet eine Arbeitsmarktregion gemäss Art. 360a Abs. 1 OR.
 
-1 Das Gebiet der Vereinbarungskantone bildet eine Arbeitsmarktregion gemäss Art. 360a Abs. 1 OR.
-2 Befristete Gesamtarbeitsverträge und Normalarbeitsverträge gelten für die ganze Arbeitsmarktregion.
+<sup>2</sup> Befristete Gesamtarbeitsverträge und Normalarbeitsverträge gelten für die ganze Arbeitsmarktregion.
 
-II.
+# 2 Zuständigkeiten und Aufgaben
 
-ZUSTÄNDIGKEITEN UND AUFGABEN
+###### Art. 3 Regierungen der Vereinbarungskantone
 
-Art. 3
+<sup>1</sup> Die Regierungen der Vereinbarungskantone sind die Aufsichtsbehörde.
 
-Regierungen der Vereinbarungskantone
+<sup>2</sup> Sie:
 
-1 Die Regierungen der Vereinbarungskantone sind die Aufsichtsbehörde.
-2 Sie:
+- a) wählen auf eine Amtsdauer von vier Jahren je die Mitglieder der tripartiten Arbeitsmarktkommission;
+- b) genehmigen das Geschäftsreglement;
+- c) beschliessen die aus dem Vollzug dieser Vereinbarung entstehenden Ausgaben;
+- d) genehmigen Voranschlag, Jahresrechnung und Jahresbericht;
+- e) \* legen die Entschädigungen der Mehrkosten fest, die der paritätischen Kommission durch den Vollzug des Entsendegesetzes in Branchen entstehen, die keinen allgemein verbindlichen GAV kennen;
+- f) schliessen mit andern Kantonen Vereinbarungen über die gemeinsame Leistungserbringung der Vollzugsstelle ab;
+- g) erteilen der tripartiten Arbeitsmarktkommission weitere Aufgaben.
 
-a)
+<sup>3</sup> Die Regierungen können einzelne Aufgaben nach Absatz 2 an einen Ausschuss aus den Vorständen der zuständigen Departemente übertragen.
 
-wählen auf eine Amtsdauer von vier Jahren je die Mitglieder der tripartiten Arbeitsmarktkommission;
+###### Art. 4 Tripartite Arbeitsmarktkommission a. Zusammensetzung
 
-b)
+<sup>1</sup> Die tripartite Arbeitsmarktkommission umfasst neun Mitglieder. Arbeitgebende, Arbeitnehmende und die Kantonsverwaltung eines jeden Vereinbarungskantons stellen je ein Mitglied.
 
-genehmigen das Geschäftsreglement;
+<sup>2</sup> Die Mitglieder der Sozialpartner werden auf Vorschlag aus ihren Reihen von den jeweiligen Regierungen der Vereinbarungskantone auf vier Jahre gewählt. Die Vorstehenden der für den Arbeitsmarkt zuständigen kantonalen Ämter sind von Amtes wegen Mitglieder.
 
-c)
+<sup>3</sup> Die Leiterin oder der Leiter der Vollzugsstelle führt das Sekretariat und nimmt mit beratender Stimme und Antragsrecht an den Sitzungen der tripartiten Arbeitsmarktkommission teil.
 
-beschliessen die aus dem Vollzug dieser Vereinbarung entstehenden Ausgaben;
+###### Art. 5 b. Konstituierung und Vorsitz
 
-d)
+<sup>1</sup> Die tripartite Arbeitsmarktkommission konstituiert sich selbst.
 
-genehmigen Voranschlag, Jahresrechnung und Jahresbericht;
+<sup>2</sup> Der Vorsitz wechselt zwischen den Sozialpartnern.
 
-e)
+###### Art. 6 c. Beschlussfassung
 
-legen die Höhe und das Verfahren bei Entschädigungen der Mehrkosten, die den paritätischen Kommissionen
-durch den Vollzug des Entsendegesetzes entstehen, fest;
+<sup>1</sup> Die tripartite Arbeitsmarktkommission ist beschlussfähig, wenn mindestens eine Vertretung jeder Partei und die Mehrheit der Mitglieder vertreten sind.
 
-f)
+<sup>2</sup> Bei Stimmengleichheit zählt die Stimme der vorsitzenden Person doppelt.
 
-schliessen mit andern Kantonen Vereinbarungen über die gemeinsame Leistungserbringung der Vollzugsstelle ab;
+###### Art. 7 d. Aufgaben
 
-g)
+<sup>1</sup> Die tripartite Arbeitsmarktkommission:
 
-erteilen der tripartiten Arbeitsmarktkommission weitere Aufgaben.
+- a) \* erledigt die Aufgaben gemäss der Bundesgesetzgebung zum Entsendegesetz und ist Kontrollorgan im Sinne von Artikel 4 Absatz 1 des Bundesgesetzes gegen die Schwarzarbeit;
+- b) erlässt ein von den Regierungen der Vereinbarungskantone zu genehmigendes Geschäftsreglement;
+- c) unterbreitet den Regierungen der Vereinbarungskantone Voranschlag, Jahresrechnung und Jahresbericht zur Genehmigung sowie der zuständigen Bundesstelle zur Kenntnisnahme;
+- d) beaufsichtigt die Vollzugsstelle;
+- e) erlässt Weisungen für die Betriebsführung der Vollzugsstelle und bestimmt die Ausgabenbefugnis der Leitung der Vollzugsstelle;
+- f) erfüllt weitere ihr von den Regierungen der Vereinbarungskantone gemeinsam übertragene Aufgaben;
+- g) \* kann im Auftrag der Regierungen der Vereinbarungskantone Leistungsvereinbarungen aushandeln und unterzeichnen.
 
-3 Die Regierungen können einzelne Aufgaben nach Absatz 2 an einen Ausschuss aus den Vorständen der
-zuständigen Departemente übertragen.
+<sup>2</sup> Sie kann einzelne ihrer Befugnisse an Ausschüsse und an einzelne Mitglieder übertragen sowie aussenstehende Fachpersonen zur Beratung beiziehen.
 
-Art. 4
+<sup>3</sup> Die Mitglieder der tripartiten Arbeitsmarktkommission sind zugleich Mitglieder der jeweiligen tripartiten Kommission gemäss Art. 85c des Arbeitslosenversicherungsgesetzes[^4].
 
-Tripartite Arbeitsmarktkommission
-a. Zusammensetzung
+###### Art. 8 e. Vollzugsstelle
 
-1 Die tripartite Arbeitsmarktkommission umfasst neun Mitglieder. Arbeitgebende, Arbeitnehmende und die
-Kantonsverwaltung eines jeden Vereinbarungskantons stellen je ein Mitglied.
-2 Die Mitglieder der Sozialpartner werden auf Vorschlag aus ihren Reihen von den jeweiligen Regierungen der
-Vereinbarungskantone auf vier Jahre gewählt. Die Vorstehenden der für den Arbeitsmarkt zuständigen kantonalen Ämter
-sind von Amtes wegen Mitglieder.
-3 Die Leiterin oder der Leiter der Vollzugsstelle führt das Sekretariat und nimmt mit beratender Stimme und
-Antragsrecht an den Sitzungen der tripartiten Arbeitsmarktkommission teil.
+<sup>1</sup> Standort der Vollzugsstelle ist Uri.
 
-Art. 5
+<sup>2</sup> Die tripartite Arbeitsmarktkommission stellt im Rahmen des genehmigten Voranschlags das Vollzugspersonal nach den personalrechtlichen Vorschriften des Standortkantons an. Ergänzend gelten für das Personal die Vorschriften über das Amtsgeheimnis nach Art. 360c OR.
 
-b. Konstituierung und Vorsitz
+<sup>3</sup> Die tripartite Arbeitsmarktkommission handelt für die Vereinbarungskantone als Arbeitgeberin der Vollzugsstelle.
 
-1 Die tripartite Arbeitsmarktkommission konstituiert sich selbst.
-2 Der Vorsitz wechselt zwischen den Sozialpartnern.
+###### Art. 9 \* Kontroll- und Sanktionsbehörde sowie Entscheidbehörde
 
-Art. 6
+<sup>1</sup> Das im betreffenden Kanton für den Arbeitsmarkt zuständige kantonale Amt ist die Kontroll- und Sanktionsbehörde nach Artikel 7 Absatz 1 Buchstabe d und Artikel 9 Absatz 1 und 2 des Entsendegesetzes sowie nach Artikel 13 Absatz 1 des Bundesgesetzes gegen die Schwarzarbeit.
 
-c. Beschlussfassung
+<sup>2</sup> Es erfüllt alle Aufgaben, die das Entsendegesetz und das Bundesgesetz gegen die Schwarzarbeit der zuständigen kantonalen Behörde übertragen und für die nicht ausdrücklich ein anderes Organ zuständig ist.
 
-1 Die tripartite Arbeitsmarktkommission ist beschlussfähig, wenn mindestens eine Vertretung jeder Partei und die
-Mehrheit der Mitglieder vertreten sind.
-2 Bei Stimmengleichheit zählt die Stimme der vorsitzenden Person doppelt.
+<sup>3</sup> Über das Recht auf Auskunft und Einsichtnahme gemäss Artikel 360b Absatz 5 OR entscheidet im Streitfall in den Kantonen Obwalden und Nidwalden das Kantonsgerichtspräsidium und im Kanton Uri das zuständige Landgerichtspräsidium unter sinngemässer Anwendung der betreffenden prozessualen Vorschriften.
 
-Art. 7
+# 3 Finanzierung
 
-d. Aufgaben
+###### Art. 10 Kosten
 
-1 Die tripartite Arbeitsmarktkommission:
+<sup>1</sup> Die Infrastruktur-, Betriebs- und Personalkosten werden, nach Abzug des Bundesbeitrags, von den Vereinbarungskantonen im Verhältnis der Anzahl ihrer Beschäftigten im 2. und 3. Sektor gemäss der jeweils letzten eidgenössischen Betriebszählung getragen. Die Regierungen der Vereinbarungskantone werden ermächtigt, die damit verbundenen Ausgaben zu beschliessen. \*
 
-a)
+<sup>2</sup> Jeder Kanton entschädigt die von ihm gewählten Mitglieder der tripartiten Arbeitsmarktkommission selbst.
 
-erledigt die Aufgaben gemäss der Bundesgesetzgebung zum Entsendegesetz 4 ;
+###### Art. 11 Finanzkontrolle
 
-b)
+<sup>1</sup> Die Prüfung der Jahresrechnung der tripartiten Arbeitsmarktkommission erfolgt durch die Finanzkontrolle des Standortkantons. Die Finanzkontrollen der übrigen Vereinbarungskantone haben das Recht, in die Unterlagen Einsicht zu nehmen.
 
-erlässt ein von den Regierungen der Vereinbarungskantone zu genehmigendes Geschäftsreglement;
+# 4 Verfahrensbestimmungen
 
-c)
+###### Art. 12 Auskunftspflicht
 
-unterbreitet den Regierungen der Vereinbarungskantone Voranschlag, Jahresrechnung und Jahresbericht zur
-Genehmigung sowie der zuständigen Bundesstelle zur Kenntnisnahme;
+<sup>1</sup> Die Betriebe und die Arbeitnehmenden sind verpflichtet, den Vollzugsorganen nach dieser Vereinbarung die erforderlichen Auskünfte zu erteilen.
 
-d)
+<sup>2</sup> Die Betriebe müssen den Vollzugsorganen den Zutritt zum Betrieb und die Einsichtnahme in die notwendigen Dokumente gestatten.
 
-beaufsichtigt die Vollzugsstelle;
+###### Art. 13 Ergänzendes Recht
 
-e)
+<sup>1</sup> Soweit das Bundesrecht und diese Vereinbarung keine oder keine abweichenden Bestimmungen enthalten, gelten sinngemäss die Vorschriften über die Amtsdauer und die verfahrensrechtlichen Vorschriften des Standortkantons.
 
-erlässt Weisungen für die Betriebsführung der Vollzugsstelle und bestimmt die Ausgabenbefugnis der Leitung der
-Vollzugsstelle;
+# 5 Schlussbestimmungen
 
-f)
+###### Art. 14 Inkrafttreten und Kündigung
 
-erfüllt weitere ihr von den Regierungen der Vereinbarungskantone gemeinsam übertragene Aufgaben.
+<sup>1</sup> Die Regierungen der Vereinbarungskantone bestimmen nach Zustimmung der verfassungsmässig zuständigen Organe, wann diese Vereinbarung in Kraft tritt[^5].
 
-2 Sie kann einzelne ihrer Befugnisse an Ausschüsse und an einzelne Mitglieder übertragen sowie aussenstehende
-Fachpersonen zur Beratung beiziehen.
-3 Die Mitglieder der tripartiten Arbeitsmarktkommission sind zugleich Mitglieder der jeweiligen tripartiten Kommission
-gemäss Art. 85c des Arbeitslosenversicherungsgesetzes 4 .
+<sup>2</sup> Sie kann unter Einhaltung einer einjährigen Kündigungsfrist durch die Regierungen der Vereinbarungskantone auf das Ende eines Kalenderjahres gekündigt werden, erstmals drei Jahre nach Inkrafttreten.
 
-Art. 8
+<sup>3</sup> Die Vereinbarung gilt sachgemäss zwischen den verbleibenden Vereinbarungskantonen weiter.
 
-e. Vollzugsstelle
+<sup>4</sup> Der Standortkanton bringt diese Vereinbarung dem Bund zur Kenntnis.
 
-1 Standort der Vollzugsstelle ist Uri.
-2 Die tripartite Arbeitsmarktkommission stellt im Rahmen des genehmigten Voranschlags das Vollzugspersonal nach
-den personalrechtlichen Vorschriften des Standortkantons an. Ergänzend gelten für das Personal die Vorschriften über
-das Amtsgeheimnis nach Art. 360c OR.
-3 Die tripartite Arbeitsmarktkommission handelt für die Vereinbarungskantone als Arbeitgeberin der Vollzugsstelle.
+A 2003, 1487, 1489; A 2004, 56
 
-Art. 9
+# Änderungstabelle - Nach Beschluss
 
-Kontroll- und Sanktionsbehörde sowie Entscheidbehörde
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.06.2003 | 01.01.2004 | Erlass | Erstfassung | A 2003, 1487, 1489; A 2004, 56 |
+| 24.10.2006 | 01.05.2007 | Erlasstitel | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| 24.10.2006 | 01.05.2007 | Ingress | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| 24.10.2006 | 01.05.2007 | Art. 1 Abs. 1 | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| 24.10.2006 | 01.05.2007 | Art. 3 Abs. 2, e) | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| 24.10.2006 | 01.05.2007 | Art. 7 Abs. 1, a) | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| 24.10.2006 | 01.05.2007 | Art. 7 Abs. 1, g) | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| 24.10.2006 | 01.05.2007 | Art. 9 | totalrevidiert | A 2006, 2133, 2134; A 2007, 595 |
+| 24.10.2006 | 01.05.2007 | Art. 10 Abs. 1 | geändert | A 2006, 2133, 2134; A 2007, 595 |
 
-1 Als Behörde im Sinne von Art. 9 Abs. 1 Entsendegesetz gilt das im betreffenden Kanton für den Arbeitsmarkt
-zuständige kantonale Amt.
-2 Über das Recht auf Auskunft und Einsichtnahme gemäss Art. 360b Abs. 5 OR entscheidet im Streitfall in den
-Kantonen Obwalden und Nidwalden das Kantonsgerichtspräsidium und im Kanton Uri das zuständige
-Landgerichtspräsidium unter sinngemässer Anwendung der betreffenden prozessualen Vorschriften.
+# Änderungstabelle - Nach Artikel
 
-III.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.06.2003 | 01.01.2004 | Erstfassung | A 2003, 1487, 1489; A 2004, 56 |
+| Erlasstitel | 24.10.2006 | 01.05.2007 | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| Ingress | 24.10.2006 | 01.05.2007 | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| Art. 1 Abs. 1 | 24.10.2006 | 01.05.2007 | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| Art. 3 Abs. 2, e) | 24.10.2006 | 01.05.2007 | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| Art. 7 Abs. 1, a) | 24.10.2006 | 01.05.2007 | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| Art. 7 Abs. 1, g) | 24.10.2006 | 01.05.2007 | geändert | A 2006, 2133, 2134; A 2007, 595 |
+| Art. 9 | 24.10.2006 | 01.05.2007 | totalrevidiert | A 2006, 2133, 2134; A 2007, 595 |
+| Art. 10 Abs. 1 | 24.10.2006 | 01.05.2007 | geändert | A 2006, 2133, 2134; A 2007, 595 |
 
-FINANZIERUNG
-
-Art. 10
-
-Kosten
-
-1 Die Infrastruktur-, Betriebs- und Personalkosten werden von den Vereinbarungskantonen im Verhältnis der Anzahl
-ihrer Beschäftigten im 2. und 3. Sektor gemäss der jeweils letzten eidgenössischen Betriebszählung getragen. Die
-Regierungen der Vereinbarungskantone werden ermächtigt, die damit verbundenen Ausgaben zu beschliessen.
-2 Jeder Kanton entschädigt die von ihm gewählten Mitglieder der tripartiten Arbeitsmarktkommission selbst.
-
-Art. 11
-
-Finanzkontrolle
-
-Die Prüfung der Jahresrechnung der tripartiten Arbeitsmarktkommission erfolgt durch die Finanzkontrolle des
-Standortkantons. Die Finanzkontrollen der übrigen Vereinbarungskantone haben das Recht, in die Unterlagen Einsicht
-zu nehmen.
-IV.
-
-VERFAHRENSBESTIMMUNGEN
-
-Art. 12
-
-Auskunftspflicht
-
-1 Die Betriebe und die Arbeitnehmenden sind verpflichtet, den Vollzugsorganen nach dieser Vereinbarung die
-erforderlichen Auskünfte zu erteilen.
-
-2 Die Betriebe müssen den Vollzugsorganen den Zutritt zum Betrieb und die Einsichtnahme in die notwendigen
-Dokumente gestatten.
-
-Art. 13
-
-Ergänzendes Recht
-
-Soweit das Bundesrecht und diese Vereinbarung keine oder keine abweichenden Bestimmungen enthalten, gelten
-sinngemäss die Vorschriften über die Amtsdauer und die verfahrensrechtlichen Vorschriften des Standortkantons.
-V.
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 14
-
-Inkrafttreten und Kündigung
-
-1 Die Regierungen der Vereinbarungskantone bestimmen nach Zustimmung der verfassungsmässig zuständigen
-Organe, wann diese Vereinbarung in Kraft tritt.
-2 Sie kann unter Einhaltung einer einjährigen Kündigungsfrist durch die Regierungen der Vereinbarungskantone auf
-das Ende eines Kalenderjahres gekündigt werden, erstmals drei Jahre nach Inkrafttreten.
-3 Die Vereinbarung gilt sachgemäss zwischen den verbleibenden Vereinbarungskantonen weiter.
-4 Der Standortkanton bringt diese Vereinbarung dem Bund zur Kenntnis.
-
-Endnoten
-1
-
-A 2003, 1489; vom Landrat genehmigt am 22. Oktober 2003, A 2003, 1487, A 2004, 56; in Kraft seit 1. Januar 2004
-
-2
-
-SR 823.20
-
-3
-
-SR 220
-
-4
-
-Art. 11 Verordnung über in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (SR 823.201)
-
-5
-
-SR 837.0
+[^1]: SR 823.20
+[^2]: SR 220
+[^3]: SR 822.41
+[^4]: Art. 11 Verordnung über in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (SR 823.201)
+[^5]: Vom Landrat genehmigt am 22. Oktober 2003; in Kraft seit 1. Januar 2004
