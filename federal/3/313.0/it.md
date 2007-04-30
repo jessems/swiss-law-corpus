@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Legge federale del 22 marzo 1974 sul diritto penale amministrativo (DPA)"
 short: "DPA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto penale amministrativo
 313.0
 
 (DPA)
-del 22 marzo 1974 (Stato 5 settembre 2006)
+del 22 marzo 1974 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64bis, 106 e 114 della Costituzione federale1;2
@@ -50,7 +50,7 @@ d’ordine
 Costituisce inosservanza di prescrizioni d’ordine a tenore della presente legge la contravvenzione designata come tale dalle singole leggi
 amministrative ovvero passibile di una multa disciplinare.
 
-RU 1982 2237
+RU 1974 1857
 1
 [CS 1 3]. A queste disp. corrispondono ora gli art. 123, 188 e 190 (entrato in vigore che
 sia il relativo DF dell’8 ott. 1999 sulla riforma giudiziaria; FF 1999 7454; art. 123, 188 e
@@ -309,7 +309,7 @@ un’altra autorità,
 9
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
 Nuovo testo giusta il n. III della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2290 2308; FF 1991 II 797).
@@ -1480,10 +1480,12 @@ II. Nella
 procedura
 abbreviata
 
-1 Se l’infrazione è manifesta, la multa non supera i 500 franchi e l’imputato, ricevuta notificazione dell’ammontare di questa e dell’obbligo
+1 Se l’infrazione è manifesta, la multa non supera i 2000 franchi e
+
+l’imputato, ricevuta notifica dell’ammontare della multa e dell’obbligo
 di pagamento o restituzione, rinuncia esplicitamente a ogni rimedio
 giuridico, il decreto penale può essere emanato anche senza stesura
-preliminare di un processo verbale finale.
+preliminare di un processo verbale finale.37
 2 Il decreto penale firmato dall’imputato e dal funzionario inquirente
 
 equivale, nella procedura abbreviata, a una sentenza cresciuta in giudicato; se l’imputato denega di firmare, cade il decreto penale emanato
@@ -1528,8 +1530,10 @@ possibile, allegati.
 3 Se l’opposizione non soddisfa le condizioni di cui al capoverso 2 o
 
 se le conclusioni o i motivi dell’opponente non sono sufficientemente
-chiari, e l’opposizione non sembra manifestamente inammissibile,
-all’opponente è assegnato un breve termine suppletivo per rimediarvi.
+37
+
+Nuovo testo giusta il n. 3 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 
 23
 
@@ -1537,6 +1541,8 @@ all’opponente è assegnato un breve termine suppletivo per rimediarvi.
 
 Diritto penale amministrativo
 
+chiari, e l’opposizione non sembra manifestamente inammissibile,
+all’opponente è assegnato un breve termine suppletivo per rimediarvi.
 4 L’amministrazione assegna questo termine con la comminatoria che,
 
 decorrendo infruttuoso, deciderà secondo l’inserto o, qualora manchino le conclusioni, i motivi oppure la firma, non entrerà nel merito
@@ -1770,19 +1776,19 @@ conformemente all’articolo 73.
 sono, ciascuno a titolo indipendente, avvalersi di tali rimedi giuridici.
 Essi devono presentare per scritto tali rimedi entro 20 giorni dalla
 notificazione dei considerandi scritti, davanti all’autorità cantonale
-competente e nella forma prevista dal diritto procedurale cantonale.37
+competente e nella forma prevista dal diritto procedurale cantonale.38
 3 Se, secondo il diritto cantonale, la decisione non è motivata per
 
 scritto né con la notificazione, né d’ufficio successivamente, il procuratore generale e l’amministrazione interessata possono, entro
 10 giorni dalla notificazione, chiederne una copia motivata, qualora
-intendano avvalersi di un rimedio giuridico.38
+intendano avvalersi di un rimedio giuridico.39
 Art. 81
 B. Procedura
 davanti alla
 Corte penale
 
-37
 38
+39
 
 Le disposizioni concernenti la procedura giudiziaria si applicano per
 analogia anche alla procedura davanti alla Corte penale.
@@ -1804,7 +1810,7 @@ completive
 
 In quanto gli articoli 73 a 81 non dispongano altrimenti, per la procedura davanti ai tribunali cantonali si applicano le disposizioni del
 diritto cantonale, per quella davanti alla Corte penale le pertinenti
-disposizioni della legge federale del 15 giugno 193439 sulla procedura
+disposizioni della legge federale del 15 giugno 193440 sulla procedura
 penale.
 
 D. Ricorso per
@@ -1815,10 +1821,10 @@ federale
 1 Le sentenze dei tribunali cantonali non impugnabili mediante rime-
 
 Art. 83
-dio di diritto cantonale per violazione del diritto federale e le dichiarazioni di non doversi procedere emesse in ultima istanza cantonale possono essere impugnate con ricorso alla Corte di cassazione del Tribunale federale conformemente agli articoli 269–278bis della legge federale del 15 giugno 193440 sulla procedura penale; il diritto di ricorrere
+dio di diritto cantonale per violazione del diritto federale e le dichiarazioni di non doversi procedere emesse in ultima istanza cantonale possono essere impugnate con ricorso alla Corte di cassazione del Tribunale federale conformemente agli articoli 269–278bis della legge federale del 15 giugno 193441 sulla procedura penale; il diritto di ricorrere
 in cassazione spetta parimenti, a titolo indipendente, sia al procuratore
-generale sia all’amministrazione interessata.41
-2 ...42
+generale sia all’amministrazione interessata.42
+2 ...43
 
 Capo quarto: Revisione
 Art. 84
@@ -1852,10 +1858,10 @@ contestata sia cresciuta in giudicato non si oppone a una nuova condanna.
 3 La revisione a pregiudizio dell’imputato è unicamente ammissibile
 
 in base al capoverso 1 lettere a e c e fintanto che l’azione penale non
-39
 40
 41
 42
+43
 
 28
 
@@ -1884,7 +1890,7 @@ procedimento
 
 revisione può essere domandata dall’imputato e, se questi è
 deceduto, dal suo coniuge o dal suo partner registrato, dai suoi parenti
-in linea retta e dai suoi fratelli e sorelle.43
+in linea retta e dai suoi fratelli e sorelle.44
 
 2 La domanda di revisione, con i motivi e le prove che la giustificano,
 
@@ -1925,7 +1931,7 @@ zio di un tribunale conformemente all’articolo 72.
 
 dell’articolo 84.
 
-43
+44
 
 Nuovo testo giusta il n. 21 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RS 211.231).
@@ -1966,7 +1972,7 @@ penali
 revisione del procedimento davanti ai tribunali cantonali si
 applicano le disposizioni del diritto cantonale, alla revisione di una
 sentenza esecutiva della Corte penale quelle degli articoli 229 a 238
-della legge federale del 15 giugno 193444 sulla procedura penale.
+della legge federale del 15 giugno 193445 sulla procedura penale.
 
 2 In quanto l’accusatore pubblico possa, in virtù del diritto cantonale,
 
@@ -1993,7 +1999,7 @@ Art. 91
 zione, commutata in arresto o in carcerazione conformemente
 all’articolo 10.
 
-44
+45
 
 30
 
@@ -2041,8 +2047,8 @@ beni, i doni e gli altri profitti confiscati, i pagamenti in contanti
 imposti come misura speciale e il ricavo degli oggetti confiscati o realizzati secondo l’articolo 92 sono devoluti alla Confederazione.
 2 Se respinge una pretesa di attribuzione del ricavo della realizzazione
 
-di un oggetto o di un bene confiscato, fondata sull’articolo 59 numero 1 secondo comma del Codice penale45, l’amministrazione in causa
-emana una decisione in applicazione della legge federale del 20 dicembre 196846 sulla procedura amministrativa.47
+di un oggetto o di un bene confiscato, fondata sull’articolo 59 numero 1 secondo comma del Codice penale46, l’amministrazione in causa
+emana una decisione in applicazione della legge federale del 20 dicembre 196847 sulla procedura amministrativa.48
 
 Capo sesto: Spese, indennità e regresso
 Art. 94
@@ -2059,9 +2065,9 @@ la tassa di decisione e le tasse di stesura.
 2 L’ammontare delle tasse di decisione e di stesura è determinato da
 
 una tariffa emanata dal Consiglio federale.
-45
 46
 47
+48
 
 RS 311.0. Ora: art. 70 cpv. 1.
 RS 172.021
@@ -2124,9 +2130,9 @@ processuali e d’esecuzione alle quali l’imputato non è stato condannato o c
 onorari e le diarie dei funzionari, come anche gli emolumenti e le tasse
 di bollo.
 1bis A richiesta, la Confederazione può rimborsare ai Cantoni interamente o in parte le spese straordinarie causate dalla rimessione dei
-procedimenti giusta l’articolo 20 capoverso 3.48
+procedimenti giusta l’articolo 20 capoverso 3.49
 
-48
+49
 
 32
 
@@ -2253,9 +2259,9 @@ vigore sono date
 
 2 Il Consiglio federale è autorizzato ad adattare alla presente legge il
 
-regolamento esecutivo del decreto del Consiglio federale del 27 novembre 193449 concernente un’imposta sulle bevande.
+regolamento esecutivo del decreto del Consiglio federale del 27 novembre 193450 concernente un’imposta sulle bevande.
 
-49
+50
 
 34
 
@@ -2279,7 +2285,7 @@ transitorie
 1 I procedimenti penali in cui la decisione penale dell’amministra-
 
 zione, a tenore degli articoli 293 o 324 della legge federale del
-15 giugno 193450 sulla procedura penale, è stata presa prima
+15 giugno 193451 sulla procedura penale, è stata presa prima
 dell’entrata in vigore delle nuove disposizioni, sono continuati secondo il diritto previgente.
 2 La punibilità e la corresponsabilità del rappresentato, del mandante o
 
@@ -2293,10 +2299,10 @@ Entrata in vigore
 1 Il Consiglio federale emana le necessarie disposizioni esecutive.
 2 Esso determina l’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° gennaio 197551
+Data dell’entrata in vigore: 1° gennaio 197552
 
-50
 51
+52
 
 RS 312.0
 DCF del 25 novembre 1974 (RU 1974 1938).
@@ -2310,7 +2316,7 @@ Diritto penale amministrativo
 Allegato
 
 Modifica di atti legislativi
-1. Codice penale svizzero52
+1. Codice penale svizzero53
 Art. 58 e 58bis
 ...
 Art. 59 cpv. 2
@@ -2318,7 +2324,7 @@ Art. 59 cpv. 2
 Art. 60 cpv. 1
 ...
 
-2. Legge federale del 15 giugno 193453 sulla procedura penale
+2. Legge federale del 15 giugno 193454 sulla procedura penale
 Art. 1 cpv. 2
 ...
 Art. 10 n. 2
@@ -2332,8 +2338,8 @@ Art. 52 cpv. 2
 Art. 66 e 73
 ...
 
-52
 53
+54
 
 36
 
@@ -2347,31 +2353,31 @@ Disposizioni generali
 Art. 279 a 326 e 339
 Abrogati
 
-3. Legge del 25 giugno 193054 sull’emissione di obbligazioni fondiarie
+3. Legge del 25 giugno 193055 sull’emissione di obbligazioni fondiarie
 Art. 45 a 47
 ...
 Art. 48 e 49
 Abrogati
 
-4. Legge del 28 settembre 196255 sulla cinematografia
+4. Legge del 28 settembre 196256 sulla cinematografia
 Art. 21, 22, 22a e 23
 ...
 
-5. Legge del 30 aprile 184956 concernente il diritto regale della polvere
+5. Legge del 30 aprile 184957 concernente il diritto regale della polvere
 da fuoco
 Art. 1 cpv. 2
 ...
 Art. 6
 ...
 
-6. Legge federale del 30 aprile 184957 in complemento alla legge sulla
+6. Legge federale del 30 aprile 184958 in complemento alla legge sulla
 regalìa delle polveri
 Abrogata
 
-54
 55
 56
 57
+58
 
 RS 211.423.4. Ora: L sulle obbligazioni fondiarie. Le modifiche qui appresso sono
 inserite nella LF.
@@ -2386,7 +2392,7 @@ inserite nella LF.
 
 Diritto penale amministrativo
 
-7. Legge del 1° ottobre 192558 sulle dogane
+7. Legge del 1° ottobre 192559 sulle dogane
 Art. 7 cpv. 2
 ...
 Art. 9 cpv. 4
@@ -2409,18 +2415,22 @@ Art. 76
 ...
 Art. 77 cpv. 1, 2 e 4
 ...
-Art. 79 cpv. 1
-...
-58
+
+59
 
 38
 
-RS 631.0. Le modifiche qui appresso sono inserite nella LF menzionata.
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1980 1793 n. I 1, 1992 1670
+n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300
+art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50.
+RU 2007 1411 art. 131 cpv. 1]
 
 Disposizioni generali
 
 313.0
 
+Art. 79 cpv. 1
+...
 6. Disposizioni penali comuni
 a. Diritto applicabile; tentativo
 Art. 80
@@ -2446,11 +2456,12 @@ a. Diritto applicabile; competenza
 Art. 87
 ...
 b. Perquisizione di aree ferroviarie e postali
-Art. 88
-...
+
 39
 
 313.0
+Art. 88
+...
 Art. 89 cpv. 1 e 2
 ...
 Art. 90 a 100
@@ -2474,8 +2485,6 @@ Art. 117 cpv. 2 e 3
 Abrogati
 Art. 118
 ...
-Art. 120 cpv. 2 n. 2 e 5
-...
 
 40
 
@@ -2485,6 +2494,8 @@ Disposizioni generali
 
 313.0
 
+Art. 120 cpv. 2 n. 2 e 5
+...
 Art. 122 cpv. 2
 ...
 Art. 123 cpv. 3
@@ -2492,7 +2503,7 @@ Art. 123 cpv. 3
 Art. 138 cpv. 2
 ..
 
-8. Legge del 27 giugno 197359 sulle tasse di bollo
+8. Legge del 27 giugno 197360 sulle tasse di bollo
 I. Sottrazione d’imposta
 Art. 45 cpv. 1
 ...
@@ -2506,15 +2517,9 @@ B. Rapporto con la legge federale sul diritto penale amministrativo
 Art. 50 cpv. 1
 ...
 
-9. Legge del 21 marzo 196960 sull’imposizione del tabacco
-Art. 35
-...
-
-59
 60
 
 RS 641.10. Le modifiche qui appresso sono inserite nella LF menzionata.
-RS 641.31. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 41
 
@@ -2522,6 +2527,9 @@ RS 641.31. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Diritto penale amministrativo
 
+9. Legge del 21 marzo 196961 sull’imposizione del tabacco
+Art. 35
+...
 Art. 36 cpv. 1 lett. c e ultima riga
 ...
 Art. 37
@@ -2537,27 +2545,30 @@ Art. 42 marg
 Art. 43
 ...
 
-10. Legge del 13 ottobre 196561 sull’imposta preventiva
+10. Legge del 13 ottobre 196562 sull’imposta preventiva
 Art. 61
 ...
 Art. 62 cpv. 1 lett. d e ultima riga
 ...
-Art. 65 e 66
-Abrogati
-Art. 67 marg. e cpv. 1
-...
 
 61
+62
 
 42
 
+RS 641.31. Le modifiche qui appresso sono inserite nella LF menzionata.
 RS 642.21. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Disposizioni generali
 
 313.0
 
-11. Legge del 21 giugno 193262 sull’alcool
+Art. 65 e 66
+Abrogati
+Art. 67 marg. e cpv. 1
+...
+
+11. Legge del 21 giugno 193263 sull’alcool
 Art. 47 cpv. 2
 Abrogato
 Capo ottavo: Disposizioni penali
@@ -2574,18 +2585,9 @@ Art. 66 cpv. 3
 Art. 68
 Abrogato
 
-12. Legge del 24 giugno 190263 concernente gl’impianti elettrici a
-corrente forte e a corrente debole
-Art. 55 a 57
-...
-Art. 60
-Abrogato
-
-62
 63
 
 RS 680. Le modifiche qui appresso sono inserite nella LF menzionata.
-RS 734.0. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 43
 
@@ -2593,34 +2595,39 @@ RS 734.0. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Diritto penale amministrativo
 
-13. Legge del 20 dicembre 195764 sulle ferrovie
+12. Legge del 24 giugno 190264 concernente gl’impianti elettrici a
+corrente forte e a corrente debole
+Art. 55 a 57
+...
+Art. 60
+Abrogato
+
+13. Legge del 20 dicembre 195765 sulle ferrovie
 Art. 88 cpv. 5
 ...
 
-14. Legge del 4 ottobre 196365 sugli impianti di trasporto in condotta
+14. Legge del 4 ottobre 196366 sugli impianti di trasporto in condotta
 Art. 45 n. 4
 Abrogato
 Art. 45a, 46 e 46a
 ...
 
-15. Legge del 21 dicembre 194866 sulla navigazione aerea
+15. Legge del 21 dicembre 194867 sulla navigazione aerea
 Art. 91bis
 ...
 Art. 94
 Abrogato
 Art. 95
 ...
-Art. 98 cpv. 2 e 3
-...
-Art. 99 cpv. 2 a 5
-...
 
 64
 65
 66
+67
 
 44
 
+RS 734.0. Le modifiche qui appresso sono inserite nella LF menzionata.
 RS 742.101. Le modifiche qui appresso sono inserite nella LF menzionata.
 RS 746.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 RS 748.0. Le modifiche qui appresso sono inserite nella LF menzionata.
@@ -2629,13 +2636,18 @@ Disposizioni generali
 
 313.0
 
-16. Legge del 7 ottobre 195967 sul registro aeronautico
+Art. 98 cpv. 2 e 3
+...
+Art. 99 cpv. 2 a 5
+...
+
+16. Legge del 7 ottobre 195968 sul registro aeronautico
 Art. 64
 Abrogato
 Art. 65
 ...
 
-17. Legge del 2 ottobre 192468 sul servizio delle poste
+17. Legge del 2 ottobre 192469 sul servizio delle poste
 Art. 56 marg. e cpv. 2
 Abrogati
 Art. 57 marg., cpv. 1 ultima riga
@@ -2645,24 +2657,13 @@ Abrogato
 Art. 58 a 66
 ...
 
-18. Legge del 14 ottobre 192269 sui telegrafi e sui telefoni
-Art. 38
-Abrogato
-Art. 39 marg., cpv. 1 ultima riga
-...
-Art. 39 cpv. 2
-Abrogato
-67
 68
-
 69
 
 RS 748.217.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 [CS 7 698; RU 1949 851 art. 1, 1967 1527 n. I e II, 1969 1139 n. II, 1972 2500,
 1974 1857 all. n. 17, 1975 2027, 1977 2117 n. II, 1979 1170 n. VI,
 1986 1974 art. 54 n. 4, 1993 3128 art. 22, 1995 5489. RU 1997 2452 all. n. 1].
-[CS 7 813; RU 1970 706 n. II 2, 1979 1170 n. V, 1992 601 art. 75 n. 1 lett. a e 2.
-RU 1992 581 art. 62 n. 1]
 
 45
 
@@ -2670,10 +2671,17 @@ RU 1992 581 art. 62 n. 1]
 
 Diritto penale amministrativo
 
+18. Legge del 14 ottobre 192270 sui telegrafi e sui telefoni
+Art. 38
+Abrogato
+Art. 39 marg., cpv. 1 ultima riga
+...
+Art. 39 cpv. 2
+Abrogato
 Art. 40 a 43, 43a, 44 e 45
 ...
 
-19. Legge del 20 marzo 195970 sui cereali
+19. Legge del 20 marzo 195971 sui cereali
 Art. 46 a 50
 ...
 Art. 51 e 52
@@ -2681,57 +2689,53 @@ Abrogati
 Art. 54, 55 e 57
 ...
 
-20. Legge del 20 giugno 193371 sul controllo del commercio in metalli
+20. Legge del 20 giugno 193372 sul controllo del commercio in metalli
 preziosi e in lavori di metalli preziosi
 Art. 55 e 56
 ...
 
-21. Legge del 1° luglio 196672 sui fondi d’investimento
-Art. 51
-Abrogato
-Art. 52
-...
-
 70
-
 71
+
 72
 
 46
 
+[CS 7 813; RU 1970 706 n. II 2, 1979 1170 n. V, 1992 601 art. 75 n. 1 lett. a e 2.
+RU 1992 581 art. 62 n. 1]
 [RU 1959 1033, 1965 461, 1968 85 901, 1974 1676, 1976 1484, 1977 2249 n. I 10.11,
 1978 391 n. II 6, 1981 1499, 1985 660 n. I 71, 1991 857 all. n. 28 2629,
 1992 288 all. n. 48, 1993 325 n. I 11, 1995 1940 3470, 1996 2736, 1997 1190 n. II 2,
 2001 1539 n. II. RU 2001 1539 n. I al. 1]
 RS 941.31. Le modifiche qui appresso sono inserite nella LF menzionata.
-[RU 1967 117, 1971 809 n. III 3. RU 1994 2523 art. 73 lett. a]
 
 Disposizioni generali
 
 313.0
 
-22. Legge dell’8 novembre 193473 su le banche e le casse di risparmio
+21. Legge del 1° luglio 196673 sui fondi d’investimento
+Art. 51
+Abrogato
+Art. 52
+...
+
+22. Legge dell’8 novembre 193474 su le banche e le casse di risparmio
 Art. 50, 50bis, 51 e 51bis
 ...
 
-23. Legge del 25 giugno 188574 sulla sorveglianza delle imprese private
+23. Legge del 25 giugno 188575 sulla sorveglianza delle imprese private
 in materia di assicurazione
 Art. 10
 ...
 
-24. Legge del 4 febbraio 191975 sulle cauzioni delle società
+24. Legge del 4 febbraio 191976 sulle cauzioni delle società
 d’assicurazioni
 Art. 19
 ...
 
-25. Legge del 25 giugno 193076 concernente la garanzia degli obblighi
+25. Legge del 25 giugno 193077 concernente la garanzia degli obblighi
 assunti dalle società svizzere d’assicurazione sulla vita
 Art. 31
-...
-
-26. Decreto dell’Assemblea federale del 14 giugno 195477 concernente
-l’esecuzione periodica di un censimento delle aziende
-Art. 2
 ...
 
 73
@@ -2740,13 +2744,13 @@ Art. 2
 76
 77
 
+[RU 1967 117, 1971 809 n. III 3. RU 1994 2523 art. 73 lett. a]
 RS 952.0. Le modifiche qui appresso sono inserite nella LF menzionata.
 [CS 10 283. RU 1978 1836 art. 51]
 [CS 10 290. RU 1978 1836 art. 51 all. n. 1, 1992 2363 all. n. 3, 1993 3209, 1995 1227
 all. n. 18. RU 2005 5269 all. n. I 1]
 [CS 10 297; RU 1978 1836 all. n. 2, 1992 288 all. n. 67 2363 all. n. 4, 1993 3211,
 1995 1227 all. n. 19. RU 2005 5269 all. n. I 2]
-[RU 1954 555. RU 1993 2080 all. n. 5]
 
 47
 
@@ -2754,12 +2758,17 @@ all. n. 18. RU 2005 5269 all. n. I 1]
 
 Diritto penale amministrativo
 
-27. Decreto dell’Assemblea federale del 12 aprile 193378 che istituisce
+26. Decreto dell’Assemblea federale del 14 giugno 195478 concernente
+l’esecuzione periodica di un censimento delle aziende
+Art. 2
+...
+
+27. Decreto dell’Assemblea federale del 12 aprile 193379 che istituisce
 una statistica federale del turismo
 Art. 4
 ...
 
-28. Decreto del Consiglio federale del 29 luglio 194179 che istituisce
+28. Decreto del Consiglio federale del 29 luglio 194180 che istituisce
 un’imposta sulla cifra d’affari
 Capo settimo: Disposizioni penali
 Art. 36 a 41
@@ -2769,19 +2778,19 @@ Abrogati
 Art. 52 e 53
 ...
 
-29. Decreto del 29 settembre 195380 sullo statuto del latte
+29. Decreto del 29 settembre 195381 sullo statuto del latte
 Art. 17 cpv. 3 ultimo periodo
-...
-Art. 36 a 38, 41 e 42
 ...
 
 78
 79
-
 80
+
+81
 
 48
 
+[RU 1954 555. RU 1993 2080 all. n. 5]
 [CS 4 288. RU 1993 2080 all. n. 6].
 [CS 6 178; RU 1950 1477 art. 4 5, 1954 1376 art. 2, 1958 492, 1959 1397 art. 11 n. IV
 1682 1760, 1971 940, 1973 644 ch. II 2 1059 1245, 1982 142, 1987 2478,
@@ -2794,7 +2803,10 @@ Disposizioni generali
 
 313.0
 
-30. Decreto del 25 giugno 197181 sull’economia lattiera
+Art. 36 a 38, 41 e 42
+...
+
+30. Decreto del 25 giugno 197182 sull’economia lattiera
 Art. 17 cpv. 1 a 3
 ...
 Art. 17 cpv. 4
@@ -2802,7 +2814,7 @@ Abrogato
 Art. 21 cpv. 2
 ...
 
-81
+82
 
 [RU 1971 1549, 1973 1530, 1975 671, 1978 489. RU 1979 269 art. 1 cpv. 1]
 
