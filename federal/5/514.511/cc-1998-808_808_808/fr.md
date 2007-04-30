@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordonnance du 25 février 1998 sur le matériel de guerre (OMG)"
 short: "OMG"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20060801-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le matériel de guerre
 514.511
 
 (OMG)
-du 25 février 1998 (Etat le 4 juillet 2006)
+du 25 février 1998 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu la loi du 13 décembre 1996 sur le matériel de guerre (LFMG)1,
@@ -41,7 +41,7 @@ transit de matériel de guerre, ainsi que la conclusion de contrats de transfert
 immatériels, dont le savoir-faire, et la concession de droits y afférents.5
 2 L’ordonnance s’applique sur le territoire douanier suisse, dans les entrepôts doua-
 
-niers et dans les enclaves douanières suisses.
+niers ouverts suisses, dans les entrepôts suisses de marchandises de grande consommation, dans les dépôts francs sous douane suisses ainsi que dans les enclaves douanières suisses.6
 Art. 2
 
 Matériel de guerre
@@ -62,6 +62,9 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 5
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 312).
+6
+Nouvelle teneur selon le ch. 10 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 1
 
@@ -85,7 +88,7 @@ une liste du matériel de guerre qui fait l’objet de la demande d’autorisati
 
 b.
 
-...6
+...7
 
 c.
 
@@ -116,7 +119,7 @@ a pas été fait usage pendant trois ans.
 3 Si une autorisation initiale est révoquée, retirée, ou devient caduque pour toute
 
 autre raison, le matériel de guerre qui se trouve encore chez le titulaire de l’autorisation est réalisé ou liquidé sous la surveillance de l’autorité compétente en matière
-d’autorisation.7
+d’autorisation.8
 
 Section 3
 
@@ -133,14 +136,13 @@ a.
 
 le maintien de la paix, de la sécurité internationale et de la stabilité régionale;
 
-b.8 la situation qui prévaut dans le pays de destination; il faut tenir compte
-notamment du respect des droits de l’homme et de la renonciation à utiliser
-des enfants-soldats;
+b.9 la situation qui prévaut dans le pays de destination; il faut tenir compte notamment du respect des droits de l’homme et de la renonciation à utiliser des
+enfants-soldats;
 c.
 
-6
 7
 8
+9
 
 2
 
@@ -157,14 +159,13 @@ Matériel de guerre - O
 
 d.
 
-l’attitude du pays de destination envers la communauté internationale,
-notamment sous l’angle du respect du droit international public;
+l’attitude du pays de destination envers la communauté internationale, notamment sous l’angle du respect du droit international public;
 
 e.
 
 la conduite adoptée par les pays qui, comme la Suisse, sont affiliés aux régimes internationaux de contrôle des exportations.
 
-Art. 5a9
+Art. 5a10
 
 Exportations destinées à des services non gouvernementaux
 (art. 18 LFMG)
@@ -173,7 +174,7 @@ Quiconque veut exporter du matériel de guerre vers un destinataire autre qu’u
 lorsqu’il dépose la demande d’exportation, prouver l’existence de l’autorisation
 d’importation requise du pays de destination final ou le fait que cette autorisation
 n’est pas nécessaire.
-Art. 610
+Art. 611
 
 Autorisation de courtage ou de commerce
 (art. 15 et 16, respectivement 16a et 16b, LFMG)
@@ -189,7 +190,7 @@ courtiers professionnels doivent toutefois être au bénéfice d’une autorisat
 3 Dans les cas visés aux art. 15, al. 3, ou 16a, al. 3, LFMG, les al. 1 et 2 sont applicables par analogie; dans les cas où des autorisations spécifiques sont requises, il
 faut, lors du dépôt de chaque demande d’autorisation, apporter la preuve de l’existence d’une autorisation de faire le commerce des armes.
 
-Art. 6a11
+Art. 6a12
 
 Renonciation aux autorisations de transit
 (art. 17 LFMG)
@@ -198,12 +199,11 @@ Aucune autorisation de transit n’est requise pour les personnes voyageant par 
 qui transitent par la Suisse avec, dans leurs bagages, des armes à feu à épauler et de
 poing pour leur usage personnel, ainsi que leurs composants et accessoires, leurs
 munitions et composants de munitions, pour autant que ces biens ne quittent pas la
-zone de transit de l’aéroport. Cette règle s’applique par analogie aux bagages
-envoyés d’avance ou que l’on fait suivre.
+zone de transit de l’aéroport. Cette règle s’applique par analogie aux bagages envoyés d’avance ou que l’on fait suivre.
 
-9
 10
 11
+12
 
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 312).
@@ -223,9 +223,8 @@ Autorisation de transférer des biens immatériels ou de concéder
 des droits y afférents
 (art. 20 et 21 LFMG)
 
-La conclusion de contrats concernant le transfert de biens immatériels, dont le
-savoir-faire en matière de matériel de guerre, ou la concession de droits y afférents
-ne requièrent pas d’autorisation spécifique, quand ces biens sont destinés aux Etats
+La conclusion de contrats concernant le transfert de biens immatériels, dont le savoir-faire en matière de matériel de guerre, ou la concession de droits y afférents ne
+requièrent pas d’autorisation spécifique, quand ces biens sont destinés aux Etats
 énumérés dans l’annexe 2.
 Art. 8
 
@@ -235,7 +234,7 @@ internationales
 Les fournitures en provenance de représentations diplomatiques ou consulaires, ou
 d’organisations internationales sises en Suisse et dans la Principauté de Liechtenstein sont assimilées à des importations; les fournitures qui leur sont destinées, à des
 exportations.
-Art. 912
+Art. 913
 
 Allégements réservés aux participants à des concours de tir
 et aux chasseurs
@@ -252,7 +251,7 @@ b.
 le fait qu’ils ont participé à des concours de tir, des tirs d’entraînement ou à
 une chasse en Suisse, et qu’il s’agit des mêmes armes qui ont été importées.
 
-Art. 9a13
+Art. 9a14
 
 Allégements réservés aux agents de sécurité mandatés par l’Etat
 
@@ -264,8 +263,8 @@ que les munitions afférentes, lorsqu’ils accompagnent des visites officielles
 
 tion pour exporter leurs armes ainsi que les munitions afférentes lors de visites officielles à l’étranger annoncées, s’ils réimportent ensuite lesdites armes.
 
-12
 13
+14
 
 4
 
@@ -277,7 +276,7 @@ en vigueur depuis le 1er mars 2002 (RO 2002 312).
 
 Matériel de guerre - O
 
-Art. 9b14
+Art. 9b15
 
 514.511
 
@@ -293,7 +292,7 @@ valable une année, permet des passages répétés de la frontière.
 2 L’importation et la réexportation d’armes à feu à épauler et de poing ainsi que les
 
 munitions afférentes dans le cadre de cette activité sont réglementées par la législation sur les armes.
-Art. 9c15
+Art. 9c16
 
 Procédures simplifiées en cas de réparation, d’exposition,
 de démonstration ou d’évaluation
@@ -306,9 +305,9 @@ rairement pour être réparé, exposé, évalué ou servir à une démonstration
 être exposé, évalué ou servir à une démonstration.
 3 Pour le matériel de guerre qui est également compris dans le champ d’application
 
-de la loi du 20 juin 1997 sur les armes16, les dispositions de la législation sur les
+de la loi du 20 juin 1997 sur les armes17, les dispositions de la législation sur les
 armes sont réservées.
-Art. 9d17
+Art. 9d18
 
 Allégements relatifs à la formation et aux engagements
 internationaux de troupes
@@ -327,11 +326,11 @@ troupes étrangères et les personnes qui y sont incorporées n’ont besoin
 d’aucune autorisation pour faire transiter par la Suisse le matériel de guerre nécessaire à des cours d’instruction dans des Etats tiers ou à des engagements internationaux, pour autant que des troupes suisses ou des personnes qui y sont incorporées
 participent également à ces cours d’instruction ou à ces engagements internationaux.
 
-14
-
 15
+
 16
 17
+18
 
 Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur
 du 16 mars 2001 (RS 514.541). Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001,
@@ -350,9 +349,9 @@ Equipement
 
 4 Pour le matériel qui est également compris dans le champ d’application de la loi du
 
-20 juin 1997 sur les armes18, les dispositions de la législation sur les armes sont
+20 juin 1997 sur les armes19, les dispositions de la législation sur les armes sont
 réservées.
-Art. 9e19
+Art. 9e20
 
 Procédures simplifiées en matière d’importation et de transit
 
@@ -361,7 +360,7 @@ Procédures simplifiées en matière d’importation et de transit
 ces générales d’importation (LGI) pour importer des pièces détachées, des éléments
 d’assemblage ou des pièces anonymes de matériel de guerre au sens de l’art. 18,
 al. 2, LFMG, pour autant qu’il ne s’agisse pas de pièces qui relèvent également du
-champ d’application de la loi du 20 juin 1997 sur les armes20.
+champ d’application de la loi du 20 juin 1997 sur les armes21.
 2 Les personnes au bénéfice d’une autorisation initiale ainsi que les entreprises de
 
 transport et les transitaires reconnus peuvent demander une licence générale de transit (LGT) pour faire transiter du matériel de guerre vers les pays de destination finals
@@ -369,19 +368,37 @@ mentionnés à l’annexe 2.
 3 L’autorité compétente en matière d’autorisation peut demander à n’importe quel
 
 moment aux bénéficiaires d’une autorisation des renseignements sur le genre, la
-quantité, le dédouanement et la destination finale des biens qui sont ou ont été
-importés, transitent ou ont transité au moyen d’une LGI ou d’une LGT; l’obligation
-de renseigner s’éteint dix ans après les formalités de dédouanement.
+quantité, les données relatives au placement sous régime douanier et la destination
+finale des biens qui sont ou ont été importés, transitent ou ont transité au moyen
+d’une LGI ou d’une LGT; l’obligation de renseigner s’éteint dix ans après le placement sous régime douanier.22
 4 L’autorité compétente en matière d’autorisation refuse d’octroyer une LGI ou une
 
 LGT si la personne physique ou morale, ou les organes de cette dernière, ont été
 condamnés durant les deux ans précédant le dépôt de la demande pour infraction à la
-LFMG, à la loi du 13 décembre 1996 sur le contrôle des biens21 ou à la loi du 20 juin
+LFMG, à la loi du 13 décembre 1996 sur le contrôle des biens23 ou à la loi du 20 juin
 1997 sur les armes. Elle refuse une LGI si elle a des motifs de le faire aux termes de
 l’art. 24 LFMG.
 5 Le cas échéant, la LGI ou la LGT est refusée pour une année; dans des cas fondés,
 
 cette durée peut être ramenée à six mois.
+
+19
+20
+21
+22
+23
+
+6
+
+RS 514.54
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+RS 514.54
+Nouvelle teneur selon le ch. 10 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+RS 946.202
+
+Matériel de guerre - O
 
 Section 4
 
@@ -391,37 +408,20 @@ Art. 10
 
 Certificat d’importation
 
+514.511
+
 1 Le
 
-Secrétariat d’Etat à l’économie (SECO)22 établit, sur demande écrite de
+Secrétariat d’Etat à l’économie (SECO)24 établit, sur demande écrite de
 l’importateur de matériel de guerre, un certificat d’importation officiel, en complément de l’autorisation d’importer, si
-
-18
-19
-20
-21
-22
-
-6
-
-RS 514.54
-Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-RS 514.54
-RS 946.202
-Nouvelle dénomination selon l’art. 21 ch. 4 de l’O du 17 nov. 1999, en vigueur depuis
-le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout
-le présent texte.
-
-Matériel de guerre - O
-
 a.
-
-514.511
 
 l’Etat fournisseur du matériel de guerre le demande expressément; et
 
-b.23 le requérant est domicilié ou établi en Suisse ou au Liechtenstein.
+b.25
+
+le requérant est domicilié ou établi en Suisse ou au Liechtenstein.
+
 2 Il peut subordonner l’octroi de certificats d’importation à la présentation de preu-
 
 ves relatives à l’importation envisagée (copies de commandes, etc.) et à l’utilisation
@@ -436,11 +436,11 @@ Charges
 
 du certificat d’importation le matériel de guerre pour lequel il a requis ce certificat.
 Ce délai peut être prolongé sur demande écrite dûment motivée.
-2 Il doit prouver au SECO, au moyen des documents douaniers originaux et des
+2 Il doit prouver au SECO, au moyen de l’original de la décision de taxation doua-
 
-factures pertinentes du fournisseur, que l’importation a bien eu lieu. La preuve doit
-être apportée dès réception des documents douaniers. Les importations temporaires
-sous carnet ATA ou sous passavant ne sont pas assimilées à des dédouanements.
+nière et des factures pertinentes du fournisseur, que l’importation a bien eu lieu. La
+preuve doit être apportée dès réception de l’original de la décision de taxation douanière. Les procédures d’admission temporaire en Suisse telles que celle du carnet
+ATA ne sont pas assimilées à un placement sous régime douanier.26
 Art. 12
 
 Certificats d’importation inutilisés ou partiellement utilisés
@@ -452,6 +452,25 @@ n’est pas importé en Suisse, le certificat doit être retourné au SECO.
 
 si une partie seulement du matériel de guerre annoncé est réellement importée,
 l’importateur doit en aviser le SECO par écrit, avant l’échéance du délai d’importation.
+
+24
+
+25
+26
+
+Nouvelle dénomination selon l’art. 21 ch. 4 de l’O du 17 nov. 1999, en vigueur depuis
+le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout
+le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. 10 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+
+7
+
+514.511
+
+Equipement
 
 Section 5
 
@@ -465,33 +484,12 @@ Autorité compétente en matière d’autorisation
 
 habilitée à délivrer les autorisations est le SECO, sous réserve de
 
-l’al. 3.24
-2 ...25
-2bis ...26
-
-23
-24
-25
-26
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 312).
-Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du
-16 mars 2001 (RS 514.541). Abrogé par le ch. I de l’O du 21 nov. 2001
-(RO 2002 312).
-
-7
-
-514.511
-
-Equipement
-
+l’al. 3.27
+2 ...28
+2bis ...29
 3 La compétence en matière de transit aérien (autorisations de survol) est réservée
 
-(art. 3a de l’O du 17 oct. 198427 sur la sauvegarde de la souveraineté sur l’espace
+(art. 3a de l’O du 17 oct. 198430 sur la sauvegarde de la souveraineté sur l’espace
 atmosphérique).
 Art. 14
 
@@ -509,8 +507,7 @@ termes de l’art. 20 LFMG.
 En outre, la décision du SECO se prend en accord avec:
 a.
 
-les services compétents du Département fédéral de la défense, de la protection de la population et des sports (DDPS), si des intérêts de politique de
-sécurité ou d’armement sont en jeu;
+les services compétents du Département fédéral de la défense, de la protection de la population et des sports (DDPS), si des intérêts de politique de sécurité ou d’armement sont en jeu;
 
 b.
 
@@ -520,16 +517,43 @@ l’Office fédéral de l’énergie (OFEN), si le secteur nucléaire est concer
 
 politique extérieure ou de la politique de sécurité est considérable aux termes de
 l’art. 29, al. 2, LFMG, et qui doivent par conséquent être soumises pour décision au
-Conseil fédéral.28
+Conseil fédéral.31
 4 Si les services intéressés ne peuvent se mettre d’accord sur le traitement d’une
 
 demande aux termes des al. 2 ou 3, celle-ci est soumise pour décision au Conseil
 fédéral.
+
+27
+28
+29
+
+30
+
+31
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 312).
+Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du
+16 mars 2001 (RS 514.541). Abrogé par le ch. I de l’O du 21 nov. 2001
+(RO 2002 312).
+[RO 1984 1195, 1997 814, 2001 509, 2003 253. RO 2005 1757 art. 17 let. a]. Voir
+actuellement l'O du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien
+(RS 748.111.1).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+
+Matériel de guerre - O
+
+514.511
+
 5 Dans les cas d’importance mineure ou s’il existe des précédents, les services inté-
 
 ressés peuvent renoncer à traiter les demandes en commun et autoriser le SECO à
 prendre seul la décision.
-Art. 1529
+Art. 1532
 
 Interdiction de céder les autorisations et durée de validité
 
@@ -543,29 +567,11 @@ elles peuvent être prolongées de six mois au plus.
 
 bles deux ans. Si elles ont été établies sur la base d’une autorisation initiale, elles
 deviennent caduques lorsque cette autorisation arrive à échéance.
-27
-28
-29
+Art. 1633
 
-8
+Placement sous régime douanier
 
-RS 748.111.1. Actuellement «l’O sur la sauvegarde de la souveraineté sur l’espace
-aérien».
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-
-Matériel de guerre - O
-
-Art. 16
-
-514.511
-
-Dédouanement
-
-Le dédouanement effectué lors d’une importation, d’une exportation ou d’un transit
-est régi par les dispositions de la législation douanière.
+Le placement sous régime douanier effectué lors d’une importation, d’une exportation ou d’un transit est régi par les dispositions de la législation douanière.
 
 Section 6
 
@@ -595,6 +601,10 @@ les dates et les objets des transactions commerciales.
 2 Les documents suivants doivent pouvoir être présentés pendant dix ans au titre de
 
 justificatifs comptables:
+
+32
+33
+
 a.
 
 les factures des fournisseurs;
@@ -608,8 +618,17 @@ comptant;
 c.
 
 les contrats portant sur des transactions de biens immatériels, dont le savoirfaire, en matière de matériel de guerre.
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. 10 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
+9
+
+514.511
 Art. 18
+
+Equipement
 
 Devoir de diligence
 
@@ -625,27 +644,20 @@ Contrôles
 2 Le contrôle à la frontière incombe aux organes des douanes. Les autorisations
 
 d’importation, d’exportation ou de transit doivent leur être présentées.
-
-9
-
-514.511
 Art. 20
-
-Equipement
 
 Examen par l’Office fédéral de la police
 
 L’Office central de l’Office fédéral de la police chargé de lutter contre les transactions illégales de matériel de guerre est tenu notamment:
 a.
 
-de surveiller l’arrivée des fournitures aux lieux de destination prévus et
-approuvés;
+de surveiller l’arrivée des fournitures aux lieux de destination prévus et approuvés;
 
 b.
 
 de mener des enquêtes de police pour déterminer s’il y a eu des violations.
 
-Art. 2130
+Art. 2134
 
 Mesures administratives
 
@@ -670,11 +682,25 @@ Art. 22
 Emoluments
 (art. 31 LFMG)
 
-1 Les autorisations sont soumises aux émoluments suivants:31
+1 Les autorisations sont soumises aux émoluments suivants:35
 
 a.
 
+34
+35
+
+10
+
 pour une autorisation initiale: 500 francs;
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+
+Matériel de guerre - O
+
+514.511
 
 b.
 
@@ -685,34 +711,19 @@ c.
 pour les autorisations d’importation et d’exportation: 0,8 % de la valeur du
 bien, mais au minimum 50 francs et au maximum 5000 francs;
 
-d.32 pour les autorisations de courtage, de commerce, les licences générales d’importation et de transit et les autorisations de conclure un contrat aux termes
+d.36 pour les autorisations de courtage, de commerce, les licences générales d’importation et de transit et les autorisations de conclure un contrat aux termes
 de l’art. 20 LFMG: 200 francs;
-
-30
-31
-32
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-
-Matériel de guerre - O
-
 e.
 
-514.511
+...37;
 
-...33;
+f.38
 
-f.34 pour les autorisations spécifiques de transit: 100 francs.
+pour les autorisations spécifiques de transit: 100 francs.
+
 2 Les émoluments perçus conformément à l’al. 1, let. a, b, d et f peuvent être aug-
 
-mentés au maximum de moitié lorsque l’octroi de l’autorisation engendre des dépenses extraordinaires.35
+mentés au maximum de moitié lorsque l’octroi de l’autorisation engendre des dépenses extraordinaires.39
 3 Lorsque les autorisations d’importation ou d’exportation n’ont pas été utilisées, ou
 
 ne l’ont été qu’en partie, ou encore lorsque le matériel a été renvoyé, le trop-perçu
@@ -722,7 +733,7 @@ après l’octroi de l’autorisation.
 
 tion de matériel de guerre destiné à l’armée suisse, à l’administration fédérale des
 douanes, aux corps de police de Suisse et du Liechtenstein, à des organisations
-internationales ou à leurs bureaux en Suisse.36
+internationales ou à leurs bureaux en Suisse.40
 5 Aucun émolument n’est perçu pour les autorisations de transit:
 
 a.
@@ -741,16 +752,34 @@ c.
 d’armes personnelles et de leurs munitions, que des membres des organes de
 la police ou des douanes d’enclaves étrangères en Suisse doivent transporter
 lors de voyages professionnels ou d’instruction entre leur patrie et l’enclave,
-et vice-versa, en transitant par la Suisse.37
+et vice-versa, en transitant par la Suisse.41
 
 6 Aucun émolument n’est perçu pour:
 
-33
-34
-35
 36
 37
 38
+39
+40
+41
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Abrogée par le ch. I de l’O du 21 nov. 2001 (RO 2002 312).
+Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+
+11
+
+514.511
+
+Equipement
 
 a.
 
@@ -768,28 +797,10 @@ les contrôles prévus à l’art. 19;
 d.
 
 les services tels que des réponses à des demandes de renseignements, des
-visites d’entreprises et des séances d’information.38
+visites d’entreprises et des séances d’information.42
 
-Abrogée par le ch. I de l’O du 21 nov. 2001 (RO 2002 312).
-Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2671).
-
-11
-
-514.511
-
-Equipement
-
-7 L’ordonnance générale du 8 septembre 2004 sur les émoluments39 s’applique au
-demeurant.40
+7 L’ordonnance générale du 8 septembre 2004 sur les émoluments43 s’applique au
+demeurant.44
 
 Section 8
 
@@ -807,12 +818,12 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 10 janvier 197341 sur le matériel de guerre est abrogée
+L’ordonnance du 10 janvier 197345 sur le matériel de guerre est abrogée
 Art. 25
 
 Dispositions transitoires
 
-1 et 2 ...42
+1 et 2 ...46
 3 Une autorisation initiale de faire le courtage à l’étranger de matériel de guerre qui
 
 tombe également sous le coup de la législation sur les armes reste valable jusqu’au
@@ -820,21 +831,24 @@ moment où le bénéficiaire de celle-ci présente une autorisation de faire le 
 des armes, nouvellement exigible en lieu et place de la première, pour autant que
 celui qui est au bénéfice de l’autorisation initiale prouve qu’il s’efforce d’obtenir la
 seconde; l’autorisation initiale reste valable une année au plus à compter de l’entrée
-en vigueur de la présente disposition.43
+en vigueur de la présente disposition.47
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1998.
 
-39
-40
-41
 42
 43
+44
+45
+46
+47
 
 12
 
+Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2671).
 RS 172.041.1
 Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2671).
@@ -850,7 +864,7 @@ Matériel de guerre - O
 
 Liste du matériel de guerre
 
-Annexe 144
+Annexe 148
 (art. 2)
 
 Note:
@@ -938,7 +952,7 @@ KM 18
 
 (Ne vise pas du matériel de guerre; ne figure que pour que la numérotation coïncide avec celle de la LM)
 
-44
+48
 
 Mise à jour selon le ch. I de l’O du 25 août 1999 (RO 1999 2454) et le ch. II de l’O du
 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
@@ -1042,18 +1056,15 @@ aux armes visées aux rubriques KM 1, KM 2 ou KM 12
 Notes:
 1. Les composants spécialement conçus comprennent:
 a. les pièces en métal ou en plastique comme les enclumes d’amorces,
-les godets pour balles, les maillons, les ceintures et les pièces
-métalliques pour munitions;
+les godets pour balles, les maillons, les ceintures et les pièces métalliques pour munitions;
 b. les pièces en métal ou en plastique comme les enclumes d’amorces,
-les godets pour balles, les maillons, les ceintures et les pièces
-métalliques pour munitions;
+les godets pour balles, les maillons, les ceintures et les pièces métalliques pour munitions;
 c. les dispositifs d’alimentation à puissance de sortie opérationnelle
 élevée fonctionnant une seule fois;
 d. les étuis combustibles pour charges;
 e. les sous-munitions, y compris les petites bombes, les petites mines
 et les projectiles à guidage terminal.
-2. La rubrique KM 3 ne vise pas les munitions serties sans projectile
-(munition d’exercice, munition de signalisation) et les munitions inertes
+2. La rubrique KM 3 ne vise pas les munitions serties sans projectile (munition d’exercice, munition de signalisation) et les munitions inertes
 d’instruction à chambre de poudre percée.
 
 KM 4
@@ -1084,9 +1095,8 @@ pointage et systèmes destinés au contrôle des armements;
 
 b.
 
-système d’acquisition des buts, de coordination des buts, de
-mesure de l’éloignement des buts ou de poursuite des buts; dispositifs de connexion de localisations ou de données (data fusion) et
-équipements d’intégration de senseurs (sensor integration equipment).
+système d’acquisition des buts, de coordination des buts, de mesure de l’éloignement des buts ou de poursuite des buts; dispositifs
+de connexion de localisations ou de données (data fusion) et équipements d’intégration de senseurs (sensor integration equipment).
 
 Note:
 sont notamment visés les viseurs d’armement, calculateurs de bombardement,
@@ -1114,10 +1124,8 @@ Notes:
 1. La rubrique KM 6 comprend:
 a. les véhicules blindés armés ou non, spécialement conçus ou modifiés pour l’engagement au combat (sont également inclus les chars
 de dépannage et de sauvetage);
-b. les autres véhicules de toute nature, spécialement conçus ou modifiés pour l’engagement d’armes (tels que les chars de combat,
-armés ou non, équipés de supports pour armes, d’équipements pour
-la pose de mines ou le lancement de munitions, visés au chiffre KM
-4;
+b. les autres véhicules de toute nature, spécialement conçus ou modifiés pour l’engagement d’armes (tels que les chars de combat, armés ou non, équipés de supports pour armes, d’équipements pour la
+pose de mines ou le lancement de munitions, visés au chiffre KM 4;
 c. les véhicules chenillés, spécialement conçus ou modifiés pour
 l’engagement au combat.
 2. La conception ou la modification d’un véhicule automobile pour
@@ -1293,8 +1301,7 @@ Désignation des biens
 Notes:
 1. La rubrique KM 10 b ne vise pas les aéronefs ou les variantes des aéronefs spécialement conçus pour l’usage militaire qui:
 a. ne sont pas configurés pour l’usage militaire ni dotés d’équipements techniques ou d’aménagements supplémentaires spécialement conçus ou modifiés pour l’engagement au combat; et
-b. ont été certifiés pour un usage civil par les services de l’aviation
-civile d’un Etat membre.
+b. ont été certifiés pour un usage civil par les services de l’aviation civile d’un Etat membre.
 2. La rubrique KM 10 c ne vise pas:
 a. les moteurs aéronautiques conçus ou modifiés pour l’engagement
 au combat et certifiés par les services de l’aviation civile d’un Etat
@@ -1315,8 +1322,7 @@ Le chiffre KM 11 comprend:
 a. le matériel de contre-mesures électroniques (ECM) et de contre-contremesures électroniques (ECCM) (à savoir, matériel conçu pour introduire
 des signaux étrangers ou erronés dans un radar ou dans des récepteurs de
 radio-communications ou pour entraver de toute autre manière la réception, le fonctionnement ou l’efficacité des récepteurs électroniques de
-l’adversaire, y compris son matériel de contremesures); y compris le
-matériel de brouillage et d’anti-brouillage;
+l’adversaire, y compris son matériel de contremesures); y compris le matériel de brouillage et d’anti-brouillage;
 b. le matériel sous-marin de contremesures (p. ex., le matériel acoustique et
 magnétique de brouillage et de leurre) conçu pour introduire des signaux
 étrangers ou erronés dans des récepteurs sonar.
@@ -1335,8 +1341,6 @@ La rubrique KM 12 comprend le matériel suivant lorsqu’il est spécialement co
 a. systèmes de lancement-propulsion capables de faire accélérer des
 masses supérieures à 0,1 g jusqu’à des vitesses dépassant 1,6 km/s,
 en mode de tir simple ou rapide;
-b. matériel de production de puissance immédiatement disponible, de
-blindage électrique, d’emmagasinage d’énergie, d’organisation
 
 19
 
@@ -1348,6 +1352,8 @@ Equipement
 
 Désignation des biens
 
+b.
+
 2.
 
 3.
@@ -1355,6 +1361,8 @@ Désignation des biens
 
 KM 13
 
+matériel de production de puissance immédiatement disponible, de
+blindage électrique, d’emmagasinage d’énergie, d’organisation
 thermique, de conditionnement, de commutation ou de manipulation de combustible; interfaces électriques entre l’alimentation en
 énergie, le canon et les autres fonctions de commande électrique de
 la tourelle;
@@ -1389,8 +1397,7 @@ combinaisons connexes spécialement conçues pour offrir une
 protection balistique à des systèmes militaires.
 Note:
 La rubrique KM 13b comprend les matériaux spécialement conçus pour
-constituer des blindages réactifs à l’explosion ou construire des abris
-militaires (shelters).
+constituer des blindages réactifs à l’explosion ou construire des abris militaires (shelters).
 
 KM 14
 
@@ -1475,15 +1482,9 @@ contrôlée de:
 a. lasers à ondes entretenues ou à puissance émise en impulsions suffisantes pour effectuer une destruction semblable à celle obtenue par
 des munitions classiques;
 b. accélérateurs de particules projetant un faisceau de particules chargées ou neutres avec une puissance destructrice;
-c. émetteurs de faisceaux de micro-ondes de puissance émise en
-impulsions élevée ou de puissance moyenne élevée produisant des
+c. émetteurs de faisceaux de micro-ondes de puissance émise en impulsions élevée ou de puissance moyenne élevée produisant des
 champs suffisamment intenses pour rendre inutilisables les circuits
 électroniques d’une cible éloignée.
-2. La rubrique KM 19 comprend le matériel suivant lorsqu’il est spécialement conçu pour les systèmes d’armes à énergie dirigée:
-a. matériel de production de puissance immédiatement disponible,
-d’emmagasinage ou de commutation d’énergie, de conditionnement
-de puissance ou de manipulation de combustible;
-b. systèmes d’acquisition ou de poursuite de cible;
 
 21
 
@@ -1495,32 +1496,29 @@ Equipement
 
 Désignation des biens
 
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
+2.
 
 KM 20
 
-systèmes capables d’évaluer les dommages causés à une cible, ou
+La rubrique KM 19 comprend le matériel suivant lorsqu’il est spécialement conçu pour les systèmes d’armes à énergie dirigée:
+a. matériel de production de puissance immédiatement disponible,
+d’emmagasinage ou de commutation d’énergie, de conditionnement
+de puissance ou de manipulation de combustible;
+b. systèmes d’acquisition ou de poursuite de cible;
+c. systèmes capables d’évaluer les dommages causés à une cible, ou
 de constater sa destruction ou l’avortement de sa mission;
-matériel de manipulation, de propagation ou de pointage de faisceau;
-matériel à balayage rapide du faisceau pour les opérations rapides
+d. matériel de manipulation, de propagation ou de pointage de faisceau;
+e. matériel à balayage rapide du faisceau pour les opérations rapides
 contre des cibles multiples;
-matériel optique adaptatif et dispositifs de conjugaison de phases
+f. matériel optique adaptatif et dispositifs de conjugaison de phases
 (phase conjugators);
-injecteurs de courant pour faisceaux d’ions d’hydrogène négatifs;
-composants d’accélérateur qualifiés pour l’usage spatial (accelerator components);
-matériel de focalisation de faisceaux d’ions négatifs (negative ion
+g. injecteurs de courant pour faisceaux d’ions d’hydrogène négatifs;
+h. composants d’accélérateur qualifiés pour l’usage spatial (accelerator components);
+i. matériel de focalisation de faisceaux d’ions négatifs (negative ion
 beam funelling equipment);
-matériel pour le contrôle et l’orientation d’un faisceau d’ions à
+j. matériel pour le contrôle et l’orientation d’un faisceau d’ions à
 haute énergie;
-feuillards qualifiés pour l’usage spatial pour la neutralisation de
+k. feuillards qualifiés pour l’usage spatial pour la neutralisation de
 faisceaux d’isotopes d’hydrogène négatifs.
 
 Matériel cryogénique (à basse température) et supraconducteur
@@ -1548,24 +1546,34 @@ Note:
 La rubrique KM 20 b ne vise pas les générateurs homopolaires hybrides de courant continu ayant des armatures métalliques normales à un seul pôle tournant
 dans un champ magnétique produit par des bobinages supraconducteurs, à condition que ces bobinages représentent le seul élément supraconducteur du générateur.
 
+22
+
+Matériel de guerre - O
+
+Rubrique
+
+Désignation des biens
+
 KM 21
 
 Logiciels, comme il suit:
+
+514.511
+
 logiciels spécialement conçus ou modifiés pour l’utilisation des biens
 visés par cette liste.
-
 KM 22
-
-22
 
 (ne vise pas du matériel de guerre; ne figure que pour qu’il y ait
 coïncidence de la numérotation avec celle de la LM)
 
+23
+
 514.511
 
-Matériel de guerre - O
+Equipement
 
-Annexe 245
+Annexe 249
 (art. 6 et 7)
 
 Liste des pays pour lesquels, aux termes des art. 6 et 7
@@ -1584,7 +1592,9 @@ France
 Grande-Bretagne
 Grèce
 
-45
+49
+
+24
 
 Hongrie
 Irlande
@@ -1601,11 +1611,3 @@ République tchèque
 
 Mise à jour selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2454).
-
-23
-
-514.511
-
-24
-
-Equipement

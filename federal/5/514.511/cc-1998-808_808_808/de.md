@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Verordnung vom 25. Februar 1998 über das Kriegsmaterial (Kriegsmaterialverordnung, KMV)"
 short: "KMV"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20060801-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.511
 
 (Kriegsmaterialverordnung, KMV)
-vom 25. Februar 1998 (Stand am 4. Juli 2006)
+vom 25. Februar 1998 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Kriegsmaterialgesetz vom 13. Dezember 19961 (KMG),
@@ -34,23 +34,16 @@ Geltungsbereich
 
 den Handel, die Vermittlung und die Ein-, Aus- und Durchfuhr von Kriegsmaterial
 sowie den Abschluss von Verträgen für die Übertragung von Immaterialgütern einschliesslich Know-how und die Einräumung von Rechten daran.5
-2
+2 Die Verordnung gilt für das schweizerische Zollgebiet, die schweizerischen offe-
 
-Die Verordnung gilt für das schweizerische Zollgebiet, die schweizerischen Zolllager und die schweizerischen Zollausschlussgebiete.
+nen Zolllager, Lager für Massengüter und Zollfreilager sowie die schweizerischen
+Zollausschlussgebiete.6
 Art. 2
 
 Kriegsmaterial
 (Art. 5 KMG)
 
 Als Kriegsmaterial gelten die in Anhang 1 aufgeführten Güter.
-
-2. Abschnitt: Grundbewilligungen
-Art. 3
-
-Gesuch
-(Art. 9 KMG)
-
-Dem Gesuch um eine Grundbewilligung sind beizulegen:
 
 AS 1998 808
 1
@@ -65,6 +58,9 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 5
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
+6
+Fassung gemäss Anhang 4 Ziff. 10 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 1
 
@@ -72,6 +68,13 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 
 Ausrüstung
 
+2. Abschnitt: Grundbewilligungen
+Art. 3
+
+Gesuch
+(Art. 9 KMG)
+
+Dem Gesuch um eine Grundbewilligung sind beizulegen:
 a.
 
 ein Verzeichnis des Kriegsmaterials, für welches um eine Bewilligung
@@ -79,7 +82,7 @@ ersucht wird;
 
 b.
 
-...6
+...7
 
 c.
 
@@ -112,7 +115,7 @@ gen, wenn sie während drei Jahren nicht benützt worden sind.
 
 anderen Grund dahin, so wird das beim Inhaber oder der Inhaberin der Bewilligung
 noch vorhandene Kriegsmaterial unter Aufsicht der Bewilligungsbehörde verwertet
-oder liquidiert.7
+oder liquidiert.8
 
 3. Abschnitt: Einzelbewilligungen
 Art. 5
@@ -121,11 +124,11 @@ Bewilligungskriterien für Auslandsgeschäfte
 (Art. 22 KMG)
 
 Bei der Bewilligung von Auslandsgeschäften und des Abschlusses von Verträgen
-nach Artikel 20 KMG sind zu berücksichtigen :
+nach Artikel 20 KMG sind zu berücksichtigen:
 
-6
 7
 8
+9
 
 2
 
@@ -136,7 +139,17 @@ regionalen Stabilität;
 
 b.
 
-die Situation im Innern des Bestimmungslandes; namentlich sind zu berücksichtigen die Respektierung der Menschenrechte und der Verzicht auf Kindersoldaten;8
+die Situation im Innern des Bestimmungslandes; namentlich sind zu berücksichtigen die Respektierung der Menschenrechte und der Verzicht auf Kindersoldaten;9
+
+Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+
+Kriegsmaterialverordnung
+
+514.511
 
 c.
 
@@ -147,21 +160,11 @@ d.
 das Verhalten des Bestimmungslandes gegenüber der Staatengemeinschaft,
 insbesondere hinsichtlich der Einhaltung des Völkerrechts;
 
-Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 312).
-
-Kriegsmaterialverordnung
-
 e.
-
-514.511
 
 die Haltung der Länder, die sich zusammen mit der Schweiz an internationalen Exportkontrollregimes beteiligen.
 
-Art. 5a9
+Art. 5a10
 
 Ausfuhren an Nichtregierungsstellen
 (Art. 18 KMG)
@@ -169,7 +172,7 @@ Ausfuhren an Nichtregierungsstellen
 Wer Kriegsmaterial weder an eine ausländische Regierung noch an ein für eine solche tätiges Unternehmen ausführen will, muss bei Einreichung des Ausfuhrgesuches
 nachweisen, dass die für die Einfuhr nötige Bewilligung des Endbestimmungslandes
 vorliegt oder dass es keiner solchen bedarf.
-Art. 610
+Art. 611
 
 Vermittlungs- und Handelsbewilligung
 (Art. 15 und 16 bzw. 16a und 16b KMG)
@@ -187,7 +190,7 @@ gewerbsmässige Vermittler benötigen jedoch eine Grundbewilligung.
 Absätze 1 und 2 sinngemäss; wo hingegen Einzelbewilligungen erforderlich sind,
 muss bei jeder Einreichung eines Bewilligungsgesuchs der Nachweis erbracht werden, dass eine Waffenhandelsbewilligung vorliegt.
 
-Art. 6a11
+Art. 6a12
 
 Verzicht auf Durchfuhrbewilligungen
 (Art. 17 KMG)
@@ -199,9 +202,9 @@ Durchfuhrbewilligung, sofern diese Güter den Transitbereich des Flughafens nich
 verlassen. Diese Regelung gilt sinngemäss auch für voraus- oder nachgesandtes
 Gepäck.
 
-9
 10
 11
+12
 
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
@@ -232,7 +235,7 @@ Organisationen
 
 Lieferungen von und an diplomatische oder konsularische Vertretungen sowie von
 und an internationale Organisationen in der Schweiz und im Fürstentum Liechtenstein sind den Ein- und Ausfuhren gleichgestellt.
-Art. 912
+Art. 913
 
 Erleichterung für Teilnehmer an Schiessanlässen und für Jäger
 
@@ -248,7 +251,7 @@ b.
 im Inland an Wett- oder Trainingsschiessen oder an einer Jagd teilgenommen haben und es sich um dieselben Waffen handelt, die sie dazu eingeführt
 haben.
 
-Art. 9a13
+Art. 9a14
 
 Erleichterung für staatlich beauftragte Sicherheitsbegleiter
 
@@ -262,18 +265,7 @@ Munition für offizielle, angemeldete Besuche oder Durchreisen keine Bewilligung
 Waffen mit dazugehöriger Munition für offizielle, angemeldete Besuche im Ausland
 keine Bewilligung, falls sie ihre Waffen anschliessend wieder einführen werden.
 
-Art. 9b14
-
-Vereinfachte Verfahren für Sicherheitsbegleiter von Werttransporten
-und Personen
-
-1 Sicherheitsbegleiter von Werttransporten oder von Personen benötigen für die Aus-
-
-und Wiedereinfuhr oder die Durchfuhr von Hand- und Faustfeuerwaffen mit dazugehöriger Munition im Rahmen ihrer Tätigkeit als Sicherheitsbegleiter pro Waffe
-
-12
 13
-
 14
 
 4
@@ -283,20 +275,25 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
 vom 16. März 2001 (SR 514.541). Fassung gemäss Ziff. I der V vom 21. Nov. 2001,
 in Kraft seit 1. März 2002 (AS 2002 312).
-Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
-vom 16. März 2001 (SR 514.541). Fassung gemäss Ziff. I der V vom 21. Nov. 2001,
-in Kraft seit 1. März 2002 (AS 2002 312).
 
 Kriegsmaterialverordnung
 
+Art. 9b15
+
 514.511
 
+Vereinfachte Verfahren für Sicherheitsbegleiter von Werttransporten
+und Personen
+
+1 Sicherheitsbegleiter von Werttransporten oder von Personen benötigen für die Aus-
+
+und Wiedereinfuhr oder die Durchfuhr von Hand- und Faustfeuerwaffen mit dazugehöriger Munition im Rahmen ihrer Tätigkeit als Sicherheitsbegleiter pro Waffe
 und dazugehörige Munition nur eine Bewilligung. Diese Bewilligung ist ein Jahr
 gültig und berechtigt zum mehrmaligen Grenzübertritt.
 2 Die Ein- und die Wiederausfuhr von Hand- oder Faustfeuerwaffen mit dazugehöri-
 
 ger Munition im Rahmen dieser Tätigkeit richten sich nach der Waffengesetzgebung.
-Art. 9c15
+Art. 9c16
 
 Vereinfachte Verfahren für Reparaturen, Ausstellungen,
 Vorführungen oder Evaluationen
@@ -312,8 +309,8 @@ für die Wiedereinfuhr.
 übergehend eingeführt wird, gilt Absatz 1 sinngemäss.
 3 Für Kriegsmaterial, das auch in den Anwendungsbereich des Waffengesetzes vom
 
-20. Juni 199716 fällt, bleiben die Bestimmungen der Waffengesetzgebung vorbehalten.
-Art. 9d17
+20. Juni 199717 fällt, bleiben die Bestimmungen der Waffengesetzgebung vorbehalten.
+Art. 9d18
 
 Erleichterungen für Ausbildung und internationale Einsätze
 militärischer Truppen
@@ -331,28 +328,32 @@ für Ausbildungsanlässe in Drittstaaten oder im Rahmen internationaler Einsätz
 durch die Schweiz durchführen müssen, keine Durchfuhrbewilligungen, sofern an
 diesen Ausbildungsanlässen oder internationalen Einsätzen auch schweizerische
 Truppen oder deren Angehörige teilnehmen.
-4 Für Kriegsmaterial, das auch in den Anwendungsbereich des Waffengesetzes vom
-
-20. Juni 199718 fällt, bleiben die Bestimmungen der Waffengesetzgebung vorbehalten.
 
 15
+
 16
 17
 18
 
+Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
+vom 16. März 2001 (SR 514.541). Fassung gemäss Ziff. I der V vom 21. Nov. 2001,
+in Kraft seit 1. März 2002 (AS 2002 312).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
 SR 514.54
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
-SR 514.54
 
 5
 
 514.511
-Art. 9e19
 
 Ausrüstung
+
+4 Für Kriegsmaterial, das auch in den Anwendungsbereich des Waffengesetzes vom
+
+20. Juni 199719 fällt, bleiben die Bestimmungen der Waffengesetzgebung vorbehalten.
+Art. 9e20
 
 Vereinfachte Verfahren für Ein- und Durchfuhren
 
@@ -360,19 +361,19 @@ Vereinfachte Verfahren für Ein- und Durchfuhren
 
 Baugruppen oder anonymen Teilen von Kriegsmaterial im Sinne von Artikel 18
 Absatz 2 KMG eine Generaleinfuhrbewilligung (GEB) beantragen, soweit es sich
-dabei nicht um Teile handelt, die auch in den Anwendungsbereich des Waffengesetzes vom 20. Juni 199720 fallen.
+dabei nicht um Teile handelt, die auch in den Anwendungsbereich des Waffengesetzes vom 20. Juni 199721 fallen.
 2 Grundbewilligungsinhaber und anerkannte Transport- und Speditionsunternehmen
 
 können für Durchfuhren von Kriegsmaterial in Endbestimmungsländer, die im
 Anhang 2 aufgeführt sind, eine Generaldurchfuhrbewilligung (GDB) beantragen.
 3 Die Bewilligungsbehörde kann von den Bewilligungsnehmern jederzeit Auskunft
 
-über Art, Menge, Zollabfertigungsdaten und Endverbleib der Güter verlangen, die
+über Art, Menge, Zollveranlagungsdaten und Endverbleib der Güter verlangen, die
 im Rahmen einer GEB oder GDB ein- oder durchgeführt werden oder worden sind;
-die Auskunftspflicht erlischt zehn Jahre nach der zollamtlichen Abfertigung.
+die Auskunftspflicht erlischt zehn Jahre nach der Zollveranlagung.22
 4 Die Bewilligungsbehörde verweigert eine GEB oder eine GDB, wenn die natür-
 
-liche oder juristische Person oder deren Organe in den zwei Jahren vor der Einreichung des Gesuches wegen Widerhandlungen gegen das KMG, das Güterkontrollgesetz vom 13. Dezember 199621 oder das Waffengesetz vom 20. Juni 1997
+liche oder juristische Person oder deren Organe in den zwei Jahren vor der Einreichung des Gesuches wegen Widerhandlungen gegen das KMG, das Güterkontrollgesetz vom 13. Dezember 199623 oder das Waffengesetz vom 20. Juni 1997
 rechtskräftig verurteilt worden sind. Sie verweigert eine GEB, wenn ein Verweigerungsgrund nach Artikel 24 KMG vorliegt.
 5 Die GEB oder die GDB wird gegebenenfalls für die Dauer eines Jahres verweigert;
 
@@ -383,33 +384,30 @@ Art. 10
 
 Einfuhrzertifikat
 
-1 Das Staatssekretariat für Wirtschaft (SECO)22 stellt für die Einfuhr von Kriegs-
+1 Das Staatssekretariat für Wirtschaft (SECO)24 stellt für die Einfuhr von Kriegs-
 
-material auf schriftliches Gesuch des Importeurs hin zusätzlich zur Einfuhrbewilligung ein amtliches Einfuhrzertifikat aus, wenn:23
+material auf schriftliches Gesuch des Importeurs hin zusätzlich zur Einfuhrbewilligung ein amtliches Einfuhrzertifikat aus, wenn:25
 a.
-
-dies vom Lieferstaat des Kriegsmaterials ausdrücklich verlangt wird; und
-
-b.24 der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
-niedergelassen ist.
-
 19
 20
 21
 22
 23
 24
+25
 
 6
 
+dies vom Lieferstaat des Kriegsmaterials ausdrücklich verlangt wird; und
+SR 514.54
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
 SR 514.54
+Fassung gemäss Anhang 4 Ziff. 10 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 SR 946.202
 Bezeichnung gemäss Art. 21 Ziff. 4 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 312).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
 
@@ -417,6 +415,8 @@ Kriegsmaterialverordnung
 
 514.511
 
+b.26 der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
+niedergelassen ist.
 2 Es kann die Ausstellung von Einfuhrzertifikaten von der Vorlage von Nachweisen
 
 über die beabsichtigte Einfuhr (Bestellungskopien usw.) sowie über die Endverwendung des Kriegsmaterials abhängig machen.
@@ -429,11 +429,11 @@ Auflagen
 1 Der Importeur muss das Kriegsmaterial, für das ein Einfuhrzertifikat ausgestellt
 
 worden ist, innert sechs Monaten nach der Ausstellung des Einfuhrzertifikats einführen. Diese Frist kann auf schriftlich begründetes Gesuch hin verlängert werden.
-2 Er muss dem SECO die erfolgte Einfuhr mit den Originalzollausweisen und den
+2 Er muss dem SECO die erfolgte Einfuhr mit dem Original der Zollveranlagungs-
 
-entsprechenden Fakturen des Lieferanten nachweisen. Der Nachweis ist umgehend
-nach dem Eingang der Originalzollausweise zu erbringen. Temporäre Einfuhren mit
-Carnet ATA oder Freipass stellen keine Einfuhrverzollungen dar.
+verfügung und den entsprechenden Fakturen des Lieferanten nachweisen. Der
+Nachweis ist umgehend nach dem Eingang des Originals der Zollveranlagungsverfügung zu erbringen. Verfahren der vorübergehenden Verwendung in der Schweiz
+wie das Carnet ATA stellen keine Zollveranlagung dar.27
 Art. 12
 
 Nicht oder nur teilweise beanspruchte Einfuhrzertifikate
@@ -451,19 +451,20 @@ Art. 13
 
 Bewilligungsbehörde
 
-1 Bewilligungsbehörde ist das SECO, unter Vorbehalt von Absatz 3.25
-2 ...26
-2bis ...27
-3 Die Zuständigkeit für Durchfuhren im Zusammenhang mit Überflugbewilligungen
+1 Bewilligungsbehörde ist das SECO, unter Vorbehalt von Absatz 3.28
+2 ...29
+2bis ...30
 
-(Art. 3a der V vom 17. Okt. 198428 über die Wahrung der Lufthoheit) bleibt vorbehalten.
-
-25
 26
 27
-
 28
+29
+30
 
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Fassung gemäss Anhang 4 Ziff. 10 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 Fassung gemäss Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001, in Kraft seit
 1. März 2002 (AS 2002 312).
 Aufgehoben durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001
@@ -471,14 +472,17 @@ Aufgehoben durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001
 Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
 vom 16. März 2001 (SR 514.541). Aufgehoben durch Ziff. I der V vom 21. Nov. 2001
 (AS 2001 312).
-SR 748.111.1
 
 7
 
 514.511
-Art. 14
 
 Ausrüstung
+
+3 Die Zuständigkeit für Durchfuhren im Zusammenhang mit Überflugbewilligungen
+
+(Art. 3a der V vom 17. Okt. 198431 über die Wahrung der Lufthoheit) bleibt vorbehalten.
+Art. 14
 
 Verfahren
 (Art. 29 KMG)
@@ -493,7 +497,7 @@ den zuständigen Stellen des Eidgenössischen Departements für auswärtige Ange
 mit:
 a.
 
-den zuständigen Stellen des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport29 bei Vorliegen von sicherheits- oder
+den zuständigen Stellen des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport32 bei Vorliegen von sicherheits- oder
 rüstungspolitischen Belangen;
 
 b.
@@ -502,7 +506,7 @@ dem Bundesamt für Energie bei Vorliegen von nuklearrelevanten Belangen.
 
 3 Die beteiligten Stellen bestimmen, welche Gesuche nach Artikel 29 Absatz 2 KMG
 
-von erheblicher aussen- oder sicherheitspolitischer Tragweite und daher dem Bundesrat zum Entscheid vorzulegen sind.30
+von erheblicher aussen- oder sicherheitspolitischer Tragweite und daher dem Bundesrat zum Entscheid vorzulegen sind.33
 4 Können sich die beteiligten Stellen über die Behandlung eines Gesuchs nach den
 
 Absätzen 2 oder 3 nicht einigen, so wird das Gesuch dem Bundesrat zum Entscheid
@@ -511,7 +515,7 @@ vorgelegt.
 
 gen von Präzedenzentscheiden auf eine gemeinsame Behandlung verzichten und das
 SECO ermächtigen, allein zu entscheiden.
-Art. 1531
+Art. 1534
 
 Verbot der Übertragung und Gültigkeitsdauer
 
@@ -522,18 +526,16 @@ höchstens sechs Monate verlängert werden.
 3 Generaleinfuhrbewilligungen und Generaldurchfuhrbewilligungen sind zwei Jahre
 
 gültig. Wenn sie gestützt auf eine Grundbewilligung ausgestellt worden sind, verlieren sie mit dem Wegfall dieser Bewilligung ihre Gültigkeit.
-Art. 16
 
-Zollabfertigung
-
-Die Zollabfertigung bei der Ein-, Aus- und Durchfuhr richtet sich nach den Bestimmungen der Zollgesetzgebung.
-
-29
-30
 31
+32
+33
+34
 
 8
 
+[AS 1984 1195, 1997 814, 2001 509, 2003 253. AS 2005 1757 Art. 17 Bst. a]. Siehe
+heute: die V vom 23. März 2005 (SR 748.111.1).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
@@ -542,7 +544,14 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 
 Kriegsmaterialverordnung
 
+Art. 1635
+
 514.511
+
+Zollabfertigung
+
+Die Zollveranlagung bei der Ein-, Aus- und Durchfuhr richtet sich nach den
+Bestimmungen der Zollgesetzgebung.
 
 6. Abschnitt: Kontrolle und Verwaltungsmassnahmen
 Art. 17
@@ -601,6 +610,17 @@ Art. 20
 Prüfung durch das Bundesamt für Polizei
 
 Der Zentralstelle des Bundesamtes für Polizei zur Bekämpfung illegaler Kriegsmaterialgeschäfte obliegen insbesondere:
+35
+
+Fassung gemäss Anhang 4 Ziff. 10 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+
+9
+
+514.511
+
+Ausrüstung
+
 a.
 
 die Überprüfung des Eintreffens der Lieferungen an den vorgesehenen und
@@ -611,12 +631,7 @@ b.
 die Durchführung gerichtspolizeilicher Ermittlungen zur Feststellung von
 Widerhandlungen.
 
-9
-
-514.511
-Art. 2132
-
-Ausrüstung
+Art. 2136
 
 Verwaltungsmassnahmen
 
@@ -653,28 +668,23 @@ c.
 für Ein- oder Ausfuhrbewilligungen: 0,8 Prozent des Güterwertes, jedoch
 mindestens 50 und höchstens 5000 Franken;
 
-d.33 für Vermittlungs-, Handels-, Generaleinfuhr- und Generaldurchfuhrbewilligungen sowie Bewilligungen eines Vertragsabschlusses nach Artikel 20
+d.37 für Vermittlungs-, Handels-, Generaleinfuhr- und Generaldurchfuhrbewilligungen sowie Bewilligungen eines Vertragsabschlusses nach Artikel 20
 KMG: 200 Franken;
-e.
 
-...34;
-
-f.35 für Durchfuhreinzelbewilligungen: 100 Franken.
-2 Die Gebühren nach Absatz 1 Buchstaben a, b, d und f können, sofern ausser-
-
-ordentliche Aufwendungen für die Erteilung der Bewilligung erforderlich sind, um
-höchstens die Hälfte erhöht werden.36
-3 Werden Ein- oder Ausfuhrbewilligungen nicht oder nur teilweise benutzt oder
-
-werden die bewilligten Güter zurückgesandt, so kann die zuviel erhobene Gebühr
-auf Gesuch hin und unter Abzug der Verwaltungskosten zurückerstattet werden. Das
-32
-33
-34
-35
 36
+37
+38
+39
 
 10
+
+e.
+
+...38;
+
+f.39
+
+für Durchfuhreinzelbewilligungen: 100 Franken.
 
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
@@ -683,19 +693,25 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 312).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 312).
 
 Kriegsmaterialverordnung
 
 514.511
 
+2 Die Gebühren nach Absatz 1 Buchstaben a, b, d und f können, sofern ausser-
+
+ordentliche Aufwendungen für die Erteilung der Bewilligung erforderlich sind, um
+höchstens die Hälfte erhöht werden.40
+3 Werden Ein- oder Ausfuhrbewilligungen nicht oder nur teilweise benutzt oder
+
+werden die bewilligten Güter zurückgesandt, so kann die zuviel erhobene Gebühr
+auf Gesuch hin und unter Abzug der Verwaltungskosten zurückerstattet werden. Das
 Gesuch muss spätestens drei Jahre nach Ausstellung der Bewilligung eingereicht
 werden.
 4 Für Ein- und Ausfuhrbewilligungen von Kriegsmaterial, das für die schweizerische
 
 Armee, die schweizerische Zollverwaltung, für schweizerische und liechtensteinische Polizeikorps oder für internationale Organisationen oder deren Büros in der
-Schweiz bestimmt ist, werden keine Gebühren erhoben.37
+Schweiz bestimmt ist, werden keine Gebühren erhoben.41
 5 Es werden keine Gebühren erhoben für Durchfuhrbewilligungen für:
 
 a.
@@ -713,7 +729,7 @@ c.
 
 persönliche Waffen und dazugehörige Munition, welche Angehörige von
 Polizei- oder Zollorganen ausländischer Enklaven in der Schweiz bei berufsoder ausbildungsbedingten Reisen von der Enklave durch die Schweiz ins
-Mutterland oder umgekehrt mitnehmen müssen.38
+Mutterland oder umgekehrt mitnehmen müssen.42
 
 6 Keine Gebühren werden erhoben für:
 
@@ -732,26 +748,20 @@ Kontrollen nach Artikel 19;
 
 d.
 
-Dienstleistungen, namentlich die Beantwortung von Anfragen, Firmenbesuche und Informationsveranstaltungen.39
+Dienstleistungen, namentlich die Beantwortung von Anfragen, Firmenbesuche und Informationsveranstaltungen.43
 
 7 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200440.41
-
-8. Abschnitt: Schlussbestimmungen
-Art. 23
-
-Vollzug
-
-1 Das SECO vollzieht diese Verordnung.
-2 Auskünfte über die Kriegsmaterialgesetzgebung werden vom SECO erteilt.
-
-37
-38
-39
+8. September 200444.45
 40
 41
+42
+43
+44
+45
 
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
@@ -765,33 +775,42 @@ Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
 11
 
 514.511
-Art. 24
 
 Ausrüstung
 
+8. Abschnitt: Schlussbestimmungen
+Art. 23
+
+Vollzug
+
+1 Das SECO vollzieht diese Verordnung.
+2 Auskünfte über die Kriegsmaterialgesetzgebung werden vom SECO erteilt.
+
+Art. 24
+
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. Januar 197342 über das Kriegsmaterial wird aufgehoben.
+Die Verordnung vom 10. Januar 197346 über das Kriegsmaterial wird aufgehoben.
 Art. 25
 
 Übergangsbestimmung
 
-1 und 2 ...43
+1 und 2 ...47
 3 Eine Grundbewilligung für die Vermittlung ins Ausland von Kriegsmaterial, das
 
 auch unter die Waffengesetzgebung fällt, bleibt bis zum Vorliegen der neu an ihrer
 Stelle erforderlichen Waffenhandelsbewilligung gültig, sofern ihr Inhaber nachweist,
 dass er sich um eine solche Waffenhandelsbewilligung bemüht; sie bleibt jedoch
-höchstens für die Dauer eines Jahres ab Inkrafttreten dieser Bestimmung gültig.44
+höchstens für die Dauer eines Jahres ab Inkrafttreten dieser Bestimmung gültig.48
 Art. 26
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1998 in Kraft.
 
-42
-43
-44
+46
+47
+48
 
 12
 
@@ -804,7 +823,7 @@ Eingefügt durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001, in Kr
 Kriegsmaterialverordnung
 
 514.511
-Anhang 145
+Anhang 149
 (Art. 2)
 
 Liste des Kriegsmaterials
@@ -867,7 +886,7 @@ KM 20
 KM 21
 KM 22
 
-45
+49
 
 Bereinigt gemäss Ziff. I der V vom 25. Aug. 1999 (AS 1999 2454) und II der V vom
 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
@@ -1473,7 +1492,7 @@ zur ML)
 
 Ausrüstung
 
-Anhang 246
+Anhang 250
 (Art. 6 und 7)
 
 Liste der Länder, für die nach den Artikeln 6 und 7 KMV
@@ -1504,7 +1523,7 @@ Tschechische Republik
 Ungarn
 USA
 
-46
+50
 
 24
 
