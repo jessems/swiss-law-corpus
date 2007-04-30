@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Legge federale del 13 dicembre 1996 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Legge sul controllo dei beni a duplice impiego, LBDI)"
 short: "LBDI"
 lang: "it"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20040801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20040801-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e militari e sui beni militari speciali
 946.202
 
 (Legge sul controllo dei beni a duplice impiego, LBDI)
-del 13 dicembre 1996 (Stato 27 luglio 2004)
+del 13 dicembre 1996 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 vista la competenza della Confederazione in materia di affari esteri1,
@@ -45,8 +45,8 @@ speciali, oggetto di misure di controllo internazionali non obbligatorie dal pro
 diritto internazionale, rientrano nel campo d’applicazione della presente legge.
 3 La presente legge è applicabile soltanto in quanto non siano applicabili la legge
 
-federale del 13 dicembre 19965 sul materiale bellico e la legge del 23 dicembre 1959
-sull’energia nucleare6.
+federale del 13 dicembre 19965 sul materiale bellico e la legge del 23 dicembre
+19596 sull’energia nucleare.
 
 RU 1997 1697
 1
@@ -65,7 +65,9 @@ FF 1995 II 1106
 5
 RS 514.51
 6
-RS 732.0
+[RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954, 2002
+3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1]. Vedi ora la L del
+21 mar. 2003 sull’energia nucleare (RS 732.1).
 
 1
 
@@ -316,12 +318,7 @@ c.
 in una domanda, fornisce indicazioni inesatte o incomplete, determinanti per
 il rilascio di un’autorizzazione, oppure fa uso di una siffatta domanda allestita da un terzo;
 
-d.
-
-omette di notificare merci destinate all’importazione, all’esportazione, in
-transito o destinate alla mediazione, o presenta una falsa dichiarazione
-all’atto dell’importazione, dell’esportazione, del transito o della mediazione;
-
+d.12 non dichiara o non dichiara correttamente merci per l’importazione, l’esportazione o il transito oppure merci destinate alla mediazione;
 e.
 
 esercita o fa esercitare la mediazione di beni, li fornisce o li fa fornire, li trasferisce o li fa trasferire a un destinatario finale o verso un luogo di destinazione diverso da quello che figura nell’autorizzazione;
@@ -334,7 +331,6 @@ potrebbero essere forniti,
 
 è punito con la detenzione o con la multa sino a un milione di franchi.
 2 Nei casi gravi, la pena è della reclusione fino a dieci anni. In via accessoria può
-
 essere pronunciata la multa fino a cinque milioni di franchi.
 3 Se l’autore ha agito per negligenza, la pena è della detenzione fino a sei mesi o
 
@@ -347,8 +343,13 @@ Contravvenzioni
 
 a.
 
+12
+
 rifiuta di fornire informazioni, documenti o l’accesso ai locali commerciali
 secondo gli articoli 9 e 10 capoverso 1 o fornisce false indicazioni in merito;
+
+Nuovo testo giusta il n. 21 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
 
 5
 
@@ -368,7 +369,7 @@ punibile secondo un’altra fattispecie penale,
 4 L’azione penale si prescrive in cinque anni. In caso d’interruzione, il termine ordi-
 
 nario della prescrizione non può essere superato di più della metà.
-Art. 15a12
+Art. 15a13
 
 Inosservanza di prescrizioni d’ordine
 
@@ -391,8 +392,8 @@ Art. 16
 Infrazioni commesse nell’ambito della conduzione aziendale
 
 Se l’infrazione è commessa nell’ambito della conduzione aziendale, è applicabile
-l’articolo 6 della legge federale sul diritto penale amministrativo13.
-Art. 1714
+l’articolo 6 della legge federale sul diritto penale amministrativo14.
+Art. 1715
 
 Confisca di materiale
 
@@ -400,13 +401,13 @@ Il giudice, indipendentemente dalla punibilità di una data persona, ordina la c
 del materiale in causa se e nella misura in cui non è data la garanzia di un ulteriore
 impiego conforme al diritto. Il materiale confiscato nonché l’eventuale ricavo della
 realizzazione sono devoluti alla Confederazione fatta salva l’applicazione della
-legge federale del 19 marzo 200415 sulla ripartizione dei valori patrimoniali confiscati.
-
-12
+legge federale del 19 marzo 200416 sulla ripartizione dei valori patrimoniali confiscati.
 
 13
+
 14
 15
+16
 
 6
 
@@ -415,7 +416,7 @@ legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui b
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
 FF 2000 2971).
 RS 313.0
-Nuovo testo giusta il n. 6 dell'all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+Nuovo testo giusta il n. 6 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
 patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
 RS 312.4
 
@@ -429,9 +430,9 @@ Giurisdizione, obbligo di denuncia
 
 1 Il perseguimento e il giudizio delle infrazioni ai sensi degli articoli 14 e 15 sotto-
 
-stanno alla giurisdizione penale federale.16
+stanno alla giurisdizione penale federale.17
 1bis Le infrazioni di cui all’articolo 15a sono perseguite e giudicate secondo la legge
-federale del 22 marzo 197417 sul diritto penale amministrativo.18
+federale del 22 marzo 197418 sul diritto penale amministrativo.19
 2 Le autorità preposte al rilascio delle autorizzazioni e al controllo, gli organi di
 
 polizia cantonali e comunali nonché le autorità doganali sono tenuti a denunciare al
@@ -472,10 +473,10 @@ sessi internazionali la comunicazione dei dati necessari. A tale scopo, esse pos
 fornire loro dati concernenti:
 a.
 
-16
-
 17
+
 18
+19
 
 la natura, la quantità, il luogo di destinazione e d’utilizzazione, l’impiego
 nonché il destinatario dei beni;
@@ -524,7 +525,7 @@ capoverso 3; in tal caso si può tuttavia rinunciare al requisito della reciproc
 salve le disposizioni sull’assistenza giudiziaria internazionale in materia
 
 penale.
-Art. 2119
+Art. 2120
 
 Servizio d’informazione
 
@@ -537,7 +538,7 @@ Art. 22
 Esecuzione
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 Il Dipartimento federale dell’economia20 può tenere a giorno gli elenchi stabiliti
+2 Il Dipartimento federale dell’economia21 può tenere a giorno gli elenchi stabiliti
 
 dal Consiglio federale in applicazione degli articoli 2 capoversi 1 e 2 e 8 capoverso 2
 lettera b.
@@ -548,12 +549,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199721
-
-19
+Data dell’entrata in vigore: 1° ottobre 199722
 
 20
+
 21
+22
 
 8
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Bundesgesetz vom 13. Dezember 1996 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollgesetz, GKG)"
 short: "GKG"
 lang: "de"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20040801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20040801-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter
 946.202
 
 (Güterkontrollgesetz, GKG)
-vom 13. Dezember 1996 (Stand am 27. Juli 2004)
+vom 13. Dezember 1996 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
@@ -62,7 +62,9 @@ BBl 1995 II 1301
 5
 SR 514.51
 6
-SR 732.0
+[AS 1960 541, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954,
+2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719
+Anhang I Ziff. 1]. Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
 
 1
 
@@ -254,19 +256,17 @@ Rechtsschutz
 
 Das Verfahren für Beschwerden gegen Verfügungen nach diesem Gesetz richtet sich
 nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
-
-4
-
-Güterkontrollgesetz
-
 Art. 13
-
-946.202
 
 Berichterstattung
 
 Der Bundesrat orientiert die Bundesversammlung über die Anwendung dieses
 Gesetzes in seinen Berichten zur Aussenwirtschaftspolitik.
+4
+
+Güterkontrollgesetz
+
+946.202
 
 5. Abschnitt: Strafbestimmungen
 Art. 14
@@ -291,11 +291,8 @@ c.
 
 in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
 
-d.
-
-Güter nicht zur Ein-, Aus-, Durchfuhr oder Vermittlung anmeldet oder bei
-der Ein-, Aus-, Durchfuhr oder Vermittlung unrichtig deklariert;
-
+d.11 Güter nicht oder nicht richtig zur Ein-, Aus-, Durchfuhr oder Vermittlung
+anmeldet;
 e.
 
 Güter an einen anderen als den in der Bewilligung genannten Enderwerber
@@ -328,7 +325,14 @@ diesem Zusammenhang falsche Angaben macht;
 b.
 
 auf andere Weise einer Bestimmung dieses Gesetzes oder einer Ausführungsvorschrift, deren Übertretung für strafbar erklärt wird, oder einer unter
-Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwi-
+Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandelt, ohne dass ein strafbares Verhalten nach einem andern Straftatbestand vorliegt.
+
+2 Versuch und Gehilfenschaft sind strafbar.
+
+11
+
+Fassung gemäss Anhang Ziff. 21 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
 
 5
 
@@ -336,13 +340,11 @@ Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwi-
 
 Aussenhandel
 
-derhandelt, ohne dass ein strafbares Verhalten nach einem andern Straftatbestand vorliegt.
-2 Versuch und Gehilfenschaft sind strafbar.
 3 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 40 000 Franken.
 4 Die Strafverfolgung verjährt in fünf Jahren. Die Verjährung kann durch Unterbre-
 
 chung nicht um mehr als die Hälfte hinausgeschoben werden.
-Art. 15a11
+Art. 15a12
 
 Ordnungswidrigkeiten
 
@@ -366,8 +368,8 @@ Art. 16
 
 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes12.
-Art. 1713
+Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes13.
+Art. 1714
 
 Einziehung von Material
 
@@ -375,21 +377,21 @@ Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Perso
 Einziehung des betreffenden Materials, wenn und soweit keine Gewähr für eine
 rechtmässige weitere Verwendung geboten wird. Das eingezogene Material sowie
 ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
-19. März 200414 über die Teilung eingezogener Vermögenswerte dem Bund.
+19. März 200415 über die Teilung eingezogener Vermögenswerte dem Bund.
 Art. 18
 
 Gerichtsbarkeit und Anzeigepflicht
 
 1 Verfolgung und Beurteilung der Widerhandlungen nach den Artikeln 14 und 15
 
-unterstehen der Bundesstrafgerichtsbarkeit.15
-
-11
+unterstehen der Bundesstrafgerichtsbarkeit.16
 
 12
+
 13
 14
 15
+16
 
 6
 
@@ -406,7 +408,7 @@ Güterkontrollgesetz
 
 946.202
 
-1bis Widerhandlungen nach Artikel 15a werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 197416 verfolgt und beurteilt.17
+1bis Widerhandlungen nach Artikel 15a werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 197417 verfolgt und beurteilt.18
 2 Die Bewilligungs- und Kontrollbehörden, die Polizeiorgane der Kantone und der
 
 Gemeinden sowie die Zollorgane sind verpflichtet, Widerhandlungen gegen dieses
@@ -444,8 +446,8 @@ gebunden sind und in ihrem Bereich Schutz vor Wirtschaftsspionage garantieren.
 mien namentlich um Herausgabe der erforderlichen Daten ersuchen. Zu deren
 Erlangung können sie ihnen Daten bekanntgeben über:
 
-16
 17
+18
 
 a.
 
@@ -490,7 +492,7 @@ Organisationen oder Gremien unter den Voraussetzungen von Absatz 3 bekanntgeben,
 5 Die Bestimmungen über die internationale Rechtshilfe in Strafsachen bleiben vor-
 
 behalten.
-Art. 2118
+Art. 2119
 
 Informationsdienst
 
@@ -514,11 +516,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199719
-
-18
+Datum des Inkrafttretens: 1. Oktober 199720
 
 19
+
+20
 
 8
 
