@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Verordnung vom 8. März 2002 über die Zollansätze für Waren im Verkehr mit der EFTA und der EG (Freihandelsverordnung)"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20070401-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit der EFTA und der EG
 632.421.0
 
 (Freihandelsverordnung)
-vom 8. März 2002 (Stand am 1. April 2007)
+vom 8. März 2002 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821
@@ -120,20 +120,13 @@ Zollansätze.
 Waren aus den Mitgliedstaaten der Europäischen Freihandels-Assoziation,
 denen die Präferenzbehandlung im Sinne der betreffenden Abkommen von Artikel 1
 dieser Verordnung zusteht, gelten die im Anhang 1 dieser Verordnung in der Kolonne «Zollansatz EFTA» angegebenen Zollansätze.
-Art. 315
 
-Zollkontingente
-
-1 Waren, deren jährliche präferentielle Einfuhrmenge beschränkt ist (Zollkontingen-
-
-te) sind in Anhang 2 aufgeführt.
 9
 10
 11
 12
 13
 14
-15
 
 2
 
@@ -143,79 +136,82 @@ BBl 1997 II 714
 SR 0.916.026.81
 Aufgehoben durch Ziff. I der V vom 22. Dez. 2004, mit Wirkung seit 1. Febr. 2005
 (AS 2005 569).
-BBl 2001 4963
-Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4599).
+AS 2003 2685
 
 Freihandelsverordnung
 
+Art. 315
+
 632.421.0
 
+Zollkontingente
+
+1 Waren, deren jährliche präferentielle Einfuhrmenge beschränkt ist (Zollkontingen-
+
+te) sind in Anhang 2 aufgeführt.
 2 Die Zollanmeldung von Waren im Rahmen der Zollkontingente gemäss Anhang 2
 
 hat mittels elektronischer Datenverarbeitung zu erfolgen.16
 3 Die Eidgenössische Zollverwaltung kann im Einvernehmen mit dem Bundesamt
 
-für Landwirtschaft Ausnahmen, wie bei Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Verzollung gestatten.
-Art. 417
+für Landwirtschaft Ausnahmen, wie bei Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Veranlagung gestatten.17
+Art. 418
 
 Zuteilung von Zollkontingentsanteilen
 
 1 Für Einfuhren im Rahmen von Zollkontingenten nach Anhang 2 wird der Präfe-
 
-renz-Zollansatz nach Anhang 1 in der Reihenfolge der Annahme der Deklaration
+renz-Zollansatz nach Anhang 1 in der Reihenfolge der Annahme der Zollanmeldung
 durch die Eidgenössische Zollverwaltung gewährt, bis das entsprechende Kontingent
-ausgeschöpft ist. Vorbehalten bleiben besondere Bestimmungen nach der Agrareinfuhrverordnung vom 7. Dezember 199818 (AEV) und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.19
+ausgeschöpft ist. Vorbehalten bleiben besondere Bestimmungen nach der Agrareinfuhrverordnung vom 7. Dezember 199819 (AEV) und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung sowie die Zuteilung der Zollkontingente 117 und 118.20
 2 Voraussetzung
 
 für die Zuteilung eines Zollkontingentsanteils im Rahmen der
 Zollkontingente 101, 102, 105–112, 116, 119–124, 126, 129, 132–133 und 140–142
 ist die Zuteilung eines Zollkontingents nach der AEV und den entsprechenden
-Marktordnungen der Landwirtschaftsgesetzgebung.20
+Marktordnungen der Landwirtschaftsgesetzgebung.21
 
 3 Das Bundesamt für Landwirtschaft kann nach Ausschöpfung eines Zollkontingents
 
 nach Anhang 4 der AEV die Einfuhr zum Präferenz-Zollansatz nach Anhang 1 im
 Rahmen der Zollkontingente nach Anhang 2 gestatten, bis das entsprechende Zollkontingent ausgeschöpft ist.
-Art. 521
-Art. 5a 22
 
-Zollpräferenzen nach Verwendungszweck
-
-Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck
-der Ware abhängig, so sind die Bestimmungen von Artikel 40 der Verordnung vom
-10. Juli 192623 zum Zollgesetz anwendbar.
-
+15
 16
 17
 18
 19
 20
 21
-22
-23
 
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4659).
+Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4599).
+Fassung gemäss Anhang 4 Ziff. 22 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 22 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4599).
 SR 916.01
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4659).
+Fassung gemäss Anhang 4 Ziff. 22 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 Fassung gemäss Ziff. II der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5551).
-Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. April 2007
-(AS 2006 4659).
-Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4599).
-SR 631.01
 
 3
 
 632.421.0
-Art. 624
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+
+Art. 522
+Art. 5a23
+
+Zollpräferenzen für Waren je nach Verwendungszweck
+
+Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck
+der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 200624 anwendbar.
+Art. 625
 
 Veröffentlichung der Ausschöpfung der Zollkontingente
 
@@ -230,14 +226,40 @@ Ausfuhrzölle
 
 EFTA-Mitgliedstaaten oder in anderen Ländern, mit welchen Freihandelsabkommen
 bestehen, zur Verwendung bestimmte Waren, denen Präferenzbehandlung im Sinne
-von Artikel 7 des Abkommens vom 22. Juli 197225 zwischen der Schweiz und der
+von Artikel 7 des Abkommens vom 22. Juli 197226 zwischen der Schweiz und der
 Europäischen Wirtschaftsgemeinschaft zusteht, gelten die in Anhang 3 in der Kolonne «Zollansatz EG» angegebenen Zollansätze.
 2 Für in die Mitgliedstaaten der Europäischen Freihandels-Assoziation zur Ausfuhr
 
 und dort zur Verwendung bestimmte Waren, denen die Präferenzbehandlung im
-Sinne von Artikel 8 des Übereinkommens vom 4. Januar 196026 zur Errichtung der
+Sinne von Artikel 8 des Übereinkommens vom 4. Januar 196027 zur Errichtung der
 Europäischen Freihandels-Assoziation zusteht, gelten die im Anhang 3 dieser Verordnung in der Kolonne «Zollansatz EFTA» angegebenen Zollansätze.
+
+22
+23
+
+24
+25
+26
+27
+
+4
+
+Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. April 2007
+(AS 2006 4659).
+Eingefügt durch Ziff. I der V vom 18. Aug. 2004 (AS 2004 4599). Fassung gemäss
+Anhang 4 Ziff. 22 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007
+(SR 631.01).
+SR 631.01
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4659).
+SR 0.632.401
+SR 0.632.31
+
+Freihandelsverordnung
+
 Art. 8
+
+632.421.0
 
 Schutzmassnahmen bei der Ausfuhr
 
@@ -254,52 +276,52 @@ Art. 9
 
 gemäss Anhang 1 zugelassen, wenn dem Gesuch um Zuteilung eines Anteils am
 Zollkontingent 32 die entsprechende Ausfuhrlizenz AGREX der EG beigelegt wird,
-mit dem Nachweis, dass alle zur Fabrikation verwendeten Getreide, Zucker, Melas24
-25
-26
-
-4
-
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4659).
-SR 0.632.401
-SR 0.632.31
-
-Freihandelsverordnung
-
-632.421.0
-
-sen, Milchprodukte, Erzeugnisse des Kapitels 3 des Zolltarifs und alles Fleisch
+mit dem Nachweis, dass alle zur Fabrikation verwendeten Getreide, Zucker, Melassen, Milchprodukte, Erzeugnisse des Kapitels 3 des Zolltarifs und alles Fleisch
 vollständig in der EG erzeugt worden sind sowie dass für die betreffenden landwirtschaftlichen Erzeugnisse reduzierte oder keine Exporterstattungen der EG ausgerichtet wurden.
 2 Waren anderer Tarifnummern des Anhangs 1 werden zu den aufgeführten Präfe-
 
 renzzollansätzen zugelassen, wenn sie den im Protokoll Nr. 3 zum Abkommen vom
-22. Juli 197227 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft oder den im Anhang B zum Übereinkommen vom
-4. Januar 196028 zur Errichtung der Europäischen Freihandels-Assoziation festgelegten Ursprungsbedingungen entsprechen.
+22. Juli 197228 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft oder den im Anhang B zum Übereinkommen vom
+4. Januar 196029 zur Errichtung der Europäischen Freihandels-Assoziation festgelegten Ursprungsbedingungen entsprechen.
 
 5. Abschnitt: Schlussbestimmungen
-Art. 1029
+Art. 1030
 
 Vollzug
 
 Die Eidgenössische Zollverwaltung vollzieht diese Verordnung.
+
+28
+29
+30
+
+SR 0.632.401.3
+SR 0.632.31
+Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4599).
+
+5
+
+632.421.0
 Art. 11
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Aufhebung bisherigen Rechts
 
 Die folgenden Verordnungen werden aufgehoben:
 a.
 
-Verordnung vom 7. Dezember 199830 über die Verteilung des Zollkontingents Hunde- und Katzenfutter im Verkehr mit der Europäischen Gemeinschaft.
+Verordnung vom 7. Dezember 199831 über die Verteilung des Zollkontingents Hunde- und Katzenfutter im Verkehr mit der Europäischen Gemeinschaft.
 
 b.
 
-Verordnung vom 20. Dezember 200031 über die Zollabgaben für bestimmte
+Verordnung vom 20. Dezember 200032 über die Zollabgaben für bestimmte
 Erzeugnisse im Verkehr mit der Europäischen Gemeinschaft.
 
 c.
 
-Verordnung vom 18. Oktober 198932 über die Zollansätze für Waren im
+Verordnung vom 18. Oktober 198933 über die Zollansätze für Waren im
 Verkehr mit der EFTA und den EG (Freihandelsverordnung).
 
 Art. 12
@@ -309,37 +331,16 @@ Inkrafttreten und Übergangsbestimmungen
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juni 2002 in Kraft.
 2 Das Inkrafttreten der Zollkontingente 101 und 102 durch das EVD wird später fest-
 
-gesetzt.33
+gesetzt.34
+3 Das EVD setzt die Kontingentsmengen pro rata temporis fest:
 
-27
-28
-29
-30
 31
 32
-
 33
 
-SR 0.632.401.3
-SR 0.632.31
-Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4599).
-[AS 1999 75, 2000 389]
-[AS 2000 2989]
-[AS 1989 2258, 1992 1315 Art. 5 Ziff. 2, 1995 2731 4322 4932 Art. 3 Ziff. 9 5215
-Ziff. II 5453, 1996 1673 1974 2683 3058 Anhang Ziff. 3, 1997 209 900 1545 2150,
-1998 106 857 1592 Art. 3 1758 2630 2833, 1999 314 Art. 6 592 687 749 1514
-Art. 3 1720 1770, 2000 1018, 2001 1577 2091 Anhang Ziff. 11]
-Diese am 1. Jan. 2005 in Kraft getretenen Zollkontingente haben heute eine neue Fassung
-(V des EVD vom 18. Nov. 2004 – AS 2004 4971).
+34
 
-5
-
-632.421.0
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-3 Das EVD setzt die Kontingentsmengen pro rata temporis fest:
+6
 
 a.
 
@@ -350,7 +351,20 @@ b.
 für die übrigen Kontingente, falls diese Verordnung nicht auf den 1. Januar
 in Kraft tritt.
 
-Schlussbestimmungen der Änderung vom 18. August 200434
+[AS 1999 75, 2000 389]
+[AS 2000 2989]
+[AS 1989 2258, 1992 1315 Art. 5 Ziff. 2, 1995 2731 4322 4932 Art. 3 Ziff. 9 5215
+Ziff. II 5453, 1996 1673 1974 2683 3058 Anhang Ziff. 3, 1997 209 900 1545 2150,
+1998 106 857 1592 Art. 3 1758 2630 2833, 1999 314 Art. 6 592 687 749 1514
+Art. 3 1720 1770, 2000 1018, 2001 1577 2091 Anhang Ziff. 11]
+Diese am 1. Jan. 2005 in Kraft getretenen Zollkontingente haben heute eine neue Fassung
+(V des EVD vom 18. Nov. 2004 – AS 2004 4971).
+
+Freihandelsverordnung
+
+632.421.0
+
+Schlussbestimmungen der Änderung vom 18. August 200435
 1 Die Kontingentsmengen der Zollkontingente Nr. 119–153 für Zeit vom 1. Mai bis
 
 31. Dezember 2004 sind in Anhang 4 festgelegt.
@@ -361,7 +375,7 @@ Zollkontingente nach Anhang 4 von der Eidgenössischen Zollverwaltung entspreche
 
 für die Zuteilung eines Zollkontingentsanteils vom 1. Mai bis
 31. Dezember 2004 im Rahmen der Zollkontingente 119–124, 126, 129, 132–135
-und 140–142 ist die Zuteilung eines Zollkontingents nach der AEV35 und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.
+und 140–142 ist die Zuteilung eines Zollkontingents nach der AEV36 und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.
 4 Gesuche um Zollrückerstattung für Einfuhren vom 1. Mai bis und mit 31. Dezem-
 
 ber 2004 sind bis spätestens 31. März 2005 schriftlich unter Beilage der Originale
@@ -372,19 +386,19 @@ fristgerecht eingereichte Gesuche wird nicht eingetreten.
 
 auf die an diesem Tag eingegangenen Gesuche verteilt.
 
-34
 35
-
-6
+36
 
 AS 2004 4599
 SR 916.01
 
+7
+
 632.421.0
 
-Freihandelsverordnung
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Anhang 136
+Anhang 137
 (Art. 1)
 Die Texte zu den in der Spalte «Tarif-Nr.» aufgeführten Nummern können dem
 Schweizerischen Generaltarif (publiziert im Internet unter www.zoll.admin.ch) oder
@@ -429,6 +443,8 @@ anwendbar
 4000
 9010
 
+37
+
 für EFTA-Staaten
 Normaltarif minus
 
@@ -452,7 +468,7 @@ Normaltarif minus
 
 10.00
 
-[37]
+[38]
 
 10.00
 10.00
@@ -463,11 +479,9 @@ Normaltarif minus
 10.00
 9.00
 
-[38]
+[39]
 
 ZK 128: frei
-
-36
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 22. Dez. 2004 (AS 2005 569). Bereinigt
 gemäss Anhang Ziff. 3 der V vom 1. März 2006 über die Änderung der Anhänge zum
@@ -475,16 +489,16 @@ Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall der
 Denaturierung von Brotgetreide(AS 2006 867), Ziff. I der V vom 28. Juni 2006
 (AS 2006 2901), Anhang 4 Ziff. II 8 der V vom 28. Juni 2006 (AS 2006 2995) und
 Ziff. II der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4659).
-[37] ex 0106.1900: Pelztiere = frei
-[38] ex 0208.4000: Fleisch von Walen = frei
+[38] ex 0106.1900: Pelztiere = frei
+[39] ex 0208.4000: Fleisch von Walen = frei
 
-7
+8
 
 632.421.0
 
-Tarif-Nr.
+Freihandelsverordnung
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Tarif-Nr.
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -535,12 +549,6 @@ anwendbar
 0702. 0010
 0020
 
-[39]
-[40]
-[41]
-[42]
-[43]
-
 für EFTA-Staaten
 Normaltarif minus
 
@@ -548,79 +556,85 @@ anwendbar
 
 Normaltarif minus
 
-[39]
 [40]
 [41]
-
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-
-frei
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
 [42]
 
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+
+frei
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+[43]
+
+[44]
+[45]
+
+frei
+frei
+
+frei
+frei
+frei
+
+frei
+
+frei
+
+frei
+frei
+ZK 104: frei
+frei
+ZK 104: frei
+frei
+ZK 104: frei
+frei
+frei
+frei
+ZK 105: frei
+ZK 105: frei
+ZK 105: frei
+frei
+frei
+
+frei
+frei
+
+ZK 106: frei
+ZK 106: frei
+
+frei
+frei
+frei
+frei
+frei
+frei
+
+frei
+frei
+frei
+frei
+
+[40]
+[41]
+[42]
 [43]
 [44]
-
-frei
-frei
-
-frei
-frei
-frei
-
-frei
-
-frei
-
-frei
-frei
-ZK 104: frei
-frei
-ZK 104: frei
-frei
-ZK 104: frei
-frei
-frei
-frei
-ZK 105: frei
-ZK 105: frei
-ZK 105: frei
-frei
-frei
-
-frei
-frei
-
-ZK 106: frei
-ZK 106: frei
-
-frei
-frei
-frei
-frei
-frei
-frei
-
-frei
-frei
-frei
-frei
 
 ex 0210.1191: Schinken und Stücke davon, nicht ausgebeint, ZK 101 = frei
 ex 0210.1991: Schinken und Stücke davon, augebeint, ZK 101 = frei
@@ -628,15 +642,15 @@ ex 0210.2010: getrocknet, ZK 102 = frei
 0406.1010/9099: ZK 201 = frei (zur Zeit ohne Bewirtschaftung)
 ex 0407.0010: Vogeleier in der Schale, zum Konsum, frisch, haltbar gemacht oder
 gekocht, ZK 129 = Fr. 47.00
-[44] 0409.0000: Akazienhonig, ZK 130 = Fr. 8.00; anderer, ZK 131 = Fr. 26.00
+[45] 0409.0000: Akazienhonig, ZK 130 = Fr. 8.00; anderer, ZK 131 = Fr. 26.00
 
-8
+9
 
 632.421.0
 
-Freihandelsverordnung
-
 Tarif-Nr.
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -690,10 +704,12 @@ anwendbar
 0810. 1010
 1011
 
-[45]
 [46]
 [47]
 [48]
+[49]
+
+10
 
 für EFTA-Staaten
 Normaltarif minus
@@ -702,8 +718,6 @@ ZK 106: frei
 ZK 106: frei
 
 anwendbar
-
-Normaltarif minus
 
 frei
 frei
@@ -740,9 +754,9 @@ frei
 frei
 frei
 
-[45]
-
 [46]
+
+[47]
 
 frei
 ZK 136: frei
@@ -750,13 +764,13 @@ ZK 137: frei
 ZK 139: frei
 
 frei
-[47]
+[48]
 
 ZK 138: 0.90
 
 frei
 frei
-[48]
+[49]
 
 frei
 frei
@@ -766,26 +780,26 @@ ZK 140: frei
 ZK 112: frei
 ZK 141: frei
 
-frei
-frei
-
-[48]
-
-frei
-frei
-
 ex 0710.8090: essbare Pilze = frei
 ex 0711.2000: schwarze = frei
 ex 0712.9081/9089: Knoblauch, unvermischt = frei
 ex 0802.9090: Pinienkerne = frei
 
-9
+frei
+frei
+
+[49]
+
+frei
+frei
+
+Normaltarif minus
 
 632.421.0
 
-Tarif-Nr.
+Freihandelsverordnung
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Tarif-Nr.
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -835,7 +849,6 @@ anwendbar
 1510. 0091/0099
 1515. 9021
 9028/9029
-[49]
 
 für EFTA-Staaten
 Normaltarif minus
@@ -846,8 +859,8 @@ Normaltarif minus
 
 ZK 142: frei
 frei
-[49]
 [50]
+[51]
 
 ZK 145: frei
 ZK 146: frei
@@ -897,34 +910,36 @@ frei
 54.55
 77.75
 
-[51]
-[51]
-[51]
-
-[51]
+[52]
+[52]
+[52]
 
 [52]
+
+[53]
 
 frei
 
 12.00
 
+[50]
+
 ex 0811.1000: ohne Zusatz von Zucker oder anderen Süssstoffen, en gros,
 zur Weiterverarbeitung, ZK 143 = Fr. 10.00
-[50] ex 0811.2090: ohne Zusatz von Zucker oder anderen Süssstoffen, en gros,
+[51] ex 0811.2090: ohne Zusatz von Zucker oder anderen Süssstoffen, en gros,
 zur Weiterverarbeitung, ZK 144 = Fr. 10.00
-[51] ex 1501.0018/0019, 0028/0029; 1502.0091/0099; 1506.0091/0099: zu technischen
+[52] ex 1501.0018/0019, 0028/0029; 1502.0091/0099; 1506.0091/0099: zu technischen
 Zwecken = frei
-[52] ex 1510.0091/0099: Öl, aus Olivenrückständen mit chemischen Mitteln extrahiert,
+[53] ex 1510.0091/0099: Öl, aus Olivenrückständen mit chemischen Mitteln extrahiert,
 zu technischen Zwecken = frei
 
-10
+11
 
 632.421.0
 
-Freihandelsverordnung
-
 Tarif-Nr.
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -977,10 +992,12 @@ anwendbar
 2000
 3000
 9010
-[53]
 [54]
 [55]
 [56]
+[57]
+
+12
 
 für EFTA-Staaten
 Normaltarif minus
@@ -988,27 +1005,27 @@ Normaltarif minus
 anwendbar
 
 Normaltarif minus
-[53]
-
-[55]
-
-frei
-frei
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-frei
-bT
-bT
-frei
-
 [54]
+
+[56]
+
+frei
+frei
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+frei
+bT
+bT
+frei
+
 [55]
+[56]
 
 frei
 frei
@@ -1025,7 +1042,7 @@ frei
 frei
 frei
 
-[56]
+[57]
 
 frei
 frei
@@ -1076,13 +1093,11 @@ ex 1516.2010: hydriertes Rizinusöl (sog. Opalwachs) = frei
 ex 1603.0000: Extrakte aus Fleisch von Walen, Extrakte und Säfte von Krebstieren,
 Weichtieren oder anderen wirbellosen Wassertieren, Säfte von Fischen = frei
 
-11
-
 632.421.0
 
-Tarif-Nr.
+Freihandelsverordnung
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Tarif-Nr.
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -1127,16 +1142,14 @@ anwendbar
 9100
 9998
 
-[57]
 [58]
-
 [59]
+
 [60]
 [61]
 [62]
 [63]
-
-12
+[64]
 
 für EFTA-Staaten
 Normaltarif minus
@@ -1183,19 +1196,19 @@ frei
 
 bT
 
-[57]
+[58]
 
-[59]
 [60]
-
 [61]
+
 [62]
+[63]
 
 frei
 frei
 bT
 
-[63]
+[64]
 
 frei
 10.00
@@ -1206,9 +1219,9 @@ frei
 
 Normaltarif minus
 
-[57]
-
 [58]
+
+[59]
 
 frei
 bT
@@ -1235,11 +1248,13 @@ ex 2005.9011: Kapern und Artischocken = Fr. 17.50
 ex 2005.9040: Kapern und Artischocken = Fr. 24.50
 ex 2008.1190: geröstete Erdnüsse = frei
 
+13
+
 632.421.0
 
-Freihandelsverordnung
-
 Tarif-Nr.
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -1286,6 +1301,8 @@ anwendbar
 9031
 9032
 9090
+[65]
+[66]
 
 für EFTA-Staaten
 Normaltarif minus
@@ -1296,112 +1313,109 @@ Normaltarif minus
 
 6.00
 
-[64]
-
-frei
-bT
-frei
-bT
-frei
-bT
-frei
-bT
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-frei
-bT
-frei
-bT
-frei
-frei
-frei
-bT
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-frei
-frei
-frei
-frei
-bT
-bT
-bT
-frei
-frei
-bT
-frei
-frei
-frei
-frei
-bT
-bT
-frei
-frei
-frei
-
-bT
-bT
-frei
-frei
-bT
-frei
-frei
-frei
-frei
-bT
-bT
-frei
-frei
-frei
-
-frei
-
-frei
-
 [65]
+
+frei
+bT
+frei
+bT
+frei
+bT
+frei
+bT
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+frei
+bT
+frei
+bT
+frei
+frei
+frei
+bT
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+frei
+frei
+frei
+frei
+bT
+bT
+bT
+frei
+frei
+bT
+frei
+frei
+frei
+frei
+bT
+bT
+frei
+frei
+frei
+
+bT
+bT
+frei
+frei
+bT
+frei
+frei
+frei
+frei
+bT
+bT
+frei
+frei
+frei
+
+frei
+
+frei
 
 [66]
-[67]
 
-[64]
-[65]
+[67]
+[68]
 
 ex 2009.3920: eingedickt = Fr. 14.00
 ex 2104.2000: Waren dieser Nummer, ausgenommen solche, die Fleisch oder Schlachtnebenprodukte enthalten = frei
-[66] ex 2202.9031: Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser
+[67] ex 2202.9031: Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser
 verdünnt, mit einem Saftanteil von 60 % oder weniger, sowie Saft von schwarzen
 Johannisbeeren (Cassis), mit Wasser verdünnt, mit einem Saftanteil von 35 % oder
 weniger = Fr. 4.00
-[67] ex 2202.9032: Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser
+[68] ex 2202.9032: Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser
 verdünnt, mit einem Saftanteil von 60 % oder weniger, sowie Saft von schwarzen
 Johannisbeeren (Cassis), mit Wasser verdünnt, mit einem Saftanteil von 35 % oder
 weniger = Fr. 7.00
 
-13
+14
 
 632.421.0
 
-Tarif-Nr.
+Freihandelsverordnung
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Tarif-Nr.
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -1445,15 +1459,13 @@ anwendbar
 3407. 0000
 3501. 1010/1090
 9011
-[68]
 [69]
-
 [70]
-[71]
 
+[71]
 [72]
 
-14
+[73]
 
 für EFTA-Staaten
 Normaltarif minus
@@ -1473,13 +1485,13 @@ frei
 frei
 frei
 
-[68]
 [69]
-[68]
 [70]
-
+[69]
 [71]
+
 [72]
+[73]
 
 frei
 frei
@@ -1546,11 +1558,13 @@ Abkommens)
 1.02.2006 – 31.01.2007 = 23.30;
 1.02.2007 = frei
 
+15
+
 632.421.0
 
-Freihandelsverordnung
-
 Tarif-Nr.
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -1595,6 +1609,8 @@ anwendbar
 5302. 1000/9000
 5303. 1000/
 9706. 0000
+
+16
 
 für EFTA-Staaten
 Normaltarif minus
@@ -1677,13 +1693,11 @@ Normaltarif minus
 0.50
 0.50
 
-15
-
 632.421.0
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Freihandelsverordnung
 
-Anhang 273
+Anhang 274
 (Art. 2)
 Nummer
 Tarifnummer
@@ -1697,9 +1711,7 @@ des Zollkontingents
 
 105
 
-73
-
-16
+74
 
 2309.1021/
 1029
@@ -1781,9 +1793,11 @@ durch Ziff. II Abs. 2 der V vom 22. Dez. 2004 (AS 2005 569), Anhang 4 Ziff. II 8
 vom 28. Juni 2006 (AS 2006 2995) und Ziff. II der V vom 8. Nov. 2006, in Kraft seit
 1. Jan. 2007 (AS 2006 4659).
 
+17
+
 632.421.0
 
-Freihandelsverordnung
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Nummer
 Tarifnummer
@@ -1809,6 +1823,8 @@ des Zollkontingents
 124
 125
 126
+
+18
 
 Bezeichnung der Ware
 
@@ -1903,11 +1919,9 @@ des Zollkontingents
 20 t netto
 100 t netto
 
-17
-
 632.421.0
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Freihandelsverordnung
 
 Nummer
 Tarifnummer
@@ -2027,8 +2041,6 @@ gekocht oder in Wasser oder Dampf gekocht,
 gefroren, ohne Zusatz von Zucker oder anderen
 Süssstoffen, en gros, zur Weiterverarbeitung
 
-18
-
 Umfang
 des Zollkontingents
 
@@ -2053,9 +2065,11 @@ des Zollkontingents
 
 1 000 t netto
 
+19
+
 632.421.0
 
-Freihandelsverordnung
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Nummer
 Tarifnummer
@@ -2072,6 +2086,8 @@ des Zollkontingents
 201
 [1]
 [2]
+
+20
 
 0811.9010
 
@@ -2119,11 +2135,9 @@ Porto in Portugal im Sinne der Verordnung (EWG) Nr. 823/87.
 Beschreibung: Unter Retsina versteht man Tafelwein im Sinne der gemeinschaftlichen
 Rechtsvorschriften (Art. 17 und Anh. I der Verordnung [EWG] Nr. 822/87).
 
-19
-
 632.421.0
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Freihandelsverordnung
 
 Anhang 3
 (Art. 7)
@@ -2151,8 +2165,6 @@ brutto
 36
 *
 
-20
-
 frei
 frei
 frei
@@ -2161,7 +2173,6 @@ frei
 frei
 frei
 frei
-SR 632.10 Anhang
 
 frei
 frei
@@ -2206,11 +2217,15 @@ frei
 frei
 frei
 
+SR 632.10 Anhang
+
+21
+
 632.421.0
 
-Freihandelsverordnung
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Anhang 474
+Anhang 475
 Nummer
 Tarifnummer
 des Zollkontingents
@@ -2323,7 +2338,9 @@ ex 0409.0000 Natürlicher Honig, ausser Akazienhonig
 
 0711.9000
 
-74
+75
+
+22
 
 Einmachgurken mit einer Länge von mehr als
 6 cm, jedoch nicht mehr als 12 cm, frisch oder
@@ -2356,11 +2373,9 @@ Genuss nicht geeignet
 Eingefügt durch Ziff. II Abs. 2 der V vom 18. Aug. 2004, in Kraft vom 1. Mai 2004 bis
 31. Dez. 2004 (AS 2004 4599). Siehe auch die SchlB dieser Änd. hiervor.
 
-21
-
 632.421.0
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Freihandelsverordnung
 
 Nummer
 Tarifnummer
@@ -2461,8 +2476,6 @@ Mais, zu Futterzwecken
 147
 148
 
-22
-
 Pilze der Gattung Agaricus, in anderer Weise als
 mit Essig zubereitet oder haltbargemacht
 Ethylalkohol, nicht denaturiert, mit einem
@@ -2494,3 +2507,11 @@ des Zollkontingents
 3 333 t netto
 1 333 t netto
 333 t netto
+
+23
+
+632.421.0
+
+24
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
