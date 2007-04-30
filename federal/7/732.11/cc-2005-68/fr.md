@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu)"
 short: "OENu"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20050201-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’énergie nucléaire
 732.11
 
 (OENu)
-du 10 décembre 2004 (Etat le 1er février 2005)
+du 10 décembre 2004 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 101 al. 1 de la loi du 21 mars 2003 sur l’énergie nucléaire (LENu)1,
@@ -75,8 +75,7 @@ b.
 
 les matières brutes ne servant pas à la production d’énergie par fission du
 noyau, en particulier celles qui sont utilisées pour des analyses ou pour des
-mesurages, pour des écrans protecteurs ou pour la fabrication de produits
-industriels, ainsi que ces produits eux-mêmes;
+mesurages, pour des écrans protecteurs ou pour la fabrication de produits industriels, ainsi que ces produits eux-mêmes;
 
 c.
 
@@ -86,9 +85,9 @@ Art. 2
 
 Installations nucléaires
 
-1 Ne sont pas réputées installations nucléaires les installations dans lesquelles on ex-
+1 Ne sont pas réputées installations nucléaires les installations dans lesquelles on
 
-trait, produit, utilise, transforme ou entrepose les matières nucléaires suivantes:
+extrait, produit, utilise, transforme ou entrepose les matières nucléaires suivantes:
 a.
 
 les substances dont la teneur en uranium naturel, en uranium appauvri ou en
@@ -121,7 +120,9 @@ Art. 5
 
 Plan sectoriel des dépôts en couches géologiques profondes
 
-La Confédération fixe, dans un plan sectoriel contraignant pour les autorités, les objectifs et les conditions du stockage des déchets radioactifs dans des dépôts en couches géologiques profondes.
+La Confédération fixe, dans un plan sectoriel contraignant pour les autorités, les
+objectifs et les conditions du stockage des déchets radioactifs dans des dépôts en
+couches géologiques profondes.
 Art. 6
 1 La
 
@@ -190,8 +191,10 @@ les défaillances ayant leur origine tant à l’intérieur qu’à l’extérie
 culier la défaillance de réactivité, la perte de liquide de refroidissement, la perte du
 puits de chaleur, l’incendie, l’inondation, les effets mécaniques de la défaillance
 d’un composant, la détérioration d’une gaine lors de la manipulation d’un élément
-combustible, la panne d’un système d’exploitation, la réaction inopportune d’un système de sécurité ou son fonctionnement incorrect ainsi que les erreurs commises par
-le personnel.
+combustible, la panne d’un système d’exploitation, la réaction inopportune d’un
+système de sécurité ou son fonctionnement incorrect ainsi que les erreurs commises
+par le personnel.
+3 Sont réputées défaillances ayant leur origine à l’extérieur de l’installation en particulier les défaillances causées par un tremblement de terre, par une inondation, par
 
 3
 
@@ -199,7 +202,6 @@ le personnel.
 
 Energie
 
-3 Sont réputées défaillances ayant leur origine à l’extérieur de l’installation en particulier les défaillances causées par un tremblement de terre, par une inondation, par
 la chute accidentelle d’un aéronef civil ou militaire sur l’installation, par une rafale
 de vent, par la foudre, par une onde de choc, par l’incendie, par la perte de
 l’alimentation externe en électricité et par l’entrave ou une coupure de l’alimentation
@@ -239,11 +241,11 @@ Principes régissant la conception d’une centrale nucléaire
 
 1 Les principes ci-après, en particulier, s’appliquent aux centrales nucléaires:
 
-a.
-
 2
 
 4
+
+a.
 
 les fonctions de sécurité doivent réagir même s’il se produit une erreur isolée
 quelconque, indépendamment de l’événement déclencheur, et même si un
@@ -252,19 +254,19 @@ erreur isolée la défaillance fortuite d’un composant qui l’empêche d’ex
 sa fonction de sécurité; les erreurs découlant de cette défaillance fortuite sont
 considérées comme faisant partie de l’erreur isolée;
 
+b.
+
+les fonctions de sécurité doivent autant que possible répondre aux principes
+de la redondance et de la diversité; la redondance est la présence d’un plus
+grand nombre d’équipements fonctionnels qu’il n’en faut pour exercer la
+
 RS 814.501
 
 O sur l’énergie nucléaire
 
 732.11
 
-b.
-
-les fonctions de sécurité doivent autant que possible répondre aux principes
-de la redondance et de la diversité; la redondance est la présence d’un plus
-grand nombre d’équipements fonctionnels qu’il n’en faut pour exercer la
 fonction de sécurité prévue; la diversité est le recours à des principes physiques ou techniques différents;
-
 c.
 
 les circuits redondants destinés à remplir une fonction de sécurité doivent
@@ -334,14 +336,15 @@ b.
 
 des conditions hydrogéologiques favorables;
 
+c.
+
+une stabilité géologique à long terme.
+
 5
 
 732.11
-c.
 
 Energie
-
-une stabilité géologique à long terme.
 
 2 Un dépôt en couches géologiques profondes doit être conçu de manière:
 
@@ -370,9 +373,10 @@ Art. 12
 
 Principes régissant la conception des autres installations nucléaires
 
-1 L’art. 10 al. 1 est applicable par analogie au dimensionnement des installations nu-
+1 L’art. 10 al. 1 est applicable par analogie au dimensionnement des installations
 
-cléaires autres que les centrales nucléaires et les dépôts en couches géologiques profondes.
+nucléaires autres que les centrales nucléaires et les dépôts en couches géologiques
+profondes.
 2 De plus, un entrepôt pour déchets radioactifs doit être conçu de manière:
 
 a.
@@ -403,7 +407,7 @@ les autorisations de manipuler des matières nucléaires;
 b.
 
 l’approbation de la convention réglant la reprise de déchets radioactifs ou
-d’éléments combustibles usés, visés à l’art. 9 let. d LENu.
+d’éléments combustibles usés, visés à l’art. 9, let. d, LENu.
 
 Art. 14
 
@@ -518,14 +522,27 @@ Energie
 
 par lui et visées à l’al. 1 que si les conditions réelles ou juridiques ont changé depuis
 l’enquête préalable ou que si des faits nouveaux sont apparus.
-Art. 17
+Art. 173
 
-Représentations diplomatiques ou consulaires, organisations
-internationales, entrepôts douaniers et enclaves douanières
+Représentations diplomatiques ou consulaires,
+organisations internationales, entrepôts douaniers,
+dépôts francs sous douane et enclaves douanières
 
-Les livraisons en provenance ou à destination de représentations diplomatiques ou
-consulaires, d’organisations internationales et d’entrepôts douaniers ou d’enclaves
-douanières sont assimilées aux importations ou aux exportations.
+Sont assimilées aux importations ou aux exportations les livraisons en provenance
+ou à destination:
+a.
+
+de représentations diplomatiques ou consulaires;
+
+b.
+
+d’organisations internationales;
+
+c.
+
+d’entrepôts douaniers ouverts, d’entrepôts de marchandises de grande
+consommation, de dépôts francs sous douane ou d’enclaves douanières.
+
 Art. 18
 
 Durée de la validité de l’autorisation
@@ -538,7 +555,8 @@ Demande d’exporter ayant une portée fondamentale
 
 1 Si une demande d’exporter est d’une portée fondamentale, notamment politique,
 
-l’office en décide, après avoir obtenu l’accord des services compétents du Département fédéral des affaires étrangères, du Département fédéral de l’économie, du Département fédéral de la défense, de la protection de la population et des sports, et
+l’office en décide, après avoir obtenu l’accord des services compétents du Département fédéral des affaires étrangères, du Département fédéral de l’économie, du
+Département fédéral de la défense, de la protection de la population et des sports, et
 après avoir consulté le Département fédéral de justice et police.
 2 Faute d’unanimité, le Conseil fédéral décide sur proposition du département.
 
@@ -556,6 +574,11 @@ Devoir de notification
 1 Le détenteur d’une autorisation doit annoncer à la DSN notamment les événements
 
 et les constats suivants, qui concernent la sécurité du transport de matières nucléaires:
+
+3
+
+8
+
 a.
 
 le dépassement des valeurs-limites des doses, de la radioactivité ou de la
@@ -565,7 +588,14 @@ b.
 
 les défauts techniques des conteneurs de transport soumis à agrément;
 
+Nouvelle teneur selon le ch. 31 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+
+O sur l’énergie nucléaire
+
 c.
+
+732.11
 
 les autres événements et constats portant atteinte à la sécurité ou pouvant y
 porter atteinte.
@@ -573,9 +603,6 @@ porter atteinte.
 2 Il doit annoncer sans retard à l’office les événements et les constats suivants, qui
 
 concernent la sûreté:
-
-8
-
 a.
 
 les actes de sabotage et les tentatives de sabotage;
@@ -583,10 +610,6 @@ les actes de sabotage et les tentatives de sabotage;
 b.
 
 les menaces d’attentat à la bombe;
-
-O sur l’énergie nucléaire
-
-732.11
 
 c.
 
@@ -623,7 +646,7 @@ fréquence des défaillances qui sont visées l’art. 8 al. 2 et 3 dont il rés
 plus de 1 mSv pour les personnes non exposées aux radiations dans l’exercice de
 leur profession, ne dépasse pas 10–6 par année; de plus, dans un entrepôt ou dans un
 dépôt en couches géologiques profondes, la somme des activités des nucléides à
-stocker ne doit pas dépasser 1013LE au sens de l’annexe 3, colonne 9, OraP3.
+stocker ne doit pas dépasser 1013LE au sens de l’annexe 3, colonne 9, ORaP 4.
 2 La DSN est chargée de régler dans des directives la méthode et les standards de
 
 l’analyse de défaillances requise par l’al. 1.
@@ -632,10 +655,9 @@ Art. 23
 Demande d’autorisation générale
 
 Quiconque requiert une autorisation générale doit fournir les pièces suivantes:
-
-3
-
 a.
+
+4
 
 les rapports de sécurité et de sûreté, présentant:
 1. les caractéristiques du site,
@@ -644,6 +666,13 @@ les rapports de sécurité et de sûreté, présentant:
 4. les données personnelles et organisationnelles importantes,
 5. en outre, pour un dépôt en couches géologiques profondes, la sécurité à
 long terme;
+RS 814.501
+
+9
+
+732.11
+
+Energie
 
 b.
 
@@ -660,14 +689,6 @@ le concept de désaffectation ou de phase d’observation de fermeture;
 e.
 
 le justificatif de l’évacuation des déchets radioactifs produits par l’installation.
-
-RS 814.501
-
-9
-
-732.11
-
-Energie
 
 Section 2
 
@@ -738,20 +759,20 @@ de sa collaboration avec les entreprises mandataires et avec les autorités qui 
 2 Le programme de gestion de la qualité doit correspondre à l’état de la technique de
 
 la sécurité nucléaire et de la sûreté.
+
+10
+
+O sur l’énergie nucléaire
+
+732.11
+
 3 Le requérant doit faire vérifier périodiquement par des services externes que le
 
 programme de gestion de la qualité est conforme aux standards industriels du moment et l’adapter si besoin est.
 4 Les autorités de surveillance sont chargées de régler dans des directives le détail
 
 des exigences auxquelles doit répondre le programme de gestion de la qualité.
-
-10
-
-O sur l’énergie nucléaire
-
 Art. 26
-
-732.11
 
 Permis d’exécution
 
@@ -795,6 +816,12 @@ au terme du délai de surveillance.
 
 ces auxquelles doivent satisfaire le dossier de la construction et sa conservation.
 
+11
+
+732.11
+
+Energie
+
 Section 3
 
 Autorisation d’exploiter
@@ -814,12 +841,6 @@ b.
 
 les documents exigés pour l’autorisation d’exploiter, conformément à
 l’annexe 4;
-
-11
-
-732.11
-
-Energie
 
 c.
 
@@ -900,6 +921,8 @@ d.
 
 la radioprotection et les déchets radioactifs;
 
+O sur l’énergie nucléaire
+
 e.
 
 la chimie des eaux et l’utilisation des adjuvants chimiques;
@@ -927,8 +950,6 @@ la formation et le perfectionnement du personnel;
 k.
 
 le renforcement d’une attitude propice à la sécurité.
-
-O sur l’énergie nucléaire
 
 732.11
 
@@ -987,8 +1008,12 @@ l’entretien;
 b.
 
 les examens non destructifs récurrents;
+13
 
+732.11
 c.
+
+Energie
 
 les essais de fonctionnement récurrents.
 
@@ -1001,13 +1026,7 @@ cédés agrées et le matériel approprié.
 4 Le détenteur de l’autorisation doit consigner les résultats de la maintenance et les
 
 évaluer régulièrement. Au besoin, il doit compléter les programmes.
-
-13
-
-732.11
 Art. 33
-
-Energie
 
 Appréciations systématiques de la sécurité et de la sûreté
 
@@ -1021,8 +1040,7 @@ spécifique à la centrale;
 
 b.
 
-des retours d’expérience, concernant les équipements électriques et mécaniques, les éléments combustibles, les constructions qui comptent pour la
-sécurité, et la chimie des eaux;
+des retours d’expérience, concernant les équipements électriques et mécaniques, les éléments combustibles, les constructions qui comptent pour la sécurité, et la chimie des eaux;
 
 c.
 
@@ -1064,6 +1082,8 @@ réexamen approfondi de la sécurité (réexamen périodique de la sécurité, R
 les dix ans.
 2 A cet effet, il doit exposer et évaluer:
 
+14
+
 a.
 
 le plan de sécurité;
@@ -1080,6 +1100,8 @@ d.
 
 l’analyse probabiliste de la sécurité;
 
+O sur l’énergie nucléaire
+
 e.
 
 l’évaluation globale du niveau de la sécurité;
@@ -1088,16 +1110,12 @@ f.
 
 l’organisation et le personnel.
 
+732.11
+
 3 La DSN est chargée de régler dans des directives le détail des exigences auxquelles
 doit répondre le RPS.
 
-14
-
-O sur l’énergie nucléaire
-
 Art. 35
-
-732.11
 
 Surveillance du vieillissement
 
@@ -1158,7 +1176,13 @@ ports évaluant l’état et de l’exploitation de l’installation, conformém
 2 Les autorités de surveillance sont chargées de régler dans des directives le genre, la
 
 teneur, la présentation et le nombre des rapports à remettre.
+
+15
+
+732.11
 Art. 38
+
+Energie
 
 Devoir de notification dans le domaine de la sécurité
 
@@ -1172,11 +1196,6 @@ l’arrêt programmé du réacteur;
 b.
 
 le redémarrage du réacteur après un arrêt pour cause de défaillance;
-15
-
-732.11
-
-Energie
 
 c.
 
@@ -1227,10 +1246,9 @@ les constats susceptibles de compromettre la sécurité mais n’ayant pas provo
 4 Il doit communiquer à la DSN les rapports requis par l’annexe 6 sur tout événe-
 
 ment ou constat.
-5 La DSN est chargée de régler dans des directives la démarche à suivre par le dé-
+5 La DSN est chargée de régler dans des directives la démarche à suivre par le déten-
 
-tenteur pour procéder aux notifications visées aux al. 1 et 2, et pour classifier les
-événements et les constats visés à l’al. 3.
+teur pour procéder aux notifications visées aux al. 1 et 2, et pour classifier les événements et les constats visés à l’al. 3.
 Art. 39
 
 Devoir de notification dans le domaine de la sûreté
@@ -1262,6 +1280,10 @@ b.
 
 les actes de sabotage et les tentatives de sabotage;
 
+O sur l’énergie nucléaire
+
+732.11
+
 c.
 
 les menaces d’attentat à la bombe;
@@ -1274,10 +1296,6 @@ e.
 
 les défaillances du fonctionnement, les dommages et les pannes des équipements et des systèmes de sûreté qui se prolongent au delà d’une durée de
 24 heures;
-
-O sur l’énergie nucléaire
-
-732.11
 
 f.
 
@@ -1296,10 +1314,11 @@ Art. 40
 
 Modifications nécessitant un permis d’exécution
 
-1 Sont généralement considérées comme des modifications ne s’écartant pas de ma-
+1 Sont
 
-nière significative d’une autorisation mais nécessitant un permis d’exécution au sens
-de l’art. 65, al. 3, LENu, en particulier:
+généralement considérées comme des modifications ne s’écartant pas de
+manière significative d’une autorisation mais nécessitant un permis d’exécution au
+sens de l’art. 65, al. 3, LENu, en particulier:
 a.
 
 les modifications apportées aux bâtiments classés importants pour la sécurité
@@ -1329,20 +1348,19 @@ la modification de la teneur des documents suivants:
 4 la spécification technique,
 5. les prescriptions et les directives dans le domaine de la sûreté.
 
-2 Pour obtenir un permis d’exécution des modifications visées à l’al. 1 let. a et b, le
+2 Pour obtenir un permis d’exécution des modifications visées à l’al. 1, let. a et b, le
 
 requérant doit présenter les pièces nécessaires à l’évaluation de la requête, conformément à l’annexe 4.
-3 Pour obtenir un permis d’exécution des modifications visées l’al. 1, let. c, le requé-
-
-rant doit présenter les pièces nécessaires à l’évaluation de la requête et justifier la
-modification demandée.
-
 17
 
 732.11
 
 Energie
 
+3 Pour obtenir un permis d’exécution des modifications visées l’al. 1, let. c, le requé-
+
+rant doit présenter les pièces nécessaires à l’évaluation de la requête et justifier la
+modification demandée.
 4 S’il demande une modification des spécifications techniques, le requérant doit en
 
 outre exposer la méthode et les critères techniques auxquels il s’est référé pour évaluer les effets que cette modification aura sur la sécurité de l’installation.
@@ -1356,7 +1374,8 @@ Documents
 1 Le
 
 détenteur de l’autorisation doit tenir à jour, pendant toute la durée de
-l’exploitation de l’installation nucléaire et jusqu’à l’issue de la désaffectation ou jusqu’à la fermeture, les documents techniques et organisationnels correspondants,
+l’exploitation de l’installation nucléaire et jusqu’à l’issue de la désaffectation ou
+jusqu’à la fermeture, les documents techniques et organisationnels correspondants,
 conformément à l’annexe 3, et il doit les adapter continuellement à l’état de
 l’installation.
 
@@ -1364,9 +1383,9 @@ l’installation.
 
 visés à l’annexe 3 et des justificatifs des tests de fonctionnement et des travaux de
 maintenance.
-3 Il doit conserver les documents en lieu sûr jusqu’à l’issue de la désaffectation, jus-
+3 Il doit conserver les documents en lieu sûr jusqu’à l’issue de la désaffectation,
 
-qu’à la fermeture ou jusqu’au terme de la période de surveillance.
+jusqu’à la fermeture ou jusqu’au terme de la période de surveillance.
 4 Une fois la désaffectation achevée, il doit remettre les documents aux autorités de
 
 surveillance; après la fermeture ou au terme de la période de surveillance, il doit les
@@ -1398,26 +1417,24 @@ c.
 si une évolution importante de la technique l’exige.
 
 Art. 43
+1 Le
 
 Arrêt d’une centrale nucléaire
-
-1 Le
 
 détenteur d’une autorisation d’exploiter une centrale nucléaire doit arrêter
 l’installation lorsque l’un des critères d’arrêt fixés dans la spécification technique ou
 dans le règlement de la centrale est rempli.
 
-2 Il n’est autorisé à la faire remarcher à une puissance du réacteur supérieure à 5 %
-
-qu’après avoir pris les mesures nécessaires.
-
 18
 
 O sur l’énergie nucléaire
 
-Art. 44
-
 732.11
+
+2 Il n’est autorisé à la faire remarcher à une puissance du réacteur supérieure à 5 %
+
+qu’après avoir pris les mesures nécessaires.
+Art. 44
 
 Critères de la mise hors service provisoire et du rééquipement
 d’un réacteur nucléaire
@@ -1459,8 +1476,7 @@ raisons de la solution choisie;
 b.
 
 la présentation des étapes successives des travaux et des moyens nécessaires à cet effet, notamment la saisie de l’état radiologique de l’installation, le
-démontage, le découpage et la décontamination des équipements, la
-décontamination et la démolition des bâtiments;
+démontage, le découpage et la décontamination des équipements, la décontamination et la démolition des bâtiments;
 
 c.
 
@@ -1478,9 +1494,14 @@ les mesures de sûreté;
 
 f.
 
-des considérations sur les défaillances, notamment la détermination des
-défaillances possibles au cours de la désaffectation, l’évaluation de la fréquence et des conséquences radiologiques de ces défaillances ainsi que les
+des considérations sur les défaillances, notamment la détermination des défaillances possibles au cours de la désaffectation, l’évaluation de la fréquence et des conséquences radiologiques de ces défaillances ainsi que les
 contre-mesures et les éventuelles mesures de protection d’urgence qu’il faudra prendre;
+
+19
+
+732.11
+
+Energie
 
 g.
 
@@ -1488,12 +1509,6 @@ le justificatif de l’engagement de personnel en nombre suffisant et disposant
 des qualifications professionnelles requises pour accomplir et surveiller les
 travaux de désaffectation, ainsi que le justificatif de l’organisation idoine,
 avec une claire attribution des compétences;
-
-19
-
-732.11
-
-Energie
 
 h.
 
@@ -1538,7 +1553,8 @@ Art. 47
 
 Permis d’exécution
 
-La décision visée à l’art. 46 règle l’obligation d’obtenir un permis d’exécution notamment pour chacune des activités suivantes:
+La décision visée à l’art. 46 règle l’obligation d’obtenir un permis d’exécution
+notamment pour chacune des activités suivantes:
 a.
 
 le procédé utilisé pour le mesurage de libération des matières;
@@ -1572,15 +1588,18 @@ Rapports sur la désaffectation
 Quiconque est chargé de désaffecter une installation nucléaire doit présenter aux
 autorités de surveillance un rapport annuel sur l’état d’avancement des travaux et un
 rapport final.
-Art. 49
-
-Devoir de notification
-
-Les art. 38 et 39 sont applicables par analogie à la notification en cas de désaffectation.
 
 20
 
 O sur l’énergie nucléaire
+
+Art. 49
+
+732.11
+
+Devoir de notification
+
+Les art. 38 et 39 sont applicables par analogie à la notification en cas de désaffectation.
 
 Chapitre 5
 Section 1
@@ -1591,8 +1610,6 @@ Généralités
 Art. 50
 
 Minimisation des quantités de déchets radioactifs
-
-732.11
 
 Une installation nucléaire doit être conçue, construite et exploitée de manière que
 son exploitation et sa désaffectation produisent le moins possible de déchets radioactifs, en termes de volume et de radioactivité. A cet effet, on devra en particulier:
@@ -1654,15 +1671,15 @@ d.
 
 le plan de réalisation de ces dépôts;
 
-e.
-
-la durée de l’entreposage en entrepôts centralisés ou décentralisés et la capacité que ces entrepôts doivent avoir;
-
 21
 
 732.11
 
 Energie
+
+e.
+
+la durée de l’entreposage en entrepôts centralisés ou décentralisés et la capacité que ces entrepôts doivent avoir;
 
 f.
 
@@ -1679,9 +1696,9 @@ le concept d’information.
 2 Les responsables de l’évacuation des déchets doivent adapter leur programme de
 
 gestion des déchets tous les cinq ans.
-3 La DSN et l’office sont compétents pour vérifier le programme de gestion des dé-
+3 La DSN et l’office sont compétents pour vérifier le programme de gestion des
 
-chets et surveiller son application.
+déchets et surveiller son application.
 
 Section 2
 
@@ -1695,9 +1712,9 @@ Libération de matières
 
 contrôlée d’une installation nucléaire doit effectuer un mesurage de leur libération
 par une méthode de qualité certifiée et consigner l’opération.
-2 Si la libération concerne des matières d’un poids supérieur à 1 tonne ou d’un vo-
+2 Si la libération concerne des matières d’un poids supérieur à 1 tonne ou d’un
 
-lume supérieur à 1 m3, la DSN doit en être informée au moins 10 jours avant le
+volume supérieur à 1 m3, la DSN doit en être informée au moins 10 jours avant le
 transport de ces matières hors de l’installation nucléaire; les documents appropriés
 devront lui être remis en même temps.
 3 La DSN est chargée de régler dans des directives les exigences détaillées auxquel-
@@ -1720,17 +1737,16 @@ au stockage final.
 décrit la fabrication, la composition et les propriétés. La documentation doit être
 conservée et transmise à l’entreprise qui accomplira les phases ultérieures de
 l’évacuation.
-4 Une demande d’approbation d’un colis ou d’un type de colis doit être adressée à la
-
-DSN avant toute fabrication d’un colis de déchets conditionnés. La DSN délivre
-l’approbation.
-
 22
 
 O sur l’énergie nucléaire
 
 732.11
 
+4 Une demande d’approbation d’un colis ou d’un type de colis doit être adressée à la
+
+DSN avant toute fabrication d’un colis de déchets conditionnés. La DSN délivre
+l’approbation.
 5 A la demande seront joints tous les documents qui sont requis pour l’appréciation
 
 et, qui fourniront notamment des indications sur:
@@ -1883,7 +1899,7 @@ Art. 61
 
 Exceptions
 
-1 Une autorisation n’est pas nécessaire pour les investigation géologiques suivantes:
+1 Une autorisation n’est pas nécessaire pour les investigations géologiques suivantes:
 
 a.
 
@@ -1895,8 +1911,7 @@ les levés géologiques en surface et dans des structures souterraines existante
 
 c.
 
-le prélèvement d’échantillons d’eaux souterraines et d’eau de source, le
-mesurage de sources, les levés piézométriques peu profonds et les essais de
+le prélèvement d’échantillons d’eaux souterraines et d’eau de source, le mesurage de sources, les levés piézométriques peu profonds et les essais de
 marquage;
 
 d.
@@ -1957,7 +1972,8 @@ Art. 64
 
 Eléments d’un dépôt en couches géologiques profondes
 
-Un dépôt en couches géologiques profondes se compose du dépôt principal où seront stockés les déchets radioactifs, d’un dépôt pilote et de zones expérimentales.
+Un dépôt en couches géologiques profondes se compose du dépôt principal où
+seront stockés les déchets radioactifs, d’un dépôt pilote et de zones expérimentales.
 Art. 65
 
 Zones expérimentales
@@ -2023,19 +2039,18 @@ comblement doivent être les mêmes que ceux du dépôt principal;
 
 d.
 
-le dépôt pilote doit contenir une quantité réduite mais représentative de
-déchets.
+le dépôt pilote doit contenir une quantité réduite mais représentative de déchets.
 
 Art. 67
 
 Comblement
 
-1 Le propriétaire d’un dépôt en couches géologiques profondes doit combler les ca-
+1 Le propriétaire d’un dépôt en couches géologiques profondes doit combler les
 
-vernes et les galeries du dépôt après y avoir emmagasiné les colis de déchets.
-2 Il doit les combler de sorte à assurer la sécurité à long terme et à permettre de ré-
+cavernes et les galeries du dépôt après y avoir emmagasiné les colis de déchets.
+2 Il doit les combler de sorte à assurer la sécurité à long terme et à permettre de
 
-cupérer les déchets sans grands efforts.
+récupérer les déchets sans grands efforts.
 Art. 68
 
 Phase d’observation
@@ -2307,19 +2322,19 @@ Sont abrogées:
 1.
 
 l’ordonnance du 11 juillet 1979 réglant la procédure s’appliquant à l’autorisation générale d’installations atomiques au bénéfice d’une autorisation de
-site4;
+site5;
 
 2.
 
-l’ordonnance du 27 novembre 1989 sur les mesures préparatoires5;
+l’ordonnance du 27 novembre 1989 sur les mesures préparatoires6;
 
 3.
 
-l’ordonnance atomique du 18 janvier 19846;
+l’ordonnance atomique du 18 janvier 19847;
 
 4.
 
-l’ordonnance du 14 mars 1983 sur la surveillance des installations nucléaires7.
+l’ordonnance du 14 mars 1983 sur la surveillance des installations nucléaires8.
 
 Art. 81
 
@@ -2339,17 +2354,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2005.
 
-4
 5
 6
 7
+8
 
 30
 
 [RO 1979 972]
 [RO 1989 2476]
-[RO 1984 209, 1987 546 1484, 1991 1450, 1993 901 annexe ch. 10, 1994 140, 1995
-4959, 1996 2243 ch. I 65, 1997 2128, 2002 349 art. 29]
+[RO 1984 209, 1987 546 1484, 1991 1450, 1993 901 annexe ch. 10, 1994 140,
+1995 4959, 1996 2243 ch. I 65, 1997 2128, 2002 349 art. 29]
 [RO 1983 283]
 
 O sur l’énergie nucléaire
@@ -2361,7 +2376,7 @@ Annexe 1
 Définitions
 Dans la présente ordonnance, on entend par:
 
-8
+9
 
 a.
 
@@ -2377,7 +2392,7 @@ c.
 
 Mesurage de libération: preuve selon laquelle, la radioactivité des matières
 ayant été mesurée, ces matières ne tombent plus dans le champ d’application
-de l’ORaP8;
+de l’ORaP9;
 
 d.
 
@@ -2386,8 +2401,7 @@ d’équipements et de systèmes;
 
 e.
 
-Refroidissement du cœur: évacuation de l’énergie calorifique du cœur du
-réacteur par les systèmes de refroidissement, afin que pour tous les composants du cœur, la température de conception ne soit pas dépassée;
+Refroidissement du cœur: évacuation de l’énergie calorifique du cœur du réacteur par les systèmes de refroidissement, afin que pour tous les composants du cœur, la température de conception ne soit pas dépassée;
 
 f.
 
@@ -2619,17 +2633,21 @@ est en outre limité à des personnes de confiance, dont la crédibilité a ét�
 qui est surveillé par des gardes qui seront en contact étroit avec les forces
 d’intervention qu’ils pourront alerter immédiatement en cas d’urgence. Les mesures
 isolées prises dans ce contexte auront pour but de déceler et d’empêcher les attentats, d’empêcher l’accès à des personnes non autorisées ou l’enlèvement non autorisé de matières.
-Leur transport sera opéré selon des règles de prudence particulières du type des règles fixées pour le transport des matières de catégories II et III, en outre sous observation permanente de la part du personnel d’accompagnement et dans des conditions
-assurant un contact étroit avec les forces d’intervention correspondantes.
+Leur transport sera opéré selon des règles de prudence particulières du type des
+règles fixées pour le transport des matières de catégories II et III, en outre sous
+observation permanente de la part du personnel d’accompagnement et dans des
+conditions assurant un contact étroit avec les forces d’intervention correspondantes.
 Catégorie II
 Leur utilisation et leur stockage seront opérés dans un secteur bien protégé, dont
 l’accès est surveillé, c’est-à-dire un secteur placé sous l’observation permanente de
 gardes ou équipé de dispositifs électroniques de surveillance, entouré d’une enceinte
 matérielle ayant un nombre limité d’entrées suffisamment contrôlées, ou avec une
 protection physique de même niveau.
-Leur transport sera opéré en prenant des précautions spéciales comprenant des arrangements préalables entre l’expéditeur, le destinataire et le transporteur, et un accord préalable entre les organismes soumis à la juridiction et à la réglementation des
-Etats fournisseur et destinataire, dans le cas d’un transport international, accord qui
-précisera l’heure, le lieu et les règles du transfert de la responsabilité.
+Leur transport sera opéré en prenant des précautions spéciales comprenant des
+arrangements préalables entre l’expéditeur, le destinataire et le transporteur, et un
+accord préalable entre les organismes soumis à la juridiction et à la réglementation
+des Etats fournisseur et destinataire, dans le cas d’un transport international, accord
+qui précisera l’heure, le lieu et les règles du transfert de la responsabilité.
 
 34
 
@@ -2639,9 +2657,11 @@ O sur l’énergie nucléaire
 
 Catégorie III
 Leur utilisation et leur stockage seront opérés dans un secteur dont l’accès est surveillé.
-Leur transport sera opéré en prenant des précautions spéciales comprenant des arrangements préalables entre l’expéditeur, le destinataire et le transporteur, et un accord préalable entre les organismes soumis à la juridiction et à la réglementation des
-Etats fournisseur et destinataire dans le cas d’un transport international, accord qui
-précisera l’heure, le lieu et les règles du transfert de la responsabilité.
+Leur transport sera opéré en prenant des précautions spéciales comprenant des
+arrangements préalables entre l’expéditeur, le destinataire et le transporteur, et un
+accord préalable entre les organismes soumis à la juridiction et à la réglementation
+des Etats fournisseur et destinataire dans le cas d’un transport international, accord
+qui précisera l’heure, le lieu et les règles du transfert de la responsabilité.
 
 35
 
@@ -2653,7 +2673,8 @@ Annexe 3
 (art. 28 et 41)
 
 Dossier d’exploitation
-Le dossier d’exploitation d’une installation nucléaire comprend des documents organisationnels et techniques et des relevés d’exploitation.
+Le dossier d’exploitation d’une installation nucléaire comprend des documents
+organisationnels et techniques et des relevés d’exploitation.
 1. Documents organisationnels
 Règlement de la
 centrale, règlement
@@ -2671,8 +2692,8 @@ Règlement de la
 radioprotection
 
 Ce règlement définit les tâches de radioprotection incombant au détenteur
-de l’autorisation d’exploiter, en particulier le mesurage des rejets radioactifs aux alentours et la radioprotection des personnes occupées dans
-la zone contrôlée.
+de l’autorisation d’exploiter, en particulier le mesurage des rejets radioactifs aux alentours et la radioprotection des personnes occupées dans la
+zone contrôlée.
 
 Manuel de gestion
 de la qualité
@@ -2685,9 +2706,10 @@ Ces prescriptions et ces directives comprennent les instructions générales
 directives dans le
 concernant la sûreté de l’installation nucléaire ainsi que les directives de
 domaine de la sûreté service de la garde de l’entreprise.
-Concept de la culture Ce document expose la manière dont la direction de l’installation nude la sécurité
-cléaire conçoit et encourage la culture de la sécurité ainsi que les indices
-et les critères servant à en mesurer l’efficacité.
+Concept de la culture Ce document expose la manière dont la direction de l’installation
+de la sécurité
+nucléaire conçoit et encourage la culture de la sécurité ainsi que les
+indices et les critères servant à en mesurer l’efficacité.
 2. Documents techniques
 Rapport de sécurité
 
@@ -2720,34 +2742,40 @@ systèmes sous pression attribués aux classes de sécurité 1 à 4.
 
 O sur l’énergie nucléaire
 
-732.11
-
 Programme de
 surveillance du
 vieillissement
 
-Ce programme décrit l’état et la surveillance des composants mécaniques et électriques et des bâtiments de l’installation.
+Ce programme décrit l’état et la surveillance des composants
+mécaniques et électriques et des bâtiments de l’installation.
 
 Prescriptions
 d’exploitation et
 prescriptions en cas
 de défaillance
 
-Ces prescriptions régissent l’exploitation sûre de l’installation en situation normale et en cas de défaillances visées à l’art. 8.
+Ces prescriptions régissent l’exploitation sûre de l’installation en
+situation normale et en cas de défaillances visées à l’art. 8.
+
+732.11
 
 Instruments de
 Ces instruments contribuent à la lutte contre les défaillances au cours
-décision pour la ges- desquelles des substances radioactives risquent d’être libérées en quantion des accidents
-tité inadmissible.
+décision pour la
+desquelles des substances radioactives risquent d’être libérées en
+gestion des accidents quantité inadmissible.
 APS à jour,
 spécifique de la
 centrale
 
 Pour une centrale nucléaire, l’APS à jour, spécifique de l’installation,
-comprend en particulier, pour tous les états de fonctionnement déterminants:
+comprend en particulier, pour tous les états de fonctionnement
+déterminants:
 a. une analyse probabiliste des défaillances visées à l’art. 8 imputables à
-un événement interne ou externe et au cours desquelles des substances radioactives risquent d’être libérées;
-b. une évaluation quantitative des mesures empêchant de telles défaillances;
+un événement interne ou externe et au cours desquelles des
+substances radioactives risquent d’être libérées;
+b. une évaluation quantitative des mesures empêchant de telles
+défaillances;
 c. une évaluation quantitative du risque de relâchement de substances
 radioactives en quantités dangereuses (risque de relâchement).
 
@@ -2768,7 +2796,8 @@ Ces inscriptions renseignent sur le déroulement de l’exploitation. Ce
 sont en particulier des données d’exploitation, des résultats de mesures
 faites en exploitation et des caractéristiques d’exploitation, des contrôles
 du débit de dose et de la contamination ainsi que la surveillance des
-alentours et les analyses des matériaux d’exploitation et des déchets solides, liquides et gazeux.
+alentours et les analyses des matériaux d’exploitation et des déchets
+solides, liquides et gazeux.
 
 Livre de quart
 
@@ -2780,8 +2809,10 @@ et aux valeurs de mesures importantes pour la sécurité.
 
 Journal de garde
 
-Le journal relate les noms des membres du groupe de garde et leurs attributions ainsi que les contrôles de routine, les patrouilles et les observations effectuées, ainsi que les événements extraordinaires survenus et
-les contacts établis avec des services externes.
+Le journal relate les noms des membres du groupe de garde et leurs
+attributions ainsi que les contrôles de routine, les patrouilles et les
+observations effectuées, ainsi que les événements extraordinaires
+survenus et les contacts établis avec des services externes.
 
 37
 
@@ -2797,7 +2828,7 @@ classification de sécurité
 Quiconque requiert une autorisation ou un permis d’exécution pour une installation
 nucléaire doit fournir les documents (ch. 1 et 2) nécessaires à l’appréciation de la
 demande.
-Le chiffre 2 indique les principaux documents.
+Le ch. 2 indique les principaux documents.
 Légende du tableau au ch. 1
 G
 
@@ -2847,7 +2878,8 @@ MA
 
 Equipements mécaniques déterminants pour le premier permis de construire,
 par ex. cuve de pression du réacteur, enceinte de sécurité en acier, conduites
-du circuit primaire, générateurs de vapeur, pressuriseur, pompes de circulation principale
+du circuit primaire, générateurs de vapeur, pressuriseur, pompes de
+circulation principale
 
 MB
 
@@ -2914,7 +2946,8 @@ U2
 Autres permis
 de construire
 (bâtiment ou
-éléments de bâtiment)
+éléments de
+bâtiment)
 
 B2/B3
 
@@ -2941,7 +2974,8 @@ D2
 M2 pour
 MB M3
 
-Permis de montage
+Permis de
+montage
 
 S2 pour SB
 S3 pour SA
@@ -3013,7 +3047,8 @@ pour l’autorisation de
 construire
 APS pour l’autorisation de construire
 Concept de l’installation
-Spécifications du risque
+Spécifications du
+risque
 Plans d’implantation
 de l’installation complète
 Ensembles de réglementation applicables
@@ -3030,7 +3065,8 @@ principaux fournisseurs
 
 Rapport sur l’assurance de la qualité
 dans la construction
-et évaluation des résultats
+et évaluation des
+résultats
 Résultats des essais de
 réception et des tests
 nucléaires de mise en
@@ -3062,7 +3098,8 @@ Dimensionnement
 provisoire du cœur
 Définition des défaillances et des valeurslimites de sécurité
 
-Définition des conditions générales importantes,
+Définition des conditions générales
+importantes,
 Analyse des états de
 fonctionnement et des
 défaillances déterminant le dimensionnement et de leurs effets
@@ -3152,7 +3189,8 @@ de la qualité.
 
 Dossier d’exécution
 Rapport sur
-l’assurance de la qualité
+l’assurance de la
+qualité
 Rapports/surveillance
 chantier
 Programmes maintenance
@@ -3179,7 +3217,8 @@ Spécifications provisoires des systèmes
 Plans de connexion
 des systèmes
 Schémas de fonctionnement
-Liste composants mécaniques et électriques
+Liste composants
+mécaniques et électriques
 Evaluation sécurité
 si modification de
 l’installation
@@ -3206,8 +3245,9 @@ systèmes
 Prescriptions/examens
 périodiques de fonctionnement des systèmes et composants
 Plans définitifs de
-connexion des systèmes et schémas de
-fonctionnement
+connexion des
+systèmes et schémas
+de fonctionnement
 
 41
 
@@ -3258,7 +3298,9 @@ qualification,
 Documents finaux/
 production des composants,
 examen initial,
-contrôle montage final et assurance qualité
+contrôle montage
+final et assurance
+qualité
 Analyses de tension
 Programme contrôles
 récurrents
@@ -3298,7 +3340,8 @@ applicables,
 Procédure qualification pièces isolées et
 de série
 
-Spécifications et fiches de données
+Spécifications et
+fiches de données
 Prescriptions/qualifications
 
 Résultats des qualifications
@@ -3346,7 +3389,8 @@ et des émissions,
 protection d’urgence,
 eaux usées,
 Procédé conditionnement déchets
-Entreposage des déchets
+Entreposage des
+déchets
 
 Spécifications dimensionnement
 Eval. dose collective
@@ -3396,7 +3440,9 @@ des barrières de sûreté, itinéraires accès
 et fuite, mesures de
 sûreté pendant la
 construction et pour la
-période d’exploitation, organisation sûreté (conduite et communication, équipement et armement)
+période d’exploitation, organisation
+sûreté (conduite et
+communication, équipement et armement)
 Concept formation et
 perfectionnement.
 
@@ -3477,9 +3523,9 @@ autre personnel
 
 Effectif du personnel
 Programmes de
-formation et de perfectionnement pour le
-fonctionnement en
-continu
+formation et de
+perfectionnement
+pour le fonctionnement en continu
 
 3. Classification de sécurité
 3.1 Classes de sécurité (SK)
@@ -3492,8 +3538,8 @@ dont la défaillance peut entraîner une fuite irrépressible de liquide de refr
 
 b.
 
-Classe de sécurité 2: équipements des systèmes exerçant une fonction de
-sécurité ou qui sont importants pour la sécurité, mais qui ne sont pas attribués à la classe de sécurité 1;
+Classe de sécurité 2: équipements des systèmes exerçant une fonction de sécurité ou qui sont importants pour la sécurité, mais qui ne sont pas attribués
+à la classe de sécurité 1;
 
 c.
 
@@ -3501,17 +3547,15 @@ Classe de sécurité 3: équipements des systèmes d’appui (systèmes auxiliai
 
 d.
 
-Classe de sécurité 4: équipements contenant ou pouvant contenir de la
-radioactivité et qui servent à retenir, traiter ou entreposer des substances
-radioactives liquides ou solides, mais qui ne sont pas attribués à l’une des
-classes de sécurité 1 à 3;
+Classe de sécurité 4: équipements contenant ou pouvant contenir de la radioactivité et qui servent à retenir, traiter ou entreposer des substances radioactives liquides ou solides, mais qui ne sont pas attribués à l’une des classes de sécurité 1 à 3;
 
 e.
 
 Equipements non classés: équipements qui ne sont attribués à aucune des
 classes 1 à 4.
 
-Les équipements électriques sont répartis en deux classes de sécurité selon leur importance pour la sécurité nucléaire:
+Les équipements électriques sont répartis en deux classes de sécurité selon leur
+importance pour la sécurité nucléaire:
 
 44
 
@@ -3549,7 +3593,8 @@ c.
 Les équipements et les constructions non attribués à l’une de ces deux classes sismiques sont considérés comme non classifiés par rapport au séisme.
 
 3.3 Classes de structures nucléaires (BK)
-Les structures sont réparties en deux classes de structures nucléaires selon leur importance pour la sécurité nucléaire et la radioprotection:
+Les structures sont réparties en deux classes de structures nucléaires selon leur
+importance pour la sécurité nucléaire et la radioprotection:
 a.
 
 Classe I: structures comportant des équipements mécaniques ou électriques
@@ -3574,12 +3619,10 @@ Rapport
 
 Contenu/délai de remise
 
-Périodicité
-
 Rapport annuel
 de sécurité
 
-Rapport des installations nucléaires avec un résumé et
+Rapport des installations nucléaires avec un résumé et Année civile
 une évaluation portant en particulier sur l’exploitation
 et la sécurité, l’état de l’installation, les changements
 intervenus sur le site, l’organisation et le personnel, la
@@ -3587,11 +3630,11 @@ radioprotection, les déchets radioactifs, la situation
 radiologique ainsi que les derniers enseignements de
 la science et de la technique. Ce rapport contient les
 résultats de l’évaluation systématique de la sécurité et
-il renseigne sur les dossiers en suspens auprès des autorités de surveillance, sur les événements et les constats, sur les modifications apportées à l’installation
-ainsi que sur les travaux de maintenance.
+il renseigne sur les dossiers en suspens auprès des
+autorités de surveillance, sur les événements et les
+constats, sur les modifications apportées à
+l’installation ainsi que sur les travaux de maintenance.
 A rendre au plus tard le 1er mars de l’année suivante.
-
-Année civile
 
 Rapport annuel
 de sûreté
@@ -3617,11 +3660,16 @@ géologiques profondes et de l’Institut Paul Scherrer. Il
 renseigne en particulier sur les doses individuelles, la
 dosimétrie des installations et du périmètre, les rejets
 de substances radioactives avec les effluents gazeux et
-liquides, la surveillance des alentours, les déchets radioactifs, les campagnes de conditionnement, les événements et constats, les modifications et les travaux de
-maintenance.
-A rendre au plus tard la fin du mois qui suit le trimestre.
+liquides, la surveillance des alentours, les déchets
+radioactifs, les campagnes de conditionnement,
+les événements et constats, les modifications et les
+travaux de maintenance.
+A rendre au plus tard la fin du mois qui suit le
+trimestre.
 
 46
+
+Périodicité
 
 732.11
 
@@ -3638,21 +3686,26 @@ Rapport mensuel
 Rapport des centrales nucléaires sur l’exploitation de Mois
 l’installation et comparaisons avec les mois précédents
 (tendances), portant en particulier sur l’exploitation et
-la sécurité, la chimie, la radioprotection, avec des indications sur la dosimétrie individuelle, les rejets de
+la sécurité, la chimie, la radioprotection, avec des
+indications sur la dosimétrie individuelle, les rejets de
 substances radioactives, les déchets radioactifs, les
 événements et les constats, l’organisation, le personnel
 et la formation ainsi que les projets, les analyses, les
 retours d’expérience, les événements survenus dans
-des installations comparables, les activités et les résultats des travaux de maintenance.
-A rendre au plus tard la fin du mois qui suit le trimestre.
+des installations comparables, les activités et les
+résultats des travaux de maintenance.
+A rendre au plus tard la fin du mois qui suit le
+trimestre.
 
 Rapport de
 révision technique
 
 Rapport des centrales nucléaires, avec la description et A chaque
-l’appréciation des mesures prises, des résultats et enrévision de
-seignements qui ont été recueillis au cours des travaux l’installation
-de révision et qui comptent pour la sécurité.
+l’appréciation des mesures prises, des résultats et
+révision de
+enseignements qui ont été recueillis au cours des
+l’installation
+travaux de révision et qui comptent pour la sécurité.
 Délais de remise:
 a. premier rapport: 4 jours ouvrables avant la remise
 en service prévue de l’installation;
@@ -3665,10 +3718,11 @@ Radioprotection
 
 Rapport des centrales nucléaires sur la révision, avec
 A chaque
-des indications détaillées sur les mesurages de la rarévision de
-dioactivité et les enseignements à en tirer, avec une
-l’installation
-appréciation de l’exploitant et des propositions de mesures propres à réduire encore les doses.
+des indications détaillées sur les mesurages de la
+révision de
+radioactivité et les enseignements à en tirer, avec une l’installation
+appréciation de l’exploitant et des propositions de
+mesures propres à réduire encore les doses.
 A rendre au plus tard 3 mois après la remise en service
 de l’installation.
 
@@ -3692,10 +3746,13 @@ en service de l’installation.
 Rapport
 dosimétrie
 
-Rapport des centrales nucléaires contenant des indica- Année civile
-tions sur les doses collectives, la répartition des doses,
-les doses personnelles et les doses collectives spécifiques d’une activité.
+Rapport des centrales nucléaires contenant des
+indications sur les doses collectives, la répartition des
+doses, les doses personnelles et les doses collectives
+spécifiques d’une activité.
 A rendre au plus tard le 1er mars de l’année suivante.
+
+Année civile
 
 47
 
@@ -3713,10 +3770,14 @@ alentours
 
 Rapport des centrales nucléaires, de l’entrepôt central, Trimestre
 des dépôts en couches géologiques profondes et de
-l’Institut Paul Scherrer, contenant des indications relatives aux rejets de substances radioactives et à la
-surveillance de la radioactivité et du rayonnement direct aux alentours des installations. Ce rapport peut
-être intégré au rapport mensuel ou au rapport trimestriel.
-A rendre au plus tard à la fin du mois qui suit le trimestre en question.
+l’Institut Paul Scherrer, contenant des indications
+relatives aux rejets de substances radioactives et à la
+surveillance de la radioactivité et du rayonnement
+direct aux alentours des installations. Ce rapport peut
+être intégré au rapport mensuel ou au rapport
+trimestriel.
+A rendre au plus tard à la fin du mois qui suit le
+trimestre en question.
 
 Rapport sur
 les sources
@@ -3734,7 +3795,9 @@ réexamen complet
 de la sécurité
 approfondie
 
-Rapport des centrales nucléaires sur le réexamen périodique de la sécurité, ses résultats et son appréciation.
+Rapport des centrales nucléaires sur le réexamen
+périodique de la sécurité, ses résultats et son
+appréciation.
 A rendre selon les instructions de l’autorité de surveillance.
 
 Tous les 10 ans
@@ -3863,7 +3926,8 @@ Critères
 
 Accident majeur
 
-– Rejet dans le voisinage du site d’une part importante de l’inventaire du cœur du réacteur,
+– Rejet dans le voisinage du site d’une part
+importante de l’inventaire du cœur du réacteur,
 généralement sous la forme d’un mélange de
 produits de fission radioactifs à courte et longue
 période (en quantités équivalant, du point de
@@ -3884,10 +3948,11 @@ radiologique, à un rejet de l’ordre de 1000 à
 Accident entraînant une mise en – Rejet de produits de fission dans le voisinage
 danger du voisinage du site
 du site (en quantités équivalant, du point de vue
-radiologique, à un rejet de l’ordre de 100 à 1000
-TBq d’iode-131).
+radiologique, à un rejet de l’ordre de 100 à
+1000 TBq d’iode-131).
 – Dommages graves au cœur avec relâchement
-d’une grande quantité de radioactivité à l’intérieur de l’installation.
+d’une grande quantité de radioactivité
+à l’intérieur de l’installation.
 
 4
 
@@ -3903,7 +3968,8 @@ site, entraînant, pour l’individu le plus exposé,
 une dose de quelques millisieverts.
 – Avarie partielle du cœur du réacteur due à des
 effets mécaniques et/ou à une fusion.
-– Irradiation du personnel ayant pour effet probable un décès à court terme.
+– Irradiation du personnel ayant pour effet
+probable un décès à court terme.
 
 732.11
 
@@ -3927,20 +3993,30 @@ exposé hors du site, une dose de l’ordre de quelques dixièmes de millisiever
 faille s’attendre à des effets aigus sur la santé
 des travailleurs. Niveau élevé de contamination
 dans l’installation.
-– Défaillance à la suite de laquelle une panne supplémentaire des équipements de sécurité pourrait entraîner un accident, ou situation où des
-équipements de sécurité ne pourraient pas empêcher un accident si certains événements se
+– Défaillance à la suite de laquelle une panne
+supplémentaire des équipements de sécurité
+pourrait entraîner un accident, ou situation où
+des équipements de sécurité ne pourraient pas
+empêcher un accident si certains événements se
 produisaient.
 
 2
 
 Incident
 
-– Evénement ou constat accompagné de défaillances majeures de certains équipements de sécurité, mais avec des mesures préventives suffisantes pour corriger encore des erreurs
-supplémentaires. Evénement ou constat de niveau 1, mais avec des carences non négligeables dans l’organisation ou sur le plan de la
-culture de la sécurité.
-– Evénement à l’origine d’une irradiation du personnel dépassant la limite admissible de la dose
-annuelle. Dispersion significative de radioactivité dans l’installation, dépassant les limites
-admises lors du dimensionnement.
+– Evénement ou constat accompagné de
+défaillances majeures de certains équipements
+de sécurité, mais avec des mesures préventives
+suffisantes pour corriger encore des erreurs
+supplémentaires. Evénement ou constat de
+niveau 1, mais avec des carences non
+négligeables dans l’organisation ou sur le plan
+de la culture de la sécurité.
+– Evénement à l’origine d’une irradiation du
+personnel dépassant la limite admissible de la
+dose annuelle. Dispersion significative de
+radioactivité dans l’installation, dépassant les
+limites admises lors du dimensionnement.
 
 1
 
@@ -3948,21 +4024,27 @@ Anomalie
 
 – Anomalie amenant l’installation en dehors des
 conditions de fonctionnement prescrites. Elle
-peut être due à une défaillance du matériel, à
-une erreur humaine ou à une insuffisance dans
-les procédures. Evénement ou constat sans importance directe pour la sécurité, mais avec des
-carences non négligeables dans l’organisation
-ou sur le plan de la culture de la sécurité.
+peut être due à une défaillance du matériel,
+à une erreur humaine ou à une insuffisance dans
+les procédures. Evénement ou constat sans
+importance directe pour la sécurité, mais avec
+des carences non négligeables dans l’organisation ou sur le plan de la culture de la sécurité.
 
 0
 
 Evénements et constats sans
 signification pour la sécurité
 
-– Evénements et constats ne sortant pas des valeurs-limites et conditions fixées à l’exploitation
-et qui n’exigent que l’application des procédures appropriées.
+– Evénements et constats ne sortant pas des
+valeurs-limites et conditions fixées à
+l’exploitation et qui n’exigent que l’application
+des procédures appropriées.
 Exemples: Défaillance unique dans un système
-redondant, constatée lors des contrôles périodiques. Arrêt automatique du réacteur, suivi du comportement normal de l’installation. Fuites ne dépassant pas les limites des conditions d’exploitation.
+redondant, constatée lors des contrôles
+périodiques. Arrêt automatique du réacteur, suivi
+du comportement normal de l’installation. Fuites
+ne dépassant pas les limites des conditions
+d’exploitation.
 Tous ces exemples sont sans lien direct avec la
 culture de la sécurité.
 
@@ -4052,7 +4134,7 @@ Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 1. Ordonnance du 14 mars 1983 concernant la Commission fédérale
-de la sécurité des installations nucléaires9
+de la sécurité des installations nucléaires10
 Préambule
 ...
 Art. 1, al. 1
@@ -4071,7 +4153,7 @@ Art. 9, al. 1
 ...
 Art. 11, al. 1
 ...
-9
+10
 
 RS 732.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -4093,18 +4175,18 @@ Art. 19
 ...
 
 2. Ordonnance du 19 octobre 1988 sur l’étude de l’impact
-sur l’environnement10
+sur l’environnement11
 Annexe
 Ch. 21.1
 ...
 Ch. 40.1 et 40.2
 ...
 
-3. Ordonnance du 22 juin sur la radioprotection11
+3. Ordonnance du 22 juin sur la radioprotection12
 Art. 2, al. 3
 ...
-10
 11
+12
 
 54
 
@@ -4172,11 +4254,11 @@ Annexe 1
 Définitions
 …
 
-4. Ordonnance du 25 juin 1997 sur le contrôle des biens12
+4. Ordonnance du 25 juin 1997 sur le contrôle des biens13
 Art. 11, al. 1, let. b, ch. 2
 ...
 
-12
+13
 
 56
 
