@@ -4,8 +4,8 @@ sr: "313.041"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/181"
 title: "Ordonnance du 6 mars 2000 relative au système d'information de l'Administration fédérale des douanes en matière d'affaires pénales"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20050101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,13 @@ format: "pdf"
 Ordonnance
 relative au système d’information de l’Administration
 fédérale des douanes en matière d’affaires pénales
-du 6 mars 2000 (Etat le 16 novembre 2004)
+du 6 mars 2000 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 107 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif
 (DPA)1,
 vu l’art. 111 de la loi du 20 mars 1981 sur l’entraide pénale internationale2,
-vu les art. 27, 128, 141a et 142 de la loi du 1er octobre 1925 sur les douanes3,4
+vu les art. 110, al. 3, 112, al. 5, et 130 de la loi du 18 mars 2005 sur les douanes3,4
 arrête:
 
 Section 1
@@ -60,8 +60,8 @@ RS 351.1
 3
 RS 631.0
 4
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4559).
+Nouvelle teneur selon le ch. 5 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 5
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4559).
@@ -69,23 +69,27 @@ Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1e
 1
 
 313.041
+d.
 
 Droit pénal administratif
 
-d.
-
 ...6
 
-e.
-
-d’effectuer de manière plus efficace les contrôles à la frontière grâce à des
-exploitations statistiques.
-
+e.7 d’effectuer de manière plus efficace les surveillances et les contrôles douaniers grâce à des exploitations statistiques.
 Art. 3
 
 Contenu du système d’information
 
 1 Le système d’information peut contenir:
+
+6
+7
+8
+9
+10
+11
+
+2
 
 a.
 
@@ -110,21 +114,22 @@ d.
 
 les indications sur les soupçons, l’inculpation ou la peine;
 
-e.7
+e.8
 
 les numéros des dossiers et, le cas échéant, les références à d’autres dossiers;
 
-f.
+f.9
 
-le genre d’infraction, les états de faits punissables applicables, la procédure
-de dédouanement, les genres de trafics, le lieu, la date et l’heure des infractions commises, les cachettes, les moyens de transport utilisés ainsi que le
-pays d’origine ou de provenance ou le lieu de destination des marchandises;
+le genre d’infraction, les états de faits punissables applicables, les régimes
+douaniers, les genres de trafics, le lieu, la date et l’heure des infractions
+commises, les cachettes, les moyens de transport utilisés ainsi que le pays
+d’origine ou de provenance ou le lieu de destination des marchandises;
 
 g.
 
-...8
+...10
 
-h.9
+h.11
 
 le journal d’enquête sur le déroulement de la procédure de recherche et la
 liste des pièces sur le déroulement ultérieur de la procédure pénale et de
@@ -142,24 +147,14 @@ k.
 
 les contrôles de délais;
 
-l.10 pour l’assistance administrative et l’entraide judiciaire: les indications selon
-les let. a à c, e, h à k ainsi que des indications sur l’autorité requérante, la
-date, l’objet de la requête et la nature des mesures;
-
-6
-7
-8
-9
-10
-
-2
-
 Abrogée par le ch. I de l’O du 20 oct. 2004, avec effet au 1er janv. 2005 (RO 2004 4559).
+Nouvelle teneur selon le ch. 5 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4559).
+Nouvelle teneur selon le ch. 5 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 Abrogée par le ch. I de l’O du 20 oct. 2004, avec effet au 1er janv. 2005 (RO 2004 4559).
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4559).
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4559).
 
@@ -167,6 +162,9 @@ Système d'information de l'AFD en matière d'affaires pénales
 
 313.041
 
+l.12 pour l’assistance administrative et l’entraide judiciaire: les indications selon
+les let. a à c, e, h à k ainsi que des indications sur l’autorité requérante, la
+date, l’objet de la requête et la nature des mesures;
 m. les indications sur la perception et l’exécution de redevances, de frais,
 d’amendes et des sûretés y relatives.
 2 Les numéros des dossiers renseignent sur le genre d’affaire (recherche, enquête,
@@ -184,13 +182,13 @@ Principe
 
 Les données enregistrées dans le système d’information ne peuvent être traitées que
 dans le cadre défini à l’art. 2.
-Art. 511
+Art. 513
 
-Consultation par les offices de douane
+Consultation par le bureau de douane14
 
-Les membres d’un office de douane (bureau de douane, poste de gardes-frontière)
-peuvent, sur la base de l’identité (nom ou nom et prénom), consulter dans les limites
-de l’art. 2, let. a, les données visées à l’art. 3, al. 1, let. a et b et d à f:
+Les membres d’un bureau de douane peuvent, sur la base de l’identité (nom ou nom
+et prénom), consulter dans les limites de l’art. 2, let. a, les données visées à l’art. 3,
+al. 1, let. a et b ainsi que d à f:15
 a.
 
 durant deux ans au maximum depuis la clôture du dossier si la procédure
@@ -202,19 +200,38 @@ b.
 durant cinq ans au maximum depuis la clôture du dossier si la peine est
 supérieure.
 
-Art. 612
+Art. 616
 
 Traitement par la section Enquêtes d’un arrondissement de douane
 
 Les membres de la section Enquêtes d’un arrondissement de douane peuvent:
-
-11
-12
-
 a.
+
+12
+13
+14
+15
+16
 
 traiter les données d’un dossier aussi longtemps que la section Enquêtes de
 cet arrondissement ou la Direction générale des douanes (DGD) est compétente pour ce faire;
+
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4559).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4559).
+Nouvelle teneur selon le ch. 5 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 5 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4559).
+
+3
+
+313.041
+
+Droit pénal administratif
 
 b.
 
@@ -225,17 +242,7 @@ c.
 dans les limites de l’art. 2, let. a et b, sur la base de l’identité, consulter toutes les données visées à l’art. 3, al. 1, à l’exception de celles qui sont visées à
 la let. k.
 
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4559).
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4559).
-
-3
-
-313.041
-Art. 713
-
-Droit pénal administratif
+Art. 717
 
 Traitement par les autres services de l’AFD
 
@@ -263,11 +270,11 @@ Transmission de données à d’autres autorités
 1 Cas par cas, l’AFD transmet des données du système d’information à d’autres
 
 autorités en Suisse si l’obligation d’informer est prévue par la loi. La DGD règle la
-compétence de transmettre ces données.14
+compétence de transmettre ces données.18
 2 Des données du système d’information peuvent être portées à la connaissance
 
 d’autorités étrangères ou internationales dans les limites des conventions internationales. La DGD règle la compétence de transmettre ces données.
-Art. 9a15
+Art. 9a19
 
 Traitement de données dans un système d’analyse externe
 
@@ -280,18 +287,9 @@ expressément autorisés.
 2 Les transferts de données qui dépassent la simple visualisation nécessitent l’accord
 
 du conseiller à la protection des données de la DGD.
-3 Les données copiées dans le système externe doivent être détruites conformément à
-
-l’art. 12, al. 3.
-4 La DGD précise les modalités du traitement des données dans un règlement de
-
-traitement selon l’art. 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale
-sur la protection des données16.
-
-13
-14
-15
-16
+17
+18
+19
 
 4
 
@@ -301,13 +299,19 @@ Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1e
 (RO 2004 4559).
 Introduit par le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4559).
-RS 235.11
 
 Système d'information de l'AFD en matière d'affaires pénales
 
-Art. 10
-
 313.041
+
+3 Les données copiées dans le système externe doivent être détruites conformément à
+
+l’art. 12, al. 3.
+4 La DGD précise les modalités du traitement des données dans un règlement de
+
+traitement selon l’art. 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale
+sur la protection des données20.
+Art. 10
 
 Rectification des données
 
@@ -320,14 +324,14 @@ Droits des personnes concernées
 
 rectification et à la suppression de données sont réglés, pour les procédures pénales
 qui ne sont plus en suspens, par les dispositions de la loi fédérale du 19 juin 1992 sur
-la protection des données17 et ses dispositions d’exécution ainsi que par la DPA.
+la protection des données21 et ses dispositions d’exécution ainsi que par la DPA.
 2 Pour les procédures pénales en suspens, ces droits sont réglés par l’art. 36 DPA.
 3 Pour les demandes d’assistance administrative, ces droits sont réglés par les dispo-
 
-sitions de la loi fédérale du 20 décembre 1968 sur la procédure administrative18,
+sitions de la loi fédérale du 20 décembre 1968 sur la procédure administrative22,
 pour les demandes d’entraide judiciaire par celles de la loi du 20 mars 1981 sur
 l’entraide pénale internationale.
-Art. 1219
+Art. 1223
 
 Conservation et effacement des données
 
@@ -347,30 +351,30 @@ le système durant dix ans à compter de la clôture du dossier.
 5 Après l’échéance du délai de conservation, les données contenues dans le système
 
 d’information sont effacées, pour autant qu’elles ne soient pas archivées.
-Art. 13
 
-Archivage des données
-
-La livraison de données du système d’information aux archives fédérales est régie
-par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage20 et ses prescriptions d’exécution.
-
-17
-18
-19
 20
+21
+22
+23
 
+RS 235.11
 RS 235.1
 RS 172.021
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4559).
-RS 152.1
 
 5
 
 313.041
-Art. 14
+Art. 13
 
 Droit pénal administratif
+
+Archivage des données
+
+La livraison de données du système d’information aux archives fédérales est régie
+par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage24 et ses prescriptions d’exécution.
+Art. 14
 
 Organisation
 
@@ -390,8 +394,8 @@ Sécurité des données
 
 1 Pour la garantie de la sécurité des données sont applicables les art. 20 et 21 de
 
-l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données21 et les dispositions de l’ordonnance du 26 septembre 2003 sur l’informatique
-dans l’administration fédérale22.23
+l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données25 et les dispositions de l’ordonnance du 26 septembre 2003 sur l’informatique
+dans l’administration fédérale26.27
 2 Les données, programmes et documentations y relatives doivent être protégés con-
 
 tre tout traitement non autorisé ainsi que contre la destruction et le vol. Ils doivent
@@ -417,13 +421,14 @@ tion internes des affaires même si elles n’ont pas été rendues anonymes. Le
 2 Les données utilisées à des fins statistiques ou publiées ne doivent pas permettre
 
 d’identifier les personnes concernées.
-
-21
-22
-23
+24
+25
+26
+27
 
 6
 
+RS 152.1
 RS 235.11
 RS 172.010.58
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
