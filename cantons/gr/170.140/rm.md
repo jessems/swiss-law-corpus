@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50112/rm"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/50117/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -404,7 +404,8 @@ Art.
 
 17
 
-Cooperaziun da la regenza
+Cooperaziun
+da la regenza
 
 1 Las cumissiuns èn autorisadas d'envidar a lur sesidas commembras u commembers da la regenza per dar scleriments.
 2 Sche cumissiuns vegnan a novas enconuschientschas u propostas, dattan ellas – avant che terminar lur tractativas – la
@@ -423,7 +424,8 @@ Art.
 Cumissiuns permanentas
 19
 
-Nominaziun e geners
+Nominaziun
+e geners
 
 1 Il cussegl grond ha las suandantas cumissiuns permanentas:
 
@@ -488,7 +490,8 @@ Art.
 
 21
 
-Cumissiun per politica da stadi e strategia
+Cumissiun per politica da stadi
+e strategia
 
 1 La cumissiun per politica da stadi e strategia è cumpetenta per l'elavuraziun da las finamiras e dals princips politics
 
@@ -505,7 +508,8 @@ Art.
 22
 
 Cumissiun da gestiun
-1. grondezza, incumbensas e cumpetenzas
+1. grondezza, incumbensas
+e cumpetenzas
 
 1 La cumissiun da gestiun consista da 13 commembras e commembers.
 2 La cumissiun da gestiun sco instanza per controllar l'administraziun:
@@ -521,7 +525,7 @@ las lavurs currentas;
 
 c)
 
-predeliberescha per mauns dal cussegl grond il rapport dal chantun ed auters rapports;
+6 predeliberescha ulteriurs rapports per mauns dal cussegl grond;
 
 d)
 
@@ -534,7 +538,7 @@ surveglia, sch'igl è vegnì tegnì quint da sias remartgas fatgas en anteriurs 
 
 f)
 
-instruescha – en il senn da l'artitgel 56 da la lescha davart il cussegl grond 6 – recurs da surveglianza cunter la
+instruescha – en il senn da l'artitgel 56 da la lescha davart il cussegl grond 7 – recurs da surveglianza cunter la
 regenza drizzads al cussegl grond.
 
 3 La cumissiun da gestiun sco instanza per controllar las finanzas:
@@ -545,7 +549,7 @@ surveglia tut las finanzas dal chantun e s'occupa dal svilup da quellas a vista 
 
 b)
 
-examinescha il preventiv, las dumondas da credits posteriurs ed il quint dal chantun;
+8 examinescha il preventiv, las dumondas da credits posteriurs ed il rapport da gestiun;
 
 c)
 
@@ -566,7 +570,7 @@ cussegl grond per la deliberaziun.
 
 a)
 
-... 7
+... 9
 
 b)
 
@@ -651,7 +655,7 @@ verificaziun da las elecziuns da la regenza;
 
 c)
 
-recurs al cussegl grond en il senn da l'artitgel 52 da la lescha davart il cussegl grond 8 ;
+recurs al cussegl grond en il senn da l'artitgel 52 da la lescha davart il cussegl grond 10 ;
 
 d)
 
@@ -662,10 +666,10 @@ e)
 ulteriuras fatschentas da ses sectur spezial assegnadas ad ella.
 
 3 Ella prenda posiziun davart tut ils rapports e projects che pertutgan la giustia e po far propostas al cussegl grond.
+
 4 Ella prenda posiziun per mauns da la cumissiun da gestiun davart dumondas da stgaffir plazzas, da transfurmar
 
 plazzas e davart dumondas da credits posteriurs, uschenavant che quai pertutga las dretgiras chantunalas sco er las
-
 cumissiuns da surveglianza per las notaras e per ils notars e per las advocatas e per ils advocats.
 5 Ella decida davart recurs cunter las elecziuns da la regenza.
 
@@ -871,6 +875,7 @@ preschientscha tar sesidas.
 2 La presidenta u il president dal cussegl grond survegn ultra da quai in supplement presidial e da represchentaziun unic
 
 da 12 000 francs, la vicepresidenta u il vicepresident dal cussegl grond in supplement da represchentaziun unic da 4 000
+
 francs.
 Art.
 
@@ -959,6 +964,7 @@ ultra da quai 1 000 francs per onn d'uffizi sco supplement presidial.
 
 cumissiuns. Exceptadas da quai èn visitas ocularas ed inspecziuns, per las qualas vegnan indemnisadas las spesas
 effectivas.
+
 C.
 Art.
 
@@ -1034,7 +1040,8 @@ Art.
 
 47
 
-Publicitad e medias
+Publicitad
+e medias
 
 1 A las audituras ed als auditurs stat averta la tribuna. Ellas ed els ston star quiets e tralaschar mintga manifestaziun
 
@@ -1056,6 +1063,7 @@ Art.
 Urden dal di
 
 A la fin da mintga sesida ha la presidenta u il president – uschenavant sco pussaivel – da communitgar al cussegl grond
+
 l'urden dal di da la proxima sesida.
 
 2.
@@ -1063,9 +1071,11 @@ l'urden dal di da la proxima sesida.
 TRACTATIVA
 
 A.
-Art.
 
 Andament da la procedura
+
+Art.
+
 49
 
 Entrada
@@ -1154,11 +1164,11 @@ a l'urden).
 
 sch'ella u el sa fa repetidamain culpaivel d'ina violaziun da la creanza parlamentara, po la presidenta u il president privar
 ella u el dal pled.
+
 3 Sche la pledadra u sch'il pledader protesta cunter la privaziun dal pled, decida il cussegl grond. En cas da renitenza e
 
 da conduita maldeschenta cuntinuada po il cussegl grond excluder ina commembra u in commember da la sesida cun
 dus terzs da las vuschs.
-
 Art.
 
 56
@@ -1244,11 +1254,11 @@ Votaziun tar fatschentas
 4 Las dumbravuschs ed ils dumbravuschs erueschan il resultat da la votaziun e communitgeschan quest a la
 
 protocollista u al protocollist per mauns da la presidenta u dal president.
+
 5 Sche 25 commembras e commembers approveschan ina proposta correspundenta, succeda la votaziun per scrutini.
 6 Tar la votaziun finala davart projects constituziunals e davart sbozs da leschas vegnan quintadas e protocolladas er las
 
 abstenziuns da la vusch.
-
 7 Tar dumondas da grazia succeda la votaziun per scrutini.
 
 Art.
@@ -1341,6 +1351,7 @@ Tractament
 suenter l'inoltraziun.
 2 La regenza po proponer d'acceptar cumplainamain u parzialmain ina incumbensa, da la midar, stritgar u refusar.
 3 Il text da l'incumbensa po vegnir midà sin dumonda or dal ravugl dal cussegl grond u da la regenza.
+
 4 Cun decisiun da maioritad pon las sutsegnadras ed ils sutsegnaders:
 
 a)
@@ -1430,9 +1441,11 @@ far proposta.
 
 po fixar in termin per la posiziun da la regenza.
 F.
-Art.
 
 Iniziativa parlamentara
+
+Art.
+
 73
 
 Inoltraziun ed acceptaziun
@@ -1499,7 +1512,7 @@ Preparaziun da las elecziuns
 
 1 La conferenza da las presidentas e dals presidents fa ils scleriments necessaris per occupar ils uffizis tenor l'artitgel 36
 
-cifras 3 e 4 da la constituziun chantunala 9 .
+cifras 3 e 4 da la constituziun chantunala 11 .
 2 Propostas ston per regla vegnir inoltradas en scrit a la conferenza fin il pli tard dus mais avant l'elecziun. Sco
 
 documents ston vegnir agiuntads in curs da la vita da la persuna che candidescha sco er indicaziuns davart la scolaziun,
@@ -1532,6 +1545,7 @@ Art.
 Elecziun
 
 Las commembras ed ils commembers dal cussegl grond ston emplenir sezs ils cedels electorals e surdar quels
+
 persunalmain a las dumbravuschs u als dumbravuschs.
 Art.
 
@@ -1554,7 +1568,7 @@ Art.
 Dretg applitgabel
 
 Dumondas che n'èn betg regladas en l'urden da gestiun dal cussegl grond vegnan giuditgadas confurm al senn tenor las
-disposiziuns da la lescha davart ils dretgs politics en il chantun Grischun 10 .
+disposiziuns da la lescha davart ils dretgs politics en il chantun Grischun 12 .
 Art.
 
 81
@@ -1569,11 +1583,9 @@ elecziuns.
 ch'els na sajan betg commembras u commembers da la regenza u dal cussegl grond.
 
 3.
-
-SARAMENTAZIUN, EMPERMISCHUN D'UFFIZI
-
 Art.
 
+SARAMENTAZIUN, EMPERMISCHUN D'UFFIZI
 82
 
 Commembras e commembers da la regenza
@@ -1606,11 +1618,9 @@ Sch'ina commembra u sch'in commember da las autoritads che sto far ses sarament 
 cussegl grond na po betg arrivar, vegn la presidenta u il president dal cussegl grond a far la saramentaziun u
 l'empermischun d'uffizi davant questa autoritad tar l'entrada en uffizi.
 V.
-
-Disposiziuns finalas
-
 Art.
 
+Disposiziuns finalas
 85
 
 Aboliziun dal dretg vertent
@@ -1618,19 +1628,19 @@ Aboliziun dal dretg vertent
 Cun l'entrada en vigur da quest urden da gestiun vegnan abolids ils suandants relaschs:
 1.
 
-urden da gestiun dal cussegl grond dals 29 da matg 1956 11 ;
+urden da gestiun dal cussegl grond dals 29 da matg 1956 13 ;
 
 2.
 
-ordinaziun davart l'indemnisaziun dals commembers e da las fracziuns dal cussegl grond dals 31 da matg 1972 12 ;
+ordinaziun davart l'indemnisaziun dals commembers e da las fracziuns dal cussegl grond dals 31 da matg 1972 14 ;
 
 3.
 
-reglament per la cumissiun da gestiun dal cussegl grond dals 26 da settember 1994 13 ;
+reglament per la cumissiun da gestiun dal cussegl grond dals 26 da settember 1994 15 ;
 
 4.
 
-reglament per la cumissiun da giustia dal cussegl grond dals 5 d'october 1998 14 .
+reglament per la cumissiun da giustia dal cussegl grond dals 5 d'october 1998 16 .
 
 Art.
 
@@ -1640,6 +1650,7 @@ Entrada en vigur
 
 Quest urden da gestiun entra en vigur il medem mument sco la lescha davart il cussegl grond.
 annotaziun finala
+
 1
 
 PCG 2005/2006, 818
@@ -1662,36 +1673,46 @@ DG 170.100
 
 6
 
-DG 170.100
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; entrà en vigur il 1. da
+matg 2007
 
 7
 
-abolì tenor PCG 2005/2006, 1299; M dals 7 da mars 2006, 1200; entrà en vigur il 1. da schaner 2007
+DG 170.100
 
 8
 
-DG 170.100
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; entrà en vigur il 1. da
+matg 2007
 
 9
 
-DG 110.100
+abolì tenor PCG 2005/2006, 1299; M dals 7 da mars 2006, 1200; entrà en vigur il 1. da schaner 2007
 
 10
 
-DG 150.100
+DG 170.100
 
 11
 
-vDG 67; CUL 1967, 358, CUL 1971, 12, CUL 1972, 6 e 116 sco er ulteriuras midadas tenor il register da la CUL
+DG 110.100
 
 12
 
-CUL 1972, 136, CUL 1974, 658 ed ulteriuras midadas tenor il register da la CUL
+DG 150.100
 
 13
 
-CUL 1994, 3205
+vDG 67; CUL 1967, 358, CUL 1971, 12, CUL 1972, 6 e 116 sco er ulteriuras midadas tenor il register da la CUL
 
 14
+
+CUL 1972, 136, CUL 1974, 658 ed ulteriuras midadas tenor il register da la CUL
+
+15
+
+CUL 1994, 3205
+
+16
 
 FUC 2000, 658 e CUL 2003, 1490

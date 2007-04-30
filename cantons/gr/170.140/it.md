@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50112/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/50117/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -263,8 +263,8 @@ lo stanziamento di crediti per spese straordinarie alle commissioni;
 
 p)
 
-il controllo formale degli interventi parlamentari, nonché la loro eventuale trasmissione ad un organo del Gran
-Consiglio;
+il controllo formale degli interventi parlamentari, nonché la loro
+eventuale trasmissione ad un organo del Gran Consiglio;
 
 q)
 
@@ -508,7 +508,7 @@ si informa a posteriori circa l'attività amministrativa e l'andamento degli aff
 
 c)
 
-esamina in via preliminare il resoconto cantonale e altri rapporti a destinazione del Gran Consiglio;
+6 esamina in via preliminare altri rapporti a destinazione del Gran Consiglio;
 
 d)
 
@@ -521,7 +521,7 @@ controlla se si è tenuto conto delle osservazioni da essa fatte in precedenti r
 
 f)
 
-istruisce ai sensi dell'articolo 56 della legge sul Gran Consiglio 6 i ricorsi di vigilanza contro il Governo indirizzati al
+istruisce ai sensi dell'articolo 56 della legge sul Gran Consiglio 7 i ricorsi di vigilanza contro il Governo indirizzati al
 Gran Consiglio.
 
 3 La Commissione della gestione in qualità di istanza di verifica delle finanze:
@@ -532,7 +532,7 @@ controlla l'intera gestione finanziaria e si occupa del suo sviluppo a lungo ter
 
 b)
 
-esamina il preventivo, le domande di credito aggiuntivo e il consuntivo;
+8 esamina il preventivo, le domande di credito aggiuntivo e il rapporto di gestione;
 
 c)
 
@@ -552,7 +552,7 @@ ultime al Gran Consiglio per la decisione.
 
 a)
 
-…7
+…9
 
 b)
 
@@ -563,7 +563,6 @@ Il Gran Consiglio può attribuire alla Commissione della gestione ulteriori comp
 5 Decreti e decisioni del Governo, dei Dipartimenti e degli uffici non possono essere né abrogati né modificati dalla
 
 Commissione della gestione.
-
 Art.
 
 23
@@ -638,7 +637,7 @@ convalida delle elezioni del Governo;
 
 c)
 
-riscorsi al Gran Consiglio ai sensi dell'articolo 52 della legge sul Gran Consiglio 8 ;
+riscorsi al Gran Consiglio ai sensi dell'articolo 52 della legge sul Gran Consiglio 10 ;
 
 d)
 
@@ -669,6 +668,7 @@ del Gran Consiglio.
 2 In merito ad affari importanti la Commissione di giustizia e sicurezza informa il Gran Consiglio durante l'anno e se
 
 necessario formula proposte.
+
 3 La Commissione di giustizia e sicurezza può informare, tramite estratti dei protocolli, gli uffici competenti in merito ad
 
 importanti affari trattati.
@@ -1002,8 +1002,8 @@ annunciato e motivato l'assenza al presidente del Gran Consiglio. Anche chi è a
 seduta.
 3 In caso di frequente assenza ingiustificata da parte di un membro durante le sedute, la Conferenza dei presidenti
 
-decide dopo un unico ammonimento circa il diritto al versamento della diaria. In caso di malattia durante la seduta non vi
-è perdita della diaria.
+decide dopo un unico ammonimento circa il diritto al versamento della diaria. In caso di malattia durante la seduta non
+vi è perdita della diaria.
 Art.
 
 46
@@ -1106,9 +1106,11 @@ della sua proposta.
 
 richiedere che le vengano trasmesse per l'esame preliminare.
 C.
-Art.
 
 Interventi
+
+Art.
+
 54
 
 Discussione
@@ -1240,9 +1242,9 @@ Art.
 Procedura
 
 1 Il riesame delle decisioni del Gran Consiglio è possibile solo nella sessione in cui esse sono state prese.
-2 Il riesame deve essere accordato, se ciò viene deciso da due terzi dei votanti. Per la votazione della proposta materiale
+2 Il riesame deve essere accordato, se ciò viene deciso da due terzi dei votanti. Per la votazione della proposta
 
-è sufficiente la maggioranza dei voti, se non è prescritto altrimenti.
+materiale è sufficiente la maggioranza dei voti, se non è prescritto altrimenti.
 3 Per il riesame di decisioni concernenti il regolamento organico è sufficiente la maggioranza semplice.
 4 Le decisioni del Gran Consiglio, per le quali è escluso un riesame ai sensi del capoverso 1, possono essere modificate
 
@@ -1354,9 +1356,11 @@ Nell'ambito di un rapporto sui lavori finanziari e di vigilanza la Commissione d
 di incarichi. Quando il Governo formula un progetto basato su un incarico, propone lo stralcio dello stesso già nel
 messaggio.
 C.
-Art.
 
 Interpellanza
+
+Art.
+
 70
 
 Procedura
@@ -1474,7 +1478,7 @@ Preparazione delle elezioni
 
 1 La Conferenza dei presidenti procede ai chiarimenti necessari per l'occupazione delle cariche di cui all'articolo 36
 
-numeri 3 e 4 della Costituzione cantonale 9 .
+numeri 3 e 4 della Costituzione cantonale 11 .
 
 2 Di regola le proposte devono essere presentate alla Conferenza in forma scritta, al più tardi due mesi prima
 
@@ -1525,7 +1529,7 @@ Art.
 Diritto applicabile
 
 Le questioni che non sono disciplinate nel regolamento organico del Gran Consiglio, si giudicano per analogia secondo
-le disposizioni della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni 10 .
+le disposizioni della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni.
 Art.
 
 81
@@ -1571,7 +1575,6 @@ Eccezioni
 Qualora un membro delle autorità, tenuto a prestare giuramento o promessa dinanzi al Gran Consiglio, non possa
 presentarsi, il presidente del Gran Consiglio lo farà giurare o promettere davanti a questa autorità al momento della sua
 entrata in carica.
-
 V.
 
 Disposizioni finali
@@ -1585,19 +1588,19 @@ Abrogazione del diritto previgente
 Con l'entrata in vigore del presente regolamento organico vengono abrogati i seguenti atti normativi:
 1.
 
-Regolamento organico del Gran Consiglio del 29 maggio 1956 11 ;
+Regolamento organico del Gran Consiglio del 29 maggio 1956 12 ;
 
 2.
 
-Ordinanza sulle indennità dei deputati e delle frazioni del Gran Consiglio del 31 maggio 1972 12 ;
+Ordinanza sulle indennità dei deputati e delle frazioni del Gran Consiglio del 31 maggio 1972 13 ;
 
 3.
 
-Regolamento per la Commissione di gestione del Gran Consiglio del 26 settembre 1994 13 ;
+Regolamento per la Commissione di gestione del Gran Consiglio del 26 settembre 1994 14 ;
 
 4.
 
-Regolamento per la Commissione di giustizia del Gran Consiglio del 5 ottobre 1998 14 .
+Regolamento per la Commissione di giustizia del Gran Consiglio del 5 ottobre 1998 15 .
 
 Art.
 
@@ -1629,36 +1632,40 @@ CSC 170.100
 
 6
 
-CSC 170.100
+Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; entrato in vigore il 1° mag. 2007
 
 7
 
-Abrogazione giusta PGC 2005/2006, 1299; M del 7 mar. 2006; 1200; entrata in vigore il 1° gen. 2007
+CSC 170.100
 
 8
 
-CSC 170.100
+Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; entrato in vigore il 1° mag. 2007
 
 9
 
-CSC 110.100
+Abrogazione giusta PGC 2005/2006, 1299; M del 7 mar. 2006; 1200; entrata in vigore il 1° gen. 2007
 
 10
 
-CSC 150.100
+CSC 170.100
 
 11
 
-aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 e 116, nonché altre modifiche secondo indice AGS
+CSC 110.100
 
 12
 
-AGS 1972, 136, AGS 1974, 658 e altre modifiche secondo indice AGS
+aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 e 116, nonché altre modifiche secondo indice AGS
 
 13
 
-AGS 1994, 3205
+AGS 1972, 136, AGS 1974, 658 e altre modifiche secondo indice AGS
 
 14
+
+AGS 1994, 3205
+
+15
 
 FUC 2000, 658 e AGS 2003, 1490
