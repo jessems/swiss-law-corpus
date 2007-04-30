@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "711.1"
-title: "Verordnung zum Gesetz vom 3. Oktober 1965 über die Enteignung"
+title: "Verordnung über die Enteignung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108549/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/108562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20449"
 format: "pdf"
 ---
@@ -12,8 +12,7 @@ format: "pdf"
 711.1
 2. September 1966
 
-Verordnung
-zum Gesetz vom 3. Oktober 1965 über die Enteignung
+Verordnung über die Enteignung (EntV) [Titel Fassung vom 28. 3. 2007]
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 59 des Gesetzes vom 3. Oktober 1965 über die Enteignung [BSG 711.0],
 beschliesst:
@@ -104,55 +103,14 @@ Art. 5
 vom 27. 11. 2004]
 2 ... [Aufgehoben am 27. 11. 2004]
 
-Art. 6 [Fassung vom 23. 9. 1987]
-1 Das Taggeld der Mitglieder der Schätzungskommission beträgt 245 Franken [Fassung vom 13. 1. 2007] .
-2 Als Berichterstatter erhält das Mitglied zudem eine Entschädigung von 245 bis 492 Franken [Fassung
-
-vom 13. 1. 2007] für jedes behandelte Geschäft. Die Entschädigung wird vom Präsidenten der
-
-Schätzungskommission nach der Bedeutung und dem Umfang des Geschäftes festgelegt.
-3 In sehr umfangreichen und schwierigen Fällen kann der Präsident der Schätzungskommission dem
-
-Referenten mit Zustimmung der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] eine
-höhere Entschädigung bewilligen.
-4 Die übrigen Mitglieder erhalten für das Aktenstudium eine Entschädigung von 68 Franken [Fassung vom
-
-13. 1. 2007] pro Geschäft.
-5 Hat ein Mitglied aufgrund einer Verfügung des Präsidenten durch persönliche Erhebungen besondere
-
-Fachfragen abzuklären oder an einer Instruktionsverhandlung teilzunehmen, so hat es Anspruch auf das
-ordentliche Taggeld.
-6 Fällt das Geschäft vor der Urteilsberatung dahin, so kann die Entschädigung gekürzt werden.
-7 Die Justiz-, Gemeinde- und Kirchendirektion ist im Einvernehmen mit der Finanzdirektion befugt, die
-
-Ansätze alle zwei Jahre zu überprüfen und, wenn nötig, den veränderten Verhältnissen anzupassen.
-Art. 7
-1 Präsident und Vizepräsident erhalten neben dem Taggeld eine feste Entschädigung für die
-
-Prozessinstruktion, die halbjährlich nach Massgabe der geleisteten Arbeit durch die Justiz-, Gemeindeund Kirchendirektion festgesetzt wird.
-2 Präsident und Vizepräsident haben die Justiz-, Gemeinde- und Kirchendirektion halbjährlich über
-
-Arbeits- und Zeitaufwand schriftlich zu orientieren.
-3 Falls der Präsident, der Vizepräsident oder der Sekretär nicht Mitarbeiter der kantonalen Verwaltung
-
-sind, erhalten sie zusätzlich eine Entschädigung für Telefonauslagen und Infrastrukturkosten. [Fassung
-vom 27. 11. 2004]
-
-Art. 8
-1 Der Sekretär ist der Rechnungsführer der Kommission.
-2 Er erhält das gleiche Taggeld wie die Kommissionsmitglieder.
-3 Für jeden Streitfall ist ihm zudem für Aktenstudium und Motivierung eine Entschädigung von 240
-
-Franken [Fassung vom 25. 1. 1994] auszurichten.
-4 In umfangreichen und schwierigen Streitfällen kann die Justiz-, Gemeinde- und Kirchendirektion dem
-
-Sekretär auf Antrag des Kommissionspräsidenten für die Motivierung eine Sonderentschädigung
-zusprechen.
+Art. 6
+... [Aufgehoben am 28. 3. 2007]
+Art. 7 [Fassung vom 28. 3. 2007]
+Präsident und Vizepräsident haben die Justiz-, Gemeinde- und Kirchendirektion halbjährlich über Arbeitsund Zeitaufwand schriftlich zu orientieren.
+Art. 8 [Fassung vom 28. 3. 2007]
+Der Sekretär ist der Rechnungsführer der Kommission.
 Art. 9
-
-1 Sämtliche Mitglieder und der Sekretär der Schätzungskommission erhalten als Entschädigung für die
-
-Reise an den Gerichtstagungsort Ersatz der Bahnauslagen erster Klasse.
+1 ... [Aufgehoben am 28. 3. 2007]
 2 Für die Teilnahme an Instruktionsverhandlungen (Augenscheine usw.) wird eine
 
 Kilometerentschädigung ausgerichtet, die dem jeweils gültigen Höchstansatz gemäss den vom
@@ -191,6 +149,7 @@ Kirchendirektion bestimmt den Standort des zentralen Archives. [Fassung vom 27. 
 Art. 12
 Die Präsidenten haben der Justiz-, Gemeinde- und Kirchendirektion zuhanden des Grossen Rates jeweils
 bis Ende Januar einen Bericht über das abgelaufene Geschäftsjahr zuzustellen.
+
 Art. 13 [Eingefügt am 25. 4. 1967]
 Vom Tage der Bekanntmachung der Einleitung des Verfahrens an kann der Enteigner gegen Ausweis
 über die Benachrichtigung der zu Enteignenden den Bann im Sinne von Artikel 31 Enteignungsgesetz
@@ -214,7 +173,6 @@ GS 1971/442, in Kraft 1. 1. 1972
 1.12.1972 B
 GS 1972/462, in Kraft 1. 1. 1973
 15.1.1974 B
-
 [Beschluss der Justizdirektion im Einvernehmen mit der Finanzdirektion] GS 1974/16, in Kraft 1. 1. 1974
 
 30.12.1974 B
@@ -241,6 +199,7 @@ werden.
 2.12.1992 V
 GS 1992/440, in Kraft am 31. 12. 1992
 10.11.1993 V
+
 GS 1993/682, in Kraft am 1. 1. 1994
 25.1.1994 V
 BAG 94–25, in Kraft am 1. 1. 1994
@@ -252,3 +211,5 @@ BAG 03–35, in Kraft am 1. 1. 2003
 BAG 05–5, in Kraft am 1. 3. 2005
 13.1.2007 V
 BAG 07–31, in Kraft am 1. 1. 2007
+28.3.2007 V
+BAG 07–41, in Kraft am 1. 5. 2007
