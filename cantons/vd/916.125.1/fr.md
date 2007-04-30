@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "916.125.1"
 title: "RÈGLEMENT sur la limitation de la production et le contrôle officiel de la vendange"
 lang: "fr"
-version: "2001-06-18"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a798c0bb-1c94-4f0c-b25d-d4332b70531a/html"
+version: "2007-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4ad12a23-d281-45fc-9733-521e30d04e85/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21824"
 format: "portal-html"
 ---
@@ -61,15 +61,15 @@ arrête
 
 ###### Art. 3 Contenu[^5]
 
-<sup>1</sup> Au regard de chaque parcelle, le registre cantonal des vignes indique:
+<sup>1</sup> Au regard de chaque parcelle, le registre cantonal des vignes indique :
 
-- a. la commune de situation;
-- b. les nom, prénom(s) et adresse du propriétaire et, le cas échéant, ceux du locataire ou du fermier;
-- c. le numéro de référence;
-- d. les indications cadastrales (folio, numéro, nom local);
-- e. l'appellation, au sens du règlement du 19 juin 1985 sur les appellations d'origine des vins vaudois[^6] ;
-- f. la surface totale viticole cadastrée, exprimée en mètres carrés;
-- g. la surface occupée par cépage, exprimée en mètres carrés;
+- a. la commune de situation ;
+- b. les nom, prénom(s) et adresse du propriétaire et, le cas échéant, ceux du locataire ou du fermier ;
+- c. le numéro de référence ;
+- d. les indications cadastrales (folio, numéro, nom local) ;
+- e. la ou les appellations au sens du règlement du 19 juin 1985 sur les appellations d'origine des vins vaudois[^6] . L'article 13 du présent règlement définit les conditions auxquelles plusieurs catégories de vins peuvent être produites sur une même parcelle;
+- f. la surface totale viticole cadastrée, exprimée en mètres carrés ;
+- g. la surface occupée par cépage, exprimée en mètres carrés ;
 - h. la désignation du ou des cépage(s).
 
 <sup>2</sup> Chaque propriétaire ou son représentant doit attester de l'exactitude des déclarations.
@@ -160,7 +160,11 @@ numéro de division.
 
 ###### Art. 13 Obligations des propriétaires[^15]
 
-<sup>1</sup> Sur chaque acquit initial doit être indiquée clairement la catégorie unique choisie par l'ayant droit à laquelle est affectée la surface figurant sur l'acquit concerné.
+<sup>1</sup> Sur chaque acquit initial ou partiel doit être indiquée clairement la catégorie unique choisie par l'ayant droit à laquelle est affectée la surface figurant sur l'acquit concerné.
+
+<sup>2</sup> Lorsque de la vendange destinée à l'élaboration de vins de catégories 1 et 2 est simultanément produite sur une seule et même parcelle cadastrale, le périmètre de la fraction de cette parcelle réservée à la production de vin de catégorie 2 doit être clairement balisé.
+
+<sup>3</sup> Chaque parcelle concernée par les dispositions de l'alinéa 2 du présent article doit être balisée et déclarée par les propriétaires ou exploitants à l'office cantonal de la viticulture jusqu'au 10 septembre de chaque année.
 
 ###### Art. 14[^16]
 
@@ -439,7 +443,7 @@ Après consultation de la Communauté interprofessionnelle du vin vaudois, le D�
 [^2]: Abrogé par loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
 [^3]: Loi du 21.11.1973 sur la viticulture (BLV 916.125)
 [^4]: Historique: Modif. 10 du 17.03.2021 (Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1-3; entrée en vigueur au 01.04.2021; Introduction Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^5]: Historique: Modif. 6 du 25.04.2007 (Modification Al. 1 e; entrée en vigueur au 01.05.2007; Introduction Art. 13, Al. 2-3; entrée en vigueur au 01.05.2007) / Modif. 7 du 29.06.2011 (Modification Al. 1 e; entrée en vigueur au 01.07.2011; Introduction Art. 18, Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 30, Al. 2; entrée en vigueur au 01.07.2011) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Modification Al. 1, a-h; entrée en vigueur au 01.04.2021; Introduction Al. 1, i-n; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
+[^5]: Historique: Modif. 6 du 25.04.2007 (Modification Al. 1 e; entrée en vigueur au 01.05.2007) / Modif. 7 du 29.06.2011 (Modification Al. 1 e; entrée en vigueur au 01.07.2011; Introduction Art. 18, Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 30, Al. 2; entrée en vigueur au 01.07.2011) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Modification Al. 1, a-h; entrée en vigueur au 01.04.2021; Introduction Al. 1, i-n; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
 [^6]: Règlement du 19.06.1985 sur les appellations d'origine des vins vaudois ( BLV 916.125.4), abrogé par règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
 [^7]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Introduction Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
 [^8]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Abrogation tArt; entrée en vigueur au 01.04.2021; Abrogation Al. 1; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
