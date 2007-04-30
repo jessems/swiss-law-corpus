@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Verordnung vom 25. April 2001 über die Pflichtlagerhaltung von Getreide, Spezialgetreide sowie von Energie- und Proteinträgern zu Futterzwecken (Getreidepflichtlagerverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Proteinträgern zu Futterzwecken
 531.215.17
 
 (Getreidepflichtlagerverordnung)
-vom 25. April 2001 (Stand am 2. August 2006)
+vom 25. April 2001 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 52, 53, 55 und 57 des Landesversorgungsgesetzes
@@ -47,15 +47,18 @@ a.
 
 Warenmengen bis zu 20 kg brutto;
 
-b.
+b.3
 
-im Reisenden- und Grenzverkehr Waren des privaten Bedarfs.
+Waren des privaten Bedarfs im Reiseverkehr.
 
 AS 2001 1451
 1
 SR 531
 2
 Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
+3
+Fassung gemäss Anhang 4 Ziff. 12 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 1
 
@@ -75,7 +78,7 @@ Pflichtlager an diesen Waren zu halten.
 sind (Art. 7) oder Waren einführen, die nicht an Pflichtlager gelegt werden müssen
 (Art. 9), wird eine GEB erteilt, wenn sie sich schriftlich verpflichten, die gleichen
 finanziellen Leistungen zu erbringen, wie sie sich aus einem entsprechenden Pflichtlagervertrag ergeben würden.
-Art. 43
+Art. 44
 
 Entzug und Verweigerung von Einfuhrbewilligungen
 
@@ -99,31 +102,31 @@ Zollgebietes ein Pflichtlager an Waren nach Absatz 1 zu halten.
 3 Als Inland gelten das schweizerische Staatsgebiet und die Zollanschlussgebiete,
 
 nicht jedoch die Zollausschlussgebiete.
-4 Getreide nach Absatz 1, das in den zollrechtlichen Wirtschaftszonen (Art. 58 Zoll-
+4 Getreide nach Absatz 1, das in den ausserhalb des Zollgebiets liegenden Grenz-
 
-gesetz vom 1. Okt. 19254) produziert wurde, ist den inländischen Waren gleichgestellt, sofern es im Inland in Verkehr gebracht wird.
-Art. 65
+zonen produziert wurde, ist den inländischen Waren gleichgestellt, sofern es im
+Inland in Verkehr gebracht wird.5
 
-Meldepflichten
-
-1 Der Müller, der Waren nach Artikel 5 Absatz 1 zum ersten Mal in Verkehr bringt,
-
-muss der réservesuisse unverzüglich und unaufgefordert davon Kenntnis geben.
-
-3
 4
 5
 
 2
 
 Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
-SR 631.0
-Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
+Fassung gemäss Anhang 4 Ziff. 12 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 Getreidepflichtlagerverordnung
 
+Art. 66
+
 531.215.17
 
+Meldepflichten
+
+1 Der Müller, der Waren nach Artikel 5 Absatz 1 zum ersten Mal in Verkehr bringt,
+
+muss der réservesuisse unverzüglich und unaufgefordert davon Kenntnis geben.
 2 Müller, die zur Pflichtlagerhaltung verpflichtet sind, haben der réservesuisse nach
 
 den Weisungen des BWL periodisch über Art und Menge der in Verkehr gebrachten
@@ -165,6 +168,9 @@ Ausmass und Qualität der Pflichtlager
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD) bestimmt nach Anhören
 der beteiligten Wirtschaftskreise:
+
+6
+
 a.
 
 diejenigen Waren im Anhang 1, die an Pflichtlager gelegt werden müssen;
@@ -173,19 +179,20 @@ b.
 
 das Ausmass und die Qualität der Pflichtlager sowie die Bemessungsgrundlagen, nach denen der Umfang der Pflichtlager der einzelnen Halter festgelegt wird.
 
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
+
+3
+
+531.215.17
 Art. 10
+
+Wirtschaftliche Verteidigung
 
 Periodische Meldungen
 
 Der Pflichtlagerhalter muss periodisch nach den Weisungen des BWL seine gesamten Lagerbestände (Pflichtlager und freiwillig angelegte Vorräte) an den im
 Anhang 1 aufgeführten Waren melden.
-
-3
-
-531.215.17
 Art. 11
-
-Wirtschaftliche Verteidigung
 
 Kontrollen
 
@@ -195,7 +202,7 @@ unterlagen von Firmen und Betrieben nehmen und deren Geschäftsräumlichkeiten,
 Plätze, Lagerräume, Silos und Transportmittel überprüfen und kontrollieren.
 2 Es kann die Überprüfung der Voraussetzungen der Lagerpflicht sowie die damit
 
-verbundenen Befugnisse der réservesuisse oder Dritten übertragen.6
+verbundenen Befugnisse der réservesuisse oder Dritten übertragen.7
 
 5. Abschnitt: Schlussbestimmungen
 Art. 12
@@ -210,9 +217,9 @@ Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. Juli 19837 über die Pflichtlagerhaltung von Futtermitteln,
+Die Verordnung vom 6. Juli 19838 über die Pflichtlagerhaltung von Futtermitteln,
 Mahlhafer, Mahlgerste und Essmais wird aufgehoben.
-Art. 148
+Art. 149
 
 Übergangsbestimmungen
 
@@ -224,9 +231,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2001 in Kraft.
 
-6
 7
 8
+9
 
 4
 
@@ -237,12 +244,12 @@ Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmas
 Getreidepflichtlagerverordnung
 
 531.215.17
-Anhang 19
+Anhang 110
 (Art. 1 Abs. 1)
 
 Warenliste
 1. Getreide
-Zolltarif-Nr.10
+Zolltarif-Nr.11
 
 Warenbezeichnung
 
@@ -250,9 +257,9 @@ Warenbezeichnung
 
 Weizen und Mengkorn:
 – Hartweizen, zur menschlichen Ernährung, innerhalb des Zollkontingents
-(K-Nr.26)11 eingeführt
+(K-Nr.26)12 eingeführt
 – andere, zur menschlichen Ernährung, innerhalb des Zollkontingents
-(K-Nr.27)12 eingeführt
+(K-Nr.27)13 eingeführt
 Roggen, zur menschlichen Ernährung, innerhalb des Zollkontingents
 (K-Nr.27)12 eingeführt
 Körnersorghum, zur menschlichen Ernährung, innerhalb des Zollkontingents
@@ -281,11 +288,11 @@ Buchweizen, Hirse, Triticale und anderes Getreide:
 
 2. ...
 
-9
-
 10
+
 11
 12
+13
 
 Bereinigt gemäss Anhang Ziff. 4 der V vom 3. Juli 2001 (AS 2001 2091), Ziff. I
 der V des EVD vom 21. Jan. 2004 (AS 2004 639), vom 5. Juli 2004 (AS 2004 3865),
@@ -1582,7 +1589,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 Getreidepflichtlagerverordnung
 
 531.215.17
-Anhang 213
+Anhang 214
 (Art. 7)
 
 Mengenliste zur Befreiung von der Lagerpflicht
@@ -1603,7 +1610,7 @@ bringt.
 Wer pro Kalenderjahr als Importeur weniger als 2000 t Energie- und Proteinträger
 nach Anhang 1 Ziffer 3 einführt, ist von der Pflicht zum Abschluss eines obligatorischen Pflichtlagervertrags befreit.
 
-13
+14
 
 Bereinigt gemäss Ziff. I der V des EVD vom 21. Jan. 2004, in Kraft seit 1. Juli 2004
 (AS 2004 639).
