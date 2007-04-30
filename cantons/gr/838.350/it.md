@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "838.350"
 title: "Kaminfegertarif"
 lang: "it"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/41028/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/41031/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7870"
 format: "pdf"
 ---
@@ -157,23 +157,29 @@ a)
 
 Straordinari (18.00-20.00, 06.00-07.00)
 
-+ 25 %
++
+
+25 %
 
 b)
 
 Sabato e lavoro notturno (20.00-06.00)
 
-+ 50 %
++
+
+50 %
 
 c)
 
 Lavoro domenicale
 
-+ 100 %
-
 Art.
 
 14
+
++
+
+100 %
 
 Costi speciali
 
@@ -198,22 +204,20 @@ III.
 Art.
 
 Disposizioni finali
-16
+16 3
 
 Esecuzione
 
-Per quanto concerne l'applicazione della presente tariffa, l'Ufficio di polizia del fuoco dei Grigioni può impartire delle
-istruzioni.
+Per quanto concerne l'applicazione della presente tariffa, la polizia del fuoco può impartire delle istruzioni.
 Art.
 
 17
 
 Composizione di controversie
 
-1 Le contestazioni di fatture redatte sulla base della presente tariffa possono essere inoltrate all'Ufficio cantonale di
+1 4 Le contestazioni di fatture redatte sulla base della presente tariffa possono essere inoltrate alla polizia del fuoco,
 
-polizia del fuoco, tramite lo spazzacamino, entro 30 giorni dalla fatturazione, per la verifica e la composizione delle
-controversie.
+tramite lo spazzacamino, entro 30 giorni dalla fatturazione, per la verifica e la composizione delle controversie.
 2 Resta riservata la competenza del giudice civile.
 
 Art.
@@ -223,7 +227,7 @@ Art.
 Entrata in vigore
 
 La presente tariffa, compresa l'appendice, entra in vigore il 1o novembre 1995. Sostituisce la tariffa degli spazzacamini
-del 27 febbraio 1984. 3
+del 27 febbraio 1984. 5
 Appendice delle tariffe
 I.
 
@@ -234,13 +238,8 @@ Tempi prestabiliti
 RISCALDAMENTI CENTRALI (INCL. CAMINO E COLLEGAMENTI FINO A 3 M DI LUNGHEZZA)
 
 Potenza
-kW
-
-kcal/h
-
-Tempi prestabiliti in minuti
-(1 kW = 860 kcal/h)
-
+kW kcal/h Tempi prestabiliti
+(1 kW = 860 kcal/h) in minuti
 fino a
 
 –
@@ -251,9 +250,7 @@ fino a
 
 –
 
-25 800
-
-50
+25 800 50
 
 30,1
 
@@ -265,9 +262,7 @@ fino a
 
 –
 
-34 400
-
-60
+34 400 60
 
 40,1
 
@@ -279,9 +274,7 @@ fino a
 
 –
 
-43 000
-
-65
+43 000 65
 
 50,1
 
@@ -293,9 +286,7 @@ fino a
 
 –
 
-51 600
-
-70
+51 600 70
 
 60,1
 
@@ -307,9 +298,7 @@ fino a
 
 –
 
-60 200
-
-75
+60 200 75
 
 70,1
 
@@ -321,9 +310,7 @@ fino a
 
 –
 
-68 800
-
-80
+68 800 80
 
 80,1
 
@@ -335,9 +322,7 @@ fino a
 
 –
 
-77 400
-
-85
+77 400 85
 
 90,1
 
@@ -349,9 +334,7 @@ fino a
 
 –
 
-86 000
-
-90
+86 000 90
 
 100,1
 
@@ -363,9 +346,7 @@ fino a
 
 –
 
-129 000
-
-110
+129 000 110
 
 150.1
 
@@ -377,9 +358,7 @@ fino a
 
 –
 
-172 000
-
-125
+172 000 125
 
 200,1
 
@@ -391,9 +370,7 @@ fino a
 
 –
 
-215 000
-
-140
+215 000 140
 
 250,1
 
@@ -405,9 +382,7 @@ fino a
 
 –
 
-258 000
-
-155
+258 000 155
 
 300,1
 
@@ -419,9 +394,7 @@ fino a
 
 –
 
-301 000
-
-170
+301 000 170
 
 350,1
 
@@ -433,9 +406,7 @@ fino a
 
 –
 
-344 000
-
-180
+344 000 180
 
 400,1
 
@@ -447,9 +418,7 @@ fino a
 
 –
 
-387 000
-
-190
+387 000 190
 
 450,1
 
@@ -461,9 +430,7 @@ fino a
 
 –
 
-430 000
-
-200
+430 000 200
 
 500,1
 
@@ -475,9 +442,7 @@ fino a
 
 –
 
-516 000
-
-210
+516 000 210
 
 600,1
 
@@ -489,9 +454,7 @@ fino a
 
 –
 
-602 000
-
-220
+602 000 220
 
 700,1
 
@@ -503,9 +466,7 @@ fino a
 
 –
 
-688 000
-
-230
+688 000 230
 
 800,1
 
@@ -517,23 +478,17 @@ fino a
 
 –
 
-774 000
-
-240
+774 000 240
 
 900,1
 
 –
 
-1 000
-
-774 001
+1 000 774 001
 
 –
 
-860 000
-
-250
+860 000 250
 
 Impianti della potenza superiore a 1 000 kW
 
@@ -552,22 +507,21 @@ Pulizia di impianti di filtrazione
 
 2.
 
-RISCALDAMENTI CENTRALI CON FORNELLO, CON STUFA IN MAIOLICA E CON FORNO DI COTTURA, 3
+6 Riscaldamenti centrali con fornello, con stufa in maiolica e con forno di cottura, 3 tiraggi inclusi
 
-secondo tempo impiegato
-
-TIRAGGI INCLUSI
 fino a 20 kW
 
 (17 200 kcal/h)
 
-a partire da 20,1 kW
+45
 
-40
+secondo tempo impiegato
+
+a partire da 20,1 kW
 
 (17 201 kcal/h)
 
-50
+55
 
 Supplemento per ogni ulteriore tiraggio
 
@@ -576,13 +530,15 @@ Supplemento per ogni ulteriore tiraggio
 (2 tiraggi inferiori a 50 cm cadauno vengono considerati come 1 tiraggio)
 Supplemento per forni di cottura
 
+3.
+
 4
 
-3. STUFE, STUFE CON PANCHINA, STUFE MOBILI, STUFE IN MAIOLICA, SCALDABAGNI, FORNI DI COTTURA
-E SIMILI
+7 Stufe, stufe con panchina, stufe mobili, stufe in maiolica, scaldabagni, forni di cottura e simili
+
 Tasso base incluso un tiraggio
 
-10
+12
 
 Supplemento per ogni ulteriore tiraggio
 
@@ -607,11 +563,11 @@ Supplemento per scaldacqua e boiler incorporati
 
 5.
 
-FORNELLI A PIASTRE
+8 Fornelli a piastre
 
 fino a 30 dm2 di superficie
 
-16
+18
 
 Supplemento per ogni ulteriori 10 dm2
 
@@ -654,14 +610,15 @@ secondo tempo impiegato
 
 CAMINI E COLLEGAMENTI
 
-Per i riscaldamenti centrali (cifra 1) i controlli e la pulizia dei camini e dei collegamenti di fino a 3 m di lunghezza sono
+9 Per i riscaldamenti centrali (cifra 1) i controlli e la pulizia dei camini e dei collegamenti di fino a 3 m di lunghezza sono
 compresi nei rispettivi tempi prestabiliti. I collegamenti più lunghi vengono fatturati secondo la posizione 8.4. Per tutti i
-
 riscaldamenti centrali speciali (cifra 2) e gli impianti di combustione autonomi (cifra 3-7), il controllo e la pulizia del
-camino e dei collegamenti di oltre 3 m di lunghezza vengono fatturati separatamente.
+camino e dei collegamenti di oltre 1 m di lunghezza vengono fatturati separatamente.
+
 8.1
 
 Camini
+
 fino a 9,00 m di lunghezza
 
 12
@@ -684,11 +641,11 @@ Pulizia a fuoco
 
 8.4
 
-Collegamenti
+10 Collegamenti
 
 secondo tempo impiegato
 
-3,00 m-5,00 m di lunghezza
+1,00 m-5,00 m di lunghezza
 
 6
 
@@ -713,6 +670,8 @@ Impianti di combustione e di evacuazione fumi
 
 10.
 
+secondo tempo impiegato
+
 IMPIANTI AZIENDALI A GAS
 
 Non destinati al riscaldamento dell'ambiente,
@@ -735,24 +694,21 @@ SECONDO TEMPO IMPIEGATO
 12
 
 a partire dal 1o gennaio 1998
-III.
-
-secondo tempo impiegato
 
 15
 
-Pulizia con sostanze alcaline
+11 Pulizia con sostanze alcaline
 
-I maggiori costi devono comportare al massimo il 50 percento dei costi della pulizia meccanica senza tassa base. Nei
-costi sono inclusi il dispendio supplementare di tempo, il materiale e i costi dello smaltimento.
+III.
+
+I maggiori costi della pulizia con sostanze alcaline devono comportare al massimo il 50 percento dei costi della pulizia
+meccanica senza tassa base. Nei costi sono inclusi il dispendio supplementare di tempo e il materiale. I costi dello
+smaltimento possono essere fatturati al prezzo di costo.
+12 Tassi di retribuzione (senza imposta sul valore aggiunto)
+
 IV.
 
-4 Tassi di retribuzione (senza imposta sul valore aggiunto)
-
-Dispendio di
-tempo
-
-al minuto
+Dispendio di tempo
 
 Maestro + operaio
 
@@ -762,58 +718,17 @@ franchi
 
 franchi
 
-fino al 31 dicembre 1996
+al minuto
 
-1.03
-
-–.39
-
-fino al 31 dicembre 1997
-
-1.05
-
-–.40
-
-a partire dal 1o gennaio 1998
-
-1.08
-
-–.41
+1.183
 
 all'ora
 
-a partire dal 1° aprile 2002
+71.–
 
-1.134
+–.467
+28.–
 
-–.43
-
-fino al 31 dicembre 1996
-
-61.70
-
-23.40
-
-fino al 31 dicembre 1997
-
-63.30
-
-24.–
-
-a partire dal 1o gennaio 1998
-
-65.–
-
-24.60
-
-a partire dal 1° aprile 2002
-
-68.–
-
-25.80
-
-Il graduale aumento annuo della tariffa, secondo direttiva dell'addetto alla sorveglianza dei prezzi non deve essere
-superiore al 10 percento
 Note finali
 1
 
@@ -825,8 +740,40 @@ Testo giusta DG del 14 feb. 2002; entrato in vigore il 1° apr. 2002
 
 3
 
-AGS 1984, 1248 e modifiche secondo indice alfabetico CSC
+Testo giusta DG del 24 apr. 2007; entrato in vigore il 1° mag. 2007
 
 4
 
-Testo giusta DG del 14 feb. 2002; entrato in vigore il 1° apr. 2002
+Testo giusta DG del 24 apr. 2007; entrato in vigore il 1° mag. 2007
+
+5
+
+AGS 1984, 1248 e modifiche secondo indice alfabetico CSC
+
+6
+
+Testo giusta DG del 24 apr. 2007; entrato in vigore il 1° mag. 2007
+
+7
+
+Testo giusta DG del 24 apr. 2007; entrato in vigore il 1° mag. 2007
+
+8
+
+Testo giusta DG del 24 apr. 2007; entrato in vigore il 1° mag. 2007
+
+9
+
+Testo giusta DG del 24 apr. 2007; entrato in vigore il 1° mag. 2007
+
+10
+
+Testo giusta DG del 24 apr. 2007; entrato in vigore il 1° mag. 2007
+
+11
+
+Testo giusta DG del 24 apr. 2007; entrato in vigore il 1° mag. 2007
+
+12
+
+Testo giusta DG del 24 apr. 2007; entrato in vigore il 1° mag. 2007
