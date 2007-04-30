@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Kernenergiegesetz vom 21. März 2003 (KEG)"
 short: "KEG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiegesetz
 732.1
 
 (KEG)
-vom 21. März 2003 (Stand am 13. Juni 2006)
+vom 21. März 2003 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 90 der Bundesverfassung1,
@@ -498,16 +498,15 @@ e.
 ein Plan für die Stilllegung oder ein Projekt für die Beobachtungsphase und
 ein Plan für den Verschluss der Anlage vorliegt.
 
-2 Für Anlagen, die einer Rahmenbewilligung bedürfen, wird die Baubewilligung
-
-zudem nur erteilt, wenn:
-
 7
 
 732.1
 
 Energie
 
+2 Für Anlagen, die einer Rahmenbewilligung bedürfen, wird die Baubewilligung
+
+zudem nur erteilt, wenn:
 a.
 
 der Gesuchsteller eine rechtskräftige Rahmenbewilligung hat;
@@ -593,13 +592,13 @@ e.
 
 die Anforderungen an Personal und Organisation erfüllt werden können;
 
-f.
-
-qualitätssichernde Massnahmen für sämtliche im Betrieb ausgeübten Tätigkeiten vorbereitet sind;
-
 732.1
 
 Kernenergie
+
+f.
+
+qualitätssichernde Massnahmen für sämtliche im Betrieb ausgeübten Tätigkeiten vorbereitet sind;
 
 g.
 
@@ -680,10 +679,6 @@ d.
 
 Nachprüfungen sowie systematische Sicherheits- und Sicherungsbewertungen während der ganzen Lebensdauer der Anlage durchführen;
 
-e.
-
-für ein Kernkraftwerk periodisch eine umfassende Sicherheitsüberprüfung
-vornehmen;
 SR 732.44
 
 9
@@ -691,6 +686,11 @@ SR 732.44
 732.1
 
 Energie
+
+e.
+
+für ein Kernkraftwerk periodisch eine umfassende Sicherheitsüberprüfung
+vornehmen;
 
 f.
 
@@ -758,7 +758,6 @@ bekannt gegeben werden.
 4 Der Bundesrat legt fest, wer dieser Kontrolle untersteht und regelt das Prüfverfah-
 
 ren. Er bezeichnet die Stelle, die das Prüfverfahren durchführt und die Daten bearbeitet und die Datensammlung anlegt.
-
 10
 
 732.1
@@ -2165,11 +2164,8 @@ b.
 
 in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
 
-c.
-
-nukleare Güter oder radioaktive Abfälle falsch deklariert oder bei der Ein-,
-Aus- oder Durchfuhr nicht anmeldet;
-
+c.27 nukleare Güter oder radioaktive Abfälle nicht oder nicht richtig zur Ein-,
+Aus- oder Durchfuhr anmeldet;
 d.
 
 nukleare Güter oder radioaktive Abfälle an einen anderen als an den in der
@@ -2220,16 +2216,22 @@ eine freigabepflichtige Handlung ohne Freigabe vornimmt.
 2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs Monaten oder
 
 Busse bis zu 100 000 Franken.
-3 Wer vorsätzlich oder fahrlässig andere Handlungen ohne Bewilligung vornimmt,
 
-die nach diesem Gesetz oder einer Ausführungsverordnung bewilligungspflichtig
-sind, wird mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 100 000 Franken bestraft.
+27
+
+Fassung gemäss Anhang Ziff. 13 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
+
 31
 
 732.1
 
 Energie
 
+3 Wer vorsätzlich oder fahrlässig andere Handlungen ohne Bewilligung vornimmt,
+
+die nach diesem Gesetz oder einer Ausführungsverordnung bewilligungspflichtig
+sind, wird mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 100 000 Franken bestraft.
 Art. 91
 
 Geheimnisverletzung
@@ -2286,23 +2288,18 @@ Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandel
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis 40 000 Franken.
 
-Art. 94
-
-Widerhandlungen in Geschäftsbetrieben
-
-Auf Widerhandlungen nach diesem Gesetz ist Artikel 6 des Bundesgesetzes vom
-22. März 197427 über das Verwaltungsstrafrecht anwendbar.
-
-27
-
 32
-
-SR 313.0
 
 732.1
 
 Kernenergie
 
+Art. 94
+
+Widerhandlungen in Geschäftsbetrieben
+
+Auf Widerhandlungen nach diesem Gesetz ist Artikel 6 des Bundesgesetzes vom
+22. März 197428 über das Verwaltungsstrafrecht anwendbar.
 Art. 95
 
 Auslandtat, Teilnahme an einer Auslandtat
@@ -2321,43 +2318,38 @@ Verjährung von Übertretungen
 
 Die Verfolgung von Übertretungen verjährt nach fünf Jahren. Die Verjährung kann
 durch Unterbrechung nicht um mehr als die Hälfte hinausgeschoben werden.
-Art. 9728
+Art. 9729
 
 Einziehung von Gegenständen
 
 Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die
 Einziehung der betreffenden Gegenstände, wenn keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Die eingezogenen Gegenstände sowie ein
 allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
-19. März 200429 über die Teilung eingezogener Vermögenswerte dem Bund.
-Art. 9830
+19. März 200430 über die Teilung eingezogener Vermögenswerte dem Bund.
+Art. 9831
 
 Einziehung von Vermögenswerten oder Ersatzforderungen
 
 Die eingezogenen Vermögenswerte oder die Ersatzforderungen verfallen unter
-Vorbehalt des Bundesgesetzes vom 19. März 200431 über die Teilung eingezogener
+Vorbehalt des Bundesgesetzes vom 19. März 200432 über die Teilung eingezogener
 Vermögenswerte dem Bund.
 Art. 99
 
 Verhältnis zum Strafgesetzbuch
 
 Im Übrigen sind für die Einziehung nach den Artikeln 97 und 98 die Artikel 58 und
-59 des Strafgesetzbuches32 anwendbar.
-Art. 100
-
-Gerichtsbarkeit, Anzeigepflicht
-
-1 Die Verfolgung und Beurteilung der Verbrechen und Vergehen nach den Arti-
-
-keln 88–92 unterstehen der Bundesstrafgerichtsbarkeit.
+59 des Strafgesetzbuches33 anwendbar.
 
 28
-
 29
+
 30
-
 31
-32
 
+32
+33
+
+SR 313.0
 Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung
 eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 als Art. 36b des Atomgesetzes
 vom 23. Dez. 1959 (SR 312.4).
@@ -2371,12 +2363,18 @@ SR 311.0. Heute: die Art. 69 und 70.
 33
 
 732.1
+Art. 100
 
 Energie
 
+Gerichtsbarkeit, Anzeigepflicht
+
+1 Die Verfolgung und Beurteilung der Verbrechen und Vergehen nach den Arti-
+
+keln 88–92 unterstehen der Bundesstrafgerichtsbarkeit.
 2 Übertretungen nach Artikel 93 werden vom Bundesamt verfolgt und beurteilt. Für
 
-das Verfahren gilt das Bundesgesetz vom 22. März 197433 über das Verwaltungsstrafrecht.
+das Verfahren gilt das Bundesgesetz vom 22. März 197434 über das Verwaltungsstrafrecht.
 3 Die
 
 Bewilligungs- und Aufsichtsbehörden, die Polizeiorgane der Kantone und
@@ -2421,9 +2419,7 @@ Amtshilfe mit ausländischen Behörden
 Behörden des Bundes können mit den zuständigen ausländischen Behörden sowie
 internationalen Organisationen und Gremien zusammenarbeiten und die Erhebungen
 koordinieren, soweit dies zum Vollzug dieses Gesetzes oder diesem Gesetz entsprechender ausländischer Vorschriften erforderlich ist und die ausländischen Behörden
-oder internationalen Organisationen beziehungsweise Gremien an das Amtsgeheimnis oder eine entsprechende Verschwiegenheitspflicht gebunden sind.
-
-33
+34
 
 34
 
@@ -2433,6 +2429,7 @@ SR 313.0
 
 Kernenergie
 
+oder internationalen Organisationen beziehungsweise Gremien an das Amtsgeheimnis oder eine entsprechende Verschwiegenheitspflicht gebunden sind.
 2 Sie
 
 können ausländische Behörden sowie internationale Organisationen oder
@@ -2504,7 +2501,13 @@ Art. 105
 Aufhebung und Änderung bisherigen Rechts
 
 Aufhebung und Änderung bisherigen Rechts werden im Anhang geregelt.
+
+35
+
+732.1
 Art. 106
+
+Energie
 
 Übergangsbestimmungen
 
@@ -2513,12 +2516,6 @@ Art. 106
 gen dürfen ohne entsprechende Bewilligung weiter betrieben werden, so lange keine
 Änderungen vorgenommen werden, die nach Artikel 65 Absatz 1 eine Änderung der
 Rahmenbewilligung erfordern.
-35
-
-732.1
-
-Energie
-
 2 Die Eigentümer der bestehenden Kernkraftwerke müssen innert zehn Jahren den
 
 Nachweis für die Entsorgung der anfallenden radioaktiven Abfälle erbringen, soweit
@@ -2543,11 +2540,11 @@ Referendum und Inkrafttreten
 «Moratorium Plus» und «Strom ohne Atom» zurückgezogen oder verworfen werden.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 200534
-mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200535.
+Datum des Inkrafttretens: 1. Februar 200535
+mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200536.
 
-34
 35
+36
 
 36
 
@@ -2565,24 +2562,24 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Atomgesetz vom 23. Dezember 195936
+Atomgesetz vom 23. Dezember 195937
 
 2.
 
-Bundesbeschluss zum Atomgesetz vom 6. Oktober 197837
+Bundesbeschluss zum Atomgesetz vom 6. Oktober 197838
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Bundesrechtspflegegesetz vom 16. Dezember 194338
+1. Bundesrechtspflegegesetz vom 16. Dezember 194339
 Art. 99 Abs. 1 Bst. e
 ...
 Art. 100 Abs. 1 Bst. u
 ...
 
-36
 37
 38
+39
 
 [AS 1960 541, 1983 1886 Art. 36 Ziff. 2, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933
 Art. 48 Ziff. 1, 1995 4954, 2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4]
@@ -2605,19 +2602,19 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 
 732.1
 
-2. Strafgesetzbuch39
+2. Strafgesetzbuch40
 Art. 226bis
 ...
 Art. 226ter
 ...
-Art. 340 Ziff. 1 viertes Lemma40
+Art. 340 Ziff. 1 viertes Lemma41
 ...
 
-3. Kernenergiehaftpflichtgesetz vom 18. März 198341
+3. Kernenergiehaftpflichtgesetz vom 18. März 198342
 Art. 16 Abs. 1 Bst. c–e
 ...
 
-4. Strahlenschutzgesetz vom 22. März 199142
+4. Strahlenschutzgesetz vom 22. März 199143
 Art. 2 Abs. 2 und 3
 ...
 Art. 3 Bst. a
@@ -2628,10 +2625,10 @@ Art. 26 Abs. 3
 ...
 Art. 27 Sachüberschrift und Abs. 2–4
 ...
-39
 40
 41
 42
+43
 
 38
 
@@ -2660,11 +2657,11 @@ Art. 46 Abs. 1
 Art. 47 Abs. 2 und 3
 ...
 
-5. Mehrwertsteuergesetz vom 2. September 199943
+5. Mehrwertsteuergesetz vom 2. September 199944
 Art. 29bis
 ...
 
-6. Energiegesetz vom 26. Juni 199844
+6. Energiegesetz vom 26. Juni 199845
 Art. 5bis
 ...
 Art. 7 Abs. 7
@@ -2672,8 +2669,8 @@ Art. 7 Abs. 7
 Art. 28 Abs. 1 Bst. abis
 ...
 
-43
 44
+45
 
 SR 641.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 730.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
