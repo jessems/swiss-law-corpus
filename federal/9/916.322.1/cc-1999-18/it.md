@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/18"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di animali della specie equina (Ordinanza sull'importazione di equini, OIEq)"
 short: "OIEq"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/18/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-18-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/18/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-18-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’importazione di animali della specie equina
 (Ordinanza sull’importazione di equini, OIEq)
-del 7 dicembre 1998 (Stato 27 giugno 2006)
+del 7 dicembre 1998 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -53,7 +53,7 @@ Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1°gen. 2007
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1°gen. 2007
 (RU 2006 2535).
 4
-RS 632.10 allegato
+RS 632.10, allegato
 5
 Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
 6
@@ -67,31 +67,29 @@ Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
 
 Agricoltura
 
-a.
-
-la madre, gravida, è stata esportata con carta di passo; oppure
-
+a.8 la madre, gravida, è stata esportata nell’ambito del regime dell’ammissione
+temporanea;
 b.
 
 l’appartenenza del puledro alla giumenta da importare è comprovata e se il
 puledro è munito di un documento d’identificazione della corrispondente
 organizzazione d’allevamento riconosciuta.
 
-3 ...8
+3 ...9
 
-Art. 49
+Art. 410
 
 Assegnazione delle quote del contingente doganale
 
 Le quote del contingente doganale 01 sono assegnate secondo l’ordine di accettazione delle dichiarazioni d’importazione.
-Art. 4a10
+Art. 4a11
 Art. 5
 
 Esecuzione
 
 L’Ufficio federale dell’agricoltura esegue la presente ordinanza, nella misura in cui
 altre autorità non siano state incaricate della sua esecuzione.
-Art. 611
+Art. 612
 Art. 7
 
 Entrata in vigore
@@ -102,9 +100,12 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 9
 10
 11
+12
 
 2
 
+Nuovo testo giusta il n. 56 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1°gen. 2007
 (RU 2006 2535).
@@ -115,7 +116,7 @@ Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
 Importazione di equini
 
 916.322.1
-Allegato12
+Allegato13
 (art. 1)
 
 Voce di tariffa
@@ -158,7 +159,7 @@ Cavalli, asini, muli e bardotti, vivi:
 9097
 9098
 
-12
+13
 
 Nuovo testo giusta il n. II dell’O del 9 giu. 2006, in vigore dal 1°gen. 2007
 (RU 2006 2535).
