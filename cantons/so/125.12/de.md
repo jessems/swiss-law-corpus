@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/77402/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/77404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
 
 125.12
 Gesetz über die Gerichtsorganisation
-Vom 13. März 1977 (Stand 1. Januar 2007)
+Vom 13. März 1977 (Stand 1. Mai 2007)
 
 Der Kantonsrat von Solothurn
 1
@@ -237,11 +237,13 @@ Die Stimmberechtigten jeder Amtei wählen 4 Amtsrichter und 4 Ersatz5
 richter. )
 3
 Der Kantonsrat kann für Amteien mit besonders grosser Geschäftslast
-beschliessen, dass 8 Amtsrichter zu wählen sind, wobei die Stimmberechtigten jedes Bezirkes 4 Amtsrichter zu wählen haben.
-4
-Bei Verhinderung der Amtsrichter treten an ihre Stelle die Ersatzrichter
-ihres Bezirkes, ausnahmsweise jene aus dem andern Bezirk. Ausserordentliche Ersatzrichter sind die Friedensrichter der Gemeinden des betreffenden Bezirkes.
 6
+beschliessen, dass 8 Amtsrichter zu wählen sind. )
+4
+Ausserordentliche Ersatzrichter sind die Friedensrichter der Gemeinden
+7
+der betreffenden Amtei. )
+8
 
 § 14. ) 2. Kompetenzen
 a) in Zivilsachen
@@ -263,6 +265,10 @@ ________________
 )
 6
 )
+7
+)
+8
+)
 2
 3
 
@@ -273,6 +279,8 @@ ________________
 § 12 Absatz 3 angefügt am 16. Mai 2006.
 § 13 Absatz 1 Fassung vom 5. November 2003.
 § 13 Absatz 2 Fassung vom 5. November 2003.
+§ 13 Absatz 3 Fassung vom 6. Dezember 2006 GpR.
+§ 13 Absatz 4 Fassung vom 6. Dezember 2006 GpR.
 § 14 Fassung vom 12. Juni 1994; GS 93, 111.
 
 125.12
@@ -1837,10 +1845,9 @@ Wählbarkeitsbestimmungen
 § 87. 1. Laienrichter
 Wählbar sind:
 a) als Friedensrichter die stimmberechtigten Einwohner der Gemeinde;
-b) als Amtsrichter, Mitglieder des Jugendgerichts und der Arbeitsgerichte
-die stimmberechtigten Einwohner der Bezirke. Vorbehalten bleibt § 21
+b) als Mitglieder der Amts- und Jugendgerichte die stimmberechtigten
 2
-Absätze 2, 4 und 6; )
+Einwohner der Amtei; )
 c) als Mitglieder des Kantonalen Steuergerichts und der Kantonalen
 Schätzungskommission die stimmberechtigten Einwohner des Kan3
 tons. )
@@ -1880,7 +1887,7 @@ ________________
 3
 
 § 86 Absatz 3 Fassung vom 23. Juni 2004.
-§ 85 Buchstabe b Fassung vom 16. Mai 2006.
+§ 87 Buchstabe b Fassung vom 6. Dezember 2006 GpR.
 § 87 Buchstabe c Fassung vom 23. Juni 2004.
 § 88 Marginalie Fassung vom 23. Juni 2004.
 § 88 Absatz 1 Fassung vom 5. November 2003.
@@ -2523,6 +2530,7 @@ gilt § 122;
 - 23. Juni 2004 am 1. August 2005;
 - 24. September 2006 am 1. Januar 2006;
 - 16. Mai 2006 am 1. Januar 2007;
-- 28. Juni 2006 am 1. Januar 2007.
+- 28. Juni 2006 am 1. Januar 2007;
+- 6. Dezember 2006 am 1. Mai 2007.
 
 35
