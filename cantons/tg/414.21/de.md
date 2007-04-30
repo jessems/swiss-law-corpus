@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.21"
 title: "Aufnahmereglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2003-08-23"
-source: "https://www.lexfind.ch/tolv/88621/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/88623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17933"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Regierungsrat genehmigt am 19. August 2003, in Kraft getreten am
 23. August 2003.
 2) 414.2
 
-1/2005
+2/2007
 
 1
 
@@ -74,7 +74,7 @@ die Berufserfahrung und den Allgemeinbildungsstand. Es können zusätzliche Unte
 
 Aufnahme
 
-Aufnahmeverfahren
+Wartefrist
 
 § 5
 1
@@ -95,6 +95,31 @@ Hochschule Thurgau wechselt, wird anhand der Vorkenntnisse einem
 Studienjahr zugewiesen; bei bestehenden Lücken in einzelnen
 Fächern ordnet der Prorektor oder die Prorektorin Auflagen zu deren
 Behebung an; § 20 des Aufnahmereglementes gilt sinngemäss.
+§ 5a 2)
+1
+Wer an einer anderen Pädagogischen Hochschule oder anerkannten
+Lehrerbildungsinstitution infolge Nichteignung zum Beruf, einer strafrechtlichen Verurteilung, eines disziplinarrechtlichen Vergehens oder
+Nichtbestehens von Prüfungen oder Praktika endgültig vom Weiterstudium ausgeschlossen wurde, kann frühestens nach einer zweijährigen
+Wartefrist zum Studium an der Pädagogischen Hochschule Thurgau zugelassen werden.
+1) 414.2
+2) Fassung
+
+gemäss Reglement vom 22. Februar 2007, vom Regierungsrat genehmigt am 6. März 2007, in Kraft gesetzt auf den 1. Mai 2007.
+
+2
+
+2/2007
+
+Pädagogische Hochschule Thurgau - Aufnahmereglement
+
+414.21
+
+Erfolgte ein Ausschluss aufgrund des Nichtbestehens von Prüfungen
+oder Praktika, so ist eine Zulassung zum Studium vor Ablauf der Wartefrist möglich, wenn der Student oder die Studentin nachweist, dass die
+Anforderungen, die zum Nichtbestehen geführt haben, nicht Bestandteil
+des Studiengangs sind, für den die Zulassung beantragt wird.
+2
+
 § 6
 1
 Das Aufnahmeverfahren umfasst
@@ -103,24 +128,12 @@ Vorleistungen und,
 2. wo nicht eine Befreiung für sämtliche Fächer ausgesprochen wurde,
 entweder eine Prüfung oder das Allgemeinbildende Studienjahr oder
 Auflagen zur Sicherstellung einer guten Allgemeinbildung.
-
-1) 414.2
-
 2
-
-1/2005
-
-Pädagogische Hochschule Thurgau - Aufnahmereglement
-
-414.21
-
 Der Prorektor oder die Prorektorin ist zuständig für die Organisation und
 Durchführung der Aufnahmeverfahren.
 3
 Nach einer nicht bestandenen Aufnahmeprüfung kann bei Vorliegen der
 entsprechenden Voraussetzungen einmalig das Allgemeinbildende Studienjahr durchlaufen werden, ansonsten kann maximal ein Aufnahmeverfahren durchlaufen werden.
-2
-
 § 7
 Die Standortbestimmung dient der Festlegung, ob in den Fächern
 Deutsch, Mathematik, Französisch oder Englisch, Biologie/Chemie,
@@ -143,25 +156,15 @@ Befreiung vom Nachweis weiterer Kenntnisse erfolgt.
 Für die Aufnahmeprüfung und das Allgemeinbildende Studienjahr ist
 eine Befreiung für Deutsch und Mathematik ausgeschlossen, ausser für
 Personen, die ein ausserkantonales Aufnahmeverfahren für eine Lehrerbildungsinstitution erfolgreich absolviert haben.
-3
-Bei Personen, die ein ausserkantonales Aufnahmeverfahren für eine
-Lehrerbildungsinstitution erfolgreich absolviert haben, kann anstelle einer
-Aufnahmeprüfung oder des Allgemeinbildenden Studienjahres die sofortige Aufnahme vorgenommen werden; bei bestehenden Lücken in
-einzelnen Fächern ordnet der Prorektor oder die Prorektorin Auflagen zu
-deren Behebung an; § 20 des Aufnahmereglementes gilt sinngemäss.
-§ 9
-1
-Werden bis zum Beginn der Aufnahmeprüfung oder des Allgemeinbildenden Studienjahres in einem Fach genügende Kenntnisse nachgewiesen, kann der Prorektor oder die Prorektorin eine Dispensation
-aussprechen.
 
-1/2005
+2/2007
+
+Aufnahmeverfahren
 
 Standortbestimmung
 
 Folgen aus
 der Standortbestimmung
-
-Dispensation
 
 3
 
@@ -169,12 +172,24 @@ Dispensation
 
 Pädagogische Hochschule Thurgau - Aufnahmereglement
 
-Der Nachweis kann insbesondere durch Vorweisen von Sprachdiplomen
-geleistet werden.
-2
+3
+Bei Personen, die ein ausserkantonales Aufnahmeverfahren für eine
+Lehrerbildungsinstitution erfolgreich absolviert haben, kann anstelle einer
+Aufnahmeprüfung oder des Allgemeinbildenden Studienjahres die sofortige Aufnahme vorgenommen werden; bei bestehenden Lücken in
+einzelnen Fächern ordnet der Prorektor oder die Prorektorin Auflagen zu
+deren Behebung an; § 20 des Aufnahmereglementes gilt sinngemäss.
+
+Dispensation
 
 Abweichungen
 
+§ 9
+1
+Werden bis zum Beginn der Aufnahmeprüfung oder des Allgemeinbildenden Studienjahres in einem Fach genügende Kenntnisse nachgewiesen, kann der Prorektor oder die Prorektorin eine Dispensation
+aussprechen.
+2
+Der Nachweis kann insbesondere durch Vorweisen von Sprachdiplomen
+geleistet werden.
 § 10
 Die Schulleitung kann aus wichtigen Gründen ausnahmsweise zugunsten
 eines Kandidaten oder einer Kandidatin von den Aufnahmebestimmungen
@@ -203,19 +218,20 @@ Die Aufnahmeprüfung gilt als bestanden, wenn in höchstens einem
 Prüfungsfach ein ungenügendes Ergebnis erreicht wird und in den
 Fächern Deutsch und Mathematik mindestens genügende Ergebnisse
 erreicht werden.
-2
+
+2/2007
+
+Pädagogische Hochschule Thurgau - Aufnahmereglement
+
+414.21
+
 Die Aufnahmeprüfung kann in den Fächern, in denen sie nicht bestanden
 wurde, einmal wiederholt werden. Die Wiederholung findet an einem der
 nächsten regulären Prüfungstermine statt.
 3
 Zwischen Beginn der Aufnahmeprüfung und Wiederholung darf nicht
 mehr als ein Jahr liegen.
-
-1/2005
-
-Pädagogische Hochschule Thurgau - Aufnahmereglement
-
-414.21
+2
 
 2. Allgemeinbildendes Studienjahr
 § 13
@@ -250,14 +266,6 @@ Der Prorektor oder die Prorektorin entscheidet über die Promotion. Die
 Fachlehrkräfte können Antrag stellen.
 1
 
-§ 17
-1
-Als erfolgreich gilt ein Abschluss, wenn in höchstens einem Fach nicht
-erfüllt und in den Fächern Deutsch und Mathematik erfüllt wurde.
-2
-In den Fächern Deutsch und Mathematik kann eine Nachprüfung
-absolviert werden.
-
 Allgemeinbildendes
 Studienjahr
 
@@ -267,18 +275,26 @@ Studienprogramm
 
 Promotion
 
-Abschluss
-
 1) 414.2
 
-1/2005
+2/2007
 
 5
 
 414.21
 
+Abschluss
+
+Durchführung
+
 Pädagogische Hochschule Thurgau - Aufnahmereglement
 
+§ 17
+Als erfolgreich gilt ein Abschluss, wenn in höchstens einem Fach nicht
+erfüllt und in den Fächern Deutsch und Mathematik erfüllt wurde.
+2
+In den Fächern Deutsch und Mathematik kann eine Nachprüfung
+absolviert werden.
 3
 Weist jemand in einem Fach den Erwerb der im Modul vermittelten
 Inhalte vor Aufnahme des Studiums an der Pädagogischen Hochschule
@@ -287,8 +303,7 @@ durch Vorweisen von Sprachdiplomen geleistet werden.
 4
 Der Prorektor oder die Prorektorin entscheidet über den Abschluss. Die
 Fachlehrkräfte können Antrag stellen.
-
-Durchführung
+1
 
 § 18
 1
@@ -306,9 +321,6 @@ Auflagen zur
 Sicherstellung
 einer guten Allgemeinbildung
 
-Erfüllung
-der Auflagen
-
 6
 
 § 19
@@ -321,6 +333,11 @@ Der Prorektor oder die Prorektorin legt die Auflagen fest.
 Die Auflagen können sowohl Leistungen umfassen, die vor Beginn des
 Studiums zu erbringen sind, als auch das Absolvieren allgemein bildender
 Module während des Studiums.
+
+2/2007
+
+Pädagogische Hochschule Thurgau - Aufnahmereglement
+
 § 20
 1
 Die Erfüllung der Auflagen ist an Leistungsnachweise gebunden und
@@ -332,11 +349,10 @@ nicht erbracht, ist eine Wiederholung möglich.
 Die Zulassung zur Diplomprüfung setzt den Nachweis der Erfüllung
 aller Auflagen voraus.
 
-1/2005
-
-Pädagogische Hochschule Thurgau - Aufnahmereglement
-
 414.21
+
+Erfüllung
+der Auflagen
 
 IV. Schlussbestimmungen
 § 21
@@ -345,7 +361,7 @@ Aufnahmen an die Pädagogische Hochschule Thurgau nicht.
 § 22
 Das Aufnahmereglement tritt nach der Genehmigung durch den Regierungsrat mit der Publikation im Amtsblatt in Kraft.
 
-1/2005
+2/2007
 
 Übergangsbestimmung
 
