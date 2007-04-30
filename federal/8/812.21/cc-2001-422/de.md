@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"
 short: "HMG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 812.21
 
 (Heilmittelgesetz, HMG)
-vom 15. Dezember 2000 (Stand am 27. Dezember 2006)
+vom 15. Dezember 2000 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 der Bundesverfassung1,
@@ -540,7 +540,7 @@ b.
 
 internationale Organisationen.
 
-4 Die Einlagerung in ein Zolllager gilt als Einfuhr.
+4 Die Einlagerung in ein Zolllager oder in ein Zollfreilager gilt als Einfuhr.4
 5 Der Bundesrat kann für die Durchfuhr besondere Bestimmungen erlassen.
 6 Verlangt ein anderer Staat Ausfuhrzertifikate und Bestätigungen für einzuführende
 
@@ -551,6 +551,10 @@ Bewilligungsvoraussetzungen
 
 1 Die Bewilligung wird erteilt, wenn:
 
+4
+
+8
+
 a.
 
 die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
@@ -558,6 +562,13 @@ die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
 b.
 
 ein geeignetes Qualitätssicherungssystem vorhanden ist.
+
+Fassung gemäss Anhang Ziff. 17 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
+
+Arzneimittel und Medizinprodukte
+
+812.21
 
 2 Die Bewilligung wird auch erteilt, wenn die Gesuchstellerin oder der Gesuchsteller
 
@@ -567,13 +578,7 @@ Gesuchsteller bereits über eine Einfuhr- oder eine Grosshandelsbewilligung verf
 3 Die zuständige Behörde prüft in einer Inspektion, ob die Bewilligungsvorausset-
 
 zungen erfüllt sind.
-8
-
-Arzneimittel und Medizinprodukte
-
 Art. 20
-
-812.21
 
 Besondere Bestimmungen für die Einfuhr
 
@@ -631,7 +636,13 @@ oder einem Ausfuhrverbot unterliegen.
 
 fuhrverbot bewilligen, insbesondere wenn die Behörde des Ziellandes der Einfuhr
 zustimmt.
+
+9
+
+812.21
 Art. 22
+
+Heilmittel
 
 Sorgfaltspflichten bei der Ausfuhr
 
@@ -643,12 +654,6 @@ medizinische und pharmazeutische Basisinformation mitzuliefern.
 
 die Regeln der Guten Praxis der klinischen Versuche bei der Anwendung beachtet
 werden.
-
-9
-
-812.21
-
-Heilmittel
 
 4. Abschnitt:
 Vertrieb, Verschreibung und Abgabe
@@ -699,6 +704,8 @@ Abgabe nicht verschreibungspflichtiger Arzneimittel
 
 1 Nicht verschreibungspflichtige Arzneimittel abgeben dürfen:
 
+10
+
 a.
 
 Personen, die verschreibungspflichtige Arzneimittel abgeben dürfen;
@@ -706,6 +713,10 @@ Personen, die verschreibungspflichtige Arzneimittel abgeben dürfen;
 b.
 
 eidgenössisch diplomierte Drogistinnen und Drogisten im Rahmen ihrer Abgabekompetenz;
+
+Arzneimittel und Medizinprodukte
+
+812.21
 
 c.
 
@@ -723,14 +734,8 @@ dung im Sinne von Absatz 1 Buchstabe c verfügen.
 3 Das Institut legt fest, welche Kategorien von Arzneimitteln durch Personen nach
 
 Absatz 1 Buchstaben b und c abgegeben werden dürfen.
-
-10
-
-Arzneimittel und Medizinprodukte
-
-812.21
-
 4 Die Kantone können eidgenössisch diplomierte Drogistinnen und Drogisten zur
+
 Abgabe aller nicht verschreibungspflichtigen Arzneimittel berechtigen, sofern eine
 flächendeckende Versorgung des Kantons mit solchen Arzneimitteln nicht gewährleistet ist. Der Bundesrat legt die Bedingungen fest.
 5 Die Kantone können, vorbehältlich der Absätze 2 und 3, Personen, die über eine
@@ -785,8 +790,12 @@ Instituts.
 a.
 
 die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
+11
 
+812.21
 b.
+
+Heilmittel
 
 ein geeignetes Qualitätssicherungssystem vorhanden ist.
 
@@ -796,13 +805,6 @@ bereits über eine Herstellungs- oder eine Einfuhrbewilligung verfügt.
 4 Die zuständige Behörde prüft in einer Inspektion, ob die Bewilligungsvorausset-
 
 zungen erfüllt sind.
-
-11
-
-812.21
-
-Heilmittel
-
 Art. 29
 
 Anforderungen an den Grosshandel
@@ -852,6 +854,8 @@ Unzulässige Werbung
 
 1 Unzulässig ist Werbung:
 
+12
+
 a.
 
 die irreführend ist oder der öffentlichen Ordnung und den guten Sitten widerspricht;
@@ -864,11 +868,11 @@ c.
 
 für Arzneimittel, die in der Schweiz nicht in Verkehr gebracht werden dürfen.
 
+Arzneimittel und Medizinprodukte
+
+812.21
+
 2 Unzulässig ist Publikumswerbung für Arzneimittel, die:
-
-4
-
-12
 
 a.
 
@@ -876,13 +880,7 @@ nur auf ärztliche Verschreibung abgegeben werden dürfen;
 
 b.
 
-Betäubungsmittel oder psychotrope Stoffe im Sinne des Betäubungsmittelgesetzes vom 3. Oktober 19514 enthalten;
-
-SR 812.121
-
-Arzneimittel und Medizinprodukte
-
-812.21
+Betäubungsmittel oder psychotrope Stoffe im Sinne des Betäubungsmittelgesetzes vom 3. Oktober 19515 enthalten;
 
 c.
 
@@ -942,6 +940,17 @@ ein geeignetes Qualitätssicherungssystem vorhanden ist.
 3 Das Institut überprüft in einer Inspektion, ob die Bewilligungsvoraussetzungen
 
 erfüllt sind.
+
+5
+
+SR 812.121
+
+13
+
+812.21
+
+Heilmittel
+
 4 Betriebe wie Spitäler, welche Blut oder Blutprodukte nur lagern, brauchen eine
 
 Betriebsbewilligung der Kantone. Die Kantone regeln die Voraussetzungen und das
@@ -953,12 +962,6 @@ Bewilligung für die Einzeleinfuhr
 1 Für jede einzelne Einfuhr von Blut und Blutprodukten muss eine Einfuhrbewilli-
 
 gung eingeholt werden. Die Einlagerung in ein Zolllager gilt als Einfuhr.
-13
-
-812.21
-
-Heilmittel
-
 2 Der Bundesrat kann Ausnahmen von der Einfuhrbewilligung vorsehen, wenn eine
 
 Gefährdung von Personen ausgeschlossen ist.
@@ -1006,6 +1009,8 @@ Testpflicht
 erreger hin getestet und Abklärungen zur Gewährleistung der Verträglichkeit unterzogen werden.
 2 Der Bundesrat legt fest:
 
+14
+
 a.
 
 auf welche Krankheitserreger oder auf welche Hinweise auf Krankheitserreger hin das Blut zu testen ist;
@@ -1013,6 +1018,10 @@ auf welche Krankheitserreger oder auf welche Hinweise auf Krankheitserreger hin 
 b.
 
 wie bei reaktivem Testergebnis vorzugehen ist;
+
+Arzneimittel und Medizinprodukte
+
+812.21
 
 c.
 
@@ -1025,13 +1034,7 @@ nach welchen Vorschriften die Tests durchzuführen sind.
 
 3 Er kann für Eigenbluttransfusionen Ausnahmen von der Testpflicht vorsehen.
 
-14
-
-Arzneimittel und Medizinprodukte
-
 Art. 39
-
-812.21
 
 Aufzeichnungspflicht
 
@@ -1106,19 +1109,18 @@ b.
 
 für Eigenblutspenden Ausnahmen von der Aufbewahrungspflicht vorsehen.
 
+15
+
+812.21
 Art. 41
+
+Heilmittel
 
 Weitere Vorschriften
 
 Der Bundesrat kann weitere Sicherheitsmassnahmen vorschreiben; er kann insbesondere festlegen, dass Verfahren, mit welchen allfällige Krankheitserreger entfernt
 oder inaktiviert werden, erst nach einer Zulassung durch das Institut angewendet
 werden dürfen.
-
-15
-
-812.21
-
-Heilmittel
 
 7. Abschnitt: Besondere Bestimmungen für Tierarzneimittel
 Art. 42
@@ -1161,12 +1163,16 @@ oder Wirksamkeit muss nachweisbar sein.
 2 Wer ein Medizinprodukt in Verkehr bringt, muss nachweisen können, dass es die
 
 grundlegenden Anforderungen erfüllt.
-3 Der Bundesrat legt die Anforderungen an Medizinprodukte fest. Er bestimmt ins-
-
-besondere:
 
 16
 
+Arzneimittel und Medizinprodukte
+
+812.21
+
+3 Der Bundesrat legt die Anforderungen an Medizinprodukte fest. Er bestimmt ins-
+
+besondere:
 a.
 
 die grundlegenden Anforderungen;
@@ -1179,13 +1185,9 @@ c.
 
 die Sprachen für die Produktinformation.
 
-Arzneimittel und Medizinprodukte
-
-812.21
-
 4 Das Institut bezeichnet die technischen Normen, die geeignet sind, die grund-
 
-legenden Anforderungen zu konkretisieren. Soweit möglich bezeichnet es international harmonisierte Normen. Abweichungen bedürfen der Zustimmung der zuständigen Behörde5.
+legenden Anforderungen zu konkretisieren. Soweit möglich bezeichnet es international harmonisierte Normen. Abweichungen bedürfen der Zustimmung der zuständigen Behörde6.
 5 Der Bundesrat regelt, welche Anforderungen für Medizinprodukte gelten, die für
 
 Versuche bestimmt sind.
@@ -1233,7 +1235,7 @@ einführen und unterhalten, welches erlaubt, die Erfahrungen mit diesen Produkte
 sammeln, auszuwerten und dafür zu sorgen, dass die daraus gewonnenen Erkenntnisse bei der Herstellung oder Weiterentwicklung berücksichtigt werden.
 2 Der Bundesrat kann:
 
-5
+6
 
 a.
 
@@ -1314,18 +1316,17 @@ Der Bundesrat kann die Werbung für bestimmte Medizinprodukte zum Schutz der
 Gesundheit und zum Schutz gegen Täuschung beschränken oder verbieten sowie für
 die grenzüberschreitende Werbung Bestimmungen erlassen.
 
-4. Kapitel:
-Gemeinsame Bestimmungen für Arzneimittel und Medizinprodukte
-1. Abschnitt: Pharmakopöe
-Art. 52
-1 Das Institut erlässt die Pharmakopöe.
-
 18
 
 Arzneimittel und Medizinprodukte
 
 812.21
 
+4. Kapitel:
+Gemeinsame Bestimmungen für Arzneimittel und Medizinprodukte
+1. Abschnitt: Pharmakopöe
+Art. 52
+1 Das Institut erlässt die Pharmakopöe.
 2 Es beteiligt die interessierten Kreise an der Erarbeitung der Pharmakopöe. Es zieht
 
 insbesondere Fachleute sowie Arbeitsgruppen bei.
@@ -1366,8 +1367,18 @@ insbesondere aufgeklärt worden sind über:
 3. das Bestehen anderer Behandlungen,
 4. die voraussichtlichen Risiken, Unannehmlichkeiten und Vorteile,
 5. ihren Anspruch auf Entschädigung bei versuchsbedingten Schäden,
-6. ihr Recht, die Einwilligung jederzeit und ohne Beeinträchtigung ihrer
+
+19
+
+812.21
+
+Heilmittel
+
+6.
+
+ihr Recht, die Einwilligung jederzeit und ohne Beeinträchtigung ihrer
 therapeutischen Betreuung zu widerrufen.
+
 b.
 
 Es ist gewährleistet, dass die Versuchspersonen für allfällige Schäden, die
@@ -1381,13 +1392,6 @@ Die zuständige Ethikkommission befürwortet den Versuch.
 2 Der Bundesrat umschreibt die Anforderungen an die Einholung der Einwilligung
 
 der Versuchspersonen näher.
-
-19
-
-812.21
-
-Heilmittel
-
 3 Klinische Versuche sind vor der Durchführung dem Institut zu melden. Der Bun-
 
 desrat umschreibt die Meldepflicht näher. Er kann insbesondere:
@@ -1421,6 +1425,9 @@ urteilsunfähigen Personen
 1 Klinische Versuche mit Heilmitteln an unmündigen, entmündigten oder urteilsun-
 
 fähigen Personen dürfen nur durchgeführt werden, wenn:
+
+20
+
 a.
 
 mit dem Versuch an mündigen und urteilsfähigen Personen keine vergleichbaren Erkenntnisse erzielt werden können;
@@ -1437,13 +1444,14 @@ d.
 
 keine Anzeichen vorhanden sind, die erkennen lassen, dass sich urteilsunfähige Personen einer Teilnahme an einem Versuch widersetzen würden.
 
+Arzneimittel und Medizinprodukte
+
+812.21
+
 2 Klinische Versuche, die den Versuchspersonen keinen unmittelbaren Nutzen brin-
 
 gen, dürfen ausnahmsweise an unmündigen, entmündigten oder an urteilsunfähigen
 Personen durchgeführt werden, wenn zudem:
-
-20
-
 a.
 
 die Versuche über den Zustand, die Krankheit oder die Leiden der Versuchspersonen wichtige Erkenntnisse erwarten lassen, die den betroffenen
@@ -1456,11 +1464,7 @@ b.
 die Risiken und Unannehmlichkeiten, welche die Versuchspersonen auf sich
 nehmen müssen, geringfügig sind.
 
-Arzneimittel und Medizinprodukte
-
 Art. 56
-
-812.21
 
 Klinische Versuche in medizinischen Notfallsituationen
 
@@ -1505,6 +1509,12 @@ die ihr vorgelegten Versuche zu beurteilen.
 
 umschreibt insbesondere das Verfahren für die Ernennung der Mitglieder dieser
 Kommissionen und regelt deren Zusammensetzung, Aufgaben, Arbeitsweise, Finanzierung sowie das Aufsichtsverfahren.
+21
+
+812.21
+
+Heilmittel
+
 4 Die
 
 Kantone ernennen die nach Artikel 54 Absatz 1 Buchstabe c zuständigen
@@ -1513,12 +1523,6 @@ Ethikkommissionen und überwachen deren Tätigkeiten.
 5 Das Institut veröffentlicht ein Verzeichnis der von den Kantonen bezeichneten
 
 Ethikkommissionen.
-
-21
-
-812.21
-
-Heilmittel
 
 3. Abschnitt: Marktüberwachung und Durchführung von Inspektionen
 Art. 58
@@ -1566,19 +1570,19 @@ Patienten sowie Dritter und behandelter Tiere gefährden oder beeinträchtigen k
 2 Wer Heilmittel herstellt oder vertreibt, muss dem Institut zudem Qualitätsmängel
 sowie weitere Erkenntnisse und Bewertungen, welche die Beurteilungsgrundlagen
 beeinflussen können, melden.
-3 Wer Heilmittel an Menschen oder an Tieren gewerbsmässig anwendet oder Heilmittel abgibt, muss dem Institut schwerwiegende oder bisher nicht bekannte unerwünschte Wirkungen und Vorkommnisse sowie Qualitätsmängel ebenfalls melden.
-4 Konsumentinnen und Konsumenten, Patientinnen und Patienten und deren Orga-
-
-nisationen sowie interessierte Dritte können dem Institut unerwünschte Wirkungen
-von Heilmitteln und Vorkommnisse melden.
 
 22
 
 Arzneimittel und Medizinprodukte
 
-Art. 60
-
 812.21
+
+3 Wer Heilmittel an Menschen oder an Tieren gewerbsmässig anwendet oder Heilmittel abgibt, muss dem Institut schwerwiegende oder bisher nicht bekannte unerwünschte Wirkungen und Vorkommnisse sowie Qualitätsmängel ebenfalls melden.
+4 Konsumentinnen und Konsumenten, Patientinnen und Patienten und deren Orga-
+
+nisationen sowie interessierte Dritte können dem Institut unerwünschte Wirkungen
+von Heilmitteln und Vorkommnisse melden.
+Art. 60
 
 Zuständigkeit zur Durchführung von Inspektionen
 
@@ -1629,6 +1633,13 @@ vertraulich zu behandeln.
 2 Der Bundesrat kann festlegen, welche Daten von der zuständigen Behörde veröf-
 
 fentlicht werden.
+
+23
+
+812.21
+
+Heilmittel
+
 Art. 63
 
 Bekanntgabe von Daten unter Vollzugsbehörden in der Schweiz
@@ -1640,13 +1651,6 @@ Vollzug dieses Gesetzes erforderlich ist.
 2 Der Bundesrat kann vorsehen, dass Daten weiteren Behörden oder Organisationen
 
 bekannt gegeben werden dürfen, wenn es für den Vollzug dieses Gesetzes erforderlich ist.
-
-23
-
-812.21
-
-Heilmittel
-
 Art. 64
 
 Internationale Amtshilfe
@@ -1691,6 +1695,12 @@ Gefahren für die Gesundheit erforderlich.
 lichen Daten an ausländische Behörden oder internationale Organisationen abschliessen, soweit es für den Vollzug dieses Gesetzes erforderlich ist.
 6 Die Bestimmungen über die Rechtshilfe in Strafsachen bleiben vorbehalten.
 
+24
+
+Arzneimittel und Medizinprodukte
+
+812.21
+
 5. Abschnitt: Gebühren
 Art. 65
 1 Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden
@@ -1703,13 +1713,6 @@ den in der Schweiz verkauften verwendungsfertigen Arzneimitteln erheben.
 3 Der Bundesrat kann das Institut ermächtigen, eine jährliche Gebühr für das Auf-
 
 rechterhalten von Bewilligungen zu erheben.
-
-24
-
-Arzneimittel und Medizinprodukte
-
-812.21
-
 4 Die Gebühren nach den Absätzen 2 und 3 werden vom Institut so festgesetzt, dass
 
 sie auch die Kosten decken, die dem Institut durch die Erarbeitung von Qualitätsnormen, durch die Marktüberwachung, durch die Information der Bevölkerung und
@@ -1757,7 +1760,12 @@ f.
 unzulässige Werbemittel beschlagnahmen, amtlich verwahren, vernichten
 sowie deren Verwendung verbieten und dieses Verbot auf Kosten der Verantwortlichen veröffentlichen;
 
+25
+
+812.21
 g.
+
+Heilmittel
 
 die Werbung für ein bestimmtes Heilmittel bei schwerer oder wiederholter
 Widerhandlung gegen die Bestimmungen dieses Gesetzes über die Werbung
@@ -1772,13 +1780,7 @@ Gesetzes erforderlichen Verwaltungsmassnahmen nach Absatz 2.
 stimmungen dieses Gesetzes, Heilmittelsendungen an der Grenze oder in Zolllagern
 zurückzuhalten und die Vollzugsbehörden beizuziehen. Diese nehmen die weiteren
 Abklärungen vor und treffen die erforderlichen Massnahmen.
-
-25
-
-812.21
 Art. 67
-
-Heilmittel
 
 Information der Öffentlichkeit
 
@@ -1812,6 +1814,8 @@ Aufgaben
 
 1 Das Institut erfüllt die Aufgaben, die ihm:
 
+26
+
 a.
 
 gesetzlich übertragen werden;
@@ -1819,6 +1823,10 @@ gesetzlich übertragen werden;
 b.
 
 der Bundesrat im Rahmen des Leistungsauftrages zuweist.
+
+Arzneimittel und Medizinprodukte
+
+812.21
 
 2 Es kann gegen Entgelt Dienstleistungen für Behörden und Private erbringen.
 3 Der Bundesrat kann das Institut beauftragen, bei der Vorbereitung der Erlasse auf
@@ -1832,12 +1840,6 @@ Leistungsauftrag und Leistungsvereinbarung
 2 Das zuständige Departement schliesst mit dem Institut im Rahmen des Leistungs-
 
 auftrages jährlich eine Leistungsvereinbarung ab.
-
-26
-
-Arzneimittel und Medizinprodukte
-
-812.21
 
 3. Abschnitt: Organe und Zuständigkeiten
 Art. 71
@@ -1863,7 +1865,7 @@ die Revisionsstelle.
 dentin oder den Präsidenten. Die Kantone haben für die Ernennung von maximal
 drei Mitgliedern ein Antragsrecht. Für das Honorar der Mitglieder des Institutsrates
 und die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel
-6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20006 sinngemäss.7
+6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20007 sinngemäss.8
 3 Der Bundesrat ernennt die Direktorin oder den Direktor des Instituts nach Anhö-
 
 rung des Institutsrats und bezeichnet die Revisionsstelle.
@@ -1873,8 +1875,8 @@ Institutsrat
 
 Der Institutsrat:
 
-6
 7
+8
 
 a.
 
@@ -1893,6 +1895,18 @@ c.
 d.
 
 beantragt dem Bundesrat die vom Bund für gemeinwirtschaftliche Leistungen des Instituts zu erbringenden Abgeltungen;
+
+SR 172.220.1
+Dritter Satz eingefügt durch Ziff. I 4 des BG vom 20. Juni 2003 über die Entlöhnung und
+weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
+von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
+(AS 2004 297 300; BBl 2002 7496 7514).
+
+27
+
+812.21
+
+Heilmittel
 
 e.
 
@@ -1919,18 +1933,7 @@ j.
 
 erfüllt weitere Aufgaben, die ihm der Bundesrat zuweist.
 
-SR 172.220.1
-Dritter Satz eingefügt durch Ziff. I 4 des BG vom 20. Juni 2003 über die Entlöhnung und
-weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
-von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
-(AS 2004 297 300; BBl 2002 7496 7514).
-
-27
-
-812.21
 Art. 73
-
-Heilmittel
 
 Direktorin oder Direktor
 
@@ -1977,22 +1980,12 @@ Anstellungsverhältnisse
 
 1 Das Institut stellt sein Personal öffentlich-rechtlich an. In begründeten Fällen kön-
 
-nen Verträge nach Obligationenrecht8 abgeschlossen werden.
+nen Verträge nach Obligationenrecht9 abgeschlossen werden.
 2 Der Bundesrat erlässt die erforderlichen Vorschriften. Er beachtet dabei die zur
 
 Aufgabenerfüllung notwendige Autonomie des Instituts. Für den Lohn der Angehörigen des geschäftsleitenden Kaders und weiteren Personals, das in vergleichbarer
 Weise entlöhnt wird, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom
-24. März 20009 sinngemäss.10
-Art. 76
-
-Pensionskasse
-
-1 Das Personal des Instituts wird bei der Pensionskasse des Bundes versichert.
-2 Das Institut kann mit Zustimmung des Bundesrats eine eigene Pensionskasse füh-
-
-ren oder sich anderen Vorsorgeeinrichtungen anschliessen.
-
-8
+24. März 200010 sinngemäss.11
 9
 10
 
@@ -2000,14 +1993,19 @@ ren oder sich anderen Vorsorgeeinrichtungen anschliessen.
 
 SR 220
 SR 172.220.1
-Dritter Satz eingefügt durch Ziff. I 4 des BG vom 20. Juni 2003 über die Entlöhnung und
-weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
-von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
-(AS 2004 297 300; BBl 2002 7496 7514).
 
 Arzneimittel und Medizinprodukte
 
+Art. 76
+
 812.21
+
+Pensionskasse
+
+1 Das Personal des Instituts wird bei der Pensionskasse des Bundes versichert.
+2 Das Institut kann mit Zustimmung des Bundesrats eine eigene Pensionskasse füh-
+
+ren oder sich anderen Vorsorgeeinrichtungen anschliessen.
 
 5. Abschnitt: Finanzhaushalt
 Art. 77
@@ -2056,8 +2054,24 @@ Art. 80
 
 Haftung
 
-Das Institut haftet für seine Verbindlichkeiten. Im Übrigen gilt Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195811 sinngemäss.
+Das Institut haftet für seine Verbindlichkeiten. Im Übrigen gilt Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195812 sinngemäss.
+
+11
+
+12
+
+Dritter Satz eingefügt durch Ziff. I 4 des BG vom 20. Juni 2003 über die Entlöhnung und
+weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
+von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
+(AS 2004 297 300; BBl 2002 7496 7514).
+SR 170.32
+
+29
+
+812.21
 Art. 81
+
+Heilmittel
 
 Steuerfreiheit
 
@@ -2066,8 +2080,6 @@ Steuerfreiheit
 freit.
 2 Vorbehalten bleibt das Bundesrecht über:
 
-11
-
 a.
 
 die Mehrwertsteuer auf Entgelten;
@@ -2075,14 +2087,6 @@ die Mehrwertsteuer auf Entgelten;
 b.
 
 die Verrechnungssteuer und die Stempelabgaben.
-
-SR 170.32
-
-29
-
-812.21
-
-Heilmittel
 
 6. Kapitel: Vollzug
 Art. 82
@@ -2116,26 +2120,19 @@ nicht ausdrücklich dem Bund übertragen sind.
 7. Kapitel: Verwaltungsverfahren und Rechtsschutz
 Art. 84
 
-...12
+...13
 
 1 Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verwaltungsverfah-
 
-ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 196813 über
-das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 200514 und
-dem Bundesgerichtsgesetz vom 17. Juni 200515.16
-2 Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des
+ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 196814 über
+das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 200515 und
+dem Bundesgerichtsgesetz vom 17. Juni 200516.17
 
-Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.17
-Art. 8518
-
-12
 13
 14
 15
 16
 17
-
-18
 
 30
 
@@ -2146,23 +2143,24 @@ SR 173.32
 SR 173.110
 Fassung gemäss Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
-Fassung gemäss Ziff. I 12 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Arzneimittel und Medizinprodukte
 
 812.21
 
-8. Kapitel: Strafbestimmungen19
+2 Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des
+
+Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.18
+Art. 8519
+
+8. Kapitel: Strafbestimmungen20
 Art. 86
 
 Vergehen
 
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch20 oder dem
+1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch21 oder dem
 
-Betäubungsmittelgesetz vom 3. Oktober 195121 vorliegt, wird mit Gefängnis oder
+Betäubungsmittelgesetz vom 3. Oktober 195122 vorliegt, wird mit Gefängnis oder
 mit Busse bis zu 200 000 Franken bestraft, wer die Gesundheit von Menschen
 gefährdet, indem er oder sie vorsätzlich:
 a.
@@ -2200,16 +2198,36 @@ bis zu 500 000 Franken bestraft.
 3 Wer fahrlässig handelt, wird mit Gefängnis bis zu sechs Monaten oder mit Busse
 
 bis zu 100 000 Franken bestraft.
+
+18
+
+19
+20
+
+21
+22
+
+Fassung gemäss Ziff. I 12 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
+Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+SR 311.0
+SR 812.121
+
+31
+
+812.21
+
+Heilmittel
+
 Art. 87
 
 Übertretungen
 
 1 Mit Haft oder mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:
-
-19
-
-20
-21
 
 a.
 
@@ -2228,22 +2246,10 @@ d.
 
 Kennzeichnungs-, Buchführungs-, Aufbewahrungs- oder Mitwirkungspflichten verletzt;
 
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-SR 311.0
-SR 812.121
-
-31
-
-812.21
-
-Heilmittel
-
 e.
 
 die Schweigepflicht verletzt, soweit nicht die Artikel 162, 320 oder 321 des
-Strafgesetzbuches22 verletzt sind;
+Strafgesetzbuches23 verletzt sind;
 
 f.
 
@@ -2272,23 +2278,13 @@ Anwendbarkeit anderer Strafandrohungen
 Für Fälschungen, Falschbeurkundungen, das Erschleichen falscher Beurkundungen,
 den Gebrauch von unechten oder unwahren Bescheinigungen, das unberechtigte
 Ausstellen von Konformitätserklärungen, das unberechtigte Anbringen und Verwenden von Konformitätszeichen sowie für unrechtmässige Vermögensvorteile im
-Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 199523 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
+Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 199524 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
 Art. 89
 
 Verwaltungsstrafrecht
 
 Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) des Bundesgesetzes
-vom 22. März 197424 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
-Art. 90
-
-Strafverfolgung
-
-1 Die Strafverfolgung im Vollzugsbereich des Bundes wird vom Institut nach den
-
-Bestimmungen des Bundesgesetzes vom 22. März 197425 über das Verwaltungsstrafrecht geführt.
-2 Die Strafverfolgung im Vollzugsbereich der Kantone ist Sache der Kantone.
-
-22
+vom 22. März 197425 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
 23
 24
 25
@@ -2298,11 +2294,19 @@ Bestimmungen des Bundesgesetzes vom 22. März 197425 über das Verwaltungsstrafr
 SR 311.0
 SR 946.51
 SR 313.0
-SR 313.0
 
 Arzneimittel und Medizinprodukte
 
+Art. 90
+
 812.21
+
+Strafverfolgung
+
+1 Die Strafverfolgung im Vollzugsbereich des Bundes wird vom Institut nach den
+
+Bestimmungen des Bundesgesetzes vom 22. März 197426 über das Verwaltungsstrafrecht geführt.
+2 Die Strafverfolgung im Vollzugsbereich der Kantone ist Sache der Kantone.
 
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Einführungs- und Übergangsbestimmungen
@@ -2340,6 +2344,17 @@ Fehlbetrag der Pensionskasse des Bundes
 Auf den Zeitpunkt der Schaffung des Instituts übernimmt der Bund den Fehlbetrag
 der Pensionskasse des Bundes für Versicherte, die vom Bundesamt für Gesundheit
 in das Institut übertreten.
+
+26
+
+SR 313.0
+
+33
+
+812.21
+
+Heilmittel
+
 Art. 94
 
 Hängige Verfahren
@@ -2353,13 +2368,6 @@ hängig sind, werden nach den Bestimmungen dieses Gesetzes und von den nach dies
 
 fahren vorgenommen wurden, bleiben gültig, sofern sie nicht im Widerspruch zu
 den materiellen Bestimmungen dieses Gesetzes stehen.
-
-33
-
-812.21
-
-Heilmittel
-
 Art. 95
 
 Übergangsbestimmungen
@@ -2402,35 +2410,42 @@ Inkrafttreten dieses Gesetzes einstellen. Der Bundesrat kann bei Nachweis einer
 genügenden Aus- und Weiterbildung Ausnahmen vorsehen.
 7 Verwaltungsmassnahmen des Instituts nach Artikel 66 bleiben vorbehalten.
 
+34
+
+Arzneimittel und Medizinprodukte
+
+812.21
+
 2. Abschnitt: Referendum und Inkrafttreten
 Art. 96
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:26
+Datum des Inkrafttretens:27
 Artikel 71 und 72:
 
-26
-
-34
+27
 
 1. Januar 2002
 1. Oktober 2001
 
 BRB vom 28. Sept. 2001 (AS 2001 2823).
 
-Arzneimittel und Medizinprodukte
+35
 
 812.21
+
+Heilmittel
+
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Pharmakopöegesetz vom 6. Oktober 198927 wird aufgehoben.
+Das Pharmakopöegesetz vom 6. Oktober 198928 wird aufgehoben.
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 17. März 197228 über die Förderung von Turnen
+1. Bundesgesetz vom 17. März 197229 über die Förderung von Turnen
 und Sport
 Ingress
 ...
@@ -2448,25 +2463,25 @@ Art. 11e
 Art. 11f
 ...
 
-27
 28
+29
+
+36
 
 [AS 1990 570]
 SR 415.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-35
+Arzneimittel und Medizinprodukte
 
 812.21
 
-Heilmittel
-
-2. Bundesgesetz vom 21. Juni 199129 über Radio und Fernsehen
+2. Bundesgesetz vom 21. Juni 199130 über Radio und Fernsehen
 Ingress
 ...
 Art. 18 Abs. 5 und 6
 ...
 
-3. Betäubungsmittelgesetz vom 3. Oktober 195130
+3. Betäubungsmittelgesetz vom 3. Oktober 195131
 Ingress
 ...
 Ersatz eines Begriffes:
@@ -2481,25 +2496,25 @@ Art. 17 Abs. 2
 Art. 31 Abs. 1
 ...
 
-29
 30
-
-36
+31
 
 SR 784.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 812.121. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-Arzneimittel und Medizinprodukte
+37
 
 812.21
 
-4. Umweltschutzgesetz vom 7. Oktober 198331
+Heilmittel
+
+4. Umweltschutzgesetz vom 7. Oktober 198332
 Ingress
 ...
 Art. 44 Abs. 3
 ...
 
-5. Lebensmittelgesetz vom 9. Oktober 199232
+5. Lebensmittelgesetz vom 9. Oktober 199233
 Ingress
 ...
 Art. 5 Einleitungssatz
@@ -2509,7 +2524,7 @@ Art. 8 Abs. 6
 Art. 36 Abs. 5
 ...
 
-6. Epidemiengesetz vom 18. Dezember 197033
+6. Epidemiengesetz vom 18. Dezember 197034
 Ingress
 ...
 Art. 5 Abs. 1bis, 1ter und 2
@@ -2517,19 +2532,19 @@ Art. 5 Abs. 1bis, 1ter und 2
 Art. 30 und 30a
 Aufgehoben
 
-31
 32
 33
+34
+
+38
 
 SR 814.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 817.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 818.101. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-37
+Arzneimittel und Medizinprodukte
 
 812.21
-
-Heilmittel
 
 Art. 35 Abs. 1 Bst. k und Abs. 2
 k.
@@ -2541,7 +2556,7 @@ Aufgehoben
 Art. 38a
 Aufgehoben
 
-7. Bundesbeschluss vom 22. März 199634 über die Kontrolle von Blut,
+7. Bundesbeschluss vom 22. März 199635 über die Kontrolle von Blut,
 Blutprodukten und Transplantaten
 Titel
 ...
@@ -2560,16 +2575,16 @@ Art. 4
 2. Kapitel (Art. 5–16)
 Aufgehoben
 
-34
-
-38
+35
 
 SR 818.111. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 Heute: BB über die Kontrolle von Transplantaten.
 
-Arzneimittel und Medizinprodukte
+39
 
 812.21
+
+Heilmittel
 
 Art. 20 Abs. 3
 ...
@@ -2600,18 +2615,18 @@ b.–d. Aufgehoben
 Art. 36
 Aufgehoben
 
-39
+40
+
+Arzneimittel und Medizinprodukte
 
 812.21
-
-Heilmittel
 
 Art. 37 Abs. 3
 ...
 Anhang
 Aufgehoben
 
-8. Bundesgesetz vom 18. März 199435 über die Krankenversicherung
+8. Bundesgesetz vom 18. März 199436 über die Krankenversicherung
 Ingress
 ...
 Art. 83 Abs. 2
@@ -2619,24 +2634,30 @@ Art. 83 Abs. 2
 Art. 92 Bst. d
 ...
 
-9. Tierseuchengesetz vom 1. Juli 196636
+9. Tierseuchengesetz vom 1. Juli 196637
 Ingress
 ...
 Art. 27 Abs. 1 und 3
 1 Aufgehoben
 3 ...
 
-10. Konsumenteninformationsgesetz vom 5. Oktober 199037
+10. Konsumenteninformationsgesetz vom 5. Oktober 199038
 Ingress
 ...
 Art. 2 Abs. 5
 ...
-35
 36
 37
-
-40
+38
 
 SR 832.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 916.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 944.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+41
+
+812.21
+
+42
+
+Heilmittel
