@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ bestehen (ausgenommen EG und EFTA)
 
 632.319
 
-vom 27. Juni 1995 (Stand am 27. Dezember 2006)
+vom 27. Juni 1995 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821
@@ -40,13 +40,11 @@ Art. 1a6
 Zollkontingente
 
 1 ...7
-2 Die Zollanmeldung von Waren im Rahmen der Zollkontingente nach Anhang 2 hat
+2 Die Eidgenössische Zollverwaltung teilt die Zollkontingentsanteile auf Gesuch hin
 
-mittels elektronischer Datenverarbeitung zu erfolgen.8
-3 Für Einfuhren im Rahmen der Zollkontingente wird der Präferenz-Zollansatz nach
-
-Anhang 2 in der Reihenfolge der Annahme der Einfuhrdeklarationen gewährt, bis
-das entsprechende Kontingent ausgeschöpft ist.9
+zu. Massgeblich ist die Reihenfolge des Eingangs der Gesuche, für Waren der Zolltarifnummern8 2402.2020 und 2403.1000 jene der Annahme der Einfuhranmeldung.
+Am Tag der Ausschöpfung eines Zollkontingents erfolgt die Zuteilung entsprechend
+dem Anteil an der gesamten an diesem Tag beantragten Menge.9
 AS 1995 2695
 1
 SR 946.201
@@ -66,8 +64,10 @@ Eingefügt durch Ziff. I der V vom 22. Aug. 2001, in Kraft seit 1. Okt. 2001
 Augehoben durch Ziff. I der V vom 28. Juni 2006, mit Wirkung seit 1. Aug. 2006
 (AS 2006 2863).
 8
-Fassung gemäss Ziff. I der V vom 1. Febr. 2006, in Kraft seit 15. März 2006
-(AS 2006 795).
+SR 632.10 Anhang
+9
+Fassung gemäss Anhang 4 Ziff. 20 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 1
 
@@ -75,7 +75,11 @@ Fassung gemäss Ziff. I der V vom 1. Febr. 2006, in Kraft seit 15. März 2006
 
 Zollbehandlung EFTA
 
-4 ...10
+3 Die Gesuche sind schriftlich, unter Beilage der Originale der Veranlagungsverfü-
+
+gungen und der Zollanmeldungskopien, bei der Eidgenössischen Zollverwaltung
+einzureichen. 10
+4 ...11
 5 Die Eidgenössische Zollverwaltung veröffentlicht den Stand der Ausschöpfung der
 
 Zollkontingente periodisch auf elektronischem Weg.
@@ -104,27 +108,27 @@ Ursprungsbestimmungen
 
 Die in den Anhängen dieser Verordnung aufgeführten Zollansätze sind nur für
 Waren anwendbar, die den in den Protokollen zu den im Ingress genannten Abkommen sowie in den Anhängen zu den im Ingress genannten Vereinbarungen festgelegten Ursprungsbedingungen entsprechen.
-Art. 4a11
+Art. 4a12
 
-Zollpräferenzen nach Verwendungszweck
+Zollpräferenzen für Waren je nach Verwendungszweck
 
 Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck
-der Ware abhängig, so sind die Bestimmungen von Artikel 40 der Verordnung vom
-10. Juli 192612 zum Zollgesetz anwendbar.
-
-9
+der Ware abhängig, so sind die Bestimmungen von Artikel 50–54 der Zollverordnung vom 1. November 200613 anwendbar.
 10
 11
 12
 
+13
+
 2
 
-Fassung gemäss Ziff. I der V vom 1. Febr. 2006, in Kraft seit 15. März 2006
-(AS 2006 795).
+Fassung gemäss Anhang 4 Ziff. 20 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 Aufgehoben durch Ziff. I der V vom 1. Febr. 2006, mit Wirkung seit 15. März 2006
 (AS 2006 795).
-Eingefügt durch Ziff. III 1 der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4599).
+Eingefügt durch Ziff. III 1 der V vom 18. Aug. 2004 (AS 2004 4599). Fassung gemäss
+Anhang 4 Ziff. 20 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007
+(SR 631.01).
 SR 631.01
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
@@ -146,45 +150,45 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 25. März 199213 über die Zollansätze für Waren im
+die Verordnung vom 25. März 199214 über die Zollansätze für Waren im
 Verkehr mit der Türkei;
 
 b.
 
-die Verordnung vom 24. Juni 199214 über die Zollansätze für Waren im Verkehr mit der Tschechischen und Slowakischen Föderativen Republik;
+die Verordnung vom 24. Juni 199215 über die Zollansätze für Waren im Verkehr mit der Tschechischen und Slowakischen Föderativen Republik;
 
 c.
 
-die Verordnung vom 14. Dezember 199215 über die Zollansätze für Waren
+die Verordnung vom 14. Dezember 199216 über die Zollansätze für Waren
 im Verkehr mit Israel;
 
 d.
 
-die Verordnung vom 31. März 199316 über die Zollansätze für Waren im
+die Verordnung vom 31. März 199317 über die Zollansätze für Waren im
 Verkehr mit den Baltischen Staaten (Estland, Lettland, Litauen);
 
 e.
 
-die Verordnung vom 26. April 199317 über die Zollansätze für Waren im
+die Verordnung vom 26. April 199318 über die Zollansätze für Waren im
 Verkehr mit Rumänien;
 
 f.
 
-die Verordnung vom 14. Juni 199318 über die Zollansätze für Waren im Verkehr mit Bulgarien;
+die Verordnung vom 14. Juni 199319 über die Zollansätze für Waren im Verkehr mit Bulgarien;
 
 g.
 
-die Verordnung vom 30. September 199319 über die Zollansätze für Waren
+die Verordnung vom 30. September 199320 über die Zollansätze für Waren
 im Verkehr mit Ungarn;
 
 h.
 
-die Verordnung vom 12. November 199320 über die Zollansätze für Waren
+die Verordnung vom 12. November 199321 über die Zollansätze für Waren
 im Verkehr mit Polen;
 
 i.
 
-die Verordnung vom 14. März 199421 über die Zollansätze für Waren aus
+die Verordnung vom 14. März 199422 über die Zollansätze für Waren aus
 den Färöer-Inseln.
 
 Art. 7
@@ -193,7 +197,6 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-13
 14
 15
 16
@@ -202,6 +205,7 @@ Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 19
 20
 21
+22
 
 [AS 1992 823 1315 Art. 5 Ziff. 3, 1994 1430 Art. 5]
 [AS 1992 1315, 1994 1430 Art. 7]
@@ -219,35 +223,35 @@ Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
 Zollbehandlung EFTA
 
-Anhang 122
+Anhang 123
 (Art. 1)
 
 Liste der Abkommen und der Vereinbarungen
 in Form von Briefwechseln
 1.
 
-Artikel 3–6 des Abkommens vom 10. Dezember 199123 zwischen den
+Artikel 3–6 des Abkommens vom 10. Dezember 199124 zwischen den
 EFTA-Ländern und der Türkei (TR) sowie Vereinbarung in Form eines
 Briefwechsels vom 10. Dezember 1991 zwischen der Schweizerischen Eidgenossenschaft und der Türkei über Abmachungen im Agrarbereich,
 
 2.
 
-Artikel 3–6 des Abkommens vom 17. September 199224 zwischen den
+Artikel 3–6 des Abkommens vom 17. September 199225 zwischen den
 EFTA-Staaten und Israel (IL) sowie Vereinbarung in Form eines Briefwechsels vom 17. September 1992 zwischen der Schweizerischen Eidgenossenschaft und Israel über den Handel mit landwirtschaftlichen Erzeugnissen,
 
 3.
 
-Artikel 3–4 des Abkommens vom 12. Januar 199425 zwischen der schweizerischen Regierung einerseits und der Regierung von Dänemark und der Landesregierung der Färöer andererseits über den Freihandel zwischen der
+Artikel 3–4 des Abkommens vom 12. Januar 199426 zwischen der schweizerischen Regierung einerseits und der Regierung von Dänemark und der Landesregierung der Färöer andererseits über den Freihandel zwischen der
 Schweiz und den Färöern (FO),
 
 4.
 
-Artikel 3–7 des Abkommens vom 19. Juni 199726 zwischen den EFTAStaaten und dem Königreich Marokko (MA) sowie Vereinbarung in Form
+Artikel 3–7 des Abkommens vom 19. Juni 199727 zwischen den EFTAStaaten und dem Königreich Marokko (MA) sowie Vereinbarung in Form
 eines Briefwechsels vom 19. Juni 1997 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Marokko über Abmachungen im Agrarbereich,
 
 5.
 
-Artikel 3–7 des Interimsabkommens vom 30. November 199827 zwischen
+Artikel 3–7 des Interimsabkommens vom 30. November 199828 zwischen
 den EFTA-Staaten und der PLO, handelnd zu Gunsten der Palästinensischen
 Behörde (PS) sowie Vereinbarung in Form eines Briefwechsels vom
 30. November 1998 zwischen der Schweizerischen Eidgenossenschaft und
@@ -255,15 +259,14 @@ der Palästinensischen Behörde über Abmachungen im Agrarbereich,
 
 6.
 
-Artikel 3–7 des Abkommens vom 19. Juni 200028 zwischen den EFTAStaaten und der Republik Mazedonien (MK) sowie Vereinbarung in Form
+Artikel 3–7 des Abkommens vom 19. Juni 200029 zwischen den EFTAStaaten und der Republik Mazedonien (MK) sowie Vereinbarung in Form
 eines Briefwechsels vom 19. Juni 2000 zwischen der Schweizerischen Eidgenossenschaft und der Republik Mazedonien über Abmachungen im Agrarbereich,
 
 7.
 
-Artikel 3–7 des Freihandelsabkommens vom 27. November 200029 zwischen
+Artikel 3–7 des Freihandelsabkommens vom 27. November 200030 zwischen
 den EFTA-Staaten und den Vereinigten mexikanischen Staaten (MX) sowie
 
-22
 23
 24
 25
@@ -271,6 +274,7 @@ den EFTA-Staaten und den Vereinigten mexikanischen Staaten (MX) sowie
 27
 28
 29
+30
 
 4
 
@@ -288,16 +292,16 @@ Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
 
 632.319
 
-Landwirtschaftsabkommen vom 27. November 200030 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten mexikanischen Staaten,
+Landwirtschaftsabkommen vom 27. November 200031 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten mexikanischen Staaten,
 8.
 
-Artikel 3–7 des Freihandelsabkommens vom 21. Juni 200131 zwischen den
+Artikel 3–7 des Freihandelsabkommens vom 21. Juni 200132 zwischen den
 EFTA-Staaten und der Republik Kroatien (HR) sowie Vereinbarung in Form
 eines Briefwechsels vom 21. Juni 2001 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kroatien über den Handel mit Agrarprodukten,
 
 9.
 
-Artikel 4–8 des Freihandelsabkommens vom 21. Juni 200132 zwischen den
+Artikel 4–8 des Freihandelsabkommens vom 21. Juni 200133 zwischen den
 EFTA-Staaten und dem Haschemitischen Königreich Jordanien (JO) sowie
 Vereinbarung in Form eines Briefwechsels vom 21. Juni 2001 zwischen der
 Schweizerischen Eidgenossenschaft und dem Haschemitischen Königreich
@@ -305,25 +309,25 @@ Jordanien über den Handel mit Agrarprodukten,
 
 10.
 
-Artikel 3–11 des Freihandelsabkommens vom 26. Juni 200233 zwischen den
-EFTA-Staaten und der Republik Singapur (SG) sowie Landwirtschaftsabkommen vom 26. Juni 200234 zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur,
+Artikel 3–11 des Freihandelsabkommens vom 26. Juni 200234 zwischen den
+EFTA-Staaten und der Republik Singapur (SG) sowie Landwirtschaftsabkommen vom 26. Juni 200235 zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur,
 
 11.
 
-Artikel 4–15 des Freihandelsabkommens vom 26. Juni 200335 zwischen den
+Artikel 4–15 des Freihandelsabkommens vom 26. Juni 200336 zwischen den
 EFTA-Staaten und der Republik Chile (CL) sowie Zusatzabkommen vom
 26. Juni 2003 über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile,
 
 12.
 
-Artikel 2–10 des Freihandelsabkommens vom 17. Dezember 200436 zwischen den EFTA-Staaten und der Republik Tunesien (TN) sowie Vereinbarung in Form eines Briefwechsels vom 17. Dezember 2004 zwischen der
+Artikel 2–10 des Freihandelsabkommens vom 17. Dezember 200437 zwischen den EFTA-Staaten und der Republik Tunesien (TN) sowie Vereinbarung in Form eines Briefwechsels vom 17. Dezember 2004 zwischen der
 Schweizerischen Eidgenossenschaft und der Republik Tunesien über den
 Handel mit Agrarprodukten,
 
 13.
 
-Artikel 2–10 des Freihandelsabkommens vom 24. Juni 200437 zwischen den
-EFTA-Staaten und der Republik Libanon (LB) sowie Landwirtschaftsabkommen vom 24. Juni 200438 zwischen der Schweizerischen Eidgenossenschaft und der Republik Libanon,
+Artikel 2–10 des Freihandelsabkommens vom 24. Juni 200438 zwischen den
+EFTA-Staaten und der Republik Libanon (LB) sowie Landwirtschaftsabkommen vom 24. Juni 2004 zwischen der Schweizerischen Eidgenossenschaft und der Republik Libanon,
 
 14.
 
@@ -331,7 +335,6 @@ Artikel 1.3 und 1.5–2.6 des Freihandelsabkommens vom 15. Dezember
 200539 zwischen den EFTA-Staaten und der Republik Korea (KR) sowie
 Landwirtschaftsabkommen vom 15. Dezember 2005 zwischen der Schweizerischen Eidgenossenschaft und der Republik Korea.
 
-30
 31
 32
 33
@@ -349,8 +352,7 @@ SR 0.632.316.891.1
 SR 0.632.316.891.11
 SR 0.632.312.451
 SR 0.632.317.581
-SR 0.632.314.891; BBl 2005 1247
-SR 0.632.314.891.1; BBl 2005 1425
+SR 0.632.314.891
 SR 0.632.312.811
 
 5

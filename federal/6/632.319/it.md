@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sulle aliquote di dazio per le merci nel traffico
 con gli Stati con cui esistono accordi di libero scambio
 (escluse l’AELS e la CE)
-del 27 giugno 1995 (Stato 27 dicembre 2006)
+del 27 giugno 1995 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure economiche
@@ -41,9 +41,11 @@ Art. 1a6
 Contingenti tariffali
 
 1 ...7
-2 La proposta di sdoganamento di merci che fanno parte di contingenti tariffali
+2 L’Amministrazione
 
-conformemente all’allegato 2 deve essere effettuata per via elettronica.8
+federale delle dogane attribuisce, su domanda, le quote di
+contingenti doganali. È determinante l’ordine d’entrata delle richieste, per merci
+delle voci di tariffa8 2402.2020 e 2403.1000 quello dell’accettazione della dichiarazione d’importazione. Il giorno dell’esaurimento di un contingente doganale
 
 RU 1995 2695
 1
@@ -62,8 +64,7 @@ Introdotto dal n. I dell’O del 22 ago. 2001, in vigore dal 1° ott. 2001 (RU 2
 7
 Abrogato dal n. I dell’O del 28 giu. 2006, con effetto dal 1° ago. 2006 (RU 2006 2863).
 8
-Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006
-(RU 2006 795).
+RS 632.10 all.
 
 1
 
@@ -71,11 +72,12 @@ Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 200
 
 Ordinamento tariffale AELS
 
-3 Per le importazioni effettuate nei limiti dei contingenti tariffali, le aliquote di dazio
+l’attribuzione avviene secondo la quota del quantitativo globale richiesto in quel
+giorno.9
+3 Le domande sono presentate per iscritto all’Amministrazione federale delle dogane
 
-preferenziale di cui all’allegato 2 sono attribuite nell’ordine di accettazione delle
-dichiarazioni, fino ad esaurimento del rispettivo contingente.9
-4 ...10
+corredate dell’originale delle decisioni d’imposizione e delle copie della dichiarazione doganale.10
+4 ...11
 5 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
 
 nica, lo stato d’utilizzazione dei contingenti tariffali.
@@ -93,7 +95,7 @@ Misure protezionistiche all’esportazione
 1 D’intesa
 
 con il Dipartimento federale delle finanze, il Dipartimento federale
-dell’economia11 può sospendere le aliquote preferenziali di cui all’allegato 3 o far
+dell’economia12 può sospendere le aliquote preferenziali di cui all’allegato 3 o far
 dipendere l’esportazione delle merci da certe condizioni o oneri al fine di evitare
 che, riesportando le stesse in Paesi non appartenenti alla Comunità economica europea o all’Associazione europea di libero scambio o in Paesi con i quali non sono
 stati conclusi accordi di libero scambio, siano elusi i dazi della tariffa d’esportazione
@@ -108,36 +110,34 @@ Disposizioni in materia d’origine
 Le aliquote di dazio fissate negli allegati alla presente ordinanza sono applicabili
 solo alle merci che adempiono le condizioni d’origine di cui nei protocolli agli
 accordi e negli allegati alle convenzioni contenute nel preambolo.
-Art. 4a12
-
-Preferenza doganale in base all’utilizzo della merce
-
-Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della
-merce, si applicano le disposizioni dell’articolo 40 dell’ordinanza del 10 luglio
-192613 alla legge sulle dogane.
 
 9
 10
 11
 12
-13
 
 2
 
-Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006
-(RU 2006 795).
+Nuovo testo giusta il n. 20 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 20 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Abrogato dal n. I dell’O del 1° feb. 2006, con effetto dal 15 mar. 2006 (RU 2006 795).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Di detta modificazione è stato tenuto conto in tutto il presente testo.
-Introdotto dal n. III 1 dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4599).
-RS 631.01
 
 Dazio per le merci nel traffico con gli Stati con cui esistono
 accordi di libero scambio (escluse l’AELS e la CE)
 
-Art. 5
+Art. 4a13
 
 632.319
+
+Preferenza doganale in base all’utilizzo della merce
+
+Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della
+merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 200614 sulle dogane.
+Art. 5
 
 Modificazioni di questa ordinanza
 
@@ -148,51 +148,8 @@ Art. 6
 Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
-a.
 
-ordinanza del 25 marzo 199214 sulle aliquote di dazio per le merci nel traffico con la Turchia;
-
-b.
-
-ordinanza del 24 giugno 199215 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
-
-c.
-
-ordinanza del 14 dicembre 199216 sulle aliquote di dazio per le merci nel
-traffico con Israele;
-
-d.
-
-ordinanza del 31 marzo 199317 sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
-
-e.
-
-ordinanza del 26 aprile 199318 sulle aliquote di dazio per le merci nel traffico con la Romania;
-
-f.
-
-ordinanza del 14 giugno 199319 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
-
-g.
-
-ordinanza del 30 settembre 199320 sulle aliquote di dazio per le merci nel
-traffico con l’Ungheria;
-
-h.
-
-ordinanza del 12 novembre 199321 sulle aliquote di dazio per le merci nel
-traffico con la Polonia;
-
-i.
-
-ordinanza del 14 marzo 199422 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
-
-Art. 7
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° luglio 1995.
-
+13
 14
 15
 16
@@ -202,7 +159,50 @@ La presente ordinanza entra in vigore il 1° luglio 1995.
 20
 21
 22
+23
 
+a.
+
+ordinanza del 25 marzo 199215 sulle aliquote di dazio per le merci nel traffico con la Turchia;
+
+b.
+
+ordinanza del 24 giugno 199216 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
+
+c.
+
+ordinanza del 14 dicembre 199217 sulle aliquote di dazio per le merci nel
+traffico con Israele;
+
+d.
+
+ordinanza del 31 marzo 199318 sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
+
+e.
+
+ordinanza del 26 aprile 199319 sulle aliquote di dazio per le merci nel traffico con la Romania;
+
+f.
+
+ordinanza del 14 giugno 199320 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
+
+g.
+
+ordinanza del 30 settembre 199321 sulle aliquote di dazio per le merci nel
+traffico con l’Ungheria;
+
+h.
+
+ordinanza del 12 novembre 199322 sulle aliquote di dazio per le merci nel
+traffico con la Polonia;
+
+i.
+
+ordinanza del 14 marzo 199423 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
+
+Introdotto dal n. III 1 dell’O del 18 ago. 2004 (RU 2004 4599). Nuovo testo giusta il n. 20
+dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
+RS 631.01
 [RU 1992 823 1315 art. 5 n. 3, 1994 1430 art. 5]
 [RU 1992 1315, 1994 1430 art. 7]
 [RU 1993 18, 1994 1430 art. 6]
@@ -216,61 +216,71 @@ La presente ordinanza entra in vigore il 1° luglio 1995.
 3
 
 632.319
+Art. 7
 
 Ordinamento tariffale AELS
 
-Allegato 123
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° luglio 1995.
+
+4
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+
+632.319
+Allegato 124
 (art. 1)
 
 Elenco degli accordi e delle convenzioni in forma di
 scambi di lettere
 1.
 
-Articoli 3–6 dell’Accordo del 10 dicembre 199124 tra i Paesi dell’AELS e la
+Articoli 3–6 dell’Accordo del 10 dicembre 199125 tra i Paesi dell’AELS e la
 Turchia (TR), e Accordo in forma di scambio di lettere del 10 dicembre
 1991 tra la Confederazione Svizzera e la Turchia relativo al commercio dei
 prodotti agricoli,
 
 2.
 
-Articoli 3–6 dell’Accordo del 17 settembre 199225 tra gli Stati dell’AELS e
+Articoli 3–6 dell’Accordo del 17 settembre 199226 tra gli Stati dell’AELS e
 Israele (IL), e Accordo in forma di scambio di lettere del 17 settembre 1992
 tra la Confederazione Svizzera e Israele relativo al commercio di prodotti
 agricoli,
 
 3.
 
-Articoli 3–4 dell’Accordo del 12 gennaio 199426 tra il Governo Svizzero da
+Articoli 3–4 dell’Accordo del 12 gennaio 199427 tra il Governo Svizzero da
 una parte, il Governo della Danimarca ed il Governo autonomo delle Isole
 Färöer dall’altra, sul libero scambio tra la Svizzera e le Isole Färöer (FO),
 
 4.
 
-Articoli 3–7 dell’Accordo del 19 giugno 199727 tra gli Stati dell’AELS e il
+Articoli 3–7 dell’Accordo del 19 giugno 199728 tra gli Stati dell’AELS e il
 Regno del Marocco (MA), e Accordo in forma di scambio di lettere del
 19 giugno 1997 tra la Confederazione Svizzera e il Regno del Marocco relativo al commercio dei prodotti agricoli,
 
 5.
 
-Articoli 3–7 dell’Accordo interinale del 30 novembre 199828 tra gli Stati
+Articoli 3–7 dell’Accordo interinale del 30 novembre 199829 tra gli Stati
 dell’AELS e l’OLP per conto dell’Autorità palestinese (PS), e Accordo in
 forma di scambio di lettere del 30 novembre 1998 tra la Confederazione
 Svizzera e l’Autorità palestinese, relativo al commercio dei prodotti agricoli,
 
 6.
 
-Articoli 3–7 dell’Accordo del 19 giugno 200029 tra gli Stati dell’AELS e la
+Articoli 3–7 dell’Accordo del 19 giugno 200030 tra gli Stati dell’AELS e la
 Repubblica di Macedonia (MK), e Accordo in forma di scambio di lettere
 del 19 giugno 2000 tra la Confederazione Svizzera e la Repubblica di Macedonia relativo al commercio dei prodotti agricoli,
 
 7.
 
-Articoli 3–7 dell’Accordo di libero scambio del 27 novembre 200030 tra gli
+Articoli 3–7 dell’Accordo di libero scambio del 27 novembre 200031 tra gli
 Stati dell’AELS e gli Stati Uniti del Messico (MX), e Accordo in materia
-agricola del 27 novembre 200031 tra la Confederazione Svizzera e gli Stati
+agricola del 27 novembre 200032 tra la Confederazione Svizzera e gli Stati
 Uniti del Messico,
 
-23
 24
 25
 26
@@ -279,8 +289,7 @@ Uniti del Messico,
 29
 30
 31
-
-4
+32
 
 Nuovo testo giusta il n. II dell’O del 15 dic. 2006 (RU 2006 5715).
 RS 0.632.317.631
@@ -292,49 +301,50 @@ RS 0.632.315.201.1
 RS 0.632.315.631.1
 RS 0.632.315.631.11
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+5
 
 632.319
 
+Ordinamento tariffale AELS
+
 8.
 
-Articoli 3–7 dell’Accordo di libero scambio del 21 giugno 200132 tra gli
+Articoli 3–7 dell’Accordo di libero scambio del 21 giugno 200133 tra gli
 Stati dell’AELS e la Repubblica di Croazia (HR), e Accordo in forma di
 scambio di lettere del 21 giugno 2001 tra la Confederazione Svizzera e la
 Repubblica di Croazia relativo al commercio dei prodotti agricoli,
 
 9.
 
-Articoli 4–8 dell’Accordo di libero scambio del 21 giugno 200133 tra gli
+Articoli 4–8 dell’Accordo di libero scambio del 21 giugno 200134 tra gli
 Stati dell’AELS e il Regno ascemita di Giordania (JO), e Accordo in forma
 di scambio di lettere del 21 giugno 2001 tra la Confederazione Svizzera e il
 Regno ascemita di Giordania relativo al commercio dei prodotti agricoli,
 
 10.
 
-Articoli 3–11 dell’Accordo di libero scambio del 26 giugno 200234 tra gli
+Articoli 3–11 dell’Accordo di libero scambio del 26 giugno 200235 tra gli
 Stati dell’AELS e la Repubblica di Singapore (SG), e Accordo agricolo del
-26 giugno 200235 tra la Confederazione Svizzera e la Repubblica di Singapore,
+26 giugno 200236 tra la Confederazione Svizzera e la Repubblica di Singapore,
 
 11.
 
-Articoli 4–15 dell’Accordo di libero scambio del 26 giugno 200336 tra gli
+Articoli 4–15 dell’Accordo di libero scambio del 26 giugno 200337 tra gli
 Stati dell’AELS e la Repubblica del Cile (CL), e Accordo aggiuntivo del
 26 giugno 2003 tra la Confederazione Svizzera e la Repubblica del Cile relativo al commercio dei prodotti agricoli,
 
 12.
 
-Articoli 2–10 dell’Accordo di libero scambio del 17 dicembre 200437 tra gli
+Articoli 2–10 dell’Accordo di libero scambio del 17 dicembre 200438 tra gli
 Stati dell’AELS e la Repubblica Tunisina (TN), e Accordo in forma di
 scambio di lettere del 17 dicembre 2004 tra la Confederazione Svizzera e la
 Repubblica Tunisina relativo al commercio dei prodotti agricoli,
 
 13.
 
-Articoli 2–10 dell’Accordo di libero scambio del 24 giugno 200438 tra gli
+Articoli 2–10 dell’Accordo di libero scambio del 24 giugno 200439 tra gli
 Stati dell’AELS e la Repubblica del Libano (LB), e Accordo agricolo del
-24 giugno 200439 tra la Svizzera e il Libano,
+24 giugno 2004 tra la Svizzera e il Libano,
 
 14.
 
@@ -342,7 +352,6 @@ Articoli 1.3 e 1.5–2.6 dell’Accordo di libero scambio del 15 dicembre
 200540 tra gli Stati dell’AELS e la Repubblica di Corea (KR), e Accordo
 agricolo del 15 dicembre 2005 tra la Confederazione Svizzera e la Repubblica di Corea.
 
-32
 33
 34
 35
@@ -352,24 +361,24 @@ agricolo del 15 dicembre 2005 tra la Confederazione Svizzera e la Repubblica di 
 39
 40
 
+6
+
 RS 0.632.312.911
 RS 0.632.314.671
 RS 0.632.316.891.1
 RS 0.632.316.891.11
 RS 0.632.312.451
 RS 0.632.317.581
-RS 0.632.314.891; FF 2005 1091
-RS 0.632.314.891.1; FF 2005 1091
+RS 0.632.314.891
 RS 0.632.312.811
 
-5
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 
 632.319
-
-Ordinamento tariffale AELS
-
 Allegato 241
 (art. 1)
+
 Voce di tariffa
 
 Aliquota preferenziale
@@ -418,8 +427,6 @@ applicabile
 12 91
 41
 [42]
-
-6
 
 esente
 80.—
@@ -522,9 +529,13 @@ CL, KR
 Nuovo testo giusta il n. II dell’O del 15 dic. 2006 (RU 2006 5715).
 animali di questa voce, esclusi i conigli
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+7
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -572,6 +583,19 @@ applicabile
 
 [43]
 
+8
+
+fegati
+
+esente
+40.—
+esente
+30.—
+esente
+40.—
+esente
+40.—
+20.—
 20.—
 20.—
 20.—
@@ -596,18 +620,6 @@ Paesi beneficianti (Codice ISO 2)
 aliquota
 normale
 meno
-
-esente
-40.—
-esente
-30.—
-esente
-40.—
-esente
-40.—
-20.—
-
-632.319
 
 10.—
 10.—
@@ -686,15 +698,9 @@ CL, KR
 TR[43]
 CL, KR
 
-fegati
-
-7
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -773,7 +779,13 @@ em
 [48]
 [49]
 
-8
+426.—
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
 
 6.—
 6.—
@@ -790,20 +802,7 @@ esente
 
 256.—
 
-426.—
-
-di balena
-di struzzo
-di pernice
-di cammello
-escluse le cosce di rana
-cosce di rana
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
+632.319
 
 8.—
 10.—
@@ -854,9 +853,20 @@ HR
 HR
 LB
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+di balena
+di struzzo
+di pernice
+di cammello
+escluse le cosce di rana
+cosce di rana
+
+9
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -902,6 +912,8 @@ esente
 [54]
 [55]
 
+10
+
 38.—
 19.—
 esente
@@ -928,8 +940,6 @@ esente
 esente
 esente
 esente
-
-632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1000,13 +1010,9 @@ per la trasformazione industriale
 miele d’acacia
 escluso il crine e i suoi cascami
 
-9
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -1022,8 +1028,6 @@ applicabile
 
 90 99
 
-esente
-esente
 3.80
 3.80
 
@@ -1096,13 +1100,16 @@ esente
 [57]
 [58]
 
-10
-
 Paesi beneficianti (Codice ISO 2)
 
 aliquota
 normale
 meno
+
+esente
+esente
+
+632.319
 
 –.04
 20.—
@@ -1180,9 +1187,13 @@ piante da ornamento
 diversi dalle piante da ornamento
 orchidee spp. Dendrobiums, Mokaras, Aratheas e Oncidiums
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+11
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -1191,6 +1202,11 @@ applicabile
 99 90
 0701. 10 10
 90 10
+
+esente
+esente
+esente
+
 0702. 00 10
 
 4.—
@@ -1256,6 +1272,8 @@ esente
 [61]
 [62]
 
+12
+
 3.50
 5.—
 esente
@@ -1280,12 +1298,6 @@ Paesi beneficianti (Codice ISO 2)
 aliquota
 normale
 meno
-
-esente
-esente
-esente
-
-632.319
 
 1.40
 3.—
@@ -1343,13 +1355,9 @@ importati dal 1.11.–31.3.
 importati dal 1.11.–30.11.
 importati dal 1.1.–1.3./10.4.–31.5.
 
-11
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -1370,20 +1378,6 @@ applicabile
 10 20/10 21
 10 30/10 31
 
-3.50
-3.50
-3.50
-3.50
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-1.90
-2.—
 1.90
 2.—
 
@@ -1434,8 +1428,6 @@ applicabile
 [64]
 [65]
 
-12
-
 3.50
 esente
 5.—
@@ -1456,15 +1448,28 @@ aliquota
 normale
 meno
 
+3.50
+3.50
+3.50
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+1.90
+2.—
+
+632.319
+
 2.10
 2.10
 2.10
 
 5.—
-
-importati dal 1.3.–31.3./1.11.–31.12.
-importati dal 16.11.–31.3.
-importati dal 1.11.–15.11.
 
 IL, MA, PS, HR, JO, CL, KR, LB
 IL[63], MA, PS, HR, JO, CL, KR, LB
@@ -1515,9 +1520,17 @@ MA, CL, TN, KR
 (TR, IL)[65], MA, PS, MK, JO, CL, KR, LB
 (TR, IL)[64], MA, PS, MK, JO, CL, KR, LB
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+importati dal 1.3.–31.3./1.11.–31.12.
+importati dal 16.11.–31.3.
+importati dal 1.11.–15.11.
+
+13
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -1563,6 +1576,8 @@ applicabile
 [74]
 [75]
 
+14
+
 esente
 esente
 5.—
@@ -1597,8 +1612,6 @@ em
 esente
 esente
 esente
-
-632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1669,13 +1682,9 @@ diversi dalla «Molochia»
 «Molochia»
 cetrioli
 
-13
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -1735,8 +1744,6 @@ esente
 [82]
 [83]
 
-14
-
 esente
 esente
 esente
@@ -1759,6 +1766,8 @@ esente
 esente
 esente
 esente
+
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1839,9 +1848,13 @@ pomodori
 cerfoglio, rucola, dragoncello, prezzemolo
 granoturco dolce
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+15
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -1900,6 +1913,8 @@ esente
 [84]
 [85]
 
+16
+
 –.60
 esente
 esente
@@ -1925,8 +1940,6 @@ esente
 esente
 2.—
 esente
-
-632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2003,13 +2016,9 @@ per l’alimentazione umana
 nei limiti di un contingente doganale annuo di 100 t (voci di tariffa 0802.2190 e
 0802.2290)
 
-15
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -2110,7 +2119,7 @@ esente
 [88]
 [89]
 
-16
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2188,9 +2197,13 @@ importati dal 1.3.–31.5.
 importati dal 1.1.–30.6. nei limiti di un contingente doganale annuo di 1000 t
 importati dal 1.12.–31.5. nei limiti di un contingente doganale annuo di 5000 t
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+17
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -2237,6 +2250,8 @@ esente
 [97]
 [98]
 
+18
+
 15.50
 26.—
 15.50
@@ -2260,8 +2275,6 @@ esente
 1.—
 esente
 esente
-
-632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2341,13 +2354,9 @@ diversi dalle fragole
 frutta tropicale
 cachi
 
-17
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -2433,10 +2442,7 @@ esente
 esente
 esente
 
-[99] curry
-[100] timo; foglie di alloro
-
-18
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2497,9 +2503,16 @@ TR, IL
 TR, IL, KR, LB
 TR, IL
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+[99] curry
+[100] timo; foglie di alloro
+
+19
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -2578,7 +2591,10 @@ esente
 esente
 esente
 
-632.319
+[101] farina di banane; di nocciole
+[102] farina di banane
+
+20
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2660,16 +2676,9 @@ TR, IL
 TR, IL, KR
 TR, IL
 
-[101] farina di banane; di nocciole
-[102] farina di banane
-
-19
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -2749,19 +2758,6 @@ esente
 91 00
 99 99
 
-20
-
-5.—
-
-–.10
-–.10
-
-–.10
-–.10
-–.10
-–.10
-esente
-
 esente
 esente
 esente
@@ -2783,6 +2779,19 @@ Paesi beneficianti (Codice ISO 2)
 aliquota
 normale
 meno
+
+5.—
+
+–.10
+–.10
+
+–.10
+–.10
+–.10
+–.10
+esente
+
+632.319
 
 –.10
 –.10
@@ -2851,9 +2860,13 @@ MX, CL, KR, LB
 MX, HR, CL, KR, LB
 MX, HR, SG, CL, KR, LB
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+21
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -2934,8 +2947,6 @@ esente
 esente
 esente
 
-632.319
-
 Paesi beneficianti (Codice ISO 2)
 
 aliquota
@@ -2998,13 +3009,11 @@ prugne
 [110] esclusi quelli di piretro o di radici delle piante da rotenone
 [111] modificati chimicamente
 
-21
+22
 
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -3076,6 +3085,8 @@ esente
 esente
 esente
 
+632.319
+
 Paesi beneficianti (Codice ISO 2)
 
 aliquota
@@ -3143,11 +3154,13 @@ piassava, trebbia, fibra di istle)
 [120] non per usi tecnici: nei limiti di un contingente doganale annuo di 500 t
 [121] non per usi tecnici
 
-22
+23
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -3207,45 +3220,45 @@ esente
 30 91
 30 99
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
+24
 
-632.319
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -3315,13 +3328,9 @@ KR[116]
 (TR, IL, KR, LB)[116]
 (TR, IL, KR, LB)[116]
 
-23
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -3418,6 +3427,8 @@ esente
 esente
 esente
 
+632.319
+
 Paesi beneficianti (Codice ISO 2)
 
 aliquota
@@ -3483,11 +3494,13 @@ TR, IL, KR, LB
 [124] per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini
 [125] olio di ricino idrogenato («opal-wax»)
 
-24
+25
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -3562,14 +3575,6 @@ esente
 90 23
 90 24
 
-esente
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
 40.—
 
 15.—
@@ -3588,8 +3593,13 @@ meno
 22.—
 esente
 esente
+esente
 
-632.319
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
 
 25.70
 18.70
@@ -3644,13 +3654,11 @@ acquatici
 
 [129] zucchero cristallizzato, non lavorato
 
-25
+26
 
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -3740,6 +3748,8 @@ em
 em
 em
 
+632.319
+
 Paesi beneficianti (Codice ISO 2)
 
 aliquota
@@ -3800,11 +3810,13 @@ TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB
 
 tali prodotti
 
-26
+27
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -3823,6 +3835,11 @@ applicabile
 90 92
 90 98
 
+110.—
+em
+em
+esente
+
 [132]
 
 em
@@ -3834,6 +3851,7 @@ esente
 esente
 esente
 esente
+17.50
 
 2002. 10 10
 
@@ -3880,15 +3898,6 @@ Paesi beneficianti (Codice ISO 2)
 aliquota
 normale
 meno
-
-110.—
-em
-em
-esente
-
-17.50
-
-632.319
 
 25.—
 6.50
@@ -3956,13 +3965,11 @@ HR, KR
 [135] pimenti del genere «Capsicum»
 [136] piselli, fagioli e cipolle
 
-27
+28
 
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -3990,6 +3997,8 @@ applicabile
 2007. 10 00
 91 10
 91 20
+
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -4101,11 +4110,13 @@ minuto
 [142] diversi dalle mele e dalle pere
 [143] di ananassi o frutta tropicali
 
-28
+29
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -4124,11 +4135,21 @@ applicabile
 
 esente
 esente
+esente
+em
+em
+em
+esente
+esente
 3.50
 esente
 5.50
 
 91 00
+
+19.50
+esente
+
 92 11
 
 esente
@@ -4149,24 +4170,6 @@ esente
 29 10
 29 20
 
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-esente
-esente
-esente
-em
-em
-em
-
-19.50
-esente
-
-632.319
-
 8.—
 esente
 13.—
@@ -4183,6 +4186,19 @@ esente
 35.—
 esente
 35.—
+
+[144] nocciole, pistacchi
+[145] non contenenti cuori di palma
+[146] banane
+[147] concentrati
+
+30
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
 
 44.—
 7.50
@@ -4250,18 +4266,9 @@ TR, IL, MA, MX, JO, SG, KR, LB
 (IL, MA)[147], MX
 JO, KR, LB
 
-[144] nocciole, pistacchi
-[145] non contenenti cuori di palma
-[146] banane
-[147] concentrati
-
-29
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -4342,10 +4349,8 @@ esente
 12 19
 12 91
 12 99
-[148] di datteri
-[149] a base di ananassi
 
-30
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -4421,9 +4426,16 @@ CL
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+[148] di datteri
+[149] a base di ananassi
+
+31
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -4433,6 +4445,18 @@ applicabile
 20 91
 20 99
 30 00
+
+esente
+em
+esente
+em
+esente
+esente
+
+2102. 10 91
+10 99
+20 11
+20 19
 
 esente
 
@@ -4510,20 +4534,6 @@ aliquota
 normale
 meno
 
-esente
-em
-esente
-em
-esente
-esente
-
-2102. 10 91
-10 99
-20 11
-20 19
-
-632.319
-
 10.—
 6.—
 
@@ -4581,13 +4591,11 @@ KR, LB
 [151] lieviti naturali, morti
 [152] diversi dagli sciroppi di zucchero colorati o aromatizzati
 
-31
+32
 
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -4604,21 +4612,6 @@ applicabile
 21 50
 29 50
 
-esente
-esente
-2.—
-esente
-2.—
-esente
-6.—
-esente
-3.50
-esente
-6.—
-esente
-8.—
-esente
-65.—
 7.50
 
 30 00
@@ -4671,6 +4664,24 @@ Paesi beneficianti (Codice ISO 2)
 aliquota
 normale
 meno
+
+esente
+esente
+2.—
+esente
+2.—
+esente
+6.—
+esente
+3.50
+esente
+6.—
+esente
+8.—
+esente
+65.—
+
+632.319
 
 26.—
 17.50
@@ -4729,16 +4740,22 @@ LB
 [155] bevande fermentate, di riso: «Cheong ju», «Yak ju», «Tak ju», «Makkoli»
 [156] zuccherati o contenenti uova
 
-32
+33
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
+esente
+
 [157]
+
+90 22
 
 30.—
 esente
@@ -4820,11 +4837,6 @@ normale
 meno
 
 esente
-90 22
-
-632.319
-
-esente
 esente
 esente
 
@@ -4885,13 +4897,11 @@ MX, SG, CL, KR
 [160] bevande spiritose, zuccherate, anche aromatizzate: zuccherate o contenenti uova
 [161] «solubles» di pesci
 
-33
+34
 
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -4934,15 +4944,10 @@ esente
 19 90
 20 00
 
-esente
-esente
-esente
 290.—
 esente
 esente
 esente
-esente
-
 esente
 
 90 00
@@ -4996,6 +5001,7 @@ CL, TN, KR, LB
 
 4.—
 15.—
+
 esente
 
 Paesi beneficianti (Codice ISO 2)
@@ -5003,6 +5009,14 @@ Paesi beneficianti (Codice ISO 2)
 aliquota
 normale
 meno
+
+esente
+esente
+esente
+
+esente
+
+632.319
 
 80.—
 80.—
@@ -5036,11 +5050,13 @@ CL, TN, KR, LB
 
 [162] non atte o rese inadatte all’alimentazione umana
 
-34
+35
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -5113,12 +5129,12 @@ esente
 5303. 10 00/
 9706. 00 00
 
-esente
-esente
-esente
-esente
+36
 
-632.319
+esente
+esente
+esente
+esente
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -5174,11 +5190,10 @@ TN, KR, LB
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB
 
-35
-
 632.319
 
-Ordinamento tariffale AELS
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 
 Allegato 3
 (art. 2)
@@ -5200,8 +5215,6 @@ Fr. per
 35
 36
 37
-
-36
 
 esente
 esente
@@ -5230,3 +5243,11 @@ esente
 esente
 esente
 esente
+
+37
+
+632.319
+
+38
+
+Ordinamento tariffale AELS
