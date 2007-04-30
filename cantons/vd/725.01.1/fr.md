@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "725.01.1"
 title: "RÈGLEMENT d'application de la loi du 10 décembre 1991 sur les routes"
 lang: "fr"
-version: "2004-12-24"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e5e55f80-6017-4151-b4af-7f92839fc260/html"
+version: "2007-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/725.01.1?id=8ed81b0c-0deb-47ec-9f9e-612f3c2e6aea"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19161"
 format: "portal-html"
 ---
@@ -21,13 +21,17 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 10 décembre 1991 sur les routes[^1]
 
-vu le préavis du Département des travaux publics, de l'aménagement et des transports
+vu le préavis du Département des travaux publics, de l'aménagement et des transports[^2]
 
 arrête
 
 # Chapitre I Dispositions générales
 
-###### Art. 1 …[^2]
+###### Art. 1 Arrondissements de voyers (art. 3a LRou)[^3]
+
+<sup>1</sup> Le canton est divisé en 4 arrondissements.
+
+<sup>2</sup> Les limites des arrondissements sont fixées par arrêté du Conseil d'Etat[^4] .
 
 ###### Art. 2 Classification des routes communales (art. 6 LR)
 
@@ -59,7 +63,7 @@ arrête
 
 # Chapitre IV Les routes et leurs abords
 
-###### Art. 6 Limite des constructions (art. 36 LR)[^3]
+###### Art. 6 Limite des constructions (art. 36 LR)[^5]
 
 <sup>1</sup> Pour les routes cantonales, la limite de localité déterminant les distances minima de l'article 36 de la loi[^1] est définie conformément à l'article 3, alinéa 4, de celle-ci.
 
@@ -92,7 +96,7 @@ arrête
 
 <sup>1</sup> Aucun arbre ne peut être planté sur les fonds riverains de toutes les routes cantonales et des routes communales de première classe à moins de 6 mètres de la limite du domaine public.
 
-<sup>2</sup> Le code rural et foncier[^4] est applicable aux autres routes communales.
+<sup>2</sup> Le code rural et foncier[^6] est applicable aux autres routes communales.
 
 <sup>3</sup> Des mesures plus restrictives peuvent être prises lorsque la visibilité doit être assurée, en particulier aux carrefours.
 
@@ -103,13 +107,13 @@ arrête
 
 ###### Art. 11
 
-<sup>1</sup> L'abattage des arbres peu stables menaçant la sécurité est décidé par le voyer ou la municipalité pour les routes de leur ressort respectif. La législation forestière[^5] et celle sur la protection de la nature, des monuments et des sites[^6] sont applicables.
+<sup>1</sup> L'abattage des arbres peu stables menaçant la sécurité est décidé par le voyer ou la municipalité pour les routes de leur ressort respectif. La législation forestière[^7] et celle sur la protection de la nature, des monuments et des sites[^8] sont applicables.
 
-<sup>2</sup> En cas de divergence, la loi sur l'expropriation[^7] est applicable pour fixer le montant de l'indemnité.
+<sup>2</sup> En cas de divergence, la loi sur l'expropriation[^9] est applicable pour fixer le montant de l'indemnité.
 
 ###### Art. 12 Conduites aériennes (art. 29 LR)
 
-<sup>1</sup> Les conduites aériennes ne peuvent passer au-dessus d'une route, à moins de 6 mètres du niveau de la chaussée. La législation fédérale sur les installations à courant fort[^8] est réservée.
+<sup>1</sup> Les conduites aériennes ne peuvent passer au-dessus d'une route, à moins de 6 mètres du niveau de la chaussée. La législation fédérale sur les installations à courant fort[^10] est réservée.
 
 ###### Art. 13 Chantiers au voisinage des routes (art. 30 LR)
 
@@ -150,13 +154,13 @@ arrête
 <sup>1</sup> Le Département des travaux publics, de l'aménagement et des transports est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
 [^1]: Loi du 10.12.1991 sur les routes (BLV 725.01)
-[^2]: Historique: Modif. 1 du 23.12.2004 (Abrogation Art. 1; entrée en vigueur au 24.12.2004) / Modif. 2 du 02.05.2007 (Modification Al. 1-2; entrée en vigueur au 01.05.2007)
-[^3]: Historique: Modif. 1 du 23.12.2004 (Modification Al. 1; entrée en vigueur au 24.12.2004)
-[^4]: Code rural et foncier du 08.12.1987 (BLV 211.41)
-[^5]: Loi forestière du 08.05.2012 (BLV 921.01)
-[^6]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
-[^7]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^8]: Voir loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS 734.0), ordonnance du 30.03.1994 sur les installations électriques à courant faible (RS 734.1) et ordonnance du 30.03.1994 sur les installations électriques à courant fort (RS 734.2)
-[^9]: Loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS 734.0)
-[^10]: Voir l'organigramme de l'Etat de Vaud
-[^11]: Arrêté du 02.05.2007 fixant les limites des arrondissements des voyers (BLV 725.21.2)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 23.12.2004 (Abrogation Art. 1; entrée en vigueur au 24.12.2004) / Modif. 2 du 02.05.2007 (Modification Al. 1-2; entrée en vigueur au 01.05.2007)
+[^4]: Arrêté du 02.05.2007 fixant les limites des arrondissements des voyers (BLV 725.21.2)
+[^5]: Historique: Modif. 1 du 23.12.2004 (Modification Al. 1; entrée en vigueur au 24.12.2004)
+[^6]: Code rural et foncier du 08.12.1987 (BLV 211.41)
+[^7]: Loi forestière du 08.05.2012 (BLV 921.01)
+[^8]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
+[^9]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^10]: Loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS 734.0)
+[^11]: Voir loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS 734.0), ordonnance du 30.03.1994 sur les installations électriques à courant faible (RS 734.1) et ordonnance du 30.03.1994 sur les installations électriques à courant fort (RS 734.2)
