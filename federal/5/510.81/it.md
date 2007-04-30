@@ -4,163 +4,80 @@ sr: "510.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/192"
 title: "Ordinanza del 26 marzo 2003 concernente l'esenzione delle truppe dai dazi e dalle imposte nell'ambito dello Statuto delle truppe del PPP"
 lang: "it"
-version: "2003-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/192/20030509/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-192-20030509-it-pdf-a.pdf"
-format: "pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/192/20070501/it/xml/fedlex-data-admin-ch-eli-cc-2003-192-20070501-it-xml-1.xml"
+format: "akn"
 ---
 
 510.81
-Ordinanza
-concernente l’esenzione delle truppe dai dazi e dalle
-imposte nell’ambito dello Statuto delle truppe del PPP
-del 26 marzo 2003 (Stato 20 maggio 2003)
+
+Ordinanza <br>concernente l’esenzione delle truppe dai dazi e dalle <br>imposte nell’ambito dello Statuto delle truppe del PPP
+
+del 26 marzo 2003 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
-visto l’articolo 150a capoverso 2 lettera c della legge militare del 3 febbraio 19951
-(LM);
-visto l’articolo 142 capoverso 3 della legge federale del 1° ottobre 19252 sulle
-dogane (LD);
-visto l’articolo 90 capoverso 1 della legge federale del 2 settembre 19993
-concernente l’imposta sul valore aggiunto (LIVA);
-visto l’articolo 12 capoverso 3 della legge federale del 21 giugno 19964
-sull’imposizione degli autoveicoli (LIAut);
-visto l’articolo 17 capoverso 1 lettera a della legge federale del 21 giugno 19965
-sull’imposizione degli oli minerali (LIOm);
-in attuazione dell’articolo I della convenzione del 19 giugno 19956 tra gli Stati Parte
-del Trattato dell’Atlantico del Nord e gli altri Stati partecipanti al Partenariato per la
-pace relativa allo statuto delle loro forze (Statuto delle truppe del PPP) e
-dell’articolo XI capoversi 4 e 11 della convenzione del 19 giugno 19517 tra gli Stati
-Parte del Trattato dell’Atlantico del Nord relativa allo statuto delle loro forze
-(Statuto delle truppe della NATO),
+
+visto l’articolo 150*a*capoverso 2 lettera c della legge militare del 3 febbraio 1995[^1] (LM);<br>visti gli articoli 2 capoverso 2 e 130 della legge federale del 18 marzo 2005[^2]<br>sulle dogane (LD);<br>visto l’articolo 90 capoverso 1 della legge federale del 2 settembre 1999[^3]<br>concernente l’imposta sul valore aggiunto (LIVA);<br>visto l’articolo 12 capoverso 3 della legge federale del 21 giugno 1996[^4] sull’imposizione degli autoveicoli (LIAut);<br>visto l’articolo 17 capoverso 1 lettera a delle legge federale del 21 giugno 1996[^5] sull’imposizione degli oli minerali (LIOm);<br>in attuazione dell’articolo I della convenzione del 19 giugno 1995[^6] tra gli Stati Parte del Trattato dell’Atlantico del Nord e gli altri Stati partecipanti al Partenariato per la pace relativa allo statuto delle loro forze (Statuto delle truppe del PPP) e dell’articolo XI capoversi 4 e 11 della convenzione del 19 giugno 1951 tra gli Stati Parte del Trattato dell’Atlantico del Nord relativa allo statuto delle loro forze<br>(Statuto delle truppe della NATO),[^7]
+
 ordina:
 
-Art. 1
+###### Art. 1 Campo d’applicazione
 
-Campo d’applicazione
+La presente ordinanza disciplina l’esenzione dai dazi e da determinate imposte delle truppe di Stati partecipanti al Partenariato per la pace (truppe del PPP), dei membri di tali truppe e dei civili che li accompagnano.
 
-La presente ordinanza disciplina l’esenzione dai dazi e da determinate imposte delle
-truppe di Stati partecipanti al Partenariato per la pace (truppe del PPP), dei membri
-di tali truppe e dei civili che li accompagnano.
-Art. 2
+###### Art. 2 Beneficiari
 
-Beneficiari
+<sup>1</sup> Sono beneficiari ai sensi della presente ordinanza le truppe del PPP, i loro membri e i civili che li accompagnano.
 
-1 Sono beneficiari ai sensi della presente ordinanza le truppe del PPP, i loro membri
+<sup>2</sup> Sono escluse dall’esenzione dai dazi e dalle imposte le persone di cittadinanza svizzera e quelle domiciliate in Svizzera.
 
-e i civili che li accompagnano.
-2 Sono escluse dall’esenzione dai dazi e dalle imposte le persone di cittadinanza
+<sup>3</sup> Non hanno diritto all’esenzione dai dazi e dalle imposte ai sensi della presente <br>ordinanza i membri di truppe del PPP distaccati individualmente in Svizzera per un breve periodo di tempo.
 
-svizzera e quelle domiciliate in Svizzera.
+###### Art. 3 Importazione esente da dazi e imposte di equipaggiamenti e di beni di sussistenza
 
-RU 2003 1123
-1
-RS 510.10
-2
-RS 631.0
-3
-RS 641.20
-4
-RS 641.51
-5
-RS 641.61
-6
-Conv. non ancora pubblicata nella RU.
-7
-Conv. non ancora pubblicata nella RU.
+<sup>1</sup> Le truppe del PPP possono importare provvisoriamente il loro equipaggiamento in franchigia di dazio.
 
-1
+<sup>2</sup> Quantità ragionevoli di beni di sussistenza, di rifornimenti e di altre merci possono essere importate in franchigia di dazio nella misura in cui sono utilizzate esclusivamente dalle truppe del PPP, dai loro membri e dai civili che li accompagnano.
 
-510.81
+<sup>3</sup> L’esenzione dai dazi comprende l’esenzione dall’imposta sul valore aggiunto e dall’imposta sugli autoveicoli.
 
-Organizzazione e amministrazione
+###### Art. 4 Importazione esente da dazi e imposte di prodotti petroliferi
 
-3 Non hanno diritto all’esenzione dai dazi e dalle imposte ai sensi della presente
-ordinanza i membri di truppe del PPP distaccati individualmente in Svizzera per un
-breve periodo di tempo.
+<sup>1</sup> Le merci di cui all’articolo 2 capoversi 1 e 2 LIOm importate in Svizzera e destinate all’uso in servizio di veicoli terrestri, aeromobili e imbarcazioni delle truppe del PPP che si trovano in Svizzera e dei civili che le accompagnano, sono esentate dai dazi.
 
-Art. 3
+<sup>2</sup> L’esenzione dai dazi comprende l’esenzione dall’imposta sul valore aggiunto e dall’imposta sugli oli minerali.
 
-Importazione esente da dazi e imposte di equipaggiamenti e di beni
-di sussistenza
+<sup>3</sup> La Direzione generale delle dogane disciplina la procedura.
 
-1 Le truppe del PPP possono importare provvisoriamente il loro equipaggiamento in
+###### Art. 5 Fornitura di prodotti petroliferi esente da imposte
 
-franchigia di dazio.
-2 Quantità ragionevoli di beni di sussistenza, di rifornimenti e di altre merci possono
-essere importate in franchigia di dazio nella misura in cui sono utilizzate esclusivamente dalle truppe del PPP, dai loro membri e dai civili che li accompagnano.
-3 L’esenzione dai dazi comprende l’esenzione dall’imposta sul valore aggiunto e
-dall’imposta sugli autoveicoli.
+Per i loro veicoli di servizio, le truppe del PPP che si trovano in Svizzera e i civili che le accompagnano hanno diritto al carburante per veicoli terrestri, aeromobili e imbarcazioni esente dall’imposta sugli oli minerali.
 
-Art. 4
+###### Art. 6 Procedura e condizioni
 
-Importazione esente da dazi e imposte di prodotti petroliferi
+<sup>1</sup> L’organo competente del Dipartimento federale della difesa, della protezione della popolazione e dello sport trasmette alla Direzione generale delle dogane, ai fini dell’esenzione dalle imposte ai sensi dell’articolo 5, un elenco delle persone responsabili per i veicoli di servizio delle truppe del PPP e dei civili che le accompagnano, indicando i singoli veicoli e la loro immatricolazione.
 
-1 Le merci di cui all’articolo 2 capoversi 1 e 2 LIOm importate in Svizzera e desti-
+<sup>2</sup>
 
-nate all’uso in servizio di veicoli terrestri, aeromobili e imbarcazioni delle truppe del
-PPP che si trovano in Svizzera e dei civili che le accompagnano, sono esentate dai
-dazi.
-2 L’esenzione dai dazi comprende l’esenzione dall’imposta sul valore aggiunto e
-dall’imposta sugli oli minerali.
-3 La Direzione generale delle dogane disciplina la procedura.
+È concessa l’utilizzazione di carburante esente da imposte nella misura in cui:
 
-Art. 5
+- a. la persona beneficiaria è in possesso di una tessera per il carburante;
+- b. il carburante serve a rifornire un veicolo che figura sull’elenco di cui al capoverso 1;
+- c. il veicolo è utilizzato per scopi di servizio dalle truppe del PPP oppure dai civili che le accompagnano;
+- d. il carburante è ottenuto presso depositi o stazioni di rifornimento designati dalla Direzione generale delle dogane.
 
-Fornitura di prodotti petroliferi esente da imposte
+<sup>3</sup> L’Ufficio federale delle intendenze delle Forze terrestri rilascia tessere per il carburante limitate nel tempo.
 
-Per i loro veicoli di servizio, le truppe del PPP che si trovano in Svizzera e i civili
-che le accompagnano hanno diritto al carburante per veicoli terrestri, aeromobili e
-imbarcazioni esente dall’imposta sugli oli minerali.
-Art. 6
+<sup>4</sup> La Direzione generale delle dogane, d’intesa con l’Ufficio federale delle intendenze delle Forze terrestri, disciplina la procedura, segnatamente nel caso di veicoli terrestri, aeromobili e imbarcazioni speciali.
 
-Procedura e condizioni
-
-1 L’organo competente del Dipartimento federale della difesa, della protezione della
-
-popolazione e dello sport trasmette alla Direzione generale delle dogane, ai fini
-dell’esenzione dalle imposte ai sensi dell’articolo 5, un elenco delle persone responsabili per i veicoli di servizio delle truppe del PPP e dei civili che le accompagnano,
-indicando i singoli veicoli e la loro immatricolazione.
-2 È concessa l’utilizzazione di carburante esente da imposte nella misura in cui:
-
-2
-
-a.
-
-la persona beneficiaria è in possesso di una tessera per il carburante;
-
-b.
-
-il carburante serve a rifornire un veicolo che figura sull’elenco di cui al
-capoverso 1;
-
-Esenzione dai dazi e dalle imposte in favore delle truppe
-
-510.81
-
-c.
-
-il veicolo è utilizzato per scopi di servizio dalle truppe del PPP oppure dai
-civili che le accompagnano;
-
-d.
-
-il carburante è ottenuto presso depositi o stazioni di rifornimento designati
-dalla Direzione generale delle dogane.
-
-3 L’Ufficio federale delle intendenze delle Forze terrestri rilascia tessere per il carburante limitate nel tempo.
-4 La Direzione generale delle dogane, d’intesa con l’Ufficio federale delle intendenze delle Forze terrestri, disciplina la procedura, segnatamente nel caso di veicoli
-terrestri, aeromobili e imbarcazioni speciali.
-
-Art. 7
-
-Entrata in vigore
+###### Art. 7 Entrata in vigore
 
 La presente ordinanza entra in vigore il 9 maggio 2003.
 
-3
-
-510.81
-
-4
-
-Organizzazione e amministrazione
+[^1]: RS 510.10
+[^2]: RS 631.0
+[^3]: RS 641.20
+[^4]: RS 641.51
+[^5]: RS 641.61
+[^6]: RS 0.510.1
+[^7]: Nuovo testo giusta il n. 9 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
