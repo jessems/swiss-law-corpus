@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Verordnung vom 26. April 1993 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsverordnung, URV)"
 short: "URV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20040101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schutzrechte
 231.11
 
 (Urheberrechtsverordnung, URV)
-vom 26. April 1993 (Stand am 22. Dezember 2003)
+vom 26. April 1993 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 52 Absatz 2, 55 Absatz 2 und 78 des Urheberrechtsgesetzes
@@ -131,7 +131,8 @@ Protokollführung;
 [AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
 Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5152).
-SR 172.221.10
+SR 172.221.10. Nur die Art. 6 Abs. 3, 14a und 36 Abs. 2 sind noch in Kraft. Siehe heute:
+das Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1).
 Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5152).
 
@@ -364,7 +365,8 @@ Umfang
 
 Die Hilfeleistung der Zollverwaltung erstreckt sich auf die Ein- und Ausfuhr von
 Waren, bei denen der Verdacht besteht, dass ihre Verbreitung gegen die in der
-Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, sowie auf die Lagerung solcher Waren in einem Zollager.
+Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, sowie auf die Lagerung solcher Waren in einem offenen Zolllager,
+einem Lager für Massengüter oder einem Zollfreilager.
 
 16
 17
@@ -375,8 +377,8 @@ Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzr
 Eingefügt durch Anhang 2 Ziff. 3 der Behindertengleichstellungsverordnung vom
 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (SR 151.31).
 SR 151.3
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1778).
+Fassung gemäss Anhang 4 Ziff. 1 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 231.11
 
@@ -388,8 +390,8 @@ Antrag auf Hilfeleistung
 
 1 Die Berechtigten müssen den Antrag auf Hilfeleistung bei der Oberzolldirektion
 
-stellen. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt
-werden, bei dem verdächtige Waren ein- oder ausgeführt werden sollen.19
+stellen. In dringenden Fällen kann der Antrag unmittelbar bei derjenigen Zollstelle
+gestellt werden, bei der verdächtige Waren ein- oder ausgeführt werden sollen.19
 2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
 gestellt wird. Er kann erneuert werden.
@@ -397,25 +399,25 @@ Art. 20
 
 Zurückbehalten von Waren
 
-1 Behält das Zollamt Waren zurück, so verwahrt es sie gegen Gebühr selbst oder gibt
+1 Behält die Zollstelle Waren zurück, so verwahrt sie diese gegen Gebühr selbst oder
 
-sie auf Kosten der Antragsteller oder der Antragstellerinnen einer Drittperson in
-Verwahrung.
+gibt sie auf Kosten der Antragsteller oder der Antragstellerinnen einer Drittperson in
+Verwahrung.20
 2 Die Antragsteller oder die Antragstellerinnen sind berechtigt, die zurückbehaltenen
 
 Waren zu besichtigen. Die zur Verfügung über die Waren Berechtigten können an
 der Besichtigung teilnehmen.
 3 Seht schon vor Ablauf der Frist nach Artikel 77 Absatz 2 beziehungsweise Ab-
 
-satz 2bis URG fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche Massnahmen nicht erwirken können, so werden die Waren sogleich freigegeben.20
+satz 2bis URG fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche Massnahmen nicht erwirken können, so werden die Waren sogleich freigegeben.21
 Art. 21
 
 Gebühren
 
 Die Gebühren für die Behandlung des Antrags auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Waren richten sich nach der Verordnung vom 22. August
-198421 über die Gebühren der Zollverwaltung.
+198422 über die Gebühren der Zollverwaltung.
 
-4. Kapitel:22 Gebühren
+4. Kapitel:23 Gebühren
 1. Abschnitt: Gebühren der Schiedskommission
 Art. 21a
 
@@ -425,21 +427,22 @@ Gebühren und Auslagen
 
 Verwertungsgesellschaften (Art. 55 ff. URG) richten sich sinngemäss nach den
 Artikeln 1–3 und die Kanzleigebühren nach den Artikeln 14–20 der Verordnung
-vom 10. September 196923 über Kosten und Entschädigungen im Verwaltungsverfahren.
-2 Für die Auslagen der Schiedskommission wird gesondert Rechnung gestellt. Als
-
-Auslagen gelten namentlich:
+vom 10. September 196924 über Kosten und Entschädigungen im Verwaltungsverfahren.
 19
 20
 21
 22
 23
+24
 
+Fassung gemäss Anhang 4 Ziff. 1 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 1 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 (AS 1995 1778).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1778).
-SR 631.152.1
+[AS 1984 960, 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007
+(SR 631.035).
 Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5152).
 SR 172.041.0
@@ -450,10 +453,13 @@ SR 172.041.0
 
 Urheberrecht
 
+2 Für die Auslagen der Schiedskommission wird gesondert Rechnung gestellt. Als
+
+Auslagen gelten namentlich:
 a.
 
 Taggelder und Entschädigungen nach der Verordnung vom 1. Oktober
-197324 über die Entschädigungen für Kommissionsmitglieder, Experten und
+197325 über die Entschädigungen für Kommissionsmitglieder, Experten und
 Beauftragte;
 
 b.
@@ -509,10 +515,7 @@ Bemessung und Zahlungspflichtige
 fung und Genehmigung der Geschäftsberichte und Verteilungsreglemente sowie für
 besondere Tätigkeiten der Aufsichtsbehörde werden je nach Schwierigkeitsgrad
 200–300 Franken pro aufgewendete Stunde berechnet.
-2 Die Gebühren sind von der Verwertungsgesellschaft zu entrichten, auf die sich eine
-
-Leistung der Aufsichtsbehörde bezieht. Sind mehrere Verwertungsgesellschaften für
-24
+25
 
 8
 
@@ -522,6 +525,9 @@ Siehe heute die Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
 
 Verordnung
 
+2 Die Gebühren sind von der Verwertungsgesellschaft zu entrichten, auf die sich eine
+
+Leistung der Aufsichtsbehörde bezieht. Sind mehrere Verwertungsgesellschaften für
 dieselbe Leistung zahlungspflichtig, so haften sie solidarisch. In begründeten Fällen
 können an einem Verfahren teilnehmende Dritte an den Kosten beteiligt werden.
 3 Für Kosten, die durch den Beizug externer Experten, durch besondere Prüfungen
@@ -540,7 +546,7 @@ verpflichtet werden.
 
 zahlen.
 
-5. Kapitel:25 Schlussbestimmungen
+5. Kapitel:26 Schlussbestimmungen
 Art. 22
 
 Aufhebung bisherigen Rechts
@@ -548,15 +554,15 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Vollziehungsverordnung vom 7. Februar 194126 zum Bundesgesetz betreffend die Verwertung von Urheberrechten;
+die Vollziehungsverordnung vom 7. Februar 194127 zum Bundesgesetz betreffend die Verwertung von Urheberrechten;
 
 b.
 
-die Verordnung des EJPD vom 8. April 198227 über die Erteilung von Bewilligungen zur Verwertung von Urheberrechten;
+die Verordnung des EJPD vom 8. April 198228 über die Erteilung von Bewilligungen zur Verwertung von Urheberrechten;
 
 c.
 
-das Reglement vom 22. Mai 195828 der Eidgenössischen Schiedskommission betreffend Verwertung von Urheberrechten.
+das Reglement vom 22. Mai 195829 der Eidgenössischen Schiedskommission betreffend Verwertung von Urheberrechten.
 
 Art. 23
 
@@ -564,10 +570,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1993 in Kraft.
 
-25
 26
 27
 28
+29
 
 Ursprünglich 4. Kapitel
 [BS 2 836; AS 1956 1692, 1978 1692, 1982 523]
