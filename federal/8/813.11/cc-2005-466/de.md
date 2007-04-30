@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Verordnung vom 18. Mai 2005 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20070401-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Zubereitungen
 813.11
 
 (Chemikalienverordnung, ChemV)
-vom 18. Mai 2005 (Stand am 1. April 2007)
+vom 18. Mai 2005 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -3028,16 +3028,16 @@ Art. 97
 
 Überwachung der Ein- und Ausfuhr
 
-1 Die Zollämter kontrollieren auf Ersuchen der Anmeldestelle, ob Stoffe, Zuberei-
+1 Die Zollstellen kontrollieren auf Ersuchen der Anmeldestelle, ob Stoffe, Zuberei-
 
-tungen oder Gegenstände den Bestimmungen dieser Verordnung entsprechen.
+tungen oder Gegenstände den Bestimmungen dieser Verordnung entsprechen.77
 2 Die Beurteilungsstellen können die Anmeldestelle auffordern, ein Ersuchen nach
 
 Absatz 1 zu stellen.
-3 Bei Verdacht auf eine Widerhandlung sind die Zollämter berechtigt, die Ware an
+3 Bei Verdacht auf eine Widerhandlung sind die Zollstellen berechtigt, die Ware an
 
 der Grenze zurückzuhalten und die übrigen Vollzugsbehörden nach dieser Verordnung beizuziehen. Diese nehmen die weiteren Abklärungen vor und treffen die
-erforderlichen Massnahmen.
+erforderlichen Massnahmen.78
 
 4. Abschnitt: Übertragung von Aufgaben und Befugnissen an Dritte
 Art. 98
@@ -3066,10 +3066,16 @@ die Risikobewertung nach Artikel 16 ChemG.
 5. Abschnitt: Gebühren
 Art. 99
 Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen der
-Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 200577.
+Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 200579.
 
 77
+78
+79
 
+Fassung gemäss Anhang 4 Ziff. 41 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 41 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 SR 813.153.1
 
 43
@@ -3131,7 +3137,7 @@ kontrollierende Behörde die Anmeldestelle und die nach Artikel 102 für die Ver
 4 Bei begründetem Verdacht auf eine fehlerhafte Einstufung informiert die kontrol-
 
 lierende Behörde die Anmeldestelle.
-Art. 10278
+Art. 10280
 
 Verfügung der kantonalen Vollzugsbehörden
 
@@ -3139,7 +3145,7 @@ Ergibt die Kontrolle, dass Verstösse gegen die in den Artikeln 100 Absatz 2 und
 Absatz 1 genannten Bestimmungen vorliegen, so verfügt die Behörde des Kantons,
 in dem die Pflichtige ihren Wohn- oder Geschäftssitz hat, die nötigen Massnahmen.
 
-78
+80
 
 44
 
@@ -3216,7 +3222,7 @@ d.
 
 Chemikalien
 
-Art. 10779
+Art. 10781
 
 Anmeldung neuer Stoffe
 
@@ -3289,7 +3295,7 @@ beilegen.
 5 Die Anmeldestelle hat auf Antrag einer Beurteilungsstelle von der Herstellerin
 
 überdies Berichte über Prüfungen im Rahmen der technischen Beschreibung nach
-79
+81
 
 46
 
@@ -3309,7 +3315,7 @@ Mitteilungspflicht für nicht anmeldepflichtige neue Stoffe
 Zu Stoffen, die bereits vor Inkrafttreten dieser Verordnung in Verkehr gebracht
 wurden und die nach neuem Recht der Mitteilungspflicht nach Artikel 25 unterliegen, muss die Herstellerin der Anmeldestelle innert 2 Jahren nach Inkrafttreten
 dieser Verordnung die Angaben nach Artikel 26 mitteilen.
-Art. 10980
+Art. 10982
 
 Meldepflicht für alte Stoffe und Zubereitungen
 
@@ -3336,7 +3342,7 @@ b.
 
 den Bestimmungen über die Chemikalien-Ansprechperson.
 
-Art. 110a81
+Art. 110a83
 
 Änderung der Einstufungs- oder Kennzeichnungskriterien
 
@@ -3344,8 +3350,8 @@ Werden Einstufungs- oder Kennzeichnungskriterien durch die Änderung vom 28.
 Februar 2007 dieser Verordnung geändert, so dürfen die Stoffe und Zubereitungen
 mit der nach bisherigem Recht gültigen Verpackung und Kennzeichnung:
 
-80
-81
+82
+83
 
 a.
 
@@ -3377,7 +3383,7 @@ Chemikalien
 
 Chemikalienverordnung
 
-Anhang 182
+Anhang 184
 (Art. 39 Abs. 2, 40 Abs. 1, 46, 47 Abs. 2, 100 Abs. 2 Bst. c)
 
 Kennzeichnung von Stoffen und Zubereitungen
@@ -3429,7 +3435,7 @@ Gesundheitsschädlich
 
 Xi
 
-82
+84
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
@@ -4515,7 +4521,7 @@ Zuordnung der S-Sätze
 1 Gefährliche Stoffe und Zubereitungen müssen entsprechend ihrer Einstufung mit
 
 den zutreffenden S-Sätzen gekennzeichnet werden. Die Auswahl der S-Sätze richtet
-sich nach Anhang VI der Richtlinie 67/548/EWG des Rates vom 27. Juni 196783 zur
+sich nach Anhang VI der Richtlinie 67/548/EWG des Rates vom 27. Juni 196785 zur
 Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe (Richtlinie 67/548/EWG).
 2 Offiziell
 
@@ -4537,7 +4543,7 @@ keine Gefahr dar.
 Folgendes:
 a.
 
-83
+85
 
 60
 
@@ -4680,7 +4686,7 @@ den Grenzwert Xn, der bei der offiziellen Einstufung festgelegt worden ist;
 b.
 
 sofern eine Festlegung nach Buchstabe a nicht vorhanden ist: den Grenzwert
-Xn nach Anhang II Teil B der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 199984 zur Angleichung der Rechts- und
+Xn nach Anhang II Teil B der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 199986 zur Angleichung der Rechts- und
 Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung
 und Kennzeichnung gefährlicher Zubereitungen (Richtlinie 1999/45/EG).
 
@@ -4711,7 +4717,7 @@ gekennzeichnet sein: «Cyanacrylat. Gefahr. Klebt innerhalb von Sekunden Haut un
 Augenlider zusammen. Darf nicht in die Hände von Kindern gelangen.»
 2 Entsprechende Sicherheitsratschläge müssen der Verpackung beigegeben werden.
 
-84
+86
 
 62
 
@@ -4762,11 +4768,11 @@ des Herstellers beachten. Sicherheitsanweisungen einhalten.»
 Zubereitungen in Aerosolform
 
 Für Druckgaspackungen, die nicht in den Geltungsbereich des Lebensmittelgesetzes
-vom 9. Oktober 199285 fallen, gelten zusätzlich zu den Bestimmungen dieser Verordnung die Artikel 1, 2 und 9a sowie die Ziffern 2.2 und 2.3 des Anhangs der
-Richtlinie 75/324/EWG des Rates vom 20. Mai 197586 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen.
+vom 9. Oktober 199287 fallen, gelten zusätzlich zu den Bestimmungen dieser Verordnung die Artikel 1, 2 und 9a sowie die Ziffern 2.2 und 2.3 des Anhangs der
+Richtlinie 75/324/EWG des Rates vom 20. Mai 197588 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen.
 
-85
-86
+87
+88
 
 SR 817.0
 ABl. L 147 vom 9.6.1975, S. 40, zuletzt geändert durch die Richtlinie 94/1/EG
@@ -5009,7 +5015,7 @@ empfohlene Beseitigung ersichtlich sein.
 
 Chemikalien
 
-Anhang 287
+Anhang 289
 (Art. 53)
 
 Anforderungen an das Sicherheitsdatenblatt
@@ -5034,7 +5040,7 @@ Stoff-/Zubereitungs- und Firmenbezeichnung
 
 Anzugeben sind:
 
-87
+89
 
 68
 
@@ -5083,14 +5089,14 @@ rationen oder Konzentrationsbereichen angegeben werden:
 a.
 
 gesundheitsgefährdende und umweltgefährliche Stoffe, sobald ihr Gehalt in
-der Zubereitung die in Artikel 3 Absatz 3 der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 199988 zur Angleichung
+der Zubereitung die in Artikel 3 Absatz 3 der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 199990 zur Angleichung
 der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen (Richtlinie 1999/45/EG) festgelegten Grenzwerte erreicht oder übersteigt, falls nicht
 in der offiziellen Einstufung (Art. 9) oder in Anhang II, III oder V der Richtlinie 1999/45/EG niedrigere Grenzwerte vorgegeben sind;
 
 b.
 
 Stoffe, für die ein Grenzwert für die Exposition am Arbeitsplatz festgelegt
-ist in der Richtlinie 2000/39/EG der Kommission vom 8. Juni 200089 zur
+ist in der Richtlinie 2000/39/EG der Kommission vom 8. Juni 200091 zur
 Festlegung einer ersten Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG des Rates zum Schutz von Gesundheit und
 Sicherheit der Arbeitnehmer vor der Gefährdung durch chemische Arbeitsstoffe bei der Arbeit (Richtlinie 2000/39/EG).
 
@@ -5112,9 +5118,9 @@ ist in der Richtlinie 2000/39/EG.
 
 sind, muss angegeben werden:
 
-88
+90
 
-89
+91
 
 a.
 
@@ -5138,8 +5144,8 @@ c.
 
 Chemikalien
 
-gegebenenfalls die CAS90-, EINECS91- oder ELINCS92-Nummer und die
-IUPAC93-Bezeichnung.
+gegebenenfalls die CAS92-, EINECS93- oder ELINCS94-Nummer und die
+IUPAC95-Bezeichnung.
 
 5 Gefährdet die Angabe der chemischen Bezeichnung der Stoffe, die nach den Ab-
 
@@ -5182,12 +5188,12 @@ für Erste-Hilfe-Leistende kurz, klar und verständlich formuliert sein. Symptom
 Auswirkungen sind kurz zu beschreiben. Aus den Angaben muss hervorgehen,
 welche Sofortmassnahmen bei Unfällen zu ergreifen sind und ob mit möglichen
 verzögerten Wirkungen der Exposition gerechnet werden muss.
-90
-91
-
 92
-
 93
+
+94
+
+95
 
 70
 
@@ -5319,10 +5325,10 @@ Expositionsbegrenzung und persönliche Schutzausrüstung
 1 Anzugeben sind spezifische zu überwachende Parameter wie Grenzwerte für die
 
 Exposition am Arbeitsplatz und biologische Grenzwerte. Die Grenzwerte der in der
-Grenzwertliste94 der SUVA aufgeführten gesundheitsgefährdenden Stoffe müssen
+Grenzwertliste96 der SUVA aufgeführten gesundheitsgefährdenden Stoffe müssen
 angegeben werden. Es ist über die aktuellen empfohlenen Überwachungs- bzw.
 Beobachtungsverfahren zu informieren. Im Falle von Zubereitungen müssen die
-94
+96
 
 72
 
@@ -5349,8 +5355,8 @@ in Ziffer 7.1 empfohlenen Massnahmen ergänzen.
 4 Ist eine persönliche Schutzausrüstung erforderlich, so ist genau anzugeben, welche
 
 Ausrüstung einen angemessenen Schutz gewährleistet. Dabei ist die Verordnung
-vom 12. Juni 199595 über die Sicherheit von technischen Einrichtungen und Geräten
-zu berücksichtigen und auf die entsprechenden CEN96-Normen Bezug zu nehmen:
+vom 12. Juni 199597 über die Sicherheit von technischen Einrichtungen und Geräten
+zu berücksichtigen und auf die entsprechenden CEN98-Normen Bezug zu nehmen:
 a.
 
 Atemschutz: Bei gefährlichen Gasen, Dämpfen oder Staub ist auf die geeignete Schutzausrüstung wie beispielsweise umluftunabhängige Atemschutzgeräte, geeignete Masken und Filter hinzuweisen.
@@ -5378,8 +5384,8 @@ Physikalisch-chemische Eigenschaften
 
 reitung, sodass geeignete Schutzmassnahmen ergriffen werden können, insbesondere:
 
-95
-96
+97
+98
 
 a.
 
@@ -5619,8 +5625,8 @@ Chemikalienverordnung
 2 Anzugeben sind die geeigneten Entsorgungsverfahren für den Stoff oder die Zube-
 
 reitung sowie für verunreinigtes Verpackungsmaterial (stoffliche Verwertung,
-Verbrennung, Deponie usw.). Dabei sind die Bestimmungen der Umweltschutzgesetzgebung, namentlich der Technischen Verordnung vom 10. Dezember 199097
-über Abfälle und der Verordnung vom 22. Juni 200598 über den Verkehr mit Abfällen, zu beachten.
+Verbrennung, Deponie usw.). Dabei sind die Bestimmungen der Umweltschutzgesetzgebung, namentlich der Technischen Verordnung vom 10. Dezember 199099
+über Abfälle und der Verordnung vom 22. Juni 2005100 über den Verkehr mit Abfällen, zu beachten.
 
 14
 
@@ -5656,8 +5662,8 @@ Sonstige Angaben
 
 Anzugeben sind alle sonstigen Informationen, die für die Sicherheit, den Gesundheitsschutz und den Umweltschutz von Bedeutung sein können, insbesondere:
 
-97
-98
+99
+100
 
 a.
 
