@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Legge federale del 21 marzo 2003 sull'energia nucleare (LENu)"
 short: "LENu"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’energia nucleare
 732.1
 
 (LENu)
-del 21 marzo 2003 (Stato 13 giugno 2006)
+del 21 marzo 2003 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 90 della Costituzione federale1;
@@ -2138,7 +2138,7 @@ reclusione. Con la reclusione può essere cumulata la multa fino a 500 000 franc
 
 RS 711
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
 
 732.1
@@ -2164,11 +2164,8 @@ b.
 fornisce in una domanda indicazioni errate o incomplete, essenziali per il
 rilascio di un’autorizzazione o di una licenza, o utilizza una domanda di questo tipo redatta da un terzo;
 
-c.
-
-dichiara in modo inesatto beni nucleari o scorie radioattive o non li notifica
-all’atto dell’importazione, dell’esportazione o del transito;
-
+c.27 non notifica o non notifica correttamente beni nucleari o scorie radioattive
+per l’importazione, l’esportazione o il transito;
 d.
 
 fornisce, cede, procura per intermediazione o per mezzo di un terzo beni
@@ -2198,6 +2195,8 @@ nucleari
 
 1 Chiunque intenzionalmente:
 
+27
+
 a.
 
 costruisce o gestisce senza licenza un impianto nucleare;
@@ -2213,20 +2212,21 @@ c.
 
 senza licenza esegue operazioni con le quali viene toccata l’area di protezione di un deposito in strati geologici profondi;
 
+Nuovo testo giusta il n. 13 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+
+31
+
+732.1
 d.
+
+Energia
 
 effettua un’operazione senza disporre del relativo nullaosta,
 
 è punito con la detenzione o con la multa fino a 500 000 franchi.
 2 Se il colpevole ha agito per negligenza, la pena è della detenzione fino a sei mesi o
 della multa fino a 100 000 franchi.
-
-31
-
-732.1
-
-Energia
-
 3 Chiunque intenzionalmente o per negligenza effettua senza autorizzazione o licen-
 
 za altre operazioni che, secondo la presente legge o un’ordinanza di esecuzione,
@@ -2271,6 +2271,8 @@ Contravvenzioni
 
 1 Chiunque intenzionalmente:
 
+32
+
 a.
 
 rifiuta di fornire le informazioni, di produrre i documenti, di permettere l’accesso ai locali commerciali e la visione di documenti secondo l’articolo 73 o
@@ -2286,18 +2288,15 @@ c.
 
 contravviene in altro modo a una disposizione della presente legge o a una
 prescrizione di esecuzione la cui trasgressione è dichiarata punibile o contravviene a una decisione emanata con la comminatoria della pena prevista
-nel presente articolo, senza che vi sia un comportamento punibile secondo
-un’altra fattispecie penale,
-
-è punito con l’arresto o con la multa fino a 100 000 franchi.
-2 Il tentativo e la complicità sono punibili.
-
-32
 
 732.1
 
 Energia nucleare
 
+nel presente articolo, senza che vi sia un comportamento punibile secondo
+un’altra fattispecie penale,
+è punito con l’arresto o con la multa fino a 100 000 franchi.
+2 Il tentativo e la complicità sono punibili.
 3 Se l’atto è stato compiuto per negligenza, la pena è della multa fino a 40 000 fran-
 
 chi.
@@ -2305,7 +2304,7 @@ Art. 94
 
 Infrazioni commesse nell’azienda
 
-Alle infrazioni secondo la presente legge è applicabile l’articolo 6 della legge federale del 22 marzo 197427 sul diritto penale amministrativo.
+Alle infrazioni secondo la presente legge è applicabile l’articolo 6 della legge federale del 22 marzo 197428 sul diritto penale amministrativo.
 Art. 95
 
 Reato commesso all’estero, partecipazione a un reato commesso
@@ -2325,7 +2324,7 @@ Prescrizione di contravvenzioni
 
 Il procedimento penale per le contravvenzioni si prescrive in cinque anni. In caso
 d’interruzione, il termine di prescrizione non può essere prolungato di oltre la metà.
-Art. 9728
+Art. 9729
 
 Confisca di oggetti
 
@@ -2333,42 +2332,35 @@ Il giudice, indipendentemente dalla punibilità di una data persona, ordina la c
 degli oggetti in causa se e nella misura in cui non è data la garanzia di un ulteriore
 impiego conforme al diritto. Gli oggetti confiscati nonché l’eventuale ricavo della
 realizzazione sono devoluti alla Confederazione, fatta salva l’applicazione della
-legge federale del 19 marzo 200429 sulla ripartizione dei valori patrimoniali confiscati.
-Art. 9830
+legge federale del 19 marzo 200430 sulla ripartizione dei valori patrimoniali confiscati.
 
-Confisca di valori patrimoniali o di risarcimenti equivalenti
-
-I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 200431 sulla
-ripartizione dei valori patrimoniali confiscati.
-
-27
 28
-
 29
-30
 
-31
+30
 
 RS 313.0
 Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
 patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36b della L sull’energia
 nucleare del 23 dic. 1959 (RS 312.4).
 RS 312.4
-Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
-patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36c della L sull’energia
-nucleare del 23 dic. 1959 (RS 312.4).
-RS 312.4
 
 33
 
 732.1
-Art. 99
+Art. 9831
 
 Energia
 
+Confisca di valori patrimoniali o di risarcimenti equivalenti
+
+I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 200432 sulla
+ripartizione dei valori patrimoniali confiscati.
+Art. 99
+
 Rapporto con il Codice penale
 
-Del rimanente, alla confisca secondo gli articoli 97 e 98 sono applicabili gli articoli 58 e 59 del Codice penale32.
+Del rimanente, alla confisca secondo gli articoli 97 e 98 sono applicabili gli articoli 58 e 59 del Codice penale33.
 Art. 100
 
 Giurisdizione, obbligo di denuncia
@@ -2378,7 +2370,7 @@ Giurisdizione, obbligo di denuncia
 stanno alla giurisdizione penale federale.
 2 Le contravvenzioni di cui all’articolo 93 sono perseguite e giudicate dall’Ufficio
 
-federale. Alla procedura si applica la legge federale del 22 marzo 197433 sul diritto
+federale. Alla procedura si applica la legge federale del 22 marzo 197434 sul diritto
 penale amministrativo.
 3 Le autorità concedenti e di vigilanza, gli organi di polizia dei Cantoni e dei Comuni, nonché gli organi doganali denunciano al Ministero pubblico della Confederazione le infrazioni alla presente legge da loro scoperte o di cui sono venuti a conoscenza nella loro attività di servizio.
 
@@ -2401,19 +2393,18 @@ loro ambito tutte le precauzioni necessarie per evitare lo spionaggio economico.
 6 Nell’ambito delle sue competenze, l’autorità esecutiva può consultare terzi per
 
 l’esecuzione della presente legge, segnatamente per l’attuazione di esami e controlli.
-Art. 102
-
-Assistenza amministrativa in Svizzera
-
-I servizi federali competenti, nonché gli organi di polizia dei Cantoni e dei Comuni
-possono comunicarsi dati vicendevolmente e comunicarne alle autorità di vigilanza
-per quanto necessario all’esecuzione della presente legge.
+31
 
 32
 33
+34
 
 34
 
+Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36c della L sull’energia
+nucleare del 23 dic. 1959 (RS 312.4).
+RS 312.4
 RS 311.0. Ora: art. 69 e 70.
 RS 313.0
 
@@ -2421,6 +2412,13 @@ RS 313.0
 
 Energia nucleare
 
+Art. 102
+
+Assistenza amministrativa in Svizzera
+
+I servizi federali competenti, nonché gli organi di polizia dei Cantoni e dei Comuni
+possono comunicarsi dati vicendevolmente e comunicarne alle autorità di vigilanza
+per quanto necessario all’esecuzione della presente legge.
 Art. 103
 
 Assistenza amministrativa ad autorità estere
@@ -2487,6 +2485,12 @@ b.
 provvedimenti di sicurezza esterna e di controllo per beni nucleari e scorie
 radioattive;
 
+35
+
+732.1
+
+Energia
+
 c.
 
 lo scambio di informazioni sulla costruzione e sull’esercizio di impianti
@@ -2495,13 +2499,7 @@ nucleari.
 2 Nei limiti dei crediti stanziati il Consiglio federale può concludere accordi concer-
 
 nenti la partecipazione ai progetti internazionali di cui all’articolo 87.
-
-35
-
-732.1
 Art. 105
-
-Energia
 
 Abrogazione e modifica del diritto vigente
 
@@ -2525,12 +2523,12 @@ prorogare di cinque anni il termine.
 senza autorizzazione di massima a un nuovo esercente. Si applicano per analogia gli
 articoli 13 capoverso 2, 31 capoverso 3 e 66 capoverso 2.
 4 Per dieci anni a decorrere dal 1o luglio 2006 è vietata l’esportazione di elementi
-
 combustibili esausti a scopo di ritrattamento. Durante questo periodo, essi devono
 essere smaltiti come scorie radioattive. Il Consiglio federale può prevedere eccezioni
 a scopi di ricerca; si applica per analogia l’articolo 34 capoversi 2 e 3. L’Assemblea
 federale può prorogare di dieci anni al massimo il termine decennale mediante
 decreto federale semplice.
+
 Art. 107
 
 Referendum e entrata in vigore
@@ -2541,11 +2539,11 @@ Referendum e entrata in vigore
 tive popolari «Moratoria più» e «Corrente senza nucleare» siano ritirate o respinte.
 3 Il Consiglio federale determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 200534
-n. II/6 dell’all.: 1° gennaio 200535
+Data dell’entrata in vigore: 1° febbraio 200535
+n. II/6 dell’all.: 1° gennaio 200536
 
-34
 35
+36
 
 36
 
@@ -2564,28 +2562,28 @@ I
 I seguenti atti normativi sono abrogati:
 1.
 
-legge federale del 23 dicembre 195936 sull’uso pacifico dell’energia nucleare;
+legge federale del 23 dicembre 195937 sull’uso pacifico dell’energia nucleare;
 
 2.
 
-decreto federale del 6 ottobre 197837 concernente la legge sull’energia
+decreto federale del 6 ottobre 197838 concernente la legge sull’energia
 nucleare.
 
 II
 Le seguenti leggi federali sono modificate come segue:
-1. Legge federale del 16 dicembre 1943 38 sull’organizzazione giudiziaria
+1. Legge federale del 16 dicembre 1943 39 sull’organizzazione giudiziaria
 Art. 99 cpv. 1 lett. e
 ...
 Art. 100 cpv. 1 lett. u
 ...
-2. Codice penale 39
+2. Codice penale 40
 Art. 226bis
 ...
-36
 37
 38
-
 39
+
+40
 
 [RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954,
 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
@@ -2611,13 +2609,13 @@ Energia
 
 Art. 226ter
 ...
-Art. 340 n. 1, quarto comma40
+Art. 340 n. 1, quarto comma41
 ...
-3. Legge federale del 18 marzo 198341 sulla responsabilità civile in materia
+3. Legge federale del 18 marzo 198342 sulla responsabilità civile in materia
 nucleare
 Art. 16 cpv. 1 lett. c–e
 ...
-4. Legge federale del 22 marzo 199142 sulla radioprotezione
+4. Legge federale del 22 marzo 199143 sulla radioprotezione
 Art. 2 cpv. 2 e 3
 ...
 Art. 3 lett. a
@@ -2633,9 +2631,9 @@ Art. 30
 Art. 43
 ...
 
-40
 41
 42
+43
 
 38
 
@@ -2656,10 +2654,10 @@ Art. 46 cpv. 1
 ...
 Art. 47 cpv. 2 e 3
 ...
-5. Legge del 2 settembre 199943 sull’IVA
+5. Legge del 2 settembre 199944 sull’IVA
 Art. 29bis
 ...
-6. Legge del 26 giugno 199844 sull’energia
+6. Legge del 26 giugno 199845 sull’energia
 Art. 5bis
 ...
 Art. 7 cpv. 7
@@ -2667,8 +2665,8 @@ Art. 7 cpv. 7
 Art. 28 cpv. 1 lett. abis
 ...
 
-43
 44
+45
 
 RS 641.20. La modifica qui appresso é stata inserita nella L menzionata.
 RS 730.0. Le modifiche qui appresso sono state inserite nella L menzionata.
