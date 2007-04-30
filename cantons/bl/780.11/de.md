@@ -3,45 +3,69 @@ jurisdiction: "BL"
 number: "780.11"
 title: "Verordnung über den Umweltschutz"
 lang: "de"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/15164/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/15166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3590"
 format: "pdf"
 ---
+
+780.11
 
 1
 
 780.11
 
-Verordnung
-über den Umweltschutz (USV)
-Vom 24. Dezember 1991
-
 2
 
-780.11
+Verordnung
+über den Umweltschutz (USV)
 
 Angaben:
 a. Name des Betriebs,
 b. Umschreibung des Anlage- bzw. des Lagertyps,
 c. Standort der Anlage bzw. des Lagers.
+
+Vom 24. Dezember 1991
+
 2
+
 Hat das Sicherheitsinspektorat für eine Anlage oder ein Lager eine Risikoermittlung verlangt, so enthält die Liste auch die Zusammenfassung der Risikoermittlung sowie den Kontrollbericht, soweit darin keine Geschäfts- und Fabrikationsgeheimnisse enthalten sind.
 
 GS 30.805
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung1, beschliesst:
-
+Kantonsverfassung 1 , beschliesst:
 A.
 
 Zweck und Geltungsbereich
 
-§1
+C.
+
+Immissionsschutz
+
+I.
+
+Meldepflicht (§ 7 USG BL)
+
+§4
+Allgemeines
+Die Liste der Anlagen, die dem Lufthygieneamt vor der ersten Inbetriebnahme
+und bei wesentlichen Änderungen gemeldet werden müssen, ist in Anhang 1
+enthalten.
+2
+Die Meldepflicht gilt als erfüllt, wenn eine Anlage oder ein Verfahren bereits in
+einem Bewilligungsverfahren einer anderen kantonalen Behörde gemeldet
+worden ist. In diesen Fällen stellt die Bewilligungsbehörde die Unterlagen dem
+Lufthygieneamt zu.
+
 1
+
+§1
 Diese Verordnung will den Vollzug des eidgenössischen und kantonalen Umweltschutzrechts sicherstellen.
 2
 Sie gilt für alle Bereiche, die vom Umweltschutzgesetz Basel-Landschaft2 geregelt werden.
+
+1
 
 B.
 
@@ -56,7 +80,7 @@ Das Verzeichnis der Gefahrenquellen (Risikokataster) wird vom Sicherheitsinspekt
 2
 Die Inhaberinnen und Inhaber von gefährlichen Anlagen und Lagern müssen
 dem Sicherheitsinspektorat alle Angaben liefern, die nach der Störfallverordnung
-vom 27. Februar 19913 für einen Kurzbericht nötig sind.
+vom 27. Februar 1991 3 für einen Kurzbericht nötig sind.
 3
 Wenn nötig kann das Sicherheitsinspektorat zusätzliche Angaben verlangen.
 §3
@@ -65,6 +89,7 @@ Liste der gefährlichen Anlagen und Lager
 (§ 5 Abs. 4 USG BL)
 1
 Die Liste der im Risikokataster enthaltenen Anlagen und Lager enthält folgende
+
 1
 2
 3
@@ -73,27 +98,8 @@ GS 29.276, SGS 100
 GS 30.787
 SR 814.012
 
-73 - 1.9.2004
+79 - 1.9.2007
 
-C.
-
-Immissionsschutz
-
-I.
-
-Meldepflicht (§ 7 USG BL)
-
-§4
-Allgemeines
-1
-Die Liste der Anlagen, die dem Lufthygieneamt vor der ersten Inbetriebnahme
-und bei wesentlichen Änderungen gemeldet werden müssen, ist in Anhang 1
-enthalten.
-2
-Die Meldepflicht gilt als erfüllt, wenn eine Anlage oder ein Verfahren bereits in
-einem Bewilligungsverfahren einer anderen kantonalen Behörde gemeldet
-worden ist. In diesen Fällen stellt die Bewilligungsbehörde die Unterlagen dem
-Lufthygieneamt zu.
 §5
 Wesentliche Änderungen
 Als wesentliche Änderung gilt der Umbau, die Erweiterung oder die Instandstellung von Anlagen, wenn:
@@ -104,7 +110,7 @@ Neue und geänderte Verfahren
 Neue bzw. geänderte Verfahren müssen dem Lufthygieneamt gemeldet werden,
 wenn nach der Abluft-Reinigung:
 a. Stoffe einer anderen Ziffer nach Anhang 1 der Luftreinhalte-Verordnung vom
-16. Dezember 19851 emittiert werden (z.B. Stoffe der Ziffer 8 "krebserzeugende Stoffe" zusätzlich zu oder anstatt Stoffen der Ziffer 5 "anorganische,
+16. Dezember 1985 1 emittiert werden (z.B. Stoffe der Ziffer 8 "krebserzeugende Stoffe" zusätzlich zu oder anstatt Stoffen der Ziffer 5 "anorganische,
 vorwiegend staubförmige Stoffe");
 
 1
@@ -135,8 +141,7 @@ Feuerungskontrollen (§ 8 USG BL)
 Das Lufthygieneamt ist zuständig für die Kontrolle der Oel- und Gasfeuerungsanlagen mit einer Feuerungswärmeleistung über 1 MW und der Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW. Es kann dazu Private
 beiziehen.
 2
-Die Durchführung der Kontrollmessungen richtet sich nach den eidgenössischen
-Empfehlungen.
+Die Durchführung der Kontrollmessungen richtet sich nach den eidgenössischen Empfehlungen.
 
 III.
 
@@ -153,26 +158,29 @@ e. Wärmepumpen,
 f. Anlagen zur Nutzung von Erdwärme,
 g. Solarheizungen.
 2
+
 Die Bau- und Umweltschutzdirektion ist zuständig zur Anordnung schadstoffarmer Heizungsanlagen.
 
 IV. Emissionsgutschriften und Emissionsverbund (§§ 10 und 11 USG BL)
 §9
 Emissionsgutschriften
-Emissionsgutschriften können erteilt werden für Anlagen, welche die Emissionsbegrenzungen für Stickoxide oder flüchtige organische Stoffe gemäss der Ver-
+Emissionsgutschriften können erteilt werden für Anlagen, welche die Emissionsbegrenzungen für Stickoxide oder flüchtige organische Stoffe gemäss der Ver79 - 1.9.2007
+
+780.11
 
 4
 
-ordnung vom 14. August 19901 über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen um mehr als 10 Prozent unterschreiten.
+ordnung vom 14. August 1990 1 über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen um mehr als 10 Prozent unterschreiten.
 § 10
 Optionen für Emissionsgutschriften
-1
 Wer bei der Planung einer neuen Anlage oder der Änderung einer bestehenden
 Anlage feststellt, dass er die verschärften Emissionsbegrenzungen erheblich unterschreiten wird, kann vom Lufthygieneamt eine Option für eine Emissionsgutschrift verlangen.
 2
 In der Option wird festgehalten, dass die Anlage voraussichtlich eine Emissionsgutschrift im angegebenen Umfang erhalten wird, falls sie die erwarteten Emissionswerte einhält.
+1
+
 § 11
 Erteilung von Emissionsgutschriften
-1
 Das Lufthygieneamt erteilt die Emissionsgutschriften auf Antrag der AnlagenInhaberinnen oder -Inhaber, nachdem durch Messungen erwiesen ist, dass die
 Anlage die Emissionsgrenzwerte im nötigen Ausmass unterschreitet.
 2
@@ -180,13 +188,15 @@ Die Emissionsgutschriften betragen 80 Prozent der über die Limite von 10 Prozen
 3
 Das Lufthygieneamt berechnet die Emissionsgutschriften entsprechend den gemessenen Emissionskonzentrationen, dem Volumenstrom und der durchschnittlichen jährlichen Betriebsdauer der Anlage.
 4
-Emissionsgutschriften für weniger als 200 kg Stickoxide bzw. für weniger als 500
-kg flüchtige organische Stoffe werden nicht ausgestellt.
+Emissionsgutschriften für weniger als 200 kg Stickoxide bzw. für weniger als
+500 kg flüchtige organische Stoffe werden nicht ausgestellt.
 5
 Mit der Erteilung der Gutschrift legt das Lufthygieneamt für die betroffene Anlage eine neue Emissionsbegrenzung fest.
+
+1
+
 § 12
 Einsatz von Emissionsgutschriften
-1
 Wer eine Emissionsgutschrift einsetzen will, muss dies dem Lufthygieneamt
 spätestens dann melden, wenn er das Gesuch (Baugesuch, Einrichtungsbegehren) für die neue Anlage einreicht oder einen Sanierungsvorschlag unterbreitet.
 2
@@ -194,22 +204,21 @@ Das Lufthygieneamt berechnet die zulässige Emissionskonzentration aufgrund
 der Höhe der vorgelegten Emissionsgutschrift sowie des Volumenstroms und der
 durchschnittlichen jährlichen Betriebsdauer der geplanten bzw. geänderten
 Anlage.
+
+1
+
 § 13
 Emissionsverbund
-1
-Ein Emissionsverbund kann mit Anlagen gebildet werden, für welche die Emissionsbegrenzungen gemäss der Verordnung vom 14. August 19902 über die
+Ein Emissionsverbund kann mit Anlagen gebildet werden, für welche die Emissionsbegrenzungen gemäss der Verordnung vom 14. August 1990 2 über die
 Verschärfung von Emissionsbegrenzungen für stationäre Anlagen gelten.
+
+1
+
 1
 2
 
-73 - 1.9.2004
-
-780.11
-
 GS 30.346, SGS 786.14
 GS 30.346, SGS 786.14
-
-5
 
 780.11
 
@@ -220,6 +229,7 @@ ausstossen, oder für Anlagen, welche flüchtige organische Stoffe ausstossen.
 
 3
 
+5
 2
 
 § 14
@@ -227,31 +237,31 @@ Optionen für Emissionsverbünde
 Wer beabsichtigt, einen Emissionsverbund zu bilden, kann dafür vom Lufthygieneamt eine Option verlangen.
 2
 In der Option wird festgehalten, welche Anlagen voraussichtlich im Emissionsverbund zugelassen werden, falls sie die erwarteten Emissionswerte einhalten.
+
 1
 
 § 15
 Zustimmung zu Emissionsverbünden
-1
 Das Lufthygieneamt erteilt auf Antrag der beteiligten Betriebe die Zustimmung
 zu einem Emissionsverbund, wenn die Emissionen der im Verbund zusammengeschlossenen Anlagen die zulässigen Emissionen insgesamt um mindestens 15
 Prozent unterschreiten.
 2
 Für die Berechnung massgebend sind die gemessene Emissionskonzentration,
 der Volumenstrom sowie die durchschnittliche jährliche Betriebsdauer jeder im
-Verbund enthaltenen Anlage. Die so ermittelte tatsächliche Fracht wird derjenigen
-Fracht gegenübergestellt, die sich aufgrund der Emissionsgrenzwerte, des
+Verbund enthaltenen Anlage. Die so ermittelte tatsächliche Fracht wird derjenigen Fracht gegenübergestellt, die sich aufgrund der Emissionsgrenzwerte, des
 Volumenstroms und gleicher Betriebsdauer ergeben würde.
 3
 Unterschreitet die tatsächliche Fracht der im Verbund enthaltenen Anlagen die
 erlaubte Fracht um mehr als 15 Prozent, so kann das Lufthygieneamt den am
 Verbund beteiligten Betrieben zusätzlich eine Emissionsgutschrift erteilen.
+1
+
 § 16
 Kontrolle der Emissionsverbünde
 Die an einem Emissionsverbund beteiligten Betriebe müssen dem Lufthygieneamt jährlich eine Emissionsbilanz über die im Verbund enthaltenen Anlagen
 liefern.
 § 17
 Verzeichnis der Emissionsgutschriften und Emissionsverbünde
-1
 Das Lufthygieneamt erstellt ein Verzeichnis der Emissionsgutschriften und der
 Emissionsverbünde sowie der dafür ausgestellten Optionen.
 2
@@ -265,6 +275,8 @@ c. das Datum der Gutschriften- oder Optionen-Erteilung;
 d. der Schadstoff, für den die Gutschrift oder die Option erteilt worden ist;
 e. die Höhe der Gutschrift oder der Option.
 
+1
+
 Gutschriften, die eingesetzt worden sind, werden im Verzeichnis gelöscht.
 Im Verzeichnis der Emissionsverbünde und der entsprechenden Optionen
 werden festgehalten:
@@ -274,13 +286,16 @@ b. die Standorte und Bezeichnungen der Anlagen, welche im Verbund enthalten
 sind oder für welche die Option ausgestellt worden ist;
 c. das Datum der Zustimmung zum Verbund oder der Ausstellung der Option;
 d. der Schadstoff, für den der Verbund gebildet worden ist.
+
+4
+
 5
+
 Bei Bedarf kann das Lufthygieneamt zusätzlich ein Verzeichnis von Personen
-und Betrieben führen, welche Emissionsgutschriften erwerben oder sich an einem
-Emissionsverbund beteiligen wollen.
+und Betrieben führen, welche Emissionsgutschriften erwerben oder sich an
+einem Emissionsverbund beteiligen wollen.
 6
 Alle Verzeichnisse sind öffentlich.
-4
 
 D.
 
@@ -306,7 +321,7 @@ Beseitigung von Sonderabfällen aus Haushaltungen und aus
 dem Kleingewerbe (§ 23 USG BL)
 1
 Als Sonderabfälle gelten alle Abfälle, die in Anhang 3 der Verordnung vom 12.
-November 19861 über den Verkehr mit Sonderabfällen aufgeführt sind.
+November 1986 1 über den Verkehr mit Sonderabfällen aufgeführt sind.
 2
 Im Bereich der Haushaltungen und des Kleingewerbes sind dies insbesondere:
 a. Motoren- und Speiseöle;
@@ -316,11 +331,13 @@ c. Pflanzenschutzmittel, Insektizide, Fungizide;
 d. Medikamente, Quecksilber-Thermometer;
 1
 
-73 - 1.9.2004
+79 - 1.9.2007
 
 780.11
 
 SR 814.014
+
+780.11
 
 7
 e.
@@ -329,7 +346,6 @@ g.
 h.
 i.
 
-780.11
 Fotochemikalien;
 Batterien, Akkumulatoren;
 Leuchtstoffröhren und Metalldampflampen;
@@ -352,38 +368,10 @@ b. es dürfen keine Zündhilfsmittel (wie Benzin oder Autopneus) verwendet
 werden,
 c. Pflanzen dürfen nicht in frischem und belaubtem Zustand verbrannt werden.
 3
+
 ...2
 
-8
-
-780.11
-
-3
-
-Betriebsbewilligungen für Anlagen, in denen Sonderabfälle behandelt werden,
-werden im Rahmen der Empfängerbewilligung nach der Verordnung vom 12.
-November 19861 über den Verkehr mit Sonderabfällen erteilt.
-4
-Betriebsbewilligungen für Deponien richten sich nach der Technischen Verordnung über Abfälle vom 10. Dezember 19902.
-5
-Die Bewilligungspflicht gilt nicht für Kompostieranlagen, deren Fläche kleiner als
-500 m2 ist und die weniger als 100 Tonnen Abfälle pro Jahr behandeln.
-
-III.
-
-§ 22
-1
-Die Bau- und Umweltschutzdirektion ist zuständig für die Festlegung der Einzugsgebiete von Abfallanlagen und die Zuweisung von Abfällen an bestimmte
-Abfallanlagen.
-2
-Die Volkswirtschaft- und Sanitätsdirektion kann die Gemeinden verpflichten, die
-in den Gemeindesammelstellen gesammelten tierischen Abfälle bestimmten
-Tierkörperbeseitigungsanlagen zuzuführen.3
-
-IV.
 II.
-
-Sicherheitsleistung für Deponien (§ 29 USG BL)
 
 Betriebsbewilligung für Abfallanlagen (§ 27 Abs. 2 und 3 USG BL)
 
@@ -399,26 +387,59 @@ c. Angaben über die vorgesehene Behandlung der Abfälle und die zu erwartenden 
 d. eine Beschreibung der betrieblichen und personellen Organisation;
 e. Angaben über die Durchführung der Annahmekontrollen.
 2
+
 Die Bau- und Umweltschutzdirektion erteilt die Betriebsbewilligungen. Sie
 befristet die Bewilligungen auf mindestens ein Jahr und höchstens zehn Jahre
-entsprechend der Art der Anlage und den bereits vorhandenen Betriebserfahrungen.
-1
+entsprechend der Art der Anlage und den bereits vorhandenen Betriebserfahrun1
 2
-
-Zuweisung der Abfälle zu den Abfallanlagen (§ 28 USG BL)
 
 Berichtigung vom 28. März 1995 (GS 32.167) des Änderungsbeschlusses vom 21. März 1995 (GS 32.47).
 Aufgehoben am 21. März 1995 (GS 32.47), mit Wirkung ab 1. April 1995.
 
-73 - 1.9.2004
+79 - 1.9.2007
+
+780.11
+
+8
+
+gen.
+Betriebsbewilligungen für Anlagen, in denen Sonderabfälle behandelt werden,
+werden im Rahmen der Empfängerbewilligung nach der Verordnung vom 12.
+November 1986 1 über den Verkehr mit Sonderabfällen erteilt.
+4
+Betriebsbewilligungen für Deponien richten sich nach der Technischen Verordnung über Abfälle vom 10. Dezember 1990 2 .
+5
+Die Bewilligungspflicht gilt nicht für Kompostieranlagen, deren Fläche kleiner als
+500 m 2 ist und die weniger als 100 Tonnen Abfälle pro Jahr behandeln.
+3
+
+III.
+
+Zuweisung der Abfälle zu den Abfallanlagen (§ 28 USG BL)
+
+§ 22
+Die Bau- und Umweltschutzdirektion ist zuständig für die Festlegung der Einzugsgebiete von Abfallanlagen und die Zuweisung von Abfällen an bestimmte
+Abfallanlagen.
+2
+Die Volkswirtschaft- und Sanitätsdirektion kann die Gemeinden verpflichten, die
+in den Gemeindesammelstellen gesammelten tierischen Abfälle bestimmten
+Tierkörperbeseitigungsanlagen zuzuführen.3
+
+1
+
+IV.
+
+Sicherheitsleistung für Deponien (§ 29 USG BL)
 
 § 23
 Abschluss- und Rekultivierungsarbeiten
-1
 Der Eigentümer oder die Eigentümerin einer Deponie muss dem Amt für Umweltschutz und Energie in einem Bericht aufzeigen, welche Kosten die folgenden
 Massnahmen voraussichtlich verursachen:
 a. die erforderlichen Abschluss- und Rekultivierungsarbeiten,
 b. die Überwachung in der Nachsorgephase.
+
+1
+
 2
 Die Bau- und Umweltschutzdirektion entscheidet, welche Summe zur Sicherung
 dieser Kosten während der Betriebsphase auf ein Sperrkonto einbezahlt oder
@@ -426,12 +447,11 @@ gleichwertig sichergestellt werden muss.
 3
 Ändern sich die Verhältnisse, so kann die Bau- und Umweltschutzdirektion eine
 Anpassung der Sicherheitsleistung verlangen.
+
 § 24
 Folgekosten
 1
 Zur Deckung von Folgekosten, insbesondere für den Unterhalt der Deponie und
-die Behebung von Schäden, muss der Eigentümer oder die Eigentümerin einer
-privaten oder kommunalen Deponie eine Sicherheitsleistung bis zu fünf Millionen
 1
 2
 3
@@ -440,10 +460,12 @@ SR 814.014
 SR 814.015
 Ergänzung vom 2. Dezember 1997 (GS 32.961), in Kraft seit 1. Januar 1998.
 
-9
-
 780.11
 
+9
+
+die Behebung von Schäden, muss der Eigentümer oder die Eigentümerin einer
+privaten oder kommunalen Deponie eine Sicherheitsleistung bis zu fünf Millionen
 Franken in Form einer Versicherungsdeckung oder einer Bankgarantie erbringen.
 2
 Die Bau- und Umweltschutzdirektion legt die Höhe der Sicherheitsleistung
@@ -467,15 +489,17 @@ a. Landwirtschaftsbetrieben und Gärtnereien, die die minimalen Standardarbeitsk
 b. Personen, die Rebflächen über 20 Aren oder Obstanlagen über 40 Aren
 bewirtschaften.
 2
+
 Die Untersuchungspflicht gilt nicht für vertraglich gesicherte Magerwiesen und
 -weiden sowie für Flächen mit Düngeverbot.
 3
 Verantwortlich für die Bodenuntersuchungen ist die jeweilige Bewirtschafterin
 oder der Bewirtschafter.
+
 § 262
 Durchführung der Bodenuntersuchungen
-Bodenproben müssen gemäss den Bestimmungen des Bundes über den Ökologischen Leistungsnachweis in der Landwirtschaft entnommen und untersucht
-werden.
+Bodenproben müssen gemäss den Bestimmungen des Bundes über den
+Ökologischen Leistungsnachweis in der Landwirtschaft entnommen und untersucht werden.
 2
 Die Untersuchungspflichtigen können die folgenden Zusatzuntersuchungen
 durchführen: Bor, Mangan, Nmin, Basensättigung.
@@ -490,8 +514,7 @@ Beiträge des Kantons
 Der Kanton zahlt im Rahmen der bewilligten Kredite 60 Prozent der Kosten für
 die Analyse der Bodenproben. Das Landwirtschaftliche Zentrum Ebenrain kann
 die beitragsberechtigten Kosten begrenzen.
-2
-Um den Beitrag auszulösen, müssen die Untersuchungspflichtigen dem Landwirtschaftlichen Zentrum Ebenrain die Rechnung des Labors für die Analyse und
+
 1
 2
 3
@@ -500,16 +523,19 @@ Fassung vom 23. Januar 2001 (GS 34.24), in Kraft seit 1. Februar 2001.
 Fassung vom 23. Januar 2001 (GS 34.24), in Kraft seit 1. Februar 2001.
 Fassung vom 23. Januar 2001 (GS 34.24), in Kraft seit 1. Februar 2001.
 
-73 - 1.9.2004
-
-10
+79 - 1.9.2007
 
 780.11
 
+10
+2
+
+Um den Beitrag auszulösen, müssen die Untersuchungspflichtigen dem Landwirtschaftlichen Zentrum Ebenrain die Rechnung des Labors für die Analyse und
 eine Kopie der Analyseresultate zustellen.
 3
 Das Landwirtschaftliche Zentrum Ebenrain kann mit den Laboratorien Vereinbarungen über die direkte Verrechnung der Beiträge und die Übermittlung der
 Analyseresultate abschliessen.
+
 § 281
 Beratung
 1
@@ -534,45 +560,43 @@ a. der Betrieb spezifische Probleme aufweist, die ihn an der Umstellung hindern,
 b. die Hindernisse nicht auf eine vorangehende unsachgemässe Bewirtschaftung zurückzuführen sind.
 § 303
 Höhe der Beiträge
-1
 Der Beitrag wird zur Deckung der Kosten von Investitionen, Material oder den
 Aufwand Dritter bezahlt. Er darf zwei Drittel dieser Kosten nicht übersteigen.
 2
 Der Beitrag pro Betrieb beträgt höchstens 20'000 Franken.
 3
 Übersteigt das Einkommen oder das Vermögen der Beitragsempfängerin bzw.
-des Beitragsempfängers die Grenzen von Artikel 7 der Verordnung vom 7. Dezember 19984 über die Strukturverbesserungen in der Landwirtschaft, so wird der
-Beitrag entsprechend gekürzt.
+des Beitragsempfängers die Grenzen von Artikel 7 der Verordnung vom 7.
+Dezember 1998 4 über die Strukturverbesserungen in der Landwirtschaft, so wird
+der Beitrag entsprechend gekürzt.
 4
 Für die Begriffe gilt, soweit nichts anderes vermerkt ist, das Bundesrecht.
-§ 315
+1
+
 1
 2
 3
 4
-5
-
-Auszahlung der Beiträge
 
 Fassung vom 23. Januar 2001 (GS 34.24), in Kraft seit 1. Februar 2001.
 Fassung vom 10. Februar 2004 (GS 35.38), in Kraft seit 1. März 2004.
 Fassung vom 10. Februar 2004 (GS 35.38), in Kraft seit 1. März 2004.
 SR 913.1
-Fassung vom 10. Februar 2004 (GS 35.38), in Kraft seit 1. März 2004.
-
-11
 
 780.11
 
-12
+11
 
+§ 311
+Auszahlung der Beiträge
 Das Landwirtschaftliche Zentrum Ebenrain zahlt die Beiträge auf Gesuch hin aus.
 Es kann Bedingungen an die Auszahlung knüpfen und legt den Zeitpunkt der
 Zahlung fest.
 
-IV.
+sen) beeinträchtigt, muss es so renaturieren, dass die Bodenfruchtbarkeit wiederhergestellt ist.
 
-§ 321
+IV.
+§ 322
 Rückforderung der Beiträge
 Das Landwirtschaftliche Zentrum Ebenrain verlangt die Beiträge ganz oder
 teilweise zurück oder verrechnet sie mit anderen Beiträgen, wenn:
@@ -581,7 +605,7 @@ b. die Umstellung auf biologischen Landbau innert fünf Jahren nach Einreichung 
 c. der biologische Landbau innert fünf Jahren nach Abschluss der Umstellung
 ohne triftigen Grund wieder aufgegeben wird,
 d. der Betrieb innert fünf Jahren nach Abschluss der Umstellung die Anerkennung verliert.
-§ 332
+§ 33 3
 Weitere Massnahmen zur Erhaltung der Bodenfruchtbarkeit
 1
 Das Landwirtschaftliche Zentrum Ebenrain kann Beiträge entrichten an:
@@ -605,16 +629,19 @@ Fruchtbarkeit durch Schwermetalle, organische Belastungen, Erosion oder
 Bodenverdichtung stark gefährdet oder bereits beeinträchtigt ist. In schwerwiegenden Fällen schreibt sie bestimmte Bewirtschaftungsmethoden vor oder erlässt
 Verbote. Das Amt für Landwirtschaft ist anzuhören.
 2
-Wer Kulturland bei der Erstellung von Bauten (namentlich Leitungen und Strassen) beeinträchtigt, muss es so renaturieren, dass die Bodenfruchtbarkeit wiederhergestellt ist.
-1
+Wer Kulturland bei der Erstellung von Bauten (namentlich Leitungen und Stras1
 2
+3
 
 Fassung vom 10. Februar 2004 (GS 35.38), in Kraft seit 1. März 2004.
 Fassung vom 10. Februar 2004 (GS 35.38), in Kraft seit 1. März 2004.
+Fassung vom 10. Februar 2004 (GS 35.38), in Kraft seit 1. März 2004.
 
-73 - 1.9.2004
+79 - 1.9.2007
 
 780.11
+
+12
 
 Verunreinigter Aushub (§ 36 Abs. 2 USG BL)
 
@@ -656,15 +683,20 @@ Das Verzeichnis enthält, entsprechend dem jeweiligen Kenntnisstand, Angaben
 über:
 a. die Lage und Ausdehnung der Altlast,
 b. die Art der Belastung,
-c. festgestellte oder mögliche Auswirkungen auf die Umwelt,
-d. Sanierungs- und Überwachungsmassnahmen.
-3
-Das Amt für Umweltschutz und Energie gibt auf Anfrage Auskunft über die ihm
-bekannten Belastungen von Oberböden.
-
-13
 
 780.11
+
+13
+c.
+d.
+
+festgestellte oder mögliche Auswirkungen auf die Umwelt,
+Sanierungs- und Überwachungsmassnahmen.
+
+3
+
+Das Amt für Umweltschutz und Energie gibt auf Anfrage Auskunft über die ihm
+bekannten Belastungen von Oberböden.
 
 F.
 
@@ -687,40 +719,31 @@ eingeführten Techniken, Produkten oder Verfahren fördern;
 b. zur Entlastung der Umwelt führen und
 c. im öffentlichen Interesse liegen.
 3
+
 Neben Beiträgen sind auch andere Förderungsmassnahmen möglich.
+
 § 40
 Beitragszusicherung
-1
 Wer einen Förderungsbeitrag geltend macht, muss das Gesuch rechtzeitig vor
 Beginn des Vorhabens mit allen nötigen Unterlagen der Bau- und Umweltschutzdirektion einreichen.
 2
 Die Bau- und Umweltschutzdirektion entscheidet über die Beitragsberechtigung
 des Vorhabens und legt fest, welcher Förderungsbeitrag höchstens zugesichert
 wird. Sie kann die Zusicherung mit Auflagen und Bedingungen verbinden.
-§ 41
-Auszahlung
-1
-Nach Abschluss des Projekts muss die zuständige Person der Bau- und Umweltschutzdirektion folgende Unterlagen einreichen:
-a. eine Kopie des Forschungsberichts bzw. einen Bericht über den Verlauf des
-Projekts,
-b. die vollständigen Abrechnungsunterlagen,
-c. allfällige Berichte von Ämtern über die Abnahme von Bauten und Anlagen.
-2
-Die Bau- und Umweltschutzdirektion erlässt gestützt auf die Prüfung der Unterlagen und im Rahmen ihrer Zusicherung eine Auszahlungsverfügung.
+
+780.11
+
+14
+
 § 42
 Verfall der Zusicherung
 1
 Die Beitragszusicherung verfällt, wenn:
 a. die Unterlagen für die Auszahlung nicht innert zwei Jahren nach der Zusicherung eingereicht werden,
 b. das Vorhaben nicht entsprechend der Zusicherung ausgeführt wird,
-73 - 1.9.2004
-
-14
-
-780.11
-
 c. wichtige Bedingungen oder Auflagen nicht eingehalten werden.
 2
+
 In begründeten Fällen kann die Bau- und Umweltschutzdirektion Ausnahmen
 bewilligen.
 § 43
@@ -732,66 +755,25 @@ c. eine Anlage vor Ablauf der festgesetzten Frist unbegründet ihrem Zweck
 entfremdet wird,
 d. wichtige Bedingungen oder Auflagen nicht eingehalten werden.
 
-II.
+II.1
+§ 44 bis 502
 
-Expertenkommission für Umwelttechnik (§ 47 USG BL)
-
-§ 44
-Wahl der Mitglieder
-Der Regierungsrat wählt die Mitglieder und den Präsidenten bzw. die Präsidentin
-der Expertenkommission für Umwelttechnik.
-§ 45
-Zusammensetzung der Kommission
-1
-Die Kommission besteht aus fünf erfahrenen Expertinnen bzw. Experten, die
-spezielle Kenntnisse auf dem Gebiet der Umweltschutztechnik haben und nicht
-der kantonalen Verwaltung angehören.
-2
-Die Kommissionsmitglieder sollen Experten vorwiegend auf folgenden Gebieten
-sein:
-– Lufthygiene
-– Lärmschutz
-– Abfallbewirtschaftung
-– Gewässerschutz
-– Energie.
-§ 46
-Aufgaben der Kommission
-1
-Die Kommission nimmt Stellung zu technischen Fragen des Umweltschutzes,
-die ihr von einer kantonalen Beschwerdeinstanz unterbreitet werden.
-2
-Sie erarbeitet zu den ihr unterbreiteten Geschäften eine fachliche Bewertung
-und einen Antrag.
-§ 47
-Geschäftsablauf
-1
-Der Präsident bzw. die Präsidentin beruft die Kommission bei Bedarf ein und
-
-15
-
-780.11
-
-leitet die Sitzungen. Im übrigen organisiert sich die Kommission selbst.
-2
-Die Kommission hört die betroffenen Fachstellen der Verwaltung sowie die am
-Beschwerdeverfahren beteiligten Parteien an.
-3
-Sie kann zur Beratung weitere Fachleute beiziehen.
-§ 48
-Beschlussfassung
-Die Kommission ist beschlussfähig, wenn mindestens vier Mitglieder anwesend
-sind. Ausnahmsweise ist eine Beschlussfassung auf dem Zirkulationsweg möglich.
-2
-Die Kommission fasst ihre Beschlüsse mit einfachem Mehr der Stimmen. Bei
-Stimmengleichheit gibt sie eine Stellungnahme ohne Antrag ab.
 1
 
-§ 49
-Schweigepflicht
-Die Kommissionsmitglieder unterstehen dem Amtsgeheimnis.
-§ 50
-Sekretariat
-Das Sekretariat der Kommission wird von der Stabsstelle Umweltschutz geführt.
+§ 41
+Auszahlung
+Nach Abschluss des Projekts muss die zuständige Person der Bau- und Umweltschutzdirektion folgende Unterlagen einreichen:
+a. eine Kopie des Forschungsberichts bzw. einen Bericht über den Verlauf des
+Projekts,
+b. die vollständigen Abrechnungsunterlagen,
+c. allfällige Berichte von Ämtern über die Abnahme von Bauten und Anlagen.
+
+1
+
+2
+
+Die Bau- und Umweltschutzdirektion erlässt gestützt auf die Prüfung der Unterlagen und im Rahmen ihrer Zusicherung eine Auszahlungsverfügung.
+79 - 1.9.2007
 
 G.
 
@@ -801,31 +783,56 @@ G.
 
 Änderung der Verordnung über die Vergütung für besondere
 Kommissionstätigkeit
-Die Verordnung vom 13. August 19911 über die Vergütung für besondere Kommissionstätigkeit wird wie folgt geändert: ...2
+Die Verordnung vom 13. August 1991 3 über die Vergütung für besondere Kommissionstätigkeit wird wie folgt geändert: ...4
+§ 52
 
-16
+Änderung der Verordnung über die obligatorische
+Rauchgaskontrolle bei Industriefeuerungen
+Die Verordnung vom 26. Januar 1988 5 über die obligatorische Rauchgaskontrolle
+bei Industriefeuerungen wird wie folgt geändert: ...6
 
-H.
+1
+2
+3
+4
+5
+6
+
+Aufgehoben am 3. April 2007 (GS 36.90), mit Wirkung ab 1. Mai 2007.
+Aufgehoben am 3. April 2007 (GS 36.90), mit Wirkung ab 1. Mai 2007.
+GS 30.617, SGS 158.13
+GS 30.819
+GS 29.569, SGS 786.13
+GS 30.820
 
 780.11
+
+15
+
+§ 53
+Aufhebung bisherigen Rechts
+Die Regierungsratsverordnung vom 22. Mai 19791 über die Verbindlicherklärung
+von eidgenössischen Empfehlungen und Richtlinien auf dem Gebiete der Lufthygiene wird aufgehoben.
+
+H.
 
 Schlussbestimmungen
 
 § 54
 Übergangsbestimmungen
-1
-Emissionsgutschriften können erteilt werden für Anlagen, die nach dem Inkrafttreten der Verordnung vom 14. August 19901 über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen errichtet oder saniert worden sind.
+Emissionsgutschriften können erteilt werden für Anlagen, die nach dem Inkrafttreten der Verordnung vom 14. August 1990 2 über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen errichtet oder saniert worden sind.
 2
 Die Betreiberinnen und Betreiber bestehender Abfallanlagen müssen das
 Gesuch für die Betriebsbewilligung nach § 21 innert einem Jahr nach Inkrafttreten
-des Umweltschutzgesetzes Basel-Landschaft2 einreichen.
+des Umweltschutzgesetzes Basel-Landschaft3 einreichen.
 3
-Für bestehende Deponien, die im Zeitpunkt des Inkrafttretens des Umweltschutzgesetzes Basel-Landschaft3 zu weniger als 50 Prozent gefüllt sind, müssen
-die Sicherheitsleistungen nach § 23 und § 24 ebenfalls erbracht werden. Der
+Für bestehende Deponien, die im Zeitpunkt des Inkrafttretens des Umweltschutzgesetzes Basel-Landschaft4 zu weniger als 50 Prozent gefüllt sind, müssen die Sicherheitsleistungen nach § 23 und § 24 ebenfalls erbracht werden. Der
 Eigentümer oder die Eigentümerin muss dem Amt für Umweltschutz und Energie
 bis zum 1. Februar 1994 die nötigen Angaben zur Festlegung der Sicherheitsleistungen machen.
 4
 Beiträge nach § 27 werden erstmals ausgerichtet an Analysen von Bodenproben, die nach dem 1. November 1991 durchgeführt worden sind.
+1
+
 § 55
 Inkrafttreten
 1
@@ -833,63 +840,29 @@ Die folgenden Bestimmungen treten am 1. Januar 1992 in Kraft: §§ 1, 4–7, 20,
 23–34, 36–53, 54 Absatz 4 sowie die Anhänge 1 und 2.
 2
 Der Regierungsrat bestimmt das Inkrafttreten der übrigen Bestimmungen,
-nachdem sie vom Bund genehmigt worden sind.4
+nachdem sie vom Bund genehmigt worden sind.5
 
-§ 52
-
-Änderung der Verordnung über die obligatorische
-Rauchgaskontrolle bei Industriefeuerungen
-Die Verordnung vom 26. Januar 19883 über die obligatorische Rauchgaskontrolle
-bei Industriefeuerungen wird wie folgt geändert: ...4
-§ 53
-Aufhebung bisherigen Rechts
-Die Regierungsratsverordnung vom 22. Mai 19795 über die Verbindlicherklärung
-von eidgenössischen Empfehlungen und Richtlinien auf dem Gebiete der Lufthygiene wird aufgehoben.
 1
 2
 3
 4
 5
 
-GS 30.617, SGS 158.13
-GS 30.819
-GS 29.569, SGS 786.13
-GS 30.820
 GS 27.118
-
-73 - 1.9.2004
-
-1
-2
-3
-4
-
 GS 30.346, SGS 786.14
 GS 30.787
 GS 30.787
 Vom Bund am 26. Februar 1992 genehmigt (GS 31.33), in Kraft seit 1. Mai 1992.
 
-17
+79 - 1.9.2007
 
 780.11
 
-18
-
-780.11
+16
 
 Anhang 1 (§ 4)
 Meldepflicht für gewerbliche und industrielle Anlagen, die
 Luftverunreinigungen verursachen
-
-7.
-–
-
-Beschichten und Bedrucken
-Anlagen zum Beschichten und Bedrucken von Oberflächen mit organischen
-Stoffen, wie Farben Lacke oder Kunststoffe (z.B. Druckereien, Farbspritzanlagen, sonstige Lackieranlagen)
-Imprägnierungsanlagen
-
-–
 Die Meldepflicht nach § 7 des Umweltschutzgesetzes Basel-Landschaft1 gilt für
 folgende Anlagen:
 1.
@@ -955,7 +928,19 @@ Röstanlagen für Lebensmittel und Räucheranlagen
 
 GS 30.787
 
-73 - 1.9.2004
+780.11
+
+17
+
+7.
+–
+
+–
+
+Beschichten und Bedrucken
+Anlagen zum Beschichten und Bedrucken von Oberflächen mit organischen Stoffen, wie Farben Lacke oder Kunststoffe (z.B. Druckereien,
+Farbspritzanlagen, sonstige Lackieranlagen)
+Imprägnierungsanlagen
 
 8.
 –
@@ -974,22 +959,24 @@ Abfälle
 Abfallverbrennungsanlagen
 Anlagen zum Sortieren, Behandeln oder Verwerten von Sonderabfällen
 
-10.
-Feuerungen und Anlagen zur Erzeugung von Energie
+10. Feuerungen und Anlagen zur Erzeugung von Energie
 – Feuerungsanlagen mit
-– Heizöl oder Gas mit einer Feuerungswärmeleistung von 350 kW und mehr
-– Holz, Kohle oder Koks mit einer Feuerungswärmeleistung von 70 kW und
+– Heizöl oder Gas mit einer Feuerungswärmeleistung von 350 kW und
 mehr
-– stationäre Verbrennungsmotoren (ausgenommen Notstrommotoren mit weniger als 30 Betriebsstunden pro Jahr)
+– Holz, Kohle oder Koks mit einer Feuerungswärmeleistung von 70 kW
+und mehr
+– stationäre Verbrennungsmotoren (ausgenommen Notstrommotoren mit
+weniger als 30 Betriebsstunden pro Jahr)
 – Gasturbinen
-11.
-Sonstige Anlagen
+11. Sonstige Anlagen
 – Sonstige Anlagen, deren Rohgasmassenstrom (bei Ausfall der Abgasreinigung) im Vollastbetrieb die Grenzwerte von Anhang 1 der LuftreinhalteVerordnung1 überschreitet
 
-Anhang 22
+Anhang 2 2
 
 1
 2
 
 SR 814.318.142.1
 Aufgehoben am 23. Januar 2001 (GS 34.24), mit Wirkung ab 1. Februar 2001.
+
+79 - 1.9.2007
