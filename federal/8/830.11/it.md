@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordinanza dell' 11 settembre 2002 sulla parte generale del diritto delle assicurazioni sociali (OPGA)"
 short: "OPGA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del diritto delle assicurazioni sociali
 830.11
 
 (OPGA)
-dell’11 settembre 2002 (Stato 17 ottobre 2006)
+dell’11 settembre 2002 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -286,8 +286,7 @@ Principio
 a.
 
 impugnabili per opposizione ai sensi dell’articolo 52 LPGA in merito a prestazioni ai sensi della legge federale del 25 giugno 19829 sull’assicurazione
-obbligatoria contro la disoccupazione e l’indennità per insolvenza o alla
-restituzione delle stesse;
+obbligatoria contro la disoccupazione e l’indennità per insolvenza o alla restituzione delle stesse;
 
 b.
 
@@ -355,6 +354,12 @@ decisione a favore o a sfavore dell’opponente.
 
 mo la possibilità di ritirare l’opposizione.
 
+Sezione 3:11 Spese concernenti il gratuito patrocinio
+Art. 12a
+Gli articoli 8–13 del regolamento dell’11 dicembre 200612 sulle tasse e sulle spese
+ripetibili nelle cause dinanzi al Tribunale amministrativo federale sono applicabili
+per analogia alle spese d’avvocato di una parte che beneficia del gratuito patrocinio.
+
 Capitolo 3: Regresso
 (art. 72 LPGA)
 
@@ -376,7 +381,21 @@ AI. L’Ufficio federale può conferire questo compito alle casse cantonali di c
 2 Se l’Istituto nazionale svizzero di assicurazione contro gli infortuni o l’assicura-
 
 zione militare esercitano il regresso, essi fanno valere anche il diritto di regresso
-dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione contro l’invalidità. A tale scopo l’Ufficio federale stipula con i due assicuratori sociali le
+dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione contro l’in-
+
+11
+12
+
+6
+
+Introdotta dal n. II dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).
+RS 173.320.2
+
+O Parte generale del diritto delle assicurazioni
+
+830.11
+
+validità. A tale scopo l’Ufficio federale stipula con i due assicuratori sociali le
 necessarie convenzioni.
 Art. 15
 
@@ -384,20 +403,9 @@ Esercizio del regresso per l’assicurazione contro la disoccupazione
 
 Per l’assicurazione contro la disoccupazione il regresso è esercitato dall’organo
 esecutivo dell’assicurazione contro la disoccupazione competente in virtù della
-legge federale del 25 giugno 198211 sull’assicurazione contro la disoccupazione. Può
+legge federale del 25 giugno 198213 sull’assicurazione contro la disoccupazione. Può
 esercitarlo anche il Segretariato di Stato dell’economia.
-
-11
-
-6
-
-RS 837.0
-
-O Parte generale del diritto delle assicurazioni
-
 Art. 16
-
-830.11
 
 Rapporto tra le assicurazioni sociali
 
@@ -449,6 +457,9 @@ Art. 19
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
+13
+
+RS 837.0
 
 7
 

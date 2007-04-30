@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Verordnung vom 11. September 2002 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSV)"
 short: "ATSV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Sozialversicherungsrechts
 830.11
 
 (ATSV)
-vom 11. September 2002 (Stand am 17. Oktober 2006)
+vom 11. September 2002 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -361,6 +361,25 @@ den. Er kann die Verfügung zu Gunsten oder zu Ungunsten der Einsprache führend
 
 abzuändern, gibt er ihr Gelegenheit zum Rückzug der Einsprache.
 
+3. Abschnitt:11 Kosten einer unentgeltlichen Rechtsverbeiständung
+Art. 12a
+Die Artikel 8–13 des Reglements vom 11. Dezember 200612 über die Kosten und
+Entschädigungen vor dem Bundesverwaltungsgericht sind sinngemäss auf die
+Anwaltskosten einer Partei anwendbar, welche die unentgeltliche Rechtsverbeiständung geniesst
+
+11
+12
+
+6
+
+Eingefügt durch Ziff. II der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
+(AS 2007 1075).
+SR 173.320.2
+
+Allgemeiner Teil des Sozialversicherungsrechts. V
+
+830.11
+
 3. Kapitel: Rückgriff
 (Art. 72 ATSG)
 
@@ -380,13 +399,6 @@ Geltendmachung für die AHV/IV
 macht das Bundesamt für Sozialversicherung (Bundesamt) unter Mitwirkung der
 Ausgleichskassen und der IV-Stellen die Rückgriffsansprüche geltend. Das Bundesamt kann diese Aufgabe den kantonalen Ausgleichskassen, der Schweizerischen
 Ausgleichskasse oder den IV-Stellen übertragen.
-
-6
-
-Allgemeiner Teil des Sozialversicherungsrechts. V
-
-830.11
-
 2 Üben die Schweizerische Unfallversicherungsanstalt oder die Militärversicherung
 
 das Rückgriffsrecht aus, machen sie auch die Rückgriffsansprüche der Alters- und
@@ -396,7 +408,7 @@ Art. 15
 Geltendmachung für die Arbeitslosenversicherung
 
 Für die Arbeitslosenversicherung macht die gemäss dem Bundesgesetz vom 25. Juni
-198211 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung zuständige Durchführungsstelle der Arbeitslosenversicherung die Rückgriffsansprüche geltend. Die Geltendmachung von Rückgriffsansprüchen kann auch
+198213 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung zuständige Durchführungsstelle der Arbeitslosenversicherung die Rückgriffsansprüche geltend. Die Geltendmachung von Rückgriffsansprüchen kann auch
 durch das Staatssekretariat für Wirtschaft erfolgen.
 Art. 16
 
@@ -410,6 +422,9 @@ Rückgriff auf einen nicht haftpflichtversicherten Schädiger
 Mehrere am Rückgriff beteiligte Versicherungsträger einigen sich auf eine einzige
 Vertretung gegenüber dem Haftpflichtigen. Kommt keine Einigung zustande, ist die
 Vertretung in folgender Reihenfolge vorzunehmen:
+
+13
+
 a.
 
 durch die Unfallversicherung;
@@ -425,6 +440,14 @@ durch die Krankenversicherung;
 d.
 
 durch die AHV/IV.
+
+SR 837.0
+
+7
+
+830.11
+
+Sozialversicherung
 
 4. Kapitel: Übrige Bestimmungen
 Art. 18
@@ -447,14 +470,5 @@ Art. 19
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-11
-
-SR 837.0
-
-7
-
-830.11
 
 8
-
-Sozialversicherung
