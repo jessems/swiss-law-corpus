@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordinanza del 10 dicembre 2004 sull'energia nucleare (OENu)"
 short: "OENu"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20050201-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’energia nucleare
 732.11
 
 (OENu)
-del 10 dicembre 2004 (Stato 1° febbraio 2005)
+del 10 dicembre 2004 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 101 capoverso 1 della legge federale del 21 marzo 20031 sull’energia
@@ -247,7 +247,8 @@ a.
 le funzioni di sicurezza devono risultare efficaci anche qualora si verifichi
 un qualsivoglia fallimento singolo indipendente dall’evento iniziatore, ossia
 anche quando un componente non sia disponibile perché in manutenzione; è
-considerato fallimento singolo il fallimento casuale di un componente laddove il componente perda la capacità di adempiere la prevista funzione di sicurezza; i fallimenti direttamente derivanti da tale fallimento casuale sono
+considerato fallimento singolo il fallimento casuale di un componente laddove il componente perda la capacità di adempiere la prevista funzione di
+sicurezza; i fallimenti direttamente derivanti da tale fallimento casuale sono
 considerati parte integrante del fallimento singolo;
 
 b.
@@ -520,14 +521,26 @@ Energia
 
 fini della decisione, solo se la situazione reale o giuridica si è modificata dopo gli
 accertamenti preliminari o se sono venuti alla luce nuovi fatti.
-Art. 17
+Art. 173
 
 Rappresentanze diplomatiche o consolari, organizzazioni
-internazionali, depositi doganali ed enclavi doganali svizzere
+internazionali, depositi doganali, depositi franchi doganali
+ed enclavi doganali svizzere
 
-Le forniture provenienti o destinate a rappresentanze diplomatiche o consolari, da e
-per organizzazioni internazionali, in depositi doganali o enclavi doganali svizzere
-come pure da depositi doganali o enclavi doganali svizzere sono equiparate a importazioni ed esportazioni.
+Sono equiparate a importazioni ed esportazioni le forniture:
+a.
+
+in provenienza o a destinazione di rappresentanze diplomatiche o consolari;
+
+b.
+
+in provenienza o a destinazione di organizzazioni internazionali;
+
+c.
+
+in provenienza o a destinazione di depositi doganali aperti, depositi di merci
+di gran consumo, depositi franchi doganali o enclavi doganali.
+
 Art. 18
 
 Durata di validità
@@ -560,13 +573,21 @@ Obbligo di notifica
 
 DSN in particolare i seguenti eventi e riscontri attinenti al settore della sicurezza
 interna:
+a.
+
+3
 
 8
 
-a.
-
 superamento dei valori limite relativi all’intensità di dose, all’attività o alla
 contaminazione;
+
+Nuovo testo giusta il n. 31 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+
+O sull'energia nucleare
+
+732.11
 
 b.
 
@@ -576,10 +597,6 @@ d’omologazione;
 c.
 
 altri eventi e riscontri che compromettono o possono compromettere la sicurezza interna.
-
-O sull'energia nucleare
-
-732.11
 
 2 Egli deve notificare senza indugio all’Ufficio federale i seguenti eventi e riscontri
 
@@ -622,7 +639,7 @@ Impianti nucleari con esiguo potenziale di pericolo
 quenza di tutti gli incidenti di cui all’articolo 8 capoversi 2 e 3 con una dose risultante superiore a 1 mSv per persone non professionalmente esposte a radiazioni
 ammonta al massimo a 10-6 all’anno; in aggiunta, per i depositi intermedi e i depositi
 in strati geologici profondi, la somma delle attività di tutti i nuclidi da depositare non
-deve superare 1013 LE conformemente all’appendice 3 colonna 9 ORaP3.
+deve superare 1013 LE conformemente all’appendice 3 colonna 9 ORaP4.
 2 La DSN è incaricata di disciplinare mediante direttive la metodica e le condizioni
 
 marginali per l’analisi degli incidenti richiesta dal capoverso 1.
@@ -632,21 +649,14 @@ Documentazione relativa alla domanda
 
 Il richiedente di un’autorizzazione di massima deve presentare la documentazione
 seguente:
-
-3
-
 a.
+
+4
 
 il rapporto relativo alla sicurezza interna ed esterna, da cui risultano:
 1. le caratteristiche del sito;
 2. lo scopo e gli elementi principali del progetto;
 3. la prevista esposizione a radiazioni nei dintorni dell’impianto;
-4. i dati organizzativi e di personale importanti;
-5. inoltre per depositi in strati geologici profondi, la sicurezza a lungo termine;
-
-b.
-
-il rapporto d’impatto ambientale;
 
 RS 814.501
 
@@ -655,6 +665,16 @@ RS 814.501
 732.11
 
 Energia
+
+4.
+5.
+
+i dati organizzativi e di personale importanti;
+inoltre per depositi in strati geologici profondi, la sicurezza a lungo termine;
+
+b.
+
+il rapporto d’impatto ambientale;
 
 c.
 
@@ -705,7 +725,8 @@ il rapporto sulla conformità con la pianificazione territoriale;
 
 d.
 
-il programma di gestione della qualità per la fase di progettazione e di costruzione;
+il programma di gestione della qualità per la fase di progettazione e di
+costruzione;
 
 e.
 
@@ -731,12 +752,6 @@ Programma di gestione della qualità
 
 zione e i processi relativi alle fasi di progettazione e costruzione, compresi i meccanismi di collaborazione tra richiedente e ditte incaricate, come pure tra richiedente e
 autorità preposte al rilascio della licenza e autorità di vigilanza.
-2 Il programma di gestione della qualità deve tener conto dello stato attuale della
-
-tecnica in materia di sicurezza nucleare interna ed esterna.
-3 Il richiedente è tenuto a fare verificare periodicamente il programma da organi
-
-esterni in base agli attuali standard industriali e, all’occorrenza, ad aggiornarlo.
 
 10
 
@@ -744,6 +759,12 @@ O sull'energia nucleare
 
 732.11
 
+2 Il programma di gestione della qualità deve tener conto dello stato attuale della
+
+tecnica in materia di sicurezza nucleare interna ed esterna.
+3 Il richiedente è tenuto a fare verificare periodicamente il programma da organi
+
+esterni in base agli attuali standard industriali e, all’occorrenza, ad aggiornarlo.
 4 Le autorità di vigilanza sono incaricate di disciplinare mediante direttive i requisiti
 
 dettagliati cui deve adempiere il programma di gestione della qualità.
@@ -757,7 +778,9 @@ sta conformemente alla licenza di costruzione, le autorità di vigilanza rilasci
 nullaosta per:
 a.
 
-la realizzazione di parti della costruzione, compresi elementi di rinforzo incementati e la posa dell’armatura o il montaggio di elementi della costruzione in acciaio, come pure per la metodica in caso di interventi nella costruzione grezza e per rinforzi posati successivamente;
+la realizzazione di parti della costruzione, compresi elementi di rinforzo
+incementati e la posa dell’armatura o il montaggio di elementi della costruzione in acciaio, come pure per la metodica in caso di interventi nella
+costruzione grezza e per rinforzi posati successivamente;
 
 b.
 
@@ -958,7 +981,8 @@ quello formale;
 b.
 
 le attività importanti ai fini della sicurezza interna ed esterna devono essere
-inserite in un circuito gestionale, pianificate sistematicamente, svolte, controllate, documentate, verificate e adeguate periodicamente sul piano sia interno sia esterno;
+inserite in un circuito gestionale, pianificate sistematicamente, svolte, controllate, documentate, verificate e adeguate periodicamente sul piano sia
+interno sia esterno;
 
 c.
 
@@ -1205,8 +1229,7 @@ test su sistemi o componenti rilevanti per la sicurezza.
 
 a.
 
-modifiche dell’impianto, che non sono soggette ad autorizzazione o
-nullaosta;
+modifiche dell’impianto, che non sono soggette ad autorizzazione o nullaosta;
 
 b.
 
@@ -1308,7 +1331,8 @@ a.
 
 le modifiche a costruzioni, parti d’impianto, sistemi ed equipaggiamenti
 classificati per la sicurezza interna o esterna, nonché a dispositivi importanti
-per la sicurezza interna o esterna, nella misura in cui le attuali funzioni di sicurezza interna ed esterna vengono mantenute intatte o migliorate;
+per la sicurezza interna o esterna, nella misura in cui le attuali funzioni di
+sicurezza interna ed esterna vengono mantenute intatte o migliorate;
 
 b.
 
@@ -1429,11 +1453,13 @@ di reattori nucleari
 e riequipaggia l’impianto se è adempiuto uno o più dei seguenti criteri tecnici:
 a.
 
-eventi o riscontri mostrano che il raffreddamento del nocciolo in caso di incidenti di cui all’articolo 8 non è più garantito;
+eventi o riscontri mostrano che il raffreddamento del nocciolo in caso di
+incidenti di cui all’articolo 8 non è più garantito;
 
 b.
 
-eventi o riscontri mostrano che l’integrità del circuito primario non è più garantita;
+eventi o riscontri mostrano che l’integrità del circuito primario non è più
+garantita;
 
 c.
 
@@ -1477,7 +1503,8 @@ i provvedimenti di sicurezza esterna;
 f.
 
 le analisi incidentali, segnatamente l’individuazione di eventuali incidenti
-durante la disattivazione, la valutazione della frequenza degli incidenti e delle loro conseguenze radiologiche, nonché le contromisure ed le eventuali misure in caso di emergenza;
+durante la disattivazione, la valutazione della frequenza degli incidenti e delle loro conseguenze radiologiche, nonché le contromisure ed le eventuali
+misure in caso di emergenza;
 19
 
 732.11
@@ -1854,7 +1881,8 @@ una descrizione geologica della regione considerata;
 
 b.
 
-una ricapitolazione delle indagini geologiche già eseguite nella regione considerata alle quali il richiedente ha accesso, come pure un sommario dei risultati acquisiti;
+una ricapitolazione delle indagini geologiche già eseguite nella regione considerata alle quali il richiedente ha accesso, come pure un sommario dei
+risultati acquisiti;
 
 c.
 
@@ -1877,7 +1905,8 @@ compreso il prelievo di campioni di roccia;
 
 c.
 
-prelievo di campioni di suolo e di acqua sorgiva, misurazioni di sorgenti, rilevamenti piezometrici non profondi e prove di demarcazione;
+prelievo di campioni di suolo e di acqua sorgiva, misurazioni di sorgenti,
+rilevamenti piezometrici non profondi e prove di demarcazione;
 
 d.
 
@@ -2057,7 +2086,8 @@ a.
 
 26
 
-attraverso gli accessi riempiti non avvenga un rilascio inammissibile di radionuclidi;
+attraverso gli accessi riempiti non avvenga un rilascio inammissibile di
+radionuclidi;
 
 O sull'energia nucleare
 
@@ -2065,7 +2095,8 @@ O sull'energia nucleare
 
 b.
 
-la separazione delle falde acquifere esistente prima della costituzione del deposito in strati geologici profondi sia ripristinata a lungo termine;
+la separazione delle falde acquifere esistente prima della costituzione del
+deposito in strati geologici profondi sia ripristinata a lungo termine;
 
 c.
 
@@ -2126,7 +2157,8 @@ quantità in ciascun locale di deposito;
 
 c.
 
-progettazione delle barriere tecniche di sicurezza, compresa la sigillatura degli accessi;
+progettazione delle barriere tecniche di sicurezza, compresa la sigillatura
+degli accessi;
 
 d.
 
@@ -2260,16 +2292,16 @@ Abrogazione del diritto previgente
 
 Le seguenti ordinanze sono abrogate:
 
-4
 5
+6
 
 1.
 
-ordinanza dell’11 luglio 19794 sulla procedura per l’autorizzazione di massima agli impianti nucleari con licenza di sito;
+ordinanza dell’11 luglio 19795 sulla procedura per l’autorizzazione di massima agli impianti nucleari con licenza di sito;
 
 2.
 
-ordinanza del 27 novembre 19895 sui provvedimenti preparativi;
+ordinanza del 27 novembre 19896 sui provvedimenti preparativi;
 
 [RU 1979 972]
 [RU 1989 2476]
@@ -2282,11 +2314,11 @@ Energia
 
 3.
 
-ordinanza del 18 gennaio 19846 sull’energia nucleare;
+ordinanza del 18 gennaio 19847 sull’energia nucleare;
 
 4.
 
-ordinanza del 14 marzo 19837 concernente la sorveglianza degli impianti
+ordinanza del 14 marzo 19838 concernente la sorveglianza degli impianti
 nucleari.
 
 Art. 81
@@ -2307,8 +2339,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2005.
 
-6
 7
+8
 
 30
 
@@ -2325,7 +2357,7 @@ Allegato 1
 Definizioni
 Nella presente ordinanza, s’intende per:
 
-8
+9
 
 a.
 
@@ -2339,12 +2371,13 @@ un trasporto che può pregiudicare la sicurezza;
 c.
 
 declassamento: la prova effettuata tramite misurazioni, atta ad accertare che
-materiali non rientrano più nel campo d’applicazione dell’ORaP8;
+materiali non rientrano più nel campo d’applicazione dell’ORaP9;
 
 d.
 
 manutenzione: tutti i provvedimenti per il mantenimento e il ripristino dello
-stato previsto e per l’accertamento e la valutazione dello stato attuale di equipaggiamenti e sistemi;
+stato previsto e per l’accertamento e la valutazione dello stato attuale di
+equipaggiamenti e sistemi;
 
 e.
 
@@ -2379,8 +2412,8 @@ ad assolvere una determinata funzione;
 
 k.
 
-tecnologia: le informazioni specifiche, in generale non accessibili al pubblico o che non servono alla ricerca scientifica fondamentale, sotto forma di dati tecnici o di assistenza tecnica, necessarie allo sviluppo, alla fabbricazione
-o all’utilizzazione.
+tecnologia: le informazioni specifiche, in generale non accessibili al pubblico o che non servono alla ricerca scientifica fondamentale, sotto forma di
+dati tecnici o di assistenza tecnica, necessarie allo sviluppo, alla fabbricazione o all’utilizzazione.
 
 RS 814.501
 
@@ -2409,7 +2442,6 @@ di sicurezza
 zone
 esterna
 B
-
 B
 
 Zona di sicurezza esterna
@@ -2421,7 +2453,6 @@ Zona di sicurezza esterna
 Sicherungszone
 D
 D
-
 Area di sicurezza esterna
 Sicherungsareal
 Area di protezione antiveicoli
@@ -2434,7 +2465,8 @@ Le diverse barriere di sicurezza esterna assolvono le seguenti funzioni:
 –
 
 la protezione antiveicoli protegge dagli attacchi portati da veicoli e ostacola
-il trasporto di mezzi d’attacco nel perimetro di protezione antiveicoli fino alla barriera perimetrale.
+il trasporto di mezzi d’attacco nel perimetro di protezione antiveicoli fino
+alla barriera perimetrale.
 
 –
 
@@ -2634,7 +2666,8 @@ Regolamento di
 radioprotezione
 
 Il regolamento di radioprotezione disciplina i compiti del titolare della
-licenza d’esercizio in materia di radioprotezione, in particolare la misurazione dei rilasci radioattivi nei dintorni dell’impianto e la radioprotezione delle persone impiegate nella zona controllata dell’impianto
+licenza d’esercizio in materia di radioprotezione, in particolare la
+misurazione dei rilasci radioattivi nei dintorni dell’impianto e la radioprotezione delle persone impiegate nella zona controllata dell’impianto
 nucleare.
 
 Manuale di gestione della qualità
@@ -2663,8 +2696,9 @@ Rapporto sulla
 sicurezza interna
 
 Il rapporto sulla sicurezza interna descrive gli aspetti tecnici e organizzativi dell’impianto nucleare. Esso costituisce la base per la valutazione
-continua della sicurezza. Per un deposito in strati geologici profondi, il
-documento include in particolare la prova della sicurezza a lungo termine dopo la chiusura del deposito.
+continua della sicurezza. Per un deposito in strati geologici profondi,
+il documento include in particolare la prova della sicurezza a lungo
+termine dopo la chiusura del deposito.
 
 Rapporto sulla
 sicurezza esterna
@@ -2686,7 +2720,8 @@ tecniche
 Le specifiche tecniche contengono prescrizioni per l’esercizio dell’impianto nucleare e dei suoi sistemi di sicurezza, compresi i criteri tecnici
 per l’arresto dell’impianto.
 
-Programma di controlli periodici
+Programma di
+controlli periodici
 
 Il programma descrive i controlli periodici delle componenti sotto
 pressione e dei sistemi delle classi di sicurezza 1–4.
@@ -2715,8 +2750,10 @@ all’impianto
 Per una centrale nucleare l’APS aggiornata e specifica all’impianto
 include per tutte le condizioni d’esercizio determinanti in particolare:
 a. un’analisi probabilistica degli incidenti secondo l’articolo 8 provocati
-da eventi interni o esterni e in occasione dei quali possono essere liberate sostanze radioattive;
-b. una valutazione quantitativa dei provvedimenti contro simili incidenti;
+da eventi interni o esterni e in occasione dei quali possono essere
+liberate sostanze radioattive;
+b. una valutazione quantitativa dei provvedimenti contro simili
+incidenti;
 c. una valutazione quantitativa del rischio di una liberazione di sostanze
 radioattive in misura pericolosa (rischio di rilascio).
 
@@ -2813,7 +2850,8 @@ sistemi della classe di sicurezza 4 e sistemi 0E relativi alla sicurezza
 MA
 
 equipaggiamenti meccanici che hanno determinanti per il primo nullaosta di
-costruzione, ad es. recipiente in pressione del reattore, contenitore di sicurezza in acciaio, condutture del circuito primario, generatori di vapore,
+costruzione, ad es. recipiente in pressione del reattore, contenitore di
+sicurezza in acciaio, condutture del circuito primario, generatori di vapore,
 pressurizzatore, pompe di ricircolo del circuito primario
 
 MB
@@ -3535,7 +3573,9 @@ SK 3: equipaggiamenti di sistemi di supporto (sistemi ausiliari) per le funzioni
 d.
 
 SK 4: equipaggiamenti che contengono o possono contenere attività e che
-servono al contenimento, alla preparazione o all’immagazzinamento di sostanze radioattive liquide o solide e che non sono assegnati alle classi di sicurezza 1–3;
+servono al contenimento, alla preparazione o all’immagazzinamento di
+sostanze radioattive liquide o solide e che non sono assegnati alle classi di
+sicurezza 1–3;
 
 e.
 
@@ -3549,7 +3589,8 @@ della loro importanza per la sicurezza nucleare:
 
 a.
 
-equipaggiamenti classificati 1E: equipaggiamenti elettrici relativi ai componenti e ai sistemi meccanici assegnati alle classi di sicurezza 1–3 nonché sistemi di sicurezza elettrici e strumentali;
+equipaggiamenti classificati 1E: equipaggiamenti elettrici relativi ai componenti e ai sistemi meccanici assegnati alle classi di sicurezza 1–3 nonché
+sistemi di sicurezza elettrici e strumentali;
 
 b.
 
@@ -3571,7 +3612,8 @@ sicurezza (SSE);
 
 b.
 
-EK II: equipaggiamenti meccanici della classe di sicurezza 4. L’integrità degli equipaggiamenti deve essere garantita durante un terremoto d’esercizio
+EK II: equipaggiamenti meccanici della classe di sicurezza 4. L’integrità
+degli equipaggiamenti deve essere garantita durante un terremoto d’esercizio
 (OBE);
 
 c.
@@ -3619,7 +3661,8 @@ scienza e della tecnica. Il rapporto comprende altresì i
 risultati delle valutazioni sistematiche della sicurezza
 interna e informa sulle questioni pendenti presso le autorità di vigilanza, su eventi e riscontri, su modifiche come
 pure su lavori di manutenzione.
-Da inoltrare al più tardi entro il 1° marzo dell’anno successivo.
+Da inoltrare al più tardi entro il 1° marzo dell’anno
+successivo.
 
 Rapporto annuo
 sulla sicurezza
@@ -3633,11 +3676,15 @@ trascorso nell’ambito della sicurezza esterna. Il rapporto
 informa in particolare su personale e organizzazione della
 sicurezza esterna, interventi speciali della guardia
 d’esercizio, ricorso a ditte terze per compiti di sorveglianza, esperienze nel settore della sicurezza esterna
-durante le fasi di arresto del reattore per lavori di revisione, frequenza e risultati di verifiche e di test di funzionamento dei dispositivi di sicurezza esterna, mancato funzionamento di importanti componenti di sicurezza esterna,
-modifiche edilizie, eventi e riscontri particolari, statistica
-sui movimenti nelle zone di sicurezza. Il rapporto deve
-essere classificato.
-Da inoltrare al più tardi entro il 1° marzo dell’anno successivo.
+durante le fasi di arresto del reattore per lavori di
+revisione, frequenza e risultati di verifiche e di test di
+funzionamento dei dispositivi di sicurezza esterna,
+mancato funzionamento di importanti componenti di
+sicurezza esterna, modifiche edilizie, eventi e riscontri
+particolari, statistica sui movimenti nelle zone di
+sicurezza. Il rapporto deve essere classificato.
+Da inoltrare al più tardi entro il 1° marzo dell’anno
+successivo.
 
 Rapporto
 trimestrale
@@ -3671,12 +3718,17 @@ Mensile
 dell’impianto con analisi comparative rispetto ai mesi
 precedenti (trend), in particolare su esercizio, sicurezza
 interna, chimica, radioprotezione con dati sulla dosimetria
-individuale, rilascio di sostanze radioattive, scorie radioattive, eventi e riscontri, organizzazione, personale e formazione, così come su progetti, analisi, osservazioni dedotte
-dalle esperienze d’esercizio, eventi registrati in impianti
-analoghi, attività e risultati dei lavori di manutenzione.
+individuale, rilascio di sostanze radioattive, scorie radioattive, eventi e riscontri, organizzazione, personale e
+formazione, così come su progetti, analisi, osservazioni
+dedotte dalle esperienze d’esercizio, eventi registrati in
+impianti analoghi, attività e risultati dei lavori di
+manutenzione.
 Da inoltrare al più tardi entro la fine del mese successivo.
-Rapporto di revi- Rapporto delle centrali nucleari con descrizione e
-sione - Tecnica
+Rapporto di
+revisione –
+Tecnica
+
+Rapporto delle centrali nucleari con descrizione e
 valutazione di tutte le misure importanti per la sicurezza
 interna, dei risultati e delle conoscenze derivanti dalle
 attività svolte durante la revisione dell’impianto.
@@ -3688,9 +3740,10 @@ ripresa dell’esercizio dell’impianto.
 
 Ad ogni revisione dell’impianto
 
-Rapporto di revi- Rapporto delle centrali nucleari sulla revisione, con
-sione – Radiopro- indicazioni dettagliate sulle misurazioni di radioprotetezione
-zione effettuate e le conclusioni che da queste se ne
+Rapporto di
+Rapporto delle centrali nucleari sulla revisione, con
+revisione – Radio- indicazioni dettagliate sulle misurazioni di radioprotezione
+protezioneeffettuate e le conclusioni che da queste se ne
 possono trarre, così come una loro valutazione da parte
 del gestore della centrale con proposte per ulteriori
 misure di riduzione delle dosi.
@@ -3699,17 +3752,24 @@ dell’esercizio dell’impianto.
 
 Ad ogni revisione dell’impianto
 
-Rapporto di revi- Rapporto delle centrali nucleari con i risultati e la
-Ad ogni revisiosione – Fisica
-valutazione delle misurazioni fisiche sul reattore a vari
-ne dell’impianto
-livelli di potenza eseguite in occasione della sua ripartenza dopo la revisione.
+Rapporto di
+Rapporto delle centrali nucleari con i risultati e la
+revisione – Fisica valutazione delle misurazioni fisiche sul reattore a vari
+livelli di potenza eseguite in occasione della sua
+ripartenza dopo la revisione.
 Da inoltrare:
-a. risultati delle misurazioni a potenza zero e alla ripartenza prima della risalita oltre il 5 % di potenza nominale;
+a. risultati delle misurazioni a potenza zero e alla
+ripartenza prima della risalita oltre il 5 % di potenza
+nominale;
 b. rapporto completo: al più tardi entro 3 mesi dalla
 ripresa dell’esercizio dell’impianto.
+
+Ad ogni revisione dell’impianto
+
 Rapporto sulla
 dosimetria
+
+Anno civile
 
 Rapporto degli impianti nucleari con dati sulle dosi
 collettive, la ripartizione delle dosi, le dosi individuali
@@ -3717,8 +3777,6 @@ e le dosi collettive specifiche per ogni genere di attività
 lavorativa.
 Da inoltrare al più tardi entro il 1o marzo dell’anno
 successivo.
-
-Anno civile
 
 47
 
@@ -3745,7 +3803,8 @@ Da inoltrare al più tardi entro la fine del mese successivo
 al trimestre.
 
 Rapporto sulle
-sorgenti radioattive
+sorgenti
+radioattive
 
 Rapporto degli impianti nucleari con un elenco di tutte
 le sorgenti radioattive presenti nell’impianto.
@@ -3755,11 +3814,13 @@ successivo.
 Anno civile
 
 Rapporto
-sull’esame approfondito della
-sicurezza
+sull’esame
+approfondito
+della sicurezza
 
 Rapporto delle centrali nucleari sull’esame periodico
-della sicurezza con i relativi risultati e una loro valutazione.
+della sicurezza con i relativi risultati e una loro
+valutazione.
 Da inoltrare conformemente alle istruzioni dell’autorità
 di vigilanza.
 
@@ -3767,7 +3828,8 @@ Ogni 10 anni
 
 Dati relativi
 all’indisponibilità
-di sistemi e componenti
+di sistemi e
+componenti
 
 Rapporto delle centrali nucleari sulle indisponibilità dei
 componenti importanti per il rischio considerati dal
@@ -3888,7 +3950,8 @@ Incidente grave
 – Rilascio nei dintorni dell’impianto di gran parte
 dell’inventario del nocciolo, sotto forma di una
 miscela di sostanze radioattive a breve e lunga
-vita media (in quantità radiologicamente equivalenti a più di 10 000 TBq di iodio131).
+vita media (in quantità radiologicamente
+equivalenti a più di 10 000 TBq di iodio131).
 
 6
 
@@ -3903,7 +3966,8 @@ Incidente con pericolo per i
 dintorni dell’impianto
 
 – Rilascio nei dintorni dell’impianto di sostanze
-radioattive (in quantità radiologicamente equivalenti a iodio 131 fra i 100 e i 1000 TBq).
+radioattive (in quantità radiologicamente
+equivalenti a iodio 131 fra i 100 e i 1000 TBq).
 – Grave danneggiamento del nocciolo e rilascio di
 una grande quantità di radioattività all’interno
 dell’impianto.
@@ -3916,7 +3980,8 @@ dell’impianto
 
 – Rilascio nei dintorni dell’impianto di sostanze
 radioattive in quantità superiore ai valori limite
-consentiti che comporta per le persone più esposte alle radiazioni una dose dell’ordine di
+consentiti che comporta per le persone più
+esposte alle radiazioni una dose dell’ordine di
 alcuni millisievert.
 – Danneggiamento parziale del nocciolo del
 reattore dovuto a cause meccaniche o a fusione.
@@ -3929,7 +3994,8 @@ Avaria seria
 
 – Rilascio nei dintorni dell’impianto di sostanze
 radioattive in quantità superiore ai valori limite
-consentiti che comporta per le persone più esposte alle radiazioni una dose dell’ordine di
+consentiti che comporta per le persone più
+esposte alle radiazioni una dose dell’ordine di
 alcuni decimi di millisievert.
 – Irradiazione del personale tale da rendere
 verosimili patologie acute da radiazioni. Grave
@@ -3938,7 +4004,8 @@ contaminazione nell’impianto.
 fallimento di sistemi di sicurezza, potrebbero
 portare ad incidenti; oppure una situazione in
 cui i sistemi di sicurezza non sarebbero in grado
-di evitare un incidente, nel caso in cui si verificassero certi eventi iniziatori.
+di evitare un incidente, nel caso in cui si
+verificassero certi eventi iniziatori.
 
 50
 
@@ -3958,14 +4025,16 @@ Avaria
 
 – Evento o riscontro caratterizzato da importanti
 disfunzioni dei sistemi di sicurezza ma con un
-sufficiente margine di sicurezza da ovviare anche ad ulteriori fallimenti. Eventi e riscontri del
-livello 1, ma che fanno intravedere in aggiunta
-significative lacune organizzative o relative alla
-cultura della sicurezza.
+sufficiente margine di sicurezza da ovviare
+anche ad ulteriori fallimenti. Eventi e riscontri
+del livello 1, ma che fanno intravedere in
+aggiunta significative lacune organizzative o
+relative alla cultura della sicurezza.
 – Evento con un’irradiazione del personale
 maggiore della dose limite annua. Diffusione
 significativa di radioattività all’interno
-dell’impianto non prevedibile in base alla progettazione.
+dell’impianto non prevedibile in base alla
+progettazione.
 
 1
 
@@ -3973,15 +4042,17 @@ Anomalia
 
 – Anomalia non prevista dalle condizioni di
 esercizio prescritte. Può essere riconducibile al
-mancato funzionamento di equipaggiamenti, a
-errori umani o a lacune procedurali. Evento o
-riscontro senza conseguenze dirette sulla sicurezza, ma caratterizzato da notevoli lacune
+mancato funzionamento di equipaggiamenti,
+a errori umani o a lacune procedurali. Evento o
+riscontro senza conseguenze dirette sulla
+sicurezza, ma caratterizzato da notevoli lacune
 organizzative o relative alla cultura della
 sicurezza .
 
 0
 
-Eventi e riscontri non significativi per la sicurezza
+Eventi e riscontri non
+significativi per la sicurezza
 
 – Eventi e riscontri che non comportano il superamento di valori limite e condizioni d’esercizio
 e che possono essere gestiti con le procedure
@@ -4077,17 +4148,16 @@ mensile2
 Entro 24 ore, fra le 08.00 e le 17.00.
 Nel rapporto trimestrale o annuo, se non è necessario un rapporto mensile.
 
-732.11
-
 O sull'energia nucleare
 
+732.11
 Allegato 7
 (art. 81)
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 14 marzo 19839 concernente la Commissione federale
+1. Ordinanza del 14 marzo 198310 concernente la Commissione federale
 per la sicurezza degli impianti nucleari
 Ingresso
 ...
@@ -4107,10 +4177,9 @@ Art. 9 cpv. 1
 ...
 Art. 11 cpv. 1
 ...
+10
 
-9
-
-RS 732.21. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+RS 732.21. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 53
 
@@ -4131,23 +4200,23 @@ Abrogato
 Art. 19
 ...
 
-2. Ordinanza del 19 ottobre 198810 concernente l’esame dell’impatto
+2. Ordinanza del 19 ottobre 198811 concernente l’esame dell’impatto
 sull’ambiente
 Allegato
 n. 21.1
 ...
 
-10
+11
 
 54
 
-RS 814.011. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+RS 814.011. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 O sull'energia nucleare
 
 732.11
 
-3. Ordinanza del 22 giugno 199411 sulla radioprotezione
+3. Ordinanza del 22 giugno 199412 sulla radioprotezione
 Art. 2 cpv. 3
 ...
 Art. 6 cpv. 1 lett. c
@@ -4171,7 +4240,7 @@ Art. 125 cpv. 3 lett. c e d
 Art. 127 cpv. 1 frase introduttiva, lett. b e d
 ...
 
-11
+12
 
 b.
 
@@ -4181,7 +4250,7 @@ d.
 
 ...
 
-RS 814.501. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+RS 814.501. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 55
 
@@ -4208,13 +4277,13 @@ Appendice 1
 Definizioni
 ...
 
-4. Ordinanza del 25 giugno 199712 sul controllo dei beni
+4. Ordinanza del 25 giugno 199713 sul controllo dei beni
 a duplice impiego
 Art. 11 cpv. 1 lett. b n. 2
 ...
 
-12
+13
 
 56
 
-RS 946.202.1. La modificazione qui appresso é state inserite nell'O menzionata.
+RS 946.202.1. La modifica qui appresso é inserita nell’O menzionata.
