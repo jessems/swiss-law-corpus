@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/49287/rm"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/49292/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -3013,18 +3013,7 @@ III. Midada da relaschs
 Las leschas qua sutvart vegnan adattadas a la lescha introductiva tar il cudesch civil svizzer e midadas sco suonda:
 1.
 
-Lescha davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg public (lescha
-da responsabladad) dals 29 d'october 1944 140
-Art. 5bis
-marginala: 3. responsabladad da las persunas da notariat
-Ils notars patentads ed ils administraturs dals registers funsils en lur funcziun sco persunas da notariat èn
-responsabels envers il chantun per mintga donn chaschunà illegalmain u culpaivlamain.
-Art. 9bis
-marginala: 3. responsabladad en chaussas da notariat
-Il chantun è obligà da prestar indemnisaziuns a terzas persunas per donns che notars patentads u
-administraturs dals registers funsils han chaschunà illegalmain u culpaivlamain en connex cun
-documentaziuns.
-Ils circuls èn responsabels en la medema dimensiun en connex cun documentaziuns tras notars cirquitals.
+... 140
 
 2.
 
@@ -3054,22 +3043,22 @@ Art. 60 al. 3
 Per ils custs da las mesiras substitutivas han la vischnanca ed il chantun in dretg da pegn legal tenor ils
 artitgels 130 ss. LItCCS vers il proprietari da bains immobigliars.
 
-Lescha da perimeter dal chantun Grischun dals 28 da settember 1980 144
-
 5.
 
+Lescha da perimeter dal chantun Grischun dals 28 da settember 1980 144
 Art. 8 al. 1
 Per las contribuziuns exista in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS che ha la preferenza vers
 tut ils auters dretgs da pegn.
 Art. 9
 Cunter disposiziuns tenor l'artitgel 7 alinea 3 po vegnir recurrì tar la dretgira administrativa entaifer 20 dis.
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun dals 12 d'avrigl 1970 145
 
 6.
 
+Lescha davart l'assicuranza d'edifizis dal chantun Grischun dals 12 d'avrigl 1970 145
 Art. 23
 Per las premias exista vi da l'edifizi assicurà in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS che ha la
 preferenza vers tut ils auters dretgs da pegn.
+
 Lescha davart l'indemnisaziun da donns elementars betg assicurabels (LIDE) dals 23 da settember 1984 146
 
 7.
@@ -3150,8 +3139,8 @@ registrà da pèrs da la medema schlattaina, CUL 2006, FUC 4889; entrà en vigur
 8
 
 integraziun tenor l'art. 1 cifra 4 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi
-
 registrà da pèrs da la medema schlattaina, CUL 2006, FUC 4890; entrà en vigur il 1. d'avrigl 2007
+
 9
 
 integraziun tenor l'art. 1 cifra 4 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi
@@ -3450,9 +3439,9 @@ CS 211.112.2
 75
 
 integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004, 1027; PCG 2004/2005, 606; il termin da
-
 referendum è scadì ils 26 da schaner 2005 senza ch'el saja vegnì duvrà; mess en vigur retroactivamain cun CR dal
 1. da favrer 2005 per il 1. da schaner 2005
+
 76
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 9
@@ -3643,8 +3632,8 @@ versiun tenor l'art. 184 al. 5 da la lescha da taglia, DG 720.000
 119
 
 versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december
-2004, DG 801.100; entrada en vigur il 1. da november 2005
 
+2004, DG 801.100; entrada en vigur il 1. da november 2005
 120
 
 DG 801.100
@@ -3731,7 +3720,8 @@ vDG 222; midadas (CUL) tenor il register da materias dal DG
 
 140
 
-DG 170.050
+abolì tenor l'art. 17 cifra 1 da la lescha davart la responsabladad dal stadi, DG 170.050; entrà en vigur il 1. da matg
+2007
 
 141
 
