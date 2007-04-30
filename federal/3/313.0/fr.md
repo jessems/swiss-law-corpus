@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)"
 short: "DPA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le droit pénal administratif
 313.0
 
 (DPA)
-du 22 mars 1974 (Etat le 5 septembre 2006)
+du 22 mars 1974 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64bis, 106 et 114 de la constitution1,2
@@ -200,8 +200,8 @@ due pendant la durée d’une procédure de réclamation, de recours ou
 6
 7
 
-RS 311.0. Actuellement "l'art. 49".
-RS 311.0. Actuellement "l'art. 42".
+RS 311.0. Actuellement "l’art. 49".
+RS 311.0. Actuellement "l’art. 42".
 
 3
 
@@ -511,7 +511,7 @@ Nouvelle expression selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le
 pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71). Il a été tenu compte de cette
 modification dans tout le présent texte.
 RS 311.0. Actuellement "les art. 340 à 344a".
-Actuellement "l'art. 345".
+Actuellement "l’art. 345".
 Nouvelle expression selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal
 pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
 Nouvelle teneur selon l’art. 44 ch. 2 du droit pénal des mineurs du 20 juin 2003,
@@ -1500,10 +1500,10 @@ simplifiée
 
 1 Lorsque l’infraction est manifeste et que l’amende ne dépasse pas
 
-500 francs et si l’inculpé renonce expressément à tout recours, après
+2000 francs et si l’inculpé renonce expressément à tout recours, après
 avoir pris connaissance du montant de l’amende et de l’assujettissement à la prestation ou à la restitution, le mandat de répression peut
 être décerné sans qu’un procès-verbal final ait été préalablement
-dressé.
+dressé.37
 2 Le mandat de répression signé par l’inculpé et par le fonctionnaire
 
 enquêteur en procédure simplifiée est assimilé à un jugement passé en
@@ -1527,6 +1527,18 @@ des personnes autres que l’inculpé.
 3 L’art. 64 est applicable par analogie. L’ordonnance de confiscation
 
 est notifiée aux personnes qui sont directement concernées.
+
+37
+
+Nouvelle teneur selon le ch. 3 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
+
+23
+
+313.0
+
+Droit pénal administratif
+
 Art. 67
 C. Opposition
 I. Dépôt
@@ -1534,12 +1546,6 @@ I. Dépôt
 1 Quiconque est touché par un mandat de répression ou une ordon-
 
 nance de confiscation peut faire opposition dans les trente jours suivant la notification.
-23
-
-313.0
-
-Droit pénal administratif
-
 2 Si aucune opposition n’est formée dans le délai légal, le mandat de
 
 répression ou l’ordonnance de confiscation est assimilé à un jugement
@@ -1582,6 +1588,8 @@ Art. 70
 IV. Prononcé
 pénal
 
+24
+
 1 Après
 
 son nouvel examen, l’administration suspend l’enquête ou
@@ -1592,16 +1600,13 @@ l’art. 63, al. 2, le montant de la prestation ou de la restitution a été
 augmenté. Dans ce cas, il n’est pas tenu compte d’un retrait de
 l’opposition.
 
-2 Le prononcé doit être motivé; au surplus, les dispositions de l’art. 64
-
-sur le contenu et la notification du mandat de répression sont applicables par analogie.
-
-24
-
 Droit pénal administratif
 
 313.0
 
+2 Le prononcé doit être motivé; au surplus, les dispositions de l’art. 64
+
+sur le contenu et la notification du mandat de répression sont applicables par analogie.
 Art. 71
 V. Opposition
 traitée comme
@@ -1660,6 +1665,12 @@ Confédération et l’administration.
 2 Celui qui est touché par la confiscation a les mêmes droits que l’in-
 
 culpé et peut user des mêmes voies de droit.
+25
+
+313.0
+
+Droit pénal administratif
+
 Art. 75
 III. Préparation
 des débats
@@ -1667,12 +1678,6 @@ des débats
 1 Le tribunal informe les parties du dépôt du dossier. Il examine si le
 
 jugement par le tribunal a été demandé en temps utile.
-25
-
-313.0
-
-Droit pénal administratif
-
 2 Le tribunal peut, d’office ou à la requête d’une partie, compléter ou
 
 faire compléter le dossier avant les débats.
@@ -1722,7 +1727,6 @@ sujettissement à une prestation ou à une restitution; s’il s’agit d’une
 décision de l’administration et que le tribunal considère qu’elle est
 fondée sur une violation manifeste de la loi ou sur un abus du pouvoir
 d’appréciation, il renvoie les débats et retourne le dossier à l’administration pour nouvelle décision. L’art. 63, al. 3, est applicable par analogie.
-
 26
 
 313.0
@@ -1794,12 +1798,12 @@ conformément à l’art. 73 de la présente loi.
 
 née peuvent aussi recourir de façon indépendante. Ils disposent d’un
 délai de 20 jours à compter de la communication de l’exposé des
-motifs pour notifier par écrit leur recours à l’autorité cantonale compétente et en la forme prescrite par le droit cantonal.37
+motifs pour notifier par écrit leur recours à l’autorité cantonale compétente et en la forme prescrite par le droit cantonal.38
 3 Si, selon le droit cantonal, la décision n’est pas d’office motivée par
 
 écrit lors de sa communication, ni ultérieurement, le procureur général
 de la Confédération et l’administration concernée peuvent, dans les dix
-jours à compter de la communication, requérir de l’autorité de juge37
+jours à compter de la communication, requérir de l’autorité de juge38
 
 Nouvelle teneur selon le ch. II de la LF du 22 déc. 1999, en vigueur depuis le
 1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
@@ -1810,7 +1814,7 @@ Nouvelle teneur selon le ch. II de la LF du 22 déc. 1999, en vigueur depuis le
 
 Droit pénal administratif
 
-ment une expédition de la décision motivée, s’ils envisagent de recourir.38
+ment une expédition de la décision motivée, s’ils envisagent de recourir.39
 Art. 81
 B. Procédure
 devant la cour
@@ -1826,7 +1830,7 @@ complémentaires
 
 Sauf disposition contraire des art. 73 à 81, les dispositions du droit
 cantonal sont applicables à la procédure devant les tribunaux cantonaux et les dispositions correspondantes de la loi fédérale du 15 juin
-1934 sur la procédure pénale39 à la procédure devant la cour des affaires pénales.
+1934 sur la procédure pénale40 à la procédure devant la cour des affaires pénales.
 Art. 83
 
 D. Pourvoi en
@@ -1834,12 +1838,12 @@ nullité au
 Tribunal fédéral
 
 1 Conformément aux art. 269 à 278bis de la loi fédérale du 15 juin 1934
-sur la procédure pénale40, le pourvoi en nullité à la Cour de cassation
+sur la procédure pénale41, le pourvoi en nullité à la Cour de cassation
 du Tribunal fédéral est recevable contre les jugements des tribunaux
 cantonaux qui ne peuvent pas donner lieu à un recours de droit cantonal pour violation du droit fédéral et contre les ordonnances de nonlieu rendues en dernière instance cantonale; le procureur général de la
 Confédération et l’administration concernée peuvent aussi se pourvoir
-en nullité de façon indépendante.41
-2 ...42
+en nullité de façon indépendante.42
+2 ...43
 
 Chapitre quatrième: Révision
 Art. 84
@@ -1853,11 +1857,11 @@ noncé pénal ou une ordonnance de non-lieu passée en force peut, sur
 demande ou d’office, être l’objet d’une révision:
 a.
 
-38
 39
 40
 41
 42
+43
 
 28
 
@@ -1904,7 +1908,7 @@ la procédure
 1 La révision peut être demandée par le condamné et, s’il est décédé,
 
 par son conjoint, son partenaire enregistré, ses parents en ligne directe
-et ses frères et sœurs.43
+et ses frères et sœurs.44
 2 La demande en revision doit être déposée par écrit, avec indication
 
 des motifs et preuves à l’appui, auprès de l’administration qui a rendu
@@ -1932,7 +1936,7 @@ antérieure
 
 Art. 87
 
-43
+44
 
 antérieure et ordonne un non-lieu, ou rend un prononcé pénal ou un
 
@@ -1981,14 +1985,14 @@ B. Jugements des 1 Sont applicables, pour la réouverture de la procédure devan
 
 bunaux cantonaux, les dispositions du droit cantonal et, pour la revision d’un jugement exécutoire rendu par la cour des affaires pénales,
 les art. 229 à 238 de la loi fédérale du 15 juin 1934 sur la procédure
-pénale44.
+pénale45.
 
 2 Lorsque l’accusateur public peut, en vertu du droit cantonal, demander la réouverture de la procédure, le procureur général de la Confédération a le même pouvoir.
 3 Celui qui est touché par la confiscation peut, comme le condamné,
 
 demander la réouverture de la procédure.
 
-44
+45
 
 30
 
@@ -2058,9 +2062,9 @@ Droit pénal administratif
 
 2 Si l’administration rejette la prétention d’un tiers fondée sur l’art. 59,
 
-ch. 1, al. 2, du code pénal45 au produit de la réalisation d’un objet ou
+ch. 1, al. 2, du code pénal46 au produit de la réalisation d’un objet ou
 d’une valeur confisqués, elle rend une décision en application de la loi
-fédérale du 20 décembre 1968 sur la procédure administrative46.47
+fédérale du 20 décembre 1968 sur la procédure administrative47.48
 
 Chapitre sixième:
 Frais, indemnité et recours contre un tiers
@@ -2108,13 +2112,13 @@ al. 1); les dispositions de procédure de l’art. 28, al. 2 à 5, sont applicab
 
 délai légal, la décision sur les frais est assimilée à un jugement.
 
-45
 46
 47
+48
 
 32
 
-RS 311.0. Actuellement "l'art. 70 al. 2".
+RS 311.0. Actuellement "l’art. 70 al. 2".
 RS 172.021
 Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
 fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
@@ -2146,7 +2150,7 @@ les traitements et indemnités journalières des fonctionnaires, ainsi que
 les émoluments et les droits de timbre.
 1bis Lorsque des frais extraordinaires sont occasionnés par la jonction
 des procédures ordonnée en vertu de l’art. 20, al. 3, la Confédération
-peut, sur requête des cantons, les rembourser en tout ou en partie.48
+peut, sur requête des cantons, les rembourser en tout ou en partie.49
 2 La cour des plaintes du Tribunal pénal fédéral statue sur les diffé-
 
 rends entre la Confédération et le canton relatifs au remboursement des
@@ -2179,7 +2183,7 @@ Art. 100
 le délai d’une année après la notification du non-lieu ou après l’entrée
 en force de la décision.
 
-48
+49
 
 Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000
 (RO 2000 2141 2142; FF 1998 1253).
@@ -2266,7 +2270,7 @@ duites dans l’annexe, qui fait partie intégrante de la présente loi.
 
 2 Le Conseil fédéral est chargé d’adapter le règlement d’exécution du
 
-27 novembre 1934 concernant un impôt fédéral sur les boissons49 à la
+27 novembre 1934 concernant un impôt fédéral sur les boissons50 à la
 présente loi.
 Art. 105
 B. Nouvelle
@@ -2283,12 +2287,12 @@ transitoires
 
 Art. 106
 
-49
 50
+51
 
 le prononcé de l’administration aura été rendu, avant l’entrée en
 vigueur des dispositions nouvelles, en application des art. 293 ou 324
-de la loi fédérale du 15 juin 1934 sur la procédure pénale50.
+de la loi fédérale du 15 juin 1934 sur la procédure pénale51.
 
 RS 641.411.1
 RS 312.0
@@ -2312,9 +2316,9 @@ vigueur
 1 Le Conseil fédéral arrête les dispositions d’exécution nécessaires.
 2 Il fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1er janvier 197551
+Date de l’entrée en vigueur: 1er janvier 197552
 
-51
+52
 
 36
 
@@ -2327,7 +2331,7 @@ Droit pénal administratif
 Annexe
 
 Modification d’actes législatifs
-1. Code pénal suisse52
+1. Code pénal suisse53
 Art. 58 et 58bis
 ...
 Art. 59, al. 2
@@ -2335,21 +2339,21 @@ Art. 59, al. 2
 Art. 60, al. 1
 ...
 
-2. Procédure pénale fédérale du 15 juin 193453
+2. Procédure pénale fédérale du 15 juin 193454
 Art. 1, al. 2
 ...
 Art. 10, ch. 2
 ...
 Art. 15
 ...
-Art. 16, al. 1 et 254
+Art. 16, al. 1 et 255
 ...
 Art. 52, al. 2
 ...
 
-52
 53
 54
+55
 
 RS 311.0 Ces dispositions ont actuellement une nouvelle teneur.
 RS 312.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2361,32 +2365,32 @@ Cet article a actuellement une nouvelle teneur.
 
 Droit pénal administratif
 
-Art. 66 et 7355
+Art. 66 et 7356
 ...
 Art. 279 à 326 et 339
 Abrogés
 
-3. Loi du 25 juin 1930 sur l’émission des lettres de gage56
-Art. 45 à 4757
+3. Loi du 25 juin 1930 sur l’émission des lettres de gage57
+Art. 45 à 4758
 ...
 Art. 48 et 49
 Abrogés
 
-4. Loi du 28 septembre 1962 sur le cinéma58
+4. Loi du 28 septembre 1962 sur le cinéma59
 Art. 21, 22, 22a, 23
 ...
 
-5. Régale des poudres du 30 avril 184959
+5. Régale des poudres du 30 avril 184960
 Art. 1, al. 2
 ...
 Art. 6
 
-55
 56
 57
 58
-
 59
+
+60
 
 38
 
@@ -2403,10 +2407,10 @@ Droit pénal administratif
 313.0
 
 6. Loi fédérale du 30 avril 1849 explicative de la loi sur le droit régalien
-de la poudre à canon60
+de la poudre à canon61
 Abrogée
 
-7. Loi du 1er octobre 1925 sur les douanes61
+7. Loi du 1er octobre 1925 sur les douanes62
 Art. 7, al. 2
 ...
 Art. 9, al. 4
@@ -2425,20 +2429,22 @@ Art. 74, ch. 8 et 14 à 16
 ...
 Art. 75, al. 3
 ...
-Art. 76
-...
-60
+
 61
+62
 
 [RS 5 696]
-RS 631.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2,
+1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41,
+2004 4763 annexe ch. II 1, 2006 2197annexe ch. 50. RO 2007 1411 art. 131 al. 1].
 
 39
 
 313.0
 
-Droit pénal administratif
-
+Art. 76
+...
 Art. 77, al. 1. 2 et 4
 ...
 Art. 79, al. 1
@@ -2464,14 +2470,15 @@ Art. 85 et 86
 a. Droit applicable; autorité compétente
 Art. 87
 ...
-b. Perquisition dans les locaux des chemins de fer et de la poste
-
 40
+
+Droit pénal administratif
 
 Droit pénal administratif
 
 313.0
 
+b. Perquisition dans les locaux des chemins de fer et de la poste
 Art. 88
 ...
 Art. 89, al. 1 et 2
@@ -2497,7 +2504,6 @@ Art. 117, al. 2 et 3
 Abrogés
 Art. 118
 ...
-
 41
 
 313.0
@@ -2513,7 +2519,7 @@ Art. 123, al. 3
 Art. 138, al. 2
 ...
 
-8. Loi du 27 juin 1973 sur les droits de timbre62
+8. Loi du 27 juin 1973 sur les droits de timbre63
 I. Soustraction d’impôt
 Art. 45, al. 1
 ...
@@ -2527,7 +2533,7 @@ B. Relation avec la loi sur le droit pénal administratif
 Art. 50, al. 1
 ...
 
-62
+63
 
 42
 
@@ -2537,7 +2543,7 @@ Droit pénal administratif
 
 313.0
 
-9. Loi du 21 mars 1969 sur l’imposition du tabac63
+9. Loi du 21 mars 1969 sur l’imposition du tabac64
 Art. 35
 ...
 Art. 36, al. 1, let. c, et dernière ligne
@@ -2555,14 +2561,14 @@ Art. 42, note marginale
 Art. 43
 ...
 
-10. Loi du 13 octobre 1965 sur l’impôt anticipé64
+10. Loi du 13 octobre 1965 sur l’impôt anticipé65
 Art. 61
 ...
 Art. 62, al. 1, let. d, et dernière ligne
 ...
 
-63
 64
+65
 
 RS 641.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 642.21. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2578,11 +2584,11 @@ Abrogés
 Art. 67, note marginale, et al. 1
 ...
 
-11. Loi du 21 juin 1932 sur l’alcool65
-Art. 47, al. 266
+11. Loi du 21 juin 1932 sur l’alcool66
+Art. 47, al. 267
 Abrogé
 Chapitre VIII. Dispositions pénales
-Art. 52 à 6367
+Art. 52 à 6368
 ...
 Art. 64
 Abrogé
@@ -2595,9 +2601,9 @@ Abrogé
 Art. 68
 Abrogé
 
-65
 66
 67
+68
 
 44
 
@@ -2609,34 +2615,34 @@ Droit pénal administratif
 
 313.0
 
-12. Loi du 24 juin 1902 sur les installations électriques68
+12. Loi du 24 juin 1902 sur les installations électriques69
 Art. 55 à 57
 ...
 Art. 60
 Abrogé
 
-13. Loi du 20 décembre 1957 sur les chemins de fer69
+13. Loi du 20 décembre 1957 sur les chemins de fer70
 Art. 88, al. 5
 ...
 
 14. Loi du 4 octobre 1963 sur les installations de transport par
-conduites70
+conduites71
 Art. 45, ch. 4
 Abrogé
 Art. 45a, 46, 46a
 ...
 
-15. Loi du 21 décembre 1948 sur la navigation aérienne71
+15. Loi du 21 décembre 1948 sur la navigation aérienne72
 Art. 91bis
 ...
 Art. 94
 Abrogé
 Art. 95
 ...
-68
 69
 70
 71
+72
 
 RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 742.101. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2655,13 +2661,13 @@ Art. 98, al. 2 et 3
 Art. 99, al. 2 à 5
 ...
 
-16. Loi du 7 octobre 1959 sur le registre des aéronefs72
+16. Loi du 7 octobre 1959 sur le registre des aéronefs73
 Art. 64
 Abrogé
 Art. 65
 ...
 
-17. Loi du 2 octobre 1924 sur le service des postes73
+17. Loi du 2 octobre 1924 sur le service des postes74
 Art. 56, titre marginal et al. 2
 Abrogés
 Art. 57, titre marginal, al. 1, dernière ligne
@@ -2671,8 +2677,8 @@ Abrogé
 Art. 58 à 66
 ...
 
-72
 73
+74
 
 46
 
@@ -2686,7 +2692,7 @@ Droit pénal administratif
 313.0
 
 18. Loi du 14 octobre 1922 réglant la correspondance télégraphique et
-téléphonique74
+téléphonique75
 Art. 38
 Abrogé
 Art. 39, titre marginal, fin de l’al. 1
@@ -2696,7 +2702,7 @@ Abrogé
 Art. 40 à 43, 43a, 44, 45
 ...
 
-19. Loi du 20 mars 1959 sur le blé75
+19. Loi du 20 mars 1959 sur le blé76
 Art. 46 à 50
 ...
 Art. 51 et 52
@@ -2704,14 +2710,14 @@ Abrogés
 Art. 54, 55, 57
 ...
 
-20. Loi du 20 juin 1933 sur les métaux précieux76
+20. Loi du 20 juin 1933 sur les métaux précieux77
 Art. 55 et 56
 ...
 
-74
 75
-
 76
+
+77
 
 [RS 7 872; RO 1970 706 ch. II 2, 1979 1170 ch. V, 1992 601 art. 75 ch. 1 let. a et 2.
 RO 1992 581 art. 62 ch. 1]
@@ -2728,35 +2734,35 @@ mentionnées ci-dessous sont inséréres dans ladite loi.
 
 Droit pénal administratif
 
-21. Loi du 1er juillet 1966 sur les fonds de placement77
+21. Loi du 1er juillet 1966 sur les fonds de placement78
 Art. 51
 Abrogé
 Art. 52
 ...
 
-22. Loi du 8 novembre 1934 sur les banques78
+22. Loi du 8 novembre 1934 sur les banques79
 Art. 50, 50bis, 51, 51bis
 ...
 
 23. Loi fédérale du 25 juin 1885 concernant la surveillance des
-entreprises privées en matière d’assurance79
+entreprises privées en matière d’assurance80
 Art. 10
 ...
 
-24. Loi du 4 février 1919 sur les cautionnements80
+24. Loi du 4 février 1919 sur les cautionnements81
 Art. 19
 ...
 
 25. Loi du 25 juin 1930 sur la garantie des obligations assumées par les
-sociétés suisses d’assurances sur la vie81
+sociétés suisses d’assurances sur la vie82
 Art. 31
 ...
 
-77
 78
 79
 80
 81
+82
 
 48
 
@@ -2773,17 +2779,17 @@ Droit pénal administratif
 313.0
 
 26. Arrêté de l’Assemblée fédérale du 14 juin 1954 concernant
-l’exécution périodique de recensements des entreprises82
+l’exécution périodique de recensements des entreprises83
 Art. 2
 ...
 
 27. Arrêté de l’Assemblée fédérale du 12 avril 1933 instituant une
-statistique fédérale du tourisme83
+statistique fédérale du tourisme84
 Art. 4
 ...
 
 28. Arrêté du Conseil fédéral du 29 juillet 1941 instituant un impôt sur
-le chiffre d’affaires84
+le chiffre d’affaires85
 Chapitre septième: Dispositions pénales
 Art. 36 à 41
 ...
@@ -2793,15 +2799,15 @@ Art. 52 et 53
 ...
 
 29. Arrêté de l’Assemblée fédérale du 29 septembre 1953 concernant le
-lait, les produits laitiers et les graisses comestibles85
+lait, les produits laitiers et les graisses comestibles86
 Art. 17, al. 3, dernière phrase
 ...
 
-82
 83
 84
-
 85
+
+86
 
 [RO 1954 666. RO 1993 2080 annexe ch. 5]
 [RS 4 296. RO 1993 2080 annexe ch. 6].
@@ -2822,7 +2828,7 @@ Art. 36 à 38, 41, 42
 ...
 
 30. Arrêté fédéral du 25 juin 1971 sur les mesures complémentaires
-d’ordre économique et financier applicables à l’économie laitière86
+d’ordre économique et financier applicables à l’économie laitière87
 Art. 17,.al. 1 à 3
 ...
 Art. 17, al. 4
@@ -2830,7 +2836,7 @@ Abrogé
 Art. 21, al. 2
 ...
 
-86
+87
 
 50
 
