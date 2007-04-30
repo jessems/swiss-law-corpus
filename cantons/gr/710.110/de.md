@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung zum Finanzhaushaltsgesetz"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/43539/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/43551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -13,24 +13,30 @@ format: "pdf"
 Gestützt auf Artikel 44 des Gesetzes über den Finanzhaushalt 1
 von der Regierung erlassen am 14. Dezember 2004
 I.
-Art.
 
 Grundsätze
+
+Art.
+
 1
 
 Geltungsbereich
 
 1 Diese Verordnung regelt die Führung des kantonalen Finanzhaushaltes.
+2
+
 2 Sie gilt für die kantonale Verwaltung sowie für deren unselbständige Anstalten und die Gerichte. Für die Gemeinden
 
 und die selbständigen öffentlich-rechtlichen Anstalten gelten die Grundsätze sowie die Bestimmungen über den Aufbau
-und die Führung des Rechnungswesens subsidiär und sinngemäss.
-3 Für die GRiforma-Pilotdienststellen gehen abweichende Bestimmungen gestützt auf Artikel 35 des
+und die Führung des Rechnungswesens subsidiär und sinngemäss, soweit sie nicht die wirkungsorientierte
+Verwaltungsführung betreffen.
+3
 
-Finanzhaushaltsgesetzes 2 vor.
+3 ...
+
 Art.
 
-2 3
+2 4
 
 Gesetzmässigkeit
 
@@ -43,9 +49,11 @@ Art.
 
 Ordnungsmässigkeit und Vollständigkeit
 
-1 Das Finanz- und Rechnungswesen muss den allgemein gültigen Grundsätzen der Ordnungsmässigkeit und
+5 Das Finanz- und Rechnungswesen entspricht den allgemein gültigen Grundsätzen der Ordnungsmässigkeit und
+Vollständigkeit. Ergänzend zu beachten sind die betriebswirtschaftlichen Grundsätze zur wirkungsorientierten Steuerung
+der Leistungen und Finanzen.
+1
 
-Vollständigkeit entsprechen.
 2 Sämtliche Finanzvorfälle und Buchungstatbestände sind in der Verwaltungsrechnung und Bestandesrechnung zu
 
 erfassen.
@@ -58,9 +66,11 @@ Verursacherfinanzierung und Vorteilsabgeltung
 Bei besonderen Aufwendungen und Leistungen für Dritte ist sicherzustellen, dass die rechtlichen Voraussetzungen für
 eine Abgeltung durch die Verursacher oder Nutzniesser gegeben sind.
 II.
-Art.
 
 Aufbau und Führung des Rechnungswesens
+
+Art.
+
 5
 
 Rechnungsmodell; Gliederung der Verwaltungsrechnung
@@ -68,9 +78,11 @@ Rechnungsmodell; Gliederung der Verwaltungsrechnung
 1 Die Rechnungsführung orientiert sich nach dem von der Konferenz der Kantonalen Finanzdirektoren empfohlenen
 
 Harmonisierten Rechnungsmodell für öffentliche Haushalte (HRM).
-2 Die Verwaltungsrechnung wird grundsätzlich nach Institutionen (Departementen und Dienststellen) und nach Arten
+2
 
-(Sachgruppen) gegliedert. Sie wird ergänzt durch eine funktionale Gliederung nach Aufgabenbereichen.
+6 Die Verwaltungsrechnung wird grundsätzlich nach Institutionen (Departementen und Dienststellen) und nach
+
+Produktgruppen gegliedert. Sie wird ergänzt durch eine Gliederung nach Arten (Sachgruppen).
 Art.
 
 6
@@ -101,6 +113,7 @@ unabhängig vom Betrag in der Investitionsrechnung zu erfassen.
 3 Bauliche Unterhaltsarbeiten ohne Zweckänderung und Wertsteigerung an kantonseigenen Hochbauten werden bis
 
 3 Millionen Franken pro Einheit der Laufenden Rechnung belastet.
+
 Art.
 
 9
@@ -144,13 +157,13 @@ Finanzvermögen und Fremdmittel
 Mitteln, den Vorräten und den Guthaben.
 2
 
-4 Das Departement für Finanzen und Gemeinden entscheidet über Geldmarktgeschäfte unbeschränkt. Es entscheidet
+7 Das Departement für Finanzen und Gemeinden entscheidet über Geldmarktgeschäfte unbeschränkt. Es entscheidet
 
 im Rahmen der Tresoreriebewirtschaftung über die Kapitalmarktanlagen und die Veräusserung von Finanzanlagen
 sowie die Neuaufnahme von langfristigem Fremdkapital von jeweils bis 10 Millionen Franken.
 3
 
-5 Das Departement für Finanzen und Gemeinden hat für eine sichere und möglichst ertragsreiche Verwaltung des
+8 Das Departement für Finanzen und Gemeinden hat für eine sichere und möglichst ertragsreiche Verwaltung des
 
 Finanzvermögens sowie für die Beschaffung der notwendigen Finanzmittel zu sorgen.
 Art.
@@ -228,7 +241,7 @@ b)
 
 c)
 
-6 100 Prozent auf Investitionsbeiträgen;
+9 100 Prozent auf Investitionsbeiträgen;
 
 d)
 
@@ -239,12 +252,10 @@ e)
 10 - 50 Prozent auf den übrigen aktivierten Aufwändungen.
 
 2 Fällt der Restbuchwert einer Position unter 200 000 Franken pro Einheit, wird sie vollständig abgeschrieben.
-3 Der übernommene Anteil am Deckungsfehlbetrag der Kantonalen Pensionskasse Graubünden ist planmässig mit 4,5
+3
 
-Prozent vom Restbuchwert, jedoch mindestens mit 10 Millionen Franken pro Jahr abzuschreiben. Eine Reduktion dieser
-Abschreibung ist nur in finanziellen Notlagen unter Einhaltung des Gesamtpfades aufgrund der ordentlichen
-Abschreibungen zulässig. Ausserordentliche Finanzerträge und Ertragsüberschüsse der Laufenden Rechnung sind auch
-für ausserordentliche Abschreibungen zu verwenden.
+... 10
+
 Art.
 
 16
@@ -273,10 +284,11 @@ Spezialfinanzierungen
 1 Spezialfinanzierungen werden hauptsächlich aus zweckgebundenen Einnahmen gespiesen. Sie können ergänzend
 
 durch gesetzlich vorgesehene allgemeine Staatsmittel geäufnet werden.
-7 Sofern eine Zinspflicht besteht, werden Verpflichtungen und Vorschüsse der Spezialfinanzierungen zu den vom
-Departement für Finanzen und Gemeinden festgelegten Zinssätzen verzinst.
 2
 
+11 Sofern eine Zinspflicht besteht, werden Verpflichtungen und Vorschüsse der Spezialfinanzierungen zu den vom
+
+Departement für Finanzen und Gemeinden festgelegten Zinssätzen verzinst.
 3 Die Regierung löst jene Spezialfinanzierungen auf, deren Verwendungszweck entfallen ist oder nicht mehr sachgerecht
 
 verfolgt werden kann.
@@ -295,10 +307,12 @@ Art.
 Interne Verrechnungen
 
 1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen für erbrachte Leistungen.
-2 Leistungen werden intern nur dann verrechnet, wenn sie für die Rechnungsstellung gegenüber Dritten und
+2
 
-Spezialfinanzierungen sowie für den Nachweis der wirtschaftlichen Aufgabenerfüllung oder der Gesamtauf-wendungen
-erforderlich sind.
+12 Leistungen werden in der Verwaltungsrechnung und/oder in der Kosten-/Leistungsrechnung insbesondere dann
+
+verrechnet, wenn sie für die Rechnungsstellung gegenüber Dritten und Spezialfinanzierungen sowie für den Nachweis
+der wirtschaftlichen Aufgabenerfüllung oder der Gesamtauf-wendungen erforderlich sind.
 Art.
 
 21
@@ -321,7 +335,7 @@ Die verbleibenden Ertragsanteile stellen frei verfügbare Mittel dar.
 
 III.
 
-Finanzplan, Budget, Kredite und Staatsrechnung
+13 Finanzplan, Integrierter Aufgaben- und Finanzplan, Budget, Kredite und Staatsrechnung
 
 Art.
 
@@ -353,6 +367,28 @@ Massnahmen.
 
 Art.
 
+22a 14
+
+Integrierter Aufgaben- und Finanzplan
+
+1 Der Integrierte Aufgaben- und Finanzplan (IAFP) stellt über die Verknüpfung der Aufgaben mit den Finanzen auf Ebene
+
+der Produktgruppen eine Gesamtplanung über die dem Budgetjahr folgenden vier Jahre dar.
+2 Der IAFP wird alle vier Jahre, in der Regel vor jeder Legislaturperiode, dem Grossen Rat im Rahmen einer Botschaft
+
+zur Kenntnis gebracht. Der Grosse Rat beschliesst die Produktgruppestruktur und die Wirkungen.
+3 In den dazwischen liegenden Jahren wird der Grosse Rat im Rahmen der Budgetbotschaft über die Entwicklung und
+
+die Veränderungen im IAFP informiert.
+4 Der IAFP ist nach dem organisatorischen Aufbau der Verwaltung gegliedert. Weitere Auswertungen, beispielsweise
+
+nach Politikbereichen, sind vorzusehen.
+5 Das Departement für Finanzen und Gemeinden koordiniert sachlich und zeitlich die Erarbeitung des IAFP und erlässt
+
+die dafür notwendigen Weisungen. Es ist ermächtigt, alle Anträge zu überprüfen und sie im Einvernehmen mit den
+Departementen und den kantonalen Gerichten zu berichtigen.
+Art.
+
 23
 
 Budget und Jahresprogramm
@@ -360,16 +396,17 @@ Budget und Jahresprogramm
 1 Die Regierung erlässt jährlich die Richtlinien und Zielsetzungen für die Erarbeitung des Budgets.
 2
 
-8 Das Departement für Finanzen und Gemeinden koordiniert zeitlich und sachlich die Einreichung des Budgetentwurfs
+15 Das Departement für Finanzen und Gemeinden koordiniert zeitlich und sachlich die Einreichung des Budgetentwurfs
 
 und erlässt die dafür nötigen Weisungen. Es ist ermächtigt, alle Anträge zu überprüfen und sie im Einvernehmen mit den
 Departementen und den kantonalen Gerichten zu berichtigen.
 3 Dem Budgetentwurf sind die für die Überprüfung der Ausgaben und Einnahmen notwendigen Berechnungen und
 
 Unterlagen beizufügen.
-4 Die Budgetbotschaft wird mit dem Jahresprogramm und mit folgenden Angaben ergänzt:
+4
 
-9 erläuternder Bericht mit den Beschlussanträgen der Regierung beziehungsweise des Kantons- und des
+16 Die Budgetbotschaft wird mit dem Jahresprogramm und insbesondere mit folgenden Angaben ergänzt:
+17 erläuternder Bericht mit den Beschlussanträgen der Regierung beziehungsweise des Kantons- und des
 
 a)
 
@@ -380,7 +417,7 @@ wesentliche Abweichungen gegenüber dem Finanzplan;
 
 c)
 
-Detailbegründungen für wesentliche Abweichungen gegenüber dem Budget des Vorjahres;
+18 Zusammenfassung der Entwicklung des IAFP und Kommentare zu wesentlichen Veränderungen;
 
 d)
 
@@ -401,23 +438,25 @@ Quantitative Kreditbindung
 
 1 Die Budgetkredite sind grundsätzlich einzuhalten. Kreditüberschreitungen sind nur in den Fällen nach Artikel 20 Absatz
 
-2 des Finanzhaushaltsgesetzes 10 zulässig.
+2 des Finanzhaushaltsgesetzes 19 zulässig.
 2 Grundsätzlich dürfen Verpflichtungen nur im Rahmen der Budgetkredite eingegangen werden. Darüber hinausgehende
 
 Verpflichtungen sind nur unter Vorbehalt der Kreditbewilligung durch die Geschäftsprüfungskom-mission des Grossen
 Rates zulässig. Davon ausgenommen sind Verpflichtungen im Rahmen von Verpflichtungskrediten sowie Ausgaben, für
 die nach Artikel 20 Absatz 2 des Finanzhaushaltsgesetzes kein Nachtragskredit nötig ist.
 Art.
+1
 
 25
 
 Zweckbindung der Kredite
 
-1 Die Budgetkredite dürfen nur für den im Kontotext bezeichneten Zweck verwendet werden.
-2 Ergänzende Angaben über den Verwendungszweck von Budgetkrediten sind grundsätzlich verbindlich. Sie entfalten
+20 Die Budgetkredite dürfen nur für den im Kontotext bezeichneten Zweck oder gemäss der beabsichtigten Wirkung
 
-jedoch keine kreditrechtliche Wirkung. Abweichungen über 20 000 Franken gegenüber den detaillierten Budgetanträgen
-und -begründungen sind dem vorgesetzten Departement zu melden.
+der Produktgruppe verwendet werden.
+
+2 ... 21
+
 Art.
 
 26
@@ -432,7 +471,7 @@ anzufordern. Die entsprechenden Ausgaben dürfen erst getätigt werden, wenn die
 ausgewiesen ist. Wenn möglich sind Nachtragskredite durch Minderausgaben zu kompensieren.
 3
 
-11 Das Departement für Finanzen und Gemeinden überprüft die Nachtragskreditgesuche der Departemente und leitet
+22 Das Departement für Finanzen und Gemeinden überprüft die Nachtragskreditgesuche der Departemente und leitet
 
 sie an die Regierung weiter.
 4 Die Finanzkontrolle legt der Geschäftsprüfungskommission des Grossen Rates Nachtragskreditanträge der Regierung
@@ -445,28 +484,28 @@ Art.
 
 Kreditüberschreitungen
 
-12 Werden nachtragskreditpflichtige Ausgaben ohne Kredit getätigt, sind diese dem Grossen Rat zusammen mit der
+23 Werden nachtragskreditpflichtige Ausgaben ohne Kredit getätigt, sind diese dem Grossen Rat zusammen mit der
 
 Staatsrechnung zur Entlastung zu unterbreiten.
-13 Über nachtragskreditbefreite Mehrausgaben ist der Grosse Rat im Rahmen der Rechnungslegung summarisch zu
-orientieren.
 2
 
-14 Mehrausgaben im Sinne von Artikel 20 Absatz 2 Litera d des Finanzhaushaltsgesetzes müssen durch kausal
-verknüpfte, das gleiche Objekt oder Vorhaben betreffende Mehreinnahmen oder Minderausgaben im gleichen
-Rechnungsjahr vollständig ausgeglichen werden. Sie sind dem Departement für Finanzen und Gemeinden vorgängig mit
-entsprechendem Formular mitzuteilen.
+24 Über nachtragskreditbefreite Mehrausgaben ist der Grosse Rat im Rahmen der Rechnungslegung summarisch zu
+
+orientieren.
 3
 
+25 Mehrausgaben im Sinne von Artikel 20 Absatz 2 Litera d des Finanzhaushaltsgesetzes sind im Geschäftsbericht zu
+
+kommentieren.
 4 Die Departemente beschliessen über Kreditüberschreitungen im Sinne von Artikel 20 Absatz 2 Litera e des
 
 Finanzhaushaltsgesetzes (Schadenabwehr). Die Regierung ist darüber umgehend zu orientieren.
 5 Für Ausgaben gemäss Artikel 20 Absatz 2 Litera f des Finanzhaushaltsgesetzes (Toleranzgrenze) gelten die
 
 allgemeinen Bestimmungen über Nachtragskredite und folgende Bewilligungskompetenzen und -verfahren:
-a)
+26 bis 3 000 Franken oder, wenn dies mehr ausmacht, bis 2 Prozent je Budgetkredit die Dienststellen
 
-15 bis 3 000 Franken oder, wenn dies mehr ausmacht, bis 2 Prozent je Budgetkredit die Dienststellen
+a)
 
 beziehungsweise das Kantons- und das Verwaltungsgericht ohne besonderes Verfahren. Bei Bedarf können die
 Departemente diese Kompetenz einschränken;
@@ -476,17 +515,18 @@ bis 20 000 Franken je Budgetkredit das zuständige Departement mit besonderem An
 
 c)
 
-16 bis 50 000 Franken je Budgetkredit die Regierung beziehungsweise das Kantons- und das Verwaltungsgericht
+27 bis 50 000 Franken je Budgetkredit die Regierung beziehungsweise das Kantons- und das Verwaltungsgericht
 
 mit besonderem Antragsformular.
-17 Mehrausgaben im Rahmen von Verpflichtungskrediten gemäss Artikel 20 Absatz 2 Litera g des
-Finanzhaushaltsgesetzes von über 1 Mio. Franken bedürfen der vorgängigen Zustimmung des Departementes für
-Finanzen und Gemeinden.
 6
 
+28 Mehrausgaben im Rahmen von Verpflichtungskrediten gemäss Artikel 20 Absatz 2 Litera g des
+
+Finanzhaushaltsgesetzes von über 1 Mio. Franken bedürfen der vorgängigen Zustimmung des Departementes für
+Finanzen und Gemeinden.
 Art.
 
-28 18
+28 29
 
 Kreditverwendung bei Stellenvakanzen und Dienstabwesenheiten
 
@@ -494,24 +534,32 @@ Bei Vakanzen und Dienstabwesenheiten auf Stellenplan-Stellen können die Diensts
 Lohneinsparungen Aushilfen anstellen.
 Art.
 
-29
+29 30
 
-Umlagerungen von Sachaufwandkrediten
+Umlagerungen von Krediten
 
-Im Sinne von Artikel 20 Absatz 2 Litera h des Finanzhaushaltsgesetzes 19 können Kreditumlagerungen innerhalb der
-Sachaufwandkonten (Kontengruppe 31) einer Dienststelle - ohne Nachweis einer besonderen Notwen-digkeit und
-Dringlichkeit - bis 20 000 Franken durch das Departement und über 20 000 Franken durch die Regierung bewilligt
-werden.
+Im Sinne von Artikel 20 Absatz 2 Litera i des Finanzhaushaltsgesetzes 31 können die Dienststellen Kreditumlagerungen
+zwischen ihren Globalbudgets vornehmen. Wesentliche Umlagerungen sind im Geschäftsbericht zu kommentieren.
+Einschränkungen bezüglich Personalkreditumlagerungen gemäss Artikel 28 gehen vor.
 Art.
 
-30
+29a 32
+
+Verwendung zusätzlicher Einnahmen
+
+Mehrerträge dürfen nur soweit verwendet werden, wie sie für die Erreichung der vorgegebenen Wirkungen und Ziele
+nötig sind.
+Art.
+
+30 33
 
 Umlagerungen von Strassenbaukrediten
 
-Im Sinne von Artikel 20 Absatz 2 Litera h des Finanzhaushaltsgesetzes 20 können Umlagerungen innerhalb der
+Im Sinne von Artikel 20 Absatz 2 Litera i des Finanzhaushaltsgesetzes 34 können Umlagerungen innerhalb der
 Investitionskredite für den Ausbau der National-, Kantons- und Verbindungsstrassen (Kontengruppen 501) – ohne
 Nachweis einer besonderen Notwendigkeit und Dringlichkeit – bis 100 000 Franken pro Fall durch das Tiefbauamt, bis
 400 000 Franken pro Fall durch das Departement und über 400 000 Franken durch die Regierung bewilligt werden.
+
 Art.
 
 31
@@ -535,7 +583,6 @@ Beschlussfassung zur Realisierung des Vorhabens nötig sind.
 2 Sie können für unvorhergesehene Ausgaben eine offen ausgewiesene Reserve von höchstens 10 Prozent der
 
 Kreditsumme beinhalten.
-
 3 Enthält ein Vorhaben sowohl finanzrechtlich neue als auch gebundene Ausgaben, sind diese zu ermitteln und
 
 auszuweisen.
@@ -555,16 +602,15 @@ Art.
 
 Davon ausgenommen sind insbesondere Ersatzanschaffungen im Rahmen der Finanzplanvorgaben sowie die
 Strassenprojekte.
-2
-
-21 Verpflichtungs- und Zusatzkredite sind dem Grossen Rat mit besonderer Botschaft zu beantragen, wenn sie dem
-
+35 Verpflichtungs- und Zusatzkredite sind dem Grossen Rat mit besonderer Botschaft zu beantragen, wenn sie dem
 fakultativen oder obligatorischen Finanzreferendum unterstehen. In den übrigen Fällen können sie ihm auch mit der
 Botschaft zum Budget oder zur Staatsrechnung beantragt werden, wobei die Regierung vorgängig dem Vorhaben
 zustimmen muss.
+2
+
 3
 
-22 In dringenden Fällen kann die Regierung Zusatzkredite, die nicht dem Finanzreferendum unterstehen, der
+36 In dringenden Fällen kann die Regierung Zusatzkredite, die nicht dem Finanzreferendum unterstehen, der
 
 Geschäftsprüfungskommis-sion des Grossen Rates zuhanden des Grossen Rates mit einfachem Regierungsbeschluss
 beantragen. Die Geschäftsprüfungskommission kann diese dem Grossen Rat in der nächsten Session zum Entscheid
@@ -590,15 +636,15 @@ Art.
 5. Zusatzkredite
 
 1 Für teuerungs- und gesetzlich bedingte Mehrausgaben ist kein Zusatzkredit notwendig.
-2
 
-23 Gesuche um Zusatzkredite werden von den Departementen der Regierung unterbreitet. Die Regierung leitet, unter
-
+37 Gesuche um Zusatzkredite werden von den Departementen der Regierung unterbreitet. Die Regierung leitet, unter
 Vorbehalt einer allfälligen Volksabstimmung, die beschlossenen Zusatzkreditbegehren zur Genehmigung an den
 Grossen Rat weiter.
+2
+
 3
 
-24 Zusatzkredite sind dem Grossen Rat mit besonderer Botschaft zu beantragen, sofern auch der entsprechende
+38 Zusatzkredite sind dem Grossen Rat mit besonderer Botschaft zu beantragen, sofern auch der entsprechende
 
 Verpflichtungskredit mit besonderer Botschaft eingeholt wurde.
 Art.
@@ -630,17 +676,16 @@ Staatsrechnung
 
 Inhaltlich orientiert er sich an den allgemein anerkannten Normen der Rechnungslegung der öffentlichen Haushalte.
 Aufzunehmen sind insbesondere folgende Angaben:
-
 a)
 
-25 ein erläuternder Bericht mit den Beschlussanträgen der Regierung beziehungsweise des Kantons- und des
+39 ein erläuternder Bericht mit den Beschlussanträgen der Regierung beziehungsweise des Kantons- und des
 
 Verwaltungsgerichts an den Grossen Rat;
 b)
 
-der Vergleich mit dem Budget und der Vorjahresrechnung sowie die Begründung wesentlicher Abweichungen zum
-Voranschlag;
+40 der Vergleich mit dem Budget und der Vorjahresrechnung sowie die Begründung wesentlicher Abweichungen
 
+zum Budget;
 c)
 
 die funktionale Gliederung der Ausgaben;
@@ -690,7 +735,7 @@ Grundsätze der Gebührenbemessung
 
 a)
 
-dem gesamten Aufwand;
+41 den gesamten Kosten;
 
 b)
 
@@ -704,7 +749,7 @@ verrechnet werden.
 Kostenentwicklung anzupassen.
 Art.
 
-39 26
+39 42
 
 Gebührenfreiheit
 
@@ -739,7 +784,7 @@ Art.
 Periodische Überprüfung
 
 Die Departemente überprüfen die Kantonsbeiträge periodisch aufgrund einer von der Regierung vorgegebenen
-Prioritätenordnung nach den Grundsätzen des Finanzhaushaltsgesetzes 27 .
+Prioritätenordnung nach den Grundsätzen des Finanzhaushaltsgesetzes 43 .
 Art.
 
 43
@@ -748,7 +793,6 @@ Offene Beitragsverpflichtungen
 
 Die Dienststellen melden der Finanzverwaltung jeweils nach Ablauf eines Kalenderjahres den Stand der zugesicherten,
 abgelösten und noch offenen Beiträge.
-
 Art.
 
 44
@@ -797,11 +841,11 @@ Art.
 1
 
 Zuständigkeiten
-Departement für Finanzen und Gemeinden 28
-
 47
 
-29 Das Departement für Finanzen und Gemeinden hat insbesondere:
+Departement für Finanzen und Gemeinden 44
+
+45 Das Departement für Finanzen und Gemeinden hat insbesondere:
 
 a)
 
@@ -823,20 +867,21 @@ Haftung des Kantons als Strasseneigentümer. Diese werden vom Bau-, Verkehrs- un
 3 Es setzt jährlich die Zinssätze für die Aktiv- und Passivkapitalien, die Verzugs- und Vergütungszinsen, die Mahn- und
 
 Inkassogebühren sowie die massgebenden Beträge für Rückerstattungen fest.
-Art. 48 30
+Art. 48 46
 
 Mitberichtsverfahren
 
 1 Neue Geschäfte mit namhaften Auswirkungen auf den allgemeinen Kantonshaushalt sind dem Departement für
 
 Finanzen und Gemeinden vor dem Beschluss für eine finanzwirtschaftliche oder finanzrechtliche Vorprüfung zuzustellen.
+
 Davon ausgenommen sind Geschäfte im Rahmen des ordentlichen Budgetvollzugs.
 2 Für das Mitberichtsverfahren sind dem Departement für Finanzen und Gemeinden in der Regel zwei Wochen, im
 
 Zusammenhang mit Botschaften vier Wochen einzuräumen.
 Art.
 
-48a 31
+48a 47
 
 Kantonale Gerichte
 
@@ -847,7 +892,7 @@ Kantonale Gerichte
 
 Art.
 
-49 32
+49 48
 
 Departemente, Standeskanzlei
 
@@ -855,14 +900,14 @@ Departemente, Standeskanzlei
 
 Departement für Finanzen und Gemeinden, der Finanzverwaltung und der Finanzkontrolle mitzuteilen.
 2 Die Standeskanzlei ist kreditmässig den Departementen gleichgestellt.
-
 3
 
-33 Die Aufsichtskommission über Rechtsanwälte und die Notariatskom-mission fallen kreditmässig in den
+49 Die Aufsichtskommission über Rechtsanwälte und die Notariatskom-mission fallen kreditmässig in den
 
 Zuständigkeitsbereich des Departementes für Justiz, Sicherheit und Gesundheit.
-3
-4 ...
+4
+
+...
 
 Art.
 
@@ -899,7 +944,7 @@ machen die finanziellen Ansprüche gegenüber Dritten geltend;
 
 g)
 
-führen soweit erforderlich und für die operative Führung zweckmässig eine Kosten- und Leistungsrechnung.
+50 führen eine zweckmässige Kosten- und Leistungsrechnung.
 
 VII.
 
@@ -909,8 +954,9 @@ Art.
 
 51
 
-Delegation von Ausgabenkompetenzen
+Delegation von Ausgabenkom
 
+petenzen
 1 Die Ausgabenkompetenz beinhaltet das Recht, bewilligte Budgetkedite zu verwenden. Sie steht der Regierung zu,
 
 soweit sie nicht delegiert ist.
@@ -968,7 +1014,6 @@ Verkauf von Sachgütern und Vermietungen
 
 Verwaltungsvermögens und die Vermietung von Liegenschaften richten sich sinngemäss nach Artikel 51 Absätze 3 und
 4 (Delegation von Ausgabenkompetenzen).
-
 2 Der Verkauf oder die Vermietung hat zu marktüblichen Konditionen zu erfolgen.
 
 Art.
@@ -979,7 +1024,7 @@ Einnahmenverzichte
 
 1 Der Verzicht auf Einnahmen gilt grundsätzlich als Ausgabe im Sinne von Artikel 9 Absatz 1 des
 
-Finanzhaushaltsgesetzes 34 .
+Finanzhaushaltsgesetzes 51 .
 2 Auf die Einforderung von Guthaben darf nur ganz oder teilweise ver-zichtet werden, wenn:
 
 a)
@@ -1015,7 +1060,7 @@ bis 5 000 Franken die mit dem Inkasso betraute Dienststelle;
 
 b)
 
-35 in den übrigen Fällen das Departement für Finanzen und Gemeinden.
+52 in den übrigen Fällen das Departement für Finanzen und Gemeinden.
 
 Art.
 1
@@ -1024,7 +1069,7 @@ Art.
 
 Ausgabenberechtigte Personen
 
-36 Die Departemente können in erster Linie die jeweiligen Dienststellenleitenden und Stellvertretungen für ihren
+53 Die Departemente können in erster Linie die jeweiligen Dienststellenleitenden und Stellvertretungen für ihren
 
 Fachbereich als ausgabenberechtigt bezeichnen. In grösseren Dienststellen kann diese Kompetenz mit Zustimmung des
 Departementes für Finanzen und Gemeinden auch anderen Mitarbeitenden gewährt werden.
@@ -1042,6 +1087,7 @@ ausgabenberechtigt.
 5 Der Name und die Funktion der ausgabenberechtigten Personen sind der Finanzkontrolle unter Beilage der
 
 Unterschriftenmuster bekannt zu geben.
+
 VIII.
 
 Buchungs- und Zahlungsverkehr
@@ -1070,7 +1116,6 @@ Art.
 Vorschuss- und Teilzahlungen
 
 1 Vorschusszahlungen sind grundsätzlich nicht gestattet.
-
 2 Teilzahlungen können soweit geleistet werden, wie die Leistungen erbracht und nachgewiesen sind. Sie dürfen die
 
 voraussichtlichen Gesamtaufwendungen des Kantons nicht übersteigen.
@@ -1093,7 +1138,16 @@ Art.
 Aufhebung von Erlassen
 
 Mit In-Kraft-Treten dieser Verordnung werden die Ausführungsbestim-mungen zum Finanzhaushaltsgesetz vom 8.
-Dezember 1998 37 aufgehoben.
+Dezember 1998 54 aufgehoben.
+Art.
+
+60a 55
+
+Übergangs-bestimmungen
+
+Die wirkungsorientierte Verwaltungsführung wird in Etappen eingeführt. Bis zur Umstellung bleibt für die betroffenen
+Dienststellen die Verordnung zum Finanzhaushaltsgesetz vom 14. Dezember 2004 in Kraft. Wirksam sind hingegen
+Revisionen, die unabhängig von der wirkungsorientierten Verwaltungsführung vorgenommen werden.
 Art.
 
 61
@@ -1108,24 +1162,24 @@ BR 710.100
 
 2
 
-BR 710.100
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 3
+
+Aufgehoben gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+
+4
 
 Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
 Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
 
-4
-
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-
 5
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 6
 
-Fassung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 7
 
@@ -1137,12 +1191,11 @@ Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 9
 
-Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
+Fassung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
 
 10
 
-BR 710.100
+Aufgehoben gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 11
 
@@ -1150,35 +1203,32 @@ Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 12
 
-Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 13
 
-Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 14
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 15
 
-Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 16
 
-Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 17
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
 
 18
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 19
 
@@ -1186,39 +1236,39 @@ BR 710.100
 
 20
 
-BR 710.100
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 21
 
-Fassung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
+Aufgehoben gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 22
 
-Einfügung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 23
 
 Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
+Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
 
 24
 
 Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
+Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
 
 25
 
-Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 26
 
-Fassung gemäss Art. 18, Ziff. 5 der Verordnung über die Kosten in Verwaltungsverfahren vom 12. Dezember 2006; am
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
 
-1. Januar 2007 in Kraft getreten.
 27
 
-BR 710.100
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053; am 1. April 2007 in Kraft getreten.
 
 28
 
@@ -1230,22 +1280,19 @@ Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 30
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 31
 
-Einfügung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
+BR 710.100
 
 32
 
-Fassung und neue Nummerierung der Absätze 2 und 3 sowie Aufhebung von Absatz 4 gemäss RV über die
-Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS
-2007, KA 1054; am 1. April 2007 in Kraft getreten.
+Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 33
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 34
 
@@ -1253,12 +1300,91 @@ BR 710.100
 
 35
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
 
 36
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Einfügung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember 2005 in Kraft gesetzt.
 
 37
 
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
+
+38
+
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
+
+39
+
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
+
+40
+
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+
+41
+
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+
+42
+
+Fassung gemäss Art. 18, Ziff. 5 der Verordnung über die Kosten in Verwaltungsverfahren vom 12. Dezember 2006; am
+1. Januar 2007 in Kraft getreten.
+
+43
+
+BR 710.100
+
+44
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+45
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+46
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+47
+
+Einfügung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
+
+48
+
+Fassung und neue Nummerierung der Absätze 2 und 3 sowie Aufhebung von Absatz 4 gemäss RV über die
+Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS
+2007, KA 1054; am 1. April 2007 in Kraft getreten.
+
+49
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+50
+
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+
+51
+
+BR 710.100
+
+52
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+53
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+54
+
 AGS 1998, 4409 und Änderungen gemäss Register AGS
+
+55
+
+Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
