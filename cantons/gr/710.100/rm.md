@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "rm"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/43674/rm"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/43680/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -72,9 +72,9 @@ Equiliber da las finanzas
 resguardads il svilup economic e l'agen chapital. En quest connex sto vegnir resguardada la divergenza presumptiva en
 cumparegliaziun cun la bilantscha spetgada.
 2 A media vista na duain las expensas chantunalas betg s'augmentar procentualmain pli fitg che l'economia generala.
-3 En buns temps da conjunctura ston vegnir prendids en mira surplis dal retgav dal quint current, uschenavant che quels
+3 En buns temps da conjunctura ston vegnir prendids en mira surplis dal retgav dal quint current, uschenavant che
 
-èn necessaris per cuvrir ils deficits en temps finanzialmain critics.
+quels èn necessaris per cuvrir ils deficits en temps finanzialmain critics.
 4 In eventual deficit da bilantscha sto vegnir gulivà annualmain per almain 25 pertschient cun ina tariffa lineara. Las
 
 summas correspundentas ston vegnir integradas en il preventiv.
@@ -465,7 +465,7 @@ prestaziuns da terzas persunas.
 
 15 Las prestaziuns annualas sa drizzan da princip tenor ils meds che vegnan mess a disposiziun en il preventiv. Ils
 
-credits tenor preventiv vegnan registrads sin contos separads. Sch'igl è avant maun ina incarica da prestaziun da la
+credits tenor il preventiv vegnan registrads sin contos separads. Sch'igl è avant maun ina incarica da prestaziun da la
 confederaziun u dal cussegl grond che dura plirs onns, sa drizza la prestaziun annuala tenor il progress da l'incarica.
 4 Il credit d'impegn croda, sch'el na vegn betg duvrà u sche sia finamira è accumplida.
 5 Sch'i sa mussa avant u durant la realisaziun d'in project ch'il credit d'impegn permess na tanscha betg, sto vegnir
@@ -851,6 +851,9 @@ Art. 13
 Participaziun dal chantun ad interpresas d'ovras electricas
 
 Davart la participaziun dal chantun ad interpresas d'implants electricas decida:
+
+Art.
+
 a)
 
 en cas da l'emprima participaziun: il cussegl grond. Questa decisiun è definitiva.
@@ -859,17 +862,15 @@ b)
 
 en cas da l'augment d'ina participaziun existenta: la regenza. Questa decisiun è definitiva.
 
-Art.
-1
-
 47
 
 Dretg transitoric
 
-24 La gestiun publica ch'è orientada als resultats vegn introducida en etappas entaifer maximalmain tschintg onns
+24 La nova gestiun publica vegn introducida en etappas entaifer maximalmain tschintg onns suenter che questa
+revisiun è entrada en vigur. Ils departaments fixeschan, en tge etappa che tgenins da lur posts da servetsch fan la
+midada.
+1
 
-suenter che questa revisiun è entrada en vigur. Ils departaments fixeschan, en tge etappa che tgenins da lur posts da
-servetsch fan la midada.
 2
 
 25 Fin a la midada resta valaivla per ils posts da servetsch pertutgads la lescha davart las finanzas en la versiun dals
@@ -905,22 +906,22 @@ PCG 2004/05, 137
 
 4
 
-versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
 dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 5
 
-versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
 dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 6
 
-versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
 dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 7
 
-versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
 dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 8
@@ -929,22 +930,22 @@ en il senn da l'art. 35b
 
 9
 
-versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
 
 dals 16 d'avrigl 2007 per il 1. da matg 2007
 10
 
-versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
 CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 11
 
-integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+integraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
 cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 12
 
-versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
 CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 13
@@ -958,27 +959,27 @@ art. 16 cifra 4 CC, DG 110.100
 
 15
 
-versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
 CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 16
 
-abolì tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
+abolì tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR
 dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 17
 
-integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+integraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
 cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 18
 
-integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
-cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; mit RB vom 16. April
+2007 auf den 1. Mai 2007 in Kraft gesetzt.
 
 19
 
-integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+integraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
 cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 20
@@ -999,17 +1000,17 @@ DG 810.100
 
 24
 
-versiun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
 CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 25
 
-integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
-cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur cun
+CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 26
 
-integraziun tenor CCG dals 17 d'october 2007; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
+integraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995; PCG 2006/2007, 459; mess en vigur
 cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 27
