@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenzione del 20 novembre 1989 sui diritti del fanciullo"
 lang: "it"
-version: "2007-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070124/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070124-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 19962
 Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997
 Entrata in vigore per la Svizzera il 26 marzo 1997
 
-(Stato 20 febbraio 2007)
+(Stato 1° maggio 2007)
 
 Preambolo
 Gli Stati parti alla presente Convenzione
@@ -30,14 +30,11 @@ nonché l’uguaglianza ed il carattere inalienabile dei loro diritti sono le fo
 della libertà, della giustizia e della pace nel mondo,
 Tenendo presente che i popoli delle Nazioni Unite hanno ribadito nello Statuto la
 loro fede nei diritti fondamentali dell’uomo e nella dignità e nel valore della persona
-umana ed hanno risolto di favorire il progresso sociale e di instaurare migliori
-condizioni di vita in una maggiore libertà,
-Riconoscendo che le Nazioni Unite, nella Dichiarazione Universale dei Diritti
-dell’Uomo e nei Patti internazionali relativi ai Diritti dell’Uomo, hanno proclamato
-ed hanno convenuto che ciascuno può avvalersi di tutti i diritti e di tutte le libertà
-che vi sono enunciate, senza distinzione di sorta in particolare di razza, di colore, di
-sesso, di lingua, di religione, di opinione politica o di ogni altra opinione, di origine
-nazionale o sociale, di ricchezza, di nascita o di ogni altra circostanza,
+umana ed hanno risolto di favorire il progresso sociale e di instaurare migliori condizioni di vita in una maggiore libertà,
+Riconoscendo che le Nazioni Unite, nella Dichiarazione Universale dei Diritti dell’Uomo e nei Patti internazionali relativi ai Diritti dell’Uomo, hanno proclamato ed
+hanno convenuto che ciascuno può avvalersi di tutti i diritti e di tutte le libertà che vi
+sono enunciate, senza distinzione di sorta in particolare di razza, di colore, di sesso,
+di lingua, di religione, di opinione politica o di ogni altra opinione, di origine nazionale o sociale, di ricchezza, di nascita o di ogni altra circostanza,
 Rammentando che nella Dichiarazione Universale dei Diritti dell’Uomo le Nazioni
 Unite hanno proclamato che l’infanzia ha diritto ad un aiuto e ad una assistenza particolari,
 Convinti che la famiglia, unità fondamentale della società ed ambiente naturale per
@@ -167,9 +164,8 @@ così come sono riconosciute dalla legge, senza ingerenze illegali.
 2. Se un fanciullo è illegalmente privato degli elementi costitutivi della sua identità
 o di alcuni di essi, gli Stati parti devono concedergli adeguata assistenza e protezione affinché la sua identità sia ristabilita il più rapidamente possibile.
 Art. 9
-1. Gli Stati parti vigilano affinché il fanciullo non sia separato dai suoi genitori
-contro la loro volontà a meno che le autorità competenti non decidano, sotto riserva
-di revisione giudiziaria e conformemente con le leggi di procedura applicabili, che
+1. Gli Stati parti vigilano affinché il fanciullo non sia separato dai suoi genitori contro la loro volontà a meno che le autorità competenti non decidano, sotto riserva di
+revisione giudiziaria e conformemente con le leggi di procedura applicabili, che
 questa separazione è necessaria nell’interesse preminente del fanciullo. Una decisione in questo senso può essere necessaria in taluni casi particolari, ad esempio
 quando i genitori maltrattano o trascurano il fanciullo oppure se vivono separati ed
 una decisione debba essere presa riguardo al luogo di residenza del fanciullo.
@@ -209,8 +205,7 @@ ritorno nel proprio Paese. Il diritto di abbandonare ogni Paese può essere rego
 protezione della sicurezza interna, dell’ordine pubblico, della salute o della moralità
 pubbliche, o dei diritti e delle libertà altrui, compatibili con gli altri diritti riconosciuti nella presente Convenzione.
 Art. 11
-1. Gli Stati parti adottano provvedimenti per impedire gli spostamenti ed i
-non-ritorni illeciti di fanciulli all’estero.
+1. Gli Stati parti adottano provvedimenti per impedire gli spostamenti ed i nonritorni illeciti di fanciulli all’estero.
 2. A tal fine, gli Stati parti favoriscono la conclusione di accordi bilaterali o multilaterali oppure l’adesione ad accordi esistenti.
 Art. 12
 1. Gli Stati parti garantiscono al fanciullo capace di discernimento il diritto di esprimere liberamente la sua opinione su ogni questione che lo interessa, le opinioni del
@@ -276,8 +271,7 @@ mentale. A tal fine, gli Stati parti:
 a)
 
 incoraggiano i mass-media a divulgare informazioni e materiali che hanno
-un’utilità sociale e culturale per il fanciullo e corrispondono allo spirito
-dell’articolo 29;
+un’utilità sociale e culturale per il fanciullo e corrispondono allo spirito dell’articolo 29;
 
 b)
 
@@ -331,8 +325,7 @@ Art. 20
 1. Ogni fanciullo il quale è temporaneamente o definitivamente privato del suo
 ambiente familiare oppure non può essere lasciato in tale ambiente nel suo proprio
 interesse, ha diritto ad una protezione e ad aiuti speciali dello Stato.
-2. Gli Stati parti prevedono per questo fanciullo una protezione sostitutiva, in
-conformità con la loro legislazione nazionale.
+2. Gli Stati parti prevedono per questo fanciullo una protezione sostitutiva, in conformità con la loro legislazione nazionale.
 3. Tale protezione sostitutiva può in particolare concretizzarsi per mezzo di sistemazione in una famiglia, della kafalah di diritto islamico, dell’adozione o in caso di
 necessità, del collocamento in un adeguato istituto per l’infanzia. Nell’effettuare una
 selezione tra queste soluzioni, si terrà debitamente conto della necessità di una certa
@@ -418,9 +411,8 @@ ai quali il minore è affidato. Tale aiuto è concepito in modo tale che i minor
 Diritto dell’uomo e libertà fondamentali
 
 alla formazione, alle cure sanitarie, alla riabilitazione, alla preparazione al lavoro ed
-alle attività ricreative e possano beneficiare di questi servizi in maniera atta a
-concretizzare la più completa integrazione sociale ed il loro sviluppo personale,
-anche nell’ambito culturale e spirituale.
+alle attività ricreative e possano beneficiare di questi servizi in maniera atta a concretizzare la più completa integrazione sociale ed il loro sviluppo personale, anche
+nell’ambito culturale e spirituale.
 4. In uno spirito di cooperazione internazionale, gli Stati parti favoriscono lo scambio di informazioni pertinenti nel settore delle cure sanitarie preventive e del trattamento medico, psicologico e funzionale dei minori handicappati, anche mediante la
 divulgazione di informazioni concernenti i metodi di riabilitazione ed i servizi di
 formazione professionale, nonché l’accesso a tali dati, in vista di consentire agli
@@ -444,9 +436,8 @@ con particolare attenzione per lo sviluppo delle cure sanitarie primarie;
 c)
 
 lottare contro la malattia e la malnutrizione, anche nell’ambito delle cure
-sanitarie primarie, in particolare mediante l’utilizzazione di tecniche
-agevolmente disponibili e la fornitura di alimenti nutritivi e di acqua potabile, tenendo conto dei pericoli e dei rischi di inquinamento dell’ambiente
-naturale;
+sanitarie primarie, in particolare mediante l’utilizzazione di tecniche agevolmente disponibili e la fornitura di alimenti nutritivi e di acqua potabile,
+tenendo conto dei pericoli e dei rischi di inquinamento dell’ambiente naturale;
 
 d)
 
@@ -485,8 +476,7 @@ Art. 26
 1. Gli Stati parti riconoscono ad ogni fanciullo il diritto di beneficiare della sicurezza sociale, compresa la previdenza sociale, ed adottano le misure necessarie per
 garantire una completa attuazione di questo diritto in conformità con la loro legislazione nazionale.
 2. Le prestazioni, se necessarie, dovranno essere concesse in considerazione delle
-risorse e della situazione del minore e delle persone responsabili del suo mantenimento e tenendo conto di ogni altra considerazione relativa ad una domanda di
-prestazione effettuata dal fanciullo o per suo conto.
+risorse e della situazione del minore e delle persone responsabili del suo mantenimento e tenendo conto di ogni altra considerazione relativa ad una domanda di prestazione effettuata dal fanciullo o per suo conto.
 Art. 27
 1. Gli Stati parti riconoscono il diritto di ogni fanciullo ad un livello di vita sufficiente per consentire il suo sviluppo fisico, mentale, spirituale, morale e sociale.
 2. Spetta ai genitori o ad altre persone che hanno l’affidamento del fanciullo la
@@ -549,8 +539,7 @@ Art. 29
 1. Gli Stati parti convengono che l’educazione del fanciullo deve avere come finalità:
 a)
 
-di favorire lo sviluppo della personalità del fanciullo nonché lo sviluppo
-delle sue facoltà e delle sue attitudini mentali e fisiche, in tutta la loro potenzialità;
+di favorire lo sviluppo della personalità del fanciullo nonché lo sviluppo delle sue facoltà e delle sue attitudini mentali e fisiche, in tutta la loro potenzialità;
 
 b)
 
@@ -590,9 +579,8 @@ membri del suo gruppo.
 Art. 31
 1. Gli Stati parti riconoscono al fanciullo il diritto al riposo ed al tempo libero, di
 dedicarsi al gioco e ad attività ricreative proprie della sua età e di partecipare liberamente alla vita culturale ed artistica.
-2. Gli Stati parti rispettano e favoriscono il diritto del fanciullo di partecipare
-pienamente alla vita culturale ed artistica ed incoraggiano l’organizzazione, in
-condizioni di uguaglianza, di mezzi appropriati di divertimento e di attività ricreative, artistiche e culturali.
+2. Gli Stati parti rispettano e favoriscono il diritto del fanciullo di partecipare pienamente alla vita culturale ed artistica ed incoraggiano l’organizzazione, in condizioni di uguaglianza, di mezzi appropriati di divertimento e di attività ricreative,
+artistiche e culturali.
 Art. 32
 1. Gli Stati parti riconoscono il diritto del fanciullo di essere protetto contro lo
 sfruttamento economico e di non essere costretto ad alcun lavoro che comporti rischi
@@ -634,8 +622,7 @@ illegale;
 
 b)
 
-che dei fanciulli siano sfruttati a fini di prostituzione o di altre pratiche
-sessuali illegali;
+che dei fanciulli siano sfruttati a fini di prostituzione o di altre pratiche sessuali illegali;
 
 c)
 
@@ -646,8 +633,7 @@ Art. 35
 Gli Stati parti adottano ogni adeguato provvedimento a livello nazionale, bilaterale e
 multilaterale per impedire il rapimento, la vendita o la tratta di fanciulli per qualunque fine e sotto qualsiasi forma.
 Art. 36
-Gli Stati parti proteggono il fanciullo contro ogni altra forma di sfruttamento
-pregiudizievole al suo benessere in ogni suo aspetto.
+Gli Stati parti proteggono il fanciullo contro ogni altra forma di sfruttamento pregiudizievole al suo benessere in ogni suo aspetto.
 Art. 37
 Gli Stati parti vigilano affinché:
 
@@ -671,9 +657,9 @@ c)
 ogni fanciullo privato di libertà sia trattato con umanità e con il rispetto
 dovuto alla dignità della persona umana ed in maniera da tener conto delle
 esigenze delle persone della sua età. In particolare, ogni fanciullo privato di
-libertà sarà separato dagli adulti, a meno che si ritenga preferibile di non
-farlo nell’interesse preminente del fanciullo, ed egli avrà diritto di rimanere
-in contatto con la sua famiglia per mezzo di corrispondenza e di visite, tranne che in circostanze eccezionali;
+libertà sarà separato dagli adulti, a meno che si ritenga preferibile di non farlo nell’interesse preminente del fanciullo, ed egli avrà diritto di rimanere in
+contatto con la sua famiglia per mezzo di corrispondenza e di visite, tranne
+che in circostanze eccezionali;
 
 d)
 
@@ -786,7 +772,7 @@ Seconda parte
 Art. 42
 Gli Stati parti si impegnano a far largamente conoscere i principi e le disposizioni
 della presente Convenzione, con mezzi attivi ed adeguati, sia agli adulti che ai fanciulli.
-Articolo 43
+Art. 43
 1. Al fine di esaminare i progressi compiuti dagli Stati parti nell’esecuzione degli
 obblighi da essi contratti in base alla presente Convenzione, è istituito un Comitato
 dei Diritti del Fanciullo che adempie alle funzioni definite in appresso.
@@ -832,9 +818,8 @@ determinata e se necessario modificata da una riunione degli Stati parti alla pr
 Convenzione, sotto riserva dell’approvazione dell’Assemblea Generale.
 11. Il Segretario Generale dell’Organizzazione delle Nazioni Unite mette a disposizione del Comitato il personale e le strutture di cui quest’ultimo necessita per adempiere con efficacia alle sue mansioni in base alla presente Convenzione.
 12. I membri del Comitato istituito in base alla presente Convenzione ricevono con
-l’approvazione dell’Assemblea Generale, emolumenti prelevati sulle risorse
-dell’Organizzazione delle Nazioni Unite alle condizioni e secondo le modalità
-stabilite dall’Assemblea Generale.
+l’approvazione dell’Assemblea Generale, emolumenti prelevati sulle risorse dell’Organizzazione delle Nazioni Unite alle condizioni e secondo le modalità stabilite
+dall’Assemblea Generale.
 Art. 44
 1. Gli Stati parti si impegnano a sottoporre al Comitato, tramite il Segretario Generale dell’Organizzazione delle Nazioni Unite, rapporti sui provvedimenti che essi
 avranno adottato per dare effetto ai diritti riconosciuti nella presente Convenzione e
@@ -852,8 +837,8 @@ in seguito, ogni cinque anni.
 indicare i fattori e le difficoltà che impediscono agli Stati parti di adempiere agli
 obblighi previsti nella presente Convenzione. Essi debbono altresì contenere informazioni sufficienti a fornire al Comitato una comprensione dettagliata dell’applicazione della Convenzione del Paese in esame.
 3. Gli Stati parti che hanno presentato al Comitato un rapporto iniziale completo
-non sono tenuti a ripetere nei rapporti che sottoporranno successivamente – in
-conformità con il capoverso b) del paragrafo 1 del presente articolo – le informazioni di base in precedenza fornite.
+non sono tenuti a ripetere nei rapporti che sottoporranno successivamente – in conformità con il capoverso b) del paragrafo 1 del presente articolo – le informazioni di
+base in precedenza fornite.
 4. Il Comitato può chiedere agli Stati parti ogni informazione complementare relativa all’applicazione della Convenzione.
 5. Il Comitato sottopone ogni due anni all’Assemblea Generale, tramite il Consiglio
 economico e sociale, un rapporto sulle attività del Comitato.
@@ -918,8 +903,7 @@ Art. 49
 1. La presente Convenzione entrerà in vigore il trentesimo giorno successivo alla
 data del deposito presso il Segretario Generale dell’Organizzazione delle Nazioni
 Unite del ventesimo strumento di ratifica o di adesione.
-2. Per ciascuno degli Stati che ratificheranno la presente Convenzione o che vi aderiranno dopo il deposito del ventesimo strumento di ratifica o di adesione la
-Convenzione entrerà in vigore il trentesimo giorno successivo al deposito da parte di
+2. Per ciascuno degli Stati che ratificheranno la presente Convenzione o che vi aderiranno dopo il deposito del ventesimo strumento di ratifica o di adesione la Convenzione entrerà in vigore il trentesimo giorno successivo al deposito da parte di
 questo Stato del suo strumento di ratifica o di adesione.
 Art. 50
 1. Ogni Stato parte può proporre un emendamento a depositarne il testo presso il
@@ -975,7 +959,7 @@ Fatto a New York, il 20 novembre 1989.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 24 gennaio 20076
+Campo d’applicazione il 24 gennaio 20076
 Stati partecipanti
 
 Ratifica
@@ -1019,6 +1003,9 @@ Capo Verde
 Ceca, Repubblica*
 Ciad
 Cile
+Cina*
+Hong Konga
+Macao
 
 28 marzo
 27 febbraio
@@ -1056,6 +1043,9 @@ Cile
 22 febbraio
 2 ottobre
 13 agosto
+2 marzo
+7 settembre
+19 ottobre
 
 6
 
@@ -1099,6 +1089,9 @@ Entrata in vigore
 1993 S
 1990
 1990
+1992
+1994
+1999
 
 27 aprile
 1994
@@ -1156,6 +1149,10 @@ Entrata in vigore
 1° gennaio 1993
 1° novembre 1990
 12 settembre 1990
+1° aprile
+1992
+7 settembre 1994
+20 dicembre 1999
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
@@ -1171,9 +1168,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Cina*
-Hong Konga
-Macao
 Cipro
 Colombia*
 Comore
@@ -1182,7 +1176,7 @@ Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba*
 Danimarca* **
@@ -1213,10 +1207,11 @@ Grenada
 Guatemala
 Guinea
 Guinea equatoriale
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
 
-2 marzo
-7 settembre
-19 ottobre
 7 febbraio
 28 gennaio
 22 giugno
@@ -1256,12 +1251,13 @@ Guinea equatoriale
 6 giugno
 13 luglio
 15 giugno
+20 agosto
+14 gennaio
+8 giugno
+10 agosto
 
 Entrata in vigore
 
-1992
-1994
-1999
 1991
 1991
 1993
@@ -1301,10 +1297,11 @@ Entrata in vigore
 1990
 1990 A
 1992 A
+1990
+1991
+1995
+1990
 
-1° aprile
-7 settembre
-20 dicembre
 9 marzo
 27 febbraio
 22 luglio
@@ -1344,10 +1341,11 @@ Entrata in vigore
 2 settembre
 2 settembre
 15 luglio
+19 settembre
+13 febbraio
+8 luglio
+9 settembre
 
-1992
-1994
-1999
 1991
 1991
 1993
@@ -1387,6 +1385,10 @@ Entrata in vigore
 1990
 1990
 1992
+1990
+1991
+1995
+1990
 
 23
 
@@ -1401,10 +1403,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
 India*
 Indonesia
 Iran*
@@ -1442,11 +1440,13 @@ Maurizio*
 Messico
 Micronesia
 Moldova
+Monaco*
+Mongolia
+Montenegro
+Mozambico
+Myanmar
+Namibia
 
-20 agosto
-14 gennaio
-8 giugno
-10 agosto
 11 dicembre
 5 settembre
 13 luglio
@@ -1484,15 +1484,17 @@ Moldova
 21 settembre
 5 maggio
 26 gennaio
+21 giugno
+5 luglio
+23 ottobre
+26 aprile
+15 luglio
+30 settembre
 
 24
 
 Entrata in vigore
 
-1990
-1991
-1995
-1990
 1992 A
 1990
 1994
@@ -1530,11 +1532,13 @@ Entrata in vigore
 1990
 1993 A
 1993 A
+1993 A
+1990
+2006 S
+1994
+1991 A
+1990
 
-19 settembre
-13 febbraio
-8 luglio
-9 settembre
 10 gennaio
 5 ottobre
 12 agosto
@@ -1572,11 +1576,13 @@ Entrata in vigore
 21 ottobre
 4 giugno
 25 febbraio
+21 luglio
+2 settembre
+3 giugno
+26 maggio
+14 agosto
+30 ottobre
 
-1990
-1991
-1995
-1990
 1993
 1990
 1994
@@ -1614,6 +1620,12 @@ Entrata in vigore
 1990
 1993
 1993
+1993
+1990
+2006
+1994
+1991
+1990
 
 0.107
 
@@ -1626,94 +1638,83 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Monaco*
-21 giugno
-Mongolia
-5 luglio
-Montenegro
-23 ottobre
-Mozambico
-26 aprile
-Myanmar
-15 luglio
-Namibia
-30 settembre
-Nauru
-27 luglio
-Nepal
-14 settembre
-Nicaragua
-5 ottobre
-Niger
-30 settembre
-Nigeria
-19 aprile
-Niue
-20 dicembre
-Norvegia* **
-8 gennaio
-Nuova Zelanda*
-6 aprile
-Oman*
-9 dicembre
-6 febbraio
-Paesi Bassi* **
-Antille olandesi*
-17 dicembre
-Aruba*
-18 dicembre
-Pakistan
-12 novembre
-Palau
-4 agosto
-Panama
-12 dicembre
-Papua Nuova Guinea
-2 marzo
-Paraguay
-25 settembre
-Perù
-4 settembre
-Polonia*
-7 giugno
-Portogallo* **
-21 settembre
-Qatar*
-3 aprile
-Regno Unito*
-16 dicembre
-Anguilla*
-7 settembre
-Bermuda*
-7 settembre
-Isola di Man*
-7 settembre
-Isole Caimane*
-7 settembre
-Isole Falkland*
-7 settembre
-Isole Turche e Caicos*
-7 settembre
-Isole Vergini britanniche*
-7 settembre
-Montserrat*
-7 settembre
-Sant'Elena e dipendenze (Ascen7 settembre
-sion e Tristan da Cunha)*
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)*
-7 settembre
-Rep. Centrafricana
-23 aprile
-
 Entrata in vigore
 
-1993 A
-1990
-2006 S
-1994
-1991 A
-1990
+Nauru
+Nepal
+Nicaragua
+Niger
+Nigeria
+Niue
+Norvegia* **
+Nuova Zelanda*
+Oman*
+Paesi Bassi* **
+Antille olandesi*
+Aruba*
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia*
+Portogallo* **
+Qatar*
+Regno Unito*
+Anguilla*
+Bermuda*
+Isola di Man*
+Isole Caimane*
+Isole Falkland*
+Isole Turche e Caicos*
+Isole Vergini britanniche*
+Montserrat*
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)*
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)*
+Rep. Centrafricana
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+
+27 luglio
+14 settembre
+5 ottobre
+30 settembre
+19 aprile
+20 dicembre
+8 gennaio
+6 aprile
+9 dicembre
+6 febbraio
+17 dicembre
+18 dicembre
+12 novembre
+4 agosto
+12 dicembre
+2 marzo
+25 settembre
+4 settembre
+7 giugno
+21 settembre
+3 aprile
+16 dicembre
+7 settembre
+7 settembre
+7 settembre
+7 settembre
+7 settembre
+7 settembre
+7 settembre
+7 settembre
+
 1994 A
 1990
 1990
@@ -1745,12 +1746,6 @@ Entrata in vigore
 1994
 1994
 
-21 luglio
-2 settembre
-3 giugno
-26 maggio
-14 agosto
-30 ottobre
 26 agosto
 14 ottobre
 4 novembre
@@ -1782,12 +1777,6 @@ Entrata in vigore
 7 settembre
 7 settembre
 
-1993
-1990
-2006
-1994
-1991
-1990
 1994
 1990
 1990
@@ -1819,20 +1808,53 @@ Entrata in vigore
 1994
 1994
 
+7 settembre
+
 1994
 
 7 settembre
 
 1994
 
+7 settembre
+23 aprile
+28 settembre
+24 gennaio
+16 agosto
+24 luglio
+16 giugno
+26 ottobre
+10 aprile
+
 1994
 1992
+1990
+1991
+1990
+1990
+1993
+1993
+1995 A
 
 7 settembre
 23 maggio
+28 ottobre
+23 febbraio
+15 settembre
+2 settembre
+16 luglio
+25 novembre
+10 maggio
 
 1994
 1992
+1990
+1991
+1990
+1990
+1993
+1993
+1995
 
 25
 
@@ -1847,13 +1869,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
 Samoa*
 San Marino
 Santa Sede*
@@ -1888,14 +1903,12 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria
+Uruguay*
+Uzbekistan
+Vanuatu
+Venezuela*
+Vietnam
 
-28 settembre
-24 gennaio
-16 agosto
-24 luglio
-16 giugno
-26 ottobre
-10 aprile
 29 novembre
 25 novembre
 20 aprile
@@ -1930,18 +1943,16 @@ Ungheria
 28 agosto
 17 agosto
 7 ottobre
+20 novembre
+29 giugno
+7 luglio
+13 settembre
+28 febbraio
 
 26
 
 Entrata in vigore
 
-1990
-1991
-1990
-1990
-1993
-1993
-1995 A
 1994
 1991 A
 1990
@@ -1976,14 +1987,12 @@ Entrata in vigore
 1991
 1990
 1991
+1990
+1994 A
+1993
+1990
+1990
 
-28 ottobre
-23 febbraio
-15 settembre
-2 settembre
-16 luglio
-25 novembre
-10 maggio
 29 dicembre
 25 dicembre
 2 settembre
@@ -2018,14 +2027,12 @@ Entrata in vigore
 27 settembre
 16 settembre
 6 novembre
+20 dicembre
+29 luglio
+6 agosto
+13 ottobre
+2 settembre
 
-1990
-1991
-1990
-1990
-1993
-1993
-1995
 1994
 1991
 1990
@@ -2060,6 +2067,11 @@ Entrata in vigore
 1991
 1990
 1991
+1990
+1994
+1993
+1990
+1990
 
 0.107
 
@@ -2072,20 +2084,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Uruguay*
-Uzbekistan
-Vanuatu
-Venezuela*
-Vietnam
 Yemen
 Zambia
 Zimbabwe
 
-20 novembre
-29 giugno
-7 luglio
-13 settembre
-28 febbraio
 1° maggio
 6 dicembre
 11 settembre
@@ -2097,62 +2099,28 @@ a
 
 Entrata in vigore
 
-1990
-1994 A
-1993
-1990
-1990
 1991
 1991
 1990
 
-20 dicembre
-29 luglio
-6 agosto
-13 ottobre
-2 settembre
 31 maggio
 5 gennaio
 11 ottobre
 
-1990
-1994
-1993
-1990
-1990
 1991
 1992
 1990
 
-Riserve e dichiarazioni, vedi qui appresso..
+Riserve e dichiarazioni, vedi qui appresso.
 Obiezioni.
-Le riserve e dichiarazioni, ad ecc. di quelle della Svizzera, non sono pubblicate nella RU.
-I testi originali si possono consultare sotto: www.untreaty.un.org/ od ottenere presso il
-DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, ad ecc. di quelle della Svizzera, non sono pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/ od ottenere
+presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
 Sino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una dichiarazione
-d'estensione territoriale del Regno Unito. A partire dal 1° lug. 1997 Hong Kong è divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina. In virtù
-della dichiarazione sino-britannica del 19 dic. 1984 gli accordi applicabili a Hong Kong
-prima dell'annessione alla Repubblica popolare di Cina rimangono applicabili alla RAS.
-
-Riserve e dichiarazioni
-Svizzera7
-La Svizzera rinvia espressamente al dovere di ogni Stato di applicare le norme del
-diritto internazionale umanitario e del diritto nazionale, nella misura in cui garantiscano maggiore protezione ed assistenza al fanciullo nei conflitti armati.
-Articolo 5:8
-Articolo 7:
-È fatta salva la legislazione svizzera sulla cittadinanza, al quale non accorda un
-diritto all’acquisto della cittadinanza svizzera.
-Articolo 10 paragrafo 1:
-È fatta salva la legislazione svizzera, al quale non garantisce il ricongiungimento
-familiare a certe categorie di stranieri.
-Articolo 37 lettera c:
-La separazione dei giovani dagli adulti privati di libertà non è garantita senza eccezione.
-
-7
-8
-
-Art. 1 cpv. 1 del DF del 13 dic. 1996 (RU 1998 2053).
-RU 2004 3877
+d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997 Hong Kong è
+divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina.
+In virtù della dichiarazione sino-britannica del 19 dic. 1984 gli accordi applicabili
+a Hong Kong prima dell’annessione alla Repubblica popolare di Cina rimangono
+applicabili alla RAS.
 
 27
 
@@ -2160,16 +2128,33 @@ RU 2004 3877
 
 Diritto dell’uomo e libertà fondamentali
 
+Riserve e dichiarazioni
+Svizzera7
+La Svizzera rinvia espressamente al dovere di ogni Stato di applicare le norme del
+diritto internazionale umanitario e del diritto nazionale, nella misura in cui garantiscano maggiore protezione ed assistenza al fanciullo nei conflitti armati.
+Articolo 58
+Articolo 79
+Articolo 10 paragrafo 1:
+È fatta salva la legislazione svizzera, al quale non garantisce il ricongiungimento
+familiare a certe categorie di stranieri.
+Articolo 37 lettera c:
+La separazione dei giovani dagli adulti privati di libertà non è garantita senza eccezione.
 Articolo 40:
 È fatta salva la procedura penale minorile svizzera, la quale non garantisce né il
 diritto incondizionato a un’assistenza né la separazione, a livello personale e organizzativo, fra l’autorità istruttoria e l’autorità giudicante.
-È fatta salva la legislazione federale in materia di organizzazione giudiziaria nel
-settore penale, la quale prevede un’eccezione al diritto di sottoporre all’esame di
-un’istanza giudiziaria superiore la dichiarazione di colpevolezza o di condanna qualora l’interessato sia stato giudicato in prima istanza dalla massima istanza giudiziaria.
-...9
+...10
+...11
 
+7
+8
 9
+10
+11
 
 28
 
+Art. 1 cpv. 1 del DF del 13 dic. 1996 (RU 1998 2053).
+RU 2004 3877
+RU 2007 3839
+RU 2007 3839
 RU 2004 339 813

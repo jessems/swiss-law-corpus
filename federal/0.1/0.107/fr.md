@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convention du 20 novembre 1989 relative aux droits de l'enfant"
 lang: "fr"
-version: "2007-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070124-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19961
 Instrument de ratification déposé par la Suisse le 24 février 1997
 Entrée en vigueur pour la Suisse le 26 mars 1997
 
-(Etat le 20 février 2007)
+(Etat le 1er mai 2007)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -952,9 +952,9 @@ reçue par le Secrétaire général.
 
 20
 
-0.107
-
 Droits de l’enfant - conv.
+
+0.107
 
 Art. 52
 Tout Etat partie peut dénoncer la présente Convention par notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies. La dénonciation
@@ -969,7 +969,13 @@ En foi de quoi, les plénipotentiaires soussignés, dûment habilités par leurs
 Fait à New York, le 20 novembre 1989.
 (Suivent les signatures)
 
-Champ d'application le 24 janvier 20075
+21
+
+0.107
+
+Droits de l’homme et libertés fondamentales
+
+Champ d’application le 24 janvier 20075
 Etats parties
 
 Ratification
@@ -989,81 +995,6 @@ Arabie Saoudite*
 Argentine*
 Arménie
 Australie*
-
-28 mars
-16 juin
-27 février
-16 avril
-6 mars
-2 janvier
-5 décembre
-5 octobre
-26 janvier
-4 décembre
-23 juin
-17 décembre
-
-5
-
-Entrée en vigueur
-
-1994
-1995
-1992
-1993
-1992
-1996
-1990
-1993
-1996 A
-1990
-1993 A
-1990
-
-27 avril
-16 juillet
-28 mars
-16 mai
-5 avril
-1er février
-4 janvier
-4 novembre
-25 février
-3 janvier
-23 juillet
-16 janvier
-
-1994
-1995
-1992
-1993
-1992
-1996
-1991
-1993
-1996
-1991
-1993
-1991
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-21
-
-0.107
-
-Droits de l’homme et libertés fondamentales
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
 Autriche* **
 Azerbaïdjan
 Bahamas*
@@ -1088,50 +1019,108 @@ Cameroun
 Canada*
 Cap-Vert
 Chili
+Chine*
+Hong Konga
+Macao
 
+28 mars
+16 juin
+27 février
+16 avril
+6 mars
+2 janvier
+5 décembre
+5 octobre
+26 janvier
+4 décembre
+23 juin
+17 décembre
 6 août
-1992
 13 août
-1992 A
 20 février
-1991
 13 février
-1992 A
 3 août
-1990
 9 octobre
-1990
-1er octobre 1990
-16 décembre 1991
+1er octobre
+16 décembre
 2 mai
-1990
 3 août
-1990
 1er août
-1990
 26 juin
-1990
-1er septembre 1993 S
+1er septembre
 14 mars
-1995 A
-24 septembre 1990
-27 décembre 1995 A
+24 septembre
+27 décembre
 3 juin
-1991
 31 août
-1990
 19 octobre
-1990
 15 octobre
-1992 A
 11 janvier
-1993
-13 décembre 1991
+13 décembre
 4 juin
-1992 A
 13 août
-1990
+2 mars
+7 septembre
+19 octobre
 
+5
+
+22
+
+Entrée en vigueur
+
+1994
+1995
+1992
+1993
+1992
+1996
+1990
+1993
+1996 A
+1990
+1993 A
+1990
+1992
+1992 A
+1991
+1992 A
+1990
+1990
+1990
+1991
+1990
+1990
+1990
+1990
+1993 S
+1995 A
+1990
+1995 A
+1991
+1990
+1990
+1992 A
+1993
+1991
+1992 A
+1990
+1992
+1994
+1999
+
+27 avril
+16 juillet
+28 mars
+16 mai
+5 avril
+1er février
+4 janvier
+4 novembre
+25 février
+3 janvier
+23 juillet
+16 janvier
 5 septembre
 12 septembre
 22 mars
@@ -1156,7 +1145,22 @@ Chili
 12 janvier
 4 juillet
 12 septembre
+1er avril
+7 septembre
+20 décembre
 
+1994
+1995
+1992
+1993
+1992
+1996
+1991
+1993
+1996
+1991
+1993
+1991
 1992
 1992
 1991
@@ -1181,103 +1185,12 @@ Chili
 1992
 1992
 1990
-
-Chine*
-Hong Konga
-Macao
-Chypre
-Colombie*
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)*
-Costa Rica
-Côte d'Ivoire
-Croatie
-Cuba*
-Danemark* **
-Djibouti*
-Dominique
-Egypte*
-
-2 mars
-7 septembre
-19 octobre
-7 février
-28 janvier
-22 juin
-14 octobre
-27 septembre
-21 septembre
-20 novembre
-21 août
-4 février
-12 octobre
-21 août
-19 juillet
-6 décembre
-13 mars
-6 juillet
-
-1er avril
-7 septembre
-20 décembre
-9 mars
-27 février
-22 juillet
-13 novembre
-27 octobre
-21 octobre
-20 décembre
-20 septembre
-6 mars
-8 octobre
-20 septembre
-18 août
-5 janvier
-12 avril
-2 septembre
-
 1992
 1994
 1999
-1991
-1991
-1993
-1993
-1990
-1990
-1991
-1990
-1991
-1991
-1991
-1991
-1991
-1991
-1990
 
-22
-
-1992
-1994
-1999
-1991
-1991
-1993
-1993 A
-1990
-1990
-1991
-1990
-1991
-1992 S
-1991
-1991
-1990
-1991
-1990
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.107
 
@@ -1290,8 +1203,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Chypre
+Colombie*
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)*
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba*
+Danemark* **
+Djibouti*
+Dominique
+Egypte*
 El Salvador
 Emirats arabes unis*
 Equateur
@@ -1317,7 +1243,26 @@ Haïti
 Honduras
 Hongrie
 Iles Cook*
+Iles Marshall
+Inde*
+Indonésie
+Iran*
 
+7 février
+28 janvier
+22 juin
+14 octobre
+27 septembre
+21 septembre
+20 novembre
+21 août
+4 février
+12 octobre
+21 août
+19 juillet
+6 décembre
+13 mars
+6 juillet
 10 juillet
 3 janvier
 23 mars
@@ -1343,7 +1288,28 @@ Iles Cook*
 10 août
 7 octobre
 6 juin
+4 octobre
+11 décembre
+5 septembre
+13 juillet
 
+Entrée en vigueur
+
+1991
+1991
+1993
+1993 A
+1990
+1990
+1991
+1990
+1991
+1992 S
+1991
+1991
+1990
+1991
+1990
 1990
 1997 A
 1990
@@ -1369,7 +1335,26 @@ Iles Cook*
 1990
 1991
 1997 A
+1993
+1992 A
+1990
+1994
 
+9 mars
+27 février
+22 juillet
+13 novembre
+27 octobre
+21 octobre
+20 décembre
+20 septembre
+6 mars
+8 octobre
+20 septembre
+18 août
+5 janvier
+12 avril
+2 septembre
 2 septembre
 2 février
 2 septembre
@@ -1395,7 +1380,26 @@ Iles Cook*
 9 septembre
 6 novembre
 6 juillet
+3 novembre
+10 janvier
+5 octobre
+12 août
 
+1991
+1991
+1993
+1993
+1990
+1990
+1991
+1990
+1991
+1991
+1991
+1991
+1991
+1991
+1990
 1990
 1997
 1990
@@ -1421,11 +1425,23 @@ Iles Cook*
 1990
 1991
 1997
+1993
+1993
+1990
+1994
+23
 
-Iles Marshall
-Inde*
-Indonésie
-Iran*
+0.107
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Iraq*
 Irlande**
 Islande*
@@ -1440,95 +1456,6 @@ Kirghizistan
 Kiribati*
 Koweït*
 Laos
-
-4 octobre
-11 décembre
-5 septembre
-13 juillet
-15 juin
-28 septembre
-28 octobre
-3 octobre
-5 septembre
-14 mai
-22 avril
-24 mai
-12 août
-30 juillet
-7 octobre
-11 décembre
-21 octobre
-8 mai
-
-1993
-1992 A
-1990
-1994
-1994 A
-1992
-1992
-1991
-1991
-1991
-1994
-1991
-1994
-1990
-1994 A
-1995 A
-1991
-1991 A
-
-3 novembre
-10 janvier
-5 octobre
-12 août
-15 juillet
-28 octobre
-27 novembre
-2 novembre
-5 octobre
-13 juin
-22 mai
-23 juin
-11 septembre
-2 septembre
-6 novembre
-10 janvier
-20 novembre
-7 juin
-
-1993
-1993
-1990
-1994
-1994
-1992
-1992
-1991
-1991
-1991
-1994
-1991
-1994
-1990
-1994
-1996
-1991
-1991
-23
-
-0.107
-
-Droits de l’homme et libertés fondamentales
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
 Lesotho
 Lettonie
 Liban
@@ -1554,7 +1481,26 @@ Monaco*
 Mongolie
 Monténégro
 Mozambique
+Myanmar
+Namibie
+Nauru
+Népal
+Nicaragua
 
+15 juin
+28 septembre
+28 octobre
+3 octobre
+5 septembre
+14 mai
+22 avril
+24 mai
+12 août
+30 juillet
+7 octobre
+11 décembre
+21 octobre
+8 mai
 10 mars
 14 avril
 14 mai
@@ -1580,7 +1526,30 @@ Mozambique
 5 juillet
 23 octobre
 26 avril
+15 juillet
+30 septembre
+27 juillet
+14 septembre
+5 octobre
 
+24
+
+Entrée en vigueur
+
+1994 A
+1992
+1992
+1991
+1991
+1991
+1994
+1991
+1994
+1990
+1994 A
+1995 A
+1991
+1991 A
 1992
 1992 A
 1991
@@ -1606,7 +1575,26 @@ Mozambique
 1990
 2006 S
 1994
+1991 A
+1990
+1994 A
+1990
+1990
 
+15 juillet
+28 octobre
+27 novembre
+2 novembre
+5 octobre
+13 juin
+22 mai
+23 juin
+11 septembre
+2 septembre
+6 novembre
+10 janvier
+20 novembre
+7 juin
 9 avril
 14 mai
 13 juin
@@ -1632,7 +1620,26 @@ Mozambique
 2 septembre
 3 juin
 26 mai
+14 août
+30 octobre
+26 août
+14 octobre
+4 novembre
 
+1994
+1992
+1992
+1991
+1991
+1991
+1994
+1991
+1994
+1990
+1994
+1996
+1991
+1991
 1992
 1992
 1991
@@ -1658,105 +1665,11 @@ Mozambique
 1990
 2006
 1994
-
-Myanmar
-Namibie
-Nauru
-Népal
-Nicaragua
-Niger
-Nigéria
-Nioué
-Norvège* **
-Nouvelle-Zélande*
-Oman*
-Ouganda
-Ouzbékistan
-Pakistan
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-
-15 juillet
-30 septembre
-27 juillet
-14 septembre
-5 octobre
-30 septembre
-19 avril
-20 décembre
-8 janvier
-6 avril
-9 décembre
-17 août
-29 juin
-12 novembre
-4 août
-12 décembre
-2 mars
-25 septembre
-
-1991 A
-1990
-1994 A
-1990
-1990
-1990
-1991
-1995 A
-1991
-1993
-1996 A
-1990
-1994 A
-1990
-1995 A
-1990
-1993
-1990
-
-14 août
-30 octobre
-26 août
-14 octobre
-4 novembre
-30 octobre
-19 mai
-19 janvier
-7 février
-6 mai
-8 janvier
-16 septembre
-29 juillet
-12 décembre
-3 septembre
-11 janvier
-1er avril
-25 octobre
-
 1991
 1990
 1994
 1990
 1990
-1990
-1991
-1996
-1991
-1993
-1997
-1990
-1994
-1990
-1995
-1991
-1993
-1990
-
-24
-
-Entrée en vigueur
 
 0.107
 
@@ -1771,6 +1684,19 @@ succession (S)
 
 Entrée en vigueur
 
+Niger
+Nigéria
+Nioué
+Norvège* **
+Nouvelle-Zélande*
+Oman*
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
 Pays-Bas* **
 Antilles néerlandaises*
 Aruba*
@@ -1802,20 +1728,20 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
-Saint-Siège*
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Samoa*
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
-Singapour*
-Slovaquie* **
-Slovénie
-Soudan
 
+30 septembre
+19 avril
+20 décembre
+8 janvier
+6 avril
+9 décembre
+17 août
+29 juin
+12 novembre
+4 août
+12 décembre
+2 mars
+25 septembre
 6 février
 17 décembre
 18 décembre
@@ -1835,6 +1761,19 @@ Soudan
 7 septembre
 7 septembre
 
+1990
+1991
+1995 A
+1991
+1993
+1996 A
+1990
+1994 A
+1990
+1995 A
+1990
+1993
+1990
 1995
 1997
 2000
@@ -1854,6 +1793,19 @@ Soudan
 1994
 1994
 
+30 octobre
+19 mai
+19 janvier
+7 février
+6 mai
+8 janvier
+16 septembre
+29 juillet
+12 décembre
+3 septembre
+11 janvier
+1er avril
+25 octobre
 8 mars
 17 décembre
 18 décembre
@@ -1873,6 +1825,19 @@ Soudan
 7 septembre
 7 septembre
 
+1990
+1991
+1996
+1991
+1993
+1997
+1990
+1994
+1990
+1995
+1991
+1993
+1990
 1995
 1997
 2000
@@ -1918,19 +1883,6 @@ Soudan
 16 juin
 24 juillet
 25 novembre
-20 avril
-26 octobre
-10 avril
-29 novembre
-14 mai
-31 juillet
-12 mars
-7 septembre
-18 juin
-5 octobre
-28 mai
-6 juillet
-3 août
 
 1994
 1990
@@ -1938,19 +1890,6 @@ Soudan
 1993
 1990
 1991 A
-1990
-1993
-1995 A
-1994
-1991 A
-1990
-2001 S
-1990 A
-1990
-1995 A
-1993 S
-1992 S
-1990
 
 7 septembre
 15 septembre
@@ -1958,19 +1897,6 @@ Soudan
 16 juillet
 2 septembre
 25 décembre
-2 septembre
-25 novembre
-10 mai
-29 décembre
-13 juin
-2 septembre
-27 avril
-7 octobre
-2 septembre
-4 novembre
-1er janvier
-25 juin
-2 septembre
 
 1994
 1990
@@ -1978,19 +1904,6 @@ Soudan
 1993
 1990
 1991
-1990
-1993
-1995
-1994
-1991
-1990
-1992
-1990
-1990
-1995
-1993
-1991
-1990
 25
 
 0.107
@@ -2004,6 +1917,19 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Samoa*
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour*
+Slovaquie* **
+Slovénie
+Soudan
 Sri Lanka
 Suède**
 Suisse*
@@ -2028,6 +1954,19 @@ Vanuatu
 Venezuela*
 Vietnam
 
+20 avril
+26 octobre
+10 avril
+29 novembre
+14 mai
+31 juillet
+12 mars
+7 septembre
+18 juin
+5 octobre
+28 mai
+6 juillet
+3 août
 12 juillet
 29 juin
 24 février
@@ -2052,24 +1991,23 @@ Vietnam
 13 septembre
 28 février
 
-Yémen
-Zambie
-Zimbabwe
-
-1er mai
-1991
-6 décembre 1991
-11 septembre 1990
-
-*
-**
-
-a
-
 26
 
 Entrée en vigueur
 
+1990
+1993
+1995 A
+1994
+1991 A
+1990
+2001 S
+1990 A
+1990
+1995 A
+1993 S
+1992 S
+1990
 1991
 1990
 1997
@@ -2094,48 +2032,110 @@ Entrée en vigueur
 1990
 1990
 
-11 août
-1991
-2 septembre 1990
-26 mars
-1997
-31 mars
-1993
+2 septembre
+25 novembre
+10 mai
+29 décembre
+13 juin
+2 septembre
+27 avril
 7 octobre
-1995
+2 septembre
+4 novembre
+1er janvier
+25 juin
+2 septembre
+11 août
+2 septembre
+26 mars
+31 mars
+7 octobre
 14 août
-1993
-25 novembre 1993
+25 novembre
 10 juillet
-1991
-1er novembre 1990
+1er novembre
 26 avril
-1992
 16 mai
-2003
-2 septembre 1990
-6 décembre 1995
+2 septembre
+6 décembre
 4 janvier
-1992
 29 février
-1992
 20 octobre
-1993
 4 mai
-1995
 22 octobre
-1995
-27 septembre 1991
-20 décembre 1990
+27 septembre
+20 décembre
 6 août
-1993
 13 octobre
+2 septembre
+
 1990
-2 septembre 1990
+1993
+1995
+1994
+1991
+1990
+1992
+1990
+1990
+1995
+1993
+1991
+1990
+1991
+1990
+1997
+1993
+1995
+1993
+1993
+1991
+1990
+1992
+2003
+1990
+1995
+1992
+1992
+1993
+1995
+1995
+1991
+1990
+1993
+1990
+1990
+
+0.107
+
+Droits de l’enfant - conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Yémen
+Zambie
+Zimbabwe
+
+1er mai
+1991
+6 décembre 1991
+11 septembre 1990
 
 31 mai
 5 janvier
 11 octobre
+
+*
+**
+
+a
 
 1991
 1992
@@ -2154,18 +2154,18 @@ populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 198
 les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République
 populaire de Chine demeurent applicables à la RAS.
 
-Droits de l’enfant - conv.
+27
 
 0.107
+
+Droits de l’homme et libertés fondamentales
 
 Réserves et déclarations
 Suisse6
 La Suisse renvoie expressément au devoir de tout Etat d’appliquer les normes du
 droit international humanitaire et du droit national, dans la mesure où celles-ci assurent mieux à l’enfant protection et assistance dans les conflits armés.
 Art. 57
-Art. 7
-Est réservée la législation suisse sur la nationalité, qui n’accorde pas un droit à
-l’acquisition de la nationalité suisse.
+Art. 78
 Art. 10, par. 1
 Est réservée la législation suisse, qui ne garantit pas le regroupement familial à certaines catégories d’étrangers.
 Art. 37, let. c
@@ -2175,23 +2175,19 @@ Art. 40
 Est réservée la procédure pénale suisse des mineurs qui ne garantit ni le droit
 inconditionnel à une assistance ni la séparation, au niveau personnel et de
 l’organisation, entre l’autorité d’instruction et l’autorité de jugement.
-Est réservée la législation fédérale en matière d’organisation judiciaire sur le plan
-pénal, qui prévoit une exception au droit de faire examiner par une juridiction supérieure la déclaration de culpabilité ou la condamnation, lorsque l’intéressé a été jugé
-en première instance par la plus haute juridiction.
-...8
+...9
+...10
 
 6
 7
 8
-
-Art. 1 al. 1 de l’AF du 13 déc. 1996 (RO 1998 2053).
-RO 2004 3877
-RO 2004 339 813
-
-27
-
-0.107
+9
+10
 
 28
 
-Droits de l’homme et libertés fondamentales
+Art. 1 al. 1 de l’AF du 13 déc. 1996 (RO 1998 2053).
+RO 2004 3877
+RO 2007 3839
+RO 2007 3839
+RO 2004 339 813
