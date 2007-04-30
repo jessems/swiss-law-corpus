@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20070401-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Biozidprodukten
 813.12
 
 (Biozidprodukteverordnung, VBP)
-vom 18. Mai 2005 (Stand am 1. April 2007)
+vom 18. Mai 2005 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -1824,9 +1824,9 @@ Art. 56
 
 Überwachung der Ein- und Ausfuhr
 
-1 Die Zollämter kontrollieren auf Ersuchen der Anmeldestelle, ob Biozidprodukte
+1 Die Zollstellen kontrollieren auf Ersuchen der Anmeldestelle, ob Biozidprodukte
 
-den Bestimmungen dieser Verordnung entsprechen.
+den Bestimmungen dieser Verordnung entsprechen.60
 2 Die Beurteilungsstellen können die Anmeldestelle auffordern, ein Ersuchen nach
 
 Absatz 1 zu stellen.
@@ -1835,7 +1835,7 @@ Art. 57
 Gebühren
 
 Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen der
-Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 200560.
+Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 200561.
 
 2. Abschnitt: Kantone
 Art. 58
@@ -1876,12 +1876,14 @@ f.
 die besonderen Bestimmungen über den Umgang mit Biozidprodukten eingehalten werden.
 
 3 Sie erheben auf Ersuchen der Anmeldestelle Stichproben.
-4 Im Übrigen haben sie die Befugnisse nach Artikel 42 ChemG.
 
 59
 60
+61
 
 SR 813.11
+Fassung gemäss Anhang 4 Ziff. 42 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 SR 813.153.1
 
 25
@@ -1890,6 +1892,7 @@ SR 813.153.1
 
 Chemikalien
 
+4 Im Übrigen haben sie die Befugnisse nach Artikel 42 ChemG.
 5 Geben die kontrollierten Biozidprodukte zu Beanstandungen Anlass, so informiert
 
 die kontrollierende Behörde die Anmeldestelle und die nach Artikel 59 für die
@@ -1923,7 +1926,7 @@ die Bewertung der Unterlagen nach Artikel 17.
 4. Abschnitt: Weitergabe von Daten
 Art. 61
 Für die Weitergabe von Daten von Biozidprodukten gelten die Artikel 86–88
-ChemV61 sinngemäss.
+ChemV62 sinngemäss.
 
 8. Kapitel:
 
@@ -1936,26 +1939,24 @@ Art. 62
 1 Biozidprodukte, die nach bisherigem Recht gekennzeichnet und verpackt sind,
 
 dürfen noch:
-
-61
+a.
+62
 
 26
 
-a.
-
 in Verkehr gebracht werden: bis zum 31. August 2006;
-
-b.
-
-an Endverbraucher abgegeben werden: bis zum 31. Juli 2007;
 
 SR 813.11
 
 Biozidprodukteverordnung
 
+b.
+
 813.12
 
-c.62 beruflich oder gewerblich verwendet werden: bis zum 31. Juli 2010.
+an Endverbraucher abgegeben werden: bis zum 31. Juli 2007;
+
+c.63 beruflich oder gewerblich verwendet werden: bis zum 31. Juli 2010.
 2 Wurde
 
 für ein Biozidprodukt, das nach bisherigem Recht gekennzeichnet und
@@ -1968,7 +1969,7 @@ in Verkehr gebracht werden: bis zum 31. Juli 2008;
 
 b.
 
-an Endverbraucher abgegeben werden: bis zum 31. Juli 2009.63
+an Endverbraucher abgegeben werden: bis zum 31. Juli 2009.64
 
 3 Für Gesuche um Zulassung ZnL und ZL kann eine Verlängerung der Eingabefrist
 
@@ -1993,17 +1994,17 @@ das Biozidprodukt bis zum Entscheid der Anmeldestelle über die Zulassung ZnL
 oder ZL in Verkehr bleiben; die Bestimmungen des 5. Kapitels müssen aber spätestens ab dem 1. August 2007 eingehalten werden.
 5 Für Biozidprodukte, die nach bisherigem Recht gekennzeichnet sind, gelten im
 
-Umgang die Zuordnungen nach Artikel 106 Absatz 2 ChemV64.65
+Umgang die Zuordnungen nach Artikel 106 Absatz 2 ChemV65.66
 Art. 63
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-62
 63
 64
 65
+66
 
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 851).
@@ -2024,9 +2025,9 @@ Anhang 1
 
 Liste I: Wirkstoffe mit den Anforderungen zur
 Verwendung in Biozidprodukten
-Diese Liste entspricht Anhang I der Richtlinie 98/8/EG66.
+Diese Liste entspricht Anhang I der Richtlinie 98/8/EG67.
 
-66
+67
 
 28
 
@@ -2044,9 +2045,9 @@ Anhang 2
 
 Liste IA: Wirkstoffe mit den Anforderungen zur
 Verwendung in Biozidprodukten mit niedrigem Risikopotenzial
-Diese Liste entspricht Anhang IA der Richtlinie 98/8/EG67.
+Diese Liste entspricht Anhang IA der Richtlinie 98/8/EG68.
 
-67
+68
 
 ABl. L 123 vom 24.4.1998, S.1. Die Texte der in dieser Verordnung erwähnten
 Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern,
@@ -2063,9 +2064,9 @@ Anhang 3
 (Art. 6, 9 Abs. 1 Bst. c)
 
 Liste IB: Grundstoffe mit den Anforderungen
-Diese Liste entspricht Anhang IB der Richtlinie 98/8/EG68.
+Diese Liste entspricht Anhang IB der Richtlinie 98/8/EG69.
 
-68
+69
 
 30
 
@@ -2077,9 +2078,9 @@ www.cheminfo.ch abgerufen werden.
 Biozidprodukteverordnung
 
 813.12
-Anhang 469
+Anhang 470
 
-69
+70
 
 Aufgehoben durch Ziff. II Abs. 1 der V vom 28. Febr. 2007, mit Wirkung seit 1. April
 2007 (AS 2007 851).
@@ -2090,7 +2091,7 @@ Aufgehoben durch Ziff. II Abs. 1 der V vom 28. Febr. 2007, mit Wirkung seit 1. A
 
 Chemikalien
 
-Anhang 570
+Anhang 571
 (Art. 14 Abs. 3 Bst. a)
 
 Gesuch um Zulassung ZL oder ZnL
@@ -2118,7 +2119,7 @@ Allgemeine Bestimmungen
 vorgelegt.
 2 Die
 
-Anforderungen der Anhänge der Richtlinie 98/8/EG71 müssen nach dem
+Anforderungen der Anhänge der Richtlinie 98/8/EG72 müssen nach dem
 neuesten Stand der wissenschaftlichen und technischen Entwicklung erfüllt sein.
 
 2.2
@@ -2130,11 +2131,11 @@ Quantitative und qualitative Anforderungen
 suchungen nach folgenden Anhängen der Richtlinie 98/8/EG enthalten:
 a.
 
-zum Produkt: Anhang IVB72 oder IIB und, soweit erforderlich, nach den einschlägigen Teilen von Anhang IIIB;
+zum Produkt: Anhang IVB73 oder IIB und, soweit erforderlich, nach den einschlägigen Teilen von Anhang IIIB;
 
 b.
 
-zu den Wirkstoffen: Anhang IVA73 oder IIA und, soweit erforderlich, nach
+zu den Wirkstoffen: Anhang IVA74 oder IIA und, soweit erforderlich, nach
 den einschlägigen Teilen von Anhang IIIA.
 
 2 Wo die Anhänge IIA und IIB der Richtlinie 98/8/EG für Einstufung und Kenn-
@@ -2144,11 +2145,11 @@ Verordnung.
 3 Abgesehen von den Unterlagen nach Artikel 18 kann die Anmeldestelle von der
 
 Gesuchstellerin folgende Unterlagen verlangen:
-70
 71
-
 72
+
 73
+74
 
 32
 
@@ -2189,7 +2190,7 @@ Vorgeschriebene Nachweis- und Bestimmungsmethoden
 
 1 Nachweise und Bestimmungen sind nach den Methoden durchzuführen, die in
 
-Anhang V der Richtlinie 67/548/EWG des Rates vom 27. Juni 196774 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und
+Anhang V der Richtlinie 67/548/EWG des Rates vom 27. Juni 196775 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und
 Kennzeichnung gefährlicher Stoffe (Richtlinie 67/548/EWG) beschrieben sind.
 2 Falls eine Methode ungeeignet oder nicht beschrieben ist, sollten möglichst inter-
 
@@ -2198,13 +2199,13 @@ national anerkannte Methoden angewendet werden; diese müssen begründet werden.
 
 a.
 
-in Übereinstimmung mit der Richtlinie 86/609/EWG des Rates vom 24. November 198675 zur Annäherung der Rechts- und Verwaltungsvorschriften
+in Übereinstimmung mit der Richtlinie 86/609/EWG des Rates vom 24. November 198676 zur Annäherung der Rechts- und Verwaltungsvorschriften
 der Mitgliedstaaten zum Schutz der für Versuche und andere wissenschaftliche Zwecke verwendeten Tiere; und
 
 b.
 
 unter Einhaltung der Grundsätze und Anforderungen der Guten Laborpraxis
-nach Artikel 34 Absätze 4 und 5 ChemV76.
+nach Artikel 34 Absätze 4 und 5 ChemV77.
 
 4 Absatz 3 gilt nicht für Nachweise und Bestimmungen, die vor dem 1. März 2000
 
@@ -2219,10 +2220,10 @@ Andere Nachweis- und Bestimmungsmethoden
 durch andere als die in Anhang V der Richtlinie 67/548/EWG vorgesehenen Methoden gewonnen worden, so ist von Fall zu Fall zu entscheiden, ob diese Daten für die
 Zwecke dieser Verordnung ausreichen oder ob neue Nachweise und Bestimmungen
 nach Anhang V der Richtlinie 67/548/EWG durchgeführt werden müssen.
-74
-
 75
+
 76
+77
 
 ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie 2004/73/EG
 (ABl. L 152 vom 30.4.2004, S. 1, berichtigt in ABl. L 216 vom 16.6.2004, S. 3 und ABl.
@@ -2272,7 +2273,7 @@ der EU oder der EFTA nach Artikel 11 Absatz 2 der Richtlinie 98/8/EG beifügen.
 
 Biozidprodukteverordnung
 
-Anhang 677
+Anhang 678
 (Art. 14 Abs. 3 Bst. b)
 
 Gesuch um Registrierung
@@ -2300,7 +2301,7 @@ Allgemeine Bestimmungen
 vorgelegt.
 2 Die
 
-Anforderungen der Anhänge der Richtlinie 98/8/EG78 müssen nach dem
+Anforderungen der Anhänge der Richtlinie 98/8/EG79 müssen nach dem
 neuesten Stand der wissenschaftlichen und technischen Entwicklung erfüllt sein.
 
 2.2
@@ -2311,8 +2312,8 @@ Quantitative und qualitative Anforderungen
 
 a.
 
-77
 78
+79
 
 zum Produkt:
 1. Name und Adresse der Gesuchstellerin,
@@ -2348,7 +2349,7 @@ begründete Vorschläge für Einstufung und Kennzeichnung sowie Angaben zur Verp
 b.
 
 zu den Wirkstoffen: Die technischen Unterlagen müssen die Informationen
-und Ergebnisse der Untersuchungen nach Anhang IVA79 oder IIA und, gegebenenfalls, nach den einschlägigen Teilen von Anhang IIIA der Richtlinie 98/8/EG enthalten. Wo der Anhang IIA der Richtlinie 98/8/EG für Einstufung und Kennzeichnung auf weiteres EG-Recht verweist, gelten die
+und Ergebnisse der Untersuchungen nach Anhang IVA80 oder IIA und, gegebenenfalls, nach den einschlägigen Teilen von Anhang IIIA der Richtlinie 98/8/EG enthalten. Wo der Anhang IIA der Richtlinie 98/8/EG für Einstufung und Kennzeichnung auf weiteres EG-Recht verweist, gelten die
 Artikel 35 und 38.
 
 2 Zusätzlich zu den Unterlagen nach Artikel 18 kann die Anmeldestelle von der
@@ -2375,7 +2376,7 @@ Vorgeschriebene Nachweis- und Bestimmungsmethoden
 
 1 Nachweise und Bestimmungen sind nach Methoden durchzuführen, die in An-
 
-hang V der Richtlinie 67/548/EWG des Rates vom 27. Juni 196780 zur Angleichung
+hang V der Richtlinie 67/548/EWG des Rates vom 27. Juni 196781 zur Angleichung
 der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe (Richtlinie 67/548/EWG) beschrieben sind.
 2 Falls eine Methode ungeeignet oder nicht beschrieben ist, sollten möglichst inter-
 
@@ -2384,14 +2385,14 @@ national anerkannte Methoden angewendet werden; diese müssen begründet werden.
 
 a.
 
-79
 80
-
 81
+
+82
 
 36
 
-in Übereinstimmung mit der Richtlinie 86/609/EWG des Rates vom 24. November 198681 zur Annäherung der Rechts- und Verwaltungsvorschriften
+in Übereinstimmung mit der Richtlinie 86/609/EWG des Rates vom 24. November 198682 zur Annäherung der Rechts- und Verwaltungsvorschriften
 Geändert durch die Richtlinie 2006/50/EG zur Änderung der Anhänge IVA und IVB
 der Richtlinie 98/8/EG (ABl. L 142 vom 30.05.2006, S 6)
 ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie 2004/73/EG
@@ -2410,7 +2411,7 @@ der Mitgliedstaaten zum Schutz der für Versuche und andere wissenschaftliche Zw
 b.
 
 unter Einhaltung der Grundsätze und Anforderungen der Guten Laborpraxis
-nach Artikel 34 Absätze 4 und 5 ChemV82.
+nach Artikel 34 Absätze 4 und 5 ChemV83.
 
 4 Absatz 3 gilt nicht für Nachweise und Bestimmungen, die vor dem 1. März 2000
 
@@ -2433,7 +2434,7 @@ Zugangsbescheinigung und Verweisung
 
 Ist die Anmeldestelle bereits im Besitz der vollständigen Unterlagen nach den Ziffern 1 und 2, so kann die Gesuchstellerin:
 
-82
+83
 
 a.
 
@@ -2487,9 +2488,9 @@ für die Anerkennung einer Registrierung zudem:
 10. Analysemethoden.
 
 2 Die Anmeldestelle kann von der Gesuchstellerin für die im Biozidprodukt enthaltenen Wirkstoffe die Unterlagen nach den Anhängen IIA und IIIA der Richtlinie
-98/8/EG83 verlangen.
+98/8/EG84 verlangen.
 
-83
+84
 
 38
 
@@ -2502,7 +2503,7 @@ www.cheminfo.ch abgerufen werden.
 
 Biozidprodukteverordnung
 
-Anhang 884
+Anhang 885
 (Art. 14 Abs. 3 Bst. d)
 
 Gesuch um Zulassung ZN
@@ -2571,7 +2572,7 @@ Unterlagen über bestimmte Wirkstoffe
 
 enthalten:
 
-84
+85
 
 a.
 
@@ -2592,8 +2593,8 @@ Chemikalien
 
 2 Im Falle von Absatz 1 Buchstabe b müssen die Unterlagen nach den Anforderun-
 
-gen von Anhang IVA85 oder IIA und den gegebenenfalls einschlägigen Teilen von
-Anhang IIIA der Richtlinie 98/8/EG86 vorgelegt werden.
+gen von Anhang IVA86 oder IIA und den gegebenenfalls einschlägigen Teilen von
+Anhang IIIA der Richtlinie 98/8/EG87 vorgelegt werden.
 
 3
 
@@ -2609,7 +2610,7 @@ Versuchsberichte, wissenschaftliche Gutachten oder Publikationen oder andere Unt
 
 b.
 
-Angaben nach Anhang II der Verordnung (EG) Nr. 1896/2000 der Kommission vom 7. September 200087 über die erste Phase des Programms nach
+Angaben nach Anhang II der Verordnung (EG) Nr. 1896/2000 der Kommission vom 7. September 200088 über die erste Phase des Programms nach
 Artikel 16 Absatz 2 der Richtlinie 98/8/EG;
 
 c.
@@ -2633,18 +2634,18 @@ Vorgeschriebene Nachweis- und Bestimmungsmethoden
 
 1 Nachweise und Bestimmungen sind grundsätzlich nach den Methoden durchzufüh-
 
-ren, die in Anhang V der Richtlinie 67/548/EWG des Rates vom 27. Juni 196788 zur
+ren, die in Anhang V der Richtlinie 67/548/EWG des Rates vom 27. Juni 196789 zur
 Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe (Richtlinie 67/548/EWG) beschrieben sind.
 2 Falls eine Methode ungeeignet oder nicht beschrieben ist, sollten möglichst inter-
 
 national anerkannte Methoden angewendet werden; diese müssen begründet werden.
 3 Nachweise und Bestimmungen sind, soweit zutreffend, durchzuführen:
 
-85
 86
-
 87
+
 88
+89
 
 40
 
@@ -2665,13 +2666,13 @@ Biozidprodukteverordnung
 
 a.
 
-in Übereinstimmung mit der Richtlinie 86/609/EWG des Rates vom 24. November 198689 zur Annäherung der Rechts- und Verwaltungsvorschriften
+in Übereinstimmung mit der Richtlinie 86/609/EWG des Rates vom 24. November 198690 zur Annäherung der Rechts- und Verwaltungsvorschriften
 der Mitgliedstaaten zum Schutz der für Versuche und andere wissenschaftliche Zwecke verwendeten Tiere; und
 
 b.
 
 unter Einhaltung der Grundsätze und Anforderungen der Guten Laborpraxis
-nach Artikel 34 Absätze 4 und 5 ChemV90.
+nach Artikel 34 Absätze 4 und 5 ChemV91.
 
 4 Absatz 3 gilt nicht für Nachweise und Bestimmungen, die vor dem 1. März 2000
 
@@ -2688,8 +2689,8 @@ Zwecke dieser Verordnung ausreichen oder ob neue Nachweise und Bestimmungen
 nach Anhang V der Richtlinie 67/548/EWG durchgeführt werden müssen.
 2 Versuche an Wirbeltieren sind so weit wie möglich einzuschränken.
 
-89
 90
+91
 
 ABl. L 358 vom 18.12.1986, S. 1
 SR 813.11
@@ -2700,16 +2701,16 @@ SR 813.11
 
 Chemikalien
 
-Anhang 991
+Anhang 992
 (Art. 14 Abs. 3 Bst. e)
 
 Gesuch um Zulassung ZB
 Mit dem Gesuch um Zulassung ZB (Bestätigung) müssen der Anmeldestelle bis zum
 31. Juli 2006 folgende Unterlagen eingereicht werden:
 
-91
 92
 93
+94
 
 42
 
@@ -2737,7 +2738,7 @@ Auflistung der im Biozidprodukt enthaltenen Wirkstoffe;
 f.
 
 für einen Wirkstoff, der in der Liste I oder IA aufgeführt ist: eine Zugangsbescheinigung oder die vollständigen Unterlagen; liegen diese der Anmeldestelle noch nicht vor, so müssen die Unterlagen nach den Anforderungen
-von Anhang IVA92 oder von Anhang IIA und gegebenenfalls nach den einschlägigen Teilen von Anhang IIIA der Richtlinie 98/8/EG93 vorgelegt werden; wo Anhang IIA oder IVA der Richtlinie 98/8/EG für Einstufung und
+von Anhang IVA93 oder von Anhang IIA und gegebenenfalls nach den einschlägigen Teilen von Anhang IIIA der Richtlinie 98/8/EG94 vorgelegt werden; wo Anhang IIA oder IVA der Richtlinie 98/8/EG für Einstufung und
 Kennzeichnung auf weiteres EG-Recht verweisen, gelten die Artikel 35 und
 38;
 
