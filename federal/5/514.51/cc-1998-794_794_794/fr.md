@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG)"
 short: "LFMG"
 lang: "fr"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20040801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20040801-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le matériel de guerre
 514.51
 
 (LFMG)
-du 13 décembre 1996 (Etat le 27 juillet 2004)
+du 13 décembre 1996 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 41, al. 2 et 3, et 64bis de la constitution1,
@@ -224,7 +224,7 @@ excéder le minimum absolument nécessaire aux fins susmentionnées.7
 
 une autre surface, ou à proximité, conçus ou modifiés pour exploser du fait de la
 présence, de la proximité ou au contact d’une personne, et destinés à mettre hors de
-combat, blesser ou tuer une ou plusieurs personnes. Les mines conçues pour exploser du fait de la présence, de la proximité ou du contact d’un véhicule et non d’une
+
 7
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003, en vigueur depuis le 1er juin 2004
@@ -236,6 +236,7 @@ Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003, en vigueur depuis le 1
 
 Equipement
 
+combat, blesser ou tuer une ou plusieurs personnes. Les mines conçues pour exploser du fait de la présence, de la proximité ou du contact d’un véhicule et non d’une
 personne, qui sont équipées de dispositifs antimanipulation, ne sont pas considérées
 comme des mines antipersonnel du fait de la présence de ce dispositif.8
 4 Par dispositif antimanipulation, on entend un dispositif destiné à protéger une mine
@@ -492,21 +493,23 @@ l’autorisation de la Confédération.
 
 2 Une autorisation de transit est requise pour les livraisons dans un entrepôt douanier
 
-suisse et pour les livraisons à partir d’un tel entrepôt vers l’étranger.
+ou dans un dépôt franc sous douane suisses et pour les livraisons à partir d’un tel
+entrepôt ou dépôt vers l’étranger.16
 3 Le Conseil fédéral règle le régime de l’autorisation et la procédure concernant le
 
 transit de matériel de guerre dans l’espace aérien.
 3bis Il peut faciliter la procédure d’autorisation ou prévoir des dérogations au régime
 
-de l’autorisation concernant le transit par ou vers des pays tiers.16
+de l’autorisation concernant le transit par ou vers des pays tiers.17
 3ter Il peut faciliter la procédure d’autorisation pour l’importation de pièces déta-
 
-chées, d’éléments d’assemblage ou de pièces anonymes.17
+chées, d’éléments d’assemblage ou de pièces anonymes.18
 4 Aucune autorisation d’importation n’est requise pour:
 
 16
-
 17
+
+18
 
 a.
 
@@ -517,10 +520,8 @@ b.
 l’importation d’armes individuelles à épauler et d’armes de poing, de composants, d’accessoires, de munitions et de composants de munitions au sens
 de la législation sur les armes;
 
-c.
-
-l’importation de matières explosives, de poudre de guerre et d’engins pyrotechniques.18
-
+Nouvelle teneur selon le ch. 5 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
 Introduit par le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la législation
 sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens,
 en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
@@ -531,8 +532,11 @@ en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
 7
 
 514.51
+c.
 
 Equipement
+
+l’importation de matières explosives, de poudre de guerre et d’engins pyrotechniques.19
 
 Art. 18
 
@@ -574,6 +578,10 @@ d’un contrat prévoyant la concession de droits afférents à de tels biens im
 à un tel know-how.
 2 Ne sont pas soumis à autorisation les biens immatériels, y compris le know-how:
 
+19
+
+8
+
 a.
 
 nécessités par les travaux d’installation, d’entretien, de contrôle et de réparation de matériel de guerre, lorsqu’il s’agit de travaux de routine et que l’exportation de ce matériel avait été autorisée;
@@ -586,26 +594,21 @@ c.
 
 qui doivent être divulgués en vue du dépôt d’une demande de brevet dans un
 Etat tiers, ou
-
-d.
-
-qui servent la recherche scientifique fondamentale.
-
-3 Le Conseil fédéral peut prévoir des exceptions pour certains pays.
-
-18
-
-8
-
 Nouvelle teneur selon le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
 biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
 
 Matériel de guerre - LF
 
-Art. 21
+d.
 
 514.51
+
+qui servent la recherche scientifique fondamentale.
+
+3 Le Conseil fédéral peut prévoir des exceptions pour certains pays.
+
+Art. 21
 
 Conditions
 
@@ -642,23 +645,12 @@ Section 7
 
 Embargo
 
-Art. 2519
+Art. 2520
 Aucune autorisation n’est accordée si des mesures de coercition fondées sur la loi du
-22 mars 2002 sur les embargos20 ont été édictées.
+22 mars 2002 sur les embargos21 ont été édictées.
 
-Chapitre 5
-
-Contrôles, procédure, émoluments
-
-Art. 26
-
-Contrôles
-
-Le Conseil fédéral édicte des prescriptions sur le contrôle de la fabrication, du commerce, du courtage, de l’importation, de l’exportation et du transit de matériel de
-guerre, ainsi que sur le contrôle du transfert de biens immatériels, y compris le
-
-19
 20
+21
 
 Nouvelle teneur selon l’art. 17 ch. 1 de la loi du 22 mai 2002 sur les embargos, en vigueur
 depuis le 1er janv. 2003 (RS 946.231).
@@ -670,6 +662,16 @@ RS 946.231
 
 Equipement
 
+Chapitre 5
+
+Contrôles, procédure, émoluments
+
+Art. 26
+
+Contrôles
+
+Le Conseil fédéral édicte des prescriptions sur le contrôle de la fabrication, du commerce, du courtage, de l’importation, de l’exportation et du transit de matériel de
+guerre, ainsi que sur le contrôle du transfert de biens immatériels, y compris le
 know-how, et de la concession de droits y afférents, lorsque ceux-ci concernent du
 matériel de guerre.
 Art. 27
@@ -708,30 +710,21 @@ Compétence et procédure
 1 Le Conseil fédéral désigne les organes compétents et règle le détail de la procé-
 
 dure. Les contrôles à la frontière incombent aux organes des douanes.
-2 Le Conseil fédéral statue sur les demandes dont la portée sur le plan de la politique
-
-extérieure ou de la politique de sécurité est considérable. Par ailleurs, la procédure
-est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative21.22
-3 La procédure applicable aux recours déposés contre les décisions prises en vertu de
-
-la présente loi est régie par les dispositions générales du droit de procédure administrative fédérale.23
-
-21
-22
 
 10
 
-RS 172.021
-Nouvelle teneur de la phrase selon le ch. I 2 de la LF du 22 juin 2001 relative
-à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs
-et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257;
-FF 2000 3151).
-
 Matériel de guerre - LF
 
-Art. 30
-
 514.51
+
+2 Le Conseil fédéral statue sur les demandes dont la portée sur le plan de la politique
+
+extérieure ou de la politique de sécurité est considérable. Par ailleurs, la procédure
+est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative22.23
+3 La procédure applicable aux recours déposés contre les décisions prises en vertu de
+
+la présente loi est régie par les dispositions générales du droit de procédure administrative fédérale.24
+Art. 30
 
 Office central
 
@@ -767,34 +760,22 @@ obligatoires
 1 Sera punie de l’emprisonnement ou d’une amende de 1 million de francs au plus
 toute personne qui, intentionnellement:
 
+a.
+
+22
 23
 
-a.
+24
 
 sans être titulaire d’une autorisation ou en violation des conditions ou des
 charges fixées dans une autorisation, fabrique, importe, fait transiter,
 exporte, fait le commerce ou le courtage du matériel de guerre, ou encore
-conclut des contrats sur le transfert de biens immatériels qui concernent du
-matériel de guerre, y compris le know-how, ou sur la concession de droits y
-afférents;
 
-b.
-
-dans une demande, donne des indications fausses ou incomplètes alors
-qu’elles sont essentielles pour l’octroi d’une autorisation, ou utilise une telle
-demande faite par un tiers;
-
-c.
-
-n’annonce pas ou annonce de manière inexacte du matériel de guerre qui est
-importé, exporté ou en transit;
-
-d.
-
-livre, transfère ou procure à titre d’intermédiaire du matériel de guerre à un
-destinataire ou vers un lieu de destination autre que celui qui figure dans
-l’autorisation;
-
+RS 172.021
+Nouvelle teneur de la phrase selon le ch. I 2 de la LF du 22 juin 2001 relative
+à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs
+et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257;
+FF 2000 3151).
 Nouvelle teneur selon le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
 biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
@@ -804,6 +785,23 @@ biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
 514.51
 
 Equipement
+
+conclut des contrats sur le transfert de biens immatériels qui concernent du
+matériel de guerre, y compris le know-how, ou sur la concession de droits y
+afférents;
+b.
+
+dans une demande, donne des indications fausses ou incomplètes alors
+qu’elles sont essentielles pour l’octroi d’une autorisation, ou utilise une telle
+demande faite par un tiers;
+
+c.25 ne déclare pas ou déclare de manière inexacte du matériel de guerre qui est
+importé, exporté ou en transit;
+d.
+
+livre, transfère ou procure à titre d’intermédiaire du matériel de guerre à un
+destinataire ou vers un lieu de destination autre que celui qui figure dans
+l’autorisation;
 
 e.
 
@@ -852,6 +850,18 @@ francs au plus.
 3 Si l’auteur agit par négligence, la peine sera l’emprisonnement pour douze mois au
 
 plus ou une amende de 500 000 francs au plus.
+
+25
+
+12
+
+Nouvelle teneur selon le ch. 5 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
+
+Matériel de guerre - LF
+
+514.51
+
 4 Tout acte commis à l’étranger est punissable, indépendamment du droit applicable
 
 au lieu de commission:
@@ -871,9 +881,6 @@ Infractions à l’interdiction des mines antipersonnel
 
 sonne qui, intentionnellement et sans qu’elle puisse invoquer l’une des exceptions
 prévues à l’art. 7a, al. 2:
-
-12
-
 a.
 
 développe, fabrique, procure à titre d’intermédiaire, acquiert, remet à quiconque, importe, exporte, fait transiter, entrepose des mines antipersonnel ou
@@ -886,10 +893,6 @@ incite quiconque à commettre un des actes mentionnés à la let. a, ou
 c.
 
 favorise l’accomplissement d’un des actes mentionnés à la let. a.
-
-Matériel de guerre - LF
-
-514.51
 
 2 La peine privative de liberté pourra être assortie d’une amende de 5 millions de
 
@@ -925,9 +928,19 @@ Art. 37
 
 Infractions dans les entreprises
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif24 est
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif26 est
 applicable aux infractions commises dans les entreprises.
-Art. 3825
+
+26
+
+RS 313.0
+
+13
+
+514.51
+Art. 3827
+
+Equipement
 
 Confiscation de matériel de guerre
 
@@ -935,32 +948,14 @@ Indépendamment du fait qu’une personne est punissable ou non, le juge ordonne
 confiscation du matériel de guerre concerné s’il n’y a pas de garantie qu’il sera utilisé à l’avenir d’une manière conforme au droit. Le matériel de guerre confisqué
 ainsi que le produit éventuel de sa vente sont dévolus à la Confédération, sous
 réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs
-patrimoniales confisquées26.
-Art. 3927
+patrimoniales confisquées28.
+Art. 3929
 
 Confiscation de valeurs patrimoniales
 
 Les valeurs patrimoniales confisquées et les créances compensatoires sont dévolues
 à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004
-sur le partage des valeurs patrimoniales confisquées28.
-24
-25
-26
-27
-
-RS 313.0
-Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 19 mars 2004 sur le partage des
-valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
-RS 312.4
-Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 19 mars 2004 sur le partage des
-valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
-
-13
-
-514.51
-
-Equipement
-
+sur le partage des valeurs patrimoniales confisquées30.
 Art. 40
 
 Juridiction; obligation de dénoncer
@@ -996,6 +991,24 @@ Entraide administrative entre les autorités suisses et les autorités
 
 vention des délits et de poursuite pénale peuvent collaborer avec les autorités étrangères compétentes, ainsi qu’avec des organisations ou des enceintes internationales,
 et coordonner leurs enquêtes dans la mesure:
+27
+28
+29
+30
+
+14
+
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 19 mars 2004 sur le partage des
+valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+RS 312.4
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 19 mars 2004 sur le partage des
+valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+RS 312.4
+
+Matériel de guerre - LF
+
+514.51
+
 a.
 
 où l’exécution de la présente loi ou de prescriptions étrangères comparables
@@ -1008,10 +1021,6 @@ par le secret de fonction ou par un devoir de discrétion équivalent et donnent
 
 2 Elles peuvent notamment requérir des autorités étrangères ainsi que des organisations ou des enceintes internationales la communication des données nécessaires.
 Pour les obtenir, elles peuvent leur fournir des données sur:
-
-28
-
-14
 
 a.
 
@@ -1028,11 +1037,6 @@ immatériels, y compris le know-how, ou à la concession de droits y afférents;
 c.
 
 les modalités financières de l’opération.
-RS 312.4
-
-Matériel de guerre - LF
-
-514.51
 
 3 Si l’Etat étranger accorde la réciprocité, elles peuvent communiquer les données
 
@@ -1063,41 +1067,35 @@ Art. 43
 Exécution
 
 1 Le Conseil fédéral arrête les dispositions d’exécution.
-2 ...29
+2 ...31
 
-Art. 44
-
-Abrogation du droit en vigueur
-
-La loi fédérale du 30 juin 197230 sur le matériel de guerre est abrogée.
-Art. 45
-
-Modification du droit en vigueur
-
-La loi fédérale du 25 mars 197731 sur les substances explosibles est modifiée comme
-suit:
-Art. 9, al. 1
-...
-Art. 40, al. 2 et 3
-Abrogés
-
-29
-
-30
 31
 
 Abrogé par le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la législation
 sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens
 (RO 2002 248; FF 2000 3151).
-[RO 1973 107]
-RS 941.41. La disposition mentionnée ci-dessous est insérée dans ladite loi.
 
 15
 
 514.51
-Art. 46
+Art. 44
 
 Equipement
+
+Abrogation du droit en vigueur
+
+La loi fédérale du 30 juin 197232 sur le matériel de guerre est abrogée.
+Art. 45
+
+Modification du droit en vigueur
+
+La loi fédérale du 25 mars 197733 sur les substances explosibles est modifiée comme
+suit:
+Art. 9, al. 1
+...
+Art. 40, al. 2 et 3
+Abrogés
+Art. 46
 
 Dispositions transitoires
 
@@ -1105,7 +1103,7 @@ Dispositions transitoires
 
 tion sur le matériel de guerre, et qui ont fait l’objet d’un contrat avant l’entrée en
 vigueur de la présente loi, peuvent être poursuivies sans autorisation pendant une
-période transitoire de cinq ans. Les dispositions de la loi fédérale du 25 juin 198232
+période transitoire de cinq ans. Les dispositions de la loi fédérale du 25 juin 198234
 sur les mesures économiques extérieures sont réservées.
 2 Les contrats relatifs au transfert de biens immatériels, y compris le know-how, ou à
 
@@ -1123,12 +1121,16 @@ sur les armes.
 3 Le Conseil fédéral règle le commerce de poudre à tirer pour un usage civil, jusqu’à
 
 l’entrée en vigueur de dispositions légales à cet effet.
-Date de l’entrée en vigueur: 1er avril 199833
+Date de l’entrée en vigueur: 1er avril 199835
 
 32
 33
+34
+35
 
 16
 
+[RO 1973 107]
+RS 941.41. La disposition mentionnée ci-dessous est insérée dans ladite loi.
 RS 946.201
 ACF du 25 fév. 1998 (RO 1998 806)
