@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.311"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/142/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31"
 format: "pdf"
 ---
@@ -380,29 +380,27 @@ a) die Pflicht zu sorgfältiger Behandlung von Lehrmitteln, Schulmobiliar und Sc
 b) Verbot des Rauchens und des Genusses von Alkohol und Drogen;
 c) Pausenordnung;
 d) das Verhalten auf dem Schulweg unter Hinweis auf die Versicherungsbestimmungen.
-
-C. Schülerinnen, Schüler und Eltern 2)
-I. Schüler
-§ 21 3)
+§ 20a 2)
 1
-Besucht ein Schüler nach Erfüllung der Schulpflicht den Unterricht an Schulbesuch nach
-der Volksschule weiter, so ist ein vorzeitiger Austritt nur auf Gesuch der Schulpflicht
-seiner gesetzlichen Vertreter und in der Regel nur auf Semesterende
-möglich.
+Das Statistische Amt führt im Auftrag des Departements Bildung, Kultur Schulabgängerund Sport im Rahmen der Schulstatistik jedes Jahr eine Schulabgänger- befragung
+befragung bei den Lehrpersonen durch.
 2
-Schüler haben das Recht, diejenige Grundausbildung abzuschliessen, die
-ihren Fähigkeiten entspricht und deren Anforderungen sie erfüllen. Sind
-die promotionsrelevanten Voraussetzungen erfüllt, ist ein dazu not-
+Die als Individualerhebung konzipierte Schulstatistik wird um das
+zusätzliche schulische Merkmal «Anschlusslösung» erweitert mit dem
+Zweck, zeitgerecht über die nötigen Grundlagen für die Beantwortung
+wichtiger bildungspolitischer Fragen im Übergang von der Sekundarstufe I in die Sekundarstufe II zu verfügen.
+3
+Die Lehrpersonen sind verpflichtet, dem Statistischen Amt die verlangten Angaben zu machen.
+4
+Das Statistische Amt trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs auf Daten durch
+Dritte.
 
 1) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
 
 (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
-2) Fassung gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
+2) Eingefügt durch Verordnung vom 14. Februar 2007, in Kraft seit 1. Mai 2007
 
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-3) Fassung gemäss Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998
-
-(AGS 1998 S. 181).
+(AGS 2007 S. 20).
 
 7
 
@@ -410,7 +408,18 @@ November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
 V Volksschule
 
-wendiger Übertritt in den entsprechenden Oberstufentyp zu gewährleisten.
+C. Schülerinnen, Schüler und Eltern 1)
+I. Schüler
+§ 21 2)
+Schulbesuch nach 1 Besucht ein Schüler nach Erfüllung der Schulpflicht den Unterricht an
+der Schulpflicht
+der Volksschule weiter, so ist ein vorzeitiger Austritt nur auf Gesuch
+seiner gesetzlichen Vertreter und in der Regel nur auf Semesterende
+möglich.
+2
+Schüler haben das Recht, diejenige Grundausbildung abzuschliessen, die
+ihren Fähigkeiten entspricht und deren Anforderungen sie erfüllen. Sind
+die promotionsrelevanten Voraussetzungen erfüllt, ist ein dazu notwendiger Übertritt in den entsprechenden Oberstufentyp zu gewährleisten.
 Bezirksschüler, die beim ersten Mal an der Abschlussprüfung die
 Übertrittsberechtigung an eine Maturitätsschule nicht erlangen, haben das
 Recht, die 4. Klasse zu wiederholen. Bestehen in einem konkreten Fall
@@ -427,39 +436,18 @@ Der Schüler hat das Recht, von seinen Lehrern und der Schulleitung in
 schulischen Sachfragen sowie in persönlichen Anliegen und Problemen
 angehört zu werden.
 § 23
-1
 Der Schüler ist zu pünktlichem und regelmässigem Schulbesuch verpflichtet.
 2
 Er hat seine Arbeiten sorgfältig und gewissenhaft auszuführen und die
 Anweisungen des Lehrers im Unterricht zu befolgen.
-
-II. Eltern
-
-Rechte
-
-Pflichten
-
-§ 24
-1
-Die Eltern haben das Recht, Schulprobleme ihrer Kinder mit dem Lehrer
-zu besprechen. Kommt keine Verständigung zu Stande, so können sie sich
-an die Schulleitung oder an die Schulpflege wenden.
-2
-Die Eltern haben Anspruch auf eine Begründung der Entscheide, die ihr
-Kind betreffen, sowie das Recht auf Einsicht in die betreffenden Akten.
-§ 25 1)
-Die Eltern beziehungsweise Pflegeeltern
-a) arbeiten mit den Lehrpersonen und der Schule zusammen und
-verhalten sich gegenüber den Lehrpersonen, der Schulleitung und der
-Schulpflege kooperativ;
-b) fördern verbindliche und zuverlässige Leistungen ihrer Kinder in der
-Schule;
-c) haben ihre Kinder zur Erledigung der Hausaufgaben anzuhalten;
 1
 
-1) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
+1) Fassung gemäss § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
 
-(AGS 2005 S. 270).
+November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+2) Fassung gemäss Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998
+
+(AGS 1998 S. 181).
 
 8
 
@@ -467,15 +455,42 @@ V Volksschule
 
 421.311
 
-d)
-
-schicken ihre Kinder ausgeruht, verköstigt, sauber und korrekt sowie
+II. Eltern
+§ 24
+1
+Die Eltern haben das Recht, Schulprobleme ihrer Kinder mit dem Lehrer Rechte
+zu besprechen. Kommt keine Verständigung zu Stande, so können sie sich
+an die Schulleitung oder an die Schulpflege wenden.
+2
+Die Eltern haben Anspruch auf eine Begründung der Entscheide, die ihr
+Kind betreffen, sowie das Recht auf Einsicht in die betreffenden Akten.
+§ 25 1)
+1
+Pflichten
+Die Eltern beziehungsweise Pflegeeltern
+a) arbeiten mit den Lehrpersonen und der Schule zusammen und
+verhalten sich gegenüber den Lehrpersonen, der Schulleitung und der
+Schulpflege kooperativ;
+b) fördern verbindliche und zuverlässige Leistungen ihrer Kinder in der
+Schule;
+c) haben ihre Kinder zur Erledigung der Hausaufgaben anzuhalten;
+d) schicken ihre Kinder ausgeruht, verköstigt, sauber und korrekt sowie
 den Witterungsverhältnissen angepasst gekleidet zur Schule;
 e) unterstützen und verstärken die Erziehungsbemühungen der Schule.
 2
 Bei Nichtbefolgung dieser Pflichten können die Eltern beziehungsweise
 Pflegeeltern von einer Lehrperson, der Schulleitung oder der Schulpflege
 verbindlich zu einem Gespräch eingeladen werden.
+
+1) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
+
+(AGS 2005 S. 270).
+
+9
+
+421.311
+
+V Volksschule
 
 III. … 1)
 §§ 26–28 2)
@@ -484,10 +499,14 @@ IV. … 3)
 § 29 4)
 
 Cbis. Schulsozialarbeit 5)
+
+Fachliche
+Unterstützung
+
 § 29a 6)
 1
-Das Departement Bildung, Kultur und Sport, beraten durch eine Fachliche
-Fachkommission, unterstützt die Schulsozialarbeiterinnen und Unterstützung
+Das Departement Bildung, Kultur und Sport, beraten durch eine
+Fachkommission, unterstützt die Schulsozialarbeiterinnen und
 Schulsozialarbeiter sowie die Schulträger in fachlichen Belangen.
 2
 Die Fachkommission, die vom Departement Bildung, Kultur und Sport
@@ -512,11 +531,11 @@ November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 (AGS 2005 S. 270).
 2) Aufgehoben
 
-9
-
-421.311
+10
 
 V Volksschule
+
+421.311
 
 D. 1)
 I. … 2)
@@ -563,11 +582,11 @@ November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
 November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
-10
-
-V Volksschule
+11
 
 421.311
+
+V Volksschule
 
 § 40–40b 1)
 
@@ -576,10 +595,13 @@ IV. … 2)
 § 42–44 4)
 
 V. Privatschulen und private Schulung 5)
+
+Privatschulen:
+Bewilligungsvoraussetzungen
+
 § 44a 6)
-Für die Erteilung einer Bewilligung zur Errichtung einer Privatschule Privatschulen:
-Bewilligungsgelten folgende Voraussetzungen:
-voraussetzungen
+Für die Erteilung einer Bewilligung zur Errichtung einer Privatschule
+gelten folgende Voraussetzungen:
 a) in Bezug auf die Bildungsziele, den Lehrplan, die Ausbildung der
 Lehrpersonen und die räumlichen Anforderungen hat die Privatschule
 den öffentlichen Schulen zu entsprechen;
@@ -609,22 +631,20 @@ November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
 (AGS 2005 S. 270).
 
-11
-
-421.311
-
-Private Schulung:
-Nachweis des
-genügenden
-Unterrichts
+12
 
 V Volksschule
 
+421.311
+
 § 44b 1)
 1
-Der Nachweis des genügenden Unterrichts wird seitens der Eltern
-beziehungsweise Pflegeeltern gegenüber der zuständigen Schulpflege
+Der Nachweis des genügenden Unterrichts wird seitens der Eltern Private Schulung:
+des
+beziehungsweise Pflegeeltern gegenüber der zuständigen Schulpflege Nachweis
+genügenden
 erbracht, sofern folgende Bedingungen erfüllt werden:
+Unterrichts
 a) die Bildungsziele haben jenen der öffentlichen Schulen zu
 entsprechen;
 b) eine Person darf im selben Semester nicht mehr als fünf Kinder
@@ -655,13 +675,10 @@ Person der zuständigen Schulpflege die Zuweisung des Kinds in die
 öffentliche Schule.
 
 E. Disziplinarmassnahmen
-
-Schulausschluss 2)
-
 § 45
 1
-Die Schulpflege hat dem Inspektorat im Zeitpunkt eines geplanten
-Schulausschlusses Meldung zu erstatten und demselben die Akten über
+Die Schulpflege hat dem Inspektorat im Zeitpunkt eines geplanten Schul2)
+Schulausschlusses Meldung zu erstatten und demselben die Akten über ausschluss
 
 1) Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
 
@@ -670,11 +687,11 @@ Schulausschlusses Meldung zu erstatten und demselben die Akten über
 
 (AGS 2005 S. 270).
 
-12
-
-V Volksschule
+13
 
 421.311
+
+V Volksschule
 
 die Schülerin oder den Schüler zur Einsichtnahme zur Verfügung zu
 stellen. 1)
@@ -691,17 +708,24 @@ Im Übrigen gelten die Vorschriften des in Abs. 2 erwähnten Gesetzes. 4)
 § 46 5)
 
 F. Übergangsbestimmungen
-§ 47
-Die freiwillige Wiederholung einer Klasse ist auf begründetes Gesuch der Freiwillige
-Eltern mit Bewilligung der Schulpflege möglich. Als Gründe gelten Wiederholung
+
+Freiwillige
+Wiederholung
 einer Klasse
+
+§ 47
+Die freiwillige Wiederholung einer Klasse ist auf begründetes Gesuch der
+Eltern mit Bewilligung der Schulpflege möglich. Als Gründe gelten
 längere Krankheit und unregelmässiger Bildungsgang.
 § 48 6)
 
 G. Inkrafttreten
+
+Inkrafttreten
+
 § 49
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt, Inkrafttreten
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt,
 unter Vorbehalt von Absatz 3, mit Beginn des Schuljahres 1985/86 in
 Kraft.
 1) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
@@ -722,11 +746,11 @@ Kraft.
 und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in
 Kraft seit 1. Januar 2005 (AGS 2004 S. 306).
 
-13
-
-421.311
+14
 
 V Volksschule
+
+421.311
 
 Die folgenden Erlasse sind aufgehoben:
 a) Reglement für die Primarschulen vom 20. Februar 1964 1);
@@ -762,11 +786,11 @@ und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in
 Kraft seit 1. Januar 2005 (AGS 2004 S. 306).
 10) AGS Bd. 10 S. 91, 142
 
-14
-
-V Volksschule
+15
 
 421.311
+
+V Volksschule
 
 Anhang 1 1)
 Lehrplan für den Kindergarten und die Volksschule
@@ -787,4 +811,4 @@ Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und bei 
 
 (AGS 2004 S. 68).
 
-15
+16
