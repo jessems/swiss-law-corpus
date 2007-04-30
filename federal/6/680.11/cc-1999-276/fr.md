@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/276"
 title: "Ordonnance du 12 mai 1999 sur l'alcool (OLalc)"
 short: "OLalc"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/276/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-276-20030401-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/276/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-276-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et à la loi sur les distilleries domestiques
 680.11
 
 (Ordonnance sur l’alcool, OLalc)
-du 12 mai 1999 (Etat le 25 mars 2003)
+du 12 mai 1999 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 70, al. 1, et 78, de la loi fédérale du 21 juin 1932 sur l’alcool1 (loi);
@@ -71,10 +71,9 @@ RS 313.0
 1
 
 680.11
-
 d.
 
-Monopole de l’alcool
+Monopole de l'alcool
 
 agriculteur: l’exploitant au sens de l’ordonnance du 7 décembre 1998 sur la
 terminologie agricole5, qui dirige une exploitation d’un hectare au moins de
@@ -142,7 +141,7 @@ peuvent être obtenus.
 
 RS 910.91
 
-Ordonnance sur l’alcool
+Ordonnance sur l'alcool
 
 Art. 6
 
@@ -171,9 +170,9 @@ Transformation et droit de réactiver la concession
 
 l’appareil à distiller d’un agriculteur à 150 litres au maximum.
 2 L’agriculteur qui détruit ou rend inutilisable un appareil à distiller a le droit de
+
 réactiver sa concession pendant 25 ans; ce droit est transmissible. L’art. 7, al. 1, est
 réservé.
-
 Art. 9
 
 Autres concessions
@@ -183,6 +182,7 @@ Autres concessions
 moment de l’entrée en vigueur de l’ordonnance, reçoivent une concession. Celle-ci
 est intransmissible et incessible.
 2 L’appareil à distiller ne peut être transformé en vue d’augmenter sa contenance ou
+
 son rendement.
 
 Section 2
@@ -203,16 +203,17 @@ Dispositifs de contrôle
 1 La Régie peut exiger les dispositifs de contrôle qui lui paraissent nécessaires. Les
 
 frais peuvent être mis à la charge de l’exploitant.
-2 Les dispositifs de contrôle ne peuvent être mis en place et enlevés que par les
-
-agents de la Régie.
-3 Toute détérioration ou défaillance doit être annoncée sans délai.
 
 3
 
 680.11
 
-Monopole de l’alcool
+Monopole de l'alcool
+
+2 Les dispositifs de contrôle ne peuvent être mis en place et enlevés que par les
+
+agents de la Régie.
+3 Toute détérioration ou défaillance doit être annoncée sans délai.
 
 Art. 12
 
@@ -270,14 +271,18 @@ les petits producteurs.
 2 Les petits producteurs sont des particuliers dont la production annuelle ne dépasse
 
 pas 100 litres d’alcool pur.
+
+4
+
+Ordonnance sur l'alcool
+
 Art. 17
+
+680.11
 
 Mesures en cas de retard dans le paiement ou d’insolvabilité
 
 La Régie peut interdire la fabrication de boissons distillées ou la soumettre à la production d’une garantie, lorsque:
-
-4
-
 a.
 
 des dettes échues d’impôt existent;
@@ -291,11 +296,7 @@ c.
 la Régie est en possession d’actes de défaut de biens à la suite de procédures
 de poursuite pour dettes infructueuses.
 
-Ordonnance sur l’alcool
-
 Section 2
-
-680.11
 
 Naissance de la créance
 
@@ -316,10 +317,8 @@ pour les agriculteurs dont la franchise d’impôt est limitée, pour la quantit
 utilisée en plus de la franchise, au moment de la notification du bordereau
 d’impôt;
 
-d.
-
-pour les boissons distillées importées, au moment de leur assujettissement
-aux droits de douane selon la législation douanière.
+d.6 pour les boissons distillées importées, au moment de la naissance de la dette
+douanière (art. 69 de la loi du 18 mars 2005 sur les douanes7).
 
 Section 3
 
@@ -334,11 +333,23 @@ Procédure
 ment procéder à la taxation sur la base de ses propres constatations.
 2 La taxation se fait sur la base du volume ou de la masse et de la teneur alcoolique.
 3 Si le produit fini est soumis à l’impôt réduit conformément à l’art. 23bis, al. 2, de la
-
 loi et si sa taxation présente un solde en faveur du contribuable, il lui est remboursé
 ou compensé sur demande. Les pièces justificatives établissant la sorte et la quantité
 des matières employées sont annexées à la demande.
+
+6
+7
+
+Nouvelle teneur selon le ch. 30 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+RS 631.0
+
+5
+
+680.11
 Art. 20
+
+Monopole de l'alcool
 
 Agriculteurs
 
@@ -346,9 +357,9 @@ Agriculteurs
 
 rémunération ou gratuitement à des tiers ou pour lesquelles ils ne peuvent prétendre
 à la franchise d’impôt.
-2 Les agriculteurs avec ou
+2 Les
 
-sans limitation de franchise d’impôt ont l’obligation
+agriculteurs avec ou sans limitation de franchise d’impôt ont l’obligation
 d’inscrire immédiatement toute cession dans leur carte de distillation.
 
 3 Lorsque les cessions imposables atteignent la quantité de 50 litres à la teneur al-
@@ -359,13 +370,6 @@ portées dans la carte de distillation.
 
 concernant la quantité de boissons spiritueuses utilisée en plus de la franchise est
 établi à la fin de l’année comptable.
-
-5
-
-680.11
-
-Monopole de l’alcool
-
 5 Lorsque le contribuable ne remplit plus les conditions légales fixées pour les agri-
 
 culteurs, il est imposé pour l’année comptable dont il s’agit.
@@ -389,11 +393,16 @@ Art. 22
 cales doit annoncer l’exportation à l’avance à la Régie en indiquant le genre et la
 composition des produits.
 2 La Régie peut subordonner le remboursement ou l’exonération à l’observation de
+
 prescriptions spéciales sur le contrôle. Sont applicables notamment les prescriptions
 de contrôle sur le commerce des boissons distillées.
 3 La Régie décide si le contrôle des produits à exporter s’opère dans les locaux de
 
 fabrication ou s’il est exercé à la frontière par les agents de la douane.
+
+6
+
+Ordonnance sur l'alcool
 
 Section 6
 
@@ -402,6 +411,8 @@ Impôt
 Art. 23
 
 Taux
+
+680.11
 
 L’impôt est de 29 francs par litre d’alcool pur.
 Art. 24
@@ -414,8 +425,6 @@ tueuses nécessaires à son ménage comme à son exploitation agricole et obtenu
 avec les produits que lui-même a cultivés ou a récoltés à l’état sauvage dans le pays.
 2 Ne peut bénéficier de la franchise d’impôt:
 
-6
-
 a.
 
 l’agriculteur qui, à côté de son domaine agricole, exploite une distillerie professionnelle;
@@ -426,16 +435,11 @@ celui qui remet un domaine agricole à bail, même s’il s’est réservé les 
 et les récoltes des arbres fruitiers, ainsi que le propriétaire qui laisse à des
 tiers le soin de s’occuper du sol situé sous les arbres fruitiers.
 
-Ordonnance sur l’alcool
-
-680.11
-
 3 Le droit à la franchise prend fin dès que les conditions pour être reconnu comme
-
 agriculteur ne sont plus remplies.
 4 Si la franchise est supprimée, une quantité de 20 litres au plus peut être laissée en
-
 franchise, pour son usage, à celui qui possède des réserves de boissons spiritueuses.
+
 Art. 25
 
 Limitation de la franchise d’impôt
@@ -445,8 +449,9 @@ Limitation de la franchise d’impôt
 franchise d’impôt:
 a.
 
-dans les exploitations agricoles appartenant à des collectivités de droit public ou à des établissements d’utilité publique ainsi que dans celles qui sont
-dirigées par un gérant ou un chef d’exploitation pour le compte d’une personne physique ou morale;
+dans les exploitations agricoles appartenant à des collectivités de droit public
+ou à des établissements d’utilité publique ainsi que dans celles qui sont dirigées par un gérant ou un chef d’exploitation pour le compte d’une personne
+physique ou morale;
 
 b.
 
@@ -465,6 +470,12 @@ e.
 
 chez les agriculteurs qui, en leur qualité de membre d’une coopérative viticole, sont obligés de livrer à celle-ci toute leur récolte de raisins, ne font en
 aucune manière le commerce de boissons spiritueuses et veulent en reprendre auprès de leur coopérative pour leur propre usage;
+
+7
+
+680.11
+
+Monopole de l'alcool
 
 f.
 
@@ -491,13 +502,6 @@ des boissons spiritueuses.
 5 litres par personne adulte travaillant constamment dans l’exploitation agricole et
 de 1 litre par unité de gros bétail. La Régie peut fixer d’autres limites à la franchise
 dans les cas prévus sous al. 1, let. i.
-
-7
-
-680.11
-
-Monopole de l’alcool
-
 Art. 26
 
 Avantage fiscal pour les petits producteurs
@@ -538,17 +542,25 @@ Entrepôt fiscal
 1 Seules des boissons distillées non imposées peuvent être entreposées dans les bâti-
 
 ments et les locaux reconnus par la Régie comme entrepôt fiscal.
-2 Dans l’entrepôt fiscal, l’entrepositaire peut, dans l’exercice de son activité professionnelle, fabriquer, transformer et conditionner, entreposer, réceptionner et préparer
+2 Dans l’entrepôt fiscal, l’entrepositaire peut, dans l’exercice de son activité profes-
+
+sionnelle, fabriquer, transformer et conditionner, entreposer, réceptionner et préparer
 pour l’expédition des boissons distillées en suspension d’impôt.
 3 Le commerce de détail ne peut pas s’exercer en suspension d’impôt.
 
+8
+
+Ordonnance sur l'alcool
+
 Art. 29
+
+680.11
 
 Entrepôt sous scellés
 
-Dans les locaux et les récipients servant d’entrepôt sous scellés, l’entrepositaire
-peut, dans l’exercice de son activité professionnelle, entreposer en suspension
-d’impôt les boissons distillées produites par lui-même.
+Dans les locaux et les récipients servant d’entrepôt sous scellés, l’entrepositaire peut,
+dans l’exercice de son activité professionnelle, entreposer en suspension d’impôt les
+boissons distillées produites par lui-même.
 Art. 30
 
 Inscriptions obligatoires
@@ -565,15 +577,10 @@ caux, sous le couvert d’un document d’accompagnement reconnu par la Régie.
 
 comme documents d’accompagnement entre la frontière et un entrepôt fiscal et vice
 versa.
+3 Lors de l’importation, la suspension d’impôt doit être demandée dans la déclaration
 
-8
-
-Ordonnance sur l’alcool
-
-680.11
-
-3 Lors de l’importation, la suspension d’impôt doit être demandée dans la déclaration d’importation.
-4 Dans le trafic postal, la suspension d’impôt ne peut être appliquée pour les dédouanements opérés d’office.
+en douane.8
+4 ...9
 
 Art. 32
 
@@ -584,22 +591,36 @@ Assujettissement à l’impôt
 que des quantités manquantes non exonérées de l’impôt au sens de l’art. 33 sont
 constatées.
 2 En cas de circulation en suspension d’impôt entre entrepôts fiscaux, le destinataire
-
 est assujetti à l’impôt dès la confirmation de la réception de la marchandise.
 3 L’expéditeur est libéré de l’impôt, dès qu’il est en possession de la confirmation
-
 signée de la réception de la marchandise.
 4 L’impôt n’est pas prélevé lorsque l’alcool est livré à des entreprises titulaires d’une
+
 licence de la Régie au sens de l’art. 38.
 5 Lors
 
 de l’importation en suspension d’impôt, l’importateur est redevable de
 l’impôt à partir de la frontière jusqu’à l’entrepôt fiscal.
+
 6 Lors
 
 de l’exportation en suspension d’impôt, l’exportateur reste redevable de
 l’impôt jusqu’à constatation de l’exportation par les organes de la douane.
+
+8
+9
+
+Nouvelle teneur selon le ch. 30 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Abrogé par le ch. 30 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, avec effet au
+1er mai 2007 (RS 631.01).
+
+9
+
+680.11
 Art. 33
+
+Monopole de l'alcool
 
 Quantités manquantes
 
@@ -629,14 +650,8 @@ doivent être annexées à la déclaration.
 2 L’exploitant d’un entrepôt fiscal doit remettre son décompte d’exportation dans les
 
 trois mois à compter du jour de l’exportation.
-
-9
-
-680.11
-
-Monopole de l’alcool
-
 3 Si la déclaration mensuelle présente un solde en faveur de l’entrepositaire, il lui
+
 sera crédité et compensé.
 4 L’exploitant
 
@@ -664,8 +679,13 @@ prélevé pour la dénaturation.
 2 Toutes manipulations visant à diminuer l’efficacité de la dénaturation sont inter-
 
 dites.
+10
+
+Ordonnance sur l'alcool
 
 Section 2
+
+680.11
 
 Alcool complètement dénaturé
 
@@ -698,14 +718,7 @@ lors d’achats de petites quantités d’alcool non dénaturé.
 
 l’octroi de licence ne sont pas ou plus remplies ou s’il n’est pas certain que l’alcool
 sera employé conformément aux prescriptions.
-
-10
-
-Ordonnance sur l’alcool
-
 Art. 39
-
-680.11
 
 But de l’utilisation
 
@@ -732,7 +745,13 @@ c.
 
 d’une autorisation cantonale adéquate et respecter les directives de l’autorité compétente pour le contrôle des médicaments.
 
+11
+
+680.11
+
 Section 4
+
+Monopole de l'alcool
 
 Vente d’alcool par la Régie fédérale des alcools
 
@@ -761,12 +780,6 @@ Commerce de boissons distillées en bouteilles
 
 Les inscriptions des entreprises qui font le commerce de boissons distillées uniquement en bouteilles doivent permettre d’en vérifier l’origine par catégorie de produits.
 
-11
-
-680.11
-
-Monopole de l’alcool
-
 Section 2
 
 Autorisations
@@ -779,9 +792,10 @@ Commerce de gros
 
 mande de licence contenant les indications nécessaires sur les locaux utilisés et les
 responsables de l’entreprise.
-2 La licence est accordée pour l’année civile contre paiement d’une taxe de
-500 francs.
+2 La
 
+licence est accordée pour l’année civile contre paiement d’une taxe de
+500 francs.
 Art. 44
 
 Commerce de détail
@@ -790,10 +804,19 @@ Commerce de détail
 
 distillées aux consommateurs hors des limites du canton dans lequel le commerce a
 son siège.
-2 L’autorisation est accordée pour l’année civile contre paiement d’une taxe de
+2 L’autorisation
+
 3000 francs.
 
+12
+
+est accordée pour l’année civile contre paiement d’une taxe de
+
+Ordonnance sur l'alcool
+
 Section 3
+
+680.11
 
 Exception
 
@@ -812,6 +835,7 @@ Marque de contrôle
 
 Art. 46
 1 Les boissons spiritueuses et les produits alcooliques destinés à la consommation en
+
 bouteilles ou dans d’autres récipients doivent indiquer sur l’étiquette le nom du producteur suisse ou de l’importateur.
 2 Les bouteilles et les récipients munis d’une étiquette non conforme aux prescriptions ou portant le nom de plusieurs importateurs doivent, avec l’autorisation de la
 Régie, être réétiquetés ou munis d’une étiquette complémentaire où ne figure que le
@@ -821,13 +845,7 @@ seul nom de l’importateur ou du producteur suisse.
 qui se trouvent dans les locaux d’exploitation, d’entreposage ou de vente doivent
 être étiquetés conformément aux prescriptions et imposés.
 
-12
-
-Ordonnance sur l’alcool
-
 Section 5
-
-680.11
 
 Liste cantonale
 
@@ -850,6 +868,12 @@ b.
 
 développant l’information réciproque;
 
+13
+
+680.11
+
+Monopole de l'alcool
+
 c.
 
 veillant à ce que les cantons appliquent de manière uniforme les prescriptions fédérales relatives aux boissons distillées;
@@ -867,18 +891,13 @@ Dénonciation
 
 Art. 49
 1 Les infractions à la législation sur l’alcool doivent être dénoncées à la Régie, à un
-
 office de surveillance des distilleries ou à un service de police. La compétence de
 l’Administration des douanes, conformément aux art. 50, al. 2 et 56, est réservée.
-2 Les organes de l’administration fédérale et de la police des cantons et des communes, de même que les préposés aux offices de surveillance des distilleries, sont tenus
+2 Les organes de l’administration fédérale et de la police des cantons et des commu-
+
+nes, de même que les préposés aux offices de surveillance des distilleries, sont tenus
 d’aviser immédiatement la Régie des infractions qui leur ont été dénoncées ou dont
 ils ont eu connaissance dans l’exercice de leurs fonctions.
-
-13
-
-680.11
-
-Monopole de l’alcool
 
 Section 2
 
@@ -889,9 +908,10 @@ Art. 50
 Dispositions générales
 
 1 La Régie édicte les instructions nécessaires à l’exécution des enquêtes.
-2 Les organes de la douane qui découvrent une infraction sont tenus de mener immédiatement l’enquête nécessaire. Celle-ci terminée, ils transmettent les pièces du dossier à la Régie ou à l’autorité douanière compétente pour juger conformément à
-l’art. 56.
+2 Les organes de la douane qui découvrent une infraction sont tenus de mener immé-
 
+diatement l’enquête nécessaire. Celle-ci terminée, ils transmettent les pièces du dossier à la Régie ou à l’autorité douanière compétente pour juger conformément à
+l’art. 56.
 Art. 51
 
 Séquestre d’objets
@@ -911,6 +931,13 @@ Prélèvement d’échantillons
 
 tillons nécessaires des matières premières distillables ou des produits de la distillation qui font l’objet d’une enquête. Le premier exemplaire est remis à la garde d’un
 office dénué d’intérêts en l’affaire, le second est destiné à la Régie et le troisième est
+
+14
+
+Ordonnance sur l'alcool
+
+680.11
+
 laissé à l’inculpé ou à l’entreprise, à la société ou à la communauté de personnes
 dans l’exploitation desquelles l’inculpé a commis l’infraction.
 2 Des échantillons doivent être également prélevés si l’inculpé le demande.
@@ -935,10 +962,6 @@ complément d’enquête doit être motivé par écrit par le fonctionnaire enqu
 
 est réservée.
 
-14
-
-Ordonnance sur l’alcool
-
 Section 3
 
 Décisions de la Régie fédérale des alcools
@@ -947,14 +970,13 @@ Art. 55
 
 Procédure
 
-680.11
-
 1 La Régie décerne un mandat de répression, rend une ordonnance de confiscation
 
 ou suspend l’enquête. Lorsque les charges fiscales n’ont pas été perçues, en raison
 de l’infraction, elle rend une décision sur l’assujettissement selon les art. 12 et 63
 DPA.
 2 Le montant de l’assujettissement, de la restitution et des intérêts à percevoir après
+
 coup correspond à l’intégralité des charges fiscales qui étaient dues par les assujettis
 selon la loi, ainsi que par ceux qui sont décrits par l’art. 12 DPA. Les intérêts sont
 calculés dès l’exigibilité de la créance.
@@ -976,6 +998,12 @@ l’indication de l’identité de l’inculpé;
 c.
 
 l’exposé des faits de l’infraction et la mention des prescriptions violées;
+
+15
+
+680.11
+
+Monopole de l'alcool
 
 d.
 
@@ -1003,9 +1031,11 @@ Section 4
 Compétence pénale de l’administration des douanes
 
 Art. 56
-1 L’Administration des douanes juge les infractions à la législation sur l’alcool découvertes et établies par ses organes, lorsque le montant total des droits de monopole compromis ou soustraits s’élève à 1000 francs au maximum et l’objet de
-l’enquête ne dépasse pas:
+1 L’Administration des douanes juge les infractions à la législation sur l’alcool dé-
 
+couvertes et établies par ses organes, lorsque le montant total des droits de monopole
+compromis ou soustraits s’élève à 1000 francs au maximum et l’objet de l’enquête
+ne dépasse pas:
 a.
 
 25 litres de boissons spiritueuses;
@@ -1017,12 +1047,6 @@ b.
 c.
 
 200 kg brut d’autres produits alcooliques.
-
-15
-
-680.11
-
-Monopole de l’alcool
 
 2 L’autorité douanière compétente pour infliger l’amende statue aussi sur les mesu-
 
@@ -1050,6 +1074,10 @@ des douanes pourvoit, pour le compte de la Régie, notamment au recouvrement des
 droits de monopole, des amendes et des frais. Elle exécute, au surplus, les décisions
 qu’elle prend dans le cadre de ses compétences en vertu de l’art. 56.
 
+16
+
+Ordonnance sur l'alcool
+
 Chapitre 7
 
 Recouvrement
@@ -1057,6 +1085,8 @@ Recouvrement
 Art. 58
 
 Délai de paiement
+
+680.11
 
 1 Toutes les décisions de la Régie doivent indiquer le délai de paiement des charges
 
@@ -1073,23 +1103,14 @@ Réquisition de sûretés
 
 conditions légales sont remplies. La réquisition peut même être prononcée avant que
 la créance à recouvrer soit exigible.
-2 En même temps qu’elle prononce la réquisition, la Régie saisit l’autorité compétente d’une demande de séquestre, conformément à l’art. 274 de la loi fédérale du
-11 avril 1889 sur la poursuite pour dettes et la faillite6. A cette pièce sont jointes une
-copie de la réquisition de sûretés, la justification de la demande, une pièce indiquant
-le montant approximatif de la créance à garantir, ainsi qu’une liste des objets à sé-
+2 En même temps qu’elle prononce la réquisition, la Régie saisit l’autorité compé-
 
-6
-
-16
-
-RS 281.1
-
-Ordonnance sur l’alcool
-
-680.11
-
-questrer indiquant le lieu où ils se trouvent. Dès que l’ordonnance de séquestre est
-rendue, la Régie requiert la poursuite au for du séquestre.
+tente d’une demande de séquestre, conformément à l’art. 274 de la loi fédérale du
+11 avril 1889 sur la poursuite pour dettes et la faillite10. A cette pièce sont jointes
+une copie de la réquisition de sûretés, la justification de la demande, une pièce
+indiquant le montant approximatif de la créance à garantir, ainsi qu’une liste des
+objets à séquestrer indiquant le lieu où ils se trouvent. Dès que l’ordonnance de
+séquestre est rendue, la Régie requiert la poursuite au for du séquestre.
 3 Le recours contre la réquisition de sûretés n’en suspend pas l’exécution.
 4 Si le recours est admis, le séquestre et la poursuite sont annulés.
 
@@ -1101,11 +1122,23 @@ Sursis et remise
 
 pas en mesure de s’acquitter à temps de sa dette.
 2 La Régie est autorisée à accorder une remise partielle ou complète de dette lorsque,
+
 en raison de la situation du débiteur, le recouvrement de la créance aurait des conséquences trop rigoureuses. La demande doit être accompagnée de documents établissant clairement la situation financière du débiteur (fortune, revenus et dettes).
 3 Le sursis ou la remise peuvent être subordonnés à des conditions spéciales, telles
 
-que constitution de sûretés ou renonciation à produire des boissons distillées pendant une période déterminée. Si ces conditions ne sont pas observées, les facilités
-accordées peuvent être annulées.
+que constitution de sûretés ou renonciation à produire des boissons distillées pendant
+une période déterminée. Si ces conditions ne sont pas observées, les facilités accordées peuvent être annulées.
+
+10
+
+RS 281.1
+
+17
+
+680.11
+
+Monopole de l'alcool
+
 Art. 61
 
 Perte et destruction volontaire
@@ -1126,58 +1159,72 @@ Exécution
 Art. 62
 La Régie exécute la présente ordonnance.
 
-17
-
-680.11
-
-Monopole de l’alcool
-
 Section 2
 
 Abrogation du droit en vigueur
 
 Art. 63
 Sont abrogées:
+
+11
+12
+13
+14
+15
+16
+
+18
+
 a.
 
 l’ordonnance du 6 avril 1962 relative à la loi sur l’alcool et à la loi sur les
-distilleries domestiques7;
+distilleries domestiques11;
 
 b.
 
 l’ordonnance du 21 août 1991 concernant le droit grevant l’eau-de-vie de
-fruits à pépins8;
+fruits à pépins12;
 
 c.
 
-l’ordonnance du 21 août 1991 concernant l’impôt sur les eaux-de-vie de
-spécialités et les boissons spiritueuses à base de plantes sarclées9;
+l’ordonnance du 21 août 1991 concernant l’impôt sur les eaux-de-vie de spécialités et les boissons spiritueuses à base de plantes sarclées13;
 
 d.
 
 l’ordonnance du 21 août 1991 concernant les droits de monopole sur
-l’alcool10;
+l’alcool14;
 
 e.
 
 l’ordonnance du 21 août 1991 concernant le droit de monopole spécial sur
 quelques eaux-de-vie, liqueurs et bitters importés en bouteilles, ainsi que sur
-les alcopops11;
+les alcopops15;
 
 f.
 
 l’ordonnance du 1er avril 1970 réglant la perception des droits de monopole
-sur les spécialités de vin, vins doux, vermouth et vins naturels à haut degré12;
+sur les spécialités de vin, vins doux, vermouth et vins naturels à haut degré16;
+
+[RO 1962 325, 1971 1684, 1974 1966 2218, 1982 701, 1997 390 ch. I et II]
+[RO 1991 1860, 1997 414]
+[RO 1991 1861, 1997 419]
+[RO 1991 1862, 1997 415]
+[RO 1991 1866, 1993 3196, 1998 1608]
+[RO 1970 467, 1993 3197]
+
+Ordonnance sur l'alcool
+
+680.11
 
 g.
 
 l’ordonnance du 12 novembre 1984 concernant un droit de monopole réduit
-sur les chocolats et articles de pâtisserie contenant de l’alcool13;
+sur les chocolats et articles de pâtisserie contenant de l’alcool17;
 
 h.
 
 l’ordonnance du 20 décembre 1985 concernant un droit de monopole réduit
-sur le vin naturel, concentré dans le pays14.
+sur le vin naturel, concentré dans le pays18.
 
 Section 3
 
@@ -1186,36 +1233,28 @@ Entrée en vigueur
 Art. 64
 La présente ordonnance entre en vigueur le 1er juillet 1999.
 
-7
-8
-9
-10
-11
-12
-13
-14
-
+17
 18
 
-[RO 1962 325, 1971 1684, 1974 1966 2218, 1982 701, 1997 390 ch. I et II]
-[RO 1991 1860, 1997 414]
-[RO 1991 1861, 1997 419]
-[RO 1991 1862, 1997 415]
-[RO 1991 1866, 1993 3196, 1998 1608]
-[RO 1970 467, 1993 3197]
 [RO 1984 1322, 1987 2479]
 [RO 1986 180]
 
+19
+
 680.11
 
-Ordonnance sur l’alcool
+Monopole de l'alcool
 
-Annexe15
+Annexe19
 
 Prix d’achat de l’eau-de-vie de fruits à pépins
 Le prix auquel la Régie achète l’eau-de-vie de fruits à pépins livrée franco au lieu de
 réception s’élève par litre à 100 % à:
 Francs
+
+19
+
+20
 
 a.
 
@@ -1228,20 +1267,10 @@ et n’excédant pas 200 litres
 
 3.50
 
+c.
+
 par quantité prise en charge supérieure à 200 litres
 
 –.50
 
-c.
-
-15
-
 Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 542).
-
-19
-
-680.11
-
-20
-
-Monopole de l’alcool
