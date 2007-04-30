@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordonnance du 11 septembre 2002 sur la partie générale du droit des assurances sociales (OPGA)"
 short: "OPGA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des assurances sociales
 830.11
 
 (OPGA)
-du 11 septembre 2002 (Etat le 17 octobre 2006)
+du 11 septembre 2002 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -369,6 +369,16 @@ sion à l’avantage ou au détriment de l’opposant.
 
 à ce dernier l’occasion de retirer son opposition.
 
+Section 311
+
+Frais d’assistance gratuite d’un conseil juridique
+
+Art. 12a
+Les art. 8 à 13 du règlement du 11 décembre 2006 concernant les frais, dépens et
+indemnités fixés par le Tribunal administratif fédéral12 sont applicables par analogie
+aux frais d’avocat d’une partie au bénéfice de l’assistance gratuite d’un conseil
+juridique.
+
 Chapitre 3
 
 Subrogation
@@ -393,11 +403,25 @@ compensation ou aux offices AI.
 surance en cas d’accidents ou l’assurance militaire font également valoir le recours
 de l’assurance-vieillesse et survivants et celui de l’assurance-invalidité. L’office
 fédéral passe à cet effet des conventions avec elles.
+
+11
+12
+
+6
+
+Introduite par le ch. II de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
+(RO 2007 1075).
+RS 173.320.2
+
+Partie générale du droit des assurances sociales - O
+
 Art. 15
+
+830.11
 
 Exercice du recours de l’assurance-chômage
 
-Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage11 exercent les prétentions récursoires
+Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage13 exercent les prétentions récursoires
 de l’assurance-chômage. Celles-ci peuvent également être exercées par le Secrétariat
 d’Etat à l’économie.
 Art. 16
@@ -407,17 +431,7 @@ Rapports entre plusieurs assureurs sociaux
 Lorsque plusieurs assureurs sociaux participent au même recours, ils constituent une
 communauté de créanciers et doivent procéder entre eux à la répartition des montants récupérés proportionnellement aux prestations concordantes dues par chacun
 d’eux.
-11
-
-6
-
-RS 837.0
-
-Partie générale du droit des assurances sociales - O
-
 Art. 17
-
-830.11
 
 Recours contre un responsable qui n’est pas assuré
 en responsabilité civile
@@ -466,6 +480,10 @@ Art. 19
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
+
+13
+
+RS 837.0
 
 7
 
