@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/515"
 title: "Ordinanza del 17 ottobre 2001 sulle autorizzazioni nel settore dei medicamenti (Ordinanza sull'autorizzazione dei medicamenti, OAMed)"
 short: "OAMed"
 lang: "it"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20060801-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle autorizzazioni nel settore dei medicamenti
 812.212.1
 
 (Ordinanza sull’autorizzazione dei medicamenti, OAM)
-del 17 ottobre 2001 (Stato 25 luglio 2006)
+del 17 ottobre 2001 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 2, 5 capoverso 2, 7 capoverso 2, 18 capoverso 3
@@ -811,10 +811,10 @@ Conservazione e consegna dei dati
 labili rinuncia all’attività commerciale prima della scadenza del termine di conservazione ai sensi dell’articolo 40 LATer, i dati da conservare devono essere consegnati
 all’Istituto oppure, qualora si tratti di istituti del servizio di trasfusione della Croce
 Rossa Svizzera, a quest’ultimo.
-
 15
 
-RS 818.123.1
+[RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82. RU 2007 1961 art. 54].
+Vedi ora l'O del 16 mar. 2007 sui trapianti (RS 810.211).
 
 11
 
@@ -1042,9 +1042,9 @@ Ordinanza sull’autorizzazione dei medicamenti
 3 Il richiedente deve aver cura che detta autorizzazione sia presentata all’ufficio
 
 doganale al momento dell’importazione.
-4 Al momento dello sdoganamento l’ufficio doganale oblitera l’autorizzazione e la
+4 Al momento dell’imposizione doganale l’ufficio doganale oblitera l’autorizzazione
 
-spedisce all’Istituto.
+e la spedisce all’Istituto.17
 5 Le spedizioni di medicamenti senza l’autorizzazione per l’importazione singola di
 
 cui all’articolo 32 capoverso 1 sono respinte alla frontiera, con notifica all’Istituto.
@@ -1061,7 +1061,7 @@ capoverso 1.
 dell’Ufficio federale di veterinaria, che controlla la spedizione e inoltra
 l’autorizzazione all’Ufficio federale di veterinaria.
 
-Art. 3617
+Art. 3618
 
 Importazione di medicamenti pronti per l’uso non omologati
 
@@ -1089,6 +1089,10 @@ paziente.
 
 glio rilasciata dal Cantone competente, può importare senza autorizzazione piccole
 quantità di tali medicamenti per uso umano, sempre che:
+
+17
+18
+
 a.
 
 il medicamento sia destinato a un determinato paziente o a casi urgenti;
@@ -1107,11 +1111,8 @@ d.
 in Svizzera non sia autorizzato alcun medicamento utilizzabile in alternativa
 oppure non sia opportuno cambiare la medicazione.
 
-4 L’operatore sanitario che importa il medicamento verifica le condizioni menziona-
-
-te e le iscrive in un registro.
-17
-
+Nuovo testo giusta il n. 40 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 15
@@ -1120,9 +1121,13 @@ Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 Sostanze terapeutiche
 
+4 L’operatore sanitario che importa il medicamento verifica le condizioni menziona-
+
+te e le iscrive in un registro.
 5 L’importazione di medicamenti secondo l’articolo 32 capoverso 1, di medicamenti
+
 che contengono organismi geneticamente modificati e di medicinali radiofarmaceutici necessita sempre di un’autorizzazione.
-6 L’importazione di medicamenti per animali da parte di operatori sanitari è disciplinata dall’articolo 7 dell’ordinanza del 18 agosto 200418 sui medicamenti per uso
+6 L’importazione di medicamenti per animali da parte di operatori sanitari è disciplinata dall’articolo 7 dell’ordinanza del 18 agosto 200419 sui medicamenti per uso
 veterinario.
 
 Art. 37
@@ -1164,15 +1169,8 @@ Obbligo di notifica dei Cantoni
 
 I Cantoni notificano all’Istituto cambiamenti avvenuti in seno ai propri servizi di
 ispezione.
-Art. 42
 
-Ordine di effettuare ispezioni e ispezioni all’estero
-
-1 L’autorità competente può, in ogni momento, ordinare o effettuare essa stessa
-
-ispezioni se lo ritiene necessario.
-
-18
+19
 
 16
 
@@ -1180,8 +1178,15 @@ RS 812.212.27
 
 Ordinanza sull’autorizzazione dei medicamenti
 
+Art. 42
+
 812.212.1
 
+Ordine di effettuare ispezioni e ispezioni all’estero
+
+1 L’autorità competente può, in ogni momento, ordinare o effettuare essa stessa
+
+ispezioni se lo ritiene necessario.
 2 L’Istituto può ispezionare produttori di medicamenti all’estero a spese dell’impor-
 
 tatore, informando precedentemente quest’ultimo.
@@ -1212,7 +1217,7 @@ d.
 
 prelevare campioni di medicamenti, materie prime, prodotti intermedi, materiali di imballaggio o utilizzati nella produzione;
 
-e.19 adottare le misure immediate necessarie.
+e.20 adottare le misure immediate necessarie.
 Art. 44
 
 Direttive relative al sistema d’ispezione svizzero
@@ -1230,6 +1235,8 @@ Collaborazione fra l’Istituto e i Cantoni
 trollo e possono in particolare scambiarsi informazioni confidenziali.
 2 Si informano reciprocamente in merito:
 
+20
+
 a.
 
 al rilascio, alla modifica, alla sospensione o alla revoca di un’autorizzazione
@@ -1243,28 +1250,25 @@ c.
 
 alle ispezioni.
 
-3 Le autorità cantonali trasmettono all’Istituto le informazioni di cui sono a cono-
-
-scenza e che indicano la presenza di vizi di qualità o di sicurezza.
-4 L’Istituto può sostenere gli ispettorati dei Cantoni nel perfezionamento e nella
-
-formazione continua dei loro ispettori.
-19
-
 Introdotta dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 17
 
 812.212.1
-Art. 46
 
 Sostanze terapeutiche
 
+3 Le autorità cantonali trasmettono all’Istituto le informazioni di cui sono a conoscenza e che indicano la presenza di vizi di qualità o di sicurezza.
+4 L’Istituto può sostenere gli ispettorati dei Cantoni nel perfezionamento e nella
+
+formazione continua dei loro ispettori.
+Art. 46
+
 Collaborazione con le autorità doganali
 
-1 Lo sdoganamento all’atto dell’importazione, dell’esportazione e del transito è retto
+1 L’imposizione doganale all’atto dell’importazione, dell’esportazione e del transito
 
-dalle disposizioni della legislazione doganale.
+è retta dalle disposizioni della legislazione doganale.21
 2 Le autorità doganali possono fornire all’Istituto informazioni sull’importazione,
 
 sull’esportazione e sul transito di medicamenti.
@@ -1272,7 +1276,7 @@ sull’esportazione e sul transito di medicamenti.
 
 chiarimenti e di raccogliere campioni.
 
-Sezione 3:20 Protezione dei dati e informazione del pubblico
+Sezione 3:22 Protezione dei dati e informazione del pubblico
 Art. 46a
 
 Trattamento di dati personali
@@ -1292,7 +1296,7 @@ b.
 i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per
 esaminare domande di autorizzazione, segnatamente quando si tratta di valutare se un responsabile tecnico è adatto a questo compito specifico.
 
-2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199221 sulla protezione dei dati.
+2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199223 sulla protezione dei dati.
 
 Art. 46b
 
@@ -1300,8 +1304,9 @@ Informazione del pubblico sulle autorizzazioni
 
 L’Istituto pubblica un registro contenente i seguenti dati:
 
-20
 21
+22
+23
 
 18
 
@@ -1321,6 +1326,8 @@ d.
 
 periodo di validità dell’autorizzazione.
 
+Nuovo testo giusta il n. 40 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Introdotta dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 RS 235.1
 
@@ -1371,7 +1378,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2002
 
 Sostanze terapeutiche
 
-Allegato 122
+Allegato 124
 (art. 4 cpv. 2, 15 cpv. 1 lett. c)
 
 Norme internazionali della Buona prassi di fabbricazione
@@ -1381,39 +1388,39 @@ a.
 
 Direttiva 2003/94/CE della Commissione, dell’8 ottobre 2003, che stabilisce
 i principi e le linee direttrici delle buone prassi di fabbricazione relative ai
-medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione23;
+medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione25;
 
 b.
 
-Direttiva 91/412/CEE della Commissione del 23 luglio 199124 che stabilisce
+Direttiva 91/412/CEE della Commissione del 23 luglio 199126 che stabilisce
 i principi e le direttrici sulle buone prassi di fabbricazione dei medicinali
 veterinari;
 
 c.
 
-Guida per la buona prassi di fabbricazione, medicinali per uso umano e medicamenti per uso veterinario della Commissione Europea (EudraLex, volume 4)25;
+Guida per la buona prassi di fabbricazione, medicinali per uso umano e medicamenti per uso veterinario della Commissione Europea (EudraLex, volume 4)27;
 
 d.
 
-Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197026 per il riconoscimento reciproco delle ispezioni
+Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197028 per il riconoscimento reciproco delle ispezioni
 concernenti la fabbricazione di prodotti farmaceutici.
 
 2. ...
-3. Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del Consiglio del 26 marzo 199027 che stabilisce le condizioni di preparazione, di immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
+3. Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del Consiglio del 26 marzo 199029 che stabilisce le condizioni di preparazione, di immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
 
-22
-23
 24
 25
-
 26
-
 27
+
+28
+
+29
 
 20
 
-Aggiornato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037) e dal n. I dell'O del DFI del
-7 lug. 2006 (RU 2006 2945).
+Aggiornato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037) e dal n. I dell’O del DFI
+del 7 lug. 2006 (RU 2006 2945).
 GU n. L 262 del 14.10.2003, pag. 22. Il testo di questa direttiva può essere consultato
 all’indirizzo Internet http://europa.eu.int/eur-lex/it/index.html.
 GU L 228 del 17.8.1991, pag. 70.
@@ -1428,43 +1435,43 @@ GU L 092 del 7.4.1990, pag. 42.
 Ordinanza sull’autorizzazione dei medicamenti
 
 812.212.1
-Allegato 228
+Allegato 230
 (art. 9 cpv. 2)
 
 Norme internazionali della Buona prassi di distribuzione
 Quali principi della Buona prassi di distribuzione (Good Distribution Practice; GDP)
 sono applicabili le seguenti disposizioni:
 
-28
-29
 30
 31
 32
+33
+34
 
 a.
 
 gli articoli 76–84 della direttiva 2001/83/CE del Parlamento europeo e del
-Consiglio del 6 novembre 200129 recante un codice comunitario relativo ai
+Consiglio del 6 novembre 200131 recante un codice comunitario relativo ai
 medicinali per uso umano;
 
 b.
 
 Direttrice 94/C 63/03 per la Buona prassi di distribuzione dei medicinali per
-uso umano30.
+uso umano32.
 
 c.
 
-Disposizioni particolari per i principi attivi farmaceutici: EudraLex, volume 4, Part II31;
+Disposizioni particolari per i principi attivi farmaceutici: EudraLex, volume 4, Part II33;
 
 d.
 
 Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del
-Consiglio del 26 marzo 199032 che stabilisce le condizioni di preparazione,
+Consiglio del 26 marzo 199034 che stabilisce le condizioni di preparazione,
 di immissione sul mercato e di utilizzazione di mangimi medicati nella
 Comunità.
 
-Aggiornato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037) e dal n. I dell'O del DFI del
-7 lug. 2006 (RU 2006 2945).
+Aggiornato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037) e dal n. I dell’O del DFI
+del 7 lug. 2006 (RU 2006 2945).
 GU n. L 311 del 28.11.2001, pag. 90.
 GU L C 63 dell’1.3.1994, pag. 4.
 http://ec.europa.eu/enterprise/pharmaceuticals/eudralex/homev4.htm
@@ -1481,10 +1488,10 @@ Allegato 3
 
 Raccomandazioni per la valutazione dell’idoneità a donare
 il sangue
-Raccomandazione del Consiglio d’Europa del 12 ottobre 199533 (inclusi allegati) per
+Raccomandazione del Consiglio d’Europa del 12 ottobre 199535 (inclusi allegati) per
 la fabbricazione, l’impiego e la garanzia della qualità di componenti del sangue.
 
-33
+35
 
 22
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/515"
 title: "Ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments (OAMéd)"
 short: "OAMéd"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20060801-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les autorisations dans le domaine des médicaments
 (OAMéd)
-du 17 octobre 2001 (Etat le 25 juillet 2006)
+du 17 octobre 2001 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2, 5, al. 2, 7, al. 2, 18, al. 3, let. a, al. 5, 20, al. 2 et 3, 29, al. 2,
@@ -645,14 +645,14 @@ Test obligatoire
 
 test visant à dépister la présence des marqueurs sériques des VIH 1 et 2, de
 l’hépatite B (VHB), de l’hépatite C (VHC) ainsi que du tréponème pâle.
-
 6
 7
 8
 
 Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
 RS 812.212.21
-RS 818.111.3
+[RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82. RO 2007 1961 art. 54].
+Voir actuellement l'O du 16 mars 2007 sur la transplantation (RS 810.211).
 
 9
 
@@ -1049,9 +1049,11 @@ les documents nécessaires.
 3 Le requérant doit veiller à ce que l’autorisation soit présentée au bureau de douane
 
 lors de l’importation.
-4 Lors du dédouanement, le bureau de douane décharge l’autorisation et la transmet
+4 Lors
 
-à l’institut.
+du placement sous régime douanier, le bureau de douane décharge
+l’autorisation et la transmet à l’institut.14
+
 5 Les envois de médicaments non accompagnés d’une autorisation d’importer à
 
 l’unité au sens de l’art. 32, al. 1, sont refoulés à la frontière, et le refoulement est
@@ -1068,19 +1070,29 @@ usage vétérinaire au sens de l’art. 34, al. 1, doit être déposée auprès 
 
 l’Office vétérinaire fédéral. Ledit service contrôle l’envoi et transmet l’autorisation à
 l’Office vétérinaire fédéral.
-Art. 3614
+Art. 3615
 
 Importation de médicaments prêts à l’emploi non autorisés
 
 1 Tout particulier peut importer des médicaments prêts à l’emploi non autorisés en
 
 Suisse, pour autant qu’il s’agisse de petites quantités correspondant à sa consommation personnelle. Sont exclus:
-
-14
-
 a.
 
+14
+15
+
 les médicaments contenant des organismes génétiquement modifiés;
+
+Nouvelle teneur selon le ch. 40 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
+
+15
+
+812.212.1
+
+Substances thérapeutiques
 
 b.
 
@@ -1089,13 +1101,6 @@ les médicaments destinés aux animaux de rente;
 c.
 
 les médicaments immunologiques à usage vétérinaire.
-Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
-
-15
-
-812.212.1
-
-Substances thérapeutiques
 
 2 Toute personne exerçant une profession médicale qui entend importer un médica-
 
@@ -1134,7 +1139,7 @@ requiert dans tous les cas une autorisation.
 6 L’importation de médicaments à usage vétérinaire par des personnes exerçant une
 
 profession médicale est régie par l’art. 7 de l’ordonnance du 18 août 2004 sur les
-médicaments vétérinaires15.
+médicaments vétérinaires16.
 Art. 37
 
 Transit
@@ -1153,8 +1158,7 @@ Exigences auxquelles doivent satisfaire les services d’inspection
 
 Les services d’inspection qui procèdent à des inspections en vertu de la présente ordonnance doivent être accrédités et disposer d’un système d’assurance-qualité
 conforme aux normes internationales reconnues.
-
-15
+16
 
 16
 
@@ -1234,7 +1238,7 @@ Substances thérapeutiques
 prélever des échantillons de médicaments, de matières premières, de produits intermédiaires, d’articles de conditionnement ou de matériaux utilisés
 pour la production;
 
-e.16 prendre les mesures immédiates qui s’imposent.
+e.17 prendre les mesures immédiates qui s’imposent.
 Art. 44
 
 Directives relatives au système d’inspection suisse
@@ -1277,9 +1281,9 @@ Art. 46
 
 Collaboration avec les autorités douanières
 
-1 Le dédouanement effectué lors d’une importation, d’une exportation et d’un transit
+1 Le placement sous régime douanier effectué lors d’une importation, d’une exporta-
 
-est régi par les dispositions de la législation douanière.
+tion et d’un transit est régi par les dispositions de la législation douanière.18
 2 Les autorités douanières fournissent à l’institut des renseignements concernant
 
 l’importation, l’exportation et le transit des médicaments.
@@ -1287,15 +1291,18 @@ l’importation, l’exportation et le transit des médicaments.
 
 à des fins d’investigation et de prélever des échantillons.
 
-16
+17
+18
 
 18
 
 Introduite par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. 40 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 Autorisations dans le domaine des médicaments
 
-Section 317
+Section 319
 
 Protection des données et information du public
 
@@ -1324,7 +1331,7 @@ assumer les tâches qui lui incombent.
 
 2 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données18.
+sur la protection des données20.
 Art. 46b
 
 Information du public au sujet des autorisations
@@ -1371,8 +1378,8 @@ vigueur de la présente ordonnance.
 2 L’institut et les autorités cantonales règlent le transfert réciproque des documents
 
 résultant de la nouvelle répartition des compétences.
-17
-18
+19
+20
 
 Introduite par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
 RS 235.1
@@ -1405,34 +1412,34 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 Autorisations dans le domaine des médicaments
 
 812.212.1
-Annexe 119
+Annexe 121
 (art. 4, al. 2, 15, al. 1, let. c)
 
 Règles internationales des Bonnes pratiques de fabrication
 1.
 
-19
-20
 21
 22
-
 23
-
 24
+
+25
+
+26
 
 Sont applicables au titre de règles des bonnes pratiques de fabrication (BPF)
 les dispositions suivantes:
 a. Directive 2003/94/CE de la Commission du 8 octobre 2003 établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain20;
+concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain22;
 b. Directive 91/412/CEE de la Commission, du 23 juillet 1991, établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-pour les médicaments vétérinaires21;
+pour les médicaments vétérinaires23;
 c. Guide des bonnes pratiques de fabrication pour les médicaments à
-usage humain et les médicaments à usage vétérinaire (EudraLex, volume 4)22;
+usage humain et les médicaments à usage vétérinaire (EudraLex, volume 4)24;
 d. Principes et lignes directrices des bonnes pratiques de fabrication selon
 la Convention du 8 octobre 1970 pour la reconnaissance mutuelle des
-inspections concernant la fabrication des produits pharmaceutiques23.
+inspections concernant la fabrication des produits pharmaceutiques25.
 
 2.
 
@@ -1441,9 +1448,9 @@ inspections concernant la fabrication des produits pharmaceutiques23.
 3.
 
 Dispositions particulières pour les aliments médicamenteux pour animaux:
-Directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté24.
+Directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté26.
 
-Mise à jour par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037) et le ch. I de l'O du DFI
+Mise à jour par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037) et le ch. I de l’O du DFI
 du 7 juillet 2006 (RO 2006 2945).
 J.O. no L 262 du 14.10.2003, p. 22. Cette directive peut être téléchargée à l’adresse
 http://europa.eu.int/eur-lex/fr/index.html.
@@ -1462,17 +1469,17 @@ JO no L 092 du 7 avril 1990, p. 42.
 
 Substances thérapeutiques
 
-Annexe 225
+Annexe 227
 (art. 9, al. 2)
 
 Règles internationales des Bonnes pratiques de distribution
 Sont applicables au titre de règles de bonnes pratiques de distribution (BPD) les dispositions suivantes:
 
-25
-26
 27
 28
 29
+30
+31
 
 22
 
@@ -1480,23 +1487,23 @@ a.
 
 art. 76 à 84 de la Directive 2001/83/CE du Parlement européen et du
 Conseil, du 6 novembre 2001, instituant un code communautaire relatif aux
-médicaments à usage humain26;
+médicaments à usage humain28;
 
 b.
 
-Lignes directrices 94/C 63/03 de la Commission relatives aux bonnes pratiques de distribution des médicaments à usage humain27;
+Lignes directrices 94/C 63/03 de la Commission relatives aux bonnes pratiques de distribution des médicaments à usage humain29;
 
 c.
 
 Dispositions particulières pour les principes actifs: EudraLex, volume 4,
-Part II28;
+Part II30;
 
 d.
 
 Dispositions particulières pour les aliments médicamenteux pour animaux:
-Directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté29.
+Directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté31.
 
-Mise à jour par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037) et le ch. I de l'O du DFI
+Mise à jour par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037) et le ch. I de l’O du DFI
 du 7 juillet 2006 (RO 2006 2945).
 J.O. no L 311 du 28.11.2001, p. 90.
 JO no C 63 du 1er mars 1994, p. 4.
@@ -1511,9 +1518,9 @@ Annexe 3
 
 Appréciation de l’aptitude à donner son sang
 Recommandation du Conseil de l’Europe du 12 octobre 1995 (avec appendices)
-pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins30.
+pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins32.
 
-30
+32
 
 Cette recommandation peut être obtenue auprès du Conseil de l’Europe,
 F-67075 Strasbourg.
