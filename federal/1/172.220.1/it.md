@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Legge del 24 marzo 2000 sul personale federale (LPers)"
 short: "LPers"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sul personale federale
 172.220.1
 
 (LPers)
-del 24 marzo 2000 (Stato 4 luglio 2006)
+del 24 marzo 2000 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1,
@@ -1038,6 +1038,330 @@ g.
 
 riduzioni di prezzo su prestazioni e prodotti della Confederazione.
 
+Sezione 4b:26 Previdenza professionale
+Art. 32a
+
+Personale assicurato
+
+1 Gli impiegati delle unità amministrative di cui all’articolo 2 capoverso 1 lettere a,
+
+b, e, f e g sono assicurati presso PUBLICA contro le conseguenze economiche di
+vecchiaia, invalidità e morte.
+2 Le unità amministrative federali decentralizzate dotate di personalità giuridica e di
+
+contabilità proprie, il cui personale dispone di uno statuto che deroga alla presente
+legge in base a una legge speciale o che in materia di personale dispongono di competenze proprie conformemente all’articolo 3 capoverso 2 e all’articolo 37 capoverso 3, assicurano parimenti i loro impiegati presso PUBLICA. Possono assicurare
+il loro personale presso un altro istituto di previdenza se il Consiglio federale le
+autorizza a farlo e se le disposizioni delle leggi speciali non prevedono altrimenti.
+Art. 32b
+
+Datore di lavoro
+
+1 Il
+
+Consiglio federale è considerato datore di lavoro ai sensi della legge del
+20 dicembre 200627 su PUBLICA per gli impiegati di cui all’articolo 32a; è fatto
+salvo il capoverso 2.
+2 Le unità amministrative federali decentralizzate dotate di personalità giuridica e di
+
+contabilità proprie sono considerate datori di lavoro dei loro impiegati.
+3 Il Consiglio federale designa i rappresentanti dei datori di lavoro della cassa di pre-
+
+videnza della Confederazione (art. 32d cpv. 2) nella Commissione della cassa.
+Art. 32c
+
+Affiliazione a PUBLICA
+
+1 L’affiliazione dei datori di lavoro a PUBLICA ai sensi dell’articolo 4 capoverso 1
+
+della legge del 20 dicembre 200628 su PUBLICA è conclusa con un contratto di
+diritto pubblico. Il Dipartimento federale delle finanze (DFF) firma il contratto in
+nome del Consiglio federale.
+26
+
+27
+28
+
+Introdotta dall'all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per
+l'art. 32e cpv. 3 (RS 172.221.1). L'entrata in vigore delle altre disposizioni sarà fissata
+ulteriormente.
+RS 172.222.1
+RS 172.222.1
+
+15
+
+172.220.1
+
+Personale federale
+
+2 I regolamenti della previdenza costituiscono parte integrante del contratto d’affilia-
+
+zione.
+3 La conclusione e la modifica del contratto di affiliazione richiedono la partecipa-
+
+zione e il consenso dell’organo paritetico. I contratti di affiliazione di datori di
+lavoro che non siano il Consiglio federale devono inoltre essere approvati dal Consiglio federale perché siano validi.
+Art. 32d
+
+Casse di previdenza
+
+1 I datori di lavoro con i loro impiegati e con gli aventi diritto alle rendite che da loro
+
+dipendono costituiscono ciascuno una cassa di previdenza. Più datori di lavoro possono costituire con il consenso del Consiglio federale una cassa di previdenza
+comune.
+2 Le unità amministrative federali decentralizzate dotate di personalità giuridica e di
+
+contabilità proprie, che sottostanno alla presente legge senza deroghe previste da
+leggi speciali e senza disporre di proprie competenze in materia di diritto del personale ai sensi dell’articolo 3 capoverso 2 e dell’articolo 37 capoverso 3, costituiscono
+una cassa di previdenza comune con il datore di lavoro Consiglio federale (cassa di
+previdenza della Confederazione), nella misura in cui le prescrizioni di leggi speciali
+non prevedano altrimenti. Ogni datore di lavoro della cassa di previdenza della Confederazione è parte contraente nel contratto comune di affiliazione.
+3 Le casse di previdenza stesse assumono i propri costi. Per le casse di previdenza
+
+comuni, PUBLICA tiene una contabilità separata per datore di lavoro.
+Art. 32e
+
+Organo paritetico
+
+1 Per ogni cassa di previdenza è costituito un organo paritetico composto di rappre-
+
+sentanti dei datori di lavoro e degli impiegati.
+2 Se più datori di lavoro costituiscono una cassa di previdenza comune, la rappresen-
+
+tanza dei datori di lavoro e degli impiegati nell’organo paritetico è proporzionale
+alla quota dei singoli datori di lavoro nel capitale di copertura totale della cassa di
+previdenza.
+3 Il Consiglio federale disciplina in un’ordinanza la designazione degli organi parite-
+
+tici delle singole casse di previdenza. Può delegare questa competenza ai datori di
+lavoro che non appartengono alla cassa di previdenza della Confederazione.
+Art. 32f
+
+Scioglimento di contratti d’affiliazione, uscita di unità
+amministrative e modifica dello statuto
+
+1 Se un datore di lavoro o un’unità amministrativa esce da PUBLICA o da una cassa
+
+di previdenza, oppure se modifica il proprio statuto giuridico, gli assicurati attivi e
+gli aventi diritto alle rendite che dipendono dal datore di lavoro o dall’unità amministrativa sono trasferiti al nuovo istituto di previdenza o alla nuova cassa di previdenza.
+
+16
+
+Legge sul personale federale
+
+172.220.1
+
+2 Gli aventi diritto alle rendite possono essere lasciati presso PUBLICA o presso la
+
+precedente cassa di previdenza se lo richiedono gli interessi della Confederazione
+allo scorporo o alla modifica dello statuto.
+3 Il datore di lavoro competente per gli assicurati attivi dopo lo scorporo o la modifi-
+
+ca dello statuto è competente anche per il finanziamento degli obblighi del datore di
+lavoro nei confronti degli aventi diritto alle rendite lasciati nella cassa precedente.
+Egli compensa a PUBLICA l’eventuale svantaggio finanziario derivante da questi
+aventi diritto e non coperto dal patrimonio a disposizione.
+4 La Confederazione può assumere il finanziamento di questi obblighi se il Consiglio
+
+federale era il datore di lavoro precedente e nessuna legge prevede altrimenti.
+Art. 32g
+
+Finanziamento della previdenza
+
+1 I contributi dei datori di lavoro alla previdenza per la vecchiaia, all’assicurazione
+
+contro i rischi e alle rendite transitorie raggiungono nel complesso almeno l’11 e al
+massimo il 13,5 per cento della massa salariale assicurabile. Il loro importo dipende
+dalla struttura del rischio e dell’età degli assicurati nella cassa di previdenza, dalle
+possibilità di redditività a lungo termine, dalla modifica del tasso d’interesse tecnico
+e dalla situazione economica del datore di lavoro.
+2 I datori di lavoro stabiliscono i loro contributi dopo aver consultato l’organo parite-
+
+tico della cassa di previdenza.
+3 I contributi dei datori di lavoro e dei lavoratori sono graduati secondo l’età degli
+
+assicurati.
+4I
+
+regolamenti della previdenza possono prevedere, nell’ambito dell’articolo 66
+capoverso 1 della legge federale del 25 giugno 198229 sulla previdenza professionale
+per la vecchiaia, i superstiti e l’invalidità (LPP) e dell’articolo 331 capoverso 3
+CO30, deroghe al finanziamento paritetico, segnatamente per il finanziamento delle
+prestazioni per i rischi e delle prestazioni di vecchiaia di particolari categorie di
+personale.
+5 È considerato salario assicurabile il salario sottoposto all’AVS inclusi i supplemen-
+
+ti di cui all’articolo 15. Non sono considerati salario assicurabile i rimborsi di spese
+e le compensazioni di prestazioni come il lavoro supplementare o straordinario, i
+picchetti, il lavoro notturno o il lavoro a turni.
+6 Il salario coordinato è determinato tenendo conto del tasso d’occupazione della
+
+persona impiegata. L’importo di coordinamento può essere stabilito come tasso percentuale del salario sottoposto all’AVS.
+7 Il guadagno assicurato corrisponde al salario annuo assicurabile, dopo deduzione
+
+dell’importo di coordinamento.
+
+29
+30
+
+RS 831.40
+RS 220
+
+17
+
+172.220.1
+Art. 32h
+
+Personale federale
+
+Riscossione dei contributi dei datori di lavoro
+
+I datori di lavoro riscuotono i contributi dovuti a PUBLICA presso le loro unità
+amministrative sotto forma di un contributo indipendente dall’età delle persone
+impiegate calcolato sulla somma del guadagno assicurato. Questa disposizione non
+si applica ai datori di lavoro di cui all’articolo 32a capoverso 2.
+Art. 32i
+
+Previdenza per la vecchiaia
+
+1 L’obbligo contributivo per la previdenza per la vecchiaia nel sistema del primato
+
+dei contributi inizia il 1° gennaio dopo il compimento del 21° anno d’età e dura sino
+alla fine dell’obbligo contributivo conformemente alla LAVS31.
+2 I regolamenti della previdenza possono prevedere che dopo la fine dell’obbligo
+
+contributivo i contributi della previdenza per la vecchiaia sono costitutivi di rendita
+fino al compimento del 70° anno d’età.
+3 L’assicurato che cessa il rapporto di lavoro o riduce il grado di occupazione tra il
+
+compimento del 60° e del 70° anno d’età può esigere il versamento della corrispondente rendita di vecchiaia o rendita parziale.
+4 La prestazione regolamentare di vecchiaia risulta dai contributi versati e dai redditi
+patrimoniali. I tassi di conversione sono determinati secondo canoni attuariali. Il
+regolamento della previdenza disciplina la riscossione della prestazione di vecchiaia
+sotto forma di liquidazione in capitale e alla fine dell’obbligo contributivo conformemente alla LAVS.
+
+Art. 32j
+
+Previdenza in caso d’invalidità e morte
+
+1 L’obbligo contributivo per i rischi di invalidità e morte inizia il 1° gennaio dopo il
+
+compimento del 17° anno di età.
+2 Le prestazioni per l’invalidità sono versate quando l’assicurato ne acquisisce il
+
+diritto conformemente all’articolo 23 LPP32 e quando cessa il versamento del salario
+da parte del datore di lavoro per conclusione del rapporto d’impiego oppure quando
+cessano le prestazioni assicurative sostitutive. Nella misura in cui il datore di lavoro
+assuma il pieno finanziamento delle rendite, PUBLICA versa rendite d’invalidità se
+un esame medico attesta che vi è soltanto invalidità professionale e la reintegrazione
+non ha avuto successo.
+3 Le prestazioni in caso d’invalidità e morte si basano sull’avere di vecchiaia pro-
+
+spettivo, che può essere acquisito fino alla fine dell’obbligo contributivo conformemente alla LAVS33. La determinazione di tale avere si effettua applicando un tasso
+d’interesse reale dell’1,5 per cento. I contratti d’affiliazione possono prevedere tassi
+d’interesse più elevati.
+
+31
+32
+33
+
+18
+
+RS 831.10
+RS 831.40
+RS 831.10
+
+Legge sul personale federale
+
+Art. 32k
+
+172.220.1
+
+Rendita transitoria e prestazioni complementari del datore di lavoro
+
+1 In caso di pensionamento prima della fine dell’obbligo contributivo conformemen-
+
+te alla LAVS34, i regolamenti della previdenza prevedono, fino alla rendita di vecchiaia, una rendita transitoria.
+2 La rendita transitoria è finanziata dal datore di lavoro e dall’assicurato nell’ambito
+
+di una procedura di copertura del capitale. Il datore di lavoro partecipa al finanziamento in ragione del 50 per cento al massimo. La quota del datore di lavoro può
+essere aumentata a favore degli assicurati di determinate categorie di personale
+oppure per motivi sociali.
+3 In aggiunta alle prestazioni di PUBLICA, il Consiglio federale può prevedere, per
+
+determinate categorie di personale che non possono restare in servizio fino all’età di
+pensionamento ordinaria, una prestazione supplementare di durata determinata
+finanziata e versata dal datore di lavoro.
+Art. 32l
+
+Adeguamento delle rendite al rincaro mediante i redditi
+patrimoniali di PUBLICA
+
+1 L’organo
+
+paritetico della cassa di previdenza decide l’entità dell’adeguamento
+delle rendite al rincaro in funzione del reddito patrimoniale disponibile a tale scopo.
+L’adeguamento al rincaro può essere operato soltanto dopo che sia stata costituita
+una riserva di fluttuazione di almeno il 15 per cento.
+
+2 Nella cassa di previdenza della Confederazione la decisione dell’organo paritetico
+
+vale per tutti i datori di lavoro. Non ha conseguenze per gli ex impiegati federali che
+al momento dell’adeguamento ricevono le loro rendite da un istituto di previdenza
+che non sia PUBLICA oppure da un’altra cassa previdenziale che fa parte di
+PUBLICA. La decisione non incide nemmeno sugli aventi diritto alle rendite che
+fanno parte di un effettivo chiuso (art. 23 cpv. 2, secondo per. della L del 20 dic.
+200635 su PUBLICA) fintanto ch’essi non siano trasferiti nella Cassa di previdenza
+della Confederazione secondo l’articolo 24 capoverso 4 della legge del 20 dicembre
+2006 su PUBLICA.
+Art. 32m
+
+Adeguamento straordinario delle rendite al rincaro da parte dei
+datori di lavoro
+
+1 Se i redditi patrimoniali della cassa di previdenza non consentono alcun adegua-
+
+mento al rincaro o soltanto un adeguamento insufficiente, i datori di lavoro possono
+decidere un congruo adeguamento straordinario al rincaro delle pensioni dei loro ex
+impiegati. Per i datori di lavoro che appartengono alla cassa di previdenza della
+Confederazione decide il Consiglio federale.
+2 La decisione dei datori di lavoro di cui al capoverso 1 non ha conseguenze per:
+
+a.
+
+34
+35
+
+gli ex impiegati federali che al momento dell’adeguamento straordinario
+ricevono le loro rendite da un istituto di previdenza che non sia PUBLICA
+oppure da un’altra cassa previdenziale che fa parte di PUBLICA o dipendoRS 831.10
+RS 172.222.1
+
+19
+
+172.220.1
+
+Personale federale
+
+no da un altro datore di lavoro affiliato a PUBLICA nel quadro di una cassa
+di previdenza comune ai sensi dell’articolo 32d capoversi 1 e 2; e
+b.
+
+gli aventi diritto alle rendite che fanno parte di un effettivo chiuso (art. 23
+cpv. 2, secondo periodo della L del 20 dic. 200636 su PUBLICA).
+
+3 I datori di lavoro rimborsano a PUBLICA il capitale di copertura necessario per il
+
+finanziamento dell’adeguamento straordinario al rincaro.
+4 Non hanno diritto all’adeguamento straordinario al rincaro gli aventi diritto alle
+
+rendite che sono rimasti affiliati su base volontaria (art. 6 cpv. 3 degli Statuti della
+CPC del 24 ago. 199437 e art. 10 dell'O del 25 apr. 200138 concernente l'assicurazione nel piano di base della Cassa pensioni della Confederazione, OCPC 1) oppure che
+hanno mantenuto su base volontaria il guadagno assicurato soppresso dopo una
+diminuzione dello stipendio a causa di una riduzione del grado di occupazione
+oppure a causa di una modifica delle condizioni di servizio (art. 25 cpv. 2 e 3 degli
+Statuti della CPC e art. 71 cpv. 2–4 OCPC 1).
+
 Sezione 5: Partecipazione e collaborazione con gli interlocutori sociali
 Art. 33
 1 I datori di lavoro informano tempestivamente ed esaustivamente il personale e le
@@ -1067,13 +1391,29 @@ e.
 
 per questioni legate alla sicurezza sul lavoro o ai provvedimenti sull’igiene
 del lavoro in virtù dell’articolo 6 capoverso 3 della legge sul lavoro del
-13 marzo 196426.
+13 marzo 196439.
 
 3 I datori di lavoro conducono trattative con le organizzazioni del personale.
 4 Le disposizioni d’esecuzione disciplinano la partecipazione del personale e delle
 
 sue organizzazioni. Possono prevedere organi di consultazione, di conciliazione e di
 decisione, la cui composizione può essere paritetica.
+
+36
+37
+38
+39
+
+20
+
+RS 172.222.1
+[RU 1995 533 3705, 1999 2451. RU 2004 301 art. 1]
+RS 172.222.034.1
+RS 822.11
+
+Legge sul personale federale
+
+172.220.1
 
 Sezione 6: Procedura
 Art. 34
@@ -1086,17 +1426,7 @@ il datore di lavoro pronuncia una decisione.
 2 La procedura in prima istanza nonché la procedura di ricorso in virtù degli arti-
 
 coli 35 e 36 sono gratuite, tranne nei casi di temerarietà.
-
-26
-
-RS 822.11
-
-15
-
-172.220.1
 Art. 35
-
-Personale federale
 
 Ricorso interno
 
@@ -1108,7 +1438,7 @@ ricorso designate nelle disposizioni d’esecuzione.
 rale e dei dipartimenti come pure le decisioni della Delegazione amministrativa e del
 Segretario generale dell’Assemblea federale. Il Consiglio federale può escludere
 mediante ordinanza altre decisioni in prima istanza.
-Art. 3627
+Art. 3640
 
 Autorità giudiziarie di ricorso
 
@@ -1119,7 +1449,7 @@ colo 35 capoverso 1 nonché le decisioni degli organi di cui all’articolo 35 c
 
 federale sono giudicati da una commissione di ricorso composta dei presidenti dei
 tribunali amministrativi dei Cantoni di Vaud, Lucerna e Ticino. In caso di impedimento di un membro, si applicano le norme applicabili al tribunale amministrativo in
-cui lavora il membro impedito. La procedura è retta dalla legge del 17 giugno 200528
+cui lavora il membro impedito. La procedura è retta dalla legge del 17 giugno 200541
 sul Tribunale amministrativo federale. La commissione è presieduta dal membro la
 cui lingua di lavoro è quella in cui si svolge la procedura.
 3 I ricorsi contro decisioni concernenti un rapporto di lavoro presso il Tribunale
@@ -1128,12 +1458,28 @@ penale federale sono giudicati dal Tribunale amministrativo federale.
 4 I ricorsi contro decisioni concernenti un rapporto di lavoro presso il Tribunale
 
 amministrativo federale sono giudicati dal Tribunale penale federale.
-Art. 36a29
+Art. 36a42
 
 Controversie su componenti salariali al merito
 
 Nelle controversie concernenti componenti salariali al merito il ricorso a un’autorità
 giudiziaria (art. 36) è ammissibile soltanto per violazione della parità dei sessi.
+
+40
+41
+42
+
+Nuovo testo giusta il n. 12 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 173.32
+Introdotto dal n. 12 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+
+21
+
+172.220.1
+
+Personale federale
 
 Sezione 7: Disposizioni d’esecuzione
 Art. 37
@@ -1144,23 +1490,6 @@ Disposizioni d’esecuzione
 
 non limitino l’autonomia di cui i datori di lavoro necessitano per adempiere i loro
 compiti.
-
-27
-28
-29
-
-16
-
-Nuovo testo giusta il n. 12 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-RS 173.32
-Introdotto dal n. 12 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-in vigore dal 1° gen. 2007 (RS 173.32).
-
-Legge sul personale federale
-
-172.220.1
-
 2 Le disposizioni d’esecuzione di cui al capoverso 1 sono applicabili anche al personale dei Servizi del Parlamento e del Tribunale federale, per quanto l’Assemblea
 federale o il Tribunale federale non emanino per il loro personale disposizioni completive o divergenti.
 3 Il Consiglio federale può delegare ai datori di lavoro la competenza di emanare
@@ -1187,7 +1516,7 @@ piano sociale nel quadro del contratto collettivo. Le parti possono conferire al
 a.
 
 organi che decidono, invece degli organi statali ordinari, sulle controversie
-tra le parti del CCL; per quanto il CCL non preveda nessun organo contrattuale per la composizione di controversie, il Tribunale amministrativo federale decide in ultima istanza sulle controversie tra le parti del CCL;30
+tra le parti del CCL; per quanto il CCL non preveda nessun organo contrattuale per la composizione di controversie, il Tribunale amministrativo federale decide in ultima istanza sulle controversie tra le parti del CCL;43
 
 b.
 
@@ -1198,29 +1527,24 @@ la riscossione di contributi per l’esecuzione del CCL.
 controverse adiscono una commissione di conciliazione. Quest’ultima sottopone loro
 proposte di soluzione.
 
+43
+
+22
+
+Nuovo testo del secondo membro del per. giusta il n. 12 dell’all. alla L del
+17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007
+(RS 173.32).
+
+Legge sul personale federale
+
+172.220.1
+
 Sezione 8: Disposizioni finali
 Art. 39
 
 Diritto previgente: abrogazione
 
-1 L’ordinamento dei funzionari del 30 giugno 192731 è abrogato.
-
-30
-
-31
-
-Nuovo testo del secondo membro del per. giusta il n. 12 dell’all. alla L del
-17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007
-(RS 173.32).
-RS 172.221.10. L’ordinamento dei funzionari è abrogato. Solo gli art. 6, cpv. 3, 14a e 36,
-cpv. 2 dell’ordinamento permangono in vigore (art. 2 e 3 dell’O del 3 lug. 2001 concernente l’entrata in vigore della LPers per l’Amministrazione federale - RS 172.220.111.2).
-
-17
-
-172.220.1
-
-Personale federale
-
+1 L’ordinamento dei funzionari del 30 giugno 192744 è abrogato.
 2 L’articolo 48 capoversi 1–5ter dell’ordinamento dei funzionari del 30 giugno 1927
 
 resta in vigore.
@@ -1231,12 +1555,12 @@ Art. 40
 
 Modifica del diritto vigente
 
-1. La legge federale del 20 dicembre 196832 sulla procedura amministrativa è modificata come segue:
+1. La legge federale del 20 dicembre 196845 sulla procedura amministrativa è modificata come segue:
 Ingresso
 ...
 Art. 71c cpv. 4
 ...
-2. La legge federale del 6 ottobre 198933 concernente la retribuzione e la previdenza
+2. La legge federale del 6 ottobre 198946 concernente la retribuzione e la previdenza
 professionale dei magistrati è modificata come segue:
 Ingresso
 ...
@@ -1244,41 +1568,31 @@ Art. 1 cpv. 1 e 4
 1 ...
 4 Abrogato
 
-3. La legge federale del 16 dicembre 194334 sull’organizzazione giudiziaria è
+44
+
+45
+46
+
+RS 172.221.10. L’ordinamento dei funzionari è abrogato. Solo gli art. 6, cpv. 3, 14a e 36,
+cpv. 2 dell’ordinamento permangono in vigore (art. 2 e 3 dell’O del 3 lug. 2001 concernente l’entrata in vigore della LPers per l’Amministrazione federale - RS 172.220.111.2).
+RS 172.021. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 172.121. Le modifiche qui appresso sono inserite nella L menzionata.
+
+23
+
+172.220.1
+
+Personale federale
+
+3. La legge federale del 16 dicembre 194347 sull’organizzazione giudiziaria è
 modificata come segue:
 Ingresso
 ...
 Art. 100 cpv. 1 lett. e
 ...
-
-32
-33
-34
-
-18
-
-RS 172.021. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 172.121. Le modifiche qui appresso sono inserite nella L menzionata.
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
-784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
-1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art.
-36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504
-art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1,
-1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2,
-1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1
-3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894
-art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1,
-2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719
-all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del
-17 giu. 2005 sul Tribunale federale (RS 173.110).
-
-Legge sul personale federale
-
-172.220.1
-
 Art. 104 lett. c n. 2
 Abrogato
-4. La legge federale del 4 ottobre 197435 a sostegno di provvedimenti per
+4. La legge federale del 4 ottobre 197448 a sostegno di provvedimenti per
 migliorare le finanze federali è modificata come segue:
 Ingresso
 ...
@@ -1294,21 +1608,52 @@ dell’articolo 38 necessari all’applicazione della presente legge non sono in
 rapporti di lavoro sono retti:
 a.
 
+47
+
+48
+49
+
+24
+
 nei dipartimenti, nella Cancelleria federale, nelle Commissioni federali di
 ricorso e arbitrali, nel Tribunale federale nonché nei Servizi del Parlamento,
-dal regolamento degli impiegati del 10 novembre 195936;
+dal regolamento degli impiegati del 10 novembre 195949;
+
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
+784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
+1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art.
+36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504
+art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1,
+1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2,
+1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1
+3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894
+art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1,
+2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719
+all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del
+17 giu. 2005 sul Tribunale federale (RS 173.110).
+RS 611.010. Le modifiche qui appresso sono inserite nella L menzionata.
+[RU 1959 1217, 1962 300 1288, 1968 136 1639, 1971 105, 1972 196, 1973 157,
+1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
+1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
+1992 6, 1993 820 all. n. 2 1565 art. 13 cpv. 3 2819 2936, 1994 6 279 366,
+1995 9 3867 all. n. 10 5099, 1997 237 305 804, 1998 732, 1999 584, 2000 457 all. 2958.
+RU 2001 2197 all. n. I 4]
+
+Legge sul personale federale
+
+172.220.1
 
 b.
 
-presso le FFS, dal regolamento degli impiegati delle FFS del 2 luglio 199337;
+presso le FFS, dal regolamento degli impiegati delle FFS del 2 luglio 199350;
 
 c.
 
-presso la Posta svizzera, dal regolamento degli impiegati PTT38;
+presso la Posta svizzera, dal regolamento degli impiegati PTT51;
 
 2 Il Consiglio federale può dichiarare applicabili, per una durata limitata, altri atti
 
-legislativi basati sull’ordinamento dei funzionari del 30 giugno 192739.
+legislativi basati sull’ordinamento dei funzionari del 30 giugno 192752.
 3 Se una controversia su pretese inerenti al rapporto di lavoro è stata oggetto di una
 
 decisione prima dell’entrata in vigore della presente legge, la procedura di ricorso è
@@ -1318,27 +1663,53 @@ retta dalla precedente legislazione.
 dall’ordinamento dei funzionari del 30 giugno 1927, sono automaticamente valevoli
 secondo il nuovo diritto, a meno che siano stati sciolti mediante disdetta ordinaria o
 non rielezione secondo il diritto previgente.
+Art. 41a53
 
-35
-36
+Disposizioni transitorie concernenti la modifica
+del 20 dicembre 2006
 
-37
-38
-39
+1 La preparazione del passaggio al primato dei contributi è retta dall’articolo 26 della
 
-RS 611.010. Le modifiche qui appresso sono inserite nella L menzionata.
-[RU 1959 1217, 1962 300 1288, 1968 136 1639, 1971 105, 1972 196, 1973 157,
-1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
-1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
-1992 6, 1993 820 all. n. 2 1565 art. 13 cpv. 3 2819 2936, 1994 6 279 366,
-1995 9 3867 all. n. 10 5099, 1997 237 305 804, 1998 732, 1999 584, 2000 457 all. 2958.
-RU 2001 2197 all. n. I 4]
+legge del 20 dicembre 200654 su PUBLICA. L’organo paritetico propone tempestivamente al Consiglio federale, per il tramite del Dipartimento federale delle finanze,
+le misure necessarie affinché il contratto di affiliazione, ivi compresi i regolamenti
+previdenziali, possa avere efficacia al momento dell’entrata in vigore della presente
+legge.
+2 Finché per le donne vale un’età AVS meno elevata di quella degli uomini, i rego-
+
+lamenti previdenziali prevedono di:
+a.
+
+utilizzare la stessa aliquota di conversione applicata al 65° anno di età alle
+donne che vanno in pensione tra 64° e il 65° anno compiuto di età;
+
+b.
+
+basare le prestazioni versate in caso di invalidità o di morte per gli uomini e
+le donne sulla proiezione dell’avere di vecchiaia accumulabile sino al compimento del 65° anno di età.
+
+3 I regolamenti previdenziali prevedono che durante un periodo compreso tra i cin-
+
+que e i dieci anni i datori di lavoro sgravano dall’uno al due per cento dei contributi,
+a seconda delle classi d’età, gli assicurati attivi che all’entrata in vigore delle presenti disposizioni transitorie hanno già compiuto i 45 anni di età ma non ancora i 55. I
+limiti di cui all’articolo 32g capoverso 1 e la somma totale degli averi di vecchiaia
+regolamentari non vanno comunque superati.
+
+50
+51
+52
+
+53
+54
+
 [RU 1993 2915. RU 2003 4209]
 RS 781.611/.637
 RS 172.221.10. L’ordinamento dei funzionari è abrogato. Solo gli art. 6, cpv. 3, 14a e 36,
 cpv. 2 dell’ordinamento permangono in vigore (art. 2 e 3 dell’O del 3 lug. 2001 concernente l’entrata in vigore della LPers per l’Amministrazione federale – RS 172.220.111.2).
+Introdotto dall'all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per il
+cpv. 1 (RS 172.221.1). L'entrata in vigore dei rimanenti cpv. sarà fissata ulteriormente.
+RS 172.222.1
 
-19
+25
 
 172.220.1
 Art. 42
@@ -1351,16 +1722,16 @@ Entrata in vigore
 2 Il Consiglio federale ne stabilisce l’entrata in vigore; può mettere in vigore la legge
 
 in diverse fasi temporali e gradualmente in funzione delle categorie di personale.
-Data dell’entrata in vigore per le FFS: 1° gennaio 200140
+Data dell’entrata in vigore per le FFS: 1° gennaio 200155
 per l’Amministrazione federale, le unità amministrative decentralizzate, le commissioni
-federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento41 e la Posta42:
+federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento56 e la Posta57:
 1° gennaio 2002
 
-40
-41
-42
+55
+56
+57
 
-20
+26
 
 Art. 1 cpv. 1 dell’O del 20 dic. 2000 (RS 172.220.112).
 Art. 1 cpv. 1 dell’O del 3 lug. 2001 (RS 172.220.111.2)

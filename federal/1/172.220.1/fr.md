@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Loi du 24 mars 2000 sur le personnel de la Confédération (LPers)"
 short: "LPers"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le personnel de la Confédération
 172.220.1
 
 (LPers)
-du 24 mars 2000 (Etat le 4 juillet 2006)
+du 24 mars 2000 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -1078,6 +1078,327 @@ g.
 
 l’octroi de facilités sur les produits et services fournis par la Confédération.
 
+Section 4b26 Prévoyance professionnelle
+Art. 32a
+
+Personnel assuré
+
+1 Les employés des unités administratives visés à l’art. 2, al. 1, let. a, b, e, f et g, sont
+
+assurés auprès de PUBLICA contre les conséquences économiques de la vieillesse,
+de l’invalidité et du décès.
+2 Les unités administratives de l’administration fédérale décentralisée dotées de la
+
+personnalité juridique et d’une comptabilité propre dont le personnel est régi par un
+26
+
+Introduit par l'annexe à la loi du 20 déc. 2006 relative à PUBLICA, en vigueur depuis
+le 1er mai 2007 pour l’art. 32e, l’al. 3 (RS 172.222.1). L’entrée en vigueur des autres
+dispositions sera fixée ultérieurement.
+
+15
+
+172.220.1
+
+Personnel fédéral
+
+statut dérogeant à la présente loi en vertu d’une loi spéciale, ou qui ont les compétences d’un employeur en vertu des art. 3, al. 2, et 37, al. 3, assurent également leurs
+employés auprès de PUBLICA. Elles peuvent assurer leur personnel auprès d’une
+autre institution de prévoyance si le Conseil fédéral les y autorise et qu’aucune loi
+spéciale ne prévoie d’autre solution.
+Art. 32b
+
+Employeurs
+
+1 Le Conseil fédéral est réputé employeur au sens de la loi du 20 décembre 2006
+
+relative à PUBLICA27 pour les employés visés à l’art. 32a; l’al. 2 est réservé.
+2 Les
+
+unités administratives de l’administration fédérale décentralisée dotées de
+la personnalité juridique et d’une comptabilité propre sont considérées comme
+employeur pour leur personnel.
+
+3 Le Conseil fédéral désigne les personnes qui représentent au sein de la Commis-
+
+sion de la caisse les employeurs faisant partie de la Caisse de prévoyance de la
+Confédération (art. 32d, al. 2).
+Art. 32c
+
+Affiliation à PUBLICA
+
+1 L’affiliation des employeurs à PUBLICA au sens de l’art. 4, al. 1, de la loi du
+
+20 décembre 2006 relative à PUBLICA28 prend la forme d’un contrat d’affiliation
+de droit public. Le Département fédéral des finances (DFF) signe les contrats pour le
+Conseil fédéral.
+2 Les règlements de prévoyance font partie intégrante du contrat d’affiliation.
+3 Toute conclusion ou modification d’un contrat d’affiliation requiert la participation
+
+et l’approbation de l’organe paritaire. Le contrat d’affiliation de tout autre employeur que le Conseil fédéral doit de plus être approuvé par ce dernier pour avoir
+force obligatoire.
+Art. 32d
+
+Caisses de prévoyance
+
+1 Chaque employeur constitue une caisse de prévoyance pour ses employés et les
+
+bénéficiaires de rentes relevant de la prévoyance souscrite. Plusieurs employeurs
+peuvent mettre en place une caisse de prévoyance commune avec l’accord du
+Conseil fédéral.
+2 Les unités administratives de l’administration fédérale décentralisée dotées de la
+
+personnalité juridique et d’une comptabilité propre qui sont soumises à la présente
+loi sans dérogation prévue par une loi spéciale et sans compétences d’employeur au
+sens des art. 3, al. 2, et 37, al. 3, créent avec le Conseil fédéral en sa qualité d’employeur une caisse de prévoyance commune (Caisse de prévoyance de la Confédération), à moins qu’une loi spéciale ne prévoie une autre solution. Tout employeur
+faisant partie de la Caisse de prévoyance de la Confédération est partie au contrat
+commun d’affiliation.
+27
+28
+
+16
+
+RS 172.222.1
+RS 172.222.1
+
+Loi sur le personnel de la Confédération
+
+172.220.1
+
+3 Les caisses de prévoyance assument leur part des frais. Dans le cas des caisses de
+
+prévoyance communes, PUBLICA établit un décompte séparé pour chaque employeur.
+Art. 32e
+
+Organe paritaire
+
+1 Chaque caisse de prévoyance comprend un organe paritaire composé de représen-
+
+tants de l’employeur et des employés.
+2 Si plusieurs employeurs mettent en place une caisse de prévoyance commune, la
+
+représentation des employeurs et des employés au sein de l’organe paritaire est
+déterminée en fonction de la part de chaque employeur dans la réserve mathématique globale de la caisse de prévoyance.
+3 Le Conseil fédéral règle dans une ordonnance le mode de nomination des organes
+
+paritaires des caisses de prévoyance. Il peut déléguer cette compétence à des
+employeurs ne faisant pas partie de la Caisse de prévoyance de la Confédération.
+Art. 32f
+
+Résiliation de contrats d’affiliation, sortie d’unités administratives et
+changement de statut
+
+1 Si un employeur ou une unité administrative quitte PUBLICA ou une caisse de
+
+prévoyance ou change de statut juridique, les assurés actifs et les bénéficiaires de
+rentes relevant de cet employeur ou de cette unité administrative sont transférés dans
+la nouvelle institution de prévoyance ou dans la nouvelle caisse de prévoyance.
+2 Lorsque l’intérêt de la Confédération à la sortie ou au changement de statut de
+
+l’employeur ou de l’unité administrative l’exige, l’assurance des bénéficiaires de
+rentes peut être maintenue auprès de PUBLICA ou de leur précédente caisse de
+prévoyance.
+3 Après sa sortie ou son changement de statut, l’employeur dont relèvent des assurés
+actifs continue à répondre du financement des obligations patronales envers les
+bénéficiaires de rentes restés assurés auprès de PUBLICA. Il assume les pertes
+éventuelles non couvertes par la fortune et découlant du maintien des bénéficiaires
+de rentes dans PUBLICA.
+4 La Confédération peut assurer le financement de ces obligations si le Conseil
+
+fédéral était auparavant l’employeur et qu’aucune loi ne prévoie d’autre solution.
+Art. 32g
+
+Financement de la prévoyance
+
+1 Les cotisations patronales pour la prévoyance vieillesse, l’assurance risque et la
+
+rente transitoire représentent globalement au moins 11 % et au plus 13,5 % de la
+masse salariale assurable. Leur montant est déterminé en fonction de la structure des
+risques et de la structure des âges des assurés de la caisse de prévoyance, des perspectives de rendement à long terme, de la modification du taux d’intérêt technique et
+de la situation économique des employeurs.
+2 L’employeur fixe le montant de sa cotisation après avoir entendu l’organe paritaire
+
+de sa caisse de prévoyance.
+
+17
+
+172.220.1
+
+Personnel fédéral
+
+3 Les cotisations patronales et salariales sont échelonnées en fonction de l’âge des
+
+assurés.
+4 Les règlements de prévoyance peuvent prévoir des dérogations au financement
+
+paritaire dans le cadre de l’art. 66, al. 1, de la loi fédérale du 25 juin 1982 sur la
+prévoyance professionnelle vieillesse, survivants et invalidité (LPP)29 et de l’art.
+331, al. 3, CO30 notamment en ce qui concerne le financement des prestations pour
+risques et des prestations de vieillesse pour des catégories de personnel particulières.
+5 Le salaire assurable comprend le salaire soumis à l’AVS et les suppléments visés à
+
+l’art. 15. Ne font pas partie du salaire assurable les indemnités versées au titre du
+remboursement de frais, ni les indemnités versées pour des prestations telles que les
+heures d’appoint, les heures supplémentaires, le service de permanence, le travail de
+nuit ou le travail en équipes.
+6 La
+
+détermination du salaire coordonné s’effectue en tenant compte du taux
+d’occupation de la personne employée. Le montant de coordination peut être défini
+en tant que pourcentage du salaire soumis à l’AVS.
+
+7 Le gain assuré correspond au salaire annuel assurable, déduction faite du montant
+
+de coordination.
+Art. 32h
+
+Prélèvement des cotisations patronales
+
+Les employeurs prélèvent auprès de leurs unités administratives respectives les
+cotisations patronales dues à PUBLICA sur la somme des gains assurés, sous la
+forme d’une contribution indépendante de l’âge des employés. Cette disposition ne
+s’applique pas aux employeurs visés à l’art. 32a, al. 2.
+Art. 32i
+
+Prévoyance vieillesse
+
+1 L’obligation de cotiser à la prévoyance professionnelle de vieillesse en primauté de
+
+cotisations commence le 1er janvier de l’année suivant celle où la personne a eu
+21 ans et prend fin à l’âge où cesse l’obligation de cotiser selon la LAVS31.
+2 Les règlements de prévoyance peuvent prévoir que les cotisations versées à la
+prévoyance vieillesse sont constitutives de rente jusqu’à l’âge de 70 ans.
+3 L’assuré peut exiger le versement de la rente de vieillesse ou de la rente partielle
+
+de vieillesse lorsque ses rapports de travail cessent entre 60 et 70 ans ou que son
+taux d’occupation diminue.
+4 Les prestations de vieillesse réglementaires dépendent des cotisations versées et
+
+des revenus de la fortune. Les taux de conversion sont fixés de manière actuarielle.
+Le règlement sur la prévoyance précise les modalités de perception des prestations
+de vieillesse sous forme de capital ou sous forme de rentes perçues dès l’âge où
+cesse l’obligation de cotiser selon la LAVS.
+
+29
+30
+31
+
+18
+
+RS 831.40
+RS 220
+RS 831.10
+
+Loi sur le personnel de la Confédération
+
+Art. 32j
+
+172.220.1
+
+Prévoyance invalidité ou décès
+
+1 L’obligation de cotiser pour les risques de décès et d’invalidité commence le
+
+1er janvier de l’année qui suit celle où la personne a eu 17 ans.
+2 L’assuré perçoit des prestations d’invalidité lorsqu’il y a droit en vertu de l’art. 23
+
+LPP32 et qu’il ne reçoit plus de salaire de son employeur du fait de la cessation des
+rapports de travail ni de prestations d’assurance remplaçant le salaire. PUBLICA
+verse des rentes d’invalidité lorsque les examens médicaux ne révèlent qu’une
+invalidité professionnelle, pour autant que l’employeur prenne intégralement à sa
+charge le financement de ces rentes et que les efforts de réinsertion ne donnent
+aucun résultat.
+3 Les prestations versées en cas d’invalidité ou de décès se basent sur la projection
+
+relative à l’avoir de vieillesse pouvant être accumulé jusqu’à l’âge où cesse
+l’obligation de cotiser selon la LAVS33. La projection de cet avoir s’effectue sur la
+base d’un taux d’intérêt réel de 1,5 %. Les contrats d’affiliation peuvent prévoir des
+taux d’intérêt plus élevés.
+Art. 32k
+
+Rente transitoire et prestations complémentaires de l’employeur
+
+1 Les règlements de prévoyance prévoient le versement d’une rente transitoire com-
+
+plétant la rente de vieillesse aux personnes qui prennent leur retraite avant l’âge où
+cesse l’obligation de cotiser selon la LAVS34.
+2 La rente transitoire est financée par l’employeur et par l’assuré selon un système de
+
+capitalisation. L’employeur participe au financement jusqu’à concurrence de 50 %.
+La part de l’employeur peut être augmentée en faveur d’assurés de certaines catégories de personnel ou pour des raisons sociales.
+3 Le Conseil fédéral peut prévoir l’octroi temporaire d’une prestation, financée et
+
+versée par l’employeur, complétant les prestations de PUBLICA pour certaines
+catégories d’employés qui ne peuvent pas rester en fonction jusqu’à l’âge ordinaire
+de la retraite.
+Art. 32l
+
+Adaptation des rentes au renchérissement en fonction des revenus
+de la fortune de PUBLICA
+
+1 L’organe paritaire de la caisse de prévoyance fixe l’adaptation des rentes au ren-
+
+chérissement en fonction des revenus de la fortune disponibles à cet effet. Il ne peut
+être procédé à aucune adaptation des rentes au renchérissement avant la constitution
+d’une réserve de couverture des risques de fluctuation de 15 % au moins.
+2 L’adaptation des rentes de la Caisse de prévoyance de la Confédération s’applique
+
+à tous les employeurs. Elle est sans effet pour les anciens employés de la Confédération qui, au moment de l’adaptation, perçoivent une rente d’une institution de prévoyance autre que PUBLICA ou d’une autre caisse de prévoyance faisant partie de
+PUBLICA. De même, la décision est sans effet pour les membres d’un effectif fermé
+32
+33
+34
+
+RS 831.40
+RS 831.10
+RS 831.10
+
+19
+
+172.220.1
+
+Personnel fédéral
+
+de bénéficiaires de rentes (art. 23, al. 2, in fine, de la loi du 20 déc. 2006 relative à
+PUBLICA35), pour autant que ces bénéficiaires de rentes n’aient pas été transférés
+selon l’art. 24, al. 4, de la loi du 20 décembre 2006 relative à PUBLICA, à la caisse
+de prévoyance de la Confédération.
+Art. 32m
+
+Adaptation extraordinaire des rentes au renchérissement
+par les employeurs
+
+1 Si les revenus de la fortune de la caisse de prévoyance ne permettent pas d’adapter,
+
+ou ne permettent pas d’adapter suffisamment, les rentes au renchérissement, les
+employeurs peuvent décider d’accorder une adaptation extraordinaire adéquate des
+rentes de ses anciens employés. Le Conseil fédéral statue sur l’adaptation extraordinaire des rentes octroyées par la Caisse de prévoyance de la Confédération.
+2 La décision des employeurs visée à l’al. 1 est sans effet pour:
+
+a.
+
+les anciens employés de la Confédération qui, au moment de l’adaptation,
+perçoivent une rente d’une institution de prévoyance autre que PUBLICA ou
+d’une autre caisse de prévoyance faisant partie de PUBLICA ou qui, au sein
+d’une caisse de prévoyance commune au sens de l’art. 32d, al. 1 et 2, sont
+bénéficiaires de rentes relevant de la prévoyance souscrite par un autre employeur affilié à PUBLICA;
+
+b.
+
+les membres d’un effectif fermé de bénéficiaires de rentes (art. 23, al. 2, in
+fine, de la loi du 20 déc. 2006 relative à PUBLICA36).
+
+3 Les employeurs remboursent à PUBLICA le capital nécessaire au financement de
+
+l’adaptation extraordinaire au renchérissement.
+4 Les bénéficiaires de rentes qui sont restés volontairement affiliés (art. 6, al. 3, des
+
+statuts de la CFP du 24 août 199437 et art. 10 de l’O du 25 avril 2001 relative à
+l’assurance dans le plan de base de la Caisse fédérale de pensions, OCFP 138) ou qui
+ont conservé volontairement la partie du gain assuré supprimée à la suite d’une
+diminution de salaire découlant d’une réduction du taux d’occupation ou d’un changement d’activité (art. 25, al. 2 et 3, des statuts de la CFP du 24 août 1994 et art. 71,
+al. 2 à 4, OCFP 1) n’ont pas droit à l’adaptation extraordinaire au renchérissement.
+
 Section 5
 
 Participation et partenariat social
@@ -1088,6 +1409,21 @@ Art. 33
 sentent toutes les informations relatives aux questions importantes en matière de
 personnel.
 2 Il consulte le personnel et les associations qui le représentent, notamment:
+35
+36
+37
+38
+
+20
+
+RS 172.222.1
+RS 172.222.1
+[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
+RS 172.222.034.1
+
+Loi sur le personnel de la Confédération
+
+172.220.1
 
 a.
 
@@ -1096,12 +1432,6 @@ avant que la présente loi ne soit modifiée;
 b.
 
 avant que des dispositions d’exécution ne soient édictées;
-
-15
-
-172.220.1
-
-Personnel fédéral
 
 c.
 
@@ -1114,7 +1444,7 @@ avant de transférer à un tiers des domaines de l’administration, une entrepr
 e.
 
 sur les questions relatives à la sécurité au travail et aux mesures d’hygiène
-visées à l’art. 6, al. 3, de la loi du 13 mars 1964 sur le travail26.
+visées à l’art. 6, al. 3, de la loi du 13 mars 1964 sur le travail39.
 
 3 Il mène des négociations avec les associations du personnel.
 4 Les dispositions d’exécution réglementent la participation du personnel et de ses
@@ -1149,7 +1479,7 @@ positions d’exécution contre les décisions de l’employeur.
 
 seil fédéral ou par les départements ainsi que les décisions de la Délégation administrative et du secrétaire général de l’Assemblée fédérale. Le Conseil fédéral peut
 étendre cette exception à d’autres décisions de première instance par voie d’ordonnance.
-Art. 3627
+Art. 3640
 
 Instances judiciaires de recours
 
@@ -1160,29 +1490,29 @@ l’art. 35, al. 1, et contre les décisions des organes visés à l’art. 35, 
 2 Les décisions qui concernent un rapport de travail au sein du Tribunal fédéral
 
 peuvent faire l’objet d’un recours devant une commission de recours composée des
-présidents des tribunaux administratifs des cantons de Vaud, de Lucerne et du Tessin. En cas d’empêchement, le remplacement est régi par les règles applicables au
-tribunal administratif dans lequel le membre concerné travaille. La procédure est
-26
-27
-
-16
+présidents des tribunaux administratifs des cantons de Vaud, de Lucerne et du Tes39
+40
 
 RS 822.11
 Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Loi sur le personnel de la Confédération
+21
 
 172.220.1
 
-régie par la loi du 17 juin 2005 sur le Tribunal administratif fédéral28. La commission est présidée par le membre dont la langue de travail est celle dans laquelle la
+Personnel fédéral
+
+sin. En cas d’empêchement, le remplacement est régi par les règles applicables au
+tribunal administratif dans lequel le membre concerné travaille. La procédure est
+régie par la loi du 17 juin 2005 sur le Tribunal administratif fédéral41. La commission est présidée par le membre dont la langue de travail est celle dans laquelle la
 procédure se déroule.
 3 Les décisions qui concernent un rapport de travail au sein du Tribunal pénal fédéral
 peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
 4 Les décisions qui concernent les rapports de travail au sein du Tribunal administra-
 
 tif fédéral peuvent faire l’objet d’un recours devant le Tribunal pénal fédéral.
-Art. 36a29
+Art. 36a42
 
 Litiges relatifs à la composante «prestation» du salaire
 
@@ -1221,18 +1551,18 @@ collective de travail (CCT) avec les associations du personnel pour leur domaine
 d’activité.
 2 En règle générale, la CCT s’applique à tout le personnel de l’employeur considéré.
 
-28
-29
+41
+42
+
+22
 
 RS 173.32
 Introduit par le ch. 12 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-17
+Loi sur le personnel de la Confédération
 
 172.220.1
-
-Personnel fédéral
 
 3 La CCT prévoit le recours à un tribunal arbitral. Ce dernier tranche lorsque les
 
@@ -1244,7 +1574,7 @@ a.
 
 que des organes à définir statueront en lieu et place des organes étatiques
 ordinaires sur les litiges entre les parties; lorsque la CCT ne prévoit pas de
-confier le règlement des litiges à des organes contractuels, le Tribunal administratif fédéral statue en dernier ressort;30
+confier le règlement des litiges à des organes contractuels, le Tribunal administratif fédéral statue en dernier ressort;43
 
 b.
 
@@ -1262,7 +1592,7 @@ Art. 39
 
 Abrogation du droit en vigueur
 
-1 Le statut des fonctionnaires du 30 juin 192731 est abrogé.
+1 Le statut des fonctionnaires du 30 juin 192744 est abrogé.
 2 L’art. 48, al. 1 à 5ter, du statut des fonctionnaires du 30 juin 1927 reste en vigueur.
 3 Le Conseil fédéral peut prévoir que d’autres dispositions du statut des fonctionnai-
 
@@ -1271,19 +1601,17 @@ Art. 40
 
 Modification du droit en vigueur
 
-1. La loi fédérale du 20 décembre 1968 sur la procédure administrative32 est modifiée comme suit:
+1. La loi fédérale du 20 décembre 1968 sur la procédure administrative45 est modifiée comme suit:
 Préambule
 ...
 Art. 71c, al. 4
 ...
 
-30
+43
 
-31
+44
 
-32
-
-18
+45
 
 Nouvelle teneur d’une partie de la phrase selon le ch. 12 de l’annexe à la loi du
 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007
@@ -1293,19 +1621,21 @@ al. 3, 14a et 36, al. 2 du statut restent en vigueur (art. 2 et 3 de l’O du 3 
 mise en vigueur de la LPers pour l’administration fédérale - RS 172.220.111.2).
 RS 172.021. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 
-Loi sur le personnel de la Confédération
+23
 
 172.220.1
 
+Personnel fédéral
+
 2. La loi fédérale du 6 octobre 1989 concernant les traitements et la prévoyance
-professionnelle des magistrats33 est modifiée comme suit:
+professionnelle des magistrats46 est modifiée comme suit:
 Préambule
 ...
 Art. 1, al. 1 et 4
 1...
 4 Abrogé
 
-3. La loi fédérale du 16 décembre 1943 d’organisation judiciaire34
+3. La loi fédérale du 16 décembre 1943 d’organisation judiciaire47
 est modifiée comme suit:
 Préambule
 ...
@@ -1314,16 +1644,18 @@ Art. 100, al. 1, let. e
 Art. 104, let. c, ch. 2
 Abrogé
 4. La loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer
-les finances fédérales35 est modifiée comme suit:
+les finances fédérales48 est modifiée comme suit:
 Préambule
 ...
 Art. 2 et 2a
 Abrogés
 
-33
-34
+46
+47
 
-35
+48
+
+24
 
 RS 172.121. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
@@ -1341,12 +1673,11 @@ annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III.
 RO 2006 1205 art. 131 al. 1]
 RS 611.010. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 
-19
+Loi sur le personnel de la Confédération
 
-172.220.1
 Art. 41
 
-Personnel fédéral
+172.220.1
 
 Dispositions transitoires
 
@@ -1356,21 +1687,21 @@ Dispositions transitoires
 l’art. 38, les rapports de travail seront régis par:
 a.
 
-le règlement des employés du 10 novembre 195936, dans les départements, à
+le règlement des employés du 10 novembre 195949, dans les départements, à
 la Chancellerie fédérale, dans les commissions fédérales de recours et
 d’arbitrage, dans le tribunal fédéral et dans les services du Parlement;
 
 b.
 
-le règlement des employés CFF du 2 juillet 199337, aux Chemins de fer fédéraux;
+le règlement des employés CFF du 2 juillet 199350, aux Chemins de fer fédéraux;
 
 c.
 
-le règlement des employés PTT38, au sein de la Poste Suisse.
+le règlement des employés PTT51, au sein de la Poste Suisse.
 
 2 Le Conseil fédéral peut maintenir en application, pour une durée limitée, d’autres
 
-actes législatifs se fondant sur le statut des fonctionnaires du 30 juin 192739.
+actes législatifs se fondant sur le statut des fonctionnaires du 30 juin 192752.
 3 Si un litige relatif à des prétentions découlant des rapports de travail a donné lieu à
 
 une décision rendue avant l’entrée en vigueur de la présente loi, la procédure de
@@ -1379,31 +1710,26 @@ recours est régie par l’ancien droit.
 
 du statut des fonctionnaires du 30 juin 1927 sont automatiquement maintenus conformément au nouveau droit à moins d’avoir été dissous par une résiliation ordinaire
 ou par une non-reconduction en vertu de l’ancien droit.
-Art. 42
+Art. 41a53
 
-Entrée en vigueur
+Dispositions transitoires relatives à la modification
+du 20 décembre 2006
 
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur; il peut mettre la loi en
+1 Les préparatifs du passage à la primauté des cotisations s’effectuent conformément
 
-vigueur par étapes ou échelonner sa mise en application par catégories de personnel.
-Date de l’entrée en vigueur
-pour les CFF: 1er janvier 200140
-pour l’administration fédérale, les unités administratives décentralisées, les commissions
-fédérales de recours et d’arbitrage, le Tribunal fédéral et les Services du Parlement:
-1er janvier 200241
-Pour la Poste: 1er janvier 200242
-36
+à l’art. 26 de la loi du 20 décembre 2006 relative à PUBLICA54. L’organe paritaire
+propose en temps voulu au DFF, à l’attention du Conseil fédéral, les mesures nécessaires pour que le contrat d’affiliation et les règlements de prévoyance puissent
+prendre effet à l’entrée en vigueur de la présente loi.
 
-37
-38
-39
+49
 
-40
-41
-42
+50
+51
+52
 
-20
+53
+
+54
 
 [RO 1959 1221, 1962 295 1276, 1968 133 1720, 1971 105, 1972 196, 1973 157,
 1974 7, 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743,
@@ -1416,6 +1742,58 @@ RS 781.611/.637
 RS 172.221.10. Le statut et ses ordonnances d’exécution sont abrogés. Seuls les art. 6,
 al. 3, 14a et 36, al. 2 du statut restent en vigueur (art. 2 et 3 de l’O du 3 juillet 2001 de
 mise en vigueur de la LPers pour l’administration fédérale – RS 172.220.111.2).
+Introduit par l'annexe à la loi du 20 déc. 2006 relative à PUBLICA, en vigueur depuis le
+1er mai 2007 pour l’al. 1 (RS 172.222.1). L’entrée en vigueur des autres alinéas sera fixée
+ultérieurement.
+RS 172.222.1
+
+25
+
+172.220.1
+
+Personnel fédéral
+
+2 Tant que l’âge donnant droit à l’AVS est plus bas pour les femmes que pour les
+
+hommes, les règlements de prévoyance prévoient:
+a.
+
+d’utiliser pour les femmes qui prennent leur retraite entre 64 et 65 ans le
+même taux de conversion que pour les personnes qui prennent leur retraite à
+65 ans;
+
+b.
+
+de déterminer les prestations versées aux femmes et aux hommes en cas
+d’invalidité ou de décès en fonction de la projection relative à l’avoir vieillesse pouvant être accumulé jusqu’à l’âge de 65 ans.
+
+3 Les règlements de prévoyance prévoient que les employeurs déchargent de leurs
+
+cotisations pendant 5 à 10 ans les assurés actifs qui ont entre 45 et 55 ans au moment
+de l’entrée en vigueur de la présente loi, dans une proportion se situant entre 1 et
+2 % de ces cotisations en fonction de l’âge des assurés. La fourchette des cotisations
+visée à l’art. 32g, al. 1, et le montant total des bonifications de vieillesse réglementaires ne doivent toutefois pas être dépassés.
+Art. 42
+
+Entrée en vigueur
+
+1 La présente loi est sujette au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur; il peut mettre la loi en
+
+vigueur par étapes ou échelonner sa mise en application par catégories de personnel.
+Date de l’entrée en vigueur
+pour les CFF: 1er janvier 200155
+pour l’administration fédérale, les unités administratives décentralisées, les commissions
+fédérales de recours et d’arbitrage, le Tribunal fédéral et les Services du Parlement:
+1er janvier 200256
+Pour la Poste: 1er janvier 200257
+
+55
+56
+57
+
+26
+
 Art. 1 al. 1 de l’O du 20 déc. 2000 (RS 172.220.112).
 Art. 1 al. 1 de l’O du 3 juillet 2001 (RS 172.220.111.2)
 Art. 1 al. 1 de l’O du 21 nov. 2001 (RS 172.220.116)

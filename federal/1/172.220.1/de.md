@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Bundespersonalgesetz vom 24. März 2000 (BPG)"
 short: "BPG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalgesetz
 172.220.1
 
 (BPG)
-vom 24. März 2000 (Stand am 4. Juli 2006)
+vom 24. März 2000 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -1064,6 +1064,326 @@ seit 1. Jan. 2007 (SR 211.231).
 
 Gesetz
 
+4b. Abschnitt:26 Berufliche Vorsorge
+Art. 32a
+
+Versichertes Personal
+
+1 Angestellte der Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstaben a, b, e, f
+
+und g, sind bei PUBLICA gegen die wirtschaftlichen Folgen von Alter, Invalidität
+und Tod versichert.
+2 Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechtsper-
+
+sönlichkeit und eigener Rechnung, die gestützt auf ein Spezialgesetz ein von diesem
+Gesetz abweichendes Personalstatut oder gemäss Artikel 3 Absatz 2 und Artikel 37
+Absatz 3 eigene personalrechtliche Arbeitgeberbefugnisse haben, versichern ihre
+Angestellten ebenfalls bei PUBLICA. Sie können ihr Personal bei einer anderen
+Vorsorgeeinrichtung versichern, wenn der Bundesrat sie dazu ermächtigt und die
+spezialgesetzlichen Bestimmungen nichts anderes vorsehen.
+Art. 32b
+
+Arbeitgeber
+
+1 Der
+
+Bundesrat gilt als Arbeitgeber im Sinne des PUBLICA-Gesetzes vom
+20. Dezember 200627 für die Angestellten nach Artikel 32a; Absatz 2 ist vorbehalten.
+2 Die Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechts-
+
+persönlichkeit und eigener Rechnung sind Arbeitgeber für ihre Angestellten.
+3 Der Bundesrat bestimmt die Arbeitgebervertreter und Arbeitgebervertreterinnen
+
+des Vorsorgewerks Bund (Art. 32d Abs. 2) in der Kassenkommission.
+Art. 32c
+
+Anschluss an PUBLICA
+
+1 Der
+
+Anschluss der Arbeitgeber an PUBLICA nach Artikel 4 Absatz 1 des
+PUBLICA-Gesetzes vom 20. Dezember 200628 erfolgt über einen öffentlichrechtlichen Anschlussvertrag. Für den Bundesrat erfolgt die Vertragsunterzeichnung
+durch das Eidgenössische Finanzdepartement (EFD).
+2 Die Vorsorgereglemente bilden Bestandteil des Anschlussvertrages.
+3 Der Abschluss und die Änderung des Anschlussvertrages bedarf der Mitwirkung
+
+und der Zustimmung des paritätischen Organs. Anschlussverträge von anderen
+Arbeitgebern als dem Bundesrat bedürfen zu ihrer Rechtsverbindlichkeit zudem der
+Genehmigung durch den Bundesrat.
+
+26
+
+27
+28
+
+Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit 1. Mai
+2007 für Art. 32e Abs. 3 ( SR 172.222.1). Das Inkrafttreten der übrigen Bestimmungen
+wird zu einem späteren Zeitpunkt festgesetzt.
+SR 172.222.1
+SR 172.222.1
+
+15
+
+172.220.1
+Art. 32d
+
+Bundespersonal
+
+Vorsorgewerke
+
+1 Die Arbeitgeber bilden zusammen mit ihren Angestellten und den zugeordneten
+
+Rentenbeziehenden je eigene Vorsorgewerke. Mehrere Arbeitgeber können mit
+Zustimmung des Bundesrats ein gemeinschaftliches Vorsorgewerk bilden.
+2 Die Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechts-
+
+persönlichkeit und mit eigener Rechnung, die ohne spezialgesetzliche Abweichungen und ohne eigene personalrechtliche Arbeitgeberbefugnisse nach den Artikeln 3
+Absatz 2 und 37 Absatz 3 diesem Gesetz unterstellt sind, bilden mit dem Arbeitgeber Bundesrat ein gemeinschaftliches Vorsorgewerk (Vorsorgewerk Bund), sofern
+die spezialgesetzlichen Vorschriften nichts anderes vorsehen. Jeder Arbeitgeber des
+Vorsorgewerks Bund ist Vertragspartei des gemeinschaftlichen Anschlussvertrages.
+3 Die Vorsorgewerke tragen die auf sie entfallenden Kosten selber. Bei gemein-
+
+schaftlichen Vorsorgewerken stellt PUBLICA nach Arbeitgebern getrennt Rechnung.
+Art. 32e
+
+Paritätisches Organ
+
+1 Für jedes Vorsorgewerk besteht ein paritätisches Organ, das aus Vertreterinnen
+
+und Vertretern des Arbeitgebers und der Angestellten zusammengesetzt ist.
+2 Bilden mehrere Arbeitgeber ein gemeinschaftliches Vorsorgewerk, so richtet sich
+
+die Vertretung der Arbeitgeber und der Angestellten im paritätischen Organ nach
+dem Anteil des einzelnen Arbeitgebers am gesamten Deckungskapital des Vorsorgewerks.
+3 Der Bundesrat regelt die Wahl der paritätischen Organe der einzelnen Vorsorge-
+
+werke in einer Verordnung. Er kann den nicht zum Vorsorgewerk Bund gehörenden
+Arbeitgebern diese Befugnis übertragen.
+Art. 32f
+
+Auflösung von Anschlussverträgen, Austritt
+von Verwaltungseinheiten und Statuswechsel
+
+1 Tritt ein Arbeitgeber oder eine Verwaltungseinheit aus PUBLICA oder einem
+
+Vorsorgewerk aus oder wechselt er oder sie den rechtlichen Status, so treten die dem
+Arbeitgeber oder der Verwaltungseinheit zugeordneten aktiven Versicherten und
+Rentenbeziehenden in die neue Vorsorgeeinrichtung beziehungsweise in das neue
+Vorsorgewerk über.
+2 Die Rentenbeziehenden können bei PUBLICA beziehungsweise beim bisherigen
+
+Vorsorgewerk zurückgelassen werden, wenn die Interessen des Bundes an der
+Ausgliederung oder dem Statuswechsel dies erfordern.
+3 Der nach dem Austritt oder Statuswechsel für die aktiven Versicherten zuständige
+
+Arbeitgeber ist auch für die Finanzierung der Arbeitgeberpflichten für die zurückgelassenen Rentenbeziehenden zuständig. Er gleicht PUBLICA einen allfälligen durch
+das Zurücklassen der Rentenbeziehenden entstehenden und nicht durch das vorhandene Vermögen gedeckten finanziellen Nachteil aus.
+4 Der Bund kann die Finanzierung dieser Pflichten übernehmen, wenn der Bundesrat
+
+zuvor Arbeitgeber war und ein Gesetz nicht etwas anderes vorsieht.
+16
+
+172.220.1
+
+Gesetz
+
+Art. 32g
+
+Finanzierung der Vorsorge
+
+1 Die
+
+Beiträge der Arbeitgeber für die Altersvorsorge, Risikoversicherung und
+Überbrückungsrente betragen gesamthaft mindestens 11 und höchstens 13,5 Prozent
+der versicherbaren Lohnsumme. Ihre Höhe richtet sich nach der Risiko- und Altersstruktur der Versicherten des Vorsorgewerks, den längerfristigen Ertragsaussichten,
+der Veränderung des technischen Zinses und der wirtschaftlichen Lage des Arbeitgebers.
+
+2 Die Arbeitgeber legen ihre Beiträge nach Anhörung des paritätischen Organs der
+
+Vorsorgewerke fest.
+3 Die Arbeitgeber- und Arbeitnehmerbeiträge werden nach Alter der Versicherten
+
+gestaffelt.
+4 Die Vorsorgereglemente können im Rahmen von Artikel 66 Absatz 1 des Bundes-
+
+gesetzes vom 25. Juni 198229 über die Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und Artikel 331 Absatz 3 OR30 Abweichungen von der paritätischen
+Finanzierung vorsehen, namentlich bei der Finanzierung der Risikoleistungen und
+der Altersleistungen für besondere Personalkategorien.
+5 Als versicherbarer Lohn gelten der AHV-pflichtige Lohn und die Zuschläge nach
+
+Artikel 15. Nicht zum versicherbaren Lohn gehören der Ersatz von Auslagen und
+Abgeltungen für Leistungen wie Mehrarbeit und Überzeit, Pikett-, Nacht- oder
+Schichtarbeit.
+6 Die
+
+Festlegung des koordinierten Lohnes erfolgt unter Berücksichtigung des
+Beschäftigungsgrades der angestellten Person. Der Koordinationsbetrag kann als
+Prozentsatz des AHV-pflichtigen Lohnes festgelegt werden.
+
+7 Der versicherte Verdienst entspricht dem versicherbaren Jahreslohn, vermindert
+
+um den Koordinationsbetrag.
+Art. 32h
+
+Erhebung der Arbeitgeberbeiträge
+
+Die Arbeitgeber erheben die PUBLICA geschuldeten Arbeitgeberbeiträge bei ihren
+Verwaltungseinheiten in der Form eines vom Alter der angestellten Personen unabhängigen Beitrags auf der Summe der versicherten Verdienste. Dies gilt nicht für
+Arbeitgeber nach Artikel 32a Absatz 2.
+Art. 32i
+
+Altersvorsorge
+
+1 Die Beitragspflicht für die Altersvorsorge im Beitragsprimat beginnt am 1. Januar
+
+nach dem vollendeten 21. Altersjahr und dauert bis zum Ende der Beitragspflicht
+gemäss AHVG31.
+2 Die Vorsorgereglemente können bestimmen, dass die Beiträge an die Altersvor-
+
+sorge bis zum 70. Altersjahr rentenbildend sind.
+
+29
+30
+31
+
+SR 831.40
+SR 220
+SR 831.10
+
+17
+
+172.220.1
+
+Bundespersonal
+
+3 Beendet die versicherte Person zwischen dem vollendeten 60. und 70. Altersjahr
+
+das Arbeitsverhältnis oder reduziert sie den Beschäftigungsgrad, so kann sie die
+Ausrichtung der entsprechenden Altersrente oder Teilaltersrente verlangen.
+4 Die reglementarische Altersleistung ergibt sich aus den geleisteten Beiträgen und
+
+den Vermögenserträgen. Die Umwandlungssätze werden versicherungsmathematisch festgelegt. Das Vorsorgereglement regelt den Bezug der Altersleistung in Form
+einer Kapitalabfindung und den Bezug der Altersleistung nach dem Ende der Beitragspflicht gemäss dem AHVG.
+Art. 32j
+
+Vorsorge für Invalidität und Tod
+
+1 Die Beitragspflicht für die Risiken Tod und Invalidität beginnt am 1. Januar nach
+
+dem vollendeten 17. Altersjahr.
+2 Invalidenleistungen werden ausgerichtet, wenn die versicherte Person nach Arti-
+
+kel 23 BVG32 anspruchsberechtigt wird und die Lohnzahlungen des Arbeitgebers
+durch Beendigung des Anstellungsverhältnisses beziehungsweise die sie ersetzenden
+Versicherungsleistungen aufhören. Sofern der Arbeitgeber die volle Finanzierung
+übernimmt, richtet PUBLICA Invalidenrenten aus, wenn gemäss medizinischer
+Untersuchung lediglich eine Berufsinvalidität vorliegt und die Wiedereingliederung
+erfolglos bleibt.
+3 Die Leistungen bei Invalidität und Tod basieren auf dem projizierten Altersgut-
+
+haben, das bis zum Ende der Beitragspflicht gemäss AHVG33 erworben werden
+kann. Die Projektion dieses Guthabens erfolgt mit einem Realzins von 1,5 Prozent.
+Die Anschlussverträge können höhere Zinssätze vorsehen.
+Art. 32k
+
+Überbrückungsrente und Zusatzleistungen des Arbeitgebers
+
+1 Bei Pensionierungen vor dem Ende der Beitragspflicht gemäss AHVG34 sehen die
+
+Vorsorgereglemente eine Überbrückungsrente zur Altersrente vor.
+2 Die Überbrückungsrente wird durch den Arbeitgeber und die versicherte Person im
+
+Kapitaldeckungsverfahren finanziert. Der Arbeitgeber beteiligt sich an der Finanzierung höchstens im Umfang von 50 Prozent. Der Anteil des Arbeitgebers kann zu
+Gunsten der versicherten Person bei besonderen Personalkategorien oder aus sozialen Gründen erhöht werden.
+3 Der Bundesrat kann für bestimmte Personalkategorien, die nicht bis zum ordent-
+
+lichen Rücktrittsalter im Dienst bleiben können, eine befristete, vom Arbeitgeber
+finanzierte und ausbezahlte Zusatzleistung zu den Leistungen von PUBLICA vorsehen.
+
+32
+33
+34
+
+18
+
+SR 831.40
+SR 831.10
+SR 831.10
+
+172.220.1
+
+Gesetz
+
+Art. 32l
+
+Anpassung der Renten an die Teuerung aus Vermögenserträgen
+von PUBLICA
+
+1 Das paritätische Organ des Vorsorgewerks legt die Höhe der Teuerungsanpassung
+
+auf den Renten nach dem dafür zur Verfügung stehenden Vermögensertrag fest.
+Eine Teuerungsanpassung darf erst nach erfolgtem Aufbau einer mindestens
+15%igen Schwankungsreserve erfolgen.
+2 Im Vorsorgewerk Bund gilt der Entscheid des paritätischen Organs für alle Arbeit-
+
+geber. Er hat keine Auswirkungen auf die ehemaligen Bundesangestellten, die im
+Zeitpunkt der Anpassung ihre Rente von einer anderen Vorsorgeeinrichtung als
+PUBLICA oder von einem anderen zu PUBLICA gehörenden Vorsorgewerk beziehen. Ebenfalls keine Auswirkungen hat der Entscheid auf die Rentnerinnen und
+Rentner, die einem geschlossenen Rentnerbestand angehören (Art. 23 Abs. 2 zweiter
+Satz PUBLICA-Gesetz vom 20. Dez. 200635), solange diese Rentnerinnen und
+Rentner nicht nach Artikel 24 Absatz 4 des PUBLICA-Gesetzes vom 20. Dezember
+2006 in das Vorsorgewerk Bund überführt worden sind.
+Art. 32m
+
+Ausserordentliche Anpassung der Renten an die Teuerung
+durch die Arbeitgeber
+
+1 Erlauben die Vermögenserträge des Vorsorgewerks keine oder nur eine unge-
+
+nügende Anpassung der Renten an die Teuerung, so können die Arbeitgeber auf
+den Renten ihrer ehemaligen Angestellten eine angemessene ausserordentliche
+Teuerungsanpassung beschliessen. Für die zum Vorsorgewerk Bund gehörenden
+Arbeitgeber entscheidet der Bundesrat.
+2 Der Beschluss der Arbeitgeber nach Absatz 1 hat keine Auswirkungen:
+
+a.
+
+auf die ehemaligen Bundesangestellten, die im Zeitpunkt der ausserordentlichen Anpassung ihre Rente von einer anderen Vorsorgeeinrichtung als
+PUBLICA oder von einem anderen zu PUBLICA gehörenden Vorsorgewerk
+beziehen oder die innerhalb eines gemeinschaftlichen Vorsorgewerks nach
+Artikel 32d Absätze 1 und 2 einem anderen PUBLICA angeschlossenen
+Arbeitgeber zugeordnet sind; und
+
+b.
+
+auf die Rentnerinnen und Rentner, die einem geschlossenen Rentnerbestand
+angehören (Art. 23 Abs. 2 zweiter Satz PUBLICA-Gesetz vom 20. Dez.
+200636).
+
+3 Die Arbeitgeber vergüten PUBLICA das zur Finanzierung der ausserordentlichen
+
+Teuerungsanpassung erforderliche Deckungskapital.
+
+35
+36
+
+SR 172.222.1
+SR 172.222.1
+
+19
+
+172.220.1
+
+Bundespersonal
+
+4 Keinen Anspruch auf die ausserordentliche Teuerungsanpassung haben Renten-
+
+beziehende, die ihre Mitgliedschaft freiwillig weitergeführt (Art. 6 Abs. 3 PKBStatuten vom 24. Aug. 199437 und Art. 10 der V vom 25. April 200138 über die
+Versicherung im Kernplan der Pensionskasse des Bundes, PKBV 1) oder die den
+wegfallenden versicherten Verdienst nach einer Herabsetzung des Lohnes wegen
+Reduktion des Beschäftigungsgrades oder wegen veränderter dienstlicher Beanspruchung freiwillig beibehalten haben (Art. 25 Abs. 2 und 3 PKB-Statuten und Art. 71
+Abs. 2–4 PKBV 1).
+
 5. Abschnitt: Mitwirkung und Sozialpartnerschaft
 Art. 33
 1 Die Arbeitgeber informieren das Personal und seine Organisationen rechtzeitig und
@@ -1091,7 +1411,7 @@ Betriebsteils auf einen Dritten;
 
 e.
 
-im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 196426.
+im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 196439.
 
 3 Sie führen mit den Organisationen des Personals Verhandlungen.
 4 Die Ausführungsbestimmungen regeln die Mitwirkung des Personals und seiner
@@ -1110,6 +1430,21 @@ erlässt der Arbeitgeber eine Verfügung.
 2 Das erstinstanzliche Verfahren sowie das Beschwerdeverfahren nach den Arti-
 
 keln 35 und 36 sind kostenlos, ausser bei Mutwilligkeit.
+
+37
+38
+39
+
+20
+
+[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+SR 172.222.034.1
+SR 822.11
+
+172.220.1
+
+Gesetz
+
 Art. 35
 
 Interne Beschwerde
@@ -1122,17 +1457,7 @@ rungsbestimmungen bezeichnete interne Beschwerdeinstanz.
 temente sowie Verfügungen der Verwaltungsdelegation und des Generalsekretärs
 oder der Generalsekretärin der Bundesversammlung. Der Bundesrat kann durch
 Verordnung weitere erstinstanzliche Verfügungen ausnehmen.
-
-26
-
-SR 822.11
-
-15
-
-172.220.1
-Art. 3627
-
-Bundespersonal
+Art. 3640
 
 Richterliche Beschwerdeinstanzen
 
@@ -1147,7 +1472,7 @@ Bundesverwaltungsgericht angefochten werden.
 betreffen, beurteilt eine Rekurskommission bestehend aus den Präsidenten oder
 Präsidentinnen der Verwaltungsgerichte der Kantone Waadt, Luzern und Tessin. Im
 Verhinderungsfall kommen die Regeln zur Anwendung, die für das Verwaltungsgericht gelten, an dem das betroffene Mitglied arbeitet. Das Verfahren richtet sich
-nach dem Verwaltungsgerichtsgesetz vom 17. Juni 200528. Die Kommission wird
+nach dem Verwaltungsgerichtsgesetz vom 17. Juni 200541. Die Kommission wird
 vom Mitglied präsidiert, dessen Arbeitssprache die Sprache des Verfahrens ist.
 3 Beschwerden
 
@@ -1156,13 +1481,29 @@ gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesstrafgericht betreffen
 4 Beschwerden gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesverwal-
 
 tungsgericht betreffen, beurteilt das Bundesstrafgericht.
-Art. 36a29
+Art. 36a42
 
 Streitigkeiten über leistungsabhängige Lohnanteile
 
 In Streitigkeiten über leistungsabhängige Lohnanteile ist die Beschwerde an eine
 richterliche Instanz (Art. 36) nur zulässig, soweit sie die Gleichstellung der
 Geschlechter betrifft.
+
+40
+41
+42
+
+Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 173.32
+Eingefügt durch Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+21
+
+172.220.1
+
+Bundespersonal
 
 7. Abschnitt: Ausführungsbestimmungen
 Art. 37
@@ -1184,22 +1525,6 @@ an die Arbeitgeber, oder, wo sich dies sachlich aufdrängt, an geeignete Fachste
 4 Soweit sachliche Gründe es erfordern, können die Ausführungsbestimmungen für
 
 das Personal einzelner Arbeitgeber oder für bestimmte Personalkategorien voneinander abweichende Regelungen vorsehen.
-27
-28
-29
-
-16
-
-Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-SR 173.32
-Eingefügt durch Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-172.220.1
-
-Gesetz
-
 Art. 38
 
 Gesamtarbeitsvertrag
@@ -1218,7 +1543,7 @@ dem Schiedsgericht Entscheidbefugnisse in weiteren Fällen von Uneinigkeit über
 a.
 
 Organe, welche an Stelle der ordentlichen staatlichen Organe über Streitigkeiten zwischen den Parteien des GAV entscheiden; soweit der GAV kein
-vertragliches Streiterledigungsorgan vorsieht, entscheidet das Bundesverwaltungsgericht über Streitigkeiten zwischen den Parteien des GAV endgültig;30
+vertragliches Streiterledigungsorgan vorsieht, entscheidet das Bundesverwaltungsgericht über Streitigkeiten zwischen den Parteien des GAV endgültig;43
 
 b.
 
@@ -1229,43 +1554,40 @@ die Erhebung von Beiträgen für den Vollzug des GAV.
 der strittigen Fragen eine Schlichtungskommission an. Diese unterbreitet ihnen
 Lösungsvorschläge.
 
+43
+
+22
+
+Fassung des zweiten Teilsatzes gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes
+vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+172.220.1
+
+Gesetz
+
 8. Abschnitt: Schlussbestimmungen
 Art. 39
 
 Aufhebung bisherigen Rechts
 
-1 Das Beamtengesetz vom 30. Juni 192731 wird aufgehoben.
+1 Das Beamtengesetz vom 30. Juni 192744 wird aufgehoben.
 2 Artikel 48 Absätze 1–5ter des Beamtengesetzes vom 30. Juni 1927 bleibt weiterhin
 
 in Kraft.
 3 Der Bundesrat kann vorsehen, dass weitere Bestimmungen des Beamtengesetzes
 
 vom 30. Juni 1927 für beschränkte Zeit weiterhin in Kraft bleiben.
-
-30
-31
-
-Fassung des zweiten Teilsatzes gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes
-vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
-SR 172.221.10. Das Beamtengesetz ist aufgehoben. Die Art. 6 Abs. 3, 14a und 36 Abs. 2
-des Beamtengesetzes bleiben weiterhin in Kraft (Art. 2 und 3 der Inkraftsetzungsverordnung BPG für die Bundesverwaltung vom 3. Juli. 2001 – SR 172.220.111.2).
-
-17
-
-172.220.1
 Art. 40
-
-Bundespersonal
 
 Änderung bisherigen Rechts
 
-1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196832
+1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196845
 wird wie folgt geändert:
 Ingress
 ...
 Art. 71c Abs. 4
 ...
-2. Das Bundesgesetz vom 6. Oktober 198933 über Besoldung und berufliche
+2. Das Bundesgesetz vom 6. Oktober 198946 über Besoldung und berufliche
 Vorsorge der Magistratspersonen wird wie folgt geändert:
 Ingress
 ...
@@ -1273,22 +1595,42 @@ Art. 1 Abs. 1 und 4
 1 ...
 4 Aufgehoben
 
-3. Das Bundesrechtspflegegesetz vom 16. Dezember 194334 wird wie folgt geändert:
+44
+
+45
+46
+
+SR 172.221.10. Das Beamtengesetz ist aufgehoben. Die Art. 6 Abs. 3, 14a und 36 Abs. 2
+des Beamtengesetzes bleiben weiterhin in Kraft (Art. 2 und 3 der Inkraftsetzungsverordnung BPG für die Bundesverwaltung vom 3. Juli. 2001 – SR 172.220.111.2).
+SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 172.121. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+23
+
+172.220.1
+
+Bundespersonal
+
+3. Das Bundesrechtspflegegesetz vom 16. Dezember 194347 wird wie folgt geändert:
 Ingress
 ...
 Art. 100 Abs. 1 Bst. e
 ...
 Art. 104 Bst. c Ziff. 2
 Aufgehoben
+4. Das Bundesgesetz vom 4. Oktober 197448 über Massnahmen zur Verbesserung
+des Bundeshaushaltes wird wie folgt geändert:
+Ingress
+...
+Art. 2 und 2a
+Aufgehoben
 
-32
-33
-34
+47
 
-18
+48
 
-SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 172.121. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+24
+
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
@@ -1302,17 +1644,12 @@ Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Zi
 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7
 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
+SR 611.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 172.220.1
 
 Gesetz
 
-4. Das Bundesgesetz vom 4. Oktober 197435 über Massnahmen zur Verbesserung
-des Bundeshaushaltes wird wie folgt geändert:
-Ingress
-...
-Art. 2 und 2a
-Aufgehoben
 Art. 41
 
 Übergangsbestimmungen
@@ -1323,20 +1660,20 @@ rungsbestimmungen nach Artikel 37 oder des GAV nach Artikel 38 richtet sich das
 Arbeitsverhältnis:
 a.
 
-bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195936;
+bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195949;
 
 b.
 
 bei den Schweizerischen Bundesbahnen nach der Angestelltenordnung der
-SBB vom 2. Juli 199337;
+SBB vom 2. Juli 199350;
 
 c.
 
-bei der Schweizerischen Post nach der Angestelltenordnung Post38.
+bei der Schweizerischen Post nach der Angestelltenordnung Post51.
 
 2 Der Bundesrat kann weitere Ausführungserlasse, die sich auf das Beamtengesetz
 
-vom 30. Juni 192739 stützten, zeitlich begrenzt für anwendbar erklären.
+vom 30. Juni 192752 stützten, zeitlich begrenzt für anwendbar erklären.
 3 Wurde zu einer Streitigkeit über Ansprüche aus dem Arbeitsverhältnis vor dem
 
 Inkrafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Beschwerdeverfahren nach dem alten Recht.
@@ -1345,20 +1682,31 @@ Inkrafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Besc
 gesetz vom 30. Juni 1927 bestehen, gelten automatisch nach dem neuen Recht, es sei
 denn, sie seien durch ordentliche Kündigung oder Nichtwiederwahl gemäss altem
 Recht aufgelöst worden.
-Art. 42
+Art. 41a53
 
-Inkrafttreten
+Übergangsbestimmungen zur Änderung vom 20. Dezember 2006
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
+1 Die Vorbereitung des Wechsels zum Beitragsprimat richtet sich nach Artikel 26
 
-35
-36
+des PUBLICA-Gesetzes vom 20. Dezember 200654. Das paritätische Organ beantragt dem EFD rechtzeitig zu Handen des Bundesrates die notwendigen Massnahmen, damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den
+Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam werden kann.
+2 Solange für Frauen ein tieferes AHV-Alter als für die Männer gilt, sehen die Vor-
 
-37
-38
-39
+sorgereglemente vor:
+a.
 
-SR 611.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+49
+
+50
+51
+52
+
+53
+
+54
+
+dass für Frauen, die zwischen dem vollendeten 64. und 65. Altersjahr in
+Pension gehen, der für das Alter 65 angewendete Umwandlungssatz gilt;
 [AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
@@ -1369,27 +1717,46 @@ AS 2001 2197 Anhang Ziff. I 4]
 SR 781.611/.637
 SR 172.221.10. Das Beamtengesetz ist aufgehoben. Die Art. 6 Abs. 3, 14a und 36 Abs. 2
 des Beamtengesetzes bleiben weiterhin in Kraft (Art. 2 und 3 der Inkraftsetzungsverordnung BPG für die Bundesverwaltung vom 3. Juli. 2001 – SR 172.220.111.2).
+Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit 1. Mai
+2007 für Abs. 1 ( SR 172.222.1). Das Inkrafttreten der übrigen Abs. wird zu einem späteren Zeitpunkt festgesetzt.
+SR 172.222.1
 
-19
+25
 
 172.220.1
+b.
 
 Bundespersonal
 
+dass die Projektion der Altersguthaben zur Ermittlung der Leistungen
+bei Invalidität und Tod für Männer und Frauen bis zum vollendeten
+65. Altersjahr erfolgt.
+
+3 Die Vorsorgereglemente sehen für die aktiven Versicherten, die beim Inkrafttreten
+
+des Gesetzes das 45., aber noch nicht das 55. Altersjahr vollendet haben, vor, dass
+die Arbeitgeber während 5–10 Jahren diese Versicherten je nach Alter zwischen 1
+und höchstens 2 Prozent von ihren Beiträgen entlasten. Dabei dürfen die Beitragsbandbreiten nach Artikel 32g Absatz 1 und die Gesamtsumme der reglementarischen
+Altersgutschriften nicht überschritten werden.
+Art. 42
+
+Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten; er kann das Gesetz zeitlich und nach
 
 Personalkategorien gestaffelt in Kraft setzen.
 Datum des Inkrafttretens:
-für die SBB: 1. Januar 200140
+für die SBB: 1. Januar 200155
 für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, die eidgenössischen
-Rekurs- und Schiedskommissionen, das Bundesgericht und die Parlamentsdienste41 sowie die
-Post42: 1. Januar 2002
+Rekurs- und Schiedskommissionen, das Bundesgericht und die Parlamentsdienste56 sowie die
+Post57: 1. Januar 2002
 
-40
-41
-42
+55
+56
+57
 
-20
+26
 
 Art. 1 Abs. 1 der V vom 20. Dez. 2000 (SR 172.220.112).
 Art. 1 Abs. 1 der V vom 3. Juli 2001 (SR 172.220.111.2).
