@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51018/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/51037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -27,9 +27,9 @@ Kantonale Behörden
 
 Gerichtsbehörden.
 2 Sonderbestimmungen in anderen Erlassen bleiben vorbehalten.
-3 Private werden einer Verwaltungsbehörde gleichgestellt, soweit sie in Erfüllung der ihnen vom Kanton
+3 Private werden einer Verwaltungsbehörde gleichgestellt, soweit sie in Erfüllung der ihnen vom Kanton übertragenen
 
-übertragenen öffentlichen Aufgaben entscheiden.
+öffentlichen Aufgaben entscheiden.
 Art.
 
 2
@@ -966,8 +966,8 @@ Eingriffe in das Stimmrecht sowie Wahlen und Abstimmungen;
 c)
 
 endgültige Entscheide von Gemeinden, von anderen Körperschaften und von selbstständigen Anstalten des
-kantonalen Rechts sowie des Grossen Rats, der Regierung und der kantonalen Departemente
-in öffentlichrechtlichen Streitigkeiten.
+kantonalen Rechts sowie des Grossen Rats, der Regierung und der kantonalen Departemente in
+öffentlichrechtlichen Streitigkeiten.
 
 2 Unterliegt ein rechtsetzender Erlass der Genehmigung durch die Regierung oder ein Departement, ist die
 
@@ -1075,19 +1075,23 @@ Streitigkeiten aus öffentlichrechtlichen Verträgen;
 
 c)
 
-Entschädigungsansprüche aus rechtmässigen Handlungen öffentlichrechtlicher Körperschaften und Anstalten,
-soweit dafür eine Rechtsgrundlage besteht und keine andere Behörde bestimmt ist;
+5 Entschädigungsansprüche aus dem Staatshaftungsgesetz;
 
 d)
 
+6 Entschädigungsansprüche aus rechtmässigen Handlungen öffentlichrechtlicher Körperschaften und Anstalten,
+
+soweit dafür eine Rechtsgrundlage besteht und keine andere Behörde bestimmt ist;
+e)
+
 vermögensrechtliche Ansprüche aus öffentlichem Dienstverhältnis, soweit keine andere Behörde bestimmt ist;
 
-e)
+f)
 
 staats- und verwaltungsrechtliche Streitigkeiten, die dem Verwaltungsgericht gemäss besonderer Vorschrift zur
 Beurteilung zugewiesen sind;
 
-f)
+g
 
 Streitigkeiten, an denen die anerkannten Landeskirchen oder ihre Kirchgemeinden beteiligt sind, soweit sie von den
 Landeskirchen dem Verwaltungsgericht zugewiesen sind oder vom Staat erlassenes Recht angerufen wird.
@@ -1097,11 +1101,11 @@ Landeskirchen dem Verwaltungsgericht zugewiesen sind oder vom Staat erlassenes R
 a)
 
 Streitigkeiten im Sinn von Artikel 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge (BVG) 5 ;
+Invalidenvorsorge (BVG) 7 ;
 
 b)
 
-Streitigkeiten im Sinn von Artikel 47 des Versicherungsaufsichtsgesetzes (VAG) 6 .
+Streitigkeiten im Sinn von Artikel 47 des Versicherungsaufsichtsgesetzes (VAG) 8 .
 
 Art.
 
@@ -1155,8 +1159,8 @@ Revision
 a)
 
 die Partei nachträglich erhebliche Tatsachen oder Beweismittel entdeckt, deren rechtzeitige Beibringung ihr nicht
-möglich war;
 
+möglich war;
 b)
 
 durch ein Verbrechen oder Vergehen auf den Entscheid eingewirkt worden war;
@@ -1263,7 +1267,6 @@ Kostenvorschuss
 1 Die Behörde kann von der gesuchstellenden, der beschwerdeführenden oder der klagenden Partei einen
 
 Kostenvorschuss verlangen.
-
 2 Für die Leistung des Kostenvorschusses ist der Partei eine angemessene Frist zu setzen.
 3 Leistet die Partei den Kostenvorschuss trotz Androhung der Säumnisfolgen nicht fristgemäss, ist auf ihr Begehren nicht
 
@@ -1295,10 +1298,10 @@ Verwaltungsgericht, die einen besonders grossen Aufwand verursachen, erhöht sic
 Franken. Bei Verzicht auf ein vollständig begründetes Urteil wird die Staatsgebühr angemessen reduziert.
 3 Für Verfahren vor kantonalen Verwaltungsbehörden regelt die Regierung die Gebührenansätze für die Staatsgebühr,
 
-die Höhe der Gebühren für Ausfertigungen und Mitteilungen sowie den Ersatz der Barauslagen durch Verordnung. 7
+die Höhe der Gebühren für Ausfertigungen und Mitteilungen sowie den Ersatz der Barauslagen durch Verordnung 9 .
 4 Für Verfahren vor Verwaltungsgericht regelt das Verwaltungsgericht die Höhe der Gebühren für Ausfertigungen und
 
-Mitteilungen sowie den Ersatz der Barauslagen durch Verordnung 8 .
+Mitteilungen sowie den Ersatz der Barauslagen durch Verordnung 10 .
 Art.
 
 76
@@ -1396,7 +1399,7 @@ Zwangsmittel und Zwangsandrohung
 
 a)
 
-Schuldbetreibung nach dem Bundesgesetz über Schuldbetreibung und Konkurs 9 , wenn sie auf Geldzahlung oder
+Schuldbetreibung nach dem Bundesgesetz über Schuldbetreibung und Konkurs 11 , wenn sie auf Geldzahlung oder
 Sicherheitsleistung lauten;
 
 b)
@@ -1409,7 +1412,7 @@ unmittelbaren Zwang gegen die verpflichtete Person oder an ihren Sachen.
 
 2 Die Strafverfolgung einer verpflichteten Person bleibt vorbehalten, soweit sie im Gesetz vorgesehen ist oder von der
 
-Behörde gemäss Artikel 292 des schweizerischen Strafgesetzbuches 10 angedroht worden ist.
+Behörde gemäss Artikel 292 des schweizerischen Strafgesetzbuches 12 angedroht worden ist.
 3 Bevor die Behörde die Ersatzvornahme oder unmittelbaren Zwang anordnet, ist der verpflichteten Person eine
 
 angemessene Frist zur Erfüllung anzusetzen unter ausdrücklichem Hinweis auf die Folgen im Falle der Verweigerung.
@@ -1430,11 +1433,11 @@ Aufhebung von Erlassen
 
 a)
 
-Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden vom 9. April 1967 11 ;
+Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden vom 9. April 1967 13 ;
 
 b)
 
-Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen vom 3. Oktober 1982 12 .
+Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen vom 3. Oktober 1982 14 .
 
 2 Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz ersetzt werden, finden die entsprechenden
 
@@ -1445,8 +1448,8 @@ Art.
 
 Änderung bisherigen Rechts
 
-1 Die Änderung von Gesetzen wird im Anhang 13 geregelt.
-2 Soweit grossrätliche Verordnungen, die den Vorgaben von Artikel 32 Absatz 1 Kantonsverfassung 14 nicht
+1 Die Änderung von Gesetzen wird im Anhang 15 geregelt.
+2 Soweit grossrätliche Verordnungen, die den Vorgaben von Artikel 32 Absatz 1 Kantonsverfassung 16 nicht
 
 entsprechen, diesem Gesetz betreffend Terminologie, Rechtsmittelfrist oder Rechtsweggarantie widersprechen, kann
 der Grosse Rat sie durch Verordnung an dieses Gesetz anpassen.
@@ -1462,13 +1465,13 @@ entsprechender gesetzlicher Bestimmungen weiter:
 1.
 
 Art. 36:
+
 1 Die Behörden können für ihre Amtshandlungen den Beteiligten Kosten auferlegen.
+
 2 Haben mehrere Beteiligte eine Amtshandlung gemeinsam verlangt oder veranlasst, haften sie für die Kosten
 
 solidarisch, soweit die Behörde nichts anderes entscheidet.
 3 Die Kosten gliedern sich in:
-
-2.
 
 a)
 
@@ -1483,13 +1486,16 @@ c)
 die Barauslagen, die insbesondere Übersetzungskosten, Expertenhonorare und andere durch das Verfahren
 verursachte Aufwendungen umfassen.
 
+2.
+
 Art. 40:
+
 1 Der Rahmen für die Staatsgebühr beträgt Fr. 10.– bis Fr. 20 000.–. Die Höhe der Gebühren für Ausfertigungen und
 
 Mitteilungen sowie den Ersatz der Barauslagen regelt die Regierung durch Verordnung.
-2 Innerhalb des Gebührenrahmens ist die Staatsgebühr nach dem Umfang und der Schwierigkeit der Sache sowie
+2 Innerhalb des Gebührenrahmens ist die Staatsgebühr nach dem Umfang und der Schwierigkeit der Sache sowie nach
 
-nach dem Interesse und der wirtschaftlichen Leistungsfähigkeit des Gebührenpflichtigen zu bemessen.
+dem Interesse und der wirtschaftlichen Leistungsfähigkeit des Gebührenpflichtigen zu bemessen.
 Art.
 
 85
@@ -1510,11 +1516,11 @@ Art.
 
 Referendum und In-Kraft-Treten
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum 15 .
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 16 .
+1 Dieses Gesetz untersteht dem fakultativen Referendum 17 .
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 18 .
 3
 
-17 Artikel 75 Absatz 4 tritt nur in Kraft, wenn die Teilrevision der Kantonsverfassung vom 31. August 2006
+19 Artikel 75 Absatz 4 tritt nur in Kraft, wenn die Teilrevision der Kantonsverfassung vom 31. August 2006
 
 angenommen worden ist. Wird sie abgelehnt, erhält die Bestimmung folgenden Wortlaut: Für Verfahren vor
 Verwaltungsgericht regelt die Regierung die Höhe der Gebühren für Ausfertigungen und Mitteilungen sowie den Ersatz
@@ -1534,57 +1540,66 @@ Seite 457
 
 4
 
-BR 310.000
+BR 173.000
 
 5
 
-SR 831.40
+Einfügung gemäss Art. 17, Ziff. 3 des Gesetzes über die Staatshaftung, BR 170.050; am 1. Mai 2007 in Kraft getreten.
 
 6
 
-SR 961.01
+Neue Nummerierung von Lit. d – g gemäss Art. 17, Ziff. 3 des Gesetzes über die Staatshaftung, BR 170.050; am 1. Mai
+2007 in Kraft getreten.
 
 7
 
-BR 370.120
+SR 831.40
 
 8
 
-BR 370.110
+SR 961.01
 
 9
 
-SR 281.11
+BR 370.120
 
 10
 
-SR 311
+BR 370.110
 
 11
 
-AGS 1967, 339; AGS 1985, 1569; AGS 1995, 3407 und AGS 2006, KA 2006_689; BR 370.100
+SR 281.1
 
 12
 
-AGS 1982, 1021 und AGS 2006, KA 2006_689; BR 370.500
+SR 311
 
 13
 
-Der Anhang ist im BR nicht publiziert, siehe AGS 2006, KA 2006_3308 ff.
+AGS 1967, 339; AGS 1985, 1569; AGS 1995, 3407 und AGS 2006, KA 2006_689; BR 370.100
 
 14
 
-BR 110.100
+AGS 1982, 1021 und AGS 2006, KA 2006_689; BR 370.500
 
 15
 
-Die Referendumsfrist ist am 13. Dezember 2006 unbenutzt abgelaufen.
+Der Anhang ist im BR nicht publiziert, siehe AGS 2006, KA 2006_3308 ff.
 
 16
 
-Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+BR 110.100
 
 17
+
+Die Referendumsfrist ist am 13. Dezember 2006 unbenutzt abgelaufen.
+
+18
+
+Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+19
 
 Die Teilrevision der Kantonsverfassung vom 31. August 2006 ist am 26. November 2006 vom Volke angenommen
 worden.
