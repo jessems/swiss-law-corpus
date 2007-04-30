@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (Loi sur la chasse, LChP)"
 short: "LChP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et oiseaux sauvages
 922.0
 
 (Loi sur la chasse, LChP)
-du 20 juin 1986 (Etat le 1er janvier 2008)
+du 20 juin 1986 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24sexies, al. 4, 24septies, 25 et 25bis de la constitution1,2
@@ -369,20 +369,8 @@ par le gibier.
 6 Le Conseil fédéral édicte les dispositions concernant la protection dans les réserves
 
 de sauvagine et d’oiseaux migrateurs, d’importance internationale et nationale, ainsi
-que dans les districts francs fédéraux. La Confédération alloue aux cantons, sur la
-base de conventions-programmes, des indemnités globales pour les frais de surveillance de ces réserves et de ces districts.6
-
-6
-
-Nouvelle teneur de la phrase selon le ch. II 31 de la LF du 6 oct. 2006 sur la réforme de la
-péréquation financière et de la répartition des tâches entre la Confédération et les cantons
-(RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-
-5
-
-922.0
-
-Chasse
+que dans les districts francs fédéraux. La Confédération prend à sa charge 30 à 50 %
+des frais de surveillance.
 
 Chapitre 4
 
@@ -395,15 +383,22 @@ Prévention des dommages causés par la faune sauvage
 1 Les cantons prennent des mesures pour prévenir les dommages dus à la faune sau-
 
 vage.
+
+5
+
+922.0
+
+Chasse
+
 2 Les cantons peuvent ordonner ou autoriser en tout temps des mesures contre cer-
 
 tains animaux protégés ou pouvant être chassés, lorsqu’ils causent des dégâts importants. Seuls des personnes titulaires d’une autorisation de chasser ou des organes de
-surveillance peuvent être chargés de l’exécution de ces mesures.7
-2bis Le Conseil fédéral peut désigner des espèces protégées pour lesquelles la compétence d’ordonner les mesures prévues à l’al. 2 appartient à l’Office fédéral.8
+surveillance peuvent être chargés de l’exécution de ces mesures.6
+2bis Le Conseil fédéral peut désigner des espèces protégées pour lesquelles la compétence d’ordonner les mesures prévues à l’al. 2 appartient à l’Office fédéral.7
 3 Les cantons déterminent les mesures qui peuvent légalement être prises à titre indi-
 
 viduel en vue de protéger du gibier les animaux domestiques, les biens-fonds et les
-cultures.9 Le Conseil fédéral désigne les espèces protégées contre lesquelles il est
+cultures.8 Le Conseil fédéral désigne les espèces protégées contre lesquelles il est
 permis de prendre de telles mesures.
 4 Lorsque la population d’animaux d’une espèce protégée est trop nombreuse et qu’il
 
@@ -421,38 +416,9 @@ l’art. 12, al. 3.
 
 autant qu’il ne s’agisse pas de dommages insignifiants et que des mesures de prévention raisonnables aient été prises. Les dépenses pour des mesures de prévention
 peuvent être prises en compte lors de l’indemnisation des dégâts causés par le gibier.
-3 La Confédération alloue aux cantons, sur la base de conventions-programmes, des
+3 La Confédération prend à sa charge 30 à 50 pour cent des indemnités pour les
 
-indemnités globales pour les dommages causés par le gibier dans les districts francs
-fédéraux.10
-
-7
-
-8
-
-9
-
-10
-
-6
-
-Nouvelle teneur selon le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
-dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
-Introduit par le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
-dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
-Nouvelle teneur selon le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
-dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
-Nouvelle teneur selon le ch. II 31 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-
-922.0
-
-Loi fédérale
-
+dommages causés par le gibier dans les districts francs fédéraux.
 4 La Confédération et les cantons participent à l’indemnisation des dommages causés
 
 par certains animaux protégés. Le Conseil fédéral, après avoir consulté les cantons,
@@ -466,6 +432,28 @@ Art. 14
 1 Les cantons veillent à ce que la population soit suffisamment informée sur le mode
 
 de vie, les besoins et la protection de la faune sauvage.
+6
+
+7
+
+8
+
+6
+
+Nouvelle teneur selon le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
+dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657).
+Introduit par le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
+dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657).
+Nouvelle teneur selon le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
+dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657).
+
+922.0
+
+Loi fédérale
+
 2 Ils règlent la formation et le perfectionnement des surveillants de la faune sauvage
 
 et des chasseurs. La Confédération organise des cours pour la formation complémentaire du personnel affecté à la surveillance des zones protégées de la Confédération.
@@ -491,7 +479,7 @@ Art. 15
 Responsabilité
 
 1 Celui qui pratique la chasse est responsable des dommages qu’il cause.
-2 Pour le reste, les dispositions du code des obligations11 sur les actes illicites sont
+2 Pour le reste, les dispositions du code des obligations9 sur les actes illicites sont
 
 applicables.
 Art. 16
@@ -504,10 +492,20 @@ rance-responsabilité civile. Le Conseil fédéral fixe le montant minimum de la
 2 Dans les limites du montant de la couverture prévu par le contrat d’assurance, le
 
 lésé peut intenter une action directe contre l’assureur.
+3 Les exceptions découlant du contrat d’assurance ou de la loi fédérale du 2 avril
 
-11
+1908 sur le contrat d’assurance10 ne sont pas opposables au lésé.
+4 L’assureur dispose d’un droit de recours contre le preneur d’assurance ou l’assuré
+
+pour autant qu’il soit habilité, en vertu du contrat d’assurance ou de la loi fédérale du
+2 avril 1908 sur le contrat d’assurance, à refuser le versement de prestations ou à en
+réduire le montant.
+
+9
+10
 
 RS 220
+RS 221.229.1
 
 7
 
@@ -515,67 +513,59 @@ RS 220
 
 Chasse
 
-3 Les exceptions découlant du contrat d’assurance ou de la loi fédérale du 2 avril
-
-1908 sur le contrat d’assurance12 ne sont pas opposables au lésé.
-4 L’assureur dispose d’un droit de recours contre le preneur d’assurance ou l’assuré
-
-pour autant qu’il soit habilité, en vertu du contrat d’assurance ou de la loi fédérale du
-2 avril 1908 sur le contrat d’assurance, à refuser le versement de prestations ou à en
-réduire le montant.
-
 Chapitre 7
 
-Dispositions pénales
+Dispositions pénales11
 
 Art. 17
 
 Délits
 
-1 Est puni d’une peine privative de liberté d'un an au plus ou d’une peine pécuniaire
+1 Sera puni de l’emprisonnement jusqu’à un an ou de l’amende celui qui intention-
 
-quiconque intentionnellement et sans autorisation:
+nellement et sans autorisation:
 a.
 
-chasse ou tue du gibier et des animaux d’espèces protégées, ou capture, ou
-garde en captivité des animaux protégés, ou se les approprie;
+aura chassé ou tué du gibier et des animaux d’espèces protégées, ou capturé,
+ou gardé en captivité des animaux protégés, ou se les sera appropriés;
 
 b.
 
-déniche des œufs ou de jeunes oiseaux d’espèces protégées ou dérange les
-oiseaux pendant la couvaison;
+aura déniché des œufs ou de jeunes oiseaux d’espèces protégées ou dérangé
+les oiseaux pendant la couvaison;
 
 c.
 
-importe, fait transiter, exporte, met en vente ou aliène des animaux protégés
-vivants ou morts, des parties ou produits de ces animaux, ainsi que des œufs;
+aura importé, fait transiter, exporté, mis en vente ou aliéné des animaux protégés vivants ou morts, des parties ou produits de ces animaux, ainsi que des
+œufs;
 
 d.
 
-acquiert, reçoit en don ou en gage, prend sous sa garde, dissimule, écoule ou
-aide à écouler des animaux vivants ou morts ou des produits de ceux-ci, qu’il
-sait ou doit présumer avoir été obtenus par un acte délictueux;
+aura acquis, reçu en don ou en gage, pris sous sa garde, dissimulé, écoulé ou
+aidé à écouler des animaux vivants ou morts ou des produits de ceux-ci, qu’il
+savait ou devait présumer avoir été obtenus par un acte délictueux;
 
 e.
 
-pénètre sans motif suffisant dans une zone protégée, muni d’une arme de tir;
+aura pénétré sans motif suffisant dans une zone protégée, muni d’une arme
+de tir;
 
 f.
 
-rabat ou attire des animaux hors de zones protégées;
+aura rabattu ou attiré des animaux hors de zones protégées;
 
 g.
 
-lâche des animaux;
+aura lâché des animaux;
 
 h.
 
-enfume, gaze, noie ou empale des renards, des blaireaux et des marmottes;
+aura enfumé, gazé, noyé ou empalé des renards, des blaireaux et des marmottes;
 
 i.
 
-fabrique, importe, fait transiter, exporte, utilise, achète ou met en vente des
-moyens et engins de chasse prohibés.13
+aura fabriqué, importé, fait transiter, exporté, utilisé, acheté ou mis en vente
+des moyens et engins de chasse prohibés.
 
 2 Si le délinquant a agi par négligence, il sera puni de l’amende.
 
@@ -583,57 +573,58 @@ Art. 18
 
 Contraventions
 
-1 Est puni de l’amende jusqu’à 20 000 francs quiconque, intentionnellement et sans
+1 Sera puni des arrêts ou de l’amende jusqu’à 20 000 francs celui qui, intentionnel-
 
-raison valable:
+lement et sans raison valable:
 
-12
-13
+11
 
 8
 
 a.
 
-capture, tient en captivité ou s’approprie des espèces pouvant être chassées,
-ou les importe dans le but de les lâcher;
+aura capturé, tenu en captivité ou se sera approprié des espèces pouvant être
+chassées, ou les aura importées dans le but de les lâcher;
 
 b.
 
-pénètre sans motif suffisant sur le territoire de chasse, muni d’une arme de
-tir;
+aura pénétré sans motif suffisant sur le territoire de chasse, muni d’une arme
+de tir;
 
-RS 221.229.1
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+c.
+
+aura conservé, en dehors de la période de chasse, des armes ou des pièges sur
+les mayens et les alpages;
+
+d.
+
+aura laissé chasser des chiens;
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 
 922.0
 
 Loi fédérale
 
-c.
-
-conserve, en dehors de la période de chasse, des armes ou des pièges sur les
-mayens et les alpages;
-
-d.
-
-laisse chasser des chiens;
-
 e.
 
-n’observe pas les mesures visant à protéger les animaux contre les dérangements;
+n’aura pas observé les mesures visant à protéger les animaux contre les
+dérangements;
 
 f.
 
-déniche des œufs ou de jeunes oiseaux d’espèces pouvant être chassées;
+aura déniché des œufs ou de jeunes oiseaux d’espèces pouvant être chassées;
 
 g.
 
-brûle sur de grandes surfaces des talus, des lisières de champs ou des pâturages ou élimine des haies;
+aura brûlé sur de grandes surfaces des talus, des lisières de champs ou des
+pâturages ou éliminé des haies;
 
 h.
 
-entrave l’exercice de la chasse.14
+aura entravé l’exercice de la chasse.
 
 2 La tentative et la complicité sont punissables.
 3 Si le délinquant a agi par négligence dans les cas visés à l’al. 1, let. a à g, il sera
@@ -650,7 +641,8 @@ Art. 19
 
 Application aux personnes morales et aux sociétés commerciales
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif15 est applicable.
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif12 est
+applicable.
 Art. 20
 
 Retrait et refus de l’autorisation de chasser
@@ -673,11 +665,8 @@ qu’il en soit l’auteur, l’instigateur ou le complice.
 refus de celle-ci. Les dispositions administratives édictées à ce sujet ne sont valables
 que pour le canton concerné.
 
-14
-15
+12
 
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 RS 313.0
 
 9
@@ -698,15 +687,15 @@ Poursuite pénale
 2 L’Office vétérinaire fédéral poursuit et juge les infractions en rapport avec l’im-
 
 portation, le transit ou l’exportation. S’il y a simultanément infraction à la loi du
-18 mars 2005 sur les douanes16, l’enquête est menée par l’Administration fédérale
-des douanes, qui décerne aussi le mandat de répression.17
+18 mars 2005 sur les douanes13, l’enquête est menée par l’Administration fédérale
+des douanes, qui décerne aussi le mandat de répression.14
 3 Si un acte constitue à la fois une infraction selon l’al. 2 et une infraction à la loi
 
-fédérale du 9 mars 1978 sur la protection des animaux18, à la loi fédérale du 1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des
-denrées alimentaires et de divers objets usuels19 ou à la loi fédérale du 1er juillet
-1966 sur les épizooties20, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
+fédérale du 9 mars 1978 sur la protection des animaux15, à la loi fédérale du 1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des
+denrées alimentaires et de divers objets usuels16 ou à la loi fédérale du 1er juillet
+1966 sur les épizooties17, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
 cette peine peut être augmentée de façon appropriée.
-Art. 2221
+Art. 2218
 
 Communication obligatoire
 
@@ -728,21 +717,21 @@ Dommages-intérêts
 Le locataire de la chasse, dans les régions où la chasse est affermée, le canton ou la
 commune, dans les autres régions, ont le droit d’exiger la réparation du dommage
 causé par un délit de chasse ou par une contravention. Pour le reste, les dispositions
-du code des obligations22 sur les actes illicites sont applicables.
+du code des obligations19 sur les actes illicites sont applicables.
 
+13
+14
+15
 16
 17
 18
-19
-20
-21
 
-22
+19
 
 10
 
 RS 631.0
-Nouvelle teneur de la phrase selon le ch. 18 de l’annexe à la loi du 18 mars 2005 sur les
+Nouvelle teneur de la phrase selon le ch. 18 de l'annexe à la loi du 18 mars 2005 sur les
 douanes, en vigueur depuis le 1er mai 2007 (RS 631.0).
 RS 455
 [RS 4 475; RO 1979 1758, 1985 1992 ch. I 1, 1991 362 ch. II 404. RO 1995 1469 art. 58
@@ -759,16 +748,16 @@ Loi fédérale
 
 Chapitre 9
 
-Exécution et procédure23
+Exécution et procédure20
 
 Art. 24
 
-Exécution par la Confédération24
+Exécution par la Confédération21
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 Art. 25
 
-Exécution par les cantons25
+Exécution par les cantons22
 
 1 Les cantons exécutent la présente loi, sous la surveillance de la Confédération. Ils
 
@@ -778,11 +767,11 @@ de la loi.
 
 protection, la réduction de la liste des espèces pouvant être chassées (art. 5, al. 4), la
 protection des animaux contre les dérangements (art. 7, al. 4), la protection des jeunes animaux, de leurs mères et des oiseaux adultes (art. 7, al. 5), ainsi que les mesures individuelles de protection (art. 12, al. 3) ne produisent effet qu’après avoir été
-approuvées par la Confédération26.
+approuvées par la Confédération23.
 3 Toutes les prescriptions légales des cantons relatives à la chasse seront communi-
 
 quées à l’Office fédéral avant leur entrée en vigueur.
-Art. 25a27
+Art. 25a24
 Art. 26
 
 Droit de perquisition et confiscation
@@ -792,12 +781,12 @@ confisquer les véhicules et objets, afin d’assurer l’exécution de la prés
 confèrent aux personnes chargées de l’exécution la qualité de fonctionnaires de la
 police judiciaire.
 
+20
+21
+22
 23
-24
-25
-26
 
-27
+24
 
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 21 mars 2003 sur le génie
 génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
@@ -823,13 +812,13 @@ Art. 27
 
 Abrogation et modification de lois fédérales
 
-1. La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux28
+1. La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux25
 est abrogée.
-2. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage29
+2. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage26
 est modifiée comme il suit:
 Art. 23
 ...
-3. Le code des obligations30 est modifié comme il suit:
+3. Le code des obligations27 est modifié comme il suit:
 Art. 56, al. 3
 Abrogé
 Art. 28
@@ -849,12 +838,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 198831
+Date de l’entrée en vigueur: 1er avril 198828
 
+25
+26
+27
 28
-29
-30
-31
 
 12
 
