@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 5 07.03"
 title: "Règlement du conseil d'administration du fonds de compensation de l'assurance-maternité"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/173484/fr"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/173487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31242"
 format: "pdf"
 ---
 
 Règlement du conseil d'administration du fonds
 de compensation de l'assurance-maternité
+(RCAFCAM)
 
 J 5 07.03
 
@@ -40,11 +41,14 @@ Le quorum pour que les décisions prises par le conseil d'administration soient 
 Art. 4 Décisions
 1 Les décisions du conseil d'administration sont prises à la majorité simple.
 2 En cas d'égalité des voix, celle du président est prépondérante.
-Art. 5 Secrétariat
-1 Le secrétariat du conseil d'administration du fonds de compensation est assumé par un administrateur assisté du personnel nécessaire.
-2 L'administrateur et ses collaborateurs dépendent administrativement du département de la solidarité et de l'emploi. Ils sont subordonnés fonctionnellement au conseil d'administration
-du fonds de compensation de l'assurance-maternité.
-3 Le secrétariat a notamment pour attributions :
+Art. 5 (4) Secrétariat
+1 Le secrétariat du conseil d'administration du fonds de compensation est assumé par un administrateur du fonds, assisté du personnel nécessaire.
+2 L'administrateur du fonds et ses collaborateurs dépendent du conseil d'administration du fonds de compensation de l'assurance-maternité, lequel procède à leur engagement et à leur
+révocation éventuelle.
+3 Les rapports de service des membres du secrétariat sont régis par la législation cantonale relative au personnel de l'administration cantonale et des établissements publics
+médicaux. 4 Les frais d'infrastructure, de personnel et de fonctionnement du fonds de compensation lui sont facturés par l'Etat de Genève sur une base annuelle.
+Art. 5A (4) Attributions du secrétariat
+Le secrétariat a notamment pour attributions :
 a) de convoquer et d'organiser les séances du conseil d'administration;
 b) de présenter les comptes mensuels et annuels du fonds de compensation;
 c) de rédiger le rapport annuel du fonds de compensation;
@@ -79,11 +83,21 @@ Entrée en vigueur
 01.07.2001
 
 20.09.2004
-11.05.2005
 
 01.10.2004
+
+11.05.2005
+28.02.2006
+23.05.2007
+
 01.07.2005
+28.02.2006
+01.05.2007
 
 Modifications :
-1. n. : (d. : 89) 8
+
+1. n. : (d. : 8
+9) 8
 2. nt. : 8
+3. n.t. : rectification selon 7C/1, B 2 05 (5)
+4. n. : 5A; n.t. : 5
