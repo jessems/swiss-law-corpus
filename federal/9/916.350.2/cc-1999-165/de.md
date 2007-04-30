@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Verordnung vom 7. Dezember 1998 über Zulagen und Beihilfen im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.350.2
 
 (Milchpreisstützungsverordnung, MSV)
-vom 7. Dezember 1998 (Stand am 21. März 2006)
+vom 7. Dezember 1998 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 40 Absatz 2,
@@ -361,8 +361,8 @@ Handel
 scheidet über die Anspruchsberechtigung nach den Artikeln 12 Absatz 1 Buchstabe b und 13.
 4 Dem Gesuch sind der Entscheid des Bundesamtes nach Absatz 3 und die Ausfuhr-
 
-deklaration der Schweizer Zollbehörden beizulegen.
-5 ...18
+zollanmeldung der Schweizerischen Zollverwaltung beizulegen.18
+5 ...19
 
 Art. 16
 
@@ -417,24 +417,27 @@ Sie erhebt weitere Produktions- und Verwertungsdaten.
 
 3 Die Administrationsstelle untersteht der Aufsicht des Bundesamtes.
 
+18
+19
+
+6
+
+Fassung gemäss Anhang 4 Ziff. 57 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Aufgehoben durch Ziff. I der V vom 28. Aug. 2002 (AS 2002 3050).
+
+Milchpreisstützungsverordnung
+
 Art. 18
+
+916.350.2
 
 Leistungsauftrag
 
 1 Das Bundesamt legt die Aufgaben in einem Leistungsauftrag fest. Umfang, Ver-
 
 fahren, Bedingungen und Abgeltung der verlangten Leistungen sind in einem Vertrag geregelt.
-18
-
-6
-
-Aufgehoben durch Ziff. I der V vom 28. Aug. 2002 (AS 2002 3050).
-
-Milchpreisstützungsverordnung
-
-916.350.2
-
-2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199419 über
+2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199420 über
 das öffentliche Beschaffungswesen vergeben.
 
 Art. 19
@@ -489,30 +492,19 @@ unverarbeitet verkauft wurden;
 
 c.
 
-im Betrieb verarbeitet wurden.20
+im Betrieb verarbeitet wurden.21
 
 2bis Für die im Betrieb verarbeitete Rohstoffmenge sind anzugeben:
 
-19
+a.
+
 20
 21
 
-a.
-
 die Menge der verarbeiteten Rohstoffe;
-
-b.
-
-die Art der hergestellten Produkte;
-
-c.
-
-die Menge der hergestellten Produkte.21
 
 SR 172.056.1
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5491).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5491).
 
 7
@@ -521,14 +513,22 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Handel
 
+b.
+
+die Art der hergestellten Produkte;
+
+c.
+
+die Menge der hergestellten Produkte.22
+
 2ter Die Daten sind nach der von der Administrationsstelle vorgegebenen Struktur zu
 
-melden.22
+melden.23
 3 Der Milchverwerter oder die Milchverwerterin hat die zur Kontrolle nötigen Auf-
 
 zeichnungen, Rapporte und Belege betreffend Beihilfen und Zulagen mindestens
-drei Jahre aufzubewahren.23
-Art. 21a24
+drei Jahre aufzubewahren.24
+Art. 21a25
 
 Verwendungsvermerk
 
@@ -550,10 +550,10 @@ Vollzug
 1 Das Bundesamt vollzieht diese Verordnung.
 2 Das Bundesamt führt stichprobenweise Kontrollen durch und eröffnet bei Verdacht
 
-auf Widerhandlungen eine Untersuchung.25
+auf Widerhandlungen eine Untersuchung.26
 3 Das Bundesamt erlässt die Verwaltungsmassnahmen nach den Artikeln 169–171
 
-LwG.26
+LwG.27
 Art. 23
 
 Inkrafttreten und Geltungsdauer
@@ -566,9 +566,12 @@ Inkrafttreten und Geltungsdauer
 24
 25
 26
+27
 
 8
 
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5491).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5491).
 Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
@@ -623,7 +626,7 @@ ml
 
 Handel
 
-Anhang 227
+Anhang 228
 (Art. 2 Abs. 2)
 
 Umrechnungsfaktoren für die Zulagen für Milch, die mittels
@@ -667,7 +670,7 @@ Faktor
 1.003
 1.000
 
-27
+28
 
 10
 
