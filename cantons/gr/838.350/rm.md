@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "838.350"
 title: "Kaminfegertarif"
 lang: "rm"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/41028/rm"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/41031/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7870"
 format: "pdf"
 ---
@@ -44,10 +44,10 @@ nettegiament professiunal (cun custs commensurads).
 II.
 Art.
 
-Indemnisaziun
+indemnisaziun
 4
 
-Calcular l'indemnisaziun
+Calculaziun da l'indemnisaziun
 
 1 L'indemnisaziun per lavurs da spazzachamin vegn calculada tenor ils temps previs e tenor la taxa da basa u tenor il
 
@@ -66,7 +66,7 @@ Tariffa tenor il temp previs
 
 inclusiv l'utilisaziun d'apparats, d'utensils e da maschinas. Ils temps previs correspundan a la media dal temp impundì en
 cas d'in grad da polluziun normal.
-2 La cussegliaziun, l'incasso sco er eventualas annunzias a la poliza da fieu tenor l'artitgel 2 èn inclus.
+2 La cussegliaziun, l'incasso sco er eventualas annunzias a la polizia da fieu tenor l'artitgel 2 èn inclus.
 
 Art.
 
@@ -99,7 +99,7 @@ Taxa da basa
 object da nettegiament (via a la lavur, annunzia per il nettegiament, preparaziun ed indicaziuns da la lavur, fatgs da
 rapport da la polizia da fieu, preparar e metter davent ils apparats, ils vehichels, ils utensils e las maschinas, far il quint,
 pausas da lavur e nettegiament persunal dal spazzachamin tenor il contract collectiv da lavur).
-2 2) La taxa da basa dastga vegnir messa a quint mo ina giada per chasada independenta. Tar chasas da pliras famiglias
+2 2 La taxa fundamentala po vegnir calculada mo ina giada per chasada independenta. Tar chasas da pliras famiglias
 
 cun stgaudaments singuls che vegnan nettegiads en il medem process da lavur importa la taxa da basa 5 minutas per
 abitaziun, però almain 17 minutas per chasa.
@@ -107,11 +107,11 @@ Art.
 
 9
 
-Lavurs supplementaras
+Lavurs supple mentaras
 1. princip
 
 Lavurs supplementaras dastgan vegnir fatgas mo en cunvegnientscha cun las proprietarias ed ils proprietaris, cun las
-locatatarias ed ils locataris u cun lur substitutas e lur substituts. Lavurs supplementaras èn facultativas.
+locatarias ed ils locataris u cun lur substitutas e lur substituts. Lavurs supplementaras èn facultativas.
 Art.
 
 10
@@ -139,8 +139,8 @@ Art.
 
 Impussibilitad da nettegiar
 
-Sch'in object na po betg vegnir nettegià – per culpa da la proprietaria respectivamain dal proprietari u da la locatura
-respectivamain dal locatur – po la taxa da basa vegnir messa a quint malgrà l'annunzia ordinara.
+Sch'in object na po betg vegnir nettegià – per culpa da la proprietaria respectivamain dal proprietari u da la locataria
+respectivamain dal locatari – po la taxa da basa vegnir messa a quint malgrà l'annunzia ordinaria.
 Art.
 
 13
@@ -165,11 +165,11 @@ c)
 
 lavur da dumengia
 
-+ 100 pertschient
-
 Art.
 
 14
+
++100 pertschient
 
 Custs spezials
 
@@ -195,21 +195,20 @@ III.
 Art.
 
 Disposiziuns finalas
-16
+16 3)
 
 Execuziun
 
-L'uffizi da polizia da fieu dal Grischun po dar scleriment areguard l'applicaziun da questa tariffa.
+La polizia da fieu po dar scleriment areguard l'applicaziun da questa tariffa.
 Art.
 
 17
 
 Mediaziun da dispitas
 
-1 Reclamaziuns davart quints ch'èn vegnids mess sin fundament da questa tariffa pon vegnir inoltradas a l'uffizi
+1 4 Reclamaziuns davart quints ch'èn vegnids mess sin fundament da questa tariffa pon vegnir inoltradas a la polizia da
 
-chantunal da polizia da fieu per l'examinaziun e per la mediaziun da dispitas, e quai entaifer 30 dis dapi la facturaziun
-tras il spazzachamin.
+fieu per l'examinaziun e per la mediaziun da dispitas, e quai entaifer 30 dis dapi la facturaziun tras il spazzachamin.
 2 La cumpetenza dal derschader civil resta resalvada.
 
 Art.
@@ -219,7 +218,7 @@ Art.
 Entrada en vigur
 
 Questa tariffa entra en vigur ensemen cun l'agiunta il 1. da november 1995. Ella remplazza la tariffa per spazzachamins
-dals 27 da favrer 1984 3 .
+dals 27 da favrer 1984 5 .
 Agiunta da las tariffas
 I.
 
@@ -229,136 +228,302 @@ Temps previs
 
 STGAUDAMENTS CENTRALS (INCL. CHAMIN E BISCHENS DA COLLIAZIUN FIN INA LUNGHEZZA DA 3 M)
 
-Prestaziun
-kW
+prestaziun
+kw
 
 kcal/h (1 kW = 860 kcal/h)
 
 temp previs en minutas
 
-fin – 30
-
-fin – 25800
+25 800
 
 50
 
-30,1 – 40
+fin
 
-25801 – 34400
+–
+
+30
+
+fin
+
+30,1
+
+–
+
+40
+
+25 801
+
+–
+
+34 400
 
 60
 
-40,1 – 50
+40,1
 
-34401 – 43000
+–
+
+50
+
+34 401
+
+–
+
+43 000
 
 65
 
-50,1 – 60
+50,1
 
-43001 – 51600
+–
+
+60
+
+43 001
+
+–
+
+51 600
 
 70
 
-60,1 – 70
+60,1
 
-51601 – 60200
+–
+
+70
+
+51 601
+
+–
+
+60 200
 
 75
 
-70,1 – 80
+70,1
 
-60201 – 68800
+–
 
 80
 
-80,1 – 90
+60 201
 
-68801 – 77400
+–
 
-85
+68 800
 
-90,1 – 100
+80
 
-77401 – 86000
+80,1
+
+–
 
 90
 
-100,1 – 150
+68 801
 
-86001 – 129000
+–
+
+77 400
+
+85
+
+90,1
+
+–
+
+100
+
+77 401
+
+–
+
+86 000
+
+90
+
+100,1
+
+–
+
+150
+
+86 001
+
+–
+
+129 000
 
 110
 
-150,1 – 200
+150,1
 
-129001 – 172000
-
-125
-
-200,1 – 250
-
-172001 – 215000
-
-140
-
-250,1 – 300
-
-215001 – 258000
-
-155
-
-300,1 – 350
-
-258001 – 301000
-
-170
-
-350,1 – 400
-
-301001 – 344000
-
-180
-
-400,1 – 450
-
-344001 – 387000
-
-190
-
-450,1 – 500
-
-387001 – 430000
+–
 
 200
 
-500,1 – 600
+129 001
 
-430001 – 516000
+–
+
+172 000
+
+125
+
+200,1
+
+–
+
+250
+
+172 001
+
+–
+
+215 000
+
+140
+
+250,1
+
+–
+
+300
+
+215 001
+
+–
+
+258 000
+
+155
+
+300,1
+
+–
+
+350
+
+258 001
+
+–
+
+301 000
+
+170
+
+350,1
+
+–
+
+400
+
+301 001
+
+–
+
+344 000
+
+180
+
+400,1
+
+–
+
+450
+
+344 001
+
+–
+
+387 000
+
+190
+
+450,1
+
+–
+
+500
+
+387 001
+
+–
+
+430 000
+
+200
+
+500,1
+
+–
+
+600
+
+430 001
+
+–
+
+516 000
 
 210
 
-600,1 – 700
+600,1
 
-516001 – 602000
+–
+
+700
+
+516 001
+
+–
+
+602 000
 
 220
 
-700,1 – 800
+700,1
 
-602001 – 688000
+–
+
+800
+
+602 001
+
+–
+
+688 000
 
 230
 
-800,1 – 900
+800,1
 
-688001 – 774000
+–
+
+900
+
+688 001
+
+–
+
+774 000
 
 240
 
-900,1 – 1000
+900,1
 
-774001 – 860000
+–
+
+1000
+
+774 001
+
+–
+
+860 000
 
 250
 
@@ -366,76 +531,90 @@ indrizs cun ina prestaziun da passa 1000 kW
 1.2
 
 supplement per agids da combustiun e per installaziuns
-fin 5 inclus en il temp previs per il stgaudament a partir
-da 6 1/10 temp previs per il stgaudament
+fin 5 inclus en il temp previs per il stgaudament
+a partir da 6 1/10 temp previs per il stgaudament
 
 1.3
 
 nettegiament dals indrizs da filter
 
-tenor temp impundì
+2.
 
 tenor temp impundì
 
-2. STGAUDAMENTS CENTRALS DA PLATTAS DA CUSCHINAR, DA PIGNAS DA PLATTINAS E DA FURNELS,
-INCL. TRAIS VAUS-PIGNA
-enfin 20 kW (17200 kcal/h)
+tenor temp impundì
 
-40
+6 stgaudaments centrals da Plattas da cuschinar, da Pignas da plattinas e da furnels, incl. trais vaus-pigna
 
-a partir da 20,1 kW (17201 kcal/h)
+enfin 20 kW
 
-50
+(17200 kcal/h)
 
-supplement per mintga ulteriur vau-pigna
-(2 vaus-pigna pli pitschens che 50 cm valan sco in vau-pigna)
+45
+
+a partir da 20,1 kW
+
+(17201 kcal/h)
+
+55
+
+supplement per mintga
+ulteriur vau-pigna
+
+(2 vaus-pigna pli pitschens che 50
+cm valan sco 1 vau-pigna)
+4
+
+supplement per furnels da
+brassar
 
 4
 
-supplement per furnels da brassar
+3. 7 stgaudaments, stgaudaments da bancs, stgaudaments movibels, stgaudaments da plattinas,
+stgaudaments da bogn, stgaudaments da furnels e chaussas sumegliantas
 
+tariffa da basa incl. 1 vaupigna
+supplement per mintga
+ulteriur vau-pigna
+
+12
+(2 vaus-pigna pli pitschens che 50
+cm valan sco 1 vau-pigna)
 4
 
-3. STGAUDAMENTS, STGAUDAMENTS DA BANCS, STGAUDAMENTS MOVIBELS, STGAUDAMENTS DA
-PLATTINAS, STGAUDAMENTS DA BOGN, STGAUDAMENTS DA FURNELS E CHAUSSAS SUMEGLIANTAS
-tariffa da basa incl. 1 vau-pigna
-
-10
-
-supplement per mintga ulteriur vau-pigna
-(2 vaus-pigna pli pitschens che 50 cm valan sco 1 vau-pigna)
-
-4
-
-supplement per mintga corp accessori
-
-6
+supplement per mintga corp
+accessori
 
 4.
 
+6
+
 PLATTAS PER CUSCHINAR SUR IL FIEU
 
-tariffa da basa incl. 3 foras per cuschinar
+tariffa da basa incl. 3 foras
+per cuschinar
+supplement per mintga
+ulteriura fora da cuschinar
 
 10
+(sco fora da cuschinar valan er
+furnels, auaduirs per prender ora
+ed auaduirs fixs e plattas da
+cuschinar)
 
-supplement per mintga ulteriura fora da cuschinar
-(sco fora da cuschinar valan er furnels, auaduir per prender ora
-ed auaduirs fixs e plattas da cuschinar)
-
-4
-
-supplement per indrizs d'aua chauda e per boilers
-
-4
+supplement per indrizs d'aua
+chauda e per boilers
 
 5.
 
-PLATTAS
+4
+4
+
+8 )Plattas
 
 fin a 30 dm2 surfatscha da la platta
 
-16
+18
 
 supplement per mintga ulteriurs 10 dm2
 
@@ -478,10 +657,11 @@ tenor temp impundì
 
 CHAMINS E BISCHENS DA COLLIAZIUN
 
-Tar stgaudaments centrals (cifra 1) èn la controlla ed il nettegiament dals chamins e dals bischens da colliaziun fin ad
+9 Tar stgaudaments centrals (cifra 1) èn la controlla ed il nettegiament dals chamins e dals bischens da colliaziun fin ad
+
 ina lunghezza da 3 m inclus en il temp previs correspundent. Bischens da colliaziun pli lungs vegnan mess a quint tenor
 la posiziun 8.4. Tar tut ils stgaudaments centrals spezials (cifra 2) e tar singuls fuclars (cifras 3–7) vegnan mess a quint
-separadamain la controlla ed il nettegiament dal chamin e dals bischens da colliaziun d'ina lunghezza da passa 3 m .
+separadamain la controlla ed il nettegiament dal chamin e dals bischens da colliaziun d'ina lunghezza da passa 1 m .
 8.1
 
 8.2
@@ -491,7 +671,7 @@ fin 9,00 m lunghezza
 
 12
 
-9,01– 15,00 m lunghezza
+9,01– 15,00 m
 
 16
 
@@ -503,19 +683,20 @@ chamins d' ascender
 
 chamins che ston vegnir ascendids en l'interiur per als
 nettegiar
-
 tenor temp impundì
-
 8.3
 
 arder ora
 
-tenor temp impundì
-
 8.4
 
-bischens da colliaziun
-3,00–5,00 m lunghezza
+10 )bischens da colliaziun
+
+9.
+
+tenor temp impundì
+
+1,00–5,00 m lunghezza
 
 06
 
@@ -524,13 +705,10 @@ bischens da colliaziun
 10
 
 8,01 m lunghezza e passa
-
-tenor temp impundì
-
 (per calcular valan dus anguls sco in bischen dad 1 m
 lunghezza)
 
-9.
+tenor temp impundì
 
 STGAUDAMENTS DA GAS
 
@@ -564,79 +742,41 @@ a partir dal 1. da schaner 1998
 
 15
 
+11 Nettegiament cun meds alcalics
+
 III.
 
-Nettegiament cun meds alcalics
+Ils custs supplementars dal nettegiament cun meds alcalics dastgan importar maximalmain 50 pertschient dals custs dal
+nettegiament mecanic senza la taxa da basa. En ils custs èn inclus il temp da lavur supplementar ed il material. Ils custs
+d'allonanament pon vegnir mess a quint per il pretsch custant.
+12 Tariffas d'indemnisaziun (senza taglia sin la plivalur)
 
-Ils custs supplementars dastgan importar maximalmain 50% dals custs dal nettegiament mecanic senza la taxa da basa.
-En ils custs èn inclus il temp da lavur supplementar, il material ed ils custs d'allonanament.
 IV.
 
-4 Tariffas d'indemnisaziun (senza taglia sin la plivalur)
+temp che sto vegnir
+impundì
 
-Temp impundì
-per min.
+maister e lavurer
+
+emprendista, emprendist
+
+fr.
+
+fr.
+
+per minuta
+
+1.183
+
+–.467
 
 per ura
 
-maister e lavurer
-fr.
+71.–
 
-emprendist
-fr.
+28.–
 
-fin ils 31 da dec. 1996
-
-1.03
-
-–.39
-
-fin ils 31 da dec.1997
-
-1.05
-
-–.40
-
-a partir dal 1. da scha 1998
-
-1.08
-
-–.41
-
-a partir dal 1. d'avrigl 2002
-
-1.134
-
-–.43
-
-fin ils 31 da december 1996
-
-61.70
-
-23.40
-
-fin ils 31 da december 1997
-
-63.30
-
-24.–
-
-a partir dal 1. da schaner 1998
-
-65.–
-
-24.60
-
-a partir dal 1. d'avrigl 2002
-
-68.–
-
-25.80
-
-L'augment annual pass per pass da la tariffa na dastga sin fundament da las directivas da la survegliadra u dal
-survegliader dals pretschs mintgamai betg surpassar 10%.
 annotaziun finala
-
 1
 
 DG 838.100
@@ -647,8 +787,40 @@ versiun tenor CR dals 14 da favrer 2002; entrada en vigur il 1.d'avrigl 2002
 
 3
 
-CUL 1984, 1248 e midadas tenor il register da materias dal DG
+versiun tenor CR dals 24 d'avrigl 2007; entrada en vigur il 1. da matg 2007
 
 4
 
-versiun tenor CR dals 14 da favrer 2002; entrada en vigur il 1.d'avrigl 2002
+versiun tenor CR dals 24 d'avrigl 2007; entrada en vigur il 1. da matg 2007
+
+5
+
+CUL 1984, 1248 e midadas tenor il register da materias dal DG
+
+6
+
+versiun tenor CR dals 24 d'avrigl 2007; entrada en vigur il 1. da matg 2007
+
+7
+
+versiun tenor CR dals 24 d'avrigl 2007; entrada en vigur il 1. da matg 2007
+
+8
+
+versiun tenor CR dals 24 d'avrigl 2007; entrada en vigur il 1. da matg 2007
+
+9
+
+versiun tenor CR dals 24 d'avrigl 2007; entrada en vigur il 1. da matg 2007
+
+10
+
+versiun tenor CR dals 24 d'avrigl 2007; entrada en vigur il 1. da matg 2007
+
+11
+
+versiun tenor CR dals 24 d'avrigl 2007; entrada en vigur il 1. da matg 2007
+
+12
+
+versiun tenor CR dals 24 d'avrigl 2007; entrada en vigur il 1. da matg 2007
