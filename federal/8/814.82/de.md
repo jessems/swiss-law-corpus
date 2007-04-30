@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050801-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 12. Juli 2005)
+vom 10. November 2004 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -123,8 +123,10 @@ Ausfuhrmeldung
 1 Wer einen Stoff oder eine Zubereitung nach Anhang 1 an eine einführende PIC-
 
 Vertragspartei ausführen will, muss für seine erste Ausfuhr pro Kalenderjahr und
-Empfängerland spätestens 30 Tage vor der Ausfuhr dem Bundesamt für Umwelt,
-Wald und Landschaft (BUWAL) Folgendes mitteilen:
+Empfängerland spätestens 30 Tage vor der Ausfuhr dem Bundesamt für Umwelt
+(BAFU)4 Folgendes mitteilen:
+
+4
 
 2
 
@@ -150,14 +152,17 @@ die im laufenden Jahr zu erwartende Ausfuhrmenge;
 e.
 
 das Einfuhrland;
-
-f.
-
-die gefährlichen Eigenschaften und die vorgesehene Gefahrenkennzeichnung auf der Etikette;
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
 
 814.82
 
 PIC-Verordnung
+
+f.
+
+die gefährlichen Eigenschaften und die vorgesehene Gefahrenkennzeichnung auf der Etikette;
 
 g.
 
@@ -173,10 +178,10 @@ i.
 
 das voraussichtliche Ausfuhrdatum;
 
-j.4
+j.5
 
 das Sicherheitsdatenblatt nach Artikel 53 der Chemikalienverordnung vom
-18. Mai 20055.
+18. Mai 20056.
 
 2 Keine Ausfuhrmeldung ist nötig, wenn:
 
@@ -207,6 +212,10 @@ partei ausführen, die unter aussergewöhnlichen Umständen keinen Einfuhrentsch
 Entscheidung enthält.
 3 Das Verbot nach Absatz 2 gilt nicht, wenn:
 
+5
+
+6
+
 a.
 
 es sich um Stoffe oder Zubereitungen handelt, die zum Zeitpunkt der Einfuhr bei der einführenden PIC-Vertragspartei als Stoffe oder Zubereitungen
@@ -224,18 +233,6 @@ c.
 der Exporteur von der einführenden PIC-Vertragspartei die ausdrückliche
 Zustimmung zur Einfuhr erhalten hat.
 
-Art. 5
-
-Begleitinformationen
-
-1 Wer einen Stoff oder eine Zubereitung nach Anhang 1 oder 2 ausführt, muss sie
-
-unter Berücksichtigung der einschlägigen internationalen Normen mindestens mit
-folgenden Angaben kennzeichnen:
-4
-
-5
-
 Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
@@ -244,9 +241,16 @@ SR 813.11
 3
 
 814.82
+Art. 5
 
 Schutz des ökologischen Gleichgewichts
 
+Begleitinformationen
+
+1 Wer einen Stoff oder eine Zubereitung nach Anhang 1 oder 2 ausführt, muss sie
+
+unter Berücksichtigung der einschlägigen internationalen Normen mindestens mit
+folgenden Angaben kennzeichnen:
 a.
 
 Name der Herstellerin;
@@ -268,7 +272,7 @@ destens einer Amtssprache des Einfuhrlandes verfasst sein, soweit dies mit zumut
 weitesten verbreitete Fremdsprache zu wählen.
 4 Wer einen Stoff oder eine Zubereitung als «bewilligungsfrei» im Sinne von Arti-
 
-kel 20 der Güterkontrollverordnung vom 25. Juni 19976 (GKV) deklariert, bestätigt
+kel 20 der Güterkontrollverordnung vom 25. Juni 19977 (GKV) deklariert, bestätigt
 damit gleichzeitig Folgendes:
 a.
 
@@ -289,10 +293,11 @@ Art. 6
 
 Jährliche Ausfuhrmeldungen
 
-1 Wer
+1 Wer Stoffe oder Zubereitungen nach Anhang 2 ausführt, muss dem BAFU einmal
 
-Stoffe oder Zubereitungen nach Anhang 2 ausführt, muss dem BUWAL
-einmal jährlich Art und Menge dieser Stoffe und Zubereitungen sowie die Einfuhrländer mitteilen. Diese Mitteilung muss schriftlich bis zum 30. April des der Ausfuhr folgenden Jahres erfolgen.
+jährlich Art und Menge dieser Stoffe und Zubereitungen sowie die Einfuhrländer
+mitteilen. Diese Mitteilung muss schriftlich bis zum 30. April des der Ausfuhr
+folgenden Jahres erfolgen.
 2 Die
 
 Mitteilungspflicht gilt nicht, wenn die Stoffe oder Zubereitungen nur für
@@ -303,7 +308,7 @@ Einfuhrbeschränkungen
 
 Die Importeure müssen die Einfuhrentscheide der Schweiz nach Artikel 14 einhalten.
 
-6
+7
 
 4
 
@@ -319,12 +324,12 @@ Art. 8
 Bezeichnete nationale Behörde der Schweiz
 
 Die bezeichnete nationale Behörde nach Artikel 4 der PIC-Konvention ist für die
-Schweiz das BUWAL.
+Schweiz das BAFU.
 Art. 9
 
 Zusammenarbeit der Behörden
 
-1 Das BUWAL holt bei den in dieser Verordnung vorgesehenen Notifizierungs- und
+1 Das BAFU holt bei den in dieser Verordnung vorgesehenen Notifizierungs- und
 
 Informationsverfahren die Stellungnahmen derjenigen Bundesämter ein, deren
 Aufgabenbereiche berührt sind.
@@ -333,24 +338,25 @@ Aufgabenbereiche berührt sind.
 Bundesämter informieren sich laufend gegenseitig über Tatsachen und
 Erkenntnisse, die im Zusammenhang mit der Umsetzung der PIC-Konvention stehen.
 
-3 Das BUWAL kann von der Eidgenössischen Zollverwaltung die zum Vollzug
+3 Das BAFU kann von der Eidgenössischen Zollverwaltung die zum Vollzug dieser
 
-dieser Verordnung erforderlichen Angaben aus den Zolldeklarationen von ein- und
-ausgeführten Stoffen und Zubereitungen verlangen.
+Verordnung erforderlichen Angaben aus den Zollanmeldungen von ein- und ausgeführten Stoffen und Zubereitungen verlangen.8
 Art. 10
 
 Vertretung der Schweiz im Chemikalienprüfungsausschuss
 
-Das BUWAL bestimmt die Vertretung der Schweiz im Chemikalienprüfungsausschuss nach Artikel 18 der PIC-Konvention und betreut die hierbei anfallenden
-Arbeiten.
+Das BAFU bestimmt die Vertretung der Schweiz im Chemikalienprüfungsausschuss
+nach Artikel 18 der PIC-Konvention und betreut die hierbei anfallenden Arbeiten.
 Art. 11
 
 Notifikation von Rechtsvorschriften
 
-1 Das BUWAL notifiziert dem PIC-Sekretariat schriftlich Rechtsvorschriften der
+1 Das
 
+BAFU notifiziert dem PIC-Sekretariat schriftlich Rechtsvorschriften der
 Schweiz, die bestimmte Stoffe oder Zubereitungen verbieten oder strengen
 Beschränkungen unterstellen (Anhang 1).
+
 2 Die Notifikation erfolgt spätestens 90 Tage, nachdem die entsprechende Rechts-
 
 vorschrift in Kraft getreten ist. Sie enthält, soweit verfügbar, auch die nach Anlage I
@@ -361,42 +367,48 @@ Ausfuhrnotifikation
 
 1 Wird ein Stoff oder eine Zubereitung nach Anhang 1 an eine einführende PIC-
 
-Vertragspartei ausgeführt, so notifiziert das BUWAL der von dieser Vertragspartei
+Vertragspartei ausgeführt, so notifiziert das BAFU der von dieser Vertragspartei
 bezeichneten Behörde die Ausfuhr. Die Ausfuhrnotifikation muss die in Anlage V
 der PIC-Konvention aufgeführten Informationen enthalten.
 2 Die Notifikation der Ausfuhr hat zu erfolgen:
 
 a.
 
+8
+
 bei der erstmaligen Ausfuhr, nachdem der Stoff oder die Zubereitung in
 Anhang 1 aufgenommen worden ist: spätestens 15 Tage vor der Ausfuhr;
 
-b.
-
-bei späteren Ausfuhren: spätestens 15 Tage vor der ersten Ausfuhr eines
-jeden Kalenderjahres.
+Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 5
 
 814.82
+b.
 
 Schutz des ökologischen Gleichgewichts
 
+bei späteren Ausfuhren: spätestens 15 Tage vor der ersten Ausfuhr eines
+jeden Kalenderjahres.
+
 3 Trifft innert 30 Tagen nach Absendung der Ausfuhrnotifikation keine Bestätigung
 
-durch die bezeichnete Behörde der einführenden PIC-Vertragspartei ein, so wiederholt das BUWAL die Notifikation.
+durch die bezeichnete Behörde der einführenden PIC-Vertragspartei ein, so wiederholt das BAFU die Notifikation.
 Art. 13
 
 Empfangsbestätigung
 
-Das BUWAL bestätigt den Erhalt einer Ausfuhrnotifikation einer PIC-Vertragspartei innert 30 Tagen gegenüber der von dieser Vertragspartei bezeichneten nationalen Behörde.
+Das BAFU bestätigt den Erhalt einer Ausfuhrnotifikation einer PIC-Vertragspartei
+innert 30 Tagen gegenüber der von dieser Vertragspartei bezeichneten nationalen
+Behörde.
 Art. 14
 
 Einfuhrentscheid, vorläufige Antwort
 
 1 Wird ein Stoff oder eine Zubereitung neu in Anlage III der PIC-Konvention aufge-
 
-nommen, so übermittelt das BUWAL dem PIC-Sekretariat spätestens neun Monate
+nommen, so übermittelt das BAFU dem PIC-Sekretariat spätestens neun Monate
 nach Empfang des Dokuments zur Unterstützung des Entscheidungsprozesses nach
 Artikel 7 der PIC-Konvention den Einfuhrentscheid oder die vorläufige Antwort (für
 beides im Folgenden: Antwort) der Schweiz.
@@ -407,9 +419,9 @@ Art. 15
 
 Veröffentlichungen und Listenanpassungen
 
-1 Das BUWAL veröffentlicht im Schweizerischen Handelsamtsblatt und im Bun-
+1 Das BAFU veröffentlicht im Schweizerischen Handelsamtsblatt und im Bundes-
 
-desblatt:
+blatt:
 a.
 
 die Antworten der Schweiz (Art. 14);
@@ -418,66 +430,68 @@ b.
 
 halbjährlich die dem PIC-Sekretariat übermittelten Antworten der PIC-Vertragsparteien.
 
-2 Es führt die Liste der PIC-Vertragsparteien7 nach und stellt sie auf Anfrage zur
+2 Es führt die Liste der PIC-Vertragsparteien9 nach und stellt sie auf Anfrage zur
 
 Verfügung.
 3 Es passt Anhang 2 den Änderungen der Anlage III der PIC-Konvention an und
 
 bringt in Anhang 1 die entsprechenden Anmerkungen an.
 
-4. Abschnitt: Schlussbestimmungen
-Art. 16
-
-Verfügungsbefugnisse und Delegation von Vollzugsaufgaben
-
-1 Das BUWAL kann die für den Vollzug dieser Verordnung erforderlichen Verfü-
-
-gungen erlassen.
-2 Es kann die ihm durch diese Verordnung zugewiesenen Aufgaben und Befugnisse
-
-ganz oder teilweise geeigneten öffentlich-rechtlichen Körperschaften oder Privaten
-übertragen.
-7
+9
 
 6
 
-Die Liste kann beim BUWAL, 3003 Bern, gegen Verrechnung bezogen, kostenlos
-eingesehen oder unter der Internetadresse http://www.umwelt-schweiz.ch. abgerufen
+Die Liste kann beim BAFU, 3003 Bern, gegen Verrechnung bezogen, kostenlos
+eingesehen oder unter der Internetadresse http://www.umwelt-schweiz.ch abgerufen
 werden.
 
 814.82
 
 PIC-Verordnung
 
-Art. 17
+4. Abschnitt: Schlussbestimmungen
+Art. 16
 
-Vollzug durch die Zollämter und Beizug des BUWAL
+Verfügungsbefugnisse und Delegation von Vollzugsaufgaben
+
+1 Das BAFU kann die für den Vollzug dieser Verordnung erforderlichen Verfügun-
+
+gen erlassen.
+2 Es kann die ihm durch diese Verordnung zugewiesenen Aufgaben und Befugnisse
+
+ganz oder teilweise geeigneten öffentlich-rechtlichen Körperschaften oder Privaten
+übertragen.
+Art. 1710
+
+Vollzug durch die Zollstellen und Beizug des BAFU
 
 1 Die
 
-Zollämter kontrollieren anhand von Stichproben oder auf Ersuchen des
-BUWAL, ob bei der Ein- und Ausfuhr von Stoffen und Zubereitungen die Pflichten
+Zollstellen kontrollieren anhand von Stichproben oder auf Ersuchen des
+BAFU, ob bei der Ein- und Ausfuhr von Stoffen und Zubereitungen die Pflichten
 nach den Artikeln 3, 4, 5 und 7 eingehalten werden.
 
 2 Bei Verdacht auf eine Widerhandlung sind sie berechtigt, die Ware zurückzuhal-
 
-ten. In diesem Fall ziehen sie das BUWAL bei. Das BUWAL nimmt die weiteren
-Abklärungen vor und trifft die erforderlichen Massnahmen.
+ten. In diesem Fall ziehen sie das BAFU bei. Das BAFU nimmt die weiteren Abklärungen vor und trifft die erforderlichen Massnahmen.
 Art. 18
 
 Gebühren
 
 Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen des
-BUWAL nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 20058.9
+BAFU nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 200511.12
 Art. 19
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-8
-9
+10
+11
+12
 
+Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 SR 813.153.1
 Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
@@ -489,7 +503,7 @@ in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 110
+Anhang 113
 (Art. 2 Abs. 1 Bst a)
 
 In der Schweiz verbotene oder strengen Beschränkungen
@@ -591,7 +605,7 @@ Benzidin und seine Salze
 
 92-87-5
 
-10
+13
 
 8
 
@@ -761,9 +775,6 @@ Hexachlorbenzol #
 
 Pestizid
 
-HFBKW: Alle teilweise halogenierten
-
-Industriechemikalie
 9
 
 814.82
@@ -776,8 +787,12 @@ Relevante CASNummer(n)
 
 Kategorie
 
+HFBKW: Alle teilweise halogenierten
 bromhaltigen Fluorkohlenwasserstoffe
 mit bis zu 3 C-Atomen
+
+Industriechemikalie
+
 HFCKW: Alle teilweise halogenierten
 Fluorchlorkohlenwasserstoffe mit
 bis zu 3 C-Atomen
@@ -821,12 +836,11 @@ Monomethyldibromdiphenylmethan
 
 Industriechemikalie
 
-76253-60-6
-
-Industriechemikalie
-
 Monomethyldichlordiphenylmethan
 Monomethyltetrachlordiphenylmethan
+
+Industriechemikalie
+76253-60-6
 
 Industriechemikalie
 
@@ -858,14 +872,15 @@ Parathion #
 
 56-38-2
 
+Pentabromdiphenylether
+
 Pestizid
+Industriechemikalie
 
 Pentachlorphenol und seine Salze sowie
 Pentachlorphenoxyverbindungen #
 
 87-86-5
-
-Pestizid, Industriechemikalie
 
 Perthane
 
@@ -890,17 +905,9 @@ Polychlorierte Biphenyle (PCB) #
 
 Industriechemikalie
 
-Polychlorierte Terphenyle (PCT) #
-
-61788-33-8
-
-Industriechemikalie
-
-Pentabromdiphenylether
-
 10
 
-Industriechemikalie
+Pestizid, Industriechemikalie
 
 814.82
 
@@ -910,14 +917,20 @@ Stoff/Zubereitung
 
 Relevante CASNummer(n)
 
-Kategorie
+Polychlorierte Terphenyle (PCT) #
 
-Pestizid
+61788-33-8
 
 Quecksilberverbindungen, einschliesslich
 anorganischer Quecksilberverbindungen,
 Alkyl-Quecksilberverbindungen und
 Alkyloxyalkyl- und Arylquecksilberverbindungen #
+
+Kategorie
+
+Industriechemikalie
+Pestizid
+
 Quintozen
 
 82-68-8
@@ -956,8 +969,6 @@ Tetrachlorkohlenstoff
 
 Industriechemikalie
 
-Tetrachlorphenol und seine Salze sowie
-Tetrachlorphenoxyverbindungen
 Toxaphen (Camphechlor) #
 
 8001-35-2
@@ -976,13 +987,16 @@ Tris-azidirinyl-phosphinoxid
 
 Industriechemikalie
 
+Tetrachlorphenol und seine Salze sowie
+Tetrachlorphenoxyverbindungen
+
 11
 
 814.82
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 211
+Anhang 214
 (Art. 2 Abs. 1 Bst b)
 
 Dem PIC-Verfahren unterliegende Stoffe und Zubereitungen
@@ -1113,14 +1127,14 @@ Quecksilberverbindungen, einschliesslich
 anorganischer Quecksilberverbindungen,
 Alkyl-Quecksilberverbindungen und
 Alkyloxyalkyl- und Arylquecksilberverbindungen
-11
+14
 
 12
 
 Pestizid
 Pestizid
 
-Fassung gemäss Ziff. I der V des BUWAL vom 10. Mai 2005 (AS 2005 1893).
+Fassung gemäss Ziff. I der V des BAFU vom 10. Mai 2005 (AS 2005 1893).
 
 814.82
 
@@ -1171,7 +1185,7 @@ Pestizidformulierung
 
 Monocrotophos (lösliche flüssige Formulie- 6923-22-4
 rungen des Stoffes,deren Wirkstoffgehalt
-600 g/l übersteigt)12
+600 g/l übersteigt)15
 
 sehr gefährliche
 Pestizidformulierung
@@ -1216,7 +1230,7 @@ Asbest:
 
 Industriechemikalie
 
-12
+15
 
 77536-66-4
 77536-67-5
@@ -1245,7 +1259,7 @@ Parathion
 Emulsionskonzentrat [EC], Granulat [GR]
 und wasserdispergierbares Pulver [WP] –
 dieses Stoffes sind eingeschlossen, jedoch
-keine Kapselsuspensionen [CS])13
+keine Kapselsuspensionen [CS])16
 
 sehr gefährliche
 Pestizidformulierung
@@ -1296,13 +1310,13 @@ Industriechemikalie
 Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der
 entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige
 Dokument zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document,
-DGD)14.
+DGD)17.
 
-13
-14
+16
+17
 
 Dieser Eintrag gilt ab 1. Jan. 2006 als gelöscht.
-Die Texte dieser Dokumente können beim BUWAL, 3003 Bern, gegen Verrechnung
+Die Texte dieser Dokumente können beim BAFU, 3003 Bern, gegen Verrechnung
 bezogen, kostenlos eingesehen oder unter der Internetadresse
 http://www.pic.int/en/Table7.htm abgerufen werden.
 

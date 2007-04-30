@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050801-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ sur la procédure de consentement préalable en connaissance de cause
 applicable à certains produits chimiques qui font l’objet
 d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 12 juillet 2005)
+du 10 novembre 2004 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -134,9 +134,10 @@ Annonce d’exportation
 1 Toute personne qui entend exporter une substance ou une préparation figurant à
 
 l’annexe 1 à destination d’une Partie importatrice liée par la Convention PIC doit
-communiquer à l’Office fédéral de l’environnement, des forêts et du paysage
-(OFEFP), au plus tard 30 jours avant la première exportation, par année civile et par
-Partie importatrice, les renseignements suivants:
+communiquer à l’Office fédéral de l’environnement (OFEV)4, au plus tard 30 jours
+avant la première exportation, par année civile et par Partie importatrice, les renseignements suivants:
+
+4
 
 2
 
@@ -161,15 +162,18 @@ la quantité que l’exportateur entend exporter durant l’année en cours;
 e.
 
 le pays d’importation;
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+
+814.82
+
+Ordonnance PIC
 
 f.
 
 les propriétés dangereuses ainsi que les symboles et indications de danger
 prévus sur l’étiquette;
-
-814.82
-
-Ordonnance PIC
 
 g.
 
@@ -184,10 +188,10 @@ i.
 
 la date d’exportation prévue;
 
-j.4
+j.5
 
 la fiche de données de sécurité au sens de l’art. 53 de l’ordonnance du
-18 mai 2005 sur les produits chimiques5.
+18 mai 2005 sur les produits chimiques6.
 
 2 Aucune annonce d’exportation n’est requise:
 
@@ -241,18 +245,9 @@ Renseignements
 
 ou 2 doit l’étiqueter en tenant compte des normes internationales pertinentes, en
 mentionnant au moins les informations suivantes:
-
-4
-
 5
 
-a.
-
-le nom du fabricant;
-
-b.
-
-la dénomination chimique ou les noms commerciaux;
+6
 
 Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005 sur l’abrogation et la modification
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
@@ -262,9 +257,18 @@ RS 813.11
 3
 
 814.82
-c.
 
 Protection de l’équilibre écologique
+
+a.
+
+le nom du fabricant;
+
+b.
+
+la dénomination chimique ou les noms commerciaux;
+
+c.
 
 les risques pour l’être humain et l’environnement ainsi que les mesures de
 protection correspondantes.
@@ -282,7 +286,7 @@ choisir la langue étrangère la plus répandue dans le pays d’importation.
 
 personne qui déclare une substance ou une préparation comme étant
 «exempte de permis» au sens de l’art. 20 de l’ordonnance du 25 juin 1997 sur le
-contrôle des biens (OCB)6 confirme par là:
+contrôle des biens (OCB)7 confirme par là:
 a.
 
 s’agissant d’une substance ou d’une préparation figurant à l’annexe 1: que
@@ -305,7 +309,7 @@ Annonce annuelle d’exportation
 
 1 Toute personne qui exporte des substances ou des préparations figurant à l’annexe
 
-2 doit communiquer à l’OFEFP, une fois par année, le type et la quantité de substances ou de préparations ainsi que les pays d’importation. Ces renseignements doivent
+2 doit communiquer à l’OFEV, une fois par année, le type et la quantité de substances ou de préparations ainsi que les pays d’importation. Ces renseignements doivent
 être remis par écrit au plus tard le 30 avril de l’année suivant l’exportation.
 2 L’obligation d’annoncer ne s’applique pas si les substances ou préparations ont été
 
@@ -317,7 +321,7 @@ Restrictions d’importation
 Les importateurs sont tenus de respecter les décisions d’importation prises par la
 Suisse conformément à l’art. 14.
 
-6
+7
 
 4
 
@@ -336,36 +340,35 @@ Art. 8
 Autorité nationale désignée pour la Suisse
 
 L’autorité nationale désignée pour la Suisse au sens de l’art. 4 de la Convention PIC
-est l’OFEFP.
+est l’OFEV.
 Art. 9
 
 Collaboration des autorités
 
-1 L’OFEFP
+1 L’OFEV invite les offices fédéraux dont les domaines de compétence sont concer-
 
-invite les offices fédéraux dont les domaines de compétence sont
-concernés à donner leur avis dans le cadre des procédures de notification et
-d’information instaurées par la présente ordonnance.
-
+nés à donner leur avis dans le cadre des procédures de notification et d’information
+instaurées par la présente ordonnance.
 2 Les offices fédéraux s’informent de manière réciproque et suivie sur les faits et les
 
 connaissances en rapport avec la mise en œuvre de la Convention PIC.
-3 L’OFEFP peut exiger de l’Administration fédérale des douanes les données néces-
+3 L’OFEV peut exiger de l’Administration fédérale des douanes les données néces-
 
-saires à l’exécution de la présente ordonnance contenues dans les déclarations douanières des substances et préparations importées ou exportées.
+saires à l’exécution de la présente ordonnance contenues dans les déclarations en
+douane des substances et préparations importées ou exportées.8
 Art. 10
 
 Représentation de la Suisse au Comité d’étude des produits
 chimiques
 
-L’OFEFP désigne les représentants de la Suisse au Comité d’étude des produits
+L’OFEV désigne les représentants de la Suisse au Comité d’étude des produits
 chimiques visé à l’art. 18 de la Convention PIC et se charge des travaux liés à cette
 représentation.
 Art. 11
 
 Notification du droit applicable
 
-1 L’OFEFP notifie par écrit au Secrétariat PIC les actes législatifs suisses ayant pour
+1 L’OFEV notifie par écrit au Secrétariat PIC les actes législatifs suisses ayant pour
 
 objet d’interdire ou de réglementer strictement certaines substances ou préparations
 (annexe 1).
@@ -379,36 +382,39 @@ Notification d’exportation
 
 1 Si une substance ou une préparation figurant à l’annexe 1 est exportée à destination
 
-d’une Partie importatrice, l’OFEFP notifie l’exportation à l’autorité désignée par la
+d’une Partie importatrice, l’OFEV notifie l’exportation à l’autorité désignée par la
 Partie importatrice. La notification d’exportation doit comporter les informations
 mentionnées à l’annexe V de la Convention PIC.
 2 La notification d’exportation doit être effectuée:
 
 a.
 
+8
+
 s’agissant de la première exportation suivant l’inscription de la substance ou
 de la préparation à l’annexe 1: au plus tard 15 jours avant l’exportation;
-
-b.
-
-s’agissant d’exportations ultérieures: au plus tard 15 jours avant la première
-exportation de chaque année civile.
+Nouvelle teneur selon le ch. 46 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 5
 
 814.82
+b.
 
 Protection de l’équilibre écologique
 
+s’agissant d’exportations ultérieures: au plus tard 15 jours avant la première
+exportation de chaque année civile.
+
 3 Si l’autorité nationale désignée de la Partie importatrice n’a pas accusé réception
 
-de la notification d’exportation dans les 30 jours suivant l’envoi, l’OFEFP réitère la
+de la notification d’exportation dans les 30 jours suivant l’envoi, l’OFEV réitère la
 notification.
 Art. 13
 
 Accusé de réception
 
-L’OFEFP accuse réception d’une notification d’exportation émanant d’une Partie
+L’OFEV accuse réception d’une notification d’exportation émanant d’une Partie
 dans les 30 jours auprès de l’autorité désignée par cette Partie.
 Art. 14
 
@@ -416,7 +422,7 @@ Décision d’importation, réponse provisoire
 
 1 Si une substance ou une préparation est ajoutée à l’annexe III de la Convention
 
-PIC, l’OFEFP transmet au Secrétariat PIC, dans les neuf mois au plus tard après
+PIC, l’OFEV transmet au Secrétariat PIC, dans les neuf mois au plus tard après
 réception du document d’orientation des décisions au sens de l’art. 7 de la Convention PIC, la décision d’importation ou la réponse provisoire (dans les deux cas:
 «réponse») de la Suisse.
 2 La réponse est établie d’entente avec les offices fédéraux dont les domaines de
@@ -426,7 +432,7 @@ Art. 15
 
 Publication et adaptation des listes
 
-1 L’OFEFP publie dans la Feuille officielle suisse du commerce et dans la Feuille
+1 L’OFEV publie dans la Feuille officielle suisse du commerce et dans la Feuille
 
 fédérale:
 a.
@@ -437,7 +443,7 @@ b.
 
 semestriellement, les réponses transmises par les Parties au Secrétariat PIC.
 
-2 Il tient à jour la liste des Parties liées par la Convention PIC7 et la met à disposition
+2 Il tient à jour la liste des Parties liées par la Convention PIC9 et la met à disposition
 
 sur demande.
 3 Il adapte l’annexe 2 en fonction des modifications de l’annexe III de la Convention
@@ -452,58 +458,60 @@ Art. 16
 
 Pouvoir de décision et délégation des tâches d’exécution
 
-1 L’OFEFP
+1 L’OFEV
 
 peut prendre les décisions nécessaires à l’exécution de la présente
-
 ordonnance.
+
 2 Il peut déléguer à des corporations de droit public ou à des particuliers compétents
 
 tout ou partie des tâches et des compétences qui lui sont conférées par la présente
 ordonnance.
-
-7
+9
 
 6
 
 La liste des Parties liées par la Convention PIC peut être commandée contre facture ou
-consultée gratuitement auprès de l’OFEFP, 3003 Berne; elle peut également être
+consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être
 consultée à l’adresse suivante: http://www.umwelt-schweiz.ch.
 
 814.82
 
 Ordonnance PIC
 
-Art. 17
+Art. 1710
 
-Tâches d’exécution des organes douaniers et collaboration
-de l’OFEFP
+Tâches d’exécution des bureaux de douane
+et collaboration de l’OFEV
 
-1 Les organes douaniers contrôlent par sondage ou à la demande de l’OFEFP si les
+1 Les bureaux de douane contrôlent par sondage ou à la demande de l’OFEV si les
 
 obligations au sens des art. 3, 4, 5 et 7 sont respectées dans le cadre des importations
 et des exportations de substances et de préparations.
 2 S’il y a présomption d’infraction, ils sont habilités à confisquer la marchandise.
 
-Dans ce cas, ils font appel à l’OFEFP, qui procède aux démarches nécessaires et
-prend les mesures nécessaires.
-Art. 188
+Dans ce cas, ils font appel à l’OFEV. Ce dernier procède aux démarches nécessaires
+et prend les mesures nécessaires.
+Art. 1811
 
 Emoluments
 
 Le régime et le calcul des émoluments pour les actes administratifs accomplis par
-l’OFEFP en vertu de la présente ordonnance sont régis par l’ordonnance du 18 mai
-2005 sur les émoluments relatifs aux produits chimiques9.
+l’OFEV en vertu de la présente ordonnance sont régis par l’ordonnance du
+18 mai 2005 sur les émoluments relatifs aux produits chimiques12.
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-8
+10
+11
 
-9
+12
 
+Nouvelle teneur selon le ch. 46 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005 sur l’abrogation et la modification
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
@@ -515,7 +523,7 @@ RS 813.153.1
 
 Protection de l’équilibre écologique
 
-Annexe 110
+Annexe 113
 (art. 2, al. 1, let. a)
 
 Substances et préparations interdites ou strictement
@@ -609,7 +617,7 @@ Acide (trichloro-2,4,5 phénoxy)-2 propionique et ses sels
 Composés de (trichloro-2,4,5 phénoxy)-2
 propionyle
 
-10
+13
 
 8
 
@@ -1070,7 +1078,7 @@ industriel
 
 Ordonnance PIC
 
-Annexe 211
+Annexe 214
 (art. 2, al. 1, let. b)
 
 Substances et préparations soumises à la procédure PIC
@@ -1202,7 +1210,7 @@ Composés de mercure, y compris composés
 inorganiques et composés du type alkylmercure, alkyl-oxyalkyle et arylmercure
 Monocrotophos
 
-11
+14
 
 Pesticide
 
@@ -1210,7 +1218,7 @@ Pesticide
 
 Pesticide
 
-Nouvelle teneur selon le ch. I de l’O de l’OFEFP du 10 mai 2005 (RO 2005 1893).
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 10 mai 2005 (RO 2005 1893).
 
 13
 
@@ -1261,7 +1269,7 @@ supérieure à 15 %
 1563-66-2
 137-26-8
 
-Monocrotophos12
+Monocrotophos15
 (formulations liquides solubles de la
 substance qui contiennent plus de 600 g de
 principe actif par litre)
@@ -1314,7 +1322,7 @@ Amiante:
 – Crocidolite
 – Trémolite
 
-12
+15
 
 14
 
@@ -1344,7 +1352,7 @@ correspondant(s)
 Catégorie
 
 56-38-2
-Parathion13
+Parathion16
 (toutes les préparations – aérosols, poudres de
 poudrage, concentrés émulsifiables, granulés
 et poudres mouillables à l’exception des
@@ -1406,15 +1414,15 @@ industriel
 Seuls les numéros du service des résumés analytiques de chimie des composés parents
 sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
 analytiques de chimie, on pourra se référer au document d’orientation de décision
-pertinent14.
+pertinent17.
 
-13
-14
+16
+17
 
 Cette rubrique n’existera plus à partir du 1er janv. 2006.
 Ces documents peuvent être obtenus contre facturation auprès de l’Office fédéral de
-l’environnement, des forêts et du paysage, 3003 Berne, ou être consultés gratuitement
-à l’adresse Internet http://www.pic.int/en/Table7.htm.
+l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse Internet
+http://www.pic.int/en/Table7.htm.
 
 15
 
