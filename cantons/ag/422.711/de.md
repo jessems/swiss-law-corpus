@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.711"
 title: "Verordnung über die Schweizerische Bauschule Aarau (SBA)"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/2139/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/2140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/763"
 format: "pdf"
 ---
@@ -34,6 +34,13 @@ Wer die Ausbildung erfolgreich abgeschlossen hat, erhält das Diplom als Titel
 Techniker TS resp. Technikerin TS unter Angabe der Fachrichtung. Bei
 den Ausbildungsgängen Ausführung Hochbau und Ausführung Tiefbau
 wird zusätzlich der Titel dipl. Bauführer SBA beziehungsweise dipl. Bauführerin SBA verliehen.
+§ 3
+1
+Das Vollzeitstudium beinhaltet 4 Schulsemester sowie ein berufsspezi- Vollzeitstudium
+fisches Praktikum.
+2
+Das Praktikum dauert in der Regel 1 Jahr und muss vor Eintritt in das
+letzte Schuljahr absolviert werden. Ausnahmen bewilligt die Schulleitung.
 
 1) SAR 422.710
 
@@ -43,10 +50,6 @@ wird zusätzlich der Titel dipl. Bauführer SBA beziehungsweise dipl. Bauführer
 
 V Schweizerische Bauschule Aarau (SBA)
 
-Vollzeitstudium
-
-1
-
 Berufsbegleitendes
 Studium
 
@@ -54,11 +57,6 @@ Studium
 
 Schuljahr
 
-§ 3
-Das Vollzeitstudium beinhaltet 4 Schulsemester sowie ein berufsspezifisches Praktikum.
-2
-Das Praktikum dauert in der Regel 1 Jahr und muss vor Eintritt in das
-letzte Schuljahr absolviert werden. Ausnahmen bewilligt die Schulleitung.
 § 4
 Das berufsbegleitende Studium dauert 6 Semester.
 2
@@ -77,6 +75,10 @@ a) Aufnahmebedingungen
 b) Aufnahmeprüfung
 
 c) Aufnahmeentscheid
+
+2. Berufsbegleitendes
+Studium
+a) Aufnahmebedingungen
 
 2
 
@@ -97,23 +99,22 @@ werden.
 § 8
 Über die Aufnahme in die Schule entscheidet die im Plenum tagende
 Lehrerversammlung auf Antrag der Schulleitung.
+§ 9
+1
+In das berufsbegleitende Studium wird provisorisch aufgenommen, wer
+a) ein Fähigkeitszeugnis in einem dem gewählten Ausbildungsgang entsprechenden Beruf besitzt und
+b) ein Aufnahmegespräch absolviert hat.
 
 V Schweizerische Bauschule Aarau (SBA)
 
 422.711
 
-§ 9
-1
-In das berufsbegleitende Studium wird provisorisch aufgenommen, wer 2. Berufsbegleitendes
-a) ein Fähigkeitszeugnis in einem dem gewählten Ausbildungsgang ent- Studium
-a) Aufnahmesprechenden Beruf besitzt und
-bedingungen
-b) ein Aufnahmegespräch absolviert hat.
 2
 Berufsleute aus anderen Fachrichtungen oder mit einem Maturitätsabschluss müssen sich an Stelle des Fähigkeitsausweises über mindestens
 ein Jahr einschlägige Berufspraxis ausweisen können.
 3
 Das erste Quartal gilt als Probezeit.
+
 § 10
 1
 Am Ende des ersten Quartals entscheidet die Lehrerversammlung des b) Bestehen
@@ -144,18 +145,15 @@ Am Ende jedes Semesters wird ein Semesterzeugnis ausgestellt. Es ent- Semesterze
 hält die Noten aller Pflicht- und Wahlpflichtfächer.
 2
 Die Pflichtfächer und Wahlpflichtfächer sind im Anhang aufgeführt.
+§ 14
+Über Gesuche um Dispensation vom Besuch einzelner Fächer entscheidet Dispensation
+die Schulleitung.
 
 3
 
 422.711
 
 V Schweizerische Bauschule Aarau (SBA)
-
-Dispensation
-
-§ 14
-Über Gesuche um Dispensation vom Besuch einzelner Fächer entscheidet
-die Schulleitung.
 
 Promotion
 
@@ -196,6 +194,9 @@ Fächerabschluss
 
 1
 
+Wiederholung
+des Fächerabschlusses
+
 4
 
 § 18
@@ -209,18 +210,17 @@ Die Abschlussnoten setzen sich zu einem Drittel aus der letzten Semesternote und
 Abschlussprüfung zusammen.
 4
 Die Prüfungskommission entscheidet über das Bestehen des Fächerabschlusses.
+§ 19
+1
+Im Falle eines ungenügenden Fächerabschlusses kann die entsprechende
+Abschlussarbeit bzw. -prüfung ein Jahr später einmal wiederholt werden.
+2
+Das Semester kann in den Fächern mit ungenügendem Abschluss ebenfalls wiederholt werden.
 
 V Schweizerische Bauschule Aarau (SBA)
 
 422.711
 
-§ 19
-1
-Im Falle eines ungenügenden Fächerabschlusses kann die entsprechende Wiederholung
-FächerAbschlussarbeit bzw. -prüfung ein Jahr später einmal wiederholt werden. des
-abschlusses
-2
-Das Semester kann in den Fächern mit ungenügendem Abschluss ebenfalls wiederholt werden.
 3
 Wird das Semester wiederholt, setzt sich die Abschlussnote zu einem
 Drittel aus der letzten Semesternote und zu zwei Dritteln aus der Note der
@@ -229,6 +229,7 @@ Abschlussarbeit oder der Abschlussprüfung zusammen.
 Wird nur die Abschlussarbeit bzw. -prüfung wiederholt, setzt sich die
 Abschlussnote zu einem Drittel aus der ursprünglichen Semesternote und
 zu zwei Dritteln aus der Note der Abschlussarbeit oder der Abschlussprüfung zusammen.
+
 § 20
 1
 Des Weiteren muss im letzten Semester eine fächerübergreifende Dip- Diplomarbeit
@@ -279,45 +280,42 @@ Gebühren für
 Kurse ausserhalb
 des Lehrplanes
 
-Aufnahmegebühren;
-Gebühren für
-Fächerabschlüsse
-
-§ 23
+§ 23 1)
 1
 Studierende und Hospitierende im Vollzeitstudium entrichten für die
-Grundausbildung ein persönliches Studiengeld von Fr. 750.– pro Semester.
+Grundausbildung ein persönliches Studiengeld von Fr. 1'000.– pro
+Semester.
 2
-Für die berufsbegleitenden Grundausbildungsgänge beträgt das persönliche Studiengeld bis 300 Lektionen pro Semester Fr. 450.–. Pro weitere
-Wochenlektion werden Fr. 30.– erhoben.
+Für die berufsbegleitenden Grundausbildungsgänge beträgt das persönliche Studiengeld bis 300 Lektionen pro Semester Fr. 1'000.–. Pro weitere
+Wochenlektion werden Fr. 60.– erhoben.
 § 24
-Studierende und Hospitierende in der Grundausbildung, die ihren stipendienrechtlichen Wohnsitz im Sinne der Fachhochschulvereinbarung 1)
+Studierende und Hospitierende in der Grundausbildung, die ihren stipendienrechtlichen Wohnsitz im Sinne der Fachhochschulvereinbarung 2)
 ausserhalb des Kantons Aargau haben und für welche kein anderer Kanton auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten ein zusätzliches Studiengeld gemäss dem jeweils
-geltenden Tarif der Fachschulvereinbarung 2).
+geltenden Tarif der Fachschulvereinbarung 3).
 2
-Ist der entsprechende Grundausbildungsgang in der Fachschulvereinbarung nicht enthalten, so beträgt das zusätzliche Studiengeld pro
-Semester Fr. 3'000.– im Vollzeitstudium und Fr. 100.– pro Wochenlektion
-in berufsbegleitenden oder teilzeitlichen Ausbildungsgängen.
+Ist der entsprechende Grundausbildungsgang in der Fachschulvereinbarung nicht enthalten, beträgt das zusätzliche Studiengeld pro Semester
+Fr. 4'000.– im Vollzeitstudium und Fr. 200.– pro Wochenlektion in
+berufsbegleitenden oder teilzeitlichen Ausbildungsgängen. 4)
 1
 
-§ 25
-Für Kurse ausserhalb des Lehrplanes beträgt die Gebühr Fr. 30.– pro
+§ 25 5)
+Für Kurse ausserhalb des Lehrplanes beträgt die Gebühr Fr. 60.– pro
 Wochenlektion und Semester. Bei kürzerer Kursdauer verringert sich die
 Gebühr anteilsmässig.
-§ 26
-1
-Die Gebühr für das Aufnahmeverfahren beträgt Fr. 200.–.
-2
-Die Gebühr für die Fächerabschlüsse beträgt Fr. 30.– pro Fach. Sie ist
-auch bei einer allfälligen Wiederholung zu entrichten.
 
-1) Interkantonale Fachhochschulvereinbarung (FHV) für die Jahre 1999–2005 vom
+1) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+
+(AGS 2007 S. 27).
+2) Interkantonale Fachhochschulvereinbarung (FHV) für die Jahre 1999–2005 vom
 
 4. Juni 1998 (SAR 426.030)
 Vereinbarung über Beiträge an ausseruniversitäre Bildungsanstalten im tertiären Bereich (Fachschulvereinbarung) vom 17. September
 1992 (SAR 400.530)
-
-2) Interregionale
+4) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+(AGS 2007 S. 27).
+5) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+(AGS 2007 S. 27).
+3) Interregionale
 
 6
 
@@ -325,11 +323,20 @@ V Schweizerische Bauschule Aarau (SBA)
 
 422.711
 
+§ 26
+1
+AufnahmeDie Gebühr für das Aufnahmeverfahren beträgt Fr. 200.–.
+gebühren;
+2
+Die Gebühr für die Fächerabschlüsse beträgt Fr. 30.– pro Fach. Sie ist Gebühren für
+Fächerabschlüsse
+auch bei einer allfälligen Wiederholung zu entrichten.
 § 27 1)
-Weitere Gebühren wie für Drucksachen und die ausserschulische Weitere
-Benutzung von Schuleinrichtungen können kostendeckend erhoben Gebühren
-werden, soweit nicht die Verordnung über die Gebühren und die
-Benutzung von kantonalen Gebäuden und Anlagen anwendbar ist.
+Weitere Gebühren wie für Drucksachen, Modellmaterial und die ausser- Weitere
+schulische Benutzung von Schuleinrichtungen können kostendeckend Gebühren
+erhoben werden, soweit nicht die Verordnung über die Gebühren und die
+Benutzung von kantonalen Gebäuden und Anlagen vom 22. März 2001 2)
+anwendbar ist.
 
 E. Disziplinarmassnahmen
 § 28
@@ -339,27 +346,10 @@ a) Verweis durch die Schulleitung;
 b) Androhung der Wegweisung durch die Lehrerversammlung des entsprechenden Ausbildungsganges;
 c) Wegweisung durch die im Plenum tagende Lehrerversammlung.
 
-F. Lehrpersonen
-§§ 29 und 30 2)
+1) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
 
-G. Organisation
-§ 31
-1
-Dem Direktor bzw. der Direktorin obliegt die Leitung der Schule. Der Schulleitung
-Vizedirektor bzw. die Vizedirektorin vertritt den Direktor bzw. die
-Direktorin.
-2
-Neben den ihr durch die übrige Gesetzgebung zugeteilten Aufgaben hat
-die Schulleitung insbesondere folgende Rechte und Pflichten:
-a) Vertretung der Schule gegenüber den Behörden, den Berufsverbänden und der Öffentlichkeit;
-b) Zuteilung der Unterrichtspensen;
-1) Fassung gemäss § 14 der Verordnung über die Gebühren und die Benutzung
-
-von kantonalen Gebäuden und Anlagen vom 22. März 2001, in Kraft seit 1. Juli
-2001 (AGS 2001 S. 91).
-2) Aufgehoben durch Verordnung über die Anstellung und Löhne der
-Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
-(AGS 2004 S. 268).
+(AGS 2007 S. 27).
+2) SAR 661.153
 
 7
 
@@ -367,37 +357,35 @@ Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
 
 V Schweizerische Bauschule Aarau (SBA)
 
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+F. Lehrpersonen
+§§ 29 und 30 1)
+
+G. Organisation
+
+Schulleitung
 
 Erweiterte
 Schulleitungskonferenz
 
 Lehrerversammlung
 
-Konvent
-a) Zusammensetzung, Vorsitz
-
-b) Zuständigkeit
-
-Mitsprache der
-Studierenden
-
-8
-
-Erlass der Stundenpläne;
-Aufsicht über den Unterricht;
-Aufsicht über die Einhaltung des Schulordnung;
-Anordnung von Stellvertretungen;
-Antragstellung für die Ernennung von Lehrbeauftragten;
-Anstellung des technischen und administrativen Personals;
-Festlegung der für den Schulbetrieb erforderlichen Termine.
-
+§ 31
+1
+Dem Direktor bzw. der Direktorin obliegt die Leitung der Schule. Der
+Vizedirektor bzw. die Vizedirektorin vertritt den Direktor bzw. die
+Direktorin.
+2
+Neben den ihr durch die übrige Gesetzgebung zugeteilten Aufgaben hat
+die Schulleitung insbesondere folgende Rechte und Pflichten:
+a) Vertretung der Schule gegenüber den Behörden, den Berufsverbänden und der Öffentlichkeit;
+b) Zuteilung der Unterrichtspensen;
+c) Erlass der Stundenpläne;
+d) Aufsicht über den Unterricht;
+e) Aufsicht über die Einhaltung des Schulordnung;
+f) Anordnung von Stellvertretungen;
+g) Antragstellung für die Ernennung von Lehrbeauftragten;
+h) Anstellung des technischen und administrativen Personals;
+i) Festlegung der für den Schulbetrieb erforderlichen Termine.
 § 32
 Die erweiterte Schulleitungskonferenz setzt sich aus der Schulleitung
 und den Leitern bzw. Leiterinnen der Ausbildungsgänge zusammen.
@@ -413,15 +401,29 @@ oder nach Ausbildungsgängen getrennt.
 2
 Im Plenum führt ein Mitglied der Schulleitung den Vorsitz, in Sitzungen
 eines Ausbildungsganges dessen Leiter oder Leiterin.
+
+1) Aufgehoben
+
+durch Verordnung über die Anstellung und Löhne der
+Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 268).
+
+8
+
+V Schweizerische Bauschule Aarau (SBA)
+
+422.711
+
 § 34
 1
-Die Lehrpersonen und die Klassenchefinnen und Klassenchefs bilden
-den Konvent.
+Die Lehrpersonen und die Klassenchefinnen und Klassenchefs bilden Konvent
+a) Zusammenden Konvent.
+setzung, Vorsitz
 2
 Ein Mitglied der Schulleitung führt den Vorsitz.
 § 35
 1
-Der Konvent dient dem Informations- und Meinungsaustausch zwischen
+Der Konvent dient dem Informations- und Meinungsaustausch zwischen b) Zuständigkeit
 den Studierenden, den Lehrpersonen und der Schulleitung. Des Weiteren
 behandelt er Gegenstände, welche ihm von der Aufsichtskommission
 zugewiesen werden.
@@ -430,15 +432,11 @@ Der Konvent tagt mindestens einmal pro Semester. Des Weiteren kann
 er durch einen Drittel seiner Mitglieder jederzeit einberufen werden.
 § 36
 1
-Die Studierenden können einzeln oder klassenweise Anträge an die
+Die Studierenden können einzeln oder klassenweise Anträge an die Mitsprache der
+Studierenden
 Schulleitung oder den Konvent stellen.
 2
 Der Entscheid über die Anträge wird den Antragstellenden mit Begründung eröffnet.
-
-V Schweizerische Bauschule Aarau (SBA)
-
-422.711
-
 § 37
 1
 Die Aufsichtskommission wird von deren Präsidenten bzw. Präsidentin Aufsichtseinberufen. Des Weiteren können ein Drittel der Mitglieder oder die kommission
@@ -460,25 +458,6 @@ c) Erlass der Schulordnung und weiterer für den Schulbetrieb notwendiger Vorsch
 d) Verabschiedung der Lehrpläne zuhanden des Regierungsrates;
 e) Erlass der für die Unterrichts- und Stoffkoordination notwendigen
 Richtlinien;
-f) ... 1)
-g) Wahl der Mitglieder der Prüfungskommission sowie Erlass eines
-Reglements betreffend Rechte und Pflichten der Prüfungskommission;
-h) Wahl und Pflichtenheft der Leiter bzw. Leiterinnen der Ausbildungsgänge.
-§ 39
-Prüfungs1
-Die Prüfungskommission besteht aus 3 bis 5 Mitgliedern.
-kommission
-2
-Die Schulleitung nimmt an den Sitzungen der Prüfungskommission mit
-beratender Stimme teil.
-3
-Der Prüfungskommission obliegt die Durchführung der Fächerabschlüsse und der Diplomarbeit nach Massgabe der gesetzlichen Regelungen und der einschlägigen Reglemente der Aufsichtskommission.
-
-1) Aufgehoben
-
-durch Verordnung über die Anstellung und Löhne der
-Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
-(AGS 2004 S. 268).
 
 9
 
@@ -486,16 +465,35 @@ Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
 
 V Schweizerische Bauschule Aarau (SBA)
 
+f)
+g)
+
+h)
+
+Prüfungskommission
+
 Administratives
 und technisches
 Personal
 
-1
+... 1)
+Wahl der Mitglieder der Prüfungskommission sowie Erlass eines
+Reglements betreffend Rechte und Pflichten der Prüfungskommission;
+Wahl und Pflichtenheft der Leiter bzw. Leiterinnen der Ausbildungsgänge.
 
+§ 39
+1
+Die Prüfungskommission besteht aus 3 bis 5 Mitgliedern.
+2
+Die Schulleitung nimmt an den Sitzungen der Prüfungskommission mit
+beratender Stimme teil.
+3
+Der Prüfungskommission obliegt die Durchführung der Fächerabschlüsse und der Diplomarbeit nach Massgabe der gesetzlichen Regelungen und der einschlägigen Reglemente der Aufsichtskommission.
 § 40
 Die SBA verfügt über das für den Schulbetrieb notwendige administrative und technische Personal, welches der Schulleitung unterstellt ist.
 2
 Die Schulleitung erlässt die entsprechenden Pflichtenhefte.
+1
 
 H. Schlussbestimmungen
 
@@ -504,28 +502,37 @@ bisherigen Rechts
 
 Übergangsregelungen
 
-Inkrafttreten
-
 § 41
 1
 Die Verordnung über die Schweizerische Bauschule Aarau (SBA) in
-Unterentfelden vom 11. Dezember 1989 1) sowie die Verordnung über die
-Technikerschule Unterentfelden vom 11. Dezember 1989 2) werden aufgehoben.
+Unterentfelden vom 11. Dezember 1989 2) sowie die Verordnung über die
+Technikerschule Unterentfelden vom 11. Dezember 1989 3) werden aufgehoben.
 2
 Die Verordnung über die Studiengelder und Gebühren an den Höheren
-Fachschulen (VSHF) vom 26. März 1997 3) wird aufgehoben.
+Fachschulen (VSHF) vom 26. März 1997 4) wird aufgehoben.
 § 42
 Studierende, welche ihren Ausbildungsgang vor dem Schuljahr 2000/2001
 begonnen haben, beenden diesen nach Massgabe des bisherigen Rechts.
-§ 43
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. September 2000 in Kraft.
+1) Aufgehoben
 
-1) AGS Bd. 13 S. 137; 1998 S. 312 (SAR 422.711)
-2) AGS Bd. 13 S. 150; Bd. 14 S. 141 (SAR 422.761)
-3) AGS 1997 S. 102; 1998 S. 294 (SAR 403.311)
+durch Verordnung über die Anstellung und Löhne der
+Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 268).
+2) AGS Bd. 13 S. 137; 1998 S. 312 (SAR 422.711)
+3) AGS Bd. 13 S. 150; Bd. 14 S. 141 (SAR 422.761)
+4) AGS 1997 S. 102; 1998 S. 294 (SAR 403.311)
 
 10
+
+V Schweizerische Bauschule Aarau (SBA)
+
+422.711
+
+§ 43
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten
+am 1. September 2000 in Kraft.
+
+11
 
 422.711
 
@@ -659,7 +666,7 @@ N
 N = Promotionsrelevantes Fach
 * = Wahlpflichtfächer, von welchen eines belegt werden muss
 
-11
+12
 
 422.711
 
@@ -799,7 +806,7 @@ Baustatik, Stahlbeton
 N = Promotionsrelevantes Fach
 * = Wahlpflichtfächer, von welchen eines belegt werden muss
 
-12
+13
 
 422.711
 
@@ -924,7 +931,7 @@ N
 N = Promotionsrelevantes Fach
 * = Wahlpflichtfächer, von welchen eines belegt werden muss
 
-13
+14
 
 422.711
 
@@ -1056,9 +1063,6 @@ Haustechnik
 Innenausbau
 Bauleitung
 Bauökologie
-N = Promotionsrelevantes Fach
-
-14
 
 2.
 
@@ -1100,6 +1104,10 @@ N
 
 N
 
+N = Promotionsrelevantes Fach
+
+15
+
 422.711
 
 V Schweizerische Bauschule Aarau (SBA)
@@ -1119,6 +1127,9 @@ Bauleitung / Bauadministration
 Baustellenbetrieb
 Vermessung
 Fächerübergreifende Übungen
+N = Promotionsrelevantes Fach
+
+16
 
 Semester
 1.
@@ -1190,7 +1201,3 @@ N
 N
 
 N
-
-N = Promotionsrelevantes Fach
-
-15
