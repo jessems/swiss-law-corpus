@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV)"
 short: "OCOV"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la taxe d’incitation sur les composés organiques volatils
 (OCOV)
-du 12 novembre 1997 (Etat le 2 août 2006)
+du 12 novembre 1997 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 35a et 35c de la loi fédérale du 7 octobre 19831 sur la protection
@@ -517,14 +517,22 @@ doit acquitter la taxe, majorée d’un intérêt moratoire, sur tous les COV qu
 
 soumis à la taxe doivent être conservés durant les cinq ans qui suivent la remise du
 bilan de COV.14
+Art. 22a15
+
+Rectification de la déclaration en douane
+
+La personne assujettie à l’obligation de déclarer qui demande une nouvelle taxation
+au sens de l’art. 34, al. 3, de la loi du 18 mars 2005 sur les douanes16 doit prouver
+qu’une autorisation de se procurer des COV temporairement non soumis à la taxe
+existait au moment de la déclaration en douane initiale.
 
 Section 8
 
 Répartition du produit de la taxe
 
-Art. 2315
+Art. 2317
 1 Les assureurs pratiquant l’assurance-maladie obligatoire selon la loi fédérale du
-18 mars 1994 sur l’assurance-maladie (LAMal)16 redistribuent le produit de la taxe à
+18 mars 1994 sur l’assurance-maladie (LAMal)18 redistribuent le produit de la taxe à
 la population sur mandat et sous surveillance de l’office. Le produit de la taxe est
 redistribué chaque année comme produit annuel correspondant aux recettes au
 31 décembre, intérêts compris. La redistribution a lieu deux ans après (année de
@@ -537,20 +545,21 @@ a.
 sont tenues de s’assurer conformément à la LAMal, et
 
 b. sont domiciliées ou résident habituellement en Suisse.
-3 Les assureurs informent l’Office fédéral de la santé publique17 du nombre de personnes remplissant les conditions fixées à l’al. 2, avant le 20 mars de l’année de
+3 Les assureurs informent l’Office fédéral de la santé publique19 du nombre de personnes remplissant les conditions fixées à l’al. 2, avant le 20 mars de l’année de
 redistribution.
-4 Le produit de la taxe est versé aux assureurs de manière proportionnelle, avant le
-30 avril de l’année de redistribution. Les assureurs sont indemnisés pour leurs dépenses par les intérêts dont ils bénéficient du fait du versement anticipé de leur part
-du produit de la taxe.
-
 14
 15
 16
 17
+18
+19
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
+Introduit par le ch. 43 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur
+depuis le 1er mai 2007 (RS 631.01).
+RS 631.0
 Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
 (RO 2002 3117).
 RS 832.10
@@ -558,6 +567,13 @@ La désignation de l’unité administrative a été adaptée en application de 
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Taxe d’incitation sur les composés organiques volatils
+
+814.018
+
+4 Le produit de la taxe est versé aux assureurs de manière proportionnelle, avant le
+
+30 avril de l’année de redistribution. Les assureurs sont indemnisés pour leurs dépenses par les intérêts dont ils bénéficient du fait du versement anticipé de leur part
+du produit de la taxe.
 
 Section 9
 
@@ -567,8 +583,6 @@ Art. 24
 
 Disposition transitoire
 
-814.018
-
 Les personnes qui produisent des COV doivent se faire enregistrer à la Direction
 générale des douanes dans un délai de trois mois à compter de l’entrée en vigueur de
 la présente ordonnance.
@@ -577,9 +591,9 @@ Art. 25
 Entrée en vigueur et première perception de la taxe d’incitation
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1998.
-2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.18
+2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.20
 
-18
+20
 
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 
@@ -589,12 +603,12 @@ Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 
 Protection de l’équilibre écologique
 
-Annexe 119
+Annexe 121
 (art. 2, let. a)
 
 Liste positive des substances (composés organiques volatils
 [COV], soumis à la taxe)
-No du tarif20
+No du tarif22
 
 COV
 
@@ -664,9 +678,9 @@ ex 2902.9099 + ex 3805.9000
 2903.1200
 ex 2909.1999
 
-19
+21
 
-20
+22
 
 10
 
@@ -946,7 +960,7 @@ divers
 Taxe d’incitation sur les composés organiques volatils
 
 814.018
-Annexe 221
+Annexe 223
 (art. 2, let. b)
 
 Liste positive des produits (mélanges et objets importés
@@ -1022,7 +1036,7 @@ ex 2208.
 
 00 10
 00 90
-21
+23
 
 Nouvelle version adaptée par l’Office fédéral de l’environnement à la nomenclature
 internationale du Conseil de coopération douanière (RO 2001 2834). Mise à jour selon
