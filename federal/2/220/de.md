@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Schweizerischen Zivilgesetzbuches
 
 220
 
-vom 30. März 1911 (Stand am 4. Juli 2006)
+vom 30. März 1911 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und
@@ -27058,6 +27058,9 @@ worden sind.
 
 gangen worden sind, finden die Bestimmungen des neuen Rechts nur
 hinsichtlich der später eintretenden Tatsachen und mit folgenden Einschränkungen Anwendung:
+
+510
+
 1.
 
 Nicht anwendbar sind die neuen Artikel 492 Absatz 3, 496
@@ -27095,9 +27098,8 @@ bewilligt worden sind.
 
 Die in Artikel 509 Absatz 3 genannte Frist beginnt für altrechtliche Bürgschaften erst mit dem Inkrafttreten des Gesetzes zu laufen.
 
-3 Die Vorschriften der Artikel 67–71 des Bundesgesetzes vom 1. Okto-
-
-ber 1925511 über das Zollwesen bleiben vorbehalten.
+Eingefügt durch Ziff. II des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942
+(AS 58 279 290 644; BBl 1939 II 841).
 
 409
 
@@ -27105,17 +27107,19 @@ ber 1925511 über das Zollwesen bleiben vorbehalten.
 
 Obligationenrecht
 
+3 Die Vorschriften der Artikel 77–80 des Zollgesetzes vom 18. März
+2005511 bleiben vorbehalten.512
 4 Der
 
 Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
 Gesetzes.
 
 Schluss- und Übergangsbestimmungen
-zu den Titeln XXIV–XXXIII512
+zu den Titeln XXIV–XXXIII513
 Art. 1
 A. Anwendbarkeit des Schlusstitels
 
-Die Vorschriften des Schlusstitels des Zivilgesetzbuches513 finden
+Die Vorschriften des Schlusstitels des Zivilgesetzbuches514 finden
 auch Anwendung auf dieses Gesetz.
 Art. 2
 
@@ -27146,31 +27150,28 @@ Gesetzes gestellt werden.
 Art. 3
 II. Wohlfahrtsfonds
 
-510
 511
 512
-513
-514
-
-410
 
 Haben Aktiengesellschaften, Kommanditaktiengesellschaften und
 Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen
 für Angestellte und Arbeiter sowie für Genossenschafter erkennbar
-gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673514 und 862 anzupassen.
+gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673515 und 862 anzupassen.
 
-Eingefügt durch Ziff. II des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942
-(AS 58 279 290 644; BBl 1939 II 841).
-SR 631.0. Heute: Zollgesetz (ZG).
-Eingefügt durch das BG vom 18. Dez. 1936 (AS 53 185; BBl 1928 I 205, 1932 I 217).
-SR 210
-Dieser Art. hat heute eine neue Fassung.
+SR 631.0
+Fassung gemäss Anhang Ziff. 2 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
+513 Eingefügt durch das BG vom 18. Dez. 1936 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+514 SR 210
+515 Dieser Art. hat heute eine neue Fassung.
+
+410
 
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 4515
+Art. 4516
 Art. 5
 C. Bilanzvorschriften
 I. Vorbehalt ausserordentlicher
@@ -27183,7 +27184,7 @@ Bilanzierungsvorschriften gestatten. Ein solcher Beschluss des Bundesrates ist z
 2 Wenn
 
 bei der Aufstellung einer Bilanz ein solcher Bundesratsbeschluss zur Anwendung gekommen ist, ist dies in der Bilanz zu vermerken.
-Art. 6516
+Art. 6517
 
 II. ...
 
@@ -27198,7 +27199,7 @@ Rechte der im Zeitpunkte des Inkrafttretens vorhandenen Gläubiger
 nicht beeinträchtigt.
 2 Genossenschaften, deren Mitglieder lediglich kraft der Vorschrift des
 
-Artikels 689 des bisherigen Obligationenrechts517 persönlich für die
+Artikels 689 des bisherigen Obligationenrechts518 persönlich für die
 Verbindlichkeiten der Genossenschaft haften, stehen während fünf
 Jahren unter den Bestimmungen des bisherigen Rechts.
 3 Während dieser Frist können Beschlüsse über ganze oder teilweise
@@ -27218,12 +27219,12 @@ diesem Zeitpunkte an unverändert fortbestehen.
 
 mit gegenwärtigem Gesetze in Einklang zu bringen.
 
-515
+516
 
 Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
 seit 1. Juli 2004 (SR 221.301).
-516 Gegenstandslos.
-517 AS 27 317
+517 Gegenstandslos.
+518 AS 27 317
 
 411
 
@@ -27279,15 +27280,15 @@ Art. 13
 G. Gläubigergemeinschaft
 
 Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar
-1918518 betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse519 angewendet worden
+1918519 betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse520 angewendet worden
 sind, gelten diese Vorschriften auch fernerhin.
-Art. 14520
+Art. 14521
 
 H. ...
 
-518
 519
 520
+521
 
 412
 
@@ -27304,9 +27305,9 @@ J. Abänderung
 des Schuldbetreibungs- und
 Konkursgesetzes
 
-Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889521
+Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889522
 wird abgeändert wie folgt:
-...522
+...523
 Art. 16
 
 K. Verhältnis
@@ -27314,7 +27315,7 @@ zum Bankengesetz
 I. Allgemeiner
 Vorbehalt
 
-Die Vorschriften des Bankengesetzes vom 8. November 1934523
+Die Vorschriften des Bankengesetzes vom 8. November 1934524
 bleiben vorbehalten.
 
 Art. 17
@@ -27322,9 +27323,9 @@ II. Abänderung
 einzelner
 Vorschriften
 
-Das Bankengesetz vom 8. November 1934524 wird abgeändert wie
+Das Bankengesetz vom 8. November 1934525 wird abgeändert wie
 folgt:
-...525
+...526
 Art. 18
 
 L. Aufhebung
@@ -27333,7 +27334,7 @@ von Bundeszivilrecht
 Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch
 stehenden zivilrechtlichen Bestimmungen des Bundes, insbesondere
 die dritte Abteilung des Obligationenrechts, betitelt: «Die Handelsgesellschaften, Wertpapiere und Geschäftsfirmen» (BG vom 14. Juni
-1881526 über das Obligationenrecht, Art. 552–715 und 720–880), aufgehoben.
+1881527 über das Obligationenrecht, Art. 552–715 und 720–880), aufgehoben.
 Art. 19
 
 M. Inkrafttreten
@@ -27343,17 +27344,17 @@ dieses Gesetzes
 2 Ausgenommen ist der Abschnitt über die Gläubigergemeinschaft bei
 
 Anleihensobligationen (Art. 1157–1182), dessen Inkrafttreten der
-Bundesrat festsetzen wird.527
+Bundesrat festsetzen wird.528
 3 Der Bundesrat wird mit dem Vollzug dieses Gesetzes beauftragt.
 
-521
 522
-
 523
+
 524
 525
 526
 527
+528
 
 SR 281.1
 Es handelt sich um die Änd. der Art. 39 Abs. 1 und 2, 47 Abs. 3, 68a, 178 Abs. 2 Ziff. 2,
@@ -27374,12 +27375,12 @@ Für den Text in der ursprünglichen Fassung siehe AS 53 185.
 
 Obligationenrecht
 
-Schlussbestimmungen zum Sechsundzwanzigsten Titel528
+Schlussbestimmungen zum Sechsundzwanzigsten Titel529
 Art. 1
 A. Schlusstitel
 des Zivilgesetzbuches
 
-Der Schlusstitel des Zivilgesetzbuches529 gilt für dieses Gesetz.
+Der Schlusstitel des Zivilgesetzbuches530 gilt für dieses Gesetz.
 
 B. Anpassung an
 das neue Recht
@@ -27428,11 +27429,11 @@ Genussscheine bezeichnet sind, einen Nennwert haben und in den Passiven der Bila
 fünf Jahren die Ausgabebedingungen in den Statuten niederlegen und
 Artikel 656f anpassen, die erforderlichen
 
-528
+529
 
 Eingefügt durch Ziff. III des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-529 SR 210
+530 SR 210
 
 414
 
@@ -27464,7 +27465,7 @@ Art. 5
 
 Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und
 Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember
-1936 über die Revision der Titel 24–33 des Obligationenrechtes530
+1936 über die Revision der Titel 24–33 des Obligationenrechtes531
 Stimmrechtsaktien mit einem Nennwert von unter zehn Franken beibehalten haben, sowie Gesellschaften, bei denen der Nennwert der
 grösseren Aktien mehr als das Zehnfache des Nennwertes der kleineren Aktien beträgt, müssen ihre Statuten dem Artikel 693 Absatz 2
 zweiter Satz nicht anpassen. Sie dürfen jedoch keine neuen Aktien
@@ -27474,7 +27475,7 @@ Art. 6
 4. Qualifizierte
 Mehrheiten
 
-530
+531
 
 Hat eine Gesellschaft durch blosse Wiedergabe von Bestimmungen
 des bisherigen Rechts für bestimmte Beschlüsse Vorschriften über
@@ -27495,8 +27496,8 @@ C. Änderung von
 Bundesgesetzen
 
 Es werden geändert:
-1. Bundesgesetz vom 27. Juni 1973531 über die Stempelabgaben
-Art. 1 Abs. 1 Bst. a und b532
+1. Bundesgesetz vom 27. Juni 1973532 über die Stempelabgaben
+Art. 1 Abs. 1 Bst. a und b533
 ...
 Art. 5 Abs. 1 Bst. a fünfter Strich und Abs. 2 Bst. b
 ...
@@ -27504,26 +27505,26 @@ Art. 6 Abs. 1 Bst. g
 ...
 Art. 7 Abs. 1 Bst. a und abis
 ...
-Art. 9 Abs. 1 Bst. c533 und d
+Art. 9 Abs. 1 Bst. c534 und d
 ...
-Art. 11 Bst. b534
+Art. 11 Bst. b535
 ...
-Art. 13 Abs. 2 Bst. a zweiter Strich 535
+Art. 13 Abs. 2 Bst. a zweiter Strich 536
 ...
-Art. 14 Abs. 1 Bst. a und b536
+Art. 14 Abs. 1 Bst. a und b537
 ...
-2. Bundesgesetz vom 13. Oktober 1965537 über die
+2. Bundesgesetz vom 13. Oktober 1965538 über die
 Verrechnungssteuer
 Art. 4 Abs. 1 Bst. b
 ...
 
-531
 532
 533
 534
 535
 536
 537
+538
 
 416
 
@@ -27539,10 +27540,10 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-3. Versicherungsaufsichtsgesetz vom 23. Juni 1978538
-Art. 21 Abs. 2–4539
+3. Versicherungsaufsichtsgesetz vom 23. Juni 1978539
+Art. 21 Abs. 2–4540
 ...
-Art. 42 Abs. 1 Bst. a540
+Art. 42 Abs. 1 Bst. a541
 ...
 Art. 8
 D. Referendum
@@ -27555,16 +27556,16 @@ E. Inkrafttreten
 Der Bundesrat bestimmt das Inkrafttreten.
 
 Schlussbestimmungen zum zweiten Abschnitt
-des XXXIV. Titels541
+des XXXIV. Titels542
 1.
 
-In Artikel 657 des Obligationenrechts wird Absatz 3 gestrichen; als letzter Absatz wird beigefügt.542
+In Artikel 657 des Obligationenrechts wird Absatz 3 gestrichen; als letzter Absatz wird beigefügt.543
 ...
 
 2.
 
-Die Artikel 71 Absatz 1, 72 Absatz 1 und 73 des Bundesgesetzes vom 28. September 1944543 über rechtliche Schutzmassnahmen für die Hotel- und die Stickereiindustrie werden aufgehoben und durch folgende Bestimmungen ersetzt:
-...544
+Die Artikel 71 Absatz 1, 72 Absatz 1 und 73 des Bundesgesetzes vom 28. September 1944544 über rechtliche Schutzmassnahmen für die Hotel- und die Stickereiindustrie werden aufgehoben und durch folgende Bestimmungen ersetzt:
+...545
 
 3.
 
@@ -27574,14 +27575,14 @@ werden, sind die Vorschriften des neuen Rechts massgebend.
 Sind indessen einem Schuldner schon unter dem bisherigen
 Recht durch Gläubigergemeinschaftsbeschlüsse Erleichterungen gewährt worden, die den in Artikel 1170 vorgesehenen
 
-538
-
 539
+
 540
 541
 542
 543
 544
+545
 
 [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
 Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355
@@ -27607,14 +27608,14 @@ Im Übrigen sind die Schluss- und Übergangsbestimmungen
 des Bundesgesetzes vom 18. Dezember 1936 über die Revision
 der Titel XXIV–XXXIII des Obligationenrechts anwendbar.
 
-545
+546
 
 418
 
 4.
 
 Mit dem Inkrafttreten dieses Gesetzes werden die widersprechenden Bestimmungen, insbesondere die Verordnung des
-Bundesrates vom 20. Februar 1918545 betreffend die Gläubigergemeinschaft bei Anleihensobligationen, aufgehoben.
+Bundesrates vom 20. Februar 1918546 betreffend die Gläubigergemeinschaft bei Anleihensobligationen, aufgehoben.
 
 5.
 

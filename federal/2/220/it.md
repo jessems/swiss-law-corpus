@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di complemento del Codice civile svizzero
 220
 
 (Libro quinto: Diritto delle obbligazioni)
-del 30 marzo 1911 (Stato 4 luglio 2006)
+del 30 marzo 1911 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto i messaggi del Consiglio federale del 3 marzo 1905 e del 1° giugno 1909,
@@ -26054,16 +26054,9 @@ dalle condizioni del prestito o da pattuizioni speciali fra gli obbligazionisti 
 
 sono assoggettare a requisiti più rigorosi le deliberazioni dell’assemblea degli obbligazionisti.
 
-Disposizioni transitorie della legge federale
-del 30 marzo 1911
-I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907479 è
-modificato come segue:
-
 478
-479
 
 RS 281.1
-RS 210
 
 379
 
@@ -26071,6 +26064,10 @@ RS 210
 
 Codice delle obbligazioni
 
+Disposizioni transitorie della legge federale
+del 30 marzo 1911
+I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907479 è
+modificato come segue:
 Gli articoli 58 e 59 sono abrogati.
 Gli articoli 60 e 61 diventano gli articoli 58 e 59.
 L’articolo 62 diventa articolo 60 e riceve la seguente redazione:
@@ -26107,15 +26104,12 @@ rateale conchiuse prima dell’entrata in vigore della presente legge.
 2 Per le vendite a rate anticipate conchiuse prima dell’entrata in vigore
 
 della presente legge è applicabile soltanto l’articolo 226k. Tuttavia,
-questi contratti vanno posti in consonanza con l’articolo 227b entro un
-anno dall’entrata in vigore della legge, altrimenti decadono e tutto
-l’avere del compratore, compresi gli interessi e i vantaggi, gli
-dev’essere rimesso.
-
+479
 480
 481
 482
 
+RS 210
 Testo inserito nel CC.
 [CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
 Introdotte dal n. II della LF del 23 mar. 1962, in vigore dal 1° gen. 1963
@@ -26130,6 +26124,10 @@ Codice delle obbligazioni
 
 220
 
+questi contratti vanno posti in consonanza con l’articolo 227b entro un
+anno dall’entrata in vigore della legge, altrimenti decadono e tutto
+l’avere del compratore, compresi gli interessi e i vantaggi, gli
+dev’essere rimesso.
 Art. 4
 D. Entrata
 in vigore
@@ -26156,25 +26154,6 @@ Art. 25b
 Art. 3
 La legge federale sull’esecuzione e sul fallimento491 è modificata
 come segue:
-Art. 23 cpv. 1 n. 2492
-Abrogato
-
-486
-487
-488
-489
-490
-491
-492
-
-Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990
-(RU 1990 802 833; FF 1985 I 1202).
-[RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
-RS 221.213.2. Le modifiche qui appresso sono inserite nella L menzionata.
-Questo tit. ha ora un nuovo testo.
-Questo art. ha ora un nuovo testo.
-RS 281.1. Le modifiche qui appresso sono inserite nella L menzionata.
-Questo art. ha ora un nuovo testo.
 
 381
 
@@ -26182,6 +26161,8 @@ Questo art. ha ora un nuovo testo.
 
 Codice delle obbligazioni
 
+Art. 23 cpv. 1 n. 2492
+Abrogato
 Titolo nono:
 ...
 Art. 282
@@ -26207,21 +26188,37 @@ vigore della presente legge.
 dell’entrata in vigore della presente legge ma con effetto posteriore
 all’entrata in vigore, i termini per contestarla e per presentare la richiesta di protrazione (art. 273) decorrono dall’entrata in vigore della
 legge.
-Art. 6
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
 
+486
+487
+488
+489
+490
+491
+492
 493
 494
 
 382
 
+Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990
+(RU 1990 802 833; FF 1985 I 1202).
+[RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
+RS 221.213.2. Le modifiche qui appresso sono inserite nella L menzionata.
+Questo tit. ha ora un nuovo testo.
+Questo art. ha ora un nuovo testo.
+RS 281.1. Le modifiche qui appresso sono inserite nella L menzionata.
+Questo art. ha ora un nuovo testo.
 RS 311.0. Le modifiche qui appresso sono inserite nel Codice menzionato.
 Questo tit. ha ora un nuvo testo.
 
 Codice delle obbligazioni
 
 220
+
+Art. 6
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Disposizioni finali e transitorie del titolo X495
 Art. 1
@@ -26249,10 +26246,6 @@ Il Codice delle obbligazioni496 è modificato come segue:
 ...
 10. Articolo 464 capoverso 1497
 ...
-11. Articolo 465 capoverso 1498
-...
-12. Articolo 503 capoverso 2:
-...
 
 495
 
@@ -26260,7 +26253,6 @@ Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972
 (RU 1971 1461 1504; FF 1968 II 177).
 496 Le modifiche qui appresso sono inserite nel presente Codice.
 497 Modifica del testo tedesco.
-498 Modifica dei testi tedesco e francese.
 
 383
 
@@ -26268,6 +26260,10 @@ Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972
 
 Codice delle obbligazioni
 
+11. Articolo 465 capoverso 1498
+...
+12. Articolo 503 capoverso 2:
+...
 Art. 2
 Modificazione
 del CC
@@ -26298,23 +26294,13 @@ La legge federale del 3 ottobre 1951503 concernente il promovimento
 dell’agricoltura e la conservazione del ceto rurale (Legge sull’agricoltura) è modificata come segue:
 Articolo 100 capoverso 1:
 ...
-Art. 5
 
-Modificazione
-della legge sul
-lavoro
-
-La legge federale del 13 marzo 1964504 sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro) è modificata come
-segue:
-Articolo 38:
-...
-Articolo 39 marginale e capoverso 1:
-...
-
+498
 499
 500
 501
 
+Modifica dei testi tedesco e francese.
 RS 210. Le modifiche qui appresso sono inserite nel CC.
 Questo cpv. è ora abrogato.
 Questa disp. ha ora un nuovo testo; per quello quivi modificato vedi RU 1971 1461 n. II
@@ -26325,7 +26311,6 @@ art. 2.
 lett. c, 1991 362 II 51 857 all. n. 25 2611, 1992 1986 art. 36 cpv. 1 1860 art. 75 n. 5,
 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2,
 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15. RU 1988 3033 all. lett. c]
-504 RS 822.11. Le modifiche qui appresso sono inserite nella L menzionata.
 
 384
 
@@ -26333,13 +26318,26 @@ Codice delle obbligazioni
 
 220
 
+Art. 5
+Modificazione
+della legge sul
+lavoro
+
+La legge federale del 13 marzo 1964504 sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro) è modificata come
+segue:
+Articolo 38:
+...
+Articolo 39 marginale e capoverso 1:
+...
 Articolo 49 capoverso 3:
 ...
 Art. 6
+
 Abrogazione
 di disposizioni
 di diritto federale
 
+504
 505
 
 506
@@ -26347,9 +26345,6 @@ di diritto federale
 508
 509
 510
-
-511
-512
 
 All’entrata in vigore della presente legge sono abrogati:
 1.
@@ -26385,18 +26380,7 @@ disdire i rapporti d’impiego in caso di servizio militare;
 gli articoli 96 e 97 della legge federale del 3 ottobre 1951510
 concernente il promovimento dell’agricoltura e la conservazione del ceto rurale (Legge sull’agricoltura);
 
-8.
-
-l’articolo 32 della legge federale del 25 settembre 1952511 sulla
-indennità di perdita di guadagno per gli obbligati al servizio
-militare e di protezione civile (Ordinamento delle indennità per
-perdita di guadagno);
-
-9.
-
-l’articolo 19 della legge federale del 28 settembre 1956512 concernente il conferimento del carattere obbligatorio generale al
-contratto collettivo di lavoro;
-
+RS 822.11. Le modifiche qui appresso sono inserite nella L menzionata.
 [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1977 2249 n. I 611, 1978 1837 all. n. 4,
 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37,
 1995 511. RU 1995 1328 all. n. 1]
@@ -26409,15 +26393,24 @@ RS 821.41
 lett. c, 1991 362 II 51 857 all. n. 25 2611, 1992 1986 art. 36 cpv. 1 1860 art. 75 n. 5,
 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2,
 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15. RU 1988 3033 all. lett. c]
-RS 843.1. Ora: LF sulle indennità di perdita di guadagno per chi presta servizio e in caso
-di maternità.
-RS 221.215.311
 
 385
 
 220
 
 Codice delle obbligazioni
+
+8.
+
+l’articolo 32 della legge federale del 25 settembre 1952511 sulla
+indennità di perdita di guadagno per gli obbligati al servizio
+militare e di protezione civile (Ordinamento delle indennità per
+perdita di guadagno);
+
+9.
+
+l’articolo 19 della legge federale del 28 settembre 1956512 concernente il conferimento del carattere obbligatorio generale al
+contratto collettivo di lavoro;
 
 10. l’articolo 49 della legge federale del 23 marzo 1962513 sulla
 protezione civile;
@@ -26445,29 +26438,23 @@ sono applicabili a tutte le istituzioni di previdenza del personale.517
 Art. 8
 Entrata in vigore
 
-Il Consiglio federale fissa la data dell’entrata in vigore della presente
-legge.
-
-Disposizioni finali dei capo quarto del titolo XIII518
-Art. 1
-A. Regime
-transitorio
-
+511
+512
 513
 
 514
 515
 516
 517
-518
 
 386
 
-1 Gli articoli 418d capoverso 1, 418f capoverso 1, 418k capoverso 2,
-418o, 418p, 418r e 418s, si applicano immediatamente ai contratti di
-agenzia già conchiusi al momento dell’entrata in vigore della nuova
+Il Consiglio federale fissa la data dell’entrata in vigore della presente
 legge.
 
+RS 843.1. Ora: LF sulle indennità di perdita di guadagno per chi presta servizio e in caso
+di maternità.
+RS 221.215.311
 [RU 1962 1131, 1964 486 art. 22 cpv. 2 lett. b, 1968 83 981 art. 35, 1969 319 n. III,
 1971 751, 1978 50 266 484, 1985 1649, 1990 1882 app. n. 7, 1992 288 all. n. 22,
 1993 3043 all. n. 3. RU 1994 2626 art. 71].
@@ -26477,13 +26464,20 @@ RS 822.11
 1° gen. 1972.
 Nuovo testo giusta il n. I della LF del 25 giu. 1976, in vigore dal 1° gen. 1977
 (RU 1976 1972 1974; FF 1976 I 1245).
-Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950
-(RU 1949 I 815 821).
 
 Codice delle obbligazioni
 
 220
 
+Disposizioni finali dei capo quarto del titolo XIII518
+Art. 1
+A. Regime
+transitorio
+
+1 Gli articoli 418d capoverso 1, 418f capoverso 1, 418k capoverso 2,
+418o, 418p, 418r e 418s, si applicano immediatamente ai contratti di
+agenzia già conchiusi al momento dell’entrata in vigore della nuova
+legge.
 2 I contratti di agenzia già conchiusi al momento dell’entrata in vigore
 
 della nuova legge dovranno essere posti in consonanza con le sue
@@ -26514,15 +26508,25 @@ Disposizioni transitorie del titolo XX521
 2 Esse non sono applicabili alle fideiussioni contratte anteriormente
 
 che per i fatti verificatisi posteriormente e con le restrizioni seguenti:
-
-519
-520
-521
-
 1.
 
 i nuovi articoli 492 capoverso 3, 496 capoverso 2, 497 capoversi 3 e 4, 499, 500, 501 capoverso 4, 507 capoversi 4 e 6,
 511 capoverso 1 non sono loro applicabili;
+
+518
+
+Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950
+(RU 1949 I 815 821).
+519 RS 281.1
+520 Questa sezione ha ora un nuovo testo..
+521 Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942
+(RU 58 303 314; FF 1940 149).
+
+387
+
+220
+
+Codice delle obbligazioni
 
 2.
 
@@ -26533,17 +26537,6 @@ le disposizioni dei nuovi articoli 493 sulla forma e 494 sul consenso del coniug
 l’articolo 496 capoverso 1 è loro applicabile nel senso che il
 fideiussore può essere perseguito non soltanto prima del debitore principale e prima della realizzazione dei pegni immobiliari, ma anche prima della realizzazione degli altri pegni, purché il debitore principale sia in ritardo nella prestazione e sia
 stato invano diffidato o la sua insolvenza sia notoria;
-
-RS 281.1
-Questa sezione ha ora un nuovo testo..
-Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942
-(RU 58 303 314; FF 1940 149).
-
-387
-
-220
-
-Codice delle obbligazioni
 
 4.
 
@@ -26561,19 +26554,18 @@ dichiarati e alle moratorie concesse tre mesi almeno dopo l’attuazione della l
 il termine indicato nell’articolo 509 capoverso 3 decorre solo
 dall’attuazione della legge.
 
-3 Sono riservati gli articoli 67 a 71 della legge federale del 1° ottobre
-
-1925522 sulle dogane.
+3 Sono riservati gli articoli 77–80 della legge del 18 marzo 2005522
+sulle dogane.523
 4 Il Consiglio federale fissa il giorno in cui la presente legge entra in
 
 vigore.
 
-Disposizioni finali e transitorie dei titoli XXIV a XXXIII523
+Disposizioni finali e transitorie dei titoli XXIV a XXXIII524
 Art. 1
 A. Riferimento
 al titolo finale
 
-Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907524 valgono anche per la presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907525 valgono anche per la presente legge.
 
 B. Adattamento
 al nuovo diritto
@@ -26590,6 +26582,21 @@ statuto in consonanza alle nuove disposizioni.
 2 Durante questo termine esse sono sottoposte al diritto anteriore, in
 
 quanto il loro statuto sia incompatibile con le nuove disposizioni.
+522
+523
+
+RS 631.0
+Nuovo testo giusta il n. 2 dell'all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+524 Introdotte dalla LF del 18 dic. 1936 (RU 53 189; FF 1931 539, 1932 201).
+525 RS 210
+
+388
+
+Codice delle obbligazioni
+
+220
+
 3 Se esse non si saranno poste in consonanza alle nuove disposizioni
 
 entro questo termine, l’ufficiale del registro di commercio le dichiarerà
@@ -26599,29 +26606,14 @@ d’ufficio sciolte.
 dito, il Consiglio federale può, in singoli casi, prorogare l’applicazione
 del diritto anteriore. La domanda dev’essergli presentata entro tre anni
 dall’attuazione della legge.
-
-522
-523
-524
-
-388
-
-RS 631.0
-Introdotte dalla LF del 18 dic. 1936 (RU 53 189; FF 1931 539, 1932 201).
-RS 210
-
-Codice delle obbligazioni
-
-220
-
 Art. 3
 II. Fondi di
-beneficenza525
+beneficenza526
 
 Le società anonime, le società in accomandita per azioni e le società
-cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza526 a favore d’impiegati, di operai o, nel caso della cooperativa,
-anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673527 e 862.
-Art. 4528
+cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza527 a favore d’impiegati, di operai o, nel caso della cooperativa,
+anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673528 e 862.
+Art. 4529
 Art. 5
 
 C. Norme
@@ -26637,7 +26629,7 @@ presente legge. La decisione del Consiglio federale dev’essere pubblicata.
 2 Se nell’allestimento d’un bilancio fu applicata una siffatta decisione
 
 del Consiglio federale, deve esserne fatta menzione nel bilancio.
-Art. 6529
+Art. 6530
 II. Perdite anteriori sulle valute
 estere
 
@@ -26654,24 +26646,17 @@ soci delle società cooperative non menomano i diritti dei creditori esistenti a
 2 Le società cooperative, i cui soci rispondono personalmente degli
 
 obblighi sociali soltanto in applicazione dell’articolo 689 del Codice
-delle obbligazioni fin qui in vigore530, rimangono per cinque anni sottoposte ad esso codice.
-3 Durante questo periodo, l’assemblea generale può, a maggioranza
-
-assoluta dei suoi voti, escludere totalmente o parzialmente o constatare
-esplicitamente la responsabilità personale. La disposizione dell’articolo 889 capoverso 2 riguardante il recesso non è applicabile.
-
-525
 526
 527
 528
+529
 
 Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
 Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
 Questo art. ha ora un nuovo testo.
 Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal
 1° lug. 2004 (RS 221.301).
-529 Privo d’oggetto.
-530 RU 27 377
+530 Privo d’oggetto.
 
 389
 
@@ -26679,6 +26664,11 @@ Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto
 
 Codice delle obbligazioni
 
+delle obbligazioni fin qui in vigore531, rimangono per cinque anni sottoposte ad esso codice.
+3 Durante questo periodo, l’assemblea generale può, a maggioranza
+
+assoluta dei suoi voti, escludere totalmente o parzialmente o constatare
+esplicitamente la responsabilità personale. La disposizione dell’articolo 889 capoverso 2 riguardante il recesso non è applicabile.
 Art. 8
 E. Ditte
 
@@ -26727,27 +26717,32 @@ tuazione della presente legge non soggiacciono alle disposizioni dell’articolo
 2 I diritti e le obbligazioni dei loro sottoscrittori e dei loro acquirenti
 
 sono regolati dal diritto anteriore.
-Art. 12
-III. Cambiali ed
-assegni bancari
+
+531
 
 390
 
-Le cambiali e gli assegni bancari emessi prima dell’attuazione della
-presente legge soggiacciono interamente al diritto anteriore.
+RU 27 377
 
 Codice delle obbligazioni
 
 220
 
+Art. 12
+III. Cambiali ed
+assegni bancari
+
+Le cambiali e gli assegni bancari emessi prima dell’attuazione della
+presente legge soggiacciono interamente al diritto anteriore.
 Art. 13
+
 G. Comunione
 dei creditori
 
-Le disposizioni dell’ordinanza del 20 febbraio 1918531 concernente la
-comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale532 rimangono in vigore per i casi ai quali
+Le disposizioni dell’ordinanza del 20 febbraio 1918532 concernente la
+comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale533 rimangono in vigore per i casi ai quali
 esse furono applicate.
-Art. 14533
+Art. 14534
 
 H. Trasferimento
 di sede di società
@@ -26759,8 +26754,8 @@ della legge sulla
 esecuzione e sul
 fallimento
 
-La legge federale dell’11 aprile 1889534 sulla esecuzione e sul fallimento è modificata come segue:
-...535
+La legge federale dell’11 aprile 1889535 sulla esecuzione e sul fallimento è modificata come segue:
+...536
 Art. 16
 
 K. Rapporto
@@ -26770,34 +26765,26 @@ I. Riserva
 generale
 
 Rimangono riservate le norme della legge federale dell’8 novembre
-1934536 su le banche e le casse di risparmio.
+1934537 su le banche e le casse di risparmio.
 
 Art. 17
 II.
 Modificazione di
 alcune norme
 
-La legge federale dell’8 novembre 1934537 su le banche e le casse di
+La legge federale dell’8 novembre 1934538 su le banche e le casse di
 risparmio è modificata come segue:
-...538
-Art. 18
+...539
 
-L. Abrogazione
-di diritto civile
-federale
-
-531
 532
 533
 534
 535
-
 536
+
 537
 538
-
-Con l’attuazione della presente legge rimangono abrogate le disposizioni del diritto civile federale incompatibili con essa, in ispecie la
-parte terza del Codice federale delle obbligazioni del 14 giugno
+539
 
 [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
 [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
@@ -26819,9 +26806,17 @@ ora abrogato e art. 39 ha un nuovo testo.
 
 Codice delle obbligazioni
 
-1881539, intitolata: «Delle società di commercio, delle cartevalori e
+Art. 18
+L. Abrogazione
+di diritto civile
+federale
+
+Con l’attuazione della presente legge rimangono abrogate le disposizioni del diritto civile federale incompatibili con essa, in ispecie la
+parte terza del Codice federale delle obbligazioni del 14 giugno
+1881540, intitolata: «Delle società di commercio, delle cartevalori e
 delle ditte commerciali (art. 552 a 715 e 720 a 880).
 Art. 19
+
 M. Attuazioni
 della presente
 legge
@@ -26830,15 +26825,15 @@ legge
 2 È fatta eccezione per il capo sulla comunione degli obbligazionisti
 
 (art. 1157 a 1182); il Consiglio federale stabilirà il giorno della sua
-attuazione540.
+attuazione541.
 3 Il Consiglio federale è incaricato d’eseguire la presente legge.
 
-Disposizioni finali del titolo XXVI541
+Disposizioni finali del titolo XXVI542
 Art. 1
 A. Titolo finale
 del Codice civile
 
-Il titolo finale del Codice civile542 è applicabile parimenti alla presente
+Il titolo finale del Codice civile543 è applicabile parimenti alla presente
 legge.
 Art. 2
 
@@ -26861,21 +26856,16 @@ di partecipazione e di godimento, sono sciolte dal giudice, su richiesta
 dell’ufficiale del registro di commercio. Il giudice può assegnare un
 termine supplementare di sei mesi al massimo. Le società costituite
 innanzi il 1° gennaio 1985 non sono tenute ad adeguare le loro disposizioni statutarie relative al capitale minimo. Le società il cui capitale
-di partecipazione eccedeva, il 1° gennaio 1985, il doppio del capitale
-azionario, non sono tenute ad adeguarsi al limite legale.
-3 Le altre disposizioni statutarie incompatibili con la nuova disciplina
 
-legale rimangono in vigore fino al loro adeguamento, ma non oltre un
-periodo superiore a cinque anni.
-539
 540
+541
 
 [RU 5 577, 11 490; CS 2 770 art. 103 cpv. 1. CS 2 3 tit. fin. art. 60 cpv. 2]
 Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo primitivo vedi
 RU 53 189.
-541 Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
+542 Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992
 (RU 1992 733 784; FF 1983 II 713).
-542 RS 210
+543 RS 210
 
 392
 
@@ -26883,6 +26873,12 @@ Codice delle obbligazioni
 
 220
 
+di partecipazione eccedeva, il 1° gennaio 1985, il doppio del capitale
+azionario, non sono tenute ad adeguarsi al limite legale.
+3 Le altre disposizioni statutarie incompatibili con la nuova disciplina
+
+legale rimangono in vigore fino al loro adeguamento, ma non oltre un
+periodo superiore a cinque anni.
 Art. 3
 II. Disposizioni
 particolari
@@ -26919,25 +26915,17 @@ Art. 5
 diritto di voto
 privilegiato
 
+544
+
 Le società che, in applicazione dell’articolo 10 delle disposizioni finali
 e transitorie della legge federale del 18 dicembre 1936 sulla revisione
-dei titoli XXIV–XXXIII del Codice delle obbligazioni543, hanno
+dei titoli XXIV–XXXIII del Codice delle obbligazioni544, hanno
 mantenuto azioni con diritto di voto privilegiato aventi un valore
 nominale inferiore a 10 franchi, come pure le società in cui le azioni
 più grandi hanno un valore nominale superiore a dieci volte quello
 delle più piccole, non sono tenute ad adeguare il loro statuto a quanto
 stabilito dall’articolo 693 capoverso 2 secondo periodo. Tuttavia non è
 più consentito loro di emettere nuove azioni il cui valore nominale sia
-superiore a dieci volte il valore nominale delle più piccole o inferiore
-al 10 per cento del valore nominale delle più grandi.
-Art. 6
-
-4. Maggioranze
-qualificate
-
-543
-
-Qualora una società abbia ripreso nello statuto, riproducendo semplicemente disposizioni del diritto previgente, disposizioni che richie-
 
 Vedi qui avanti.
 
@@ -26947,17 +26935,24 @@ Vedi qui avanti.
 
 Codice delle obbligazioni
 
-dono, per determinate deliberazioni, una maggioranza qualificata, essa
+superiore a dieci volte il valore nominale delle più piccole o inferiore
+al 10 per cento del valore nominale delle più grandi.
+Art. 6
+4. Maggioranze
+qualificate
+
+Qualora una società abbia ripreso nello statuto, riproducendo semplicemente disposizioni del diritto previgente, disposizioni che richiedono, per determinate deliberazioni, una maggioranza qualificata, essa
 può, entro un anno dall’entrata in vigore della presente legge, decidere,
 con maggioranza assoluta dei voti rappresentati nell’assemblea generale, di adattare le predette disposizioni al nuovo diritto.
 Art. 7
+
 C.
 Modificazione di
 leggi federali
 
 Sono modificate:
-1. Legge federale del 27 giugno 1973544 sulle tasse di bollo
-Art. 1 cpv. 1 lett. a e b545
+1. Legge federale del 27 giugno 1973545 sulle tasse di bollo
+Art. 1 cpv. 1 lett. a e b546
 ...
 Art. 5 cpv. 1 lett. a, quinto trattino e cpv. 2 lett. b
 ...
@@ -26965,19 +26960,15 @@ Art. 6 cpv. 1 lett. g
 ...
 Art. 7 cpv. 1 lett. a e abis
 ...
-Art. 9 cpv. 1 lett. c546 e d
+Art. 9 cpv. 1 lett. c547 e d
 ...
-Art. 11 lett. b547
+Art. 11 lett. b548
 ...
-13 cpv. 2 lett. a548, secondo trattino
+13 cpv. 2 lett. a549, secondo trattino
 ...
-Art. 14 cpv. 1 lett. a549 e b
-...
-2. Legge federale del 13 ottobre 1965550 sull’imposta preventiva
-Art. 4 cpv. 1 lett. b
+Art. 14 cpv. 1 lett. a550 e b
 ...
 
-544
 545
 546
 547
@@ -26993,17 +26984,19 @@ Questa disposizione è ora abrogata.
 Questa disposizione è ora abrogata.
 Questa disposizione ha ora un nuovo testo.
 Questa disposizione è ora abrogata.
-RS 642.21. La modifica qui appresso è inserita nella L menzionata.
 
 Codice delle obbligazioni
 
 220
 
-3. Legge del 23 giugno 1978551 sulla sorveglianza degli assicuratori
-privati
-Art. 21 cpv. 2, 3 e 4552
+2. Legge federale del 13 ottobre 1965551 sull’imposta preventiva
+Art. 4 cpv. 1 lett. b
 ...
-Art. 42 cpv. 1 lett. a553
+3. Legge del 23 giugno 1978552 sulla sorveglianza degli assicuratori
+privati
+Art. 21 cpv. 2, 3 e 4553
+...
+Art. 42 cpv. 1 lett. a554
 ...
 Art. 8
 D. Referendum
@@ -27016,31 +27009,29 @@ in vigore
 
 Il Consiglio federale determina l’entrata in vigore.
 
-Disposizioni finali del capo secondo del titolo XXXIV554
-1. L’articolo 657 capoverso 3555 del Codice delle obbligazioni è soppresso; come ultimo capoverso è aggiunta la disposizione seguente:
-...556
+Disposizioni finali del capo secondo del titolo XXXIV555
+1. L’articolo 657 capoverso 3556 del Codice delle obbligazioni è soppresso; come ultimo capoverso è aggiunta la disposizione seguente:
+...557
 2. Gli articoli 71 capoverso 1, 72 capoverso 1, e 73 della legge del
-28 settembre 1944557 che istituisce misure giuridiche a favore
+28 settembre 1944558 che istituisce misure giuridiche a favore
 dell’industria degli alberghi e di quella dei ricami sono abrogati e
 sostituiti dalle disposizioni seguenti:
-...558
+...559
 3. Le decisioni della comunione votata durante il periodo di validità
 del precedente diritto rimangono valide con la introduzione delle
 nuove disposizioni legislative.
-Le decisioni votate dopo l’entrata in vigore della presente legge sono
-soggette alle prescrizioni del nuovo diritto.
-Tuttavia, allorché un debitore avrà già fruito, in virtù di decisioni della
-comunione prese durante il periodo di validità del precedente diritto, di
-agevolezze eguali o corrispondenti a quelle che prevede l’artico551
-
+551
 552
+
 553
 554
 555
 556
 557
 558
+559
 
+RS 642.21. La modifica qui appresso è inserita nella L menzionata.
 [RU 1978 1837, 1988 414, 1992 288 all. n. 66 2363 all. n. 2, 1993 3204, 1995 1328
 all. n. 2 3517 I 12 5679, 2000 2355 all n. 28, 2003 232, 2004 1677 all. n. 4 2617 all. n. 12.
 RU 2005 5269 all. n. I 3].
@@ -27060,17 +27051,21 @@ Per il testo di queste disp. vedi RU 1949 I 822 n. II 2.
 
 Codice delle obbligazioni
 
-lo 1170, ne sarà tenuto equamente conto nell’applicazione di questa
+Le decisioni votate dopo l’entrata in vigore della presente legge sono
+soggette alle prescrizioni del nuovo diritto.
+Tuttavia, allorché un debitore avrà già fruito, in virtù di decisioni della
+comunione prese durante il periodo di validità del precedente diritto, di
+agevolezze eguali o corrispondenti a quelle che prevede l’articolo 1170, ne sarà tenuto equamente conto nell’applicazione di questa
 disposizione.
 Inoltre, sono applicabili le disposizioni finali e transitorie della legge
 federale del 18 dicembre 1936 che riforma i titoli XXIV a XXXIII del
 Codice delle obbligazioni.
 4. La presente legge abroga tutte le disposizioni ad essa contrarie, in
-particolare l’ordinanza del Consiglio federale del 20 febbraio 1918559
+particolare l’ordinanza del Consiglio federale del 20 febbraio 1918560
 sulla comunione dei creditori nei prestiti per obbligazioni.
 5. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-559
+560
 
 396
 
