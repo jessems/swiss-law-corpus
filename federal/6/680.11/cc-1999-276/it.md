@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/276"
 title: "Ordinanza del 12 maggio 1999 sull'alcool (OLalc)"
 short: "OLalc"
 lang: "it"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/276/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-276-20030401-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/276/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-276-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,15 +17,16 @@ sulle distillerie domestiche
 680.11
 
 (Ordinanza sull’alcool, OLalc)
-del 12 maggio 1999 (Stato 25 marzo 2003)
+del 12 maggio 1999 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
-visti gli articoli 70 capoverso 1 e 78 della legge federale sull’alcool1 (legge);
+visti gli articoli 70 capoverso 1 e 78 della legge federale del 21 giugno 19321
+sull’alcool (legge);
 visto l’articolo 12 capoverso 4 della legge federale del 23 giugno 19442
 su la concessione delle distillerie domestiche;
-visto l’articolo 21 della legge sulle derrate alimentari3 (LDerr);
-visto l’articolo 107 capoverso 1 della legge federale sul diritto penale
-amministrativo4 (DPA),
+visto l’articolo 21 della legge del 9 ottobre 19923 sulle derrate alimentari (LDerr);
+visto l’articolo 107 capoverso 1 della legge federale del 22 marzo 19744 sul diritto
+penale amministrativo (DPA),
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -43,8 +44,7 @@ Nella presente ordinanza s’intende per:
 a.
 
 bevande spiritose: le bevande alcoliche costituite principalmente d’alcool
-etilico ed acqua; esse possono contenere altri ingredienti nonché sostanze
-olfattive e gustative naturali;
+etilico ed acqua; esse possono contenere altri ingredienti nonché sostanze olfattive e gustative naturali;
 
 b.
 
@@ -57,8 +57,6 @@ c.
 
 prodotti alcolici ottenuti esclusivamente mediante fermentazione: i prodotti
 definiti quali vino, sidro, sidro diluito, birra, vino di frutta o di bacche non
-contenenti più del 15 per cento di volume d’alcool senza aggiunta di
-bevande distillate;
 
 RU 1999 1731
 1
@@ -74,13 +72,14 @@ RS 313.0
 
 680.11
 
-d.
-
 Monopolio dell’alcool
 
+contenenti più del 15 per cento di volume d’alcool senza aggiunta di
+bevande distillate;
+d.
+
 agricoltore: il gestore che, ai sensi dell’ordinanza del 7 dicembre 19985 sulla
-terminologia agricola, dirige un’azienda di almeno un ettaro di superficie
-agricola utile, oppure di almeno 50 are di colture speciali o di almeno 30 are
+terminologia agricola, dirige un’azienda di almeno un ettaro di superficie agricola utile, oppure di almeno 50 are di colture speciali o di almeno 30 are
 di vigneti in zone di forte pendenza o in zone terrazzate.
 
 Capitolo 2: Produzione di bevande distillate
@@ -121,22 +120,18 @@ attitudini professionali e personali, l’esercizio dei diritti civili.
 per infrazione grave o ripetuta contro le disposizioni della legislazione sull’alcool o
 sul commercio delle derrate alimentari o contro analoghe prescrizioni estere.
 3 Le distillerie professionali per conto di terzi devono disporre, per il ritiro delle
+
 bevande distillate, di recipienti, bilance o contatori tarati ufficialmente.
 4 Le distillerie professionali devono disporre, per il deposito delle bevande distillate,
-di recipienti conformi alle direttive della Regìa federale degli alcool (Regìa).
 
+di recipienti conformi alle direttive della Regìa federale degli alcool (Regìa).
 Art. 5
 
 Distilleria professionale
 
 La concessione professionale menziona i prodotti (alcool, alcool potabile e bevande
 spiritose) come pure le materie prime con le quali questi possono essere ottenuti.
-Art. 6
 
-Distilleria per conto di terzi
-
-La concessione per le distillerie ambulanti per conto di terzi menziona il luogo
-principale di sede della distilleria e l’indirizzo postale. Gli altri luoghi di stazionamento devono essere comunicati in anticipo alla Regìa.
 5
 
 2
@@ -147,6 +142,12 @@ RS 910.91
 
 O sull’alcool
 
+Art. 6
+
+Distilleria per conto di terzi
+
+La concessione per le distillerie ambulanti per conto di terzi menziona il luogo
+principale di sede della distilleria e l’indirizzo postale. Gli altri luoghi di stazionamento devono essere comunicati in anticipo alla Regìa.
 Art. 7
 
 Distilleria agricola
@@ -156,9 +157,10 @@ Distilleria agricola
 concessione delle distillerie domestiche.
 2 Gli agricoltori che, per le condizioni geografiche della loro azienda, non sono in
 
-grado di valersi di una distilleria che lavora per conto di terzi possono ottenere che
-la Regìa autorizzi un’azienda agricola vicina a distillare le loro materie prime o a
-noleggiare o prestare il suo apparecchio. Sono applicabili per analogia le prescrizioni di controllo previste per la produzione professionale.
+grado di valersi di una distilleria che lavora per conto di terzi possono ottenere che la
+Regìa autorizzi un’azienda agricola vicina a distillare le loro materie prime o a
+noleggiare o prestare il suo apparecchio. Sono applicabili per analogia le prescrizioni
+di controllo previste per la produzione professionale.
 Art. 8
 
 Trasformazione e diritto di riattivare la concessione
@@ -166,9 +168,9 @@ Trasformazione e diritto di riattivare la concessione
 1 La Regìa può autorizzare l’aumento della capacità della caldaia dell’alambicco di
 
 una distilleria agricola fino a 150 litri al massimo.
-2 L’agricoltore che distrugge o rende inutilizzabile la propria distilleria ha il diritto
+2 L’agricoltore che distrugge o rende inutilizzabile la propria distilleria ha il diritto di
 
-di riattivare la concessione durante 25 anni. Questo diritto è trasmissibile. Rimane
+riattivare la concessione durante 25 anni. Questo diritto è trasmissibile. Rimane
 salvo l’articolo 7 capoverso 1.
 Art. 9
 
@@ -196,10 +198,6 @@ Dispositivi di controllo
 1 La Regìa può prescrivere i dispositivi di controllo che reputa necessari. Le spese
 
 possono essere addossate al titolare della distilleria.
-2 I dispositivi di controllo sono collocati e tolti esclusivamente dagli organi della
-
-Regìa.
-3 Tutti i guasti e irregolarità devono essere notificati immediatamente.
 
 6
 
@@ -209,9 +207,13 @@ RS 680.1
 
 680.11
 
-Art. 12
-
 Monopolio dell’alcool
+
+2 I dispositivi di controllo sono collocati e tolti esclusivamente dagli organi della
+Regìa.
+3 Tutti i guasti e irregolarità devono essere notificati immediatamente.
+
+Art. 12
 
 Altri provvedimenti di controllo
 
@@ -269,6 +271,10 @@ presentazione di una garanzia nel caso in cui:
 
 4
 
+680.11
+
+O sull’alcool
+
 a.
 
 esistano debiti d’imposta scaduti;
@@ -281,10 +287,6 @@ c.
 
 essa sia in possesso di un attestato di carenza beni in seguito a una procedura
 d’esecuzione e fallimento infruttuosa.
-
-680.11
-
-O sull’alcool
 
 Sezione 2: Nascita del credito fiscale
 Art. 18
@@ -304,10 +306,8 @@ per gli agricoltori con fabbisogno personale limitato in franchigia d’imposta,
 per le quantità utilizzate al di là della franchigia, al momento della notifica
 dell’imposta;
 
-d.
-
-per le bevande distillate importate, al momento del loro assoggettamento al
-dazio, secondo la legislazione doganale.
+d.7 per le bevande distillate importate, al momento dell’inizio dell’obbligazione
+doganale (art. 69 della L del 18 mar. 20058 sulle dogane).
 
 Sezione 3: Imposizione della produzione indigena
 Art. 19
@@ -319,11 +319,11 @@ Procedura
 può pure accertare l’imponibile sulla base delle proprie costatazioni.
 2 Per l’imposizione sono determinanti il volume o la massa e il tenore alcolico.
 3 Se il prodotto finito è assoggettato all’imposta ridotta conformemente all’articolo
+
 23bis capoverso 2 della legge e se la sua imposizione presenta un saldo a favore del
 contribuente, il saldo stesso è su domanda rimborsato o compensato. Alla domanda
 vanno allegati i documenti giustificativi circa la sorta e la quantità delle materie
 prime utilizzate.
-
 Art. 20
 
 Agricoltori
@@ -333,14 +333,16 @@ Agricoltori
 agricoltori sono tassati per le quantità di bevande spiritose cedute dietro
 pagamento o gratuitamente a terzi o per le quali essi non possono rivendicare alcuna
 franchigia d’imposta per il fabbisogno personale.
+
 2 Gli agricoltori con o senza limitazione della franchigia d’imposta hanno l’obbligo
 
 d’iscrivere immediatamente tutte le cessioni nella loro carta di controllo.
-3 Le cessioni di una quantità di 50 o più litri a gradazione alcolica effettiva devono
+7
+8
 
-essere notificate per l’imposizione all’ufficio di vigilanza sulle distillerie entro la
-fine di ogni mese. Quelle inferiori a 50 litri sono imposte alla fine dell’anno
-contabile, sulla base delle iscrizioni nella carta di controllo.
+Nuovo testo giusta il n. 30 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+RS 631.0
 
 5
 
@@ -348,28 +350,36 @@ contabile, sulla base delle iscrizioni nella carta di controllo.
 
 Monopolio dell’alcool
 
-4 Per gli agricoltori la cui franchigia d’imposta per il fabbisogno personale è limita-
+3 Le cessioni di una quantità di 50 o più litri a gradazione alcolica effettiva devono
 
-ta, l’imposizione delle bevande spiritose oltrepassanti la quantità ammessa in
+essere notificate per l’imposizione all’ufficio di vigilanza sulle distillerie entro la
+fine di ogni mese. Quelle inferiori a 50 litri sono imposte alla fine dell’anno
+contabile, sulla base delle iscrizioni nella carta di controllo.
+4 Per gli agricoltori la cui franchigia d’imposta per il fabbisogno personale è limitata,
+
+l’imposizione delle bevande spiritose oltrepassanti la quantità ammessa in
 franchigia avviene alla fine dell’anno contabile.
 5 Il contribuente che non adempie più le condizioni legali richieste a un agricoltore è
+
 imposto per l’anno contabile in questione.
 
 Sezione 4: Importazione
 Art. 21
-Se all’atto dell’importazione sorge il dubbio circa la riscossione della tassa di
-monopolio, la decisione spetta alla Regìa. Gli organi doganali riscuotono questa
+Se all’atto dell’importazione sorge il dubbio circa la riscossione della tassa di monopolio, la decisione spetta alla Regìa. Gli organi doganali riscuotono questa
 tassa conformemente alla procedura di tassazione della legislazione doganale.
 
 Sezione 5: Esportazione
 Art. 22
-1 Chiunque pretende un rimborso o una non riscossione dei tributi fiscali deve
-annunciare in anticipo l’esportazione alla Regìa indicando la sorta e la composizione
+1 Chiunque pretende un rimborso o una non riscossione dei tributi fiscali deve an-
+
+nunciare in anticipo l’esportazione alla Regìa indicando la sorta e la composizione
 dei prodotti.
 2 La Regìa può subordinare il rimborso o la non riscossione all’adempimento di
+
 determinate condizioni di controllo. Valgono segnatamente in merito le prescrizioni
 di controllo applicabili al commercio delle bevande distillate.
 3 La Regìa decide se il controllo dei prodotti da esportare ha luogo nei locali di
+
 fabbricazione o, ad opera degli organi doganali, al confine.
 
 Sezione 6: Imposta
@@ -387,7 +397,6 @@ Franchigia d’imposta per agricoltori
 soltanto le bevande spiritose necessarie alla sua economia domestica e alla sua
 azienda agricola, ottenute da materie prime proprie o raccolte per sua cura allo stato
 selvatico nel Paese.
-
 6
 
 680.11
@@ -403,8 +412,7 @@ colui che, oltre al suo podere agricolo, esercita una distilleria professionale;
 b.
 
 l’affittuario di un’azienda agricola, nemmeno se sia riservato il governo e il
-raccolto degli alberi da frutta né il proprietario che lasci a terzi l’uso del
-suolo sottostante a tali alberi.
+raccolto degli alberi da frutta né il proprietario che lasci a terzi l’uso del suolo sottostante a tali alberi.
 
 3 Il diritto alla franchigia cessa il momento in cui non sono più adempiti i requisiti
 
@@ -548,16 +556,19 @@ Circolazione in sospensione d’imposta
 
 1 Le bevande distillate possono circolare in sospensione d’imposta, fra i depositi
 
-fiscali, sotto la scorta d’un documento d’accompagnamento riconosciuto dalla
-Regìa.
-2 I documenti doganali d’importazione o d’esportazione sono riconosciuti come
-documento d’accompagnamento tra la frontiera e il deposito fiscale e viceversa.
-3 All’atto dell’importazione, la domanda della sospensione d’imposta dev’essere
-formulata nella dichiarazione d’importazione.
-4 Nel
+fiscali, sotto la scorta d’un documento d’accompagnamento riconosciuto dalla Regìa.
+2I
 
-traffico postale, la sospensione d’imposta non può essere applicata agli
-sdoganamenti d’ufficio.
+documenti doganali d’importazione o d’esportazione sono riconosciuti come
+documento d’accompagnamento tra la frontiera e il deposito fiscale e viceversa.
+
+3 All’atto
+
+dell’importazione, la domanda della sospensione d’imposta dev’essere
+formulata nella dichiarazione doganale.9
+
+4 ...10
+
 Art. 32
 
 Obbligo fiscale
@@ -573,12 +584,15 @@ merce.
 
 conferma di ricezione firmata.
 4 L’imposta non è dovuta nel caso in cui l’alcool è fornito ad aziende in possesso
+
 d’una licenza della Regìa ai sensi dell’articolo 38.
 5 All’atto dell’importazione in sospensione d’imposta, l’importatore è assoggettato
-all’onere fiscale dal confine fino al deposito fiscale.
-6 All’atto dell’esportazione in sospensione d’imposta, l’esportatore resta assoggettato all’obbligo dell’imposta fino alla costatazione dell’esportazione da parte degli
-organi doganali.
 
+all’onere fiscale dal confine fino al deposito fiscale.
+6 All’atto dell’esportazione in sospensione d’imposta, l’esportatore resta assogget-
+
+tato all’obbligo dell’imposta fino alla costatazione dell’esportazione da parte degli
+organi doganali.
 Art. 33
 
 Ammanchi
@@ -586,44 +600,56 @@ Ammanchi
 1 È considerato ammanco la differenza fra il totale dell’inventario iniziale, maggiorato
 
 di tutte le entrate, e il totale dell’inventario finale, maggiorato di tutte le uscite. Gli
-ammanchi devono essere conteggiati separatamente per categoria di aliquota d’imposta.
-2 La parte di ammanco dovuta al condizionamento, alla riempitura e all’immagazzinamento in depositi fiscali come pure all’immagazzinamento in depositi sigillati non
+ammanchi devono essere conteggiati separatamente per categoria di aliquota
+d’imposta.
+2 La parte di ammanco dovuta al condizionamento, alla riempitura e all’immagazzi-
+
+namento in depositi fiscali come pure all’immagazzinamento in depositi sigillati non
 è imponibile.
 3 L’operatore è tenuto a giustificare gli ammanchi sulla scorta di documenti contabili.
 4 Il Dipartimento federale delle finanze fissa gli ammanchi massimi che possono
 
 essere esonerate dall’imposta.
+9
+10
+
+Nuovo testo giusta il n. 30 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Abrogato dal n. 30 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, con effetto dal
+1° mag. 2007 (RS 631.01).
 
 9
 
 680.11
-
 Art. 34
 
 Monopolio dell’alcool
 
 Notifica per l’imposizione e accredito
 
-1 L’operatore di
+1 L’operatore
 
-un deposito fiscale deve notificare per l’imposizione, alla fine
+di un deposito fiscale deve notificare per l’imposizione, alla fine
 d’ogni mese, le uscite e le entrate da detassare. Contemporaneamente deve
 annunciare l’inventario. Le copie dei documenti d’accompagnamento per la circolazione di bevande spiritose e alcool in sospensione d’imposta destinate alla Regìa
 devono essere allegate alla notifica.
+
 2 I conteggi concernenti l’avvenuta esportazione devono essere inoltrati entro tre
 
 mesi a contare dal giorno dell’esportazione.
-3 Se risulta un saldo a favore dell’operatore, questo gli sarà accreditato e compensato.
-4 L’operatore di un deposito sigillato deve notificare correntemente per l’imposizione le uscite di bevande distillate.
+3 Se risulta un saldo a favore dell’operatore, questo gli sarà accreditato e compen-
 
+sato.
+4 L’operatore di un deposito sigillato deve notificare correntemente per l’imposi-
+
+zione le uscite di bevande distillate.
 Art. 35
 
 Ritiro del permesso
 
 La Regìa ritira il permesso di gestire un deposito fiscale o un deposito sigillato se le
 condizioni per il permesso non sono più adempite o se le prescrizioni concernenti la
-procedura della sospensione d’imposta sono state gravemente o ripetutamente
-disattese.
+procedura della sospensione d’imposta sono state gravemente o ripetutamente disattese.
 
 Capitolo 4: Utilizzazione d’alcool
 Sezione 1: Denaturazione
@@ -645,7 +671,6 @@ Licenza e controlli
 1 Chiunque intende utilizzare alcool parzialmente denaturato o non denaturato, non
 
 assoggettato all’imposta, dev’essere in possesso d’una licenza rilasciata dalla Regìa.
-2 La licenza precisa le condizioni d’utilizzazione e di controllo.
 
 10
 
@@ -653,6 +678,7 @@ assoggettato all’imposta, dev’essere in possesso d’una licenza rilasciata 
 
 O sull’alcool
 
+2 La licenza precisa le condizioni d’utilizzazione e di controllo.
 3 La Regìa semplifica i controlli:
 
 a.
@@ -676,8 +702,7 @@ Scopo dell’utilizzazione
 la Regìa può autorizzare l’uso d’alcool non denaturato per gli scopi seguenti:
 a.
 
-fabbricazione di medicamenti e di specialità farmaceutiche, eccetto le
-miscele idroalcoliche pure;
+fabbricazione di medicamenti e di specialità farmaceutiche, eccetto le miscele idroalcoliche pure;
 
 b.
 
@@ -695,6 +720,7 @@ di una pertinente autorizzazione cantonale e rispettare le Direttive dell’ente
 Sezione 4: Vendita d’alcool da parte della Regìa
 Art. 40
 1 La Regìa vende diverse sorte d’alcool per scopi industriali e farmaceutici come
+
 pure per il consumo.
 2 Essa acquista l’alcool al prezzo di mercato, in Svizzera o all’estero.
 3 Essa pubblica le condizioni di vendita e i prezzi.
@@ -713,7 +739,6 @@ il controllo delle scorte, separate per categorie di prodotti.
 11
 
 680.11
-
 Art. 42
 
 Monopolio dell’alcool
@@ -748,23 +773,22 @@ civile.
 Sezione 3: Eccezioni
 Art. 45
 1 Il commercio di bevande distillate il cui tenore alcolico non supera l’1,2 per cento
-
-del volume e di prodotti alimentari il cui tenore alcolico non supera il 6 per cento
-del peso non è assoggettato alle prescrizioni che regolano il commercio.
+del volume e di prodotti alimentari il cui tenore alcolico non supera il 6 per cento del
+peso non è assoggettato alle prescrizioni che regolano il commercio.
 2 Le prescrizioni di controllo di cui all’articolo 42a della legge si applicano alle
-
 aziende che fabbricano queste derrate alimentari.
 
 Sezione 4: Marche di controllo
 Art. 46
 1 Le bevande spiritose e i prodotti alcolici destinati al consumo come bevande in
+
 bottiglie o in altri contenitori devono indicare sull’etichetta il nome del produttore
 svizzero o dell’importatore.
 2 Le bottiglie e i contenitori muniti d’un’etichetta non conforme alle prescrizioni o
+
 recante il nome di diversi importatori devono, previa autorizzazione della Regìa,
 essere rieticchettati o muniti di un’etichetta complementare indicante soltanto il
 nome dell’importatore o del produttore svizzero.
-
 12
 
 O sull’alcool
@@ -812,6 +836,7 @@ Regìa, a un ufficio di vigilanza sulle distillerie o a un posto di polizia. È 
 la competenza dell’Amministrazione delle dogane giusta gli articoli 50 capoverso 2
 e 56.
 2 Gli organi dell’Amministrazione federale, la polizia cantonale e comunale, come
+
 anche gli uffici di vigilanza sulle distillerie sono tenuti ad annunciare immediatamente alla Regìa le infrazioni loro denunziate o da essi accertate nell’esercizio delle
 loro funzioni.
 
@@ -827,10 +852,11 @@ Art. 50
 Disposizioni generali
 
 1 La Regìa emana le istruzioni necessarie all’esecuzione delle inchieste.
-2 Gli organi doganali che scoprono un’infrazione procedono immediatamente
+2 Gli
+
+organi doganali che scoprono un’infrazione procedono immediatamente
 all’inchiesta necessaria. Terminata quest’ultima, gli atti sono trasmessi alla Regìa o
 all’ufficio amministrativo doganale competente per giudicare giusta l’articolo 56.
-
 Art. 51
 
 Sequestro di oggetti
@@ -874,6 +900,7 @@ proporre un complemento d’inchiesta. Le sue risposte e eventuali dichiarazioni
 verbalizzate e da lui firmate. Ogni rifiuto di procedere a un complemento d’inchiesta
 dev’essere motivato per scritto dal funzionario inquirente.
 2 È fatta salva la notificazione scritta del processo verbale finale, conformemente
+
 all’articolo 61 capoverso 3 DPA.
 
 14
@@ -892,10 +919,12 @@ Procedura
 procedimento. Se a causa dell’infrazione i tributi fiscali non sono stati riscossi, la
 Regìa emette una decisione d’assoggettamento secondo gli articoli 12 e 63 DPA.
 2 L’ammontare dei tributi e degli interessi da riscuotere a posteriori o da restituire
+
 corrisponde alla totalità dell’onere fiscale dovuto dal contribuente secondo la legge
 come pure secondo l’articolo 12 DPA. Gli interessi sono calcolati a partire dal
 momento in cui l’imposta è divenuta esigibile.
 3 La Regìa fissa i casi in cui può essere emanato un decreto penale nella procedura
+
 abbreviata secondo l’articolo 65 DPA.
 4 Prima che un decreto penale nella procedura abbreviata sia emanato dal funziona-
 
@@ -965,6 +994,7 @@ Le domande di rinvio a giudizio sono trattate dalla Regìa.
 Monopolio dell’alcool
 
 3 I ricorsi contro la determinazione degli oneri fiscali sono decisi in prima istanza
+
 dalla Regìa. In questi casi essa delibera anche sulla multa, sulle misure penali e sulle
 spese.
 
@@ -972,6 +1002,7 @@ Sezione 5: Esecuzione
 Art. 57
 1 La Regìa esegue le decisioni conformemente alle prescrizioni del DPA.
 2 Le decisioni penali sulle infrazioni scoperte dagli organi doganali, ma giudicate
+
 dalla Regìa, sono notificate dall’Amministrazione delle dogane, la quale prende pure
 le misure d’esecuzione. L’Amministrazione delle dogane provvede, per conto della
 Regìa, specialmente alla riscossione delle multe, spese e tasse di monopolio. Essa
@@ -1002,15 +1033,16 @@ prima che il credito sia divenuto esigibile.
 
 all’ordine di prestare garanzie, la Regìa presenta all’autorità
 competente una domanda di sequestro secondo l’articolo 274 della legge federale
-sull’esecuzione e il fallimento7. Alla domanda è allegata una copia dell’ordine di
-prestare garanzie, un’attestazione del titolo giuridico, l’indicazione dell’ammontare
-presunto del credito da garantire, come pure un elenco degli oggetti da sequestrare,
-con l’indicazione del luogo in cui si trovano. Emanato l’ordine di sequestro, si
-inizierà subito, nel luogo in cui questo deve avvenire, l’esecuzione in via di pignoramento.
+dell’11 aprile 188911 sulla esecuzione e sul fallimento. Alla domanda è allegata una
+copia dell’ordine di prestare garanzie, un’attestazione del titolo giuridico,
+l’indicazione dell’ammontare presunto del credito da garantire, come pure un elenco
+degli oggetti da sequestrare, con l’indicazione del luogo in cui si trovano. Emanato
+l’ordine di sequestro, si inizierà subito, nel luogo in cui questo deve avvenire,
+l’esecuzione in via di pignoramento.
 3 Il ricorso contro l’ordine di prestare garanzie non sospende l’esecuzione.
 4 Se il ricorso è accolto, il sequestro e l’esecuzione decadono.
 
-7
+11
 
 16
 
@@ -1030,7 +1062,8 @@ utile una somma dovuta e ne faccia domanda.
 2 La Regìa è autorizzata a concedere un condono parziale o intero quando l’esazione
 
 del credito risulti troppo gravosa per le condizioni del debitore. La domanda
-dev’essere corredata di una chiara esposizione dello stato finanziario (sostanza, reddito, debiti).
+dev’essere corredata di una chiara esposizione dello stato finanziario (sostanza,
+reddito, debiti).
 3 La moratoria e il condono possono essere vincolati a condizioni speciali, come la
 
 prestazione di garanzie o la rinuncia a produrre bevande distillate per un tempo
@@ -1044,6 +1077,7 @@ Perdita e distruzione intenzionale
 
 perdita di merce, imposta o meno, deve essere immediatamente
 annunciata alla Regìa.
+
 2 Chiunque presenti una domanda di condono o restituzione di tributi fiscali è tenuto
 
 a comprovare l’imposizione della merce.
@@ -1057,29 +1091,28 @@ Sezione 2: Diritto previgente: abrogazione
 Art. 63
 Sono abrogate:
 
-8
-9
-10
-11
+12
+13
+14
+15
 
 a.
 
-l’ordinanza del 6 aprile 19628 della legge sull’alcool e della legge sulle
-distillerie domestiche;
+l’ordinanza del 6 aprile 196212 della legge sull’alcool e della legge sulle distillerie domestiche;
 
 b.
 
-l’ordinanza del 21 agosto 19919 concernente la tassa per la vendita diretta
+l’ordinanza del 21 agosto 199113 concernente la tassa per la vendita diretta
 dell’acquavite di frutta a granelli;
 
 c.
 
-l’ordinanza del 21 agosto 199110 concernente l’imposta sull’acquavite di
+l’ordinanza del 21 agosto 199114 concernente l’imposta sull’acquavite di
 specialità e le bevande spiritose a base di piante sarchiate;
 
 d.
 
-l’ordinanza del 21 agosto 199111 concernente le tasse di monopolio sull’alcool;
+l’ordinanza del 21 agosto 199115 concernente le tasse di monopolio sull’alcool;
 
 [RU 1962 331 437, 1974 1966 2110, 1975 318, 1982 701, 1997 390]
 [RU 1991 1860, 1997 414]
@@ -1094,31 +1127,29 @@ Monopolio dell’alcool
 
 e.
 
-l’ordinanza del 21 agosto 199112 concernente la tassa speciale di monopolio
+l’ordinanza del 21 agosto 199116 concernente la tassa speciale di monopolio
 su acqueviti, liquori e bitter in bottiglia, come pure sugli alcopops;
 
 f.
 
-l’ordinanza del 1° aprile 197013 concernente la riscossione di tasse di monopolio sui vini speciali, i vini dolci, il vermut e i vini naturali ad alta gradazione;
+l’ordinanza del 1° aprile 197017 concernente la riscossione di tasse di monopolio sui vini speciali, i vini dolci, il vermut e i vini naturali ad alta gradazione;
 
 g.
 
-l’ordinanza del 12 novembre 198414 concernente una tassa di monopolio
-ridotta sulla cioccolata e la pasticceria contenenti alcool;
+l’ordinanza del 12 novembre 198418 concernente una tassa di monopolio ridotta sulla cioccolata e la pasticceria contenenti alcool;
 
 h.
 
-l’ordinanza del 20 dicembre 198515 concernente una tassa di monopolio
-ridotta sul vino naturale, concentrato nel Paese.
+l’ordinanza del 20 dicembre 198519 concernente una tassa di monopolio ridotta sul vino naturale, concentrato nel Paese.
 
 Sezione 3: Entrata in vigore
 Art. 64
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-12
-13
-14
-15
+16
+17
+18
+19
 
 18
 
@@ -1131,14 +1162,12 @@ La presente ordinanza entra in vigore il 1° luglio 1999.
 
 O sull’alcool
 
-Allegato16
+Allegato20
 
 Prezzo d’acquisto dell’acquavite di frutta a granelli
 La Regìa paga il litro al 100 per cento di acquavite di frutta a granelli franco luogo
 di consegna:
 franchi
-
-16
 
 a.
 
@@ -1155,8 +1184,9 @@ per la presa in consegna di quantità superiori a
 
 c.
 
-per la presa in consegna di quantità superiori a 200 li- –.50
-tri
+20
+
+per la presa in consegna di quantità superiori a 200 litri–.50
 
 Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 542).
 
