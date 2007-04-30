@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Ordonnance du 26 avril 1993 sur la protection des topographies de produits semi-conducteurs (Ordonnance sur les topographies, OTo)"
 short: "OTo"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ semi-conducteurs
 231.21
 
 (Ordonnance sur les topographies, OTo)
-du 26 avril 1993 (Etat le 21 novembre 2006)
+du 26 avril 1993 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 12 et 18 de la loi du 9 octobre 1992 sur les topographies (LTo)1,
@@ -135,8 +135,7 @@ produit semi-conducteur;
 
 b.
 
-dessins ou photographies de masques ou de parties de masques servant à
-fabriquer le produit semi-conducteur;
+dessins ou photographies de masques ou de parties de masques servant à fabriquer le produit semi-conducteur;
 
 c.
 
@@ -346,8 +345,13 @@ Art. 1619
 
 Etendue
 
-L’intervention de l’Administration des douanes s’étend à l’importation et à l’exportation de produits semi-conducteurs lorsqu’il y a lieu de soupçonner que la mise en
-circulation de ces produits contrevient à la législation en vigueur en Suisse concernant la protection des topographies de produits semi-conducteurs. Elle s’étend également à l’entreposage de tels produits dans un entrepôt douanier.
+L’intervention de l’Administration des douanes s’étend à l’importation et à
+l’exportation de produits semi-conducteurs lorsqu’il y a lieu de soupçonner que la
+mise en circulation de ces produits contrevient à la législation en vigueur en Suisse
+concernant la protection des topographies de produits semi-conducteurs. Elle s’étend
+également à l’entreposage de tels produits dans un entrepôt douanier ouvert, dans un
+entrepôt de marchandises de grande consommation ou dans un dépôt franc sous
+douane.
 Art. 17
 
 Demande d’intervention
@@ -358,15 +362,14 @@ tion générale des douanes. Dans les cas urgents, la demande peut être dépos�
 2 La demande est valable deux ans à moins qu’elle ait été déposée pour une période
 
 plus courte. Elle peut être renouvelée.
-
 18
 19
 20
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4477).
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1779).
+Nouvelle teneur selon le ch. 2 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.01).
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
 (RO 1995 1779).
 
@@ -414,4 +417,5 @@ La présente ordonnance entre en vigueur le 1er juillet 1993.
 RS 231.1
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
 (RO 1995 1779).
-RS 631.152.1
+[RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avril 2007
+sur les émoluments de l’Administration fédérale des douanes (RS 631.035).
