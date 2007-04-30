@@ -3,669 +3,342 @@ jurisdiction: "AI"
 number: "913.000"
 title: "Gesetz über die Flurgenossenschaften"
 lang: "de"
-version: "2007-04-29"
-source: "https://www.lexfind.ch/tolv/5081/de"
+version: "2007-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/913.000/versions/1399/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1380"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-1
-
 913.000
 
-Gesetz
-über die Flurgenossenschaften
-vom 29. April 2007
+Gesetz über die Flurgenossenschaften
+
+vom 29.04.2007 (Stand 01.05.2007)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 703 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB), Art. 93 ff. des Bundesgesetzes über die Landwirtschaft vom
-29. April 1998 (Landwirtschaftsgesetz, LwG) sowie Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
+gestützt auf Art. 703 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB), Art. 93 ff. des Bundesgesetzes über die Landwirtschaft vom 29. April 1998 (Landwirtschaftsgesetz, LwG) sowie Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
+# I. Allgemeine Bestimmungen
 
-Art. 1
-1
+###### Art. 1 Geltungsbereich
 
-Dieses Gesetz ordnet das Verfahren zur Gründung von Flurgenossenschaften im
-Sinne von Art. 703 Abs. 1 ZGB.
+<sup>1</sup> Dieses Gesetz ordnet das Verfahren zur Gründung von Flurgenossenschaften im Sinne von Art. 703 Abs. 1 ZGB.
 
-Geltungsbereich
+<sup>2</sup> Es regelt zudem die Verlegung der Kosten für die Erstellung und den Unterhalt eines Werkes sowie die Rechte zu dessen Benutzung.
 
-2
+###### Art. 2 Körperschaften des kantonalen öffentlichen Rechts
 
-Es regelt zudem die Verlegung der Kosten für die Erstellung und den Unterhalt eines Werkes sowie die Rechte zu dessen Benutzung.
-Art. 2
-Flurgenossenschaften, die gestützt auf Art. 703 Abs. 1 ZGB und nach den Regeln
-dieses Gesetzes gegründet werden, bilden Körperschaften des kantonalen öffentlichen Rechts.
+<sup>1</sup> Flurgenossenschaften, die gestützt auf Art. 703 Abs. 1 ZGB und nach den Regeln dieses Gesetzes gegründet werden, bilden Körperschaften des kantonalen öffentlichen Rechts.
 
-Körperschaften
-des kantonalen
-öffentlichen
-Rechts
+###### Art. 3 Inhaber von Baurechten
 
-Art. 3
-Eigentümer * von selbständigen und unselbständigen Baurechten im Sinne von Art.
-675 und Art. 779 ff. ZGB sind im Rahmen dieses Gesetzes den Grundeigentümern
-gleichgestellt.
+<sup>1</sup> Eigentümer[^1] von selbständigen und unselbständigen Baurechten im Sinne von Art. 675 und Art. 779 ff. ZGB sind im Rahmen dieses Gesetzes den Grundeigentümern gleichgestellt.
 
-Inhaber von Baurechten
+# II. Einleitung des Gründungsverfahrens
 
-II. Einleitung des Gründungsverfahrens
+###### Art. 4 Gesuch an den Bezirksrat
 
-Art. 4
-1
+<sup>1</sup> Das Gesuch zur Gründung einer Flurgenossenschaft ist schriftlich dem Bezirksrat der gelegenen Sache einzureichen. Erfasst das Unternehmen mehrere Bezirke, so ist die Behörde jenes Bezirkes zuständig, auf dessen Gebiet der grösste Teil des Unternehmens zu liegen kommt.
 
-Das Gesuch zur Gründung einer Flurgenossenschaft ist schriftlich dem Bezirksrat
-der gelegenen Sache einzureichen. Erfasst das Unternehmen mehrere Bezirke, so
+###### Art. 5 Einleitung des Gründungsverfahrens
 
-*Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>1</sup> Zur Einreichung eines Gesuches im Sinne von Art. 4 dieses Gesetzes ist jeder an der Gründung einer Flurgenossenschaft interessierte Grundeigentümer berechtigt.
 
-Gesuch an den
-Bezirksrat
+<sup>2</sup> Besteht unter den interessierten Grundeigentümern Uneinigkeit über die Gründung einer Flurgenossenschaft, so kann der Bezirk der gelegenen Sache das diesbezügliche Verfahren unter Festlegung der Angaben im Sinne von Art. 6 dieses Gesetzes einleiten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+<sup>3</sup> Unabhängig von Abs. 1 und 2 dieses Artikels kann der Bezirk, sofern er es als notwendig erachtet, das Gründungsverfahren einleiten.
 
-913.000
+###### Art. 6 Inhalt des Gesuches
 
-2
+<sup>1</sup> Das Gesuch hat Angaben über den Zweck und Umfang des Projektes, die Grenzen und die Grösse der in das gemeinschaftliche Unternehmen fallenden Grundfläche sowie die für den Einbezug in den Flurgenossenschaftskreis vorgesehenen Grundstücke und deren Eigentümer zu enthalten.
 
-ist die Behörde jenes Bezirkes zuständig, auf dessen Gebiet der grösste Teil des
-Unternehmens zu liegen kommt.
-Art. 5
-Einleitung des
-Gründungsverfahrens
+###### Art. 7 Amtliche Vorprüfung
 
-1
+<sup>1</sup> Der Bezirksrat prüft das Projekt auf seine wirtschaftliche Berechtigung sowie auf die Notwendigkeit und Zweckmässigkeit einer gemeinsamen Durchführung. Er holt die Stellungnahme des Land- und Forstwirtschaftsdepartementes (nachfolgend Departement genannt) ein.
 
-Zur Einreichung eines Gesuches im Sinne von Art. 4 dieses Gesetzes ist jeder an
-der Gründung einer Flurgenossenschaft interessierte Grundeigentümer berechtigt.
-2
+<sup>2</sup> Stimmt der Bezirksrat dem Projekt zu, so erstellt er ein Verzeichnis der beteiligten Grundstücke und deren Eigentümer, welches von der Eingabe im Sinne von Art. 6 dieses Gesetzes abweichen kann. Der Beschluss sowie das Verzeichnis der einbezogenen Grundstücke ist den beteiligten Grundeigentümern schriftlich mitzuteilen. Zudem ist das Verzeichnis während 30 Tagen vom Bezirksrat zur Einsichtnahme öffentlich aufzulegen.
 
-Besteht unter den interessierten Grundeigentümern Uneinigkeit über die Gründung
-einer Flurgenossenschaft, so kann der Bezirk der gelegenen Sache das diesbezügliche Verfahren unter Festlegung der Angaben im Sinne von Art. 6 dieses Gesetzes
-einleiten.
-3
+<sup>3</sup> Gegen einen abweisenden Beschluss bzw. gegen die Aufnahme oder Nichtaufnahme in das Verzeichnis im Sinne von Abs. 2 dieses Artikels steht jedem Grundeigentümer innert 30 Tagen das Rekursrecht an die Standeskommission zu.
 
-Unabhängig von Abs. 1 und 2 dieses Artikels kann der Bezirk, sofern er es als notwendig erachtet, das Gründungsverfahren einleiten.
-Art. 6
-Inhalt des Gesuches
+# III. Erste Beteiligtenversammlung
 
-Das Gesuch hat Angaben über den Zweck und Umfang des Projektes, die Grenzen
-und die Grösse der in das gemeinschaftliche Unternehmen fallenden Grundfläche
-sowie die für den Einbezug in den Flurgenossenschaftskreis vorgesehenen
-Grundstücke und deren Eigentümer zu enthalten.
+###### Art. 8 Einberufung
 
-Amtliche Vorprüfung
+<sup>1</sup> Wurde dem Begehren in der Vorprüfung zugestimmt und ist das Verzeichnis der beteiligten Grundeigentümer und Grundstücke bereinigt, ordnet der Bezirksrat unverzüglich eine Versammlung aller beteiligten Grundeigentümer an. Hiezu ist unter Mitteilung der Traktandenliste mindestens zehn Tage vorgängig einzuladen.
 
-1
+<sup>2</sup> Der Bezirkshauptmann oder ein Mitglied des Bezirksrates leitet die erste Beteiligtenversammlung und bestimmt einen Protokollführer.
 
-Art. 7
-Der Bezirksrat prüft das Projekt auf seine wirtschaftliche Berechtigung sowie auf
-die Notwendigkeit und Zweckmässigkeit einer gemeinsamen Durchführung. Er holt
-die Stellungnahme des Land- und Forstwirtschaftsdepartementes (nachfolgend Departement genannt) ein.
-2
+###### Art. 9 Stimmrecht
 
-Stimmt der Bezirksrat dem Projekt zu, so erstellt er ein Verzeichnis der beteiligten
-Grundstücke und deren Eigentümer, welches von der Eingabe im Sinne von Art. 6
-dieses Gesetzes abweichen kann. Der Beschluss sowie das Verzeichnis der einbezogenen Grundstücke ist den beteiligten Grundeigentümern schriftlich mitzuteilen.
-Zudem ist das Verzeichnis während 30 Tagen vom Bezirksrat zur Einsichtnahme
-öffentlich aufzulegen.
-3
+<sup>1</sup> Jeder am Unternehmen beteiligte Grundeigentümer hat ohne Rücksicht auf den Umfang seines Grundeigentums eine Stimme bei den Versammlungen. Stimmberechtigte, die am persönlichen Erscheinen verhindert sind, können sich durch eine handlungsfähige, mit schriftlicher Vollmacht versehene Person vertreten lassen. Die Mit- oder Gesamteigentümer eines Grundstückes haben einen Vertreter zu wählen.
 
-Gegen einen abweisenden Beschluss bzw. gegen die Aufnahme oder Nichtaufnahme in das Verzeichnis im Sinne von Abs. 2 dieses Artikels steht jedem Grundeigentümer innert 30 Tagen das Rekursrecht an die Standeskommission zu.
-III. Erste Beteiligtenversammlung
+<sup>2</sup> Niemand darf mehr als eine Stellvertretung im Sinne von Abs. 1 dieses Artikels übernehmen.
 
-Art. 8
-Einberufung
+###### Art. 10 Geschäfte
 
-1
+<sup>1</sup> Die erste Beteiligtenversammlung hat zu beschliessen, ob eine nähere Prüfung des vorgeschlagenen Unternehmens erfolgen soll, wozu die einfache Mehrheit der Stimmenden genügt.
 
-Wurde dem Begehren in der Vorprüfung zugestimmt und ist das Verzeichnis der
-beteiligten Grundeigentümer und Grundstücke bereinigt, ordnet der Bezirksrat unverzüglich eine Versammlung aller beteiligten Grundeigentümer an. Hiezu ist unter
-Mitteilung der Traktandenliste mindestens zehn Tage vorgängig einzuladen.
+<sup>2</sup> Wird Eintreten auf das Projekt beschlossen, ist unverzüglich eine vorbereitende Kommission sowie eine unabhängige Schätzungskommission zu wählen. Der vorbereitenden Kommission können auch nichtbeteiligte Grundeigentümer angehören. Der Schatzungskommission dürfen keine beteiligten Grundeigentümer angehören.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-3
+<sup>3</sup> Ausserdem ist jedes kantonale Gemeinwesen, welches das Unternehmen mit Beiträgen unterstützt, berechtigt, einen stimmberechtigten Vertreter in die vorbereitende Kommission zu delegieren.
 
-913.000
+###### Art. 11 Kostenverlegung bei Ablehnung
 
-2
+<sup>1</sup> Wird die nähere Prüfung des Unternehmens abgelehnt, sind die nach Einreichung des Gesuches entstandenen Kosten vom Bezirk zu übernehmen. Sofern das Unternehmen das Gebiet mehrerer Bezirke umfasst, sind die Kosten von diesen anteilsmässig zu übernehmen.
 
-Der Bezirkshauptmann oder ein Mitglied des Bezirksrates leitet die erste Beteiligtenversammlung und bestimmt einen Protokollführer.
-Art. 9
-1
+# IV. Ausarbeitung der Statuten und des Projektes
 
-Jeder am Unternehmen beteiligte Grundeigentümer hat ohne Rücksicht auf den
-Umfang seines Grundeigentums eine Stimme bei den Versammlungen. Stimmberechtigte, die am persönlichen Erscheinen verhindert sind, können sich durch eine
-handlungsfähige, mit schriftlicher Vollmacht versehene Person vertreten lassen. Die
-Mit- oder Gesamteigentümer eines Grundstückes haben einen Vertreter zu wählen.
+###### Art. 12 Vorbereitungsarbeiten
 
-Stimmrecht
+<sup>1</sup> Die vorbereitende Kommission hat die Statuten zu entwerfen sowie die Erstellung der erforderlichen Pläne und Kostenvoranschläge zu veranlassen.
 
-2
+<sup>2</sup> Die Schätzungskommission hat einen Kostenverteiler auszuarbeiten, in welchem die prozentualen Perimeterquoten der einzelnen beteiligten Grundstücke entsprechend ihrem Nutzen am Werk anzugeben sind. Dabei sind bei Weganlagen die Bestimmungen der kantonalen Strassengesetzgebung sinngemäss anzuwenden.
 
-Niemand darf mehr als eine Stellvertretung im Sinne von Abs. 1 dieses Artikels
-übernehmen.
-Art. 10
-1
+###### Art. 13 Inhalt der Statuten
 
-Die erste Beteiligtenversammlung hat zu beschliessen, ob eine nähere Prüfung des
-vorgeschlagenen Unternehmens erfolgen soll, wozu die einfache Mehrheit der
-Stimmenden genügt.
+<sup>1</sup> Die Statuten haben Bestimmungen über Zweck und Umfang der Flurgenossenschaft, Rechte und Pflichten der Beteiligten (wie Fahrrechte, Fahrbeschränkungen etc.), Kompetenzen der Organe, Leitung und Aufsicht der Ausführungsarbeiten, Besorgung und Unterhalt des Werkes sowie die Deckung der Anlage- und Unterhaltskosten zu enthalten. Die Standeskommission legt entsprechende Minimalbedingungen fest.
 
-Geschäfte
+<sup>2</sup> Im öffentlichen Interesse kann die Standeskommission nach Anhörung der betreffenden Flurgenossenschaft andere als in den Statuten festgelegte Fahrrechte und/oder Fahrbeschränkungen erlassen. Diese Vorschrift ist auch auf bei Inkrafttreten dieses Gesetzes bestehende Statuten anwendbar.
 
-2
+###### Art. 14 Auflage der Akten
 
-Wird Eintreten auf das Projekt beschlossen, ist unverzüglich eine vorbereitende
-Kommission sowie eine unabhängige Schätzungskommission zu wählen. Der vorbereitenden Kommission können auch nichtbeteiligte Grundeigentümer angehören.
-Der Schatzungskommission dürfen keine beteiligten Grundeigentümer angehören.
-3
+<sup>1</sup> Statutenentwurf, Pläne, Beschrieb, Kostenvoranschlag und Kostenverteiler sind dem Bezirksrat einzureichen und von diesem während 30 Tagen zur Einsichtnahme der Beteiligten, Pläne zur Einsichtnahme der Öffentlichkeit, aufzulegen.
 
-Ausserdem ist jedes kantonale Gemeinwesen, welches das Unternehmen mit Beiträgen unterstützt, berechtigt, einen stimmberechtigten Vertreter in die vorbereitende Kommission zu delegieren.
-Art. 11
-Wird die nähere Prüfung des Unternehmens abgelehnt, sind die nach Einreichung
-des Gesuches entstandenen Kosten vom Bezirk zu übernehmen. Sofern das Unternehmen das Gebiet mehrerer Bezirke umfasst, sind die Kosten von diesen anteilsmässig zu übernehmen.
+<sup>2</sup> Zeit und Dauer der Auflage sind öffentlich bekannt zu geben. Den beteiligten Grundeigentümern ist die öffentliche Auflage schriftlich mitzuteilen.
 
-Kostenverlegung
-bei Ablehnung
+<sup>3</sup> Innert der Auflagefrist können die Pläne von jedem in seinen Interessen beeinträchtigten Grundeigentümer sowie von jeder im betreffenden Bezirk wohnhaften natürlichen Person beim Bezirksrat schriftlich mit Einsprache angefochten werden. Es gilt das gleiche Verfahren wie bei Abs. 4 dieses Artikels.
 
-IV. Ausarbeitung der Statuten und des Projektes
+<sup>4</sup> Wünsche und Abänderungsvorschläge bezüglich Statutenentwurf, Pläne, Beschrieb, Kostenvoranschlag und Kostenverteiler sind innert der Auflagefrist beim Bezirksrat schriftlich mit Einsprache zuhanden der vorbereitenden Kommission anzubringen, welche die Begehren prüft und nach Möglichkeit auf gütlichem Wege erledigt. Kommt keine gütliche Einigung zustande, hat der Bezirksrat über die Einsprachen zu entscheiden. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
 
-Art. 12
-1
+<sup>5</sup> Verändern sich aufgrund von Einsprachen die Perimeterquoten, ist der Kostenverteiler neu aufzulegen. Bei einer minimalen Veränderung der Perimeterquote genügt eine entsprechende Mitteilung mit Rechtsmittelbelehrung an sämtliche Beteiligte.
 
-Die vorbereitende Kommission hat die Statuten zu entwerfen sowie die Erstellung
-der erforderlichen Pläne und Kostenvoranschläge zu veranlassen.
-2
+# V. Zweite Beteiligtenversammlung
 
-Die Schätzungskommission hat einen Kostenverteiler auszuarbeiten, in welchem
-die prozentualen Perimeterquoten der einzelnen beteiligten Grundstücke entsprechend ihrem Nutzen am Werk anzugeben sind. Dabei sind bei Weganlagen die Bestimmungen der kantonalen Strassengesetzgebung sinngemäss anzuwenden.
+###### Art. 15 Einberufung
 
-Vorbereitungsarbeiten
+<sup>1</sup> Nach Ablauf der Auflagefrist und der rechtskräftigen Erledigung von Einsprachen im Sinne von Art. 14 Abs. 3 und 4 dieses Gesetzes ist vom Bezirksrat innert drei Monaten die zweite Beteiligtenversammlung einzuberufen, welche über die definitive Gründung des gemeinschaftlichen Unternehmens zu entscheiden hat.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+###### Art. 16 Befugnisse
 
-913.000
+<sup>1</sup> Stimmt die Mehrheit der beteiligten Grundeigentümer, denen zugleich mehr als die Hälfte des beteiligten Bodens gehört, dem Unternehmen zu, so sind die übrigen Grundeigentümer zum Beitritt verpflichtet.
 
-4
+<sup>2</sup> Die abwesenden oder sich der Stimme enthaltenden Grundeigentümer gelten als zustimmend.
 
-Art. 13
-Inhalt der Statuten
+<sup>3</sup> In der schriftlichen Einladung ist auf den Abstimmungsmodus gemäss Abs. 2 dieses Artikels aufmerksam zu machen. Art. 8 und 9 dieses Gesetzes sind für die zweite Beteiligtenversammlung sinngemäss anzuwenden.
 
-1
+<sup>4</sup> Wird der Ausführungsbeschluss gefasst, hat die Versammlung über die Statuten abzustimmen und aufgrund derselben die entsprechenden Organe zu wählen, welche die weitere Durchführung des Unternehmens veranlassen. In die Organe können auch nichtbeteiligte Grundeigentümer gewählt werden.
 
-Die Statuten haben Bestimmungen über Zweck und Umfang der Flurgenossenschaft, Rechte und Pflichten der Beteiligten (wie Fahrrechte, Fahrbeschränkungen
-etc.), Kompetenzen der Organe, Leitung und Aufsicht der Ausführungsarbeiten, Besorgung und Unterhalt des Werkes sowie die Deckung der Anlage- und Unterhaltskosten zu enthalten. Die Standeskommission legt entsprechende Minimalbedingungen fest.
-2
+<sup>5</sup> In die Organe gewählte beteiligte Grundeigentümer sind verpflichtet, die entsprechende Funktion anzunehmen.
 
-Im öffentlichen Interesse kann die Standeskommission nach Anhörung der betreffenden Flurgenossenschaft andere als in den Statuten festgelegte Fahrrechte
-und/oder Fahrbeschränkungen erlassen. Diese Vorschrift ist auch auf bei Inkrafttreten dieses Gesetzes bestehende Statuten anwendbar.
-Art. 14
-Auflage der Akten
+###### Art. 17 Rechtsmittel
 
-1
+<sup>1</sup> Der Ausführungsbeschluss kann innert 30 Tagen mit Rekurs bei der Standeskommission angefochten werden, sofern die Notwendigkeit einer gemeinsamen Ausführung, die Zweckmässigkeit der Vorlage oder die Beteiligungspflicht bestritten werden.
 
-Statutenentwurf, Pläne, Beschrieb, Kostenvoranschlag und Kostenverteiler sind
-dem Bezirksrat einzureichen und von diesem während 30 Tagen zur Einsichtnahme
-der Beteiligten, Pläne zur Einsichtnahme der Öffentlichkeit, aufzulegen.
-2
+<sup>2</sup> Die Standeskommission kann im Rahmen des Rekursentscheides Änderungen verfügen.
 
-Zeit und Dauer der Auflage sind öffentlich bekannt zu geben. Den beteiligten
-Grundeigentümern ist die öffentliche Auflage schriftlich mitzuteilen.
-3
+###### Art. 18 Kostenverlegung bei Ablehnung
 
-Innert der Auflagefrist können die Pläne von jedem in seinen Interessen beeinträchtigten Grundeigentümer sowie von jeder im betreffenden Bezirk wohnhaften natürlichen Person beim Bezirksrat schriftlich mit Einsprache angefochten werden. Es gilt
-das gleiche Verfahren wie bei Abs. 4 dieses Artikels.
-4
+<sup>1</sup> Wird das Unternehmen abgelehnt, haben die Grundeigentümer die bisher entstandenen Kosten aufgrund der prozentualen Perimeterquoten zu übernehmen.
 
-Wünsche und Abänderungsvorschläge bezüglich Statutenentwurf, Pläne, Beschrieb, Kostenvoranschlag und Kostenverteiler sind innert der Auflagefrist beim
-Bezirksrat schriftlich mit Einsprache zuhanden der vorbereitenden Kommission anzubringen, welche die Begehren prüft und nach Möglichkeit auf gütlichem Wege
-erledigt. Kommt keine gütliche Einigung zustande, hat der Bezirksrat über die Einsprachen zu entscheiden. Gegen dessen Entscheid kann innert 30 Tagen Rekurs
-bei der Standeskommission erhoben werden.
-5
+# VI. Genehmigung und Anmerkung im Grundbuch
 
-Verändern sich aufgrund von Einsprachen die Perimeterquoten, ist der Kostenverteiler neu aufzulegen. Bei einer minimalen Veränderung der Perimeterquote genügt
-eine entsprechende Mitteilung mit Rechtsmittelbelehrung an sämtliche Beteiligte.
+###### Art. 19 Verleihung der juristischen Persönlichkeit
 
-V. Zweite Beteiligtenversammlung
+<sup>1</sup> Pläne, Beschrieb, Kostenvoranschlag, Statuten und die Protokolle der Beteiligtenversammlungen sind der Standeskommission einzureichen.
 
-Art. 15
-Einberufung
+<sup>2</sup> Die Standeskommission genehmigt die eingereichten Akten, wenn diese den gesetzlichen Vorschriften entsprechen, die Bedingungen für eine zweckmässige Ausführung erfüllt sind und die Kosten des Unternehmens mit seinem Nutzen im Einklang stehen.
 
-Nach Ablauf der Auflagefrist und der rechtskräftigen Erledigung von Einsprachen im
-Sinne von Art. 14 Abs. 3 und 4 dieses Gesetzes ist vom Bezirksrat innert drei Monaten die zweite Beteiligtenversammlung einzuberufen, welche über die definitive
-Gründung des gemeinschaftlichen Unternehmens zu entscheiden hat.
+<sup>3</sup> Mit der Genehmigung durch die Standeskommission wird der Flurgenossenschaft die juristische Persönlichkeit verliehen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-5
+###### Art. 20 Anmerkung der Mitgliedschaft im Grundbuch
 
-913.000
+<sup>1</sup> Der Einbezug eines Grundstückes in eine Flurgenossenschaft ist innerhalb von drei Monaten nach der Genehmigung durch die Standeskommission auf Anmeldung der Kommission und unter Beilage der Statuten, des Mitgliederverzeichnisses, der Pläne, der Beschriebe, des Kostenverteilers, der Protokolle der Beteiligtenversammlungen und des Genehmigungsbeschlusses der Standeskommission im Grundbuch anzumerken.
 
-Art. 16
-1
+###### Art. 21 Erteilung des Enteignungsrechtes
 
-Stimmt die Mehrheit der beteiligten Grundeigentümer, denen zugleich mehr als die
-Hälfte des beteiligten Bodens gehört, dem Unternehmen zu, so sind die übrigen
-Grundeigentümer zum Beitritt verpflichtet.
+<sup>1</sup> Im Umfang der von der Standeskommission genehmigten Pläne kommt der Flurgenossenschaft das Enteignungsrecht für die dafür benötigte Bodenfläche zu.
 
-Befugnisse
+# VII. Ausführungsarbeiten
 
-2
+###### Art. 22 Kosten
 
-Die abwesenden oder sich der Stimme enthaltenden Grundeigentümer gelten als
-zustimmend.
-3
+<sup>1</sup> Der Kanton und der Bezirk der gelegenen Sache unterstützen die genehmigten Werke durch Leistung von Beiträgen im Sinne der Verordnung über Strukturverbesserungen und soziale Begleitmassnahmen in der Landwirtschaft vom 25. Oktober 2004 (VSV) und vermitteln gemäss den geltenden Bestimmungen die vorgesehenen Bundesbeiträge.
 
-In der schriftlichen Einladung ist auf den Abstimmungsmodus gemäss Abs. 2 dieses Artikels aufmerksam zu machen. Art. 8 und 9 dieses Gesetzes sind für die zweite Beteiligtenversammlung sinngemäss anzuwenden.
-4
+<sup>2</sup> Der Rest der Kosten ist von den beteiligten Grundeigentümern zu tragen.
 
-Wird der Ausführungsbeschluss gefasst, hat die Versammlung über die Statuten
-abzustimmen und aufgrund derselben die entsprechenden Organe zu wählen, welche die weitere Durchführung des Unternehmens veranlassen. In die Organe können auch nichtbeteiligte Grundeigentümer gewählt werden.
-5
+###### Art. 23 Projektänderung
 
-In die Organe gewählte beteiligte Grundeigentümer sind verpflichtet, die entsprechende Funktion anzunehmen.
-Art. 17
-1
+<sup>1</sup> Bei Projektänderungen, welche von der Standeskommission zu genehmigen sind, ist Art. 21 Abs. 3 der Verordnung über Strukturverbesserungen und soziale Begleitmassnahmen in der Landwirtschaft vom 25. Oktober 2004 (VSV) sinngemäss anwendbar.
 
-Der Ausführungsbeschluss kann innert 30 Tagen mit Rekurs bei der Standeskommission angefochten werden, sofern die Notwendigkeit einer gemeinsamen Ausführung, die Zweckmässigkeit der Vorlage oder die Beteiligungspflicht bestritten werden.
+###### Art. 24 Definitive Kostenanteile
 
-Rechtsmittel
+<sup>1</sup> Nach Beendigung des Werkes setzt die Schätzungskommission die definitiven Kostenanteile aufgrund der prozentualen Perimeterquoten und der Bauabrechnung sowie unter Berücksichtigung allfälliger Auslösungsbeiträge für eingegangene Dienstbarkeiten, Grundlasten und Bodenentschädigungen sowie weiteren Beschwerden fest.
 
-2
+<sup>2</sup> Der definitive Kostenverteiler ist während 30 Tagen vom Bezirksrat zur Einsichtnahme für die Beteiligten aufzulegen, welche schriftlich zu benachrichtigen sind.
 
-Die Standeskommission kann im Rahmen des Rekursentscheides Änderungen
-verfügen.
-Art. 18
-Wird das Unternehmen abgelehnt, haben die Grundeigentümer die bisher entstandenen Kosten aufgrund der prozentualen Perimeterquoten zu übernehmen.
+<sup>3</sup> Innert der Auflagefrist kann der Kostenverteiler als solcher, nicht jedoch die prozentualen Perimeterquoten mit Rekurs bei der Standeskommission angefochten werden.
 
-Kostenverlegung
-bei Ablehnung
+###### Art. 25 Kostenverlegung bei Nichtausführung des Werkes
 
-VI. Genehmigung und Anmerkung im Grundbuch
+<sup>1</sup> Kommt ein Projekt nicht zur Ausführung, haben die Grundeigentümer die bisher entstandenen Kosten aufgrund der prozentualen Perimeterquoten zu übernehmen.
 
-Art. 19
-1
+# VIII. Bereinigung der Dienstbarkeiten und Grundlasten
 
-Pläne, Beschrieb, Kostenvoranschlag, Statuten und die Protokolle der Beteiligtenversammlungen sind der Standeskommission einzureichen.
-2
+###### Art. 26 Bereinigungsverfahren
 
-Die Standeskommission genehmigt die eingereichten Akten, wenn diese den gesetzlichen Vorschriften entsprechen, die Bedingungen für eine zweckmässige Ausführung erfüllt sind und die Kosten des Unternehmens mit seinem Nutzen im Einklang stehen.
-3
+<sup>1</sup> Die Bereinigung der Dienstbarkeiten und Grundlasten der in die Flurgenossenschaft einbezogenen Grundstücke, insbesondere die Verlegung und Neuregelung sowie die Löschung nicht mehr benötigter Fuss- und Fahrrechte obliegt innert zwölf Monaten seit Beendigung des Werkes auf Antrag der Kommission der Flurgenossenschaft dem Bezirksrat. Die entsprechende Bereinigung ist während 30 Tagen vom Bezirksrat zur Einsichtnahme für die Beteiligten aufzulegen. Zeit und Dauer der Auflage sind öffentlich bekannt zu geben, welche den beteiligten Grundeigentümern schriftlich mitzuteilen sind.
 
-Mit der Genehmigung durch die Standeskommission wird der Flurgenossenschaft
-die juristische Persönlichkeit verliehen.
+<sup>2</sup> Kommt der Bezirksrat oder die Kommission der Bereinigungspflicht im Sinne von Abs. 1 dieses Artikels nicht nach, sind diese vom Departement hiezu zu verpflichten, wobei dieses im Säumnisfall Massnahmen wie Rückerstattung von Leistungen im Sinne der Verordnung über die Strukturverbesserungen und soziale Begleitmassnahmen in der Landwirtschaft vom 25. Oktober 2004 (VSV) etc. unter Kostenfolge verfügen kann.
 
-Verleihung der
-juristischen Persönlichkeit
+<sup>3</sup> Innert der Auflagefrist kann die Bereinigung mit Einsprache beim Bezirksrat angefochten werden. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+###### Art. 27 Eintragung ins Grundbuch
 
-913.000
+<sup>1</sup> Die rechtskräftig bereinigten Dienstbarkeiten und Grundlasten sowie die entsprechenden Löschungen sind auf Anmeldung des Bezirksrates im Grundbuch einzutragen.
 
-6
+# IX. Bestimmungen betreffend Fälligkeit und Rückerstattung der Beiträge
 
-Art. 20
-Anmerkung der
-Mitgliedschaft im
-Grundbuch
+###### Art. 28 Gesetzliches Grundpfandrecht
 
-Der Einbezug eines Grundstückes in eine Flurgenossenschaft ist innerhalb von drei
-Monaten nach der Genehmigung durch die Standeskommission auf Anmeldung der
-Kommission und unter Beilage der Statuten, des Mitgliederverzeichnisses, der Pläne, der Beschriebe, des Kostenverteilers, der Protokolle der Beteiligtenversammlungen und des Genehmigungsbeschlusses der Standeskommission im Grundbuch
-anzumerken.
-Art. 21
+<sup>1</sup> Für die Beiträge der beteiligten Grundeigentümer besteht zugunsten der Flurgenossenschaft ein Anspruch auf ein gesetzliches Grundpfandrecht, welches allen anderen eingetragenen Belastungen im Range vorgeht. Der Eintrag der Anmerkung auf dem belasteten Grundstück hat innert sechs Monaten nach Fälligkeit des Betrags auf Anmeldung der Kommission im Grundbuch zu erfolgen.
 
-Erteilung des
-Enteignungsrechtes
+###### Art. 29 Gleichstellung mit gerichtlichen Urteilen
 
-Im Umfang der von der Standeskommission genehmigten Pläne kommt der Flurgenossenschaft das Enteignungsrecht für die dafür benötigte Bodenfläche zu.
-VII. Ausführungsarbeiten
+<sup>1</sup> Die rechtskräftigen Beschlüsse oder Entscheide über die Beiträge der beteiligten Grundeigentümer an die Kosten werden einem vollstreckbaren gerichtlichen Urteil gemäss Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 (SchKG) gleichgestellt.
 
-Art. 22
-1
+###### Art. 30 Zweckentfremdung
 
-Kosten Der Kanton und der Bezirk der gelegenen Sache unterstützen die genehmigten Werke durch Leistung von Beiträgen im Sinne der Verordnung über Strukturverbesserungen und soziale Begleitmassnahmen in der Landwirtschaft vom 25.
-Oktober 2004 (VSV) und vermitteln gemäss den geltenden Bestimmungen die vorgesehenen Bundesbeiträge.
-2
+<sup>1</sup> Bei Zweckentfremdung des von der Flurgenossenschaft erstellten Werkes haben die zweckentfremdeten Grundstücke bzw. deren Eigentümer der Flurgenossenschaft die öffentlichen Beiträge anteilsmässig zurückzuzahlen.
 
-Der Rest der Kosten ist von den beteiligten Grundeigentümern zu tragen.
+# X. Unterhalt
 
-Art. 23
-Projektänderung
+###### Art. 31 Unterhalt
 
-Bei Projektänderungen, welche von der Standeskommission zu genehmigen sind,
-ist Art. 21 Abs. 3 der Verordnung über Strukturverbesserungen und soziale Begleitmassnahmen in der Landwirtschaft vom 25. Oktober 2004 (VSV) sinngemäss anwendbar.
+<sup>1</sup> Die Unterhaltskosten sind nach Abzug allfälliger Beiträge der öffentlichen Hand von den beteiligten Grundeigentümern zu tragen.
 
-Definitive Kostenanteile
+<sup>2</sup> Der Grosse Rat erlässt Vorschriften über den Unterhalt und dessen Beaufsichtigung.
 
-1
+###### Art. 32 Unterhaltsperimeter / Verursachergerechte Beiträge
 
-Art. 24
-Nach Beendigung des Werkes setzt die Schätzungskommission die definitiven Kostenanteile aufgrund der prozentualen Perimeterquoten und der Bauabrechnung sowie unter Berücksichtigung allfälliger Auslösungsbeiträge für eingegangene Dienstbarkeiten, Grundlasten und Bodenentschädigungen sowie weiteren Beschwerden
-fest.
-2
+<sup>1</sup> Die Schätzungskommission legt nach Beendigung des Werkes aufgrund des Interesses der beteiligten Grundeigentümer und/oder des Verursacherprinzips einen Unterhaltsperimeter fest, welcher den betroffenen Genossenschaftern zur Abstimmung zu unterbreiten ist.
 
-Der definitive Kostenverteiler ist während 30 Tagen vom Bezirksrat zur Einsichtnahme für die Beteiligten aufzulegen, welche schriftlich zu benachrichtigen sind.
-3
+<sup>2</sup> Anstelle oder in Ergänzung zum Unterhaltsperimeter kann die Flurgenossenschaftsversammlung verursachergerechte Beiträge festlegen.
 
-Innert der Auflagefrist kann der Kostenverteiler als solcher, nicht jedoch die prozentualen Perimeterquoten mit Rekurs bei der Standeskommission angefochten werden.
+<sup>3</sup> Der Unterhaltsperimeter und die verursachergerechten Beiträge sind nach dessen Annahme durch die Genossenschafter während 30 Tagen vom Bezirksrat zur Einsichtnahme für die Beteiligten aufzulegen, welche schriftlich zu benachrichtigen sind. Innert der Auflagefrist können der Unterhaltsperimeter bzw. die verursachergerechten Beiträge mit Einsprache beim Bezirksrat angefochten werden. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-7
+<sup>4</sup> Wird die prozentuale Verteilung des Bauperimeters als Unterhaltsperimeter übernommen, entfällt das Verfahren nach Abs. 2 dieses Artikels.
 
-913.000
+###### Art. 33 Änderung des Unterhaltsperimeters / der verursachergerechten Beiträge
 
-Art. 25
-Kommt ein Projekt nicht zur Ausführung, haben die Grundeigentümer die bisher
-entstandenen Kosten aufgrund der prozentualen Perimeterquoten zu übernehmen.
+<sup>1</sup> Bei einer wesentlichen Veränderung der Verhältnisse sind der Unterhaltsperimeter und die verursachergerechten Beiträge auf Beschluss der Kommission der Flurgenossenschaft anzupassen. Für das diesbezügliche Verfahren gilt Art. 32 Abs. 3 und 4 dieses Gesetzes.
 
-Kostenverlegung
-bei Nichtausführung des Werkes
+<sup>2</sup> Den beteiligten Grundeigentümern steht das Recht zu, zu Handen der Flurgenossenschaftsversammlung eine Änderung des Unterhaltsperimeters oder der verursachergerechten Beiträge zu beantragen. Lehnt diese die Änderung ab, steht dem Antragsteller innert 30 Tagen das Einspracherecht an den Bezirksrat zu. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
 
-VIII. Bereinigung der Dienstbarkeiten und Grundlasten
+# XI. Mutationen
 
-Art. 26
-1
+###### Art. 34 Erweiterung des Genossenschaftskreises
 
-Die Bereinigung der Dienstbarkeiten und Grundlasten der in die Flurgenossenschaft einbezogenen Grundstücke, insbesondere die Verlegung und Neuregelung
-sowie die Löschung nicht mehr benötigter Fuss- und Fahrrechte obliegt innert zwölf
-Monaten seit Beendigung des Werkes auf Antrag der Kommission der Flurgenossenschaft dem Bezirksrat. Die entsprechende Bereinigung ist während 30 Tagen
-vom Bezirksrat zur Einsichtnahme für die Beteiligten aufzulegen. Zeit und Dauer der
-Auflage sind öffentlich bekannt zu geben, welche den beteiligten Grundeigentümern
-schriftlich mitzuteilen sind.
+<sup>1</sup> Der nachträgliche Einbezug von Grundstücken in eine Flurgenossenschaft setzt deren Interesse am Werk der Flurgenossenschaft voraus. Er bedarf der Zustimmung der betreffenden Grundeigentümer und eines entsprechenden Beschlusses der Flurgenossenschaft. Wird die Zustimmung verweigert, entscheidet der Bezirksrat. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
 
-Bereinigungsverfahren
+<sup>2</sup> Die Eigentümer von nachträglich einbezogenen Grundstücken haben der Flurgenossenschaft eine von der Schätzungskommission entsprechend dem Interesse der Grundstücke festgesetzte Einkaufssumme zu entrichten. Dabei ist bei Weganlagen die kantonale Strassengesetzgebung sinngemäss anzuwenden. Kann über die Höhe der Einkaufssumme keine gütliche Einigung erzielt werden, entscheidet der Bezirksrat. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
 
-2
+###### Art. 35 Austritt aus der Genossenschaft
 
-Kommt der Bezirksrat oder die Kommission der Bereinigungspflicht im Sinne von
-Abs. 1 dieses Artikels nicht nach, sind diese vom Departement hiezu zu verpflichten, wobei dieses im Säumnisfall Massnahmen wie Rückerstattung von Leistungen
-im Sinne der Verordnung über die Strukturverbesserungen und soziale Begleitmassnahmen in der Landwirtschaft vom 25. Oktober 2004 (VSV) etc. unter Kostenfolge verfügen kann.
-3
+<sup>1</sup> Die Entlassung eines Grundstückes aus der Flurgenossenschaft darf nur bei Vorliegen eines wichtigen Grundes erfolgen. Sie bedarf der Zustimmung der betreffenden Grundeigentümer und eines entsprechenden Beschlusses der Flurgenossenschaft. Wird die Zustimmung verweigert, entscheidet der Bezirksrat. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
 
-Innert der Auflagefrist kann die Bereinigung mit Einsprache beim Bezirksrat angefochten werden. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der
-Standeskommission erhoben werden.
-Art. 27
-Die rechtskräftig bereinigten Dienstbarkeiten und Grundlasten sowie die entsprechenden Löschungen sind auf Anmeldung des Bezirksrates im Grundbuch einzutragen.
+<sup>2</sup> Als wichtiger Grund im Sinne von Abs. 1 dieses Artikels gilt eine Benützungs- bzw. Bewirtschaftungsänderung eines Grundstückes, welche das Interesse am Werk überflüssig machen oder dessen Erschliessung durch ein anderes Werk. Der ausgetretene Grundeigentümer hat zudem keinen Anspruch auf eine Rückzahlung seines ursprünglich geleisteten Perimeterbeitrages oder sonst auf eine Entschädigung.
 
-Eintragung ins
-Grundbuch
+###### Art. 36 Auflösung der Flurgenossenschaft
 
-IX. Bestimmungen betreffend Fälligkeit und Rückerstattung der Beiträge
+<sup>1</sup> Die Auflösung der Flurgenossenschaft bedarf einer Zweidrittelmehrheit der Genossenschafter und der Zustimmung des Bezirksrates und der Standeskommission. Sie darf nur erfolgen, wenn ihr Zweck dahingefallen ist und sämtliche Schulden getilgt sind. Das bei der Auflösung noch vorhandene Genossenschaftsvermögen ist entsprechend des aktuellen Unterhaltsperimeters unter die Genossenschafter zu verteilen.
 
-Art. 28
-Für die Beiträge der beteiligten Grundeigentümer besteht zugunsten der Flurgenossenschaft ein Anspruch auf ein gesetzliches Grundpfandrecht, welches allen anderen eingetragenen Belastungen im Range vorgeht. Der Eintrag der Anmerkung auf
-dem belasteten Grundstück hat innert sechs Monaten nach Fälligkeit des Betrags
-auf Anmeldung der Kommission im Grundbuch zu erfolgen.
+###### Art. 37 Zusammenschluss mehrerer Genossenschaften
 
-Gesetzliches
-Grundpfandrecht
+<sup>1</sup> Der Zusammenschluss mehrerer Flurgenossenschaften darf nur bei einem sachlichen Interesse und mit Zustimmung der Genossenschafter erfolgen. Dabei ist der Zusammenschluss nur zwischen jenen bisherigen Genossenschaften möglich, deren Mitglieder einem Zusammenschluss mit einer Zweidrittelmehrheit zugestimmt haben.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+<sup>2</sup> Bei der Gründung der neuen Flurgenossenschaft sind die einschlägigen Verfahrensvorschriften dieses Gesetzes sinngemäss anwendbar. Kommt die Gründung der neuen Flurgenossenschaft nicht zustande, behalten die bisherigen Flurgenossenschaften ihre Rechtspersönlichkeit.
 
-913.000
+###### Art. 38 Grundbuchamtliche Behandlung von Mutationen
 
-8
+<sup>1</sup> Der nachträgliche Einbezug eines Grundstückes in die Flurgenossenschaft ist auf Anmeldung der Kommission im Grundbuch anzumerken.
 
-Art. 29
-Gleichstellung
-mit gerichtlichen
-Urteilen
+<sup>2</sup> Die Anmerkung der Mitgliedschaft in einer Flurgenossenschaft ist bei der Entlassung eines Grundstückes auf Anmeldung der Kommission im Grundbuch zu löschen.
 
-Die rechtskräftigen Beschlüsse oder Entscheide über die Beiträge der beteiligten
-Grundeigentümer an die Kosten werden einem vollstreckbaren gerichtlichen Urteil
-gemäss Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs
-vom 11. April 1889 (SchKG) gleichgestellt.
-Art. 30
+<sup>3</sup> Vor der Auflösung einer Flurgenossenschaft sind, sofern keine öffentlichen Fuss- und Fahrwege für die Grundstücke zur Verfügung stehen und im Grundbuch keine öffentlichen Fuss- und Fahrwegrechte angemerkt sind, privatrechtliche Fuss- und Fahrwegrechte mittels Grunddienstbarkeitsverträgen zu vereinbaren und im Grundbuch einzutragen.
 
-Zweckentfremdung
+<sup>4</sup> Die Löschung der Anmerkung der Mitgliedschaft in einer Flurgenossenschaft kann erst erfolgen, wenn alle an der Flurgenossenschaft beteiligten Grundeigentümer über ein rechtlich zugesichertes Fuss- und Fahrwegrecht verfügen. Die Anmeldung der Löschung erfolgt durch die Kommission.
 
-Bei Zweckentfremdung des von der Flurgenossenschaft erstellten Werkes haben
-die zweckentfremdeten Grundstücke bzw. deren Eigentümer der Flurgenossenschaft die öffentlichen Beiträge anteilsmässig zurückzuzahlen.
-X. Unterhalt
+# XII. Güterzusammenlegungen
 
-Art. 31
-Unterhalt
+###### Art. 39 Realersatz
 
-1
+<sup>1</sup> Bei Güterzusammenlegungen im Sinne von Art. 703 Abs. 1 und 2 ZGB soll jedem daran beteiligten Eigentümer die abzutretende Fläche mit einer solchen in möglichst gleicher Lage und von annähernd gleicher Qualität sowie Ertragsfähigkeit ersetzt werden.
 
-Die Unterhaltskosten sind nach Abzug allfälliger Beiträge der öffentlichen Hand von
-den beteiligten Grundeigentümern zu tragen.
-2
+###### Art. 40 Ersatz in Geld
 
-Der Grosse Rat erlässt Vorschriften über den Unterhalt und dessen Beaufsichtigung.
-Art. 32
-Unterhaltsperimeter / Verursachergerechte
-Beiträge
+<sup>1</sup> Eine Entschädigung in Geld darf mit Ausnahme von freien Vereinbarungen erfolgen, wenn
 
-1
+- a) geringe Wertunterschiede auszugleichen sind;
+- b) geringe Flächen abzutrennen sind und es an geeignetem Realersatz fehlt.
 
-Die Schätzungskommission legt nach Beendigung des Werkes aufgrund des Interesses der beteiligten Grundeigentümer und/oder des Verursacherprinzips einen
-Unterhaltsperimeter fest, welcher den betroffenen Genossenschaftern zur Abstimmung zu unterbreiten ist.
-2
+<sup>2</sup> In Fällen von Abs. 1 lit. b dieses Artikels ist der volle Schadenersatz zu leisten.
 
-Anstelle oder in Ergänzung zum Unterhaltsperimeter kann die Flurgenossenschaftsversammlung verursachergerechte Beiträge festlegen.
-3
+###### Art. 41 Verfahren der Neuzuteilung
 
-Der Unterhaltsperimeter und die verursachergerechten Beiträge sind nach dessen
-Annahme durch die Genossenschafter während 30 Tagen vom Bezirksrat zur Einsichtnahme für die Beteiligten aufzulegen, welche schriftlich zu benachrichtigen
-sind. Innert der Auflagefrist können der Unterhaltsperimeter bzw. die verursachergerechten Beiträge mit Einsprache beim Bezirksrat angefochten werden. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben
-werden.
-4
+<sup>1</sup> Für die Auflage und die Anfechtung des Güterzusammenlegungsprojekts bzw. des Neuzuteilungsplanes gelten die Vorschriften dieses Gesetzes sinngemäss.
 
-Wird die prozentuale Verteilung des Bauperimeters als Unterhaltsperimeter übernommen, entfällt das Verfahren nach Abs. 2 dieses Artikels.
+###### Art. 42 Eintragung ins Grundbuch
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-9
+<sup>1</sup> Nach Rechtskraft des Neuzuteilungsplanes treten die damit verbundenen Rechtsänderungen von Gesetzes wegen ein und sind im Grundbuch nachzutragen. Die diesbezügliche Anmeldung ist vom Bezirksrat vorzunehmen.
 
-913.000
+<sup>2</sup> Für Eintragungen im Sinne von Abs. 1 dieses Artikels dürfen keine Gebühren erhoben werden.
 
-Art. 33
-1
+# XIII. Erledigung von Streitigkeiten und Haftung
 
-Bei einer wesentlichen Veränderung der Verhältnisse sind der Unterhaltsperimeter
-und die verursachergerechten Beiträge auf Beschluss der Kommission der Flurgenossenschaft anzupassen. Für das diesbezügliche Verfahren gilt Art. 32 Abs. 3 und
-3 dieses Gesetzes.
-2
+###### Art. 43 Erledigung von Streitigkeiten
 
-Den beteiligten Grundeigentümern steht das Recht zu, zu Handen der Flurgenossenschaftsversammlung eine Änderung des Unterhaltsperimeters oder der verursachergerechten Beiträge zu beantragen. Lehnt diese die Änderung ab, steht dem
-Antragsteller innert 30 Tagen das Einspracherecht an den Bezirksrat zu. Gegen
-dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
+<sup>1</sup> Streitigkeiten der Genossenschafter unter sich oder mit der Genossenschaft, ausgenommen solche über die Entschädigung für das von den Beteiligten an das Unternehmen abzutretende oder beanspruchte Land, entscheidet, falls eine gütliche Einigung nicht herbeigeführt werden kann, der Bezirksrat. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden. Für Enteignungen gilt das Verfahren gemäss Gesetz über die Enteignung vom 30. April 1961.
 
-Änderung des
-Unterhaltsperimeters / der verursachergerechten Beiträge
+<sup>2</sup> Streitigkeiten zwischen der Genossenschaft und Drittpersonen werden auf dem ordentlichen Rechtsweg entschieden.
 
-XI. Mutationen
+###### Art. 44 Haftung
 
-Art. 34
-1
+<sup>1</sup> Für die Verbindlichkeiten der Flurgenossenschaft haftet vorab das Genossenschaftsvermögen.
 
-Der nachträgliche Einbezug von Grundstücken in eine Flurgenossenschaft setzt
-deren Interesse am Werk der Flurgenossenschaft voraus. Er bedarf der Zustimmung der betreffenden Grundeigentümer und eines entsprechenden Beschlusses
-der Flurgenossenschaft. Wird die Zustimmung verweigert, entscheidet der Bezirksrat. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
+# XIV. Schluss- und Übergangsbestimmungen
 
-Erweiterung des
-Genossenschaftskreises
+###### Art. 45 Übergangsbestimmungen
 
-2
+<sup>1</sup> Gründungsverfahren, die bei Inkrafttreten dieses Gesetzes noch nicht abgeschlossen sind, werden während längstens drei Jahren nach den Bestimmungen der alten Gesetzgebung zu Ende geführt.
 
-Die Eigentümer von nachträglich einbezogenen Grundstücken haben der Flurgenossenschaft eine von der Schätzungskommission entsprechend dem Interesse der
-Grundstücke festgesetzte Einkaufssumme zu entrichten. Dabei ist bei Weganlagen
-die kantonale Strassengesetzgebung sinngemäss anzuwenden. Kann über die Höhe der Einkaufssumme keine gütliche Einigung erzielt werden, entscheidet der Bezirksrat. Gegen dessen Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
-Art. 35
-1
+<sup>2</sup> Bestehende Flurgenossenschaften, welche die Dienstbarkeiten und Grundlasten im Sinne von Art. 26 und 27 dieses Gesetzes noch nicht bereinigt haben, sind dazu innert drei Jahren seit Inkrafttreten dieses Gesetzes verpflichtet.
 
-Die Entlassung eines Grundstückes aus der Flurgenossenschaft darf nur bei Vorliegen eines wichtigen Grundes erfolgen. Sie bedarf der Zustimmung der betreffenden Grundeigentümer und eines entsprechenden Beschlusses der Flurgenossenschaft. Wird die Zustimmung verweigert, entscheidet der Bezirksrat. Gegen dessen
-Entscheid kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden.
-2
+###### Art. 46 \* …
 
-Als wichtiger Grund im Sinne von Abs. 1 dieses Artikels gilt eine Benützungs- bzw.
-Bewirtschaftungsänderung eines Grundstückes, welche das Interesse am Werk
-überflüssig machen oder dessen Erschliessung durch ein anderes Werk. Der ausgetretene Grundeigentümer hat zudem keinen Anspruch auf eine Rückzahlung seines ursprünglich geleisteten Perimeterbeitrages oder sonst auf eine Entschädigung.
+###### Art. 47 \* Inkrafttreten
 
-Austritt aus der
-Genossenschaft
+<sup>1</sup> Das Gesetz tritt nach Annahme durch die Landsgemeinde, Art. 28 unter dem Vorbehalt der Genehmigung durch den Bund[^2], in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+cGS -
 
-913.000
+# Änderungstabelle – Nach Beschluss
 
-10
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 29.04.2007 | 29.04.2007 | Erlass | Erstfassung | - |
+| 01.05.2007 | 01.05.2007 | Art. 46 | aufgehoben | - |
+| 01.05.2007 | 01.05.2007 | Art. 47 | geändert | - |
 
-Art. 36
-Auflösung der
-Flurgenossenschaft
+# Änderungstabelle – Nach Artikel
 
-Die Auflösung der Flurgenossenschaft bedarf einer Zweidrittelmehrheit der Genossenschafter und der Zustimmung des Bezirksrates und der Standeskommission. Sie
-darf nur erfolgen, wenn ihr Zweck dahingefallen ist und sämtliche Schulden getilgt
-sind. Das bei der Auflösung noch vorhandene Genossenschaftsvermögen ist entsprechend des aktuellen Unterhaltsperimeters unter die Genossenschafter zu verteilen.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 29.04.2007 | 29.04.2007 | Erstfassung | - |
+| Art. 46 | 01.05.2007 | 01.05.2007 | aufgehoben | - |
+| Art. 47 | 01.05.2007 | 01.05.2007 | geändert | - |
 
-Zusammenschluss mehrerer
-Genossenschaften
-
-1
-
-Art. 37
-Der Zusammenschluss mehrerer Flurgenossenschaften darf nur bei einem sachlichen Interesse und mit Zustimmung der Genossenschafter erfolgen. Dabei ist der
-Zusammenschluss nur zwischen jenen bisherigen Genossenschaften möglich, deren Mitglieder einem Zusammenschluss mit einer Zweidrittelmehrheit zugestimmt
-haben.
-2
-
-Bei der Gründung der neuen Flurgenossenschaft sind die einschlägigen Verfahrensvorschriften dieses Gesetzes sinngemäss anwendbar. Kommt die Gründung
-der neuen Flurgenossenschaft nicht zustande, behalten die bisherigen Flurgenossenschaften ihre Rechtspersönlichkeit.
-Art. 38
-Grundbuchamtliche Behandlung
-von Mutationen
-
-1
-
-Der nachträgliche Einbezug eines Grundstückes in die Flurgenossenschaft ist auf
-Anmeldung der Kommission im Grundbuch anzumerken.
-2
-
-Die Anmerkung der Mitgliedschaft in einer Flurgenossenschaft ist bei der Entlassung eines Grundstückes auf Anmeldung der Kommission im Grundbuch zu löschen.
-3
-
-Vor der Auflösung einer Flurgenossenschaft sind, sofern keine öffentlichen Fussund Fahrwege für die Grundstücke zur Verfügung stehen und im Grundbuch keine
-öffentlichen Fuss- und Fahrwegrechte angemerkt sind, privatrechtliche Fuss- und
-Fahrwegrechte mittels Grunddienstbarkeitsverträgen zu vereinbaren und im Grundbuch einzutragen.
-4
-
-Die Löschung der Anmerkung der Mitgliedschaft in einer Flurgenossenschaft kann
-erst erfolgen, wenn alle an der Flurgenossenschaft beteiligten Grundeigentümer
-über ein rechtlich zugesichertes Fuss- und Fahrwegrecht verfügen. Die Anmeldung
-der Löschung erfolgt durch die Kommission.
-XII. Güterzusammenlegungen
-
-Art. 39
-Realersatz
-
-Bei Güterzusammenlegungen im Sinne von Art. 703 Abs. 1 und 2 ZGB soll jedem
-daran beteiligten Eigentümer die abzutretende Fläche mit einer solchen in möglichst
-gleicher Lage und von annähernd gleicher Qualität sowie Ertragsfähigkeit ersetzt
-werden.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-11
-
-913.000
-
-Art. 40
-1
-
-Eine Entschädigung in Geld darf mit Ausnahme von freien Vereinbarungen erfolgen, wenn
-a)
-
-geringe Wertunterschiede auszugleichen sind;
-
-b)
-
-geringe Flächen abzutrennen sind und es an geeignetem Realersatz fehlt.
-
-Ersatz in Geld
-
-2
-
-In Fällen von Abs. 1 lit. b dieses Artikels ist der volle Schadenersatz zu leisten.
-Art. 41
-
-Für die Auflage und die Anfechtung des Güterzusammenlegungsprojekts bzw. des
-Neuzuteilungsplanes gelten die Vorschriften dieses Gesetzes sinngemäss.
-
-Verfahren der
-Neuzuteilung
-
-Art. 42
-1
-
-Nach Rechtskraft des Neuzuteilungsplanes treten die damit verbundenen Rechtsänderungen von Gesetzes wegen ein und sind im Grundbuch nachzutragen. Die
-diesbezügliche Anmeldung ist vom Bezirksrat vorzunehmen.
-
-Eintragung ins
-Grundbuch
-
-2
-
-Für Eintragungen im Sinne von Abs. 1 dieses Artikels dürfen keine Gebühren erhoben werden.
-
-XIII. Erledigung von Streitigkeiten und Haftung
-
-Art. 43
-1
-
-Streitigkeiten der Genossenschafter unter sich oder mit der Genossenschaft, ausgenommen solche über die Entschädigung für das von den Beteiligten an das Unternehmen abzutretende oder beanspruchte Land, entscheidet, falls eine gütliche
-Einigung nicht herbeigeführt werden kann, der Bezirksrat. Gegen dessen Entscheid
-kann innert 30 Tagen Rekurs bei der Standeskommission erhoben werden. Für
-Enteignungen gilt das Verfahren gemäss Gesetz über die Enteignung vom 30. April
-1961.
-
-Erledigung von
-Streitigkeiten
-
-2
-
-Streitigkeiten zwischen der Genossenschaft und Drittpersonen werden auf dem
-ordentlichen Rechtsweg entschieden.
-Art. 44
-Für die Verbindlichkeiten der Flurgenossenschaft haftet vorab das Genossenschaftsvermögen.
-
-Haftung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
-913.000
-
-12
-
-XIV. Schluss- und Übergangsbestimmungen
-
-Art. 45
-Übergangsbestimmungen
-
-1
-
-Gründungsverfahren, die bei Inkrafttreten dieses Gesetzes noch nicht abgeschlossen sind, werden während längstens drei Jahren nach den Bestimmungen der alten
-Gesetzgebung zu Ende geführt.
-2
-
-Bestehende Flurgenossenschaften, welche die Dienstbarkeiten und Grundlasten im
-Sinne von Art. 26 und 27 dieses Gesetzes noch nicht bereinigt haben, sind dazu
-innert drei Jahren seit Inkrafttreten dieses Gesetzes verpflichtet.
-Art. 46
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden Erlasse, insbesondere das Gesetz über die Flurgenossenschaften vom 29. April
-1962 aufgehoben.
-Art. 47
-
-Inkrafttreten
-
-1
-
-Das Gesetz tritt nach Annahme durch die Landsgemeinde, Art. 28 unter dem Vorbehalt der Genehmigung durch den Bund, in Kraft.
-2
-
-Die Standeskommission hebt die Art. 46 und 47 Abs. 2 dieses Gesetzes nach deren Vollzug auf.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Eidg. Justiz- und Polizeidepartement genehmigt am 24. Mai 2007.
