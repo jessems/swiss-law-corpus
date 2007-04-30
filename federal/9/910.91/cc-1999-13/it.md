@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordinanza del 7 dicembre 1998 sulla terminologia agricola e sul riconoscimento delle forme di azienda (Ordinanza sulla terminologia agricola, OTerm)"
 short: "OTerm"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle forme di azienda
 910.91
 
 (Ordinanza sulla terminologia agricola, OTerm)
-del 7 dicembre 1998 (Stato 5 dicembre 2006)
+del 7 dicembre 1998 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -667,17 +667,18 @@ per le superfici di cui al capoverso 1 lettere e nonché f, è stato concluso un
 contratto scritto di affitto conformemente alle disposizioni determinanti della
 LAAgr26, e se la particella gestita ha una superficie di almeno 25 are.27
 
-Art. 17
+Art. 1728
 
 Superfici all’estero
 
-1 Le superfici ubicate all’estero sono considerate superficie agricola utile di un’a-
+1 Le
 
-zienda se:
+superfici ubicate all’estero sono considerate superficie agricola utile di
+un’azienda se:
 a.
 
-si trovano nella zona economica estera di cui all’articolo 28 della federale
-del 1° ottobre 192528 sulle dogane;
+si trovano nella zona di confine estera di cui all’articolo 43 della legge del 18
+marzo 200529 sulle dogane;
 
 b.
 
@@ -686,15 +687,16 @@ superficie sono soddisfatti;
 
 c.
 
-il centro dell’azienda si trova nella zona economica limitrofa svizzera.
+il centro dell’azienda si trova nella zona di confine svizzera.
 
 2 Per superfici coltivate per tradizione famigliare si intendono le superfici coltivate
 
 ininterrottamente almeno dal 1° maggio 1984 da un produttore residente nella zona
-economica limitrofa svizzera.
+di confine svizzera.
 3 In caso di cessione di una superficie coltivata per tradizione famigliare, essa può
 
-essere sostituita da una superficie di misura equivalente, finora non coltivata per tradizione famigliare, a condizione che la superficie non sia ceduta a un altro produttore che gestisce un’azienda nella zona economica limitrofa svizzera.
+essere sostituita da una superficie di misura equivalente, finora non coltivata per
+tradizione famigliare, a condizione che la superficie non sia ceduta a un altro produttore che gestisce un’azienda nella zona di confine svizzera.
 4 I Cantoni tengono un registro delle superfici all’estero coltivate per tradizione
 
 famigliare.
@@ -719,7 +721,7 @@ Superficie permanentemente inerbita
 1 Per superficie permanentemente inerbita s’intende la superficie coperta di grami-
 
 nacee ed erbacee situata al di fuori delle superfici d’estivazione (art. 24). Essa esiste
-da oltre sei anni come prato permanente o pascolo permanente.29
+da oltre sei anni come prato permanente o pascolo permanente.30
 26
 27
 28
@@ -728,9 +730,9 @@ da oltre sei anni come prato permanente o pascolo permanente.29
 RS 221.213.2
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
 (RU 2006 2493).
+Nuovo testo giusta il n. 50 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 RS 631.0
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2493).
 
 9
 
@@ -748,11 +750,11 @@ invece computabili le superfici di pascolo dei pascoli boschivi situati al di fu
 superficie d’estivazione.
 4 Per pascoli boschivi si intendono i pascoli alberati di cui all’articolo 2 dell’ordi-
 
-nanza del 30 novembre 199230 sulle foreste.
+nanza del 30 novembre 199231 sulle foreste.
 5 I prati da sfalcio nelle regioni d’estivazione fanno parte della superficie perma-
 
 nentemente inerbita se:
-a.31 sono falciati annualmente e lo sfruttamento si fonda su una tradizione ininterrotta e pluriennale; e
+a.32 sono falciati annualmente e lo sfruttamento si fonda su una tradizione ininterrotta e pluriennale; e
 b.
 
 il foraggio grezzo raccolto viene utilizzato per il foraggiamento invernale
@@ -795,14 +797,23 @@ Superficie con colture perenni
 
 1 Per colture perenni si intendono:
 
+a.
+
 30
 31
+32
 
 10
 
-a.
-
 vigneti;
+
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2493).
+RS 921.01
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+
+Terminologia agricola
 
 b.
 
@@ -811,11 +822,6 @@ frutteti;
 c.
 
 colture pluriennali di bacche;
-RS 921.01
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4873).
-
-Terminologia agricola
 
 d.
 
@@ -907,19 +913,15 @@ c.
 i prati da sfalcio il cui raccolto serve al foraggiamento degli animali durante
 l’estivazione.
 
-2 Le superfici nella regione d’estivazione di cui all’articolo 1 capoverso 2 dell’or-
-
-dinanza del 7 dicembre 199832 sulle zone agricole sono considerate superfici d’estivazione anche se vengono sfruttate per altri scopi.
-32
-
-RS 912.1
-
 11
 
 910.91
 
 Agricoltura
 
+2 Le superfici nella regione d’estivazione di cui all’articolo 1 capoverso 2 dell’or-
+
+dinanza del 7 dicembre 199833 sulle zone agricole sono considerate superfici d’estivazione anche se vengono sfruttate per altri scopi.
 Art. 25
 
 Pascoli comunitari
@@ -950,6 +952,11 @@ Art. 28
 Latte commercializzato
 
 Per latte commercializzato (latte commerciale) s’intende il latte che:
+
+33
+
+12
+
 a.
 
 lascia l’azienda o l’azienda d’estivazione per il consumo immediato, la trasformazione o l’uso a scopo foraggero;
@@ -959,23 +966,18 @@ b.
 nell’azienda o nell’azienda d’estivazione viene trasformato in prodotti che
 non sono destinati al consumo proprio del produttore.
 
-Art. 2933
-
-33
-
-12
-
-Abrogato dall’art. 14 dell’O del 8 nov. 2006 sulle designazioni «montagna» e «alpe», con
-effetto dal 1° gen. 2007 (RS 910.19).
+RS 912.1
 
 Terminologia agricola
 
 910.91
 
+Art. 2934
+
 Capitolo 3:
 Riconoscimento delle forme di azienda e di comunità aziendali,
-verifica delle superfici34
-Art. 29a35
+verifica delle superfici35
+Art. 29a36
 
 Riconoscimento di forme di azienda (art. 6–9), comunità aziendali
 (art. 10) e comunità aziendali settoriali (art. 12)
@@ -983,21 +985,30 @@ Riconoscimento di forme di azienda (art. 6–9), comunità aziendali
 1 Le aziende, le aziende pastorizie, le aziende con pascoli comunitari, le aziende
 d’estivazione, le comunità aziendali e le comunità aziendali settoriali devono essere
 riconosciute dal competente servizio cantonale.
-2 Su un’azienda agricola ai sensi della legge federale del 4 ottobre 199136 sul diritto
+2 Su un’azienda agricola ai sensi della legge federale del 4 ottobre 199137 sul diritto
 
 fondiario rurale (LDFR) può essere riconosciuta una sola azienda.
 3 La locazione o l’affitto di un locale di stabulazione ai sensi dell’articolo 6 capover-
 
-so 2bis necessita del consenso del servizio competente secondo l’articolo 32.37
-Art. 29b38
+so 2bis necessita del consenso del servizio competente secondo l’articolo 32.38
+Art. 29b39
 
 Riconoscimento di divisioni di aziende
 
 Le aziende che derivano dalla divisione di un’azienda esistente possono essere riconosciute qualora:
+
+34
+35
+36
+37
+38
+39
+40
+
 a.
 
 l’azienda divisa:
-1. comprendeva più aziende ai sensi della LDFR39 e la divisione è stata
+1. comprendeva più aziende ai sensi della LDFR40 e la divisione è stata
 effettuata in funzione di queste aziende, o
 2. comprendeva un’azienda che viene divisa definitivamente in più aziende con l’approvazione del servizio competente; e
 
@@ -1009,23 +1020,8 @@ comuni di terre, edifici o installazioni dell’azienda divisa, e
 2. ogni gestore è proprietario unico della sua sostanza di affittuario e
 gestisce l’azienda come gestore indipendente.
 
-Art. 30
-
-Procedura di riconoscimento40
-
-1 Le domande di riconoscimento vanno inoltrate al Cantone competente corredate
-
-dei necessari documenti. Il Cantone verifica se le condizioni di cui agli articoli 6–12
-sono adempiute.41
-34
-35
-36
-37
-38
-39
-40
-41
-
+Abrogato dall’art. 14 dell’O del 8 nov. 2006 sulle designazioni «montagna» e «alpe», con
+effetto dal 1° gen. 2007 (RS 910.19).
 Originario avanti l’art. 30. Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal
 1° gen. 2004 (RU 2003 4873).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
@@ -1033,10 +1029,6 @@ RS 211.412.11
 Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
 RS 211.412.11
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4873).
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2493).
 
 13
 
@@ -1044,13 +1036,21 @@ Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
 
 Agricoltura
 
+Art. 30
+
+Procedura di riconoscimento41
+
+1 Le domande di riconoscimento vanno inoltrate al Cantone competente corredate
+
+dei necessari documenti. Il Cantone verifica se le condizioni di cui agli articoli 6–12
+sono adempiute.42
 2 La decisione di riconoscimento ha effetto dalla data di inoltro della domanda. Se
 
 per l’entrata in vigore del contratto che istituisce una comunità è stata convenuta una
 data posteriore, la decisione di riconoscimento ha effetto dalla data d’inizio del contratto.
-3 ...42
+3 ...43
 
-Art. 30a43
+Art. 30a44
 
 Verifica del riconoscimento
 
@@ -1086,35 +1086,37 @@ alle superfici e la delimitazione delle superfici.
 effettiva delle superfici.
 3 Se la misurazione ufficiale manca, il Cantone rileva le superfici.
 
-Art. 32
-
-Competenza
-
-1 È competente per il riconoscimento delle forme di azienda e di comunità aziendali
-
-e per la verifica delle superfici il Cantone nel quale è situata l’azienda, l’azienda con
-pascoli comunitari, l’azienda pastorizia, l’azienda d’estivazione, la comunità aziendale, la comunità aziendale settoriale oppure la superficie interessata.44
-2 Se tra aziende situate in Cantoni diversi sussiste un legame, per la verifica e il riconoscimento è competente il Cantone sul quale si trova il centro dell’azienda più grande.
-
+41
 42
 43
 44
 
 14
 
-Abrogato dal n. I dell’O del 9 giu. 2006, con effetto dal 1° gen. 2007 (RU 2006 2493).
-Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4873).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2493).
+Abrogato dal n. I dell’O del 9 giu. 2006, con effetto dal 1° gen. 2007 (RU 2006 2493).
+Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
 
 Terminologia agricola
 
+Art. 32
+
 910.91
 
+Competenza
+
+1 È competente per il riconoscimento delle forme di azienda e di comunità aziendali
+
+e per la verifica delle superfici il Cantone nel quale è situata l’azienda, l’azienda con
+pascoli comunitari, l’azienda pastorizia, l’azienda d’estivazione, la comunità aziendale, la comunità aziendale settoriale oppure la superficie interessata.45
+2 Se tra aziende situate in Cantoni diversi sussiste un legame, per la verifica e il riconoscimento è competente il Cantone sul quale si trova il centro dell’azienda più grande.
 3 Se aziende di Cantoni diversi si uniscono in una comunità aziendale o in una
 
 comunità aziendale settoriale, per il riconoscimento è competente il Cantone nel
-quale si trova l’azienda del membro designato per rappresentare la comunità.45
+quale si trova l’azienda del membro designato per rappresentare la comunità.46
 
 Capitolo 4: Disposizioni finali
 Art. 33
@@ -1124,8 +1126,8 @@ Esecuzione
 1 I Cantoni eseguono la presente ordinanza.
 2 L’Ufficio federale dell’agricoltura vigila sull’esecuzione.
 
-Art. 3446
-Art. 34a47
+Art. 3447
+Art. 34a48
 
 Disposizione transitoria della modifica del 26 novembre 2003
 
@@ -1140,7 +1142,10 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 45
 46
 47
+48
 
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4873).
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4873).
@@ -1152,7 +1157,7 @@ Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2
 
 Agricoltura
 
-Allegato48
+Allegato49
 (art. 27)
 
 Coefficienti per la conversione degli animali in unità di
@@ -1217,7 +1222,7 @@ minile)
 Agnelli magri (ingrasso) fino a 1/2 anno che non devono essere compresi
 0,03
 nelle madri (ingrasso di agnelli magri di un anno)
-48
+49
 
 16
 
