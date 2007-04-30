@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/64"
 title: "Ordinanza del 22 dicembre 2004 concernente i contributi all'esportazione di prodotti agricoli trasformati (Ordinanza sui contributi all'esportazione)"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20060401-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di prodotti agricoli trasformati
 632.111.723
 
 (Ordinanza sui contributi all’esportazione)
-del 22 dicembre 2004 (Stato 21 marzo 2006)
+del 22 dicembre 2004 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 10 della legge federale del 13 dicembre 19741 su l’importazione e
@@ -86,7 +86,7 @@ RS 632.111.72
 2
 RS 172.010
 3
-RS 632.10 allegato
+RS 632.10, Allegato
 
 1
 
@@ -299,9 +299,9 @@ Attribuzione dei contributi
 1 Su domanda, la Direzione generale delle dogane versa i contributi al fabbricante dei
 
 prodotti trasformati esportati.
-2 La data d’accettazione del documento d’esportazione è determinante per l’aliquota
+2 La data d’accettazione della dichiarazione doganale d’esportazione è determinante
 
-del contributo applicabile.
+per l’aliquota del contributo applicabile.5
 3 Trattandosi di domande per le quali il contributo all’esportazione ha un importo
 
 complessivo inferiore a 300 franchi, non è pagato alcun contributo.
@@ -319,11 +319,12 @@ all’esportazione verso Paesi terzi.
 
 contributi entro 6 mesi dall’esportazione dalla Svizzera. Essi devono dimostrare in
 modo adeguato che le merci sono giunte in un Paese terzo.
-Art. 12
+Art. 126
 
-Documento d’esportazione
+Dichiarazione doganale d’esportazione
 
-Sul documento d’esportazione deve figurare il numero del certificato di predeterminazione.
+Nella dichiarazione doganale d’esportazione deve figurare il numero del certificato di
+predeterminazione.
 Art. 13
 
 Domanda di contributi
@@ -343,8 +344,13 @@ Periodo di domanda e termine di perenzione
 1 Le domande di contributi concernenti esportazioni effettuate nei mesi da gennaio a
 
 novembre devono essere presentate al più tardi nel mese di dicembre dello stesso anno
-civile; quelle relative alle esportazioni effettuate in dicembre, nel mese di gennaio
-dell’anno successivo.
+5
+6
+
+Nuovo testo giusta il n. 16 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 16 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 5
 
@@ -352,6 +358,8 @@ dell’anno successivo.
 
 Tariffa doganale svizzera
 
+civile; quelle relative alle esportazioni effettuate in dicembre, nel mese di gennaio
+dell’anno successivo.
 2 Le domande che non sono state presentate conformemente al capoverso 1 non danno
 
 diritto ai contributi all’esportazione. Nel singolo caso, la Direzione generale delle
@@ -427,19 +435,19 @@ Art. 21
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 18 ottobre 19955 concernente i contributi all’esportazione di prodotti
+L’ordinanza del 18 ottobre 19957 concernente i contributi all’esportazione di prodotti
 agricoli trasformati è abrogata.
 Art. 22
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° febbraio 2005.6
+La presente ordinanza entra in vigore il 1° febbraio 2005.8
 
-5
-6
+7
+8
 
 [RU 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579]
-Il D sull’entrata in vigore è stato oggetto di una Dec. presidenziale del 26 gen. 2005.
+Il D sull’entrata in vigore è stato oggetto d'una Dec. presidenziale del 26 gen. 2005.
 
 7
 
