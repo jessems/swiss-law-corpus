@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 short: "SVG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Strassenverkehrsgesetz
 741.01
 
 (SVG)1
-vom 19. Dezember 1958 (Stand am 1. April 2008)
+vom 19. Dezember 1958 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34ter, 37bis, 64 und 64bis der Bundesverfassung2,3
@@ -87,21 +87,22 @@ offenen Strassen. Er bezeichnet, soweit nicht die Bundesversammlung
 zuständig ist, diese Strassen nach Anhören oder auf Antrag der beteiligten Kantone. Er bestimmt, welche Arten von Motorfahrzeugen auf
 solchen Strassen verkehren dürfen.7
 3bis Das Bundesamt für Strassen verfügt die Massnahmen der örtlichen
-Verkehrsregelung auf den Nationalstrassen.8 Zur Beschwerde gegen
-solche Verfügungen sind auch die Gemeinden berechtigt, sofern
-Verkehrsmassnahmen auf ihrem Gebiet angeordnet werden.9
+Verkehrsregelung auf Nationalstrassen 1. und 2. Klasse. Zur
+Beschwerde gegen solche Verfügungen sind auch die Gemeinden
+berechtigt, sofern Verkehrsmassnahmen auf ihrem Gebiet angeordnet
+werden.8
 4 Soweit es für das Militär oder den Zivilschutz nötig ist, kann der
 
 Verkehr auf bestimmten Strassen vorübergehend beschränkt oder
 gesperrt werden. Der Bundesrat bezeichnet die dafür zuständigen
 Stellen des Militärs und des Zivilschutzes. Sie nehmen vor ihrem
-Entscheid mit den kantonalen Behörden Rücksprache.10
+Entscheid mit den kantonalen Behörden Rücksprache.9
 5 Für Strassen im Eigentum des Bundes bestimmen die vom Bundesrat
 
 bezeichneten Bundesbehörden, ob und unter welchen Bedingungen der
 öffentliche Verkehr gestattet ist. Sie stellen die erforderlichen Signale
 auf.
-Art. 2a11
+Art. 2a10
 Prävention
 
 1 Der Bund fördert sicheres Fahren durch Sensibilisierungskampagnen
@@ -116,9 +117,7 @@ Organisationen koordinieren und unterstützen.
 8
 
 9
-
 10
-11
 
 2
 
@@ -126,8 +125,6 @@ Fassung gemäss Art. 6 Ziff. 2 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999
 in Kraft seit 1. Jan. 2001 (SR 740.1).
 Fassung gemäss Art. 63 des BG vom 8. März 1960 über die Nationalstrassen, in Kraft seit
 21. Juni 1960 (SR 725.11).
-Fassung gemäss Ziff. II 18 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001 (AS 2002 2767; BBl 1999 4462).
 Fassung gemäss Anhang Ziff. 73 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
@@ -156,17 +153,17 @@ Vorbehalt der Beschwerde an eine kantonale Behörde.
 3 Der Motorfahrzeug- und Fahrradverkehr kann auf Strassen, die nicht
 
 dem allgemeinen Durchgangsverkehr geöffnet sind, vollständig untersagt oder zeitlich beschränkt werden; Fahrten im Dienste des Bundes
-bleiben jedoch gestattet. ...12
+bleiben jedoch gestattet. ...11
 4 Andere Beschränkungen oder Anordnungen können erlassen werden,
 
 soweit der Schutz der Bewohner oder gleichermassen Betroffener vor
 Lärm und Luftverschmutzung, die Beseitigung von Benachteiligungen
 von Menschen mit Behinderungen, die Sicherheit, die Erleichterung
 oder die Regelung des Verkehrs, der Schutz der Strasse oder andere in
-den örtlichen Verhältnissen liegende Gründe dies erfordern.13 Aus
+den örtlichen Verhältnissen liegende Gründe dies erfordern.12 Aus
 solchen Gründen können insbesondere in Wohnquartieren der Verkehr
 beschränkt und das Parkieren besonders geregelt werden. Die
-Gemeinden sind zur Beschwerde berechtigt, wenn Verkehrsmassnahmen auf ihrem Gebiet angeordnet werden.14 ...15 16
+Gemeinden sind zur Beschwerde berechtigt, wenn Verkehrsmassnahmen auf ihrem Gebiet angeordnet werden.13 ...14 15
 5 Massnahmen
 
 für die übrigen Fahrzeugarten und Strassenbenützer
@@ -180,12 +177,12 @@ umleiten.
 Art. 4
 Verkehrshindernisse
 
+11
 12
 13
 14
-15
 
-16
+15
 
 1 Verkehrshindernisse dürfen nicht ohne zwingende Gründe geschaf-
 
@@ -233,7 +230,7 @@ Kennzeichnung.
 
 dürfen nur die vom Bundesrat vorgesehenen Signale und Markierungen verwendet und nur von den zuständigen Behörden oder mit deren
 Ermächtigung angebracht werden.
-Art. 617
+Art. 616
 Reklamen
 
 1 Im Bereich der für Motorfahrzeuge oder Fahrräder offenen Strassen
@@ -258,7 +255,7 @@ nem Antrieb, durch den es auf dem Erdboden unabhängig von Schienen fortbewegt w
 und ähnliche Fahrzeuge unterstehen diesem Gesetz
 nach Massgabe der Gesetzgebung über die Trolleybusunternehmungen.
 
-17
+16
 
 4
 
@@ -279,11 +276,11 @@ Motorfahrzeuge und ihrer Anhänger.
 2 Er trifft dabei die Anordnungen, die der Sicherheit im Verkehr die-
 
 nen, sowie der Vermeidung von Lärm, Staub, Rauch, Geruch und
-andern schädlichen oder lästigen Auswirkungen des Fahrzeugbetriebes. Er beachtet zudem die Bedürfnisse von Menschen mit Behinderungen.18
+andern schädlichen oder lästigen Auswirkungen des Fahrzeugbetriebes. Er beachtet zudem die Bedürfnisse von Menschen mit Behinderungen.17
 3 Er trägt den Bedürfnissen einer militärischen Verwendung der Fahr-
 
 zeuge angemessen Rechnung.
-Art. 919
+Art. 918
 Ausmasse
 und Gewicht
 
@@ -306,15 +303,15 @@ Gewichte erfordern. Er umschreibt die Voraussetzungen, unter denen
 im Einzelfall unumgängliche Fahrten anderer Fahrzeuge mit höheren
 Massen oder Gewichten bewilligt werden können.
 3bis Auf Gesuch des Fahrzeughalters kann das zugelassene Gesamtgewicht eines Motorfahrzeuges oder eines Anhängers verändert werden, jedoch höchstens einmal jährlich oder anlässlich eines Halterwechsels. Die Gewichtsgarantien des Fahrzeugherstellers dürfen nicht
-überschritten werden.20
+überschritten werden.19
 4 Signalisierte Beschränkungen der Breite, der Höhe, des Gewichtes
 
 und der Achslast der Fahrzeuge bleiben in jedem Fall vorbehalten.
 
+17
 18
-19
 
-20
+19
 
 Zweiter Satz eingefügt durch Anhang Ziff. 4 des Behindertengleichstellungsgesetzes vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2004 (SR 151.3).
@@ -339,7 +336,7 @@ und Kontrollschildern in Verkehr gebracht werden.
 2 Wer ein Motorfahrzeug führt, bedarf des Führerausweises, wer Lern-
 
 fahrten unternimmt, des Lernfahrausweises.
-3 ...21
+3 ...20
 4 Die Ausweise sind stets mitzuführen und den Kontrollorganen auf
 
 Verlangen vorzuweisen; dasselbe gilt für besondere Bewilligungen.
@@ -350,47 +347,28 @@ Vorschriften entspricht, verkehrssicher ist und wenn die vorgeschriebene Haftpfl
 2 Der Fahrzeugausweis kann verweigert werden, wenn der Halter die
 
 Verkehrssteuern oder -gebühren für das Fahrzeug nicht entrichtet. Der
-Ausweis darf erst erteilt werden, wenn nachgewiesen ist, dass:
+Ausweis darf erst erteilt werden, wenn nachgewiesen ist, dass das
+Fahrzeug:
 a.
 
-das Fahrzeug verzollt oder von der Verzollung befreit ist;
+verzollt oder von der Verzollung befreit ist; und
 
 b.
 
-das Fahrzeug nach dem Automobilsteuergesetz vom 21. Juni
-199622 versteuert oder von der Steuer befreit ist; und
-
-c.
-
-die gegebenenfalls nach dem Schwerverkehrsabgabegesetz
-vom 19. Dezember 199723 für das Fahrzeug geschuldete Abgabe oder die geschuldeten Sicherheitsleistungen vollumfänglich bezahlt worden sind und das Fahrzeug mit dem vorgeschriebenen Erfassungsgerät zur Abgabeerhebung ausgerüstet
-ist.24
+nach dem Automobilsteuergesetz vom 21. Juni 199621 versteuert oder von der Steuer befreit ist.22
 
 3 Wird der Standort eines Fahrzeuges in einen andern Kanton verlegt
 
 oder geht es auf einen andern Halter über, so ist ein neuer Fahrzeugausweis einzuholen.
+Art. 1223
+Typengenehmigung
 
+20
 21
 22
 23
-24
 
 6
-
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-SR 641.51
-SR 641.81
-Fassung gemäss Ziff. II des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der
-Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit
-1. April 2008 (AS 2008 765 767; BBl 2006 9539).
-
-741.01
-
-Bundesgesetz
-
-Art. 1225
-Typengenehmigung
 
 1 Serienmässig hergestellte Motorfahrzeuge und Motorfahrzeuganhän-
 
@@ -408,6 +386,18 @@ Vorrichtungen für andere Fahrzeuge, soweit die Verkehrssicherheit es erfordert;
 c.
 
 Schutzvorrichtungen für die Benützer von Fahrzeugen.
+
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+SR 641.51
+Fassung gemäss Anhang Ziff. 2 des Automobilsteuergesetzes vom 21. Juni 1996, in Kraft
+seit 1. Jan. 1997 (SR 641.51).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Febr. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
+
+741.01
+
+Bundesgesetz
 
 2 Fahrzeuge und Gegenstände, die der Typengenehmigung unterliegen,
 
@@ -433,7 +423,7 @@ Art. 13
 Fahrzeugprüfung 1 Vor der Erteilung des Ausweises ist das Fahrzeug amtlich zu prüfen.
 2 Der Bundesrat kann den Verzicht auf die Einzelprüfung von typen-
 
-genehmigten Fahrzeugen vorsehen.26
+genehmigten Fahrzeugen vorsehen.24
 3 Das Fahrzeug kann jederzeit kontrolliert werden; es ist neu zu prü-
 
 fen, wenn wesentliche Änderungen daran vorgenommen wurden oder
@@ -441,21 +431,6 @@ Zweifel an seiner Betriebssicherheit bestehen.
 4 Der Bundesrat schreibt regelmässige Nachprüfungen für Fahrzeuge
 
 vor.
-
-25
-26
-
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Febr. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Febr. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
-
-7
-
-741.01
-
-Strassenverkehr
-
 Art. 14
 Lernfahr- und
 Führerausweis
@@ -469,12 +444,22 @@ Kategorie, für die der Ausweis gilt, sicher zu führen versteht. Motorradfahrer
 Bewerber
 a.
 
+24
+
 das vom Bundesrat festgesetzte Mindestalter noch nicht
 erreicht hat;
 
-b.27 nicht über eine körperliche und geistige Leistungsfähigkeit
-verfügt, die zum sicheren Führen von Motorfahrzeugen ausreicht;
-c.28 an einer die Fahreignung ausschliessenden Sucht leidet;
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Febr. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
+
+7
+
+741.01
+
+Strassenverkehr
+
+b.25 nicht über eine körperliche und geistige Leistungsfähigkeit verfügt, die zum sicheren Führen von Motorfahrzeugen ausreicht;
+c.26 an einer die Fahreignung ausschliessenden Sucht leidet;
 d.
 
 nach seinem bisherigen Verhalten nicht Gewähr bietet, dass er
@@ -483,7 +468,7 @@ Mitmenschen Rücksicht nehmen würde.
 
 2bis Wer ein Motorfahrzeug geführt hat, ohne einen Führerausweis zu
 besitzen, erhält während mindestens sechs Monaten nach der Widerhandlung weder Lernfahr- noch Führerausweis. Erreicht die Person
-das Mindestalter erst nach der Widerhandlung, so beginnt die Sperrfrist ab diesem Zeitpunkt.29
+das Mindestalter erst nach der Widerhandlung, so beginnt die Sperrfrist ab diesem Zeitpunkt.27
 3 Bestehen Bedenken über die Eignung eines Führers, so ist er einer
 
 neuen Prüfung zu unterwerfen.
@@ -491,12 +476,32 @@ neuen Prüfung zu unterwerfen.
 
 Arzt kann Personen, die wegen körperlicher oder geistiger
 Krankheiten oder Gebrechen oder wegen Süchten zur sicheren Führung von Motorfahrzeugen nicht fähig sind, der Aufsichtsbehörde für
-Ärzte und der für Erteilung und Entzug des Führerausweises zuständigen Behörde melden.30
+Ärzte und der für Erteilung und Entzug des Führerausweises zuständigen Behörde melden.28
+Art. 1529
 
+Ausbildung
+der Motorfahrzeugführer
+
+1 Lernfahrten auf Motorwagen dürfen nur mit einem Begleiter unter-
+
+nommen werden, der das 23. Altersjahr vollendet hat und seit wenigstens drei Jahren den entsprechenden Führerausweis besitzt.30
+2 Der Begleiter sorgt dafür, dass die Lernfahrt gefahrlos durchgeführt
+
+wird und der Fahrschüler die Verkehrsvorschriften nicht verletzt.
+3 Wer gewerbsmässig Fahrunterricht erteilt, bedarf des Fahrlehreraus-
+
+weises.
+4 Der Bundesrat kann Vorschriften über die Ausbildung der Motor-
+
+fahrzeugführer erlassen. Er kann insbesondere vorschreiben, dass ein
+Teil der Ausbildung bei einem Inhaber des Fahrlehrerausweises absolviert werden muss.31
+25
+26
 27
 28
 29
 30
+31
 
 8
 
@@ -508,36 +513,25 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
+(AS 1991 71 77; BBl 1986 III 209).
+Fassung des ersten und zweiten Satzes gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft
+seit 1. Febr. 1991 (AS 1991 71 77; BBl 1986 III 209).
 
 741.01
 
 Bundesgesetz
 
-Art. 1531
-Ausbildung
-der Motorfahrzeugführer
-
-1 Lernfahrten auf Motorwagen dürfen nur mit einem Begleiter unter-
-
-nommen werden, der das 23. Altersjahr vollendet hat und seit wenigstens drei Jahren den entsprechenden Führerausweis besitzt.32
-2 Der Begleiter sorgt dafür, dass die Lernfahrt gefahrlos durchgeführt
-
-wird und der Fahrschüler die Verkehrsvorschriften nicht verletzt.
-3 Wer gewerbsmässig Fahrunterricht erteilt, bedarf des Fahrlehreraus-
-
-weises.
-4 Der Bundesrat kann Vorschriften über die Ausbildung der Motor-
-
-fahrzeugführer erlassen. Er kann insbesondere vorschreiben, dass ein
-Teil der Ausbildung bei einem Inhaber des Fahrlehrerausweises absolviert werden muss.33 Die Kantone können den Höchsttarif für den
-obligatorischen Fahrunterricht festlegen.
+Die Kantone können den Höchsttarif für den obligatorischen Fahrunterricht festlegen.
 5 Der Bundesrat kann Vorschriften über die Weiterbildung der Motor-
 
 fahrzeugführer erlassen.
 6 Der Bundesrat kann für Bewerber um den Führerausweis eine Aus-
 
 bildung in erster Hilfe vorschreiben.
-Art. 15a34
+Art. 15a32
 Führerausweis
 auf Probe
 
@@ -564,27 +558,6 @@ der Rückgabe des Führerausweises.
 4 Der Führerausweis auf Probe verfällt mit der zweiten Widerhand-
 
 lung, die zum Entzug des Ausweises führt.
-
-31
-32
-33
-34
-
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
-(AS 1991 71 77; BBl 1986 III 209).
-Fassung des ersten und zweiten Satzes gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft
-seit 1. Febr. 1991 (AS 1991 71 77; BBl 1986 III 209).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-
-9
-
-741.01
-
-Strassenverkehr
-
 5 Ein neuer Lernfahrausweis kann frühestens ein Jahr nach Begehung
 
 der Widerhandlung und nur auf Grund eines verkehrspsychologischen
@@ -597,23 +570,35 @@ Art. 16
 Entzug der
 Ausweise
 
+32
+
 1 Ausweise und Bewilligungen sind zu entziehen, wenn festgestellt
 
 wird, dass die gesetzlichen Voraussetzungen zur Erteilung nicht oder
 nicht mehr bestehen; sie können entzogen werden, wenn die mit der
 Erteilung im Einzelfall verbundenen Beschränkungen oder Auflagen
 missachtet werden.
+
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+
+9
+
+741.01
+
+Strassenverkehr
+
 2 Nach Widerhandlungen gegen die Strassenverkehrsvorschriften, bei
 
 denen das Verfahren nach dem Ordnungsbussengesetz vom 24. Juni
-197035 ausgeschlossen ist, wird der Lernfahr- oder Führerausweis
-entzogen oder eine Verwarnung ausgesprochen.36
+197033 ausgeschlossen ist, wird der Lernfahr- oder Führerausweis
+entzogen oder eine Verwarnung ausgesprochen.34
 3 Bei der Festsetzung der Dauer des Lernfahr- oder Führerausweisent-
 
 zugs sind die Umstände des Einzelfalls zu berücksichtigen, namentlich
 die Gefährdung der Verkehrssicherheit, das Verschulden, der Leumund als Motorfahrzeugführer sowie die berufliche Notwendigkeit,
 ein Motorfahrzeug zu führen. Die Mindestentzugsdauer darf jedoch
-nicht unterschritten werden.37
+nicht unterschritten werden.35
 4 Der Fahrzeugausweis kann auf angemessene Dauer entzogen werden:
 
 a.
@@ -623,43 +608,9 @@ wenn Ausweis oder Kontrollschilder missbräuchlich verwendet wurden;
 b.
 
 solange die Verkehrssteuern oder -gebühren für Fahrzeuge
-desselben Halters nicht entrichtet sind.38
+desselben Halters nicht entrichtet sind.36
 
-5 Der Fahrzeugausweis wird entzogen, wenn:
-
-a.
-
-35
-36
-37
-38
-39
-
-10
-
-die gegebenenfalls nach dem Schwerverkehrsabgabegesetz
-vom 19. Dezember 199739 für das Fahrzeug geschuldete Abgabe oder die geschuldeten Sicherheitsleistungen nicht bezahlt
-und der Halter erfolglos gemahnt worden ist; oder
-
-SR 741.03
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003
-(AS 2002 2767 2781; BBl 1999 4462).
-SR 641.81
-
-741.01
-
-Bundesgesetz
-
-b.
-
-das Fahrzeug nicht mit dem vorgeschriebenen Erfassungsgerät
-zur Abgabeerhebung ausgerüstet ist.40
-
-Art. 16a41
+Art. 16a37
 Verwarnung
 oder Führerausweisentzug
 nach einer
@@ -687,7 +638,29 @@ Administrativmassnahme verfügt wurde.
 zwei Jahren der Ausweis nicht entzogen war und keine andere Administrativmassnahme verfügt wurde.
 4 In besonders leichten Fällen wird auf jegliche Massnahme verzichtet.
 
-Art. 16b42
+33
+34
+35
+36
+37
+
+10
+
+SR 741.03
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003
+(AS 2002 2767 2781; BBl 1999 4462).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+
+741.01
+
+Bundesgesetz
+
+Art. 16b38
 Führerausweisentzug nach
 einer mittelschweren
 Widerhandlung
@@ -714,27 +687,12 @@ ein Motorfahrzeug zum Gebrauch entwendet hat.
 2 Nach einer mittelschweren Widerhandlung wird der Lernfahr- oder
 
 Führerausweis entzogen für:
-a.
-40
 
-41
-42
+38
+
+a.
 
 mindestens einen Monat;
-
-Eingefügt durch Ziff. II des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung
-der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit
-1. April 2008 (AS 2008 765 767; BBl 2006 9539).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-
-11
-
-741.01
-
-Strassenverkehr
 
 b.
 
@@ -751,6 +709,15 @@ d.
 mindestens 15 Monate, wenn in den vorangegangenen zwei
 Jahren der Ausweis zweimal wegen schweren Widerhandlungen entzogen war;
 
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+
+11
+
+741.01
+
+Strassenverkehr
+
 e.
 
 unbestimmte Zeit, mindestens aber für zwei Jahre, wenn in den
@@ -758,17 +725,12 @@ vorangegangenen zehn Jahren der Ausweis dreimal wegen
 mindestens mittelschweren Widerhandlungen entzogen war;
 auf diese Massnahme wird verzichtet, wenn die betroffene Person während mindestens fünf Jahren nach Ablauf eines Ausweisentzugs keine Widerhandlung, für die eine Administrativmassnahme ausgesprochen wurde, begangen hat;
 
-f.43 immer, wenn in den vorangegangenen fünf Jahren der Ausweis
+f.39 immer, wenn in den vorangegangenen fünf Jahren der Ausweis
 nach Buchstabe e oder Artikel 16c Absatz 2 Buchstabe d entzogen war.
-Art. 16c44
+Art. 16c40
 Führerausweisentzug nach
 einer schweren
 Widerhandlung
-
-43
-44
-
-12
 
 1 Eine schwere Widerhandlung begeht, wer:
 
@@ -803,6 +765,19 @@ f.
 
 ein Motorfahrzeug trotz Ausweisentzug führt.
 
+2 Nach einer schweren Widerhandlung wird der Lernfahr- oder Führer-
+
+ausweis entzogen für:
+a. mindestens drei Monate;
+b. mindestens sechs Monate, wenn in den vorangegangenen fünf
+Jahren der Ausweis einmal wegen einer mittelschweren
+Widerhandlung entzogen war;
+
+39
+40
+
+12
+
 Siehe auch die SchlB Änd. 14.12.2001 am Ende dieses Textes.
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 (AS 2002 2767 2781, 2004 2849; BBl 1999 4462).
@@ -811,14 +786,9 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 
 Bundesgesetz
 
-2 Nach einer schweren Widerhandlung wird der Lernfahr- oder Führer-
+c.
 
-ausweis entzogen für:
-a. mindestens drei Monate;
-b. mindestens sechs Monate, wenn in den vorangegangenen fünf
-Jahren der Ausweis einmal wegen einer mittelschweren
-Widerhandlung entzogen war;
-c. mindestens zwölf Monate, wenn in den vorangegangenen fünf
+mindestens zwölf Monate, wenn in den vorangegangenen fünf
 Jahren der Ausweis einmal wegen einer schweren Widerhandlung oder zweimal wegen mittelschweren Widerhandlungen
 entzogen war;
 d. unbestimmte Zeit, mindestens aber für zwei Jahre, wenn in den
@@ -826,7 +796,7 @@ vorangegangenen zehn Jahren der Ausweis zweimal wegen
 schweren Widerhandlungen oder dreimal wegen mindestens
 mittelschweren Widerhandlungen entzogen war; auf diese
 Massnahme wird verzichtet, wenn die betroffene Person während mindestens fünf Jahren nach Ablauf eines Ausweisentzugs keine Widerhandlung, für die eine Administrativmassnahme ausgesprochen wurde, begangen hat;
-e.45 immer, wenn in den vorangegangenen fünf Jahren der Ausweis
+e.41 immer, wenn in den vorangegangenen fünf Jahren der Ausweis
 nach Buchstabe d oder Artikel 16b Absatz 2 Buchstabe e entzogen war.
 3 Die Dauer des Ausweisentzugs wegen einer Widerhandlung nach
 
@@ -836,13 +806,10 @@ des laufenden Entzugs.
 Motorfahrzeug geführt, so wird eine Sperrfrist verfügt; diese entspricht
 der für die Widerhandlung vorgesehenen Mindestentzugsdauer.
 
-Art. 16d46
+Art. 16d42
 Führerausweisentzug wegen
 fehlender
 Fahreignung
-
-45
-46
 
 1 Der Lernfahr- oder Führerausweis wird einer Person auf unbestimm-
 
@@ -852,6 +819,14 @@ nicht mehr ausreicht, ein Motorfahrzeug sicher zu führen;
 b. sie an einer Sucht leidet, welche die Fahreignung ausschliesst;
 c. sie auf Grund ihres bisherigen Verhaltens nicht Gewähr bietet,
 dass sie künftig beim Führen eines Motorfahrzeuges die Vorschriften beachten und auf die Mitmenschen Rücksicht nehmen wird.
+2 Tritt der Entzug nach Absatz 1 an die Stelle eines Entzugs nach den
+
+Artikeln 16a–c, wird damit eine Sperrfrist verbunden, die bis zum
+Ablauf der für die begangene Widerhandlung vorgesehenen Mindestentzugsdauer läuft.
+3 Unverbesserlichen wird der Ausweis für immer entzogen.
+
+41
+42
 
 Siehe auch die SchlB Änd. 14.12.2001 am Ende dieses Textes.
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
@@ -863,13 +838,7 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 
 Strassenverkehr
 
-2 Tritt der Entzug nach Absatz 1 an die Stelle eines Entzugs nach den
-
-Artikeln 16a–c, wird damit eine Sperrfrist verbunden, die bis zum
-Ablauf der für die begangene Widerhandlung vorgesehenen Mindestentzugsdauer läuft.
-3 Unverbesserlichen wird der Ausweis für immer entzogen.
-
-Art. 1747
+Art. 1743
 Wiedererteilung
 der Führerausweise
 
@@ -905,10 +874,16 @@ Fahrräder
 
 1 Fahrräder müssen den Vorschriften entsprechen und ein Kennzeichen
 
-tragen. Dieses wird abgegeben, wenn die vorgeschriebene Haftpflichtversicherung besteht. Es gilt für die ganze Schweiz.48
+tragen. Dieses wird abgegeben, wenn die vorgeschriebene Haftpflichtversicherung besteht. Es gilt für die ganze Schweiz.44
+2 Der
 
-47
-48
+Bundesrat erlässt Vorschriften über Bau, Ausrüstung, Kennzeichen und Versicherung der Fahrräder und ihrer Anhänger.45
+
+3 Die Kantone können Prüfungen der Fahrräder durchführen.
+
+43
+44
+45
 
 14
 
@@ -916,16 +891,12 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
 (AS 1991 71 77; BBl 1986 III 209).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
+(AS 1991 71 77; BBl 1986 III 209).
 
 741.01
 
 Bundesgesetz
-
-2 Der
-
-Bundesrat erlässt Vorschriften über Bau, Ausrüstung, Kennzeichen und Versicherung der Fahrräder und ihrer Anhänger.49
-
-3 Die Kantone können Prüfungen der Fahrräder durchführen.
 
 Art. 19
 Radfahrer
@@ -935,22 +906,22 @@ Radfahrer
 
 licher oder geistiger Krankheiten oder Gebrechen nicht dafür eignen
 oder die an einer Sucht leiden, die die Fahreignung ausschliesst. Nötigenfalls hat die Behörde einer solchen Person das Rad fahren zu
-untersagen.50
+untersagen.46
 3 In gleicher Weise kann der Wohnsitzkanton einem Radfahrer, der
 
-den Verkehr schwer oder mehrmals gefährdet hat oder in angetrunkenem Zustand gefahren ist, das Radfahren untersagen. Die Mindestdauer des Fahrverbotes beträgt einen Monat.51
+den Verkehr schwer oder mehrmals gefährdet hat oder in angetrunkenem Zustand gefahren ist, das Radfahren untersagen. Die Mindestdauer des Fahrverbotes beträgt einen Monat.47
 4 Radfahrer,
 
 über deren Eignung Bedenken bestehen, können einer
 Prüfung unterworfen werden.
-Art. 2052
+Art. 2048
 
 Andere
 Fahrzeuge
 
 Der Bundesrat legt die Ausmasse der anderen Fahrzeuge fest und
 berücksichtigt dabei namentlich die Bedürfnisse der Land- und Forstwirtschaft.
-Art. 2153
+Art. 2149
 
 Fuhrleute
 
@@ -964,14 +935,22 @@ führen.
 ge körperlicher oder geistiger Krankheiten oder Gebrechen nicht dafür
 eignen oder die an einer Sucht leiden, die die Fahreignung ausschliesst. Nötigenfalls hat die Behörde einer solchen Person das Führen von Tierfuhrwerken zu untersagen.
 
-49
-50
-51
-52
-53
+3. Abschnitt: Gemeinsame Bestimmungen
+Art. 22
+Zuständige
+Behörde
 
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
-(AS 1991 71 77; BBl 1986 III 209).
+46
+47
+48
+49
+
+1 Die
+
+Ausweise werden von den Verwaltungsbehörden erteilt und
+entzogen. Zuständig ist für Fahrzeuge der Standortkanton, für Führer
+der Wohnsitzkanton. Der Bundesrat kann auf den Umtausch des Füh-
+
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
@@ -987,18 +966,8 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 
 Strassenverkehr
 
-3. Abschnitt: Gemeinsame Bestimmungen
-Art. 22
-Zuständige
-Behörde
-
-1 Die
-
-Ausweise werden von den Verwaltungsbehörden erteilt und
-entzogen. Zuständig ist für Fahrzeuge der Standortkanton, für Führer
-der Wohnsitzkanton. Der Bundesrat kann auf den Umtausch des Führerausweises bei Wohnsitzwechsel verzichten und für Militärfahrzeuge
-und ihre Führer eidgenössische Ausweise vorsehen.54
-
+rerausweises bei Wohnsitzwechsel verzichten und für Militärfahrzeuge
+und ihre Führer eidgenössische Ausweise vorsehen.50
 2 Die gleichen Regeln gelten für Fahrzeug- und Führerprüfungen und
 
 die übrigen in diesem Titel vorgesehenen Massnahmen.
@@ -1030,7 +999,7 @@ Jahre gedauert, so hat die Behörde des Wohnsitzkantons auf Verlangen
 eine neue Verfügung zu treffen, wenn glaubhaft gemacht wird, dass
 die Voraussetzungen weggefallen sind. Hat der Betroffene den Wohnsitz gewechselt, so ist vor der Aufhebung der Massnahme der Kanton
 anzuhören, der sie verfügt hat.
-Art. 2455
+Art. 2451
 
 Beschwerden
 
@@ -1041,21 +1010,11 @@ Bestimmungen über die Bundesrechtspflege.
 
 2 Zur Beschwerde sind auch berechtigt:
 
-54
+50
 
-55
+51
 
 16
-
-Satz eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003
-(AS 2002 2767 2781; BBl 1999 4462). Zweiter Satzteil in Kraft seit 1. Febr. 2005
-(AS 2004 5053 Art. 1 Abs. 1).
-Fassung gemäss Anhang Ziff. 73 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-741.01
-
-Bundesgesetz
 
 a.
 
@@ -1066,6 +1025,16 @@ b.
 
 die zuständige Behörde eines Kantons, der einem anderen
 Kanton eine Verfügung beantragt hat.
+
+Satz eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003
+(AS 2002 2767 2781; BBl 1999 4462). Zweiter Satzteil in Kraft seit 1. Febr. 2005
+(AS 2004 5053 Art. 1 Abs. 1).
+Fassung gemäss Anhang Ziff. 73 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+741.01
+
+Bundesgesetz
 
 Art. 25
 Ergänzung
@@ -1105,7 +1074,7 @@ b.
 ausländische Motorfahrzeuge und Fahrräder und ihre Führer
 sowie internationale Fahrzeug- und Führerausweise;
 
-c.56 die Fahrlehrer und ihre Fahrzeuge;
+c.52 die Fahrlehrer und ihre Fahrzeuge;
 d.
 
 Ausweise und Kontrollschilder, inbegriffen kurzfristig gültige
@@ -1116,13 +1085,9 @@ e.
 
 Kennzeichnung besonderer Fahrzeuge;
 
-f.57 besondere Warnsignale, die den Fahrzeugen der Feuerwehr,
+f.53 besondere Warnsignale, die den Fahrzeugen der Feuerwehr,
 der Sanität, der Polizei und des Zolls, sofern diese für polizeiliche Aufgaben eingesetzt werden, vorbehalten sind, sowie
 Warnsignale der Fahrzeuge der Schweizerischen Post auf Bergpoststrassen;
-
-56
-57
-
 g.
 
 Reklamen an Motorfahrzeugen;
@@ -1135,6 +1100,18 @@ i.
 
 Geräte zur Aufzeichnung der Fahrzeit, der Geschwindigkeit
 u. dgl.; er schreibt solche Einrichtungen vor, namentlich zur
+Kontrolle der Arbeitszeit berufsmässiger Motorfahrzeugführer
+sowie allenfalls für Fahrzeuge von Personen, die wegen zu
+schnellen Fahrens bestraft wurden.
+
+3 Der Bundesrat stellt nach Anhören der Kantone Vorschriften auf über:
+
+a.
+
+52
+53
+
+Mindestanforderungen, denen Motorfahrzeugführer in körperlicher und psychischer Hinsicht genügen müssen;
 
 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
@@ -1146,15 +1123,6 @@ Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft se
 741.01
 
 Strassenverkehr
-
-Kontrolle der Arbeitszeit berufsmässiger Motorfahrzeugführer
-sowie allenfalls für Fahrzeuge von Personen, die wegen zu
-schnellen Fahrens bestraft wurden.
-3 Der Bundesrat stellt nach Anhören der Kantone Vorschriften auf über:
-
-a.
-
-Mindestanforderungen, denen Motorfahrzeugführer in körperlicher und psychischer Hinsicht genügen müssen;
 
 b.
 
@@ -1174,8 +1142,8 @@ e.
 Verkehrsunterricht für Motorfahrzeugführer und Radfahrer,
 die wiederholt Verkehrsregeln übertreten haben.
 
-3bis ...58
-4 ...59
+3bis ...54
+4 ...55
 
 III. Titel: Verkehrsregeln
 Art. 26
@@ -1198,32 +1166,34 @@ Markierungen
 und
 Weisungen
 
-58
-
-59
-
-18
-
 1 Signale und Markierungen sowie die Weisungen der Polizei sind zu
 
 befolgen. Die Signale und Markierungen gehen den allgemeinen
 Regeln, die Weisungen der Polizei den allgemeinen Regeln, Signalen
 und Markierungen vor.
+2 Den
+
+Feuerwehr-, Sanitäts-, Polizei- und Zollfahrzeugen ist beim
+Wahrnehmen der besonderen Warnsignale die Strasse sofort freizugeben. Fahrzeuge sind nötigenfalls anzuhalten.56
+
+54
+
+55
+56
+
+18
 
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1989 (AS 1991 71; BBl 1986 III 209).
 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung seit 1. Dez. 2005
 (AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
 Aufgehoben durch Ziff. I 23 des BG vom 9. Okt. 1992 über den Abbau von Finanzhilfen
 und Abgeltungen (AS 1993 325).
+Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
 
 741.01
 
 Bundesgesetz
-
-2 Den
-
-Feuerwehr-, Sanitäts-, Polizei- und Zollfahrzeugen ist beim
-Wahrnehmen der besonderen Warnsignale die Strasse sofort freizugeben. Fahrzeuge sind nötigenfalls anzuhalten.60
 
 Art. 28
 Verhalten vor
@@ -1250,7 +1220,7 @@ Anhänger
 1 Der Führer darf auf Motorfahrzeugen und Fahrrädern Personen nur
 
 auf den dafür eingerichteten Plätzen mitführen. Der Bundesrat kann
-Ausnahmen vorsehen; er erlässt Vorschriften über die Personenbeförderung mit Anhängern.61
+Ausnahmen vorsehen; er erlässt Vorschriften über die Personenbeförderung mit Anhängern.57
 2 Fahrzeuge dürfen nicht überladen werden. Die Ladung ist so anzu-
 
 bringen, dass sie niemanden gefährdet oder belästigt und nicht herunterfallen kann. Überhängende Ladungen sind bei Tag und Nacht auffällig zu kennzeichnen.
@@ -1262,12 +1232,16 @@ Bremsen ausreichen und die Anhängevorrichtung betriebssicher ist.
 
 nisse Vorschriften über die Beförderung von Tieren sowie von gefährlichen, gesundheitsschädlichen oder ekelerregenden Stoffen und
 Gegenständen.
+Art. 31
+Beherrschen
+des Fahrzeuges
 
-60
-61
+57
 
-Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (SR 631.0).
+1 Der Führer muss das Fahrzeug ständig so beherrschen, dass er seinen
+
+Vorsichtspflichten nachkommen kann.
+
 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
 
@@ -1277,17 +1251,10 @@ Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 
 Strassenverkehr
 
-Art. 31
-Beherrschen
-des Fahrzeuges
-
-1 Der Führer muss das Fahrzeug ständig so beherrschen, dass er seinen
-
-Vorsichtspflichten nachkommen kann.
 2 Wer wegen Alkohol-, Betäubungsmittel- oder Arzneimitteleinfluss
 
 oder aus anderen Gründen nicht über die erforderliche körperliche und
-geistige Leistungsfähigkeit verfügt, gilt während dieser Zeit als fahrunfähig und darf kein Fahrzeug führen.62
+geistige Leistungsfähigkeit verfügt, gilt während dieser Zeit als fahrunfähig und darf kein Fahrzeug führen.58
 3 Der Führer hat dafür zu sorgen, dass er weder durch die Ladung noch
 
 auf andere Weise behindert wird. Mitfahrende dürfen ihn nicht behindern oder stören.
@@ -1302,15 +1269,15 @@ namentlich vor unübersichtlichen Stellen, vor nicht frei überblickbaren
 Strassenverzweigungen sowie vor Bahnübergängen.
 2 Der Bundesrat beschränkt die Geschwindigkeit der Motorfahrzeuge
 
-auf allen Strassen.63
+auf allen Strassen.59
 3 Die
 
 vom Bundesrat festgesetzte Höchstgeschwindigkeit kann für
 bestimmte Strassenstrecken von der zuständigen Behörde nur auf
-Grund eines Gutachtens herab- oder heraufgesetzt werden. Der Bundesrat kann Ausnahmen vorsehen.64
+Grund eines Gutachtens herab- oder heraufgesetzt werden. Der Bundesrat kann Ausnahmen vorsehen.60
 
-4 ...65
-5 ...66
+4 ...61
+5 ...62
 
 Art. 33
 Pflichten
@@ -1318,15 +1285,19 @@ gegenüber Fussgängern
 
 1 Den Fussgängern ist das Überqueren der Fahrbahn in angemessener
 
-Weise zu ermöglichen.67
+Weise zu ermöglichen.63
 2 Vor Fussgängerstreifen hat der Fahrzeugführer besonders vorsichtig
 
-zu fahren und nötigenfalls anzuhalten, um den Fussgängern den Vor62
+zu fahren und nötigenfalls anzuhalten, um den Fussgängern den Vortritt zu lassen, die sich schon auf dem Streifen befinden oder im
+Begriffe sind, ihn zu betreten.64
+
+58
+59
+60
+61
+62
 63
 64
-65
-66
-67
 
 20
 
@@ -1341,13 +1312,13 @@ Aufgehoben durch Ziff. I des BG vom 20. März 1975 (AS 1975 1257, 1976 2810 Ziff
 Abs. 2; BBl 1973 II 1173).
 Fassung gemäss Ziff. I des BG vom 23. Juni 1961, in Kraft seit 1. Jan. 1963
 (AS 1962 1362; SR 741.11 Art. 99 Abs. 2; BBl 1961 I 405).
+Fassung gemäss Ziff. I des BG vom 23. Juni 1961, in Kraft seit 1. Jan. 1963
+(AS 1962 1362; SR 741.11 Art. 99 Abs. 2; BBl 1961 I 405).
 
 741.01
 
 Bundesgesetz
 
-tritt zu lassen, die sich schon auf dem Streifen befinden oder im
-Begriffe sind, ihn zu betreten.68
 3 An den Haltestellen öffentlicher Verkehrsmittel ist auf ein- und aus-
 
 steigende Personen Rücksicht zu nehmen.
@@ -1396,10 +1367,9 @@ dürfen nicht überholt werden, wenn der Führer die
 Absicht anzeigt, nach links abzubiegen, oder wenn er vor einem Fussgängerstreifen anhält, um Fussgängern das Überqueren der Strasse zu
 ermöglichen.
 
-68
+6 Fahrzeuge, die zum Abbiegen nach links eingespurt haben, dürfen
 
-Fassung gemäss Ziff. I des BG vom 23. Juni 1961, in Kraft seit 1. Jan. 1963
-(AS 1962 1362; SR 741.11 Art. 99 Abs. 2; BBl 1961 I 405).
+nur rechts überholt werden.
 
 21
 
@@ -1407,9 +1377,6 @@ Fassung gemäss Ziff. I des BG vom 23. Juni 1961, in Kraft seit 1. Jan. 1963
 
 Strassenverkehr
 
-6 Fahrzeuge, die zum Abbiegen nach links eingespurt haben, dürfen
-
-nur rechts überholt werden.
 7 Dem sich ankündigenden, schneller fahrenden Fahrzeug ist die Stras-
 
 se zum Überholen freizugeben. Wer überholt wird, darf die Geschwindigkeit nicht erhöhen.
@@ -1581,12 +1548,6 @@ nicht offensichtlich näher bei einer Ausweichstelle befindet.
 
 und Ausnahmen von den Verkehrsregeln vorsehen.
 
-24
-
-741.01
-
-Bundesgesetz
-
 V. Besondere Fahrzeugarten
 Art. 46
 Regeln
@@ -1595,8 +1556,19 @@ für Radfahrer
 1 Radfahrer müssen die Radwege und -streifen benützen.
 2 Radfahrer dürfen nicht nebeneinander fahren. Der Bundesrat kann
 
-Ausnahmen vorsehen.69
-3 ...70
+Ausnahmen vorsehen.65
+65
+
+24
+
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1977
+(AS 1975 1257, 1976 2810 Ziff. II Abs. 2; BBl 1973 II 1173).
+
+741.01
+
+Bundesgesetz
+
+3 ...66
 4 Radfahrer dürfen sich nicht durch Fahrzeuge oder Tiere ziehen las-
 
 sen.
@@ -1629,14 +1601,20 @@ ausserorts in der Nacht.
 2 Die Fussgänger haben die Fahrbahn vorsichtig und auf dem kürze-
 
 sten Weg zu überschreiten, nach Möglichkeit auf einem Fussgängerstreifen. Sie haben den Vortritt auf diesem Streifen, dürfen ihn aber
-nicht überraschend betreten.71
+nicht überraschend betreten.67
+Art. 50
+Reiter, Tiere
 
-69
-70
-71
+1 Reiter haben sich an den rechten Strassenrand zu halten.
+2 Vieh darf nicht unbewacht auf die Strasse gelassen werden ausser in
 
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1977
-(AS 1975 1257, 1976 2810 Ziff. II Abs. 2; BBl 1973 II 1173).
+signalisierten Weidegebieten.
+3 Viehherden müssen von den nötigen Treibern begleitet sein; die linke
+
+Strassenseite ist nach Möglichkeit für den übrigen Verkehr freizuhalten. Einzelne Tiere sind am rechten Strassenrand zu führen.
+66
+67
+
 Aufgehoben durch Ziff. I des BG vom 20. März 1975 (AS 1975 1257,
 1976 2810 Ziff. II Abs. 2; BBl 1973 II 1173).
 Fassung gemäss Ziff. I des BG vom 23. Juni 1961, in Kraft seit 1. Jan. 1963
@@ -1648,16 +1626,6 @@ Fassung gemäss Ziff. I des BG vom 23. Juni 1961, in Kraft seit 1. Jan. 1963
 
 Strassenverkehr
 
-Art. 50
-Reiter, Tiere
-
-1 Reiter haben sich an den rechten Strassenrand zu halten.
-2 Vieh darf nicht unbewacht auf die Strasse gelassen werden ausser in
-
-signalisierten Weidegebieten.
-3 Viehherden müssen von den nötigen Treibern begleitet sein; die linke
-
-Strassenseite ist nach Möglichkeit für den übrigen Verkehr freizuhalten. Einzelne Tiere sind am rechten Strassenrand zu führen.
 4 Für ihr Verhalten im Verkehr haben die Reiter und Führer von Tieren
 
 die Regeln des Fahrverkehrs (Einspuren, Vortritt, Zeichengebung
@@ -1692,22 +1660,17 @@ Art. 52
 Sportliche
 Veranstaltungen
 
-26
-
 1 Öffentliche Rundstreckenrennen mit Motorfahrzeugen sind verboten.
 
 Der Bundesrat kann einzelne Ausnahmen gestatten oder das Verbot
 auf andere Arten von Motorfahrzeugrennen ausdehnen; er berücksichtigt bei seinem Entscheid vor allem die Erfordernisse der Verkehrssicherheit und der Verkehrserziehung.
-
-741.01
-
-Bundesgesetz
-
 2 Andere motor- und radsportliche Veranstaltungen auf öffentlichen
 
 Strassen, ausgenommen Ausflugsfahrten, bedürfen der Bewilligung
 der Kantone, deren Gebiet befahren wird.
 3 Die Bewilligung darf nur erteilt werden, wenn:
+
+26
 
 a.
 
@@ -1720,6 +1683,10 @@ die Rücksicht auf den Verkehr es gestattet;
 c.
 
 die nötigen Sicherheitsmassnahmen getroffen werden;
+
+741.01
+
+Bundesgesetz
 
 d.
 
@@ -1736,25 +1703,45 @@ Bewilligung der Kantone erforderlich, deren Gebiet befahren wird;
 diese ordnen die nötigen Sicherheitsmassnahmen an.
 
 6. Abschnitt: Durchführungsbestimmungen
-Art. 53a72
-Schwerverkehrskontrollen
+Art. 53a68
+Sicherstellung
+eines sicheren
+und flüssigen
+Verkehrs
 
-Zur Durchsetzung der Vorschriften des Strassenverkehrsrechts und zur
-Erreichung der Ziele des Verkehrsverlagerungsgesetzes vom
-8. Oktober 199973 nehmen die Kantone der erhöhten Gefährdung
-angepasste Schwerverkehrskontrollen auf der Strasse vor.
+1 Der Bundesrat kann nach Anhören der Kantone:
+
+a.
+
+Massnahmen zur Lenkung des motorisierten Verkehrs auf dem
+Strassennetz von nationaler Bedeutung anordnen, die geeignet
+und nötig sind, schwere Störungen des Verkehrs, welche die
+Verkehrssicherheit gefährden, zu verhindern oder zu beseitigen;
+
+b.
+
+Empfehlungen zur Lenkung des motorisierten Verkehrs abgeben im Interesse eines sicheren und flüssigen Verkehrs sowie
+zur Erreichung der Ziele des Verkehrsverlagerungsgesetzes
+vom 8. Oktober 199969.
+
+2 Er kann die Durchführung der Massnahmen und Empfehlungen an
+
+einen Dritten übertragen.
+3 Die
+
+Kantone nehmen dem Ziel des Verkehrsverlagerungsgesetzes
+vom 8. Oktober 1999 und der erhöhten Gefährdung angepasste Schwerverkehrskontrollen auf der Strasse vor.
+Art. 54
 
 Besondere
 Befugnisse
 der Polizei
 
+68
+
+69
+
 1 Stellt die Polizei Fahrzeuge im Verkehr fest, die nicht zugelassen
-
-Art. 54
-
-72
-
-73
 
 sind, oder deren Zustand oder Ladung den Verkehr gefährden, oder die
 vermeidbaren Lärm erzeugen, so verhindert sie die Weiterfahrt. Sie
@@ -1762,9 +1749,8 @@ kann den Fahrzeugausweis abnehmen und nötigenfalls das Fahrzeug
 sicherstellen.
 
 Eingefügt durch Art. 6 Ziff. 2 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999
-(SR 740.1). Fassung gemäss Ziff. II 18 des BG vom 6. Okt. 2006 zur Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+(SR 740.1). Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2003
+(AS 2002 2767 2781; BBl 1999 4462).
 SR 740.1
 
 27
@@ -1775,7 +1761,7 @@ Strassenverkehr
 
 1bis Die Polizei kann schwere Motorwagen zum Gütertransport, welche
 die vorgeschriebene Mindestgeschwindigkeit nicht erreichen können,
-zur Umkehr anhalten.74
+zur Umkehr anhalten.70
 2 Befindet sich ein Fahrzeugführer in einem Zustand, der die sichere
 
 Führung ausschliesst, oder darf er aus einem andern gesetzlichen
@@ -1790,7 +1776,7 @@ Stelle den Führerausweis abnehmen.
 behörde zu übermitteln; diese entscheidet unverzüglich über den
 Entzug. Bis zu ihrem Entscheid hat die polizeiliche Abnahme eines
 Ausweises die Wirkung des Entzuges.
-Art. 5575
+Art. 5571
 Feststellung der
 Fahrunfähigkeit
 
@@ -1823,8 +1809,8 @@ men zuständig ist.
 Blutalkoholkonzentration unabhängig von weiteren Beweisen und
 individueller Alkoholverträglichkeit Fahrunfähigkeit im Sinne dieses
 Gesetzes angenommen wird (Angetrunkenheit) und welche Blutalkoholkonzentration als qualifiziert gilt.
-74
-75
+70
+71
 
 28
 
@@ -1857,7 +1843,7 @@ die Fahreignung einer Personen herabsetzt, nach diesem Artikel
 gewonnene Proben, namentlich Blut-, Haar- und Nagelproben,
 ausgewertet werden.
 
-Art. 5676
+Art. 5672
 Arbeitsund Ruhezeit
 der berufsmässigen
 Motorfahrzeugführer
@@ -1883,19 +1869,19 @@ Motorwagen Fahrten in der Schweiz ausführen.
 3 Der Bundesrat kann verbieten, dass der Lohn berufsmässiger Motor-
 
 fahrzeugführer nach der zurückgelegten Fahrstrecke, der beförderten
-Gütermenge oder ähnlichen Leistungen berechnet wird.77
+Gütermenge oder ähnlichen Leistungen berechnet wird.73
 Art. 57
 Ergänzung der
 Verkehrsregeln
 
-76
-77
-78
+72
+73
+74
 
 1 Der Bundesrat kann ergänzende Verkehrsvorschriften erlassen und
 
 für besondere Verhältnisse Ausnahmen von den Verkehrsregeln vorsehen, namentlich für das Militär und den Zivilschutz. Er kann solche
-Vorschriften auch für Einbahnstrassen erlassen.78
+Vorschriften auch für Einbahnstrassen erlassen.74
 
 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
@@ -1946,17 +1932,17 @@ Insassen von Motorwagen Rückhaltevorrichtungen (Sicherheitsgurten u. dgl.) ben�
 b.
 
 Führer und Mitfahrer von Zweirädern mit motorischem
-Antrieb Schutzhelme tragen.79
+Antrieb Schutzhelme tragen.75
 
-Art. 57a80
+Art. 57a76
 Polizei auf
 Autobahnen
 
 1 Auf
 
 den für Motorfahrzeuge vorbehaltenen Strassen (Autobahnen
-und Autostrassen) bilden die Kantone im Hinblick auf eine effiziente
-Erfüllung der Aufgaben für den Polizeidienst Zuständigkeitsabschnitte.81
+und Autostrassen) sind nach Anhören der Kantone für den Polizeidienst Zuständigkeitsabschnitte zu bilden, die mit den Strassenunterhaltsabschnitten übereinstimmen; der Bundesrat kann aus zwingenden
+Gründen Ausnahmen gestatten.
 
 2 Die zuständige Autobahnpolizei besorgt auf ihrem Abschnitt unab-
 
@@ -1971,9 +1957,9 @@ Rechts bleiben vorbehalten.
 4 Die Regierungen der beteiligten Kantone regeln die gegenseitigen
 
 Rechte und Pflichten aus der Polizeitätigkeit im Gebiet des Nachbarkantons. Ist der Polizeidienst wegen fehlender Einigung nicht gewährleistet, so trifft der Bundesrat vorsorgliche Verfügungen.
-79
-80
-81
+
+75
+76
 
 30
 
@@ -1981,14 +1967,12 @@ Eingefügt durch Ziff. I des BG vom 21. März 1980, in Kraft seit 1. Juli 1981
 (AS 1981 505 506; BBl 1979 I 229).
 Ursprünglich Art. 57bis. Eingefügt durch Ziff. I des BG vom 16. März 1967, in Kraft seit
 1. Sept. 1967 (AS 1967 1114 1115; BBl 1966 II 332).
-Fassung gemäss Ziff. II 18 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 741.01
 
 Bundesgesetz
 
-7. Abschnitt:82 Störung von Strassenverkehrskontrollen
+7. Abschnitt:77 Störung von Strassenverkehrskontrollen
 Art. 57b
 1 Geräte
 
@@ -2005,107 +1989,18 @@ sen, das Weitergeben, das Verkaufen sowie das sonstige Abgeben und
 
 der Richter verfügt die Einziehung und Vernichtung.
 
-8. Abschnitt:83 Verkehrsmanagement84
-Art. 57c85
-Verkehrsmanagement durch
-den Bund
+8. Abschnitt:78 Verkehrsinformation
+Art. 57c
+1 Die Kantone informieren die Strassenbenützer über aussergewöhn-
 
-1 Der Bund ist zuständig für das Verkehrsmanagement auf den Natio-
-
-nalstrassen. Er kann diese Aufgaben ganz oder teilweise Kantonen,
-von diesen gebildeten Trägerschaften oder Dritten übertragen.
-2 Er kann:
-
-82
-83
-84
-
-85
-
-a.
-
-auf den Nationalstrassen Massnahmen zur Lenkung des motorisierten Verkehrs anordnen, die geeignet und nötig sind, um
-schwere Störungen des Verkehrs zu verhindern oder zu beseitigen;
-
-b.
-
-auf den Nationalstrassen andere Massnahmen zur Verkehrsleitung und -steuerung anordnen, die geeignet und nötig sind, um
-einen sicheren und flüssigen motorisierten Verkehr zu gewährleisten; Artikel 3 Absatz 6 bleibt vorbehalten;
-
-Eingefügt durch Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
-(AS 1991 71 77; BBl 1986 III 209).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2003
-(AS 2002 2767 2781; BBl 1999 4462).
-Fassung gemäss Ziff. II 18 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Ziff. II 18 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-
-31
-
-741.01
-
-Strassenverkehr
-
-c.
-
-im Hinblick auf einen sicheren und flüssigen Verkehr sowie
-zur Erreichung der Ziele des Verkehrsverlagerungsgesetzes
-vom 8. Oktober 199986 Empfehlungen zur Lenkung des motorisierten Verkehrs abgeben.
-
-3 Die Kantone sind zu den Verkehrsmanagementplänen des Bundes
-
-anzuhören.
-4 Der
-
-Bund informiert die Strassenbenützer, die Kantone und die
-Betreiber anderer Verkehrsträger über Verkehrslagen, Verkehrsbeschränkungen und Strassenverhältnisse auf den Nationalstrassen.
-
-5 Er sorgt für die Errichtung und den Betrieb eines Verkehrsdaten-
-
-verbundes sowie einer Verkehrsmanagementzentrale für die Nationalstrassen.
-6 Die Kantone melden dem Bund die Verkehrsdaten, die für die Erfül-
-
-lung dieser Aufgaben erforderlich sind.
-7 Die Daten des Verkehrsdatenverbundes nach Absatz 5 stehen den
-
-Kantonen zur Erfüllung ihrer Aufgaben unentgeltlich zur Verfügung.
-Gegen Entgelt ermöglicht der Bund Kantonen und Dritten, den Verkehrsdatenverbund zu erweitern und für zusätzliche Zwecke zu nutzen.
-8 Gegen Entgelt kann der Bund die Bereitstellung und die Verbreitung
-
-der Verkehrsinformationen für die Kantone übernehmen.
-Art. 57d87
-1 Die Kantone erstellen Verkehrsmanagementpläne für vom Bundesrat
-Verkehrsmanagement durch die
-bezeichnete Strassen, die für das Verkehrsmanagement der NationalKantone
-
-strassen von Bedeutung sind. Diese Pläne sind vom Bund zu genehmigen.
-
-2 Die Kantone informieren die Strassenbenützer über Verkehrslagen,
-
-Verkehrsbeschränkungen und Strassenverhältnisse auf den anderen
-Strassen auf ihrem Kantonsgebiet. Sie orientieren den Bund, andere
+liche Verkehrslagen, über Verkehrsbeschränkungen und Strassenverhältnisse, insbesondere auf Durchgangsstrassen. Sie orientieren andere
 Kantone und die Nachbarstaaten, soweit es die Sachlage erfordert.
-3 Die
+2 Die Kantone können die Informationsaufgabe privaten Organisatio-
 
-Kantone können die Informationsaufgabe der Verkehrsmanagementzentrale oder Dritten übertragen.
-
-4 Der Bund unterstützt die Kantone durch fachliche Beratung und bei
+nen übertragen.
+3 Der Bund unterstützt die Kantone durch fachliche Beratung und bei
 
 der Koordinierung von Verkehrsinformationen, die über die kantonalen oder nationalen Grenzen hinaus von Interesse sind.
-
-86
-87
-
-32
-
-SR 740.1
-Eingefügt durch Ziff. II 18 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-
-741.01
-
-Bundesgesetz
 
 IV. Titel: Haftpflicht und Versicherung
 1. Abschnitt: Haftpflicht
@@ -2113,10 +2008,25 @@ Art. 58
 Haftpflicht des
 Motorfahrzeughalters
 
+77
+78
+
 1 Wird durch den Betrieb eines Motorfahrzeuges ein Mensch getötet
 
 oder verletzt oder Sachschaden verursacht, so haftet der Halter für den
 Schaden.
+
+Eingefügt durch Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
+(AS 1991 71 77; BBl 1986 III 209).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2003
+(AS 2002 2767 2781; BBl 1999 4462).
+
+31
+
+741.01
+
+Strassenverkehr
+
 2 Wird
 
 ein Verkehrsunfall durch ein nicht in Betrieb befindliches
@@ -2147,32 +2057,38 @@ dass fehlerhafte Beschaffenheit des Fahrzeuges zum Unfall beigetragen hat.
 
 Verschulden des Geschädigten beim Unfall mitgewirkt hat, so
 bestimmt der Richter die Ersatzpflicht unter Würdigung aller Umstände.
-3 ...88
-4 Nach dem Obligationenrecht89 bestimmt sich:
+3 ...79
+4 Nach dem Obligationenrecht80 bestimmt sich:
 
 a.
-
-88
-89
 
 die Haftung im Verhältnis zwischen dem Halter und dem
 Eigentümer eines Fahrzeuges für Schaden an diesem Fahrzeug;
 
+b.81 die Haftung des Halters für Schaden an den mit seinem Fahrzeug beförderten Sachen, ausgenommen an Gegenständen, die
+der Geschädigte mit sich führte, namentlich Reisegepäck
+u. dgl.; vorbehalten ist das Transportgesetz vom 4. Oktober
+198582.
+
+79
+80
+81
+82
+
+32
+
 Aufgehoben durch Ziff. I des BG vom 20. März 1975 (AS 1975 1257 1857 Ziff. III;
 BBl 1973 II 1173).
 SR 220
-
-33
+Fassung gemäss Art. 54 Ziff. 2 des BG vom 4. Okt. 1985 über den Transport im
+öffentlichen Verkehr, in Kraft seit 1. Jan. 1987 (SR 742.40).
+SR 742.40
 
 741.01
 
-Strassenverkehr
+Bundesgesetz
 
-b.90 die Haftung des Halters für Schaden an den mit seinem Fahrzeug beförderten Sachen, ausgenommen an Gegenständen, die
-der Geschädigte mit sich führte, namentlich Reisegepäck
-u. dgl.; vorbehalten ist das Transportgesetz vom 4. Oktober
-198591.
-Art. 6092
+Art. 6083
 Mehrere
 Schädiger
 
@@ -2193,7 +2109,7 @@ zwischen Motorfahrzeughaltern
 
 sind, ein Halter körperlich geschädigt, so wird der Schaden den Haltern aller beteiligten Motorfahrzeuge nach Massgabe des von ihnen zu
 vertretenden Verschuldens auferlegt, wenn nicht besondere Umstände,
-namentlich die Betriebsgefahren, eine andere Verteilung rechtfertigen.93
+namentlich die Betriebsgefahren, eine andere Verteilung rechtfertigen.84
 2 Für Sachschaden eines Halters haftet ein anderer Halter nur, wenn
 
 der Geschädigte beweist, dass der Schaden verursacht wurde durch
@@ -2202,37 +2118,14 @@ beklagten Halters oder einer Person, für die er verantwortlich ist, oder
 durch fehlerhafte Beschaffenheit seines Fahrzeuges.
 3 Mehrere ersatzpflichtige Halter haften dem geschädigten Halter soli-
 
-darisch.94
-
-90
-91
-92
-93
-94
-
-34
-
-Fassung gemäss Art. 54 Ziff. 2 des BG vom 4. Okt. 1985 über den Transport im
-öffentlichen Verkehr, in Kraft seit 1. Jan. 1987 (SR 742.40).
-SR 742.40
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
-Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
-
-741.01
-
-Bundesgesetz
-
+darisch.85
 Art. 62
 Schadenersatz,
 Genugtuung
 
 1 Art und Umfang des Schadenersatzes sowie die Zusprechung einer
 
-Genugtuung richten sich nach den Grundsätzen des Obligationenrechtes95 über unerlaubte Handlungen.
+Genugtuung richten sich nach den Grundsätzen des Obligationenrechtes86 über unerlaubte Handlungen.
 2 Hatte der Getötete oder Verletzte ein ungewöhnlich hohes Einkom-
 
 men, so kann der Richter die Entschädigung unter Würdigung aller
@@ -2241,6 +2134,24 @@ Umstände angemessen ermässigen.
 
 deren Prämien ganz oder teilweise vom Halter bezahlt wurden, sind im
 Verhältnis seines Prämienbeitrages auf seine Ersatzpflicht anzurechnen, wenn der Versicherungsvertrag nichts anderes vorsieht.
+83
+84
+85
+86
+
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+SR 220
+
+33
+
+741.01
+
+Strassenverkehr
 
 2. Abschnitt: Versicherung
 Art. 63
@@ -2252,21 +2163,14 @@ den, bevor eine Haftpflichtversicherung nach den folgenden Bestimmungen abgeschl
 2 Die Versicherung deckt die Haftpflicht des Halters und der Personen,
 
 für die er nach diesem Gesetz verantwortlich ist, zumindest in jenen
-Staaten, in denen das schweizerische Kontrollschild als Versicherungsnachweis gilt.96
+Staaten, in denen das schweizerische Kontrollschild als Versicherungsnachweis gilt.87
 3 Von der Versicherung können ausgeschlossen werden:
 
-a.97 Ansprüche des Halters aus Sachschäden, die Personen verursacht haben, für die er nach diesem Gesetz verantwortlich ist;
-b.98 Ansprüche aus Sachschäden des Ehegatten, der eingetragenen
+a.88 Ansprüche des Halters aus Sachschäden, die Personen verursacht haben, für die er nach diesem Gesetz verantwortlich ist;
+b.89 Ansprüche aus Sachschäden des Ehegatten, der eingetragenen
 Partnerin oder des eingetragenen Partners des Halters, seiner
 Verwandten in auf- und absteigender Linie sowie seiner mit
 ihm in gemeinsamem Haushalt lebenden Geschwister;
-
-95
-96
-97
-
-98
-
 c.
 
 Ansprüche aus Sachschäden, für die der Halter nicht nach diesem Gesetz haftet;
@@ -2275,22 +2179,7 @@ d.
 
 Ansprüche aus Unfällen bei Rennen, für welche die nach Artikel 72 vorgeschriebene Versicherung besteht.
 
-SR 220
-Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5462 5464; BBl 1995 I 49).
-Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5462 5464; BBl 1995 I 49). Siehe auch die SchlB Änd. 23. 6. 1995 am Ende
-dieses Textes.
-Fassung gemäss Anhang Ziff. 26 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-
-35
-
-741.01
-
-Strassenverkehr
-
-Art. 6499
+Art. 6490
 Mindestversicherung
 
 Der Bundesrat bestimmt die Beträge, die als Ersatzansprüche der
@@ -2307,8 +2196,15 @@ Einreden
 deckung ein Forderungsrecht unmittelbar gegen den Versicherer.
 2 Einreden aus dem Versicherungsvertrag oder aus dem Bundesgesetz
 
-vom 2. April 1908100 über den Versicherungsvertrag können dem
+vom 2. April 190891 über den Versicherungsvertrag können dem
 Geschädigten nicht entgegengehalten werden.
+
+34
+
+741.01
+
+Bundesgesetz
+
 3 Der Versicherer hat ein Rückgriffsrecht gegen den Versicherungs-
 
 nehmer oder den Versicherten, soweit er nach dem Versicherungsvertrag oder dem Bundesgesetz vom 2. April 1908 über den Versicherungsvertrag zur Ablehnung oder Kürzung seiner Leistung befugt
@@ -2333,19 +2229,6 @@ Rücksicht auf die übrigen, vorab zu decken.
 
 big einem Geschädigten eine Zahlung geleistet, die dessen verhältnismässigen Anteil übersteigt, so ist er im Umfang seiner Leistung auch
 gegenüber den andern Geschädigten befreit.
-
-99
-
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1976
-(AS 1975 1257 1857 Ziff. III; BBl 1973 II 1173).
-100 SR 221.229.1
-
-36
-
-741.01
-
-Bundesgesetz
-
 Art. 67
 Halterwechsel,
 Ersatzfahrzeuge
@@ -2360,10 +2243,34 @@ vom Halterwechsel Kenntnis erhalten hat, vom Vertrag zurückzutreten.
 3 Der Bundesrat regelt die Voraussetzungen, unter welchen der Halter
 
 an Stelle des versicherten Fahrzeuges und mit dessen Kontrollschildern ein anderes Fahrzeug verwenden darf. Die Versicherung gilt
+87
+88
+
+89
+90
+91
+
+Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5462 5464; BBl 1995 I 49).
+Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5462 5464; BBl 1995 I 49). Siehe auch die SchlB Änd. 23. 6. 1995 am Ende
+dieses Textes.
+Fassung gemäss Anhang Ziff. 26 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1976
+(AS 1975 1257 1857 Ziff. III; BBl 1973 II 1173).
+SR 221.229.1
+
+35
+
+741.01
+
+Strassenverkehr
+
 ausschliesslich für das verwendete Fahrzeug. Der Versicherer kann auf
 den Halter Rückgriff nehmen, wenn die Verwendung nicht zulässig
-war.101
-4 ...102
+war.92
+4 ...93
 
 Art. 68
 Versicherungsnachweis,
@@ -2382,25 +2289,10 @@ sind, spätestens jedoch 60 Tage nach Eingang der Meldung des Versicherers. Die 
 3 Werden die Kontrollschilder bei der zuständigen Behörde hinterlegt,
 
 so ruht die Versicherung. Die Behörde gibt dem Versicherer davon
-Kenntnis.103
-
-101
-
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. März 2004
-(AS 2002 2767 2781, 2004 647; BBl 1999 4462).
-102 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung seit 1. März 2004
-(AS 2002 2767 2781, 2004 647; BBl 1999 4462).
-103 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
-
-37
-
-741.01
-
-Strassenverkehr
+Kenntnis.94
 
 3. Abschnitt: Besondere Fälle
-Art. 69104
+Art. 6995
 Motorfahrzeuganhänger;
 geschleppte
 Motorfahrzeuge
@@ -2414,6 +2306,14 @@ gelenkt, so haftet sein Halter solidarisch mit dem Halter des Zugfahrzeuges.
 
 Versicherung des Zugfahrzeuges erstreckt sich auch auf die
 Haftpflicht für Schäden, die verursacht werden:
+
+92
+93
+94
+95
+
+36
+
 a.
 
 vom Anhänger;
@@ -2422,6 +2322,19 @@ b.
 
 vom geschleppten Motorfahrzeug, das nicht von einem Führer
 gelenkt wird;
+
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. März 2004
+(AS 2002 2767 2781, 2004 647; BBl 1999 4462).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung seit 1. März 2004
+(AS 2002 2767 2781, 2004 647; BBl 1999 4462).
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
+(AS 1991 71 77; BBl 1986 III 209).
+
+741.01
+
+Bundesgesetz
 
 c.
 
@@ -2437,11 +2350,11 @@ ganzen Zuges gewährleistet ist.
 fahrzeuges für körperliche Schäden der Mitfahrer auf Anhängern
 sowie die Haftung für Schäden zwischen dem Zugfahrzeug und dem
 geschleppten Motorfahrzeug. Für Sachschäden am Anhänger haftet der
-Halter des Zugfahrzeuges nach dem Obligationenrecht105.
+Halter des Zugfahrzeuges nach dem Obligationenrecht96.
 Art. 70
 Fahrräder
 
-1 Radfahrer haften nach Obligationenrecht106.
+1 Radfahrer haften nach Obligationenrecht97.
 2 Das Fahrradkennzeichen darf nur abgegeben werden, wenn eine Ver-
 
 sicherung besteht, welche die Haftung des Benützers des damit versehenen Fahrrades deckt. Die Versicherung hat auch die Haftpflicht
@@ -2449,25 +2362,10 @@ der für den Benützer verantwortlichen Personen, namentlich des
 Familienhauptes, zu decken.
 3 Der Bundesrat bestimmt die Mindestbeträge, die als Ersatzansprüche
 
-der Geschädigten aus Personen- und Sachschäden von der Haftpflichtversicherung gedeckt werden müssen.107
-104
-
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
-(AS 1991 71 77; BBl 1986 III 209).
-105 SR 220
-106 SR 220
-107 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1976
-(AS 1975 1257 1857 Ziff. III; BBl 1973 II 1173).
-
-38
-
-741.01
-
-Bundesgesetz
-
+der Geschädigten aus Personen- und Sachschäden von der Haftpflichtversicherung gedeckt werden müssen.98
 4 Aus der Versicherung können ausgeschlossen werden:
 
-a.108 Ansprüche aus Sachschäden des Ehegatten, der eingetragenen
+a.99 Ansprüche aus Sachschäden des Ehegatten, der eingetragenen
 Partnerin oder des eingetragenen Partners des Radfahrers, seiner Verwandten in auf- und absteigender Linie sowie seiner
 mit ihm in gemeinsamem Haushalt lebenden Geschwister;
 b.
@@ -2488,9 +2386,27 @@ setzen oder aufhören.
 6 Der Versicherer hat den Rückgriff auf den eigenmächtigen Benützer
 
 des Fahrrades oder des Kennzeichens.
+96
+97
+98
+99
+
+SR 220
+SR 220
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1976
+(AS 1975 1257 1857 Ziff. III; BBl 1973 II 1173).
+Fassung gemäss Anhang Ziff. 26 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+
+37
+
+741.01
+
+Strassenverkehr
+
 7 Die Artikel 65 und 66 gelten sinngemäss.
 
-Art. 71109
+Art. 71100
 Unternehmen
 des Motorfahrzeuggewerbes
 
@@ -2517,22 +2433,9 @@ Bundesrat kann weitere Veranstaltungen einbeziehen.
 
 Veranstalter haften in sinngemässer Anwendung der Bestimmungen über die Haftung der Motorfahrzeughalter für den Schaden,
 der durch Fahrzeuge der Teilnehmer oder Begleitfahrzeuge oder
-
-108
-
-Fassung gemäss Anhang Ziff. 26 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-109 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1976
-(AS 1975 1257 1857 Ziff. III; BBl 1973 II 1173).
-
-39
-
-741.01
-
-Strassenverkehr
-
 andere im Dienst der Veranstaltung verwendete Fahrzeuge verursacht
 wird.
+
 3 Die Haftung für Schäden der Rennfahrer und ihrer Mitfahrer sowie
 
 an den im Dienst der Veranstaltung verwendeten Fahrzeugen richtet
@@ -2546,6 +2449,17 @@ fest; diese darf jedoch nicht geringer sein als bei der ordentlichen Versicherun
 
 durch die ordentliche Versicherung des schadenstiftenden Motorfahrzeuges oder Fahrrades gedeckt werden, so hat der Versicherer den
 Rückgriff auf die Haftpflichtigen, die wussten oder bei pflichtgemässer Aufmerksamkeit wissen konnten, dass eine besondere Versicherung für das Rennen fehlte.
+100
+
+38
+
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1976
+(AS 1975 1257 1857 Ziff. III; BBl 1973 II 1173).
+
+741.01
+
+Bundesgesetz
+
 Art. 73
 Motorfahrzeuge
 und Fahrräder
@@ -2563,30 +2477,17 @@ der beim Gebrauch dieser Fahrräder verursachten Schäden wie Versicherer ein, w
 3 Bund und Kantone regulieren nach den für die Haftpflichtversiche-
 
 rung geltenden Bestimmungen die Schäden, die durch Motorfahrzeuge, Anhänger und Fahrräder verursacht werden, für die sie haften. Sie
-teilen der Auskunftsstelle (Art. 79a) mit, welche Stellen für die Schadenregulierung zuständig sind.110
-Art. 74111
+teilen der Auskunftsstelle (Art. 79a) mit, welche Stellen für die Schadenregulierung zuständig sind.101
+Art. 74102
 Nationales
 Versicherungsbüro
-
-110
 
 1 Die
 
 in der Schweiz zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassenen Versicherungseinrichtungen bilden und
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 222 228; BBl 2002 4397).
-111 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 222 228; BBl 2002 4397).
-
-40
-
-741.01
-
-Bundesgesetz
-
 betreiben gemeinsam das Nationale Versicherungsbüro, das eigene
 Rechtspersönlichkeit hat.
+
 2 Das Nationale Versicherungsbüro hat folgende Aufgaben:
 
 a.
@@ -2616,11 +2517,24 @@ b.
 die Koordination der Leistungen der Sozialversicherungen mit
 den Schadenersatzleistungen des Nationalen Versicherungsbüros.
 
+101
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 222 228; BBl 2002 4397).
+102 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 222 228; BBl 2002 4397).
+
+39
+
+741.01
+
+Strassenverkehr
+
 4 Er kann den Arrest zur Sicherung von Ersatzansprüchen für Schäden,
 
 die durch ausländische Motorfahrzeuge oder Anhänger verursacht
 werden, ausschliessen oder beschränken.
-Art. 75112
+Art. 75103
 Strolchenfahrten
 
 1 Wer
@@ -2638,19 +2552,7 @@ Kenntnis hatte oder bei pflichtgemässer Aufmerksamkeit haben konnte.
 3 Der Versicherer darf den Halter nicht finanziell belasten, wenn die-
 
 sen an der Entwendung keine Schuld trifft.
-
-112
-
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1976
-(AS 1975 1257 1857 Ziff. III; BBl 1973 II 1173).
-
-41
-
-741.01
-
-Strassenverkehr
-
-Art. 76113
+Art. 76104
 Nationaler
 Garantiefonds
 
@@ -2681,6 +2583,8 @@ Er betreibt die Entschädigungsstelle nach Artikel 79d.
 
 3 Der Bundesrat regelt:
 
+103
+
 a.
 
 die Aufgaben des Nationalen Garantiefonds nach Absatz 2;
@@ -2688,6 +2592,17 @@ die Aufgaben des Nationalen Garantiefonds nach Absatz 2;
 b.
 
 einen Selbstbehalt des Geschädigten für Sachschäden;
+
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1976
+(AS 1975 1257 1857 Ziff. III; BBl 1973 II 1173).
+104 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 222 228; BBl 2002 4397).
+
+40
+
+741.01
+
+Bundesgesetz
 
 c.
 
@@ -2714,33 +2629,21 @@ im Ausland wohnhaften ausländischen Geschädigten bei fehlender Reziprozität b
 
 Nationale Garantiefonds für die von ihm gedeckten gleichartigen
 Schadensposten in die Rechte des Geschädigten ein.
-
-113
-
-42
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 222 228; BBl 2002 4397).
-
-741.01
-
-Bundesgesetz
-
-Art. 76a114
+Art. 76a105
 Finanzierung,
 Durchführung
 
 1 Der Halter eines Motorfahrzeuges leistet jährlich je einen Beitrag
 
-nach der Art des versicherten Risikos, der zur Deckung des Aufwandes nach den Artikeln 74, 76, 79a und 79d bestimmt ist.115
+nach der Art des versicherten Risikos, der zur Deckung des Aufwandes nach den Artikeln 74, 76, 79a und 79d bestimmt ist.106
 2 Das nationale Versicherungsbüro und der nationale Garantiefonds
 
 bestimmen diese Beiträge; sie bedürfen der Genehmigung durch das
-Bundesamt für Privatversicherungswesen.116
+Bundesamt für Privatversicherungswesen.107
 3 Die
 
 Motorfahrzeug-Haftpflichtversicherer erheben diese Beiträge
-gleichzeitig mit der Prämie.117
+gleichzeitig mit der Prämie.108
 
 4 Der Bund sowie seine Betriebe und Anstalten sind von der Beitrags-
 
@@ -2750,7 +2653,25 @@ insoweit beitragspflichtig, als ihre Fahrzeuge versichert sind.
 5 Der Bundesrat bestimmt die Einzelheiten; er regelt namentlich die
 
 Berechnungsgrundlagen für den Beitrag und dessen Genehmigung.
-Art. 76b118
+
+105
+
+Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981
+(AS 1980 1509; BBl 1980 I 477). Siehe auch Art. 108 hiernach.
+106 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 222 228; BBl 2002 4397).
+107 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5462 5464; BBl 1995 I 49).
+108 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5462 5464; BBl 1995 I 49).
+
+41
+
+741.01
+
+Strassenverkehr
+
+Art. 76b109
 1 Geschädigte haben ein Forderungsrecht unmittelbar gegen das NatioGemeinsame
 Bestimmungen
 für das Nationale nale Versicherungsbüro und den Nationalen Garantiefonds.
@@ -2770,30 +2691,7 @@ zu lassen.
 können:
 a.
 
-114
-115
-116
-117
-118
-
 ihre Mitglieder oder Dritte mit der Erfüllung der ihnen obliegenden Aufgaben betrauen und einen geschäftsführenden Versicherer bezeichnen;
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981
-(AS 1980 1509; BBl 1980 I 477). Siehe auch Art. 108 hiernach.
-Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 222 228; BBl 2002 4397).
-Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5462 5464; BBl 1995 I 49).
-Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5462 5464; BBl 1995 I 49).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 222 228; BBl 2002 4397).
-
-43
-
-741.01
-
-Strassenverkehr
 
 b.
 
@@ -2818,13 +2716,25 @@ Art. 77
 Nichtversicherte
 Fahrzeuge
 
+109
+
+42
+
 1 Wenn ein Kanton Fahrzeugausweise und Kontrollschilder für Motor-
 
 fahrzeuge oder Kennzeichen für Fahrräder abgibt, ohne dass die vorgeschriebene Versicherung besteht, haftet er im Rahmen der gesetzlichen Mindestversicherung für den Schaden, für den die Halter der
 Motorfahrzeuge oder die Radfahrer aufzukommen haben. Er haftet in
 gleicher Weise, wen n er es versäumt, Fahrzeugausweis und Kontrollschilder innert 60 Tagen nach der Meldung des Versicherers im Sinne
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 222 228; BBl 2002 4397).
+
+741.01
+
+Bundesgesetz
+
 von Artikel 68 oder nach der Meldung des Halters über die endgültige
-Ausserverkehrsetzung eines Fahrzeuges einzuziehen.119
+Ausserverkehrsetzung eines Fahrzeuges einzuziehen.110
 2 Der Kanton oder sein Versicherer hat den Rückgriff gegen den Hal-
 
 ter, der nicht im guten Glauben war, er sei durch die vorgeschriebene
@@ -2833,21 +2743,9 @@ Versicherung gedeckt.
 
 zeugausweisen und Kontrollschildern oder Fahrradkennzeichen durch
 den Bund.
-
-119
-
-44
-
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit
-1. Febr. 1991 (AS 1991 71 77; BBl 1986 III 209).
-
-741.01
-
-Bundesgesetz
-
-Art. 78120
-Art. 79121
-Art. 79a122
+Art. 78111
+Art. 79112
+Art. 79a113
 Auskunftsstelle
 
 1 Die Auskunftsstelle erteilt Geschädigten und Sozialversicherungen
@@ -2858,7 +2756,7 @@ geltend machen können.
 3 Er kann Behörden und Private verpflichten, der Auskunftsstelle die
 
 erforderlichen Daten zur Verfügung zu stellen.
-Art. 79b123
+Art. 79b114
 Schadenregulierungsbeauftragte
 
 1 In
@@ -2876,9 +2774,31 @@ Staaten verpflichten.
 sind natürliche oder juristische
 Personen, die in ihrem Tätigkeitsstaat Versicherungseinrichtungen mit
 Sitz in einem anderen Staat vertreten. Sie bearbeiten und regulieren
+
+110
+111
+112
+113
+114
+
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit
+1. Febr. 1991 (AS 1991 71 77; BBl 1986 III 209).
+Aufgehoben durch Ziff. 7 des Anhangs zum BG vom 20. März 1981 über die
+Unfallversicherung (SR 832.20).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 222; BBl 2002 4397).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 222 228; BBl 2002 4397).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 222 228; BBl 2002 4397).
+
+43
+
+741.01
+
+Strassenverkehr
+
 nach Artikel 79c Haftpflichtansprüche, die Geschädigte mit Wohnsitz
 in ihrem Tätigkeitsstaat gegen die von ihnen vertretene Versicherungseinrichtung erheben.
-
 4 Sie müssen:
 
 a.
@@ -2890,22 +2810,6 @@ b.
 über ausreichende Befugnisse verfügen, um die Versicherungseinrichtung gegenüber Geschädigten zu vertreten und
 deren Schadenersatzansprüche in vollem Umfang zu befriedigen;
 
-120
-
-Aufgehoben durch Ziff. 7 des Anhangs zum BG vom 20. März 1981 über die
-Unfallversicherung (SR 832.20).
-121 Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 222; BBl 2002 4397).
-122 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 222 228; BBl 2002 4397).
-123 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 222 228; BBl 2002 4397).
-
-45
-
-741.01
-
-Strassenverkehr
-
 c.
 
 in der Lage sein, die Fälle in der Amtssprache beziehungsweise den Amtssprachen ihrer Tätigkeitsstaaten zu bearbeiten.
@@ -2913,7 +2817,7 @@ in der Lage sein, die Fälle in der Amtssprache beziehungsweise den Amtssprachen
 5 Sie können auf Rechnung einer oder mehrerer Versicherungseinrich-
 
 tungen tätig sein.
-Art. 79c124
+Art. 79c115
 Schadenregulierung
 
 1 Die
@@ -2942,10 +2846,20 @@ Ersatzforderung bei der vom Geschädigten angegangenen Stelle.
 
 von Verzugszinsen. Weitergehende Ansprüche des Geschädigten
 bleiben vorbehalten.
-Art. 79d125
-Entschädigungsstelle
 
-124
+115
+
+44
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 222 228; BBl 2002 4397).
+
+741.01
+
+Bundesgesetz
+
+Art. 79d116
+Entschädigungsstelle
 
 1 Geschädigte mit Wohnsitz in der Schweiz können ihre Haftpflichtan-
 
@@ -2965,20 +2879,9 @@ c.
 
 sie in einem ausländischen Staat, dessen nationales Versicherungsbüro dem System der grünen Karte beigetreten ist, durch
 ein Motorfahrzeug geschädigt worden sind, das nicht ermittelt
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 222 228; BBl 2002 4397).
-125 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 222 228; BBl 2002 4397).
-
-46
-
-741.01
-
-Bundesgesetz
-
 werden kann oder dessen Versicherer nicht innert zweier
 Monate ermittelt werden kann.
+
 2 Keine Ansprüche gegen die Entschädigungsstelle bestehen, wenn die
 
 geschädigte Person:
@@ -2991,7 +2894,7 @@ b.
 
 einen Schadenersatzanspruch direkt an den ausländischen Versicherer gerichtet und dieser innert dreier Monate eine begründete Antwort erteilt hat.
 
-Art. 79e126
+Art. 79e117
 Reziprozität
 
 1 Die Artikel 79a–79d sind gegenüber einem anderen Staat nur
@@ -3002,43 +2905,38 @@ gewährt.
 Staaten, welche Gegenrecht gewähren.
 
 4. Abschnitt: Verhältnis zu andern Versicherungen
-Art. 80127
+Art. 80118
 Obligatorische
 Unfallversicherung
 
 Geschädigten, die nach dem Unfallversicherungsgesetz vom 20. März
-1981128 versichert sind, bleiben die Ansprüche aus diesem Gesetz
+1981119 versichert sind, bleiben die Ansprüche aus diesem Gesetz
 gewahrt.
-Art. 81129
 
-Militärversicherung
-
-126
-127
-128
-129
-130
-
-Wird ein Versicherter der Militärversicherung durch ein Militärfahrzeug verletzt oder getötet, so hat der Bund den Schaden ausschliesslich
-nach dem Bundesgesetz vom 19. Juni 1992130 über die Militärversicherung zu decken.
+116
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 222 228; BBl 2002 4397).
-Fassung gemäss Anhang Ziff. 4 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+117 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 222 228; BBl 2002 4397).
+118 Fassung gemäss Anhang Ziff. 4 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 832.20
-Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 1992 über die Militärversicherung,
-in Kraft seit 1. Jan. 1994 (SR 833.1).
-SR 833.1
+119 SR 832.20
 
-47
+45
 
 741.01
 
 Strassenverkehr
 
+Art. 81120
+Militärversicherung
+
+Wird ein Versicherter der Militärversicherung durch ein Militärfahrzeug verletzt oder getötet, so hat der Bund den Schaden ausschliesslich
+nach dem Bundesgesetz vom 19. Juni 1992121 über die Militärversicherung zu decken.
+
 5. Abschnitt: Gemeinsame Bestimmungen
-Art. 82131
+Art. 82122
 Versicherer
 
 Die durch dieses Gesetz vorgeschriebenen Versicherungen sind bei
@@ -3064,32 +2962,32 @@ fall Haftpflichtigen und die übrigen in diesem Gesetz vorgesehenen
 Rückgriffsrechte verjähren in zwei Jahren vom Tag hinweg, an dem
 die zugrunde liegende Leistung vollständig erbracht und der Pflichtige
 bekannt wurde.
-4 Im Übrigen gilt das Obligationenrecht132.
+4 Im Übrigen gilt das Obligationenrecht123.
 
-Art. 84133
-Art. 85134
-Art. 86
-Beweiswürdigung
+120
 
-131
-
-Bei Streitigkeiten über Ansprüche aus Motorfahrzeug- und Fahrradunfällen beurteilt der Richter die Tatsachen, ohne an Beweisregeln des
-kantonalen Prozessrechtes gebunden zu sein.
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994
+Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 1992 über die Militärversicherung,
+in Kraft seit 1. Jan. 1994 (SR 833.1).
+121 SR 833.1
+122 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994
 (AS 1993 3330, 1994 815; BBl 1993 I 805).
-132 SR 220
-133 Aufgehoben durch Anhang Ziff. 17 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-134 Aufgehoben durch Ziff. I Bst. d des Anhangs zum IPRG vom 18. Dez. 1987 (SR 291).
+123 SR 220
 
-48
+46
 
 741.01
 
 Bundesgesetz
 
+Art. 84124
+Art. 85125
+Art. 86
+Beweiswürdigung
+
+Bei Streitigkeiten über Ansprüche aus Motorfahrzeug- und Fahrradunfällen beurteilt der Richter die Tatsachen, ohne an Beweisregeln des
+kantonalen Prozessrechtes gebunden zu sein.
 Art. 87
+
 Vereinbarungen
 
 1 Vereinbarungen, welche die Haftpflicht nach diesem Gesetz weg-
@@ -3122,40 +3020,35 @@ Händlerschildern, Wechselschildern und in ähnlichen Fällen.
 
 eines Fahrzeugs, eines Unternehmens oder einer sportlichen Veranstaltung unter die Haftpflichtbestimmungen dieses Gesetzes und unter die
 Versicherungspflicht kann nach den allgemeinen Bestimmungen über
-die Bundesrechtspflege Beschwerde geführt werden.135
+die Bundesrechtspflege Beschwerde geführt werden.126
+
+124
+
+Aufgehoben durch Anhang Ziff. 17 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+125 Aufgehoben durch Ziff. I Bst. d des Anhangs zum IPRG vom 18. Dez. 1987 (SR 291).
+126 Fassung gemäss Anhang Ziff. 73 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+47
+
+741.01
+
+Strassenverkehr
 
 V. Titel: Strafbestimmungen
 Art. 90
 Verletzung der
 Verkehrsregeln
 
-1. Wer Verkehrsregeln dieses Gesetzes oder der Vollziehungsvorschriften des Bundesrates verletzt, wird mit Busse136 bestraft.
-2.137 Wer durch grobe Verletzung der Verkehrsregeln eine ernstliche
+1. Wer Verkehrsregeln dieses Gesetzes oder der Vollziehungsvorschriften des Bundesrates verletzt, wird mit Busse127 bestraft.
+2.128 Wer durch grobe Verletzung der Verkehrsregeln eine ernstliche
 Gefahr für die Sicherheit anderer hervorruft oder in Kauf nimmt, wird
-mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe138 bestraft.
-
-135
-
-Fassung gemäss Anhang Ziff. 73 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-136 Ausdruck gemäss Anhang Ziff. 2 Abs. 1 des BG vom 13. Dez. 2002, in Kraft seit
-1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). Diese Änd. ist im ganzen Erlass
-berücksichtigt.
-137 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
-138 Ausdruck gemäss Anhang Ziff. 2 Abs. 2 des BG vom 13. Dez. 2002, in Kraft seit
-1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). Diese Änd. ist im ganzen Erlass
-berücksichtigt.
-
-49
-
-741.01
-
-Strassenverkehr
-
-3.139 Artikel 237 Ziffer 2 des Strafgesetzbuches140 findet in diesen
+mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe129 bestraft.
+3.130 Artikel 237 Ziffer 2 des Strafgesetzbuches131 findet in diesen
 Fällen keine Anwendung.
-Art. 91141
+Art. 91132
+
 Fahren in
 fahrunfähigem
 Zustand
@@ -3171,11 +3064,23 @@ führt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 3 Wer in fahrunfähigem Zustand ein motorloses Fahrzeug führt, wird
 
 mit Busse bestraft.
-Art. 91a142
+Art. 91a133
 Vereitelung von
 Massnahmen zur
 Feststellung der
 Fahrunfähigkeit
+
+127
+
+128
+129
+
+130
+131
+132
+133
+
+48
 
 1 Wer sich als Motorfahrzeugführer vorsätzlich einer Blutprobe, einer
 
@@ -3184,12 +3089,33 @@ Voruntersuchung, die angeordnet wurde oder mit deren Anordnung
 gerechnet werden musste, oder einer zusätzlichen ärztlichen Untersuchung widersetzt oder entzogen oder den Zweck dieser Massnahmen
 vereitelt hat, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
 bestraft.
+
+Ausdruck gemäss Anhang Ziff. 2 Abs. 1 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). Diese Änd. ist im ganzen Erlass
+berücksichtigt.
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+Ausdruck gemäss Anhang Ziff. 2 Abs. 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). Diese Änd. ist im ganzen Erlass
+berücksichtigt.
+Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+SR 311.0
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+
+741.01
+
+Bundesgesetz
+
 2 Hat der Täter ein motorloses Fahrzeug geführt oder war er als Stras-
 
 senbenützer an einem Unfall beteiligt, so ist die Strafe Busse.
 Art. 92
 Pflichtwidriges
-Verhalten bei
+verhalten bei
 Unfall
 
 1 Wer bei einem Unfall die Pflichten verletzt, die ihm dieses Gesetz
@@ -3199,24 +3125,8 @@ auferlegt, wird mit Busse bestraft.
 
 ein Fahrzeugführer, der bei einem Verkehrsunfall einen
 Menschen getötet oder verletzt hat, die Flucht, so wird er mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
-
-139
-
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
-140 SR 311.0
-141 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-142 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-
-50
-
-741.01
-
-Bundesgesetz
-
 Art. 93
+
 Nicht betriebssichere Fahrzeuge
 
 1. Wer vorsätzlich die Betriebssicherheit eines Fahrzeuges beeinträchtigt, sodass die Gefahr eines Unfalles entsteht, wird mit Freiheitsstrafe
@@ -3242,38 +3152,27 @@ Bestrafung nur auf Antrag; die Strafe ist Busse.
 2. Wer ein ihm anvertrautes Motorfahrzeug zu Fahrten verwendet, zu
 denen er offensichtlich nicht ermächtigt ist, wird auf Antrag mit Busse
 bestraft.
-3. Wer ein Fahrrad unberechtigt verwendet, wird mit Busse bestraft.143 Ist der Täter ein Angehöriger oder Familiengenosse des
+3. Wer ein Fahrrad unberechtigt verwendet, wird mit Busse bestraft.134 Ist der Täter ein Angehöriger oder Familiengenosse des
 Besitzers, so erfolgt die Bestrafung nur auf Antrag.
-4. Der Artikel 141 des Strafgesetzbuches144 findet in diesen Fällen
-keine Anwendung145
-Art. 95
+4. Der Artikel 141 des Strafgesetzbuches135 findet in diesen Fällen
+keine Anwendung136
 
-Fahren ohne
-Führerausweis
-oder trotz
-Entzug146
-
-1. Wer ohne den erforderlichen Führerausweis ein Motorfahrzeug
-führt,
-wer die mit dem Ausweis im Einzelfall verbundenen Beschränkungen
-oder Auflagen missachtet,
-
-143
-
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
-(AS 1991 71 77; BBl 1986 III 209).
-144 SR 311.0
-145 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-146 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-
-51
+49
 
 741.01
 
 Strassenverkehr
 
+Art. 95
+Fahren ohne
+Führerausweis
+oder trotz
+Entzug137
+
+1. Wer ohne den erforderlichen Führerausweis ein Motorfahrzeug
+führt,
+wer die mit dem Ausweis im Einzelfall verbundenen Beschränkungen
+oder Auflagen missachtet,
 wer ein Motorfahrzeug einem Führer überlässt, von dem er weiss oder
 bei pflichtgemässer Aufmerksamkeit wissen kann, dass er den erforderlichen Ausweis nicht hat,
 wer ohne Lernfahrausweis oder ohne die vorgeschriebene Begleitung
@@ -3284,11 +3183,12 @@ wer ohne Fahrlehrerausweis berufsmässig Fahrunterricht erteilt,
 wird mit Busse bestraft.
 2. Wer ein Motorfahrzeug führt, obwohl ihm der Lernfahr- oder
 Führerausweis verweigert, entzogen oder aberkannt wurde, wird mit
-Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.147
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.138
 3. Wer ein Fahrrad führt, obwohl ihm das Rad fahren untersagt wurde,
-wird mit Busse bestraft.148
-4. Wer ein Fuhrwerk führt, obwohl ihm das Führen eines Tierfuhrwerkes untersagt wurde, wird mit Busse bestraft.149
+wird mit Busse bestraft.139
+4. Wer ein Fuhrwerk führt, obwohl ihm das Führen eines Tierfuhrwerkes untersagt wurde, wird mit Busse bestraft.140
 Art. 96
+
 Fahren ohne
 Fahrzeugausweis
 
@@ -3297,39 +3197,41 @@ wer ohne Bewilligung Fahrten durchführt, die nach diesem Gesetz
 einer Bewilligung bedürfen,
 wer die mit dem Fahrzeugausweis oder der Bewilligung von Gesetzes
 wegen oder im Einzelfall verbundenen Beschränkungen oder Auflagen, namentlich über das zulässige Gesamtgewicht, missachtet,
-wird mit Busse bestraft.
-2.150 Wer ein Motorfahrzeug führt, obwohl er weiss oder bei pflichtgemässer Aufmerksamkeit wissen könnte, dass die vorgeschriebene
-Haftpflichtversicherung nicht besteht, wird mit Freiheitsstrafe bis zu
-drei Jahren oder Geldstrafe bestraft.151 Mit der Freiheitsstrafe ist eine
-Geldstrafe zu verbinden.152
 
-147
-148
-149
-150
-151
-152
+134
+135
+136
+137
+138
+139
+140
 
-52
+50
 
+Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
+(AS 1991 71 77; BBl 1986 III 209).
+SR 311.0
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5462 5464; BBl 1995 I 49).
-Fassung des Teilsatzes gemäss Anhang Ziff. 2 des BG vom 13. Dez. 2002, in Kraft seit
-1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-Satz eingefügt durch Anhang Ziff. 2 des BG vom 13. Dez. 2002, in Kraft seit
-1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 
 741.01
 
 Bundesgesetz
 
-In leichten Fällen ist die Strafe Geldstrafe.153
+wird mit Busse bestraft.
+2.141 Wer ein Motorfahrzeug führt, obwohl er weiss oder bei pflichtgemässer Aufmerksamkeit wissen könnte, dass die vorgeschriebene
+Haftpflichtversicherung nicht besteht, wird mit Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe bestraft.142 Mit der Freiheitsstrafe ist eine
+Geldstrafe zu verbinden.143
+In leichten Fällen ist die Strafe Geldstrafe.144
 3. Der Halter oder wer an seiner Stelle über das Fahrzeug verfügt,
 untersteht den gleichen Strafandrohungen, wenn er von der Widerhandlung Kenntnis hatte oder bei pflichtgemässer Aufmerksamkeit
 haben konnte.
@@ -3354,10 +3256,32 @@ verwendet,
 wer sich vorsätzlich Kontrollschilder oder Fahrradkennzeichen widerrechtlich aneignet, um sie zu verwenden oder andern zum Gebrauch zu
 überlassen,
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
-2. Die besondern Bestimmungen des Strafgesetzbuches154 finden in
+2. Die besondern Bestimmungen des Strafgesetzbuches145 finden in
 diesen Fällen keine Anwendung.
-Art. 98
 
+141
+142
+143
+144
+145
+
+Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5462 5464; BBl 1995 I 49).
+Fassung des Teilsatzes gemäss Anhang Ziff. 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Satz eingefügt durch Anhang Ziff. 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+Fassung des Satzes gemäss Anhang Ziff. 2 des BG vom 13. Dez. 2002, in Kraft seit
+1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+SR 311.0
+
+51
+
+741.01
+
+Strassenverkehr
+
+Art. 98
 Signale und
 Markierungen
 
@@ -3367,20 +3291,8 @@ wer eine von ihm unabsichtlich verursachte Beschädigung eines Signals nicht der
 wer ohne behördliche Ermächtigung ein Signal oder eine Markierung
 anbringt,
 wird mit Busse bestraft.
-
-153
-
-Fassung des Satzes gemäss Anhang Ziff. 2 des BG vom 13. Dez. 2002, in Kraft seit
-1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-154 SR 311.0
-
-53
-
-741.01
-
-Strassenverkehr
-
 Art. 99
+
 Weitere Widerhandlungen
 
 1. Wer Fahrzeuge, Bestandteile oder Ausrüstungsgegenstände, die der
@@ -3390,46 +3302,44 @@ Handel bringt, wird mit Busse bestraft.
 Motorfahrzeuganhängers von einem andern Halter oder nach Verlegung des Standortes in einen andern Kanton nicht fristgemäss einen
 neuen Fahrzeugausweis einholt, wird mit Busse bis zu 100 Franken
 bestraft.
-3.155 Der Fahrzeugführer, der die erforderlichen Ausweise oder
+3.146 Der Fahrzeugführer, der die erforderlichen Ausweise oder
 Bewilligungen nicht mit sich führt, wird mit Busse bestraft.
-3.bis 156 Wer sich weigert, den Kontrollorganen auf Verlangen die
+3.bis 147 Wer sich weigert, den Kontrollorganen auf Verlangen die
 erforderlichen Ausweise oder Bewilligungen vorzuweisen, wird mit
 Busse bestraft.
-4. Wer auf einem Fahrrad fährt, das nicht mit gültigem Kennzeichen
+4.Wer auf einem Fahrrad fährt, das nicht mit gültigem Kennzeichen
 versehen ist,
 wer einem andern, namentlich einem Kind, ein Fahrrad ohne gültiges
 Kennzeichen zum Fahren überlässt,
 wird mit Busse bestraft.
-5.157 Wer die besonderen Warnsignale der Feuerwehr, der Sanität, der
+5.148 Wer die besonderen Warnsignale der Feuerwehr, der Sanität, der
 Polizei, des Zolls oder der Bergpost nachahmt,
 wer sich die Verwendung von Kennzeichen der Verkehrspolizei anmasst,
 wird mit Haft oder mit Busse bestraft.
-6. Wer unerlaubterweise an Motorfahrzeugen Lautsprecher verwendet, wird mit Busse bestraft.
-7. Wer unerlaubterweise motor- oder radsportliche Veranstaltungen
-oder Versuchsfahrten durchführt oder bei bewilligten Veranstaltungen
-dieser Art die verlangten Sicherheitsmassnahmen nicht trifft, wird mit
-Busse bestraft.
-8.158 Wer Geräte oder Vorrichtungen, welche die behördliche Kontrolle des Strassenverkehrs erschweren, stören oder unwirksam
-machen können, in Verkehr bringt, erwirbt, in Fahrzeuge einbaut,
-darin mitführt, an ihnen befestigt oder in irgendeiner Form verwendet,
 
-155
+146
 
 Fassung gemäss Ziff. II des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
 (AS 1996 1075 1077; BBl 1993 III 769).
-156 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+147 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
-157 Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
+148 Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
 1. Mai 2007 (SR 631.0).
-158 Eingefügt durch Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
-(AS 1991 71 77; BBl 1986 III 209).
 
-54
+52
 
 741.01
 
 Bundesgesetz
 
+6. Wer unerlaubterweise an Motorfahrzeugen Lautsprecher verwendet, wird mit Busse bestraft.
+7. Wer unerlaubterweise motor- oder radsportliche Veranstaltungen
+oder Versuchsfahrten durchführt oder bei bewilligten Veranstaltungen
+dieser Art die verlangten Sicherheitsmassnahmen nicht trifft, wird mit
+Busse bestraft.
+8.149 Wer Geräte oder Vorrichtungen, welche die behördliche Kontrolle des Strassenverkehrs erschweren, stören oder unwirksam
+machen können, in Verkehr bringt, erwirbt, in Fahrzeuge einbaut,
+darin mitführt, an ihnen befestigt oder in irgendeiner Form verwendet,
 wer beim Anpreisen von solchen Geräten oder Vorrichtungen mitwirkt,
 wird mit Busse bestraft.
 Art. 100
@@ -3437,11 +3347,11 @@ Strafbarkeit
 
 1. Bestimmt es dieses Gesetz nicht ausdrücklich anders, so ist auch
 die fahrlässige Handlung strafbar.
-In besonders leichten Fällen wird von der Strafe Umgang genommen.159
+In besonders leichten Fällen wird von der Strafe Umgang genommen.150
 2. Der Arbeitgeber oder Vorgesetzte, der eine nach diesem Gesetz
 strafbare Handlung des Motorfahrzeugführers veranlasst oder nicht
 nach seinen Möglichkeiten verhindert hat, untersteht der gleichen
-Strafandrohung wie der Führer.160
+Strafandrohung wie der Führer.151
 Ist für die Tat nur Busse angedroht, so kann der Richter den Führer
 milder bestrafen oder von seiner Bestrafung Umgang nehmen, wenn
 die Umstände es rechtfertigen.
@@ -3449,12 +3359,27 @@ die Umstände es rechtfertigen.
 Übernahme der Begleitung oblagen.
 Der Fahrschüler ist verantwortlich, soweit er eine Widerhandlung nach
 dem Stand seiner Ausbildung hätte vermeiden können.
-4.161 Der Führer eines Feuerwehr-, Sanitäts-, Polizei- oder Zollfahrzeuges ist auf einer dringlichen Dienstfahrt wegen Missachtung der
+
+149
+
+Eingefügt durch Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
+(AS 1991 71 77; BBl 1986 III 209).
+150 Fassung des zweiten Satzes durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
+1. Jan. 2005 (AS 2002 2767, 2004 2849; BBl 1999 4462).
+151 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257, SR 741.011 Art. 1; BBl 1973 II 1173).
+
+53
+
+741.01
+
+Strassenverkehr
+
+4.152 Der Führer eines Feuerwehr-, Sanitäts-, Polizei- oder Zollfahrzeuges ist auf einer dringlichen Dienstfahrt wegen Missachtung der
 Verkehrsregeln und der besonderen Anordnungen für den Verkehr
 nicht strafbar, sofern er die erforderlichen Warnsignale gab und alle
 Sorgfalt beobachtete, die nach den besonderen Verhältnissen erforderlich war.
 Art. 101
-
 Widerhandlungen im
 Ausland
 
@@ -3466,31 +3391,16 @@ Strassenverkehr begeht und am Tatort strafbar ist, wird auf Ersuchen
 der zuständigen ausländischen Behörde in der Schweiz verfolgt, sofern
 er in der Schweiz wohnt und sich hier aufhält und sich der ausländischen Strafgewalt nicht unterzieht.
 
-159
-
-Fassung des zweiten Satzes durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
-1. Jan. 2005 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-160 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257, SR 741.011 Art. 1; BBl 1973 II 1173).
-161 Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (SR 631.0).
-
-55
-
-741.01
-
-Strassenverkehr
-
 2 Der Richter wendet die schweizerischen Strafbestimmungen an, ver-
 
 hängt jedoch keine Freiheitsstrafe, wenn das Recht des Begehungsortes keine solche androht.
-Art. 102162
+Art. 102153
 Verhältnis zu
 andern Strafgesetzen
 
 1 Die
 
-allgemeinen Bestimmungen des Strafgesetzbuches163 sind
+allgemeinen Bestimmungen des Strafgesetzbuches154 sind
 anwendbar, soweit dieses Gesetz keine abweichenden Vorschriften
 enthält.
 
@@ -3512,6 +3422,20 @@ ten zu diesem Gesetz Busse androhen.
 Entscheide, die nicht in das eidgenössische Strafregister eingetragen
 werden.
 
+152
+
+Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (SR 631.0).
+153 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257, SR 741.011 Art. 1; BBl 1973 II 1173).
+154 SR 311.0
+
+54
+
+741.01
+
+Bundesgesetz
+
 VI. Titel: Ausführungs- und Schlussbestimmungen
 Art. 104
 Meldungen
@@ -3524,39 +3448,16 @@ könnten, der zuständigen Behörde Kenntnis zu geben.
 
 verkehrsunfälle in anonymisierter Form schriftlich oder auf elektronischem Weg dem Bundesamt für Statistik. Dieses erfasst die Daten für
 statistische Zwecke. Im Übrigen ist das Bundesstatistikgesetz vom
-9. Oktober 1992164 anwendbar.165
-3 ...166
-4 ...167
-
-162
-163
-164
-165
-166
-167
-
-56
-
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257, SR 741.011 Art. 1; BBl 1973 II 1173).
-SR 311.0
-SR 431.01
-Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Okt. 2003
-(AS 2000 2795 3111, 2003 3368; BBl 1997 IV 1293).
-Aufgehoben durch Ziff. I des BG vom 18. Juni 1999 (AS 2000 2795; BBl 1997 IV 1293).
-Aufgehoben durch Ziff. I des BG vom 20. März 1975 (AS 1975 1257; BBl 1973 II 1173).
-
-741.01
-
-Bundesgesetz
-
+9. Oktober 1992155 anwendbar.156
+3 ...157
+4 ...158
 5 Die
 
 Kantone haben, wenn ein zureichendes Interesse glaubhaft
 gemacht wird, die Namen von Fahrzeughaltern und ihre Versicherer
 bekannt zu geben. Das Verzeichnis der Namen der Fahrzeughalter
 kann veröffentlicht werden.
-Art. 104a168
+Art. 104a159
 
 Fahrzeug- und
 Fahrzeughalterregister
@@ -3569,13 +3470,13 @@ siertes Fahrzeug- und Fahrzeughalterregister (MOFIS).
 a.
 
 Kontrolle der Verkehrszulassung, Fahrzeugversicherung, Verzollung und Versteuerung nach Automobilsteuergesetz vom
-21. Juni 1996169;
+21. Juni 1996160;
 
 b.
 
 Erstellung der Fahrzeugstatistik;
 
-c.170 Identifikation des Halters, Verkehrsopferschutz und Fahndung;
+c.161 Identifikation des Halters, Verkehrsopferschutz und Fahndung;
 d.
 
 Belegung und Einmietung der Fahrzeuge für die Armee, den
@@ -3584,7 +3485,33 @@ Zivilschutz und die wirtschaftliche Landesversorgung.
 3 Das Register enthält alle in der Schweiz gegenwärtig und früher
 
 zugelassenen Fahrzeuge, die Namen, Geburtsdaten, Adressen und
-Heimatstaaten der Halter sowie Angaben zu deren Haftpflichtversicherung.171
+
+155
+156
+157
+158
+159
+160
+161
+
+SR 431.01
+Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Okt. 2003
+(AS 2000 2795 3111, 2003 3368; BBl 1997 IV 1293).
+Aufgehoben durch Ziff. I des BG vom 18. Juni 1999 (AS 2000 2795; BBl 1997 IV 1293).
+Aufgehoben durch Ziff. I des BG vom 20. März 1975 (AS 1975 1257; BBl 1973 II 1173).
+Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Okt. 2003
+(AS 2000 2795 3111, 2003 3368; BBl 1997 IV 1293).
+SR 641.51
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+
+55
+
+741.01
+
+Strassenverkehr
+
+Heimatstaaten der Halter sowie Angaben zu deren Haftpflichtversicherung.162
 4 Neben dem für die Führung des Registers zuständigen Bundesamt
 
 bearbeiten folgende Behörden im Register die Personen- und Fahrzeugdaten:
@@ -3609,23 +3536,7 @@ b.
 
 das Bundesamt für Statistik in die Fahrzeugdaten;
 
-168
-
-Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Okt. 2003
-(AS 2000 2795 3111, 2003 3368; BBl 1997 IV 1293).
-169 SR 641.51
-170 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-171 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-
-57
-
-741.01
-
-Strassenverkehr
-
-c.172 das Nationale Versicherungsbüro und der Nationale Garantiefonds, soweit dies zur Erfüllung ihrer Aufgaben erforderlich
+c.163 das Nationale Versicherungsbüro und der Nationale Garantiefonds, soweit dies zur Erfüllung ihrer Aufgaben erforderlich
 ist. Diese sind im Rahmen der Bestimmungen dieses Gesetzes
 befugt, Daten aus dem Register an Dritte weiterzugeben.
 d.
@@ -3662,7 +3573,22 @@ e.
 
 die Organisation und den Betrieb des automatisierten Datensystems;
 
-f.173 die Zusammenarbeit mit den betroffenen Behörden und Organisationen;
+f.164 die Zusammenarbeit mit den betroffenen Behörden und Organisationen;
+162
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+163 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+164 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+
+56
+
+741.01
+
+Bundesgesetz
+
 g.
 
 die Behörden, denen Daten im Einzelfall bekannt gegeben
@@ -3676,35 +3602,18 @@ die Datensicherheit.
 
 welche Aufgaben nach den Absätzen 4 und 5 erfüllen, die Beteiligung
 an Führung und Nutzung des Registers bewilligen.
-Art. 104b174
+Art. 104b165
 Administrativmassnahmen
 Register
 
 1 Das Bundesamt für Strassen führt in Zusammenarbeit mit den Kanto-
 
-nen ein automatisiertes Administrativmassnahmenregister (ADMAS).175
+nen ein automatisiertes Administrativmassnahmenregister (ADMAS).166
 2 Das Register dient der Erfüllung folgender gesetzlicher Aufgaben:
 
 a.
 
-172
-
 Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen;
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-173 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-174 Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2001
-(AS 2000 2795 2798; BBl 1997 IV 1293).
-175 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-
-58
-
-741.01
-
-Bundesgesetz
 
 b.
 
@@ -3718,7 +3627,7 @@ Erstellung der Statistik der Administrativmassnahmen.
 3 Das Register enthält alle von schweizerischen Behörden verfügten
 
 oder von ausländischen Behörden gegen Personen mit Wohnsitz in der
-Schweiz angeordneten Administrativmassnahmen:176
+Schweiz angeordneten Administrativmassnahmen:167
 a.
 
 Verweigerung und Entzug von Ausweisen und Bewilligungen;
@@ -3760,44 +3669,40 @@ j.
 Aufhebung oder Abänderung von Massnahmen nach den
 Buchstaben a–i;
 
-k.177 Verlängerung der Befristung des Führerausweises auf Probe;
-l.178 Verfall des Führerausweises auf Probe;
-m.179 Aufhebung oder Abänderung von Massnahmen nach den
+k.168 Verlängerung der Befristung des Führerausweises auf Probe;
+
+165
+
+Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2001
+(AS 2000 2795 2798; BBl 1997 IV 1293).
+166 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+167 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+168 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+
+57
+
+741.01
+
+Strassenverkehr
+
+l.169 Verfall des Führerausweises auf Probe;
+m.170 Aufhebung oder Abänderung von Massnahmen nach den
 Buchstaben a–l.
 4 Neben dem Bundesamt für Strassen bearbeiten die für die Erteilung
 
 und den Entzug der Ausweise zuständigen Behörden des Bundes und
-der Kantone im Register Personendaten.180
+der Kantone im Register Personendaten.171
 5 Im Rahmen von Verfahren zur Beurteilung von Strassenverkehrs-
 
 widerhandlungen können die Strafverfolgungs- und die Gerichtsbehörden durch ein Abrufverfahren Einsicht in das Register nehmen.
 6 Der Bundesrat legt die Einzelheiten fest, insbesondere:
 
 a.
-176
-177
-178
-179
-180
 
 die Verantwortung für die Datenbearbeitung;
-
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-
-59
-
-741.01
-
-Strassenverkehr
 
 b.
 
@@ -3832,13 +3737,15 @@ die Datensicherheit.
 
 welche Aufgaben nach den Absätzen 4 und 5 erfüllen, die Beteiligung
 an Führung und Nutzung des Registers bewilligen.
-Art. 104c181
+Art. 104c172
 Fahrberechtigungsregister
 
 1 Das Bundesamt für Strassen führt in Zusammenarbeit mit den Kan-
 
 tonen ein automatisiertes Fahrberechtigungsregister (FABER).
 2 Das Register dient der Erfüllung folgender gesetzlicher Aufgaben:
+
+169
 
 a.
 
@@ -3851,6 +3758,21 @@ Kontrolle der zivilen und militärischen Fahrberechtigungen;
 c.
 
 Erstellung der Statistik der Fahrberechtigungen.
+
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+170 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+171 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+172 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003
+(AS 2002 2767 2781; BBl 1999 4462).
+
+58
+
+741.01
+
+Bundesgesetz
 
 3 Das Register enthält:
 
@@ -3876,17 +3798,6 @@ der Kantone im Register Personendaten.
 5 Folgende Stellen können durch ein Abrufverfahren Einsicht in das
 
 Register nehmen:
-181
-
-60
-
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003
-(AS 2002 2767 2781; BBl 1999 4462).
-
-741.01
-
-Bundesgesetz
-
 a.
 
 die Verkehrspolizeien und Zollorgane in die für die Kontrolle
@@ -3936,7 +3847,14 @@ die Datensicherheit.
 
 welche Aufgaben nach den Absätzen 4 und 5 erfüllen, die Beteiligung
 an Führung und Nutzung des Registers bewilligen.
-Art. 104d182
+
+59
+
+741.01
+
+Strassenverkehr
+
+Art. 104d173
 Fahrzeugtypenregister
 
 1 Das
@@ -3969,8 +3887,6 @@ Information der Öffentlichkeit über Daten der Fahrzeugtypen.
 
 3 Das Register enthält:
 
-182
-
 a.
 
 die in der Schweiz genehmigten Fahrzeugtypen;
@@ -3979,15 +3895,6 @@ b.
 
 die auf Grund ausländischer Genehmigung in den Schweizer
 Handel gebrachten Fahrzeugtypen;
-
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Febr. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
-
-61
-
-741.01
-
-Strassenverkehr
 
 c.
 
@@ -4006,6 +3913,10 @@ b.
 die Polizei- und Zollorgane.
 
 5 Der Bundesrat legt die Einzelheiten fest, insbesondere:
+
+173
+
+60
 
 a.
 
@@ -4040,6 +3951,13 @@ h.
 
 die Datensicherheit.
 
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Febr. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
+
+741.01
+
+Bundesgesetz
+
 6 Der Bundesrat kann den Behörden des Fürstentums Liechtenstein,
 
 welche Aufgaben nach Absatz 4 erfüllen, die Beteiligung an der Nutzung des Registers bewilligen.
@@ -4062,13 +3980,6 @@ erteilten Kennzeichens abgelaufen ist.
 4 Die Kantone können die Motorfahrzeuge des Bundes für ihre ausser-
 
 dienstliche Verwendung besteuern. Fahrräder des Bundes sind steuerund gebührenfrei.
-
-62
-
-741.01
-
-Bundesgesetz
-
 5 Die Erhebung von Eingangsgebühren auf ausländischen Motorfahr-
 
 zeugen ist dem Bund vorbehalten. Über die Einführung solcher
@@ -4085,7 +3996,7 @@ des Gesetzes
 1 Der Bundesrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 
 Vorschriften und bezeichnet die zur Durchführung zuständigen eidgenössischen Behörden. Er kann das Bundesamt für Strassen zur
-Regelung von Einzelheiten ermächtigen.183
+Regelung von Einzelheiten ermächtigen.174
 2 Im Übrigen führen die Kantone dieses Gesetz durch. Sie treffen die
 
 dafür notwendigen Massnahmen und bezeichnen die zuständigen kantonalen Behörden.
@@ -4093,9 +4004,21 @@ dafür notwendigen Massnahmen und bezeichnen die zuständigen kantonalen Behörd
 
 über den Strassenverkehr, ausgenommen für Motorfahrzeuge und
 Fahrräder sowie für Eisenbahnfahrzeuge.
+
+174
+
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
+1. April 2003 (AS 2002 2767 2781; BBl 1999 4462).
+
+61
+
+741.01
+
+Strassenverkehr
+
 4 Der Bundesrat kann Fragen der Durchführung dieses Gesetzes durch
 
-Sachverständige oder Fachkommissionen begutachten lassen. ...184
+Sachverständige oder Fachkommissionen begutachten lassen. ...175
 5 Beim Auftreten neuer technischer Erscheinungen auf dem Gebiete
 
 des Strassenverkehrs sowie zur Durchführung zwischenstaatlicher
@@ -4119,40 +4042,44 @@ b.
 
 Bewilligungen vorsehen für Fahrten von schweizerischen und
 ausländischen Fahrzeugen, welche die in Artikel 9 festgelegten
-Gewichte überschreiten; die Bewilligungen erteilt er nur aus-
+Gewichte überschreiten; die Bewilligungen erteilt er nur ausnahmsweise und soweit es die Interessen der Verkehrssicherheit und des Umweltschutzes gestatten.176 177
 
-183
-
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
-1. April 2003 (AS 2002 2767 2781; BBl 1999 4462).
-184 Zweiter und dritter Satz aufgehoben durch Ziff. I des BG vom 14. Dez. 2001
-(AS 2002 2767; BBl 1999 4462).
-
-63
-
-741.01
-
-Strassenverkehr
-
-nahmsweise und soweit es die Interessen der Verkehrssicherheit und des Umweltschutzes gestatten.185 186
 8 Der Bundesrat kann Fahrten ausländischer Fahrzeuge verbieten, kon-
 
 tingentieren, der Bewilligungspflicht unterstellen oder andern
 Beschränkungen unterwerfen, wenn ein ausländischer Staat gegenüber
 schweizerischen Fahrzeugen und deren Führern solche Massnahmen
 anordnet oder strengere Verkehrsvorschriften anwendet als für die
-eigenen Fahrzeuge und deren Führer.187
+eigenen Fahrzeuge und deren Führer.178
+
+175
+
+Zweiter und dritter Satz aufgehoben durch Ziff. I des BG vom 14. Dez. 2001
+(AS 2002 2767; BBl 1999 4462).
+176 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
+1. Febr. 2005 (AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
+177 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+178 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
+
+62
+
+741.01
+
+Bundesgesetz
+
 9 Der Bundesrat kann völkerrechtliche Verträge über den Bau und die
 
 Ausrüstung von Fahrzeugen, die Ausrüstung der Fahrzeugbenützer
 und über die gegenseitige Anerkennung damit zusammenhängender
 Prüfungen abschliessen. Das Eidgenössische Departement für Umwelt,
 Verkehr, Energie und Kommunikation kann Änderungen technischer
-Regelungen zu solchen Verträgen übernehmen, wenn das schweizerische Recht nicht angepasst werden muss.188 Es kann auch Änderungen
+Regelungen zu solchen Verträgen übernehmen, wenn das schweizerische Recht nicht angepasst werden muss.179 Es kann auch Änderungen
 der Anlagen des Europäischen Übereinkommens vom 30. September
-1957189 über die internationale Beförderung gefährlicher Güter auf der
-Strasse übernehmen.190 191
-10 Der Bundesrat kann die Ausführung bestimmter Arbeiten an Fahrzeugen einer Bewilligungspflicht unterstellen, soweit die Verkehrssicherheit oder der Umweltschutz dies erfordern. Er legt die Bewilligungsvoraussetzungen fest und regelt die Aufsicht.192
+1957180 über die internationale Beförderung gefährlicher Güter auf der
+Strasse übernehmen.181 182
+10 Der Bundesrat kann die Ausführung bestimmter Arbeiten an Fahrzeugen einer Bewilligungspflicht unterstellen, soweit die Verkehrssicherheit oder der Umweltschutz dies erfordern. Er legt die Bewilligungsvoraussetzungen fest und regelt die Aufsicht.183
 
 Art. 107
 Schlussbestimmungen
@@ -4166,24 +4093,28 @@ Gesetzes.
 
 die Anpassung der bestehenden Haftpflichtversicherungsverträge an
 dieses Gesetz.
+3 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgeho-
 
+ben, namentlich das Bundesgesetz vom 15. März 1932184 über den
+Motorfahrzeug- und Fahrradverkehr.
+Art. 108185
+Übergangsbestimmung der
+Revision von
+1980
+
+179
+180
+181
+182
+183
+184
 185
 186
-187
-188
-189
-190
-191
-192
 
-64
+Die neuen Artikel 76186 und 76a gelten von ihrem Inkrafttreten an
+auch für die vorher eingetretenen und noch nicht erledigten Schäden.
+Der Bundesrat regelt die Einzelheiten.
 
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
-1. Febr. 2005 (AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
-Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257; SR 741.011 Art. 1; BBl 1973 II 1173).
 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
 1. April 2003 (AS 2002 2767 2781; BBl 1999 4462).
 SR 0.741.621
@@ -4193,62 +4124,27 @@ Eingefügt durch Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
 (AS 1991 71 77; BBl 1986 III 209).
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994
 (AS 1993 3330, 1994 815; BBl 1993 I 805).
-
-741.01
-
-Bundesgesetz
-
-3 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgeho-
-
-ben, namentlich das Bundesgesetz vom 15. März 1932193 über den
-Motorfahrzeug- und Fahrradverkehr.
-Art. 108194
-Übergangsbestimmung der
-Revision von
-1980
-
-Die neuen Artikel 76195 und 76a gelten von ihrem Inkrafttreten an
-auch für die vorher eingetretenen und noch nicht erledigten Schäden.
-Der Bundesrat regelt die Einzelheiten.
-
-Datum des Inkrafttretens:
-Art. 10 Abs. 3, 104–107: 1. Oktober 1959196
-Art. 58–75, 77-89, 96, 97, 99 Ziff. 4: 1. Januar 1960197
-Art. 8, 9, 93. 100, 101, 103: 1. November 1960198
-Art. 10 Abs. 1, 2, 4, Art. 95, 99 Ziff. 3: 1. Dezember 1960199
-Alle übrigen Bestimmungen ohne Art. 12: 1. Januar 1963200
-Art. 12: 1. März 1967201
-
-193
-194
-195
-196
-197
-198
-199
-200
-201
-
 [BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308
 Art. 4 Abs. 6, 1962 1364 Art. 99 Abs. 3]
 Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981
 (AS 1980 1509; BBl 1980 I 477).
 Dieser Art. hat heute eine neue Fassung.
-Ziff. 4 des BRB vom 25. Aug. 1959 [AS 1959 715].
-Art. 61 Abs. 1 der V vom 20. Nov. 1959 (SR 741.31). Siehe jedoch die Art. 71 Abs. 1 und
-73 Abs. 1 dieser Verordnung.
-Art. 29 Abs. 1 Bst. a und Art. 30 des BRB vom 21. Okt. 1960 [AS 1960 1157].
-Art. 4 Abs. 1 des BRB vom 8. Nov. 1960 [AS 1960 1308].
-Art. 99 Abs. 2 der V vom 13. Nov. 1962 (SR 741.11).
-Art. 14 Abs. 1 des BRB vom 22. Nov. 1966 [AS 1966 1493].
 
-65
+63
 
 741.01
 
 Strassenverkehr
 
-Schlussbestimmungen der Änderung vom 23. Juni 1995202
+Datum des Inkrafttretens:
+Art. 10 Abs. 3, 104–107: 1. Oktober 1959187
+Art. 58–75, 77-89, 96, 97, 99 Ziff. 4: 1. Januar 1960188
+Art. 8, 9, 93. 100, 101, 103: 1. November 1960189
+Art. 10 Abs. 1, 2, 4, Art. 95, 99 Ziff. 3: 1. Dezember 1960190
+Alle übrigen Bestimmungen ohne Art. 12: 1. Januar 1963191
+Art. 12: 1. März 1967192
+
+Schlussbestimmungen der Änderung vom 23. Juni 1995193
 1 Der
 
 geänderte Artikel 63 Absatz 3 Buchstabe a ist auf alle Schadenereignisse
@@ -4260,7 +4156,7 @@ Bestimmungen des Versicherungsvertrages sind unwirksam.
 Versicherungsverträge sind bis Ende des Versicherungsjahres an den
 geänderten Artikel 63 Absatz 3 Buchstabe a anzupassen.
 
-Schlussbestimmungen der Änderung vom 14. Dezember 2001203
+Schlussbestimmungen der Änderung vom 14. Dezember 2001194
 1 Nach den Vorschriften dieser Änderung wird beurteilt, wer nach ihrem Inkraft-
 
 treten eine leichte, mittelschwere oder schwere Widerhandlung gegen die Strassenverkehrsvorschriften begeht.
@@ -4272,10 +4168,23 @@ berücksichtigt.
 stabe e gelten auch für Führerausweisentzüge nach dem bisherigen Artikel 16
 Absatz 3 Buchstabe e.
 
-202
-203
+187
+188
+189
+190
+191
+192
+193
+194
 
-66
+64
 
+Ziff. 4 des BRB vom 25. Aug. 1959 [AS 1959 715].
+Art. 61 Abs. 1 der V vom 20. Nov. 1959 (SR 741.31). Siehe jedoch die Art. 71 Abs. 1 und
+73 Abs. 1 dieser Verordnung.
+Art. 29 Abs. 1 Bst. a und Art. 30 des BRB vom 21. Okt. 1960 [AS 1960 1157].
+Art. 4 Abs. 1 des BRB vom 8. Nov. 1960 [AS 1960 1308].
+Art. 99 Abs. 2 der V vom 13. Nov. 1962 (SR 741.11).
+Art. 14 Abs. 1 des BRB vom 22. Nov. 1966 [AS 1966 1493].
 AS 1995 5462; BBl 1995 I 49
 AS 2002 2767, 2004 2849 5053; BBl 1999 4462
