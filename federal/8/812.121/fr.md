@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (Loi sur les stupéfiants, LStup)"
 short: "LStup"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
