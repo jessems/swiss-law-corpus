@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (ONC)"
 short: "ONC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle norme della circolazione stradale
 741.11
 
 (ONC)1
-del 13 novembre 1962 (Stato 5 dicembre 2006)
+del 13 novembre 1962 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 7 lettera a, 57 e 106 capoverso 1 della legge federale
@@ -869,7 +869,9 @@ Veicoli con diritto di precedenza
 
 1 Tutti gli utenti della strada devono dare la precedenza ai veicoli del servizio antin-
 
-cendio, del servizio sanitario e della polizia che si annunciano con luce blu e avvisatore a suoni alternati, anche se la circolazione è regolata con segnali luminosi.63
+cendio, del servizio sanitario, della polizia e del servizio doganale che si annunciano
+con luce blu e avvisatore a suoni alternati, anche se la circolazione è regolata con
+segnali luminosi.63
 2 Se è indispensabile per lasciare immediatamente libera la carreggiata, i conducenti
 
 devono spostarsi sul marciapiede, con la necessaria prudenza. Chi segue un veicolo
@@ -916,8 +918,8 @@ fermata sul lato sinistro della strada è autorizzata soltanto:
 64
 65
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1583).
+Nuovo testo giusta il n. 33 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
 Nuovo testo giusta il n. I dell’O del 10 dic. 1973 (RU 1973 2155).
 
@@ -2008,28 +2010,32 @@ Tranvie e ferrovie su strada
 denza quando voltano al capolinea, cambiano il lato della carreggiata, incrociano su
 una strada stretta o circolano in senso inverso al traffico. Prima di sorpassare, essi
 devono assicurarsi che lo spazio è sufficiente.
-2 Essi danno la precedenza ai veicoli del servizio antincendio, del servizio sanitario e
-
-della polizia che si annunciano con gli speciali segnalatori. Circolando su una strada
-secondaria, essi devono dare la precedenza quando si immettono in una principale.
-3 Ogni qualvolta sia richiesto dalla sicurezza del traffico segnatamente prima della
-
-partenza, essi devono avvertire gli utenti della strada con i loro avvisatori luminosi o
-acustici.
+2 Essi danno la precedenza ai veicoli del servizio antincendio, del servizio sanitario,
+della polizia e del servizio doganale che si annunciano con gli speciali segnalatori.
+Circolando su una strada secondaria, essi devono dare la precedenza quando si
+immettono in una principale.134
 
 131
 132
 133
+134
 
 28
 
 Introdotto dal n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
 Nuovo testo dell’ultimo per. giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
+Nuovo testo giusta il n. 33 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 Norme di circolazione – O
 
 741.11
+
+3 Ogni qualvolta sia richiesto dalla sicurezza del traffico segnatamente prima della
+
+partenza, essi devono avvertire gli utenti della strada con i loro avvisatori luminosi o
+acustici.
 
 Parte seconda: Norme per gli altri utenti della strada
 Capo primo: Pedoni
@@ -2049,7 +2055,7 @@ visuale e stretti, sulle intersezioni, di notte o per cattivo tempo.
 
 lizzata l’area di traffico destinata ai pedoni e su strade secondarie con poco traffico
 (ad es. nei quartieri d’abitazione) tutta la superficie della carreggiata, nella misura in
-cui non vengono ostacolati o messi in pericolo gli altri utenti della strada.134
+cui non vengono ostacolati o messi in pericolo gli altri utenti della strada.135
 3 Alle fermate delle tranvie e delle ferrovie su strada, sprovviste di banchina, i pedoni
 
 possono lasciare il marciapiede solo dopo che il veicolo si sia fermato.
@@ -2065,34 +2071,35 @@ passaggi pedonali, cavalcavia o sottopassaggi che distino meno di 50 m.
 2 Sui passaggi pedonali senza regolazione del traffico, il pedone ha la precedenza,
 
 salvo rispetto alle tranvie e alle ferrovie su strada. Tuttavia non può avvalersi della
-precedenza se il veicolo è già così vicino da non potersi più fermare per tempo.135
+precedenza se il veicolo è già così vicino da non potersi più fermare per tempo.136
 3 Dove il passaggio pedonale, senza regolazione del traffico, è suddiviso da un’isola
 
-spartitraffico, ciascuna parte è considerata come un passaggio pedonale indipendente.136
+spartitraffico, ciascuna parte è considerata come un passaggio pedonale indipendente.137
 4 Quando il traffico è intenso, i pedoni devono usare la parte destra del passaggio
 
 pedonale e possibilmente attraversare la carreggiata in gruppi.
 5 Fuori dai passaggi pedonali, i pedoni devono dare la precedenza ai veicoli.
-6 Alle intersezioni con regolazione del traffico, i pedoni possono attraversare la car-
 
-reggiata solo quando la circolazione è libera nel loro senso di marcia. Sono riservati i
-segnali della polizia e i segnali luminosi per pedoni.
-
-134
 135
+136
 
 Introdotto dal n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° giu. 1994
 (RU 1994 816).
-136 Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° giu. 1994
+137 Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° giu. 1994
 (RU 1994 816).
 
 29
 
 741.11
-Art. 48
 
 Circolazione stradale
+
+6 Alle intersezioni con regolazione del traffico, i pedoni possono attraversare la car-
+
+reggiata solo quando la circolazione è libera nel loro senso di marcia. Sono riservati i
+segnali della polizia e i segnali luminosi per pedoni.
+Art. 48
 
 Casi speciali
 (art. 49 LCStr)
@@ -2102,7 +2109,7 @@ Casi speciali
 zelle per bambini, carrozzelle per invalidi o velocipedi devono osservare almeno le
 norme e i segnali per i pedoni. Sulla carreggiata, tuttavia, esse devono sempre procedere in fila indiana.
 1bis L’impiego di sci e di slitte come mezzi di circolazione è permesso dove è di uso
-locale.137
+locale.138
 2 Oggetti appuntiti, angoli vivi o lame e simili devono essere trasportati con cautela
 
 e, se necessario, coperti con involucri protettivi. Al fine di non ostacolare il traffico
@@ -2110,8 +2117,8 @@ sui marciapiedi, i pedoni che trasportano oggetti ingombranti possono usare la c
 3 Le persone che lavorano sulla carreggiata o nello spazio della stessa devono, se
 
 necessario, collocare segnali; in caso di lavori di pianificazione, costruzione o manutenzione esse devono indossare abiti fluorescenti e catarifrangenti, secondo la norma
-svizzera SN 640 710138, che li rendano ben visibili sia di giorno sia di notte.139
-4 ...140
+svizzera SN 640 710139, che li rendano ben visibili sia di giorno sia di notte.140
+4 ...141
 
 Art. 49
 
@@ -2133,15 +2140,15 @@ di dietro, a sinistra, di una luce gialla, anabbagliante.
 
 veicoli (preselezione, segnalazioni, osservanza della regolazione del traffico, ecc.).
 
-137
 138
+139
 
 Introdotto dal n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 Ottenibile presso: Unione dei professionisti svizzeri della strada, Seefeldstrasse 9,
 8008 Zurigo.
-139 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2404). Vedi anche le disp. fin.
+140 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2404). Vedi anche le disp. fin.
 di detta modificazione alla fine del presente testo.
-140 Abrogato dal n. I dell’O del 17 ago. 2005, con effetto dal 1° mar. 2006 (RU 2005 4487).
+141 Abrogato dal n. I dell’O del 17 ago. 2005, con effetto dal 1° mar. 2006 (RU 2005 4487).
 
 30
 
@@ -2149,8 +2156,8 @@ Norme di circolazione – O
 
 741.11
 
-Capo 1a: Utenti di mezzi simili a veicoli141
-Art. 50142
+Capo 1a: Utenti di mezzi simili a veicoli142
+Art. 50143
 
 Uso della strada
 
@@ -2184,7 +2191,7 @@ simili a veicoli soltanto su aree di traffico destinate ai pedoni e conformement
 capoverso 2. Sulle aree di traffico conformemente al capoverso 1 lettere b–d possono
 utilizzare mezzi simili a veicoli come mezzo di circolazione soltanto se accompagnati da una persona adulta.
 
-Art. 50a143
+Art. 50a144
 
 Uso come mezzo di circolazione
 
@@ -2204,13 +2211,13 @@ piste mantengono la direzione di circolazione prescritta per i ciclisti.
 ste i mezzi simili a veicoli o i loro utenti devono essere provvisti davanti di una luce
 bianca luminosa e dietro di una luce rossa luminosa ben visibili.
 
-141
 142
+143
 
 Introdotto dal n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 Nuovo testo giusta il n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002
 (RU 2002 1931).
-143 Introdotto dal n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
+144 Introdotto dal n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 
 31
 
@@ -2260,7 +2267,7 @@ essere frazionati per agevolare il sorpasso ai veicoli.
 2 Di notte o se le condizioni atmosferiche lo esigono, chi va a cavallo o conduce
 
 animali deve portare sulla parte rivolta al traffico almeno una luce gialla anabbagliante, visibile davanti e di dietro. Inoltre la cavalcatura dev’essere munita di gambali catarifrangenti. Le colonne di cavallerizzi e i gruppi di animali devono portare, a
-sinistra, almeno una luce gialla davanti e di dietro.144
+sinistra, almeno una luce gialla davanti e di dietro.145
 
 Parte terza: Comportamento in caso d’infortunio
 Art. 54
@@ -2272,7 +2279,7 @@ Misure di sicurezza sul luogo dell’infortunio
 
 dispersosi risultano ostacoli o altri pericoli, le persone coinvolte, compresi anche i
 passeggeri, devono prendere subito i provvedimenti di sicurezza appropriati.
-144
+145
 
 32
 
@@ -2323,15 +2330,20 @@ posizione.
 
 sone coinvolte devono collaborare all’accertamento dei fatti, sino a quando sono
 congedate dalla polizia.
-3 I conducenti di veicoli del servizio antincendio, del servizio sanitario e della polizia
+3 I conducenti di veicoli del servizio antincendio, del servizio sanitario, della polizia
 
-in corse urgenti e i conducenti dei veicoli delle aziende di trasporto pubbliche in
-corse soggette a orario possono proseguire, se l’aiuto ai feriti e l’accertamento dei
-fatti sono garantiti.
+e del servizio doganale in corse urgenti e i conducenti dei veicoli delle aziende di
+trasporto pubbliche in corse soggette a orario possono proseguire, se l’aiuto ai feriti e
+l’accertamento dei fatti sono garantiti.146
 4 Il conducente che apprende di essere stato o di poter essere stato coinvolto in un
 
 infortunio deve ritornare immediatamente sul luogo dell’infortunio o annunciarsi
 presso il posto di polizia più vicino.
+
+146
+
+Nuovo testo giusta il n. 33 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 33
 
@@ -2356,7 +2368,7 @@ il funzionamento dei freni.
 
 gibili; i dispositivi delle luci, i catarifrangenti, i vetri e gli specchi retrovisori devono
 essere puliti. Il carico, i portacarichi, le attrezzature di lavoro e oggetti analoghi non
-devono celare né le targhe né i dispositivi d’illuminazione.145 146
+devono celare né le targhe né i dispositivi d’illuminazione.147 148
 3 Se, durante la circolazione, si manifestano difetti poco gravi, il conducente può
 
 proseguire con speciale prudenza; la riparazione deve essere effettuata senza indugio.
@@ -2365,7 +2377,7 @@ proseguire con speciale prudenza; la riparazione deve essere effettuata senza in
 colare per trasferimenti, qualora almeno il dispositivo di guida e i freni diano le
 necessarie garanzie di sicurezza, il veicolo sia provvisto della luce di fermata, le luci,
 durante la notte o per cattivo tempo, corrispondano alle prescrizioni e il rumore non
-sia eccessivo.147
+sia eccessivo.149
 Art. 58
 
 Misure di protezione
@@ -2374,7 +2386,7 @@ Misure di protezione
 1 Parti integranti, attrezzi o carichi, che possono diventare pericolosi in caso di colli-
 
 sione, specialmente se hanno punte, lame o angoli vivi, devono essere muniti di
-dispositivi protettivi.148
+dispositivi protettivi.150
 2 Se carichi, singole parti o rimorchi sporgono lateralmente dalla sagoma del veicolo
 
 in modo poco visibile, i punti esterni devono essere contrassegnati ben visibilmente,
@@ -2384,13 +2396,13 @@ carichi o singole parti che sporgono posteriormente di oltre 1 m dal veicolo dev
 essere contrassegnate con un segnale sferico, piramidale o simile, la cui superficie
 proiettata sull’asse longitudinale del veicolo è di circa 1000 cm2; l’oggetto segnala-
 
-145
+147
 
 Per. introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2883).
-146 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
-147 Nuovo testo giusta il n. I dell’O del 10 dic. 1973 (RU 1973 2155).
-148 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
+148 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
+149 Nuovo testo giusta il n. I dell’O del 10 dic. 1973 (RU 1973 2155).
+150 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 410).
 
 34
@@ -2400,7 +2412,7 @@ Norme di circolazione – O
 741.11
 
 tore presenta strisce rosse e bianche larghe 10 cm circa ed è munita di catarifrangenti
-oppure di materiale riflettente.149
+oppure di materiale riflettente.151
 3 Durante la circolazione, le parti mobili, come bracci di gru e ganci, devono essere
 
 immobilizzate e le forche sollevatrici vanno fissate verticalmente o munite di casse
@@ -2410,13 +2422,13 @@ davanti del veicolo trattore, essere segnalati ai conducenti che circolano in se
 inverso mediante banderuole o pannelli rettangolari di almeno 40 cm di lato e recanti
 strisce oblique rosse e bianche larghe 10 cm circa. Di notte e quando le condizioni
 atmosferiche lo esigono, le banderuole e i pannelli sono illuminati o completati da
-luci d’ingombro.150 151
+luci d’ingombro.152 153
 5 I veicoli a motore trainanti carichi o rimorchi che impediscono la visibilità devono
 
 essere muniti esteriormente a sinistra e a destra di un retrovisore che consenta al
 conducente di osservare la carreggiata a lato dei carichi o dei rimorchi e verso il retro
-su una distanza di 100 m al minimo.152 Sono eccettuati i veicoli a motore agricoli
-che trainano rimorchi con carico di larghezza superiore a 2,55 m.153 154
+su una distanza di 100 m al minimo.154 Sono eccettuati i veicoli a motore agricoli
+che trainano rimorchi con carico di larghezza superiore a 2,55 m.155 156
 Art. 59
 
 Protezione della carreggiata
@@ -2431,12 +2443,12 @@ utenti della strada e pulita il più presto possibile.
 
 sulle strade la cui pavimentazione sia divenuta molle.
 
-149
-150
 151
 152
 153
 154
+155
+156
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 410).
@@ -2453,9 +2465,9 @@ Introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
 
 Circolazione stradale
 
-I.a155 Emissioni dei gas di scarico.
+I.a157 Emissioni dei gas di scarico.
 Manutenzione del sistema antinquinamento dei veicoli
-Art. 59a156
+Art. 59a158
 
 Obblighi del detentore
 
@@ -2467,11 +2479,11 @@ immatricolati in Svizzera, equipaggiati di un motore ad accensione per compressi
 sottoposti al servizio di manutenzione. Sono esenti da tale obbligo gli autoveicoli
 immatricolati per la prima volta prima del 1° gennaio 1976, i carri di lavoro agricoli,
 nonché i veicoli di detentori che beneficiano di privilegi e immunità diplomatiche o
-consolari.157
+consolari.159
 2 Sui veicoli sottoposti a tale obbligo, il detentore è tenuto a fare effettuare un servi-
 
 zio di manutenzione del sistema antinquinamento che influisce sulle emissioni di gas
-di scarico (art. 35 OETV158) entro i termini seguenti:159
+di scarico (art. 35 OETV160) entro i termini seguenti:161
 a.
 
 per gli autoveicoli leggeri equipaggiati di un motore ad accensione comandata e il cui genere di costruzione permette velocità massime di 50 km/h e
@@ -2496,16 +2508,16 @@ ogni 48 mesi
 3 Il detentore cura affinché il suo veicolo sia provvisto di un documento di manuten-
 
 zione del sistema antinquinamento munito delle iscrizioni prescritte (art. 35 cpv. 4
-OETV).160
-
-155
-
-156
+OETV).162
 
 157
+
 158
+
 159
 160
+161
+162
 
 36
 
@@ -2532,20 +2544,20 @@ Norme di circolazione – O
 antinquinamento e presentarlo su richiesta agli organi incaricati del controllo.
 5 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
 
-zioni161 (DATEC) disciplina i particolari.
+zioni163 (DATEC) disciplina i particolari.
 
 II. Passeggeri
-Art. 60162
+Art. 60164
 
 In generale
 (art. 30 cpv. 1 LCStr)
 
-1 ...163
+1 ...165
 2 Il numero di persone trasportate in e su veicoli a motore non deve superare quello
 
 dei posti autorizzati. Durante la corsa devono essere utilizzati i posti autorizzati; nei
-torpedoni è permesso lasciare per breve tempo il posto a sedere.164
-3 ...165
+torpedoni è permesso lasciare per breve tempo il posto a sedere.166
+3 ...167
 4 È vietato trasportare persone in compartimenti di autoveicoli che non si possono
 aprire dall’interno; sono eccettuati i trasporti di polizia.
 5 Se i veicoli a motore, tranvie e ferrovie su strada sono in moto, è vietato salirvi,
@@ -2557,23 +2569,23 @@ colo, salvo nei cortei su percorso chiuso.
 Art. 61
 
 Passeggeri su veicoli adibiti al trasporto di cose e su veicoli
-agricoli166
+agricoli168
 (art. 30 cpv. 1 LCStr)
 
 1 Sulla superficie di carico dei veicoli a motore – eccettuati i motoveicoli e i veicoli a
 
 motore agricoli – può essere trasportato soltanto il personale addetto a caricare, scaricare e sorvegliare il carico; fra l’azienda e il luogo di lavoro, anche altri membri del
-personale.167 I passeggeri devono prender posto soltanto sugli appositi sedili e posti
-in piedi o su piani di carico protetti.168
+personale.169 I passeggeri devono prender posto soltanto sugli appositi sedili e posti
+in piedi o su piani di carico protetti.170
 
-161
-162
 163
 164
 165
 166
 167
 168
+169
+170
 
 Nuova espressione giusta l’art. 1 n. 4 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
 (RU 1998 1796). Di detta modificazione è stato tenuto conto in tutto il presente testo.
@@ -2596,22 +2608,22 @@ Circolazione stradale
 
 2 Sui veicoli a motore agricoli e sui rimorchi, i fanciulli fino a 7 anni devono essere
 
-sorvegliati da una persona di età superiore a 14 anni oppure viaggiare in un seggiolino per fanciulli sicuro.169
+sorvegliati da una persona di età superiore a 14 anni oppure viaggiare in un seggiolino per fanciulli sicuro.171
 3 Sui veicoli a motore agricoli e sui rimorchi possono essere trasportate per brevi
 
 tratti persone nel quadro dell’articolo 86 capoverso 1 lettera c anche sul ponte di
 carico e sul carico, quando è garantita un’adeguata protezione e i posti autorizzati
-non sono sufficienti.170
+non sono sufficienti.172
 4 Per le corse del servizio antincendio, della protezione civile o della polizia, per
 
 esercizi fuori servizio di organizzazioni militari o per cortei e simili, l’autorità cantonale può permettere il trasporto di altre persone su autoveicoli adibiti al trasporto di
 cose, su veicoli agricoli e relativi rimorchi. Essa prescrive i necessari provvedimenti
-di sicurezza.171
+di sicurezza.173
 5 Più di nove persone possono essere trasportate su autoveicoli adibiti al trasporto di
 
-cose o autotreni soltanto se ciò è previsto nella licenza di circolazione; ne è presupposto una sufficiente assicurazione sulla responsabilità civile.172
-Art. 62173
-Art. 63174
+cose o autotreni soltanto se ciò è previsto nella licenza di circolazione; ne è presupposto una sufficiente assicurazione sulla responsabilità civile.174
+Art. 62175
+Art. 63176
 
 Passeggeri su motoveicoli e velocipedi
 (art. 30 cpv. 1 LCStr)
@@ -2632,12 +2644,12 @@ trasportate persone.
 
 a.
 
-169
-170
 171
 172
 173
 174
+175
+176
 
 38
 
@@ -2663,7 +2675,7 @@ Norme di circolazione – O
 
 b.
 
-su un elemento rimorchiato ai sensi dell’articolo 210 capoverso 5 OETV175
+su un elemento rimorchiato ai sensi dell’articolo 210 capoverso 5 OETV177
 collegato a un velocipede a uno o due posti: un fanciullo, se è in grado di pedalare restando seduto, o una persona disabile in una carrozzella per invalidi;
 
 c.
@@ -2689,36 +2701,36 @@ ciclomotori leggeri possono trasportare persone secondo le disposizioni dei capo
 zare più posti delle paia di pedali a disposizione.
 
 III. Dimensioni e peso
-Art. 64176
+Art. 64178
 
 Larghezza
-(art. 9 cpv. 1 e 4, 20, 25 LCStr)177
+(art. 9 cpv. 1 e 4, 20, 25 LCStr)179
 
 1 La larghezza dei veicoli a motore e dei rimorchi non deve superare 2,55 m; quella
 
 dei veicoli climatizzati le cui carrozzerie fisse o amovibili sono equipaggiate appositamente per il trasporto di merci a uno stato di temperatura determinato e le cui
 pareti laterali, compreso l’isolamento termico, hanno uno spessore di almeno 45 mm,
-non deve superare 2,60 m.178 Per lo sbalzo laterale si applica l’articolo 73 capoverso
+non deve superare 2,60 m.180 Per lo sbalzo laterale si applica l’articolo 73 capoverso
 2.
 2 I veicoli di lavoro, i veicoli adibiti al trasporto di bestiame, i veicoli aventi una
 
 velocità massima di 30 km/h, i veicoli agricoli aventi una velocità massima di
-40 km/h e i veicoli a trazione animale aventi una larghezza massima di m 2,55 possono circolare anche sulle strade segnalate con una larghezza massima di m 2,30.179
+40 km/h e i veicoli a trazione animale aventi una larghezza massima di m 2,55 possono circolare anche sulle strade segnalate con una larghezza massima di m 2,30.181
 3 I dispositivi sgombraneve possono essere più larghi del veicolo, con il quale sono
 
 usati; tuttavia devono essere contrassegnati in modo ben visibile.
 
-175
-176
 177
+178
+179
 
 RS 741.41
 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
 Introdotto dal n. II 4 dell’all. 1 dell’O del 19 giu. 1995 concernente le esigenze tecniche
 per i veicoli stradali (RS 741.41). Nuovo testo giusta il n. I dell’O del 30 giu. 2004,
 in vigore dal 1° gen. 2005 (RU 2004 3519).
-178 Nuovo testo giusta il n. I dell’O del 6 mag. 1998 (RU 1998 1465).
-179 Nuovo testo giusta il n. 1 dell’all. 1 dell’O del 2 set. 1998 (RU 1998 2352).
+180 Nuovo testo giusta il n. I dell’O del 6 mag. 1998 (RU 1998 1465).
+181 Nuovo testo giusta il n. 1 dell’all. 1 dell’O del 2 set. 1998 (RU 1998 2352).
 
 39
 
@@ -2726,10 +2738,10 @@ in vigore dal 1° gen. 2005 (RU 2004 3519).
 
 Circolazione stradale
 
-Art. 65180
+Art. 65182
 
 Lunghezza
-(art. 9 cpv. 1 LCStr)181
+(art. 9 cpv. 1 LCStr)183
 
 1 La lunghezza dei veicoli, senza il carico, non deve superare:
 Metri
@@ -2774,32 +2786,32 @@ g.
 
 autobus snodati
 
-18,75 .182
+18,75 .184
 
 2 Nel caso degli autobus snodati e degli altri autobus, compresi gli accessori amovi-
 
 bili quali i box porta-sci, non deve essere superata la lunghezza massima di cui al
-capoverso 1.183
+capoverso 1.185
 3 In caso di veicoli specialmente equipaggiati per il trasporto di veicoli a motore con
 
 ruote disposte simmetricamente, i dispositivi d’appoggio per mantenere a posto i
 veicoli trasportati possono superare la lunghezza ammessa al massimo di 1,10 m
 posteriormente e al massimo di 0,50 m anteriormente nei limiti dello sbalzo ammesso (art. 73 cpv. 3).
-Art. 65a184
+Art. 65a186
 
 Percorso circolare
 
 Gli autoveicoli e gli autotreni in moto devono poter muoversi entro i limiti di una
 superficie a corona circolare di diametro esterno di 25 m e di diametro interno di
 10.60 m, senza che la proiezione di una parte del veicolo sulla carreggiata (ad eccezione dei retrovisori e degli indicatori di direzione lampeggianti anteriori) sia situata
-fuori della superficie a corona circolare. Questa disposizione non è applicabile ai veicoli a motore agricoli e alle combinazioni di veicoli agricoli.185
+fuori della superficie a corona circolare. Questa disposizione non è applicabile ai veicoli a motore agricoli e alle combinazioni di veicoli agricoli.187
 
-180
-181
 182
 183
 184
 185
+186
+187
 
 40
 
@@ -2822,18 +2834,18 @@ Art. 66
 741.11
 
 Altezza
-(art. 9 cpv. 1 e 4 LCStr)186
+(art. 9 cpv. 1 e 4 LCStr)188
 
-L’altezza dei veicoli, compreso il carico, non deve superare i 4 m. ...187
-Art. 67188
+L’altezza dei veicoli, compreso il carico, non deve superare i 4 m. ...189
+Art. 67190
 
 Pesi
-(art. 9 cpv. 1, 2 e 4 LCStr)189
+(art. 9 cpv. 1, 2 e 4 LCStr)191
 
-1 Il peso effettivo dei veicoli e delle combinazioni di veicoli non può superare:190
+1 Il peso effettivo dei veicoli e delle combinazioni di veicoli non può superare:192
 
-a.191 40,00 t per i veicoli a motore con più di 4 assi, gli autotreni e gli autoarticolati, ovvero 44,00 t per i medesimi veicoli nel trasporto combinato non accompagnato;
-b.192 32,00 t per i veicoli a motore con 4 assi;
+a.193 40,00 t per i veicoli a motore con più di 4 assi, gli autotreni e gli autoarticolati, ovvero 44,00 t per i medesimi veicoli nel trasporto combinato non accompagnato;
+b.194 32,00 t per i veicoli a motore con 4 assi;
 c.
 
 28 t per gli snodati a tre assi;
@@ -2868,16 +2880,16 @@ una qualsiasi stazione ferroviaria svizzera di trasbordo oppure da o verso un po
 svizzero senza che la merce trasportata cambi di contenitore all’atto del trasbordo da
 un mezzo di trasporto all’altro. Il DATEC può stabilire quali stazioni di trasbordo
 estere situate in vicinanza del confine sono equiparate a quelle svizzere. Nel trasporto combinato non accompagnato, il conducente del veicolo deve disporre di un
-documento giustificativo adeguato (per es. lettera ferroviaria di vettura).193
+documento giustificativo adeguato (per es. lettera ferroviaria di vettura).195
 
-186
-187
 188
 189
 190
 191
 192
 193
+194
+195
 
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3519).
@@ -2951,16 +2963,16 @@ per un asse doppio di rimorchio il cui passo è di m 1,80 o più
 
 20,00
 
-h.194 per un asse triplo con passi inferiori o uguali a 1,30 m
+h.196 per un asse triplo con passi inferiori o uguali a 1,30 m
 
 21,00
 
-i.195 per un asse triplo con passi superiori a 1,30 m e di 1,40 m
+i.197 per un asse triplo con passi superiori a 1,30 m e di 1,40 m
 al massimo
 
 24,00
 
-k.196 per un asse triplo con uno passo superiore a 1,40 m
+k.198 per un asse triplo con uno passo superiore a 1,40 m
 
 27,00
 
@@ -2970,7 +2982,7 @@ cati nei capoversi 1, 2, 6, e 7, tali valori non devono essere superati.
 4 Il carico sugli assi motori di un veicolo o di una combinazione di veicoli la cui
 
 velocità massima può superare 40 km/h non sarà inferiore al 25 per cento del peso
-effettivo (peso minimo d’aderenza).197
+effettivo (peso minimo d’aderenza).199
 5 Il peso effettivo dei rimorchi non può superare il carico rimorchiabile iscritto nella
 
 licenza di circolazione del veicolo trattore.
@@ -2978,15 +2990,15 @@ licenza di circolazione del veicolo trattore.
 
 1997, il carico massimo autorizzato per asse giusta il capoverso 2 lettere b e c numero 1, è di 12,00 t.
 
-194
+196
 
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3519).
-195 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
+197 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3519).
-196 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
+198 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3519).
-197 Nuovo testo giusta il n. 1 dell’all. 1 dell’O del 2 set. 1998 (RU 1998 2352).
+199 Nuovo testo giusta il n. 1 dell’all. 1 dell’O del 2 set. 1998 (RU 1998 2352).
 
 42
 
@@ -2999,15 +3011,15 @@ Norme di circolazione – O
 1997, il carico massimo autorizzato per asse, giusta il capoverso 2 lettera f è di
 20,00 t, sempre che non sia superato il carico massimo autorizzato di 10,00 t per
 asse.
-8 ... 198
+8 ... 200
 9 L’USTRA può emanare istruzioni sui carichi massimi autorizzati per asse e sul
 
-peso minimo d’aderenza per i veicoli e i trasporti speciali.199
+peso minimo d’aderenza per i veicoli e i trasporti speciali.201
 
 IV. Traino di rimorchi e rimorchiatura
 (art. 30 cpv. 3 LCStr)
 
-Art. 68200
+Art. 68202
 
 Rimorchi trainati da autoveicoli
 
@@ -3031,23 +3043,23 @@ l’autorità federale, può permettere due rimorchi industriali a uno o più as
 3 I trattori agricoli e i carri con motore agricoli possono trainare due rimorchi agri-
 
 coli, così anche i monoassi agricoli se l’asse del primo rimorchio è mosso dal motore. Per le corse agricole, i convogli agricoli possono trainare inoltre un rimorchio
-vuoto o un rimorchio di lavoro leggero.201
+vuoto o un rimorchio di lavoro leggero.203
 4 I rimorchi per il trasporto di persone possono essere utilizzati soltanto per corse
 
 regionali, soggette a orario, di imprese di trasporto in concessione. Gli autobus possono trainare soltanto un rimorchio per il bagaglio di peso totale massimo di
-3,50 t.202
+3,50 t.204
 5 I semirimorchi possono essere abbinati a trattori a sella leggeri soltanto se il peso
 
 dell’insieme menzionato nella licenza di circolazione non è superato.
 6 Nel caso di sinistri e per esercizi d’intervento in caso di sinistri, è permesso trainare
 
-con autoveicoli due rimorchi del servizio antincendio o della protezione civile oppure due attrezzi antincendio concepiti per trazione animale o manuale.203
+con autoveicoli due rimorchi del servizio antincendio o della protezione civile oppure due attrezzi antincendio concepiti per trazione animale o manuale.205
 *
 
 Per i rimorchi trainati da autobus di linea, cfr. art. 76.
 
-198
-199
+200
+201
 
 Abrogato dal n. I dell’O del 30 giu. 2004, con effetto dal 1° gen. 2005 (RU 2004 3519).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
@@ -3058,15 +3070,15 @@ Nuovo testo giusta il n. 1 dell’all. 1 dell’O del 2 set. 1998 (RU 1998 2352)
 Introdotto dal n. II 4 dell’all. 1 dell’O del 19 giu. 1995 concernente le esigenze tecniche
 per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 
-200
-201
 202
 203
+204
+205
 
 43
 
 741.11
-Art. 69204
+Art. 69206
 
 Circolazione stradale
 
@@ -3091,8 +3103,8 @@ in avanti, segnatamente nelle curve, sia evitato l’urto fra i due veicoli.
 2 Se è necessario, il conducente e i suoi aiuti devono prendere i provvedimenti di
 
 sicurezza richiesti, in particolare, devono azionare correttamente l’eventuale dispositivo di direzione del rimorchio quando deve essere affrontata una curva stretta con
-un rimorchio che non può essere sterzato facilmente.205
-3 ...206
+un rimorchio che non può essere sterzato facilmente.207
+3 ...208
 
 Art. 71
 
@@ -3108,22 +3120,22 @@ senza pavimentazione o coperte di neve, come anche di tirare sciatori nelle regi
 sport invernale.
 3 I veicoli a motore possono rimorchiare a spinta un altro veicolo a motore (ad ecce-
 
-zione di un motoveicolo) per accendere il motore o per una breve manovra.207 Anche
+zione di un motoveicolo) per accendere il motore o per una breve manovra.209 Anche
 il conducente del veicolo spinto deve avere la licenza di condurre; il conducente del
 veicolo rimorchiante deve poterlo vedere.
 *
 
-204
+206
 
 Per i ciclisti, cfr. anche art. 46 cpv. 4 LCStr.
 
 Nuovo testo giusta il n. II 4 dell’all. 1 dell’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
-205 Nuovo testo giusta l’art. 36 n. 1 del DCF del 27 ago. 1969 concernente le disposizioni
+207 Nuovo testo giusta l’art. 36 n. 1 del DCF del 27 ago. 1969 concernente le disposizioni
 amministrative per l’esecuzione della LF sulla circolazione stradale,
 in vigore dal 1° ott. 1969 (RU 1969 811).
-206 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
-207 Nuovo testo giusta il n. II 4 dell’all. 1 dell’O del 19 giu. 1995 concernente le esigenze
+208 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
+209 Nuovo testo giusta il n. II 4 dell’all. 1 dell’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 
 44
@@ -3139,19 +3151,19 @@ Rimorchiatura a traino di veicoli a motore
 1 I veicoli a motore (ad eccezione dei motoveicoli), possono rimorchiare a traino al
 
 massimo un altro veicolo a motore senza rimorchio, i motoveicoli non più di un altro
-motoveicolo. La rimorchiatura di veicoli a pedale efficienti è vietata. L’autorità cantonale può autorizzare la rimorchiatura di due trattori o di due veicoli a motore leggeri – ad eccezione dei motoveicoli.208
+motoveicolo. La rimorchiatura di veicoli a pedale efficienti è vietata. L’autorità cantonale può autorizzare la rimorchiatura di due trattori o di due veicoli a motore leggeri – ad eccezione dei motoveicoli.210
 2 Il veicolo rimorchiato deve essere condotto da una persona provvista di licenza di
 
 condurre, se il dispositivo di agganciamento non garantisce la sterzatura. Nessuno
 può prendere posto su veicoli a motore rimorchiati da una gru o da un carrello di
-sostegno.209
+sostegno.211
 3 I veicoli a motore che non possono essere frenati con dispositivi propri devono
 
 essere agganciati rigidamente al veicolo rimorchiante, del quale non devono, di
-regola, superare il peso effettivo.210
+regola, superare il peso effettivo.212
 4 I motoveicoli possono essere rimorchiati, posando la loro parte anteriore su un vei-
 
-colo a motore – ad eccezione di un motoveicolo con carrozzino.211 Nessuno può
+colo a motore – ad eccezione di un motoveicolo con carrozzino.213 Nessuno può
 prendere posto sul veicolo rimorchiato; questo non deve potersi staccare né rovesciare. Con la corda, può essere rimorchiato solo un motoveicolo in panna; il suo
 conducente deve, se è necessario, poter lasciare immediatamente la corda.
 5 La lunghezza massima di una sbarra di rimorchiatura è di 5 m e di una corda di
@@ -3168,16 +3180,16 @@ Carico, in generale
 1 Il carico dev’essere collocato in modo che gli assi sterzabili del veicolo portino
 
 almeno il 20 per cento del peso effettivo e per i rimorchi ad asse centrale, il centro di
-gravità si trovi davanti all’asse.212
+gravità si trovi davanti all’asse.214
 2 Il carico non deve sporgere lateralmente dai veicoli a motore a ruote simmetriche e
 
-dai rimorchi. Vigono le seguenti eccezioni:213
-208
-209
+dai rimorchi. Vigono le seguenti eccezioni:215
 210
 211
 212
 213
+214
+215
 
 Nuovo testo giusta il n. II 4 dell’all. 1 dell’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
@@ -3198,28 +3210,28 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 200
 
 Circolazione stradale
 
-a.214 attrezzi sportivi indivisibili di una larghezza massima di 2,55 m trasportati su
+a.216 attrezzi sportivi indivisibili di una larghezza massima di 2,55 m trasportati su
 rimorchi per attrezzi sportivi;
-b.215 balle di fieno e di paglia e carichi simili sino a una larghezza di 2.55 m per
+b.217 balle di fieno e di paglia e carichi simili sino a una larghezza di 2.55 m per
 trasporti agricoli;
 c.
 
 fieno, paglia e carichi simili sciolti per trasporti agricoli; in questo caso, tuttavia, nessun oggetto solido deve sporgere dalla sagoma del veicolo senza
 carico;
 
-d.216 velocipedi fissati dietro ai veicoli a motore, a condizione che la loro sporgenza non superi i 20 cm da una parte e dall’altra (art. 38 cpv. 1bis OETV) e
-non superino la larghezza massima di 2 m.217
+d.218 velocipedi fissati dietro ai veicoli a motore, a condizione che la loro sporgenza non superi i 20 cm da una parte e dall’altra (art. 38 cpv. 1bis OETV) e
+non superino la larghezza massima di 2 m.219
 3 Sui veicoli a motore, il carico può sporgere anteriormente di 3 metri al massimo a
 
 contare dal centro del dispositivo di guida; sui veicoli a motore e sui rimorchi il
 carico può sporgere posteriormente di 5 m al massimo a contare dal centro dell’asse
 posteriore oppure dal centro di rotazione degli assi posteriori, se supera la superficie
-di carico.218
+di carico.220
 4 Nei veicoli a motore, le merci possono essere trasportate soltanto su un piano di
 
 carico. Per motivi impellenti, l’autorità cantonale può permettere eccezionalmente il
 trasporto di merci speciali con gru, forche sollevatrici e simili. Essa ordina le necessarie misure di sicurezza.
-5 ...219
+5 ...221
 6 Sulla superficie di carico situata davanti o accanto al conducente, possono essere
 
 trasportati soltanto carichi che non ostacolano la visuale.
@@ -3227,7 +3239,7 @@ trasportati soltanto carichi che non ostacolano la visuale.
 
 essere trasportata alcuna merce impregnata d’acqua che potrebbe gocciolare sulla
 strada pubblica, come ghiaia, sabbia e simili.
-Art. 74220
+Art. 74222
 
 Trasporto di animali
 (art. 30 cpv. 4 LCStr)
@@ -3238,13 +3250,13 @@ rio, il pavimento dev’essere coperto di materiale sufficientemente assorbente.
 2 I veicoli a motore e i rimorchi possono essere usati per il trasporto regolare di
 
 ungulati soltanto se essi, conformemente a un’iscrizione nella licenza di circolazione,
-sono stati esaminati al riguardo (art. 93 OETV221); le pareti sino all’altezza prescritta
+sono stati esaminati al riguardo (art. 93 OETV223); le pareti sino all’altezza prescritta
 
-214
-215
 216
 217
 218
+219
+220
 
 Nuovo testo giusta il n. I dell’O del 6 mag. 1998 (RU 1998 1465).
 Nuovo testo giusta il n. I dell’O del 6 mag. 1998 (RU 1998 1465).
@@ -3252,10 +3264,10 @@ Introdotta dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2
 Nuovo testo giusta il n. II dell’O del 19 feb. 1992, in vigore dal 1° apr. 1992 (RU 1992 536).
 Nuovo testo giusta il n. II 4 dell’all. 1 dell’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
-219 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
-220 Nuovo testo giusta l’art. 72 n. 2 dell’O del 27 mag. 1981 sulla protezione degli animali,
+221 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
+222 Nuovo testo giusta l’art. 72 n. 2 dell’O del 27 mag. 1981 sulla protezione degli animali,
 in vigore dal 1° lug. 1981 (RS 455.1).
-221 RS 741.41
+223 RS 741.41
 
 46
 
@@ -3264,13 +3276,13 @@ Norme di circolazione – O
 741.11
 
 e i pavimenti devono essere stagni in modo che gli escrementi non possano giungere
-all’esterno.222
+all’esterno.224
 3 Su motoveicoli e velocipedi gli animali possono essere trasportati soltanto in gab-
 
 bie o cesti.
-4 Sono riservate le disposizioni dell’ordinanza del 15 dicembre 1967223 sulle epizoo-
+4 Sono riservate le disposizioni dell’ordinanza del 15 dicembre 1967225 sulle epizoo-
 
-zie e dell’ordinanza del 27 maggio 1981224 sulla protezione degli animali.
+zie e dell’ordinanza del 27 maggio 1981226 sulla protezione degli animali.
 Art. 75
 
 Trasporto di cadaveri
@@ -3284,10 +3296,10 @@ dell’infortunio.
 trasporto decente e igienicamente irreprensibile.
 
 VI. Casi speciali
-Art. 76225
+Art. 76227
 
-Servizio di linea226
-(art. 9 cpv. 3 LCStr)227
+Servizio di linea228
+(art. 9 cpv. 3 LCStr)229
 
 1 Se le condizioni del luogo lo permettono, i Cantoni possono autorizzare sul loro
 territorio, per i veicoli adibiti al trasporto di persone, impiegati esclusivamente per
@@ -3296,18 +3308,18 @@ quanto concerne il peso totale, il peso per asse e le condizioni del movimento c
 veicoli.
 2 I Cantoni possono permettere che gli autobus trainino:
 
-a.228 un rimorchio normale adibito al trasporto di persone e, in più, un rimorchio
+a.230 un rimorchio normale adibito al trasporto di persone e, in più, un rimorchio
 per il bagaglio di un peso totale massimo di 3,5 t; oppure
 b.
 
-222
-223
-
 224
 225
+
 226
 227
 228
+229
+230
 
 un rimorchio adibito al trasporto di cose.
 
@@ -3344,7 +3356,7 @@ a.
 
 per gli autobus snodati
 
-b.229 18 m 75 per gli autoarticolati con rimorchio per il bagaglio;
+b.231 18 m 75 per gli autoarticolati con rimorchio per il bagaglio;
 c.
 
 25 m
@@ -3359,17 +3371,17 @@ per gli autobus, se sono simultaneamente trainati un rimorchio
 adibito al trasporto di persone e un rimorchio per il bagaglio e per
 gli autobus snodati con rimorchio per il bagaglio.
 
-5 ...230
+5 ...232
 
 Art. 77
 
-Autoveicoli di lavoro; rimorchi a slitta; casse mobili231
+Autoveicoli di lavoro; rimorchi a slitta; casse mobili233
 (art. 57 cpv. 1 LCStr)
 
 1 Sugli autoveicoli di lavoro e sui loro rimorchi non può essere trasportata alcuna
 
 merce, salvo i carburanti e le parti integranti delle macchine nonché gli attrezzi e gli
-apparecchi di lavoro; quanto precede non si applica ai veicoli del servizio antincendio e della protezione civile.232
+apparecchi di lavoro; quanto precede non si applica ai veicoli del servizio antincendio e della protezione civile.234
 2 L’autorità cantonale può permettere il trasporto di merci nel traffico interno di
 
 un’azienda che si svolge sulla strada pubblica, per il trasbordo di merci fra stazioni
@@ -3377,20 +3389,20 @@ vicine di aziende di trasporti pubblici e per il trasporto di terra attraverso l
 lungo un cantiere per mezzo di veicoli provvisti di benne.
 3 L’autorità competente a rilasciare permessi speciali (art. 79) può, conformemente
 
-alle direttive dell’USTRA233, autorizzare su determinate tratte il traino di rimorchi a
+alle direttive dell’USTRA235, autorizzare su determinate tratte il traino di rimorchi a
 slitta adibiti al trasporto di persone o di merci da parte di trattori e autoveicoli con
-tutte le ruote motrici.234
+tutte le ruote motrici.236
 4 Con il permesso del Cantone sul cui territorio avviene il trasporto, le casse mobili
 
 montate su ruote possono essere trainate da veicoli appropriati in provenienza dalla
 stazione di trasbordo o a destinazione di essa. Il permesso è rilasciato per il veicolo
-trattore ed è limitato a determinate specie di casse mobili.235
+trattore ed è limitato a determinate specie di casse mobili.237
 
-229
-230
 231
 232
 233
+234
+235
 
 Nuovo testo giusta il n. I dell’O del 6 mag. 1998 (RU 1998 1465).
 Abrogato dal n. I dell’O del 16 ott. 2002 (RU 2002 3565).
@@ -3399,8 +3411,8 @@ Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
 Nuova espr. giusta il n. 6 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
 (RS 172.217.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-234 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
-235 Introdotto dal n. I dell’O del 7 mar,. 1994 (RU 1994 816).
+236 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
+237 Introdotto dal n. I dell’O del 7 mar,. 1994 (RU 1994 816).
 
 48
 
@@ -3409,7 +3421,7 @@ Norme di circolazione – O
 741.11
 
 Capo secondo: Veicoli speciali e trasporti speciali
-(art. 9 cpv. 3, 20 LCStr)236
+(art. 9 cpv. 3, 20 LCStr)238
 
 Art. 78
 
@@ -3417,15 +3429,15 @@ Permessi
 
 1 I veicoli che a causa del loro carico non soddisfano alle prescrizioni concernenti le
 
-dimensioni e i pesi, come pure i veicoli speciali (art. 25 OETV237), possono circolare
+dimensioni e i pesi, come pure i veicoli speciali (art. 25 OETV239), possono circolare
 sulle strade pubbliche solo in virtù di un permesso scritto. Possono essere rilasciati
 permessi unici per uno o più viaggi determinati e permessi duraturi per un numero
-indeterminato di viaggi.238 239 I permessi per sovrappeso possono essere rilasciati
+indeterminato di viaggi.240 241 I permessi per sovrappeso possono essere rilasciati
 unicamente per veicoli o combinazioni di veicoli che, conformemente alla licenza di
-circolazione, sono ammessi per il peso massimo legale.240
+circolazione, sono ammessi per il peso massimo legale.242
 2 Per i viaggi in cui sono superati la larghezza, l’altezza o il peso massimi sono
 
-ammessi soltanto permessi unici. I permessi duraturi possono tuttavia essere rilasciati nei seguenti casi:241
+ammessi soltanto permessi unici. I permessi duraturi possono tuttavia essere rilasciati nei seguenti casi:243
 a.
 
 trasporti in relazione fra di essi effettuati sulla stessa tratta;
@@ -3435,7 +3447,7 @@ b.
 trasferimento, trasporto e utilizzazione di veicoli di lavoro entro il territorio
 cantonale;
 
-c.242 utilizzazione di veicoli cingolati nelle regioni di sport invernali; i permessi
+c.244 utilizzazione di veicoli cingolati nelle regioni di sport invernali; i permessi
 duraturi per questo tipo di veicoli possono essere rilasciati con il consenso
 dei Cantoni interessati anche per regioni di sport invernali che comprendono
 diversi Cantoni;
@@ -3443,14 +3455,12 @@ d.
 
 trasporto di merci indivisibili entro il territorio cantonale;
 
-e.243 trasporto di carri ferroviari carichi mediante carrelli stradali entro il territorio
+e.245 trasporto di carri ferroviari carichi mediante carrelli stradali entro il territorio
 cantonale e, con il consenso dei Cantoni interessati, anche per tratte fuori del
 Cantone;
-f.244 trasporto di merci indivisibili e utilizzo di veicoli speciali nel quadro dei
-limiti stabiliti dall’articolo 79 capoverso 2 lettera a.245
+f.246 trasporto di merci indivisibili e utilizzo di veicoli speciali nel quadro dei
+limiti stabiliti dall’articolo 79 capoverso 2 lettera a.247
 
-236
-237
 238
 239
 240
@@ -3459,6 +3469,8 @@ limiti stabiliti dall’articolo 79 capoverso 2 lettera a.245
 243
 244
 245
+246
+247
 
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3519).
@@ -3489,12 +3501,12 @@ Circolazione stradale
 
 all’articolo 79 capoverso 2 lettera a, il permesso duraturo può essere iscritto nella
 licenza di circolazione come decisione dell’autorità, sempreché siano rispettate le
-condizioni relative ai percorsi circolari secondo l’articolo 65a.246
+condizioni relative ai percorsi circolari secondo l’articolo 65a.248
 3 Una copia dei permessi unici rilasciati per più viaggi e di permessi duraturi deve
 
 essere trasmessa all’USTRA e, per quanto si tratta di deroghe alle dimensioni e al
 peso legali, in viaggi sul territorio di più Cantoni (art. 79 cpv. 2), anche ai Cantoni
-toccati.247
+toccati.249
 4 Il permesso può essere revocato in qualsiasi tempo, segnatamente se sono stati
 
 commessi abusi, se il veicolo ha cagionato difficoltà nella circolazione o se i viaggi
@@ -3506,33 +3518,33 @@ Competenza
 1 È competente a rilasciare il permesso, valido per tutta la Svizzera, il Cantone di
 
 stanza o il Cantone sul cui territorio incomincia il viaggio assoggettato al permesso.
-Il Cantone di stanza non è, tuttavia, competente se il viaggio non tocca il suo territorio.248
+Il Cantone di stanza non è, tuttavia, competente se il viaggio non tocca il suo territorio.250
 2 Se le dimensioni e il peso legali sono superati, il permesso per tratte fuori del
 
 Cantone può essere rilasciato soltanto alle condizioni seguenti:
-a.249 i veicoli e le combinazioni di veicoli non devono superare 30 m di lunghezza, 3 m di larghezza, 4 m di altezza e 44 t di peso effettivo; il carico sugli
+a.251 i veicoli e le combinazioni di veicoli non devono superare 30 m di lunghezza, 3 m di larghezza, 4 m di altezza e 44 t di peso effettivo; il carico sugli
 assi non deve superare 12 t per asse;
 b.
 
 possono essere usate soltanto strade di grande transito, ai sensi degli allegati
-1 e 2, lettere A e B dell’ordinanza del 18 dicembre 1991250 concernente le
+1 e 2, lettere A e B dell’ordinanza del 18 dicembre 1991252 concernente le
 strade di grande transito, nonché la rete stradale delle località toccate da tali
-strade.251
+strade.253
 
 3 Nel caso dei permessi unici, il peso effettivo di cui al capoverso 2 lettera a può
 
-arrivare fino a 50 t se il transito attraverso i Cantoni interessati dalle tratte extracantonali viene effettuato esclusivamente in autostrada.252
+arrivare fino a 50 t se il transito attraverso i Cantoni interessati dalle tratte extracantonali viene effettuato esclusivamente in autostrada.254
 4 L’USTRA rilascia i permessi per i veicoli al servizio della Confederazione e per le
 
-corse d’importazione e le corse di transito transfrontaliero, se necessario dopo consultazione dei Cantoni.253
-246
-247
+corse d’importazione e le corse di transito transfrontaliero, se necessario dopo consultazione dei Cantoni.255
 248
 249
 250
 251
 252
 253
+254
+255
 
 50
 
@@ -3560,43 +3572,41 @@ Dimensioni e pesi eccezionali
 
 1 Eccezioni alle dimensioni e ai pesi massimi legali (art. 64–67) sono ammesse sol-
 
-tanto:254
-a.255 per il trasferimento e l’uso di veicoli speciali, segnatamente veicoli di lavoro
+tanto:256
+a.257 per il trasferimento e l’uso di veicoli speciali, segnatamente veicoli di lavoro
 e veicoli cingolati, che, a causa dello scopo cui sono destinati, non possono
 essere conformi alle prescrizioni;
-b.256 per il trasporto di carichi indivisibili, se le prescrizioni non possono essere
+b.258 per il trasporto di carichi indivisibili, se le prescrizioni non possono essere
 adempiute nonostante l’uso di veicoli appropriati; deroghe a questa disposizione sono possibili, allo scopo di evitare un secondo viaggio, se un autoveicolo di lavoro trasporta parti integranti, come ad esempio bracci di gru.
 2 Se
 
 la circolazione rischia di essere notevolmente ostacolata, il permesso deve
 essere rifiutato, salvo qualora, per la natura della merce o per l’urgenza del viaggio,
 per la lunghezza del percorso o per difficoltà di trasbordo e simili, non si possa
-ragionevolmente pretendere l’uso di un altro mezzo di trasporto.257
+ragionevolmente pretendere l’uso di un altro mezzo di trasporto.259
 
 3 Entro i limiti del territorio cantonale, l’autorità cantonale può permettere viaggi con
 
 veicoli più larghi, su strade segnalate per una determinata larghezza massima, se le
-condizioni della strada lo permettono.258
-4 ... 259
+condizioni della strada lo permettono.260
+4 ... 261
 
-Art. 81260
-Art. 82261
+Art. 81262
+Art. 82263
 
 Condizioni per i rimorchi speciali
 
 1 Per la limitazione del peso effettivo dei rimorchi speciali è applicabile l’articolo 67
 
-capoverso 5 o il peso del convoglio iscritto nel permesso giusta l’articolo 78.262
+capoverso 5 o il peso del convoglio iscritto nel permesso giusta l’articolo 78.264
 2 Il veicolo che traina un rimorchio speciale non può trainare, nel contempo, alcun
 
 altro veicolo. In casi giustificati, l’autorità può tuttavia autorizzare che trattori o
 autocarri pesanti trainino, al massimo, due rimorchi speciali e che veicoli a motore –
-ad eccezione dei motoveicoli – trainino, al massimo, due piccole casse mobili.263
+ad eccezione dei motoveicoli – trainino, al massimo, due piccole casse mobili.265
 Essa può permettere che due carri da fiera siano trainati insieme, anche se è superata
 la lunghezza massima legale degli autotreni.
 
-254
-255
 256
 257
 258
@@ -3605,6 +3615,8 @@ la lunghezza massima legale degli autotreni.
 261
 262
 263
+264
+265
 
 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005
@@ -3629,7 +3641,7 @@ Circolazione stradale
 3 Il permesso per i rimorchi speciali, eccettuate le casse mobili montate su ruote
 
 (art. 77 cpv. 4), è rilasciato per il rimorchio e limitato a determinati veicoli trattori.
-Art. 83264
+Art. 83266
 Art. 84
 
 Misure protettive
@@ -3652,7 +3664,7 @@ bati il meno possibile. Agli altri veicoli deve essere agevolato l’incrocio e 
 2 Se le dimensioni giusta l’articolo 79 capoverso 2 lettera a sono superate o se la
 
 velocità è limitata a 30 km/h o meno, nessun veicolo speciale può circolare e nessun
-trasporto speciale può essere eseguito nelle località con più di 15 000 abitanti:265
+trasporto speciale può essere eseguito nelle località con più di 15 000 abitanti:267
 a.
 
 dalle 07.00 alle 08.30,
@@ -3665,16 +3677,16 @@ c.
 
 dalle 17.00 alle 19.00.
 
-Le autorità locali possono ammettere eccezioni.266
+Le autorità locali possono ammettere eccezioni.268
 3 Per motivi impellenti e alla condizione di prendere le misure di sicurezza suffi-
 
 cienti, i conducenti di veicoli speciali e di trasporti speciali possono derogare alle
 norme della circolazione, come anche agli obblighi indicati mediante segnali o
 demarcazioni. La disposizione è applicabile per analogia ai veicoli adibiti alla costruzione, alla manutenzione e alla pulitura della strada.
 
-264
-265
 266
+267
+268
 
 52
 
@@ -3695,7 +3707,7 @@ Trasporti ammessi
 
 1 I veicoli a motore agricoli e i loro rimorchi (veicoli agricoli) possono circolare sulle
 
-strade pubbliche soltanto per trasporti agricoli, segnatamente:267
+strade pubbliche soltanto per trasporti agricoli, segnatamente:269
 a.
 
 per i trasporti di merci in relazione con l’esercizio di un’azienda agricola;
@@ -3705,7 +3717,7 @@ b.
 per i trasferimenti da un luogo di lavoro a un altro o cagionati dall’acquisto e
 dalla manutenzione del veicolo e simili;
 
-c.268 per il trasporto del personale in connessione con l’esercizio di un’azienda
+c.270 per il trasporto del personale in connessione con l’esercizio di un’azienda
 agricola.
 2 Sono equiparate alle aziende agricole:
 
@@ -3719,11 +3731,11 @@ le aziende ortofrutticole e vitivinicole;
 
 c.
 
-le aziende orticole269;
+le aziende orticole271;
 
 d.
 
-le aziende di apicoltura.270
+le aziende di apicoltura.272
 
 3 I veicoli agricoli possono essere parimente adoperati per trasporti agricoli in favore
 
@@ -3755,14 +3767,14 @@ c.
 
 le consegne al primo acquirente dei prodotti dell’azienda per la trasformazione o l’utilizzazione;
 
-267
+269
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4487).
-268 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+270 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4487).
-269 Leggere: «le aziende di giardinaggio».
-270 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2404).
+271 Leggere: «le aziende di giardinaggio».
+272 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2404).
 
 53
 
@@ -3792,10 +3804,10 @@ c.
 i trasporti in relazione con lavori comunali e altri che il detentore del veicolo
 è tenuto a eseguire per la comunità;
 
-d.271 i trasporti di legna da ardere e di quella proveniente dalle foreste patriziali
+d.273 i trasporti di legna da ardere e di quella proveniente dalle foreste patriziali
 effettuati tra la foresta e il primo destinatario;
-e.272 le corse per il servizio antincendio e per la protezione civile;
-f.273 le corse gratuite per scopi di pubblica utilità o per la conservazione di vecchi
+e.274 le corse per il servizio antincendio e per la protezione civile;
+f.275 le corse gratuite per scopi di pubblica utilità o per la conservazione di vecchi
 veicoli agricoli che servono come beni culturali tecnici.
 Art. 88
 
@@ -3827,12 +3839,12 @@ Cooperative
 Le cooperative agricole possono tenere veicoli agricoli ed effettuare con essi trasporti e lavori agricoli per i membri della cooperativa o altri agricoltori. E, invece, vietato
 adoperare i veicoli per l’esercizio di un’azienda commerciale o industriale appartenente alla cooperativa.
 
-271
+273
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2883).
-272 Introdotta dal n. I dell’O del 7 apr. 1982 (RU 1982 531).
-273 Introdotta dal n. I dell’O del 7 mar. 1994 (RU 1994 816). Nuovo testo giusta il n. I
+274 Introdotta dal n. I dell’O del 7 apr. 1982 (RU 1982 531).
+275 Introdotta dal n. I dell’O del 7 mar. 1994 (RU 1994 816). Nuovo testo giusta il n. I
 dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
 
 54
@@ -3847,7 +3859,7 @@ Permessi speciali
 
 1 L’autorità cantonale può permettere l’uso industriale di un veicolo agricolo:
 
-a.274 per le corse al servizio dello Stato o di un Comune, specialmente in relazione
+a.276 per le corse al servizio dello Stato o di un Comune, specialmente in relazione
 con la costruzione e la manutenzione di strade o sentieri, per il trasporto delle
 immondizie e per lo sgombero della neve;
 b.
@@ -3862,7 +3874,7 @@ trasporti permessi devono essere poco importanti e l’uso agricolo deve restare
 3 L’autorità cantonale può permettere l’uso di veicoli agricoli per cortei ecc.; essa
 ordina, all’occorrenza, le necessarie misure di sicurezza. Circa l’assicurazione è
 applicabile per analogia l’articolo 3 capoverso 2 dell’ordinanza del 20 novembre
-1959275 sull’assicurazione dei veicoli.276
+1959277 sull’assicurazione dei veicoli.278
 4 Una
 
 copia di ogni permesso deve essere inviata all’assicuratore del veicolo e
@@ -3874,7 +3886,7 @@ Capo primo: Divieto di circolare la notte e la domenica*
 
 *
 
-...277
+...279
 
 Art. 91
 
@@ -3884,21 +3896,21 @@ Norma
 
 Santo, Lunedì di Pasqua, Ascensione, Lunedì di Pentecoste, 1° agosto, Natale e il 26
 di dicembre, se Natale non cade di lunedì o venerdì. Se in un Cantone, o in parte di
-esso, una di queste feste non è osservata, il divieto di circolare non è applicabile.278
-2 È vietato circolare la notte dalle ore 22.00 alle 05.00.279
+esso, una di queste feste non è osservata, il divieto di circolare non è applicabile.280
+2 È vietato circolare la notte dalle ore 22.00 alle 05.00.281
 
-274
-275
 276
+277
+278
 
 Nuovo testo giusta il n. I dell’O del 7 apr. 1982 (RU 1982 531).
 RS 741.31
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4487).
-277 Abrogata dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
-278 Nuovo testo giusta l’art. 4 dell’O del 30 mag. 1994 sulla festa nazionale, in vigore dal
+279 Abrogata dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
+280 Nuovo testo giusta l’art. 4 dell’O del 30 mag. 1994 sulla festa nazionale, in vigore dal
 1° lug. 1994 (RS 116).
-279 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
+281 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 410).
 
 55
@@ -3909,15 +3921,15 @@ Circolazione stradale
 
 3 Sono assoggettati al divieto di circolare la notte e la domenica:
 
-a.280 gli autoveicoli pesanti (art. 10 cpv. 2 OETV);
+a.282 gli autoveicoli pesanti (art. 10 cpv. 2 OETV);
 b.
 
 le trattrici industriali e gli autoveicoli di lavoro;
 
-c.281 gli autoarticolati con un peso autorizzato del convoglio (art. 7 cpv. 6 OETV)
+c.283 gli autoarticolati con un peso autorizzato del convoglio (art. 7 cpv. 6 OETV)
 superiore alle 5 t;
-d.282 i veicoli che trainano un rimorchio con un peso totale autorizzato (art. 7
-cpv. 4 OETV) superiore alle 3,5 t.283
+d.284 i veicoli che trainano un rimorchio con un peso totale autorizzato (art. 7
+cpv. 4 OETV) superiore alle 3,5 t.285
 4 Non sono assoggettati al divieto di circolare la notte e la domenica:
 
 a.
@@ -3932,13 +3944,13 @@ c.
 
 i veicoli che trainano un semirimorchio il cui interno è adibito ad abitazione;
 
-d.284 i viaggi effettuati dal servizio antincendio, dai servizi della protezione civile,
+d.286 i viaggi effettuati dal servizio antincendio, dai servizi della protezione civile,
 dal servizio sanitario, dalla polizia e dall’esercito, nonché i viaggi per azioni
 di soccorso in caso di catastrofe;
-e.285 i trattori industriali, i carri con motore e i carri di lavoro come anche i loro
-rimorchi, nella misura in cui i veicoli siano utilizzati esclusivamente per trasporti agricoli durante le ore di divieto di circolare (art. 86 segg.);286
-f.287 i viaggi effettuati dalla Posta Svizzera nell’ambito del servizio universale che
-le incombe (art. 2 della L del 30 apr. 1997288 sulle poste, LPO); in tali viaggi
+e.287 i trattori industriali, i carri con motore e i carri di lavoro come anche i loro
+rimorchi, nella misura in cui i veicoli siano utilizzati esclusivamente per trasporti agricoli durante le ore di divieto di circolare (art. 86 segg.);288
+f.289 i viaggi effettuati dalla Posta Svizzera nell’ambito del servizio universale che
+le incombe (art. 2 della L del 30 apr. 1997290 sulle poste, LPO); in tali viaggi
 un quarto del volume di carico può essere occupato da merci da trasportare
 che rientrano nel settore dei servizi liberi (art. 9 LPO).
 5 Sono, inoltre, permessi i viaggi per soccorso in caso di infortuni o panne o in caso
@@ -3946,13 +3958,11 @@ che rientrano nel settore dei servizi liberi (art. 9 LPO).
 di guasti d’esercizio, segnatamente, nelle aziende pubbliche di trasporto e nel traffico
 aereo. Se i detti viaggi devono svolgersi fuori del traffico locale, il conducente deve
 portare con sè un’attestazione rilasciata dal posto di polizia più vicino.
-6 ...289
+6 ...291
 7 Chiunque può circolare durante le ore di divieto deve evitare qualsiasi turbamento
 
 del riposo, ad esempio le manovre inutili.
 
-280
-281
 282
 283
 284
@@ -3961,6 +3971,8 @@ del riposo, ad esempio le manovre inutili.
 287
 288
 289
+290
+291
 
 56
 
@@ -4000,9 +4012,9 @@ circa le domande provenienti dall’estero.
 rilasciati:
 a.
 
-per il trasporto di derrate alimentari (art. 3 della LF del 9 ott. 1992290 sulle
+per il trasporto di derrate alimentari (art. 3 della LF del 9 ott. 1992292 sulle
 derrate alimentari e gli oggetti d’uso, LDerr), che non sono congelate, riscaldate a temperatura ultra alta o sterilizzate (art. 11 e 13 dell’O del 1° mar.
-1995291 sulle derrate alimentari, ODerr) e la cui data di consumo (art. 25 e 26
+1995293 sulle derrate alimentari, ODerr) e la cui data di consumo (art. 25 e 26
 ODerr) non supera i 30 giorni;
 
 b.
@@ -4018,9 +4030,9 @@ d.
 per il trasporto di materiale da circo, materiale per fiere e mercati, strumenti
 d’orchestra, scenari di teatro e simili;
 
-e.292 per il trasporto di quotidiani con contenuto redazionale e di invii postali su
+e.294 per il trasporto di quotidiani con contenuto redazionale e di invii postali su
 mandato della Posta Svizzera e nell’ambito del servizio universale che le
-incombe (art. 2 LPO293) come anche per viaggi riguardanti servizi televisivi
+incombe (art. 2 LPO295) come anche per viaggi riguardanti servizi televisivi
 d’attualità;
 f.
 
@@ -4029,23 +4041,23 @@ come anche di linee industriali (ad es. linee elettriche, idriche, di telecomuni
 
 g.
 
-per spostamenti di veicoli e trasporti speciali che ostacolano la circolazione.294
+per spostamenti di veicoli e trasporti speciali che ostacolano la circolazione.296
 
 4 I permessi per circolare la domenica possono essere rilasciati per validi motivi nei
 
 casi indicati nel capoverso precedente e, inoltre, in caso di viaggi urgenti per manifestazioni, segnatamente per il trasporto di viveri e bevande. Se due giorni consecutivi
 
-290
-291
+292
+293
 
 RS 817.0
 [RU 1995 1491, 1996 1211, 1997 292 1145 1198 art. 24, 1998 108, 1999 303 I 8 1848
 2748 all. 5 n. 2, 2002 573, 2003 4793 I 4 4915, 2004 457 3035 3065 3553, 2005 1057
-1063 2695 II 15. RU 2005 5451 all. 2 I 1]. Vedi ora l'O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d'uso (RS 817.02).
-292 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005
+1063 2695 II 15. RU 2005 5451 all. 2 I 1]. Vedi ora l’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).
+294 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005
 (RU 2004 5055).
-293 RS 783.0
-294 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
+295 RS 783.0
+296 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2883).
 
 57
@@ -4055,7 +4067,7 @@ RS 817.0
 Circolazione stradale
 
 cadono sotto il divieto di circolare la domenica (art. 91 cpv. 1), può essere rilasciato
-un permesso per il trasporto di derrate alimentari il secondo giorno (cpv. 3 lett. a).295
+un permesso per il trasporto di derrate alimentari il secondo giorno (cpv. 3 lett. a).297
 5 Per altri viaggi, il permesso è rilasciato solamente con il consenso dell’Ufficio
 
 federale. Se vi è urgenza, il Cantone può permettere, da sè, un viaggio indispensabile, informandone l’Ufficio federale.
@@ -4063,7 +4075,7 @@ federale. Se vi è urgenza, il Cantone può permettere, da sè, un viaggio indis
 un breve viaggio a vuoto.
 7 Per ciascun trasporto autorizzato, un quarto del volume di carico può essere occu-
 
-pato da altre merci.296
+pato da altre merci.298
 Art. 93
 
 Procedura
@@ -4073,13 +4085,13 @@ Procedura
 messi duraturi per un numero indeterminato di viaggi. I permessi duraturi devono
 essere limitati a dodici mesi; se le circostanze restano immutate, la durata di validità
 può essere prolungata al massimo tre volte. Una copia dei permessi unici rilasciati
-per più viaggi e dei nuovi permessi duraturi deve essere trasmessa all’Ufficio federale e, per viaggi intercantonali, anche ai Cantoni interessati.297
+per più viaggi e dei nuovi permessi duraturi deve essere trasmessa all’Ufficio federale e, per viaggi intercantonali, anche ai Cantoni interessati.299
 2 Il permesso, compilato sul modulo «Permessi speciali» (art. 150 cpv. 2 lett. f dell’O
 
-del 27 ott. 1976298 sull’ammissione alla circolazione di persone e veicoli, OAC),
+del 27 ott. 1976300 sull’ammissione alla circolazione di persone e veicoli, OAC),
 deve contenere indicazioni circa la natura della merce trasportata, i luoghi di carico e
-di destinazione, l’itinerario e il giorno del trasporto.299
-3 ...300
+di destinazione, l’itinerario e il giorno del trasporto.301
+3 ...302
 4 Il permesso può essere revocato in ogni momento, segnatamente in caso di abuso o
 
 se il motivo, per il quale è stato rilasciato, decade.
@@ -4096,12 +4108,12 @@ Manifestazioni vietate; eccezioni
 cuito alla presenza di pubblico tutte le siffatte gare in cui la stessa tratta è percorsa
 più volte senza interruzione.
 
-295
-296
 297
 298
 299
 300
+301
+302
 
 58
 
@@ -4125,7 +4137,7 @@ di eliminare gli avversari danneggiando il loro veicolo (corse di stock-car e si
 le gare d’inseguimento degli aerostati con classificazione in base al tempo impiegato.
 3 L’autorità cantonale può, tuttavia, permettere le gare di velocità con motoveicoli su
 prato, le gare d’abilità su terreno accidentato, le gare di velocità con veicoli speciali
-di 250 cm3 di cilindrata al massimo (ad es. go-kart) e gli slalom automobilistici.301
+di 250 cm3 di cilindrata al massimo (ad es. go-kart) e gli slalom automobilistici.303
 
 Art. 95
 
@@ -4153,7 +4165,7 @@ approntare controlli segreti; eccessi di velocità devono essere adeguatamente c
 Circa l’attestato di assicurazione, cfr. art. 30 e 31 dell’O del 20 nov. 1959
 sull’assicurazione dei veicoli (RS 741.31).
 
-Capo terzo: Disposizioni penali302
+Capo terzo: Disposizioni penali304
 Art. 96
 
 (art. 103 cpv. 1 LCStr)
@@ -4161,12 +4173,12 @@ Art. 96
 Chiunque viola le disposizioni della presente ordinanza è punito con l’arresto o con
 la multa, se non è applicabile alcun’altra disposizione penale.
 
-301
+303
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4487).
-302 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+304 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
 
 59
@@ -4184,16 +4196,16 @@ Permessi
 1 Il DATEC può regolamentare dettagli tecnici e emanare istruzioni concernenti
 
 l’esecuzione della presente ordinanza. In casi speciali, l’USTRA può permettere
-deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.303 304
+deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.305 306
 2 Sono riservate le prescrizioni speciali concernenti la circolazione dei veicoli mili-
 
 tari.
-Art. 98305
+Art. 98307
 
 Disposizione transitoria della modifica del 15 maggio 2002
 
 I veicoli già in circolazione che corrispondono alla definizione vigente prima del
-1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV306 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
+1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV308 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
 fino al 31 dicembre 2003 se provvisti di un contrassegno per velocipedi.
 Art. 99
 
@@ -4203,27 +4215,27 @@ Entrata in vigore; abrogazioni
 1 La presente ordinanza entra in vigore il 1° gennaio 1963.
 2 Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr
 
-e la legge federale del 23 giugno 1961307 che modifica quella sulla circolazione
+e la legge federale del 23 giugno 1961309 che modifica quella sulla circolazione
 stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie prescrizioni esecutive.
-3 Sono abrogati: la legge federale del 15 marzo 1932308 sulla circolazione degli
+3 Sono abrogati: la legge federale del 15 marzo 1932310 sulla circolazione degli
 
 autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il
-decreto del Consiglio federale del 14 febbraio 1939309 concernente gli autoveicoli
+decreto del Consiglio federale del 14 febbraio 1939311 concernente gli autoveicoli
 impiegati pel trasporto di animali vivi.
 4 Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge
 
-federale del 15 marzo 1932310 sulla circolazione degli autoveicoli e dei velocipedi
+federale del 15 marzo 1932312 sulla circolazione degli autoveicoli e dei velocipedi
 restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono
 
-303
-
-304
 305
+
 306
 307
 308
 309
 310
+311
+312
 
 60
 
@@ -4234,7 +4246,7 @@ Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
 Abrogato dal n. I dell’O del 10 lug. 1972 (RU 1972 1777). Nuovo testo giusta il n. I
 dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 RS 741.41
-RS 741.01 art. 33 cpv. 1. e 2, e 49 cpv. 2.
+RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
 [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
 [CS 9 363]
@@ -4248,13 +4260,13 @@ Norme di circolazione – O
 contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un
 elenco delle disposizioni ancora in vigore.
 
-Disposizioni finali della modifica del 25 gennaio 1989311
+Disposizioni finali della modifica del 25 gennaio 1989313
 Ad art. 3b cpv. 3
 L’obbligo per i ciclomotoristi di portare il casco vige a contare dal 1° gennaio 1990.
 Ad art. 41 cpv. 1 e 1bis
 L’articolo 41 capoversi 1 e 1bis è applicabile dal 1° luglio 1989
 
-Disposizioni finali della modifica del 22 dicembre 1993312
+Disposizioni finali della modifica del 22 dicembre 1993314
 Ad art. 59a
 1 Il detentore di ogni autoveicolo immatricolato innanzi il 1° luglio 1994 ed equi-
 
@@ -4270,14 +4282,14 @@ fare effettuare il primo servizio di manutenzione del sistema antinquinamento en
 3 Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995
 
 in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conformemente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e
-l’equipaggiamento dei veicoli stradali313 previgente.
+l’equipaggiamento dei veicoli stradali315 previgente.
 4 Per i veicoli messi in circolazione la prima volta tra il 1° luglio 1994 e il 28 feb-
 
 braio 1995 è possibile rinunciare a una misurazione del fumo in occasione dei controlli successivi dei gas di scarico innanzi la prima messa in circolazione.
 
-311
-312
 313
+314
+315
 
 RU 1989 410
 RU 1994 167
@@ -4294,11 +4306,11 @@ tecniche per i veicoli stradali (RS 741.41).
 
 Circolazione stradale
 
-Disposizione finale della modifica del 22 ottobre 1997314
+Disposizione finale della modifica del 22 ottobre 1997316
 Gli abiti, giusta l’articolo 48 capoverso 3 ONC, che non sono conformi alla norma
 svizzera SN 640 710 possono ancora essere usati fino al 31 dicembre 2000.
 
-314
+316
 
 62
 
@@ -4307,9 +4319,9 @@ RU 1997 2404
 Norme di circolazione – O
 
 741.11
-Allegato I315
+Allegato I317
 
-315
+317
 
 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
 
@@ -4319,9 +4331,9 @@ Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
 
 Circolazione stradale
 
-Allegato II316
+Allegato II318
 
-316
+318
 
 64
 
