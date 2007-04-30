@@ -1,0 +1,3542 @@
+---
+jurisdiction: "CH"
+sr: "631.012"
+eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
+title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
+short: "OADou"
+lang: "fr"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070501-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance du DFF
+sur les marchandises bénéficiant
+d’allégements douaniers selon leur emploi
+
+631.012
+
+(Ordonnance sur les allégements douaniers, OADou)
+du 4 avril 2007 (Etat le 1er mai 2007)
+
+Le Département fédéral des finances,
+vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
+vu l’art. 54 de l’ordonnance du 1er novembre 2006 sur les douanes (OD)2,
+arrête:
+
+Chapitre 1
+
+Dispositions générales
+
+Art. 1
+
+Champ d’application
+
+La présente ordonnance s’applique:
+a.
+
+aux marchandises pour lesquelles le Département fédéral des finances (DFF)
+a ordonné un taux de droits de douane réduit;
+
+b.
+
+aux marchandises assorties d’un taux de droits de douane réduit en vertu de
+la loi du 9 octobre 1986 sur le tarif des douanes3.
+
+Art. 2
+
+Définitions
+
+Dans la présente ordonnance, on entend par:
+a.
+
+marchandises bénéficiant d’allégements douaniers: marchandises bénéficiant d’allégements douaniers selon leur emploi au sens de l’art. 14, al. 1,
+LD;
+
+b.
+
+marchandises en l’état: marchandises bénéficiant d’allégements douaniers
+qui n’ont été ni ouvrées ni transformées; sont assimilées aux marchandises
+en l’état les marchandises qui ont été ouvrées ou transformées dans une mesure ne permettant pas encore d’exclure un emploi autre que celui pour lequel la taxation a été effectuée;
+
+c.
+
+engagement d’emploi: engagement de validité générale à n’utiliser une marchandise que pour un emploi déterminé, sans restriction quant à la quantité
+ou à la provenance de la marchandise ni quant à la durée;
+
+RO 2007 1633
+1
+RS 631.0
+2
+RS 631.01
+3
+RS 632.10
+
+1
+
+631.012
+d.
+
+Régime général
+
+bénéficiaire: personne:
+1. qui a déposé, pour des marchandises bénéficiant d’allégements douaniers, un engagement d’emploi accepté par la Direction générale des
+douanes (DGD), ou
+2. qui prend en charge sur le territoire douanier, en l’état, une marchandise
+bénéficiant d’un allégement douanier et assortie d’une réserve d’emploi.
+
+Chapitre 2
+Réduction des taux de droits de douane et exonération des droits
+de douane lors de la taxation
+Art. 3
+
+Taux de droits de douane réduits
+
+L’annexe 1 détermine les marchandises pouvant être introduites dans le territoire
+douanier à des taux de droits de douane réduits, l’emploi prévu et les taux des droits
+de douane.
+Art. 4
+
+Exonération des droits de douane
+
+Les marchandises énumérées dans l’annexe de l’ordonnance du 7 décembre 1998 sur
+l’importation de céréales et de matières fourragères4 et dont la teneur énergétique
+établie par la Station fédérale de recherches en production animale est inférieure à
+0,5 % des besoins alimentaires quotidiens d’un animal sont exonérées des droits de
+douane.
+Art. 5
+
+Demande de réduction des taux des droits de douane pour certains
+emplois
+
+1 Une demande de réduction des taux des droits de douane pour certains emplois au
+
+sens de l’art. 14, al. 1, LD doit être présentée à la DGD.
+2 La demande doit comporter les documents et indications suivants:
+
+4
+
+2
+
+a.
+
+la désignation de la marchandise avec classement tarifaire, éventuellement
+avec présentation d’un échantillon;
+
+b.
+
+l’emploi prévu, le cas échéant avec description du procédé de fabrication et
+des produits intermédiaires éventuels;
+
+c.
+
+la justification économique détaillée;
+
+d.
+
+les quantités importées, en kg de masse nette, pour les deux dernières années
+ainsi que les quantités dont l’importation est prévue pour l’année en cours;
+
+e.
+
+les possibilités d’acquisition dans des pays avec lesquels la Suisse a conclu
+des accords de libre-échange;
+
+RS 916.112.211
+
+Ordonnance sur les allégements douaniers
+
+631.012
+
+f.
+
+la valeur de la marchandise franco frontière suisse, non taxée, par 100 kg de
+masse nette;
+
+g.
+
+le pourcentage de l’emballage par rapport à la marchandise introduite dans le
+territoire douanier;
+
+h.
+
+le prix de vente des produits finis par 100 kg de masse nette;
+
+i.
+
+le cas échéant, le pourcentage en poids de la marchandise introduite dans le
+territoire douanier par rapport au produit fini;
+
+j.
+
+le taux de droits de douane réduit considéré comme supportable.
+
+3 La DGD peut exiger d’autres indications et des preuves si cela est nécessaire à
+
+l’évaluation de la demande.
+4 Elle soumet la demande aux organisations et offices fédéraux concernés pour avis.
+
+Art. 6
+
+Indications spéciales dans la déclaration en douane
+
+1 Lors de l’introduction de marchandises dans le territoire douanier, le bénéficiaire
+
+doit figurer dans la déclaration en douane en tant qu’importateur, avec son numéro
+d’engagement, si des marchandises bénéficiant d’allégements douaniers provenant
+de l’étranger sont amenées directement à plusieurs de ses clients en Suisse.
+2 Le bénéficiaire doit en outre:
+
+a.
+
+avoir pris, envers l’Administration fédérale des contributions, l’engagement
+de procéder à l’importation des marchandises en son nom propre et de soumettre les livraisons à ses clients sur territoire suisse à la taxe sur la valeur
+ajoutée;
+
+b.
+
+munir ses documents de vente et de livraison de la réserve d’emploi visée à
+l’art. 8.
+
+3 Lors de l’introduction de marchandises dans le territoire douanier, le bénéficiaire
+doit figurer dans la déclaration en douane en tant que destinataire, avec son numéro
+d’engagement, à l’adresse de l’entreposeur ou du transformateur, si des marchandises bénéficiant d’allégements douaniers sont d’abord amenées sur son ordre à un
+tiers pour entreposage ou transformation.
+
+Art. 7
+
+Preuve de l’emploi
+
+1 Sur demande de l’administration des douanes, le bénéficiaire doit prouver qu’il a
+
+utilisé les marchandises conformément à l’engagement d’emploi.
+2 S’il utilise les marchandises dans sa propre entreprise, il doit tenir des contrôles de
+
+fabrication ou apporter la preuve d’une autre manière appropriée.
+Art. 8
+
+Remise en l’état de marchandises bénéficiant
+d’allégements douaniers
+
+1 Lors de toute remise en l’état de marchandises bénéficiant d’allégements douaniers
+
+sur le territoire douanier, les documents de vente et de livraison doivent être munis
+de la réserve d’emploi figurant dans l’annexe 2.
+3
+
+631.012
+
+Régime général
+
+2 Quiconque utilise des marchandises bénéficiant d’allégements douaniers qui lui ont
+
+été remises en l’état d’une façon qui n’est pas conforme à l’engagement d’emploi
+souscrit par le bénéficiaire ou à la réserve d’emploi doit présenter à la DGD une
+nouvelle déclaration en douane.
+
+Chapitre 3
+Section 1
+
+Modification de l’emploi
+Généralités
+
+Art. 9
+
+Emplois entraînant des taux de droits de douane plus élevés
+
+La DGD peut conclure avec des bénéficiaires des accords portant sur des simplifications de la nouvelle déclaration en douane préalable et du paiement de la différence
+des droits de douane (art. 14, al. 4, LD).
+Art. 10
+
+Emplois entraînant des taux de droits de douane réduits
+
+1 Quiconque entend utiliser ou remettre des marchandises taxées à des fins soumises
+
+à des droits de douane réduits (art. 14, al. 5, LD) peut présenter une demande de
+remboursement de la différence à la DGD.
+2 La demande ne peut être présentée que pour:
+
+a.
+
+les fourrages pour animaux de jardins zoologiques, de laboratoire et autres;
+
+b.
+
+les marchandises qui, pour des raisons de qualité, ne peuvent pas être utilisées conformément à l’emploi déclaré.
+
+Art. 11
+
+Remboursement minimum
+
+Les montants inférieurs à 200 francs ne sont pas remboursés.
+Art. 12
+
+Refus ou demande de restitution du remboursement
+
+Si les conditions du remboursement ne sont pas remplies ou ne le sont que partiellement, la DGD refuse ou réduit le remboursement ou réclame la restitution du
+montant versé à tort.
+
+4
+
+Ordonnance sur les allégements douaniers
+
+631.012
+
+Section 2
+Remboursements pour les fourrages pour animaux de jardins
+zoologiques, de laboratoire et autres
+Art. 13
+
+Marchandises exonérées des droits de douane
+
+1 Sont exonérées des droits de douane les marchandises visées dans:
+
+a.
+
+l’annexe de l’ordonnance du 7 décembre 1998 sur l’importation de céréales
+et de matières fourragères5 si elles ont été taxées d’après les taux de droits de
+douane des lignes tarifaires assorties de la mention «pour l’alimentation des
+animaux»;
+
+b.
+
+l’annexe 2 de l’ordonnance du DFE du 7 décembre 1998 sur le régime douanier préférentiel accordé aux aliments pour animaux et aux oléagineux6 si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires
+assorties des mentions «pour l’alimentation humaine», «pour usages techniques» ou «pour la fabrication de denrées alimentaires».
+
+2 Elles sont en franchise si elles sont destinées à l’alimentation:
+
+a.
+
+d’animaux détenus dans des jardins zoologiques ou des cirques;
+
+b.
+
+d’animaux utilisés à des fins scientifiques ou techniques;
+
+c.
+
+d’animaux vivant en liberté (y compris les oiseaux);
+
+d.
+
+de poissons, de chiens, de chats et d’autres animaux détenus dans des appartements, des locaux annexes, des enclos, etc., à des fins autres que la production d’aliments, à l’exception des animaux de rente.
+
+3 Sont réputés animaux de rente les animaux des espèces chevaline, bovine, ovine,
+
+caprine et porcine, ainsi que les lapins et la volaille domestique.
+Art. 14
+
+Ayants droit
+
+Sont habilitées à présenter une demande de remboursement les personnes qui transforment, mélangent, remplissent, utilisent dans leur propre exploitation ou introduisent dans le territoire douanier, conditionnées en emballages pour la vente au détail,
+les marchandises visées à l’art. 13.
+Art. 15
+
+Demande de remboursement
+
+1 La demande de remboursement doit porter sur un mois civil ou un trimestre civil, à
+
+moins que la DGD n’ait autorisé une période de décompte différente.
+2 Elle doit être présentée à la DGD au cours du mois civil ou du trimestre civil
+
+suivant la période de décompte visée à l’al. 1, par écrit et accompagnée des documents suivants:
+
+5
+6
+
+RS 916.112.211
+RS 916.112.231
+
+5
+
+631.012
+
+Régime général
+
+a.
+
+les décisions de taxation originales pour les diverses matières premières et
+une copie de ces décisions ou, si l’achat a eu lieu auprès d’un importateur, la
+facture de vente complétée par les indications concernant la taxation (numéro de la décision de taxation, date, bureau de douane et taux des droits de
+douane);
+
+b.
+
+une preuve de l’emploi des diverses matières premières;
+
+c.
+
+une récapitulation, ventilée par genres de fourrage, de la quantité fabriquée
+ou vendue.
+
+3 Si la demande ne satisfait pas aux exigences, la DGD impartit au requérant un bref
+
+délai pour la compléter.
+Art. 16
+
+Calcul de la quantité bénéficiant du remboursement
+
+1 La quantité bénéficiant du remboursement est calculée:
+
+a.
+
+sur la base du contrôle de fabrication ou de la statistique des ventes;
+
+b.
+
+selon la masse brute si les matières premières sont remises en l’état.
+
+2 La DGD fixe le mode de décompte en accord avec le requérant.
+3 Sont déterminantes:
+
+a.
+
+pour le calcul fondé sur le contrôle de fabrication: les quantités de matières
+premières réellement utilisées;
+
+b.
+
+pour le calcul fondé sur la statistique des ventes: les quotes-parts de matières
+premières utilisées selon la formule de fabrication (recette).
+
+4 Dans le calcul fondé sur le contrôle de fabrication, la DGD peut prendre en compte
+
+la perte de production dûment étayée; dans le calcul fondé sur la statistique des
+ventes, elle peut prendre en compte sans preuve particulière une perte de production
+de 4 % au maximum.
+Art. 17
+
+Preuve de l’emploi
+
+1 Le requérant doit prouver que les marchandises pour lesquelles il demande le
+
+remboursement ont été utilisées ou vendues conformément à l’art. 13, al. 2.
+2 Sont réputés preuve de l’emploi:
+
+a.
+
+les contrôles des stocks, les contrôles de fabrication et les statistiques des
+ventes;
+
+b.
+
+les recettes des produits fabriqués, avec:
+1. l’indication précise des pourcentages de chaque matière première,
+2. l’indication de la provenance des matières premières;
+
+c.
+
+les documents de vente et de livraison.
+
+3 Les documents de vente et de livraison des marchandises remises pour lesquelles
+
+un remboursement a été accordé doivent être munis de la réserve d’emploi figurant
+dans l’annexe 2.
+6
+
+Ordonnance sur les allégements douaniers
+
+Art. 18
+
+631.012
+
+Contrôle de fabrication et statistique des ventes
+
+1 Le contrôle de fabrication contient au moins les indications suivantes concernant le
+
+produit fabriqué:
+a.
+
+la recette;
+
+b.
+
+la quantité fabriquée;
+
+c.
+
+la date de production.
+
+2 La statistique des ventes contient au moins les indications suivantes concernant le
+
+produit fabriqué:
+a.
+
+la recette;
+
+b.
+
+la quantité vendue;
+
+c.
+
+la date de la facture;
+
+d.
+
+une liste des clients.
+
+Section 3
+Remboursement pour les marchandises qui, pour des raisons de
+qualité, ne peuvent être utilisées conformément à l’emploi déclaré
+Art. 19
+
+Marchandises donnant droit au remboursement
+
+1 Donnent
+
+droit au remboursement les marchandises bénéficiant d’allégements
+douaniers qui, après avoir été taxées en vue d’un emploi déterminé, ne peuvent plus
+être utilisées conformément à l’emploi déclaré pour des raisons de qualité et sans
+qu’il y ait faute de la personne habilitée à en disposer.
+
+2 Font exception les marchandises pour lesquelles une prestation d’assurance ou une
+
+indemnité de même valeur est fournie.
+Art. 20
+
+Demande de remboursement
+
+1 La demande de remboursement doit être présentée à la DGD avant que la mar-
+
+chandise ne fasse l’objet d’un emploi différent et dans un délai de trois ans à compter de l’établissement de la décision de taxation.
+2 Le requérant doit prouver le droit au remboursement au sens de l’art. 19.
+
+Art. 21
+
+Contrôle
+
+L’administration des douanes peut, par des contrôles effectués à domicile, vérifier
+l’existence du droit au remboursement au sens de l’art. 19.
+
+7
+
+631.012
+Art. 22
+
+Régime général
+
+Assentiment préalable pour un autre emploi
+
+1 La marchandise ne peut être utilisée différemment ou remise en vue d’un autre
+
+emploi qu’avec l’assentiment de la DGD.
+2 Si une marchandise est utilisée différemment ou remise en vue d’un autre emploi
+
+sans l’assentiment de la DGD, le droit à un remboursement est périmé.
+
+Chapitre 4
+Section 1
+
+Dispositions communes
+Obligations générales du bénéficiaire
+
+Art. 23
+
+Comptabilité-matières
+
+1 Le bénéficiaire doit tenir des relevés concernant les stocks en entrepôt et la circula-
+
+tion des marchandises bénéficiant d’allégements douaniers.
+2 Les relevés doivent contenir les indications suivantes:
+
+a.
+
+entrée des marchandises:
+1. quantité (masse nette mentionnée dans la décision de taxation),
+2. date et numéro de la décision de taxation, bureau de douane,
+3. excédents (stock en entrepôt supérieur au stock comptable);
+
+b.
+
+sortie des marchandises:
+1. quantités prélevées pour la fabrication,
+2. quantités non utilisées conformément à l’engagement d’emploi,
+3. remise en l’état de marchandises bénéficiant d’allégements douaniers,
+4. quantités réexportées en l’état,
+5. manquants (stock comptable supérieur au stock en entrepôt),
+6. date et numéros des ordres de fabrication, des bons de sortie, des documents de vente et de livraison et documents similaires.
+
+3 Les relevés doivent permettre de constater à tout moment le stock de marchandises
+
+bénéficiant d’allégements douaniers.
+Art. 24
+
+Changements de raison sociale
+
+Le bénéficiaire doit immédiatement annoncer par écrit à la DGD les changements de
+raison sociale dans le Registre suisse du commerce, notamment ceux portant sur la
+désignation de l’entreprise ou sur son siège social, ou une éventuelle liquidation de
+l’entreprise.
+
+8
+
+Ordonnance sur les allégements douaniers
+
+Section 2
+
+Evénements spéciaux
+
+Art. 25
+
+Obligation d’annoncer
+
+631.012
+
+Le bénéficiaire est tenu d’annoncer par écrit à la DGD:
+a.
+
+les marchandises bénéficiant d’allégements douaniers détruites par hasard ou
+pour cause de force majeure;
+
+b.
+
+les manquants;
+
+c.
+
+toute irrégularité en rapport avec les marchandises bénéficiant d’allégements
+douaniers.
+
+Art. 26
+
+Paiement subséquent de la dette douanière
+
+1 Dans les cas visés à l’art. 25, le bénéficiaire doit procéder au paiement subséquent
+
+de la différence entre le taux de droits de douane réduit et le taux de droits de douane
+normal.
+2 Dans des cas justifiés, la DGD renonce au paiement subséquent, notamment:
+
+a.
+
+si la quantité manquante se situe dans les limites des pertes d’entreposage
+usuelles pour la marchandise en question; ou
+
+b.
+
+s’il est prouvé que la marchandise a été détruite par hasard ou pour cause de
+force majeure.
+
+Section 3
+Annonce des valeurs de rendement pour les fourrages, les graines
+oléagineuses et les marchandises dont le traitement produit des déchets
+pour l’affouragement, ainsi que pour le blé dur
+Art. 27
+1 Les entreprises de transformation annoncent à la DGD les rendements obtenus
+
+pour les fourrages, les graines oléagineuses et les marchandises dont le traitement
+produit des déchets pour l’affouragement, ainsi que pour le blé dur, conformément
+aux dispositions figurant dans les actes législatifs autres que douaniers correspondants.
+2 L’annonce doit être faite au moyen des formulaires prévus à cet effet.
+3 Elle doit avoir lieu dans les délais suivants:
+
+a.
+
+pour le blé dur: dans le trimestre civil suivant le trimestre de transformation;
+
+b.
+
+pour les autres marchandises: jusqu’à la fin février de l’année suivant
+l’année de transformation.
+
+9
+
+631.012
+
+Régime général
+
+Chapitre 5
+
+Dispositions finales
+
+Art. 28
+
+Abrogation du droit en vigueur
+
+Sont abrogées:
+1.
+
+l’ordonnance du 20 septembre 1999 sur les allégements douaniers7;
+
+2.
+
+l’ordonnance du 20 mai 1996 concernant le remboursement de droits de
+douane sur les fourrages pour animaux de jardins zoologiques, de laboratoire
+et autres8.
+
+Art. 29
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er mai 2007.
+
+7
+
+8
+
+10
+
+[RO 1999 2474, 2001 129 1070, 2004 81 453 1841 2351 2965 3381 4127 4349 4563
+4969, 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217
+1073 1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485
+731 1301]
+[RO 1996 2122, 1997 1476, 1999 1068]
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+Annexe 1
+(art. 3)
+
+Allégements douaniers accordés selon l’emploi
+No du tarif9
+
+Désignation de la marchandise
+
+Emploi
+
+0103.
+
+Animaux de l’espèce porcine, vivants
+
+pour la recherche ou des
+buts médicaux
+
+10.—
+
+Morceaux parés de la cuisse de boeuf,
+30 99 désossés, congelés
+0206.
+Abats comestibles des animaux des
+22 90 espèces bovine, porcine et ovine,
+29 90 congelés
+41 91
+41 99
+49 91
+49 99
+90 90
+
+pour la fabrication
+de viande séchée
+pour la fabrication de
+fourrages pour animaux
+autres que de rente
+(Sont considérés comme
+animaux de rente: les
+animaux des espèces
+chevaline, bovine,
+porcine, ovine et
+caprine, ainsi que les
+lapins et les volailles
+domestiques)
+pour la fabrication
+de gélatine
+
+1190.––
+
+pour la fabrication de
+fourrages pour animaux
+autres que de rente
+(Sont considérés comme
+animaux de rente: les
+animaux des espèces
+chevaline, bovine,
+porcine, ovine et
+caprine, ainsi que les
+lapins et les volailles
+domestiques)
+
+—.10
+
+10 90
+91 90
+
+0202.
+
+0206.
+
+Couennes de porc, fraîches, réfrigérées
+30 91 ou congelées
+49 91
+0207.
+Viandes et abats comestibles des
+14 99 volailles du no 0105, congelés
+27 99
+36 99
+
+9
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+—.10
+
+—.10
+
+RS 632.10 annexe
+
+11
+
+631.012
+
+No du tarif
+
+0208.
+
+Régime général
+
+Désignation de la marchandise
+
+Viandes et abats comestibles de lapins
+10 00 ou de lièvres ou de gibier, congelés
+90 10
+
+0301.
+
+Truitelles arc-en-ciel (Oncorhynchus
+91 00 mykiss) d’un poids unitaire n’excédant
+pas 100 g et d’une longueur n’excédant
+pas 20 cm
+0404.
+Lactosérum en poudre, déminéralisé
+10 00
+
+0405.
+0407.
+0407.
+0407.
+
+0408.
+
+0511.
+
+12
+
+10 19
+00 10
+00 10
+00 10
+
+19 10
+
+91 10
+99 19
+
+Beurre de chèvre
+Oeufs à couver
+Oeufs d’oiseaux, en coquilles, frais
+Oeufs d’oiseaux, en coquilles, frais
+
+Jaunes d’œufs liquides
+
+Marchandises de ces numéros
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour la fabrication de
+fourrages pour animaux
+autres que de rente
+(Sont considérés comme
+animaux de rente: les
+animaux des espèces
+chevaline, bovine,
+porcine, ovine et
+caprine, ainsi que les
+lapins et les volailles
+domestiques)
+pour l’élevage piscicole
+de poissons de consommation
+
+—.10
+
+pour la fabrication de
+denrées alimentaires ou
+comme aliment de
+complément pour les
+jeunes animaux
+pour la fabrication
+de produits
+pharmaceutiques
+pour la production de
+poussins d’engraissement
+œufs de transformation
+destinés à l’industrie
+alimentaire
+œufs de transformation
+destinés à l’industrie
+alimentaire, pour la
+production de jaunes
+d’œufs liquides entrant
+dans la fabrication de
+produits du numéro de
+tarif 2103.9000
+pour la fabrication de
+produits du numéro de
+tarif 2103.9000
+
+50.—
+
+pour la fabrication de
+fourrages pour animaux
+autres que de rente
+(Sont considérés comme
+animaux de rente: les
+animaux des espèces
+chevaline, bovine,
+porcine, ovine et
+caprine, ainsi que les
+lapins et les volailles
+domestiques)
+
+—.10
+
+2.40
+
+20.––
+1.—
+35.—
+1.—
+
+1.—
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+Emploi
+
+0601.
+
+Oignons de tulipes, en repos végétatif
+
+pour la production de
+fleurs coupées par
+forçage
+pour la fabrication de
+succédanés du café
+pour la fabrication de
+confitures
+pour la fabrication
+de spiritueux
+
+––.10
+
+pour la fabrication
+de spiritueux
+
+––.10
+
+pour la fabrication
+de spiritueux
+
+––.10
+
+pour la mise en œuvre
+industrielle
+
+––.10
+
+pour la fabrication de
+produits du numéro de
+tarif 2007
+pour la fabrication
+d’assaisonnements,
+d’hydrolysats de
+protéines, de soupes, de
+sauces ou de préparations vitaminées
+
+––.10
+
+pour la fabrication de
+blé soufflé et grillé
+pour la fabrication
+de boulgour,
+de couscous ou de blé
+dur précuit
+
+11.—
+
+0804.
+0805.
+
+10 10
+20 20
+
+Figues sèches
+
+Oranges amères, non enveloppées, en
+10 00 chargements à découvert
+0809.
+Cerises
+20 10
+20 11
+0809.
+Prunes
+40 12
+40 13
+0809.
+Prunes
+40 92
+40 93
+Fruits, non cuits ou cuits à l’eau ou à la
+0811.
+10 00 vapeur, congelés, non additionnés de
+20 90 sucre ou d’autres édulcorants
+90 10 Remarque:
+90 29
+L’admission au taux réduit est
+subordonnée à la condition que les fruits
+subissent un processus de fabrication.
+Un simple transvasement dans des
+récipients plus petits n’est pas réputé
+mise en œuvre au sens de l’ordonnance.
+0811.
+Autres fruits, non cuits ou cuits à l’eau
+90 90 ou à la vapeur, congelés, non additionnés de sucre ou d’autres édulcorants
+1001.
+Froment (blé) dur
+10 38 Remarque:
+L’allégement douanier est octroyé si,
+en moyenne, au cours d’un trimestre
+civil, au moins 64 % de produits de la
+mouture sont extraits du blé dur et
+utilisés conformément à l’engagement
+d’emploi.
+1001.
+Froment (blé) dur
+10 38
+1001.
+Froment (blé) dur
+10 38 Remarque:
+L’allégement douanier est octroyé si,
+en moyenne, au cours d’un trimestre
+civil, au moins 64 % de produits de la
+mouture sont extraits du blé dur et
+utilisés conformément à l’engagement
+d’emploi.
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+2.—
+3.—
+––.10
+
+3.—
+
+20.—
+
+13
+
+631.012
+
+No du tarif
+
+Régime général
+
+Désignation de la marchandise
+
+1001.
+
+Froment (blé) dur
+10 60 Remarque:
+L’allégement douanier est octroyé si,
+en moyenne, au cours d’un trimestre
+civil, au moins 64 % des produits de la
+mouture sont extraits du blé dur et
+utilisés conformément à l’engagement
+d’emploi.
+1001.
+Froment (blé) tendre
+90 38
+1001.
+Froment tendre
+90 38 Remarques:
+Le régime de faveur est accordé
+si 55 % de farine industrielle est
+extraite du froment et utilisée à la
+fabrication d’amidon.
+1002.
+Seigle à ensemencer
+00 11
+1002.
+Seigle
+00 38
+1003.
+Orge
+00 69
+1005.
+1007.
+
+1008.
+
+1008.
+
+1008.
+
+1008.
+
+1008.
+
+14
+
+90 29
+00 29
+
+10 29
+
+10 29
+
+20 29
+
+30 20
+
+90 28
+
+Grains de maïs
+Sorgho à grains
+
+Sarrasin
+
+Sarrasin
+
+Millet
+
+Alpiste
+
+Triticale
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour la fabrication
+d’enzymes pour les
+fourrages
+
+3.—
+
+pour la fabrication
+de succédanés de café
+pour la fabrication
+d’amidon
+
+2.—
+
+destiné à être fauché
+à l’état vert
+pour la fabrication de
+succédanés de café
+pour la fabrication
+d’extraits de malt pour
+denrées alimentaires
+pour la fabrication de
+pop-corn
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour la fabrication de
+denrées alimentaires
+sans résidus pour
+l’affouragement
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+
+––.10
+
+exempt
+2.—
+1.85
+—.50
+3.50
+
+—.60
+
+6.––
+
+1.50
+
+8.––
+
+6.––
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+Emploi
+
+1008.
+
+Autres céréales
+
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+
+1102.
+1102.
+1102.
+1103.
+
+90 59
+
+20 10
+90 51
+90 61
+
+Farine de maïs
+Farine de riz
+Farines d’autres céréales
+
+Gruaux, semoules et agglomérés sous
+forme de pellets, de céréales
+– gruaux et semoules
+11 19 – – fin finot de blé dur
+11 19 – – semoule de blé dur
+11 99 – – autres
+13 90 – – de maïs
+13 90 – – de maïs
+– – d’autres céréales
+19 19 – – – de seigle, de méteil ou de
+triticale
+19 19 – – – de seigle, de méteil ou de
+triticale
+19 29 – – – d’avoine
+19 29 – – – d’avoine
+19 39 – – – de riz
+19 39 – – – de riz
+19 99 – – – d’autres céréales
+19 99 – – – d’autres céréales
+– agglomérés sous forme de pellets
+20 19 – – de froment (blé)
+20 29 – – de seigle, de méteil ou de triticale
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+6.50
+
+20.—
+20.—
+20.—
+
+pour la fabrication de
+pâtes
+pour usages techniques
+pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour la fabrication
+d’alcool ou pour usages
+techniques
+
+48.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+40.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+10.—
+
+pour usages techniques
+pour usages techniques
+
+40.—
+40.—
+
+4.50
+40.—
+4.50
+4.50
+
+40.—
+
+10.—
+4.50
+4.50
+10.—
+10.—
+
+15
+
+631.012
+
+No du tarif
+
+Régime général
+
+Désignation de la marchandise
+
+20 99 – – d’autres céréales
+
+1104.
+
+20 99 – – d’autres céréales
+Grains de céréales autrement travaillés
+(mondés, aplatis, en flocons, perlés,
+tranchés ou concassés, par exemple),
+à l’exception du riz du no 1006; germes
+de céréales, entiers, aplatis, en flocons
+ou moulus
+– grains aplatis ou en flocons
+12 90 – – d’avoine
+– – d’autres céréales
+19 29 – – – d’orge
+19 99 – – – d’autres céréales
+19 99 – – – flocons d’autres céréales
+– autres grains travaillés,
+(mondés, perlés, tranchés,
+ou concassés par exemple)
+22 20 – – d’avoine
+22 20 – – d’avoine
+
+22 20 – – avoine de mouture, décortiquée,
+contenant environ 10 % de grains
+non décortiqués
+23 90 – – de maïs
+23 90 – – gruaux de maïs, c.-à-d. grains de
+maïs grossièrement cassés
+(concassés) dégermés et mondés
+23 90 – – grains de maïs concassés
+– – d’autres céréales
+29 19 – – – épeautre dépaillé (perlé)
+
+16
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+10.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+
+10.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+10.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour la fabrication de
+produits de mouture
+finis pour l’alimentation
+humaine
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour la fabrication de
+corn flakes
+
+10.—
+
+pour usages techniques
+pour l’alimentation
+humaine
+
+10.—
+
+10.—
+10.—
+
+10.20
+
+—.60
+
+10.—
+4.50
+1.—
+110.—
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+29 19 – – – de froment (blé), de seigle, de
+méteil ou de triticale, mondé ou
+perlés
+29 22 – – – de millet
+
+29 22 – – – de millet
+29 32 – – – d’orge
+
+29 32 – – – d’orge
+29 99 – – – d’autres céréales
+29 99 – – – d’autres céréales
+30 89 – germes de blé, entiers, aplatis,
+en flocons ou moulus
+30 89 – germes de blé
+30 89 – germes de céréales, entiers, aplatis,
+en flocons ou moulus
+1107.
+Malt, même torréfié
+– non torréfié
+10 12 – – non concassé
+10 93 – – autre
+– torréfié
+20 12 – – non concassé
+20 93 – – autre
+1107.
+
+10 12
+
+Malt, non torréfié
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour usages techniques
+
+40.—
+
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+pour l’alimentation
+humaine, mais pas pour
+dégraissage partiel
+pour dégraissage partiel
+pour l’alimentation
+humaine
+pour usages techniques
+
+4.––
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+
+10.—
+11.40
+
+10.—
+10.—
+10.—
+26.13
+28.80
+10.—
+
+1.50
+10.—
+
+1.50
+10.—
+exempt
+
+17
+
+631.012
+
+Régime général
+
+No du tarif
+
+Désignation de la marchandise
+
+Emploi
+
+1107.
+
+Malt, torréfié
+
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour la fabrication
+d’extraits de malt pour
+denrées alimentaires
+
+exempt
+
+pour la fabrication de
+dextrine et de glucose
+pour autres usages
+techniques
+pour la fabrication de
+dextrine et de glucose
+pour autres usages
+techniques
+pour usages techniques
+pour usages techniques
+pour usages techniques
+pour l’extraction d’huile
+et la fabrication de
+produits du numéro de
+tarif 2103.9000
+pour l’extraction d’huile
+et la fabrication de
+produits du numéro de
+tarif 2103.9000
+
+1.—
+
+1107.
+1108.
+
+20 12
+
+10 12
+20 12
+
+Malt, même torréfié
+
+Amidons et fécules
+11 90 – amidon de froment (blé)
+11 90 – amidon de froment (blé)
+12 90 – amidon de maïs
+12 90 – amidon de maïs
+
+13 90 – fécule de pommes de terre
+14 90 – fécule de manioc
+19 99 – autres amidons
+1201.
+Fèves de soja
+00 23
+00 24
+1206.
+
+00 23
+00 24
+00 53
+00 54
+
+Graines de tournesol
+
+1213.
+
+Pailles et balles de céréales, autres que
+00 99 pour usages techniques et autres que
+pailles non travaillées
+1404.
+Linters de coton, blanchis et dégraissés
+20 90
+
+1501.
+1501.
+
+00 18
+00 19
+
+Saindoux, fondus ou pressés
+
+auxiliaire pour la
+production de jambon
+1501.
+Graisses de porc (y compris le saindoux) pour usages techniques
+00 18 et graisses de volailles
+00 19
+00 28
+00 29
+
+18
+
+00 19
+
+Saindoux
+
+pour la litière dans les
+écuries ou pour la
+fabrication de litière
+pour la filature ou la
+fabrication de papier,
+d’explosifs, de
+collodion de coton, de
+celluloïd, d’acétate de
+cellulose ou de viscose
+pour la fabrication de
+graisses alimentaires
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+1.85
+
+1.70
+1.—
+1.50
+1.—
+1.—
+1.—
+—.10
+
+—.10
+
+3.—
+3.—
+
+20.—
+20.—
+1.––
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+1502.
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+Graisses des animaux des espèces
+00 91 bovine, ovine ou caprine, brutes ou
+00 99 fondues même pressées
+1502.
+Graisses des animaux des espèces
+00 91 bovine, ovine ou caprine, brutes ou
+00 99 fondues même pressées
+1503.
+Stéarine solaire, huile de saindoux,
+00 91 oléostéarine, oléomargarine et
+00 99 huile de suif, non émulsionnées, ni
+mélangées ni autrement préparées
+1504.
+Graisses et huiles et leurs fractions, de
+10 98 poissons ou de mammifères marins,
+10 99 même raffinées, mais non chimiquement
+20 91 modifiées
+20 99
+30 91
+30 99
+1504.
+Huile de foie de morue
+10 91
+
+pour la fabrication de
+graisses alimentaires
+
+15.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour l’alimentation des
+animaux
+
+1.—
+
+1506.
+
+pour usages techniques
+
+1.––
+
+pour usages techniques
+
+1.––
+
+pour raffinage
+subséquent et puis
+fabrication de graisses
+et huiles alimentaires
+(Par raffinage
+subséquent, on entend
+une ou plusieurs des
+étapes suivantes du
+raffinage: désacidification, décoloration,
+désodorisation)
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+
+139.70
+
+Autres graisses et huiles animales et
+00 91 leurs fractions, même raffinées, mais
+00 99 non chimiquement modifiées
+1507.
+Huile de soja et ses fractions, même
+10 90 raffinées, mais non chimiquement
+90 18 modifiées
+90 19
+90 98
+90 99
+1507.
+Huile de soja et ses fractions, même
+90 98 raffinées, mais non chimiquement
+modifiées
+
+1507.
+
+Fractions de l’huile de soja, même
+90 18 raffinées, non chimiquement modifiées,
+90 19 ayant un point de fusion situé au-dessus
+de celui de l’huile de soja
+
+142.70
+
+19
+
+631.012
+
+No du tarif
+
+Régime général
+
+Désignation de la marchandise
+
+Fractions de l’huile de soja, non chimi90 18 quement modifiées, ayant un point de
+90 19 fusion situé au-dessus de celui de l’huile
+de soja, raffinées
+Remarque:
+L’allégement douanier n’est octroyé que
+si les fractions subissent un procédé de
+fabrication du fait de leur mélange avec
+d’autres matières de base et substances.
+Une simple refonte dans des récipients
+plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
+1507/
+Graisses et huiles végétales
+1515
+
+1507.
+
+1508.
+
+Huile d’arachide et ses fractions, même
+10 90 raffinées, mais non chimiquement
+90 18 modifiées
+90 19
+90 98
+90 99
+1508.
+Huile d’arachide et ses fractions, même
+90 98 raffinées, mais non chimiquement
+modifiées
+
+1508.
+
+Fractions de l’huile d’arachide, même
+90 18 raffinées, non chimiquement modifiées,
+90 19 ayant un point de fusion situé au-dessus
+de celui de l’huile d’arachide
+
+1508.
+
+Fractions de l’huile d’arachide, non
+90 18 chimiquement modifiées, ayant un point
+90 19 de fusion situé au-dessus de celui de
+l’huile d’arachide, raffinées
+Remarque:
+L’allégement douanier n’est octroyé que
+si les fractions subissent un procédé de
+fabrication du fait de leur mélange avec
+d’autres matières de base et substances.
+Une simple refonte dans des récipients
+plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
+
+20
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour la fabrication de
+graisses et d’huiles
+alimentaires
+
+148.—
+
+pour la fabrication de
+produits du numéro de
+tarif 2103.9000
+pour usages techniques
+
+1.—
+
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+pour la fabrication de
+graisses et d’huiles
+alimentaire
+
+139.70
+
+1.—
+
+142.70
+
+148.—
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+1509.
+
+Désignation de la marchandise
+
+Huile d’olive et ses fractions, même
+10 91 raffinées, mais non chimiquement
+10 99 modifiées
+90 91
+90 99
+1510.
+Autres huiles et leurs fractions, obtenues
+00 91 exclusivement à partir d’olives, même
+00 99 raffinées, mais non chimiquement
+modifiées et mélanges de ces huiles ou
+fractions avec des huiles ou fractions du
+no 1509
+1511.
+Huile de palme et ses fractions,
+10 90 semi-raffinées, mais non chimiquement
+90 18 modifiées
+90 19
+90 98
+90 99
+1511.
+Fractions de l’huile de palme, même
+90 18 raffinées, non chimiquement
+90 19 modifiées, ayant un point de fusion situé
+au-dessus de celui de l’huile de palme
+
+1511.
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+pour la fabrication de
+graisses et d’huiles
+alimentaire
+
+142.70
+
+Fractions de l’huile de palme, non
+90 18 chimiquement modifiées, ayant un point
+90 19 de fusion situé au-dessus de celui de
+l’huile de palme, raffinées
+Remarque:
+L’allégement douanier n’est octroyé que
+si les fractions subissent un procédé de
+fabrication du fait de leur mélange avec
+d’autres matières de base et substances.
+Une simple refonte dans des récipients
+plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
+1511.
+Huile de palme et ses fractions,
+pour raffinage subsé90 98 même raffinées, mais non chimiquement quent et puis fabrication
+modifiées
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+
+148.—
+
+139.70
+
+21
+
+631.012
+
+No du tarif
+
+1512.
+
+Régime général
+
+Désignation de la marchandise
+
+Huiles de tournesol, de carthame ou de
+11 90 coton et leurs fractions, même raffinées,
+19 18 mais non chimiquement modifiées
+19 19
+19 98
+19 99
+21 90
+29 91
+29 99
+1512.
+Huiles de tournesol, de carthame ou de
+19 98 coton et leurs fractions, même raffinées,
+29 91 mais non chimiquement modifiées
+
+1512.
+
+1512.
+
+1513.
+
+22
+
+19 18
+19 19
+
+19 18
+19 19
+
+11 90
+19 18
+19 19
+19 98
+19 99
+21 90
+29 18
+29 19
+29 98
+29 99
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour usages techniques
+
+1.—
+
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+Fractions des huiles de tournesol ou de
+pour raffinage subsécarthame, même raffinées, non chimiquent et puis fabrication
+quement modifiées, ayant un point de
+de graisses et huiles
+fusion situé au-dessus de celui des huiles alimentaires
+de tournesol ou de carthame
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+Fractions des huiles de tournesol ou de
+pour la fabrication de
+carthame, non chimiquement modifiées, graisses et d’huiles
+ayant un point de fusion situé au-dessus alimentaire
+de celui des huiles de tournesol ou de
+carthame, raffinées
+Remarque:
+L’allégement douanier n’est octroyé que
+si les fractions subissent un procédé de
+fabrication du fait de leur mélange avec
+d’autres matières de base et substances.
+Une simple refonte dans des récipients
+plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
+Huiles de coco (huile de coprah), de
+pour usages techniques
+palmiste ou de babassu et leurs fractions, même raffinées, mais non chimiquement modifiées
+
+139.70
+
+142.70
+
+148.—
+
+1.—
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+1513.
+
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+Huile de palmiste, brute
+pour la fabrication de
+pâtes à tartiner des
+numéros de tarif
+2106.9050 ou 2106.9074
+Fractions des huiles de palmiste ou de
+pour raffinage subsébabassu, même raffinées, non chimiquent puis fabrication de
+quement modifiées, ayant un point de
+graisses et huiles
+fusion situé au-dessus de celui des huiles alimentaires
+de palmiste ou de babassu
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+Fractions des huiles de palmiste ou de
+pour la fabrication de
+babassu, non chimiquement modifiées,
+graisses et d’huiles
+ayant un point de fusion situé au-dessus alimentaires
+de celui des huiles de palmiste ou de
+babassu, raffinées
+Remarque:
+L’allégement douanier n’est octroyé
+que si les fractions subissent un procédé
+de fabrication du fait de leur mélange
+avec d’autres matières de base et substances. Une simple refonte dans des
+récipients plus petits ou dans des formes
+déterminées pour la vente au détail ne
+suffit pas
+Huiles de colza, de navette ou de
+pour usages techniques
+moutarde et leurs fractions, même
+raffinées, mais non chimiquement
+modifiées
+
+1513.
+
+1513.
+
+1513.
+
+1514.
+
+1514.
+
+Emploi
+
+Huiles de coco (huile de coprah), de
+19 98 palmiste ou de babassu et leurs frac29 98 tions, même raffinées, mais non chimiquement modifiées
+
+21 90
+
+29 18
+29 19
+
+29 18
+29 19
+
+11 90
+19 91
+19 99
+91 90
+99 91
+99 99
+
+Huiles de colza, de navette ou de
+19 91 moutarde et leurs fractions, même
+99 91 raffinées, mais non chimiquement
+modifiées
+
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+157.70
+
+6.––
+
+157.70
+
+163.––
+
+1.—
+
+139.70
+
+23
+
+631.012
+
+No du tarif
+
+Régime général
+
+Désignation de la marchandise
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+1515.
+
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+pour usages techniques
+
+139.70
+
+1516.
+
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+pour usages techniques
+
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+
+142.70
+
+Autres graisses et huiles végétales
+11 90 (y compris l’huile de jojoba) et leurs
+19 91 fractions, même raffinées, mais non
+19 99 chimiquement modifiées
+21 90
+29 91
+29 99
+30 91
+30 99
+50 19
+50 91
+50 99
+90 13
+90 18
+90 19
+90 28
+90 29
+90 38
+90 39
+90 98
+90 99
+1515.
+Autres graisses et huiles végétales
+19 91 (y compris l’huile de jojoba) et leurs
+29 91 fractions, même raffinées, mais non
+30 91 chimiquement modifiées
+50 91
+90 18
+90 28
+90 38
+90 98
+
+1516.
+
+24
+
+10 91
+10 99
+20 92
+20 93
+20 97
+20 98
+10 91
+10 99
+20 93
+20 98
+
+Graisses et huiles animales ou végétales
+et leurs fractions, partiellement ou
+totalement hydrogénées, interestérifiées,
+réestérifiées ou élaïdinisées, même
+raffinées, mais non autrement préparées
+Graisses et huiles animales ou végétales
+et leurs fractions, autres que les huiles
+de coco et de palmiste, partiellement ou
+totalement hydrogénées, interestérifiées,
+réestérifiées ou élaïdinisées, même
+raffinées, mais non autrement préparées
+
+1.—
+
+1.––
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+1516.
+
+Désignation de la marchandise
+
+Graisses et huiles animales ou végétales
+et leurs fractions, autres que les huiles
+de coco et de palmiste, partiellement ou
+totalement hydrogénées, interestérifiées,
+réestérifiées ou élaïdinisées, mais non
+autrement préparées, raffinées
+Remarque:
+L’allégement douanier n’est octroyé que
+si les fractions subissent un procédé de
+fabrication du fait de leur mélange avec
+d’autres matières de base et substances.
+Une simple refonte dans des récipients
+plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas
+1517.
+Mélanges ou préparations alimentaires
+90 62/ de graisses ou d’huile animales ou
+90 99 végétales ou de fractions de différentes
+graisses ou huiles, à l’état liquide
+1518.
+Mélanges d’huiles végétales non
+00 19 alimentaires
+1518.
+Mélanges non alimentaires de graisses
+00 97 animales
+1602.
+Viande de bœuf, cuite et congelée, en
+50 99 cubes d’une longueur d’arête d’environ
+2 cm
+1701.
+Sucre cristallisé, à l’état solide, non
+11 00 travaillé, sans addition d’aromatisants ou
+12 00 de colorants
+99 99
+1701.
+Sucre brut, à l’état solide, non travaillé,
+11 00 sans addition d’aromatisants ou de
+12 00 colorants
+1702.
+Glucose, à l’état solide, chimiquement
+30 29 pur ou non
+30 38
+1702.
+Sirop de glucose
+30 48
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour la fabrication de
+graisses et d’huiles
+alimentaires
+
+148.––
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.––
+
+pour la fabrication de
+soupe goulache
+
+––.10
+
+pour la fabrication de
+mannite, sorbite, de
+leurs esters et d’acide
+gluconique
+pour le raffinage
+
+20.43
+
+pour usages techniques
+
+4.53
+
+utilisé comme substance
+nutritive pour les bactéries lors de la fabrication
+de produits pharmaceutiques
+1904.
+Grains de céréales, concassés et préparés pour la fabrication de
+corn flakes et produits
+90 90 Remarque:
+similaires
+Marchandises de la Communauté
+européenne, de l’Association européenne de libre-échange et des pays
+bénéficiaires de préférences selon
+l’ordonnance du 27 juin 1995 sur les
+
+––.64
+
+10 91
+10 99
+20 93
+20 98
+
+29.04
+
+6.—
+
+25
+
+631.012
+
+No du tarif
+
+2001.
+2001.
+2001.
+2002.
+
+2002.
+
+10 10
+90 91
+90 98
+90 10
+
+Régime général
+
+Désignation de la marchandise
+
+droits de douane applicables aux marchandises dans le trafic avec les Etats
+ayant conclu des accords de libreéchange10: Fr. 4.80.
+Cornichons, en récipients
+excédant 50 kg
+Oignons perlés, en récipients
+excédant 50 kg
+Peperoncini (capsicum annuum L.),
+en récipients de plus de 50 kg
+Pulpes, purées et concentrés de tomates,
+en récipients de plus de 5 kg, d’une
+teneur en extrait sec de 25 % en poids
+ou plus, composés de tomates et d’eau,
+même additionnés de sel ou
+d’assaisonnement
+
+Pulpes de tomates, d’une teneur en
+90 10 extrait sec de 7 à 10 % en poids
+
+2005.
+
+Légumes à cosse, écossés, précuits ou
+40 10 étuvés, séchés, en récipients de plus
+51 10 de 5 kg
+99 11
+2005.
+Peperoncini (capsicum annuum L.),
+9911 en récipients de plus de 50 kg
+2008.
+Pulpes
+19 10
+20 00
+30 10
+30 90
+70 10
+70 90
+80 00
+99 11
+99 96
+2008.
+Pulpes
+40 10
+50 10
+50 90
+99 19
+99 97
+2008.
+Aloe vera
+99 99
+
+10
+
+26
+
+RS 632.319
+
+Emploi
+
+pour la mise en œuvre
+industrielle
+pour la mise en œuvre
+industrielle
+pour la mise en œuvre
+industrielle
+pour la mise en œuvre et
+conditionnement dans
+des récipients hermétiquement fermés
+n’excédant pas 5 kg
+ainsi que fabrication
+industrielle de poudre de
+tomates
+pour la fabrication de
+sauces prêtes à la
+consommation
+pour la fabrication de
+soupes et de sauces
+prêtes à la cuisson ou à
+la consommation
+pour la mise en œuvre
+industrielle
+pour la mise en œuvre
+industrielle
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+3.—
+3.—
+3.—
+exempt
+
+exempt
+4.50
+
+3.—
+––.10
+
+pour la fabrication de
+produits du numéro de
+tarif 2007
+
+––.10
+
+pour la fabrication de
+substances de base
+pour la mise en œuvre
+ultérieure
+
+10.––
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+2008.
+
+Patates douces, tranchées, blanchies
+99 99 dans de l’eau cuite, immergées
+dans une solution sucrée et congelées
+2009.
+Jus de raisin, non concentré, non fer61 11 menté, sans addition d’alcool, en récipients d’une contenance excédant 3 l
+
+2009.
+
+Jus de fruits tropicaux, non additionnés
+80 81 de sucre ou d’autres édulcorants
+2009.
+Jus autres que de fruits tropicaux,
+80 89 non additionnés de sucre ou d’autres
+édulcorants
+2102.
+Suspensions de levures «Metiozim»
+10 99
+2102.
+
+2103.
+2103.
+2106.
+2106.
+2106.
+
+2106.
+
+2204.
+
+2207.
+
+Levures fermentées en cave, d’une
+10 99 teneur en substances sèches
+n’excédant pas 20 %
+
+10 00
+90 00
+10 11
+10 19
+90 30
+
+90 74
+90 75
+90 76
+29 41
+29 42
+
+Sauce de soja
+
+Emploi
+
+pour la fabrication
+de chips
+
+––.10
+
+pour la préparation de
+jus de raisins sans
+alcool ou mélanges de
+jus de raisins avec
+d’autres jus de fruits
+sans alcool
+pour la mise en oeuvre
+industrielle
+pour la fabrication de
+produits du numéro de
+tarif 2007
+pour l’extraction de la
+substance pharmaceutique de base «S-adenosilL-metionina (SAMe)»
+pour la mise en œuvre
+pour obtention
+d’extraits, de poudre
+et de flocons pour
+l’industrie alimentaire
+pour la mise en œuvre
+
+15.—
+
+Sauces
+
+pour la fabrication de
+produits du numéro de
+tarif 2103.9000
+Concentrat de protéines de soja
+pour l’alimentation
+des animaux
+Concentrat de protéines de soja
+pour l’alimentation
+des animaux
+Hydrolysats de protéines et autolysats de pour la mise en œuvre
+levure
+(préparation de
+condiments pour
+potages, etc.)
+Préparations alimentaires
+pour la fabrication de
+gommes à mâcher
+Vins industriels, blancs et rouges
+
+Alcool éthylique non dénaturé d’un titre
+10 00 alcoométrique volumique de 80 % vol
+ou plus
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour la mise en œuvre,
+autre que pour la
+fabrication de boissons
+contenant de l’alcool
+acheminement direct
+à alcosuisse, centre de
+profits de la Régie fédérale des alcools, pour
+réserves obligatoires
+
+––.10
+––.10
+1.—
+
+1.—
+
+10.—
+10.—
+––.10
+––.10
+20.—
+
+––.10
+
+4.—
+
+18.—
+
+27
+
+631.012
+
+No du tarif
+
+Régime général
+
+Désignation de la marchandise
+
+2207.
+
+Alcool éthylique, non dénaturé, d’un
+10 00 titre alcoométrique volumique de
+80 % vol ou plus
+
+2208.
+
+Alcool éthylique non dénaturé d’un titre
+90 10 alcoométrique volumique de moins de
+80 % vol
+
+2302.
+2302.
+
+30 10
+30 10
+
+Sons de froment
+Sons de malt de froment, aromatisés
+
+2309.
+
+Préparations d’aliments pour animaux
+90 81 sans valeur nutritive
+90 82 Remarque:
+90 89
+Indiquer dans la déclaration
+d’importation le nom du produit selon
+l’autorisation de la Station de recherche
+Agroscope Liebefeld-Posieux ALP.
+2903.
+Chloroforme (trichlorométhane),
+13 00 technique
+3823.
+
+3824.
+3906.
+
+11 90
+
+90 98
+
+Acide stéarique
+
+Préparations à base de kaolin (Slurry)
+
+Copolymère par greffage d’acrylonitrile90 90 méthacrylate sur un élastomère de
+butadiène-acrylonitrile
+3920.
+Masse fibreuse formée de fibrilles
+10 00 en polyéthylène, sous forme de plaques
+rectangulaires, imbibées d’eau
+3920.
+Autres plaques, feuilles et pellicules
+10 00/ en matières plastiques non alvéolaires,
+73 00 autres qu’en fibre vulcanisée, non
+79 90/ renforcées ni stratifiées ni pareillement
+99 00 associées à d’autres matières, sans
+support
+
+28
+
+Emploi
+
+pour la dénaturation par
+alcosuisse, centre de
+profits de la Régie
+fédérale des alcools
+acheminement direct
+à alcosuisse, centre de
+profits de la Régie fédérale des alcools, pour
+réserves obligatoires
+pour usages diététiques
+pour l’alimentation
+humaine
+pour l’utilisation comme
+adjuvant de panification
+auxiliaire technique pour
+les aliments pour animaux des espèces
+bovine, ovine, caprine,
+porcine et équine ainsi
+que pour les lapins et les
+volailles de basse-cour
+pour l’utilisation comme
+solvant, pour raffinage
+ou synthèse
+pour la fabrication de
+produits auxiliaires pour
+l’industrie textile, ainsi
+que pour l’enduction de
+papiers dits «autocopiants»
+pour la mise en œuvre
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+—.70
+
+15.—
+
+70.—
+70.—
+exempt
+
+1.50
+1.—
+
+—.03
+
+pour la fabrication
+de feuilles d’emballage
+
+––.10
+
+pour la fabrication de
+fibrociment
+
+3.80
+
+pour la fabrication de
+films photographiques,
+ou, simplement, application d’une couche
+servant de base à
+l’émulsion sensible;
+pour la fabrication de
+films antistatiques ou
+couchés pour
+l’impression ou
+l’écriture
+
+10.—
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+4104.
+4105.
+4106.
+
+Désignation de la marchandise
+
+Cuirs prétannés humides, présentant
+11 00 une teneur en poids d’eau de plus
+19 00 de 50 %
+
+Pâtes mi-chimiques de bois, obtenues
+par traitement chimique, thermique et
+mécanique (CTMP = Chemical
+Thermo-Mecanical Pulp)
+4802.
+Papiers et cartons Kraft, apprêtés ou
+55 19 frictionnés, présentés en rouleaux dont
+58 10 la largeur excède 36 cm, dont 80 % au
+moins en poids de la composition
+fibreuse totale sont constitués par des
+fibres de bois obtenues par le procédé
+chimique au sulfate ou à la soude, d’un
+poids au m2 égal ou supérieur à 115 g et
+d’une résistance minimale à l’éclatement
+Mullen égale aux valeurs indiquées dans
+le tableau de la note de sous-positions 1
+du chap. 48
+4804.
+Papiers et cartons Kraft
+11 00
+
+4804.
+
+pour le tannage
+
+—.30
+
+pour la fabrication de
+papiers et cartons,
+couches et similaires
+
+—.35
+
+pour la fabrication de
+papiers et cartons,
+couches et similaires
+pour la fabrication de
+papiers et cartons,
+couches et similaires
+
+—.10
+
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
+
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
+
+21 00
+31 00
+40 00
+91 00
+
+Pâtes chimiques de bois, au sulfate,
+11 00 autres que la pâte à dissoudre
+19 00
+29 00
+4703.
+Pâtes chimiques de bois, au sulfate,
+21 00 autres que la pâte à dissoudre
+
+4804.
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+10 00
+
+4703.
+
+4705.
+
+Emploi
+
+00 00
+
+19 00
+
+Papiers et cartons Kraft
+
+Papiers Kraft, dont 80 % au moins en
+21 00 poids de la composition fibreuse totale
+sont constitués par des fibres de bois
+obtenues par le procédé chimique au
+sulfate ou à la soude, d’un poids au m2
+de 115 g et d’une résistance minimale
+à l’éclatement Mullen de 393 kPa
+4804.
+Papiers Kraft, apprêtés ou frictionnés,
+31 90 présentés en rouleaux, dont 80 % au
+moins en poids de la composition
+fibreuse totale sont constitués par des
+fibres de bois obtenues par le procédé
+
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+—.10
+
+––.10
+––.10
+
+––.10
+
+29
+
+631.012
+
+No du tarif
+
+Régime général
+
+Désignation de la marchandise
+
+chimique au sulfate ou à la soude, d’un
+poids au m2 de 115 g et d’une résistance
+minimale à l’éclatement Mullen de
+393 kPa
+4810.
+Carton en cellulose, en rouleaux, d’un
+13 10 poids au m2 excédant 150 g
+4810.
+
+4810.
+5007.
+
+Papier, lisse, non imprimé, blanchi, sans
+13 10 fibres obtenues par un procédé
+14 10 mécanique, couché sur une face de
+19 00 kaolin, en rouleaux ou en feuilles,
+d’un poids au m2 excédant 150 g
+
+39 10
+
+Carton Kraft, couché sur une face
+
+Tissus de soie ou de déchets de soie,
+10 00 écrus, décreusés, blanchis ou teints
+20 10
+20 20
+90 10
+90 20
+5007.
+Tissus de Honan et autres tissus
+20 10 similaires de l’Asie orientale, entièrement en soie sauvage, écrus, décreusés
+ou blanchis
+5111.
+Tissus de laine cardée ou de poils fins
+11 00 cardés
+19 00
+90 00
+5112.
+Tissus de laine peignée ou de poils fins
+11 10 peignés
+11 90
+19 10
+19 90
+90 10
+90 90
+5208.
+Batiste, calicot, cambric, mousseline,
+11 00/ nansouk, percale et voile, tissées, de
+19 00 coton, écrus, d’un poids n’excédant pas
+60 g par m2
+5210.
+11 00
+19 00
+5212.
+11 00
+
+30
+
+Emploi
+
+pour la fabrication de
+découpages pour
+l’emballage de
+cigarettes (hinge lid/HL)
+recouvrement de
+plaques alvéolaires en
+polystyrène, destinées à
+être utilisées comme
+support d’affichage de
+messages ou comme
+matériel de construction
+de stands pour foires
+pour la fabrication
+d’emballages
+broderie industrielle
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+6.—
+
+6.—
+
+exempt
+150.—
+
+pour la teinture ou pour
+l’impression
+
+200.—
+
+tissus de fond pour la
+broderie chimique
+
+25.—
+
+tissus de fond pour la
+broderie chimique
+
+25.—
+
+broderie industrielle
+
+50.—
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+5208.
+
+5210.
+5212.
+5208.
+5209.
+5210.
+5211.
+5212.
+5402.
+
+Désignation de la marchandise
+
+Batiste, calicot, cambric, mousseline,
+broderie industrielle
+11 00/ nansouk, percale et voile, tissées, de
+19 00 coton, écrus, d’un poids supérieur à 60 g
+par m2, mais n’excédant pas 120 g
+par m2
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+10.—
+
+11 00
+19 00
+11 00
+Tissus de coton, écrus ou crémés sur
+12 00/ écru, pesant plus de 120 g par m2
+19 00
+
+broderie industrielle
+
+20.—
+
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour le guipage
+
+––.50
+
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour le retordage ou le
+tissage
+pour le retordage ou le
+tissage
+pour le guipage
+
+––.50
+
+11 00/
+19 00
+11 00
+19 00
+11 00/
+19 00
+11 00
+21 00
+
+Fils de multifilaments de polyamide,
+11 00 titrant de 220 à 5500 décitex
+19 00
+5402.
+Fils de filaments synthétiques (autres
+11 00 que les fils à coudre), en polyamide,
+19 00 écrus, blanchis ou matés en blanc, non
+44 00 texturés, simples, de 16,7 décitex ou
+45 00 moins, non conditionnés pour la vente
+51 00 au détail
+5402.
+Fils de multifilaments de polyester,
+20 00 titrant de 220 à 5500 décitex
+5402.
+
+Emploi
+
+Cordura, fils texturés de polyamide,
+31 00 titrant de 180 à 370 dtex
+5402.
+Cordura, fils texturés de polyamide,
+32 00 titrant de 560 dtex
+5402.
+Fils de filaments synthétiques
+49 00 (élastomères) en polyuréthane, écrus,
+59 00 blanchis ou matés en blanc, simples, non
+texturés, non conditionnés pour la vente
+au détail
+5404.
+Monofilaments (élastomères) en polypour le guipage
+11 00 uréthane, écrus, blanchis ou matés en
+blanc
+
+10.—
+
+55.—
+40.—
+10.—
+
+10.—
+
+31
+
+631.012
+
+No du tarif
+
+5404.
+
+5404.
+5407.
+
+Régime général
+
+Désignation de la marchandise
+
+Monofilaments synthétiques, d’une
+11 00/ longueur maximale de 1,5 m, même en
+19 00 bottes ou mélangés à d’autres fibres
+90 00
+
+Lames de polypropylène fibrillées
+
+Tissus de fils de filaments synthétiques,
+41 00 écrus, blanchis, matés en blanc ou teints
+42 00
+51 00
+52 00
+61 10
+61 20
+69 10
+69 20
+71 00
+72 00
+81 00
+82 00
+91 00
+92 00
+5407.
+Tissus de fils de filaments en alcool de
+71 00 polyvinyle, écrus ou teints, d’un poids
+72 00 n’excédant pas 50 g par m2 (fonds pour
+81 00 broderies chimiques)
+82 00
+91 00
+92 00
+5408.
+Tissus de fils de filaments artificiels, y
+21 00 compris les tissus obtenus à partir des
+31 00 produits du no 5405, écrus, blanchis ou
+matés en blanc
+5512.
+Tissus de fibres synthétiques
+11 00 discontinues, écrus, blanchis ou teints
+19 10
+21 00
+29 10
+91 00
+99 10
+Tissus de fibres synthétiques
+discontinues, écrus, blanchis ou teints,
+d’un poids par m2
+5513.
+– n’excédant pas 170 g
+11 00/
+29 00
+5514.
+– supérieur à 170 g
+11 00/
+29 00
+
+32
+
+Emploi
+
+pour la fabrication
+d’ouvrages de brosserie,
+pinceaux, balais et
+plumeaux
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+broderie industrielle
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+30.—
+
+––.50
+100.—
+
+tissus de fond pour la
+broderie chimique
+
+30.—
+
+broderie industrielle
+
+70.—
+
+broderie industrielle
+
+50.—
+
+broderie industrielle
+50.—
+50.—
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+5515.
+
+Autres tissus de fibres synthétiques
+11 10 discontinues, écrus, blanchis ou teints
+11 20
+12 10
+12 20
+13 10
+13 20
+19 10
+19 20
+21 10
+21 20
+22 10
+22 20
+29 10
+29 20
+91 10
+91 20
+99 10
+99 20
+5516.
+Tissus de fibres artificielles dis11 00 continues, écrus
+21 00
+31 00
+41 00
+91 00
+5906.
+Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pièces
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+broderie industrielle
+
+50.—
+
+broderie industrielle
+
+30.—
+
+pour la fabrication
+d’antidérapants pour
+tapis
+pour la fabrication de
+garnitures de cardes
+
+38.—
+
+pour utilisation dans les
+hôpitaux et cliniques
+
+40.––
+
+pour utilisation dans les
+hôpitaux et cliniques
+
+40.––
+
+pour l’effilochage ou la
+fabrication de chiffons
+
+—.03
+
+pour la fabrication de
+patins à glace ou à
+roulettes
+7019.
+Sacs-filtres en nontissé de polyester avec pour la fabrication de
+90 90 couches intermédiaires en fibres de verre filtres
+7204.
+Véhicules automobiles, usagés, en fer
+pour découpage au
+49 00 ou en acier
+shredder
+7225.
+Tôles magnétiques en acier au silicium, construction de parties
+11 11/ en feuilles ou en bandes, sans égard à la électriques de machines
+19 90 largeur
+et d’appareils
+
+48.—
+
+5911.
+
+Etoffes pour cardes, avec intercalation
+10 00 ou recouvrement de caoutchouc ou de
+matières similaires
+6210.
+Vêtements en nontissés de
+10 00 polypropylène ou de polyéthylène,
+à usage unique
+6307.
+Autres articles confectionnés
+90 99 en nontissés de polypropylène ou de
+polyéthylène, à usage unique
+6309.
+Articles de friperie en matières textiles,
+00 00 portant des traces appréciables d’usage
+et présentés en vrac ou en balles, sacs ou
+conditionnements similaires
+6403.
+Souliers
+19 00
+
+5. —
+
+27.—
+exempt
+—.20
+
+33
+
+631.012
+
+No du tarif
+
+7226.
+7601.
+7605.
+8408.
+
+34
+
+Régime général
+
+Désignation de la marchandise
+
+Emploi
+
+Aluminium sous forme brute
+
+pour matriçage,
+laminage ou étirage
+pour l’étirage et pour
+la mise en oeuvre
+industrielle
+pour le montage dans
+des chariots de transport
+à moteur pour l’agriculture de la position du
+tarif 8704
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+11 11/
+19 90
+20 00
+21 00
+
+Fils en aluminium
+
+Moteurs à piston, à allumage par
+20 10 compression (moteur diesel)
+
+10.—
+—.60
+21.––
+
+Ordonnance sur les allégements douaniers
+
+631.012
+Annexe 2
+(art. 8, al. 1 et 17, al. 3)
+
+Texte de la réserve d’emploi (art. 8, al. 1)
+La marchandise livrée a été importée à un taux de droits de douane réduit. Elle ne
+peut être utilisée que pour [11]. Toute modification de l’emploi doit être annoncée
+préalablement à la Direction générale des douanes, et la différence de droits de
+douane doit être acquittée a posteriori (art. 14 et 26 LD).
+
+Texte de la réserve d’emploi pour les fourrages destinés aux animaux
+de jardins zoologiques, de laboratoire et autres (art. 17, al. 3)
+Les droits d’entrée grevant la marchandise livrée ont été remboursés dans le cadre
+des art. 13 à 18 de l’ordonnance du 4 avril 2007 sur les allégements douaniers. La
+marchandise ne peut être utilisée que pour l’affouragement d’animaux autres que de
+rente. Toute modification de l’emploi doit être annoncée préalablement à la Direction générale des douanes, et les droits de douane doivent être acquittés a posteriori
+(art. 14 et 26 LD).
+Sont réputés animaux de rente les animaux des espèces chevaline, bovine, ovine,
+caprine et porcine, ainsi que les lapins et la volaille domestique.
+
+11
+
+Inscrire l’emploi en vue duquel la marchandise a été taxée.
+
+35
+
+631.012
+
+36
+
+Régime général
