@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20060101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,10 @@ sur l’établissement des preuves d’origine
 
 632.411.3
 
-du 28 mai 1997 (Etat le 4 avril 2006)
+du 28 mai 1997 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
-vu l’art. 7, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes1,
-vu les art. 4 et 5 de la loi fédérale du 25 juin 1982
-sur les mesures économiques extérieures2,
+vu les art. 4, 5 et 7, al. 5, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures1,2
 arrête:
 Art. 1
 
@@ -44,9 +42,10 @@ La législation douanière est applicable sauf dispositions contraires des accor
 
 RO 1997 1382
 1
-RS 631.0
-2
 RS 946.201
+2
+Nouvelle teneur selon le ch. 21 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 3
 RS 632.421.0
 4
@@ -54,7 +53,7 @@ RS 632.319
 5
 RS 946.39
 6
-Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
 (RO 2006 1079).
 
 1
@@ -104,9 +103,9 @@ Examen préalable
 1 L’exportateur peut soumettre, pour examen préalable, sa demande de délivrance
 
 d’un certificat de circulation des marchandises EUR.1 ou EUR-MED à la direction
-d’arrondissement des douanes compétente, à une inspection de douane désignée par
-la Direction générale des douanes, à la chambre de commerce compétente ou à la
-chambre de commerce et de l’industrie du Liechtenstein.12
+d’arrondissement des douanes compétente, à un bureau de douane désigné par la
+Direction générale des douanes, à la chambre de commerce compétente ou à la
+Chambre de commerce et de l’industrie du Liechtenstein.12
 
 7
 8
@@ -118,18 +117,18 @@ chambre de commerce et de l’industrie du Liechtenstein.12
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
 (RO 2006 1079).
-Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
 (RO 2006 1079).
-Introduite par le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+Introduite par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
 (RO 2006 1079).
 Pas publié dans le RO; Le protocole peut être consulté, en français ou en anglais, sur le
 site internet du secrétariat de l’AELE http://secretariat.efta.int ou sur le site internet de
 l’administration des douanes http://www.ezv.admin.ch
 RS 0.632.317.581
-Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
-(RO 2006 1079).
+Nouvelle teneur selon le ch. 21 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 
 Etablissement des preuves d'origine
 
@@ -260,8 +259,9 @@ du 22 mars 1974 sur le droit pénal administratif.
 
 4
 
-RS 631.152.1
-Nouvelle teneur selon le ch. I de l'O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
+[RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avril 2007
+sur les émoluments de l’Administration fédérale des douanes (RS 631.035).
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 1er janv. 2006
 (RO 2006 1079).
 RS 313.0
 
@@ -299,7 +299,7 @@ La présente ordonnance entre en vigueur le 1er juillet 1997.
 [RO 1973 703, 1974 1954, 1987 2665, 1992 823 art. 5 ch. 1 1315 art. 5 ch. 1, 1993 18
 art. 5 ch. 1 1319 art. 5 1482 art. 5 ch. 1 2272 art. 5 ch. 1 2773 art. 5 2970 art. 5,
 1994 670 art. 3]
-RS 631.152.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1984 960, 2003 1126. RO 2007 1691 art. 6]
 
 5
 
