@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordinanza del 7 dicembre 1998 concernente i supplementi e gli aiuti nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore lattiero1
 916.350.2
 
 (Ordinanza sul sostegno del prezzo del latte, OSL)
-del 7 dicembre 1998 (Stato 21 marzo 2006)
+del 7 dicembre 1998 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 40 capoverso 2,
@@ -361,8 +361,8 @@ Commercio
 
 4 Alla domanda devono essere allegate la decisione dell’Ufficio federale secondo il
 
-capoverso 3 e la dichiarazione d’esportazione delle autorità doganali svizzere.
-5 ...18
+capoverso 3 e la dichiarazione doganale d’esportazione dell’Amministrazione svizzera delle dogane.18
+5 ...19
 
 Art. 16
 
@@ -425,15 +425,15 @@ procedura, le condizioni e la retribuzione delle prestazioni richieste sono disc
 in un contratto.
 2 Il mandato di prestazioni è assegnato ai sensi della legge federale del 16 dicembre
 
-199419 sugli acquisti pubblici.
-
+199420 sugli acquisti pubblici.
 18
 19
 
 6
 
+Nuovo testo giusta il n. 57 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Abrogato dal n. I dell’O del 28 ago. 2002 (RU 2002 3050).
-RS 172.056.1
 
 Sostegno del prezzo del latte
 
@@ -493,12 +493,13 @@ vendute senza essere state trasformate;
 
 c.
 
-trasformate nell’azienda.20
+trasformate nell’azienda.21
 
 2bis Riguardo alla quantità di materie prime trasformate nell’azienda occorre indicare:
 
 20
 21
+22
 
 a.
 
@@ -510,8 +511,9 @@ il genere di prodotti fabbricati;
 
 c.
 
-la quantità di prodotti fabbricati.21
+la quantità di prodotti fabbricati.22
 
+RS 172.056.1
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5491).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
@@ -525,11 +527,11 @@ Commercio
 
 2ter I dati devono essere notificati conformemente alla struttura data dal servizio
 
-d’amministrazione.22
+d’amministrazione.23
 3 Il valorizzatore è tenuto a conservare per almeno tre anni le registrazioni, i rapporti
 
-e le ricevute inerenti agli aiuti e ai supplementi, necessari ai controlli.23
-Art. 21a24
+e le ricevute inerenti agli aiuti e ai supplementi, necessari ai controlli.24
+Art. 21a25
 
 Nota sull’utilizzazione
 
@@ -551,8 +553,8 @@ Esecuzione
 1 L’Ufficio federale esegue la presente ordinanza.
 2 L’Ufficio federale esegue controlli a campione e apre un’inchiesta se vi è sospetto
 
-di infrazione.25
-3 Emana le misure amministrative ai sensi degli articoli 169–171 LAgr.26
+di infrazione.26
+3 Emana le misure amministrative ai sensi degli articoli 169–171 LAgr.27
 
 Art. 23
 
@@ -561,11 +563,11 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° maggio 1999.
 2 Essa rimane in vigore fino al 30 aprile 2009.
 
-22
 23
 24
 25
 26
+27
 
 8
 
@@ -581,7 +583,7 @@ Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2545).
 
 Sostegno del prezzo del latte
 
-Allegato 127
+Allegato 128
 (art. 7 cpv. 4)
 
 Requisiti di qualità per il latte scremato in polvere
@@ -597,7 +599,7 @@ pH
 Solubilità
 Controllo filtro
 
-27
+28
 
 Requisito
 
@@ -627,7 +629,7 @@ Originario, Allegato.
 
 Commercio
 
-Allegato 228
+Allegato 229
 (art. 2 cpv. 2)
 
 Coefficienti di conversione per i supplementi a favore del latte
@@ -673,7 +675,7 @@ Coefficiente
 1.003
 1.000
 
-28
+29
 
 10
 
