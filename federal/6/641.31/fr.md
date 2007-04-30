@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab)"
 short: "LTab"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,16 @@ sur l’imposition du tabac
 
 641.31
 
-du 21 mars 1969 (Etat le 19 septembre 2006)
+(LTab)1
+du 21 mars 1969 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 31bis, 32 et 41bis, al. 1, let. c, al. 2 et 3, de la constitution1,2
-vu le message du Conseil fédéral du 28 août 19683,
+vu les art. 31bis, 32 et 41bis, al. 1, let. c, al. 2 et 3, de la constitution2,3
+vu le message du Conseil fédéral du 28 août 19684,
 arrête:
 
 Introduction
-Art. 14
+Art. 15
 I. Imposition
 du tabac
 
@@ -33,7 +34,7 @@ papier à cigarettes ainsi que sur les matières qui sont utilisées de la
 même manière que le tabac (produits de substitution).
 2 Les expressions «tabacs manufacturés, papier à cigarettes et produits
 
-de substitution» utilisés dans la présente loi sont définis dans l’ordonnance du 15 décembre 1969 réglant l’imposition du tabac5.
+de substitution» utilisés dans la présente loi sont définis dans l’ordonnance du 15 décembre 1969 réglant l’imposition du tabac6.
 Art. 2
 II. Autorités
 
@@ -46,18 +47,21 @@ des redevances, ainsi qu’à des fins de contrôle.
 
 RO 1969 665
 1
+Introduit par le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en vigueur
+depuis le 1er mai 2007 (RS 631.0).
+2
 [RS 1 3; RO 1958 371, 1973 429, 1980 380, 1996 2502]. Aux dispositions mentionnées
 correspondent actuellement les art. 95 al. 1, 131 al. 1 let. a, 134 et 164 al. 1
 de la Constitution du 18 avril 1999 (RS 101).
-2
+3
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er août 2003 (RO 2003 2460 2461; FF 2002 2553).
-3
-FF 1968 II 345
 4
+FF 1968 II 345
+5
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
-5
+6
 RS 641.311
 
 1
@@ -88,18 +92,18 @@ les tabacs manufacturés fabriqués industriellement en Suisse et
 prêts à la consommation, ainsi que les tabacs manufacturés
 importés;
 
-b.6 les papiers à cigarettes fabriqués industriellement en Suisse et
+b.7 les papiers à cigarettes fabriqués industriellement en Suisse et
 prêts à la consommation, ainsi que les papiers à cigarettes
 importés en feuilles ou en tubes sans égard à leur présentation
 pour la vente;
-c.7 les produits de substitution.
+c.8 les produits de substitution.
 2 Ne sont pas soumis à l’impôt:
 
 a.
 
-...8
+...9
 
-b.9
+b.10
 
 le papier à cigarettes qui n’est pas utilisé pour la fabrication de
 produits contenant du tabac ou des produits de substitution.
@@ -108,15 +112,16 @@ produits contenant du tabac ou des produits de substitution.
 
 papiers à cigarettes qui, jusqu’à la consommation, ne subissent aucun
 processus ultérieur de fabrication industrielle.
-4 Est réputé «Suisse» le territoire douanier suisse. Celui-ci comprend le
+4 Est réputé «Suisse» le territoire douanier au sens de l’art. 3, al. 1, de
 
-territoire suisse et les enclaves douanières étrangères, à l’exclusion des
-districts francs et des enclaves douanières suisses.
+la loi du 18 mars 2005 sur les douanes (LD)11.12
 
-6
 7
 8
 9
+10
+11
+12
 
 2
 
@@ -127,6 +132,9 @@ Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 
 Abrogée par le ch. I de la LF du 24 mars 1995 (RO 1996 585; FF 1995 I 85).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
+RS 631.0
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
 
 Imposition du tabac – LF
 
@@ -137,26 +145,15 @@ II. Exonération
 d’impôt
 
 Sont exonérés de l’impôt:
-a.
-
-les tabacs manufacturés et papiers à cigarettes, importés en
-petites quantités, d’une valeur minime ou dont le montant
-d’impôt est insignifiant, sous réserve des précisions à insérer
-dans l’ordonnance du 15 décembre 1969 réglant l’imposition
-du tabac10;
-
-b.
-
-les tabacs manufacturés et papiers à cigarettes importés, admis
-en franchise selon l’art. 14, ch. 5 et 6 de la loi fédérale du
-1er octobre 1925 sur les douanes11;
-
+a.13 les marchandises admises en franchise de droits de douane en
+vertu de l’art. 8 LD14;
+b.15 ...
 c.
 
 les tabacs manufacturés et papiers à cigarettes non destinés à la
 consommation;
 
-d.12 les tabacs manufacturés et préparations destinées à atténuer
+d.16 les tabacs manufacturés et préparations destinées à atténuer
 l’asthme, si elles sont enregistrées comme médicaments.
 Art. 6
 III. Assujettis
@@ -167,10 +164,7 @@ a.
 pour les tabacs et les papiers à cigarettes fabriqués en Suisse:
 les fabricants du produit prêt à la consommation;
 
-b.
-
-pour les tabacs manufacturés et les papiers à cigarettes importés: les personnes assujetties au paiement des droits de douane.
-
+b.17 pour les tabacs manufacturés et les papiers à cigarettes importés: le débiteur de la dette douanière.
 Art. 7
 IV. Succession
 fiscale
@@ -180,9 +174,11 @@ fiscale
 découlant pour un autre de la présente loi.
 2 Sont réputés successeurs fiscaux:
 
-10
-11
-12
+13
+14
+15
+16
+17
 
 a.
 
@@ -200,10 +196,15 @@ c.
 la personne morale qui reprend, avec l’actif et le passif, le
 patrimoine ou l’entreprise d’une autre personne morale.
 
-RS 641.311
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
 RS 631.0
+Abrogée par le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
+1er mai 2007 (RS 631.0).
 Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
 (RO 1996 585 588; FF 1995 I 85).
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
 
 3
 
@@ -256,29 +257,32 @@ pour les tabacs manufacturés et papiers à cigarettes fabriqués
 en Suisse, dès qu’ils sont emballés définitivement en vue de la
 remise au consommateur;
 
-b.
-
-pour les tabacs manufacturés et papiers à cigarettes importés,
-conformément aux prescriptions régissant le début de l’assujettissement aux droits de douane.
-
+b.18 pour les tabacs manufacturés et papiers à cigarettes importés,
+conformément aux prescriptions applicables à la naissance de
+la dette douanière
 2 Lorsque des tabacs manufacturés et papiers à cigarettes fabriqués en
 
 Suisse, non emballés définitivement en vue de la remise au consommateur, sont livrés à des personnes ou des maisons non inscrites au
 registre prévu à l’art. 13 ou sortent de l’entreprise du fabricant pour
-toute autre destination, l’impôt est dû de ce fait par le fabricant dès que
-la marchandise quitte l’entreprise; le taux applicable est celui qui grève
-le produit fabriqué, prêt à la consommation, le plus imposé.
+
+18
 
 4
+
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
 
 Imposition du tabac – LF
 
 641.31
 
+toute autre destination, l’impôt est dû de ce fait par le fabricant dès que
+la marchandise quitte l’entreprise; le taux applicable est celui qui grève
+le produit fabriqué, prêt à la consommation, le plus imposé.
 Art. 10
 II. Base de calcul 1 L’impôt est fixé:
 
-a.13 pour les cigares, par 1000 pièces, d’après le poids moyen de
+a.19 pour les cigares, par 1000 pièces, d’après le poids moyen de
 1000 pièces et le prix de détail d’une pièce; pour les cigarettes,
 par pièce et en pour-cent du prix de vente au détail d’une
 pièce;
@@ -294,16 +298,16 @@ pour le tabac en rouleaux, le tabac à mâcher et le tabac à priser,
 ainsi que les rognures de cigares: par kilogramme de poids
 effectif, d’après le poids effectif;
 
-d.14 pour le papier à cigarettes, par pièce.
+d.20 pour le papier à cigarettes, par pièce.
 2 Lorsque le prix de détail contribue à déterminer le taux d’impôt,
 
 celui-ci est fixé. pour les emballages d’assortiments et les emballages
 spéciaux, d’après le prix de l’emballage le plus usuel pour la vente au
 détail. Les termes «emballages d’assortiment» et «emballages spéciaux» sont définis par l’ordonnance du 15 décembre 1969 réglant
-l’imposition du tabac15.
+l’imposition du tabac21.
 3 Le prix imprimé par le fabricant ou l’importateur sur les emballages
 
-pour la vente au détail ne peut pas être majoré lors de la vente.16
+pour la vente au détail ne peut pas être majoré lors de la vente.22
 Art. 11
 III. Calcul de
 l’impôt (tarifs
@@ -311,27 +315,18 @@ d’impôts)
 
 1 L’impôt grevant les tabacs manufacturés, les produits de substitution
 
-et le papier à cigarettes se calcule d’après les tarifs annexés à la présente loi (annexes I à IV).17
+et le papier à cigarettes se calcule d’après les tarifs annexés à la présente loi (annexes I à IV).23
 2 Le Conseil fédéral peut:
-
-13
-14
-15
-16
-17
-18
 
 a.
 
+19
+20
+21
+22
+23
+
 abrogée
-
-b.18
-
-augmenter de 80 % au maximum les taux d’impôt applicables
-à l’entrée en vigueur de la modification du 21 mars 2003, en
-vue du cofinancement des contributions de la Confédération à
-l’assurance-vieillesse et survivants, à l’assurance-invalidité
-ainsi qu’aux prestations complémentaires à cette assurance;
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
@@ -342,8 +337,6 @@ Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1
 (RO 1996 585 588; FF 1995 I 85).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er août 2003 (RO 2003 2460 2461; FF 2002 2553).
 
 5
 
@@ -351,9 +344,14 @@ Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 
 Impôts
 
+b.24 augmenter de 80 % au maximum les taux d’impôt applicables
+à l’entrée en vigueur de la modification du 21 mars 2003, en
+vue du cofinancement des contributions de la Confédération à
+l’assurance-vieillesse et survivants, à l’assurance-invalidité
+ainsi qu’aux prestations complémentaires à cette assurance;
 c.
 
-augmenter l’impôt sur le papier à cigarettes jusqu’à 2,5 centimes par pièce.19
+augmenter l’impôt sur le papier à cigarettes jusqu’à 2,5 centimes par pièce.25
 
 3 En cas de majoration des taux, le Conseil fédéral peut prendre des
 
@@ -362,8 +360,8 @@ fiscale ne soit retardée. En particulier, jusqu’à l’entrée en vigueur de 
 majoration fiscale, il peut obliger les fabricants et les importateurs à
 limiter la production et l’importation aux ventes réalisées lors d’une
 période comparable de l’année précédente, en tenant compte de
-l’évolution de la demande.20
-Art. 1221
+l’évolution de la demande.26
+Art. 1227
 
 Chapitre troisième:
 Perception et remboursement de l’impôt
@@ -397,13 +395,27 @@ en Suisse, fabrique industriellement ou importe pour la revente des
 tabacs manufacturés ou du papier à cigarettes; celui qui importe des
 matières brutes ou qui exerce en Suisse le commerce de matières
 brutes suisses ou importées.
-3 L’inscription a lieu aux conditions suivantes:
 
-19
-20
-21
+24
+25
+26
+27
 
 6
+
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er août 2003 (RO 2003 2460 2461; FF 2002 2553).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
+Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1996 585; FF 1995 I 85).
+
+Imposition du tabac – LF
+
+641.31
+
+3 L’inscription a lieu aux conditions suivantes:
 
 a.
 
@@ -418,16 +430,6 @@ les importateurs et les marchands de matières brutes doivent
 avoir leur domicile en Suisse ou un établissement principal
 inscrit en Suisse et déposer un revers conformément à l’art. 14.
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
-Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1996 585; FF 1995 I 85).
-
-Imposition du tabac – LF
-
-641.31
-
 4 Tout changement ayant trait à la raison sociale, au domicile person-
 
 nel, au siège de l’entreprise ou à l’activité commerciale doit être
@@ -435,7 +437,7 @@ annoncé à la Direction générale des douanes. Les maisons qui abandonnent leu
 5 Le
 
 terme «matières brutes» est défini dans l’ordonnance du
-15 décembre 1969 réglant l’imposition du tabac22.
+15 décembre 1969 réglant l’imposition du tabac28.
 
 Art. 14
 2. Revers pour
@@ -469,24 +471,13 @@ c.
 les fabricants de tabacs manufacturés et de papier à cigarettes,
 les importateurs de tabacs manufacturés et de papier à cigarettes destinés à la revente, ainsi que les marchands et importateurs de matières brutes:
 à observer les prescriptions commerciales établies dans la présente loi et dans l’ordonnance du 15 décembre 1969 réglant
-l’imposition du tabac23.
+l’imposition du tabac29.
 
 2 Des numéros de contrôle sont attribués aux personnes assujetties aux
 
 obligations découlant du revers.
-Art. 15
-3. Mesures
-de contrôle
-
-22
-23
-
-1 Les fabricants de tabacs manufacturés et de papier à cigarettes, ainsi
-
-que les importateurs et marchands de matières brutes doivent tenir un
-contrôle complet, mentionnant aussi les stocks et les mutations dans
-les stocks, contrôle dont les éléments sont fixés par la Direction générale des douanes. Ils doivent conserver ce contrôle, les pièces justificatives, papiers d’affaires et documents durant dix ans; ils doivent, sur
-demande, les présenter à la Direction générale des douanes. Ils sont
+28
+29
 
 RS 641.311
 RS 641.311
@@ -497,6 +488,16 @@ RS 641.311
 
 Impôts
 
+Art. 15
+3. Mesures
+de contrôle
+
+1 Les fabricants de tabacs manufacturés et de papier à cigarettes, ainsi
+
+que les importateurs et marchands de matières brutes doivent tenir un
+contrôle complet, mentionnant aussi les stocks et les mutations dans
+les stocks, contrôle dont les éléments sont fixés par la Direction générale des douanes. Ils doivent conserver ce contrôle, les pièces justificatives, papiers d’affaires et documents durant dix ans; ils doivent, sur
+demande, les présenter à la Direction générale des douanes. Ils sont
 tenus de donner à cette dernière des renseignements sur tous les faits
 pouvant revêtir une importance pour l’exécution de la présente loi. La
 Direction générale des douanes est, en outre, habilitée à faire contrôler
@@ -536,13 +537,24 @@ en outre, pour le tabac coupé, le tabac en rouleaux, le tabac à
 mâcher, le tabac à priser et les rognures de cigares: le poids du
 contenu.
 
-Les indications selon let. a et b ci-dessus ne sont pas exigées sur les
-emballages pour la vente au détail de tabacs manufacturés destinés à
-l’exportation sous contrôle douanier.
+Les indications selon les let. a et b ne sont pas exigées sur les emballages pour la vente au détail de tabacs manufacturés destinés à
+l’exportation sous surveillance douanière.30
 2
 
 Seuls les emballages pour la vente au détail désignés ci-après sont
 autorisés pour les tabacs manufacturés suivants, prêts à la consommation:
+
+30
+
+8
+
+Nouvelle teneur de la phrase selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les
+douanes, en vigueur depuis le 1er mai 2007 (RS 631.0).
+
+Imposition du tabac – LF
+
+641.31
+
 a.
 
 cigares et cigarettes: 100 pièces au maximum, à l’exception
@@ -563,16 +575,10 @@ peut quitter la fabrique que sous forme de cahiers contenant des feuilles utilis
 importé ne peut être remis que sous cette forme aux détaillants et aux
 consommateurs. La forme et le contenu des cahiers et des emballages
 de tubes sont prescrits par la Direction générale des douanes.
-8
-
-Imposition du tabac – LF
-
-641.31
-
 4 Aux
 
 fins de l’application de la présente loi, l’ordonnance du
-15 décembre 1969 réglant l’imposition du tabac24 prévoit que les fabricants et les marchands de tabacs manufacturés et papier à cigarettes
+15 décembre 1969 réglant l’imposition du tabac31 prévoit que les fabricants et les marchands de tabacs manufacturés et papier à cigarettes
 peuvent être astreints à des obligations supplémentaires.
 Art. 17
 II. Détermination 1 Le taux d’impôt applicable aux sortes de cigares et cigarettes fabriet paiement
@@ -581,7 +587,7 @@ qués en Suisse est fixé à l’avance par la Direction générale des douade l
 nes sur la base de rapports que doit présenter le fabricant conformémanufacturés
 ment aux dispositions de l’ordonnance du 15 décembre 1969 réglant
 a. Taux pour
-l’imposition du tabac25
+l’imposition du tabac32
 les cigares et
 les cigarettes
 2 Sur demande, le taux d’impôt est également fixé conformément à
@@ -600,34 +606,22 @@ déterminé sur le vu de la déclaration fiscale que le fabricant doit présente
 
 réserve du résultat de l’examen officiel, la base pour la détermination
 de l’impôt dans chaque cas d’espèce.
-3 L’impôt grevant les tabacs manufacturés importés est déterminé par
+3 L’impôt grevant les tabacs manufacturés importés est fixé par les
 
-les bureaux de douane sur la base de la déclaration que l’assujetti doit
-leur présenter. La déclaration doit être signée par l’importateur, à l’exception des envois postaux pour lesquels l’impôt est déterminé sur le
-vu de la déclaration en douane établie par l’expéditeur, ainsi que des
-importations déclarées verbalement dans le trafic des voyageurs et le
-trafic de frontière.
-Art. 19
-c. Paiement
+bureaux de douane sur la base des déclarations en douane qui doivent
+leur être présentées. La forme de la déclaration en douane est régie par
+l’art. 28 LD33.34
 
-1 L’impôt est exigible sitôt qu’il a été déterminé. Les maisons qui ont
-
-fourni des sûretés conformément à l’art. 21 peuvent payer l’impôt dans
-les 60 jours à compter de la notification du montant dû.26 Exceptionnellement, le délai de paiement peut être prorogé. Dans ce cas, de
-même qu’en cas de retard, les montants d’impôt portent intérêt; le taux
-d’intérêt est fixé par le Département fédéral des finances27.
-
-24
-25
-26
-27
+31
+32
+33
+34
 
 RS 641.311
 RS 641.311
-Nouvelle teneur de la phrase selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+RS 631.0
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
 
 9
 
@@ -635,9 +629,20 @@ cette modification dans tout le présent texte.
 
 Impôts
 
-2 L’impôt grevant les importations dans le trafic postal. le trafic des
+Art. 19
+c. Paiement
 
-voyageurs et le trafic de frontière, pour lesquelles l’importateur ne présente pas de déclaration écrite (art. 18, al. 3), est payé d’après les dispositions régissant les droits de douane.
+1 L’impôt est exigible sitôt qu’il a été déterminé. Les maisons qui ont
+
+fourni des sûretés conformément à l’art. 21 peuvent payer l’impôt dans
+les 60 jours à compter de la notification du montant dû.35 Exceptionnellement, le délai de paiement peut être prorogé. Dans ce cas, de
+même qu’en cas de retard, les montants d’impôt portent intérêt; le taux
+d’intérêt est fixé par le Département fédéral des finances36.
+2 L’impôt grevant les importations dans le trafic postal et le trafic
+
+touristique, pour lesquelles l’importateur ne présente pas de déclaration écrite (art. 18, al. 3), ainsi que l’impôt pour lequel il n’existe pas
+de sûreté au sens de l’art. 21, est payé d’après les dispositions régissant
+les droits de douane.37
 Art. 20
 2. Papier
 à cigarettes
@@ -651,22 +656,45 @@ de douane contre paiement du montant d’impôt correspondant.
 2 Les banderoles sont apposées par l’assujetti conformément aux pres-
 
 criptions de l’ordonnance du 15 décembre 1969 réglant l’imposition
-du tabac28.
+du tabac38.
 Art. 21
 III. Sûretés
 et gage fiscal
 
+35
+36
+37
+38
+39
+40
+
+10
+
 1 Les fabricants et les importateurs de tabacs manufacturés et de papier
 
 à cigarettes, inscrits au registre prévu à l’art. 13, doivent fournir des
-sûretés dans les formes prévues aux art. 66 à 72 de la loi fédérale du
-1er octobre 1925 sur les douanes29. Les sûretés couvrent toutes les
-créances de l’administration des douanes à l’égard du fabricant et de
-l’importateur, résultant ou découlant de l’assujettissement à l’impôt
-sur le tabac, au droit de douane et à l’impôt sur le chiffre d’affaires.
-Les sûretés ne peuvent être libérées que lorsque l’assujetti a satisfait à
-toutes ses obligations. Le montant des sûretés est fixé par la Direction
-générale des douanes.
+sûretés dans les formes prévues à l’art. 76 LD39.40 Les sûretés couvrent
+toutes les créances de l’administration des douanes à l’égard du fabricant et de l’importateur, résultant ou découlant de l’assujettissement à
+l’impôt sur le tabac, au droit de douane et à l’impôt sur le chiffre
+d’affaires. Les sûretés ne peuvent être libérées que lorsque l’assujetti a
+satisfait à toutes ses obligations. Le montant des sûretés est fixé par la
+Direction générale des douanes.
+
+Nouvelle teneur de la phrase selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
+RS 641.311
+RS 631.0
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
+
+Imposition du tabac – LF
+
+641.31
+
 2 La Confédération a un droit de gage légal sur les tabacs manufacturés
 
 et le papier à cigarettes pour lesquels les redevances sont dues (droit de
@@ -687,19 +715,6 @@ prescrite en vertu de l’art. 23.
 
 d’entreprises révèlent qu’un impôt a été perçu indûment, le montant
 perçu en trop est remboursé d’office.
-
-28
-29
-
-10
-
-RS 641.311
-RS 631.0
-
-Imposition du tabac – LF
-
-641.31
-
 Art. 23
 V. Prescription
 
@@ -726,15 +741,24 @@ indemnité
 fabriqués en
 Suisse
 
+41
+
 1 L’impôt grevant les tabacs manufacturés et le papier à cigarettes
 
 fabriqués en Suisse est remboursé au fabriquant:
-a.
+a.41 pour les tabacs manufacturés et le papier à cigarettes exportés
+vers le territoire douanier étranger sous surveillance douanière
+et par l’intermédiaire des bureaux de douane désignés par
+l’administration des douanes;
 
-pour les tabacs manufacturés et le papier à cigarette exportés
-en territoire douanier étranger (à l’exception des districts
-francs) sous contrôle douanier et par les bureaux de douane
-désignés par la Direction générale des douanes;
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
+
+11
+
+641.31
+
+Impôts
 
 b.
 
@@ -757,17 +781,7 @@ majeure ou fortuitement, dans l’entreprise du fabricant.
 2 Le délai pour présenter les demandes de remboursement ainsi que la
 
 procédure sont fixés dans l’ordonnance du 15 décembre 1969 réglant
-l’imposition du tabac30.
-30
-
-RS 641.311
-
-11
-
-641.31
-
-Impôts
-
+l’imposition du tabac42.
 3 L’impôt remboursé est de nouveau dû lors de la réimportation de
 
 tabacs manufacturés et papiers à cigarettes exportés.
@@ -787,31 +801,38 @@ Le Conseil fédéral est autorisé à accorder des indemnités pour la sauce
 de tabac résultant de la fabrication de cigares en Suisse.
 
 Chapitre quatrième: Tabac indigène
-Art. 2731
+Art. 2743
 I. Fixation
 des prix de
 production
 
+42
+43
+
+12
+
 Le Conseil fédéral fixe, après avoir entendu les milieux intéressés, les
 prix de production en fonction des variétés et qualités, ainsi que les
 suppléments résultant des frais de réception du tabac et de sa fermentation.
-Art. 28
 
+RS 641.311
+Nouvelle teneur selon le ch. I 31 de la LF du 9 oct. 1992 sur la réduction d’aides
+financières et d’indemnités, en vigueur depuis le 1er janv. 1993 (RO 1993 325).
+
+Imposition du tabac – LF
+
+641.31
+
+Art. 28
 II. Prise en
 charge par les
 fabricants de
 tabacs
 manufacturés
 
-1 L’ordonnance du 15 décembre 1969 réglant l’imposition du tabac32
+1 L’ordonnance du 15 décembre 1969 réglant l’imposition du tabac44
 statue sur le transfert du tabac indigène aux fabricants de tabacs manufacturés.
 2 Le Conseil fédéral peut:
-
-31
-32
-33
-
-12
 
 a.
 
@@ -824,19 +845,9 @@ b.
 astreindre les fabricants et les importateurs de cigarettes à verser au fonds créé pour participer au financement du tabac indigène 0,13 centime au maximum par cigarette. Le fonds de
 financement, géré par la Société coopérative pour l’achat du
 tabac indigène, est placé sous la surveillance de la Direction
-générale des douanes.33
+générale des douanes.45
 
-Nouvelle teneur selon le ch. I 31 de la LF du 9 oct. 1992 sur la réduction d’aides
-financières et d’indemnités, en vigueur depuis le 1er janv. 1993 (RO 1993 325).
-RS 641.311
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
-
-Imposition du tabac – LF
-
-641.31
-
-c.34 obliger les producteurs et les importateurs de cigarettes à verser une taxe de même montant dans un fonds de prévention du
+c.46 obliger les producteurs et les importateurs de cigarettes à verser une taxe de même montant dans un fonds de prévention du
 tabagisme; celui-ci est administré par une organisation de prévention sous la surveillance de l’Office fédéral de la santé
 publique et en collaboration avec l’Office fédéral du sport.
 Art. 29
@@ -855,10 +866,27 @@ Restitution:
 conditions
 et procédure
 
+44
+45
+46
+
 1 Les contributions et indemnités accordées par la Confédération doi-
 
 vent être restituées lorsqu’elles ont été touchées indûment ou que les
 conditions et obligations imposées n’ont pas été remplies.
+
+RS 641.311
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
+Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er août 2003
+(RO 2003 2460 2461; FF 2002 2553).
+
+13
+
+641.31
+
+Impôts
+
 2 Le droit de la Confédération à la restitution se prescrit à l’expiration
 
 d’un délai de cinq ans à compter du moment où les organes compétents de la Confédération ont connaissance de ce droit, mais au plus
@@ -879,18 +907,6 @@ I. Réclamation
 
 quées, par voie de réclamation, dans les trente jours à compter de la
 notification.
-
-34
-
-Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er août 2003
-(RO 2003 2460 2461; FF 2002 2553).
-
-13
-
-641.31
-
-Impôts
-
 2 La réclamation doit être adressée par écrit à la Direction générales
 
 des douanes; elle doit contenir des conclusions précises et énoncer les
@@ -905,15 +921,28 @@ réclamation s’il y a des indices que la décision attaquée n’est pas confo
 5 La décision sur réclamation doit être motivée et indiquer les voies de
 
 droit.
-Art. 32
+Art. 3247
 II. Recours
 douanier
 
-Les mesures des bureaux de douane ainsi que les mesures et décisions
-des directions d’arrondissement peuvent être attaquées par voie de
-recours conformément aux art. 109 ss. de la loi fédérale du 1er octobre
-1925 sur les douanes35.
-Art. 3336
+47
+48
+
+14
+
+Les décisions rendues par les bureaux de douane et par les directions
+d’arrondissement des douanes peuvent être attaquées par la voie du
+recours administratif selon l’art. 116 LD48.
+
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
+RS 631.0
+
+Imposition du tabac – LF
+
+641.31
+
+Art. 3349
 
 Chapitre septième: Dispositions pénales
 Art. 34
@@ -924,36 +953,16 @@ officielles
 
 Les banderoles officielles (art. 20) servant au paiement de l’impôt sur
 le papier à cigarettes sont des timbres officiels au sens des art. 245,
-247, 249 et 340 du code pénal suisse37. Les délits de contrefaçon ou de
+247, 249 et 340 du code pénal suisse50. Les délits de contrefaçon ou de
 falsification sont poursuivis et punis conformément à ces dispositions
 légales.
-Art. 3538
+Art. 3551
 
 2. Soustraction
 d’impôt
 
-35
-36
-37
-38
-
-14
-
 Celui qui, intentionnellement ou par négligence, pour se procurer ou
 procurer à un tiers un avantage:
-
-RS 631.0. Actuellement «conformément à l’art. 109, dans la teneur du 6 oct. 1972 et du
-22 mars 1974».
-Abrogé par le ch. 53 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-RS 311.0. A l’art. 340 correspond actuellement l’art. 336.
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-
-Imposition du tabac – LF
-
-641.31
-
 a.
 
 soustrait à la Confédération des impôts grevant les tabacs
@@ -978,14 +987,33 @@ ou un autre avantage illicite en matière fiscale,
 sera puni, pour soustraction d’impôt, de l’amende jusqu’à concurrence
 de 30 000 francs ou, s’il en résulte un montant supérieur, jusqu’au
 quintuple de l’impôt soustrait ou de l’avantage illicite, à moins que
-l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif39 ne soit applicable.
+l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif52 ne soit applicable.
 Art. 36
 3. Mise en péril
 de l’impôt
 
+49
+50
+51
+52
+
 1 Celui qui, intentionnellement ou par négligence, met en péril l’exécu-
 
 tion régulière des prescriptions relatives à l’impôt sur les tabacs manufacturés ou sur le papier à cigarettes,
+
+Abrogé par le ch. 53 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+RS 311.0. A l’art. 340 correspond actuellement l’art. 336.
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+RS 313.0
+
+15
+
+641.31
+
+Impôts
+
 a.
 
 en ne satisfaisant pas à l’obligation de s’annoncer comme
@@ -999,11 +1027,7 @@ une demande de remboursement ou de réduction d’impôt, ou
 en présentant des pièces justificatives inexactes à l’appui de faits
 importants;
 
-c.40 en donnant des renseignements inexacts en qualité de contribuable ou de tiers astreint à donner des renseignements;
-
-39
-40
-
+c.53 en donnant des renseignements inexacts en qualité de contribuable ou de tiers astreint à donner des renseignements;
 d.
 
 en contrevenant à l’obligation de tenir régulièrement et de conserver des livres, registres et pièces justificatives;
@@ -1018,30 +1042,42 @@ en remettant des matières brutes pour la fabrication industrielle
 de tabacs manufacturés, à des personnes ou des maisons non
 inscrites au registre;
 
-RS 313.0
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-
-15
-
-641.31
-
-Impôts
-
 g.
 
 en cédant ou utilisant des matières brutes à des fins autres que
 la fabrication de tabacs manufacturés, sans autorisation de la
 Direction générale des douanes;
 
-h.41 vend des tabacs manufacturés au-dessus du prix indiqué sur
+h.54 vend des tabacs manufacturés au-dessus du prix indiqué sur
 l’emballage de vente au détail,
 sera, si l’une des dispositions pénales des art. 14 à 16 de la loi fédérale
-du 22 mars 1974 sur le droit pénal administratif42 ne lui est pas applicable, puni de l’amende jusqu’à concurrence de 20 000 francs.43
+du 22 mars 1974 sur le droit pénal administratif55 ne lui est pas applicable, puni de l’amende jusqu’à concurrence de 20 000 francs.56
 2 Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. e, la poursuite
 
-pénale selon l’art. 285 du code pénal suisse44 est réservée.
-Art. 3745
+pénale selon l’art. 285 du code pénal suisse57 est réservée.
+
+53
+54
+55
+56
+57
+
+16
+
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
+(RO 1996 585 588; FF 1995 I 85).
+RS 313.0
+Nouvelle teneur de la dernière phrase selon le ch. 9 de l’annexe au DPA, en vigueur depuis
+le 1er janv. 1975 (RS 313.0).
+RS 311.0
+
+Imposition du tabac – LF
+
+641.31
+
+Art. 3758
 4. Recel fiscal
 
 Celui qui acquiert, reçoit en don ou en gage, prend sous sa garde, dissimule, écoule ou aide à écouler des tabacs manufacturés et du papier à
@@ -1058,40 +1094,12 @@ celui qui enfreint les conditions ou obligations auxquelles sont subordonnés un
 sera puni de l’amende jusqu’à concurrence de 20 000 francs ou, s’il en
 résulte un montant supérieur, jusqu’au triple de l’avantage obtenu sans
 droit, à moins que l’art. 14 de la loi fédérale du 22 mars 1974 sur le
-droit pénal administratif46 ne soit applicable.47
+droit pénal administratif59 ne soit applicable.60
 
 2 Si l’auteur agit par négligence, il sera puni de l’amende jusqu’à
 
 10 000 francs; l’amende peut toutefois atteindre le double de l’avantage obtenu sans droit.
-3 ...48
-
-41
-42
-43
-44
-45
-46
-47
-48
-
-16
-
-Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
-(RO 1996 585 588; FF 1995 I 85).
-RS 313.0
-Nouvelle teneur de la dernière phrase selon le ch. 9 de l’annexe au DPA, en vigueur depuis
-le 1er janv. 1975 (RS 313.0).
-RS 311.0
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-RS 313.0
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-Abrogé par le ch. 9 de l’annexe au DPA (RS 313.0).
-
-Imposition du tabac – LF
-
-641.31
+3 ...61
 
 Art. 39
 6. Inobservation
@@ -1111,21 +1119,39 @@ article,
 sera puni de l’amende jusqu’à 5000 francs.
 2 Est aussi punissable celui qui aura agi par négligence.
 
-Art. 40 et 4149
+58
+59
+60
+61
+
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+RS 313.0
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+Abrogé par le ch. 9 de l’annexe au DPA (RS 313.0).
+
+17
+
+641.31
+
+Impôts
+
+Art. 40 et 4162
 Art. 42
 7. Concours
-d’infractions50
+d’infractions63
 
 Si un acte constitue à la fois une soustraction ou une mise en péril de
 l’impôt ou une fraude fiscale et un délit douanier, la peine applicable
 est celle qui est prévue pour le plus grave des délits commis. Le concours d’infractions constitue une circonstance aggravante.
+Art. 4364
 
 II. Droit
 applicable
 
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif52 est
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif65 est
 
-Art. 4351
 applicable.
 2 La Direction générale des douanes est l’autorité administrative com-
 
@@ -1134,25 +1160,6 @@ peut déléguer cette compétence, par échelons, aux directions d’arrondissem
 3 Sont au surplus applicables aux infractions à la législation sur le
 
 tabac les dispositions de procédure régissant les infractions douanières.
-
-49
-50
-51
-52
-
-Abrogés par le ch. 9 de l’annexe au DPA (RS 313.0).
-Nouvelle numérotation selon le ch. 9 de l’annexe au DPA, en vigueur depuis le
-1er janv. 1975 (RS 313.0).
-Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-RS 313.0
-
-17
-
-641.31
-
-Impôts
-
 Art. 44
 III. Mesures
 
@@ -1164,19 +1171,40 @@ registre.
 
 tution éludée, la Direction générale des douanes peut priver de contributions l’auteur et l’entreprise qu’il représente pour une durée de cinq
 ans au maximum.
-Art. 44bis 53
+Art. 44bis 66
 IV. Montant de
 l’amende
 
+62
+63
+64
+65
+66
+
+18
+
 Le montant de l’amende est dévolu à la caisse fédérale.
 
+Abrogés par le ch. 9 de l’annexe au DPA (RS 313.0).
+Nouvelle numérotation selon le ch. 9 de l’annexe au DPA, en vigueur depuis le
+1er janv. 1975 (RS 313.0).
+Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+RS 313.0
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
+(RO 1996 585 588; FF 1995 I 85).
+
+Imposition du tabac – LF
+
+641.31
+
 Chapitre huitième: Dispositions finales et transitoires
-Art. 4554
+Art. 4567
 I. Tarif des droits
 sur le tabac
 
 Le chapitre 24 du tarif des douanes annexé à la loi du 9 octobre 1986
-sur le tarif des douanes55 reçoit la teneur de l’annexe V de la présente
+sur le tarif des douanes68 reçoit la teneur de l’annexe V de la présente
 loi.
 Art. 46
 
@@ -1185,90 +1213,42 @@ des dispositions
 légales
 antérieures
 
-53
-54
-55
-56
-57
-
-18
-
 Sont abrogés au moment de l’entrée en vigueur de la présente loi:
 a.
 
 le chapitre IV de la deuxième partie et l’annexe «tarif des
 droits sur le tabac» de la loi fédérale du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants56;
+l’assurance-vieillesse et survivants69;
 
 b.
 
-le ch. IV, let. b, de la loi fédérale du 19 décembre 1963 modifiant celle sur l’assurance vieillesse et survivants57,
+le ch. IV, let. b, de la loi fédérale du 19 décembre 1963 modifiant celle sur l’assurance vieillesse et survivants70,
 
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
-(RO 1996 585 588; FF 1995 I 85).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 2324).
-RS 632.10
-RS 831.10
-RO 1964 277
+Art. 4771
+III. ...
 
-641.31
-
-Imposition du tabac – LF
-
-Art. 47
-III. Dispositions
-transitoires
-
-1 Les tabacs manufacturés fabriqués en Suisse et qui, à partir du jour
-
-de l’entrée en vigueur de la présente loi, sont emballés définitivement
-en vue de la remise au consommateur, sont soumis à l’imposition conformément à cette loi. Ils doivent être séparés des marchandises en
-stock pour lesquelles l’impôt a déjà été payé et portés sur un compte
-spécial de la comptabilité de fabrication.
-2 Les droits d’entrée grevant les matières brutes de la position58
-2401.1010/309059 et les taxes de fabrication déjà payés le jour de l’entrée en vigueur de cette loi sont remboursés aux fabricants ou importateurs auprès desquels se trouve, ce jour-là la marchandise ainsi grevée.
-Les droits de douane ne sont plus exigés pour la matière brute qui, le
-jour de l’entrée en vigueur, se trouve dans un entrepôt privé au sens de
-l’art. 42 de la loi fédérale du 1er octobre 1925 sur les douanes60. Les
-fabricants qui, le jour de l’entrée en vigueur, possèdent des stocks de
-tabac indigène non encore imposé bénéficient des bonifications d’impôt suivantes pour les quantités tirées de ces stocks et mises en œuvre
-mensuellement:
-Francs
-par 100 kg net
-
-tabac pour la fabrication de cigares
-tabac à pipe, en rouleaux, à mâcher et à priser
-cigarettes
-
-60.—
-360.—
-945.—
-
-Les fabricants de tabacs manufacturés et les importateurs de matières
-brutes doivent adresser à la Direction générale des douanes, selon les
-instructions de cette dernière, dans les dix jours à compter de l’entrée
-en vigueur de la présente loi, des inventaires des tabacs indigènes, des
-matières brutes acquittées à l’importation et imposées, ainsi que des
-tabacs manufacturés et imposés mais non emballés définitivement en
-vue de la remise au consommateur, qu’ils ont en stock le jour de l’entrée en vigueur.
 Art. 48
 IV. Entrée en
 vigueur
 et exécution
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur. Il édicte les dispositions d’exécution nécessaires.
-Date de l’entrée en vigueur: 1er janvier 197061
+Date de l’entrée en vigueur: 1er janvier 197072
 
-58
-59
-60
-61
+67
+68
+69
+70
+71
+72
 
-RS 632.10 annexe
-Nouveaux numéros selon le ch. I de l’O du 30 nov. 1987, en vigueur depuis le 1er janv.
-1988 (RO 1987 2324).
-RS 631.0
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 2324).
+RS 632.10
+RS 831.10
+RO 1964 277
+Abrogé par le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
+1er mai 2007 (RS 631.0).
 ACF du 7 août 1969 (RO 1969 685)
 
 19
@@ -1569,7 +1549,7 @@ Dans des cas dûment motivés, la Direction générale des douanes peut, lors de
 
 Impôts
 
-Annexe III62
+Annexe III73
 
 Tarif d’impôt pour le tabac coupé, le tabac en rouleaux,
 à mâcher et à priser, ainsi que les rognures de cigares
@@ -1640,7 +1620,7 @@ la catégorie de prix 4.
 Le Conseil fédéral est habilité, en cas de pénurie de tabac indigène, à réduire dans
 une mesure appropriée les quantités minimums ci-dessus.
 
-62
+73
 
 22
 
@@ -1652,7 +1632,7 @@ et le papier à cigarettes (RS 641.310).
 
 Imposition du tabac – LF
 
-Annexe IV63
+Annexe IV74
 
 Tarif d’impôt pour les cigarettes et le papier à cigarettes
 L’impôt est de:
@@ -1668,7 +1648,7 @@ pour le papier à cigarettes
 
 Remarques
 
-63
+74
 
 1.
 
@@ -1695,9 +1675,9 @@ Annexe V
 
 Tarif des droits sur le tabac
 24. Tabac
-...64
+...75
 
-64
+75
 
 24
 
