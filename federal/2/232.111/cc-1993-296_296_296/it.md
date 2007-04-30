@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordinanza del 23 dicembre 1992 sulla protezione dei marchi e delle indicazioni di provenienza (OPM)"
 short: "OPM"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei marchi
 232.111
 
 (OPM)
-del 23 dicembre 1992 (Stato 21 novembre 2006)
+del 23 dicembre 1992 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 38 capoversi 2 e 3, 39 capoverso 5, 51 e 73 della legge federale
@@ -1179,13 +1179,14 @@ Protezione dei marchi – O
 232.111
 
 Capitolo 8: Intervento dell’Amministrazione delle dogane
-Art. 54
+Art. 5475
 
-Depositi doganali
+Depositi doganali e depositi franchi doganali
 
-L’intervento dell’amministrazione delle dogane si estende all’importazione e
+L’intervento dell’Amministrazione delle dogane si estende all’importazione e
 all’esportazione di merci munite di un marchio o di un’indicazione di provenienza
-illeciti nonché al deposito di simili merci in un deposito doganale.
+illeciti nonché al deposito di simili merci in un deposito doganale aperto, in un
+deposito di merci di gran consumo o in un deposito franco doganale.
 Art. 55
 
 Domanda d’intervento
@@ -1203,31 +1204,35 @@ Ritenzione
 
 1 Se l’ufficio doganale trattiene dei prodotti, ne assume la custodia dietro pagamento
 
-di un emolumento oppure affida tale compito a terzi a spese del richiedente.75
+di un emolumento oppure affida tale compito a terzi a spese del richiedente.76
 2 Il richiedente è autorizzato a esaminare i prodotti trattenuti. La persona autorizzata a
 
 disporre dei prodotti può assistere all’esame.
 3 Qualora, prima della scadenza del termine previsto all’articolo 72 capoversi 2 e 2bis
 
 LPM, risulti che il richiedente non possa ottenere provvedimenti cautelari, i prodotti
-sono sbloccati immediatamente.76
-Art. 5777
+sono sbloccati immediatamente.77
+Art. 5778
 
 Emolumenti
 
 Gli emolumenti riscossi per una domanda d’intervento e per il deposito dei prodotti
-trattenuti sono stabiliti nell’ordinanza del 22 agosto 198478 sulle tasse dell’Amministrazione delle dogane.
+trattenuti sono stabiliti nell’ordinanza del 22 agosto 198479 sulle tasse dell’Amministrazione delle dogane.
 
 75
 76
 77
 78
+79
 
+Nuovo testo giusta il n. 3 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5019).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
 (RU 1995 1783).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5019).
-RS 631.152.1
+[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007 sugli emolumenti
+dell’Amministrazione federale delle dogane (RS 631.035).
 
 17
 
@@ -1241,12 +1246,12 @@ Art. 58
 Sono abrogati:
 a.
 
-l’ordinanza del 24 aprile 192979 sulla protezione delle marche di fabbrica e di
+l’ordinanza del 24 aprile 192980 sulla protezione delle marche di fabbrica e di
 commercio (OMFC);
 
 b.
 
-il decreto del Consiglio federale del 4 novembre 196680 relativo all’esecuzione dell’Accordo di Madrid per la registrazione internazionale dei marchi di
+il decreto del Consiglio federale del 4 novembre 196681 relativo all’esecuzione dell’Accordo di Madrid per la registrazione internazionale dei marchi di
 fabbrica e di commercio.
 
 Sezione 2: Disposizioni transitorie
@@ -1266,9 +1271,9 @@ il momento a partire dal quale il marchio è stato usato è registrato e pubblic
 registro dei marchi.
 2 Se si tratta di un marchio che figura nel registro internazionale, la relativa segna-
 
-lazione deve pervenire all’Istituto entro la fine del mese di pubblicazione della registrazione internazionale81; il momento a partire dal quale il marchio è stato usato è
+lazione deve pervenire all’Istituto entro la fine del mese di pubblicazione della registrazione internazionale82; il momento a partire dal quale il marchio è stato usato è
 iscritto in uno speciale registro e pubblicato.
-Art. 60a82
+Art. 60a83
 
 Disposizione transitoria relativa alla modifica del 18 ottobre 2006
 
@@ -1276,10 +1281,10 @@ Nel caso di una richiesta concernente la consultazione degli atti, l’Istituto 
 separare d’ufficio fino al 30 giugno 2007 i documenti di prova che contengono segreti
 di fabbricazione o d’affari.
 
-79
 80
 81
 82
+83
 
 18
 

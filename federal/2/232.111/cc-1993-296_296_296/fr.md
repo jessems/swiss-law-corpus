@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordonnance du 23 décembre 1992 sur la protection des marques et des indications de provenance (OPM)"
 short: "OPM"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des marques
 232.111
 
 (OPM)
-du 23 décembre 1992 (Etat le 21 novembre 2006)
+du 23 décembre 1992 (Etat le 1er mai 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 38, al. 2 et 3, 39, al. 3, 51 et 73 de la loi fédérale
@@ -1195,15 +1195,6 @@ l’invalidation remplace la radiation de l’enregistrement pour cause de nulli
 
 2 L’Institut ne publie ni les refus de protection ni les invalidations.
 
-Chapitre 7
-Signe d’identification du producteur sur les montres
-et mouvements de montres
-Art. 53
-1 Les
-
-montres suisses et les mouvements suisses au sens de l’ordonnance du
-23 décembre 1971 réglant l’utilisation du nom «Suisse» pour les montres75 doivent
-
 73
 74
 
@@ -1218,6 +1209,14 @@ Protection des marques – O
 
 232.111
 
+Chapitre 7
+Signe d’identification du producteur sur les montres
+et mouvements de montres
+Art. 53
+1 Les
+
+montres suisses et les mouvements suisses au sens de l’ordonnance du
+23 décembre 1971 réglant l’utilisation du nom «Suisse» pour les montres75 doivent
 être munis du signe d’identification de leur producteur. Pour les montres, le signe
 d’identification doit figurer sur la boîte ou le cadran.
 2 Le signe d’identification du producteur doit être apposé de manière indélébile et
@@ -1235,11 +1234,14 @@ Chapitre 8
 
 Intervention de l’administration des douanes
 
-Art. 54
+Art. 5476
 
-Entrepôts douaniers
+Entrepôts douaniers et dépôts francs sous douane
 
-L’intervention de l’administration des douanes s’étend à l’importation et à l’exportation de marchandises munies d’une marque ou d’une indication de provenance illicites ainsi qu’à l’entreposage de telles marchandises dans un entrepôt douanier.
+L’intervention de l’administration des douanes s’étend à l’importation et à l’exportation de marchandises munies d’une marque ou d’une indication de provenance
+illicites ainsi qu’à l’entreposage de telles marchandises dans un entrepôt douanier
+ouvert, dans un entrepôt de marchandises de grande consommation ou dans un dépôt
+franc sous douane.
 Art. 55
 
 Demande d’intervention
@@ -1252,7 +1254,20 @@ ou une indication de provenance doivent être importés ou exportés.
 2 La demande est valable deux ans à moins qu’elle ait été déposée pour une période
 
 plus courte. Elle peut être renouvelée.
+
+75
+76
+
+RS 232.119
+Nouvelle teneur selon le ch. 3 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.01).
+
+17
+
+232.111
 Art. 56
+
+Propriété industrielle
 
 Rétention
 
@@ -1265,27 +1280,14 @@ disposer des produits ou son mandataire peut assister à l’examen.
 3 Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 72, al. 2 et 2bis,
 
 LPM, que le requérant n’est pas à même d’obtenir des mesures provisionnelles, les
-produits sont alors libérés.76
-
-75
-76
-
-RS 232.119
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1783).
-
-17
-
-232.111
+produits sont alors libérés.77
 Art. 57
-
-Propriété industrielle
 
 Taxes
 
 Les taxes perçues pour une demande d’intervention ainsi que pour l’entreposage des
 produits retenus sont fixées dans l’ordonnance du 22 août 1984 sur les taxes de
-l’Administration des douanes77.
+l’Administration des douanes78.
 
 Chapitre 9
 Section 1
@@ -1298,12 +1300,12 @@ Sont abrogés:
 a.
 
 l’ordonnance du 24 avril 1929 sur la protection des marques de fabrique et
-de commerce (OMF)78;
+de commerce (OMF)79;
 
 b.
 
 l’arrêté du Conseil fédéral du 4 novembre 1966 relatif à l’exécution de l’Arrangement de Madrid concernant l’enregistrement international des marques
-de fabrique ou de commerce79.
+de fabrique ou de commerce80.
 
 Section 2
 
@@ -1315,7 +1317,27 @@ Délais
 
 Les délais fixés par l’Institut qui ne sont pas échus au jour de l’entrée en vigueur de
 la présente ordonnance restent valables.
+
+77
+78
+79
+80
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
+(RO 1995 1783).
+[RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avril 2007
+sur les émoluments de l’Administration fédérale des douanes (RS 631.035).
+[RS 2 849; RO 1951 908, 1959 2164, 1962 1095, 1968 625, 1972 2498, 1977 1989,
+1983 1478 ch. III 2, 1986 526]
+[RO 1966 1463, 1973 1839, 1977 1992]
+
+Protection des marques – O
+
 Art. 60
+
+232.111
 
 Priorité découlant de l’usage
 
@@ -1327,23 +1349,7 @@ premier usage est enregistrée et publiée.
 requises doivent être remises à l’Institut avant la fin du mois pendant lequel
 l’enregistrement international a été publié; la date du premier usage de la marque est
 inscrite dans un registre spécial et est publiée.
-
-77
-78
-79
-
-18
-
-RS 631.152.1
-[RS 2 849; RO 1951 908, 1959 2164, 1962 1095, 1968 625, 1972 2498, 1977 1989,
-1983 1478 ch. III 2, 1986 526]
-[RO 1966 1463, 1973 1839, 1977 1992]
-
-Protection des marques – O
-
-Art. 60a80
-
-232.111
+Art. 60a81
 
 Disposition transitoire de la modification du 18 octobre 2006
 
@@ -1357,7 +1363,7 @@ Entrée en vigueur
 Art. 61
 La présente ordonnance entre en vigueur le 1er avril 1993
 
-80
+81
 
 Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4479).
