@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.000"
 title: "Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/46466/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/46470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8712"
 format: "pdf"
 ---
@@ -17,7 +17,8 @@ Art.
 Allgemeine Bestimmungen
 1
 
-Regelungsbereich
+Regelungs
+bereich
 
 1 Dieses Gesetz regelt die Führung des kantonalen Bildungszentrums Gesundheit und Soziales, die Subventionierung
 
@@ -50,7 +51,8 @@ Art.
 
 4
 
-2. Fachhochschulen
+2. Fachhoch
+schulen
 
 1 Der Grosse Rat kann in eigener Kompetenz die Errichtung und Führung von Fachhochschulen für Gesundheit und
 
@@ -110,10 +112,10 @@ Leistungsauftrag
 
 insbesondere zu Ausbildungen im Gesundheits- und Sozialwesen im Sekundär- und Tertiärbereich sowie zu
 Weiterbildungen.
+
 2 Der Leistungsauftrag kann bei ausgewiesenem Bedarf auf Aus- und Weiterbildungen in verwandten Berufsfeldern
 
 ausgedehnt werden.
-
 3 Die Interessen der drei Kantonssprachen sind angemessen zu berücksichtigen.
 
 Art.
@@ -125,10 +127,10 @@ Organisation, Betriebs- und Rechnungsführung
 1 Das Bildungszentrum ist in seiner Organisation selbständig und in der Betriebsführung frei, soweit dies mit dem
 
 Leistungsauftrag vereinbar ist.
-2 Es führt ein eigenes Rechnungswesen. Der Anwendungsbereich der Gesetzgebung über den Finanzhaushalt des
+2 Es führt ein eigenes Rechnungswesen. Der Anwendungsbereich der Gesetzgebung über den Finanzhaushalt des Kantons Graubünden beschränkt sich auf
 
-Kantons Graubünden beschränkt sich auf die Grundsätze der Gesetzmässigkeit, Sparsamkeit, Wirtschaftlichkeit und
-Wirksamkeit sowie der ordnungsgemässen Rechnungslegung.
+die Grundsätze der Gesetzmässigkeit, Sparsamkeit, Wirtschaftlichkeit und Wirksamkeit sowie der ordnungsgemässen Rechnungslegung.
+
 Art.
 
 9
@@ -216,8 +218,8 @@ Art.
 
 Personal
 
-Die Anstellungsverhältnisse richten sich nach der Verordnung über das Arbeitsverhältnis der Mitarbeitenden des Kantons
-Graubünden.
+Die Anstellungsverhältnisse richten sich nach der Verordnung über das Arbeitsverhältnis der Mitarbeitenden des
+Kantons Graubünden.
 Art.
 
 14
@@ -263,16 +265,10 @@ Aufsicht
 2 Der Jahresbericht und die Jahresrechnung sind dem Grossen Rat zur Kenntnis zu bringen.
 
 Art.
-
-17
-
-Haftung
-
-Die Haftung des Bildungszentrums richtet sich nach der kantonalen Verantwortlichkeitsgesetzgebung. Die
-Verantwortlichkeit erstreckt sich auch auf leichte Fahrlässigkeit.
 III.
 Art.
 
+17 2
 Weitere Ausbildungsstätten im Kanton
 18
 
@@ -299,7 +295,8 @@ Art.
 
 20
 
-Bisherige Ausbildungen
+Bisherige
+Ausbildungen
 
 Vor In-Kraft-Treten dieses Gesetzes begonnene Aus- und Weiterbildungen richten sich nach bisherigem Recht.
 Art.
@@ -354,8 +351,9 @@ Das Bauprojekt wird dem Grossen Rat mit separater Botschaft unterbreitet.
 2 Das Grundstück bleibt auch nach Errichtung des Neubaus im Eigentum des Kantons und wird der Anstalt mit
 
 schuldrechtlichem Vertrag zur Verfügung gestellt.
-3 Die Anstalt beteiligt sich im Rahmen ihrer Möglichkeiten an der Finanzierung des Neubaus.
+3 Die Anstalt beteiligt sich im Rahmen ihrer Möglichkeiten an der
 
+Finanzierung des Neubaus.
 Art.
 
 25
@@ -364,65 +362,95 @@ Art.
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 1.
-
-Gesetz über das Gesundheitswesen des Kantons Graubünden (BR 500.000)
 Art.
 
+Gesetz über das Gesundheitswesen des Kantons Graubünden (BR 500.000)
 6 Abs. 3 lit. a
 
 die Aufsicht über die Spitäler, Kliniken und Heilbäder, die stationären Angebote zur Pflege und Betreuung von
-Langzeitpatienten und von betagten Personen, die Institutionen der häuslichen Pflege und Betreuung, die
-medizinischen Institute, die Laboratorien sowie über die Berufsausübung von Personen, die Berufe des
-Gesundheitswesens ausüben;
-Art. 27 Abs. 1 Öffentliche Laboratorien
+Langzeitpatienten und von betagten Personen, die Institutionen der häuslichen Pflege und Betreuung, die medizinischen
+Institute, die Laboratorien sowie über die Berufsausübung von Personen, die Berufe des Gesundheitswesens ausüben;
+Art.
+
+27 Abs. 1
+
+Öffentliche Laboratorien
+
 Der Kanton kann im Bedarfsfalle Laboratorien errichten und betreiben.
-Art. 28 Abs. 1
+Art.
+
+28 Abs. 1
+
 Die Einrichtung und der Betrieb privater Laboratorien sowie medizinischer Institute bedürfen einer Bewilligung des
 Departementes.
 2.
+Art.
 
 Gesetz über die Förderung der Krankenpflege (BR 506.000)
-Art. 3 Abs. 1 lit. a
-Den Bau, die Einrichtungen und den Betrieb von anerkannten Spitälern sowie von stationären Angeboten zur Pflege
-und Betreuung von Langzeitpatienten und von betagten Personen;
-Art. 7 Abs. 1 lit. c und d sowie Abs. 2 lit. b und c
+3 Abs. 1 lit. a
+
+Den Bau, die Einrichtungen und den Betrieb von anerkannten Spitälern sowie von stationären Angeboten zur Pflege und
+Betreuung von Langzeitpatienten und von betagten Personen;
+Art.
+
+7 Abs. 1 lit. c und d sowie Abs. 2 lit. b und c
+
 Aufgehoben
 Gliederungstitel vor Art. 22
 V. Ausbildungsplätze für Schulen des Gesundheits- und Sozialwesens
-Art. 2 Öffentliche Laboratorien
+Art.
+
+22
+
+Aus-bildungsplätze
+
 1 Die beitragsberechtigten Institutionen des Gesundheits- und Sozialwesens sind verpflichtet, innerkantonalen und im
 
-Interesse des Kantons liegenden ausserkantonalen Ausbildungsstätten eine dem Mitarbeitendenbestand
-angemessene Anzahl Ausbildungsplätze für Gesundheits- und Sozialberufe zur Verfügung zu stellen.
-2 Die Regierung kann die Anzahl der Ausbildungsplätze pro Ausbildungsbetrieb festlegen. Sie legt die Anforderungen
+Interesse des Kantons liegenden ausserkantonalen Ausbildungsstätten eine dem Mitarbeitendenbestand angemessene
+Anzahl Ausbildungsplätze für Gesundheits- und Sozialberufe zur Verfügung zu stellen.
+2 Die Regierung kann die Anzahl der Ausbildungsplätze pro Ausbildungsbetrieb festlegen. Sie legt die Anforderungen an
 
-an die Ausbildungsplätze fest.
-Art. 23 Beitragskürzung, -verweigerung und -rückforderung
-Beitragsberechtigten Institutionen des Gesundheitswesens, welche die von der Regierung festgelegten
-Anforderungen an Ausbildungsplätze nicht erfüllen oder nicht die von der Regierung festgelegte Anzahl
-Ausbildungsplätze zur Verfügung stellen, können die Betriebs- und die Investitionsbeiträge des Kantons gekürzt
-oder verweigert werden. Bereits geleistete Beiträge können zurückgefordert werden.
-Art. 24 Abgeltung der Arbeitsleistung
+die Ausbildungsplätze fest.
+Art.
+
+23
+
+Beitrags-kürzung,
+-verweige-rung und
+-rückforde-rung
+
+Beitragsberechtigten Institutionen des Gesundheitswesens, welche die von der Regierung festgelegten Anforderungen
+an Ausbildungsplätze nicht erfüllen oder nicht die von der Regierung festgelegte Anzahl Ausbildungsplätze zur
+Verfügung stellen, können die Betriebs- und die Investitionsbeiträge des Kantons gekürzt oder verweigert werden.
+Bereits geleistete Beiträge können zurückgefordert werden.
+Art.
+
+24
+
+Abgeltung der Arbeits-leistung
+
 1 Die Arbeitsleistungen der Auszubildenden sind in der Regel abzugelten.
 2 Die Regierung kann das System und die Höhe der Abgeltung fest-regen.
 
-Art. 25 und 25bis
-Aufgehoben
-
 Art.
 
-26 2
+25 und 25bis
+
+Aufgehoben
+Art.
+
+26 3
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz über die Förderung der Frauenbildung im Kanton Graubünden (Frauenbildungsgesetz;) 3 wird aufgehoben.
+Das Gesetz über die Förderung der Frauenbildung im Kanton Graubünden (Frauenbildungsgesetz;) 4 wird aufgehoben.
 Art.
 
 27
 
 In-Kraft-Treten
 
-Das Gesetz wird nach der Annahme durch das Volk von der Regierung in Kraft 4 gesetzt.
+Das Gesetz wird nach der Annahme durch das Volk von der Regierung in Kraft 5 gesetzt.
 Endnoten
 1
 
@@ -430,15 +458,19 @@ Botschaft vom 5. Februar 2002, 57; GRP 2002/2003, 116
 
 2
 
-Mit RB vom 23. August 2005 auf den 1. September 2005 in Kraft gesetzt.
+Aufgehoben gemäss Art. 17, Ziff. 4 des Gesetzes über die Staatshaftung, BR 170.050; am 1. Mai 2007 in Kraft getreten.
 
 3
 
-AGS 1967, 384, AGS 1977, 169 und AGS 1995, 3371
+Mit RB vom 23. August 2005 auf den 1. September 2005 in Kraft gesetzt.
 
 4
 
+AGS 1967, 384, AGS 1977, 169 und AGS 1995, 3371
+
+5
+
 Mit RB vom 24. September 2002 wird das Gesetz mit Ausnahme von Art. 21 Abs. 1 und Art. 26 auf den 1. Januar 2003 in
 Kraft gesetzt.
-Art. 21 Abs. 1 wird auf den 22. September 2002 in Kraft gesetzt
+Art. 21 Abs. 1 wird auf den 22. September 2002 in Kraft gesetzt.
 Art. 26 wird durch die Regierung zu einem späteren Zeitpunkt in Kraft gesetzt.
