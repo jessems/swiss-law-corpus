@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Ordinanza del 25 aprile 2001 concernente la costituzione di scorte obbligatorie di cereali, cereali speciali e alimenti ricchi di energia e di proteine per l'alimentazione di animali (Ordinanza concernente la costituzione di scorte obbligatorie di cereali)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20070101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la costituzione di scorte
 obbligatorie di cereali, cereali speciali e alimenti ricchi
 di energia e di proteine per l’alimentazione di animali
 (Ordinanza concernente la costituzione di scorte obbligatorie di cereali)
-del 25 aprile 2001 (Stato 2 agosto 2006)
+del 25 aprile 2001 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 52, 53, 55 e 57 della legge dell’8 ottobre 19821
@@ -46,10 +46,7 @@ a.
 
 i quantitativi di merci sino a 20 kg lordi;
 
-b.
-
-nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso
-personale.
+b.3 le merci destinate all’uso personale nel traffico turistico.
 
 RU 2001 1451
 1
@@ -57,6 +54,9 @@ RS 531
 2
 Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
 materia di approvvigionamento economico del Paese (RS 531.12).
+3
+Nuovo testo giusta il n. 12 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 
 1
 
@@ -76,7 +76,7 @@ merci.
 
 di scorte obbligatorie (art. 7) o che importano merci per le quali non è richiesta la
 costituzione di scorte obbligatorie (art. 9) sono rilasciati permessi generali d’importazione se si impegnano per scritto ad assumere gli stessi oneri finanziari che deriverebbero loro da un corrispondente contratto per scorte obbligatorie.
-Art. 43
+Art. 44
 
 Revoca e rifiuto di permessi d’importazione
 
@@ -101,26 +101,27 @@ capoverso 1.
 3 Per territorio svizzero s’intende il territorio della Confederazione, comprese le
 
 enclavi doganali estere, ma senza le enclavi doganali svizzere.
-4 I cereali di cui al capoverso 1 prodotti nelle zone doganali limitrofe (art. 58 della
+4 I cereali di cui al capoverso 1 prodotti nelle zone di confine al di fuori del territorio
 
-LF del 1° ott. 19254 sulle dogane) sono considerati merci svizzere per quanto siano
-messi in circolazione in Svizzera.
-Art. 65
+doganale sono considerati merci svizzere per quanto siano messi in circolazione in
+Svizzera.5
+Art. 66
 
 Annunci obbligatori
 
 1 Il mugnaio che mette per la prima volta in circolazione cereali secondo l’articolo 5
 
 capoverso 1 deve informarne immediatamente e spontaneamente réservesuisse.
-3
 4
 5
+6
 
 2
 
 Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
 materia di approvvigionamento economico del Paese (RS 531.12).
-RS 631.0
+Nuovo testo giusta il n. 12 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
 materia di approvvigionamento economico del Paese (RS 531.12).
 
@@ -205,7 +206,7 @@ trasporto.
 
 2 L’UFAE può incaricare réservesuisse o terzi di esaminare le condizioni relative
 
-all’obbligo di costituire scorte e delegare loro le pertinenti competenze.6
+all’obbligo di costituire scorte e delegare loro le pertinenti competenze.7
 
 Sezione 5: Disposizioni finali
 Art. 12
@@ -222,9 +223,9 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 luglio 19837 concernente la costituzione di scorte obbligatorie di
+L’ordinanza del 6 luglio 19838 concernente la costituzione di scorte obbligatorie di
 foraggi, avena, orzo e granoturco commestibile è abrogata.
-Art. 148
+Art. 149
 
 Disposizioni transitorie
 
@@ -237,9 +238,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2001.
 
-6
 7
 8
+9
 
 4
 
@@ -252,12 +253,12 @@ materia di approvvigionamento economico del Paese (RS 531.12).
 Scorte obbligatorie di cereali
 
 531.215.17
-Allegato 19
+Allegato 110
 (art. 1 cpv. 1)
 
 Lista delle merci
 1. Cereali
-Voce di tariffa10 Designazione della merce
+Voce di tariffa11 Designazione della merce
 
 1001.
 
@@ -275,9 +276,9 @@ Voce di tariffa10 Designazione della merce
 
 Frumento (grano) e frumento segalato:
 – frumento (grano) duro, per l’alimentazione umana, importato nei limiti del
-contingente doganale (n. cont. 26)11
+contingente doganale (n. cont. 26)12
 – altri, per l’alimentazione umana, importati nei limiti del contingente doganale
-(n. cont. 27)12
+(n. cont. 27)13
 Segala, per l’alimentazione umana, importata nei limiti del contingente
 doganale (n. cont. 27)12
 Sorgo a grani, per l’alimentazione umana, importato nei limiti del contingente
@@ -294,11 +295,11 @@ contingente doganale (n. cont. 27)12
 
 2. ...
 
-9
-
 10
+
 11
 12
+13
 
 Aggiornato giusta il n. 4 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), i n. I dell’O del
 DFE del 21 gen. 2004 (RU 2004 639), del 5 lug. 2004 (RU 2004 3865), il n. 3 dell’all.
@@ -309,7 +310,7 @@ all’O del 1° mar. 2006 concernente la modifica degli all. alla L sulla tariff
 di altri atti legislativi nell’ambito della soppressione della denaturazione di
 cereali panificabili (RU 2006 867) e dal n. II 2 dell’all. 4 all’O del 28 giu. 2006, in vigore
 dal 1° gen. 2007 (RU 2006 2995).
-RS 632.10, Allegato
+RS 632.10 all.
 N. cont. 26 Contingente per frumento (grano) duro max. 110 000 t/anno
 N. cont. 27 Contingente per frumento (grano) tenero max. 70 000 t/anno
 
@@ -1638,7 +1639,7 @@ Acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
 
 Difesa economica
 
-Allegato 213
+Allegato 214
 (art. 7)
 
 Lista dei quantitativi per l’esenzione dall’obbligo
@@ -1662,7 +1663,7 @@ l’articolo 5 capoverso 1.
 obbligatorie chi, come importatore e per anno civile, importa meno di 2000 t di
 alimenti ricchi di energia e di proteine secondo l’allegato 1 numero 3.
 
-13
+14
 
 20
 
