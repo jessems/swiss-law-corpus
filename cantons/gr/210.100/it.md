@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/49287/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/49292/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -2964,23 +2964,8 @@ III. Modifica di atti legislativi
 Le leggi qui di seguito elencate vengono adeguate alla legge d'introduzione al codice civile e modificate come segue:
 1.
 
-Legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico (legge sulla
-responsabilità delle autorità) del 29 ottobre 1944 123 (CSC 170.050)
-Art.
+... 123
 
-5bis
-
-Marginale: 3. Responsabilità dei funzionari notarili
-I notai con patente e gli ufficiali del registro fondiario nella loro qualità di funzionari notarili rispondono nei
-confronti del Cantone per ogni danno causato in modo abusivo e colposo.
-Art.
-
-9bis
-
-Marginale: 3. Responsabilità negli affari notarili
-Il Cantone è tenuto a risarcire a terzi danni causati in modo abusivo e colposo da notai con patente o ufficiali del
-registro fondiario all'atto di eseguire autenticazioni.
-I circoli sono responsabili in egual misura all'atto di far eseguire autenticazioni da parte dei notai di circolo.
 2.
 
 Codice di procedura civile del Cantone dei Grigioni (CPC) del 1o dicembre 1985 124 (CSC 320.000)
@@ -2993,6 +2978,7 @@ Il secondo periodo viene cancellato.
 3.
 
 Legge sulle imposte per il Cantone dei Grigioni dell'8 giugno 1986 125 (CSC 720.000)
+
 Art.
 
 160 cpv. 1:
@@ -3012,18 +2998,20 @@ Art.
 
 Le parti devono essere informate circa il diritto di pegno secondo le disposizioni dell'ordinanza d'esecuzione.
 Gli articoli 160 capoverso 4 nonché 161 e 162 sono abrogati.
+Legge sulla pianificazione territoriale del Canton Grigione, versione del 6 dicembre 1987 126 (CSC 801.100)
+
 4.
 
-Legge sulla pianificazione territoriale del Canton Grigione, versione del 6 dicembre 1987 126 (CSC 801.100)
 Art.
 
 60 cpv. 3:
 
 Per le spese dei provvedimenti sostitutivi, al comune e al Cantone spetta un'ipoteca legale ai sensi degli aricoli
 130 sgg. LICC nei confronti del proprietario fondiario.
+Legge sui comprensori del Cantone dei Grigioni del 28 settembre 1980 127 (CSC 803.200)
+
 5.
 
-Legge sui comprensori del Cantone dei Grigioni del 28 settembre 1980 127 (CSC 803.200)
 Art.
 
 8 cpv. 1:
@@ -3036,19 +3024,21 @@ Art.
 
 Le decisioni di cui all'art. 7 cpv. 3 possono essere impugnate con ricorso al Tribunale amministrativo entro 20
 giorni.
+Legge sull'Assicurazione fabbricati nel Cantone dei Grigioni del 12 aprile 1970 128 (CSC 830.100)
+
 6.
 
-Legge sull'Assicurazione fabbricati nel Cantone dei Grigioni del 12 aprile 1970 128 (CSC 830.100)
 Art.
 
 23:
 
 Esiste un diritto di pegno legale sul fabbricato assicurato ai sensi
 degli articoli 130 sgg. LICC che prevale su tutti gli altri diritti di pegno.
-7.
-
 Legge sull'indennizzo dei danni causati dalla natura non assicurabili (LIDN) del 23 settembre 1984 129 (CSC
 835.100)
+
+7.
+
 Art.
 
 21:
@@ -3057,7 +3047,6 @@ cancellato
 8.
 
 Legge di introduzione alla legge federale del 12 giugno 1951 sulla conservazione della proprietà fondiaria agricola
-
 del 27 settembre 1953 130
 Art.
 
@@ -3613,7 +3602,8 @@ PDG 222
 
 123
 
-CSC 170.050
+Abrogazione giusta l'art. 17, n. 1 della legge sulla responsabilità dello Stato, CSC 170.050; entrata in vigore il 1° mag.
+2007
 
 124
 
