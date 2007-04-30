@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordinanza del 26 aprile 1993 sul diritto d'autore e sui diritti di protezione affini (Ordinanza sul diritto d'autore, ODAu)"
 short: "ODAu"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20040101-it-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20070501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto d’autore e sui diritti di protezione affini
 231.11
 
 (Ordinanza sul diritto d’autore, ODAu1)
-del 26 aprile 1993 (Stato 22 dicembre 2003)
+del 26 aprile 1993 (Stato 1° maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 52 capoverso 2, 55 capoverso 2 e 78 della legge del 9 ottobre 19922
@@ -60,8 +60,8 @@ RS 172.010.31
 4
 RS 611.010
 5
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5152).
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
 
 1
 
@@ -135,12 +135,12 @@ La Commissione arbitrale informa il pubblico sulla sua giurisprudenza. Essa pubb
 
 2
 
-[RU 1977 549, 1983 842. RU 1996 1651 art. 21 lett. a]. Vedi ora l'O del 3 giu. 1996 sulle
+[RU 1977 549, 1983 842. RU 1996 1651 art. 21 lett. a]. Vedi ora l’O del 3 giu. 1996 sulle
 commissioni (RS 172.31).
 [RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. Vedi ora
-l'O del 3 giu. 1996 sulle commissioni (RS 172.31).
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5152).
+l’O del 3 giu. 1996 sulle commissioni (RS 172.31).
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
 RS 172.221.10
 Introdotto dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
 
@@ -200,8 +200,8 @@ zioni che rappresentano gli utenti (art. 46 cpv. 2 LDA) hanno dato luogo a un ac
 11
 12
 
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5152).
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
 Abrogato dal n. I dell’O del 25 ott. 1995 (RU 1995 5152).
 
 3
@@ -322,7 +322,7 @@ quanto:
 
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5152).
-Introdotto dal n. 3 dell'all. 2 all'O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
+Introdotto dal n. 3 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
 (RS 151.31).
 
 5
@@ -356,6 +356,7 @@ Portata
 L’intervento dell’Amministrazione delle dogane è richiesto in caso di importazione
 ed esportazione di prodotti in merito ai quali esiste il sospetto che la messa in circolazione violi la legislazione vigente in Svizzera in materia di diritto d’autore o dei
 diritti affini, nonché in caso di immagazzinamento di siffatti prodotti in un deposito
+doganale aperto, in un deposito di merci di gran consumo o in un deposito franco
 doganale.
 Art. 19
 
@@ -390,8 +391,8 @@ cautelari, i prodotti sono sbloccati immediatamente.21
 6
 
 RS 151.3
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1778).
+Nuovo testo giusta il n. 1 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
 (RU 1995 1778).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
@@ -410,7 +411,10 @@ trattenuti sono stabilite nell’ordinanza del 22 agosto 198422 sulle tasse dell
 
 Capitolo 4:23 Tasse
 Sezione 1: Tasse della Commissione arbitrale
-Art. 21a Tasse e esborsi
+Art. 21a
+
+Tasse e esborsi
+
 1 Le tasse di decisione e di scrittura per l’esame e l’approvazione delle tariffe delle
 
 società di gestione (art. 55 segg. LDA) si fondano per analogia sugli articoli 1–3 e le
@@ -437,13 +441,19 @@ d.
 
 costi di comunicazione come costi di porto, telefono e telefax.
 
-Art. 21b Persone tenute a pagare
+Art. 21b
+
+Persone tenute a pagare
+
 Le tasse di decisione e di scrittura come anche l’indennità per spese sono pagate
 dalla società di gestione che ha presentato la tariffa per approvazione. Se più società
 di gestione sono tenute a pagare i medesimi costi, esse rispondono solidalmente. In
 casi motivati, la Commissione arbitrale può far partecipare ai costi un’associazione
 di utenti che prende parte alla procedura.
-Art. 21c Esigibilità e termine di pagamento
+Art. 21c
+
+Esigibilità e termine di pagamento
+
 1 Le tasse di decisione e di scrittura come anche l’indennità per spese sono esigibili a
 
 contare dalla notifica della decisione motivata per scritto.
@@ -454,10 +464,12 @@ contare dalla notifica della decisione motivata per scritto.
 24
 25
 
-RS 631.152.1
+[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi attualmente l’O del 4 apr. 2007 sugli
+emolumenti dell’Amministrazione federale delle dogane (RS 631.035).
 Introdotto dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
-RS 172.041.0
-Vedi ora l'O del 3 giu. 1996 sulle commissioni (RS 172.31).
+RS 172.221.10. Lo statuto é abrogato. Solo gli artt. 6 cpv. 3, 14a e 36 cpv. 2 restano in
+vigore. Attualmente la L del 24 mar. 2000 sul personale federale (RS 172.220.1).
+Vedi ora l’O del 3 giu. 1996 sulle commissioni (RS 172.31).
 
 7
 
@@ -466,7 +478,10 @@ Vedi ora l'O del 3 giu. 1996 sulle commissioni (RS 172.31).
 Proprietà intellettuale
 
 Sezione 2: Tasse dell’autorità di sorveglianza
-Art. 21d Principio
+Art. 21d
+
+Principio
+
 1 Le
 
 società di gestione che beneficiano di un’autorizzazione a riscuotere diritti
@@ -475,7 +490,10 @@ fornito.
 
 2 Le tasse sono calcolate in modo da coprire tutti i costi risultanti dall’attività di sorveglianza.
 
-Art. 21e Calcolo delle tasse e persone obbligate a pagare
+Art. 21e
+
+Calcolo delle tasse e persone obbligate a pagare
+
 1 Per il rilascio, il rinnovo o la modifica di autorizzazioni, per l’esame e l’approva-
 
 zione di rapporti di gestione e regolamenti di ripartizione come anche per attività
@@ -516,7 +534,7 @@ b.
 
 l’ordinanza del DFGP dell’8 aprile 198228 concernente la concessione di autorizzazioni per la riscossione di diritti d’autore;
 
-Originario cap. 4.
+Originario Cap. 4.
 [CS 2 820; RU 1956 1813, 1978 1692, 1982 523]
 [RU 1982 525]
 
