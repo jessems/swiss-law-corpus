@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.111"
 title: "Verordnung über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3147/de"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/3149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/978"
 format: "pdf"
 ---
@@ -118,20 +118,19 @@ Das Polizeikommando ist zuständig für
 o
 a) bis c) ... 3)
 d) die Bewilligung zur Verwendung von Lautsprechern an Motorfahrzeugen und Anhängern;
-e) 4) die Bewilligung für motorsportliche Veranstaltungen auf allen
-öffentlichen Strassen sowie für radsportliche Veranstaltungen auf
-Kantonsstrassen gemäss Art. 52 Abs. 2 SVG und Art. 94–95 VRV;
+e) 4) die Bewilligung motorsportlicher Veranstaltungen auf allen
+öffentlichen Strassen gemäss Art. 52 SVG und Art. 94–95 VRV;
+ebis) die Bewilligung anderer sportlicher sowie kultureller und
+kommerzieller Veranstaltungen auf Kantonsstrassen; 5)
+ter
+e ) Verkehrsanordnungen und Signalisationen von insgesamt max. 8
+Tagen Dauer gemäss Art. 3 Abs. 6 SVG und Art. 107 Abs. 4 SSV
+i.V.m. § 4 lit. e und ebis; 6)
 f)
 die Bewilligung zur Durchführung von Versuchsfahrten im Sinne
 von Art. 53 SVG;
 g) die Bewilligung für das Abstellen von Fahrzeugen ohne Kontrollschilder auf Kantonsstrassen;
-h) die Bewilligung für Gesellschaftswagen im Linienverkehr zum Mitführen von Anhängern und für die Benützung von Strassen, die nicht
-für 2,5 m breite Fahrzeuge geöffnet sind;
-i)
-... 5)
-k) die Kontrolle über die gewerbsmässige Vermietung von Motorfahrzeugen im Rahmen von Art. 70 VZV;
-l)
-die Meldung der Strassenverkehrsunfälle nach Art. 128 Abs. 3 VZV;
+
 1) Fassung
 
 gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
@@ -141,10 +140,12 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 1999 (AGS 1999 S. 126).
 3) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 1. September
 2000 (AGS 2000 S. 146).
-4) Fassung gemäss Verordnung vom 18. Dezember 1989, in Kraft seit 1. Januar
-1990 (AGS Bd. 13 S. 167).
-5) Aufgehoben durch Verordnung vom 6. November 1996, in Kraft seit 1. Januar
-1997 (AGS 1996 S. 353).
+4) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+(AGS 2007 S. 31).
+5) Eingefügt durch Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+(AGS 2007 S. 31).
+6) Eingefügt durch Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+(AGS 2007 S. 31).
 
 3
 
@@ -152,31 +153,43 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 Strassenverkehrsverordnung (SVV)
 
-m) 1) die Durchführung von Verkehrskontrollen nach Art. 130 ff. VZV, für
+h)
+
+die Bewilligung für Gesellschaftswagen im Linienverkehr zum Mitführen von Anhängern und für die Benützung von Strassen, die nicht
+für 2,5 m breite Fahrzeuge geöffnet sind;
+i)
+... 1)
+k) die Kontrolle über die gewerbsmässige Vermietung von Motorfahrzeugen im Rahmen von Art. 70 VZV;
+l)
+die Meldung der Strassenverkehrsunfälle nach Art. 128 Abs. 3 VZV;
+m) 2) die Durchführung von Verkehrskontrollen nach Art. 130 ff. VZV, für
 die Durchführung von Strassen- und Betriebskontrollen betreffend
 die Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen nach ARV 1 und ARV 2 sowie für die Konbis
 trolle der Gefahrguttransporte auf der Strasse nach Art. 34 Abs. 2
 SDR;
-n) … 2)
-o) 3) den Vollzug sämtlicher übriger Vorschriften, in denen das Strassenverkehrsrecht des Bundes die Polizeiorgane als zuständig erklärt;
+n) … 3)
+o) 4) den Vollzug sämtlicher übriger Vorschriften, in denen das Strassenverkehrsrecht des Bundes die Polizeiorgane als zuständig erklärt;
 vorbehalten bleiben besondere Abmachungen mit den Gemeinden
 und mit Privaten;
-p) ... 4)
-q) ... 5)
+p) ... 5)
+q) ... 6)
 
-1) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
+1) Aufgehoben durch Verordnung vom 6. November 1996, in Kraft seit 1. Januar
+
+1997 (AGS 1996 S. 353).
+2) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
 
 (AGS 2002 S. 69).
-2) Aufgehoben durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar
+3) Aufgehoben durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar
 
 2007 (AGS 2006 S. 234).
-3) Fassung gemäss Verordnung vom 19. April 2000, in Kraft seit 1. Juli 2000
+4) Fassung gemäss Verordnung vom 19. April 2000, in Kraft seit 1. Juli 2000
 
 (AGS 2000 S. 76).
-4) Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
+5) Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
 
 (AGS Bd. 13 S. 215).
-5) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 1. September
+6) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 1. September
 
 2000 (AGS 2000 S. 146).
 
