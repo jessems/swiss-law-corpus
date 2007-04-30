@@ -1,377 +1,300 @@
 ---
 jurisdiction: "GR"
 number: "170.050"
-title: "Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich- rechtlichen Körperschaften"
+title: "Gesetz über die Staatshaftung"
 lang: "rm"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/50285/rm"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/50297/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
 format: "pdf"
 ---
 
-170.050 Lescha davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg
-public
-acceptada dal pievel ils 29 d'october 1944 1
-Art.
+170.050
+
+Lescha davart la responsabladad dal stadi (LRS)
+dals 5 da december 2006
+Il cussegl grond dal chantun Grischun 1),
+sa basond sin ils art. 26 e 31 da la constituziun chantunala 2),
+suenter avair gì invista da la missiva da la regenza dals 22 d'avust 2006 3),
+concluda:
+
+I.
+
+Disposiziuns generalas
+
+Art. 1
+1
+A questa lescha èn suttamess:
+a) il chantun, ils districts, ils circuls e las vischnancas sco er las ulteriuras corporaziuns da dretg public e lur instituts autonoms (instituziuns
+publicas);
+b) ils organs da questas instituziuns publicas;
+c) las persunas ch'èn en il servetsch da questas instituziuns publicas, tar
+l'execuziun da lur activitads uffizialas.
+2
+Resalvadas restan las disposiziuns dal dretg d'obligaziuns concernent la
+responsabladad per activitads commerzialas sco er las disposiziuns spezialas da responsabladad d'autras leschas.
+3
+Uschenavant che questa lescha na cuntegna naginas prescripziuns, èn applitgablas las disposiziuns dal chapitel dal dretg d'obligaziuns 4) davart las
+obligaziuns che resultan d'acts illegals (art. 41 ss.).
+Art. 2
+Sco organs (art. 1 al. 1 lit. b) valan las autoritads da questas instituziuns
+publicas sco er las dretgiras.
+2
+Sco persunas ch'èn en il servetsch da questas instituziuns publicas (art. 1
+al. 1 lit. c) valan:
+a) tut las persunas ch'èn en ina relaziun da lavur cun questas instituziuns
+publicas;
+1
+
+Champ
+d'applicaziun
+
+Noziuns
+
+1) PCG 2006/2007, 665
+2) DG 110.100
+3) pagina 1347
+4) CS 220
+
+1-7-2007
 
 1
 
-I. Champ d'applicaziun
-1. material
+170.050
 
-1 Las autoritads ed ils funcziunaris dal chantun, dals districts, dals circuls e da las vischnancas sco er da las ulteriuras
+Lescha davart la responsabladad dal stadi (LRS)
+b)
 
-corporaziuns e dals ulteriurs instituts autonoms da dretg public èn obligads d'accumplir conscienziusamain las
-obligaziuns dadas ad els tenor constituziun e lescha sco er tras autras prescripziuns u directivas spezialas.
-2 Per ina violaziun da lur obligaziuns d'uffizi èn els responsabels tenor las disposiziuns da questa lescha.
-3 La responsabladad penala sa drizza tenor il dretg penal da la confederaziun e dal chantun.
-4 Per la responsabladad disciplinara valan las prescripziuns da las leschas e dals relaschs spezials respectivs. 2
+II.
+Donns chaschunads illegalmain
 
-Art.
+Donns chaschunads legalmain
 
-1a 3
+Satisfacziun
 
-Egualitad da las schlattainas
+Cumpetenza e
+procedura
 
-Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa lescha sa refereschan a domaduas
-schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
-Art.
+Reducziun ed exclusiun dal dretg
+
+persunas, a las qualas questas instituziuns publicas han delegà
+l'adempliment d'incumbensas.
+
+Responsabladad da las instituziuns publicas
+
+Art. 3
+Las instituziuns publicas stattan bunas per in donn che vegn chaschunà illegalmain a terzas persunas tras lur organs e tras persunas ch'èn en lur servetsch tar l'execuziun da lur activitads uffizialas.
+Art. 4
+1
+Las instituziuns publicas stattan bunas per in donn che vegn chaschunà
+legalmain a terzas persunas, sch'i vegn chaschunà in donn
+sproporziunadamain grond a singulas u a paucas persunas e sch'i na po
+betg vegnir spetgà che la persuna donnegiada stettia sezza buna per il
+donn.
+2
+La responsabladad da las instituziuns publicas per in agir legal croda, e
+quai en spezial sche:
+a) las instituziuns publicas han agì en moda commerziala;
+b) la persuna donnegiada è stada il motiv per il donn tras ses agen agir.
+3
+Nua ch'igl existan regulaziuns da leschas spezialas, han quellas la precedenza.
+Art. 5
+Sche las premissas correspundentas èn dadas (art. 49 DO 1)), han las instituziuns publicas er da surpigliar prestaziuns da satisfacziun.
+Art. 6
+1
+Dretgs che resultan da questa lescha vegnan giuditgads da la dretgira administrativa en la procedura da plant.
+2
+Las partidas han da preschentar a la dretgira ils fatgs da la dispita
+giuridica. Sco basa per sia procedura prenda la dretgira mo fatgs ch'èn
+vegnids fatgs valair a temp.
+Art. 7
+Sche la persuna donnegiada avess pudì impedir, reducir u far bun il donn
+cun applitgar meds legals u giuridics, ma ha tralaschà quai, decida la dretgira tenor liber appreziar, sche ed en tge dimensiun ch'il plant duai vegnir
+protegì.
+1
+
+1) CS 220
 
 2
 
-2. persunal
+1-7-2007
 
-Sco funcziunaris en il senn da questa lescha valan tut las persunas ch'èn elegidas – sin basa d'in act da dretg public –
-per exequir funcziuns uffizialas.
-Art.
+Lescha davart la responsabladad dal stadi (LRS)
 
+170.050
+
+Sch'ina disposiziun, sch'ina decisiun u sch'ina sentenzia vegn midada en
+la procedura da meds legals u en la procedura da surveglianza, stattan las
+instituziuns publicas bunas mo en cas d'intenziun u da greva negligientscha da l'instanza bassa.
 3
-
-II. Immunitad parlamentara
-
-Ils commembers dal cussegl grond n'èn betg responsabels per lur votums e lur votaziuns ch'els han fatg en il cussegl u
-en sias cumissiuns.
-Art.
-
+Per donns che resultan pervia d'infurmaziuns faussas stattan las instituziuns publicas bunas mo en cas d'intenziun u da greva negligientscha.
 4
-
-III. Responsabladad dals funcziunaris envers corporaziuns
-1. tar il chantun ed ils districts
-
-Las autoritads ed ils funcziunaris dal chantun, dals instituts chantunals e dals districts èn responsabels envers quels per
-il donn che resulta d'ina violaziun u negligientscha culpaivla da lur obligaziun d'uffizi.
-Art.
-
-5
-
-2. tar las ulteriuras corporaziuns
-
-1 Las autoritads ed ils funcziunaris dal chantun, da las vischnancas e da las ulteriuras corporaziuns e dals ulteriurs
-
-instituts autonoms da dretg public èn responsabels envers quels per il donn che resulta d'ina violaziun u negligientscha
-da lur obligaziun d'uffizi succedida intenziunadamain u per greva negligientscha.
-2 Ils circuls, las vischnancas e las ulteriuras corporaziuns autonomas da dretg public pon – tras la legislaziun u tras ils
-
-statuts – extender la responsabladad da lur autoritads e da lur funcziunaris er a leva negligientscha.
-Art.
-
-5bis 4
-
-3. responsabladad da las persunas da notariat
-
-Ils notars patentads sco er ils administraturs dal register funsil en lur funcziun sco persunas da notariat èn responsabels
-envers il chantun per mintga donn chaschunà illegalmain e culpaivlamain.
-Art.
-
-6
-
-4. responsabladad en cas da mancanza d'abilitad da giuditgar
-
-Ils commembers d'autoritads e funcziunaris pon – per motivs da giustia – vegnir condemnads ad ina indemnisaziun
-parziala u totala dal donn chaschunà, er sche l'inabilitad da giuditgar è vegnida constatada posteriuramain.
-Art.
-
-7
-
-5. pajament dal donn
-
-1 Per pajar il donn servan en emprima lingia cauziuns d'uffizi ed ulteriuras prestaziuns da garanzia.
-2 Pretensiuns da paja e da pajaments sumegliants a la paja pon vegnir scuntrads.
-3 La corporaziun donnegiada che ha pajà contribuziuns ad ina cassa d'assicuranzas per la persuna obligada a
-
-l'indemnisaziun ha plinavant il dretg da regress envers la cassa sin dabuns da quella persuna, sco rentas currentas e
-rentas eventualas, dabuns da spargn, summas d'accumodament, valurs da recumpra e.u.v. 5
-Art.
-
-8
-
-IV. Responsabladad da las corporaziuns
-1. dal chantun e dals districts
-
-Il chantun, ils instituts chantunals ed ils districts èn obligads da prestar indemnisaziuns per donns che vegnan
-chaschunads a terzas persunas tras lur autoritads u lur funcziunaris durant lur activitad da servetsch, ch'i saja
-intenziunadamain u ch'i saja per negligientscha.
-Art.
-
-9
-
-2. da las ulteriuras corporaziuns
-
-1 Ils circuls, las vischnancas e las ulteriuras corporaziuns ed ils ulteriurs instituts autonoms da dretg public èn obligads da
-
-prestar indemnisaziuns per donns che vegnan chaschunads intenziunadamain u per greva negligientscha a terzas
-persunas tras lur autoritads u lur funcziunaris durant lur activitad da servetsch.
-2 Els pon – tras la legislaziun u tras ils statuts – extender la responsabladad da lur autoritads e funcziunaris er a leva
-
-negligientscha.
-Art.
-1
-
-9bis
-
-3. responsabladad en chaussas da notariat
-
-6 Il chantun è obligà d'indemnisar terzas persunas per donns che notars patentads sco er ils administraturs dal register
-
-funsil en lur funcziun sco persunas da notariat han chaschunà illegalmain e culpaivlamain cun far documentaziuns.
-2 Ils circuls èn responsabels en la medema dimensiun en connex cun documentaziuns tras notars cirquitals.
-3
-
-7 Las vischnancas stattan bunas en la medema dimensiun per legalisaziuns da lur chanzlists communals.
-
-Art.
-
-10
-
-4. prestaziun da satisfacziun
-
-Las corporaziuns da dretg public han er da surpigliar prestaziuns da satisfacziun, sche las premissas correspundentas
-èn dadas (art. 49 DO) 8 .
-Art.
-
-11
-
-5. exclusiun dal dretg direct da purtar plant
-
-Il dretg direct da la terza persuna donnegiada da purtar plant cunter las autoritads ed ils funcziunaris fallibels è exclus.
-Art.
-
-12
-
-V. Regress
-
-1 Las corporaziuns da dretg public han il dretg da regress envers lur autoritads e lur funcziunaris.
-2 En quest connex han ellas – per pajar il donn – il dretg da far diever da valurs da facultad dal commember fallibel da
-
-l'autoritad u dal funcziunari fallibel en il senn da l'artitgel 7.
-3 Il dretg da regress da las corporaziuns da dretg public exista medemamain en il cussegl d'administraziun ed en l'organ
-
-da controlla da societads anonimas ed associaziuns envers lur represchentants en il senn dals artitgels 762 e 926 DO 9 .
-Art.
-
-13
-
-VI. Surannaziun
-1. da la responsabladad
-
-1 Il dretg a l'indemnisaziun surannescha en in onn a partir dal di ch'il donnegià è vegnì a savair dal donn, en mintga cas
-
-però suenter la scadenza da diesch onns quintada a partir dal di che la violaziun donnegianta da l'obligaziun d'uffizi ha gì
-lieu.
-2 Sch'il plant vegn dentant deducì d'in act chastiabel, per il qual il dretg penal 10 prescriva ina surannaziun pli lunga, vala
-
-questa er per la pretensiun civila.
-Art.
-
-14
-
-2. dal regress
-
-Il dretg da regress da las corporaziuns da dretg public envers ils commembers d'autoritads e funcziunaris surannescha
-cun la scadenza d'in onn suenter che la responsabladad da la corporaziun da dretg public è vegnida eruida tras ina
-sentenzia u tras in'enclegientscha giudiziala, en mintga cas però suenter la scadenza da diesch onns a partir da la
-constataziun u da la renconuschientscha da la responsabladad.
-Art.
-
-15
-
-VII. Reducziun da la responsabladad tras il derschader
-1. en cas da conculpaivladad dal donnegià
-
-Sch'il donnegià avess pudì impedir u far bun il donn cun applitgar meds legals u giuridics, ma ha tralaschà quai, decida il
-derschader tenor liber appreziar, sche ed en tge dimensiun ch'il plant è giustifitgà.
-Art.
-
-16
-
-2. per motivs da giustia
-
-Sche las circumstanzas giustifitgeschan quai po il derschader reducir l'obligaziun d'indemnisaziun dals commembers
-d'autoritads e funcziunaris, cunzunt en cas d'ina culpa leva u sch'il responsabel vegniss en las stretgas, sch'el stuess
-restituir tut il donn.
-
-Art.
-
-17
-
-VIII. Cas spezials
-1. responsabladad d'autoritads collegialas
-
-1 Per il donn chaschunà d'ina autoritad collegiala èn responsabels ils commembers participads persunalmain.
-2 La dimensiun da la responsabladad da mintga commember sa dat tenor il grad da sia culpa.
-3 Mintga commember ha il dretg da declerar a protocol ch'el n'haja betg approvà in conclus.
-
-Art.
-
-18
-
-2. responsabladad da plirs
-
-1 Sche pliras autoritads, plirs commembers d'autoritads u plirs funcziunaris han chaschunà communablamain il donn tras
-
-collavuraziun sapientiva, èn els responsabels a moda solidara.
-2 En tut ils ulteriurs cas è mintgin dad els responsabel per la part che correspunda al grad da sia culpa.
-3 En cas da responsabladad solidara decida il derschader tenor ses appreziar, sche ed en tge dimensiun ch'ils
-
-participads han il dretg da regress in cunter l'auter.
-Art.
-
-19
-
-IX. Procedura
-1. intervenziun
-
-Ils commembers d'autoritads e funcziunaris ch'èn smanatschads dal regress han il dretg d'intervenziun en la procedura
-da la terza persuna donnegiada cunter la corporaziun da dretg public. 11
-Art.
-
-20
-
-2. dretgira cumpetenta
-
-1 Tut ils plants or da questa lescha vegnan exequids en la procedura civila. 12
-2 13 Medemamain valan per la cumpetenza giudiziala las disposiziuns da la procedura civila, però cun l'excepziun che
-
-plants che vegnan purtads cunter la regenza, la dretgira administrativa, las dretgiras districtualas e las autoritads
-cirquitalas sco er cunter singuls commembers da questas autoritads ston vegnir decidids da la dretgira chantunala e
-plants che vegnan purtads cunter la dretgira chantunala u cunter singuls da ses commembers ston vegnir decidids dal
-tribunal federal.
-3 Sch'ina violaziun da l'obligaziun d'uffizi è object d'in process penal, po la dretgira penala giuditgar las pretensiuns
-
-patrimonialas sin via d'adesiun. 14
-Art.
-
-21
-
-X. Disposiziuns finalas
-1. dretg subsidiar
-
-Uschenavant che questa lescha na fa naginas prescripziuns, vegn applitgà en moda subsidiara il chapitel dal dretg
-d'obligaziuns davart ils acts illegals (art. 41 ss. 15 ).
-Art.
-
-22
-
-2. resalva da dretg federal e chantunal
-
-1 La responsabladad dal stadi envers persunas messas senza motiv en arrest d'inquisiziun, previsa tras l'artitgel 83 da la
-
-lescha introductiva tar il cudesch penal 16 , na vegn betg tutgada da questa lescha.
-2 Resalvadas èn er las prescripziuns dal dretg federal che prevesan ina responsabladad patrimoniala da las autoritads e
-
-dals funcziunaris per lur funcziuns uffizialas, sco er ina responsabladad dal chantun, dals circuls e da las vischnancas
-per lur autoritads e lur funcziunaris. 17
-Art.
-
-23
-
-3. aboliziun dal dretg vertent
-
-La lescha davart la responsabladad da las autoritads, dals funcziunaris e dals emploiads publics dals 16 da november
-1902 18 sco er tut las prescripziuns chantunalas che stattan en cuntradicziun cun la lescha preschenta, vegnan abolidas
-cun sia entrada en vigur.
-Art.
-
-24
-
-4. entrada en vigur
-
-Questa lescha entra en vigur cun sia acceptaziun dal pievel.
-annotaziun finala
-1
-
-M dals 13 da mars 1942, 1; PCG primavaira 1944, 320, 336, 361
-
+Per donns che resultan or da la procedura da legislaziun n'exista nagina
+responsabladad dal stadi.
 2
 
-areguard emploiads dal chantun vesair ils art. 28 ss. da l'ordinaziun dal persunal, DG 170.400
+Art. 8
+1
+Il dretg sin l'indemnisaziun surannescha suenter in onn a partir dal di che
+la persuna donnegiada è vegnida a savair dal donn u da la persuna che sto
+pajar l'indemnisaziun, en mintga cas dentant suenter la scadenza da diesch
+onns dapi il di che l'acziun donnegianta ha gì lieu.
+2
+Sch'il plant vegn deducì d'in act chastiabel, per il qual il dretg penal prescriva ina surannaziun pli lunga, vala questa surannaziun er per la pretensiun civila.
+Art. 9
+Sche pliras instituziuns publicas han donnegià communablamain ed illegalmain ina terza persuna, stattan ellas bunas en moda solidara.
+
+III.
+
+Surannaziun
+
+Pliras instituziuns
+publicas
+
+Responsabladad dals organs e da las persunas ch'èn en
+lur servetsch
+
+Art. 10
+Il dretg direct da la terza persuna donnegiada da purtar plant cunter ils organs fallibels e cunter las persunas falliblas è exclus.
+
+Exclusiun dal
+dretg direct da
+purtar plant
+
+Art. 11
+Ils organs e las persunas ch'èn en il servetsch da las instituziuns publicas
+stattan buns envers quellas per il donn ch'els e ch'ellas chaschunan illegalmain cun violar intenziunadamain u per greva negligientscha lur obligaziun uffiziala tar l'execuziun da lur activitads uffizialas.
+
+Donnegiar las
+instituziuns
+publicas
+
+Art. 12
+1
+Per donns che vegnan chaschunads communablamain stattan ils organs
+da las instituziuns publicas e las persunas ch'èn en lur servetsch buns communablamain.
+2
+Ils dretgs vegnan fatgs valair a norma da la culpa.
+
+Donns che vegnan chaschunads
+communablamain
+
+1-7-2007
 
 3
 
-integraziun tenor il conclus dal pievel dals 12 da mars 2000; M dals 23 da favrer 1999, 57; PCG 1999/2000, 179 (emprima
-lectura), 417 (segunda lectura)
+170.050
+
+Lescha davart la responsabladad dal stadi (LRS)
+
+Reducziun da la
+pretensiun d'indemnisaziun,
+renunzia
+
+Art. 13
+La pretensiun d'indemnisaziun po vegnir reducida u i po vegnir renunzià
+dal tuttafatg a tala, sche la persuna ch'è obligada da star buna vegniss en
+las stretgas en cas ch'ella stuess indemnisar l'entir donn.
+
+Cumpetenza e
+procedura
+
+Surannaziun
+
+Art. 14
+1
+Dretgs che resultan da questa lescha cunter organs da las instituziuns publicas e cunter persunas ch'èn en lur servetsch vegnan giuditgads da la
+dretgira administrativa en la procedura da plant.
+2
+Il plant d'adesiun en il senn dals artitgels 129 ss. da la procedura
+penala 1) è admissibel.
+Art. 15
+Il dretg da prender regress surannescha suenter la scadenza d'in onn dapi
+che la responsabladad è vegnida eruida tras ina sentenzia giudiziala u tras
+in'enclegientscha giudiziala, en mintga cas dentant suenter la scadenza da
+tschintg onns dapi la constataziun u dapi la renconuschientscha da la responsabladad.
+
+IV.
+Aboliziun
+da relaschs
+
+Midada dal dretg
+vertent
+
+Disposiziuns finalas
+
+Art. 16
+Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da
+dretg public dals 29 d'october 1944 2).
+Art. 17
+Cun l'entrada en vigur da questa lescha vegnan midadas las leschas qua
+sutvart sco suonda:
+1.
+
+Lescha introductiva tar il cudesch civil svizzer dals 12 da zercladur
+1994 (LItCCS, DG 210.100)
+Art. 163 cifra 1
+abolì
+
+1) DG 350.000
+2) vDG 57 e CUL 1994, 3001
 
 4
 
-versiun tenor l'art. 51 da la lescha davart il notariat, DG 210.300; entrà en vigur il 1. da matg 2005
+1-7-2007
+
+Lescha davart la responsabladad dal stadi (LRS)
+2.
+
+170.050
+
+Lescha davart il notariat dals 18 d'october 2004 (DG 210.300)
+Art. 43 al. 1 fin 3
+Per donns ch'èn vegnids chaschunads illegalmain en il rom d'ina activitad notariala stat buna respectivamain bun:
+1. il chantun tar persunas da notariat patentadas sco er tar administraturas e tar administraturs dal register funsil;
+2. il circul tar notaras cirquitalas e tar notars cirquitals;
+3. la vischnanca tar chanzlistas communalas e tar chanzlists communals.
+2
+Dal rest sa drizza la responsabladad da dretg patrimonial tenor las
+disposiziuns da la lescha chantunala davart la responsabladad dal stadi.
+3
+Il chantun ed ils circuls s'assicureschan cunter pretensiuns d'indemnisaziun che vegnan fatgas valair cunter els pervia da l'activitad notariala da las persunas da notariat. Lur responsabladad persunala na
+vegn betg conassicurada.
+1
+
+3.
+
+Lescha davart la giurisdicziun administrativa dals 31 d'avust 2006
+(LGA, DG 370.100)
+Art. 63 al. 1 lit. c
+c) pretensiuns d'indemnisaziun che resultan da la lescha davart la
+responsabladad dal stadi;
+las literas c – f daventan las literas d – g
+
+4.
+
+Lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials
+dals 22 da settember 2002 (LLSS, DG 432.000)
+Art. 17
+abolì
+
+Art. 18
+Per las proceduras ch'èn pendentas il mument che questa lescha entra en
+vigur vala la procedura tenor il dretg vertent.
+Art. 19
+1
+Questa lescha è suttamessa al referendum facultativ 1).
+2
+La regenza fixescha il termin da l'entrada en vigur 2).
+
+Dretg transitoric
+
+Referendum ed
+entrada en vigur
+
+1) il termin da referendum è scadì ils 14 da mars 2007 senza ch'el saja vegnì duvrà
+2) messa en vigur cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
+
+1-7-2007
 
 5
-
-concernent il dretg da regress dal chantun vesair l'art. 19 (cassa da pensiun) e l'art. 61 al. 3 e 4 (assicuranza da spargn)
-da l'ordinaziun davart la cassa da pensiun, DG 170.450, sco er l'art. 64 al. 6 (cassa da spargn per emploiads auxiliars)
-da l'ordinaziun dal persunal, DG 150.410
-
-6
-
-versiun tenor l'art. 51 da la lescha davart il notariat, DG 210.300; entrà en vigur il 1. da matg 2005
-
-7
-
-integraziun tenor l'art. 51 da la lescha davart il notariat, DG 210.300; entrà en vigur il 1. da matg 2005
-
-8
-
-integrà tras l'art. 163 cifra 1 LItCCS, DG 210.100
-
-9
-
-CS 220
-
-10
-
-concernent la surannaziun en il dretg penal vesair ils art. 70 ss. e 109 CP, CS 311.0
-
-11
-
-tenor l'art. 49 PC, DG 320.000
-
-12
-
-DG 320.000
-
-13
-
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
-
-14
-
-vesair ils art. 129 ss. PP, DG 350.000
-
-15
-
-CS 220
-
-16
-
-ussa art. 161 PP, DG 350.000
-
-17
-
-vesair en spezial ils art. 42 (organs dal stadi civil), 426 ss. (organs d'avugadia) e 955 (register funsil) CCS, CS 210, l'art.
-928 DO (register da commerzi), CS 220, sco er ils art. 5 ss. LSC, CS 281.1, e la lescha federala davart la
-responsabladad da la confederaziun sco er dals commembers da sias autoritads e da ses funcziunaris, CS 170.32, e
-l'ordinaziun executiva correspundenta, CS 170.321
-
-18
-
-CUL VI, 276

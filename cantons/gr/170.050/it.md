@@ -1,367 +1,284 @@
 ---
 jurisdiction: "GR"
 number: "170.050"
-title: "Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich- rechtlichen Körperschaften"
+title: "Gesetz über die Staatshaftung"
 lang: "it"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/50285/it"
+version: "2007-05-01"
+source: "https://www.lexfind.ch/tolv/50297/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
 format: "pdf"
 ---
 
-170.050 Legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico
-accettata dal Popolo il 29 ottobre 1944 1
-Art.
+170.050
+
+Legge sulla responsabilità dello Stato (LRS)
+del 5 dicembre 2006
+Il Gran Consiglio del Cantone dei Grigioni 1),
+visti gli art. 26 e 31 della Costituzione cantonale 2);
+visto il messaggio del Governo del 22 agosto 2006 3),
+decide:
+
+I.
+
+Disposizioni generali
+
+Art. 1
+1
+Campo
+Sono soggetti alla presente legge:
+d'applicazione
+a) il Cantone, i distretti, i circoli e i comuni, nonché gli altri enti di diritto pubblico e i loro istituti autonomi (enti pubblici);
+b) gli organi di questi enti pubblici;
+c) le persone al servizio di questi enti pubblici nell'esercizio delle attività di servizio.
+2
+Sono fatte salve le disposizioni in materia di responsabilità civile del Codice delle obbligazioni per attività professionali, nonché le disposizioni
+speciali in materia di responsabilità civile di altre leggi.
+3
+Per quanto la presente legge non contenga alcuna norma, si applicano le
+disposizioni della sezione del Codice delle obbligazioni sulle obbligazioni
+derivanti da atti illeciti (art. 41 e segg.) 4).
+Art. 2
+1
+Sono considerati organi (art. 1 cpv. 1 lett. b) le autorità di questi enti Concetti
+pubblici e i tribunali.
+2
+Sono considerate persone al servizio di questi enti pubblici (art. 1 cpv. 1
+lett. c):
+a) tutte le persone che si trovano in un rapporto di lavoro con essi;
+b) le persone alle quali questi hanno delegato l'adempimento di compiti.
+
+1) PGC 2006/2007, 665
+2) CSC 110.100
+3) Pagina 1347
+4) RS 220
+
+1.7.2008
 
 1
 
-I. Campo d'applicazione
-1. Della materia
+170.050
 
-1 Le autorità e i funzionari del Cantone, dei distretti, dei circoli e dei comuni nonché delle altre corporazioni di diritto
+Legge sulla responsabilità dello Stato (LRS)
 
-pubblico e degli istituti autonomi hanno l'obbligo di adempiere coscienziosamente i doveri loro imposti dalla Costituzione
-e dalla legge come anche da altre prescrizioni ossia pure da disposizioni particolari.
-2 Per la violazione dei loro doveri d'uffizio essi sono responsabili secondo le disposizioni di questa legge.
-3 La responsabilità penale è giudicata secondo il diritto penale della Confederazione e del Cantone.
-4 Per la responsabilità disciplinare valgono le prescrizioni delle rispettive leggi ed emanazioni speciali. 2
+II.
+Danni illeciti
 
-Art.
+Danni leciti
 
-1a 3
+Riparazione
+morale
 
-Parificazione dei sessi
+Competenza e
+procedura
 
-Le designazioni di persona, funzione e professione contenute nella presente legge si riferiscono ad entrambi i sessi, per
-quanto dal senso della legge non risulti altrimenti.
-Art.
+Riduzione ed
+esclusione del
+diritto
 
+Responsabilità dell'ente pubblico
+
+Art. 3
+Gli enti pubblici rispondono per danni causati illecitamente a terzi da
+parte dei loro organi e delle persone al loro servizio nell'esercizio delle
+attività di servizio.
+Art. 4
+1
+Gli enti pubblici rispondono per danni causati lecitamente, se a singole o
+poche persone viene causato un danno eccessivamente grave e non si può
+pretendere che il danneggiato si assuma il danno.
 2
-
-2. Delle persone
-
-Valgono quali funzionari a sensi di questa legge tutte le persone chiamate a esercitare funzioni ufficiali in virtù di un atto
-di diritto pubblico.
-Art.
-
+La responsabilità degli enti pubblici per atti leciti viene meno segnatamente se:
+a) gli enti pubblici hanno agito a fini professionali;
+b) il danneggiato ha provocato il danno con il proprio agire.
 3
-
-II. Immunità parlamentare
-
-I membri del Gran Consiglio non sono responsabili per le opinioni espresse né per il loro voto dato sia in sede
-parlamentare come in sede commissionale.
-Art.
-
-4
-
-III. Responsabilità dei funzionari verso le corporazioni
-1. Verso il Cantone e i distretti
-
-Le autorità e i funzionari del Cantone, degli istituti cantonali e dei distretti sono responsabili verso i medesimi del danno
-cagionato da violazione o per negligenza colpevole dei loro doveri di servizio.
-Art.
-
-5
-
-2. Verso le altre corporazioni
-
-1 Le autorità e i funzionari dei circoli, dei comuni e delle altre corporazioni ed istituti autonomi di diritto pubblico sono
-
-responsabili verso i medesimi del danno cagionato con intenzione o grave violazione o negligenza dei loro doveri di
-servizio.
-2 I circoli, i comuni e le altre corporazioni autonome di diritto pubblico possono estendere in via legislativa o statutaria la
-
-responsabilità delle loro autorità e dei loro funzionari anche alla negligenza leggera.
-Art.
-
-5bis 4
-
-Responsabilità dei funzionari notarili
-
-I notai con patente e gli ufficiali del registro fondiario nella loro qualità di funzionari notarili rispondono nei confronti del
-Cantone per ogni danno causato in modo abusivo e colposo.
-Art.
-
-6
-
-3. Responsabilità di incapaci di discernimento
-
-I membri di autorità e i funzionari possono essere, per ragioni di equità, chiamati a rispondere totalmente o parzialmente
-del danno causato anche in caso di posteriore constatazione d'incapacità di discernimento.
-Art.
-
-7
-
-4. Copertura del danno
-
-1 A coprire il danno servono in prima linea le cauzioni ufficiali e le altre prestazioni di sicurezza.
-2 Pretese salariali e altri pagamenti consimili vi possono essere conteggiati.
-3 La corporazione danneggiata che ha versato contributi ad una cassa d'assicurazione per la persona tenuta a risarcirle il
-
-danno sofferto, è inoltre legittimata a rivendicare il suo diritto sull'avere presso tale cassa, sia esso in forma di rendita
-corrente o acquisita in eredità, di denaro o risparmio, di somma globale e titolo di accomodamento, di valori di riscatto
-ecc. 5
-Art.
-
-8
-
-IV. Responsabilità delle corporazioni
-1. Del Cantone e dei distretti
-
-Il Cantone, gli istituti cantonali e i distretti hanno l'obbligo di risarcire il danno illecitamente cagionato a terzi dalle loro
-autorità e dai loro funzionari nell'esercizio del proprio servizio, sia con intenzione oppure per negligenza.
-Art.
-
-9
-
-2. Delle altre corporazioni
-
-1 I circoli, i comuni e le altre corporazioni ed istituti autonomi di diritto pubblico hanno l'obbligo di risarcire il danno
-
-cagionato a terzi dalle loro autorità e dai loro funzionari nell'esercizio del proprio servizio sia con intenzione o per
-negligenza grave.
-2 Essi possono tanto in via legislativa come statutaria estendere la propria responsabilità anche alla negligenza leggera.
-
-Art.
-
-9bis
-
-Responsabilità negli affari notarili
-
-1 6 Il Cantone è tenuto a risarcire a terzi danni causati in modo abusivo e colposo da notai con patente e da ufficiali del
-
-registro fondiario nella loro qualità di funzionari notarili all'atto di eseguire documentazioni pubbliche.
-2 I circoli sono responsabili in egual misura all'atto di far eseguire documentazioni pubbliche da parte dei notai di circolo.
-3 7 I comuni sono responsabili in egual misura all'atto di far eseguire legalizzazioni da parte dei segretari comunali.
-
-Art.
-
-10
-
-3. Riparazione
-
-Ricorrendo le premesse di cui all'articolo 49 del Codice delle obbligazioni 8 , le corporazioni di diritto pubblico sono tenute
-anche a prestazioni a titolo di riparazione.
-Art.
-
-11
-
-4. Esclusione del diritto a far causa direttamente
-
-Il diritto di terzi a promuovere direttamente causa contro le autorità e i funzionari colpevoli del danno loro causato è
-escluso.
-Art.
-
-12
-
-V. Regresso
-
-1 Alle corporazioni di diritto pubblico è riconosciuto il diritto di regresso nei confronti delle loro autorità e funzionari.
-2 In ciò essi hanno diritto di rivalersi a copertura delle loro pretese sui valori patrimoniali del membro dell'autorità o del
-
-funzionario colpevoli ai sensi dell'articolo 7.
-3 Lo stesso diritto di regresso delle corporazioni di diritto pubblico esiste nei confronti dei loro rappresentanti nel consiglio
-
-di amministrazione e nell'ufficio controllo di società par azioni e di società cooperative e sensi degli articoli 762 e 926 del
-Codice delle obbligazioni.
-Art.
-
-13
-
-I. Prescrizione
-1. Della responsabilità
-
-1 Il diritto al risarcimento si prescrive entro un anno dal giorno in cui il danneggiato è venuto a conoscenza del danno, ad
-
-ogni modo una volta trascorsi dieci anni dal giorno in cui avvenne la violazione dei doveri d'ufficio che cagionò il danno.
-2 Se però la causa è fondata su reato penale per il quale il diritto penale 9 prescrive una prescrizione più lunga,
-
-quest'ultima vale anche per la pretesa civile.
-Art.
-
-14
-
-2. Del regresso
-
-Il diritto di regresso delle corporazioni pubbliche di fronte ai membri delle autorità e dei funzionari si prescrive dopo un
-anno dalla dichiarazione di responsabilità della rispettiva corporazione di diritto pubblico in forza di sentenza giudiziaria o
-di accomodamento giudiziario ed in ogni modo decorsi dieci anni dalla determinazione o riconoscimento delle
-responsabilità.
-Art.
-
-15
-
-VII. Riduzione della responsabilità da parte del giudice
-1. Con concolpevolezza del danneggiato
-
-Quando il danneggiato ha tralasciato di valersi dei rimedi di legge o di altri ausili legali che avrebbero potuto evitare o
-riparare il danno, il giudice decide secondo il suo libero apprezzamento se si deve proteggere la causa e in quale
-misura.
-Art.
-
-16
-
-2. Per ragioni di equità
-
-Quando ciò sia giustificato dalle circostanze, il giudice può ridurre l'obbligo di risarcimento dei membri delle autorità e dei
-funzionari, particolarmente quando si tratta di colpa leggera o quando colui che è tenuto a risarcire il danno verrebbe a
-cadere nel bisogno con la riparazione di tutto il danno.
-
-Art.
-
-17
-
-VIII. Casi speciali
-1. Responsabilità di autorità collegiali
-
-1 Per il danno cagionato da un'autorità collegiale sono personalmente responsabili i membri della medesima.
-2 La misura della responsabilità di ogni singolo membro è determinata dal grado della sua colpa.
-3 Ogni membro è in diritto di dichiarare a protocollo di non avere dato la sua adesione ad una deliberazione.
-
-Art.
-
-18
-
-2. Responsabilità di più partecipanti
-
-1 Se più autorità o membri di autorità o funzionari sono colpevoli insieme del danno cagionato con la loro saputa
-
-collaborazione, i medesimi sono responsabili in solido.
-2 In tutti gli altri casi ognuno di loro è responsabile per la parte corrispondente al grado della sua colpa.
-3 In caso di responsabilità solidale il giudice determina secondo il suo libero apprezzamento se e in quale misura i
-
-partecipanti hanno fra loro un diritto di regresso.
-Art.
-
-19
-
-IX. Procedura
-1. Intervento
-
-Nella causa del danneggiato contro la rispettiva corporazione pubblica ai membri dell'autorità ed ai funzionari minacciati
-dal regresso è riconosciuto il diritto di intervento. 10
-Art.
-
-20
-
-2. Foro competente
-
-1 Tutte le cause fondate su questa legge sono trattate a norma della procedura civile. 11
-2 12 Parimenti valgono le disposizioni del codice di procedura civile per la competenza del foro, tuttavia con l'eccezione
-
-che le cause promosse contro il Governo, il Tribunale amministrativo, i tribunali distrettuali e le autorità di circolo nonché
-contro singoli membri di queste autorità, vanno giudicate dal Tribunale cantonale e le cause dirette contro quest'ultimo o
-contro singoli suoi membri sono giudicate dal Tribunale federale.
-3 Se la violazione di un dovere d'ufficio forma oggetto di un processo penale, il tribunale penale può giudicare
-
-adesivamente sulle pretese di diritto reale. 13
-Art.
-
-21
-
-X. Disposizioni finali
-1. Diritto sussidiario
-
-In quanto la legge presente non contenga nessuna prescrizione, il capo secondo del codice delle obbligazioni su gli atti
-illeciti (art. 41 sgg. 14 ) vi trova applicazione complementare.
-Art.
-
-22
-
-2. Riserva del diritto federale e cantonale
-
-1 La responsabilità dello Stato prevista all'articolo 83 della legge d'introduzione al codice penale svizzero 15 di fronte a
-
-chi è tratto in arresto preventivo infondatamente non è toccata dalla presente legge.
-2 Restano pure riservate le prescrizioni del diritto federale che prevedono la responsabilità di diritto reale delle autorità e
-
-dei funzionari per gli atti commessi nell'esercizio delle loro funzioni ufficiali, nonché la responsabilità del Cantone, dei
-circoli e dei comuni per le loro autorità e i loro funzionari. 16
-Art.
-
-23
-
-3. Abrogazione di diritto vecchio
-
-La legge sulla responsabilità delle autorità, di funzionari ed impiegati pubblici del 16 novembre 1902 17 , come tutte le
-prescrizioni cantonali incompatibili con le disposizioni della presente legge sono abrogate con l'entrata in vigore di
-quest'ultima.
-Art.
-
-24
-
-4. Entrata in vigore
-
-La presente legge entra in vigore con la sua accettazione da parte del Popolo.
-Note finali
+Laddove esistono regolamentazioni di leggi speciali, queste hanno la
+precedenza.
+Art. 5
+Gli enti pubblici sono tenuti ad assumersi anche prestazioni a titolo di riparazione morale, se sono soddisfatti i relativi presupposti (art. 49 CO) 1).
+Art. 6
+Il Tribunale amministrativo giudica nella procedura d'azione i diritti risultanti dalla presente legge.
+2
+Le parti sono tenute ad esporre al Tribunale la fattispecie della vertenza.
+Il Tribunale pone alla base della sua procedura soltanto dati di fatto fatti
+valere tempestivamente.
 1
 
-M del 13 mar. 1942, 1; PGC della primavera 1944, 320, 336, 361
+Art. 7
+1
+Quando il danneggiato ha tralasciato di avvalersi dei rimedi giuridici o di
+altri ausili giuridici che avrebbero potuto evitare, ridurre o riparare il
+danno, il Tribunale decide secondo il suo libero apprezzamento se si
+debba proteggere l'azione e in quale misura.
+2
+Se una disposizione, una decisione o una sentenza vengono modificate
+nella procedura d'impugnazione o nella procedura di vigilanza, l'ente pubblico risponde soltanto in caso d'intenzionalità o di negligenza grave
+dell'istanza inferiore.
+3
+Per danni sorti in seguito ad un'informazione sbagliata gli enti pubblici
+rispondono soltanto in caso d'intenzionalità e di negligenza grave.
+
+1) RS 220
 
 2
 
-Per i funzionari (collaboratori) del Cantone vedi gli art. 28 sgg. OP, CSC 170.400
+1.7.2008
 
-3
-
-Introduzione giusta decreto popolare del 12 mar. 2000; M del 23 feb. 1999, 57; PGC 1999/2000, 179 (1a lettura), 417 (2a
-lettura)
+Legge sulla responsabilità dello Stato (LRS)
 
 4
 
-Testo giusta art. 51 della legge sul notariato, CSC 210.300; entrato in vigore il 1° mag. 2005
+170.050
+
+Lo Stato non risponde per danni sorti dalla procedura legislativa.
+
+Art. 8
+1
+Il diritto al risarcimento del danno si prescrive entro un anno dal giorno Prescrizione
+in cui il danneggiato è venuto a conoscenza del danno e della persona tenuta al risarcimento, in ogni caso una volta trascorsi dieci anni dal giorno
+dell'atto che ha causato il danno.
+2
+Se l'azione deriva da un atto punibile per il quale il diritto penale prevede
+una prescrizione più lunga, questa si applica anche all'azione civile.
+Art. 9
+Qualora diversi enti pubblici abbiano causato in comune e illecitamente Diversi enti
+pubblici
+un danno ad un terzo, essi rispondono solidalmente.
+
+III.
+
+Responsabilità degli organi e delle persone al loro
+servizio
+
+Art. 10
+È escluso il diritto d'azione diretta del terzo danneggiato contro gli organi Esclusione del
+diritto d'azione
+e le persone colpevoli.
+diretta
+Art. 11
+Gli organi e le persone al servizio degli enti pubblici rispondono nei con- Danno causato
+fronti di questi ultimi per il danno causato illecitamente, violando inten- all'ente pubblico
+zionalmente o per negligenza grave il loro obbligo di servizio nell'esercizio delle attività di servizio.
+Art. 12
+1
+Per un danno causato in comune gli organi degli enti pubblici e le per- Danno causato in
+comune
+sone al loro servizio rispondono in comune.
+2
+Le pretese vengono fatte valere in base alla colpa.
+Art. 13
+La pretesa di risarcimento può essere ridotta o vi si può rinunciare com- Riduzione della
+di risarcipletamente, se con il risarcimento dell'intero danno il responsabile verreb- pretesa
+mento, rinuncia
+be a trovarsi in una situazione di bisogno.
+Art. 14
+1
+Il Tribunale amministrativo giudica nella procedura d'azione le pretese Competenza e
+risultanti dalla presente legge nei confronti degli organi di enti pubblici e procedura
+di persone al loro servizio.
+
+1.7.2008
+
+3
+
+170.050
+
+Legge sulla responsabilità dello Stato (LRS)
+
+2
+
+Prescrizione
+
+È ammessa l'azione adesiva ai sensi dell'art. 129 e segg. LGP 1).
+
+Art. 15
+Il diritto di regresso si prescrive entro un anno dall'accertamento della responsabilità mediante sentenza giudiziaria o transazione giudiziale, in
+ogni caso una volta trascorsi cinque anni dall'accertamento o dal riconoscimento della responsabilità.
+
+IV.
+Abrogazione di
+atti normativi
+
+Modifica del
+diritto previgente
+
+Disposizioni finali
+
+Art. 16
+Con l'entrata in vigore della presente legge è abrogata la legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto
+pubblico del 29 ottobre 1944 2).
+Art. 17
+Con l'entrata in vigore della presente legge le seguenti leggi sono modificate come segue:
+1.
+
+Legge d'introduzione al Codice civile svizzero del 12 giugno 1994
+(LICC, CSC 210.100)
+Art. 163 n. 1
+Abrogato
+
+2.
+
+Legge sul notariato del 18 ottobre 2004 (CSC 210.300)
+Art. 43 cpv. da 1 a 3
+1
+Per danni causati illecitamente nell'ambito di un'attività notarile
+risponde:
+1. il Cantone per notai con patente e per gli ufficiali del registro
+fondiario;
+2. il circolo per i notai di circolo;
+3. il comune per i segretari comunali.
+2
+Per il resto, la responsabilità di diritto patrimoniale si conforma
+alle disposizioni della legge cantonale sulla responsabilità dello
+Stato.
+
+1) CSC 350.000
+2) aRB 57 e AGS 1994, 3001
+
+4
+
+1.7.2008
+
+Legge sulla responsabilità dello Stato (LRS)
+
+170.050
+
+3
+Il Cantone e i circoli si assicurano contro pretese di risarcimento
+danni sollevate nei loro confronti a causa dell'attività dei notai.
+Viene coassicurata la responsabilità personale di questi ultimi.
+
+3.
+
+Legge sulla giustizia amministrativa del 31 agosto 2006 (LGA,
+CSC 370.100)
+Art.
+c)
+
+63 cpv. 1 lett. c
+pretese di indennizzo risultanti dalla legge sulla responsabilità dello Stato;
+Le lett. c - f diventano lett. d - g
+4.
+
+Legge sugli istituti di formazione in ambito sanitario e sociale del
+22 settembre 2002 (LISS; CSC 432.000)
+Art. 17
+Abrogato
+
+Art. 18
+Per le procedure pendenti al momento dell'entrata in vigore della presente Diritto transitorio
+legge fa stato la procedura secondo il diritto previgente.
+Art. 19
+1
+La presente legge è soggetta a referendum facoltativo 1).
+2
+Il Governo stabilisce la data dell'entrata in vigore 2).
+
+Referendum ed
+entrata in vigore
+
+1) Il termine di referendum è scaduto inutilizzato il 14 mar. 2007
+2) Posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
+
+1.7.2008
 
 5
-
-Per il diritto di regresso del cantone vedi la OPC: art. 19 (cassa pensioni) e art. 61 cpv. 3 e 4 (assicurazione dei depositi
-a risparmio), CSC 170.450, e la OP: art. 64 cpv. 6 (cassa risparmio degli avventizi), 150.410
-
-6
-
-Testo giusta art. 51 della legge sul notariato, CSC 210.300; entrato in vigore il 1° mag. 2005
-
-7
-
-Introduzione giusta art. 51 della legge sul notariato, CSC 210.300; entrata in vigore il 1° mag. 2005
-
-8
-
-RS 220
-
-9
-
-Per la prescrizione nel diritto penale vedi gli art. 70 sgg. e 109 CP, RS 311.0
-
-10
-
-Conforme all'art. 49 CPC, CSC 320.000
-
-11
-
-CSC 320.000
-
-12
-
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all‘art. 10.
-
-13
-
-Vedi gli art. 129 sgg. LGP, CSC 350.000
-
-14
-
-RS 220
-
-15
-
-Vedi ora l'art. 161 LGP, CSC 350.000
-
-16
-
-Vedi specialmente il codice civile: art. 42 (ufficiali dello stato civile), art. 426 sgg. (organi di tutela) e art. 955 (ufficiali
-del registro fondiario), RS 210, l'art. 928 CO (registro di commercio), RS 220, gli art. 5 sgg. della LF sulla esecuzione e
-sul fallimento, RS 281.1, la LF sulla responsabilità, RS 170.32, e la relativa OE, RS 170.321
-
-17
-
-RC VI, 285
