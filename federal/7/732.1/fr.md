@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Loi du 21 mars 2003 sur l'énergie nucléaire (LENu)"
 short: "LENu"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20070101-fr-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20070501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’énergie nucléaire
 732.1
 
 (LENu)
-du 21 mars 2003 (Etat le 13 juin 2006)
+du 21 mars 2003 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 90 de la Constitution1,
@@ -2254,11 +2254,8 @@ dans une requête, donne des indications fausses ou incomplètes alors
 qu’elles sont essentielles pour l’octroi de l’autorisation, ou utilise une telle
 requête rédigée par un tiers;
 
-c.
-
-déclare de manière inexacte des articles nucléaires ou des déchets radioactifs
-ou ne les déclare pas à l’importation, à l’exportation ou au transit;
-
+c.27 ne déclare pas ou déclare de manière inexacte des articles nucléaires ou des
+déchets radioactifs destinés à l’importation, à l’exportation ou au transit;
 d.
 
 personnellement ou par personne interposée, livre, transmet ou procure à
@@ -2284,6 +2281,11 @@ assortie d’une amende de 5 millions de francs au plus.
 3 Si l’auteur de l’infraction agit par négligence, il sera puni de l’emprisonnement de
 
 six mois au plus ou d’une amende de 100 000 francs au plus.
+
+27
+
+Nouvelle teneur selon le ch. 13 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RS 631.0).
 
 31
 
@@ -2400,7 +2402,7 @@ Art. 94
 
 Infractions commises dans les entreprises
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif27
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif28
 s’applique aux infractions mentionnées dans la présente loi.
 Art. 95
 
@@ -2420,14 +2422,14 @@ Prescription des contraventions
 Les contraventions à la présente loi se prescrivent par cinq ans. L’action pénale est
 en tout cas prescrite lorsque le délai ordinaire est dépassé de moitié.
 
-27
+28
 
 RS 313.0
 
 33
 
 732.1
-Art. 9728
+Art. 9729
 
 Energie
 
@@ -2437,19 +2439,19 @@ Indépendamment du fait qu’une personne est punissable ou non, le juge prononc
 confiscation des objets concernés si aucune garantie ne peut être donnée quant à leur
 utilisation ultérieure conforme au droit. Les objets ainsi que le produit éventuel de
 leur vente sont dévolus à la Confédération, sous réserve de l’application de la loi
-fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées29.
-Art. 9830
+fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées30.
+Art. 9831
 
 Confiscation de valeurs ou créances compensatrices
 
 Les valeurs confisquées et les créances compensatrices sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage
-des valeurs patrimoniales confisquées31.
+des valeurs patrimoniales confisquées32.
 Art. 99
 
 Rapport avec le code pénal
 
 Au surplus, la confiscation au sens des art. 97 et 98 de la présente loi est régie par
-les art. 58 et 59 du code pénal32.
+les art. 58 et 59 du code pénal33.
 Art. 100
 
 Juridiction, obligation de dénoncer
@@ -2459,7 +2461,7 @@ Juridiction, obligation de dénoncer
 la juridiction pénale fédérale.
 2 Les contraventions visées à l’art. 93 sont poursuivies et jugées par l’office. La pro-
 
-cédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif33.
+cédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif34.
 3 Les autorités chargées d’accorder les autorisations, les autorités de surveillance, les
 
 organes de police des cantons et des communes ainsi que les organes des douanes
@@ -2467,14 +2469,14 @@ sont tenus de dénoncer au Ministère public de la Confédération les infractio
 présente loi qu’ils découvrent ou dont ils ont connaissance dans l’exercice de leurs
 fonctions.
 
-28
-
 29
-30
 
+30
 31
+
 32
 33
+34
 
 34
 
@@ -2652,11 +2654,11 @@ Référendum et entrée en vigueur
 populaires «MoratoirePlus» et «Sortir du nucléaire» sont retirées ou rejetées.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 200534
-Ch. II 6 de l’annexe: 1er janvier 200535
+Date de l’entrée en vigueur: 1er février 200535
+Ch. II 6 de l’annexe: 1er janvier 200536
 
-34
 35
+36
 
 O du 10 déc. 2004 (RO 2004 5391)
 ACF du 10 nov. 2004 (RO 2004 4755)
@@ -2675,24 +2677,24 @@ I
 Sont abrogés:
 1.
 
-la loi du 23 décembre 1959 sur l’énergie atomique36;
+la loi du 23 décembre 1959 sur l’énergie atomique37;
 
 2.
 
-l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique37.
+l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique38.
 
 II
 Les actes législatifs ci-après sont modifiés comme suit:
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194338
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194339
 Art. 99, al. 1, let. e
 ...
 Art. 100, al. 1, let. u
 ...
 
-36
 37
 38
+39
 
 38
 
@@ -2717,20 +2719,20 @@ Loi sur l'énergie nucléaire
 
 732.1
 
-2. Code pénal39
+2. Code pénal40
 Art. 226bis
 ...
 Art. 226ter
 ...
-Art. 340, ch. 1, al. 440
+Art. 340, ch. 1, al. 441
 ...
 
 3. Loi du 18 mars 1983 sur la responsabilité civile
-en matière nucléaire41
+en matière nucléaire42
 Art. 16, al. 1, let. c à e
 ...
 
-4. Loi du 22 mars 1991 sur la radioprotection42
+4. Loi du 22 mars 1991 sur la radioprotection43
 Art. 2, al. 2 et 3
 ...
 Art. 3, let. a
@@ -2741,10 +2743,10 @@ Art. 26, al. 3
 ...
 Art. 27, titre et al. 2 à 4
 ...
-39
 40
 41
 42
+43
 
 RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 A l’entrée en vigueur de la modification du CP du 13 déc. 2002, cette disposition
@@ -2771,11 +2773,11 @@ Art. 46, al. 1
 Art. 47, al. 2 et 3
 ...
 
-5. Loi du 2 septembre 1999 régissant la taxe sur la valeur ajoutée43
+5. Loi du 2 septembre 1999 régissant la taxe sur la valeur ajoutée44
 Art. 29bis
 ...
 
-6. Loi du 26 juin 1998 sur l’énergie44
+6. Loi du 26 juin 1998 sur l’énergie45
 Art. 5bis
 ...
 Art. 7, al. 7
@@ -2783,8 +2785,8 @@ Art. 7, al. 7
 Art. 28, al. 1, let. abis
 ...
 
-43
 44
+45
 
 40
 
