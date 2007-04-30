@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Verordnung vom 14. September 2005 über das Eidgenössische Hochschulinstitut für Berufsbildung (EHB-Verordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20070101-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für Berufsbildung
 412.106.1
 
 (EHB-Verordnung)
-vom 14. September 2005 (Stand am 27. September 2005)
+vom 14. September 2005 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 4 des Berufsbildungsgesetzes vom
@@ -229,9 +229,9 @@ k.
 
 erfüllt weitere Aufgaben nach Massgabe der Geschäftsordnung.
 
-4 Im Übrigen erfüllt der EHB-Rat die Aufgaben nach den Artikeln 9, 15, 16, 21, 26,
+4 Im Übrigen erfüllt der EHB-Rat die Aufgaben nach den Artikeln 9, 15, 16, 18a, 21,
 
-33 und 34.
+26, 33 und 34.4
 Art. 12
 
 Direktorin oder Direktor
@@ -272,6 +272,8 @@ Angehörige des Hochschulinstituts sind:
 
 4
 
+4
+
 a.
 
 die Mitglieder der Hochschulleitung;
@@ -295,6 +297,9 @@ das administrative und das technische Personal;
 f.
 
 die Studierenden.
+
+Fassung gemäss Anhang Ziff. 4 der V vom 2. Mai 2007 über das paritätische Organ des
+Vorsorgewerks Bund (SR 172.220.141).
 
 EHB-Verordnung
 
@@ -322,7 +327,7 @@ Arbeits- und Auftragsverhältnisse
 
 a.
 
-nach dem Bundespersonalgesetz vom 24. März 20004 (BPG) und
+nach dem Bundespersonalgesetz vom 24. März 20005 (BPG) und
 
 b.
 
@@ -336,7 +341,7 @@ BPG und dieser Verordnung weitere Ausführungsbestimmungen unter Vorbehalt der
 Genehmigung durch den Bundesrat.
 3 Der EHB-Rat ist zuständige Stelle nach Artikel 2 der Bundespersonalverordnung
 
-vom 3. Juli 20015 (BPV). Er ist ebenfalls zuständig für alle Entscheide betreffend
+vom 3. Juli 20016 (BPV). Er ist ebenfalls zuständig für alle Entscheide betreffend
 Funktionsbewertung und Einreihung nach den Artikeln 52–54 BPV sowie für die
 Regelung der Vergütungen nach Artikel 72 BPV.
 4 Wenn nichts anderes vereinbart ist, besteht mit den Lehrbeauftragten ein Auftrags-
@@ -353,17 +358,11 @@ Art. 18
 Berufliche Vorsorge
 
 Personen, die zur Hochschule in einem Arbeitsverhältnis stehen, sind bei der Pensionskasse des Bundes nach deren Gesetzgebung versichert. Das Hochschulinstitut
-ist Arbeitgeber nach Artikel 3 Buchstabe c des PKB-Gesetzes vom 23. Juni 20006.
-Art. 19
+ist Arbeitgeber nach Artikel 3 Buchstabe c des PKB-Gesetzes vom 23. Juni 20007.
 
-Rechte an Immaterialgütern
-
-1 Mit Ausnahme der Urheberrechte gehören dem Hochschulinstitut alle Rechte an
-
-Immaterialgütern, die von Personen, die zum Hochschulinstitut in einem Arbeitsverhältnis stehen, in Ausübung ihrer dienstlichen Tätigkeit und in Erfüllung ihrer vertraglichen Pflichten geschaffen worden sind.
-4
 5
 6
+7
 
 SR 172.220.1
 SR 172.220.111.3
@@ -372,9 +371,32 @@ SR 172.222.0
 5
 
 412.106.1
+Art. 18a8
 
 Spezialausbildung
 
+Paritätisches Organ des Vorsorgewerks
+
+1 Der
+
+EHB-Rat regelt die Zusammensetzung und das Wahlverfahren sowie die
+Organisation des paritätischen Organs für das Vorsorgewerk des Hochschulinstituts.
+Bei gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen
+gemeinsam fest.
+
+2 Zu Mitgliedern des paritätischen Organs dürfen nur fachkundige und zur Wahr-
+
+nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit möglich sollen die Geschlechter und Amtssprachen angemessen vertreten sein.
+3 Die Entschädigungen an die Mitglieder des paritätischen Organs werden von der
+
+Kassenkommission von PUBLICA festgelegt.
+Art. 19
+
+Rechte an Immaterialgütern
+
+1 Mit Ausnahme der Urheberrechte gehören dem Hochschulinstitut alle Rechte an
+
+Immaterialgütern, die von Personen, die zum Hochschulinstitut in einem Arbeitsverhältnis stehen, in Ausübung ihrer dienstlichen Tätigkeit und in Erfüllung ihrer vertraglichen Pflichten geschaffen worden sind.
 2 Bei Computerprogrammen, die von Personen, die zum Hochschulinstitut in einem
 
 Arbeitsverhältnis stehen, in Ausübung ihrer dienstlichen Tätigkeit und in Erfüllung
@@ -404,6 +426,17 @@ Tätigkeiten ausserhalb des Hochschulinstituts
 1 Die Dozentinnen und Dozenten können sich ausserhalb ihrer Anstellung in eige-
 
 nem Namen, auf eigene Rechnung und auf eigene Verantwortung beruflich betätigen, namentlich als Sachverständige.
+8
+
+6
+
+Eingefügt durch Anhang Ziff. 4 der V vom 2. Mai 2007 über das paritätische Organ des
+Vorsorgewerks Bund (SR 172.220.141).
+
+EHB-Verordnung
+
+412.106.1
+
 2 Für Tätigkeiten nach Absatz 1 haben die Dozentinnen und Dozenten auf Antrag
 
 der Direktorin oder des Direktors die Bewilligung des EHB-Rats einzuholen. Die
@@ -424,12 +457,6 @@ verfügt.
 2 Wählbar ist auch, wer besonders geeignet ist, namentlich wer eine mehr als fünf-
 
 jährige Lehrtätigkeit im Berufsbildungsbereich nachweist.
-
-6
-
-EHB-Verordnung
-
-412.106.1
 
 3. Abschnitt: Wissenschaftliche Mitarbeiterinnen und Mitarbeiter
 Art. 23
@@ -459,6 +486,13 @@ unter Berücksichtigung der bildungspolitischen Rahmenbedingungen mit seinen
 Leistungen und in betrieblicher Hinsicht zu erreichen hat. Er legt die Methoden und
 Kriterien fest, nach denen die Zielerreichung zu überprüfen ist.
 3 Er ist zeitlich und inhaltlich auf den Zahlungsrahmen des Bundes abgestimmt.
+
+7
+
+412.106.1
+
+Spezialausbildung
+
 4 Das Departement konsultiert die eidgenössische Berufsbildungskommission zu den
 
 Zielen, die die Leistungen festlegen.
@@ -476,17 +510,11 @@ Erreichung der Ziele.
 3 Die eidgenössische Berufsbildungskommission verfasst zuhanden des Bundesrats
 
 eine Stellungnahme.
-
-7
-
-412.106.1
 Art. 27
-
-Spezialausbildung
 
 Statistische Angaben
 
-Das Hochschulinstitut liefert dem Departement oder den vom Departement bezeichneten Stellen sämtliche Unterlagen und Angaben, die für den Vollzug des Bundesstatistikgesetzes vom 9. Oktober 19927 erforderlich sind.
+Das Hochschulinstitut liefert dem Departement oder den vom Departement bezeichneten Stellen sämtliche Unterlagen und Angaben, die für den Vollzug des Bundesstatistikgesetzes vom 9. Oktober 19929 erforderlich sind.
 Art. 28
 
 Immobilien
@@ -528,6 +556,16 @@ Möglichkeiten zur Eigenfinanzierung angemessen berücksichtigt.
 3 Der Bundesrat beantragt dem Parlament einen Zahlungsrahmen für die Dauer des
 
 Leistungsauftrags.
+9
+
+8
+
+SR 431.01
+
+EHB-Verordnung
+
+412.106.1
+
 4 Das Hochschulinstitut bemüht sich aktiv um Einnahmen und Drittmittel.
 
 Art. 30
@@ -549,19 +587,9 @@ Rechnungslegung
 1 Die Rechnungslegung des Hochschulinstituts stellt seine Vermögens-, Finanz- und
 
 Ertragslage vollständig dar.
-7
-
-8
-
-SR 431.01
-
-EHB-Verordnung
-
-412.106.1
-
 2 Sie folgt den allgemeinen Grundsätzen der Wesentlichkeit, der Verständlichkeit,
 
-der Stetigkeit und der Bruttodarstellung und richtet sich nach den im Finanzhaushaltsgesetz vom 6. Oktober 19898 genannten Rechnungslegungsstandards.
+der Stetigkeit und der Bruttodarstellung und richtet sich nach den im Finanzhaushaltsgesetz vom 6. Oktober 198910 genannten Rechnungslegungsstandards.
 Art. 32
 
 Reserven
@@ -594,29 +622,29 @@ mit Blick auf die Ausübung einer im öffentlichen Interesse liegenden Tätigkei
 
 a.
 
+10
+
 legt im Gebührenreglement die Gebührentarife fest unter Vorbehalt der
 Genehmigung durch den Bundesrat;
+[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff.11,
+1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7, 2001
+707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191, 2004 1633
+Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute: das BG vom
+7. Okt. 2005 (SR 611.0).
 
+9
+
+412.106.1
 b.
+
+Spezialausbildung
 
 bestimmt im Gebührenreglement, in welchen Fällen von der Erhebung kostendeckender Gebühren abgesehen wird unter Vorbehalt der Genehmigung
 durch den Bundesrat; dies betrifft namentlich die Studiengebühren der Bildungsgänge nach den Artikeln 6 und 8.
 
 4 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 20049 (AllgGV).
-
-8
-9
-
-SR 611.0
-SR 172.041.1
-
-9
-
-412.106.1
-
-Spezialausbildung
+8. September 200411 (AllgGV).
 
 7. Kapitel: Disziplinarrecht
 Art. 34
@@ -658,13 +686,23 @@ sich selbst oder mit Hilfe einer Vertreterin oder eines Vertreters zu verteidige
 Entscheid über eine Disziplinarmassnahme ist schriftlich zu eröffnen, zu
 begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
+11
+
+10
+
+SR 172.041.1
+
+EHB-Verordnung
+
+412.106.1
+
 8. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 35
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. September 198310 über das Schweizerische Institut für
+Die Verordnung vom 7. September 198312 über das Schweizerische Institut für
 Berufspädagogik wird aufgehoben.
 Art. 36
 
@@ -680,16 +718,6 @@ Errichtung des Hochschulinstituts
 1 Das Hochschulinstitut erlangt eigene Rechtspersönlichkeit mit dem Inkrafttreten
 
 dieser Verordnung. Es tritt an die Stelle des Schweizerischen Instituts für Berufspädagogik (SIBP).
-10
-
-10
-
-[AS 1983 1251, 1993 879 Anhang 3 Ziff. 6, 1998 1822 Art. 24 Abs. 1 Bst. b, 2001 979]
-
-EHB-Verordnung
-
-412.106.1
-
 2 Das Hochschulinstitut übernimmt mit dem Erlangen der Rechtspersönlichkeit die
 
 Aktiven und Passiven des SIBP sowie die Rechte und Pflichten. Die Übertragung
@@ -723,7 +751,17 @@ die Ernennung der Direktorin oder des Direktors nach Artikel 10 Absatz 2.
 2 Allfällige Fehlbeträge in der Pensionskasse werden vom Hochschulinstitut über-
 
 nommen.
+
+12
+
+[AS 1983 1251, 1993 879 Anhang 3 Ziff. 6, 1998 1822 Art. 24 Abs. 1 Bst. b, 2001 979]
+
+11
+
+412.106.1
 Art. 39
+
+Spezialausbildung
 
 Nachqualifikation des Personals
 
@@ -743,12 +781,6 @@ Art. 41
 Immobilien
 
 Bis zum Jahr 2011 stellt der Bund dem Hochschulinstitut die bisher benützten Liegenschaften in Zollikofen, Lugano und Lausanne zur Verfügung.
-
-11
-
-412.106.1
-
-Spezialausbildung
 
 3. Abschnitt: Inkrafttreten
 Art. 42
@@ -774,20 +806,20 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Organisationsverordnung vom 14. Juni 199911 für das
+1. Organisationsverordnung vom 14. Juni 199913 für das
 Eidgenössische Volkswirtschaftsdepartement
 Art. 6 Abs. 4
 ...
 Art. 15a
 ...
 
-2. Rahmenverordnung vom 20. Dezember 200012 zum
+2. Rahmenverordnung vom 20. Dezember 200014 zum
 Bundespersonalgesetz
 Art. 2 Abs. 4
 ...
 
-11
-12
+13
+14
 
 SR 172.216.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 172.220.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
