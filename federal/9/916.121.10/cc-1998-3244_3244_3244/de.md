@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070201-de-pdf-a.pdf"
+version: "2007-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,13 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 16. Januar 2007)
+vom 7. Dezember 1998 (Stand am 1. Mai 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
-und 185 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 19981
-und auf Artikel 3 des Bundesgesetzes vom 25. Juni 19822 über aussenwirtschaftliche
-Massnahmen,3
+gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3 und
+185 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 19981,
+auf Artikel 15 Absatz 2 des Zollgesetzes vom 18. März 20052
+sowie auf Artikel 3 des Bundesgesetzes vom 25. Juni 19823 über aussenwirtschaftliche Massnahmen,4
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -39,27 +39,29 @@ Art. 2
 Generaleinfuhrbewilligung
 
 Eine Generaleinfuhrbewilligung (GEB) ist nur für die Einfuhr der im Anhang 1 aufgeführten Waren erforderlich.
-Art. 34
+Art. 35
 
 Besondere Voraussetzung für die Zuteilung eines
 Zollkontingentsanteils
 
 Zollkontingentsanteile werden nur Personen zugeteilt, die in der betreffenden Branche gewerbsmässig Waren einführen. Ausgenommen sind Einfuhren im Rahmen des
 Zollkontingents Nummer 104 nach Anhang 2 der Freihandelsverordnung vom
-8. März 20025.
+8. März 20026.
 
 AS 1998 3244
 1
 SR 910.1
 2
-SR 946.201
+SR 631.0
 3
-Zweites Lemma eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit
-1. Juni 2002 (AS 2002 936).
+SR 946.201
 4
+Fassung gemäss Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+5
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
 (AS 2004 3443).
-5
+6
 SR 632.421.0
 
 1
@@ -79,7 +81,7 @@ Zeitliche Aufteilung der Zollkontingente
 geführt werden, ohne dass das Bundesamt für Landwirtschaft (Bundesamt) Zollkontingentsteilmengen für die Einfuhr freigibt:
 a.
 
-während der Periode, für die nach Anhang 1 des Zolltarifes6 kein Ausserkontingentszollansatz (AKZA) festgelegt ist;
+während der Periode, für die nach Anhang 1 des Zolltarifes7 kein Ausserkontingentszollansatz (AKZA) festgelegt ist;
 
 b.
 
@@ -90,7 +92,7 @@ an gleichartiger Schweizer Ware handelsüblicher Qualität festgelegt. Als
 gleichartig gelten ungeachtet der Art ihrer Verpackung Waren, die in der
 gleichen Tarifnummer, innerhalb derselben Gruppe nach Anhang 3 und
 allenfalls innerhalb der gleichen statistischen Sonderausscheidung aufgeführt
-sind.7
+sind.8
 
 2 Ausserhalb
 
@@ -105,21 +107,21 @@ Freigabe von Zollkontingentsteilmengen
 Nachfrage frei, wenn das Angebot an gleichartiger Schweizer Ware handelsüblicher
 Qualität den geschätzten wöchentlichen Bedarf nicht zu decken vermag. Bei der
 Freigabe ist die statistische Sonderausscheidung als Kriterium für die Gleichartigkeit
-auf Waren der Tarifnummern 0705.1911 und 0709.9041 beschränkt.8
+auf Waren der Tarifnummern 0705.1911 und 0709.9041 beschränkt.9
 2 Es gibt keine Zollkontingentsteilmengen für die Einfuhr frei, wenn das Angebot an
 
 gleichartiger Schweizer Ware handelsüblicher Qualität den geschätzten wöchentlichen Bedarf zu decken vermag. In dieser Zeit kommt der reduzierte AKZA nach
-Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 19989 zur Anwendung. Er
+Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 199810 zur Anwendung. Er
 kann vom Eidgenössischen Volkswirtschaftsdepartement (Departement) geändert
 werden.
 3 In Abweichung von Absatz 2 kann das Bundesamt Zollkontingentsteilmengen für
 
 die Einfuhr freigeben:
 
-6
 7
 8
 9
+10
 
 2
 
@@ -142,7 +144,7 @@ der Verarbeitungsindustrie für die Herstellung von Produkten der Tarifnummern 0
 b.
 
 vom 1. April bis zum 14. Juni bis zu 2500 t Äpfel der Tarifnummern
-0808.1022 und 0808.1032, um die Angebotsvielfalt zu vergrössern.10
+0808.1022 und 0808.1032, um die Angebotsvielfalt zu vergrössern.11
 
 Art. 6
 
@@ -161,49 +163,51 @@ zum AKZA und den gesamten Inlandleistungen aller Berechtigten im Vorjahr; der Be
 b.
 
 bei den übrigen Waren: nach Massgabe der Einfuhren der Berechtigten zum
-KZA und zum AKZA im Vorjahr.11
+KZA und zum AKZA im Vorjahr.12
 
 2 Die nach Artikel 5 Absatz 3 Buchstabe a für die Einfuhr freigegebenen Zollkontin-
 
-gentsteilmengen werden anteilsmässig auf Grund der beantragten Mengen zugeteilt.12 Das Bundesamt kann die Zuteilung der Zollkontingentsanteile an Auflagen
+gentsteilmengen werden anteilsmässig auf Grund der beantragten Mengen zugeteilt.13 Das Bundesamt kann die Zuteilung der Zollkontingentsanteile an Auflagen
 binden, welche sicherstellen, dass die eingeführte Ware industriell verarbeitet wird.
 Gemäss der anteilsmässigen Verteilung auf Grund der beantragten Mengen getätigte
 Einfuhren werden bei der Verteilung nach den Kriterien von Absatz 1 nicht berücksichtigt.
-Art. 713
+Art. 714
 
-Auflagen
+Zu Beginn der Bewirtschaftungsperiode auf Handelsstufe
+vorhandene landwirtschaftliche Erzeugnisse
 
-1 Die Inhaber einer GEB haben ihre Einfuhren so zu organisieren, dass keine Vorräte
+1 Als zu Beginn der Bewirtschaftungsperiode vorhanden im Sinne von Artikel 15
 
-an eingeführter Ware mehr verfügbar sind:
-a.
+des Zollgesetzes vom 18. März 2005 gelten Warenmengen an frischem Obst und
+frischem Gemüse, die vorhanden sind:
 
-zu Beginn der Bewirtschaftungsperiode;
-
-b.
-
-am Tag nach dem in Artikel 4 Absatz 1 Buchstabe b festgelegten Datum
-oder
-
-c.14 am Tag nach Ablauf der zeitlich befristeten Freigabe ohne Zuteilung
-(Anhang 2 der VEAGOG-Freigabeverordnung vom 12. Jan. 200015).
-10
 11
 12
 13
 14
 15
 
+a.
+
+zu Beginn der Bewirtschaftungsperiode;
+
+b.
+
+am Tag nach dem in Artikel 4 Absatz 1 Buchstabe b festgelegten Datum;
+oder
+
+c.
+
+am Tag nach Ablauf der zeitlich befristeten Freigabe ohne Zuteilung
+(Anhang 2 der VEAGOG-Freigabeverordnung vom 12. Jan. 200015).
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 (AS 2000 392).
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
 (AS 2004 3443).
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
-(AS 2000 392).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
-(AS 2001 330).
+Fassung gemäss Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 SR 916.121.100
 
 3
@@ -212,19 +216,36 @@ SR 916.121.100
 
 Landwirtschaft
 
-2 Als verfügbar gelten Warenmengen, die im entsprechenden Zeitpunkt auf Handels-
+2 Von der Menge nach Absatz 1 werden Warenmengen abgezogen, die sich im
 
-stufe vorhanden sind; nicht eingerechnet werden dabei Warenmengen, die sich im
-Verkaufsraum für den Endverbrauch von Detailgeschäften befinden, sowie Vorräte,
-die den Bedarf von höchstens zwei Tagen decken. Diese Vorräte müssen jedoch
-innerhalb von zwei Tagen aufgebraucht werden. Der Bedarf wird an den Einfuhren
-gemessen, die innerhalb eines Zeitraumes von höchstens einem Monat vor dem entsprechenden Zeitpunkt getätigt worden sind.
+Verkaufsraum für den Endverbrauch von Detailgeschäften befinden.
+3 Vorräte bei Importeurinnen und Importeuren nach Artikel 6 der Verordnung vom
+
+5. Dezember 198816 über die Statistik des Aussenhandels, die den Bedarf von höchstens zwei Tagen decken, werden abgezogen, sofern sie innerhalb dieser Zeit aufgebraucht werden. Der Bedarf wird anhand der Einfuhren berechnet, die die Importeurin oder der Importeur gestützt auf die eigene GEB innerhalb eines Zeitraums von
+höchstens einem Monat vor dem entsprechenden Zeitpunkt getätigt hat.
+Art. 7a17
+
+Anrechnung von zu Beginn der Bewirtschaftungsperiode auf
+Handelsstufe vorhandenen landwirtschaftlichen Erzeugnissen an
+Zollkontingentsanteile
+
+1 Die anmeldepflichtige Person nach Artikel 55 der Zollverordnung vom 1. Novem-
+
+ber 200618, die Inhaberin oder Inhaber von Zollkontingentsanteilen ist, kann in der
+nicht bewirtschafteten Periode eingeführte landwirtschaftliche Erzeugnisse, die zu
+Beginn der Bewirtschaftungsperiode auf Handelsstufe bei ihr noch vorhanden sind,
+auf den Beginn des entsprechenden Zeitpunkts nach Artikel 7 Absatz 1 ihrem Zollkontingentsanteil anrechnen lassen.
+2 Die Inhaberin oder der Inhaber von Zollkontingentsanteilen muss die anzurech-
+
+nende Warenmenge vor dem Einreichen der Zollanmeldung nach Artikel 59 der
+Zollverordnung vom 1. November 2006 über die gesicherte Internetanwendung
+abbuchen.
 Art. 8
 
 Besondere Einfuhrtoleranzen bei Sendungen
 
 Frische Früchte und frisches Gemüse dürfen ohne GEB und zum KZA in allen Verkehrsarten in Mengen von bis zu 20 kg brutto eingeführt werden, wenn sie ausschliesslich für den privaten Bedarf bestimmt sind.
-Art. 916
+Art. 919
 
 Konformitätskontrolle für die Ausfuhr
 
@@ -239,6 +260,23 @@ sowie den vorgesehenen Versandzeitpunkt anzumelden.
 3 Das Bundesamt kann die Angaben in Anhang 2 dem jeweiligen geltenden Stand
 
 der Verordnungen der Europäischen Gemeinschaft anpassen.
+16
+17
+18
+19
+
+4
+
+SR 632.14
+Eingefügt durch Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+SR 631.01
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+916.121.10
 
 2. Abschnitt: Tiefkühlgemüse
 Art. 10
@@ -246,11 +284,6 @@ Art. 10
 Erhöhung des Zollkontingents
 
 Das Bundesamt kann das Zollkontingent Nummer 16 vorübergehend erhöhen:
-
-16
-
-4
-
 a.
 
 für spezielle Sorten oder Qualitäten von Erbsen, Bohnen, Karotten und Spinat nach Massgabe des Bedarfs sowie der vorhandenen Menge an frischem,
@@ -264,14 +297,7 @@ c.
 
 für die Zuteilung einer Mindestmenge an Erstgesuchsteller.
 
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-Art. 1117
-
-916.121.10
+Art. 1120
 
 Zuteilung der Zollkontingentsanteile
 
@@ -295,16 +321,33 @@ Zollkontingent
 1 Die Kontingentsperiode dauert jeweils vom 1. Mai bis zum 25. Oktober.
 1bis Für die zeitliche Aufteilung (Art. 13) und die Zuteilung (Art. 14) werden das
 Zollkontingent Nummer 13 und das Zollkontingent Nummer 105 nach Anhang 2 der
-Freihandelsverordnung vom 8. März 200218 zusammengezählt (aggregierte Zollkontingentsmenge).19
+Freihandelsverordnung vom 8. März 200221 zusammengezählt (aggregierte Zollkontingentsmenge).22
 2 Frische Schnittblumen können zum KZA eingeführt werden, sofern das Bundesamt
 
 Zollkontingentsteilmengen für die Einfuhr freigibt.
+
+20
+21
+22
+
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 2527).
+SR 632.421.0
+Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I
+der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
+
+5
+
+916.121.10
+
+Landwirtschaft
+
 3 Je nach Marktbedarf und Schweizer Angebot kann das Bundesamt das Zollkontin-
 
 gent Nummer 13 erhöhen.
-4 ...20
+4 ...23
 
-Art. 1321
+Art. 1324
 
 Zeitliche Aufteilung des Zollkontingentes
 
@@ -317,34 +360,12 @@ Zuteilung der Zollkontingentsanteile
 1 Das Bundesamt teilt die aggregierte Zollkontingentsmenge den Zollkontingent-
 
 anteilsberechtigten nach Massgabe ihrer Einfuhren zum KZA und zum AKZA
-während der nach Artikel 13 festgelegten Perioden des Vorjahres zu.22
-17
-18
-19
-20
-21
-
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
-(AS 2006 2527).
-SR 632.421.0
-Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I
-der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
-Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Aufgehoben durch
-Ziff. III 2 der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4599).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
-
-5
-
-916.121.10
-
-Landwirtschaft
-
+während der nach Artikel 13 festgelegten Perioden des Vorjahres zu.25
 2 Die Zuteilung erfolgt jeweils im April. Betragen die Zollkontingentsanteile eines
 
 Berechtigten insgesamt weniger als 3000 Kilogramm brutto, so kann er sie während
 der Periode vom 1. Mai bis zum 25. Oktober frei ausnützen.
-3 ...23
+3 ...26
 4 Die Verteilung der zusätzlichen Mengen nach Artikel 12 Absatz 3 erfolgt:
 
 a.
@@ -356,12 +377,38 @@ b.
 nach Massgabe der Inlandleistung; das Bundesamt legt einen Schlüssel zur
 Verteilung der Zollkontingentsanteile auf Grund der Kaufverträge für
 Schweizer Ware fest, die sich auf die entsprechende Kontingentsperiode
-beziehen; die Kaufverträge müssen innerhalb der vom Bundesamt festgelegten Frist bei diesem eintreffen.24
+beziehen; die Kaufverträge müssen innerhalb der vom Bundesamt festgelegten Frist bei diesem eintreffen.27
 
 5 Ist die Summe der nach Absatz 1 und Absatz 4 Buchstabe b zugeteilten Kontin-
 
 gentsanteile zuzüglich 200 Tonnen brutto kleiner als die durchschnittliche Importmenge zum KZA und AKZA der drei vorangehenden Kontingentsperioden, wird die
-Differenz durch Erhöhung der in Absatz 4 Buchstabe a festgesetzten Menge ausgeglichen. Diese zusätzliche Menge wird durch Versteigerung zugeteilt.25
+Differenz durch Erhöhung der in Absatz 4 Buchstabe a festgesetzten Menge ausgeglichen. Diese zusätzliche Menge wird durch Versteigerung zugeteilt.28
+
+23
+24
+25
+26
+27
+28
+
+6
+
+Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Aufgehoben durch
+Ziff. III 2 der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4599).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
+Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Nov. 2004
+(AS 2004 3443).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
+(AS 2004 3443).
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
+(AS 2004 3443).
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+916.121.10
 
 4. Abschnitt: Mostobst und Obsterzeugnisse
 Art. 15
@@ -385,31 +432,8 @@ Nummer 20 und 21
 1 Die Zollkontingente Nummer 20 und 21 werden vom Bundesamt versteigert.
 2 Die Zollkontingentsanteile am Zollkontingent Nummer 20 werden im Laufe des
 
-zweiten Semesters zugeteilt.26
-22
-23
-24
-25
-26
-
-6
-
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
-Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Nov. 2004
-(AS 2004 3443).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
-(AS 2004 3443).
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
-(AS 2004 3443).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5551).
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-Art. 1727
-
-916.121.10
+zweiten Semesters zugeteilt.29
+Art. 1730
 
 Zuteilung der Zollkontingentsanteile am Zollkontingent Nummer 31
 
@@ -420,14 +444,29 @@ nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
 
 stellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
 
+29
+30
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5551).
+Fassung gemäss Anhang Ziff. 7 der V vom 22. Dez. 2004 über die Änderung des
+Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit
+Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
+
+7
+
+916.121.10
+
+Landwirtschaft
+
 5. Abschnitt: Obstgehölze
-Art. 1828
-Art. 18a29
+Art. 1831
+Art. 18a32
 
 Freigabe des Zollkontingents Obstgehölze
 
 Das Zollkontingent Nummer 104 (Obstgehölze) nach Anhang 2 der Verordnung
-vom 8. März 200230 über die Zollansätze für Waren im Verkehr mit der EFTA und
+vom 8. März 200233 über die Zollansätze für Waren im Verkehr mit der EFTA und
 den EG wird in folgenden Teilmengen für die Einfuhr freigegeben:
 Zollkontingentsteilmenge
 
@@ -451,47 +490,43 @@ Periode für die Einfuhr zum Kontingentszollansatz
 
 3. Kapitel: Vollzugsbestimmungen
 1. Abschnitt: Aufgaben und Kompetenzen
-Art. 19
+Art. 1934
 
 Bundesamt für Landwirtschaft
 
 Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6
-Absatz 1 Buchstabe a, Artikel 11 Buchstaben b und Artikel 14 Absatz 4 sowie die
-Zollkontingentsteilmengen nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.31 Es veröffentlicht den Inhalt dieser Ver27
+Absatz 1 Buchstabe a und Artikel 14 Absatz 4 und die Zollkontingentsteilmengen
+nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest. Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen
+in den Zollstellen. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen.
+Der Text der jeweiligen Verordnungsänderungen wird in der amtlichen Sammlung
+des Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird in der
+amtlichen Sammlung monatlich hingewiesen. Der vollständige Text der Verordnungsänderungen kann beim Bundesamt eingesehen oder bezogen werden.
 
-28
-29
-30
 31
+32
+33
+34
 
-Fassung gemäss Anhang Ziff. 7 der V vom 22. Dez. 2004 über die Änderung des
-Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit
-Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
+8
+
 Aufgehoben durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2509).
 Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I
 der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5551).
 SR 632.421.0
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
-(AS 2006 2527).
+Fassung gemäss Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
-7
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+Art. 20
 
 916.121.10
-
-Landwirtschaft
-
-ordnung und deren Änderungen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen
-wird in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht; auf die
-erfolgten Änderungen wird in der Amtlichen Sammlung monatlich hingewiesen. Der
-vollständige Text der Verordnungsänderungen kann beim Bundesamt eingesehen
-oder bezogen werden.
-Art. 20
 
 Konformitätskontrollstelle
 
 1 Das Bundesamt beauftragt eine private Organisation mit der Kontrolle der Kon-
 
-formität mit den Normen der Europäischen Gemeinschaft.32
+formität mit den Normen der Europäischen Gemeinschaft.35
 2 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf ein Mandat für die Durchführung
@@ -511,7 +546,7 @@ Art. 21
 
 Datenerhebung
 
-Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199833 verantwortlich.
+Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199836 verantwortlich.
 Art. 22
 
 Koordinationsstellen
@@ -521,47 +556,32 @@ Koordinationsstellen
 tone nach Artikel 21 beauftragen und ihnen weitere Aufgaben zuteilen.
 2 Es kann die Koordinationsstellen mit der Erhebung der Daten nach Artikel 28 der
 
-Agrareinfuhrverordnung vom 7. Dezember 199834 beauftragen.
+Agrareinfuhrverordnung vom 7. Dezember 199837 beauftragen.
 3 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrages.
 4 Das Bundesamt kann dafür Entschädigungen leisten.
 5 Es beaufsichtigt die Stellen nach Absatz 1.
 
-32
-33
-34
-
-8
+35
+36
+37
 
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
 SR 916.01
 SR 916.01
 
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+9
 
 916.121.10
 
+Landwirtschaft
+
 3. Abschnitt: Verwaltungsmassnahmen
-Art. 23
-1 Ein GEB-Inhaber, der die Auflagen nach Artikel 6 Absatz 2 und Artikel 7 nicht
-
-einhält, kann vorbehaltlich anderer Massnahmen dazu verpflichtet werden:
-a.
-
-die zuviel eingeführte Ware zurückzunehmen und sie durch angemessene
-Massnahmen vom Markt fernzuhalten; oder
-
-b.
-
-auf die zuviel eingeführte Ware den AKZA zu entrichten.
-
-2 Wenn der Eigentümer von verfügbaren Warenmengen nach Artikel 7 Absatz 2 den
-
-Namen des GEB-Inhabers, der die Waren eingeführt hat, nicht angeben will oder
-kann, muss er sie nach Absatz 1 Buchstabe a selbst vom Markt fernhalten oder nach
-Buchstaben b den entsprechenden AKZA entrichten.35
+Art. 2338
+Inhaberinnen und Inhaber einer GEB, die die Auflagen nach Artikel 6 Absatz 2 nicht
+einhalten, müssen auf der eingeführten Ware den AKZA entrichten.
 
 4. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -569,7 +589,7 @@ Art. 24
 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 2536
+Art. 2539
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
@@ -580,22 +600,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-35
-36
+38
+39
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4907).
+10
+
+Fassung gemäss Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4907). Eingefügt durch
 Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
 
-9
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
-
-Anhang 137
+Anhang 140
 (Art. 1 und 2)
+
 Marktordnung
 Tarifnummer
 
@@ -621,9 +641,7 @@ Schnittblumen
 0603.1210/1220
 0603.1310/1320
 0603.1410/1420
-37
-
-10
+40
 
 Warenbezeichnung
 
@@ -675,9 +693,11 @@ Verarbeitungserzeugnisse (AS 2005 503), Ziff. II Abs. 1 der V vom 9. Juni 2006
 (AS 2006 2527) sowie Anhang 4 Ziff. II 14 der V vom 28. Juni 2006, in Kraft seit
 1. Jan. 2007 (AS 2006 2995).
 
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+11
 
 916.121.10
+
+Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -771,11 +791,11 @@ Kohl, Blumenkohl, Wirsingkohl, Kohlrabi und ähnliche essbare Kohlarten der Gatt
 0704.9080/9089
 – – Federkohl
 
-11
+12
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -879,11 +899,11 @@ Hülsenfrüchte, auch ausgelöst, frisch oder gekühlt:
 0708.2031/2039
 0708.2041/2049
 
-12
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+13
 
 916.121.10
+
+Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -979,6 +999,8 @@ Tiefkühlgemüse
 0710.2291/2299
 0710.3011/3019
 
+14
+
 Gemüse, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren:
 – Hülsenfrüchte, auch ausgelöst:
 – Erbsen (Pisum sativum)
@@ -986,11 +1008,9 @@ Gemüse, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren:
 – Spinat, Neuseelandspinat (Tetragonia)
 – andere Gemüse:
 
-13
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -1075,9 +1095,9 @@ nicht mehr als 2 Liter
 2202.9051/9059
 – – – – – Kernobstsaft und kernobstsafthaltige Mischungen
 
-14
+15
 
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+916.121.10
 
 Marktordnung
 Tarifnummer
@@ -1087,7 +1107,9 @@ Tarifnummer
 
 2206.0011/0019
 
-916.121.10
+16
+
+Landwirtschaft
 
 Warenbezeichnung
 
@@ -1099,14 +1121,12 @@ gegorenen Getränken und nichtalkoholischen Getränken, anderweitig
 weder genannt noch inbegriffen:
 – Apfel und Birnenwein
 
-15
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
-
-Anhang 238
+Anhang 241
 (Art. 1 und 9)
+
 Marktordnung
 Tarifnummer
 
@@ -1165,17 +1185,17 @@ für Rosenkohl, Bleichsellerie und Spinat
 Zuletzt geändert durch die Verordnung Nr. 634/2006
 (ABl. L 112 26.04.06 S. 3)
 
-38
-
-16
+41
 
 Fassung gemäss Ziff. I der V des BLW vom 12. Okt. 2005 (AS 2005 5203). Bereinigt
 gemäss Anhang 4 Ziff. II 14 der V vom 28. Juni 2006 (AS 2006 2995) und Ziff. I des
 BLW vom 26. Okt. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 127).
 
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+17
 
 916.121.10
+
+Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -1248,11 +1268,11 @@ Nr. 963/98 (ABl. L 210 20.08.03 S. 6).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
-17
+18
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -1322,11 +1342,11 @@ für Avocados (ABl. L 119 08.05.97 S. 13).
 Zuletzt geändert durch die Verordnung Nr. 387/2005
 (ABl. L 62 09.03.05 S. 5)
 
-18
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+19
 
 916.121.10
+
+Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -1401,11 +1421,12 @@ Verordnung (EG) Nr. 1168/1999 der Kommission vom
 für Pflaumen (ABl. L 141 04.06.99 S. 5).
 Zuletzt geändert durch die Verordnung Nr. 379/2005
 (ABl. L 59 05.03.05 S. 16)
-19
+
+20
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -1434,13 +1455,13 @@ Verordnung (EG) Nr. 48/2003 der Kommission vom
 10. Januar 2003 mit Regeln für Mischungen von frischem
 Obst und Gemüse unterschiedlicher Arten in einer Verkaufsverpackung (ABl. L 7 11.01.03 S. 65)
 
-20
+21
 
 916.121.10
 
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+Landwirtschaft
 
-Anhang 339
+Anhang 342
 (Art. 4)
 Marktordnung
 Tarifnummern-Gruppe (Bezeichnung)
@@ -1468,15 +1489,9 @@ Frisches Gemüse und frisches Obst
 0709.4010/4019
 0709.4020/4029
 
-39
-
-Eingefügt durch Ziff. II Abs. 2 der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2527).
-
-21
-
-916.121.10
+42
 
 22
 
-Landwirtschaft
+Eingefügt durch Ziff. II Abs. 2 der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2527).
