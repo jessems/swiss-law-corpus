@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2005-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20050610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20050610-it-pdf-a.pdf"
+version: "2007-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20070502/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20070502-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’11 giugno 20012
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
 Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 2 agosto 2005)
+(Stato 2 maggio 2007)
 
 Disposizioni preliminari
 Art. 1
@@ -116,8 +116,8 @@ RS 0.232.121.1
 RS 0.232.121.2
 RS 0.232.121.11
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -231,8 +231,8 @@ più elementi specificati nel capoverso b) per l’assegnazione, in virtù di ta
 diritto, della data di deposito della domanda, può notificare tali elementi al
 Direttore generale mediante una dichiarazione.
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -339,8 +339,8 @@ secondo le regole comporta il rinvio della data di deposito della domanda intern
 
 6
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 Art. 10
 
@@ -457,8 +457,8 @@ Durante il periodo di differimento applicabile in virtù del capoverso 2), il
 titolare può in ogni momento chiedere la pubblicazione di uno, di più o della
 totalità dei disegni o modelli industriali oggetto della registrazione internazionale; in tal caso il periodo di differimento della pubblicazione di tale o
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -580,8 +580,8 @@ Effetti della registrazione internazionale
 dalla data della registrazione internazionale, la registrazione internazionale produce
 in ogni Parte contraente designata almeno gli stessi effetti di una domanda regolar10
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -694,8 +694,8 @@ e durata della protezione
 registrazione internazionale.
 12
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -826,8 +826,8 @@ l’Atto complementare del 1967;
 iii) impartisce al Direttore generale direttive sulla preparazione delle conferenze di revisione e decide della convocazione di tali conferenze;
 iv) modifica il regolamento d’esecuzione;
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -958,8 +958,8 @@ a)
 Il Direttore generale e le persone da lui designate partecipano, senza diritto
 di voto, alle riunioni dell’Assemblea e dei comitati e gruppi di lavoro istituiti
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -1093,8 +1093,8 @@ iii) alle esigenze, questioni o procedure d’ordine amministrativo.
 
 18
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -1224,8 +1224,8 @@ c)
 Il deposito di uno strumento di ratifica o di adesione che contiene una notifica giusta l’articolo 19 o al quale è allegata una tale notifica ha effetto a partire dalla data in cui ha luogo il deposito dello strumento dell’ultimo Stato
 membro del gruppo di Stati che ha presentato la notifica.
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -1346,8 +1346,8 @@ b)
 Gli Stati che sono nel contempo Parte contraente al presente Atto e all’Atto
 del 1960 sono tenuti ad applicare le disposizioni dell’Atto del 1960 nelle
 
-Registrazione internazionale dei disegni
-e modelli industriali – Atto di Ginevra
+Registrazione internazionale dei disegni e modelli industriali –
+Atto di Ginevra
 
 0.232.121.4
 
@@ -1395,20 +1395,25 @@ Il Direttore generale è il depositario del presente Atto.
 
 Proprietà industriale
 
-Campo d'applicazione il 10 giugno 2005
+Campo d'applicazione il 2 maggio 200711
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
+Armenia
+Botswana
 Croazia
 Egitto
 Estonia
+Francia
 Georgia
 Islanda
 Kirghizistan
 Lettonia
 Liechtenstein*
+Macedonia
 Moldova*
 Namibia
 Romania
@@ -1420,14 +1425,19 @@ Turchia
 Ucraina
 Ungheria
 
+19 febbraio
+13 aprile
+5 settembre
 12 gennaio
 27 maggio
 21 marzo
+18 dicembre
 6 maggio
 6 luglio
 17 febbraio
 26 aprile
 11 agosto
+22 dicembre
 19 dicembre
 31 marzo
 11 maggio
@@ -1439,20 +1449,21 @@ Ungheria
 28 maggio
 1° febbraio
 
-*
-
-24
-
 Entrata in vigore
 
+2007 A
+2007 A
+2006 A
 2004
 2004 A
 2002
+2006
 2003
 2001 A
 2003 A
 2005
 2003 A
+2005 A
 2001
 2004 A
 2001
@@ -1464,14 +1475,19 @@ Entrata in vigore
 2002 A
 2004
 
+19 maggio
+13 luglio
+5 dicembre
 12 aprile
 27 agosto
 23 dicembre
+18 marzo
 23 dicembre
 23 dicembre
 23 dicembre
 26 luglio
 23 dicembre
+22 marzo
 23 dicembre
 30 giugno
 23 dicembre
@@ -1483,14 +1499,19 @@ Entrata in vigore
 23 dicembre
 1° maggio
 
+2007
+2007
+2006
 2004
 2004
 2003
+2007
 2003
 2003
 2003
 2005
 2003
+2006
 2003
 2004
 2003
@@ -1502,8 +1523,17 @@ Entrata in vigore
 2003
 2004
 
+*
+
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese
 possono essere consultati nel sito Internet dell’Organizzazione mondiale della proprietà
 intellettuale: http://www.wipo.org/treaties/documents/french/pdf/h-lahaye.pdf o ottenuti
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+11
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+24

@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Genfer Akte vom 2. Juli 1999 des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle"
 lang: "de"
-version: "2005-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20050610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20050610-de-pdf-a.pdf"
+version: "2007-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20070502/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20070502-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2002
 In Kraft getreten für die Schweiz am 23. Dezember 2003
 
-(Stand am 2. August 2005)
+(Stand am 2. Mai 2007)
 
 Einleitende Bestimmungen
 Art. 1
@@ -1380,10 +1380,9 @@ gegenseitigen Beziehungen verbindlich geworden ist.
 Abkommen in den Fassungen von 1934 oder 1960 angehören und Staaten, die dem
 Abkommen in den Fassungen von 1934 oder 1960 und nicht diesem Abkommen
 angehören]
+a)
 
 24
-
-a)
 
 Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen in der
 Fassung von 1934 angehört, ist in seinen Beziehungen zu Staaten, die nur
@@ -1391,20 +1390,19 @@ dem Abkommen in der Fassung von 1934 angehören, aber weder diesem
 Abkommen noch dem Abkommen in der Fassung von 1960, weiterhin an
 die Bestimmungen des Abkommens von 1934 gebunden.
 
+Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
+
 b)
 
-Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen in der
-Fassung von 1960 angehört, ist in seinen Beziehungen zu Staaten, die nur
-
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
+Art. 32
 
 0.232.121.4
 
+Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen in der
+Fassung von 1960 angehört, ist in seinen Beziehungen zu Staaten, die nur
 dem Abkommen in der Fassung von 1960 und nicht diesem Abkommen
 angehören, weiterhin an die Bestimmungen des Abkommens von 1960
 gebunden.
-Art. 32
-
 Kündigung dieses Abkommens
 
 1) [Notifikation] Jede Vertragspartei kann dieses Abkommen durch eine an den
@@ -1444,22 +1442,27 @@ Der Generaldirektor ist Verwahrer dieses Abkommens.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 10. Juni 2005
+Geltungsbereich am 2. Mai 200711
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
+Albanien
+Armenien
+Botsuana
 Estland
+Frankreich
 Georgien
 Island
 Kirgisistan
 Kroatien
 Lettland
 Liechtenstein*
+Mazedonien
 Moldau*
 Namibia
 Rumänien
@@ -1473,8 +1476,14 @@ Ungarn
 
 27. Mai
 2004 B
+19. Februar
+2007 B
+13. April
+2007 B
+5. September 2006 B
 21. März
 2002
+18. Dezember 2006
 6. Mai
 2003
 6. Juli
@@ -1487,6 +1496,7 @@ Ungarn
 2005
 11. August
 2003 B
+22. Dezember 2005 B
 19. Dezember 2001
 31. März
 2004 B
@@ -1507,7 +1517,14 @@ Ungarn
 
 27. August
 2004
+19. Mai
+2007
+13. Juli
+2007
+5. Dezember 2006
 23. Dezember 2003
+18. März
+2007
 23. Dezember 2003
 23. Dezember 2003
 23. Dezember 2003
@@ -1516,6 +1533,8 @@ Ungarn
 26. Juli
 2005
 23. Dezember 2003
+22. März
+2006
 23. Dezember 2003
 30. Juni
 2004
@@ -1533,10 +1552,15 @@ Ungarn
 
 *
 
-26
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
 Eigentum: http://www.wipo.org/treaties/documents/french/pdf/h-lahaye.pdf gesehen oder
 bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+11
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+26
