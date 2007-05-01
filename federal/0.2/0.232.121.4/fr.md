@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2005-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20050610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20050610-fr-pdf-a.pdf"
+version: "2007-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20070502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20070502-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 11 juin 20011
 Instrument de ratification déposé par la Suisse le 11 septembre 2002
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(Etat le 2 août 2005)
+(Etat le 2 mai 2007)
 
 Dispositions liminaires
 Art. 1
@@ -1400,22 +1400,27 @@ Enregistrement international des dessins et modèles industriels Acte de Genève
 
 0.232.121.4
 
-Champ d’application le 10 juin 2005
+Champ d'application le 2 mai 200710
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie
+Arménie
+Botswana
 Croatie
 Egypte
 Espagne*
 Estonie
+France
 Géorgie
 Hongrie
 Islande
 Kirghizistan
 Lettonie
 Liechtenstein*
+Macédoine
 Moldova*
 Namibie
 Roumanie
@@ -1425,16 +1430,21 @@ Suisse
 Turquie
 Ukraine
 
+19 février
+13 avril
+5 septembre
 12 janvier
 27 mai
 23 septembre
 21 mars
+18 décembre
 6 mai
 1er février
 6 juillet
 17 février
 26 avril
 11 août
+22 décembre
 19 décembre
 31 mars
 11 mai
@@ -1444,20 +1454,23 @@ Ukraine
 1er octobre
 28 mai
 
-*
-
 Entrée en vigueur
 
+2007 A
+2007 A
+2006 A
 2004
 2004 A
 2003
 2002
+2006
 2003
 2004
 2001 A
 2003 A
 2005
 2003 A
+2005 A
 2001
 2004 A
 2001
@@ -1467,16 +1480,21 @@ Entrée en vigueur
 2004
 2002 A
 
+19 mai
+13 juillet
+5 décembre
 12 avril
 27 août
 23 décembre
 23 décembre
+18 mars
 23 décembre
 1er mai
 23 décembre
 23 décembre
 26 juillet
 23 décembre
+22 mars
 23 décembre
 30 juin
 23 décembre
@@ -1486,16 +1504,21 @@ Entrée en vigueur
 1er janvier
 23 décembre
 
+2007
+2007
+2006
 2004
 2004
 2003
 2003
+2007
 2003
 2004
 2003
 2003
 2005
 2003
+2006
 2003
 2004
 2003
@@ -1505,11 +1528,18 @@ Entrée en vigueur
 2005
 2003
 
-Réserves et déclarations, voir ci-après.
+*
+
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
 la propriété intellectuelle ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+
+10
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 25
 
