@@ -4,8 +4,8 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Convenzione del 6 marzo 1948 istitutiva dell'Organizzazione marittima internazionale (con All.)"
 lang: "it"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20030827/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20030827-it-pdf-a.pdf"
+version: "2007-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20070502/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20070502-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conchiusa a Ginevra il 6 marzo 1948
 Approvata dall’Assemblea federale il 6 giugno 19553
 Entrata in vigore il 17 marzo 1958
 
-(Stato 7 ottobre 2003)
+(Stato 2 maggio 2007)
 
 Gli stati che partecipano alla presente convenzione decidono di istituire l’Organizzazione marittima internazionale (chiamata qui di seguito «l’Organizzazione»).
 
@@ -29,19 +29,15 @@ Art. 1
 Gli scopi dell’Organizzazione sono:
 a)4 l’istituzione di un sistema di collaborazione tra i governi nel campo della
 regolamentazione e degli usi governativi su le questioni tecniche di ogni
-genere relative alla navigazione commerciale internazionale e il promovimento e l’agevolazione della generalizzazione di norme il più possibile
-elevate per quanto concerne la sicurezza marittima, l’efficacia della navigazione, la prevenzione dell’inquinamento marino da navi e la lotta contro
-questo inquinamento, come anche l’esame delle questioni amministrative e
-giuridiche vincolate alle finalità di cui al presente articolo;
+genere relative alla navigazione commerciale internazionale e il promovimento e l’agevolazione della generalizzazione di norme il più possibile elevate per quanto concerne la sicurezza marittima, l’efficacia della navigazione, la prevenzione dell’inquinamento marino da navi e la lotta contro questo
+inquinamento, come anche l’esame delle questioni amministrative e giuridiche vincolate alle finalità di cui al presente articolo;
 b)
 
 il promovimento della rinuncia alle misure discriminanti e alle limitazioni
 non indispensabili, applicate dai Governi alla navigazione commerciale
 mondiale, allo scopo di mettere a disposizione del commercio mondiale,
-senza restrizione, i mezzi della navigazione marittima; l’aiuto e l’incoraggiamento da parte di un Governo intesi a sviluppare la marina mercantile
-nazionale e a salvaguardare la sicurezza non costituiscono per sé una discriminazione, eccetto che siano fondati su misure le quali mirino a limitare le
-libertà dei navigli di qualunque bandiera di partecipare al commercio
-internazionale;
+senza restrizione, i mezzi della navigazione marittima; l’aiuto e l’incoraggiamento da parte di un Governo intesi a sviluppare la marina mercantile nazionale e a salvaguardare la sicurezza non costituiscono per sé una discriminazione, eccetto che siano fondati su misure le quali mirino a limitare le libertà
+dei navigli di qualunque bandiera di partecipare al commercio internazionale;
 
 RU 1958 1031; FF 1954 II 473 ediz. franc. 1954 II ediz. ted.
 1
@@ -61,7 +57,6 @@ approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 
 1
 
 0.747.305.91
-
 c)
 
 Navigazione
@@ -100,9 +95,8 @@ riguardo;
 
 b)
 
-elaborare disegni di convenzioni, accordi e altri documenti appropriati,
-raccomandarli ai governi e alle organizzazioni intergovernative e convocare
-le conferenze che reputasse necessarie;
+elaborare disegni di convenzioni, accordi e altri documenti appropriati, raccomandarli ai governi e alle organizzazioni intergovernative e convocare le
+conferenze che reputasse necessarie;
 
 c)
 
@@ -111,7 +105,8 @@ istituire un sistema di consultazioni fra i membri e di scambio di informazione 
 d)
 
 svolgere le funzioni risultanti dalle lettere a), b) e c) del presente articolo,
-segnatamente quelle che le sono affidate da o in virtù di strumenti internazionali concernenti problemi marittimi e gli effetti della navigazione marittima sull’ambiente marino;
+segnatamente quelle che le sono affidate da o in virtù di strumenti internazionali concernenti problemi marittimi e gli effetti della navigazione
+marittima sull’ambiente marino;
 
 e)
 
@@ -134,25 +129,27 @@ Istituzione di un’Organizzazione marittima internazionale
 Art. 3
 L’Organizzazione raccomanda di risolvere le questioni, applicando, ove sia possibile, i
 metodi commerciali usuali in materia di trasporti marittimi internazionali. Se essa fosse
-d’avviso che una questione concernente le pratiche ristrettive sleali delle imprese di navigazione marittima non possa essere risolta con i metodi commerciali usuali in materia
-di trasporti marittimi internazionali oppure se la questione non sia potuta essere risolta
-mediante tali metodi, l’Organizzazione la esamina, su proposta di uno dei membri interessati, a condizione che essa sia già stata oggetto di negoziati diretti.
+d’avviso che una questione concernente le pratiche ristrettive sleali delle imprese di
+navigazione marittima non possa essere risolta con i metodi commerciali usuali in
+materia di trasporti marittimi internazionali oppure se la questione non sia potuta essere
+risolta mediante tali metodi, l’Organizzazione la esamina, su proposta di uno dei
+membri interessati, a condizione che essa sia già stata oggetto di negoziati diretti.
 
 Parte III
 Membri
 Art. 4
-Tutti gli Stati possono diventare membri dell’Organizzazione alle condizioni
-previste nella Parte III.
+Tutti gli Stati possono diventare membri dell’Organizzazione alle condizioni previste nella Parte III.
 Art. 5
-I Membri delle Nazioni Unite possono diventare membri dell’Organizzazione
-aderendo alla Convenzione conformemente alle disposizioni dell’articolo 57.
+I Membri delle Nazioni Unite possono diventare membri dell’Organizzazione aderendo alla Convenzione conformemente alle disposizioni dell’articolo 57.
 Art. 6
 Gli Stati non membri delle Nazioni Unite che sono stati invitati a mandare rappresentanti alla Conferenza marittima delle Nazioni Unite, convocata a Ginevra il
 19 febbraio 1948, possono diventare membri aderendo alla Convenzione conformemente all’articolo 71.
 Art. 7
 Ogni Stato che non possiede i requisiti previsti negli articoli 5 e 6 può domandare,
-per il tramite del Segretario generale dell’Organizzazione, di diventare membro; esso sarà accolto come membro quando avrà aderito alla Convenzione conformemente
-alle disposizioni dell’articolo 71, purché la domanda d’ammissione sia stata accettata, mediante raccomandazione del Consiglio, dai due terzi dei membri dell’Organizzazione, esclusi i membri associati.
+per il tramite del Segretario generale dell’Organizzazione, di diventare membro;
+esso sarà accolto come membro quando avrà aderito alla Convenzione conformemente alle disposizioni dell’articolo 71, purché la domanda d’ammissione sia stata
+accettata, mediante raccomandazione del Consiglio, dai due terzi dei membri
+dell’Organizzazione, esclusi i membri associati.
 Art. 8
 Ogni territorio o gruppo di territori cui, in virtù dell’articolo 72, la Convenzione è
 stata dichiarata applicabile dal Membro che ne assicura le relazioni internazionali
@@ -169,8 +166,9 @@ Navigazione
 
 Art. 97
 Un membro associato ha i diritti e gli obblighi riconosciuti a qualsiasi membro dalla
-Convenzione. Esso, Tuttavia, non può partecipare alle votazioni del Consiglio né essere membro di quest’organo. Con questa riserva, la parola «membro», nella presente Convenzione, è considerata salvo indicazione contraria del contesto, designare
-anche i membri associati.
+Convenzione. Esso, Tuttavia, non può partecipare alle votazioni del Consiglio né
+essere membro di quest’organo. Con questa riserva, la parola «membro», nella
+presente Convenzione, è considerata salvo indicazione contraria del contesto, designare anche i membri associati.
 Art. 10
 Nessuno Stato o territorio può divenire o rimanere membro dell’Organizzazione
 contrariamente a una risoluzione dell’Assemblea generale delle Nazioni Unite.
@@ -189,7 +187,8 @@ Art. 13
 L’Assemblea si riunisce in sessione ordinaria una volta ogni due anni. Dovrà essere
 convocata una sessione straordinaria, dopo un preavviso di sessanta giorni, ogni
 volta che un terzo dei membri ne notifichi la domanda al Segretario generale oppure
-ogni volta che il Consiglio lo reputi necessario, parimenti dopo un preavviso di sessanta giorni.
+ogni volta che il Consiglio lo reputi necessario, parimenti dopo un preavviso di
+sessanta giorni.
 Art. 14
 Per deliberare validamente, l’Assemblea deve riunire la maggioranza dei membri
 che non siano membri associati.
@@ -223,8 +222,7 @@ stabilire il regolamento interno, salvo disposizione contraria della Convenzione
 
 c)
 
-istituire, se lo reputi necessario, tutti gli organi temporanei oppure, su
-raccomandazione del Consiglio, permanenti;
+istituire, se lo reputi necessario, tutti gli organi temporanei oppure, su raccomandazione del Consiglio, permanenti;
 
 d)
 
@@ -233,8 +231,7 @@ all’articolo 17;
 
 e)
 
-ricevere e esaminare i rapporti del Consiglio e pronunciarsi su tutte le
-questioni che quello le sottoponesse;
+ricevere e esaminare i rapporti del Consiglio e pronunciarsi su tutte le questioni che quello le sottoponesse;
 
 f)
 
@@ -296,117 +293,88 @@ articolo.
 Parte VI
 Il consiglio
 Art. 169
-Il Consiglio è composto di trentadue Membri eletti dall’Assemblea.
+Il Consiglio è composto di quaranta Membri eletti dall’Assemblea.
 Art. 1710
-L’Assemblea eleggendo i Membri del Consiglio, osserva i principi seguenti:
+L’Assemblea, eleggendo i Membri del Consiglio, osserva i principi seguenti:
 a)
 
-otto appartengono agli Stati che sono i più interessati a fornire servizi internazionali di navigazione marittima;
+dieci appartengono agli Stati che sono i più interessati a fornire servizi internazionali di navigazione marittima;
 
 b)
 
-otto appartengono ad altri Stati che sono i più interessati nel commercio
+dieci appartengono ad altri Stati che sono i più interessati nel commercio
 internazionale marittimo;
 
 c)
 
-sedici appartengono agli Stati che non sono stati scelti in virtù delle lettere
-a) o b) suindicate, che hanno interesse particolare nel trasporto marittimo o
-nella navigazione e la cui elezione garantisce la rappresentanza nel Consiglio di tutte le grandi regioni geografiche del mondo.
+venti appartengono agli Stati che non sono stati scelti in virtù delle lettere a)
+o b) suindicate, che hanno interesse particolare nel trasporto marittimo o nella navigazione e la cui elezione garantisce la rappresentanza nel Consiglio di
+tutte le grandi regioni geografiche del mondo.
 
 Art. 18
 I membri rappresentanti nel Consiglio, in virtù dell’articolo 16, rimangono in carica
 fino alla chiusura della successiva sessione ordinaria dell’Assemblea. I membri
 uscenti possono essere rieletti.
 Art. 1911
+a) Il consiglio nomina il suo presidente e adotta il regolamento interno, salvo disposizioni contrarie della presente convenzione.
+b) Ventisei Membri del Consiglio costituiscono il quorum.12
 
 9
-
 10
-
 11
+
+12
 
 6
 
-a)
-
-Il consiglio nomina il suo presidente e adotta il regolamento interno, salvo
-disposizioni contrarie della presente convenzione.
-
-b)
-
-Ventun Membri del consiglio costituiscono il quorum.
-
-c)
-
-Il consiglio si aduna, dopo preavviso di un mese, su convocazione del suo
-presidente o a domanda di almeno quattro dei suoi Membri, ogni qualvolta
-
-Nuovo testo giusto la risoluzione dell’Assemblea generale dell’OMCI del 15 nov. 1979,
-approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984
-(RU 1984 1276 1982 670, FF 1980 II 681).
-Nuovo testo giusto la risoluzione dell’Assemblea generale dell’OMCI del. 15 nov. 1979,
-approvata dall’ Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984
-(RU 1984 1276 1982 670, FF 1980 II 681).
+Nuovo testo giusta gli emendamenti dell’Assemblea generale dell’Organizzazione del
+4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
+Nuovo testo giusta gli emendamenti dell’Assemblea generale dell’Organizzazione del
+4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
 Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 15 nov. 1979,
 approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984
 (RU 1984 1276 1982 670, FF 1980 II 681).
+Nuovo testo giusta gli emendamenti dell’Assemblea generale dell’Organizzazione I del
+4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
 
 Istituzione di un’Organizzazione marittima internazionale
 
 0.747.305.91
 
-sia necessario per la buona esecuzione della sua missione. Esso si aduna in
-qualsiasi luogo che giudica appropriato.
+c) Il consiglio si aduna, dopo preavviso di un mese, su convocazione del suo presidente o a domanda di almeno quattro dei suoi Membri, ogni qualvolta sia necessario
+per la buona esecuzione della sua missione. Esso si aduna in qualsiasi luogo che
+giudica appropriato.
 Art. 20
 Il Consiglio, ove esamini una questione che interessa particolarmente un membro
-dell’Organizzazione, invita quest’ultimo a partecipare, senza diritto di voto, alle deliberazioni.
-Art. 2112
-a)
-
-Il Consiglio esamina il progetto di programma di lavoro e il preventivo
-approntato dal Segretario generale al lume delle proposte del Comitato per la
-sicurezza marittima, del Comitato giuridico, del Comitato per la protezione
-dell’ambiente marino, del Comitato per la cooperazione tecnica e di altri
-organi dell’Organizzazione e ne tiene conto per compilare e sottoporre
-all’Assemblea il programma di lavoro e il preventivo dell’Organizzazione,
-considerando l’interesse generale e le priorità dell’Organizzazione.
-
-b)
-
-Il Consiglio riceve i rapporti, le proposte e le raccomandazioni del Comitato
-per la sicurezza marittima, del giuridico, del Comitato per la protezione
-dell’ambiente marino e del Comitato per la cooperazione tecnica, come
-anche di altri organi dell’Organizzazione. Li trasmette all’Assemblea e, se
-essa non è adunata, ai membri, per informazione, aggiungendo osservazioni
-e raccomandazioni.
-
-c)
-
-Il Consiglio esamina le questioni risultanti dagli articoli 28, 33, 38, e 43
-soltanto dopo aver consultato il Comitato per la sicurezza marittima, il
-comitato giuridico, il Comitato per la protezione dell’ambiente marino o il
-Comitato per la cooperazione tecnica, secondo i casi.
-
+dell’Organizzazione, invita quest’ultimo a partecipare, senza diritto di voto, alle
+deliberazioni.
+Art. 2113
+a) Il Consiglio esamina il progetto di programma di lavoro e il preventivo approntato dal Segretario generale al lume delle proposte del Comitato per la sicurezza
+marittima, del Comitato giuridico, del Comitato per la protezione dell’ambiente
+marino, del Comitato per la cooperazione tecnica e di altri organi dell’Organizzazione e ne tiene conto per compilare e sottoporre all’Assemblea il programma di
+lavoro e il preventivo dell’Organizzazione, considerando l’interesse generale e le
+priorità dell’Organizzazione.
+b) Il Consiglio riceve i rapporti, le proposte e le raccomandazioni del Comitato per
+la sicurezza marittima, del giuridico, del Comitato per la protezione dell’ambiente
+marino e del Comitato per la cooperazione tecnica, come anche di altri organi
+dell’Organizzazione. Li trasmette all’Assemblea e, se essa non è adunata, ai membri,
+per informazione, aggiungendo osservazioni e raccomandazioni.
+c) Il Consiglio esamina le questioni risultanti dagli articoli 28, 33, 38, e 43 soltanto
+dopo aver consultato il Comitato per la sicurezza marittima, il comitato giuridico, il
+Comitato per la protezione dell’ambiente marino o il Comitato per la cooperazione
+tecnica, secondo i casi.
 Art. 22
 Il consiglio nomina, con l’approvazione dell’Assemblea, il Segretario generale. Il
 Consiglio prende tutte le disposizioni utili per l’assunzione del personale necessario.
 Esso stabilisce le condizioni d’impiego del Segretario generale e del personale,
 uniformandosi per quanto possibile alle disposizioni prese dall’Organizzazione delle
 Nazioni Unite e dalle sue istituzioni specializzate.
-Art. 2313
-Il Consiglio dovrà redigere un rapporto all’Assemblea, in occasione di ogni Sessione
-Ordinaria, circa il lavoro svolto dall’Organizzazione a partire dalla precedente Sessione Ordinaria dell’Assemblea.
-12
 
 13
 
 Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977,
 approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984
 (RU 1984 1268 1982 670,FF 1980 II 681).
-Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975,
-approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
-(RU 1982 671 670, FF 1980 II 681).
 
 7
 
@@ -414,21 +382,20 @@ approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 
 
 Navigazione
 
-Art. 2414
-Il consiglio sottoporrà all’Assemblea i rendiconti finanziari dell’Organizzazione, insieme ai commenti e alle raccomandazioni del Consiglio stesso.
-Art. 2515
-a)
-
-Il Consiglio può conchiudere accordi o prendere disposizioni concernenti i
-rapporti con le altre organizzazioni, conformemente alle disposizioni della
-Parte XV. Questi accordi e queste disposizioni soggiacciono all’approvazione dell’Assemblea.
-
-b)
-
-Tenuto conto delle disposizioni della Parte XV e dei rapporti intrattenuti con
-altri organismi dai rispettivi in virtù degli articoli 28, 33, 38 e 43, il Consiglio assicura, tra le sessione dell’Assemblea, le relazioni con altre organizzazioni.
-
-Art. 2616
+Art. 2314
+Il Consiglio dovrà redigere un rapporto all’Assemblea, in occasione di ogni Sessione
+Ordinaria, circa il lavoro svolto dall’Organizzazione a partire dalla precedente
+Sessione Ordinaria dell’Assemblea.
+Art. 2415
+Il consiglio sottoporrà all’Assemblea i rendiconti finanziari dell’Organizzazione,
+insieme ai commenti e alle raccomandazioni del Consiglio stesso.
+Art. 2516
+a) Il Consiglio può conchiudere accordi o prendere disposizioni concernenti i rapporti con le altre organizzazioni, conformemente alle disposizioni della Parte XV.
+Questi accordi e queste disposizioni soggiacciono all’approvazione dell’Assemblea.
+b) Tenuto conto delle disposizioni della Parte XV e dei rapporti intrattenuti con altri
+organismi dai rispettivi in virtù degli articoli 28, 33, 38 e 43, il Consiglio assicura,
+tra le sessione dell’Assemblea, le relazioni con altre organizzazioni.
+Art. 2617
 Nell’intervallo tra le sessione dell’Assemblea, il Consiglio svolgerà tutte le funzioni
 dell’Organizzazione, salvo la funzione de fare raccomandazioni ai sensi dell’articolo
 15j). In particolare, il Consiglio coordinerà le attività degli organi dell’Organizzazione e potrà apportare al programma di lavoro quegli adeguamenti che siano
@@ -436,9 +403,8 @@ strettamente necessari per assicurare l’efficace funzionalmente dell’Organiz
 
 Parte VII
 Comitato di sicurezza marittima
-Art. 2717
+Art. 2718
 Il Comitato di sicurezza marittima si compone di tutti i membri.
-
 14
 
 15
@@ -447,8 +413,13 @@ Il Comitato di sicurezza marittima si compone di tutti i membri.
 
 17
 
+18
+
 8
 
+Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975,
+approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
+(RU 1982 671 670, FF 1980 II 681).
 Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975,
 approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
 (RU 1982 671 670, FF 1980 II 681).
@@ -466,22 +437,24 @@ Istituzione di un’Organizzazione marittima internazionale
 
 0.747.305.91
 
-Art. 2818
+Art. 2819
 a) il Comitato per la Sicurezza Marittima esaminerà ogni questione che ricade nella
-sfera di competenza dell’Organizzazione riguardante gli aiuti alla navigazione marittima, la costruzione e l’equipaggiamento delle navi, le questioni relative all’equipaggio dal punto di vista della sicurezza, le norme per la prevenzione di collisioni, il
-modo di maneggiare merci pericolose, le procedure e i requisiti sicurezza marittima,
-l’informazione idrografica, i giornali di bordo e i documenti relativi alla navigazione
-marittima, le inchieste sugli incidenti in mare, il salvataggio di beni e persone e ogni
-altra questione direttamente connessa alla sicurezza marittima.
+sfera di competenza dell’Organizzazione riguardante gli aiuti alla navigazione
+marittima, la costruzione e l’equipaggiamento delle navi, le questioni relative
+all’equipaggio dal punto di vista della sicurezza, le norme per la prevenzione di
+collisioni, il modo di maneggiare merci pericolose, le procedure e i requisiti sicurezza marittima, l’informazione idrografica, i giornali di bordo e i documenti relativi
+alla navigazione marittima, le inchieste sugli incidenti in mare, il salvataggio di beni
+e persone e ogni altra questione direttamente connessa alla sicurezza marittima.
 b) Il Comitato per la Sicurezza Marittima dovrà provvedere a tutti quei meccanismi
 che gli permettono di svolgere le funzioni ad esso assegnate dalla Convenzione,
-dall’Assemblea o dal Consiglio, o qualsiasi compito che ricada nell’ambito di
-quanto previsto al presente articolo, che possa essergli attribuito da o ai sensi di
-qualsiasi altro strumento internazionale che l’Organizzazione avrà accettato.
+dall’Assemblea o dal Consiglio, o qualsiasi compito che ricada nell’ambito di quanto
+previsto al presente articolo, che possa essergli attribuito da o ai sensi di qualsiasi
+altro strumento internazionale che l’Organizzazione avrà accettato.
 c) Fatte salve le disposizioni dell’articolo 25, il Comitato per la Sicurezza Marittima
-su richiesta dell’Assemblea e19 del Consiglio o qualora esso stesso reputi tale azione
-utile all’interesse del proprio lavoro, aumenterà con altri organismi quelle strette relazioni che possano promuovere gli scopi dell’Organizzazione.
-Art. 2920
+su richiesta dell’Assemblea e20 del Consiglio o qualora esso stesso reputi tale azione
+utile all’interesse del proprio lavoro, aumenterà con altri organismi quelle strette
+relazioni che possano promuovere gli scopi dell’Organizzazione.
+Art. 2921
 Il Comitato per la Sicurezza Marittima sottoporrà al Consiglio:
 a)
 
@@ -497,11 +470,9 @@ c)
 un Rapporto sul lavoro del Comitato a partire dalla precedente sessione del
 Consiglio.
 
-Art. 3021
+Art. 3022
 Il Comitato di sicurezza marittima si riunisce almeno una volta l’anno. Esso nomina
 l’Ufficio una volta l’anno e adotta il suo regolamento interno.
-
-18
 
 19
 
@@ -509,12 +480,14 @@ l’Ufficio una volta l’anno e adotta il suo regolamento interno.
 
 21
 
+22
+
 Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975,
 approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
 (RU 1982 671 670, FF 1980 II 681).
-Espressione introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del 17 nov.
-1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984
-(RU 1984 1268 1982 670, FF 1980 II 681).
+Espressione introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del
+17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il
+10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681).
 Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975,
 approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
 (RU 1982 671 670, FF 1980 II 681).
@@ -528,49 +501,41 @@ approvata dall’Ass. fed. il 24 set. 1975, in vigore per la svizzera il 1° apr
 
 Navigazione
 
-Art. 3122
+Art. 3123
 Nonostante qualsiasi disposizione contrastante alla presente Convenzione, ma
-subordinatamente alle disposizioni dell’articolo 27, il Comitato per la Sicurezza Marittima, allorché eserciterà le funzioni ad esso conferite da o ai sensi di qualsiasi
-convenzione internazionale o altro strumento, dovrà confermarsi alle pertinenti disposizioni della Convenzione o dello strumento in questione, in particolare per
+subordinatamente alle disposizioni dell’articolo 27, il Comitato per la Sicurezza
+Marittima, allorché eserciterà le funzioni ad esso conferite da o ai sensi di qualsiasi
+convenzione internazionale o altro strumento, dovrà confermarsi alle pertinenti
+disposizioni della Convenzione o dello strumento in questione, in particolare per
 quanto concerne le norme di procedura da seguire.
 
-Parte VIII23
+Parte VIII24
 Comitato giuridico
 Art. 32
 Il Comitato Giuridico sarà composto da tutti i Membri.
 Art. 33
-
-22
+a) Il Comitato Giuridico esaminerà ogni questione giuridica che ricada nell’ambito
+della competenza dell’Organizzazione.
+b) Il Comitato Giuridico compirà tutti quei passi necessari all’espletamento dei
+compiti assegnatogli dalla presente Convenzione o dell’Assemblea o dal Consiglio,
+o qualsiasi compito, che ricada nell’ambito delle materie trattate al presente articolo,
+che possa esserle assegnato da o ai sensi di un qualsiasi altro strumento internazionale che l’Organizzazione avrà accettato.
+c) Tenuto conto delle disposizioni dell’articolo 25, il Comitato Giuridico, su richiesta dell’Assemblea e25 del Consiglio o qualora esso stesso reputi tale azione utile
+nell’interesse del proprio lavoro, manterrà con altri organismi quelle strette relazioni
+che possano promuovere gli scopi dell’Organizzazione.
 
 23
 
 24
 
+25
+
 10
 
-a)
-
-Il Comitato Giuridico esaminerà ogni questione giuridica che ricada nell’ambito della competenza dell’Organizzazione.
-
-b)
-
-Il Comitato Giuridico compirà tutti quei passi necessari all’espletamento dei
-compiti assegnatogli dalla presente Convenzione o dell’Assemblea o dal
-Consiglio, o qualsiasi compito, che ricada nell’ambito delle materie trattate
-al presente articolo, che possa esserle assegnato da o ai sensi di un qualsiasi
-altro strumento internazionale che l’Organizzazione avrà accettato.
-
-c)
-
-Tenuto conto delle disposizioni dell’articolo 25, il Comitato Giuridico, su
-richiesta dell’Assemblea e24 del Consiglio o qualora esso stesso reputi tale
-azione utile nell’interesse del proprio lavoro, manterrà con altri organismi
-quelle strette relazioni che possano promuovere gli scopi dell’Organizzazione.
-
 Abrogato dalla risoluzione dell’Assemblea generale dell’OMCI del 17 ott. 1974,
-approvata dall’Ass. fed. il 24 set. 1975 (RU 1978 365; FF 1975 I 917). Nuovo testa
-giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata
-dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
+approvata dall’Ass. fed. il 24 set. 1975 (RU 1978 365; FF 1975 I 917). Nuovo testa giusta
+la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass.
+fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
 (RU 1982 671 670, FF 1980 II 681). Giusta la risoluzione dell’Assemblea generale
 dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la
 Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681), gli originari
@@ -579,9 +544,9 @@ conv., sono stati adattati in conseguenza.
 Introdotto dalla risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975,
 approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
 (RU 1982 671 670, FF 1980 II 681).
-Espressione introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del 17 nov.
-1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984
-(RU 1984 1268 1982 670, FF 1980 II 681).
+Espressione introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del
+17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il
+10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681).
 
 Istituzione di un’Organizzazione marittima internazionale
 
@@ -595,18 +560,15 @@ le bozze di convenzioni internazionali e degli emendamenti a versioni internazio
 
 b)
 
-un rapporto circa il lavoro svolto dal Comitato a partire dalla precedente
-sessione del Consiglio.
+un rapporto circa il lavoro svolto dal Comitato a partire dalla precedente sessione del Consiglio.
 
 Art. 35
 Il Comitato Giuridico si riunirà almeno una volta all’anno. Eleggerà i propri funzionari una volta all’anno e adotterà le proprie Norme di Procedura.
 Art. 36
-Nonostante qualsiasi disposizione contrastante alla presente Convenzione ma subordinatamente alle disposizioni dell’articolo 32, il Comitato Giuridico, allorché
-eserciterà le funzioni ad esso conferite da o ai sensi di qualsiasi convenzione internazionale o altro strumento, dovrà conformarsi alle pertinenti disposizioni della
-Convenzione o dello strumento in questione, in particolare per quanto concerne le
-norme di procedura da seguire.
+Nonostante qualsiasi disposizione contrastante alla presente Convenzione ma subordinatamente alle disposizioni dell’articolo 32, il Comitato Giuridico, allorché eserciterà le funzioni ad esso conferite da o ai sensi di qualsiasi convenzione internazionale o altro strumento, dovrà conformarsi alle pertinenti disposizioni della Convenzione o dello strumento in questione, in particolare per quanto concerne le norme
+di procedura da seguire.
 
-Parte IX25
+Parte IX26
 Comitato per la Protezione dell’ambiente marino
 Art. 37
 Il Comitato per la Protezione dell’ambiente Marino è composto di tutti i Membri.
@@ -615,7 +577,7 @@ Il Comitato per la Protezione dell’Ambiente Marino esaminerà ogni questione c
 ricada nell’ambito della competenza dell’Organizzazione relativa alla prevenzione e
 al controllo dell’inquinamento marino da parte di navi, in particolare esso:
 
-25
+26
 
 a)
 
@@ -655,12 +617,11 @@ navi, tenendo presenti le disposizioni di cui all’articolo 25;
 
 e)
 
-esaminerà e intraprenderà le opportune azioni relativamente a ogni altra
-questione che rientri nell’ambito delle competenze dell’Organizzazione e
-che possa contribuire alla prevenzione e al controllo dell’inquinamento
-marino da parte di navi, ivi inclusa la cooperazione su questioni
-dell’ambiente con altre organizzazione internazionali, tenendo presenti le
-disposizioni di cui all’articolo 25.
+esaminerà e intraprenderà le opportune azioni relativamente a ogni altra questione che rientri nell’ambito delle competenze dell’Organizzazione e che
+possa contribuire alla prevenzione e al controllo dell’inquinamento marino
+da parte di navi, ivi inclusa la cooperazione su questioni dell’ambiente con
+altre organizzazione internazionali, tenendo presenti le disposizioni di cui
+all’articolo 25.
 
 Art. 39
 Il comitato per la Protezione dell’Ambiente Marino sottoporrà al Consiglio:
@@ -694,38 +655,26 @@ Istituzione di un’Organizzazione marittima internazionale
 
 0.747.305.91
 
-Parte X26
+Parte X27
 Comitato per la cooperazione tecnica
 Art. 42
 Il Comitato per la cooperazione tecnica è composto di tutti i Membri.
 Art. 43
-a)
-
-Il Comitato per la cooperazione tecnica esamina, secondo l’opportunità, tutte
-le questioni di competenza dell’Organizzazione per quanto concerne
-l’esecuzione dei progetti di cooperazione tecnica finanziati dal programma
-pertinente delle Nazioni Unite, di cui l’Organizzazione è l’agente d’esecuzione o di cooperazione, oppure da fondi a destinazione speciale, volontariamente messi a disposizione dell’Organizzazione, e qualsiasi altra questione vincolata alle attività dell’Organizzazione nel settore della cooperazione
-tecnica.
-
-b)
-
-Il Comitato per la cooperazione tecnica controlla i lavori della Segretaria nel
+a) Il Comitato per la cooperazione tecnica esamina, secondo l’opportunità, tutte le
+questioni di competenza dell’Organizzazione per quanto concerne l’esecuzione dei
+progetti di cooperazione tecnica finanziati dal programma pertinente delle Nazioni
+Unite, di cui l’Organizzazione è l’agente d’esecuzione o di cooperazione, oppure da
+fondi a destinazione speciale, volontariamente messi a disposizione dell’Organizzazione, e qualsiasi altra questione vincolata alle attività dell’Organizzazione nel
 settore della cooperazione tecnica.
-
-c)
-
-Il Comitato per la cooperazione tecnica svolge le funzioni assegnategli, nella
-presente Convenzione dall’Assemblea o dal Consiglio, oppure le missioni
-che possono essergli affidate nel quadro del presente articolo, da o in virtù di
-qualsiasi altro strumento internazionale, e che possono essere accettate
-dall’Organizzazione.
-
-d)
-
-Tenuto conto delle disposizioni dell’articolo 25, il comitato per la cooperazione tecnica, a domanda dell’Assemblea e del Consiglio, oppure, se lo
-giudica utile nell’interesse dei propri lavori, mantiene con altri organismi
-stretti rapporti intesi a promuovere le finalità dell’Organizzazione.
-
+b) Il Comitato per la cooperazione tecnica controlla i lavori della Segretaria nel
+settore della cooperazione tecnica.
+c) Il Comitato per la cooperazione tecnica svolge le funzioni assegnategli, nella
+presente Convenzione dall’Assemblea o dal Consiglio, oppure le missioni che possono essergli affidate nel quadro del presente articolo, da o in virtù di qualsiasi altro
+strumento internazionale, e che possono essere accettate dall’Organizzazione.
+d) Tenuto conto delle disposizioni dell’articolo 25, il comitato per la cooperazione
+tecnica, a domanda dell’Assemblea e del Consiglio, oppure, se lo giudica utile
+nell’interesse dei propri lavori, mantiene con altri organismi stretti rapporti intesi a
+promuovere le finalità dell’Organizzazione.
 Art. 44
 Il Comitato per la cooperazione tecnica sottopone al Consiglio:
 a)
@@ -737,10 +686,12 @@ b)
 il rapporto sui lavori dopo l’ultima sessione del Consiglio.
 
 Art. 45
-Il Comitato per la cooperazione tecnica si aduna almeno una volta all’anno. Elegge
-il suo ufficio annualmente e adotta il suo regolamento interno.
-
-26
+Il Comitato per la cooperazione tecnica si aduna almeno una volta all’anno. Elegge il
+suo ufficio annualmente e adotta il suo regolamento interno.
+Art. 46
+Nonostante qualsiasi disposizione contraria alla presente Convenzione, ma con
+riserva delle disposizioni dell’articolo 42, il Comitato per la cooperazione tecnica,
+quando esercita le funzioni assegnategli da o in virtù di una convenzione internazio27
 
 Introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977,
 approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984
@@ -752,21 +703,20 @@ approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 
 
 Navigazione
 
-Art. 46
-Nonostante qualsiasi disposizione contraria alla presente Convenzione, ma con riserva delle disposizioni dell’articolo 42, il Comitato per la cooperazione tecnica,
-quando esercita le funzioni assegnategli da o in virtù di una convenzione internazionale o di qualsiasi altro strumento, si conforma alle pertinenti disposizioni della
+nale o di qualsiasi altro strumento, si conforma alle pertinenti disposizioni della
 convenzione o di questo strumento, in particolare per le norme procedurali.
 
-Parte XI27
+Parte XI28
 Il segretariato
-Art. 4728
+Art. 4729
 Il Segretariato comprenderà il Segretario Generale e tutto quel personale che possa
 necessitare all’Organizzazione. Il Segretario Generale sarà il principale funzionario
 amministrativo dell’Organizzazione e, subordinatamente alle disposizioni dell’articolo 22, nominerà il suddetto personale.
-Art. 4829
+Art. 4830
 Il Segretariato conserverà tutte quelle raccolte di documenti che siano necessarie per
-l’efficiente svolgimento delle funzioni dell’Organizzazione e preparerà, raccoglierà e
-farà circolare gli scritti, documenti, ordini del giorno, verbali e informazioni che siano necessari al lavoro dell’Organizzazione.
+l’efficiente svolgimento delle funzioni dell’Organizzazione e preparerà, raccoglierà
+e farà circolare gli scritti, documenti, ordini del giorno, verbali e informazioni che
+siano necessari al lavoro dell’Organizzazione.
 Art. 49
 Il Segretario generale allestisce e sottopone al consiglio i conti annuali come pure il
 bilancio di previsione biennale indicando separatamente le previsioni corrispondenti
@@ -775,12 +725,13 @@ Art. 50
 Il Segretario generale é incaricato di tenere informati i membri sull’attività
 dell’Organizzazione. Ogni membro può accreditare uno o più rappresentanti i quali
 si terranno in rapporto con il segretario generale.
-
-27
-
-28
+Art. 51
+Il Segretario generale e il personale, nell’esercizio delle loro funzioni, non devono
+domandare né ricevere istruzioni da alcun Governo o da autorità estranea all’Organizzazione. Essi devono astenersi da qualunque atto incompatibile con la loro condi28
 
 29
+
+30
 
 14
 
@@ -800,28 +751,29 @@ Istituzione di un’Organizzazione marittima internazionale
 
 0.747.305.91
 
-Art. 51
-Il Segretario generale e il personale, nell’esercizio delle loro funzioni, non devono
-domandare né ricevere istruzioni da alcun Governo o da autorità estranea all’Organizzazione. Essi devono astenersi da qualunque atto incompatibile con la loro condizione di funzionari internazionali e sono responsabili soltanto verso l’Organizzazione. Ogni membro dell’Organizzazione si impegna a rispettare il carattere esclusivamente internazionale delle funzione del Segretario generale e del personale e riunisca a esercitare qualsiasi influenza sulle loro funzioni.
-Art. 5230
+zione di funzionari internazionali e sono responsabili soltanto verso l’Organizzazione. Ogni membro dell’Organizzazione si impegna a rispettare il carattere
+esclusivamente internazionale delle funzione del Segretario generale e del personale
+e riunisca a esercitare qualsiasi influenza sulle loro funzioni.
+Art. 5231
 Il Segretario Generale assumerà qualsiasi altra funzione che potrà essergli assegnata
 dalla Convenzione, dall’Assemblea o dal Consiglio.
 
 Parte XII
 Finanze
-Art. 5331
+Art. 5332
 Ogni Membro si assumerà gli oneri relativi alla remunerazione, spese di viaggio e
 altre spese della propria delegazione in occasione delle riunioni indette dall’Organizzazione.
 Art. 54
 Il Consiglio esamina i conti e le previsioni del bilancio allestiti dal Segretario generale e li sottopone all’Assemblea con le sue osservazioni e raccomandazioni.
 Art. 55
-a. Con riserva di qualunque accordo che potesse essere conchiuso fra l’Organizzazione e l’Organizzazione delle Nazioni Unite, l’Assemblea esamina e approva il bilancio di previsione.
+a. Con riserva di qualunque accordo che potesse essere conchiuso fra l’Organizzazione e l’Organizzazione delle Nazioni Unite, l’Assemblea esamina e approva il
+bilancio di previsione.
 b. L’Assemblea ripartisce l’importo delle spese fra i membri conformemente a una
 graduatoria da esse stabilita, tenuto conto delle proposte del Consiglio.
 
-30
-
 31
+
+32
 
 Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975,
 approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
@@ -836,7 +788,7 @@ approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 
 
 Navigazione
 
-Art. 5632
+Art. 5633
 Qualsiasi Membro che non adempie i suoi obblighi finanziari rispetto all’Organizzazione entro il termine di un anno dalla data della scadenza no ha diritto di voto
 all’Assemblea, né al Consiglio, né al Comitato per la sicurezza marittima, né al
 Comitato giuridico, né al comitato per la protezione dell’Ambiente marino, né al
@@ -845,11 +797,10 @@ a queste disposizioni.
 
 Parte XIII
 Voto
-Art. 5733
+Art. 5734
 Se la Convenzione o un accordo internazionale conferente attribuzioni all’Assemblea, al Consiglio, al Comitato per la sicurezza marittima, al Comitato giuridico, al
 Comitato per la protezione dell’Ambiente marino o al Comitato per la cooperazione
-tecnica non dispone altrimenti, il voto questi organi è retto dalle disposizioni
-seguenti:
+tecnica non dispone altrimenti, il voto questi organi è retto dalle disposizioni seguenti:
 a)
 
 Ogni Membro dispone di un voto.
@@ -874,9 +825,9 @@ b. Qualora fosse necessario, l’Assemblea può, alla maggioranza dei due terzi,
 c. Ove il Consiglio lo reputi necessario, l’Assemblea può riunirsi in qualsiasi altro
 luogo.
 
-32
-
 33
+
+34
 
 16
 
@@ -893,15 +844,17 @@ Istituzione di un’Organizzazione marittima internazionale
 
 Parte XV
 Rapporti con le Nazioni Unite e le altre Organizzazioni
-Art. 5934
-Conformemente all’articolo 57 della Carta, l’Organizzazione è collegata all’Organizzazione delle Nazioni Unite come istituzione specializzata nel settore della navigazione marittima e dei suoi effetti sull’ambiente marino. Le relazioni sono istituite
+Art. 5935
+Conformemente all’articolo 57 della Carta36, l’Organizzazione è collegata all’Organizzazione delle Nazioni Unite come istituzione specializzata nel settore della navigazione marittima e dei suoi effetti sull’ambiente marino. Le relazioni sono istituite
 mediante un accordo concluso con l’Organizzazione delle Nazioni Unite, in virtù
 dell’articolo 63 della Carta e secondo le disposizioni dell’articolo 25 della Convenzione.
 Art. 60
-Se si presentassero problemi di comune interesse fra l’Organizzazione e un’istituzione delle Nazioni Unite, l’Organizzazione collaborerà con quest’ultima; essa esaminerà questi problemi e prenderà provvedimenti di concerto con detta istituzione.
+Se si presentassero problemi di comune interesse fra l’Organizzazione e un’istituzione delle Nazioni Unite, l’Organizzazione collaborerà con quest’ultima; essa
+esaminerà questi problemi e prenderà provvedimenti di concerto con detta istituzione.
 Art. 61
 Per tutti i problemi di sua competenza, l’Organizzazione può collaborare con altre
-organizzazioni intergovernative che, senz’essere istituzioni specializzate delle Nazioni Unite, hanno interessi e attività affini agli scopi che essa persegue.
+organizzazioni intergovernative che, senz’essere istituzioni specializzate delle
+Nazioni Unite, hanno interessi e attività affini agli scopi che essa persegue.
 Art. 62
 L’Organizzazione può, per quanto concerne le questioni di sua competenza, prendere tutte le disposizioni adatte per accordarsi e collaborare con organizzazioni internazionali non intergovernative.
 Art. 63
@@ -912,11 +865,14 @@ virtù di accordi internazionali o di intese accettabili per le due parti, conch
 autorità competenti delle organizzazioni interessate. L’Organizzazione potrà parimente assumere tutte le funzioni amministrative di sua competenza, che sono state
 affidate a un Governo in virtù di un istrumento internazionale.
 
-34
+35
+
+36
 
 Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977,
 approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984
 (RU 1984 1268 1982 670, FF 1980 II 681).
+RS 0.120
 
 17
 
@@ -928,7 +884,8 @@ Parte XVI
 Capacità giuridica, privilegi e immunità
 Art. 64
 La capacità giuridica, come pure i privilegi e le immunità riconosciuti all’Organizzazione oppure ad essa concessi in ragione della sua esistenza, sono definiti nella
-Convenzione generale su i privilegi e le immunità delle istituzioni specializzate, approvata dall’Assemblea generale delle Nazioni Unite il 21 novembre 1947, e sono
+Convenzione generale su i privilegi e le immunità delle istituzioni specializzate,
+approvata dall’Assemblea generale delle Nazioni Unite il 21 novembre 1947, e sono
 retti da quella. Rimangono riservate le modificazioni che potessero essere apportate
 dal testo finale (o riveduto) dell’Allegato approvato dall’Organizzazione, conformemente ai capi 36 e 38 di detta Convenzione generale.
 Art. 65
@@ -938,22 +895,22 @@ quanto concerne l’Organizzazione.
 
 Parte XVII
 Emendamenti
-Art. 6635
+Art. 6637
 I testi dei progetti d’emendamenti alla Convenzione sono comunicati ai Membri
 dalla Segreteria generale sei mesi almeno primo che siano sottoposti all’esame
 dell’Assemblea. Gli emendamenti sono adottati dall’Assemblea alla maggioranza di
 due terzi dei voti. Dodici mesi dopo la sua approvazione da parte dei due terzi dei
 Membri dell’Organizzazione, esclusi i Membri associati, ogni emendamento entra in
-vigore per tutti i Membri. Se, entro un termine di 60 giorni dall’inizio di questo periodo di dodici mesi, un Membro comunica il ritiro dall’Organizzazione a cagione di
-un emendamento, il ritiro ha effetto, nonostante le disposizioni dell’articolo 58, alla
-data in cui entra in vigore l’emendamento.
+vigore per tutti i Membri. Se, entro un termine di 60 giorni dall’inizio di questo
+periodo di dodici mesi, un Membro comunica il ritiro dall’Organizzazione a cagione
+di un emendamento, il ritiro ha effetto, nonostante le disposizioni dell’articolo 58,
+alla data in cui entra in vigore l’emendamento.
 Art. 67
 Ogni emendamento, approvato conformemente alle disposizioni dell’articolo 66, è
-depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite,
-che immediatamente ne comunicherà il testo a tutti i membri.
-Art. 68
-Le dichiarazioni o accettazioni previste nell’articolo 66 sono notificate mediante
-comunicazione d’un documento ufficiale al Segretario generale, affinché siano de35
+depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che
+immediatamente ne comunicherà il testo a tutti i membri.
+
+37
 
 18
 
@@ -965,21 +922,25 @@ Istituzione di un’Organizzazione marittima internazionale
 
 0.747.305.91
 
-positate presso il Segretario generale delle Nazioni Unite. Il Segretario generale comunica ai membri il ricevimento di detto documento, come pure la data alla quale
+Art. 68
+Le dichiarazioni o accettazioni previste nell’articolo 66 sono notificate mediante
+comunicazione d’un documento ufficiale al Segretario generale, affinché siano
+depositate presso il Segretario generale delle Nazioni Unite. Il Segretario generale
+comunica ai membri il ricevimento di detto documento, come pure la data alla quale
 entra in vigore l’emendamento.
 
 Parte XVIII
 Interpretazione
-Art. 6936
-Ogni questione o disputa riguardante l’interpretazione o l’applicazione della
-Convenzione verrà demandata all’Assemblea per la sua soluzione, o verrà risolta in
+Art. 6938
+Ogni questione o disputa riguardante l’interpretazione o l’applicazione della Convenzione verrà demandata all’Assemblea per la sua soluzione, o verrà risolta in
 qualsiasi altro modo sul quale si accorderanno le Parti in disputa. Nulla nel presente
 articolo preclude a qualsiasi organo dell’Organizzazione la possibilità di risolvere
 una qualsiasi questione o disputa che possa sorgere nell’esercizio delle sue funzioni.
 Art. 70
 Qualsiasi questione giuridica che non possa essere regolata con i rimedi indicati
 nell’articolo 69 può essere deferita dall’Organizzazione alla Corte Internazionale di
-Giustizia per parere consultivo conformemente all’articolo 96 della Carta delle Nazioni Unite.
+Giustizia per parere consultivo conformemente all’articolo 96 della Carta delle
+Nazioni Unite39.
 
 Parte XIX
 Disposizioni varie
@@ -1003,33 +964,39 @@ c.
 l’accettazione.
 
 L’accettazione è effettiva con il deposito di un documento ufficiale presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
+
+38
+
+39
+
+Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975,
+approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
+(RU 1982 671 670, FF 1980 II 681).
+RS 0.120
+
+19
+
+0.747.305.91
 Art. 72
+
+Navigazione
 
 Territori
 
 a. I membri possono dichiarare in qualunque momento che la loro partecipazione
 alla Convenzione include quella di tutti, d’un gruppo o d’uno solo dei territori dei
 quali assicurano le relazioni internazionali.
-36
-
-Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975,
-approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982
-(RU 1982 671 670, FF 1980 II 681).
-
-19
-
-0.747.305.91
-
-Navigazione
-
-b. La presente Convenzione si applica ai territori di cui i membri assicurano le relazioni internazionali soltanto se a tale scopo è stata fatta una dichiarazione in loro
+b. La presente Convenzione si applica ai territori di cui i membri assicurano le
+relazioni internazionali soltanto se a tale scopo è stata fatta una dichiarazione in loro
 nome conformemente alla lettera a del presente articolo.
 c. Qualunque dichiarazione fatta conformemente alla lettera a del presente articolo è
 comunicata al Segretario generale dell’Organizzazione delle Nazioni Unite, il quale
 ne manda copia a tutti gli Stati invitati alla Conferenza marittima delle Nazioni
 Unite, come pure a tutti gli altri Stati che fossero divenuti membri.
-d. Nel caso in cui, in virtù di un accordo di amministrazione fiduciaria, l’Organizzazione delle Nazioni Unite è l’Autorità incaricata dell’amministrazione di certi territori, l’Organizzazione delle Nazioni Unite può accettare la Convenzione in nome
-di uno, di alcuni o di tutti i territori sotto la sua amministrazione fiduciaria, conformemente alla procedura indicata nell’articolo 71.
+d. Nel caso in cui, in virtù di un accordo di amministrazione fiduciaria, l’Organizzazione delle Nazioni Unite è l’Autorità incaricata dell’amministrazione di certi
+territori, l’Organizzazione delle Nazioni Unite può accettare la Convenzione in
+nome di uno, di alcuni o di tutti i territori sotto la sua amministrazione fiduciaria,
+conformemente alla procedura indicata nell’articolo 71.
 Art. 73
 
 Recesso
@@ -1041,12 +1008,14 @@ può essere fatta in qualunque momento dopo un periodo di dodici mesi a contare
 dalla data dell’entrata in vigore della Convenzione. Il recesso ha effetto dodici mesi
 dopo il ricevimento della notificazione scritta da parte del Segretario generale
 dell’Organizzazione delle Nazioni Unite.
-b. L’applicazione della Convenzione ai territori o gruppi di territori indicati nell’articolo 72 può cessare in qualunque momento mediante notificazione scritta indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite da parte del
-membro incaricato delle loro relazioni esterne oppure delle Nazioni Unite se si tratta
-di territorio del quale esse hanno l’amministrazione fiduciaria. Il Segretario generale
-delle Nazioni Unite ne dà immediatamente avviso a tutti i membri e al Segretario
-generale dell’Organizzazione. La notificazione ha effetto dodici mesi dopo la data
-nella quale essa è giunta al Segretario generale delle Nazioni Unite.
+b. L’applicazione della Convenzione ai territori o gruppi di territori indicati
+nell’articolo 72 può cessare in qualunque momento mediante notificazione scritta
+indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite da parte
+del membro incaricato delle loro relazioni esterne oppure delle Nazioni Unite se si
+tratta di territorio del quale esse hanno l’amministrazione fiduciaria. Il Segretario
+generale delle Nazioni Unite ne dà immediatamente avviso a tutti i membri e al
+Segretario generale dell’Organizzazione. La notificazione ha effetto dodici mesi
+dopo la data nella quale essa è giunta al Segretario generale delle Nazioni Unite.
 
 Parte XX
 Entrata in vigore
@@ -1054,22 +1023,22 @@ Art. 74
 La presente Convenzione entra in vigore allorché vi avranno aderito conformemente
 all’articolo 71 ventun nazioni, sette delle quali devono possedere un tonnellaggio
 complessivo pari, almeno, a un milione di tonnellate di stazza lorda.
-Art. 75
-Tutti gli stati invitati alla Conferenza marittima delle Nazioni Unite e tutti gli altri
-stati che ne saranno divenuti membri saranno informati, dal Segretario generale
-dell’Organizzazione delle Nazioni Unite, della data in cui ciascun Stato diverrà parte
-della Convenzione, come pure della data in cui la Convenzione entrerà in vigore.
+
 20
 
 Istituzione di un’Organizzazione marittima internazionale
 
 0.747.305.91
 
+Art. 75
+Tutti gli stati invitati alla Conferenza marittima delle Nazioni Unite e tutti gli altri
+stati che ne saranno divenuti membri saranno informati, dal Segretario generale
+dell’Organizzazione delle Nazioni Unite, della data in cui ciascun Stato diverrà parte
+della Convenzione, come pure della data in cui la Convenzione entrerà in vigore.
 Art. 76
 La presente Convenzione, i cui testi inglese, francese e spagnolo fanno parimente
 fede, sarà depositata presso il Segretario generale dell’Organizzazione delle Nazioni
-Unite, che ne rimetterà copia certificata conforme a ciascun Stato invitato alla
-Conferenza marittima delle Nazioni Unite come pure a qualsiasi altro Stato che fosse
+Unite, che ne rimetterà copia certificata conforme a ciascun Stato invitato alla Conferenza marittima delle Nazioni Unite come pure a qualsiasi altro Stato che fosse
 divenuto membro.
 Art. 77
 L’Organizzazione delle Nazioni Unite è autorizzata a registrare la Convenzione non
@@ -1085,9 +1054,9 @@ Fatto a Ginevra, il 6 marzo 1948.
 
 Navigazione
 
-Allegato I37
+Allegato I40
 Allegato II
-(indicato nell’articolo 65)
+(indicato nell’art. 65)
 
 Capacità giuridica, privilegi e immunità
 Fin tanto che non avranno aderito alla Convenzione generale sui privilegi e le
@@ -1097,32 +1066,32 @@ Capo I
 L’Organizzazione gode, sul territorio di ciascun membro, della capacità giuridica
 necessaria al raggiungimento dei suoi scopi e all’esercizio delle sue funzioni.
 Capo II
-a. L’Organizzazione gode, sul territorio di ciascun membro, dei privilegi e delle immunità necessari al raggiungimento dei suoi scopi e all’esercizio delle sue funzioni.
+a. L’Organizzazione gode, sul territorio di ciascun membro, dei privilegi e delle
+immunità necessari al raggiungimento dei suoi scopi e all’esercizio delle sue funzioni.
 b. I rappresentanti dei membri, compresi i supplenti, i consiglieri, i funzionari e
 gl’impiegati dell’Organizzazione fruiscono parimente dei privilegi e delle immunità
 necessari al libero esercizio delle funzioni che assumono nell’Organizzazione.
 Capo III
 Nell’applicare le disposizioni dei Capi primo e secondo del presente Allegato, i
-membri si uniformeranno, per quanto sia possibile, alle clausole normali della
-Convenzione generale su i privilegi e le immunità delle istituzioni specializzate.
+membri si uniformeranno, per quanto sia possibile, alle clausole normali della Convenzione generale su i privilegi e le immunità delle istituzioni specializzate.
 
-37
+40
 
 22
 
-Privo d’oggetto . Vedi ora gli art. 16 e17 della conv.
+Privo d’oggetto. Vedi ora gli art. 16 e17 della conv.
 
 0.747.305.91
 
 Istituzione di un’Organizzazione marittima internazionale
 
-Campo di applicazione dell’accordo il 27 agosto 2003
+Campo d'applicazione il 2 maggio 200741
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Albania
 Algeria
@@ -1149,10 +1118,11 @@ Cambogia*
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
-Cina*
-Hong Kong
-Macao
+Cina
+Hong Konga
+Macaob
 Cipro
 Colombia
 Comore
@@ -1161,11 +1131,6 @@ Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
-Croazia
-Cuba*
-Côte d’Ivoire
-Danimarca*
-Dominica
 
 24 maggio
 31 ottobre
@@ -1192,6 +1157,7 @@ Dominica
 1° maggio
 15 ottobre
 24 agosto
+18 giugno
 17 febbraio
 1° marzo
 1° luglio
@@ -1204,11 +1170,8 @@ Dominica
 16 aprile
 10 aprile
 4 marzo
-8 luglio
-6 maggio
-4 novembre
-3 giugno
-18 dicembre
+
+41
 
 Entrata in vigore
 
@@ -1237,6 +1200,7 @@ Entrata in vigore
 1961
 1948
 1976
+1993
 1972
 1973
 1997
@@ -1249,11 +1213,6 @@ Entrata in vigore
 1986
 1962
 1981
-1992
-1966
-1960
-1959
-1979
 
 24 maggio
 31 ottobre
@@ -1280,6 +1239,7 @@ Entrata in vigore
 1° maggio
 17 marzo
 24 agosto
+18 giugno
 17 febbraio
 1° marzo
 1° luglio
@@ -1292,11 +1252,6 @@ Entrata in vigore
 16 aprile
 10 aprile
 4 marzo
-8 luglio
-6 maggio
-4 novembre
-3 giugno
-18 dicembre
 
 1993
 1963
@@ -1323,6 +1278,7 @@ Entrata in vigore
 1961
 1958
 1976
+1993
 1972
 1973
 1997
@@ -1335,11 +1291,10 @@ Entrata in vigore
 1986
 1962
 1981
-1992
-1966
-1960
-1959
-1979
+
+Una versione aggiornata campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 23
 
 0.747.305.91
@@ -1350,9 +1305,16 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Côte d'Ivoire
+Croazia
+Cuba*
+Danimarca*
+Isole Faeröer
+Dominica
+Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador
@@ -1388,16 +1350,16 @@ Iran
 Iraq*
 Irlanda
 Islanda*
+Isole Marshall
 Israele
-Italia
-Kazakstan
-Kenya
-Kuwait
-Lettonia
-Libano
-Liberia
-Libia
 
+4 novembre
+8 luglio
+6 maggio
+3 giugno
+18 dicembre
+18 dicembre
+25 agosto
 12 luglio
 17 marzo
 12 febbraio
@@ -1433,20 +1395,20 @@ Libia
 28 agosto
 26 febbraio
 8 novembre
+26 marzo
 24 aprile
-28 gennaio
-11 marzo
-22 agosto
-5 luglio
-1° marzo
-3 maggio
-6 gennaio
-16 febbraio
 
 24
 
 Entrata in vigore
 
+1960
+1992
+1966
+1959
+2002
+1979
+1953
 1956
 1958
 1981
@@ -1482,16 +1444,16 @@ Entrata in vigore
 1973
 1951
 1960
+1998
 1952
-1957
-1994
-1973
-1960
-1993
-1966
-1959
-1970
 
+4 novembre
+8 luglio
+6 maggio
+3 giugno
+18 dicembre
+18 dicembre
+17 marzo
 17 marzo
 17 marzo
 12 febbraio
@@ -1527,16 +1489,16 @@ Entrata in vigore
 28 agosto
 17 marzo
 8 novembre
+26 marzo
 17 marzo
-17 marzo
-11 marzo
-22 agosto
-5 luglio
-1° marzo
-3 maggio
-6 gennaio
-16 febbraio
 
+1960
+1992
+1966
+1959
+2002
+1979
+1958
 1958
 1958
 1981
@@ -1572,15 +1534,10 @@ Entrata in vigore
 1973
 1958
 1960
+1998
 1958
-1958
-1994
-1973
-1960
-1993
-1966
-1959
-1970
+
+0.747.305.91
 
 Istituzione di un’Organizzazione marittima internazionale
 
@@ -1588,9 +1545,18 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Italia
+Kazakstan
+Kenya
+Kiribati
+Kuwait
+Lettonia
+Libano
+Liberia
+Libia
 Lituania
 Lussemburgo
 Macedonia
@@ -1600,13 +1566,13 @@ Malaysia*
 Maldive
 Malta
 Marocco*
-Marshall, Isole
 Mauritania
 Maurizio
 Messico*
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1616,9 +1582,9 @@ Nigeria
 Norvegia*
 Nuova Zelanda
 Oman
-Paesi Bassi*
+Paesi Bassi
 Antille olandesi
-Aruba
+Arubac
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -1626,16 +1592,16 @@ Paraguay
 Perù
 Polonia*
 Portogallo
-Qatar
-Regno Unito
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
 
+28 gennaio
+11 marzo
+22 agosto
+28 ottobre
+5 luglio
+1° marzo
+3 maggio
+6 gennaio
+16 febbraio
 7 dicembre
 14 febbraio
 13 ottobre
@@ -1645,13 +1611,13 @@ Saint Vincent e Grenadine
 31 maggio
 22 giugno
 30 luglio
-26 marzo
 8 maggio
 18 maggio
 21 settembre
 12 dicembre
 22 dicembre
 11 dicembre
+10 ottobre
 17 gennaio
 6 luglio
 27 ottobre
@@ -1671,20 +1637,18 @@ Saint Vincent e Grenadine
 15 aprile
 16 marzo
 17 marzo
-19 maggio
-14 febbraio
-18 giugno
-25 agosto
-28 aprile
-24 dicembre
-8 ottobre
-10 aprile
-29 aprile
-
-0.747.305.91
 
 Entrata in vigore
 
+1957
+1994
+1973
+2003
+1960
+1993
+1966
+1959
+1970
 1995
 1991 A
 1993
@@ -1694,13 +1658,13 @@ Entrata in vigore
 1967
 1966 F
 1962
-1998
 1961
 1978
 1954
 2001
 1989
 1996
+2006
 1979
 1951
 1994
@@ -1720,16 +1684,16 @@ Entrata in vigore
 1968
 1960
 1976
-1977
-1994
-1993
-1953
-1965
-1958
-2001
-1980
-1981
 
+17 marzo
+11 marzo
+22 agosto
+28 ottobre
+5 luglio
+1° marzo
+3 maggio
+6 gennaio
+16 febbraio
 7 dicembre
 14 febbraio
 13 ottobre
@@ -1739,13 +1703,13 @@ Entrata in vigore
 31 maggio
 22 giugno
 30 luglio
-26 marzo
 8 maggio
 18 maggio
 17 marzo
 12 dicembre
 22 dicembre
 11 dicembre
+10 ottobre
 17 gennaio
 17 marzo
 27 ottobre
@@ -1765,16 +1729,16 @@ Entrata in vigore
 15 aprile
 16 marzo
 17 marzo
-19 maggio
-17 marzo
-18 giugno
-17 marzo
-28 aprile
-24 dicembre
-8 ottobre
-10 aprile
-29 aprile
 
+1958
+1994
+1973
+2003
+1960
+1993
+1966
+1959
+1970
 1995
 1991
 1993
@@ -1784,13 +1748,13 @@ Entrata in vigore
 1967
 1966
 1962
-1998
 1961
 1978
 1958
 2001
 1989
 1996
+2006
 1979
 1958
 1994
@@ -1810,15 +1774,6 @@ Entrata in vigore
 1968
 1960
 1976
-1977
-1958
-1993
-1958
-1965
-1958
-2001
-1980
-1981
 25
 
 0.747.305.91
@@ -1829,15 +1784,23 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Qatar
+Regno Unito
+Romania
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
 San Marino
+São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro*
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -1852,26 +1815,34 @@ Sudan
 Suriname
 Svezia*
 Svizzera*
-São Tomé e Príncipe
 Tanzania
 Thailandia
+Timor-Leste
 Togo
 Tonga
 Trinidad e Tobago
 Tunisia
 Turchia*
 Turkmenistan
+Tuvalu
 Ucraina
 Ungheria
 Uruguay
 Vanuatu
 Venezuela
 Vietnam
-Yemen
 
+19 maggio
+14 febbraio
+28 aprile
+24 dicembre
+8 ottobre
+10 aprile
+29 aprile
 27 giugno
 25 ottobre
 12 marzo
+9 luglio
 13 giugno
 7 novembre
 11 dicembre
@@ -1889,32 +1860,38 @@ Yemen
 14 ottobre
 27 aprile
 20 luglio
-9 luglio
 8 gennaio
 20 settembre
+10 maggio
 20 giugno
 23 febbraio
 27 aprile
 23 maggio
 25 marzo
 26 agosto
+19 maggio
 28 marzo
 10 giugno
 10 maggio
 21 ottobre
 27 ottobre
 12 giugno
-14 marzo
-
-* Riserve e dichiarazioni vedi qui appresso
 
 26
 
 Entrata in vigore
 
+1977
+1994
+1965
+1958
+2001
+1980
+1981
 1988
 1996
 2002
+1990
 1978
 1960
 2000
@@ -1932,26 +1909,34 @@ Entrata in vigore
 1976
 1959
 1955
-1990
 1974
 1973
+2005
 1983
 2000
 1965
 1963
 1958
 1993
+2004
 1994
 1970
 1968 F
 1986
 1975
 1984
-1979
 
+19 maggio
+17 marzo
+28 aprile
+24 dicembre
+8 ottobre
+10 aprile
+29 aprile
 27 giugno
 25 ottobre
 12 marzo
+9 luglio
 13 giugno
 7 novembre
 11 dicembre
@@ -1969,26 +1954,34 @@ Entrata in vigore
 14 ottobre
 27 aprile
 17 marzo
-9 luglio
 8 gennaio
 20 settembre
+10 maggio
 20 giugno
 23 febbraio
 27 aprile
 23 maggio
 25 marzo
 26 agosto
+19 maggio
 28 marzo
 10 giugno
 10 maggio
 21 ottobre
 27 ottobre
 12 giugno
-14 marzo
 
+1977
+1958
+1965
+1958
+2001
+1980
+1981
 1988
 1996
 2002
+1990
 1978
 1960
 2000
@@ -2006,26 +1999,71 @@ Entrata in vigore
 1976
 1959
 1958
-1990
 1974
 1973
+2005
 1983
 2000
 1965
 1963
 1958
 1993
+2004
 1994
 1970
 1968
 1986
 1975
 1984
-1979
+
+0.747.305.91
 
 Istituzione di un’Organizzazione marittima internazionale
 
-0.747.305.91
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Firmato senza riserva
+di ratificazione (F)
+
+Yemen
+Zimbabwe
+
+14 marzo
+16 agosto
+
+*
+a
+
+b
+
+c
+
+Entrata in vigore
+
+1979
+2005
+
+14 marzo
+16 agosto
+
+1979
+2005
+
+Riserve e dichiarazioni, vedi qui appresso.
+Dal 7 giu. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 19 dic. 1984, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Dal 2 feb. 1990 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 13 apr. 1987, la Conv. è applicabile anche alla RAS Macao dal
+20 dic. 1999.
+Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
+l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
+unicamente sulle relazioni di diritto costituzionale interne al Regno
 
 Riserve e dichiarazioni
 Cambogia
@@ -2033,29 +2071,26 @@ Il regio Governo del Cambogia, con l’accettazione della Convenzione per l’is
 dichiara che i provvedimenti da esso adottati o che potesse adottare per promuovere
 o aiutare la propria marina mercantile e le imprese nazionali di trasporti marittimi
 (come ad es. il finanziamento mediante prestiti a interesse di favore o privilegiato
-delle compagnie nazionali di navigazione marittima o l’attribuzione alle navi
-cambogiane di carichi appartenenti al regio Governo o da esso controllati, o ancora,
-il fatto di riservare il cabotaggio alla marina mercantile nazionale) come anche
-qualsiasi altra disposizione che esso dovesse prendere per promuovere lo sviluppo
-della marina mercantile cambogiana sono compatibili con gli scopi
-dell’Organizzazione intergovernativa consultiva della navigazione marittima, così
-come sono definiti all’articolo 1 b della Convenzione.
-Conseguentemente il regio Governo, prima di metterle in vigore, procederà a un riesame di tutte le raccomandazioni che dovesse adottare l’Organizzazione.
+delle compagnie nazionali di navigazione marittima o l’attribuzione alle navi cambogiane di carichi appartenenti al regio Governo o da esso controllati, o ancora, il
+fatto di riservare il cabotaggio alla marina mercantile nazionale) come anche qualsiasi altra disposizione che esso dovesse prendere per promuovere lo sviluppo della
+marina mercantile cambogiana sono compatibili con gli scopi dell’Organizzazione
+intergovernativa consultiva della navigazione marittima, così come sono definiti
+all’articolo 1 b della Convenzione.
+Conseguentemente il regio Governo, prima di metterle in vigore, procederà a un
+riesame di tutte le raccomandazioni che dovesse adottare l’Organizzazione.
 Il regio Governo dichiara inoltre che l’accettazione della Convenzione non produce
 e non produrrà né modificazioni né emendamenti di sorta alla legislazione in vigore
 sul territorio del Regno di Cambogia.
-Cina
-Dal 7 giugno 1967 al 30 giugno 1997, la convenzione era applicabile a Hong Kong
-in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio
-1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 dicembre 1984,
-la convenzione è applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
-Dal 2 febbraio 1990 al 19 dicembre 1999, la convenzione era applicabile a Macao in
-base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dicembre
-1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 aprile 1987, la convenzione è applicabile anche alla RAS Macao dal 20 dicembre 1999.
 Cuba
 Con l’accettazione della Convenzione per l’istituzione di un’Organizzazione intergovernativa consultiva della navigazione marittima, il Governo rivoluzionario della
 Repubblica di Cuba dichiara che la sua legislazione attuale, contenente disposizioni
 intese volutamente a promuovere e sviluppare la marina mercantile, è conforme agli
+27
+
+0.747.305.91
+
+Navigazione
+
 scopi generali dell’Organizzazione intergovernativa consultiva della navigazione
 marittima, definiti all’articolo 1b della Convenzione. Conseguentemente, qualsiasi
 raccomandazione in materia che fosse adottata dall’Organizzazione sarà riesaminata
@@ -2063,19 +2098,20 @@ dal Governo cubano con speciale riguardo alla propria politica nazionale.
 Danimarca
 Il Governo danese approva il programma di lavoro adottato alla prima Assemblea
 dell’Organizzazione nel gennaio 1959 e ritiene che quest’ultima possa contribuire,
-27
-
-0.747.305.91
-
-Navigazione
-
 nel campo tecnico e nautico, allo sviluppo del commercio e della navigazione marittimi nel mondo.
-Qualora l’Organizzazione dovesse occuparsi di problemi aventi carattere prettamente commerciale od economico, il Governo danese potrebbe essere indotto a invocare le disposizioni dell’articolo 59 della Convenzione, concernenti il ritiro dei
-membri dall’Organizzazione.
+Qualora l’Organizzazione dovesse occuparsi di problemi aventi carattere prettamente commerciale od economico, il Governo danese potrebbe essere indotto a invocare
+le disposizioni dell’articolo 59 della Convenzione, concernenti il ritiro dei membri
+dall’Organizzazione.
 Ecuador
-Il governo d’Ecuador dichiara che le misure protezionistiche adottate in quanto concerne la propria marina mercantile e la flotta mercantile della Grande Colombia
+Il governo d’Ecuador dichiara che le misure protezionistiche adottate in quanto
+concerne la propria marina mercantile e la flotta mercantile della Grande Colombia
 (Flotta Mercante Grancolombiana) le cui navi sono considerate ecuadoriane in virtù
-della partecipazione a detta flotta da parte del Governo d’Ecuador, perseguono unicamente lo scopo di promuovere lo sviluppo della marina mercantile nazionale nonché della flotta mercantile della Grande Colombia e sono conformi ai fini dell’Organizzazione marittima intergovernativa così come definiti all’articolo 1 b della Convenzione. Conseguentemente, il Governo d’Ecuador riesaminerà tutte le raccomandazioni che l’Organizzazione dovesse formulare in materia.
+della partecipazione a detta flotta da parte del Governo d’Ecuador, perseguono
+unicamente lo scopo di promuovere lo sviluppo della marina mercantile nazionale
+nonché della flotta mercantile della Grande Colombia e sono conformi ai fini
+dell’Organizzazione marittima intergovernativa così come definiti all’articolo 1 b
+della Convenzione. Conseguentemente, il Governo d’Ecuador riesaminerà tutte le
+raccomandazioni che l’Organizzazione dovesse formulare in materia.
 Finlandia
 Stessa dichiarazione della Danimarca.
 Grecia
@@ -2084,50 +2120,46 @@ India
 Con l’accettazione della Convenzione per l’istituzione di un’Organizzazione intergovernativa consultiva della navigazione marittima, il Governo indiano dichiara che
 tutti i provvedimenti ch’esso dovesse adottare o aver adottato per promuovere e
 aiutare la propria marina mercantile e le imprese nazionali di trasporti marittimi
-(come ad es. il finanziamento mediante concessione di prestiti a saggio ridotto o privilegiato, di compagnie nazionali di navigazione marittima o l’attribuzione a navi
+(come ad es. il finanziamento mediante concessione di prestiti a saggio ridotto o
+privilegiato, di compagnie nazionali di navigazione marittima o l’attribuzione a navi
 indiane di carichi appartenenti al Governo o da esso controllati, o, anche il fatto di
-riservare il cabotaggio alla marina mercantile nazionale) come anche tutte le altre disposizioni che il Governo indiano dovesse prendere promuovere lo sviluppo della
-marina mercantile indiana, sono compatibili con gli scopi dell’Organizzazione intergovernativa consultiva della navigazione marittima, così come sono definiti all’articolo 1b della Convenzione. Conseguentemente, qualsiasi raccomandazione che
-l’Organizzazione dovesse adottare in materia sarà riesaminata da parte del Governo
-indiano. Inoltre, il Governo indiano dichiara esplicitamente che l’accettazione della
-Convenzione surriferita non ha e non avrà come effetto quello di modificare o
-emendare in qualsiasi modo la legislazione vigente sui territori della Repubblica
-dell’India.
-
+riservare il cabotaggio alla marina mercantile nazionale) come anche tutte le altre
+disposizioni che il Governo indiano dovesse prendere promuovere lo sviluppo della
+marina mercantile indiana, sono compatibili con gli scopi dell’Organizzazione
+intergovernativa consultiva della navigazione marittima, così come sono definiti
+all’articolo 1b della Convenzione. Conseguentemente, qualsiasi raccomandazione
+che l’Organizzazione dovesse adottare in materia sarà riesaminata da parte del
 28
 
 Istituzione di un’Organizzazione marittima internazionale
 
 0.747.305.91
 
+Governo indiano. Inoltre, il Governo indiano dichiara esplicitamente che l’accettazione della Convenzione surriferita non ha e non avrà come effetto quello di modificare o emendare in qualsiasi modo la legislazione vigente sui territori della Repubblica dell’India.
 Indonesia
-Con l’accettazione della Convenzione, il Governo della Repubblica d’Indonesia dichiara che è nel campo tecnico e nautico che l’Organizzazione può contribuire allo
+Con l’accettazione della Convenzione, il Governo della Repubblica d’Indonesia
+dichiara che è nel campo tecnico e nautico che l’Organizzazione può contribuire allo
 sviluppo della navigazione e del commercio marittimi nel mondo.
 Riguardo ai problemi puramente commerciali o economici, il Governo ritiene che
 l’assistenza e il sostegno alle imprese marittime mercantili del paese, per l’espansione del proprio commercio interno ed esterno nonché per la sua sicurezza, corrispondono agli scopi dell’Organizzazione così come sono specificati all’articolo 1 b
 della Convenzione.
-Conseguentemente, l’accettazione non produrrà mai l’effetto d’alterare o di modificare in qualsiasi modo la legislazione vigente nella Repubblica d’Indonesia e
-qualsiasi raccomandazione che fosse adottata in materia dall’Organizzazione sarà riesaminata dal Governo della Repubblica d’Indonesia.
+Conseguentemente, l’accettazione non produrrà mai l’effetto d’alterare o di modificare in qualsiasi modo la legislazione vigente nella Repubblica d’Indonesia e qualsiasi raccomandazione che fosse adottata in materia dall’Organizzazione sarà riesaminata dal Governo della Repubblica d’Indonesia.
 Iraq
-L’Iraq dichiara che le disposizioni di cui al paragrafo b) dell’articolo primo non sono incompatibili con le misure adottate dall’Iraq, sia allo scopo d’incoraggiare e
+L’Iraq dichiara che le disposizioni di cui al paragrafo b) dell’articolo primo non sono
+incompatibili con le misure adottate dall’Iraq, sia allo scopo d’incoraggiare e
 d’aiutare le sue proprie compagnie nazionali di navigazione marittima quali
 l’attribuzione di prestiti, il trasporto di determinate merci a bordo di navi da carico
-battenti la propria bandiera, l’impiego della marina mercantile nazionale per il cabotaggio, sia allo scopo di sviluppare e di accrescere la flotta o i trasporti marittimi
-su scala nazionale.
+battenti la propria bandiera, l’impiego della marina mercantile nazionale per il
+cabotaggio, sia allo scopo di sviluppare e di accrescere la flotta o i trasporti marittimi su scala nazionale.
 Islanda
 L’Islanda si riserva il diritto di rivenire sulla propria ratificazione se fosse successivamente deciso di estendere la competenza dell’OMCI a problemi di natura prettamente commerciale o finanziaria.
-L’Islanda concede grande importanza alla validità reale dell’articolo 59 della
-Convenzione, concernente il ritiro.
+L’Islanda concede grande importanza alla validità reale dell’articolo 59 della Convenzione, concernente il ritiro.
 Malaysia
 Con l’accettazione della Convenzione per l’istituzione d’una Organizzazione intergovernativa consultiva della navigazione marittima, il Governo malese dichiara che
 tutti i provvedimenti ch’esso dovesse adottare per promuovere e aiutare la propria
-marina mercantile e le imprese nazionali di trasporti marittimi (come ad es. il finanziamento mediante concessione di prestiti a saggio ridotto o privilegiato, di compagnie nazionali di navigazione marittima o l’attribuzione a navi malesi di carichi appartenenti al Governo o da esso controllati, o, anche il fatto di riservare il
-cabotaggio alla marina mercantile nazionale) come anche tutte le altre disposizioni
-che il Governo malese dovesse prendere per promuovere lo sviluppo della marina
-mercantile malese, sono compatibili con gli scopi dell’Organizzazione intergovernativa consultiva della navigazione marittima, così come sono definiti all’articolo 1 b
-della convenzione. Conseguentemente, qualsiasi raccomandazione che
-l’Organizzazione dovesse adottare in materia sarà riesaminata da parte del Governo
-malese. Inoltre, il Governo malese dichiara esplicitamente, che l’accettazione della
+marina mercantile e le imprese nazionali di trasporti marittimi (come ad es. il finanziamento mediante concessione di prestiti a saggio ridotto o privilegiato, di compagnie nazionali di navigazione marittima o l’attribuzione a navi malesi di carichi
+appartenenti al Governo o da esso controllati, o, anche il fatto di riservare il cabotaggio alla marina mercantile nazionale) come anche tutte le altre disposizioni che il
+Governo malese dovesse prendere per promuovere lo sviluppo della marina mercan-
 
 29
 
@@ -2135,54 +2167,48 @@ malese. Inoltre, il Governo malese dichiara esplicitamente, che l’accettazione
 
 Navigazione
 
-Convenzione surriferita non ha e non avrà come effetto quello di modificare o
-emendare in qualsiasi modo la legislazione vigente in Malaysia.
+tile malese, sono compatibili con gli scopi dell’Organizzazione intergovernativa
+consultiva della navigazione marittima, così come sono definiti all’articolo 1 b della
+convenzione. Conseguentemente, qualsiasi raccomandazione che l’Organizzazione
+dovesse adottare in materia sarà riesaminata da parte del Governo malese. Inoltre, il
+Governo malese dichiara esplicitamente, che l’accettazione della Convenzione
+surriferita non ha e non avrà come effetto quello di modificare o emendare in qualsiasi modo la legislazione vigente in Malaysia.
 Marocco
 Divenendo membro dell’Organizzazione, il Governo del Regno del Marocco dichiara di non accettare l’idea d’un ampliamento delle attività dell’Organizzazione che,
-dal campo prettamente tecnico e nautico, fossero estese a quello economico e
-commerciale, così come previsto ai capoversi b e c dell’articolo 1 della Convenzione. Se ciò fosse attuato, il Governo del Regno del Marocco si riserva il diritto di riconsiderare la propria posizione tenuto conto della situazione che ne risulterebbe, e
-potrebbe essere indotto a invocare l’articolo 59 della Convenzione, concernente il
-ritiro.
+dal campo prettamente tecnico e nautico, fossero estese a quello economico e commerciale, così come previsto ai capoversi b e c dell’articolo 1 della Convenzione. Se
+ciò fosse attuato, il Governo del Regno del Marocco si riserva il diritto di riconsiderare la propria posizione tenuto conto della situazione che ne risulterebbe, e potrebbe
+essere indotto a invocare l’articolo 59 della Convenzione, concernente il ritiro.
 Messico
 Il Governo degli Stati Uniti del Messico, aderendo alla Convenzione, considera che
-nessuna delle disposizioni di quest’ultima è intesa a modificare le legislazioni nazionali concernenti le pratiche commerciali restrittive e pertanto dichiara esplicitamente che l’adesione del Messico non ha e non avrà come effetto quello di modificare l’applicazione delle leggi contro i monopoli, in vigore sul territorio della Repubblica messicana.
+nessuna delle disposizioni di quest’ultima è intesa a modificare le legislazioni nazionali concernenti le pratiche commerciali restrittive e pertanto dichiara esplicitamente
+che l’adesione del Messico non ha e non avrà come effetto quello di modificare
+l’applicazione delle leggi contro i monopoli, in vigore sul territorio della Repubblica
+messicana.
 Norvegia
 Stessa dichiarazione della Danimarca.
-Paesi Bassi
-Il 1° gennaio 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha
-ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento
-ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno.
 Polonia
 Con l’accettazione della Convenzione per l’istituzione di un’Organizzazione intergovernativa consultiva della navigazione marittima, firmata a Ginevra il 6 marzo
-1948, il Governo della Repubblica popolare di Polonia dichiara d’approvare il
-programma di lavoro dell’Organizzazione, adotto dall’Assemblea nella prima
-sessione del gennaio 1959.
+1948, il Governo della Repubblica popolare di Polonia dichiara d’approvare il programma di lavoro dell’Organizzazione, adotto dall’Assemblea nella prima sessione
+del gennaio 1959.
 Il Governo della Repubblica popolare di Polonia ritiene che l’Organizzazione debba
 contribuire allo sviluppo del commercio e della navigazione marittimi nel mondo,
 nel campo tecnico e nautico.
-Serbia e Montenegro
-Divenendo membro dell’Organizzazione, il Governo della Repubblica popolare federativa di Jugoslavia dichiara di non accettare l’idea d’un eventuale ampliamento
-delle attività dell’Organizzazione che al campo prettamente tecnico e nautico fossero
-estese a quello economica e commerciale, come previsto ai capoversi b e c dell’articolo 1 della Convenzione. Se ciò fosse attuato, il Governo della Repubblica popola-
-
+Spagna
+L’Organizzazione marittima consultiva intergovernativa non deve estendere la
+propria azione e problemi d’ordine economico o commerciale e si limiterà all’esame
+di problemi di carattere tecnico.
+Stati Uniti
+Restando inteso che nessuna delle disposizioni della convenzione per l’istituzione di
+un’Organizzazione intergovernativa consultiva della navigazione marittima miri a
 30
 
 Istituzione di un’Organizzazione marittima internazionale
 
 0.747.305.91
 
-re federativa di Jugoslavia si riserva il diritto di riconsiderare la propria posizione,
-tenuto conto della situazione che ne dovesse risultare.
-D’altra parte, il Governo della Repubblica popolare federativa di Jugoslavia si dichiara disposto ad adempiere gli obblighi verso l’Organizzazione come è indicato
-nello strumento d’accettazione.
-Spagna
-L’Organizzazione marittima consultiva intergovernativa non deve estendere la propria azione e problemi d’ordine economico o commerciale e si limiterà all’esame di
-problemi di carattere tecnico.
-Stati Uniti
-Restando inteso che nessuna delle disposizioni della convenzione per l’istituzione di
-un’Organizzazione intergovernativa consultiva della navigazione marittima miri a
 modificare la legislazione nazionale concernente le pratiche commerciali restrittive,
-con la presente è dichiarato che la ratificazione della Convenzione da parte del Governo degli stati Uniti non ha e non avrà effetto di mutare o modificare in alcun
+con la presente è dichiarato che la ratificazione della Convenzione da parte del
+Governo degli stati Uniti non ha e non avrà effetto di mutare o modificare in alcun
 modo l’applicazione delle leggi americane anti-trust.
 Svezia
 Dichiarazione analoga a quella della Danimarca.
@@ -2197,8 +2223,7 @@ concerne il testo dell’articolo VI, dell’accordo, attualmente in fase di dis
 l’IMCO e l’UNO, sia per qualsiasi altra clausola analoga che dovesse sostituire o
 completare questa disposizione, nell’accordo menzionato o in qualsiasi altro trattato.
 Turchia
-L’accettazione non produce effetto sulle disposizioni della legislazione turca
-concernente il cabotaggio e il monopolio.
+L’accettazione non produce effetto sulle disposizioni della legislazione turca concernente il cabotaggio e il monopolio.
 
 31
 
