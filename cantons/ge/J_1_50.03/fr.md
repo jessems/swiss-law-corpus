@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.03"
 title: "Contrat-type de travail pour les travailleurs de l'économie domestique à temps complet et à temps partiel"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/177780/fr"
+version: "2007-05-03"
+source: "https://www.lexfind.ch/tolv/177781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31641"
 format: "pdf"
 ---
@@ -19,7 +19,6 @@ Tableau historique
 
 du 30 mars 2004 (a)
 (Entrée en vigueur : 1 erjuillet 2004)
-Etat au 14 novembre 2006
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 Ã 360 du Code des obligations (CO), 1, alinÃ©a 1, lettre c, de la loi concernant la Chambre des relations collectives de
@@ -410,7 +409,7 @@ heures.(2)
 9 Les salaires minima en espÃ¨ces prÃ©vus Ã lÂalinÃ©a 2 ont un
 
 caractÃ¨re impÃ©ratif.(1)
-10 Les alinÃ©as 8 et 9 du prÃ©sent article entrent en vigueur le 3 mai 2005 et sont valables pour une durÃ©e de deux ans dÃ¨s cette date. (1)
+10 La validitÃ© des alinÃ©as 8 et 9 est prorogÃ©e jusqu'au 2 mai 2011. (3)
 
 Art. 19Â Â Â Â Â Â Accidents
 1 Chaque employeur est tenu dÂassurer son personnel contre les accidents professionnels et, s'il est occupÃ© au moins 8 heures par
@@ -756,7 +755,7 @@ vigueur
 
 J 1 50.03
 
-CT de travail pour les travailleurs de l'économie domestique à temps complet et à temps partiel
+CT de travail pour les travailleurs de l’économie domestique à temps complet et à temps partiel
 
 30.03.2004
 
@@ -764,9 +763,11 @@ CT de travail pour les travailleurs de l'économie domestique à temps complet e
 
 01.03.2005
 31.01.2006
+13.03.2007
 
 03.05.2005
 01.01.2006
+03.05.2007
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 16/1g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
@@ -774,3 +775,6 @@ et les jours fériés du 10.05.1844)
 Modifications :
 1. n. : 18/8-18/10
 2. n. : 1/3g; n.t. : 12/1, 18/1, 18/2, 18/8
+3. n.t. : 18/10
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
