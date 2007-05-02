@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Strumento di emendamento alla Costituzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994 e di Minneapolis 1998, del 18 ottobre 2002 (con annesso)"
 lang: "it"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20060117/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20060117-it-pdf-a.pdf"
+version: "2007-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20070503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20070503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Adottato a Marrakech il 18 ottobre 2002
 Ratificato con strumenti depositati dalla Svizzera il 17 gennaio 2006
 Entrato in vigore per la Svizzera il 17 gennaio 2006
 
-(Stato 3 ottobre 2006)
+(Stato 3 maggio 2007)
 
 (Versione consolidata)
 Preambolo
@@ -56,12 +56,6 @@ abis) d’incoraggiare e ampliare la partecipazione degli enti e delle organizza
 un partenariato fruttuoso tra di esse e gli Stati membri allo scopo di
 raggiungere gli obiettivi generali enunciati nell’oggetto dell’Unione;
 
-4
-
-b)
-
-di promuovere e di offrire assistenza tecnica ai Paesi in via di svi-
-
 RU 2006 4001
 1
 Il testo originale franc. è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
@@ -80,9 +74,14 @@ RS 0.784.02
 
 Telecomunicazioni
 
-luppo nel settore delle telecomunicazioni e di promuovere inoltre la
+4
+
+b)
+
+di promuovere e di offrire assistenza tecnica ai Paesi in via di sviluppo nel settore delle telecomunicazioni e di promuovere inoltre la
 mobilitazione delle risorse materiali, umane e finanziarie necessarie
 per la sua attuazione, nonché l’accesso alle informazioni.
+
 5
 
 c)
@@ -2501,21 +2500,25 @@ Telefonia: Mezzo di telecomunicazione essenzialmente destinato allo scambio di i
 
 Telecomunicazioni
 
-Campo d’applicazione dell’emendamento di Marrakech (2002)
-il 5 settembre 2006
+Campo d’applicazione il 3 maggio 20077
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
+Angola
 Arabia Saudita
 Australia
 Austria*
 Bahrein
+Belarus
+Botswana
 Bulgaria
 Cambogia
 Canada
+Ceca, Repubblica
 Corea (Sud)
 Danimarca
 Ecuador
@@ -2524,11 +2527,15 @@ Emirati Arabi Uniti
 Estonia
 Finlandia
 Gabon
+Germania
 Giappone
 Indonesia
 Iraq
+Kiribati
 Lettonia
 Liechtenstein
+Lituania
+Lussemburgo
 Malaysia
 Malta
 Messico
@@ -2537,26 +2544,22 @@ Monaco
 Montenegro
 Nuova Zelanda
 Oman
+Pakistan
 Panama
-Qatar
-Repubblica Ceca
-Saint Kitts e Nevis
-San Marino
-Singapore
-Slovacchia
-Somalia
-Spagna*
-Svezia
-Svizzera*
 
+5 novembre
 24 giugno
+10 novembre
 20 settembre
 3 marzo
 27 gennaio
 20 settembre
+9 agosto
+14 novembre
 3 agosto
 18 dicembre
 26 aprile
+18 dicembre
 5 maggio
 20 giugno
 16 giugno
@@ -2565,11 +2568,15 @@ Svizzera*
 12 gennaio
 19 ottobre
 21 luglio
+6 dicembre
 2 luglio
 3 febbraio
 8 febbraio
+10 gennaio
 25 novembre
 13 aprile
+7 dicembre
+27 aprile
 24 dicembre
 6 aprile
 18 ottobre
@@ -2578,43 +2585,45 @@ Svizzera*
 21 giugno
 20 giugno
 25 ottobre
+10 gennaio
 27 agosto
-22 dicembre
-18 dicembre
-15 marzo
-14 febbraio
-11 giugno
-15 marzo
-24 giugno
-16 maggio
-22 dicembre
-17 gennaio
+
+7
 
 36
 
 Entrata in vigore
 
-2005
-2005
-2005
 2006
-2004
-2004
-2003
-2004
-2004
-2003
-2004
-2004
-2005
-2005
-2004
-2004
-2004
 2005
 2006 A
 2005
+2005
 2006
+2004
+2006
+2006
+2004
+2003
+2004
+2003
+2004
+2003
+2004
+2004
+2005
+2005
+2004
+2004
+2006
+2004
+2005
+2006 A
+2007 A
+2005
+2006
+2006
+2007
 2004
 2004
 2005
@@ -2623,26 +2632,22 @@ Entrata in vigore
 2006 A
 2006
 2004
+2007
 2004
-2004
-2003
-2006 A
-2006
-2004
-2004
-2005 A
-2006
-2003
-2006
 
+5 novembre
 24 giugno
+10 novembre
 20 settembre
 3 marzo
 27 gennaio
 20 settembre
+9 agosto
+14 novembre
 3 agosto
 1° gennaio
 26 aprile
+1° gennaio
 5 maggio
 1° gennaio
 16 giugno
@@ -2651,11 +2656,15 @@ Entrata in vigore
 12 gennaio
 19 ottobre
 27 luglio
+6 dicembre
 2 luglio
 3 febbraio
 8 febbraio
+10 gennaio
 25 novembre
 13 aprile
+7 dicembre
+27 aprile
 24 dicembre
 6 aprile
 18 ottobre
@@ -2664,39 +2673,42 @@ Entrata in vigore
 21 giugno
 20 giugno
 25 ottobre
+10 gennaio
 27 agosto
-22 dicembre
-1° gennaio
-15 marzo
-14 febbraio
-11 giugno
-15 marzo
-24 giugno
-16 maggio
-22 dicembre
-17 gennaio
 
-2005
-2005
-2005
-2006
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2005
-2004
-2004
-2004
-2006
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 2006
 2005
 2006
+2005
+2005
+2006
+2004
+2006
+2006
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2005
+2004
+2004
+2006
+2004
+2006
+2006
+2007
+2005
+2006
+2006
+2007
 2004
 2004
 2005
@@ -2705,17 +2717,8 @@ Entrata in vigore
 2006
 2006
 2004
+2007
 2004
-2004
-2004
-2006
-2006
-2004
-2004
-2005
-2006
-2003
-2006
 
 Unione internazionale delle telecomunicazioni – Emendamento alla Cost.
 
@@ -2724,12 +2727,40 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Perù
+Qatar
+Ruanda
+Saint Kitts e Nevis
+San Marino
+Singapore
+Siria
+Slovacchia
+Somalia
+Spagna*
+Sudafrica
+Svezia
+Svizzera*
 Trinidad e Tobago
 Turchia
+Uzbekistan
 Vietnam
 
+18 ottobre
+22 dicembre
+5 ottobre
+15 marzo
+14 febbraio
+11 giugno
+14 febbraio
+15 marzo
+24 giugno
+16 maggio
+18 ottobre
+22 dicembre
+17 gennaio
 16 febbraio
 3 marzo
+19 gennaio
 12 novembre
 
 *
@@ -2738,16 +2769,58 @@ Vietnam
 
 Entrata in vigore
 
-2004 A
 2006
-2003
-
-16 febbraio
-3 marzo
-12 novembre
-
 2004
 2006
+2006 A
+2006
+2004
+2007
+2004
+2005 A
+2006
+2006
+2003
+2006
+2004 A
+2006
+2007 A
+2003
+
+18 ottobre
+22 dicembre
+5 ottobre
+15 marzo
+14 febbraio
+11 giugno
+14 febbraio
+15 marzo
+24 giugno
+16 maggio
+18 ottobre
+22 dicembre
+17 gennaio
+16 febbraio
+3 marzo
+19 gennaio
+12 novembre
+
+2006
+2004
+2006
+2006
+2006
+2004
+2007
+2004
+2005
+2006
+2006
+2003
+2006
+2004
+2006
+2007
 2003
 
 Riserve e dichiarazioni.
