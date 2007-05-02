@@ -4,8 +4,8 @@ sr: "0.784.405"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877"
 title: "Europäisches Übereinkommen vom 5. Mai 1989 über das grenzüberschreitende Fernsehen (mit Anhang)"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20040501-de-pdf-a.pdf"
+version: "2007-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20070503/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20070503-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19913
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1991
 Inkrafttreten für die Schweiz 1. Mai 1993
 
-(Stand am 11. Mai 2004)
+(Stand am 3. Mai 2007)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Vertragsstaaten des Europäischen Kulturabkommens4, die dieses Übereinkommen unterzeichnen –
@@ -116,8 +116,7 @@ das durch einen Rundfunkveranstalter im Sinne des Buchstabens c bereitgestellt w
 
 e.
 
-«europäische audiovisuelle Werke» kreative Arbeiten, deren Produktion
-oder Koproduktion von europäischen natürlichen oder juristischen Personen
+«europäische audiovisuelle Werke» kreative Arbeiten, deren Produktion oder Koproduktion von europäischen natürlichen oder juristischen Personen
 kontrolliert wird;
 
 f.
@@ -833,19 +832,23 @@ verursachten Kosten werden von den Parteien zu gleichen Teilen getragen.
 
 Fernmeldeverkehr
 
-Geltungsbereich des Übereinkommens am 1. Mai 2004
+Geltungsbereich am 3. Mai 20077
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Albanien
+Bosnien und Herzegowina
 Bulgarien
 Deutschland
 Estland
 Finnland*
-Frankreich
+Frankreich*
 Heiliger Stuhl
 Italien
-Kroatien
+Kroatien*
 Lettland*
 Liechtenstein*
 Litauen
@@ -856,6 +859,7 @@ Norwegen*
 Österreich
 Polen
 Portugal
+Rumänien*
 San Marino
 Schweiz*
 Slowakei*
@@ -869,198 +873,152 @@ Guernsey
 Jersey
 Zypern
 
+27. April
+2005
+5. Januar
+2005
 3. März
+1999
 22. Juli
+1994
 24. Januar
+2000
 18. August
+1994
 21. Oktober
+1994
 7. Januar
+1993
 12. Februar
-12. Dezember
+1992
+12. Dezember 2001
 26. Juni
+1998
 12. Juli
-27. September
+1999
+27. September 2000
 21. Januar
-18. November
+1993
+18. November 2003
 26. März
+2003
 30. Juli
+1993
 7. August
-7. September
+1998
+7. September 1990
 30. Mai
+2002
+13. Juli
+2004
 31. Januar
+1990
 9. Oktober
+1991
 20. Januar
+1997
 29. Juli
+1999
 19. Februar
-17. November
+1998
+17. November 2003
 21. Januar
-2. September
+1994
+2. September 1996
 9. Oktober
-2. September
-2. September
+1991
+2. September 1994
+2. September 1994
 10. Oktober
+1991
+
+1. August
+2005
+1. Mai
+2005
+1. Juli
+1999
+1. November 1994
+1. Mai
+2000
+1. Dezember 1994
+1. Februar
+1995
+1. Mai
+1993
+1. Mai
+1993
+1. April
+2002
+1. Oktober
+1998
+1. November 1999
+1. Januar
+2001
+1. Mai
+1993
+1. März
+2004
+1. Juli
+2003
+1. November 1993
+1. Dezember 1998
+1. Mai
+1993
+1. September 2002
+1. November 2004
+1. Mai
+1993
+1. Mai
+1993
+1. Mai
+1997
+1. November 1999
+1. Juni
+1998
+1. März
+2004
+1. Mai
+1994
+1. Januar
+1997
+1. Mai
+1993
+1. Januar
+1995
+1. Januar
+1995
+1. Mai
+1993
 
 *
 
-In-Kraft-Treten
-
-1999
-1994
-2000
-1994
-1994
-1993
-1992
-2001
-1998
-1999
-2000
-1993
-2003
-2003
-1993
-1998
-1990
-2002
-1990
-1991
-1997
-1999
-1998
-2003
-1994
-1996
-1991
-1994
-1994
-1991
-
-1. Juli
-1. November
-1. Mai
-1. Dezember
-1. Februar
-1. Mai
-1. Mai
-1. April
-1. Oktober
-1. November
-1. Januar
-1. Mai
-1. März
-1. Juli
-1. November
-1. Dezember
-1. Mai
-1. September
-1. Mai
-1. Mai
-1. Mai
-1. November
-1. Juni
-1. März
-1. Mai
-1. Januar
-1. Mai
-1. Januar
-1. Januar
-1. Mai
-
-1999
-1994
-2000
-1994
-1995
-1993
-1993
-2002
-1998
-1999
-2001
-1993
-2004
-2003
-1993
-1998
-1993
-2002
-1993
-1993
-1997
-1999
-1998
-2004
-1994
-1997
-1993
-1995
-1995
-1993
-
-Vorbehalte und Erklärungen siehe hiernach.
-
 Vorbehalte und Erklärungen
-Finnland
-Gemäss Artikel 32 Absatz 1 des Übereinkommens erklärt Finnland, dass es sich das
-Recht vorbehält, sich einer Weiterverbreitung von Programmen auf seinem Territorium zu widersetzen, sollten diese gegen die nationale Gesetzgebung verstossen und
-Werbung für alkoholische Getränke nach Massgabe von Artikel 15 Absatz 2 des
-vorliegenden Übereinkommens beinhalten.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+7
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 18
 
 Grenzüberschreitendes Fernsehen
 
 0.784.405
 
-Lettland
-Gemäss Artikel 32 des Übereinkommens behält sich die Republik Lettland das
-Recht vor, die Weiterverbreitung von Programmen, welche Werbung für alkoholische Getränke enthalten, auf dem Hoheitsgebiet der Republik Lettland zu beschränken.
-Liechtenstein
-Das Fürstentum Liechtenstein behält sich das Recht vor, sich in seinem Hoheitsgebiet der Weiterverbreitung von Programmen zu widersetzen, die Werbung für
-alkoholische Getränke in Übereinstimmung mit Artikel 15 Absatz 2 dieses Übereinkommens enthalten, auch wenn diese Weiterverbreitung lediglich die innerstaatliche
-Gesetzgebung verletzt.
-Mazedonien
-Gemäss Artikel 32 Absatz 1 Buchstabe a des Übereinkommens behält sich die
-Regierung der Republik Mazedonien das Recht vor, sich der Weiterverbreitung von
-Programmen zu widersetzen, die Werbung für alkoholische Getränke enthalten, die
-der innerstaatlichen Gesetzgebung nicht entspricht.
-Moldau
-Die Republik Moldova erklärt, dass sie, bis zur Wiederherstellung der territorialen
-Integrität der Republik Moldau, die Bestimmungen des Übereinkommens lediglich
-auf dem durch die Regierung der Republik Moldau kontrollierten Hoheitsgebiet
-anwendet.
-Gemäss Artikel 32 des Übereinkommens behält sich die Republik Moldau das Recht
-vor, auf ihrem Hoheitsgebiet die Weiterverbreitung von Programmen zu beschränken, welche Werbung für alkoholische Getränke enthalten.
-Norwegen
-Gemäss Artikel 32 Absatz 1.a behält sich die Regierung Norwegens das Recht vor,
-die Weiterverbreitung von Programmen, welche dem norwegischen Landesrecht
-nicht entsprechende Werbung für alkoholische Getränke enthalten, zu beschränken.
+Vorbehalte und Erklärungen
 Schweiz
 Die Schweiz behält sich das Recht vor, sich in ihrem Hoheitsgebiet der Weiterverbreitung von Programmen zu widersetzen, die Werbung für alkoholische Getränke
 in Übereinstimmung mit Artikel 15 Absatz 2 dieses Übereinkommens enthalten,
 auch wenn diese Weiterverbreitung lediglich schweizerische Gesetze verletzt.
-Slowakei
-Gemäss Artikel 32 Absatz 1 Buchstabe a des Übereinkommens erklärt die slowakische Republik, dass sie sich das Recht vorbehält, sich in ihrem Hoheitsgebiet der
-Weiterverbreitung von Programmen zu widersetzen, die Werbung für alkoholische
-Getränke in Übereinstimmung mit Artikel 15 Absatz 2 dieses Übereinkommens
 
 19
 
 0.784.405
 
-Fernmeldeverkehr
-
-enthalten, auch wenn diese Weiterverbreitung lediglich die innerstaatliche Gesetzgebung verletzt.
-Slowenien
-Die Republik Slowenien erklärt, dass sie sich das Recht vorbehält, sich der Weiterverbreitung von Programmen auf ihrem Hoheitsgebiet zu widersetzen, die in Übereinstimmung mit Artikel 15 Absatz 2 des Übereinkommens Werbung für alkoholische Getränke enthält.
-Ungarn
-Die Republik Ungarn erklärt, gemäss Artikel 26 Absatz 2 des Übereinkommens,
-dass sie die Anwendung des im Anhang zu diesem Übereinkommen vorgesehenen
-Schiedsverfahrens von Rechts wegen ohne besondere Übereinkunft gegenüber jeder
-anderen Vertragspartei, welche dieselbe Verpflichtung übernimmt, anerkennt.
-Gemäss Artikel 32 Absatz 1 des Übereinkommens erklärt die Republik Ungarn, dass
-sie sich das Recht vorbehält, sich einer Weiterverbreitung von Programmen auf
-ihrem Hoheitsgebiet zu widersetzen, sollten diese gegen die nationale Gesetzgebung
-verstossen und Werbung für alkoholische Getränke nach Massgabe von Artikel 15
-Absatz 2 des Übereinkommens enthalten.
-
 20
+
+Fernmeldeverkehr
