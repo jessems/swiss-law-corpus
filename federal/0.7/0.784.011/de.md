@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Änderungsurkunde vom 18. Oktober 2002 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998 geänderten Konstitution der Internationalen Fernmeldeunion (mit Anlagen)"
 lang: "de"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20060117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20060117-de-pdf-a.pdf"
+version: "2007-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20070503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20070503-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ format: "pdf"
 Änderungsurkunde
 zu der von den Konferenzen der Bevollmächtigten
 in Kyoto 1994 und Minneapolis 1998 geänderten
-Konstitution2
+Konstitution der Internationalen Fernmeldeunion2
 Angenommen in Marrakesch am 18. Oktober 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Januar 2006
 Für die Schweiz in Kraft getreten am 17. Januar 2006
 
-(Stand am 3. Oktober 2006)
+(Stand am 3. Mai 2007)
 
 (Konsolidierte Fassung)
 Präambel
@@ -2520,19 +2520,25 @@ Telefonie: Form des Fernmeldeverkehrs, die im Wesentlichen für den Austausch vo
 
 Internationale Fernmeldeunion - Änderung der Konstitution
 
-Geltungsbereich der Änderung von Marrakesch (2002)
-am 5. September 2006
+Geltungsbereich am 3. Mai 20077
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Afghanistan
 Ägypten
 Albanien
+Angola
 Australien
 Bahrain
+Belarus
+Botsuana
 Bulgarien
 Dänemark
+Deutschland
 Ecuador
 Estland
 Finnland
@@ -2543,9 +2549,12 @@ Japan
 Kambodscha
 Kanada
 Katar
+Kiribati
 Korea (Süd-)
 Lettland
 Liechtenstein
+Litauen
+Luxemburg
 Malaysia
 Malta
 Mexiko
@@ -2555,8 +2564,170 @@ Montenegro
 Neuseeland
 Oman
 Österreich*
+Pakistan
 Panama
-St. Kitts und Nevis
+Peru
+Ruanda
+
+5. November 2006
+8. Juli
+2004
+24. Juni
+2005
+10. November 2006 B
+3. März
+2005
+20. September 2004
+9. August
+2006
+14. November 2006
+3. August
+2004
+20. Juni
+2003
+6. Dezember 2006
+16. Juni
+2004
+12. Januar
+2005
+19. Oktober
+2004
+21. Juli
+2004
+3. Februar
+2005
+8. Februar
+2006 B
+2. Juli
+2004
+18. Dezember 2003
+26. April
+2004
+22. Dezember 2004
+10. Januar
+2007 B
+5. Mai
+2004
+25. November 2005
+13. April
+2006
+7. Dezember 2006
+27. April
+2007
+24. Dezember 2004
+6. April
+2004
+18. Oktober
+2005
+15. September 2004
+29. Juli
+2004 B
+21. Juni
+2006 B
+20. Juni
+2006
+25. Oktober
+2004
+27. Januar
+2006
+10. Januar
+2007
+27. August
+2004
+18. Oktober
+2006
+5. Oktober
+2006
+
+5. November 2006
+8. Juli
+2004
+24. Juni
+2005
+10. November 2006
+3. März
+2005
+20. September 2004
+9. August
+2006
+14. November 2006
+3. August
+2004
+1. Januar
+2004
+6. Dezember 2006
+16. Juni
+2004
+12. Januar
+2005
+19. Oktober
+2004
+27. Juli
+2004
+3. Februar
+2006
+8. Februar
+2006
+2. Juli
+2004
+1. Januar
+2004
+26. April
+2004
+22. Dezember 2004
+10. Januar
+2007
+5. Mai
+2004
+25. November 2005
+13. April
+2006
+7. Dezember 2006
+27. April
+2007
+24. Dezember 2004
+6. April
+2004
+18. Oktober
+2005
+15. September 2004
+29. Juli
+2004
+21. Juni
+2006
+20. Juni
+2006
+25. Oktober
+2004
+27. Januar
+2006
+10. Januar
+2007
+27. August
+2004
+18. Oktober
+2006
+5. Oktober
+2006
+
+7
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+37
+
+0.784.011
+
+Fernmeldeverkehr
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
 San Marino
 Saudi-Arabien
 Schweden
@@ -2565,208 +2736,82 @@ Singapur
 Slowakei
 Somalia
 Spanien*
+St. Kitts und Nevis
+Südafrika
+Syrien
 Trinidad und Tobago
 Tschechische Republik
-
-8. Juli
-24. Juni
-3. März
-20. September
-3. August
-20. Juni
-16. Juni
-12. Januar
-19. Oktober
-21. Juli
-3. Februar
-8. Februar
-2. Juli
-18. Dezember
-26. April
-22. Dezember
-5. Mai
-25. November
-13. April
-24. Dezember
-6. April
-18. Oktober
-15. September
-29. Juli
-21. Juni
-20. Juni
-25. Oktober
-27. Januar
-27. August
-15. März
-14. Februar
-20. September
-22. Dezember
-17. Januar
-11. Juni
-15. März
-24. Juni
-16. Mai
-16. Februar
-18. Dezember
-
-Inkrafttreten
-
-2004
-2005
-2005
-2004
-2004
-2003
-2004
-2005
-2004
-2004
-2005
-2006 B
-2004
-2003
-2004
-2004
-2004
-2005
-2006
-2004
-2004
-2005
-2004
-2004 B
-2006 B
-2006
-2004
-2006
-2004
-2006 B
-2006
-2005
-2003
-2006
-2004
-2004
-2005 B
-2006
-2004 B
-2003
-
-8. Juli
-24. Juni
-3. März
-20. September
-3. August
-1. Januar
-16. Juni
-12. Januar
-19. Oktober
-27. Juli
-3. Februar
-8. Februar
-2. Juli
-1. Januar
-26. April
-22. Dezember
-5. Mai
-25. November
-13. April
-24. Dezember
-6. April
-18. Oktober
-15. September
-29. Juli
-21. Juni
-20. Juni
-25. Oktober
-27. Januar
-27. August
-15. März
-14. Februar
-20. September
-22. Dezember
-17. Januar
-11. Juni
-15. März
-24. Juni
-16. Mai
-16. Februar
-1. Januar
-
-2004
-2005
-2005
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2006
-2006
-2004
-2004
-2004
-2004
-2004
-2005
-2006
-2004
-2004
-2005
-2004
-2004
-2006
-2006
-2004
-2006
-2004
-2006
-2006
-2005
-2003
-2006
-2004
-2004
-2005
-2006
-2004
-2004
-
-37
-
-0.784.011
-
-Vertragsstaaten
-
-Fernmeldeverkehr
-
-Ratifikation
-Beitritt (B)
-
 Türkei
-3. März
-Vereinigte Arabische Emirate 6. Januar
+Usbekistan
+Vereinigte Arabische Emirate
 Vietnam
-12. November
+
+14. Februar
+2006
+20. September 2005
+22. Dezember 2003
+17. Januar
+2006
+11. Juni
+2004
+15. März
+2004
+24. Juni
+2005 B
+16. Mai
+2006
+15. März
+2006 B
+18. Oktober
+2006
+14. Februar
+2007
+16. Februar
+2004 B
+18. Dezember 2003
+3. März
+2006
+19. Januar
+2007 B
+6. Januar
+2005
+12. November 2003
+
+14. Februar
+2006
+20. September 2005
+22. Dezember 2003
+17. Januar
+2006
+11. Juni
+2004
+15. März
+2004
+24. Juni
+2005
+16. Mai
+2006
+15. März
+2006
+18. Oktober
+2006
+14. Februar
+2007
+16. Februar
+2004
+1. Januar
+2004
+3. März
+2006
+19. Januar
+2007
+6. Januar
+2005
+12. November 2003
+
 *
 
 38
-
-Inkrafttreten
-
-2006
-2005
-2003
-
-3. März
-6. Januar
-12. November
-
-2006
-2005
-2003
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen zum Abschluss der Zusätzlichen Konferenz der
