@@ -4,8 +4,8 @@ sr: "0.784.405"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877"
 title: "Convention européenne du 5 mai 1989 sur la télévision transfrontière (avec annexe)"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20040501-fr-pdf-a.pdf"
+version: "2007-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20070503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20070503-fr-pdf-a-2.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19912
 Instrument de ratification déposé par la Suisse le 9 octobre 1991
 Entrée en vigueur pour la Suisse le 1er mai 1993
 
-(Etat le 11 mai 2004)
+(Etat le 3 mai 2007)
 
 Préambule
 Les Etats membres du Conseil de l’Europe et les autres Etats parties à la Convention
@@ -48,7 +48,8 @@ idées, quelle que soit leur source;
 
 RO 1989 1877; FF 1990 III 881
 1
-Modifié par le Prot. du 1er oct. 1998, approuvé par l’Ass. féd. le 23 juin 2000 et en vigueur depuis le 1er mars 2002 (RS 0.784.405.1).
+Modifié par le Prot. du 1er oct. 1998, approuvé par l’Ass. féd. le 23 juin 2000 et en
+vigueur depuis le 1er mars 2002 (RS 0.784.405.1).
 2
 RO 1993 1076
 3
@@ -292,7 +293,8 @@ Normes générales
 
 1. Toute publicité doit être loyale et honnête.
 2. La publicité ne doit pas être trompeuse ni porter atteinte aux intérêts des consommateurs.
-3. La publicité destinée aux enfants ou faisant appel à des enfants doit éviter de porter préjudice aux intérêts de ces derniers et tenir compte de leur sensibilité particulière.
+3. La publicité destinée aux enfants ou faisant appel à des enfants doit éviter de
+porter préjudice aux intérêts de ces derniers et tenir compte de leur sensibilité particulière.
 4. L’annonceur ne doit exercer aucune influence éditoriale sur le contenu des émissions.
 Art. 12
 
@@ -783,8 +785,10 @@ En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la 
 Convention.
 Fait à Strasbourg, le 5 mai 1989, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux autres Etats
-parties à la Convention culturelle européenne, à la Communauté économique européenne et à tout Etat invité à adhérer à la présente Convention.
+l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
+certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux autres
+Etats parties à la Convention culturelle européenne, à la Communauté économique
+européenne et à tout Etat invité à adhérer à la présente Convention.
 (Suivent les signatures)
 
 16
@@ -834,20 +838,22 @@ Télécommunications
 10. Chaque partie au différend supporte les frais de l’arbitre qu’elle a nommé; ces
 parties supportent, à parts égales, les frais de l’autre arbitre, ainsi que les autres dépenses entraînées par l’arbitrage.
 
-Champ d’application de la convention le 1er mai 2004
+Champ d'application le 3 mai 20076
 Etats parties
 
 Ratification
 
+Albanie
 Allemagne
 Autriche
+Bosnie et Herzégovine
 Bulgarie
 Chypre
-Croatie
+Croatie*
 Espagne
 Estonie
 Finlande*
-France
+France*
 Hongrie*
 Italie
 Lettonie*
@@ -860,18 +866,18 @@ Norvège*
 Pologne
 Portugal
 République tchèque
-Royaume-Uni
+Roumanie*
+Royaume-Uni*
 Guernesey
 Jersey
 Saint-Marin
 Saint-Siège
 Slovaquie*
-Slovénie*
-Suisse*
-Turquie
 
+27 avril
 22 juillet
 7 août
+5 janvier
 3 mars
 10 octobre
 12 décembre
@@ -891,26 +897,24 @@ Turquie
 7 septembre
 30 mai
 17 novembre
+13 juillet
 9 octobre
 2 septembre
 2 septembre
 31 janvier
 7 janvier
 20 janvier
-29 juillet
-9 octobre
-21 janvier
 
-*
+6
 
 18
 
-Réserves et déclarations, voir ci-après.
-
 Entrée en vigueur
 
+2005
 1994
 1998
+2005
 1999
 1991
 2001
@@ -930,138 +934,117 @@ Entrée en vigueur
 1990
 2002
 2002
+2004
 1991
 1994
 1994
 1990
 1993
 1997
+
+1er août
+2005
+1er novembre 1994
+1er décembre 1998
+1er mai
+2005
+1999
+1er juillet
+1er mai
+1993
+1er avril
+2002
+1998
+1er juin
+1er mai
+2000
+1er décembre 1994
+1er février
+1995
+1er janvier
+1997
+1er mai
+1993
+1er octobre 1998
+1er novembre 1999
+1er janvier
+2001
+1er mars
+2004
+1er mai
+1993
+1er juillet
+2003
+1er novembre 1993
+1er mai
+1993
+1er septembre 2002
+1er mars
+2004
+1er novembre 2004
+1er mai
+1993
+1er janvier
+1995
+1er janvier
+1995
+1er mai
+1993
+1er mai
+1993
+1er mai
+1997
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+0.784.405
+
+Télévision transfrontière – Conv. européenne
+
+Etats parties
+
+Ratification
+
+Slovénie*
+Suisse*
+Turquie
+
+29 juillet
+9 octobre
+21 janvier
+
+*
+
+Entrée en vigueur
+
 1999
 1991
 1994
 
-1er novembre
-1er décembre
-1er juillet
+1er novembre 1999
 1er mai
-1er avril
-1er juin
-1er mai
-1er décembre
-1er février
-1er janvier
-1er mai
-1er octobre
-1er novembre
-1er janvier
-1er mars
-1er mai
-1er juillet
-1er novembre
-1er mai
-1er septembre
-1er mars
-1er mai
-1er janvier
-1er janvier
-1er mai
-1er mai
-1er mai
-1er novembre
-1er mai
-1er mai
-
-1994
-1998
-1999
 1993
-2002
-1998
-2000
-1994
-1995
-1997
-1993
-1998
-1999
-2001
-2004
-1993
-2003
-1993
-1993
-2002
-2004
-1993
-1995
-1995
-1993
-1993
-1997
-1999
-1993
+1er mai
 1994
 
-Télévision transfrontière – Conv. européenne
-
-0.784.405
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclarations
-Finlande
-Conformément à l’article 32, paragraphe 1, de la convention, la Finlande déclare
-qu’elle se réserve le droit de s’opposer à la retransmission sur son territoire, dans la
-seule mesure où elle n’est pas conforme à sa législation nationale, de services de
-programmes contenant de la publicité pour les boissons alcoolisées selon les règles
-prévues à l’article 15, paragraphe 2, de la présente convention.
-Hongrie
-La République de Hongrie déclare que, conformément à l’art. 26, par. 2, de la
-convention, elle reconnaît comme obligatoire de plein droit et sans convention spéciale à l’égard de toute autre Partie acceptant la même obligation l’application de la
-procédure d’arbitrage prévue à l’annexe à la convention.
-La République de Hongrie déclare que, conformément à l’art. 32, par. 1, de la convention, elle se réserve le droit de s’opposer à la retransmission sur son territoire,
-dans la seule mesure où elle n’est pas conforme à sa législation nationale, de services de programmes contenant de la publicité pour les boissons alcoolisées selon les
-règles prévues à l’art. 15, par. 2, de la convention.
-Lettonie
-Conformément à l’art. 31 de la convention, la République de Lettonie se réserve le
-droit de restreindre la retransmission sur le territoire de la République de Lettonie de
-programmes contenant de la publicité pour des boissons alcoolisées.
-Liechtenstein
-La Principauté de Liechtenstein se réserve le droit de s’opposer à la retransmission
-sur son territoire, dans la seule mesure ou elle n’est pas conforme à sa législation
-nationale, de services de programmes contenant de la publicité pour les boissons alcoolisées selon les règles prévues à l’art. 15, par. 2, de la présente convention.
-Macédoine
-Le Gouvernement de la République de Macédoine, conformément à l’art. 32, par. 1,
-al. a, de la convention se réserve le droit de s’opposer à la retransmission sur le territoire de la République de Macédoine de services de programmes comprenant de la
-publicité pour les boissons alcoolisées qui ne sont pas conformes à la législation nationale.
-Moldova
-La République de Moldova déclare qu’elle n’appliquera les dispositions de la
-convention qu’au seul territoire contrôlé par le Gouvernement de la République de
-Moldova jusqu’au complet rétablissement de l’intégrité territoriale de la République
-de Moldova.
-
-19
-
-0.784.405
-
-Télécommunications
-
-Conformément à l’art. 32 de la convention, la République de Moldova se réserve le
-droit de limiter sur son territoire la retransmission de services de programmes contenant de la publicité pour les boissons alcoolisées.
-Norvège
-Conformément à l’article 32, paragraphe 1.a, le Gouvernement de la Norvège se réserve le droit de s’opposer à la retransmission de services de programmes contenant
-de la publicité pour les boissons alcoolisées non conforme à la législation interne
-norvégienne.
-Slovaquie
-Conformément à l’art. 32, par. 1, let. a, de la convention, la République slovaque
-déclare qu’elle se réserve le droit de s’opposer à la retransmission sur son territoire,
-dans la seule mesure où elle n’est pas conforme à sa législation nationale, de services de programmes contenant de la publicité pour les boissons alcoolisées selon les
-règles prévues à l’art. 15, par. 2 de la convention.
-Slovénie
-La République de Slovénie déclare qu’elle se réserve le droit de s’opposer à la retransmission sur son territoire de services de programmes contenant de la publicité
-pour des boissons alcoolisées selon les règles prévues à art. 15, par. 2, de la convention.
 Suisse
 La Suisse se réserve le droit de s’opposer à la retransmission sur son territoire, dans
 la seule mesure où elle n’est pas conforme à sa législation nationale, de services de
 programmes contenant de la publicité pour les boissons alcoolisées selon les règles
 prévues à l’article 15, paragraphe 2, de la présente convention.
 
+19
+
+0.784.405
+
 20
+
+Télécommunications

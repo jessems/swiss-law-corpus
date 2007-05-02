@@ -4,8 +4,8 @@ sr: "0.784.405"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877"
 title: "Convenzione europea del 5 maggio 1989 sulla televisione transfrontaliera (con All.)"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20040501-it-pdf-a.pdf"
+version: "2007-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20070503/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20070503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 21 giugno 19913
 Ratificata con strumento depositato dalla Svizzera il 9 ottobre 1991
 Entra in vigore per la Svizzera il 1° maggio 1993
 
-(Stato 11 maggio 2004)
+(Stato 3 maggio 2007)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati partecipanti alla Convenzione culturale europea4, firmatari della presente Convenzione,
 considerando che l’obiettivo del Consiglio d’Europa consiste nella realizzazione di
@@ -889,25 +889,28 @@ altre spese relative all’arbitrato.
 
 Telecomunicazioni
 
-Campo d'applicazione della convenzione il 1° maggio 2004
+Campo d'applicazione il 3 maggio 200711
 Stati partecipanti
 
 Ratifica
 
+Albania
 Austria
+Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Estonia
 Finlandia*
-Francia
+Francia*
 Germania
 Italia
 Lettonia*
 Liechtenstein*
 Lituania
-Malta
 Macedonia*
+Malta
 Moldova*
 Norvegia*
 Polonia
@@ -915,7 +918,7 @@ Portogallo
 Regno Unito
 Guernesey
 Jersey
-Repubblica Ceca
+Romania*
 San Marino
 Santa Sede
 Slovacchia*
@@ -925,8 +928,11 @@ Svizzera*
 Turchia
 Ungheria*
 
+27 aprile
 7 agosto
+5 gennaio
 3 marzo
+17 novembre
 10 ottobre
 12 dicembre
 24 gennaio
@@ -937,8 +943,8 @@ Ungheria*
 26 giugno
 12 luglio
 27 settembre
-21 gennaio
 18 novembre
+21 gennaio
 26 marzo
 30 luglio
 7 settembre
@@ -946,7 +952,7 @@ Ungheria*
 9 ottobre
 2 settembre
 2 settembre
-17 novembre
+13 luglio
 31 gennaio
 7 gennaio
 20 gennaio
@@ -956,12 +962,13 @@ Ungheria*
 21 gennaio
 2 settembre
 
-*
-
 Entrata in vigore
 
+2005
 1998
+2005
 1999
+2002
 1991
 2001
 2000
@@ -972,8 +979,8 @@ Entrata in vigore
 1998
 1999
 2000
-1993
 2003
+1993
 2003
 1993
 1990
@@ -981,7 +988,7 @@ Entrata in vigore
 1991
 1994
 1994
-2002
+2004
 1990
 1993
 1997
@@ -991,130 +998,89 @@ Entrata in vigore
 1994
 1996
 
-1° dicembre
-1° luglio
+1° agosto
+2005
+1° dicembre 1998
 1° maggio
+2005
+1° luglio
+1999
+1° marzo
+2004
+1° maggio
+1993
 1° aprile
-1° maggio
-1° dicembre
-1° febbraio
-1° novembre
-1° maggio
-1° ottobre
-1° novembre
-1° gennaio
-1° maggio
-1° marzo
-1° luglio
-1° novembre
-1° maggio
-1° settembre
-1° maggio
-1° gennaio
-1° gennaio
-1° marzo
-1° maggio
-1° maggio
-1° maggio
-1° novembre
-1° giugno
-1° maggio
-1° maggio
-1° gennaio
-
-1998
-1999
-1993
 2002
+1° maggio
 2000
-1994
-1995
-1994
+1° dicembre 1994
+1° febbraio 1995
+1° novembre 1994
+1° maggio
 1993
+1° ottobre
 1998
-1999
-2001
-1993
+1° novembre 1999
+1° gennaio 2001
+1° marzo
 2004
+1° maggio
+1993
+1° luglio
 2003
+1° novembre 1993
+1° maggio
 1993
+1° settembre 2002
+1° maggio
 1993
-2002
+1° gennaio 1995
+1° gennaio 1995
+1° novembre 2004
+1° maggio
 1993
-1995
-1995
-2004
+1° maggio
 1993
-1993
+1° maggio
 1997
-1999
+1° novembre 1999
+1° giugno
 1998
+1° maggio
 1993
+1° maggio
 1994
-1997
+1° gennaio 1997
 
-Riserve e dichiarazioni vedi qui appresso
+*
 
-Riserve e dichiarazioni
-Finlandia
-Conformemente all’articolo 32 paragrafo 1 della convenzione, la Finlandia dichiara
-di riservarsi il diritto di opporsi alla ritrasmissione sul suo territorio, quando questa
-non è conforme alla sua legislazione nazionale, di servizi di programmi con pubblicità per le bevande alcoliche secondo le norme previste dall’articolo 15 paragrafo 2
-della presente convenzione.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+11
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 18
 
 Televisione transfrontaliera – Conv. europea
 
 0.784.405
 
-Lettonia
-Conformemente all’articolo 32 della convenzione la Repubblica di Lettonia si riserva il diritto di limitare la diffusione sul proprio territorio di programmi che
-comprendono pubblicità a favore di bevande alcoliche.
-Liechtenstein
-Il Principato del Liechtenstein si riserva il diritto di opporsi alla diffusione sul
-proprio territorio di programmi che comprendono pubblicità a favore di bevande
-alcoliche in conformità dell’articolo 15 capoverso 2 della convenzione, anche se la
-diffusione del programma viola unicamente la legislazione interna.
-Macedonia
-Conformemente all’articolo 32 capoverso 1 lettera a della convenzione, la Repubblica di Macedonia si riserva il diritto di opporsi alla diffusione sul proprio territorio di
-programmi che comprendono pubblicità a favore di bevande alcoliche non conformi
-alla legislazione interna.
-Moldova
-La Repubblica di Moldova dichiara che applicherà le disposizioni della convenzione
-solo al territorio controllato dal Governo della Repubblica di Moldova, fino al
-completo ripristino dell’integrità territoriale della Repubblica di Moldova.
-Conformemente all’articolo 32 della convenzione, la Repubblica di Moldova si
-riserva il diritto di limitare la diffusione sul proprio territorio di programmi che
-comprendono pubblicità a favore di bevande alcoliche.
-Norvegia
-Conformemente all’articolo 32 paragrafo 1.a, il Governo norvegese si riserva il
-diritto di opporsi alla ritrasmissione di servizi di programmi con pubblicità per le
-bevande alcoliche non conforme alla legislazione interna norvegese.
-Slovacchia
-Conformemente all’articolo 32 capoverso 1 della convenzione la Repubblica slovacca si riserva il diritto di opporsi alla diffusione sul proprio territorio di programmi
-che comprendono pubblicità a favore di bevande alcoliche in conformità dell’ articolo 15 capoverso 2 della convenzione, anche se la diffusione del programma viola
-unicamente la legislazione interna.
-Slovenia
-La Repubblica di Slovenia si riserva il diritto di opporsi alla diffusione sul proprio
-territorio di programmi che comprendono pubblicità a favore di bevande alcoliche in
-conformità dell’articolo 15 capoverso 2 della convenzione.
+Riserve e dichiarazioni
+Svizzera
+La Svizzera si riserva il diritto di opporsi alla ritrasmissione sul suo territorio, se non
+conforme alla legislazione nazionale, di programmi con pubblicità per le bevande
+alcoliche, secondo le regole previste all’articolo 15 paragrafo 2 della Convenzione.
 
 19
 
 0.784.405
 
-Telecomunicazioni
-
-Svizzera
-La Svizzera si riserva il diritto di opporsi alla ritrasmissione sul suo territorio, se non
-conforme alla legislazione nazionale, di programmi con pubblicità per le bevande
-alcoliche, secondo le regole previste all’articolo 15 paragrafo 2 della Convenzione.
-Ungheria
-Conformemente all’articolo 26 capoverso 2 della convenzione, la Repubblica di
-Ungheria dichiara di riconoscere come obbligatoria di pieno diritto e senza convenzione speciale l’applicazione della procedura d’arbitrato prevista nell’allegato alla
-presente convenzione nei confronti di ogni altra Parte che accetta lo stesso obbligo.
-Conformemente all’articolo 32 capoverso 1 della convenzione la Repubblica di
-Ungheria si riserva il diritto di opporsi alla diffusione sul proprio territorio di programmi che violano la legislazione nazionale e comprendono pubblicità a favore di
-bevande alcoliche in conformità dell’articolo 15 capoverso 2 della convenzione.
-
 20
+
+Telecomunicazioni
