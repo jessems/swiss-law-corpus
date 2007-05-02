@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Instrument d'amendement à la Constitution de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994 et de Minneapolis 1998, du 18 octobre 2002 (avec annexe)"
 lang: "fr"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20060117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20060117-fr-pdf-a.pdf"
+version: "2007-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20070503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20070503-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,8 @@ Adopté à Marrakech le 18 octobre 2002
 Instrument de ratification déposé par la Suisse le 17 janvier 2006
 Entré en vigueur pour la Suisse le 17 janvier 2006
 
-(Etat le 3 octobre 2006)
+(Etat le 3 mai 2007)
+
 (Version consolidée)
 Préambule
 En reconnaissant pleinement à chaque Etat le droit souverain de réglementer
@@ -825,16 +826,21 @@ aux dispositions pertinentes de la Convention. Une coordination
 de la normalisation des télécommunications, et du développement
 des télécommunications.
 
-80
-81
 10
 
+Union internationale des télécommunications - Amendement à la Constitution
+
+80
+
+0.784.011
+
 2. Le fonctionnement du Secteur des radiocommunications est assuré par:
+
+81
+
 a)
 
 des conférences mondiales et régionales des radiocommunications;
-
-Union internationale des télécommunications - Amendement à la Constitution
 
 82
 
@@ -862,8 +868,6 @@ dbis) le Groupe consultatif des radiocommunications;
 86
 
 e)
-
-0.784.011
 
 le Bureau des radiocommunications dirigé par un directeur élu.
 
@@ -918,8 +922,6 @@ assemblées des radiocommunications ou des conférences régionales des
 radiocommunications doivent être aussi, dans tous les cas, conformes aux
 dispositions du Règlement des radiocommunications. Lorsqu’elles adoptent
 des résolutions ou des décisions, les conférences doivent tenir compte des
-répercussions financières prévisibles et devraient éviter d’adopter des résolutions ou des décisions susceptibles d’entraîner le dépassement des limites
-financières fixées par la Conférence de plénipotentiaires.
 
 11
 
@@ -927,6 +929,8 @@ financières fixées par la Conférence de plénipotentiaires.
 
 Télécommunications
 
+répercussions financières prévisibles et devraient éviter d’adopter des résolutions ou des décisions susceptibles d’entraîner le dépassement des limites
+financières fixées par la Conférence de plénipotentiaires.
 Art. 14
 
 Comité du Règlement des radiocommunications
@@ -990,6 +994,12 @@ leur Etat Membre ni une région, mais sont investis d’une charge publique inte
 s’abstenir de participer à des décisions concernant directement son
 administration.
 
+12
+
+Union internationale des télécommunications - Amendement à la Constitution
+
+0.784.011
+
 99
 
 2)
@@ -997,45 +1007,41 @@ administration.
 Aucun membre du Comité ne doit, en ce qui concerne l’exercice de
 ses fonctions au service de l’Union, demander ni recevoir
 d’instructions d’aucun gouvernement, ni d’aucun membre d’un
-
-12
-
-Union internationale des télécommunications - Amendement à la Constitution
-
-0.784.011
-
-gouvernement quelconque, ni d’aucune organisation ou personne publique ou privée. Les membres du Comité doivent s’abstenir de
+gouvernement quelconque, ni d’aucune organisation ou personne
+publique ou privée. Les membres du Comité doivent s’abstenir de
 prendre toute mesure ou de s’associer à toute décision pouvant être
 incompatible avec leur statut tel qu’il est défini au numéro 98
 ci-dessus.
+
 100
 
-101
-
 3)
-
-4. Les méthodes de travail du Comité du Règlement des radiocommunications sont définies dans la Convention.
-Art. 15
-
-102
-
-Commissions d’études et Groupe consultatif
-des radiocommunications
-
-Les fonctions respectives des commissions d’études et du Groupe consultatif
-des radiocommunications sont énoncées dans la Convention.
-Art. 16
-
-103
 
 Les Etats Membres et les Membres des Secteurs doivent respecter le
 caractère exclusivement international des fonctions des membres du
 Comité et s’abstenir de chercher à les influencer dans l’exercice de
 leurs fonctions au sein du Comité.
 
-Bureau des radiocommunications
+101
+
+4. Les méthodes de travail du Comité du Règlement des radiocommunications sont définies dans la Convention.
+Art. 15
+
+Commissions d’études et Groupe consultatif
+des radiocommunications
+
+102
+
+Les fonctions respectives des commissions d’études et du Groupe consultatif
+des radiocommunications sont énoncées dans la Convention.
+
+103
 
 Les fonctions du directeur du Bureau des radiocommunications sont énoncées dans la Convention.
+
+Art. 16
+
+Bureau des radiocommunications
 
 Chapitre III
 Secteur de la normalisation des télécommunications
@@ -1063,15 +1069,14 @@ Les attributions précises du Secteur de la normalisation des télécommunicatio
 réexaminées en permanence, en étroite collaboration, en ce qui concerne les problèmes intéressant les deux Secteurs, conformément aux
 dispositions pertinentes de la Convention. Une coordination étroite
 doit être assurée entre les Secteurs des radiocommunications, de la
-normalisation des télécommunications et du développement des télécommunications.
-
 13
 
 0.784.011
 
-106
-
 Télécommunications
+
+normalisation des télécommunications et du développement des télécommunications.
+106
 
 2. Le fonctionnement du Secteur de la normalisation des télécommunications est assuré par:
 
@@ -2614,29 +2619,28 @@ d’être classé et consulté.
 
 1020
 
-36
-
 Télécommunications
 
 Téléphonie: Forme de télécommunication essentiellement destinée à
 l’échange d’informations sous la forme de parole.
 
-Union internationale des télécommunications - Amendement à la Constitution
-
-0.784.011
-
-Champ d’application de l’amendement de Marrakech (2002)
-le 5 septembre 2006
+Champ d'application le 3 mai 20076
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
+Afrique du Sud
 Albanie
+Allemagne
+Angola
 Arabie Saoudite
 Australie
 Autriche*
 Bahreïn
+Bélarus
+Botswana
 Bulgarie
 Cambodge
 Canada
@@ -2652,32 +2656,26 @@ Gabon
 Indonésie
 Iraq
 Japon
+Kiribati
 Lettonie
 Liechtenstein
+Lituanie
+Luxembourg
 Malaisie
 Malte
 Mexique
-Moldova
-Monaco
-Monténégro
-Nouvelle-Zélande
-Oman
-Panama
-Qatar
-République tchèque
-Saint-Kitts-et-Nevis
-Saint-Marin
-Singapour
-Slovaquie
-Somalie
-Suède
-Suisse*
 
+5 novembre
+18 octobre
 24 juin
+6 décembre
+10 novembre
 20 septembre
 3 mars
 27 janvier
 20 septembre
+9 août
+14 novembre
 3 août
 18 décembre
 26 avril
@@ -2693,34 +2691,32 @@ Suisse*
 3 février
 8 février
 2 juillet
+10 janvier
 25 novembre
 13 avril
+7 décembre
+27 avril
 24 décembre
 6 avril
 18 octobre
-15 septembre
-29 juillet
-21 juin
-20 juin
-25 octobre
-27 août
-22 décembre
-18 décembre
-15 mars
-14 février
-11 juin
-15 mars
-24 juin
-22 décembre
-17 janvier
+
+6
+
+36
 
 Entrée en vigueur
 
+2006
+2006
 2005
+2006
+2006 A
 2005
 2005
 2006
 2004
+2006
+2006
 2004
 2003
 2004
@@ -2736,32 +2732,26 @@ Entrée en vigueur
 2005
 2006 A
 2004
+2007 A
 2005
 2006
+2006
+2007
 2004
 2004
 2005
-2004
-2004 A
-2006 A
-2006
-2004
-2004
-2004
-2003
-2006 A
-2006
-2004
-2004
-2005 A
-2003
-2006
 
+5 novembre
+18 octobre
 24 juin
+6 décembre
+10 novembre
 20 septembre
 3 mars
 27 janvier
 20 septembre
+9 août
+14 novembre
 3 août
 1er janvier
 26 avril
@@ -2777,19 +2767,96 @@ Entrée en vigueur
 3 février
 8 février
 2 juillet
+10 janvier
 25 novembre
 13 avril
+7 décembre
+27 avril
 24 décembre
 6 avril
 18 octobre
+
+2006
+2006
+2005
+2006
+2006
+2005
+2005
+2006
+2004
+2006
+2006
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2006
+2005
+2004
+2004
+2006
+2006
+2004
+2007
+2005
+2006
+2006
+2007
+2004
+2004
+2005
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+Union internationale des télécommunications - Amendement à la Constitution
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Moldova
+Monaco
+Monténégro
+Nouvelle-Zélande
+Oman
+Ouzbékistan
+Pakistan
+Panama
+Pérou
+Qatar
+République tchèque
+Rwanda
+Saint-Kitts-et-Nevis
+Saint-Marin
+Singapour
+Slovaquie
+Somalie
+Suède
+Suisse*
+Syrie
+Trinité-et-Tobago
+Turquie
+Vietnam
+
 15 septembre
 29 juillet
 21 juin
 20 juin
 25 octobre
+19 janvier
+10 janvier
 27 août
+18 octobre
 22 décembre
-1er janvier
+18 décembre
+5 octobre
 15 mars
 14 février
 11 juin
@@ -2797,81 +2864,85 @@ Entrée en vigueur
 24 juin
 22 décembre
 17 janvier
-
-2005
-2005
-2005
-2006
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2006
-2005
-2004
-2004
-2006
-2006
-2004
-2005
-2006
-2004
-2004
-2005
-2004
-2004
-2006
-2006
-2004
-2004
-2004
-2004
-2006
-2006
-2004
-2004
-2005
-2003
-2006
-
-37
-
-0.784.011
-
-Télécommunications
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Trinité-et-Tobago
-Turquie
-Vietnam
-
+14 février
 16 février
 3 mars
 12 novembre
 
 *
 
-38
+0.784.011
 
 Entrée en vigueur
 
+2004
+2004 A
+2006 A
+2006
+2004
+2007 A
+2007
+2004
+2006
+2004
+2003
+2006
+2006 A
+2006
+2004
+2004
+2005 A
+2003
+2006
+2007
 2004 A
 2006
 2003
 
+15 septembre
+29 juillet
+21 juin
+20 juin
+25 octobre
+19 janvier
+10 janvier
+27 août
+18 octobre
+22 décembre
+1er janvier
+5 octobre
+15 mars
+14 février
+11 juin
+15 mars
+24 juin
+22 décembre
+17 janvier
+14 février
 16 février
 3 mars
 12 novembre
 
+2004
+2004
+2006
+2006
+2004
+2007
+2007
+2004
+2006
+2004
+2004
+2006
+2006
+2006
+2004
+2004
+2005
+2003
+2006
+2007
 2004
 2006
 2003
@@ -2882,3 +2953,11 @@ additionnelle de l’Union internationale des télécommunications font partie d
 finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en français,
 en allemand et en anglais pourront être obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
+
+37
+
+0.784.011
+
+38
+
+Télécommunications
