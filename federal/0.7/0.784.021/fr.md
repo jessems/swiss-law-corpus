@@ -4,8 +4,8 @@ sr: "0.784.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/598"
 title: "Instrument d'amendement à la Convention de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994 et de Minneapolis 1998, du 18 octobre 2002 (avec annexe)"
 lang: "fr"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20060117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20060117-fr-pdf-a.pdf"
+version: "2007-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20070503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20070503-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,8 @@ Adopté à Marrakech le 18 octobre 2002
 Instrument de ratification déposé par la Suisse le 17 janvier 2006
 Entré en vigueur pour la Suisse le 17 janvier 2006
 
-(Etat le 3 octobre 2006)
+(Etat le 3 mai 2007)
+
 (Version consolidée)
 
 Chapitre I
@@ -1221,6 +1222,9 @@ par procuration est interdit.
 
 (4) Le Comité peut adopter les dispositions internes qu’il juge nécessaires, conformes aux dispositions de la Constitution, de la présente
 Convention et du Règlement des radiocommunications. Ces dispositions sont publiées en tant que partie des Règles de procédure.
+Art. 11
+
+Commissions d’études des radiocommunications
 
 148
 
@@ -1251,8 +1255,6 @@ c) le fonctionnement des stations de radiocommunication;
 d) les aspects «radiocommunication» des questions relatives à la
 détresse et à la sécurité.
 
-Art. 11
-
 151
 
 152
@@ -1260,8 +1262,6 @@ Art. 11
 154
 
 18
-
-Commissions d’études des radiocommunications
 
 Union internationale des télécommunications - Amendement à la Convention
 
@@ -3555,19 +3555,23 @@ officielles hors du siège de l’Union.
 
 Télécommunications
 
-Champ d’application de l’amendement de Marrakech
-le 5 septembre 2006
+Champ d'application le 3 mai 20077
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
+Afrique du Sud
 Albanie
+Allemagne
+Angola
 Arabie Saoudite*
 Australie
 Autriche*
 Bahreïn*
 Bélarus
+Botswana
 Bulgarie
 Cambodge
 Canada*
@@ -3583,8 +3587,11 @@ Gabon
 Indonésie*
 Iraq
 Japon
+Kiribati
 Lettonie
 Liechtenstein*
+Lituanie
+Luxembourg
 Malaisie
 Malte
 Mexique*
@@ -3593,23 +3600,19 @@ Monaco
 Monténégro
 Nouvelle-Zélande
 Oman
-Panama
-Qatar
-République tchèque
-Saint-Kitts-et-Nevis
-Saint-Marin
-Singapour
-Slovaquie
-Somalie
-Suède
-Suisse*
+Ouzbékistan
 
+5 novembre
+18 octobre
 24 juin
+6 décembre
+10 novembre
 20 septembre
 3 mars
 27 janvier
 20 septembre
 9 août
+14 novembre
 3 août
 18 décembre
 26 avril
@@ -3625,8 +3628,11 @@ Suisse*
 3 février
 8 février
 2 juillet
+10 janvier
 25 novembre
 13 avril
+7 décembre
+27 avril
 24 décembre
 6 avril
 18 octobre
@@ -3635,26 +3641,24 @@ Suisse*
 21 juin
 20 juin
 25 octobre
-27 août
-22 décembre
-18 décembre
-15 mars
-14 février
-11 juin
-15 mars
-24 juin
-22 décembre
-17 janvier
+19 janvier
+
+7
 
 54
 
 Entrée en vigueur
 
+2006
+2006
 2005
+2006
+2006
 2005
 2005
 2006
 2004
+2006
 2006
 2004
 2003
@@ -3671,8 +3675,11 @@ Entrée en vigueur
 2005
 2006 A
 2004
+2007 A
 2005
 2006
+2006
+2007
 2004
 2004
 2005
@@ -3681,23 +3688,19 @@ Entrée en vigueur
 2006 A
 2006
 2004
-2004
-2004
-2003
-2006 A
-2006
-2004
-2004
-2005 A
-2003
-2006
+2007 A
 
+5 novembre
+18 octobre
 24 juin
+6 décembre
+10 novembre
 20 septembre
 3 mars
 27 janvier
 20 septembre
 9 août
+14 novembre
 3 août
 1er janvier
 26 avril
@@ -3713,8 +3716,11 @@ Entrée en vigueur
 3 février
 8 février
 2 juillet
+10 janvier
 24 novembre
 13 avril
+7 décembre
+27 avril
 24 décembre
 6 avril
 18 octobre
@@ -3723,58 +3729,51 @@ Entrée en vigueur
 21 juin
 20 juin
 25 octobre
-27 août
-22 décembre
-1er janvier
-15 mars
-14 février
-11 juin
-15 mars
-24 juin
-1er janvier
-17 janvier
+19 janvier
 
-2005
-2005
-2005
 2006
-2004
-2006
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
 2006
 2005
-2004
-2004
+2006
+2006
+2005
 2005
 2006
 2004
-2005
-2006
-2004
-2004
-2005
-2004
-2004
 2006
 2006
 2004
 2004
 2004
 2004
-2006
-2006
 2004
 2004
 2005
 2004
 2006
+2005
+2004
+2004
+2005
+2006
+2004
+2007
+2005
+2006
+2006
+2007
+2004
+2004
+2005
+2004
+2004
+2006
+2006
+2004
+2007
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Union internationale des télécommunications - Amendement à la Convention
 
@@ -3783,10 +3782,38 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pakistan
+Panama
+Pérou
+Qatar
+République tchèque
+Rwanda
+Saint-Kitts-et-Nevis
+Saint-Marin
+Singapour
+Slovaquie
+Somalie
+Suède
+Suisse*
+Syrie
 Trinité-et-Tobago
 Turquie
 Vietnam
 
+10 janvier
+27 août
+18 octobre
+22 décembre
+18 décembre
+5 octobre
+15 mars
+14 février
+11 juin
+15 mars
+24 juin
+22 décembre
+17 janvier
+14 février
 16 février
 3 mars
 12 novembre
@@ -3797,14 +3824,56 @@ Vietnam
 
 Entrée en vigueur
 
+2007
+2004
+2006
+2004
+2003
+2006
+2006 A
+2006
+2004
+2004
+2005 A
+2003
+2006
+2007
 2004 A
 2006
 2003
 
+10 janvier
+27 août
+18 octobre
+22 décembre
+1er janvier
+5 octobre
+15 mars
+14 février
+11 juin
+15 mars
+24 juin
+1er janvier
+17 janvier
+14 février
 16 février
 3 mars
 1er janvier
 
+2007
+2004
+2006
+2004
+2004
+2006
+2006
+2006
+2004
+2004
+2005
+2004
+2006
+2007
 2004
 2006
 2004
