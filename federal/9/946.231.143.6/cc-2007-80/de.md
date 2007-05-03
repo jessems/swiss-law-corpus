@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Verordnung vom 14. Februar 2007 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2007-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20070215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20070215-de-pdf-a.pdf"
+version: "2007-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20070504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20070504-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 14. Februar 2007 (Stand am 20. Februar 2007)
+vom 14. Februar 2007 (Stand am 4. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -178,12 +178,7 @@ beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 3. Abschnitt: Inkrafttreten
 Art. 7
-Diese Verordnung tritt am 15. Februar 2007 in Kraft.6
-
-6
-
-Diese Verordnung wurde am 14. Febr. 2007 vorerst im ausserordentlichen Verfahren
-veröffentlicht (Art. 7 Abs. 3 PublG - SR 170.512).
+Diese Verordnung tritt am 15. Februar 2007 in Kraft.
 
 3
 
@@ -197,20 +192,20 @@ Anhang 1
 Güter, einschliesslich Technologien und Software, die unter das
 Verbot nach Artikel 1 Absatz 1 fallen
 
-7
+6
 
+7
 8
-9
 
 4
 
 1.
 
-Güter nach Anhang 2 Teil 1 GKV7. Ausgenommen sind Güter der Exportkontrollnummer 0A001, sofern sie für Leichtwasserreaktoren bestimmt sind.
+Güter nach Anhang 2 Teil 1 GKV6. Ausgenommen sind Güter der Exportkontrollnummer 0A001, sofern sie für Leichtwasserreaktoren bestimmt sind.
 
 2.
 
-Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 20048 (KEV). Ausgenommen ist niedrig angereichertes Uran in
+Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 20047 (KEV). Ausgenommen ist niedrig angereichertes Uran in
 fertiggestellten Brennelementen für Leichtwasserreaktoren.
 
 3.
@@ -226,7 +221,7 @@ Güter nach Anhang 2 Teil 2 GKV mit den Kontrollregime-Codes 101–199.
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen nach Ziffer 3 verwendet werden können und die von
-Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19989 (KMV) erfasst werden.
+Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19988 (KMV) erfasst werden.
 
 Anhang 2 GKV (SR 946.202.1) ist abrufbar unter folgender Internetadresse des SECO:
 www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten).
@@ -242,18 +237,18 @@ Anhang 2
 Güter, einschliesslich Technologien und Software,
 die unter das Verbot nach Artikel 1 Absatz 2 fallen
 
-10
+9
 
+10
 11
-12
 
 1.
 
-Güter nach Anhang 2 Teil 1 GKV10.
+Güter nach Anhang 2 Teil 1 GKV9.
 
 2.
 
-Kernmaterialien nach Artikel 1 KEV11.
+Kernmaterialien nach Artikel 1 KEV10.
 
 3.
 
@@ -269,7 +264,7 @@ und 201–299.
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen nach Ziffer 3 verwendet werden können und die von
-Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 KMV12 erfasst werden.
+Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 KMV11 erfasst werden.
 
 Anhang 2 GKV (SR 946.202.1) ist abrufbar unter folgender Internetadresse des SECO:
 www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten).
@@ -282,18 +277,17 @@ SR 514.511
 
 Aussenhandel
 
-Anhang 3
+Anhang 312
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Massnahmen nach Artikel 2 richten
-A. Unternehmen und Organisationen, die am Nuklearprogramm
-beteiligt sind
+A. Unternehmen und Organisationen
 Name
 
-Identifizierungsinformation
-
 1
+
+Identifizierungsinformation
 
 Atomic Energy Organisation
 of Iran (AEOI)
@@ -302,27 +296,27 @@ of Iran (AEOI)
 
 Mesbah Energy Company
 
-provider for A40 research reactor Arak
+Provider for A40 research reactor Arak
 
 3
 
 Kala-Electric, aka
 Kalaye Electric
 
-provider for PFEP Natanz
+Provider for PFEP Natanz
 
 4
 
 Pars Trash Company
 
-involved in centrifuge programme,
+Involved in centrifuge programme,
 identified in IAEA reports
 
 5
 
 Farayand Technique
 
-involved in centrifuge programme,
+Involved in centrifuge programme,
 identified in IAEA reports
 
 6
@@ -330,7 +324,7 @@ identified in IAEA reports
 Defence Industries Organisation
 (DIO)
 
-overarching MODAFL-controlled entity,
+Overarching MODAFL-controlled entity,
 some of whose subordinates have been
 involved in the centrifuge programme
 making components, and in the missile
@@ -340,51 +334,141 @@ programme
 
 7th of Tir
 
-subordinate of DIO, widely recognized as
+Subordinate of DIO, widely recognized as
 being directly involved in the nuclear
 programme
 
-B. Unternehmen und Organisationen, die am Programm
-für ballistische Raketen beteiligt sind
-Name
-
-Identifizierungsinformation
-
-1
+8
 
 Shahid Hemmat Industrial Group
 (SHIG)
 
-subordinate entity of AIO
+Subordinate entity of AIO
 
-2
+9
 
 Shahid Bagheri Industrial Group
 (SBIG)
 
+Subordinate entity of AIO
+
+10 Fajr Industrial Group
+
+Formerly Instrumentation Factory Plant,
 subordinate entity of AIO
 
-3
+11 Ammunition and Metallurgy
+Industries Group (AMIG), aka
+Ammunition Industries Group
 
-Fajr Industrial Group
+AMIG controls 7th of Tir, which is
+designated for its role in Iran’s centrifuge
+programme. AMIG is in turn owned and
+controlled by DIO
 
-formerly Instrumentation Factory Plant,
-subordinate entity of AIO
+12
 
 6
 
+Fassung gemäss Ziff. I der V des EVD vom 30. April 2007 (AS 2007 2047).
+
 Massnahmen gegenüber der Islamischen Republik Iran
+
+Name
 
 946.231.143.6
 
-C. Natürliche Personen, die am Nuklearprogramm beteiligt sind
+Identifizierungsinformation
+
+12 Esfahan Nuclear Fuel Research
+and Production Centre (NFRPC)
+and Esfahan Nuclear Technology
+Centre (ENTC)
+
+Parts of the AEOI’s Nuclear Fuel Production and Procurement Company, which is
+involved in enrichment-related activities
+
+13 Kavoshyar Company
+
+Subsidiary company of AEOI, which has
+sought glass fibres, vacuum chamber
+furnaces and laboratory equipment for
+Iran’s nuclear programme
+
+14 Parchin Chemical Industries
+
+Branch of DIO, which produces
+ammunition, explosives, as well as solid
+propellants for rockets and missiles
+
+15 Karaj Nuclear Research Centre
+
+Part of AEOI’s research division
+
+16 Novin Energy Company,
+aka Pars Novin
+
+Operates within AEOI and has transferred
+funds on behalf of AEOI to entities
+associated with Iran’s nuclear programme
+
+17 Cruise Missile Industry Group,
+aka Naval Defence Missile
+Industry Group
+
+Production and development of cruise
+missiles. Responsible for naval missiles
+including cruise missiles
+
+18 Bank Sepah and Bank Sepah Inter- Bank Sepah provides support for AIO and
+national
+subordinates, including SHIG and SBIG
+19 Sanam Industrial Group
+
+Subordinate to AIO, which has purchased
+equipment on AIO’s behalf for the missile
+programme
+
+20 Ya Mahdi Industries Group
+
+Subordinate to AIO, which is involved in
+international purchases of missile
+equipment
+
+21 Qods Aeronautics Industries
+
+Produces unmanned aerial vehicles
+(UAVs), parachutes, paragliders, paramotors, etc. Iranian Revolutionary Guard
+Corps (IRGC) has boasted of using these
+products as part of its asymmetric warfare
+doctrine
+
+22 Pars Aviation Services Company
+
+Maintains various aircraft including
+MI-171, used by IRGC Air Force
+
+23 Sho’a’ Aviation
+
+Produces micro-lights which IRGC has
+claimed it is using as part of its asymmetric
+warfare doctrine
+
+7
+
+946.231.143.6
+
+Aussenhandel
+
+B. Natürliche Personen
+
+1
+
 Name
 
 Vorname
 
 Identifizierungsinformation
-
-1
 
 Qannadi
 
@@ -438,23 +522,15 @@ Company
 
 Nejad Nouri
 
+Mohammad
+Mehdi
+
 Lt Gen, Rector of Malek Ashtar University
 of Defence Technology (chemistry dept,
 affiliated to MODAFL, has conducted
 experiments on beryllium)
 
-Mohammad
-Mehdi
-
-D. Natürliche Personen, die am Programm für ballistische Raketen
-beteiligt sind
-Name
-
-Vorname
-
-Identifizierungsinformation
-
-1
+8
 
 Salimi
 
@@ -463,65 +539,198 @@ Hosein
 Gen, Commander of the Air Force, IRGC
 (Pasdaran)
 
-2
+9
 
 Vahid Dastjerdi Ahmad
 
 Head of the AIO
 
-3
-
-Esmaeli
+10 Esmaeli
 
 Reza-Gholi
 
 Head of Trade & International Affairs
 Dept, AIO
 
-4
-
-Bahmanyar
+11 Bahmanyar
 
 Bahmanyar
 Morteza
 
 Head of Finance & Budget Dept, AIO
 
-E. Natürliche Personen, die am Nuklearprogramm und am Programm
-für ballistische Raketen beteiligt sind
-
-1
-
-Name
-
-Vorname
-
-Identifizierungsinformation
-
-Rahim Safavi
+12 Rahim Safavi
 
 Yahya
 
 Maj Gen, Commander, IRGC (Pasdaran)
 
-7
+13 Abbasi-Davani
+
+Fereidoun
+
+Senior MODAFL scientist with links to the
+Institute of Applied Physics, working
+closely with Mohsen FakhrizadehMahabadi, designated below
+
+14 FakhrizadehMahabadi
+
+Mohsen
+
+Senior MODAFL scientist and former head
+of the Physics Research Centre (PHRC).
+The IAEA have asked to interview him
+about the activities of the PHRC over the
+period he was head but Iran has refused
+
+15 Safdari
+
+Seyed Jaber
+
+Manager of the Natanz Enrichment
+Facilities
+
+16 Rahimi
+
+Amir
+
+Head of Esfahan NFRPC, which is part of
+the AEOI’s Nuclear Fuel Production and
+Procurement Company, which is involved
+in enrichment-related activities
+
+8
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
+Name
+
+946.231.143.6
+
+Vorname
+
+Identifizierungsinformation
+
+17 Hojati
+
+Mohsen
+
+Head of Fajr Industrial Group, which is
+designated for its role in the ballistic
+missile programme
+
+18 Akhlaghi
+Ketabachi
+
+Mehrdada
+
+Head of SBIG, which is designated for its
+role in the ballistic missile programme
+
+19 Maleki
+
+Naser
+
+Head of SHIG, which is designated for its
+role in Iran’s ballistic missile programme.
+Naser Maleki is also a MODAFL official
+overseeing work on the Shahab-3 ballistic
+missile programme. The Shahab-3 is Iran’s
+long range ballistic missile currently in
+service.
+
+20 Derakhshandeh
+
+Ahmad
+
+Chairman and Managing Director of Bank
+Sepah, which provides support for the AIO
+and subordinates, including SHIG and
+SBIG
+
+21 Rezaie
+
+Morteza
+
+Brigadier General, Deputy Commander of
+IRGC
+
+22 Ahmadian
+
+Ali Akbar
+
+Vice Admiral, Chief of IRGC Joint Staff
+
+23 Zahedi
+
+Mohammad
+Reza
+
+Brigadier General, Commander of IRGC
+Ground Forces
+
+24 Safari
+
+Morteza
+
+Rear Admiral, Commander of IRGC Navy
+
+25 Hejazi
+
+Mohammad
+
+Brigadier General, Commander of Bassij
+resistance force
+
+26 Soleimani
+
+Qasem
+
+Brigadier General, Commander of Qods
+force
+
+27 Zolqadr
+
+n/a
+
+General, IRGC officer, Deputy Interior
+Minister for Security Affairs
+
+9
 
 946.231.143.6
 Abkürzungen:
 AEOI
 AIO
+AMIG
 DIO
+ENTC
 IRGC
 MODAFL
+NFRPC
 PFEP
+PHRC
+SBIG
+SHIG
+aka
+n/a
 
-8
+10
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
+Ammunition and Metallurgy Industries Group, aka
+Ammunition Industries Group
 Defence Industries Organisation
-Islamic Revolutionary Guards Corps
+Esfahan Nuclear Technology Centre
+Iranian Revolutionary Guard Corps
 Ministry of Defence and Armed Forces Logistics
+Nuclear Fuel Research and Production Centre
 Pilot Fuel Enrichment Plant
+Physics Research Centre
+Shahid Bagheri Industrial Group
+Shahid Hemmat Industrial Group
+also known as
+not available
 
 Aussenhandel
