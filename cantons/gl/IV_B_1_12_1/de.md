@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/12/1"
 title: "Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "1994-05-01"
-source: "https://www.lexfind.ch/tolv/33244/de"
+version: "2007-05-06"
+source: "https://www.lexfind.ch/tolv/33248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6788"
 format: "pdf"
 ---
@@ -21,4 +21,19 @@ von Ausbildungsabschlüssen
 3. Dieser Beschluss tritt mit der Annahme durch die Landsgemeinde in
 Kraft.
 
-1. 7.1994 –19
+Genehmigung der Änderung der interkantonalen
+Vereinbarung über die Anerkennung von Ausbildungsabschlüssen und über die Übertragung der Kompetenz
+für künftige Beschlüsse zu diesem Konkordat
+(Erlassen von der Landsgemeinde am 6. Mai 2007)
+
+1. Die am 19. Mai 2005 von der Schweizerischen Konferenz der kantonalen
+Erziehungsdirektoren und am 16. Juni 2005 von der Schweizerischen
+Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren im
+Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren per
+1. Januar 2007 beschlossene Änderung der interkantonalen Vereinbarung
+vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen wird seitens des Kantons Glarus genehmigt.
+2. Dem Landrat wird, gestützt auf Artikel 69 Absatz 3 Kantonsverfassung,
+die Kompetenz für künftige Beschlüsse über das Konkordat betreffend
+der interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen übertragen.
+
+1. 7. 2007– 32
