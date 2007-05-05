@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III A/2"
 title: "Gesetz über die Gerichtsorganisation des Kantons Glarus"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37434/de"
+version: "2007-05-06"
+source: "https://www.lexfind.ch/tolv/37436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7407"
 format: "pdf"
 ---
@@ -881,7 +881,7 @@ Geschäftsreglement vom 25. März 1991 für das Verhöramt, GS III F/8
 
 2) GS III F/1
 
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 15
 
@@ -903,29 +903,27 @@ Jugendstrafrechtspflege
 Die richterlichen Organe der Jugendstrafrechtspflege sind:
 a. die Jugendanwaltschaft;
 b. die Strafgerichtskommission des Kantonsgerichts.
+
+Jugendanwaltschaft
+
+Der Jugendanwaltschaft obliegt die Strafuntersuchung. Sie
+beurteilt zudem in erster Instanz die strafbaren Handlungen von
+Jugendlichen.
+
 Art. 62 *
 
-Jugendanwalt- 1 Der Jugendanwaltschaft obliegt die Strafuntersuchung. Sie
-schaft
-beurteilt zudem in erster Instanz die strafbaren Handlungen von
-
-Kindern und Jugendlichen.
-2
-In Ausstands- und Verhinderungsfällen sorgt der Regierungsrat für eine geeignete Stellvertretung der Jugendanwaltschaft.
-3
-Die kantonale Verwaltung stellt der Jugendanwaltschaft die
-notwendige Infrastruktur zur Verfügung.
 Art. 63 *
 Strafgerichtskommission
 des Kantonsgerichtes
 
 Die Strafgerichtskommission beurteilt Appellationen gegen Entscheide der Jugendanwaltschaft.
-Art. 64 *
 
 Aufsicht
 
 Die Geschäftsführung der Jugendanwaltschaft untersteht der
 Aufsicht des Regierungsrates.
+
+Art. 64 *
 
 O. Rechtsanwälte
 Art. 65 *
@@ -1120,7 +1118,7 @@ Gebühren geregelt in: V vom 12. Februar 1992 über die amtlichen
 Kosten im Zivil- und Strafprozess; GS III A/5, in Kraft getreten auf den
 1. März 1992
 
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 19
 
@@ -1137,6 +1135,8 @@ LG 2. Mai 2004
 
 LG 7. Mai 2006
 
+LG 6. Mai 2007
+
 20
 
 Gerichtsorganisationsgesetz
@@ -1151,12 +1151,15 @@ Art. 35 Abs. 3, (52 Abs. 1), 55 in Kraft ab 1. Juli 2002
 (Personalgesetz, GS II A/6/1, Art. 61 Bst. e)
 (SBE 8. Bd. Heft 8 S. 424)
 Art. 3 Abs. 1 und 3, 15, 16 Abs. 1 Bst. c und 2 (+),
-24 Abs. 2 (+), 39 Abs. 2, Titel N., Art. 61, 62, 63, 64 in
-Kraft ab sofort (Änderung Strafprozessordnung)
+24 Abs. 2 (+), 39 Abs. 2, Titel N., Art. 61, (62), 63, 64
+in Kraft ab sofort (Änderung Strafprozessordnung)
 (SBE 9. Bd. Heft 2 S. 123)
 Art. 3 Abs. 2 und 4 (+), 3a (n), 3b (n), 3c (n), 9 Abs. 3, 52
 Abs. 2, 3, 4 (n) und 5 (n), Titel M., Art. 59 Abs. 2, 60 in
 Kraft ab LG 2006 (Regierungs- und Verwaltungsorganisationsgesetz, GS II A/3/2, Art. 33 Bst. b)
-(SBE 9. Bd. Heft 6 S. 000)
+(SBE 10. Bd. Heft 1 S. 23)
 Art. 12 Abs. 2 Bst. a, 14 Abs. 2, 52 Abs. 1 in Kraft ab
 sofort (RVO)
+(SBE 10. Bd. Heft 4 S. 260)
+Art. 62 in Kraft ab sofort (Ersatz dringlicher B LR
+vom 24. Januar 2007)
