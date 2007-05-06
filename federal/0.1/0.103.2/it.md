@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2006-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20061031/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20061031-it-pdf-a.pdf"
+version: "2007-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20070507/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20070507-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 20 febbraio 2007)
+(Stato 7 maggio 2007)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -892,7 +892,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 22 dicembre 20066
+Campo d’applicazione il 22 dicembre 20066
 Stati partecipanti
 
 Ratifica
@@ -971,12 +971,6 @@ Corea (Nord)
 22 febbraio
 9 giugno
 10 febbraio
-
-6
-
-20
-
-Entrata in vigore
 
 1983 A
 1991 A
@@ -1075,16 +1069,20 @@ Entrata in vigore
 1976
 
 20 giugno
-1997
-3 dicembre 1999
+3 dicembre
 2 aprile
-1969
 29 ottobre
-1969
 5 ottobre
+1° novembre
+14 settembre
+
+1997
+1999
+1969
+1969
 1983 A
-1° novembre 1976 A
-14 settembre 1981 A
+1976 A
+1981 A
 
 1° luglio
 20 dicembre
@@ -1102,6 +1100,12 @@ Entrata in vigore
 1977
 1981
 
+6
+
+20
+
+Entrata in vigore
+
 Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
 DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
@@ -1118,7 +1122,7 @@ successione (S)
 
 Corea (Sud)*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia*
 Danimarca* **
 Dominica
@@ -1595,95 +1599,62 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Guernesey*
-20 maggio
-Isola di Man*
-20 maggio
-Isole Caimane*
-20 maggio
-20 maggio
-Isole Falkland*
-Isole Turche e Caicos*
-20 maggio
-Isole Vergini britanniche*
-20 maggio
-20 maggio
-Jersey*
-Montserrat*
-20 maggio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
-20 maggio
-Rep. Centrafricana
-8 maggio
-Romania*
-9 dicembre
-Ruanda
-16 aprile
-16 ottobre
-Russia*
-Saint Vincent e Grenadine
-9 novembre
-San Marino
-18 ottobre
-Seicelle
-5 maggio
-Senegal*
-13 febbraio
-Serbia
-12 marzo
-Sierra Leone
-23 agosto
-Siria*
-21 aprile
-28 maggio
-Slovacchia* **
-Slovenia*
-6 luglio
-Somalia
-24 gennaio
-Spagna* **
-27 aprile
-Sri Lanka*
-11 giugno
-Stati Uniti*
-8 giugno
-Sudafrica*
-10 dicembre
-Sudan
-18 marzo
-Suriname
-28 dicembre
-Svezia* **
-6 dicembre
-Svizzera*
-18 giugno
-Swaziland
-26 marzo
-Tagikistan
-4 gennaio
-Tanzania
-11 giugno
-Thailandia*
-29 ottobre
-Timor-Leste
-18 settembre
-Togo
-24 maggio
-Trinidad e Tobago*
-21 dicembre
-Tunisia*
-18 marzo
-Turchia*
-23 settembre
-Turkmenistan
-1° maggio
-Ucraina*
-12 novembre
-Uganda
-21 giugno
-
 Entrata in vigore
 
+Guernesey*
+Isola di Man*
+Isole Caimane*
+Isole Falkland*
+Isole Turche e Caicos*
+Isole Vergini britanniche*
+Jersey*
+Montserrat*
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)*
+Rep. Centrafricana
+Romania*
+Ruanda
+Russia*
+Saint Vincent e Grenadine
+San Marino
+Seicelle
+Senegal*
+Serbia
+Sierra Leone
+Siria*
+Slovacchia* **
+Slovenia*
+Somalia
+Spagna* **
+Sri Lanka*
+Stati Uniti*
+Sudafrica*
+Sudan
+Suriname
+Svezia* **
+Svizzera*
+Swaziland
+Tagikistan
+Tanzania
+Thailandia*
+Timor-Leste
+Togo
+Trinidad e Tobago*
+Tunisia*
+Turchia*
+Turkmenistan
+Ucraina*
+
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+
 1976
 1976
 1976
@@ -1710,6 +1681,41 @@ Entrata in vigore
 1976
 1976
 1976
+
+20 maggio
+8 maggio
+9 dicembre
+16 aprile
+16 ottobre
+9 novembre
+18 ottobre
+5 maggio
+13 febbraio
+12 marzo
+23 agosto
+21 aprile
+28 maggio
+6 luglio
+24 gennaio
+27 aprile
+11 giugno
+8 giugno
+10 dicembre
+18 marzo
+28 dicembre
+6 dicembre
+18 giugno
+26 marzo
+4 gennaio
+11 giugno
+29 ottobre
+18 settembre
+24 maggio
+21 dicembre
+18 marzo
+23 settembre
+1° maggio
+12 novembre
 
 1976
 1981 A
@@ -1745,7 +1751,6 @@ Entrata in vigore
 2003
 1997 A
 1973
-1995 A
 
 20 agosto
 8 agosto
@@ -1781,7 +1786,6 @@ Entrata in vigore
 23 dicembre
 1° agosto
 23 marzo
-21 settembre
 
 1976
 1981
@@ -1817,7 +1821,6 @@ Entrata in vigore
 2003
 1997
 1976
-1995
 23
 
 0.103.2
@@ -1831,6 +1834,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uganda
 Ungheria*
 Uruguay
 Uzbekistan
@@ -1840,6 +1844,7 @@ Yemen*
 Zambia
 Zimbabwe*
 
+21 giugno
 17 gennaio
 1° aprile
 28 settembre
@@ -1854,6 +1859,7 @@ Zimbabwe*
 
 Entrata in vigore
 
+1995 A
 1974
 1970
 1995 A
@@ -1863,6 +1869,7 @@ Entrata in vigore
 1984 A
 1991 A
 
+21 settembre
 23 marzo
 23 marzo
 28 dicembre
@@ -1872,6 +1879,7 @@ Entrata in vigore
 10 luglio
 13 agosto
 
+1995
 1976
 1976
 1995
@@ -1899,43 +1907,34 @@ afferma che un altro Stato parte non adempie i suoi obblighi derivantigli dal Pa
 
 Altre riserve e dichiarazioni
 Svizzera 8
-Articolo 10 paragrafo 2 lettera b
-La separazione tra minorenni e adulti non è garantita senza eccezioni.
+Articolo 10 paragrafo 2 lettera b9
+...
 Articolo 12 paragrafo 1
 Il diritto di circolare e di scegliere liberamente la propria residenza è applicabile con
 riserva delle disposizioni della legislazione federale sugli stranieri, secondo cui i
-permessi di soggiorno e di domicilio sono validi soltanto per il Cantone che li ha
-concessi.
 
 7
 8
+9
 
 24
 
 RU 2005 2615
 Art. 1 cpv. 1 del DF del 13 dic. 1991 (RU 1993 747).
+RU 2007 3837
 
 Diritti civili e politici
 
 0.103.2
 
-Articolo 14 paragrafo 1
-Il principio della pubblicità delle udienze non si applica ai procedimenti vertenti su
-una contestazione relativa a diritti e obblighi di carattere civile o alla fondatezza di
-un’accusa in materia penale e che, in conformità delle leggi cantonali, si svolgono
-dinanzi ad una autorità amministrativa. Il principio della pubblicità della pronuncia
-della sentenza sarà applicato senza pregiudizio delle disposizioni delle leggi cantonali di procedura civile e penale che prevedano che la sentenza non venga resa in
-pubblica udienza, ma comunicata alle parti per scritto.
-La garanzia di un processo equo, per ciò che riguarda le contestazioni relative a
-diritti e obblighi di carattere civile, tende unicamente ad assicurare un controllo
-giudiziario finale degli atti e delle decisioni della pubblica autorità che riguardino
-detti obblighi e diritti. Per «controllo giudiziario finale» è da intendersi un controllo
-giudiziario limitato all’applicazione della legge, alla stregua di un controllo cassatorio.
-Articolo 14 paragrafo 3 lettere d e f
-...9
-Articolo 14 paragrafo 5
-12 riservata la legislazione federale in materia di organizzazione giudiziaria sul
-piano penale, che prevede un’eccezione al diritto di fare esaminare da una giurisdizione superiore la dichiarazione di colpevolezza o di condanna, quando l’interessato sia stato giudicato in prima istanza dalla più alta giurisdizione.
+permessi di soggiorno e di domicilio sono validi soltanto per il Cantone che li ha
+concessi.
+Articolo 14 paragrafo 110
+...
+Articolo 14 paragrafo 3 lettere d e f11
+...
+Articolo 14 paragrafo 512
+...
 Articolo 20
 La Svizzera si riserva il diritto di non adottare nuovi provvedimenti intesi a proibire
 la propaganda a favore della guerra, proscritta dall’articolo 20 paragrafo 1.
@@ -1946,9 +1945,13 @@ Articolo 26
 L’uguaglianza di tutte le persone davanti alla legge ed il loro diritto, senza discriminazione, ad una eguale protezione da parte della stessa saranno garantiti soltanto in
 relazione ad altri diritti contenuti nel presente Patto.
 
-9
+10
+11
+12
 
+RU 2007 3837
 RU 2003 4080, 2004 1375
+RU 2007 3837
 
 25
 

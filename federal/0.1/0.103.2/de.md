@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2006-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20061031/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20061031-de-pdf-a.pdf"
+version: "2007-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20070507/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20070507-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 20. Februar 2007)
+(Stand am 7. Mai 2007)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -632,10 +632,9 @@ a)
 
 Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die
 Bestimmungen dieses Paktes nicht durchführt, so kann er den anderen Staat
-durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb von drei Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem Staat, der die
-Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche Erklärung
-oder sonstige Stellungnahme zukommen zu lassen, die, soweit es möglich
-und angebracht ist, einen Hinweis auf die in der Sache durchgeführten,
+durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb von drei
+Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem Staat, der
+die Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche Erklärung oder sonstige Stellungnahme zukommen zu lassen, die, soweit es möglich und angebracht ist, einen Hinweis auf die in der Sache durchgeführten,
 anhängigen oder zur Verfügung stehenden innerstaatlichen Verfahren und
 Rechtsbehelfe enthalten soll.
 
@@ -922,7 +921,8 @@ El Salvador
 1983 B
 14. Januar
 1982
-4. Oktober 1991 B
+4. Oktober
+1991 B
 12. September 1989
 22. September 2006
 10. Januar
@@ -1111,7 +1111,8 @@ Libanon
 
 22. Januar
 2002 B
-21. Oktober 1991 B
+21. Oktober
+1991 B
 19. August
 1975
 4. November 1980 B
@@ -1146,9 +1147,11 @@ Libanon
 8. Dezember 1989
 22. August
 1979
-3. Oktober 1991
+3. Oktober
+1991
 15. September 1978
-3. Oktober 1975
+3. Oktober
+1975
 21. Juni
 1979
 9. Februar
@@ -1167,14 +1170,18 @@ Libanon
 2006
 1. Mai
 1972 B
-7. Oktober 1994 B
-29. Oktober 1969
-5. Oktober 1983 B
+7. Oktober
+1994 B
+29. Oktober
+1969
+5. Oktober
+1983 B
 1. November 1976 B
 14. September 1981 B
 10. April
 1990 B
-12. Oktober 1992 N
+12. Oktober
+1992 N
 21. Mai
 1996 B
 9. September 1992 B
@@ -1251,7 +1258,8 @@ Libanon
 14. Dezember 1981
 10. Juli
 1990
-8. Oktober 1991
+8. Oktober
+1991
 21. August
 1996
 9. Dezember 1992
@@ -1346,7 +1354,8 @@ Schweden* **
 28. August
 1997
 18. November 1974
-23. Oktober 2006 N
+23. Oktober
+2006 N
 21. Juli
 1993 B
 28. November 1994 B
@@ -1370,7 +1379,8 @@ Schweden* **
 1992 B
 28. April
 1978
-23. Oktober 1986
+23. Oktober
+1986
 18. März
 1977
 15. Juni
@@ -1378,11 +1388,13 @@ Schweden* **
 16. April
 1975 B
 9. Dezember 1974
-16. Oktober 1973
+16. Oktober
+1973
 9. November 1981 B
 10. April
 1984 B
-18. Oktober 1985 B
+18. Oktober
+1985 B
 6. Dezember 1971
 
 22. Dezember 2004
@@ -1417,7 +1429,8 @@ Schweden* **
 1976
 3. Juni
 2006
-21. Oktober 1993
+21. Oktober
+1993
 28. Februar
 1995
 14. August
@@ -1434,7 +1447,8 @@ Schweden* **
 1979
 7. Juni
 1986
-29. Oktober 1993
+29. Oktober
+1993
 23. März
 1976
 10. Dezember 1978
@@ -1557,7 +1571,8 @@ Montserrat*
 1999 B
 11. Juni
 1976 B
-29. Oktober 1996 B
+29. Oktober
+1996 B
 18. September 2003 B
 24. Mai
 1984 B
@@ -1750,58 +1765,36 @@ Schweiz
 Die Schweiz erklärt auf Grund des Artikels 41, dass sie für einen Zeitraum von fünf
 Jahren (ab dem 15. Juni 2005)7 die Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen anerkennt, in denen ein
 Vertragsstaat geltend macht, ein anderer Vertragsstaat komme seinen Verpflichtungen aus dem Pakt nicht nach.
+
+Andere Vorbehalte und Erklärungen
+Schweiz8
+Artikel 10 Absatz 2 Buchstabe b:
+...9
+Artikel 12 Absatz 1:
+Das Recht, sich frei zu bewegen und seinen Wohnsitz frei zu wählen, steht unter
+dem Vorbehalt der Bundesgesetzgebung über die Ausländer, wonach Aufenthaltsund Niederlassungsbewilligungen nur für den Kanton gelten, der sie ausgestellt hat.
 7
+8
+9
 
 24
 
 AS 2005 2615
+Art. 1 Abs. 1 des BB vom 13. Dez. 1991 (AS 1993 747).
+AS 2007 3837
 
 Bürgerliche und politische Rechte
 
 0.103.2
 
-Andere Vorbehalte und Erklärungen
-Schweiz8
-Artikel 10 Absatz 2 Buchstabe b:
-Die Trennung zwischen jugendlichen Beschuldigten und Erwachsenen wird nicht
-ausnahmslos gewährleistet.
-Artikel 12 Absatz 1:
-Das Recht, sich frei zu bewegen und seinen Wohnsitz frei zu wählen, steht unter
-dem Vorbehalt der Bundesgesetzgebung über die Ausländer, wonach Aufenthaltsund Niederlassungsbewilligungen nur für den Kanton gelten, der sie ausgestellt hat.
 Artikel 14 Absatz 1:
-Der Grundsatz der Öffentlichkeit der Verhandlungen ist nicht anwendbar auf Verfahren, die sich auf Streitigkeiten über zivilrechtliche Rechte und Pflichten oder auf
-die Stichhaltigkeit einer strafrechtlichen Anklage beziehen und die nach kantonalen
-Gesetzen vor einer Verwaltungsbehörde stattfinden. Der Grundsatz der Öffentlichkeit der Urteilsverkündung ist anwendbar unter Vorbehalt der Bestimmungen der
-kantonalen Gesetze über den Zivil- und Strafprozess, die vorsehen, dass das Urteil
-nicht an einer öffentlichen Verhandlung eröffnet, sondern den Parteien schriftlich
-mitgeteilt wird.
-Die Garantie eines gerechten Prozesses bezweckt in Bezug auf Streitigkeiten über
-zivilrechtliche Rechte und Pflichten nur, dass eine letztinstanzliche richterliche
-Prüfung der Akte oder Entscheidungen der öffentlichen Gewalt über solche Rechte
-oder Pflichten stattfindet. Unter dem Begriff «letztinstanzliche richterliche Prüfung»
-ist eine auf die Rechtsanwendung beschränkte richterliche Prüfung, die kassatorischer Natur ist, zu verstehen.
+...10
 Artikel 14 Absatz 3 Buchstaben d und f:
-...9
+...11
 Artikel 14 Absatz 5:
-Vorbehalten bleibt die Bundesgesetzgebung über die Organisation der Rechtspflege
-im Gebiete des Strafrechts, wenn sie im Fall der erstinstanzlichen Beurteilung durch
-das höchste Gericht eine Ausnahme vom Recht vorsieht, einen Schuldspruch oder
-eine Verurteilung von einer höheren Instanz überprüfen zu lassen.
+...12
 Artikel 20:
 Die Schweiz behält sich vor, keine neuen Vorkehren zum Verbot der Kriegspropaganda zu ergreifen, wie es von Artikel 20 Paragraph 1 vorgeschrieben ist.
-
-8
-9
-
-Art. 1 Abs. 1 des BB vom 13. Dez. 1991 (AS 1993 747).
-AS 2003 4080, 2004 1375
-
-25
-
-0.103.2
-
-Menschenrechte und Grundfreiheiten
-
 Artikel 25 Buchstabe b:
 Die Bestimmungen des kantonalen und kommunalen Rechts, welche vorsehen oder
 zulassen, dass Wahlen an Versammlungen nicht geheim durchgeführt werden,
@@ -1810,4 +1803,18 @@ Artikel 26:
 Die Gleichheit aller Menschen vor dem Gesetz und ihr Anspruch ohne Diskriminierung auf gleichen Schutz durch das Gesetz werden nur in Verbindung mit anderen in
 diesem Pakt enthaltenen Rechten gewährleistet.
 
+10
+11
+12
+
+AS 2007 3837
+AS 2003 4080, 2004 1375
+AS 2007 3837
+
+25
+
+0.103.2
+
 26
+
+Menschenrechte und Grundfreiheiten
