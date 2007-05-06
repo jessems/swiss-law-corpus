@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.0"
 title: "Règlement concernant la procédure de nomination des professeur-e-s ordinaires, extraordinaires, professeur-e-s assistant-e-s, directeurs de recherche et directrices de recherche"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/57740/fr"
+version: "2007-05-07"
+source: "https://www.lexfind.ch/tolv/57765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10930"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Règlement
 concernant la procédure de nomination des professeur-e-s
 ordinaires, extraordinaires, professeur-e-s assistant-e-s,
 directeurs de recherche et directrices de recherche
+
+Etat au
+7 mai 2007
 
 Le rectorat,
 vu les articles 17, alinéa 1, et 49, alinéa 3, de la loi sur l'Université (LU), du 5
@@ -67,6 +70,7 @@ a) un comité de recrutement;
 b) une commission de nomination;
 c) un panel d'auditeurs et d'auditrices;
 d) une commission de surveillance de la procédure des nominations.
+
 FO 2005 No 64
 1)
 RSN 416.10
@@ -124,17 +128,16 @@ profil du poste et les candidatures;
 f) le libellé de l'annonce de mise au concours du poste;
 g) une proposition de composition de la commission de nomination ainsi que
 du comité de recrutement.
-
-2
-
-416.101.0
 Initiation de la
 procédure
+
+2
 
 Art. 9 Il appartient au rectorat de prendre l'initiative de la création ou de la
 repourvue d'un poste et de confier un mandat à la faculté concernée en vue
 d'établir un rapport de profil. Il en informe le DECS.
 
+416.101.0
 Section 2: Répartition des compétences et relations entre les organes
 Etablissement du
 rapport de profil
@@ -194,9 +197,11 @@ Contenu de
 l'annonce de mise
 au concours
 
-Art. 14 1L'annonce de mise au concours indique la discipline concernée, la
+Art. 142) 1L'annonce de mise au concours indique la discipline concernée, la
 dénomination du poste, la date d'entrée en fonction souhaitée. Elle décrit
-brièvement le cahier des charges du poste.
+brièvement le cahier des charges du poste et mentionne une éventuelle limite
+d'âge au sens de l'article 14a ci-après ainsi que l'exigence de trois lettres de
+recommandation au sens de l'article 15, alinéa 2.
 2
 
 Elle précise le délai d’échéance pour le dépôt des candidatures et prévoit que
@@ -206,28 +211,50 @@ celui-ci est prolongeable.
 Elle indique les coordonnées du président ou de la présidente du comité de
 recrutement qui fonctionne comme personne de contact et qui tient le rapport
 de profil à disposition des candidats.
-Contenu du
-dossier de
-candidature
+Limite d'âge
 
-Art. 15 1Le candidat ou la candidate fournit, par courrier postal et par courrier
-électronique, à l'attention du président ou de la présidente du comité de
-recrutement, un dossier (ci-après: dossier de candidature) contenant les
-éléments suivants:
+Art. 14a3) Le candidat ou la candidate à un poste de professeur-e assistant-e
+ne peut être âgé-e de plus de 40 ans au moment de l'expiration du délai de
+postulation. A titre exceptionnel, le recteur peut autoriser l’engagement à un
+
+2)
+3)
+
+Teneur selon A du 7 mai 2007 (FO 2007 N° 36)
+Introduit par A du 7 mai 2007 (FO 2007 N° 36)
 
 3
 
 416.101.0
+poste de professeur-e assistant-e d’un-e candidat-e plus âgé-e pour des
+raisons liées à la maternité ou à la paternité.
+Contenu du
+dossier de
+candidature
+
+Art. 154) 1Le candidat ou la candidate fournit, par courrier postal et par
+courrier électronique, à l'attention du président ou de la présidente du comité
+de recrutement, un dossier (ci-après: dossier de candidature) contenant les
+éléments suivants:
 a) pièces habituelles, telles que curriculum vitae, liste des publications, copie
-des titres obtenus;
-b) liste d’expert-e-s capables d’évaluer les compétences scientifiques du
-candidat ou de la candidate; le candidat ou la candidate expliquera la
-relation qu’il ou elle entretient avec chacun-e d’entre eux;
+des titres obtenus dont au minimum le titre de doctorat et le titre le plus
+élevé avant l'obtention du doctorat;
+b) liste d'expert-e-s capables d'évaluer les compétences scientifiques du
+candidat ou de la candidate; le candidat ou la candidate précise la relation
+qu’il ou elle entretient avec chacun-e et sollicite des lettres de
+recommandation auprès de trois d'entre eux ou elles qu'il ou elle indique
+expressément dans son dossier;
 c) vision scientifique du domaine et des activités que le candidat ou la
 candidate entend développer en qualité de professeur-e ordinaire,
 extraordinaire, professeur-e assistant-e, directeur de recherche ou directrice
 de recherche.
 2
+
+Les lettres de recommandation mentionnées à l'alinéa 1, lettre b, ci-devant
+sont envoyées par leur auteur à l’adresse électronique du président ou de la
+présidente du comité de recrutement. La non-réception des lettres n'est pas un
+motif suffisant de rejet d'un dossier de candidature.
+3
 
 Les copies des publications du candidat ou de la candidate ne sont remises
 que si le comité de recrutement les requiert.
@@ -267,6 +294,13 @@ et de la diffusion de la mise au concours du poste.
 
 Il dresse à l’intention de la commission de nomination la liste des contacts pris
 dans le cadre de sa mission.
+4)
+
+4
+
+Teneur selon A du 7 mai 2007 (FO 2007 N° 36)
+
+416.101.0
 3
 
 A l'échéance du délai prévu pour le dépôt des candidatures, le comité de
@@ -280,9 +314,6 @@ la rectrice la prolongation du délai prévu pour le dépôt des candidatures s'
 estime que les candidatures de valeur reçues à l'échéance du délai sont trop
 peu nombreuses.
 
-4
-
-416.101.0
 CHAPITRE 4
 Examen des candidatures et rapport de la commission de
 nomination
@@ -304,7 +335,7 @@ formelles ou scientifiques en vue d'une nomination.
 Examen
 approfondi
 
-Art. 21 1Les candidat-e-s retenu-e-s dans la catégorie A font l’objet d’un
+Art. 215) 1Les candidat-e-s retenu-e-s dans la catégorie A font l’objet d’un
 examen approfondi, mené par la commission de nomination, dont le but est
 d'évaluer plus précisément leurs qualifications scientifiques, leurs qualités
 didactiques et humaines ainsi que leurs aptitudes à remplir le cahier des
@@ -316,7 +347,27 @@ ses connaissances des langues, ses expériences professionnelles, son
 aptitude à la gestion et à l’intégration dans une équipe;
 c) audition du candidat ou de la candidate lors d'une leçon probatoire et d'un
 entretien avec la commission de nomination.
+2
 
+Après avoir pris connaissance des lettres de recommandation au sens de
+l'article 15, alinéa 2, la commission de nomination peut admettre que certaines
+d'entre elles entrent dans les catégories A ou B ci-devant.
+3
+
+Dans la mesure du possible, les expertises externes au sens de la lettre a et
+les évaluations des leçons probatoires au sens de la lettre c ci-devant de tous
+les candidats et toutes les candidates doivent être disponibles au moment de
+l'entretien de la commission de nomination avec le candidat ou la candidate
+mais au plus tard au moment de l'établissement du rapport de la commission
+de nomination.
+
+5)
+
+Teneur selon A du 7 mai 2007 (FO 2007 N° 36)
+
+5
+
+416.101.0
 Rapport de la
 commission de
 nomination
@@ -344,9 +395,6 @@ Les dossiers de candidature de chacun-e des candidat-e-s soumis à l’examen
 approfondi sont joints au rapport, y compris les pièces réunies par la
 commission de nomination.
 
-5
-
-416.101.0
 Section 2: La commission de nomination
 Constitution et
 désignation des
@@ -397,6 +445,10 @@ Les membres de la commission de nomination sont tenus par un devoir de
 réserve en ce qui concerne les délibérations de la commission. Dans tous les
 cas, les noms des candidat-e-s non retenu-e-s pour l'examen approfondi sont
 tenus confidentiels.
+
+6
+
+416.101.0
 Mission
 
 Art. 26 1La mission de la commission de nomination consiste à élaborer une
@@ -420,10 +472,6 @@ décrite à l’article 21, et de procéder à une analyse comparative des
 qualifications scientifiques, des qualités didactiques et des qualités humaines
 des candidat-e-s ainsi que de leur aptitude à remplir le cahier des charges du
 poste.
-
-6
-
-416.101.0
 4
 
 Si, à l'issue de la procédure d'examen approfondi, la commission de
@@ -464,6 +512,9 @@ Déroulement
 
 Art. 31 1La leçon probatoire dure en règle générale 30 minutes et est suivie
 de questions, formulées par le panel d'auditeurs et d'auditrices.
+7
+
+416.101.0
 2
 
 Le thème de la leçon peut être imposé par la commission de nomination et
@@ -490,9 +541,6 @@ a) tous les membres de la commission de nomination;
 b) trois à dix membres du corps intermédiaire (en général sept membres);
 c) cinq à quinze étudiant-e-s (en général dix);
 d) une à deux personnes ayant des qualifications en pédagogie universitaire.
-7
-
-416.101.0
 Compétences du
 panel d'auditeurs
 et d'auditrices
@@ -534,18 +582,25 @@ de son domaine et des activités qu’il ou elle entend développer.
 Le cahier des charges et les moyens à disposition du poste sont également
 discutés à ce moment-là.
 
+8
+
+416.101.0
 CHAPITRE 5
 Proposition de nomination
 Section 1: Répartition des compétences et relations entre les organes
 Rôle du Conseil
-Art. 36
+Art. 366)
 des professeur-e-s
 
-Le Conseil des professeur-e-s adresse au recteur ou à la rectrice une
-proposition de nomination comprenant les noms de deux ou trois candidat-e-s,
-classés par ordre de préférence. Il joint à sa proposition le rapport de la
-commission de nomination.
+1
 
+Le Conseil des professeur-e-s adresse au recteur ou à la rectrice
+une proposition de nomination comprenant les noms de deux ou trois candidate-s, classés par ordre de préférence. Il joint à sa proposition le rapport de la
+commission de nomination.
+2
+
+Si sa proposition de nomination ne suit pas la proposition de classement de la
+commission de nomination, le Conseil des professeur-e-s étaye sa position.
 Rôle et
 compétences du
 recteur ou de la
@@ -563,9 +618,6 @@ rectrice saisit la commission de surveillance de la procédure des nominations.
 Le recteur ou la rectrice a la compétence de requérir des expertises externes
 supplémentaires pour motiver son préavis.
 
-8
-
-416.101.0
 Section 2: La commission de surveillance de la procédure des
 nominations
 Constitution
@@ -613,6 +665,13 @@ convoquée par son président ou sa présidente au moins 10 jours à l'avance.
 
 Elle prend ses décisions à la majorité des membres présents. La voix du
 président ou de la présidente est prépondérante en cas d'égalité.
+6)
+
+Teneur selon A du 7 mai 2007 (FO 2007 N° 36)
+
+9
+
+416.101.0
 Mission et tâches
 
 Art. 41 1La mission de la commission de surveillance consiste à vérifier que
@@ -641,10 +700,6 @@ nécessite l'autorisation du DECS.
 
 Il appartient au rectorat de prendre l'initiative de la création ou de la repourvue
 d'un poste par voie d'appel et d'en demander l'autorisation au DECS.
-
-9
-
-416.101.0
 Dossier de
 candidature
 
@@ -692,12 +747,15 @@ Conseil des professeur-e-s et la transmet avec son préavis au Conseil d'Etat. I
 rectrice par rapport
 à la proposition du joint le rapport de nomination ainsi que le dossier de candidature.
 Conseil des
-2
-En cas de refus du Conseil des professeur-e-s de proposer la nomination du
 professeur-e-s
 
-candidat ou de la candidate appelé-e, il est mis fin à la procédure.
+10
 
+416.101.0
+2
+
+En cas de refus du Conseil des professeur-e-s de proposer la nomination du
+candidat ou de la candidate appelé-e, il est mis fin à la procédure.
 Commission de
 surveillance
 
@@ -719,29 +777,37 @@ Suivant l'état d'avancement des procédures en cours et si cela ne va pas à
 l'encontre des intérêts de l'Université, le recteur ou la rectrice peut autoriser le
 déroulement de l'une ou l'autre des étapes telles que définies à l'article 4 selon
 l'ancienne procédure.
-Le règlement de la commission des nominations, du 20 avril 19772),
-ainsi que le règlement sur la procédure de création et de repourvue de postes
+Disposition
+transitoire
+concernant la
+modification du
+7 mai 2007
+
+Art. 48a7) 1La modification du règlement, du 7 mai 2007, entre en vigueur
+immédiatement et s'applique également aux procédures en cours à ce
+moment-là.
+2
+
+Sur demande justifiée du doyen de la faculté concernée, le recteur peut
+accorder, le cas échéant, des dérogations.
 
 Abrogation du droit Art. 49
 en vigueur
-2)
-
-10
 
 1
 
-Non publié
-
-416.101.0
-de professeurs ordinaires, extraordinaires et assistants, du 19 mai 19983), sont
+Le règlement de la commission des nominations, du 20 avril 19778),
+ainsi que le règlement sur la procédure de création et de repourvue de postes
+de professeurs ordinaires, extraordinaires et assistants, du 19 mai 19989), sont
 abrogés par le présent règlement.
+
 Entrée en vigueur,
 ratification et
 publication
 
-Art. 50
-
 1
+
+Art. 50
 
 Le présent règlement entre en vigueur le 1er juillet 2005.
 
@@ -757,8 +823,12 @@ de la législation neuchâteloise.
 Sanctionné par arrêté de la cheffe du Département de l'éducation, de la culture
 et des sport, du 15 août 2005.
 
-3)
+7)
+8)
+9)
 
+Introduit par A du 7 mai 2007 (FO 2007 N° 36)
+Non publié
 Non publié
 
 11
