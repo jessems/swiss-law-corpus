@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "B 3 15.04"
 title: "Règlement relatif à la légalisation des signatures"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/175443/fr"
+version: "2007-05-09"
+source: "https://www.lexfind.ch/tolv/175446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31425"
 format: "pdf"
 ---
 
 Règlement relatif à la légalisation des signatures
+(RLS)
 
 B 3 15.04
 
@@ -19,22 +20,21 @@ du 20 novembre 1953
 
 Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
-Art. 1 Autorité compétente
-Le service des passeports et de la nationalité est désigné comme autorité compétente pour légaliser les signatures sur les documents qui lui sont présentés.
-Art. 2 Conditions
-1 Toute personne qui désire faire légaliser sa signature est tenue de se présenter au service des passeports et de la nationalité, munie d'une pièce d'identité officielle.
-2 Ne peut être légalisée que la signature apposée personnellement par l'intéressé au service des passeports et de la nationalité. Cette signature doit être accompagnée de la date à
-laquelle elle a été donnée.
+Art. 1 (9) Autorité compétente
+Le département des institutions, soit pour lui la direction départementale des finances (ci-après : direction) est désignée comme autorité compétente pour légaliser les signatures des
+documents qui lui sont présentés.
+Art. 2 (9) Conditions
+1 Toute personne qui désire faire légaliser sa signature est tenue de se présenter à la direction, munie d'une pièce d'identité officielle.
+2 Ne peut être légalisée que la signature apposée personnellement par l'intéressé à la direction. Cette signature doit être accompagnée de la date à laquelle elle a été donnée.
 Art. 3 (3) Papier timbré
 La pièce à légaliser doit porter quittance du droit de timbre cantonal, dans la mesure où cette formalité est prévue par la loi.
 Art. 4 Dépôt des signatures
-1 La signature doit être déposée au service des passeports et de la nationalité.
+1 La signature doit être déposée à la direction. (9)
 2 Un nouveau dépôt n'est pas nécessaire tant que la signature ne subit pas de modification.
-Art. 5 (7) Taxes
-La taxe de légalisation, non compris le droit de timbre, est de 20 F. Il est perçu, en outre, un émolument de 5 F pour toute signature supplémentaire apposée sur le même document.
-Art. 6 Dérogations
-Le service des passeports et de la nationalité est autorisé à déroger aux dispositions des articles 2, 4 et 5 si les circonstances l'exigent ou lui permettent d'attester l'authenticité de la
-signature.
+Art. 5 (8) Taxes
+La taxe de légalisation, non compris le droit de timbre, est de 30 F. Il est perçu, en outre, un émolument de 8 F pour toute signature supplémentaire apposée sur le même document.
+Art. 6 (9) Dérogations
+La direction est autorisée à déroger aux dispositions des articles 2, 4 et 5 si les circonstances l'exigent ou lui permettent d'attester l'authenticité de la signature.
 Art. 7 Légalisations refusées
 Ne peuvent pas être légalisées :
 a) les signatures apposées sans contexte;
@@ -69,6 +69,8 @@ Entrée en vigueur
 05.11.1986
 02.12.1991
 24.11.1993
+13.12.2006
+18.04.2007
 
 01.01.1968
 01.07.1975
@@ -76,6 +78,8 @@ Entrée en vigueur
 01.01.1987
 01.01.1992
 01.01.1994
+01.01.2007
+09.05.2007
 
 Modifications :
 1. n.t. : 7/b
@@ -86,5 +90,5 @@ Création du RSG
 5. n.t. : 5
 6. n.t. : 5
 7. n.t. : 5
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+8. n.t. : 1, 2, 4/1, 5, 6
+9. n.t. : 1, 2, 4/1, 6
