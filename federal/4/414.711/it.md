@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Ordinanza dell'11 settembre 1996 sull'istituzione e la gestione delle scuole universitarie professionali (Ordinanza sulle scuole universitarie professionali, OSUP)"
 short: "OSUP"
 lang: "it"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20060801-it-pdf-a.pdf"
+version: "2007-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20070515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20070515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ universitarie professionali
 414.711
 
 (Ordinanza sulle scuole universitarie professionali, OSUP)
-dell’11 settembre 1996 (Stato 4 luglio 2006)
+dell’11 settembre 1996 (Stato 15 maggio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 1, 19 capoverso 2 e 23 della legge federale del
@@ -631,8 +631,15 @@ e.
 l’accreditamento di scuole universitarie professionali o di cicli di studio da
 parte del Dipartimento (art. 17a cpv. 2 LSUP).
 
+Sezione 3:41
+Riconoscimento di agenzie per la valutazione e l’accreditamento
+di scuole universitarie professionali e dei loro cicli di studio
+Art. 25a
+Il Dipartimento emana prescrizioni sul riconoscimento di agenzie per la valutazione
+e l’accreditamento di scuole universitarie professionali e dei loro cicli di studio.
+
 Capitolo 5: Disposizioni finali
-Art. 2641
+Art. 2642
 
 Disposizioni transitorie
 (art. 25 cpv. 1 LSUP)
@@ -662,9 +669,11 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° ottobre 1996.
 
 41
+42
 
 10
 
+Introdotta dal n. I dell'O del 2 mag. 2007 (RU 2007 2065).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1358).
 
@@ -672,7 +681,7 @@ Scuole universitarie professionali – O
 
 414.711
 
-Disposizioni transitorie relative alla modifica del 14 settembre 200542
+Disposizioni transitorie relative alla modifica del 14 settembre 200543
 A
 Titoli protetti
 1 Chiunque ha conseguito un diploma di scuola universitaria professionale secondo il
@@ -680,7 +689,7 @@ Titoli protetti
 diritto vigente nei campi specifici di cui all’articolo 1 capoverso 1 lettere a–g LSUP
 prima dell’entrata in vigore della modifica del 14 settembre 2005 dell’ordinanza
 sulle scuole universitarie professionali o in virtù della disposizione transitoria A
-della modifica del 17 dicembre 200443 della LSUP, può portare i seguenti titoli
+della modifica del 17 dicembre 200444 della LSUP, può portare i seguenti titoli
 protetti a dipendenza del campo specifico di studio:
 a.
 
@@ -744,12 +753,12 @@ specialista in radiologia medico-tecnica diplomata SUP/specialista in radiologia
 specifici di cui all’articolo 1 capoverso 1 lettere h–k LSUP prima dell’entrata in
 vigore della modifica del 14 settembre 2005 dell’ordinanza sulle scuole universitarie
 professionali o in virtù della disposizione transitoria A della modifica del 17 dicembre 2004 della LSUP, può portare i rispettivi titoli protetti in virtù della decisione del
-25 ottobre 200144 del Consiglio delle scuole universitarie professionali (allegata al
+25 ottobre 200145 del Consiglio delle scuole universitarie professionali (allegata al
 regolamento della Conferenza dei direttori cantonali della pubblica educazione
 
-42
 43
 44
+45
 
 RU 2005 4645
 RS 414.71 in fine
@@ -774,7 +783,7 @@ Titoli supplementari
 1 Chiunque ha conseguito un diploma di scuola universitaria professionale secondo il
 
 diritto precedente prima dell’entrata in vigore della modifica del ... dell’OSUP o in
-virtù della disposizione transitoria A della modifica del 17 dicembre 200445 della
+virtù della disposizione transitoria A della modifica del 17 dicembre 200446 della
 LSUP, può portare, a partire dal 1o gennaio 2009, i seguenti titoli protetti, in aggiunta ai titoli in virtù della disposizione transitoria A della modifica del 14 settembre
 2005 dell’ordinanza sulle scuole universitarie professionali:
 a.
@@ -806,10 +815,10 @@ D
 Aiuti finanziari
 1 Il credito annualmente disponibile per aiuti finanziari secondo la lettera C delle
 
-disposizioni transitorie della modifica del 17 dicembre 200446 della LSUP è ripartito
+disposizioni transitorie della modifica del 17 dicembre 200447 della LSUP è ripartito
 come segue:
-45
 46
+47
 
 12
 
@@ -859,15 +868,15 @@ massimo al 40 per cento dei costi per progetti e misure di qualificazione.
 
 Scuola universitaria
 
-Allegato47
+Allegato48
 (art. 11)
 
 Obiettivi della Confederazione
 Gli obiettivi fissati dal Consiglio federale servono a definire l’evoluzione, su scala
-nazionale, delle scuole universitarie professionali giusta l’articolo 1 LSUP considerando la politica nazionale delle scuole universitarie professionali e della ricerca48.
+nazionale, delle scuole universitarie professionali giusta l’articolo 1 LSUP considerando la politica nazionale delle scuole universitarie professionali e della ricerca49.
 
-47
 48
+49
 
 14
 

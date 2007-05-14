@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Verordnung vom 11. September 1996 über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung, FHSV)"
 short: "FHSV"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20060801-de-pdf-a.pdf"
+version: "2007-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20070515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20070515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 414.711
 
 (Fachhochschulverordnung, FHSV)
-vom 11. September 1996 (Stand am 4. Juli 2006)
+vom 11. September 1996 (Stand am 15. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16 Absatz 1, 19 Absatz 2 und 23 des Fachhochschulgesetzes
@@ -640,8 +640,15 @@ e.
 die Akkreditierung von Fachhochschulen oder Studiengängen durch das
 Departement (Art. 17a Abs. 2 FHSG).
 
+3. Abschnitt:40
+Anerkennung von Agenturen zur Prüfung und Akkreditierung
+von Fachhochschulen und ihren Studiengängen
+Art. 25a
+Das Departement erlässt Vorschriften über die Anerkennung von Agenturen zur
+Prüfung und Akkreditierung von Fachhochschulen und ihren Studiengängen.
+
 5. Kapitel: Schlussbestimmungen
-Art. 2640
+Art. 2641
 
 Übergangsbestimmungen
 (Art. 25 Abs. 1 FHSG)
@@ -664,31 +671,40 @@ tragen.
 
 vierung und Restaurierung erhalten haben, sind berechtigt, den geschützten Titel
 «Konservatorin-Restauratorin FH»/«Konservator-Restaurator FH» zu tragen.
+
+40
+41
+
+10
+
+Eingefügt durch Ziff. I der V vom 2. Mai 2007 (AS 2007 2065).
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1358).
+
+Fachhochschulverordnung
+
 Art. 27
+
+414.711
 
 Inkrafttreten
 (Art. 25 Abs. 1 FHSG)
 
 Diese Verordnung tritt am 1. Oktober 1996 in Kraft.
 
-40
-
-10
-
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1358).
-
-Fachhochschulverordnung
+11
 
 414.711
 
-Übergangsbestimmungen zur Änderung vom 14. September 200541
+Hochschule
+
+Übergangsbestimmungen zur Änderung vom 14. September 200542
 A
 Geschützte Titel
 1 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
 
 schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
-17. Dezember 200442 des FHSG in den Fachbereichen nach Artikel 1 Absatz 1
+17. Dezember 200443 des FHSG in den Fachbereichen nach Artikel 1 Absatz 1
 Buchstaben a–g FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben
 hat, darf je nach Bereich folgende geschützte Titel führen:
 a.
@@ -755,11 +771,13 @@ schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
 17. Dezember 2004 des FHSG in den Bereichen nach Artikel 1 Absatz 1 Buchstaben
 h–k FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben hat, darf je
 nach Bereich die geschützten Titel gemäss dem Beschluss des Fachhochschulrates
-vom 25. Oktober 200143 (Anhang des R der Erziehungsdirektorenkonferenz [EDK]
+vom 25. Oktober 200144 (Anhang des R der Erziehungsdirektorenkonferenz [EDK]
 
-41
 42
 43
+44
+
+12
 
 AS 2005 4645
 SR 414.71 in fine
@@ -767,11 +785,9 @@ Nicht in der AS veröffentlicht. Der Beschlusstext kann beim Bundesamt für
 Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern, bezogen und
 unter www.bbt.admin.ch eingesehen werden.
 
-11
+Fachhochschulverordnung
 
 414.711
-
-Hochschule
 
 vom 10. Juni 1999 über die Anerkennung kantonaler Fachhochschuldiplome) führen.
 3 Dem geschützten Titel kann der Zusatz «diplomierte»/«diplomierter» vorangestellt
@@ -784,7 +800,7 @@ Zusätzliche Titel
 1 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
 
 schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
-17. Dezember 200444 des FHSG ein Fachhochschuldiplom nach altem Recht erworben hat, kann ab dem 1. Januar 2009 zusätzlich zu den Titeln nach der Übergangsbestimmung A der Änderung vom 14. September 2005 der Fachhochschulverordnung,
+17. Dezember 200445 des FHSG ein Fachhochschuldiplom nach altem Recht erworben hat, kann ab dem 1. Januar 2009 zusätzlich zu den Titeln nach der Übergangsbestimmung A der Änderung vom 14. September 2005 der Fachhochschulverordnung,
 folgende geschützte Titel führen:
 a.
 
@@ -812,22 +828,22 @@ entfallenden Betriebskosten der Fachhochschulen begrenzt.
 
 Fachhochschulen verteilt.
 
-44
-
-12
+45
 
 SR 414.71 in fine
 
-Fachhochschulverordnung
+13
 
 414.711
+
+Hochschule
 
 D
 Finanzhilfen
 1 Der jährlich zur Verfügung stehende Kredit für die Finanzhilfen gemäss Bestim-
 
 mung C der Übergangsbestimmungen zur Änderung des FHSG vom 17. Dezember
-200445 wird wie folgt aufgeteilt:
+200446 wird wie folgt aufgeteilt:
 a.
 
 Mindestens 90 Prozent entfallen auf Beiträge an die Betriebskosten für Lehre sowie angewandte Forschung und Entwicklung und höchstens 10 Prozent
@@ -860,26 +876,23 @@ Musik, Theater und andere Künste sowie angewandte Linguistik: Faktor 2.
 ten für Lehre und für angewandte Forschung und Entwicklung je Bereich und höchstens 40 Prozent der Kosten für Projekte und Qualifizierungsmassnahmen.
 4 Gesuche um Finanzhilfen sind beim Bundesamt einzureichen.
 
-45
+46
+
+14
 
 SR 414.71 in fine
 
-13
+Fachhochschulverordnung
 
 414.711
-
-Hochschule
-
-Anhang46
+Anhang47
 (Art. 11)
 
 Zielvorgaben des Bundes
-Mit diesen Zielvorgaben bestimmt der Bundesrat die Ziele der gesamtschweizerischen Entwicklung der Fachhochschulen gemäss Artikel 1 FHSG unter Berücksichtigung der nationalen Hochschul- und Forschungspolitik47.
+Mit diesen Zielvorgaben bestimmt der Bundesrat die Ziele der gesamtschweizerischen Entwicklung der Fachhochschulen gemäss Artikel 1 FHSG unter Berücksichtigung der nationalen Hochschul- und Forschungspolitik48.
 
-46
 47
-
-14
+48
 
 1.
 
@@ -916,3 +929,11 @@ Vgl. den Beschluss des Bundesrates vom 17. Nov. 2004 zu den Reformzielen der
 «Hochschullandschaft 2008». Die entsprechende Pressemitteilung vom
 18. Nov. 2004 kann beim Bundesamt für Berufsbildung und Technologie (BBT),
 Effingerstrasse 27, 3003 Bern, bezogen und unter www.admin.ch eingesehen werden.
+
+15
+
+414.711
+
+16
+
+Hochschule
