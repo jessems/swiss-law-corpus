@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "726.100"
 title: "Legge sui percorsi pedonali ed i sentieri escursionistici"
 lang: "it"
-version: "1994-04-01"
-source: "https://www.lexfind.ch/tolv/112468/it"
+version: "2007-05-15"
+source: "https://www.lexfind.ch/tolv/112472/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20848"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ d e c r e t a :
 CAPITOLO I
 Generalità
 
-Scopo e campo d’ applicazione
+Scopo e campo d’applicazione
 1La presente legge disciplina la pianiﬁcazione, la costruzione, la sistemazione, la manutenzione
 Art. 1
 e la segnalazione di reti comunicanti di percorsi pedonali e di sentieri escursionistici.
@@ -36,12 +36,12 @@ segnalata dagli Enti turistici locali.
 Coordinamento
 Art. 3
 Comuni e Cantone coordinano le loro reti di percorsi pedonali e di sentieri escursionistici in
-funzione di tutte le altre attività d’ incidenza territoriale e le armonizzano con i programmi ed i piani della
+funzione di tutte le altre attività d’incidenza territoriale e le armonizzano con i programmi ed i piani della
 Confederazione e dei Cantoni nonché delle Regioni limitrofe.
 Compiti del Dipartimento
 1Il Dipartimento deﬁnisce, per i percorsi pedonali e per i sentieri escursionistici, gli indirizzi
 Art. 4
-generali e le direttive particolari d’ esecuzione, sorveglia e coordina le attività ed i programmi dei Comuni e
+generali e le direttive particolari d’esecuzione, sorveglia e coordina le attività ed i programmi dei Comuni e
 degli Enti turistici locali, fornisce consulenza e cura la formazione degli addetti.
 2Nello svolgimento dei suoi compiti collabora con le organizzazioni private specializzate, cui può delegare
 determinate mansioni.
@@ -53,7 +53,7 @@ Pianificazione
 Art. 5
 costituiscono la viabilità pedonale comunale.
 2Vi sono segnatamente ﬁssati i percorsi pedonali che collegano i quartieri residenziali, i luoghi di lavoro, le
-scuole materne e le scuole, le fermate dei trasporti pubblici, gli ediﬁci pubblici, i luoghi d’ acquisto, le zone di
+scuole materne e le scuole, le fermate dei trasporti pubblici, gli ediﬁci pubblici, i luoghi d’acquisto, le zone di
 ricreazione e di svago, le frazioni, i monti, gli alpeggi; per quanto possibile, sono inclusi tratti di percorsi
 storici.
 3I piani dei percorsi pedonali sono approvati secondo la procedura prevista per i piani regolatori comunali.
@@ -81,7 +81,7 @@ b) allestimento
 1Il piano cantonale della rete dei sentieri escursionistici è allestito dal Dipartimento, in
 Art. 8
 collaborazione con gli Enti turistici locali e le organizzazioni specializzate designate dal Consiglio di Stato.
-2Sono consultati i Comuni, i Patriziati, le Regioni, l’ Ente ticinese per il turismo ed i Servizi federali e
+2Sono consultati i Comuni, i Patriziati, le Regioni, l’Ente ticinese per il turismo ed i Servizi federali e
 cantonali interessati.
 c) pubblicazione e approvazione
 1Il piano è pubblicato a cura del Dipartimento presso le Cancellerie dei Comuni interessati, per
@@ -92,7 +92,7 @@ organizzazioni specializzate riconosciute dalla Confederazione possono presentar
 Stato, il quale approva il piano e decide in via definitiva.
 d) revisione
 Art. 10
-Il piano è rivisto periodicamente e all’ occorrenza modiﬁcato secondo la procedura prevista per la
+Il piano è rivisto periodicamente e all’occorrenza modiﬁcato secondo la procedura prevista per la
 sua approvazione.
 Costruzione
 a) progetto e piano di finanziamento
@@ -100,9 +100,9 @@ a) progetto e piano di finanziamento
 Art. 11
 costi e un piano di finanziamento.
 2I Comuni, gli Enti turistici locali, i Patriziati ed altri Enti pubblici o privati interessati partecipano al
-finanziamento dell’ opera nella misura massima del 30% dei costi totali.
-3Le singole partecipazioni sono determinate in funzione delle interessenze, dell’ importanza dell’ opera,
-della spesa, della capacità finanziaria e di ogni altra possibilità di finanziamento.
+finanziamento dell’opera nella misura massima del 30% dei costi totali.
+3Le singole partecipazioni sono determinate in funzione delle interessenze, dell’importanza dell’opera, della
+spesa, della capacità finanziaria e di ogni altra possibilità di finanziamento.
 b) ricorsi
 Art. 12
 Contro il piano di ﬁnanziamento tutti gli interessati alla spesa possono interporre ricorso al
@@ -112,23 +112,30 @@ Art. 13
 Il credito necessario è stanziato:
 a) dal Gran Consiglio per importi superiori a fr. 200 000.-;
 b) dal Consiglio di Stato negli altri casi.
-Sistemazione, manutenzione e segnalazione
+Sistemazione, manutenzione
+e segnalazione
 1I costi di sistemazione, manutenzione e segnalazione dei sentieri escursionistici sono assunti
 Art. 14
 dagli Enti turistici locali.
 2Il Cantone vi contribuisce annualmente con un importo globale che il Gran Consiglio decide in sede di
 preventivo.
-3Il Dipartimento assegna i contributi ai singoli Enti turistici locali in base all’ estensione della loro rete ed al
+3Il Dipartimento assegna i contributi ai singoli Enti turistici locali in base all’estensione della loro rete ed al
 tipo dei sentieri escursionistici.
 Criteri di segnalazione
 Art. 15
 Su tutta la rete cantonale dei sentieri escursionistici la segnalazione è conforme alle direttive
 federali e cantonali.
 Compiti delegabili
-Art. 16
-Gli Enti turistici locali possono delegare in tutto o in parte ad altri Enti locali o ad organizzazioni o
-Enti privati i compiti di sistemazione e di manutenzione dei sentieri escursionistici.
+Art. 162)
+Gli Enti turistici locali possono delegare in tutto o in parte i compiti di sistemazione e di
 
+manutenzione dei sentieri escursionistici ad altri Enti locali, a Gruppi di gestione dei sentieri formati da Enti
+turistici locali oppure ad altri enti pubblici o privati.
+Gruppi di gestione dei sentieri
+Art. 16a3) I Gruppi di gestione dei sentieri sono enti di diritto pubblico, creati da più Enti turistici locali, il cui
+compito consiste nella sistemazione, manutenzione e segnalazione dei sentieri escursionistici.
+Il Consiglio di Stato disciplina mediante regolamento modalità di costituzione, di funzionamento e di
+finanziamento dei Gruppi di gestione dei sentieri.
 CAPITOLO IV
 Conservazione delle reti di percorsi pedonali
 e di sentieri escursionistici
@@ -148,11 +155,11 @@ a) autorizzazione
 1Interventi che possono ostacolare o rendere disagevoli i percorsi pedonali o i sentieri
 Art. 19
 escursionistici sono autorizzati solo quando esistono interessi prevalenti.
-2L’ autorizzazione è concessa secondo le disposizioni della Legge edilizia per la licenza di costruzione.
+2L’autorizzazione è concessa secondo le disposizioni della Legge edilizia per la licenza di costruzione.
 b) sostituzioni
-1Il Municipio o il Dipartimento, nell’ ambito delle rispettive competenze, impone la sostituzione del
+1Il Municipio o il Dipartimento, nell’ambito delle rispettive competenze, impone la sostituzione del
 Art. 20
-percorso pedonale o del sentiero, a spese dell’ autore dell’ intervento, quando sono adempiute le condizioni
+percorso pedonale o del sentiero, a spese dell’autore dell’intervento, quando sono adempiute le condizioni
 previste dalla legislazione federale (art. 7 LPS).
 2Prima di procedere alla sostituzione deve essere ottenuta la modiﬁca del piano, se la funzione o il tracciato
 del percorso pedonale o del sentiero escursionistico viene alterato in modo apprezzabile.
@@ -161,47 +168,57 @@ Norme finali
 Modificazione di leggi
 Art. 21
 I. La legge sulle strade del 23 marzo 1983 è così modificata:
-Art. 42)
-Art. 9 cpv. 1 lett. h) 3)
+4)
+Art. 4
+Art. 9 cpv. 1 lett. h) 5)
 II. La Legge sul turismo del 19 novembre 1970 è così modificata:
-Art. 6 cpv. 1 lett. a)4)
-Art. 37 cpv. 4 (nuovo) e 55)
+Art. 6 cpv. 1 lett. a)6)
+Art. 37 cpv. 4 (nuovo) e 57)
 Art. 42 cpv. 3 lett. a)
 a) abrogata
-Art. 53 cpv. 1 lett. f) 6)
+Art. 53 cpv. 1 lett. f) 8)
 Entrata in vigore
 Art. 22
-Decorsi i termini per l’ esercizio del diritto di referendum, la presente legge è pubblicata nel
-Bollettino uﬃciale delle leggi e degli atti esecutivi. Il Consiglio di Stato ne ﬁssa la data dell’ entrata in
-vigore.7)
+Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
+Bollettino uﬃciale delle leggi e degli atti esecutivi. Il Consiglio di Stato ne ﬁssa la data dell’entrata in
+vigore.9)
 
 Pubblicata nel BU 1994, 95.
 
 Note:
+
 1)
 
 RS 704
 
 2)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Art. modificato dal DL 22.3.2007; in vigore dal 15.5.2007 - BU 2007, 277.
 
 3)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Art. introdotto dal DL 22.3.2007; in vigore dal 15.5.2007 - BU 2007, 277.
 
 4)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Le modifiche sono inserite nella L menzionata.
 
 5)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Le modifiche sono inserite nella L menzionata.
 
 6)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Le modifiche sono inserite nella L menzionata.
 
 7)
+
+Le modifiche sono inserite nella L menzionata.
+
+8)
+
+Le modifiche sono inserite nella L menzionata.
+
+9)
 
 Entrata in vigore: 1° aprile 1994 - BU 1994, 95.
