@@ -3,166 +3,96 @@ jurisdiction: "NE"
 number: "621.3"
 title: "Règlement des censeurs de la Banque cantonale neuchâteloise"
 lang: "fr"
-version: "1999-05-05"
-source: "https://www.lexfind.ch/tolv/57642/fr"
+version: "2007-05-16"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/621.3.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10913"
-format: "pdf"
+format: "portal-html"
 ---
 
-621.3
-5
-mai
-1999
+5 mai 1999
 
-Règlement
-des censeurs de la Banque cantonale neuchâteloise
+Règlement des censeurs de la Banque cantonale neuchâteloise
+
+[^1]
+
+*Etat au<br>16 mai 2007*
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 24 à 26 de la loi sur la Banque cantonale neuchâteloise, du 28
-septembre 19981);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+
+vu les articles 24 à 26 de la loi sur la Banque cantonale neuchâteloise, du 28 septembre 1998[^2];
+
+sur la proposition du conseiller d'Etat, chef du Département des finances et des affaires sociales,
+
 arrête:
 
-Tâche
+###### Article premier[^3] Tâche
 
-Article premier 1Les censeurs de la Banque cantonale neuchâteloise ont
-pour tâche de veiller à l'observation des dispositions cantonales régissant
-l'activité de la banque, notamment en ce qui concerne sa mission au service
-du développement économique et social du canton, la garantie de ses
-engagements financiers et le fonctionnement de ses organes.
-2
+<sup>1</sup> Les censeurs de la Banque cantonale neuchâteloise ont pour tâche de veiller à l'observation des dispositions cantonales régissant l'activité de la banque, notamment en ce qui concerne sa mission au service du développement économique et social du canton, sa bonne gestion et le fonctionnement de ses organes.
 
-Ils s'informent à cet effet de la politique de la banque en matière de crédits,
-d'engagements et de provisions, ainsi que de la manière dont elle gère les
-risques du marché.
-3
+<sup>2</sup> Ils s'informent à cet effet de la politique de la banque en matière de crédits, d'engagements et de provisions, ainsi que de la manière dont elle gère les risques du marché.
 
-Ils exécutent les mandats particuliers que leur confie le Conseil d'Etat.
+<sup>3</sup> Ils exécutent les mandats particuliers que leur confie le Conseil d'Etat.
 
-4
+<sup>4</sup> Les censeurs n'interviennent pas dans la gestion opérationnelle de la banque, et leurs travaux ne doivent pas faire double emploi avec ceux de l'inspectorat, de l'organe de révision et de la commission fédérale des banques.
 
-Les censeurs n'interviennent pas dans la gestion opérationnelle de la banque,
-et leurs travaux ne doivent pas faire double emploi avec ceux de l'inspectorat,
-de l'organe de révision et de la commission fédérale des banques.
-Droit
-d'investigation
+###### Art. 2[^4] Droit d'investigation
 
-Art. 2 1Les censeurs ont accès aux procès-verbaux du Conseil
-d'administration, aux rapports de l'inspectorat et de l'organe de révision, ainsi
-qu'aux constatations de la Commission fédérale des banques.
-2
+<sup>1</sup> Les censeurs ont accès aux procès-verbaux du Conseil d'administration, aux rapports de l'inspectorat et de l'organe de révision externe, ainsi qu’à tous les documents de la banque qu’ils estiment nécessaires à l’accomplissement de leur tâche.
 
-Ils ont le droit de procéder à d'autres vérifications s'ils le jugent nécessaire.
+<sup>2</sup> Ils ont le droit de procéder à d'autres vérifications, notamment d’entendre les auteurs de ces documents, s’ils le jugent nécessaire.
 
-Dépôt de la
-documentation à
-disposition
+###### Art. 3 Dépôt de la documentation à disposition
 
-Art. 3 Toute la documentation remise aux censeurs doit rester déposée dans
-les locaux qui leur sont réservés au siège de la banque, à Neuchâtel.
+Toute la documentation remise aux censeurs doit rester déposée dans les locaux qui leur sont réservés au siège de la banque, à Neuchâtel.
 
-Séances
+###### Art. 4 Séances
 
-Art. 4
+<sup>1</sup> Les censeurs se réunissent au minimum une fois par trimestre.
 
-1
+<sup>2</sup> Ils siègent en commun et tiennent un procès-verbal de leurs séances.
 
-Les censeurs se réunissent au minimum une fois par trimestre.
+<sup>3</sup> Ils annoncent leurs séances à la direction de la banque pour que celle-ci puisse mettre à leur disposition le personnel, le matériel et la documentation nécessaires.
 
-2
+###### Art. 5[^5] Suppléant
 
-Ils siègent en commun et tiennent un procès-verbal de leurs séances.
+###### Art. 6 Rapports au Conseil d'Etat – a) rapport annuel
 
-3
+<sup>1</sup> Les censeurs présentent chaque année au Conseil d'Etat un rapport concernant leur activité durant l'exercice écoulé. Ils se prononcent sur la conformité de l'activité de la banque avec les buts et les principes de gestion définis dans la loi.
 
-Ils annoncent leurs séances à la direction de la banque pour que celle-ci
-puisse mettre à leur disposition le personnel, le matériel et la documentation
-nécessaires.
+<sup>2</sup> Une copie de leur rapport est adressée au Conseil d'administration.
 
-FO 1999 No 36
-1)
-RSN 621
+###### Art. 7 b) rapports particuliers
 
-1
+Les censeurs font immédiatement rapport au Conseil d'Etat si leurs constatations les conduisent à considérer que l'activité de la banque n'est manifestement plus conforme aux buts ou aux principes de gestion définis dans la loi.
 
-621.3
-Suppléant
+###### Art. 8 Relations avec le Conseil d'administration
 
-Art. 5 1Le censeur suppléant est convoqué aux séances chaque fois qu'un
-titulaire est empêché ou que les censeurs le jugent utile.
-2
+<sup>1</sup> Les censeurs peuvent s'adresser au Conseil d'administration pour des affaires que le secret bancaire les empêche de signaler directement au Conseil d'Etat.
 
-Il doit être convoqué aux séances dans lesquelles sont adoptés les rapports
-au Conseil d'Etat.
-Rapports au
-Conseil d'Etat
-a) rapport annuel
+<sup>2</sup> Ils peuvent au besoin exiger un entretien au sujet de ces affaires.
 
-Art. 6 1Les censeurs présentent chaque année au Conseil d'Etat un rapport
-concernant leur activité durant l'exercice écoulé. Ils se prononcent sur la
-conformité de l'activité de la banque avec les buts et les principes de gestion
-définis dans la loi.
-2
+<sup>3</sup> Si leur intervention auprès du Conseil d'administration demeure sans effet, les censeurs avisent sans délai le Conseil d'Etat.
 
-Une copie de leur rapport est adressée au Conseil d'administration.
+###### Art. 9 Obligations de discrétion
 
-b) rapports
-particuliers
+<sup>1</sup> Les censeurs sont tenus au secret bancaire, conformément à l'article 47 de la loi fédérale sur les banques et les caisses d'épargne, du 8 novembre 1934[^6].
 
-Art. 7 Les censeurs font immédiatement rapport au Conseil d'Etat si leurs
-constatations les conduisent à considérer que l'activité de la banque n'est
-manifestement plus conforme aux buts ou aux principes de gestion définis
-dans la loi.
+<sup>2</sup> Ils veillent à la confidentialité de leurs rapports.
 
-Relations avec le
-Conseil
-d'administration
+###### Art. 10 Abrogation du droit antérieur
 
-Art. 8 1Les censeurs peuvent s'adresser au Conseil d'administration pour des
-affaires que le secret bancaire les empêche de signaler directement au Conseil
-d'Etat.
-2
+Le règlement concernant les attributions des censeurs de la Banque cantonale neuchâteloise, du 29 juin 1948[^7], est abrogé.
 
-Ils peuvent au besoin exiger un entretien au sujet de ces affaires.
+###### Art. 11 Entrée en vigueur
 
-3
+<sup>1</sup> Le présent règlement entre immédiatement en vigueur.
 
-Si leur intervention auprès du Conseil d'administration demeure sans effet, les
-censeurs avisent sans délai le Conseil d'Etat.
-Obligations de
-discrétion
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 9 1Les censeurs sont tenus au secret bancaire, conformément à l'article
-47 de la loi fédérale sur les banques et les caisses d'épargne, du 8 novembre
-19342).
-2
-
-Ils veillent à la confidentialité de leurs rapports.
-
-Abrogation du droit Art. 10
-antérieur
-
-Le règlement concernant les attributions des censeurs de la Banque
-cantonale neuchâteloise, du 29 juin 19483), est abrogé.
-
-Entrée en vigueur
-
-Art. 11
-
-1
-
-Le présent règlement entre immédiatement en vigueur.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-2)
-3)
-
-2
-
-RS 952.0
-RLN II 148
+[^1]: FO 1999 No 36
+[^2]: RSN 621
+[^3]: Teneur selon A du 16 mai 2007 (FO 2007 N° 36)
+[^4]: Teneur selon A du 16 mai 2007 (FO 2007 N° 36)
+[^5]: Abrogé par A du 16 mai 2007 (FO 2007 N° 36)
+[^6]: RS 952.0
+[^7]: RLN II 148
