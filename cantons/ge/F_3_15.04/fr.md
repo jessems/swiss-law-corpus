@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 3 15.04"
 title: "Règlement sur la propreté, la salubrité et la sécurité publiques"
 lang: "fr"
-version: "2004-12-14"
-source: "https://www.lexfind.ch/tolv/175771/fr"
+version: "2007-05-17"
+source: "https://www.lexfind.ch/tolv/175774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31451"
 format: "pdf"
 ---
 
 Règlement sur la propreté, la salubrité et la
 sécurité publiques
+(RPSS)
 
 F 3 15.04
 
@@ -43,8 +44,8 @@ Réclames
 2 Sous réserve de l'article 11A du règlement concernant la tranquillité publique et l'exercice des libertés publiques, du 8 août 1956, il est interdit, sous quelque forme que ce soit, de
 distribuer sur la voie publique, sur les emplacements de marché et dans les jardins publics, notamment des réclames, prospectus, échantillons et cadeaux.(27)
 Art. 5 Matériaux de démolition
-1 En cas de démolition, transformation ou réparations d'immeubles, il est interdit de déverser à ciel ouvert des matières pulvérulentes: notamment mortiers et plâtras. Une coulisse et un
-arrosage suffisants sont obligatoires.
+1 En cas de démolition, transformation ou réparations d'immeubles, il est interdit de déverser à ciel ouvert des matières pulvérulentes : notamment mortiers et plâtras. Une coulisse et
+un arrosage suffisants sont obligatoires.
 2 Tous matériaux provenant de la démolition de WC, de fosses d'aisance et d'égouts doivent être immédiatement enlevés et enfouis par les soins du propriétaire ou de la personne
 chargée de la démolition.
 Art. 6 Ecoulement d'eaux usées et autres liquides
@@ -72,7 +73,7 @@ Art. 11(24)
 Sauf à la campagne, l'enlèvement et le transport de fumier ne peuvent avoir lieu qu'au moyen de véhicules soigneusement bâchés, les jours ouvrables et en dehors des heures de
 pointe de la circulation, soit de 11 h 30 à 12 h 30, de 13 h 30 à 14 h 30 et de 17 h à 19 h.
 Art. 12(28) Os et chiffons
-Tout dépôt intérieur ou extérieur d'os, chiffons ou matières insalubres doit être autorisé par le département du territoire.
+Tout dépôt intérieur ou extérieur d'os, chiffons ou matières insalubres doit être autorisé par le département du territoire. (32)
 Art. 13 Cardage
 Dans les agglomérations, il est interdit de carder du crin et de rebattre des matelas à l'air libre.
 Art. 14 Torchons, tapis
@@ -88,13 +89,13 @@ publique.
 Art. 15B(10) Pigeons
 Il est interdit de déposer, sur le territoire de la ville de Genève et de la ville de Carouge, en quelque endroit que ce soit, de la nourriture destinée aux pigeons bizets, à l'exception de
 graines traitées.
-Art. 16 Fontaines publiques
 
+Art. 16 Fontaines publiques
 Il est interdit de laver quoi que ce soit dans les bassins des fontaines publiques qui ne sont pas spécialement affectés à cet usage par l'autorité.
 Art. 17 Fumiers
 1 Il est interdit d'entasser le fumier dans les écuries.
 2 Aucun fumier ne peut être adossé aux habitations et aux bâtiments publics ou déposé au-dessus d'une colonne d'eau potable.
-3 L'autorité municipale ou le département du territoire peuvent en tout temps ordonner l'enlèvement des fumiers. (28)
+3 L'autorité municipale ou le département du territoire (32) peuvent en tout temps ordonner l'enlèvement des fumiers. (28)
 Art. 18 Purin
 1 Tout dépôt de fumier doit être aménagé de manière à éviter la stagnation du purin. Le purin est recueilli et évacué par une conduite fermée dans une fosse étanche entièrement
 couverte et sans aucun orifice de trop-plein.
@@ -119,10 +120,13 @@ ou, à leur défaut, à toutes autres personnes désignées à cet effet par le 
 jusqu'à 9 h du matin et ne doit pas commencer avant le jour. La neige enlevée des toits doit être immédiatement évacuée aux frais et par les soins du propriétaire et déversée aux
 endroits désignés par l'autorité compétente.
 
-Chapitre III
-[Art. 23, 24, 25, 26, 27, 28, 29, 30] (11)
+Chapitre III(11)
+[Art. 23, 24, 25, 26, 27, 28, 29] (11)
 
 Chapitre IV Sécurité publique
+Art. 30(34) Masques et travestis
+1 Les masques et travestis sont interdits sur la voie publique, sauf autorisation du département des institutions.
+2 L'autorisation doit être sollicitée au moins 48 heures ouvrables à l'avance, avec tous les renseignements à l'appui.
 Art. 31(7) Armes et projectiles divers
 1 Il est interdit d'employer des armes à feu, à air comprimé et à émission de gaz ainsi que les jouets lançant des projectiles, dans les lieux accessibles au public.
 2 Il est de même interdit de lancer des pierres ou autres corps durs, des pétards et, en général, tous objets pouvant blesser ou effrayer les passants et les animaux.
@@ -149,7 +153,8 @@ Il est interdit d'éteindre ou de détériorer les appareils d'éclairage public
 sur la voie publique.
 Art. 36 Vases à fleurs, etc.
 1 Il est interdit de placer sur les fenêtres et les barrières des balcons ou des galeries aucun objet présentant des risques de chute.
-2 Il est interdit de suspendre aux façades des immeubles ou à l'extérieur des barres d'appui ou barrières quelque objet que ce soit.
+2 Il est interdit de suspendre aux façades des immeubles ou à l'extérieur des barres d'appui ou barrières quelque objet que ce soit qui n'est pas solidement fixé au moyen d'un dispositif
+destiné à éviter les risques de chute.(33)
 Art. 37 Travail du bois sur la voie publique
 Dans l'agglomération urbaine, il est interdit de scier, de décharger, de couper et de refendre du bois sur la voie publique.
 Art. 38 Jeux dangereux
@@ -160,13 +165,13 @@ Art. 39 Trottinettes et patins à roulettes
 L'usage des trottinettes, des patins à roulettes et de tous jeux analogues est interdit sur la voie publique (chaussée ou trottoirs), dans toute l'agglomération urbaine. Dans les
 promenades, jardins et parc publics, ces jeux sont tolérés lorsqu'ils ne gênent pas les promeneurs.
 Art. 40(13)
+
 Art. 41(31) Animaux
 Sous réserve des dispositions spéciales sur la divagation d'animaux dangereux, tout détenteur d'animal est tenu de prendre les précautions nécessaires pour qu'il ne puisse pas lui
 échapper ou nuire au public.
 
 Chapitre V Dispositions pénales et abrogatoires
 Art. 42 Pénalités
-
 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police, sans préjudice de plus fortes peines en cas de crimes ou de délits.
 Art. 43 Clause abrogatoire
 Sont abrogées toutes dispositions contraires au présent règlement, notamment :
@@ -223,6 +228,9 @@ Entrée en vigueur
 25.10.2000
 22.11.2000
 06.12.200447
+28.02.200651
+13.12.200655
+09.05.200756
 
 06.05.1956
 24.02.1957
@@ -255,6 +263,9 @@ Entrée en vigueur
 02.11.2000
 30.11.2000
 14.12.2004
+28.02.2006
+21.12.2006
+17.05.2007
 
 Modifications :
 1. n.t. : 41/3-4
@@ -288,3 +299,6 @@ Modifications :
 29. n.t. : 41/3
 30. n.t. : 41/2
 31. n.t. : 41 (note); a. : 41/2-7
+32. n.t. : rectification selon 7C/1, B 2 05 (12, 17)
+33. n.t. : 36/2
+34. n. : 30
