@@ -4,8 +4,8 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Übereinkommen vom 18. März 1965 zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten"
 lang: "de"
-version: "2006-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20060329/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20060329-de-pdf-a.pdf"
+version: "2007-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20070518/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20070518-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Genehmigt von der Bundesversammlung am 12. März 19682
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Mai 1968
 In Kraft getreten für die Schweiz am 14. Juni 1968
 
-(Stand am 11. Juli 2006)
+(Stand am 18. Mai 2007)
 
 Präambel
 Die Vertragsstaaten,
@@ -922,7 +922,7 @@ Leitender Rechtsberater
 Beilegung von Investitionsstreitigkeiten
 zwischen Staaten und Angehörigen anderer Staaten
 
-Geltungsbereich am 29. März 20064
+Geltungsbereich am 18. Mai 20074
 Vertragsstaaten
 
 Ratifikation
@@ -954,9 +954,10 @@ Burundi
 Chile
 China*
 Hongkong
+Macau
 Costa Rica
-Côte d'Ivoire
-Dänemark*
+Côte d’Ivoire
+Dänemark
 Färöer
 Deutschland
 Ecuador
@@ -968,7 +969,6 @@ Frankreich
 Gabun
 Gambia
 Georgien
-Ghana
 
 25. Juni
 1968
@@ -1014,6 +1014,7 @@ Ghana
 1993
 4. Juni
 1997
+13. Dezember 1999
 27. April
 1993
 16. Februar
@@ -1041,8 +1042,6 @@ Ghana
 27. Dezember 1974
 7. August
 1992
-13. Juli
-1966
 
 25. Juli
 1968
@@ -1088,6 +1087,7 @@ Ghana
 1993
 1. Juli
 1997
+20. Dezember 1999
 27. Mai
 1993
 14. Oktober
@@ -1113,13 +1113,11 @@ Ghana
 26. Januar
 1975
 6. September 1992
-14. Oktober
-1966
 
 4
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 23
 
@@ -1133,6 +1131,7 @@ Ratifikation
 
 Inkrafttreten
 
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -1161,6 +1160,7 @@ Kroatien
 Kuwait
 Lesotho
 Lettland
+Libanon
 Liberia
 Litauen
 Luxemburg
@@ -1176,9 +1176,9 @@ Mazedonien
 Mikronesien
 Mongolei
 Mosambik
-Nepal
-Neuseeland*
 
+13. Juli
+1966
 24. Mai
 1991
 21. April
@@ -1228,6 +1228,8 @@ Neuseeland*
 1969
 8. August
 1997
+26. März
+2003
 16. Juni
 1970
 6. Juli
@@ -1256,11 +1258,9 @@ Neuseeland*
 1991
 7. Juni
 1995
-7. Januar
-1969
-2. April
-1980
 
+14. Oktober
+1966
 23. Juni
 1991
 21. Mai
@@ -1311,6 +1311,8 @@ Neuseeland*
 7. August
 1969
 7. September 1997
+25. April
+2003
 16. Juli
 1970
 5. August
@@ -1339,10 +1341,6 @@ Neuseeland*
 1991
 7. Juli
 1995
-6. Februar
-1969
-2. Mai
-1980
 
 24
 
@@ -1357,8 +1355,11 @@ Ratifikation
 
 Inkrafttreten
 
+Nepal
+Neuseeland*
 Nicaragua
-Niederlande*
+Niederlande
+Aruba
 Niederländische Antillen
 Niger
 Nigeria
@@ -1383,6 +1384,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1392,20 +1394,21 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Vincent und die Grenadinen
 Sudan
 Swasiland
 Syrien
 Tansania
 Timor-Leste
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
 
+7. Januar
+1969
+2. April
+1980
 20. März
 1995
 14. September 1966
+24. Dezember 1985
 14. September 1966
 14. November 1966
 23. August
@@ -1447,6 +1450,8 @@ Tschechische Republik
 1968
 21. April
 1967
+9. Mai
+2007
 20. März
 1978
 2. August
@@ -1465,6 +1470,7 @@ Tschechische Republik
 1994
 12. Oktober
 1967
+16. Dezember 2002
 9. April
 1973
 14. Juni
@@ -1475,21 +1481,17 @@ Tschechische Republik
 1992
 23. Juli
 2002
-11. August
-1967
-21. März
-1990
-3. Januar
-1967
-29. August
-1966
-23. März
-1993
 
+6. Februar
+1969
+2. Mai
+1980
 19. April
 1995
 14. Oktober
 1966
+1. Januar
+1986
 14. Oktober
 1966
 14. Dezember 1966
@@ -1531,6 +1533,8 @@ Tschechische Republik
 1968
 21. Mai
 1967
+9. Mai
+2007
 19. April
 1978
 14. Oktober
@@ -1546,6 +1550,8 @@ Tschechische Republik
 1968
 17. September 1994
 11. November 1967
+15. Januar
+2003
 9. Mai
 1973
 14. Juli
@@ -1556,15 +1562,6 @@ Tschechische Republik
 1992
 22. August
 2002
-10. September 1967
-20. April
-1990
-2. Februar
-1967
-14. Oktober
-1966
-22. April
-1993
 25
 
 0.975.2
@@ -1577,6 +1574,11 @@ Ratifikation
 
 Inkrafttreten
 
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
@@ -1595,6 +1597,16 @@ Jersey
 Zentralafrikanische Republik
 Zypern
 
+11. August
+1967
+21. März
+1990
+3. Januar
+1967
+29. August
+1966
+23. März
+1993
 22. Juni
 1966
 3. März
@@ -1617,6 +1629,15 @@ Zypern
 1966
 19. Dezember 1966
 
+10. September 1967
+20. April
+1990
+2. Februar
+1967
+14. Oktober
+1966
+22. April
+1993
 14. Oktober
 1966
 2. April
@@ -1660,17 +1681,13 @@ Vorbehalte und Erklärungen
 China
 Im Einklang mit Artikel 25 Absatz 4 des Übereinkommens, erklärt die Regierung
 der Volksrepublik China, dass sie nicht beabsichtigt die Streitigkeiten der Enteignung und Nationalisierung der Zuständigkeit des Zentrums zu unterwerfen.
-Dänemark
-Durch eine Notifikation Dänemarks, erhalten am 15. Mai 1968, wurden die FäröerInseln ausgeschlossen. Durch eine am 30. Oktober 1968 eingegangene Notifikation
-hat Dänemark die Anwendung des Übereinkommens mit Wirkung ab 1. Januar 1969
-auf die Färöer-Inseln ausgedehnt.
 Neuseeland
 Das Übereinkommen gilt nicht für die Cook-Inseln, Niue und Tokelau.
-Niederlande
-Mit einer am 24. Mai 1976 erhaltenen Notifikation haben die Niederlande die
-Anwendung des Übereinkommens auf das Königreich in Europa und die Niederländischen Antillen beschränkt, nachdem Surinam am 25. November 1975 unabhängig
-geworden ist.
-
+Vereinigtes Königreich
+Gemäss Artikel 70 hat das Vereinigte Königreich im Zeitpunkt der Ratifikation und
+bis zur schriftlichen Notifikation des Gegenteils folgende Gebiete, für deren internationale Beziehungen es verantwortlich ist, ausgeschlossen: die Anglo-Normannischen Inseln, die Insel Man, Südrhodesien, Brunei, Aden, das Protektorat Südarabien, Kamaran, die Kuria Muria Inseln, Perim. Seit dem 28. November 1967 ist das
+Vereinigte Königreich für die internationalen Beziehungen von Kamaran und des
+Protektorats Südarabien und seit dem 30. November 1967 für diejenigen von Aden,
 26
 
 Beilegung von Investitionsstreitigkeiten
@@ -1678,11 +1695,6 @@ zwischen Staaten und Angehörigen anderer Staaten
 
 0.975.2
 
-Vereinigtes Königreich
-Gemäss Artikel 70 hat das Vereinigte Königreich im Zeitpunkt der Ratifikation und
-bis zur schriftlichen Notifikation des Gegenteils folgende Gebiete, für deren internationale Beziehungen es verantwortlich ist, ausgeschlossen: die Anglo-Normannischen Inseln, die Insel Man, Südrhodesien, Brunei, Aden, das Protektorat Südarabien, Kamaran, die Kuria Muria Inseln, Perim. Seit dem 28. November 1967 ist das
-Vereinigte Königreich für die internationalen Beziehungen von Kamaran und des
-Protektorats Südarabien und seit dem 30. November 1967 für diejenigen von Aden,
 der Kura Muria Inseln und Perim nicht mehr verantwortlich. Durch Notifikation,
 eingegangen am 10. November 1968, hat das Vereinigte Königreich die Landvogtei
 Guernesey, die zu den anglo-normannischen Inseln gehört, von der Liste der ausgeschlossenen Hoheitsgebiete zurückgezogen.
