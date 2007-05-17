@@ -4,8 +4,8 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Convention du 18 mars 1965 pour le Règlement des Différends relatifs aux Investissements entre États et Ressortissants d'autres États"
 lang: "fr"
-version: "2006-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20060329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20060329-fr-pdf-a.pdf"
+version: "2007-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20070518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20070518-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 19681
 Instrument de ratification déposé par la Suisse le 15 mai 1968
 Entrée en vigueur pour la Suisse le 14 juin 1968
 
-(Etat le 11 juillet 2006)
+(Etat le 18 mai 2007)
 
 Préambule
 Les Etats contractants
@@ -903,15 +903,17 @@ Conseiller juridique
 
 Protection des investissements
 
-Champ d’application le 29 mars 20063
+Champ d’application le 18 mai 20073
 Etats parties
 
 Ratification
 
+Entrée en vigueur
+
 Afghanistan
 Albanie
 Algérie
-Allemagne
+Allemagne*
 Arabie Saoudite
 Argentine
 Arménie
@@ -937,6 +939,7 @@ Cameroun
 Chili
 Chine*
 Hong Kong
+Macao
 Chypre
 Colombie
 Comores
@@ -946,186 +949,151 @@ Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
-Danemark*
-Iles Féroé
-Egypte
 
 25 juin
+1968
 15 octobre
+1991
 21 février
+1996
 18 avril
+1969
 8 mai
+1980
 19 octobre
-16 septembre
+1994
+16 septembre 1992
 2 mai
+1991
 25 mai
-18 septembre
+1971
+18 septembre 1992
 19 octobre
+1995
 14 février
+1996
 27 mars
-1er novembre
+1980
+1er novembre 1983
 10 juillet
+1992
 27 août
-6 septembre
+1970
+6 septembre 1966
 23 juin
+1995
 14 mai
+1997
 15 janvier
+1970
 16 février
+2002
 13 avril
+2001
 29 août
-5 novembre
-20 décembre
+1966
+5 novembre 1969
+20 décembre 2004
 3 janvier
-24 septembre
+1967
+24 septembre 1991
 7 janvier
+1993
 4 juin
-25 novembre
+1997
+13 décembre 1999
+25 novembre 1966
 15 juillet
-7 novembre
+1997
+7 novembre 1978
 23 juin
+1966
 29 avril
+1970
 21 février
+1967
 27 avril
+1993
 16 février
-22 septembre
-24 avril
-30 octobre
-3 mai
+1966
+22 septembre 1998
+
+25 juillet
+1968
+14 novembre 1991
+22 mars
+1996
+18 mai
+1969
+7 juin
+1980
+18 novembre 1994
+16 octobre
+1992
+1er juin
+1991
+24 juin
+1971
+18 octobre
+1992
+18 novembre 1995
+15 mars
+1996
+26 avril
+1980
+1er décembre 1983
+9 août
+1992
+26 septembre 1970
+14 octobre
+1966
+23 juillet
+1995
+13 juin
+1997
+14 février
+1970
+16 octobre
+2002
+13 mai
+2001
+14 octobre
+1966
+5 décembre 1969
+19 janvier
+2005
+2 février
+1967
+24 octobre
+1991
+6 février
+1993
+1er juillet
+1997
+20 décembre 1999
+25 décembre 1966
+14 août
+1997
+7 décembre 1978
+14 octobre
+1966
+29 mai
+1970
+23 mars
+1967
+27 mai
+1993
+14 octobre
+1966
+22 octobre
+1998
 
 3
 
 22
 
-Entrée en vigueur
-
-1968
-1991
-1996
-1969
-1980
-1994
-1992
-1991
-1971
-1992
-1995
-1996
-1980
-1983
-1992
-1970
-1966
-1995
-1997
-1970
-2002
-2001
-1966
-1969
-2004
-1967
-1991
-1993
-1997
-1966
-1997
-1978
-1966
-1970
-1967
-1993
-1966
-1998
-1968
-1968
-1972
-
-25 juillet
-14 novembre
-22 mars
-18 mai
-7 juin
-18 novembre
-16 octobre
-1er juin
-24 juin
-18 octobre
-18 novembre
-15 mars
-26 avril
-1er décembre
-9 août
-26 septembre
-14 octobre
-23 juillet
-13 juin
-14 février
-16 octobre
-13 mai
-14 octobre
-5 décembre
-19 janvier
-2 février
-24 octobre
-6 février
-1er juillet
-25 décembre
-14 août
-7 décembre
-14 octobre
-29 mai
-23 mars
-27 mai
-14 octobre
-22 octobre
-24 mai
-30 octobre
-2 juin
-
-1968
-1991
-1996
-1969
-1980
-1994
-1992
-1991
-1971
-1992
-1995
-1996
-1980
-1983
-1992
-1970
-1966
-1995
-1997
-1970
-2002
-2001
-1966
-1969
-2005
-1967
-1991
-1993
-1997
-1966
-1997
-1978
-1966
-1970
-1967
-1993
-1966
-1998
-1968
-1968
-1972
-
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.975.2
 
@@ -1136,6 +1104,9 @@ Etats parties
 
 Ratification
 
+Danemark
+Iles Féroé
+Egypte
 El Salvador
 Emirats arabes unis
 Equateur
@@ -1169,6 +1140,7 @@ Kenya
 Koweït
 Lesotho
 Lettonie
+Liban
 Libéria
 Lituanie
 Luxembourg
@@ -1177,11 +1149,10 @@ Madagascar
 Malaisie
 Malawi
 Mali
-Malte
-Maroc
-Maurice
-Mauritanie
 
+24 avril
+30 octobre
+3 mai
 6 mars
 23 décembre
 15 janvier
@@ -1215,6 +1186,7 @@ Mauritanie
 2 février
 8 juillet
 8 août
+26 mars
 16 juin
 6 juillet
 30 juillet
@@ -1223,13 +1195,12 @@ Mauritanie
 8 août
 23 août
 3 janvier
-3 novembre
-11 mai
-2 juin
-11 janvier
 
 Entrée en vigueur
 
+1968
+1968
+1972
 1984
 1981
 1986
@@ -1263,6 +1234,7 @@ Entrée en vigueur
 1979
 1969
 1997
+2003
 1970
 1992
 1970
@@ -1271,11 +1243,10 @@ Entrée en vigueur
 1966
 1966
 1978
-2003
-1967
-1969
-1966
 
+24 mai
+30 octobre
+2 juin
 5 avril
 22 janvier
 14 février
@@ -1309,6 +1280,7 @@ Entrée en vigueur
 4 mars
 7 août
 7 septembre
+25 avril
 16 juillet
 5 août
 29 août
@@ -1317,11 +1289,10 @@ Entrée en vigueur
 14 octobre
 14 octobre
 2 février
-3 décembre
-10 juin
-2 juillet
-14 octobre
 
+1968
+1968
+1972
 1984
 1982
 1986
@@ -1355,6 +1326,7 @@ Entrée en vigueur
 1979
 1969
 1997
+2003
 1970
 1992
 1970
@@ -1363,10 +1335,6 @@ Entrée en vigueur
 1966
 1966
 1978
-2003
-1967
-1969
-1966
 23
 
 0.975.2
@@ -1377,6 +1345,10 @@ Etats parties
 
 Ratification
 
+Malte
+Maroc
+Maurice
+Mauritanie
 Micronésie
 Mongolie
 Mozambique
@@ -1395,34 +1367,34 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas*
 Antilles néerlandaises
+Aruba
 Pérou
 Philippines
 Portugal
+République centrafricaine
+République tchèque
 Roumanie
 Royaume-Uni*
 Guernesey
 Ile de Man
 Jersey
 Rwanda
-République centrafricaine
-République tchèque
-Saint-Kitts-et-Nevis
 Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Samoa
 Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Singapour
 Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Swaziland
 
+3 novembre
+11 mai
+2 juin
+11 janvier
 24 juin
 14 juin
 7 juin
@@ -1441,12 +1413,19 @@ Swaziland
 7 janvier
 14 septembre
 14 septembre
+24 décembre
 9 août
 17 novembre
 2 juillet
+23 février
+23 mars
 12 septembre
 19 décembre
 
+2003
+1967
+1969
+1966
 1993
 1991
 1995
@@ -1465,147 +1444,124 @@ Swaziland
 1983
 1966
 1966
+1985
 1993
 1978
 1984
+1966
+1993
 1975
 1966
 
 15 octobre
-23 février
-23 mars
-4 août
 4 juin
+4 août
+16 décembre
 8 septembre
 25 avril
 21 avril
+9 mai
 20 mars
 2 août
 14 octobre
 27 mai
-7 mars
-29 février
-9 avril
-12 octobre
-29 décembre
-15 mai
-14 juin
 
 1979
-1966
-1993
-1995
 1984
+1995
+2002
 1981
 1978
 1967
+2007
 1978
 1966
 1968
 1994
-1994
-1968
-1973
-1967
-1966
-1968
-1971
 
 24
 
 Entrée en vigueur
 
-24 juillet
-14 juillet
-7 juillet
-6 février
-19 avril
-14 décembre
-14 octobre
-15 septembre
-2 mai
-23 août
-14 octobre
-25 août
-15 octobre
-8 mai
-19 novembre
-6 février
-14 octobre
-14 octobre
-8 septembre
-17 décembre
-1er août
-12 octobre
-18 janvier
-10 décembre
-1er novembre
-1er juillet
-14 novembre
-14 octobre
-22 avril
-3 septembre
-4 juillet
-8 octobre
-25 mai
-21 mai
-19 avril
-14 octobre
-13 novembre
-26 juin
-6 avril
-30 mars
-9 mai
-11 novembre
-28 janvier
-14 juin
-14 juillet
-
-1993
-1991
-1995
+3 décembre 2003
+10 juin
+1967
+2 juillet
 1969
+14 octobre
+1966
+24 juillet
+1993
+14 juillet
+1991
+7 juillet
 1995
+6 février
+1969
+19 avril
+1995
+14 décembre 1966
+14 octobre
 1966
-1966
-1967
+15 septembre 1967
+2 mai
 1980
+23 août
 1995
+14 octobre
 1966
+25 août
 1995
+15 octobre
 1966
+8 mai
 1996
-1978
+19 novembre 1978
+6 février
 1983
+14 octobre
 1966
+14 octobre
 1966
-1993
-1978
+1986
+1er janvier
+8 septembre 1993
+17 décembre 1978
+1er août
 1984
+14 octobre
+1966
+22 avril
+1993
+12 octobre
 1975
+18 janvier
 1967
-1968
-1983
+10 décembre 1968
+1er novembre 1983
+1er juillet
 1979
-1979
-1966
-1993
-1995
+14 novembre 1979
+4 juillet
 1984
+3 septembre 1995
+15 janvier
+2003
+8 octobre
 1981
+25 mai
 1978
+21 mai
 1967
+9 mai
+2007
+19 avril
 1978
+14 octobre
 1966
-1968
+13 novembre 1968
+26 juin
 1994
-1994
-1968
-1973
-1967
-1967
-1968
-1971
 
 0.975.2
 
@@ -1616,6 +1572,13 @@ Etats parties
 
 Ratification
 
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Swaziland
 Syrie
 Tanzanie
 Tchad
@@ -1633,6 +1596,13 @@ Yémen
 Zambie
 Zimbabwe
 
+7 mars
+29 février
+9 avril
+12 octobre
+29 décembre
+15 mai
+14 juin
 25 janvier
 18 mai
 29 août
@@ -1654,6 +1624,13 @@ Zimbabwe
 
 Entrée en vigueur
 
+1994
+1968
+1973
+1967
+1966
+1968
+1971
 2006
 1992
 1966
@@ -1671,6 +1648,13 @@ Entrée en vigueur
 1970
 1994
 
+6 avril
+30 mars
+9 mai
+11 novembre
+28 janvier
+14 juin
+14 juillet
 24 février
 17 juin
 14 octobre
@@ -1688,6 +1672,13 @@ Entrée en vigueur
 17 juillet
 19 juin
 
+1994
+1968
+1973
+1967
+1967
+1968
+1971
 2006
 1992
 1966
@@ -1711,9 +1702,6 @@ Réserves et déclarations
 Chine
 Conformément à l’art. 25, par. 4, de la convention, le Gouvernement de la République populaire de Chine déclare qu’il ne soumettra pas les différents concernant
 l’expropriation ou la nationalisation à la compétence du Centre.
-Danemark
-Par notification reçue le 15 mai 1968, le Danemark a exclu les Iles Féroé; par notification reçue le 30 octobre 1968, le Danemark a étendu l’application de la convention
-aux Iles Féroé à compter du 1er janvier 1969.
 Nouvelle-Zélande
 La convention n’est pas applicable aux Iles Cook, à Nioué et Tokelau.
 Pays-Bas

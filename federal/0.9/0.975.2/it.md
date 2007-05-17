@@ -4,8 +4,8 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Convenzione del 18 marzo 1965 per la composizione delle controversie relative agli investimenti fra Stati e cittadini d'altri Stati"
 lang: "it"
-version: "2006-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20060329/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20060329-it-pdf-a.pdf"
+version: "2007-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20070518/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20070518-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 12 marzo 19682
 Deposito dell’istrumento di ratificazione da parte della Svizzera: 15 maggio 1968
 Data dell’entrata in vigore per la Svizzera: 14 giugno 1968
 
-(Stato 11 luglio 2006)
+(Stato 18 maggio 2007)
 
 Preambolo
 Gli Stati contraenti
@@ -879,7 +879,7 @@ Consigliere giuridico
 
 Cooperazione economica e tecnica
 
-Campo d'applicazione il 29 marzo 20064
+Campo d'applicazione il 18 maggio 20074
 Stati partecipanti
 
 Ratifica
@@ -911,10 +911,12 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
 Hong Kong
+Macao
 Cipro
 Colombia
 Comore
@@ -924,9 +926,6 @@ Corea (Sud)
 Costa Rica
 Côte d'Ivoire
 Croazia
-Danimarca*
-Isole Faeröer
-Ecuador
 
 25 giugno
 1968
@@ -972,6 +971,8 @@ Ecuador
 20 dicembre 2004
 3 gennaio
 1967
+23 marzo
+1993
 29 agosto
 1966
 24 settembre 1991
@@ -979,6 +980,7 @@ Ecuador
 1993
 4 giugno
 1997
+13 dicembre 1999
 25 novembre 1966
 15 luglio
 1997
@@ -994,12 +996,6 @@ Ecuador
 16 febbraio
 1966
 22 settembre 1998
-24 aprile
-1968
-30 ottobre
-1968
-15 gennaio
-1986
 
 25 luglio
 14 novembre
@@ -1026,10 +1022,12 @@ Ecuador
 5 dicembre
 19 gennaio
 2 febbraio
+22 aprile
 14 ottobre
 24 ottobre
 6 febbraio
 1° luglio
+20 dicembre
 25 dicembre
 14 agosto
 7 dicembre
@@ -1039,13 +1037,13 @@ Ecuador
 27 maggio
 14 ottobre
 22 ottobre
-24 maggio
-30 ottobre
-14 febbraio
 
 4
 
 22
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1968
 1991
@@ -1072,10 +1070,12 @@ Ecuador
 1969
 2005
 1967
+1993
 1966
 1991
 1993
 1997
+1999
 1966
 1997
 1978
@@ -1085,12 +1085,6 @@ Ecuador
 1993
 1966
 1998
-1968
-1968
-1986
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.975.2
 
@@ -1101,6 +1095,9 @@ Stati partecipanti
 
 Ratifica
 
+Danimarca
+Isole Faeröer
+Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
@@ -1133,6 +1130,7 @@ Kenya
 Kuwait
 Lesotho
 Lettonia
+Libano
 Liberia
 Lituania
 Lussemburgo
@@ -1142,11 +1140,10 @@ Malawi
 Malaysia
 Mali
 Malta
-Marocco
-Mauritania
-Maurizio
-Micronesia
 
+24 aprile
+30 ottobre
+15 gennaio
 3 maggio
 6 marzo
 23 dicembre
@@ -1179,6 +1176,7 @@ Micronesia
 2 febbraio
 8 luglio
 8 agosto
+26 marzo
 16 giugno
 6 luglio
 30 luglio
@@ -1188,13 +1186,12 @@ Micronesia
 8 agosto
 3 gennaio
 3 novembre
-11 maggio
-11 gennaio
-2 giugno
-24 giugno
 
 Entrata in vigore
 
+1968
+1968
+1986
 1972
 1984
 1981
@@ -1227,6 +1224,7 @@ Entrata in vigore
 1979
 1969
 1997
+2003
 1970
 1992
 1970
@@ -1236,11 +1234,10 @@ Entrata in vigore
 1966
 1978
 2003
-1967
-1966
-1969
-1993
 
+24 maggio
+30 ottobre
+14 febbraio
 2 giugno
 5 aprile
 22 gennaio
@@ -1273,6 +1270,7 @@ Entrata in vigore
 4 marzo
 7 agosto
 7 settembre
+25 aprile
 16 luglio
 5 agosto
 29 agosto
@@ -1282,11 +1280,10 @@ Entrata in vigore
 14 ottobre
 2 febbraio
 3 dicembre
-10 giugno
-14 ottobre
-2 luglio
-24 luglio
 
+1968
+1968
+1986
 1972
 1984
 1982
@@ -1319,6 +1316,7 @@ Entrata in vigore
 1979
 1969
 1997
+2003
 1970
 1992
 1970
@@ -1328,10 +1326,6 @@ Entrata in vigore
 1966
 1978
 2003
-1967
-1966
-1969
-1993
 23
 
 0.975.2
@@ -1342,6 +1336,10 @@ Stati partecipanti
 
 Ratifica
 
+Marocco
+Mauritania
+Maurizio
+Micronesia
 Mongolia
 Mozambico
 Nepal
@@ -1351,8 +1349,9 @@ Nigeria
 Norvegia
 Nuova Zelanda*
 Oman
-Paesi Bassi*
+Paesi Bassi
 Antille olandesi
+Aruba
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -1364,15 +1363,16 @@ Guernesey
 Isola di Man
 Jersey
 Rep. Centrafricana
-Repubblica Ceca
 Romania
 Ruanda
 Saint Kitts e Nevis
 Saint Lucia
+Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
 Seicelle
 Senegal
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -1381,13 +1381,11 @@ Slovenia
 Somalia
 Spagna
 Sri Lanka
-Stati Uniti
-Sudan
-Svezia
-Svizzera
-Swaziland
-Tanzania
 
+11 maggio
+11 gennaio
+2 giugno
+24 giugno
 14 giugno
 7 giugno
 7 gennaio
@@ -1399,14 +1397,11 @@ Tanzania
 24 luglio
 14 settembre
 14 settembre
-15 settembre
-8 aprile
-20 ottobre
-7 gennaio
-9 agosto
-2 luglio
-19 dicembre
 
+1967
+1966
+1969
+1993
 1991
 1995
 1969
@@ -1418,6 +1413,15 @@ Tanzania
 1995
 1966
 1966
+
+15 settembre
+8 aprile
+20 ottobre
+7 gennaio
+9 agosto
+2 luglio
+19 dicembre
+
 1966
 1996
 1978
@@ -1427,15 +1431,16 @@ Tanzania
 1966
 
 23 febbraio
-23 marzo
 12 settembre
 15 ottobre
 4 agosto
 4 giugno
+16 dicembre
 8 settembre
 25 aprile
 20 marzo
 21 aprile
+9 maggio
 2 agosto
 14 ottobre
 25 gennaio
@@ -1444,23 +1449,18 @@ Tanzania
 29 febbraio
 18 agosto
 12 ottobre
-10 giugno
-9 aprile
-29 dicembre
-15 maggio
-14 giugno
-18 maggio
 
 1966
-1993
 1975
 1979
 1995
 1984
+2002
 1981
 1978
 1978
 1967
+2007
 1966
 1968
 2006
@@ -1469,17 +1469,19 @@ Tanzania
 1968
 1994
 1967
-1966
-1973
-1966
-1968
-1971
-1992
 
 24
 
 Entrata in vigore
 
+10 giugno
+1967
+14 ottobre
+1966
+2 luglio
+1969
+24 luglio
+1993
 14 luglio
 1991
 7 luglio
@@ -1500,6 +1502,7 @@ Entrata in vigore
 1966
 14 ottobre
 1966
+1° gennaio 1986
 15 ottobre
 1966
 8 maggio
@@ -1518,14 +1521,14 @@ Entrata in vigore
 1979
 14 ottobre
 1966
-22 aprile
-1993
 12 ottobre
 1975
 14 novembre 1979
 3 settembre 1995
 4 luglio
 1984
+15 gennaio
+2003
 8 ottobre
 1981
 25 maggio
@@ -1534,6 +1537,8 @@ Entrata in vigore
 1978
 21 maggio
 1967
+9 maggio
+2007
 14 ottobre
 1966
 13 novembre 1968
@@ -1547,18 +1552,6 @@ Entrata in vigore
 1968
 17 settembre 1994
 11 novembre 1967
-14 ottobre
-1966
-9 maggio
-1973
-28 gennaio
-1967
-14 giugno
-1968
-14 luglio
-1971
-17 giugno
-1992
 
 0.975.2
 
@@ -1569,6 +1562,12 @@ Stati partecipanti
 
 Ratifica
 
+Stati Uniti
+Sudan
+Svezia
+Svizzera
+Swaziland
+Tanzania
 Timor-Leste
 Togo
 Tonga
@@ -1586,6 +1585,12 @@ Yemen
 Zambia
 Zimbabwe
 
+10 giugno
+9 aprile
+29 dicembre
+15 maggio
+14 giugno
+18 maggio
 23 luglio
 11 agosto
 21 marzo
@@ -1607,6 +1612,12 @@ Zimbabwe
 
 Entrata in vigore
 
+1966
+1973
+1966
+1968
+1971
+1992
 2002
 1967
 1990
@@ -1624,6 +1635,12 @@ Entrata in vigore
 1970
 1994
 
+14 ottobre
+9 maggio
+28 gennaio
+14 giugno
+14 luglio
+17 giugno
 22 agosto
 10 settembre
 20 aprile
@@ -1641,6 +1658,12 @@ Entrata in vigore
 17 luglio
 19 giugno
 
+1966
+1973
+1967
+1968
+1971
+1992
 2002
 1967
 1990
@@ -1663,27 +1686,21 @@ Riserve e dichiarazioni, vedi qui appresso.
 Riserve e dichiarazione
 Cina
 Conformemente all’articolo 25 par. 4 della convenzione, il Governo della Repubblica popolare di Cina dichiara che non sottoporrà i contenziosi relativi all’espropriazione o alla nazionalizzazione alla competenza del Centro.
-Danimarca
-Con notifica del 15 maggio 1968, la Danimarca ha escluso le Isole Feroé; con notifica del 30 ottobre 1968, la Danimarca ha esteso l’applicazione della convenzione
-alle Isole Feroé a contare dal 1° gennaio 1969.
 Nuova Zelanda
 La convenzione non s’applica alle Isole Cook, al Niué e Tokelau.
-Paesi Bassi
-Con notificazione ricevuta il 24 maggio 1976, i Paesi Bassi hanno limitato l’applicazione della convenzione al Regno in Europa e alle Antille olandesi, dacché il
-Surinam è divenuto indipendente il 25 novembre 1975.
 Regno Unito
 Giusta l’articolo 70 della convenzione, il Regno Unito ha escluso, al momento della
 ratificazione e sino a contraria notificazione scritta, i Territori seguenti, dei quali
+risponde quanto alle relazioni internazionali: Isole Anglonormanne, Isola di Man,
+Rodesia de Sud, Brunei, Aden, Protettorato d’Arabia del Sud, Kamaran, Isole Kuria
+Muria, Perim. Il Regno Unito ha cessato d’essere responsabile per Kamaran e il
+Protettorato d’Arabia del Sud, il 28 novembre 1967, e per Aden, Kuria Muria e
 25
 
 0.975.2
 
 Cooperazione economica e tecnica
 
-risponde quanto alle relazioni internazionali: Isole Anglonormanne, Isola di Man,
-Rodesia de Sud, Brunei, Aden, Protettorato d’Arabia del Sud, Kamaran, Isole Kuria
-Muria, Perim. Il Regno Unito ha cessato d’essere responsabile per Kamaran e il
-Protettorato d’Arabia del Sud, il 28 novembre 1967, e per Aden, Kuria Muria e
 Perim, il 30 novembre 1967. Con notificazione ricevuta il 10 novembre 1968, il
 Regno Unito ha tolto dall’elenco dei territori esclusi il Baliaggio di Guernesey che fa
 parte delle Isole Anglonormanne.
