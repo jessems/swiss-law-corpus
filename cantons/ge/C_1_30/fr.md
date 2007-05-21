@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/169686/fr"
+version: "2007-05-22"
+source: "https://www.lexfind.ch/tolv/169687/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -114,7 +114,7 @@ Chapitre IV(23) Statut et autonomie
 Art. 11(23) Statut
 1 L'Etat fournit à l'université les principaux moyens dont elle a besoin pour accomplir ses missions. Sur présentation du projet de budget, le Grand Conseil se prononce sur l'allocation
 au fonctionnement et le budget d'investissement de l'université dans le cadre du budget de l'Etat; il approuve les comptes annuels de l'université.
-2 L'université est soumise aux principes de gestion mentionnés aux articles 2 et 3 de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993 (D 1 05).
+2 L'université est soumise aux principes de gestion mentionnés aux articles 2 et 3 de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993.
 3 Elle ne peut accepter de dons, legs ou subventions qu'avec l'autorisation du Conseil d'Etat; le règlement d'application fixe les montants non soumis à autorisation.
 4 En dérogation à l'alinéa 3, les subsides alloués par le Fonds national suisse de la recherche scientifique ou par des organismes publics ou reconnus d'intérêt public ne sont pas
 soumis à l'autorisation du Conseil d'Etat. S'ils entraînent des dépenses nouvelles excédant 2 000 000 de francs, les subsides visés précédemment font l'objet d'une autorisation.
@@ -224,8 +224,9 @@ c) les professeurs adjoints;
 d) les professeurs associés;
 e) les professeurs titulaires;
 f) les professeurs invités;
-g) les chargés de cours;
-h) les privat-docents. (12)
+g) les professeurs assistants avec prétitularisation conditionnelle; (26)
+h) les chargés de cours; (26)
+i) les privat-docents. (26)
 3 Le titre de professeur honoraire peut être attribué dans les conditions définies par le règlement d'application. (12)
 4 Les collaborateurs de l'enseignement et de la recherche sont :
 a) les maîtres d'enseignement et de recherche;
@@ -262,8 +263,8 @@ toute résiliation des rapports de service par les Hôpitaux universitaires de G
 6 Les prestations des membres du corps professoral exerçant simultanément des fonctions hospitalières sont soumises à une procédure d'appréciation hospitalo-universitaire définie
 conjointement par l'université et les Hôpitaux universitaires de Genève. (25)
 7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion. (25)
-Art. 26A(11) Règle de préférence et objectifs quantifiés
 
+Art. 26A(11) Règle de préférence et objectifs quantifiés
 1 A qualifications scientifiques et pédagogiques équivalentes, la préférence est donnée à la personne qui appartient au sexe sous-représenté.
 2 Afin de réaliser l'égalité des chances entre femmes et hommes, l'université se fixe, par période de 4 ans, des objectifs quantifiés par faculté et école pour chaque catégorie
 d'enseignants.
@@ -344,8 +345,8 @@ sur l'information du public et l'accès aux documents, du 5 octobre 2001, ne leu
 4 L'article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
 5 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est le rectorat, et, en ce qui concerne les membres du rectorat, le Conseil
 d'Etat.
-Art. 33 Droit de recours
 
+Art. 33 Droit de recours
 1 Sous réserve des dispositions des articles 128 à 132 de la loi sur l'instruction publique, le règlement de l'université détermine les conditions et les modalités du droit d'opposition et de
 recours des membres du corps enseignant contre les décisions individuelles les concernant.
 2 Toute décision doit être motivée et indiquer le délai et l'instance de recours.
@@ -386,6 +387,14 @@ Art. 38(5) Professeur invité
 1 Le professeur invité, chargé d'un enseignement et/ou d'une recherche, exerce des fonctions analogues à celles prévues à l'article 34, alinéa 1.
 2 Il est nommé pour une période de 3 mois à 1 an.
 3 Il exerce sa fonction à temps complet ou partiel.
+Art. 38A(26) Professeur assistant avec prétitularisation conditionnelle
+1 Le professeur assistant avec prétitularisation conditionnelle assume, au sein d'une subdivision, des tâches d'enseignement, de recherche et, dans une faible mesure, d'administration.
+2 Il est nommé pour une période de 3 ans; la nomination est renouvelable une fois pour une période maximale de 3 ans.
+3 Le professeur assistant avec prétitularisation conditionnelle est soumis à deux évaluations au cours de son mandat en vue de son éventuelle titularisation à la fonction de professeur
+ordinaire, de professeur d'école ou de professeur adjoint.
+4 Il exerce sa fonction, en principe, à temps complet.
+5 Si le professeur assistant avec prétitularisation conditionnelle exerce simultanément une activité en médecine clinique, 20% du temps de travail est, en principe, consacré à des
+activités cliniques.
 Art. 39(5) Chargé de cours
 1 Le chargé de cours participe à l'enseignement de disciplines spéciales comprises dans les programmes d'études ou facultatives.
 2 Il est nommé pour une période de 3 ans au maximum; la nomination est renouvelable pour des périodes successives de même durée.
@@ -396,8 +405,9 @@ Art. 39A(12) Privat-docent
 
 Section 2(12) Procédure de nomination des membres du corps professoral
 Art. 40(23) Enquête préalable (commission de structure)
-1 Préalablement à l'ouverture d'une procédure de nomination d'un professeur ordinaire, d'un professeur d'école ou d'un professeur adjoint, le collège des professeurs ordinaires ou
-d'école de la subdivision concernée nomme unecommission de structure de 5 membres. Cette commission consulte un ou deux experts extérieurs.
+1 Préalablement à l'ouverture d'une procédure de nomination d'un professeur ordinaire, d'un professeur d'école, d'un professeur adjoint ou d'un professeur assistant avec
+prétitularisation conditionnelle, le collège des professeurs ordinaires ou d'école de la subdivision concernée nomme une commission de structure de 5 membres. Cette commission
+consulte un ou deux experts extérieurs.(26)
 2 Lors de son enquête préalable, la commission de structure établit, notamment, la nécessité de restructurer la subdivision concernée, de maintenir, de transformer ou de supprimer le
 poste, de redéfinir le cahier des charges du poste. Elle s'assure également de la coordination régionale.
 3 Par ailleurs, si la commission de structure l'estime opportun, elle peut procéder à un appel d'offres, par voie d'annonce, dont le but est de déterminer l'intérêt suscité par l'ouverture
@@ -413,6 +423,7 @@ c) un membre des milieux professionnels concernés désigné par ceux-ci;
 d) cinq membres du collège des professeurs ordinaires de la faculté de médecine nommés par celui-ci.
 La moitié au moins des membres de la commission de structure doivent exercer une fonction au sein des Hôpitaux universitaires de Genève.
 La commission de structure consulte des experts extérieurs.
+
 2 Préalablement aux travaux de la commission de structure, le décanat de la faculté de médecine et la direction des Hôpitaux universitaires de Genève proposent de concert :
 a) les priorités et les objectifs du poste en tenant compte des exigences académiques, de la politique des soins et des ressources attribuées à l'entité concernée;
 b) la composition de la commission de structure en veillant à une représentation adéquate du domaine concerné;
@@ -426,15 +437,15 @@ Elle veille à la coordination régionale.
 d'une procédure de nomination.
 5 Dans la règle, la commission de structure commence ses travaux trois ans avant le départ à la retraite d'un professeur ou dès l'annonce du départ d'une autre nature d'un professeur.
 Elle remet son rapport six mois après le début des travaux.
-
 6 Le rapport de la commission de structure est soumis pour préavis au décanat de la faculté et à la direction des Hôpitaux universitaires de Genève. Il est soumis avec les préavis
 susmentionnés au vote du collège des professeurs ordinaires de la faculté au plus tard neuf mois après le début des travaux de la commission de structure. Il est transmis pour
 approbation au rectorat et au conseil d'administration des Hôpitaux universitaires de Genève, accompagné des préavis requis et du résultat du vote.
 Art. 41(12) Inscription publique
 1 La procédure de nomination d'un membre du corps professoral s'ouvre par une inscription publique.
-2 Exceptionnellement, elle peut s'ouvrir par un appel selon les conditions définies à l'article 46, ou par une décision de promotion conformément à l'article 47G.
-3 Les fonctions de professeurs associés, professeurs titulaires, professeurs invités, chargés de cours et privat-docents, sont pourvues conformément à la procédure définie aux articles
-47B à 47F.
+2 Exceptionnellement, elle peut s'ouvrir par un appel selon les conditions définies à l'article 46, ou par une décision de promotion conformément à l'article 47H. Pour les professeurs
+assistants avec prétitularisation conditionnelle, la procédure de nomination par voie d'appel ou par décision de promotion n'est pas autorisée.(26)
+3 Les fonctions de professeurs associés, professeurs titulaires, professeurs invités, professeurs assistants avec prétitularisation conditionnelle, chargés de cours et privat-docents sont
+pourvues conformément à la procédure définie aux articles 47B à 47H.(26)
 4 Proposée par une faculté, une école ou un institut directement rattaché à l'université, sur la base de l'enquête préalable, l'inscription publique est ouverte sur décision du rectorat,
 après avoir été approuvée par le département de l'instruction publique. Lorsque l'équilibre de la représentation des sexes n'est pas assuré dans la subdivision concernée, les annonces
 précisent que les candidatures du sexe sous-représenté sont particulièrement sollicitées.(14)
@@ -501,6 +512,7 @@ semble utile.
 6 En cas de plainte pour violation de la règle de préférence énoncée à l'article 26A, alinéa 1, le rectorat constitue une commission ad hoc, présidée par un vice-recteur et formée de
 deux professeurs ordinaires ou d'école de chaque sexe, désignés hors de la faculté, de l'école ou de l'institut directement rattaché à l'université concernés. Le ou la représentant-e de
 la délégation aux questions féminines participe à l'examen du dossier. Le règlement d'application détermine les conditions et les modalités du droit de plainte.
+
 Art. 44(23) Commission de coordination et d'arbitrage
 1 En cas de divergence persistante entre le rectorat et le Conseil d'administration des Hôpitaux universitaires de Genève concernant une proposition de nomination à un poste de
 professeur de la faculté de médecine impliquant l'exercice simultané d'une fonction hospitalière dans les Hôpitaux universitaires de Genève, le Conseil d'Etat mandate une commission
@@ -515,7 +527,6 @@ ressort.
 Art. 45(23) Procédure devant l'autorité de nomination
 1 Le dossier complet de la procédure de nomination, transmis par l'intermédiaire du département de l'instruction publique, contient obligatoirement le rapport de la commission de
 nomination, les rapports indépendants des experts extérieurs, ainsi que les préavis de la faculté, de l'école ou de l'institut directement rattaché à l'université, celui du rectorat, et celui de
-
 la commission de coordination et d'arbitrage, lorsqu'elle est constituée.
 2 Si le Conseil d'Etat ne retient pas la proposition du rectorat, ce dernier peut derechef présenter à la nomination le candidat rangé en seconde position dans l'ordre de préférence ou
 demander la clôture de la procédure de nomination.
@@ -560,18 +571,66 @@ Art. 47D(12) Professeurs invités
 pour une période de plus de 6 mois par le collège des professeurs ordinaires ou d'école de la faculté ou de l'école concernée.
 2 (14)
 3 Lorsque toutes les conditions sont réalisées, la proposition de nomination est alors soumise au Conseil d'Etat.
-Art. 47E (12) Chargés de cours
+Art. 47E (26) Professeurs assistants avec prétitularisation conditionnelle
+1 Les professeurs assistants avec prétitularisation conditionnelle sont nommés conformément aux articles 40 à 45.
+2 Ils sont soumis à deux évaluations au cours de leur mandat, portant sur les critères mentionnés à l'article 48 ainsi que notamment sur les points suivants :
+a) l'activité scientifique;
+b) l'enseignement;
+c) l'accompagnement des doctorants et chercheurs et la qualité de gestion du groupe;
+d) l'intégration dans l'institution.
+3 D'autres critères spécifiques au domaine d'activité peuvent être pris en compte, d'entente avec le rectorat.
+4 Le responsable de la subdivision auquel appartient le professeur assistant avec prétitularisation conditionnelle (département – section) s'entretient annuellement avec lui de
+l'avancement de son dossier académique. Il en résulte un rapport succinct qui est transmis au rectorat.
+Art. 47F(26) Chargés de cours
 1 Les chargés de cours sont nommés sur proposition d'une commission désignée par le collège des professeurs ordinaires de la faculté ou de l'école dont les représentants sont issus
 de la faculté ou de l'école concernée.
 2 La proposition de nomination est présentée au Conseil d'Etat par le rectorat. (14)
-Art. 47F(12) Privat-docents
+Art. 47G(26) Privat-docents
 Les conditions de nomination et de renouvellement des privat-docents sont fixées par le règlement d'application.
 
 Section 2A (12) Promotion des professeurs adjoints
-Art. 47G(12) Promotion
+Art. 47H(26) Promotion
 1 Dès la fin du second mandat d'un professeur adjoint et sur proposition du doyen ou du président d'école, le collège des professeurs ordinaires ou d'école de la faculté ou de l'école
 concernée peut proposer, à la majorité des deux tiers de ses membres, sa promotion en qualité de professeur ordinaire.
 2 Les articles 41, alinéas 2, 42, 43, 44 et 45 sont applicables à la procédure de nomination.
+
+Section 2B (26) Evaluation, renouvellement et titularisation des professeurs assistants avec prétitularisation conditionnelle
+Art. 47I(26) Evaluation du premier mandat
+1 L'évaluation du premier mandat a lieu à la fin de la deuxième année après l'entrée en fonction du professeur assistant avec prétitularisation conditionnelle.
+2 Elle est conduite par une commission composée de 3 professeurs ordinaires de la faculté concernée, dont un provient du département ou de la section de rattachement du professeur
+assistant avec prétitularisation conditionnelle, d'un professeur ordinaire d'une autre faculté et d'un expert extérieur. Le doyen de la faculté propose au rectorat, pour approbation, les
+membres et le président de la commission.
+3 Cette commission rédige un rapport qui propose soit un deuxième mandat de 3 ans au maximum, soit la cessation des rapports de service. Elle soumet ledit rapport dans un délai de
+3 mois après sa nomination au collège des professeurs ordinaires de la faculté pour approbation.
+4 Le rectorat soumet le rapport avec son préavis au Conseil d'Etat par l'intermédiaire du département de l'instruction publique.
+5 Une décision de non-renouvellement du mandat doit être signifiée à l'intéressé par le Conseil d'Etat 6 mois avant son terme.
+6 Si le délai prévu à l'alinéa 5 n'a pas été observé, le professeur assistant avec prétitularisation conditionnelle peut revendiquer une prolongation des rapports de service de 6 mois.
+Art. 47J (26) Evaluation finale
+1 La deuxième évaluation, dite évaluation finale, a lieu une année avant la fin du deuxième mandat.
+2 Elle est conduite par une commission de titularisation composée comme suit :
+a) le doyen ou un vice-doyen de la faculté concernée;
+b) deux professeurs ordinaires de la faculté concernée;
+c) un professeur ordinaire d'une autre faculté de l'université de Genève;
+d) un professeur ordinaire extérieur à l'université de Genève;
+e) deux experts nommés par le département de l'instruction publique sur proposition du rectorat.
+3 La composition de cette commission est soumise au rectorat qui peut y déléguer un représentant.
+4 La commission est convoquée et présidée par le doyen ou un vice-doyen de la faculté concernée.
+5 Les quatre professeurs ordinaires sont désignés par le collège des professeurs ordinaires de la faculté concernée. Les deux sexes doivent être représentés .
+6 Le professeur ordinaire extérieur à l'université de Genève et les deux experts nommés par le département de l'instruction publique sont des spécialistes du domaine concerné et font
+preuve d'indépendance par rapport au candidat.
+7 L'avis des étudiants, des collaborateurs de l'enseignement et de la recherche ainsi que du personnel administratif et technique doit être fourni.
+8 La commission de titularisation soumet son rapport d'évaluation au collège des professeurs ordinaires de la faculté dans un délai de 3 mois au plus tard après sa nomination.
+Art. 47K(26) Titularisation ou fin des rapports de service
+1 Le collège des professeurs ordinaires se prononce sur la titularisation ou la fin des rapports de service du professeur assistant avec prétitularisation conditionnelle.
+2 Le rapport de la commission de titularisation et le résultat du vote du collège des professeurs ordinaires sont transmis au rectorat qui donne son préavis.
+3 Le dossier complet de la procédure de titularisation est transmis au Conseil d'Etat par l'intermédiaire du département de l'instruction publique. Il contient obligatoirement le rapport de
+la commission de titularisation, la décision du collège des professeurs ordinaires ainsi que le préavis du rectorat.
+4 La décision de nomination à la fonction de professeur ordinaire, de professeur d'école ou de professeur adjoint est prise par le Conseil d'Etat sur proposition du département de
+l'instruction publique.
+5 La nomination à la fonction de professeur ordinaire, de professeur d'école ou de professeur adjoint est la règle dans la mesure où l'évaluation est positive et pour autant que les
+disponibilités budgétaires ne fassent pas obstacle à cette nomination.
+6 Une décision de non-renouvellement du mandat doit être signifiée à l'intéressé par le Conseil d'Etat 6 mois avant son terme.
+7 Si le délai prévu à l'alinéa 6 n'a pas été observé, le professeur assistant avec prétitularisation conditionnelle peut revendiquer une prolongation des rapports de service de 6 mois.
 
 Section 3(5) Conditions et procédure de renouvellement des membres du corps professoral
 Art. 48(5) Conditions générales
@@ -594,7 +653,6 @@ considération que dans les 2 hypothèses suivantes :
 a) le travail entrepris n'a pu être achevé durant le premier mandat;
 b) des circonstances exceptionnelles rendent le renouvellement du mandat indispensable.
 Art. 50(5) Non-renouvellement du mandat
-
 1 Une décision de non-renouvellement du mandat doit être signifiée à l'intéressé par le Conseil d'Etat au moins un an avant son terme s'il s'agit d'un professeur ordinaire ou d'école, et 6
 mois s'il s'agit d'un autre membre du corps professoral.(9)
 2 Si le délai prévu à l'alinéa 1 n'a pas été observé, le membre du corps professoral non renouvelé dans ses fonctions peut revendiquer une prolongation des rapports de service de 3
@@ -619,11 +677,15 @@ Cette commission demande l'avis des collaborateurs de l'enseignement et de la re
 collaborateurs de l'enseignement et de la recherche, des étudiants et du personnel administratif et technique élus au conseil de faculté, ou des personnes déléguées par eux, rédigent
 un avis. L'avis des trois corps est joint au rapport de la commission. Une proposition de la commission de ne pas renouveler un mandat de professeur ordinaire, d'école ou adjoint est
 obligatoirement soumise au vote au bulletin secret du collège des professeurs ordinaires de la faculté ou de l'institut directement rattaché à l'université ou du collège des professeurs
+
 d'école siégeant avec un quorum des deux tiers de ses membres. Le résultat du vote figure dans le préavis établi par le rectorat à l'intention du Conseil d'Etat.(23)
 5 Le rapport du collège des professeurs ordinaires ou d'école, prévu à l'alinéa 4, est établi d'office pour tous les membres du corps professoral au terme de leur premier mandat ainsi
 que du deuxième mandat des professeurs adjoints.(9)
 6 Pour les membres du corps professoral de la faculté de médecine exerçant simultanément une fonction hospitalière, le préavis du rectorat mentionné aux alinéas 3 et 4 tient
 également compte de l'avis des Hôpitaux universitaires de Genève et des conclusions de la procédure d'appréciation hospitalo-universitaire prévue par l'article 26, alinéa 4.(23)
+Art. 52A(26) Professeur assistant avec prétitularisation conditionnelle
+Les conditions et la procédure de renouvellement des professeurs assistants avec prétitularisation conditionnelle sont réglées à l'article 47I de la présente loi. Les articles 48, alinéa 2, à
+52 ne sont pas applicables.
 
 Section 4(23) Dérogations
 Art. 53(23) Autorisation de dérogations
@@ -673,7 +735,6 @@ Art. 57Bbis (11) Taux d'activité
 1 Le chargé d'enseignement et le conseiller aux études exercent leur fonction à temps complet ou partiel.
 2 Dans la règle, le maître d'enseignement et de recherche, le chef de clinique scientifique et le maître assistant exercent leur fonction à temps complet. La fonction peut, à la demande
 de l'intéressé, être exercée à temps partiel lorsque cela est justifié par les charges familiales ou par une activité professionnelle en rapport direct avec l'enseignement et la recherche.
-
 3 L'assistant exerce sa fonction à raison de 5 /10 au moins d'un temps complet.
 
 Section 2(5) Procédure de nomination
@@ -693,6 +754,7 @@ d'organisation de la faculté ou de l'école, à défaut par le collège du corp
 propositions de nomination des assistants. Les maîtres d'enseignement et de recherche sont associés par le corps professoral du département à l'élaboration et à l'approbation des
 propositions de nomination des maîtres assistants.(9)
 4 Dans la mesure du possible, les collaborateurs de l'enseignement et les étudiants susceptibles d'apporter des informations ayant trait aux compétences scientifiques et aux aptitudes
+
 pédagogiques des candidats sont consultés.(9)
 5 Pour chaque poste de collaborateur de l'enseignement et de la recherche à pourvoir, à l'exception des assistants, le dossier contient un rapport motivant l'engagement du point de vue
 de l'enseignement et de la recherche, la liste et l'évaluation des candidatures, ainsi qu'un état de la représentation des sexes au sein de la subdivision concernée.(11)
@@ -736,8 +798,8 @@ recours dont les modalités sont fixées par le règlement de l'université.(20)
 l'université).
 Art. 63(15) Taxes
 1 Sous réserve des dispositions de la loi sur l'encouragement aux études, les taxes universitaires, dont le montant ne peut être supérieur à 500 F par semestre et par étudiant, sont
-fixées par le département, sur proposition du rectorat. L'université en dispose en les affectant pour 10% à la bibliothèque publique et universitaire et pour 90% à l'encadrement des
-étudiants, notamment au début de leur parcours universitaire.
+fixées par le département, sur proposition du rectorat. L'université en dispose en les affectant pour 10% à la bibliothèque de Genève et pour 90% à l'encadrement des étudiants,
+notamment au début de leur parcours universitaire.
 2 L'utilisation de ces taxes universitaires fait l'objet d'un rapport distinct présenté lors des comptes rendus.
 Art. 63A(20) Définition de l'étudiante et de l'étudiant
 Est étudiante ou étudiant la personne qui est immatriculée à l'université et inscrite dans une faculté, une école ou un institut en vue d'obtenir un grade universitaire.
@@ -749,7 +811,6 @@ coordination entre les hautes écoles universitaires suisses.
 Art. 63C(20) Définition de l'auditrice et de l'auditeur
 Est auditrice ou auditeur la personne qui, sans être immatriculée, est autorisée sur décision de la faculté, de l'école ou de l'institut concerné, à s'inscrire pour suivre certains
 enseignements.
-
 Art. 63D(20) Immatriculation
 1 Sont admises à l'immatriculation les personnes qui possèdent une maturité gymnasiale, un diplôme de fin d'études délivré par une haute école spécialisée (HES) ou un titre jugé
 équivalent.
@@ -827,7 +888,6 @@ Art. 73(14) Recteur et vice-recteurs
 7 Le directeur de l'administration (art. 92) et le secrétaire général (art. 93) participent aux séances du rectorat.
 Art. 74(23) Compétences du rectorat
 1 Sous réserve des compétences des autres organes ou des autorités cantonales, le rectorat dispose d'une compétence générale et notamment :
-
 a) élabore et propose au conseil de l'université le projet de convention d'objectifs et le plan financier qui lui est annexé, et, après leur approbation, les transmet au Conseil d'Etat;
 b) élabore le projet de budget annuel, ainsi que le budget annuel définitif de l'université après le vote du budget de l'Etat par le Grand Conseil; il soumet le budget définitif à
 l'approbation du conseil de l'université;
@@ -851,6 +911,7 @@ caractérisées d'ordre scientifique. Il ouvre alors une enquête à l'issue de 
 2 Le rectorat établit, en matière de planification, de convention d'objectifs, de budget et de règlement de l'université, une concertation permanente avec l'ensemble des doyens, des
 présidents d'école et des directeurs d'institut directement rattaché à l'université. Il peut les consulter sur toute autre question concernant la gestion de l'université.
 Art. 75 Commissions
+
 1 Le rectorat est assisté de commissions consultatives permanentes ou temporaires; ces commissions sont, en règle générale, présidées par le recteur, les vice-recteurs ou le directeur
 de l'administration.
 2 Les commissions procèdent à l'étude des problèmes et préparent les décisions dans les domaines particuliers qui leur ont été confiés et en assurent, le cas échéant, l'application.
@@ -918,7 +979,6 @@ c) de 2 doyens, désignés par l'ensemble des doyens, présidents d'école et di
 2 La commission de suivi de la convention d'objectifs peut requérir des mandats extérieurs pour toute évaluation qui lui paraîtrait pertinente.
 
 Section 3(23) Désignation du recteur
-
 Art. 81(23) Commission de désignation du recteur : composition et compétences
 1 La commission de désignation du recteur est formée de 12 personnes, soit :
 a) le président du conseil de l'université;
@@ -937,6 +997,7 @@ Art. 81A(23) Champ d'activité
 L'assemblée générale des professeurs interroge le recteur sur toute question relative à l'université et émet des vœux ou des recommandations sur les sujets qu'elle traite.
 Art. 81B(23) Composition
 1 L'assemblée générale des professeurs est composée de tous les membres du corps professoral.
+
 2 Les professeurs honoraires participent aux séances avec voix consultative.
 3 L'assemblée générale des professeurs désigne son président parmi ses membres.
 
@@ -996,7 +1057,6 @@ Le règlement de l'université organise les services administratifs et technique
 Section 2 Statut du personnel administratif et technique
 Art. 92 Directeur de l'administration
 Le directeur de l'administration est nommé par le Conseil d'Etat sur proposition du département de l'instruction publique et de l'université.
-
 Art. 93 Secrétaire général
 1 Sur proposition de l'université et du département de l'instruction publique, le Conseil d'Etat nomme un secrétaire général.
 2 Le secrétaire général est soumis au statut des fonctionnaires de l'administration cantonale.
@@ -1015,6 +1075,7 @@ c) les autres règles internes nécessaires. (23)
 4 Dans le but de favoriser la mise sur pied de filières de formation communes à plusieurs institutions universitaires, le département de l'instruction publique peut approuver, sur
 proposition de l'université, des règlements y relatifs ou particuliers contenant des dispositions qui dérogent – pour des raisons d'harmonisation interuniversitaire – aux règlements
 d'études des facultés.(23)
+
 Art. 100 (24) Mise en œuvre provisoire des Directives de la Conférence universitaire suisse du 4 décembre 2003 (Déclaration de Bologne)
 1 Le Conseil d'Etat édicte les dispositions supplémentaires nécessaires à la mise en œuvre provisoire à l'université de Genève des Directives de la Conférence universitaire suisse du 4
 décembre 2003 pour le renouvellement coordonné de l'enseignement des hautes écoles universitaires suisses dans le cadre du processus de Bologne (Directive de Bologne).
@@ -1044,7 +1105,7 @@ Date d'adoption
 
 C 1 30
 
-L sur l'université
+L sur l’université
 
 26.05.197301.01.1974
 
@@ -1125,9 +1186,16 @@ a. : 75/4, sections 5-6 du chap. II du titre IV, 81C
 24. n. : 67/5, (d. : 68/2
 n.t. : 65/2, 68/1
 25. n. : (d.: 26/2-5
+26. n. : (d.: 24/2g-h
+(d.: 47E-G
+n.t. : 40/1, 41/2, 41/3
 
 68/3) 68/2, 100;
 26/4-7) 26/2-3; n.t. : 57I
+24/2h-i) 24/2g, 38A,
+47F-H) 47E, section 2B du chap. II du titre II, 47I, 47J, 47K, 52A;
+
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
 
 11.11.198208.01.1983
 
@@ -1161,3 +1229,7 @@ n.t. : 65/2, 68/1
 07.04.2006
 
 01.09.2006
+
+23.03.2007
+
+22.05.2007
