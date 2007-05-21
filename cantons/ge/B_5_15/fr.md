@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/175929/fr"
+version: "2007-05-22"
+source: "https://www.lexfind.ch/tolv/175931/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Loi concernant le traitement et les diverses
 prestations alloués aux membres du personnel
 de l'Etat et des établissements hospitaliers(2)
+(LTrait)
 
 B 5 15
 
@@ -199,6 +200,7 @@ Position
 15
 
 74284 77629 81115 84774 88583 92562 96731
+
 15
 
 16
@@ -294,6 +296,7 @@ Position
 15
 
 101082 105635 110381 115359 120544 125974 131641
+
 22
 
 23
@@ -386,8 +389,6 @@ Position
 
 137554 143751 150225 156986 164043 171422
 
-Classe
-
 28
 
 29
@@ -402,6 +403,8 @@ Classe
 
 Augmentation 3257
 annuelle
+
+Classe
 
 3404
 
@@ -521,15 +524,15 @@ Art. 3 Traitements « hors classes »
 1 Le Conseil d'Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou
 comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu'il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums
 prévus à l'article 2.
-2 Il ne peut prendre une telle décision que sous réserve de l'article 119 de la constitution genevoise.
+2 Il ne peut prendre une telle décision que sous réserve de l'article 119 de la constitution de la République et canton de Genève, du 24 mai 1847.
 3 Les autres autorités ou organes de nomination doivent préalablement requérir l'approbation du Conseil d'Etat agissant en sa qualité d'autorité de surveillance sur l'application de la
 présente loi.
+
 Art. 4 Classement des fonctions
 1 Le Conseil d'Etat établit et tient à jour le règlement et le tableau de classement des fonctions permettant de fixer la rémunération de chaque membre du personnel en conformité de
 l'échelle des traitements.
 2 Dans ce classement il doit être tenu compte du rang hiérarchique et des caractéristiques de chaque fonction en prenant en considération notamment l'étendue qualitative et
 quantitative des attributions dévolues et des obligations à assumer, les connaissances professionnelles et aptitudes requises, l'autonomie et les responsabilités, les exigences,
-
 inconvénients, difficultés et dangers que comporte l'exercice de la fonction.
 3 Les règlements et tableaux de classement des fonctions, établis et tenus à jour par d'autres autorités ou organes de nomination dans le cadre de leurs compétences respectives, sont
 soumis à l'approbation du Conseil d'Etat.
@@ -618,12 +621,12 @@ de l'échelle des traitements à l'exclusion de toute indemnité. (15)
 5 Les membres du personnel situés dans les classes 1 à 13 de l'échelle des traitements, mais dont le traitement annuel à plein temps dépasse l'une des classes et positions définies cidessus, reçoivent une allocation unique de vie chère, au début de l'année suivant la période de calcul, plafonnée à la position maximum de leur classe fixée à l'alinéa 4.(15)
 6 L'allocation unique de vie chère correspond à la différence entre le traitement que les membres du personnel ont effectivement touché durant l'année écoulée et celui dont ils auraient
 bénéficié si les traitements avaient été adaptés chaque mois en fonction de l'évolution mensuelle de l'indice genevois des prix à la consommation, le paiement étant effectué au début
+
 de l'année suivante, sans intérêts. (15)
 7 L'allocation unique de vie chère est versée prorata temporis en fonction de la date de la fin des rapports de service aux membres du personnel ayant quitté l'administration en cours
 d'année après avoir été en fonction pendant au moins 1 an. (15)
 8 Si, en raison de la situation économique générale ou pour des raisons budgétaires impérieuses, le Conseil d'Etat ne peut pas assurer la compensation du renchérissement
 conformément aux alinéas 1 à 7, il doit, au préalable, consulter les organisations du personnel ainsi que les autres administrations publiques genevoises. (15)
-
 Art. 14A(15) Pensionnés
 1 Les pensions des membres du personnel ou leurs ayants droit sont indexées selon les mêmes règles que pour les membres du personnel en activité.
 2 L'allocation unique de vie chère n'est cependant pas soumise aux limites fixées à l'article 14, alinéa 4, mais versée intégralement à tous les pensionnés. La pension différée est
@@ -778,11 +781,11 @@ Chapitre III Autres prestations
 Art. 20(2) Gratification pour années de service
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13)
 2 Les années de service sont comptées conformément aux dispositions de l'article 17.
+
 3 Au 1 er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
 Art. 21(2) Allocation à la naissance
 Les membres du personnel reçoivent une allocation de 300 F lors de la naissance de chacun de leurs enfants, sans préjudice des prestations prévues par la loi cantonale sur les
 allocations familiales.
-
 Art. 22(2) Prestations aux survivants
 Lors du décès de membres du personnel, leur veuve, leurs enfants mineurs ou, à défaut, toute personne qui constituait pour eux une charge légale complète de famille, reçoivent une
 allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
@@ -857,12 +860,12 @@ Art. 35(2) Maîtres d'ateliers ou de métiers et chefs de culture
 1 Les maîtresses et maîtres d'ateliers et de métiers ainsi que les chefs de culture de l'école d'horticulture, qui ont une activité complète, reçoivent un traitement fixé chaque année par le
 Conseil d'Etat, le traitement minimal correspondant à la classe 18 pos. 0 de l'échelle des traitements, le traitement maximal correspondant à la classe 19 pos. 12 de l'échelle des
 traitements.
+
 Art. 36(2) Suppléants et remplaçants
 Un règlement du Conseil d'Etat fixe la rémunération des suppléants et remplaçants.
 Art. 37(2) Indemnités de fonction
 Reçoivent une indemnité fixée par un règlement du Conseil d'Etat :
 a) les maîtresses et maîtres chargés d'une maîtrise de classe;
-
 b) les maîtres principaux chargés d'un groupe de classes;
 c) les doyens des écoles ou sections d'école,
 ainsi que les maîtresses et maîtres chargés de toute autre activité spéciale.
@@ -870,7 +873,8 @@ ainsi que les maîtresses et maîtres chargés de toute autre activité spécial
 Titre V(2) Corps enseignant universitaire
 Chapitre I Dispositions générales
 Art. 38(2) Annuités
-1 Le traitement maximal est atteint par des augmentations annuelles, au nombre de 6 au maximum, versées dès la nomination; les augmentations fixées à l'article 2 sont doublées.
+1 Le traitement maximal est atteint par des augmentations annuelles. Elles sont versées dès la nomination. Les six premières augmentations annuelles sont doublées. Les
+augmentations supplémentaires sont accordées conformément à l'article 2.(25)
 Postes partiels
 
 2 Les traitements des postes partiels sont proportionnels à ceux des postes à plein temps.
@@ -886,35 +890,41 @@ l'heure.(5)
 d'école ou de section et aux directeurs de département; aucun professeur ne peut cumuler 2 indemnités.
 4 Le Conseil d'Etat est autorisé, à titre exceptionnel, à dépasser le traitement maximum des professeurs ordinaires dans l'intérêt de l'enseignement et de la recherche, sur préavis du
 collège des recteurs et doyens, pour s'assurer ou pour conserver la collaboration d'un professeur éminent.(11)
-5 Les indemnités prévues aux alinéas 3 et 4 ne peuvent excéder 25% du traitement de la classe 30, position 12.
+5 Les indemnités prévues aux alinéas 3 et 4 ne peuvent excéder 25% du traitement de la classe 30, position 15. (25)
 
 Chapitre II Corps professoral
-Art. 40(11) Traitements
+Art. 40(25) Traitements
 Les traitements des membres du corps professoral sont fixés selon les dispositions suivantes :
 Classe Position
 a) professeurs ordinaires
 
 30
 
-0 à 12
+0 à 15
 
 b) professeurs d'école
 
 27
 
-0 à 12
+0 à 15
 
 c) professeurs adjoints
 
 25
 
-0 à 12
+0 à 15
 
 d) professeurs titulaires
 
 23
 
-0 à 12
+0 à 15
+
+e) professeurs assistants avec prétitularisation conditionnelle
+
+23
+
+0 à 15
 
 Chapitre III Corps des collaborateurs de l'enseignement et de la recherche
 Art. 41(5) Traitements
@@ -976,7 +986,7 @@ i) assistants
 
 2 Le Conseil d'Etat fixe les traitements des différentes catégories d'assistants en tenant compte des grades qu'ils ont obtenus et de la durée des études.
 
-Titre VI(2) Dispositions finales
+Titre VI(2) Dispositions finales et transitoires
 Art. 42(18)
 Art. 43(2) Règlements d'application
 Le Conseil d'Etat prend, par voie de règlements, les dispositions d'exécution de la présente loi.
@@ -985,15 +995,14 @@ Art. 44(2) Clause abrogatoire
 2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l'Etat, ainsi qu'au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée.
 3 La loi accordant une allocation de vie chère aux magistrats et au personnel de l'Etat, ainsi qu'au personnel des établissements hospitaliers, du 30 janvier 1970, est abrogée.
 4 Les articles 44 à 50, 56 et 57 de la loi sur l'université, du 26 mai 1975, sont abrogés.
+
 Art. 45(18) Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1974.
 Art. 46(18)
 Art. 47(5) Dispositions transitoires propres au corps enseignant de l'université
 Les traitements des membres du corps enseignant exerçant, à titre transitoire, une fonction abolie par la révision partielle de la loi sur l'université, du 8 octobre 1981, sont fixés selon les
 dispositions prévues par l'ancien droit :
-
 Classe Position
-
 a) professeurs assistants
 
 25
@@ -1020,7 +1029,7 @@ Date d'adoption Entrée en vigueur
 
 B 5 15
 
-L concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et
+L concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et
 des établissements hospitaliers
 
 21.12.1973
@@ -1046,7 +1055,6 @@ des établissements hospitaliers
 24.11.1988
 22.06.1989
 22.06.1989
-02.11.1990
 
 01.09.1979
 01.01.1981
@@ -1059,6 +1067,9 @@ des établissements hospitaliers
 21.01.1989
 01.09.1989
 01.01.1990
+
+02.11.1990
+
 01.01.1991
 
 13.09.1991
@@ -1081,11 +1092,13 @@ des établissements hospitaliers
 16.05.2003
 26.06.2004
 27.08.2004
+23.03.2007
 
 01.01.2003
 12.07.2003
 24.08.2004
 01.01.2005
+22.05.2007
 
 Modifications :
 
@@ -1110,7 +1123,9 @@ n.t. : intitulé de la loi, 1, ( d. : 6-14
 10. n.t. : 2/1, 14/1
 11. n.t. : 39/4, 40, 41/1a
 12. n.t. : 30/b; a. : 31
-13. n. : 16/3, 20/3; n.t. : 2/3, 16/2, 20/1; a. : 2A
+13. n. : 16/3, 20/3;
+n.t. : 2/3, 16/2, 20/1;
+a. : 2A
 14. n.t. : chap. II du titre II, 14/1;
 a. : 14/3 (d. : 14/4
 15. n. : 14/4-8, 14A;
@@ -1124,11 +1139,10 @@ n.t. : chap. II du titre II, 14/1-3
 22. n.t. : 2/1, 14/3
 23. n.t. : 14/2
 24. n.t. : 1
+25. n.t. : 38/1, 39/5, 40
 
 26-37) 16-24,
 
 14/3)
 
 1/3) 1/2
-
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
