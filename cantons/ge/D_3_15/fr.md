@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 15"
 title: "Loi sur l'imposition des personnes morales"
 lang: "fr"
-version: "2004-12-16"
-source: "https://www.lexfind.ch/tolv/173992/fr"
+version: "2007-05-22"
+source: "https://www.lexfind.ch/tolv/173995/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31293"
 format: "pdf"
 ---
@@ -436,8 +436,7 @@ dissoute.
 2 L'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par la réserve sur l'immeuble et les réserves ouvertes comptabilisées au 31 décembre 1999 est réduit dans la même
 proportion. L'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par les bénéfices d'exploitation non distribués des exercices 2000 à 2003 n'est pas réduit.(4)
 3 La liquidation et le dépôt de la réquisition de radiation de la société immobilière doivent intervenir au plus tard le 31 décembre 2003. (4)
-4 La valeur de transfert de l'immeuble est déclarée par la société sur la formule établie par le département. Le département peut, dans les 60 jours, déterminer une autre valeur. En cas
-de désaccord, la société peut, dans les 30 jours, faire évaluer l'immeuble par la commission d'experts désignée par le Conseil d'Etat.
+4 La valeur de transfert de l'immeuble est déclarée par la société sur la formule établie par le département. Le département peut, dans les 60 jours, déterminer une autre valeur. (6)
 5 Lorsque l'actionnaire acquiert d'une société immobilière d'actionnaires-locataires, en propriété par étage et contre cession de ses droits de participation, la part de l'immeuble dont
 l'usage est lié aux droits cédés, l'impôt sur le bénéfice en capital réalisé par la société est réduit de 75% si la société a été fondée avant le 1 er janvier 1995. En outre, le transfert de
 l'immeuble à l'actionnaire doit être inscrit au Registre foncier au plus tard le 31 décembre 2003. A ces conditions, l'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par la
@@ -449,8 +448,8 @@ aux règles de détermination du bénéfice net imposable et aux taux d'impositi
 demander l'application du nouveau droit.
 Art. 44 Sociétés coopératives immobilières
 Jusqu'au 31 décembre 2000, les sociétés coopératives immobilières que la Confédération soutient selon les articles 51 et 52 de la loi fédérale encourageant la construction et
-
 l'accession à la propriété de logements, du 4 octobre 1974, sont imposées selon les taux d'impôt applicables aux associations, fondations, fonds de placement et autres personnes
+
 morales.
 Art. 45(1) Clauses de réciprocité
 1 L'article 7 n'est applicable que dans le cas où le canton de destination ou de provenance applique des normes analogues.
@@ -478,7 +477,7 @@ Intitulé
 
 D 3 15
 
-L sur l'imposition des personnes morales
+L sur l’imposition des personnes morales
 
 Date d'adoption
 
@@ -502,6 +501,10 @@ Entrée en vigueur
 01.01.2000
 16.12.2004
 
+23.03.2007
+
+22.05.2007
+
 Modifications :
 1. n. : 7/3; n.t. : 30, 45
 2. n.t. : 20, 33
@@ -510,7 +513,6 @@ Modifications :
 5. n. : 21/5-6, 45A;
 n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c;
 a. : 21/3a
+6. n.t. : 42/4
 
 10/3) 10/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
