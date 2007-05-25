@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Vollziehungsverordnung zum Schulgesetz"
 lang: "de"
-version: "2006-12-23"
-source: "https://www.lexfind.ch/tolv/112075/de"
+version: "2007-05-26"
+source: "https://www.lexfind.ch/tolv/112080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ GS 24, 55
 GS 412.11
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.111
 §2
@@ -138,7 +138,7 @@ Fassung gemäss Änderung vom 28. Sept. 2004 (GS 28, 189); in Kraft am 1. Aug. 2
 1)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.111
 2
@@ -220,7 +220,7 @@ d) Schulbus;
 e) zusätzliche Schulangebote gemäss § 19 des Schulgesetzes;
 f) Schulzahnarzt-Dienst gemäss § 43 Abs. 1 des Schulgesetzes.
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.111
 2
@@ -300,7 +300,7 @@ Fassung gemäss Änderung vom 18. Sept. 2001 (GS 27, 201) und 19. Dez. 2006; in 
 resp. 23. Dez. 2006.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.111
 3
@@ -383,7 +383,7 @@ die Zahnpflegemassnahmen an den Schulen.
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.111
 § 21
@@ -469,7 +469,7 @@ a) eine gründliche berufliche Standort-Bestimmung vorzunehmen;
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.111
 b) neue Gedanken und Ideen kennen zu lernen und deren Tauglichkeit für die
@@ -505,8 +505,7 @@ entlasten.
 § 29
 Projektleiter und Fachbeauftragte
 1
-Die Direktion für Bildung und Kultur1) kann im Rahmen des Voranschlagskredites für befristete Aufgaben Projektleiter und Fachbeauftragte
-einsetzen.
+Die Direktion für Bildung und Kultur1) kann im Rahmen des Voranschlagskredites für befristete Aufgaben Projektleiter und Fachbeauftragte einsetzen.
 1)
 
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
@@ -554,7 +553,7 @@ Fassung gemäss § 5 Bst. c) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1.
 Fassung gemäss Änderung vom 9. Juli 2002 (GS 27, 439); in Kraft am 20. Juli 2002.
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.111
 4
@@ -569,6 +568,7 @@ Schlussabrechnung ausbezahlt.
 2
 Die Direktion für Bildung und Kultur1) kann auf Antrag einer Gemeinde
 und nach einer Stellungnahme der Finanzdirektion nach Massgabe der verfügbaren Mittel Teilzahlungen im Umfang bis zu 90 % der getätigten Ausgaben ausrichten.
+
 8. Abschnitt
 
 Weiterführende Schulen
@@ -577,8 +577,11 @@ Beitragsberechtigung
 1
 Die beitragsberechtigten Schularten werden vom Regierungsrat bestimmt.
 2
-Die Direktion für Bildung und Kultur1) bezeichnet die einzelnen Schulen
-und führt darüber ein Verzeichnis.
+Die zuständige Direktion bezeichnet die einzelnen Schulen bzw. die
+Studien- und Lehrgänge und führt darüber ein Verzeichnis:2)
+a) Volkswirtschaftsdirektion: die im Rahmen der Interkantonalen Fachschulvereinbarung von den anderen Vereinbarungskantonen angebotenen
+Studien- und Lehrgänge;
+b) Direktion für Bildung und Kultur: die übrigen weiterführenden Schulen.
 3
 Anspruchsberechtigt sind Absolventen, die gemäss Artikel 23 ff. ZGB
 im Kanton Zug Wohnsitz haben.
@@ -586,6 +589,16 @@ im Kanton Zug Wohnsitz haben.
 Beiträge
 Der Beitrag für eine gleichwertige Ausbildung gemäss § 72 Abs. 4 des
 Schulgesetzes ist so anzusetzen, dass er höchstens dem Schulgeld der Absolventen von vergleichbaren Konkordatsschulen entspricht.
+
+1)
+2)
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss Änderung vom 15. Mai 2007 (GS 29, 199); in Kraft am 26. Mai 2007.
+
+14
+
+412.111
 9. Abschnitt
 
 Privatschulen
@@ -595,27 +608,17 @@ Kantonsbeiträge
 Der Kantonsbeitrag an die Kosten für Kinder, die von der Gemeinde
 zur Erfüllung der Schulpflicht einer Privatschule zugewiesen werden, richtet
 sich nach den Ansätzen in den regierungsrätlichen Ausführungsbestimmungen zur Einweisung von Kindern und Jugendlichen in Sonderschulen vom
-23. Juni 19982).
-1)
-2)
-
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-BGS 412.117
-
-14
-
-412.111
+23. Juni 19981).
 2
-Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 SchulG anbegehren, haben der Direktion für Bildung und Kultur1) bei Beginn des Schuljahres die Namen der Zuger Schüler mit Angabe ihres Wohnortes bekanntzugeben und die Auswirkungen des Kantonsbeitrages auf das Schulgeld nachzuweisen.
+Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 SchulG anbegehren, haben der Direktion für Bildung und Kultur2) bei Beginn des Schuljahres die Namen der Zuger Schüler mit Angabe ihres Wohnortes bekanntzugeben und die Auswirkungen des Kantonsbeitrages auf das Schulgeld nachzuweisen.
 3
-Die Direktion für Bildung und Kultur1) richtet die Kantonsbeiträge im
+Die Direktion für Bildung und Kultur2) richtet die Kantonsbeiträge im
 Rahmen des Voranschlagskredites nach Massgabe der verfügbaren Mittel aus,
 wobei Teilzahlungen möglich sind.
-
 10. Abschnitt
 
 Erwachsenenbildung
-§ 362)
+§ 363)
 Beiträge
 1
 Der Kanton schafft die Rahmenbedingungen für ein vielfältiges, qualitativ hochstehendes Erwachsenenbildungsangebot für alle Bevölkerungsschichten auf kantonaler Ebene, indem er Jahresbeiträge und Projektbeiträge
@@ -629,6 +632,17 @@ c) Veranstaltungen anbietet, die öffentlich zugänglich sind;
 d) zur Zusammenarbeit und zur Koordination mit anderen Anbietern bereit
 ist;
 e) der Kommission Kostenbudgets und -abrechnungen offenlegt.
+BGS 412.117
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
+3)
+Fassung gemäss Änderung vom 25. Juni 2002 (GS 27, 393); in Kraft am 1. Jan. 2003
+1)
+2)
+
+15
+2. A. – 1. 8. 2007 – 2
+
+412.111
 f) eine angemessene Eigenleistung erbringt;
 g) in der Regel privatrechtlich organisiert ist.
 3
@@ -638,16 +652,7 @@ der Unterhaltung oder der Therapie dienen;
 b) die von dritter Seite finanziell massgeblich unterstützt werden;
 c) die Veranstaltungen durchführen, die zu ideellen und/oder finanziellen
 Abhängigkeiten führen können.
-1)
-2)
 
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
-Fassung gemäss Änderung vom 25. Juni 2002 (GS 27, 393); in Kraft am 1. Jan. 2003
-
-15
-2. A. – 1. 1. 2007 – 0
-
-412.111
 § 371)
 Kommission
 1
@@ -666,17 +671,6 @@ Kompetenz
 Die Direktion für Bildung und Kultur4) entscheidet über die Gewährung
 von Kantonsbeiträgen im Rahmen des vom Kantonsrat beschlossenen Budgetkredites.
 
-11. Abschnitt
-
-Übergangs- und Schlussbestimmungen
-§ 39
-Aufgehobene Erlasse
-Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden folgende
-Erlasse aufgehoben:
-a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar)
-vom 28. April 19706);
-b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August
-19797);
 Fassung gemäss Änderung vom 8. April 1997 (GS 25, 563); in Kraft am 1. Jan. 1998.
 Fassung gemäss Änderung der DelV vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
 3)
@@ -685,21 +679,28 @@ Fassung gemäss Änderung vom 25. Juni 2002 (GS 27, 393); in Kraft am 1. Jan. 20
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 5)
 Fassung gemäss Änderung vom 8. April 1997 (GS 25, 563); in Kraft am 1. Jan. 1998.
-6)
-GS 19, 739
-7)
-GS 21, 315
 1)
 2)
 
 16
 
 412.111
+11. Abschnitt
+
+Übergangs- und Schlussbestimmungen
+§ 39
+Aufgehobene Erlasse
+Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden folgende
+Erlasse aufgehoben:
+a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar)
+vom 28. April 19701);
+b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August
+19792);
 c) das Reglement über den schulärztlichen Dienst an den Schulen im Kanton
-Zug vom 29. März 19661);
+Zug vom 29. März 19663);
 d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst
-vom 8. Juli 19862);
-e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 19783).
+vom 8. Juli 19864);
+e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 19785).
 § 40
 Übergangsbestimmungen
 Die Gemeinden haben bis spätestens zu Beginn des Schuljahres 1994/95
@@ -709,12 +710,16 @@ obigen Anforderungen anzupassen.
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 1992 in Kraft.
 
-GS 19, 145
-GS 22, 773
+GS 19, 739
+GS 21, 315
 3)
+GS 19, 145
+4)
+GS 22, 773
+5)
 GS 21, 151
 1)
 2)
 
 17
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
