@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2007-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20070119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20070119-it-pdf-a.pdf"
+version: "2007-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20070529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20070529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 23 gennaio 2007)
+del 2 ottobre 2000 (Stato 29 maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -290,7 +290,8 @@ cirillici).
 6
 
 Nuovo testo giusta il n. I dell’O del DFE del 13 nov. 2006 (RU 2006 4559).
-Vedi anche la modifica del 15 gen. 2007 (RU 2007 171).
+Vedi anche le modifiche del 15 gen. 2007 (RU 2007 171) e del 21 mag. 2007 (RU 2007
+2381).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo dell’all.
 2 nella sua ultima versione aggiornata e le modifiche successive possono essere ottenuti
 presso la Segreteria di Stato dell’economia (SECO), Settore Politica dei controlli
@@ -3897,7 +3898,7 @@ Allegato 330
 30
 
 Introdotto dal n. II cpv. 2 dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogato dal
-n. III al. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
+n. III cpv. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
 
 85
 
