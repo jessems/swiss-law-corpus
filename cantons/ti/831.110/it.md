@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "831.110"
 title: "Regolamento generale della legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/102285/it"
+version: "2007-05-29"
+source: "https://www.lexfind.ch/tolv/102298/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19840"
 format: "pdf"
 ---
@@ -210,6 +210,9 @@ Sono prelevate tasse da fr. 300.-- a fr. 1000.--.
 
 radiazioni non ionizzanti (RORNI)
 Sono prelevate tasse da fr. 300.-- a fr. 5000.--.
+5. Nell’ambito del Regolamento di applicazione dell’Ordinanza federale concernente l’esame
+dell’impatto sull’ambiente (ROEIA)
+Sono prelevate tasse da fr. 300.-- a fr. 10’000.--. 2)
 
 Pubblicato nel BU 2005, 350.
 
@@ -217,3 +220,7 @@ Note:
 1)
 
 Entrata in vigore 1.1.2006 - BU 2005, 341.
+
+2)
+
+Cifra introdotta dal R 20.3.2007; in vigore dal 29.5.2007 - BU 2007, 423.
