@@ -4,8 +4,8 @@ sr: "946.231.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/33"
 title: "Verordnung vom 18. Januar 2006 über Massnahmen gegenüber Usbekistan"
 lang: "de"
-version: "2006-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20060131/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20060131-de-pdf-a.pdf"
+version: "2007-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20070530/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20070530-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.17
 
-vom 18. Januar 2006 (Stand am 31. Januar 2006)
+vom 18. Januar 2006 (Stand am 30. Mai 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -41,10 +41,10 @@ Absätzen 1 und 2 ist verboten.
 
 militärischen Aktivitäten in Usbekistan sowie mit Gütern und Diensten nach den
 Absätzen 1–3 sind verboten.
-5 Das Staatssekretariat für Wirtschaft (seco) kann nach Rücksprache mit den zustän-
+5 Das
 
-digen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten
-Ausnahmen von den Verboten der Absätze 1–4 bewilligen für:
+Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
+zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten Ausnahmen von den Verboten der Absätze 1–4 bewilligen für:
 a.
 
 nichtletale militärische Ausrüstung oder Güter nach Anhang 1, die ausschliesslich für humanitäre oder Schutzzwecke, für Programme der UNO,
@@ -58,8 +58,7 @@ humanitäres Personal;
 
 c.
 
-die Ausrüstung von Angehörigen der Schweizer Armee im Rahmen der
-International Security and Assistance Force (ISAF) in Afghanistan.
+die Ausrüstung von Angehörigen der Schweizer Armee im Rahmen der International Security and Assistance Force (ISAF) in Afghanistan.
 
 AS 2006 189
 1
@@ -91,7 +90,7 @@ Art. 3
 
 Kontrolle und Vollzug
 
-1 Das seco überwacht den Vollzug der Zwangsmassnahmen nach Artikel 1.
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach Artikel 1.
 2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 2.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 
@@ -100,7 +99,7 @@ Art. 4
 Strafbestimmungen
 
 1 Wer gegen Artikel 1 oder 2 verstösst, wird nach Artikel 9 EmbG bestraft.
-2 Verstösse nach Artikel 9 EmbG werden vom seco verfolgt und beurteilt; dieses
+2 Verstösse nach Artikel 9 EmbG werden vom SECO verfolgt und beurteilt; dieses
 
 kann Beschlagnahmungen oder Einziehungen anordnen.
 
@@ -195,8 +194,7 @@ mit einem ballistischen Schutz ausgerüstet wurden, sowie modularer ballistische
 
 17.
 
-Wasserwerfer sowie besonders konstruierte oder besonders geänderte
-Bestandteile hierfür
+Wasserwerfer sowie besonders konstruierte oder besonders geänderte Bestandteile hierfür
 
 18.
 
@@ -215,8 +213,7 @@ Aussenhandel
 19.
 
 Fahrzeuge, die besonders konstruiert oder geändert sind, um zur Abwehr
-von Angreifern unter Strom gesetzt zu werden, sowie für diesen Zweck
-besonders konstruierte oder geänderte Bestandteile
+von Angreifern unter Strom gesetzt zu werden, sowie für diesen Zweck besonders konstruierte oder geänderte Bestandteile
 
 20.
 
@@ -225,8 +222,7 @@ Bestandteile hierfür
 
 21.
 
-Fusseisen, Mehrpersonen-Fesseln, Fesseln und Elektroschock-Gürtel,
-besonders konstruiert für die Fesselung von Menschen, ausgenommen Handschellen, deren grösste Gesamtlänge einschliesslich Kette in geschlossenem
+Fusseisen, Mehrpersonen-Fesseln, Fesseln und Elektroschock-Gürtel, besonders konstruiert für die Fesselung von Menschen, ausgenommen Handschellen, deren grösste Gesamtlänge einschliesslich Kette in geschlossenem
 Zustand 240 mm nicht überschreitet
 
 22.
@@ -251,16 +247,14 @@ Röntgeninspektionsgeräte
 
 25.
 
-elektronische Störgeräte, besonders konstruiert zur Verhinderung der funkferngesteuerten Auslösung behelfsmässiger Sprengvorrichtungen, sowie
-besonders konstruierte Bestandteile hierfür
+elektronische Störgeräte, besonders konstruiert zur Verhinderung der funkferngesteuerten Auslösung behelfsmässiger Sprengvorrichtungen, sowie besonders konstruierte Bestandteile hierfür
 
 26.
 
 Geräte und Ausrüstung, besonders konstruiert zum Auslösen von Explosionen durch elektrische oder sonstige Mittel, einschliesslich Zündvorrichtungen, Sprengkapseln, Zünder, Zündverstärker, Sprengschnüre, sowie besonders konstruierte Bestandteile hierfür, ausgenommen:
 – Geräte und Ausrüstung, besonders konstruiert für den gewerblichen
-Einsatz, wobei der Zweck in der Auslösung solcher Geräte oder Ausrüstungen besteht, die nicht für die Herbeiführung von Explosionen
-bestimmt sind (z.B. Airbag-Füllvorrichtungen, Überspannungsableiter
-an Auslösern von Sprinkleranlagen)
+Einsatz, wobei der Zweck in der Auslösung solcher Geräte oder Ausrüstungen besteht, die nicht für die Herbeiführung von Explosionen bestimmt sind (z.B. Airbag-Füllvorrichtungen, Überspannungsableiter an
+Auslösern von Sprinkleranlagen)
 
 27.
 
@@ -306,16 +300,16 @@ Technologie, die für die aufgeführten Güter erforderlich ist.
 
 Aussenhandel
 
-Anhang 2
+Anhang 24
 (Art. 2 Abs. 1)
 
-Personen, gegen die sich die sich das Ein- und
+Personen, gegen die sich das Ein- und
 Durchreiseverbot richtet
 1.
 
 Name, Vorname: Almatow, Sakirdschan
 Geschlecht: männlich
-Titel, Dienststellung: Innenminister
+Titel, Dienststellung: Ehemaliger Innenminister
 Adresse: Taschkent, Usbekistan
 Geburtsdatum: 10. Oktober 1949
 Geburtsort: Taschkent, Usbekistan
@@ -327,86 +321,56 @@ Staatsangehörigkeit: usbekisch
 Name, Vorname: Mulladschonow, Tochir Ochunowitsch
 Andere Schreibweise des Namens: Mulladschanow
 Geschlecht: männlich
-Titel, Dienststellung: Erster Stellvertretender Innenminister
+Titel, Dienststellung: Ehemaliger Erster Stellvertretender Innenminister
 Adresse: Taschkent, Usbekistan
 Geburtsdatum: 10. Oktober 1950
 Geburtsort: Ferghana, Usbekistan
 Passnummer oder ID-Nummer: Passnummer DA 0003586 (Diplomatenpass), gültig bis 5. November 2009
 Staatsangehörigkeit: usbekisch
+
 3.
-
-Name, Vorname: Gulamow, Kadir Gafurowitsch
-Geschlecht: männlich
-Titel, Dienststellung: Verteidigungsminister
-Adresse: Taschkent, Usbekistan
-Geburtsdatum: 17. Februar 1945
-Geburtsort: Taschkent, Usbekistan
-Passnummer oder ID-Nummer: Passnummer DA 0002284 (Diplomatenpass), gültig bis 24. Oktober 2005
-Staatsangehörigkeit: usbekisch
-
-6
-
-Massnahmen gegenüber Usbekistan
-
-4.
-
-946.231.17
 
 Name, Vorname: Mirsajew, Ruslan
 Geschlecht: männlich
-Titel, Dienststellung: Staatsberater im Nationalen Sicherheitsrat
+Titel, Dienststellung: Verteidigungsminister, ehemaliger Staatsberater im
+Nationalen Sicherheitsrat
 
-5.
-
-Name, Vorname: Begalijew, Saidullo Begalijewitsch
-Geschlecht: männlich
-Titel, Dienststellung: Regionalgouverneur von Andidschan
-
-6.
-
-Name, Vorname: Achmedow, Kossimali
-Geschlecht: männlich
-Titel, Dienststellung: Generalmajor
-
-7.
-
-Name, Vorname: Ergaschew, Ismail Ergaschewitsch
-Geschlecht: männlich
-Titel, Dienststellung: Generalmajor a.D.
-Geburtsdatum: 5. August 1945
-Geburtsort: Vali Aitatschaga, Usbekistan
-Staatsangehörigkeit: usbekisch
-
-8.
+4.
 
 Name, Vorname: Ergaschew, Pawel Islamowitsch
 Geschlecht: männlich
-Titel, Dienststellung: Oberst
+Titel, Dienststellung: Oberst, Kommandant der «Center»-Militärbrigade
 
-9.
+4
+
+6
+
+Fassung gemäss Ziff. I der V des EVD vom 24. Mai 2007 (AS 2007 2427).
+
+Massnahmen gegenüber Usbekistan
+
+5.
+
+946.231.17
 
 Name, Vorname: Mamo, Wladimir Adolfowitsch
 Geschlecht: männlich
-Titel, Dienststellung: Generalmajor
+Titel, Dienststellung: Generalmajor, Stellvertretender Kommandant, Sondereinsatzbrigade des Verteidigungsministeriums
 
-10.
+6.
 
 Name, Vorname: Pak, Gregori
 Geschlecht: männlich
-Titel, Dienststellung: Oberst
+Titel, Dienststellung: Oberst, Kommandant der Schnelleinsatzbrigade des
+Innenministeriums (Einheit 7332)
 
-11.
+7.
 
 Name, Vorname: Tadschijew, Waleri
 Geschlecht: männlich
-Titel, Dienststellung: Oberst
+Titel, Dienststellung: Oberst, Kommandant der autonomen Einheit für Sondereinsätze des Innenministeriums (Einheit 7351)
 
-7
-
-946.231.17
-12.
-
-Aussenhandel
+8.
 
 Name, Vorname: Inojatow, Rustam Raulowitsch
 Geschlecht: männlich
@@ -417,4 +381,10 @@ Geburtsort: Scherabad, Usbekistan
 Passnummer oder ID-Nummer: Passnummer DA 0003171 (Diplomatenpass); ferner Diplomatenpass mit Passnummer 0001892 (war bis 15. September 2004 gültig)
 Staatsangehörigkeit: usbekisch
 
+7
+
+946.231.17
+
 8
+
+Aussenhandel

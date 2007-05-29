@@ -4,15 +4,15 @@ sr: "946.231.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/33"
 title: "Ordonnance du 18 janvier 2006 instituant des mesures à l'encontre de l'Ouzbékistan"
 lang: "fr"
-version: "2006-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20060131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20060131-fr-pdf-a.pdf"
+version: "2007-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20070530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20070530-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.17
 Ordonnance
 instituant des mesures à l’encontre de l’Ouzbékistan
-du 18 janvier 2006 (Etat le 31 janvier 2006)
+du 18 janvier 2006 (Etat le 30 mai 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur les embargos (LEmb)1,
@@ -38,13 +38,12 @@ accessoires et pièces de rechange, sont interdits.
 l’annexe 1 susceptibles d’être utilisés à des fins de répression interne sont interdits.
 3 La fourniture d’assistance technique, de services de courtage et d’autres services
 
-liés aux activités militaires en Ouzbékistan ainsi qu’à la mise à disposition, la fabrication, l’entretien et l’utilisation des biens cités aux al. 1 et 2 est interdite.
+liés aux activités militaires en Ouzbékistan ainsi qu’à la mise à disposition, la fabrication, l’entretien et l’utilisation des biens cités aux al. 1 et 2 sont interdits.
 4 La fourniture et le courtage d’un financement en rapport avec des activités militai-
 
 res en Ouzbékistan et des biens et services cités aux al. 1 à 3 sont interdits.
-5 Le
+5 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des offices
 
-Secrétariat d’Etat à l’économie (seco) peut, après consultation des offices
 compétents du Département fédéral des affaires étrangères, autoriser des exceptions
 aux interdictions prévues aux al. 1 à 4 pour:
 a.
@@ -98,7 +97,7 @@ Art. 3
 
 Contrôle et exécution
 
-1 Le seco surveille l’exécution des mesures de coercition prévues à l’art. 1.
+1 Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 1.
 2 L’ODM
 
 surveille l’exécution de l’interdiction d’entrée et de transit prévue à
@@ -113,7 +112,7 @@ Dispositions pénales
 1 Quiconque viole les dispositions des art. 1 ou 2 est puni conformément à l’art. 9
 
 LEmb.
-2 Le seco poursuit et juge les infractions au sens de l’art. 9 LEmb; il peut ordonner
+2 Le SECO poursuit et juge les infractions au sens de l’art. 9 LEmb; il peut ordonner
 
 des saisies ou des confiscations.
 
@@ -322,19 +321,19 @@ Logiciels spécialement conçus et technologies requises pour tous les articles
 
 Commerce extérieur
 
-Annexe 2
+Annexe 24
 (art. 2, al. 1)
 
 Personnes visées par l’interdiction d’entrée et de transit
 1.
 
 Nom, prénom: Almatov, Zakirjon
-Sexe: Masculin
-Titre, fonction: Ministre de l’intérieur
+Sexe: masculin
+Titre, fonction: ancien ministre de l’intérieur
 Adresse: Tachkent, Ouzbékistan
 Date de naissance: 10 octobre 1949
 Lieu de naissance: Tachkent, Ouzbékistan
-Numéro de passeport ou de carte d’identité: Passeport diplomatique numéro
+Numéro de passeport ou de carte d’identité: passeport diplomatique numéro
 DA 0002600
 Nationalité: Ouzbek
 
@@ -342,99 +341,72 @@ Nationalité: Ouzbek
 
 Nom, prénom: Moullajonov, Takhir Okhunovitch
 Autre graphie de son nom: Moullajanov
-Sexe: Masculin
-Titre, fonction: Premier vice-ministre de l’intérieur
+Sexe: masculin
+Titre, fonction: ancien premier vice-ministre de l’intérieur
 Adresse: Tachkent, Ouzbékistan
 Date de naissance: 10 octobre 1950
 Lieu de naissance: Ferghana, Ouzbékistan
-Numéro de passeport ou de carte d’identité: Passeport diplomatique numéro
-DA 0003586 venant à expiration le 5.11.2009
+Numéro de passeport ou de carte d’identité: passeport diplomatique numéro
+DA 0003586 venant à expiration le 5 novembre 2009
 Nationalité: Ouzbek
 
 3.
 
-Nom, prénom: Goulamov, Kadyr Gafourovitch
-Sexe: Masculin
-Titre, fonction: Ministre de la défense
-Adresse: Tachkent, Ouzbékistan
-Date de naissance: 17 février 1945
-Lieu de naissance: Tachkent, Ouzbékistan
-Numéro de passeport ou de carte d’identité: Passeport diplomatique numéro
-DA 0002284 venant à expiration le 24.10.2005
-Nationalité: Ouzbek
-
-6
-
-Mesures à l'encontre de l'Ouzbékistan
+Nom, prénom: Mirzaev, Ruslan
+Sexe: masculin
+Titre, fonction: ministre de la défense, ancien conseiller au Conseil de sécurité nationale
 
 4.
 
-946.231.17
+Nom, prénom: Ergachev, Pavel Islamovitch
+Sexe: masculin
+Titre, fonction: colonel, commandant de la brigade «Centre»
 
-Nom, prénom: Mirzaev, Rouslan
-Sexe: Masculin
-Titre, fonction: Conseiller, secrétaire du Conseil de sécurité nationale
+4
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 24 mai 2007 (RO 2007 2427).
+
+Mesures à l'encontre de l'Ouzbékistan
 
 5.
 
-Nom, prénom: Begaliyev, Saidullo Begaliyevitch
-Sexe: Masculin
-Titre, fonction: Gouverneur régional d’Andijan
+946.231.17
+
+Nom, prénom: Mamo, Vladimir Adolfovitch
+Sexe: masculin
+Titre, fonction: général de division, commandant adjoint, brigade des forces
+spéciales du ministère de la défense
 
 6.
 
-Nom, prénom: Akhmedov, Kossimali
-Sexe: Masculin
-Titre, fonction: Général de division
+Nom, prénom: Pak, Gregori
+Sexe: masculin
+Titre, fonction: colonel, commandant de la brigade de réaction rapide du ministère de l’intérieur (unité 7332)
 
 7.
 
-Nom, prénom: Ergachev, Ismail Ergachevitch
-Sexe: Masculin
-Titre, fonction: Général de division (retraité)
-Date de naissance: 5 août 1945
-Lieu de naissance: Vali Aitachaga, Ouzbékistan
-Nationalité: Ouzbek
+Nom, prénom: Tadjiev, Valeri
+Sexe: masculin
+Titre, fonction: colonel, commandant du détachement autonome des forces
+spéciales du ministère de l’intérieur (unité 7351)
 
 8.
 
-Nom, prénom: Ergachev, Pavel Islamovitch
-Sexe: Masculin
-Titre, fonction: Colonel
-
-9.
-
-Nom, prénom: Mamo, Vladimir Adolfovitch
-Sexe: Masculin
-Titre, fonction: Général de division
-
-10.
-
-Nom, prénom: Pak, Gregori
-Sexe: Masculin
-Titre, fonction: Colonel
-
-11.
-
-Nom, prénom: Tadjiev, Valeri
-Sexe: Masculin
-Titre, fonction: Colonel
+Nom, prénom: Inoyatov, Roustam Raoulovitch
+Sexe: masculin
+Titre, fonction: président du SNB (service de sécurité nationale)
+Adresse: Tachkent, Ouzbékistan
+Date de naissance: 22 juin 1944
+Lieu de naissance: Cherabad, Ouzbékistan
+Numéro de passeport ou de carte d’identité: passeports diplomatiques numéros DA 0003171 et 0001892, le dernier étant venu à expiration le 15 septembre 2004
+Nationalité: Ouzbek
 
 7
 
 946.231.17
-12.
-
-Commerce extérieur
-
-Nom, prénom: Inoyatov, Roustam Raoulovitch
-Sexe: Masculin
-Titre, fonction: Président du SNB (service de sécurité nationale)
-Adresse: Tachkent, Ouzbékistan
-Date de naissance: 22 juin 1944
-Lieu de naissance: Cherabad, Ouzbékistan
-Numéro de passeport ou de carte d’identité: Passeports diplomatiques numéros DA 0003171 et 0001892, le dernier étant venu à expiration le
-15.9.2004
-Nationalité: Ouzbek
 
 8
+
+Commerce extérieur
