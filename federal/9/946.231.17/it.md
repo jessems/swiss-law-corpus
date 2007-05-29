@@ -4,15 +4,15 @@ sr: "946.231.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/33"
 title: "Ordinanza del 18 gennaio 2006 che istituisce provvedimenti nei confronti dell'Uzbekistan"
 lang: "it"
-version: "2006-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20060131/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20060131-it-pdf-a.pdf"
+version: "2007-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20070530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20070530-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.17
 Ordinanza
 che istituisce provvedimenti nei confronti dell’Uzbekistan
-del 18 gennaio 2006 (Stato 31 gennaio 2006)
+del 18 gennaio 2006 (Stato 30 maggio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sugli embarghi (LEmb),
@@ -37,10 +37,10 @@ manutenzione e l’utilizzazione di beni di cui ai capoversi 1 e 2.
 4 Sono vietate la fornitura e la mediazione di un finanziamento connesso con attività
 
 militari in Uzbekistan nonché con beni e servizi di cui ai capoversi 1–3.
-5 Il Segretariato di Stato dell’economia (Seco) può, d’intesa con i competenti uffici
+5 La Segretariato di Stato dell’economia (SECO)2 può, d’intesa con i competenti
 
-del Dipartimento federale degli affari esteri, autorizzare deroghe ai divieti di cui ai
-capoversi 1–4 per:
+uffici del Dipartimento federale degli affari esteri, autorizzare deroghe ai divieti di
+cui ai capoversi 1–4 per:
 a.
 
 equipaggiamenti militari non letali o beni menzionati all’allegato 1 esclusivamente destinati a scopi umanitari o di protezione, a programmi dell’ONU,
@@ -60,6 +60,10 @@ dell’International Security and Assistance Force (ISAF).
 RU 2006 189
 1
 RS 946.231
+2
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
+stato tenuto conto in tutto il presente testo
 
 1
 
@@ -68,8 +72,8 @@ RS 946.231
 Commercio con l'estero
 
 6
-Sono fatte salve le disposizioni della legge del 13 dicembre 19962 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19963 sul materiale bellico.
+Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico.
 
 Art. 2
 
@@ -90,7 +94,7 @@ Art. 3
 
 Controllo ed esecuzione
 
-1 Il Seco sorveglia l’esecuzione delle misure coercitive di cui all’articolo 1.
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 1.
 2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 2.
 3 Il controllo al confine incombe all’Amministrazione federale delle dogane.
 
@@ -101,16 +105,16 @@ Disposizioni penali
 1 Chiunque viola gli articoli 1 o 2 della presente ordinanza è punito conformemente
 
 all’articolo 9 LEmb.
-2 Le infrazioni di cui all’articolo 9 LEmb sono perseguite e giudicate dal Seco; esso
+2 Le infrazioni di cui all’articolo 9 LEmb sono perseguite e giudicate dalla SECO;
 
-può ordinare sequestri o confische.
+esso può ordinare sequestri o confische.
 
 Sezione 3: Entrata in vigore
 Art. 5
 La presente ordinanza entra in vigore il 31 gennaio 2006.
 
-2
 3
+4
 
 2
 
@@ -309,7 +313,7 @@ sopraelencate.
 
 Commercio con l'estero
 
-Allegato 2
+Allegato 25
 (art. 2 cpv. 1)
 
 Persone interessate dal divieto di entrata e di transito
@@ -317,7 +321,7 @@ Persone interessate dal divieto di entrata e di transito
 
 Cognome, nome: Almatov, Zakirjan
 Sesso: maschile
-Titolo, funzione: ministro dell’interno
+Titolo, funzione: ex ministro dell’interno
 Indirizzo: Tashkent, Uzbekistan
 Data di nascita: 10 ottobre 1949
 Luogo di nascita: Tashkent, Uzbekistan
@@ -330,99 +334,74 @@ Nazionalità: usbeco
 Cognome, nome: Mullajonov, Tokhir Okhunovich
 Altra grafia del cognome: Mullajonov
 Sesso: maschile
-Titolo, funzione: primo viceministro dell’interno
+Titolo, funzione: ex primo viceministro dell’interno
 Indirizzo: Tashkent, Uzbekistan
 Data di nascita: 10 ottobre 1950
 Luogo di nascita: Ferghana, Uzbekistan
 Numero del passaporto o della carta d’identità: passaporto diplomatico
 numero DA 0003586 valido fino al 5 novembre 2009
 Nazionalità: usbeco
+
 3.
-
-Cognome, nome: Gulamov, Kadir Gafurovich
-Sesso: maschile
-Titolo, funzione: ministro della difesa
-Indirizzo: Tashkent, Uzbekistan
-Data di nascita: 17 febbraio 1945
-Luogo di nascita: Tashkent, Uzbekistan
-Numero del passaporto o della carta d’identità: passaporto diplomatico
-numero DA 0002284 valido fino al 24 ottobre 2005
-Nazionalità: usbeco
-
-6
-
-Provvedimenti nei confronti dell’Uzbekistan
-
-4.
-
-946.231.17
 
 Cognome, nome: Mirzaev, Ruslan
 Sesso: maschile
-Titolo, funzione: consigliere di stato presso il Consiglio per la sicurezza
-nazionale
+Titolo, funzione: ministro della Difesa, ex consigliere di stato presso il Consiglio di sicurezza nazionale
 
-5.
-
-Cognome, nome: Begaliyev, Saidullo Begaliyevich
-Sesso: maschile
-Titolo, funzione: governatore regionale dell’Andizhan
-
-6.
-
-Cognome, nome: Akhmedov, Kossimali
-Sesso: maschile
-Titolo, funzione: maggiore generale
-
-7.
-
-Cognome, nome: Ergashev, Ismail Ergashevitch
-Sesso: maschile
-Titolo, funzione: maggiore generale (a riposo)
-Data di nascita: 5 agosto 1945
-Luogo di nascita: Vali Aitatschaga, Uzbekistan
-Nazionalità: usbeco
-
-8.
+4.
 
 Cognome, nome: Ergashev, Pavel Islamovich
 Sesso: maschile
-Titolo, funzione: colonnello
+Titolo, funzione: colonnello, comandante della brigada «Centro»
 
-9.
+5
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFE del 24 mag. 2007 (RU 2007 2427).
+
+Provvedimenti nei confronti dell’Uzbekistan
+
+5.
+
+946.231.17
 
 Cognome, nome: Mamo, Vladimir Adolfovich
 Sesso: maschile
-Titolo, funzione: maggiore generale
+Titolo, funzione: generale maggiore, vicecomandante, brigata delle Forze
+speciali del Ministero della difesa
 
-10.
+6.
 
 Cognome, nome: Pak, Gregori
 Sesso: maschile
-Titolo, funzione: colonnello
+Titolo, funzione: colonnello, comandante della brigata di reazione rapida del
+ministero dell’Interno (unità 7332)
 
-11.
+7.
 
 Cognome, nome: Tadzhiev, Valeri
 Sesso: maschile
-Titolo, funzione: colonnello
+Titolo, funzione: colonnello, comandante del distaccamento autonome delle
+forze speciali del ministero dell’Interno (unità 7351)
+
+8.
+
+Cognome, nome: Inoyatov, Rustam Raulovich
+Sesso: maschile
+Titolo, funzione: capo dell’SNB (servizio di sicurezza nazionale)
+Indirizzo: Tashkent, Uzbekistan
+Data di nascita: 22 giugno 1944
+Luogo di nascita: Sherabad, Uzbekistan
+Numero del passaporto o della carta d’identità: passaporto diplomatico
+numero DA 0003171; inoltre passaporto diplomatico numero 0001892 (già
+valido fino al 15 settembre 2004)
+Nazionalità: usbeco
 
 7
 
 946.231.17
-12.
-
-Commercio con l'estero
-
-Cognome, nome: Inoyatov, Rustam Raulovich
-Sesso: maschile
-Titolo, funzione: capo dell’SNB (Servizio per la sicurezza nazionale)
-Indirizzo: Tashkent, Uzbekistan
-Data di nascita: 22 giugno 1944
-Luogo di nascita: Scherabad, Uzbekistan
-Numero del passaporto o della carta d’identità: passaporto diplomatico
-numero DA 0003171; inoltre passaporto diplomatico numero 0001892 (già
-valido fino al 15 settembre 2004).
-Nazionalità: usbeco
 
 8
+
+Commercio con l'estero
