@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "J 1 05.01"
-title: "Règlement d'application de la loi sur l'inspection et les relations du travail"
+title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2007-02-20"
-source: "https://www.lexfind.ch/tolv/174486/fr"
+version: "2007-05-31"
+source: "https://www.lexfind.ch/tolv/174488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
 
-Règlement d'application de la loi sur l'inspection
+Règlement d’application de la loi sur l'inspection
 et les relations du travail (RIRT)
 
 J 1 05.01
@@ -18,8 +18,8 @@ Tableau historique
 du 23 février 2005
 (Entrée en vigueur : 3 mars 2005)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : loi sur le travail);
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : loi sur le travail);
 vu l'ordonnance 1 relative à la loi sur le travail (OLT1), du 10 mai 2000;
 vu l'ordonnance 2 relative à la loi sur le travail (OLT2), du 10 mai 2000;
 vu l'ordonnance 3 relative à la loi sur le travail (OLT3), du 18 août 1993;
@@ -74,7 +74,7 @@ Tout accident ou autre sinistre au sein d'une entreprise, ayant nécessité l'in
 Art. 8 Autorités fédérales
 La commission de coordination, au sens de l'article 5 alinéa 2 de la loi, est la Commission fédérale de coordination pour la sécurité au travail (CFST).
 
-Section 2 Approbation des plans et autorisation d'exploiter
+Section 2 Approbation des plans et autorisation d’exploiter
 Art. 9 Coordination
 1 L'article 3A de la loi sur les constructions et installations diverses, du 14 avril 1988, (ci-après : loi sur les constructions) est applicable.
 2 Dans les autres cas, les différentes autorités désignent préalablement l'autorité directrice, conformément aux législations en vigueur.
@@ -100,7 +100,7 @@ pour les entreprises non industrielles ainsi que pour les entreprises soumises u
 2 Conformément à l'article 9, alinéa 4, du règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, le département des constructions et des
 technologies de l'information(2) ne prend en considération une requête en autorisation de construire que lorsque les plans portent le visa d'approbation de l'office.
 3 L'office examine les plans et, s'il s'agit d'entreprises industrielles ou assimilées, au sens de l'article 1, alinéa 2, OLT4, requiert les préavis nécessaires, conformément à l'article 7,
-alinéa 1, de la loi fédérale dans l'industrie, l'artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : loi sur le travail).
+alinéa 1, de la loi fédérale dans l’industrie, l’artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : loi sur le travail).
 4 S'il accepte les plans, l'office y appose son visa d'approbation et communique sa décision au requérant.
 5 Lorsqu'une entreprise n'est pas soumise à la loi sur le travail, mais uniquement à la loi sur l'assurance-accidents, ou lorsque la demande porte sur des locaux non attribués, l'office
 peut assortir son visa d'approbation de réserves ou de recommandations.
@@ -116,7 +116,7 @@ Art. 14 Prévention incendie
 1 Afin de garantir la protection des travailleurs, les compétences de l'office en matière de prévention incendie se limitent au contrôle du respect :
 a) des dispositions y relatives de l'ordonnance 4 relative à la loi sur le travail ainsi que des articles 36 et 40 OPA, s'agissant des entreprises industrielles ou assimilées, au sens
 de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique de la sécurité civile dépendant du département des constructions et des technologies de l'information;(4)
-b) des articles 36 et 40 OPA uniquement, s'agissant des entreprises non-industrielles ou soumises à la loi sur l'assurance-accidents uniquement (mesures de protection des
+b) des articles 36 et 40 OPA uniquement, s'agissant des entreprises non-industrielles ou soumises à la loi sur l’assurance-accidents uniquement (mesures de protection des
 travailleurs contre un danger d'explosion ou d'incendie, accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs).
 2 Les compétences du département des constructions et des technologies de l'information (2) ainsi que celles du département des institutions (2) sont réservées pour le surplus.
 Art. 15 Autorisation d'exploiter
@@ -196,8 +196,8 @@ récipients de vapeur, du 9 avril 1925, et 17 de l'ordonnance concernant l'insta
 2 Les demandes concernant les générateurs et les récipients de vapeur ou sous pression pour l'air, l'eau ou la vapeur d'eau sont transmises à l'ASIT.
 3 Les demandes concernant tout autre fluide de remplissage, relatives à une entreprise industrielle, sont transmises au seco, soit pour lui l'Inspection fédérale du travail (IFT).
 4 Les demandes concernant tout autre fluide de remplissage, relatives à une entreprise non industrielle, sont transmises à la CNA.
-5 La CNA est compétente pour statuer sur la demande émanant d'une entreprise non industrielle ou soumise à la loi sur l'assurance-accidents ; une copie de sa décision est adressée à
-l'office.
+5 La CNA est compétente pour statuer sur la demande émanant d’une entreprise non industrielle ou soumise à la loi sur l’assurance-accidents ; une copie de sa décision est adressée à
+l’office.
 6 Dans les autres cas, la CNA transmet le dossier à l'office, lequel est compétent pour statuer sur la demande, en mentionnant toute réserve utile, le cas échéant.
 Art. 25 Inspection
 1 L'ASIT est l'autorité chargée de l'inspection et de l'exécution de l'ordonnance concernant l'établissement et l'exploitation des générateurs de vapeur et des récipients de vapeur, du 9
@@ -209,7 +209,7 @@ Art. 26 Règlements d'entreprise
 2 Les entreprises non industrielles peuvent établir un règlement d'entreprise, conformément aux articles 37 à 39 LTr, ainsi que 67 et 68 OLT1.
 3 L'employeur peut convenir par écrit du texte du règlement avec une délégation librement élue par les travailleurs, ou l'établir de son propre chef en respectant la procédure prévue par
 l'article 67 OLT1.
-4 Le règlement doit être soumis à l'office qui en contrôle la compatibilité avec la loi. Si l'office constate une incompatibilité, il rend une décision invitant l'entreprise à le modifier.
+4 Le règlement doit être soumis à l’office qui en contrôle la compatibilité avec la loi. Si l’office constate une incompatibilité, il rend une décision invitant l’entreprise à le modifier.
 5 L'employeur doit fournir à l'office :
 a) le règlement contresigné par un représentant de la délégation élue, ou
 b) le règlement établi unilatéralement, accompagné des commentaires des travailleurs. Dans ce dernier cas, l'employeur doit démontrer que le règlement a été communiqué aux
@@ -241,8 +241,8 @@ d) du règlement sur la protection contre le bruit et les vibrations, du 12 fév
 e) de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, pour les situations non soumises à la demande d'autorisation de construire, telles que le changement
 d'installations à l'intérieur d'une entreprise.
 Art. 31 Préavis rendus par l'office
-L'office émet les préavis qui relèvent de sa compétence dans les procédures relatives :
-a) aux autorisations concernant les laboratoires d'analyses médicales ou de fabrication de produits destinés à la recherche ou à l'analyse médicale, au sens de l'article 101 de la
+L’office émet les préavis qui relèvent de sa compétence dans les procédures relatives :
+a) aux autorisations concernant les laboratoires d’analyses médicales ou de fabrication de produits destinés à la recherche ou à l’analyse médicale, au sens de l’article 101 de la
 loi sur la santé, du 7 avril 2006;(3)
 b) aux études d'impact sur l'environnement, au sens du règlement d'application de l'ordonnance fédérale relative à l'étude d'impact sur l'environnement, du 11 avril 2001;
 c) aux législations mentionnées dans le règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour
@@ -340,7 +340,7 @@ c) les déclarations de sinistre.
 
 Section 3 Conventions collectives de travail
 Art. 43 Compétences fédérales
-Les décisions de caractère intercantonal ou fédéral sont du ressort du Conseil fédéral (art. 7, al. 1, de la loi fédérale permettant d'étendre le champ d'application de la convention
+Les décisions de caractère intercantonal ou fédéral sont du ressort du Conseil fédéral (art. 7, al. 1, de la loi fédérale permettant d’étendre le champ d’application de la convention
 collective de travail, du 28 septembre 1956).
 Art. 44 Compétences du Conseil d'Etat
 Le Conseil d'Etat prononce les décisions d'extension de caractère cantonal.
@@ -459,7 +459,7 @@ Art. 61 Diffusion des données publiques
 4 L'utilisation de listes équivalant à l'essentiel de la base de données à des fins commerciales est prohibée, sous peine des sanctions prévues par l'article 46 de la loi.
 Art. 62 Diffusion des données non publiques
 1 Ne sont pas publiques les données mentionnées à l'article 59, lettres o à q.
-2 L'office peut communiquer librement les données non publiques au sein du département de la solidarité et de l'emploi (2) et du département de l'économie et de la santé. (2)
+2 L'office peut communiquer librement les données non publiques au sein du département de la solidarité et de l’emploi (2) et du département de l'économie et de la santé. (2)
 3 Le Conseil d'Etat peut, sur demande, autoriser la communication d'informations non publiques, dans les limites de la loi sur les informations traitées automatiquement par ordinateur,
 du 17 décembre 1981, et de son règlement d'exécution, du 22 décembre 1982.
 Art. 63 Mesures de sécurité
@@ -479,7 +479,9 @@ Section 1 Emoluments et indemnisations
 Art. 66 Dispositions générales
 1 L'office peut percevoir des émoluments et indemnités pour toute prestation effectuée ou sanction infligée en application de la loi et du présent règlement.
 2 Pour ce faire, il applique les articles 67 à 72 du présent règlement.
-3 Pour le surplus, l'office applique par analogie le règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal, du 30 mars 1994.
+3 Pour le surplus, l'office applique par analogie le règlement sur les émoluments du service cantonal de protection de l'air, du 23 mai 2007, s'agissant notamment des enquêtes, des
+inspections et des contrôles effectués, respectivement des décisions rendues en vertu de la loi et du présent règlement. Le règlement sur les émoluments du service cantonal de
+toxicologie industrielle et de protection contre les pollutions intérieures, du 23 mai 2007, est applicable par analogie pour les analyses de laboratoire.(6)
 4 Les émoluments relatifs aux amendes administratives ou pénales sont, selon le stade de la procédure, les suivants :
 a)
 
@@ -737,8 +739,8 @@ poursuite pour dettes et faillite, du 11 avril 1889.
 2 Le recouvrement s'effectue conformément à la loi fédérale sur la poursuite pour dettes et faillite, du 11 avril 1889, et aux traités internationaux en vigueur, le cas échéant.
 Art. 75 Amendes administratives
 1 L'amende prévue par l'article 46 de la loi peut être infligée à toute personne qui, de quelque manière que ce soit, entrave ou tente d'entraver la mission de l'autorité compétente.
-2 L'employeur répond solidairement des comportements adoptés par ses travailleurs ou ses auxiliaires.
 
+2 L'employeur répond solidairement des comportements adoptés par ses travailleurs ou ses auxiliaires.
 3 Lorsque l'enquête rendrait nécessaire à l'égard des personnes punissables selon l'alinéa 1 des mesures d'instruction hors de proportion avec la peine encourue, il est loisible de
 renoncer à poursuivre ces personnes et de condamner à leur place au paiement de l'amende la personne morale, la société en nom collectif ou en commandite ou l'entreprise
 individuelle.
@@ -774,7 +776,7 @@ Intitulé
 
 J 1 05.01
 
-R d’application de la loi sur l'inspection et les relations du travail (RIRT)
+R d’application de la loi sur l'inspection et les relations du travail
 
 Date d'adoption
 
@@ -789,12 +791,14 @@ Entrée en vigueur
 22.08.2006
 13.12.2006
 20.02.2007
+23.05.2007
 
 23.02.2006
 30.05.2006
 01.09.2006
 01.01.2007
 20.02.2007
+31.05.2007
 
 Modifications :
 1. n.t. : 38/1a, 39
@@ -802,5 +806,4 @@ Modifications :
 3. n.t. : 31/a
 4. n.t. : 14/1a
 5. a. : 52/c
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n.t. : 66/3
