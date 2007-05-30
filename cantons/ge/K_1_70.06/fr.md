@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l'environnement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/175017/fr"
+version: "2007-05-31"
+source: "https://www.lexfind.ch/tolv/175020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement d'application des dispositions
 fédérales relatives à la protection contre les
 accidents majeurs et les organismes dangereux
 pour l'environnement
+(RaPAM)
 
 K 1 70.06
 
@@ -21,7 +22,7 @@ du 21 août 2001
 (Entrée en vigueur : 25 décembre 2001)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci-après : LPE);
+vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci‑après : LPE);
 vu l'ordonnance fédérale sur la protection contre les accidents majeurs, du 27 février 1991 (ci-après : OPAM);
 vu l'ordonnance fédérale sur l'utilisation des organismes en milieu confiné, du 25 août 1999 (ci-après : OUC);
 vu l'ordonnance fédérale sur l'utilisation d'organismes dans l'environnement, du 25 août 1999 (ci-après : ODE);
@@ -99,8 +100,8 @@ i) de coordonner le prononcé de décisions, dans les cas où plusieurs autorit�
 j) de se prononcer, dans le cadre des études d'impact sur l'environnement (EIE), sur les aspects liés à la protection contre les accidents majeurs;
 k) de recevoir ou requérir les rapports sur les accidents majeurs survenus dans des entreprises et d'informer les autorités concernées (art. 11, al. 3 et 4, OPAM);
 l) de fournir périodiquement à l'office fédéral de l'environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM;
-m) de renseigner, sur demande, la direction de l'aménagement du territoire dans le cadre de la coordination prévue par l'article 8 de la loi fédérale sur l'aménagement du
 
+m) de renseigner, sur demande, la direction de l'aménagement du territoire dans le cadre de la coordination prévue par l'article 8 de la loi fédérale sur l'aménagement du
 territoire, en ce qui concerne l'implantation de nouvelles installations soumises à l'OPAM dans des zones à forte densité de population (zones d'habitation, centres commerciaux,
 stades de sport, etc.), ainsi que l'utilisation des zones à bâtir dans le voisinage d'installations existantes soumises à l'OPAM.(3)
 Art. 9 Autres attributions en matière de risque
@@ -214,9 +215,10 @@ b)
 
 1000 F à 3000 F
 
-3 Le règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal, du 30 mars 1994, est applicable par analogie, s'agissant notamment des
-enquêtes, des inspections et des contrôles effectués, respectivement des décisions rendues en vertu du présent règlement.
-4 Il en va de même des tarifs applicables pour les analyses de laboratoires.
+3 Le règlement sur les émoluments du service cantonal de protection de l'air, du 23 mai 2007, est applicable par analogie, s'agissant notamment des enquêtes, des inspections et des
+contrôles effectués, respectivement des décisions rendues en vertu du présent règlement. (6)
+4 Le règlement sur les émoluments du service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures, du 23 mai 2007, est applicable par analogie pour les
+analyses de laboratoire.(6)
 Art. 21 Mesures provisionnelles, exécution forcée et sanctions
 1 Si les contrôles révèlent des situations illicites, les autorités compétentes arrêtent les mesures nécessaires en impartissant des délais appropriés.
 2 Si, dans le délai imparti, le détenteur n'applique pas, après avertissement, les mesures qui lui sont imposées, celles-ci seront appliquées d'office et à ses frais.
@@ -252,12 +254,14 @@ vigueur
 05.04.2006
 22.08.2006
 13.12.2006
+23.05.2007
 
 03.03.2005
 28.02.2006
 13.04.2006
 01.09.2006
 01.01.2007
+31.05.2007
 
 Modifications :
 1. n.t. : 11/1a
@@ -265,5 +269,4 @@ Modifications :
 3. n.t. : 2/1, 4, 8/m, 18/1e
 4. n.t. : 11/1d
 5. n.t. : 4/1, 12/1, 13 phr. 1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n.t. : 20/3, 20/4
