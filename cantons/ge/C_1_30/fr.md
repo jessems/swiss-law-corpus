@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2007-05-22"
-source: "https://www.lexfind.ch/tolv/169687/fr"
+version: "2007-05-31"
+source: "https://www.lexfind.ch/tolv/169690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
 
 Loi sur l'université
+(LU)
 
 C 1 30
 
@@ -92,6 +93,7 @@ fondamentaux de l'enseignement et de la recherche.
 matériels et financiers dont elle dispose.
 4 En particulier, les membres du corps enseignant, dans les limites de leur statut et des programmes d'enseignement et de recherche des subdivisions dans lesquelles ils enseignent,
 peuvent concevoir leur enseignement et leur recherche selon les exigences de leur pensée scientifique.
+
 5 De même les étudiants peuvent, compte tenu des programmes d'étude établis par l'université, choisir librement les études qu'ils veulent entreprendre.
 
 Chapitre III(23) Relations avec l'Etat, la Confédération, les cantons et d'autres organismes et collectivités
@@ -179,8 +181,8 @@ e) la faculté de droit;
 f) la faculté de psychologie et des sciences de l'éducation;
 g) l'institut d'architecture.(13)
 6 En outre, la faculté autonome de théologie protestante est rattachée à l'université et, sous réserve des dispositions spéciales qui la concernent, est soumise à la présente loi et aux
-règlements.(13)
 
+règlements.(13)
 Art. 18 Sections et départements
 1 La section groupe en une unité administrative intermédiaire plusieurs disciplines apparentées, complémentaires ou connexes.
 2 Lorsque cela se justifie, elle peut être subdivisée en départements dont elle coordonne les activités et administre les services communs.
@@ -262,8 +264,8 @@ celle de l'activité professorale correspondante.(25)
 toute résiliation des rapports de service par les Hôpitaux universitaires de Genève, conformément à la loi sur les établissements publics médicaux.(25)
 6 Les prestations des membres du corps professoral exerçant simultanément des fonctions hospitalières sont soumises à une procédure d'appréciation hospitalo-universitaire définie
 conjointement par l'université et les Hôpitaux universitaires de Genève. (25)
-7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion. (25)
 
+7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion. (25)
 Art. 26A(11) Règle de préférence et objectifs quantifiés
 1 A qualifications scientifiques et pédagogiques équivalentes, la préférence est donnée à la personne qui appartient au sexe sous-représenté.
 2 Afin de réaliser l'égalité des chances entre femmes et hommes, l'université se fixe, par période de 4 ans, des objectifs quantifiés par faculté et école pour chaque catégorie
@@ -343,9 +345,13 @@ sur l'information du public et l'accès aux documents, du 5 octobre 2001, ne leu
 2 L'obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l'article 320 du code pénal.
 4 L'article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
+
 5 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est le rectorat, et, en ce qui concerne les membres du rectorat, le Conseil
 d'Etat.
-
+Art. 32B(27) Protection de la personnalité
+1 Il est veillé à la protection de la personnalité des membres du corps enseignant, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
+2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
+3 Les modalités sont fixées par règlement.
 Art. 33 Droit de recours
 1 Sous réserve des dispositions des articles 128 à 132 de la loi sur l'instruction publique, le règlement de l'université détermine les conditions et les modalités du droit d'opposition et de
 recours des membres du corps enseignant contre les décisions individuelles les concernant.
@@ -414,7 +420,8 @@ poste, de redéfinir le cahier des charges du poste. Elle s'assure également de
 d'une procédure de nomination.
 4 Dans la règle, la commission de structure commence ses travaux trois ans avant le départ à la retraite d'un professeur ou dès l'annonce du départ d'une autre nature d'un professeur.
 Elle soumet neuf mois après le début de ses travaux un rapport circonstancié sur son enquête préalable au collège des professeurs ordinaires ou d'école.
-Art. 40A(23) Enquête préalable (commission de structure) – Dispositions particulières pour la faculté de médecine
+
+Art. 40A(23) Enquête préalable (commission de structure) - Dispositions particulières pour la faculté de médecine
 1 Pour les postes de professeurs de la faculté de médecine qui impliquent l'exercice simultané d'une fonction hospitalière dans les Hôpitaux universitaires de Genève, la commission de
 structure chargée de l'enquête préalable est composée de huit à dix membres, dont au moins :
 a) un membre du conseil d'administration des Hôpitaux universitaires de Genève nommé par celui-ci;
@@ -423,7 +430,6 @@ c) un membre des milieux professionnels concernés désigné par ceux-ci;
 d) cinq membres du collège des professeurs ordinaires de la faculté de médecine nommés par celui-ci.
 La moitié au moins des membres de la commission de structure doivent exercer une fonction au sein des Hôpitaux universitaires de Genève.
 La commission de structure consulte des experts extérieurs.
-
 2 Préalablement aux travaux de la commission de structure, le décanat de la faculté de médecine et la direction des Hôpitaux universitaires de Genève proposent de concert :
 a) les priorités et les objectifs du poste en tenant compte des exigences académiques, de la politique des soins et des ressources attribuées à l'entité concernée;
 b) la composition de la commission de structure en veillant à une représentation adéquate du domaine concerné;
@@ -470,7 +476,7 @@ professeurs ordinaires ou d'école de la faculté, de l'école ou de l'institut 
 8 Dans l'appréciation du volume de la production scientifique, il est aussi tenu compte du temps consacré à d'autres activités qu'à la recherche, soit en particulier à des charges
 familiales, supportées par la personne qui appartient au sexe sous-représenté dans la subdivision concernée.
 9 Le collège des professeurs ordinaires ou d'école préavise la proposition. Ce préavis est sanctionné par un vote.
-Art. 42A(23) Commission de nomination – Dispositions particulières pour la faculté de médecine
+Art. 42A(23) Commission de nomination - Dispositions particulières pour la faculté de médecine
 1 Pour les postes de professeurs de la faculté de médecine qui impliquent l'exercice simultané d'une fonction hospitalière dans les Hôpitaux universitaires de Genève, la commission
 est composée de huit à dix membres, dont au moins :
 a) un membre du conseil d'administration des Hôpitaux universitaires de Genève nommé par celui-ci;
@@ -505,6 +511,7 @@ Art. 43(23) Examen par le rectorat
 a) que la procédure s'est déroulée conformément aux exigences de la loi;
 b) qu'une attention suffisante a été accordée à l'évaluation des aptitudes pédagogiques des candidats;
 c) que la commission et le collège des professeurs de la faculté, de l'école ou de l'institut directement rattaché à l'université ont pris en compte la mise en oeuvre de la promotion
+
 du principe d'égalité des droits et des chances entre femmes et hommes; l'absence de candidature féminine équivalente doit être justifiée.
 4 Avant de se prononcer sur la proposition de nomination, le rectorat peut inviter la faculté, l'école ou l'institut directement rattaché à l'université à procéder à toute démarche qui lui
 semble utile.
@@ -512,7 +519,6 @@ semble utile.
 6 En cas de plainte pour violation de la règle de préférence énoncée à l'article 26A, alinéa 1, le rectorat constitue une commission ad hoc, présidée par un vice-recteur et formée de
 deux professeurs ordinaires ou d'école de chaque sexe, désignés hors de la faculté, de l'école ou de l'institut directement rattaché à l'université concernés. Le ou la représentant-e de
 la délégation aux questions féminines participe à l'examen du dossier. Le règlement d'application détermine les conditions et les modalités du droit de plainte.
-
 Art. 44(23) Commission de coordination et d'arbitrage
 1 En cas de divergence persistante entre le rectorat et le Conseil d'administration des Hôpitaux universitaires de Genève concernant une proposition de nomination à un poste de
 professeur de la faculté de médecine impliquant l'exercice simultané d'une fonction hospitalière dans les Hôpitaux universitaires de Genève, le Conseil d'Etat mandate une commission
@@ -579,7 +585,7 @@ b) l'enseignement;
 c) l'accompagnement des doctorants et chercheurs et la qualité de gestion du groupe;
 d) l'intégration dans l'institution.
 3 D'autres critères spécifiques au domaine d'activité peuvent être pris en compte, d'entente avec le rectorat.
-4 Le responsable de la subdivision auquel appartient le professeur assistant avec prétitularisation conditionnelle (département – section) s'entretient annuellement avec lui de
+4 Le responsable de la subdivision auquel appartient le professeur assistant avec prétitularisation conditionnelle (département - section) s'entretient annuellement avec lui de
 l'avancement de son dossier académique. Il en résulte un rapport succinct qui est transmis au rectorat.
 Art. 47F(26) Chargés de cours
 1 Les chargés de cours sont nommés sur proposition d'une commission désignée par le collège des professeurs ordinaires de la faculté ou de l'école dont les représentants sont issus
@@ -668,6 +674,7 @@ Art. 52(5) Procédure
 2 Lors de chaque renouvellement, le membre du corps professoral concerné établit un rapport rendant compte du déroulement de son enseignement, de ses recherches et des tâches
 administratives qui lui sont confiées et mentionnant les charges accessoires qu'il a été appelé à assumer en cours de mandat. Cette exigence ne s'applique ni aux professeurs associés
 ni aux professeurs titulaires qui exercent leur activité principale en dehors de l'université, ni aux chargés de cours.(9)
+
 3 La demande de renouvellement, transmise au Conseil d'Etat par l'intermédiaire du département de l'instruction publique, est accompagnée d'un préavis du rectorat, lequel tient
 compte de l'avis du doyen ou du président, du rapport du collège des professeurs de la faculté ou de l'école lorsque celui-ci est appelé à se prononcer conformément à l'alinéa 4 du
 présent article, et des observations qui ont pu être formulées en cours de mandat par des membres du corps enseignant ou des étudiants.
@@ -677,7 +684,6 @@ Cette commission demande l'avis des collaborateurs de l'enseignement et de la re
 collaborateurs de l'enseignement et de la recherche, des étudiants et du personnel administratif et technique élus au conseil de faculté, ou des personnes déléguées par eux, rédigent
 un avis. L'avis des trois corps est joint au rapport de la commission. Une proposition de la commission de ne pas renouveler un mandat de professeur ordinaire, d'école ou adjoint est
 obligatoirement soumise au vote au bulletin secret du collège des professeurs ordinaires de la faculté ou de l'institut directement rattaché à l'université ou du collège des professeurs
-
 d'école siégeant avec un quorum des deux tiers de ses membres. Le résultat du vote figure dans le préavis établi par le rectorat à l'intention du Conseil d'Etat.(23)
 5 Le rapport du collège des professeurs ordinaires ou d'école, prévu à l'alinéa 4, est établi d'office pour tous les membres du corps professoral au terme de leur premier mandat ainsi
 que du deuxième mandat des professeurs adjoints.(9)
@@ -746,6 +752,7 @@ généralement interne. Pour les maîtres d'enseignement et de recherche, les ch
 et écoles précisent les conditions de ces annonces et publications.(9)
 Art. 57D(5) Proposition de nomination ou de promotion
 1 Pour les assistants, les propositions sont établies par le directeur du département ou le responsable de la subdivision à laquelle le collaborateur doit être directement attaché. Elles
+
 sont approuvées par le corps professoral du département ou de la subdivision concernée et transmises au rectorat.
 2 Pour les autres collaborateurs de l'enseignement et de la recherche, le corps professoral du département ou de la subdivision concernée confie à une commission désignée en son
 sein le soin d'élaborer les propositions qui doivent lui être soumises pour approbation. Elles sont ensuite ratifiées par l'organe du corps professoral prévu à cet effet par le règlement
@@ -754,7 +761,6 @@ d'organisation de la faculté ou de l'école, à défaut par le collège du corp
 propositions de nomination des assistants. Les maîtres d'enseignement et de recherche sont associés par le corps professoral du département à l'élaboration et à l'approbation des
 propositions de nomination des maîtres assistants.(9)
 4 Dans la mesure du possible, les collaborateurs de l'enseignement et les étudiants susceptibles d'apporter des informations ayant trait aux compétences scientifiques et aux aptitudes
-
 pédagogiques des candidats sont consultés.(9)
 5 Pour chaque poste de collaborateur de l'enseignement et de la recherche à pourvoir, à l'exception des assistants, le dossier contient un rapport motivant l'engagement du point de vue
 de l'enseignement et de la recherche, la liste et l'évaluation des candidatures, ainsi qu'un état de la représentation des sexes au sein de la subdivision concernée.(11)
@@ -824,6 +830,7 @@ compte tenu notamment de la gravité de l'infraction :
 a) l'avertissement,
 b) la suspension,
 c) l'exclusion.
+
 2 Le conseil de discipline est composé d'un président extérieur à l'université et désigné par le rectorat, de deux membres du corps professoral, de deux collaboratrices ou collaborateurs
 de l'enseignement et de la recherche et de deux étudiantes ou étudiants désignés par le conseil de l'université.
 Art. 63F(20) Participation financière aux formations à caractère professionnel
@@ -904,6 +911,7 @@ k) signe les accords de collaboration régionale, nationale ou internationale qu
 l) signe les contrats prévus à l'article 7, alinéa 3, de la présente loi et en dresse la liste;
 m) met en place les processus d'évaluation des enseignements, des filières de formation et des unités d'enseignement et de recherche;
 n) assure la liaison entre l'université et les autorités cantonales, notamment le département de l'instruction publique, ainsi qu'avec les autres instances de politique scientifique et
+
 universitaire;
 o) conduit la politique d'information et de communication interne et externe de l'université;
 p) peut être saisi par un membre de la communauté universitaire de toutes présomptions sérieuses et concordantes d'irrégularités graves d'ordre administratif ou de fraudes
@@ -911,7 +919,6 @@ caractérisées d'ordre scientifique. Il ouvre alors une enquête à l'issue de 
 2 Le rectorat établit, en matière de planification, de convention d'objectifs, de budget et de règlement de l'université, une concertation permanente avec l'ensemble des doyens, des
 présidents d'école et des directeurs d'institut directement rattaché à l'université. Il peut les consulter sur toute autre question concernant la gestion de l'université.
 Art. 75 Commissions
-
 1 Le rectorat est assisté de commissions consultatives permanentes ou temporaires; ces commissions sont, en règle générale, présidées par le recteur, les vice-recteurs ou le directeur
 de l'administration.
 2 Les commissions procèdent à l'étude des problèmes et préparent les décisions dans les domaines particuliers qui leur ont été confiés et en assurent, le cas échéant, l'application.
@@ -928,9 +935,9 @@ Section 2 Conseil de l'université
 Art. 76(23) Compétences
 1 Sous réserve des compétences des autorités cantonales, le conseil de l'université :
 a) constitue notamment les commissions suivantes :
-– commission d'éthique,
-– commission de la liberté académique,
-– commission de suivi de la convention d'objectifs;
+- commission d'éthique,
+- commission de la liberté académique,
+- commission de suivi de la convention d'objectifs;
 b) approuve, amende ou rejette les propositions de modification du règlement de l'université déposées par un ou plusieurs de ses membres ou par le rectorat;
 c) approuve ou rejette le projet de convention d'objectifs et le plan financier qui lui est annexé;
 d) approuve ou rejette le budget annuel de l'université après le vote du budget de l'Etat par le Grand Conseil;
@@ -997,7 +1004,6 @@ Art. 81A(23) Champ d'activité
 L'assemblée générale des professeurs interroge le recteur sur toute question relative à l'université et émet des vœux ou des recommandations sur les sujets qu'elle traite.
 Art. 81B(23) Composition
 1 L'assemblée générale des professeurs est composée de tous les membres du corps professoral.
-
 2 Les professeurs honoraires participent aux séances avec voix consultative.
 3 L'assemblée générale des professeurs désigne son président parmi ses membres.
 
@@ -1067,15 +1073,15 @@ Le personnel administratif et technique de l'université est soumis aux disposit
 Titre V Dispositions finales et abrogatoires
 Art. 99 Dispositions d'application
 1 Le Conseil d'Etat est chargé d'édicter le règlement d'application de la présente loi.
+
 2 L'université élabore le règlement de l'université et le soumet à l'approbation du Conseil d'Etat. (12)
 3 L'université élabore et soumet à l'approbation du département de l'instruction publique :
 a) les propositions de création ou de suppression de filières de formation et les règlements-cadre;
 b) les règlements d'organisation des facultés, écoles ou instituts directement rattachés à l'université;
 c) les autres règles internes nécessaires. (23)
 4 Dans le but de favoriser la mise sur pied de filières de formation communes à plusieurs institutions universitaires, le département de l'instruction publique peut approuver, sur
-proposition de l'université, des règlements y relatifs ou particuliers contenant des dispositions qui dérogent – pour des raisons d'harmonisation interuniversitaire – aux règlements
+proposition de l'université, des règlements y relatifs ou particuliers contenant des dispositions qui dérogent - pour des raisons d'harmonisation interuniversitaire - aux règlements
 d'études des facultés.(23)
-
 Art. 100 (24) Mise en œuvre provisoire des Directives de la Conférence universitaire suisse du 4 décembre 2003 (Déclaration de Bologne)
 1 Le Conseil d'Etat édicte les dispositions supplémentaires nécessaires à la mise en œuvre provisoire à l'université de Genève des Directives de la Conférence universitaire suisse du 4
 décembre 2003 pour le renouvellement coordonné de l'enseignement des hautes écoles universitaires suisses dans le cadre du processus de Bologne (Directive de Bologne).
@@ -1189,13 +1195,12 @@ n.t. : 65/2, 68/1
 26. n. : (d.: 24/2g-h
 (d.: 47E-G
 n.t. : 40/1, 41/2, 41/3
+27. n. : 32B
 
 68/3) 68/2, 100;
 26/4-7) 26/2-3; n.t. : 57I
 24/2h-i) 24/2g, 38A,
 47F-H) 47E, section 2B du chap. II du titre II, 47I, 47J, 47K, 52A;
-
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
 
 11.11.198208.01.1983
 
@@ -1233,3 +1238,7 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 23.03.2007
 
 22.05.2007
+
+23.03.2007
+
+31.05.2007
