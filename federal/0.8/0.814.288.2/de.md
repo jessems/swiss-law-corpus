@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protokoll von 1978 zu den Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, vom 17. Februar 1978 (mit Anlagen)"
 lang: "de"
-version: "2005-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20050121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20050121-de-pdf-a.pdf"
+version: "2007-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20070531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20070531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 12. April 2005)
+(Stand am 27. Juli 2007)
 
 Die Vertragsparteien dieses Protokolls,
 in Erkenntnis des wichtigen Beitrags, den das Internationale Übereinkommen von
@@ -1062,8 +1062,7 @@ ursprüngliche Gericht für diesen Zweck errichteten Gericht zur Entscheidung vo
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Protokolls von 1978 und des durch das Protokoll
-geänderten Übereinkommens am 21. Januar 2005, Nachtrag
+Geltungsbereich des Protokolls von 1978 und des durch das Protokoll geänderten Übereinkommens am 27. Juli 200714
 Vertragsstaaten
 
 Ratifikation
@@ -1082,6 +1081,7 @@ Argentinien* a
 Aserbaidschana
 Australiena
 Bahamasb c
+Bahrainm
 Bangladescha
 Barbadosa
 Belarusa
@@ -1090,28 +1090,24 @@ Belizea
 Benina
 Boliviena
 Brasilien* a
-Bruneid
+Brunei* e
 Bulgarien* a
-Chilee
-Chinab c
-Hongkongf g
-Macauh i
-Côte d’Ivoirea
+Chile* f
+China* b c
+Hongkongg h
+Macaui j
+Côte d'Ivoirea
 Dänemark* a
-Färöerj
-Grönlandk
+Färöerk
+Grönlandl
 Deutschland** a
 Dominicab
 Dominikanische Republika
-Dschibutid
+Dschibuti* e
 Ecuadora
 Estlanda
 Finnlanda
 Frankreich* a
-Gabuna
-Gambiaa
-Georgiena
-Ghanad
 
 7. August
 31. Januar
@@ -1122,6 +1118,7 @@ Ghanad
 16. Juli
 14. Oktober
 7. Juni
+27. April
 18. Dezember
 6. Mai
 7. Januar
@@ -1148,14 +1145,12 @@ Ghanad
 16. Dezember
 20. September
 25. September
-26. April
-1. November
-8. November
-3. Juni
+
+14
 
 22
 
-In-Kraft-Treten
+Inkrafttreten
 
 1986 B
 1989 B
@@ -1166,6 +1161,7 @@ In-Kraft-Treten
 2000 B
 1987
 1983 B
+2007 B
 2002 B
 1994 B
 1994 B
@@ -1192,90 +1188,76 @@ In-Kraft-Treten
 1991 B
 1983 B
 1981
-1983 B
-1991 B
-1994 B
-1991 B
 
-7. November
+7. November 1986
 1. Mai
-4. Januar
-29. April
-24. Juli
-1. Dezember
-16. Oktober
-14. Januar
-2. Oktober
-18. März
-6. August
-7. April
-6. Juni
-26. August
-11. Mai
-4. September
-29. April
-23. Januar
-12. März
-10. Januar
-2. Oktober
-1. Juli
-20. Dezember
-5. Januar
-2. Oktober
-22. April
-1. Januar
-2. Oktober
-21. September
-24. September
-1. Juni
-18. August
-16. März
-2. Oktober
-2. Oktober
-2. Oktober
-1. Februar
-8. Februar
-3. September
-
-1986
 1989
+4. Januar
 2002
+29. April
 1988
+24. Juli
 1996
-1993
+1. Dezember 1993
+16. Oktober
 2004
+14. Januar
 1988
+2. Oktober
 1983
+27. Juli
+2007
+18. März
 2003
+6. August
 1994
+7. April
 1994
+6. Juni
 1984
+26. August
 1995
+11. Mai
 2000
-1999
+4. September 1999
+29. April
 1988
+23. Januar
 1987
+12. März
 1985
+10. Januar
 1995
+2. Oktober
 1983
+1. Juli
 1997
-1999
+20. Dezember 1999
+5. Januar
 1988
+2. Oktober
 1983
+22. April
 1985
+1. Januar
 1997
+2. Oktober
 1983
-2000
-1999
+21. September 2000
+24. September 1999
+1. Juni
 1990
+18. August
 1990
+16. März
 1992
+2. Oktober
 1983
+2. Oktober
 1983
-1983
-1992
-1995
-1991
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.814.288.2
 
@@ -1290,18 +1272,22 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Gabuna
+Gambiaa
+Georgiena
+Ghanae
 Griechenlanda
 Guatemalaa
 Guineaa
 Guyanaa
-Hondurasl m
-Indiena
-Indonesien* d
-Iranl m
-Irlandb
+Hondurasm d
+Indien* a
+Indonesien* e
+Iranm d
+Irland* b
 Islandb c
 Israeln
-Italien** a
+Italien**a
 Jamaikaa
 Japan* a
 Kambodschaa
@@ -1311,28 +1297,28 @@ Kasachstana
 Keniaa
 Kolumbiena
 Komorena
+Kongo (Kinshasa)a
 Korea (Nord-)a
 Korea (Süd-)a
 Kroatiena
-Kubal
+Kubam
 Lettlanda
 Libanona
 Liberiab c
+Libyena
 Litauena
 Luxemburga
+Madagaskara
 Malawia
-Malaysial m
+Malaysiam d
+Maledivenm
 Maltab c
 Marokkoa
-Marshallinselna
-Mauretaniena
-Mauritiusa
-Mexikol m
-Monacoa
-Mongoleia
-Myanmard
-Namibiab c
 
+26. April
+1. November
+8. November
+3. Juni
 23. September
 3. November
 2. Oktober
@@ -1354,6 +1340,7 @@ Namibiab c
 15. Dezember
 27. Juli
 22. November
+7. September
 1. Mai
 23. Juli
 27. Juli
@@ -1361,23 +1348,22 @@ Namibiab c
 20. Mai
 18. Juli
 28. Oktober
+28. April
 4. Dezember
 14. Februar
+30. August
 17. Dezember
 31. Januar
+20. Mai
 21. Juni
 12. Oktober
-26. April
-24. November
-6. April
-23. April
-20. August
-15. Oktober
-4. Mai
-18. Dezember
 
-In-Kraft-Treten
+Inkrafttreten
 
+1983 B
+1991 B
+1994 B
+1991 B
 1982 B
 1997 B
 2002 B
@@ -1399,6 +1385,7 @@ In-Kraft-Treten
 1992 B
 1981 B
 2000 B
+2004 B
 1985 B
 1984 B
 1992 N
@@ -1406,106 +1393,93 @@ In-Kraft-Treten
 1992 B
 1983 B
 1980
+2005 B
 1991 B
 1991 B
+2005
 2001 B
 1997 B
+2005 B
 1991 B
 1993 B
-1988 B
-1997 B
-1995 B
-1992
-1992 B
-2003 B
-1988 B
-2002 B
 
 2. Oktober
+1983
+1. Februar
+1992
+8. Februar
+1995
+3. September 1991
+2. Oktober
+1983
 3. Februar
+1998
 2. Januar
+2003
 10. März
-21. November
-24. Dezember
+1998
+21. November 2001
+24. Dezember 1986
 21. Januar
-25. Januar
-6. April
-25. September
-2. Oktober
-2. Oktober
-13. Juni
-2. Oktober
-28. Februar
-16. Februar
-4. Oktober
-7. Juni
-15. März
-2. Oktober
-22. Februar
-1. August
-23. Oktober
-8. Oktober
-21. März
-20. August
-2. Oktober
-2. Oktober
-4. März
-14. Mai
-17. März
-1. Mai
-21. September
-12. Januar
-26. Juli
-24. Februar
-6. Juli
-23. Juli
-20. November
-15. Januar
-4. August
-18. März
-
-1983
-1998
-2003
-1998
-2001
-1986
 1987
+25. Januar
 2003
+6. April
 1995
-1985
+25. September 1985
+2. Oktober
 1983
+2. Oktober
 1983
+13. Juni
 1991
+2. Oktober
 1983
+28. Februar
 1995
+16. Februar
 1993
+4. Oktober
 2003
+7. Juni
 1994
+15. März
 1993
+2. Oktober
 1983
+22. Februar
 2001
+7. Dezember 2004
+1. August
 1985
+23. Oktober
 1984
+8. Oktober
 1991
+21. März
 1993
+20. August
 1992
+2. Oktober
 1983
+2. Oktober
 1983
+28. Juli
+2005
+4. März
 1992
+14. Mai
 1991
+30. November 2005
+17. März
 2002
+1. Mai
 1997
-1991
+20. August
+2005
+21. September 1991
+12. Januar
 1994
-1988
-1998
-1995
-1992
-1992
-2004
-1988
-2003
 23
 
 0.814.288.2
@@ -1521,13 +1495,23 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Marshallinselna
+Mauretaniena
+Mauritiusa
+Mexikom d
+Moldaua
+Monacoa
+Mongoleia
+Mosambika
+Myanmare
+Namibiab c
 Neuseelandb o
 Nicaraguaa
-Niederlande* ** b c
+Niederlande* ** a
 Arubap
 Niederländische Antillenp
 Nigeriaa
-Norwegen** a c
+Norwegen**a c
 Oman* a
 Österreicha
 Pakistana
@@ -1537,33 +1521,33 @@ Perua
 Philippinena
 Polena
 Portugala
-Rumänienl m
+Rumänienm d
 Russlanda
 Salomoninselna
 Samoaa
 São Tomé und Príncipea
+Saudi-Arabiena
 Schweden**a
 Schweiza q
 Senegala
-Serbien und Montenegroa r
-Seychellend
+Serbiena r
+Seychellene
 Sierra Leonea
-Singapurb c
+Singapura
 Slowakeia
 Sloweniena
 Spaniena
-Sri Lankaa
-St. Kitts und Nevis* a
-St. Luciaa
-St. Vincent und die
-Grenadinena
-Südafrikab c
-Surinamea
-Syrien* d
-Togoa
-Tongaa
-Trinidad und Tobagoa
 
+26. April
+24. November
+6. April
+23. April
+11. Oktober
+20. August
+15. Oktober
+9. November
+4. Mai
+18. Dezember
 25. September
 1. Februar
 30. Juni
@@ -1585,6 +1569,7 @@ Trinidad und Tobagoa
 30. Juni
 7. Februar
 29. Oktober
+23. Mai
 9. Juni
 15. Dezember
 16. Januar
@@ -1595,10 +1580,21 @@ Trinidad und Tobagoa
 30. Januar
 12. November
 6. Juli
-24. Juni
-24. Dezember
-12. Juli
 
+24
+
+Inkrafttreten
+
+1988 B
+1997 B
+1995 B
+1992
+2005
+1992 B
+2003 B
+2005
+1988 B
+2002 B
 1998 B
 2001 B
 1983
@@ -1620,6 +1616,7 @@ Trinidad und Tobagoa
 2004 B
 2002 B
 1998 B
+2005 B
 1980
 1987 B
 1997 B
@@ -1630,115 +1627,87 @@ Trinidad und Tobagoa
 1995 N
 1992 N
 1984
-1997 B
-1997 B
-2000 B
 
-25. Dezember
-1. Mai
-2. Oktober
-1. Januar
-2. Oktober
-24. August
-2. Oktober
-13. Juni
-27. August
-22. Februar
-20. Mai
-25. Januar
-2. Oktober
-15. September
-1. Juli
-22. Januar
-15. Juli
-3. Februar
-30. September
-7. Mai
-29. Januar
-2. Oktober
-15. März
-16. April
-2. Oktober
-28. Februar
-26. Oktober
-1. Februar
-1. Januar
-25. Juni
-6. Oktober
-24. September
-24. März
-12. Oktober
-
-1998
-2001
-1983
-1986
-1983
-2002
-1983
-1984
+26. Juli
 1988
+24. Februar
+1998
+6. Juli
 1995
-1985
-1994
-1983
-2001
-1986
-1988
-1993
-1984
+23. Juli
+1992
+11. Januar
+2006
+20. November 1992
+15. Januar
 2004
-2002
-1999
-1983
+9. Februar
+2006
+4. August
 1988
-1997
-1983
-1991
-2001
-1991
-1993
-1991
-1984
-1997
-1998
-2000
-
-28. Oktober
-28. November
-4. November
-9. November
-9. Februar
-1. Februar
-6. März
-
-1983 B
-1984 B
-1988 B
-1988 B
-1990 B
-1996 B
-2000 B
-
-28. Januar
-28. Februar
-4. Februar
-9. Februar
-9. Mai
+18. März
+2003
+25. Dezember 1998
 1. Mai
-6. Juni
-
+2001
+2. Oktober
+1983
+1. Januar
+1986
+2. Oktober
+1983
+24. August
+2002
+2. Oktober
+1983
+13. Juni
 1984
+27. August
+1988
+22. Februar
+1995
+20. Mai
 1985
-1989
-1989
-1990
-1996
-2000
-
-24
-
-In-Kraft-Treten
+25. Januar
+1994
+2. Oktober
+1983
+15. September 2001
+1. Juli
+1986
+22. Januar
+1988
+15. Juli
+1993
+3. Februar
+1984
+30. September 2004
+7. Mai
+2002
+29. Januar
+1999
+23. Mai
+2005
+2. Oktober
+1983
+15. März
+1988
+16. April
+1997
+2. Oktober
+1983
+28. Februar
+1991
+26. Oktober
+2001
+1. Februar
+1991
+1. Januar
+1993
+25. Juni
+1991
+6. Oktober
+1984
 
 0.814.288.2
 
@@ -1753,67 +1722,72 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Sri Lankaa
+24. Juni
+St. Kitts und Nevis*a
+24. Dezember
+12. Juli
+St. Luciaa
+St. Vincent und die Grenadinena 28. Oktober
+Südafrikab c
+28. November
+4. November
+Surinamea
+Syrien*e
+9. November
+Togoa
+9. Februar
+1. Februar
+Tongaa
+Trinidad und Tobagoa
+6. März
 Tschechische Republika
-Tunesiena
-Türkeil m
-Tuvalua
-Ukrainea
-Ungarnb
-Uruguaya
-Vanuatua
-Venezuelaa
-Vereinigte Staaten* b c
-Vereinigtes Königreich* a
-Bermudass
-Falklandinselns
-Gibraltars
-Insel Mant
-Kaimaninselns
-Vietnamd
-Zypernc m
-
 19. Oktober
 10. Oktober
+Tunesiena
+Türkeim d
 10. Oktober
+Tuvalua
 22. August
 25. Oktober
+Ukrainea
+Ungarnb
 14. Januar
+Uruguaya
 30. April
 13. April
+Vanuatua
+Venezuelaa
 29. Juli
+Vereinigte Staaten* b c
 12. August
 22. Mai
+Vereinigtes Königreich* a
+Bermudass
 8. Juni
+Falklandinselns
 14. November
+Gibraltars
 1. November
+Insel Mant
 2. April
+Kaimaninselns
 9. Mai
+Vietname
 29. Mai
-22. Juni
 
-*
+Inkrafttreten
 
-**
-a
-b
-c
-d
-e
-f
-g
-
-h
-i
-
-j
-k
-l
-m
-n
-o
-
-In-Kraft-Treten
-
+1997 B
+1997 B
+2000 B
+1983 B
+1984 B
+1988 B
+1988 B
+1990 B
+1996 B
+2000 B
 1993 N
 1980 B
 1990 B
@@ -1831,50 +1805,108 @@ In-Kraft-Treten
 1986
 1988
 1991 B
+
+24. September 1997
+24. März
+1998
+12. Oktober
+2000
+28. Januar
+1984
+28. Februar
+1985
+4. Februar
+1989
+9. Februar
+1989
+9. Mai
+1990
+1. Mai
+1996
+6. Juni
+2000
+1. Januar
+1993
+2. Oktober
+1983
+10. Januar
+1991
+22. November 1985
+25. Januar
+1994
+14. April
+1985
+2. Oktober
+1983
+13. Juli
+1989
+29. Oktober
+1994
+2. Oktober
+1983
+2. Oktober
+1983
+23. Juni
+1988
+14. November 1995
+1. Dezember 1988
+1. Juli
+1986
+23. Juni
+1988
+29. August
+1991
+
+25
+
+0.814.288.2
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Zypernc d
+
+22. Juni
+
+a
+b
+c
+d
+e
+f
+g
+
+h
+i
+
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+
+26
+
+Inkrafttreten
+
 1989 B
 
-1. Januar
-2. Oktober
-10. Januar
-22. November
-25. Januar
-14. April
-2. Oktober
-13. Juli
-29. Oktober
-2. Oktober
-2. Oktober
-23. Juni
-14. November
-1. Dezember
-1. Juli
-23. Juni
-29. August
-22. September
+22. September 1989
 
-1993
-1983
-1991
-1985
-1994
-1985
-1983
-1989
-1994
-1983
-1983
-1988
-1995
-1988
-1986
-1988
-1991
-1989
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Einwendungen siehe hiernach.
 Dieser Staat hat die Anlagen III, IV und V des Übereink. angenommen.
 Dieser Staat hat die Anlagen III und V des Übereink. angenommen.
 Dieser Staat hat die Anlage IV des Übereink. nicht angenommen.
@@ -1895,32 +1927,6 @@ Dieser Staat hat die Anlagen III und IV des Übereink. nicht angenommen.
 Dieser Staat hat die Anlage V des Übereinkommens angenommen.
 Dieser Staat hat die Anlagen IV und V des Übereink. nicht angenommen.
 Dieser Staat hat die Anlage IV nicht angenommen, davon ausgenommen ist die Antarktis.
-
-25
-
-0.814.288.2
-
-Vertragsstaaten
-
-p
-q
-r
-s
-t
-
-26
-
-Schutz des ökologischen Gleichgewichts
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-In-Kraft-Treten
-
 Die Anlagen III und V gelten auch für die Niederländischen Antillen und Aruba
 Die Anlage IV ist am 27. September 2003 für die Schweiz in Kraft getreten
 (AS 2003 3229).

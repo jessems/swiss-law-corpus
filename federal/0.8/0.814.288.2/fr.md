@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocole de 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires, du 17 février 1978 (avec annexes)"
 lang: "fr"
-version: "2005-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20050121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20050121-fr-pdf-a.pdf"
+version: "2007-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20070531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20070531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 9 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entré en vigueur pour la Suisse le 15 mars 1988
 
-(Etat le 12 avril 2005)
+(Etat le 27 juillet 2007)
 
 Les Parties au présent Protocole,
 reconnaissant que la Convention internationale de 1973 pour la prévention de la pollution par les navires peut contribuer de manière appréciable à la protection du
@@ -639,9 +639,8 @@ du type visé au paragraphe 2 de l’article 13.
 3. Un Etat qui fait une déclaration en vertu du paragraphe 1 du présent article au
 sujet d’une Annexe facultative, et qui n’accepte pas cette Annexe par la suite conformément au paragraphe 2 du présent article n’assume aucune obligation et n’a le droit
 de se prévaloir d’aucun bénéfice découlant de la Convention en ce qui concerne les
-questions relevant de cette Annexe; dans la présente Convention, toutes les
-références aux Parties ne constituent pas de référence à cet Etat en ce qui concerne
-les questions qui relèvent de cette Annexe.
+questions relevant de cette Annexe; dans la présente Convention, toutes les références aux Parties ne constituent pas de référence à cet Etat en ce qui concerne les
+questions qui relèvent de cette Annexe.
 4. L’Organisation informe les Etats qui ont signé le présente Convention ou qui y
 ont adhéré de toute déclaration faite en vertu du présent article ainsi que de la réception de tout instrument déposé conformément aux dispositions du paragraphe 2 du
 présent article.
@@ -1108,66 +1107,67 @@ constitué à cet effet de la même manière que le premier.
 Protection de l’équilibre écologique
 
 Champ d’application du protocole de 1978 et de la convention de 1973
-le 21 janvier 2005
+le 27 juillet 200711
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
-Signature sans réserve
-de ratification (Si)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
 
-Afrique du Suda b
-Algérie* c
+Entrée en vigueur
+
+Afrique du Sud a b
+Algérie c
 Allemagne** c
 Angolac
 Antigua-et-Barbudac
+Arabie Saouditec
 Argentine* c
-Australiec
+Australie c
 Autrichec
 Azerbaïdjanc
-Bahamasa b
+Bahamas a b
+Bahreïnd
 Bangladeshc
-Barbadec
+Barbade c
 Bélarusc
 Belgique* c
 Belizec
 Béninc
 Boliviec
 Brésil* c
-Brunéid
+Brunéi e
 Bulgarie* c
 Cambodgec
-Canada* e
+Canada* f
 Cap-Vertc
-Chilif
-Chinea b
-Hong Kongg h
-Macaoi j
-Chypreb k
-Colombiec
-Comoresc
+Chili g
+Chine a b
+Hong Kongh i
+Macaoj k
+Chypre b d
+Colombie c
+Comores c
+Congo (Kinshasa)c
 Corée (Nord)c
-Corée (Sud)c
-Côte d’Ivoirec
-Croatiec
-Cubal
-Danemark* c
-Groenlandm
-Iles Féroén
-Djiboutid
+Corée (Sud)* c
 
 28 novembre
 31 janvier
 21 janvier
 4 octobre
 29 janvier
+23 mai
 31 août
 14 octobre
 27 mai
 16 juillet
 7 juin
+27 avril
 18 décembre
 6 mai
 7 janvier
@@ -1188,30 +1188,92 @@ Djiboutid
 22 juin
 27 juillet
 22 novembre
+7 septembre
 1er mai
 23 juillet
-5 octobre
+
+28 février
+1985
+1er mai
+1989
+2 octobre
+1983
+4 janvier
+2002
+29 avril
+1988
+23 mai
+2005
+1er décembre 1993
+14 janvier
+1988
+27 août
+1988
+16 octobre
+2004
+2 octobre
+1983
 27 juillet
-21 décembre
-27 novembre
-1er janvier
-22 avril
-1er mars
+2007
+18 mars
+2003
+6 août
+1994
+7 avril
+1994
+6 juin
+1984
+26 août
+1995
+11 mai
+2000
+4 septembre 1999
+29 avril
+1988
+23 janvier
+1987
+12 mars
+1985
+28 février
+1995
+16 février
+1993
+4 octobre
+2003
+10 janvier
+1995
+2 octobre
+1983
+1er juillet
+1997
+20 décembre 1999
+22 septembre 1989
+2 octobre
+1983
+22 février
+2001
+7 décembre 2004
+1er août
+1985
+23 octobre
+1984
+
+11
 
 22
-
-Entrée en vigueur
 
 1984 A
 1989 A
 1982
 2001 A
 1988 A
+2005 A
 1993 A
 1987
 1988 A
 2000 A
 1983 A
+2007 A
 2002 A
 1994 A
 1994 A
@@ -1232,48 +1294,132 @@ Entrée en vigueur
 1989 A
 1981 A
 2000 A
+2004 A
 1985 A
 1984 A
-1987 A
-1992 S
-1992 A
-1980 A
-1997
-1985
-1990 A
 
-28 février
-1er mai
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+Prévention de la pollution par les navires – prot. de 1978
+
+0.814.288.2
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Entrée en vigueur
+
+Côte d'Ivoire c
+Croatie c
+Cuba l
+Danemark* c
+Groenlandm
+Iles Féroén
+Djibouti e
+Dominiquea
+Egyptec
+Equateurc
+Espagne c
+Estonie c
+Etats-Unis* a b
+Finlande c
+France* c
+Gabonc
+Gambiec
+Géorgiec
+Ghanae
+Grècec
+Guatemalac
+Guinéec
+Guinée équatorialec
+Guyanac
+Honduras d l
+Hongriea
+Iles Marshallc
+Inde c
+Indonésie* e
+Iran d l
+Irlande a
+Islande a b
+Israël f
+Italie ** c
+Jamaïquec
+Japon* c
+Kazakhstanc
+Kenyac
+
+5 octobre
+1987 A
+27 juillet
+1992 S
+21 décembre 1992 A
+27 novembre 1980 A
+1er janvier
+1997
+22 avril
+1985
+1er mars
+1990 A
+21 juin
+2000 A
+7 août
+1986 A
+18 mai
+1990 A
+6 juillet
+1984
+16 décembre 1991 A
+12 août
+1980
+20 septembre 1983 A
+25 septembre 1981
+26 avril
+1983 A
+1er novembre 1991 A
+8 novembre 1994 A
+3 juin
+1991 A
+23 septembre 1982 A
+3 novembre 1997 A
 2 octobre
-4 janvier
-29 avril
-1er décembre
+2002 A
+24 avril
+1996 A
+10 décembre 1997 A
+21 août
+2001 A
 14 janvier
-27 août
-16 octobre
-2 octobre
-18 mars
-6 août
-7 avril
-6 juin
-26 août
-11 mai
-4 septembre
-29 avril
-23 janvier
-12 mars
-28 février
-16 février
-4 octobre
-10 janvier
-2 octobre
-1er juillet
-20 décembre
-22 septembre
-2 octobre
-22 février
-1er août
-23 octobre
+1985 A
+26 avril
+1988 A
+24 septembre 1986 A
+21 octobre
+1986 A
+25 octobre
+2002 A
+6 janvier
+1995 A
+25 juin
+1985 A
+31 août
+1983 A
+1er octobre 1982 A
+13 mars
+1991 A
+9 juin
+1983 A
+7 mars
+1994 A
+15 décembre 1992 A
+
 5 janvier
 8 octobre
 21 mars
@@ -1281,191 +1427,6 @@ Entrée en vigueur
 1er janvier
 22 avril
 1er juin
-
-1985
-1989
-1983
-2002
-1988
-1993
-1988
-1988
-2004
-1983
-2003
-1994
-1994
-1984
-1995
-2000
-1999
-1988
-1987
-1985
-1995
-1993
-2003
-1995
-1983
-1997
-1999
-1989
-1983
-2001
-1985
-1984
-1988
-1991
-1993
-1983
-1997
-1985
-1990
-
-Prévention de la pollution par les navires – prot. de 1978
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration
-de succession (S)
-Signature sans réserve
-de ratification (Si)
-
-Dominiquea
-Egyptec
-Equateurc
-Espagnec
-Estoniec
-Etats-Unis* a b
-Finlandec
-France* c
-Gabonc
-Gambiec
-Géorgiec
-Ghanad
-Grècec
-Guatemalac
-Guinéec
-Guinée équatorialec
-Guyanac
-Hondurasl k
-Hongriea
-Iles Marshallc
-Indec
-Indonésie* d
-Iranl k
-Irlandea
-Islandea b
-Israële
-Italie** c
-Jamaïquec
-Japon* c
-Kazakhstanc
-Kenyac
-Lettoniec
-Libanc
-Libériaa b
-Lituaniec
-Luxembourgc
-Malaisiel k
-Malawic
-Maltea b
-Marocc
-Mauricec
-Mauritaniec
-
-21 juin
-7 août
-18 mai
-6 juillet
-16 décembre
-12 août
-20 septembre
-25 septembre
-26 avril
-1er novembre
-8 novembre
-3 juin
-23 septembre
-3 novembre
-2 octobre
-24 avril
-10 décembre
-21 août
-14 janvier
-26 avril
-24 septembre
-21 octobre
-25 octobre
-6 janvier
-25 juin
-31 août
-1er octobre
-13 mars
-9 juin
-7 mars
-15 décembre
-20 mai
-18 juillet
-28 octobre
-4 décembre
-14 février
-31 janvier
-17 décembre
-21 juin
-12 octobre
-6 avril
-24 novembre
-
-0.814.288.2
-
-Entrée en vigueur
-
-2000 A
-1986 A
-1990 A
-1984
-1991 A
-1980
-1983 A
-1981
-1983 A
-1991 A
-1994 A
-1991 A
-1982 A
-1997 A
-2002 A
-1996 A
-1997 A
-2001 A
-1985 A
-1988 A
-1986 A
-1986 A
-2002 A
-1995 A
-1985 A
-1983 A
-1982 A
-1991 A
-1983 A
-1994 A
-1992 A
-1992 A
-1983 A
-1980
-1991 A
-1991 A
-1997 A
-2001 A
-1991 A
-1993 A
-1995 A
-1997 A
-
 21 septembre
 7 novembre
 18 août
@@ -1497,18 +1458,14 @@ Entrée en vigueur
 2 octobre
 7 juin
 15 mars
-20 août
-2 octobre
-2 octobre
-4 mars
-14 mai
-1er mai
-17 mars
-21 septembre
-12 janvier
-6 juillet
-24 février
 
+1988
+1991
+1993
+1983
+1997
+1985
+1990
 2000
 1986
 1990
@@ -1540,17 +1497,7 @@ Entrée en vigueur
 1983
 1994
 1993
-1992
-1983
-1983
-1992
-1991
-1997
-2002
-1991
-1994
-1995
-1998
+
 23
 
 0.814.288.2
@@ -1561,57 +1508,72 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
-Signature sans réserve
-de ratification (Si)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
 
-Mexiquel k
+Entrée en vigueur
+
+Lettoniec
+Libanc
+Libéria a b
+Libyec
+Lituaniec
+Luxembourgc
+Madagascarc
+Malaisie d l
+Malawic
+Maldivesd
+Maltea b
+Marocc
+Mauricec
+Mauritaniec
+Mexique d l
+Moldovac
 Monacoc
 Mongoliec
-Myanmard
+Mozambiquec
+Myanmar e
 Namibiea b
 Nicaraguac
 Nigériac
-Norvège** c b
-Nouvelle-Zélandea o
+Norvège**c b
+Nouvelle-Zélande a o
 Oman* c
 Pakistanc
 Panamac
 Papouasie-Nouvelle-Guinéec
-Pays-Bas* ** a b
-Antilles néerlandaisesp
-Arubap
+Pays-Bas* ** c
+Antilles néerlandaises p
+Aruba p
 Pérouc
 Philippinesc
 Polognec
-Portugalc
+Portugal c
 République dominicainec
 République tchèquec
-Roumaniel k
-Royaume-Uni c
-Bermudesq
-Gibraltarq
-Ile de Manr
-Iles Caymanq
-Iles Falklandq
-Russiec
-Sainte-Luciec
-Saint-Kitts-et-Nevis c
-Saint-Vincent-et-les
-Grenadinesc
-Salomon, Ilesc
-Samoac
-Sao Tomé-et-Principec
-Sénégalc
-Serbie-et-Monténégroc s
-Seychellesd
-Sierra Leonec
-Singapoura b
 
+20 mai
+18 juillet
+28 octobre
+28 avril
+4 décembre
+14 février
+30 août
+31 janvier
+17 décembre
+20 mai
+21 juin
+12 octobre
+6 avril
+24 novembre
 23 avril
+11 octobre
 20 août
 15 octobre
+9 novembre
 4 mai
 18 décembre
 1er février
@@ -1631,53 +1593,26 @@ Singapoura b
 22 octobre
 24 juin
 19 octobre
-15 avril
-22 mai
-8 juin
-1er novembre
-2 avril
-9 mai
-14 novembre
-3 novembre
-12 juillet
-24 décembre
 
-1992
-1992 A
-2003 A
-1988 A
-2002 A
-2001 A
-2002 A
-1980 A
-1998 A
-1984 A
-1994 A
-1985 A
-1993 A
-1983
-1983
-1986
-1980 A
-2001 A
-1986
-1987
-1999 A
-1993 S
-1993 A
-1980
-1988
-1988
-1986
-1988
-1995
-1983 A
-2000 A
-1997 A
-
+20 août
+2 octobre
+2 octobre
+28 juillet
+4 mars
+14 mai
+30 novembre
+1er mai
+17 mars
+20 août
+21 septembre
+12 janvier
+6 juillet
+24 février
 23 juillet
+11 janvier
 20 novembre
 15 janvier
+9 février
 4 août
 18 mars
 1er mai
@@ -1697,20 +1632,67 @@ Singapoura b
 22 janvier
 24 septembre
 1er janvier
-15 juillet
-2 octobre
-23 juin
-1er décembre
-1er juillet
-23 juin
-14 novembre
-3 février
-12 octobre
-24 mars
+
+24
+
+1992 A
+1983 A
+1980
+2005 A
+1991 A
+1991 A
+2005
+1997 A
+2001 A
+2005 A
+1991 A
+1993 A
+1995 A
+1997 A
+1992
+2005
+1992 A
+2003 A
+2005
+1988 A
+2002 A
+2001 A
+2002 A
+1980 A
+1998 A
+1984 A
+1994 A
+1985 A
+1993 A
+1983
+1983
+1986
+1980 A
+2001 A
+1986
+1987
+1999 A
+1993 S
 
 1992
+1983
+1983
+2005
+1992
+1991
+2005
+1997
+2002
+2005
+1991
+1994
+1995
+1998
+1992
+2006
 1992
 2004
+2006
 1988
 2003
 2001
@@ -1730,106 +1712,201 @@ Singapoura b
 1988
 1999
 1993
-1993
-1983
-1988
-1988
-1986
-1988
-1995
-1984
-2000
-1998
-
-28 octobre
-30 juin
-7 février
-29 octobre
-16 janvier
-27 avril
-28 novembre
-26 juillet
-1er novembre
-
-1983 A
-2004 A
-2002 A
-1998 A
-1997 A
-1992 S
-1990 A
-2001 A
-1990 A
-
-28 janvier
-30 septembre
-7 mai
-29 janvier
-16 avril
-2 octobre
-28 février
-26 octobre
-1er février
-
-1984
-2004
-2002
-1999
-1997
-1983
-1991
-2001
-1991
-
-24
-
-Entrée en vigueur
 
 Prévention de la pollution par les navires – prot. de 1978
+
+0.814.288.2
 
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
-Signature sans réserve
-de ratification (Si)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
 
-Slovaquiec
+Entrée en vigueur
+
+Roumanie d l
+Royaume-Uni* c
+Bermudes q
+Gibraltar q
+Ile de Man r
+Iles Cayman q
+Iles Falkland q
+Russie c
+Sainte-Luciec
+Saint-Kitts-et-Nevis* c
+Saint-Vincent-et-les Grenadinesc
+Salomon, Ilesc
+Samoac
+Sao Tomé-et-Principec
+Sénégalc
+Serbiec s
+Seychellese
+Sierra Leonec
+Singapour c
+Slovaquie c
 Slovéniec
 Sri Lankac
 Suède** c
 Suissec t
 Surinamec
-Syrie* d
+Syrie* e
 Togoc
 Tongac
 Trinité-et-Tobagoc
 Tunisiec
-Turquiel k
+Turquie d l
 Tuvaluc
 Ukrainec
 Uruguayc
-Vanuatuc
-Venezuelac
-Vietnamd
 
+15 avril
+1993 A
+22 mai
+1980
+8 juin
+1988
+1er novembre 1988
+2 avril
+1986
+9 mai
+1988
+14 novembre 1995
+3 novembre 1983 A
+12 juillet
+2000 A
+24 décembre 1997 A
+28 octobre
+1983 A
+30 juin
+2004 A
+7 février
+2002 A
+29 octobre
+1998 A
+16 janvier
+1997 A
+27 avril
+1992 S
+28 novembre 1990 A
+26 juillet
+2001 A
+1er novembre 1990 A
 30 janvier
-12 novembre
+1995 S
+12 novembre 1992 S
 24 juin
+1997 A
 9 juin
-15 décembre
-4 novembre
-9 novembre
+1980
+15 décembre 1987 A
+4 novembre 1988 A
+9 novembre 1988 A
 9 février
+1990 A
 1er février
+1996 A
 6 mars
+2000 A
 10 octobre
+1980 A
 10 octobre
+1990 A
 22 août
+1985 A
 25 octobre
+1993 A
 30 avril
+1979 Si
+
+15 juillet
+1993
+2 octobre
+1983
+23 juin
+1988
+1er décembre 1988
+1er juillet
+1986
+23 juin
+1988
+14 novembre 1995
+3 février
+1984
+12 octobre
+2000
+24 mars
+1998
+28 janvier
+1984
+30 septembre 2004
+7 mai
+2002
+29 janvier
+1999
+16 avril
+1997
+2 octobre
+1983
+28 février
+1991
+26 octobre
+2001
+1er février
+1991
+1er janvier
+1993
+25 juin
+1991
+24 septembre 1997
+2 octobre
+1983
+15 mars
+1988
+4 février
+1989
+9 février
+1989
+9 mai
+1990
+1er mai
+1996
+6 juin
+2000
+2 octobre
+1983
+10 janvier
+1991
+22 novembre 1985
+25 janvier
+1994
+2 octobre
+1983
+
+25
+
+0.814.288.2
+
+Protection de l’équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Vanuatuc
+Venezuela c
+Vietname
+
 13 avril
 29 juillet
 29 mai
@@ -1845,85 +1922,46 @@ e
 f
 g
 h
-
 i
-j
 
+j
 k
+
 l
 m
 n
+o
+p
+q
+r
+s
+t
 
-0.814.288.2
+26
 
 Entrée en vigueur
 
-1995 S
-1992 S
-1997 A
-1980
-1987 A
-1988 A
-1988 A
-1990 A
-1996 A
-2000 A
-1980 A
-1990 A
-1985 A
-1993 A
-1979 Si
 1989 A
 1994 A
 1991 A
 
-1er janvier
-25 juin
-24 septembre
-2 octobre
-15 mars
-4 février
-9 février
-9 mai
-1er mai
-6 juin
-2 octobre
-10 janvier
-22 novembre
-25 janvier
-2 octobre
 13 juillet
 29 octobre
 29 août
 
-1993
-1991
-1997
-1983
-1988
-1989
-1989
-1990
-1996
-2000
-1983
-1991
-1985
-1994
-1983
 1989
 1994
 1991
 
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
-pourront être consultés à l’adresse du site Internet l’Organisation maritime internationale
-(OMI): http://www.imo.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO, à l'exception de celles
+de la Suisse. Les textes originaux peuvent être consultés sous: www.untreaty.un.org/ ou
+obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
 Cet Etat a accepté les annexes III et V de la convention.
 Cet Etat n’a pas accepté l’annexe IV de la convention.
 Cet Etat a accepté les annexes III, IV et V de la convention.
+Cet Etat a accepté l’annexe V de la convention.
 Cet Etat n’a pas accepté les annexes III, IV et V de la convention.
 Cet Etat n’a pas accepté les annexes IV et V de la convention.
 Cet Etat a accepté les annexes III et IV de la convention.
@@ -1939,37 +1977,9 @@ d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc
 est devenue une Région administrative spéciale (RAS) de la République populaire de
 Chine. En vertu de la déclaration chinoise du 10 déc. 1999, la convention est également
 applicable à la RAS Macao à partir du 20 déc. 1999.
-Cet Etat a accepté l’annexe V de la convention.
 Cet Etat n’a pas accepté les annexes III et IV de la convention.
 Les annexes III et V s’appliquent également au Groenland.
 Les annexes III, IV et V s’appliquent également aux Iles Féroé.
-
-25
-
-0.814.288.2
-
-Etats parties
-
-o
-p
-q
-r
-s
-t
-
-26
-
-Protection de l’équilibre écologique
-
-Ratification
-Adhésion (A)
-Déclaration
-de succession (S)
-Signature sans réserve
-de ratification (Si)
-
-Entrée en vigueur
-
 Cet Etat n’a pas accepté l’annexe IV de la convention, sauf pour l’Antarctique.
 Les annexes III et V s’appliquent également aux Antilles néerlandaises et Aruba.
 La ratification ne vaut que pour les annexes I, II, III et V de la convention.
