@@ -4,8 +4,8 @@ sr: "0.814.323"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503"
 title: "Protokoll vom 31. Oktober 1988 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die Bekämpfung von Emissionen von Stickstoffoxiden oder ihres grenzüberschreitenden Flusses (mit Anhang und Erkl.)"
 lang: "de"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20040804/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20040804-de-pdf-a.pdf"
+version: "2007-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20070531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20070531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 18. September 1990
 In Kraft getreten für die Schweiz am 14. Februar 1991
 
-(Stand am 12. Oktober 2004)
+(Stand am 31. Mai 2007)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen3 über weiträumige grenzüberschreitende Luftverunreinigung durchzuführen,
@@ -86,8 +86,7 @@ Im Sinne dieses Protokolls
 
 1.
 
-bedeutet «Übereinkommen» das am 13. November 19794 in Genf angenommene Übereinkommen über weiträumige grenzüberschreitende
-Luftverunreinigung;
+bedeutet «Übereinkommen» das am 13. November 19794 in Genf angenommene Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung;
 
 2.
 
@@ -143,8 +142,7 @@ bedeutet «grössere neue ortsfeste Quelle» jede neue ortsfeste Quelle, deren
 thermische Eingangsleistung mindestens 50 MW beträgt;
 
 10. bedeutet «grössere Kategorie von Quellen» jede Kategorie von Quellen, die
-luftverunreinigende Stoffe in Form von Stickstoffoxiden emittieren oder
-emittieren können, einschliesslich der im technischen Anhang beschriebenen
+luftverunreinigende Stoffe in Form von Stickstoffoxiden emittieren oder emittieren können, einschliesslich der im technischen Anhang beschriebenen
 Kategorien, und die mindestens 10 v. H. der gesamten jährlichen Emissionen
 von Stickstoffoxiden des Landes erzeugen, gemessen oder berechnet im ersten Kalenderjahr, das auf den Tag des Inkrafttretens dieses Protokolls folgt,
 und danach alle vier Jahre;
@@ -1276,7 +1274,7 @@ Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
 
 0.814.323
 
-Geltungsbereich des Protokolls am 4. August 2004
+Geltungsbereich 31. Mai 200710
 Vertragsstaaten
 
 Ratifikation
@@ -1298,14 +1296,16 @@ Irland
 Italien
 Kanada
 Liechtenstein
+Litauen
 Luxemburg
-Niederlande*
+Niederlande* b
 Norwegen
 Österreich
 Russland
 Schweden
 Schweiz
 Slowakei
+Slowenien
 Spanien
 Tschechische Republik
 Ukraine
@@ -1353,6 +1353,7 @@ Jersey
 19. Mai
 25. Januar
 24. März
+26. Mai
 4. Oktober
 11. Oktober
 11. Oktober
@@ -1361,6 +1362,7 @@ Jersey
 27. Juli
 18. September
 28. Mai
+5. Januar
 4. Dezember
 30. September
 24. Juli
@@ -1380,6 +1382,7 @@ Jersey
 1992
 1991
 1994
+2006 B
 1990
 1989
 1989
@@ -1388,6 +1391,7 @@ Jersey
 1990
 1990
 1993 N
+2006 B
 1990
 1993 N
 1989
@@ -1407,6 +1411,7 @@ Jersey
 17. August
 25. April
 22. Juni
+24. August
 14. Februar
 14. Februar
 14. Februar
@@ -1415,6 +1420,7 @@ Jersey
 14. Februar
 14. Februar
 1. Januar
+5. April
 4. März
 1. Januar
 14. Februar
@@ -1434,6 +1440,7 @@ Jersey
 1992
 1991
 1994
+2006
 1991
 1991
 1991
@@ -1442,6 +1449,7 @@ Jersey
 1991
 1991
 1993
+2006
 1991
 1993
 1991
@@ -1453,11 +1461,43 @@ Jersey
 1991
 1991
 
+10
+
+In-Kraft-Treten
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+21
+
+0.814.323
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zypern
+
+2. September
+
 *
 
 a
+b
+
+22
 
 In-Kraft-Treten
+
+2004 B
+
+1. Dezember
+
+2004
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -1465,11 +1505,4 @@ und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 Das Prot. ist nicht anwendbar auf die Färöer Inseln und Grönland.
-
-21
-
-0.814.323
-
-22
-
-Schutz des ökologischen Gleichgewichts
+Für das Königreich in Europa.

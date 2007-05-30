@@ -4,8 +4,8 @@ sr: "0.814.323"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503"
 title: "Protocole du 31 octobre 1988 à la Convention sur la pollution atmosphérique transfrontière à longue distance de 1979, relatif à la lutte contre les émissions d'oxydes d'azote ou leurs flux transfrontières (avec annexe et déclaration)"
 lang: "fr"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20040804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20040804-fr-pdf-a.pdf"
+version: "2007-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20070531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20070531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 22 juin 19901
 Instrument de ratification déposé par la Suisse le 18 septembre 1990
 Entré en vigueur pour la Suisse le 14 février 1991
 
-(Etat le 12 octobre 2004)
+(Etat le 31 mai 2007)
 
 Les Parties,
 Résolues à appliquer la Convention2 sur la pollution atmosphérique transfrontière à
@@ -1267,7 +1267,7 @@ Suivent les signatures
 Pollution atmosphérique transfrontière à longue distance –
 Prot. du 1988
 
-Champ d’application du Protocole le 4 août 2004
+Champ d'application le 31 mai 20079
 Etats parties
 
 Ratification
@@ -1281,6 +1281,7 @@ Bélarus
 Belgique
 Bulgarie
 Canada
+Chypre
 Communauté européenne
 (CE/UE/CEE)
 Danemark* a
@@ -1294,20 +1295,18 @@ Hongrie
 Irlande
 Italie
 Liechtenstein
+Lituanie
 Luxembourg
 Norvège
-Pays-Bas
+Pays-Basb
 République tchèque
 Royaume-Uni*
-Jersey
+Akrotiri et Dhekelia
 Guernesey
 Ile de Man
-Akrotiri et Dhekelia
+Jersey
 Russie
 Slovaquie
-Suède
-Suisse
-Ukraine
 
 16 novembre
 15 janvier
@@ -1315,6 +1314,7 @@ Ukraine
 8 novembre
 30 mars
 25 janvier
+2 septembre
 
 1990
 1990
@@ -1322,20 +1322,21 @@ Ukraine
 2000
 1989
 1991
+2004 A
 
 14 février
+1991
 14 février
+1991
 14 février
+1991
 6 février
-14 février
-25 avril
-
-1991
-1991
-1991
 2001
+14 février
 1991
+25 avril
 1991
+1er décembre 2004
 
 17 décembre
 1er mars
@@ -1349,6 +1350,7 @@ Ukraine
 17 octobre
 19 mai
 24 mars
+26 mai
 4 octobre
 11 octobre
 11 octobre
@@ -1360,9 +1362,6 @@ Ukraine
 15 octobre
 21 juin
 28 mai
-27 juillet
-18 septembre
-24 juillet
 
 1993 A
 1993
@@ -1376,6 +1375,7 @@ Ukraine
 1994
 1992
 1994
+2006 A
 1990
 1989
 1989
@@ -1387,9 +1387,6 @@ Ukraine
 1990
 1989
 1993 S
-1990
-1990
-1989
 
 17 mars
 30 mai
@@ -1403,6 +1400,7 @@ Ukraine
 15 janvier
 17 août
 22 juin
+24 août
 14 février
 14 février
 14 février
@@ -1414,9 +1412,10 @@ Ukraine
 14 février
 14 février
 1er janvier
-14 février
-14 février
-14 février
+
+9
+
+Entrée en vigueur
 
 1994
 1993
@@ -1430,6 +1429,7 @@ Ukraine
 1995
 1992
 1994
+2006
 1991
 1991
 1991
@@ -1441,27 +1441,61 @@ Ukraine
 1991
 1991
 1993
-1991
-1991
-1991
 
-*
-
-a
-
-Entrée en vigueur
-
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Le Protocole ne s’applique pas aux îles Féroé et Groenland.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 21
 
 0.814.323
 
+Protection de l’équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Slovénie
+Suède
+Suisse
+Ukraine
+
+5 janvier
+27 juillet
+18 septembre
+24 juillet
+
+*
+
+a
+b
+
 22
 
-Protection de l’équilibre écologique
+Entrée en vigueur
+
+2006 A
+1990
+1990
+1989
+
+5 avril
+14 février
+14 février
+14 février
+
+2006
+1991
+1991
+1991
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
+Pour le Royaume en Europe.
