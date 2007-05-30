@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.24"
 title: "Règlement relatif au contrôle sanitaire des piscines et bains publics"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/172397/fr"
+version: "2007-05-31"
+source: "https://www.lexfind.ch/tolv/172398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31142"
 format: "pdf"
 ---
@@ -18,82 +18,82 @@ Tableau historique
 du 24 janvier 1990
 (Entrée en vigueur : 1 er avril 1990)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la lutte contre les maladies transmissibles de l'homme, du 18 décembre 1970, et l'ordonnance fédérale sur la désinfection et la désinfestation, du 4 novembre
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 18 décembre 1970, et l’ordonnance fédérale sur la désinfection et la désinfestation, du 4 novembre
 1981;
-vu l'article 51 de la loi sur les eaux, du 5 juillet 1961,
+vu l’article 51 de la loi sur les eaux, du 5 juillet 1961,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 But
-1 Le présent règlement a pour but de garantir l'hygiène générale et prévenir la transmission d'agents pathogènes dans les lieux de baignade définis ci-après.
-2 Le présent règlement est applicable aux piscines, ainsi qu'aux établissements et emplacements de bains publics, à l'exclusion des installations et emplacements privés servant à
-l'usage d'un particulier et de sa famille.
+1 Le présent règlement a pour but de garantir l’hygiène générale et prévenir la transmission d’agents pathogènes dans les lieux de baignade définis ci-après.
+2 Le présent règlement est applicable aux piscines, ainsi qu’aux établissements et emplacements de bains publics, à l’exclusion des installations et emplacements privés servant à
+l’usage d’un particulier et de sa famille.
 3 Sont réputées piscines publiques au sens du présent règlement tous les bassins artificiels de natation ou de baignade en commun destinés à des collectivités.
 4 Ce sont :
 a) les piscines couvertes;
 b) les piscines de plein air;
-c) les piscines d'école (bassins d'enseignement);
-d) les piscines d'hôtel;
-e) les pataugeoires dans les parcs publics ou dans les ensembles d'habitation;
-f) les mini-piscines dans les ensembles d'habitation et les centres de vacances, de sport, de fitness, notamment;
+c) les piscines d’école (bassins d’enseignement);
+d) les piscines d’hôtel;
+e) les pataugeoires dans les parcs publics ou dans les ensembles d’habitation;
+f) les mini-piscines dans les ensembles d’habitation et les centres de vacances, de sport, de fitness, notamment;
 g) les bassins de physiothérapie.
 5 Par établissements et emplacements de bains publics, on entend tous les lieux aménagés ou non permettant la natation ou la baignade en commun en eaux de surface naturelles
 courantes, ou stagnantes.
 Art. 2 Département compétent
-Le département de l'économie et de la santé est chargé de l'exécution du présent règlement.
-Art. 3 Service cantonal d'écotoxicologie
-Le contrôle sanitaire des piscines et bains publics est assuré par le service cantonal d'écotoxicologie (ci-après : service d'écotoxicologie).
+Le département de l’économie et de la santé (2) est chargé de l’exécution du présent règlement.
+Art. 3 Service cantonal d’écotoxicologie
+Le contrôle sanitaire des piscines et bains publics est assuré par le service cantonal d’écotoxicologie (ci-après : service d’écotoxicologie).
 Art. 4 Déclarations
-Les dates d'ouverture et de fermeture des piscines et des établissements de bains publics, ainsi que leur création, doivent être annoncées au service d'écotoxicologie par le responsable
-de l'exploitation.
+Les dates d’ouverture et de fermeture des piscines et des établissements de bains publics, ainsi que leur création, doivent être annoncées au service d’écotoxicologie par le
+responsable de l’exploitation.
 
 Chapitre II Contrôle des piscines
 Art. 5 Contrôles et prélèvements
-1 En ce qui concerne les piscines, le service d'écotoxicologie procède aux contrôles et prélèvements quand et aussi souvent qu'il le juge nécessaire.
-2 En outre, il contrôle l'état de propreté des sols et des murs ainsi que les substances et produits utilisés pour la désinfection des installations.
+1 En ce qui concerne les piscines, le service d’écotoxicologie procède aux contrôles et prélèvements quand et aussi souvent qu’il le juge nécessaire.
+2 En outre, il contrôle l’état de propreté des sols et des murs ainsi que les substances et produits utilisés pour la désinfection des installations.
 3 Les prélèvements sont soumis à des analyses physico-chimiques et bactériologiques afin de contrôler si les exigences sont respectées. Les contrôles physico-chimiques sont
 effectués sur-le-champ, en 2 endroits et sont répétés au moins 2 fois.
-4 Pour les établissements disposant d'une installation de régénération de l'eau en utilisant le chlore, le bioxyde de chlore ou l'eau de Javel comme produit de désinfection et dont la
-température de l'eau ne dépasse pas 30°C, lorsque les exigences de qualité physico-chimique sont remplies, le prélèvement n'est pas soumis à l'analyse bactériologique.
-Art. 6 Rapport d'analyses
-Après chaque contrôle, le service d'écotoxicologie adresse au responsable de l'établissement un rapport contenant les résultats des analyses et l'exposé de ses conclusions.
+4 Pour les établissements disposant d’une installation de régénération de l’eau en utilisant le chlore, le bioxyde de chlore ou l’eau de Javel comme produit de désinfection et dont la
+température de l’eau ne dépasse pas 30°C, lorsque les exigences de qualité physico-chimique sont remplies, le prélèvement n’est pas soumis à l’analyse bactériologique.
+Art. 6 Rapport d’analyses
+Après chaque contrôle, le service d’écotoxicologie adresse au responsable de l’établissement un rapport contenant les résultats des analyses et l’exposé de ses conclusions.
 Art. 7 Résultats des analyses
 1 Si le contrôle physico-chimique et bactériologique donne lieu à des constatations défavorables, compte tenu des exigences, un nouveau contrôle physico-chimique et bactériologique
-est effectué par le service d'écotoxicologie, après notification du rapport dont une copie est alors transmise au médecin cantonal.
-2 S'il s'agit d'une piscine d'école (bassin d'enseignement), notification du rapport est également faite au service de santé de la jeunesse.
+est effectué par le service d’écotoxicologie, après notification du rapport dont une copie est alors transmise au médecin cantonal.
+2 S’il s’agit d’une piscine d’école (bassin d’enseignement), notification du rapport est également faite au service de santé de la jeunesse.
 Art. 8 Médecin cantonal
-1 Le médecin cantonal peut interdire la baignade dans les piscines ne répondant pas aux conditions que commandent l'hygiène en général et la prophylaxie.
+1 Le médecin cantonal peut interdire la baignade dans les piscines ne répondant pas aux conditions que commandent l’hygiène en général et la prophylaxie.
 Hygiène et prophylaxie
 
-2 Le service d'écotoxicologie est habilité à signifier à l'autorité communale ou au propriétaire la fermeture d'une piscine pour une durée n'excédant pas 3 jours lorsque les conditions
-suivantes indiquent que l'installation en question est insalubre :
+2 Le service d’écotoxicologie est habilité à signifier à l’autorité communale ou au propriétaire la fermeture d’une piscine pour une durée n’excédant pas 3 jours lorsque les conditions
+suivantes indiquent que l’installation en question est insalubre :
 a) présence de déchets dans les bassins et exigences concernant la turbidité visuelle et la teneur en désinfectant non remplies;
-b) teneur de l'eau en désinfectant trop élevée;
-c) pH de l'eau inférieur à 6 ou supérieur à 9;
+b) teneur de l’eau en désinfectant trop élevée;
+c) pH de l’eau inférieur à 6 ou supérieur à 9;
 d) installation de régénération en dérangement grave.
-3 Au-delà de 3 jours, le Conseil d'Etat statue sur le maintien d'une telle décision.
-4 Lorsque l'autorité communale ou le propriétaire de l'établissement fermé considère que l'installation remplit à nouveau les exigences requises, il en informe le service d'écotoxicologie.
-Art. 9 Piscines, registre d'exploitation
-1 Les responsables sanitaires des piscines doivent tenir un registre d'exploitation indiquant, chaque jour :
-a) les dosages du désinfectant utilisé pour le traitement de l'eau;
-b) le pH et la température de l'eau;
-c) l'estimation du nombre de baigneurs;
+3 Au-delà de 3 jours, le Conseil d’Etat statue sur le maintien d’une telle décision.
+4 Lorsque l’autorité communale ou le propriétaire de l’établissement fermé considère que l’installation remplit à nouveau les exigences requises, il en informe le service d’écotoxicologie.
+Art. 9 Piscines, registre d’exploitation
+1 Les responsables sanitaires des piscines doivent tenir un registre d’exploitation indiquant, chaque jour :
+a) les dosages du désinfectant utilisé pour le traitement de l’eau;
+b) le pH et la température de l’eau;
+c) l’estimation du nombre de baigneurs;
 d) toute remarque pouvant intéresser les fonctionnaires chargés du contrôle sanitaire.
-2 Le registre d'exploitation doit être constamment à jour et à disposition du service d'écotoxicologie.
+2 Le registre d’exploitation doit être constamment à jour et à disposition du service d’écotoxicologie.
 Art. 10 Frais
-Les frais de contrôle et d'analyses prévus aux articles 5 et 7 ainsi que les frais de désinfection et des autres mesures prises suite à l'application de l'article 8 sont à la charge de
-l'établissement en cause.
+Les frais de contrôle et d’analyses prévus aux articles 5 et 7 ainsi que les frais de désinfection et des autres mesures prises suite à l’application de l’article 8 sont à la charge de
+l’établissement en cause.
 Art. 11 Exigences de qualité
-Les exigences de qualité physico-chimique et bactériologique requises pour l'eau des piscines sont les suivantes :
+Les exigences de qualité physico-chimique et bactériologique requises pour l’eau des piscines sont les suivantes :
 A. Exigences physico-chimiques
 Déchets : absence de déchets visibles.
-Couleur : l'eau ne doit pas présenter de coloration visible.
-Turbidité visuelle : l'eau doit être suffisamment limpide pour que le fond du bassin soit visible de tous les points de son pourtour.
+Couleur : l’eau ne doit pas présenter de coloration visible.
+Turbidité visuelle : l’eau doit être suffisamment limpide pour que le fond du bassin soit visible de tous les points de son pourtour.
 Valeur de pH : 7,3 à 7,8; exceptionnellement 8.
 Teneur résiduelle en produit désinfectant :
-1° Chlore : la teneur en chlore, en relation avec la valeur pH de l'eau de la piscine, doit se situer dans les limites indiquées ci-après :
-Limites pour l'eau du bassin
+1° Chlore : la teneur en chlore, en relation avec la valeur pH de l’eau de la piscine, doit se situer dans les limites indiquées ci-après :
+Limites pour l’eau du bassin
 pH
 
 de 7,3 à 7,7
@@ -102,41 +102,41 @@ de 7,7 à 8,0
 
 Chlore actif libre de 0,2 à 0,5 mg/l de 0,3 à 0,5 mg/l
 
-Dans les piscines de plein air, le matin de bonne heure, une teneur de chlore allant jusqu'à 0,8 mg/l de chlore actif libre est admissible si les conditions météorologiques et
-l'affluence probable de baigneurs le justifient.
+Dans les piscines de plein air, le matin de bonne heure, une teneur de chlore allant jusqu’à 0,8 mg/l de chlore actif libre est admissible si les conditions météorologiques et
+l’affluence probable de baigneurs le justifient.
 Dans les bassins chauffés au-delà de 30°C et équipés de systèmes de massage, la teneur en chlore libre doit être comprise entre 0,7 mg/1 et 1,0 mg/1.
-2° Bioxyde de chlore : la teneur en bioxyde de chlore de l'eau du bassin doit se situer entre 0,05 et 0,10 mg ClO2/1, ce qui correspond à 0,13 et 0,26 mg chlore actif/1,
-3° brome : la teneur en brome de l'eau du bassin doit se situer entre 0,5 et 0,8 mg Br2/1,
-4° ozone : la teneur en ozone de l'eau du bassin doit atteindre au maximum 0,02 mg 03/1,
-5° composés organiques chloro-bromés : la teneur en composés organiques chloro-bromés dans l'eau du bassin doit se situer entre 0,5 et 1,0 mg/1, calculée comme pour du
+2° Bioxyde de chlore : la teneur en bioxyde de chlore de l’eau du bassin doit se situer entre 0,05 et 0,10 mg ClO2/1, ce qui correspond à 0,13 et 0,26 mg chlore actif/1,
+3° brome : la teneur en brome de l’eau du bassin doit se situer entre 0,5 et 0,8 mg Br2/1,
+4° ozone : la teneur en ozone de l’eau du bassin doit atteindre au maximum 0,02 mg 03/1,
+5° composés organiques chloro-bromés : la teneur en composés organiques chloro-bromés dans l’eau du bassin doit se situer entre 0,5 et 1,0 mg/1, calculée comme pour du
 brome actif libre.
 B. Exigences bactériologiques
-Germes totaux : nombre de colonies dans 1 ml, inférieur ou égal à 1000 après 3 jours d'incubation à 30°C.
+Germes totaux : nombre de colonies dans 1 ml, inférieur ou égal à 1000 après 3 jours d’incubation à 30°C.
 Familles des entérobactéries : Coliformes (germes lactose positifs) : nombre de colonies inférieur ou égal à 10/100 ml. Escherichia coli : nombre de colonies égal à 0/100 ml.
 
 Chapitre III Contrôle des bains publics
 Art. 12 Contrôles et prélèvements
-1 En ce qui concerne les établissements et emplacements de bains publics, le service d'écotoxicologie procède à des contrôles et à des prélèvements quand et aussi souvent qu'il le
+1 En ce qui concerne les établissements et emplacements de bains publics, le service d’écotoxicologie procède à des contrôles et à des prélèvements quand et aussi souvent qu’il le
 juge nécessaire.
 2 Les prélèvements sont soumis à des analyses microbiologiques. Si le service le juge nécessaire, des analyses physico-chimiques peuvent être effectuées.
 Art. 13 Résultats des analyses
-Si le contrôle donne lieu à des constatations défavorables, compte tenu des normes de tolérance, le service d'écotoxicologie adresse au responsable de l'établissement ou à l'autorité
-communale intéressée un rapport contenant le résultat des analyses et l'exposé de ses conclusions. Il transmet copie de son rapport au médecin cantonal.
+Si le contrôle donne lieu à des constatations défavorables, compte tenu des normes de tolérance, le service d’écotoxicologie adresse au responsable de l’établissement ou à l’autorité
+communale intéressée un rapport contenant le résultat des analyses et l’exposé de ses conclusions. Il transmet copie de son rapport au médecin cantonal.
 Art. 14 Hygiène et prophylaxie
 Le médecin cantonal ordonne toutes mesures nécessaires; il peut interdire la baignade dans les établissements et sur les emplacements de bains publics ne répondant pas aux
-conditions que commandent l'hygiène en général et la prophylaxie.
+conditions que commandent l’hygiène en général et la prophylaxie.
 Art. 15 Frais
-Les frais de désinfection et des autres mesures ordonnées en application des articles 12 à 14 inclus sont à la charge de l'établissement en cause ou de la commune intéressée.
+Les frais de désinfection et des autres mesures ordonnées en application des articles 12 à 14 inclus sont à la charge de l’établissement en cause ou de la commune intéressée.
 
 Chapitre IV Tarifs
-Art. 16 Facturation des analyses
-1 Les analyses exécutées d'office ou sur demande sont facturées conformément au règlement fixant le tarif applicable aux analyses effectuées par le service d'écotoxicologie.
-2 Lorsque les exigences concernant le nombre de colonies de germes totaux ou le nombre de coliformes sont dépassées, les recherches éventuelles d'autres bactéries contaminantes
-sont également facturées.
+Art. 16(3) Facturation des analyses
+1 Lors du contrôle d'une piscine, un émolument de 110 F est perçu pour l'examen physico-chimique d'un bassin. Un émolument de 40 F est perçu par bassin supplémentaire.
+2 Toute analyse supplémentaire est facturée conformément au tarif pour le contrôle officiel des denrées alimentaires de l'association des chimistes cantonaux suisses tel que prévu par
+l'article 40 du règlement d'exécution de la loi sur les eaux, du 15 mars 2006.
 
 Chapitre V Dispositions finales
 Art. 17 Sanctions
-Les contrevenants au présent règlement sont passibles des peines prévues à l'article 37, 26°, de la loi pénale genevoise, du 20 septembre 1941.
+Les contrevenants au présent règlement sont passibles des peines prévues à l’article 37, 26°, de la loi pénale genevoise, du 20 septembre 1941.
 Art. 18 Clause abrogatoire
 Le règlement relatif au contrôle sanitaire des piscines et bains publics, du 1 er juin 1965, est abrogé.
 Art. 19 Entrée en vigueur
@@ -159,8 +159,14 @@ Entrée en vigueur
 01.04.1990
 
 22.12.1993
+28.02.2006
+23.05.2007
 
 01.01.1994
+28.02.2006
+31.05.2007
 
-Modification :
+Modifications :
 1. n.t. : dénomination du département (2)
+2. n.t. : rectification selon 7C/1, B 2 05 (2)
+3. n.t. : 16
