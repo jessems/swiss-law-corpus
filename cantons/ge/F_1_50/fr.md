@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l'organisation et le personnel de la prison"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/171059/fr"
+version: "2007-05-31"
+source: "https://www.lexfind.ch/tolv/171062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
 
 Loi sur l'organisation et le personnel de la prison
+(LOPP)
 
 F 1 50
 
@@ -66,6 +67,17 @@ circonstances particulières, une partie des frais que sa formation a occasionn�
 3 Après avoir subi un examen médical satisfaisant, les fonctionnaires de la prison (ci-après : fonctionnaires) sont nommés pour 2 ans à titre d'épreuve. Cette période peut être
 prolongée d'une année au plus.
 4 Lorsque la période d'épreuve est terminée et si l'intéressé est confirmé dans ses fonctions, sa nomination est faite pour une durée indéterminée.
+5 Le Conseil d'Etat est l'autorité de nomination. (14)
+6 Le Conseil d'Etat peut déléguer au chef du département la compétence de procéder d'entente avec l'office du personnel de l'Etat à la nomination des fonctionnaires de la prison et de
+fixer leur rétribution en application des articles 21 et 22 de la présente loi.(14)
+Art. 6A (14) Domicile
+1 Le Conseil d'Etat peut exiger des membres du personnel de la prison l'obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand
+l'éloignement de leur domicile porte préjudice à l'accomplissement de leurs devoirs de service.
+2 Le Conseil d'Etat peut déléguer cette compétence au département agissant d'entente avec l'office du personnel de l'Etat.
+Art. 6B (14) Protection de la personnalité
+1 Il est veillé à la protection de la personnalité des fonctionnaires de la prison et des stagiaires, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
+2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
+3 Les modalités sont fixées par règlement.
 Art. 7 Serment
 Les fonctionnaires prêtent serment par-devant le chef du département, conformément à l'article 4, alinéa 3, de la loi sur la prestation des serments, du 24 septembre 1965.
 Art. 8 Obligation de service
@@ -80,6 +92,7 @@ Art. 8A (11) Heures supplémentaires
 l'occasion de services exceptionnels, peuvent être rétribuées en espèces sur décision du chef du département.
 4 Les dispositions prévues aux articles 24 et 25 demeurent applicables.
 Art. 8B (11) Horaire à temps partiel
+
 1 Les fonctionnaires qui ont été confirmés dans leurs fonctions peuvent être autorisés à exercer une activité à temps partiel.
 2 Ils doivent accomplir 50% au moins de l'horaire de travail en vigueur dans l'administration cantonale.
 3 Ils ne peuvent exercer une autre activité professionnelle, sauf cas exceptionnel soumis à l'autorisation du Conseil d'Etat.
@@ -92,7 +105,6 @@ du public et l'accès aux documents, du 5 octobre 2001, ou les instructions reç
 département.
 Art. 10 Interdiction d'accepter des avantages personnels
 Il est interdit aux fonctionnaires de solliciter ou d'accepter pour eux-mêmes ou pour autrui, tout don, gratification ou avantage quelconque en rapport avec l'exercice de leurs fonctions.
-
 Art. 11 Jours de repos
 Tout fonctionnaire a droit à 60 jours de repos par année.
 Art. 12(7) Chevron d'appointé
@@ -109,9 +121,26 @@ c) de 2 représentants désignés par les fonctionnaires.
 5 Le préavis de la commission est transmis immédiatement au Conseil d'Etat.
 Art. 14 Démission
 Tout fonctionnaire a le droit de résigner sa fonction moyennant un préavis donné par écrit au moins 3 mois à l'avance et pour la fin d'un mois.
-Art. 15 Mise à la retraite d'office et transfert
-1 Le fonctionnaire devenu incapable en permanence de remplir les devoirs de sa charge peut être mis d'office à la retraite par le Conseil d'Etat, après expertise médicale, s'il y a lieu.
-2 Si l'intéressé reste néanmoins capable d'occuper un autre poste, le Conseil d'Etat peut ordonner son transfert dans un autre service de l'administration.
+Art. 14A(14) Résiliation des rapports de service
+1 Après la période d'épreuve, le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire de la prison pour motif fondé, notamment en raison de l'inaptitude à remplir les
+exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement de la prison.
+2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat.
+3 Le délai de résiliation des rapports de service est de trois mois pour la fin d'un mois.
+4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997,
+s'appliquent par analogie.
+5 L'article 15 de la présente loi demeure réservé.
+Art. 15(14) Mise à la retraite pour cause d'invalidité
+1 Le fonctionnaire de la prison qui est devenu incapable en permanence de remplir les devoirs de sa charge ou d'une charge dans l'administration cantonale pour laquelle il est qualifié
+peut être mis à la retraite par le Conseil d'Etat, après expertise médicale, s'il y a lieu, pour cause d'invalidité et a droit immédiatement aux prestations prévues à cet effet par les statuts
+de la caisse de prévoyance.
+2 Si l'intéressé, bien qu'inapte à remplir les devoirs de la charge de fonctionnaire de la prison, reste capable de remplir un autre emploi, pour lequel il est qualifié, le Conseil d'Etat peut
+ordonner son transfert dans une autre administration où il servira dans des conditions salariales égales. Dans cette éventualité, tout ce qui a trait à la prévoyance professionnelle est
+réglé conformément aux statuts de la caisse de prévoyance.
+3 Le Conseil d'Etat peut déléguer la compétence des alinéas 1 et 2 au chef du département agissant d'entente avec l'office du personnel de l'Etat.
+Art. 15A(14)Prestations spéciales
+1 Indépendamment des dispositions de l'article 15, le Conseil d'Etat peut accorder des prestations spéciales au fonctionnaire atteint d'une invalidité permanente, totale ou partielle,
+lorsque celle-ci est la conséquence de lésions subies dans l'accomplissement du service.
+2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat.
 Art. 16 Limite d'âge
 1 La limite d'âge est fixée à :
 a) 63 ans révolus pour le directeur, le directeur adjoint et le gardien-chef;
@@ -121,30 +150,31 @@ c) 57 ans révolus pour tous les autres fonctionnaires.
 demande, à rester en activité. Toutefois, cette autorisation ne peut se prolonger au-delà du jour où l'intéressé a droit au maximum de pension, ni dépasser de 2 ans la limite d'âge.
 Art. 17 Peines disciplinaires
 1 Les peines disciplinaires qui peuvent être infligées au personnel de la prison sont, suivant la gravité du cas :
-a) l'avertissement;
-b) le blâme;
-c) des services supplémentaires;
-d) la suspension pour une durée déterminée, sans traitement;
-e) la dégradation;
-f) la révocation.
+a) le blâme;
+b) des services supplémentaires;
+c) la réduction du traitement pour une durée déterminée;
+d) la dégradation;
+e) la révocation.(14)
 Autorités compétentes
 
-2 Le gardien-chef est compétent pour prononcer l'avertissement. Le blâme et les services supplémentaires sont infligés par le directeur.
-3 La suspension pour une semaine au plus est prononcée par le chef du département, la suspension pour une durée supérieure à une semaine, la dégradation et la révocation par le
-Conseil d'Etat.
+2 Le directeur est compétent pour prononcer le blâme et les services supplémentaires. (14)
+3 La réduction de traitement pour une durée déterminée est prononcée par le chef du département; la dégradation et la révocation par le Conseil d'Etat. (14)
 4 La dégradation entraîne une diminution de traitement, la révocation, la suppression de ce dernier et de toute prestation à la charge de l'Etat. Les dispositions des statuts de la caisse
 de prévoyance sont réservées.
 Art. 18 Procédure
-1 Avant le prononcé de l'avertissement, du blâme et des services supplémentaires, l'intéressé est entendu par l'autorité compétente au sens de l'article 17 et est invité à se déterminer
-sur les faits qui lui sont reprochés. Il peut se faire assister d'un représentant de son association professionnelle. La décision est prise par écrit.
+1 Avant le prononcé du blâme et des services supplémentaires, l'intéressé est entendu par l'autorité compétente au sens de l'article 17 et est invité à se déterminer sur les faits qui lui
+sont reprochés. Il peut se faire assister d'un représentant de son association professionnelle. La décision est prise par écrit.(14)
 2 Sauf les cas de crime ou de délit, aucune des autres peines ne peut être prononcée sans qu'une enquête préalable, dont le fonctionnaire est immédiatement informé, ait été ordonnée
 par le chef du département et sans que l'intéressé ait été entendu par ce magistrat.
 3 Les résultats de l'enquête et la peine proposée sont communiqués au fonctionnaire, afin que ce dernier soit en mesure de présenter ses observations.
 4 Si la révocation est envisagée, le fonctionnaire est entendu, à sa demande, par une délégation de 3 membres du Conseil d'Etat.
 5 Dans les cas visés aux alinéas 2 et 4, l'intéressé est informé dès l'ouverture de l'enquête qu'il a le droit de se faire assister d'un représentant de son association professionnelle ou
 d'un avocat.
-6 Le prononcé d'une peine disciplinaire autre que l'avertissement, le blâme et les services supplémentaires est notifié à l'intéressé par arrêté motivé, avec indication du délai et de
-l'autorité de recours.
+6 Le prononcé d'une peine disciplinaire autre que le blâme et les services supplémentaires est notifié à l'intéressé par arrêté motivé, avec indication du délai et de l'autorité de
+recours.(14)
+7 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est
+suspendue, le cas échéant, pendant la durée de l'enquête administrative.(14)
+
 Art. 19 Suspension provisoire
 1 Dans l'attente du résultat de l'enquête préalable ou d'une information pénale, le Conseil d'Etat peut, de son propre chef ou à la demande de l'intéressé, suspendre provisoirement le
 fonctionnaire auquel est reproché un manquement incompatible avec les devoirs de sa charge ou susceptible de nuire à son autorité.
@@ -153,20 +183,23 @@ fonctionnaire auquel est reproché un manquement incompatible avec les devoirs d
 4 A l'issue de l'enquête préalable, l'autorité veille à ce que l'intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine disciplinaire.
 5 Les statuts de la caisse de prévoyance sont réservés.
 Art. 20 Délais et autorités de recours
-1 Un recours peut être adressé dans un délai de 10 jours :
-a) au directeur, en cas d'avertissement;
-b) au chef du département, en cas de blâme ou de services supplémentaires.
-2 La suspension, la dégradation, la révocation, ainsi que les décisions prises par le directeur et le chef du département dans les cas prévus à l'alinéa 1, peuvent être attaquées, dans un
-délai de 30 jours, auprès d'une commission de recours composée de 3 membres désignés :
+1 Un recours peut être adressé dans un délai de 10 jours au chef du département, en cas de blâme ou de services supplémentaires. (14)
+2 La résiliation des rapports de service, la réduction du traitement pour une durée déterminée, la dégradation, la révocation, ainsi que les décisions prises par le chef du département
+dans les cas prévus à l'alinéa 1, peuvent être attaquées, dans un délai de 30 jours, auprès d'une commission de recours composée de 3 membres désignés :
 a) 1 par le Conseil d'Etat;
 b) 1 par les fonctionnaires;
-c) 1 par le Tribunal administratif, parmi les membres de cette juridiction. (5)
+c) 1 par le Tribunal administratif, parmi les membres de cette juridiction. (14)
 3 Le recours à la commission visée à l'alinéa précédent est également ouvert contre les décisions relatives à un certificat de travail et contre les décisions prises en application de
 l'article 5, alinéa 1, de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes. (9)
 4 Les causes de récusation des membres de la commission de recours sont les mêmes que celles fixées pour les juges par les articles 85 à 92 et 94 de la loi sur l'organisation
 judiciaire, du 22 novembre 1941.(9)
 5 Le recours a effet suspensif, à moins que l'autorité qui a pris la décision attaquée n'ait ordonné l'exécution nonobstant recours. Dans ce cas, la commission de recours peut, sur
 demande du recourant, accorder l'effet suspensif.(9)
+Art. 20A(14) Proposition de réintégration faite par l'autorité de recours
+1 Lorsque l'autorité de recours retient que la résiliation des rapports de service ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente la réintégration.
+2 En cas de décision négative de l'autorité compétente, l'autorité de recours fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier
+traitement brut à l'exclusion de tout autre élément de rémunération; concernant le fonctionnaire en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois.
+3 L'autorité compétente ne peut refuser la réintégration lorsque l'autorité de recours a constaté l'absence de violation des devoirs de service.
 
 Chapitre IV Traitements et autres prestations
 Art. 21 Principe
@@ -178,7 +211,6 @@ Les traitements sont fixés comme suit :
 a) directeur, directeur adjoint et autres membres du conseil de direction: selon décision du Conseil d'Etat, en application des articles 4, alinéa 2, 11 et 12 de la loi sur le traitement
 du personnel de l'Etat;
 b) autres fonctionnaires :
-
 1°
 
 gardien sous-chef et surveillante-chef
@@ -192,7 +224,6 @@ gardien principal et surveillante principale
 gardien principal adjoint et
 
 classe 17
-
 (pos. 8 à 11)
 classe 16
 (pos. 8 à 12)
@@ -241,13 +272,8 @@ légales en matière d'accident couvrant le personnel de l'Etat.
 4 Les fonctionnaires qui ont quitté leur emploi à la prison avant l'entrée en vigueur de la présente loi et qui sont au bénéfice de prestations de l'Etat en raison d'une maladie ou d'un
 accident survenu dans l'accomplissement de leur activité professionnelle à la prison bénéficient des mêmes conditions que les personnes mentionnées à l'alinéa 3, les cotisations
 relatives à l'assurance des soins médicaux et pharmaceutiques étant à leur charge.
-Art. 30 Prestations en cas de mise à la retraite d'office et de transfert
-1 Le fonctionnaire mis à la retraite d'office a droit immédiatement aux prestations prévues par les statuts de la caisse de prévoyance.
-2 Le transfert dans un autre service de l'administration a lieu à des conditions de salaire égales. Dans ce cas, le régime de la pension de retraite est déterminé conformément aux
-statuts de la caisse de prévoyance.
-Art. 31 Prestations spéciales
-Indépendamment des dispositions de l'article 30, le Conseil d'Etat peut accorder des prestations spéciales au fonctionnaire atteint d'une invalidité permanente, totale ou partielle,
-lorsque celle-ci est la conséquence de lésions subies dans l'accomplissement du service.
+
+[Art. 30, 31] (14)
 Art. 32 Frais d'inhumation
 Les frais d'inhumation ou d'incinération de fonctionnaires décédés dans l'accomplissement de leur service sont à la charge de l'Etat.
 
@@ -258,7 +284,8 @@ a) au mode de nomination des membres titulaires et suppléants de la commission 
 b) aux règles à suivre pour la visite médicale prévue à l'article 28 et aux conditions auxquelles les soins et les remèdes peuvent être accordés par le département;
 c) aux limites dans lesquelles les soins dentaires peuvent être pris en charge par l'Etat;
 d) à la durée des congés annuels;
-e) aux autres droits et devoirs des fonctionnaires.
+e) aux autres droits et devoirs des fonctionnaires;
+f) la délégation des articles 6, alinéa 6, 6A, alinéa 2, 14A, alinéa 2, 15, alinéa 3, 15A, alinéa 2. (14)
 Art. 34 Clause abrogatoire
 La loi concernant le personnel de la prison, du 5 juillet 1958, est abrogée.
 
@@ -306,9 +333,11 @@ Entrée en vigueur
 
 28.02.2006
 17.11.2006
+23.03.2007
 
 28.02.2006
 27.01.2007
+31.05.2007
 
 Modifications :
 1. n.t. : 1/2
@@ -328,5 +357,6 @@ Modifications :
 8B) 8A; n.t. : 2, 4/1, 8/1
 12. n.t. : rectification selon 7C/1, B 2 05 (4)
 13. a. : 1/3 phr. 2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+14. n. : 6/5, 6/6, 6A, 6B, 14A, 15A, 18/7, 20A, 33/f;
+n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2;
+a. : 30, 31
