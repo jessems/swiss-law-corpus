@@ -4,8 +4,8 @@ sr: "0.814.323"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503"
 title: "Protocollo del 31 ottobre 1988 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso la frontiera a lunga distanza, relativo alla riduzione delle emissioni di ossidi d'azoto o dei loro flussi attraverso le frontiere (con All. e Dichiarazione)"
 lang: "it"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20040804/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20040804-it-pdf-a.pdf"
+version: "2007-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20070531/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20070531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 22 giugno 19902
 Ratificato con strumento depositato dalla Svizzera il 18 settembre 1990
 Entrato in vigore per la Svizzera il 14 febbraio 1991
 
-(Stato 12 ottobre 2004)
+(Stato 31 maggio 2007)
 
 Le Parti,
 Decise ad applicare la Convenzione3 sull’inquinamento atmosferico attraverso le
@@ -1245,7 +1245,7 @@ Fatto a Sofia, il 31 ottobre 1988.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione del protocollo il 4 agosto 2004
+Campo d'applicazione il 31 maggio 200710
 Stati partecipanti
 
 Ratifica
@@ -1258,8 +1258,9 @@ Belarus
 Belgio
 Bulgaria
 Canada
-Comunità europea
-(CE/UE/CEE)
+Ceca, Repubblica
+Cipro
+Comunità europea (CE/UE/CEE)
 Danimarca* a
 Estonia
 Finlandia
@@ -1269,48 +1270,30 @@ Grecia
 Irlanda
 Italia
 Liechtenstein
+Lituania
 Lussemburgo
 Norvegia
-Paesi Bassi
+Paesi Bassi b
 Regno Unito*
 Akrotiri e Dhekelia
 Guernesey
 Isola di Man
 Jersey
-Repubblica Ceca
 Russia
 Slovacchia
+Slovenia
 Spagna
 Stati Uniti
 Svezia
 Svizzera
-Ucraina
-Ungheria
 
 15 gennaio
 8 giugno
 8 novembre
 30 marzo
 25 gennaio
-
-1990
-1989
-2000
-1989
-1991
-
-14 febbraio
-14 febbraio
-6 febbraio
-14 febbraio
-25 aprile
-
-1991
-1991
-2001
-1991
-1991
-
+30 settembre
+2 settembre
 17 dicembre
 1° marzo
 7 marzo
@@ -1321,6 +1304,7 @@ Ungheria
 17 ottobre
 19 maggio
 24 marzo
+26 maggio
 4 ottobre
 11 ottobre
 11 ottobre
@@ -1329,16 +1313,27 @@ Ungheria
 15 ottobre
 15 ottobre
 15 ottobre
-30 settembre
 21 giugno
 28 maggio
+5 gennaio
 4 dicembre
 13 luglio
 27 luglio
 18 settembre
-24 luglio
-12 novembre
 
+10
+
+20
+
+Entrata in vigore
+
+1990
+1989
+2000
+1989
+1991
+1993 S
+2004 A
 1993 A
 1993
 2000 A
@@ -1349,6 +1344,7 @@ Ungheria
 1994
 1992
 1994
+2006 A
 1990
 1989
 1989
@@ -1357,16 +1353,21 @@ Ungheria
 1990
 1990
 1990
+1989
 1993 S
-1989
-1993 S
+2006 A
 1990
 1989
 1990
 1990
-1989
-1991
 
+14 febbraio
+14 febbraio
+6 febbraio
+14 febbraio
+25 aprile
+1° gennaio
+1° dicembre
 17 marzo
 30 maggio
 5 giugno
@@ -1377,6 +1378,8 @@ Ungheria
 15 gennaio
 17 agosto
 22 giugno
+24 agosto
+14 febbraio
 14 febbraio
 14 febbraio
 14 febbraio
@@ -1386,15 +1389,22 @@ Ungheria
 14 febbraio
 14 febbraio
 1° gennaio
-14 febbraio
-1° gennaio
+5 aprile
 4 marzo
 14 febbraio
 14 febbraio
 14 febbraio
-14 febbraio
-10 febbraio
 
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+1991
+1991
+2001
+1991
+1991
+1993
+2004
 1994
 1993
 2000
@@ -1405,6 +1415,8 @@ Ungheria
 1995
 1992
 1994
+2006
+1991
 1991
 1991
 1991
@@ -1414,26 +1426,58 @@ Ungheria
 1991
 1991
 1993
-1991
-1993
-1991
+2006
 1991
 1991
 1991
 1991
-1992
+
+Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Prot. del 1988
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ucraina
+Ungheria
+
+24 luglio
+12 novembre
 
 *
 
 a
+b
 
-20
+0.814.323
 
 Entrata in vigore
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le Riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-Il Prot. non s'applica alle Isole Färöer ed alla Groenlandia.
+1989
+1991
+
+14 febbraio
+10 febbraio
+
+1991
+1992
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
+od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
+Il Prot. non s’applica alle Isole Färöer ed alla Groenlandia.
+Al Regno in Europa.
+
+21
+
+0.814.323
+
+22
+
+Protezione dell’equilibrio ecologico
