@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.71"
 title: "Verordnung zum Gesetz über die amtliche Vermessung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/73947/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/73948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14636"
 format: "pdf"
 ---
@@ -454,12 +454,17 @@ haben.
 2
 Sie sind berechtigt, nachgeführte Daten der amtlichen Vermessung jederzeit
 zu beziehen, ausgenommen Daten der Informationsebene Höhen.
+3
+Die freien Bezüger sind berechtigt, die Daten für die Erfüllung eigener
+Aufgaben zu verwenden. Die Staatsverwaltung ist zudem berechtigt, die
+Daten für eigene oder gemeinsam mit anderen Gemeinwesen betriebene
+Geodatenportale zur Verfügung zu stellen.
 Gelegentlicher Bezüger
 Art. 48.54
-1
-Gelegentlicher Bezüger ist, wer weder Dauerbezüger noch freier Bezüger
+1 Gelegentlicher Bezüger ist, wer weder Dauerbezüger noch freier Bezüger
 ist.
-2 Er ist berechtigt, nachgeführte Daten der amtlichen Vermessung für die
+2
+Er ist berechtigt, nachgeführte Daten der amtlichen Vermessung für die
 geschäftliche oder die private Verwendung zu beziehen, einschliesslich Daten
 der Informationsebene Höhen.
 
@@ -492,15 +497,13 @@ sich nach Ziff. 4 des Gebührentarifs für die amtliche Vermessung vom
 b) Berechnungsgrundlage
 1. allgemein
 Art. 52. 62
-1
-Die Gebühr für die Investitionskosten wird je Hektar bezogene
+1 Die Gebühr für die Investitionskosten wird je Hektar bezogene
 Gebietsfläche erhoben und nach Toleranzstufen63 sowie Art des Bezügers
 abgestuft.
 2 Die Gebühr für die Betriebskosten wird für Dauerbezüger in Prozenten der
 Gebühr für die Investitionskosten mit Minimalansatz und für gelegentliche
 Bezüger als Pauschalbetrag erhoben.
-3
-Wer nur einzelne Informationsebenen bezieht, bezahlt eine herabgesetzte
+3 Wer nur einzelne Informationsebenen bezieht, bezahlt eine herabgesetzte
 Gebühr für die Investitionskosten.
 2. Fixpunkte und Liegenschaftsbeschriebe
 Art. 53.
@@ -509,49 +512,48 @@ Für den Bezug der Koordinaten einzelner Fixpunkte und für
 Liegenschaftsbeschriebe einzelner Parzellen werden nur die
 Bearbeitungskosten erhoben.
 3. Daten im Rasterformat
+
 Art. 54. 64
 1
 Für den Bezug von Daten der amtlichen Vermessung aus elektronisch
 gerasterten Vorlagen wird eine Gebühr als Investitionskostenanteil je
 Quadratdezimeter nutzbare Planfläche65 erhoben und nach der Art des
-
 Bezügers abgestuft.
 2 Die Gebühr für die Betriebskosten wird für Dauerbezüger in Prozenten der
 Gebühr für die Investitionskosten mit Minimalansatz und für gelegentliche
 Bezüger als Pauschalbetrag erhoben.
-
 c) Abstufung nach Bezügern
 Art. 55. 66
-1
-Der gelegentliche Bezüger hat für die Abstufung der Gebühren für die
+1 Der gelegentliche Bezüger hat für die Abstufung der Gebühren für die
 Investitionskosten den Verwendungszweck der Daten der amtlichen
 Vermessung anzugeben.
 d) provisorisch numerisierte Daten
 Art. 56. 67
-1
-Wer provisorisch numerisierte Daten der amtlichen Vermessung bezieht,
+1 Wer provisorisch numerisierte Daten der amtlichen Vermessung bezieht,
 bezahlt die Hälfte der Gebühr für die Investitionskosten und die Gebühr für
 die Betriebskosten.
-2
-Wird die provisorische Numerisierung erneuert, bezahlt der Dauerbezüger
+2 Wird die provisorische Numerisierung erneuert, bezahlt der Dauerbezüger
 die Gebühr für die Investitionskosten. Eine bereits bezahlte Gebühr nach Abs.
 1 dieser Bestimmung wird angerechnet.
 Bezug von Plänen
 a) Berechnungsgrundlage
 Art. 57. 68
-1 Für den Bezug von Plänen wird die Gebühr als Investitions- und
+1
+Für den Bezug von Plänen wird die Gebühr als Investitions- und
 Betriebskostenanteil nach Planformat erhoben69.
 2 Folgende Planformate werden unterschieden:
 a) bis und mit Format A 3 (297 x 420 mm);
 b) ab Format A 3 (297 x 420 mm) bis und mit Format A 2 (420 x 594 mm);
 c) ab Format A 2 (420 x 594 mm);
 d) besondere Planausgaben.
-3 Für besondere Planausgaben, die vom Plan für das Grundbuch abweichen,
+3
+Für besondere Planausgaben, die vom Plan für das Grundbuch abweichen,
 wird die eineinhalbfache Gebühr für das grösste Planformat (ab Format A 2)
 erhoben.
 b) Anrechnung
 Art. 58.
-1 Bei einem späteren Vertragsabschluss als Dauerbezüger im gleichen Gebiet
+1
+Bei einem späteren Vertragsabschluss als Dauerbezüger im gleichen Gebiet
 wird die Gebühr nach Art. 57 dieser Verordnung als Anzahlung an die
 Gebühr für die Investitionskosten angerechnet.
 c) Ausnahmen
@@ -564,7 +566,8 @@ bezieht.
 Gemeinsame Bestimmungen
 a) Ausnahmen von der Gebühr
 Art. 60. 71
-1 Nur die Bearbeitungskosten werden erhoben beim Bezug von Daten:
+1
+Nur die Bearbeitungskosten werden erhoben beim Bezug von Daten:
 a) für schulische und wissenschaftliche Zwecke;
 b) zur Regulierung von Gemeindegrenzen;
 c) als Grundlage für die Erneuerung.
@@ -573,23 +576,22 @@ Investitions- und die Betriebskosten absehen:
 a) beim Bezug durch die Gemeindeverwaltung;
 b) wenn die Gebühr eine unzumutbare Härte bedeutet;
 c) in geringfügigen Fällen.
-3
-Zur Verifikation der amtlichen Vermessung werden die erforderlichen
+3 Zur Verifikation der amtlichen Vermessung werden die erforderlichen
 Daten dem Vermessungsamt kostenlos zur Verfügung gestellt.
 b) Bearbeitungskosten
 Art. 61.
 1 Die Bearbeitungskosten werden nach dem vom
+
 Volkswirtschaftsdepartement72 genehmigten Leistungstarif erhoben.
+
 c) Berechtigte
 Art. 62. 73
 1
 Die Datenausgabestelle erhält die Entschädigung für die
-
 Bearbeitungskosten.
 2 Die politische Gemeinde erhält die Gebühr für die Investitions- und die
 Betriebskosten. Sie kann mit der Datenausgabestelle eine Vereinbarung über
 die Entschädigung der Betriebskosten der Datenausgabestelle abschliessen.
-
 d) Abrechnung
 Art. 63.
 1 Die Datenausgabestelle erhebt im Auftrag der politischen Gemeinden die
@@ -616,15 +618,15 @@ Grundbuch angemerkt:
 f)Lagefixpunkte der Kategorien 1 und 2 der amtlichen
 Vermessung75;
 Art. 130 lit. a Ziff. 4.
-1 Der Grundbuchverwalter erlässt die ihm durch Gesetz oder
+1
+Der Grundbuchverwalter erlässt die ihm durch Gesetz oder
 Verordnung vorgeschriebenen Anzeigen; besonders hat er von
 Amtes wegen anzuzeigen:
 a)im Falle der Handänderung von Grundstücken:
 4.dem Nachführungsgeometer die Handänderung,
 Art. 130 lit. b Ziff. 10 und lit. c Ziff. 13 werden aufgehoben.
 Art. 130 lit. o (neu) Ziff. 28 (neu).
-1
-Der Grundbuchverwalter erlässt die ihm durch Gesetz oder
+1 Der Grundbuchverwalter erlässt die ihm durch Gesetz oder
 Verordnung vorgeschriebenen Anzeigen; besonders hat er von
 Amtes wegen anzuzeigen:
 o)im Fall von Änderungen an Nachführungsobjekten der
@@ -635,7 +637,8 @@ Vereinigung von Grundstücken, die eine Änderung des Plans
 für das Grundbuch zur Folge haben, sowie die weiteren
 Änderungen an Nachführungsobjekten.
 Art. 134 Abs. 1 Ziff. 4.
-1 In einer Mappe D werden die von den Grundeigentümern
+1
+In einer Mappe D werden die von den Grundeigentümern
 unterzeichneten Mutationsurkunden77 aufbewahrt.
 b) Aufhebung
 Art. 66.
@@ -645,15 +648,14 @@ b) Reglement über die Nachführung der Grundbuchvermessung vom 28.
 November 195579;
 c) Verordnung über den Bezug von Daten der amtlichen Vermessung vom 2.
 Mai 199580.
+
 Übergangsbestimmungen
 a) Übersichtsplan
 Art. 67. 81
 1
 Das Vermessungsamt führt die Übersichtspläne nach, bis die für die
-
 Ablösung erforderlichen Daten aus dem Grunddatensatz zur Verfügung
 stehen.
-
 b) Submissionsverfahren
 Art. 68.
 1 Bis zum Vollzugsbeginn des kantonalen Submissionsrechts richtet sich das
@@ -661,7 +663,8 @@ Submissionsverfahren82 nach der Verordnung über die Vergebung von
 staatlichen Bauarbeiten vom 8. Juli 193183.
 Vollzugsbeginn
 Art. 69.
-1 Diese Verordnung wird ab 1. März 1996 angewendet.
+1
+Diese Verordnung wird ab 1. März 1996 angewendet.
 
 Anhang84
 Beitragssätze für Staatsbeiträge an Vermessungsvorhaben
@@ -680,14 +683,11 @@ f) periodische Nachführung, soweit die Kosten nicht einem
 Verursacher belastet werden können
 
 Zone Zone
-85
-86
-I
-II
+I85
+II86
 
 Zone
-87
-III
+III87
 
 -
 
@@ -728,7 +728,8 @@ wird nur angewendet, wenn die Güterzusammenlegung nach dem
 21. April 1998, nGS 33-50 (sGS 841.11); Abschnitt II Ziff. 2 des
 III. Nachtrags zur VV zum MelG vom 26. April 2000, nGS 35-24 (sGS
 633.11); Nachtrag vom 15. Februar 2000, nGS 35-29; II. Nachtrag vom
-31. August 2004, nGS 39-125; III. Nachtrag vom 5. Juli 2005, nGS 40-63.
+31. August 2004, nGS 39-125; III. Nachtrag vom 5. Juli 2005, nGS 40-63; IV.
+Nachtrag vom 8. Mai 2007, nGS 40-79.
 2 Insbesondere eidgV über die amtliche Vermessung vom 18. November
 1992, SR 211.432.2; Technische Verordnung des VBS über die amtliche
 Vermessung vom 10. Juni 1994, SR 211.432.21; eidgV über die Reproduktion
@@ -746,13 +747,13 @@ Vermessung vom 10. Juni 1994, SR 211.432.21.
 10 Art. 21 Bst. c GeschR, sGS 141.3.
 11 Fassung gemäss II. Nachtrag.
 12 Vgl. Art. 45 Abs. 1 der eidgV über die amtliche Vermessung vom
+
 18. November 1992, SR 211.432.2.
 13 Aufgehoben durch VöB.
 14 Geändert durch III. Nachtrag zur VV zum MelG.
 15 Art. 7 der Technischen V des VBS über die amtliche Vermessung vom
 10. Juni 1994, SR 211.432.21.
 16 Geändert durch III. Nachtrag zur VV zum MelG.
-
 17 Vgl. Art. 655 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
 18 Fassung gemäss II. Nachtrag.
@@ -798,7 +799,7 @@ vom 18. November 1992, SR 211.432.2.
 50 Fassung gemäss III. Nachtrag.
 51 Fassung gemäss III. Nachtrag.
 52 Eingefügt durch III. Nachtrag.
-53 Fassung gemäss II. Nachtrag.
+53 Fassung gemäss IV. Nachtrag.
 54 Fassung gemäss II. Nachtrag.
 55 Fassung gemäss III. Nachtrag.
 56 Ziff. 201 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
@@ -819,13 +820,13 @@ Vermessung vom 10. Juni 1994, SR 211.432.21.
 70 Fassung gemäss Nachtrag.
 71 Geändert durch III. Nachtrag zur VV zum MelG.
 72 Art. 21 Bst. c GeschR, sGS 141.3.
+
 73 Fassung gemäss Nachtrag.
 74 sGS 911.11.
 75 Art. 27 der V zum VermG, sGS 914.71.
 76 Art. 32 der V zum VermG, sGS 914.71.
 77 Vgl. Art. 66 der technischen Verordnung des EJPD über die amtliche
 Vermessung vom 10. Juni 1994, SR 211.432.21.
-
 78 nGS 19-116 (sGS 914.71).
 79 nGS 12-63 (sGS 914.711).
 80 nGS 30-66 (sGS 914.72).
