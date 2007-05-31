@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070501-de-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Mai 2007)
+vom 4. April 2007 (Stand am 1. Juni 2007)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -641,19 +641,15 @@ Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
 Zollordnung im Allgemeinen
 
-Anhang 1
+Anhang 19
 (Art. 3)
 
 Zollerleichterungen je nach Verwendungszweck
-Tarifnummer9
-
-Warenbezeichnung
+Tarifnummer10 Warenbezeichnung
 
 Verwendung
 
 0103.
-
-Tiere der Schweinegattung, lebend
 
 zu Forschungs- oder
 medizinischen Zwecken
@@ -695,6 +691,8 @@ Hausgeflügel)
 10 90
 91 90
 
+Tiere der Schweinegattung, lebend
+
 0202.
 
 Zugeschnittene Rindsbinden, ausgebeint,
@@ -719,10 +717,9 @@ Fleisch und geniessbare Schlachtneben14 99 produkte von Geflügel der Nr. 0105,
 36 99
 
 9
-
 10
 
-SR 632.10 Anhang
+10
 
 Zollansatz
 Fr. je 100 kg
@@ -731,6 +728,10 @@ brutto
 ––.10
 
 —.10
+
+Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691) und Ziff. I der
+V der Oberzolldirektion vom 6. Juni 2007 (AS 2007 2883).
+SR 632.10 Anhang
 
 631.012
 
@@ -2349,9 +2350,9 @@ Kristallzucker, fest, unbearbeitet, ohne
 12 00
 99 99
 1701.
-Rohzucker, fest, unbearbeitet, ohne
-11 00 Zusatz von Aroma- oder Farbstoffen
-12 00
+Rohzucker, fest,
+11 00 unbearbeitet, ohne
+12 00 Zusatz von Aroma- oder Farbstoffen
 1702.
 Glukose, fest, chemisch rein oder nicht
 30 29
@@ -2366,7 +2367,7 @@ Getreidekörner, gebrochen und
 Bemerkung:
 Waren aus der Europäischen Gemeinschaft, aus der Europäischen Freihandelsassoziation und aus begünstigten
 Ländern gemäss Verordnung vom
-27. Juni 199510 über die Zollansätze für
+27. Juni 199511 über die Zollansätze für
 Waren im Verkehr mit Staaten,
 mit denen Freihandelsabkommen
 bestehen: Fr. 4.80.
@@ -2393,16 +2394,16 @@ zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
-20.43
+16.29
 
 zur Raffinierung
 
-29.04
+25.68
 
 zu technischen
 Zwecken
 
-4.53
+4.94
 
 als Nährstoff für
 Bakterien bei der
@@ -2411,7 +2412,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.64
+––.70
 
 zur industriellen
 Weiterverarbeitung
@@ -2443,7 +2444,7 @@ zur industriellen
 99 11 in Behältnissen von mehr als 50 kg
 Weiterverarbeitung
 
-10
+11
 
 Zollansatz
 Fr. je 100 kg
@@ -3389,6 +3390,9 @@ Glasfasermatten
 7204.
 Gebrauchte Automobile aus Eisen
 49 00 oder Stahl
+7217.
+Draht aus Eisen oder nicht legiertem
+10 10 Stahl
 7225.
 Elektrobleche aus Siliciumstahl, in
 11 11/ Tafeln oder Bändern, ohne Rücksicht
@@ -3428,12 +3432,14 @@ zum Shreddern
 27.—
 frei
 
+zur Herstellung
+von Drahtstiften
 zum Bau des
 elektrischen Teiles
 von Maschinen und
 Apparaten
 
-—.20
+––.10
 
 zum Pressen, Walzen
 oder Ziehen
@@ -3445,6 +3451,8 @@ Landwirtschaft der
 Tarifnummer 8704
 
 10.—
+
+—.20
 
 11 11/
 19 90
@@ -3470,7 +3478,7 @@ Anhang 2
 
 Text des Verwendungsvorbehaltes (Art. 8 Abs. 1)
 Die gelieferte Ware wurde zu einem reduzierten Zollansatz eingeführt. Sie darf nur
-zu [11] verwendet werden. Eine allfällige Änderung des Verwendungszweckes muss
+zu [12] verwendet werden. Eine allfällige Änderung des Verwendungszweckes muss
 der Oberzolldirektion vorgängig gemeldet und die Differenz der Einfuhrabgaben
 muss nachentrichtet werden (Art. 14 und 26 des Zollgesetzes vom 18. März 2005).
 
@@ -3481,7 +3489,7 @@ Zollerleichterungsverordnung vom … rückerstattet. Sie darf nur an andere als 
 2005).
 Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Ziegenund Schweinegattung sowie Kaninchen und Hausgeflügel.
 
-11
+12
 
 34
 
