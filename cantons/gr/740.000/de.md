@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/42825/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/42834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -443,6 +443,10 @@ Art.
 
 1.
 
+22 Für Schweizer Bürger und für niedergelassene Ausländer, welche mindestens seit drei
+
+aufeinanderfolgenden Monaten ihren Wohnsitz im Kanton Graubünden haben:
+
 2.
 
 3.
@@ -453,103 +457,134 @@ Art.
 
 6.
 
-Für Schweizer Bürger und für niedergelassene Ausländer, welche mindestens seit
-drei aufeinanderfolgenden Monaten ihren Wohnsitz im Kanton Graubünden
-haben:
 a)
 
 Hochjagd
 
-Fr.
-
-669.–
+Fr. 676.–
 
 b)
 
 Niederjagd
 
-Fr.
+Fr. 272.–
 
-269.–
-
-Für Schweizer Bürger und für niedergelassene Ausländer ohne Wohnsitz im
-Kanton, welche jedoch früher während mindestens zehn Jahren ihren
-Wohnsitz im Kanton Graubünden hatten:
+Für Schweizer Bürger und für niedergelassene Ausländer ohne Wohnsitz im Kanton, welche
+jedoch früher während mindestens zehn Jahren ihren Wohnsitz im Kanton Graubünden
+hatten:
 a)
 
 Hochjagd
 
-mindestens Fr. 1 300.– und höchstens Fr. 2 000.–
+mindestens
+
+Fr. 1 300.–
+
+und höchstens
+
+Fr. 2 000.–
 
 b)
 
 Niederjagd
 
-mindestens Fr.
+mindestens
 
-500.– und höchstens Fr.
+Fr. 500.–
 
-800.–
+und höchstens
 
-Für andere Schweizer Bürger und für niedergelassene Ausländer ohne Wohnsitz
-im Kanton:
+Fr. 800.–
+
+Für andere Schweizer Bürger und für niedergelassene Ausländer ohne Wohnsitz im Kanton:
 a)
 
 Hochjagd
 
-mindestens Fr. 2 000.– und höchstens Fr. 3 500.–
+mindestens
+
+Fr. 2 000.–
+
+und höchstens
+
+Fr. 3 500.–
 
 b)
 
 Niederjagd
 
-mindestens Fr.
+mindestens
 
-800.– und höchstens Fr. 1 500.–
+Fr. 800.–
+
+und höchstens
+
+Fr. 1 500.–
 
 Für Ausländer mit Aufenthalt im Kanton:
 a)
 
 Hochjagd
 
-mindestens Fr. 4 000.– und höchstens Fr. 6 000.–
+mindestens
+
+Fr. 4 000.–
+
+und höchstens
+
+Fr. 6 000.–
 
 b)
 
 Niederjagd
 
-mindestens Fr. 1 500.– und höchstens Fr. 2 500.–
+mindestens
+
+Fr. 1 500.–
+
+und höchstens
+
+Fr. 2 500.–
 
 Für andere Ausländer:
 a)
 
 Hochjagd
 
-mindestens Fr. 8 000.– und höchstens Fr. 13 000.–
+mindestens
+
+Fr. 8 000.–
+
+und höchstens
+
+Fr. 13 000.–
 
 b)
 
 Niederjagd
 
-mindestens Fr. 6 000.– und höchstens Fr. 8 000.–
+mindestens
 
-Für die Verwendung eines Jagdhundes:
+Fr. 6 000.–
+
+und höchstens
+
+Fr. 8 000.–
+
+23 Für die Verwendung eines Jagdhundes:
+
 a)
 
-Schweizer Bürger und niedergelassene
-Ausländer mit Wohnsitz im Kanton
-
-Fr.
-
-135.–
+Schweizer Bürger und niedergelassene Ausländer mit Wohnsitz im
+Kanton
+Fr. 136.–
 
 b)
 
-Schweizer Bürger und Ausländer mit Wohnsitz
-ausserhalb des Kantons
-Fr.
+Schweizer Bürger und Ausländer mit Wohnsitz ausserhalb des
+Kantons
 
-402.–
+Fr. 406.–
 
 2 Für die Ausübung der Sonderjagd hat der Jäger eine Patentgebühr von mindestens 50 Franken und höchstens 200
 
@@ -560,7 +595,7 @@ angemessenen Verhältnis zum Wert des erlegten Tieres zu stehen.
 sofern er im betreffenden Jahr kein Hoch-, Steinwild- oder Niederjagdpatent gelöst hat.
 Art.
 
-21b 22
+21b 24
 
 2. Steinwildjagd
 
@@ -572,7 +607,7 @@ Franken sowie eine Abschussgebühr zu entrichten.
 und fünfjährige Böcke höchstens 400 Franken und für sechsjährige und ältere Böcke höchstens 700 Franken.
 Art.
 
-21c 23
+21c 25
 
 3. Festsetzung und Anpassung der Gebühren
 
@@ -584,7 +619,7 @@ Artikel 21b dieses Gesetzes werden von der Regierung festgelegt.
 Artikel 21a und Artikel 21b dieses Gesetzes der Teuerung anpassen.
 Art.
 
-21d 24
+21d 26
 
 Kosten für Dienstleistungen
 
@@ -613,9 +648,9 @@ Hegemassnahmen
 
 1 Um den Ansprüchen des Wildes nach Nahrung, Deckung und Schutz zu genügen, sind Hegemassnahmen zu treffen.
 
-Mit diesen sind insbesondere wildgerechte Lebensräume zu schaffen, zu erhalten und zu verbessern und die
-Äsungsbedingungen im Hinblick auf Notzeiten zu ergänzen.
-2 Die Regierung erlässt nach Anhören der interessierten Kreise ein Hegereglement 25 und regelt darin die
+Mit diesen sind insbesondere wildgerechte Lebensräume zu schaffen, zu erhalten und zu verbessern und
+die Äsungsbedingungen im Hinblick auf Notzeiten zu ergänzen.
+2 Die Regierung erlässt nach Anhören der interessierten Kreise ein Hegereglement 27 und regelt darin die
 
 Hegemassnahmen, die Hegetätigkeit sowie die Verwendung der Hegemittel. Der Kanton stellt jährlich die erforderlichen
 Hegemittel zur Verfügung.
@@ -654,7 +689,7 @@ Schutz vor Störung
 Beseitigung wildernder Hunde und streunender Katzen sowie über die Suche von Abwurfstangen.
 2
 
-26 Wenn Störungen in Wildeinstandsgebieten das ortsübliche Mass übersteigen und das Leben und Gedeihen des
+28 Wenn Störungen in Wildeinstandsgebieten das ortsübliche Mass übersteigen und das Leben und Gedeihen des
 
 Wildes beeinträchtigen, können die Gemeinden das Zutrittsrecht zu diesen örtlich und zeitlich einschränken, wenn der
 Zweck dieses Gesetzes dies rechtfertigt. Gegenteilige Interessen sind beim Entscheid zu berücksichtigen.
@@ -695,7 +730,7 @@ Schäden an Wald und landwirtschaftlichen Kulturen verursachen.
 einer nachhaltigen Bewirtschaftung nicht gefährden.
 Art.
 
-30 27
+30 29
 
 Selbsthilfe
 
@@ -715,7 +750,7 @@ Abwehrmassnahmen
 1 Der Kanton entrichtet Beiträge an die Kosten von Abwehrmassnahmen zur Verhütung von Wildschaden.
 2
 
-28 Das zuständige Amt kann zur Verhütung von Wildschäden jederzeit den Abschuss jagdbarer und wildlebender Tiere
+30 Das zuständige Amt kann zur Verhütung von Wildschäden jederzeit den Abschuss jagdbarer und wildlebender Tiere
 
 anordnen.
 3 Die Bewilligung zum Abschuss geschützter Tiere, welche erheblichen Schaden anrichten, erteilt das zuständige
@@ -737,7 +772,7 @@ werden angemessen entschädigt. Die Entschädigung erfolgt in Form von Beiträge
 zur Gewährleistung der Waldfunktionen erforderlich sind.
 3 Bund und Kanton entschädigen den durch geschütztes Wild verursachten Schaden im Rahmen der
 
-Bundesgesetzgebung. 29
+Bundesgesetzgebung. 31
 4 Die Vergütung oder der Beitrag entfällt oder wird herabgesetzt, wenn der Geschädigte die ihm zumutbaren
 
 Abwehrmassnahmen nicht getroffen hat.
@@ -748,7 +783,7 @@ Art.
 Vollziehungsverordnung
 
 Der Grosse Rat regelt die Beitrags- und Entschädigungspflicht bei der Verhütung und Vergütung von Wildschaden in der
-Vollziehungsverordnung. 30
+Vollziehungsverordnung. 32
 VIII.
 
 Information, Ausbildung und Forschung
@@ -770,7 +805,7 @@ Aus- und Weiterbildung
 Das Departement sorgt für die Aus- und Weiterbildung der Jagdaufsichtsorgane und fördert jene der Jäger.
 Art.
 
-36 31
+36 33
 
 Eignungsprüfung
 1. Grundsatz
@@ -783,16 +818,16 @@ anmelden.
 2 Die Regierung erlässt die nötigen Bestimmungen für die Durchführung der Eignungsprüfung und bestimmt, welche
 
 Anforderungen die Kandidaten erfüllen müssen, um die Prüfung zu bestehen.
-
 3 Sie setzt eine Prüfungsgebühr von höchstens 300 Franken fest.
+
 4
 
-32 Gegen das Ergebnis von Eignungsprüfungen kann innert zehn Tagen seit der Mitteilung Beschwerde beim
+34 Gegen das Ergebnis von Eignungsprüfungen kann innert zehn Tagen seit der Mitteilung Beschwerde beim
 
 zuständigen Amt erhoben werden. Im Falle eines Weiterzuges entscheidet das Departement endgültig.
 Art.
 
-36a 33
+36a 35
 
 2. Ausnahmen
 
@@ -840,14 +875,14 @@ Jagdkommission
 
 Art.
 
-41 34
+41 36
 
 Zuständiges Amt
 
 Das zuständige Amt ist die Fachstelle für das Jagdwesen.
 Art.
 
-42 35
+42 37
 
 Wildhüter
 
@@ -863,7 +898,7 @@ Die Jagdaufseher arbeiten unter Anleitung und Kontrolle der Wildhüter. Sie unte
 Aufgaben.
 Art.
 
-44 36
+44 38
 
 Aufsichtsorgane
 
@@ -896,8 +931,8 @@ die eidgenössischen Grenzwächter, soweit sie dazu dienstlich ermächtigt sind.
 2 Der Vorsteher des zuständigen Amtes, die Wildhüter und Hauptfischereiaufseher, die Jagd- und Fischereiaufseher, die
 
 Nationalparkwächter und die Grenzwächter sind Organe der Strafverfolgungsbehörden. Bei Strafverfolgungen im
-
 Zusammenhang mit der Jagd und Fischerei haben sie die gleichen Rechte und Pflichten wie die Kantonspolizei.
+
 3 Die Regierung regelt die Aufgaben und Befugnisse der Jagdaufsichtsorgane.
 
 Art.
@@ -908,7 +943,7 @@ Auskunftspflicht
 
 Wer im Besitze von Wild, Wildtrophäen oder Wildbret ist, solches verkauft oder als Präparator entgegengenommen hat,
 ist verpflichtet, den zuständigen Behörden wahrheitsgetreu Aufschluss über die Herkunft zu erteilen. Vorbehalten bleibt
-das Zeugnisverweigerungsrecht gemäss Artikel 90 StPO 37 .
+das Zeugnisverweigerungsrecht gemäss Artikel 90 StPO 39 .
 Art.
 
 46
@@ -921,13 +956,13 @@ Fallwild
 gemeldet hat.
 3
 
-38 Das zuständige Amt überlässt das Fallwild in begründeten Fällen dem Finder.
+40 Das zuständige Amt überlässt das Fallwild in begründeten Fällen dem Finder.
 
 X.
 Art.
 
 Strafbestimmungen
-47 39
+47 41
 
 Übertretungen kantonalen Rechts
 
@@ -937,10 +972,10 @@ mit Busse bis zu 20'000 Franken bestraft, sofern die Übertretung nicht bereits 
 und Gehilfenschaft sind strafbar.
 2 Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach der kantonalen
 
-Strafprozessordnung 40 .
+Strafprozessordnung 42 .
 Art.
 
-47a 41 Ordnungsbussenverfahren
+47a 43 Ordnungsbussenverfahren
 1. Grundsatz
 
 1 Übertretungen können in einem vereinfachten Verfahren mit Ordnungsbussen geahndet werden, wenn es sich um
@@ -959,7 +994,7 @@ durch Ordnungsbussen zu ahnden sind, bestimmt den Bussenbetrag, bezeichnet die z
 ermächtigten Jagdaufsichtsorgane und bestimmt deren Pflichten.
 Art.
 
-47b 42
+47b 44
 
 2. Ausnahmen
 
@@ -979,7 +1014,10 @@ c.
 
 bei Vergehen gemäss eidgenössischer Jagdgesetzgebung;
 
+d.
+
 wenn dem Täter zusätzlich eine Widerhandlung vorgeworfen wird, die nicht in der Bussenliste aufgeführt ist;
+
 e.
 
 wenn der Täter das Ordnungsbussenverfahren ablehnt.
@@ -988,11 +1026,14 @@ wenn der Täter das Ordnungsbussenverfahren ablehnt.
 
 Bussen zusammengezählt und es wird eine Gesamtbusse auferlegt. Übersteigt die so bemessene Gesamtbusse den
 Betrag von 500 Franken, wird für alle Übertretungen statt des Ordnungsbussenverfahrens das ordentliche Strafverfahren
-gemäss kantonaler Strafprozessordnung 43 eingeleitet.
+gemäss kantonaler Strafprozessordnung 45 eingeleitet.
 3 Wird das Ordnungsbussenverfahren für eine von mehreren dem Täter vorgeworfenen Übertretungen abgelehnt,
 
 werden alle Übertretungen im ordentlichen Strafverfahren beurteilt.
-Art. 47c 44
+
+47c 46
+
+Art.
 
 3. Rechtskraft
 
@@ -1002,7 +1043,9 @@ Art. 47c 44
 
 Artikel 47b dieses Gesetzes missachtet wurde, hebt sie die Ordnungsbusse auf und wendet das ordentliche
 Strafverfahren an.
-Art. 47d 45
+47d 47
+
+Art.
 
 4. Register
 
@@ -1011,7 +1054,7 @@ Art. 47d 45
 kantonalen Register erfasst werden.
 2 Die Daten sind spätestens fünf Jahre nach deren Eintrag zu löschen.
 
-48 46
+48 48
 
 Art.
 
@@ -1034,32 +1077,28 @@ eine schwere vorsätzliche Jagdrechtsübertretung begangen hat.
 
 Art.
 
-49 47
+49 49
 
 Art.
 
-50 48
+50 50
 
 Nichtabgabe der Abschussliste
 
 Die Nichtabgabe oder die verspätete Abgabe der Abschussliste werden vom zuständigen Amt nach Massgabe der
 Bestimmungen über das Strafverfahren vor Verwaltungsbehörden mit Busse bis zu 200 Franken geahndet.
-Art.
+51 51
 
-51
+Art.
 
 Widerrechtlich erlegtes Wild
 1. Grundsatz
 
-1 Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehlbare Jäger dem Kanton Wertersatz zu leisten. Der
+1 Widerrechtlich erlegtes Wild verfällt dem Kanton und wird einem allfälligen Abschusskontingent angerechnet.
+2 Der fehlbare Jäger kann verpflichtet werden, das Tier ohne Haupt zu dem von der Regierung festgelegten Wildbretpreis
 
-Wertersatz für die einzelnen Wildarten wird von der Regierung festgelegt.
-2
-
-49 Der fehlbare Jäger kann verpflichtet werden, das Tier ohne Haupt zu dem von der Regierung festgelegten
-
-Wildbretpreis zu übernehmen.
-52 50
+zu übernehmen.
+52 52
 
 Art.
 
@@ -1069,7 +1108,7 @@ Art.
 
 Wertersatz für die einzelnen Wildarten wird von der Regierung festgelegt.
 2 Die Strafbehörde, welche die widerrechtliche Erlegung beurteilt, hat gleichzeitig auch über den Wertersatz zu befinden.
-3 … 51
+3 … 53
 
 XI.
 Art.
@@ -1079,22 +1118,22 @@ Schluss- und Übergangsbestimmungen
 
 Inkraftsetzung, Aufhebung bisherigen Rechts
 
-1 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. 52
+1 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. 54
 2 Auf diesen Zeitpunkt werden das Gesetz über die Jagd und den Wild- und Vogelschutz im Kanton Graubünden vom 4.
 
-November 1962, teilrevidiert am 14. Oktober 1973 53 , sowie die Bestimmungen aller anderen Erlasse, die mit dem
+November 1962, teilrevidiert am 14. Oktober 1973 55 , sowie die Bestimmungen aller anderen Erlasse, die mit dem
 vorliegenden Gesetz in Widerspruch stehen, aufgehoben.
 Art.
 
-54 54
+54 56
 
 Art.
 
-55 55
+55 57
 
 Änderung bisherigen Rechts
 
-Das kantonale Fischereigesetz vom 26. November 2000 56 wird wie folgt geändert:
+Das kantonale Fischereigesetz vom 26. November 2000 58 wird wie folgt geändert:
 Ersatz eines Ausdrucks
 In den Artikeln 19 Absatz 1, 21, 28 Absatz 1 und 2, 32 Absatz 1 und 2 (auch Marginalie), 35 Absatz 1 und 36b wird der
 Ausdruck "Fischereiinspektorat" durch "zuständiges Amt" ersetzt.
@@ -1209,110 +1248,108 @@ RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 22
 
-Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit
-RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten
 
 23
 
-Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit
-RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten
 
 24
 
 Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit
+
 RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-
 25
-
-BR 740.300
-
-26
-
-Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit RB
-vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-
-27
-
-Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom
-29. August 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-
-28
-
-Fassung von Absatz 2 und Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom 29.
-August 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-
-29
-
-SR 922
-
-30
-
-BR 740.010
-
-31
-
-Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom
-29. August 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-
-32
-
-Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3322, am 1. Januar
-2007 in Kraft getreten.
-
-33
 
 Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit
 RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-34
+26
+
+Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit
+RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+27
+
+BR 740.300
+
+28
 
 Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit RB
 vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-35
-
-Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit RB
-vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-
-36
+29
 
 Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom
 29. August 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-37
+30
 
-BR 350.000
+Fassung von Absatz 2 und Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom 29.
+August 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-38
+31
+
+SR 922
+
+32
+
+BR 740.010
+
+33
+
+Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom
+29. August 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+34
+
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3322, am 1. Januar
+2007 in Kraft getreten.
+
+35
+
+Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit
+RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+36
 
 Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit RB
 vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
+37
+
+Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit RB
+vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+38
+
+Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom
+29. August 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
 39
+
+BR 350.000
+
+40
+
+Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit RB
+vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+41
 
 Fassung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
 Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
 
-40
-
-BR 350.00
-
-41
-
-Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
-Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
-2004 in Kraft gesetzt
-
 42
 
-Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
-Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
-2004 in Kraft gesetzt
+BR 350.000
 
 43
 
-BR 350.000
+Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
+Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
+2004 in Kraft gesetzt
 
 44
 
@@ -1322,18 +1359,17 @@ Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. Au
 
 45
 
+BR 350.000
+
+46
+
 Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
 Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
 
-46
-
-Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit RB
-vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-
 47
 
-Aufgehoben gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
+Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
 Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
 
@@ -1344,23 +1380,34 @@ vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 49
 
-Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
+Aufgehoben gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
 Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
 
 50
 
-Fassung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
+Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit RB
+vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
+51
+
+Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
 Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
-51
+
+52
+
+Fassung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
+Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
+2004 in Kraft gesetzt
+
+53
 
 Aufgehoben gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
 Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
 
-52
+54
 
 Die Regierung hat das Inkrafttreten wie folgt geregelt:
 1. Das Gesetz über die Jagd und den Wildschutz im Kanton Graubünden vom 4. Juni 1989 wird mit Ausnahme der
@@ -1369,21 +1416,21 @@ nachfolgenden Bestimmungen auf den 1. April 1990 in Kraft gesetzt.
 Auf diesen Zeitpunkt werden Art. 4, 17 lit. b), c), d), e) und 1) sowie Art. 40 bis 44 des Gesetzes über die Jagd und den
 Wild- und Vogelschutz im Kanton Graubünden vom 4. November 1962, teilrevidiert am 14. Oktober 1973, aufgehoben
 
-53
+55
 
 AGS 1963, 257; AGS 1974, 439; AGS 1986, 1626
 
-54
+56
 
 Aufgehoben gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
 Kantonshaushalts vom 13. Januar 2004, 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
 
-55
+57
 
 Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit
 RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-56
+58
 
 BR 760.100
