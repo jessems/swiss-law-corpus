@@ -1,0 +1,524 @@
+---
+jurisdiction: "ZH"
+number: "170.4"
+title: "Gesetz über die Information und den Datenschutz"
+lang: "de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/131698/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
+format: "pdf"
+---
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+170.4
+
+Gesetz
+über die Information und den Datenschutz (IDG)
+(vom 12. Februar 2007)1
+Der Kantonsrat,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 9. November 20052 und der Kommission für Staat und Gemeinden vom 15. September 2006,
+beschliesst:
+
+I. Allgemeine Bestimmungen
+§ 1.15 1 Dieses Gesetz regelt den Umgang der öffentlichen Organe Gegenstand
+und Zweck
+mit Informationen.
+2 Es bezweckt,
+a. das Handeln der öffentlichen Organe transparent zu gestalten und
+damit die freie Meinungsbildung und die Wahrnehmung der demokratischen Rechte zu fördern sowie die Kontrolle des staatlichen
+Handelns zu erleichtern,
+b. die Grundrechte von Personen zu schützen, über welche die öffentlichen Organe Daten bearbeiten.
+§ 2.15 1 Dieses Gesetz gilt für die öffentlichen Organe. Für die Geltungsbereich
+Gerichte gilt es nur, soweit sie Verwaltungsaufgaben erfüllen.
+2 Es gilt nicht, soweit öffentliche Organe am wirtschaftlichen Wettbewerb teilnehmen und dabei nicht hoheitlich handeln.
+§ 3.15 In diesem Gesetz bedeuten:
+Begriffe
+Öffentliche Organe:
+a. Der Kantonsrat, die Gemeindeparlamente sowie die Gemeindeversammlungen,
+b. Behörden und Verwaltungen des Kantons und der Gemeinden,
+c. Organisationen und Personen des öffentlichen und privaten
+Rechts, soweit sie mit der Erfüllung öffentlicher Aufgaben betraut
+sind.
+
+1. 7. 07 - 57
+
+1
+
+170.4
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+Informationen:
+Alle Aufzeichnungen, welche die Erfüllung einer öffentlichen Aufgabe betreffen, unabhängig von ihrer Darstellungsform und ihrem
+Informationsträger. Ausgenommen sind Aufzeichnungen, die nicht
+fertig gestellt oder die ausschliesslich zum persönlichen Gebrauch
+bestimmt sind.
+Personendaten:
+Informationen, die sich auf eine bestimmte oder bestimmbare
+Person beziehen.
+Besondere Personendaten:
+a. Informationen, bei denen wegen ihrer Bedeutung, der Art ihrer
+Bearbeitung oder der Möglichkeit ihrer Verknüpfung mit anderen
+Informationen die besondere Gefahr einer Persönlichkeitsverletzung besteht, wie Informationen über
+1. die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen Ansichten oder Tätigkeiten,
+2. die Gesundheit, die Intimsphäre, die Rassenzugehörigkeit oder
+die ethnische Herkunft,
+3. Massnahmen der sozialen Hilfe,
+4. administrative oder strafrechtliche Verfolgungen oder Sanktionen.
+b. Zusammenstellungen von Informationen, die eine Beurteilung
+wesentlicher Aspekte der Persönlichkeit natürlicher Personen
+erlauben.
+Bearbeiten:
+Jeder Umgang mit Informationen wie das Beschaffen, Aufbewahren,
+Verwenden, Umarbeiten, Bekanntgeben oder Vernichten.
+Bekanntgeben:
+Das Zugänglichmachen von Informationen wie das Einsichtgewähren, Weitergeben oder Veröffentlichen.
+
+II. Grundsätze im Umgang mit Informationen
+1. Im Allgemeinen
+Transparenzprinzip
+
+§ 4.15 Das öffentliche Organ gestaltet den Umgang mit Informationen so, dass es rasch, umfassend und sachlich informieren kann.
+
+2
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+170.4
+
+§ 5.15 1 Das öffentliche Organ verwaltet seine Informationen so, Informationsdass das Verwaltungshandeln nachvollziehbar und die Rechenschafts- verwaltung
+fähigkeit gewährleistet ist. Bearbeiten mehrere öffentliche Organe
+einen gemeinsamen Informationsbestand, regeln sie die Verantwortlichkeiten.
+2 Benötigt das öffentliche Organ Informationen und Findmittel für
+sein Verwaltungshandeln nicht mehr, so bewahrt es diese noch höchstens zehn Jahre lang auf.
+3 Nach Ablauf der Aufbewahrungsfrist bietet das öffentliche Organ
+die Informationen und Findmittel dem zuständigen Archiv an. Informationen, die nicht archiviert werden, sind zu vernichten.
+4 Für die kantonale Verwaltung regelt der Regierungsrat das
+Nähere in einer Verordnung.
+§ 6.15 1 Das öffentliche Organ kann das Bearbeiten von Informa- Bearbeiten im
+tionen Dritten übertragen, sofern keine rechtliche Bestimmung oder Auftrag
+vertragliche Vereinbarung entgegensteht.
+2 Es bleibt für den Umgang mit Informationen nach diesem Gesetz
+verantwortlich.
+§ 7.15 1 Das öffentliche Organ schützt Informationen durch ange- Informationssicherheit
+messene organisatorische und technische Massnahmen.
+2 Die Massnahmen richten sich nach den folgenden Schutzzielen:
+a. Informationen dürfen nicht unrechtmässig zur Kenntnis gelangen,
+b. Informationen müssen richtig und vollständig sein,
+c. Informationen müssen bei Bedarf vorhanden sein,
+d. Informationsbearbeitungen müssen einer Person zugerechnet werden können,
+e. Veränderungen von Informationen müssen erkennbar und nachvollziehbar sein.
+3 Die zu treffenden Massnahmen richten sich nach der Art der
+Information, nach Art und Zweck der Verwendung und nach dem
+jeweiligen Stand der Technik.
+
+2. Besondere Grundsätze im Umgang mit Personendaten
+§ 8.15 1 Das öffentliche Organ darf Personendaten bearbeiten, Gesetzsoweit dies zur Erfüllung seiner gesetzlich umschriebenen Aufgaben mässigkeit
+geeignet und erforderlich ist.
+2 Das Bearbeiten besonderer Personendaten bedarf einer hinreichend bestimmten Regelung in einem formellen Gesetz.
+
+1. 7. 07 - 57
+
+3
+
+170.4
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+Zweckbindung
+
+§ 9.15 1 Das öffentliche Organ darf Personendaten nur zu dem
+Zweck bearbeiten, zu dem sie erhoben worden sind, soweit nicht eine
+rechtliche Bestimmung ausdrücklich eine weitere Verwendung vorsieht oder die betroffene Person im Einzelfall einwilligt.
+2 Zu einem nicht personenbezogenen Zweck darf das öffentliche
+Organ Personendaten bearbeiten, wenn sie anonymisiert werden und
+aus den Auswertungen keine Rückschlüsse auf betroffene Personen
+möglich sind.
+
+Vorabkontrolle
+
+§ 10.15 Das öffentliche Organ unterbreitet eine beabsichtigte
+Bearbeitung von Personendaten mit besonderen Risiken für die
+Rechte und Freiheiten der betroffenen Personen vorab der oder dem
+Beauftragten für den Datenschutz zur Prüfung.
+
+Vermeidung des
+Personenbezugs
+
+§ 11.15 1 Das öffentliche Organ gestaltet Datenbearbeitungssysteme und -programme so, dass möglichst wenig Personendaten anfallen, die zur Aufgabenerfüllung nicht notwendig sind.
+2 Es löscht, anonymisiert oder pseudonymisiert solche Personendaten, sobald und soweit dies möglich ist.
+
+Erkennbarkeit
+der Beschaffung
+
+§ 12.15 1 Die Beschaffung von Personendaten und insbesondere
+der Zweck ihrer Bearbeitung müssen für die betroffene Person erkennbar sein.
+2 Bei der Beschaffung von besonderen Personendaten ist der
+Inhaber der Datensammlung verpflichtet, die betroffene Person über
+den Zweck ihrer Bearbeitung zu informieren.
+
+Qualitätssicherung
+
+§ 13.15 1 Das öffentliche Organ kann zur Sicherstellung der Qualität der Informationsbearbeitung seine Verfahren, seine Organisation
+und seine technischen Einrichtungen durch eine unabhängige und
+anerkannte Stelle prüfen und bewerten lassen.
+2 Der Regierungsrat regelt das Nähere in einer Verordnung.
+
+III. Bekanntgabe von Informationen
+Informationstätigkeit von
+Amtes wegen
+
+§ 14.15 1 Das öffentliche Organ informiert von sich aus über seine
+Tätigkeiten von allgemeinem Interesse.
+2 Es stellt Informationen über seinen Aufbau, seine Zuständigkeiten und über Ansprechpersonen zur Verfügung.
+
+4
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+170.4
+
+3 Über hängige Verfahren darf das öffentliche Organ nur informieren, wenn dies zur Berichtigung oder Vermeidung falscher Meldungen
+notwendig ist oder wenn in einem besonders schweren oder Aufsehen
+erregenden Fall die unverzügliche Information angezeigt ist.
+4 Es macht ein Verzeichnis seiner Informationsbestände und deren
+Zwecke öffentlich zugänglich. Es kennzeichnet Informationsbestände,
+die Personendaten enthalten.
+
+§ 15.15 1 Das öffentliche Organ nimmt bei seiner Informations- Medien
+tätigkeit nach Möglichkeit Rücksicht auf die Bedürfnisse der Medien.
+2 Es kann die Akkreditierung von Medienschaffenden vorsehen.
+§ 16.15 1 Das öffentliche Organ gibt Personendaten bekannt, wenn Bekanntgabe
+von Personena. eine rechtliche Bestimmung dazu ermächtigt,
+daten
+b. die betroffene Person im Einzelfall eingewilligt hat oder
+a. Allgemein
+c. es zur Abwendung einer unmittelbar drohenden Gefahr für Leib
+und Leben notwendig ist.
+2 Einem anderen öffentlichen Organ sowie den Organen anderer
+Kantone oder des Bundes gibt es im Einzelfall Personendaten ausserdem bekannt, wenn das Organ, das Personendaten verlangt, diese zur
+Erfüllung seiner gesetzlichen Aufgaben benötigt.
+§ 17.15 1 Das öffentliche Organ gibt besondere Personendaten b. Besondere
+Personendaten
+bekannt, wenn
+a. eine hinreichend bestimmte Regelung in einem formellen Gesetz
+dazu ermächtigt,
+b. die betroffene Person im Einzelfall ausdrücklich in die Bekanntgabe von besonderen Personendaten eingewilligt hat oder
+c. es zur Abwendung einer unmittelbar drohenden Gefahr für Leib
+und Leben notwendig ist.
+2 Einem anderen öffentlichen Organ sowie den Organen anderer
+Kantone oder des Bundes gibt es im Einzelfall besondere Personendaten ausserdem bekannt, wenn das Organ, das besondere Personendaten verlangt, diese zur Erfüllung seiner gesetzlichen Aufgaben
+benötigt.
+§ 18.15 1 Das öffentliche Organ kann Personendaten zur Bearbei- c. Für nicht
+tung für nicht personenbezogene Zwecke bekannt geben, sofern dies personenbezogene
+nicht durch eine rechtliche Bestimmung ausgeschlossen ist.
+Zwecke
+2 Die Empfängerin oder der Empfänger hat nachzuweisen, dass die
+Personendaten anonymisiert werden, aus den Auswertungen keine
+Rückschlüsse auf betroffene Personen möglich sind und die ursprünglichen Personendaten nach der Auswertung vernichtet werden.
+
+1. 7. 07 - 57
+
+5
+
+170.4
+d. Grenzüberschreitend
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+§ 19.15 An Empfängerinnen und Empfänger, die dem EuroparatsÜbereinkommen zum Schutz des Menschen bei der automatischen
+Verarbeitung personenbezogener Daten nicht unterstehen, gibt das
+öffentliche Organ Personendaten bekannt, wenn
+a. im Empfängerstaat ein angemessener Schutz für die Datenübermittlung gewährleistet ist,
+b. eine gesetzliche Grundlage dies erlaubt, um bestimmte Interessen
+der betroffenen Person oder überwiegende öffentliche Interessen
+zu schützen, oder
+c. vom öffentlichen Organ angemessene vertragliche Sicherheitsvorkehrungen getroffen werden.
+
+IV. Informationszugangsrecht und weitere Rechtsansprüche
+Zugang zu
+Informationen
+
+§ 20.15 1 Jede Person hat Anspruch auf Zugang zu den bei einem
+öffentlichen Organ vorhandenen Informationen.
+2 Jede Person hat Anspruch auf Zugang zu den eigenen Personendaten.
+3 In nicht rechtskräftig abgeschlossenen Verwaltungs- und Verwaltungsjustizverfahren richtet sich das Recht auf Zugang zu Information
+nach dem massgeblichen Verfahrensrecht.
+
+Schutz eigener
+Personendaten
+
+§ 21.15 Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
+a. unrichtige Personendaten berichtigt oder vernichtet,
+b. das widerrechtliche Bearbeiten von Personendaten unterlässt,
+c. die Folgen des widerrechtlichen Bearbeitens beseitigt,
+d. die Widerrechtlichkeit des Bearbeitens feststellt.
+
+Sperren von
+Personendaten
+
+§ 22.15 1 Die betroffene Person kann die Bekanntgabe ihrer Personendaten an Private sperren lassen, wenn das öffentliche Organ auf
+Grund einer spezialgesetzlichen Bestimmung Personendaten voraussetzungslos bekannt geben kann.
+2 Das öffentliche Organ gibt Personendaten trotz Sperrung bekannt,
+wenn die gesuchstellende Person nachweist, dass die Sperrung sie an
+der Verfolgung eigener Rechte gegenüber der betroffenen Person hindert.
+
+6
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+170.4
+
+V. Einschränkungen im Einzelfall
+§ 23.15 1 Das öffentliche Organ verweigert die Bekanntgabe von InteressenInformationen ganz oder teilweise oder schiebt sie auf, wenn eine abwägung
+rechtliche Bestimmung oder ein überwiegendes öffentliches oder
+privates Interesse entgegensteht.
+2 Ein öffentliches Interesse liegt insbesondere vor, wenn
+a. die Information Positionen in Vertragsverhandlungen betrifft,
+b. die Bekanntgabe der Information den Meinungsbildungsprozess
+des öffentlichen Organs beeinträchtigt,
+c. die Bekanntgabe der Information die Wirkung von Untersuchungs-, Sicherheits- oder Aufsichtsmassnahmen gefährdet,
+d. die Bekanntgabe der Information die Beziehungen unter den
+Gemeinden, zu einem anderen Kanton, zum Bund oder zum Ausland beeinträchtigt,
+e. die Bekanntgabe die zielkonforme Durchführung konkreter behördlicher Massnahmen beeinträchtigt.
+3 Ein privates Interesse liegt insbesondere vor, wenn durch die
+Bekanntgabe der Information die Privatsphäre Dritter beeinträchtigt
+wird.
+
+VI. Verfahren auf Zugang zu Information
+§ 24.15 1 Wer Zugang zu Informationen gemäss § 20 Abs. 1 will, Gesuch
+stellt ein schriftliches Gesuch.
+2 Auf mündliche Anfragen hin kann das öffentliche Organ mündlich Auskunft erteilen.
+§ 25.15 1 Das öffentliche Organ kann ein Gesuch ablehnen, wenn Prüfung des
+es sich auf Informationen bezieht, die bereits öffentlich sind und auf Gesuchs
+angemessene Weise zur Verfügung stehen. Dabei ist diese Quelle
+anzugeben.
+2 Verursacht die Bearbeitung des Gesuchs dem öffentlichen Organ
+einen unverhältnismässigen Aufwand, kann es den Zugang zur Information vom Nachweis eines schutzwürdigen Interesses der gesuchstellenden Person abhängig machen.
+§ 26.15 1 Will das öffentliche Organ Zugang zur Information gewäh- Anhörung
+ren und betrifft das Gesuch Personendaten oder als vertraulich klas- betroffener
+sifizierte Informationen, gibt das öffentliche Organ den betroffenen Dritter
+Dritten Gelegenheit zur Stellungnahme innert angemessener Frist.
+
+1. 7. 07 - 57
+
+7
+
+170.4
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+2 Betrifft das Gesuch besondere Personendaten, lehnt das öffentliche Organ das Gesuch ab, wenn die betroffenen Dritten dem Zugang
+nicht ausdrücklich zustimmen.
+
+Verfügung
+
+§ 27.15 1 Das öffentliche Organ erlässt eine Verfügung, wenn es
+den Zugang zur gewünschten Information verweigern, einschränken
+oder aufschieben will.
+2 Will es entgegen dem Willen Dritter Informationszugang gewähren, so teilt es dies den betroffenen Dritten mittels Verfügung mit.
+
+Fristen
+
+§ 28.15 1 Das öffentliche Organ gewährt innert 30 Tagen seit dem
+Eingang des Gesuchs Zugang zur Information oder erlässt eine Verfügung über die Beschränkung des Zugangsrechts.
+2 Kann das öffentliche Organ diese Frist nicht einhalten, teilt es vor
+deren Ablauf der gesuchstellenden Person unter Angabe der Gründe
+mit, wann der Entscheid über das Gesuch vorliegen wird.
+
+Gebühren und
+Entgelte
+
+§ 29.15 1 Das öffentliche Organ erhebt für die Bearbeitung von
+Gesuchen Privater eine Gebühr.
+2 Keine Gebühr wird erhoben
+a. wenn der Zugang zu Informationen einen geringen Aufwand erfordert,
+b. für die Bearbeitung von Gesuchen, welche die eigenen Personendaten betreffen,
+c. wenn das Gesuch wissenschaftlichen Zwecken dient und die Resultate der Bearbeitung für die Öffentlichkeit einen Nutzen erwarten
+lassen.
+3 Ist die Bearbeitung des Gesuchs mit erheblichen Kosten verbunden, weist das öffentliche Organ die gesuchstellende Person darauf
+hin. In diesem Fall kann es eine angemessene Vorauszahlung verlangen.
+4 Eignen sich Informationen für eine gewerbliche Nutzung, kann
+ein Entgelt erhoben werden, das sich nach dem Markt richtet.
+
+VII. Beauftragte oder Beauftragter für Datenschutz
+Stellung
+
+§ 30.3 1 Der Regierungsrat wählt eine Beauftragte oder einen
+Beauftragten für den Datenschutz auf eine Amtsdauer von vier Jahren. Die Wahl bedarf der Genehmigung durch den Kantonsrat.
+2 Die oder der Beauftragte für den Datenschutz ist administrativ
+der Geschäftsleitung des Kantonsrates zugeordnet. Sie oder er ist
+unabhängig.
+8
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+170.4
+
+§ 31.3 1 Das Personalrecht des Kantons findet auf die Beauftragte Personal
+oder den Beauftragten und sein Personal Anwendung. Die Bestimmungen dieses Gesetzes bleiben vorbehalten.
+2 Die oder der Beauftragte ist für Einstellungen und Beförderungen seines Personals im Rahmen des vom Kantonsrat genehmigten
+Voranschlags zuständig.
+3 Aufsichtsbehörde über die oder den Beauftragten ist die Geschäftsleitung des Kantonsrates.
+§ 32.3 1 Die oder der Beauftragte erstellt einen Entwurf zu einem Voranschlag
+Globalbudget, den der Regierungsrat unverändert in seinen Entwurf und Haushaltführung
+zum Voranschlag übernimmt.
+2 Die oder der Beauftragte ist bezüglich Ausgabenkompetenzen
+einer Direktion des Regierungsrates gleichgestellt. Übersteigen Ausgaben die Zuständigkeit der oder des Beauftragten, sind sie auf Antrag
+der Geschäftsleitung des Kantonsrates zu bewilligen.
+3 Kreditüberschreitungen bewilligt die Geschäftsleitung.
+§ 33.3 1 Die Gemeinden und die Organisationen gemäss § 3 kön- Beauftragte in
+nen eigene Beauftragte bestellen. Der Regierungsrat kann Gemeinden Gemeinden und
+mit mindestens 50 000 Einwohnerinnen und Einwohnern dazu ver- Organisationen
+pflichten.
+2 Die Gemeinden und die Organisationen gemäss § 3 regeln Wahl
+und Organisation selbstständig. Sie stellen sicher, dass die Beauftragten über die notwendigen fachlichen Voraussetzungen verfügen und in
+der Ausübung ihrer Aufgaben und Befugnisse unabhängig sind. Die
+oder der kantonale Beauftragte übt die Oberaufsicht aus.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+§ 34.15 Die oder der Beauftragte
+Aufgaben
+unterstützt und berät die öffentlichen Organe in Fragen des Datenschutzes,
+berät Privatpersonen über ihre Rechte,
+überwacht die Anwendung der Vorschriften über den Datenschutz,
+vermittelt zwischen betroffenen Personen und öffentlichen Organen bei Streitigkeiten betreffend den Datenschutz,
+informiert die Öffentlichkeit über Anliegen des Datenschutzes,
+beurteilt Erlasse und Vorhaben, die den Datenschutz betreffen,
+bietet Aus- und Weiterbildungen in Fragen des Datenschutzes an.
+
+1. 7. 07 - 57
+
+9
+
+170.4
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+Kontrollbefugnisse
+
+§ 35.15 1 Die oder der Beauftragte kann bei öffentlichen Organen
+und bei beauftragten Dritten gemäss § 6 ungeachtet einer allfälligen
+Geheimhaltungspflicht Auskunft über das Bearbeiten von Daten einholen, Einsicht in die Daten nehmen und sich Bearbeitungen vorführen lassen, soweit es für ihre oder seine Tätigkeit notwendig ist.
+2 Die öffentlichen Organe und die beauftragten Dritten wirken an
+der Feststellung des Sachverhaltes mit.
+
+Empfehlungen
+und Einwirkungsbefugnisse
+
+§ 36.15 1 Stellt die oder der Beauftragte eine Verletzung von Bestimmungen über den Datenschutz fest, so gibt sie oder er dem öffentlichen Organ eine Empfehlung ab, welche Massnahmen zu ergreifen
+sind.
+2 Will das öffentliche Organ einer Empfehlung nicht folgen, erlässt
+es eine Verfügung.
+3 Die oder der Beauftragte ist berechtigt, die Verfügung nach Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 19597 anzufechten.
+
+Zusammenarbeit
+
+§ 37.15 Die oder der Beauftragte arbeitet zur Erfüllung der
+Kontrollaufgabe gemäss § 35 mit den Organen der anderen Kantone,
+des Bundes und des Auslandes, welche die gleichen Aufgaben erfüllen,
+zusammen.
+
+Schweigepflicht
+
+§ 38.15 Die oder der Beauftragte sowie die Mitarbeitenden sind in
+Bezug auf Informationen, die sie bei ihrer Tätigkeit zur Kenntnis nehmen, zur gleichen Verschwiegenheit verpflichtet wie das bearbeitende
+öffentliche Organ.
+
+Berichterstattung
+
+§ 39.15 Die oder der Beauftragte berichtet dem Wahlorgan periodisch über Umfang und Schwerpunkte der Tätigkeiten, über wichtige
+Feststellungen und Beurteilungen sowie über die Wirkung des Gesetzes. Der Bericht wird veröffentlicht.
+
+VIII. Strafbestimmungen
+Vertragswidriges Bearbeiten
+von Personendaten
+
+§ 40.15 1 Wer als beauftragte Person gemäss § 6 ohne ausdrückliche
+Ermächtigung des auftraggebenden öffentlichen Organs Personendaten für sich oder andere verwendet oder anderen bekannt gibt, wird
+mit Busse bestraft.
+2 Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.
+
+10
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+170.4
+
+IX. Schluss- und Übergangsbestimmungen
+§ 41.15 Informationsbestände mit besonderen Personendaten, die Übergangsrecht
+bei Inkrafttreten dieses Gesetzes bestehen, darf das öffentliche Organ
+während fünf Jahren nach Inkrafttreten dieses Gesetzes bearbeiten
+oder bekannt geben, ohne dass die Voraussetzungen von § 8 Abs. 2
+bzw. § 17 Abs. 1 lit. a erfüllt sind.
+§ 42.15 1 In den folgenden Gesetzen wird der Ausdruck «Daten- Anpassung von
+schutzgesetz» oder «Gesetz über den Schutz der Personendaten» Bezeichnungen
+ersetzt durch den Ausdruck «Gesetz über die Information und den
+Datenschutz»:
+a. Gesetz über die Auslagerung von Informatikdienstleistungen6: § 3
+Abs. 1 und 2,
+b. Steuergesetz12: § 122 Abs. 2.
+2 In den folgenden Gesetzen wird der Ausdruck «besonders schützenswerte Personendaten» oder «besonders schützenswerte Daten»
+ersetzt durch den Ausdruck «besondere Personendaten»:
+a. Gesetz über die Auslagerung von Informatikdienstleistungen6: § 3
+Abs. 1,
+b. Finanzkontrollgesetz11: § 25 Abs. 2.
+§ 43.15 Mit Inkrafttreten dieses Gesetzes wird das Datenschutz- Aufhebung bisherigen Rechts
+gesetz vom 6. Juni 1993 aufgehoben.
+a.
+b.
+c.
+d.
+e.
+f.
+
+§ 44.15 Die nachfolgenden Gesetze werden wie folgt geändert:
+Anpassung
+Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni anderer Erlasse
+19264: . . .14
+Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 19815: . . .14
+Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19597: . . .14
+Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 19988: . . .14
+Gesetz über die Versicherungskasse für das Staatspersonal vom
+6. Juni 19939: . . .14
+Archivgesetz vom 24. September 199510: . . .14
+
+1. 7. 07 - 57
+
+11
+
+170.4
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+g. Gesetz über den öffentlichen Personenverkehr vom 6. März 198813:
+. . .14
+h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006: . . .14
+
+1
+
+OS 62, 121.
+ABl 2005, 1283.
+3 §§ 30–33 in Kraft seit 1. Juni 2007 (OS 62, 136).
+4 LS 131.1.
+5 LS 171.1.
+6 LS 172.71.
+7 LS 175.2.
+8 LS 177.10.
+9 LS 177.201.
+10 LS 432.11.
+11 LS 614.
+12 LS 631.1.
+13 LS 740.1.
+14 Text siehe OS 62, 121.
+15 Noch nicht in Kraft.
+2
+
+12
