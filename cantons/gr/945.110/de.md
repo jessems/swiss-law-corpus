@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.110"
 title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/39487/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/39490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
 format: "pdf"
 ---
@@ -52,15 +52,23 @@ II.
 Beherbergung von Gästen
 
 Art.
+1
 
 3
 
 Geltungsbereich
 
-1 Wer gegen Entgelt Personen beherbergt, ist zur polizeilichen Meldung der Beherbergten verpflichtet.
+2 Wer gegen Entgelt ausländische Personen beherbergt, ist verpflichtet, sicherzustellen, dass die ausländischen
+
+Personen den Meldeschein ausfüllen.
 2 Als Beherbergen gilt auch das zur Verfügung stellen eines Grundstückes für vorübergehendes oder länger dauerndes
 
 Wohnen in Zelten, Wohnwagen oder ähnlichen Einrichtungen.
+3
+
+3 Die Gemeinden können die Meldepflicht längstens bis 31.12.2012 auf Schweizerinnen und Schweizer ausdehnen
+
+sowie die Meldung an eine Gemeindestelle regeln.
 Art.
 
 4
@@ -79,25 +87,23 @@ Meldeschein
 1 Die Meldung erfolgt auf einem amtlichen Meldeschein, welcher der beherbergenden Person durch Vermittlung der
 
 Gemeinde abgegeben wird.
-2 Besondere Meldescheine von Gemeinden und Privaten müssen bezüglich Form, Inhalt und Grösse dem amtlichen
+2
 
-Meldeschein entsprechen.
+4 Besondere Meldescheine von Gemeinden und Privaten müssen inhaltlich dem amtlichen Meldeschein entsprechen.
+
 Art.
 
-6
+6 5
 
-Ausweispflicht
-
-Ausländische Beherbergte haben sich bei der Ankunft durch Vorlage eines gültigen Identitätsausweises (Pass,
-Personalausweis oder anderes Passersatzpapier) auszuweisen.
 Art.
-1
 
 7
 
+1
+
 Ehepaare, Kinder
 
-2 Ehepaare und in eingetragener Partnerschaft lebende Paare müssen nur einen Meldeschein ausfüllen.
+6 Ehepaare und in eingetragener Partnerschaft lebende Paare müssen nur einen Meldeschein ausfüllen.
 
 2 Kinder in Begleitung einer erziehungsberechtigten Person können auf deren Meldeschein eingetragen werden.
 
@@ -113,35 +119,30 @@ Gruppen
 anzugeben ist.
 Art.
 
-9
+9 7
 
 Pflichten der beherbergenden Person
 
-1 Die beherbergende Person sorgt dafür, dass der Meldeschein vollständig ausgefüllt und von der beherbergten Person
+1 Die beherbergende Person sorgt dafür, dass der Meldeschein von der beherbergten Person ordnungsgemäss
 
-unterzeichnet wird.
-2 Bei ausländischen Beherbergten sind die Angaben anhand eines gültigen Identitätsausweises zu überprüfen; Art und
+ausgefüllt und unterzeichnet wird.
 
-Nummer des Identitätsausweises sind auf dem Meldeschein zu vermerken.
+2 Die Angaben sind anhand eines gültigen Identitätsausweises (Pass, Personalausweis oder anderes Passersatzpapier)
+
+zu überprüfen; Art und Nummer des Identitätsausweises sind auf dem Meldeschein zu vermerken.
 Art.
 
-10
+10 8
 
-Weiterleiten des Meldescheines
+Aufbewahrung des Meldescheines
 
-Die beherbergende Person leitet das Original des Meldescheines und der Kollektivliste innert 24 Stunden an die örtlich
-zuständige Dienststelle der Kantonspolizei weiter.
+Die beherbergende Person hat die Meldescheine während eines Jahres aufzubewahren und sie den Polizeiorganen
+jederzeit zur Verfügung zu stellen.
 Art.
-
-11
-
-Aufbewahrung
-
-Die Kantonspolizei darf die Meldescheine elektronisch erfassen und die Daten und Meldescheine während maximal drei
-Jahren aufbewahren.
 III.
 Art.
 
+11 9
 Kleinhandel mit gebrannten Wassern
 12
 
@@ -157,7 +158,7 @@ Art.
 Formulare
 
 1 Das AWT stellt den Gemeinden amtliche Formulare zur Verfügung.
-2 Diese händigen sie spätestens zusammen mit der gestützt auf Artikel 3 Absatz 1 Gastwirtschaftsgesetz 3 erteilten
+2 Diese händigen sie spätestens zusammen mit der gestützt auf Artikel 3 Absatz 1 Gastwirtschaftsgesetz 10 erteilten
 
 Bewillligung der berechtigten Person aus.
 Art.
@@ -217,18 +218,16 @@ Kontrolle
 1 Das AWT ist befugt, die erforderlichen Kontrollen durchzuführen.
 2 Es kann insbesondere in Unterlagen Einsicht nehmen und Vorräte prüfen, soweit diese für die Festsetzung der
 
-Abgaben gemäss Artikel 17 Gastwirtschaftsgesetz 4 von Bedeutung sind.
+Abgaben gemäss Artikel 17 Gastwirtschaftsgesetz 11 von Bedeutung sind.
 IV.
-
-Schlussbestimmungen
-
 Art.
 
+Schlussbestimmungen
 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über die polizeiliche Meldung Beherbergter vom 20. August 19795 wird aufgehoben.
+Die Verordnung über die polizeiliche Meldung Beherbergter vom 20. August 197912 wird aufgehoben.
 Art.
 
 20
@@ -251,18 +250,46 @@ BR 945.100
 
 2
 
+Fassung gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten.
+
+3
+
+Einfügung gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten.
+
+4
+
+Fassung gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten.
+
+5
+
+Aufgehoben gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten.
+
+6
+
 Fassung gemäss Verordnung über die Anpassung von regierungsrätlichen Verordnungen an das Bundesgesetz über
 die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art.1, Ziff. 7, AGS 2007, 1033; am 1. April 2007 in Kraft
 getreten.
 
-3
+7
+
+Fassung gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten.
+
+8
+
+Fassung gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten.
+
+9
+
+Aufgehoben gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten.
+
+10
 
 BR 945.100
 
-4
+11
 
 BR 945.100
 
-5
+12
 
 AGS 1979, 508
