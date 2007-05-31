@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "B 5 05.01"
-title: "Règlement d'application de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux"
+title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/169592/fr"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/169593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
 
-Règlement d'application de la loi générale relative
-au personnel de l'administration cantonale et des
+Règlement d’application de la loi générale relative
+au personnel de l’administration cantonale et des
 établissements publics médicaux
 
 B 5 05.01
@@ -19,172 +19,172 @@ Tableau historique
 du 24 février 1999
 (Entrée en vigueur : 1 er juillet 1999)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 33 de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997 (ci-après : la loi),
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu l’article 33 de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997 (ci-après : la loi),
 arrête :
 
 Titre I Généralités
-Art. 1 Champ d'application
-1 Le présent règlement s'applique aux catégories de personnel énoncées aux articles 1 et 4 de la loi pour autant que d'autres réglementations particulières n'y dérogent.
+Art. 1 Champ d’application
+1 Le présent règlement s’applique aux catégories de personnel énoncées aux articles 1 et 4 de la loi pour autant que d’autres réglementations particulières n’y dérogent.
 2 Il détermine les devoirs et les droits ainsi que les caractéristiques de chaque catégorie des membres du personnel.
 
 Titre II Conditions générales de travail du personnel
 Art. 2 Organisation du travail
-1 L'organisation du travail dans l'administration doit être conçue de telle sorte qu'elle assure des conditions de travail normales aux membres du personnel et leur permette de faire
-valoir leur personnalité, leurs aptitudes professionnelles et leurs facultés d'initiative.
+1 L’organisation du travail dans l’administration doit être conçue de telle sorte qu’elle assure des conditions de travail normales aux membres du personnel et leur permette de faire
+valoir leur personnalité, leurs aptitudes professionnelles et leurs facultés d’initiative.
 2 Il est veillé à la protection de la personnalité des membres du personnel, notamment en matière de harcèlement psychologique et de harcèlement sexuel, par des mesures de
-prévention et d'information.(2)
+prévention et d’information.(2)
 Art. 3 (2) Protection de la personnalité
-1 Les litiges concernant la protection de la personnalité, en particulier le harcèlement psychologique et le harcèlement sexuel, qui n'ont pas été réglés au sein d'un département
-peuvent faire l'objet d'une plainte auprès de la direction générale de l'office du personnel de l'Etat. Pour les cas concernant le département de l'instruction publique, l'office du personnel
-de l'Etat transmet le dossier aux services administratifs et financiers du département de l'instruction publique pour le traitement de la plainte.
-2 La direction générale de l'office du personnel de l'Etat ou les services administratifs et financiers du département de l'instruction publique font toute proposition propre à résoudre le
-litige et peuvent, si nécessaire, confier à une personne formée en matière de protection de la personnalité et n'appartenant pas à la fonction publique, le soin de procéder à une enquête
+1 Les litiges concernant la protection de la personnalité, en particulier le harcèlement psychologique et le harcèlement sexuel, qui n’ont pas été réglés au sein d’un département
+peuvent faire l’objet d’une plainte auprès de la direction générale de l’office du personnel de l’Etat. Pour les cas concernant le département de l’instruction publique, l’office du personnel
+de l’Etat transmet le dossier aux services administratifs et financiers du département de l’instruction publique pour le traitement de la plainte.
+2 La direction générale de l’office du personnel de l’Etat ou les services administratifs et financiers du département de l’instruction publique font toute proposition propre à résoudre le
+litige et peuvent, si nécessaire, confier à une personne formée en matière de protection de la personnalité et n’appartenant pas à la fonction publique, le soin de procéder à une enquête
 interne dans un délai qui, en principe, ne doit pas dépasser 30 jours.
 3 La personne plaignante et la personne mise en cause peuvent se faire assister par une personne de leur choix et ont accès au dossier.
-4 A l'issue de l'enquête interne, la direction générale de l'office du personnel de l'Etat ou les services administratifs et financiers du département de l'instruction publique communiquent,
+4 A l’issue de l’enquête interne, la direction générale de l’office du personnel de l’Etat ou les services administratifs et financiers du département de l’instruction publique communiquent,
 à bref délai, leur décision à la personne plaignante et à la personne mise en cause.
-5 Cette décision est susceptible de recours au Conseil d'Etat dans un délai de 30 jours.
-6 Le Conseil d'Etat rend une décision définitive dans les litiges qui ne sont pas relatifs au harcèlement sexuel, sous réserve des voies de recours ouvertes au Tribunal administratif
-contre les sanctions prévues par l'article 16, alinéa 1, lettres b et c, de la loi ou contre une décision de licenciement.
-7 Ces dispositions s'appliquent par analogie aux établissements publics qui modifient leur réglementation en conséquence.
+5 Cette décision est susceptible de recours au Conseil d’Etat dans un délai de 30 jours.
+6 Le Conseil d’Etat rend une décision définitive dans les litiges qui ne sont pas relatifs au harcèlement sexuel, sous réserve des voies de recours ouvertes au Tribunal administratif
+contre les sanctions prévues par l’article 16, alinéa 1, lettres b et c, de la loi ou contre une décision de licenciement.
+7 Ces dispositions s’appliquent par analogie aux établissements publics qui modifient leur réglementation en conséquence.
 Art. 4 Egalité entre femmes et hommes
-1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l'égalité entre femmes et hommes, du 24 mars 1995 sont soumis à l'essai préalable de conciliation
-conformément à la loi d'application de la loi fédérale sur l'égalité entre femmes et hommes, du 28 mai 1998.
-2 Les dispositions de la loi d'application de la loi cantonale sur l'égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
-3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l'échec de la tentative de conciliation.
+1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995 sont soumis à l’essai préalable de conciliation
+conformément à la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
+2 Les dispositions de la loi d’application de la loi cantonale sur l’égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
+3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l’échec de la tentative de conciliation.
 Art. 5 Etat de santé
-1 Le membre du personnel doit jouir d'un état de santé lui permettant de remplir les devoirs de sa fonction.
-2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de santé du personnel de l'Etat.
-3 Suite à un examen médical, le médecin-conseil remet à l'intéressé, à l'office du personnel, au chef de service intéressé ainsi qu'à la caisse de prévoyance, une attestation d'aptitude,
-d'aptitude sous conditions ou d'inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
+1 Le membre du personnel doit jouir d’un état de santé lui permettant de remplir les devoirs de sa fonction.
+2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de santé du personnel de l’Etat.
+3 Suite à un examen médical, le médecin-conseil remet à l’intéressé, à l’office du personnel, au chef de service intéressé ainsi qu’à la caisse de prévoyance, une attestation d’aptitude,
+d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
 Art. 6 Cahier des charges
-Les fonctions de l'administration sont définies et décrites dans un cahier des charges qui fixe notamment les tâches, compétences et horaire, du titulaire de la fonction.
+Les fonctions de l’administration sont définies et décrites dans un cahier des charges qui fixe notamment les tâches, compétences et horaire, du titulaire de la fonction.
 Art. 7 Durée du travail et horaire réglementaire
 1 La durée normale du travail est, en moyenne, de 40 heures par semaine, soit au total 520 heures par trimestre.
 2 En principe, la durée du travail hebdomadaire est répartie sur 5 jours.
-3 L'horaire du personnel occupé à temps partiel ne peut dépasser 8 heures par jour.
-4 Lorsque les prestations à fournir au public ou des raisons techniques l'exigent impérativement, un service de l'administration peut rester en activité le samedi, le dimanche, les jours
-fériés ou la nuit, c'est-à-dire entre 19 h et 6 h.
-5 L'horaire de travail fixé dans le cahier des charges est réputé horaire réglementaire.
+3 L’horaire du personnel occupé à temps partiel ne peut dépasser 8 heures par jour.
+4 Lorsque les prestations à fournir au public ou des raisons techniques l’exigent impérativement, un service de l’administration peut rester en activité le samedi, le dimanche, les jours
+fériés ou la nuit, c’est-à-dire entre 19 h et 6 h.
+5 L’horaire de travail fixé dans le cahier des charges est réputé horaire réglementaire.
 Art. 8 Heures supplémentaires
-1 Lorsqu'en dépit d'une organisation rationnelle du travail et de l'exécution ponctuelle de leur cahier des charges, les besoins d'un service l'exigent, les membres du personnel peuvent
+1 Lorsqu’en dépit d’une organisation rationnelle du travail et de l’exécution ponctuelle de leur cahier des charges, les besoins d’un service l’exigent, les membres du personnel peuvent
 être appelés à effectuer des heures supplémentaires.
-2 Les heures supplémentaires ne peuvent, en règle générale, excéder de 2 heures l'horaire journalier réglementaire, ni de 220 heures l'horaire annuel.
-3 Tant que ces heures supplémentaires ne sont qu'occasionnelles et ne touchent qu'une minorité des membres du personnel du service en cause, elles peuvent être décidées par le
+2 Les heures supplémentaires ne peuvent, en règle générale, excéder de 2 heures l’horaire journalier réglementaire, ni de 220 heures l’horaire annuel.
+3 Tant que ces heures supplémentaires ne sont qu’occasionnelles et ne touchent qu’une minorité des membres du personnel du service en cause, elles peuvent être décidées par le
 fonctionnaire responsable du service. A défaut, elles doivent être décidées par le chef du département intéressé ou son secrétaire général.
 4 Les heures supplémentaires sont rétribuées :
-a) en priorité par compensation avec un congé d'une durée équivalente, majorée de 25% au minimum et de 100% au maximum;
+a) en priorité par compensation avec un congé d’une durée équivalente, majorée de 25% au minimum et de 100% au maximum;
 b) à titre exceptionnel, sur décision du chef du département intéressé, en espèces, avec une majoration du salaire brut de 25% au minimum et de 100% au maximum.
-5 Le taux de majoration est fixé par l'office du personnel.
-6 La date du congé de compensation est fixée d'entente avec l'intéressé et son supérieur direct.
+5 Le taux de majoration est fixé par l’office du personnel.
+6 La date du congé de compensation est fixée d’entente avec l’intéressé et son supérieur direct.
 Art. 9 Incompatibilité
 Personnel à temps plein
 
-1 Les membres du personnel engagés à plein temps ne peuvent exercer aucune activité rémunérée sans l'autorisation du Conseil d'Etat.
-2 L'autorisation est refusée lorsque l'activité envisagée est incompatible avec la fonction de l'intéressé ou qu'elle peut porter préjudice à l'accomplissement des devoirs de service.
-3 Une réduction de traitement peut être opérée lorsque l'activité accessoire empiète notablement sur l'activité professionnelle.
+1 Les membres du personnel engagés à plein temps ne peuvent exercer aucune activité rémunérée sans l’autorisation du Conseil d’Etat.
+2 L’autorisation est refusée lorsque l’activité envisagée est incompatible avec la fonction de l’intéressé ou qu’elle peut porter préjudice à l’accomplissement des devoirs de service.
+3 Une réduction de traitement peut être opérée lorsque l’activité accessoire empiète notablement sur l’activité professionnelle.
 Art. 10 Incompatibilité
 Personnel à temps partiel
 
-Les membres du personnel occupés à temps partiel ne peuvent exercer une activité incompatible avec leur fonction ou qui peut porter préjudice à l'accomplissement des devoirs de
+Les membres du personnel occupés à temps partiel ne peuvent exercer une activité incompatible avec leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs de
 service.
-Art. 11 Exercice d'un mandat électif
-1 Les conditions de l'exercice d'un mandat électif font l'objet d'un accord entre le membre du personnel et l'office du personnel, d'entente avec le chef du département intéressé.
+Art. 11 Exercice d’un mandat électif
+1 Les conditions de l’exercice d’un mandat électif font l’objet d’un accord entre le membre du personnel et l’office du personnel, d’entente avec le chef du département intéressé.
 2 Cet accord fixe, notamment, le temps de congé nécessaire et une éventuelle réduction de traitement.
 Art. 12 Perfectionnement professionnel
 
-1 Le perfectionnement professionnel des membres du personnel de l'administration est garanti; à cet effet, ils peuvent demander ou être appelés à suivre des cours ou à effectuer des
+1 Le perfectionnement professionnel des membres du personnel de l’administration est garanti; à cet effet, ils peuvent demander ou être appelés à suivre des cours ou à effectuer des
 stages :
 a) dans des écoles spécialisées;
 b) dans un autre service ou un autre département;
 c) dans une autre administration;
 d) dans une entreprise privée.
-2 Les buts, l'orientation, la doctrine générale, ainsi que les modalités financières du perfectionnement professionnel sont définis paritairement; il en est de même de la désignation des
+2 Les buts, l’orientation, la doctrine générale, ainsi que les modalités financières du perfectionnement professionnel sont définis paritairement; il en est de même de la désignation des
 responsables des cours et des stages.
-3 L'organisation pratique des cours et des stages incombe à l'office du personnel.
-4 Dans les 30 jours qui suivent la fin des cours ou du stage, celui qui les a suivis et le responsable désigné font un rapport à l'office du personnel; ce dernier en donne connaissance à
-l'organe paritaire compétent, aux départements et aux membres du personnel intéressés.
-5 Le traitement n'est pas modifié durant le stage. Les indemnités éventuelles allouées au stagiaire sont acquises à l'Etat.
+3 L’organisation pratique des cours et des stages incombe à l’office du personnel.
+4 Dans les 30 jours qui suivent la fin des cours ou du stage, celui qui les a suivis et le responsable désigné font un rapport à l’office du personnel; ce dernier en donne connaissance à
+l’organe paritaire compétent, aux départements et aux membres du personnel intéressés.
+5 Le traitement n’est pas modifié durant le stage. Les indemnités éventuelles allouées au stagiaire sont acquises à l’Etat.
 Art. 13 Responsabilité civile
-La responsabilité pour actes illicites commis par un membre du personnel est régie par la loi sur la responsabilité de l'Etat et des communes, du 24 février 1989.
+La responsabilité pour actes illicites commis par un membre du personnel est régie par la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989.
 Art. 14 Responsabilité pénale
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent règlement, les membres du personnel qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
 Art. 15 Inventions
-1 Les inventions, brevetables ou non, qu'un membre du personnel a faites ou auxquelles il a participé dans l'exercice de son activité au service de l'Etat, et en exécution de son cahier
-des charges, appartiennent à l'Etat.
-2 Si l'invention a une réelle importance économique pour l'Etat, son auteur a droit à une récompense spéciale équitable fixée par le Conseil d'Etat.
-3 Par accord écrit, l'Etat peut se réserver un droit sur les inventions qu'un membre du personnel a faites dans l'exercice de son activité au service de l'Etat, mais en dehors de
-l'exécution de son cahier des charges.
-4 L'auteur de l'invention visée à l'alinéa 3 en informe par écrit l'office du personnel; celui-ci fait savoir par écrit dans les 6 mois s'il entend acquérir l'invention ou la lui laisser.
-5 Lorsque le Conseil d'Etat acquiert une invention conformément à l'alinéa 4, il verse à son auteur une rétribution spéciale équitable compte tenu de toutes les circonstances,
-notamment de la valeur économique de l'invention, de la collaboration de l'Etat et des membres de son personnel, de l'usage qui a été fait de ses installations ainsi que des dépenses
-de l'inventeur.
+1 Les inventions, brevetables ou non, qu’un membre du personnel a faites ou auxquelles il a participé dans l’exercice de son activité au service de l’Etat, et en exécution de son cahier
+des charges, appartiennent à l’Etat.
+2 Si l’invention a une réelle importance économique pour l’Etat, son auteur a droit à une récompense spéciale équitable fixée par le Conseil d’Etat.
+3 Par accord écrit, l’Etat peut se réserver un droit sur les inventions qu’un membre du personnel a faites dans l’exercice de son activité au service de l’Etat, mais en dehors de
+l’exécution de son cahier des charges.
+4 L’auteur de l’invention visée à l’alinéa 3 en informe par écrit l’office du personnel; celui-ci fait savoir par écrit dans les 6 mois s’il entend acquérir l’invention ou la lui laisser.
+5 Lorsque le Conseil d’Etat acquiert une invention conformément à l’alinéa 4, il verse à son auteur une rétribution spéciale équitable compte tenu de toutes les circonstances,
+notamment de la valeur économique de l’invention, de la collaboration de l’Etat et des membres de son personnel, de l’usage qui a été fait de ses installations ainsi que des dépenses
+de l’inventeur.
 Art. 16 Suggestions
-1 Tout membre du personnel est invité à formuler des suggestions en vue d'améliorations organiques, techniques ou économiques.
-2 Les suggestions originales, présentant des avantages durables pour un service, donnent lieu à une prime équitable fixée par le Conseil d'Etat.
-3 Les suggestions doivent être formulées par écrit auprès de l'office du personnel.
+1 Tout membre du personnel est invité à formuler des suggestions en vue d’améliorations organiques, techniques ou économiques.
+2 Les suggestions originales, présentant des avantages durables pour un service, donnent lieu à une prime équitable fixée par le Conseil d’Etat.
+3 Les suggestions doivent être formulées par écrit auprès de l’office du personnel.
 Art. 17 Dossier administratif
-1 Tout membre du personnel peut prendre connaissance de l'ensemble des rapports administratifs le concernant, notamment lorsqu'il demande à être nommé fonctionnaire ou fait acte
-de candidature à un autre poste de l'administration.
-2 Aucun document ne peut être utilisé contre un membre du personnel sans que celui-ci n'en ait eu connaissance et qu'un délai ne lui ait été fixé pour faire part de son point de vue.
-3 Toutefois, même si une pièce est utilisée, sa consultation peut être refusée si l'intérêt public ou des intérêts privés prépondérants l'exigent.
+1 Tout membre du personnel peut prendre connaissance de l’ensemble des rapports administratifs le concernant, notamment lorsqu’il demande à être nommé fonctionnaire ou fait acte
+de candidature à un autre poste de l’administration.
+2 Aucun document ne peut être utilisé contre un membre du personnel sans que celui-ci n’en ait eu connaissance et qu’un délai ne lui ait été fixé pour faire part de son point de vue.
+3 Toutefois, même si une pièce est utilisée, sa consultation peut être refusée si l’intérêt public ou des intérêts privés prépondérants l’exigent.
 4 Après un délai de 10 ans, ces documents ne peuvent plus être invoqués.
 Art. 18 Information syndicale
-1 Les affiches, tracts, ainsi que les convocations à des assemblées syndicales doivent être signés par les responsables. Les textes expriment clairement l'information à transmettre et
+1 Les affiches, tracts, ainsi que les convocations à des assemblées syndicales doivent être signés par les responsables. Les textes expriment clairement l’information à transmettre et
 touchent à la condition du travailleur de la fonction publique.(3)
-2 Dès leur tirage, les tracts ou affiches sont transmis à titre d'information à l'office du personnel.
-3 L'affichage doit se faire à l'intérieur des locaux administratifs réservés aux membres du personnel et, dans la mesure où cela est possible, à des endroits qui ne sont pas à la vue du
-public. Les services s'efforcent de mettre des panneaux à la disposition des organisations.
-4 Les chefs de service ne peuvent s'opposer à la distribution de tracts ou à l'affichage à l'intérieur des locaux administratifs, mais veillent à ce que cette diffusion ne perturbe pas la
+2 Dès leur tirage, les tracts ou affiches sont transmis à titre d’information à l’office du personnel.
+3 L’affichage doit se faire à l’intérieur des locaux administratifs réservés aux membres du personnel et, dans la mesure où cela est possible, à des endroits qui ne sont pas à la vue du
+public. Les services s’efforcent de mettre des panneaux à la disposition des organisations.
+4 Les chefs de service ne peuvent s’opposer à la distribution de tracts ou à l’affichage à l’intérieur des locaux administratifs, mais veillent à ce que cette diffusion ne perturbe pas la
 bonne marche de leur service.(3)
-5 Le personnel reçoit l'autorisation de se réunir après les heures de travail, dans un local mis à disposition par la direction des services concernés, dans la mesure des disponibilités.
+5 Le personnel reçoit l’autorisation de se réunir après les heures de travail, dans un local mis à disposition par la direction des services concernés, dans la mesure des disponibilités.
 6 Un local par grande unité administrative ou par zone géographique est mis à disposition des organisations syndicales, dans la mesure des disponibilités. (3)
 7 En cas de divergence, la commission paritaire peut être saisie. (3)
 Art. 19 Réunion de service
 1 Une réunion de service a lieu au moins une fois par an.
-2 L'ordre du jour, qui doit figurer dans la convocation, est communiqué au moins deux semaines à l'avance et comporte, notamment, les points suivants :
+2 L’ordre du jour, qui doit figurer dans la convocation, est communiqué au moins deux semaines à l’avance et comporte, notamment, les points suivants :
 a) objectifs globaux du service, besoins et moyens à disposition;
 b) propositions.
 3 Un procès-verbal de la réunion est tenu puis remis à chaque participant.
 
 Titre III Devoirs du personnel
-Art. 20 Respect de l'intérêt de l'Etat
-Les membres du personnel sont tenus au respect de l'intérêt de l'Etat et doivent s'abstenir de tout ce qui peut lui porter préjudice.
+Art. 20 Respect de l’intérêt de l’Etat
+Les membres du personnel sont tenus au respect de l’intérêt de l’Etat et doivent s’abstenir de tout ce qui peut lui porter préjudice.
 Art. 21 Attitude générale
 Les membres du personnel se doivent, par leur attitude :
-a) d'entretenir des relations dignes et correctes avec leurs supérieurs, leurs collègues et leurs subordonnés; de permettre et de faciliter la collaboration entre ces personnes;
-b) d'établir des contacts empreints de compréhension et de tact avec le public;
-c) de justifier et de renforcer la considération et la confiance dont la fonction publique doit être l'objet.
+a) d’entretenir des relations dignes et correctes avec leurs supérieurs, leurs collègues et leurs subordonnés; de permettre et de faciliter la collaboration entre ces personnes;
+b) d’établir des contacts empreints de compréhension et de tact avec le public;
+c) de justifier et de renforcer la considération et la confiance dont la fonction publique doit être l’objet.
 Art. 22 Exécution du travail
 1 Les membres du personnel se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence.
 2 Ils se doivent de respecter leur horaire de travail.
-3 Ils se doivent d'assumer personnellement leur travail et de s'abstenir de toute occupation étrangère au service pendant les heures de travail.
-4 Ils se doivent de s'entraider et de se suppléer notamment lors de maladies ou de congés.
-5 Ils doivent se tenir au courant des modifications et des perfectionnements nécessaires à l'exécution de leur travail; ils peuvent, à cet effet, demander ou être appelés à suivre les cours
-de perfectionnement prévus à l'article 12.
-Art. 23 Devoirs d'autorité
-Les membres du personnel chargés de fonctions d'autorité sont tenus, en outre :
-a) d'organiser le travail de leur service;
-b) de diriger leurs subordonnés, d'en coordonner et contrôler l'activité;
+3 Ils se doivent d’assumer personnellement leur travail et de s’abstenir de toute occupation étrangère au service pendant les heures de travail.
+4 Ils se doivent de s’entraider et de se suppléer notamment lors de maladies ou de congés.
+5 Ils doivent se tenir au courant des modifications et des perfectionnements nécessaires à l’exécution de leur travail; ils peuvent, à cet effet, demander ou être appelés à suivre les cours
+de perfectionnement prévus à l’article 12.
+Art. 23 Devoirs d’autorité
+Les membres du personnel chargés de fonctions d’autorité sont tenus, en outre :
+a) d’organiser le travail de leur service;
+b) de diriger leurs subordonnés, d’en coordonner et contrôler l’activité;
 c) de veiller à la réalisation des tâches incombant à leur service;
-d) d'assurer l'exécution ou la transmission des décisions qui leur sont notifiées;
-e) d'informer leurs subordonnés du fonctionnement de l'administration et du service;
+d) d’assurer l’exécution ou la transmission des décisions qui leur sont notifiées;
+e) d’informer leurs subordonnés du fonctionnement de l’administration et du service;
 f) de veiller à la protection de la personnalité des membres du personnel. (2)
 Art. 24 Absences
-1 Un membre du personnel empêché de se présenter à son lieu de travail à l'heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
-2 Tout accident doit être signalé dans le plus bref délai à l'office des assurances de l'Etat.
-3 La production d'un certificat médical peut être exigée.
-4 L'office du personnel effectue le contrôle des absences sur la base des rapports de service ou d'enquêtes particulières.
+1 Un membre du personnel empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
+2 Tout accident doit être signalé dans le plus bref délai à l’office des assurances de l’Etat.
+3 La production d’un certificat médical peut être exigée.
+4 L’office du personnel effectue le contrôle des absences sur la base des rapports de service ou d’enquêtes particulières.
 
-Art. 25 Interdiction d'accepter des dons
-Il est interdit aux membres du personnel de solliciter ou d'accepter pour eux-mêmes, ou pour autrui, des dons ou d'autres avantages en raison de leur situation officielle.
+Art. 25 Interdiction d’accepter des dons
+Il est interdit aux membres du personnel de solliciter ou d’accepter pour eux-mêmes, ou pour autrui, des dons ou d’autres avantages en raison de leur situation officielle.
 Art. 26 Obligation de garder le secret
-1 Les membres du personnel sont tenus, même après la cessation de leurs fonctions, de garder le secret envers quiconque sur les affaires de service de quelque nature qu'elles soient,
-dont ils ont eu connaissance. Ils ne doivent les utiliser en aucune façon.
-2 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif pour être entendus comme témoins sur les constatations qu'ils ont pu faire en
-raison de leurs fonctions ou au cours de leur service, doivent donner sans retard connaissance de la citation au chef de leur département, en demandant l'autorisation de témoigner.
+1 Les membres du personnel sont tenus, même après la cessation de leurs fonctions, de garder le secret envers quiconque sur les affaires de service de quelque nature qu’elles
+soient, dont ils ont eu connaissance. Ils ne doivent les utiliser en aucune façon.
+2 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif pour être entendus comme témoins sur les constatations qu’ils ont pu faire en
+raison de leurs fonctions ou au cours de leur service, doivent donner sans retard connaissance de la citation au chef de leur département, en demandant l’autorisation de témoigner.
 3 Ils ne peuvent donner des renseignements que dans le cadre des instructions reçues.
 
 Titre IV Droits du personnel
@@ -192,67 +192,68 @@ Chapitre I Vacances
 Art. 27 Durée
 1 Les membres du personnel ont droit à une période de vacances annuelles de la durée suivante :
 a) 5 semaines pour les membres du personnel âgés de plus de 20 ans révolus;
-b) 6 semaines pour les membres du personnel jusqu'à l'âge de 20 ans révolus, les fonctionnaires et les employés dès l'âge de 60 ans, ainsi que pour les cadres supérieurs.
-2 Pour les fonctionnaires et les employés bénéficiant d'une sixième semaine de vacances dès l'âge de 60 ans, ce droit prend naissance au début de l'année au cours de laquelle la
-condition d'âge est remplie.
+b) 6 semaines pour les membres du personnel jusqu’à l’âge de 20 ans révolus, les fonctionnaires et les employés dès l’âge de 60 ans, ainsi que pour les cadres supérieurs.
+2 Pour les fonctionnaires et les employés bénéficiant d’une sixième semaine de vacances dès l’âge de 60 ans, ce droit prend naissance au début de l’année au cours de laquelle la
+condition d’âge est remplie.
 3 Chaque jour de vacances correspond à un jour de travail.
-4 La sixième semaine de vacances des membres du personnel âgé de plus de 20 ans peut ne pas être utilisée afin, soit de la cumuler, soit, durant la dernière année d'activité de
+4 La sixième semaine de vacances des membres du personnel âgé de plus de 20 ans peut ne pas être utilisée afin, soit de la cumuler, soit, durant la dernière année d’activité de
 prendre isolément des jours de congé.
-5 L'exercice vacances correspond à l'année civile.
-6 Les membres du personnel qui n'ont été qu'une partie de l'année au service de l'Etat ont droit à des vacances annuelles proportionnelles à la durée de leur activité.
+5 L’exercice vacances correspond à l’année civile.
+6 Les membres du personnel qui n’ont été qu’une partie de l’année au service de l’Etat ont droit à des vacances annuelles proportionnelles à la durée de leur activité.
 Art. 28 Réductions
 1 Les absences non justifiées sont déduites des vacances.
-2 En cas d'absence pour cause de service militaire, de service civil, de maladie ou d'accident non professionnel, le droit aux vacances annuelles est réduit proportionnellement après 5
-mois d'absence. Il s'éteint après une année d'absence.
+2 En cas d’absence pour cause de service militaire, de service civil, de maladie ou d’accident non professionnel, le droit aux vacances annuelles est réduit proportionnellement après 5
+mois d’absence. Il s’éteint après une année d’absence.
 Art. 29 Dates et plans
 1 Les chefs des départements fixent les dates des vacances annuelles des secrétaires généraux et des chefs de service.
 2 Les chefs de services établissent avant le 1 er avril le plan des vacances de leurs collaborateurs.
 3 Ce plan de vacances est adressé au secrétaire général pour approbation par le chef du département intéressé. Il peut être ultérieurement modifié si les besoins du service le
-permettent ou l'exigent.
+permettent ou l’exigent.
 4 Les vacances annuelles sont prises en une seule fois lorsque les conditions du service le permettent; elles peuvent toutefois être fractionnées en plusieurs périodes et à condition que
-l'une d'elles représente au moins 3 semaines. En cas de nécessité, un étalement des vacances et une rotation entre les collaborateurs sont organisés.
-5 Les vacances doivent être prises en totalité dans l'année pour laquelle elles sont accordées, à moins que les besoins du service ne le permettent pas; dans ce cas, le report ne peut
-se faire sur plus d'une année.
+l’une d’elles représente au moins 3 semaines. En cas de nécessité, un étalement des vacances et une rotation entre les collaborateurs sont organisés.
+5 Les vacances doivent être prises en totalité dans l’année pour laquelle elles sont accordées, à moins que les besoins du service ne le permettent pas; dans ce cas, le report ne peut
+se faire sur plus d’une année.
 Art. 30 Droits et obligations
-1 En cas de maladie ou d'accident survenant pendant les vacances, les jours ainsi perdus, attestés par un certificat médical, ne sont pas considérés comme jours de vacances.
-2 Tant que durent les rapports de service, il est interdit de remplacer les vacances par des prestations en argent ou d'autres avantages.
+1 En cas de maladie ou d’accident survenant pendant les vacances, les jours ainsi perdus, attestés par un certificat médical, ne sont pas considérés comme jours de vacances.
+2 Tant que durent les rapports de service, il est interdit de remplacer les vacances par des prestations en argent ou d’autres avantages.
 3 Il est interdit aux membres du personnel de se livrer à un travail professionnel rémunéré pendant les vacances.
 
 Chapitre II Congés
 Art. 31 Principe
-1 Les congés ont pour but de libérer un membre du personnel de ses obligations professionnelles afin qu'il puisse satisfaire à certains devoirs, tâches ou obligations non professionnels.
+1 Les congés ont pour but de libérer un membre du personnel de ses obligations professionnelles afin qu’il puisse satisfaire à certains devoirs, tâches ou obligations non
+professionnels.
 2 Si une cause de congé survient pendant une période de vacances, le droit au congé ne naît pas, sauf pour les congés officiels. Les causes de congé qui surviennent pendant une
 absence, notamment pour maladie, maternité, accident, service militaire, service civil et protection civile, ne donnent pas lieu à compensation.
-3 A moins qu'ils ne soient déduits de la durée des vacances annuelles, les congés que les membres du personnel sont autorisés à prendre pour tout motif étranger à ceux expressément
-prévus par le présent règlement sont soumis aux dispositions relatives aux congés extraordinaires.
+3 A moins qu’ils ne soient déduits de la durée des vacances annuelles, les congés que les membres du personnel sont autorisés à prendre pour tout motif étranger à ceux
+expressément prévus par le présent règlement sont soumis aux dispositions relatives aux congés extraordinaires.
 Art. 32 Congés officiels
 1 Les jours de congés officiels sont :
 a) le 1 er janvier ou le 2 janvier, si le 1 er janvier tombe un dimanche;
 b) le Vendredi-Saint;
 c) les lundis de Pâques et de Pentecôte;
-d) l'Ascension;
+d) l’Ascension;
 e) le 1 er août ou le 2 août, si le 1 er août tombe un dimanche;
 f) le Jeûne genevois; (a)
 g) le 25 décembre ou le 26 décembre, si le 25 décembre tombe un dimanche;
 h) le 31 décembre.
-2 Les membres du personnel qui assurent, ces jours-là, un service permanent ou de nécessité sont mis au bénéfice d'un congé de remplacement sans majoration.
+2 Les membres du personnel qui assurent, ces jours-là, un service permanent ou de nécessité sont mis au bénéfice d’un congé de remplacement sans majoration.
 Autres congés
 
-3 Les membres du personnel ont droit, en règle générale entre Noël et nouvel-an, à un jour de congé dont le Conseil d'Etat arrête la date.
-4 Les membres du personnel ont congé le 1 er mai. Le cas échéant, l'alinéa 2 est applicable.
+3 Les membres du personnel ont droit, en règle générale entre Noël et nouvel-an, à un jour de congé dont le Conseil d’Etat arrête la date.
+4 Les membres du personnel ont congé le 1 er mai. Le cas échéant, l’alinéa 2 est applicable.
 Art. 33 Congés spéciaux
 1 Les membres du personnel ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
 
 5 jours (9)
 
-b) mariage ou partenariat enregistré d'un enfant ou d'un enfant du conjoint ou du partenaire enregistré
+b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint ou du partenaire enregistré
 
 1 jour (9)
 
 c)
 
-naissance d'un enfant
+naissance d’un enfant
 
 5
 
@@ -262,56 +263,56 @@ dècès du conjoint ou partenaire enregistré
 
 e)
 
-décès d'un ascendant ou d'un descendant au 1 er degré
+décès d’un ascendant ou d’un descendant au 1 er degré
 
 5 jours
 
-jours (4)
-5
-jours (9)
-
 f)
 
-décès d'un ascendant ou descendant au 2 e degré
+décès d’un ascendant ou descendant au 2 e degré
 
 3 jours
 
 g)
 
-décès d'un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
+décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
 2
 
 h)
 
-décès d'un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
+décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
 1
 
 i)
 
-décès d'un frère ou d'une sœur
+décès d’un frère ou d’une sœur
 
 2 jours
 
 j)
 
-décès d'un beau-frère ou d'une belle-sœur
+décès d’un beau-frère ou d’une belle-sœur
 
 2 jours
+
+jours (4)
+5
+jours (9)
 
 jours (9)
 jour (9)
 
 k)
 
-décès d'un oncle, d'une tante, d'un neveu, d'une nièce
+décès d’un oncle, d’une tante, d’un neveu, d’une nièce
 
 1 jour
 
 l)
 
-décès d'une bru ou d'un gendre
+décès d’une bru ou d’un gendre
 
 2 jours
 
@@ -323,78 +324,78 @@ déménagement (une seule fois par an)
 
 n)
 
-1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d'une personne en faveur de laquelle le membre du personnel remplit une
-obligation d'entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu'à
+1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
+obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à
 6 ans)
 
 ou
 
-2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d'un quart du traitement (9)
+2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
 
-2 Le supérieur direct est compétent pour fixer, d'entente avec l'intéressé, la date du congé.
+2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 34 Congé maternité
-1 En cas de maternité, l'intéressée a droit à un congé avec traitement plein pour son accouchement pour autant qu'elle exerce une activité régulière faisant l'objet d'une rétribution
+1 En cas de maternité, l’intéressée a droit à un congé avec traitement plein pour son accouchement pour autant qu’elle exerce une activité régulière faisant l’objet d’une rétribution
 mensuelle.
 2 La durée de ce congé est fixée :
 a) pendant les 6 premiers mois, à 3 semaines. Demeurent réservées les dispositions de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du
 25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;(6)
 b) au-delà du 6 e mois, à 20 semaines; (4)
-3 Le jour de l'accouchement est compté dans la période de congé maternité.
-4 Si pour des raisons médicales attestées par le médecin-conseil de l'Etat, l'absence doit durer plus de 20 semaines, les dispositions relatives à la maladie sont applicables dès le 1 er
-jour d'absence.
-5 L'adoption est traitée par analogie avec la maternité pour autant qu'il s'agisse de l'adoption d'enfants qui ne soient pas âgés de plus de 10 ans.
+3 Le jour de l’accouchement est compté dans la période de congé maternité.
+4 Si pour des raisons médicales attestées par le médecin-conseil de l’Etat, l’absence doit durer plus de 20 semaines, les dispositions relatives à la maladie sont applicables dès le 1 er
+jour d’absence.
+5 L’adoption est traitée par analogie avec la maternité pour autant qu’il s’agisse de l’adoption d’enfants qui ne soient pas âgés de plus de 10 ans.
 Art. 34A(4) Congé parental
-1 Un congé parental sans traitement de 2 ans peut être accordé à la mère ou au père à partir de la fin du congé maternité. D'entente avec la hiérarchie, une activité à temps partiel peut
+1 Un congé parental sans traitement de 2 ans peut être accordé à la mère ou au père à partir de la fin du congé maternité. D’entente avec la hiérarchie, une activité à temps partiel peut
 être conservée.
-2 A l'expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l'augmentation ordinaire du traitement par le jeu des annuités et la progression de la
+2 A l’expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l’augmentation ordinaire du traitement par le jeu des annuités et la progression de la
 prime de fidélité sont garanties de la même manière que pour les personnes en activité.
 Art. 35 Congés syndicaux
 1 Un congé sans retenue de traitement, de 5 jours ouvrables au maximum par année, peut être accordé aux membres du personnel mandatés par les organisations syndicales et
-professionnelles pour représenter ces dernières à une réunion d'ordre syndical ou pour participer à des travaux de commissions constituées par ces organisations.
+professionnelles pour représenter ces dernières à une réunion d’ordre syndical ou pour participer à des travaux de commissions constituées par ces organisations.
 2 Les membres du personnel qui entendent bénéficier de ces congés doivent transmettre leur demande, par voie de service, au secrétaire général de leur département au moins un
-mois à l'avance, sauf cas d'urgence.
+mois à l’avance, sauf cas d’urgence.
 Art. 36(4) Congés extraordinaires
-Le chef ou la cheffe du département peut accorder aux membres du personnel qui lui sont subordonnés un congé extraordinaire, sans traitement, n'excédant pas 3 mois.
-Art. 37 Congés sans salaire d'un an
-1 Le Conseil d'Etat peut, si la bonne marche du service le permet et sur préavis du département, accorder à tout fonctionnaire, nommé depuis 1 an au moins, un congé sans traitement
-d'une durée d'une année, renouvelable trois fois au cours d'une carrière et à des intervalles de 4 ans au minimum.
-2 La demande de congé doit être présentée 6 mois d'avance, par la voie hiérarchique, sauf cas d'urgence.
-3 Pendant la durée du congé, l'augmentation ordinaire du traitement par le jeu des annuités, la progression de la prime de fidélité et du droit aux vacances sont interrompues. Elles
+Le chef ou la cheffe du département peut accorder aux membres du personnel qui lui sont subordonnés un congé extraordinaire, sans traitement, n’excédant pas 3 mois.
+Art. 37 Congés sans salaire d’un an
+1 Le Conseil d’Etat peut, si la bonne marche du service le permet et sur préavis du département, accorder à tout fonctionnaire, nommé depuis 1 an au moins, un congé sans traitement
+d’une durée d’une année, renouvelable trois fois au cours d’une carrière et à des intervalles de 4 ans au minimum.
+2 La demande de congé doit être présentée 6 mois d’avance, par la voie hiérarchique, sauf cas d’urgence.
+3 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités, la progression de la prime de fidélité et du droit aux vacances sont interrompues. Elles
 reprennent dès leur retour en fonction.
-4 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord du Conseil d'Etat.
-5 A l'expiration du congé, le droit au travail est garanti. Il ne comprend pas la réintégration dans le poste occupé précédemment.
-6 Les membres du personnel qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s'ils ne reprennent pas leur fonction.
+4 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d’activité rémunérée de nature concurrente sans l’accord du Conseil d’Etat.
+5 A l’expiration du congé, le droit au travail est garanti. Il ne comprend pas la réintégration dans le poste occupé précédemment.
+6 Les membres du personnel qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction.
 
 Titre V Dispositions générales
 Chapitre I Remise des pièces
 Art. 38 Remise des pièces
-1 Le membre du personnel régulier et l'agent spécialisé reçoivent, au moment de leur engagement, un exemplaire de toute loi et tout règlement fixant le statut et la rémunération du
-personnel de l'administration ainsi que les prestations sociales.
-2 Chaque membre du personnel reçoit tout document pouvant lui être utile pour l'accomplissement de sa tâche.
+1 Le membre du personnel régulier et l’agent spécialisé reçoivent, au moment de leur engagement, un exemplaire de toute loi et tout règlement fixant le statut et la rémunération du
+personnel de l’administration ainsi que les prestations sociales.
+2 Chaque membre du personnel reçoit tout document pouvant lui être utile pour l’accomplissement de sa tâche.
 Art. 39 Certificat
 A la fin des rapports de service, le membre du personnel reçoit un certificat de sa hiérarchie portant sur la nature et la durée du travail ainsi que sur la qualité de son travail et son
 comportement. A la demande expresse du membre du personnel, le certificat ne porte que sur la nature et la durée du travail.
 
 Chapitre II Traitements
 Art. 40 Compensation
-L'Etat ne peut compenser le traitement avec une créance contre le membre du personnel que dans la mesure où le traitement est saisissable; toutefois, les créances dérivant d'un
+L’Etat ne peut compenser le traitement avec une créance contre le membre du personnel que dans la mesure où le traitement est saisissable; toutefois, les créances dérivant d’un
 dommage causé intentionnellement peuvent être compensées sans restriction.
 Art. 41 Service obligatoire
-1 En cas d'absence pour cause de service militaire, de service civil ou de protection civile obligatoires, le membre du personnel de nationalité suisse a droit à la totalité de son
-traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l'Etat, jusqu'à concurrence du traitement versé.
-2 Pendant la première année d'activité, le traitement n'est pas versé durant l'école de recrues.
-3 Le Conseil d'Etat peut réduire ou supprimer le traitement lorsque le membre du personnel accomplit un service volontaire ou subit une peine d'arrêts en dehors du service, ou si l'Etat
+1 En cas d’absence pour cause de service militaire, de service civil ou de protection civile obligatoires, le membre du personnel de nationalité suisse a droit à la totalité de son
+traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
+2 Pendant la première année d’activité, le traitement n’est pas versé durant l’école de recrues.
+3 Le Conseil d’Etat peut réduire ou supprimer le traitement lorsque le membre du personnel accomplit un service volontaire ou subit une peine d’arrêts en dehors du service, ou si l’Etat
 devait être mis abusivement à contribution en payant le traitement entier.
-4 Durant une période d'avancement le membre du personnel a droit à la totalité de son traitement. Il doit toutefois s'engager par écrit à rester au service de l'Etat au moins 2 ans après
+4 Durant une période d’avancement le membre du personnel a droit à la totalité de son traitement. Il doit toutefois s’engager par écrit à rester au service de l’Etat au moins 2 ans après
 cette période.
 
 Chapitre III Assurances
 Art. 42(7)
 Art. 43 Assurance-accidents
-1 L'Etat pourvoit à l'assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981.
-2 La prime d'assurance contre les accidents non professionnels est à la charge du membre du personnel.
-3 Les prestations sont celles prévues par la loi fédérale sur l'assurance-accidents, du 20 mars 1981 et, le cas échéant, par le règlement concernant les prestations complémentaires
-aux magistrats et aux membres du personnel de l'Etat en cas d'accidents, du 21 décembre 1983.
+1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
+2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel.
+3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981 et, le cas échéant, par le règlement concernant les prestations complémentaires
+aux magistrats et aux membres du personnel de l’Etat en cas d’accidents, du 21 décembre 1983.
 
 Chapitre IV Résiliation en temps inopportun
 Art. 44 Résiliation en temps inopportun
@@ -403,138 +404,138 @@ Les articles 336c et 336d du code des obligations sont applicables par analogie.
 Titre VI Dispositions particulières aux fonctionnaires
 Chapitre I Conditions et affectation
 Art. 45 Conditions
-1 Peut être nommée fonctionnaire, toute personne définie à l'article 5 de la loi et qui remplit les conditions suivantes :
-a) avoir, en règle générale, occupé un emploi au sein de l'administration cantonale durant 3 ans et avoir accompli à satisfaction les tâches qui lui incombaient à ce titre;
-b) être capable d'exercer ses droits civils;
-c) être, en principe, domiciliée dans le canton au sens de l'article 15 de la loi.
-2 Tout fonctionnaire peut, avec motifs à l'appui, demander son transfert dans un autre service de l'administration. Les dispositions relatives à la mise au concours des fonctions
+1 Peut être nommée fonctionnaire, toute personne définie à l’article 5 de la loi et qui remplit les conditions suivantes :
+a) avoir, en règle générale, occupé un emploi au sein de l'administration cantonale durant 2 ans et avoir accompli à satisfaction les tâches qui lui incombaient à ce titre; (10)
+b) être capable d’exercer ses droits civils;
+c) être, en principe, domiciliée dans le canton au sens de l’article 15 de la loi.
+2 Tout fonctionnaire peut, avec motifs à l’appui, demander son transfert dans un autre service de l’administration. Les dispositions relatives à la mise au concours des fonctions
 permanentes restent réservées.
-3 Le fonctionnaire peut être chargé, dans le cadre de son horaire, de travaux étrangers à sa fonction dans la mesure où l'activité exigée de lui est en rapport avec ses aptitudes, ses
+3 Le fonctionnaire peut être chargé, dans le cadre de son horaire, de travaux étrangers à sa fonction dans la mesure où l’activité exigée de lui est en rapport avec ses aptitudes, ses
 connaissances professionnelles et sa situation.
 Art. 46 Entretiens individuels après la période probatoire
 1 En règle générale, des entretiens individuels réunissant le chef ou le responsable du service et le membre du personnel ont lieu une fois tous les deux ans.
 2 Les entretiens portent sur les tâches dévolues au membre du personnel et sur leur réalisation en rapport avec les objectifs de service, ainsi que sur les besoins et les moyens à
 disposition.
-3 La date de l'entretien est arrêtée au moins deux semaines à l'avance.
-4 Un protocole d'entretien est signé par les deux parties. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par l'intéressé.
-5 Un recours auprès de l'autorité hiérarchique supérieure est ouvert. Le membre du personnel peut se faire accompagner d'une personne de son choix.
+3 La date de l’entretien est arrêtée au moins deux semaines à l’avance.
+4 Un protocole d’entretien est signé par les deux parties. Les divergences éventuelles peuvent y figurer ou faire l’objet d’une note rédigée par l’intéressé.
+5 Un recours auprès de l’autorité hiérarchique supérieure est ouvert. Le membre du personnel peut se faire accompagner d’une personne de son choix.
 
 Chapitre II Nomination
 Art. 47 Procédure
-1 La demande de nomination est soumise au Conseil d'Etat par le chef du département dont dépend le service dans lequel l'intéressé travaille.
-2 La nomination intervient au terme d'une période probatoire de 3 ans, sous réserve de prolongation de cette dernière.
-3 La nomination peut cependant être proposée ou sollicitée en tout temps dès le début de l'engagement au service de l'Etat.
-4 L'auxiliaire ayant occupé un poste sans interruption depuis 3 ans peut également être nommé.
-5 Si la demande est agréée, le Conseil d'Etat prend un arrêté de nomination.
-6 Si la demande est refusée, le Conseil d'Etat en informe l'intéressé.
+1 La demande de nomination est soumise au Conseil d’Etat par le chef du département dont dépend le service dans lequel l’intéressé travaille.
+2 La nomination intervient au terme d'une période probatoire de 2 ans, sous réserve de prolongation de cette dernière. (10)
+3 La nomination peut cependant être proposée ou sollicitée en tout temps dès le début de l’engagement au service de l’Etat.
+4 L’auxiliaire ayant occupé un poste sans interruption depuis 3 ans peut également être nommé.
+5 Si la demande est agréée, le Conseil d’Etat prend un arrêté de nomination.
+6 Si la demande est refusée, le Conseil d’Etat en informe l’intéressé.
 Art. 48 Arrêté de nomination
-1 L'arrêté de nomination mentionne notamment :
+1 L’arrêté de nomination mentionne notamment :
 a) la fonction occupée par le fonctionnaire;
-b) le taux d'activité;
+b) le taux d’activité;
 c) la classe et le traitement correspondant.
 2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'un nouvel arrêté du Conseil d'Etat. (8)
-Art. 49 Remise de l'arrêté de nomination
-Chaque fonctionnaire reçoit au moment de sa nomination une copie certifiée conforme de l'arrêté de nomination du Conseil d'Etat .
+Art. 49 Remise de l’arrêté de nomination
+Chaque fonctionnaire reçoit au moment de sa nomination une copie certifiée conforme de l’arrêté de nomination du Conseil d’Etat .
 
 Chapitre III Mise au concours des fonctions permanentes
-Art. 50 Ouverture d'inscription
-1 Lorsqu'une fonction permanente est à pourvoir, une inscription est ouverte au sein de l'administration.
-2 Le Conseil d'Etat, ou le chef du département intéressé, peut aussi ouvrir une inscription publique.
-3 Lors de toute inscription, le Conseil d'Etat, ou le chef du département intéressé, peut pressentir la candidature d'une personne qu'il estime avoir la qualification requise pour occuper
+Art. 50 Ouverture d’inscription
+1 Lorsqu’une fonction permanente est à pourvoir, une inscription est ouverte au sein de l’administration.
+2 Le Conseil d’Etat, ou le chef du département intéressé, peut aussi ouvrir une inscription publique.
+3 Lors de toute inscription, le Conseil d’Etat, ou le chef du département intéressé, peut pressentir la candidature d’une personne qu’il estime avoir la qualification requise pour occuper
 le poste.
-4 L'office du personnel prend toutes les mesures pour la publication des inscriptions internes ou publiques; cette publication doit permettre au candidat de prendre connaissance du
-cahier des charges de la fonction, de son classement dans l'échelle des traitements et de toutes conditions d'accès à la fonction fixées par le Conseil d'Etat ou le chef du département
+4 L’office du personnel prend toutes les mesures pour la publication des inscriptions internes ou publiques; cette publication doit permettre au candidat de prendre connaissance du
+cahier des charges de la fonction, de son classement dans l’échelle des traitements et de toutes conditions d’accès à la fonction fixées par le Conseil d’Etat ou le chef du département
 intéressé.
 Art. 51 Concours
-1 Un concours ou des examens auxquels la totalité ou une partie seulement des candidats inscrits sont appelés peuvent être organisés même après la clôture de l'inscription. Si de tels
+1 Un concours ou des examens auxquels la totalité ou une partie seulement des candidats inscrits sont appelés peuvent être organisés même après la clôture de l’inscription. Si de tels
 examens ont lieu, les candidats qui y sont soumis sont informés des résultats et peuvent demander à consulter leurs travaux annotés.
-2 L'office du personnel organise ces concours en collaboration avec les départements intéressés. Il peut déléguer cette compétence à une commission d'experts.
+2 L’office du personnel organise ces concours en collaboration avec les départements intéressés. Il peut déléguer cette compétence à une commission d’experts.
 Art. 52 Choix
 1 A compétences et qualités égales, la préférence est donnée aux candidats qui sont déjà fonctionnaires ou employés.
-2 Les candidats sont informés de la décision du Conseil d'Etat ou du chef du département intéressé.
+2 Les candidats sont informés de la décision du Conseil d’Etat ou du chef du département intéressé.
 
 Chapitre IV Traitement
 Art. 53 Principe
-1 Le traitement du fonctionnaire est fixé par le Conseil d'Etat dans les limites des lois et règlements.
-2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu'au jour où il cesse de l'occuper, pour cause de démission ou pour toute autre cause.
-Art. 54 Absence pour cause de maladie ou d'accident
-1 En cas d'absence pour cause de maladie ou d'accident attestée par certificat médical, le traitement est remplacé par une indemnité pour incapacité de travail.
-2 Moyennant une prime payée par le fonctionnaire, ou l'employé dès la 2 e année d'activité, l'Etat garantit la totalité du traitement à concurrence de 730 jours civils (520 jours de travail).
-3 Lorsqu'une absence a dépassé 30 jours civils sur une période d'observation de 3 mois, le médecin-conseil de l'Etat peut prendre contact avec le médecin traitant du fonctionnaire et
-décide de toute mesure pour respecter tant la mission du médecin traitant que l'intérêt de l'Etat. Le médecin-conseil remet à l'intéressé, à l'office du personnel et au chef de service
-intéressé, une attestation d'aptitude, d'aptitude sous conditions ou d'inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
-4 L'indemnité pour incapacité de travail peut être réduite ou supprimée en cas d'abus ou lorsque l'accident ou la maladie sont dus à une faute grave du fonctionnaire.
-5 La durée des prestations prévues à l'alinéa 2 ne peut dépasser 730 jours civils (520 jours de travail) au total sur une période d'observation de 1 095 jours civils (780 jours de travail).
-6 L'Etat récupère les prestations que le fonctionnaire ou l'employé reçoit des assurances sociales cantonales ou fédérales ainsi que les prestations d'une institution de prévoyance.
+1 Le traitement du fonctionnaire est fixé par le Conseil d’Etat dans les limites des lois et règlements.
+2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
+Art. 54 Absence pour cause de maladie ou d’accident
+1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est remplacé par une indemnité pour incapacité de travail.
+2 Moyennant une prime payée par le fonctionnaire, ou l’employé dès la 2 e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils (520 jours de travail).
+3 Lorsqu’une absence a dépassé 30 jours civils sur une période d’observation de 3 mois, le médecin-conseil de l’Etat peut prendre contact avec le médecin traitant du fonctionnaire et
+décide de toute mesure pour respecter tant la mission du médecin traitant que l’intérêt de l’Etat. Le médecin-conseil remet à l’intéressé, à l’office du personnel et au chef de service
+intéressé, une attestation d’aptitude, d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
+4 L’indemnité pour incapacité de travail peut être réduite ou supprimée en cas d’abus ou lorsque l’accident ou la maladie sont dus à une faute grave du fonctionnaire.
+5 La durée des prestations prévues à l’alinéa 2 ne peut dépasser 730 jours civils (520 jours de travail) au total sur une période d’observation de 1 095 jours civils (780 jours de travail).
+6 L’Etat récupère les prestations que le fonctionnaire ou l’employé reçoit des assurances sociales cantonales ou fédérales ainsi que les prestations d’une institution de prévoyance.
 
 Titre VII Dispositions particulières aux employés
 Chapitre I Conditions et affectations
 Art. 55 Conditions
-1 Peut être engagée comme employé, toute personne définie à l'article 6 de la loi et qui remplit les conditions suivantes :
+1 Peut être engagée comme employé, toute personne définie à l’article 6 de la loi et qui remplit les conditions suivantes :
 a) avoir 18 ans révolus;
-b) être capable, en règle générale, d'exercer ses droits civils;
-c) être, en principe, domiciliée dans le canton au sens de l'article 15 de la loi. L'office du personnel et les services administratifs et financiers du département de l'instruction
+b) être capable, en règle générale, d’exercer ses droits civils;
+c) être, en principe, domiciliée dans le canton au sens de l’article 15 de la loi. L’office du personnel et les services administratifs et financiers du département de l’instruction
 publique peuvent accorder des dérogations.
 Affectation
 
-2 Tout employé peut, avec motifs à l'appui, demander son transfert dans un autre service de l'administration. Les dispositions relatives à la mise au concours des fonctions
+2 Tout employé peut, avec motifs à l’appui, demander son transfert dans un autre service de l’administration. Les dispositions relatives à la mise au concours des fonctions
 permanentes restent réservées.
-3 L'employé peut être chargé, dans le cadre de son horaire, de travaux étrangers à sa fonction dans la mesure où l'activité exigée de lui est en rapport avec ses aptitudes, ses
+3 L’employé peut être chargé, dans le cadre de son horaire, de travaux étrangers à sa fonction dans la mesure où l’activité exigée de lui est en rapport avec ses aptitudes, ses
 connaissances professionnelles et sa situation.
 
 Chapitre II Engagement
 Art. 56 Engagement
-L'engagement fait l'objet d'une lettre de l'office du personnel ou des services administratifs et financiers du département de l'instruction publique qui mentionne notamment :
-a) la fonction occupée par l'employé;
-b) le taux d'activité;
-c) l'indication du traitement et, éventuellement, des indemnités spéciales qui sont attribuées;
+L’engagement fait l’objet d’une lettre de l’office du personnel ou des services administratifs et financiers du département de l’instruction publique qui mentionne notamment :
+a) la fonction occupée par l’employé;
+b) le taux d’activité;
+c) l’indication du traitement et, éventuellement, des indemnités spéciales qui sont attribuées;
 d) la durée des vacances;
 e) les délais de congé.
-Art. 57 Période d'essai
-Tout employé est soumis à une période d'essai de 3 mois.
+Art. 57 Période d’essai
+Tout employé est soumis à une période d’essai de 3 mois.
 
 Chapitre III Traitement
 Art. 58 Principe
-1 Le traitement de l'employé est fixé par l'office du personnel d'entente avec le département intéressé, ou les services administratifs et financiers du département de l'instruction
+1 Le traitement de l’employé est fixé par l’office du personnel d’entente avec le département intéressé, ou les services administratifs et financiers du département de l’instruction
 publique conformément aux dispositions applicables aux fonctionnaires.
-2 L'employé a droit à son traitement dès le jour où il occupe son emploi et jusqu'au jour où il cesse de l'occuper pour cause de démission ou pour toute autre cause.
-Art. 59 Absence pour cause de maladie ou d'accident
+2 L’employé a droit à son traitement dès le jour où il occupe son emploi et jusqu’au jour où il cesse de l’occuper pour cause de démission ou pour toute autre cause.
+Art. 59 Absence pour cause de maladie ou d’accident
 1 Pendant la première année de service, le traitement est :
-a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
+a) réduit de moitié, en cas d’absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois;
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
-b) supprimé après 3 mois d'absence continue ou discontinue.
-2 L'office du personnel ou les services administratifs et financiers du département de l'instruction publique peut, sur proposition des supérieurs directs, réduire ou supprimer le
-traitement en cas d'abus ou lorsque la maladie est due à une faute grave de l'employé.
-3 En cas d'accident ou lorsque les rapports de service ont duré plus d'une année, les dispositions de l'article 54 sont applicables.
+b) supprimé après 3 mois d’absence continue ou discontinue.
+2 L’office du personnel ou les services administratifs et financiers du département de l’instruction publique peut, sur proposition des supérieurs directs, réduire ou supprimer le
+traitement en cas d’abus ou lorsque la maladie est due à une faute grave de l’employé.
+3 En cas d’accident ou lorsque les rapports de service ont duré plus d’une année, les dispositions de l’article 54 sont applicables.
 
 Titre VIII Dispositions particulières aux auxiliaires
 Chapitre I Conditions
 Art. 60 Conditions
-1 Peut être engagée comme auxiliaire, toute personne définie à l'article 7 de la loi et, pour les personnes majeures, capable, en règle générale, d'exercer ses droits civils.
-2 L'engagement d'un mineur est soumis à l'accord écrit de ses parents ou de son représentant légal.
-3 L'engagement d'une personne sous patronage est possible avec l'accord écrit de l'autorité de patronage.
-Art. 61 Autorités d'engagement
-L'engagement d'un auxiliaire est du ressort de l'office du personnel, agissant d'entente avec le département intéressé, ou des services administratifs et financiers du département de
-l'instruction publique.
+1 Peut être engagée comme auxiliaire, toute personne définie à l’article 7 de la loi et, pour les personnes majeures, capable, en règle générale, d’exercer ses droits civils.
+2 L’engagement d’un mineur est soumis à l’accord écrit de ses parents ou de son représentant légal.
+3 L’engagement d’une personne sous patronage est possible avec l’accord écrit de l’autorité de patronage.
+Art. 61 Autorités d’engagement
+L’engagement d’un auxiliaire est du ressort de l’office du personnel, agissant d’entente avec le département intéressé, ou des services administratifs et financiers du département de
+l’instruction publique.
 Art. 62 Engagement
-L'engagement dont la durée excède une semaine fait l'objet d'une lettre de l'office du personnel ou des services administratifs et financiers du département de l'instruction publique qui
+L’engagement dont la durée excède une semaine fait l’objet d’une lettre de l’office du personnel ou des services administratifs et financiers du département de l’instruction publique qui
 mentionne notamment :
-a) l'indication du service auquel l'auxiliaire est affecté;
-b) la durée de l'engagement et, s'il y a lieu, du temps d'essai;
-c) le taux d'activité;
+a) l’indication du service auquel l’auxiliaire est affecté;
+b) la durée de l’engagement et, s’il y a lieu, du temps d’essai;
+c) le taux d’activité;
 d) le montant du salaire;
-e) si l'engagement est de durée indéterminée, les délais de congé.
+e) si l’engagement est de durée indéterminée, les délais de congé.
 
 Chapitre II Rémunération
 Art. 63 Rémunération
-1 Le salaire de l'auxiliaire est fixé au mois, à défaut à la journée ou à l'heure.
-2 Il n'est dû que pour autant que l'auxiliaire soit présent à son travail et est supprimé en cas d'absence.
-3 Le barème des salaires est fixé par l'office du personnel.
+1 Le salaire de l’auxiliaire est fixé au mois, à défaut à la journée ou à l’heure.
+2 Il n’est dû que pour autant que l’auxiliaire soit présent à son travail et est supprimé en cas d’absence.
+3 Le barème des salaires est fixé par l’office du personnel.
 Art. 64 Absences
-1 En cas d'absence pour cause de maladie ou d'accident, attestée par un certificat médical, ou pour cause de service militaire, de service civil, ou de protection civile, seul l'auxiliaire
-exerçant une activité régulière faisant l'objet d'une rétribution mensuelle a droit à une indemnité remplaçant le salaire.
-2 Dans ce cas, les articles 41 et 59 s'appliquent.
+1 En cas d’absence pour cause de maladie ou d’accident, attestée par un certificat médical, ou pour cause de service militaire, de service civil, ou de protection civile, seul l’auxiliaire
+exerçant une activité régulière faisant l’objet d’une rétribution mensuelle a droit à une indemnité remplaçant le salaire.
+2 Dans ce cas, les articles 41 et 59 s’appliquent.
 
 Chapitre III Assurances
 Art. 65(7)
@@ -542,150 +543,150 @@ Art. 65(7)
 Titre IX Dispositions relatives aux apprentis
 Chapitre I Dispositions générales
 Art. 66 Dispositions générales
-1 La situation de l'apprenti au sein de l'administration est réglée par les dispositions du titre III de la loi fédérale sur la formation professionnelle, du 19 avril 1978 et du titre II de la
-deuxième partie de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985.
-2 Les dispositions des articles 67 à 73 du présent règlement ne sont applicables qu'à titre complémentaire.
+1 La situation de l’apprenti au sein de l’administration est réglée par les dispositions du titre III de la loi fédérale sur la formation professionnelle, du 19 avril 1978 et du titre II de la
+deuxième partie de la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985.
+2 Les dispositions des articles 67 à 73 du présent règlement ne sont applicables qu’à titre complémentaire.
 3 Les dispositions du titre X du code des obligations sont applicables à titre supplétif.
 
 Chapitre II Conditions
 Art. 67 Conditions
-Peut être engagée comme apprenti, toute personne définie à l'article 9, alinéa 1, de la loi libérée de la scolarité obligatoire.
+Peut être engagée comme apprenti, toute personne définie à l’article 9, alinéa 1, de la loi libérée de la scolarité obligatoire.
 Art. 68 Durée
-1 La durée de l'apprentissage est fixée par le règlement d'apprentissage de la profession.
+1 La durée de l’apprentissage est fixée par le règlement d’apprentissage de la profession.
 2 Sur proposition des parties, l'office pour l'orientation, la formation professionnelle et continue peut, dans certains cas particuliers, réduire la durée de l'apprentissage pour tenir compte
 des connaissances préliminaires.(5)
 Art. 69 Engagement
-Chaque apprenti reçoit, au moment de son engagement, l'original du contrat d'apprentissage.
+Chaque apprenti reçoit, au moment de son engagement, l’original du contrat d’apprentissage.
 
 Chapitre III Organisation
 Art. 70 Cours
-L'apprenti est tenu de suivre, en plus des cours professionnels, les cours organisés à son intention par le maître d'apprentissage.
+L’apprenti est tenu de suivre, en plus des cours professionnels, les cours organisés à son intention par le maître d’apprentissage.
 
 Art. 71 Organisation
 1 Le plan d'apprentissage est déterminé par l'office du personnel d'entente avec les chefs de service intéressés, selon les directives de l'office pour l'orientation, la formation
 professionnelle et continue.(5)
-2 Le plan d'apprentissage est élaboré de telle façon que l'apprenti acquière sa formation dans divers services de l'administration et, le cas échéant, dans une entreprise privée.
+2 Le plan d’apprentissage est élaboré de telle façon que l’apprenti acquière sa formation dans divers services de l’administration et, le cas échéant, dans une entreprise privée.
 
 Chapitre IV Indemnités
 Art. 72 Principe
 1 L'indemnité mensuelle de l'apprenti est fixée par l'office du personnel, d'entente avec l'office pour l'orientation, la formation professionnelle et continue. (5)
-2 L'apprenti a droit à son indemnité tant que dure effectivement son apprentissage.
+2 L’apprenti a droit à son indemnité tant que dure effectivement son apprentissage.
 Art. 73 Absence
-Toute absence de l'apprenti doit être justifiée par son représentant légal ou, le cas échéant, par un certificat médical.
+Toute absence de l’apprenti doit être justifiée par son représentant légal ou, le cas échéant, par un certificat médical.
 
 Titre X Dispositions particulières aux stagiaires
 Chapitre I Conditions
 Art. 74 Conditions
-Peut être engagée comme stagiaire, toute personne définie à l'article 9, alinéa 2, de la loi capable, en règle générale, d'exercer ses droits civils.
+Peut être engagée comme stagiaire, toute personne définie à l’article 9, alinéa 2, de la loi capable, en règle générale, d’exercer ses droits civils.
 Art. 75 Durée
 1 La durée du stage est de 6 mois à 2 ans au maximum.
-2 Elle est fixée au début du stage par l'office du personnel qui, dans des cas spéciaux, peut la prolonger ou l'abréger sur préavis du directeur de stage.
-3 En principe, le stagiaire doit tout son temps à l'Etat.
+2 Elle est fixée au début du stage par l’office du personnel qui, dans des cas spéciaux, peut la prolonger ou l’abréger sur préavis du directeur de stage.
+3 En principe, le stagiaire doit tout son temps à l’Etat.
 Art. 76 Engagement
-L'engagement fait l'objet d'une lettre de l'office du personnel ou des services administratifs et financiers du département de l'instruction publique qui mentionne notamment :
+L’engagement fait l’objet d’une lettre de l’office du personnel ou des services administratifs et financiers du département de l’instruction publique qui mentionne notamment :
 a) le genre de formation à acquérir;
 b) la durée du stage;
 c) la désignation du directeur de stage;
-d) le cas échéant, le montant de l'indemnité;
+d) le cas échéant, le montant de l’indemnité;
 e) la durée des vacances;
 f) les délais de congé.
 
 Chapitre II Organisation
 Art. 77 Organisation
-1 Le genre de formation et le programme du stage sont déterminés par l'office du personnel, d'entente avec le directeur du stage.
-2 Dans la mesure du possible, le stage est organisé de façon à permettre au stagiaire de se présenter aux examens de fin d'apprentissage prévus à l'article 41 de la loi fédérale sur la
+1 Le genre de formation et le programme du stage sont déterminés par l’office du personnel, d’entente avec le directeur du stage.
+2 Dans la mesure du possible, le stage est organisé de façon à permettre au stagiaire de se présenter aux examens de fin d’apprentissage prévus à l’article 41 de la loi fédérale sur la
 formation professionnelle, du 19 avril 1978.
-3 A l'exception des cas où la formation à acquérir est très spécialisée, le stage s'effectue successivement dans plusieurs services de l'administration.
+3 A l’exception des cas où la formation à acquérir est très spécialisée, le stage s’effectue successivement dans plusieurs services de l’administration.
 Art. 78 Surveillance
-1 L'office du personnel surveille l'accomplissement du stage et désigne pour chaque stagiaire un directeur de stage.
-2 Le stagiaire et le directeur de stage font régulièrement rapport à l'office du personnel; ce dernier en donne connaissance aux intéressés.
+1 L’office du personnel surveille l’accomplissement du stage et désigne pour chaque stagiaire un directeur de stage.
+2 Le stagiaire et le directeur de stage font régulièrement rapport à l’office du personnel; ce dernier en donne connaissance aux intéressés.
 Art. 79 Directeur de stage
 1 Le directeur de stage est responsable de la formation du stagiaire.
-2 Il entretient avec les chefs de service où s'effectue le stage les relations nécessaires. Ces derniers sont tenus de lui faire part de façon détaillée de leurs appréciations relatives au
+2 Il entretient avec les chefs de service où s’effectue le stage les relations nécessaires. Ces derniers sont tenus de lui faire part de façon détaillée de leurs appréciations relatives au
 stagiaire.
 
 Chapitre III Indemnités
 Art. 80 Principe
-1 L'indemnité mensuelle du stagiaire est fixée par l'office du personnel.
-2 Le stagiaire a droit à son indemnité dès le jour où il occupe sa fonction et jusqu'au jour où, pour toute raison, il cesse de l'occuper.
+1 L’indemnité mensuelle du stagiaire est fixée par l’office du personnel.
+2 Le stagiaire a droit à son indemnité dès le jour où il occupe sa fonction et jusqu’au jour où, pour toute raison, il cesse de l’occuper.
 
 Chapitre IV Assurances
 Art. 81(7)
 
 Chapitre V Fin des rapports de service
 Art. 82 Résiliation des rapports de service
-1 Pendant toute la durée du stage, l'Etat et le stagiaire peuvent l'un et l'autre résilier les rapports de service.
-2 Si le stage a duré moins d'un an, le délai de résiliation est d'un mois pour la fin d'un mois.
-3 S'il a duré un an ou plus, il est de 2 mois pour la fin d'un mois.
+1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
+2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
+3 S’il a duré un an ou plus, il est de 2 mois pour la fin d’un mois.
 
 Titre XI Dispositions particulières aux agents spécialisés
 Chapitre I Conditions
 Art. 83 Conditions
-Peut être engagée comme agent spécialisé, toute personne définie à l'article 8 de la loi capable d'exercer ses droits civils.
+Peut être engagée comme agent spécialisé, toute personne définie à l’article 8 de la loi capable d’exercer ses droits civils.
 Art. 84 Durée
-1 L'agent spécialisé peut être engagé pour une durée de 4 ans au maximum.
-2 L'engagement est renouvelable, la durée totale ne pouvant toutefois excéder 8 ans.
+1 L’agent spécialisé peut être engagé pour une durée de 4 ans au maximum.
+2 L’engagement est renouvelable, la durée totale ne pouvant toutefois excéder 8 ans.
 Art. 85 Engagement
-L'engagement fait l'objet d'une lettre du Conseil d'Etat qui mentionne notamment :
+L’engagement fait l’objet d’une lettre du Conseil d’Etat qui mentionne notamment :
 a) la description de la mission;
-b) la durée de l'engagement;
-c) le taux d'activité;
-d) la mention du département dont relève l'agent spécialisé et de sa subordination hiérarchique;
+b) la durée de l’engagement;
+c) le taux d’activité;
+d) la mention du département dont relève l’agent spécialisé et de sa subordination hiérarchique;
 e) le montant du traitement;
 f) la durée de ses vacances annuelles;
-g) si l'engagement est de durée indéterminée, le délai de congé.
+g) si l’engagement est de durée indéterminée, le délai de congé.
 
 Chapitre II Traitement
 Art. 86 Principe
-1 Le traitement de l'agent spécialisé est fixé par le Conseil d'Etat, sous réserve des compétences du Grand Conseil à l'occasion du vote du budget.
+1 Le traitement de l’agent spécialisé est fixé par le Conseil d’Etat, sous réserve des compétences du Grand Conseil à l’occasion du vote du budget.
 
-2 L'agent spécialisé a droit à son traitement dès le jour où il occupe sa fonction, jusqu'au jour où il cesse de l'occuper.
-Art. 87 Absence pour cause de maladie ou d'accident
-1 Pendant la première année de service, le traitement de l'agent spécialisé est :
-a) réduit de moitié, en cas d'absence pour cause de maladie établie par certificat médical, continue ou discontinue, excédant un mois au total sur une période de 6 mois à compter
-du premier jour d'absence;
-b) réduit de moitié après 5 jours ouvrables d'absence au total, non justifiée par certificat médical, sur une période de 6 mois, à compter du premier jour d'absence;
-c) supprimé après 3 mois consécutifs d'absence.
-2 En cas d'accident ou lorsque les rapports de service ont duré plus d'une année, les dispositions de l'article 54 sont applicables.
+2 L’agent spécialisé a droit à son traitement dès le jour où il occupe sa fonction, jusqu’au jour où il cesse de l’occuper.
+Art. 87 Absence pour cause de maladie ou d’accident
+1 Pendant la première année de service, le traitement de l’agent spécialisé est :
+a) réduit de moitié, en cas d’absence pour cause de maladie établie par certificat médical, continue ou discontinue, excédant un mois au total sur une période de 6 mois à compter
+du premier jour d’absence;
+b) réduit de moitié après 5 jours ouvrables d’absence au total, non justifiée par certificat médical, sur une période de 6 mois, à compter du premier jour d’absence;
+c) supprimé après 3 mois consécutifs d’absence.
+2 En cas d’accident ou lorsque les rapports de service ont duré plus d’une année, les dispositions de l’article 54 sont applicables.
 
 Titre XII Commission paritaire
 Art. 88 Constitution
 Il est institué un organe paritaire sous la dénomination « commission paritaire ».
 Art. 89 Compétence
-1 La commission paritaire a pour but de garantir l'application objective du statut du personnel de l'administration; à cet effet, elle propose et favorise l'application de toute mesure que
-l'expérience ou les circonstances rendent opportune.
+1 La commission paritaire a pour but de garantir l’application objective du statut du personnel de l’administration; à cet effet, elle propose et favorise l’application de toute mesure que
+l’expérience ou les circonstances rendent opportune.
 2 Elle a notamment pour mission de :
-a) veiller à la diffusion de toute information concernant les objectifs et le fonctionnement de l'administration;
+a) veiller à la diffusion de toute information concernant les objectifs et le fonctionnement de l’administration;
 b) (3)
 c) définir les objectifs et les modalités de la formation et du perfectionnement professionnel;
-d) faire toute remarque, critique ou suggestion propre à atteindre les buts assignés à l'organisation du travail;
-e) s'assurer que les procédures d'engagement, de nomination, d'affectation et de mise au concours présentent toute garantie d'objectivité;
-f) veiller au respect des dispositions relatives aux inventions, aux suggestions, aux horaires, aux heures supplémentaires ainsi qu'aux dossiers administratifs;
-g) se préoccuper de la salubrité, de l'hygiène des locaux et de la prévention des accidents;
+d) faire toute remarque, critique ou suggestion propre à atteindre les buts assignés à l’organisation du travail;
+e) s’assurer que les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
+f) veiller au respect des dispositions relatives aux inventions, aux suggestions, aux horaires, aux heures supplémentaires ainsi qu’aux dossiers administratifs;
+g) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents;
 h) participer aux efforts de réadaptation des invalides;
 i) participer aux efforts de réhabilitation et de réintégration des auxiliaires sous patronage;
-j) veiller à l'exercice normal des droits syndicaux au sein de l'administration.
+j) veiller à l’exercice normal des droits syndicaux au sein de l’administration.
 Art. 90 Composition
-1 La commission paritaire est composée d'un président et de 18 membres, soit 9 représentants du Conseil d'Etat et 9 représentants du personnel de l'administration.
-2 Elle est présidée par un fonctionnaire rattaché au département responsable de l'office du personnel. Le président et son suppléant sont désignés par le Conseil d'Etat. (3)
-3 Les membres de la commission paritaire sont choisis au sein de l'administration.
-4 Le secrétariat de la commission est assuré par l'office du personnel.
+1 La commission paritaire est composée d’un président et de 18 membres, soit 9 représentants du Conseil d’Etat et 9 représentants du personnel de l’administration.
+2 Elle est présidée par un fonctionnaire rattaché au département responsable de l’office du personnel. Le président et son suppléant sont désignés par le Conseil d’Etat. (3)
+3 Les membres de la commission paritaire sont choisis au sein de l’administration.
+4 Le secrétariat de la commission est assuré par l’office du personnel.
 Art. 91(3) Congé
-En plus du temps nécessaire pour participer aux séances de travail, les membres de la commission paritaire représentant le personnel sont mis au bénéfice d'un congé de 5 jours
-ouvrables par année, sans retenue de traitement, pour l'exercice de leur mandat.
+En plus du temps nécessaire pour participer aux séances de travail, les membres de la commission paritaire représentant le personnel sont mis au bénéfice d’un congé de 5 jours
+ouvrables par année, sans retenue de traitement, pour l’exercice de leur mandat.
 Art. 92 Durée – Désignation
-1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d'Etat. Elle entre en fonctions le 1 er avril suivant.
-2 Le Conseil d'Etat nomme par arrêté les membres de la commission paritaire en veillant à une représentation équitable des départements.
-3 La nomination de 7 représentants du personnel est faite sur proposition du Cartel intersyndical du personnel de l'Etat qui veille à une représentation équitable des divers
+1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonctions le 1 er avril suivant.
+2 Le Conseil d’Etat nomme par arrêté les membres de la commission paritaire en veillant à une représentation équitable des départements.
+3 La nomination de 7 représentants du personnel est faite sur proposition du Cartel intersyndical du personnel de l’Etat qui veille à une représentation équitable des divers
 groupements.
 4 La commission paritaire se réunit, en principe pendant les heures de travail, au moins une fois par trimestre sur convocation du président ou en tout temps sur demande de la moitié
 de ses membres. (3)
 
 Titre XIII Dispositions finales
-Art. 93 Chancellerie d'Etat
-La chancellerie d'Etat est assimilée à un département au sens du présent règlement.
+Art. 93 Chancellerie d’Etat
+La chancellerie d’Etat est assimilée à un département au sens du présent règlement.
 Art. 94 Clause abrogatoire
-Le règlement d'application de la loi générale relative au personnel de l'administration cantonale, du 7 décembre 1987, est abrogé.
+Le règlement d’application de la loi générale relative au personnel de l’administration cantonale, du 7 décembre 1987, est abrogé.
 Art. 95 Entrée en vigueur
 Le présent règlement entre vigueur le 1 er juillet 1999.
 
@@ -725,12 +726,14 @@ vigueur
 23.11.2005
 26.04.2006
 01.11.2006
+09.05.2007
 
 02.04.2005
 01.07.2005
 01.01.2006
 04.05.2006
 01.01.2007
+01.06.2007
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -748,5 +751,4 @@ a. : 34/2c
 7. a. : 42, 65, 81
 8. n.t. : 48/2
 9. n.t. : 33/1a, 33/1b, 33/1d, 33/1g, 33/1h, 33/1n
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+10. n.t. : 45/1a, 47/2
