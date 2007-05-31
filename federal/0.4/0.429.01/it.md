@@ -4,14 +4,14 @@ sr: "0.429.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1952/222_222_226"
 title: "Convenzione dell'11 ottobre 1947 per l'organizzazione meteorologica mondiale (con All. I, II)"
 lang: "it"
-version: "2005-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20050819/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20050819-it-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20070601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.429.01
-
 Traduzione1
+
+0.429.01
 
 Convenzione
 per l’Organizzazione meteorologica mondiale2
@@ -22,34 +22,49 @@ Entrata in vigore per la Svizzera il 23 marzo 1950
 Emendata con effetto dall’11 e 27 aprile 1963, 11, 26 e 28 aprile 1967, 20 maggio 1975,
 14 maggio 1979, 11 e 28 maggio 1983
 
-(Stato 18 ottobre 2005)
+(Stato 1° giugno 2007)
 
-Nell’intento di coordinare, uniformare e migliorare le attività meteorologiche e
-quelle loro connesse nel mondo e di promuovere lo scambio efficace di informazioni
-meteorologiche tra i vari Paesi nell’interesse delle diverse attività umane, gli Stati
-contraenti hanno conchiuso di comune accordo la seguente Convenzione:
-
-Parte I
-Costituzione
-Art. 1
-L’Organizzazione meteorologica mondiale (detta qui di seguito «Organizzazione») è
-costituita dalla presente Convenzione.
-
-Parte II
-Art. 2
-
-Scopi
-
-Gli scopi dell’Organizzazione sono i seguenti:
+Considerando la necessità di operare per lo sviluppo sostenibile, di ridurre le perdite
+in vite umane e i danni causati dalle catastrofi naturali e da altri fenomeni meteorologici, climatici e idrologici estremi, nonché di proteggere l’ambiente e il clima
+mondiale nell’interesse delle generazioni presenti e future;
+consapevoli dell’importanza di disporre di un sistema internazionale integrato per
+l’osservazione, la raccolta e l’elaborazione dei dati, così come per la diffusione di
+dati e prodotti meteorologici, idrologici e prodotti loro connessi;
+riaffermando che la missione dei servizi meteorologici, idrometeorologici e idrologici nazionali riveste un’importanza decisiva per l’osservazione e la comprensione
+delle condizioni meteorologiche e climatiche, così come per la fornitura di servizi
+meteorologici, idrologici e servizi loro connessi, necessari per rispondere ai bisogni
+nazionali corrispondenti, e che questa missione dovrebbe includere i settori seguenti:
 a)
 
-agevolare la cooperazione mondiale intesa ad introdurre una rete di stazioni
-meteorologiche per le osservazioni meteorologiche, idrologiche od altre
-osservazioni geofisiche inerenti alla meteorologia, e promuovere la creazione e la manutenzione di centri meteorologici incaricati di provvedere a servizi meteorologici e servizi loro connessi;
+la protezione delle persone e dei beni,
 
 b)
 
-promuovere la creazione ed il mantenimento di sistemi per un rapido scambio di notizie meteorologiche e notizie loro connesse;
+la protezione dell’ambiente,
+
+c)
+
+il contributo allo sviluppo sostenibile,
+
+d)
+
+l’acquisizione sul lungo periodo di dati meteorologici, idrologici, climatologici e ambientali e dati loro connessi,
+
+e)
+
+l’esortazione al rafforzamento delle capacità endogene,
+
+f)
+
+l’attuazione degli impegni internazionali,
+
+g)
+
+il contributo alla cooperazione internazionale;
+
+riconoscendo inoltre che i Membri devono cooperare per coordinare, uniformare e
+rendere più efficaci gli scambi reciproci di informazioni meteorologiche, climatologiche, idrologiche e di informazioni loro connesse, a sostegno delle diverse attività
+umane;
 
 RU 1990 1175
 1
@@ -65,6 +80,39 @@ RU 1952 225
 0.429.01
 
 Scienza e ricerca
+
+considerando che il modo migliore per coordinare le attività meteorologiche su scala
+internazionale è di affidare questo compito a un’unica organizzazione internazionale;
+considerando inoltre la necessità di una stretta collaborazione con altre organizzazioni internazionali parimenti attive nel settore dell’idrologia, del clima e
+dell’ambiente;
+gli Stati contraenti hanno concluso di comune accordo la seguente Convenzione:4
+
+Parte I
+Costituzione
+Art. 1
+L’Organizzazione meteorologica mondiale (detta qui di seguito «Organizzazione») è
+costituita dalla presente Convenzione.
+
+Parte II
+Art. 2
+
+Scopi
+
+Gli scopi dell’Organizzazione sono i seguenti:
+
+4
+
+2
+
+a)
+
+agevolare la cooperazione mondiale intesa ad introdurre una rete di stazioni
+meteorologiche per le osservazioni meteorologiche, idrologiche od altre
+osservazioni geofisiche inerenti alla meteorologia, e promuovere la creazione e la manutenzione di centri meteorologici incaricati di provvedere a servizi meteorologici e servizi loro connessi;
+
+b)
+
+promuovere la creazione ed il mantenimento di sistemi per un rapido scambio di notizie meteorologiche e notizie loro connesse;
 
 c)
 
@@ -86,6 +134,12 @@ f)
 promuovere le ricerche e l’insegnamento nel campo della meteorologia e,
 secondo le necessità, in campi ivi connessi e collaborare alla coordinazione
 dei problemi internazionali che queste attività pongono.
+Nuovo testo del preambolo giusta la risoluzione del 25 mag. 2007, in vigore dal
+1° giu. 2007 (RU 2013 1325).
+
+Organizzazione meteorologica mondiale
+
+0.429.01
 
 Parte III
 Composizione
@@ -94,9 +148,6 @@ Art. 3
 Membri
 
 Può diventare Membro dell’Organizzazione, nel senso della presente Convenzione:
-
-2
-
 a)
 
 ogni Stato rappresentato alla Conferenza dei Direttori dell’Organizzazione
@@ -129,16 +180,11 @@ della presente Convenzione;
 e)
 
 ogni territorio o gruppo di territori non compreso nell’elenco dell’allegato Il
-della presente Convenzione che dispone di un proprio Servizio meteorologico, ma non è responsabile della condotta delle proprie relazioni internazio-
-
-Organizzazione meteorologica mondiale
-
-0.429.01
-
-nali, nel cui nome è applicata la presente Convenzione conformemente al
+della presente Convenzione che dispone di un proprio Servizio meteorologico, ma non è responsabile della condotta delle proprie relazioni internazionali, nel cui nome è applicata la presente Convenzione conformemente al
 capoverso b) dell’articolo 34, con la riserva che la domanda d’ammissione
 sia presentata dal Membro responsabile della condotta delle proprie relazioni
 internazionali e ottenga l’approvazione dei due terzi dei Membri dell’Organizzazione specificati nei capoversi a), b) e c) del presente articolo;
+
 f)
 
 ogni territorio o gruppo di territori in amministrazione controllata che
@@ -147,6 +193,12 @@ Unite, al quale queste ultime applicano la presente Convenzione conformemente al
 
 Ogni domanda d’ammissione come Membro dell’Organizzazione deve indicare in
 virtù di quale capoverso del presente articolo è stata chiesta l’ammissione.
+
+3
+
+0.429.01
+
+Scienza e ricerca
 
 Parte IV
 Organizzazione
@@ -192,12 +244,6 @@ del Consiglio esecutivo.
 Queste votazioni si svolgono conformemente agli articoli 11 e 12 della Convenzione
 e al Regolamento generale (detto qui di seguito «Regolamento»).
 
-3
-
-0.429.01
-
-Scienza e ricerca
-
 Parte V
 Titolari di funzioni dell’Organizzazione e membri
 del Consiglio esecutivo
@@ -207,6 +253,13 @@ quali Direttori del loro Servizio meteorologico o idrometeorologico, come previs
 nel Regolamento, possono essere eletti Presidente e Vicepresidente dell’Organizzazione, Presidente e Vicepresidente delle Associazioni regionali e, con riserva delle
 disposizioni previste dall’articolo 13 capoverso c) ii) della Convenzione, membri del
 Consiglio esecutivo.
+
+4
+
+Organizzazione meteorologica mondiale
+
+0.429.01
+
 b) Nell’adempimento dei loro doveri i titolari di funzioni dell’Organizzazione e i
 membri del Consiglio esecutivo fungeranno da rappresentanti dell’Organizzazione e
 non come rappresentanti di singoli Membri dell’Organizzazione.
@@ -229,9 +282,6 @@ Funzioni
 
 Oltre alle attribuzioni riservategli in altri articoli della presente Convenzione, il
 Congresso ha le seguenti funzioni principali:
-
-4
-
 a)
 
 determinare provvedimenti d’ordine generale intesi a conseguire gli scopi
@@ -250,10 +300,6 @@ d)
 
 allestire i regolamenti procedurali per i diversi organi dell’Organizzazione, e
 segnatamente il Regolamento generale, il Regolamento tecnico, il Regolamento finanziario e lo Statuto del personale dell’Organizzazione;
-
-Organizzazione meteorologica mondiale
-
-0.429.01
 
 e)
 
@@ -277,8 +323,12 @@ definire ogni organo aggiuntivo che riterrà necessario;
 i)
 
 fissare la sede del Segretariato dell’Organizzazione;
+5
 
+0.429.01
 j)
+
+Scienza e ricerca
 
 eleggere il Presidente ed i Vicepresidenti dell’Organizzazione e i membri del
 Consiglio esecutivo che non siano i Presidenti delle Associazioni regionali.
@@ -320,12 +370,6 @@ Convenzione;
 
 domande d’ammissione come Membri dell’Organizzazione;
 
-5
-
-0.429.01
-
-Scienza e ricerca
-
 3)
 
 relazioni con le Nazioni Unite e altre organizzazioni intergovernative;
@@ -339,7 +383,14 @@ b) Le decisioni sono prese a maggioranza dei due terzi dei voti favorevoli o con
 tranne nel caso di elezione a qualsiasi posto nel l’Organizzazione, per la quale occorre solo la maggioranza semplice dei voti. Tuttavia, le disposizioni del presente
 capoverso non si applicano alle decisioni prese in virtù degli articoli 3, 10 c), 25, 26
 e 28 della Convenzione.
+
+6
+
+Organizzazione meteorologica mondiale
+
 Art. 12
+
+0.429.01
 
 Quorum
 
@@ -382,12 +433,6 @@ nei confronti del Congresso della coordinazione dei programmi dell’Organizzazi
 e dell’utilizzazione delle risorse finanziarie conformemente alle decisioni del Congresso.
 Oltre alle attribuzioni riservategli in altri articoli della Convenzione, il Consiglio
 esecutivo ha le seguenti funzioni principali:
-6
-
-Organizzazione meteorologica mondiale
-
-0.429.01
-
 a)
 
 eseguire le decisioni prese dai Membri dell’Organizzazione sia nel Congresso, sia per corrispondenza, e condurre le attività dell’Organizzazione
@@ -404,6 +449,11 @@ c)
 esaminare e, se necessario, prendere provvedimenti in nome dell’Organizzazione circa le risoluzioni e raccomandazioni delle Associazioni regionali e
 delle Commissioni tecniche, conformemente alle procedure stabilite dal
 Regolamento;
+7
+
+0.429.01
+
+Scienza e ricerca
 
 d)
 
@@ -449,18 +499,18 @@ voti emessi favorevoli e contrari. Ogni membro del Consiglio esecutivo dispone d
 un solo voto, anche se fosse membro a più titoli.
 b) Fra le sessioni, il Consiglio esecutivo può votare per corrispondenza. Votazioni
 siffatte si svolgono conformemente agli articoli 16 a) e 17 della Convenzione.
-
-7
-
-0.429.01
 Art. 17
-
-Scienza e ricerca
 
 Quorum
 
 Per deliberare validamente, il Consiglio esecutivo deve riunire i due terzi dei
 membri.
+
+8
+
+Organizzazione meteorologica mondiale
+
+0.429.01
 
 Parte VIII
 Associazioni regionali
@@ -501,14 +551,14 @@ ogni problema di competenza dell’Organizzazione e di presentare al Congresso e
 Consiglio esecutivo raccomandazioni in merito.
 b) I Membri dell’Organizzazione hanno il diritto di farsi rappresentare nelle Commissioni tecniche.
 c) Ogni Commissione tecnica elegge il suo Presidente ed il suo Vicepresidente.
-8
+d) I Presidenti delle Commissioni tecniche possono partecipare, senza diritto di
+voto, alle riunioni del Congresso ed a quelle del Consiglio esecutivo.
 
-Organizzazione meteorologica mondiale
+9
 
 0.429.01
 
-d) I Presidenti delle Commissioni tecniche possono partecipare, senza diritto di
-voto, alle riunioni del Congresso ed a quelle del Consiglio esecutivo.
+Scienza e ricerca
 
 Parte X
 Segretariato
@@ -538,21 +588,20 @@ dei bilanci di previsione presentati dal Segretario generale dopo esame del Cons
 esecutivo e tenuto conto delle raccomandazioni di questo.
 b) Il Congresso delega al Consiglio esecutivo l’autorità eventualmente necessaria
 all’approvazione delle spese annuali dell’Organizzazione, nei limiti fissati dal Congresso.
-
-9
-
-0.429.01
-
-Scienza e ricerca
-
 Art. 24
 Le spese dell’Organizzazione sono ripartite tra i Membri dell’Organizzazione nelle
 proporzioni fissate dal Congresso.
 
+10
+
+Organizzazione meteorologica mondiale
+
+0.429.01
+
 Parte XII
 Relazioni con l’Organizzazione delle Nazioni Unite
 Art. 25
-Le relazioni tra l’Organizzazione e l’Organizzazione delle Nazioni Unite sono disciplinate giusta l’articolo 57 della Carta delle Nazioni Unite4. Qualsiasi accordo sulle
+Le relazioni tra l’Organizzazione e l’Organizzazione delle Nazioni Unite sono disciplinate giusta l’articolo 57 della Carta delle Nazioni Unite5. Qualsiasi accordo sulle
 relazioni tra le due organizzazioni dev’essere approvato dai due terzi di Membri che
 sono Stati.
 
@@ -575,16 +624,6 @@ Statuto legale, privilegi e immunità
 Art. 27
 a) L’Organizzazione gode, sul territorio di ciascuno dei suoi Membri, della capacità
 giuridica necessaria per conseguire i suoi scopi ed esercitare le sue funzioni.
-4
-
-10
-
-RS 0.120
-
-Organizzazione meteorologica mondiale
-
-0.429.01
-
 b) i)
 
 l’Organizzazione gode, sul territorio di ciascuno dei suoi Membri ai quali si
@@ -594,9 +633,19 @@ conseguire i suoi scopi ed esercitare le sue funzioni;
 ii)
 
 i rappresentanti dei Membri, i titolari di funzioni e i funzionari dell’Organizzazione, come anche i membri del Consiglio esecutivo godono parimente
+
+5
+
+RS 0.120
+
+11
+
+0.429.01
+
+Scienza e ricerca
+
 dei privilegi e delle immunità necessari per svolgere in modo assolutamente
 indipendente le funzioni loro affidate dall’Organizzazione.
-
 c) Sul territorio di qualsiasi Stato Membro che ha aderito alla Convenzione sui privilegi e le immunità delle istituzioni specializzate, adottata dall’Assemblea generale
 delle Nazioni Unite il 21 novembre 1947 detti statuti giuridici, privilegi e immunità
 sono quelli definiti nella Convenzione testé citata.
@@ -626,11 +675,11 @@ Convenzione che non possa essere risolta mediante negoziati o dal Congresso sar�
 deferita ad un arbitro indipendente designato dal presidente della Corte internazionale di giustizia, a meno che le parti interessate non s’accordino circa un altro modo
 di risoluzione.
 
-11
+12
+
+Organizzazione meteorologica mondiale
 
 0.429.01
-
-Scienza e ricerca
 
 Parte XVII
 Recesso
@@ -662,11 +711,11 @@ l’adesione potrà aver luogo mediante il deposito di uno strumento d’adesion
 il Governo degli Stati Uniti d’America il quale lo comunicherà a tutti i Membri
 dell’Organizzazione.
 
-12
-
-Organizzazione meteorologica mondiale
+13
 
 0.429.01
+
+Scienza e ricerca
 
 Art. 34
 a) Con riserva delle disposizioni previste dall’articolo 3 della presente Convenzione,
@@ -698,11 +747,11 @@ d’America che ne trasmetterà a tutti gli Stati firmatari e aderenti copie cer
 conformi.
 (Seguono le firme)
 
-13
+14
 
 0.429.01
 
-Scienza e ricerca
+Organizzazione meteorologica mondiale
 
 Paesi firmatari
 La Convenzione, aperta alla firma l’11 ottobre 1947 a Washington, successivamente
@@ -731,8 +780,6 @@ India
 Irlanda
 Islanda
 
-14
-
 Italia
 Jugoslavia
 Messico
@@ -756,10 +803,6 @@ Ungheria
 Unione Sudafricana
 Uruguay
 
-Organizzazione meteorologica mondiale
-
-0.429.01
-
 Allegato I
 Stati rappresentati alla Conferenza dei Direttori dell’Organizzazione meteorologica
 internazionale riunita a Washington D.C. il 22 settembre 1947
@@ -778,6 +821,7 @@ Danimarca
 Ecuador
 Egitto
 Filippine
+
 Finlandia
 Francia
 Grecia
@@ -787,13 +831,15 @@ Irlanda
 Islanda
 Italia
 Jugoslavia
-
 Messico
 Norvegia
 Nuova Zelanda
 Olanda
 Pakistan
 Paraguay
+15
+
+0.429.01
 Polonia
 Portogallo
 Repubblica Dominicana
@@ -803,6 +849,9 @@ Romania
 Siam
 Stati Uniti d’America
 Svezia
+
+Scienza e ricerca
+
 Svizzera
 Turchia
 Ungheria
@@ -811,12 +860,6 @@ Socialiste Sovietiche
 Unione Sudafricana
 Uruguay
 Venezuela
-
-15
-
-0.429.01
-
-Scienza e ricerca
 
 Allegato II
 Territori o gruppi dì territori che mantengono i loro propri servizi meteorologici ed i
@@ -873,7 +916,7 @@ Antigua e Barbuda
 Arabia Saudita
 Argentina
 Armenia
-Australia*
+Australia
 Isola di Norfolk
 Nauru
 Austria
