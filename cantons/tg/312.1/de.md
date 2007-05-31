@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "312.1"
 title: "Gesetz über die Strafrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/91513/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/91516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18382"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Bezirksämter
 
 2007.
 
-1/2007
+2/2007
 
 1
 
@@ -102,7 +102,7 @@ Einheitlichkeit in der Strafverfolgung und vertritt die Strafverfolgungsbehörde
 
 2
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -153,7 +153,7 @@ Bezirksämter
 4) SR 741.01
 5) SR 142.20
 
-1/2007
+2/2007
 
 3
 
@@ -201,15 +201,18 @@ anderen Behörde fallenden Strafsachen.
 
 G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
+
 5) SR 741; 741
 6) Fassung gemäss G vom 17. August 2005, in Kraft gesetzt auf den 1. Januar
+
 2007.
+
 7) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 8) SR 313.0
 
 4
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -274,7 +277,7 @@ Tätigkeit
 5) SR 311.0
 6) 271
 
-1/2007
+2/2007
 
 5
 
@@ -324,7 +327,7 @@ durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 6
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -367,7 +370,7 @@ als Opferhilfebehörde
 2) SR 311.0
 3) SR 312.5
 
-1/2007
+2/2007
 
 7
 
@@ -421,7 +424,7 @@ Eine gerichtliche Verurteilung kann nur Personen und strafbare Handlungen erfass
 
 8
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -474,7 +477,7 @@ Zuständigkeit
 
 2) SR 311.0
 
-1/2007
+2/2007
 
 9
 
@@ -537,7 +540,7 @@ Delikten entscheidet die Staatsanwaltschaft über die Zuführung der Angeschuldi
 
 10
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -568,23 +571,26 @@ Bestimmungen
 4. Ausstand
 § 32
 Ein Untersuchungsrichter, Staatsanwalt, Jugendanwalt, Richter und Protokollführer hat von Amtes wegen in Ausstand zu treten:
-1. wenn er selbst, sein Verlobter, sein Ehegatte, seine Verwandten oder
-Verschwägerten in gerader Linie oder bis und mit dem Grade von
-Geschwisterkindern, seine Stiefkinder, Stiefeltern oder Stiefgeschwister oder Personen, die durch ein Adoptions- oder Pflegekinderverhältnis mit ihm verbunden sind, als Angeschuldigte, Geschädigte
-oder Anzeiger beteiligt sind. Ehegatten von Geschwistern sind den
-Verschwägerten gleichgestellt. Der Ausstandsgrund der Verschwägerung besteht auch nach Auflösung der Ehe;
+1. 1) wenn er selbst, sein Verlobter, sein Ehegatte, sein Partner in eingetragener Partnerschaft, seine Verwandten oder Verschwägerten in
+gerader Linie oder bis und mit dem Grade von Geschwisterkindern,
+seine Stiefkinder, Stiefeltern oder Stiefgeschwister oder Personen, die
+durch ein Adoptions- oder Pflegekinderverhältnis mit ihm verbunden
+sind, als Angeschuldigte, Geschädigte oder Anzeiger beteiligt sind.
+Ehegatten von Geschwistern sind den Verschwägerten gleichgestellt.
+Der Ausstandsgrund der Verschwägerung besteht auch nach Auflösung der Ehe oder der eingetragenen Partnerschaft;
 2. wenn er Vormund, Beistand, Beirat, Verwalter, Geschäftsführer oder
 Bevollmächtigter des Angeschuldigten, Geschädigten oder Anzeigers
 ist;
 3. wenn er in der gleichen Sache in anderer amtlicher Stellung oder als
 Zeuge, Sachverständiger oder Anwalt gehandelt oder Auftrag gegeben hat;
-4. wenn er oder eine der in Ziffer 1 genannten Personen vom Ausgang
-des Strafverfahrens erhebliche Vorteile oder Nachteile zu erwarten
-hat;
-
-1/2007
 
 Ausstandsgründe
+
+1) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni
+
+2007.
+
+2/2007
 
 11
 
@@ -592,6 +598,7 @@ Ausstandsgründe
 
 Strafprozessordnung
 
+4.
 5.
 6.
 
@@ -600,6 +607,9 @@ Ersatzgericht
 
 Rechtsfolgen
 
+wenn er oder eine der in Ziffer 1 genannten Personen vom Ausgang
+des Strafverfahrens erhebliche Vorteile oder Nachteile zu erwarten
+hat;
 wenn zwischen ihm und dem Angeschuldigten, Geschädigten oder
 Anzeiger besondere Freundschaft oder Feindschaft oder ein besonderes Pflicht- oder Abhängigkeitsverhältnis besteht;
 wenn andere Tatsachen vorliegen, die ihn als befangen erscheinen
@@ -628,10 +638,6 @@ folgende Bezirksrichter zuzuziehen.
 1
 Untersuchungshandlungen und Entscheidungen, an welchen ein Mitarbeiter 2) unter Missachtung der Ausstandspflicht als Verwandter (§ 32
 Ziffer 1) mitgewirkt hat, sind nichtig.
-2
-Die Missachtung anderer Ausstandsgründe kann durch Rechtsmittel
-angefochten werden, sofern die benachteiligte Partei nicht in der Lage
-war, vorher ein Ausstandsbegehren zu stellen.
 
 1) Fassung gemäss G vom 17. August 2005, in Kraft gesetzt auf den 1. Januar
 
@@ -644,11 +650,16 @@ gemäss G betreffend die Abschaffung des Beamtenstatus vom
 
 12
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
 312.1
+
+Die Missachtung anderer Ausstandsgründe kann durch Rechtsmittel
+angefochten werden, sofern die benachteiligte Partei nicht in der Lage
+war, vorher ein Ausstandsbegehren zu stellen.
+2
 
 5. Disziplinarbefugnisse und Sitzungspolizei
 § 35
@@ -686,7 +697,7 @@ auch für andere Gerichtsurkunden.
 Ein gesetzlicher oder bestellter Vertreter ist ebenfalls vorzuladen, soweit
 er an der Verhandlung zugelassen ist.
 
-1/2007
+2/2007
 
 Inhalt der
 Vorladung
@@ -751,17 +762,14 @@ zu stellen ist, erstreckt werden.
 1
 Wird eine Frist oder eine Verhandlung versäumt, so tritt die durch das
 Gesetz oder die Behörde angedrohte Folge ein.
-
-1/2007
-
-Strafprozessordnung
-
-312.1
-
+2
 Weist der Säumige nach, dass weder ihn noch seinen Verteidiger oder
 Vertreter ein Verschulden an der Fristversäumnis trifft, so kann er innert
 zehn Tagen nach Wegfall des Hindernisses Wiederherstellung und Ansetzung einer Nachfrist verlangen.
-2
+
+2/2007
+
+Strafprozessordnung
 
 § 44
 1
@@ -794,6 +802,11 @@ Gerichtsschreiber unterzeichnet.
 Mit Zustimmung der anwesenden Parteien kann zur Ergänzung des
 Protokolles die Verhandlung mit Tonband oder ähnlichen Hilfsmitteln
 festgehalten werden.
+§ 47
+Jede Partei kann innert zehn Tagen nach Kenntnisnahme des Gerichtsprotokolles bei Unrichtigkeiten oder wesentlichen Auslassungen beim
+Gericht die Berichtigung des Protokolles beantragen.
+
+312.1
 
 Gerichtsverhandlung
 
@@ -801,24 +814,18 @@ Gerichtsferien
 
 Protokoll
 
+Protokollberichtigung
+
 1) Fassung
 
 gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-1/2007
+2/2007
 
 15
 
 312.1
-
-Strafprozessordnung
-
-Protokollberichtigung
-
-§ 47
-Jede Partei kann innert zehn Tagen nach Kenntnisnahme des Gerichtsprotokolles bei Unrichtigkeiten oder wesentlichen Auslassungen beim
-Gericht die Berichtigung des Protokolles beantragen.
 
 Mitteilungen
 
@@ -829,6 +836,8 @@ Zulassung
 
 Entzug der
 Zulassung
+
+Strafprozessordnung
 
 § 48
 1
@@ -859,23 +868,29 @@ Pflichten der Gerichtsberichterstatter.
 Gerichtsberichterstattern, die in schwerwiegender Weise gegen die für die
 Berichterstattung geltenden Bestimmungen verstossen, kann das Obergericht die Zulassung entziehen.
 
+7. Parteien, Verteidigung und Vertretung
+
+Parteien
+
+§ 49
+1
+Parteien im Strafverfahren sind:
+1. der Angeschuldigte oder Angeklagte;
+
 1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 2) SR 210
 
 16
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
 312.1
 
-7. Parteien, Verteidigung und Vertretung
-§ 49
-1
-Parteien im Strafverfahren sind:
-1. der Angeschuldigte oder Angeklagte;
-2. die Staatsanwaltschaft oder Jugendanwaltschaft im gerichtlichen
+2.
+
+die Staatsanwaltschaft oder Jugendanwaltschaft im gerichtlichen
 Verfahren;
 3. 1) das Opfer gemäss Artikel 2 des Opferhilfegesetzes 2) sowie der
 Geschädigte gemäss § 53 Absatz 2;
@@ -902,8 +917,9 @@ wenn eine Strafe beantragt wird, bei welcher der bedingte Strafvollzug
 wegen ihrer Dauer ausgeschlossen ist, die Anordnung einer freiheitsentziehenden Massnahme in Frage kommt oder in tatsächlicher oder
 rechtlicher Hinsicht Schwierigkeiten bestehen, deren Beurteilung oder
 Erörterung die Fähigkeiten des Angeklagten übersteigt.
-
-Parteien
+3)5 Von der notwendigen Verteidigung kann abgesehen werden, wenn der
+urteilsfähige Angeklagte ausdrücklich hierauf verzichtet. Die Verzichtserklärung kann jederzeit widerrufen werden. Bei einem Widerruf besteht
+kein Anspruch auf Wiederholung von einzelnen Verfahrensschritten.
 
 Freiwillige und
 notwendige
@@ -921,17 +937,11 @@ den 1. August 2002.
 
 5) SR 935.61
 
-1/2007
+2/2007
 
 17
 
 312.1
-
-Strafprozessordnung
-
-1)5 Von der notwendigen Verteidigung kann abgesehen werden, wenn der
-urteilsfähige Angeklagte ausdrücklich hierauf verzichtet. Die Verzichtserklärung kann jederzeit widerrufen werden. Bei einem Widerruf besteht
-kein Anspruch auf Wiederholung von einzelnen Verfahrensschritten.
 
 Amtliche
 Verteidigung
@@ -942,6 +952,8 @@ Verteidiger
 Rechte der Opfer
 und anderer
 Geschädigter
+
+Strafprozessordnung
 
 § 51
 1
@@ -974,6 +986,11 @@ Angeklagten zurückgefordert werden.
 1
 Für den Schutz und die Rechte der Opfer gelten die Artikel 5 bis 8 sowie
 Artikel 9 Absätze 1 bis 3 des Opferhilfegesetzes 4).
+2
+Die Beteiligung anderer Geschädigter am Strafverfahren richtet sich
+nach diesem Gesetz. Sie können privatrechtliche Ansprüche geltend
+machen, insbesondere auf Schadenersatz, Genugtuung und Rückgabe von
+Sachen. Der Untersuchungsrichter hat sie auf dieses Recht hinzuweisen.
 
 1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 2) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
@@ -988,17 +1005,9 @@ den 1. August 2002.
 
 18
 
-1/2007
+2/2007
 
 Strafprozessordnung
-
-312.1
-
-Die Beteiligung anderer Geschädigter am Strafverfahren richtet sich
-nach diesem Gesetz. Sie können privatrechtliche Ansprüche geltend
-machen, insbesondere auf Schadenersatz, Genugtuung und Rückgabe von
-Sachen. Der Untersuchungsrichter hat sie auf dieses Recht hinzuweisen.
-2
 
 § 54 1)
 1
@@ -1030,6 +1039,8 @@ amtliche Vertretung gewährt werden, sofern die Wahrung seiner Interessen
 dies rechtfertigt und seine Zivilansprüche glaubhaft gemacht sind. Die
 §§ 51 und 52 sind sinngemäss anwendbar.
 
+312.1
+
 Zivilklage
 anderer
 Geschädigter
@@ -1051,7 +1062,7 @@ Vertretung
 
 1. September 1997.
 
-1/2007
+2/2007
 
 19
 
@@ -1108,7 +1119,7 @@ eigenen zu tragen.
 
 20
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -1169,7 +1180,7 @@ Kostenbezug
 2) SR 210
 3) SR 220
 
-1/2007
+2/2007
 
 21
 
@@ -1221,7 +1232,7 @@ durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 22
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -1274,7 +1285,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 3) SR 311.0
 
-1/2007
+2/2007
 
 23
 
@@ -1321,7 +1332,7 @@ abzuschliessen, auch wenn sich nachträglich die Zuständigkeit des Bezirksamtes
 
 24
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -1376,7 +1387,7 @@ Integrität
 
 1993.
 
-1/2007
+2/2007
 
 25
 
@@ -1434,7 +1445,7 @@ und kein schutzwürdiges Interesse an der Akteneinsicht dargetan wird.
 Der verhaftete Angeschuldigte kann mit seinem Verteidiger unbeaufsichtigt mündlich oder schriftlich verkehren, sofern nicht ausserordentliche
 Umstände Einschränkungen notwendig machen.
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -1489,7 +1500,7 @@ Einvernahmen
 
 2) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-1/2007
+2/2007
 
 27
 
@@ -1547,7 +1558,7 @@ Die Bestimmungen über die Sachverständigen sind sinngemäss anzuwenden.
 
 28
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -1600,7 +1611,7 @@ Grundsätze
 2) SR 311.0
 3) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-1/2007
+2/2007
 
 29
 
@@ -1644,19 +1655,10 @@ c. Zeugen
 Zeugnispflicht
 und Zeugnisfähigkeit
 
-30
-
 § 89
 1
 Jedermann ist verpflichtet, als Zeuge vor dem Untersuchungsrichter und
 vor Gericht zu erscheinen und nach bestem Wissen Zeugnis abzulegen.
-
-1/2007
-
-Strafprozessordnung
-
-312.1
-
 1)2 Opfer sowie andere Geschädigte können als Zeugen einvernommen
 werden. Wenn besondere Befangenheit anzunehmen ist, sind sie als Auskunftspersonen zu befragen. Für Opfer bleibt Artikel 7 Absatz 2 des
 Opferhilfegesetzes 2) vorbehalten.
@@ -1664,29 +1666,50 @@ Opferhilfegesetzes 2) vorbehalten.
 Kinder unter vierzehn Jahren sind als Auskunftspersonen und nur so weit
 zu befragen, als dies für die Untersuchung unerlässlich und für das Kind
 nicht mit ernstlichen Nachteilen verbunden ist.
-4
+
+1) Fassung gemäss G vom 28. September 1992, in Kraft gesetzt auf den 1. Januar
+
+1993.
+
+2) SR 312.5
+
+30
+
+2/2007
+
+Strafprozessordnung
+
+312.1
+
 Personen, denen die nötigen geistigen und körperlichen Fähigkeiten
 mangeln, sind nicht als Zeugen einzuvernehmen.
 
-§ 90
-3)1 Das Zeugnis können verweigern:
+4
+
+§ 90 1)
+1
+Das Zeugnis können verweigern:
 Verwandte (Bluts-, Adoptiv- und Stiefverwandte) und Verschwägerte des
 Angeschuldigten in auf- und absteigender Linie, Geschwister, Schwäger
 und Schwägerinnen, Verlobte, Ehegatten und geschiedene Ehegatten,
-sofern sich das Zeugnis auf die Zeit vor der Scheidung bezieht, Konkubinatspartner, Pflegeeltern und -kinder, Vormünder, Beiräte und Beistände
-des Angeschuldigten.
+sofern sich das Zeugnis auf die Zeit vor der Scheidung bezieht,
+eingetragene Partner und Partner nach gerichtlicher Auflösung der
+eingetragenen Partnerschaft, sofern sich das Zeugnis auf die Zeit vor der
+Auflösung bezieht, Konkubinatspartner, Pflegeeltern und -kinder,
+Vormünder, Beiräte und Beistände des Angeschuldigten.
 2
-Das Verweigerungsrecht unter Ehegatten und bei Verschwägerten gilt
-auch nach Auflösung der Ehe, sofern sich das Zeugnis auf die frühere Zeit
-bezieht.
+Das Verweigerungsrecht unter Ehegatten, eingetragenen Partnern und bei
+Verschwägerten gilt auch nach Auflösung der Ehe oder der eingetragenen
+Partnerschaft, sofern sich das Zeugnis auf die frühere Zeit bezieht.
 § 91
 Zum Zeugnis können nicht verpflichtet werden:
-1. 4) Geistliche, Anwälte, Ärzte und mit Ausnahme der Revisoren die
-anderen in Artikel 321 Ziffer 1 StGB 5) genannten Personen sowie
+1. 2) Geistliche, Anwälte, Ärzte und mit Ausnahme der Revisoren die
+anderen in Artikel 321 Ziffer 1 StGB 3) genannten Personen sowie
 Mitarbeiter einer Ehe- oder Familienberatung oder einer Stelle für
 Familienmediation hinsichtlich der Tatsachen, die ihnen infolge ihres
 Berufes anvertraut sind oder die sie in dessen Ausübung wahrgenommen haben;
-2. Mitarbeiter 6) hinsichtlich der Amtsgeheimnisse, sofern die vorgesetzte Behörde der Einvernahme nicht zugestimmt hat.
+2. Mitarbeiter 4) hinsichtlich der Amtsgeheimnisse, sofern die vorgesetzte Behörde der Einvernahme nicht zugestimmt hat.
+5)2 ...
 1
 
 Verwandtschaft,
@@ -1695,31 +1718,26 @@ vormundschaftliche Organe
 Amts- und
 Berufsgeheimnis
 
-1) Fassung gemäss G vom 28. September 1992, in Kraft gesetzt auf den 1. Januar
-
-1993.
-
-2) SR 312.5
-3) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
-4) Fassung gemäss G vom 17. August 2005, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni
 
 2007.
 
-5) SR 311.0
-6) Fassung gemäss
+2) Fassung gemäss G vom 17. August 2005, in Kraft gesetzt auf den 1. Januar
+
+2007.
+
+3) SR 311.0
+4) Fassung gemäss
 
 G betreffend die Abschaffung des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
+5) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-1/2007
+2/2007
 
 31
 
 312.1
-
-Strafprozessordnung
-
-1)2 ...
 
 Andere Gründe
 
@@ -1727,6 +1745,10 @@ Zeugeneinvernahme
 
 Durchführung
 der Zeugeneinvernahme
+
+Konfrontation
+
+Strafprozessordnung
 
 § 92
 Jeder Zeuge darf die Antwort auf Fragen verweigern, wenn sie ihn oder
@@ -1748,7 +1770,7 @@ ist; sonst ist die Einvernahme ungültig und muss wiederholt werden.
 Unberechtigte Verweigerung von Zeugenaussagen kann gemäss § 35
 geahndet werden.
 5
-Bei Amtspersonen 2), Rechtsanwälten und Ärzten kann anstelle der
+Bei Amtspersonen 1), Rechtsanwälten und Ärzten kann anstelle der
 mündlichen Zeugenbefragung ein schriftliches Zeugnis eingeholt werden.
 Sie können ergänzend als Zeugen einvernommen werden, wenn ihre
 Aussage für bestrittene Punkte wesentlich ist.
@@ -1759,25 +1781,24 @@ Einvernahme bekannt, fordert ihn auf, alles zusammenhängend mitzuteilen, was ih
 weiteren Abklärung die erforderlichen Fragen.
 2
 Der Zeuge darf durch die Feststellung nicht beeinflusst werden. Verfängliche Fragen sind unzulässig.
-
-1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
-2) Fassung gemäss G betreffend die Abschaffung des Beamtenstatus vom
-
-20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
-
-32
-
-1/2007
-
-312.1
-
-Strafprozessordnung
-
 § 95
 1
 Angeschuldigte und Zeugen werden in der Regel einzeln vernommen.
 2
 Wenn es geboten erscheint, können sie einander gegenübergestellt werden.
+1) Fassung
+
+gemäss G betreffend die Abschaffung des Beamtenstatus vom
+20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
+
+32
+
+2/2007
+
+312.1
+
+Strafprozessordnung
+
 § 96
 Von Amtsstellen, Rechtsanwälten und Ärzten, ausnahmsweise auch von
 anderen Personen, können schriftliche Auskünfte verlangt und zu den
@@ -1803,8 +1824,6 @@ lassen.
 2
 In dringenden Fällen kann die Polizei auch vor Einleitung einer Strafuntersuchung Befragungen zu Protokoll vornehmen.
 
-Konfrontation
-
 Schriftlicher
 Bericht
 
@@ -1825,7 +1844,7 @@ Beizug
 
 1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-1/2007
+2/2007
 
 33
 
@@ -1884,7 +1903,7 @@ Wenn das Gutachten als ungenügend erscheint, kann der Untersuchungsrichter dess
 
 34
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -1934,7 +1953,7 @@ Todesfällen
 
 2007.
 
-1/2007
+2/2007
 
 35
 
@@ -1987,7 +2006,7 @@ dessen Präsident;
 
 36
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -2038,7 +2057,7 @@ des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 3) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-1/2007
+2/2007
 
 37
 
@@ -2099,7 +2118,7 @@ aufgrund des Haftantrages und der Eingabe des Verhafteten.
 
 38
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -2154,7 +2173,7 @@ Haftentlassungsgesuch
 
 1) Fassung gemäss G vom 21. Juni 2006, in Kraft gesetzt auf den 7. Oktober 2006.
 
-1/2007
+2/2007
 
 39
 
@@ -2215,7 +2234,7 @@ Präsident des zuständigen Gerichtes innert drei Tagen.
 
 40
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -2268,7 +2287,7 @@ Geleite
 
 rates (Geschäftsreglement) vom 19. Dezember 2000.
 
-1/2007
+2/2007
 
 41
 
@@ -2333,7 +2352,7 @@ durch G vom 28. September 1992, in Kraft gesetzt auf den
 
 42
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -2384,7 +2403,7 @@ Dauer
 
 2006.
 
-1/2007
+2/2007
 
 43
 
@@ -2436,7 +2455,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 44
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -2493,7 +2512,7 @@ Entschädigung
 
 3) SR 780.1
 
-1/2007
+2/2007
 
 45
 
@@ -2548,7 +2567,7 @@ Gemeindebehörde anwesend sein.
 
 46
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -2599,7 +2618,7 @@ Blutprobe
 
 1
 
-1/2007
+2/2007
 
 47
 
@@ -2652,7 +2671,7 @@ Akten samt Schlussbericht an die Staatsanwaltschaft oder durch Einstellung des V
 
 48
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -2708,7 +2727,7 @@ Strafverfügung
 
 2007.
 
-1/2007
+2/2007
 
 49
 
@@ -2762,7 +2781,7 @@ begründete Verfügung mit den Akten der Staatsanwaltschaft zur Genehmigung zu u
 
 50
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -2822,7 +2841,7 @@ Anklageschrift
 gemäss G vom 28. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-1/2007
+2/2007
 
 51
 
@@ -2872,7 +2891,7 @@ anhängig.
 
 52
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -2928,7 +2947,7 @@ Beweisanordnungen
 
 1993.
 
-1/2007
+2/2007
 
 53
 
@@ -2983,7 +3002,7 @@ auf Grund der Akten und Beweiserhebungen.
 
 54
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -3027,7 +3046,7 @@ Parteien und Anwälte haben sich in ihren Eingaben und Vorträgen
 möglichst kurz zu halten und jede Ungebühr zu unterlassen. Der Gerichtspräsident kann Verstösse nach §§ 35 und 36 ahnden.
 1
 
-1/2007
+2/2007
 
 312.1
 
@@ -3098,7 +3117,7 @@ Vor Schluss der Verhandlung kann der Präsident Zeugen und Sachverständige nur 
 
 56
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -3158,7 +3177,7 @@ Entscheides
 
 2) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-1/2007
+2/2007
 
 57
 
@@ -3214,7 +3233,7 @@ zugestellt oder zur Kenntnis gebracht wird;
 
 58
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -3272,7 +3291,7 @@ Abwesenheit
 durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-1/2007
+2/2007
 
 59
 
@@ -3314,7 +3333,7 @@ findet in der Regel nicht statt.
 Gegen die Entscheide der Bezirksämter ist Einsprache, gegen diejenigen
 der Bezirksgerichte und ihrer Kommissionen Beschwerde zulässig.
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -3356,7 +3375,7 @@ der Klage
 
 2007.
 
-1/2007
+2/2007
 
 61
 
@@ -3417,7 +3436,7 @@ im ordentlichen Strafverfahren zu verfolgen.
 
 62
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -3465,7 +3484,7 @@ Grundsätze
 
 2) SR 311.1
 
-1/2007
+2/2007
 
 63
 
@@ -3522,7 +3541,7 @@ Im Übrigen gelten die §§ 113a bis 113d sinngemäss.
 
 64
 
-1/2007
+2/2007
 
 312.1
 
@@ -3577,7 +3596,7 @@ Verfahren
 
 2007.
 
-1/2007
+2/2007
 
 65
 
@@ -3634,7 +3653,7 @@ einer Massnahme.
 
 66
 
-1/2007
+2/2007
 
 312.1
 
@@ -3684,7 +3703,7 @@ Frist
 
 2007.
 
-1/2007
+2/2007
 
 67
 
@@ -3739,7 +3758,7 @@ durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 68
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -3797,7 +3816,7 @@ Anschlussberufung
 
 1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-1/2007
+2/2007
 
 69
 
@@ -3806,7 +3825,7 @@ Anschlussberufung
 Ordentliches
 Verfahren
 
-Vereinfachtes
+Schriftliches
 Verfahren
 
 Ausbleiben,
@@ -3814,24 +3833,23 @@ Säumnis
 
 Beweiserhebungen
 
+Bindung
+an Anträge
+
 Strafprozessordnung
 
-§ 205
+§ 205 1)
 1
-Im Berufungsverfahren gegen Urteile der Bezirksgerichte führt das
-Obergericht in der Regel eine Parteiverhandlung durch. Die Vorschriften
-für die Hauptverhandlung sind, soweit keine besonderen Bestimmungen
-gelten, auf die Berufungsverhandlung sinngemäss anwendbar.
-1)2 Das Obergericht kann in geeigneten Fällen und im Einverständnis mit
-den Parteien ausnahmsweise das vereinfachte Verfahren anordnen.
-§ 206
-1)1 Berufungen gegen Urteile der Bezirksgerichtlichen Kommissionen
-werden durch das Obergericht ohne Parteiverhandlung beurteilt, sofern
-keine Partei eine mündliche Berufungsverhandlung verlangt.
+Im ordentlichen Berufungsverfahren führt das Obergericht in der Regel
+eine Parteiverhandlung durch. Die Vorschriften für die Hauptverhandlung
+sind, soweit keine besonderen Bestimmungen gelten, auf die Berufungsverhandlung sinngemäss anwendbar.
 2
-Der Präsident setzt dem Berufungskläger Frist zur schriftlichen Berufungsbegründung an. Diese kann in einem Verweis auf die Akten
-bestehen. Die Begründung wird den Gegenparteien mit Fristansetzung zur
-Berufungsantwort sowie zur Begründung einer allfälligen Anschlussberufung zugestellt. Anschliessend wird Frist zur Beantwortung der Anschlussberufung angesetzt.
+Das Obergericht kann in geeigneten Fällen und im Einverständnis mit
+den Parteien ausnahmsweise ein schriftliches Verfahren durchführen.
+§ 206 1)
+Im schriftlichen Berufungsverfahren setzt der Präsident dem Berufungskläger Frist zur schriftlichen Berufungsbegründung an. Die Begründung
+wird den Gegenparteien mit Fristansetzung zur Berufungsantwort sowie
+zur Begründung einer allfälligen Anschlussberufung zugestellt. Anschliessend wird Frist zur Beantwortung der Anschlussberufung angesetzt.
 § 207
 Bleibt die Berufungspartei zu Beginn der Verhandlung unentschuldbar aus
 oder reicht sie keine schriftliche Berufungsbegründung ein, gilt die Berufung als zurückgezogen. Das Ausbleiben der Gegenpartei oder das Fehlen
@@ -3847,21 +3865,24 @@ eine mündliche Beweisverhandlung durchführen.
 3
 Den Parteien ist Gelegenheit zu geben, sich zum Beweisergebnis zu
 äussern.
-
-1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
-
-70
-
-1/2007
-
-Strafprozessordnung
-
 § 209
 1
 Hat der Angeklagte allein oder hat die Staatsanwaltschaft zu seinen
 Gunsten die Berufung erklärt, so darf das Urteil nicht zuungunsten des
 Angeklagten abgeändert werden, es sei denn, dass das Berufungsverfahren wesentliche neue Tatsachen zu seinen Lasten ergeben hat.
-2
+
+1) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni
+
+2007.
+
+70
+
+2/2007
+
+Strafprozessordnung
+
+312.1
+
 Hat die Staatsanwaltschaft Berufung eingelegt, so kann das angefochtene
 Urteil auch zugunsten des Angeklagten abgeändert oder aufgehoben werden.
 3
@@ -3869,6 +3890,8 @@ Haben von mehreren Verurteilten nur einzelne die Berufung ergriffen, so
 kann das Gericht das Urteil auch zugunsten der übrigen abändern.
 4
 Diese Bestimmungen sind für die anderen Rechtsmittel sinngemäss anwendbar.
+2
+
 § 210
 Das Berufungsurteil hat die volle oder teilweise Gutheissung oder Abweisung der Berufung und allenfalls der Anschlussberufung festzustellen.
 Es ist als neues Urteil gemäss § 164 abzufassen und ersetzt den angefochtenen Entscheid.
@@ -3879,11 +3902,6 @@ zuzustellen.
 Ausnahmsweise kann die Strafsache zur Neubeurteilung an die Vorinstanz oder zu weiterer Untersuchung an die Staatsanwaltschaft zurückgewiesen werden.
 1
 
-312.1
-
-Bindung
-an Anträge
-
 Inhalt des Urteils
 
 3. Beschwerde
@@ -3892,22 +3910,21 @@ Inhalt des Urteils
 Soweit kein anderes kantonales Rechtsmittel und keine Einsprache
 zulässig ist und das Gesetz die Anfechtung nicht ausdrücklich ausschliesst, kann Beschwerde geführt werden gegen das Verfahren und alle
 Entscheide der Strafverfolgungs- und Vollzugsbehörden, der Bezirksgerichte, ihrer Kommissionen und Präsidenten.
-
-1/2007
-
-Zulässigkeit
-
-71
-
-312.1
-
-Strafprozessordnung
-
 1)2 Gegen prozessleitende Verfügungen und Beschlüsse im gerichtlichen
 Verfahren, insbesondere im Beweisverfahren, ist gesonderte Beschwerdeführung der Parteien ausgeschlossen. Ausgenommen sind Entscheide,
 welche den Ausstand von Richtern, Zwangsmittel nach §§ 117 ff.,
 Ordnungsstrafen sowie die Verweigerung der notwendigen oder amtlichen
 Verteidigung oder Vertretung betreffen.
+
+Zulässigkeit
+
+1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
+
+2/2007
+
+71
+
+312.1
 
 Zuständigkeit
 
@@ -3916,6 +3933,11 @@ Beschwerdegründe
 Einreichung
 
 Wirkung
+
+Verfahren,
+Entscheid
+
+Strafprozessordnung
 
 § 212
 Zuständig zur Beurteilung der Beschwerden sind:
@@ -3945,30 +3967,28 @@ wenn der Präsident der Beschwerdeinstanz es verfügt. Dieser kann vorsorgliche 
 2
 Neue Vorbringen sind entsprechend dem Berufungsverfahren gestattet.
 Anschlussbeschwerde ist nicht zulässig.
-1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
-
-72
-
-1/2007
-
-Strafprozessordnung
-
 § 216
 1
 Sofern die Beschwerde nicht offensichtlich unzulässig oder unbegründet
 erscheint, ist die Vernehmlassung der Vorinstanz und, wenn notwendig,
 der Gegenpartei einzuholen.
-2
+
+1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
+
+72
+
+2/2007
+
+Strafprozessordnung
+
+312.1
+
 Der Entscheid erfolgt auf Grund der Akten und allfälliger eigener
 Erhebungen.
 3
 Der Beschwerdeentscheid hat die angefochtene Verfügung aufzuheben,
 abzuändern oder zu bestätigen.
-
-312.1
-
-Verfahren,
-Entscheid
+2
 
 4. Wiederaufnahme des Verfahrens
 § 217
@@ -3982,13 +4002,13 @@ des Verurteilten herbeizuführen oder die Verurteilung eines Freigesprochenen zu
 3. wenn seit Erlass des rechtskräftigen Urteils ein Straferkenntnis
 ausgefällt wird, das mit dem früheren unvereinbar ist.
 § 218 1)
-1
-Die Wiederaufnahme kann von der Staatsanwaltschaft, der Jugendanwaltschaft oder vom Verurteilten verlangt werden. Zugunsten des
-Verurteilten können nach dessen Tod auch der Ehegatte, die Verwandten
-in gerader Linie oder die Geschwister darum nachsuchen.
+2)1 Die Wiederaufnahme kann von der Staatsanwaltschaft, der Jugendanwaltschaft oder vom Verurteilten verlangt werden. Zugunsten des
+Verurteilten können nach dessen Tod auch der Ehegatte, der Partner in
+eingetragener Partnerschaft, die Verwandten in gerader Linie oder die
+Geschwister darum nachsuchen.
 2
 Das Opfer kann die Wiederaufnahme im Rahmen von Artikel 8 Absatz 1
-litera c des Opferhilfegesetzes 2) verlangen.
+litera c des Opferhilfegesetzes 3) verlangen.
 
 Voraussetzungen
 
@@ -3998,9 +4018,13 @@ Legitimation
 
 1993.
 
-2) SR 312.5
+2) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni
 
-1/2007
+2007.
+
+3) SR 312.5
+
+2/2007
 
 73
 
@@ -4059,7 +4083,7 @@ statt.
 
 74
 
-1/2007
+2/2007
 
 Strafprozessordnung
 
@@ -4105,7 +4129,7 @@ eines Rechtsmittels eine Neubeurteilung nach Inkrafttreten dieses Gesetzes notwe
 3) 171.12
 4) Aufhebung bisherigen Rechtes, ABl. 1991, Seite 1595.
 
-1/2007
+2/2007
 
 75
 
@@ -4135,4 +4159,4 @@ durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 76
 
-1/2007
+2/2007
