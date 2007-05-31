@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2007-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20070114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20070114-de-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20070601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 23. Januar 2007)
+(Stand am 1. Juni 2007)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -336,31 +336,49 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 13. Dezember 20069
+Geltungsbereich am 1. Juni 20079
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Belize
 Bulgarien
+Dänemark
+Georgien
 Honduras
 Island
+Lettland
 Liechtenstein
-Niederlande1
+Monaco
+Niederlandea
 Niederländische Antillen
-Aruba2
+Arubab
 Norwegen
 Philippinen
 Schweiz
+Slowakei
+Tschechische Republik
 Ungarn
+Vereinigte Staaten
 
+3. April
+2007 B
 13. September 2006
+25. Mai
+2007
+19. März
+2007
 8. Dezember 2006
 4. August
 2006
+2. April
+2007
 24. August
 2006
+12. März
+2007
 13. Dezember 2006
 13. Dezember 2006
 13. Dezember 2006
@@ -370,34 +388,49 @@ Ungarn
 2006
 14. Juli
 2006
+30. Mai
+2007
+23. Mai
+2007
 15. November 2006
+8. März
+2007
 
+3. Oktober
+2007
 13. März
+2007
+25. November 2007
+19. September 2007
 8. Juni
+2007
 4. Februar
+2007
+2. Oktober
+2007
 24. Februar
+2007
+12. September 2007
 13. Juni
+2007
 13. Juni
+2007
 13. Juni
+2007
 14. Januar
+2007
 22. Februar
+2007
 14. Januar
+2007
+30. November 2007
+23. November 2007
 15. Mai
+2007
+8. September 2007
 
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-
-1
-2
+a
+b
 
 Für das Königreich in Europa.
 Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die
@@ -407,6 +440,6 @@ die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der N
 9
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 8

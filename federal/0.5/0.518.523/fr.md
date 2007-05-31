@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2007-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20070114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20070114-fr-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20070601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 23 janvier 2007)
+(Etat le 1er juin 2007)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -49,7 +49,7 @@ leurs Protocoles additionnels;
 entre l’usage protecteur et l’usage indicatif des signes distinctifs;
 RO 2007 189; FF 2006 1889
 1
-Art. 1 al. 1 de l'AF du 24 mars 2006 (RO 2007 185)
+Art. 1 al. 1 de l’AF du 24 mars 2006 (RO 2007 185)
 2
 RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 3
@@ -329,8 +329,7 @@ Art. 2
 
 Usage indicatif de l’emblème du troisième Protocole
 
-Incorporation
-selon l’art. 3
+Incorporation selon l’art. 3
 
 7
 
@@ -338,37 +337,53 @@ selon l’art. 3
 
 Protection des victimes de la guerre
 
-Champ d’application le 13 décembre 20068
+Champ d’application le 1er juin 20078
 Etats parties
 
 Ratification
 
+Belize
 Bulgarie
+Danemark
+Etats-Unis
+Géorgie
 Honduras
 Hongrie
 Islande
+Lettonie
 Liechtenstein
+Monaco
 Norvège
-Pays-Bas1
+Pays-Basa
 Antilles-néerlandaises
-Aruba2
+Arubab
 Philippines
+République tchèque
+Slovaquie
 Suisse
 
+3 avril
 13 septembre
+25 mai
+8 mars
+19 mars
 8 décembre
 15 novembre
 4 août
+2 avril
 24 août
+12 mars
 13 juin
 13 décembre
 13 décembre
 13 décembre
 22 août
+23 mai
+30 mai
 14 juillet
 
-1
-2
+a
+b
 
 8
 
@@ -376,30 +391,54 @@ Suisse
 
 Entrée en vigueur
 
+2007 A
+2006
+2007
+2007
+2007
+2006
+2006
+2006
+2007
+2006
+2007
 2006
 2006
 2006
 2006
 2006
-2006
-2006
-2006
-2006
-2006
+2007
+2007
 2006
 
+3 octobre
 13 mars
+25 novembre
+8 septembre
+19 septembre
 8 juin
 15 mai
 4 février
+2 octobre
 24 février
+12 septembre
 14 janvier
 13 juin
 13 juin
 13 juin
 22 février
+23 novembre
+30 novembre
 14 janvier
 
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
 2007
 2007
 2007
@@ -418,4 +457,4 @@ son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte
 le fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).

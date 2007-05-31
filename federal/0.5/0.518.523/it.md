@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocollo aggiuntivo dell' 8 dicembre 2005 alle Convenzioni di Ginevra del 12 agosto 1949 relativo all'adozione di un segno distintivo addizionale (Protocollo III)"
 lang: "it"
-version: "2007-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20070114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20070114-it-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20070601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Strumento di ratifica depositato dalla Svizzera il 14 luglio 2006
 Entrato in vigore per la Svizzera il 14 gennaio 2007
 
-(Stato 23 gennaio 2007)
+(Stato 1° giugno 2007)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -165,13 +165,13 @@ Art. 6
 Prevenzione e repressione degli abusi
 
 1. Le disposizioni delle Convenzioni di Ginevra e, ove necessario, i Protocolli
-aggiuntivi del 1977 che regolano la prevenzione e la repressione dell’utilizzo abu3
+aggiuntivi del 1977 che regolano la prevenzione e la repressione dell’utilizzo abusivo dei segni distintivi, si applicano in modo identico anche all’emblema del terzo
+3
 
 0.518.523
 
 Protezione delle vittime della guerra
 
-sivo dei segni distintivi, si applicano in modo identico anche all’emblema del terzo
 Protocollo. In particolare, le Alte Parti contraenti prendono le misure necessarie per
 prevenire e reprimere, in ogni circostanza, qualsiasi abuso dei segni distintivi menzionati negli articoli 1 e 2 e qualsiasi abuso della loro denominazione, unitamente al
 loro utilizzo doloso e all’utilizzo di qualsiasi simbolo o denominazione che ne
@@ -327,8 +327,7 @@ Art. 2
 
 Uso indicativo dell’emblema del terzo Protocollo
 
-Incorporazione
-secondo l’art. 3
+Incorporazione secondo l’art. 3
 
 7
 
@@ -336,58 +335,91 @@ secondo l’art. 3
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 13 dicembre 20069
+Campo d’applicazione il 1° giugno 20079
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Belize
 Bulgaria
+Ceca, Repubblica
+Danimarca
 Filippine
+Georgia
 Honduras
 Islanda
+Lettonia
 Liechtenstein
+Monaco
 Norvegia
-Paesi Bassi1
+Paesi Bassia
 Antille Olandesi
-Aruba2
+Arubab
+Slovacchia
+Stati Uniti
 Svizzera
 Ungheria
 
+3 aprile
 13 settembre
+23 maggio
+25 maggio
 22 agosto
+19 marzo
 8 dicembre
 4 agosto
+2 aprile
 24 agosto
+12 marzo
 13 giugno
 13 dicembre
 13 dicembre
 13 dicembre
+30 maggio
+8 marzo
 14 luglio
 15 novembre
 
 Entrata in vigore
 
+2007 A
+2006
+2007
+2007
+2006
+2007
+2006
+2006
+2007
+2006
+2007
 2006
 2006
 2006
 2006
-2006
-2006
-2006
-2006
-2006
+2007
+2007
 2006
 2006
 
+3 ottobre
 13 marzo
+23 novembre
+25 novembre
 22 febbraio
+19 settembre
 8 giugno
 4 febbraio
+2 ottobre
 24 febbraio
+12 settembre
 14 gennaio
 13 giugno
 13 giugno
 13 giugno
+30 novembre
+8 settembre
 14 gennaio
 15 maggio
 
@@ -402,9 +434,17 @@ Entrata in vigore
 2007
 2007
 2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
 
-1
-2
+a
+b
 
 Per il Regno in Europa.
 Il 1° gen. 1986 l’Isola di Aruba, che faceva parte delle Antille Olandesi, ha ottenuto
@@ -414,6 +454,6 @@ unicamente sulle relazioni di diritto costituzionale interne al Regno.
 9
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 8
