@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/77404/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/77409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
 
 125.12
 Gesetz über die Gerichtsorganisation
-Vom 13. März 1977 (Stand 1. Mai 2007)
+Vom 13. März 1977 (Stand 1. Juni 2007)
 
 Der Kantonsrat von Solothurn
 1
@@ -175,7 +175,7 @@ suchungsbeamten der Staatsanwaltschaft; )
 bis
 7
 b ) ... )
-d) alle Verbrechen und Vergehen und die damit zusammenhängenden
+c) alle Verbrechen und Vergehen und die damit zusammenhängenden
 Übertretungen, soweit der Staatsanwalt in der Anklage eine Geldstrafe, gemeinnützige Arbeit oder eine Freiheitsstrafe von nicht mehr als
 achtzehn Monaten, allenfalls verbunden mit Busse, einer ambulanten
 Massnahme nach Artikel 63 – 63b StGB oder einer anderen Massnahme
@@ -211,7 +211,7 @@ bis
 125.12
 satz 3 StGB angeklagt ist, für welche der Staatsanwalt eine der vorge1
 nannten Sanktionen beantragt; )
-e) die Friedensbürgschaft.
+d) die Friedensbürgschaft.
 2
 Hält der Amtsgerichtspräsident bei Anklagen nach Absatz 1 litera c eine
 Strafe oder Massnahme für angemessen, für die er nicht zuständig ist, so
@@ -850,35 +850,35 @@ oder durch Beschluss des Kantonsrates bezeichnete Gegenstände; )
 h) der Anstalten, des Arztes und des Vormundes nach den Vorschriften
 4
 des Einführungsgesetzes zur fürsorgerischen Freiheitsentziehung; )
-i) aller übrigen Verwaltungsbehörden, gegen die kein anderes ordentliches kantonales Rechtsmittel vorgesehen ist.
+i) aller übrigen Verwaltungsbehörden, gegen die kein anderes ordentliches kantonales Rechtsmittel vorgesehen ist;
+5
+j) der Solothurner Spitäler AG. )
 2
 Gegen die Kantonsrats- und Regierungsratswahlen kann nach Massgabe
-des Gesetzes über die politischen Rechte vom 22. September 19965) Be6
+des Gesetzes über die politischen Rechte vom 22. September 19966) Be7
 schwerde beim Verwaltungsgericht geführt werden. )
 § 50. c) Ausschluss
 1
-Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Kantonsrates und des Regierungsrates. Vorbehalten bleibt § 49 litera a, ferner § 52 Absatz 1 des Gesetzes über die Einfüh7
+Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Kantonsrates und des Regierungsrates. Vorbehalten bleibt § 49 litera a, ferner § 52 Absatz 1 des Gesetzes über die Einfüh8
 rung des ZGB vom 4. April 1954. )
 2
 Sie ist überdies nicht zulässig gegen Verfügungen der Departemente, der
-Vorsteher der Oberämter und der Gemeinden in folgenden Angelegenhei8
+Vorsteher der Oberämter und der Gemeinden in folgenden Angelegenhei9
 ten: )
-9
+10
 a) nach Gemeindegesetz und in bezug auf Gemeindereglemente; )
 b) nach der Gesetzgebung über die politischen Rechte; vorbehalten bleiben Beschwerden gegen die Kantonsrats- und Regierungsratswahlen
-10
+11
 (§ 49 Absatz 2); )
-c) in Aufenthalts- und Niederlassungssachen, ausgenommen in Angelegenheiten, in denen die Verwaltungsgerichtsbeschwerde an das Bun11
+c) in Aufenthalts- und Niederlassungssachen, ausgenommen in Angelegenheiten, in denen die Verwaltungsgerichtsbeschwerde an das Bun12
 desgericht offensteht; )
 d) im Nutzungsplan- und Landumlegungsverfahren sowie in bezug auf
 die Nutzung öffentlicher Sachen und die Unterschutzstellung nach der
-12
+13
 Gesetzgebung über den Natur- und Heimatschutz; )
 e) nach der Schulgesetzgebung;
-13
-f) nach der Bürgerrechtsgesetzgebung; )
 14
-g) in Militär- und Zivilschutzangelegenheiten; )
+f) nach der Bürgerrechtsgesetzgebung; )
 ________________
 1
 
@@ -919,6 +919,7 @@ ________________
 Buchstabe g Fassung nach § 35 DelG.
 § 49 Buchstabe h eingefügt durch § 36 Buchstabe d Ziff. 2 EG füF. Buchstabe h
 a.F. wird zu Buchstabe i.
+§ 49 Absatz 1 Buchstabe j eingefügt am 31. Januar 2007.
 BGS 113.111.
 § 49 Absatz 2 eingefügt am 28. Januar 2004 GpR.
 § 50 Absatz 1 Satz 2 Fassung vom 4. Mai 1997; BGS 211.1.
@@ -928,16 +929,17 @@ Buchstabe a zweite Satzhälfte neu.
 § 50 Absatz 2 Buchstabe c Fassung vom 4. Mai 1997.
 § 50 Absatz 2 Buchstabe d Fassung vom 4. Mai 1997.
 § 50 Absatz 2 Buchstabe f Fassung vom 24. September 2006 Bürgerrechtsgesetz.
-Buchstabe h a.F. neu Buchstabe g.
 
 125.12
 1
 
+g) in Militär- und Zivilschutzangelegenheiten; )
+2
 h) nach dem Gesetz über den öffentlichen Verkehr. )
 3
 In diesen Fällen ist die Beschwerde gegen Verfügungen und Entscheide
 der Departemente, der Vorsteher der Oberämter und der Gemeinden an
-2
+3
 den Regierungsrat gegeben. )
 § 51. d) Vorbehalt
 Wegen Rechtsverweigerung, Rechtsverzögerung oder Verletzung der
@@ -956,7 +958,7 @@ Sachverhaltes.
 Richtet sich die Verwaltungsgerichtsbeschwerde gegen Verfügungen und
 Entscheide von Beamten oder Behörden, die in der Sache als erste und
 einzige Instanz verfügt oder entschieden haben, kann überdies Unangemessenheit geltend gemacht werden, unter Vorbehalt der Grundsätze der
-3
+4
 Gemeindeautonomie. )
 3
 Mit Beschwerden gegen Nichtwiederwahlen (§ 200 Gemeindegesetz),
@@ -964,11 +966,11 @@ Entlassungen aus wichtigen Gründen (§ 200 Gemeindegesetz), Kündigungen defini
 bis
 (§ 18 Absatz 4 und § 27 Gesetz über das Staatspersonal), fristlose Kündigungen eines Dienstverhältnisses aus wichtigen Gründen (§ 28 Gesetz über
 das Staatspersonal)sowie gegen Entscheide der juristischen Prüfungskommission kann Unangemessenheit nicht geltend gemacht werden. Beschwerden gegen Disziplinarmassnahmen können in allen Fällen auch
-4
+5
 Unangemessenheit rügen. )
 1
 
-bis 5
+bis 6
 
 § 52 . ) f) Präsidialkompetenz
 Der Präsident des Verwaltungsgerichts entscheidet als Einzelrichter über
@@ -980,17 +982,21 @@ ________________
 1
 
 )
+)
 
 2
 
-)
-)
-)
-5
-)
 3
-4
 
+)
+)
+)
+6
+)
+4
+5
+
+Buchstabe h a.F. neu Buchstabe g.
 § 50 Absatz 2 Buchstabe h eingefügt durch § 17 ÖVG vom 27. September 1992;
 GS 92, 620.
 § 50 Absatz 3 Fassung vom 16. Mai 2006.
@@ -2531,6 +2537,7 @@ gilt § 122;
 - 24. September 2006 am 1. Januar 2006;
 - 16. Mai 2006 am 1. Januar 2007;
 - 28. Juni 2006 am 1. Januar 2007;
-- 6. Dezember 2006 am 1. Mai 2007.
+- 6. Dezember 2006 am 1. Mai 2007;
+- 31. Januar 2007 am 1. Juni 2007.
 
 35
