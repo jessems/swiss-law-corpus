@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "236.1"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/236.1-055.html"
+version: "2007-06-01"
+source: "https://zh.odat.ch/cc/236.1-057.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22953"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -208,17 +208,7 @@ Jede Person, die sich ausgewiesen hat, kann vom verantwortlichen Organ Auskunft 
 
 # V. Aufsicht
 
-###### § 21 Aufsichtsstelle – a. Kanton
-
-<sup>1</sup> Der Regierungsrat stellt als Aufsichtsstelle eine Beauftragte oder einen Beauftragten für den Datenschutz nach den Bestimmungen des Personalrechts an.[^3] Das Nähere regelt eine Verordnung[^4].
-
-<sup>2</sup> Die Aufsichtsstelle überwacht die Anwendung dieses Gesetzes durch öffentliche Organe.
-
-###### § 22 b. Gemeinden und öffentliche Einrichtungen
-
-<sup>1</sup> Mit Zustimmung des Regierungsrates können die Gemeinden und öffentlichen Einrichtungen eine eigene Aufsichtsstelle bestellen. Wo keine solche besteht, ist die kantonale Aufsichtsstelle für den Datenschutz zuständig.
-
-<sup>2</sup> Der Regierungsrat kann verlangen, dass Gemeinden und öffentliche Einrichtungen eine eigene Aufsichtsstelle bestellen.
+§§ 21 und 22.[^3]
 
 ###### § 23 Aufgaben
 
@@ -248,13 +238,13 @@ Die Aufsichtsstelle kann ungeachtet allfälliger Geheimhaltungspflichten bei öf
 
 ###### § 26 Strafbestimmung
 
-<sup>1</sup> Wer als beauftragte Person für das Bearbeiten von Personendaten ohne anders lautende ausdrückliche Ermächtigung des auftraggebenden Organs Personendaten für sich oder andere verwendet oder anderen bekannt gibt, wird mit Busse bestraft.[^5]
+<sup>1</sup> Wer als beauftragte Person für das Bearbeiten von Personendaten ohne anders lautende ausdrückliche Ermächtigung des auftraggebenden Organs Personendaten für sich oder andere verwendet oder anderen bekannt gibt, wird mit Busse bestraft.[^4]
 
 <sup>2</sup> Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.
 
 ###### § 27 Änderung bisherigen Rechts
 
-Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird wie folgt geändert: . . .[^6]
+Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird wie folgt geändert: . . .[^5]
 
 ###### § 28 Übergangsbestimmungen – a. Datensammlungen
 
@@ -274,13 +264,11 @@ Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird wie folgt geändert: . .
 
 ###### § 30 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^7].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^6].
 
 [^1]: OS 52, 452.
 [^2]: Fassung gemäss G vom 24. September 1995 (OS 53, 267). In Kraft seit 1. Januar 1999 (OS 54, 912)
-[^3]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^4]: LS 236.11.
-[^5]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^6]: Text siehe OS 52, 452.
-[^7]: In Kraft seit 1. Januar 1995 (OS 52, 990).
-[^8]: LS 432.1 f.
+[^3]: Aufgehoben durch G über die Information und den Datenschutz (IDG) vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Juni 2007 (OS 62, 136).
+[^4]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^5]: Text siehe OS 52, 452.
+[^6]: In Kraft seit 1. Januar 1995 (OS 52, 990).
