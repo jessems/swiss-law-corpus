@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "236.1"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/128824/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/128826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22953"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ g. Bekanntgeben: das Zugänglichmachen von Daten, wie das Einsichtgewähren, Wei
 h. Datensammlung: jeder Bestand von Daten, der so aufgebaut ist,
 dass die Daten nach den betroffenen Personen erschliessbar sind.
 
-1. 1. 07 - 55
+1. 7. 07 - 57
 
 1
 
@@ -133,7 +133,7 @@ ein besonders schützenswertes Interesse nachgewiesen wird.
 sie ein oder verbindet sie mit Auflagen, wenn
 a. wesentliche öffentliche Interessen oder offensichtlich schützenswerte Interessen einer betroffenen Person es verlangen oder
 
-1. 1. 07 - 55
+1. 7. 07 - 57
 
 3
 
@@ -193,9 +193,9 @@ Datenschutzgesetz
 
 § 14. 1 Nicht mehr benötigte Personendaten sind zu vernichten. Vernichtung
 2 Das verantwortliche Organ legt für jede Datensammlung fest, und Archivierung von
-wann die Personendaten zu vernichten sind.6
+wann die Personendaten zu vernichten sind.4
 Personendaten
-3 Vorbehalten bleiben die Bestimmungen über die Archivierung.6
+3 Vorbehalten bleiben die Bestimmungen über die Archivierung.4
 
 III. Registrierung von Datensammlungen
 § 15. 1 Das verantwortliche Organ führt ein öffentliches Register Register
@@ -222,7 +222,7 @@ eigenes zentrales Register der Datensammlungen führen oder vom
 Regierungsrat mit der Führung eines solchen Registers beauftragt
 werden.
 
-1. 1. 07 - 55
+1. 7. 07 - 57
 
 5
 
@@ -278,16 +278,7 @@ Datenschutzgesetz
 236.1
 
 V. Aufsicht
-§ 21. 1 Der Regierungsrat stellt als Aufsichtsstelle eine Beauf- Aufsichtsstelle
-tragte oder einen Beauftragten für den Datenschutz nach den Bestim- a. Kanton
-mungen des Personalrechts an.7 Das Nähere regelt eine Verordnung2.
-2 Die Aufsichtsstelle überwacht die Anwendung dieses Gesetzes
-durch öffentliche Organe.
-§ 22. 1 Mit Zustimmung des Regierungsrates können die Ge- b. Gemeinden
-meinden und öffentlichen Einrichtungen eine eigene Aufsichtsstelle und öffentliche
-bestellen. Wo keine solche besteht, ist die kantonale Aufsichtsstelle für Einrichtungen
-den Datenschutz zuständig.
-2 Der Regierungsrat kann verlangen, dass Gemeinden und öffentliche Einrichtungen eine eigene Aufsichtsstelle bestellen.
+§§ 21 und 22.6
 § 23. 1 Die Aufsichtsstelle
 Aufgaben
 a. überwacht die Anwendung der Vorschriften über den Datenschutz;
@@ -314,7 +305,12 @@ Natur der Angelegenheit oder besondere Geheimhaltungsvorschriften
 es erfordern.
 3 Die Schweigepflicht gilt auch nach Beendigung des Amts- oder
 Dienstverhältnisses.
-1. 1. 07 - 55
+
+VI. Straf- und Schlussbestimmungen
+§ 26. 1 Wer als beauftragte Person für das Bearbeiten von Per- Strafsonendaten ohne anders lautende ausdrückliche Ermächtigung des bestimmung
+auftraggebenden Organs Personendaten für sich oder andere verwendet oder anderen bekannt gibt, wird mit Busse bestraft.5
+2 Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.
+1. 7. 07 - 57
 
 7
 
@@ -322,19 +318,12 @@ Dienstverhältnisses.
 
 Datenschutzgesetz
 
-VI. Straf- und Schlussbestimmungen
-Strafbestimmung
-
-§ 26. 1 Wer als beauftragte Person für das Bearbeiten von Personendaten ohne anders lautende ausdrückliche Ermächtigung des
-auftraggebenden Organs Personendaten für sich oder andere verwendet oder anderen bekannt gibt, wird mit Busse bestraft.8
-2 Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.
-
 Änderung
 bisherigen
 Rechts
 
 § 27. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird
-wie folgt geändert: . . .5
+wie folgt geändert: . . .3
 
 Übergangsbestimmungen
 a. Datensammlungen
@@ -356,21 +345,20 @@ nach früherem Recht erledigt.
 
 Inkrafttreten
 
-§ 30. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens4.
+§ 30. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens2.
 
 1
 
 OS 52, 452.
-LS 236.11.
-3 LS 432.1 f.
-4 In Kraft seit 1. Januar 1995 (OS 52, 990).
-5 Text siehe OS 52, 452.
-6 Fassung gemäss G vom 24. September 1995 (OS 53, 267). In Kraft seit 1. Januar 1999 (OS 54, 912)
-7 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
-1999 (OS 55, 62).
-8 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
+In Kraft seit 1. Januar 1995 (OS 52, 990).
+3 Text siehe OS 52, 452.
+4 Fassung gemäss G vom 24. September 1995 (OS 53, 267). In Kraft seit 1. Januar 1999 (OS 54, 912)
+5 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+6 Aufgehoben durch G über die Information und den Datenschutz (IDG) vom
+12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Juni 2007
+(OS 62, 136).
 2
 
 8
