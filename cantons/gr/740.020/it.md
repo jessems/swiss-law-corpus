@@ -1,634 +1,491 @@
 ---
 jurisdiction: "GR"
 number: "740.020"
-title: "Ausführungsbestimmungen zum kantonalen Jagdgesetz"
+title: "Regierungsrätliche Jagdverordnung"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/42784/it"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/42791/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
 
-740.020 Disposizioni di attuazione della legge cantonale sulla caccia
-emanate dal Governo il 19 marzo 1990
-giusta l'art. 38 della legge cantonale sulla caccia del 4 giugno 1989 1
+740.020 Ordinanza governativa sulla caccia (OGC)
+emanata dal Governo il 27 marzo 2007
+visto l'art. 38 della legge cantonale sulla caccia del 4 giugno 1989 1
 I.
-
-Rilascio della licenza di caccia
-
 Art.
 
+Licenze di caccia
 1
 
-Licenza per la caccia alta e bassa, autorizzazione per cacce speciali
+Vigilanza e informazione
 
-1 Il titolare di una licenza per la caccia alta è autorizzato all'esercizio della caccia alta, della caccia d'agguato e con le
-
-trappole.
-2 Il titolare di una licenza per la caccia bassa è autorizzato all'esercizio della caccia bassa nonché della caccia d'agguato
-
-e con le trappole.
-2 Per l'esercizio delle cacce speciali ci si deve far rilasciare un'apposita autorizzazione. Il Governo regola i particolari
-nelle prescrizioni sull'esercizio della caccia.
-3
-
-2 3
-
+Il rilascio delle licenze avviene sotto la vigilanza dell'Ufficio per la caccia e la pesca dei Grigioni. Quest'ultimo fornisce
+agli uffici di rilascio delle licenze le necessarie istruzioni amministrative e provvede ad un'adeguata informazione dei
+cacciatori.
 Art.
 
-Rilascio di licenze: vigilanza, organizzazione, informazione
-
-1 Il rilascio di licenze avviene sotto la vigilanza dell'Ispettorato della caccia e della pesca 4 . Esso fornisce agli uffici
-
-competenti per il rilascio di licenze le necessarie istruzioni amministrative.
-5 L'Ispettorato della caccia e della pesca organizza il rilascio di licenze in accordo con l'Ufficio per questioni di polizia e
-di diritto civile provvede ad un'adeguata informazione dei cacciatori.
 2
 
-3 6
+Libretto per le licenze di caccia
+
+1 Il libretto per le licenze di caccia è personale e non trasmissibile. Esso contiene i dati personali, una fotografia formato
+
+passaporto e l'attestato di controllo dell'arma e dell'esame d'idoneità.
+2 I libretti per le licenze di caccia vengono di regola verificati ogni dieci anni ed eventualmente rinnovati. L'Ufficio per la
+
+caccia e la pesca dispone la verifica e la coordina con il controllo periodico delle armi.
+Art.
+
+3
+
+Uffici di rilascio delle licenze
+
+1 Le licenze di caccia possono essere acquistate presso l'Ufficio per questioni di polizia e di diritto civile oppure presso gli
+
+organi di vigilanza sulla caccia designati dall'Ufficio per la caccia e la pesca.
+2 Le licenze vengono rilasciate a partire dal 15 agosto.
 
 Art.
 
-Uffici per il rilascio, data del rilascio
+4
 
-1 Sono uffici competenti per il rilascio di licenze:
+Documentazione
 
+1 Al momento dell'acquisto della licenza devono essere presentati agli uffici di rilascio un documento d'identità valido, il
+
+libretto per le licenze di caccia e il certificato comprovante la stipulazione dell'assicurazione di responsabilità civile
+prescritta dalla legge. Deve inoltre essere inoltrato il modulo con la conferma firmata di proprio pugno che:
 a)
 
-7 l'Ufficio per questioni di polizia e di diritto civile;
+non sussistono motivi di rifiuto conformemente all'articolo 7 della legge cantonale sulla caccia2 e che
 
 b)
 
-gli organi di vigilanza designati dall'Ispettorato della caccia e della pesca 8 .
+il tiro della propria arma da caccia è stato aggiustato personalmente.
 
-2 Il rilascio di licenze avviene a partire dal 15 agosto.
+2 I cacciatori domiciliati in un comune grigionese devono inoltre confermare per iscritto sul modulo di essere domiciliati
 
-4 9
-
-Art.
-
-Annuncio per la caccia d'agguato o con le trappole
-
-Chi intende esercitare la caccia d'agguato o con le trappole, lo deve notificare precedentemente per iscritto al
-competente guardiano della selvaggina o guardacaccia indicando al massimo tre luoghi.
+nel Cantone dei Grigioni da tre mesi consecutivi.
 Art.
 
 5
 
-Documentazione
+Verifica dei dati
 
-Il richiedente deve allegare alla propria domanda i seguenti documenti:
-10 a)
+1 Se esiste il fondato sospetto che i dati non siano corretti, gli uffici di rilascio delle licenze possono richiedere la
 
-un valido documento d'identità, dal quale risulti il domicilio del richiedente;
+presentazione di ulteriore documentazione. Il rilascio della licenza viene negato fino al chiarimento della fattispecie.
+2 Su domanda degli interessati l'Ufficio per la caccia e la pesca emana una decisione sull'esistenza dei presupposti per il
 
-b)
-
-il libretto per le licenze di caccia;
-
-c)
-
-il certificato comprovante la stipulazione dell'assicurazione di responsabilità civile prescritta dalla legge;
-
-d)
-
-la dichiarazione firmata di proprio pugno che non sussistono motivi di esclusione.
-
+rilascio della licenza (decisione d'accertamento).
 Art.
 
-6 11
+6
 
-Verifica delle indicazioni
+Documenti
 
-1 Se sussiste un sospetto fondato che i dati personali non corrispondano o che vi siano motivi di esclusione ai sensi
-
-dell'articolo 7 della legge 12 , gli uffici di rilascio possono pretendere dal richiedente di presentare altra documentazione
-necessaria alla verifica delle indicazioni fornite.
-2
-
-13 Se vi è fondato motivo che il richiedente non sia autorizzato all'esercizio della caccia, il rilascio della licenza viene
-
-negato fino al chiarimento della fattispecie. L’Ispettorato della caccia e della pesca 14 emana su domanda
-dell’interessato una relativa decisione d’accertamento.
+Durante la caccia il cacciatore deve portare con sé il libretto per le licenze di caccia, la licenza di caccia e l'elenco degli
+abbattimenti ed esibirli su richiesta agli organi di vigilanza sulla caccia.
+II.
 Art.
-1
 
+Armi da caccia
 7
 
-Elenco dei titolari delle licenze
+Controllo delle armi
+1. Vigilanza e assicurazione di responsabilità civile
 
-15 Gli uffici competenti per il rilascio di licenze compilano un elenco dei titolari delle licenze. Essi mettono detto elenco
+1 La vigilanza sul controllo delle armi compete all'Ufficio per la caccia e la pesca. Esso designa le persone autorizzate al
 
-a disposizione dell'Ispettorato della caccia e della pesca 16 .
-
-2 ... 17
+controllo ed emana le istruzioni necessarie.
+2 Per lo svolgimento del controllo delle armi il Cantone stipula un'assicurazione di responsabilità civile.
 
 Art.
 
 8
 
-Libretto per le licenze
+2. Controllo e registrazione nel libretto per le licenze di caccia
 
-1 Il libretto per le licenze di caccia è personale e quindi non trasferibile. Esso contiene le generalità del titolare, una sua
+1 Le armi destinate alla caccia devono funzionare in modo ineccepibile e deve essere possibile mettere rispettivamente
 
-fotografia formato passaporto, come pure gli attestati sul controllo delle armi e sull'esame d'idoneità.
-2
+togliere la sicura. Prima di essere utilizzate devono essere controllate e registrate nel libretto per le licenze di caccia del
+cacciatore.
 
-18 Ogni 10 anni i libretti per le licenze vengono verificati e se del caso rinnovati. L'Ispettorato della caccia e della
-
-pesca 19 dispone la loro verifica e li conforma al controllo delle armi.
-9 20
+2 L'Ufficio per la caccia e la pesca dispone un controllo ogni dieci anni.
 
 Art.
 
-Tasse
+9
 
-Per tutti gli atti ufficiali nell'ambito del rilascio di una licenza o di un permesso di caccia viene riscossa una tassa di
-cancelleria una tantum di 20 franchi. Il rilascio di una licenza onoraria avviene senza riscossione di tasse. La tassa per il
-controllo di un'arma di caccia ammonta a 20 franchi.
-9bis 21
+Custodia di armi da caccia
 
+1 Il cacciatore deve portare con sé la propria arma da caccia quando lascia la zona di caccia.
+2 Fuori del periodo di caccia le armi da caccia e le trappole non possono essere custodite nella zona di caccia.
+
+III.
 Art.
 
-Rimborso di tasse per licenze
+Veicoli a motore e mezzi di trasporto pubblico
+10
 
-Le tasse per licenze sono rimborsate su richiesta, per quanto un cacciatore, prima dell'inizio della relativa caccia, non
-possa esercitare la caccia per motivi di forza maggiore. Circa le richieste decide l'Ispettorato della caccia e della
-pesca 22 .
-II.
+Utilizzo di veicoli a motore
+1. Principio
 
-Attrezzi per la caccia, mezzi di trasporto e mezzi ausiliari consentiti
-10 23
-
-Art.
-1
-
-a) Attrezzi per la caccia: controllo delle armi da caccia
-
-24 Le armi destinate alla caccia devono essere controllate sotto la vigilanza dell'Ispettorato della caccia e della
-
-pesca 25 e registrate nel libretto per le licenze intestato al cacciatore che le porta.
-2
-
-Ogni 10 anni le armi destinate alla caccia devono essere presentate. Le armi acquistate, modificate o riattate nel
-frattempo devono essere presentate prima di essere usate per la caccia
-3 Il Cantone stipula un'apposita assicurazione di responsabilità civile per l'effettuazione del controllo delle armi.
-4 L'ispettorato della caccia e della pesca emana le istruzioni necessarie per il controllo delle armi.
-
+Se l'arma da caccia viene portata con sé, durante la caccia alta e bassa è vietato l'utilizzo di veicoli a motore per
+l'esercizio della caccia.
 Art.
 
-11 26
+11
 
+2. Eccezioni
+a) Per recarsi nella zona di caccia
+
+1 I veicoli a motore possono essere utilizzati come segue per recarsi nella zona di caccia:
+
+a)
+
+fino all'interno di insediamenti contrassegnati da cartelli di località biancoazzurri o bianconeri;
+
+b)
+
+fino agli ospizi situati sui valichi;
+
+c)
+
+fino alle stazioni di valle, situate su strade federali o cantonali, di ferrovie di montagna, cabinovie, funivie o
+seggiovie;
+
+d)
+
+fino alle stazioni ferroviarie o alle fermate delle FFS, della FR e della MGB;
+
+e)
+
+fino ai capolinea di imprese di trasporto pubblico stradale (corse di autopostali, linee di autobus, ecc.) con corse che
+viaggiano tutto l'anno in base all'orario.
+
+2 Le regolamentazioni conformemente al capoverso 1 della presente disposizione valgono anche per l'utilizzo di veicoli a
+
+motore sul territorio extracantonale, se essi vengono parcheggiati allo scopo di esercitare la caccia nel Cantone dei
+Grigioni.
+3 Il Governo può designare parcheggi straordinari nelle prescrizioni per l'esercizio della caccia ed emanare
+
+regolamentazioni divergenti sull'utilizzo dei veicoli a motore.
 Art.
 
-12 27
+12
 
+b) Inizio della caccia, fine della caccia, trasporto di ungulati
+
+1 Il giorno prima dell'inizio della caccia, il giorno prima della ripresa della caccia dopo un'interruzione, il giorno della Festa
+
+federale di preghiera e quello della Festa di ringraziamento i cacciatori in assetto di caccia possono utilizzare a partire
+dalle ore 18:00 i veicoli a motore per recarsi nella zona di caccia o per ritornare con l'arma da caccia nei loro rifugi. I
+veicoli devono essere parcheggiati la sera stessa su un posteggio autorizzato.
+2 Prima di un giorno in cui non viene esercitata la caccia e alla fine della caccia alta o bassa i veicoli a motore possono
+
+essere utilizzati per rientrare a casa dopo gli orari ammessi per la caccia.
+3 I veicoli a motore possono essere utilizzati per il trasporto di ungulati abbattuti. Vi possono salire anche i membri del
+
+gruppo di cacciatori.
 Art.
 
-13 28
+13
 
+c) Eccezioni per cacciatori con gravi disabilità motorie
+
+1 Ai cacciatori con gravi disabilità motorie dirette possono essere concesse ulteriori eccezioni per l'utilizzo di veicoli a
+
+motore. Le relative domande devono essere inoltrate entro il 31 luglio del relativo anno all'Ufficio per la caccia e la pesca
+insieme ad un certificato medico.
+2 L'Ufficio decide in merito alle domande prima dell'inizio della caccia. Per garantire un regolare esercizio della caccia, le
+
+autorizzazioni possono essere vincolate a oneri e condizioni.
 Art.
 
-14 29
+14
 
+Utilizzo di mezzi di trasporto pubblico
+
+Per recarsi nella zona di caccia possono essere utilizzati i treni che viaggiano in base all'orario, le imprese di trasporto
+pubblico stradale (corse di autopostali, linee di autobus, ecc.), nonché le funivie per Feldis/Veulden, Landarenca e
+Braggio.
+IV.
 Art.
 
+Mezzi ausiliari
 15
 
-Trappole a trabocchetto
+Sci e racchette da neve
 
-1 Le trappole a trabocchetto devono essere contrassegnate con il nome di chi le tende.
-2 Esse devono essere controllate ogni mattina.
-3 La selvaggina rapace da pelo catturata può essere abbattuta con un'arma da fuoco portatile o con il fucile a pallini.
+1 L'utilizzo di sci e attrezzi simili a sci è vietato per l'esercizio della caccia, fatta eccezione per la caccia d'agguato e con
+
+le trappole.
+2 Le racchette da neve possono essere utilizzate per tutti i tipi di caccia.
 
 Art.
 
 16
 
-Custodia
+Elicottero e altre attrezzature per il volo
 
-1 Fuori del periodo di caccia le armi da caccia e le trappole non possono essere custodite nel territorio di caccia,
+1 L'utilizzo di elicotteri o di altre attrezzature per il volo (deltaplani, parapendii e simili) per scopi venatori è vietato.
+2 In casi eccezionali gli elicotteri possono essere utilizzati per il trasporto di ungulati previo consenso degli organi di
 
-soprattutto non negli alloggi sui maggesi e alpi.
-2 ... 30
-
+vigilanza sulla caccia.
 Art.
 
 17
 
-b) Mezzi di trasporto
+Campeggi e bivacchi
 
-1 I mezzi di trasporto motorizzati possono essere usati fino:
+1 Per l'esercizio della caccia il montaggio di tende e teli, nonché l'utilizzo di roulotte, camper o altri veicoli a motore per il
 
-a)
+pernottamento sono consentiti soltanto sui campeggi segnalati.
+2 Sono vietate le misure edilizie volte alla creazione di posti per dormire, nonché all'approntamento di depositi, scorte e
 
-all'interno degli abitati contrassegnati con cartelli biancoazzurri o bianconeri;
-
-b)
-
-agli ospizi situati sui valichi;
-
-c)
-
-alle stazioni di valle, situate sulle strade cantonali, delle ferrovie di montagna, cabinovie, funivie e seggiovie;
-
-d)
-
-31 alle stazioni ferroviarie o alle fermate delle FFS, della FR e della FO 32 ;
-
-e)
-
-al capolinea delle corse autopostali che portano a un centro abitato tutto l'anno.
-
-2 Se motivi di spazio o di traffico le richiedono, nelle prescrizioni per l'esercizio della caccia possono essere designati
-
-parcheggi straordinari.
-3 Resta riservata la regolamentazione contenuta nell'ordinanza sull'impiego dei cani da caccia. 33
-4 Le presenti disposizioni fanno stato anche per l'uso di mezzi di trasporto motorizzati su territorio extracantonale, se ciò
-
-avviene allo scopo di esercitare la caccia nel Cantone dei Grigioni.
+simili.
 Art.
 
 18
 
-Eccezioni
+Altri mezzi ausiliari vietati
 
-1 Il giorno prima dell'inizio della caccia, il Giorno federale di preghiera e il Giorno di ringraziamento per il raccolto i
+1 L'utilizzo di sensori di movimento, sensori ad infrarossi, barriere luminose, trappole fotografiche e telecamere di
 
-cacciatori in assetto di caccia a partire dalle ore 18.00 possono usare i mezzi di trasporto motorizzati per raggiungere il
-territorio di caccia. I veicoli devono essere parcheggiati la sera stessa su un posteggio autorizzato.
-2 I mezzi motorizzati possono essere usati per il trasporto di ungulati abbattuti. Vi possono salire anche i membri del
+sorveglianza, nonché di mezzi ausiliari designati come tali nel diritto federale è vietato per l'esercizio della caccia.
+2 Il Governo disciplina nelle prescrizioni per l'esercizio della caccia l'utilizzo di ricetrasmittenti e telefoni cellulari.
 
-gruppo di cacciatori.
 Art.
 
 19
 
-Elicotteri, congegni per il volo
+Autorizzazioni eccezionali
 
-1 L'uso di congegni per il volo (deltaplani, parapendio e simili) per la caccia è vietato.
-2 Gli elicotteri possono essere usati soltanto in via eccezionale per il trasporto di ungulati e dopo che è stato chiesto il
-
-permesso del guardiano della selvaggina o del guardacaccia.
+L'Ufficio per la caccia e la pesca rilascia le autorizzazioni eccezionali conformemente all'articolo 3 capoverso 1
+dell'ordinanza federale sulla caccia 3 . Esso allestisce anche l'elenco delle persone autorizzate.
+V.
 Art.
 
+Esercizio della caccia
 20
 
-c) Mezzi ausiliari: sci e racchette da neve
+Orari ammessi per la caccia
 
-1 È vietato usare e portare con sé durante la caccia sci o attrezzi simili a sci, fatta eccezione per la caccia d'agguato e
-
-con le trappole.
-2
-
-34 Nella caccia alta e bassa si può far uso di racchette da neve.
-
+Il Governo disciplina gli orari ammessi per la caccia nell'ambito delle prescrizioni per l'esercizio della caccia.
 Art.
 
-21 35
+21
 
+Comportamento dopo il tiro
+
+Dopo il tiro devono essere osservati attentamente il comportamento e la direzione di fuga dell'animale. Se la selvaggina
+non muore subito, si devono contrassegnare la propria ubicazione e il punto nel quale la selvaggina è stata colpita. In
+questo punto devono essere cercati con la dovuta accortezza i segni che hanno lasciato gli spari. Se questi ultimi non
+sono sufficienti per ritrovare l'animale, deve essere utilizzato un cane da traccia.
 Art.
 
 22
 
-Campeggi e bivacchi
+Assegnazione della preda
 
-1 Durante la caccia il montaggio di tende, l'uso di roulotte e simili sono limitati ai campeggi ufficiali.
-2 ... 36
+1 Se un animale viene colpito da più persone, esso spetta al cacciatore che gli ha inferto il primo colpo mortale.
+2 Se durante la caccia con cani la selvaggina viene abbattuta da cacciatori non partecipanti a questa caccia, essa spetta
 
-III.
-
-Controllo degli abbattimenti
+al conduttore del cane. Il cacciatore che ha abbattuto la selvaggina deve provvedere alla registrazione nell'elenco degli
+abbattimenti.
+3 In caso di ricerca il diritto alla preda viene meno soltanto quando la ricerca è interrotta.
 
 Art.
 
 23
 
-Accertamento degli abbattimenti
+Ricerca
+1. Zone di protezione della selvaggina
 
-1 Ogni abbattimento deve essere registrato immediatamente nell'apposito elenco. Prima di consegnare lo stesso il
+1 Se l'animale colpito si rifugia in una zona di protezione della selvaggina, il cacciatore che lo vede morire può entrare
 
-cacciatore deve confermare l'esattezza delle indicazioni fornite apponendovi la propria firma.
-2 ... 37
-3 ... 38
+nella zona per sventrare e trattare l'animale sul posto. Prima di portare via la preda devono essere informati gli organi di
+vigilanza sulla caccia.
+2 Se il cacciatore perde di vista la selvaggina prima che muoia, oltre alla propria ubicazione e al punto nel quale la
+
+selvaggina è stata colpita il tiratore deve contrassegnare anche il punto nel quale la stessa è entrata nella zona di
+protezione. La ricerca può essere iniziata soltanto una volta ottenuto il consenso degli organi di vigilanza sulla caccia.
+Art.
+
+24
+
+2. Parco nazionale svizzero
+
+Se la selvaggina colpita si rifugia nel Parco nazionale svizzero, deve esserne informata la direzione. È possibile entrare
+nel parco o iniziare la ricerca soltanto una volta ottenuto il consenso della direzione.
+
+VI.
+
+Protezione della selvaggina, misure di autodifesa, premi di abbattimento e di cattura
 
 Art.
 
-24 39
+25
 
-Consegna tardiva o mancata consegna di liste degli abbattimenti
+Protezione della selvaggina da disturbi
 
-In caso di consegna tardiva o di mancata consuma di liste degli abbattimenti gli uffici competenti per il rilascio di licenze
-e quelli addetti all'annuncio devono comunicare il fatto all'Ispettorato della caccia e della pesca 40 .
-Art.
-
-25 41
-
+Durante tutto l'anno è vietato l'utilizzo di luci orientabili, lampade alogene, riflettori e fonti luminose analoghe per la
+ricerca e l'osservazione della selvaggina.
 Art.
 
 26
 
-Selvaggina marcata
+Selvaggina malata, ferita o perita
 
-In caso di abbattimento di animali marcati o uccelli inanellati le marche, i collari o gli anelli devono essere consegnati
-all'Ispettorato della caccia e della pesca 42 .
+La selvaggina malata, ferita o perita deve essere notificata immediatamente agli organi di vigilanza sulla caccia.
 Art.
-IV.
 
-27 43
-Periodi di abbattimento, caccia, conforme ai principi venatori e autodenuncia
+27
 
+Imbalsamatura di animali protetti
+
+1 Chi intende imbalsamare animali di specie protette, deve farsi registrare presso l'Ufficio per la caccia e la pesca.
+2 Anche le dichiarazioni per l'imbalsamatura di specie protette elencate nell'articolo 5 capoverso 3 dell'ordinanza federale
+
+sulla caccia 4 devono essere presentate all'Ufficio.
 Art.
 
 28
 
-Periodi di abbattimento
+Marcatura di mammiferi e uccelli selvatici
 
-Durante la caccia si può sparare:
-a)
+1 L'Ufficio per la caccia e la pesca rilascia l'autorizzazione per la marcatura di mammiferi e uccelli cacciabili.
+2 L'Ufficio si esprime nei confronti delle autorità federali competenti anche in merito alla marcatura di mammiferi e uccelli
 
-44 nel mese di settembre:
-
-dalle ore 06.30 fino alle 20.30
-fino al 20 settembre compreso
-dalle 06.30 fino alle 20.00
-a partire dal 21 settembre
-
-b)
-
-45 nel mese di ottobre
-
-dalla 07.30 alle 19.00
-durante l'estate
-dalle 06.30 alle 18.30
-durante l'inverno;
-
-c)
-
-nel mese di novembre
-
-dalle 07.00 alle 17.00;
-
-d)
-
-nel mese di dicembre
-
-dalle 07.30 alle 16.00;
-
-e)
-
-durante la caccia d'agguato
-
-dalle 17.00 alle 07.00.
-
+protetti.
 Art.
 
 29
 
-Comportamento dopo il tiro
+Misure di autodifesa
 
-Dopo il tiro si devono osservare attentamente il comportamento dell'animale e la direzione nella quale esso fugge. Se la
-selvaggina non stramazza sul posto, si deve cercarla accuratamente. Il cacciatore deve contrassegnare chiaramente la
-propria ubicazione e il punto nel quale la selvaggina è stata colpita, cercando sullo stesso con la dovuta accortezza i
-segni che gli spari hanno lasciato. Se quest'ultimi sono poco idonei a rintracciare la selvaggina, egli deve richiedere un
-bracco da sangue. Il diritto alla preda si estingue al momento in cui si rinuncia alla ricerca.
+1 Previa informazione degli organi di vigilanza sulla caccia i proprietari di fondi e gli affittuari possono catturare o
+
+abbattere volpi, tassi, martore e gatti domestici inselvatichiti se questi si spingono fino agli edifici abitativi o rurali oppure
+vi penetrano.
+2 Colombacci, tortore dal collare orientale, merli, cesene, ghiandaie, gazze,
+
+cornacchie nere e grigie, corvi imperiali,
+storni, nonché passeri europei e mattugia possono essere catturati o abbattuti soltanto se ciò si rivela necessario per
+proteggere orti o colture agricole.
+3 Animali catturati o abbattuti devono essere notificati immediatamente al guardiano della selvaggina o al guardacaccia
+
+competente.
 Art.
 
-30 46
+30
 
-Assegnazione della preda
+Premi di abbattimento e di cattura
 
-1 Se un animale viene colpito da due o più cacciatori, esso appartiene a quello che gli ha inferto il primo colpo mortale.
-2 Se nell'esercizio della caccia con cani la selvaggina è abbattuta da uno dei cacciatori non partecipanti a questa caccia,
+1 I comuni possono versare premi per l'abbattimento o la cattura di tassi, volpi, nonché di martore e faine.
+2 Essi disciplinano i presupposti per la concessione di premi di abbattimento e di cattura ed eseguono il necessario
 
-la selvaggina abbattuta appartiene al cacciatore che conduce il cane. Colui che ha abbattuto la selvaggina deve
-provvedere alla registrazione nell'elenco degli abbattimenti.
+controllo sugli abbattimenti e sulle catture effettuate.
+VII.
+
+Polizia della caccia
+
 Art.
 
-31 47
+31
 
+Funzione degli organi ufficiali di vigilanza sulla caccia
+
+1 I compiti e le competenze degli organi di vigilanza sulla caccia ai sensi dell'articolo 44 capoverso 1 della legge
+
+cantonale sulla caccia 5 si conformano alla legge cantonale sulla giustizia penale 6 .
+2 Gli organi di vigilanza sulla caccia devono denunciare in particolare tutte le contravvenzioni alla legislazione sulla
+
+caccia di cui vengono a conoscenza, procedere ai primi accertamenti in caso di sospetto di un'azione punibile, rilevare e
+assicurare le prove del reato, nonché adottare tutte le misure urgenti per scoprire l'autore del reato.
+3 Essi sono autorizzati in particolare a farsi mostrare i documenti sulla caccia, controllare i veicoli, esaminare il contenuto
+
+di zaini, carnieri e mezzi di trasporto, nonché a sequestrare la selvaggina abbattuta illegalmente e le armi, gli attrezzi da
+caccia e i mezzi ausiliari utilizzati illegalmente.
 Art.
 
-32 48
+32
 
-Ricerca nelle zone di protezione della selvaggina
+Cani randagi
 
-1 Se un capo di selvaggina colpito si rifugia in una zona di protezione della selvaggina, il cacciatore che lo vede
+1 I cani che si aggirano senza sorveglianza nelle zone di passaggio della selvaggina seguendone le tracce, dandole la
 
-stramazzare può penetrare nella zona dopo aver deposto la propria arma per sventrarlo e metterlo al sicuro sul luogo
-stesso. Egli non potrà tuttavia portar via la preda prima di aver informato il competente guardiano della selvaggina o
-guardacaccia.
-2 Se il cacciatore perde di vista la selvaggina prima che stramazzi, oltre alla propria ubicazione e il punto dove è stato
+caccia o sbranandola sono considerati cani randagi.
+2 I cani possono essere abbattuti soltanto da guardiani della selvaggina e guardacaccia se hanno ripetutamente sbranato
 
-sparato sulla selvaggina egli dovrà contrassegnare il punto nel quale la stessa è entrata nella zona di protezione. La
-ricerca potrà essere effettuata soltanto con l'accompagnamento o il consenso di un guardiano della selvaggina o
-guardacaccia.
-3 Se la selvaggina ferita ripara nel Parco nazionale svizzero, deve essere informata la direzione del Parco. La ricerca
-
-potrà essere ripresa solo con il benestare della direzione.
+una o più volte selvaggina.
 Art.
 
-33 49
+33
 
 Autodenuncia
 
-1 Un'autodenuncia ai sensi dell'articolo 15 della legge sulla caccia 50 sussiste se il cacciatore esterna il proprio proposito
+1 Un'autodenuncia ai sensi dell'articolo 15 capoverso 3 della legge cantonale sulla caccia 7 sussiste se il cacciatore
 
-con il suo comportamento. Egli deve registrare l'abbattimento nell'apposito elenco con l'annotazione «da denunciare»,
-sventrare la selvaggina a regola d'arte e sporgere immediatamente denuncia a un guardiano della selvaggina o
-guardacaccia.
+esterna il proprio proposito con il suo comportamento. L'abbattimento deve subito essere registrato nell'apposito elenco
+con l'annotazione "autodenuncia", la selvaggina deve essere sventrata a regola d'arte e la denuncia deve essere sporta
+immediatamente agli organi di vigilanza sulla caccia.
+2 Se sussistono dubbi sulla cacciabilità dell'animale abbattuto, l'abbattimento deve essere registrato nell'apposito elenco
 
-2 Se sussistono dubbi sulla cacciabilità, egli dovrà registrare l'abbattimento con l'annotazione «per il controllo»,
-
-presentando immediatamente la preda al controllo del competente guardiano della selvaggina o guardacaccia.
+con l'annotazione "controllo". Per il resto fa stato il capoverso 1 della presente disposizione.
 Art.
 
 34
 
-Perizia
+Valutazione della cacciabilità
+1. Perizia
 
-1 Se la decisione del guardiano della selvaggina o del guardacaccia viene impugnata, l'Ispettorato della caccia e della
-
-pesca 51 richiede una perizia.
-2 Per l'assunzione delle spese fanno stato le disposizioni della legge sulla giustizia penale 52 .
-
-V.
-
-Protezione della selvaggina, malattie della selvaggina e protezione dai disturbi
-
+Se gli organi di vigilanza sulla caccia giudicano la selvaggina abbattuta non cacciabile e questa decisione non viene
+accettata, l'Ufficio per la caccia e la pesca richiede una perizia su domanda scritta del cacciatore.
 Art.
 
 35
 
-Selvaggina perita, malattie
+2. Spese
 
-1 La selvaggina perita, ferita o ammalata deve essere notificata immediatamente a un organo di sorveglianza della
+1 Se la selvaggina viene giudicata cacciabile, il Cantone si assume le spese per l'allestimento della perizia.
+2 Se in base alla perizia la selvaggina è stata abbattuta illegalmente e questo risultato viene accettato, il cacciatore deve
 
-caccia.
-2 ... 53
+assumersi le spese.
+3 Se la valutazione della cacciabilità viene eseguita da un'autorità giudiziaria, essa decide sull'assunzione delle spese.
 
 Art.
 
 36
 
-Gatti inselvatichiti e cani randagi
+Rimborso del valore
 
-1 I gatti che si trattengono a una distanza di oltre 500 m dalla più vicina casa abitata o stalla occupata, sono considerati
+1 Il rimborso del valore viene stabilito dall'autorità penale conformemente all'articolo 52 capoverso 2 della legge
 
-inselvatichiti e possono essere abbattuti durante ogni tipo di caccia. I guardiani della selvaggina e i guardacaccia devono
-abbattere i gatti inselvatichiti anche al di fuori del periodo venatorio.
-2 I cani che vagano senza sorveglianza nelle zone di passaggio della selvaggina seguendone le tracce, dandole la
+cantonale sulla caccia 8 .
+2 Se della selvaggina abbattuta illegalmente è già stata utilizzata in seguito ad un'azione punibile oppure se questa non
 
-caccia o sbranandola, sono considerati cani che cacciano di frodo. Essi possono essere abbattuti dai guardiani della
-selvaggina o dai guardiacaccia, se hanno ripetutamente cacciato di frodo e sbranato selvaggina.
-3
+può essere presentata per altri motivi, deve essere rimborsato il valore di un animale vivo equivalente.
+VIII.
 
-54 Il giudice può disporre l'eliminazione di cani che cacciano di frodo.
+Disposizioni finali
 
 Art.
 
-36a 55
+37
 
-Protezione della selvaggina da
+Abrogazione del diritto previgente
 
-Durante tutto l'anno è vietato utilizzare luci orientabili, alogene, riflettori e analoghe fonti luminose artificiali per la ricerca
-e l'osservazione della selvaggina.
-VI.
-Art.
-
-Ricerca scientifica
-37 56
-
-Marcatura di mammiferi e uccelli selvatici
-
-L'autorizzazione alla marcatura di mammiferi e uccelli cacciabili è rilasciata dall'Ispettorato della caccia e della pesca 57 .
-Esso si esprime nei confronti del competente ufficio federale anche in merito alla marcatura di mammiferi e uccelli
-protetti.
-VII.
-
-Disposizioni diverse
-
+Sono abrogate le disposizioni di attuazione della legge cantonale sulla caccia del 19 marzo 1990 9 .
 Art.
 
 38
 
-Imbalsamatura di animali protetti
-
-1 Chi intende imbalsamare animali di specie protette ai sensi dell'articolo 5 dell'ordinanza federale sulla caccia 58 , deve
-
-farsi registrare presso l'Ispettorato della caccia e della pesca 59 .
-2 Quest'ultimo è pure competente per autorizzare eccezioni nel commercio di animali imbalsamati vecchi e restaurati.
-
-Art.
-
-39
-
-Polizia della caccia
-a) Compiti
-
-1 Le persone obbligate d'ufficio a svolgere funzioni di polizia della caccia, devono denunciare tutte le contravvenzioni alla
-
-legislazione sulla caccia di cui vengono a conoscenza.
-2 La Polizia cantonale, i guardiani della selvaggina e i guardacaccia devono adottare le misure idonee a scoprirne
-
-l'autore e ad accertare la fattispecie nonché a prevenire altri danni.
-Art.
-
-40
-
-b) Competenze
-
-1 La Polizia cantonale, i guardiani della selvaggina e i guardacaccia cantonali sono soprattutto autorizzati a farsi mostrare
-
-la licenza di caccia, a sequestrare la selvaggina, le armi e gli attrezzi da caccia e a esaminare il contenuto di zaini,
-carnieri e mezzi di trasporto. Se il sospetto appare sufficientemente fondato, con il consenso delle autorità competenti
-essi sono autorizzati a perquisire locali e arredamenti.
-
-2 La procedura si conforma alla legge cantonale sulla giustizia penale. 60
-3 Le armi e gli attrezzi da caccia sequestrati devono essere custoditi all'attenzione del giudice.
-4 La selvaggina sequestrata deve essere utilizzata ad opera dei guardiani della selvaggina e dei guardacaccia. I trofei
-
-devono essere sequestrati a titolo di precauzione.
-Art.
-
-41 61
-
-c) Autorizzazioni d'esecuzione
-
-Le autorizzazioni d'eccezione ai sensi dell'articolo 3 capoverso 1 dell'ordinanza federale sulla caccia 62 sono rilasciate
-dall'Ispettorato della caccia e della pesca 63 . Questo tiene anche l'elenco delle persone aventi diritto.
-Art.
-
-42
-
-Registro delle denunce
-
-1 Gli organi addetti alla sorveglianza della caccia devono rimettere all'Ispettorato della caccia e della pesca 64 una copia
-
-di ogni denuncia per contravvenzione alle norme sulla caccia.
-2 L'Ispettorato della caccia e della pesca tiene un registro delle denunce e della loro evasione giudiziaria. Su richiesta
-
-vengono trasmessi agli uffici di circondario degli estratti del registro.
-Art.
-
-43 65
-
-Art.
-
-44
-
-Risarcimento
-
-1 ... 66
-2 ... 67
-3 Se il capo non è reperibile, a titolo di risarcimento deve essere versato il possibile ricavo oppure quello di un animale di
-
-peso medio nonché il valore del trofeo.
-4 Chi caccia di frodo fuori del periodo di caccia deve versare come risarcimento il controvalore di un capo di selvaggina
-
-vivo equivalente.
-5 L'Ispettorato della caccia e della pesca 68 accerta i prezzi degli animali vivi e dei trofei nonché gli annuali prezzi di
-
-mercato.
-Art.
-
-45 69
-
-VIII.
-
-Disposizioni finali e transitorie 70
-
-Art.
-
-46 71
-
-Art.
-
-47
-
-1
-
-Rimedi legali
-
-72 Le decisioni dell'Ispettorato cantonale della caccia e della pesca 73 possono essere impugnate con gravame di
-
-diritto amministrativo ai sensi dell'articolo 15 sgg. della legge sulla procedura nelle pratiche amministrative e
-costituzionali (LPAC) 74 presso il Dipartimento costruzioni, trasporti e foreste.
-2 Contro le decisioni del Dipartimento può essere interposto gravame al Governo giusta l'articolo 15 sgg. LPAC 75 .
-
-Art.
-
-48 76
-
-Art.
-
-49 77
-
 Entrata in vigore
 
-1 Le presenti disposizioni di attuazione entrano in vigore il 1o maggio 1990.
-2 A tal data sono abrogate le disposizioni di attuazione della legge cantonale sulla caccia del 13 maggio 1974. 78
-
+La presente ordinanza entra in vigore il 1° giugno 2007.
 Note finali
 1
 
@@ -636,310 +493,33 @@ CSC 740.000
 
 2
 
-Testo giusta DG del 5 lug. 1994
+CSC 740.000
 
 3
 
-Testo giusta DG del 17 dic. 1996
+RS 922.01
 
 4
 
-Ora Ufficio per la caccia e la pesca
+RS 926.01
 
 5
 
-Testo giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla riorganizzazione e alla
+CSC 740.000
 
-nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005.
 6
 
-Introduzione giusta DG del 17 dic. 1996
+CSC 350.000
 
 7
 
-Testo giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla riorganizzazione e alla
-nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005.
+CSC 740.000
 
 8
 
-Ora Ufficio per la caccia e la pesca
+CSC 740.000
 
 9
 
-Testo giusta DG del 27 ott. 1998
-
-10
-
-Testo giusta DG del 5 lug. 1994
-
-11
-
-Testo giusta DG del 5 lug. 1994
-
-12
-
-CSC 740.000
-
-13
-
-Testo giusta DG del 17 dic. 1994
-
-14
-
-Ora Ufficio per la caccia e la pesca
-
-15
-
-Testo giusta DG del 17 dic. 1996
-
-16
-
-Ora Ufficio per la caccia e la pesca
-
-17
-
-Abrogazione giusta DG del 17 dic. 1996
-
-18
-
-Testo giusta DG del 27 ott. 1998
-
-19
-
-Ora Ufficio per la caccia e la pesca
-
-20
-
-Testo giusta DG del 27 ott. 1998
-
-21
-
-Introduzione giusta DG del 27 ott. 1998
-
-22
-
-Ora Ufficio per la caccia e la pesca
-
-23
-
-Testo giusta DG del 27 ott. 1998
-
-24
-
-Testo giusta DG del 10 ago. 2004; entra in vigore il 1° set. 2004
-
-25
-
-Ora Ufficio per la caccia e la pesca
-
-26
-
-Abrogazione giusta DG del 27 ott. 1998
-
-27
-
-Abrogazione giusta DG del 27 ott. 1998
-
-28
-
-Abrogazione giusta DG del 27 ott. 1998
-
-29
-
-Abrogazione giusta DG del 27 ott. 1998
-
-30
-
-Abrogazione giusta DG del 27 ott. 1998
-
-31
-
-Testo giusta DG del 17 dic. 1996
-
-32
-
-Ora Matterhorn-gotthard-Bahn
-
-33
-
-CSC 740.350
-
-34
-
-Testo giusta DG del 27 ott. 1998
-
-35
-
-Abrogazione giusta DG del 27 ott. 1998
-
-36
-
-Abrogazione giusta DG del 27 ott. 1998
-
-37
-
-Abrogazione giusta DG del 27 ott. 1998
-
-38
-
-Abrogazione giusta DG del 17 dic. 1996
-
-39
-
-Testo giusta DG del 17 dic. 1996
-
-40
-
-Ora Ufficio per la caccia e la pesca
-
-41
-
-Abrogazione giusta DG del 27 ott. 1998
-
-42
-
-Ora Ufficio per la caccia e la pesca
-
-43
-
-Abrogazione giusta DG del 27 ott. 1998
-
-44
-
-Testo giusta DG del 25 giu. 2002
-
-45
-
-Testo giusta DG del 17 dic. 1996
-
-46
-
-Testo giusta DG del 27 ott. 1998
-
-47
-
-Abrogazione giusta DG del 27 ott. 1998
-
-48
-
-Testo giusta DG del 27 ott. 1998
-
-49
-
-Testo giusta DG del 27 ott. 1998
-
-50
-
-CSC 740.000
-
-51
-
-Ora Ufficio per la caccia e la pesca
-
-52
-
-CSC 350.000
-
-53
-
-Abrogazione giusta DG del 27 ott. 1998
-
-54
-
-Introduzione giusta DG del 27 ott. 1998
-
-55
-
-Introduzione giusta DG dell’11 ago. 1998
-
-56
-
-Testo giusta DG del 27 ott. 1998
-
-57
-
-Ora Ufficio per la caccia e la pesca
-
-58
-
-RS 922.01
-
-59
-
-Ora Ufficio per la caccia e la pesca
-
-60
-
-CSC 350.000
-
-61
-
-Testo giusta DG del 27 ott. 1998
-
-62
-
-RS 922.01
-
-63
-
-Ora Ufficio per la caccia e la pesca
-
-64
-
-Ora Ufficio per la caccia e la pesca
-
-65
-
-Abrogazione giusta DG del 10 ago. 2004; entra in vigore il 1° set. 2004
-
-66
-
-Abrogazione giusta DG del 10 ago. 2004; entra in vigore il 1° set. 2004
-
-67
-
-Abrogazione giusta DG del 10 ago. 2004; entra in vigore il 1° set. 2004
-
-68
-
-Ora Ufficio per la caccia e la pesca
-
-69
-
-Abrogazione giusta DG del 27 ott. 1998
-
-70
-
-Testo giusta DG del 17 dic. 1996
-
-71
-
-Abrogazione giusta DG del 27 ott. 1998
-
-72
-
-Testo giusta DG del 17 dic. 1996
-
-73
-
-Ora Ufficio per la caccia e la pesca
-
-74
-
-CSC 370.500
-
-75
-
-CSC 370.500
-
-76
-
-Abrogazione giusta DG del 27 ott. 1998
-
-77
-
-Finora art. 48, giusta DG del 17 dic. 1996 diventa art. 49
-
-78
-
-AGS 1974, 449
+AGS 1990, 2274 e modifiche giusta AGS 1994, 3057; AGS 1995, 3270; AGS 1996, 3775; AGS 1998, 4143; AGS 1998, 4284
+e AGS FUC 2004, 2780
