@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.121"
 title: "Verordnung über die Teilprüfungen der Fähigkeitsprüfung für die Jagd und die Bedingungen für den Prüfungserfolg"
 lang: "fr"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/27843/fr"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/27848/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5962"
 format: "pdf"
 ---
@@ -40,18 +40,22 @@ côté la cible doit venir
 – Coups d’essai : pas autorisés
 – Doublés : pas autorisés
 – Touchés : segment avant (tête) et/ou segment central tombé ;
-
+b) Cibles « pigeons d’argile » (plateaux standard)
 1
 
 Examen pour chasseurs, épreuves et conditions de réussite – O
 
 922.121
 
-b) Cibles « pigeons d’argile » (plateaux standard)
-– Trajectoires variées imprévisibles
-– Lancer des plateaux sur ordre du tireur
-– Grenaille : 2,5 mm (N° 7,5) ; charge maximale : 32 grammes
-– Nombre de plateaux : au maximum 10 ; après 4 touchés, le tir
+–
+–
+–
+–
+
+Trajectoires variées imprévisibles
+Lancer des plateaux sur ordre du tireur
+Grenaille : 2,5 mm (N° 7,5) ; charge maximale : 32 grammes
+Nombre de plateaux : au maximum 10 ; après 4 touchés, le tir
 est terminé
 – Position : debout libre, épaulement libre
 – Doublés : autorisés
@@ -81,6 +85,7 @@ consultation de la commission d’examen.
 2 Les candidats doivent se conformer aux directives données par le Service,
 les personnes qui organisent les épreuves, les examinateurs et les experts.
 3 Le Service règle les contestations qui peuvent surgir durant les épreuves.
+
 2
 
 Examen pour chasseurs, épreuves et conditions de réussite – O
@@ -140,19 +145,19 @@ répéter cette épreuve.
 d’épreuves pratiques.
 Art. 11
 1 Les résultats des épreuves sont communiqués par écrit au candidat par le
-
 Service, dans un délai de trois semaines.
 2 Les dispositions de l’article 21 du règlement du 10 mai 1999 concernant
-
 l’examen d’aptitude pour chasseurs demeurent réservées.
 II. Activités de protection
 Art. 12
-1 Chaque candidat doit consacrer cinquante heures au minimum aux
+Chaque candidat doit consacrer cinquante heures au minimum aux
 activités de protection énumérées à l’article 10 du règlement du 10 mai
 1999 concernant l’examen d’aptitude pour chasseurs.
 2 Le Service fixe, après consultation de la commission d’examen, les tâches
 obligatoires, le nombre minimal d’heures à accomplir pour chaque tâche et
 le nombre maximal d’heures qui peut être reconnu pour chaque tâche.
+1
+
 Art. 13
 1 Les heures consacrées aux activités de protection doivent être attestées
 par les personnes autorisées ou les associations reconnues par le Service.
@@ -194,7 +199,7 @@ Les candidats à l’examen complémentaire concernant la chasse avec l’arme
 – Touchés : il y a touché lorsque le coup atteint le « 10 », le « 9 » ou
 le « 8 » ; chaque touché donne droit à 1 point.
 2. Maniement de l’arme et mesures de sécurité
-Manipulation d’une arme à canon rayé, donnant droit à 1 point au
+Manipulation d’une arme à canon rayé, donnant droit à 8 points au
 maximum.
 
 5
@@ -208,15 +213,19 @@ Art. 16
 canton de Fribourg sont admis. Les armes doivent être en bon état ; les
 experts refusent toute arme dangereuse ou dont le fonctionnement est
 douteux.
-2 Les candidats doivent se munir de la munition nécessaire adaptée à l’arme
-qu’ils utilisent.
+2 Les candidats doivent se munir de la munition nécessaire adaptée à
+l’arme qu’ils utilisent.
 Art. 17
-Les articles 3, 5, 6, 7, 8, 10 et 11 de la présente ordonnance s’appliquent à
+Les articles 3, 5, 6, 7, 8 et 11 de la présente ordonnance s’appliquent à
 l’examen complémentaire.
 Art. 18
-L’examen complémentaire est réputé réussi lorsque le candidat obtient 6
-points au total à l’ensemble des disciplines, dont, au minimum, 5 points au
-tir.
+L’examen complémentaire est réputé réussi lorsque le candidat obtient 5
+points au tir et 6 points au maniement de l’arme.
+Art. 18a
+Le candidat qui n’atteint pas 5 points au tir ou/et 6 points au maniement de
+l’arme peut répéter ces disciplines une seule fois, lors de la même session
+d’examen complémentaire. Le cas échéant, il doit répéter les deux
+disciplines.
 V. Responsabilité civile
 Art. 19
 1 Les candidats sont assurés contre les dommages dont ils pourraient être
@@ -226,6 +235,13 @@ et les épreuves de l’examen d’aptitude.
 à la charge des candidats.
 3 Les candidats à l’examen complémentaire sont dispensés de cette
 assurance s’ils sont déjà assurés personnellement.
+
+6
+
+Examen pour chasseurs, épreuves et conditions de réussite – O
+
+922.121
+
 VI. Dispositions finales
 Art. 19a
 1 Pour les personnes visées par l’article 23 du règlement du 10 mai 1999
@@ -234,12 +250,6 @@ comprend les disciplines suivantes :
 1. Tir sur cibles « chamois », « chevreuil », « sanglier », « renard »
 Selon les dispositions de l’article 15 de la présente ordonnance.
 2. Maniement de l’arme et mesures de sécurité
-6
-
-Examen pour chasseurs, épreuves et conditions de réussite – O
-
-922.121
-
 Selon les dispositions de l’article 15 de la présente ordonnance.
 3. Estimation de distances et identification d’animaux
 Le candidat doit identifier des animaux naturalisés (selon la liste
@@ -252,8 +262,12 @@ d’autres instruments optiques et d’appareils électroniques de mesure de
 distances est interdite.
 Cette épreuve donne droit à 4 points au maximum.
 2 Cet examen complémentaire est réputé réussi lorsque le candidat obtient
-8 points au total à l’ensemble des épreuves, dont, au minimum, 5 points au
-tir.
+5 points au tir, 6 points au maniement de l’arme et 2 points à l’estimation
+de distances et identification d’animaux.
+3 Le tir et le maniement de l’arme peuvent être répétés conformément à
+l’article 18a de la présente ordonnance. L’estimation de distances et
+l’identification d’animaux ne peuvent pas être répétées lors de la même
+session d’examen complémentaire.
 Art. 20
 Le règlement du 12 juin 1989 concernant les épreuves et les conditions de
 réussite de l’examen d’aptitude pour chasseurs (RSF 922.121) est abrogé.
@@ -264,3 +278,9 @@ Art. 21
 et imprimée en livrets.
 
 7
+
+Examen pour chasseurs, épreuves et conditions de réussite – O
+
+922.121
+
+8
