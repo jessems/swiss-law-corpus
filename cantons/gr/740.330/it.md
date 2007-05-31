@@ -1,360 +1,99 @@
 ---
 jurisdiction: "GR"
 number: "740.330"
-title: "Kantonale Verordnung über die Regulierung der Steinwildbestände"
+title: "Kantonale Steinwildverordnung"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/42563/it"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/42569/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8013"
 format: "pdf"
 ---
 
-740.330 Ordinanza cantonale sulla regolazione degli effettivi degli stambecchi (OCRS)
-emanata dal Governo il 21 giugno 1994
-in base all'art. 11 dell'ordinanza federale sulla regolazione degli effettivi degli stambecchi del 30 aprile 1990 1 e all'art. 38
-della legge cantonale sulla caccia del 4 giugno 1989 2
+740.330 Ordinanza cantonale sugli stambecchi (OCStam)
+emanata dal Governo il 27 marzo 2007
+visti gli art. 21c e 38 della legge cantonale sulla caccia del 4 giugno 1989 1
 I.
-
-Rilevamento degli effettivi e provvedimenti regolativi
-
 Art.
 
+Disposizioni generali
 1
 
-Designazione delle singole colonie di stambecchi
+Colonie di stambecchi
 
-1 Nel Cantone dei Grigioni vengono designate le seguenti colonie di stambecchi:
+1 Nel Cantone dei Grigioni vengono definite le seguenti colonie di stambecchi:
 
-1.
+a)
 
-Albris
+Albris;
 
-2.
+b)
 
-Julier
+Julier;
 
-3.
+c)
 
-Flüela – Rätikon
+Flüela-Rätikon;
 
-4.
+d)
 
-Macun – Terza – Sesvenna
+Macun-Terza-Sesvenna;
 
-5.
+e)
 
-Umbrail
+Umbrail;
 
-6.
+f)
 
-Rothorn – Weissfluh – Hochwang
+Rothorn-Weissfluh-Hochwang;
 
-7.
+g)
 
-Safien – Rheinwald – Adula – Mesocco
+Safien-Rheinwald-Adula-Mesocco;
 
-8.
+h)
 
-Oberalp – Tödi – Calanda
+Oberalp-Tödi-Calanda.
 
-2 ... 3
+2 L'Ufficio per la caccia e la pesca può catturare e trasferire stambecchi.
 
 Art.
 
 2
 
-Rilevamento degli effettivi e provvedimenti regolativi
+Rilevamento degli effettivi e pianificazione degli abbattimenti
 
-1 L'Ispettorato della caccia e della pesca 4 rileva gli effettivi nelle singole colonie, allestisce i piani di abbattimento ed
+1 L'Ufficio per la caccia e la pesca rileva gli effettivi nelle singole colonie, allestisce i piani di abbattimento, effettua il
 
-effettua i controlli degli abbattimenti.
-2 Il Dipartimento costruzioni, trasporti e foreste notifica i dati alle autorità federali competenti e sottopone alla
-
-Confederazione per l'approvazione i piani di abbattimento.
-3 ... 5
-
-II.
-
-Annuncio
+controllo degli abbattimenti e comunica i dati necessari alle autorità federali competenti.
+2 Il Dipartimento costruzioni, trasporti e foreste sottopone per approvazione alla Confederazione i piani di abbattimento.
 
 Art.
 
 3
 
-Uffici dove annunciarsi
+Donazione e vendita di stambecchi
 
-6 I cacciatori che intendono esercitare la caccia allo stambecco, devono annunciarsi esibendo il libretto per le licenze di
-caccia presso l'Ufficio per questioni di polizia e di diritto civile oppure presso gli organi di vigilanza sulla caccia designati
-dall'Ispettorato della caccia e della pesca 7 . Il termine di annuncio viene pubblicato sul Foglio Ufficiale Cantonale
-dall'Ispettorato della caccia e della pesca.
-1
-
-2 ... 8
+1 Il Governo può donare o vendere stambecchi.
+2 Il prezzo per la vendita di un animale vivo ammonta al massimo a 3 000 franchi.
 
 Art.
 
 4
 
-Diritto di annunciarsi
+Tasse di licenza e di abbattimento
 
-1 Hanno diritto di annunciarsi i cacciatori che:
-
-a)
-
-hanno esercitato almeno per 5 anni la caccia alta grigione;
-
-b)
-
-non hanno mai partecipato alla caccia allo stambecco oppure in base alla pubblicazione sul Foglio Ufficiale
-Cantonale possono riannunciarsi.
-
-2 Annunciandosi il cacciatore conferma di consegnare al Cantone i capi abbattuti, se i criteri d'assegnazione per
-
-l'abbattimento non sono adempiti.
-Art.
-
-5
-
-Sorteggio
-
-Se entro il termine fissato vengono inoltrati più annunci di quelli necessari per il piano di abbattimento, decide il
-sorteggio. I cacciatori esclusi verranno presi in considerazione negli anni successivi.
-III.
-
-Istruzione
-
-Art.
-
-6
-
-Corso d'introduzione
-
-L'Ispettorato della caccia e della pesca 9 istruisce i cacciatori. Il corso d'introduzione è obbligatorio per i cacciatori
-autorizzati a partecipare.
-IV.
-Art.
-
-Autorizzazione
-7 10
-
-Uffici di rilascio
-
-L'autorizzazione all'esercizio della caccia allo stambecco è rilasciata dall'Ufficio per questioni di polizia e di diritto civile
-oppure dagli organi addetti alla sorveglianza della caccia designati dall'Ispettorato della caccia e della pesca 11 .
-Art.
-
-8
-
-Documenti
-
-1 Al momento di acquistare l'autorizzazione si devono presentare agli uffici di rilascio i seguenti documenti:
+1 La tassa di licenza per l'esercizio della caccia allo stambecco ammonta a 200 franchi.
+2 Per ogni stambecco abbattuto vengono riscosse le seguenti tasse di abbattimento:
 
 a)
 
-un documento d'identità valido, da cui risulti il domicilio del richiedente, il libretto per le licenze di caccia e il
-certificato attestante l'assicurazione di responsabilità civile prevista dalla legge;
+femmine
+
+fr. 160.–
 
 b)
 
-la conferma firmata di proprio pugno che non vi sono motivi d'esclusione ai sensi dell'articolo 7 della legge
-cantonale sulla caccia 12 ;
-
-c)
-
-la conferma scritta dell'Ispettorato della caccia e della pesca 13 che il cacciatore in questione ha partecipato al
-corso d'introduzione.
-
-2 L'esclusione dal diritto di esercitare la caccia vale anche per la caccia allo stambecco.
-
-Art.
-
-9
-
-Verifica dei dati
-
-1 Se vi è fondato dubbio dell'esistenza di un motivo d'esclusione ai sensi dell'articolo 7 della legge cantonale sulla
-
-caccia 14 , gli uffici di rilascio possono esigere dal candidato la produzione di ulteriori documenti per verificare i dati.
-2
-
-15 Se vi è un fondato dubbio che il candidato non è autorizzato all’esercizio della caccia, il rilascio dell’autorizzazione
-
-viene negato fino alla delucidazione della fattispecie. Su domanda dell’interessato l’Ispettorato della caccia e della
-pesca 16 emana una relativa decisione d’accertamento.
-V.
-
-Caccia allo stambecco
-
-Art.
-
-10 17
-
-Art.
-
-11
-
-Durata della caccia
-
-La caccia allo stambecco si svolge nel mese di ottobre. Essa dura di regola dal 4 al 24 del mese.
-Art.
-
-12
-
-Caccia
-1. Principi
-
-1 A ogni cacciatore viene assegnata una femmina non allattante e un maschio della classe giovani, media o vecchia. La
-
-femmina deve essere abbattuta prima del maschio.
-2 Al fine di mantenere in singole colonie la struttura naturale rispetto all’età e al sesso, il contingente da abbattere può
-
-essere modificato conformemente ai piani di abbattimento approvati.
-3 Se il contingente da abbattere non viene raggiunto, esso decade. Gli abbattimenti mancanti vengono effettuati dagli
-
-organi di sorveglianza della caccia.
-Art.
-
-13
-
-2. Differenziazione dei maschi per classi d’età
-
-I maschi vengono suddivisi per età nelle seguenti classi:
-a)
-
-classe giovani A:
-
-maschi di uno e due anni
-
-b)
-
-classe giovani B:
-
-maschi di uno-tre anni
-
-c)
-
-classe giovani C:
-
-maschi di quattro e cinque anni
-
-d)
-
-classe media:
-
-maschi di sei-dieci anni
-
-e)
-
-classe vecchia:
-
-maschi di undici anni e più
-
-Art.
-
-14
-
-3. Assegnazione dei maschi ai cacciatori
-
-1 I maschi vengono assegnati ai cacciatori come segue:
-
-a)
-
-classe giovani A:
-
-cacciatori di 25-29 anni
-
-b)
-
-classe giovani B:
-
-cacciatori di 30-44 anni
-
-c)
-
-classe giovani C:
-
-cacciatori di 45-54anni
-
-d)
-
-classe media:
-
-maschi di sei-dieci anni
-
-e)
-
-classe vecchia:
-
-cacciatori di 55 anni e più anziani
-
-2 Se per gli abbattimenti nelle singole classi d’età si è annunciato un numero troppo esiguo di cacciatori, si può tenere
-
-conto di quelli delle annate immediatamente seguenti.
-3 I cacciatori ai quali è già stato assegnato un maschio della classe media o vecchia, in caso di rinnovata partecipazione
-
-a questo genere di caccia devono ricominciare con l’abbattere un maschio della classe giovani B.
-Art.
-
-15
-
-Svolgimento della caccia
-1. Organizzazione
-
-1 L’assegnazione dei cacciatori alle singole colonie avviene ad opera dell’Ispettorato della caccia e della pesca 18 . Gli
-
-organi di sorveglianza assegnano a loro volta ai cacciatori il territorio in cui cacciare.
-2 La caccia allo stambecco si svolge sotto la direzione e il controllo degli organi di sorveglianza.
-
-Art.
-
-16
-
-2. Disposizioni speciali
-a) Principio
-
-Riservato l’articolo 17 della presente ordinanza per l’esercizio della caccia allo stambecco fanno stato le medesime
-disposizioni valide per la caccia alta.
-Art.
-
-17
-
-b) Eccezioni
-
-1 È vietata la caccia a battuta.
-2 Le funivie ed i veicoli a motore possono essere usati per recarsi nel territorio di caccia.
-
-Art.
-
-18
-
-3. Presentazione e controllo
-
-1 Gli stambecchi abbattuti devono essere presentati agli organi di sorveglianza della caccia. Se i capi corrispondono ai
-
-criteri di assegnazione, vengono ceduti al cacciatore dopo versamento della tassa di abbattimento.
-2 La valutazione della cacciabilità dei capi abbattuti, che secondo la costituzione fisica e la struttura delle corna sono
-
-sviluppati in modo anormale, avviene ad opera dell’Ispettorato della caccia e della pesca 19 .
-Art.
-
-19
-
-Tasse
-
-1 La tassa per l’autorizzazione ad esercitare la caccia allo stambecco ammonta a 200 franchi.
-2
-
-20 La tassa di abbattimento ammonta per:
-
-a)
-
-una femmina
-
-a fr. 160.–
-
-b)
-
-maschi di tre-cinque anni
+maschi da uno fino a tre anni
 
 c)
 
@@ -364,75 +103,270 @@ d)
 
 maschi di sei e più anni
 
-a fr. 160.–
-a fr. 400.–
+fr. 160.–
+fr. 400.–
 
-a fr. 660.–
+fr. 660.–
 
-3 In caso di capi ammalati e feriti la tassa di abbattimento si conforma alle possibilità di utilizzazione dell’animale.
+3 In caso di animali ammalati e feriti la tassa di abbattimento si conforma alla possibilità di utilizzazione dell'animale e al
 
-VI.
+valore del trofeo.
+II.
 Art.
 
-Cattura e trasferimento
+Iscrizione alla caccia allo stambecco
+5
+
+Pubblicazione
+
+L'Ufficio per la caccia e la pesca pubblica l'avviso nel Foglio ufficiale cantonale.
+Art.
+
+6
+
+Iscrizione
+
+1 I cacciatori che intendono esercitare la caccia allo stambecco devono iscriversi presentando il libretto per le licenze di
+
+caccia presso l'Ufficio per questioni di polizia e di diritto civile oppure presso gli organi di vigilanza sulla caccia designati
+dall'Ufficio per la caccia e la pesca.
+
+2 Possono iscriversi i cacciatori che:
+
+a)
+
+hanno esercitato la caccia alta grigionese per almeno cinque anni;
+
+b)
+
+non hanno mai partecipato alla caccia allo stambecco oppure possono iscriversi di nuovo in base alla
+pubblicazione.
+
+In caso di nuova iscrizione si presuppone che il cacciatore abbia preso parte di nuovo per almeno cinque anni alla caccia
+alta grigionese dopo l'ultima caccia allo stambecco.
+Art.
+
+7
+
+Diritto di partecipazione
+
+1 Il numero dei cacciatori aventi diritto di partecipare alla caccia si basa sul numero di stambecchi da abbattere
+
+annualmente.
+2 Hanno la precedenza i cacciatori che partecipano per la prima volta alla caccia allo stambecco. In secondo luogo
+
+vengono presi in considerazione i cacciatori che hanno già esercitato una o più volte la caccia allo stambecco.
+3 Se entro il termine vengono inoltrate più iscrizioni di quelle necessarie per realizzare il piano di abbattimento, si decide
+
+tramite sorteggio.
+III.
+Art.
+
+Acquisto della licenza di caccia
+8
+
+Uffici di rilascio
+
+La licenza per l'esercizio della caccia allo stambecco può essere acquistata presso l'Ufficio per questioni di polizia e di
+diritto civile oppure presso gli organi di vigilanza sulla caccia designati dall'Ufficio per la caccia e la pesca.
+Art.
+
+9
+
+Documentazione
+
+Al momento dell'acquisto della licenza di caccia devono essere presentati agli uffici di rilascio un documento d'identità
+valido, il libretto per le licenze di caccia, il certificato comprovante la stipulazione dell'assicurazione di responsabilità
+civile prescritta dalla legge e la conferma relativa alla partecipazione al corso d'introduzione. Deve inoltre essere inoltrato
+il modulo con la conferma firmata di proprio pugno che:
+a)
+
+non sussistono motivi di rifiuto conformemente all'articolo 7 della legge cantonale sulla caccia2 ;
+
+b)
+
+il tiro dell'arma utilizzata per la caccia alta è stato aggiustato personalmente.
+
+Art.
+
+10
+
+Verifica dei dati
+
+1 Se esiste il fondato sospetto che i dati non siano corretti, gli uffici di rilascio delle licenze possono richiedere la
+
+presentazione di ulteriore documentazione. Il rilascio della licenza viene negato fino al chiarimento della fattispecie.
+2 Su domanda degli interessati l'Ufficio per la caccia e la pesca emana una decisione sull'esistenza dei presupposti per il
+
+rilascio della licenza (decisione d'accertamento).
+IV.
+Art.
+
+Caccia allo stambecco
+11
+
+Istruzione
+
+1 L'Ufficio per la caccia e la pesca istruisce i cacciatori che partecipano alla caccia allo stambecco. Questi sono tenuti a
+
+frequentare il corso d'introduzione.
+2 La partecipazione al corso viene confermata per iscritto dall'Ufficio per la caccia e la pesca.
+
+Art.
+
+12
+
+Periodi di caccia
+
+1 La caccia allo stambecco si svolge nel mese di ottobre. Essa dura per ogni cacciatore al massimo 20 giorni.
+2 L'esercizio della caccia è vietato nel giorno della Festa grigionese di ringraziamento per il raccolto (terza domenica di
+
+ottobre).
+Art.
+
+13
+
+Caccia allo stambecco
+1. Principio
+
+1 A ogni cacciatore viene assegnato l'abbattimento di una femmina non allattante e di un maschio della classe giovane,
+
+media o anziana. La femmina deve essere abbattuta prima del maschio.
+2 Al fine di mantenere nelle singole colonie la struttura naturale per quanto riguarda l'età e il sesso, il contingente di
+
+abbattimento può essere modificato in base ai piani di abbattimento approvati.
+
+3 Se il contingente di abbattimento non viene realizzato, esso decade. Gli abbattimenti mancanti possono venire eseguiti
+
+dagli organi di vigilanza sulla caccia.
+Art.
+
+14
+
+2. Differenziazione dei maschi per classi d'età
+
+I maschi vengono suddivisi per età nelle seguenti classi:
+a)
+
+classe giovane A:
+
+maschi di uno e due anni;
+
+b)
+
+classe giovane B:
+
+maschi da uno fino a tre anni;
+
+c)
+
+classe giovane C:
+
+maschi di quattro e cinque anni;
+
+d)
+
+classe media:
+
+maschi da sei fino a dieci anni;
+
+e)
+
+classe anziana:
+
+maschi di undici e più anni.
+
+Art.
+
+15
+
+3. Assegnazione dei maschi
+
+1 I maschi vengono assegnati ai cacciatori come segue:
+
+a)
+
+classe giovane A:
+
+cacciatori da 24 fino a 29 anni;
+
+b)
+
+classe giovane B:
+
+cacciatori da 30 fino a 44 anni;
+
+c)
+
+classe giovane C:
+
+cacciatori da 45 fino a 54 anni;
+
+d)
+
+classe media ed anziana:
+
+cacciatori di 55 anni e più anziani.
+
+2 Se per gli abbattimenti in singole classi d'età sono pervenute troppe poche iscrizioni, possono essere considerati i
+
+cacciatori delle classi seguenti.
+3 In caso di rinnovata partecipazione alla caccia allo stambecco, ai cacciatori ai quali in una caccia precedente è già
+
+stato attribuito un maschio della classe media o anziana deve essere attribuito l'abbattimento di un maschio della classe
+giovane A.
+Art.
+
+16
+
+Svolgimento della caccia allo stambecco
+1. Organizzazione
+
+L'assegnazione dei cacciatori alle singole colonie viene eseguita dall'Ufficio per la caccia e la pesca. Gli organi di
+vigilanza sulla caccia assegnano ai cacciatori la zona in cui cacciare.
+Art.
+
+17
+
+2. Presentazione e controllo
+
+1 Gli stambecchi abbattuti devono essere presentati agli organi di vigilanza sulla caccia. Se i capi corrispondono ai criteri
+
+di assegnazione, questi vengono lasciati al cacciatore.
+2 La valutazione della cacciabilità dei capi abbattuti che presentano uno sviluppo anormale per quanto riguarda la
+
+costituzione fisica e la struttura delle corna avviene in base alle direttive dell'Ufficio per la caccia e la pesca.
+Art.
+
+18
+
+3. Disposizioni speciali
+
+1 Le funivie e i veicoli a motore possono essere utilizzati per recarsi nella zona di caccia.
+2 Sono vietate le battute di caccia. Per quanto la presente ordinanza non stabilisca diversamente, per l'esercizio della
+
+caccia allo stambecco si applicano per il resto le disposizioni valide per la caccia alta.
+V.
+Art.
+
+Disposizioni finali
+19
+
+Abrogazione del diritto previgente
+
+È abrogata l'ordinanza cantonale sulla regolazione degli effettivi degli stambecchi (OCRS) del 21 giugno 1994 3 .
+Art.
+
 20
-
-Cattura e trasferimento
-
-1 L’Ispettorato della caccia e della pesca 21 può organizzare catture e trasferimenti.
-2 Il prezzo di vendita di un capo ammonta a 3000 franchi. Il Governo può cedere stambecchi anche sottoforma di regalo.
-
-VII.
-
-Disposizioni penali e di tutela giuridica
-
-Art.
-
-21
-
-Contravvenzioni
-
-Le contravvenzioni alla presente ordinanza vengono punite ai sensi dell’articolo 47 sgg. della legge cantonale sulla
-caccia 22 .
-Art.
-1
-
-22
-
-Tutela giuridica
-
-23 Le decisioni dell’Ispettorato cantonale della caccia e della pesca 24 possono essere impugnate giusta l’articolo 15
-
-sgg. della legge sulla procedura nelle pratiche amministrative e costituzionali (LPAC) 25 con gravame di diritto
-amministrativo al Dipartimento costruzioni, trasporti e foreste.
-2 Contro decisioni del Dipartimento si può inoltrare ricorso al Governo ai sensi dell’articolo 15 sgg. LPAC.
-
-VIII.
-
-Disposizioni finali 26
-
-Art.
-
-23 27
-
-Art.
-
-24 28
-
-Abrogazione del diritto finora vigente
-
-Il regolamento per la cura degli stambecchi nel Cantone dei Grigioni del 13 marzo 1989 29 viene abrogato.
-Art.
-
-25 30
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° gennaio 1995.
+La presente ordinanza entra in vigore il 1° giugno 2007.
 Note finali
+
 1
 
-RS 922.27
+CSC 740.000
 
 2
 
@@ -440,114 +374,4 @@ CSC 740.000
 
 3
 
-Abrogazione giusta DG del 27 ott. 1998
-
-4
-
-Ora Ufficio per la caccia e la pesca
-
-5
-
-Abrogazione giusta DG del 27 ott. 1998
-
-6
-
-Testo giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla riorganizzazione e alla
-nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005.
-
-7
-
-Ora Ufficio per la caccia e la pesca
-
-8
-
-Abrogazione giusta DG del 17 dic. 1996
-
-9
-
-Ora Ufficio per la caccia e la pesca
-
-10
-
-Testo giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla riorganizzazione e alla
-nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005.
-
-11
-
-Ora Ufficio per la caccia e la pesca
-
-12
-
-CSC 740.000
-
-13
-
-Ora Ufficio per la caccia e la pesca
-
-14
-
-CSC 740.000
-
-15
-
-Testo giusta DG del 17 dic. 1996
-
-16
-
-Ora Ufficio per la caccia e la pesca
-
-17
-
-Abrogazione giusta DG del 27 ott. 1998
-
-18
-
-Ora Ufficio per la caccia e la pesca
-
-19
-
-Ora Ufficio per la caccia e la pesca
-
-20
-
-Testo giusta DG del 16 set. 2003; entrato in vigore il 1° gen. 2004
-
-21
-
-Ora Ufficio per la caccia e la pesca
-
-22
-
-CSC 740.000
-
-23
-
-Testo giusta DG del 17 dic. 1996
-
-24
-
-Ora Ufficio per la caccia e la pesca
-
-25
-
-CSC 370.500
-
-26
-
-Testo giusta DG del 17 dic. 1996
-
-27
-
-Abrogazione giusta DG del 27 ott. 1998
-
-28
-
-Finora art. 23, giusta DG del 17 dic. 1996 diviene art. 24
-
-29
-
-AGS 1989, 2129 (non tradotto in italiano)
-
-30
-
-Finora art. 24, giusta DG del 17 dic. 1996 diviene art. 25
+AGS 1994, 3075 e modifiche AGS 1996, 3780: AGS 1998, 4291 e AGS FUC 2003, 3954

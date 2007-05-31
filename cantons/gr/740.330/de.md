@@ -1,358 +1,93 @@
 ---
 jurisdiction: "GR"
 number: "740.330"
-title: "Kantonale Verordnung über die Regulierung der Steinwildbestände"
+title: "Kantonale Steinwildverordnung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/42563/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/42569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8013"
 format: "pdf"
 ---
 
-740.330 Kantonale Verordnung über die Regulierung der Steinwildbestände (KVRS)
-Gestützt auf Art. 11 der Bundesverordnung über die Regulierung von Steinbockbeständen vom 30. April 1990 1 und auf
-Art. 38 des kantonalen Jagdgesetzes vom 4. Juni 1989 2
-von der Regierung erlassen am 21. Juni 1994
+740.330 Kantonale Steinwildverordnung (KStV)
+Gestützt auf Art. 21c und Art. 38 des kantonalen Jagdgesetzes vom 4. Juni 1989 1
+von der Regierung erlassen am 27. März 2007
 I.
-
-Bestandeserhebungen und Regulierungsmassnahmen
-
 Art.
 
+Allgemeine Bestimmungen
 1
 
-I. Bezeichnung der Steinwildkolonien
+Steinwildkolonien
 
 1 Im Kanton Graubünden werden folgende Steinwildkolonien bezeichnet:
 
-1.
-
-Albris
-
-2.
-
-Julier
-
-3.
-
-Flüela-Rätikon
-
-4.
-
-Macun-Terza-Sesvenna
-
-5.
-
-Umbrail
-
-6.
-
-Rothorn-Weissfluh-Hochwang
-
-7.
-
-Safien-Rheinwald-Adula-Mesocco
-
-8.
-
-Oberalp-Tödi-Calanda
-
-2 ...
-
-3
-
-Art.
-
-2
-
-Bestandeserhebungen und Regulierungsmassnahmen
-
-1 Das Jagd- und Fischereiinspektorat 4 erhebt die Bestände in den einzelnen Kolonien, erstellt die Abschusspläne und
-
-führt die Abschusskontrolle durch.
-2 Das Bau-, Verkehrs- und Forstdepartement meldet die Angaben den zuständigen Bundesbehörden und unterbreitet die
-
-Abschusspläne dem Bund zur Genehmigung.
-3 ...
-
-5
-
-II.
-
-Anmeldung
-
-Art.
-1
-
-3
-
-Anmeldestellen
-
-6 Jäger, welche die Steinwildjagd ausüben wollen, haben sich unter Vorweisung des Jagdpatentbüchleins beim Amt für
-
-Polizeiwesen und Zivilrecht oder bei den vom Jagd- und Fischereiinspektorat 7 bezeichneten Jagdaufsichtsorganen
-anzumelden. Die Anmeldefrist wird vom Jagd- und Fischereiinspektorat im kantonalen Amtsblatt publiziert.
-2 ...
-
-Art.
-
-8
-
-4
-
-Anmeldeberechtigung
-
-1 Zur Anmeldung sind Jäger berechtigt, die:
-
 a)
 
-mindestens 5 Jahre die Bündner Hochjagd ausgeübt haben;
+Albris;
 
 b)
 
-noch nie an der Steinwildjagd teilgenommen haben oder sich aufgrund der Ausschreibung im kantonalen Amtsblatt
-erneut anmelden dürfen.
-
-2 Mit der Anmeldung bestätigt der Jäger, erlegtes Steinwild dem Kanton abzugeben, wenn die Zuteilungskriterien zum
-
-Abschuss nicht erfüllt sind.
-Art.
-
-5
-
-Auslosung
-
-Gehen innert Frist mehr Anmeldungen ein, als zur Erfüllung des Abschussplanes erforderlich, entscheidet das Los. Die
-ausgeschiedenen Jäger werden in den nachfolgenden Jahren berücksichtigt.
-III.
-
-Instruktion
-
-Art.
-
-6
-
-Einführungskurs
-
-Das Jagd- und Fischereiinspektorat 9 instruiert die Jäger. Der Einführungskurs ist für die teilnahmeberechtigten Jäger
-obligatorisch.
-IV.
-Art.
-
-Bewilligung
-7 10
-
-Ausgabestellen
-
-Die Bewilligung zur Ausübung der Steinwildjagd kann beim Amt für Polizeiwesen und Zivilrecht oder bei den vom Jagdund Fischereiinspektorat 11 bezeichneten Jagdaufsichtsorganen gelöst werden.
-Art.
-
-8
-
-Unterlagen
-
-1 Beim Lösen der Bewilligung sind den Ausgabestellen folgende Unterlagen einzureichen:
-
-a)
-
-ein gültiger Personalausweis, aus dem der Wohnsitz des Bezügers ersichtlich ist, das Jagdpatentbüchlein und der
-Ausweis über die gesetzliche Haftpflichtversicherung;
-
-b)
-
-die persönlich unterzeichnete Bestätigung, dass keine Verweigerungsgründe gemäss Artikel 7 des kantonalen
-Jagdgesetzes 12 vorliegen;
+Julier;
 
 c)
 
-die schriftliche Bestätigung des Jagd- und Fischereinspektorates 13 , dass der betreffende Jäger am
-Einführungskurs teilgenommen hat.
-
-2 Der Ausschluss von der Jagdberechtigung gilt auch für die Steinwildjagd.
-
-Art.
-
-9
-
-Überprüfung der Angaben
-
-1 Wenn begründeter Verdacht besteht, dass ein Verweigerungsgrund gemäss Artikel 7 des kantonalen Jagdgesetzes 14
-
-vorliegt, können die Ausgabestellen vom Bewerber die Beibringung weiterer Unterlagen zur Überprüfung der Angaben
-verlangen.
-2
-
-15 Besteht begründeter Verdacht, dass der Bewerber zur Jagdausübung nicht berechtigt ist, wird die Abgabe der
-
-Bewilligung bis zur Klärung des Sachverhaltes verweigert. Das Jagd- und Fischereiinspektorat 16 erlässt auf Gesuch des
-Betroffenen eine entsprechende Feststellungsverfügung.
-V.
-
-Steinwildjagd
-
-Art.
-
-10 17
-
-Art.
-
-11
-
-Dauer der Jagd
-
-Die Steinwildjagd findet im Monat Oktober statt. Sie dauert in der Regel vom 4. bis 24. Oktober.
-Art.
-
-12
-
-Bejagung des Steinwildes
-1. Grundsätze
-
-1 Jedem Jäger wird eine nichtsäugende Steingeiss und ein Steinbock der Jugend-, Mittel- oder Altersklasse zum
-
-Abschuss zugeteilt. Die Geiss ist vor dem Bock zu erlegen.
-2 Um in einzelnen Kolonien die natürliche Alters- und Geschlechtsstruktur zu erhalten, kann das Abschusskontingent
-
-entsprechend den genehmigten Abschussplänen geändert werden.
-3 Wird das Abschusskontingent nicht erfüllt, verfällt es. Die fehlenden Abschüsse werden von der Wildhut getätigt.
-
-Art.
-
-13
-
-2. Unterscheidung der Böcke nach Altersklassen
-
-Die Böcke werden altersmässig in folgende Klassen unterteilt:
-a)
-
-Jugendklasse A:
-
-ein- und zweijährige Böcke
-
-b)
-
-Jugendklasse B:
-
-ein- bis dreijährige Böcke
-
-c)
-
-Jugendklasse C:
-
-vier- und fünfjährige Böcke
+Flüela-Rätikon;
 
 d)
 
-Mittelklasse:
-
-sechs- bis zehnjährige Böcke
+Macun-Terza-Sesvenna;
 
 e)
 
-Altersklasse:
+Umbrail;
 
-elfjährige und ältere Böcke
+f)
 
-Art.
+Rothorn-Weissfluh-Hochwang;
 
-14
+g)
 
-3. Zuteilung der Böcke an die Jäger
+Safien-Rheinwald-Adula-Mesocco;
 
-Art.
+h)
 
-14
+Oberalp-Tödi-Calanda.
 
-3. Zuteilung der Böcke an die Jäger
-
-1 Die Böcke werden den Jägern wie folgt zugeteilt:
-
-a)
-
-Jugendklasse A:
-
-25- bis 29jährige Jäger
-
-b)
-
-Jugendklasse B:
-
-30- bis 44jährige Jäger
-
-c)
-
-Jugendklasse C:
-
-45- bis 54jährige Jäger
-
-d)
-
-Mittel- und Altersklasse:
-
-55jährige und ältere Jäger
-
-2 Sind für Abschüsse in einzelnen Altersklassen zu wenig Anmeldungen eingegangen, können Jäger der nächstjüngeren
-
-Jahrgänge berücksichtigt werden.
-3 Jäger, denen bereits ein Bock der Mittel- oder Altersklasse zugeteilt wurde, müssen bei einer erneuten Teilnahme an
-
-der Steinwildjagd wieder mit dem Abschuss eines Bockes der Jugendklasse B beginnen.
-Art.
-
-15
-
-Durchführung der Steinwildjagd
-1. Organisation
-
-1 Die Zuteilung der Jäger auf die einzelnen Kolonien erfolgt durch das Jagd- und Fischereiinspektorat 18 . Die Wildhut
-
-weist den Jägern das zu bejagende Gebiet zu.
-2 Die Steinwildjagd wird unter Anleitung und Kontrolle der Wildhut durchgeführt.
+2 Das Amt für Jagd und Fischerei kann Steinwild einfangen und umsiedeln.
 
 Art.
 
-16
-
-2. Besondere Bestimmungen
-a) Grundsatz
-
-Unter Vorbehalt von Artikel 17 dieser Verordnung gelten für die Ausübung der Steinwildjagd die gleichen Bestimmungen
-wie für die Ausübung der Hochjagd.
-Art.
-
-17
-
-b) Ausnahmen
-
-1 Treibjagden sind verboten.
-2 Seilbahnen und Motorfahrzeuge dürfen für die Fahrt ins Jagdgebiet verwendet werden.
-
-Art.
-
-18
-
-3. Vorweisung und Kontrolle
-
-1 Erlegtes Steinwild ist der Wildhut vorzuweisen. Entsprechen die Tiere den Zuteilungskriterien, werden diese dem Jäger
-
-nach Entrichtung der Abschussgebühr überlassen.
-2 Die Beurteilung der Jagdbarkeit erlegter Tiere, die nach Körperwuchs und Gehörnbildung abnorm entwickelt sind,
-
-erfolgt durch das Jagd- und Fischereiinspektorat 19 .
-Art.
-
-19
-
-Gebühren
-
-1 Die Gebühr für die Bewilligung zur Ausübung der Steinwildjagd beträgt Fr. 200.–.
 2
 
-20 Die Abschussgebühr beträgt für:
+Bestandeserhebung und Abschussplanung
+
+1 Das Amt für Jagd und Fischerei erhebt die Bestände in den einzelnen Kolonien, erstellt die Abschusspläne, führt die
+
+Abschusskontrolle und meldet die erforderlichen Angaben den zuständigen Bundesbehörden.
+2 Das Bau-, Verkehrs- und Forstdepartement unterbreitet die Abschusspläne dem Bund zur Genehmigung.
+
+Art.
+
+3
+
+Schenkung und Verkauf von Steinwild
+
+1 Die Regierung kann Steinwild verschenken oder verkaufen.
+2 Der Preis für den Verkauf eines lebenden Tieres beträgt höchstens 3 000 Franken.
+
+Art.
+
+4
+
+Patent- und Abschussgebühren
+
+1 Die Patentgebühr für die Ausübung der Steinwildjagd beträgt 200 Franken.
+2 Für erlegtes Steinwild werden pro Tier folgende Abschussgebühren erhoben:
 
 a)
 
-eine Steingeiss
+Steingeissen
 
 Fr. 160.–
 
@@ -374,71 +109,266 @@ sechsjährige und ältere Böcke
 
 Fr. 660.–
 
-3 Bei kranken und verletzten Tieren richtet sich die Abschussgebühr nach der Verwertbarkeit des Tieres.
+3 Bei kranken und verletzten Tieren richtet sich die Abschussgebühr nach der Verwertbarkeit des Tieres und dem Wert
 
-VI.
+der Trophäe.
+II.
 Art.
 
-Einfang und Versetzung
-20
+Anmeldung für die Ausübung der Steinwildjagd
+5
 
-Einfang und Versetzung
+Ausschreibung
 
-1 Das Jagd- und Fischereiinspektorat 21 kann Einfangaktionen und Versetzungen vorsehen.
-2 Der Preis für den Verkauf eines Tieres beträgt Fr. 3000.–. Die Regierung kann Steinwild auch geschenksweise
+Die Ausschreibung im Kantonsamtsblatt erfolgt durch das Amt für Jagd und Fischerei.
+Art.
 
-überlassen.
-VII.
+6
 
-Strafbestimmungen und Rechtsschutz
+Anmeldung
+
+1 Jägerinnen und Jäger, welche die Steinwildjagd ausüben wollen, haben sich unter Vorweisung des
+
+Jagdpatentbüchleins beim Amt für Polizeiwesen und Zivilrecht oder bei den vom Amt für Jagd und Fischerei
+bezeichneten Jagdaufsichtsorganen anzumelden.
+
+2 Berechtigt zur Anmeldung sind Jägerinnen und Jäger, welche:
+
+a)
+
+mindestens fünf Jahre die Bündner Hochjagd ausgeübt haben;
+
+b)
+
+noch nie an der Steinwildjagd teilgenommen haben oder sich aufgrund der Ausschreibung erneut anmelden dürfen.
+
+Die erneute Anmeldung setzt voraus, dass die Jägerin oder der Jäger seit Ausübung der letzten Steinwildjagd wiederum
+während mindestens fünf Jahren die Bündner Hochjagd ausgeübt hat.
+Art.
+
+7
+
+Teilnahmeberechtigung
+
+1 Die Anzahl der zur Teilnahme an der Jagd berechtigten Jägerinnen und Jäger richtet sich nach der Zahl des jährlich zu
+
+erlegenden Steinwildes.
+2 Vorrang haben Jägerinnen und Jäger, welche erstmals an der Steinwildjagd teilnehmen. In zweiter Linie werden
+
+Jägerinnen und Jäger berücksichtigt, welche bereits einmal oder mehrmals die Steinwildjagd ausgeübt haben.
+3 Gehen innert Frist mehr Anmeldungen ein als zur Erfüllung des Abschussplanes erforderlich sind, entscheidet das Los.
+
+III.
+Art.
+
+Bezug des Jagdpatentes
+8
+
+Ausgabestellen
+
+Das Patent zur Ausübung der Steinwildjagd kann beim Amt für Polizeiwesen und Zivilrecht oder bei den vom Amt für
+Jagd und Fischerei bezeichneten Jagdaufsichtsorganen gelöst werden.
+Art.
+
+9
+
+Unterlagen
+
+Beim Lösen des Jagdpatentes sind den Ausgabestellen ein gültiger Personalausweis, das Jagdpatentbüchlein, der
+Ausweis über die gesetzliche Haftpflichtversicherung und die Bestätigung über die Teilnahme am Einführungskurs
+vorzuweisen. Überdies ist das Formular mit der persönlich unterzeichneten Bestätigung einzureichen, dass:
+a)
+
+keine Verweigerungsgründe gemäss Artikel 7 des kantonalen Jagdgesetzes 2 vorliegen;
+
+b)
+
+die zur Verwendung vorgesehene Hochjagdwaffe persönlich eingeschossen worden ist.
 
 Art.
 
-21
+10
 
-Widerhandlungen
+Überprüfung der Angaben
 
-Widerhandlungen gegen diese Verordnung werden gemäss Artikel 47 ff. des kantonalen Jagdgesetzes 22 geahndet.
+1 Besteht begründeter Verdacht, dass die Angaben nicht stimmen, können die Patentausgabestellen die Einreichung
+
+weiterer Unterlagen verlangen. Bis zur Klärung des Sachverhaltes wird die Abgabe des Patentes verweigert.
+2 Auf Gesuch der Betroffenen erlässt das Amt für Jagd und Fischerei eine Verfügung über das Vorliegen der
+
+Patentbezugsvoraussetzungen (Feststellungsverfügung).
+IV.
 Art.
-1
 
-22
+Steinwildjagd
+11
 
-Rechtsschutz
+Instruktion
 
-23 Verfügungen des kantonalen Jagd- und Fischereiinspektorates 24 können gemäss Artikel 15 ff. des Gesetzes über
+1 Das Amt für Jagd und Fischerei instruiert die Jägerinnen und Jäger, welche an der Steinwildjagd teilnehmen. Diese
 
-das Verfahren in Verwaltungs- und Verfassungssachen (VVG) 25 mit Verwaltungsbeschwerde beim Bau-, Verkehrs- und
-Forstdepartement angefochten werden.
-2 Gegen Verfügungen des Departementes kann gemäss Artikel 15 ff. VVG 26 vor der Regierung Beschwerde erhoben
+sind verpflichtet, den Einführungskurs zu besuchen.
+2 Die Teilnahme am Kurs wird vom Amt für Jagd und Fischerei schriftlich bestätigt.
+
+Art.
+
+12
+
+Jagdzeiten
+
+1 Die Steinwildjagd findet im Monat Oktober statt. Sie dauert für jede Jägerin und jeden Jäger höchstens 20 Tage.
+2Am Bündner Erntedankfest (dritter Sonntag im Oktober) ist die Ausübung der Jagd untersagt.
+
+Art.
+
+13
+
+Bejagung des Steinwildes
+
+1. Grundsätze
+
+1 Jeder Jägerin und jedem Jäger wird eine nichtsäugende Steingeiss und ein Steinbock der Jugend-, Mittel- oder
+
+Altersklasse zum Abschuss zugeteilt. Die Geiss ist vor dem Bock zu erlegen.
+2 Um in einzelnen Kolonien die natürliche Alters- und Geschlechtsstruktur zu erhalten, kann das Abschusskontingent
+
+entsprechend den genehmigten Abschussplänen geändert werden.
+3 Wird das Abschusskontingent nicht erfüllt, verfällt es. Die fehlenden Abschüsse können von der Wildhut getätigt
 
 werden.
-VIII.
+Art.
 
-Schlussbestimmungen 27
+14
+
+2. Unterscheidung der Böcke nach Altersklassen
+
+Die Böcke werden altersmässig in folgende Klassen unterteilt:
+a)
+
+Jugendklasse A:
+
+ein- und zweijährige Böcke;
+
+b)
+
+Jugendklasse B:
+
+ein- bis dreijährige Böcke;
+
+c)
+
+Jugendklasse C:
+
+vier- und fünfjährige Böcke;
+
+d)
+
+Mittelklasse:
+
+sechs- bis zehnjährige Böcke;
+
+e)
+
+Altersklasse:
+
+elfjährige und ältere Böcke.
 
 Art.
 
-23 28
+15
 
+3. Zuteilung der Böcke
+
+1 Die Böcke werden den Jägerinnen und Jägern wie folgt zugeteilt:
+
+a)
+
+Jugendklasse A:
+
+24- bis 29jährige Jägerinnen und
+Jäger;
+
+b)
+
+Jugendklasse B:
+
+30- bis 44jährige Jägerinnen und
+Jäger;
+
+c)
+
+Jugendklasse C:
+
+45- bis 54jährige Jägerinnen und
+Jäger;
+
+d)
+
+Mittel- und
+Altersklasse:
+
+55jährige und ältere Jägerinnen und
+Jäger.
+
+2 Sind für Abschüsse in einzelnen Altersklassen zu wenig Anmeldungen eingegangen, können Jägerinnen und Jäger der
+
+nachfolgenden Jahrgänge berücksichtigt werden.
+3 Jägerinnen und Jäger, denen bereits bei einer früheren Jagd ein Bock der Mittel- oder Altersklasse zugeteilt worden ist,
+
+müssen bei einer erneuten Teilnahme an der Steinwildjagd mit dem Abschuss eines Bockes der Jugendklasse A
+beginnen.
 Art.
 
-24 29
+16
+
+Durchführung der Steinwildjagd
+1. Organisation
+
+Die Zuteilung der Jägerinnen und Jäger auf die einzelnen Kolonien erfolgt durch das Amt für Jagd und Fischerei. Die
+Wildhut weist ihnen das zu bejagende Gebiet zu.
+Art.
+
+17
+
+2. Vorweisung und Kontrolle
+
+1 Erlegtes Steinwild ist der Wildhut vorzuweisen. Entsprechen die Tiere den Zuteilungskriterien, werden diese der Jägerin
+
+oder dem Jäger überlassen.
+2 Die Beurteilung der Jagdbarkeit erlegter Tiere, die nach Körperwuchs und Gehörnbildung abnorm entwickelt sind,
+
+erfolgt nach Massgabe der Richtlinien des Amtes für Jagd und Fischerei.
+Art.
+
+18
+
+3. Besondere Bestimmungen
+
+1 Seilbahnen und Motorfahrzeuge dürfen für die Fahrt ins Jagdgebiet verwendet werden.
+2 Treibjagden sind verboten. Im Übrigen gelten, sofern in dieser Verordnung nichts Abweichendes bestimmt wird, für die
+
+Ausübung der Steinwildjagd die Bestimmungen der Hochjagd.
+V.
+Art.
+
+Schlussbestimmungen
+19
 
 Aufhebung bisherigen Rechts
 
-Das Reglement zur Hege des Steinwildes im Kanton Graubünden vom 13. März 1989 30 wird aufgehoben.
+Die kantonale Verordnung über die Regulierung der Steinwildbestände (KVRS) vom 21. Juni 1994 3 wird aufgehoben.
 Art.
 
-25 31
+20
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 1995 in Kraft.
+Diese Verordnung tritt am 1. Juni 2007 in Kraft.
 Endnoten
+
 1
 
-SR 922.27
+BR 740.000
 
 2
 
@@ -446,120 +376,4 @@ BR 740.000
 
 3
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-4
-
-Nunmehr Amt für Jagd und Fischerei
-
-5
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-6
-
-Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im Zusammenhang mit der
-Reorganisation und der Neuunterstellung des Amtes für Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1.
-Januar 2005 in Kraft
-
-7
-
-Nunmehr Amt für Jagd und Fischerei
-
-8
-
-Aufgehoben gemäss RB vom 17. Dezember 1996
-
-9
-
-Nunmehr Amt für Jagd und Fischerei
-
-10
-
-Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im Zusammenhang mit der
-Reorganisation und der Neuunterstellung des Amtes für Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1.
-Januar 2005 in Kraft
-
-11
-
-Nunmehr Amt für Jagd und Fischerei
-
-12
-
-BR 740.000
-
-13
-
-Nunmehr Amt für Jagd und Fischerei
-
-14
-
-BR 740.000
-
-15
-
-Fassung gemäss RB vom 17. Dezember 1996
-
-16
-
-Nunmehr Amt für Jagd und Fischerei
-
-17
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-18
-
-Nunmehr Amt für Jagd und Fischerei
-
-19
-
-Nunmehr Amt für Jagd und Fischerei
-
-20
-
-Fassung gemäss RB vom 16. September 2003; tritt am 1. Januar 2004 in Kraft
-
-21
-
-Nunmehr Amt für Jagd und Fischerei
-
-22
-
-BR 740.000
-
-23
-
-Fassung gemäss RB vom 17. Dezember 1996
-
-24
-
-Nunmehr Amt für Jagd und Fischerei
-
-25
-
-BR 370.500
-
-26
-
-BR 370.500
-
-27
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-28
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-29
-
-Bisher Art. 23, gemäss RB vom 17. Dezember 1996 neu Art. 24
-
-30
-
-AGS 1989, 2129
-
-31
-
-Bisher Art. 24, gemäss RB vom 17. Dezember 1996 neu Art. 25
+AGS 1994, 3075 und Änderungen AGS 1996, 3780: AGS 1998, 4291 und AGS KA 2003, 3954
