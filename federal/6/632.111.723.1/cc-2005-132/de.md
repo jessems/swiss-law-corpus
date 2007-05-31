@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070401-de-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. April 2007)
+vom 27. Januar 2005 (Stand am 1. Juni 2007)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -186,8 +186,8 @@ EU
 2
 
 Bereinigt gemäss Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255), 28. Sept. 2006
-(AS 2006 4131), 27. März 2007 (AS 2007 1303) und 14. Mai 2007, in Kraft seit 1. April
-2007 (AS 2007 2415).
+(AS 2006 4131), 27. März 2007 (AS 2007 1303), 14. Mai 2007 (AS 2007 2415) und vom
+6. Juni 2007 (AS 2007 2889).
 SR 632.10 Anhang
 Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
 Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
@@ -389,7 +389,8 @@ ex
 2919
 ex
 3089
-1701. 1200
+1701. 1100
+1200
 9999
 1702. 1100/1900
 2010
@@ -406,7 +407,6 @@ ex
 6021
 6028
 9019
-9022
 ex
 
 4
@@ -459,24 +459,24 @@ nach anderen Ländern
 56.30
 56.30
 28.80
-33.33c
-33.17c
+30.30
+30.30c
+30.15c
 14.65c, d
 18.89c
 0c
-10.01c
+10.89c
 61.61c
-12.22c
-27.83c
-8.91c
+13.33c
+30.36c
+9.35c
 61.61c
 53.55c
-27.83c
+30.36c
 18.89c
 53.55c
 11.00c
-33.33c
-19.49c
+30.30c
 
 632.111.723.1
 
@@ -488,6 +488,7 @@ Ansatz in Fr. je 100 kg
 Für Ausfuhren
 nach EU-Mitgliedstaaten
 
+9022
 9023
 9028
 9031
@@ -511,15 +512,17 @@ nach EU-Mitgliedstaaten
 0
 0
 0
+0
 
 Für Ausfuhren
 nach anderen Ländern
 
-12.22c
+15.15c
+13.33c
 18.89c
 53.55c
-22.88c
-12.54c
+20.41c
+9.08c
 11.00c
 11.00c
 53.55c
