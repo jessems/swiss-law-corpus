@@ -1,109 +1,83 @@
 ---
 jurisdiction: "GR"
 number: "740.100"
-title: "Verordnung über die Eignungsprüfung für Jäger"
+title: "Kantonale Jagdprüfungsverordnung"
 lang: "it"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/42649/it"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/42651/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8025"
 format: "pdf"
 ---
 
-740.100 Ordinanza sull'esame d'idoneità dei cacciatori
-emanata dal Governo il 19 marzo 1990
-giusta l'art. 36 della legge cantonale sulla caccia del 4 giugno 1989 1
-Disposizioni generali 2
-
+740.100 Ordinanza cantonale sull'esame di caccia (OCEC)
+emanata dal Governo il 27 marzo 2007
+visti gli art. 36 e 36a della legge cantonale sulla caccia del 4 giugno 1989 1
 I.
-
-1 3
-
 Art.
 
-Parità dei sessi
+Disposizioni generali
+1
 
-Le designazioni di persone, funzioni e professioni nella presente ordinanza si riferiscono a entrambi i sessi, se non risulta
-diversamente dal senso dell'ordinanza.
-II.
+Nomina degli esperti d'esame
 
-Organizzazione
-
+La nomina degli esperti d'esame viene eseguita dal Dipartimento costruzioni, trasporti e foreste.
 Art.
 
 2
 
-4 Competenza, nomina degli esperti d'esame
+Vigilanza
 
-1 5 L'esame d'idoneità viene organizzato dall'Ufficio cantonale per la caccia e la pesca.
-2 6 La nomina degli esperti d'esame viene eseguita dal Dipartimento competente.
-3 ... 7
+La vigilanza sullo svolgimento degli esami d'idoneità compete all'Ufficio per la caccia e la pesca.
+Art.
 
-3 8
+3
+
+Iscrizione
+
+1 L'Ufficio per la caccia e la pesca pubblica il termine di iscrizione all'esame nel Foglio ufficiale cantonale.
+2 Gli uffici dove iscriversi sono l'Ufficio per questioni di polizia e di diritto civile, nonché gli organi di vigilanza sulla caccia
+
+designati dall'Ufficio per la caccia e la pesca.
+Art.
+
+4
+
+Cura della selvaggina
+
+1 La cura della selvaggina ai sensi dell'articolo 36 capoverso 1 della legge cantonale sulla caccia 2 deve essere prestata
+
+presso una sezione dell'Associazione dei cacciatori grigioni con licenza (ACGL). Essa comprende 50 ore, di cui almeno
+30 devono essere svolte prima dell'esame pratico di utilizzo delle armi e di tiro.
+2 I candidati non sono obbligati a diventare membri di una sezione dell'ACGL.
+3 Il Dipartimento può disciplinare l'attività di cura della selvaggina dei candidati nell'ambito di un accordo con l'ACGL.
 
 Art.
 
-Annuncio:
-1. Termine di annuncio e uffici dove annunciarsi
+5
 
-1 L'Ufficio per la caccia e la pesca pubblica il termine di annuncio sul Foglio ufficiale cantonale. Gli uffici per l'annuncio
+Tasse d'esame
 
-sono:
-a)
+1 La tassa per l'intero esame e per la documentazione che viene consegnata per prepararsi all'esame ammonta in caso
 
-9 l'Ufficio per questioni di polizia e di diritto civile;
-
-b)
-
-gli organi di vigilanza sulla caccia designati dall'Ufficio per la caccia e la pesca.
-
-2 ...
-
-3a 10
-
-Art.
-
-2. Presupposti
-
-1 Può annunciarsi all'esame d'idoneità chi nell'anno in corso compie almeno 19 anni. Al momento dell'annuncio va esibito
-
-un documento di legittimazione valido.
-2
-
-11 Se sussiste un fondato sospetto che il candidato non ha diritto all'annuncio, esso non è accettato fino alla
-
-delucidazione della fattispecie. Su domanda dell'interessato l'Ufficio per la caccia e la pesca emana una relativa
-decisione d'accertamento.
-3b 12
-
-Art.
-
-3. Tasse d'esame
-
-1 La tassa per l'intero esame ammonta in caso di prima iscrizione a 300 franchi.
+di prima iscrizione a 300 franchi.
 2 Per la ripetizione di singole materie d'esame vengono riscosse le seguenti tasse:
 
 a)
 
-Esame teorico sulle armi
+esame teorico sulle armi
 
-fr.
-
-50.–
+fr. 50.–
 
 b)
 
-Esame di utilizzo delle armi e di tiro
+esame di utilizzo delle armi e di tiro
 
 c)
 
-Esame teorico sulla selvaggina e la caccia
+esame teorico sulla selvaggina e la caccia
 
-fr.
-
-100.–
-fr.
-
-100.–
+fr. 100.–
+fr. 100.–
 
 3 Se un candidato interrompe l'esame per più di un anno, esso deve versare l'intera tassa al momento di riprendere
 
@@ -113,63 +87,20 @@ l'esame.
 maggiore.
 Art.
 
-3c 13
+6
 
 Tasse di cancelleria
 
-1 Per tutti gli atti d'ufficio nell'ambito dell'iscrizione all'esame d'idoneità viene riscossa una tassa di cancelleria una tantum
-
-pari a 20 franchi.
-2 ... 14
-
+Per tutte le operazioni d'ufficio connesse all'iscrizione all'esame d'idoneità viene riscossa una tassa di cancelleria di 20
+franchi.
+II.
 Art.
 
-4
+Oggetto, svolgimento e valutazione degli esami
+7
 
-Ammissione
-
-1 Vengono ammessi all'esame soltanto i candidati:
-
-a)
-
-che hanno fornito la prestazione per la cura della selvaggina presso una sezione dell'Associazione dei cacciatori
-grigioni con licenza;
-
-b)
-
-che non sono esclusi dal diritto di caccia;
-
-c)
-
-a carico dei quali non sussistono motivi per il rifiuto della licenza ai sensi dell'articolo 7 della legge cantonale sulla
-caccia. 15
-
-2
-
-16 L'Ufficio per la caccia e la pesca decide sull'ammissione.
-
-Art.
-1
-
-5
-
-Cura della selvaggina
-
-17 La cura della selvaggina deve essere prestata presso una sezione dell'Associazione dei cacciatori grigioni con
-
-licenza e comprende 50 ore. Almeno 30 devono essere svolte prima dell'esame pratico di utilizzo delle armi e di tiro.
-2 I candidati non sono obbligati ad aderire a una sezione dell'Associazione dei cacciatori grigioni con licenza. Il
-
-Dipartimento stipula un accordo con detta Associazione sulle prestazioni della cura della selvaggina.
-III.
-
-Svolgimento dell'esame
-
-Art.
-
-6
-
-Esame
+Oggetto dell'esame
+1. Principio
 
 1 L'esame comprende:
 
@@ -179,39 +110,59 @@ un esame sulle armi e di tiro;
 
 b)
 
-18 un esame teorico sulla selvaggina e la caccia;
+un esame teorico sulla selvaggina e la caccia.
 
-c)
-
-... 19
-
-2 Si deve tener conto della provenienza linguistica del candidato.
-3 Per la preparazione all'esame vengono consegnati i necessari atti legislativi e un manuale, il cui prezzo è compreso
-
-nella tassa d'esame.
-7 20
+2 Si deve tenere conto della provenienza linguistica dei candidati.
 
 Art.
+
+8
+
+2. Riconoscimento di esami sulle armi e di tiro superati
+
+1 Un esame sulle armi e di tiro superato in Svizzera o all'estero viene riconosciuto se è data l'equipollenza con l'esame
+
+grigionese per quanto riguarda l'esame teorico sulle armi e l'esame pratico di utilizzo delle armi e di tiro.
+2 La domanda per il riconoscimento dell'esame sulle armi e di tiro deve essere inoltrata per iscritto e con la relativa
+
+documentazione insieme all'iscrizione all'esame di idoneità. L'Ufficio per la caccia e la pesca decide in merito al
+riconoscimento.
+Art.
+
+9
 
 Esame sulle armi e di tiro
 1. Oggetto dell'esame
 
-1 L’esame sulle armi e di tiro consiste in un esame teorico sulle armi ed un esame pratico di utilizzo delle armi e di tiro.
-2 … 21
-
+L'esame sulle armi e di tiro consiste in un esame teorico sulle armi ed un esame pratico di utilizzo delle armi e di tiro.
 Art.
 
-7a 22
+10
 
 2. Esame teorico sulle armi
 
-L'esame teorico sulle armi viene sostenuto per iscritto. Esso comprende la conoscenza delle armi. Vi rientrano in
-particolare le conoscenze sulla legislazione in materia di armi e sulle norme di sicurezza, nonché conoscenze riguardo
-alle armi e alle munizioni da caccia, incl. singole componenti e funzione, balistica, tecnica di tiro, distanze di tiro e
-conoscenze sull'utilizzo di trappole per la selvaggina.
+L'esame teorico sulle armi viene sostenuto per iscritto. Esso comprende la conoscenza delle armi. Costituiscono oggetto
+dell'esame in particolare questioni concernenti:
+a)
+
+la legislazione sulle armi;
+
+b)
+
+le armi e le munizioni da caccia, incluse singole componenti, la funzione, la balistica, la tecnica di tiro e le distanze
+di tiro;
+
+c)
+
+le norme sulla sicurezza;
+
+d)
+
+l'utilizzo di trappole per la selvaggina.
+
 Art.
 
-7b 23
+11
 
 3. Esame pratico di utilizzo delle armi e di tiro
 
@@ -223,9 +174,10 @@ d'esame appositamente formato.
 L'esame di tiro viene sostenuto dinanzi al direttore di tiro responsabile. Per il tiro fa stato il seguente regolamento:
 a)
 
-bersaglio al camoscio diviso in 10 cerchi (DJV-4, camoscio fermo), distanza 100 m: 2 colpi di prova e 6 colpi di
-serie valevoli; 3 colpi in posizione distesa con o senza appoggio, 3 colpi in posizione seduta o in ginocchio con o
-senza appoggio; esigenza minima 6 colpi andati a segno nei cerchi 8-10 (esclusi i colpi di prova);
+bersaglio al camoscio diviso in 10 cerchi (DJV-4, camoscio fermo), distanza 100 m: 2 colpi di prova (in posizione
+distesa) e 6 colpi di serie valevoli; 3 colpi in posizione distesa con o senza appoggio, 3 colpi in posizione seduta o
+in ginocchio con o senza appoggio; esigenza minima 6 colpi andati a segno nei cerchi 8-10 (esclusi i colpi di
+prova);
 
 b)
 
@@ -236,29 +188,23 @@ colpi andati a segno nella parte anteriore o mediana del bersaglio mobile (esclu
 
 Art.
 
-8
+12
 
-24 4. Armi consentite
+4. Armi ammesse
 
-1 Per l'esame possono essere usate soltanto le armi e i sistemi di mira consentiti per l'esercizio della caccia nel Cantone
+1 Per l'esame possono essere utilizzate soltanto le armi e i sistemi di mira ammessi per la caccia nel Cantone dei
 
-dei Grigioni.
-2 Sono vietati i mezzi ausiliari quali giubbotti da tiro, imbottiture, cinghie ausiliarie di tiro, occhiali da tiro, berretti da tiro e
+Grigioni.
+2 Sono vietati mezzi ausiliari quali giubbotti da tiro, imbottiture, cinghie ausiliarie di tiro, occhiali da tiro, berretti da tiro e
 
 nastri copriocchi oppure speciali guanti da tiro.
 Art.
 
-9 25
+13
 
-Art.
+Esame sulla selvaggina e la caccia
 
-10
-
-1
-
-26 Esame sulla selvaggina e la caccia
-
-27 L'esame teorico sulla selvaggina e la caccia viene sostenuto dinanzi a una commissione che si compone di un
+1 L'esame teorico sulla selvaggina e la caccia viene sostenuto dinanzi a una commissione che si compone di un
 
 presidente e di quattro esperti. Vengono ammessi soltanto candidati che hanno già preso parte all'esame sulle armi e di
 tiro.
@@ -266,79 +212,75 @@ tiro.
 
 a)
 
-28 Selvaggina e ambiente: la selvaggina nel suo habitat, gli animali selvatici quali elementi di biocenosi, gli effettivi
-
+selvaggina e ambiente: la selvaggina nel suo habitat, gli animali selvatici quali elementi di biocenosi, gli effettivi
 della selvaggina e la loro composizione, la regolazione degli effettivi con la caccia, i principi della pianificazione
-della caccia e l'ecologia degli habitat della selvaggina.
+della caccia e l'ecologia degli habitat della selvaggina;
+
 b)
 
-Conoscenza della selvaggina: specie cacciabili e protette, caratteristiche, modo di vivere e riproduzione,
-determinazione dell'età, crescita e perdite, malattie, conoscenza delle tracce e impronte.
+conoscenza della selvaggina: specie cacciabili e protette, caratteristiche, modo di vivere e riproduzione,
+determinazione dell'età, crescita e perdite, malattie, conoscenza delle tracce e delle impronte;
 
 c)
 
-29 Conoscenza della caccia e cura della selvaggina: compiti del cacciatore, esercizio della caccia secondo i principi
-
+conoscenza della caccia e cura della selvaggina: compiti del cacciatore, esercizio della caccia secondo i principi
 venatori, equipaggiamento, metodi di caccia, riconoscimento, comportamento prima e dopo il tiro, ricerca, cani da
 caccia, sventrare e trattare la selvaggina abbattuta, provvedimenti di cura della selvaggina, salvaguardia e cura
-degli habitat, prevenzione dei danni causati dalla selvaggina.
+
+degli habitat, prevenzione dei danni causati dalla selvaggina;
 d)
+
+conoscenza delle leggi: legislazione cantonale e federale sulla caccia.
+
 Art.
 
-30 Conoscenza delle leggi: legislazione federale e cantonale sulla caccia.
-
-11 31
+14
 
 Valutazione degli esami teorici
 
-1 ...
-2 Gli esami teorici vengono valutati con i seguenti voti:
-
+Gli esami teorici vengono valutati con i seguenti voti:
 a)
 
-6 = molto buono
+6 = molto buono;
 
 b)
 
-5 = buono
+5 = buono;
 
 c)
 
-4 = sufficiente
+4 = sufficiente;
 
 d)
 
-3 = insufficiente
+3 = insufficiente;
 
 e)
 
-2 = scarso
+2 = scarso;
 
 f)
 
-1 = molto scarso
-
-3 ...
-4 ...
+1 = molto scarso.
 
 Art.
 
-11a 32
+15
 
 Requisiti per il superamento degli esami
 
-1 L'esame teorico sulle armi viene considerato superato se il candidato ottiene un voto sufficiente.
+1 L'esame teorico sulle armi viene considerato superato se il candidato ottiene almeno un voto sufficiente.
 2 L'esame pratico di utilizzo delle armi e di tiro è considerato superato se il candidato raggiunge nella materia utilizzo
 
-delle armi un voto sufficiente ed inoltre all'esame di tiro ha ottenuto il punteggio minimo.
-3 L'esame teorico sulla selvaggina e la caccia è considerato superato se il candidato raggiunge almeno la media del 4 e
+delle armi almeno un voto sufficiente ed inoltre all'esame di tiro ha ottenuto il punteggio minimo.
+3 L'esame teorico sulla selvaggina e la caccia è considerato superato se il candidato raggiunge una media sufficiente e
 
-se nessuna materia è stata valutata con un voto inferiore al 3.
-4 Le decisioni della commissione d'esame, degli esperti d'esame e del direttore di tiro sono definitive.
-
+se nessuna materia è stata valutata con un voto inferiore al 3. Per il calcolo della media le materie selvaggina e
+ambiente, conoscenza della selvaggina, nonché conoscenza della caccia e cura della selvaggina contano doppio,
+mentre la materia conoscenza della legislazione conta una volta sola.
 Art.
 
-12 33
+16
 
 Ripetizione degli esami
 
@@ -349,67 +291,45 @@ giorno d'esame i candidati vengono inoltre ammessi una seconda volta all'esame d
 
 Art.
 
-13
+17
 
-Libretto per le licenze
+Libretto per le licenze di caccia
 
-Ai candidati promossi viene consegnato il libretto per le licenze.
+I candidati che hanno superato l'esame ricevono il libretto per le licenze di caccia.
 Art.
 
-14 34
+18
 
+Esclusione dagli esami
+
+La commissione d'esame, gli esperti d'esame o il direttore di tiro possono escludere da ogni ulteriore esame i candidati
+che disturbano il regolare svolgimento dell'esame o fanno uso di mezzi ausiliari non consentiti.
 Art.
 
-15
-
-Esclusione
-
-1 35 La commissione d'esame, gli esperti d'esame o il direttore di tiro possono escludere da ogni ulteriore esame i
-
-candidati che disturbano il regolare svolgimento dell'esame o fanno uso di mezzi ausiliari non consentiti.
-2 In casi particolarmente gravi il candidato viene escluso dal Dipartimento competente da ogni ulteriore esame per una
-
-durata fino a cinque anni.
-Art.
-
-16
+19
 
 Assicurazione
 
-Le persone che collaborano all'esame e i candidati, per la durata dello stesso, sono assicurati dal Cantone contro gli
+Le persone che collaborano all'esame e i candidati, per la durata dell'esame, sono assicurati dal Cantone contro gli
 infortuni e la responsabilità civile.
-Disposizioni finali 36
+III.
 
-IV.
-Art.
-
-17
-
-Tutela giuridica
-
-1 Le decisioni dell'Ufficio par la caccia e la pesca possono essere impugnate giusta l'articolo 15 sgg. della legge sulla
-
-procedura nelle pratiche amministrative e costituzionali (LPAC) con gravame di diritto amministrativo al Dipartimento
-costruzioni, trasporti e foreste.
-2
-
-37 Le decisioni del Dipartimento possono essere impugnate con ricorso al Tribunale amministrativo.
-
-V. 38
-Art.
-
-18 39
+Disposizioni finali
 
 Art.
 
-19 40
+20
 
-Entrata in vigore e disposizioni transitorie
+Abrogazione del diritto previgente
 
-1 La presente ordinanza sostituisce quella del 27 ottobre 1980 ed entra in vigore il 1o maggio 1990.
-2 ... 41
-3 ... 42
+È abrogata l'ordinanza sull'esame d'idoneità dei cacciatori del 19 marzo 19903 .
+Art.
 
+21
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° giugno 2007.
 Note finali
 1
 
@@ -417,168 +337,8 @@ CSC 740.000
 
 2
 
-Testo giusta DG del 18 giu. 2001
+CSC 740.000
 
 3
 
-Introduzione giusta DG del 18 giu. 2001
-
-4
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-5
-
-Testo giusta DG del 18 giu. 2001
-
-6
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-7
-
-Abrogazione giusta DG del 27 ott. 1998
-
-8
-
-Testo risp. abrogazione giusta DG del 18 giu. 2001
-
-9
-
-Testo giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla riorganizzazione e alla
-nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005.
-
-10
-
-Introduzione giusta DG del 17 dic. 1996
-
-11
-
-Testo giusta DG del 18 giu. 2001
-
-12
-
-Testo dei capoversi 1 e 2, nonché introduzione dei capoversi 3 e 4 giusta DG dell'11 gen. 2005; entra in vigore il 1° feb.
-2005.
-
-13
-
-Introduzione giusta DG del 17 dic. 1996
-
-14
-
-Abrogazione giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-15
-
-CSC 740.000
-
-16
-
-Testo giusta DG del 18. giu. 2001
-
-17
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-18
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-19
-
-Abrogazione giusta DG del 18 giu. 2001
-
-20
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-21
-
-Abrogazione giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-22
-
-Introduzione giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-23
-
-Introduzione giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-24
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-25
-
-Abrogazione giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-26
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-27
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-28
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-29
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-30
-
-Testo giusta DG del 27 ott. 1998
-
-31
-
-Testo del capoverso 2 e abrogazione dei capoversi 1, 3 e 4 giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-32
-
-Introduzione giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-33
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-34
-
-Abrogazione giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-35
-
-Testo giusta DG dell'11 gen. 2005; entra in vigore il 1° feb. 2005
-
-36
-
-Testo giusta DG del 27 ott. 1998
-
-37
-
-Testo giusta revisione tramite art. 1 n. 13 dell'ordinanza sull'adeguamento di atti legislativi del Governo all'art. 1 n. 6
-CEDU e art. 98a OG del 13 feb. 1996; AGS 1996, 3565; entrato in vigore retroattivamente il 1o gen. 1996; pubblicato (in
-tedesco) sul FUC del 23 feb. 1996
-
-38
-
-Finora art. 18, giusta DG del 17 dic. 1996 diviene il nuovo art. 19
-
-39
-
-Abrogazione giusta DG del 27 ott. 1998
-
-40
-
-Finora art. 18, giusta DG del 17 dic. 1996 diviene il nuovo art. 19
-
-41
-
-Abrogazione giusta DG del 17 dic. 1996
-
-42
-
-Abrogazione giusta DG del 17 dic. 1996
+AGS 1990, 2283 e modifiche giusta AGS 1996, 3778; AGS 1998, 4288; AGS 1999, 4485 e AGS FUC 2001, 2050
