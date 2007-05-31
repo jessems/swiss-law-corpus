@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.121"
 title: "Verordnung über die Teilprüfungen der Fähigkeitsprüfung für die Jagd und die Bedingungen für den Prüfungserfolg"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/27843/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/27848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5962"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ gefährdenden Zustand ist oder schlecht funktioniert.
 gegen Barzahlung im Stand abgegeben.
 3 ...
 Art. 5
-Die Prüfungen müssen in der für jeden Posten angegebenen Zeit
+1 Die Prüfungen müssen in der für jeden Posten angegebenen Zeit
 absolviert werden. Die Expertinnen und Experten können eine Zeitlimite
 vorschreiben, wenn die Kandidatin oder der Kandidat den Schuss oder die
 Beantwortung von Fragen lange hinauszögert. Wird die gesetzte Frist nicht
@@ -119,8 +119,6 @@ wenn es sich um einen Irrtum bei der Handhabung der Waffe handelt oder
 diese nicht funktionsfähig oder falsch eingestellt ist. Bei Versagen wegen
 fehlerhafter Munition entscheidet die Schiessexpertin oder der
 Schiessexperte.
-1
-
 Art. 6
 Im Falle höherer Gewalt (sehr schlechte Sicht usw.) können die Personen,
 die die Prüfungen organisieren, diese jederzeit unterbrechen. Die
@@ -157,14 +155,12 @@ der Kandidat 9 Punkte in der ganzen Teilprüfung erzielt; davon müssen
 mindestens 4 Punkte vom Schiessen auf den «laufenden Hasen» und die
 Tontauben stammen.
 Art. 10
-Wer beim Schiessen die Mindestpunktzahl nicht erreicht, darf die
+1 Wer beim Schiessen die Mindestpunktzahl nicht erreicht, darf die
 Schiessprüfung am gleichen Tag ein einziges Mal wiederholen.
 2 Wurde die Mindestpunktzahl beim Schiessen erreicht, so kann diese
 Teilprüfung nicht wiederholt werden.
 3 Die übrigen Disziplinen können nicht während der gleichen Session von
 praktischen Teilprüfungen wiederholt werden.
-1
-
 Art. 11
 1 Die Prüfungsergebnisse werden der Kandidatin oder dem Kandidaten
 vom Amt innerhalb von drei Wochen schriftlich mitgeteilt.
@@ -199,6 +195,7 @@ Kandidaten geleistet wurde, zur Folge haben.
 3. Die theoretische Teilprüfung
 Art. 14
 1 Die theoretische Teilprüfung umfasst die Disziplinen nach Artikel 12 des
+
 Reglements vom 10. Mai 1999 über die Fähigkeitsprüfung für die Jagd.
 2 In dieser Teilprüfung können maximal 40 Punkte erzielt werden.
 3 Das Amt stellt in Zusammenarbeit mit der Prüfungskommission die
@@ -234,7 +231,7 @@ angezeigt;
 liegt; jeder Treffer gilt als 1 Punkt.
 2. Umgang mit der Waffe und Sicherheitsmassnahmen
 Handhabung einer Waffe mit gezogenem Lauf, mit einer Wertung von
-höchstens einem Punkt.
+höchstens 8 Punkten.
 Art. 16
 1 Zugelassen sind alle Waffenarten mit gezogenem Lauf, die für die Jagd
 im Kanton Freiburg erlaubt sind. Die Waffen müssen in gutem Zustand
@@ -243,7 +240,7 @@ einem die Sicherheit gefährdenden Zustand ist oder schlecht funktioniert.
 2 Die Kandidatinnen und Kandidaten sorgen selbst für die Munition, die für
 ihre Waffe erforderlich ist.
 Art. 17
-Die Artikel 3, 5, 6, 7, 8, 10 und 11 dieser Verordnung gelten auch für die
+Die Artikel 3, 5, 6, 7, 8 und 11 dieser Verordnung gelten auch für die
 Zusatzprüfung.
 
 6
@@ -254,8 +251,14 @@ Prüfung für Jäger, Teilprüfungen und Bedingungen – V
 
 Art. 18
 Die Zusatzprüfung gilt als bestanden, wenn die Kandidatin oder der
-Kandidat in der ganzen Prüfung 6 Punkte erzielt; davon müssen
-mindestens 5 Punkte vom Schiessen stammen.
+Kandidat im Schiessen 5 Punkte und im Umgang mit der Waffe 6 Punkte
+erzielt.
+Art. 18a
+Kandidatinnen und Kandidaten, die beim Schiessen weniger als 5 Punkte
+oder beim Umgang mit der Waffe weniger als 6 Punkte erreichen, können
+die Prüfung während der gleichen Zusatzprüfungssession ein einziges Mal
+wiederholen. Will die Kandidatin oder der Kandidat die Prüfung
+wiederholen, so muss sie oder er sie in beiden Disziplinen ablegen.
 5. Haftpflicht
 Art. 19
 1 Die Kandidatinnen und Kandidaten sind gegen die Schäden versichert,
@@ -278,6 +281,13 @@ Gemäss den Bestimmungen von Artikel 15 dieser Verordnung,
 2. Umgang mit der Waffe und Sicherheitsmassnahmen
 Gemäss den Bestimmungen von Artikel 15 dieser Verordnung,
 3. Schätzen von Entfernungen und Ansprechen des Wildes
+
+7
+
+Prüfung für Jäger, Teilprüfungen und Bedingungen – V
+
+922.121
+
 Die Kandidatin oder der Kandidat muss präparierte Tiere erkennen
 (gemäss der vom Amt aufgestellten Liste) und die Entfernungen
 schätzen, in der Tiere aufgestellt sind (von 10 bis 200 m), mit einer
@@ -286,19 +296,18 @@ bei einer Entfernung von mehr als 50 m wird die Schätzung bei einer
 Abweichung von 15 % noch als richtig beurteilt. Das Schätzen von
 Entfernungen kann auch unter Verwendung von Tier-Silhouetten
 durchgeführt werden.
-7
-
-Prüfung für Jäger, Teilprüfungen und Bedingungen – V
-
-922.121
-
 Der Gebrauch von Feldstechern und von Zielfernrohren ist gestattet.
 Der Gebrauch von anderen optischen Instrumenten und von
 elektronischen Entfernungsmessern ist untersagt.
 Diese Prüfung wird mit höchstens 4 Punkten bewertet.
 2 Diese Zusatzprüfung gilt als bestanden, wenn die Kandidatin oder der
-Kandidat in der ganzen Prüfung 8 Punkte erzielt ; davon müssen
-mindestens 5 Punkte vom Schiessen stammen.
+Kandidat im Schiessen 5 Punkte, im Umgang mit der Waffe 6 Punkte und
+im Schätzen von Entfernungen und Ansprechen des Wildes 2 Punkte
+erzielt.
+3 Das Schiessen und der Umgang mit der Waffe können gemäss Artikel
+18a dieser Verordnung wiederholt werden. Das Schätzen von
+Entfernungen und das Ansprechen des Wildes können nicht während der
+gleichen Zusatzprüfungssession wiederholt werden.
 Art. 20
 Das Reglement vom 12. Juni 1989 über die Teilprüfungen der
 Fähigkeitsprüfung für Jäger und die Bedingungen für den Prüfungserfolg
