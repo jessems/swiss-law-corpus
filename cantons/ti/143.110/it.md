@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "143.110"
 title: "Regolamento della legge di applicazione alla legislazione federale in materia di persone straniere dell’8 giugno 1998 concernente i cittadini CE-AELS e i cittadini di stati terzi beneficiari dell’accordo sulla libera circolazione delle persone"
 lang: "it"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/101528/it"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/101530/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19777"
 format: "pdf"
 ---
@@ -87,15 +87,13 @@ evoluzione in relazione all’Accordo sulla libera circolazione delle persone.
 Essa è composta da 18 membri: 6 in rappresentanza dei datori di lavoro, 6 in rappresentanza dei lavoratori
 e 6 in rappresentanza dello Stato.
 3
-La presidenza della commissione ruoterà a turno e per la durata di un anno tra le parti rappresentate.
-Quale presidente ﬁno all’entrata in vigore delle misure d’accompagnamento è designato un rappresentante
-dello Stato.
+La presidenza della commissione ruoterà a turno per la durata di due anni tra le parti rappresentate. 5)
 Commissione per la manodopera estera (art. 4)
 1
 Art. 8
 La commissione consultiva per la manodopera estera è incaricata di dare un preavviso sulle
-domande nominative e sulle istanze di massima inerenti ai permessi di dimora computabili sui contingenti
-federali.5)
+domande nominative e sulle istanze di massima inerenti ai permessi assoggettati ad una decisione
+dell’Ufficio della manodopera estera.6)
 2
 Essa è composta da 8 membri e rispettivi supplenti, di cui 2 in rappresentanza dello Stato, 3 dei datori di
 lavoro e 3 dei lavoratori.
@@ -103,12 +101,12 @@ lavoro e 3 dei lavoratori.
 La commissione può essere interpellata su altre questioni inerenti alla manodopera estera.
 Commissione salari
 (art. 4)
-Art. 96)
+Art. 97)
 Le proposte di salari nei rami di attività oggetto di richieste di permessi formulate dalla
 commissione consultiva per la determinazione dei salari prevista dal RLaLPS-extra CE/AELS sono
-applicabili anche alle domande di permesso dei cittadini dei seguenti nuovi Stati membri della Comunità
-europea (cittadini della CE) Estonia, Lettonia, Lituania, Polonia, Repubblica ceca, Slovacchia, Slovenia e
-Ungheria.
+applicabili anche alle domande di permesso dei cittadini dei nuovi Stati membri della Comunità europea
+Estonia, Lettonia, Lituania, Polonia, Repubblica Ceca, Slovacchia, Slovenia e Ungheria (cittadini dei nuovi
+Stati membri della CE).
 TITOLO III
 Informazioni
 Richieste dell’Ufficio degli stranieri e
@@ -128,21 +126,21 @@ ordinarne
 l’accompagnamento per mezzo della polizia.
 Richieste dell’Ufficio manodopera estera
 (art. 5)
-Art. 127)
+Art. 128)
 L’Uﬃcio della manodopera estera può chiedere il parere degli uﬃci regionali di collocamento o
 di altri uﬃci, delle organizzazioni professionali e delle commissioni paritetiche di categoria sulle condizioni
-economiche, salariali e di lavoro, o su altre questioni inerenti ai permessi di lavoro dei cittadini dei seguenti
-nuovi Stati membri della Comunità europea (cittadini della CE) Estonia, Lettonia, Lituania, Polonia,
-Repubblica ceca, Slovacchia, Slovenia e Ungheria.
-Direttive per la segnalazione d’ufficio (art. 3, 5 e 6)
+economiche, salariali e di lavoro, o su altre questioni inerenti ai permessi di lavoro assoggettati ad una sua
+decisione.
+Direttive per la segnalazione d’ufficio
+(art. 3, 5 e 6)
 Art. 13
 La Sezione dei permessi e dell’immigrazione emana le necessarie direttive per le segnalazioni
 d’ufficio alle autorità.
 TITOLO IV
 Persone straniere che esercitano un’attività lucrativa
-
 Capitolo I
 Definizioni
+
 Permesso di domicilio
 Art. 14
 È considerato domiciliato CE-AELS ogni cittadino che è titolare di un permesso di domicilio (CCE-AELS) ai sensi della legge federale concernente la dimora e il domicilio degli stranieri.
@@ -150,61 +148,76 @@ Permesso di dimora
 Art. 15
 È considerato dimorante CE-AELS ogni cittadino titolare di un permesso di dimora (B-CE-AELS)
 o di dimora temporanea (L-CE-AELS).
-Permesso per prestazioni transfrontaliere di servizio 8)
+Permesso per prestazioni transfrontaliere
+di servizio9)
 1
-Art. 169)
-È considerato prestatore transfrontaliere di servizio soggetto all’autorizzazione ogni cittadino
-che eﬀettua una siﬀatta prestazione per un periodo superiore a 3 mesi o 90 giorni lavorativi nel corso di un
-anno civile.
+Art. 1610)
+È considerato prestatore transfrontaliere di servizio soggetto all’ottenimento di un permesso
+per stranieri ogni cittadino che eﬀettua una prestazione per un periodo superiore a 3 mesi o 90 giorni
+lavorativi nel corso di un anno civile.
 2
 …
 3
-È autorizzato ad iniziare la propria attività in attesa dell’esame e della decisione dell’istanza di rilascio ogni
-cittadino CE-AELS che chiede di esercitare un’attività di durata superiore a 3 mesi o 90 giorni ma non
-superiore a 4 mesi o 120 giorni lavorativi nel corso di un anno civile. Rimane riservato l’art. 19a.10)
+…
 Permesso per prestazioni transfrontaliere
-di servizio per i cittadini CE-8
-Art. 16a11) I prestatori di servizio indipendenti e i lavoratori dipendenti distaccati dei seguenti nuovi Stati
-membri della Comunità europea (cittadini della CE) Estonia, Lettonia, Lituania, Polonia, Repubblica ceca,
-Slovacchia, Slovenia e Ungheria che svolgono un’attività in uno dei seguenti settori: edilizia, ingegneria e
-rami accessori dell’edilizia, giardinieri-paesaggisti, lavori di pulizia in aziende o a domicilio e servizio di
-sorveglianza e sicurezza necessitano di un permesso dal primo giorno di lavoro.
+di servizio per cittadini dei nuovi
+Stati membri della CE 11)
+Art. 16a12) I prestatori di servizio indipendenti ed i lavoratori dipendenti distaccati da un’impresa con sede
+in uno dei nuovi Stati della CE, che svolgono un’attività in uno dei seguenti settori: edilizia, compresi genio
+civile e rami accessori dell’edilizia, servizi connessi alla produzione agricola e orticola, servizi di pulizia e
+disinfestazione e servizi di vigilanza, necessitano di un permesso dal primo giorno di lavoro.
 Permesso per frontaliere
-Art. 17
-È considerato frontaliere (G-CE-AELS) la persona che risiede nella zona di frontiera attorno alla
-Svizzera e che svolge un’attività lavorativa nella zona di frontiera cantonale.
+Art. 1713)
+È considerata frontaliere (G-CE-AELS) la persona che risiede in un Paese della Comunità
+europea, che svolge un’attività lavorativa in Svizzera e che rientra al proprio domicilio all’estero almeno una
+volta alla settimana.
+Permesso per frontaliere cittadino dei
+nuovi Stati membri della CE
+Art. 17a14) È considerata frontaliere cittadino dei nuovi Stati membri della CE (G-CE-AELS) la persona,
+che risiede nella zona di frontiera attorno alla Svizzera, che svolge un’attività lavorativa nella zona di
+frontiera cantonale e che rientra al proprio domicilio all’estero almeno una volta alla settimana.
 Capitolo II
 Procedure
 Istanze di massima
 1
 Art. 18
 Le istanze di massima (senza indicazione del nome della persona straniera e/o del datore di
-lavoro) intese a ottenere nuovi permessi per esercitare attività lucrativa sono presentate all’Uﬃcio della
-manodopera estera per esame e decisione.
+lavoro) presentate a favore di cittadini dei nuovi Stati membri della CE, intese ad ottenere nuovi permessi
+per esercitare attività lucrativa dipendente, sono presentate all’Uﬃcio della manodopera estera per esame e
+decisione.15)
 2
 L’accoglimento dell’istanza di massima non comporta garanzie per l’ottenimento del permesso
 (riservazione unità di contingente).
 Domande nominative
-Art. 1912) Le domande nominative concernenti le persone straniere che intendono esercitare un’attività
+1
+Art. 1916)
+Le domande nominative concernenti le persone straniere che intendono esercitare un’attività
 lucrativa superiore a 3 mesi o 90 giorni lavorativi per anno civile sono presentate su moduli uﬃciali al
 competente Ufficio regionale degli stranieri.
-Domande nominative
-assunzione d’impiego per i cittadini CE-8
-Art. 19a13) I cittadini dei seguenti nuovi Stati membri della Comunità europea (cittadini della CE) Estonia,
-Lettonia, Lituania, Polonia, Repubblica ceca, Slovacchia, Slovenia e Ungheria che intendono esercitare
-un’attività lucrativa (assunzione d’impiego presso un datore di lavoro svizzero) necessitano di un permesso
-dal primo giorno di lavoro.
+2
+È autorizzato ad iniziare la propria attività in attesa dell’esame e della decisione della domanda di rilascio
+del permesso per stranieri ogni cittadino CE-AELS che chiede di esercitare un’attività lucrativa dipendente
+(assunzione di impiego presso un datore di lavoro svizzero) o indipendente.17)
+Domande nominative assunzione
+d’impiego per i cittadini dei
+18)
+nuovi Stati membri della CE
+Art. 19a19) I cittadini dei nuovi Stati membri della CE, che intendono esercitare un’attività lucrativa
+dipendente (assunzione di impiego presso un datore di lavoro svizzero) necessitano di un permesso dal
+primo giorno di lavoro.
+
+L’inizio dell’attività è subordinato all’ottenimento del permesso per stranieri.
 Capitolo III
 Dimoranti
 Art. 20
 
-…14)
+…20)
 Capitolo IV
 Frontalieri
 
-Zona di frontiera
-Art. 21
-L’elenco dei Comuni della zona di frontiera con il Ticino è pubblicato sul Foglio uﬃciale della
+Zona di frontiera per cittadini
+dei nuovi Stati membri della CE 21)
+Art. 2122) L’elenco dei Comuni della zona di frontiera con il Ticino è pubblicato sul Foglio uﬃciale della
 Repubblica e Cantone Ticino e su altri siti ufficiali (es. Internet).
 Rinnovi e cambiamenti
 Art. 22
@@ -214,7 +227,7 @@ Capitolo V
 Norme comuni
 Art. 23
 
-…15)
+…23)
 TITOLO V
 Notificazione
 
@@ -227,7 +240,7 @@ composizione familiare (segnatamente matrimonio, nascita, adozione, divorzio, ri
 devono essere notificati entro 30 giorni all’Ufficio degli stranieri competente.
 b) Notifiche (art.6)
 1
-Art. 2516)
+Art. 2524)
 La partenza per l’estero, per i titolari di permessi “C”-CE-AELS, deve essere da questi
 notificata entro 30 giorni solo se l’assenza supera i 6 mesi.
 2
@@ -238,8 +251,8 @@ La partenza per l’estero, per i titolari di permessi “L”-CE-AELS, deve ess
 giorni solo se, durante la validità del permesso, l’assenza supera i 6 mesi. La modiﬁca dello scopo del
 soggiorno per i titolari di detto permesso deve essere effettuata sempre dai medesimi entro 8 giorni.
 4
-Nell’ambito della prestazione di servizio autorizzata il cambiamento del posto di lavoro deve essere
-notificato entro 8 giorni.
+Nell’ambito della prestazione transfrontaliera di servizio il cambiamento del genere di prestazione deve
+essere notificato prima dell’inizio della nuova attività.25)
 5
 La notiﬁca della cessazione dell’attività per i titolari dei permessi “G”-CE-AELS deve essere eﬀettuata da
 questi entro 30 giorni. In ogni caso la menzionata notiﬁca della cessazione dell’attività deve avvenire prima
@@ -250,7 +263,7 @@ producendo il contratto di lavoro.
 Le notifiche non esentano dall’obbligo di annuncio presso altre autorità.
 c) rinnovo e proroga dei permessi (art. 6)
 1
-Art. 2617)
+Art. 2626)
 Il rinnovo del termine di controllo dei permessi di domicilio “C”-CE-AELS deve essere chiesto
 almeno 15 giorni prima della scadenza.
 2
@@ -264,6 +277,7 @@ lavoro e dallo straniero almeno 15 giorni prima della scadenza. A tale richiesta
 contratto di lavoro solo se il lavoratore è frontaliere da meno di 1 anno.
 5
 Il rinnovo o la proroga del permesso di dimora temporanea “L”-CE-AELS dev’essere chiesto almeno 15
+
 giorni prima della scadenza.
 Datore di lavoro (art. 6)
 1
@@ -277,7 +291,6 @@ Ufficio di vigilanza sullo Stato civile (art. 5)
 Art. 28
 La Sezione degli enti locali, Uﬃcio di vigilanza sullo stato civile, notiﬁca regolarmente alla
 Sezione dei permessi e dell’immigrazione i casi di adozione, le naturalizzazioni ordinarie nonché i
-
 cambiamenti del nome in conformità all’art. 30 CC concernenti le persone straniere.
 Comuni (art. 3 e 5)
 1
@@ -296,7 +309,7 @@ TITOLO VI
 Tasse
 Capitolo I
 Tasse della Sezione dei permessi e dell’immigrazione
-Art. 3018) Per le operazioni eﬀettuate dalla Sezione dei permessi e dell’immigrazione sono percepite le
+Art. 3027) Per le operazioni eﬀettuate dalla Sezione dei permessi e dell’immigrazione sono percepite le
 seguenti tasse:
 a)
 
@@ -320,21 +333,20 @@ fr. 65.-fr. 30.--
 
 fr. 25.-fr. 12.50
 
-c) …19)
-d) …20)
-e) …21)
+c) …28)
+d) …29)
+e) …30)
 f)
 
 documento attestante il mantenimento della validità del permesso di
 domicilio a seguito di un soggiorno all’estero superiore a 6 mesi
 consecutivi
 ragazzi minori di 18 anni non coniugati
+1
 
 fr. 65.-fr. 30.--
 
-1
-
-Art. 3122)
+Art. 3131)
 La tassa di rilascio, rinnovo, proroga ecc. (fr. 65.-- per gli adulti e fr. 30.-- per i ragazzi minori di
 18 anni non coniugati) comprende anche eventuali modifiche.
 2
@@ -345,8 +357,16 @@ Non sono applicabili tasse di famiglia.
 Per le prestazioni sollecitate in comune da più di dodici persone si preleva una tassa di gruppo unitaria.
 Essa ammonta al massimo a dodici tasse singole.
 Altre tasse
-Art. 3223)
+Art. 3232)
 a)
+
+Le altre tasse di decisione sono stabilite come segue:
+
+per il rilascio, la proroga o la modifica di un visto
+minori di 18 anni non coniugati
+
+fr. 45.-fr. 22.50
+
 b)
 c)
 d)
@@ -355,10 +375,6 @@ f)
 g)
 h)
 
-Le altre tasse di decisione sono stabilite come segue:
-
-per il rilascio, la proroga o la modifica di un visto
-minori di 18 anni non coniugati
 per la proroga tardiva di un visto
 minori di 18 anni non coniugati
 per una decisione negativa
@@ -369,35 +385,42 @@ per una revoca o sospensione di espulsione
 per la richiesta di un estratto del casellario
 minori di 18 anni non coniugati
 
-fr. 45.-fr. 22.50
 fr. 145.-fr. 122.50
 da fr. 50.-- a fr. 100.-da fr. 50.-- a fr. 100.-fr. 150.-fr. 150.-fr. 150.-fr. 25.–
 fr. 12.50
 
 Capitolo II
 Tasse del mercato del lavoro
-
 Istanza di massima
-Art. 3324) Le tasse di decisione per le istanze di massima concernenti i permessi di lavoro di cittadini dei
-seguenti nuovi Stati membri della Comunità europea (cittadini della CE) Estonia, Lettonia, Lituania, Polonia,
-Repubblica ceca, Slovacchia, Slovenia e Ungheria sono stabilite come segue:
+Art. 3333) Le tasse di decisione per le istanze di massima concernenti i permessi di lavoro di cittadini dei
+nuovi Stati membri della CE sono stabilite come segue:
 a) permesso di dimora annuale contingentato
 1 permesso
-fr. 250.-2 o più permessi fr. 500.-b) permesso di dimora temporaneo contingentato
+fr. 250.-2 o più permessi
+fr. 500.-b) permesso di dimora temporaneo contingentato
 1 permesso
-fr. 150.-2 o più permessi fr. 300.-c) permesso di dimora temporaneo non contingentato
+fr. 150.-2 o più permessi
+fr. 300.-c) permesso di dimora temporaneo non contingentato
 1 permesso
-fr. 100.-2 o più permessi fr. 200.-d) permesso per frontalieri
+fr. 100.-2 o più permessi
+fr. 200.-d) permesso per frontalieri
 1 permesso
-fr. 70.-2 o più permessi fr. 140.-Domande nominative
-Art. 3425) Le tasse di decisione per l’esercizio di un’attività lucrativa concernenti i permessi di lavoro di
-cittadini dei seguenti nuovi Stati membri della Comunità europea (cittadini della CE) Estonia, Lettonia,
-Lituania, Polonia, Repubblica ceca, Slovacchia, Slovenia e Ungheria sono stabilite come segue:
+fr. 70.-2 o più permessi
+fr. 140.--.
+Domande nominative
+Art. 3434) Le tasse di decisione per l’esercizio di un’attività lucrativa concernenti i permessi di lavoro di
+cittadini dei nuovi Stati membri della CE sono stabilite come segue:
 a) permesso di dimora annuale contingentato
-fr. 250.-b) permesso di dimora temporaneo contingentato
-fr. 150.-c) permesso di dimora temporaneo non contingentato fr. 100.-d) permesso per frontalieri
-fr. 70.-e) permesso per artisti e musicisti
-fr. 70.-Capitolo III
+fr. 250.--;
+b) permesso di dimora temporaneo contingentato
+fr. 150.--;
+c) permesso di dimora temporaneo non contingentato
+fr. 100.--;
+d) permesso per frontalieri
+fr. 70.--;
+e) permesso per artisti e musicisti
+fr. 70.--.
+Capitolo III
 Norme comuni
 Anticipo (art. 7 e 8)
 Art. 35
@@ -418,10 +441,11 @@ Art. 38
 L’Uﬃcio giuridico, per quanto non diversamente disposto, emette, giusta l’art. 23 cpv. 6 della
 Legge federale concernente la dimora e il domicilio degli stranieri (LDDS), le contravvenzioni relative alle
 infrazioni al presente regolamento e alle disposizioni in materia di persone straniere.
-Contravvenzioni dell’Ufficio manodopera estera
-(art. 12)
-Art. 3926)
+Contravvenzioni dell’Ufficio manodopera
+estera (art. 12)
+Art. 3935)
 L’Uﬃcio della manodopera estera emette le contravvenzioni, giusta l’art. 23 cpv. 6 LDDS,
+
 relative alle infrazioni alle disposizioni di sua competenza del presente regolamento.
 Cauzione (art. 12 e 13)
 Art. 40
@@ -431,7 +455,6 @@ Altre sanzioni amministrative (art. 13)
 Art. 41
 Le sanzioni amministrative previste dall’Ordinanza federale concernente la limitazione
 dell’effettivo degli stranieri sono prese dall’Ufficio della manodopera estera.
-
 TITOLO VIII
 Disposizioni finali
 Abrogazione
@@ -441,7 +464,7 @@ del 9 febbraio 1999 è abrogato.
 Entrata in vigore
 Art. 43
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.27)
+entra immediatamente in vigore.36)
 
 Pubblicato nel BU 2002, 180.
 
@@ -464,87 +487,119 @@ Lett. introdotta dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
 
 5)
 
-Cpv. modificato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+Cpv. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 
 6)
-Art. reintrodotto dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente
-abrogazione: BU 2004, 240.
+Cpv. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedente modiﬁca:
+BU 2004, 240.
 7)
-Art. reintrodotto dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente
-abrogazione: BU 2004, 240.
+Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
+BU 2004, 240; BU 2006, 129.
 8)
+Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
+BU 2004, 240; BU 2006, 129.
+9)
 
 Nota marginale modificata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
 
-9)
-
-Art. modificato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-
 10)
-
-Cpv. modificato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129.
-
+Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
+BU 2004, 240; BU 2006, 129.
 11)
 
-Art. introdotto dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129.
+Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 
 12)
-
-Art. modificato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-
+Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedente modiﬁca: BU
+2006, 129.
 13)
 
-Art. introdotto dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129.
+Art. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 
 14)
 
-Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+Art. introdotto dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 
 15)
 
-Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+Cpv. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 
 16)
-Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca: BU
-2004, 240.
+
+Art. modificato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+
 17)
-Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca: BU
-2004, 240.
+
+Cpv. introdotto dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+
 18)
 
-Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
+Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 
 19)
-
-Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-
+Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedente modiﬁca: BU
+2006, 129.
 20)
 
-Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
 
 21)
 
-Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 
 22)
 
-Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
+Art. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 
 23)
+
+Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+
+24)
+Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca: BU
+2004, 240.
+25)
+
+Cpv. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+
+26)
+Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca: BU
+2004, 240.
+27)
+
+Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
+
+28)
+
+Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+
+29)
+
+Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+
+30)
+
+Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+
+31)
+
+Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
+
+32)
 2003, 77.
 
 Art. modiﬁcato dal R 3.2.2004; in vigore dal 6.2.2004 - BU 2004, 53; precedente modiﬁca: BU
 
-24)
-Art. reintrodotto dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente
-abrogazione: BU 2004, 240.
-25)
-Art. reintrodotto dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedenti modiﬁche:
-BU 2003, 77; BU 2004, 240.
-26)
+33)
+Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
+BU 2004, 240; BU 2006, 129.
+34)
+Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
+BU 2003, 77; BU 2004, 240; BU 2006, 129.
+35)
 
 Art. modificato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
 
-27)
+36)
 
 Entrata in vigore: 5 luglio 2002 - BU 2002, 187.
