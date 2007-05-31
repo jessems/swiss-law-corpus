@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.30"
 title: "Arrêté étendant le champ d'application de la convention collective de travail du deux-roues conclue à Genève le 14 novembre 2000"
 lang: "fr"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/173864/fr"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/173867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31279"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Arrêté étendant le champ d'application de la
 convention collective de travail
 du deux-roues conclue à Genève le 14 novembre
 2000
+(ArCCT-DR)
 
 J 1 50.30
 
@@ -51,6 +52,46 @@ porte effet jusqu'au 31 décembre 2010.
 2 Il est publié dans la Feuille d'avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
 Approuvé par le Département fédéral de l'économie le 4 octobre 2006.
 
+Arrêté étendant le champ d'application de diverses modifications à la convention collective de travail du deux-roues conclue à Genève le 14 novembre 2000
+du 18 avril 2007
+(Entrée en vigueur : 1 er juin 2007)
+
+LE CONSEIL D'ÉTAT,
+vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
+vu la loi sur l'inspection et les relations du travail, du 12 mars 2004;
+vu son arrêté du 6 septembre 2006 étendant le champ d'application de la convention collective de travail du deux-roues et portant extension de diverses modifications apportées à la
+convention précitée;
+vu la requête présentée le 20 février 2007 par la Commission paritaire conventionnelle (CPC) du 2 roues - Genève, au nom des parties contractantes, et sollicitant l'extension du champ
+d'application de diverses modifications à ladite convention;
+vu la publication de la requête dans la Feuille d'avis officielle du canton de Genève N° 36 du 28 mars 2007, publication signalée dans la Feuille officielle suisse du commerce N° 68 du
+10 avril 2007;
+considérant qu'aucune opposition n'a été formée contre cette demande dans le délai de 15 jours à dater de la publication susmentionnée;
+considérant que les conditions de la loi fédérale précitée sont remplies;
+sur la proposition du département de la solidarité et de l'emploi,
+arrête :
+Art. 1
+Le champ d'application des clauses reproduites en annexe, qui modifient la convention collective de travail du deux-roues, est étendu, à l'exception des passages imprimés en
+caractères italiques.
+Art. 2
+Le présent arrêté s'applique à tout le territoire du canton de Genève.
+Art. 3
+Les clauses étendues s'appliquent aux rapports de travail entre
+d'une part :
+toutes les entreprises actives dans le secteur des cycles et motos ayant leur siège, une succursale ou un établissement dans le canton de Genève;
+et, d'autre part :
+tous les travailleurs occupés par une entreprise à l'exception des employés supérieurs, du personnel de vente, des apprentis, des travailleurs à domicile, des stagiaires et des auxiliaires
+engagés pour une durée n'excédant pas trois mois.
+Art. 4
+Les dispositions étendues de l'avenant reproduit en annexe, relatives aux conditions minimales de travail et de salaire, au sens de l'article 2, alinéa 1, de la loi fédérale sur les
+travailleurs détachés (Ldét - RS 823.20), et des articles 1, 2 et 8a de son ordonnance (Odét - 823.201), ainsi que l'article 12 et l'annexe 1 de la CCT sont également applicables aux
+employeurs ayant leur siège en Suisse, mais à l'extérieur de Genève, ainsi qu'à leurs employés, pour autant qu'ils exécutent un travail dans le canton de Genève. La commission
+paritaire conventionnelle (CPC) du 2 roues est compétente pour effectuer le contrôle de ces dispositions étendues.
+Art. 5
+1 Après approbation par le Département fédéral de l'économie, le présent arrêté entre en vigueur dès le premier jour du mois qui suit sa publication dans la Feuille d'avis officielle. Il
+porte effet jusqu'au 31 décembre 2010.
+2 Il est publié dans la Feuille d'avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
+Approuvé par le Département fédéral de l'économie le 4 mai 2007.
+
 RSG
 
 Intitulé
@@ -59,13 +100,16 @@ Date d'adoption Entrée en vigueur
 
 J 1 50.30
 
-Arrêté étendant le champ d'application de la convention collective de travail du deux-roues conclue à
+Arrêté étendant le champ d’application de la convention collective de travail du deux-roues conclue à
 Genève le 14 novembre 2000
 
 06.09.2006
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 01.11.2006
+
+18.04.2007
+
+01.06.2007
+
+Modification :
+1. arrêté étendant le champ d’application de diverses modifications à la convention collective de travail du deux-roues conclue à Genève le 14 novembre 2000
