@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.110"
 title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
 lang: "it"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/39487/it"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/39490/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
 format: "pdf"
 ---
@@ -53,15 +53,22 @@ II.
 Alloggiamento di clienti
 
 Art.
+1
 
 3
 
 Campo di validità
 
-1 Chi dà alloggio a persone dietro compenso, è tenuto a notificare alla polizia gli alloggiati.
+2 Chi dà alloggio a stranieri dietro compenso, è tenuto a garantire che gli stranieri compilino la cedola di notifica.
+
 2 Viene considerato alloggiamento anche la messa a disposizione di un fondo per abitarvi in tenda temporaneamente o
 
 per un periodo di tempo più lungo, di roulotte o di attrezzature simili.
+3
+
+3 I comuni possono estendere l'obbligo di notifica agli svizzeri al massimo fino al 31.12.2012, nonché disciplinare la
+
+trasmissione della notifica ad un ufficio comunale.
 Art.
 
 4
@@ -80,25 +87,22 @@ Cedola di notifica
 1 La notifica viene effettuata su una cedola ufficiale di notifica, che viene rilasciata alla persona alloggiante attraverso
 
 intermediazione del comune.
-2 Le cedole speciali di notifica dei comuni e dei privati devono corrispondere alla cedola ufficiale di notifica in quanto a
+2 4 Il contenuto delle cedole speciali di notifica dei comuni e dei privati deve corrispondere a quello della cedola ufficiale
 
-forma, contenuto e dimensione.
+di notifica.
 Art.
 
-6
+6 5
 
-Obbligo d'identificazione
-
-Al loro arrivo gli alloggiati stranieri devono dichiarare la propria identità esibendo un documento d'identificazione valido
-(passaporto, documento d'identificazione o altro documento sostitutivo del passaporto).
 Art.
-1
 
 7
 
+1
+
 Coniugi, figli
 
-2 I coniugi e le coppie che vivono in unione domestica registrata devono compilare una sola cedola di notifica.
+6 I coniugi e le coppie che vivono in unione domestica registrata devono compilare una sola cedola di notifica.
 
 2 I figli accompagnati da una persona responsabile della loro educazione possono essere registrati nella cedola di
 
@@ -115,32 +119,28 @@ Gruppi
 gruppo.
 Art.
 
-9
+9 7
 
 Obblighi della persona alloggiante
 
-1 La persona che dà alloggio provvede a che la cedola di notifica venga compilata per intero e firmata dalla persona
+1 La persona che dà alloggio provvede a che la cedola di notifica venga debitamente compilata e firmata dalla persona
 
 alloggiata.
-2 Per gli alloggiati stranieri i dati devono essere verificati sulla scorta di un documento d'identificazione valido; genere e
+2 I dati devono essere verificati sulla scorta di un documento d'identificazione valido (passaporto, carta d'identità o altro
 
-numero del documento d'identificazione devono essere annotati sulla cedola di notifica.
+documento sostitutivo del passaporto); genere e numero del documento d'identificazione devono essere annotati sulla
+cedola di notifica.
+10 8
+
 Art.
 
-10
+Conservazione della cedola di notifica
 
-Trasmissione della cedola di notifica
+La persona che dà alloggio deve conservare le cedole di notifica per un anno e metterle in qualunque momento a
+disposizione degli organi di polizia.
+11 9
 
-La persona che dà alloggio trasmette l'originale della cedola di notifica e della lista collettiva entro 24 ore al servizio della
-Polizia cantonale localmente competente.
 Art.
-
-11
-
-Conservazione
-
-La Polizia cantonale è autorizzata a registrare elettronicamente le cedole di notifica e conservare i dati e le cedole al
-massimo per tre anni.
 III.
 
 Commercio al minuto di bevande distillate
@@ -163,7 +163,7 @@ Moduli
 1 L'UET mette a disposizione dei comuni i moduli ufficiali.
 2 Questi li recapitano alla persona avente diritto al più tardi unitamente alla patente rilasciata sulla base dell'articolo 3
 
-capoverso 1 della legge sugli esercizi pubblici e gli alberghi 3 .
+capoverso 1 della legge sugli esercizi pubblici e gli alberghi 10 .
 Art.
 
 14
@@ -233,7 +233,7 @@ Art.
 
 Abrogazione
 
-L'ordinanza concernente la notifica degli alloggiati alla polizia del 20 agosto 1979 4 viene abrogata.
+L'ordinanza concernente la notifica degli alloggiati alla polizia del 20 agosto 1979 11 viene abrogata.
 Art.
 
 20
@@ -256,13 +256,41 @@ CSC 945.100
 
 2
 
-Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica registrata
-di coppie omosessuali, art. 1, n. 7, AGS 2007, 1033; entrato in vigore il 1° apr. 2007
+Testo giusta DG del 27 mar. 2007; entrato in vigore il 1° giu. 2007
 
 3
 
-CSC 945.100
+Introduzione giusta DG del 27 mar. 2007; entrata in vigore il 1° giu. 2007
 
 4
+
+Testo giusta DG del 27 mar. 2007; entrato in vigore il 1° giu. 2007
+
+5
+
+Abrogazione giusta DG del 27 mar. 2007; entrata in vigore il 1° giu. 2007
+
+6
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica registrata
+di coppie omosessuali, art. 1, n. 7, AGS 2007, 1033; entrato in vigore il 1° apr. 2007
+
+7
+
+Testo giusta DG del 27 mar. 2007; entrato in vigore il 1° giu. 2007
+
+8
+
+Testo giusta DG del 27 mar. 2007; entrato in vigore il 1° giu. 2007
+
+9
+
+Abrogazione giusta DG del 27 mar. 2007; entrata in vigore il 1° giu. 2007
+
+10
+
+CSC 945.100
+
+11
 
 CSC 618.400

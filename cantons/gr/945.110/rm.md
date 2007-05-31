@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.110"
 title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
 lang: "rm"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/39487/rm"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/39490/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
 format: "pdf"
 ---
@@ -52,15 +52,23 @@ II.
 Alloschament da giasts
 
 Art.
+1
 
 3
 
 Champ d'applicaziun
 
-1 Tgi che dat alloschi a persunas cunter pajament è obligà d'annunziar las persunas alloschadas a la polizia.
+2 Tgi che dat alloschi a persunas da l'exteriur è obligà da garantir che las persunas da l'exteriur empleneschian il
+
+formular d'annunzia.
 2 Dar alloschi signifitgescha er metter a disposiziun in bain immobigliar per ina dimora transitorica u da pli lunga durada
 
 en tendas, en rulottas u en indrizs sumegliants.
+3
+
+3 Las vischnancas pon extender l'obligaziun d'annunzia maximalmain fin ils 31 da december 2012 sin persunas da la
+
+Svizra sco er reglar l'annunzia tar in post communal.
 Art.
 
 4
@@ -79,26 +87,22 @@ Formular d'annunzia
 1 L'annunzia succeda sin in formular d'annunzia uffizial che vegn consegnà da la persuna che dat alloschi, e quai per
 
 intermediaziun da la vischnanca.
-2 Formulars d'annunzia spezials da vischnancas e da persunas privatas ston correspunder areguard la furma, areguard il
+2
 
-cuntegn ed areguard la dimensiun al formular uffizial.
+4 Formulars d'annunzia spezials da vischnancas e da persunas privatas ston correspunder areguard il cuntegn al
+
+formular uffizial.
 Art.
 
-6
+6 5
 
-Obligaziun da sa legitimar
-
-Persunas alloschadas estras ston sa legitimar tar lur arrivada cun preschentar in document d'identitad valaivel
-(passaport, carta d'identitad u in auter document che remplazza il passaport).
 Art.
-1
 
 7
 
 Conjugals, uffants
 
-2 Conjugals e pèrs che vivan en in partenadi registrà ston emplenir mo in formular d'annunzia.
-
+1 6 Conjugals e pèrs che vivan en in partenadi registrà ston emplenir mo in formular d'annunzia.
 2 Uffants che vegnan accumpagnads d'ina persuna cun la pussanza dals geniturs pon vegnir registrads sin il formular
 
 d'annunzia da quella.
@@ -114,36 +118,30 @@ Gruppas
 da las commembras e dals commembers da la gruppa.
 Art.
 
-9
+9 7
 
 Obligaziuns da la persuna che dat alloschi
 
-1 La persuna che dat alloschi procura ch'il formular d'annunzia vegnia emplenì cumplettamain e suttascrit da la persuna
+1 La persuna che dat alloschi procura ch'il formular d'annunzia vegnia emplenì en urden e suttascrit da la persuna
 
 alloschada.
+2 Las indicaziuns ston vegnir verifitgadas cun agid d'in document d'identitad valaivel (passaport, carta d'identitad u auter
 
-2 Tar persunas alloschadas estras ston vegnir verifitgadas las indicaziuns cun agid d'in document d'identitad valaivel; il
-
-gener ed il numer dal document d'identitad vegnan inscrits sin il formular d'annunzia.
+document che remplazza il passaport); il gener ed il numer dal document d'identitad vegnan inscrits sin il formular
+d'annunzia.
 Art.
 
-10
+10 8
 
-Transmetter il formular d'annunzia
+Tegnair en salv il formular d'annunzia
 
-La persuna che dat alloschi transmetta l'original dal formular d'annunzia e da la glista collectiva entaifer 24 uras al post
-da la polizia chantunala ch'è cumpetent al lieu.
+La persuna che dat alloschi sto tegnair en salv ils formulars d'annunzia durant in onn ed als metter a disposiziun da tut
+temp als organs da polizia.
 Art.
-
-11
-
-Conservaziun
-
-La polizia chantunala dastga registrar electronicamain ils formulars d'annunzia e conservar las datas ed ils formulars
-d'annunzia durant maximalmain trais onns.
 III.
 Art.
 
+11 9
 Commerzi en detagl cun bavrondas destilladas
 12
 
@@ -161,7 +159,7 @@ Formulars
 1 Il UET metta a disposiziun ils formulars uffizials a las vischnancas.
 2 Las vischnancas als transmettan il pli tard ensemen cun la permissiun ch'è vegnida concedida sin fundament da
 
-l'artitgel 3 alinea 1 da la lescha d'ustaria 3 a la persuna autorisada.
+l'artitgel 3 alinea 1 da la lescha d'ustaria 10 a la persuna autorisada.
 Art.
 
 14
@@ -223,8 +221,7 @@ Controlla
 1 Il UET è autorisà da far las controllas necessarias.
 2 En spezial po el prender invista da documents e controllar provisiuns, sche quellas èn impurtantas per fixar la vendita
 
-tenor l'artitgel 17 da la lescha d'ustaria 4 .
-
+tenor l'artitgel 17 da la lescha d'ustaria 11 .
 IV.
 
 Disposiziuns finalas
@@ -235,7 +232,7 @@ Art.
 
 Aboliziun dal dretg vertent
 
-L'ordinaziun davart l'annunzia poliziala da persunas alloschadas dals 20 d'avust 1979 5 vegn abolida.
+L'ordinaziun davart l'annunzia poliziala da persunas alloschadas dals 20 d'avust 1979 12 vegn abolida.
 Art.
 
 20
@@ -258,17 +255,45 @@ DG 945.100
 
 2
 
-versiun tenor l'art. 1 cifra 7 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala davart il
-partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1033; entrà en vigur il 1. d'avrigl 2007
+versiun tenor CR dals 27 da mars 2007; entrà en vigur il 1. da zercladur 2007
 
 3
 
-DG 945.100
+integraziun tenor CR dals 27 da mars 2007; entrà en vigur il 1. da zercladur 2007
 
 4
 
-DG 945.100
+versiun tenor CR dals 27 da mars 2007; entrà en vigur il 1. da zercladur 2007
 
 5
+
+abolì tenor CR dals 27 da mars 2007; entrà en vigur il 1. da zercladur 2007
+
+6
+
+versiun tenor l'art. 1 cifra 7 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala davart il
+partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1033; entrà en vigur il 1. d'avrigl 2007
+
+7
+
+versiun tenor CR dals 27 da mars 2007; entrà en vigur il 1. da zercladur 2007
+
+8
+
+versiun tenor CR dals 27 da mars 2007; entrà en vigur il 1. da zercladur 2007
+
+9
+
+abolì tenor CR dals 27 da mars 2007; entrà en vigur il 1. da zercladur 2007
+
+10
+
+DG 945.100
+
+11
+
+DG 945.100
+
+12
 
 CUL 1979, 508
