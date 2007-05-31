@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Ordinanza dell' 8 marzo 2002 sulle aliquote di dazio per le merci nel traffico con l'AELS e la CE (Ordinanza sul libero scambio)"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20070501-it-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20070601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ con l’AELS e la CE
 632.421.0
 
 (Ordinanza sul libero scambio)
-dell’8 marzo 2002 (Stato 1° maggio 2007)
+dell’8 marzo 2002 (Stato 1° giugno 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure economiche
@@ -146,9 +146,9 @@ Abrogata dal n. I dell’O del 22 dic. 2004, con effetto dal 1° feb. 2005 (RU 2
 RU 2003 2685
 Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4599).
-Nuovo testo giusta il n. 22 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 22 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 22 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 22 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 
 O sul libero scambio
@@ -203,13 +203,13 @@ contingenti doganali 32, 101, 102, 104–112, 115–116, 119–150 e 201.
 Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4599).
 RS 916.01
-Nuovo testo giusta il n. 22 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 22 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. II dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5551).
 Abrogato dal n. I dell’O dell’8 nov. 2006, con effetto dal 1° apr. 2007 (RU 2006 4659).
 Introdotto dal n. I dell’O del 18 ago. 2004 (RU 2004 4599). Nuovo testo giusta il n. 22
-dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
+dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
 RS 631.01
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4659).
@@ -475,8 +475,8 @@ Nuovo testo giusta il n. II cpv. 1 dell’O del 22 dic. 2004, in vigore dal 1° 
 modifica degli all. alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito
 della soppressione della denaturazione di cereali panificabili (RU 2006 867), dal n. I
 dell’O del 28 giu. 2006 (RU 2006 2901), dal n. II 8 dell’all. 4 all’O del 28 giu. 2006,
-in vigore dal 1° gen. 2007 (RU 2006 2995) e dal n. II dell’O dell’8 nov. 2006, in vigore
-dal 1° gen. 2007 (RU 2006 4659).
+in vigore dal 1° gen. 2007 (RU 2006 2995), dal n. II dell’O dell’8 nov. 2006
+(RU 2006 4659) e dal n. I dell’O del 16 mag. 2007 (RU 2007 2273).
 [37] ex 0106.1900: animali da pelliccia = esente
 [38] ex 0208.4000: carne di balena = esente
 
@@ -565,6 +565,7 @@ em
 em
 em
 em
+esente
 
 esente
 em
