@@ -4,8 +4,8 @@ sr: "193.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/253"
 title: "Legge federale del 19 dicembre 2003 su misure di promozione civile della pace e di rafforzamento dei diritti dell'uomo"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-253-20040501-it-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-253-20070601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e di rafforzamento dei diritti dell’uomo
 
 193.9
 
-del 19 dicembre 2003 (Stato 4 maggio 2004)
+del 19 dicembre 2003 (Stato 1° giugno 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 54 capoverso 1 della Costituzione federale1;
@@ -35,17 +35,11 @@ a.
 della legge federale del 19 marzo 19763 sulla cooperazione allo sviluppo e
 l’aiuto umanitario internazionali;
 
-b.
-
-del decreto federale del 24 marzo 19954 concernente la cooperazione con gli
-Stati dell’Europa dell’Est;
-
+b.4 della legge federale del 24 marzo 20065 sulla cooperazione con gli Stati dell’Europa dell’Est;
 c.
-
-della legge militare del 3 febbraio 19955.
-
 Art. 2
 
+della legge militare del 3 febbraio 19956.
 Scopi
 
 Con le misure previste dalla presente legge, la Confederazione intende:
@@ -71,8 +65,11 @@ FF 2002 6779
 3
 RS 974.0
 4
-RS 974.1
+Nuovo testo giusta l’art. 21 n. 1 della LF del 24 mar. 2006 sulla cooperazione con gli Stati
+dell’Europa dell’Est, in vigore dal 1° gen. 2007 (RS 974.1).
 5
+RS 974.1
+6
 RS 510.10
 
 1
@@ -172,7 +169,7 @@ Art. 9
 
 Trattamento di dati
 
-L’articolo 2 della legge federale del 24 marzo 20006 sul trattamento di dati personali
+L’articolo 2 della legge federale del 24 marzo 20007 sul trattamento di dati personali
 in seno al Dipartimento federale degli affari esteri si applica per analogia al trattamento di dati inerenti alle misure adottate in applicazione della presente legge.
 Art. 10
 
@@ -184,7 +181,7 @@ Art. 11
 
 Diritto previgente: abrogazione
 
-La legge federale del 15 dicembre 20007 sulla partecipazione e la concessione di
+La legge federale del 15 dicembre 20008 sulla partecipazione e la concessione di
 aiuti finanziari della Confederazione al Centro Henry Dunant per il Dialogo umanitario è abrogata.
 Art. 12
 
@@ -193,11 +190,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° maggio 20048
+Data dell’entrata in vigore: 1° maggio 20049
 
-6
 7
 8
+9
 
 RS 235.2
 [RU 2002 1896]

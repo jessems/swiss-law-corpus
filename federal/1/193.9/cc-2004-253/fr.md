@@ -4,8 +4,8 @@ sr: "193.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/253"
 title: "Loi fédérale du 19 décembre 2003 sur des mesures de promotion civile de la paix et de renforcement des droits de l'homme"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-253-20040501-fr-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-253-20070601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de renforcement des droits de l’homme
 
 193.9
 
-du 19 décembre 2003 (Etat le 4 mai 2004)
+du 19 décembre 2003 (Etat le 1er juin 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 54, al. 1, de la Constitution1,
@@ -36,17 +36,12 @@ a.
 la loi fédérale du 19 mars 1976 sur la coopération au développement et
 l’aide humanitaire internationales3;
 
-b.
-
-l’arrêté fédéral du 24 mars 1995 concernant la coopération avec les Etats
-d’Europe de l’Est4;
-
+b.4 la loi fédérale du 24 mars 2006 sur la coopération avec les Etats d’Europe de
+l’Est5;
 c.
-
-la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire5.
-
 Art. 2
 
+la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire6.
 Buts
 
 Par la présente loi, la Confédération entend contribuer à:
@@ -72,8 +67,11 @@ FF 2002 7063
 3
 RS 974.0
 4
-RS 974.1
+Nouvelle teneur selon l’art. 21 ch. 1 de la LF du 24 mars 2006 sur la coopération avec les
+Etats d’Europe de l’Est, en vigueur depuis le 1er juin 2007 (RS 974.1).
 5
+RS 974.1
+6
 RS 510.10
 
 1
@@ -126,7 +124,8 @@ Art. 5
 
 Evaluation
 
-Le Conseil fédéral veille à une utilisation efficace des moyens accordés. Il fait procéder à des évaluations à intervalles réguliers et remet un rapport à l’Assemblée fédérale pour chaque période de crédit.
+Le Conseil fédéral veille à une utilisation efficace des moyens accordés. Il fait procéder à des évaluations à intervalles réguliers et remet un rapport à l’Assemblée
+fédérale pour chaque période de crédit.
 Art. 6
 
 Compétence
@@ -175,7 +174,7 @@ Art. 9
 Traitement des données
 
 L’art. 2 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles
-au Département fédéral des affaires étrangères6 s’applique par analogie au traitement
+au Département fédéral des affaires étrangères7 s’applique par analogie au traitement
 de données en rapport avec les mesures prévues par la présente loi.
 Art. 10
 
@@ -189,7 +188,7 @@ Abrogation du droit en vigueur.
 
 La loi fédérale du 15 décembre 2000 concernant la participation et l’octroi d’une
 aide financière de la Confédération au Centre Henry-Dunant pour le Dialogue
-humanitaire7 est abrogée.
+humanitaire8 est abrogée.
 Art. 12
 
 Référendum et entrée en vigueur
@@ -197,11 +196,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er mai 20048
+Date de l’entrée en vigueur: 1er mai 20049
 
-6
 7
 8
+9
 
 RS 235.2
 [RO 2002 1896]

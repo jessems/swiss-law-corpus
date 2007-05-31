@@ -4,8 +4,8 @@ sr: "193.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/253"
 title: "Bundesgesetz vom 19. Dezember 2003 über Massnahmen zur zivilen Friedensförderung und Stärkung der Menschenrechte"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-253-20040501-de-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-253-20070601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und Stärkung der Menschenrechte
 
 193.9
 
-vom 19. Dezember 2003 (Stand am 4. Mai 2004)
+vom 19. Dezember 2003 (Stand am 1. Juni 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 54 Absatz 1 der Bundesverfassung1,
@@ -34,17 +34,12 @@ a.
 
 Bundesgesetz vom 19. März 19763 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe;
 
-b.
-
-Bundesbeschluss vom 24. März 19954 über die Zusammenarbeit mit den
-Staaten Osteuropas;
-
+b.4 Bundesgesetz vom 24. März 20065 über die Zusammenarbeit mit den Staaten Osteuropas;
 c.
-
-Bundesgesetz vom 3. Februar 19955 über die Armee und die Militärverwaltung.
 
 Art. 2
 
+Bundesgesetz vom 3. Februar 19956 über die Armee und die Militärverwaltung.
 Ziele
 
 Mit den Massnahmen nach diesem Gesetz will der Bund:
@@ -72,8 +67,11 @@ BBl 2002 7611
 3
 SR 974.0
 4
-SR 974.1
+Fassung gemäss Art. 21 Ziff.1 des BG vom 24. März 2006 über die Zusammenarbeit
+mit den Staaten Osteuropas, in Kraft seit 1. Juni 2007 (SR 974.1).
 5
+SR 974.1
+6
 SR 510.10
 
 1
@@ -174,7 +172,7 @@ Art. 9
 Datenbearbeitung
 
 Für die Bearbeitung von Daten im Zusammenhang mit Massnahmen nach diesem
-Gesetz gilt Artikel 2 des Bundesgesetzes vom 24. März 20006 über die Bearbeitung
+Gesetz gilt Artikel 2 des Bundesgesetzes vom 24. März 20007 über die Bearbeitung
 von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten sinngemäss.
 Art. 10
 
@@ -187,7 +185,7 @@ Art. 11
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 15. Dezember 20007 über die Teilnahme und die Finanzhilfe
+Das Bundesgesetz vom 15. Dezember 20008 über die Teilnahme und die Finanzhilfe
 des Bundes an das Henry-Dunant-Zentrum für den humanitären Dialog wird aufgehoben.
 Art. 12
 
@@ -196,11 +194,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 20048
+Datum des Inkrafttretens: 1. Mai 20049
 
-6
 7
 8
+9
 
 SR 235.2
 [AS 2002 1896]
