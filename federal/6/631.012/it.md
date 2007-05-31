@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070501-it-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° maggio 2007)
+del 4 aprile 2007 (Stato 1° giugno 2007)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -376,14 +376,13 @@ b.
 
 secondo la massa lorda, se le materie prime sono consegnate intatte.
 
-2 La DGD stabilisce il genere di conteggio d’intesa con il richiedente.
-
 5
 
 631.012
 
 Ordinamento generale
 
+2 La DGD stabilisce il genere di conteggio d’intesa con il richiedente.
 3 Fanno stato:
 
 a.
@@ -659,11 +658,11 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 
 Ordinamento generale
 
-Allegato 1
+Allegato 19
 (art. 3)
 
 Agevolazioni doganali in base allo scopo d’impiego
-Voce di tariffa9 Designazione della merce
+Voce di tariffa10 Designazione della merce
 
 Impiego
 
@@ -704,14 +703,13 @@ Carni e frattaglie commestibili di
 0208.
 
 9
+10
 
 10
 
 Carni e frattaglie commestibili di conigli
 10 00 o di lepri o di selvaggina, congelate
 90 10
-
-RS 632.10 all.
 
 Dazio di
 favore
@@ -765,6 +763,10 @@ e il pollame domestico)
 —.10
 
 —.10
+
+Aggiornato dai n. I dell’O del DFF del 29 mag. 2007 (RU 2007 2691) e della Direzione
+generale delle Dogane del 6 giu. 2007 (RU 2007 2883).
+RS 632.10, All.
 
 631.012
 
@@ -1064,7 +1066,6 @@ Orzo
 1008.
 
 1102.
-1102.
 
 90 29
 00 29
@@ -1082,7 +1083,6 @@ Orzo
 90 59
 
 20 10
-90 51
 
 Granoturco
 Sorgo a grani
@@ -1100,7 +1100,6 @@ Triticale
 Altri cereali
 
 Farina di granturco
-Farina di riso
 
 Impiego
 
@@ -1156,9 +1155,6 @@ foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
 
 2.—
 1.85
@@ -1178,7 +1174,6 @@ per il foraggiamento
 6.50
 
 20.—
-20.—
 
 13
 
@@ -1194,8 +1189,11 @@ Impiego
 
 1102.
 
-Farine di altri cereali
+Farina di riso
 
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1251,9 +1249,13 @@ per usi tecnici
 
 10.—
 
+1102.
 1103.
 
+90 51
 90 61
+
+Farine di altri cereali
 
 Semole, semolini e agglomerati in forma
 di pellets, di cereali
@@ -1287,6 +1289,8 @@ Dazio di
 favore
 Fr. / 100 kg
 peso lordo
+
+20.—
 
 4.50
 40.—
@@ -2395,9 +2399,9 @@ peso lordo
 1.—
 1.––
 ––.10
-20.43
+16.29
 
-29.04
+25.68
 
 631.012
 
@@ -2423,7 +2427,7 @@ Merci nel traffico con la Comunità
 economica europea, con l’Associazione
 europea di libero scambio e con paesi
 che beneficiano di agevolazioni secondo
-l’ordinanza del 25 giugno 199510 sulle
+l’ordinanza del 25 giugno 199511 sulle
 aliquote di dazio per le merci nel traffico
 con gli Stati con cui esistono accordi di
 libero scambio: fr. 4.80.
@@ -2458,7 +2462,7 @@ Legumi da granella, sgranati, precotti o
 Peperoncini (capsicum annuum L.),
 99 11 in recipienti eccedenti 50 kg
 
-10
+11
 
 Impiego
 
@@ -2469,7 +2473,7 @@ peso lordo
 
 per usi tecnici
 
-4.53
+4.94
 
 utilizzato come sostanza
 nutritiva per i batteri
@@ -2479,7 +2483,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-––.64
+––.70
 
 per l’ulteriore
 lavorazione industriale
@@ -2776,8 +2780,9 @@ Preparazioni foraggere senza valore
 90 89
 Indicare nella dichiarazione per
 l’importazione il nome del prodotto
-secondo il permesso della Stazione
-federale di ricerca Agroscope LiebefeldPoisieux ALP.
+secondo il permesso della Stazione di
+ricerca Agroscope Liebefeld-Posieux
+ALP.
 2903.
 Cloroformio (triclorometano)
 13 00 tecnico
@@ -3427,6 +3432,9 @@ di fibre di vetro
 7204.
 Autoveicoli, usati, di ferro o di acciaio
 49 00
+7217.
+Fili di ferro o di acciai non legati
+10 10
 7225.
 Lamiere dette «magnetiche«, di acciaio
 11 11/ al silicio, in lastre o in nastri, senza
@@ -3474,6 +3482,8 @@ filtri
 
 per la frantumazione
 (shredder)
+per la fabbricazione di
+punte di filo di ferro
 costruzione di parti
 elettriche di macchine
 ed apparecchi
@@ -3491,6 +3501,7 @@ di tariffa 8704
 
 10.—
 
+––.10
 —.20
 
 —.60
@@ -3507,7 +3518,7 @@ Allegato 2
 
 Testo della riserva d’impiego (art. 8 cpv. 1)
 La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere
-utilizzata solo per [11]. Un’eventuale modifica dello scopo d’impiego deve essere
+utilizzata solo per [12]. Un’eventuale modifica dello scopo d’impiego deve essere
 previamente notificata alla Direzione generale delle dogane e la differenza dei tributi
 d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
 
@@ -3522,7 +3533,7 @@ devono essere pagati a posteriori (art. 14 e 26 LD).
 Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
 bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
 
-11
+12
 
 34
 

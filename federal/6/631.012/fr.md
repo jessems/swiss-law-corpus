@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070501-fr-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mai 2007)
+du 4 avril 2007 (Etat le 1er juin 2007)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -687,11 +687,11 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 
 Ordonnance sur les allégements douaniers
 
-Annexe 1
+Annexe 19
 (art. 3)
 
 Allégements douaniers accordés selon l’emploi
-No du tarif9
+No du tarif10
 
 Désignation de la marchandise
 
@@ -767,6 +767,7 @@ Viandes et abats comestibles des
 36 99
 
 9
+10
 
 Taux du droit
 Fr. par 100 kg
@@ -776,6 +777,8 @@ brut
 
 —.10
 
+Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691) et de la DGD du
+6 juin 2007 (RO 2007 2883).
 RS 632.10 annexe
 
 11
@@ -895,8 +898,6 @@ caprine, ainsi que les
 lapins et les volailles
 domestiques)
 
-—.10
-
 2.40
 
 20.––
@@ -905,6 +906,8 @@ domestiques)
 1.—
 
 1.—
+
+—.10
 
 631.012
 
@@ -989,8 +992,8 @@ Prunes
 Prunes
 40 92
 40 93
-Fruits, non cuits ou cuits à l’eau ou à la
 0811.
+Fruits, non cuits ou cuits à l’eau ou à la
 10 00 vapeur, congelés, non additionnés de
 20 90 sucre ou d’autres édulcorants
 90 10 Remarque:
@@ -1698,12 +1701,6 @@ Désignation de la marchandise
 
 1502.
 
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
 Graisses des animaux des espèces
 00 91 bovine, ovine ou caprine, brutes ou
 00 99 fondues même pressées
@@ -1727,6 +1724,35 @@ Graisses et huiles et leurs fractions, de
 1504.
 Huile de foie de morue
 10 91
+1506.
+
+Autres graisses et huiles animales et
+00 91 leurs fractions, même raffinées, mais
+00 99 non chimiquement modifiées
+1507.
+Huile de soja et ses fractions, même
+10 90 raffinées, mais non chimiquement
+90 18 modifiées
+90 19
+90 98
+90 99
+1507.
+Huile de soja et ses fractions, même
+90 98 raffinées, mais non chimiquement
+modifiées
+
+1507.
+
+Fractions de l’huile de soja, même
+90 18 raffinées, non chimiquement modifiées,
+90 19 ayant un point de fusion situé au-dessus
+de celui de l’huile de soja
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 pour la fabrication de
 graisses alimentaires
@@ -1749,8 +1775,6 @@ pour l’alimentation des
 animaux
 
 1.—
-
-1506.
 
 pour usages techniques
 
@@ -1779,28 +1803,6 @@ suivantes du raffinage:
 désacidification, décoloration, désodorisation)
 
 139.70
-
-Autres graisses et huiles animales et
-00 91 leurs fractions, même raffinées, mais
-00 99 non chimiquement modifiées
-1507.
-Huile de soja et ses fractions, même
-10 90 raffinées, mais non chimiquement
-90 18 modifiées
-90 19
-90 98
-90 99
-1507.
-Huile de soja et ses fractions, même
-90 98 raffinées, mais non chimiquement
-modifiées
-
-1507.
-
-Fractions de l’huile de soja, même
-90 18 raffinées, non chimiquement modifiées,
-90 19 ayant un point de fusion situé au-dessus
-de celui de l’huile de soja
 
 142.70
 
@@ -2011,11 +2013,11 @@ désacidification, décoloration, désodorisation)
 
 No du tarif
 
-1512.
-
 Régime général
 
 Désignation de la marchandise
+
+1512.
 
 Huiles de tournesol, de carthame ou de
 11 90 coton et leurs fractions, même raffinées,
@@ -2035,32 +2037,12 @@ Huiles de tournesol, de carthame ou de
 
 1512.
 
-1513.
-
-22
-
-19 18
-19 19
-
-19 18
-19 19
-
-11 90
-19 18
-19 19
-19 98
-19 99
-21 90
-29 18
-29 19
-29 98
-29 99
+Fractions des huiles de tournesol ou de
+19 18 carthame, même raffinées, non chimi19 19 quement modifiées, ayant un point de
+fusion situé au-dessus de celui des
+huiles de tournesol ou de carthame
 
 Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
 
 pour usages techniques
 
@@ -2073,20 +2055,22 @@ alimentaires
 plusieurs des étapes
 suivantes du raffinage:
 désacidification, décoloration, désodorisation)
-Fractions des huiles de tournesol ou de
-pour raffinage subsécarthame, même raffinées, non chimiquent et puis fabrication
-quement modifiées, ayant un point de
+pour raffinage subséquent et puis fabrication
 de graisses et huiles
-fusion situé au-dessus de celui des huiles alimentaires
-de tournesol ou de carthame
+alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
 désacidification, décoloration, désodorisation)
-Fractions des huiles de tournesol ou de
 pour la fabrication de
-carthame, non chimiquement modifiées, graisses et d’huiles
-ayant un point de fusion situé au-dessus alimentaire
+graisses et d’huiles
+alimentaire
+
+139.70
+
+Fractions des huiles de tournesol ou de
+19 18 carthame, non chimiquement modifiées,
+19 19 ayant un point de fusion situé au-dessus
 de celui des huiles de tournesol ou de
 carthame, raffinées
 Remarque:
@@ -2096,11 +2080,23 @@ fabrication du fait de leur mélange avec
 d’autres matières de base et substances.
 Une simple refonte dans des récipients
 plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
+1513.
 Huiles de coco (huile de coprah), de
 pour usages techniques
-palmiste ou de babassu et leurs fractions, même raffinées, mais non chimiquement modifiées
+11 90 palmiste ou de babassu et leurs frac19 18 tions, même raffinées, mais non chimi19 19 quement modifiées
+19 98
+19 99
+21 90
+29 18
+29 19
+29 98
+29 99
 
-139.70
+22
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 142.70
 
@@ -2366,8 +2362,8 @@ Viande de bœuf, cuite et congelée, en
 2 cm
 1701.
 Sucre cristallisé, à l’état solide, non
-11 00 travaillé, sans addition d’aromatisants ou
-12 00 de colorants
+11 00 travaillé, sans addition d’aromatisants
+12 00 ou de colorants
 99 99
 1701.
 Sucre brut, à l’état solide, non travaillé,
@@ -2416,11 +2412,13 @@ leurs esters et d’acide
 gluconique
 pour le raffinage
 
-20.43
+16.29
+
+25.68
 
 pour usages techniques
 
-4.53
+4.94
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
@@ -2435,14 +2433,12 @@ européenne, de l’Association européenne de libre-échange et des pays
 bénéficiaires de préférences selon
 l’ordonnance du 27 juin 1995 sur les
 
-––.64
+––.70
 
 10 91
 10 99
 20 93
 20 98
-
-29.04
 
 6.—
 
@@ -2469,7 +2465,7 @@ Régime général
 Désignation de la marchandise
 
 droits de douane applicables aux marchandises dans le trafic avec les Etats
-ayant conclu des accords de libreéchange10: Fr. 4.80.
+ayant conclu des accords de libreéchange11: Fr. 4.80.
 Cornichons, en récipients
 excédant 50 kg
 Oignons perlés, en récipients
@@ -2517,7 +2513,7 @@ Pulpes
 Aloe vera
 99 99
 
-10
+11
 
 26
 
@@ -2605,6 +2601,7 @@ Jus autres que de fruits tropicaux,
 2102.
 Suspensions de levures «Metiozim»
 10 99
+
 2102.
 
 2103.
@@ -3422,11 +3419,11 @@ Véhicules automobiles, usagés, en fer
 pour découpage au
 49 00 ou en acier
 shredder
-7225.
-Tôles magnétiques en acier au silicium, construction de parties
-11 11/ en feuilles ou en bandes, sans égard à la électriques de machines
-19 90 largeur
-et d’appareils
+7217.
+Fils en fer ou en aciers non alliés
+pour la fabrication de
+10 10
+pointes en fil de fer
 
 48.—
 
@@ -3456,7 +3453,7 @@ Souliers
 
 27.—
 exempt
-—.20
+––.10
 
 33
 
@@ -3464,6 +3461,7 @@ exempt
 
 No du tarif
 
+7225.
 7226.
 7601.
 7605.
@@ -3475,9 +3473,21 @@ Régime général
 
 Désignation de la marchandise
 
+Tôles magnétiques en acier au silicium,
+11 11/ en feuilles ou en bandes, sans égard à la
+19 90 largeur
+
 Emploi
 
-Aluminium sous forme brute
+Taux du droit
+Fr. par 100 kg
+brut
+
+construction de parties
+électriques de machines
+et d’appareils
+
+—.20
 
 pour matriçage,
 laminage ou étirage
@@ -3489,21 +3499,19 @@ des chariots de transport
 à moteur pour l’agriculture de la position du
 tarif 8704
 
-Taux du droit
-Fr. par 100 kg
-brut
+10.—
 
 11 11/
 19 90
 20 00
 21 00
 
+Aluminium sous forme brute
 Fils en aluminium
 
 Moteurs à piston, à allumage par
 20 10 compression (moteur diesel)
 
-10.—
 —.60
 21.––
 
@@ -3515,7 +3523,7 @@ Annexe 2
 
 Texte de la réserve d’emploi (art. 8, al. 1)
 La marchandise livrée a été importée à un taux de droits de douane réduit. Elle ne
-peut être utilisée que pour [11]. Toute modification de l’emploi doit être annoncée
+peut être utilisée que pour [12]. Toute modification de l’emploi doit être annoncée
 préalablement à la Direction générale des douanes, et la différence de droits de
 douane doit être acquittée a posteriori (art. 14 et 26 LD).
 
@@ -3529,7 +3537,7 @@ rente. Toute modification de l’emploi doit être annoncée préalablement à l
 Sont réputés animaux de rente les animaux des espèces chevaline, bovine, ovine,
 caprine et porcine, ainsi que les lapins et la volaille domestique.
 
-11
+12
 
 Inscrire l’emploi en vue duquel la marchandise a été taxée.
 
