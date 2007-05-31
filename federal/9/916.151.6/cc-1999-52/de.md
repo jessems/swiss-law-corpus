@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für Getreide, Kartoffeln, Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben (Sortenkatalog-Verordnung)"
 lang: "de"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20060601-de-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20070601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über den Sortenkatalog für Getreide, Kartoffeln,
 Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben1
 (Sortenkatalog-Verordnung)
-vom 7. Dezember 1998 (Stand am 13. Juni 2006)
+vom 7. Dezember 1998 (Stand am 1. Juni 2007)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 4 Absatz 3 der Saatgut-Verordnung vom 7. Dezember 19982,
@@ -103,14 +103,12 @@ Weisshafer
 Schwarzhafer
 Gelbhafer
 Gelbhafer
-Gelbhafer
 Weisshafer
 Nackthafer
 
 155
 134
 79
-84
 84
 156
 59
@@ -120,15 +118,13 @@ Sommerhafer:
 Chantilly
 Ebène
 Expander
-Flämingsstern1
 Flämingstell
 President
-Sallust
+Sallust1
 
 2001
 1990
 1995
-1999
 2001
 2003
 1997
@@ -143,7 +139,7 @@ Jasmin
 Landi
 Lomerit
 Ludmilla
-Lyric
+Lyric1
 Plaisant
 
 1999
@@ -184,17 +180,14 @@ Bacon
 Célinka
 Estana
 Eunova
-Meltan1
 Taiga
 
 1996
 1998
 2002
 2001
-1993
 1997
 
-zweizeilig
 zweizeilig
 zweizeilig
 zweizeilig
@@ -205,12 +198,22 @@ zweizeilig
 35
 79
 154
-139
 11
+
+3. Roggen/Secale cereale L.
+Winterroggen:
+Matador
+Picasso
 
 6
 
-Fassung gemäss Ziff. I der V des BLW vom 16. Mai 2006 (AS 2006 2291).
+2002
+2000
+
+102
+84
+
+Fassung gemäss Ziff. I der V des BLW vom 22. Mai 2007 (AS 2007 2349).
 
 3
 
@@ -222,47 +225,39 @@ Vermehrungsmaterial und Pflanzgut
 
 Registrierung
 
+Bemerkungen
+
 Verantwortliche für die Erhaltungszüchtung
 
-3. Kanariengras/Phalaris canariensis L.
-–
-
-4. Roggen/Secale cereale L.
-Winterroggen:
-Matador
-Picasso
-
-2002
-2000
-
-102
-84
-
-5. Sorghum/Sorghum bicolor (L.) Moench
-–
-
-6. Sudangras/Sorghum sudanense (Piper) Stapf
-–
-
-7. Weichweizen (Weizen)/Triticum aestivum L.
+4. Weichweizen (Weizen)/Triticum aestivum L.
 Winterweizen:
+AIRA.28
 Allalin
 Arbola
 Arina
 Arolla
-Asketis1
 Ataro
 Boval
 Camino
+CH Camedo
+CH Claro
+CH Combin
+CH Nara
+Cimetta
+Delloro
 Drifter
 Eiger2
 Fluela
+Forel
 Galaxie
+GARAS.21
 Habicht2
 Levis
 Logia
 Lona
 MAA.48
+Mayen
+Muretto
 Muveran
 Orsino
 Pegassos
@@ -272,10 +267,12 @@ Rigi
 Runal
 Säntis
 Scaletta
+Scaro
 Segor
 Siala
 Tamaro
 Taneda
+TEP.117
 Terza
 Tirone
 Titlis
@@ -284,23 +281,33 @@ Zinal
 
 4
 
+2007
 2004
 1994
 1981
 2003
-2001
 2004
 1990
 1993
+2007
+2007
+2007
+2007
+2007
+2007
 2002
 1980
 2006
+2007
 1991
+2007
 1998
 1997
 2006
 1994
 2006
+2007
+2007
 2004
 1997
 1998
@@ -310,28 +317,38 @@ Zinal
 1995
 2003
 2005
+2006
 2003
 2005
 1992
 1997
+2007
 1996
 2002
 1996
 2005
 2003
 
+158
 41
 41
 41
 41
-121
 157
+41
+41
+41
+41
+41
+41
 41
 41
 152
 41
 41
+41
 27
+158
 151
 41
 41
@@ -339,6 +356,8 @@ Zinal
 158
 41
 41
+41
+41
 121
 41
 157
@@ -346,10 +365,12 @@ Zinal
 41
 41
 41
+56
 41
 41
 41
 41
+158
 41
 41
 41
@@ -364,13 +385,12 @@ Sortenbezeichnung
 
 Registrierung
 
-Verantwortliche für die Erhaltungszüchtung
-
 Sommerweizen:
 Albis
 Aletsch
 Balmi
 Carasso
+Casana
 Fiorina
 Frisal2
 Golin2
@@ -379,6 +399,8 @@ Lona
 Molera
 Nadro
 Pizol
+Rubli
+Sella
 Togano
 Toronit
 
@@ -386,6 +408,7 @@ Toronit
 2004
 1994
 2005
+2006
 2001
 1987
 1994
@@ -394,11 +417,20 @@ Toronit
 1997
 2002
 1997
+2007
+2007
 2004
 1996
 
+Bemerkungen
+
+Verantwortliche für die Erhaltungszüchtung
+
 41
 41
+41
+41
+56
 41
 41
 41
@@ -412,29 +444,27 @@ Toronit
 41
 41
 
-8. Dinkel/Triticum spelta L.
+5. Dinkel/Triticum spelta L.
 Alkor
-Balmegg
-Hubel
-Lueg
-Oberkulmer Rotkorn
-Ostar
-Ostro
-Sertel
-Sirino
-Tauro
-Titan
-
 2002
+Balmegg
 1995
+Hubel
 1992
+Lueg
 1990
-1948
+Oberkulmer Rotkorn 1948
+Ostar
 1995
+Ostro
 1978
+Sertel
 1995
+Sirino
 2004
+Tauro
 2004
+Titan
 2005
 
 56
@@ -449,11 +479,12 @@ Titan
 56
 56
 
-9. Triticale/X Triticosecale Wittm.
+6. Triticale/X Triticosecale Wittm.
 Wintertriticale:
 Bedretto
 Blenio
 Brio
+Dorena
 Hybridel
 Lamberto
 Méridal
@@ -466,6 +497,7 @@ Tridel
 2003
 2003
 1991
+2007
 1998
 2002
 1992
@@ -475,6 +507,7 @@ Tridel
 1998
 1994
 
+41
 41
 41
 41
@@ -534,7 +567,6 @@ K.M.
 S.M.
 S.M.
 S.M.
-K.M.
 S.M.
 K.M.
 S.M.
@@ -558,7 +590,6 @@ K.M.
 K.M.
 K.M.
 K.M.
-S.M.
 S.M.
 
 N
@@ -595,9 +626,7 @@ N
 N
 N
 N
-N
 S
-N
 N
 N
 N
@@ -624,7 +653,6 @@ früh
 früh
 früh
 früh
-mittelfrüh
 früh
 spät
 früh
@@ -644,11 +672,10 @@ früh
 mittelspät
 mittelfrüh
 mittelspät
-mittelfrüh
-mittelfrüh
 früh
 mittelfrüh
 früh
+mittelfrüh
 früh
 
 163
@@ -657,7 +684,7 @@ früh
 83
 132
 
-10. Mais/Zea mays L.
+7. Mais/Zea mays L.
 Abondance2
 Accu Anjou 2462
 Alibi Anjou 230
@@ -679,15 +706,14 @@ Fjord
 Gavott
 Goldenso
 Goldion2
-Goldmeru
+Goldmeru1
 Goldville
-Helix1
 Justina
 Kuxxar
 LG 2185
 LG 2222
 LG 2234
-LG 2236
+LG 22361
 LG 2265
 LG 2275
 
@@ -703,7 +729,6 @@ LG 2275
 1997
 1997
 2003
-1997
 2001
 2001
 1999
@@ -723,8 +748,8 @@ Pernel2
 PR35P12
 PR39G12
 Romario
+Stuard
 Swissgold
-Symphony1
 Tassilo
 Turini2
 
@@ -738,14 +763,10 @@ Turini2
 2002
 2002
 2001
+2007
 2001
-1997
 2000
 2000
-
-Vermont1
-
-2002
 
 *
 **
@@ -760,7 +781,7 @@ N:
 Nördlich der Alpen als Hauptkultur geprüfte Sorten
 S:
 Südlich der Alpen als Hauptkultur geprüfte Sorten
-gestrichen; handelbar bis 1. Juni 2007
+gestrichen; handelbar bis 1. Juni 2009
 gestrichen; handelbar bis 1. Juni 2008
 
 107
@@ -774,7 +795,6 @@ gestrichen; handelbar bis 1. Juni 2008
 161
 161
 161
-78
 107
 116
 83
@@ -793,11 +813,10 @@ gestrichen; handelbar bis 1. Juni 2008
 107
 107
 78
+78
 41
-180
 78
 78
-163
 
 916.151.6
 
@@ -813,17 +832,18 @@ Registrierung
 Verantwortliche für die Erhaltungszüchtung
 
 1. Weichweizen (Weizen)/Triticum aestivum L.
-Winterweizen:
-–
 Sommerweizen:
+Valbona
 Cornera
 Quantum
 Turelli
 
+2007
 2006
 1998
 2006
 
+41
 41
 41
 41
@@ -844,12 +864,15 @@ Abaco
 Activo
 Fangio
 Granador
+Vidor
 
 1998
 1998
 2005
 2005
+2007
 
+41
 41
 41
 41
@@ -887,11 +910,11 @@ Kartoffel/Solanum tuberosum
 Frühe Sorte:
 Agata
 Amandine
-Charlotte
-Christa
-Iroise
-Ostara
-Sirtema
+Charlotte1
+Christa1
+Iroise1
+Ostara1
+Sirtema1
 
 2001
 1999
@@ -902,7 +925,7 @@ Sirtema
 1952
 
 Mittelfrühe Sorten:
-Agria
+Agria1
 1988
 Appell
 2000
@@ -910,66 +933,64 @@ Artis
 2000
 Astérix
 1998
-Bintje
 1935
-Désirée
+Bintje1
+Blaue St. Galler 2007
 1961
+Désirée1
 Ditta
 1998
 Fontane
 2001
-Granola
 1982
-Matilda
+Granola1
+Matilda1
 1991
 Miriam
 1998
 Naturella
 2001
-Nicola
 1981
-Ratte
+Nicola1
 1997
+Ratte1
 Sempra
 2000
-Stella
+Stella1
 1977
-Urgenta
 1951
+Urgenta1
 Victoria
 2000
+
+Gartensorte
+
+Gartensorte
+Gartensorte
+
 Mittelspäte bis späte Sorten:
-Eba
 1966
-Erntestolz
+Eba1
+Erntestolz1
 1981
 Fianna
 1998
-Hermes
 1984
+Hermes1
 Lady Rosetta
 1999
 Marena
 1998
 Markies
 1998
-Panda
 1990
+Panda1
 Rosella
 1998
 Santana
 1998
-Saturna
 1971
-
-7
-
-8
-
-Gartensorte
-
-Gartensorte
-Gartensorte
+Saturna1
 
 3
 55
@@ -983,6 +1004,7 @@ Gartensorte
 141
 33
 32
+254
 33
 90
 139
@@ -1008,7 +1030,15 @@ Gartensorte
 60
 3
 
-Fassung gemäss Ziff. II Abs. 1 der V des BLW vom 19. Mai 2004 (AS 2004 2711).
+1
+
+gestrichen; handelbar bis 1. Juni 2009
+
+7
+
+Fassung gemäss Ziff. I der V des BLW vom 22. Mai 2007 (AS 2007 2349).
+
+8
 
 916.151.6
 
@@ -1031,25 +1061,24 @@ Verantwortliche für die Erhaltungszüchtung
 
 1. Gräser/Graminea
 Fioringras/Agrostis gigantea Roth
-Kita
 1992
-1992
-Listra1
-Roznovsky
+Kita1
+Roznovsky1
 1998
-Streaker
+1
 1992
+Streaker
 
 181
-182
 183
 21
 
 Wiesenfuchsschwanz/Alopecurus pratensis L.
-Alko
 1988
+Alko1
 Alopex
 2006
+1
 Lipex
 1996
 Vulpera
@@ -1061,34 +1090,28 @@ Vulpera
 162
 
 Fromental/Arrhenatherum elatius L.
-Arel 41
 1992
-1992
-grannenlos
-Grano1
-Median
+Arel 411
+Median1
 1998
-1992
-Tualitin1
 
 184
-185
 183
-186
 
 Horntrespe/Bromus catharticus Vahl
-Meribel
 1996
+Meribel1
 
 116
 
 Sitkatrespe/Bromus sitchensis Trin.
-Bosir
 1996
-Hakari
+Bosir1
+Hakari1
 1996
-Lubro
+1
 1983
+Lubro
 
 187
 188
@@ -1096,31 +1119,38 @@ Lubro
 
 Knaulgras/Dactylis glomerata L.
 Frühe bis mittelfrühe Sorten:
-Amba
+Amba1
 1983
 Barexcel
 2004
-1970
-Floreal1
-Loke
 1986
-Oberweihst
+Loke1
+Oberweihst1
 1976
-Padania
+Padania1
 1997
-Rapido
 1991
-8
+Rapido1
+Reda
+1976
 
 192
 193
-189
 139
 197
 198
 199
+162
 
-Fassung gemäss Ziff. I der V des BLW vom 16. Mai 2006 (AS 2006 2291).
+Mittelspäte bis späte Sorten:
+1997
+Aber Top1
+
+191
+
+8
+
+Fassung gemäss Ziff. I der V des BLW vom 22. Mai 2007 (AS 2007 2349).
 
 9
 
@@ -1132,41 +1162,33 @@ Sortenbezeichnung
 
 Registrierung
 
-Reda
-Trebina1
+Accord1
+Baraula1
 
-1976
-1991
+Bemerkungen
 
-162
-200
+Verantwortliche für die Erhaltungszüchtung
 
-Mittelspäte bis späte Sorten:
-Aber Top
 1997
-Accord
-1997
-Baraula
 1970
-1983
-Dorise1
-Foly
-2005
-Greenly
-2005
-Intensiv
-1997
-Lidacta
-1978
-Pizza
-1986
-Prato
-1986
 
-191
 116
 193
-194
+
+Foly
+Greenly
+Intensiv1
+Lidacta1
+Pizza1
+Prato
+
+2005
+2005
+1997
+1978
+1986
+1986
+
 116
 116
 195
@@ -1175,10 +1197,10 @@ Prato
 196
 
 Rohrschwingel/Festuca arundinacea Schreber
-Advance
 1997
-Barcel
+Advance1
 1980
+Barcel1
 Barolex
 2005
 Belfine
@@ -1187,19 +1209,16 @@ Dulcia
 2005
 Elfina
 1991
-Kora
+1997
+Kora1
+1
 1997
 Lutine
-1997
 Molva
 2004
+1
 Pastelle
 1986
-1986
-Roa1
-1
-Stef
-1991
 
 21
 193
@@ -1211,43 +1230,41 @@ Stef
 189
 162
 116
-188
-181
 
 Schafschwingel/Festuca ovina L.
-Spartan
 1992
+Spartan1
 
 201
 
 Wiesenschwingel/Festuca pratensis Hudson
-Cosmolit
 1998
-1980
-Cosmos1
-Darimo
+Cosmolit1
 1993
+Darimo1
 Merifest
 1993
+Paradisia
+2007
 Pardus
 2006
 Pradel
 1998
-Predix
 1984
+Predix1
 Premil
 1993
-Present
 1988
+Present1
 Preval
 1993
-Stella
 1984
+Stella1
 
-184
 184
 194
 202
+162
 162
 196
 196
@@ -1257,37 +1274,56 @@ Stella
 21
 
 Rotschwingel/Festuca rubra L.
-Bargaret
 1998
-Barpusta
+Bargaret1
+Barpusta1
 1988
+1
 Echo
 1981
-Reverent
 1994
+Reverent1
+1
 Roland
 1981
-1988
-Runo1
-Tamara
+Tamara1
+1998
+1
 1998
 Terhi
-1998
 
 193
 193
 192
 78
 184
-181
 183
 203
 
+Lolium multiflorum Lam.
+Italienisches Raigras:
+Abercomo1
+Alces
+Axis
+Caballo1
+Caribu
+Ellire
+
 10
 
-Bemerkungen
+1995
+2000
+1990
+1995
+2005
+1985
 
-Verantwortliche für die Erhaltungszüchtung
+191
+162
+162
+187
+162
+162
 
 916.151.6
 
@@ -1297,20 +1333,20 @@ Sortenbezeichnung
 
 Registrierung
 
+Fedo1
+
 Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-Lolium multiflorum Lam.
-Italienisches Raigras:
-Abercomo
-Alces
-Axis
-Caballo
-Caribu
-Ellire
-Fedo
 Gemini
+
+1981
+2000
+
+162
+202
+
 Lipurus
 Meribel
 Oryx
@@ -1319,28 +1355,12 @@ Vicugna
 Zebu
 
 1995
-2000
-1990
-1995
-2005
-1985
-1981
-2000
-1995
 1995
 2000
 2000
 1995
 2000
 
-191
-162
-162
-187
-162
-162
-162
-202
 162
 202
 162
@@ -1353,43 +1373,39 @@ Barcomet
 2001
 Barspirit
 2001
-Caramba
 1983
-Clipper
+Caramba1
+Clipper1
 1988
-1
-1994
-Digamo
 Ducado
 2001
-Jivet
 1994
+Jivet1
 Labelle
 2001
 Licherry
 2001
-Limella
 1988
-Merwester
+Limella1
+Merwester1
 1983
 Peleton
 2001
-Primora
 1988
+Primora1
 Sabroso
 2001
 Speedyl
 2001
-Torero
 1983
-Vitesse
+Torero1
+Vitesse1
 1988
 
 193
 193
 194
 83
-194
 147
 183
 83
@@ -1405,23 +1421,27 @@ Vitesse
 
 Englisches Raigras/Lolium perenne L.
 Frühe Sorten:
-Anaconda
+Anaconda1
+Arara
 Arion
+Arolus
 Artesia
 Arvella
 Arvicola
-Aubisque
-Baristra
+Aubisque1
+Baristra1
 Cavia
-Labrador
+Labrador1
 Lacerta
 Lipresso
-Merlinda
-Respect
+Merlinda1
+Respect1
 Salamandra
 
 1996
+2007
 1991
+2007
 2006
 2001
 1996
@@ -1440,6 +1460,8 @@ Salamandra
 162
 162
 162
+162
+162
 194
 193
 162
@@ -1449,6 +1471,34 @@ Salamandra
 202
 21
 162
+
+Späte Sorten:
+Acento
+Alligator
+Barmetra
+Calibra
+Elgon1
+Fetione
+Missouri1
+Pandora1
+
+2001
+2001
+2001
+2001
+1996
+2001
+1996
+1996
+
+147
+162
+193
+192
+194
+194
+192
+202
 
 11
 
@@ -1460,49 +1510,28 @@ Sortenbezeichnung
 
 Registrierung
 
-Späte Sorten:
-Acento
-Alligator
-Barmetra
-Calibra
-Elgon
-Fetione
-Missouri
-Pandora
-Pastoral
-Premium
-Proton
-Twins
-Vercade
-
-2001
-2001
-2001
-2001
-1996
-2001
-1996
-1996
-1996
-2001
-2001
-1996
-2001
+Pastoral1
 
 Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-147
-162
-193
-192
-194
-194
-192
-202
+Premium
+
+1996
+2001
+
 116
 21
+
+Proton
+Twins1
+Vercade
+
+2001
+1996
+2001
+
 194
 194
 205
@@ -1512,8 +1541,9 @@ Antilope
 1995
 Barsilo
 2000
-Dalita
+1
 1981
+Dalita
 Delicial
 2000
 Dorcas
@@ -1524,14 +1554,15 @@ Leonis
 2005
 Marmota
 2001
-Pirol
 1995
+Pirol1
 Redunca
 1995
 Rusa
 2000
-Siriol
+1
 1990
+Siriol
 Tapirus
 2000
 Tirna
@@ -1559,20 +1590,20 @@ Comer
 1998
 Moverdi
 2004
-Odenwälder
 1970
-Phlewiola
+Odenwälder1
+Phlewiola1
 1976
-Rasant
+Rasant1
 1983
-Richmond
 1983
-Tiller
+Richmond1
+Tiller1
 1987
-TM 8901
+TM 89011
 1998
-Toro
 1987
+Toro1
 
 263
 202
@@ -1586,23 +1617,20 @@ Toro
 198
 
 Wiesenrispengras/Poa pratensis L.
-Compact
 1996
-1990
-Jori1
-Lato
+Compact1
+Lato1
 1996
-Leikra
+Leikra1
 1985
-Monopoly
 1981
-N-553
+Monopoly1
+N-5531
 1996
-Tommy
+Tommy1
 1990
 
 192
-184
 184
 204
 194
@@ -1610,12 +1638,28 @@ Tommy
 194
 
 Goldhafer/Trisetum flavescens L.
-Trisett
 1992
+Trisett1
 
 184
 
+2. Leguminosen/Leguminosae
+Hornschotenklee/Lotus corniculatus L.
+Bonni1
+1998
+1998
+Frilo1
+Lotar1
+1998
+Polom1
+1998
+
 12
+
+206
+136
+183
+207
 
 916.151.6
 
@@ -1629,78 +1673,55 @@ Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-2. Leguminosen/Leguminosae
-Hornschotenklee/Lotus corniculatus L.
-Bonni
-1998
-Frilo
-1998
-Lotar
-1998
-1992
-Odenwälder1
-Polom
-1998
-
-206
-136
-183
-197
-207
-
 Weisse Lupine/Lupinus albus L.
-Alban
+Alban1
 1990
-Lublanc
 1990
-1
-1990
-Lutop
+Lublanc1
 
 208
 189
-189
 
 Luzerne/Medicago sativa L.
-Alize
 1985
+Alize1
 Cannelle
 2001
-Capri
 1995
-Diane
+Capri1
+Diane1
 1995
-Euver
+Euver1
 1981
 Filla
 2001
-Franken Neu
 1981
+Franken Neu1
 Fraver
 2001
-Mercedes
 1995
+Mercedes1
 OS-88
 2001
-Pécy
+Pécy1
 1995
-Pondus
 1995
-Resis
+Pondus1
+Resis1
 1981
-Robot
+Robot1
 1995
-Sanditi
 1995
+Sanditi1
 Vanda
 2001
-Vela
+Vela1
 1981
 
 193
 116
 35
-145
+257
 35
 209
 209
@@ -1716,16 +1737,13 @@ Vela
 212
 
 Esparsette/Onobrychis viciifolia Scop.
-1992
-Melrose1
 Perly
 1992
-Sépial
 1998
-Visnovsky
+Sépial1
+Visnovsky1
 1998
 
-213
 196
 182
 183
@@ -1747,8 +1765,9 @@ Croquet
 2000
 Decor
 2000
-DSP 22
 1997
+DSP 221
+1
 Eiffel
 1996
 Faust
@@ -1759,6 +1778,19 @@ Inovert
 2000
 Javlo
 2000
+Laser
+2000
+Lumina
+2000
+Major
+2000
+Marbella
+2000
+Nitouche
+2000
+1
+1995
+Profi
 
 214
 215
@@ -1774,51 +1806,47 @@ Javlo
 86
 134
 35
+214
+21
+134
+21
+192
+216
 
 13
 
 916.151.6
 
-Vermehrungsmaterial und Pflanzgut
-
 Sortenbezeichnung
 
+Vermehrungsmaterial und Pflanzgut
+
 Registrierung
-
-Laser
-Lumina
-Major
-Marbella
-Nitouche
-Profi
-
-2000
-2000
-2000
-2000
-2000
-1995
 
 Bemerkungen
 
 Alexandrinerklee/Trifolium alexandrinum L.
-Axi
+Axi1
 1996
-Belem
 1996
+Belem1
 Elite II
 2001
-Kastalia
+Kastalia1
+1988
+1
 1988
 Lito
-1988
-Miriam
+Miriam1
 1996
+1
 Nilodi
 1996
 einschnittig
-Pinias
+1
 1988
+Pinias
+1
 Sacromonte
 1980
 Tabor
@@ -1831,12 +1859,6 @@ Winner
 
 Verantwortliche für die Erhaltungszüchtung
 
-214
-21
-134
-21
-192
-216
 217
 218
 219
@@ -1852,17 +1874,15 @@ Verantwortliche für die Erhaltungszüchtung
 
 Rotklee/Trifolium pratense L.
 Diploider Mattenklee:
-Changins1
 Corvus
 Formica
-Leisi
+Leisi1
 Merula
 Milvus
 Pavo
 Pica
 Rüttinova
 
-1970
 1999
 1993
 1970
@@ -1872,7 +1892,6 @@ Rüttinova
 1999
 1984
 
-196
 162
 162
 225
@@ -1898,49 +1917,58 @@ Vanessa
 162
 
 Diploider Ackerklee:
-Lucrum
-Marino1
+Lucrum1
 Merviot
 Mont Calme
 
-1974
 1974
 1988
 1970
 
 184
-226
 202
 196
 
 Tetraploider Ackerklee:
-Jubilatka
 1988
-Kvarta
+Jubilatka1
 1984
+Kvarta1
 Maro
 1998
-Piroschka1
-1994
+1
 Rotra
 1980
-Sigord
 1998
+Sigord1
 Tedi
 1998
-Titus
+Titus1
 1993
 
 227
 183
 228
-229
 202
 207
 193
 184
 
+Weissklee/Trifolium repens L.
+Mittel- bis kleinblättrige Sorten:
+Hebe
+2000
+1987
+Menna1
+1
+Milkanova
+1978
+
 14
+
+139
+193
+192
 
 916.151.6
 
@@ -1950,33 +1978,21 @@ Sortenbezeichnung
 
 Registrierung
 
+Milo1
+Sonja1
+
 Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-Weissklee/Trifolium repens L.
-Mittel- bis kleinblättrige Sorten:
-1983
-Alban1
-Hebe
-2000
-Menna
-1987
-Milkanova
-1978
-Milo
-1987
-Sonja
-1983
 SW VK 8602
-2000
 Vysocan
+
+1987
+1983
+2000
 2000
 
-192
-139
-193
-192
 192
 139
 139
@@ -1986,20 +2002,10 @@ Grossblättrige Sorten:
 Alto
 Apis
 Bombus
-Gigante Lodigiano
-Merit
+Gigante Lodigiano1
+Merit1
 Regal
 Seminole
-Szarvasi 41
-
-165
-162
-162
-198
-230
-231
-232
-233
 
 2000
 2000
@@ -2008,26 +2014,36 @@ Szarvasi 41
 1987
 1987
 1995
-1995
+
+165
+162
+162
+198
+230
+231
+232
 
 Perserklee/Trifolium resupinatum L.
-Archibald
 1996
+Archibald1
 Ciro
 2001
-Felix
+1
 1988
+Felix
+1
 Gorby
 1996
-Lara
 1996
 einschnittig
+Lara1
 Lightning
 2001
+1
 Lupers
 1980
-Maral
 1989
+Maral1
 
 172
 223
@@ -2039,29 +2055,20 @@ Maral
 218
 
 Ackerbohne/Vicia faba L.
-Alfred
 1995
-Aribo
+Alfred1
+Aribo1
 1995
+1
 Caspar
 1995
-1995
-Geo1
 1
-1953
-Herz-Freya
-1
-Lofabo
 1995
 Victor
-1995
 
 21
 21
 21
-171
-235
-84
 21
 
 3. Andere Arten von Futterpflanzen
@@ -2076,7 +2083,7 @@ Nokonova
 78
 1
 
-gestrichen; handelbar bis 1. Juni 2007
+gestrichen; handelbar bis 1. Juni 2009
 
 15
 
@@ -2100,7 +2107,6 @@ Fédrina 74
 Félina 34
 Férimon 12
 Futura 77
-HelvetiCA CH 031
 Kompolti
 Lovrin 110
 Uniko-B
@@ -2117,7 +2123,6 @@ USO 31
 < 0,3 %
 < 0,3 %
 < 0,3 %
-< 0,3 %
 
 1999
 1998
@@ -2127,15 +2132,14 @@ USO 31
 1999
 1998
 1998
-1998
 1999
 1998
 1999
 
 Sortenbezeichnung
 
-THC-Gehalt
 Verantwortliche für die Erhaltungszüchtung
+THC-Gehalt
 (Δ 9-Tetrahydrocannabinol)
 
 168
@@ -2145,7 +2149,6 @@ Verantwortliche für die Erhaltungszüchtung
 170
 170
 170
-–
 173
 172
 173
@@ -2157,7 +2160,9 @@ Verantwortliche für die Erhaltungszüchtung
 
 2000
 2005
+2007
 2000
+2007
 2000
 2000
 2000
@@ -2174,6 +2179,8 @@ Verantwortliche für die Erhaltungszüchtung
 2005
 
 118
+41
+41
 41
 41
 41
@@ -2194,7 +2201,9 @@ Verantwortliche für die Erhaltungszüchtung
 2. Soja/Glycine max.
 Amphor
 Aveline
+Bagera
 Batida
+Cataline
 Ceresia
 Essor
 Estel
@@ -2212,17 +2221,19 @@ Vanessa
 
 3. Raps/Brassica napus L. (partim)
 Elektra
+V141OL
 Splendor
 
 2001
+2007
 2005
 
 239
+267
 167
 
 4. Rübsen/Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna
-1
 
 9
 
@@ -2232,9 +2243,7 @@ Saturna
 
 224
 
-gestrichen; handelbar bis 1. Juni 2007
-
-Fassung gemäss Ziff. I der V des BLW vom 16. Mai 2006 (AS 2006 2291).
+Fassung gemäss Ziff. I der V des BLW vom 22. Mai 2007 (AS 2007 2349).
 
 916.151.6
 
@@ -2252,9 +2261,10 @@ Verantwortliche für die Erhaltungszüchtung
 
 Zuckerrüben/Beta vulgaris L.
 Belinda
-Raphaela
+Raphaela1
 Rayo
 Risana
+1
 
 10
 
@@ -2268,8 +2278,10 @@ Risana
 121
 175
 
+gestrichen; handelbar bis 1. Juni 2009
+
 Eingefügt durch Ziff. II der V des BLW vom 18. Febr. 2000 (AS 2000 626). Fassung
-gemäss Ziff. II Abs. 1 der V des BLW vom 19. Mai 2004 (AS 2004 2711).
+gemäss Ziff. I der V des BLW vom 22. Mai 2007 (AS 2007 2349).
 
 17
 
@@ -2385,7 +2397,7 @@ Petersen P. H. (Inst. Asmus Sören Petersen), Lundsgaard, DE
 18
 
 Eingefügt durch Ziff. II Abs. 2 der V des BLW vom 19. Mai 2004 (AS 2004 2711).
-Fassung gemäss Ziff. I der V des BLW vom 16. Mai 2006 (AS 2006 2291).
+Fassung gemäss Ziff. I der V des BLW vom 22. Mai 2007 (AS 2007 2349).
 
 Sortenkatalog-Verordnung
 
@@ -2479,7 +2491,7 @@ Uniplanta Saatzucht KG, Brunnen, DE
 Unisigma, Froissy, FR
 Verneuil Recherche / Semunion, Verneuil l’Etang, FR
 Zelder BV, Gennep, NL
-InnoseedsBV, Lelystad, NL
+Innoseeds BV, Lelystad, NL
 Karl Schmidt, Landau, DE
 Lochow-Petkus GmbH, Northeim, DE
 Nickerson GmbH, Lehrte-Arpke, DE
@@ -2492,7 +2504,7 @@ Jürg Hädrich, Hünibach, CH
 Hybritech Europe SNC, Bron Cedex, FR
 Secobra Saatzucht GmbH, Lemgo-Horstmar, DE
 JC Robinson Seeds Holding BV, Gennep, NL
-Agroscope FAL Reckenholz, Zürich, CH
+Agroscope ART, Zürich, CH
 Syngenta Seeds, Saint-Sauveur, FR
 Euralis Semences, Lescar, FR
 Cal/West Seeds, Woodland, CA, US
@@ -2597,7 +2609,7 @@ DLF-Trifolium A/S, Store Heddinge, DK
 Barenbrug Holland B.V., ZG Oosterhout (Gld), NL
 Advanta Seeds B.V., Rilland, NL
 Brasov, RO
-agroscope RAC Changins, Nyon, CH
+agroscope ACW, Nyon, CH
 Raiffeisen Zentralgenossenschaft eG, Karlsruhe, DE
 Istituto Sperimentale per le Colture Foraggere, Lodi (Ml), IT
 Pickseed Canada Inc., Lindsay, CA
@@ -2676,6 +2688,7 @@ Verantwortlich für die Erhaltungszüchtung
 264
 265
 266
+267
 
 Saatzucht M. Herz, DE
 CFIAHPD, CA
@@ -2697,7 +2710,7 @@ fenaco Bern, Bern, CH
 Saaten-Ring, Friedrichswerth, DE
 St.Gallische Saatzuchtgenossenschaft, Flawil, CH
 Freiherr von Moreau Saatzucht GmbH, Mötzing, DE
-Maize Technologies International, Neusiedl am See, AT
+Maize Technologies International MTI, Neusiedl am See, AT
 GIE Grass, Saint-Sauvant, FR
 INRA, Guyancourt Cedex, FR
 Agriobtention, Guyancourt Cedex, SA
@@ -2708,6 +2721,7 @@ DvP, Melle, BE
 Genossenschaft Getreidesammelstelle Hüntwangen, Hüntwangen, CH
 Prof. Dr. Wilhelm Jahn-Deesbach, Giessen, DE
 Saaten-Zentrum Schöndorf, Weimar/Thür., DE
+Monsanto SAS, St. Amand Longpré, FR
 
 916.151.6
 
