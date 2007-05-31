@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d'application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2006-05-04"
-source: "https://www.lexfind.ch/tolv/171008/fr"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/171011/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement d'application de la loi concernant le
 traitement et les diverses prestations alloués aux
 membres du personnel de l'Etat et des
 établissements hospitaliers
+(RTrait)
 
 B 5 15.01
 
@@ -44,9 +45,9 @@ En principe, seuls les candidats qualifiés peuvent être engagés; toutefois si
 pour la fonction, il se voit attribuer le code complémentaire 9, impliquant une diminution maximale de 2 classes par rapport à la classe prévue pour la fonction. Le même code est
 applicable lors de la nomination.
 Art. 5 Analyse des prestations durant la période probatoire
-1 Les prestations du nouveau collaborateur font l'objet, au terme de la période d'essai de 3 mois et des 1 re, 2 e et 3 e années probatoires, d'une analyse qui porte notamment sur les
-capacités, le travail effectué et le comportement du titulaire. Si la période probatoire a été prolongée, les prestations de l'intéressé font également l'objet d'une analyse avant le terme de
-la prolongation.(7)
+1 Les prestations du nouveau collaborateur font l'objet, au terme de la période d'essai de 3 mois et des 1 re et 2 e années probatoires, d'une analyse qui porte notamment sur les
+capacités, le travail effectué et le comportement du titulaire.(21) Si la période probatoire a été prolongée, les prestations de l'intéressé font également l'objet d'une analyse avant le
+terme de la prolongation.(7)
 2 Les résultats de l'analyse sont portés à la connaissance du titulaire et discutés au cours d'un entretien avec son chef direct et le supérieur hiérarchique. La formule d'analyse des
 prestations doit être signée par tous les intéressés. Le titulaire a la possibilité de rédiger une note contestant tout ou partie de l'analyse. Cette note fait partie intégrante du dossier
 d'analyse.
@@ -60,13 +61,13 @@ rapports de service doivent cesser au plus tard à la fin de la période probato
 5 Demeurent réservées les dispositions des chapitres I et II du titre III de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4
 décembre 1997.(15)
 Art. 5A (12) Prolongation de la période probatoire
-La période probatoire de 3 ans peut être prolongée :
-a) d'un an au maximum en cas de changement de fonction ainsi qu'en cas de transfert, lié ou non à un changement de fonction, intervenant durant la 3 e année probatoire;
+La période probatoire de 2 ans peut être prolongée : (21)
+a) d'un an au maximum en cas de changement de fonction ainsi qu'en cas de transfert, lié ou non à un changement de fonction, intervenant durant la 2 e année probatoire; (21)
 b) d'un an au maximum en cas d'accession au statut d'employé par un auxiliaire ayant exercé différentes activités depuis son engagement;
 c) jusqu'à la fin de la période d'essai en cas de promotion à un nouveau poste;
-d) d'un an au maximum en cas d'absence, quels qu'en soient les motifs, dépassant 180 jours civils durant les 3 années précédentes. La nomination ne sera possible, en principe,
+d) d'un an au maximum en cas d'absence, quels qu'en soient les motifs, dépassant 180 jours civils durant les 2 années précédentes. La nomination ne sera possible, en principe,
 que si les absences, quels qu'en soient les motifs, ne dépassent pas 60 jours civils pendant la prolongation de la période probatoire. Font exception les seuls cas de maternité qui
-peuvent donner lieu à une prolongation de la période probatoire de 3 ans au maximum;
+peuvent donner lieu à une prolongation de la période probatoire de 2 ans au maximum;(21)
 e) exceptionnellement, d'un an au maximum en cas de prestations insuffisantes.
 Art. 6 (15)
 Art. 7 Changement de fonction sans promotion
@@ -93,9 +94,9 @@ l'administration et des établissements publics médicaux, du 4 décembre 1997, 
 montant maximum de la nouvelle classe. Le traitement est, dans ce cas, bloqué jusqu'au moment où, par le jeu des annuités, le niveau salarial fixé dans la nouvelle classe dépasse le
 traitement antérieur. Le titulaire bénéficie alors d'un déblocage de sa rémunération et d'un coulissement dans la classe de sa nouvelle fonction.
 4 En aucun cas, le montant maximum de la classe de la nouvelle fonction ne peut être dépassé.
+
 5 Les fonctionnaires en poste depuis 20 ans au moins et qui se trouvent dans cette situation pour raison de santé conservent leur traitement de base ancien.
 Art. 10(13) Suspension d'annuité en cas d'absence prolongée
-
 En cas d'absence de plus de 6 mois par année civile pour cause de congés non payés, l'augmentation ordinaire de traitement est supprimée, sous réserve des règles régissant le congé
 parental.
 Art. 11 Dispositions diverses
@@ -169,19 +170,7 @@ Art. 14 Clause abrogatoire
 abrogé.(1)
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1980.
-Art. 16(15) Dispositions transitoires
-Modifications du 5 juin 2002
-
-1 Durant la période du 1 er juillet 2002 au 30 juin 2003, les dispositions particulières suivantes s'appliquent :
-a) en dérogation à l'article 3, alinéa 1, le traitement initial correspond à la classe prévue pour la fonction, diminuée d'une classe, annuité 0. Pour les classes de fonction 4 et 5, le
-traitement initial correspond à la classe prévue pour la fonction, annuité 0;
-b) le code complémentaire 9, visé à l'article 4, implique une diminution maximale de 3 classes par rapport à la classe prévue pour la fonction;
-c) à la fin de la période probatoire de 3 ans et sous réserve des articles 5 et 5A, le titulaire est mis au bénéfice d'une annuité et d'un coulissement dans la classe prévue pour la
-fonction, si la classe d'engagement se situe une classe au-dessous de la classe de fonction. Le coulissement dans la classe prévue pour la fonction a pour conséquence de fixer
-le traitement de l'intéressé au niveau salarial immédiatement supérieur à celui atteint dans la classe antérieure.
-Modification du 27 septembre 2004
-
-2 La période d'application de la disposition transitoire du 5 juin 2002 est prolongée jusqu'au 31 décembre 2007. (18)
+Art. 16(20)
 
 RSG
 
@@ -189,8 +178,8 @@ Intitulé
 
 B 5 15.01
 
-R d'application de la loi concernant le traitement et les diverses prestations alloués aux membres du
-personnel de l'Etat et des établissements hospitaliers
+R d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du
+personnel de l’Etat et des établissements hospitaliers
 
 Date
 d'adoption
@@ -248,6 +237,12 @@ vigueur
 07.10.2004
 04.05.2006
 
+09.05.2007
+09.05.2007
+
+01.06.2007
+01.06.2007
+
 Modifications et commentaires:
 1. n. : 13A-13F, 14/2;
 n.t. : 3/1 tableau annexe, 6/1a, 6/1b;
@@ -261,7 +256,7 @@ a. : 6/1c
 8. n.t. : 3/2
 9. n.t. : 5A/1c
 10. n. : 11A-11B; n.t. : 11/3, 11/3 (sous-note)
-a. ad 12 : les modifications du 30.07.1997 touchant l'art.12, dont l'entrée en vigueur a été différée par règlement du 22.12.1997, ont été abrogées le 01.07.1998
+a. ad 12 : les modifications du 30.07.1997 touchant l’art.12, dont l’entrée en vigueur a été différée par règlement du 22.12.1997, ont été abrogées le 01.07.1998
 11. n.t. : 12
 12. n.t. : 5A
 13. n.t. : 3, 10
@@ -273,5 +268,6 @@ a. : 2/2, 5/3, 5A/2, 6, tableaux
 17. n.t. : 16/2
 18. n.t. : 16/2
 19. n. : (d. : 9/2-4
-
 9/3-5) 9/2; n.t. : 9 (note)
+20. a. : 16
+21. n.t. : 5/1 phr. 1, 5A phr. 1, 5A/a, 5A/d
