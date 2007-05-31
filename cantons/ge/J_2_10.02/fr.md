@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 2 10.02"
 title: "Règlement d'application de l'ordonnance limitant le nombre des étrangers"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/174746/fr"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/174748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31355"
 format: "pdf"
 ---
 
 Règlement d'application de l'ordonnance limitant
 le nombre des étrangers
+(RaOLE)
 
 J 2 10.02
 
@@ -36,7 +37,7 @@ vu la loi sur le service de l'emploi et la location de services, du 18 septembre
 vu la loi en faveur du développement de l'économie et de l'emploi, du 20 janvier 2000; (2)
 vu le règlement d'application de l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre
 part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 28 juin 2006,(2)
-arrête:
+arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (2) But
@@ -88,8 +89,8 @@ Chapitre IV Autorisations non contingentées
 Section 1 Autorisations pour frontaliers (permis G)
 Art. 9 Dépôt de la demande
 Les demandes de permis G au sens de l'article 23, de l'ordonnance, doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-Art. 10 Préavis de la commission tripartite
 
+Art. 10 Préavis de la commission tripartite
 1 Sont soumises à l'appréciation de la commission tripartite prévue à l'article 4, les demandes concernant :
 a) les travailleurs frontaliers prenant un emploi pour la première fois;
 b) les travailleurs frontaliers reprenant un emploi après une interruption supérieure à 3 mois lorsqu'ils ne totalisent pas 10 ans d'activité, respectivement 6 mois au-delà de 10 ans
@@ -137,7 +138,7 @@ b) l'employeur accorde au travailleur le même salaire et les mêmes conditions 
 2 Les exceptions prévues aux articles 7, alinéa 5, et 8, alinéa 3, de l'ordonnance sont réservées.
 Art. 21 Approbation par l'office fédéral de l'immigration, de l'intégration et de l'émigration
 1 Après avoir consulté la commission tripartite, l'office notifie sa décision au requérant.
-2 Si la décision de l'office est positive, le dossier est transmis à l'office fédéral de l'immigration, de l'intégration et de l'émigration pour approbation.
+2 Si la décision de l'office est positive, le dossier est transmis à l'office fédéral des migrations, pour approbation. (7)
 Art. 22 Logement
 1 L'existence d'un logement convenable, au sens des articles 11 et 39, de l'ordonnance, est considérée comme condition préalable à l'installation à Genève des travailleurs étrangers et
 des membres de leur famille à l'occasion du regroupement familial.
@@ -193,8 +194,8 @@ l'établissement des étrangers, du 16 juin 1988.
 Art. 27 Recours contre les décisions de l'office cantonal de la population
 Reste réservé le recours contre les décisions de l'office cantonal de la population fondées sur d'autres motifs, conformément à la loi d'application de la loi fédérale sur le séjour et
 l'établissement des étrangers, du 16 juin 1988.
-Art. 28 Autorisations provisoires
 
+Art. 28 Autorisations provisoires
 Durant la procédure de recours, l'office cantonal de la population ne peut délivrer d'autorisation provisoire en faveur du ressortissant étranger faisant l'objet de la décision contre
 laquelle le recours est interjeté.
 
@@ -235,11 +236,13 @@ Entrée en vigueur
 07.02.2007
 20.02.2007
 21.02.2007
+23.05.2007
 
 01.01.2007
 15.02.2007
 20.02.2007
 01.03.2007
+01.06.2007
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
@@ -250,5 +253,4 @@ a. : sections 1-2 du chap. V, 14-18
 4. n. : 24/3; n.t. : 24/2
 5. n.t. : rectification selon 7C/1, B 2 05 (3/2, 7/2, 8/2, 10/2, 12/3, 13/6)
 6. n.t. : 4/2c
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n.t. : 21/2
