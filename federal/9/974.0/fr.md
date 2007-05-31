@@ -4,8 +4,8 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Loi fédérale du 19 mars 1976 sur la coopération au développement et l'aide humanitaire internationales"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20050701-fr-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20070601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,10 @@ humanitaire internationales
 
 974.0
 
-du 19 mars 1976 (Etat le 12 juillet 2005)
+du 19 mars 1976 (Etat le 1er juin 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les articles 8, 85, chiffres 5 et 6 et 102, chiffres 8 et 9,
-de la constitution fédérale1;2
+vu les art. 8, 85, ch. 5 et 6 et 102, ch. 8 et 9, de la constitution fédérale1;2
 vu le message du Conseil fédéral du 19 mars 19733 et son rapport
 du 22 janvier 19754,
 arrête:
@@ -88,7 +87,8 @@ Art. 4
 Coordination
 
 La Confédération coordonne ses propres mesures avec les efforts des partenaires et,
-autant que possible, avec les prestations provenant d’autres sources nationales ou internationales, et tendant au même but.
+autant que possible, avec les prestations provenant d’autres sources nationales ou
+internationales, et tendant au même but.
 
 Chapitre 2. Coopération au développement
 Art. 5
@@ -134,9 +134,8 @@ Formes
 
 a.
 
-La coopération technique qui, par l’apport de connaissances et
-d’expériences, tend notamment à favoriser l’épanouissement de l’homme et
-à lui donner la possibilité de participer activement au développement économique, social et culturel de la société à laquelle il appartient;
+La coopération technique qui, par l’apport de connaissances et d’expériences, tend notamment à favoriser l’épanouissement de l’homme et à lui
+donner la possibilité de participer activement au développement économique, social et culturel de la société à laquelle il appartient;
 
 b.
 
@@ -156,11 +155,11 @@ afin qu’ils puissent en retirer des avantages plus substantiels;
 d.
 
 Des mesures en vue d’encourager l’engagement de ressources du secteur privé, telles que les investissements, de nature à favoriser le développement au
-sens de l’article 5;
+sens de l’art. 5;
 
 e.
 
-Toute autre forme propre à atteindre les buts mentionnés à l’article 5.
+Toute autre forme propre à atteindre les buts mentionnés à l’art. 5.
 
 2 Différentes
 
@@ -197,7 +196,7 @@ cas de catastrophe;
 
 d.
 
-Toute autre forme propre à atteindre les buts mentionnés à l’article 7.
+Toute autre forme propre à atteindre les buts mentionnés à l’art. 7.
 
 2 Lorsque cela paraît indiqué, différentes formes d’aide humanitaire sont conjuguées.
 
@@ -208,8 +207,8 @@ Art. 9
 l’aide humanitaire internationales sont alloués sous forme de crédits de programme
 ouverts pour plusieurs années.
 2 Dans les demandes de crédits, on tiendra compte de la situation économique de la
-
 Suisse, de l’état des finances fédérales et des besoins des régions suisses désavantagées.
+
 3
 
 974.0
@@ -226,13 +225,19 @@ Art. 10
 
 Accords internationaux
 
-Pour l’utilisation des crédits de programme, le Conseil fédéral peut conclure des accords internationaux portant sur les mesures prévues par la présente loi, à l’exception des accords définis à l’article 89, 4e alinéa, de la constitution fédérale5.
+Pour l’utilisation des crédits de programme, le Conseil fédéral peut conclure des
+accords internationaux portant sur les mesures prévues par la présente loi, à l’exception des accords définis à l’art. 89, al. 4, de la constitution fédérale5.
 Art. 11
 
 Activités privées
 
-Le Conseil fédéral peut, dans le cadre des moyens à sa disposition, soutenir des activités d’institutions privées qui répondent aux buts formulés dans la présente loi.
+1 Le Conseil fédéral peut, dans le cadre des moyens à sa disposition, soutenir des
+
+activités d’institutions privées qui répondent aux buts formulés dans la présente loi.
 Ces institutions doivent y contribuer par des prestations adéquates.
+2 Il peut constituer des personnes morales ou associer la Confédération à des person-
+
+nes morales pour atteindre les buts définis dans la présente loi.6
 Art. 12
 
 Cantons, communes et institutions publiques
@@ -246,41 +251,75 @@ Administration fédérale
 Le Conseil fédéral veille à la coordination au sein de l’administration fédérale en
 matière de coopération au développement et d’aide humanitaire internationales. Il
 institue un comité interdépartemental.
-Art. 13a6
+Art. 13a7
 
 Traitement des données
 
-1 L’unité administrative du Département fédéral des affaires étrangères compétente
+1 L’unité administrative compétente peut notamment traiter, s’agissant des personnes
 
-en matière de coopération au développement et d’aide humanitaire peut traiter, pour
-l’accomplissement de ses tâches légales, des données sur les membres du Corps
-suisse d’aide en cas de catastrophe, sur les consultants et sur les personnes chargées
-de l’exécution de projets de coopération au développement et d’aide humanitaire.
-2 Les fichiers peuvent contenir des données sensibles sous forme d’indications sur la
+physiques ou morales chargées d’appliquer des mesures ou concernées par des
+mesures prises en vertu de la présente loi, les données suivantes:
 
-santé et des profils de la personnalité sous forme d’appréciations. Des données sur
-l’appartenance religieuse peuvent également être traitées si, exceptionnellement,
-elles sont nécessaires pour un engagement spécifique.
 5
 6
+7
 
 4
 
 [RS 1 3]. A la disposition mentionnée (le 4e al. de la version primitive était déjà devenu le
 3e al.) correspond actuellement l’art. 141, al. 1 let. d de la cst. du 18 avril 1999 (RS 101).
+Introduit par l’art. 21 ch. 3 de la LF du 24 mars 2006 sur la coopération avec les Etats
+d’Europe de l’Est, en vigueur depuis le 1er juin 2007 (RS 974.1).
 Introduit par le ch. 1 de l’annexe à la LF du 24 mars 2000 sur le traitement de données
-personnelles au Département fédéral des affaires étrangères, en vigueur depuis le 1er sept.
-2000 (RS 235.2).
+personnelles au Département fédéral des affaires étrangères (RS 235.2). Nouvelle teneur
+selon l’art. 21 ch. 3 de la LF du 24 mars 2006 sur la coopération avec les Etats d’Europe
+de l’Est, en vigueur depuis le 1er juin 2007 (RS 974.1).
 
 Coopération au développement
 et aide humanitaire internationales – LF
 
+a.
+
+nom, prénom et date de naissance;
+
+b.
+
+lieu d’origine, nationalité, numéro de passeport;
+
+c.
+
+confession;
+
+d.
+
+état civil;
+
+e.
+
+numéro AVS;
+
+f.
+
+informations sur le parcours professionnel et militaire;
+
+g.
+
+profils de la personnalité;
+
+h.
+
+activités politiques et syndicales;
+
+i.
+
+indications sur la santé.
+
 974.0
 
-3 Les données traitées en vertu du présent article ne peuvent pas être communiquées
+2 Des indications sur la santé peuvent être transmises au service médical de la
 
-à des tiers, à l’exception des données sur la santé. Ces dernières peuvent être transmises au service médical ou à l’assurance militaire7 si elles leur sont nécessaires
-pour accomplir leurs tâches légales.
+Confédération ou à la Caisse nationale suisse d’assurance en cas d’accidents (CNA)
+si elles leur sont nécessaires pour accomplir leurs tâches légales.
 Art. 14
 
 Organe consultatif
@@ -289,6 +328,7 @@ Organe consultatif
 
 nationale au développement.
 2 Cette commission se prononce notamment sur les buts et l’ordre de priorité des
+
 mesures prévues. Elle examine avec la Commission consultative de la politique
 commerciale, au cours de séances communes, les questions qui touchent aussi la
 politique économique extérieure de la Suisse.
@@ -303,9 +343,18 @@ Art. 16
 
 Abrogation du droit antérieur
 
-L’arrêté fédéral du 20 décembre 19628 concernant la conclusion d’accords de coopération technique et scientifique avec les pays en voie de développement est
-abrogé.
+L’arrêté fédéral du 20 décembre 19628 concernant la conclusion d’accords de coopération technique et scientifique avec les pays en voie de développement est abrogé.
+
+8
+
+[RO 1963 367]
+
+5
+
+974.0
 Art. 17
+
+Coopération économique et technique
 
 Référendum et entrée en vigueur
 
@@ -314,21 +363,8 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er juillet 19779
 
-7
-
-8
 9
-
-Nouvelle expression selon le ch. II al. 1 let. f de la LF du 18 mars 2005 sur le transfert à la
-CNA de la gestion de l'assurance militaire, en vigueur depuis le 1er juillet 2005
-(RO 2005 2881 2883; FF 2004 2659).
-[RO 1963 367]
-ACF du 29 juin 1977 (RO 1977 1357)
-
-5
-
-974.0
 
 6
 
-Coopération économique et technique
+ACF du 29 juin 1977 (RO 1977 1357)

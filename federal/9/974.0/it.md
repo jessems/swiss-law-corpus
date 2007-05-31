@@ -4,20 +4,23 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Legge federale del 19 marzo 1976 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20050701-it-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20070601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-974.0
 Legge federale
-su la cooperazione allo sviluppo e l’aiuto umanitario internazionali
-del 19 marzo 1976 (Stato 12 luglio 2005)
+su la cooperazione allo sviluppo e l’aiuto umanitario
+internazionali
+
+974.0
+
+del 19 marzo 1976 (Stato 1° giugno 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 8, 85 numeri 5 e 6 e 102 numeri 8 e 9 della Costituzione federale1;2
-visti il messaggio del Consiglio federale del 19 marzo 19733 e il suo rapporto dei 22
-gennaio 19754,
+visti il messaggio del Consiglio federale del 19 marzo 19733 e il suo rapporto dei
+22 gennaio 19754,
 decreta:
 
 Capitolo 1. Disposizioni generali
@@ -57,7 +60,8 @@ RU 1977 1352
 [CS 1 3]. Queste disposizioni corrispondono ora agli art. 54, 166, 173 cpv. 1 lett. a, 184 e
 185 cpv. 1 della Cost. federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. 1 dell’all. alla LF del 24 mar. 2000 sul trattamento di dati personali in seno al DFAE, in vigore dal 1° set. 2000 (RS 235.2).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 24 mar. 2000 sul trattamento di dati
+personali in seno al DFAE, in vigore dal 1° set. 2000 (RS 235.2).
 3
 FF 1973 I 573
 4
@@ -69,7 +73,9 @@ FF 1975 I 475
 
 Cooperazione economica e tecnica
 
-3 In via multilaterale, i provvedimenti sono attuati per mezzo di istituzioni internazionali.
+3 In via multilaterale, i provvedimenti sono attuati per mezzo di istituzioni inter-
+
+nazionali.
 4 I provvedimenti autonomi sono attuati unilateralmente dalla Confederazione.
 
 Art. 4
@@ -217,9 +223,14 @@ Art. 11
 
 Iniziative private
 
-Il Consiglio federale può, nell’ambito dei mezzi a sua disposizione, appoggiare le
+1 Il Consiglio federale può, nell’ambito dei mezzi a sua disposizione, appoggiare le
+
 iniziative di istituzioni private rispondenti ai principi e agli scopi della presente
 legge. Le istituzioni devono fornire una prestazione adeguata.
+2 Per adempiere gli scopi previsti dalla presente legge, il Consiglio federale può
+
+costituire persone giuridiche o decidere la partecipazione della Confederazione a
+persone giuridiche.6
 Art. 12
 
 Cantoni, Comuni e pubbliche istituzioni
@@ -231,43 +242,77 @@ Art. 13
 Amministrazione federale
 
 Il Consiglio federale coordina all’interno dell’Amministrazione la cooperazione allo
-sviluppo e l’aiuto umanitario internazionali. A tale scopo istituisce un comitato interdipartimentale.
-Art. 13a6
+sviluppo e l’aiuto umanitario internazionali. A tale scopo istituisce un comitato
+interdipartimentale.
+Art. 13a7
 
 Trattamento dei dati
 
-1 L’unità amministrativa del Dipartimento federale degli affari esteri competente in
+1 Per quanto concerne le persone fisiche o giuridiche incaricate di eseguire provve-
 
-materia di cooperazione allo sviluppo e di aiuto umanitario può trattare dati relativi
-ai membri del Corpo svizzero d’aiuto in caso di catastrofe, ai consulenti e alle persone incaricati dell’esecuzione di progetti di cooperazione allo sviluppo e aiuto
-umanitario.
-2 Le collezioni di dati possono contenere dati personali degni di particolare prote-
-
-zione relativi alla salute e profili della personalità sotto forma di valutazioni. Se
-necessario per una determinata missione, possono essere trattati in via eccezionale
-anche dati relativi all’appartenenza religiosa.
-3 I dati di cui nel presente articolo non sono comunicati a terzi, eccettuati i dati rela-
-
-tivi alla salute. Questi possono essere comunicati al servizio medico o
+dimenti secondo la presente legge o interessate dagli stessi, la competente unità
+amministrativa può trattare segnatamente i seguenti dati:
 
 5
 
 6
+7
 
 4
+
+a.
+
+cognome, nome e data di nascita;
+
+b.
+
+luogo d’origine, cittadinanza e numero di passaporto;
+
+c.
+
+religione;
+
+d.
+
+stato civile;
 
 Trattasi del cpv. 4 nel testo del 22 gen. 1939 [CS 1 3]. Ora: cpv. 3. Alla disposizione
 citata corrisponde ora l’art. 141, cpv. 1 lett. d della Cost. federale del 18 apr. 1999
 (RS 101).
+Introdotto dall'art. 21 n. 3 della LF del 24 mar. 2006 sulla cooperazione con gli Stati
+dell'Europa dell'Est, in vigore dal 1° gen. 2007 (RS 974.1).
 Introdotto dal n. 1 dell’all. alla LF del 24 mar. 2000 sul trattamento di dati personali in
-seno al DFAE, in vigore dal 1° set. 2000 (RS 235.2).
+seno al DFAE (RS 235.2). Nuovo testo giusta l'art. 21 n. 3 della LF del 24 mar. 2006 sulla
+cooperazione con gli Stati dell'Europa dell'Est, in vigore dal 1° gen. 2007 (RS 974.1).
 
 Cooperazione allo sviluppo e aiuto umanitario internazionali – LF
 
+e.
+
+numero AVS;
+
+f.
+
+informazioni sulla carriera professionale e militare;
+
+g.
+
+profili della personalità;
+
+h.
+
+attività politiche e sindacali;
+
+i.
+
+indicazioni sulla salute.
+
 974.0
 
-all’assicurazione militare7, se questi servizi ne hanno bisogno per adempiere i loro
-compiti legali.
+2 I dati relativi alla salute possono essere comunicati al Servizio medico della Confe-
+
+derazione o all’Istituto nazionale svizzero di assicurazione contro gli infortuni
+(INSAI) se essi ne hanno bisogno per adempiere i loro compiti legali.
 Art. 14
 
 Organo consultivo
@@ -301,14 +346,9 @@ Referendum e entrata in vigore
 
 Data dell’entrata in vigore: 1° luglio 19779
 
-7
-
 8
 9
 
-Nuova espr. giusta in n. II 1 lett. f della LF del 18 mar. 2005 sul trasferimento della
-gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881
-2883; FF 2005 2045).
 [RU 1963 385]
 DCF del 29 giu. 1977 (RU 1977 1357).
 

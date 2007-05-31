@@ -4,8 +4,8 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Bundesgesetz vom 19. März 1976 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20050701-de-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20070601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und humanitäre Hilfe
 
 974.0
 
-vom 19. März 1976 (Stand am 12. Juli 2005)
+vom 19. März 1976 (Stand am 1. Juni 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 8, 85 Ziffern 5 und 6 und 102 Ziffern 8 und 9
@@ -95,9 +95,10 @@ Ziele
 
 ben, die Lebensbedingungen ihrer Bevölkerung zu verbessern. Sie soll dazu beitragen, dass diese Länder ihre Entwicklung aus eigener Kraft vorantreiben. Langfristig
 erstrebt sie besser ausgewogene Verhältnisse in der Völkergemeinschaft.
-2 Sie unterstützt in erster Linie die ärmeren Entwicklungsländer, Regionen und Be-
+2 Sie
 
-völkerungsgruppen. Sie fördert namentlich
+unterstützt in erster Linie die ärmeren Entwicklungsländer, Regionen und
+Bevölkerungsgruppen. Sie fördert namentlich
 a.
 
 die Entwicklung ländlicher Gebiete;
@@ -134,11 +135,11 @@ innerhalb ihrer eigenen Gesellschaft, mitzugestalten;
 
 b.
 
-Finanzhilfe, die im besonderen zum Ausbau der wirtschaftlichen und sozialen Infrastruktur der Bestimmungsländer beiträgt;
+Finanzhilfe, die im Besonderen zum Ausbau der wirtschaftlichen und sozialen Infrastruktur der Bestimmungsländer beiträgt;
 
 c.
 
-handelspolitische Massnahmen, die im besonderen bezwecken, die Entwicklungsländer besser am Welthandel zu beteiligen, damit sie aus ihm grösseren
+handelspolitische Massnahmen, die im Besonderen bezwecken, die Entwicklungsländer besser am Welthandel zu beteiligen, damit sie aus ihm grösseren
 Nutzen ziehen können;
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – BG
@@ -195,18 +196,14 @@ ander verbunden.
 
 4. Kapitel: Finanzierung
 Art. 9
-1 Die
-
-Mittel für die internationale Entwicklungszusammenarbeit und humanitäre
+1 Die Mittel für die internationale Entwicklungszusammenarbeit und humanitäre
 Hilfe werden als Rahmenkredite für jeweils mehrere Jahre bewilligt.
-
 2 Bei den Rahmenkreditvorlagen sind die Lage der schweizerischen Wirtschaft und
 
 der Bundesfinanzen sowie die Erfordernisse der benachteiligten Gebiete im Inland
 zu beachten.
-3 Der
+3 Der Bundesrat wacht über die wirksame Verwendung der nach diesem Gesetz
 
-Bundesrat wacht über die wirksame Verwendung der nach diesem Gesetz
 bewilligten Mittel. Er erstattet darüber der Bundesversammlung Bericht, wenn er
 einen neuen Rahmenkredit beantragt.
 
@@ -227,9 +224,13 @@ Art. 11
 
 Private Bestrebungen
 
-Der Bundesrat kann Bestrebungen privater Institutionen, die den Grundsätzen und
+1 Der Bundesrat kann Bestrebungen privater Institutionen, die den Grundsätzen und
+
 Zielen dieses Gesetzes entsprechen, mit den ihm zur Verfügung stehenden Mitteln
 unterstützen. Die Institutionen haben eine angemessene Eigenleistung zu erbringen.
+2 Er kann zur Erfüllung der Ziele nach diesem Gesetz juristische Personen gründen
+
+oder beschliessen, dass der Bund sich an solchen beteiligt.6
 Art. 12
 
 Kantone, Gemeinden, öffentliche Institutionen
@@ -243,51 +244,82 @@ Bundesverwaltung
 
 Der Bundesrat sorgt für die verwaltungsinterne Koordination der internationalen
 Entwicklungszusammenarbeit und humanitären Hilfe. Er setzt ein interdepartementales Komitee ein.
-Art. 13a6
+Art. 13a7
 
 Datenbearbeitung
 
-1 Die für Entwicklungszusammenarbeit und humanitäre Hilfe zuständige Verwal-
+1 Die zuständige Verwaltungseinheit kann von natürlichen oder juristischen Perso-
 
-tungseinheit des Eidgenössischen Departements für auswärtige Angelegenheiten
-kann Daten über die Korpsangehörigen des Schweizerischen Katastrophenhilfekorps, Konsulentinnen und Konsulenten sowie über andere Personen, die mit der
-Ausführung von Projekten der Entwicklungszusammenarbeit und humanitären Hilfe
-betraut sind, bearbeiten.
-2 Die Datensammlungen können besonders schützenswerte Personendaten über die
-
-Gesundheit sowie Persönlichkeitsprofile in Form von Beurteilungen enthalten.
-Sofern es ausnahmsweise für einen bestimmten Einsatz notwendig ist, können auch
-Daten über die Religionszugehörigkeit bearbeitet werden.
-3 Daten nach diesem Artikel werden Dritten nicht bekannt gegeben; ausgenommen
-
-sind die Daten über die Gesundheit. Diese dürfen dem ärztlichen Dienst oder der
+nen, die mit der Durchführung von Massnahmen nach diesem Gesetz betraut oder
+davon betroffen sind, namentlich folgende Daten bearbeiten:
 
 5
 
 6
+7
 
 4
 
-[BS 1 3; AS 1977 807 2228]. Es handelt sich um Abs. 4 in der Fassung vom 22. Jan.
-1939. Heute Abs. 3. Der genannten Bestimmung entspricht heute Art. 141. der BV vom
-18. April 1999 (SR 101).
+a.
+
+Name, Vorname und Geburtsdatum;
+
+b.
+
+Heimatort, Staatsangehörigkeit und Passnummer;
+
+c.
+
+Religion;
+
+d.
+
+Zivilstand;
+
+e.
+
+AHV-Nummer;
+[BS 1 3; AS 1977 807 2228]. Es handelt sich um Abs. 4 in der Fassung vom
+22. Jan. 1939. Heute Abs. 3. Der genannten Bestimmung entspricht heute Art. 141. der
+BV vom 18. April 1999 (SR 101).
+Eingefügt durch Art. 21 Ziff. 3 des BG vom 24. März 2006 über die Zusammenarbeit
+mit den Staaten Osteuropas, in Kraft seit 1. Juni 2007 (SR 974.1).
 Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von
-Personendaten im EDA, in Kraft seit. 1. Sept. 2000 (SR 235.2).
+Personendaten im EDA (SR 235.2). Fassung gemäss Art. 21 Ziff. 3 des BG vom 24. März
+2006 über die Zusammenarbeit mit den Staaten Osteuropas, in Kraft seit 1. Juni 2007
+(SR 974.1).
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – BG
 
+f.
+
+Angaben zur beruflichen und militärischen Laufbahn;
+
+g.
+
+Persönlichkeitsprofile;
+
+h.
+
+politische und gewerkschaftliche Tätigkeiten;
+
+i.
+
+Angaben zur Gesundheit.
+
 974.0
 
-Militärversicherung7 übermittelt werden, sofern diese Stellen sie zur Erfüllung ihrer
-gesetzlichen Aufgabe benötigen.
+2 Daten über die Gesundheit dürfen dem ärztlichen Dienst des Bundes oder der
+
+Schweizerischen Unfallversicherungsanstalt (SUVA) übermittelt werden, sofern
+diese Stellen sie zur Erfüllung ihrer gesetzlichen Aufgabe benötigen.
 Art. 14
 
 Beratendes Organ
 
-1 Der
+1 Der Bundesrat ernennt eine beratende Kommission für internationale Entwick-
 
-Bundesrat ernennt eine beratende Kommission für internationale Entwicklungszusammenarbeit.
-
+lungszusammenarbeit.
 2 Die Kommission prüft namentlich Ziele und Rangfolge der Massnahmen. Fragen,
 
 die auch die Aussenwirtschaftspolitik berühren, werden an gemeinsamen Sitzungen
@@ -313,14 +345,9 @@ Referendum und Inkrafttreten
 
 Datum des Inkrafttretens: 1. Juli 19779
 
-7
-
 8
 9
 
-Ausdruck gemäss Ziff. II Abs. 1 Bst. f des BG vom 18. März 2005 über die Übertragung
-der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
-(AS 2005 2881 2883; BBl 2004 2851).
 [AS 1963 371]
 BRB vom 29. Juni 1977 (AS 1977 1357)
 
