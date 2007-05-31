@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070401-fr-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er avril 2007)
+du 14 juin 2002 (Etat le 1er juin 2007)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -73,7 +73,7 @@ RS 784.10
 2
 RS 784.101.2
 3
-Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 9 mars 2007 (RO 2007 1001).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 4
 RS 784.101.113
 
@@ -281,8 +281,8 @@ déposée répond aux exigences légales et si l’installation satisfait aux no
 
 RS 784.102.1
 Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
-teneur selon le ch. I de l'O de l'OFCOM du 9 mars 2007 (RO 2007 1001).
-Introduit par le ch. I de l'O de l'OFCOM du 9 mars 2007 (RO 2007 1001).
+teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
+Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 
 Installations de télécommunication - O de l'OFCOM
 
@@ -473,7 +473,7 @@ Télématique des transports et du trafic routiers (SRD)
 3
 3
 3
-5
+6
 3
 
 12
@@ -492,7 +492,7 @@ Télématique des transports et du trafic routiers (SRD)
 4
 3
 5
-4
+5
 3
 4
 2
@@ -502,7 +502,7 @@ Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 20
 le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 681), le ch. I al. 2 de l’O de
 l’OFCOM du 19 mai 2005 (RO 2005 2219), le ch. I des O de l’OFCOM du
 7 sept. 2005 (RO 2005 4627), du 21 nov. 2005 (RO 2005 5139), du 3 juillet 2006
-(RO 2006 2915) et du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4665).
+(RO 2006 2915), du 15 nov. 2006 (RO 2006 4665) et du 2 mai 2007 (RO 2007 2263).
 
 7
 
@@ -558,7 +558,7 @@ plus tard le 31 décembre 2007.
 
 13
 
-Introduite par le ch. II de l'O de l'OFCOM du 9 mars 2007 (RO 2007 1001).
+Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 
 9
 
