@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.300"
 title: "Kantonale Hegeverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/42623/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/42627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8021"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Zweck
 Um den Ansprüchen des Wildes nach Nahrung, Deckung, Schutz und freier Wanderung zu genügen, fördert der Kanton
 a)
 
-die Biotophege;
+4 die Biotophege und die Beruhigung der Wildlebensräume;
 
 b)
 
@@ -40,7 +40,7 @@ Verwendung der Hegemittel
 
 Art.
 
-2 4
+2 5
 
 Aufgaben des Amtes für Jagd und Fischerei
 
@@ -55,7 +55,7 @@ die Aus- und Weiterbildung von Jägern;
 
 c)
 
-die Wiederansiedlung von Wild und Vogelarten.
+6 die Förderung der Artenvielfalt.
 
 Art.
 
@@ -70,7 +70,11 @@ die Umsetzung der in den Hegekonzepten aufgeführten Hegemassnahmen;
 
 b)
 
-die Durchführung von Rettungsaktionen für Wild und Vögel in ausserordentlichen Notsituationen.
+7 die Durchführung von Rettungsaktionen für Wild und Vögel in ausserordentlichen Notsituationen;
+
+c)
+
+8 die Organisation und Durchführung von Hegetagen.
 
 III.
 
@@ -83,30 +87,25 @@ Art.
 
 Grundsatz
 
-5 Das Amt für Jagd und Fischerei erarbeitet zusammen mit der Hegeorganisation des Bündner Kantonalen
+9 Das Amt für Jagd und Fischerei erarbeitet mit dem Bündner Kantonalen Patentjägerverband (BKPJV) für jeden
 
-Patentjäger-Verbandes (BKPJV) für jeden Jagdbezirk ein Hegekonzept. In diesem werden die folgenden,
-beitragsberechtigten Massnahmen aufgeführt und nach Prioritäten festgelegt:
+Jagdbezirk ein Hegekonzept. In diesem werden die folgenden beitragsberechtigten Massnahmen aufgeführt und nach
+Prioritäten festgelegt:
 a)
 
-Sicherung, Pflege, Gestaltung und Unterhalt wichtiger Lebensräume für Wild und Vögel;
+Sicherung, Beruhigung, Pflege, Gestaltung und Unterhalt wichtiger Lebensräume für Wild und Vögel;
 
 b)
 
-Pflege von Waldrändern Hecken-, Brut- und Äsungsgehölzen;
+Pflege von Waldrändern, Hecken-, Brut- und Äsungsgehölzen;
 
 c)
 
-Bewirtschaftung brachliegender Wiesen mit dem Zweck, sie zu pflegen und geeignete Futtermittel für das Wild zu
-ernten;
+Bewirtschaftung brachliegender Wiesen;
 
 d)
 
-Bau und Unterhalt von Futterstellen;
-
-e)
-
-Anlegen von Salzlecken.
+Bau und Unterhalt von Futterstellen.
 
 2 Bei der Ausarbeitung der Konzepte sind insbesondere die Eigentumsverhältnisse, die Anliegen der Land- und
 
@@ -134,9 +133,8 @@ c)
 2
 
 die Bewirtschaftungskosten für brachliegende Wiesen nach Massgabe ihrer Fläche.
-6 Der Flächenbeitrag gemäss litera c dieses Artikels wird jährlich vom Amt für Jagd und Fischerei nach Rücksprache
+10 Die Beitragssätze werden jährlich vom Amt für Jagd und Fischerei festgelegt.
 
-mit dem Amt für Landwirtschaft und Geoinformation festgelegt.
 Art.
 1
 
@@ -144,11 +142,11 @@ Art.
 
 Salzlecken und Fütterungsanlagen
 
-7 Salzlecken und Fütterungsanlagen dürfen nur im Rahmen der Hegekonzepte und nach Anleitung des Amtes für Jagd
+11 Salzlecken und Fütterungsanlagen dürfen nur im Rahmen der Hegekonzepte und nach Anleitung des Amtes für
 
-und Fischerei sowie mit Bewilligung des zuständigen Wildhüter-Bezirkschefs angelegt werden.
+Jagd und Fischerei sowie mit Bewilligung des zuständigen Wildhüter-Bezirkschefs angelegt werden.
 2 Die Futtermittel sind in der Regel mit der Pflege brachliegender Wiesen zu beschaffen.
-3 ... 8
+3 ... 12
 
 IV.
 
@@ -161,9 +159,9 @@ Art.
 
 Beitragsgesuche
 
-9 Die kantonalen Organisationen haben für jede beitragsberechtigte Hegemassnahme bis zum 30. November dem Amt
+13 Die kantonalen Organisationen haben für jede beitragsberechtigte Hegemassnahme bis zum 30. November dem
 
-für Jagd und Fischerei ein Gesuch einzureichen.
+Amt für Jagd und Fischerei ein Gesuch einzureichen.
 2 Vorbehalten bleiben Massnahmen zur Durchführung von Rettungsaktionen für Wild und Vögel in ausserordentlichen
 
 Notsituationen.
@@ -172,7 +170,7 @@ Notsituationen.
 Kostenvoranschlag.
 Art.
 
-8 10
+8 14
 
 Art.
 
@@ -183,7 +181,7 @@ Zusicherung
 Die Zusicherung der Beiträge erfolgt durch das zuständige Departement nach Anhörung der Jagdkommission.
 Art.
 
-10 11
+10 15
 
 Abrechnung und Auszahlung
 
@@ -194,20 +192,20 @@ Fischerei zuzustellen.
 
 durch den zuständigen Wildhüter-Bezirkschef bestätigten Berichtes über die Durchführung der Hegemassnahmen und
 der durch diesen geprüften Abrechnung.
-Schlussbestimmungen 12
+Schlussbestimmungen 16
 
 V.
 Art.
 
-11 13
+11 17
 
 Art.
 
-12 14
+12 18
 
 VI.
 
-... 15
+.... 19
 
 Art.
 
@@ -215,10 +213,10 @@ Art.
 
 Inkrafttreten
 
-Dieses Reglement ersetzt das Hegereglement vom 13. Mai 1974 16 und tritt am 1. Februar 1991 in Kraft.
+Dieses Reglement ersetzt das Hegereglement vom 13. Mai 1974 20 und tritt am 1. Februar 1991 in Kraft.
 Art.
 
-14 17
+14 21
 
 Endnoten
 1
@@ -235,7 +233,7 @@ Fassung gemäss RB vom 27. Oktober 1998
 
 4
 
-Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 27. März 2007: am 1. Juni 2007 in Kraft getreten.
 
 5
 
@@ -243,23 +241,23 @@ Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 6
 
-Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 27. März 2007: am 1. Juni 2007 in Kraft getreten.
 
 7
 
-Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 27. März 2007: am 1. Juni 2007 in Kraft getreten.
 
 8
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Einfügung gemäss RB vom 27. März 2007: am 1. Juni 2007 in Kraft getreten.
 
 9
 
-Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 27. März 2007: am 1. Juni 2007 in Kraft getreten.
 
 10
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 27. März 2007: am 1. Juni 2007 in kraft getreten.
 
 11
 
@@ -267,24 +265,40 @@ Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 12
 
-Fassung gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 13
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 14
 
-Aufgehoben gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 15
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 16
 
-AGS 1974, 463
+Fassung gemäss RB vom 27. Oktober 1998
 
 17
+
+Aufgehoben gemäss RB vom 27. Oktober 1998
+
+18
+
+Aufgehoben gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+
+19
+
+Aufgehoben gemäss RB vom 27. Oktober 1998
+
+20
+
+AGS 1974, 463
+
+21
 
 Aufgehoben gemäss RB vom 27. Oktober 1998
