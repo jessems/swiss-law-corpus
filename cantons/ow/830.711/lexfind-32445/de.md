@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "830.711"
-title: "Reglement über den Fonds für Personen in wirtschaftlicher Notlage"
+title: "Reglement über den Fonds für Personen in wirtschaftlicher Notlage --> 830.115"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/185865/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/185866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32445"
 format: "pdf"
 ---
@@ -13,81 +13,108 @@ format: "pdf"
 Reglement
 über den Fonds für Personen in wirtschaftlicher
 Notlage
-vom 15. März 19991
-Die Spitalkommission des Kantonsspitals Obwalden2,
-gestützt auf Artikel 8 Buchstabe b und d der Spitalverordnung vom 24. Oktober 19913,
+vom 23. März 20071
+
+Die Aufsichtskommission des Kantonsspitals Obwalden,
+gestützt auf Artikel 8 Buchstabe a der Spitalverordnung vom 24. Oktober
+19912,
 beschliesst:
 Art. 1
 
 Vermögen
 
-Dem Fonds für Personen in wirtschaftlicher Notlage stehen die Mittel aus
-dem Fonds für Psychischkranke Fr. 280 652.15 (Stand 31. Dezember 1998)
-sowie aus dem Freibettenfonds Fr. 124 280.61 (Stand 31. Dezember 1998)
-sowie allfällige weitere Zuwendungen zur Verfügung.
+Das Fondsvermögen beträgt zur Zeit Fr. 421 312.21 (Stand per
+31. Dezember 2006). Das Vermögen wird durch Zuwendungen Dritter und
+den Zinsertrag geäufnet.
 Art. 2
 
 Zweck
 
-Die Erträge sowie das Fondsvermögen werden an Personen mit
-ordentlichem Aufenthalt im Kanton Obwalden zur Deckung der von den
-Kostenträgern nicht übernommenen Kosten, in der Regel für stationäre
-Aufenthalte und insbesondere für psychisch Kranke, ausgerichtet, wenn sie
-sich in einer wirtschaftlichen Notlage befinden.
+Aus dem Fonds für Personen in wirtschaftlicher Notlage können Beiträge für
+im Kanton Obwalden wohnhafte Patienten und Patientinnen des
+Kantonsspitals Obwalden (inkl. Psychiatrie OW/NW) gesprochen werden,
+denen aufgrund einer Erkrankung oder eines Unfalles ungedeckte Kosten
+entstehen, die nicht oder nur sehr schwer aus eigenen Mitteln beschafft
+werden können. Solche Beiträge können zusätzlich zur wirtschaftlichen
+Sozialhilfe gezahlt werden.
 Art. 3
 
-Ausschluss
+Verwendung
 
-Keine Beiträge werden an die Träger der spitalmässigen Versorgung oder
-an Personen geleistet, die wirtschaftliche Hilfe gemäss Sozialhilfegesetz
-erhalten.
+Die Beiträge können für Auslagen wie
+– Kostenbeteiligung für Haushalthilfen und/oder Kinderbetreuung,
+– ungedeckte Krankheitskosten (Arztkosten, Spitalselbstbehalte, Krankentransporte usw.),
+– ausstehende Prämien bei Leistungsaufschub der Versicherer,
+– Fahrkosten vom Wohnort in Tagesklinik/Spital, Kosten für Mittagessen,
+– Beiträge an Kuraufenthalte, Ferienbetten,
+– dringend notwendige kleinere Anschaffungen und Auslagen für den
+täglichen Bedarf (z.B. Kleider, Telefon usw.),
+verwendet werden. Der Fonds darf nur für im Rahmen dieses Reglements
+bewilligte Abschreibungen von Debitorenrechnungen verwendet werden.
 Art. 4
 
-Zuständigkeit
+Kompetenzen
 
 1
-
-Die Spitalkommission4 ist für die Gewährung von Beiträgen aus dem Fonds
-zuständig.
+Der Sozialdienst (Akutspital und Psychiatrie) kann in eigener Kompetenz
+Soforthilfen
+an
+ungedeckte
+Kosten
+von
+maximal
+Fr. 500.–
+pro
+Gesuch/Person/Jahr auszahlen. Die auszuzahlenden Gelder müssen von den
+Geldempfängern belegt und quittiert werden.
 2
 
-Einmal jährlich hat eine Ausschreibung zu erfolgen.
+Der Sozialdienst ist
+rechenschaftspflichtig.
+
+gegenüber
+
+der
+
+Geschäftsleitung
+
+quartalsweise
+
+3
+
+Für höhere Beiträge ist ein schriftliches Gesuch an den Spitaldirektor/die
+Spitaldirektorin zu stellen. Der Spitaldirektor/die Spitaldirektorin kann in eigener
+Kompetenz begründete Gesuche bis Fr. 5 000.– pro Person/Jahr bewilligen.
+
+4
+
+Gesuche für Beiträge über Fr. 5 000.– pro Person/Jahr entscheidet auf Antrag
+des Spitaldirektors/der Spitaldirektorin die Aufsichtskommission.
+
+Reglement über den Fonds für Personen in wirtschaftlicher Notlage 830.711
+
+5
+
+Mit dem Jahresabschluss ist der Aufsichtskommission über alle Auszahlungen
+Bericht zu erstatten.
 
 Art. 5
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Reglements werden aufgehoben:
-a. das Reglement über die Benützung von Freibetten im Kantonsspital vom
-29. November 19625;
-b. der Regierungsratsbeschluss vom 21. September 1882 über die Errichtung des Irrenfonds6;
-c. das Reglement über die Verwendung der Bettagskollekte vom 7. März
-19237.
+Mit dem Inkrafttreten dieses Reglements wird das bisherige Reglement über
+den Fonds für Personen in wirtschaftlicher Notlage vom 15. März 19993
+aufgehoben.
 Art. 6
 
 Inkrafttreten
 
-Dieses Reglement tritt nach Genehmigung durch den Regierungsrat8
-rückwirkend auf den 1. Januar 1999 in Kraft.
-
-Reglement über den Fonds für Personen in wirtschaftlicher Notlage 830.711
+Dieses Reglement tritt auf den 1. Juni 2007 in Kraft.
 
 1
 2
 3
-4
-5
-6
-7
-8
 
-ABl 1999, 911
-Heute die Aufsichtskommission gemäss Art. 10 des Gesundheitsgesetzes vom
-20. Oktober 1991 (GDB 810.1)
-GDB 830.11 (nach Änderung vom 27. Mai 1999: Art. 8 Bst. a)
-Heute die Aufsichtskommission gemäss Art. 10 des Gesundheitsgesetzes vom
-20. Oktober 1991 (GDB 810.1)
-LB XI, 10, und XV, 370
-Nicht veröffentlicht
-Nicht veröffentlicht
-Vom Regierungsrat am 27. April 1999 genehmigt
+ABl 2008, 60
+GDB 830.11
+ABl 1999, 911 (vom Regierungsrat genehmigt am 27. April 1999)
