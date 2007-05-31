@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070401-it-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -474,7 +474,7 @@ Edizione
 3
 3
 3
-5
+6
 3
 2
 4
@@ -490,17 +490,17 @@ Edizione
 4
 3
 5
-4
+5
 3
 4
 2
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 19 mag. 2003 (RU 2003 1490).
-Aggiornato giusta il n. II cpv. 2 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193),
-il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 681), il n. I cpv. 2 dell’O
-dell’UFCOM del 19 mag. 2005 (RU 2005 2219), i n. I delle O dell’UFCOM del
+Aggiornato dal n. II cpv. 2 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193),
+il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 681), dal n. I cpv. 2 dell’O
+dell’UFCOM del 19 mag. 2005 (RU 2005 2219), dai n. I delle O dell’UFCOM del
 7 set. 2005 (RU 2005 4627), del 21 nov. 2005 (RU 2005 5139), del 3 lug. 2006
-(RU 2006 2915) e del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4665).
+(RU 2006 2915), del 15 nov. 2006 (RU 2006 4665) e del 2 mag. 2007 (RU 2007 2263).
 
 7
 

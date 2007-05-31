@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070401-de-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. April 2007)
+vom 14. Juni 2002 (Stand am 1. Juni 2007)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -60,7 +60,8 @@ Marke, Typ und Name des Herstellers;
 
 c.
 
-angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung zuständigen Stelle (Art. 21 FAV);
+angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung
+zuständigen Stelle (Art. 21 FAV);
 
 d.
 
@@ -263,7 +264,8 @@ Art. 6a8
 Inbetriebnahme und Betreiben von gebrauchten Fernmeldeanlagen
 
 Gebrauchte Fernmeldeanlagen, für welche die anwendbaren technischen Normen
-wesentlich geändert haben (Art. 20a FAV), sowie die Vorschriften über ihre Inbetriebnahme und ihr Betreiben sind im Anhang 3 aufgeführt.
+wesentlich geändert haben (Art. 20a FAV), sowie die Vorschriften über ihre
+Inbetriebnahme und ihr Betreiben sind im Anhang 3 aufgeführt.
 Art. 7
 
 Regelung bei Änderung der technischen Normen
@@ -295,7 +297,7 @@ Jahres seit dem Inkrafttreten der Entscheidung noch angeboten und in Verkehr
 4
 
 SR 784.102.1
-Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490).Fassung
+Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Fassung
 gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
 Eingefügt durch Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
 
@@ -488,7 +490,7 @@ Strassentransport- und Verkehrstelematik (SRD)
 3
 3
 3
-5
+6
 3
 
 13
@@ -507,7 +509,7 @@ Strassentransport- und Verkehrstelematik (SRD)
 4
 3
 5
-4
+5
 3
 4
 2
@@ -515,9 +517,9 @@ Strassentransport- und Verkehrstelematik (SRD)
 Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
 gemäss Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193), Ziff. I der
 V des BAKOM vom 20. Jan. 2005 (AS 2005 681), Ziff. I Abs. 2 der V des BAKOM vom
-19. Mai 2005 (AS 2005 2219), Ziff. I der V des BAKOM vom 7. Sept. 2005 (AS 2005
-4627), vom 21. Nov. 2005 (AS 2005 5139), vom 3. Juli 2006 (AS 2006 2915) und vom
-15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4665).
+19. Mai 2005 (AS 2005 2219), Ziff. I der V des BAKOM vom 7. Sept. 2005
+(AS 2005 4627), vom 21. Nov. 2005 (AS 2005 5139), vom 3. Juli 2006 (AS 2006 2915),
+vom 15. Nov. 2006 (AS 2006 4665) und vom 2. Mai 2007 (AS 2007 2263).
 
 7
 
