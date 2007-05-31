@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l'AELE et la CE (Ordonnance sur le libre-échange)"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20070501-fr-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20070601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les droits de douane applicables aux marchandises
 dans le trafic avec l’AELE et la CE
 (Ordonnance sur le libre-échange)
-du 8 mars 2002 (Etat le 1er mai 2007)
+du 8 mars 2002 (Etat le 1er juin 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -446,7 +446,6 @@ applicable
 0208. 1000
 4000
 9010
-0210. 1191
 
 Etats de l’AELE
 Tarif normal moins
@@ -485,7 +484,6 @@ Tarif normal moins
 [39]
 
 ct 128: exempt
-[40]
 
 37
 
@@ -493,11 +491,11 @@ Nouvelle teneur selon le ch. II al. 1 de l’O du 22 déc. 2004 (RO 2005 569). M
 selon le ch. 3 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le
 tarif des douanes et d’autres actes législatifs en relation avec la suppression de la
 dénaturation de blé panifiable (RO 2006 867), le ch. I de l’O du 28 juin 2006
-(RO 2006 2901), le ch. II 8 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995) et le
-ch. II de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4659).
+(RO 2006 2901), le ch. II 8 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995), le
+ch. II de l’O du 8 nov. 2006 (RO 2006 4659) et le ch. I de l’O du 16 mai 2007
+(RO 2007 2273).
 [38] ex 0106.1900: animaux à fourrure = exempt
 [39] ex 0208.4000: viande de baleine = exempt
-[40] ex 0210.1191: jambons et leurs morceaux, non désossés, ct 101 = exempt
 
 7
 
@@ -511,6 +509,7 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+0210. 1191
 1991
 2010
 0301. 1000/
@@ -554,9 +553,8 @@ applicable
 9111/9910
 0702. 0010
 0020
-0030
-0090
 
+[40]
 [41]
 [42]
 [43]
@@ -569,6 +567,7 @@ applicable
 
 Tarif normal moins
 
+[40]
 [41]
 [42]
 
@@ -582,6 +581,7 @@ em
 em
 em
 em
+exempt
 
 exempt
 em
@@ -629,8 +629,6 @@ exempt
 
 ct 106: exempt
 ct 106: exempt
-ct 106: exempt
-ct 106: exempt
 
 exempt
 exempt
@@ -643,12 +641,11 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
 
+ex 0210.1191: jambons et leurs morceaux, non désossés, ct 101 = exempt
 ex 0210.1991: jambons et leurs morceaux, désossés, ct 101 = exempt
 ex 0210.2010: séchées, ct 102 = exempt
-0406.1010/9099: ct 201 = exempt (pas de mesures de gestion pour le moment)
+0406.1010/9099: ct 201 = exempt (pas de mesure de gestion pour le moment)
 ex 0407.0010: œufs d’oiseaux de consommation, en coquilles, frais, conservés ou cuits,
 ct 129 = fr. 47.00
 [45] 0409.0000: miel naturel d’acacia, ct 130 = fr. 8.00; autre, ct 131 = fr. 26.00
@@ -665,6 +662,8 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+0030
+0090
 0703. 1011/1013
 1020/1021
 1030/1031
@@ -710,8 +709,6 @@ applicable
 4013
 0810. 1010
 1011
-2011
-5000
 
 [46]
 [47]
@@ -721,10 +718,15 @@ applicable
 Etats de l’AELE
 Tarif normal moins
 
+ct 106: exempt
+ct 106: exempt
+
 applicable
 
 Tarif normal moins
 
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -783,8 +785,6 @@ ct 111: exempt
 ct 140: exempt
 ct 112: exempt
 ct 141: exempt
-ct 142: exempt
-exempt
 
 exempt
 exempt
@@ -811,6 +811,8 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+2011
+5000
 0811. 1000
 2090
 9010
@@ -853,7 +855,6 @@ applicable
 1510. 0091/0099
 1515. 9021
 9028/9029
-
 [50]
 
 Etats de l’AELE
@@ -863,6 +864,8 @@ applicable
 
 Tarif normal moins
 
+ct 142: exempt
+exempt
 [50]
 [51]
 
@@ -1815,9 +1818,10 @@ du tarif
 0702.0010
 0702.0020
 0702.0030
-0702.0090
+
 107
 
+0702.0090
 0705.1111
 
 108
@@ -1906,10 +1910,6 @@ Poitrines de coq et de poules, congelées
 
 0207.3311
 
-125
-
-0207.3400
-
 116
 
 119
@@ -1926,8 +1926,6 @@ Morceaux et abats comestibles de dindons et de
 dindes, y compris les foies (à l’exclusion des
 poitrines), congelés
 Canards, non découpés en morceaux, congelés
-Foies gras de canards, oies ou pintades, frais ou
-réfrigérés
 
 2000 poids net
 en tonnes
@@ -1956,8 +1954,6 @@ en tonnes
 en tonnes
 700 poids net
 en tonnes
-20 poids net en
-tonnes
 
 17
 
@@ -1972,14 +1968,17 @@ tarifaire
 Numéro
 du tarif
 
-126
+125
 
-0207.3691
+0207.3400
 
 Désignation de la marchandise
 
 130
 
+Foies gras de canards, oies ou pintades, frais ou
+réfrigérés
+0207.3691
 Morceaux et abats comestibles de canards, oies
 ou pintades, congelés (à l’exclusion des foies
 gras)
@@ -2067,6 +2066,7 @@ Fraises, fraîches, du 15 mai au 31 août
 
 Framboises, fraîches, du 1er juin au 14 septembre
 
+126
 127
 128
 129
@@ -2084,6 +2084,8 @@ Cornichons frais ou réfrigérés
 Contingent
 tarifaire
 
+20 poids net en
+tonnes
 100 poids net
 en tonnes
 1700 poids net

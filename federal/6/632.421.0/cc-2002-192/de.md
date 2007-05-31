@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Verordnung vom 8. März 2002 über die Zollansätze für Waren im Verkehr mit der EFTA und der EG (Freihandelsverordnung)"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20070501-de-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20070601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit der EFTA und der EG
 632.421.0
 
 (Freihandelsverordnung)
-vom 8. März 2002 (Stand am 1. Mai 2007)
+vom 8. März 2002 (Stand am 1. Juni 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821
@@ -146,9 +146,10 @@ Art. 315
 
 Zollkontingente
 
-1 Waren, deren jährliche präferentielle Einfuhrmenge beschränkt ist (Zollkontingen-
+1 Waren,
 
-te) sind in Anhang 2 aufgeführt.
+deren jährliche präferentielle Einfuhrmenge beschränkt ist (Zollkontingente) sind in Anhang 2 aufgeführt.
+
 2 Die Zollanmeldung von Waren im Rahmen der Zollkontingente gemäss Anhang 2
 
 hat mittels elektronischer Datenverarbeitung zu erfolgen.16
@@ -175,6 +176,7 @@ Marktordnungen der Landwirtschaftsgesetzgebung.21
 
 nach Anhang 4 der AEV die Einfuhr zum Präferenz-Zollansatz nach Anhang 1 im
 Rahmen der Zollkontingente nach Anhang 2 gestatten, bis das entsprechende Zollkontingent ausgeschöpft ist.
+Art. 522
 
 15
 16
@@ -183,6 +185,7 @@ Rahmen der Zollkontingente nach Anhang 2 gestatten, bis das entsprechende Zollko
 19
 20
 21
+22
 
 Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4599).
@@ -197,15 +200,15 @@ Fassung gemäss Anhang 4 Ziff. 22 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 1. Mai 2007 (SR 631.01).
 Fassung gemäss Ziff. II der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5551).
+Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. April 2007
+(AS 2006 4659).
 
 3
 
 632.421.0
+Art. 5a23
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-Art. 522
-Art. 5a23
 
 Zollpräferenzen für Waren je nach Verwendungszweck
 
@@ -234,7 +237,14 @@ und dort zur Verwendung bestimmte Waren, denen die Präferenzbehandlung im
 Sinne von Artikel 8 des Übereinkommens vom 4. Januar 196027 zur Errichtung der
 Europäischen Freihandels-Assoziation zusteht, gelten die im Anhang 3 dieser Verordnung in der Kolonne «Zollansatz EFTA» angegebenen Zollansätze.
 
-22
+Art. 8
+
+Schutzmassnahmen bei der Ausfuhr
+
+Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann im Einvernehmen
+mit dem Eidgenössischen Finanzdepartement die Präferenzansätze des Anhangs 3
+sistieren oder die Ausfuhr der Waren von Bedingungen abhängig machen oder mit
+Auflagen versehen, damit verhindert wird, dass durch Wiederausfuhr nach Ländern,
 23
 
 24
@@ -244,8 +254,6 @@ Europäischen Freihandels-Assoziation zusteht, gelten die im Anhang 3 dieser Ver
 
 4
 
-Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. April 2007
-(AS 2006 4659).
 Eingefügt durch Ziff. I der V vom 18. Aug. 2004 (AS 2004 4599). Fassung gemäss
 Anhang 4 Ziff. 22 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007
 (SR 631.01).
@@ -257,16 +265,8 @@ SR 0.632.31
 
 Freihandelsverordnung
 
-Art. 8
-
 632.421.0
 
-Schutzmassnahmen bei der Ausfuhr
-
-Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann im Einvernehmen
-mit dem Eidgenössischen Finanzdepartement die Präferenzansätze des Anhangs 3
-sistieren oder die Ausfuhr der Waren von Bedingungen abhängig machen oder mit
-Auflagen versehen, damit verhindert wird, dass durch Wiederausfuhr nach Ländern,
 die nicht zur Europäischen Wirtschaftsgemeinschaft oder zu den Mitgliedstaaten der
 Europäischen Freihandels-Assoziation gehören oder mit welchen keine Freihandelsabkommen bestehen, die für die betreffenden Länder gültigen Zölle des schweizerischen Ausfuhrtarifs umgangen werden.
 
@@ -291,28 +291,30 @@ Vollzug
 
 Die Eidgenössische Zollverwaltung vollzieht diese Verordnung.
 
-28
-29
-30
-
-SR 0.632.401.3
-SR 0.632.31
-Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4599).
-
-5
-
-632.421.0
 Art. 11
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Aufhebung bisherigen Rechts
 
 Die folgenden Verordnungen werden aufgehoben:
 a.
 
+28
+29
+30
+31
+
 Verordnung vom 7. Dezember 199831 über die Verteilung des Zollkontingents Hunde- und Katzenfutter im Verkehr mit der Europäischen Gemeinschaft.
+SR 0.632.401.3
+SR 0.632.31
+Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4599).
+[AS 1999 75, 2000 389]
+
+5
+
+632.421.0
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 b.
 
@@ -334,7 +336,6 @@ Inkrafttreten und Übergangsbestimmungen
 gesetzt.34
 3 Das EVD setzt die Kontingentsmengen pro rata temporis fest:
 
-31
 32
 33
 
@@ -351,7 +352,6 @@ b.
 für die übrigen Kontingente, falls diese Verordnung nicht auf den 1. Januar
 in Kraft tritt.
 
-[AS 1999 75, 2000 389]
 [AS 2000 2989]
 [AS 1989 2258, 1992 1315 Art. 5 Ziff. 2, 1995 2731 4322 4932 Art. 3 Ziff. 9 5215
 Ziff. II 5453, 1996 1673 1974 2683 3058 Anhang Ziff. 3, 1997 209 900 1545 2150,
@@ -487,8 +487,9 @@ Fassung gemäss Ziff. II Abs. 1 der V vom 22. Dez. 2004 (AS 2005 569). Bereinigt
 gemäss Anhang Ziff. 3 der V vom 1. März 2006 über die Änderung der Anhänge zum
 Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall der
 Denaturierung von Brotgetreide(AS 2006 867), Ziff. I der V vom 28. Juni 2006
-(AS 2006 2901), Anhang 4 Ziff. II 8 der V vom 28. Juni 2006 (AS 2006 2995) und
-Ziff. II der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4659).
+(AS 2006 2901), Anhang 4 Ziff. II 8 der V vom 28. Juni 2006 (AS 2006 2995), Ziff. II
+der V vom 8. Nov. 2006 (AS 2006 4659) und Ziff. I der V vom 16. Mai 2007
+(AS 2007 2273).
 [38] ex 0106.1900: Pelztiere = frei
 [39] ex 0208.4000: Fleisch von Walen = frei
 
@@ -570,6 +571,7 @@ bT
 bT
 bT
 bT
+frei
 
 frei
 bT
