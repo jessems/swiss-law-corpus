@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.214"
 title: "Schonvorschriften über die Fischerei"
 lang: "de"
-version: "2004-12-01"
-source: "https://www.lexfind.ch/tolv/68358/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/68359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13334"
 format: "pdf"
 ---
@@ -12,9 +12,10 @@ format: "pdf"
 651.214
 Schonvorschriften
 über die Fischerei
-vom 10. September 20041
-Das Bau- und Umweltdepartement 2 des Kantons Obwalden,
-gestützt auf Artikel 2 Buchstabe e der Fischereiverordnung vom 18. Dezember 19973,
+vom 2. April 20071
+
+Das Volkswirtschaftsdepartement des Kantons Obwalden,
+gestützt auf Artikel 2 Buchstabe e der Fischereiverordnung vom 18. Dezember 19972,
 beschliesst:
 Art. 1
 
@@ -59,17 +60,15 @@ bis
 
 2
 
-Für die Nase (Chondrostoma nasus) und die einheimischen Krebse
-(Decapoda) gilt ein uneingeschränktes ganzjähriges Fangverbot.
+Für die einheimischen Krebse (Decapoda) gilt ein uneingeschränktes ganzjähriges Fangverbot.
 3
 
-Die Schonzeit für Hechte im Sarner- und Lungerersee ist bis 31. Dezember
-2007 aufgehoben.
+Im Sarner- und Lungerersee gilt für Hechte keine Schonzeit.
+
 4
 
-Im Alpnachersee gelten die Schonzeiten gemäss § 19 der
-Ausführungsbestimmungen zur Vereinbarung über die Fischerei im
-Vierwaldstättersee vom 8. August 19944.
+Im Alpnachersee gelten die Schonzeiten gemäss § 19 der Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee vom
+8. August 19943.
 Art. 2
 
 Fangmindestmasse
@@ -92,13 +91,14 @@ Hecht (Esox lucius)
 Zander (Sander lucioperca)
 Egli (Perca fluviatilis)
 Aal (Anguilla anguilla)
+2
 
 35 cm
 24 cm
 24 cm
 24 cm
 22 cm
-32 cm
+35 cm
 22 cm
 25 cm
 50 cm
@@ -106,14 +106,10 @@ Aal (Anguilla anguilla)
 15 cm
 50 cm
 
-2
-
-Im Alpnachersee gelten die Fangmindestmasse gemäss § 20 der
-Ausführungsbestimmungen zur Vereinbarung über die Fischerei im
-Vierwaldstättersee vom 8. August 19945.
+Im Alpnachersee gelten die Fangmindestmasse gemäss § 20 der Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee vom 8. August 19944.
 3
-Das Fangmindestmass für Hechte im Sarner- und Lungerersee ist bis
-31. Dezember 2007 aufgehoben.
+
+Im Sarner- und Lungerersee gilt für Hechte kein Fangmindestmass.
 
 Schonvorschriften über die Fischerei
 
@@ -123,13 +119,13 @@ Art. 3
 
 Aufhebung bisherigen Rechts
 
-Die Schonvorschriften vom 19. November 20026 werden aufgehoben.
+Die Schonvorschriften vom 10. September 20045 werden aufgehoben.
 Art. 4
 
 Inkrafttreten
 
 Diese Schonvorschriften treten unter dem Vorbehalt der Genehmigung
-durch den Bund7 auf den 1. Dezember 2004 in Kraft.
+durch den Bund6 auf den 1. Juni 2007 in Kraft.
 
 1
 2
@@ -137,13 +133,11 @@ durch den Bund7 auf den 1. Dezember 2004 in Kraft.
 4
 5
 6
-7
 
-ABl 2005, 290
-heute Volkswirtschaftsdepartement
+ABl 2007, 1003
 GDB 651.21
 GDB 651.311
 GDB 651.311
-ABl 2002, 1537
+ABl 2005, 290
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
-(UVEK) genehmigt am 10. November 2004
+(UVEK) genehmigt am 7. Juni 2007
