@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "815.22"
 title: "Vollzugsverordnung zur kantonalen Lebensmittelverordnung"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/75362/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/75365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15002"
 format: "pdf"
 ---
@@ -12,32 +12,34 @@ format: "pdf"
 815.22
 Vollzugsverordnung zur kantonalen
 Lebensmittelverordnung
-RRB vom 23. Oktober 1995 (Stand 1. November 2005)
+Vom 23. Oktober 1995 (Stand 1. Juni 2007)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 20 der Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (Kantonale Lebensmittelverord1
-nung) vom 30. August 1995 )
+gestützt auf § 20 der Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (Kantonale Lebensmittelverordnung)
+vom 30. August 19951)
 beschliesst:
-§ 1.
+§ 1
 
-Ausbildung der Lebensmittelkontrolleure und
-Lebensmittelkontrolleurinnen (§ 4)
+Ausbildung der Lebensmittelkontrolleure und Lebensmittelkontrolleurinnen (§ 4)
 a) Prüfungskommission
 1
 Die Prüfungskommission führt die Prüfungen durch.
 2
 Die Prüfungskommission wird vom Departement gewählt. Sie besteht aus
-dem Kantonschemiker bzw. der Kantonschemikerin, seiner bzw. ihrer
-Stellvertretung, dem Leiter bzw. der Leiterin des Lebensmittelinspektorates und einem Mikrobiologen bzw. einer Mikrobiologin.
+dem Kantonschemiker bzw. der Kantonschemikerin, seiner bzw. ihrer Stellvertretung, dem Leiter bzw. der Leiterin des Lebensmittelinspektorates
+und einem Mikrobiologen bzw. einer Mikrobiologin.
 3
 Gegen Verfügungen der Prüfungskommission kann innert 10 Tagen Beschwerde beim Departement erhoben werden.
-§ 2.
+§ 2
+
 b) Anerkennung ausserkantonaler Atteste
-1
+
 Ausserkantonale Atteste werden anerkannt, sofern sie auf einer gleichwertigen Ausbildung beruhen.
 2
 Die Prüfungskommission entscheidet über die Anerkennung der ausserkantonalen Atteste.
-§ 3.
+1
+
+§ 3
 
 Ausbildung der Fleischkontrolleure und Fleischkontrolleurinnen
 (§ 8)
@@ -54,90 +56,149 @@ dem Kantonstierarzt bzw. der Kantonstierärztin und aus zwei Fleischinspektoren 
 Gegen Verfügungen der Prüfungskommission kann innert 10 Tagen Beschwerde beim Departement erhoben werden.
 5
 Der Kantonale Veterinärdienst erteilt die Diplome.
-
-________________
+§ 4
+Gebühren für die Schlachttier- und Fleischuntersuchung (§ 14)
 1
+Grundtaxe pro Betrieb und Besuch: 20 Franken.*
+1)
 
-) BGS 815.21.
+BGS 815.21.
+
+GS 93, 668
 
 1
 
 815.22
-§ 4.
-
-Gebühren für die Schlachttier- und
-Fleischuntersuchung (§ 14)
-1
-1
-Grundtaxe pro Betrieb und Besuch )
-2
-Untersuchung pro Tier
-2
-a) in Schlachtanlagen bis zu 5000 Schlachtungen pro Jahr: )
-1. Grossvieh, Pferde
-2. Kälber
-3. Schafe, Lämmer, Ziegen, Zicklein
-4. Schweine, Spanferkel
-5. Eber, Kryptorchid
-6. Rotwild, Gatterwild
-7. Wildschweine, mit Probenahme
-
-Franken
-20.00
-
-10.00
-6.00
-5.50
-4.60
-6.00
-7.00
-45.00
-
-b) in Schlachtanlagen mit über 5000 Schlachtungen pro Jahr:
-Es gelten die unter litera a genannten Gebühren als Höchstansätze. Die
-Gebühren werden pro Betrieb entsprechend der Schlachtzahl und
-Schlachtfrequenz durch den Veterinärdienst festgelegt.
+Untersuchungen pro Tier1)*
+a)
+Rind älter als 6 Wochen
+12 Franken
+b)
+Kalb
+8 Franken
+c)
+Schaf
+8 Franken
+d)
+Ziege
+8 Franken
+e)
+Schwein
+5 Franken
+f)
+Schwein Schlachtstrasse
+3 Franken
+g)
+Pferd
+12 Franken
+h)
+Hausgeflügel, Hauskaninchen
+0,20 Franken
+i)
+Zucht-Schalenwild
+8 Franken
+j)
+Federwild, Hasen
+0,20 Franken
+k)
+Wildschwein (mit Probenahme)
+45 Franken
+l)
+Anderes Wild
+8 Franken
+2bis
+Überschreiten die von einer Schlachtanlage entrichteten Gebühren die
+von ihr in Anspruch genommenen Leistungen der Fleischkontrollorgane,
+werden die zuviel verrechneten Gebühren zurückerstattet.*
 3
-Der bei Absatz 2 litera a aufgrund von Notschlachtungen und Schlachtungen vor 6.00 Uhr anfallende Mehraufwand wird zusätzlich nach Aufwand in Rechnung gestellt.
+Der bei Absatz 2 litera a aufgrund von Notschlachtungen und Schlachtungen vor 6.00 Uhr anfallende Mehraufwand wird zusätzlich nach Aufwand
+in Rechnung gestellt.
 4
-Amtliche Bescheinigungen für das vom Schlachtbetrieb zu
-ermittelnde Schlachtgewicht
-5.00
-bis 3
+Amtliche Bescheinigungen für das vom Schlachtbetrieb zu ermittelnde
+Schlachtgewicht: 5 Franken.
+2
 
-§ 4 . ) Delegation
-Die Amtstierärzte und -tierärztinnen können Aufgaben, welche der Datenerhebung dienen, sowie die Schlachttier- und Fleischuntersuchungen
-an tierärztliche Hilfspersonen delegieren, sofern diese über die geforderte
+§ 4bis* Delegation
+1
+Die Amtstierärzte und -tierärztinnen können Aufgaben, welche der Datenerhebung dienen, sowie die Schlachttier- und Fleischuntersuchungen an
+tierärztliche Hilfspersonen delegieren, sofern diese über die geforderte
 Ausbildung verfügen.
-§ 5.
+§ 5
 Aufhebung widersprechenden Rechts
-Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch
-stehenden früheren Erlasse ausser Kraft.
-§ 6.
+1
+Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch stehenden früheren Erlasse ausser Kraft.
+§ 6
 Inkrafttreten
-4
-Diese Verordnung tritt am 1. Januar 1996 in Kraft. ) Vorbehalten bleibt das
+1
+Diese Verordnung tritt am 1. Januar 1996 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 18. Januar 1996 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 26. Januar 1996.
 
-________________
-1
+1)
 
-)
-)
-)
-4
-)
 2
+
+Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+
+815.22
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.03.1999
+12.07.2005
+12.03.2007
+12.03.2007
+
+Inkrafttreten
+01.06.1999
+01.11.2005
+01.06.2007
+01.06.2007
+
+Element
+§ 4 Abs. 1
+§ 4bis
+§ 4 Abs. 2
+§ 4 Abs. 2bis
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+-
+
 3
 
-2
+815.22
+Änderungstabelle - Nach Artikel
+Element
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 2bis
+§ 4bis
 
-§ 4 Abs. 1 Fassung vom 15. März 1999.
-§ 4 Abs. 2 Fassung vom 15. März 1999.
-bis
-§ 4 eingefügt am 12. Juli 2005 Tierseuchen- und Tierschutzverordnung.
-Inkrafttreten der Änderungen vom:
-- 15. März 1999 am 1. Juni 1999;
--12. Juli 2005 am 1. November 2005.
+4
+
+Beschluss
+15.03.1999
+12.03.2007
+12.03.2007
+12.07.2005
+
+Inkrafttreten
+01.06.1999
+01.06.2007
+01.06.2007
+01.11.2005
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+-
