@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Volksschulen und Kindergärten"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/90298/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/90301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Notsituationen und mit Bewilligung des Amtes für Volksschule und
 Kindergarten eingesetzt werden.
 1
 
-2/2006
+2/2007
 
 Geltungsbereich
 
@@ -108,7 +108,7 @@ RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Janu
 
 2
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -168,7 +168,7 @@ Berufseinführung
 
 Besoldungsverordnung.
 
-2/2006
+2/2007
 
 3
 
@@ -222,7 +222,7 @@ dies im Interesse der Schule liegt, wobei es zu befristen ist;
 
 4
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -282,7 +282,7 @@ Kündigung
 2006.
 2) 177.42
 
-2/2006
+2/2007
 
 5
 
@@ -343,7 +343,7 @@ Besoldungsverordnung.
 
 6
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -399,7 +399,7 @@ Unzeit
 1) SR 220
 2) SR 151.1
 
-2/2006
+2/2007
 
 7
 
@@ -449,7 +449,7 @@ die Kündigung Rechnung;
 
 8
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -494,7 +494,7 @@ und angemessen erweist.
 
 1
 
-2/2006
+2/2007
 
 Schutz der
 Persönlichkeit
@@ -561,7 +561,7 @@ Prämienanteil wie das Staatspersonal.
 
 10
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -625,7 +625,7 @@ Bezahlter Urlaub
 
 2006.
 
-2/2006
+2/2007
 
 11
 
@@ -679,7 +679,7 @@ Kostentragung unter den Schulen und das Verfahren.
 
 12
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -736,7 +736,7 @@ Grosseltern
 Begräbnis eines Arbeitskollegen
 oder einer Arbeitskollegin
 
-2/2006
+2/2007
 
 3 Tage
 3 Tage
@@ -809,7 +809,7 @@ Besoldungsverordnung.
 
 14
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -838,11 +838,6 @@ im Voraus durch Veröffentlichung im Schulblatt, über grundlegende
 Veränderungen, Entscheide und Massnahmen im Bereich des Personalrechts, die sich auf grosse Teile von ihr oder ihre Gesamtheit auswirken.
 2
 Über inhaltliche Belange personalrechtlicher Verfahren muss nicht informiert werden.
-
-Arbeitszeugnis
-
-Information
-
 § 41
 1)1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt
 der Kanton dem Verband Bildung Thurgau (BTG) und dem Verband Thurgauer Schulgemeinden (VTGS) vor Erlass, materieller Änderung oder
@@ -853,13 +848,17 @@ auswirken, Gelegenheit zur Vernehmlassung.
 Die genannten Partner können in ihrem Bereich Anträge auf Erlass und
 Vollzug personalrechtlicher Bestimmungen stellen.
 
+Arbeitszeugnis
+
+Information
+
 Mitwirkung
 
 1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
 
 2006.
 
-2/2006
+2/2007
 
 15
 
@@ -920,7 +919,7 @@ Stelle auf Ende des Frühlingssemesters verlässt.
 
 16
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -974,7 +973,7 @@ Beteiligung
 
 2006.
 
-2/2006
+2/2007
 
 17
 
@@ -1031,7 +1030,7 @@ Einzelnen schriftlich festzuhalten.
 
 18
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -1043,7 +1042,9 @@ Sekundarstufe I 1) sowie für Lehrkräfte für Textilarbeit/Werken und
 Hauswirtschaft: 29 Lektionen zu 45 Minuten;
 2. für Lehrkräfte der Primarschule und der Sonderklasse Primarstufe: 30
 Lektionen zu 45 Minuten;
-3. für Kindergartenlehrkräfte: 27 Lektionen zu 45 Minuten.
+3. für Kindergartenlehrkräfte: 27 Lektionen zu 45 Minuten;
+4. 2) für Schulische Heilpädagogen und Heilpädagoginnen: 30 Lektionen
+zu 45 Minuten.
 2
 Lehrkräften mit Klassenlehrerfunktion wird eine Lektion an das Pensum
 angerechnet.
@@ -1073,9 +1074,6 @@ Genehmigung durch das Amt.
 4
 Die Schulgemeinden können statt der generellen Auszahlung von Zusatzlektionen die Einführung von Pensenbuchhaltungen mit der Pflicht zur
 Kompensation von Plus und Minuslektionen vorsehen.
-§ 55
-In begründeten Fällen können Lehrkräfte ohne Einfluss auf die Lohnfortzahlung vorübergehend von der Arbeitsleistung freigestellt werden.
-1
 
 411.114
 
@@ -1087,20 +1085,31 @@ und Pensen
 
 Zusatzlektionen
 
-Freistellung
-
 1) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+2) Fassung gemäss RRV vom 29. Mai 2007.
 
-2/2006
+2/2007
 
 19
 
 411.114
 
+Freistellung
+
+Weiterbildung
+
+Nebenbeschäftigung, öffentliche
+Ämter
+
+20
+
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
+§ 55
+In begründeten Fällen können Lehrkräfte ohne Einfluss auf die Lohnfortzahlung vorübergehend von der Arbeitsleistung freigestellt werden.
+2
 Unter Vorbehalt abweichender Weisung darf die Lehrkraft im Falle der
 Freistellung nach erfolgter Kündigung eine Ersatztätigkeit annehmen,
 ohne Kündigung bedarf die Annahme der ausdrücklichen Zustimmung der
@@ -1112,16 +1121,7 @@ anderen Erwerbstätigkeit während der Freistellung an den Lohn angerechnet.
 Bei Antritt einer neuen Stelle während laufender Kündigungsfrist ist die
 Auflösung des Arbeitsverhältnisses nachträglich so festzusetzen, dass
 nicht zwei Arbeitsverhältnisse gleichzeitig bestehen.
-2
-
-Weiterbildung
-
-Nebenbeschäftigung, öffentliche
-Ämter
-
-Treuepflicht
-
-20
+1
 
 § 56
 1
@@ -1148,22 +1148,18 @@ Bei vollzeitlich Beschäftigten wird von einem wesentlichen Nebenerwerb ausgegan
 4
 Wird Arbeitszeit beansprucht, ist in der Regel eine Kürzung des Beschäftigungsgrades vorzunehmen, ersatzweise kann Urlaub gewährt
 werden.
+
+2/2007
+
+Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
+
 § 58
 1
 Die Lehrkraft ist zu treuer, sorgfältiger und wirtschaftlicher Arbeitsleistung verpflichtet. Dabei wahrt sie die Interessen der Schulgemeinde
 und unterlässt alles, was diese beeinträchtigt.
-
-2/2006
-
-Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
-
-411.114
-
+2
 Sie arbeitet mit den örtlichen und kantonalen Schulbehörden zusammen
 und befolgt deren Weisungen.
-
-2
-
 § 59
 Die Lehrkraft ist zur Verschwiegenheit über dienstliche Angelegenheiten
 verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift
@@ -1197,7 +1193,11 @@ Das Eigentum an Werkexemplaren steht der Schulgemeinde zu, wenn sie
 überwiegend für die Materialkosten aufgekommen ist. Andernfalls kann
 sie auf ihre Kosten Kopien erstellen.
 
-2/2006
+2/2007
+
+411.114
+
+Treuepflicht
 
 Berufsgeheimnis
 
@@ -1259,23 +1259,30 @@ gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
 
 22
 
-2/2006
+2/2007
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
-
-411.114
 
 § 66a 1)
 1
 Die Länge von Sperrfristen nach § 21 Absatz 3, die im Januar 2006 offen
 sind, richtet sich nach bisherigem Recht.
+§ 66b 2)
+Für Heilpädagogen und Heilpädagoginnen, die zum Zeitpunkt der Pensenänderung für Schulische Heilpädagogik über einen Anstellungsentscheid
+auf der Basis von 29 Lektionen verfügen, tritt die Pensenanpassung auf
+den Beginn des Schuljahres 2008/2009 ein.
+§ 67
+Diese Verordnung tritt auf den 1. August 2005 in Kraft.
+
+411.114
 
 Übergang für
 Änderungen per
 1. Januar 2006
 
-§ 67
-Diese Verordnung tritt auf den 1. August 2005 in Kraft.
+Übergang Pensen
+Schulische
+Heilpädagogik
 
 Inkraftsetzung
 
@@ -1283,8 +1290,9 @@ Inkraftsetzung
 
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
+2) Fassung gemäss RRV vom 29. Mai 2007.
 
-2/2006
+2/2007
 
 23
 
@@ -1370,4 +1378,4 @@ RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Janu
 
 24
 
-2/2006
+2/2007
