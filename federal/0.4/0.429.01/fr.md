@@ -4,13 +4,12 @@ sr: "0.429.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1952/222_222_226"
 title: "Convention du 11 octobre 1947 de l'Organisation météorologique mondiale (avec annexes I et II)"
 lang: "fr"
-version: "2005-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20050819/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20050819-fr-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20070601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.429.01
-
 Texte original
 
 Convention
@@ -22,11 +21,68 @@ Entrée en vigueur pour la Suisse le 23 mars 1950
 Amendée avec effet les 11 et 27 avril 1963, 11, 26 et 28 avril 1967, 20 mai 1975, 14 mai 1979,
 11 et 28 mai 1983
 
-(Etat le 18 octobre 2005)
+(Etat le 1er juin 2007)
 
-Afin de coordonner, d’uniformiser et d’améliorer les activités météorologiques et
-connexes dans le monde et d’encourager l’échange efficace de renseignements
-météorologiques et connexes entre pays dans l’intérêt des diverses activités humaines, les Etats contractants ont d’un commun accord arrêté la Convention suivante:
+Considérant la nécessité d’œuvrer pour le développement durable, de réduire les
+pertes en vies humaines et les dommages causés par les catastrophes naturelles et
+autres phénomènes extrêmes liés au temps, au climat et à l’eau et de protéger
+l’environnement et le climat mondial dans l’intérêt des générations présentes et
+futures,
+conscients qu’il importe de disposer d’un système international intégré d’observation, de collecte et de traitement des données, et de diffusion de données et produits météorologiques, hydrologiques et connexes,
+réaffirmant que la mission des Services météorologiques, hydrométéorologiques et
+hydrologiques nationaux revêt une importance décisive pour ce qui concerne
+l’observation et la compréhension des conditions météorologiques et climatiques
+ainsi que la prestation des services météorologiques, hydrologiques et connexes
+nécessaires pour répondre aux besoins nationaux correspondants, et que cette mission devrait couvrir les domaines suivants:
+a)
+
+la sauvegarde des personnes et des biens;
+
+b)
+
+la protection de l’environnement;
+
+c)
+
+la contribution au développement durable;
+
+d)
+
+l’acquisition de données météorologiques, hydrologiques, climatologiques et
+environnementales connexes, sur de longues périodes;
+
+e)
+
+l’incitation au renforcement endogène des capacités;
+
+f)
+
+l’exécution des engagements internationaux;
+
+g)
+
+la contribution à la coopération internationale;
+
+reconnaissant en outre que les Membres doivent œuvrer ensemble pour coordonner,
+uniformiser et rendre plus efficaces les échanges de renseignements météorologiques, climatologiques, hydrologiques et connexes entre eux, à l’appui des diverses
+activités humaines,
+RO 1990 1175
+1
+Le texte amendé ci-après de la convention remplace celui qui figure au RO 1971 1265.
+2
+RO 1952 221
+
+1
+
+0.429.01
+
+Science et recherche
+
+considérant que la meilleure façon de coordonner les activités météorologiques à
+l’échelle internationale est de confier cette tâche à une seule organisation internationale,
+considérant en outre la nécessité de collaborer étroitement avec d’autres organisations internationales travaillant aussi dans les domaines de l’hydrologie, du climat et
+de l’environnement,
+les Etats contractants ont d’un commun accord arrêté la Convention suivante:3
 
 Partie I
 Etablissement
@@ -40,6 +96,11 @@ Art. 2
 Buts
 
 Les buts de l’Organisation sont les suivants:
+
+3
+
+2
+
 a)
 
 faciliter la coopération mondiale en vue de l’établissement de réseaux de stations effectuant des observations météorologiques, ainsi que des observations hydrologiques et d’autres observations géophysiques se rapportant à la
@@ -56,18 +117,6 @@ c)
 encourager la normalisation des observations météorologiques et connexes et
 assurer la publication uniforme d’observations et de statistiques;
 
-RO 1990 1175
-1
-Le texte amendé ci-après de la convention remplace celui qui figure au RO 1971 1265.
-2
-RO 1952 221
-
-1
-
-0.429.01
-
-Science et recherche
-
 d)
 
 encourager les applications de la météorologie à l’aviation, à la navigation
@@ -83,6 +132,12 @@ f)
 
 encourager les recherches et l’enseignement en météorologie et, selon les
 besoins, dans des domaines connexes, et concourir à la coordination des aspects internationaux de ces activités.
+Nouvelle teneur du préamb. selon la résolution du 25 mai 2007, en vigueur depuis le
+1er juin 2007 (RO 2013 1325.
+
+Organisation météorologique mondiale
+
+0.429.01
 
 Partie III
 Composition
@@ -91,9 +146,6 @@ Art. 3
 Membres
 
 Peuvent devenir Membres de l’Organisation, aux termes de la présente Convention:
-
-2
-
 a)
 
 tout Etat représenté à la Conférence des directeurs de l’Organisation météorologique internationale, réunie à Washington, D. C., le 22 septembre 1947,
@@ -129,17 +181,19 @@ l’art. 34, sous réserve que la demande d’admission soit présentée par le
 Membre responsable de ses relations internationales et obtienne l’approbation des deux tiers des Membres de l’Organisation spécifiés aux al. a), b)
 et c) du présent article;
 
-Organisation météorologique mondiale
-
 f)
-
-0.429.01
 
 tout territoire ou groupe de territoires sous tutelle maintenant son propre service météorologique et administré par les Nations Unies, auquel les Nations
 Unies appliquent la présente Convention conformément à l’art. 34.
 
 Toute demande d’admission comme Membre de l’Organisation doit indiquer en
 vertu de quel alinéa du présent article l’admission est sollicitée.
+
+3
+
+0.429.01
+
+Science et recherche
 
 Partie IV
 Organisation
@@ -183,17 +237,7 @@ demandes de la majorité des Membres de l’Organisation, soit sur décision du
 Conseil exécutif.
 
 Ces votes sont effectués conformément aux art. 11 et 12 de la Convention et au
-Règlement général3 (ci-après appelé «le Règlement»).
-
-3
-
-Non publié au RO.
-
-3
-
-0.429.01
-
-Science et recherche
+Règlement général4 (ci-après appelé «le Règlement»).
 
 Partie V
 Titulaires de fonctions de l’Organisation et membres
@@ -203,6 +247,16 @@ a) Seules les personnes qui sont désignées par les Membres aux fins d’applic
 de la Convention comme directeurs de leur service météorologique ou hydrométéorologique, ainsi qu’il est prévu au Règlement, peuvent être élues à la Présidence et Vice-Présidence de l’Organisation, à la présidence et vice-présidence des
 associations régionales et, sous réserve des dispositions de l’art. 13, al. c) ii) de la
 Convention, comme membres du Conseil exécutif.
+4
+
+4
+
+Non publié au RO.
+
+Organisation météorologique mondiale
+
+0.429.01
+
 b) Dans l’accomplissement de leurs devoirs, tous les titulaires de fonctions de
 l’Organisation et les membres du Conseil exécutif se comporteront comme les
 représentants de l’Organisation et non comme ceux de Membres particuliers de
@@ -228,9 +282,6 @@ Fonctions
 
 Outre les attributions qui lui sont réservées dans d’autres articles de la présente
 Convention, le Congrès a pour fonctions principales:
-
-4
-
 a)
 
 de déterminer des mesures d’ordre général, afin d’atteindre les buts de
@@ -244,10 +295,6 @@ la compétence de l’Organisation;
 c)
 
 de renvoyer à chaque organe de l’Organisation les questions qui, dans le cadre de la Convention, sont du ressort de cet organe;
-
-Organisation météorologique mondiale
-
-0.429.01
 
 d)
 
@@ -274,6 +321,12 @@ d’examiner leurs recommandations;
 h)
 
 d’établir tous organes additionnels qu’il jugerait nécessaires;
+
+5
+
+0.429.01
+
+Science et recherche
 
 i)
 
@@ -310,13 +363,6 @@ a) Dans un vote du Congrès, chaque Membre dispose d’une seule voix. Toutefois
 seuls les Membres de l’Organisation qui sont des Etats (ci-après appelés «Membres
 qui sont des Etats») ont le droit de voter ou de prendre des décisions sur les sujets
 suivants:
-
-5
-
-0.429.01
-
-Science et recherche
-
 1)
 
 modification ou interprétation de la Convention ou propositions pour une
@@ -338,7 +384,13 @@ b) Les décisions sont prises à la majorité des deux tiers des voix exprimées
 contre, sauf en ce qui concerne l’élection à tout poste dans l’Organisation qui se fait
 à la majorité simple des voix exprimées. Les dispositions du présent alinéa, toutefois, ne s’appliquent pas aux décisions prises en vertu des art. 3, 10 c), 25, 26 et 28
 de la Convention.
+6
+
+Organisation météorologique mondiale
+
 Art. 12
+
+0.429.01
 
 Quorum
 
@@ -354,9 +406,6 @@ Art. 13
 Composition
 
 Le Conseil exécutif est composé:
-
-6
-
 a)
 
 du Président et des Vice-Présidents de l’Organisation;
@@ -374,11 +423,7 @@ ii) qu’aucune Région ne puisse compter plus de neuf membres et qu’elle
 compte au moins trois membres du Conseil exécutif, y compris le Président et les Vice-Présidents de l’Organisation, les présidents des associations régionales et les vingt-six directeurs élus, la Région étant déterminée pour chaque membre conformément aux dispositions du
 Règlement.
 
-Organisation météorologique mondiale
-
 Art. 14
-
-0.429.01
 
 Fonctions
 
@@ -403,6 +448,11 @@ c)
 d’examiner et, si nécessaire, de prendre des mesures au nom de l’Organisation sur les résolutions et recommandations des associations régionales et
 des commissions techniques, conformément aux procédures fixées par le
 Règlement;
+7
+
+0.429.01
+
+Science et recherche
 
 d)
 
@@ -439,15 +489,8 @@ un lieu et à une date fixés par le Président de l’Organisation, après cons
 membres du Conseil.
 b) Le Conseil exécutif se réunit en session extraordinaire, conformément à la procédure fixée dans le Règlement, après réception par le Secrétaire général de demandes
 émanant de la majorité des membres du Conseil exécutif. Une telle session peut
-également être convoquée sur décision conjointe du Président et des trois
-Vice-Présidents de l’Organisation.
-
-7
-
-0.429.01
+également être convoquée sur décision conjointe du Président et des trois Vice-Présidents de l’Organisation.
 Art. 16
-
-Science et recherche
 
 Vote
 
@@ -462,6 +505,12 @@ Quorum
 
 La présence des deux tiers des membres est nécessaire pour qu’il y ait quorum aux
 séances du Conseil exécutif.
+
+8
+
+Organisation météorologique mondiale
+
+0.429.01
 
 Partie VIII
 Associations régionales
@@ -488,15 +537,10 @@ iv) présenter des recommandations au Congrès et au Conseil exécutif sur les
 questions qui relèvent de la compétence de l’Organisation;
 v)
 
-assurer toutes autres fonctions qui pourraient leur être confiées par le Congrès.
+assurer toutes autres fonctions qui pourraient leur être confiées par le
+Congrès.
 
 e) Chaque association régionale élit son président et son vice-président.
-
-8
-
-Organisation météorologique mondiale
-
-0.429.01
 
 Partie IX
 Commissions techniques
@@ -508,6 +552,12 @@ b) Les Membres de l’Organisation ont le droit de se faire représenter dans le
 c) Chaque commission technique élit son président et son vice-président.
 d) Les présidents des commissions techniques peuvent participer, sans droit de vote,
 aux réunions du Congrès et à celles du Conseil exécutif.
+
+9
+
+0.429.01
+
+Science et recherche
 
 Partie X
 Le Secrétariat
@@ -530,12 +580,6 @@ caractère exclusivement international des fonctions du Secrétaire général et
 personnel et ne cherchera pas à les influencer dans l’exécution des tâches que leur
 confie l’Organisation.
 
-9
-
-0.429.01
-
-Science et recherche
-
 Partie XI
 Finances
 Art. 23
@@ -549,11 +593,17 @@ Art. 24
 Les dépenses de l’Organisation sont réparties entre les Membres de l’Organisation
 dans les proportions fixées par le Congrès.
 
+10
+
+Organisation météorologique mondiale
+
+0.429.01
+
 Partie XII
 Relations avec l’Organisation des Nations Unies
 Art. 25
 Les relations entre l’Organisation et l’Organisation des Nations Unies sont régies par
-les termes de l’art. 57 de la Charte des Nations Unies4. Tout accord sur les relations
+les termes de l’art. 57 de la Charte des Nations Unies5. Tout accord sur les relations
 entre les deux organisations nécessite l’approbation des deux tiers des Membres qui
 sont des Etats.
 
@@ -569,16 +619,6 @@ b) L’Organisation peut, sur toute question de sa compétence, prendre toutes d
 des organisations nationales, gouvernementales ou non.
 c) Sous réserve d’approbation par les deux tiers des Membres qui sont des Etats,
 l’Organisation peut accepter d’autres institutions ou organismes internationaux, dont
-4
-
-10
-
-RS 0.120
-
-Organisation météorologique mondiale
-
-0.429.01
-
 les buts et l’activité relèvent de la compétence de l’Organisation, toutes fonctions,
 ressources et obligations qui pourraient être transférées à l’Organisation par accord
 international ou par arrangement mutuel intervenu entre les autorités compétentes
@@ -591,11 +631,20 @@ a) L’Organisation jouit, sur le territoire de chacun de ses Membres, de la cap
 juridique qui lui est nécessaire pour atteindre ses buts et exercer ses fonctions.
 b) i)
 
+5
+
 L’Organisation jouit, sur le territoire de chacun des Membres auxquels
 s’applique la présente Convention, des privilèges et des immunités qui lui
 sont nécessaires pour atteindre ses buts et exercer ses fonctions;
 
+RS 0.120
+
+11
+
+0.429.01
 ii)
+
+Science et recherche
 
 les représentants des Membres, les titulaires de fonctions et les fonctionnaires de l’Organisation, ainsi que les membres du Conseil exécutif, jouissent
 également des privilèges et immunités qui leur sont nécessaires pour exercer
@@ -623,12 +672,6 @@ de la conduite de ses relations internationales.
 c) Les autres amendements entreront en vigueur après avoir été approuvés par les
 deux tiers des Membres qui sont des Etats.
 
-11
-
-0.429.01
-
-Science et recherche
-
 Partie XVI
 Interprétation et litiges
 Art. 29
@@ -636,6 +679,12 @@ Toute question ou tout litige portant sur l’interprétation ou l’application
 congrès seront renvoyés devant un arbitre indépendant désigné par le président de la
 Cour internationale de justice, à moins que les parties intéressées ne conviennent
 entre elles d’un autre mode de règlement.
+
+12
+
+Organisation météorologique mondiale
+
+0.429.01
 
 Partie XVII
 Retrait
@@ -657,12 +706,6 @@ l’exercice de ses droits et de la jouissance de ses privilèges en tant que Me
 l’Organisation, jusqu’à ce qu’il se soit acquitté desdites obligations, financières ou
 autres.
 
-12
-
-Organisation météorologique mondiale
-
-0.429.01
-
 Partie XIX
 Ratification et adhésion
 Art. 32
@@ -676,6 +719,13 @@ Etats-Unis d’Amérique, lequel le notifiera à tous les Membres de l’Organis
 Art. 34
 a) Sous réserve des dispositions de l’art. 3 de la Convention, tout Etat contractant
 peut, au moment de sa ratification ou de son adhésion, déclarer que la présente
+
+13
+
+0.429.01
+
+Science et recherche
+
 Convention est valable pour tel territoire ou groupe de territoires pour lequel il
 assume la responsabilité des relations internationales.
 b) La présente Convention peut à tout moment par la suite être appliquée à un
@@ -695,12 +745,6 @@ en vigueur pour chaque Etat qui la ratifie ou y adhère après cette date, trent
 après le dépôt de son instrument de ratification ou d’adhésion.
 La présente Convention portera la date à laquelle elle sera ouverte aux signatures et
 restera ensuite ouverte aux signatures pendant une période de cent vingt jours.
-
-13
-
-0.429.01
-
-Science et recherche
 
 En foi de quoi, les soussignés, étant dûment autorisés à cet effet par leurs gouvernements respectifs, ont signé la présente Convention.
 Fait à Washington le 11 octobre 1947, en anglais et en français, les deux textes
@@ -1851,7 +1895,6 @@ questions ou différends concernant l’interprétation ou l’application de la
 qui auraient été soumis à arbitrage sans le consentement du Gouvernement chinois.
 Vietnam
 La République démocratique du Viêt-Nam est d’avis que les questions ou litiges
-concernant l’interprétation ou l’application de la convention ne pourront être renvoyés devant un arbitre indépendant désigné par le président de la Cour internationale de Justice que lorsque, dans le cas particulier, les parties intéressées auront
-exprimé leur consentement.
+concernant l’interprétation ou l’application de la convention ne pourront être renvoyés devant un arbitre indépendant désigné par le président de la Cour internationale de Justice que lorsque, dans le cas particulier, les parties intéressées auront exprimé leur consentement.
 
 22
