@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.611.1"
 title: "Verordnung über die Besteuerung der Strassenfahrzeuge"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/106360/fr"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/106380/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -27,11 +27,11 @@ l'élimination de créances dans le cadre de la perception des taxes sur la circ
 de la taxe et la fixation du rabais accordé pour les grands parcs de véhicules routiers.
 II. Définition
 Art. 2
-Les véhicules à moteur légers, de petite envergure et à trois roues, qui ne sont pas considérés comme des
-motocycles légers ou comme des voitures automobiles au sens de l'ordonnance concernant les exigences
-techniques requises pour les véhicules routiers (OETV), sont réputés voitures automobiles légères au
-sens de la loi sur l'imposition des véhicules routiers et sont taxés conformément aux principes qui leur sont
-applicables.
+Les véhicules à moteur légers, de petite envergure et à trois roues, qui ne sont pas considérés comme
+des motocycles légers ou comme des voitures automobiles au sens de l'ordonnance concernant les
+exigences techniques requises pour les véhicules routiers (OETV), sont réputés voitures automobiles
+légères au sens de la loi sur l'imposition des véhicules routiers et sont taxés conformément aux principes
+qui leur sont applicables.
 III. Compétence et procédure
 Art. 3
 Autorité de perception
@@ -39,8 +39,13 @@ Autorité de perception
 2 L'encaissement des taxes par voie légale est régie par la loi fédérale sur la poursuite pour dettes et la
 
 faillite et est effectué par l'autorité de perception locale de l'Intendance cantonale des impôts.
+Art. 3a [Introduit le 28. 2. 2007]
+Taxation forfaitaire
+L’autorité de perception peut convenir avec les détenteurs ou détentrices concernés d’une taxe forfaitaire
+pour les parcs de véhicules dont le lieu de stationnement ne peut être déterminé qu’au prix d’un travail
+administratif très important en raison de l’utilisation de ces véhicules au plan intercantonal ou international.
 Art. 4
-Taxation
+Taxation ordinaire [Teneur du 28. 2. 2007]
 1 Les taxes sont facturées pour toute la période après le début de la période de taxation ou pour le reste
 
 de la période après la mise en circulation d'un véhicule. Elles sont échues à la date de notification de la
@@ -49,15 +54,25 @@ taxation.
 
 taxation semestrielle si la personne assujettie à la taxation le demande. Un émolument est perçu pour la
 facturation semestrielle des taxes cantonales.
-Art. 5
+Art. 4a [Introduit le 28. 2. 2007]
+Mesures particulières de perception
+L’autorité de perception peut refuser les prestations qui concernent l’admission d’un véhicule à la
+circulation routière aussi longtemps que des taxes ou des émoluments liés à un véhicule du détenteur ou
+
+de la détentrice n’ont pas été versés. Elle peut faire dépendre son action du versement ou obliger à payer
+immédiatement la prestation demandée.
+Art. 5 [Teneur du 28. 2. 2007]
 Révision de la taxation
-Si les plaques de contrôle sont déposées avant la fin de la période de taxation, les taxes versées sont
-créditées à partir du jour du dépôt des plaques et sont restituées sur demande ou compensées avec des
-créances existantes.
+1 Si les plaques de contrôle sont déposées avant la fin de la période de taxation, les taxes versées sont
+
+créditées à partir du jour du dépôt des plaques et sont remboursées sur demande ou compensées avec
+des créances existantes. Le remboursement n’est pas possible avant le dépôt effectif des plaques.
+2 S’il s’agit de plaques interchangeables, la révision de la taxation se fonde sur l’annulation du permis de
+
+circulation.
 Art. 6
 Prescription
 1 Une taxe se prescrit par cinq ans à compter de la fin de la période de taxation.
-
 2 Les dispositions du Code suisse des obligations sont applicables par analogie à l'interruption de la
 
 prescription. La prescription est par ailleurs interrompue par chaque acte de recouvrement.
@@ -114,8 +129,8 @@ force en cas d'assainissements effectués dans le cadre de concordats extra-judi
 
 Art. 11
 Elimination
-Les taxes cantonales sur la circulation routière, les coûts administratifs, les frais et émoluments relatifs à la
-perception des taxes sur la circulation routière doivent être éliminés par l'autorité de perception
+Les taxes cantonales sur la circulation routière, les coûts administratifs, les frais et émoluments relatifs à
+la perception des taxes sur la circulation routière doivent être éliminés par l'autorité de perception
 a
 
 si la poursuite aboutit à un acte de défaut de biens suite à une procédure de saisie ou de faillite;
@@ -159,18 +174,21 @@ Conseil-exécutif pour les impôts directs de l'année de taxation concernée.
 IV. Exonérations de la taxe cantonale
 Art. 13
 Exonérations de la taxe fixées d'office
-Les exonérations de la taxe conformes à l'article 3, 2e alinéa, lettres a et bde la loi sur l'imposition des
+Les exonérations de la taxe conformes à l'article 3, 2e alinéa, lettres a et b de la loi sur l'imposition des
 véhicules routiers [RSB 761.611] sont fixées d'office dans le cadre de la procédure d'immatriculation.
 Art. 14
 Véhicules de la Confédération
-1 L'ordonnance du 31 mars 1971 concernant les véhicules automobiles de la Confédération et leurs
+1 L’ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs
 
-conducteurs (OVCC) [RS 741.541] énumère les véhicules automobiles de la Confédération.
+conducteurs (OVCC) [RS 514.31] désigne les véhicules automobiles de la Confédération. [Teneur du 28. 2.
+2007]
 2 Les véhicules routiers de la Confédération sont taxés pour leur utilisation hors service.
 3 La taxe normale doit être versée pour les voitures de la Confédération utilisées par les instructeurs.
-4 Les véhicules des services postaux suisses, immatriculés en tant que véhicules de la Confédération
+4 Pour ses véhicules admis à la circulation avec des permis de circulation et des plaques de contrôles
 
-avec des permis de circulation et des plaques de contrôle cantonaux, sont totalement exonérés de la taxe.
+bernois, la Poste Suisse, en sa qualité d’établissement de la Confédération, verse la taxe en proportion
+des services soumis à concurrence qu’elle a fournis. L’OCRN conclut à cet égard un accord pour une
+perception simplifiée. La taxe est revue périodiquement. [Teneur du 28. 2. 2007]
 Art. 15
 Invalidité
 1 Sur demande, les détenteurs et détentrices de véhicules qui reçoivent des prestations au sens du chiffre
@@ -182,6 +200,7 @@ ou relevant de la LAA [RS 832.20], sont exonérés de la taxe pour un véhicule 
 
 détentrice, un véhicule à moteur du même ménage sera, sur demande, exonéré de la taxe si les conditions
 figurant au 1er alinéa sont remplies.
+
 3 Le requérant ou la requérante prouve au moyen de décisions de l'autorité compétente que les
 
 conditions figurant aux 1er ou 2e alinéas sont remplies.
@@ -201,7 +220,6 @@ utilisent dans le trafic de ligne. L'article 14, 4e alinéa de la présente ordo
 2 Les véhicules qui, outre le trafic de ligne, sont utilisés pour d'autres courses, sont soumis à une taxe
 
 calculée proportionnellement au nombre de kilomètres parcourus en dehors du trafic de ligne.
-
 3 Si le rapport entre les kilomètres parcourus en dehors du trafic de ligne et les kilomètres parcourus dans
 
 le trafic de ligne est de dix pour cent ou moins, la taxe n'est pas perçue.
@@ -214,11 +232,12 @@ l'immatriculation du véhicule.
 
 conditions requises sont remplies. Une exonération de la taxe n'est cependant accordée au plus tôt qu'à
 partir de la période de taxation durant laquelle la demande a été présentée.
-Art. 18
+Art. 18 [Teneur du 28. 2. 2007]
 Contrôle
-Les conditions requises pour l'exonération de la taxe sont périodiquement réexaminées par l'Office de la
-circulation routière et de la navigation. Sont exemptées de ce contrôle les exonérations accordées en
-raison d'une déficience motrice durable attestée par un certificat médical.
+Les conditions requises pour l’exonération de la taxe sont périodiquement réexaminées par l’Office de la
+circulation routière et de la navigation. Hormis le réexamen périodique, un contrôle intégral est également
+possible, notamment au moment de fournir des prestations liées à l’admission de véhicules à la circulation
+routière.
 Art. 19
 Demandes
 1 Les demandes selon l'article 3, 2e alinéa, lettre c de la loi sur l'imposition des véhicules routiers [RSB
@@ -236,20 +255,19 @@ du véhicule. L'exonération de la taxe est accordée pour un seul véhicule pou
 fixée.
 Art. 20
 Moyens de preuve complémentaires
-L'Office de la circulation routière et de la navigation est habilité, dans le cadre de la procédure d'examen et
-de contrôle, à solliciter des informations ou des documents supplémentaires auprès du requérant ou de la
-requérante.
+L'Office de la circulation routière et de la navigation est habilité, dans le cadre de la procédure d'examen
+et de contrôle, à solliciter des informations ou des documents supplémentaires auprès du requérant ou de
+la requérante.
 Art. 21
 Coopération de la personne requérante ou de la personne détentrice du véhicule
 1 Le traitement d'une requête ne peut se faire que lorsque le détenteur ou la détentrice du véhicule ou la
 
 personne requérante a fourni tous les documents requis par la présente ordonnance ou demandés par
 l'Office de la circulation routière et de la navigation.
-2 Les détenteurs et détentrices de véhicules qui n'annoncent pas un fait important pour la modification de
+2 Les détenteurs et détentrices de véhicules qui n’annoncent pas un fait important pour la modification de
 
-la taxation, ne donnent notamment pas suite à l'obligation de donner des informations prévue par l'article
-19 de la présente ordonnance ou qui ne la respectent que tardivement, sont soumis aux conséquences
-juridiques prévues par l'article 18 de la loi sur l'imposition des véhicules routiers [RSB 761.611].
+la taxation sont soumis aux conséquences juridiques prévues par l’article 18 de la loi sur l’imposition des
+véhicules routiers [RSB 761.611]. [Teneur du 28. 2. 2007]
 Art. 22
 Participation des autorités
 1 L'Office de la circulation routière et de la navigation est habilité à solliciter auprès des directions et des
@@ -275,9 +293,9 @@ L'ordonnance du 22 février 1989 sur les exonérations de la taxe en matière de
 est abrogée.
 Art. 25
 Modification d'un acte législatif
-L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale [RSB 154.21], annexe
-V B «Emoluments de l'Office de la circulation routière et de la navigation (OCRN)», est modifiée comme
-suit:
+L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale [RSB 154.21],
+annexe V B «Emoluments de l'Office de la circulation routière et de la navigation (OCRN)», est modifiée
+comme suit:
 Art. 26
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1999.
@@ -288,6 +306,8 @@ le chancelier: Nuspliger
 Appendice
 28.10.1998 O
 ROB 98–77; en vigueur dès le 1. 1. 1999
-Modification
-20.10.2004 OC
+Modifications
+20.10.2004 O
 ROB 04–84 ( art. 71); O cantonale sur la circulation routière (OCCR); en vigueur dès le 1. 1. 2005
+28.2.2007 O
+ROB 07–37; en vigueur dès le 1. 6. 2007
