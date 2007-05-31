@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.4325"
 title: "VERORDNUNG über die Schadenwehr"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/87426/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/87430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17738"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 40.4325
 VERORDNUNG
 über die Schadenwehr (Schadenwehrverordnung)
-(vom 5. April 1995 1 ; Stand am 1. Januar 2007)
+(vom 5. April 19951; Stand am 1. Juni 2007)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den
-Umweltschutz 2 , auf Artikel 49 des Bundesgesetzes vom 24. Januar 1991
-über den Schutz der Gewässer 3 und auf Artikel 9 der kantonalen Verordnung vom 21. September 1983 über den Gewässerschutz 4 ,
+Umweltschutz2, auf Artikel 49 des Bundesgesetzes vom 24. Januar 1991
+über den Schutz der Gewässer3 und auf Artikel 9 der kantonalen Verordnung vom 21. September 1983 über den Gewässerschutz4,
 beschliesst:
 1. Abschnitt:
 
@@ -67,12 +67,13 @@ Artikel 3
 
 Allgemeine Sorgfaltspflicht
 
-1 Jedermann
+1 ...
 
-ist verpflichtet, alle nach den Umständen gebotene Sorgfalt
-anzuwenden, um die Bevölkerung und die natürliche Umwelt vor schweren
-Schädigungen als Folge von Schadenfällen zu schützen.
-2 Wer Anlagen betreibt oder Stoffe lagert oder transportiert, die Schadenfälle bewirken können, hat das erforderliche Behelfsmaterial selber jederzeit
+5
+
+2 Wer Anlagen betreibt oder Stoffe lagert oder transportiert, die Schadenfäl-
+
+le bewirken können, hat das erforderliche Behelfsmaterial selber jederzeit
 griffbereit zu halten bzw. mitzuführen.
 3 Jedermann, der einen drohenden oder bereits eingetretenen Schadenfall
 entdeckt, hat seine Beobachtung unverzüglich der Kantonspolizei als kantonale Meldestelle mitzuteilen.
@@ -112,6 +113,13 @@ Schadenwehr
 1 Um Schadenfälle zu vermeiden, zu beheben oder deren Folgen zu min-
 
 dern und soweit nicht private oder öffentliche Betriebe dafür verantwortlich
+___________
+
+5
+
+Aufgehoben durch LRB vom 15. November 2006, in Kraft gesetzt auf den 1. Juni 2007
+(AB vom 1. Dezember 2006).
+
 2
 
 40.4325
@@ -138,9 +146,11 @@ Organisation
 1 Jede Einwohnergemeinde errichtet eine Gemeindeölwehr. Sie kann diese
 
 Aufgabe der gemeindlichen Feuerwehr übertragen.
+
 2 Die Gemeindeölwehren organisieren sich nach den örtlichen Bedürfnissen
 
 selbständig.
+
 3 Die Gemeindeölwehren haben sich, soweit notwendig, gegenseitig zu un-
 
 terstützen.
@@ -190,18 +200,19 @@ Artikel 12
 
 Chemiewehrersteinsatz bei Gefährdung und Schadenfällen durch Chemikalien in seiner Einsatzregion im Gebiet Amsteg bis Biasca.
 2 Der Regierungsrat sorgt für eine ausreichende Koordination und Mannschaft.
-3 Das zuständige Amt 5 sorgt für die Organisation des regionalen Chemiewehrstützpunkts.
+3 Das zuständige Amt6 sorgt für die Organisation des regionalen Chemiewehrstützpunkts.
 4 Der Regierungsrat kann den regionalen Chemiewehrstützpunkt Gotthard
 mit der Betriebsfeuerwehr der Nationalstrasse des Werkhofes Göschenen
 zu einem umfassenden Schadenwehrstützpunkt Gotthard zusammenlegen.
+
 Übergangsbestimmung
 Der regionale Chemiewehrstützpunkt wird erst eingerichtet, wenn der Bund (SBB,
 Nationalstrasse, EMD) grundsätzlich beschliesst, auch mit diesem Chemiewehrstützpunkt namentlich seine Pflicht zur Risikobewältigung nach Artikel 10 des Bundesgesetzes über den Umweltschutz mitzuerfüllen.
 
 ___________
-5
+6
 
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
 
 4
 
@@ -216,7 +227,7 @@ Artikel 13
 denfällen durch Mineralölprodukte oder Chemikalien im ganzen Kantonsgebiet, soweit der Einsatz der regionalen Stützpunkte in deren Einsatzgebiet
 nicht ausreicht, um den Schadenfall zu bewältigen.
 2 Der Regierungsrat sorgt für eine ausreichende Koordination und Mannschaft.
-3 Das zuständige Amt 6 sorgt für die Organisation des Chemiewehrhauptstützpunkts.
+3 Das zuständige Amt7 sorgt für die Organisation des Chemiewehrhauptstützpunkts.
 5. Unterabschnitt:
 
 Strahlenwehrstützpunkt
@@ -225,13 +236,16 @@ Artikel 14
 1 Die Strahlenwehr besteht aus dem Strahlenwehrstützpunkt Erstfeld. Sie ist
 
 der Gemeindefeuerwehr Erstfeld angegliedert.
+
 2 Der Strahlenwehrstützpunkt greift ein bei allen Gefährdungen und Scha-
 
 denfällen durch radioaktives Material im ganzen Kantonsgebiet.
+
 3 Der Regierungsrat sorgt für eine ausreichende Koordination und Mann-
 
 schaft.
-zuständige Amt 7 sorgt für die Organisation des Strahlenwehrstützpunkts.
+
+zuständige Amt8 sorgt für die Organisation des Strahlenwehrstützpunkts.
 4 Das
 
 6. Unterabschnitt:
@@ -241,23 +255,23 @@ Artikel 15
 
 Zuständige Fachstelle
 
-Das zuständige Amt 8 :
+Das zuständige Amt9:
 a) berät die Organe der Schadenwehr in fachtechnischen Fragen;
 b) erteilt diesen Organen Weisungen, soweit das notwendig ist für eine
 wirksame Schadenwehr;
 c) führt den Schadenkataster nach Artikel 43 der Verordnung über den
-Schutz der Gewässer vor wassergefährdenden Flüssigkeiten 9 .
+Schutz der Gewässer vor wassergefährdenden Flüssigkeiten10.
 
 ___________
-6
-
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-8
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-9
-SR 814.226.21
 7
+
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+9
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+10
+SR 814.226.21
+8
 
 5
 
@@ -269,7 +283,8 @@ Schadenplatzkommando
 1 Der Regierungsrat ordnet die Alarmierung und das Schadenplatzkomman-
 
 do bei Einsätzen der Schadenwehr.
-2 Die zuständige Fachstelle 10 löst den Schadenplatzkommandanten in der
+
+2 Die zuständige Fachstelle11 löst den Schadenplatzkommandanten in der
 
 Leitung der Massnahmen ab, sobald die Mittel der Schadenwehr nicht mehr
 benötigt werden.
@@ -313,11 +328,11 @@ und des Strahlenwehrstützpunktes Erstfeld.
 2 Der Kanton sorgt für die Unterbringung der übrigen Organe der Schadenwehr.
 
 ___________
-10
+11
 
 6
 
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
 
 40.4325
 6. Abschnitt:
@@ -387,7 +402,7 @@ bewirken können, ohne das erforderliche Behelfsmaterial griffbereit zu
 halten bzw. mitzuführen (Art. 3 Abs. 2);
 c) die Meldepflicht nach Artikel 3 Absatz 3 verletzt;
 d) die Pflichten als Schadenverursacher missachtet (Art. 4);
-wird mit Busse 11 bestraft.
+wird mit Busse12 bestraft.
 2 Das Verfahren richtet sich nach den Bestimmungen der Strafrechtspflege.
 Artikel 25
 
@@ -402,23 +417,24 @@ Vollzug
 1 Der Regierungsrat beaufsichtigt den Vollzug dieser Verordnung. Er kann
 
 nähere Vorschriften in einem Reglement erlassen.
+
 2 Soweit diese Verordnung den Kanton als zuständig erklärt und nicht ein
 
-besonderes Organ bezeichnet, hat das zuständige Amt 12 die entsprechenden Verfügungen und Massnahmen zu treffen.
+besonderes Organ bezeichnet, hat das zuständige Amt13 die entsprechenden Verfügungen und Massnahmen zu treffen.
 Artikel 27
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung vom 26. September 1979 über den Schadendienst zum
-Schutz der Gewässer (Ölwehrverordnung) 13 wird aufgehoben.
+Schutz der Gewässer (Ölwehrverordnung)14 wird aufgehoben.
 ___________
-11
+12
 
 Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. Januar 2007
 (AB vom 7. Juli 2006).
-12
-Amt für Umweltschutz; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
 13
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+14
 RB 40.4325
 
 8
@@ -431,16 +447,15 @@ Inkrafttreten
 1 Diese Verordnung unterliegt dem fakultativen Referendum. Gestützt auf
 
 Artikel 37 des Bundesgesetzes über den Umweltschutz ist sie vom Bund zu
-genehmigen 14 .
-2 Der Regierungsrat bestimmt, wann die Verordnung in Kraft tritt 15 .
-
+genehmigen15.
+2 Der Regierungsrat bestimmt, wann die Verordnung in Kraft tritt16.
 Im Namen des Landrates
 Der Präsident: Stefan Küttel
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-14
 15
+16
 
 Vom Bund genehmigt am 29. April 1996.
 Vom Regierungsrat in Kraft gesetzt auf den 1. Juli 1996 (AB vom 28. Juni 1996).
