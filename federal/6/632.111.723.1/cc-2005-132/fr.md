@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070401-fr-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er avril 2007)
+du 27 janvier 2005 (Etat le 1er juin 2007)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -188,8 +188,8 @@ BUT
 (e monde = c monde + d )
 
 Mise à jour selon le ch. I des O du DFF du 9 mai 2005 (RO 2005 2255), du 28 sept. 2006
-(RO 2006 4131), du 27 mars 2007 (RO 2007 1303) et du 14 mai 2007, en vigueur depuis
-le 1er avril 2007 (RO 2007 2415).
+(RO 2006 4131), du 27 mars 2007 (RO 2007 1303), du 14 mai 2007 (RO 2007 2415) et
+du 6 juin 2007 (RO 2007 2889).
 RS 632.10 annexe
 Ch. 1 de l’annexe de l’O du DFE du 7 déc. 1998 concernant le montant des aides pour les
 produits laitiers et les dispositions relatives à l’importation de poudre de lait entier
@@ -402,7 +402,8 @@ ex
 2919
 ex
 3089
-1701. 1200
+1701. 1100
+1200
 9999
 1702. 1100/1900
 2010
@@ -415,7 +416,6 @@ ex
 4019
 4021
 4029
-6010
 ex
 
 4
@@ -457,20 +457,20 @@ ex
 56.30
 56.30
 28.80
-33.33c
-33.17c
+30.30c
+30.30c
+30.15c
 14.65c, d
 18.89c
 0c
-10.01c
+10.89c
 61.61c
-12.22c
-27.83c
-8.91c
+13.33c
+30.36c
+9.35c
 61.61c
 53.55c
-27.83c
-18.89c
+30.36c
 
 632.111.723.1
 
@@ -483,6 +483,7 @@ Pour les exportations vers les Pour les exportations
 Etats membres de l’UE
 vers les autres pays
 
+6010
 6021
 6028
 9019
@@ -514,16 +515,18 @@ vers les autres pays
 0
 0
 0
+0
 
-53.55c
-11.00c
-33.33c
-19.49c
-12.22c
 18.89c
 53.55c
-22.88c
-12.54c
+11.00c
+30.30c
+15.15c
+13.33c
+18.89c
+53.55c
+20.41c
+9.08c
 11.00c
 11.00c
 53.55c
