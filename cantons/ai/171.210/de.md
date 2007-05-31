@@ -3,23 +3,25 @@ jurisdiction: "AI"
 number: "171.210"
 title: "Geschäftsreglement des Grossen Rates"
 lang: "de"
-version: "2003-06-23"
-source: "https://www.lexfind.ch/tolv/187438/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/4046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1179"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
-151
+171.210
 
 Geschäftsreglement
 des Grossen Rates
-vom 21. November 19941
+vom 21. November 1994 1
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
 beschliesst:
+
 1. Allgemeine Bestimmungen
 Art. 1
 Das Geschäftsreglement regelt die Arbeitsweise und Befugnisse des Grossen Rates und der Ratsmitglieder.
@@ -36,7 +38,7 @@ Parlamentarische Immunität
 Art. 3
 1
 
-Der Präsident* hat ausser den in diesem Reglement bezeichneten Aufgaben insbesondere folgende Obliegenheiten:
+Der Präsident * hat ausser den in diesem Reglement bezeichneten Aufgaben insbesondere folgende Obliegenheiten:
 – er leitet die Verhandlungen sowie den Geschäftsgang des Rates und des Büros;
 – er übt die Sitzungspolizei aus und entscheidet über die Erstellung von Fotographien, Film- und Tonbandaufnahmen;
 – er unterzeichnet die Verordnungen und Beschlüsse sowie die vom Rat oder
@@ -55,17 +57,17 @@ Ist auch dieser verhindert, so amten in der Reihenfolge:
 – die letztabgetretenen Ratspräsidenten
 – das älteste der anwesenden Mitglieder des Grossen Rates.
 
-1 Mit Revisionen vom 20. Februar 1995, 23. September 1996 und 23. Juni 2003.
+1 Mit Revisionen vom 20. Februar 1995, 23. September 1996, 23. Juni 2003 und 26. Februar 2007.
 2 Ingress abgeändert durch GrRB vom 23. Juni 2003.
 * Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-151
+171.210
 
 2
 
-Art. 4
+Art. 4 1
 Büro des Grossen Rates
 
 1
@@ -82,7 +84,6 @@ Dem Büro obliegen nebst den in diesem Reglement genannten Aufgaben insbesondere
 – die Regelung der Vertretung des Grossen Rates nach aussen
 – die Akkreditierung der Medienberichterstatter
 – die Führung der Geschäftskontrolle
-– die Nominationen für die Wahlen gemäss Art. 31 und 32 dieses Reglementes
 – die Budgetplanung und -Verwaltung
 – die Prüfung von Beschwerden und Eingaben an den Grossen Rat.
 Art. 5
@@ -127,10 +128,12 @@ des Grossen Rates eingeladen. Die Festlegung der Geschäftsordnung erfolgt gemä
 Die Sitzung wird bis zur Wahl des Präsidenten durch den abtretenden Präsidenten,
 den Vizepräsidenten, einen Stimmenzähler oder das älteste der anwesenden Mitglieder des Grossen Rates geleitet.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+1 Abgeändert (Abs. 3) durch GrRB vom 26. Februar 2007 (Inkrafttreten: 1. Juni 2007).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
-151
+171.210
 
 Art. 8
 Die Amtsdauer der Mitglieder des Büros beträgt ein Jahr; die Stimmenzähler können
@@ -150,14 +153,13 @@ Einberufung
 
 2
 
-Die Termine werden nach Rücksprache mit der Standeskommission durch das
-Büro des Grossen Rates festgelegt.
+Die Termine werden nach Rücksprache mit der Standeskommission durch das Büro des Grossen Rates festgelegt.
 Art. 10
 Die Geschäftsordnung wird vom Büro des Grossen Rates auf Vorschlag der Standeskommission fesgelegt und veröffentlicht.
 
 Geschäftsordnung
 
-Art. 111
+Art. 11 1
 1
 
 Die Geschäfte der Standeskommission, die an das Büro zur Behandlung im Grossen Rat weitergeleitet werden, sind allen Mitgliedern des Grossen Rates zuzustellen; dieselben sind auch für die Öffentlichkeit bereitzustellen.
@@ -171,7 +173,8 @@ Das Büro entscheidet in der Folge über die Einsetzung einer vorberatenden Komm
 3
 
 Die Einladung zu den Sitzungen ist zusammen mit der Geschäftsordnung und den
-ergänzenden Unterlagen den Mitgliedern des Grossen Rates und der Standeskommission spätestens 21 Tage vor der Sitzung durch die Ratskanzlei zuzustellen; dieselben sind wiederum auch für die Öffentlichkeit bereitzustellen. In begründeten Einzelfällen können ergänzende Unterlagen auch später nachgereicht werden.
+ergänzenden Unterlagen den Mitgliedern des Grossen Rates und der Standeskommission spätestens 21 Tage vor der Sitzung durch die Ratskanzlei zuzustellen; dieselben sind wiederum auch für die Öffentlichkeit bereitzustellen. In begründeten
+Einzelfällen können ergänzende Unterlagen auch später nachgereicht werden.
 Art. 12
 Die Mitglieder des Grossen Rates haben sich bei Verhinderung beim Präsidenten
 von der Teilnahme an der Sitzung zu entschuldigen.
@@ -186,9 +189,9 @@ Die Mitglieder der Standeskommission nehmen an den Sitzungen des Grossen Rates m
 Teilnahme der
 Standeskommission
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-151
+171.210
 
 4
 
@@ -213,15 +216,15 @@ Art. 17
 Die Beratung über den Ausschluss der Öffentlichkeit in Fällen, in denen geheime
 Beratung nicht von der Kantonsverfassung vorgeschrieben ist, geschieht geheim.
 5. Beratung
-Art. 18
+Art. 18 1
 
 Eintreten
 
 1
 
 Zu Beginn der Beratung findet in der Regel eine Eintretensdebatte statt, in welcher
-der Sprecher der antragstellenden Kommission, die übrigen Mitglieder der Kommission, die Mitglieder des Rates und das von der Standeskommission bezeichnete
-Mitglied derselben das Wort erhält.
+der Sprecher der antragstellenden Kommission, die übrigen Mitglieder der Kommission, die Mitglieder des Rates sowie der zuständige Departementsvorsteher und die
+übrigen Mitglieder der Standeskommission das Wort erhalten.
 2
 
 Ist keine vorberatende Kommission bestellt worden, wird das Geschäft von dem
@@ -230,7 +233,7 @@ Eintretensdebatte.
 3
 
 Eintreten ist obligatorisch bei Einzelinitiativen, beim Voranschlag, bei der Staatsrechnung, Berichten und bei der Festsetzung der Landsgemeindeordnung.
-Art. 191
+Art. 19 2
 Detailberatung
 
 Ist Eintreten beschlossen oder, sofern dieses obligatorisch ist, die Eintretensdebatte
@@ -248,12 +251,13 @@ Als Ordnungsanträge gelten Anträge, die auf Vertagung der Sitzung, Verschiebun
 des Geschäfts, auf die Form der Behandlung des Beratungsgegenstandes oder auf
 die Handhabung der Geschäftsordnung überhaupt Bezug haben.
 
-1 Aufgehoben (Abs. 2 und 3) durch GrRB vom 23. September 1996.
+1 Abgeändert (Abs. 1) durch GrRB vom 26. Februar 2007 (Inkrafttreten: 1. Juni 2007).
+2 Aufgehoben (Abs. 2 und 3) durch GrRB vom 23. September 1996.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
-151
+171.210
 
 Art. 21
 1
@@ -275,7 +279,8 @@ Zweite Lesung
 Art. 23
 1
 
-Der Grosse Rat hat in allen Erlassen eine Bestimmung über deren Inkrafttreten sowie über die Aufnahme in die Gesetzessammlung aufzunehmen.
+Der Grosse Rat hat in allen Erlassen eine Bestimmung über deren Inkrafttreten
+sowie über die Aufnahme in die Gesetzessammlung aufzunehmen.
 2
 
 Verwaltungsakte des Grossen Rates, bei denen keine Rechtsmittel gegeben sind,
@@ -303,27 +308,28 @@ Art. 25
 
 Mit der Anfrage kann jedes Ratsmitglied nach Erschöpfung der Geschäftsordnung
 mündlich Auskunft über irgendeine Angelegenheit des Kantons verlangen.
+
+Anfrage
+
 2
 
 Die Standeskommission kann zur Anfrage unverzüglich Stellung nehmen oder die
 mündliche Stellungnahme auf die nächste Session verschieben.
-
-Anfrage
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-
-151
-
-6
-
 7. Abstimmungen
 Art. 26
-Übersicht
-
 1
 
 Vor der Abstimmung gibt der Präsident eine kurze Übersicht über die gestellten
 Anträge und legt dem Rat seine Vorschläge über die Fragestellung und die Reihenfolge der Fragen bei der Abstimmung vor.
+
+Übersicht
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+171.210
+
+6
+
 2
 
 Einwendungen gegen diese Vorschläge aus der Mitte des Rates werden sofort erledigt.
@@ -336,7 +342,7 @@ Besteht ein Geschäft aus mehreren Artikeln, so ist nach der artikelweisen Berei
 2
 
 Die Abstimmungsergebnisse über Landsgemeindevorlagen sind im Mandat vollständig bekanntzugeben.
-Art. 281
+Art. 28 1
 Mehrheit
 
 1
@@ -356,7 +362,7 @@ Bei Stimmengleichheit nach zweimaliger Abstimmung gibt der Präsident den Stiche
 
 Abstimmungen mit Namensaufruf finden nicht statt.
 8.Wahlen und Demissionen
-Art. 292
+Art. 29 2
 
 Verfahren
 
@@ -370,26 +376,24 @@ Im ersten Wahlgang ist gewählt, wer das absolute Mehr auf sich vereinigt.
 
 3
 
-Erhält kein Kandidat das absolute Mehr, können einer oder mehrere aus dem Wahlverfahren entlassen werden. Alsdann wird zwischen den verbleibenden Kandidaten
-
-1 Abgeändert (Abs. 1) durch GrRB vom 23. September 1996.
-2 Abgeändert (Abs. 2 und 3) durch GrRB vom 23. September 1996.
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-7
-
-151
-
-in gleicher Weise weiter abgestimmt. Von den zwei am Schluss Verbleibenden ist
-gewählt, wer das relative Mehr erhalten hat.
-Art. 30
-Die Demission aus einer vom Grossen Rat gewählten Kommission ist, sofern sich
-das Ausscheiden nicht gestützt auf Art. 33 dieses Reglementes ergibt, dem Präsident des Grossen Rates bis 10. Mai des jeweiligen Amtsjahres bekanntzugeben.
-
+Erhält kein Kandidat das absolute Mehr, können einer oder mehrere aus dem
+Wahlverfahren entlassen werden. Alsdann wird zwischen den verbleibenden Kandidaten in gleicher Weise weiter abgestimmt. Von den zwei am Schluss Verbleibenden ist gewählt, wer das relative Mehr erhalten hat.
+Art. 30 3
 Demissionen
 
+Die Demission aus einer vom Grossen Rat gewählten Kommission ist, sofern sich
+das Ausscheiden nicht gestützt auf Art. 33 dieses Reglementes ergibt, dem Präsidenten des Grossen Rates bis 10. Mai des jeweiligen Amtsjahres bekanntzugeben.
+1 Abgeändert (Abs. 1) durch GrRB vom 23. September 1996.
+2 Abgeändert (Abs. 2 und 3) durch GrRB vom 23. September 1996.
+3 Abgeändert durch GrRB vom 26. Februar 2007 (Inkrafttreten: 1. Juni 2007).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+7
+
+171.210
+
 9. Kommissionen
-Art. 311
+Art. 31 1
 1
 
 Der Grosse Rat bestellt aus seiner Mitte die Mitglieder
@@ -400,14 +404,14 @@ Aufsichtskommissionen
 
 2
 
-Die Staatswirtschaftliche Kommission besteht aus dem Präsidenten, vier Mitgliedern und drei Ersatzmitgliedern, deren Aufgabe es ist, die Geschäfts- und Rechnungsführung der kantonalen Verwaltungen mit Ausnahme der Kantonalbank und
-der Ausgleichskasse zu prüfen. Die Einzelheiten werden in einem gesonderten Reglement festgelegt.
+Die Staatswirtschaftliche Kommission besteht aus dem Präsidenten und sechs Mitgliedern, deren Aufgabe es ist, die Geschäfts- und Rechnungsführung der kantonalen Verwaltungen mit Ausnahme der Kantonalbank und der Ausgleichskasse zu
+prüfen. Die Einzelheiten werden in einem gesonderten Reglement festgelegt.
 3
 
 Die Kontrollkommission der Kantonalbank besteht aus drei Mitgliedern; sie erfüllt
 unter dem Vorsitz des amtsältesten Mitgliedes die in der Gesetzgebung über die
 Kantonalbank enthaltenen Aufgaben.
-Art. 322
+Art. 32 2
 1
 
 Der Rat wählt aus seiner Mitte für die Dauer eines Jahres ständige vorberatende
@@ -415,38 +419,43 @@ Kommissionen, die höchstens sieben Mitglieder umfassen, denen die Vorberatung
 von Geschäften zugewiesen werden kann.
 2
 
+Der Präsident und der Vizepräsident des Grossen Rates können nicht gleichzeitig
+Präsident einer vorberatenden Kommission sein.
+3
+
 Der Aufgabenbereich der ständigen Kommissionen ist in der Regel:
 a) Kommission für Wirtschaft: Geschäfte des Finanzdepartementes, des Volkswirtschaftsdepartementes sowie des Land- und Forstwirtschaftsdepartementes;
 b) Kommission für Soziales, Gesundheit, Erziehung, Bildung: Geschäfte des Erziehungsdepartementes sowie des Gesundheits- und Sozialdepartementes;
 c) Kommission für öffentliche Bauten, Verkehr, Energie, Raumplanung, Umwelt:
 Geschäfte des Bau- und Umweltdepartementes;
 d) Kommission für Recht und Sicherheit: Geschäfte des Justiz-, Polizei- und Militärdepartementes.
+4
+
+Das Büro des Grossen Rates und der Grosse Rat können auch ad hoc vorberatende Kommissionen einsetzen.
+5
+
+Das Büro des Grossen Rates kann die Vorberatung von Geschäften einer vorberatenden Kommission übertragen; überweist das Büro ein Geschäft ohne Kommissionsvorberatung an den Grossen Rat, kann derselbe von sich aus die Beratung
+aussetzen und die Vorbereitung durch seine Kommission beschliessen.
 
 1 Aufgehoben (Abs. 1 lit. c und Abs. 4) durch GrRB vom 20. Februar 1995; abgeändert (Abs. 1 lit. b)
-durch GrRB vom 23. September 1996.
-2 Abgeändert (Abs. 1, 2, 3 und 5) durch GrRB vom 23. September 1996.
+durch GrRB vom 23. September 1996. Abgeändert (Abs. 2) durch GrRB vom 26. Februar 2007 (Inkrafttreten: 1. Juni 2007).
+2 Abgeändert (Abs. 1, 2, 3 und 5) durch GrRB vom 23. September 1996. Abgeändert durch GrRB vom
+26. Februar 2007 (Inkrafttreten: 1. Juni 2007).
 
 Vorberatende
 Kommissionen
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-151
+171.210
 
 8
 
-3
-
-Das Büro des Grossen Rates und der Grosse Rat können auch ad hoc vorberatende Kommissionen einsetzen.
-4
-
-Das Büro des Grossen Rates kann die Vorberatung von Geschäften einer vorberatenden Kommission übertragen; überweist das Büro ein Geschäft ohne Kommissionsvorberatung an den Grossen Rat, kann derselbe von sich aus die Beratung
-aussetzen und die Vorbereitung durch seine Kommission beschliessen.
-5
+6
 
 In der Regel nimmt der zuständige Vertreter der Standeskommission, mit beratender Stimme und Antragsrecht, an den Sitzungen der vorberatenden Kommissionen
 teil.
-6
+7
 
 Die Kommissionen können unter dem Vorbehalt der entsprechenden Kostengutsprache durch das Büro Experten beiziehen.
 Art. 33
