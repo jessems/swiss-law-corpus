@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070401-it-pdf-a.pdf"
+version: "2007-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° aprile 2007)
+del 27 gennaio 2005 (Stato 1° giugno 2007)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -192,8 +192,8 @@ BUT
 2
 
 Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 28 set. 2006
-(RU 2006 4131), del 27 mar. 2007 (RU 2007 1303) e del 14 mag. 2007, in vigore dal 1°
-apr. 2007 (RU 2007 2415).
+(RU 2006 4131), del 27 mar. 2007 (RU 2007 1303), del 14 mag. 2007 (RU 2007 2415) e
+del 6 giu. 2007 (RU 2007 2889).
 RS 632.10, All.
 N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
 e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
@@ -376,7 +376,7 @@ riduzione delle aliquote del
 
 B
 
-Aliquote dei contributi all’esportazione
+B Aliquote dei contributi all’esportazione
 delle materie prime diverse da quelle del latte
 
 Le aliquote dei contributi all’esportazione dei seguenti prodotti agricoli di base
@@ -398,7 +398,8 @@ ex
 2919
 ex
 3089
-1701. 1200
+1701. 1100
+1200
 9999
 1702. 1100/1900
 2010
@@ -415,8 +416,6 @@ ex
 6021
 6028
 9019
-9022
-9023
 ex
 
 4
@@ -457,7 +456,6 @@ verso altri Paesi
 0
 0
 0
-0
 
 215.15
 82.95a
@@ -470,25 +468,24 @@ verso altri Paesi
 56.30
 56.30
 28.80
-33.33c
-33.17c
+30.30c
+30.30c
+30.15c
 14.65c, d
 18.89c
 0c
-10.01c
+10.89c
 61.61c
-12.22c
-27.83c
-8.91c
+13.33c
+30.36c
+9.35c
 61.61c
 53.55c
-27.83c
+30.36c
 18.89c
 53.55c
 11.00c
-33.33c
-19.49c
-12.22c
+30.30c
 
 632.111.723.1
 
@@ -500,6 +497,8 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
+9022
+9023
 9028
 9031
 9032
@@ -521,14 +520,18 @@ gli Stati membri dell’UE
 0
 0
 0
+0
+0
 
 Per le esportazioni
 verso altri Paesi
 
+15.15c
+13.33c
 18.89c
 53.55c
-22.88c
-12.54c
+20.41c
+9.08c
 11.00c
 11.00c
 53.55c
