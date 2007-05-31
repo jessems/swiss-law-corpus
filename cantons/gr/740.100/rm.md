@@ -1,294 +1,254 @@
 ---
 jurisdiction: "GR"
 number: "740.100"
-title: "Verordnung über die Eignungsprüfung für Jäger"
+title: "Kantonale Jagdprüfungsverordnung"
 lang: "rm"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/42649/rm"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/42651/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8025"
 format: "pdf"
 ---
 
-740.100 Ordinaziun davart l'examen da qualificaziun per chatschadurs
-sa basond sin l'art. 36 da la lescha chantunala da chatscha dals 4 da zercladur 1989 1
-relaschada da la regenza ils 19 da mars 1990
-Disposiziuns generalas 2
-
+740.100 Ordinaziun chantunala davart ils examens da chatscha (OCECh)
+sa basond sin l'art. 36 e sin l'art. 36a da la lescha chantunala da chatscha dals 4 da zercladur 1989 1
+relaschada da la regenza ils 27 da mars 2007
 I.
 
-1 3
+Disposiziuns generalas
 
 Art.
 
-Egualitad da las schlattainas
+1
 
-Las indicaziuns davart las persunas, davart las funcziuns e davart las professiuns en questa ordinaziun sa refereschan a
-domaduas schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa ordinaziun.
-II.
+Elecziun da las expertas e dals experts
 
-Organisaziun
-
+L'elecziun da las expertas e dals experts vegn fatga dal departament da construcziun, traffic e selvicultura.
 Art.
-
-4 Cumpetenza, elecziun dals experts
 
 2
 
-1 5 L'examen da qualificaziun vegn realisà da l'uffizi chantunal da chatscha e pestga.
-2 6 L'elecziun dals experts succeda tras il departament cumpetent.
-3 ... 7
+Surveglianza
 
-3 8
-
+La surveglianza da la realisaziun dals examens da qualificaziun è chaussa da l'uffizi da chatscha e pestga.
 Art.
 
-Annunzia:
-1. termin d'annunzia e posts d'annunzia
+3
 
-1 Il termin d'annunzia vegn publitgà da l'uffizi da chatscha e pestga en il fegl uffizial dal chantun. Ils posts d'annunzia èn:
+Annunzia
 
-a)
+1 Il termin d'annunzia per l'examen vegn publitgà da l'uffizi da chatscha e pestga en il fegl uffizial dal chantun.
+2 Posts d'annunzia èn l'uffizi da fatgs da polizia e da dretg civil sco er ils organs da surveglianza da chatscha che vegnan
 
-9 l'uffizi da fatgs da polizia e da dretg civil;
-
-b)
-
-ils organs da surveglianza da chatscha designads da l'uffizi da chatscha e pestga.
-
-2 ...
-
-Art.
-
-3a 10
-
-2. Premissas
-
-1 A l'examen da qualificaziun po s'annunziar tgi ch'accumplescha l'onn da l'annunzia almain il 19avel onn da
-
-vegliadetgna. Tar l'annunzia sto vegnir preschentà in document persunal valaivel.
-2
-
-11 Sch'igl exista in suspect motivà ch'il petent na saja betg autorisà da s'annunziar, na vegn l'annunzia betg acceptada
-
-fin che la chaussa è sclerida. Sin dumonda dal pertutgà relascha l'uffizi da chatscha e pestga ina disposiziun da
-constataziun correspundenta.
-Art.
-
-3b 12
-
-3. taxas d'examen
-
-1 Tar l'emprima annunzia importa la taxa da l'entir examen 300 francs.
-2 Per la repetiziun da singuls roms vegnan incassadas las suandantas taxas:
-
-a)
-
-examen teoretic d'armas
-
-fr. 50.–
-
-b)
-
-examen davart la manipulaziun da l'arma ed examen da
-tir
-fr. 100.–
-
-c)
-
-examen teoretic davart la selvaschina e davart la
-chatscha
-
-fr. 100.–
-
-3 Sch'in candidat interrumpa l'examen per dapli che in onn, sto el – sch'el reprenda l'examen – pajar la taxa cumplaina.
-4 Taxas d'examen vegnan mo restituidas, sch'il candidat è impedì per pussanza superiura da prender part a l'examen.
-
-Art.
-
-3c 13
-
-Taxas da chanzlia
-
-1 Per tut ils acts uffizials en connex cun l'annunzia per l'examen da qualificaziun vegn incassada ina taxa unica da
-
-chanzlia da 20 francs.
-2 ... 14
-
+designads da l'uffizi da chatscha e pestga.
 Art.
 
 4
 
-Admissiun
+Prestaziun da tgira
 
-1 A l'examen vegnan admess mo candidats:
+1 La prestaziun da tgira tenor l'artitgel 36 alinea 1 da la lescha chantunala da chatscha 2 sto vegnir fatga tar ina secziun
 
-a)
+da l'uniun grischuna da chatschadras e da chatschaders da patenta (UGCP). Ella cumpiglia 50 uras. Almain 30 uras ston
+vegnir fatgas avant l'examen pratic davart la manipulaziun da l'arma ed avant l'examen da tir.
+2 Las candidatas ed ils candidats n'èn betg obligads da far part d'ina secziun da la UGCP.
+3 Il departament po reglar la prestaziun da tgira da las candidatas e dals candidats en il rom d'ina cunvegna cun la
 
-che han ademplì la prestaziun da tgira tar ina secziun da l'assoziaziun grischuna da chatschadurs da patenta;
-
-b)
-
-che n'èn betg exclus dal dretg d'ir a chatscha;
-
-c)
-
-encunter ils quals i na dat nagins motivs da refusa tenor l'artitgel 7 da la lescha chantunala da chatscha 15 .
-
-2
-
-16 Davart l'admissiun decida l'uffizi da chatscha e pestga.
-
+UGCP.
 Art.
 
 5
 
-Prestaziun da tgira
+Taxas d'examen
 
-17 La prestaziun da tgira sto vegnir fatga tar ina secziun da l'associaziun grischuna da chatschadurs da patenta e
-cumpiglia 50 uras. Almain 30 uras ston vegnir fatgas avant l'examen pratic davart la manipulaziun da l'arma ed avant
-l'examen da tir.
-1
+1 Tar l'emprima annunzia importa la taxa per l'entir examen sco er per ils documents che vegnan consegnads per sa
 
-2 Ils candidats n'èn betg obligads da far part d'ina secziun da l'assoziaziun grischuna da chatschadurs da patenta. Il
+preparar per l'examen 300 francs.
+2 Per la repetiziun da singuls roms vegnan incassadas las suandantas taxas:
 
-departament fa ina cunvegna cun l'associaziun grischuna da chatschadurs da patenta davart la prestaziun da tgira.
-III.
+a)
 
-Realisaziun
+examen da teoria davart las armas
 
+50 francs
+
+b)
+
+examen davart la manipulaziun da l'arma ed examen da tir
+
+100 francs
+
+c)
+
+examen da teoria davart la selvaschina e davart la chatscha
+
+100 francs
+
+3 Sch'ina candidata u sch'in candidat interrumpa l'examen per dapli che in onn, sto ella u el pajar la taxa cumplaina,
+
+sch'ella u el reprenda l'examen.
+4 Taxas d'examen vegnan restituidas mo, sche la candidata u sch'il candidat è impedì da prender part a l'examen pervia
+
+da pussanza superiura.
 Art.
 
 6
 
-Examen
+Taxas da chanzlia
+
+Per mintga act uffizial en connex cun l'annunzia per l'examen da qualificaziun vegn incassada ina taxa da chanzlia da 20
+francs.
+II.
+Art.
+
+Cuntegn, realisaziun e valitaziun dals examens
+7
+
+Object da l'examen
+1. princip
 
 1 L'examen cumpiglia:
 
 a)
 
-in examen d'armas e da tir;
+in examen davart las armas ed examen da tir;
 
 b)
 
-18 in examen teoretic davart la selvaschina e davart la chatscha;
+in examen da teoria davart la selvaschina e davart la chatscha.
 
-c)
-
-... 19
-
-2 Igl è da resguardar la derivanza linguistica dal candidat.
-3 Per preparar l'examen vegnan consegnads ils decrets legals necessaris sco er in mussavia. Las taxas correspundentas
-
-èn cuntegnidas en la taxa d'examen.
-7 20
-
-Art.
-
-Examen d'armas e da tir
-1. object da l'examen
-
-1 L'examen d'armas e da tir consista d'in examen d'armas teoretic e d'in examen pratic davart la manipulaziun da l'arma
-
-sco er d'in examen da tir.
-2 ... 21
-
-Art.
-
-7a 22
-
-2. examen teoretic d'armas
-
-L'examen teoretic d'armas vegn fatg en scrit. El cumpiglia la teoria da las armas. Tar quella tutgan cunzunt
-enconuschientschas davart la legislaziun da las armas e davart las prescripziuns da segirezza sco er
-enconuschientschas da las armas e da la muniziun da chatscha inclusiv lur parts e lur funcziun, da la ballistica, da la
-tecnica da trair, da las distanzas da tir ed enconuschientschas davart il diever da traplas da selvaschina.
-Art.
-
-7b 23
-
-3. examen pratic davart la manipulaziun da l'arma ed examen da tir
-
-1 L'examen pratic davart la manipulaziun da l'arma cuntegna la manipulaziun segira da las armas e vegn prendì giu d'in
-
-expert scolà per quest intent.
-2 Candidats che han reussì ordavant l'examen pratic davart la manipulaziun da l'arma vegnan admess a l'examen da tir.
-
-La realisaziun da l'examen da tir succeda tras il manader da tir responsabel. Per il tir vala la suandanta regulaziun:
-a)
-
-schiba da chamutsch cun partiziun da diesch (DJV-4, buc da chamutsch en pe), distanza 100 m: 2 culps d'emprova
-e 6 culps che quintan per la passa; 3 culps giaschent libramain u pusà si, 3 culps sesent u en schanuglias
-libramain u pusà si; pretensiun minimala 6 tutgadas entaifer ils rudels da 8 fin 10 (senza ils culps d'emprova).
-
-b)
-
-indrizs automatics cun lieur che cupitga dal medem tip cun trais segments che cupitgan: 2 culps d'emprova e 10
-culps che quintan per la passa sin la lieur che curra; lieur messa en moviment dal chatschadur ed arma en
-posiziun suenter avair mess sez en moviment la lieur, en pe libramain; ballins da 3½ mm e maximalmain 36 g,
-orva da sajettar 5 m, distanza 30 fin 35 meters; pretensiun minimala 7 tutgadas en la part che cupitga davant u da
-mez (senza culps d'emprova).
+2 La derivanza linguistica da la candidata u dal candidat sto vegnir resguardada.
 
 Art.
 
 8
 
-24 4. armas admessas
+2. renconuschientscha dals examens davart las armas e dals examens da tir reussids
 
-1 Per l'examen dastgan vegnir duvradas mo armas ed indrizs da mirar ch'èn admess per la chatscha en il chantun
+1 In examen davart las armas ed in examen da tir ch'èn reussids en Svizra u a l'exteriur vegnan renconuschids, sche
 
-Grischun.
-2 Meds auxiliars sco giaccas da tir, pulstradas, tschintas cun latsch, egliers da tir, chapetschas da tir e bindels da tir u
+l'equivalenza cun l'examen grischun areguard l'examen da teoria davart las armas sco er areguard l'examen pratic
+davart la manipulaziun da l'arma ed areguard l'examen da tir è garantida.
+2 La dumonda da renconuscher l'examen davart las armas e l'examen da tir sto vegnir inoltrada en scrit, cun ils
 
-guants spezials da tir n'èn betg permess.
+documents correspundents ed ensemen cun l'annunzia per l'examen da qualificaziun. Davart la renconuschientscha
+decida l'uffizi da chatscha e pestga.
 Art.
 
-9 25
+9
 
+Examen davart las armas ed examen da tir
+1. cuntegn da l'examen
+
+L'examen davart las armas e l'examen da tir consistan d'in examen da teoria davart las armas e d'in examen pratic
+davart la manipulaziun da l'arma sco er d'in examen da tir.
 Art.
 
 10
 
-1
+2. examen da teoria davart las armas
 
-26 Examen davart la selvaschina e la chatscha
+L'examen da teoria davart las armas vegn fatg en scrit. El cumpiglia la teoria da las armas. L'examen cuntegna
+particularmain dumondas davart:
+a)
 
-27 L'examen teoretic davart la selvaschina e la chatscha vegn prendì giu d'ina cumissiun che consista d'in parsura e da
+la legislaziun davart las armas;
 
-quatter experts. I vegnan admess mo candidats che han gia fatg l'examen d'armas e l'examen da tir.
+b)
+
+las armas e la muniziun da chatscha inclusiv lur cumponentas e lur funcziun, la ballistica, la tecnica da sajettar e las
+distanzas da tir;
+
+c)
+
+las prescripziuns da segirezza;
+
+d)
+
+il diever da traplas per la selvaschina.
+
+Art.
+
+11
+
+3. examen pratic davart la manipulaziun da l'arma ed examen da tir
+
+1 L'examen pratic davart la manipulaziun da l'arma cuntegna la manipulaziun segira da las armas e vegn prendì giu d'ina
+
+experta u d'in expert ch'è scolà per quest intent.
+2 Candidatas e candidats che han reussì ordavant l'examen pratic davart la manipulaziun da l'arma vegnan admess a
+
+l'examen da tir. La realisaziun da l'examen da tir succeda tras la manadra u tras il manader da tir responsabel. Per il tir
+vala la suandanta regulaziun:
+a)
+
+schiba da chamutsch cun partiziun da diesch (DJV-4, buc da chamutsch en pe), distanza da 100 m: 2 culps
+d'emprova (giaschent) e 6 culps che quintan per la seria; 3 culps giaschent libramain u pusà si, 3 culps sesent u
+en schanuglias libramain u pusà si; pretensiun minimala 6 nodas entaifer ils rudels dad 8 fin 10 (senza ils culps
+d'emprova);
+
+b)
+
+indrizs automatics cun lieurs che cupitgan dal medem tip cun trais segments che cupitgan: 2 culps d'emprova e 10
+culps sin la lieur che curra che quintan per la seria; la lieur vegn messa en moviment da la chatschadra u dal
+chatschader, l'arma è en posiziun suenter avair mess sez en moviment la lieur, en pe libramain; ballins da 3½ mm
+e da maximalmain 36 g, orva da sajettar 5 m, distanza 30 fin 35 m; pretensiun minimala 7: nodas en la part che
+cupitga davant u amez (senza culps d'emprova).
+
+Art.
+
+12
+
+4. armas permessas
+
+1 Per l'examen dastgan vegnir duvradas mo armas ed indrizs da mira ch'èn admess per la chatscha en il chantun
+
+Grischun.
+2 Meds auxiliars sco giaccas da tir, pulstradas, tschintas cun latsch, egliers da tir, chapitschas da tir e bindels da tir u
+
+guants spezials da tir n'èn betg permess.
+Art.
+
+13
+
+Examen davart la selvaschina e davart la chatscha
+
+1 L'examen da teoria davart la selvaschina e davart la chatscha vegn prendì giu d'ina cumissiun che consista d'ina
+
+parsura u d'in parsura e da quatter expertas ed experts. I vegnan admess mo candidatas e candidats che han gia fatg
+l'examen davart las armas e l'examen da tir.
 2 L'examen cumpiglia ils suandants roms:
 
 a)
 
-28 Selvaschina ed ambient: la selvaschina en ses spazi vital, ils animals selvadis sco elements da biocenosas, ils
-
+Selvaschina ed ambient: la selvaschina en ses spazi da viver, ils animals selvadis sco elements da biocenosas, ils
 effectivs da selvaschina e lur cumposiziun, la regulaziun dals effectivs tras la chatscha, las caracteristicas da la
-planisaziun da la chatscha e l'ecologia dals spazis vitals da la selvaschina.
+planisaziun da chatscha e l'ecologia dals spazis da viver da la selvaschina.
+
 b)
 
-Enconuschientschas da la selvaschina: spezias da selvaschina permessas per la chatscha e protegidas, segns
-distinctivs, moda da viver e reproducziun, definiziun da la vegliadetgna, augment e sminuziun, malsognas,
-enconuschientschas da fastizs e passidas.
+Enconuschientschas da la selvaschina: spezias da selvaschina permessas e protegidas, segns distinctivs, moda da
+viver e reproducziun, definiziun da la vegliadetgna, augment e perdita, malsognas, enconuschientschas da fastizs
+e da passidas.
 
 c)
 
-29 Enconuschientschas da la chatscha e da la tgira: incumbensa dal chatschadur, pratitgar la chatscha en moda da
-
-chatschadur, equipament, metodas da chatscha, giuditgar sche la selvaschina è permessa per la chatscha,
-cumportament avant e suenter il culp, tschertga posteriura, chauns da chatscha, sbuttatschar e tractar la
-selvaschina sajettada, mesiras da tgira, mantegniment e tgira dals spazis vitals, prevegnir cunter donns da
+Enconuschientschas da la chatscha e da la tgira: incumbensa da la chatschadra u dal chatschader, ir a chatscha en
+moda adequata, equipament, metodas da chatscha, giuditgar, sche la selvaschina è permessa per la chatscha,
+cumportament avant e suenter il culp, tschertga posteriura, chauns da chatscha, prender or il dadens e tractar la
+selvaschina sajettada, mesiras da tgira, mantegniment e tgira dals spazis da viver, prevegnir cunter donns da
 selvaschina.
+
 d)
+
+Enconuschientschas da las leschas: legislaziun da chatscha federala e chantunala.
+
 Art.
 
-30 Enconuschientschas da las leschas: legislaziun da chatscha federala e chantunala.
+14
 
-11 31
+Valitaziun dals examens da teoria
 
-Valitaziun dals examens teoretics
-
-1 ...
-2 Ils examens teoretics vegnan valitads cun las suandantas notas:
-
+Ils examens da teoria vegnan valitads cun las suandantas notas:
 a)
 
 6 = fitg bun;
@@ -313,100 +273,74 @@ f)
 
 1 = fitg debel.
 
-3 ...
-4 ...
-
-Art.
-
-11a 32
-
-Pretensiuns per l'examen
-
-1 L'examen teoretic d'armas è reussì, sch'il candidat obtegna ina nota suffizienta.
-2 L'examen pratic davart la manipulaziun da l'arma e l'examen da tir è reussì, sch'il candidat obtegna ina nota suffizienta
-
-en il rom "manipulaziun da las armas" e sch'el obtegna il dumber minimal da tutgadas en l'examen da tir.
-3 L'examen teoretic davart la selvaschina e la chatscha è reussì, sche la media da las notas dal candidat importa almain
-
-4 e sche nagin rom n'è vegnì valità cun ina nota sut 3.
-4 Las decisiuns da la cumissiun d'examen, dals experts e dal manader da tir èn definitivas.
-
-Art.
-
-12 33
-
-Repetiziun dals l'examens
-
-1 Roms d'examen betg reussids en l'examen d'armas e da tir pon vegnir repetids il medem onn ad in segund termin. Il di
-
-da l'examen vegnan ils candidats admess ultra da quai ina segunda giada a l'examen da tir.
-2 L'examen teoretic davart la selvaschina e la chatscha po vegnir repetì en il decurs da l'onn successiv.
-
-Art.
-
-13
-
-Cudeschet per las patentas da chatscha
-
-Ils candidats che han reussì l'examen survegnan il cudeschet per las patentas da chatscha.
-Art.
-
-14 34
-
 Art.
 
 15
 
-1
+Pretensiuns per ils examens
 
-Exclusiun
+1 L'examen da teoria davart las armas è reussì, sche la candidata u sch'il candidat obtegna almain ina nota suffizienta.
+2 L'examen pratic davart la manipulaziun da l'arma e l'examen da tir è reussì, sche la candidata u sch'il candidat obtegna
 
-35 Candidats che disturban l'andament regular da l'examen u che fan diever da meds auxiliars betg permess pon
+almain ina nota suffizienta en il rom "manipulaziun da l'arma" e sch'ella u sch'el obtegna il dumber da nodas minimal en
+l'examen da tir.
+3 L'examen da teoria davart la selvaschina e davart la chatscha è reussì, sche la candidata u sch'il candidat obtegna ina
 
-vegnir exclus dals ulteriurs examens tras la cumissiun d'examen, tras ils experts u tras il manader da tir.
-2 En cas spezialmain gravants vegn il candidat exclus d'ulteriurs examens tras il departement cumpetent e quai per la
-
-durada da fin tschintg onns.
+media da las notas suffizienta e sche nagins roms n'èn vegnids valitads cun ina nota sut 3. Per calcular la media da las
+notas vegnan ils roms "selvaschina ed ambient", "enconuschientschas da la selvaschina" sco er "enconuschientschas da
+la chatscha e da la tgira" quintads duas giadas ed il rom "enconuschientschas da las leschas" mo ina giada.
 Art.
 
 16
 
-Assicuranza
+Repetiziun dals examens
 
-Persunas che coopereschan tar l'examen sco er ils candidats che fan l'examen ston vegnir assicurads tras il chantun
-encunter accident e responsabladad per la durada da l'examen.
-Disposiziuns finalas 36
+1 Roms d'examen betg reussids en l'examen davart las armas ed en l'examen da tir pon vegnir repetids il medem onn a
 
-IV.
+chaschun d'in segund termin. Il di da l'examen vegnan las candidatas ed ils candidats admess ultra da quai ina segunda
+giada a l'examen da tir.
+2 L'examen da teoria davart la selvaschina e davart la chatscha po vegnir repetì durant l'onn suandant.
+
 Art.
 
 17
 
-Protecziun giuridica
+Cudeschet per las patentas da chatscha
 
-1 Disposiziuns da l'uffizi da chatscha e pestga pon vegnir contestadas tenor ils artitgels 15 ss. da la lescha davart la
-
-procedura en fatgs administrativs e constituziunals (LPAC) cun in recurs tar il departament da construcziun, traffic e
-selvicultura.
-2
-
-37 Cunter disposiziuns dal departament po vegnir recurrì tar la dretgira administrativa.
-
-V. 38
+Las candidatas ed ils candidats che han reussì l'examen survegnan il cudeschet per las patentas da chatscha.
 Art.
 
-18 39
+18
 
+Exclusiun dals examens
+
+Candidatas e candidats che disturban l'andament regular da l'examen u che fan diever da meds d'agid betg permess
+pon vegnir exclus dals ulteriurs examens tras la cumissiun d'examen, tras las expertas u tras ils experts ubain tras la
+manadra u tras il manader da tir.
 Art.
 
-19 40
+19
 
-Entrada en vigur e disposiziuns transitorias
+Assicuranza
 
-1 Questa ordinaziun remplazza quella dals 27 d'october 1980 41 ed entra en vigur il 1. da matg 1990.
-2 ... 42
-3 ... 43
+Persunas che coopereschan tar l'examen sco er las candidatas ed ils candidats che fan l'examen ston vegnir assicurads
+tras il chantun cunter accidents e per la responsabladad durant l'examen.
+III.
+Art.
 
+Disposiziuns finalas
+20
+
+Aboliziun dal dretg vertent
+
+L'ordinaziun davart l'examen da qualificaziun per chatschadurs dals 19 da mars 1990 3 vegn abolida.
+Art.
+
+21
+
+Entrada en vigur
+
+Questa ordinaziun entra en vigur il 1. da zercladur 2007.
 annotaziun finala
 1
 
@@ -414,173 +348,8 @@ DG 740.000
 
 2
 
-versiun tenor CR dals 18 da zercladur 2001
+DG 740.000
 
 3
 
-integraziun tenor CR dals 18 da zercladur 2001
-
-4
-
-versiun tenor CR dal 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-5
-
-versiun tenor CR dals 18 da zercladur 2001
-
-6
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-7
-
-abolì tenor CR dals 27 d'october 1998
-
-8
-
-versiun resp. aboliziun tenor CR dals 18 da zercladur 2001
-
-9
-
-versiun tenor l'ordinaziun davart l'adattaziun da relaschs da la regenza en connex cun la reorganisaziun e cun la nova
-subordinaziun da l'uffizi da dretg civil dal 1. da favrer 2005; entra en vigur retroactivamain per il 1. da schaner 2005
-
-10
-
-integraziun tenor CR dals 17 da december 1996
-
-11
-
-versiun tenor CR dals 18 da zercladur 2001
-
-12
-
-versiun dals alineas 1 e 2 sco er integraziun dals alineas 3 e 4 tenor CR dals 11 da schaner 2005; entra en vigur il 1. da
-favrer 2005
-
-13
-
-integraziun tenor CR dals 17 da december 1996
-
-14
-
-abolì tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-15
-
-DG 740.000
-
-16
-
-versiun tenor CR dals 18 da zercladur 2001
-
-17
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-18
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-19
-
-abolì tenor CR dals 18 da zercladur 2001
-
-20
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-21
-
-abolì tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-22
-
-integraziun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-23
-
-integraziun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-24
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-25
-
-abolì tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-26
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-27
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-28
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-29
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-30
-
-versiun tenor CR dals 27 d'october 1998
-
-31
-
-versiun da l'alinea 2 ed aboliziun dals alineas 1, 3 e 4 tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer
-2005
-
-32
-
-integraziun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-33
-
-versiun tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-34
-
-abolì tenor CR dals 11 da schaner 2005; entra en vigur il 1. da favrer 2005
-
-35
-
-versiun tenor CR dals 11 d'avrigl 2005; entra en vigur il 1. da favrer 2005
-
-36
-
-versiun tenor CR dals 27 d'october 1998
-
-37
-
-versiun tenor la revisiun tras l'art. 1 cifra 13 da l'ordinaziun davart l'adattaziun da decrets da la regenza a l'art. 6 cifra 1
-CEDU ed a l'art. 98a OG dals 13 da favrer 1996; CUL 1996, 3565; mess en vigur retroactivamain sin il 1. da schaner
-1996; publitgà en il FUC dals 23 da favrer 1996
-
-38
-
-abolì tenor CR dals 27 d'october 1998
-
-39
-
-abolì tenor CR dals 27 d'october 1998
-
-40
-
-fin uss art. 18, tenor CR dals 17 da december 1996 da nov art. 19
-
-41
-
-CUL 1980, 740
-
-42
-
-abolì tenor CR dals 17 da december 1996
-
-43
-
-abolì tenor CR dals 17 da december 1996
+CUL 1990, 2283 e midadas tenor CUL 1996, 3778: CUL 1998, 4288; CUL 1999, 4485 e CUL FUC 2001, 2050

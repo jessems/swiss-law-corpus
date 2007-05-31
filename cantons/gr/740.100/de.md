@@ -1,86 +1,68 @@
 ---
 jurisdiction: "GR"
 number: "740.100"
-title: "Verordnung über die Eignungsprüfung für Jäger"
+title: "Kantonale Jagdprüfungsverordnung"
 lang: "de"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/42649/de"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/42651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8025"
 format: "pdf"
 ---
 
-740.100 Verordnung über die Eignungsprüfung für Jäger
-Gestützt auf Art. 36 des kantonalen Jagdgesetzes vom 4. Juni 1989 1
-von der Regierung erlassen am 19. März 1990
-Allgemeine Bestimmungen 2
-
+740.100 Kantonale Jagdprüfungsverordnung (KJPV)
+Gestützt auf Art. 36 und Art. 36a des kantonalen Jagdgesetzes vom 4. Juni 1989 1
+von der Regierung erlassen am 27. März 2007
 I.
 
-1 3
+Allgemeine Bestimmungen
 
 Art.
 
-Gleichstellung der Geschlechter
+1
 
-Personen-, Funktions- und Berufsbezeichnungen in dieser Verordnung beziehen sich auf beide Geschlechter, soweit
-sich aus dem Sinn der Verordnung nicht etwas anderes ergibt.
-II.
+Wahl der Prüfungsexperten
 
-Organisation
-
+Die Wahl der Prüfungsexperten erfolgt durch das Bau-, Verkehrs- und Forstdepartement.
 Art.
-
-4 Zuständigkeit, Wahl der Prüfungsexperten
 
 2
 
-1 5 Die Eignungsprüfung wird durch das kantonale Amt für Jagd und Fischerei durchgeführt.
-2 6 Die Wahl der Prüfungsexperten erfolgt durch das zuständige Departement.
-3 ...
+Aufsicht
 
-7
-
-3 8
-
+Die Aufsicht über die Durchführung der Eignungsprüfungen obliegt dem Amt für Jagd und Fischerei.
 Art.
 
-Anmeldung:
-1. Anmeldefrist und Anmeldestellen
+3
 
-1 Die Anmeldefrist wird vom Amt für Jagd und Fischerei im Kantonsamtsblatt publiziert. Anmeldestellen sind:
+Anmeldung
 
-a)
+1 Die Anmeldefrist für die Prüfung wird vom Amt für Jagd und Fischerei im Kantonsamtsblatt publiziert.
+2 Anmeldestellen sind das Amt für Polizeiwesen und Zivilrecht sowie die vom Amt für Jagd und Fischerei bezeichneten
 
-9 das Amt für Polizeiwesen und Zivilrecht;
-
-b)
-
-die vom Amt für Jagd und Fischerei bezeichneten Jagdaufsichtsorgane.
-
-2 ...
-
+Jagdaufsichtsorgane.
 Art.
 
-3a 10
+4
 
-2. Voraussetzungen
+Hegeleistung
 
-1 Zur Eignungsprüfung kann sich anmelden, wer im Anmeldejahr mindestens das 19. Altersjahr erfüllt. Bei der
+1 Die Hegeleistung gemäss Artikel 36 Absatz 1 des kantonalen Jagdgesetzes 2 ist bei einer Sektion des Bündner
 
-Anmeldung ist ein gültiger Personalausweis vorzuweisen.
-2
+Kantonalen Patentjägerverbandes (BKPJV) zu erbringen. Sie umfasst 50 Stunden. Mindestens 30 Stunden sind vor der
+praktischen Waffenhandhabungs- und Schiessprüfung zu leisten.
+2 Die Kandidaten sind nicht verpflichtet, einer Sektion des BKPJV anzugehören.
+3 Das Departement kann die Hegetätigkeit der Prüfungskandidaten im Rahmen einer Vereinbarung mit dem BKPJV
 
-11 Besteht begründeter Verdacht, dass der Bewerber zur Anmeldung nicht berechtigt ist, wird die Anmeldung bis zur
-
-Klärung des Sachverhaltes nicht entgegengenommen. Das Amt für Jagd und Fischerei erlässt auf Gesuch des
-Betroffenen eine entsprechende Feststellungsverfügung.
+regeln.
 Art.
 
-3b 12
+5
 
-3. Prüfungsgebühren
+Prüfungsgebühren
 
-1 Bei der erstmaligen Anmeldung beträgt die Gebühr für die gesamte Prüfung 300 Franken.
+1 Bei der erstmaligen Anmeldung beträgt die Gebühr für die gesamte Prüfung sowie für die zur Prüfungsvorbereitung
+
+abgegebenen Unterlagen 300 Franken.
 2 Für die Wiederholung einzelner Prüfungsfächer werden folgende Gebühren erhoben:
 
 a)
@@ -93,11 +75,11 @@ b)
 
 Waffenhandhabungs- und Schiessprüfung
 
-Fr. 100.–
-
 c)
 
 Theoretische Prüfung Wild und Jagd
+
+Fr. 100.–
 
 Fr. 100.–
 
@@ -109,61 +91,20 @@ Gebühr zu entrichten.
 teilzunehmen.
 Art.
 
-3c 13
+6
 
 Kanzleigebühren
 
-1 Für sämtliche Amtshandlungen im Zusammenhang mit der Anmeldung zur Eignungsprüfung wird eine einmalige
-
-Kanzleigebühr von 20 Franken erhoben.
-2 … 14
-
+Für sämtliche Amtshandlungen im Zusammenhang mit der Anmeldung zur Eignungsprüfung wird eine Kanzleigebühr
+von 20 Franken erhoben.
+II.
 Art.
 
-4
+Gegenstand, Durchführung und Bewertung der Prüfungen
+7
 
-Zulassung
-
-1 Zur Prüfung werden nur Bewerber zugelassen, welche:
-
-a)
-
-die Hegeleistung bei einer Sektion des BKPJV erbracht haben;
-
-b)
-
-nicht von der Jagdberechtigung ausgeschlossen sind;
-
-c)
-
-keine Verweigerungsgründe gemäss Artikel 7 des kantonalen Jagdgesetzes 15 vorliegen haben.
-
-2
-
-16 Über die Zulassung befindet das Amt für Jagd und Fischerei.
-
-Art.
-
-5
-
-Hegeleistung
-
-17 Die Hegeleistung ist bei einer Sektion des BKPJV zu erbringen und umfasst 50 Stunden. Mindestens 30 Stunden
-sind vor der praktischen Waffenhandhabungs- und Schiessprüfung zu leisten.
-1
-
-2 Die Kandidaten sind nicht verpflichtet, einer Sektion des BKPJV anzugehören. Das Departement trifft über die
-
-Hegeleistung mit dem BKPJV eine Vereinbarung.
-III.
-
-Durchführung
-
-Art.
-
-6
-
-Prüfung
+Gegenstand der Prüfung
+1. Grundsatz
 
 1 Die Prüfung umfasst:
 
@@ -173,41 +114,61 @@ eine Waffen- und Schiessprüfung;
 
 b)
 
-18 eine theoretische Prüfung Wild und Jagd;
+eine theoretische Prüfung Wild und Jagd.
 
-c)
-
-... 19
-
-2 Auf die sprachliche Herkunft des Kandidaten ist Rücksicht zu nehmen.
-3 Für die Prüfungsvorbereitung werden die notwendigen gesetzlichen Erlasse sowie ein Leitfaden abgegeben. Die
-
-entsprechenden Gebühren sind in der Prüfungsgebühr enthalten.
-7 20
+2 Auf die sprachliche Herkunft der Kandidaten ist Rücksicht zu nehmen.
 
 Art.
+
+8
+
+2. Anerkennung bestandener Waffen- und Schiessprüfungen
+
+1 Eine im In- oder Ausland bestandene Waffen- und Schiessprüfung wird anerkannt, sofern die Gleichwertigkeit mit der
+
+Bündner Prüfung hinsichtlich der theoretischen Waffenprüfung sowie der praktischen Waffenhandhabungs- und
+Schiessprüfung gegeben ist.
+2 Das Gesuch um Anerkennung der Waffen- und Schiessprüfung ist schriftlich und mit den entsprechenden Unterlagen
+
+zusammen mit der Anmeldung zur Eignungsprüfung einzureichen. Über die Anerkennung befindet das Amt für Jagd und
+Fischerei.
+Art.
+
+9
 
 Waffen- und Schiessprüfung
 1. Gegenstand der Prüfung
 
-1 Die Waffen- und Schiessprüfung besteht aus einer theoretischen Waffenprüfung und einer praktischen
-
+Die Waffen- und Schiessprüfung besteht aus einer theoretischen Waffenprüfung und einer praktischen
 Waffenhandhabungs- und Schiessprüfung.
-2 … 21
-
 Art.
 
-7a 22
+10
 
 2. Theoretische Waffenprüfung
 
-Die theoretische Waffenprüfung wird schriftlich abgenommen. Sie umfasst die Waffenkunde. Dazu gehören
-insbesondere Kenntnisse über die Waffengesetzgebung und über die Sicherheitsvorschriften sowie Kenntnisse
-bezüglich Jagdwaffen und Jagdmunition inkl. Bestandteile und Funktion, Ballistik, Schiesstechnik, Schussdistanzen und
-Kenntnisse über den Gebrauch von Wildfallen.
+Die theoretische Waffenprüfung wird schriftlich abgenommen. Sie umfasst die Waffenkunde. Gegenstand der Prüfung
+bilden insbesondere Fragen betreffend:
+a)
+
+die Waffengesetzgebung;
+
+b)
+
+die Jagdwaffen und die Jagdmunition einschliesslich Bestandteile, Funktion, Ballistik, Schiesstechnik und
+Schussdistanzen;
+
+c)
+
+die Sicherheitsvorschriften;
+
+d)
+
+den Gebrauch von Wildfallen.
+
 Art.
 
-7b 23
+11
 
 3. Praktische Waffenhandhabungs- und Schiessprüfung
 
@@ -220,22 +181,22 @@ Schiessprüfung zugelassen. Die Durchführung der Schiessprüfung erfolgt durch 
 das Schiessen gilt folgende Regelung:
 a)
 
-Gemsscheibe mit Zehnereinteilung (DJV-4, stehender Gemsbock), Distanz 100 m: 2 Probeschüsse und 6 für die
-Passe zählende Schüsse; 3 Schüsse liegend frei oder aufgelegt, 3 Schüsse sitzend oder kniend frei oder
+Gemsscheibe mit Zehnereinteilung (DJV-4, stehender Gemsbock), Distanz 100 m: 2 Probeschüsse (liegend) und 6
+für die Passe zählende Schüsse; 3 Schüsse liegend frei oder aufgelegt, 3 Schüsse sitzend oder kniend frei oder
 angestrichen; Mindestanforderung 6 Treffer im 8er- bis 10er-Ring (ohne Probeschüsse).
 
 b)
 
 Automatische Kipphasenanlagen gleichen Typs mit drei Kippsegmenten: 2 Probeschüsse und 10 für die Passe
 zählende Schüsse auf den laufenden Hasen; Selbstauslösung und Waffe nach der Selbstauslösung in Anschlag,
-stehend frei; Schrot 3 ½ mm und maximal 36 g, Schiesslucke 5 m, Distanz 30 bis 35 m; Mindestanforderung 7
+stehend frei; Schrot 3½ mm und maximal 36 g, Schiesslucke 5 m, Distanz 30 bis 35 m; Mindestanforderung 7
 Treffer im vorderen oder mittleren Kippfeld (ohne Probeschüsse).
 
 Art.
 
-8
+12
 
-24 4. Zugelassene Waffen
+4. Zugelassene Waffen
 
 1 Für die Prüfung dürfen nur für die Jagd im Kanton Graubünden zugelassene Waffen und Zielvorrichtungen verwendet
 
@@ -245,50 +206,44 @@ werden.
 spezielle Schiesshandschuhe sind nicht gestattet.
 Art.
 
-9 25
+13
 
-Art.
+Prüfung Wild und Jagd
 
-10
+1 Die theoretische Prüfung Wild und Jagd wird von einer Kommission abgenommen, die aus einem Obmann und vier
 
-26 Prüfung Wild und Jagd
-
-27 Die theoretische Prüfung Wild und Jagd wird von einer Kommission, die aus einem Obmann und vier Experten
-besteht, abgenommen. Es werden nur Kandidaten zugelassen, welche bereits an der Waffen- und Schiessprüfung
+Experten besteht. Es werden nur Kandidaten zugelassen, welche bereits an der Waffen- und Schiessprüfung
 teilgenommen haben.
-1
-
 2 Die Prüfung umfasst folgende Fächer:
 
 a)
 
-28 Wild und Umwelt: das Wild in seinem Lebensraum, die Wildtiere als Glieder von Lebensgemeinschaften, die
-
+Wild und Umwelt: Das Wild in seinem Lebensraum, die Wildtiere als Glieder von Lebensgemeinschaften, die
 Wildbestände und ihre Zusammensetzung, die Regulation der Bestände durch die Jagd, die Grundzüge der
 Jagdplanung und die Ökologie der Wildlebensräume.
+
 b)
 
-Wildkunde: jagdbare und geschützte Wildarten, Erkennungsmerkmale, Lebensweise und Fortpflanzung,
-Altersbestimmung, Zuwachs und Abgang, Krankheiten, Fährten- und Spurenkunde.
+Wildkunde: Jagdbare und geschützte Wildarten, Erkennungsmerkmale, Lebensweise und Fortpflanzung,
+Altersbestimmung, Zuwachs und Abgang, Krankheit, Fährten- und Spurenkunde.
 
 c)
 
-29 Jagdkunde und Hege: Aufgabe des Jägers, weidmännische Ausübung der Jagd, Ausrüstung, Jagdmethoden,
-
+Jagdkunde und Hege: Aufgabe des Jägers, weidmännische Ausübung der Jagd, Ausrüstung, Jagdmethoden,
 Ansprechen, Verhalten vor und nach dem Schuss, Nachsuche, Jagdhunde, Aufbrechen und Behandlung des
 erlegten Wildes, Hegemassnahmen, Erhaltung und Pflege der Lebensräume, Wildschadenverhütung.
+
 d)
+
+Gesetzeskunde: Eidgenössische und kantonale Jagdgesetzgebung.
+
 Art.
 
-30 Gesetzeskunde: eidgenössische und kantonale Jagdgesetzgebung.
-
-11 31
+14
 
 Bewertung der theoretischen Prüfungen
 
-1 …
-2 Die theoretischen Prüfungen werden mit folgenden Noten bewertet:
-
+Die theoretischen Prüfungen werden mit folgenden Noten bewertet:
 a)
 
 6 = sehr gut;
@@ -313,27 +268,24 @@ f)
 
 1 = sehr schwach.
 
-3 …
-4 …
-
 Art.
 
-11a 32
+15
 
 Prüfungsanforderungen
 
-1 Die theoretische Waffenprüfung ist bestanden, wenn der Kandidat eine genügende Note erreicht.
+1 Die theoretische Waffenprüfung ist bestanden, wenn der Kandidat mindestens eine genügende Note erreicht.
 2 Die praktische Waffenhandhabungs- und Schiessprüfung ist bestanden, wenn der Kandidat im Fach
 
-Waffenhandhabung eine genügende Note erreicht und zudem bei der Schiessprüfung die minimale Trefferzahl erfüllt.
-3 Die theoretische Prüfung Wild und Jagd ist bestanden, wenn die Durchschnittsnote des Kandidaten mindestens 4
+Waffenhandhabung mindestens eine genügende Note erreicht und zudem bei der Schiessprüfung die minimale
+Trefferzahl erfüllt.
+3 Die theoretische Prüfung Wild und Jagd ist bestanden, wenn der Kandidat eine genügende Durchschnittsnote erreicht
 
-beträgt und kein Fach mit einer Note unter 3 bewertet worden ist.
-4 Die Entscheide der Prüfungskommission, der Prüfungsexperten und des Schiessleiters sind endgültig.
-
+und kein Fach mit einer Note unter 3 bewertet worden ist. Für die Berechnung der Durchschnittsnote zählen die Fächer
+Wild und Umwelt, Wildkunde sowie Jagdkunde und Hege doppelt und das Fach Gesetzeskunde einfach.
 Art.
 
-12 33
+16
 
 Wiederholung der Prüfungen
 
@@ -341,77 +293,49 @@ Wiederholung der Prüfungen
 
 Termin wiederholt werden. Zur Schiessprüfung werden die Kandidaten überdies am Prüfungstag ein zweites Mal
 zugelassen.
-
 2 Die theoretische Prüfung Wild und Jagd kann im darauf folgenden Jahr wiederholt werden.
 
 Art.
 
-13
+17
 
 Jagdpatentbüchlein
 
 Kandidaten, welche die Prüfung bestanden haben, erhalten das Jagdpatentbüchlein.
 Art.
 
-14 34
+18
 
+Ausschluss von den Prüfungen
+
+Kandidaten, die den ordnungsgemässen Ablauf der Prüfung stören oder unerlaubte Hilfsmittel benutzen, können durch
+die Prüfungskommission, die Prüfungsexperten oder den Schiessleiter von weiteren Prüfungen ausgeschlossen werden.
 Art.
 
-15
-
-1
-
-Ausschluss
-
-35 Kandidaten, die den ordnungsgemässen Ablauf der Prüfung stören oder unerlaubte Hilfsmittel benutzen, können
-
-durch die Prüfungskommission, die Prüfungsexperten oder den Schiessleiter von weiteren Prüfungen ausgeschlossen
-werden.
-2 In besonders schweren Fällen wird der Kandidat für die Dauer von bis zu fünf Jahren durch das zuständige
-
-Departement von weiteren Prüfungen ausgeschlossen.
-Art.
-
-16
+19
 
 Versicherung
 
 Personen, welche bei der Prüfung mitwirken, sowie die Prüfungskandidaten sind für die Dauer der Prüfung durch den
 Kanton gegen Unfall und Haftpflicht zu versichern.
-Schlussbestimmungen 36
+III.
 
-IV.
-Art.
-
-17
-
-Rechtsschutz
-
-1 Verfügungen des Amtes für Jagd und Fischerei können gemäss Artikel 15 ff. des Gesetzes über das Verfahren in
-
-Verwaltungs- und Verfassungssachen (VVG) mit Beschwerde beim Bau-, Verkehrs- und Forstdepartement angefochten
-werden.
-2
-
-37 Verfügungen des Departementes können mit Rekurs an das Verwaltungsgericht weitergezogen werden.
-
-V. 38
-Art.
-
-18 39
+Schlussbestimmungen
 
 Art.
 
-19 40
+20
 
-Inkrafttreten und Übergangsbestimmungen
+Aufhebung bisherigen Rechts
 
-1 Diese Verordnung ersetzt diejenige vom 27. Oktober 1980 41 und tritt am 1. Mai 1990 in Kraft.
-2 ... 42
-3 ...
+Die Verordnung über die Eignungsprüfung für Jäger vom 19. März 1990 3 wird aufgehoben.
+Art.
 
-43
+21
 
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juni 2007 in Kraft.
 Endnoten
 1
 
@@ -419,174 +343,8 @@ BR 740.000
 
 2
 
-Fassung gemäss RB vom 18. Juni 2001
+BR 740.000
 
 3
 
-Einfügung gemäss RB vom 18. Juni 2001
-
-4
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-5
-
-Fassung gemäss RB vom 18. Juni 2001
-
-6
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-7
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-8
-
-Fassung bzw. Aufhebung gemäss RB vom 18. Juni 2001
-
-9
-
-Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im Zusammenhang mit der
-Reorganisation und der Neuunterstellung des Amtes für Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1.
-Januar 2005 in Kraft
-
-10
-
-Einfügung gemäss RB vom 17. Dezember 1996
-
-11
-
-Fassung gemäss RB vom 18. Juni 2001
-
-12
-
-Fassung der Absätze 1 und 2 sowie Einfügung der Absätze 3 und 4 gemäss RB vom 11. Januar 2005; tritt am 1.
-Februar 2005 in Kraft
-
-13
-
-Einfügung gemäss RB vom 17. Dezember 1996
-
-14
-
-Aufgehoben gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-15
-
-BR 740.000
-
-16
-
-Fassung gemäss RB vom 18. Juni 2001
-
-17
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-18
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-19
-
-Aufhebung gemäss RB vom 18. Juni 2001
-
-20
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-21
-
-Aufgehoben gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-22
-
-Einfügung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-23
-
-Einfügung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-24
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-25
-
-Aufgehoben gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-26
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-27
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-28
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-29
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-30
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-31
-
-Fassung von Absatz 2 und Aufhebung der Absätze 1, 3 und 4 gemäss RB vom 11. Januar 2005; tritt am 1. Februar
-2005 in Kraft
-
-32
-
-Einfügung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-33
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-34
-
-Aufgehoben gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-35
-
-Fassung gemäss RB vom 11. Januar 2005; tritt am 1. Februar 2005 in Kraft
-
-36
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-37
-
-Fassung gemäss Revision durch Art.1 Ziff. 13 der Verordnung über die Anpassung regierungsrätlicher Erlasse an Art.
-6 Ziff. 1 EMRK und Art. 98a OG vom 13. Februar 1996; AGS 1996, 3565; rückwirkend auf den 1. Januar 1996 in Kraft
-getreten; im KA vom 23. Februar 1996 publiziert
-
-38
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-39
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-40
-
-Bisher Art. 18, gemäss RB vom 17. Dezember 1996 neu Art. 19
-
-41
-
-AGS 1980, 740
-
-42
-
-Aufgehoben gemäss RB vom 17. Dezember 1996
-
-43
-
-Aufgehoben gemäss RB vom 17. Dezember 1996
+AGS 1990, 2283 und Änderungen gemäss AGS 1996, 3778; AGS 1998, 4288; AGS 1999, 4485 und AGS KA 2001, 2050
