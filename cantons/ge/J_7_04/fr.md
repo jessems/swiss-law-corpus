@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 7 04"
 title: "Loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/169666/fr"
+version: "2007-06-01"
+source: "https://www.lexfind.ch/tolv/169668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30875"
 format: "pdf"
 ---
 
 Loi relative à l'office cantonal des assurances
 sociales
+(LOCAS)
 
 J 7 04
 
@@ -39,10 +40,10 @@ patrimoine, et les ressources financières et matérielles propres de la caisse 
 6 L'OCAS couvre par ses propres moyens les dépenses qu'il occasionne. Certaines dépenses de l'OCAS sont proportionnellement mises à la charge des établissements qu'il regroupe
 et sont couvertes de la manière suivante :
 a) pour la caisse de compensation, pour autant que ces dépenses ne résultent pas de l'exécution de tâches relevant du canton, par les contributions et subventions selon la loi
-fédérale sur l'assurance vieillesse et survivants du 20 décembre 1946 (ci-après : LAVS);
+fédérale sur l'assurance vieillesse et survivants, du 20 décembre 1946 (ci-après : LAVS);
 b) pour l'office AI, par des imputations de frais de fonctionnement sur les comptes de l'AI; ces frais ne sont admis que dans la mesure où ils sont justifiés par une gestion
-rationnelle de l'AI et ont été reconnus par l'autorité fédérale de surveillance selon les articles 67 de la loi fédérale sur l'assurance invalidité du 19 juin 1959 (ci-après : LAI) et 93bis
-RAI;
+rationnelle de l'AI et ont été reconnus par l'autorité fédérale de surveillance selon les articles 67 de la loi fédérale sur l'assurance invalidité, du 19 juin 1959 (ci-après : LAI), et
+93bis RAI;
 c) par la rémunération des mandataires pour des tâches qui lui sont confiées.
 Art. 3 Organes
 Les organes de l'OCAS sont :
@@ -98,8 +99,8 @@ délibérer valablement, quel que soit le nombre des administrateurs présents.
 5 Les décisions sont prises à la majorité des administrateurs présents, le président ne prenant pas part au vote. En cas d'égalité, le président départage.
 6 Les délibérations du conseil d'administration sont constatées par des procès-verbaux, avec mention des administrateurs présents.
 7 Le bureau se réunit aussi souvent que nécessaire pour la bonne marche de l'OCAS et l'exécution des affaires dont il est chargé.
-Art. 8 Direction de l'OCAS
 
+Art. 8 Direction de l'OCAS
 1 Le directeur a notamment les compétences suivantes :
 a) la coordination des assurances sociales confiées à l'OCAS;
 b) la direction et la gestion des services administratifs communs de l'OCAS.
@@ -178,9 +179,9 @@ Art. 22 Constitution, surveillance et rattachement
 4 Les principes de fonctionnement de l'office sont fixés par un règlement du Conseil d'Etat, approuvé par la Confédération.
 Art. 23 Attributions
 1 L'office accomplit les tâches qui lui sont confiées par la Confédération. Ses attributions sont notamment les suivantes :
+
 a) examiner si les conditions générales d'assurance sont remplies;
 b) examiner si le requérant peut bénéficier d'une réadaptation, pourvoir à l'orientation professionnelle et à la recherche d'emploi;
-
 c) déterminer les mesures de réadaptation et en surveiller l'exécution;
 d) évaluer l'invalidité et l'impotence;
 e) prendre les décisions relatives aux prestations;
@@ -201,8 +202,8 @@ Art. 26 Financement
 
 Chapitre IV Voies de droit et contentieux
 Art. 27(2) Opposition
-1 Les décisions prises par la caisse ou par l'office peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à
-l'exception des décisions d'ordonnancement de la procédure.
+1 Les décisions prises par la caisse peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des
+décisions d'ordonnancement de la procédure. (5)
 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure.
 3 La procédure d'opposition est gratuite.
 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut
@@ -255,6 +256,7 @@ b) par la suite tous les cinq ans. (3)
 2 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 Art. 35 Clause abrogatoire
 Les articles 1 à 16 et 21 à 26 de la loi d'application de la loi fédérale sur l'assurance vieillesse et survivants du 13 décembre 1947, et la loi relative à l'office cantonal de l'assuranceinvalidité, du 10 juin 1993, sont abrogés.
+
 Art. 36 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
@@ -282,9 +284,11 @@ Entrée en vigueur
 
 17.12.2004
 21.04.2005
+23.02.2007
 
 01.01.2005
 01.07.2005
+01.06.2007
 
 Modifications :
 1. n.t. : 27
@@ -293,5 +297,4 @@ n.t. : 11/1, 21, 25, 27, 29/2-3, 30/2, 31;
 a. : 20
 3. n.t. : 34/1
 4. n.t. : 13/f
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : 27/1
