@@ -4,20 +4,20 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070501-it-pdf-a.pdf"
+version: "2007-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070605/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070605-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.16
 Ordinanza
 che istituisce provvedimenti nei confronti della Liberia
-del 19 gennaio 2005 (Stato 1° maggio 2007)
+del 19 gennaio 2005 (Stato 5 giugno 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
-in esecuzione delle risoluzioni 1521 (2003), 1532 (2004), 1579 (2004), 1683 (2006) e
-1689 (2006)2 del Consiglio di sicurezza delle Nazioni Unite,3
+in esecuzione delle risoluzioni 1521 (2003), 1532 (2004), 1579 (2004), 1683 (2006),
+1689 (2006) e 1753 (2007)2 del Consiglio di sicurezza delle Nazioni Unite,3
 ordina:
 
 Sezione 1: Misure coercitive
@@ -56,11 +56,11 @@ RU 2005 313
 1
 RS 946.231
 2
-S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006) e
-S/RES/1689 (2006); consultabili sul seguente sito ONU:
+S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006),
+S/RES/1689 (2006) e S/RES/1753; consultabili sul seguente sito ONU:
 www.un.org/documents/scres.htm
 3
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
+Nuovo testo giusta il n. I dell’O del 30 mag. 2007 (RU 2007 2425).
 4
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
@@ -136,17 +136,9 @@ RS 514.51
 
 Provvedimenti nei confronti della Liberia
 
-Art. 48
-
 946.231.16
 
-Divieto di importazione e di transito di diamanti grezzi
-
-Sono vietati l’importazione e il transito, nonché il magazzinaggio in depositi doganali
-aperti, in depositi di merci di gran consumo e in depositi franchi doganali o l’uscita da
-depositi doganali aperti, da depositi di merci di gran consumo e da depositi franchi
-doganali di diamanti grezzi provenienti direttamente o indirettamente dalla Liberia, a
-prescindere dal loro Paese d’origine.
+Art. 48
 Art. 59
 Art. 6
 
@@ -165,7 +157,7 @@ Art. 7
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 2 e 4.10
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.10
 2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di
 
 transito di cui all’articolo 6.
@@ -187,32 +179,33 @@ SECO.
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
-
-8
-9
-10
-
-Nuovo testo giusta il n. 67 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-Abrogato dal n. I dell’O del 15 nov. 2006 (RU 2006 4687).
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
-
-3
-
-946.231.16
 Art. 9
-
-Commercio con l’estero
 
 Disposizioni penali
 
-1 Chiunque viola gli articoli 1, 2, 4 o 6 della presente ordinanza è punito conforme-
+1 Chiunque viola gli articoli 1, 2 o 6 della presente ordinanza è punito conformemente
 
-mente all’articolo 9 LEmb.11
+all’articolo 9 LEmb.11
 2 Chiunque
 
 viola l’articolo 8 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
+
+8
+9
+10
+11
+
+Abrogato dal n. I dell’O del 30 mag. 2007 (RU 2007 2425).
+Abrogato dal n. I dell’O del 15 nov. 2006 (RU 2006 4687).
+Nuovo testo giusta il n. I dell’O del 30 mag. 2007 (RU 2007 2425).
+Nuovo testo giusta il n. I dell’O del 30 mag. 2007 (RU 2007 2425).
+
+3
+
+946.231.16
+
+Commercio con l’estero
 
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
@@ -231,12 +224,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 gennaio 2005.
 
-11
 12
 
 4
 
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
 [RU 2001 1686, 2002 3964, 2003 2185 2186]
 
 Viktor
