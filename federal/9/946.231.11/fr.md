@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070501-fr-pdf-a.pdf"
+version: "2007-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070605-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 1er mai 2007)
+du 29 novembre 2002 (Etat le 5 juin 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -72,7 +72,7 @@ RS 946.231
 2
 FF 2003 3333
 3
-Nouvelle teneur selon le ch. 66 de l'annexe 4 à l'O du 1er nov. 2006 sur les douanes, en
+Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RS 631.01).
 4
 RS 632.10 annexe
@@ -147,9 +147,9 @@ Les prescriptions applicables à l’importation et à l’exportation s’appli
 
 2
 
-Nouvelle teneur selon le ch. 66 de l'annexe 4 à l'O du 1er nov. 2006 sur les douanes, en
+Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. 66 de l'annexe 4 à l'O du 1er nov. 2006 sur les douanes, en
+Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RS 631.01).
 
 946.231.11
@@ -212,9 +212,9 @@ Art. 5
 8
 9
 
-Nouvelle teneur selon le ch. 66 de l'annexe 4 à l'O du 1er nov. 2006 sur les douanes, en
+Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. 66 de l'annexe 4 à l'O du 1er nov. 2006 sur les douanes, en
+Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RS 631.01).
 [RO 1999 151, 2000 187 art. 21 ch. 14, 2001 3583, 2002 1947 3957. RO 2003 133]
 
@@ -274,11 +274,12 @@ Guyana
 Inde
 Indonésie
 Israël
-
 Japon
+
 Laos
 Lesotho
 Liban
+Libéria
 Malaisie
 Maurice
 Namibie
@@ -308,7 +309,8 @@ jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 20
 (RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075),
 du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juillet 2004
 (RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699), du
-28 nov. 2006 (RO 2006 4865) et du 19 fév. 2007 (RO 2007 509).
+28 nov. 2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509) et du 24 mai 2007
+(RO 2007 2423).
 
 5
 
