@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070501-it-pdf-a.pdf"
+version: "2007-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070605/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070605-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 1° maggio 2007)
+del 29 novembre 2002 (Stato 5 giugno 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -78,7 +78,7 @@ RS 946.231
 2
 FF 2003 3214
 3
-Nuovo testo giusta il n. 66 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 66 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 4
 RS 632.10, All.
@@ -158,9 +158,9 @@ di gran consumo e da depositi franchi doganali.
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
 modifica è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. 66 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 66 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 66 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 66 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 
 946.231.11
@@ -220,9 +220,9 @@ Art. 2a
 10
 11
 
-Nuovo testo giusta il n. 66 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 66 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 66 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 66 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 [RU 1999 151, 2000 187 art. 21 n. 14, 2001 3583, 2002 1947 3957. RU 2003 133]
 RS 946.209. Questo art. è ora abrogato.
@@ -278,6 +278,7 @@ Laos
 Lesotho
 Libano
 
+Liberia
 Malaysia
 Mauritius
 Namibia
@@ -309,8 +310,9 @@ Nuovo testo giusta il n. 1 dell’O del DFE del 20 mag. 2003 (RU 2003 1200). Agg
 dal n. I delle O del DFE del 28 ago. 2003 (RU 2003 3260), del 22 set. 2003 (RU 2003
 3493), del 20 ott. 2003 (RU 2003 3771), del 13 nov. 2003 (RU 2003 4075), del
 4 mag. 2004 (RU 2004 2415), del 30 giu. 2004 (RU 2004 3387), del 13 lug. 2004
-(RU 2004 3449), del 15 ago. 2005 (RU 2005 4389), del 28 set. 2005 (RU 2005 4699) e
-del 28 nov. 2006 (RU 2006 4865) e del 19 feb. 2007 (RU 2007 509).
+(RU 2004 3449), del 15 ago. 2005 (RU 2005 4389), del 28 set. 2005 (RU 2005 4699),
+del 28 nov. 2006 (RU 2006 4865), del 19 feb. 2007 (RU 2007 509) e del 24 mag. 2007
+(RU 2007 2423).
 
 5
 
