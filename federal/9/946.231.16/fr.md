@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070501-fr-pdf-a.pdf"
+version: "2007-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070605-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 1er mai 2007)
+du 19 janvier 2005 (Etat le 5 juin 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
-vu les résolutions 1521 (2003), 1532 (2004), 1579 (2004), 1683 (2006) et
-1689 (2006)2 du Conseil de sécurité des Nations Unies,3
+vu les résolutions 1521 (2003), 1532 (2004), 1579 (2004), 1683 (2006),
+1689 (2006) et 1753 (2007)2 du Conseil de sécurité des Nations Unies,3
 arrête:
 
 Section 1
@@ -62,11 +62,11 @@ RO 2005 313
 1
 RS 946.231
 2
-S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006) et
-S/RES/1689 (2006); accessibles sur le site de l’ONU à l’adresse:
-www.un.org/french/documents/scres.htm
+S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006),
+S/RES/1689 (2006) et S/RES/1753 (2007); accessibles sur le site de l’ONU à l’adresse:
+www.un.org/french/documents/scres.htm.
 3
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
+Nouvelle teneur selon le ch. I de l'O du 30 mai 2007 (RO 2007 2425).
 4
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
 
@@ -142,14 +142,9 @@ RS 514.51
 
 Mesures à l'encontre du Libéria
 
-Art. 47
-
 946.231.16
 
-Interdiction d’importation et de transit de diamants bruts
-
-L’importation, le transit, la mise en entrepôt douanier ouvert, en entrepôt de marchandises de grande consommation ou en dépôt franc sous douane ainsi que la sortie
-d’un de ceux-ci de diamants bruts provenant directement ou indirectement du Libéria, indépendamment de leur pays d’origine, sont interdits.
+Art. 47
 Art. 58
 Art. 6
 
@@ -171,7 +166,7 @@ Art. 7
 
 Contrôle et exécution
 
-1 Le SECO surveille l’exécution des mesures de coercition au sens des art. 1, 2 et 4.9
+1 Le SECO surveille l’exécution des mesures de coercition au sens des art. 1 et 2.9
 2 L’Office fédéral des migrations surveille l’exécution de l’interdiction d’entrée et
 
 de transit selon l’art. 6.
@@ -190,30 +185,33 @@ coup du gel selon l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
+Art. 9
+
+Dispositions pénales
+
+1 Quiconque viole les dispositions des art. 1, 2 ou 6 est puni conformément à l’art. 9
+
+LEmb.10
+2 Quiconque viole les dispositions de l’art. 8 est puni conformément à l’art. 10
+
+LEmb.
 
 7
 8
 9
+10
 
-Nouvelle teneur selon le ch. 67 de l'annexe 4 à l'O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.01).
+Abrogé par le ch. I de l'O du 30 mai 2007 (RO 2007 2425).
 Abrogé par le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
+Nouvelle teneur selon le ch. I de l'O du 30 mai 2007 (RO 2007 2425).
+Nouvelle teneur selon le ch. I de l'O du 30 mai 2007 (RO 2007 2425).
 
 3
 
 946.231.16
-Art. 9
 
 Commerce extérieur
 
-Dispositions pénales
-
-1 Quiconque viole les dispositions des art. 1, 2, 4 ou 6 est puni conformément à
-
-l’art. 9 LEmb.10
-2 Quiconque viole les dispositions de l’art. 8 est puni conformément à l’art. 10
-LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
@@ -234,12 +232,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 janvier 2005.
 
-10
 11
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
 [RO 2001 1686, 2002 3964, 2003 2185 2186]
 
 Viktor

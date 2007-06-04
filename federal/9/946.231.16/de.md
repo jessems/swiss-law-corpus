@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070501-de-pdf-a.pdf"
+version: "2007-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070605/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070605-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 1. Mai 2007)
+vom 19. Januar 2005 (Stand am 5. Juni 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
-in Ausführung der Resolutionen 1521 (2003), 1532 (2004), 1579 (2004),
-1683 (2006) und 1689 (2006)2 des Sicherheitsrats der Vereinten Nationen,3
+in Ausführung der Resolutionen 1521 (2003), 1532 (2004), 1579 (2004), 1683
+(2006), 1689 (2006) und 1753 (2007)2 des Sicherheitsrats der Vereinten Nationen,3
 verordnet:
 
 1. Abschnitt: Zwangsmassnahmen
@@ -42,9 +42,8 @@ a.
 
 zur ausschliesslichen Verwendung durch die Mission der Vereinten Nationen in Liberia (UNMIL);
 
-b.5 zur ausschliesslichen Verwendung durch Angehörige der Polizei- und
-Sicherheitskräfte der Regierung Liberias, die seit Mandatsbeginn der
-UNMIL im Oktober 2003 überprüft und ausgebildet worden sind;
+b.5 zur ausschliesslichen Verwendung durch Angehörige der Polizei- und Sicherheitskräfte der Regierung Liberias, die seit Mandatsbeginn der UNMIL
+im Oktober 2003 überprüft und ausgebildet worden sind;
 c.
 
 für die Lieferung nichtletalen militärischen Geräts, das ausschliesslich für
@@ -54,11 +53,11 @@ AS 2005 313
 1
 SR 946.231
 2
-S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006) und
-S/RES/1689 (2006); abrufbar unter folgender Internet-Adresse der UNO:
-www.un.org/documents/scres.htm
+S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006),
+S/RES/1689 (2006) und S/RES/1753 (2007); abrufbar unter folgender Internet-Adresse
+der UNO: www.un.org/documents/scres.htm
 3
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
+Fassung gemäss Ziff. I der V vom 30. Mai 2007 (AS 2007 2425).
 4
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
 5
@@ -89,7 +88,7 @@ befinden, sind gesperrt.
 2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
-Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
+Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 3 Ausnahmsweise kann das SECO nach Rücksprache mit den zuständigen Stellen
 
 des EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten
@@ -141,10 +140,6 @@ zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
 Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 
 Art. 48
-
-Ein- und Durchfuhrverbot für Rohdiamanten
-
-Die Ein- und Durchfuhr sowie die Ein- und Auslagerung in und aus offenen Zolllagern, Lagern für Massengüter und Zollfreilagern von Rohdiamanten, die, unabhängig von deren Ursprung, direkt oder indirekt aus Liberia stammen, sind verboten.
 Art. 59
 Art. 6
 
@@ -163,9 +158,9 @@ Art. 7
 
 Kontrolle und Vollzug
 
-1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1, 2
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
 
-und 4.10
+und 2.10
 2 Das Bundesamt für Migration überwacht den Vollzug des Ein- und Durchreisever-
 
 bots nach Artikel 6.
@@ -174,22 +169,7 @@ bots nach Artikel 6.
 
 rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
 Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
-
-8
-9
-10
-
-Fassung gemäss Anhang 4 Ziff. 67 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Aufgehoben durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
-
-3
-
-946.231.16
 Art. 8
-
-Aussenhandel
 
 Meldepflichten
 
@@ -197,6 +177,21 @@ Meldepflichten
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+
+8
+9
+10
+
+Aufgehoben durch Ziff. I der V vom 30. Mai 2007 (AS 2007 2425).
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
+Fassung gemäss Ziff. I der V vom 30. Mai 2007 (AS 2007 2425).
+
+3
+
+946.231.16
+
+Aussenhandel
+
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
@@ -204,7 +199,7 @@ Art. 9
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.11
+1 Wer gegen Artikel 1, 2 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.11
 2 Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
@@ -227,7 +222,7 @@ Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 
 4
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
+Fassung gemäss Ziff. I der V vom 30. Mai 2007 (AS 2007 2425).
 [AS 2001 1686, 2002 3964, 2003 2185 2186]
 
 Viktor
@@ -2022,8 +2017,7 @@ Samih
 Victoria
 
 10 August 1957
-Citizenship:
-Ukrainian
+Citizenship: Ukrainian
 c/o CET Aviation,
 P.O. Box 932-20C,
 Ajman, UAE
@@ -2235,8 +2229,7 @@ Passport: 002414
 valid 20/06/01-19/06/03
 Name: Ameri AL JAWAD
 DOB: 18 OCT 1963
-POB: Ganta, Nimba
-County
+POB: Ganta, Nimba County
 
 PASSPORT/
 IDENTIFYING INFORMATION
