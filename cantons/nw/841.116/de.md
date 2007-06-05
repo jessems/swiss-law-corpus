@@ -1,16 +1,16 @@
 ---
 jurisdiction: "NW"
 number: "841.116"
-title: "Jagdbetriebsvorschriften 2006"
+title: "Jagdbetriebsvorschriften 2007"
 lang: "de"
-version: "2006-06-13"
-source: "https://www.lexfind.ch/tolv/63582/de"
+version: "2007-06-06"
+source: "https://www.lexfind.ch/tolv/63584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12126"
 format: "pdf"
 ---
 
-841.116 Jagdbetriebsvorschriften 2006
-vom 13. Juni 2006 1
+841.116 Jagdbetriebsvorschriften 2007
+vom 29. Mai 2007 1
 Der Regierungsrat von Nidwalden,
 gestützt auf § 3 Abs. 2 Ziff. 5 der Vollziehungsverordnung vom 2. Dezember 1992 zum Einführungsgesetz zur
 Bundesgesetzgebung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonale Jagdverordnung) 2 ,
@@ -25,16 +25,16 @@ Anmeldetermin für den Jagdlehrgang
 
 Ein Jagdlehrgang findet alle zwei Jahre statt. Er beginnt jeweils anfangs Mai und dauert ein Jahr. Der nächste
 Jagdlehrgang wird im Jahr 2008 durchgeführt. Wer an diesem Jagdlehrgang teilnehmen will, hat sich bis am 15. März
-2008 auf amtlichem Formular beim Amt für Justiz, Jagd und Fischerei anzumelden.
+2008 auf amtlichem Formular beim Amt für Justiz, Jagd und Fischerei, anzumelden.
 § 2
 
 Anmeldetermin für die Jagdprüfung
 
 1 Eine Jagdprüfung findet bei Bedarf jährlich statt. Wer die Jagdprüfung ablegen will (Teilnehmer des laufenden
 Lehrganges ausgenommen), hat sich bis zum 31. Dezember 2007 auf amtlichem Formular beim Amt für Justiz, Jagd und
-Fischerei anzumelden. Der Anmeldung ist die Bestätigung über den absolvierten Jagdlehrgang beizulegen.
+Fischerei, anzumelden. Der Anmeldung ist die Bestätigung über den absolvierten Jagdlehrgang beizulegen.
 2 Die Anmeldung gilt nur dann als fristgerecht eingereicht, wenn die Gebühr bis zum 31. Dezember 2007 dem Amt für
-Justiz, Jagd und Fischerei (Postkonto 60-45-7) überwiesen worden ist.
+Justiz, Jagd und Fischerei (Postkonto 60-45-7), überwiesen worden ist.
 
 § 3
 
@@ -61,7 +61,7 @@ Jagdfähigkeitsausweis;
 
 2.
 
-Nachweis der Haftpflichtversicherung mit einer Deckungssumme je Schadenfall von mindestens Fr. 2’000’000.– für
+Nachweis der Haftpflichtversicherung mit einer Deckungssumme je Schadenfall von mindestens Fr. 2’000’000.- für
 Personen- und Sachschäden.
 
 2 Bewerber, die nicht im Besitze des Jagdfähigkeitsausweises des Kantons Nidwalden sind, haben dem Gesuch eine
@@ -71,7 +71,7 @@ Passfoto beizulegen.
 
 Kontrolle
 
-1 Das Amt für Justiz, Jagd und Fischerei prüft bei jedem Bewerber:
+1 Das Amt für Justiz, Jagd und Fischerei, prüft bei jedem Bewerber:
 
 1.
 
@@ -91,8 +91,8 @@ den Haftpflichtversicherungsausweis.
 
 Duplikat
 
-Bewerber, die ihren Jagdfähigkeitsausweis verloren haben, sind verpflichtet, beim Amt für Justiz, Jagd und Fischerei
-rechtzeitig die Ausfertigung eines Duplikates zu verlangen; für jedes Duplikat wird eine Gebühr von Fr. 30.– erhoben.
+Bewerber, die ihren Jagdfähigkeitsausweis verloren haben, sind verpflichtet, beim Amt für Justiz, Jagd und Fischerei,
+rechtzeitig die Ausfertigung eines Duplikates zu verlangen. Für jedes Duplikat wird eine Gebühr von Fr. 30.- erhoben.
 § 7
 
 Zustellung von Jagdpatent und Beilagen
@@ -112,7 +112,7 @@ Wildmarken werden nicht ersetzt.
 Reduzierte Abgabe von Hochjagdpatenten
 
 1 Zur Beruhigung des Jagdbetriebes wird die Zahl der Hochjagdpatente beschränkt.
-2 Im Jahre 2006 erhalten nur Bewerber mit einem geraden Geburtsjahr ein Hochjagdpatent.
+2 Im Jahre 2007 erhalten nur Bewerber mit einem ungeraden Geburtsjahr ein Hochjagdpatent.
 
 § 10
 
@@ -123,73 +123,91 @@ Die Patentgebühren betragen:
 
 Hochjagd:
 
-2.
-
-–
+-
 
 Kantonseinwohner
 
-Fr. 400.–
+Fr.
 
-–
+400.-
+
+-
 
 für Bewohner anderer Kantone
 
-Fr. 1700.–
+Fr.
 
-–
+1700.-
+
+-
 
 für Personen ohne Wohnsitz in der Schweiz
 
-Fr. 2200.–
+Fr.
+
+2200.-
+
+2.
 
 Niederjagd:
 
-3.
-
-–
+-
 
 für Kantonseinwohner ohne Hochjagdpatent
 
-Fr. 300.–
+Fr.
 
-–
+300.-
+
+-
 
 für Kantonseinwohner mit Hochjagdpatent
 
-Fr. 270.–
+Fr.
 
-–
+270.-
 
-für Bewohner anderer Kantone ohne Hochjagdpatent Fr. 1650.–
+-
 
-–
-
-für Bewohner anderer Kantone mit Hochjagdpatent
-
-Fr. 1620.–
-
-–
-
-für Personen ohne Wohnsitz in der Schweiz und
-ohne Hochjagdpatent
-
-Fr. 2150.–
-
-–
-
-für Personen ohne Wohnsitz in der Schweiz mit
-Hochjagdpatent
-
-Fr. 2120.–
-
-Winterjagd
-
-§ 11
+für Bewohner anderer Kantone ohne Hochjagdpatent
 
 Fr.
 
-50.–
+1650.-
+
+-
+
+für Bewohner anderer Kantone mit Hochjagdpatent
+
+Fr.
+
+1620.-
+
+-
+
+für Personen ohne Wohnsitz in der Schweiz und ohne Hochjagdpatent
+
+Fr.
+
+2150.-
+
+-
+
+für Personen ohne Wohnsitz in der Schweiz mit Hochjagdpatent
+
+Fr.
+
+2120.-
+
+3.
+
+Winterjagd
+
+Fr.
+
+50.-
+
+§ 11
 
 Markierung von erlegtem Wild
 
@@ -203,59 +221,60 @@ Wildkontrolle, Kontrollstellen
 2 Amtliche Kontrollstellen und Kontrollorgane sind:
 
 Stans, Kreuzstrasse, Polizeigebäude, Autowaschgarage:
-–
+-
 
 Fluri Edi, Frohheim, 6372 Ennetmoos
 
-–
+-
 
 Hermann Hans Jost, Rotzbergstrasse 20, 6362 Stansstad
 
-–
+-
 
 Liem Alfred, Archisrüti, 6382 Büren
 
-–
+-
 
 Lussi Fredi, Huob, 6370 Oberdorf
 
-–
+-
 
 Lussi Peter, Buochserstrasse 14, 6370 Stans
 
-–
+-
 
 Mathis Walter, Sonnmattstrasse 6, 6370 Oberdorf
 
-–
+-
 
 Rohrer Karl, Riedstrasse 24, 6362 Stansstad
 
-–
+-
 
 Schneider Beat, Seestrasse 112, 6052 Hergiswil
 
 Beckenried, Stall Hostatt, Oberdorf:
-–
+
+-
 
 Gander Adolf, Nidertistrasse 16, 6375 Beckenried
 
-–
+-
 
 Murer Andreas, Seestrasse 4, 6375 Beckenried
 
 Hergiswil, Gemeindewerkhof, Werkhofstrasse 4:
-–
+-
 
 Mathis Robert, Idyllweg 2, 6052 Hergiswil
 
 Wolfenschiessen, Sommerau:
-–
+-
 
 Christen August, Sommerau, 6386 Wolfenschiessen
 
 Oberrickenbach, Jägerheim:
-–
+-
 
 Mathis Adolf, Jägerheim, 6387 Oberrickenbach
 
@@ -268,13 +287,13 @@ Kontrollzeiten
 
 1 Als Kontrollzeiten gelten:
 
-–
+-
 
 Hochjagd
 
 20.00 bis 21.00 Uhr
 
-–
+-
 
 Niederjagd
 
@@ -293,80 +312,77 @@ Als Jagdzeiten werden bestimmt:
 
 2.
 
+3.
+
 Hochjagd:
-–
+-
 
 Rotwild
 
-4. September bis 30. September
+3. September bis 29. September
 
-–
+-
 
 Gämse
 
-4. September bis 30. September
+3. September bis 29. September
 
-–
+-
 
 Murmeltier
 
-4. September bis 30. September
+3. September bis 29. September
 
-–
+-
 
 Fuchs
 
-4. September bis 30. September
-(ohne Passjagd)
-
 Niederjagd:
-–
+-
 
 Reh
 
-16. Oktober bis 04. November
+15. Oktober bis 03. November
 
-–
+-
 
 Schneehase
 
-16. Oktober bis 30. November
+15. Oktober bis 30. November
 
-–
+- Haarraubwild und
+Raubzeug
 
-Haarraubwild und Raubzeug
+15. Oktober bis 31. Dezember
 
-16. Oktober bis 31. Dezember
+-
 
-–
+15. Oktober bis 15. Dezember
 
 übrige jagdbare Tiere
 
-16. Oktober bis 15. Dezember
-
-3.
-
-Regulationsjagd auf Rotwild
+Regulationsjagd auf
+Rotwild
 
 4.
 
+3. September bis 29. September (ohne
+Passjagd)
+
 Winterjagd:
 
-Sofern die festgelegten Abschüsse von
-Rotwild (Kahlwild) auf der Hochjagd nicht
-annähernd erreicht werden, kann die
-Justiz- und Sicherheitsdirektion im
-November/Dezember in definierten
-Gebieten eine Regulationsjagd anordnen.
-Die betreffenden Vorschriften werden im
-Amtsblatt publiziert.
+Sofern die festgelegten Abschüsse von Rotwild
+(Kahlwild) auf der Hochjagd nicht annähernd
+erreicht werden, kann die Justiz- und
+Sicherheitsdirektion im November/Dezember in
+definierten Gebieten eine Regulationsjagd
+anordnen. Die betreffenden Vorschriften werden
+im Amtsblatt publiziert.
 
-–
-
+- Haarraubwild (ohne
+Dachs) Raubzeug und
+Wasserwild
 § 15
-
-Haarraubwild (ohne Dachs)
-Raubzeug und Wasserwild
 
 2. Januar bis 31. Januar
 
@@ -399,7 +415,7 @@ Schussabgabe zur Nachtzeit erlaubt.
 
 Schontag
 
-Während der Niederjagd, in der Zeit vom 15. Oktober bis 04. November, ist der Mittwoch Schontag mit totalem
+Während der Niederjagd, in der Zeit vom 15. Oktober bis 03. November, ist der Mittwoch Schontag mit totalem
 Jagdverbot.
 § 17
 
@@ -411,7 +427,7 @@ In den nachgenannten Gebieten ist jede Ausübung der Jagd verboten:
 
 Eidgenössischer Jagdbannbezirk Huetstock
 Grenzen: Von der Storegg (P. 1742) in gerader Richtung hinunter bis zur Kreuzung des Weges über den
-Luterseebach (Bachbett) und diesem entlang zur Engelbergeraa; der Engelbergeraa entlang aufwärts bis zur
+Luterseebach (Bachbett) und diesem entlang zur Engelbergeraa; der Engelbergeraa entlang auf-wärts bis zur
 Einmündung des Trüebenbaches und der Kantonsgrenze folgend über Bitzistock (P. 1895), den Laubersgrat
 (P.2449.9), Rotstöckli bis zum Jochstock (P.2563.5) und hinunter zum Jochpass (P.2209.2). In nordwestlicher
 Richtung der Kantonsgrenze folgend bis zu der Storegg (P.1742);
@@ -429,7 +445,7 @@ hinaus in das vorgelagerte Seegelände;
 Wildasyl Schwalmis-Brisen
 Grenzen: vom Brisen (P.2404) in nordöstlicher Richtung der Kantonsgrenze folgend über den Glatt Grat (P.2191),
 Risetenstock (P.2290.3), das Hinter Jochli (P.2105), Schwalmisplanggen (P.2195.3), Schwalmis (P.2246.0), Vorder
-Jochli (P.2002), Jochlistock (P.2069.8), Gandispitz (P.1996.2) bis zum Zingel (P.1901) und von dort in westlicher
+Jochli (P.2002), Jochli-stock (P.2069.8), Gandispitz (P.1996.2) bis zum Zingel (P.1901) und von dort in westlicher
 Richtung dem äussersten Fluhrand entlang bis zum Einschnitt des Gäntiweges. Dem ordentlichen Fussweg
 folgend über den Gross Platten-Graben und dem Fussweg entlang bis zur Fusswegkreuzung (P.1261), dem
 Wildbeobachtungspfad entlang über die Siten zum Aengibach. Dem Aengibach entlang aufwärts bis zur
@@ -451,11 +467,11 @@ Die Ausübung der Wasserwildjagd ist in den nach genannten Gebieten verboten:
 1.
 
 im Raum Stansstad-Stans-Ennetmoos-Hergiswil
-Grenzen: Vom Zingelsteinbruch an der Kehrsitenstrasse in Stansstad dem Fusse des Bürgenberges entlang südlich
+Grenzen: Vom Zingelsteinbruch an der Kehrsitenstrasse in Stans-stad dem Fusse des Bürgenberges entlang südlich
 bis an die Liegenschaft Oberst Mühle in Stans. Von dort dem Bürgenberg entlang östlich bis zur Brücke über den
 Bach bei der Risismühle, von da der Strasse entlang südwestlich bis zur Liegenschaft Elektro-Bachmann in der
-Spichermatt, von dort in gerader Linie zum Rotzwinkel und dann der Rotzlochstrasse folgend bis zum Beginn des
 
+Spichermatt, von dort in gerader Linie zum Rotzwinkel und dann der Rotzlochstrasse folgend bis zum Beginn des
 Hinterbergwaldes hinter den Bauten der im Rotzloch ansässigen Firmen. Vom Beginn des Hinterbergwaldes in
 gerader Linie über den See zum Hellegg und dann der Kantonsstrasse entlang über Hergiswil bis zur
 Kantonsgrenze Nidwalden/Luzern. Von dort dem Friedbach entlang bis zur Mündung in den See und dann in
@@ -472,7 +488,7 @@ wieder zurück bis nach Hüttenort;
 
 im Raume Ennetbürgen-Buochs-Beckenried
 Grenzen: Von der Buochlikapelle in Ennetbürgen der Buochli- und Bürgenstockstrasse entlang bis zur Liegenschaft
-Bitzi und von dort dem Bergfuss entlang bis zum Zeigerstand Herdern. Vom Zeigerstand Herdern in gerader Linie
+Bitzi und von dort dem Bergfuss entlang bis zum Zeigerstand Herdern. Vom Zeiger-stand Herdern in gerader Linie
 zur Fadenbrücke und dann der Kantonsstrasse entlang über Buochs bis zum Anschlusswerk der Autobahn; von
 dort weg der Ridlistrasse folgend zum Träschlibach und dann diesem Bach entlang bis hinunter zur
 Kantonsstrasse. Von da der Kantonsstrasse folgend durch Beckenried bis zum Beginn der Strasse nach Emmetten
@@ -497,8 +513,8 @@ Gämsen:
 3.
 
 Murmeltier:
-1 Murmeltier, unter Vorbehalt von § 21;
 
+1 Murmeltier, unter Vorbehalt von § 21;
 4.
 
 Rehe:
@@ -512,81 +528,89 @@ Schneehase:
 6.
 
 Haarraubwild, Raubzeug, Stockente, Haubentaucher, Blässhuhn, Kormoran: keine Höchstzahl.
-Allfällige Einschränkungen wegen der Vogelgrippe werden im Amtsblatt veröffentlicht.
 
+Allfällige Einschränkungen wegen der Vogelgrippe werden im Amtsblatt veröffentlicht.
 § 20
 
 Gebühr für Hirschabschuss
 
 1 Für jeden erlegten Hirsch (sauber ausgeweidet und ohne Geräusch, jedoch mit Haupt und Trophäe) ist zugunsten
-des Kantons je Kilogramm eine Gebühr von Fr. 3.– zu entrichten.
+des Kantons je Kilogramm eine Gebühr von Fr. 3.- zu entrichten.
 2 Der Empfang der Gebühr ist auf dem Kontrollschein im Doppel durch die Kontrollstelle zu bestätigen.
 
 § 21
 
 Hege- und Regulierungsmassnahmen
 
-1 Auf der Hochwildjagd sollen 23 Stück Rotwild, davon 8 Hirsche (ausgenommen Spiesser) sowie 15 Kahlwild erlegt
-werden. Tiere, die mit einem Halsband markiert sind, dürfen nicht erlegt werden. Jagdberechtigte, denen auf der
-Hochjagd der Abschuss von Rotwild zusteht, haben die Jagd nach folgenden Vorgaben auszuführen:
+1 Auf der Hochjagd sollen 20 Stück Rotwild, davon 9 Hirsche (inklusive Spiesser) sowie 11 Kahlwild erlegt werden.
+Jagdberechtigte, denen der Abschuss von Rotwild zusteht, haben die Jagd nach folgenden Vorgaben auszuführen:
+2 3. September bis 20. September:
+3 - Hirsche, Spiesser, Alt- und Schmaltiere unter Vorbehalt der Ziffern 2 bis 4
+4 21. September bis 29. September:
+5 - Schmaltiere und Kälber unter Vorbehalt der Ziffern 2 bis 4
+6 Wer die Jagd auf Rotwild ausüben will, hat sich ab 11. September telefonisch, täglich vor Jagdbeginn, über das noch
+zur Verfügung stehende Abschusskontingent zu informieren. Der automatische Telefonbeantworter 041 618 44 93 gibt
+darüber Auskunft.
 
-4. September bis 20. September:
-Hirsch ab dem 2. Kopf (ohne Spiesser), Alt- und Schmaltiere
-Wer die Jagd auf den Hirsch ausüben will, hat sich ab 12. September täglich telefonisch vor Beginn der Jagd über das
-Abschusskontingent zu informieren. Der automatische Telefonbeantworter 041 618 44 93 gibt darüber Auskunft. Am
-Tag, an dem die Rotwildjagd noch offen ist, darf diese uneingeschränkt ausgeübt werden, auch wenn die Höchstzahl der
-Abschüsse überschritten werden könnte.
-21. September bis 30. September:
-Hat die jagdberechtigte Person bereits in der Zeit vom 4. September bis 20. September einen Hirsch erlegt, darf sie nur
-
-noch Schmaltiere und Kälber bejagen. Den übrigen Jagdberechtigten steht der Abschuss von höchstens einem Spiesser
-sowie Schmaltiere und Kälber gemäss den Höchstzahlen zu.
-2 Jagdberechtigte, denen der Abschuss von zwei Gämsen zusteht, haben die Jagd gemäss folgender Vorgaben
+7 Wird das Abschusskontingent der Hirsche und Spiesser vorzeitig erreicht, ist ab diesem Zeitpunkt auch der Abschuss
+von Alttieren untersagt. Es dürfen jedoch sofort Schmaltiere und Kälber erlegt werden.
+8 Ist die Jagd auf Hirsch, Spiesser und Alttier offen, darf diese uneingeschränkt ausgeübt werden, selbst wenn die
+Höchstzahl überschritten werden könnte.
+9 Jagdberechtigte, denen der Abschuss von zwei Gämsen zusteht, haben die Jagd gemäss folgender Vorgaben
 auszuführen:
 
-4. September bis 23. September:
-1. Gämse:
+3. September bis 22. September:
+1.
+
+Gämse:
 
 Galtgeiss, Geissjährling, Gämsbock unter 16 Kilogramm,
 Bockjährling unter 16 Kilogramm
 
-2. Gämse:
+2.
+
+Gämse:
 
 freie Wahl, ausgenommen Gämskitz
 
-25. September bis 30. September:
-1. Gämse:
+24. September bis 29. September:
+1.
 
-Gämsbock unter 16 Kilogramm, Bockjährling unter 16 Kilogramm,
-Geissjährling, Gämskitz
+Gämse:
 
-2. Gämse:
+Gämsbock unter 16 Kilogramm, Bockjährling unter 16
+Kilogramm, Geissjährling, Gämskitz
+
+2.
+
+Gämse:
 
 Gämsbock, Bockjährling, Geissjährling, Gämskitz
 
-3 Wird als erste Gämse irrtümlich der Abschuss eines Gämsbockes über 16 Kilogramm, eines Bockjährlings über 16
-Kilogramm oder eines Gämskitzes vorgenommen, darf als zweite Gämse wahlweise nur noch eine Galtgeiss (bis 25.
-September 2006), ein Geissjährling, ein Gämsbock unter 16 Kilogramm, ein Bockjährling unter 16 Kilogramm oder ab
-25. September 2006 ein Gämskitz erlegt werden.
-4 Im kantonalen Wildasyl Schwalmis-Brisen kann in der Zeit vom 4. September bis 20. September die Gämsjagd
+10 Wird als erste Gämse irrtümlich der Abschuss eines Gämsbockes über 16 Kilogramm, eines Bockjährlings über 16
+Kilogramm oder eines Gämskitzes vorgenommen, darf als zweite Gämse wahlweise nur noch eine Galtgeiss (bis 22.
+September 2007), ein Geissjährling, ein Gämsbock unter 16 Kilogramm, ein Bockjährling unter 16 Kilogramm oder ab
+24. September 2007 ein Gämskitz erlegt werden.
+11 Im kantonalen Wildasyl Schwalmis-Brisen kann in der Zeit vom 3. September bis 19. September die Gämsjagd
 jeweils am Montag, Dienstag und Mittwoch ausgeübt werden. Es dürfen jedoch nur Galtgeissen, Geissjährlinge, Böcke
 unter 16 Kilogramm sowie Bockjährlinge unter 16 Kilogramm erlegt werden.
-5 Im eidgenössischen Jagdbannbezirk Huetstock kann die Jagd auf Gäms- und Rotwild in der Zeit vom 4. September
-bis 20. September jeweils am Montag, Dienstag und Mittwoch ausgeübt werden. Beim Gämswild dürfen nur Galtgeissen,
-Geissjährlinge, Böcke unter 16 Kilogramm sowie Bockjährlinge unter 16 Kilogramm, beim Rotwild nur Hirsche, Alt- und
-Schmaltiere erlegt werden. Für den Abschuss von Rotwild gelten die Vorgaben gemäss Ziffer 1 von § 21.
-6 Jagdberechtigte ohne Hochjagdpatent dürfen während der Niederjagd wahlweise 1 Rehbock, 1 Rehgeiss oder 1
+
+Im eidgenössischen Jagdbannbezirk Huetstock kann die Jagd auf Gäms- und Rotwild in der Zeit vom 3. September bis
+19. September jeweils am Montag, Dienstag und Mittwoch ausgeübt werden. Beim Gämswild dürfen nur Galtgeissen,
+Geissjährlinge, Böcke unter 16 Kilogramm sowie Bockjährlinge unter 16 Kilogramm erlegt werden. Für den Abschuss
+von Rotwild gelten die Vorgaben gemäss Ziffer 1 bis 4 von § 21.
+12 Jagdberechtigte ohne Hochjagdpatent dürfen während der Niederjagd wahlweise 1 Rehbock, 1 Rehgeiss oder 1
 Rehkitz erlegen.
-7 Jagdberechtigte mit Hochjagdpatent dürfen während der Niederjagd 1 Rehkitz erlegen.
-8 Rehkitze, die ausgeweidet weniger als 6 Kilogramm aufweisen, gelten als Hegeabschuss. Das Wildbret wird zu
+13 Jagdberechtigte mit Hochjagdpatent dürfen während der Niederjagd 1 Rehkitz erlegen.
+14 Rehkitze, die ausgeweidet weniger als 6 Kilogramm aufweisen, gelten als Hegeabschuss. Das Wildbret wird zu
 Gunsten des Kantons verwertet.
-9 Im Sinne einer Hegemassnahme werden auf der rechten Seite der Engelberger Aa (Bannalp, Sinsgäu, Klewen,
+15 Im Sinne einer Hegemassnahme werden auf der rechten Seite der Engelberger Aa (Bannalp, Sinsgäu, Klewen,
 Oberbauen [ausgenommen im kantonalen Wildasyl Schwalmis/Brisen]) 15 Murmeltiere zum Abschuss frei gegeben.
 
 Abschussberechtigt sind die 15 Jahrgang ältesten Jäger und Jägerinnen, welche die Hochjagd gelöst haben. Die
 Bewilligung wird mit dem Jagdpatent zugestellt. Die separate Abschusskontrollkarte ist vor der Inbesitznahme des
 erlegten Murmeltieres auszufüllen (sinngemäss gilt § 1 des Reglements über die Abschusskontrolle und
-Abschussstatistik NG 841.114). Der Abschuss ist einmalig und gilt als erfüllt auch ohne Beute.
+Abschussstatistik [NG 841.114]). Der Abschuss ist einmalig und gilt als erfüllt auch ohne Beute.
 § 22
 
 Eidg. Jagdbannbezirk Huetstock. Sonderregelungen
@@ -603,20 +627,20 @@ Verbot fällt auch das sich Führenlassen durch berechtigte Dritte.
 Waldstrassen
 
 1 Waldstrassen, die mit dem Verbot für Motorwagen, Motorräder und Motorfahrräder sowie dem Zusatz "Waldstrasse"
-
 signalisiert sind, dürfen aufgrund von Art. 15 des kantonalen Waldgesetzes 5 zu Jagdzwecken wie folgt täglich befahren
 werden:
+
 Hochjagd:
 
-abends ab 16.30 Uhr bis morgens 09.00 Uhr
+abends ab 16.30 Uhr bis morgens 09.00 Uhr;
 
 Niederjagd:
 
-abends ab 16.30 Uhr bis morgens 09.00 Uhr
+abends ab 16.30 Uhr bis morgens 09.00 Uhr;
 
 Winterjagd:
 
-abends ab 15.30 Uhr bis morgens 09.00 Uhr
+abends ab 15.30 Uhr bis morgens 09.00 Uhr.
 
 2 In der übrigen Zeit gilt das Fahrverbot. Darunter fällt auch das sich Führenlassen durch berechtigte Dritte.
 3 Zum Abtransport des erlegten Wildes und bei Jagdabbruch dürfen die Waldstrassen jederzeit mit Motorfahrzeugen
@@ -624,17 +648,20 @@ und Motorfahrrädern befahren werden. Eine Rückkehr ins Jagdgebiet auf signalis
 Motorfahrzeugen oder Motorfahrrädern, ist erst nach Ablauf der entsprechenden Sperrzeit gestattet.
 4 Ausnahmebewilligungen wie z. B. für den land- und forstwirtschaftlichen Verkehr etc. sind zweckgebunden. Sie
 gelten nicht zur Ausübung der Jagd.
-5 Für die Organisation der gebotenen Nachsuche dürfen Jagdberechtigte sowie Schweisshundeführer und
+5 Für die Organisation der gebotenen Nachsuche dürfen Jagdberech-tigte sowie Schweisshundeführer und
 Schweisshundeführerinnen jederzeit ein Motorfahrzeug benützen. Nach Beendigung der Nachsuche dürfen
 Jagdberechtigte und Schweisshundeführer und Schweisshundeführerinnen mit dem Motorfahrzeug oder Motorfahrrad an
 ihren Ausgangsort zurückkehren und die Jagd weiterführen.
+6 Der Maschinenweg Alpboden-Oberst Hütti (Gemeinde Wolfenschiessen) darf zu Jagdzwecken nicht befahren
+werden (Bedingungen und Auflagen der Baubewilligung vom 15. November 2004).
 
 § 24
 
 Kennzeichnung des Fahrzeuges
 
-Jagdberechtigte haben das für die Jagdausübung benützte Motorfahrzeug oder Motorfahrrad mit der vom Amt für Justiz,
-Jagd und Fischerei abgegebenen Fahrberechtigung deutlich sichtbar zu kennzeichnen.
+1 Jagdberechtigte haben das für die Jagdausübung benützte Motorfahrzeug oder Motorfahrrad mit der vom Amt für
+Justiz, Jagd und Fischerei, abgegebenen Fahrberechtigung deutlich sichtbar zu kennzeichnen.
+
 § 25
 
 Winterjagd
@@ -681,9 +708,9 @@ Kormoran.
 Dachs und Fuchs: Abschussprämie und Kontrolle
 
 1 Im Kanton wohnhafte Jagdberechtigte erhalten für jeden im Kanton Nidwalden erlegten und zur Kontrolle
-vorgewiesenen Fuchs eine Prämie im Betrage von Fr. 10.– sowie für den Dachs im Betrage von Fr. 20.–. Die Prämie
-wird bei der Wildkontrollstelle Beckenried, Hergiswil, Oberrickenbach, Wolfenschiessen sowie beim Amt für Justiz, Jagd
-und Fischerei, Stans, gegen Vorweisen der Kontrollkarte ausbezahlt.
+vorgewiesenen Fuchs eine Prämie im Betrage von Fr. 10.- sowie für den Dachs im Betrage von Fr. 20.-. Die Prämie wird
+bei der Wildkontrollstelle Beckenried, Hergiswil, Oberrickenbach, Wolfenschiessen sowie beim Amt für Justiz, Jagd und
+Fischerei, Stans, gegen Vorweisen der Kontrollkarte ausbezahlt.
 2 Zur Verhinderung doppelter Vorweisung ist der Fuchs sowie der Dachs vom Wildkontrolleur zu kennzeichnen (an der
 rechten Vorderbrante sind die mittleren beiden Nägel zu entfernen).
 
@@ -692,8 +719,8 @@ rechten Vorderbrante sind die mittleren beiden Nägel zu entfernen).
 Verletztes Wild
 
 1 Werden auf der Hoch- oder Rehjagd offensichtlich verletzte Tiere angetroffen, dürfen diese von einem
-Jagdberechtigten straffrei erlegt werden, auch wenn er nicht mehr im Besitze einer entsprechenden Wildmarke ist;
-vorbehalten bleiben folgende Bedingungen:
+Jagdberechtigten straffrei erlegt werden, auch wenn er nicht mehr im Besitze einer entsprechenden Wildmarke ist.
+Vorbehalten bleiben folgende Bedingungen:
 
 1.
 
@@ -702,8 +729,8 @@ vor der Besitzergreifung des erlegten Tieres ist der Kontrollschein für Hegeabs
 2.
 
 das Wildbret ist zusammen mit dem Kontrollschein für Hegeabschüsse auf eine Kontrollstelle zu überbringen.
-2 Das Wildbret wird zugunsten des Kantons verwertet. Die Trophäe gehört dem Erleger.
 
+2 Das Wildbret wird zugunsten des Kantons verwertet. Die Trophäe gehört dem Erleger.
 3 Verletztes Wild, das am Tag der Beobachtung nicht erlegt werden kann, ist gleichentags einem Wildhüter oder der
 Polizeizentrale zu melden.
 
@@ -753,35 +780,35 @@ Hochjagd:
 
 2.
 
-–
+-
 
 Abschuss eines milchtragenden, nichtführenden Rottieres;
 
-–
+-
 
 Abschuss eines Alttieres anstelle eines Rotwildschmaltieres;
 
-–
+-
 
 Abschuss eines Hirsch- oder Wildkalbes anstelle eines Rotwildschmaltieres;
 
-–
+-
 
 Abschuss eines Schmalspiessers;
 
-–
+-
 
 Abschuss einer milchtragenden, nichtführenden Gämsgeiss;
 
-–
+-
 
-Abschuss einer Gämsgeiss nach dem 25. September
+Abschuss einer Gämsgeiss nach dem 24. September;
 
-–
+-
 
-Abschuss eines Gämskitzes vor dem 25. September
+Abschuss eines Gämskitzes vor dem 24. September;
 
-–
+-
 
 Abschuss eines Gämsbockes über 16 Kilogramm oder eines Bockjährlings über 16 Kilogramm anstelle einer
 Galtgeiss, eines Geissjährlings, eines Bockes unter 16 Kilogramm sowie eines Bockjährlings unter 16
@@ -791,20 +818,24 @@ Niederjagd:
 
 3.
 
-–
+-
 
-Abschuss einer Rehgeiss anstelle eines Rehkitzes
+Abschuss einer Rehgeiss anstelle eines Rehkitzes;
 
-–
+-
 
-Abschuss eines Rehbockes anstelle eines Rehkitzes
+Abschuss eines Rehbockes anstelle eines Rehkitzes;
+
+-
+
+Abschuss eines Feldhasen anstelle eines Schneehasen;
 
 Nächtliche Passjagd auf Haarraubwild:
-–
+-
 
 Abschuss eines Hasen;
 
-–
+-
 
 Abschuss eines Dachses während der Winterjagd.
 
@@ -818,16 +849,16 @@ Kontrolle irrtümlicher Abschüsse
 Wildhüter oder auf einer amtlichen Kontrollstelle vorzuweisen.
 2 Irrtümlich erlegtes Rotwild verbleibt im Besitze des Jägers.
 3 Irrtümlich erlegtes Gämswild oder Rehwild ist mit der Wildmarke zu versehen und verbleibt im Besitze des Jägers.
-4 Der Erleger hat keinen Anspruch auf die Trophäe, wenn die Gämskrickel bei der Gämsgeiss eine Länge über 18 cm
+
+4 Der Erleger hat keinen Anspruch auf die Trophäe, wenn die Gäms-krickel bei der Gämsgeiss eine Länge über 18 cm
 und beim Gämsbock über 20 cm aufweisen. In diesem Fall ist der Kopf bei der Vorweisung des Wildes der Kontrollstelle
 abzugeben.
 5 Der Erleger hat keinen Anspruch auf die Trophäe, wenn die Stangenlänge beim Rehbock über 7 cm misst. In diesem
-
 Fall ist der Kopf bei der Vorweisung des erlegten Wildes der Kontrollstelle abzugeben.
 6 Der Erleger hat keinen Anspruch auf die Trophäe, wenn die Spiesse beim Schmalspiesser eine Länge von über 25
 cm aufweisen.
 7 Wird auf einer Gruppenjagd mehr Wild erlegt, als Wildmarken zur Verfügung stehen, hat der oder die Erleger für das
-überzählige Wild den festgesetzten Wertersatz gemäss § 144 der kantonalen Jagdverordnung zu bezahlen.
+überzählige Wild den festgesetzten Wertersatz gemäss § 144 der kantonalen Jagdverord-nung zu bezahlen.
 8 Wer bei nächtlicher Passjagd ein nicht jagdbares Wild erlegt, hat das Wild an der Abschussstelle zu belassen, vor
 Raubwild zu sichern und anschliessend sofort eine Meldung an die Polizeizentrale zu erstatten. Das erlegte Wild ist von
 einem Wildhüter einzuziehen und zugunsten des Kantons zu verwerten. Der Verwertungserlös ist vom Wertersatz
@@ -841,61 +872,65 @@ Gebühren
 
 1.
 
-für das erste, milchtragende, nichtführende Rottier (sauber ausgeweidet und ohne Geräusch) je Kilogramm Fr. 5.–;
-für alles übrige Rotwild je Kilogramm Fr. 7.–;
+für das erste, milchtragende, nichtführende Rottier (sauber ausgeweidet und ohne Geräusch) je Kilogramm Fr. 5.-;
+für alles übrige Rotwild je Kilogramm Fr. 7.-;
 
 2.
 
-für eine milchtragende, nichtführende Gämsgeiss Fr. 100.–;
+für eine milchtragende, nichtführende Gämsgeiss Fr. 100.-;
 
 3.
 
-für eine Gämsgeiss ab dem 25. September Fr. 150.–;
+für eine Gämsgeiss ab dem 24. September Fr. 150.-;
 
 4.
 
-für ein Gämskitz vor dem 25. September Fr. 50.–;
+für ein Gämskitz vor dem 24. September Fr. 50.-;
 
 5.
 
-für einen Bockjährling über 16 Kilogramm Fr. 50.–;
+für einen Bockjährling über 16 Kilogramm Fr. 50.-;
 
 6.
 
-für einen Gämsbock bis und mit 20 Kilogramm Fr. 100.–;
+für einen Gämsbock bis und mit 20 Kilogramm Fr. 100.-;
 
 7.
 
-für einen Gämsbock über 20 Kilogramm Fr. 200.–;
+für einen Gämsbock über 20 Kilogramm Fr. 200.-;
 
 8.
 
-für eine Rehgeiss bis 15 Kilogramm anstelle eines Rehkitzes Fr. 50.–;
+für eine Rehgeiss bis 15 Kilogramm anstelle eines Rehkitzes Fr. 50.-;
 
 9.
 
-für eine Rehgeiss über 15 Kilogramm bis und mit 17 Kilogramm anstelle eines Rehkitzes Fr. 100.–;
+für eine Rehgeiss über 15 Kilogramm bis und mit 17 Kilogramm anstelle eines Rehkitzes Fr. 100.-;
 
 10.
 
-für eine Rehgeiss über 17 Kilogramm anstelle eines Rehkitzes Fr. 150.–;
+für eine Rehgeiss über 17 Kilogramm anstelle eines Rehkitzes Fr. 150.-;
 
 11.
 
 für einen Rehbock mit einer Stangenlänge bis und mit 7 cm, einen Knopf- oder einen Abwurfbock anstelle eines
-Rehkitzes Fr. 50.–;
+Rehkitzes Fr. 50.-;
 
 12.
 
-für einen Rehbock mit einer Stangenlänge über 7 cm anstelle eines Rehkitzes Fr. 300.–;
+für einen Rehbock mit einer Stangenlänge über 7 cm anstelle eines Rehkitzes Fr. 300.-;
 
 13.
 
-für einen Hasen anstelle eines Haarraubwildes auf der Passjagd Fr. 80.–;
+für einen Feldhasen anstelle eines Schneehasen Fr. 80.-;
 
 14.
 
-für einen Dachs während der Winterjagd Fr. 80.–.
+für einen Hasen anstelle eines Haarraubwildes auf der Passjagd Fr. 80.-;
+
+15.
+
+für einen Dachs während der Winterjagd Fr. 80.-.
 
 2 Anerkennt der Jäger den Entscheid "milchtragend" des Kontrollorgans nicht, kann er durch den Kantonstierarzt eine
 histologische Untersuchung des Gesäuges am Veterinäranatomischen Institut der Universität Zürich verlangen. Die
@@ -915,7 +950,7 @@ Widerhandlungen gegen die Bestimmungen dieser Jagdbetriebsvorschriften werden ge
 
 Vorbehalt der eidgenössischen und kantonalen Gesetzgebung
 
-Im Weitern bleiben die Vorschriften vorbehalten, die in der Bundesgesetzgebung über die Jagd und den Schutz
+Im Weitern bleiben die Vorschriften vorbehalten, die in der Bundesge-setzgebung über die Jagd und den Schutz
 wildlebender Säugetiere und Vögel, in der kantonalen Jagdverordnung und in den Reglementen über den Jagdlehrgang
 und die Jagdprüfung sowie über die Abschusskontrolle und Abschussstatistik enthalten sind.
 § 34
@@ -923,12 +958,11 @@ und die Jagdprüfung sowie über die Abschusskontrolle und Abschussstatistik ent
 Inkrafttreten
 
 Diese Jagdbetriebsvorschriften treten mit der Veröffentlichung im Amtsblatt in Kraft und gelten bis zum Inkrafttreten der
-Jagdbetriebsvorschriften 2007.
-
+Jagdbetriebsvorschriften 2008.
 Endnoten
 1
 
-A 2006, 1013
+A 2007, 929
 
 2
 
