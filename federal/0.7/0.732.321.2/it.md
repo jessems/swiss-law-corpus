@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convenzione del 26 settembre 1986 relativa all'assistenza in caso di incidente nucleare o di situazione di emergenza radiologica"
 lang: "it"
-version: "2005-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20050323/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20050323-it-pdf-a.pdf"
+version: "2007-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20070606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20070606-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 3 marzo 19882
 Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
 Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 31 maggio 2005)
+(Stato 6 giugno 2007)
 
 Gli Stati Parte alla presente Convenzione,
 essendo a conoscenza che in un certo numero di Stati vengono svolte attività
@@ -436,9 +436,8 @@ Segretario generale dell’Organizzazione delle Nazioni Unite.
 3. Al momento della firma, ratifica, accettazione, approvazione o adesione alla
 presente Convenzione, uno Stato potrà dichiarare che non si considera vincolato da
 uno o l’altra, o da entrambe le procedure di composizione delle controversie previste
-al paragrafo 2. Gli altri Stati Parte non sono vincolati da una procedura di
-composizione delle controversie di cui al paragrafo 2 nei confronti di uno Stato Parte
-per il quale detta dichiarazione sia in vigore.
+al paragrafo 2. Gli altri Stati Parte non sono vincolati da una procedura di composizione delle controversie di cui al paragrafo 2 nei confronti di uno Stato Parte per il
+quale detta dichiarazione sia in vigore.
 4. Uno Stato Parte che abbia reso una dichiarazione in conformità alle disposizioni
 del paragrafo 3 può ritirarla in qualsiasi momento mediante notifica inviata al depositario.
 Art. 14
@@ -585,7 +584,7 @@ Adottata dalla Conferenza generale dell’Agenzia Internazionale dell’Energia 
 
 Energia
 
-Campo d'applicazione il 23 marzo 2005
+Campo d’applicazione il 6 giugno 20073
 Stati partecipanti
 
 Ratifica
@@ -609,32 +608,29 @@ Bolivia*
 Bosnia e Erzegovina
 Brasile
 Bulgaria
+Camerun
 Canada*
+Ceca, Repubblica
 Cile
 Cina*
 Cipro
+Colombia
+Comunità Europea
+dell’Energia Atomica
+(CEEA/EURATOM)*
 Corea (Sud)*
 Costa Rica
 Croazia
 Cuba*
 Egitto*
+El Salvador*
 Emirati Arabi Uniti*
 Estonia
 Filippine
 Finlandia*
-Food and Agriculture Organization
-of the United Nations (FAO)*
 Francia*
 Germania*
 Giappone*
-Giordania
-Grecia
-Guatemala
-India*
-Indonesia*
-Iran*
-Iraq*
-Irlanda*
 
 30 aprile
 15 gennaio
@@ -650,19 +646,13 @@ Irlanda*
 30 giugno
 4 dicembre
 24 febbraio
+17 gennaio
 12 agosto
+24 marzo
 22 settembre
 10 settembre
 4 gennaio
-8 giugno
-16 settembre
-29 settembre
-8 gennaio
-17 ottobre
-2 ottobre
-9 maggio
-5 maggio
-27 novembre
+23 giugno
 
 2003 A
 2004
@@ -678,19 +668,13 @@ Irlanda*
 1998 S
 1990
 1988
+2006
 2002
+1993 S
 2004
 1987
 1989 A
-1990 A
-1991
-1992 S
-1991
-1988
-1987 A
-1994 A
-1997 A
-1990
+2005 A
 
 31 maggio
 15 febbraio
@@ -706,19 +690,13 @@ Irlanda*
 1° marzo
 4 gennaio
 26 marzo
+16 febbraio
 12 settembre
+1° gennaio
 23 ottobre
 11 ottobre
 4 febbraio
-9 luglio
-17 ottobre
-8 ottobre
-8 febbraio
-17 novembre
-2 novembre
-9 giugno
-5 giugno
-28 dicembre
+23 luglio
 
 2003
 2004
@@ -734,75 +712,82 @@ Irlanda*
 1992
 1991
 1988
+2006
 2002
+1993
 2004
 1987
 1989
+2005
+
+14 novembre
+8 giugno
+16 settembre
+29 settembre
+8 gennaio
+17 ottobre
+28 luglio
+2 ottobre
+9 maggio
+5 maggio
+27 novembre
+6 marzo
+14 settembre
+9 giugno
+
+2006 A
+1990 A
+1991
+1992 S
+1991
+1988
+2005 A
+1987 A
+1994 A
+1997 A
+1990
+1989
+1989
+1987
+
+14 dicembre
+9 luglio
+17 ottobre
+8 ottobre
+8 febbraio
+17 novembre
+27 agosto
+2 novembre
+9 giugno
+5 giugno
+28 dicembre
+6 aprile
+15 ottobre
+10 luglio
+
+2006
 1990
 1991
 1991
 1991
 1988
+2005
 1987
 1994
 1997
 1990
-
-19 ottobre
-6 marzo
-14 settembre
-9 giugno
-11 dicembre
-6 giugno
-8 agosto
-28 gennaio
-12 novembre
-9 ottobre
-21 luglio
-13 settembre
-
-1990 A
 1989
 1989
 1987
-1987
-1991
-1988
-1988
-1993
-2000
-1988
-1991
 
-19 novembre
-6 aprile
-15 ottobre
-10 luglio
-11 gennaio
-7 luglio
-8 settembre
-28 febbraio
-13 dicembre
-9 novembre
-21 agosto
-14 ottobre
-
-1990
-1989
-1989
-1987
-1988
-1991
-1988
-1988
-1993
-2000
-1988
-1991
+3
 
 12
 
 Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.732.321.2
 
@@ -818,92 +803,96 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Giordania
+11 dicembre
+Grecia
+6 giugno
+Guatemala
+8 agosto
+India*
+28 gennaio
+Indonesia*
+12 novembre
+9 ottobre
+Iran*
+Iraq*
+21 luglio
+Irlanda*
+13 settembre
+Islanda
+27 gennaio
+25 maggio
 Israele*
 Italia*
-Kuwait
-Lettonia
-Libano
-Libia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Malaysia*
-Marocco
-Maurizio*
-Messico
-Moldova
-Monaco*
-Mongolia
-Nicaragua*
-Nigeria
-Norvegia*
-Nuova Zelanda*
-Paesi Bassi
-Pakistan*
-Panama
-Perù*
-Polonia
-Portogallo
-Regno Unito*
-Repubblica Ceca
-Romania*
-Russia*
-Saint Vincent e Grenadine
-Serbia e Montenegro
-Singapore
-Slovacchia*
-Slovenia
-Spagna*
-Sri Lanka*
-Stati Uniti*
-Sudafrica*
-Svezia*
-
-25 maggio
 25 ottobre
+Kuwait
 13 maggio
+Lettonia
 28 dicembre
+Libano
 17 aprile
+Libia
 27 giugno
+Liechtenstein
 19 aprile
+Lituania
 21 settembre
+Lussemburgo
 26 settembre
+Macedonia
 20 settembre
+Malaysia*
 1° settembre
+Marocco
 7 ottobre
+Maurizio*
 17 agosto
+Messico
 10 maggio
+Moldova
 7 maggio
+Monaco*
 19 luglio
+Mongolia
 11 giugno
+Montenegro
+21 marzo
+Nicaragua*
 11 novembre
+Nigeria
 10 agosto
+Norvegia*
 26 settembre
+Nuova Zelanda*
 11 marzo
-23 settembre
-11 settembre
-1° aprile
-17 luglio
-24 marzo
-23 ottobre
-9 febbraio
-24 marzo
-12 giugno
-23 dicembre
-18 settembre
-5 febbraio
-15 dicembre
-10 febbraio
-7 luglio
-13 settembre
-11 gennaio
-19 settembre
+Organizzazione delle Nazioni Unite
+per l’alimentazione e l’agricoltura
+(FAO)*
+19 ottobre
+Organizzazione Meteorologica
+Mondiale (OMM)*
+17 aprile
+Organizzazione Mondiale della
 10 agosto
-24 giugno
+Sanità (OMS)*
+Paesi Bassi
+23 settembre
+Pakistan*
+11 settembre
+Panama
+1° aprile
 
 Entrata in vigore
 
+1987
+1991
+1988
+1988
+1993
+2000
+1988
+1991
+2006
 1989
 1990
 2003 A
@@ -921,31 +910,21 @@ Entrata in vigore
 1998 A
 1989
 1987
+2007 S
 1993 A
 1990
 1986 F
 1987 A
-1991
-1989 A
-1999
-1995 A
-1988
-2003
-1990
-1993 S
-1990 A
-1986
-2001 A
-2002 S
-1997 A
-1993 S
-1992 S
-1989
-1991 A
-1988
-1987
-1992
 
+11 gennaio
+7 luglio
+8 settembre
+28 febbraio
+13 dicembre
+9 novembre
+21 agosto
+14 ottobre
+26 febbraio
 25 giugno
 25 novembre
 13 giugno
@@ -963,31 +942,21 @@ Entrata in vigore
 7 giugno
 19 agosto
 12 luglio
+3 giugno
 12 dicembre
 10 settembre
 26 febbraio
 11 aprile
-24 ottobre
-12 ottobre
-2 maggio
-17 agosto
-24 aprile
-23 novembre
-12 marzo
-1° gennaio
-13 luglio
-26 febbraio
-19 ottobre
-27 aprile
-15 gennaio
-1° gennaio
-28 giugno
-14 ottobre
-11 febbraio
-20 ottobre
-10 settembre
-25 luglio
 
+1988
+1991
+1988
+1988
+1993
+2000
+1988
+1991
+2006
 1989
 1990
 2003
@@ -1005,18 +974,172 @@ Entrata in vigore
 1998
 1989
 1987
+2006
 1993
 1990
 1987
 1987
+
+1990 A
+
+19 novembre
+
+1990
+
+1990 A
+
+18 maggio
+
+1990
+
+1988 A
+1991
+1989 A
+1999
+
+10 settembre
+24 ottobre
+12 ottobre
+2 maggio
+
+1988
 1991
 1989
 1999
+13
+
+0.732.321.2
+
+Energia
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Perù*
+Polonia
+Portogallo
+Qatar
+Regno Unito*
+Romania*
+Russia*
+Saint Vincent e Grenadine
+Serbia
+Singapore
+Slovacchia*
+Slovenia
+Spagna*
+Sri Lanka*
+Stati Uniti*
+Sudafrica*
+Svezia*
+Svizzera
+Tanzania
+Thailandia*
+Tunisia
+Turchia*
+Ucraina*
+Ungheria
+Uruguay
+Vietnam*
+
+17 luglio
+24 marzo
+23 ottobre
+4 novembre
+9 febbraio
+12 giugno
+23 dicembre
+18 settembre
+5 febbraio
+15 dicembre
+10 febbraio
+7 luglio
+13 settembre
+11 gennaio
+19 settembre
+10 agosto
+24 giugno
+31 maggio
+27 gennaio
+21 marzo
+24 febbraio
+3 gennaio
+26 gennaio
+10 marzo
+21 dicembre
+29 settembre
+
+*
+
+14
+
+Entrata in vigore
+
+1995 A
+1988
+2003
+2005 A
+1990
+1990 A
+1986
+2001 A
+2002 S
+1997 A
+1993 S
+1992 S
+1989
+1991 A
+1988
+1987
+1992
+1988
+2005 A
+1989
+1989
+1991
+1987
+1987
+1989 A
+1987 A
+
+17 agosto
+24 aprile
+23 novembre
+4 dicembre
+12 marzo
+13 luglio
+26 febbraio
+19 ottobre
+27 aprile
+15 gennaio
+1° gennaio
+28 giugno
+14 ottobre
+11 febbraio
+20 ottobre
+10 settembre
+25 luglio
+1° luglio
+26 febbraio
+21 aprile
+27 marzo
+3 febbraio
+26 febbraio
+10 aprile
+21 gennaio
+30 ottobre
+
 1995
 1988
 2003
+2005
 1990
-1993
 1990
 1987
 2001
@@ -1029,65 +1152,8 @@ Entrata in vigore
 1988
 1987
 1992
-13
-
-0.732.321.2
-
-Stati partecipanti
-
-Energia
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva
-di ratificazione (F)
-
-Svizzera
-31 maggio
-Thailandia*
-21 marzo
-Tunisia
-24 febbraio
-3 gennaio
-Turchia*
-Ucraina*
-26 gennaio
-Ungheria
-10 marzo
-Uruguay
-21 dicembre
-Vietnam*
-29 settembre
-World Health Organization (WHO)* 10 agosto
-World Meteorological Organization
-17 aprile
-(WMO)*
-
-Entrata in vigore
-
 1988
-1989
-1989
-1991
-1987
-1987
-1989 A
-1987 A
-1988 A
-
-1° luglio
-21 aprile
-27 marzo
-3 febbraio
-26 febbraio
-10 aprile
-21 gennaio
-30 ottobre
-10 settembre
-
-1988
+2005
 1989
 1989
 1991
@@ -1095,19 +1161,9 @@ Entrata in vigore
 1987
 1990
 1987
-1988
 
-1990 A
-
-18 maggio
-
-1990
-
-* Riserve e dichiarazioni.
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
-consultati sul sito internet dell’Agenzia internazionale per l’energia atomica (AIEA)
-http://www.iaea.org/Publications/Documents/Conventions/ oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
-
-14
+consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA)
+http://www.iaea.org oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
