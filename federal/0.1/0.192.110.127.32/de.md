@@ -4,13 +4,14 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Vereinbarung vom 1. Juli 1959 über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur"
 lang: "de"
-version: "2004-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20040318/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20040318-de-pdf-a.pdf"
+version: "2007-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20070606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20070606-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.192.110.127.32
 Übersetzung1
+
+0.192.110.127.32
 
 Vereinbarung
 über die Privilegien und Immunitäten der Internationalen
@@ -21,7 +22,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19692
 Schweizerische Annahmeurkunde hinterlegt am 16. September 1969
 In Kraft getreten für die Schweiz am 16. September 1969
 
-(Stand am 22. Juni 2004)
+(Stand am 6. Juni 2007)
 
 In der Erwägung, dass Artikel XV.C. des Statuts der Internationalen Atomenergie-Agentur3 bestimmt, dass die Rechtsfähigkeit und die Privilegien und Immunitäten, die in dem genannten Artikel erwähnt sind, gesondert in einer oder mehreren
 Vereinbarungen zwischen der Agentur, die zu diesem Zwecke von dem nach den
@@ -30,8 +31,7 @@ den Mitgliedern festgelegt werden;
 In der Erwägung, dass gemäss Artikel XVI des Statuts eine Vereinbarung zur Regelung der Beziehungen zwischen der Agentur und der Organisation der Vereinten
 Nationen abgeschlossen worden ist;
 In der Erwägung, dass die Generalversammlung der Organisation der Vereinten
-Nationen im Bestreben, die Privilegien und Immunitäten der Organisation der
-Vereinten Nationen und der verschiedenen Organisationen, die mit ihr eine Vereinbarung abgeschlossen haben, nach Möglichkeit zu vereinheitlichen, das Abkommen
+Nationen im Bestreben, die Privilegien und Immunitäten der Organisation der Vereinten Nationen und der verschiedenen Organisationen, die mit ihr eine Vereinbarung abgeschlossen haben, nach Möglichkeit zu vereinheitlichen, das Abkommen
 über die Privilegien und Immunitäten der Spezialorganisationen angenommen hat
 und dass diesem mehrere Mitglieder der Organisation der Vereinten Nationen beigetreten sind; hat
 das Direktionskomitee
@@ -146,8 +146,8 @@ Abschnitt 8
 Die Agentur, ihre Guthaben, Einkünfte und anderen Vermögenswerte sind befreit:
 a)
 
-von jeder direkten Steuer; es versteht sich indessen, dass die Agentur die Befreiung von Abgaben, die nicht mehr als eine Entschädigung für öffentliche
-Dienste sind, nicht beanspruchen wird;
+von jeder direkten Steuer; es versteht sich indessen, dass die Agentur die
+Befreiung von Abgaben, die nicht mehr als eine Entschädigung für öffentliche Dienste sind, nicht beanspruchen wird;
 
 b)
 
@@ -264,7 +264,8 @@ Immunität verhindern würde, dass der Gerechtigkeit Genüge geschieht, und ihre
 Aufhebung erfolgen kann, ohne dass der Zweck beeinträchtigt wird, für den sie
 gewährt wurde.
 Abschnitt 16
-Die Bestimmungen der Abschnitte 12, 13 und 14 können nicht gegenüber den Behörden des Staates geltend gemacht werden, dem die betreffende Person angehört
+Die Bestimmungen der Abschnitte 12, 13 und 14 können nicht gegenüber den
+Behörden des Staates geltend gemacht werden, dem die betreffende Person angehört
 oder dessen Vertreter sie ist oder war.
 Art. VI
 
@@ -279,7 +280,8 @@ a) Die Beamten der Agentur:
 i)
 
 sind in bezug auf Handlungen in dienstlicher Eigenschaft (einschliesslich
-ihrer mündlichen und schriftlichen Äusserungen) von der Gerichtsbarkeit befreit;
+ihrer mündlichen und schriftlichen Äusserungen) von der Gerichtsbarkeit
+befreit;
 5
 
 0.192.110.127.32
@@ -303,7 +305,8 @@ Heimkehr die gleichen Erleichterungen, wie sie den in vergleichbarem Rang
 stehenden Mitgliedern diplomatischer Vertretungen zustehen;
 
 vi) geniessen das Recht, ihr Mobiliar und ihre Effekten bei ihrem ersten Dienstantritt im betreffenden Land zollfrei einzuführen.
-b) Die Beamten der Agentur, die gemäss Artikel XII des Statuts der Agentur Inspektionsaufgaben erfüllen oder gemäss Artikel XI des genannten Statuts mit der
+b) Die Beamten der Agentur, die gemäss Artikel XII des Statuts der Agentur
+Inspektionsaufgaben erfüllen oder gemäss Artikel XI des genannten Statuts mit der
 Prüfung eines Projekts beauftragt sind, geniessen in Erfüllung ihrer Aufgaben und
 im Verlaufe ihrer Dienstreisen alle übrigen in Artikel VII dieser Vereinbarung
 aufgeführten Privilegien und Immunitäten, soweit dies zur wirksamen Erfüllung der
@@ -321,8 +324,7 @@ Abschnitt 20
 Ausser den in den Abschnitten 18 und 19 vorgesehenen Privilegien und Immunitäten
 geniessen der Generaldirektor der Agentur sowie jeder während seiner Abwesenheit
 in seinem Namen handelnde Beamte und ihre Ehegatten und minderjährigen Kinder
-die Privilegien, Immunitäten, Befreiungen und Erleichterungen, die gemäss internationalem Recht den diplomatischen Vertretern, ihren Ehegatten und minderjährigen
-Kindern zuteil werden. Dieselben Privilegien, Immunitäten und Erleichterungen
+die Privilegien, Immunitäten, Befreiungen und Erleichterungen, die gemäss internationalem Recht den diplomatischen Vertretern, ihren Ehegatten und minderjährigen Kindern zuteil werden. Dieselben Privilegien, Immunitäten und Erleichterungen
 werden auch den stellvertretenden Generaldirektoren und den in gleichwertigem
 Rang stehenden Beamten der Agentur zuteil.
 
@@ -349,8 +351,10 @@ Art. VII
 Mit Missionen beauftragte Experten der Agentur
 
 Abschnitt 23
-Die Experten (andere als die in Artikel VI bezeichneten Beamten), die in Kommissionen der Agentur tätig sind oder für die Agentur Aufträge mit Einschluss der Inspektionsaufgaben gemäss Artikel XII des Statuts der Agentur und Projektprüfungen
-gemäss Artikel XI des Statuts ausführen, geniessen, auch auf Dienstreisen in Verbindung mit solchen Kommissionen oder Aufträgen, folgende Privilegien und Immunitäten, soweit dies für die wirksame Erfüllung ihrer Aufgaben nötig ist:
+Die Experten (andere als die in Artikel VI bezeichneten Beamten), die in Kommissionen der Agentur tätig sind oder für die Agentur Aufträge mit Einschluss der
+Inspektionsaufgaben gemäss Artikel XII des Statuts der Agentur und Projektprüfungen gemäss Artikel XI des Statuts ausführen, geniessen, auch auf Dienstreisen in
+Verbindung mit solchen Kommissionen oder Aufträgen, folgende Privilegien und
+Immunitäten, soweit dies für die wirksame Erfüllung ihrer Aufgaben nötig ist:
 a)
 
 Befreiung von Verhaftung oder Zurückhaltung und Beschlagnahme ihres
@@ -435,7 +439,8 @@ b)
 
 im Falle eines Beamten, auf den Abschnitt 20 nicht anwendbar ist, darf eine
 Ausweisungsverfügung durch die Landesbehörden nicht ohne Genehmigung
-des Aussenministers des betreffenden Landes getroffen werden; diese Genehmigung darf erst nach einer Konsultation mit dem Generaldirektor der
+des Aussenministers des betreffenden Landes getroffen werden; diese
+Genehmigung darf erst nach einer Konsultation mit dem Generaldirektor der
 Agentur erteilt werden; wird gegen einen Beamten ein Ausweisungsverfahren eingeleitet, so hat der Generaldirektor der Agentur das Recht, die davon
 betroffene Person in diesem Verfahren zu vertreten.
 
@@ -534,7 +539,8 @@ Schlussbestimmungen
 
 Abschnitt 38
 Diese Vereinbarung wird allen Mitgliedern der Agentur zur Annahme übermittelt.
-Die Annahme erfolgt durch Hinterlegung einer Annahmeurkunde beim Generaldirektor; die Vereinbarung tritt für jedes Mitglied mit der Hinterlegung seiner Annahmeurkunde in Kraft. Es wird unterstellt, dass ein Staat, in dessen Namen eine
+Die Annahme erfolgt durch Hinterlegung einer Annahmeurkunde beim Generaldirektor; die Vereinbarung tritt für jedes Mitglied mit der Hinterlegung seiner
+Annahmeurkunde in Kraft. Es wird unterstellt, dass ein Staat, in dessen Namen eine
 Annahmeurkunde hinterlegt wird, in der Lage sein muss, die Bestimmungen dieser
 Vereinbarung auf Grund seiner Gesetzgebung anzuwenden. Der Generaldirektor
 übermittelt der Regierung jedes Staates, der Mitglied der Agentur ist oder wird, eine
@@ -543,7 +549,8 @@ Hinterlegung jeder Annahmeurkunde sowie von jeder Kündigungsmitteilung gemäss
 Abschnitt 39.
 Jedes Mitglied der Agentur kann Vorbehalte zu dieser Vereinbarung machen. Es
 kann dies nur bei der Hinterlegung der Annahmeurkunde tun; der Generaldirektor
-gibt den Wortlaut der Vorbehalte unverzüglich allen Mitgliedern der Agentur bekannt.
+gibt den Wortlaut der Vorbehalte unverzüglich allen Mitgliedern der Agentur
+bekannt.
 Abschnitt 39
 Diese Vereinbarung bleibt zwischen der Agentur und jedem Mitglied, das eine
 Annahmeurkunde hinterlegt hat, so lange in Kraft, als dieses Mitglied Agenturmitglied bleibt oder bis das Direktionskomitee eine revidierte Vereinbarung genehmigt
@@ -563,11 +570,14 @@ Abschnitt 38 vorgesehenen Verfahren angenommen worden sind.
 
 Internationale Organisationen
 
-Geltungsbereich der Vereinbarung am 18. März 2004
+Geltungsbereich am 6. Juni 20076
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -594,6 +604,7 @@ Indonesien*
 Irak
 Iran
 Irland
+Island
 Italien*
 Jamaika
 Japan
@@ -607,191 +618,155 @@ Korea (Süd-)*
 Kroatien
 Kuba*
 Kuwait
-Lettland
-Litauen
-Luxemburg*
-Marokko*
-Mauritius
 
 12. Februar
+1963
 10. April
+2003
 15. Oktober
+1963
 9. Mai
-2. Dezember
+1986
+2. Dezember 1966
 26. Oktober
+1965
 30. Januar
+0203
 10. April
+1968
 13. Juni
+1966
 17. Juni
-8. Dezember
+1968
+8. Dezember 1987
 16. Juli
+1984
 14. März
+1962
 4. August
+1960
 16. April
+1969
 12. Februar
+1992
 29. Juli
-16. Dezember
-2. November
+1960
+16. Dezember 1963
+2. November 1970
 21. Januar
+1986
 10. März
+1961
 4. Juni
-23. November
+1971
+23. November 1960
 21. Mai
+1974
 29. Februar
+1972
+19. März
+2007
 20. Juni
-5. September
+1985
+5. September 1967
 18. April
+1963
 27. Oktober
-22. September
+1982
+22. September 1988
 15. Juni
+1966
 9. April
+1998
 1. Juli
+1983
 9. April
+2003
 17. Januar
+1962
 12. Februar
+1993
 24. August
-15. September
-5. Januar
-28. Februar
-24. März
-30. März
-7. April
+1982
+15. September 1998
+
+12. Februar
+1963
+10. April
+2003
+15. Oktober
+1963
+9. Mai
+1986
+2. Dezember 1966
+26. Oktober
+1965
+30. Januar
+2003
+10. April
+1968
+13. Juni
+1966
+17. Juni
+1968
+8. Dezember 1987
+16. Juli
+1984
+14. März
+1962
+4. August
+1960
+16. April
+1969
+12. Februar
+1992
+29. Juli
+1960
+16. Dezember 1963
+2. November 1970
+21. Januar
+1986
+10. März
+1961
+4. Juni
+1971
+23. November 1960
+21. Mai
+1974
+29. Februar
+1972
+19. März
+2007
+20. Juni
+1985
+5. September 1967
+18. April
+1963
+27. Oktober
+1982
+22. September 1988
+15. Juni
+1966
+9. April
+1998
+1. Juli
+1983
+9. April
+2003
+17. Januar
+1962
+12. Februar
+1993
+24. August
+1982
+15. September 1998
+
+6
 
 12
 
-In-Kraft-Treten
-
-1963
-2003
-1963
-1986
-1966
-1965
-0203
-1968
-1966
-1966
-1987
-1984
-1962
-1960
-1969
-1992
-1960
-1963
-1970
-1986
-1961
-1971
-1960
-1974
-1972
-1985
-1967
-1963
-1982
-1988
-1966
-1998
-1983
-2003
-1962
-1993
-1982
-1998
-2000
-2001
-1972
-1977
-1975
-
-12. Februar
-10. April
-15. Oktober
-9. Mai
-2. Dezember
-26. Oktober
-30. Januar
-10. April
-13. Juni
-17. Juni
-8. Dezember
-16. Juli
-14. März
-4. August
-16. April
-12. Februar
-29. Juli
-16. Dezember
-2. November
-21. Januar
-10. März
-4. Juni
-23. November
-21. Mai
-29. Februar
-20. Juni
-5. September
-18. April
-27. Oktober
-22. September
-15. Juni
-9. April
-1. Juli
-9. April
-17. Januar
-12. Februar
-24. August
-15. September
-5. Januar
-28. Februar
-24. März
-30. März
-7. April
-
-1963
-2003
-1963
-1986
-1966
-1965
-2003
-1968
-1966
-1966
-1987
-1984
-1962
-1960
-1969
-1992
-1960
-1963
-1970
-1986
-1961
-1971
-1960
-1974
-1972
-1985
-1967
-1963
-1982
-1988
-1966
-1998
-1983
-2003
-1962
-1993
-1982
-1998
-2000
-2001
-1972
-1977
-1975
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.192.110.127.32
 
@@ -801,25 +776,37 @@ Internationalen Atomenergie-Agentur
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Lettland
+Litauen
+Luxemburg*
+Marokko*
+Mauritius
 Mexiko*
 Mongolei
+Montenegro
 Neuseeland
 Nicaragua
 Niederlande*
 Aruba
 Niederländische Antillen
 Niger
+Nigeria
 Norwegen
 Pakistan*
 Philippinen
 Polen*
+Portugal
 Rumänien*
 Russland*
 Schweden
 Schweiz*
-Serbien und Montenegro
+Senegal
+Serbien
 Singapur*
 Slowakei
 Slowenien
@@ -836,141 +823,152 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
-19. Oktober
-12. Januar
-22. Juni
-17. Oktober
-29. August
-1. Januar
-29. August
-17. Juni
-10. Oktober
-16. April
-17. Dezember
-24. Juli
-7. Oktober
-1. Juli
-8. September
-16. September
-28. April
-19. Juli
-10. Februar
-7. Juli
-21. Mai
-13. September
-18. Dezember
-15. Mai
+5. Januar
+2000
+28. Februar
+2001
 24. März
-28. Dezember
+1972
+30. März
+1977
+7. April
+1975
+19. Oktober
+1983
+12. Januar
+1976
+21. März
+2007 N
+22. Juni
+1961
+17. Oktober
+1977
+29. August
+1963
+1. Januar
+1986
+29. August
+1963
+17. Juni
+1969
+4. April
+2007
+10. Oktober
+1961
+16. April
+1963
+17. Dezember 1962
+24. Juli
+1970
+27. November 2006
+7. Oktober
+1970
+1. Juli
+1966
+8. September 1961
+16. September 1969
+15. Dezember 2006
+28. April
+1992
+19. Juli
+1973
+10. Februar
+1993 N
+7. Juli
+1992 N
+21. Mai
+1984
+13. September 2002
+18. Dezember 1989
+15. Mai
+1962
+24. März
+1994 N
+28. Dezember 1967
 26. Juni
+1978
 5. Oktober
+1966
 14. Juli
-19. September
+1967
+19. September 1961
 31. Juli
+1969
 27. Juli
+1983
+
+5. Januar
+2000
+28. Februar
+2001
+24. März
+1972
+30. März
+1977
+7. April
+1975
+19. Oktober
+1983
+12. Januar
+1976
+30. Oktober
+2006
+22. Juni
+1961
+17. Oktober
+1977
+29. August
+1963
+1. Januar
+1986
+29. August
+1963
+17. Juni
+1969
+4. April
+2007
+10. Oktober
+1961
+16. April
+1963
+17. Dezember 1962
+24. Juli
+1970
+27. November 2006
+7. Oktober
+1970
+1. Juli
+1966
+8. September 1961
+16. September 1969
+15. Dezember 2006
+27. April
+1992
+19. Juli
+1973
+27. September 1993
+21. September 1992
+21. Mai
+1984
+13. September 2002
+18. Dezember 1989
+15. Mai
+1962
+27. September 1993
+28. Dezember 1967
+26. Juni
+1978
+5. Oktober
+1966
+14. Juli
+1967
+19. September 1961
+31. Juli
+1969
+27. Juli
+1983
 
 *
-
-In-Kraft-Treten
-
-1983
-1976
-1961
-1977
-1963
-1986
-1963
-1969
-1961
-1963
-1962
-1970
-1970
-1966
-1961
-1969
-1992
-1973
-1993 N
-1992 N
-1984
-2002
-1989
-1962
-1994 N
-1967
-1978
-1966
-1967
-1961
-1969
-1983
-
-19. Oktober
-12. Januar
-22. Juni
-17. Oktober
-29. August
-1. Januar
-29. August
-17. Juni
-10. Oktober
-16. April
-17. Dezember
-24. Juli
-7. Oktober
-1. Juli
-8. September
-16. September
-27. April
-19. Juli
-27. September
-21. September
-21. Mai
-13. September
-18. Dezember
-15. Mai
-27. September
-28. Dezember
-26. Juni
-5. Oktober
-14. Juli
-19. September
-31. Juli
-27. Juli
-
-1983
-1976
-1961
-1977
-1963
-1986
-1963
-1969
-1961
-1963
-1962
-1970
-1970
-1966
-1961
-1969
-1992
-1973
-1993
-1992
-1984
-2002
-1989
-1962
-1993
-1967
-1978
-1966
-1967
-1961
-1969
-1983
 
 Vorbehalte und Erklärungen siehe hiernach.
 
@@ -1007,12 +1005,14 @@ gebracht werden und dass die Entscheidung des Gerichtes von den Parteien als
 bindend anerkannt wird.
 (Eine Erklärung zu diesen Vorbehalten hat folgenden Wortlaut:
 Die Vorbehalte, auf die in der besagten Urkunde verwiesen wird, beziehen sich nicht
-auf die Gesamtheit der Bestimmungen in Abschnitt 26 der Vereinbarung, sondern lediglich auf diejenigen, welche die Streitigkeiten an den Internationalen Gerichtshof
+auf die Gesamtheit der Bestimmungen in Abschnitt 26 der Vereinbarung, sondern
+lediglich auf diejenigen, welche die Streitigkeiten an den Internationalen Gerichtshof
 verweisen und die Bindungswirkung der Gerichtsentscheide betreffen.)
 
 Dänemark
 Die Dänische Regierung behält sich ungeachtet der Abschnitte 20 und 32 das Recht
-vor, die dänischen Rechtsvorschriften über Zölle und Verbrauchssteuern auf dänische Bürger anzuwenden sowie auf andere Personen insoweit, als sie private Geschäfte in Dänemark betreiben.
+vor, die dänischen Rechtsvorschriften über Zölle und Verbrauchssteuern auf dänische Bürger anzuwenden sowie auf andere Personen insoweit, als sie private
+Geschäfte in Dänemark betreiben.
 
 14
 
@@ -1039,12 +1039,15 @@ Art. VI Abschnitt 18
 Indonesische Staatsangehörige, die als Beamte der Agentur in Indonesien tätig sind,
 geniessen lediglich jene den Beamten der Agentur laut Vereinbarung gewährten
 Vorteile und Privilegien, welche sich auch aus Artikel XV des Statuts ergeben, wie
-die Befreiung von der Gerichtsbarkeit in bezug auf Handlungen, die sie in dienstlicher Eigenschaft vorgenommen haben (einschliesslich ihrer mündlichen und schriftlichen Äusserungen).
+die Befreiung von der Gerichtsbarkeit in bezug auf Handlungen, die sie in dienstlicher Eigenschaft vorgenommen haben (einschliesslich ihrer mündlichen und
+schriftlichen Äusserungen).
 Italien
 1. Hinsichtlich der in Artikel VI Abschnitt 18 Buchstabe a Ziffer ii der Vereinbarung genannten Steuerbefreiungen behält sich die italienische Regierung das
-Recht vor, den Gesamtbetrag der Gehälter und sonstigen Bezüge italienischer Bediensteter der Agentur, die ihren Aufenthalt in Italien haben, sowie anderer Bediensteter der Agentur, die ihren ständigen Aufenthalt in Italien haben, für die Zwecke
-einer möglichen Besteuerung von Einkommen aus anderen Quellen in Italien zu
-berücksichtigen.
+Recht vor, den Gesamtbetrag der Gehälter und sonstigen Bezüge italienischer
+Bediensteter der Agentur, die ihren Aufenthalt in Italien haben, sowie anderer
+Bediensteter der Agentur, die ihren ständigen Aufenthalt in Italien haben, für die
+Zwecke einer möglichen Besteuerung von Einkommen aus anderen Quellen in
+Italien zu berücksichtigen.
 2. Die in Artikel III Abschnitt 3, Artikel V Abschnitt 12 Buchstabe a, Artikel VI
 Abschnitt 18 Buchstabe a Ziffer i und Artikel VII Abschnitt 23 Buchstaben a und b
 der Vereinbarung genannte Befreiung von der Gerichtsbarkeit gilt weder im Fall
@@ -1090,7 +1093,8 @@ Immunitäten.
 Im Streitfall muss jedes Rekursverfahren vor dem Internationalen Gerichtshof aufgrund einer Zustimmung aller interessierten Parteien eingeleitet werden.
 Mexiko
 1. Beim Beitritt zu der Vereinbarung erklärt die mexikanische Regierung, dass die
-Rechtsfähigkeit Immobilien zu erwerben und darüber zu verfügen, erwähnt in Abschnitt 2 des Artikels II der Vereinbarung, der gültigen nationalen Gesetzgebung
+Rechtsfähigkeit Immobilien zu erwerben und darüber zu verfügen, erwähnt in
+Abschnitt 2 des Artikels II der Vereinbarung, der gültigen nationalen Gesetzgebung
 unterstellt ist.
 
 16
@@ -1100,8 +1104,10 @@ Internationalen Atomenergie-Agentur
 
 0.192.110.127.32
 
-2. Die Funktionäre und die Experten mexikanischer Nationalität der Agentur geniessen bei der Ausübung ihrer Funktionen auf mexikanischem Territorium keine
-anderen Privilegien, als ihnen je nach Fall durch Absatz i), iii) und vi) des Abschnitts 18 und durch die Absätze a), b), c), d) und f) des Abschnitts 23 gewährt
+2. Die Funktionäre und die Experten mexikanischer Nationalität der Agentur
+geniessen bei der Ausübung ihrer Funktionen auf mexikanischem Territorium keine
+anderen Privilegien, als ihnen je nach Fall durch Absatz i), iii) und vi) des
+Abschnitts 18 und durch die Absätze a), b), c), d) und f) des Abschnitts 23 gewährt
 werden. Es versteht sich, dass die Unverletzbarkeit gemäss Absatz c) des Abschnitts
 23 nur für die offiziellen Papiere und Dokumente gewährt wird.
 3. Die Vorschriften betreffend der Beschlagnahmung von Geldern, Gold oder
@@ -1118,7 +1124,10 @@ des Königsreichs (d.h. die Niederlande, Surinam und die Niederländischen Antil
 verstanden werden. In Artikel VIII Abschnitt 27 bezeichnet der Ausdruck « Land »
 jedoch das Königreich der Niederlande.
 Pakistan
-Die den Beamten der Agentur in der Vereinbarung gewährten Privilegien und Immunitäten mit Ausnahme derjenigen, die sich auch aus Artikel XV des Statuts ergeben, z. B. die Immunität von der Gerichtsbarkeit für Handlungen, die sie in dienstlicher Eigenschaft vorgenommen haben (einschliesslich ihrer mündlichen und
+Die den Beamten der Agentur in der Vereinbarung gewährten Privilegien und
+Immunitäten mit Ausnahme derjenigen, die sich auch aus Artikel XV des Statuts
+ergeben, z. B. die Immunität von der Gerichtsbarkeit für Handlungen, die sie in
+dienstlicher Eigenschaft vorgenommen haben (einschliesslich ihrer mündlichen und
 schriftlichen Äusserungen), sollen nicht für pakistanische Staatsangehörige gelten,
 die als Beamte der Agentur in Pakistan tätig sind.
 Polen
@@ -1142,7 +1151,7 @@ barung an den Internationalen Gerichtshof beharrt die UdSSR nach wie vor auf dem
 Standpunkt, dass in jedem Einzelfall die Zustimmung aller Streitparteien eingeholt
 werden muss, bevor die Streitigkeit beim Internationalen Gerichtshof anhängig
 gemacht werden kann. Dieser Vorbehalt gilt auch für die Bestimmung des Abschnittes 34, wonach das Gutachten des Gerichtshofs als bindend anzuerkennen ist.
-Schweiz6
+Schweiz7
 (Artikel VI Abschnitt 19 Absatz 2). Die Schweiz behält sich die Möglichkeit vor,
 Gesuchen der Agentur um Aufschiebung der Aufbietung nicht stattzugeben, wobei
 es die Meinung hat, dass die zuständigen Bundesbehörden diese Gesuche mit
@@ -1170,7 +1179,7 @@ Vereinbarung nur mit Zustimmung aller an einer Streitigkeit beteiligten Parteien
 dem Internationalen Gerichtshof unterbreitet werden können. Die Ungarische Volksrepublik macht ferner einen Vorbehalt zu der Bestimmung des Abschnittes 34,
 wonach das Gutachten des Gerichtshofs in gewissen Fällen bindend ist.
 
-6
+7
 
 18
 
