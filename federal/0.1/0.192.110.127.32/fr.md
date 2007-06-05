@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accord du 1<sup>er</sup> juillet 1959 sur les privilèges et immunités de l'Agence internationale de l'énergie atomique"
 lang: "fr"
-version: "2004-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20040318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20040318-fr-pdf-a.pdf"
+version: "2007-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20070606/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20070606-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 18 juin 19691
 Instrument d’acceptation déposé par la Suisse le 16 septembre 1969
 Entré en vigueur pour la Suisse le 16 septembre 1969
 
-(Etat le 22 juin 2004)
+(Etat le 6 juin 2007)
 
 Attendu que le par. C de l’Art. XV du Statut de l’Agence internationale de l’énergie
 atomique2 dispose que la capacité juridique et les privilèges et immunités mentionnés dans ledit Article doivent être définis dans un accord ou des accords distincts qui
@@ -33,7 +33,8 @@ Attendu que l’Assemblée générale de l’Organisation des Nations Unies, sou
 l’unification, dans la mesure du possible, des privilèges et immunités dont jouissent
 l’Organisation des Nations Unies et les diverses institutions ayant conclu un accord
 avec ladite Organisation, a adopté la Convention sur les privilèges et immunités des
-institutions spécialisées et que plusieurs Etats Membres de l’Organisation des Nations Unies ont adhéré à ladite Convention;
+institutions spécialisées et que plusieurs Etats Membres de l’Organisation des
+Nations Unies ont adhéré à ladite Convention;
 Le Conseil des gouverneurs
 1. A approuvé, sans engager les gouvernements représentés au Conseil, le texte ciaprès qui, d’une manière générale, reprend les dispositions de la Convention sur les
 privilèges et immunités des institutions spécialisées;
@@ -119,7 +120,7 @@ avoir des comptes en n’importe quelle monnaie;
 b)
 
 L’Agence peut transférer librement ses fonds, son or ou ses devises d’un
-pays dans un autre ou à l'intérieur d’un pays quelconque et convertir toutes
+pays dans un autre ou à l’intérieur d’un pays quelconque et convertir toutes
 devises détenues par elle en toute autre monnaie.
 
 Section 7
@@ -130,8 +131,9 @@ Section 8
 L’Agence, ses avoirs, revenus et autres biens sont:
 a)
 
-Exonérés de tout impôt direct; il est entendu, toutefois, que l’Agence ne demandera pas l’exonération d’impôts qui ne seraient pas en excès de la simple
-rémunération de services d’utilité publique;
+Exonérés de tout impôt direct; il est entendu, toutefois, que l’Agence ne
+demandera pas l’exonération d’impôts qui ne seraient pas en excès de la
+simple rémunération de services d’utilité publique;
 
 b)
 
@@ -260,20 +262,18 @@ i)
 Jouissent de l’immunité de juridiction pour les actes accomplis par eux en
 leur qualité officielle (y compris leurs paroles et écrits);
 
-ii)
-
-Jouissent, en ce qui concerne les traitements et émoluments qui leur sont
-versés par l’Agence, des mêmes exonérations d’impôt que celles dont jouis-
-
 5
 
 0.192.110.127.32
+ii)
 
 Organisations internationales
 
-sent les fonctionnaires de l’Organisation des Nations Unies, et dans les mêmes conditions;
-iii) Ne sont pas soumis, non plus que leurs conjoints et les membres de leur famille vivant à leur charge, aux mesures restrictives relatives à l’immigration,
-ni aux formalités d’enregistrement des étrangers;
+Jouissent, en ce qui concerne les traitements et émoluments qui leur sont
+versés par l’Agence, des mêmes exonérations d’impôt que celles dont jouissent les fonctionnaires de l’Organisation des Nations Unies, et dans les mêmes conditions;
+
+iii) Ne sont pas soumis, non plus que leurs conjoints et les membres de leur
+famille vivant à leur charge, aux mesures restrictives relatives à l’immigration, ni aux formalités d’enregistrement des étrangers;
 iv) Jouissent, en ce qui concerne les facilités de change, des mêmes privilèges
 que les membres des missions diplomatiques d’un rang comparable;
 v)
@@ -290,8 +290,10 @@ l’exercice effectif desdites fonctions.
 Section 19
 Les fonctionnaires de l’Agence sont exempts de toute obligation relative au service
 national. Toutefois, cette exemption sera, par rapport aux Etats dont ils sont les ressortissants, limitée à ceux des fonctionnaires de l’Agence qui, en raison de leurs
-fonctions, auront été nommément désignés sur une liste établie par le Directeur général de l’Agence et approuvée par l’Etat dont ils sont les ressortissants.
-En cas d’appel au service national d’autres fonctionnaires de l’Agence, l’Etat intéressé accordera, à la demande de l’Agence, les sursis d’appel qui pourraient être nécessaires en vue d’éviter l’interruption d’un service essentiel.
+fonctions, auront été nommément désignés sur une liste établie par le Directeur
+général de l’Agence et approuvée par l’Etat dont ils sont les ressortissants.
+En cas d’appel au service national d’autres fonctionnaires de l’Agence, l’Etat intéressé accordera, à la demande de l’Agence, les sursis d’appel qui pourraient être
+nécessaires en vue d’éviter l’interruption d’un service essentiel.
 Section 20
 Outre les privilèges et immunité prévus aux sections 18 et 19, le Directeur général
 de l’Agence, ainsi que tout fonctionnaire agissant en son nom pendant son absence,
@@ -305,8 +307,6 @@ Section 21
 Les privilèges et immunités sont accordés aux fonctionnaires uniquement dans
 l’intérêt de l’Agence et non pour leur bénéfice personnel. L’Agence pourra et devra
 lever l’immunité accordée à un fonctionnaire dans tous les cas où, à son avis, cette
-immunité empêcherait que justice ne soit faite et où l’immunité peut être levée sans
-porter préjudice aux intérêts de l’Agence.
 6
 
 Privilèges et immunités de l’Agence internationale
@@ -314,6 +314,8 @@ de l’énergie atomique
 
 0.192.110.127.32
 
+immunité empêcherait que justice ne soit faite et où l’immunité peut être levée sans
+porter préjudice aux intérêts de l’Agence.
 Section 22
 L’Agence collaborera en tout temps avec les autorités compétentes des Etats Membres en vue de faciliter la bonne administration de la justice, d’assurer l’observation
 des règlements de police et d’éviter tout abus auquel pourraient donner lieu les privilèges, immunités et facilités énumérés au présent article.
@@ -322,7 +324,8 @@ Art. VII
 Experts en mission pour l’agence
 
 Section 23
-Les experts (autres que les fonctionnaires visés à l’article VI) qui exercent des fonctions auprès des commissions de l’Agence ou accomplissent des missions pour cette
+Les experts (autres que les fonctionnaires visés à l’art. VI) qui exercent des fonctions
+auprès des commissions de l’Agence ou accomplissent des missions pour cette
 dernière, y compris des missions en qualité d’inspecteurs conformément à l’Art. XII
 du Statut de l’Agence ou en qualité de chargés d’étude conformément à l’Art. XI
 dudit Statut, jouissent des privilèges et immunités ci-après dans la mesure où ils sont
@@ -412,9 +415,9 @@ conformément à la procédure diplomatique applicable aux envoyés diplomatique
 b)
 
 Dans le cas d’un fonctionnaire auquel ne s’applique pas la section 20, aucune décision d’expulsion ne sera prise par les autorités territoriales sans
-l’approbation du Ministre des affaires étrangères du pays en question, approbation qui ne sera donnée qu’après consultation avec le Directeur général
-de l’Agence; si une procédure d’expulsion est engagée contre un fonctionnaire, le Directeur général de l’Agence aura le droit d’intervenir dans cette
-procédure pour la personne contre laquelle elle est intentée.
+l’approbation du Ministre des affaires étrangères du pays en question,
+approbation qui ne sera donnée qu’après consultation avec le Directeur général de l’Agence; si une procédure d’expulsion est engagée contre un fonctionnaire, le Directeur général de l’Agence aura le droit d’intervenir dans
+cette procédure pour la personne contre laquelle elle est intentée.
 
 Privilèges et immunités de l’Agence internationale
 de l’énergie atomique
@@ -475,12 +478,16 @@ immunité n’a pas été levée conformément aux dispositions des sections 21 
 Organisations internationales
 
 Section 34
-A moins que, dans un cas donné, les parties ne conviennent d’avoir recours à un autre mode de règlement, toute contestation portant sur l’interprétation ou l’application
-du présent Accord sera portée devant la Cour internationale de Justice, conformément au Statut de la Cour3. Si un différend s’élève entre l’Agence et un Etat Membre, et que les parties ne conviennent d’aucun autre mode de règlement, un avis
-consultatif sur tout point de droit soulevé sera demandé en conformité de l’Art. 96
-de la Charte des Nations Unies4 et de l’Art. 65 du Statut de la Cour, ainsi que des
-dispositions correspondantes de l’Accord conclu entre l’Organisation des Nations
-Unies et l’Agence. L’avis de la Cour sera accepté par les parties comme décisif.
+A moins que, dans un cas donné, les parties ne conviennent d’avoir recours à un
+autre mode de règlement, toute contestation portant sur l’interprétation ou
+l’application du présent Accord sera portée devant la Cour internationale de Justice,
+conformément au Statut de la Cour3. Si un différend s’élève entre l’Agence et un
+Etat Membre, et que les parties ne conviennent d’aucun autre mode de règlement, un
+avis consultatif sur tout point de droit soulevé sera demandé en conformité de
+l’Art. 96 de la Charte des Nations Unies4 et de l’Art. 65 du Statut de la Cour, ainsi
+que des dispositions correspondantes de l’Accord conclu entre l’Organisation des
+Nations Unies et l’Agence. L’avis de la Cour sera accepté par les parties comme
+décisif.
 Art. XI
 
 Interprétation
@@ -489,7 +496,8 @@ Section 35
 Les dispositions du présent Accord doivent être interprétées compte tenu des fonctions qui sont assignées à l’Agence par son Statut.
 Section 36
 Les dispositions du présent Accord ne comportent aucune limitation et ne portent en
-rien préjudice aux privilèges et immunités qui ont été déjà ou qui pourraient être accordés à l’Agence par un Etat, en raison du fait que le Siège ou les bureaux régionaux de l’Agence sont situés sur le territoire de cet Etat, ou que des fonctionnaires,
+rien préjudice aux privilèges et immunités qui ont été déjà ou qui pourraient être
+accordés à l’Agence par un Etat, en raison du fait que le Siège ou les bureaux régionaux de l’Agence sont situés sur le territoire de cet Etat, ou que des fonctionnaires,
 des experts, des produits, du matériel ou des installations appartenant à l’Agence se
 trouvent sur ledit territoire pour l’exécution de projets ou d’activités de l’Agence, y
 compris l’application de garanties à un projet de l’Agence ou autre arrangement. Le
@@ -508,7 +516,6 @@ Section 38
 Le présent Accord sera communiqué à tous les Membres de l’Agence pour acceptation. Celle-ci s’effectue par le dépôt auprès du Directeur général d’un instrument
 d’acceptation; l’Accord entre en vigueur, à l’égard de chaque Membre, à la date du
 dépôt de son instrument d’acceptation. Il est entendu que lorsqu’un instrument
-d’acceptation est déposé au nom d’un Etat, celui-ci doit être en mesure d’appliquer,
 3
 4
 
@@ -522,6 +529,7 @@ de l’énergie atomique
 
 0.192.110.127.32
 
+d’acceptation est déposé au nom d’un Etat, celui-ci doit être en mesure d’appliquer,
 en vertu de sa législation, les dispositions du présent Accord. Le Directeur général
 adressera une copie certifiée conforme du présent Accord au gouvernement de tout
 Etat qui est ou deviendra Membre de l’Agence, et informera tous les Membres du
@@ -532,8 +540,9 @@ Section 39
 Le présent Accord reste en vigueur entre l’Agence et tout Membre qui a déposé, un
 instrument d’acceptation, tant que ce Membre est Membre de l’Agence ou jusqu’à
 ce qu’un accord revisé soit approuvé par le Conseil des gouverneurs et que ledit
-Membre y soit devenu partie, étant entendu toutefois qui si un Membre remet au Directeur général un avis de dénonciation, le présent Accord cesse d’être en vigueur à
-l’égard dudit Membre un an après réception de cet avis par le Directeur général.
+Membre y soit devenu partie, étant entendu toutefois qui si un Membre remet au
+Directeur général un avis de dénonciation, le présent Accord cesse d’être en vigueur
+à l’égard dudit Membre un an après réception de cet avis par le Directeur général.
 Section 40
 A la demande d’un tiers des Etats parties au présent Accord, le Conseil des gouverneurs de l’Agence examine s’il y a lieu d’approuver des amendements audit Accord.
 Les amendements approuvés par le Conseil entrent en vigueur après leur acceptation
@@ -545,7 +554,7 @@ conformément à la procédure prévue à la section 38.
 
 Organisations internationales
 
-Champ d’application de l’accord le 18 mars 2004
+Champ d'application le 6 juin 20075
 Etats parties
 
 Ratification
@@ -562,7 +571,7 @@ Belgique*
 Bénin
 Bolivie
 Brésil
-Bulgarie
+Bulgarie*
 Cameroun
 Canada*
 Chili*
@@ -587,13 +596,10 @@ Indonésie*
 Iran
 Iraq
 Irlande
+Islande
 Italie*
 Jamaïque
 Japon
-Jordanie*
-Kazakhstan
-Koweït
-Lettonie
 
 13 septembre
 10 avril
@@ -630,13 +636,12 @@ Lettonie
 21 mai
 23 novembre
 29 février
+19 mars
 20 juin
 5 septembre
 18 avril
-27 octobre
-9 avril
-15 septembre
-5 janvier
+
+5
 
 12
 
@@ -652,7 +657,7 @@ Entrée en vigueur
 0203
 1968
 1966
-1966
+1968
 1988
 1966
 1987
@@ -677,13 +682,10 @@ Entrée en vigueur
 1974
 1960
 1972
+2007
 1985
 1967
 1963
-1982
-1998
-1998
-2000
 
 13 septembre
 10 avril
@@ -720,13 +722,10 @@ Entrée en vigueur
 21 mai
 23 novembre
 29 février
+19 mars
 20 juin
 5 septembre
 18 avril
-27 octobre
-9 avril
-15 septembre
-5 janvier
 
 2002
 2003
@@ -738,7 +737,7 @@ Entrée en vigueur
 2003
 1968
 1966
-1966
+1968
 1988
 1966
 1987
@@ -763,13 +762,13 @@ Entrée en vigueur
 1974
 1960
 1972
+2007
 1985
 1967
 1963
-1982
-1998
-1998
-2000
+
+Une version du champ d'application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.192.110.127.32
 
@@ -782,14 +781,20 @@ Ratification
 Déclaration de
 succession (S)
 
+Jordanie*
+Kazakhstan
+Koweït
+Lettonie
 Lituanie
 Luxembourg*
 Maroc*
 Maurice
 Mexique*
 Mongolie
+Monténégro
 Nicaragua
 Niger
+Nigéria
 Norvège
 Nouvelle-Zélande
 Pakistan*
@@ -798,12 +803,14 @@ Antilles néerlandaises
 Aruba
 Philippines
 Pologne*
+Portugal
 République tchèque
 Roumanie*
 Royaume-Uni
 Russie*
 Saint-Siège
-Serbie-et-Monténégro
+Sénégal
+Serbie
 Singapour*
 Slovaquie
 Slovénie
@@ -816,14 +823,20 @@ Turquie*
 Ukraine*
 Vietnam
 
+27 octobre
+9 avril
+15 septembre
+5 janvier
 28 février
 24 mars
 30 mars
 7 avril
 19 octobre
 12 janvier
+21 mars
 17 octobre
 17 juin
+4 avril
 10 octobre
 22 juin
 16 avril
@@ -832,11 +845,13 @@ Vietnam
 1er janvier
 17 décembre
 24 juillet
+27 novembre
 24 mars
 7 octobre
 19 septembre
 1er juillet
 21 janvier
+15 décembre
 28 avril
 19 juillet
 10 février
@@ -854,14 +869,20 @@ Vietnam
 
 Entrée en vigueur
 
+1982
+1998
+1998
+2000
 2001
 1972
 1977
 1975
 1983
 1976
+2007 S
 1977
 1969
+2007
 1961
 1961
 1963
@@ -870,11 +891,13 @@ Entrée en vigueur
 1986
 1962
 1970
+2006
 1994 S
 1970
 1961
 1966
 1986
+2006
 1992
 1973
 1993 S
@@ -888,14 +911,20 @@ Entrée en vigueur
 1966
 1969
 
+27 octobre
+9 avril
+15 septembre
+5 janvier
 28 février
 24 mars
 30 mars
 7 avril
 19 octobre
 12 janvier
+30 octobre
 17 octobre
 17 juin
+4 avril
 10 octobre
 22 juin
 16 avril
@@ -904,11 +933,13 @@ Entrée en vigueur
 1er janvier
 17 décembre
 24 juillet
+27 novembre
 27 septembre
 7 octobre
 19 septembre
 1er juillet
 21 janvier
+15 décembre
 27 avril
 19 juillet
 27 septembre
@@ -922,14 +953,20 @@ Entrée en vigueur
 5 octobre
 31 juillet
 
+1982
+1998
+1998
+2000
 2001
 1972
 1977
 1975
 1983
 1976
+2006
 1977
 1969
+2007
 1961
 1961
 1963
@@ -938,11 +975,13 @@ Entrée en vigueur
 1986
 1962
 1970
+2006
 1993
 1970
 1961
 1966
 1986
+2006
 1992
 1973
 1993
@@ -971,22 +1010,25 @@ d’Allemagne se réserve le droit d’imposer les nationaux de la RF d’Allema
 autant qu’elle n’a pas renoncé à ce droit en vertu de traités sur la double imposition.
 Belgique
 Conformément à l’art. XII, section 38, de l’Accord sur les privilèges et immunités de
-l’Agence internationale de l’énergie atomique, approuvé par le Conseil des Gouverneurs à Vienne, le 1er juillet 1959, le Gouvernement du Royaume de Belgique déclare exclure de l’application dudit Accord les dispositions contenues dans la dernière phrase de la section 20 de l’art. VI.
+l’Agence internationale de l’énergie atomique, approuvé par le Conseil des Gouverneurs à Vienne, le 1er juillet 1959, le Gouvernement du Royaume de Belgique
+déclare exclure de l’application dudit Accord les dispositions contenues dans la dernière phrase de la section 20 de l’art. VI.
 Bélarus
 Même réserve que celle de la Russie.
 Bulgarie
 En substance, même réserve que celle de la Russie.
 Canada
-L’exonération d’impôts ou de droits de douane exigés par des lois en vigueur au Canada ne s’applique pas aux citoyens canadiens résidant au Canada ou y ayant leur
+L’exonération d’impôts ou de droits de douane exigés par des lois en vigueur au
+Canada ne s’applique pas aux citoyens canadiens résidant au Canada ou y ayant leur
 résidence habituelle.
 Chili
 a) Le Gouvernement chilien fait une réserve en vertu de laquelle les privilèges et
 immunités conférés aux fonctionnaires de l’Agence internationale de l’énergie atomique ne seront pas appliqués aux ressortissants chiliens exerçant une activité au
-Chili en qualité de fonctionnaires de l’Agence. b) Le Gouvernement chilien fait une
-réserve quant aux dispositions de la section 4 dans le sens que, conformément à la
-pratique constitutionnelle et au droit national chiliens, les biens et avoirs de
-l’Agence internationale de l’énergie atomique peuvent être expropriés en vertu d’une
-loi générale ou spéciale autorisant l’expropriation pour des motifs d’importance publique ou d’intérêt national déterminés par le législateur.
+Chili en qualité de fonctionnaires de l’Agence.
+b) Le Gouvernement chilien fait une réserve quant aux dispositions de la section 4
+dans le sens que, conformément à la pratique constitutionnelle et au droit national
+chiliens, les biens et avoirs de l’Agence internationale de l’énergie atomique peuvent
+être expropriés en vertu d’une loi générale ou spéciale autorisant l’expropriation
+pour des motifs d’importance publique ou d’intérêt national déterminés par le législateur.
 Chine
 La Chine émet des réserves au sujet des sections 26 et 34, qui stipulent que les différends seront portés devant la Cour internationale de Justice et que l’avis de la Cour
 sera accepté par les parties comme décisif.
@@ -1013,7 +1055,8 @@ Cour, il faut obtenir dans chaque cas particulier le consentement de toutes les 
 au différend.
 Danemark
 Nonobstant les dispositions des sections 20 et 32, le Gouvernement danois se réserve
-le droit d’appliquer la législation danoise sur les impôts directs et indirects aux ressortissants danois ainsi qu’aux personnes exerçant une activité commerciale au Danemark.
+le droit d’appliquer la législation danoise sur les impôts directs et indirects aux ressortissants danois ainsi qu’aux personnes exerçant une activité commerciale au
+Danemark.
 Hongrie
 La République populaire hongroise accepte les sections 26 et 34 de l’Accord sous
 réserve que les différends portant sur l’interprétation ou l’application de l’Accord ne
@@ -1022,8 +1065,8 @@ toutes les parties impliquées dans le différend. La République populaire hong
 fait également une réserve à l’égard de la disposition de la section 34, selon laquelle
 l’avis de la Cour sera, dans certains cas, accepté par les parties comme décisif.
 Indonésie
-Article II, section 2b). L’Agence internationale de l’énergie atomique exerce sa capacité d’acquérir des biens immobiliers et d’en disposer en tenant dûment compte
-des lois et règlements nationaux.
+Art. II, section 2b). L’Agence internationale de l’énergie atomique exerce sa capacité d’acquérir des biens immobiliers et d’en disposer en tenant dûment compte des
+lois et règlements nationaux.
 Art. X, section 34. En ce qui concerne la compétence de la Cour internationale de
 Justice en matière de différends portant sur l’interprétation ou l’application de
 l’accord, le Gouvernement indonésien se réserve le droit de maintenir que, dans chaque cas particulier, l’assentiment des parties au différend est nécessaire pour que la
@@ -1070,7 +1113,6 @@ de l’accord, est soumise à la législation nationale en vigueur.
 qui leur sont conférés, suivant le cas, par les al. i), iii) et vi) de la section 18 et les
 par. a), b), c), d) et f) de la section 23, étant entendu que l’inviolabilité mentionnée
 au par. c) de la section 23 n’est accordée que pour les papiers et documents officiels.
-3. Les dispositions relatives à la détention de fonds, d’or ou de devises de toute nature ainsi que de comptes dans une monnaie quelconque, et au transfert et à la
 
 16
 
@@ -1079,6 +1121,8 @@ de l’énergie atomique
 
 0.192.110.127.32
 
+3. Les dispositions relatives à la détention de fonds, d’or ou de devises de toute
+nature ainsi que de comptes dans une monnaie quelconque, et au transfert et à la
 convertibilité de telles monnaies sur le territoire mexicain sont soumises aux dispositions légales en vigueur dans ce domaine.
 (Le Gouvernement mexicain interprète cette réserve dans le sens que les dispositions
 légales pertinentes seront appliquées de manière à ne pas empêcher ni gêner
@@ -1089,10 +1133,9 @@ autres que ceux qui découlent également de l’art. XV du statut, tels que l�
 de juridiction pour les actes accomplis par eux en leur qualité officielle (y compris
 leurs paroles et écrits), ne seront pas appliqués aux ressortissants pakistanais exerçant une activité au Pakistan en qualité de fonctionnaire de l’Agence.
 Pays-Bas
-Le terme pays, aux sections 6 b et 8 b de l’art. III, et à la section 18 a vi de l’article
-VI, doit être interprété comme signifiant l’un quelconque des pays du Royaume
-(c’est-à-dire les Pays-Bas, le Surinam et les Antilles néerlandaises). Toutefois, à la
-section 27 de l’art. VIII, le terme pays signifie le Royaume des Pays-Bas.
+Le terme pays, aux sections 6 b et 8 b de l’art. III, et à la section 18 a vi de l’art. VI,
+doit être interprété comme signifiant l’un quelconque des pays du Royaume (c’est-àdire les Pays-Bas, le Surinam et les Antilles néerlandaises). Toutefois, à la section 27
+de l’art. VIII, le terme pays signifie le Royaume des Pays-Bas.
 Pologne
 La Pologne a fait la réserve aux sections 26 et 34 de l’accord que les différends
 concernant l’interprétation et l’application de l’accord ne seront portés devant la
@@ -1108,17 +1151,18 @@ Justice. En ce qui concerne la soumission à la Cour internationale de Justice d
 à la position qu’elle a adoptée jusqu’à présent, à savoir que le consentement de toutes les parties à un différend est nécessaire dans chaque cas particulier pour porter ce
 différend devant la Cour internationale de Justice. Cette réserve s’applique également à la disposition de la section 34 prévoyant que l’avis consultatif de la Cour doit
 être accepté comme décisif.
-Singapour
-Les fonctionnaires de l’Agence qui sont ressortissants singapouriens ne seront pas
-exemptés de l’imposition sur les traitements et salaires qui leur sont versés par
-l’Agence.
+
 17
 
 0.192.110.127.32
 
 Organisations internationales
 
-Suisse5
+Singapour
+Les fonctionnaires de l’Agence qui sont ressortissants singapouriens ne seront pas
+exemptés de l’imposition sur les traitements et salaires qui leur sont versés par
+l’Agence.
+Suisse6
 (art. VI, section 12, al. 2). La Suisse se réserve la faculté de ne pas accorder les sursis d’appel demandés par l’Agence, étant entendu que ces demandes feront l’objet
 d’un examen bienveillant de la part des autorités fédérales compétentes.
 Thaïlande
@@ -1134,7 +1178,7 @@ l’imposition des revenus no 5421.
 Ukraine
 En substance, même réserve que celle de la Russie.
 
-5
+6
 
 18
 

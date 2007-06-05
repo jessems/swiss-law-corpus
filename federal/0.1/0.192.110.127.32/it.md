@@ -4,12 +4,13 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accordo del 1<sup>o</sup> luglio 1959 su i privilegi e le immunità dell'Agenzia internazionale dell'energia nucleare"
 lang: "it"
-version: "2004-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20040318/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20040318-it-pdf-a.pdf"
+version: "2007-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20070606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20070606-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.192.110.127.32
+
 Traduzione1
 
 Accordo
@@ -21,7 +22,7 @@ Approvato dall’Assemblea federale il 18 giugno 19692
 Accettato dalla Svizzera con strumento depositato il 16 settembre 1969
 Entrato in vigore per la Svizzera il 16 settembre 1969
 
-(Stato 22 giugno 2004)
+(Stato 6 giugno 2007)
 
 Considerato che il paragrafo C dell’Articolo XV dello Statuto dell’Agenzia internazionale dell’energia nucleare3 (dappresso «Agenzia») dispone che la capacità
 giuridica, i privilegi e le immunità ivi menzionati vanno definiti in uno o più accordi
@@ -68,7 +69,9 @@ Organizzazioni internazionali
 la locuzione «beni ed averi», giusta l’Art. III, s’applica parimente ai fondi
 custoditi o amministrati dall’Agenzia nel quadro delle sue mansioni statutarie;
 
-iii) la locuzione «rappresentanti dei Membri», giusta gli articoli V ed VIII, include tutti i governatori, rappresentanti, supplenti, consiglieri, periti e segretari di delegazione;
+iii) la locuzione «rappresentanti dei Membri», giusta gli articoli V ed VIII,
+include tutti i governatori, rappresentanti, supplenti, consiglieri, periti e
+segretari di delegazione;
 iv) la locuzione «riunioni convocate dall’Agenzia», giusta le sezioni 12, 13, 14 e
 27, designa le riunioni:
 1. della sua Conferenza generale e del suo Consiglio direttivo,
@@ -171,7 +174,8 @@ possono essere sottoposte a censura.
 Organizzazioni internazionali
 
 L’Agenzia ha il diritto d’impiegare codici, nonché di spedire e ricevere la corrispondenza e le altre comunicazioni ufficiali per il tramite di corrieri o valigie sigillate,
-usufruenti degli stessi privilegi ed immunità, concessi ai corrieri e alle valigie diplomatiche.
+usufruenti degli stessi privilegi ed immunità, concessi ai corrieri e alle valigie
+diplomatiche.
 La presente sezione non potrà in nessun modo essere interpretata come preclusiva
 dell’adozione di adeguate misure di sicurezza, da definire mediante intesa tra lo
 Stato partecipe del presente Accordo e l’Agenzia stessa.
@@ -267,7 +271,8 @@ privilegi ed immunità, elencati nell’Art. VII del presente Accordo, nei limit
 in cui risultino loro necessari per lo svolgimento effettivo dei detti compiti.
 
 Sezione 19
-I funzionari dell’Agenzia vanno esenti da ogni obbligo concernente il servizio nazionale. Tuttavia l’esenzione, rispetto agli Stati di cui sono cittadini, è limitata ai
+I funzionari dell’Agenzia vanno esenti da ogni obbligo concernente il servizio
+nazionale. Tuttavia l’esenzione, rispetto agli Stati di cui sono cittadini, è limitata ai
 funzionari nominativamente elencati, in ragione delle loro funzioni, su un elenco
 compilato dal Direttore generale e approvato dal predetto Stato.
 5
@@ -315,7 +320,9 @@ immunità di arresto o detenzione e di sequestro dei bagagli personali;
 
 b)
 
-immunità d’ogni giurisdizione per gli atti compiuti nell’esercizio delle funzioni ufficiali (parole e scritti compresi) – gli interessati continueranno a beneficiare di questa immunità quand’anche non esercitassero più alcuna funzione presso le commissioni dell’Agenzia o non fossero più incaricati di
+immunità d’ogni giurisdizione per gli atti compiuti nell’esercizio delle funzioni ufficiali (parole e scritti compresi) – gli interessati continueranno a
+beneficiare di questa immunità quand’anche non esercitassero più alcuna
+funzione presso le commissioni dell’Agenzia o non fossero più incaricati di
 missione per conto della medesima;
 
 c)
@@ -518,7 +525,7 @@ nella sezione 38.
 Privilegi e immunità dell’Agenzia
 internazionale dell’energia nucleare
 
-Campo d'applicazione dell’accordo il 18 marzo 2004
+Campo d'applicazione il 6 giugno 20076
 Stati partecipanti
 
 Ratifica
@@ -536,6 +543,7 @@ Brasile
 Bulgaria*
 Camerun
 Canada*
+Ceca, Repubblica
 Cile*
 Cina*
 Cipro
@@ -560,11 +568,6 @@ India
 Indonesia*
 Iran
 Iraq
-Irlanda
-Italia*
-Kazakstan
-Kuwait
-Lettonia
 
 10 aprile
 15 ottobre
@@ -577,6 +580,7 @@ Lettonia
 17 giugno
 22 settembre
 15 giugno
+24 marzo
 8 dicembre
 16 luglio
 27 luglio
@@ -601,11 +605,8 @@ Lettonia
 4 giugno
 21 maggio
 23 novembre
-29 febbraio
-20 giugno
-9 aprile
-15 settembre
-5 gennaio
+
+6
 
 Entrata in vigore
 
@@ -617,9 +618,10 @@ Entrata in vigore
 0203
 1968
 1966
-1966
+1968
 1988
 1966
+1994 S
 1987
 1984
 1983
@@ -644,11 +646,6 @@ Entrata in vigore
 1971
 1974
 1960
-1972
-1985
-1998
-1998
-2000
 
 10 aprile
 15 ottobre
@@ -661,6 +658,7 @@ Entrata in vigore
 17 giugno
 22 settembre
 15 giugno
+27 settembre
 8 dicembre
 16 luglio
 27 luglio
@@ -685,11 +683,6 @@ Entrata in vigore
 4 giugno
 21 maggio
 23 novembre
-29 febbraio
-20 giugno
-9 aprile
-15 settembre
-5 gennaio
 
 2003
 1963
@@ -699,9 +692,10 @@ Entrata in vigore
 2003
 1968
 1966
-1966
+1968
 1988
 1966
+1993
 1987
 1984
 1983
@@ -726,11 +720,9 @@ Entrata in vigore
 1971
 1974
 1960
-1972
-1985
-1998
-1998
-2000
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 11
 
@@ -744,14 +736,22 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Irlanda
+Islanda
+Italia*
+Kazakistan
+Kuwait
+Lettonia
 Lituania
 Lussemburgo*
 Marocco*
 Maurizio
 Messico*
 Mongolia
+Montenegro
 Nicaragua
 Niger
+Nigeria
 Norvegia
 Nuova Zelanda
 Paesi Bassi*
@@ -759,12 +759,13 @@ Antille olandesi
 Aruba
 Pakistan*
 Polonia*
+Portogallo
 Regno Unito
-Repubblica Ceca
 Romania*
 Russia*
 Santa Sede
-Serbia e Montenegro
+Senegal
+Serbia
 Singapore*
 Siria
 Slovacchia
@@ -777,17 +778,23 @@ Thailandia*
 Tunisia
 Turchia*
 Ucraina*
-Ungheria*
-Vietnam
 
+29 febbraio
+19 marzo
+20 giugno
+9 aprile
+15 settembre
+5 gennaio
 28 febbraio
 24 marzo
 30 marzo
 7 aprile
 19 ottobre
 12 gennaio
+21 marzo
 17 ottobre
 17 giugno
+4 aprile
 10 ottobre
 22 giugno
 29 agosto
@@ -795,11 +802,12 @@ Vietnam
 1° gennaio
 16 aprile
 24 luglio
+27 novembre
 19 settembre
-24 marzo
 7 ottobre
 1° luglio
 21 gennaio
+15 dicembre
 28 aprile
 19 luglio
 18 dicembre
@@ -813,25 +821,27 @@ Vietnam
 28 dicembre
 26 giugno
 5 ottobre
-14 luglio
-31 luglio
-
-*
 
 12
 
-Riserve e dichiarazioni, vedi qui appresso.
-
 Entrata in vigore
 
+1972
+2007
+1985
+1998
+1998
+2000
 2001
 1972
 1977
 1975
 1983
 1976
+2007 S
 1977
 1969
+2007
 1961
 1961
 1963
@@ -839,11 +849,12 @@ Entrata in vigore
 1986
 1963
 1970
+2006
 1961
-1994 S
 1970
 1966
 1986
+2006
 1992
 1973
 1989
@@ -857,17 +868,23 @@ Entrata in vigore
 1967
 1978
 1966
-1967
-1969
 
+29 febbraio
+19 marzo
+20 giugno
+9 aprile
+15 settembre
+5 gennaio
 28 febbraio
 24 marzo
 30 marzo
 7 aprile
 19 ottobre
 12 gennaio
+30 ottobre
 17 ottobre
 17 giugno
+4 aprile
 10 ottobre
 22 giugno
 29 agosto
@@ -875,11 +892,12 @@ Entrata in vigore
 1° gennaio
 16 aprile
 24 luglio
+27 novembre
 19 settembre
-27 settembre
 7 ottobre
 1° luglio
 21 gennaio
+15 dicembre
 27 aprile
 19 luglio
 18 dicembre
@@ -893,17 +911,23 @@ Entrata in vigore
 28 dicembre
 26 giugno
 5 ottobre
-14 luglio
-31 luglio
 
+1972
+2007
+1985
+1998
+1998
+2000
 2001
 1972
 1977
 1975
 1983
 1976
+2006
 1977
 1969
+2007
 1961
 1961
 1963
@@ -911,11 +935,12 @@ Entrata in vigore
 1986
 1963
 1970
+2006
 1961
-1993
 1970
 1966
 1986
+2006
 1992
 1973
 1989
@@ -929,13 +954,38 @@ Entrata in vigore
 1967
 1978
 1966
-1967
-1969
+
+0.192.110.127.32
 
 Privilegi e immunità dell’Agenzia
 internazionale dell’energia nucleare
 
-0.192.110.127.32
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Ungheria*
+Vietnam
+
+14 luglio
+31 luglio
+
+*
+
+Entrata in vigore
+
+1967
+1969
+
+14 luglio
+31 luglio
+
+1967
+1969
+
+Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
 Belarus
@@ -963,15 +1013,6 @@ dell’Agenzia.
 b) Il Governo cileno esprime una riserva riguardo alle disposizioni della sezione 4
 nel senso che, conformemente alla prassi costituzionale e al diritto interno, i beni ed
 averi dell’Agenzia internazionale dell’energia nucleare possono essere espropriati in
-virtù di una legge generale o speciale che autorizza l’esproprio per motivi
-d’importanza pubblica o d’interesse nazionale stabiliti dal legislatore.
-Cina
-La Cina pone riserve alle sezioni 26 e 34 le quali prevedono che le controversie
-siano deferite alla Corte internazionale di Giustizia e che il parere della Corte venga
-accettato dalle Parti come definitivo.
-(Una nota esplicativa di queste riserve è formulata come segue:
-Le riserve alle quali si fa riferimento in questo strumento non includono la totalità delle
-disposizioni della sezione 26 dell’Accordo, ma soltanto quelle che concernono il rinvio
 
 13
 
@@ -979,6 +1020,14 @@ disposizioni della sezione 26 dell’Accordo, ma soltanto quelle che concernono 
 
 Organizzazioni internazionali
 
+virtù di una legge generale o speciale che autorizza l’esproprio per motivi d’importanza pubblica o d’interesse nazionale stabiliti dal legislatore.
+Cina
+La Cina pone riserve alle sezioni 26 e 34 le quali prevedono che le controversie
+siano deferite alla Corte internazionale di Giustizia e che il parere della Corte venga
+accettato dalle Parti come definitivo.
+(Una nota esplicativa di queste riserve è formulata come segue:
+Le riserve alle quali si fa riferimento in questo strumento non includono la totalità delle
+disposizioni della sezione 26 dell’Accordo, ma soltanto quelle che concernono il rinvio
 delle controversie davanti alla Corte internazionale di giustizia e il carattere definitivo
 del parere della Corte).
 
@@ -1003,13 +1052,6 @@ doppia imposizione.
 Giordania
 I privilegi e le immunità riconosciuti ai fini dell’accordo non saranno concessi ai
 funzionari dell’AIEN, cittadini giordani, se lavorano in Giordania.
-Indonesia
-Articolo II, sezione 2b)
-L’Agenzia internazionale dell’energia nucleare esercita la propria capacità di acquistare e di disporre di beni immobili tenendo debitamente conto delle leggi e regolamenti nazionali.
-Articolo X, sezione 34
-Per quanto concerne la competenza della Corte internazionale di giustizia in materia
-di controversie relative al l’interpretazione o all’applicazione dell’Accordo, il Governo indonesiano si riserva il diritto di mantenere che, in ogni singolo caso, è
-necessario l’assenso delle parti interessate per adire la Corte.
 
 14
 
@@ -1018,6 +1060,14 @@ internazionale dell’energia nucleare
 
 0.192.110.127.32
 
+Indonesia
+Articolo II, sezione 2b)
+L’Agenzia internazionale dell’energia nucleare esercita la propria capacità di acquistare e di disporre di beni immobili tenendo debitamente conto delle leggi e regolamenti nazionali.
+Articolo X, sezione 34
+Per quanto concerne la competenza della Corte internazionale di giustizia in materia
+di controversie relative al l’interpretazione o all’applicazione dell’Accordo, il
+Governo indonesiano si riserva il diritto di mantenere che, in ogni singolo caso, è
+necessario l’assenso delle parti interessate per adire la Corte.
 Articolo VI, sezione 18
 I vantaggi e privilegi conferiti dall’Accordo ai funzionari dell’Agenzia, diversi da
 quelli derivanti dall’articolo XV dello Statuto, come l’immunità di giurisdizione per
@@ -1025,16 +1075,15 @@ gli atti da essi compiuti in qualità ufficiale (parole e scritti compresi) non 
 applicati ai cittadini indonesiani che esplicano un’attività in Indonesia in qualità di
 funzionari dell’Agenzia.
 Italia
-1. Il Governo italiano, riferendosi agli esoneri d'imposta previsti nella sezione 18
-lettera a) ii) dell'articolo VI dell'accordo, si riserva il diritto di prendere in considerazione, ai fini dell'eventuale tassazione di redditi provenienti da altre fonti in Italia,
-l'ammontare globale degli stipendi e degli emolumenti percepiti dai funzionari
-italiani dell'Agenzia residenti in Italia e da altri funzionari dell'Agenzia che risiedono
-permanentemente in Italia.
-2. L'immunità di giurisdizione prevista nell'articolo III sezione 3, nell'articolo V
-sezione 12 a), nell'articolo VI sezione 18 a) i) e nell'articolo VII sezione 23 a) e b),
-dell'accordo non si applica nel caso d'azione civile intentata da un terzo per danni
+1. Il Governo italiano, riferendosi agli esoneri d’imposta previsti nella sezione 18
+lettera a) ii) dell’articolo VI dell’accordo, si riserva il diritto di prendere in considerazione, ai fini dell’eventuale tassazione di redditi provenienti da altre fonti in Italia,
+l’ammontare globale degli stipendi e degli emolumenti percepiti dai funzionari
+italiani dell’Agenzia residenti in Italia e da altri funzionari dell’Agenzia che risiedono permanentemente in Italia.
+2. L’immunità di giurisdizione prevista nell’articolo III sezione 3, nell’articolo V
+sezione 12 a), nell’articolo VI sezione 18 a) i) e nell’articolo VII sezione 23 a) e b),
+dell’accordo non si applica nel caso d’azione civile intentata da un terzo per danni
 risultanti da un incidente causato da un autoveicolo appartenente a un funzionario
-dell'Agenzia, a un rappresentante di un membro nelle riunioni convocate dall'Agenzia o a un perito in missione per l'Agenzia stessa, né in caso d'infrazione alla regolamentazione della circolazione stradale relativa ai veicoli precitati.
+dell’Agenzia, a un rappresentante di un membro nelle riunioni convocate dall’Agenzia o a un perito in missione per l’Agenzia stessa, né in caso d’infrazione alla regolamentazione della circolazione stradale relativa ai veicoli precitati.
 Lussemburgo
 In applicazione delle disposizioni dell’articolo XII sezione 38 dell’Accordo, il
 Lussemburgo non renderà effettiva l’ultima frase della sezione 20 dell’articolo VI
@@ -1043,20 +1092,21 @@ Marocco
 L’AIEN deve tener conto delle leggi e regolamenti nazionali nell’acquisto e il godimento di beni immobili in Marocco.
 I privilegi e immunità riconosciuti dall’Accordo non si estendono ai funzionari
 dell’AIEN di nazionalità marocchina in servizio in Marocco.
-In caso di controversia la Corte internazionale di giustizia può essere adita solo con
-l’assenso di tutte le parti interessate.
-Messico
-1. Aderendo all’Accordo, il Governo messicano dichiara che la capacità d’acquistare e di disporre di beni immobili, menzionata nella sezione 2 dell’articolo II
-dell’Accordo, sottostà alla legislazione nazionale in vigore.
-2. I funzionari e i periti dell’Agenzia di cittadinanza messicana fruiscono,
-nell’esercizio delle loro funzioni in territorio messicano, soltanto dei privilegi conferiti loro, secondo i casi, dai commi i), iii) e vi) della sezione 18 e dai paragrafi a), b),
-c), d) e f) della sezione 23, restando inteso che l’inviolabilità menzionata nel paragrafo c) della sezione 23 è accordata solo per carte e documenti ufficiali.
 15
 
 0.192.110.127.32
 
 Organizzazioni internazionali
 
+In caso di controversia la Corte internazionale di giustizia può essere adita solo con
+l’assenso di tutte le parti interessate.
+Messico
+1. Aderendo all’Accordo, il Governo messicano dichiara che la capacità d’acquistare e di disporre di beni immobili, menzionata nella sezione 2 dell’articolo II
+dell’Accordo, sottostà alla legislazione nazionale in vigore.
+2. I funzionari e i periti dell’Agenzia di cittadinanza messicana fruiscono, nell’esercizio delle loro funzioni in territorio messicano, soltanto dei privilegi conferiti loro,
+secondo i casi, dai commi i), iii) e vi) della sezione 18 e dai paragrafi a), b), c), d) e
+f) della sezione 23, restando inteso che l’inviolabilità menzionata nel paragrafo c)
+della sezione 23 è accordata solo per carte e documenti ufficiali.
 3. Le disposizioni relative alla detenzione di fondi, di oro o di divise di qualsiasi
 genere nonché di conti in una qualsivoglia moneta, come anche al trasferimento e
 alla convertibilità di tali monete sul territorio messicano sottostanno alle disposizioni
@@ -1065,10 +1115,9 @@ legali in vigore in questo campo.
 efficace dei programmi d’assistenza e di cooperazione tecniche cui partecipa il
 Messico).
 Paesi Bassi
-Il termine paese, alle sezioni 6b e 8b dell’articolo III, e alla sezione 18a vi
-dell’articolo VI, va interpretato come se esso significasse uno qualsiasi dei Paesi del
-Regno (ovvero i Paesi Bassi, il Surinam e le Antille olandesi). Tuttavia, alla sezione
-27 dell’articolo VIII, il termine paese significa il Regno dei Paesi Bassi.
+Il termine paese, alle sezioni 6b e 8b dell’articolo III, e alla sezione 18a vi dell’articolo VI, va interpretato come se esso significasse uno qualsiasi dei Paesi del Regno
+(ovvero i Paesi Bassi, il Surinam e le Antille olandesi). Tuttavia, alla sezione 27
+dell’articolo VIII, il termine paese significa il Regno dei Paesi Bassi.
 Pakistan
 I vantaggi e i privilegi conferiti dall’Accordo ai funzionari dell’Agenzia, diversi da
 quelli derivanti pure dall’articolo XV dello statuto, come l’immunità di giurisdizione
@@ -1080,33 +1129,29 @@ interessate alla vertenza e le sia concesso il diritto di non accettare come def
 parere consultivo della Corte internazionale di giustizia.
 Romania
 La stessa riserva della Polonia.
-Russia
-La stessa riserva del Belarus.
-Singapore
-I funzionari dell’Agenzia che sono cittadini di Singapore, non saranno esentati dal
-pagamento dell’imposta sugli emolumenti e salari versati loro dall’Agenzia.
-Svizzera6
-(art. VI, sez. 19 cpv. 2). La Svizzera si riserva la facoltà di non accordare le dispense
-chieste dall’Agenzia, rimanendo nondimeno inteso che tali domande saranno oggetto
-di benevolo esame da parte delle autorità federali competenti.
-6
 
 16
-
-Art. 2 del DF del 18 giu. 1969 (RU 1970 117).
 
 Privilegi e immunità dell’Agenzia
 internazionale dell’energia nucleare
 
 0.192.110.127.32
 
-Tailandia
-Il Governo tailandese accetta l’Accordo con la riserva secondo cui i funzionari
-dell’Agenzia, beneficiari di privilegi e immunità in virtù del detto Accordo e cittadini tailandesi, non sono esonerati dal servizio nazionale obbligatorio.
+Russia
+La stessa riserva del Belarus.
+Singapore
+I funzionari dell’Agenzia che sono cittadini di Singapore, non saranno esentati dal
+pagamento dell’imposta sugli emolumenti e salari versati loro dall’Agenzia.
+Svizzera7
+(art. VI, sez. 19 cpv. 2). La Svizzera si riserva la facoltà di non accordare le dispense
+chieste dall’Agenzia, rimanendo nondimeno inteso che tali domande saranno oggetto
+di benevolo esame da parte delle autorità federali competenti.
+Thailandia
+Il Governo thailandese accetta l’Accordo con la riserva secondo cui i funzionari
+dell’Agenzia, beneficiari di privilegi e immunità in virtù del detto Accordo e cittadini thailandesi, non sono esonerati dal servizio nazionale obbligatorio.
 Turchia
 Per quanto concerne i rinvii di chiamata al servizio nazionale di cui alla sezione 19
-dell’accordo, ai cittadini turchi reclutati dall’Agenzia dell’energia nucleare
-s’applicano le pertinenti disposizioni della legge turca.
+dell’accordo, ai cittadini turchi reclutati dall’Agenzia dell’energia nucleare s’applicano le pertinenti disposizioni della legge turca.
 I funzionari di nazionalità turca, inviati in missione in Turchia dall’Agenzia internazionale dell’energia nucleare, sono sottoposti alle imposte al pari dei cittadini
 turchi. Essi presentano ogni anno una dichiarazione di salario, conformemente alle
 disposizioni della sezione 2 della parte 4 della Legge sull’imposizione dei redditi
@@ -1120,6 +1165,10 @@ la Corte internazionale di giustizia può essere adita soltanto con il consenso 
 le parti interessate alla vertenza. La Repubblica popolare d’Ungheria esprime pure
 una riserva riguardo alla disposizione della sezione 34, secondo cui il parere della
 Corte, in taluni casi, deve essere accettato come definitivo.
+
+7
+
+Art. 2 del DF del 18 giu. 1969 (RU 1970 117).
 
 17
 
