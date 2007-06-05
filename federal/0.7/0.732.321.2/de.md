@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Übereinkommen vom 26. September 1986 über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen"
 lang: "de"
-version: "2005-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20050323/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20050323-de-pdf-a.pdf"
+version: "2007-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20070606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20070606-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 31. Mai 2005)
+(Stand am 6. Juni 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in dem Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt werden,
@@ -348,8 +348,8 @@ für sie tätigen natürlichen Personen oder anderen Rechtsträger einleiten;
 b)
 
 die Verantwortung im Zusammenhang mit gerichtlichen Verfahren und mit
-Ansprüchen übernehmen, die von Dritten gegen die hilfeleistende Partei
-oder gegen die für sie tätigen natürlichen Personen oder anderen Rechtsträger geltend gemacht werden;
+Ansprüchen übernehmen, die von Dritten gegen die hilfeleistende Partei oder gegen die für sie tätigen natürlichen Personen oder anderen Rechtsträger
+geltend gemacht werden;
 
 c)
 
@@ -564,89 +564,111 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 Energie
 
-Geltungsbereich am 23. März 2005
+Geltungsbereich am 6. Juni 20073
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
-
 Ägypten*
+17. Oktober
 Albanien
+30. April
 Algerien*
+15. Januar
 Argentinien*
+17. Januar
 Armenien
+24. August
 Australien*
+22. September
 Bangladesch
+7. Januar
 Belarus*
+26. Januar
 Belgien
+4. Januar
+22. August
 Bolivien*
 Bosnien und Herzegowina
-Brasilien
-Bulgarien
-Chile
-China*
-Costa Rica
-Deutschland*
-Estland
-Finnland*
-Food and Agriculture Organization
-of the United Nations (FAO) *
-Frankreich*
-Griechenland
-Guatemala
-Indien*
-Indonesien*
-Irak*
-Iran*
-Irland*
-Israel*
-Italien*
-Japan*
-Jordanien
-Kanada*
-Korea (Süd-)*
-Kroatien
-Kuba*
-Kuwait
-Lettland
-
-17. Oktober
-1988
-30. April
-2003 B
-15. Januar
-2004
-17. Januar
-1990 B
-24. August
-1993 B
-22. September 1987
-7. Januar
-1988 B
-26. Januar
-1987
-4. Januar
-1999
-22. August
-2003 B
 30. Juni
-1998 N
-4. Dezember 1990
+Brasilien
+4. Dezember
+Bulgarien
 24. Februar
-1988
-22. September 2004
-10. September 1987
-16. September 1991
-14. September 1989
+Chile
+22. September
+China*
+10. September
+Costa Rica
+16. September
+Deutschland*
+14. September
+28. Juli
+El Salvador*
+Estland
 9. Mai
+Europäische Atomgemeinschaft
+(EURATOM)*
+14. November
+Finnland*
+27. November
+Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO)*
+19. Oktober
+Frankreich*
+6. März
+Griechenland
+6. Juni
+Guatemala
+8. August
+Indien*
+28. Januar
+Indonesien*
+12. November
+Irak*
+21. Juli
+Iran*
+9. Oktober
+Irland*
+13. September
+Island
+27. Januar
+Israel*
+25. Mai
+Italien*
+25. Oktober
+Japan*
+9. Juni
+Jordanien
+11. Dezember
+3
+
+12
+
+Inkrafttreten
+
+1988
+2003 B
+2004
+1990 B
+1993 B
+1987
+1988 B
+1987
+1999
+2003 B
+1998 N
+1990
+1988
+2004
+1987
+1991
+1989
+2005 B
 1994 B
-27. November 1990
 
 17. November 1988
 31. Mai
@@ -679,43 +701,31 @@ Lettland
 1991
 15. Oktober
 1989
+27. August
+2005
 9. Juni
 1994
+
+2006 B
+1990
+
+14. Dezember 2006
 28. Dezember 1990
 
-19. Oktober
 1990 B
-6. März
 1989
-6. Juni
 1991
-8. August
 1988
-28. Januar
 1988
-12. November 1993
-21. Juli
+1993
 1988
-9. Oktober
 2000
-13. September 1991
-25. Mai
-1989
-25. Oktober
-1990
-9. Juni
-1987
-11. Dezember 1987
-12. August
-2002
-8. Juni
-1990 B
-29. September 1992 N
-8. Januar
 1991
-13. Mai
-2003 B
-28. Dezember 1992 B
+2006
+1989
+1990
+1987
+1987
 
 19. November 1990
 6. April
@@ -731,6 +741,8 @@ Lettland
 9. November 2000
 14. Oktober
 1991
+26. Februar
+2006
 25. Juni
 1989
 25. November 1990
@@ -738,35 +750,29 @@ Lettland
 1987
 11. Januar
 1988
-12. September 2002
-9. Juli
-1990
-8. Oktober
-1991
-8. Februar
-1991
-13. Juni
-2003
-28. Januar
-1993
 
-12
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
-
-0.732.321.2
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
-
+Kamerun
+Kanada*
+Katar
+Kolumbien
+Korea (Süd-)*
+Kroatien
+Kuba*
+Kuwait
+Lettland
 Libanon
 Libyen
 Liechtenstein
@@ -780,6 +786,7 @@ Mexiko
 Moldau
 Monaco*
 Mongolei
+Montenegro
 Neuseeland*
 Nicaragua*
 Niederlande
@@ -794,93 +801,121 @@ Polen
 Portugal
 Rumänien*
 Russland*
-St. Vincent und die Grenadinen
 Saudi-Arabien*
 Schweden*
 Schweiz
-Serbien und Montenegro
+Serbien
 Singapur
 Slowakei*
-Slowenien
-Spanien*
-Sri Lanka*
-Südafrika*
-Thailand*
-Tschechische Republik
-Tunesien
-Türkei*
 
+17. Januar
+12. August
+4. November
+23. Juni
+8. Juni
+29. September
+8. Januar
+13. Mai
+28. Dezember
 17. April
-1997
 27. Juni
-1990 B
 19. April
-1994
-21. September 2000 B
-26. September 2000 B
-1. September 1987 U
+21. September
+26. September
+1. September
 7. Oktober
-1993
 17. August
-1992 B
-20. September 1996 N
+20. September
 10. Mai
-1988
 7. Mai
-1998 B
 19. Juli
-1989
 11. Juni
-1987
-11. März
-1987 B
-11. November 1993 B
-23. September 1991
-10. August
-1990
-26. September 1986 U
-21. November 1989
-11. September 1989 B
-1. April
-1999
-17. Juli
-1995 B
-5. Mai
-1997 B
-24. März
-1988
-23. Oktober
-2003
-12. Juni
-1990 B
-23. Dezember 1986
-18. September 2001 B
-3. November 1989 B
-24. Juni
-1992
-31. Mai
-1988
-5. Februar
-2002 N
-15. Dezember 1997 B
-10. Februar
-1993 N
-7. Juli
-1992 N
-13. September 1989
-11. Januar
-1991 B
-10. August
-1987
 21. März
-1989
+11. März
+11. November
+23. September
+10. August
+26. September
+21. November
+11. September
+1. April
+17. Juli
+5. Mai
 24. März
-1993 N
-24. Februar
-1989
-3. Januar
-1991
+23. Oktober
+12. Juni
+23. Dezember
+3. November
+24. Juni
+31. Mai
+5. Februar
+15. Dezember
+10. Februar
 
+0.732.321.2
+
+Inkrafttreten
+
+2006
+2002
+2005 B
+2005 B
+1990 B
+1992 N
+1991
+2003 B
+1992 B
+1997
+1990 B
+1994
+2000 B
+2000 B
+1987 U
+1993
+1992 B
+1996 N
+1988
+1998 B
+1989
+1987
+2007 N
+1987 B
+1993 B
+1991
+1990
+1986 U
+1989
+1989 B
+1999
+1995 B
+1997 B
+1988
+2003
+1990 B
+1986
+1989 B
+1992
+1988
+2002 N
+1997 B
+1993 N
+
+16. Februar
+2006
+12. September 2002
+4. Dezember 2005
+23. Juli
+2005
+9. Juli
+1990
+8. Oktober
+1991
+8. Februar
+1991
+13. Juni
+2003
+28. Januar
+1993
 18. Mai
 1997
 28. Juli
@@ -903,6 +938,8 @@ Türkei*
 1989
 12. Juli
 1987
+3. Juni
+2006
 11. April
 1987
 12. Dezember 1993
@@ -927,8 +964,6 @@ Türkei*
 1990
 26. Februar
 1987
-19. Oktober
-2001
 4. Dezember 1989
 25. Juli
 1992
@@ -940,13 +975,90 @@ Türkei*
 1998
 1. Januar
 1993
+13
+
+0.732.321.2
+
+Energie
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Slowenien
+Spanien*
+Sri Lanka*
+St. Vincent und die Grenadinen
+Südafrika*
+Tansania
+Thailand*
+Tschechische Republik
+Tunesien
+Türkei*
+Ukraine*
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate*
+Vereinigte Staaten*
+Vereinigtes Königreich*
+Vietnam*
+Weltgesundheitsorganisation
+(WHO)*
+Weltorganisation für
+Meteorologie (WMO)*
+Zypern
+
+7. Juli
+13. September
+11. Januar
+18. September
+10. August
+27. Januar
+21. März
+24. März
+24. Februar
+3. Januar
+26. Januar
+10. März
+21. Dezember
+2. Oktober
+19. September
+9. Februar
+29. September
+
+1992 N
+1989
+1991 B
+2001 B
+1987
+2005 B
+1989
+1993 N
+1989
+1991
+1987
+1987
+1989 B
+1987 B
+1988
+1990
+1987 B
+
 28. Juni
 1991
 14. Oktober
 1989
 11. Februar
 1991
+19. Oktober
+2001
 10. September 1987
+26. Februar
+2005
 21. April
 1989
 1. Januar
@@ -955,54 +1067,6 @@ Türkei*
 1989
 3. Februar
 1991
-13
-
-0.732.321.2
-
-Vertragsstaaten
-
-Energie
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-Ukraine*
-26. Januar
-1987
-Ungarn
-10. März
-1987
-Uruguay
-21. Dezember 1989 B
-Vereinigte Arabische Emirate*
-2. Oktober
-1987 B
-Vereinigte Staaten*
-19. September 1988
-Vereinigtes Königreich*
-9. Februar
-1990
-Vietnam*
-29. September 1987 B
-World Health Organization (WHO)*10. August
-1988 B
-World Meteorological Organization
-(WMO)*
-17. April
-1990 B
-Zypern
-4. Januar
-1989 B
-*
-
-14
-
-In-Kraft-Treten
-
 26. Februar
 1987
 10. April
@@ -1016,15 +1080,32 @@ In-Kraft-Treten
 1990
 30. Oktober
 1987
+
+10. August
+
+1988 B
+
 10. September 1988
+
+17. April
+4. Januar
+
+1990 B
+1989 B
+
 18. Mai
 4. Februar
+
+*
+
+14
+
+Inkrafttreten
 
 1990
 1989
 
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der International Atomic Energy Agency (IAEA)
-http://www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
+der Schweiz. Die englischen Texte können auf der Internet-Seite der International Atomic
+Energy Agency (IAEA) http://www.iaea.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
