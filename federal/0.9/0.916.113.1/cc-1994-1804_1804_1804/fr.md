@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2005-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20050609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20050609-fr-pdf-a.pdf"
+version: "2007-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20070607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20070607-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19931
 Instrument de ratification déposé par la Suisse le 27 janvier 1994
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(Etat le 5 juillet 2005)
+(Etat le 7 juin 2007)
 
 Chapitre premier
 Objectifs
@@ -575,8 +575,7 @@ plus
 15 pour cent des importations totales de ce Membre en vertu d’arrangements
 spéciaux.
 Les données utilisées pour calculer la base composite de tonnage de chaque
-Membre sont, pour chaque catégorie susmentionnée, la moyenne de cette
-catégorie pour les trois plus fortes années des quatre dernières années couvertes par l’édition la plus récente de l’annuaire du sucre de l’Organisation.
+Membre sont, pour chaque catégorie susmentionnée, la moyenne de cette catégorie pour les trois plus fortes années des quatre dernières années couvertes par l’édition la plus récente de l’annuaire du sucre de l’Organisation.
 La part de chaque Membre dans le total des bases composites de tonnage de
 l’ensemble des Membres est calculée par le Directeur exécutif. Toutes les
 données ci-dessus sont communiquées aux Membres au moment où les calculs sont effectués.
@@ -974,12 +973,12 @@ Les textes du présent Accord en langues anglaise, arabe, chinoise, espagnole, f
 
 Cet accord a été prorogé jusqu’au 31 déc. 1997 par Résolution du Conseil international du
 sucre du 1er déc. 1995 (RO 1996 1116), jusqu’au 31 déc. 1999 par Résolution du Conseil
-international du sucre du 29 mai 1997 (RO 1997 2450), jusqu’au 31 déc. 2001 par
-Résolution du Conseil international du sucre du 27 mai 1999 (RO 1999 2513), jusqu’au
-31 déc. 2003 par Résolution du Conseil international du sucre du 30 mai 2001 (RO 2001
-2746), jusqu’au 31 déc. 2005 par Résolution du Conseil international du sucre du 29 mai
-2003 (RO 2003 2451) et jusqu’au 31 déc. 2007 par Résolution du Conseil international du
-sucre du 26 mai 2005 (RO 2005 2643).
+international du sucre du 29 mai 1997 (RO 1997 2450), jusqu’au 31 déc. 2001 par Résolution du Conseil international du sucre du 27 mai 1999 (RO 1999 2513), jusqu’au 31 déc.
+2003 par Résolution du Conseil international du sucre du 30 mai 2001 (RO 2001 2746),
+jusqu’au 31 déc. 2005 par Résolution du Conseil international du sucre du 29 mai 2003
+(RO 2003 2451), jusqu’au 31 déc. 2007 par Résolution du Conseil international du
+sucre du 26 mai 2005 (RO 2005 2643) et jusqu’au 31 déc. 2009 par Résolution du Conseil
+international du sucre du 31 mai 2007 (RO 2007 3625).
 [RO 1991 454]
 
 19
@@ -1126,7 +1125,7 @@ international de 1987 sur le sucre
 
 Agriculture
 
-Champ d’application le 9 juin 2005
+Champ d’application le 7 juin 20077
 Etats parties
 
 Ratification
@@ -1134,20 +1133,25 @@ Adhésion (A)
 
 Afrique du Sud
 Australie
+Barbade
 Bélarus
 Belize
 Brésil
+Cameroun
 Colombie
 Communauté européenne
 (CE/UE/CEE)
+Congo (Brazzaville)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Cuba
 Egypte
+Emirats arabes unis
 Equateur
 Ethiopie
 Fidji
+Guatemala
 Guyana
 Honduras
 Hongrie
@@ -1162,55 +1166,60 @@ Mexique
 Moldova
 Mozambique
 Nigéria
+Ouganda
 Pakistan
+Paraguay
 Philippines
 Roumanie
-Russie
-République dominicaine
-Serbie-et-Monténégro
-Suisse
-Swaziland
-Tanzanie
-Thaïlande
-Trinité-et-Tobago
 
 22 décembre
 24 décembre
+27 mars
 27 septembre
 24 janvier
 10 décembre
+20 février
 13 décembre
 
 1992
 1992
+2007 A
 1993 A
 1994 A
 1996
+2006 A
 1996
 
 10 décembre
 10 décembre
+27 mars
 10 décembre
 10 décembre
 10 décembre
+20 février
 13 décembre
 
 1996
 1996
+2007
 1996
 1996
 1996
+2006
 1996
 
 20 novembre
+26 avril
 15 avril
 11 octobre
 23 mars
 14 octobre
 20 octobre
+11 mai
 29 décembre
 8 août
 21 décembre
+31 mai
 24 décembre
 27 octobre
 19 mars
@@ -1225,27 +1234,24 @@ Trinité-et-Tobago
 9 juin
 18 janvier
 19 octobre
+9 mars
 22 janvier
+19 septembre
 14 novembre
 10 décembre
-7 janvier
-19 mars
-14 mai
-27 janvier
-23 décembre
-31 octobre
-8 avril
-9 septembre
 
 1992
+2007 A
 1993
 1996 A
 1993 A
 1994
 1998 A
+2007 A
 1993 A
 2002 A
 1992
+2006
 1992
 1998 A
 1993
@@ -1260,27 +1266,24 @@ Trinité-et-Tobago
 1998 A
 2005 A
 1999 A
+2007 A
 2002 A
+2005 A
 1996 A
 1999 A
-2003 A
-1998
-2002 A
-1994
-1992
-2002 A
-1993
-1993
 
 10 décembre
+26 avril
 10 décembre
 10 décembre
 10 décembre
 10 décembre
 20 octobre
+11 mai
 10 décembre
 8 août
 10 décembre
+31 mai
 10 décembre
 27 octobre
 10 décembre
@@ -1295,27 +1298,24 @@ Trinité-et-Tobago
 9 juin
 18 janvier
 19 octobre
+9 mars
 22 janvier
-10 décembre
-10 décembre
-7 janvier
-19 mars
-14 mai
-10 décembre
-10 décembre
-31 octobre
+19 septembre
 10 décembre
 10 décembre
 
 1996
+2007
 1996
 1996
 1996
 1996
 1998
+2007
 1996
 2002
 1996
+2006
 1996
 1998
 1996
@@ -1330,21 +1330,20 @@ Trinité-et-Tobago
 1998
 2005
 1999
+2007
 2002
+2005
 1996
 1999
-2003
-1998
-2002
-1996
-1996
-2002
-1996
-1996
+
+7
 
 22
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.916.113.1
 
@@ -1355,12 +1354,30 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Russie
+République dominicaine
+Serbie
+Suisse
+Swaziland
+Tanzanie
+Thaïlande
+Trinité-et-Tobago
+Tunisie
 Turquie
 Ukraine
 Vietnam
 Zambie
 Zimbabwe
 
+7 janvier
+19 mars
+14 mai
+27 janvier
+23 décembre
+31 octobre
+8 avril
+9 septembre
+11 janvier
 21 janvier
 28 octobre
 16 novembre
@@ -1369,18 +1386,45 @@ Zimbabwe
 
 Entrée en vigueur
 
+2003 A
+1998
+2002 A
+1994
+1992
+2002 A
+1993
+1993
+2007 A
 1998 A
 1994 A
 2000 A
 2000
 1994 A
 
+7 janvier
+19 mars
+14 mai
+10 décembre
+10 décembre
+31 octobre
+10 décembre
+10 décembre
+11 janvier
 21 janvier
 10 décembre
 16 novembre
 21 juin
 10 décembre
 
+2003
+1998
+2002
+1996
+1996
+2002
+1996
+1996
+2007
 1998
 1996
 2000
@@ -1390,7 +1434,7 @@ Entrée en vigueur
 Les Etats suivants appliquent l’accord selon l’art. 39 à titre provisoire:
 Argentine
 El Salvador
-Guatemala
+Maroc
 Panama
 Soudan
 
