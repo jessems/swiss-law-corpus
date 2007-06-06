@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/173451/fr"
+version: "2007-06-07"
+source: "https://www.lexfind.ch/tolv/173454/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement sur l'organisation de l'intervention
 dans des situations exceptionnelles (dispositif
 Osiris)
+(ROsiris)
 
 G 3 03.03
 
@@ -20,11 +21,12 @@ du 22 janvier 2003
 (Entrée en vigueur : 1 er février 2003)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
+vu la loi fédérale sur la protection de la population et sur la protection civile, du 4 octobre 2002, notamment le titre 2;
 vu les articles 116 et 125, 126 et 127 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur la police, du 26 octobre 1957;
 vu la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25 janvier 1990;
 vu la loi sur le service sanitaire coordonné, du 14 février 1980;
-vu la loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents, du 29 octobre 1999,
+vu la loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents, du 29 octobre 1999, (3)
 arrête :
 
 Chapitre I Dispositions générales
@@ -34,22 +36,34 @@ protéger la population, les infrastructures et les bases de la vie.
 2 Il complète les dispositions légales et réglementaires relatives aux divers types de risque et d'intervention et s'y substitue s'il y a lieu.
 Art. 2 Organes permanents
 1 La mise en œuvre du présent règlement relève :
-a) d'une délégation du Conseil d'Etat (ci-après : la délégation) composée du chef du département des institutions (1) (président), du chef du département du territoire, (1) du chef
-du département de l'économie et de la santé,(1) du chef du département des constructions et des technologies de l'information (1) et du chancelier d'Etat;
-b) d'une commission exécutive composée du chef de la police (président), du directeur de la sécurité civile (vice-président), du chef d'état-major de la police, du commandant du
-service d'incendie et de secours de la Ville de Genève (ci-après : le service d'incendie et de secours), du commandant du service de sécurité de l'aéroport, du chef de la brigade
-sanitaire cantonale, du directeur de la division des exploitations et de l'intervention de l'environnement, d'un représentant de l'Association des communes genevoises et d'un
-officier de liaison de la Région(1) territoriale 1; le président de la commission exécutive peut en outre y associer des responsables des cellules mentionnées à l'article 14 du
-présent règlement.
+a) d'une délégation du Conseil d'Etat à la protection de la population (ci‑après : la délégation) composée :
+1° du chef du département des institutions (président),
+2° du chef du département de l'économie et de la santé,
+3° du chef du département du territoire,
+4° du chef du département des constructions et des technologies de l'information,
+5° du chancelier d'Etat, qui peut être représenté par le secrétaire général de la chancellerie;
+b) d'une commission de la protection de la population composée :
+1° du chef de la police (président),
+2° du directeur de la sécurité civile (vice-président),
+3° du responsable de la gestion administrative de la protection de la population,
+4° du chef d'état-major de la police,
+5° du commandant du service d'incendie et de secours de la Ville de Genève (ci-après : le service d'incendie et de secours),
+6° du commandant du service de sécurité de l'aéroport,
+7° du chef de la brigade sanitaire cantonale,
+8° du directeur du service cantonal d'intervention environnementale,
+9° d'un représentant de l'Association des communes genevoises,
+10° d'un officier de liaison de la Région territoriale 1.
+Le président de la commission de la protection de la population peut en outre y associer des responsables des cellules mentionnées à l'article 14 du présent règlement. (2)
 2 La police assure les moyens humains et logistiques qui ne relèvent pas d'une autre entité en vue de la mise en œuvre du présent règlement, en particulier l'ensemble des
 communications.
+3 Le département en charge de la sécurité civile assure les tâches degestion administrativeprévues à l'article 30, en étroite collaboration avec la police, et le cas échant, les autres
+services concernés.(2)
 Art. 3 Principe de fonctionnement
 1 Lorsque la nature ou l'intensité d'un dommage réel ou potentiel excède la capacité d'intervention propre de la police, des sapeurs-pompiers, des services sanitaires ou d'un autre
 corps d'intervention, le dispositif prévu par le présent règlement pour l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris) est mis sur pied.
 2 Pour la durée de l'intervention, sous le contrôle de l'autorité politique, des moyens supplémentaires sont mis, de manière modulaire et progressive, à disposition des différents corps
 d'intervention dont tous les moyens sont mis en commun sous un commandement unique (chapitre II ci-après).
-3 La délégation et la commission exécutive prennent toutes les dispositions en vue de la prévention des dommages, de la préparation continue du dispositif et de l'évaluation de son
-fonctionnement (chapitre III ci-après).
+3 La délégation prend toutes les dispositions en vue de la prévention des dommages, de la préparation continue du dispositif et de l'évaluation de son fonctionnement (chapitre III ciaprès).(2)
 
 Chapitre II Dispositif d'intervention dans des situations exceptionnelles
 Section 1 Mise sur pied
@@ -83,6 +97,7 @@ a) le commandant du service de sécurité de l'aéroport ou son remplaçant en c
 b) le commandant du service d'incendie et de secours ou son remplaçant dans tous les autres cas.
 2 Dans des cas particuliers ou à un stade plus avancé de l'intervention, le chef de l'état-major des opérations peut placer le poste de commandement de l'intervention sous l'autorité du
 commandant de la gendarmerie, du chef de la brigade sanitaire cantonale ou du responsable d'un autre corps d'intervention adéquat.
+
 Art. 8 Missions particulières
 Le chef du poste de commandement de l'intervention :
 a) organise le poste de commandement de l'intervention;
@@ -96,7 +111,6 @@ l'observation des mesures prises.
 Art. 10 Itinéraires
 La police fixe et assure les itinéraires prioritaires pour la circulation des moyens d'intervention.
 Art. 11 Compagnie de sapeurs-pompiers
-
 1 Lorsqu'une compagnie de sapeurs-pompiers est engagée, l'officier qui la commande collabore avec le commandant du service d'incendie et de secours.
 2 Au moment où un sinistre est circonscrit, qu'il ne reste qu'à en maîtriser les derniers effets et que le service d'incendie et de secours peut se désengager, l'officier des sapeurspompiers en reprend la responsabilité ou, à défaut, celle-ci est remplie par le chef du service spécialisé pour le genre du sinistre.
 Art. 12 Appui sanitaire
@@ -121,7 +135,7 @@ i) constate la fin de l'intervention.
 Art. 14 Composition
 1 L'état-major des opérations est composé des responsables de cellules constituées et tenues à disposition (service de piquet) dont la mobilisation est fonction de la nature du
 dommage potentiel ou réel, placés sous l'autorité du chef de la police ou de son remplaçant, assisté du directeur de la sécurité civile ou de son remplaçant et d'un officier de police ou
-de son remplaçant.
+de son remplaçant. Pour des événements planifiables ou si l'évolution de l'intervention le nécessite, la délégation du Conseil d'Etat peut décider de confier la mission de chef de l'étatmajor à un autre intervenant que le chef de la police.(2)
 2 Les cellules organisées en vue de fournir des moyens supplémentaires en cas d'intervention dans des situations exceptionnelles sont les suivantes :
 a) cellule transmissions (art. 15);
 b) cellule police (art. 16);
@@ -169,7 +183,10 @@ c) organisation de l'hébergement et de l'assistance.
 2 Le responsable de cette cellule est le directeur adjoint de la sécurité civile ou son remplaçant.
 Art. 20 Cellule atomique-biologique-chimique
 1 Elle est chargée d'analyser la situation atomique-biologique-chimique et de déterminer les mesures adéquates pour lutter et se protéger contre une contamination atomiquebiologique-chimique.
-2 Le responsable de cette cellule est le directeur de la division des exploitations et de l'intervention de l'environnement ou son remplaçant.
+2 Le responsable de cette cellule est le directeur du service cantonal d'intervention environnementale ou son remplaçant. (2)
+
+3 Les membres de cette cellule sont recrutés, notamment, parmi le personnel des départements en charge de la protection de l'environnement, de la santé, de l'office cantonal de
+l'inspection des relations du travail, de l'enseignement universitaire, des Services industriels de Genève et des Hôpitaux universitaires de Genève.(2)
 Art. 21 Cellule transports
 1 Elle est chargée d'analyser la situation du point de vue des transports et de mettre les moyens à disposition.
 2 Le responsable de cette cellule est le directeur général de l'entreprise des Transports publics genevois ou son remplaçant.
@@ -181,7 +198,6 @@ Art. 23 Cellule presse/information
 1 Elle est chargée de l'information à l'intention du public et des médias, en liaison avec le chef de l'information de la chancellerie d'Etat, selon les directives de l'autorité politique et du
 chef de l'état-major des opérations.
 2 Le responsable de cette cellule est l'officier de presse de la police ou son remplaçant.
-
 Art. 24 Cellule réseaux fixes
 1 Elle est chargée, lorsque les réseaux d'eau, de gaz, de chauffage à distance ou d'électricité sont menacés ou perturbés :
 a) d'analyser la situation;
@@ -194,12 +210,12 @@ a) d'analyser la situation;
 b) de proposer des mesures de restriction ou de substitution éventuelles;
 c) de déterminer les mesures adéquates en vue du rétablissement des télécommunications et systèmes d'information.
 2 Le responsable de cette cellule est le directeur général du centre des technologies de l'information de l'Etat de Genève ou son remplaçant.
-Art. 26 Cellule approvisionnement
-2 Elle est chargée, lorsque l'approvisionnement de la population en biens vitaux est menacé ou perturbé :
+Art. 26(2) Cellule approvisionnement
+1 Elle est chargée, lorsque l'approvisionnement de la population en biens vitaux est menacé ou perturbé :
 a) d'exécuter les mesures cantonales de rationnement;
 b) d'organiser le ravitaillement d'urgence;
 c) d'exécuter les éventuelles décisions de réquisition.
-3 Le responsable de cette cellule est le directeur de l'office cantonal de l'approvisionnement économique du pays ou son remplaçant.
+2 Le responsable de cette cellule est le directeur de l'office cantonal de l'approvisionnement économique du pays ou son remplaçant.
 
 Section 4 Autorité politique
 Art. 27 Rôle de la chancellerie d'Etat (service de piquet)
@@ -222,23 +238,21 @@ les domaines à des dommages aux personnes, à l'environnement ou aux biens, et 
 2 Elle veille à assurer dans l'administration l'évaluation régulière des risques et la préparation de plans de secours et d'intervention adéquats.
 3 Elle s'inscrit dans une perspective de compatibilité, de collaboration et de réciprocité avec les mesures similaires mises en œuvre au niveau fédéral, dans le canton de Vaud et en
 France voisine.
-Art. 30 En vue du dispositif d'intervention dans des situations exceptionnelles
-1 La commission exécutive, sous le contrôle de la délégation, prend l'ensemble des mesures préparatoires et de suivi nécessaires au bon fonctionnement du dispositif lorsqu'il doit être
-mis en place.
-2 En particulier :
-a) elle valide et revoit périodiquement la doctrine d'engagement de chacune des cellules qui composent l'état-major des opérations ainsi que la liste des personnes qui y sont
-rattachées;
-b) elle organise un programme de formation pour toutes les personnes susceptibles d'être concernées;
-c) elle met sur pied ou coordonne avec d'autres partenaires des exercices de mise sur pied du dispositif;
-d) elle propose les équipements spécifiquement nécessaires à la mise sur pied du dispositif et coordonne la compatibilité des équipements dont se dotent les différents corps
-d'intervention;
-e) elle prépare des modalités uniformes d'évaluation de la mise sur pied du dispositif, en assure le suivi et propose les adaptations qui en découlent.
+4 La délégation est assistée par la commission et par le responsable de la gestion administrative de la protection de la population au sein de la sécurité civile. (2)
+Art. 30(2) Gestion administrative
+Les tâches de gestion administrative de la protection de la population sont notamment les suivantes :
+a) établir et tenir à jour une base de données centralisée des risques;
+b) informer la population en matière de protection de la population;
+c) garantir l'alarme à la population et la diffusion de consignes de comportement;
+d) élaborer les prescriptions relatives au fonctionnement du dispositif;
+e) veiller à l'état de préparation du dispositif;
+f) garantir l'instruction et l'entraînement des membres de l'état-major des opérations;
+g) mettre en œuvre les dispositions arrêtées par les autorités compétentes sur le fonctionnement du dispositif.
+h) s'assurer de l'information du président du Conseil d'Etat, en cas de nécessité.
 Art. 31 Détachement des personnes
 Les personnes rattachées à l'état-major des opérations et aux cellules qui le composent sont libérées de leurs fonctions usuelles et placées sous la seule autorité du chef de l'état-major
 des opérations pour la durée de leur engagement dans le dispositif.
-Art. 32 Mandat de prestations
-Avec l'accord de la délégation, la commission exécutive peut mandater, en les rémunérant, des entités agissant dans un secteur concurrentiel en vue d'accomplir tout ou partie des
-prestations attendues d'une cellule de l'état-major des opérations.
+Art. 32(2)
 Art. 33 Concept de communication
 La délégation valide et revoit périodiquement un concept de communication en cas de mise sur pied du dispositif.
 Art. 34 Dispositions financières
@@ -249,31 +263,22 @@ l'établissement public autonome dont sont issus les responsables de cellules.
 exercices de personnes non rattachées à des corps d'intervention, équipements particuliers, font l'objet d'un centre de responsabilité budgétaire spécifique, géré par la police, qui est
 inscrit sous le département des institutions.(1) Le cas échéant, des imputations internes en provenance de ce centre de responsabilité équilibrent les dépenses de fonctionnement ou
 d'investissement relevant du présent alinéa qui sont inscrites sous d'autres centres de responsabilité.
-Art. 35 Protection atomique-biologique-chimique coordonnée
-1 La commission exécutive, sous le contrôle de la délégation, veille à la préparation de directives avec plans d'urgence pour la protection atomique-biologique-chimique coordonnée, à
-l'intention du Conseil d'Etat.
-2 A cette fin, elle est assistée d'une commission consultative de la protection atomique-biologique-chimique coordonnée, nommée par le Conseil d'Etat, qui comprend :
-a) le directeur de la sécurité civile et inspecteur cantonal du service du feu et de la protection civile, en qualité de président;
-b) le chef de la police ou l'officier désigné par celui-ci;
-c) le chimiste cantonal;
-d) le pharmacien cantonal;
-e) le directeur de la division des exploitations et de l'intervention de l'environnement;
-f) les chefs de service protection atomique et chimique de l'organisation cantonale de la protection civile et l'adjoint scientifique;
-g) l'adjoint à la direction de la sécurité civile;
-h) un officier protection atomique et chimique de la division territoriale 1;
-i) un expert en radioprotection des hôpitaux universitaires de Genève;
-j) un expert en bactériologie des hôpitaux universitaires de Genève.
-3 Le secrétariat de la commission est assuré par la direction de la sécurité civile.
+Art. 35(2)
 Art. 36 Service sanitaire coordonné
 La commission exécutive, sous le contrôle de la délégation, est chargée de la mise en œuvre de la loi sur le service sanitaire coordonné, du 14 février 1980.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 37 Clause abrogatoire
-
 1 Le règlement concernant l'intervention, les secours et l'information lors de sinistre, du 13 avril 1988, est abrogé.
 2 Le règlement concernant la protection atomique et chimique coordonnée, du 5 mai 1982, est abrogé.
 3 Le règlement relatif à l'état-major cantonal de crise, du 11 août 1993, est abrogé.
 4 Le règlement d'application de la loi sur le service sanitaire coordonné, du 30 septembre 1981, est abrogé.
+Art. 37A(3) Tâches de la commission
+Jusqu'à l'entrée en vigueur de la loi d'application des dispositions fédérales en matière de protection de la population, actuellement en projet devant le Grand Conseil, les tâches de la
+commission de la protection de la population sont notamment les suivantes :
+a) proposer à la délégation la doctrine d'engagement du dispositif de protection de la population;
+b) conseiller la délégation en matière de protection de la population;
+c) proposer à la délégation des mandats de prestation en vue de l'accomplissement de tâches des organisations partenaires.
 Art. 38 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er février 2003.
 
@@ -294,11 +299,19 @@ Entrée en vigueur
 01.02.2003
 
 30.05.2006
+21.03.2007
 
 30.05.2006
+29.03.2007
+
+30.05.2007
+
+07.06.2007
 
 Modifications :
 
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n. : 2/3, 20/3, 29/4;
+n.t. : cons., 2/1, 3/3, 14/1, 20/2, 26, 30;
+a. : 32, 35
+3. n. : 37A; n.t. : cons.
