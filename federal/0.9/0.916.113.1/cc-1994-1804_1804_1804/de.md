@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2005-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20050609/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20050609-de-pdf-a.pdf"
+version: "2007-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20070607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20070607-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 28. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 5. Juli 2005)
+(Stand am 7. Juni 2007)
 
 Kapitel I
 Ziele des Übereinkommens
@@ -1091,38 +1091,42 @@ wird aber als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internat
 
 20
 
-Internationales Zucker-Übereinkommen von 1992
-
 0.916.113.1
 
-Geltungsbereich am 9. Juni 2005
+Internationales Zucker-Übereinkommen von 1992
+
+Geltungsbereich am 7. Juni 20078
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Äthiopien
 Australien
+Barbados
 Belarus
 Belize
 Brasilien
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Dominikanische Republik
 Ecuador
 Europäische Gemeinschaft
 (EG/EU/EWG)
 Fidschi
+Guatemala
 Guyana
 Honduras
 Indien
 Iran
 Jamaika
+Kamerun
 Kenia
 Kolumbien
+Kongo (Brazzaville)
 Korea (Süd-)
 Kuba
 Lettland
@@ -1133,25 +1137,20 @@ Moldau
 Mosambik
 Nigeria
 Pakistan
+Paraguay
 Philippinen
 Rumänien
 Russland
 Sambia
 Schweiz
-Serbien und Montenegro
-Simbabwe
-Südafrika
-Swasiland
-Tansania
-Thailand
-Trinidad und Tobago
-Türkei
 
 20. Oktober
 1998 B
 8. August
 2002 B
 24. Dezember 1992
+27. März
+2007 B
 27. September 1993 B
 24. Januar
 1994 B
@@ -1169,6 +1168,8 @@ Türkei
 8. August
 2002
 10. Dezember 1996
+27. März
+2007
 10. Dezember 1996
 10. Dezember 1996
 10. Dezember 1996
@@ -1180,6 +1181,8 @@ Türkei
 
 20. November 1992
 21. Dezember 1992
+31. Mai
+2006
 24. Dezember 1992
 27. Oktober
 1998 B
@@ -1189,8 +1192,12 @@ Türkei
 2002 B
 23. März
 1993
+20. Februar
+2006 B
 6. November 1995 B
 13. Dezember 1996
+26. April
+2007 B
 15. April
 1993
 14. Oktober
@@ -1209,6 +1216,7 @@ Türkei
 1999 B
 22. Januar
 2002 B
+19. September 2005 B
 14. November 1996 B
 10. Dezember 1999 B
 7. Januar
@@ -1217,21 +1225,11 @@ Türkei
 2000
 27. Januar
 1994
-14. Mai
-2002 B
-14. Dezember 1994 B
-22. Dezember 1992
-23. Dezember 1992
-31. Oktober
-2002 B
-8. April
-1993
-9. September 1993
-21. Januar
-1998 B
 
 10. Dezember 1996
 10. Dezember 1996
+31. Mai
+2006
 10. Dezember 1996
 27. Oktober
 1998
@@ -1239,8 +1237,12 @@ Türkei
 29. April
 2002
 10. Dezember 1996
+20. Februar
+2006
 10. Dezember 1996
 13. Dezember 1996
+26. April
+2007
 10. Dezember 1996
 10. Dezember 1996
 10. Dezember 1996
@@ -1256,6 +1258,7 @@ Türkei
 1999
 22. Januar
 2002
+19. September 2005
 10. Dezember 1996
 10. Dezember 1999
 7. Januar
@@ -1263,17 +1266,12 @@ Türkei
 21. Juni
 2000
 10. Dezember 1996
-14. Mai
-2002
-10. Dezember 1996
-10. Dezember 1996
-10. Dezember 1996
-31. Oktober
-2002
-10. Dezember 1996
-10. Dezember 1996
-21. Januar
-1998
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 21
 
 0.916.113.1
@@ -1285,26 +1283,72 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Serbien
+Simbabwe
+Südafrika
+Swasiland
+Tansania
+Thailand
+Trinidad und Tobago
+Tunesien
+Türkei
+Uganda
 Ukraine
 Ungarn
+Vereinigte Arabische Emirate
 Vietnam
 
+14. Mai
+2002 B
+14. Dezember 1994 B
+22. Dezember 1992
+23. Dezember 1992
+31. Oktober
+2002 B
+8. April
+1993
+9. September 1993
+11. Januar
+2007 B
+21. Januar
+1998 B
+9. März
+2007 B
 28. Oktober
 1994 B
 19. März
 1993
+11. Mai
+2007 B
 16. November 2000 B
 
+14. Mai
+2002
 10. Dezember 1996
 10. Dezember 1996
+10. Dezember 1996
+31. Oktober
+2002
+10. Dezember 1996
+10. Dezember 1996
+11. Januar
+2007
+21. Januar
+1998
+9. März
+2007
+10. Dezember 1996
+10. Dezember 1996
+11. Mai
+2007
 16. November 2000
 
 Folgende Staaten wenden das Übereinkommen gemäss Artikel 39 vorläufig an:
 Argentinien
 El Salvador
-Guatemala
+Marokko
 Panama
 Sudan
 

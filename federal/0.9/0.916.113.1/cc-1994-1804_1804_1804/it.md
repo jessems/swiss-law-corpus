@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.)"
 lang: "it"
-version: "2005-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20050609/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20050609-it-pdf-a.pdf"
+version: "2007-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20070607/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20070607-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 28 settembre 19932
 Applicato a titolo provvisorio dalla Svizzera dal 20 gennaio 1993
 Ratificato dalla Svizzera con strumento depositato il 27 gennaio 1994
 
-(Stato 5 luglio 2005)
+(Stato 7 giugno 2007)
 
 Capitolo I
 Obiettivi
@@ -1008,16 +1008,17 @@ Fatto a Ginevra, il venti marzo millenovecentonovantadue.
 I testi del presente Accordo in inglese, arabo, cinese, spagnolo, francese e russo
 fanno tutti egualmente fede.
 (Seguono le firme)
-
 4
 
 Questo Acc. è stato prorogato fino al 31 dic. 1997 dalla Ris. Consiglio internazionale
 dello zucchero del 1° dic. 1995 (RU 1996 1116), fino al 31 dic. 1999 dalla Ris. del Consiglio internazionale dello zucchero del 29 mag. 1997 (RU 1997 2450), fino al
-31 dic. 2001 dalla Ris. del Consiglio internazionale dello zucchero del 27 mag. 1999 (RU
-1999 2513), fino al 31 dic. 2003 dalla Ris. del Consiglio internazionale dello zucchero del
-30 mag. 2001(RU 2001 2746), fino al 31 dic. 2005 dalla Ris. del Consiglio internazionale
-dello zucchero del 29 mag. 2003 (RU 2003 1451) e fino al 31 dic. 2007 dalla Ris. del
-Consiglio internazionale dello zucchero del 26 mag. 2005 (RU 2005 2643).
+31 dic. 2001 dalla Ris. del Consiglio internazionale dello zucchero del 27 mag. 1999
+(RU 1999 2513), fino al 31 dic. 2003 dalla Ris. del Consiglio internazionale dello
+zucchero del 30 mag. 2001(RU 2001 2746), fino al 31 dic. 2005 dalla Ris. del Consiglio
+internazionale dello zucchero del 29 mag. 2003 (RU 2003 1451), fino al 31 dic. 2007
+dalla Ris. del Consiglio internazionale dello zucchero del 26 mag. 2005 (RU 2005 2643) e
+fino al 31 dic. 2009 dalla Ris. del Consiglio internazionale dello zucchero del
+31 mag. 2007 (RU 2007 3625).
 
 19
 
@@ -1160,28 +1161,34 @@ dell’Acc. internazionale sullo zucchero del 1987.
 
 Zucchero - Acc. internazionale del 1992
 
-Campo d'applicazione il 9 giugno 2005
+Campo d’applicazione il 7 giugno 20075
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Australia
+Barbados
 Belarus
 Belize
 Brasile
+Camerun
 Colombia
 Comunità europea (CE/UE/CEE)
+Congo (Brazzaville)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Cuba
+Dominicana, Repubblica
 Ecuador
 Egitto
+Emirati Arabi Uniti
 Etiopia
 Figi
 Filippine
 Giamaica
+Guatemala
 Guyana
 Honduras
 India
@@ -1195,37 +1202,34 @@ Moldova
 Mozambico
 Nigeria
 Pakistan
-Repubblica Dominicana
+Paraguay
 Romania
 Russia
-Serbia e Montenegro
+Serbia
 Sudafrica
-Svizzera
-Swaziland
-Tanzania
-Thailandia
-Trinidad e Tobago
-Turchia
-Ucraina
-Ungheria
-Vietnam
 
 24 dicembre
+27 marzo
 27 settembre
 24 gennaio
 10 dicembre
+20 febbraio
 13 dicembre
 20 novembre
+26 aprile
 15 aprile
 11 ottobre
 23 marzo
 14 ottobre
+19 marzo
 29 dicembre
 20 ottobre
+11 maggio
 8 agosto
 21 dicembre
 14 novembre
 23 marzo
+31 maggio
 24 dicembre
 27 ottobre
 20 gennaio
@@ -1239,39 +1243,38 @@ Vietnam
 18 gennaio
 19 ottobre
 22 gennaio
-19 marzo
+19 settembre
 10 dicembre
 7 gennaio
 14 maggio
 22 dicembre
-27 gennaio
-23 dicembre
-31 ottobre
-8 aprile
-9 settembre
-21 gennaio
-28 ottobre
-19 marzo
-16 novembre
+
+5
 
 Entrata in vigore
 
 1992
+2007 A
 1993 A
 1994 A
 1996
+2006 A
 1996
 1992
+2007 A
 1993
 1996 A
 1993 A
 1994
+1998
 1993 A
 1998 A
+2007 A
 2002 A
 1992
 1996 A
 1993
+2006
 1992
 1998 A
 1993
@@ -1285,37 +1288,34 @@ Entrata in vigore
 2005 A
 1999 A
 2002 A
-1998
+2005 A
 1999 A
 2003 A
 2002 A
 1992
-1994
-1992
-2002 A
-1993
-1993
-1998 A
-1994 A
-1993
-2000 A
 
 10 dicembre
+27 marzo
 10 dicembre
 10 dicembre
 10 dicembre
+20 febbraio
 13 dicembre
 10 dicembre
+26 aprile
 10 dicembre
 10 dicembre
 10 dicembre
 10 dicembre
+19 marzo
 10 dicembre
 20 ottobre
+11 maggio
 8 agosto
 10 dicembre
 10 dicembre
 10 dicembre
+31 maggio
 10 dicembre
 27 ottobre
 10 dicembre
@@ -1329,37 +1329,34 @@ Entrata in vigore
 18 gennaio
 19 ottobre
 22 gennaio
-19 marzo
+19 settembre
 10 dicembre
 7 gennaio
 14 maggio
 10 dicembre
-10 dicembre
-10 dicembre
-31 ottobre
-10 dicembre
-10 dicembre
-21 gennaio
-10 dicembre
-10 dicembre
-16 novembre
 
 1996
+2007
 1996
 1996
 1996
+2006
 1996
 1996
-1996
+2007
 1996
 1996
 1996
 1996
 1998
+1996
+1998
+2007
 2002
 1996
 1996
 1996
+2006
 1996
 1998
 1996
@@ -1373,20 +1370,15 @@ Entrata in vigore
 2005
 1999
 2002
-1998
+2005
 1999
 2003
 2002
 1996
-1996
-1996
-2002
-1996
-1996
-1998
-1996
-1996
-2000
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 21
 
 0.916.113.1
@@ -1398,29 +1390,82 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svizzera
+Swaziland
+Tanzania
+Thailandia
+Trinidad e Tobago
+Tunisia
+Turchia
+Ucraina
+Uganda
+Ungheria
+Vietnam
 Zambia
 Zimbabwe
 
+27 gennaio
+23 dicembre
+31 ottobre
+8 aprile
+9 settembre
+11 gennaio
+21 gennaio
+28 ottobre
+9 marzo
+19 marzo
+16 novembre
 21 giugno
 14 dicembre
 
 Entrata in vigore
 
+1994
+1992
+2002 A
+1993
+1993
+2007 A
+1998 A
+1994 A
+2007 A
+1993
+2000 A
 2000
 1994 A
 
+10 dicembre
+10 dicembre
+31 ottobre
+10 dicembre
+10 dicembre
+11 gennaio
+21 gennaio
+10 dicembre
+9 marzo
+10 dicembre
+16 novembre
 21 giugno
 10 dicembre
 
+1996
+1996
+2002
+1996
+1996
+2007
+1998
+1996
+2007
+1996
+2000
 2000
 1996
 
 Gli Stati seguenti applicano l’accordo a titolo provvisorio, secondo l’articolo 39:
-
 Argentina
-
 El Salvador
-Guatemala
+Marocco
 Panama
 Sudan
 
