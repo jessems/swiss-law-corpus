@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convenzione del 26 settembre 1986 sulla tempestiva notifica di un incidente nucleare"
 lang: "it"
-version: "2005-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20050323/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20050323-it-pdf-a.pdf"
+version: "2007-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20070607/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20070607-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 3 marzo 19882
 Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
 Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 26 aprile 2005)
+(Stato 7 giugno 2006)
 
 Gli Stati Parte alla presente Convenzione,
 essendo a conoscenza che in un certo numero di Stati vengono svolte attività nucleari;
@@ -53,11 +53,14 @@ b)
 
 ogni impianto del ciclo del combustibile nucleare;
 
+c)
+
+ogni impianto di gestione delle scorie radioattive;
+
 RU 1988 1360; FF 1987 III 81
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente
-Raccolta.
+presente Raccolta.
 2
 RU 1988 1359
 
@@ -66,10 +69,6 @@ RU 1988 1359
 0.732.321.1
 
 Energia
-
-c)
-
-ogni impianto di gestione delle scorie radioattive;
 
 d)
 
@@ -136,17 +135,16 @@ Informazioni da fornire
 
 1. Le informazioni da fornire ai sensi del paragrafo b) dell’articolo 2 includono i
 dati seguenti, purché lo Stato Parte che ha effettuato la modifica ne sia in possesso:
+a)
 
 2
+
+il momento, la localizzazione esatta se del caso, e la natura dell’incidente
+nucleare;
 
 Notifica di un incidente nucleare – Conv.
 
 0.732.321.1
-
-a)
-
-il momento, la localizzazione esatta se del caso, e la natura dell’incidente
-nucleare;
 
 b)
 
@@ -205,18 +203,16 @@ fornire ed a ricevere la notifica e le informazioni di cui all’articolo 2. Det
 contatto, nonché una cellula centrale presso l’Agenzia saranno accessibili in permanenza.
 2. Ogni Stato Parte comunicherà tempestivamente all’Agenzia ogni eventuale
 modifica alle informazioni di cui al paragrafo 1.
-
-3
-
-0.732.321.1
-
-Energia
-
 3. L’Agenzia tiene aggiornato un elenco di dette Autorità nazionali e punti di
 contatto, nonché dei punti di contatto degli organismi internazionali interessati e lo
 fornirà agli Stati Parte e agli Stati Membri, nonché agli organismi internazionali
 interessati.
+3
+
+0.732.321.1
 Art. 8
+
+Energia
 
 Assistenza agli Stati Parte
 
@@ -258,6 +254,10 @@ conflitto tra le richieste delle parti alla controversia prevale la richiesta in
 Segretario generale dell’Organizzazione delle Nazioni Unite.
 3. Al momento della firma, ratifica, accettazione, approvazione o adesione alla
 presente Convenzione, uno Stato potrà dichiarare che non si considera vincolato da
+una o l’altra o da entrambe le procedure di composizione delle controversie previste
+al paragrafo 2. Gli altri Stati Parte non sono vincolati da una procedura di composizione delle controversie quale prevista al paragrafo 2 nei confronti di uno Stato Parte
+per il quale questa dichiarazione sia in vigore.
+
 3
 
 4
@@ -268,10 +268,6 @@ Notifica di un incidente nucleare – Conv.
 
 0.732.321.1
 
-una o l’altra o da entrambe le procedure di composizione delle controversie previste
-al paragrafo 2. Gli altri Stati Parte non sono vincolati da una procedura di
-composizione delle controversie quale prevista al paragrafo 2 nei confronti di uno
-Stato Parte per il quale questa dichiarazione sia in vigore.
 4. Uno Stato Parte che abbia reso una dichiarazione, in conformità alle disposizioni
 del paragrafo 3, potrà ritirarla in ogni momento, mediante notifica inviata al depositario.
 Art. 12
@@ -295,6 +291,8 @@ confronti di detto Stato, trenta giorni dopo la data alla quale detto consenso s
 manifestato.
 5. a)
 
+Art. 13
+
 La presente Convenzione sarà aperta, in conformità alle disposizioni del
 presente articolo, all’adesione degli organismi internazionali e degli organismi di integrazione regionale, costituiti da Stati sovrani, che siano abilitati a
 negoziare, concludere ed applicare accordi internazionali concernenti le
@@ -306,20 +304,18 @@ competenza per quanto riguarda le questioni incluse nella presente
 Convenzione.
 d) Un organismo non disporrà di alcun voto in aggiunta a quelli dei suoi
 Stati Membri.
-
-5
-
-0.732.321.1
-Art. 13
-
-Energia
-
 Applicazione provvisoria
 
 Uno Stato potrà, al momento della firma o ad una data successiva anteriore
 all’entrata in vigore della presente Convenzione nei suoi confronti, dichiarare che
 applicherà la presente Convenzione a titolo provvisorio.
+
+5
+
+0.732.321.1
 Art. 14
+
+Energia
 
 Emendamenti
 
@@ -352,9 +348,6 @@ Depositario
 1. Il Direttore generale dell’Agenzia sarà il depositario della presente Convenzione.
 2. Il Direttore generale dell’Agenzia notificherà tempestivamente agli Stati Parte ed
 a tutti gli altri Stati:
-
-6
-
 a)
 
 ogni firma della presente Convenzione o di ogni Protocollo di emendamento;
@@ -378,18 +371,22 @@ e)
 
 l’entrata in vigore della presente Convenzione e di ogni eventuale emendamento;
 
-Notifica di un incidente nucleare – Conv.
-
 f)
-Art. 17
-
-0.732.321.1
 
 ogni denuncia, effettuata in conformità dell’articolo 15.
+
+Art. 17
+
 Testi autentici e copie autenticate
 
 L’originale della presente Convenzione, le cui versioni araba, cinese, francese,
 inglese, russa e spagnola fanno ugualmente fede, sarà depositato presso il Direttore
+6
+
+Notifica di un incidente nucleare – Conv.
+
+0.732.321.1
+
 generale dell’Agenzia Internazionale dell’Energia Atomica che ne farà pervenire
 copie autentiche agli Stati Parte ed a tutti gli altri Stati.
 In fede di che i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione, aperta alla firma in conformità alle disposizioni del paragrafo 1
@@ -403,7 +400,7 @@ Adottata dalla Conferenza generale dell’Agenzia Internazionale per l’Energia
 
 Energia
 
-Campo d’applicazione il 23 marzo 2005
+Campo d'applicazione il 7 giugno 20074
 Stati partecipanti
 
 Ratifica
@@ -425,13 +422,18 @@ Bangladesh*
 Belarus*
 Belgio
 Bolivia*
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Brasile*
 Bulgaria
+Camerun
 Canada
+Ceca, Repubblica
+Cile
 Cina*
 Cipro
 Colombia
+Comunità Europea dell'Energia
+Atomica (CEEA/EURATOM)*
 Corea (Sud)
 Costa Rica
 Croazia
@@ -443,16 +445,8 @@ Emirati Arabi Uniti*
 Estonia
 Filippine
 Finlandia
-Food and Agriculture Organization
-of the United Nations (FAO)*
 Francia*
 Germania*
-Giappone
-Giordania
-Grecia
-Guatemala
-India*
-Indonesia*
 
 30 settembre
 15 gennaio
@@ -469,21 +463,13 @@ Indonesia*
 30 giugno
 4 dicembre
 24 febbraio
+17 gennaio
 18 gennaio
+24 marzo
+15 novembre
 10 settembre
 4 gennaio
 28 marzo
-8 giugno
-16 settembre
-29 settembre
-8 gennaio
-26 settembre
-6 luglio
-26 gennaio
-2 ottobre
-9 maggio
-5 maggio
-11 dicembre
 
 2003 A
 2004
@@ -500,21 +486,13 @@ Indonesia*
 1998 S
 1990
 1988
+2006
 1990
+1993 S
+2005
 1987
 1989 A
 2003 A
-1990 A
-1991
-1992 S
-1991
-1986 F
-1988
-2005 A
-1987 A
-1994 A
-1997 A
-1986
 
 30 ottobre
 15 febbraio
@@ -531,21 +509,13 @@ Indonesia*
 1° marzo
 4 gennaio
 26 marzo
+16 febbraio
 18 febbraio
+1° gennaio
+15 dicembre
 11 ottobre
 4 febbraio
 28 aprile
-9 luglio
-17 ottobre
-8 ottobre
-8 febbraio
-27 ottobre
-6 agosto
-26 febbraio
-2 novembre
-9 giugno
-5 giugno
-11 gennaio
 
 2003
 2004
@@ -562,10 +532,60 @@ Indonesia*
 1992
 1991
 1988
+2006
 1990
+1993
+2005
 1987
 1989
 2003
+
+14 novembre
+8 giugno
+16 settembre
+29 settembre
+8 gennaio
+26 settembre
+6 luglio
+26 gennaio
+2 ottobre
+9 maggio
+5 maggio
+11 dicembre
+6 marzo
+14 settembre
+
+2006 A
+1990 A
+1991
+1992 S
+1991
+1986 F
+1988
+2005 A
+1987 A
+1994 A
+1997 A
+1986
+1989
+1989
+
+14 dicembre
+9 luglio
+17 ottobre
+8 ottobre
+8 febbraio
+27 ottobre
+6 agosto
+26 febbraio
+2 novembre
+9 giugno
+5 giugno
+11 gennaio
+6 aprile
+15 ottobre
+
+2006
 1990
 1991
 1991
@@ -577,50 +597,17 @@ Indonesia*
 1994
 1997
 1987
-
-19 ottobre
-6 marzo
-14 settembre
-9 giugno
-11 dicembre
-6 giugno
-8 agosto
-28 gennaio
-12 novembre
-
-1990 A
 1989
 1989
-1987
-1987
-1991
-1988
-1988
-1993
 
-19 novembre
-6 aprile
-15 ottobre
-10 luglio
-11 gennaio
-7 luglio
-8 settembre
-28 febbraio
-13 dicembre
-
-1990
-1989
-1989
-1987
-1988
-1991
-1988
-1988
-1993
+4
 
 8
 
 Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.732.321.1
 
@@ -635,94 +622,95 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Giappone
+9 giugno
+Giordania
+11 dicembre
+Grecia
+6 giugno
+Guatemala
+8 agosto
+India*
+28 gennaio
+12 novembre
+Indonesia*
 Iran*
-Iraq*
-Irlanda
-Islanda
-Israele*
-Italia*
-Kuwait
-Lettonia
-Libano
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Malaysia*
-Marocco
-Maurizio*
-Messico
-Moldova
-Monaco*
-Mongolia
-Myanmar*
-Nicaragua*
-Nigeria
-Norvegia
-Nuova Zelanda
-Paesi Bassi
-Pakistan*
-Panama
-Perù*
-Polonia
-Portogallo
-Regno Unito*
-Repubblica Ceca
-Romania*
-Russia*
-Saint Vincent e Grenadine
-Serbia e Montenegro
-Singapore
-Slovacchia*
-Slovenia
-Spagna*
-Sri Lanka*
-
 9 ottobre
+Iraq*
 21 luglio
+Irlanda
 13 settembre
+Islanda
 27 settembre
+Israele*
 25 maggio
 8 febbraio
+Italia*
+Kuwait
 13 maggio
+Lettonia
 28 dicembre
+Libano
 17 aprile
+Liechtenstein
 19 aprile
+Lituania
 16 novembre
+Lussemburgo
 26 settembre
+Macedonia
 20 settembre
+Malaysia*
 1° settembre
+Marocco
 7 ottobre
 17 agosto
+Maurizio*
+Messico
 10 maggio
+Moldova
 7 maggio
+Monaco*
 19 luglio
+Mongolia
 11 giugno
+Montenegro
+21 marzo
+Myanmar*
 18 dicembre
+Nicaragua*
 11 novembre
+Nigeria
 10 agosto
+Norvegia
 26 settembre
+Nuova Zelanda
 11 marzo
+Organizzazione delle Nazioni Unite
+per l’alimentazione e l’agricoltura
+(FAO)*
+19 ottobre
+Organizzazione Meteorologica
+17 aprile
+Mondiale (OMM)*
+Organizzazione Mondiale della
+Sanità (OMS)*
+10 agosto
+Paesi Bassi
 23 settembre
+Pakistan*
 11 settembre
+Panama
 1° aprile
-17 luglio
-24 marzo
-30 aprile
-9 febbraio
-24 marzo
-12 giugno
-23 dicembre
-18 settembre
-5 febbraio
-15 dicembre
-10 febbraio
-7 luglio
-13 settembre
-11 gennaio
 
 Entrata in vigore
 
+1987
+1987
+1991
+1988
+1988
+1993
 2000
 1988
 1991
@@ -743,29 +731,19 @@ Entrata in vigore
 1998 A
 1989
 1987
+2007 S
 1997 A
 1993 A
 1990
 1986 F
 1987 A
-1991
-1989 A
-1999
-1995 A
-1988
-1993
-1990
-1993 S
-1990 A
-1986
-2001 A
-2002 S
-1997 A
-1993 S
-1992 S
-1989
-1991 A
 
+10 luglio
+11 gennaio
+7 luglio
+8 settembre
+28 febbraio
+13 dicembre
 9 novembre
 21 agosto
 14 ottobre
@@ -786,29 +764,19 @@ Entrata in vigore
 7 giugno
 19 agosto
 12 luglio
+3 giugno
 18 gennaio
 12 dicembre
 10 settembre
 27 ottobre
 11 aprile
-24 ottobre
-12 ottobre
-2 maggio
-17 agosto
-24 aprile
-31 maggio
-12 marzo
-1° gennaio
-13 luglio
-24 gennaio
-19 ottobre
-27 aprile
-15 gennaio
-1° gennaio
-25 giugno
-14 ottobre
-11 febbraio
 
+1987
+1988
+1991
+1988
+1988
+1993
 2000
 1988
 1991
@@ -829,19 +797,173 @@ Entrata in vigore
 1998
 1989
 1987
+2006
 1998
 1993
 1990
 1986
 1987
+
+1990 A
+
+19 novembre
+
+1990
+
+1990 A
+
+18 maggio
+
+1990
+
+1988 A
+1991
+1989 A
+1999
+
+10 settembre
+24 ottobre
+12 ottobre
+2 maggio
+
+1988
 1991
 1989
 1999
+9
+
+0.732.321.1
+
+Energia
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Perù*
+Polonia*
+Portogallo
+Qatar
+Regno Unito*
+Romania*
+Russia*
+Saint Vincent e Grenadine
+Serbia
+Singapore
+Slovacchia*
+Slovenia
+Spagna*
+Sri Lanka*
+Stati Uniti*
+Sudafrica*
+Svezia
+Svizzera
+Tanzania
+Thailandia*
+Tunisia
+Turchia*
+Ucraina*
+Ungheria
+Uruguay
+Vietnam*
+
+17 luglio
+24 marzo
+30 aprile
+4 novembre
+9 febbraio
+12 giugno
+23 dicembre
+18 settembre
+5 febbraio
+15 dicembre
+10 febbraio
+7 luglio
+13 settembre
+11 gennaio
+19 settembre
+10 agosto
+27 febbraio
+31 maggio
+27 gennaio
+21 marzo
+24 febbraio
+3 gennaio
+26 gennaio
+10 marzo
+21 dicembre
+29 settembre
+
+*
+
+10
+
+Entrata in vigore
+
+1995 A
+1988
+1993
+2005 A
+1990
+1990 A
+1986
+2001 A
+2002 S
+1997 A
+1993 S
+1992 S
+1989
+1991 A
+1988
+1987
+1987
+1988
+2005 A
+1989
+1989
+1991
+1987
+1987
+1989 A
+1987 A
+
+17 agosto
+24 aprile
+31 maggio
+4 dicembre
+12 marzo
+13 luglio
+24 gennaio
+19 ottobre
+27 aprile
+15 gennaio
+1° gennaio
+25 giugno
+14 ottobre
+11 febbraio
+20 ottobre
+10 settembre
+30 marzo
+1° luglio
+26 febbraio
+21 aprile
+27 marzo
+3 febbraio
+26 febbraio
+10 aprile
+21 gennaio
+30 ottobre
+
 1995
 1988
 1993
+2005
 1990
-1993
 1990
 1987
 2001
@@ -851,80 +973,11 @@ Entrata in vigore
 1991
 1989
 1991
-9
-
-0.732.321.1
-
-Stati partecipanti
-
-Energia
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva
-di ratificazione (F)
-
-Stati Uniti*
-19 settembre
-Sudafrica*
-10 agosto
-Svezia
-27 febbraio
-Svizzera
-31 maggio
-Thailandia*
-21 marzo
-Tunisia
-24 febbraio
-Turchia*
-3 gennaio
-Ucraina*
-26 gennaio
-Ungheria
-10 marzo
-Uruguay
-21 dicembre
-Vietnam*
-29 settembre
-World Health Organization (WHO)*10 agosto
-World Meteorological Organization
-17 aprile
-(WMO)*
-
-Entrata in vigore
-
 1988
 1987
 1987
 1988
-1989
-1989
-1991
-1987
-1987
-1989 A
-1987 A
-1988 A
-
-20 ottobre
-10 settembre
-30 marzo
-1° luglio
-21 aprile
-27 marzo
-3 febbraio
-26 febbraio
-10 aprile
-21 gennaio
-30 ottobre
-10 settembre
-
-1988
-1987
-1987
-1988
+2005
 1989
 1989
 1991
@@ -932,21 +985,9 @@ Entrata in vigore
 1987
 1990
 1987
-1988
-
-1990 A
-
-18 maggio
-
-1990
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
-consultati sul sito internet dell’International Atomic Energy Agency (IAEA)
-http://www.iaea.org/Publications/Documents/Conventions/ oppure ottenuti presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
-
-*
-
-10
+consultati sul sito Internet dell'Agenzia Internazionale per l’Energia Atomica (IAEA)
+http://www.iaea.org oppure ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
