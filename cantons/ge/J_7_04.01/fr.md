@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 7 04.01"
 title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/171080/fr"
+version: "2007-06-07"
+source: "https://www.lexfind.ch/tolv/171083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31005"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi relative à l'office
 cantonal des assurances sociales
+(ROCAS)
 
 J 7 04.01
 
@@ -87,20 +88,20 @@ Art. 15 Signature
 2 Les principes généraux en matière de signature sont énoncés dans les descriptions de poste qui sont portées à la connaissance du conseil d'administration de l'OCAS.
 
 Chapitre IV Voies de droit et assistance juridique gratuite
-Art. 16 Procédure d'opposition
-1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel auprès de l'établissement qui a rendu la décision.
 
-2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, la caisse ou l'office consigne l'opposition dans un procès-verbal signé par
-l'opposant ou son représentant légal.
-3 Si l'opposition ne satisfait pas aux exigences de l'article 27, alinéa 2 de la loi, ou si elle n'est pas signée, la caisse ou l'office impartit un délai convenable pour réparer le vice, avec
+Art. 16(2) Procédure d'opposition
+1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel auprès de la caisse.
+2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, la caisse consigne l'opposition dans un procès-verbal signé par l'opposant
+ou son représentant légal.
+3 Si l'opposition ne satisfait pas aux exigences de l'article 27, alinéa 2, de la loi, ou si elle n'est pas signée, la caisse impartit un délai convenable pour réparer le vice, avec
 l'avertissement que, à défaut, l'opposition ne sera pas recevable.
 Art. 17 Effet suspensif
 1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre
 2002.
-2 La caisse ou l'office peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
-Art. 18 Décision sur opposition
-1 La caisse ou l'office n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
-2 Si la caisse ou l'office envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
+2 La caisse peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai. (2)
+Art. 18(2) Décision sur opposition
+1 La caisse n'est pas liée par les conclusions de l'opposant. Elle peut modifier la décision à l'avantage ou au détriment de l'opposant.
+2 Si la caisse envisage de modifier la décision au détriment de l'opposant, elle donne à celui-ci l'occasion de retirer son opposition.
 Art. 19 Assistance juridique gratuite
 1 L'assistance juridique gratuite mentionnée à l'article 27D, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
 et les PC.
@@ -139,10 +140,11 @@ Entrée en vigueur
 01.04.2005
 
 04.10.2006
+30.05.2007
 
 01.01.2007
+07.06.2007
 
 Modifications :
 1. n.t.: 10/1-2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : 16, 17/2, 18
