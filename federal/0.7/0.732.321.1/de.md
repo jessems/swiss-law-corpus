@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Übereinkommen vom 26. September 1986 über die frühzeitige Benachrichtigung bei nuklearen Unfällen"
 lang: "de"
-version: "2005-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20050323/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20050323-de-pdf-a.pdf"
+version: "2007-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20070607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20070607-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 26. April 2005)
+(Stand am 7. Juni 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt
@@ -390,87 +390,113 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 Energie
 
-Geltungsbereich am 23. März 2005
+Geltungsbereich am 7. Juni 20074
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
-
 Ägypten*
+6. Juli
 Albanien
+30. September
 Algerien
+15. Januar
 Angola
+22. Dezember
 Argentinien*
+17. Januar
 Armenien
-Australien
-Bangladesch
+24. August
+22. September
+Australien*
+Bangladesch*
+7. Januar
+26. Januar
 Belarus*
 Belgien
-Bolivien*
-Bosnien und Herzegowina
-Brasilien
-Bulgarien
-China*
-Costa Rica
-Dänemark
-Deutschland*
-El Salvador*
-Ernährungs- und Landwirtschaftsorganisation der Vereinten
-Nationen (FAO) *
-Estland
-Finnland
-Frankreich*
-Griechenland
-Guatemala
-Indien*
-Indonesien*
-Irak*
-Iran*
-Irland
-Island
-Israel*
-Italien*
-Japan
-Jordanien
-Kanada
-Kolumbien
-
-6. Juli
-1988
-30. September 2003 B
-15. Januar
-2004
-22. Dezember 2004 B
-17. Januar
-1990 B
-24. August
-1993 B
-22. September 1987
-7. Januar
-1988 B
-26. Januar
-1987
 4. Januar
-1999
+Bolivien*
 22. August
-2003 B
+Bosnien und Herzegowina
 30. Juni
-1998 N
-4. Dezember 1990
+4. Dezember
+Brasilien*
+Bulgarien
 24. Februar
-1988
-10. September 1987
-16. September 1991
-26. September 1986 U
-14. September 1989
+Chile
+15. November
+China*
+10. September
+Costa Rica
+16. September
+Dänemark
+26. September
+Deutschland*
+14. September
+El Salvador*
 26. Januar
+Estland
+9. Mai
+Europäische Atomgemeinschaft
+14. November
+(EURATOM)*
+Finnland
+11. Dezember
+Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO)*
+19. Oktober
+Frankreich*
+6. März
+Griechenland
+6. Juni
+Guatemala
+8. August
+Indien*
+28. Januar
+Indonesien*
+12. November
+Irak*
+21. Juli
+9. Oktober
+Iran*
+Irland*
+13. September
+Island
+27. September
+Israel*
+25. Mai
+Italien*
+8. Februar
+4
+
+8
+
+Inkrafttreten
+
+1988
+2003 B
+2004
+2004 B
+1990 B
+1993 B
+1987
+1988 B
+1987
+1999
+2003 B
+1998 N
+1990
+1988
+2005
+1987
+1991
+1986 U
+1989
 2005 B
+1994 B
 
 6. August
 1988
@@ -498,6 +524,7 @@ Kolumbien
 1991
 26. März
 1988
+15. Dezember 2005
 11. Oktober
 1987
 17. Oktober
@@ -508,44 +535,30 @@ Kolumbien
 1989
 26. Februar
 2005
-
-19. Oktober
-1990 B
-9. Mai
-1994 B
-11. Dezember 1986
-6. März
-1989
-6. Juni
-1991
-8. August
-1988
-28. Januar
-1988
-12. November 1993
-21. Juli
-1988
-9. Oktober
-2000
-13. September 1991
-27. September 1989
-25. Mai
-1989
-8. Februar
-1990
-9. Juni
-1987
-11. Dezember 1987
-18. Januar
-1990
-28. März
-2003 B
-
-19. November 1990
 9. Juni
 1994
+
+2006 B
+1986
+
+14. Dezember 2006
 11. Januar
 1987
+
+1990 B
+1989
+1991
+1988
+1988
+1993
+1988
+2000
+1991
+1989
+1989
+1990
+
+19. November 1990
 6. April
 1989
 7. Juli
@@ -565,32 +578,28 @@ Kolumbien
 1989
 11. März
 1990
-10. Juli
-1987
-11. Januar
-1988
-18. Februar
-1990
-28. April
-2003
 
-8
-
-Frühzeitige Benachrichtigung bei nuklearen Unfällen
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.732.321.1
+
+Frühzeitige Benachrichtigung bei nuklearen Unfällen
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
-
+Japan
+Jordanien
+Kamerun
+Kanada
+Katar
+Kolumbien
 Korea (Süd-)
 Kroatien
 Kuba*
@@ -608,6 +617,7 @@ Mexiko
 Moldau
 Monaco*
 Mongolei
+Montenegro
 Myanmar*
 Neuseeland
 Nicaragua*
@@ -623,86 +633,112 @@ Polen
 Portugal
 Rumänien*
 Russland*
-St. Vincent und die Grenadinen
 Saudi-Arabien*
 Schweden
 Schweiz
-Serbien und Montenegro
-Singapur
-Slowakei*
-Slowenien
-Spanien*
-Sri Lanka*
+Serbien
 
+9. Juni
+11. Dezember
+17. Januar
+18. Januar
+4. November
+28. März
 8. Juni
-1990 B
-29. September 1992 N
+29. September
 8. Januar
-1991
 13. Mai
-2003 B
-28. Dezember 1992 B
+28. Dezember
 17. April
-1997
 19. April
-1994
-16. November 1994 B
-26. September 2000
-1. September 1987 U
+16. November
+26. September
+1. September
 7. Oktober
-1993
 17. August
-1992 B
-20. September 1996 N
+20. September
 10. Mai
-1988
 7. Mai
-1998 B
 19. Juli
-1989
 11. Juni
-1987
-18. Dezember 1997 B
+21. März
+18. Dezember
 11. März
-1987 B
-11. November 1993 B
-23. September 1991
+11. November
+23. September
 10. August
-1990
-26. September 1986 U
+26. September
 18. Februar
-1988
-11. September 1989 B
+11. September
 1. April
-1999
 17. Juli
-1995 B
 5. Mai
-1997 B
 24. März
-1988
 30. April
-1993
 12. Juni
-1990 B
-23. Dezember 1986
-18. September 2001 B
-3. November 1989 B
+23. Dezember
+3. November
 27. Februar
-1987
 31. Mai
-1988
 5. Februar
-2002 N
-15. Dezember 1997 B
-10. Februar
-1993 N
-7. Juli
-1992 N
-13. September 1989
-11. Januar
-1991 B
 
+Inkrafttreten
+
+1987
+1987
+2006
+1990
+2005 B
+2003 B
+1990 B
+1992 N
+1991
+2003 B
+1992 B
+1997
+1994
+1994 B
+2000
+1987 U
+1993
+1992 B
+1996 N
+1988
+1998 B
+1989
+1987
+2007 N
+1997 B
+1987 B
+1993 B
+1991
+1990
+1986 U
+1988
+1989 B
+1999
+1995 B
+1997 B
+1988
+1993
+1990 B
+1968
+1989 B
+1987
+1988
+2002 N
+
+10. Juli
+1987
+11. Januar
+1988
+16. Februar
+2006
+18. Februar
+1990
+4. Dezember 2005
+28. April
+2003
 9. Juli
 1990
 8. Oktober
@@ -733,6 +769,8 @@ Sri Lanka*
 1989
 12. Juli
 1987
+3. Juni
+2006
 18. Januar
 1998
 11. April
@@ -761,8 +799,6 @@ Sri Lanka*
 1990
 24. Januar
 1987
-19. Oktober
-2001
 4. Dezember 1989
 30. März
 1987
@@ -770,16 +806,6 @@ Sri Lanka*
 1988
 27. April
 1992
-15. Januar
-1998
-1. Januar
-1993
-25. Juni
-1991
-14. Oktober
-1989
-11. Februar
-1991
 9
 
 0.732.321.1
@@ -790,14 +816,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
-
+Singapur
+Slowakei*
+Slowenien
+Spanien*
+Sri Lanka*
+St. Vincent und die Grenadinen
 Südafrika*
+Tansania
 Thailand*
 Tschechische Republik
 Tunesien
@@ -811,33 +841,65 @@ Vereinigtes Königreich*
 Vietnam*
 Weltgesundheitsorganisation
 (WHO)*
-Weltorganisation für Meteorologie
-(WMO)*
+Weltorganisation für
+Meteorologie (WMO)*
 Zypern
 
+15. Dezember
+10. Februar
+7. Juli
+13. September
+11. Januar
+18. September
 10. August
-1987
+27. Januar
 21. März
-1989
 24. März
-1993 N
 24. Februar
-1989
 3. Januar
-1991
 26. Januar
-1987
 10. März
-1987
-21. Dezember 1989 B
+21. Dezember
 2. Oktober
-1987 B
-19. September 1988
+19. September
 9. Februar
-1990
-29. September 1987 B
+29. September
 
+1997 B
+1993 N
+1992 N
+1989
+1991 B
+2001 B
+1987
+2005 B
+1989
+1993 N
+1989
+1991
+1987
+1987
+1989 B
+1987 B
+1988
+1990
+1987 B
+
+15. Januar
+1998
+1. Januar
+1993
+25. Juni
+1991
+14. Oktober
+1989
+11. Februar
+1991
+19. Oktober
+2001
 10. September 1987
+26. Februar
+2005
 21. April
 1989
 1. Januar
@@ -879,11 +941,11 @@ Zypern
 
 10
 
+Inkrafttreten
+
 1990
 1989
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Atomenergie Agentur (IAEA)
-http://www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
+der Schweiz. Die englischen Texte können auf der Internet-Seite der International Atomic
+Energy Agency (IAEA) http://www.iaea.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
