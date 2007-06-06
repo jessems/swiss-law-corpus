@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "B 4 10.03"
 title: "Règlement sur les émoluments de l'administration cantonale"
 lang: "fr"
-version: "2007-01-18"
-source: "https://www.lexfind.ch/tolv/176345/fr"
+version: "2007-06-07"
+source: "https://www.lexfind.ch/tolv/176348/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31503"
 format: "pdf"
 ---
 
 Règlement sur les émoluments de
 l'administration cantonale
+(REmAC)
 
 B 4 10.03
 
@@ -108,7 +109,7 @@ a) Certificat de nationalité
 
 b) Certificat de vie
 
-1 F (19)
+5 F (20)
 
 c) Carte de renseignements
 
@@ -120,7 +121,6 @@ e) Acte de signalement
 10 F(19)
 
 Chapitre III Administration cantonale
-
 Art. 10(4) Travaux et recherches
 Pour les recherches diverses, la chancellerie et les départements perçoivent un émoluments de 20 F à 200 F de l'heure.
 Art. 10A(6) Reproduction de documents
@@ -134,8 +134,8 @@ Le présent règlement entre en vigueur le 1 er janvier 1976.
 Art. 13(15) Dispositions transitoires
 Modification du 25 juillet 2001
 
-Ne donne pas lieu à émolument le remplacement – consécutif à l'entrée en vigueur de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses
-entreprises du domaine médical, du 11 mai 2001 – de lettres d'autorisation du Conseil d'Etat concernant certains professionnels de la santé par des arrêtés d'autorisation de pratique.
+Ne donne pas lieu à émolument le remplacement - consécutif à l'entrée en vigueur de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses
+entreprises du domaine médical, du 11 mai 2001 - de lettres d'autorisation du Conseil d'Etat concernant certains professionnels de la santé par des arrêtés d'autorisation de pratique.
 
 RSG
 
@@ -197,6 +197,10 @@ Entrée en vigueur
 01.01.2007
 18.01.2007
 
+30.05.2007
+
+07.06.2007
+
 Modifications :
 1. n. : 2/f
 2. n. : 4/i; a. : 3/a
@@ -222,9 +226,8 @@ a. : 7A/a 19°, 7A/b 15°, 7B/a 5°, 7B/b 3°, 7B/b 6°
 19. n. : 7/g, 7/h;
 n.t. : 7/a, 7/b;
 a. : 7 (sous-note), 8/b ( d. : 8/c-d
+20. n.t. : 9/b
 
 8/a-b), 9/a-c (d. : 9/d-h
 
 9/a-e)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
