@@ -4,13 +4,14 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2006-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20060802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20060802-fr-pdf-a.pdf"
+version: "2007-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20070611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20070611-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.172.030.4
 Texte original
+
+0.172.030.4
 
 Convention
 supprimant l’exigence de la légalisation
@@ -20,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 10 janvier 1973
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 15 janvier 2008)
+(Etat le 11 juin 2007)
 
 Les Etats signataires de la présente Convention,
 Désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des
@@ -60,9 +61,13 @@ b)
 
 aux documents administratifs ayant trait directement à une opération commerciale ou douanière.
 
+Art. 2
+Chacun des Etats contractants dispense de légalisation les actes auxquels s’applique
+la présente Convention et qui doivent être produits sur son territoire.
+
 RO 1973 347; FF 1971 II 409
 1
-Art. 1 al. 1 de l’AF du 27 avril 1972 (RO 1973 346)
+Art. 1 al. 1 de l’AF du 27 avril 1972 (RS 172.030.4)
 
 1
 
@@ -70,9 +75,6 @@ Art. 1 al. 1 de l’AF du 27 avril 1972 (RO 1973 346)
 
 Légalisation
 
-Art. 2
-Chacun des Etats contractants dispense de légalisation les actes auxquels s’applique
-la présente Convention et qui doivent être produits sur son territoire.
 La légalisation au sens de la présente Convention ne recouvre que la formalité par
 laquelle les agents diplomatiques ou consulaires du pays sur le territoire duquel
 l’acte doit être produit attestent la véracité de la signature, la qualité en laquelle le
@@ -103,7 +105,8 @@ Art. 6
 Chaque Etat contractant désignera les autorités prises ès qualités, auxquelles est
 attribuée compétence pour délivrer l’apostille prévue à l’art. 3, al. 1.
 Il notifiera cette désignation au Ministère des Affaires Etrangères des Pays-Bas au
-moment du dépôt de son instrument de ratification ou d’adhésion ou de sa déclara-
+moment du dépôt de son instrument de ratification ou d’adhésion ou de sa déclaration d’extension. Il lui notifiera aussi toute modification dans la désignation de ces
+autorités.
 
 2
 
@@ -111,8 +114,6 @@ Suppression pour les actes publics étrangers
 
 0.172.030.4
 
-tion d’extension. Il lui notifiera aussi toute modification dans la désignation de ces
-autorités.
 Art. 7
 Chacune des autorités désignées conformément à l’article 6 doit tenir un registre ou
 fichier dans lequel elle prend note des apostilles délivrées en indiquant:
@@ -144,6 +145,10 @@ Art. 11
 La présente Convention entrera en vigueur le soixantième jour après le dépôt du
 troisième instrument de ratification prévu par l’art. 10, al. 2.
 La Convention entrera en vigueur, pour chaque Etat signataire ratifiant postérieurement, le soixantième jour après le dépôt de son instrument de ratification.
+Art. 12
+Tout Etat non visé par l’art. 10 pourra adhérer à la présente Convention après son
+entrée en vigueur en vertu de l’art. 11, al. 1. L’instrument d’adhésion sera déposé
+auprès du Ministère des Affaires Etrangères des Pays-Bas.
 
 3
 
@@ -151,10 +156,6 @@ La Convention entrera en vigueur, pour chaque Etat signataire ratifiant postéri
 
 Légalisation
 
-Art. 12
-Tout Etat non visé par l’art. 10 pourra adhérer à la présente Convention après son
-entrée en vigueur en vertu de l’art. 11, al. 1. L’instrument d’adhésion sera déposé
-auprès du Ministère des Affaires Etrangères des Pays-Bas.
 L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats
 contractants qui n’auront pas élevé d’objection à son encontre dans les six mois
 après la réception de la notification prévue à l’art. 15, let. d. Une telle objection sera
@@ -186,11 +187,8 @@ Art. 15
 Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés à
 l’art. 10, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de
 l’art. 12:
+
 4
-
-Suppression pour les actes publics étrangers
-
-0.172.030.4
 
 a)
 
@@ -205,7 +203,11 @@ c)
 la date à laquelle la présente Convention entrera en vigueur conformément
 aux dispositions de l’art. 11, al. 1;
 
+Suppression pour les actes publics étrangers
+
 d)
+
+0.172.030.4
 
 les adhésions et objections visées à l’art. 12 et la date à laquelle les adhésions auront effet;
 
@@ -266,6 +268,8 @@ Attesté
 par ..........................................................................................
 ................................................................................................
 
+6
+
 8.
 
 sous No ...................................
@@ -276,9 +280,9 @@ Sceau/timbre:
 
 10. Signature:
 
-.............................................. ..............................................
+..............................................
 
-6
+..............................................
 
 0.172.030.4
 
@@ -340,13 +344,13 @@ Die Standeskanzlei
 Pass- und Patentamt
 Die Staatskanzlei
 La Cancelleria dello Stato
-Préfecture du district de Lausanne
+La Chancellerie d’Etat
 La Chancellerie d’Etat (Die Staatskanzlei)
 La Chancellerie d’Etat
-Le Département des Institutions
+La Chancellerie d’Etat
 La Chancellerie d’Etat
 
-RO 1973 354, 1982 155, 2003 2401, 2008 85, 2009 1657
+RO 1973 354, 1982 155, 2003 2401
 
 7
 
@@ -583,7 +587,7 @@ Guyana (française)
 
 Entrée en vigueur
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+Une version du champ d'application mise à jour est publiée sur le site web du DFAE
 (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 9
@@ -1144,7 +1148,7 @@ http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit interna
 L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne,
 la Grèce et l’Italie.
 L’adhésion de l’Azerbaïdjan n’a pas été acceptée par l’Allemagne et les Pays-Bas.
-Du 25 avril 1965 jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur
+Du 25 avril 1965 jusqu'au 30 juin 1997, la Convention était applicable à Hong Kong sur
 la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
 République populaire de Chine. En vertu de la déclaration chinoise du 12 juin 1985,

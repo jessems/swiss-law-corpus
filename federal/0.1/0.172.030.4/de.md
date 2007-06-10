@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Übereinkommen vom 5. Oktober 1961 zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung (mit Anlage und Verzeichnissen)"
 lang: "de"
-version: "2006-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20060802/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20060802-de-pdf-a.pdf"
+version: "2007-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20070611/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20070611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 1973
 In Kraft getreten für die Schweiz am 11. März 1973
 
-(Stand am 25. Januar 2009)
+(Stand am 11. Juni 2007)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 vom Wunsche geleitet, ausländische öffentliche Urkunden von der diplomatischen
@@ -29,8 +29,9 @@ oder konsularischen Beglaubigung zu befreien,
 haben beschlossen, zu diesem Zweck ein Übereinkommen zu schliessen, und haben
 die folgenden Bestimmungen vereinbart:
 Art. 1
-Dieses Übereinkommen ist auf öffentliche Urkunden anzuwenden, die in dem Hoheitsgebiet eines Vertragsstaates errichtet wurden und die in dem Hoheitsgebiet eines
-anderen Vertragsstaates vorgelegt werden sollen.
+Dieses Übereinkommen ist auf öffentliche Urkunden anzuwenden, die in dem
+Hoheitsgebiet eines Vertragsstaates errichtet wurden und die in dem Hoheitsgebiet
+eines anderen Vertragsstaates vorgelegt werden sollen.
 Als öffentliche Urkunden im Sinne dieses Übereinkommens gelten:
 a)
 
@@ -53,7 +54,8 @@ amtliche Bescheinigungen, die auf Privaturkunden angebracht sind, wie Eintragung
 Dieses Übereinkommen ist jedoch nicht anzuwenden:
 a)
 
-auf Urkunden, die von diplomatischen oder konsularischen Vertretern errichtet sind;
+auf Urkunden, die von diplomatischen oder konsularischen Vertretern
+errichtet sind;
 
 b)
 
@@ -64,7 +66,7 @@ AS 1973 348; BBl 1971 II 405
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-Art. 1 Abs. 1 des BB vom 27. April 1972 (AS 1973 347)
+Art. 1 Abs. 1 des BB vom 27. April 1972 (SR 172.030.4)
 
 1
 
@@ -83,11 +85,13 @@ versehen ist, bestätigen.
 Art. 3
 Die einzige Formalität, die zur Bestätigung der Echtheit der Unterschrift, der Eigenschaft, in welcher der Unterzeichner der Urkunde gehandelt hat, und gegebenenfalls
 der Echtheit des Siegels oder Stempels, mit dem die Urkunde versehen ist, verlangt
-werden darf, ist die gemäss Artikel 4 angebrachte Apostille, welche durch die zuständige Behörde des Staates ausgestellt wird, in dem die Urkunde errichtet wurde.
+werden darf, ist die gemäss Artikel 4 angebrachte Apostille, welche durch die
+zuständige Behörde des Staates ausgestellt wird, in dem die Urkunde errichtet wurde.
 Die im vorstehenden Absatz erwähnte Formalität darf jedoch nicht verlangt werden,
 wenn entweder die Gesetze, Verordnungen oder Gebräuche des Staates, in dem die
 Urkunde vorgelegt wird, oder eine Vereinbarung zwischen zwei oder mehreren
-Vertragsstaaten sie ausschliessen, sie vereinfachen oder die Urkunde von der Beglaubigung befreien.
+Vertragsstaaten sie ausschliessen, sie vereinfachen oder die Urkunde von der
+Beglaubigung befreien.
 Art. 4
 Die in Artikel 3 Absatz 1 vorgesehene Apostille wird auf der Urkunde selbst oder
 einem Anhang angebracht; sie muss dem Muster entsprechen, das diesem Übereinkommen als Anlage beigefügt ist.
@@ -291,10 +295,13 @@ unter Nr. .................................
 
 Siegel/Stempel:
 
-................................................................................................
 10. Unterschrift:
 
-.............................................. ..............................................
+..............................................
+
+..............................................
+
+................................................................................................
 
 6
 
@@ -359,13 +366,13 @@ Die Standeskanzlei
 Pass- und Patentamt
 Die Staatskanzlei
 La Cancelleria dello Stato
-Préfecture du district de Lausanne
+La Chancellerie d’Etat
 La Chancellerie d’Etat (Die Staatskanzlei)
 La Chancellerie d’Etat
-Le Département des Institutions
+La Chancellerie d’Etat
 La Chancellerie d’Etat (Die Staatskanzlei)
 
-AS 1973 356, 1982 155, 2003 2401, 2008 85, 2009 1657
+AS 1973 356, 1982 155, 2003 2401
 
 7
 
@@ -382,8 +389,10 @@ des Übereinkommens auszustellen3
 8
 
 Die Übersicht über die ausländischen Behörden wird in der AS nicht veröffentlicht.
-Die französische und englische Übersicht kann auf der Internetseite der Haager
-Konferenz: http://www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die französische und englische Übersicht kann auf der Internet-Seite der Haager
+Konferenz: http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
 
 0.172.030.4
 
@@ -399,12 +408,12 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
-Albanien*
+Albaniena
 Andorra
 Antigua und Barbuda
 Argentinien*
 Armenien
-Aserbaidschan*
+Aserbaidschanb
 Australien
 Bahamas
 Barbados
@@ -416,10 +425,10 @@ Botsuana
 Brunei
 Bulgarien
 China
-Hongkong*
-Macau*
+Hongkong* c
+Macaud
 Cook-Inseln
-Dänemark*
+Dänemarke
 Deutschland
 Dominica
 Ecuador
@@ -431,11 +440,11 @@ Frankreich
 Französisch Guyana
 Französisch Polynesien
 Guadeloupe
-Komoren*
+Komorenf
 Martinique
 Neue Hebriden (Kondominium
 Frankreichs und des
-Vereinigten Königreichs)*
+Vereinigten Königreichs)f
 Neukaledonien
 Réunion
 
@@ -566,8 +575,8 @@ Réunion
 1965
 1965
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 9
 
@@ -591,11 +600,11 @@ Französisches Afar- und
 Issa-Territorium oder
 Dschibuti)
 Wallis und Futuna
-Georgien*
+Georgien* g
 Grenada
 Griechenland
 Honduras
-Indien*
+Indienh
 Irland
 Island
 Israel
@@ -607,7 +616,7 @@ Korea (Süd-)
 Kroatien
 Lesotho
 Lettland
-Liberia*
+Liberiai
 Liechtenstein
 Litauen
 Luxemburg
@@ -617,7 +626,7 @@ Marshallinseln
 Mauritius
 Mazedonien
 Mexiko
-Moldau*
+Moldauj
 Monaco
 Montenegro
 Namibia
@@ -815,7 +824,7 @@ Tonga
 Trinidad und Tobago
 Tschechische Republik
 Türkei
-Ukraine*
+Ukrainek
 Ungarn*
 Venezuela
 Vereinigte Staaten*
@@ -823,12 +832,12 @@ Vereinigtes Königreich
 Anguilla
 Bermudas
 Britische Jungferninseln
-Britische Salomon-Inseln*
+Britische Salomon-Inselnf
 Britisches Antarktis-Territorium
-Britisch-Guayana*
+Britisch-Guayanaf
 Falklandinseln
-Gibraltar*
-Gilbert- und Ellice-Inseln*
+Gibraltarl
+Gilbert- und Ellice-Inselnf
 Guernsey
 Insel Man
 Jersey
@@ -1006,14 +1015,30 @@ Vertragsstaaten
 
 Neue Hebriden (Kondominium
 Frankreichs und des
-Vereinigten Königreichs)*
+Vereinigten Königreichs)f
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
-Süd-Rhodesien*
+Süd-Rhodesienf
 Turks- und Caicosinseln
 Zypern
 *
+
+a
+b
+c
+
+d
+
+e
+f
+
+g
+h
+i
+j
+k
+l
 
 12
 
@@ -1055,6 +1080,36 @@ Inkrafttreten
 1973
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
-http://www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Der Beitritt Albaniens wurde durch Belgien, Deutschland, Griechenland, Italien und
+Spanien nicht angenommen.
+Der Beitritt Aserbaidschans wurde durch Deutschland und den Niederlanden nicht
+angenommen.
+Vom 25. April 1965 bis zum 30. Juni 1997 war das Übereinkommen aufgrund einer
+Ausdehnungserklärung Grossbritanniens in Hong Kong anwendbar. Seit dem 1. Juli 1997
+bildet Hong Kong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 12. Juni 1985 ist das Übereinkommen seit dem 1.
+Juli 1997 auch in der SAR Hongkong anwendbar.
+Vom 4. Februar 1969 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
+einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
+bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 10. Dezember 1999 ist das Übereinkommen seit
+dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+Das Übereinkommen gilt nicht für die Färöer-Insel und Grönland.
+Dieses Land ist unabhängig geworden. Es wurde keine Erklärung zu der Frage abgegeben,
+ob das Übereinkommen auch weiterhin in Kraft bleibt. Datum der Unabhängigkeitserklärung: Britisch-Guyana wurde zur Republik Guyana (26. Mai 1966); die britischen Salomon-Inseln wurden zu den Salomon-Inseln (7. Juli 1978); die Gilbert- und Ellice-Inseln
+wurden zur Republik Kiribati (12. Juli 1979) beziehungsweise zu Tuvalu (1. Oktober
+1978); die Neuen Hebriden (siehe oben unter Frankreich: Überseeische Gebiete*) wurden
+zur Republik Vanuatu (30. Juli 1980); St. Lucia (22. Februar 1979); Süd-Rhodesien wurde
+zur Republik Zimbabwe (18. April 1980).
+Der Beitritt Georgiens wurde durch Deutschland und Griechenland nicht angenommen.
+Der Beitritt Indiens wurde durch Belgien, Deutschland, Finnland, den Niederlanden und
+Spanien nicht angenommen.
+Der Beitritt Liberias wurde durch Belgien, Deutschland und die Vereinigten Staaten nicht
+angenommen.
+Der Beitritt Moldaus wurde durch Deutschland nicht angenommen.
+Der Beitritt der Ukraine wurde durch Deutschland nicht angenommen.
+Der Beitritt Gibraltar wurde durch Spanien nicht angenommen.
