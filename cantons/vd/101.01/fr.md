@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2005-11-27"
-source: "https://www.lexfind.ch/tolv/92437/fr"
+version: "2007-06-12"
+source: "https://www.lexfind.ch/tolv/92438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "pdf"
 ---
@@ -1191,6 +1191,10 @@ présentation.
 
 Il adopte le plan directeur et les plans sectoriels cantonaux.
 
+101.01
+
+Constitution
+
 Art. 105
 Finances
 1
@@ -1199,10 +1203,6 @@ l'endettement. Dans le même temps, il adopte sur proposition du Conseil d'Etat 
 a. les budgets de fonctionnement et d'investissement;
 b. la quotité de l'impôt cantonal;
 c. le montant limite des nouveaux emprunts.
-
-101.01
-
-Constitution
 2
 
 Il adopte par ailleurs, sur proposition du Conseil d'Etat :
@@ -1295,7 +1295,10 @@ Art. 112
 
 Le Conseil d'Etat est l'autorité exécutive supérieure du canton.
 
+101.01
 SECTION II
+
+Constitution
 
 COMPOSITION
 
@@ -1311,11 +1314,7 @@ Art. 114
 Mode d'élection
 1
 Les membres du Conseil d'Etat sont élus par le corps électoral en même temps que les membres du Grand Conseil.
-
-101.01
 2
-
-Constitution
 
 L'élection se déroule selon le système majoritaire à deux tours.
 
@@ -1402,6 +1401,10 @@ Le Conseil d'Etat prépare le projet de budget et présente les comptes.
 
 Il décide des dépenses ainsi que des acquisitions et des aliénations du domaine public dans les limites fixées par la loi.
 
+101.01
+
+Constitution
+
 Art. 123
 Compétences administratives
 1
@@ -1418,10 +1421,6 @@ d'autres situations d'exception.
 2
 
 La loi fixe la procédure de ratification par le Grand Conseil.
-
-101.01
-
-Constitution
 
 Chapitre IV
 
@@ -1505,6 +1504,11 @@ Compétences
 En qualité d'autorité judiciaire, le Tribunal cantonal juge :
 a. en première instance les causes que la loi place dans ses compétences;
 b. en seconde instance les autres causes, à l'exception de celles que la loi confie expressément à une autre autorité.
+
+101.01
+
+Constitution
+
 2
 
 En qualité d'autorité administrative, le Tribunal cantonal :
@@ -1519,10 +1523,7 @@ Haute surveillance
 1
 Sauf l'indépendance des jugements, le Tribunal cantonal est placé sous la haute surveillance du Grand Conseil.
 
-101.01
 SECTION III
-
-Constitution
 
 COUR CONSTITUTIONNELLE
 
@@ -1602,6 +1603,10 @@ exécutive, la municipalité.
 
 La loi Adétermine à quelles conditions elle peut se doter d'un conseil communal ou d'un conseil général.
 
+101.01
+
+Constitution
+
 Art. 142
 Droits politiques
 1
@@ -1622,10 +1627,6 @@ Art. 143
 Incompatibilités
 1
 Nul ne peut être membre à la fois de l'autorité délibérante et de l'autorité exécutive d'une commune.
-
-101.01
-
-Constitution
 2
 
 Les employés supérieurs de l'administration communale ne peuvent pas siéger au conseil communal.
@@ -1714,7 +1715,10 @@ délibérante.
 La syndique ou le syndic préside la municipalité, coordonne l'activité des conseillers municipaux et dispose de
 l'administration communale. La loi détermine ses autres fonctions.
 
+101.01
 SECTION III
+
+Constitution
 
 FUSION DE COMMUNES
 
@@ -1739,11 +1743,6 @@ Droit d'initiative et procédure
 1
 Aux conditions fixées par la loi, l'autorité délibérante, la municipalité, ou une partie du corps électoral par voie
 d'initiative, peut proposer une fusion avec une ou plusieurs autres communes, ou une modification du territoire communal.
-
-101.01
-
-Constitution
-
 Art. 153
 Fusion proposée par une fédération de communes ou une agglomération
 1
@@ -1822,6 +1821,10 @@ Art. 159
 Préfet
 1
 Un préfet est nommé par le Conseil d'Etat à la tête de chaque district.
+
+101.01
+
+Constitution
 2
 
 La loi Adéfinit ses tâches.
@@ -1847,11 +1850,6 @@ Art. 161
 Base légale
 1
 Toute dépense doit reposer sur une base légale.
-
-101.01
-
-Constitution
-
 Art. 162
 Participations
 1
@@ -1937,6 +1935,10 @@ La fraude fiscale est poursuivie.
 
 La loi compense les effets de la progression à froid à chaque période fiscale.
 
+101.01
+
+Constitution
+
 Art. 168
 Impôts communaux et péréquation intercommunale
 1
@@ -1959,11 +1961,6 @@ L'Etat tient compte de la dimension spirituelle de la personne humaine.
 
 Il prend en considération la contribution des Eglises et communautés religieuses au lien social et à la transmission de
 valeurs fondamentales.
-
-101.01
-
-Constitution
-
 Art. 170
 Eglises de droit public
 1
@@ -2043,6 +2040,10 @@ La Constitution du Canton de Vaud du 1er mars 1885 est abrogée.
 
 De même, les dispositions de l'ancien droit qui sont contraires aux règles directement applicables de la présente
 Constitution sont abrogées.
+
+101.01
+
+Constitution
 3
 
 Pour le reste, l'ancien droit demeure en vigueur tant que la législation d'application requise par la présente Constitution
@@ -2057,16 +2058,12 @@ plus dès l'entrée en vigueur de la Constitution.
 A cette fin, le Conseil d'Etat soumet au Grand Conseil un programme législatif avant le 14 avril 2003.
 
 Art. 178
-Renouvellement des autorités cantonales et communales 1
+Renouvellement des autorités cantonales et communales{1}
 1
 La législation d'application requise pour le renouvellement des autorités devra être adoptée dans les deux ans dès l'entrée
 en vigueur de la présente Constitution. Le renouvellement aura lieu conformément à cette Constitution
 – au printemps 2006 pour les autorités communales, la législature en cours prenant fin le 30 juin 2006;
 – au printemps 2007 pour les autorités cantonales, la législature en cours prenant fin le 30 juin 2007.
-
-101.01
-
-Constitution
 2
 
 L'article 115 (présidence du Conseil d'Etat) est applicable dès le début de la législature qui suit l'entrée en vigueur de la
@@ -2133,6 +2130,11 @@ alinéa 5 et 14 de la Constitution du 1er mars 1885, tant qu'ils ne sont pas mod
 Les droits coutumiers des bourgeoisies, fondées sur l'article 81 de la Constitution du 1er mars 1885, sont réservés, sous
 l'arbitrage du Conseil d'Etat. Les personnes concernées par l'abrogation de cet article sont informées par publication
 officielle.
+
+101.01
+
+Constitution
+
 Art. 180
 Initiatives et référendums
 1
