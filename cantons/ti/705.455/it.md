@@ -1,214 +1,188 @@
 ---
 jurisdiction: "TI"
 number: "705.455"
-title: "Statuto dell’ Ordine degli ingegneri e degli architetti del Cantone Ticino"
+title: "Statuto dell’Ordine degli ingegneri e degli architetti del Cantone Ticino"
 lang: "it"
-version: "1991-06-14"
-source: "https://www.lexfind.ch/tolv/116951/it"
+version: "2007-06-12"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/416"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21302"
-format: "pdf"
+format: "portal-html"
 ---
 
-7.1.5.1.3
 Statuto
-dell’ Ordine degli ingegneri e degli architetti
+
+dell’Ordine degli ingegneri e degli architetti
+
 del Cantone Ticino
+
 (del 14 giugno 1991)
+
 Norme generali
-Ragione, forma giuridica, sede
-1L’ OTIA (Ordine degli ingegneri e degli architetti del Cantone Ticino) è una corporazione del
-Art. 1
-diritto pubblico cantonale, retta dalla legge sulla protezione e sull’ esercizio delle professioni di ingegnere e
-di architetto del 20 marzo 1990.
-2La sede dell’ OTIA è stabilita dal Consiglio dell’ Ordine.
-Compiti dell’ Ordine
-1L’ Ordine deve promuovere la dignità della professione e vigilare sul corretto esercizio da parte
-Art. 2
-dei suoi membri, deve tutelare gli interessi sia propri, sia dei suoi appartenenti, deve collaborare con le
-pubbliche autorità e vegliare aﬃnché l’ esercizio della professione da parte dei suoi membri avvenga nel
-rispetto delle leggi, della deontologia e dell’ ambiente.
-2È compito dell’ OTIA esercitare sui suoi membri il potere disciplinare che la legge non assegna
-espressamente al Consiglio di disciplina e promulgare adeguate norme deontologiche.
-Membri Iscrizione Radiazione
-1È membro dell’ OTIA chi è iscritto all’ Albo.
-Art. 3
-2L’ iscrizione e la radiazione dall’ Albo sono regolate dalla legge e dalle sue norme di applicazione.
-Organi
-Art. 4
-Gli organi dell’ OTIA sono l’ Assemblea dell’ Ordine (assemblea degli iscritti all’ Albo), il Consiglio
-dell’ Ordine, la Commissione di vigilanza e la Commissione dei revisori.
-Assemblea dell’ Ordine
-Funzione
-Art. 5
 
-L’ Assemblea dell’ Ordine è l’ organo supremo dell’ Ordine.
+**Denominazione, forma giuridica, sede**
 
-Convocazione
-1L’ Assemblea deve riunirsi, ordinariamente, almeno una volta all’ anno, entro la ﬁne del primo
-Art. 6
-semestre e straordinariamente quando è convocata dal Consiglio dell’ Ordine, dalla Commissione di
-vigilanza o dalla Commissione dei revisori o quando un quinto degli iscritti all’ Albo lo richiede.
-2Ogni Assemblea dev’ essere convocata mediante avviso personale. Inoltre la convocazione deve apparire
-sul Foglio ufficiale almeno dieci giorni prima della riunione.
-Competenze
-1L’ Assemblea esercita le competenze che le sono attribuite dalla legge e dal presente statuto,
-Art. 7
-nonché quelle che le derivano dalla sua posizione di organo superiore dell’ Ordine.
-2Rientrano, in particolare, nelle sue competenze tutte le nomine non espressamente assegnate dalla legge
-o dal presente statuto ad altro organo, nonché l’ esame e le deliberazioni dei bilanci preventivi e consuntivi,
-dei rapporti annuali del presidente, del cassiere e della Commissione dei revisori, della Commissione di
-vigilanza.
-3Se sussistono motivi gravi, l’ Assemblea può revocare le proprie nomine.
-Risoluzioni dell’ Ordine. Diritto di voto
-1L’ Assemblea, regolarmente convocata, può deliberare qualunque sia il numero dei membri
-Art. 8
-presenti.
-2Non è consentito deliberare o votare su oggetti non elencati nell’ ordine del giorno.
-3Tutti i membri hanno eguale diritto di voto; i membri assenti non hanno diritto di farsi rappresentare.
-Presidenza e lavori assembleari
-1La presidenza dell’ Assemblea spetta al presidente del Consiglio dell’ Ordine e, in caso di suo
-Art. 9
-impedimento, al vice presidente, subordinatamente, al membro del Consiglio dell’ Ordine più anziano.
+###### Art. 1
 
-2Il presidente dirige i lavori Assembleari assistito da un segretario e da due scrutatori.
-3La funzione di segretario è svolta dal segretario del Consiglio dell’ Ordine o, in caso di impedimento, da
+L’Ordine degli Ingegneri e degli Architetti del Cantone Ticino (OTIA) è una corporazione di diritto pubblico cantonale, retta dalla Legge sull’esercizio delle professioni di ingegnere e di architetto del 24 marzo 2004 (LEPIA).
 
-altra persona designata dall’ Assemblea.
-4L’ Assemblea designa due scrutatori.
-5Dei lavori Assembleari dev’ essere tenuto verbale.
-Maggioranza
-1Le risoluzioni Assembleari sono prese a maggioranza dei presenti; in caso di parità decide il
-Art. 10
-voto del presidente.
-2Per la modiﬁca dello statuto nonché per l’ adozione e la modiﬁca delle norme deontologiche, è richiesta la
-maggioranza qualificata dei 2/3 dei presenti.
-Consiglio dell’ Ordine
-Funzione e compiti
-1Il Consiglio dell’ Ordine è l’ organo esecutivo dell’ Ordine.
-Art. 11
-2Esso ha il compito di rappresentare l’ Ordine e di operare aﬃnché le ﬁnalità dell’ Ordine e le deliberazioni
-assembleari trovino attuazione.
-Composizione e obblighi
-1Il Consiglio dell’ Ordine è composto dal presidente, dal vice presidente e da tre membri.
-Art. 12
-2Il Consiglio attribuisce a suoi membri le cariche di segretario e di cassiere; è consentito attribuire tali
-cariche a una sola persona.
-3Il presidente è responsabile della corretta tenuta a giorno dell’ Albo.
-4Il segretario è responsabile della custodia dell’ archivio e dei verbali del Consiglio dell’ Ordine e dell’
-Assemblea.
-5Il cassiere è responsabile dei fondi ed ha l’ obbligo di tenere la contabilità dell’ Ordine.
-6Il presidente e il cassiere devono presentare annualmente all’ Assemblea una relazione sul loro operato e
-ottenerne scarico.
-Durata della carica. Rieleggibilità
-Art. 13
-Il Consiglio sta in carica due anni e chi ne fa parte è rieleggibile per tre periodi di mandato al
-massimo.
-Diritto e firma
-Art. 14
-Il Consiglio dell’ Ordine vincola l’ Ordine con la ﬁrma collettiva del presidente e del segretario
-oppure con la firma collettiva di due suoi appartenenti.
-Convocazione
-Art. 15
-Il Consiglio dell’ Ordine deve riunirsi ogni qual volta il presidente o due dei suoi membri lo
-richiedono.
-Deliberazioni e verbali
-1Il Consiglio può deliberare se risulta regolarmente convocato e se almeno tre dei suoi membri
-Art. 16
-sono presenti.
-2Le deliberazioni del Consiglio sono prese a maggioranza dei votanti.
-3Delle sedute del Consiglio dev’ essere tenuto succinto verbale.
-Spese ed indennità
-Art. 17
-I membri del Consiglio hanno diritto alla rifusione delle spese necessarie incontrate nell’
-adempimento dei loro incarichi e ad una congrua indennità di funzione.
-Commissioni
-1Il Consiglio dell’ Ordine può aﬃdare a propri membri o a membri dell’ Ordine oppure a terzi l’
-Art. 18
-incarico di studiare determinate questioni o di elaborare proposte.
-2Anche i membri dell’ Ordine chiamati a far parte di commissioni hanno diritto alla rifusione delle spese
-necessarie incontrate nell’ adempimento dei loro incarichi e a una congrua indennità di funzione.
-Segretariato
-Art. 19
+###### Art. 2 Compiti dell’Ordine
 
-1Il Consiglio dell’ Ordine ha la facoltà di istituire un segretariato.
+<sup>1</sup> L’Ordine promuove la dignità e il corretto esercizio della professione da parte dei suoi membri, ne tutela gli interessi, collabora con le Autorità pubbliche e veglia affinché le leggi, i regolamenti, le regole professionali e dell’arte e le regole deontologiche siano rispettate (art. 11 LEPIA).
 
-2Il segretariato può essere organizzato con l’ assunzione del necessario personale e l’ acquisizione delle
+<sup>2</sup> È in particolare compito dell’OTIA esercitare sui suoi membri il potere di vigilanza che la legge non assegna espressamente alla Commissione di vigilanza e promulgare adeguate norme deontologiche.
 
-necessarie strutture oppure incaricando terzi dell’ esecuzione di compiti che sono propri di un segretariato.
-3L’ assunzione di personale, l’ acquisizione di strutture e gli incarichi a terzi sono consentiti nei limiti dei
-mezzi finanziari messi preventivamente a disposizione dall’ Assemblea.
-4Il segretariato può anche essere organizzato in collaborazione con altre associazioni o enti del ramo.
-5Il Consiglio dell’ Ordine risponde in ogni caso dell’ organizzazione e dell’ attività del segretariato nei
-confronti dell’ Assemblea.
-Commissione di vigilanza
-Compiti
-Art. 20
-La Commissione di vigilanza ha il compito di vigilare sulla corretta applicazione della legge, del
-regolamento, degli statuti e delle norme deontologiche.
-Essa può intervenire d’ ufficio o su denuncia scritta esaminando tutti i reclami e le segnalazioni.
-Essa esercita il potere disciplinare che la legge non attribuisce al Consiglio di disciplina procedendo alle
-notifiche previste dalla legge.
-Essa informa annualmente l’ Assemblea dell’ Ordine sulla sua attività con un rapporto rassegnato al
-Consiglio dell’ Ordine.
-Composizione
-1La Commissione di vigilanza è composta di un presidente, un vice presidente e di un segretario.
-Art. 21
-Due supplenti hanno il compito di completare la Commissione in caso di assenza, ricusa o esclusione di
-una delle persone che la compongono.
-2In caso di assenza, ricusa o esclusione del presidente, le funzioni della Commissione di vigilanza vengono
-svolte dal vice presidente e, nel caso in cui anche questi fosse assente, ricusato o escluso, dall’ altro
-membro della Commissione.
-3Nel caso di assenza, ricusa o esclusione di tutta la Commissione, questa si costituisce ad opera dei suoi
-supplenti e, una volta costituita, stabilisce essa stessa chi deve svolgere le funzioni di presidente.
-Durata della carica. Rieleggibilità
-Art. 22
-La Commissione di vigilanza sta in carica due anni e chi ne fa parte è rieleggibile per tre periodi
-di mandato al massimo.
-Deliberazioni
-Art. 23
-La Commissione di vigilanza può deliberare solo se è al completo e prende le sue decisioni a
-maggioranza.
-Spese e indennità
-Art. 24
-Chi fa parte della Commissione di vigilanza ha diritto alla rifusione delle spese necessarie
-incontrate nell’ adempimento del proprio incarico e ad una congrua indennità di funzione.
-Commissione dei revisori
-Compiti e composizione
-1La Commissione dei revisori, composta di due membri, ha il compito di esaminare i conti di
-Art. 25
-esercizio e i bilanci e di presentare una relazione scritta all’ Assemblea chiamata a pronunciarsi su di essi.
-2Possono essere eletti nella Commissione i membri OTIA che non fanno parte di altri organi dell’ Ordine.
-Durata della carica
-Rieleggibilità. Spese e indennità
-1I membri della Commissione di revisione stanno in carica due anni e sono rieleggibili una sola
-Art. 26
-volta.
-2Anch’ essi hanno diritto alla rifusione delle spese necessarie incontrate nell’ adempimento del loro incarico
-e ad una congrua indennità di funzione.
-Mezzi
-Impegni
-Art. 27
+###### Art. 3 Membri dell’Ordine
 
-Degli impegni dell’ OTIA risponde solo il suo patrimonio.
+<sup>1</sup> Sono membri dell’OTIA i titolari, con domicilio in Ticino, dell’autorizzazione ad esercitare le professioni di ingegnere e di architetto nel Cantone (art. 10 LEPIA).
 
-Contributo annuo
-1L’ Ordine ha il diritto di percepire dai suoi membri un contributo annuo, ﬁssato ogni anno dall’
-Art. 28
+<sup>2</sup> Il rilascio dell’autorizzazione è regolato dalla Legge e dal relativo Regolamento di applicazione.
 
-Assemblea.
-2Le dimissioni dall’ OTIA nel corso dell’ anno non esonerano il dimissionario dal pagamento del contributo
-per l’ anno in corso.
-Inadempienza contributiva dei membri
-1In caso di inadempienza dei propri impegni ﬁnanziari verso l’ Ordine, i membri possono essere
-Art. 29
-deferiti alla Commissione di vigilanza o al Consiglio di disciplina e, in caso di recidiva, possono essere
-privati - previa decisione dello stesso Consiglio - del diritto di voto e di eleggibilità sino all’ adempimento dei
-loro obblighi e ciò senza pregiudizio dell’ obbligo al pagamento del contributo da parte dell’ interessato.
-2La ripetuta inadempienza ai propri impegni ﬁnanziari verso l’ Ordine può giustiﬁcare la radiazione dall’ Albo
-ai sensi dell’ art. 9 della legge.
+###### Art. 4 Organi dell’Ordine
 
-Adottato dall’ Assemblea generale dell’ OTIA tenutasi a Manno il 14 giugno 1991.
+Gli organi dell’OTIA sono l’Assemblea dei titolari dell’autorizzazione ad esercitare le professioni di ingegnere e di architetto (Assemblea dell’Ordine), il Consiglio dell’Ordine e la Commissione dei revisori.
+
+# Assemblea dell’ordine
+
+###### Art. 5 Funzione
+
+L’Assemblea dell’Ordine è l’organo superiore dell’OTIA (art. 14 cpv. 1 LEPIA).
+
+###### Art. 6 Convocazione
+
+<sup>1</sup> L’Assemblea deve riunirsi, ordinariamente, almeno una volta all’anno (art. 14 cpv. 3 LEPIA), entro la fine del primo semestre e, straordinariamente, quando è convocata dal Consiglio dell’Ordine o dalla Commissione dei revisori o quando un quinto dei membri lo richiede.
+
+<sup>2</sup> Ogni Assemblea deve essere convocata mediante avviso personale, che può essere trasmesso anche tramite e-mail. Inoltre la convocazione deve apparire sul Foglio ufficiale almeno dieci giorni prima della riunione.
+
+###### Art. 7 Competenze
+
+L’Assemblea esercita le competenze che le sono attribuite dall’art. 14 cpv. 2 LEPIA e dal presente statuto, nonché quelle che le derivano dalla sua posizione di organo superiore dell’Ordine.
+
+###### Art. 8 Risoluzioni dell’Ordine, diritto di voto
+
+<sup>1</sup> L’Assemblea, regolarmente convocata, può deliberare qualunque sia il numero dei membri presenti.
+
+<sup>2</sup> Non è consentito deliberare o votare su oggetti non elencati nell’ordine del giorno.
+
+<sup>3</sup> Tutti i membri hanno eguale diritto di voto; i membri assenti non hanno diritto di farsi rappresentare.
+
+###### Art. 9 Presidenza e lavori assembleari
+
+<sup>1</sup> La presidenza dell’Assemblea spetta ad un Presidente del giorno da essa designato all’inizio dei lavori.
+
+<sup>2</sup> Il presidente del giorno dirige i lavori assembleari assistito da un segretario e da due scrutatori.
+
+<sup>3</sup> La funzione di segretario è svolta dal segretario del Consiglio dell’Ordine o, in caso di impedimento, da altra persona designata dall’Assemblea.
+
+<sup>4</sup> L’Assemblea designa due scrutatori.
+
+<sup>5</sup> Dei lavori assembleari deve essere tenuto verbale.
+
+###### Art. 10 Maggioranza
+
+<sup>1</sup> Le risoluzioni assembleari sono prese a maggioranza semplice dei presenti.
+
+<sup>2</sup> Per la modifica dello statuto nonché per l’adozione e la modifica delle norme deontologiche è richiesta la maggioranza qualificata dei 2/3 dei presenti.
+
+# Consiglio dell’ordine
+
+###### Art. 11 Funzione e compiti
+
+<sup>1</sup> Il Consiglio dell’Ordine è l’organo esecutivo dell’OTIA.
+
+<sup>2</sup> Esso ha i compiti definiti dall’art. 15 cpv. 3 LEPIA.
+
+###### Art. 12 Composizione e obblighi
+
+<sup>1</sup> Il Consiglio dell’Ordine è composto dal presidente, dal vice presidente e da almeno tre membri, nominati dall’Assemblea (art. 14 cpv. 2 lett. b LEPIA).
+
+<sup>2</sup> Il Consiglio attribuisce a suoi membri le cariche di segretario e di cassiere; è consentito attribuire tali cariche ad una sola persona: la carica di segretario può anche essere assegnata ad un esterno (art. 15 cpv. 3 lett. f LEPIA).
+
+<sup>3</sup> Il segretario è responsabile della custodia dell’archivio e dei verbali del Consiglio dell’Ordine e dell’Assemblea.
+
+<sup>4</sup> Il cassiere è responsabile dei fondi ed ha l’obbligo di tenere la contabilità dell’Ordine.
+
+<sup>5</sup> Il presidente ed il cassiere devono presentare annualmente all’Assemblea una relazione sul loro operato ed ottenerne scarico.
+
+###### Art. 13 Durata della carica, rieleggibilità
+
+Il Consiglio dell’Ordine sta in carica quattro anni e chi ne fa parte è rieleggibile per ulteriori due periodi di mandato al massimo.
+
+###### Art. 14 Diritto di firma
+
+Il Consiglio dell’Ordine vincola l’OTIA con la firma collettiva a due del presidente con il segretario oppure con un membro del Consiglio. In caso di impossibilità da parte del presidente, la sua firma può essere sostituita da quella del vice-presidente.
+
+###### Art. 15 Convocazione
+
+Il Consiglio dell’Ordine deve riunirsi ogni qualvolta il presidente o due suoi membri lo richiedono, almeno ogni trimestre.
+
+###### Art. 16 Deliberazioni e verbali
+
+<sup>1</sup> Il Consiglio dell’Ordine può deliberare se risulta regolarmente convocato e se la maggioranza dei suoi membri sono presenti.
+
+<sup>2</sup> Le deliberazioni del Consiglio dell’Ordine sono prese a maggioranza dei votanti. In caso di parità decide il voto del presidente.
+
+<sup>3</sup> Delle sedute del Consiglio dell’ordine deve essere tenuto un succinto verbale.
+
+###### Art. 17 Spese ed indennità
+
+I membri del Consiglio dell’Ordine hanno diritto alla rifusione delle spese necessarie incontrate nell’adempimento dei loro incarichi e ad una indennità di funzione.
+
+###### Art. 18 Commissioni e incarichi speciali
+
+<sup>1</sup> Il Consiglio dell’Ordine può costituire commissioni ad hoc e affidare a propri membri, a membri dell’Ordine o a terzi incarichi di rappresentanza, di studio o per l’elaborazione di proposte.
+
+<sup>2</sup> I membri di tali commissioni e gli incaricati hanno diritto alla rifusione delle spese necessarie incontrate nell’adempimento dei loro incarichi e ad una indennità, fissata dal Consiglio dell’Ordine.
+
+###### Art. 19 Segretariato
+
+<sup>1</sup> Il Consiglio dell’Ordine ha la facoltà di istituire un segretariato.
+
+<sup>2</sup> Il segretariato può essere organizzato con l’assunzione del necessario personale e l’acquisizione delle necessarie strutture oppure incaricando terzi dell’esecuzione di compiti che sono propri di un segretariato.
+
+<sup>3</sup> Il segretariato può essere organizzato in collaborazione con altre associazioni o enti del ramo.
+
+<sup>4</sup> Il Consiglio dell’Ordine risponde in ogni caso dell’organizzazione e dell’attività del segretariato nei confronti dell’Assemblea.
+
+# Revisione dei conti - commissione dei revisori
+
+###### Art. 20 Compiti e composizione
+
+<sup>1</sup> Il Consiglio dell’Ordine affida annualmente la revisione tecnica dei conti ad un ente esterno, che presenta annualmente il proprio rapporto.
+
+<sup>2</sup> La Commissione dei revisori, composta di due membri, ha il compito di esaminare i conti di esercizio ed i bilanci, sulla base anche del rapporto del revisore, e di presentare una relazione scritta all’Assemblea chiamata a pronunciarsi sugli stessi.
+
+<sup>3</sup> Possono essere eletti nella Commissione i membri OTIA che non fanno parte di altri organi dell’Ordine.
+
+###### Art. 21 Durata della carica, rieleggibilità
+
+<sup>1</sup> I membri della Commissione di revisione stanno in carica quattro anni e sono rieleggibili una sola volta.
+
+<sup>2</sup> I membri della Commissione hanno diritto ad una indennità di funzione, fissata dal Consiglio dell’Ordine.
+
+# Mezzi
+
+###### Art. 22 Impegni
+
+Degli impegni dell’OTIA risponde solo il suo patrimonio. E’ esclusa ogni responsabilità personale dei suoi membri (art. 12 LEPIA).
+
+###### Art. 23 Contributo annuo
+
+<sup>1</sup> L’Ordine ha il diritto di percepire dai suoi membri un contributo annuo, fissato ogni anno dall’Assemblea.
+
+<sup>2</sup> Le dimissioni dall’OTIA nel corso dell’anno non esonerano il dimissionario dal pagamento del contributo totale per l’anno in corso.
+
+###### Art. 24 Inadempienza contributiva dei membri
+
+<sup>1</sup> In caso di inadempienza dei propri impegni finanziari verso l’Ordine, i membri possono essere deferiti all’Assemblea e, in caso di recidiva, privati (previa decisione della stessa) del diritto di voto e di eleggibilità sino all’adempimento dei loro obblighi, e ciò senza pregiudizio dell’obbligo al pagamento del contributo da parte dell’interessato.
+
+<sup>2</sup> In caso di inadempienza grave e ripetuta, i membri possono essere deferiti alla Commissione di vigilanza.
+
+Adottato dall’Assemblea generale dell’OTIA tenutasi a Manno il 14 giugno 1991.
 
 Approvato dal Consiglio di Stato con decreto esecutivo del 3 dicembre 1991.
 
-Pubblicato nel BU 91, 401.
+Modificato dall’Assemblea generale dell’OTIA tenutasi a Monte Carasso il 12 giugno 2007.
+
+Modifica approvata dal Consiglio di Stato con risoluzione n. 6644 del 19 dicembre 2007.
+
+[Bild]Pubblicato nel BU **1991**, 401 e BU **2007**, 724.
