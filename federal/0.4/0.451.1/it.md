@@ -4,8 +4,8 @@ sr: "0.451.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/153"
 title: "Convenzione delle Nazioni Unite del 17 giugno 1994 sulla lotta contro la desertificazione nei Paesi gravemente colpiti dalla siccità e/o dalla desertificazione, in particolare in Africa (con Allegati)"
 lang: "it"
-version: "1996-12-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/19961226/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-19961226-it-pdf-a.pdf"
+version: "2007-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/20070614/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-20070614-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 27 settembre 19952
 Ratificata con strumenti depositati dalla Svizzera il 19 gennaio 1996
 Entrata in vigore per la Svizzera il 26 dicembre 1996
 
-(Stato 22 aprile 2003)
+(Stato 2 settembre 2007)
 
 Le Parti della presente Convenzione,
 affermando che gli esseri umani nelle zone colpite o minacciate sono al centro delle
@@ -33,23 +33,18 @@ gli Stati e le organizzazioni internazionali, dalle conseguenze nefaste della de
 coscienti che le zone aride, semi-aride e subumide secche considerate nel loro
 insieme costituiscono una parte importante delle terre emerse del globo, nonché
 l’habitat e la fonte di sussistenza di gran parte della popolazione mondiale,
-riconoscendo che la desertificazione e la siccità costituiscono un problema di
-dimensione mondiale poiché colpiscono tutte le regioni del mondo e che un’azione
-comune da parte della comunità internazionale s’impone per lottare contro la desertificazione e/o attenuare gli effetti della siccità,
-notando la forte proporzione di Paesi in sviluppo, in particolare di Paesi meno
-progrediti, tra quelli gravemente colpiti dalla siccità e/o dalla desertificazione, e le
+riconoscendo che la desertificazione e la siccità costituiscono un problema di dimensione mondiale poiché colpiscono tutte le regioni del mondo e che un’azione comune da parte della comunità internazionale s’impone per lottare contro la desertificazione e/o attenuare gli effetti della siccità,
+notando la forte proporzione di Paesi in sviluppo, in particolare di Paesi meno progrediti, tra quelli gravemente colpiti dalla siccità e/o dalla desertificazione, e le
 conseguenze particolarmente tragiche di questi fenomeni in Africa,
-notando anche che la desertificazione è provocata da interazioni complesse tra
-fattori fisici, biologici, politici, sociali, culturali ed economici,
+notando anche che la desertificazione è provocata da interazioni complesse tra fattori
+fisici, biologici, politici, sociali, culturali ed economici,
 considerando gli effetti del commercio e di alcuni aspetti pertinenti delle relazioni
 economiche internazionali sulla capacità dei Paesi colpiti di lottare in modo efficace
 contro la desertificazione,
 coscienti che una crescita economica durevole, lo sviluppo sociale e l’eliminazione
 della povertà costituiscono delle priorità per i Paesi in sviluppo colpiti, in particolare
 in Africa, e sono indispensabili per raggiungere gli obiettivi di durevolezza,
-ricordando che la desertificazione e la siccità compromettono lo sviluppo
-soste-nibile vista la correlazione esistente tra questi fenomeni e importanti problemi
-RU 2003 788; FF 1995 II 649
+ricordando che la desertificazione e la siccità compromettono lo sviluppo sostenibile vista la correlazione esistente tra questi fenomeni e importanti problemi sociaRU 2003 788; FF 1995 II 649
 1
 Il testo originale franc. è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
@@ -62,31 +57,30 @@ RU 2003 787
 
 Protezione della natura e del paesaggio
 
-sociali come la povertà, una inadatta situazione sanitaria e nutrizionale e l’insicurezza alimentare, nonché quelli risultanti da migrazioni, spostamenti di popolazioni
-e dinamiche demografiche,
+li come la povertà, una inadatta situazione sanitaria e nutrizionale e l’insicurezza
+alimentare, nonché quelli risultanti da migrazioni, spostamenti di popolazioni e
+dinamiche demografiche,
 apprezzando l’importanza degli sforzi che gli Stati e le organizzazioni internazionali
 hanno profuso in passato per lottare contro la desertificazione e attenuare gli effetti
 della siccità, e dell’esperienza acquisita in materia, segnatamente nell’ambito
-dell’attuazione del piano d’azione per lottare contro la desertificazione adottato
-dalla Conferenza delle Nazioni Unite sulla desertificazione nel 1977,
+dell’attuazione del piano d’azione per lottare contro la desertificazione adottato dalla
+Conferenza delle Nazioni Unite sulla desertificazione nel 1977,
 coscienti che, nonostante gli sforzi profusi in passato, i progressi registrati nella lotta
 contro la desertificazione e nell’attenuazione degli effetti della siccità sono stati
-deludenti e che un nuovo approccio più efficace è necessario a tutti i livelli nel quadro di uno sviluppo sostenibile,
+deludenti e che un nuovo approccio più efficace è necessario a tutti i livelli nel
+quadro di uno sviluppo sostenibile,
 riconoscendo la validità e la pertinenza delle decisioni adottate alla Conferenza delle
 Nazioni Unite sull’ambiente e lo sviluppo, e in particolare del programma Agenda 21 e del suo capitolo 12, che forniscono una base per la lotta contro la desertificazione,
 ribadendo in questo contesto gli impegni assunti dai Paesi sviluppati, quali formulati
 nel capitolo 33 paragrafo 13 di Agenda 21,
-ricordando la Risoluzione 47/188 dell’Assemblea generale, e in particolare la
-priorità che essa ha assegnato all’Africa, e tutte le altre risoluzioni, decisioni e
-programmi pertinenti delle Nazioni Unite concernenti la desertificazione e la siccità,
-nonché le dichiarazioni pertinenti dei Paesi africani e quelle dei Paesi di altre
-regioni,
-ribadendo la Dichiarazione di Rio sull’ambiente e lo sviluppo che nel suo
-Principio 2 afferma che in virtù dello Statuto delle Nazioni Unite3 e dei principi di
-diritto internazionale gli Stati hanno il diritto sovrano di sfruttare le loro proprie
-risorse secondo la loro politica in materia ambientale e di sviluppo e il dovere di
-provvedere affinché le attività esercitate nel limiti della loro giurisdizione o sotto il
-loro controllo non provochino danni ambientali in altri Stati o in zone non sottostanti ad alcuna giurisdizione nazionale,
+ricordando la Risoluzione 47/188 dell’Assemblea generale, e in particolare la priorità che essa ha assegnato all’Africa, e tutte le altre risoluzioni, decisioni e programmi
+pertinenti delle Nazioni Unite concernenti la desertificazione e la siccità, nonché le
+dichiarazioni pertinenti dei Paesi africani e quelle dei Paesi di altre regioni,
+ribadendo la Dichiarazione di Rio sull’ambiente e lo sviluppo che nel suo Principio 2 afferma che in virtù dello Statuto delle Nazioni Unite3 e dei principi di diritto
+internazionale gli Stati hanno il diritto sovrano di sfruttare le loro proprie risorse
+secondo la loro politica in materia ambientale e di sviluppo e il dovere di provvedere
+affinché le attività esercitate nel limiti della loro giurisdizione o sotto il loro controllo non provochino danni ambientali in altri Stati o in zone non sottostanti ad alcuna
+giurisdizione nazionale,
 riconoscendo che i governi nazionali svolgono un ruolo cruciale nella lotta contro la
 desertificazione e nell’attenuazione degli effetti della siccità e che i progressi in
 questo campo dipendono dall’attuazione, nelle zone interessate, di programmi
@@ -95,7 +89,9 @@ riconoscendo pure l’importanza e la necessità di una cooperazione internazion
 di una compartecipazione nella lotta contro la desertificazione e nell’attenuazione
 degli effetti della siccità,
 riconoscendo inoltre l’importanza di fornire ai Paesi in sviluppo colpiti, in particolare in Africa, mezzi efficaci, segnatamente risorse finanziarie importanti, compresi
-fondi nuovi e supplementari nonché un accesso alla tecnologia, senza di che risulterà loro difficile adempiere pienamente gli obblighi imposti dalla presente Convenzione,
+fondi nuovi e supplementari nonché un accesso alla tecnologia, senza di che risulterà
+loro difficile adempiere pienamente gli obblighi imposti dalla presente Convenzione,
+
 3
 
 2
@@ -108,10 +104,10 @@ Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
 preoccupati dagli effetti della desertificazione e della siccità sui Paesi colpiti d’Asia
 centrale e della Transcaucasia,
-sottolineando il ruolo importante svolto dalle donne nelle regioni colpite dalla
-desertificazione e/o dalla siccità, in particolare nelle zone rurali dei Paesi in sviluppo, e l’importanza di una totale partecipazione sia degli uomini sia delle donne a
-tutti i livelli ai programmi di lotta contro la desertificazione e d’attenuazione degli
-effetti della siccità,
+sottolineando il ruolo importante svolto dalle donne nelle regioni colpite dalla desertificazione e/o dalla siccità, in particolare nelle zone rurali dei Paesi in sviluppo, e
+l’importanza di una totale partecipazione sia degli uomini sia delle donne a tutti i
+livelli ai programmi di lotta contro la desertificazione e d’attenuazione degli effetti
+della siccità,
 insistendo sul ruolo speciale svolto dalle organizzazioni non governative e da altre
 grandi collettività nei programmi di lotta contro la desertificazione e d’attenuazione
 degli effetti della siccità,
@@ -145,14 +141,12 @@ Ai fini della presente Convenzione:
 a)
 
 il termine «desertificazione» designa il degrado delle terre nelle zone aride,
-semi-aride e subumide secche provocato da diversi fattori, tra i quali le
-variazioni climatiche e le attività umane;
+semi-aride e subumide secche provocato da diversi fattori, tra i quali le variazioni climatiche e le attività umane;
 
 b)
 
 l’espressione «lotta contro la desertificazione» designa le attività connesse
 alla valorizzazione integrata delle terre nelle zone aride, semi-aride e subumide secche, in vista di uno sviluppo sostenibile e intese a:
-i) prevenire e/o ridurre il degrado delle terre,
 
 RS 0.814.01
 RS 0.451.43
@@ -163,6 +157,7 @@ RS 0.451.43
 
 Protezione della natura e del paesaggio
 
+i) prevenire e/o ridurre il degrado delle terre,
 ii) ripristinare le terre parzialmente degradate e
 iii) restaurare le terre desertificate;
 
@@ -171,9 +166,8 @@ iii) restaurare le terre desertificate;
 c)
 
 il termine «siccità» designa il fenomeno naturale che si produce allorché le
-precipitazioni sono state sensibilmente inferiori ai livelli normalmente
-registrati e che provoca gravi squilibri idrologici recanti pregiudizio al
-sistema di produzione delle risorse terree;
+precipitazioni sono state sensibilmente inferiori ai livelli normalmente registrati e che provoca gravi squilibri idrologici recanti pregiudizio al sistema di
+produzione delle risorse terree;
 
 d)
 
@@ -193,18 +187,16 @@ nelle zone aride, semi-aride e subumide secche, della produttività biologica
 o economica e della complessità delle terre coltivate non irrigate, delle terre
 coltivate irrigate, dei percorsi, dei pascoli, delle foreste o delle superfici
 boschive in seguito all’utilizzazione delle terre o di uno o più fenomeni,
-segnatamente di fenomeni dovuti all’attività dell’uomo e ai suoi modi
-d’insediamento, tra i quali:
+segnatamente di fenomeni dovuti all’attività dell’uomo e ai suoi modi d’insediamento, tra i quali:
 i) l’erosione del suolo provocata dal vento e/o dall’acqua,
-ii) il deterioramento delle proprietà fisiche, chimiche e biologiche o
-economiche dei suoli, e
+ii) il deterioramento delle proprietà fisiche, chimiche e biologiche o economiche dei suoli, e
 iii) la scomparsa a lungo termine della vegetazione naturale;
 
 g)
 
 l’espressione «zone aride, semi-aride e subumide secche» designa le zone,
-escluse le zone artiche ed antartiche, nelle quali il rapporto tra le precipitazioni annuali e l’evapotraspirazione possibile si situa in un intervallo tra
-0,05 e 0,65;
+escluse le zone artiche ed antartiche, nelle quali il rapporto tra le precipitazioni annuali e l’evapotraspirazione possibile si situa in un intervallo tra 0,05
+e 0,65;
 
 h)
 
@@ -213,8 +205,7 @@ secche colpite o minacciate dalla desertificazione;
 
 i)
 
-l’espressione «Paesi colpiti» designa i Paesi in cui la totalità o una parte
-delle terre sono colpite;
+l’espressione «Paesi colpiti» designa i Paesi in cui la totalità o una parte delle terre sono colpite;
 
 j)
 
@@ -222,14 +213,12 @@ l’espressione «organizzazione d’integrazione economica regionale» designa
 un’organizzazione costituita da Stati sovrani di una determinata regione, che
 ha competenza per quanto attiene alle questioni disciplinate dalla presente
 Convenzione e che è stata debitamente abilitata, secondo le sue procedure
-interne, a firmare, ratificare, accettare o approvare la Convenzione o ad
-aderirvi;
+interne, a firmare, ratificare, accettare o approvare la Convenzione o ad aderirvi;
 
 k)
 
 l’espressione «Paesi sviluppati Parte» designa i Paesi sviluppati Parte e le
-organizzazioni d’integrazione economica regionale composte di Paesi
-sviluppati.
+organizzazioni d’integrazione economica regionale composte di Paesi sviluppati.
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
@@ -242,8 +231,10 @@ Obiettivo
 1. La presente Convenzione ha lo scopo di lottare contro la desertificazione e di
 attenuare gli effetti della siccità nei Paesi gravemente colpiti dalla siccità e/o dalla
 desertificazione, in particolare in Africa, grazie a misure efficaci ad ogni livello,
-sostenute da accordi internazionali di cooperazione e di compartecipazione, nel quadro di un approccio integrato compatibile con il programma Agenda 21, nell’ottica
-di contribuire all’instaurazione di uno sviluppo sostenibile nelle zone colpite.
+sostenute da accordi internazionali di cooperazione e di compartecipazione, nel
+quadro di un approccio integrato compatibile con il programma Agenda 21,
+nell’ottica di contribuire all’instaurazione di uno sviluppo sostenibile nelle zone
+colpite.
 2. Per raggiungere tale obiettivo occorrerà applicare strategie integrate a lungo
 termine incentrate simultaneamente, nelle zone colpite, sul miglioramento della
 produttività delle terre e sul ristabilimento, la conservazione e una gestione sostenibile delle risorse in terre e in acqua, e che permettano in definitiva di migliorare le
@@ -256,20 +247,16 @@ Per raggiungere gli obiettivi della presente Convenzione e per applicarne le dis
 a)
 
 le Parti dovrebbero assicurarsi che le decisioni concernenti la concezione e
-l’esecuzione dei programmi di lotta contro la desertificazione e/o di attenuazione degli effetti della siccità siano prese con la partecipazione delle
-popolazioni e degli enti locali e che ai livelli superiori sia creato un contesto
-propizio per facilitare l’azione ai livelli nazionale e locale;
+l’esecuzione dei programmi di lotta contro la desertificazione e/o di attenuazione degli effetti della siccità siano prese con la partecipazione delle popolazioni e degli enti locali e che ai livelli superiori sia creato un contesto propizio per facilitare l’azione ai livelli nazionale e locale;
 
 b)
 
-le Parti dovrebbero, in spirito di solidarietà e di compartecipazione internazionali, migliorare la cooperazione e il coordinamento dei livelli subregionale, regionale e internazionale e meglio concentrare le risorse finanziarie,
-umane, organizzative e tecniche ove sono necessarie;
+le Parti dovrebbero, in spirito di solidarietà e di compartecipazione internazionali, migliorare la cooperazione e il coordinamento dei livelli subregionale, regionale e internazionale e meglio concentrare le risorse finanziarie, umane, organizzative e tecniche ove sono necessarie;
 
 c)
 
 le Parti dovrebbero, in uno spirito di compartecipazione, istituire una cooperazione tra i poteri pubblici a tutti i livelli, le collettività, le organizzazioni
-non governative e i gestori delle terre per far meglio capire, nelle zone
-colpite, la natura e il valore della terra e delle rare risorse idriche, nonché per
+non governative e i gestori delle terre per far meglio capire, nelle zone colpite, la natura e il valore della terra e delle rare risorse idriche, nonché per
 promuovere uno sfruttamento durevole di queste risorse;
 
 d)
@@ -304,8 +291,7 @@ b)
 prestano debitamente attenzione, in seno ad organi internazionali e regionali
 competenti, alla situazione dei Paesi in sviluppo colpiti, Parti della presente
 Convenzione, dal punto di vista degli scambi internazionali, degli accordi di
-commercializzazione e d’indebitamento, al fine di creare un contesto
-economico internazionale propizio, suscettibile di promuovere uno sviluppo
+commercializzazione e d’indebitamento, al fine di creare un contesto economico internazionale propizio, suscettibile di promuovere uno sviluppo
 sostenibile;
 
 c)
@@ -315,9 +301,8 @@ lottare contro la desertificazione e per attenuare gli effetti della siccità;
 
 d)
 
-incoraggiano la cooperazione tra i Paesi colpiti, Parti della presente Convenzione, negli ambiti della protezione dell’ambiente e della conservazione
-delle risorse in terre e in acqua che hanno un nesso con la desertificazione e
-la siccità;
+incoraggiano la cooperazione tra i Paesi colpiti, Parti della presente Convenzione, negli ambiti della protezione dell’ambiente e della conservazione delle risorse in terre e in acqua che hanno un nesso con la desertificazione e la
+siccità;
 
 e)
 
@@ -333,10 +318,8 @@ stabiliscono meccanismi istituzionali, se è il caso, tenendo presente la necess
 
 h)
 
-promuovono il ricorso a meccanismi e accordi finanziari multilaterali e
-bilaterali esistenti che mobilitano e devolvono risorse finanziarie importanti
-ai Paesi in sviluppo colpiti, Parti della presente Convenzione, per aiutarli a
-lottare contro la desertificazione e ad attenuare gli effetti della siccità.
+promuovono il ricorso a meccanismi e accordi finanziari multilaterali e bilaterali esistenti che mobilitano e devolvono risorse finanziarie importanti ai
+Paesi in sviluppo colpiti, Parti della presente Convenzione, per aiutarli a lottare contro la desertificazione e ad attenuare gli effetti della siccità.
 
 3. I Paesi in sviluppo colpiti, Parti della presente Convenzione, possono pretendere
 un aiuto per applicare la Convenzione,
@@ -358,8 +341,7 @@ Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
 b)
 
-stabilire strategie e priorità, nell’ambito dei piani o delle politiche di sviluppo sostenibile, per lottare contro la desertificazione e attenuare gli effetti
-della siccità;
+stabilire strategie e priorità, nell’ambito dei piani o delle politiche di sviluppo sostenibile, per lottare contro la desertificazione e attenuare gli effetti della siccità;
 
 c)
 
@@ -369,10 +351,8 @@ fenomeno;
 
 d)
 
-sensibilizzare le popolazioni locali, in particolare le donne e i giovani, e
-facilitare la loro partecipazione, con l’appoggio delle organizzazioni non
-governative, all’azione condotta per lottare contro la desertificazione e
-attenuare gli effetti della siccità; e
+sensibilizzare le popolazioni locali, in particolare le donne e i giovani, e facilitare la loro partecipazione, con l’appoggio delle organizzazioni non governative, all’azione condotta per lottare contro la desertificazione e attenuare
+gli effetti della siccità; e
 
 e)
 
@@ -395,8 +375,7 @@ b)
 fornire risorse finanziarie importanti e altre forme di appoggio per aiutare i
 Paesi in sviluppo colpiti, Parti della presente Convenzione, in particolare
 quelli d’Africa, ad elaborare e applicare in modo efficace i loro propri piani
-e strategie a lungo termine per lottare contro la desertificazione e per
-attenuare gli effetti della siccità;
+e strategie a lungo termine per lottare contro la desertificazione e per attenuare gli effetti della siccità;
 
 c)
 
@@ -419,13 +398,11 @@ Priorità all’Africa
 
 Nell’ambito dell’attuazione della presente Convenzione, le Parti accordano priorità
 ai Paesi Parte colpiti dell’Africa, tenuto conto della situazione particolare vigente in
-questa regione, senza tuttavia trascurare i Paesi in sviluppo colpiti, Parti della
-presente Convenzione, in altre regioni.
+questa regione, senza tuttavia trascurare i Paesi in sviluppo colpiti, Parti della presente Convenzione, in altre regioni.
 
 7
 
 0.451.1
-
 Art. 8
 
 Protezione della natura e del paesaggio
@@ -437,8 +414,7 @@ Convenzione sulla biodiversità, al fine di trarre il miglior profitto dalle att
 previste da ogni accordo pur evitando i doppioni. Le Parti incoraggiano l’esecuzione
 di programmi comuni, in particolare nell’ambito della ricerca, della formazione, del
 monitoraggio nonché della raccolta e dello scambio d’informazioni, nella misura in
-cui queste attività possano aiutare a raggiungere gli obiettivi degli accordi in
-questione.
+cui queste attività possano aiutare a raggiungere gli obiettivi degli accordi in questione.
 2. Le disposizioni della presente Convenzione non incidono affatto sui diritti e sugli
 obblighi di qualsiasi Parte connessi ad un accordo bilaterale, regionale o internazionale cui quest’ultima si sia vincolata prima dell’entrata in vigore della presente
 Convenzione nei suoi confronti.
@@ -454,11 +430,10 @@ Approccio generale
 1. Per adempiere gli obblighi loro imposti dall’articolo 5, i Paesi in sviluppo colpiti,
 Parti della presente Convenzione, e, nell’ambito dell’allegato pertinente concernente
 l’attuazione a livello regionale o in un altro ambito, qualsiasi altro Paese Parte
-colpito che abbia informato per scritto il Segretariato permanente della sua intenzione di elaborare un programma d’azione nazionale elaborano, pubblicano o
-eseguono, secondo quanto conviene, programmi d’azione nazionali, servendosi o
-profittando quanto possibile dei piani e programmi in corso che danno buoni risultati, e programmi d’azione subregionali e regionali, per farne l’elemento centrale
-della strategia di lotta contro la desertificazione e di attenuazione degli effetti della
-siccità. Questi programmi saranno aggiornati nel quadro di un processo partecipativo permanente, tenendo conto degli insegnamenti tratti dall’azione svolta sul terreno
+colpito che abbia informato per scritto il Segretariato permanente della sua intenzione di elaborare un programma d’azione nazionale elaborano, pubblicano o eseguono, secondo quanto conviene, programmi d’azione nazionali, servendosi o profittando quanto possibile dei piani e programmi in corso che danno buoni risultati, e
+programmi d’azione subregionali e regionali, per farne l’elemento centrale della
+strategia di lotta contro la desertificazione e di attenuazione degli effetti della siccità.
+Questi programmi saranno aggiornati nel quadro di un processo partecipativo permanente, tenendo conto degli insegnamenti tratti dall’azione svolta sul terreno
 nonché dei risultati della ricerca. La preparazione dei programmi nazionali avverrà
 in stretto coordinamento con gli altri lavori d’elaborazione di politiche nazionali di
 sviluppo sostenibile.
@@ -469,13 +444,13 @@ sviluppo colpiti, Parti della presente Convenzione, in particolare di quelli che
 trovano in Africa, sia direttamente sia per il tramite d’organizzazioni multilaterali
 competenti, sia in entrambi i modi simultaneamente.
 3. Le Parti promuovono gli organi, fondi e programmi del sistema delle Nazioni
-Unite e le altre organizzazioni intergovernative competenti, gli istituti d’insegnamento, la comunità scientifica e le organizzazioni non governative in grado di
-8
+Unite e le altre organizzazioni intergovernative competenti, gli istituti d’insegna8
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
 0.451.1
 
+mento, la comunità scientifica e le organizzazioni non governative in grado di
 cooperare, conformemente al loro mandato e alle loro capacità, a sostenere l’elaborazione, l’attuazione e il controllo operativo dei programmi d’azione.
 Art. 10
 
@@ -487,9 +462,7 @@ contro quest’ultima e per attenuare gli effetti della siccità.
 Stato, agli enti locali e ai gestori delle terre nonché le risorse disponibili e necessarie. Devono inoltre:
 a)
 
-definire strategie a lungo termine per lottare contro la desertificazione e
-attenuare gli effetti della siccità, porre l’accento sull’attuazione ed essere
-integrati alle politiche nazionali di sviluppo sostenibile;
+definire strategie a lungo termine per lottare contro la desertificazione e attenuare gli effetti della siccità, porre l’accento sull’attuazione ed essere integrati alle politiche nazionali di sviluppo sostenibile;
 
 b)
 
@@ -509,16 +482,15 @@ e i mezzi per lanciare allarmi precoci di siccità;
 e)
 
 promuovere politiche e rafforzare i quadri istituzionali atti a permettere di
-sviluppare la cooperazione e il coordinamento, in spirito di compartecipazione, tra la comunità dei donatori, i poteri pubblici a tutti i livelli, le
-popolazioni locali e i gruppi comunitari, e facilitare l’accesso delle popolazioni locali all’informazione e alle tecnologie appropriate;
+sviluppare la cooperazione e il coordinamento, in spirito di compartecipazione, tra la comunità dei donatori, i poteri pubblici a tutti i livelli, le popolazioni locali e i gruppi comunitari, e facilitare l’accesso delle popolazioni
+locali all’informazione e alle tecnologie appropriate;
 
 f)
 
 prevedere la partecipazione effettiva ai livelli locale, nazionale e regionale
 d’organizzazioni non governative e delle popolazioni locali, e in particolare
 degli utenti delle risorse, segnatamente i coltivatori e i pastori e le organizzazioni che li rappresentano, facendo posto in uguale misura alle donne e
-agli uomini, alla pianificazione delle politiche, al processo decisionale
-nonché all’attuazione e all’esame dei programmi d’azione nazionali; e
+agli uomini, alla pianificazione delle politiche, al processo decisionale nonché all’attuazione e all’esame dei programmi d’azione nazionali; e
 
 g)
 
@@ -530,13 +502,8 @@ delle misure qui di seguito per prevenire ed attenuare gli effetti della siccit�
 a)
 
 la creazione di sistemi d’allarme precoce, comprese le installazioni locali e
-nazionali e i sistemi comuni ai livelli subregionale e regionale, nonché
-meccanismi per aiutare le persone trasferite per ragioni ecologiche, e/o il loro rafforzamento, secondo quanto conviene;
-
-b)
-
-il rafforzamento dei dispositivi preventivi e di gestione delle situazioni di
-siccità, compresi i piani d’intervento urgente ai livelli locale, nazionale,
+nazionali e i sistemi comuni ai livelli subregionale e regionale, nonché meccanismi per aiutare le persone trasferite per ragioni ecologiche, e/o il loro
+rafforzamento, secondo quanto conviene;
 
 9
 
@@ -544,8 +511,11 @@ siccità, compresi i piani d’intervento urgente ai livelli locale, nazionale,
 
 Protezione della natura e del paesaggio
 
-subregionale e regionale, tenendo conto sia delle previsioni climatiche
-stagionali sia delle previsioni annuali;
+b)
+
+il rafforzamento dei dispositivi preventivi e di gestione delle situazioni di
+siccità, compresi i piani d’intervento urgente ai livelli locale, nazionale, subregionale e regionale, tenendo conto sia delle previsioni climatiche stagionali sia delle previsioni annuali;
+
 c)
 
 l’attuazione e/o il rafforzamento, secondo quanto conviene, di sistemi di
@@ -553,32 +523,28 @@ sicurezza alimentare, comprese le installazioni di deposito e di commercializzaz
 
 d)
 
-l’elaborazione di progetti miranti a promuovere nuovi mezzi d’esistenza
-suscettibili di assicurare redditi nelle zone soggette alla siccità; e
+l’elaborazione di progetti miranti a promuovere nuovi mezzi d’esistenza suscettibili di assicurare redditi nelle zone soggette alla siccità; e
 
 e)
 
-l’elaborazione di programmi d’irrigazione durevoli per le colture e
-l’allevamento.
+l’elaborazione di programmi d’irrigazione durevoli per le colture e l’allevamento.
 
-4. Tenuto conto della situazione di ogni Paese Parte colpito e dei suoi propri
-bisogni, i programmi d’azione nazionali prevedono tra l’altro, secondo quanto
-conviene, provvedimenti in tutti o parte degli ambiti prioritari qui di seguito, che
-hanno un rapporto con la lotta contro la desertificazione e l’attenuazione degli effetti
-della siccità nelle zone colpite e concernono le loro popolazioni: promozione di
-nuovi mezzi d’esistenza e miglioramento del contesto economico nazionale
-nell’ottica di consolidare i programmi di eliminazione della povertà e di sicurezza
-alimentare, dinamica demografica, gestione durevole delle risorse naturali, pratiche
-agricole ecologicamente durevoli, valorizzazione ed utilizzazione efficace di diverse
-fonti energetiche, quadri istituzionali e giuridici, rafforzamento dei mezzi di valutazione e di monitoraggio, segnatamente con la creazione di servizi idrologici e
-meteorologici, e rafforzamento delle capacità, educazione e sensibilizzazione del
-pubblico.
+4. Tenuto conto della situazione di ogni Paese Parte colpito e dei suoi propri bisogni, i programmi d’azione nazionali prevedono tra l’altro, secondo quanto conviene,
+provvedimenti in tutti o parte degli ambiti prioritari qui di seguito, che hanno un
+rapporto con la lotta contro la desertificazione e l’attenuazione degli effetti della
+siccità nelle zone colpite e concernono le loro popolazioni: promozione di nuovi
+mezzi d’esistenza e miglioramento del contesto economico nazionale nell’ottica di
+consolidare i programmi di eliminazione della povertà e di sicurezza alimentare,
+dinamica demografica, gestione durevole delle risorse naturali, pratiche agricole
+ecologicamente durevoli, valorizzazione ed utilizzazione efficace di diverse fonti
+energetiche, quadri istituzionali e giuridici, rafforzamento dei mezzi di valutazione e
+di monitoraggio, segnatamente con la creazione di servizi idrologici e meteorologici,
+e rafforzamento delle capacità, educazione e sensibilizzazione del pubblico.
 Art. 11
 
 Programmi d’azione subregionali e regionali
 
-I Paesi Parte colpiti si consultano e cooperano per elaborare, secondo quanto
-conviene, conformemente agli allegati pertinenti concernenti l’attuazione a livello
+I Paesi Parte colpiti si consultano e cooperano per elaborare, secondo quanto conviene, conformemente agli allegati pertinenti concernenti l’attuazione a livello
 regionale, programmi d’azione subregionali e regionali al fine di armonizzare,
 completare e rendere più efficaci i programmi nazionali. Le disposizioni dell’articolo 10 si applicano mutatis mutandis ai programmi subregionali e regionali. Questa
 cooperazione può estendersi anche all’applicazione di programmi congiunti stabiliti
@@ -588,8 +554,7 @@ Art. 12
 
 Cooperazione internazionale
 
-I Paesi Parte colpiti devono, in collaborazione con le altre Parti e la comunità
-internazionale, cooperare per promuovere un contesto internazionale favorevole agli
+I Paesi Parte colpiti devono, in collaborazione con le altre Parti e la comunità internazionale, cooperare per promuovere un contesto internazionale favorevole agli
 scopi dell’attuazione della Convenzione. Tale cooperazione dovrebbe estendersi al
 trasferimento di tecnologia, nonché alla ricerca-sviluppo scientifico, alla raccolta e
 alla diffusione d’informazioni e alle risorse finanziarie.
@@ -614,10 +579,8 @@ prevedibilità tale da permettere la necessaria pianificazione a lungo termine;
 b)
 
 l’elaborazione e l’utilizzazione di meccanismi di cooperazione che offrano
-migliori possibilità di sostegno a livello locale, anche per il tramite di
-organizzazioni non governative, al fine di favorire la riproduzione, se è il
-caso, delle attività che hanno avuto successo nell’ambito di programmi
-pilota;
+migliori possibilità di sostegno a livello locale, anche per il tramite di organizzazioni non governative, al fine di favorire la riproduzione, se è il caso,
+delle attività che hanno avuto successo nell’ambito di programmi pilota;
 
 c)
 
@@ -627,11 +590,10 @@ e
 
 d)
 
-secondo quanto conviene, procedure amministrative e budgettarie atte a
-rafforzare l’efficacia della cooperazione e dei programmi di sostegno.
+secondo quanto conviene, procedure amministrative e budgettarie atte a rafforzare l’efficacia della cooperazione e dei programmi di sostegno.
 
-2. Tale sostegno ai Paesi Parte in sviluppo è concesso prioritariamente ai Paesi
-Parte africani e ai Paesi Parte meno progrediti.
+2. Tale sostegno ai Paesi Parte in sviluppo è concesso prioritariamente ai Paesi Parte
+africani e ai Paesi Parte meno progrediti.
 Art. 14
 
 Coordinamento ai livelli dell’elaborazione e dell’attuazione dei
@@ -644,8 +606,7 @@ operativi atti a garantire il migliore coordinamento possibile tra i Paesi Parte
 competenti, al fine di evitare i doppioni, di armonizzare gli interventi e gli approcci
 e di ottimizzare l’effetto dell’aiuto. Nei Paesi Parte in sviluppo ci si concentrerà
 prioritariamente a coordinare le attività relative alla cooperazione internazionale al
-fine di raggiungere il massimo d’efficacia nell’utilizzazione delle risorse, di assicurare un aiuto adeguato e di facilitare l’attuazione dei programmi nazionali e il
-rispetto delle priorità ai sensi della presente Convenzione.
+fine di raggiungere il massimo d’efficacia nell’utilizzazione delle risorse, di assicurare un aiuto adeguato e di facilitare l’attuazione dei programmi nazionali e il rispetto delle priorità ai sensi della presente Convenzione.
 Art. 15
 
 Allegati concernenti l’attuazione a livello regionale
@@ -681,8 +642,8 @@ Parti, secondo quanto conviene:
 a)
 
 facilitano e consolidano il funzionamento della rete mondiale d’istituzioni e
-d’installazioni per la raccolta, l’analisi e lo scambio d’informazioni nonché
-il monitoraggio a tutti i livelli, considerato che la suddetta rete deve:
+d’installazioni per la raccolta, l’analisi e lo scambio d’informazioni nonché il
+monitoraggio a tutti i livelli, considerato che la suddetta rete deve:
 i) cercare di utilizzare norme e sistemi compatibili,
 ii) includere i dati e le stazioni appropriate, comprese quelle nelle zone
 remote,
@@ -701,15 +662,13 @@ locali vi partecipino;
 c)
 
 sostengono e sviluppano i programmi e progetti bilaterali e multilaterali
-intesi a definire, attuare, valutare e finanziare la raccolta, l’analisi e lo
-scambio di dati e d’informazioni, comprese tra l’altro serie integrate
-d’indicatori fisici, biologici, sociali ed economici;
+intesi a definire, attuare, valutare e finanziare la raccolta, l’analisi e lo scambio di dati e d’informazioni, comprese tra l’altro serie integrate d’indicatori
+fisici, biologici, sociali ed economici;
 
 d)
 
-traggono pienamente profitto dalle capacità delle organizzazioni intergovernative e non governative competenti, in particolare per diffondere le
-informazioni e i risultati di esperienze pertinenti presso gruppi di destinatari
-nelle differenti regioni;
+traggono pienamente profitto dalle capacità delle organizzazioni intergovernative e non governative competenti, in particolare per diffondere le informazioni e i risultati di esperienze pertinenti presso gruppi di destinatari nelle
+differenti regioni;
 
 e)
 
@@ -759,10 +718,11 @@ da migliorare le condizioni di vita delle popolazioni delle zone colpite;
 c)
 
 salvaguardano, integrano e valorizzano le conoscenze, capacità operative e
-pratiche locali e tradizionali e ne confermano la validità garantendo,
-conformemente alla loro legislazione e/o alle loro politiche nazionali rispettive, che i detentori di tali conoscenze traggono direttamente profitto, in
-modo equo e secondo modalità stabilite di comune intesa, da qualsiasi
-sfruttamento commerciale che ne fosse fatto o da qualsiasi progresso tecnologico che ne derivasse;
+pratiche locali e tradizionali e ne confermano la validità garantendo, conformemente alla loro legislazione e/o alle loro politiche nazionali rispettive,
+che i detentori di tali conoscenze traggono direttamente profitto, in modo
+equo e secondo modalità stabilite di comune intesa, da qualsiasi sfruttamento
+commerciale che ne fosse fatto o da qualsiasi progresso tecnologico che ne
+derivasse;
 
 d)
 
@@ -793,11 +753,9 @@ il tramite segnatamente della provocazione artificiale della pioggia.
 2. Le priorità in materia di ricerca per le differenti regioni e subregioni, che variano
 in funzione della situazione locale, dovrebbero essere indicate nei programmi
 d’azione. La Conferenza delle Parti riesamina periodicamente tali priorità, fondandosi sui pareri del Comitato della scienza e della tecnologia.
-
 13
 
 0.451.1
-
 Art. 18
 
 Protezione della natura e del paesaggio
@@ -808,26 +766,24 @@ di tecnologie
 1. Le Parti s’impegnano, come hanno convenuto di comune intesa e conformemente
 alla loro legislazione e/o alle loro politiche nazionali, a promuovere, finanziare e/o
 facilitare il finanziamento del trasferimento, dell’acquisizione, dell’adattamento e
-dell’approntamento di tecnologie ecologicamente razionali, economicamente
-sostenibili e socialmente accettabili per lottare contro la desertificazione e/o attenuare gli effetti della siccità, al fine di contribuire all’instaurazione di uno sviluppo
-sostenibile nelle zone colpite. Tale cooperazione è condotta a livello bilaterale o
-multilaterale, secondo quanto conviene, e in modo che le Parti traggano pienamente
-profitto dalle capacità delle organizzazioni intergovernative e non governative. In
-particolare le Parti:
+dell’approntamento di tecnologie ecologicamente razionali, economicamente sostenibili e socialmente accettabili per lottare contro la desertificazione e/o attenuare gli
+effetti della siccità, al fine di contribuire all’instaurazione di uno sviluppo sostenibile
+nelle zone colpite. Tale cooperazione è condotta a livello bilaterale o multilaterale,
+secondo quanto conviene, e in modo che le Parti traggano pienamente profitto dalle
+capacità delle organizzazioni intergovernative e non governative. In particolare le
+Parti:
 a)
 
 utilizzano pienamente i sistemi e i centri d’informazione appropriati esistenti
-ai livelli nazionale, subregionale, regionale ed internazionale per la diffusione d’informazioni sulle tecnologie disponibili, le loro fonti, i rischi che
-presentano per l’ambiente e le condizioni generali nelle quali possono essere
+ai livelli nazionale, subregionale, regionale ed internazionale per la diffusione d’informazioni sulle tecnologie disponibili, le loro fonti, i rischi che presentano per l’ambiente e le condizioni generali nelle quali possono essere
 acquisite;
 
 b)
 
 facilitano l’accesso, in particolare dei Paesi in sviluppo colpiti, Parti della
 presente Convenzione, a condizioni favorevoli, segnatamente a condizioni
-concessionali preferenziali, come hanno convenuto di comune intesa, tenendo conto della necessità di tutelare i diritti di proprietà intellettuale, alle
-tecnologie che meglio si prestano ad un’applicazione pratica corrispondente
-ai bisogni specifici delle popolazioni locali, prestando attenzione particolare
+concessionali preferenziali, come hanno convenuto di comune intesa, tenendo conto della necessità di tutelare i diritti di proprietà intellettuale, alle tecnologie che meglio si prestano ad un’applicazione pratica corrispondente ai
+bisogni specifici delle popolazioni locali, prestando attenzione particolare
 alle ripercussioni sociali, culturali ed economiche di tali tecnologie e al loro
 impatto sull’ambiente;
 
@@ -839,8 +795,7 @@ un’assistenza finanziaria o ad altri mezzi appropriati;
 d)
 
 estendono la cooperazione tecnologica con i Paesi in sviluppo colpiti che
-sono Parti della presente Convenzione, compresa, se è il caso, la cooperazione sotto forma di imprese in comune, segnatamente nei settori che
-contribuiscono ad offrire nuovi mezzi d’esistenza; e
+sono Parti della presente Convenzione, compresa, se è il caso, la cooperazione sotto forma di imprese in comune, segnatamente nei settori che contribuiscono ad offrire nuovi mezzi d’esistenza; e
 
 e)
 
@@ -850,27 +805,28 @@ l’approntamento, il trasferimento, l’acquisizione e l’adattamento di tecno
 disposizioni per garantire una protezione adeguata ed effettiva dei diritti di
 proprietà intellettuale,
 
-2. Le Parti, a seconda delle loro rispettive capacità e conformemente alle loro
-legislazioni e/o alle loro politiche nazionali, proteggono, si adoperano per promuovere e utilizzano in particolare le tecnologie, conoscenze, capacità operative e
-pratiche tradizionali e locali. A tal fine si impegnano a:
+2. Le Parti, a seconda delle loro rispettive capacità e conformemente alle loro legislazioni e/o alle loro politiche nazionali, proteggono, si adoperano per promuovere e
+utilizzano in particolare le tecnologie, conoscenze, capacità operative e pratiche
+tradizionali e locali. A tal fine si impegnano a:
 a)
 
 14
 
 repertoriare tali tecnologie, conoscenze, capacità operative e pratiche nonché
-le loro utilizzazioni potenziali, con la partecipazione delle popolazioni locali, e diffondere le informazioni corrispondenti, secondo quanto conviene,
+le loro utilizzazioni potenziali, con la partecipazione delle popolazioni locali,
+e diffondere le informazioni corrispondenti, secondo quanto conviene, co-
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
 0.451.1
 
-cooperando con le organizzazioni intergovernative e non governative
-competenti;
+operando con le organizzazioni intergovernative e non governative competenti;
 b)
 
-assicurare che tali tecnologie, conoscenze, capacità operative e pratiche
-siano adeguatamente protette e che le popolazioni locali profittino direttamente, in modo equo e come convenuto di comune intesa, di qualsiasi
-sfruttamento commerciale che ne fosse fatto o di qualsiasi sviluppo tecnologico che ne derivasse;
+assicurare che tali tecnologie, conoscenze, capacità operative e pratiche siano adeguatamente protette e che le popolazioni locali profittino direttamente,
+in modo equo e come convenuto di comune intesa, di qualsiasi sfruttamento
+commerciale che ne fosse fatto o di qualsiasi sviluppo tecnologico che ne
+derivasse;
 
 c)
 
@@ -880,8 +836,7 @@ partire da queste ultime, di nuove tecnologie;
 
 d)
 
-facilitare, secondo quanto conviene, l’adattamento di tali tecnologie,
-conoscenze, capacità operative e pratiche, in modo che possano essere largamente utilizzate, ed integrarle, ove occorra, alle tecnologie moderne.
+facilitare, secondo quanto conviene, l’adattamento di tali tecnologie, conoscenze, capacità operative e pratiche, in modo che possano essere largamente utilizzate, ed integrarle, ove occorra, alle tecnologie moderne.
 
 Sezione 3: Misure di sostegno
 Art. 19
@@ -914,9 +869,7 @@ della conservazione e dell’utilizzazione durevole delle risorse naturali;
 
 d)
 
-incoraggiando l’utilizzazione e la diffusione delle conoscenze, capacità
-operative e pratiche delle popolazioni locali nell’ambito dei programmi di
-cooperazione tecnica, ogni volta ciò sia possibile;
+incoraggiando l’utilizzazione e la diffusione delle conoscenze, capacità operative e pratiche delle popolazioni locali nell’ambito dei programmi di cooperazione tecnica, ogni volta ciò sia possibile;
 
 e)
 
@@ -925,10 +878,8 @@ tradizionali d’agricoltura e di pastorizia pertinenti alle condizioni socioeco
 
 f)
 
-fornendo un’istruzione appropriata relativa all’utilizzazione delle fonti
-energetiche sostitutive, in particolare delle fonti energetiche rinnovabili, e
-fornendo debite tecnologie al fine, segnatamente, di ridurre la dipendenza
-nei riguardi della legna da ardere;
+fornendo un’istruzione appropriata relativa all’utilizzazione delle fonti energetiche sostitutive, in particolare delle fonti energetiche rinnovabili, e fornendo debite tecnologie al fine, segnatamente, di ridurre la dipendenza nei
+riguardi della legna da ardere;
 15
 
 0.451.1
@@ -940,7 +891,7 @@ g)
 grazie alla cooperazione, come hanno convenuto di comune intesa, in vista
 di rafforzare la capacità dei Paesi in sviluppo colpiti, Parti della presente
 Convenzione, di stabilire ed eseguire programmi nell’ambito della raccolta,
-dell’analisi e dello scambio d’informazioni, in applicazione dell’articolo 16;
+dell’analisi e dello scambio d’informazioni, in applicazione dell’articolo16;
 
 h)
 
@@ -963,15 +914,16 @@ e della gestione; e
 
 k)
 
-mediante programmi di scambio di personale destinati a rafforzare le capacità nei Paesi Parte colpiti grazie ad un processo interattivo di apprendimento e di studio a lungo termine.
+mediante programmi di scambio di personale destinati a rafforzare le capacità nei Paesi Parte colpiti grazie ad un processo interattivo di apprendimento
+e di studio a lungo termine.
 
-2. I Paesi in sviluppo colpiti, Parti della presente Convenzione, effettuano, in
-cooperazione con le altre Parti e le organizzazioni intergovernative e non governative competenti, secondo quanto conviene, un esame pluridisciplinare delle capacità e
+2. I Paesi in sviluppo colpiti, Parti della presente Convenzione, effettuano, in cooperazione con le altre Parti e le organizzazioni intergovernative e non governative
+competenti, secondo quanto conviene, un esame pluridisciplinare delle capacità e
 installazioni disponibili a livello locale e nazionale, e delle possibilità di rafforzarle.
 3. Le Parti cooperano tra loro e per il tramite delle organizzazioni intergovernative
-competenti, nonché con organizzazioni non governative, per intraprendere e sostenere programmi di sensibilizzazione e d’educazione del pubblico nei Paesi Parte
-colpiti e, se è il caso, nei Paesi Parte non colpiti ai fine di far meglio capire quali
-sono le cause e gli effetti della desertificazione e della siccità e quanto sia importante raggiungere gli obiettivi della presente Convenzione. A tal fine esse:
+competenti, nonché con organizzazioni non governative, per intraprendere e sostenere programmi di sensibilizzazione e d’educazione del pubblico nei Paesi Parte colpiti
+e, se è il caso, nei Paesi Parte non colpiti ai fine di far meglio capire quali sono le
+cause e gli effetti della desertificazione e della siccità e quanto sia importante raggiungere gli obiettivi della presente Convenzione. A tal fine esse:
 
 16
 
@@ -992,26 +944,21 @@ il pubblico;
 
 d)
 
-approntano e scambiano materiale educativo e di sensibilizzazione del
-pubblico, possibilmente nelle lingue locali, scambiano e distaccano esperti
-per istruire il personale dei Paesi in sviluppo colpiti, Parli della presente
-Convenzione, all’attuazione di programmi educativi e di sensibilizzazione, e
-traggono pienamente profitto dal materiale educativo disponibile negli
-organismi internazionali competenti;
+approntano e scambiano materiale educativo e di sensibilizzazione del pubblico, possibilmente nelle lingue locali, scambiano e distaccano esperti per
+istruire il personale dei Paesi in sviluppo colpiti, Parli della presente Convenzione, all’attuazione di programmi educativi e di sensibilizzazione, e
+traggono pienamente profitto dal materiale educativo disponibile negli organismi internazionali competenti;
 
 e)
 
 valutano i bisogni in materia di educazione nelle zone colpite, elaborano
-programmi scolastici appropriati e sviluppano a seconda dei bisogni
-programmi educativi e d’alfabetizzazione degli adulti e le possibilità offerte
-a ciascuno, in particolare alle ragazze e alle donne, per identificare, conser-
+programmi scolastici appropriati e sviluppano a seconda dei bisogni programmi educativi e d’alfabetizzazione degli adulti e le possibilità offerte a
+ciascuno, in particolare alle ragazze e alle donne, per identificare, conservare
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
 0.451.1
 
-vare nonché utilizzare e gestire durevolmente le risorse naturali delle zone
-colpite; e
+nonché utilizzare e gestire durevolmente le risorse naturali delle zone colpite; e
 f)
 
 elaborano programmi partecipativi pluridisciplinari che integrano la sensibilizzazione ai problemi di desertificazione e di siccità nei sistemi d’educazione e nei programmi d’insegnamento extrascolastici, d’istruzione degli
@@ -1034,24 +981,18 @@ l’obiettivo della Convenzione, le Parti non lesineranno alcuno sforzo, nella m
 delle loro capacità, per fare in modo che risorse finanziarie adeguate siano stanziate
 in favore di programmi di lotta contro la desertificazione e d’attenuazione degli
 effetti della siccità.
-2. A tal fine, i Paesi Parte sviluppati, pur conferendo priorità ai Paesi africani
-colpiti, Parti della presente Convenzione, e senza trascurare neppure i Paesi in
-sviluppo colpiti, Parti della presente Convenzione, in altre regioni, conformemente
-all’articolo 7, s’impegnano a:
+2. A tal fine, i Paesi Parte sviluppati, pur conferendo priorità ai Paesi africani colpiti, Parti della presente Convenzione, e senza trascurare neppure i Paesi in sviluppo
+colpiti, Parti della presente Convenzione, in altre regioni, conformemente all’articolo 7, s’impegnano a:
 a)
 
-mobilizzare importanti risorse finanziarie, anche sotto forma di doni e
-prestiti a condizioni concessionali, per sostenere l’attuazione di programmi
-destinati a lottare contro la desertificazione e attenuare gli effetti della
-siccità;
+mobilizzare importanti risorse finanziarie, anche sotto forma di doni e prestiti a condizioni concessionali, per sostenere l’attuazione di programmi destinati a lottare contro la desertificazione e attenuare gli effetti della siccità;
 
 b)
 
 promuovere la mobilizzazione di risorse finanziarie adeguate, prevedibili e a
 tempo debito, compresi nuovi fondi e fondi addizionali forniti dal Fondo
 mondiale per l’ambiente per finanziare i costi supplementari convenuti delle
-attività inerenti alla desertificazione e attinenti ai suoi quattro principali
-ambiti d’azione, conformemente alle disposizioni pertinenti dello strumento
+attività inerenti alla desertificazione e attinenti ai suoi quattro principali ambiti d’azione, conformemente alle disposizioni pertinenti dello strumento
 istitutivo di detto Fondo;
 
 c)
@@ -1062,9 +1003,9 @@ d)
 
 studiare, in cooperazione con i Paesi in sviluppo colpiti, Parti della presente
 Convenzione, metodi innovatori e possibili incentivazioni per mobilizzare e
-convogliare risorse, comprese quelle di fondazioni, organizzazioni non
-governative e altri enti del settore privato, in particolare le conversioni di
-crediti e di altri mezzi innovatori che permettano di accrescere il finanziamento riducendo l’onere del debito esterno dei Paesi in sviluppo colpiti,
+convogliare risorse, comprese quelle di fondazioni, organizzazioni non governative e altri enti del settore privato, in particolare le conversioni di crediti e di altri mezzi innovatori che permettano di accrescere il finanziamento
+riducendo l’onere del debito esterno dei Paesi in sviluppo colpiti, Parti della
+presente Convenzione, in particolare di quelli che si trovano in Africa.
 
 17
 
@@ -1072,33 +1013,33 @@ crediti e di altri mezzi innovatori che permettano di accrescere il finanziament
 
 Protezione della natura e del paesaggio
 
-Parti della presente Convenzione, in particolare di quelli che si trovano in
-Africa.
-3. I Paesi in sviluppo colpiti. Parti della presente Convenzione, tenuto conto dei
-loro mezzi, s’impegnano a mobilizzare risorse finanziarie adeguate per attuare i loro
+3. I Paesi in sviluppo colpiti. Parti della presente Convenzione, tenuto conto dei loro
+mezzi, s’impegnano a mobilizzare risorse finanziarie adeguate per attuare i loro
 programmi d’azione nazionali.
 4. Quando mobilizzano risorse finanziarie, le Parti si adoperano per utilizzare
 pienamente e per continuare a migliorare qualitativamente tutti i meccanismi e le
-fonti di finanziamento nazionali, bilaterali e multilaterali ricorrendo a consorzi, programmi comuni e a finanziamenti paralleli, e ricercano la partecipazione dei meccanismi e fonti di finanziamento del settore privato, segnatamente quelli delle organizzazioni non governative. A tal fine le Parti utilizzano pienamente i meccanismi operativi stabiliti in applicazione dell’articolo 14.
+fonti di finanziamento nazionali, bilaterali e multilaterali ricorrendo a consorzi,
+programmi comuni e a finanziamenti paralleli, e ricercano la partecipazione dei
+meccanismi e fonti di finanziamento del settore privato, segnatamente quelli delle
+organizzazioni non governative. A tal fine le Parti utilizzano pienamente i meccanismi operativi stabiliti in applicazione dell’articolo 14.
 5. Al fine di mobilizzare le risorse finanziarie di cui i Paesi in sviluppo colpiti, Parti
 della presente Convenzione, hanno bisogno per lottare contro la desertificazione e
 attenuare gli effetti della siccità, le Parti:
 a)
 
 razionalizzano e rafforzano la gestione delle risorse già stanziate per la lotta
-contro la desertificazione e per l’attenuazione degli effetti della siccità
-utilizzandole in modo più efficace ed efficiente, valutando il loro successo e
-i loro fallimenti, eliminando gli ostacoli al loro impiego efficace e, laddove è
+contro la desertificazione e per l’attenuazione degli effetti della siccità utilizzandole in modo più efficace ed efficiente, valutando il loro successo e i
+loro fallimenti, eliminando gli ostacoli al loro impiego efficace e, laddove è
 necessario, riorientando i programmi alla luce dell’approccio integrato a
 lungo termine adottato in virtù della presente Convenzione;
 
 b)
 
 prestano debita priorità e attenzione, in seno agli organi dirigenti delle istituzioni finanziarie, dispositivi e fondi multilaterali, comprese le banche e i
-fondi regionali di sviluppo, al sostegno ai Paesi in sviluppo colpiti, Parti
-della presente Convenzione, in particolare quelli che si trovano in Africa,
-per attività che fanno progredire l’attuazione della Convenzione, segnatamente programmi d’azione da essi intrapresi nel quadro degli allegati
-concernenti l’attuazione a livello regionale; e
+fondi regionali di sviluppo, al sostegno ai Paesi in sviluppo colpiti, Parti della presente Convenzione, in particolare quelli che si trovano in Africa, per
+attività che fanno progredire l’attuazione della Convenzione, segnatamente
+programmi d’azione da essi intrapresi nel quadro degli allegati concernenti
+l’attuazione a livello regionale; e
 
 c)
 
@@ -1108,34 +1049,32 @@ può essere rafforzata per sostenere gli sforzi profusi a livello nazionale.
 6. Le altre Parti sono incoraggiate a fornire, a titolo volontario, le conoscenze, le
 capacità operative e le tecniche concernenti la desertificazione e/o risorse finanziarie
 ai Paesi in sviluppo colpiti, Parti della presente Convenzione.
-7. Nell’adempiere gli obblighi che spettano loro a norma della Convenzione,
-compresi in particolare quelli che si riferiscono alle risorse finanziarie e al trasferimento di tecnologia, i Paesi Parte sviluppati aiuteranno in modo significativo i Paesi
-in sviluppo colpiti, Parti della presente Convenzione, particolarmente quelli
-d’Africa, ad adempiere pienamente i loro obblighi secondo la Convenzione.
-Nell’adempiere i loro obblighi, i Paesi Parte sviluppati dovrebbero tenere pienamente conto del fatto che lo sviluppo economico e sociale e l’eliminazione della
-povertà sono le prime priorità dei Paesi in sviluppo colpiti, Parti della presente
-Convenzione, particolarmente quelli d’Africa.
-
-18
-
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
+7. Nell’adempiere gli obblighi che spettano loro a norma della Convenzione, compresi in particolare quelli che si riferiscono alle risorse finanziarie e al trasferimento
+di tecnologia, i Paesi Parte sviluppati aiuteranno in modo significativo i Paesi in
+sviluppo colpiti, Parti della presente Convenzione, particolarmente quelli d’Africa,
+ad adempiere pienamente i loro obblighi secondo la Convenzione. Nell’adempiere i
+loro obblighi, i Paesi Parte sviluppati dovrebbero tenere pienamente conto del fatto
+che lo sviluppo economico e sociale e l’eliminazione della povertà sono le prime
+priorità dei Paesi in sviluppo colpiti, Parti della presente Convenzione, particolarmente quelli d’Africa.
 Arti. 21
-
-0.451.1
 
 Meccanismi finanziari
 
 1. La Conferenza delle Parti favorisce la disponibilità di meccanismi finanziari ed
 incoraggia tali meccanismi ad adoperarsi per provvedere affinché i Paesi in sviluppo
+18
+
+Lotta contro la desertificazione – Conv. delle Nazioni Unite
+
+0.451.1
+
 colpiti, Parti della presente Convenzione, in particolare quelli che si trovano in
 Africa, dispongano di un massimo di fondi per attuare la Convenzione. A tal fine la
 Conferenza delle Parti prevede tra l’altro, in vista della loro adozione, metodi e
 politiche per:
 a)
 
-facilitare la messa a disposizione dei fondi necessari ai livelli nazionale,
-subregionale, regionale o mondiale per le attività svolte conformemente alle
+facilitare la messa a disposizione dei fondi necessari ai livelli nazionale, subregionale, regionale o mondiale per le attività svolte conformemente alle
 disposizioni pertinenti della Convenzione;
 
 b)
@@ -1165,23 +1104,25 @@ meccanismi del sistema delle Nazioni Unite e delle istituzioni finanziarie multi
 permettono ai Paesi Parte in sviluppo di assolvere gli obblighi che spettano loro in
 virtù della Convenzione.
 3. I Paesi in sviluppo colpiti, Parti della presente Convenzione, utilizzano e, qualora
-necessario, stabiliscono e/o rafforzano meccanismi nazionali di coordinamento integrati nei programmi nazionali di sviluppo e in grado di assicurare l’utilizzazione
-razionale di tutte le risorse finanziarie disponibili. Fanno pure capo a processi
-fondati sulla partecipazione, che ricorrono ad organizzazioni non governative, ai
-gruppi locali e al settore privato, per trovare fondi, per elaborare e attuare programmi ed assicurare ai gruppi a livello locale l’accesso ai finanziamenti. Queste azioni
-possono esser perfezionate mediante un coordinamento migliore e una programmazione flessibile da parte di coloro che forniscono un aiuto.
+necessario, stabiliscono e/o rafforzano meccanismi nazionali di coordinamento
+integrati nei programmi nazionali di sviluppo e in grado di assicurare l’utilizzazione
+razionale di tutte le risorse finanziarie disponibili. Fanno pure capo a processi fondati sulla partecipazione, che ricorrono ad organizzazioni non governative, ai gruppi
+locali e al settore privato, per trovare fondi, per elaborare e attuare programmi ed
+assicurare ai gruppi a livello locale l’accesso ai finanziamenti. Queste azioni possono esser perfezionate mediante un coordinamento migliore e una programmazione
+flessibile da parte di coloro che forniscono un aiuto.
 4. Per migliorare l’efficacia e l’efficienza dei meccanismi finanziari esistenti, un
 meccanismo mondiale incaricato di incoraggiare le azioni che permettono di mobilizzare e convogliare, a profitto dei Paesi in sviluppo colpiti, Parti della presente
 Convenzione, risorse finanziarie importanti, segnatamente per il trasferimento di
 tecnologia sotto forma di doni e/o a condizioni di favore o ad altre condizioni, è
 istituito dalla presente Convenzione. Questo Meccanismo mondiale funziona sotto
+l’autorità e la condotta della Conferenza delle Parti ed è responsabile nei suoi confronti.
+
 19
 
 0.451.1
 
 Protezione della natura e del paesaggio
 
-l’autorità e la condotta della Conferenza delle Parti ed è responsabile nei suoi confronti.
 5. La Conferenza delle Parti designa, in occasione della sua prima sessione,
 un’organizzazione per insediarvi il Meccanismo mondiale. La Conferenza delle Parti
 e l’organizzazione designata convengono delle modalità relative a tale Meccanismo
@@ -1210,7 +1151,8 @@ presenti una relazione alla Conferenza delle Parti concernente le sue attività
 a partire dalla seconda sessione ordinaria di quest’ultima.
 
 6. In occasione della sua prima sessione, la Conferenza delle Parti adotta, unitamente all’organizzazione che ha identificato per insediarvi il Meccanismo mondiale,
-disposizioni adeguate per le operazioni amministrative di quest’ultimo, facendo capo nella misura del possibile alle risorse budgettarie ed umane esistenti.
+disposizioni adeguate per le operazioni amministrative di quest’ultimo, facendo capo
+nella misura del possibile alle risorse budgettarie ed umane esistenti.
 7. La Conferenza delle Parti esamina, in occasione della sua terza sessione ordinaria, le politiche, le modalità di funzionamento e le attività del Meccanismo mondiale
 che è responsabile nei suoi confronti in virtù del paragrafo 4, tenendo conto delle
 disposizioni dell’articolo 7. In base a tale esame essa prevede ed adotta le misure
@@ -1239,12 +1181,12 @@ b)
 s’adopera per promuovere e facilita lo scambio d’informazioni sulle misure
 adottate dalle Parti, e stabilisce il modo di presentazione delle informazioni
 da sottoporre in virtù dell’articolo 26, stabilisce lo scadenzario secondo il
+quale queste devono essere comunicate, esamina i rapporti e formula raccomandazioni in merito;
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
 0.451.1
 
-quale queste devono essere comunicate, esamina i rapporti e formula raccomandazioni in merito;
 c)
 
 crea gli organi sussidiari considerati necessari ai fini dell’attuazione della
@@ -1257,8 +1199,7 @@ impartisce direttive;
 
 e)
 
-stabilisce ed adotta, in via consensuale, il suo regolamento interno e le
-norme di gestione finanziaria nonché quelli dei suoi organi sussidiari;
+stabilisce ed adotta, in via consensuale, il suo regolamento interno e le norme di gestione finanziaria nonché quelli dei suoi organi sussidiari;
 
 f)
 
@@ -1285,36 +1226,31 @@ esercita le altre funzioni che possono essere necessarie per raggiungere
 l’obiettivo della Convenzione.
 
 3. In occasione della sua prima sessione, la Conferenza delle Parti adotta, in via
-consensuale, il suo regolamento interno che definisce le procedure decisionali applicabili alle questioni per le quali la Convenzione non ne ha previste. Per l’adozione
-di determinate decisioni possono essere richieste maggioranze particolari.
+consensuale, il suo regolamento interno che definisce le procedure decisionali applicabili alle questioni per le quali la Convenzione non ne ha previste. Per l’adozione di
+determinate decisioni possono essere richieste maggioranze particolari.
 4. La prima sessione della Conferenza delle Parti è convocata dal Segretariato
-provvisorio di cui all’articolo 35 e si tiene al più tardi entro un anno dopo l’entrata
-in vigore della Convenzione. Sempre che la Conferenza delle Parti non decida
-altrimenti, la seconda, la terza e quarta sessione ordinaria si terranno annualmente, e
-le sessioni ordinarie ulteriori ogni due anni.
+provvisorio di cui all’articolo 35 e si tiene al più tardi entro un anno dopo l’entrata in
+vigore della Convenzione. Sempre che la Conferenza delle Parti non decida altrimenti, la seconda, la terza e quarta sessione ordinaria si terranno annualmente, e le
+sessioni ordinarie ulteriori ogni due anni.
 5. La Conferenza delle Parti si riunisce in sessione straordinaria in qualsiasi altro
 momento se decide in tal senso nel corso di una sessione ordinaria o se una Parte lo
 chiede per scritto, a condizione che tale domanda goda del sostegno di almeno un
 terzo delle Parti, nei tre mesi che seguono la sua comunicazione alle Parti da parte
 del Segretariato permanente.
-6. Ad ogni sessione ordinaria la Conferenza delle Parti elegge un Ufficio. La
-struttura e le funzioni dell’Ufficio sono definite nel regolamento interno. Per
-designare l’Ufficio occorre tener debitamente conto della necessità di garantire una
-ripartizione geografica equa ed una rappresentanza adeguata dei Paesi Parte colpiti,
-in particolare di quelli che si trovano in Africa.
+6. Ad ogni sessione ordinaria la Conferenza delle Parti elegge un Ufficio. La struttura e le funzioni dell’Ufficio sono definite nel regolamento interno. Per designare
+l’Ufficio occorre tener debitamente conto della necessità di garantire una ripartizione geografica equa ed una rappresentanza adeguata dei Paesi Parte colpiti, in particolare di quelli che si trovano in Africa.
 7. L’Organizzazione delle Nazioni Unite e le istituzioni specializzate delle Nazioni
 Unite nonché qualsiasi altro Stato membro di una di queste organizzazioni o dotato
 dello statuto di osservatore presso una di queste organizzazioni, che non è Parte
 della Convenzione, possono essere rappresentati alle sessioni della Conferenza delle
-
+Parti a titolo d’osservatori. Qualsiasi organo o organismo, nazionale o internazionale, governativo o non governativo, che è competente negli ambiti interessati dalla
+Convenzione e che ha comunicato al Segretariato permanente che desidera essere
 21
 
 0.451.1
 
 Protezione della natura e del paesaggio
 
-Parti a titolo d’osservatori. Qualsiasi organo o organismo, nazionale o internazionale, governativo o non governativo, che è competente negli ambiti interessati dalla
-Convenzione e che ha comunicato al Segretariato permanente che desidera essere
 rappresentato ad una sessione della Conferenza delle Parti a titolo d’osservatore può
 esservi ammesso a tal titolo, sempreché un terzo almeno delle Parti presenti non
 sollevi obiezione. L’ammissione e la partecipazione di osservatori sono disciplinate
@@ -1338,8 +1274,7 @@ compilare e trasmettere i rapporti che riceve;
 c)
 
 facilitare, se lo domandano, la concessione di un aiuto ai Paesi in sviluppo
-colpiti, Parti della presente Convenzione, in particolare a quelli che si trovano in Africa, al fine della compilazione e della comunicazione delle
-informazioni richieste in virtù della Convenzione;
+colpiti, Parti della presente Convenzione, in particolare a quelli che si trovano in Africa, al fine della compilazione e della comunicazione delle informazioni richieste in virtù della Convenzione;
 
 d)
 
@@ -1354,8 +1289,8 @@ adempiere efficacemente le sue funzioni;
 
 f)
 
-stabilire rapporti nei quali renda conto del modo in cui adempiere le funzioni che gli sono assegnate dalla presente Convenzione e presentarli alla
-Conferenza delle Parti; e
+stabilire rapporti nei quali renda conto del modo in cui adempiere le funzioni
+che gli sono assegnate dalla presente Convenzione e presentarli alla Conferenza delle Parti; e
 
 g)
 
@@ -1373,18 +1308,17 @@ della Conferenza delle Parti al fine di fornire a quest’ultima informazioni e 
 sulle questioni tecnologiche relative alla lotta contro la desertificazione e l’attenuazione degli effetti della siccità. Il Comitato si riunisce in occasione delle sessioni
 ordinarie della Conferenza delle Parti. È un organo pluridisciplinare aperto alla
 partecipazione di tutte le Parti. È composto di rappresentanti dei governi che fanno
+autorità nel loro ambito di competenza. La Conferenza delle Parti stabilisce il mandato del Comitato in occasione della sua prima sessione.
+
 22
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
 0.451.1
 
-autorità nel loro ambito di competenza. La Conferenza delle Parti stabilisce il
-mandato del Comitato in occasione della sua prima sessione.
 2. La Conferenza delle Parti allestisce e tiene aggiornato uno schedario di esperti
 indipendenti in possesso di conoscenze specializzate e di un’esperienza negli ambiti
-interessati. Tale schedario è allestito a partire dalle candidature presentate per
-scritto dalle Parti, tenuto conto della necessità di un approccio pluridisciplinare e di
+interessati. Tale schedario è allestito a partire dalle candidature presentate per scritto dalle Parti, tenuto conto della necessità di un approccio pluridisciplinare e di
 un’ampia rappresentanza geografica.
 3. La Conferenza delle Parti può, a seconda dei bisogni, nominare gruppi speciali
 per fornire informazioni e pareri, per il tramite del Comitato, su questioni particolari
@@ -1401,11 +1335,10 @@ e di organi esistenti
 
 1. Il Comitato della scienza e della tecnologia prende, sotto il controllo della Conferenza delle Parti, disposizioni affinché sia effettuato un censimento e una valutazione delle reti, istituzioni, organismi e organi esistenti, disposti a costituire le unità di
 una rete. Tale rete concorre all’attuazione della Convenzione.
-2. In funzione dei risultati dei lavori di censimento e di valutazione di cui al
-paragrafo 1, il Comitato della scienza e della tecnologia formula raccomandazioni
-alla Conferenza delle Parti concernenti i mezzi per facilitare e consolidare
-l’associazione delle unità in rete, segnatamente ai livelli locale e nazionale, per
-l’esecuzione dei compiti menzionati agli articoli 16–19.
+2. In funzione dei risultati dei lavori di censimento e di valutazione di cui al paragrafo 1, il Comitato della scienza e della tecnologia formula raccomandazioni alla
+Conferenza delle Parti concernenti i mezzi per facilitare e consolidare l’associazione
+delle unità in rete, segnatamente ai livelli locale e nazionale, per l’esecuzione dei
+compiti menzionati agli articoli 16–19.
 3. Tenuto conto di queste raccomandazioni, la Conferenza delle Parti:
 a)
 
@@ -1436,18 +1369,16 @@ stabilisce la presentazione.
 pertinente concernente la loro attuazione.
 3. I Paesi Parte colpiti che attuano programmi d’azione in virtù degli articoli 9–15
 forniscono una descrizione dettagliata di tali programmi nonché della loro attuazione.
-4. Qualsiasi gruppo di Paesi Parte colpiti può presentare una comunicazione
-congiunta sulle misure adottate ai livelli subregionale e/o regionale nell’ambito dei
+4. Qualsiasi gruppo di Paesi Parte colpiti può presentare una comunicazione congiunta sulle misure adottate ai livelli subregionale e/o regionale nell’ambito dei
 programmi d’azione,
-5. I Paesi Parte sviluppati rendono conto delle misure che hanno adottato per aiutare all’elaborazione e all’attuazione dei programmi d’azione, e forniscono segnatamente informazioni sulle risorse finanziarie che hanno fornito, o che forniscono, a
-norma della Convenzione.
+5. I Paesi Parte sviluppati rendono conto delle misure che hanno adottato per aiutare
+all’elaborazione e all’attuazione dei programmi d’azione, e forniscono segnatamente
+informazioni sulle risorse finanziarie che hanno fornito, o che forniscono, a norma
+della Convenzione.
 6. Le informazioni comunicate in virtù dei paragrafi 1–4 sono trasmesse quanto
 prima dal Segretariato permanente alla Conferenza delle Parti e a tutti gli organi
 sussidiari competenti.
-7. La Conferenza delle Parti facilita la fornitura, se lo domandano, ai Paesi in
-sviluppo colpiti, Parti della presente Convenzione, in particolare in Africa, di un
-sostegno tecnico e finanziario per compilare e comunicare le informazioni di cui al
-presente articolo nonché per determinare i bisogni tecnici e finanziari connessi ai
+7. La Conferenza delle Parti facilita la fornitura, se lo domandano, ai Paesi in sviluppo colpiti, Parti della presente Convenzione, in particolare in Africa, di un sostegno tecnico e finanziario per compilare e comunicare le informazioni di cui al presente articolo nonché per determinare i bisogni tecnici e finanziari connessi ai
 programmi d’azione.
 Art. 27
 
@@ -1463,9 +1394,7 @@ Composizione delle controversie
 1. Le Parti compongono mediante negoziazione o con qualsiasi altro mezzo pacifico
 di loro scelta qualsiasi controversia che dovesse sorgere tra di esse in merito
 all’interpretazione o all’attuazione della Convenzione.
-2. Quando ratifica, accetta o approva la Convenzione o vi aderisce oppure in
-qualsiasi altro momento successivo, qualsiasi Parte che non sia un’organizzazione
-
+2. Quando ratifica, accetta o approva la Convenzione o vi aderisce oppure in qualsiasi altro momento successivo, qualsiasi Parte che non sia un’organizzazione
 24
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
@@ -1478,15 +1407,14 @@ con qualsiasi Parte che accetti il medesimo obbligo, uno od entrambi i mezzi di
 composizione delle controversie qui di seguito:
 a)
 
-l’arbitrato conformemente alla procedura adottata, non appena possibile,
-dalla Conferenza delle Parti, in un allegato;
+l’arbitrato conformemente alla procedura adottata, non appena possibile, dalla Conferenza delle Parti, in un allegato;
 
 b)
 
 il deferimento della controversia alla Corte internazionale di Giustizia.
 
-3. Qualsiasi organizzazione d’integrazione economica regionale Parte della
-Convenzione può fare una dichiarazione analoga concernente l’arbitrato, conformemente alla procedura di cui al paragrafo 2 lettera a).
+3. Qualsiasi organizzazione d’integrazione economica regionale Parte della Convenzione può fare una dichiarazione analoga concernente l’arbitrato, conformemente
+alla procedura di cui al paragrafo 2 lettera a).
 4. Qualsiasi dichiarazione fatta in virtù del paragrafo 2 resta in vigore fino alla
 scadenza del termine stipulato in questa dichiarazione o fino alla scadenza di un
 termine di tre mesi a decorrere dal deposito, presso il depositario, della notifica
@@ -1537,8 +1465,8 @@ approvazione o adesione.
 un emendamento sono depositati presso il depositario. Qualsiasi emendamento
 adottato in virtù del paragrafo 3 entra in vigore nei riguardi delle Parti che l’hanno
 accettato il novantesimo giorno che segue la data di ricezione da parte del depositario degli strumenti di ratifica, d’accettazione, d’approvazione o d’adesione di due
-terzi almeno delle Parti della Convenzione che erano Parti al momento
-dell’adozione dell’emendamento.
+terzi almeno delle Parti della Convenzione che erano Parti al momento dell’adozione
+dell’emendamento.
 5. L’emendamento entra in vigore nei riguardi di qualsiasi altra Parte il novantesimo giorno che segue la data in cui tale Parte ha depositato, presso il depositario, il
 suo strumento di ratifica, d’accettazione, d’approvazione o d’adesione concernente
 detto emendamento.
@@ -1548,17 +1476,14 @@ Art. 31
 
 Adozione e emendamenti di allegati
 
-1. Qualsiasi nuovo allegato alla Convenzione e qualsiasi emendamento a un
-allegato sono proposti e adottati secondo la procedura prevista dall’articolo 30 per
-gli emendamenti alla Convenzione, a condizione tuttavia che qualsiasi nuovo
-allegato concernente l’attuazione a livello regionale o qualsiasi emendamento a un
-allegato concernente l’attuazione a livello regionale deve, per essere adottato,
-ottenere la maggioranza dei due terzi dei voti delle Parti della regione interessata
-presenti e votanti come previsto dal presente articolo. L’adozione o l’emendamento
-di un allegato è notificato dal depositario a tutte le Parti.
+1. Qualsiasi nuovo allegato alla Convenzione e qualsiasi emendamento a un allegato
+sono proposti e adottati secondo la procedura prevista dall’articolo 30 per gli emendamenti alla Convenzione, a condizione tuttavia che qualsiasi nuovo allegato concernente l’attuazione a livello regionale o qualsiasi emendamento a un allegato
+concernente l’attuazione a livello regionale deve, per essere adottato, ottenere la
+maggioranza dei due terzi dei voti delle Parti della regione interessata presenti e
+votanti come previsto dal presente articolo. L’adozione o l’emendamento di un
+allegato è notificato dal depositario a tutte le Parti.
 2. Qualsiasi allegato che non sia un nuovo allegato concernente l’attuazione a
-livello regionale, o qualsiasi emendamento di un allegato che non sia un emendamento ad un allegato concernente l’attuazione a livello regionale, che è stato
-adottato conformemente al paragrafo 1, entra in vigore sei mesi dopo la data in cui il
+livello regionale, o qualsiasi emendamento di un allegato che non sia un emendamento ad un allegato concernente l’attuazione a livello regionale, che è stato adottato conformemente al paragrafo 1, entra in vigore sei mesi dopo la data in cui il
 depositario ne ha notificata l’adozione alle Parti, nei riguardi di tutte le Parti alla
 Convenzione, eccettuate quelle che, nell’intervallo, hanno notificato per scritto al
 depositario di non accettare detto allegato o detto emendamento. L’allegato o
@@ -1608,7 +1533,8 @@ Diritto di voto
 di un voto.
 2. Negli ambiti di loro competenza, le organizzazioni d’integrazione economica
 regionale dispongono, per esercitare il loro diritto di voto, di un numero di voti
-uguale al numero dei loro Stati membri che sono Parti della Convenzione. Tali organizzazioni non esercitano il loro diritto di voto se uno qualsiasi dei loro Stati
+uguale al numero dei loro Stati membri che sono Parti della Convenzione. Tali
+organizzazioni non esercitano il loro diritto di voto se uno qualsiasi dei loro Stati
 membri esercita il suo, e viceversa.
 
 Parte sesta
@@ -1617,15 +1543,15 @@ Art. 33
 
 Firma
 
-La presente Convenzione è aperta alla firma degli Stati che sono Membri
-dell’Organizzazione delle Nazioni Unite o di una qualsiasi delle istituzioni specializzate delle Nazioni Unite, o che sono Parti dello Statuto della Corte internazionale
-di Giustizia, nonché delle organizzazioni d’integrazione economica regionale, a
-Parigi, il 14 e 15 ottobre 1994, e in seguito alla sede dell’Organizzazione delle Nazioni Unite a Nuova York, fino al 13 ottobre 1995.
+La presente Convenzione è aperta alla firma degli Stati che sono Membri dell’Organizzazione delle Nazioni Unite o di una qualsiasi delle istituzioni specializzate
+delle Nazioni Unite, o che sono Parti dello Statuto della Corte internazionale di
+Giustizia, nonché delle organizzazioni d’integrazione economica regionale, a Parigi,
+il 14 e 15 ottobre 1994, e in seguito alla sede dell’Organizzazione delle Nazioni
+Unite a Nuova York, fino al 13 ottobre 1995.
 
 27
 
 0.451.1
-
 Art. 34
 
 Protezione della natura e del paesaggio
@@ -1635,26 +1561,24 @@ Ratifica, accettazione, approvazione ed adesione
 1. La Convenzione è sottoposta alla ratifica, accettazione, approvazione o adesione
 degli Stati e delle organizzazioni d’integrazione economica regionale. È aperta
 all’adesione il giorno che segue quello in cui essa cessa di essere aperta alla firma.
-Gli strumenti di ratifica, d’accettazione, d’approvazione o d’adesione sono depositati presso il depositario.
+Gli strumenti di ratifica, d’accettazione, d’approvazione o d’adesione sono depositati
+presso il depositario.
 2. Qualsiasi organizzazione d’integrazione economica regionale che diventa Parte
-della Convenzione senza che nessuno dei suoi Stati membri non ne sia Parte è
-vincolata da tutti gli obblighi che risultano dalla Convenzione. Se uno o più dei suoi
-Stati membri sono ugualmente Parti della Convenzione, l’organizzazione e i suoi
-Stati membri convengono delle loro responsabilità rispettive ai fini dell’esecuzione
-degli obblighi loro imposti dalla Convenzione. In tal caso l’organizzazione e gli
-Stati membri non sono abilitati ad esercitare in modo concorrente i diritti risultanti
-dalla Convenzione.
+della Convenzione senza che nessuno dei suoi Stati membri non ne sia Parte è vincolata da tutti gli obblighi che risultano dalla Convenzione. Se uno o più dei suoi Stati
+membri sono ugualmente Parti della Convenzione, l’organizzazione e i suoi Stati
+membri convengono delle loro responsabilità rispettive ai fini dell’esecuzione degli
+obblighi loro imposti dalla Convenzione. In tal caso l’organizzazione e gli Stati
+membri non sono abilitati ad esercitare in modo concorrente i diritti risultanti dalla
+Convenzione.
 3. Nei loro strumenti di ratifica, d’accettazione, d’approvazione o d’adesione, le
 organizzazioni d’integrazione economica regionale indicano l’estensione della loro
 competenza in merito alle questioni disciplinate dalla Convenzione. Inoltre, queste
 organizzazioni informano tempestivamente il depositario, che a sua volta ne informa
-tutte le Parti, di qualsiasi modificazione importante dell’estensione della loro
-competenza.
+tutte le Parti, di qualsiasi modificazione importante dell’estensione della loro competenza.
 4. Nel suo strumento di ratifica, d’accettazione, d’approvazione o d’adesione,
 qualsiasi Parte può indicare che un nuovo allegato concernente l’attuazione a livello
 regionale o un emendamento a un nuovo allegato concernente l’attuazione a livello
-regionale entrerà in vigore nei suoi riguardi soltanto dopo il deposito del suo
-strumento di ratifica, d’accettazione, d’approvazione o d’adesione.
+regionale entrerà in vigore nei suoi riguardi soltanto dopo il deposito del suo strumento di ratifica, d’accettazione, d’approvazione o d’adesione.
 Art. 35
 
 Disposizioni provvisorie
@@ -1669,11 +1593,9 @@ Entrata in vigore
 1. La Convenzione entra in vigore il novantesimo giorno che segue la data del
 deposito del cinquantesimo strumento di ratifica, d’accettazione, d’approvazione o
 d’adesione.
-2. Nei riguardi di qualsiasi Stato o organizzazione d’integrazione economica
-regionale che la ratifica, l’accetta, l’approva o vi aderisce dopo il deposito del cinquantesimo strumento di ratifica, d’accettazione, d’approvazione o di adesione, la
-Convenzione entra in vigore il novantesimo giorno che segue la data del deposito da
-parte di questo Stato o di questa organizzazione d’integrazione economica regionale,
-del suo strumento di ratifica, d’accettazione, d’approvazione o d’adesione.
+2. Nei riguardi di qualsiasi Stato o organizzazione d’integrazione economica regionale che la ratifica, l’accetta, l’approva o vi aderisce dopo il deposito del cinquantesimo strumento di ratifica, d’accettazione, d’approvazione o di adesione, la Convenzione entra in vigore il novantesimo giorno che segue la data del deposito da parte di
+questo Stato o di questa organizzazione d’integrazione economica regionale, del suo
+strumento di ratifica, d’accettazione, d’approvazione o d’adesione.
 
 28
 
@@ -1730,7 +1652,8 @@ Art. 1
 Portata
 
 Il presente allegato si applica all’Africa, nei riguardi di qualsiasi Parte e conformemente alla Convenzione, in particolare all’articolo 7, ai fini della lotta contro la
-desertificazione e/o dell’attenuazione degli effetti della siccità nelle zone aride, semi-aride e subumide secche in questa regione.
+desertificazione e/o dell’attenuazione degli effetti della siccità nelle zone aride,
+semi-aride e subumide secche in questa regione.
 Art. 2
 
 Oggetto
@@ -1759,8 +1682,8 @@ Art. 3
 Particolarità della regione africana
 
 Per adempiere gli obblighi che loro spettano in virtù della Convenzione, le Parti, nel
-quadro dell’attuazione del presente allegato, adottano un approccio di base che
-tenga conto delle particolarità dell’Africa, ossia:
+quadro dell’attuazione del presente allegato, adottano un approccio di base che tenga
+conto delle particolarità dell’Africa, ossia:
 
 30
 
@@ -1786,8 +1709,7 @@ perseguire i loro obiettivi di sviluppo;
 
 e)
 
-difficoltà socio-economiche esacerbate dal deterioramento e dalla fluttuazione dei termini di scambio, dall’indebitamento esterno e dall’instabilità
-politica, che provocano migrazioni interne, regionali e internazionali;
+difficoltà socio-economiche esacerbate dal deterioramento e dalla fluttuazione dei termini di scambio, dall’indebitamento esterno e dall’instabilità politica, che provocano migrazioni interne, regionali e internazionali;
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
@@ -1795,11 +1717,8 @@ Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
 f)
 
-popolazioni che per assicurare la loro sussistenza dipendono fortemente
-dalle risorse naturali, fatto che, aggravato dagli effetti delle tendenze e dei
-fattori demografici, dalla debolezza della base tecnologica e dalle pratiche di
-produzione non durevoli, contribuisce ad un inquietante degrado delle
-risorse;
+popolazioni che per assicurare la loro sussistenza dipendono fortemente dalle risorse naturali, fatto che, aggravato dagli effetti delle tendenze e dei fattori demografici, dalla debolezza della base tecnologica e dalle pratiche di
+produzione non durevoli, contribuisce ad un inquietante degrado delle risorse;
 
 g)
 
@@ -1810,8 +1729,7 @@ della regione; e
 
 h)
 
-il ruolo primordiale delle azioni di lotta contro la desertificazione e/o di
-attenuazione degli effetti della siccità tra le priorità nazionali di sviluppo nei
+il ruolo primordiale delle azioni di lotta contro la desertificazione e/o di attenuazione degli effetti della siccità tra le priorità nazionali di sviluppo nei
 Paesi africani colpiti.
 
 Art. 4
@@ -1826,16 +1744,16 @@ della siccità l’aspetto essenziale di una strategia d’eliminazione della po
 
 b)
 
-promuovere la cooperazione e l’integrazione regionali, in uno spirito di
-solidarietà e di compartecipazione fondate sull’interesse comune, nei
-programmi e nelle attività intesi a lottare contro la desertificazione e/o ad
-attenuare gli effetti della siccità;
+promuovere la cooperazione e l’integrazione regionali, in uno spirito di solidarietà e di compartecipazione fondate sull’interesse comune, nei programmi
+e nelle attività intesi a lottare contro la desertificazione e/o ad attenuare gli
+effetti della siccità;
 
 c)
 
 razionalizzare e rafforzare le istituzioni interessate dalla desertificazione e
-dalla siccità e far capo ad altre istituzioni esistenti, secondo quanto conviene, per accrescerne l’efficienza e assicurare un’utilizzazione più razionale
-delle risorse;
+dalla siccità e far capo ad altre istituzioni esistenti, secondo quanto conviene,
+per accrescerne l’efficienza e assicurare un’utilizzazione più razionale delle
+risorse;
 
 d)
 
@@ -1852,8 +1770,7 @@ Convenzione, i Paesi africani colpiti, Parti della Convenzione, si adoperano per
 a)
 
 stanziare i debiti crediti budgetari, in funzione della situazione e dei mezzi
-del Paese e tenendo conto della nuova priorità che l’Africa ha posto al
-fenomeno della desertificazione e/o della siccità;
+del Paese e tenendo conto della nuova priorità che l’Africa ha posto al fenomeno della desertificazione e/o della siccità;
 
 b)
 
@@ -1863,14 +1780,12 @@ partecipazione delle popolazioni e degli enti locali; e
 
 c)
 
-identificare e mobilizzare nuove e supplementari risorse finanziarie
-nazionali e sviluppare prioritariamente i mezzi e meccanismi disponibili a
-livello nazionale per mobilizzare risorse finanziarie interne.
+identificare e mobilizzare nuove e supplementari risorse finanziarie nazionali e sviluppare prioritariamente i mezzi e meccanismi disponibili a livello
+nazionale per mobilizzare risorse finanziarie interne.
 
 31
 
 0.451.1
-
 Art. 5
 
 Protezione della natura e del paesaggio
@@ -1883,12 +1798,9 @@ Parti della Convenzione, e in questo ambito:
 a)
 
 li aiutano a lottare contro la desertificazione e/o ad attenuare gli effetti della
-siccità, tra l’altro fornendo loro risorse finanziarie e/o di altro tipo, e/o
-facilitando loro l’accesso a tali risorse, nonché favorendo e finanziando il
-trasferimento, l’adattamento e l’accesso alle tecnologie e alle capacità ecologicamente appropriate e/o facilitandone il finanziamento, come deciso di
+siccità, tra l’altro fornendo loro risorse finanziarie e/o di altro tipo, e/o facilitando loro l’accesso a tali risorse, nonché favorendo e finanziando il trasferimento, l’adattamento e l’accesso alle tecnologie e alle capacità ecologicamente appropriate e/o facilitandone il finanziamento, come deciso di
 comune intesa e conformemente alle loro politiche nazionali, tenendo conto
-del fatto ch’essi hanno assurto a strategia centrale l’eliminazione della
-povertà;
+del fatto ch’essi hanno assurto a strategia centrale l’eliminazione della povertà;
 
 b)
 
@@ -1903,8 +1815,8 @@ l’analisi d’informazioni e la ricerca-sviluppo al fine di lottare contro la
 desertificazione e/o attenuare gli effetti della siccità.
 
 2. Gli altri Paesi Parte possono fornire, a titolo volontario, tecnologie, conoscenze e
-capacità operative relative alla desertificazione e/o risorse finanziarie ai Paesi
-africani colpiti, Parti della Convenzione. Il trasferimento di tali tecnologie, conoscenze e capacità operative è facilitato dalla cooperazione internazionale.
+capacità operative relative alla desertificazione e/o risorse finanziarie ai Paesi africani colpiti, Parti della Convenzione. Il trasferimento di tali tecnologie, conoscenze
+e capacità operative è facilitato dalla cooperazione internazionale.
 Art. 6
 
 Quadro di pianificazione strategica per uno sviluppo sostenibile
@@ -1922,10 +1834,9 @@ Art. 7
 
 Scadenzario previsto per l’elaborazione dei programmi d’azione
 
-Nell’attesa dell’entrata in vigore della Convenzione, i Paesi Parte africani, in
-cooperazione con altri membri della comunità internazionale, secondo quanto
-conviene, applicano provvisoriamente, nella misura del possibile, le disposizioni
-relative all’elaborazione dei programmi d’azione nazionali, subregionali e regionali.
+Nell’attesa dell’entrata in vigore della Convenzione, i Paesi Parte africani, in cooperazione con altri membri della comunità internazionale, secondo quanto conviene,
+applicano provvisoriamente, nella misura del possibile, le disposizioni relative
+all’elaborazione dei programmi d’azione nazionali, subregionali e regionali.
 
 32
 
@@ -1956,9 +1867,9 @@ attenuare gli effetti della siccità, tenendo conto delle condizioni sociali, ec
 b)
 
 l’identificazione dei fattori che contribuiscono alla desertificazione e/o alla
-siccità, delle risorse e capacità disponibili e necessarie nonché l’elaborazione delle politiche da seguire e delle soluzioni e misure istituzionali e di
-altro tipo necessarie per lottare contro siffatti fenomeni e/o attenuarne gli
-effetti; e
+siccità, delle risorse e capacità disponibili e necessarie nonché l’elaborazione
+delle politiche da seguire e delle soluzioni e misure istituzionali e di altro
+tipo necessarie per lottare contro siffatti fenomeni e/o attenuarne gli effetti; e
 
 c)
 
@@ -1976,12 +1887,13 @@ mediante:
 – lo sviluppo dei mercati per i prodotti agricoli e di allevamento,
 – la creazione di strumenti finanziari adeguati ai bisogni locali,
 – l’incoraggiamento della diversificazione nell’agricoltura e la costituzione di imprese agricole, e
-– lo sviluppo di attività economiche di tipo para-agricolo o non
-agricolo;
+– lo sviluppo di attività economiche di tipo para-agricolo o non agricolo;
 ii) nel migliorare le prospettive a lungo termine delle economie rurali:
 – istituendo misure di sostegno all’investimento produttivo e assicurando l’accesso ai mezzi di produzione,
 – instaurando una politica dei prezzi e una politica fiscale nonché
 pratiche commerciali che favoriscano la crescita economica;
+iii) nel definire e applicare politiche in materia demografica e migratoria
+atte a ridurre la pressione demografica sulle terre;
 
 33
 
@@ -1989,10 +1901,8 @@ pratiche commerciali che favoriscano la crescita economica;
 
 Protezione della natura e del paesaggio
 
-iii) nel definire e applicare politiche in materia demografica e migratoria
-atte a ridurre la pressione demografica sulle terre;
-iv) nel promuovere il ricorso a colture resistenti alla siccità e l’utilizzazione di sistemi integrati d’arido-coltura per assicurare la sicurezza
-alimentare;
+iv) nel promuovere il ricorso a colture resistenti alla siccità e l’utilizzazione
+di sistemi integrati d’arido-coltura per assicurare la sicurezza alimentare;
 
 34
 
@@ -2007,13 +1917,12 @@ comprese:
 – le risorse idriche,
 – la diversità biologica;
 ii) nell’intensificare le campagne di sensibilizzazione del pubblico e di
-educazione ecologica e prevedere una istruzione in questo campo,
-diffondere le conoscenze concernenti le tecniche relative alla gestione
+educazione ecologica e prevedere una istruzione in questo campo, diffondere le conoscenze concernenti le tecniche relative alla gestione
 durevole delle risorse naturali;
 iii) nell’assicurate la valorizzazione e l’utilizzazione razionale di diverse
-fonti energetiche e promuovere fonti d’energia alternative, in particolare l’energia solare, l’energia eolica e il biogas, e prevedere accordi
-particolari per il trasferimento, l’acquisizione e l’adattamento di tecnologie pertinenti, suscettibili di permettere d’alleviare le pressioni
-esercitate sulle risorse naturali fragili;
+fonti energetiche e promuovere fonti d’energia alternative, in particolare l’energia solare, l’energia eolica e il biogas, e prevedere accordi particolari per il trasferimento, l’acquisizione e l’adattamento di tecnologie
+pertinenti, suscettibili di permettere d’alleviare le pressioni esercitate
+sulle risorse naturali fragili;
 
 c)
 
@@ -2023,16 +1932,15 @@ ii) nell’incoraggiare una politica di decentralizzazione attiva avente per
 scopo di trasferire alle autorità locali responsabilità gestionale e potere
 decisionale, di incitare gli enti locali a prendere iniziative e ad assumere
 responsabilità, e di favorire la creazione di strutture locali, e
-iii) nell’adeguare, secondo quanto conviene, il quadro istituzionale e
-normativo in cui s’iscrive la gestione delle risorse naturali affinché le
+iii) nell’adeguare, secondo quanto conviene, il quadro istituzionale e normativo in cui s’iscrive la gestione delle risorse naturali affinché le
 popolazioni locali beneficino della garanzia di occupazione delle terre;
 
 d)
 
 misure per migliorare la conoscenza del fenomeno della desertificazione,
 consistenti:
-i) nel promuovere la ricerca nonché la raccolta, l’elaborazione e lo
-scambio d’informazioni sugli aspetti scientifici, tecnici e socioeconomici della desertificazione,
+i) nel promuovere la ricerca nonché la raccolta, l’elaborazione e lo scambio d’informazioni sugli aspetti scientifici, tecnici e socioeconomici
+della desertificazione,
 ii) nel migliorare i mezzi nazionali di ricerca nonché la raccolta, l’elaborazione, lo scambio e l’analisi d’informazioni, per migliorare la comprensione del fenomeno e metter in pratica i risultati delle analisi, e
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
@@ -2055,49 +1963,42 @@ una gestione più razionale dei soccorsi d’urgenza e dell’aiuto alimentare, 
 derrate alimentari, i sistemi di protezione del bestiame e le infrastrutture
 pubbliche, e promuovere nuovi mezzi d’esistenza nelle zone esposte
 alla siccità,
-iii) nel sorvegliare e valutare il degrado ecologico per fornire, in tempo
-utile, informazioni affidabili sul processo di degrado delle risorse e
-sulla dinamica di tale fenomeno per essere in grado di concepire
-migliori politiche e misure di lotta.
+iii) nel sorvegliare e valutare il degrado ecologico per fornire, in tempo utile, informazioni affidabili sul processo di degrado delle risorse e sulla
+dinamica di tale fenomeno per essere in grado di concepire migliori
+politiche e misure di lotta.
 
 Art. 9
 
 Elaborazione dei programmi d’azione nazionali e definizione
 di criteri di valutazione e di attuazione
 
-Ogni Paese africano colpito, Parte della Convenzione, designa un organo di coordinamento appropriato a cui affidare il ruolo di catalizzatore nell’elaborazione, l’attuazione e la valutazione del suo programma d’azione nazionale. Tenuto conto
-dell’articolo 3, questo organo di coordinamento, secondo quanto conviene:
+Ogni Paese africano colpito, Parte della Convenzione, designa un organo di coordinamento appropriato a cui affidare il ruolo di catalizzatore nell’elaborazione, l’attuazione e la valutazione del suo programma d’azione nazionale. Tenuto conto dell’articolo 3, questo organo di coordinamento, secondo quanto conviene:
 a)
 
 provvede all’identificazione e allo studio delle azioni, aprendo dapprima un
 processo consultativo a livello locale, con la partecipazione delle popolazioni e degli enti locali e con la cooperazione dell’amministrazione locale, dei
-Paesi Parte sviluppati e delle organizzazioni intergovernative e non governative, sulla base di consultazioni iniziali con gli interessati a livello
-nazionale;
+Paesi Parte sviluppati e delle organizzazioni intergovernative e non governative, sulla base di consultazioni iniziali con gli interessati a livello nazionale;
 
 b)
 
 identifica e analizza i vincoli, i bisogni e le lacune che compromettono lo
-sviluppo e l’utilizzazione sostenutile delle terre, raccomanda misure
-concrete per evitare i doppioni traendo pieno profitto dagli sforzi in corso e
-promuove l’attuazione dei risultati;
+sviluppo e l’utilizzazione sostenutile delle terre, raccomanda misure concrete
+per evitare i doppioni traendo pieno profitto dagli sforzi in corso e promuove
+l’attuazione dei risultati;
 
 c)
 
-facilita, concepisce e definisce progetti d’attività basati su approcci interattivi flessibili, destinati ad assicurare una partecipazione attiva delle
-popolazioni delle zone colpite, ridurre gli effetti negativi di tali attività e
-determinare e classificare in ordine di priorità i bisogni in materia
-d’assistenza finanziaria e di cooperazione tecnica;
+facilita, concepisce e definisce progetti d’attività basati su approcci interattivi flessibili, destinati ad assicurare una partecipazione attiva delle popolazioni delle zone colpite, ridurre gli effetti negativi di tali attività e determinare e classificare in ordine di priorità i bisogni in materia d’assistenza
+finanziaria e di cooperazione tecnica;
 
+d)
+
+stabilisce criteri pertinenti, quantificabili e facilmente verificabili, per assicurare l’analisi e la valutazione dei programmi d’azione nazionali, comprendenti misure a breve, medio e lungo termine, e la loro attuazione; e
 35
 
 0.451.1
 
 Protezione della natura e del paesaggio
-
-d)
-
-stabilisce criteri pertinenti, quantificabili e facilmente verificabili, per
-assicurare l’analisi e la valutazione dei programmi d’azione nazionali, comprendenti misure a breve, medio e lungo termine, e la loro attuazione; e
 
 e)
 
@@ -2109,8 +2010,8 @@ Art. 10
 Quadro organizzativo dei programmi d’azione subregionali
 
 1. In applicazione dell’articolo 4 della Convenzione, i Paesi Parte africani cooperano all’elaborazione e all’attuazione di programmi d’azione subregionali per l’Africa
-centrale, l’Africa orientale, l’Africa settentrionale, l’Africa australe e l’Africa
-occidentale e, a questo proposito, possono delegare alle organizzazioni intergovernative subregionali competenti le responsabilità seguenti:
+centrale, l’Africa orientale, l’Africa settentrionale, l’Africa australe e l’Africa occidentale e, a questo proposito, possono delegare alle organizzazioni intergovernative
+subregionali competenti le responsabilità seguenti:
 a)
 
 assumere le funzioni di centri di collegamento per le attività preparatorie e
@@ -2165,17 +2066,16 @@ d)
 
 attività di consolidamento delle capacità, di educazione e di sensibilizzazione del pubblico che sono meglio svolte o sostenute a livello subregionale;
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
-0.451.1
-
 e)
 
 cooperazione scientifica e tecnica, in particolare negli ambiti climatologico,
 meteorologico e idrologico, compresa la costituzione di reti per la raccolta e
-la valutazione di dati, la riunione di informazioni e la sorveglianza dei
-progetti, il coordinamento delle attività di ricerca-sviluppo e la definizione
-di un ordine di priorità in questo campo;
+la valutazione di dati, la riunione di informazioni e la sorveglianza dei progetti, il coordinamento delle attività di ricerca-sviluppo e la definizione di un
+ordine di priorità in questo campo;
+
+Lotta contro la desertificazione – Conv. delle Nazioni Unite
+
+0.451.1
 
 f)
 
@@ -2220,13 +2120,12 @@ a)
 
 sviluppo della cooperazione regionale e coordinamento dei programmi
 d’azione subregionali per pervenire ad un consenso regionale sui principali
-ambiti d’azione, segnatamente mediante consultazioni regolari con le
-organizzazioni subregionali;
+ambiti d’azione, segnatamente mediante consultazioni regolari con le organizzazioni subregionali;
 
 b)
 
-promozione del consolidamento delle capacità, nel quadro delle attività che
-è preferibile svolgere a livello regionale;
+promozione del consolidamento delle capacità, nel quadro delle attività che è
+preferibile svolgere a livello regionale;
 
 c)
 
@@ -2234,20 +2133,19 @@ ricerca, unitamente alla comunità internazionale, di soluzioni ai problemi
 economici e sociali mondiali che incidono sulle zone colpite, tenendo conto
 del paragrafo 2 lettera b) dell’articolo 4 della Convenzione;
 
+d)
+
+promozione dello scambio d’informazioni e di tecniche appropriate, di capacità operative tecniche e di esperienze pertinenti tra i Paesi Parte e le subregioni colpite d’Africa nonché con altre regioni colpite; promozione della
+cooperazione scientifica e tecnica, in particolare negli ambiti climatologico,
+meteorologico e idrologico, e della valorizzazione delle risorse idriche e delle fonti energetiche alternative; coordinamento delle attività di ricerca subre-
+
 37
 
 0.451.1
 
 Protezione della natura e del paesaggio
 
-d)
-
-promozione dello scambio d’informazioni e di tecniche appropriate, di capacità operative tecniche e di esperienze pertinenti tra i Paesi Parte e le subregioni colpite d’Africa nonché con altre regioni colpite; promozione della
-cooperazione scientifica e tecnica, in particolare negli ambiti climatologico,
-meteorologico e idrologico, e della valorizzazione delle risorse idriche e
-delle fonti energetiche alternative; coordinamento delle attività di ricerca
-subregionali e regionali; determinazione delle priorità regionali per la ricerca-sviluppo;
-
+gionali e regionali; determinazione delle priorità regionali per la ricercasviluppo;
 e)
 
 coordinamento delle reti di monitoraggio e di valutazione sistematiche e di
@@ -2255,15 +2153,14 @@ scambio d’informazioni, nonché loro integrazione nelle reti mondiali;
 
 f)
 
-coordinamento e consolidamento dei sistemi subregionali e regionali
-d’allarme precoce e dei piani d’urgenza in caso di siccità.
+coordinamento e consolidamento dei sistemi subregionali e regionali d’allarme precoce e dei piani d’urgenza in caso di siccità.
 
 Art. 14
 
 Risorse finanziarie
 
-1. In applicazione dell’articolo 20 della Convenzione e del paragrafo 2 dell’articolo 4, i Paesi africani colpiti, Parti della Convenzione, si adoperano per garantire
-un quadro macro-economico atto a facilitare la mobilizzazione di risorse finanziarie,
+1. In applicazione dell’articolo 20 della Convenzione e del paragrafo 2 dell’articolo 4, i Paesi africani colpiti, Parti della Convenzione, si adoperano per garantire un
+quadro macro-economico atto a facilitare la mobilizzazione di risorse finanziarie,
 concepiscono politiche e stabiliscono procedure che permettono di devolvere le
 risorse in modo più efficace ai programmi di sviluppo locale, anche per il tramite di
 organizzazioni non governative, secondo quanto conviene.
@@ -2286,27 +2183,25 @@ e tenuto conto della situazione particolare in cui versa tale regione, le Parti 
 e) dell’articolo 21 della Convenzione, segnatamente:
 a)
 
-38
-
 facilitando la creazione di meccanismi, come fondi nazionali per la lotta
-contro la desertificazione, al fine di convogliare le risorse finanziarie a
-livello locale;
-
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+contro la desertificazione, al fine di convogliare le risorse finanziarie a livello locale;
 
 b)
-
-0.451.1
 
 rafforzando i fondi e i meccanismi finanziari esistenti ai livelli subregionale
 e regionale.
 
-2. In ossequio alle disposizioni degli articoli 20 e 21 della Convenzione, le Parti
-che sono parimenti membri degli organi dirigenti delle istituzioni finanziarie
-regionali e subregionali pertinenti, incluse la Banca africana di sviluppo e il Fondo
-africano di sviluppo, incoraggiano gli sforzi miranti a conferire la necessaria priorità
-e attenzione alle attività di queste istituzioni che fanno progredire l’attuazione del
-presente allegato.
+2. In ossequio alle disposizioni degli articoli 20 e 21 della Convenzione, le Parti che
+sono parimenti membri degli organi dirigenti delle istituzioni finanziarie regionali e
+subregionali pertinenti, incluse la Banca africana di sviluppo e il Fondo africano di
+sviluppo, incoraggiano gli sforzi miranti a conferire la necessaria priorità e attenzio38
+
+Lotta contro la desertificazione – Conv. delle Nazioni Unite
+
+0.451.1
+
+ne alle attività di queste istituzioni che fanno progredire l’attuazione del presente
+allegato.
 3. Le Parti razionalizzano, nella misura del possibile, le modalità per convogliare i
 fondi ai Paesi africani colpiti, Parti della Convenzione.
 Art. 16
@@ -2314,13 +2209,14 @@ Art. 16
 Assistenza tecnica e cooperazione
 
 Le Parti s’impegnano, in funzione delle loro rispettive capacità, a razionalizzare
-l’assistenza tecnica fornita ai Paesi Parte africani e la cooperazione con questi
-ultimi, al fine di accrescere l’efficacia dei progetti e dei programmi, provvedendo tra
-l’altro a:
+l’assistenza tecnica fornita ai Paesi Parte africani e la cooperazione con questi ultimi,
+al fine di accrescere l’efficacia dei progetti e dei programmi, provvedendo tra l’altro
+a:
 a)
 
 limitare le spese di appoggio e di sostegno, soprattutto le spese generali; in
-ogni caso, queste spese rappresentano soltanto un’esigua percentuale del costo totale del progetto per ottimizzarne gli effetti;
+ogni caso, queste spese rappresentano soltanto un’esigua percentuale del
+costo totale del progetto per ottimizzarne gli effetti;
 
 b)
 
@@ -2340,8 +2236,8 @@ Trasferimento, acquisizione e adattamento di tecnologie
 ecologicamente razionali e accesso a tali tecnologie
 
 Nel quadro dell’applicazione dell’articolo 18 della Convenzione, relativo al trasferimento, all’acquisizione, all’adattamento e alla definizione di tecnologie, le Parti
-s’impegnano a conferire la priorità ai Paesi Parte africani e, se necessario, a sviluppare con loro nuovi modelli di compartecipazione e di cooperazione per accrescere
-il consolidamento delle capacità nei campi di ricerca e di sviluppo scientifici nonché
+s’impegnano a conferire la priorità ai Paesi Parte africani e, se necessario, a sviluppare con loro nuovi modelli di compartecipazione e di cooperazione per accrescere il
+consolidamento delle capacità nei campi di ricerca e di sviluppo scientifici nonché
 della raccolta e della diffusione dell’informazione per permettere loro di attuare le
 loro strategie miranti a lottare contro la desertificazione e ad attenuare gli effetti
 della siccità.
@@ -2350,8 +2246,11 @@ Art. 18
 Coordinamento e accordi di compartecipazione
 
 1. I Paesi Parte africani coordinano l’elaborazione, la negoziazione e l’attuazione
-dei programmi d’azione nazionali, subregionali e regionali. Possono, secondo
-quanto conviene, associare a questo processo altre Parti e organizzazioni intergovernative e non governative competenti.
+dei programmi d’azione nazionali, subregionali e regionali. Possono, secondo quanto conviene, associare a questo processo altre Parti e organizzazioni intergovernative
+e non governative competenti.
+2. Questo coordinamento ha lo scopo di provvedere affinché la cooperazione tecnica e finanziaria sia effettuata conformemente alla Convenzione e di assicurare la
+continuità necessaria nell’utilizzazione e nella gestione delle risorse.
+3. I Paesi Parte africani organizzano processi consultivi ai livelli nazionale, subregionale e regionale. Tali processi consultivi possono, tra l’altro:
 
 39
 
@@ -2359,25 +2258,17 @@ quanto conviene, associare a questo processo altre Parti e organizzazioni interg
 
 Protezione della natura e del paesaggio
 
-2. Questo coordinamento ha lo scopo di provvedere affinché la cooperazione tecnica e finanziaria sia effettuata conformemente alla Convenzione e di assicurare la
-continuità necessaria nell’utilizzazione e nella gestione delle risorse.
-3. I Paesi Parte africani organizzano processi consultivi ai livelli nazionale, subregionale e regionale. Tali processi consultivi possono, tra l’altro:
 a)
 
-fungere da quadro per la negoziazione e la conclusione di accordi di
-compartecipazione fondati su programmi d’azione nazionali, subregionali e
-regionali; e
+fungere da quadro per la negoziazione e la conclusione di accordi di compartecipazione fondati su programmi d’azione nazionali, subregionali e regionali; e
 
 b)
 
-permettere di precisare i contributi dei Paesi Parte africani e degli altri
-membri dei gruppi consultivi ai programmi, e di definire le priorità e
-d’identificare gli accordi concernenti l’attuazione e i criteri di valutazione,
-nonché i meccanismi di finanziamento per l’attuazione.
+permettere di precisare i contributi dei Paesi Parte africani e degli altri membri dei gruppi consultivi ai programmi, e di definire le priorità e d’identificare gli accordi concernenti l’attuazione e i criteri di valutazione, nonché i
+meccanismi di finanziamento per l’attuazione.
 
 4. Il Segretariato permanente può, su domanda dei Paesi Parte africani e in virtù
-dell’articolo 23 della Convenzione, facilitare la convocazione di tali processi
-consultivi:
+dell’articolo 23 della Convenzione, facilitare la convocazione di tali processi consultivi:
 a)
 
 fornendo consigli sull’organizzazione di accordi consultivi efficaci, traendo
@@ -2390,8 +2281,7 @@ processi di consultazione e incoraggiandole a parteciparvi attivamente; e
 
 c)
 
-fornendo altre informazioni utili per stabilire o migliorare gli accordi
-consultivi.
+fornendo altre informazioni utili per stabilire o migliorare gli accordi consultivi.
 
 5. Gli organi di coordinamento subregionali e regionali, tra l’altro:
 a)
@@ -2410,9 +2300,8 @@ si adoperano per garantire che i Paesi Parte africani comunichino e cooperino ef
 
 6. La partecipazione ai gruppi consultivi è, secondo quanto conviene, aperta ai
 governi, ai gruppi e ai donatori interessati, agli organi, fondi e programmi pertinenti
-del sistema delle Nazioni Unite, alle organizzazioni subregionali e regionali competenti e ai rappresentanti delle organizzazioni non governative competenti. Le
-modalità di gestione e di funzionamento di ogni gruppo consultivo sono stabilite dai
-suoi partecipanti.
+del sistema delle Nazioni Unite, alle organizzazioni subregionali e regionali competenti e ai rappresentanti delle organizzazioni non governative competenti. Le modalità di gestione e di funzionamento di ogni gruppo consultivo sono stabilite dai suoi
+partecipanti.
 7. In applicazione dell’articolo 14 della Convenzione, i Paesi Parte sviluppati sono
 incoraggiati ad instaurare tra loro, di propria iniziativa, un processo informale di
 consultazione e di coordinamento ai livelli nazionale, subregionale e regionale ed a
@@ -2420,34 +2309,30 @@ partecipare, su domanda di un Paese africano colpito, Parte della Convenzione, o
 dell’organizzazione subregionale o regionale competente, ad un processo consultivo
 nazionale, subregionale o regionale avente per scopo di valutare i bisogni in aiuto e
 di rispondervi per facilitare l’attuazione del programma d’azione.
+Art. 19
+
+Disposizioni relative all’assistenza operativa
+
+I Paesi Parte africani ottemperano al presente allegato, conformemente alla Convenzione, mediante:
 
 40
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
-Art. 19
-
 0.451.1
 
-Disposizioni relative all’assistenza operativa
-
-I Paesi Parte africani ottemperano al presente allegato, conformemente alla Convenzione, mediante:
 a)
 
-a livello nazionale, un meccanismo la cui composizione dovrebbe essere
-stabilita da ogni Paese africano colpito, Parte della Convenzione, e che
-comprenda rappresentanti degli enti locali e dipenda dall’organo nazionale
-di coordinamento di cui all’articolo 9;
+a livello nazionale, un meccanismo la cui composizione dovrebbe essere stabilita da ogni Paese africano colpito, Parte della Convenzione, e che comprenda rappresentanti degli enti locali e dipenda dall’organo nazionale di
+coordinamento di cui all’articolo 9;
 
 b)
 
-a livello subregionale, un comitato consultivo scientifico e tecnico pluridisciplinare, la cui composizione e le cui modalità di funzionamento sono
-stabilite dalla subregione interessata; e
+a livello subregionale, un comitato consultivo scientifico e tecnico pluridisciplinare, la cui composizione e le cui modalità di funzionamento sono stabilite dalla subregione interessata; e
 
 c)
 
-a livello regionale, meccanismi definiti conformemente alle disposizioni
-pertinenti del Trattato che istituisce la Comunità economica africana e di un
+a livello regionale, meccanismi definiti conformemente alle disposizioni pertinenti del Trattato che istituisce la Comunità economica africana e di un
 comitato africano consultivo scientifico e tecnico.
 
 41
@@ -2475,8 +2360,7 @@ prendono in considerazione, secondo quanto conviene, le particolarità seguenti 
 si applicano a livelli differenti ai Paesi colpiti Parte della regione:
 a)
 
-la forte proporzione di zone colpite, o suscettibili di essere colpite, sul territorio di questo Paese, e la grande diversità di queste zone per quanto
-concerne il clima, la topografia, lo sfruttamento del suolo e i sistemi socioeconomici;
+la forte proporzione di zone colpite, o suscettibili di essere colpite, sul territorio di questo Paese, e la grande diversità di queste zone per quanto concerne il clima, la topografia, lo sfruttamento del suolo e i sistemi socioeconomici;
 
 b)
 
@@ -2484,19 +2368,18 @@ una pesante pressione sulle risorse naturali per garantire la sussistenza;
 
 c)
 
-l’esistenza di sistemi di produzione direttamente legati ad una povertà
-generalizzata, che provocano un degrado delle terre ed esauriscono le già
-scarse risorse idriche;
+l’esistenza di sistemi di produzione direttamente legati ad una povertà generalizzata, che provocano un degrado delle terre ed esauriscono le già scarse
+risorse idriche;
 
 d)
 
-le conseguenze importanti della situazione dell’economia mondiale e di
-problemi sociali come la povertà, le precarie condizioni di salute e di alimentazione, l’assenza di sicurezza alimentare, le migrazioni, le persone dislocate e la dinamica demografica;
+le conseguenze importanti della situazione dell’economia mondiale e di problemi sociali come la povertà, le precarie condizioni di salute e di alimentazione, l’assenza di sicurezza alimentare, le migrazioni, le persone dislocate e
+la dinamica demografica;
 
 e)
 
-la capacità crescente ma ancora insufficiente di questi Paesi di fronte ai
-problemi di desertificazione e di siccità a livello nazionale, nonché del quadro istituzionale di cui dispongono;
+la capacità crescente ma ancora insufficiente di questi Paesi di fronte ai problemi di desertificazione e di siccità a livello nazionale, nonché del quadro
+istituzionale di cui dispongono;
 
 f)
 
@@ -2510,9 +2393,8 @@ Quadro dei programmi d’azione nazionali
 1. I programmi d’azione nazionali si iscrivono nel quadro più ampio delle politiche
 nazionali di sviluppo sostenibile elaborate dai Paesi Parte colpiti della regione,
 2. I Paesi Parte colpiti elaborano, secondo quanto conviene, programmi d’azione
-nazionali in virtù degli articoli 9–11 della Convenzione, prestando attenzione
-speciale al paragrafo 2 lettera f ) dell’articolo 10. Se del caso, su domanda del Paese
-Parte colpito interessato, organismi di cooperazione bilaterali e multilaterali possono
+nazionali in virtù degli articoli 9–11 della Convenzione, prestando attenzione speciale al paragrafo 2 lettera f ) dell’articolo 10. Se del caso, su domanda del Paese Parte
+colpito interessato, organismi di cooperazione bilaterali e multilaterali possono
 essere associati a questo processo.
 
 42
@@ -2526,8 +2408,7 @@ Art. 4
 Programmi d’azione nazionali
 
 1. Per elaborare ed attuare programmi d’azione nazionali, i Paesi Parte colpiti della
-regione possono, tra l’altro, secondo quanto conviene e in funzione della loro
-propria situazione e delle loro proprie politiche:
+regione possono, tra l’altro, secondo quanto conviene e in funzione della loro propria situazione e delle loro proprie politiche:
 a)
 
 designare organi appropriati incaricati di elaborare, coordinare ed eseguire i
@@ -2537,14 +2418,12 @@ b)
 
 associare le popolazioni colpite, compresi gli enti locali, all’elaborazione, al
 coordinamento e all’attuazione dei loro programmi d’azione grazie ad un
-processo di consultazione svolto localmente, con la cooperazione delle
-autorità locali e di organizzazioni nazionali e non governative competenti;
+processo di consultazione svolto localmente, con la cooperazione delle autorità locali e di organizzazioni nazionali e non governative competenti;
 
 c)
 
-studiare lo stato dell’ambiente nelle zone colpite al fine di analizzare le
-cause e le conseguenze della desertificazione e di determinare i campi
-d’azione prioritari;
+studiare lo stato dell’ambiente nelle zone colpite al fine di analizzare le cause e le conseguenze della desertificazione e di determinare i campi d’azione
+prioritari;
 
 d)
 
@@ -2554,8 +2433,7 @@ da prevedere nei loro programmi d’azione;
 
 e)
 
-elaborare programmi tecnici e finanziari fondandosi sulle informazioni
-ottenute grazie alle attività di cui alle lettere a)–d);
+elaborare programmi tecnici e finanziari fondandosi sulle informazioni ottenute grazie alle attività di cui alle lettere a)–d);
 
 f)
 
@@ -2584,14 +2462,12 @@ internazionale comprendente risorse finanziarie e tecniche.
 generale da applicare nel quadro dei programmi d’azione nazionali lascia ampiamente posto ai programmi integrati di sviluppo locale per le zone colpite poggianti
 su meccanismi partecipativi e sull’integrazione di strategie d’eliminazione della
 povertà nelle iniziative miranti a lottare contro la desertificazione e ad attenuare gli
-effetti della siccità. Le misure settoriali previste nei programmi d’azione sono
-classificate per campo prioritario tenendo conto della grande diversità delle zone
-colpite della regione di cui alla lettera a) dell’articolo 2.
+effetti della siccità. Le misure settoriali previste nei programmi d’azione sono classificate per campo prioritario tenendo conto della grande diversità delle zone colpite
+della regione di cui alla lettera a) dell’articolo 2.
 
 43
 
 0.451.1
-
 Art. 5
 
 Protezione della natura e del paesaggio
@@ -2600,10 +2476,8 @@ Programmi d’azione subregionali e comuni
 
 1. In applicazione dell’articolo 11 della Convenzione, i Paesi colpiti dell’Asia, Parti
 della Convenzione, possono convenire di comune intesa di tenere consultazioni e di
-cooperare con altre Parti, secondo quanto conviene, per elaborare ed eseguire
-programmi d’azione subregionali o comuni, secondo quanto conviene, al fine di
-completare i programmi d’azione nazionali e rendere più efficace la loro attuazione.
-In ognuno di questi casi, le Parti interessate possono convenire congiuntamente di
+cooperare con altre Parti, secondo quanto conviene, per elaborare ed eseguire programmi d’azione subregionali o comuni, secondo quanto conviene, al fine di completare i programmi d’azione nazionali e rendere più efficace la loro attuazione. In
+ognuno di questi casi, le Parti interessate possono convenire congiuntamente di
 affidare ad organizzazioni subregionali, comprese quelle bilaterali o nazionali, o ad
 istituzioni specializzate subregionali o nazionali, responsabilità concernenti l’elaborazione, il coordinamento e l’attuazione dei programmi. Queste organizzazioni o
 istituzioni possono anche svolgere funzione di collegamento essendo incaricate della
@@ -2639,16 +2513,14 @@ bilaterali e/o multilaterali appropriati per sostenere i programmi.
 comuni decisi per gestire in modo durevole le risorse naturali transfrontaliere che
 hanno un nesso con la desertificazione, priorità concernenti il coordinamento e altre
 attività nell’ambito del rafforzamento delle capacità, della cooperazione scientifica e
-tecnica, in particolare dei sistemi d’allarme precoce di siccità e meccanismi di
-riunione dell’informazione, nonché mezzi per consolidare le organizzazioni o istituzioni subregionali e di altro tipo.
+tecnica, in particolare dei sistemi d’allarme precoce di siccità e meccanismi di riunione dell’informazione, nonché mezzi per consolidare le organizzazioni o istituzioni
+subregionali e di altro tipo.
 Art. 6
 
 Attività regionali
 
-Nel quadro delle attività regionali intese a consolidare i programmi d’azione
-subregionali o comuni, si possono prevedere tra l’altro misure atte a rinforzare le
-istituzioni e i meccanismi di coordinamento e di cooperazione ai livelli nazionale,
-subregionale e regionale e a favorire l’attuazione degli articoli 16–19 della Convenzione. Queste attività possono anche consistere nel:
+Nel quadro delle attività regionali intese a consolidare i programmi d’azione subregionali o comuni, si possono prevedere tra l’altro misure atte a rinforzare le istituzioni e i meccanismi di coordinamento e di cooperazione ai livelli nazionale, subregionale e regionale e a favorire l’attuazione degli articoli 16–19 della Convenzione.
+Queste attività possono anche consistere nel:
 
 44
 
@@ -2667,15 +2539,13 @@ nonché di tecnologie e capacità operative tradizionali e locali e nell’incor
 
 c)
 
-valutare i bisogni per quanto concerne il trasferimento di tecnologia e
-promuovere l’adattamento e l’utilizzazione di quest’ultima; e
+valutare i bisogni per quanto concerne il trasferimento di tecnologia e promuovere l’adattamento e l’utilizzazione di quest’ultima; e
 
 d)
 
 incoraggiare i programmi di sensibilizzazione del pubblico e promuovere il
-rafforzamento delle capacità a tutti i livelli intensificando le attività di
-formazione e di ricerca-sviluppo e instaurando sistemi adeguati per mettere
-in valore le risorse umane.
+rafforzamento delle capacità a tutti i livelli intensificando le attività di formazione e di ricerca-sviluppo e instaurando sistemi adeguati per mettere in
+valore le risorse umane.
 
 Art. 7
 
@@ -2690,14 +2560,12 @@ Paesi Parte colpiti della regione, operando individualmente o collettivamente:
 a)
 
 adottano debite misure per razionalizzare e consolidare i meccanismi di
-finanziamento che fanno capo ad investimenti pubblici e privati per pervenire a risultati concreti nelle azioni di lotta contro la desertificazione e di
-attenuazione degli effetti della siccità;
+finanziamento che fanno capo ad investimenti pubblici e privati per pervenire a risultati concreti nelle azioni di lotta contro la desertificazione e di attenuazione degli effetti della siccità;
 
 b)
 
-determinano i bisogni nell’ambito della cooperazione internazionale, in
-particolare in materia finanziaria, tecnica e tecnologica, per sostenere gli
-sforzi profusi a livello nazionale; e
+determinano i bisogni nell’ambito della cooperazione internazionale, in particolare in materia finanziaria, tecnica e tecnologica, per sostenere gli sforzi
+profusi a livello nazionale; e
 
 c)
 
@@ -2743,9 +2611,10 @@ assistenza operativa e valutazione dell’attuazione dei programmi d’azione.
 
 2. I Paesi Parte colpiti, operando mediante organi appropriati designati in virtù del
 paragrafo 1 lettera a) dell’articolo 4, e le altre Parti della regione possono pure,
-secondo quanto conviene, tenere consultazioni e garantire un coordinamento
-concernente i programmi d’azione nazionali, subregionali e comuni. Possono associare a tale processo, secondo quanto conviene, altre Parti e organizzazioni intergovernative e non governative competenti. Questo coordinamento mira tra l’altro a
-giungere alla conclusione di un accordo sulle possibilità di cooperazione internazionale conformemente agli articoli 20 e 21 della Convenzione, a rafforzare la cooperazione tecnica e a destinare le risorse in modo che siano utilizzate efficacemente,
+secondo quanto conviene, tenere consultazioni e garantire un coordinamento concernente i programmi d’azione nazionali, subregionali e comuni. Possono associare
+a tale processo, secondo quanto conviene, altre Parti e organizzazioni intergovernative e non governative competenti. Questo coordinamento mira tra l’altro a giungere
+alla conclusione di un accordo sulle possibilità di cooperazione internazionale conformemente agli articoli 20 e 21 della Convenzione, a rafforzare la cooperazione
+tecnica e a destinare le risorse in modo che siano utilizzate efficacemente,
 3. I Paesi Parte colpiti della regione organizzano periodicamente riunioni di coordinamento e il Segretariato permanente può, a loro richiesta, in virtù dell’articolo 23
 della Convenzione, facilitare la convocazione di tali riunioni di coordinamento:
 
@@ -2789,26 +2658,20 @@ a)
 l’esistenza di vaste distese vulnerabili e gravemente colpite dalla desertificazione e/o dalla siccità che presentano caratteristiche eterogenee dipendenti
 dal luogo dove si producono tali fenomeni; questo processo cumulativo
 vieppiù marcato ha effetti sociali, culturali, economici e ambientali negativi
-la cui gravita è accentuata dal fatto che dal profilo della diversità biologica
-le risorse della regione figurano tra le più importanti del mondo;
+la cui gravita è accentuata dal fatto che dal profilo della diversità biologica le
+risorse della regione figurano tra le più importanti del mondo;
 
 b)
 
-il ricorso frequente nelle zone colpite a pratiche incompatibili con uno
-sviluppo sostenibile viste le interazioni complesse tra i fattori fisici, biologici, politici, sociali, culturali ed economici, compresi fattori economici internazionali come l’indebitamento esterno, il deterioramento dei termini di
-scambio e le pratiche commerciali che hanno ripercussioni sui mercati dei
-prodotti dell’agricoltura, della pesca e della silvicoltura; e
+il ricorso frequente nelle zone colpite a pratiche incompatibili con uno sviluppo sostenibile viste le interazioni complesse tra i fattori fisici, biologici,
+politici, sociali, culturali ed economici, compresi fattori economici internazionali come l’indebitamento esterno, il deterioramento dei termini di scambio e le pratiche commerciali che hanno ripercussioni sui mercati dei prodotti dell’agricoltura, della pesca e della silvicoltura; e
 
 c)
 
-una nettissima riduzione della produttività degli ecosistemi che è la
-principale conseguenza della desertificazione e della siccità e che si traduce
-in un calo di rendimento nell’agricoltura, nell’allevamento e nella silvicoltura, nonché in una diminuzione della diversità biologica; dal punto di vista
-sociale ne risultano fenomeni di impoverimento, fenomeni migratori,
-spostamenti interni di popolazione e un deterioramento della qualità della
-vita; di conseguenza la regione dovrà affrontare in modo integrato i problemi della desertificazione e della siccità incoraggiando modi di sviluppo
-soste-nibili conformi alla realtà ambientale, economica e sociale di ogni
-Paese.
+una nettissima riduzione della produttività degli ecosistemi che è la principale conseguenza della desertificazione e della siccità e che si traduce in
+un calo di rendimento nell’agricoltura, nell’allevamento e nella silvicoltura,
+nonché in una diminuzione della diversità biologica; dal punto di vista sociale ne risultano fenomeni di impoverimento, fenomeni migratori, spostamenti
+interni di popolazione e un deterioramento della qualità della vita; di conseguenza la regione dovrà affrontare in modo integrato i problemi della desertificazione e della siccità incoraggiando modi di sviluppo soste-nibili conformi alla realtà ambientale, economica e sociale di ogni Paese.
 
 Art. 3
 
@@ -2816,9 +2679,8 @@ Programmi d’azione
 
 1. Conformemente alla Convenzione, in particolare ai suoi articoli 9–11, e alla loro
 politica nazionale di sviluppo, i Paesi Parte colpiti della regione elaborano ed eseguono, secondo quanto conviene, programmi d’azione nazionali destinati a lottare
-contro la desertificazione e ad attenuare gli effetti della siccità che sono parte
-integrante della loro politica di sviluppo sostenibile. I programmi subregionali e
-regionali possono essere elaborati ed eseguiti in funzione dei bisogni della regione.
+contro la desertificazione e ad attenuare gli effetti della siccità che sono parte integrante della loro politica di sviluppo sostenibile. I programmi subregionali e regionali possono essere elaborati ed eseguiti in funzione dei bisogni della regione.
+
 47
 
 0.451.1
@@ -2832,21 +2694,20 @@ Art. 4
 
 Contenuto dei programmi d’azione nazionali
 
-A seconda della loro rispettiva situazione, i Paesi Parte colpiti della regione
-possono, tra l’altro, prevedere nel quadro dell’elaborazione delle loro strategie nazionali di lotta contro la desertificazione e di attenuazione degli effetti della siccità
-in applicazione dell’articolo 5 della Convenzione, i campi d’attività seguenti:
+A seconda della loro rispettiva situazione, i Paesi Parte colpiti della regione possono,
+tra l’altro, prevedere nel quadro dell’elaborazione delle loro strategie nazionali di
+lotta contro la desertificazione e di attenuazione degli effetti della siccità in applicazione dell’articolo 5 della Convenzione, i campi d’attività seguenti:
 
 48
 
 a)
 
-l’accrescimento delle capacità, l’educazione e la sensibilizzazione del
-pubblico, la cooperazione tecnica, scientifica e tecnologica, nonché le risorse e i meccanismi finanziari;
+l’accrescimento delle capacità, l’educazione e la sensibilizzazione del pubblico, la cooperazione tecnica, scientifica e tecnologica, nonché le risorse e i
+meccanismi finanziari;
 
 b)
 
-l’eliminazione della povertà e il miglioramento della qualità della vita
-umana;
+l’eliminazione della povertà e il miglioramento della qualità della vita umana;
 
 c)
 
@@ -2874,8 +2735,7 @@ siccità;
 h)
 
 il consolidamento e/o la creazione nelle regioni esposte alla desertificazione
-e dalla siccità di sistemi d’informazione, di valutazione e di assistenza
-operativa nonché di allarme precoce tenendo conto dei fattori climatologici,
+e dalla siccità di sistemi d’informazione, di valutazione e di assistenza operativa nonché di allarme precoce tenendo conto dei fattori climatologici,
 meteorologici, idrologici, biologici, pedologici, economici e sociali;
 
 i)
@@ -2885,8 +2745,7 @@ energetiche, compresa la promozione di energie sostitutive;
 
 j)
 
-la conservazione e l’utilizzazione sostenibile della diversità biologica,
-conformemente alle disposizioni della Convenzione sulla diversità biologica;
+la conservazione e l’utilizzazione sostenibile della diversità biologica, conformemente alle disposizioni della Convenzione sulla diversità biologica;
 
 k)
 
@@ -2894,10 +2753,8 @@ la considerazione degli aspetti demografici in rapporto con la desertificazione 
 
 1)
 
-la creazione o il consolidamento dei quadri istituzionali e giuridici che
-permettano di applicare la Convenzione e intesi, tra l’altro, a decentralizzare
-le strutture e le funzioni amministrative legate alla desertificazione e alla
-siccità, con la partecipazione delle comunità colpite e della società in generale.
+la creazione o il consolidamento dei quadri istituzionali e giuridici che permettano di applicare la Convenzione e intesi, tra l’altro, a decentralizzare le
+strutture e le funzioni amministrative legate alla desertificazione e alla siccità, con la partecipazione delle comunità colpite e della società in generale.
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
@@ -2931,16 +2788,15 @@ determinano i bisogni in materia di trasferimento di tecnologia; e
 
 e)
 
-operano a favore della definizione, dell’adattamento, dell’adozione e del
-trasferimento di nuove tecnologie ecologicamente razionali.
+operano a favore della definizione, dell’adattamento, dell’adozione e del trasferimento di nuove tecnologie ecologicamente razionali.
 
 Art. 6
 
 Risorse e meccanismi finanziari
 
 Conformemente alla Convenzione, in particolare ai suoi articoli 20 e 21, nel quadro
-del meccanismo di coordinamento previsto dall’articolo 7 e in conformità con le
-loro politiche di sviluppo nazionale, i Paesi Parte colpiti della regione, operando individualmente o collettivamente:
+del meccanismo di coordinamento previsto dall’articolo 7 e in conformità con le loro
+politiche di sviluppo nazionale, i Paesi Parte colpiti della regione, operando individualmente o collettivamente:
 a)
 
 adottano le misure per razionalizzare e rafforzare i meccanismi di finanziamento che fanno capo ad investimenti pubblici e privati al fine di giungere a
@@ -3000,13 +2856,11 @@ coordinamento e incoraggiandole a parteciparvi attivamente; e
 
 c)
 
-fornendo altre informazioni utili per stabilire o migliorare i processi di
-coordinamento.
-
-0.451.1
+fornendo altre informazioni utili per stabilire o migliorare i processi di coordinamento.
 
 Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
+0.451.1
 Allegato IV
 
 Allegato concernente l’attuazione a livello regionale
@@ -3026,13 +2880,12 @@ Le particolarità della regione del Mediterraneo settentrionale di cui all’art
 sono segnatamente le seguenti:
 a)
 
-condizioni climatiche semi-aride che colpiscono vaste distese, siccità
-stagionali, assai grande variabilità del regime pluviometrico e piogge improvvise e molto violente;
+condizioni climatiche semi-aride che colpiscono vaste distese, siccità stagionali, assai grande variabilità del regime pluviometrico e piogge improvvise e
+molto violente;
 
 b)
 
-suoli poveri e sensibili all’erosione, soggetti alla formazione di croste
-superficiali;
+suoli poveri e sensibili all’erosione, soggetti alla formazione di croste superficiali;
 
 c)
 
@@ -3040,8 +2893,7 @@ un rilievo eterogeneo comportante forti pendii e paesaggi molto variati;
 
 d)
 
-perdite importanti della copertura forestale dovute a ripetuti incendi di
-foresta;
+perdite importanti della copertura forestale dovute a ripetuti incendi di foresta;
 
 e)
 
@@ -3074,7 +2926,6 @@ del paragrafo 2 lettera f) dell’articolo 10 della Convenzione.
 51
 
 0.451.1
-
 Art. 4
 
 Protezione della natura e del paesaggio
@@ -3098,26 +2949,21 @@ suo programma;
 b)
 
 associare le popolazioni colpite, compresi gli enti locali, all’elaborazione, al
-coordinamento e all’attuazione del programma grazie ad un processo di
-consultazione svolto localmente, in collaborazione con le autorità locali ed
+coordinamento e all’attuazione del programma grazie ad un processo di consultazione svolto localmente, in collaborazione con le autorità locali ed
 organizzazioni non governative competenti;
 
 c)
 
-studiare lo stato dell’ambiente nelle zone colpite al fine di analizzare le
-cause e le conseguenze della desertificazione e determinare gli ambiti di
-azione prioritari;
+studiare lo stato dell’ambiente nelle zone colpite al fine di analizzare le cause e le conseguenze della desertificazione e determinare gli ambiti di azione
+prioritari;
 
 d)
 
-valutare, con la partecipazione delle popolazioni colpite, i programmi
-anteriori e in corso per concepire una strategia ed elaborare le attività da
-prevedere nel programma d’azione;
+valutare, con la partecipazione delle popolazioni colpite, i programmi anteriori e in corso per concepire una strategia ed elaborare le attività da prevedere nel programma d’azione;
 
 e)
 
-stabilire programmi tecnici e finanziari fondandosi sulle informazioni
-raccolte mediante le attività di cui alle lettere a)–d); e
+stabilire programmi tecnici e finanziari fondandosi sulle informazioni raccolte mediante le attività di cui alle lettere a)–d); e
 
 f)
 
@@ -3138,8 +2984,8 @@ gli ambiti legislativo, istituzionale e amministrativo;
 
 b)
 
-i metodi d’utilizzazione delle terre, la gestione delle risorse idriche, la
-conservazione del suolo, il genio forestale, le attività agricole e la sistemazione dei pascoli e dei percorsi;
+i metodi d’utilizzazione delle terre, la gestione delle risorse idriche, la conservazione del suolo, il genio forestale, le attività agricole e la sistemazione
+dei pascoli e dei percorsi;
 
 c)
 
@@ -3168,20 +3014,18 @@ Programmi d’azione subregionali, regionali e congiunti
 
 1. I Paesi Parte colpiti della regione possono, conformemente all’articolo 11 della
 Convenzione, elaborare ed eseguire un programma d’azione subregionale e/o regionale destinato a completare i programmi d’azione nazionali e a renderli più efficaci.
-Due o più Parti della subregione possono pure convenire l’elaborazione di un
-programma d’azione congiunto.
+Due o più Parti della subregione possono pure convenire l’elaborazione di un programma d’azione congiunto.
 2. Le disposizioni degli articoli 5 e 6 si applicano mutatis mutandis all’elaborazione
 e all’attuazione dei programmi d’azione subregionali, regionali e congiunti. Questi
 programmi devono inoltre comportare attività di ricerca e sviluppo concernenti
 determinati ecosistemi nelle zone colpite.
-3. Per elaborare e attuare i programmi d’azione subregionali, regionali o congiunti,
-i Paesi Parte colpiti della regione devono, secondo quanto conviene:
+3. Per elaborare e attuare i programmi d’azione subregionali, regionali o congiunti, i
+Paesi Parte colpiti della regione devono, secondo quanto conviene:
 a)
 
 definire, in collaborazione con le istituzioni nazionali, gli obiettivi nazionali
 in materia di lotta contro la desertificazione che fossero già agevolmente
-conseguibili con questi programmi, nonché le attività che questi ultimi
-permetterebbero di svolgere in modo efficace;
+conseguibili con questi programmi, nonché le attività che questi ultimi permetterebbero di svolgere in modo efficace;
 
 b)
 
@@ -3199,9 +3043,9 @@ congiunti
 
 I Paesi Parte colpiti che elaborano un programma d’azione subregionale, regionale o
 congiunto possono istituire un comitato di coordinamento composto di rappresentanti di ogni Paese Parte colpito al fine di esaminare i progressi della lotta contro la
-desertificazione, di armonizzare i programmi d’azione nazionali, di formulare
-raccomandazioni ai differenti stadi dell’elaborazione e dell’attuazione dei programmi subregionali, regionali o congiunti, e di servire quale centro di collegamento per
-il coordinamento e la promozione della cooperazione tecnica in applicazione degli
+desertificazione, di armonizzare i programmi d’azione nazionali, di formulare raccomandazioni ai differenti stadi dell’elaborazione e dell’attuazione dei programmi
+subregionali, regionali o congiunti, e di servire quale centro di collegamento per il
+coordinamento e la promozione della cooperazione tecnica in applicazione degli
 articoli 16–19 della Convenzione.
 Art. 9
 
@@ -3222,7 +3066,7 @@ settentrionale.
 
 Protezione della natura e del paesaggio
 
-Campo di applicazione della Convenzione il 6 gennaio 2003
+Campo di applicazione il 2 settembre 20076
 Stati partecipanti
 
 Ratifica
@@ -3248,7 +3092,9 @@ Belarus
 Belgio
 Belize
 Benin
+Bhutan
 Bolivia
+Bosnia ed Erzegovina
 Botswana
 Brasile
 Brunei
@@ -3259,18 +3105,13 @@ Cambogia
 Camerun
 Canada
 Capo Verde
-CE / CEE / UE*
+CE/CEE/UE*
 Ciad
+Cile
 Cina
 Cipro
 Colombia
 Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Côte d’Ivoire
-Croazia
 
 1° novembre
 27 aprile
@@ -3292,7 +3133,9 @@ Croazia
 30 giugno
 23 luglio
 29 agosto
+20 agosto
 1° agosto
+26 agosto
 11 settembre
 25 giugno
 4 dicembre
@@ -3305,16 +3148,13 @@ Croazia
 8 maggio
 26 marzo
 27 settembre
+11 novembre
 18 febbraio
 29 marzo
 8 giugno
 3 marzo
-12 luglio
-12 settembre
-17 agosto
-5 gennaio
-4 marzo
-6 ottobre
+
+6
 
 54
 
@@ -3340,7 +3180,9 @@ Entrata in vigore
 1997 A
 1998 A
 1996
+2003 A
 1996
+2002 A
 1996
 1997
 2002 A
@@ -3354,15 +3196,10 @@ Entrata in vigore
 1998
 1996
 1997
+1997
 2000 A
 1999
 1998
-1999
-1997
-1999
-1998
-1997
-2000
 
 26 dicembre
 26 luglio
@@ -3384,7 +3221,9 @@ Entrata in vigore
 28 settembre
 21 ottobre
 26 dicembre
+18 novembre
 26 dicembre
+24 novembre
 26 dicembre
 23 settembre
 4 marzo
@@ -3397,16 +3236,14 @@ Entrata in vigore
 26 dicembre
 24 giugno
 26 dicembre
+9 marzo
 19 maggio
 27 giugno
 6 settembre
 1° giugno
-10 ottobre
-11 dicembre
-15 novembre
-5 aprile
-2 giugno
-4 gennaio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1996
 2000
@@ -3428,7 +3265,9 @@ Entrata in vigore
 1997
 1998
 1996
+2003
 1996
+2002
 1996
 1997
 2003
@@ -3441,16 +3280,11 @@ Entrata in vigore
 1996
 1998
 1996
+1998
 1997
 2000
 1999
 1998
-1999
-1997
-1999
-1998
-1997
-2001
 
 0.451.1
 
@@ -3461,8 +3295,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
+Croazia
 Cuba
 Danimarca
+Dominica
 Ecuador
 Egitto
 El Salvador
@@ -3478,6 +3320,7 @@ Gambia
 Georgia
 Germania
 Ghana
+Giamaica
 Giappone
 Gibuti
 Giordania
@@ -3497,19 +3340,17 @@ Irlanda
 Islanda
 Isole Cook
 Israele
-Italia
-Kasakstan
-Kenya
-Kirghizistan
-Kiribati
-Kuwait*
-Laos
-Lesotho
-Lettonia
-Libano
 
+12 luglio
+12 settembre
+29 dicembre
+17 agosto
+5 gennaio
+4 marzo
+6 ottobre
 13 marzo
 22 dicembre
+8 dicembre
 6 settembre
 7 luglio
 27 giugno
@@ -3525,6 +3366,7 @@ Libano
 23 luglio
 10 luglio
 27 dicembre
+12 novembre
 11 settembre
 12 giugno
 21 ottobre
@@ -3544,21 +3386,19 @@ Libano
 3 giugno
 21 agosto
 26 marzo
-23 giugno
-9 luglio
-24 giugno
-19 settembre
-8 settembre
-27 giugno
-20 settembre
-12 settembre
-21 ottobre
-16 maggio
 
 Entrata in vigore
 
+1999
+1997
+2003 A
+1999
+1998
+1997
+2000
 1997
 1995
+1997 A
 1995
 1995
 1997 A
@@ -3574,6 +3414,7 @@ Entrata in vigore
 1999
 1996
 1996
+1997 A
 1998
 1997
 1996
@@ -3592,20 +3433,18 @@ Entrata in vigore
 1997
 1997 A
 1998 A
-1996
-1997
-1997
-1997
-1997 A
-1998 A
-1997
-1996
-1995
-2002 A
 1996
 
+10 ottobre
+11 dicembre
+28 marzo
+15 novembre
+5 aprile
+2 giugno
+4 gennaio
 11 giugno
 26 dicembre
+8 marzo
 26 dicembre
 26 dicembre
 25 settembre
@@ -3621,6 +3460,7 @@ Entrata in vigore
 21 ottobre
 26 dicembre
 27 marzo
+10 marzo
 10 dicembre
 10 settembre
 19 gennaio
@@ -3640,19 +3480,17 @@ Entrata in vigore
 1° settembre
 19 novembre
 26 dicembre
-21 settembre
-7 ottobre
-22 settembre
-18 dicembre
-7 dicembre
-25 settembre
-26 dicembre
-26 dicembre
-19 gennaio
-26 dicembre
 
+1999
+1997
+2004
+1999
+1998
+1997
+2001
 1997
 1996
+1998
 1996
 1996
 1997
@@ -3669,6 +3507,7 @@ Entrata in vigore
 1996
 1997
 1998
+1998
 1997
 1997
 1997
@@ -3686,16 +3525,6 @@ Entrata in vigore
 1997
 1997
 1998
-1996
-1997
-1997
-1997
-1997
-1998
-1997
-1996
-1996
-2003
 1996
 55
 
@@ -3708,9 +3537,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Italia
+Kasakstan
+Kenya
+Kirghizistan
+Kiribati
+Kuwait*
+Laos
+Lesotho
+Lettonia
+Libano
 Liberia
 Libia
 Liechtenstein
+Lituania
 Lussemburgo
 Macedonia
 Madagascar
@@ -3728,6 +3568,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -3741,19 +3582,21 @@ Norvegia
 Nuova Zelanda* a
 Oman
 Paesi Bassi* b
-Pakistan
-Palau
-Panama
-Papua-Nuova Guinea
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
 
+23 giugno
+9 luglio
+24 giugno
+19 settembre
+8 settembre
+27 giugno
+20 settembre
+12 settembre
+21 ottobre
+16 maggio
 2 marzo
 22 luglio
 29 dicembre
+25 luglio
 4 febbraio
 6 marzo
 25 giugno
@@ -3771,6 +3614,7 @@ Qatar
 10 marzo
 5 marzo
 3 settembre
+4 giugno
 13 marzo
 2 gennaio
 16 maggio
@@ -3784,23 +3628,25 @@ Qatar
 7 settembre
 23 luglio
 27 giugno
-24 febbraio
-15 giugno
-4 aprile
-6 dicembre
-15 gennaio
-9 novembre
-14 novembre
-1° aprile
-15 marzo
 
 56
 
 Entrata in vigore
 
+1997
+1997
+1997
+1997 A
+1998 A
+1997
+1996
+1995
+2002 A
+1996
 1998 A
 1996
 1999 A
+2003 A
 1997
 2002 A
 1997
@@ -3818,6 +3664,7 @@ Entrata in vigore
 1999 A
 1999 A
 1996
+2007 A
 1997
 1997 A
 1997
@@ -3831,19 +3678,21 @@ Entrata in vigore
 2000 A
 1996 A
 1995
-1997
-1999 A
-1996
-2000 A
-1997
-1995
-2001 A
-1996
-1999 A
 
+21 settembre
+7 ottobre
+22 settembre
+18 dicembre
+7 dicembre
+25 settembre
+26 dicembre
+26 dicembre
+19 gennaio
+26 dicembre
 31 maggio
 26 dicembre
 28 marzo
+23 ottobre
 5 maggio
 4 giugno
 23 settembre
@@ -3861,6 +3710,7 @@ Entrata in vigore
 8 giugno
 3 giugno
 26 dicembre
+2 settembre
 11 giugno
 2 aprile
 14 agosto
@@ -3874,19 +3724,21 @@ Entrata in vigore
 6 dicembre
 26 dicembre
 26 dicembre
-25 maggio
-13 settembre
-26 dicembre
-6 marzo
-15 aprile
-26 dicembre
-12 febbraio
-26 dicembre
-13 giugno
 
+1997
+1997
+1997
+1997
+1998
+1997
+1996
+1996
+2003
+1996
 1998
 1996
 2000
+2003
 1997
 2002
 1997
@@ -3904,6 +3756,7 @@ Entrata in vigore
 1999
 1999
 1996
+2007
 1997
 1997
 1997
@@ -3917,15 +3770,6 @@ Entrata in vigore
 2000
 1996
 1996
-1997
-1999
-1996
-2001
-1997
-1996
-2002
-1996
-1999
 
 0.451.1
 
@@ -3936,6 +3780,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Pakistan
+Palau
+Panama
+Papua-Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
 Regno Unito
 Isole Vergini britanniche
 Montserrat
@@ -3945,13 +3798,14 @@ Repubblica Ceca
 Repubblica Dominicana
 Romania
 Ruanda
+Russia
 Saint Kitts e Nevis
 Salomon, Isole
 Samoa
 San Marino
 San Vincenzo e Grenadine
 Santa-Lucia
-Sao Tomé e Principe
+São Tomé e Príncipe
 Seicelle
 Senegal
 Sierra Leone
@@ -3971,17 +3825,16 @@ Svizzera
 Swaziland
 Tagikistan
 Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Tuvalu
-Ucraina
-Uganda
 
+24 febbraio
+15 giugno
+4 aprile
+6 dicembre
+15 gennaio
+9 novembre
+14 novembre
+1° aprile
+15 marzo
 18 ottobre
 18 ottobre
 24 dicembre
@@ -3991,6 +3844,7 @@ Uganda
 26 giugno
 19 agosto
 22 ottobre
+29 maggio
 30 giugno
 16 aprile
 21 agosto
@@ -4017,19 +3871,18 @@ Uganda
 7 ottobre
 16 luglio
 19 giugno
-7 marzo
-4 ottobre
-25 settembre
-8 giugno
-11 ottobre
-31 marzo
-18 settembre
-14 settembre
-27 agosto
-25 giugno
 
 Entrata in vigore
 
+1997
+1999 A
+1996
+2000 A
+1997
+1995
+2001 A
+1996
+1999 A
 1996
 1996
 1996
@@ -4039,13 +3892,14 @@ Entrata in vigore
 1997 A
 1998 A
 1998
+2003 A
 1997 A
 1999 A
 1998 A
 1999 A
 1998
 1997 A
-1998 A
+1998
 1997
 1995
 1997
@@ -4065,17 +3919,16 @@ Entrata in vigore
 1996
 1997 A
 1997
-2001 A
-1995
-1998 A
-2000 A
-1995
-1998
-1996
-1998 A
-2002 A
-1997
 
+25 maggio
+13 settembre
+26 dicembre
+6 marzo
+15 aprile
+26 dicembre
+12 febbraio
+26 dicembre
+13 giugno
 16 gennaio
 16 gennaio
 16 gennaio
@@ -4085,6 +3938,7 @@ Entrata in vigore
 24 settembre
 17 novembre
 20 gennaio
+27 agosto
 28 settembre
 15 luglio
 19 novembre
@@ -4111,18 +3965,17 @@ Entrata in vigore
 5 gennaio
 14 ottobre
 17 settembre
-5 giugno
-26 dicembre
-24 dicembre
-6 settembre
-26 dicembre
-29 giugno
-26 dicembre
-13 dicembre
-25 novembre
-23 settembre
 
 1997
+1999
+1996
+2001
+1997
+1996
+2002
+1996
+1999
+1997
 1997
 1997
 1997
@@ -4131,6 +3984,7 @@ Entrata in vigore
 1997
 1998
 1999
+2003
 1997
 1999
 1998
@@ -4156,16 +4010,6 @@ Entrata in vigore
 1996
 1997
 1997
-1997
-2001
-1996
-1998
-2000
-1996
-1998
-1996
-1998
-2002
 1997
 57
 
@@ -4178,6 +4022,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Thailandia
+Timor Est
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
 Ungheria
 Uruguay
 Uzbekistan
@@ -4188,6 +4043,17 @@ Yemen
 Zambia
 Zimbabwe
 
+7 marzo
+20 agosto
+4 ottobre
+25 settembre
+8 giugno
+11 ottobre
+31 marzo
+18 settembre
+14 settembre
+27 agosto
+25 giugno
 13 luglio
 17 febbraio
 31 ottobre
@@ -4204,6 +4070,17 @@ b
 
 Entrata in vigore
 
+2001 A
+2003 A
+1995
+1998 A
+2000 A
+1995
+1998
+1996
+1998 A
+2002 A
+1997
 1999 A
 1999 A
 1995
@@ -4214,6 +4091,17 @@ Entrata in vigore
 1996
 1997
 
+5 giugno
+18 novembre
+26 dicembre
+24 dicembre
+6 settembre
+26 dicembre
+29 giugno
+26 dicembre
+13 dicembre
+25 novembre
+23 settembre
 11 ottobre
 18 maggio
 26 dicembre
@@ -4224,6 +4112,17 @@ Entrata in vigore
 26 dicembre
 22 dicembre
 
+2001
+2003
+1996
+1998
+2000
+1996
+1998
+1996
+1998
+2002
+1997
 1999
 1999
 1996
@@ -4244,7 +4143,6 @@ L’Algeria non si considera vincolata dalle disposizioni dell’articolo 28 par
 della Convenzione che prevede il deferimento obbligatorio delle controversie alla
 Corte internazionale di Giustizia.
 L’Algeria dichiara che affinché una controversia sia sottoposta alla Corte internazionale di Giustizia, l’accordo di ogni parte in causa sarà in ogni caso necessario.
-
 Austria
 L’Austria dichiara conformemente all’articolo 28 che accetta i due mezzi di composizione delle controversie menzionati nel paragrafo 2 in quanto obbligatori nei
 confronti di ogni parte che considera obbligatorio uno dei mezzi di composizione
@@ -4252,6 +4150,12 @@ delle controversie summenzionati o ambedue.
 Comunità europea
 Conformemente alle disposizioni del Trattato che istituisce la Comunità economica
 europea, nella sua versione modificata dall’Atto unico europeo e dal Trattato
+58
+
+Lotta contro la desertificazione – Conv. delle Nazioni Unite
+
+0.451.1
+
 sull’Unione europea, la Comunità è competente per prendere misure volte alla
 protezione dell’ambiente e segnatamente alla lotta contro la desertificazione. La
 Comunità è inoltre competente nell’ambito dell’agricoltura. È competente per firmare accordi internazionali in questi ambiti e nel quadro della cooperazione allo sviluppo. Tale competenza è esclusiva nell’ambito del commercio. Il seguente elenco
@@ -4260,15 +4164,8 @@ desertificazione illustra le competenze della Comunità.
 In futuro, la Comunità potrà assumere responsabilità supplementari mediante
 l’adozione di strumenti legislativi o di cooperazione più specifici vertenti sulla lotta
 contro la desertificazione.
-
-58
-
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
-0.451.1
-
-Elenco degli atti legislativi e delle azioni comunitarie volte a contribuire
-alla lotta contro la desertificazione
+Elenco degli atti legislativi e delle azioni comunitarie volte a contribuire alla
+lotta contro la desertificazione
 Strumenti generici
 Risoluzione del Consiglio e dei rappresentanti dei governi degli Stati membri, riuniti
 in sede di Consiglio, del 1º febbraio 1993, riguardante un programma comunitario di
@@ -4289,13 +4186,20 @@ pag. 1)
 Regolamento (CEE) n. 1762/92 del Consiglio, del 29 giugno 1992, concernente
 l’applicazione dei protocolli relativi alla cooperazione finanziaria e tecnica conclusi
 dalla Comunità con i paesi terzi mediterranei (GU L 181 dell’1.7.1992, pag. 1)
-Regolamento (CEE) n. 1763/92 del Consiglio, del 29 giugno 1992, relativo
-alla cooperazione finanziaria con tutti i paesi terzi mediterranei (GU L 181
+Regolamento (CEE) n. 1763/92 del Consiglio, del 29 giugno 1992, relativo alla
+cooperazione finanziaria con tutti i paesi terzi mediterranei (GU L 181
 dell’1.7.1992, pag. 5)
 Regolamento (CEE) n. 1973/92 del Consiglio, del 21 maggio 1992, che istituisce
 uno strumento finanziario per l’ambiente (LIFE) (GU L 206 del 22.7.1992, pag. 1)
 Regolamento (CE) n. 1164/94 del Consiglio, del 16 maggio 1994, che istituisce un
 Fondo di coesione (GU L 130 del 25.5.1994, pag. 1)
+
+59
+
+0.451.1
+
+Protezione della natura e del paesaggio
+
 Regolamento (CE) n. 3062/95 del Consiglio, del 20 dicembre 1995, relativo a delle
 azioni nel campo delle foreste tropicali (GU L 327 del 30.12.1995, pag. 9)
 Decisione del Consiglio e della Commissione, del 25 febbraio 1991, relativa alla
@@ -4304,13 +4208,6 @@ del 7.8.1991, pag. 1)
 Comunicazione della Commissione conformemente al regolamento (CEE)
 n. 1973/92 del Consiglio, del 21 maggio 1992, che istituisce uno strumento finanziario per l’ambiente (LIFE), relativa alle azioni prioritarie da attuare nel 1995 (GU
 C 139 del 21.5.1994, pag. 4)
-
-59
-
-0.451.1
-
-Protezione della natura e del paesaggio
-
 Regolamento (CE) n. 722/97 del Consiglio del 22 aprile 1997 concernente talune
 azioni realizzate nei paesi in sviluppo nel settore dell’ambiente nel contesto dello
 sviluppo sostenibile (GU L 108 del 25.4.1997, pag. 1)
@@ -4322,8 +4219,7 @@ d’applicazione del regolamento (CEE) n. 4256/88 per quanto riguarda l’azione
 sviluppo e la valorizzazione delle foreste nelle zone rurali della Comunità (GU
 L 165 del 15.6.1989, pag. 3)
 Regolamento (CEE) n. 3906/89 del Consiglio, del 18 dicembre 1989, relativo
-all’aiuto economico a favore della Repubblica di Ungheria e della Repubblica
-popolare di Polonia (GU L 375 del 23.12.1989)
+all’aiuto economico a favore della Repubblica di Ungheria e della Repubblica popolare di Polonia (GU L 375 del 23.12.1989)
 Regolamento (CEE) n. 2078/92 del Consiglio, del 30 giugno 1992, relativo a metodi
 di produzione agricola compatibili con le esigenze di protezione dell’ambiente e con
 la cura dello spazio naturale (GU L 215 del 30.7.1992, pag. 85)
@@ -4334,19 +4230,13 @@ Regolamento (CEE) n. 2158/92 del Consiglio, del 23 luglio 1992, relativo alla
 protezione delle foreste nella Comunità contro gli incendi (GU L 217 del 31.7.1992,
 pag. 3)
 Programmi specifici per la ricerca
-Decisione 89/625/CEE del Consiglio, del 20 novembre 1989 relativa a due
-programmi specifici di ricerca e di sviluppo tecnologico nel settore dell’ambiente
-STEP e EPOCH (1989-1992) (GU L 359 dell’8.12.1989, pag. 9)
+Decisione 89/625/CEE del Consiglio, del 20 novembre 1989 relativa a due programmi specifici di ricerca e di sviluppo tecnologico nel settore dell’ambiente STEP
+e EPOCH (1989-1992) (GU L 359 dell’8.12.1989, pag. 9)
 Decisione 91/354/CEE del Consiglio, del 7 giugno 1991 relativa ad un programma
 specifico di ricerca e di sviluppo tecnologico nel settore dell’ambiente (1990-1994)
 (GU L 192 del 16.7.1991, pag. 9)
 Decisione 94/911/CE del Consiglio, del 15 dicembre 1994, che adotta un programma specifico di ricerca, di sviluppo tecnologico e di dimostrazione nel settore
 dell’ambiente e del clima (1994-1998) (GU L 361 del 31.12.1994, pag. 1)
-Guatemala
-La Repubblica del Guatemala dichiara che per la composizione di qualsiasi controversia concernente l’interpretazione o l’attuazione della Convenzione, riconosce in
-quanto obbligatorio, nelle proprie relazioni con qualsiasi Parte che accetta il medesimo obbligo, l’arbitrato conformemente alla procedura adottata, non appena possibile, dalla Conferenza delle Parti in un allegato. La presente dichiarazione resterà in
-vigore fino al termine dei tre mesi seguenti il deposito, presso il depositario, della
-notifica scritta della sua revoca.
 
 60
 
@@ -4354,52 +4244,53 @@ Lotta contro la desertificazione – Conv. delle Nazioni Unite
 
 0.451.1
 
+Guatemala
+La Repubblica del Guatemala dichiara che per la composizione di qualsiasi controversia concernente l’interpretazione o l’attuazione della Convenzione, riconosce in
+quanto obbligatorio, nelle proprie relazioni con qualsiasi Parte che accetta il medesimo obbligo, l’arbitrato conformemente alla procedura adottata, non appena possibile, dalla Conferenza delle Parti in un allegato. La presente dichiarazione resterà in
+vigore fino al termine dei tre mesi seguenti il deposito, presso il depositario, della
+notifica scritta della sua revoca.
 Kuwait
-Ogni nuovo allegato concernente l’attuazione a livello regionale e ogni emendamento a un nuovo allegato concernente l’attuazione a livello regionale entrerà in
-vigore per il Kuwait soltanto dopo l’avvenuto deposito del suo relativo strumento di
-ratifica, di accettazione, di approvazione o di adesione.
+Ogni nuovo allegato concernente l’attuazione a livello regionale e ogni emendamento a un nuovo allegato concernente l’attuazione a livello regionale entrerà in vigore
+per il Kuwait soltanto dopo l’avvenuto deposito del suo relativo strumento di ratifica, di accettazione, di approvazione o di adesione.
 Nuova Zelanda
-Il Governo neozelandese dichiara che ogni nuovo allegato concernente l’attuazione
-a livello regionale e ogni emendamento a un nuovo allegato concernente l’attuazione
-a livello regionale entrerà in vigore per la Nuova Zelanda soltanto dopo che il
-Governo neozelandese avrà depositato il suo relativo strumento di ratifica, di accettazione, di approvazione o di adesione.
+Il Governo neozelandese dichiara che ogni nuovo allegato concernente l’attuazione a
+livello regionale e ogni emendamento a un nuovo allegato concernente l’attuazione a
+livello regionale entrerà in vigore per la Nuova Zelanda soltanto dopo che il Governo neozelandese avrà depositato il suo relativo strumento di ratifica, di accettazione,
+di approvazione o di adesione.
 Paesi Bassi
 Il Regno dei Paesi Bassi dichiara, conformemente all’articolo 28 paragrafo 2 della
 Convenzione, che accetta di considerare come obbligatori i due mezzi di composizione menzionati nel paragrafo in questione nelle sue relazioni con ogni Parte che
 accetta uno di questi mezzi di composizione o ambedue.
 Stati Uniti d’America
 Precisazioni:
-1. Aiuto estero. – In quanto «Paese sviluppato» ai sensi dell’articolo 6 della
-Convenzione e dei suoi allegati, gli Stati Uniti ritengono di non essere vincolati da
+1. Aiuto estero. – In quanto «Paese sviluppato» ai sensi dell’articolo 6 della Convenzione e dei suoi allegati, gli Stati Uniti ritengono di non essere vincolati da
 nessun obbligo particolare di fornire mezzi finanziari o altre risorse di qualsiasi
 genere, comprese le tecnologie, ai «Paesi colpiti» ai sensi dell’articolo 1 della convezione. Gli Stati Uniti ritengono che la ratifica della Convenzione non modifichi i
-loro meccanismi giuridici interni di determinazione dei finanziamenti o dei
-programmi concernenti l’aiuto all’estero.
+loro meccanismi giuridici interni di determinazione dei finanziamenti o dei programmi concernenti l’aiuto all’estero.
 2. Risorse e meccanismi finanziari. – Secondo l’interpretazione degli Stati Uniti le
-disposizioni degli articoli 20 e 21 della Convenzione non impongono nessun obbligo di fornire contributi determinati di finanziamento al Fondo mondiale per
-l’ambiente o al Meccanismo mondiale, finalizzati alla realizzazione degli obiettivi
-della Convenzione o a qualsiasi altro scopo.
-3. Gestione fondiaria negli Stati Uniti. – Gli Stati Uniti si definiscono «Paese
-sviluppato Parte» ai sensi dell’articolo 1 della Convenzione e ritengono di non essere tenuti a elaborare un programma d’azione nazionale in applicazione della sezione 1 della parte terza della Convenzione. Gli Stati Uniti ritengono inoltre che il
-rispetto degli obblighi definiti agli articoli 4 e 5 della Convenzione non richieda
-nessuna modifica delle loro pratiche e programmi di gestione fondiaria attualmente
-in vigore.
-4. Procedura relativa agli emendamenti alla Convenzione. – Conformemente
-all’articolo 34 paragrafo 4 ogni nuovo allegato alla Convenzione concernente
-l’attuazione a livello regionale e ogni emendamento a un nuovo allegato alla
-Convenzione concernente l’attuazione a livello regionale entrerà in vigore per gli
-
+disposizioni degli articoli 20 e 21 della Convenzione non impongono nessun obbligo
+di fornire contributi determinati di finanziamento al Fondo mondiale per l’ambiente
+o al Meccanismo mondiale, finalizzati alla realizzazione degli obiettivi della Convenzione o a qualsiasi altro scopo.
+3. Gestione fondiaria negli Stati Uniti. – Gli Stati Uniti si definiscono «Paese sviluppato Parte» ai sensi dell’articolo 1 della Convenzione e ritengono di non essere
+tenuti a elaborare un programma d’azione nazionale in applicazione della sezione 1
 61
 
 0.451.1
 
 Protezione della natura e del paesaggio
 
-Stati Uniti soltanto dopo l’avvenuto deposito del loro relativo strumento di ratifica,
-di accettazione, di approvazione o di adesione.
-5. Composizione delle controversie. – Gli Stati Uniti non riconoscono come
-obbligatorio nessuno dei due mezzi di composizione delle controversie di cui
-all’articolo 28 paragrafo 2 e ritengono di non essere vincolati dai risultati di una
-procedura di conciliazione svolta in virtù dell’articolo 28 paragrafo 6, né dalle constatazioni, conclusioni o raccomandazioni formulate nell’ambito di una tale procedura. Gli Stati Uniti non riconoscono né accettano la competenza della Corte internazionale di Giustizia per nessuna controversia relativa alla presente Convenzione.
+della parte terza della Convenzione. Gli Stati Uniti ritengono inoltre che il rispetto
+degli obblighi definiti agli articoli 4 e 5 della Convenzione non richieda nessuna
+modifica delle loro pratiche e programmi di gestione fondiaria attualmente in vigore.
+4. Procedura relativa agli emendamenti alla Convenzione. – Conformemente
+all’articolo 34 paragrafo 4 ogni nuovo allegato alla Convenzione concernente
+l’attuazione a livello regionale e ogni emendamento a un nuovo allegato alla Convenzione concernente l’attuazione a livello regionale entrerà in vigore per gli Stati
+Uniti soltanto dopo l’avvenuto deposito del loro relativo strumento di ratifica, di
+accettazione, di approvazione o di adesione.
+5. Composizione delle controversie. – Gli Stati Uniti non riconoscono come obbligatorio nessuno dei due mezzi di composizione delle controversie di cui all’articolo 28 paragrafo 2 e ritengono di non essere vincolati dai risultati di una procedura
+di conciliazione svolta in virtù dell’articolo 28 paragrafo 6, né dalle constatazioni,
+conclusioni o raccomandazioni formulate nell’ambito di una tale procedura. Gli Stati
+Uniti non riconoscono né accettano la competenza della Corte internazionale di
+Giustizia per nessuna controversia relativa alla presente Convenzione.
 
 62
