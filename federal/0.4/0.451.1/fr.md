@@ -4,14 +4,15 @@ sr: "0.451.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/153"
 title: "Convention des Nations Unies du 17 juin 1994 sur la lutte contre la désertification dans les pays gravement touchés par la sécheresse et/ou la désertification, en particulier en Afrique (avec annexes)"
 lang: "fr"
-version: "1996-12-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/19961226/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-19961226-fr-pdf-a.pdf"
+version: "2007-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/20070614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-20070614-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
 0.451.1
+
 Convention
 des Nations Unies sur la lutte contre la désertification
 dans les pays gravement touchés par la sécheresse
@@ -21,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 27 septembre 19951
 Instrument de ratification déposé par la Suisse le 19 janvier 1996
 Entrée en vigueur pour la Suisse le 26 décembre 1996
 
-(Etat le 22 avril 2003)
+(Etat le 2 septembre 2007)
 
 Les Parties à la présente Convention,
 affirmant que les êtres humains dans les zones touchées ou menacées sont au centre
@@ -32,7 +33,10 @@ néfastes de la désertification et de la sécheresse,
 conscientes que les zones arides, semi-arides et subhumides sèches prises ensemble
 constituent une part importante de la surface émergée du globe, ainsi que l’habitat et
 la source de subsistance d’une grande partie de la population mondiale,
-reconnaissant que la désertification et la sécheresse constituent un problème de dimension mondiale puisqu’elles touchent toutes les régions du monde, et qu’une action commune de la communauté internationale s’impose pour lutter contre la désertification et/ou atténuer les effets de la sécheresse,
+reconnaissant que la désertification et la sécheresse constituent un problème de
+dimension mondiale puisqu’elles touchent toutes les régions du monde, et qu’une
+action commune de la communauté internationale s’impose pour lutter contre la
+désertification et/ou atténuer les effets de la sécheresse,
 notant la forte proportion de pays en développement, notamment de pays les moins
 avancés, parmi ceux qui sont gravement touchés par la sécheresse et/ou la désertification, et les conséquences particulièrement tragiques de ces phénomènes en Afrique,
 notant aussi que la désertification est causée par des interactions complexes entre
@@ -61,12 +65,13 @@ ont déployés par le passé pour lutter contre la désertification et atténuer
 la sécheresse, et de l’expérience qu’ils ont acquise en la matière, en particulier dans
 le cadre de la mise en œuvre du Plan d’action pour lutter contre la désertification qui
 a été adopté par la Conférence des Nations Unies sur la désertification en 1977,
-conscientes que, malgré les efforts déployés par le passé, les progrès enregistrés dans
-la lutte contre la désertification et pour l’atténuation des effets de la sécheresse ont
-été décevants et qu’une nouvelle approche plus efficace est nécessaire à tous les niveaux dans le cadre d’un développement durable,
+conscientes que, malgré les efforts déployés par le passé, les progrès enregistrés
+dans la lutte contre la désertification et pour l’atténuation des effets de la sécheresse
+ont été décevants et qu’une nouvelle approche plus efficace est nécessaire à tous les
+niveaux dans le cadre d’un développement durable,
 reconnaissant la validité et la pertinence des décisions adoptées à la Conférence des
-Nations Unies sur l’environnement et le développement, et en particulier du programme Action 21 et de son chap. 12, qui fournissent une base pour la lutte contre
-la désertification,
+Nations Unies sur l’environnement et le développement, et en particulier du programme Action 21 et de son chap. 12, qui fournissent une base pour la lutte contre la
+désertification,
 réaffirmant dans ce contexte les engagements des pays développés tels qu’ils sont
 formulés au par. 13 du chap. 33 d’Action 21,
 rappelant la résolution 47/188 de l’Assemblée générale, et en particulier la priorité
@@ -74,15 +79,17 @@ qu’elle a assignée à l’Afrique, et tous les autres résolutions, décision
 pertinents des Nations Unies concernant la désertification et la sécheresse, ainsi que
 les déclarations pertinentes des pays africains et celles des pays d’autres régions,
 réaffirmant la Déclaration de Rio sur l’environnement et le développement qui
-énonce, dans son Principe 2, qu’en vertu de la Charte des Nations Unies2 et des
-principes du droit international les Etats ont le droit souverain d’exploiter leurs propres ressources selon leur politique en matière d’environnement et de développement et le devoir de faire en sorte que les activités exercées dans les limites de leur
-juridiction ou sous leur contrôle ne causent pas de dommages à l’environnement
-dans d’autres Etats ou dans des zones ne relevant d’aucune juridiction nationale,
+énonce, dans son Principe 2, qu’en vertu de la Charte des Nations Unies2 et des principes du droit international les Etats ont le droit souverain d’exploiter leurs propres
+ressources selon leur politique en matière d’environnement et de développement et
+le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommages à l’environnement dans
+d’autres Etats ou dans des zones ne relevant d’aucune juridiction nationale,
 reconnaissant que les gouvernements nationaux jouent un rôle crucial dans la lutte
 contre la désertification et dans l’atténuation des effets de la sécheresse et que les
 progrès à cet égard dépendent de la mise en œuvre, dans les zones touchées, de programmes d’action au niveau local,
-reconnaissant également l’importance et la nécessité d’une coopération internationale et d’un partenariat dans la lutte contre la désertification et pour l’atténuation
-des effets de la sécheresse,
+reconnaissant également l’importance et la nécessité d’une coopération internationale et d’un partenariat dans la lutte contre la désertification et pour l’atténuation des
+effets de la sécheresse,
+reconnaissant en outre qu’il importe de fournir aux pays en développement touchés,
+en particulier en Afrique, des moyens efficaces, notamment des ressources financières importantes, y compris des fonds nouveaux et supplémentaires et un accès à la
 
 2
 
@@ -94,8 +101,6 @@ Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
 
-reconnaissant en outre qu’il importe de fournir aux pays en développement touchés,
-en particulier en Afrique, des moyens efficaces, notamment des ressources financières importantes, y compris des fonds nouveaux et supplémentaires et un accès à la
 technologie, faute de quoi il leur sera difficile de s’acquitter pleinement des obligations que leur impose la présente Convention,
 préoccupés par les effets de la désertification et de la sécheresse sur les pays touchés
 d’Asie centrale et de Transcaucasie,
@@ -105,7 +110,7 @@ développement, et l’importance d’une pleine participation tant des hommes q
 femmes à tous les niveaux aux programmes de lutte contre la désertification et
 d’atténuation des effets de la sécheresse,
 insistant sur le rôle spécial joué par les organisations non gouvernementales et autres
-grands groupements dans les programmes de lutte contre la désertification et d'atténuation des effets de la sécheresse,
+grands groupements dans les programmes de lutte contre la désertification et d’atténuation des effets de la sécheresse,
 ayant présents à l’esprit les rapports entre la désertification et d’autres problèmes
 environnementaux de dimension mondiale avec lesquels la communauté internationale et les communautés nationales sont aux prises,
 ayant aussi présente à l’esprit la contribution que la lutte contre la désertification
@@ -121,8 +126,21 @@ résolues à prendre des mesures appropriées pour lutter contre la désertifica
 atténuer les effets de la sécheresse, dans l’intérêt des générations présentes et futures,
 sont convenues de ce qui suit:
 
+Première partie
+Introduction
+Art. 1
+
+Emploi des termes
+
+Aux fins de la présente Convention:
+a)
+
 3
 4
+
+le terme «désertification» désigne la dégradation des terres dans les zones
+arides, semi-arides et subhumides sèches par suite de divers facteurs, parmi
+lesquels les variations climatiques et les activités humaines;
 
 RS 0.814.01
 RS 0.451.43
@@ -131,23 +149,9 @@ RS 0.451.43
 
 0.451.1
 
-Protection de la nature et du paysage
-
-Première partie
-Introduction
-Art. 1
-
-Emploi des termes
-
-Aux fins de la présente Convention:
-
 4
 
-a)
-
-le terme «désertification» désigne la dégradation des terres dans les zones
-arides, semi-arides et subhumides sèches par suite de divers facteurs, parmi
-lesquels les variations climatiques et les activités humaines;
+Protection de la nature et du paysage
 
 b)
 
@@ -201,10 +205,6 @@ h)
 l’expression «zones touchées» désigne les zones arides, semi-arides et/ou
 subhumides sèches touchées ou menacées par la désertification;
 
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
 i)
 
 l’expression «pays touchés» désigne les pays dont la totalité ou une partie
@@ -215,16 +215,20 @@ j)
 l’expression «organisation d’intégration économique régionale» désigne une
 organisation constituée par des Etats souverains d’une région donnée, qui a
 compétence à l’égard des questions régies par la présente Convention et qui
-a été dûment habilitée, selon ses procédures internes, à signer, ratifier, accepter ou approuver la Convention ou à y adhérer;
+a été dûment habilitée, selon ses procédures internes, à signer, ratifier,
+accepter ou approuver la Convention ou à y adhérer;
+
+Lutte contre la désertification - Conv. des Nations Unies
 
 k)
+
+Art. 2
+
+0.451.1
 
 l’expression «pays développés Parties» désigne les pays développés Parties
 et les organisations d’intégration économique régionale composées de pays
 développés.
-
-Art. 2
-
 Objectif
 
 1. La présente Convention a pour objectif de lutter contre la désertification et
@@ -234,7 +238,8 @@ de partenariat, dans le cadre d’une approche intégrée compatible avec le pro
 Action 21, en vue de contribuer à l’instauration d’un développement durable dans
 les zones touchées.
 2. Pour atteindre cet objectif, il faudra appliquer des stratégies intégrées à long
-terme axées simultanément, dans les zones touchées, sur l’amélioration de la productivité des terres ainsi que sur la remise en état, la conservation et une gestion durable des ressources en terres et en eau, et aboutissant à l’amélioration des conditions de vie, en particulier au niveau des collectivités.
+terme axées simultanément, dans les zones touchées, sur l’amélioration de la productivité des terres ainsi que sur la remise en état, la conservation et une gestion
+durable des ressources en terres et en eau, et aboutissant à l’amélioration des conditions de vie, en particulier au niveau des collectivités.
 Art. 3
 
 Principes
@@ -243,14 +248,16 @@ Pour atteindre les objectifs de la présente Convention et pour en appliquer les
 a)
 
 les Parties devraient s’assurer que les décisions concernant la conception et
-l’exécution des programmes de lutte contre la désertification et/ou d’atténuation des effets de la sécheresse soient prises avec la participation des populations et des collectivités locales, et qu’un environnement porteur soit
+l’exécution des programmes de lutte contre la désertification et/ou d’atténuation des effets de la sécheresse soient prises avec la participation des
+populations et des collectivités locales, et qu’un environnement porteur soit
 créé aux échelons supérieurs pour faciliter l’action aux niveaux national et
 local;
 
 b)
 
 les Parties devraient, dans un esprit de solidarité et de partenariat internationaux, améliorer la coopération et la coordination aux niveaux sous-régional,
-régional et international, et mieux concentrer les ressources financières, humaines, organisationnelles et techniques là où elles sont nécessaires;
+régional et international, et mieux concentrer les ressources financières,
+humaines, organisationnelles et techniques là où elles sont nécessaires;
 
 c)
 
@@ -259,16 +266,17 @@ entre les pouvoirs publics à tous les niveaux, les collectivités, les organisa
 comprendre, dans les zones touchées, la nature et la valeur de la terre et des
 rares ressources en eau, et pour promouvoir une utilisation durable de ces
 ressources; et
+
+d)
+
+les Parties devraient prendre pleinement en considération la situation et les
+besoins particuliers des pays en développement touchés Parties, tout spécialement des moins avancés d’entre eux.
+
 5
 
 0.451.1
 
-d)
-
 Protection de la nature et du paysage
-
-les Parties devraient prendre pleinement en considération la situation et les
-besoins particuliers des pays en développement touchés Parties, tout spécialement des moins avancés d’entre eux.
 
 Deuxième partie
 Dispositions générales
@@ -278,8 +286,9 @@ Obligations générales
 
 1. Les Parties s’acquittent des obligations que leur impose la présente Convention,
 individuellement ou conjointement, au moyen d’accords bilatéraux et multilatéraux
-existants ou à venir ou grâce à la combinaison de ces différents types d’accords, selon qu’il convient, l’accent étant mis sur la nécessité de coordonner les efforts et de
-mettre au point une stratégie à long terme cohérente à tous les niveaux.
+existants ou à venir ou grâce à la combinaison de ces différents types d’accords,
+selon qu’il convient, l’accent étant mis sur la nécessité de coordonner les efforts et
+de mettre au point une stratégie à long terme cohérente à tous les niveaux.
 2. En vue d’atteindre l’objectif de la présente Convention, les Parties:
 a)
 
@@ -290,7 +299,8 @@ b)
 
 prêtent dûment attention, au sein des organes internationaux et régionaux
 compétents, à la situation des pays en développement touchés Parties du
-point de vue des échanges internationaux, des arrangements de commercialisation et de l’endettement, afin de créer un environnement économique international porteur, de nature à promouvoir un développement durable;
+point de vue des échanges internationaux, des arrangements de commercialisation et de l’endettement, afin de créer un environnement économique
+international porteur, de nature à promouvoir un développement durable;
 
 c)
 
@@ -323,18 +333,14 @@ encouragent le recours aux mécanismes et arrangements financiers multilatéraux
 
 3. Les pays en développement touchés Parties peuvent prétendre à une aide pour
 appliquer la Convention.
-
-6
-
-Lutte contre la désertification - Conv. des Nations Unies
-
 Art. 5
-
-0.451.1
 
 Obligations des pays touchés Parties
 
 Outre les obligations que leur impose l’art. 4, les pays, touchés Parties s’engagent:
+
+6
+
 a)
 
 à accorder la priorité voulue à la lutte contre la désertification et à l’atténuation de la sécheresse, et à y consacrer des ressources suffisantes en rapport avec leur situation et leurs moyens;
@@ -343,9 +349,14 @@ b)
 
 à établir des stratégies et des priorités, dans le cadre des plans ou des politiques de développement durable, pour lutter contre la désertification et atténuer les effets de la sécheresse;
 
+Lutte contre la désertification - Conv. des Nations Unies
+
+0.451.1
+
 c)
 
-à s’attaquer aux causes profondes de la désertification et à accorder une attention particulière aux facteurs socio-économiques qui contribuent à ce
+à s’attaquer aux causes profondes de la désertification et à accorder une
+attention particulière aux facteurs socio-économiques qui contribuent à ce
 phénomène;
 
 d)
@@ -356,7 +367,8 @@ les effets de la sécheresse; et
 
 e)
 
-à créer un environnement porteur en renforçant, selon qu’il convient, la législation pertinente et, s’il n’en existe pas, en adoptant de nouvelles lois, et
+à créer un environnement porteur en renforçant, selon qu’il convient, la
+législation pertinente et, s’il n’en existe pas, en adoptant de nouvelles lois, et
 en élaborant de nouvelles politiques à long terme et de nouveaux programmes d’action.
 
 Art. 6
@@ -393,13 +405,7 @@ e)
 à favoriser et à faciliter l’accès des pays touchés Parties, en particulier des
 pays en développement Parties, à la technologie, aux connaissances et au savoir-faire appropriés.
 
-7
-
-0.451.1
-
 Art. 7
-
-Protection de la nature et du paysage
 
 Priorité à l’Afrique
 
@@ -411,11 +417,20 @@ Liens avec d’autres conventions
 
 1. Les Parties encouragent la coordination des activités menées en vertu de la Convention et, si elles y sont Parties, en vertu d’autres accords internationaux pertinents,
 notamment la Convention-cadre des Nations Unies sur les changements climatiques
-et la Convention sur la diversité biologique, afin de tirer le meilleur profit des activités prévues par chaque accord tout en évitant les doubles emplois. Les Parties encouragent l’exécution de programmes communs, en particulier dans les domaines de
-la recherche, de la formation, de l’observation systématique ainsi que de la collecte
-et de l’échange d’informations, dans la mesure où ces activités peuvent aider à atteindre les objectifs des accords en question.
+7
+
+0.451.1
+
+Protection de la nature et du paysage
+
+et la Convention sur la diversité biologique, afin de tirer le meilleur profit des activités prévues par chaque accord tout en évitant les doubles emplois. Les Parties
+encouragent l’exécution de programmes communs, en particulier dans les domaines
+de la recherche, de la formation, de l’observation systématique ainsi que de la collecte et de l’échange d’informations, dans la mesure où ces activités peuvent aider à
+atteindre les objectifs des accords en question.
 2. Les dispositions de la présente Convention ne portent nullement atteinte aux
-droits et obligations de toute Partie découlant d’un accord bilatéral, régional ou international par lequel celle-ci s’est liée avant l’entrée en vigueur de la présente Convention à l’égard de cette Partie.
+droits et obligations de toute Partie découlant d’un accord bilatéral, régional ou
+international par lequel celle-ci s’est liée avant l’entrée en vigueur de la présente
+Convention à l’égard de cette Partie.
 
 Troisième partie
 Programmes d’action, coopération scientifique et technique et
@@ -433,27 +448,29 @@ d’action national élaborent, rendent publics et exécutent, selon qu’il con
 programmes d’action nationaux, en se servant ou en tirant parti, autant que possible,
 des plans et programmes en cours qui donnent de bons résultats, et des programmes
 d’action sous-régionaux et régionaux, pour en faire l’élément central de la stratégie
-de lutte contre la désertification et d’atténuation des effets de la sécheresse. Ces programmes seront mis à jour, dans le cadre d’un processus participatif permanent,
+de lutte contre la désertification et d’atténuation des effets de la sécheresse. Ces
+programmes seront mis à jour, dans le cadre d’un processus participatif permanent,
 compte tenu des enseignements tirés de l’action menée sur le terrain ainsi que des
 résultats de la recherche. La préparation des programmes nationaux se fera en étroite
 coordination avec les autres travaux d’élaboration de politiques nationales de développement durable.
-
-8
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
 2. Dans le cadre des différentes formes d’aide qu’ils apportent conformément à
 l’art. 6, les pays développés Parties accordent en priorité, comme convenu, un appui
 aux programmes d’action nationaux, sous-régionaux et régionaux des pays en développement touchés Parties, en particulier de ceux qui se trouvent en Afrique, soit
 directement, soit par l’intermédiaire d’organisations multilatérales compétentes, soit
 les deux à la fois.
-3. Les Parties encouragent les organes, fonds et programmes du système des Nations Unies et les autres organisations intergouvernementales compétentes, les établissements d’enseignement, la communauté scientifique et les organisations non
+3. Les Parties encouragent les organes, fonds et programmes du système des
+Nations Unies et les autres organisations intergouvernementales compétentes, les
+établissements d’enseignement, la communauté scientifique et les organisations non
 gouvernementales en mesure de coopérer, conformément à leur mandat et à leurs
 capacités, à appuyer l’élaboration, la mise en œuvre et le suivi des programmes
 d’action.
+8
+
+Lutte contre la désertification - Conv. des Nations Unies
+
 Art. 10
+
+0.451.1
 
 Programmes d’action nationaux
 
@@ -497,16 +514,10 @@ f)
 prévoir la participation effective aux niveaux local, national et régional
 d’organisations non gouvernementales et des populations locales, et en particulier des utilisateurs des ressources, notamment des cultivateurs et des
 pasteurs et des organisations qui les représentent, en faisant une place aussi
-large aux femmes qu’aux hommes, à la planification des politiques, à la prise
-des décisions ainsi qu’à la mise en œuvre et à l’examen des programmes
-d’action nationaux; et
-9
-
-0.451.1
+large aux femmes qu’aux hommes, à la planification des politiques, à la
+prise des décisions ainsi qu’à la mise en œuvre et à l’examen des programmes d’action nationaux; et
 
 g)
-
-Protection de la nature et du paysage
 
 prévoir l’obligation de faire le point, à intervalles réguliers, sur la mise en
 œuvre de ces programmes et d’établir des rapports sur l’état d’avancement
@@ -525,9 +536,15 @@ b)
 
 le renforcement des dispositifs de prévention et de gestion des situations de
 sécheresse, y compris des plans d’intervention d’urgence aux niveaux local,
+
+9
+
+0.451.1
+
+Protection de la nature et du paysage
+
 national, sous-régional et régional, tenant compte à la fois des prévisions
 climatiques saisonnières et des prévisions d’une année à l’autre;
-
 c)
 
 la mise en place et/ou le renforcement, selon qu’il convient, de systèmes de
@@ -556,24 +573,24 @@ Programmes d’action sous-régionaux et régionaux
 Les pays touchés Parties se consultent et coopèrent pour élaborer, selon qu’il convient, conformément aux annexes pertinentes concernant la mise en œuvre au niveau
 régional, des programmes d’action sous-régionaux ou régionaux en vue d’harmoniser, de compléter et de rendre plus efficaces les programmes nationaux. Les dispositions de l’art. 10 s’appliquent mutatis mutandis aux programmes sous-régionaux et
 régionaux. Cette coopération peut s’étendre aussi à l’application de programmes
-conjoints arrêtés d’un commun accord pour la gestion durable des ressources natu-
-
-10
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
-relles transfrontières, la collaboration scientifique et technique et le renforcement
+conjoints arrêtés d’un commun accord pour la gestion durable des ressources naturelles transfrontières, la collaboration scientifique et technique et le renforcement
 des institutions compétentes.
 Art. 12
 
 Coopération internationale
 
 Les pays touchés Parties devraient, en collaboration avec les autres Parties et la
-communauté internationale, coopérer pour promouvoir un environnement international porteur aux fins de la mise en œuvre de la Convention. Cette coopération devrait s’étendre au transfert de technologie, ainsi qu’à la recherche-développement
+communauté internationale, coopérer pour promouvoir un environnement international porteur aux fins de la mise en œuvre de la Convention. Cette coopération
+devrait s’étendre au transfert de technologie, ainsi qu’à la recherche-développement
 scientifique, à la collecte et à la diffusion d’informations et aux ressources financières.
+
+10
+
+Lutte contre la désertification - Conv. des Nations Unies
+
 Art. 13
+
+0.451.1
 
 Appui à l’élaboration et à la mise en œuvre des programmes d’action
 
@@ -586,8 +603,9 @@ prévisibilité de nature à permettre la planification à long terme nécessair
 
 b)
 
-l’élaboration et l’utilisation de mécanismes de coopération offrant de
-meilleures possibilités d’appui à l’échelon local, y compris par l’intermédiaire des organisations non gouvernementales, afin de favoriser la reproduction, s’il y a lieu, des activités couronnées de succès menées dans le cadre de programmes pilotes;
+l’élaboration et l’utilisation de mécanismes de coopération offrant de meilleures possibilités d’appui à l’échelon local, y compris par l’intermédiaire
+des organisations non gouvernementales, afin de favoriser la reproduction,
+s’il y a lieu, des activités couronnées de succès menées dans le cadre de programmes pilotes;
 
 c)
 
@@ -608,18 +626,13 @@ programmes d’action
 
 1. Les Parties collaborent étroitement, directement et par l’intermédiaire des organisations intergouvernementales compétentes, pour élaborer et mettre en œuvre les
 programmes d’action.
-2. Les Parties mettent au point, en particulier aux niveaux national et local, des mécanismes opérationnels propres à garantir la coordination la plus poussée possible
+2. Les Parties mettent au point, en particulier aux niveaux national et local, des
+mécanismes opérationnels propres à garantir la coordination la plus poussée possible
 entre les pays développés Parties, les pays en développement Parties et les organisations intergouvernementales et non gouvernementales compétentes, afin d’éviter les
 doubles emplois, d’harmoniser les interventions et les approches et de maximiser
 l’effet de l’aide. Dans les pays en développement Parties, on s’attachera en priorité à
 coordonner les activités relatives à la coopération internationale afin de parvenir à
 une efficacité maximale dans l’utilisation des ressources, d’assurer une aide adaptée
-11
-
-0.451.1
-
-Protection de la nature et du paysage
-
 et de faciliter la mise en œuvre des programmes nationaux et le respect des priorités
 aux termes de la présente Convention.
 Art. 15
@@ -628,9 +641,16 @@ Annexes concernant la mise en œuvre au niveau régional
 
 Les éléments à incorporer dans les programmes d’action sont choisis et adaptés en
 fonction des caractéristiques socio-économiques, géographiques et climatiques des
-pays Parties ou régions touchés, ainsi que de leur niveau de développement. Des directives pour l’élaboration des programmes d’action, précisant l’orientation et le
+pays Parties ou régions touchés, ainsi que de leur niveau de développement. Des
+directives pour l’élaboration des programmes d’action, précisant l’orientation et le
 contenu de ces derniers pour les différentes sous-régions et régions, sont formulées
 dans les annexes concernant la mise en œuvre au niveau régional.
+
+11
+
+0.451.1
+
+Protection de la nature et du paysage
 
 Section 2
 
@@ -643,8 +663,8 @@ Collecte, analyse et échange d’informations
 Les Parties conviennent, selon leurs capacités respectives, d’intégrer et de coordonner la collecte, l’analyse et l’échange de données et d’informations pertinentes portant sur des périodes de courte et de longue durée pour assurer l’observation systématique de la dégradation des terres dans les zones touchées et mieux comprendre et
 évaluer les phénomènes et les effets de la sécheresse et de la désertification. Cela
 contribuerait notamment à la mise sur pied d’un système d’alerte précoce et de planification préalable pour les périodes de variations climatiques défavorables sous
-une forme se prêtant à une application pratique par les utilisateurs à tous les niveaux, notamment par les populations locales. A cet effet, les Parties, selon qu’il
-convient:
+une forme se prêtant à une application pratique par les utilisateurs à tous les niveaux,
+notamment par les populations locales. A cet effet, les Parties, selon qu’il convient:
 
 12
 
@@ -654,7 +674,8 @@ facilitent et renforcent le fonctionnement au réseau mondial d’institutions e
 d’installations pour la collecte, l’analyse et l’échange d’informations ainsi
 que l’observation systématique à tous les niveaux, ledit réseau devant:
 i) chercher à utiliser des normes et des systèmes compatibles,
-ii) inclure les données et stations appropriées, y compris dans les zones reculées,
+ii) inclure les données et stations appropriées, y compris dans les zones
+reculées,
 iii) utiliser et diffuser les technologies modernes de collecte, de transmission et d’évaluation des données sur la dégradation des terres, et
 iv) resserrer les liens entre les centres de données et d’information nationaux, sous-régionaux et régionaux et les sources d’information mondiales;
 
@@ -668,10 +689,6 @@ c)
 appuient et développent les programmes et projets bilatéraux et multilatéraux visant à définir, entreprendre, évaluer et financer la collecte, l’analyse
 et l’échange de données et d’informations, y compris, entre autres, de séries
 intégrées d’indicateurs physiques, biologiques, sociaux et économiques;
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
 
 d)
 
@@ -692,23 +709,28 @@ contre la désertification et l’atténuation des effets de la sécheresse; et
 
 g)
 
-sous réserve des dispositions de leur législation et/ou de leurs politiques nationales, échangent des informations sur les connaissances traditionnelles et
-locales en veillant à en assurer dûment la protection et en faisant profiter de
-manière approprié les populations locales concernées des avantages qui en
-découlent, de façon équitable et selon des modalités arrêtées d’un commun
-accord.
+sous réserve des dispositions de leur législation et/ou de leurs politiques
+nationales, échangent des informations sur les connaissances traditionnelles
 
+Lutte contre la désertification - Conv. des Nations Unies
+
+0.451.1
+
+et locales en veillant à en assurer dûment la protection et en faisant profiter
+de manière approprié les populations locales concernées des avantages qui
+en découlent, de façon équitable et selon des modalités arrêtées d’un commun accord.
 Art. 17
 
 Recherche-développement
 
-1. Les Parties s’engagent, selon leurs capacités respectives, à favoriser la coopération technique et scientifique dans les domaines de la lutte contre la désertification
-et de l’atténuation des effets de la sécheresse par l’intermédiaire des institutions
-compétentes aux niveaux national, sous-régional, régional et international. A cet effet, elles appuient les activités de recherche qui:
+1. Les Parties s’engagent, selon leurs capacités respectives, à favoriser la coopération technique et scientifique dans les domaines de la lutte contre la désertification et
+de l’atténuation des effets de la sécheresse par l’intermédiaire des institutions compétentes aux niveaux national, sous-régional, régional et international. A cet effet,
+elles appuient les activités de recherche qui:
 a)
 
 aident à mieux comprendre les processus qui aboutissent à la désertification
-et à la sécheresse aussi bien que l’impact et le rôle respectif des facteurs naturels et humains qui en sont la cause, en vue de lutter contre la désertification et d’atténuer les effets de la sécheresse et de parvenir à une meilleure
+et à la sécheresse aussi bien que l’impact et le rôle respectif des facteurs
+naturels et humains qui en sont la cause, en vue de lutter contre la désertification et d’atténuer les effets de la sécheresse et de parvenir à une meilleure
 productivité ainsi qu’à une utilisation et une gestion durables des ressources;
 
 b)
@@ -720,21 +742,16 @@ c)
 
 sauvegardent, intègrent et valorisent les connaissances, savoir-faire et pratiques locaux et traditionnels et en confirment la validité en s’assurant, conformément à leur législation et/ou à leurs politiques nationales respectives,
 que les détenteurs de ces connaissances tirent directement profit, de façon
-équitable et selon des modalités arrêtées d’un commun accord, de toute exploitation commerciale qui pourrait en être faite ou de tout progrès technologique qui pourrait en découler;
+équitable et selon des modalités arrêtées d’un commun accord, de toute
+exploitation commerciale qui pourrait en être faite ou de tout progrès technologique qui pourrait en découler;
 
 d)
 
 développent et renforcent les capacités de recherche nationales, sousrégionales et régionales dans les pays en développement touchés Parties,
 particulièrement en Afrique, y compris le développement des compétences
 locales et le renforcement des capacités appropriées, surtout dans les pays où
-
-13
-
-0.451.1
-
-Protection de la nature et du paysage
-
 l’infrastructure de la recherche est faible, en accordant une attention particulière à la recherche socio-économique pluridisciplinaire et participative;
+
 e)
 
 tiennent compte, lorsqu’il y a lieu, des rapports entre la pauvreté, les migrations dues à des facteurs écologiques et la désertification;
@@ -749,6 +766,12 @@ g)
 
 permettent d’accroître les ressources en eau disponibles dans les zones touchées, au moyen, notamment, de l’ensemencement des nuages.
 
+13
+
+0.451.1
+
+Protection de la nature et du paysage
+
 2. Les priorités en matière de recherche pour les différentes régions et sous-régions,
 qui varient en fonction de la situation locale, devraient être indiquées dans les programmes d’action. La Conférence des Parties réexamine périodiquement ces priorités, en se fondant sur les avis du Comité de la science et de la technologie.
 Art. 18
@@ -756,13 +779,13 @@ Art. 18
 Transfert, acquisition, adaptation et mise au point de technologies
 
 1. Les Parties s’engagent, ainsi qu’elles en sont convenues d’un commun accord et
-conformément à leur législation et/ou leurs politiques nationales, à promouvoir, financer et/ou faciliter le financement du transfert, de l’acquisition, de l’adaptation et
+conformément à leur législation et/ou leurs politiques nationales, à promouvoir,
+financer et/ou faciliter le financement du transfert, de l’acquisition, de l’adaptation et
 de la mise au point de technologies écologiquement rationnelles, économiquement
 viables et socialement acceptables pour lutter contre la désertification et/ou atténuer
 les effets de la sécheresse, en vue de contribuer à l’instauration d’un développement
-durable dans les zones touchées. Cette coopération est menée à l’échelon bilatéral
-ou multilatéral, selon qu’il convient, les Parties mettant pleinement à profit le savoir-faire des organisations intergouvernementales et non gouvernementales. En
-particulier, les Parties:
+durable dans les zones touchées. Cette coopération est menée à l’échelon bilatéral ou
+multilatéral, selon qu’il convient, les Parties mettant pleinement à profit le savoirfaire des organisations intergouvernementales et non gouvernementales. En particulier, les Parties:
 
 14
 
@@ -788,10 +811,6 @@ c)
 facilitent la coopération technologique entre les pays touchés Parties grâce à
 une assistance financière ou par d’autres moyens appropriés;
 
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
 d)
 
 élargissent la coopération technologique avec les pays en développement
@@ -802,9 +821,14 @@ d’existence, et
 e)
 
 prennent les dispositions voulues pour instaurer sur les marchés nationaux
-des conditions et des mesures d’incitation, fiscales ou autres, de nature à favoriser la mise au point, le transfert, l’acquisition et l’adaptation de technologies, connaissances, savoir-faire et pratiques appropriés, y compris des
+des conditions et des mesures d’incitation, fiscales ou autres, de nature à
+favoriser la mise au point, le transfert, l’acquisition et l’adaptation de technologies, connaissances, savoir-faire et pratiques appropriés, y compris des
 dispositions pour assurer une protection adéquate et effective des droits de
 propriété intellectuelle.
+
+Lutte contre la désertification - Conv. des Nations Unies
+
+0.451.1
 
 2. Les Parties, selon leurs capacités respectives et conformément à leur législation
 et/ou leurs politiques nationales, protègent, s’emploient à promouvoir et utilisent en
@@ -848,12 +872,6 @@ a)
 grâce à la pleine participation de la population à tous les niveaux, en particulier au niveau local, tout spécialement des femmes et des jeunes, avec la
 coopération d’organisations non gouvernementales et locales;
 
-15
-
-0.451.1
-
-Protection de la nature et du paysage
-
 b)
 
 en renforçant les capacités de formation et de recherche au niveau national
@@ -869,6 +887,11 @@ d)
 
 en encourageant l’utilisation et la diffusion des connaissances, savoir-faire et
 pratiques des populations locales dans le cadre des programmes de coopération technique, chaque fois que cela est possible;
+15
+
+0.451.1
+
+Protection de la nature et du paysage
 
 e)
 
@@ -880,11 +903,13 @@ f)
 
 en dispensant une formation appropriée relative à l’utilisation des sources
 d’énergie de substitution, en particulier des sources d’énergie renouvelables,
-et en fournissant les technologies voulues afin, notamment, de réduire la dépendance à l’égard du bois de feu;
+et en fournissant les technologies voulues afin, notamment, de réduire la
+dépendance à l’égard du bois de feu;
 
 g)
 
-grâce à la coopération, ainsi qu’elles en sont convenues d’un commun accord, en vue de renforcer la capacité des pays en développement touchés
+grâce à la coopération, ainsi qu’elles en sont convenues d’un commun
+accord, en vue de renforcer la capacité des pays en développement touchés
 Parties de mettre au point et d’exécuter des programmes dans le domaine de
 la collecte, de l’analyse et de l’échange d’informations, en application de
 l’art. 16;
@@ -892,8 +917,7 @@ l’art. 16;
 h)
 
 grâce à des formules novatrices pour promouvoir de nouveaux moyens
-d’existence, y compris la formation en vue de l’acquisition de nouvelles
-qualifications;
+d’existence, y compris la formation en vue de l’acquisition de nouvelles qualifications;
 
 i)
 
@@ -916,40 +940,44 @@ au moyen de programmes d’échange de personnel afin de renforcer les capacité
 autres Parties et les organisations intergouvernementales et non gouvernementales
 compétentes, selon qu’il convient, à un examen pluridisciplinaire des capacités et
 installations disponibles aux niveaux local et national, et des possibilités de les renforcer.
-
-16
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
 3. Les Parties coopèrent les unes avec les autres et par l’intermédiaire des organisations intergouvernementales compétentes, ainsi qu’avec des organisations non gouvernementales, pour entreprendre et appuyer des programmes de sensibilisation et
 d’éducation du public dans les pays touchés Parties et, lorsqu’il y a lieu, dans les
 pays non touchés Parties afin de faire mieux comprendre quels sont les causes et les
 effets de la désertification et de la sécheresse et combien il importe d’atteindre les
 objectifs de la présente Convention. A cet effet, elles:
+
+16
+
 a)
 
 organisent des campagnes de sensibilisation destinées au grand public;
 
 b)
 
-s’emploient à promouvoir, de façon permanente, l’accès du public aux informations pertinentes, ainsi qu’une large participation de ce dernier aux activités d’éducation et de sensibilisation;
+s’emploient à promouvoir, de façon permanente, l’accès du public aux
+informations pertinentes, ainsi qu’une large participation de ce dernier aux
+activités d’éducation et de sensibilisation;
 
 c)
 
 encouragent la création d’association qui contribuent à sensibiliser le public;
 
+Lutte contre la désertification - Conv. des Nations Unies
+
+0.451.1
+
 d)
 
 mettent au point et échangent du matériel éducatif et de sensibilisation du
-public, si possible dans les langues locales, échangent et détachent des experts pour former le personnel des pays en développement touchés Parties à
-la mise en œuvre de programmes d’éducation et de sensibilisation, et mettent
-pleinement à profit le matériel éducatif disponible dans les organismes internationaux compétents;
+public, si possible dans les langues locales, échangent et détachent des
+experts pour former le personnel des pays en développement touchés Parties
+à la mise en œuvre de programmes d’éducation et de sensibilisation, et mettent pleinement à profit le matériel éducatif disponible dans les organismes
+internationaux compétents;
 
 e)
 
-évaluent les besoins en matière d’éducation dans les zones touchées, élaborent des programmes scolaires appropriés et développent, selon que de besoin, les programmes éducatifs et d’alphabétisation des adultes et les possibilités offertes à tous, en particulier aux filles et aux femmes, en vue de
+évaluent les besoins en matière d’éducation dans les zones touchées, élaborent des programmes scolaires appropriés et développent, selon que de
+besoin, les programmes éducatifs et d’alphabétisation des adultes et les possibilités offertes à tous, en particulier aux filles et aux femmes, en vue de
 l’identification, de la conservation ainsi que de l’utilisation et de la gestion
 durables des ressources naturelles des zones touchées; et
 
@@ -960,10 +988,11 @@ dans les systèmes d’éducation et dans les programmes d’enseignement extras
 pratique.
 
 4. La Conférence des Parties constitue et/ou renforce des réseaux de centres régionaux d’éducation et de formation pour lutter contre la désertification et atténuer les
-effets de la sécheresse. Ces réseaux sont coordonnés par une institution créée ou désignée à cet effet afin de former du personnel scientifique, technique et de gestion et
-de renforcer les institutions chargées de l’éducation et de la formation dans les pays
-touchés Parties, lorsqu’il y a lieu, en vue de l’harmonisation des programmes et de
-l’organisation d’échanges d’expériences entre ces institutions. Ces réseaux coopèrent étroitement avec les organisations intergouvernementales et non gouvernementales compétentes pour éviter les doubles emplois.
+effets de la sécheresse. Ces réseaux sont coordonnés par une institution créée ou
+désignée à cet effet afin de former du personnel scientifique, technique et de gestion
+et de renforcer les institutions chargées de l’éducation et de la formation dans les
+pays touchés Parties, lorsqu’il y a lieu, en vue de l’harmonisation des programmes et
+de l’organisation d’échanges d’expériences entre ces institutions. Ces réseaux coopèrent étroitement avec les organisations intergouvernementales et non gouvernementales compétentes pour éviter les doubles emplois.
 Art. 20
 
 Ressources financières
@@ -971,13 +1000,6 @@ Ressources financières
 1. Les moyens de financement étant d’une importance fondamentale pour atteindre
 l’objectif de la Convention, les Parties ne ménagent aucun effort, dans la mesure de
 leurs capacités, pour faire en sorte que des ressources financières adéquates soient
-
-17
-
-0.451.1
-
-Protection de la nature et du paysage
-
 dégagées en faveur de programmes de lutte contre la désertification et d’atténuation
 des effets de la sécheresse.
 2. A cet égard, les pays développés Parties, tout en donnant la priorité aux pays
@@ -994,9 +1016,14 @@ b)
 promouvoir la mobilisation de ressources financières adéquates, prévisibles
 et en temps voulu, y compris de fonds nouveaux et additionnels fournis par
 le Fonds pour l’environnement mondial pour financer les coûts supplémentaires convenus des activités se rapportant à la désertification qui relèvent de
+17
+
+0.451.1
+
+Protection de la nature et du paysage
+
 ses quatre principaux domaines d’action, conformément aux dispositions
 pertinentes de l’instrument portant création dudit Fonds;
-
 c)
 
 faciliter, grâce à la coopération internationale, le transfert de technologie, de
@@ -1007,31 +1034,27 @@ d)
 étudier, en coopération avec les pays en développement touchés Parties, des
 méthodes novatrices et des incitations possibles pour mobiliser et acheminer
 des ressources, y compris celles de fondations, d’organisations non gouvernementales et d’autres entités du secteur privé, en particulier les conversions
-de créances et d’autres moyens novateurs qui permettent d’accroître le financement en réduisant la charge de la dette extérieure des pays en développement touchés Parties, en particulier de ceux qui se trouvent en Afrique.
+de créances et d’autres moyens novateurs qui permettent d’accroître le
+financement en réduisant la charge de la dette extérieure des pays en développement touchés Parties, en particulier de ceux qui se trouvent en Afrique.
 
 3. Les pays en développement touchés Parties, compte tenu de leurs moyens,
 s’engagent à mobiliser des ressources financières adéquates pour mettre en œuvre
 leurs programmes d’action nationaux.
 4. Lorsqu’elles mobilisent des ressources financières, les Parties s’efforcent d’utiliser pleinement et de continuer à améliorer qualitativement tous les mécanismes et
 sources de financement nationaux, bilatéraux et multilatéraux en recourant à des
-consortiums, à des programmes communs et à des financements parallèles, et recherchent la participation des mécanismes et sources de financement du secteur privé, notamment ceux des organisations non gouvernementales. A cette fin, les Parties
-utilisent pleinement les mécanismes opérationnels mis au point en application de
-l’art. 14.
+consortiums, à des programmes communs et à des financements parallèles, et
+recherchent la participation des mécanismes et sources de financement du secteur
+privé, notamment ceux des organisations non gouvernementales. A cette fin, les
+Parties utilisent pleinement les mécanismes opérationnels mis au point en application de l’art. 14.
 5. Afin de mobiliser les ressources financières dont les pays en développement touchés Parties ont besoin pour lutter contre la désertification et atténuer les effets de la
 sécheresse, les Parties:
 a)
-
-18
 
 rationalisent et renforcent la gestion des ressources déjà allouées à la lutte
 contre la désertification et à l’atténuation des effets de la sécheresse en les
 utilisant de manière plus efficace et efficiente, en évaluant leurs succès et
 leurs échecs, en supprimant les entraves à leur emploi efficace et, là où c’est
 nécessaire, en réorientant les programmes à la lumière de l’approche intégrée à long terme adoptée en vertu de la présente Convention;
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
 
 b)
 
@@ -1046,11 +1069,21 @@ c)
 examinent les moyens par lesquels la coopération régionale et sous-régionale
 peut être renforcée pour appuyer les efforts faits au niveau national.
 
-6. Les autres Parties sont encouragées à fournir, à titre volontaire, les connaissances, le savoir-faire et les techniques concernant la désertification et/ou des ressources financières aux pays en développement touchés Parties.
+6. Les autres Parties sont encouragées à fournir, à titre volontaire, les connaissances,
+le savoir-faire et les techniques concernant la désertification et/ou des ressources
+financières aux pays en développement touchés Parties.
+
+18
+
+Lutte contre la désertification - Conv. des Nations Unies
+
+0.451.1
+
 7. En remplissant les obligations qui leur incombent selon la Convention, y compris
-en particulier celles se rapportant aux ressources financières et au transfert de technologie, les pays développés Parties aideront de façon significative les pays en développement touchés Parties, particulièrement ceux d’Afrique, à s’acquitter pleinement de leurs obligations selon la Convention. En remplissant leurs obligations, les
-pays développés Parties devraient prendre pleinement en compte le fait que le développement économique et social et l’élimination de la pauvreté sont les premières
-priorités des pays en développement touchés Parties, particulièrement ceux
+en particulier celles se rapportant aux ressources financières et au transfert de technologie, les pays développés Parties aideront de façon significative les pays en
+développement touchés Parties, particulièrement ceux d’Afrique, à s’acquitter pleinement de leurs obligations selon la Convention. En remplissant leurs obligations,
+les pays développés Parties devraient prendre pleinement en compte le fait que le
+développement économique et social et l’élimination de la pauvreté sont les premières priorités des pays en développement touchés Parties, particulièrement ceux
 d’Afrique.
 Art. 21
 
@@ -1073,7 +1106,8 @@ de financement ainsi que leur évaluation, conformément à l’art. 20;
 
 c)
 
-fournir régulièrement aux Parties intéressées et aux organisations intergouvernementales et non gouvernementales compétentes, afin de faciliter la coordination entre elles, des renseignements sur les sources de financement
+fournir régulièrement aux Parties intéressées et aux organisations intergouvernementales et non gouvernementales compétentes, afin de faciliter la
+coordination entre elles, des renseignements sur les sources de financement
 disponibles et sur les modes de financement;
 
 d)
@@ -1082,25 +1116,24 @@ faciliter, selon qu’il convient, la création de mécanismes tels que des fond
 nationaux relatifs à la désertification, y compris ceux qui font appel à la participation d’organisations non gouvernementales, pour acheminer rapidement et efficacement les ressources financières au niveau local dans les pays
 en développement touchés Parties; et
 
-19
-
-0.451.1
-
 e)
 
-Protection de la nature et du paysage
+renforcer les fonds et mécanismes financiers existants aux niveaux sousrégional et régional, en particulier en Afrique, pour appuyer plus efficacement la mise en œuvre de la Convention.
 
-renforcer les fonds et mécanismes financiers existants aux niveaux sous-régional et régional, en particulier en Afrique, pour appuyer plus efficacement
-la mise en œuvre de la Convention.
-
-2. La Conférence des Parties encourage aussi l’apport, par l’intermédiaire des
-divers mécanismes du système des Nations Unies et des institutions financières
-multilatérales, d’un appui aux niveaux national, sous-régional et régional pour les
-activités qui permettent aux pays en développement Parties de s’acquitter des obligations qui leur incombent en vertu de la Convention.
+2. La Conférence des Parties encourage aussi l’apport, par l’intermédiaire des divers
+mécanismes du système des Nations Unies et des institutions financières multilatérales, d’un appui aux niveaux national, sous-régional et régional pour les activités qui
+permettent aux pays en développement Parties de s’acquitter des obligations qui leur
+incombent en vertu de la Convention.
 3. Les pays en développement touchés Parties utilisent et, si nécessaire, établissent
 et/ou renforcent des mécanismes nationaux de coordination intégrés dans les programmes nationaux de développement et à même d’assurer l’emploi rationnel de
 toutes les ressources financières disponibles. Ils ont aussi recours à des processus
 fondés sur la participation, qui font appel aux organisations non gouvernementales,
+19
+
+0.451.1
+
+Protection de la nature et du paysage
+
 aux groupes locaux et au secteur privé, pour trouver des fonds, pour élaborer et
 mettre en œuvre des programmes et assurer l’accès des groupes au niveau local aux
 financements. Ces actions peuvent être rehaussées par une coordination améliorée et
@@ -1128,7 +1161,8 @@ de financement et les sources d’assistance financière, ainsi que sur l’amé
 c)
 
 fournisse aux Parties intéressées et aux organisations intergouvernementales
-et non gouvernementales compétentes des informations sur les sources de financement disponibles et sur les modes de financement afin de faciliter la
+et non gouvernementales compétentes des informations sur les sources de
+financement disponibles et sur les modes de financement afin de faciliter la
 coordination entre elles; et
 
 d)
@@ -1138,15 +1172,15 @@ deuxième session ordinaire de celle-ci.
 
 6. La Conférence des Parties prend, à sa première session, avec l’organisation
 qu’elle a identifiée pour y installer le Mécanisme mondial, des dispositions appropriées pour les opérations administratives de ce dernier, en faisant appel, dans la mesure du possible, aux ressources budgétaires et humaines existantes.
+7. La Conférence des Parties examine à sa troisième session ordinaire les politiques,
+modalités de fonctionnement et activités du Mécanisme mondial lequel est responsable envers elle en vertu du par. 4, en tenant compte des dispositions de l’art. 7. Sur
+la base de cet examen, elle envisage et prend les mesures appropriées.
+
 20
 
 Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
-
-7. La Conférence des Parties examine à sa troisième session ordinaire les politiques,
-modalités de fonctionnement et activités du Mécanisme mondial lequel est responsable envers elle en vertu du par. 4, en tenant compte des dispositions de l’art. 7. Sur
-la base de cet examen, elle envisage et prend les mesures appropriées.
 
 Quatrième partie
 Institutions
@@ -1160,7 +1194,9 @@ dans les limites de son mandat, les décisions nécessaires pour en promouvoir l
 en œuvre effective. En particulier, elle:
 a)
 
-fait régulièrement le point sur la mise en œuvre de la Convention et le fonctionnement des arrangements institutionnels à la lumière de l’expérience acquise aux niveaux national, sous-régional, régional et international et en tenant compte de l’évolution des connaissances scientifiques et technologiques;
+fait régulièrement le point sur la mise en œuvre de la Convention et le fonctionnement des arrangements institutionnels à la lumière de l’expérience
+acquise aux niveaux national, sous-régional, régional et international et en
+tenant compte de l’évolution des connaissances scientifiques et technologiques;
 
 b)
 
@@ -1208,16 +1244,17 @@ j)
 exerce les autres fonctions qui peuvent être nécessaires pour atteindre
 l’objectif de la Convention.
 
+3. A sa première session, la Conférence des Parties adopte, par consensus, son
+règlement intérieur, qui définit les procédures de prise de décisions applicables aux
+questions pour lesquelles la Convention n’en a pas déjà prévu. Des majorités particulières peuvent être requises pour l’adoption de certaines décisions.
+4. La première session de la Conférence des Parties est convoquée par le Secrétariat
+provisoire visé à l’art. 35 et se tient un an au plus tard après l’entrée en vigueur de la
 21
 
 0.451.1
 
 Protection de la nature et du paysage
 
-3. A sa première session, la Conférence des Parties adopte, par consensus, son règlement intérieur, qui définit les procédures de prise de décisions applicables aux
-questions pour lesquelles la Convention n’en a pas déjà prévu. Des majorités particulières peuvent être requises pour l’adoption de certaines décisions.
-4. La première session de la Conférence des Parties est convoquée par le Secrétariat
-provisoire visé à l’art. 35 et se tient un an au plus tard après l’entrée en vigueur de la
 Convention. A moins que la Conférence des Parties n’en décide autrement, les
 deuxième, troisième et quatrième sessions ordinaires se tiendront annuellement, et
 les sessions ordinaires ultérieures tous les deux ans.
@@ -1254,10 +1291,6 @@ b)
 
 compiler et transmettre les rapports qu’il reçoit;
 
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
 c)
 
 faciliter, à leur demande, l’octroi d’une aide aux pays en développement
@@ -1270,6 +1303,10 @@ d)
 coordonner ses activités avec celles des secrétariats des autres organismes et
 conventions internationaux pertinents;
 
+Lutte contre la désertification - Conv. des Nations Unies
+
+0.451.1
+
 e)
 
 conclure, selon les directives de la Conférence des Parties, les arrangements
@@ -1278,9 +1315,8 @@ de s’acquitter efficacement de ses fonctions;
 
 f)
 
-établir des rapports dans lesquels il rend compte de la façon dont il
-s’acquitte des fonctions qui lui sont assignées par la présente Convention et
-les présenter à la Conférence des Parties, et
+établir des rapports dans lesquels il rend compte de la façon dont il s’acquitte
+des fonctions qui lui sont assignées par la présente Convention et les présenter à la Conférence des Parties, et
 
 g)
 
@@ -1294,10 +1330,13 @@ Comité de la science et de la technologie
 
 1. Il est créé un Comité de la science et de la technologie en tant qu’organe subsidiaire de la Conférence des Parties afin de fournir à celle-ci des informations et des
 avis sur des questions technologiques relatives à la lutte contre la désertification et à
-l’atténuation des effets de la sécheresse. Le Comité se réunit à l’occasion des sessions ordinaires de la Conférence des Parties. C’est un organe pluridisciplinaire ouvert à la participation de toutes les Parties. Il est composé de représentants des gouvernements faisant autorité dans leur domaine de compétence. La Conférence des
-Parties arrête le mandat du Comité à sa première session.
+l’atténuation des effets de la sécheresse. Le Comité se réunit à l’occasion des sessions ordinaires de la Conférence des Parties. C’est un organe pluridisciplinaire
+ouvert à la participation de toutes les Parties. Il est composé de représentants des
+gouvernements faisant autorité dans leur domaine de compétence. La Conférence
+des Parties arrête le mandat du Comité à sa première session.
 2. La Conférence des Parties établit et tient à jour un fichier d’experts indépendants
-possédant des connaissances spécialisées et une expérience dans les domaines concernés. Ce fichier est établi à partir des candidatures présentées par écrit par les Parties, compte tenu de la nécessité d’une approche pluridisciplinaire et d’une large représentation géographique.
+possédant des connaissances spécialisées et une expérience dans les domaines concernés. Ce fichier est établi à partir des candidatures présentées par écrit par les Parties, compte tenu de la nécessité d’une approche pluridisciplinaire et d’une large
+représentation géographique.
 3. La Conférence des Parties peut, selon que de besoin, nommer des groupes spéciaux pour donner des informations et des avis, par l’intermédiaire du Comité, sur
 des questions particulières concernant l’état des connaissances dans les domaines de
 la science et de la technologie ayant un rapport avec la lutte contre la désertification
@@ -1307,14 +1346,7 @@ d’une approche pluridisciplinaire et d’une large représentation géographiq
 experts ont une formation scientifique et une expérience pratique et seront nommés
 par la Conférence des Parties sur recommandation du Comité. La Conférence des
 Parties arrête le mandat et les modalités de fonctionnement de ces groupes.
-
-23
-
-0.451.1
-
 Art. 25
-
-Protection de la nature et du paysage
 
 Constitution d’un réseau d’institutions, d’organismes et d’organes
 existants
@@ -1322,6 +1354,13 @@ existants
 1. Le Comité de la science et de la technologie prend, sous le contrôle de la Conférence des Parties, des dispositions pour que soient entrepris un recensement et une
 évaluation des réseaux, institutions, organismes et organes existants, disposés à
 constituer les unités d’un réseau. Ce réseau concourt à la mise en œuvre de la Convention.
+
+23
+
+0.451.1
+
+Protection de la nature et du paysage
+
 2. En fonction des résultats des travaux de recensement et d’évaluation visés au
 par. 1, le Comité de la science et de la technologie fait des recommandations à la
 Conférence des Parties sur les moyens de faciliter et de renforcer l’association des
@@ -1356,17 +1395,23 @@ leur mise en œuvre.
 4. Tout groupe de pays touchés Parties peut faire une communication conjointe sur
 les mesures prises aux niveaux sous-régional et/ou régional dans le cadre des programmes d’action.
 5. Les pays développés Parties rendent compte des mesures qu’ils ont prises pour
-aider à l’élaboration et à la mise en œuvre des programmes d’action, et donnent notamment des informations sur les ressources financières qu’ils ont fournies, ou qu’ils
-fournissent, au titre de la Convention.
+aider à l’élaboration et à la mise en œuvre des programmes d’action, et donnent
+notamment des informations sur les ressources financières qu’ils ont fournies, ou
+qu’ils fournissent, au titre de la Convention.
+6. Les informations communiquées en vertu des par. 1 à 4 sont transmises dans les
+meilleurs délais par le Secrétariat permanent à la Conférence des Parties et à tout
+organe subsidiaire compétent.
+7. La Conférence des Parties facilite la fourniture, à leur demande, aux pays en
+développement touchés Parties, en particulier en Afrique, d’un appui technique et
+financier pour compiler et communiquer les informations visées au présent article
+
 24
 
 Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
 
-6. Les informations communiquées en vertu des par. 1 à 4 sont transmises dans les
-meilleurs délais par le Secrétariat permanent à la Conférence des Parties et à tout organe subsidiaire compétent.
-7. La Conférence des Parties facilite la fourniture, à leur demande, aux pays en développement touchés Parties, en particulier en Afrique, d’un appui technique et financier pour compiler et communiquer les informations visées au présent article ainsi que pour déterminer les besoins techniques et financiers liés aux programmes
+ainsi que pour déterminer les besoins techniques et financiers liés aux programmes
 d’action.
 Art. 27
 
@@ -1381,9 +1426,10 @@ Règlement des différends
 
 1. Les Parties règlent tout différend surgissant entre elles à propos de l’interprétation ou de la mise en œuvre de la Convention par voie de négociation ou par tout
 autre moyen pacifique de leur choix.
-2. Lorsqu’elle ratifie, accepte ou approuve la Convention ou y adhère ou à tout autre moment par la suite, toute Partie qui n’est pas une organisation d’intégration
-économique régionale peut déclarer, dans un instrument écrit soumis au dépositaire,
-que pour tout différend concernant l’interprétation ou la mise en œuvre de la Convention, elle reconnaît comme obligatoires, dans ses relations avec toute Partie acceptant la même obligation, l’un des deux ou les deux moyens de règlement des
+2. Lorsqu’elle ratifie, accepte ou approuve la Convention ou y adhère ou à tout autre
+moment par la suite, toute Partie qui n’est pas une organisation d’intégration économique régionale peut déclarer, dans un instrument écrit soumis au dépositaire, que
+pour tout différend concernant l’interprétation ou la mise en œuvre de la Convention, elle reconnaît comme obligatoires, dans ses relations avec toute Partie
+acceptant la même obligation, l’un des deux ou les deux moyens de règlement des
 différends ci-après:
 a)
 
@@ -1402,16 +1448,18 @@ mois à compter du dépôt, auprès du dépositaire, de la notification écrite 
 5. L’expiration d’une déclaration, la notification de la révocation d’une déclaration
 ou le dépôt d’une nouvelle déclaration n’affecte en rien la procédure en cours devant
 un tribunal arbitral ou devant la Cour internationale de Justice, à moins que les Parties au différend n’en conviennent autrement.
-6. Si les Parties à un différend n’ont pas accepté la même procédure ou n’ont accepté aucune des procédures visées au par. 2, et si elles n’ont pu régler leur différend dans les 12 mois qui suivent la notification par une Partie à une autre Partie de
+6. Si les Parties à un différend n’ont pas accepté la même procédure ou n’ont accepté aucune des procédures visées au par. 2, et si elles n’ont pu régler leur différend
+dans les 12 mois qui suivent la notification par une Partie à une autre Partie de
+l’existence d’un différend entre elles, celui-ci est soumis à la conciliation, à la
+demande de l’une quelconque des Parties au différend, conformément à la procédure
+adoptée, aussitôt que possible, par la Conférence des Parties, dans une annexe.
+
 25
 
 0.451.1
+Art. 29
 
 Protection de la nature et du paysage
-
-l’existence d’un différend entre elles, celui-ci est soumis à la conciliation, à la demande de l’une quelconque des Parties au différend, conformément à la procédure
-adoptée, aussitôt que possible, par la Conférence des Parties, dans une annexe.
-Art. 29
 
 Statut des annexes
 
@@ -1432,8 +1480,9 @@ l’amendement est proposé pour adoption. Le Secrétariat permanent communique
 3. Les Parties n’épargnent aucun effort pour parvenir à un accord par consensus sur
 toute proposition d’amendement à la Convention. Si tous leurs efforts dans ce sens
 sont demeurés vains et si aucun accord ne s’est dégagé, l’amendement est adopté, en
-dernier ressort, par un vote à la majorité des deux tiers des Parties présentes et votantes. Une fois adopté, l’amendement est communiqué par le Secrétariat permanent
-au dépositaire, qui le transmet à toutes les Parties pour ratification, acceptation, approbation ou adhésion.
+dernier ressort, par un vote à la majorité des deux tiers des Parties présentes et
+votantes. Une fois adopté, l’amendement est communiqué par le Secrétariat permanent au dépositaire, qui le transmet à toutes les Parties pour ratification, acceptation,
+approbation ou adhésion.
 4. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion concernant un amendement sont déposé auprès du dépositaire. Tout amendement adopté
 en vertu du par. 3 entre en vigueur à l’égard des Parties qui l’ont accepté le quatrevingt-dixième jour qui suit la date de réception par le dépositaire des instruments de
 ratification, d’acceptation, d’approbation ou d’adhésion des deux tiers au moins des
@@ -1441,25 +1490,29 @@ Parties à la Convention qui étaient Parties au moment de l’adoption de l’a
 5. L’amendement entre en vigueur à l’égard de toute autre Partie le quatre-vingtdixième jour qui suit la date du dépôt par cette Partie, auprès du dépositaire, de son
 instrument de ratification, d’acceptation, d’approbation ou d’adhésion concernant
 ledit amendement.
-6. Aux fins du présent article et de l’art. 31, l’expression «Parties présentes et votantes» désigne les Parties présentes qui émettent un vote affirmatif ou négatif.
+6. Aux fins du présent article et de l’art. 31, l’expression «Parties présentes et
+votantes» désigne les Parties présentes qui émettent un vote affirmatif ou négatif.
 Art. 31
 
 Adoption et amendements d’annexés
 
 1. Toute nouvelle annexe à la Convention et tout amendement à une annexe sont
 proposés et adoptés selon la procédure prévue à l’art. 30 pour les amendements à la
-Convention, étant entendu toutefois que toute nouvelle annexe concernant la mise
+Convention, étant entendu toutefois que toute nouvelle annexe concernant la mise en
+œuvre au niveau régional ou tout amendement à une annexe concernant la mise en
+œuvre au niveau régional doit, pour être adopté, recueillir la majorité des deux tiers
+des voix des Parties de la région concernée présentes et votantes comme le prévoit
+
 26
 
 Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
 
-en œuvre au niveau régional ou tout amendement à une annexe concernant la mise
-en œuvre au niveau régional doit, pour être adopté, recueillir la majorité des deux
-tiers des voix des Parties de la région concernée présentes et votantes comme le prévoit cet article. L’adoption ou l’amendement d’une annexe est notifié à toutes les
-Parties par le dépositaire.
-2. Toute annexe, autre qu’une nouvelle annexe concernant la mise en œuvre au niveau régional, ou tout amendement à une annexe, autre qu’un amendement à une
+cet article. L’adoption ou l’amendement d’une annexe est notifié à toutes les Parties
+par le dépositaire.
+2. Toute annexe, autre qu’une nouvelle annexe concernant la mise en œuvre au
+niveau régional, ou tout amendement à une annexe, autre qu’un amendement à une
 annexe concernant la mise en œuvre au niveau régional, qui a été adopté conformément au par. 1, entre en vigueur six mois après la date à laquelle le dépositaire en a
 notifié l’adoption aux Parties, à l’égard de toutes les Parties à la Convention, à
 l’exception de celles qui, dans l’intervalle, ont notifié par écrit au dépositaire
@@ -1470,30 +1523,25 @@ conformément au par. 1 entre en vigueur six mois après la date à laquelle le 
 l’exception de:
 a)
 
-toute Partie qui, dans cet intervalle de six mois, a notifié par écrit au dépositaire qu’elle n’acceptait pas la nouvelle annexe concernant la mise en œuvre au niveau régional ou l’amendement à l’annexe concernant la mise en
-œuvre au niveau régional et, dans ces cas, cette annexe ou cet amendement
-entre en vigueur à l’égard des Parties qui retirent leur notification de nonacceptation le quatre-vingt-dixième jour qui suit la date de réception par le
-dépositaire de la notification de ce retrait; et
+toute Partie qui, dans cet intervalle de six mois, a notifié par écrit au dépositaire qu’elle n’acceptait pas la nouvelle annexe concernant la mise en œuvre
+au niveau régional ou l’amendement à l’annexe concernant la mise en œuvre
+au niveau régional et, dans ces cas, cette annexe ou cet amendement entre en
+vigueur à l’égard des Parties qui retirent leur notification de non-acceptation
+le quatre-vingt-dixième jour qui suit la date de réception par le dépositaire
+de la notification de ce retrait; et
 
 b)
 
 toute Partie qui, conformément au par. 4 de l’art. 34, a fait une déclaration
-relative aux nouvelles annexes concernant la mise en œuvre au niveau régional ou aux amendements aux annexes concernant la mise en œuvre au niveau
-régional et, dans ce cas, l’annexe ou l’amendement entre en vigueur à
+relative aux nouvelles annexes concernant la mise en œuvre au niveau régional ou aux amendements aux annexes concernant la mise en œuvre au
+niveau régional et, dans ce cas, l’annexe ou l’amendement entre en vigueur à
 l’égard de cette Partie le quatre-vingt-dixième jour qui suit la date à laquelle
 elle a déposé auprès du dépositaire son instrument de ratification, d’acceptation ou d’approbation de ladite annexe ou dudit amendement, ou son instrument d’adhésion,
 
 4. Si l’adoption d’une annexe ou d’un amendement à une annexe implique
-l’adoption d’un amendement à la Convention, cette annexe ou cet amendement à
-une annexe n’entre en vigueur que lorsque l’amendement à la Convention entre luimême en vigueur.
-
-27
-
-0.451.1
-
+l’adoption d’un amendement à la Convention, cette annexe ou cet amendement à une
+annexe n’entre en vigueur que lorsque l’amendement à la Convention entre luimême en vigueur.
 Art. 32
-
-Protection de la nature et du paysage
 
 Droit de vote
 
@@ -1502,6 +1550,13 @@ d’une voix.
 2. Dans les domaines relevant de leur compétence, les organisations d’intégration
 économique régionale disposent, pour exercer leur droit de vote, d’un nombre de
 voix égal au nombre de leurs Etats membres qui sont Parties à la Convention. Ces
+
+27
+
+0.451.1
+
+Protection de la nature et du paysage
+
 organisations n’exercent pas leur droit de vote si l’un quelconque de leurs Etats
 membres exerce le sien, et inversement.
 
@@ -1531,25 +1586,26 @@ sont également Parties à la Convention, l’organisation et ses Etats membres 
 que leur impose la Convention. En pareil cas, l’organisation et ses Etats membres ne
 sont pas habilités à exercer concurremment les droits qui découlent de la Convention.
 3. Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations d’intégration économique régionale indiquent l’étendue de
-leur compétence à l’égard des questions régies par la Convention. En outre, ces organisations informent sans retard le dépositaire, qui en informe à son tour les Parties, de toute modification importante de l’étendue de leur compétence.
+leur compétence à l’égard des questions régies par la Convention. En outre, ces
+organisations informent sans retard le dépositaire, qui en informe à son tour les Parties, de toute modification importante de l’étendue de leur compétence.
 4. Dans son instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
 toute Partie peut indiquer qu’une nouvelle annexe concernant la mise en œuvre au
 niveau régional ou un amendement à une nouvelle annexe concernant la mise en
+œuvre au niveau régional n’entrera en vigueur à son égard qu’après le dépôt de son
+instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
 28
 
 Lutte contre la désertification - Conv. des Nations Unies
 
-0.451.1
-
-œuvre au niveau régional n’entrera en vigueur à son égard qu’après le dépôt de son
-instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 Art. 35
+
+0.451.1
 
 Dispositions provisoires
 
-Les fonctions de secrétariat visées à l’art. 23 seront exercées, à titre provisoire, par
-le secrétariat créé par l’Assemblée générale des Nations Unies, dans sa résolution
+Les fonctions de secrétariat visées à l’art. 23 seront exercées, à titre provisoire, par le
+secrétariat créé par l’Assemblée générale des Nations Unies, dans sa résolution
 47/188 du 22 décembre 1992, jusqu’à la fin de la première session de la Conférence
 des Parties.
 Art. 36
@@ -1560,7 +1616,8 @@ Entrée en vigueur
 dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion.
 2. A l’égard de chaque Etat ou organisation d’intégration économique régionale qui
-la ratifie, l’accepte, l’approuve ou y adhère après le dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention entre en vigueur le quatre-vingt-dixième jour qui suit la date du dépôt par cet Etat ou
+la ratifie, l’accepte, l’approuve ou y adhère après le dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention
+entre en vigueur le quatre-vingt-dixième jour qui suit la date du dépôt par cet Etat ou
 cette organisation d’intégration économique régionale, de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 3. Aux fins des par. 1 et 2, l’instrument déposé par une organisation d’intégration
 économique régionale ne s’ajoute pas à ceux qui sont déposés par les Etats membres
@@ -1592,6 +1649,7 @@ Textes faisant foi
 
 L’original de la présente Convention, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, est déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies.
+
 29
 
 0.451.1
@@ -1608,7 +1666,6 @@ Fait à Paris, le 17 juin mil neuf cent quatre-vingt-quatorze.
 Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
-
 Annexe I
 
 Annexe concernant la mise en œuvre au niveau régional
@@ -1636,7 +1693,8 @@ faire en sorte que la Convention soit bien appliquée, compte tenu des particula
 
 c)
 
-promouvoir des mécanismes et des activités relatifs à la lutte contre la désertification et/ou à l’atténuation des effets de la sécheresse dans les zones
+promouvoir des mécanismes et des activités relatifs à la lutte contre la
+désertification et/ou à l’atténuation des effets de la sécheresse dans les zones
 arides, semi-arides et subhumides sèches de l’Afrique.
 
 Art. 3
@@ -1644,7 +1702,8 @@ Art. 3
 Particularités de la région africaine
 
 Pour s’acquitter des obligations qui leur incombent en vertu de la Convention, les
-Parties, dans le cadre de la mise en œuvre de la présente annexe, adoptent une approche de base qui tient compte des particularités de l’Afrique, à savoir:
+Parties, dans le cadre de la mise en œuvre de la présente annexe, adoptent une
+approche de base qui tient compte des particularités de l’Afrique, à savoir:
 a)
 
 une forte proportion de zones arides, semi-arides et subhumides sèches;
@@ -1680,13 +1739,15 @@ Protection de la nature et du paysage
 pratiques de production non durables, contribue à une inquiétante dégradation des ressources;
 g)
 
-les lacunes du cadre institutionnel et du cadre juridique, la faiblesse des infrastructures et l’insuffisance des moyens scientifiques, techniques et éducatifs et, partant, le besoin considérable de renforcement des capacités des pays
-de la région; et
+les lacunes du cadre institutionnel et du cadre juridique, la faiblesse des
+infrastructures et l’insuffisance des moyens scientifiques, techniques et éducatifs et, partant, le besoin considérable de renforcement des capacités des
+pays de la région; et
 
 h)
 
 le rôle primordial des actions de lutte contre la désertification et/ou
-d’atténuation des effets de la sécheresse parmi les priorités nationales de développement des pays africains touchés,
+d’atténuation des effets de la sécheresse parmi les priorités nationales de
+développement des pays africains touchés,
 
 Art. 4
 
@@ -1726,7 +1787,8 @@ de la Convention, les pays africains touchés Parties s’efforcent:
 a)
 
 d’allouer les crédits budgétaires voulus, en fonction de la situation et des
-moyens du pays et compte tenu de la nouvelle priorité que l’Afrique a accordée au phénomène de la désertification et/ou de la sécheresse;
+moyens du pays et compte tenu de la nouvelle priorité que l’Afrique a
+accordée au phénomène de la désertification et/ou de la sécheresse;
 
 b)
 
@@ -1736,7 +1798,8 @@ c)
 
 d’identifier et de mobiliser des ressources financières nationales nouvelles et
 supplémentaires et de développer, en priorité, les moyens et mécanismes
-disponibles au niveau national pour mobiliser des ressources financières internes.
+disponibles au niveau national pour mobiliser des ressources financières
+internes.
 
 Lutte contre la désertification - Conv. des Nations Unies
 
@@ -1746,12 +1809,12 @@ Art. 5
 
 Engagements et obligations des pays développés Parties
 
-1. Pour s’acquitter des obligations qui leur incombent en vertu des art. 4, 6 et 7 de
-la Convention, les pays développés Parties donnent la priorité aux pays africains
-touchés Parties et, dans ce contexte:
+1. Pour s’acquitter des obligations qui leur incombent en vertu des art. 4, 6 et 7 de la
+Convention, les pays développés Parties donnent la priorité aux pays africains touchés Parties et, dans ce contexte:
 a)
 
-les aident à lutter contre la désertification et/ou à atténuer les effets de la sécheresse, entre autres, en leur fournissant des ressources financières et/ou
+les aident à lutter contre la désertification et/ou à atténuer les effets de la
+sécheresse, entre autres, en leur fournissant des ressources financières et/ou
 autres, et/ou en leur facilitant l’accès à ces ressources, ainsi qu’en favorisant
 et en finançant le transfert, l’adaptation et l’accès aux technologies et aux
 savoir-faire écologiquement appropriés et/ou en facilitant le financement, tel
@@ -1760,15 +1823,19 @@ comme stratégie centrale;
 
 b)
 
-continuent d’allouer des ressources importantes et/ou accroissent les ressources pour lutter contre la désertification et/ou atténuer les effets de la sécheresse; et
+continuent d’allouer des ressources importantes et/ou accroissent les ressources pour lutter contre la désertification et/ou atténuer les effets de la
+sécheresse; et
 
 c)
 
-les aident à renforcer leurs capacités pour leur permettre d’améliorer leur cadre institutionnel, ainsi que leurs moyens scientifiques et techniques, la collecte et l’analyse de l’information et la recherche-développement afin de
+les aident à renforcer leurs capacités pour leur permettre d’améliorer leur
+cadre institutionnel, ainsi que leurs moyens scientifiques et techniques, la
+collecte et l’analyse de l’information et la recherche-développement afin de
 lutter contre la désertification et/ou d’atténuer les effets de la sécheresse.
 
 2. Les autres pays Parties peuvent fournir, à titre volontaire, des technologies, des
-connaissances et des savoir-faire relatifs à la désertification et/ou des ressources financières aux pays africains touchés Parties. Le transfert de ces technologies, connaissances et savoir-faire est facilité par la coopération internationale.
+connaissances et des savoir-faire relatifs à la désertification et/ou des ressources
+financières aux pays africains touchés Parties. Le transfert de ces technologies, connaissances et savoir-faire est facilité par la coopération internationale.
 Art. 6
 
 Cadre de planification stratégique pour un développement durable
@@ -1777,10 +1844,10 @@ Cadre de planification stratégique pour un développement durable
 plus vaste d’élaboration de politiques nationales pour le développement durable des
 pays africains touchés Parties et en constituent un élément essentiel.
 2. Un processus consultatif et participatif est engagé avec la participation des pouvoirs publics aux échelons appropriés, des populations locales, des collectivités et
-des organisations non gouvernementales, dans le but de donner des indications
-quant à la stratégie à appliquer, selon une planification souple permettant une participation optimale des populations locales et des collectivités. Des organismes d’aide
-bilatéraux et multilatéraux peuvent être associés, selon qu’il convient, à ce processus
-à la demande d’un pays africain touché Partie.
+des organisations non gouvernementales, dans le but de donner des indications quant
+à la stratégie à appliquer, selon une planification souple permettant une participation
+optimale des populations locales et des collectivités. Des organismes d’aide bilatéraux et multilatéraux peuvent être associés, selon qu’il convient, à ce processus à la
+demande d’un pays africain touché Partie.
 Art. 7
 
 Calendrier prévu pour l’élaboration des programmes d’action
@@ -1792,7 +1859,6 @@ régionaux.
 33
 
 0.451.1
-
 Art. 8
 
 Protection de la nature et du paysage
@@ -1814,7 +1880,8 @@ sociales, économiques et écologiques;
 
 b)
 
-l’identification des facteurs qui contribuent à la désertification et/ou à la sécheresse, des ressources et capacités disponibles et nécessaires ainsi que
+l’identification des facteurs qui contribuent à la désertification et/ou à la
+sécheresse, des ressources et capacités disponibles et nécessaires ainsi que
 l’élaboration des politiques à suivre et des solutions et mesures institutionnelles et autres nécessaires pour lutter contre ces phénomènes et/ou en atténuer les effets; et
 
 c)
@@ -1864,8 +1931,9 @@ ii) intensifier les campagnes de sensibilisation du public et d’éducation
 connaissances concernant les techniques relatives à la gestion durable
 des ressources naturelles;
 iii) assurer la mise en valeur et l’utilisation rationnelle de diverses sources
-d’énergie et promouvoir des sources d’énergie alternatives, en particulier l’énergie solaire, l’énergie éolienne et le biogaz, et prévoir des arrangements particuliers pour le transfert, l’acquisition et l’adaptation de
-technologies pertinentes, pouvant permettre d’atténuer les pressions
+d’énergie et promouvoir des sources d’énergie alternatives, en particulier l’énergie solaire, l’énergie éolienne et le biogaz, et prévoir des
+arrangements particuliers pour le transfert, l’acquisition et l’adaptation
+de technologies pertinentes, pouvant permettre d’atténuer les pressions
 exercées sur les ressources naturelles fragiles;
 
 (c) des mesures pour améliorer l’organisation institutionnelle et consistant à:
@@ -1885,22 +1953,21 @@ i) promouvoir la recherche ainsi que la collecte, le traitement et l’échange
 d’informations sur les aspects scientifiques, techniques et socio-économiques de la désertification,
 ii) améliorer les moyens nationaux de recherche ainsi que la collecte, le
 traitement, l’échange et l’analyse d’information, afin de mieux comprendre le phénomène et de mettre en pratique les résultats des analyses, et
-iii) encourager l’étude à moyen et long terme de:
-– l’évolution socio-économique et culturelle dans les zones touchées,
+
 35
 
 0.451.1
 
 Protection de la nature et du paysage
 
-–
-–
-
-l’évolution des ressources naturelles des points de vue qualitatif et
+iii) encourager l’étude à moyen et long terme de:
+– l’évolution socio-économique et culturelle dans les zones touchées,
+– l’évolution des ressources naturelles des points de vue qualitatif et
 quantitatif, et
-l’interaction entre le climat et la désertification; et
-
+– l’interaction entre le climat et la désertification; et
 e)
+
+Art. 9
 
 des mesures pour surveiller et évaluer les effets de la sécheresse et consistant à:
 i) définir des stratégies pour évaluer les incidences de la variabilité naturelle du climat sur la sécheresse et la désertification au niveau régional
@@ -1908,15 +1975,13 @@ et/ou pour utiliser les préventions concernant la variabilité saisonnière
 et interannuelle du climat afin de tenter d’atténuer les effets de la sécheresse,
 ii) renforcer les capacités d’alerte précoce et d’intervention, instaurer une
 gestion plus rationnelle des secours d’urgence et de l’aide alimentaire,
-améliorer les systèmes de stockage et de distribution de denrées alimentaires, les systèmes de protection du bétail et les infrastructures publiques, et promouvoir de nouveaux moyens d’existence dans les zones
-sujettes à la sécheresse, et
+améliorer les systèmes de stockage et de distribution de denrées alimentaires, les systèmes de protection du bétail et les infrastructures
+publiques, et promouvoir de nouveaux moyens d’existence dans les
+zones sujettes à la sécheresse, et
 iii) surveiller et évaluer la dégradation écologique pour fournir, en temps
 voulu, des renseignements fiables sur le processus de dégradation des
 ressources et la dynamique de ce phénomène afin d’être à même de
 concevoir de meilleures politiques et mesures de lutte.
-
-Art. 9
-
 Elaboration des programmes d’action nationaux et mise au point de
 critères d’évaluation et de mise en œuvre
 
@@ -1941,17 +2006,19 @@ des efforts en cours et encourage la mise en œuvre des résultats;
 
 c)
 
-facilite, conçoit et met au point des projets d’activités basés sur des approches interactives souples en vue d’assurer une participation active des populations des zones touchées, de réduire les effets négatifs de telles activités,
-et de déterminer et de classer par ordre de priorité les besoins en matière
+facilite, conçoit et met au point des projets d’activités basés sur des approches interactives souples en vue d’assurer une participation active des populations des zones touchées, de réduire les effets négatifs de telles activités, et
+de déterminer et de classer par ordre de priorité les besoins en matière
 d’assistance financière et de coopération technique;
-
-d)
-
-établit des critères pertinents, quantifiables et facilement vérifiables, pour assurer l’analyse et l’évaluation des programmes d’action nationaux, comprenant des mesures à court, moyen et long terme, et de leur mise en œuvre; et
 
 Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
+
+d)
+
+établit des critères pertinents, quantifiables et facilement vérifiables, pour
+assurer l’analyse et l’évaluation des programmes d’action nationaux, comprenant des mesures à court, moyen et long terme, et de leur mise en œuvre;
+et
 
 e)
 
@@ -1962,8 +2029,8 @@ Art. 10
 
 Cadre organisationnel des programmes d’action sous-régionaux
 
-1. En application de l’art. 4 de la Convention, les pays africains Parties coopèrent
-à l’élaboration et à la mise en œuvre de programmes d’action sous-régionaux
+1. En application de l’art. 4 de la Convention, les pays africains Parties coopèrent à
+l’élaboration et à la mise en œuvre de programmes d’action sous-régionaux
 pour l’Afrique centrale, l’Afrique de l’Est, l’Afrique du Nord, l’Afrique australe et
 l’Afrique de l’Ouest et, à cet égard, ils peuvent déléguer aux organisations intergouvernementales sous-régionales compétentes les responsabilités suivantes:
 a)
@@ -2018,20 +2085,20 @@ d)
 
 activités de renforcement des capacités, d’éducation et de sensibilisation du
 public qui sont mieux menées ou appuyées au niveau sous-régional;
-
-e)
-
-coopération scientifique et technique, en particulier dans les domaines climatologique, météorologique et hydrologique, y compris la constitution de
-réseaux pour la collecte et l’évaluation de données, la mise en commun
-d’informations et la surveillance des projets, la coordination des activités de
 37
 
 0.451.1
 
 Protection de la nature et du paysage
 
+e)
+
+coopération scientifique et technique, en particulier dans les domaines climatologique, météorologique et hydrologique, y compris la constitution de
+réseaux pour la collecte et l’évaluation de données, la mise en commun
+d’informations et la surveillance des projets, la coordination des activités de
 recherche-développement et l’établissement d’un ordre de priorité dans ce
 domaine;
+
 f)
 
 systèmes d’alerte précoce et planification conjointe pour l’atténuation des
@@ -2052,7 +2119,8 @@ et à fournir des services techniques, ainsi que création, réorientation et re
 
 i)
 
-élaboration de politique dans des domaines qui, tel le commerce, ont des incidences sur les zones et les populations touchées, et notamment de politiques de coordination des régimes de commercialisation régionaux et de mise
+élaboration de politique dans des domaines qui, tel le commerce, ont des
+incidences sur les zones et les populations touchées, et notamment de politiques de coordination des régimes de commercialisation régionaux et de mise
 en place d’infrastructures communes.
 
 Art. 12
@@ -2089,19 +2157,19 @@ c)
 recherche, avec la communauté internationale, de solutions aux problèmes
 économiques et sociaux mondiaux qui ont des incidences sur les zones touchées, compte tenu du par. 2 b) de l’art. 4 de la Convention;
 
-d)
-
-promotion de l’échange d’informations et de techniques appropriées, de savoir-faire technique et d’expériences pertinentes entre les pays Parties et
-sous-régions touchés d’Afrique ainsi qu’avec d’autres régions touchées;
-promotion de la coopération scientifique et technique, notamment dans les
-
 Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
 
-domaines climatologique, météorologique, hydrologique, de la mise en valeur des ressources en eau et des sources d’énergie alternatives; coordination
-des activités de recherche sous-régionales et régionales; et détermination des
-priorités régionales pour la recherche-développement;
+d)
+
+promotion de l’échange d’informations et de techniques appropriées, de
+savoir-faire technique et d’expériences pertinentes entre les pays Parties et
+sous-régions touchés d’Afrique ainsi qu’avec d’autres régions touchées;
+promotion de la coopération scientifique et technique, notamment dans les
+domaines climatologique, météorologique, hydrologique, de la mise en
+valeur des ressources en eau et des sources d’énergie alternatives; coordination des activités de recherche sous-régionales et régionales; et détermination des priorités régionales pour la recherche-développement;
+
 e)
 
 coordination des réseaux d’observation et d’évaluation systématiques et
@@ -2116,7 +2184,9 @@ Art. 14
 
 Ressources financières
 
-1. En application de l’art. 20 de la Convention et du par. 2 de l’art. 4, les pays africains touchés Parties s’efforcent d’assurer un cadre macro-économique propre à faciliter la mobilisation de ressources financières et conçoivent des politiques et mettent en place des procédures permettant d’affecter les ressources de manière plus efficace aux programmes de développement local, y compris par l’intermédiaire
+1. En application de l’art. 20 de la Convention et du par. 2 de l’art. 4, les pays africains touchés Parties s’efforcent d’assurer un cadre macro-économique propre à
+faciliter la mobilisation de ressources financières et conçoivent des politiques et mettent en place des procédures permettant d’affecter les ressources de manière plus
+efficace aux programmes de développement local, y compris par l’intermédiaire
 d’organisations non gouvernementales, selon qu’il convient.
 2. En application des par. 4 et 5 de l’art. 21 de la Convention, les Parties conviennent de dresser un inventaire des sources de financement aux niveaux national, sousrégional, régional et international pour assurer l’utilisation rationnelle des ressources
 existantes et déterminer les lacunes à combler afin de faciliter la mise en œuvre des
@@ -2132,30 +2202,30 @@ Art. 15
 Mécanismes financiers
 
 1. Dans le respect des dispositions de l’art. 7 de la Convention qui souligne que
-priorité doit être accordée en particulier aux pays africains touchés Parties, et
-compte tenu de la situation particulière que connaît cette région, les Parties
-s’attachent spécialement à appliquer en Afrique les dispositions des par. 1d) et 1e)
-de l’art. 21 de la Convention, notamment:
+priorité doit être accordée en particulier aux pays africains touchés Parties, et compte
+tenu de la situation particulière que connaît cette région, les Parties s’attachent
+spécialement à appliquer en Afrique les dispositions des par. 1d) et 1e) de l’art. 21
+de la Convention, notamment:
 a)
 
 en facilitant la création de mécanismes, tels que des fonds nationaux pour la
 lutte contre la désertification, pour acheminer les ressources financières au
 niveau local; et
 
+39
+
+0.451.1
 b)
+
+Protection de la nature et du paysage
 
 en renforçant les fonds et les mécanismes financiers existants aux niveaux
 sous-régional et régional.
 
 2. Dans le respect des dispositions des art. 20 et 21 de la Convention, les Parties qui
-sont également membres des organes dirigeants des institutions financières régiona39
-
-0.451.1
-
-Protection de la nature et du paysage
-
-les et sous-régionales pertinentes, y compris de la Banque africaine de développement et du Fonds africain de développement, encourageant les efforts visant à accorder le degré de priorité et d’attention qui convient aux activités de celles d’entre
-ces institutions qui font progresser la mise en œuvre de la présente annexe.
+sont également membres des organes dirigeants des institutions financières régionales et sous-régionales pertinentes, y compris de la Banque africaine de développement et du Fonds africain de développement, encourageant les efforts visant à
+accorder le degré de priorité et d’attention qui convient aux activités de celles
+d’entre ces institutions qui font progresser la mise en œuvre de la présente annexe.
 3. Les Parties rationalisent, autant que faire se peut, les modalités d’acheminement
 des fonds aux pays africains touchés Parties,
 Art. 16
@@ -2201,15 +2271,18 @@ Coordination et accords de partenariat
 
 1. Les pays africains Parties coordonnent l’élaboration, la négociation et la mise en
 œuvre des programmes d’action nationaux, sous-régionaux et régionaux. Ils peuvent, selon qu’il convient, associer d’autres Parties et des organisations intergouvernementales et non gouvernementales compétentes à ce processus.
-2. Cette coordination a pour objectifs de faire en sorte que la coopération technique
-et financière soit menée conformément à la Convention et d’assurer la continuité nécessaire dans l’utilisation et la gestion des ressources.
-3. Les pays africains Parties organisent des processus consultatifs aux niveaux national, sous-régional et régional. Ces processus consultatifs peuvent, entre autres:
+
 40
 
 Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
 
+2. Cette coordination a pour objectifs de faire en sorte que la coopération technique
+et financière soit menée conformément à la Convention et d’assurer la continuité
+nécessaire dans l’utilisation et la gestion des ressources.
+3. Les pays africains Parties organisent des processus consultatifs aux niveaux
+national, sous-régional et régional. Ces processus consultatifs peuvent, entre autres:
 a)
 
 servir de cadre à la négociation et à la conclusion d’accords de partenariat
@@ -2256,18 +2329,20 @@ s’efforcent d’assurer que les pays africains Parties communiquent et coopèr
 6. La participation aux groupes consultatifs est, selon qu’il convient, ouverte aux
 gouvernements, aux groupes et aux donateurs intéressés, aux organes, fonds et programmes pertinents du système des Nations Unies, aux organisations sous-régionales et régionales compétentes et aux représentants des organisations non gouvernementales compétentes. Les modalités de gestion et de fonctionnement de chaque
 groupe consultatif sont arrêtées par ses participants.
-7. En application de l’art. 14 de la Convention, les pays développés Parties sont encouragés à instaurer entre eux, de leur propre initiative, un processus informel de
+7. En application de l’art. 14 de la Convention, les pays développés Parties sont
+encouragés à instaurer entre eux, de leur propre initiative, un processus informel de
 consultation et de coordination aux niveaux national, sous-régional et régional et à
-participer, à la demande d’un pays africain touché Partie ou de l’organisation sousrégionale ou régionale compétente, à un processus consultatif national, sous-régional ou régional ayant pour but d’évaluer les besoins d’aide et d’y répondre afin de
-faciliter la mise en œuvre du programme d’action.
+participer, à la demande d’un pays africain touché Partie ou de l’organisation sousrégionale ou régionale compétente, à un processus consultatif national, sous-régional
 
 41
 
 0.451.1
 
-Art. 19
-
 Protection de la nature et du paysage
+
+ou régional ayant pour but d’évaluer les besoins d’aide et d’y répondre afin de
+faciliter la mise en œuvre du programme d’action.
+Art. 19
 
 Dispositions relatives au suivi
 
@@ -2298,7 +2373,6 @@ comité consultatif scientifique et technique africain.
 Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
-
 Annexe II
 
 Annexe concernant la mise en œuvre au niveau régional
@@ -2354,8 +2428,9 @@ Art. 3
 
 Cadre des programmes d’action nationaux
 
-1. Les programmes d’action nationaux s’inscrivent dans le cadre plus large des politiques nationales de développement durable élaborées par les pays touchés Parties
-de la région.
+1. Les programmes d’action nationaux s’inscrivent dans le cadre plus large des
+politiques nationales de développement durable élaborées par les pays touchés
+Parties de la région.
 2. Les pays touchés Parties élaborent, selon qu’il convient, des programmes
 d’action nationaux en vertu des art. 9 à 11 de la Convention, en accordant une attention spéciale au par. 2f) de l’art. 10. S’il y a lieu, des organismes de coopération
 
@@ -2382,7 +2457,8 @@ b)
 
 associer les populations touchées, y compris les collectivités locales, à
 l’élaboration, à la coordination et à la mise en oeuvre de leurs programmes
-d’action grâce à un processus de consultation mené localement, avec la coopération des autorités locales et d’organisations nationales et non gouvernementales compétentes;
+d’action grâce à un processus de consultation mené localement, avec la
+coopération des autorités locales et d’organisations nationales et non gouvernementales compétentes;
 
 c)
 
@@ -2391,7 +2467,8 @@ causes et les conséquences de la désertification et de déterminer les domaine
 
 d)
 
-évaluer avec la participation des populations touchées les programmes antérieurs et en cours visant à lutter contre la désertification et à atténuer les effets de la sécheresse afin de concevoir une stratégie et de préciser les activités à prévoir dans leurs programmes d’action;
+évaluer avec la participation des populations touchées les programmes antérieurs et en cours visant à lutter contre la désertification et à atténuer les
+effets de la sécheresse afin de concevoir une stratégie et de préciser les activités à prévoir dans leurs programmes d’action;
 
 e)
 
@@ -2412,15 +2489,18 @@ des ressources en eau;
 h)
 
 renforcer et/ou établir des systèmes d’information, d’évaluation, de suivi et
-d’alerte précoce dans les régions sujettes à la désertification et à la sécheresse, en tenant compte des facteurs climatologiques, météorologiques, hydrologiques, biologiques et des autres facteurs pertinents; et
+d’alerte précoce dans les régions sujettes à la désertification et à la sécheresse, en tenant compte des facteurs climatologiques, météorologiques,
+hydrologiques, biologiques et des autres facteurs pertinents; et
 
 i)
 
 mettre au point des mécanismes appropriés pour appuyer leurs programmes
-d’action, dans un esprit de partenariat, lorsqu’une coopération internationale, incluant des ressources financières et techniques, est en jeu.
+d’action, dans un esprit de partenariat, lorsqu’une coopération internationale,
+incluant des ressources financières et techniques, est en jeu.
 
 2. Dans le respect des dispositions de l’art. 10 de la Convention, la stratégie générale à appliquer dans le cadre des programmes d’action nationaux fait une large
-place aux programmes intégrés de développement local pour les zones touchées reposant sur des mécanismes participatifs et sur l’intégration de stratégies d’élimination de la pauvreté dans les efforts visant à lutter contre la désertification et à atténuer les effets de la sécheresse. Les mesures sectorielles prévues dans les programmes d’action sont classées par domaines prioritaires en tenant compte de la grande
+place aux programmes intégrés de développement local pour les zones touchées
+reposant sur des mécanismes participatifs et sur l’intégration de stratégies d’élimination de la pauvreté dans les efforts visant à lutter contre la désertification et à atténuer les effets de la sécheresse. Les mesures sectorielles prévues dans les programmes d’action sont classées par domaines prioritaires en tenant compte de la grande
 diversité des zones touchées de la région dont il est question au par. a) de l’art. 2.
 44
 
@@ -2445,9 +2525,11 @@ de la Convention.
 les pays touchés Parties de la région doivent, entre autres, selon qu’il convient:
 a)
 
-définir, en coopération avec des institutions nationales, les priorités en matière de lutte contre la désertification et d’atténuation des effets de la sécheresse que l’on serait mieux à même d’atteindre avec ces programmes, ainsi
-que les activités pertinentes que ceux-ci permettraient de mener à bien de
-manière efficace;
+définir, en coopération avec des institutions nationales, les priorités en
+matière de lutte contre la désertification et d’atténuation des effets de la
+sécheresse que l’on serait mieux à même d’atteindre avec ces programmes,
+ainsi que les activités pertinentes que ceux-ci permettraient de mener à bien
+de manière efficace;
 
 b)
 
@@ -2478,9 +2560,10 @@ Art. 6
 Activités régionales
 
 Dans le cadre des activités régionales visant à consolider les programmes d’action
-sous-régionaux ou communs, peuvent être prévues, entre autres, des mesures propres à renforcer les institutions et les mécanismes de coordination et de coopération
-aux niveaux national, sous-régional et régional et à favoriser la mise en œuvre des
-art. 16 à 19 de la Convention. Ces activités peuvent aussi consister à:
+sous-régionaux ou communs, peuvent être prévues, entre autres, des mesures propres
+à renforcer les institutions et les mécanismes de coordination et de coopération aux
+niveaux national, sous-régional et régional et à favoriser la mise en œuvre des art. 16
+à 19 de la Convention. Ces activités peuvent aussi consister à:
 45
 
 0.451.1
@@ -2511,9 +2594,11 @@ Art. 7
 Ressources et mécanismes financiers
 
 1. Les Parties, au vu de l’importance que revêtent la lutte contre la désertification et
-l’atténuation des effets de la sécheresse dans la région asiatique, favorisent la mobilisation de ressources financières substantielles et la disponibilité de mécanismes financiers, conformément aux art. 20 et 21 de la Convention.
-2. Conformément à la Convention et sur la base du mécanisme de coordination prévu à l’art. 8 et en conformité avec leurs politiques nationales de développement, les
-pays touchés Parties de la région, agissant individuellement ou collectivement:
+l’atténuation des effets de la sécheresse dans la région asiatique, favorisent la mobilisation de ressources financières substantielles et la disponibilité de mécanismes
+financiers, conformément aux art. 20 et 21 de la Convention.
+2. Conformément à la Convention et sur la base du mécanisme de coordination
+prévu à l’art. 8 et en conformité avec leurs politiques nationales de développement,
+les pays touchés Parties de la région, agissant individuellement ou collectivement:
 a)
 
 adoptent les mesures voulues pour rationaliser et renforcer les mécanismes
@@ -2523,7 +2608,8 @@ de parvenir à des résultats concrets dans les actions de lutte contre la dése
 b)
 
 déterminent les besoins dans le domaine de la coopération internationale,
-particulièrement en matière financière, technique et technologique, pour appuyer les efforts déployés à l’échelon national; et
+particulièrement en matière financière, technique et technologique, pour
+appuyer les efforts déployés à l’échelon national; et
 
 c)
 
@@ -2535,7 +2621,9 @@ Art. 8
 
 Mécanismes de coopération et de coordination
 
-1. Les pays touchés Parties, agissant par l’intermédiaire des organes appropriés désignés en vertu du par. 1 a) de l’art. 4, et les autres Parties de la région, peuvent, selon qu’il convient, créer un mécanisme dont les fins seraient, entre autres, les suivantes:
+1. Les pays touchés Parties, agissant par l’intermédiaire des organes appropriés
+désignés en vertu du par. 1 a) de l’art. 4, et les autres Parties de la région, peuvent,
+selon qu’il convient, créer un mécanisme dont les fins seraient, entre autres, les suivantes:
 
 46
 
@@ -2564,12 +2652,14 @@ suivi et évaluation de la mise en œuvre des programmes d’action.
 
 0.451.1
 
-2. Les pays touchés Parties, agissant par l’intermédiaire des organes appropriés désignés en vertu du par. 1a) de l’art. 4, et les autres Parties de la région peuvent aussi,
-selon qu’il convient, tenir des consultations et assurer une coordination concernant
-les programmes d’action nationaux, sous-régionaux et communs. Ils peuvent associer à ce processus, selon qu’il convient, d’autres Parties et des organisations intergouvernementales et non gouvernementales compétentes. Cette coordination vise,
-entre autres, à parvenir à la conclusion d’un accord sur les possibilités de coopération internationale conformément aux art. 20 et 21 de la Convention, à renforcer la
-coopération technique et à affecter les ressources de manière qu’elles soient utilisées
-efficacement.
+2. Les pays touchés Parties, agissant par l’intermédiaire des organes appropriés
+désignés en vertu du par. 1a) de l’art. 4, et les autres Parties de la région peuvent
+aussi, selon qu’il convient, tenir des consultations et assurer une coordination
+concernant les programmes d’action nationaux, sous-régionaux et communs. Ils
+peuvent associer à ce processus, selon qu’il convient, d’autres Parties et des organisations intergouvernementales et non gouvernementales compétentes. Cette coordination vise, entre autres, à parvenir à la conclusion d’un accord sur les possibilités
+de coopération internationale conformément aux art. 20 et 21 de la Convention, à
+renforcer la coopération technique et à affecter les ressources de manière qu’elles
+soient utilisées efficacement.
 3. Les pays touchés Parties de la région organisent périodiquement des réunions de
 coordination et le Secrétariat permanent peut, à leur demande, en vertu de l’art. 23
 de la Convention, faciliter la convocation de telles réunions de coordination en;
@@ -2610,7 +2700,8 @@ Particularités de la région de l’Amérique latine et des Caraïbes
 Les Parties, conformément aux dispositions de la Convention, prennent en considération les particularités suivantes de la région:
 a)
 
-l’existence de vastes étendues vulnérables et gravement touchées par la désertification et/ou la sécheresse qui présentent des caractéristiques hétérogènes dépendant de l’endroit où se produisent ces phénomènes; ce processus
+l’existence de vastes étendues vulnérables et gravement touchées par la
+désertification et/ou la sécheresse qui présentent des caractéristiques hétérogènes dépendant de l’endroit où se produisent ces phénomènes; ce processus
 cumulatif de plus en plus marqué a des effets sociaux, culturels, économiques et environnementaux négatifs qui sont d’autant plus graves que, du
 point de vue de la diversité biologique, les ressources de la région comptent
 parmi les plus importantes du monde;
@@ -2630,7 +2721,8 @@ une baisse de rendement dans l’agriculture, l’élevage et la sylviculture, a
 que par la diminution de la diversité biologique; du point de vue social, il en
 résulte des phénomènes d’appauvrissement, des migrations, des déplacements de population internes et une détérioration de la qualité de la vie; la
 région devra, en conséquence, aborder de manière intégrée les problèmes de
-la désertification et de la sécheresse en encourageant des modes de développement durable conformes à la réalité environnementale, économique et sociale de chaque pays.
+la désertification et de la sécheresse en encourageant des modes de développement durable conformes à la réalité environnementale, économique et
+sociale de chaque pays.
 
 Art. 3
 
@@ -2638,9 +2730,7 @@ Programmes d’action
 
 1. Conformément à la Convention, en particulier à ses art. 9 à 11, et à leur politique
 nationale de développement, les pays touchés Parties de la région élaborent et exécutent, selon qu’il convient, des programmes d’action nationaux destinés à lutter
-contre la désertification et à atténuer les effets de la sécheresse qui font partie inté-
-
-48
+contre la désertification et à atténuer les effets de la sécheresse qui font partie inté48
 
 Lutte contre la désertification - Conv. des Nations Unies
 
@@ -2676,7 +2766,8 @@ que des activités intersectorielles;
 
 d)
 
-la gestion durable des ressources naturelles, en particulier l’exploitation rationnelle des bassins hydrographiques;
+la gestion durable des ressources naturelles, en particulier l’exploitation
+rationnelle des bassins hydrographiques;
 
 e)
 
@@ -2694,7 +2785,8 @@ de la sécheresse;
 h)
 
 le renforcement et/ou la mise en place dans les régions sujettes à la désertification et à la sécheresse de systèmes d’information, d’évaluation et de suivi
-ainsi que d’alerte précoce compte tenu des facteurs climatologiques, météorologique, hydrologiques, biologiques, pédologiques, économiques et sociaux;
+ainsi que d’alerte précoce compte tenu des facteurs climatologiques, météorologique, hydrologiques, biologiques, pédologiques, économiques et
+sociaux;
 
 i)
 
@@ -2716,11 +2808,9 @@ permettant d’appliquer la Convention et visant, entre autres, à décentralise
 les structures et les fonctions administratives liées à la désertification et à la
 sécheresse, avec la participation des communautés touchées et de la société
 en général.
-
 49
 
 0.451.1
-
 Art. 5
 
 Protection de la nature et du paysage
@@ -2742,8 +2832,7 @@ favorisent leur diffusion et leur utilisation;
 
 c)
 
-encouragent l’utilisation des technologies, connaissances, savoir-faire et
-pratiques traditionnels, en application du par. 2b) de l’art. 18 de la Convention;
+encouragent l’utilisation des technologies, connaissances, savoir-faire et pratiques traditionnels, en application du par. 2b) de l’art. 18 de la Convention;
 
 d)
 
@@ -2844,12 +2933,13 @@ Les particularités de la région de la Méditerranée septentrionale évoquées
 sont notamment les suivantes:
 a)
 
-des conditions climatiques semi-arides touchant de vastes étendues, des sécheresses saisonnières, une très grande variabilité du régime pluviométrique
-et des chutes de pluies soudaines et très violentes;
+des conditions climatiques semi-arides touchant de vastes étendues, des
+sécheresses saisonnières, une très grande variabilité du régime pluviométrique et des chutes de pluies soudaines et très violentes;
 
 b)
 
-des sols pauvres et sensibles à l’érosion, sujets à la formation de croûtes superficielles;
+des sols pauvres et sensibles à l’érosion, sujets à la formation de croûtes
+superficielles;
 
 c)
 
@@ -2857,7 +2947,8 @@ un relief inégal comportant de fortes pentes et des paysages très variés;
 
 d)
 
-des pertes importantes de la couverture forestière dues à des incendies de forêt répétés;
+des pertes importantes de la couverture forestière dues à des incendies de
+forêt répétés;
 
 e)
 
@@ -2866,18 +2957,21 @@ la détérioration des structures de protection des sols et de l’eau;
 
 f)
 
-l’exploitation non durable des ressources en eau aboutissant à de graves atteintes à l’environnement, y compris à la pollution chimique, la salinisation
-et l’épuisement des nappes aquifères; et
+l’exploitation non durable des ressources en eau aboutissant à de graves
+atteintes à l’environnement, y compris à la pollution chimique, la salinisation et l’épuisement des nappes aquifères; et
 
 g)
 
-une concentration de l’activité économique dans les zones côtières imputable au développement de l’urbanisation, aux activités industrielles, au tourisme et à l’agriculture irriguée.
+une concentration de l’activité économique dans les zones côtières imputable
+au développement de l’urbanisation, aux activités industrielles, au tourisme
+et à l’agriculture irriguée.
 
 Art. 3
 
 Cadre de planification stratégique pour un développement durable
 
-1. Les programmes d’action nationaux font partie intégrante du cadre de la planification stratégique pour le développement durable des pays touchés Parties de la Méditerranée septentrionale et en sont un élément essentiel.
+1. Les programmes d’action nationaux font partie intégrante du cadre de la planification stratégique pour le développement durable des pays touchés Parties de la
+Méditerranée septentrionale et en sont un élément essentiel.
 2. Un processus consultatif et participatif, faisant appel aux pouvoirs publics aux
 échelons appropriés, aux collectivités locales et aux organisations non gouvernementales, est engagé dans le but de donner des indications sur la stratégie à appliquer, selon une planification souple, pour permettre une participation optimale au
 niveau local, en application du par. 2f) de l’art. 10 de la Convention.
@@ -2901,7 +2995,8 @@ Art. 5
 Elaboration et mise en œuvre des programmes d’action nationaux
 
 Pour élaborer et mettre en œuvre les programmes d’action nationaux en application
-des art. 9 et 10 de la Convention, chaque pays touché Partie de la région doit notamment, selon qu’il convient:
+des art. 9 et 10 de la Convention, chaque pays touché Partie de la région doit
+notamment, selon qu’il convient:
 a)
 
 désigner des organes appropriés chargés d’élaborer, de coordonner et d’exécuter son programme;
@@ -2919,8 +3014,8 @@ causes et les conséquences de la désertification et de déterminer les domaine
 
 d)
 
-évaluer, avec la participation des populations touchées, les programmes antérieurs et en cours afin de concevoir une stratégie et d’élaborer les activités
-à prévoir dans le programme d’action;
+évaluer, avec la participation des populations touchées, les programmes
+antérieurs et en cours afin de concevoir une stratégie et d’élaborer les activités à prévoir dans le programme d’action;
 
 e)
 
@@ -2967,7 +3062,6 @@ la recherche, la formation et la sensibilisation du public.
 53
 
 0.451.1
-
 Art. 7
 
 Protection de la nature et du paysage
@@ -3006,22 +3100,17 @@ régionaux et conjoints
 Les pays touchés Parties élaborant un programme d’action sous-régional, régional
 ou conjoint peuvent créer un comité de coordination composé de représentants de
 chaque pays touché Partie afin d’examiner les progrès de la lutte contre la désertification, d’harmoniser les programmes d’action nationaux, de faire des recommandations aux différents stades de l’élaboration et de la mise en œuvre des programmes
-sous-régionaux, régionaux ou conjoints, et de servir de centre de liaison pour la coordination et la promotion de la coopération technique en application des art. 16 à
+sous-régionaux, régionaux ou conjoints, et de servir de centre de liaison pour la
+coordination et la promotion de la coopération technique en application des art. 16 à
 19 de la Convention.
 Art. 9
 
 Parties n’ayant pas droit à une assistance financière
 
-Les pays développés touchés Parties de la région n’ont pas droit à une assistance financière aux fins de la mise en œuvre des programmes nationaux, sous-régionaux,
+Les pays développés touchés Parties de la région n’ont pas droit à une assistance
+financière aux fins de la mise en œuvre des programmes nationaux, sous-régionaux,
 régionaux et conjoints au titre de la présente Convention.
-
-54
-
-Lutte contre la désertification - Conv. des Nations Unies
-
 Art. 10
-
-0.451.1
 
 Coordination avec les autres sous-régions et régions
 
@@ -3029,18 +3118,19 @@ Les programmes d’action sous-régionaux, régionaux et conjoints de la région
 Méditerranée septentrionale peuvent être élaborés et mis en œuvre en collaboration
 avec ceux des autres sous-régions ou régions, en particulier ceux de la sous-région
 de l’Afrique du Nord.
-
-55
+54
 
 0.451.1
 
-Protection de la nature et du paysage
+Lutte contre la désertification - Conv. des Nations Unies
 
-Champ d’application de la convention le 6 janvier 2003
+Champ d'application le 2 septembre 20075
 Etats parties
 
 Ratification
 Adhésion (A)
+
+Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -3049,7 +3139,7 @@ Algérie*
 Allemagne
 Andorre
 Angola
-Antigua et Barbuda
+Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
 Arménie
@@ -3064,7 +3154,9 @@ Bélarus
 Belgique
 Belize
 Bénin
+Bhoutan
 Bolivie
+Bosnie et Herzégovine
 Botswana
 Brésil
 Brunéi
@@ -3075,88 +3167,81 @@ Cambodge
 Cameroun
 Canada
 Cap-Vert
+Chili
 Chine
 Chypre
 Colombie
-Communauté européenne (CE) /
-Communauté économique
-européenne (CEE) /
-Union européenne (UE)*
-Comores
-Congo (Brazzaville)
 
-1er novembre
-30 septembre
+1er novembre 1995 A
+30 septembre 1997
 27 avril
+2000 A
 22 mai
+1996
 10 juillet
+1996
 15 juillet
+2002 A
 30 juin
+1997
 6 juin
+1997
 25 juin
+1997 A
 6 janvier
+1997
 2 juillet
+1997
 15 mai
-2 juin
-10 août
-10 novembre
-14 juillet
-26 janvier
-14 mai
-29 août
-30 juin
-23 juillet
-29 août
-1er août
-11 septembre
-25 juin
-4 décembre
-21 février
-26 janvier
-6 janvier
-18 août
-29 mai
-1er décembre
-8 mai
-18 février
-29 mars
-8 juin
-
-1995 A
-1997
-2000 A
-1996
-1996
-2002 A
-1997
-1997
-1997 A
-1997
-1997
 2000
+2 juin
 1997 A
+10 août
 1998 A
-2000 A
+10 novembre 2000 A
+14 juillet
 1997 A
+26 janvier
 1996
+14 mai
 1997 A
+29 août
 2001 A
+30 juin
 1997 A
+23 juillet
 1998 A
+29 août
 1996
+20 août
+2003 A
+1er août
 1996
-1996
-1997
+26 août
 2002 A
+11 septembre 1996
+25 juin
+1997
+4 décembre 2002 A
+21 février
 2001 A
+26 janvier
 1996
+6 janvier
 1997
+18 août
 1997
+29 mai
 1997
+1er décembre 1995
+8 mai
 1995
-1995
+11 novembre 1997
+18 février
 1997
+29 mars
 2000 A
+8 juin
 1999
 
 26 décembre
@@ -3181,7 +3266,9 @@ Congo (Brazzaville)
 28 septembre
 21 octobre
 26 décembre
+18 novembre
 26 décembre
+24 novembre
 26 décembre
 23 septembre
 4 mars
@@ -3192,9 +3279,12 @@ Congo (Brazzaville)
 27 août
 26 décembre
 26 décembre
+9 mars
 19 mai
 27 juin
 6 septembre
+
+5
 
 1996
 1997
@@ -3218,7 +3308,9 @@ Congo (Brazzaville)
 1997
 1998
 1996
+2003
 1996
+2002
 1996
 1997
 2003
@@ -3229,48 +3321,34 @@ Congo (Brazzaville)
 1997
 1996
 1996
+1998
 1997
 2000
 1999
 
-26 mars
-3 mars
-12 juillet
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
-1998
-1998
-1999
-
-24 juin
-1er juin
-10 octobre
-
-1998
-1998
-1999
-
-56
-
-Entrée en vigueur
+55
 
 0.451.1
 
-Lutte contre la désertification - Conv. des Nations Unies
-
 Etats parties
 
-Ratification
-Adhésion (A)
-
+Communauté européenne
+(CE/UE/CEE)*
+Comores
+Congo (Brazzaville)
 Congo (Kinshasa)
-Cook, Iles
+Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croatie
 Cuba
 Danemark
 Djibouti
+Dominique
 Egypte
 El Salvador
 Emirats arabes unis
@@ -3296,20 +3374,24 @@ Guyana
 Haïti
 Honduras
 Hongrie
+Iles Cook
+Iles Marshall
 Inde
 Indonésie
 Iran
 Irlande
-Islande
-Israël
-Italie
-Japon
-Jordanie
-Kazakhstan
-Kenya
+56
 
+Protection de la nature et du paysage
+
+Ratification
+Adhésion (A)
+
+26 mars
+3 mars
+12 juillet
 12 septembre
-21 août
+29 décembre
 17 août
 5 janvier
 4 mars
@@ -3317,6 +3399,7 @@ Kenya
 13 mars
 22 décembre
 12 juin
+8 décembre
 7 juillet
 27 juin
 21 octobre
@@ -3342,22 +3425,20 @@ Kenya
 25 septembre
 25 juin
 13 juillet
+21 août
+2 juin
 17 décembre
 31 août
 29 avril
 31 juillet
-3 juin
-26 mars
-23 juin
-11 septembre
-21 octobre
-9 juillet
-24 juin
 
 Entrée en vigueur
 
+1998
+1998
+1999
 1997
-1998 A
+2003 A
 1999
 1998
 1997
@@ -3365,6 +3446,7 @@ Entrée en vigueur
 1997
 1995
 1997
+1997 A
 1995
 1997 A
 1998 A
@@ -3390,20 +3472,18 @@ Entrée en vigueur
 1996
 1997
 1999 A
+1998 A
+1998 A
 1996
 1998
-1997
-1997
-1997 A
-1996
-1997
-1998
-1996
 1997
 1997
 
+24 juin
+1er juin
+10 octobre
 11 décembre
-19 novembre
+28 mars
 15 novembre
 5 avril
 2 juin
@@ -3411,6 +3491,7 @@ Entrée en vigueur
 11 juin
 26 décembre
 10 septembre
+8 mars
 26 décembre
 25 septembre
 19 janvier
@@ -3436,20 +3517,18 @@ Entrée en vigueur
 26 décembre
 23 septembre
 11 octobre
+19 novembre
+31 août
 17 mars
 29 novembre
 28 juillet
 29 octobre
-1er septembre
-26 décembre
-21 septembre
-10 décembre
-19 janvier
-7 octobre
-22 septembre
 
-1997
 1998
+1998
+1999
+1997
+2004
 1999
 1998
 1997
@@ -3457,6 +3536,7 @@ Entrée en vigueur
 1997
 1996
 1997
+1998
 1996
 1997
 1999
@@ -3482,17 +3562,236 @@ Entrée en vigueur
 1996
 1997
 1999
+1998
+1998
 1997
 1998
 1997
+1997
+
+0.451.1
+
+Lutte contre la désertification - Conv. des Nations Unies
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Islande
+Israël
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
+Koweït*
+Laos
+Lesotho
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Malawi
+Maldives
+Mali
+Malte
+Maroc
+Maurice
+Mauritanie
+Mexique
+Micronésie
+Moldova
+Monaco
+Mongolie
+Monténégro
+Mozambique
+Myanmar
+Namibie
+Nauru
+Népal
+Nicaragua
+Niger
+Nigéria
+Nioué
+
+3 juin
+26 mars
+23 juin
+12 novembre
+11 septembre
+21 octobre
+9 juillet
+24 juin
+19 septembre
+8 septembre
+27 juin
+20 septembre
+12 septembre
+21 octobre
+16 mai
+2 mars
+22 juillet
+29 décembre
+25 juillet
+4 février
+6 mars
+25 juin
+25 juin
+13 juin
+3 septembre
+31 octobre
+30 janvier
+7 novembre
+23 janvier
+7 août
+3 avril
+25 mars
+10 mars
+5 mars
+3 septembre
+4 juin
+13 mars
+2 janvier
+16 mai
+22 septembre
+15 octobre
+17 février
+19 janvier
+8 juillet
+14 août
+
+Entrée en vigueur
+
+1997 A
+1996
+1997
+1997 A
+1998
+1996
+1997
+1997
+1997 A
+1998 A
+1997
+1996
+1995
+2002 A
+1996
+1998 A
+1996
+1999 A
+2003 A
+1997
+2002 A
 1997
 1997
 1996
+2002 A
+1995
+1998
+1996
+1996
+1996
+1995
+1996
+1999 A
+1999 A
+1996
+2007 A
+1997
+1997 A
+1997
+1998 A
+1996
+1998
+1996
+1997
+1998 A
+
+1er septembre 1997
+26 décembre 1996
+21 septembre 1997
+10 mars
+1998
+10 décembre 1998
+19 janvier
+1997
+7 octobre
+1997
+22 septembre 1997
+18 décembre 1997
+7 décembre 1998
+25 septembre 1997
+26 décembre 1996
+26 décembre 1996
+19 janvier
+2003
+26 décembre 1996
+31 mai
+1998
+26 décembre 1996
+28 mars
+2000
+23 octobre
+2003
+5 mai
+1997
+4 juin
+2002
+23 septembre 1997
+23 septembre 1997
+26 décembre 1996
+26 décembre
+30 avril
+5 février
+26 décembre
+26 décembre
+26 décembre
+26 décembre
+8 juin
+3 juin
+26 décembre
+2 septembre
+11 juin
+2 avril
+14 août
+21 décembre
+13 janvier
+18 mai
+26 décembre
+6 octobre
+12 novembre
+
+1996
+1998
+1997
+1996
+1996
+1996
+1996
+1999
+1999
+1996
+2007
+1997
+1997
 1997
 1998
 1997
+1998
+1996
 1997
-1997
+1998
 57
 
 0.451.1
@@ -3504,249 +3803,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Kirghizistan
-Kiribati
-Koweït*
-Laos
-Lesotho
-Lettonie
-Liban
-Libéria
-Libye
-Liechtenstein
-Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Malawi
-Maldives
-Mali
-Malte
-Maroc
-Marshall, Iles
-Maurice
-Mauritanie
-Mexique
-Micronésie
-Moldova
-Monaco
-Mongolie
-Mozambique
-Myanmar
-Namibie
-Nauru
-Népal
-Nicaragua
-Niger
-Nigéria
-Nioué
 Norvège
 Nouvelle-Zélande* a
 Oman
 Ouganda
 Ouzbékistan
 Pakistan
-Palau
+Palaos
 Panama
 Papouasie-Nouvelle-Guinée
-
-19 septembre
-8 septembre
-27 juin
-20 septembre
-12 septembre
-21 octobre
-16 mai
-2 mars
-22 juillet
-29 décembre
-4 février
-6 mars
-25 juin
-25 juin
-13 juin
-3 septembre
-31 octobre
-30 janvier
-7 novembre
-2 juin
-23 janvier
-7 août
-3 avril
-25 mars
-10 mars
-5 mars
-3 septembre
-13 mars
-2 janvier
-16 mai
-22 septembre
-15 octobre
-17 février
-19 janvier
-8 juillet
-14 août
-30 août
-7 septembre
-23 juillet
-25 juin
-31 octobre
-24 février
-15 juin
-4 avril
-6 décembre
-
-58
-
-Entrée en vigueur
-
-1997 A
-1998 A
-1997
-1996
-1995
-2002 A
-1996
-1998 A
-1996
-1999 A
-1997
-2002 A
-1997
-1997
-1996
-2002 A
-1995
-1998
-1996
-1998 A
-1996
-1996
-1995
-1996
-1999 A
-1999 A
-1996
-1997
-1997 A
-1997
-1998 A
-1996
-1998
-1996
-1997
-1998 A
-1996
-2000 A
-1996 A
-1997
-1995
-1997
-1999 A
-1996
-2000 A
-
-18 décembre
-7 décembre
-25 septembre
-26 décembre
-26 décembre
-19 janvier
-26 décembre
-31 mai
-26 décembre
-28 mars
-5 mai
-4 juin
-23 septembre
-23 septembre
-26 décembre
-2 décembre
-26 décembre
-30 avril
-5 février
-31 août
-26 décembre
-26 décembre
-26 décembre
-26 décembre
-8 juin
-3 juin
-26 décembre
-11 juin
-2 avril
-14 août
-21 décembre
-13 janvier
-18 mai
-26 décembre
-6 octobre
-12 novembre
-26 décembre
-6 décembre
-26 décembre
-23 septembre
-26 décembre
-25 mai
-13 septembre
-26 décembre
-6 mars
-
-1997
-1998
-1997
-1996
-1996
-2003
-1996
-1998
-1996
-2000
-1997
-2002
-1997
-1997
-1996
-2002
-1996
-1998
-1997
-1998
-1996
-1996
-1996
-1996
-1999
-1999
-1996
-1997
-1997
-1997
-1998
-1997
-1998
-1996
-1997
-1998
-1996
-2000
-1996
-1997
-1996
-1997
-1999
-1996
-2001
-
-0.451.1
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
 Paraguay
 Pays-Bas* b
 Pérou
@@ -3762,6 +3827,7 @@ Royaume-Uni
 Iles Vierges britanniques
 Montserrat
 Sainte-Hélène (avec Ascension)
+Russie
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
@@ -3782,17 +3848,16 @@ Sri Lanka
 Suède
 Suisse
 Suriname
-Swaziland
-Syrie
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
 
+30 août
+7 septembre
+23 juillet
+25 juin
+31 octobre
+24 février
+15 juin
+4 avril
+6 décembre
 15 janvier
 27 juin
 9 novembre
@@ -3808,6 +3873,7 @@ Tunisie
 18 octobre
 24 décembre
 18 octobre
+29 mai
 22 octobre
 2 juillet
 30 juin
@@ -3828,19 +3894,20 @@ Tunisie
 12 décembre
 19 janvier
 1er juin
-7 octobre
-10 juin
-16 juillet
-19 juin
-27 septembre
-7 mars
-4 octobre
-25 septembre
-8 juin
-11 octobre
+
+58
 
 Entrée en vigueur
 
+1996
+2000 A
+1996 A
+1997
+1995
+1997
+1999 A
+1996
+2000 A
 1997
 1995
 1995
@@ -3856,6 +3923,7 @@ Entrée en vigueur
 1996
 1996
 1996
+2003 A
 1998
 1997 A
 1997 A
@@ -3863,7 +3931,7 @@ Entrée en vigueur
 1998
 1999 A
 1998 A
-1998 A
+1998
 1995
 1997
 1997
@@ -3876,17 +3944,18 @@ Entrée en vigueur
 1995
 1996
 2000 A
-1996
-1997
-1997 A
-1997
-1996
-2001 A
-1995
-1998 A
-2000 A
-1995
 
+26 décembre
+
+1996
+
+26 décembre
+23 septembre
+26 décembre
+25 mai
+13 septembre
+26 décembre
+6 mars
 15 avril
 26 décembre
 26 décembre
@@ -3902,6 +3971,7 @@ Entrée en vigueur
 16 janvier
 16 janvier
 16 janvier
+27 août
 20 janvier
 30 septembre
 28 septembre
@@ -3922,17 +3992,14 @@ Entrée en vigueur
 26 décembre
 26 décembre
 30 août
-5 janvier
-8 septembre
-14 octobre
-17 septembre
-26 décembre
-5 juin
-26 décembre
-24 décembre
-6 septembre
-26 décembre
 
+1996
+1997
+1996
+1997
+1999
+1996
+2001
 1997
 1996
 1996
@@ -3948,6 +4015,7 @@ Entrée en vigueur
 1997
 1997
 1997
+2003
 1999
 1997
 1997
@@ -3968,27 +4036,27 @@ Entrée en vigueur
 1996
 1996
 2000
-1997
-1997
-1997
-1997
-1996
-2001
-1996
-1998
-2000
-1996
-59
 
 0.451.1
 
-Protection de la nature et du paysage
+Lutte contre la désertification - Conv. des Nations Unies
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Swaziland
+Syrie
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Timor-Leste
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
 Turkménistan
 Turquie
 Tuvalu
@@ -4001,6 +4069,17 @@ Yémen
 Zambie
 Zimbabwe
 
+7 octobre
+10 juin
+16 juillet
+19 juin
+27 septembre
+7 mars
+20 août
+4 octobre
+25 septembre
+8 juin
+11 octobre
 18 septembre
 31 mars
 14 septembre
@@ -4020,6 +4099,17 @@ b
 Entrée en vigueur
 
 1996
+1997
+1997 A
+1997
+1996
+2001 A
+2003 A
+1995
+1998 A
+2000 A
+1995
+1996
 1998
 1998 A
 2002 A
@@ -4031,6 +4121,17 @@ Entrée en vigueur
 1996
 1997
 
+5 janvier
+8 septembre
+14 octobre
+17 septembre
+26 décembre
+5 juin
+18 novembre
+26 décembre
+24 décembre
+6 septembre
+26 décembre
 26 décembre
 29 juin
 13 décembre
@@ -4043,6 +4144,17 @@ Entrée en vigueur
 26 décembre
 22 décembre
 
+1997
+1997
+1997
+1997
+1996
+2001
+2003
+1996
+1998
+2000
+1996
 1996
 1998
 1998
@@ -4056,8 +4168,8 @@ Entrée en vigueur
 1997
 
 Réserves et déclarations, voir ci-après.
-La convention ne s’applique pas à Tokélaou.
-La convention s’applique au Royaume en Europe.
+La convention ne s'applique pas à Tokélaou.
+La convention s'applique au Royaume en Europe.
 
 Réserves et déclarations
 Algérie
@@ -4066,24 +4178,27 @@ Convention qui prévoient le renvoi obligatoire de tout différend à la Cour In
 L’Algérie déclare que pour qu’un différend soit soumis à la Cour Internationale de
 Justice, l’accord de toutes les parties en cause sera dans chaque cas nécessaire.
 Autriche
-L’Autriche déclare conformément à l’art. 28 qu’elle accepte les deux modes de règlement des différends mentionnés dans le par. 2 comme obligatoire en regard de
+L’Autriche déclare conformément à l’art. 28 qu’elle accepte les deux modes de
+règlement des différends mentionnés dans le par. 2 comme obligatoire en regard de
 toute partie considérant comme obligatoire l’un ou l’autre des modes de règlement
 ci-mentionnés, ou les deux.
-Communauté Européenne
-Conformément aux dispositions du traité instituant la Communauté économique européenne, tel qu’il a été modifié par l’Acte unique européen et le traité sur l’Union
-européenne, la Communauté est compétente pour prendre des mesures portant sur la
-protection de l’environnement, et notamment pour la lutte contre la désertification.
-La Communauté est également compétente dans le domaine de l’agriculture. Elle est
-compétente pour signer des accords internationaux dans ces domaines et dans le cadre de la coopération au développement. Cette compétence est exclusive dans le
-domaine du commerce. La liste des actes législatifs et des actions communautaires
-énumérés ci-après illustre les compétences de la Communauté.
 
-60
-
-Lutte contre la désertification - Conv. des Nations Unies
+59
 
 0.451.1
 
+Protection de la nature et du paysage
+
+Communauté Européenne
+Conformément aux dispositions du traité instituant la Communauté économique
+européenne, tel qu’il a été modifié par l’Acte unique européen et le traité sur l’Union
+européenne, la Communauté est compétente pour prendre des mesures portant sur la
+protection de l’environnement, et notamment pour la lutte contre la désertification.
+La Communauté est également compétente dans le domaine de l’agriculture. Elle est
+compétente pour signer des accords internationaux dans ces domaines et dans le
+cadre de la coopération au développement. Cette compétence est exclusive dans le
+domaine du commerce. La liste des actes législatifs et des actions communautaires
+énumérés ci-après illustre les compétences de la Communauté.
 À l’avenir, la Communauté pourra prendre des responsabilités supplémentaires en
 adoptant des instruments législatifs ou de coopération plus spécifiques portant sur la
 lutte contre la désertification.
@@ -4097,23 +4212,60 @@ durable (JO C 138 du 17.5.1993, p. 1)
 Communication de la Commission au Conseil et au Parlement européen concernant
 la politique de coopération au développement à l’horizon 2000 [SEC(92) 915 final]
 Instruments financiers
-Règlement (CEE) n° 4254/88 du Conseil, du 19 décembre 1988, portant dispositions d’application du règlement (CEE) n° 2052/88 en ce qui concerne le Fonds européen de développement régional (JO L 374 du 31.12.1988, p. 15)
-Règlement (CEE) n° 4256/88 du Conseil, du 19 décembre 1988, portant dispositions d’application du règlement (CEE) n° 2052/88 en ce qui concerne le Fonds européen d’orientation et de garantie agricole (FEOGA), section «orientation» (JO L
-374 du 31.12.1988, p. 25)
-Règlement (CEE) n° 443/92 du Conseil, du 25 février 1992, relatif à l’aide financière et technique et à la coopération économique avec les pays en développement
+Règlement (CEE) no 4254/88 du Conseil, du 19 décembre 1988, portant dispositions
+d’application du règlement (CEE) no 2052/88 en ce qui concerne le Fonds européen
+de développement régional (JO L 374 du 31.12.1988, p. 15)
+Règlement (CEE) no 4256/88 du Conseil, du 19 décembre 1988, portant dispositions
+d’application du règlement (CEE) no 2052/88 en ce qui concerne le Fonds européen
+d’orientation et de garantie agricole (FEOGA), section «orientation» (JO L 374 du
+31.12.1988, p. 25)
+Règlement (CEE) no 443/92 du Conseil, du 25 février 1992, relatif à l’aide financière et technique et à la coopération économique avec les pays en développement
 d’Amérique latine et d’Asie (JO L 52 du 27.2.1992, p. 1)
-Règlement (CEE) n° 1762/92 du Conseil, du 29 juin 1992, concernant l’application
+Règlement (CEE) no 1762/92 du Conseil, du 29 juin 1992, concernant l’application
 des protocoles relatifs à la coopération financière et technique conclus par la Communauté avec les pays tiers méditerranéens (JO L 181 du 1.7.1992, p. 1)
-Règlement (CEE) n° 1763/92 du Conseil, du 29 juin 1992, relatif à la coopération
+Règlement (CEE) no 1763/92 du Conseil, du 29 juin 1992, relatif à la coopération
 financière intéressant l’ensemble des pays tiers méditerranéens (JO L 181 du
 1.7.1992, p. 5)
-Règlement (CEE) n° 1973/92 du Conseil, du 21 mai 1992, portant création d’un
+
+60
+
+Lutte contre la désertification - Conv. des Nations Unies
+
+0.451.1
+
+Règlement (CEE) no 1973/92 du Conseil, du 21 mai 1992, portant création d’un
 instrument financier pour l’environnement (Life) (JO L 206 du 22.7.1992, p. 1)
-Règlement (CE) n° 1164/94 du Conseil, du 16 mai 1994, instituant le Fonds de cohésion (JO L 130 du 25.5.1994, p. 1)
-Règlement (CE) n° 3062/95 du Conseil, du 20 décembre 1995, relatif à des actions
+Règlement (CE) no 1164/94 du Conseil, du 16 mai 1994, instituant le Fonds de
+cohésion (JO L 130 du 25.5.1994, p. 1)
+Règlement (CE) no 3062/95 du Conseil, du 20 décembre 1995, relatif à des actions
 dans le domaine des forêts tropicales (JO L 327 du 30.12.1995, p. 9)
 Décision du Conseil et de la Commission, du 25 février 1991, concernant la conclusion de la quatrième convention ACP-CEE. Décision 91/400/CECA, CEE (JO L 229
 du 7.8.1991, p. 1)
+Communication de la Commission conformément au règlement (CEE) no 1973/92
+du Conseil, du 21 mai 1992, portant création d’un instrument financier pour
+l’environnement (Life), relative aux actions prioritaires à mettre en œuvre en 1995
+(JO C 139 du 21.5.1994, p. 4)
+Règlement (CE) no 722/97 du Conseil, du 22 avril 1997, relatif à des actions réalisées dans les pays en développement dans le domaine de l’environnement dans le
+contexte du développement durable (JO L 108 du 25.4.1997, p. 1)
+Règlement (CEE) no 1118/88 du Conseil, du 25 avril 1988, concernant des mesures
+spécifiques pour encourager le développement de l’agriculture dans certaines
+régions d’Espagne
+Règlement (CEE) no 1610/89 du Conseil, du 29 mai 1989, concernant le développement et la mise en valeur des forêts dans les zones rurales de la Communauté
+Règlement (CEE) no 3906/89 du Conseil, du 18 décembre 1989, relatif à l’aide économique en faveur de certains pays d’Europe centrale et orientale (JO L 375 du
+23.12.1989)
+Règlement (CEE) no 2078/92 du Conseil, du 30 juin 1992, concernant des méthodes
+de production agricole compatibles avec les exigences de la protection de l’environnement ainsi que de l’entretien de l’espace naturel (JO L 215 du 30.7.1992,
+p. 85)
+Règlement (CEE) no 2080/92 du Conseil, du 30 juin 1992, instituant un régime
+communautaire d’aides aux mesures forestières en agriculture (JO L 215 du
+30.7.1992, p. 96)
+Règlement (CEE) no 2158/92 du Conseil, du 23 juillet 1992, concernant la protection des forêts dans la Communauté contre les incendies (JO L 217 du 31.7.1992,
+p. 3)
+Programmes spécifiques de recherche
+Décision 89/625/CEE du Conseil, du 20 novembre 1989, adoptant deux programmes
+spécifiques de recherche et de développement technologique dans le domaine de
+l’environnement – Step et Epoch (JO L 359 du 8.12.1989, p. 9)
+Décision 91/354/CEE du Conseil, du 7 juin 1991, adoptant un programme spécifique de recherche et de développement technologique dans le domaine de l’environnement (JO L 192 du 16.7.1991, p. 9)
 
 61
 
@@ -4121,44 +4273,16 @@ du 7.8.1991, p. 1)
 
 Protection de la nature et du paysage
 
-Communication de la Commission conformément au règlement (CEE) n° 1973/92
-du Conseil, du 21 mai 1992, portant création d’un instrument financier pour
-l’environnement (Life), relative aux actions prioritaires à mettre en oeuvre en 1995
-(JO C 139 du 21.5.1994, p. 4)
-Règlement (CE) n° 722/97 du Conseil, du 22 avril 1997, relatif à des actions réalisées dans les pays en développement dans le domaine de l’environnement dans le
-contexte du développement durable (JO L 108 du 25.4.1997, p. 1)
-Règlement (CEE) n° 1118/88 du Conseil, du 25 avril 1988, concernant des mesures
-spécifiques pour encourager le développement de l’agriculture dans certaines régions d’Espagne
-Règlement (CEE) n° 1610/89 du Conseil, du 29 mai 1989, concernant le développement et la mise en valeur des forêts dans les zones rurales de la Communauté
-Règlement (CEE) n° 3906/89 du Conseil, du 18 décembre 1989, relatif à l’aide économique en faveur de certains pays d’Europe centrale et orientale (JO L 375 du
-23.12.1989)
-Règlement (CEE) n° 2078/92 du Conseil, du 30 juin 1992, concernant des méthodes
-de production agricole compatibles avec les exigences de la protection de l’environnement ainsi que de l’entretien de l’espace naturel (JO L 215 du 30.7.1992,
-p. 85)
-Règlement (CEE) n° 2080/92 du Conseil, du 30 juin 1992, instituant un régime
-communautaire d’aides aux mesures forestières en agriculture (JO L 215 du
-30.7.1992, p. 96)
-Règlement (CEE) n° 2158/92 du Conseil, du 23 juillet 1992, concernant la protection des forêts dans la Communauté contre les incendies (JO L 217 du 31.7.1992, p.
-3)
-Programmes spécifiques de recherche
-Décision 89/625/CEE du Conseil, du 20 novembre 1989, adoptant deux programmes spécifiques de recherche et de développement technologique dans le domaine
-de l’environnement – Step et Epoch (JO L 359 du 8.12.1989, p. 9)
-Décision 91/354/CEE du Conseil, du 7 juin 1991, adoptant un programme spécifique de recherche et de développement technologique dans le domaine de l'environnement (JO L 192 du 16.7.1991, p. 9)
 Décision 94/911/CE du Conseil, du 15 décembre 1994, arrêtant un programme spécifique de recherche, de développement technologique et de démonstration dans le
-domaine de l’environnement et du climat (1994-1998) (JO L 361 du 31.12.1994,
+domaine de l’environnement et du climat (1994–1998) (JO L 361 du 31.12.1994,
 p. 1)
-
-62
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
 
 Etats-Unis d’Amérique
 Ententes:
 1. Aide étrangère. – En tant que «pays développé» au sens de l’art. 6 de la convention et de ses annexes, les Etats-Unis considèrent qu’ils ne sont tenus d’aucune obligation particulière de fournir des fonds ou d’autres ressources quelles qu’elles
 soient, y compris technologiques, aux «pays touchés » tels que ceux-ci sont définis à
-l’art. 1 de la convention. Les Etats-Unis considèrent que la ratification de la convention ne modifie pas leurs mécanismes juridiques internes de détermination des financements ou programmes relatifs à l’aide étrangère.
+l’art. 1 de la convention. Les Etats-Unis considèrent que la ratification de la convention ne modifie pas leurs mécanismes juridiques internes de détermination des
+financements ou programmes relatifs à l’aide étrangère.
 2. Ressources et mécanismes financiers. – Les Etats-Unis interprètent les dispositions des art. 20 et 21 de la Convention comme n’imposant aucune obligation de
 fournir des niveaux spécifiques de financement au Fonds pour l’environnement
 mondial, ou au Mécanisme mondial, en vue de réaliser les objectifs de la Convention, ou à toute autre fin.
@@ -4166,35 +4290,46 @@ mondial, ou au Mécanisme mondial, en vue de réaliser les objectifs de la Conve
 développé Partie » aux sens de l’art. 1 de la Convention et ne s’estiment pas tenus
 d’élaborer un programme d’action national en application de la section 1 de la troisième partie de la Convention. Les Etats-Unis considèrent également que le respect
 des obligations énoncées aux art. 4 ou 5 de la Convention n’exige aucune modification de leurs pratiques et programmes de gestion foncière actuellement en vigueur.
-4. Procédure d’amendement à la Convention. – Conformément au par. 4 de
-l’art. 34, toute nouvelle annexe à la Convention concernant la mise en œuvre au niveau régional ou tout amendement à une nouvelle annexe à la Convention concernant la mise en œuvre au niveau régional n’entrera en vigueur à l’égard des EtatsUnis qu’après le dépôt de leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+4. Procédure d’amendement à la Convention. – Conformément au par. 4 de l’art. 34,
+toute nouvelle annexe à la Convention concernant la mise en œuvre au niveau régional ou tout amendement à une nouvelle annexe à la Convention concernant la mise
+en œuvre au niveau régional n’entrera en vigueur à l’égard des Etats-Unis qu’après
+le dépôt de leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 5. Règlement des différends. – Les Etats-Unis ne reconnaissent comme obligatoire
 aucun des deux moyens de règlement des différends visés au par. 2 de l’art. 28 et
 considèrent qu’ils ne seront pas liés par les résultats d’une procédure de conciliation
-engagée en vertu du par. 6 de l’art. 28 ni par les constatations, conclusions ou recommandations formulées dans le cadre d’une telle procédure. Les Etats-Unis ne reconnaissent ni n’acceptent la compétence de la Cour internationale de Justice pour
+engagée en vertu du par. 6 de l’art. 28 ni par les constatations, conclusions ou
+recommandations formulées dans le cadre d’une telle procédure. Les Etats-Unis ne
+reconnaissent ni n’acceptent la compétence de la Cour internationale de Justice pour
 aucun différend découlant de la présente Convention.
 Guatemala
 La République du Guatemala déclare que, pour le règlement de tout différent concernant l’interprétation ou la mise en œuvre de la convention, elle reconnaît comme
 obligatoire, dans ses relations avec toute partie acceptant la même obligation,
-l’arbitrage conformément à la procédure adoptée, aussitôt que possible, par la Conférence des Parties dans une annexe. La présente déclaration demeurera en vigueur
-jusqu’à l’expiration d’un délai de trois mois à compter du dépôt, auprès du dépositaire, de la notification écrite de sa révocation.
+62
 
-63
+Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
 
-Protection de la nature et du paysage
-
+l’arbitrage conformément à la procédure adoptée, aussitôt que possible, par la Conférence des Parties dans une annexe. La présente déclaration demeurera en vigueur
+jusqu’à l’expiration d’un délai de trois mois à compter du dépôt, auprès du dépositaire, de la notification écrite de sa révocation.
 Koweït
-Une nouvelle annexe concernant la mise en œuvre au niveau régional ou un amendement à une nouvelle annexe concernant la mise en œuvre au niveau régional entrera en vigueur à l’égard de l’état de Koweït, qu’après le dépôt de son instrument de
-ratification ou d’adhésion de ladite annexe ou dudit amendement.
+Une nouvelle annexe concernant la mise en œuvre au niveau régional ou un amendement à une nouvelle annexe concernant la mise en œuvre au niveau régional
+entrera en vigueur à l’égard de l’état de Koweït, qu’après le dépôt de son instrument
+de ratification ou d’adhésion de ladite annexe ou dudit amendement.
 Nouvelle-Zélande
 Le Gouvernement néo-zélandais déclare que toute annexe supplémentaire visant
-l’application de la Convention au niveau régional ou toute modification à une annexe visant l’application de la Convention au niveau régional n’entrera en vigueur
+l’application de la Convention au niveau régional ou toute modification à une
+annexe visant l’application de la Convention au niveau régional n’entrera en vigueur
 en ce qui concerne la Nouvelle-Zélande que lorsque le Gouvernement néo-zélandais
 aura déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion à cet égard.
 Pays-Bas
 Le Royaume des Pays-Bas déclare, conformément au par. 2 de l’art. 28 de la convention, qu’il accepte de considérer comme obligatoires les deux moyens de règlement mentionnés dans ledit paragraphe dans ses relations avec toute partie acceptant
 l’un des deux ou les deux moyens de règlement.
 
+63
+
+0.451.1
+
 64
+
+Protection de la nature et du paysage

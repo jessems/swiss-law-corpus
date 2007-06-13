@@ -4,8 +4,8 @@ sr: "0.451.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/153"
 title: "Übereinkommen der Vereinten Nationen vom 17. Juni 1994 zur Bekämpfung der Wüstenbildung in den von Dürre und/oder Wüstenbildung schwer betroffenen Ländern, insbesondere in Afrika (mit Anlagen)"
 lang: "de"
-version: "1996-12-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/19961226/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-19961226-de-pdf-a.pdf"
+version: "2007-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/20070614/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-20070614-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 27. September 19952
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Januar 1996
 Für die Schweiz in Kraft getreten am 26. Dezember 1996
 
-(Stand am 22. April 2003)
+(Stand am 2. September 2007)
 
 Die Vertragsparteien dieses Übereinkommens,
 unter Bestätigung dessen, dass die Menschen in betroffenen oder bedrohten Gebieten im Mittelpunkt der Bestrebungen zur Bekämpfung der Wüstenbildung und zur
@@ -31,15 +31,17 @@ unter Bekundung der tiefen Sorge der Völkergemeinschaft einschliesslich der Sta
 von Wüstenbildung und Dürre,
 in dem Bewusstsein, dass aride, semiaride und trockene subhumide Gebiete zusammen einen beträchtlichen Teil der Landfläche der Erde ausmachen und den Lebensraum sowie die Existenzgrundlage für einen Grossteil ihrer Bevölkerung bilden,
 in der Erkenntnis, dass Wüstenbildung und Dürre Probleme von weltweitem Ausmass darstellen, da sie alle Regionen der Welt betreffen, und dass zur Bekämpfung
-der Wüstenbildung und/oder zur Milderung von Dürrefolgen ein gemeinsames Vorgehen der Völkergemeinschaft erforderlich ist,
+der Wüstenbildung und/oder zur Milderung von Dürrefolgen ein gemeinsames
+Vorgehen der Völkergemeinschaft erforderlich ist,
 in Anbetracht des hohen Anteils von Entwicklungsländern, insbesondere von am
 wenigsten entwickelten Ländern, an den von Dürre und/oder Wüstenbildung schwer
 betroffenen Ländern sowie der besonders tragischen Folgen dieser Erscheinungen in
 Afrika,
 sowie in Anbetracht dessen, dass die Wüstenbildung durch vielschichtige Wechselwirkungen zwischen physikalischen, biologischen, politischen, sozialen, kulturellen
 und wirtschaftlichen Faktoren verursacht wird,
-im Hinblick auf die Auswirkungen des Handels und einschlägiger Aspekte der internationalen Wirtschaftsbeziehungen auf die Fähigkeit der betroffenen Länder, die
-Wüstenbildung angemessen zu bekämpfen,
+im Hinblick auf die Auswirkungen des Handels und einschlägiger Aspekte der
+internationalen Wirtschaftsbeziehungen auf die Fähigkeit der betroffenen Länder,
+die Wüstenbildung angemessen zu bekämpfen,
 
 AS 2003 788; BBl 1995 II 809
 1
@@ -56,15 +58,17 @@ Natur- und Heimatschutz
 
 in dem Bewusstsein, dass nachhaltiges Wirtschaftswachstum, soziale Entwicklung
 und die Beseitigung der Armut vorrangige Anliegen der betroffenen Entwicklungsländer, insbesondere in Afrika, darstellen und für die Erreichung der Ziele der Nachhaltigkeit von wesentlicher Bedeutung sind,
-eingedenk dessen, dass Wüstenbildung und Dürre die nachhaltige Entwicklung dadurch beeinträchtigen, dass zwischen ihnen und bedeutenden sozialen Problemen
+eingedenk dessen, dass Wüstenbildung und Dürre die nachhaltige Entwicklung
+dadurch beeinträchtigen, dass zwischen ihnen und bedeutenden sozialen Problemen
 wie Armut, einem schlechten Gesundheits- und Ernährungszustand und einer ungesicherten Nahrungsmittelversorgung sowie denjenigen Problemen, die sich aus
 Wanderungsbewegungen, Vertreibung von Menschen und Bevölkerungsdynamik
 ergeben, eine Wechselbeziehung besteht,
 in Würdigung der Bedeutung der bisherigen Bemühungen und Erfahrungen von
 Staaten und internationalen Organisationen bei der Bekämpfung der Wüstenbildung
-und der Milderung von Dürrefolgen, insbesondere bei der Durchführung des Aktionsplans zur Bekämpfung der Wüstenbildung, der 1977 auf der Konferenz der Vereinten Nationen über Wüstenbildung angenommen wurde,
-in der Erkenntnis, dass trotz der bisherigen Bemühungen die Fortschritte bei der Bekämpfung der Wüstenbildung und der Milderung von Dürrefolgen die Erwartungen
-nicht erfüllt haben und dass im Rahmen der nachhaltigen Entwicklung auf allen
+und der Milderung von Dürrefolgen, insbesondere bei der Durchführung des Aktionsplans zur Bekämpfung der Wüstenbildung, der 1977 auf der Konferenz der
+Vereinten Nationen über Wüstenbildung angenommen wurde,
+in der Erkenntnis, dass trotz der bisherigen Bemühungen die Fortschritte bei der
+Bekämpfung der Wüstenbildung und der Milderung von Dürrefolgen die Erwartungen nicht erfüllt haben und dass im Rahmen der nachhaltigen Entwicklung auf allen
 Ebenen eine neue, wirksamere Vorgehensweise erforderlich ist,
 in Anerkennung der Gültigkeit und Bedeutsamkeit der auf der Konferenz der Vereinten Nationen über Umwelt und Entwicklung angenommenen Beschlüsse, insbesondere der Agenda 21 und ihres Kapitels 12, die eine Grundlage für die Bekämpfung der Wüstenbildung bieten,
 in entsprechender Bekräftigung der Verpflichtungen der entwickelten Länder, wie
@@ -76,7 +80,8 @@ sowie der einschlägigen Erklärungen afrikanischer Länder und von Ländern and
 Regionen,
 in Bekräftigung der Erklärung von Rio über Umwelt und Entwicklung, in der in
 Grundsatz 2 festgestellt wird, dass die Staaten nach der Charta der Vereinten Nationen3 und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen Ressourcen gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen,
-sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
+sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres
+Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
 Staaten oder in Gebieten ausserhalb der nationalen Hoheitsbereiche kein Schaden
 zugefügt wird,
 in der Erkenntnis, dass die Regierungen der einzelnen Staaten bei der Bekämpfung
@@ -95,16 +100,20 @@ Bekämpfung der Wüstenbildung insbesondere in Afrika –
 0.451.1
 
 sowie in Anerkennung der Bedeutung und Notwendigkeit internationaler Zusammenarbeit und Partnerschaft bei der Bekämpfung der Wüstenbildung und der Milderung von Dürrefolgen,
-in der Erkenntnis, dass es wichtig ist, den betroffenen Entwicklungsländern, insbesondere in Afrika, wirksame Mittel, unter anderem erhebliche finanzielle Mittel einschliesslich neuer, zusätzlicher Mittel, zur Verfügung zu stellen und ihnen Zugang
-zur Technologie zu gewähren, ohne den es für sie schwierig sein wird, ihre Verpflichtungen aus diesem Übereinkommen in vollem Umfang zu erfüllen,
-in Bekundung ihrer Sorge über die Auswirkungen von Wüstenbildung und Dürre
-auf betroffene Länder in Zentralasien und Transkaukasien,
+in der Erkenntnis, dass es wichtig ist, den betroffenen Entwicklungsländern, insbesondere in Afrika, wirksame Mittel, unter anderem erhebliche finanzielle Mittel
+einschliesslich neuer, zusätzlicher Mittel, zur Verfügung zu stellen und ihnen
+Zugang zur Technologie zu gewähren, ohne den es für sie schwierig sein wird, ihre
+Verpflichtungen aus diesem Übereinkommen in vollem Umfang zu erfüllen,
+in Bekundung ihrer Sorge über die Auswirkungen von Wüstenbildung und Dürre auf
+betroffene Länder in Zentralasien und Transkaukasien,
 unter Hinweis auf die bedeutende Rolle der Frauen in den von Wüstenbildung
 und/oder Dürre betroffenen Regionen, insbesondere in ländlichen Gebieten von
-Entwicklungsländern, sowie unter Hinweis darauf, dass es wichtig ist, die volle Beteiligung sowohl der Männer als auch der Frauen auf allen Ebenen an Programmen
-zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen sicherzustellen,
-unter Hervorhebung der besonderen Rolle nichtstaatlicher Organisationen und anderer grösserer Gruppen bei Programmen zur Bekämpfung der Wüstenbildung und zur
-Milderung von Dürrefolgen,
+Entwicklungsländern, sowie unter Hinweis darauf, dass es wichtig ist, die volle
+Beteiligung sowohl der Männer als auch der Frauen auf allen Ebenen an Programmen zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen
+sicherzustellen,
+unter Hervorhebung der besonderen Rolle nichtstaatlicher Organisationen und
+anderer grösserer Gruppen bei Programmen zur Bekämpfung der Wüstenbildung
+und zur Milderung von Dürrefolgen,
 eingedenk des Zusammenhangs zwischen der Wüstenbildung und anderen Umweltproblemen weltweiten Ausmasses, denen sich die internationale Gemeinschaft und
 die nationalen Gemeinschaften gegenüberstehen,
 sowie eingedenk des Beitrags, den die Bekämpfung der Wüstenbildung zur Verwirklichung der Ziele des Rahmenübereinkommens vom 9. Mai 19924 der Vereinten
@@ -144,8 +153,8 @@ Im Sinne dieses Übereinkommens
 
 a)
 
-bedeutet «Wüstenbildung» die Landverödung in ariden, semiariden und
-trockenen subhumiden Gebieten infolge verschiedener Faktoren, einschliesslich Klimaschwankungen und menschlicher Tätigkeiten;
+bedeutet «Wüstenbildung» die Landverödung in ariden, semiariden und trockenen subhumiden Gebieten infolge verschiedener Faktoren, einschliesslich
+Klimaschwankungen und menschlicher Tätigkeiten;
 
 b)
 
@@ -153,8 +162,7 @@ umfasst die «Bekämpfung der Wüstenbildung» Tätigkeiten, die zur integrierte
 und folgende Ziele haben:
 i) Verhütung und/oder Verringerung der Landverödung,
 ii) Sanierung teilweise verödeten Landes,
-iii) Wiedernutzbarmachung des durch Wüstenbildung geschädigten
-Landes;
+iii) Wiedernutzbarmachung des durch Wüstenbildung geschädigten Landes;
 
 c)
 
@@ -168,7 +176,8 @@ d)
 
 bedeutet «Milderung von Dürrefolgen» mit der Vorhersage von Dürren
 zusammenhängende Tätigkeiten, die darauf abzielen, die Anfälligkeit der
-Gesellschaft und der natürlichen Systeme für Dürren im Rahmen der Bekämpfung der Wüstenbildung zu verringern;
+Gesellschaft und der natürlichen Systeme für Dürren im Rahmen der
+Bekämpfung der Wüstenbildung zu verringern;
 
 e)
 
@@ -178,13 +187,9 @@ Boden, den Pflanzenbestand, andere Teile der belebten Umwelt sowie die
 
 f)
 
-bedeutet «Landverödung» die Verringerung oder den Verlust der biologischen oder wirtschaftlichen Produktivität und der Vielseitigkeit von
-natürlich oder künstlich bewässerten Anbauflächen oder von Wiesen und
-Weideland, forstwirtschaftlich genutzten Flächen und Wäldern in ariden,
-semiariden und trockenen subhumiden Gebieten infolge der Nutzung des
-Landes oder infolge eines einzelnen oder mehrerer miteinander verknüpfter
-Prozesse einschliesslich solcher, die sich aus menschlichen Tätigkeiten und
-Siedlungsmustern ergeben, wie
+bedeutet «Landverödung» die Verringerung oder den Verlust der biologischen oder wirtschaftlichen Produktivität und der Vielseitigkeit von natürlich oder künstlich bewässerten Anbauflächen oder von Wiesen und Weideland, forstwirtschaftlich genutzten Flächen und Wäldern in ariden, semiariden und trockenen subhumiden Gebieten infolge der Nutzung des Landes
+oder infolge eines einzelnen oder mehrerer miteinander verknüpfter Prozesse
+einschliesslich solcher, die sich aus menschlichen Tätigkeiten und Siedlungsmustern ergeben, wie
 i) durch Wind und/oder Wasser verursachte Bodenerosion,
 ii) die Verschlechterung der physikalischen, chemischen und biologischen
 oder wirtschaftlichen Eigenschaften des Bodens,
@@ -204,8 +209,7 @@ Niederschlagsmenge zur möglichen Evapotranspiration im Bereich von
 
 h)
 
-bedeutet «betroffene Gebiete» aride, semiaride und/oder trockene subhumide
-Gebiete, die von Wüstenbildung betroffen oder bedroht sind;
+bedeutet «betroffene Gebiete» aride, semiaride und/oder trockene subhumide Gebiete, die von Wüstenbildung betroffen oder bedroht sind;
 
 i)
 
@@ -216,7 +220,8 @@ j)
 
 bedeutet «Organisation der regionalen Wirtschaftsintegration» eine von souveränen Staaten einer bestimmten Region gebildete Organisation, die für die
 durch dieses Übereinkommen erfassten Angelegenheiten zuständig und im
-Einklang mit ihren internen Verfahren ordnungsgemäss ermächtigt ist, dieses Übereinkommen zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm beizutreten;
+Einklang mit ihren internen Verfahren ordnungsgemäss ermächtigt ist, dieses Übereinkommen zu unterzeichnen, zu ratifizieren, anzunehmen, zu
+genehmigen oder ihm beizutreten;
 
 k)
 
@@ -234,13 +239,15 @@ und Partnerschaft unterstützt werden, im Rahmen einer mit der Agenda 21 im Eink
 die Dürrefolgen zu mildern, um zur Erreichung einer nachhaltigen Entwicklung in
 betroffenen Gebieten beizutragen.
 2. Die Verwirklichung dieses Zieles setzt langfristige integrierte Strategien voraus,
-die sich in den betroffenen Gebieten gleichzeitig auf eine Verbesserung der Produktivität des Landes und die Wiedernutzbarmachung, Erhaltung und nachhaltige Bewirtschaftung von Land- und Wasserressourcen konzentrieren sowie insbesondere
+die sich in den betroffenen Gebieten gleichzeitig auf eine Verbesserung der Produktivität des Landes und die Wiedernutzbarmachung, Erhaltung und nachhaltige
+Bewirtschaftung von Land- und Wasserressourcen konzentrieren sowie insbesondere
 auf der Ebene der Gemeinschaften zu besseren Lebensbedingungen führen.
 Art. 3
 
 Grundsätze
 
-Zur Verwirklichung des Zieles dieses Übereinkommens und zur Durchführung seiner Bestimmungen lassen sich die Vertragsparteien unter anderem von folgenden
+Zur Verwirklichung des Zieles dieses Übereinkommens und zur Durchführung
+seiner Bestimmungen lassen sich die Vertragsparteien unter anderem von folgenden
 Grundsätzen leiten:
 a)
 
@@ -266,9 +273,8 @@ sie benötigt werden;
 c)
 
 die Vertragsparteien sollen im Geist der Partnerschaft die Zusammenarbeit
-auf allen staatlichen Ebenen sowie zwischen Gemeinschaften, nichtstaatlichen Organisationen und Landbesitzern entwickeln, um das Verständnis für
-Wesen und Wert von Land und knappen Wasserressourcen in betroffenen
-Gebieten zu verbessern und auf ihre nachhaltige Nutzung hinzuarbeiten;
+auf allen staatlichen Ebenen sowie zwischen Gemeinschaften, nichtstaatlichen Organisationen und Landbesitzern entwickeln, um das Verständnis
+für Wesen und Wert von Land und knappen Wasserressourcen in betroffenen Gebieten zu verbessern und auf ihre nachhaltige Nutzung hinzuarbeiten;
 
 d)
 
@@ -283,7 +289,7 @@ Art. 4
 Allgemeine Verpflichtungen
 
 1. Die Vertragsparteien erfüllen ihre Verpflichtungen aus diesem Übereinkommen
-einzeln oder gemeinsam entweder durch bestehende oder künftige zwei- und mehrseitige Vereinbarungen oder gegebenenfalls durch eine Kombination solcher Vereinbarungen, wobei sie die Notwendigkeit hervorheben, die Bemühungen zu koordinieren und auf allen Ebenen eine geschlossene langfristige Strategie zu entwikkeln.
+einzeln oder gemeinsam entweder durch bestehende oder künftige zwei- und mehrseitige Vereinbarungen oder gegebenenfalls durch eine Kombination solcher Vereinbarungen, wobei sie die Notwendigkeit hervorheben, die Bemühungen zu koordinieren und auf allen Ebenen eine geschlossene langfristige Strategie zu entwickeln.
 2. Bei der Verfolgung des Zieles dieses Übereinkommens werden die Vertragsparteien wie folgt tätig:
 
 6
@@ -302,7 +308,8 @@ zu schaffen, das der Förderung der nachhaltigen Entwicklung dienlich ist;
 
 c)
 
-sie binden Strategien zur Beseitigung der Armut in Bemühungen zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen ein;
+sie binden Strategien zur Beseitigung der Armut in Bemühungen zur
+Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen ein;
 
 d)
 
@@ -313,14 +320,14 @@ e)
 
 sie stärken die subregionale, regionale und internationale Zusammenarbeit;
 
+f)
+
+sie arbeiten in einschlägigen zwischenstaatlichen Organisationen zusammen;
+
 Bekämpfung der Wüstenbildung insbesondere in Afrika –
 Übereink. der Vereinten Nationen
 
 0.451.1
-
-f)
-
-sie arbeiten in einschlägigen zwischenstaatlichen Organisationen zusammen;
 
 g)
 
@@ -329,9 +336,9 @@ Notwendigkeit Rechnung tragen, Doppelarbeit zu vermeiden;
 
 h)
 
-sie fördern die Nutzung bestehender zwei- und mehrseitiger Finanzierungsmechanismen und -regelungen, die im Rahmen der Bekämpfung der
-Wüstenbildung und der Milderung von Dürrefolgen erhebliche finanzielle
-Mittel für Vertragsparteien, die betroffene Entwicklungsländer sind, aufbringen und diesen zuleiten.
+sie fördern die Nutzung bestehender zwei- und mehrseitiger Finanzierungsmechanismen und -regelungen, die im Rahmen der Bekämpfung der Wüstenbildung und der Milderung von Dürrefolgen erhebliche finanzielle Mittel
+für Vertragsparteien, die betroffene Entwicklungsländer sind, aufbringen
+und diesen zuleiten.
 
 3. Vertragsparteien, die betroffene Entwicklungsländer sind, können Unterstützung
 bei der Durchführung des Übereinkommens in Anspruch nehmen.
@@ -348,7 +355,8 @@ gebührenden Vorrang einzuräumen und entsprechend ihren Gegebenheitenund Mögli
 b)
 
 im Rahmen der Pläne und/oder Politiken für eine nachhaltige Entwicklung
-Strategien und Schwerpunkte festzulegen, um die Wüstenbildung zu bekämpfen und Dürrefolgen zu mildern;
+Strategien und Schwerpunkte festzulegen, um die Wüstenbildung zu
+bekämpfen und Dürrefolgen zu mildern;
 
 c)
 
@@ -371,25 +379,25 @@ Art. 6
 
 Verpflichtungen der Vertragsparteien, die entwickelte Länder sind
 
-Zusätzlich zu ihren allgemeinen Verpflichtungen nach Artikel 4 verpflichten sich
-die Vertragsparteien, die entwickelte Länder sind,
+Zusätzlich zu ihren allgemeinen Verpflichtungen nach Artikel 4 verpflichten sich die
+Vertragsparteien, die entwickelte Länder sind,
 a)
 
-je nach Vereinbarung einzeln oder gemeinsam die Bemühungen der Vertragsparteien, die betroffene Entwicklungsländer sind, insbesondere in Afrika, sowie die Bemühungen der am wenigsten entwickelten Länder zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen aktiv zu
-unterstützen;
+je nach Vereinbarung einzeln oder gemeinsam die Bemühungen der Vertragsparteien, die betroffene Entwicklungsländer sind, insbesondere in Afrika, sowie die Bemühungen der am wenigsten entwickelten Länder zur
+Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen aktiv
+zu unterstützen;
 
+b)
+
+erhebliche finanzielle Mittel und andere Formen der Unterstützung bereitzustellen, um den Vertragsparteien, die betroffene Entwicklungsländer sind,
 7
 
 0.451.1
 
 Natur- und Heimatschutz
 
-b)
-
-erhebliche finanzielle Mittel und andere Formen der Unterstützung bereitzustellen, um den Vertragsparteien, die betroffene Entwicklungsländer sind,
 insbesondere in Afrika, dabei behilflich zu sein, ihre langfristigen Pläne und
 Strategien zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen gezielt zu entwickeln und wirksam durchzuführen;
-
 c)
 
 die Aufbringung neuer, zusätzlicher Finanzierungsmittel nach Artikel 20
@@ -397,7 +405,8 @@ Absatz 2 Buchstabe b zu fördern;
 
 d)
 
-die Aufbringung von Finanzierungsmitteln aus dem privaten Sektor und anderen nichtstaatlichen Quellen zu fördern;
+die Aufbringung von Finanzierungsmitteln aus dem privaten Sektor und
+anderen nichtstaatlichen Quellen zu fördern;
 
 e)
 
@@ -416,17 +425,12 @@ Art. 8
 Verhältnis zu anderen Übereinkünften
 
 1. Die Vertragsparteien fördern die Koordinierung der aufgrund dieses Übereinkommens und – wenn sie deren Vertragsparteien sind – aufgrund anderer einschlägiger internationaler Übereinkünfte, insbesondere des Rahmenübereinkommens der
-Vereinten Nationen über Klimaänderungen und des Übereinkommens über die biologische Vielfalt, durchgeführten Tätigkeiten, um aus den aufgrund der jeweiligen
-Übereinkunft durchgeführten Tätigkeiten grösstmöglichen Nutzen zu ziehen und
-gleichzeitig Doppelarbeit zu vermeiden. Die Vertragsparteien fördern die Durchführung gemeinsamer Programme, insbesondere in den Bereichen Forschung, Ausbildung, systematische Beobachtung sowie Sammlung und Austausch von Informationen, soweit solche Tätigkeiten zur Erreichung der Ziele der betreffenden Übereinkünfte beitragen können.
-2. Dieses Übereinkommen berührt nicht die Rechte und Pflichten der Vertragsparteien aus zweiseitigen, regionalen oder internationalen Übereinkünften, die sie geschlossen haben, bevor dieses Übereinkommen für sie in Kraft getreten ist.
-
-8
-
-Bekämpfung der Wüstenbildung insbesondere in Afrika –
-Übereink. der Vereinten Nationen
-
-0.451.1
+Vereinten Nationen über Klimaänderungen und des Übereinkommens über die
+biologische Vielfalt, durchgeführten Tätigkeiten, um aus den aufgrund der jeweiligen Übereinkunft durchgeführten Tätigkeiten grösstmöglichen Nutzen zu ziehen und
+gleichzeitig Doppelarbeit zu vermeiden. Die Vertragsparteien fördern die Durchführung gemeinsamer Programme, insbesondere in den Bereichen Forschung, Ausbildung, systematische Beobachtung sowie Sammlung und Austausch von Informationen, soweit solche Tätigkeiten zur Erreichung der Ziele der betreffenden
+Übereinkünfte beitragen können.
+2. Dieses Übereinkommen berührt nicht die Rechte und Pflichten der Vertragsparteien aus zweiseitigen, regionalen oder internationalen Übereinkünften, die sie
+geschlossen haben, bevor dieses Übereinkommen für sie in Kraft getreten ist.
 
 Teil III
 Aktionsprogramme, wissenschaftliche und technische Zusammenarbeit
@@ -437,17 +441,26 @@ Art. 9
 Grundlegende Vorgehensweise
 
 1. Vertragsparteien, die betroffene Entwicklungsländer sind, und sonstige Vertragsparteien, die betroffene Länder sind und im Rahmen der entsprechenden Anlage
-über die regionale Durchführung handeln oder andernfalls dem Ständigen Sekretariat schriftlich ihre Absicht notifiziert haben, ein nationales Aktionsprogramm aufzustellen, werden in Erfüllung ihrer Verpflichtungen nach Artikel 5 als wesentlichen
-Teil der Strategie zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen gegebenenfalls nationale Aktionsprogramme ausarbeiten, veröffentlichen
-und durchführen, wobei sie soweit wie möglich einschlägige erfolgreiche Pläne und
-Programme sowie subregionale und regionale Aktionsprogramme nutzen und darauf
-aufbauen. Diese Programme werden unter fortwährender Einbeziehung der Betroffenen auf der Grundlage der Lehren aus vor Ort durchgeführten Massnahmen sowie
-auf der Grundlage von Forschungsergebnissen aktualisiert. Die Aufstellung nationaler Aktionsprogramme wird eng mit anderen Bemühungen zur Erarbeitung einer
-nationalen Politik für eine nachhaltige Entwicklung verknüpft.
+8
+
+Bekämpfung der Wüstenbildung insbesondere in Afrika –
+Übereink. der Vereinten Nationen
+
+0.451.1
+
+über die regionale Durchführung handeln oder andernfalls dem Ständigen Sekretariat schriftlich ihre Absicht notifiziert haben, ein nationales Aktionsprogramm
+aufzustellen, werden in Erfüllung ihrer Verpflichtungen nach Artikel 5 als wesentlichen Teil der Strategie zur Bekämpfung der Wüstenbildung und zur Milderung von
+Dürrefolgen gegebenenfalls nationale Aktionsprogramme ausarbeiten, veröffentlichen und durchführen, wobei sie soweit wie möglich einschlägige erfolgreiche
+Pläne und Programme sowie subregionale und regionale Aktionsprogramme nutzen
+und darauf aufbauen. Diese Programme werden unter fortwährender Einbeziehung
+der Betroffenen auf der Grundlage der Lehren aus vor Ort durchgeführten Massnahmen sowie auf der Grundlage von Forschungsergebnissen aktualisiert. Die
+Aufstellung nationaler Aktionsprogramme wird eng mit anderen Bemühungen zur
+Erarbeitung einer nationalen Politik für eine nachhaltige Entwicklung verknüpft.
 2. Bei der Bereitstellung verschiedener Formen der Unterstützung im Sinne des
-Artikels 6 durch Vertragsparteien, die entwickelte Länder sind, werden je nach Vereinbarung nationale, subregionale und regionale Aktionsprogramme von Vertragsparteien, die betroffene Entwicklungsländer sind, insbesondere in Afrika, entweder
-unmittelbar oder über einschlägige mehrseitige Organisationen oder auf beiderlei
-Weise vorrangig unterstützt.
+Artikels 6 durch Vertragsparteien, die entwickelte Länder sind, werden je nach
+Vereinbarung nationale, subregionale und regionale Aktionsprogramme von Vertragsparteien, die betroffene Entwicklungsländer sind, insbesondere in Afrika,
+entweder unmittelbar oder über einschlägige mehrseitige Organisationen oder auf
+beiderlei Weise vorrangig unterstützt.
 3. Die Vertragsparteien fördern Organe, Fonds und Programme des Systems der
 Vereinten Nationen sowie andere einschlägige zwischenstaatliche Organisationen,
 akademische Einrichtungen, den Wissenschaftsbereich und nichtstaatliche Organisationen, die in der Lage sind, entsprechend ihrem Auftrag und ihren Möglichkeiten
@@ -459,19 +472,14 @@ Nationale Aktionsprogramme
 1. Zweck nationaler Aktionsprogramme ist es, die Faktoren, die zur Wüstenbildung
 beitragen, sowie praktische Massnahmen zu bestimmen, die zur Bekämpfung der
 Wüstenbildung und zur Milderung von Dürrefolgen notwendig sind.
-2. Die nationalen Aktionsprogramme legen die jeweilige Rolle des Staates, der örtlichen Gemeinschaften und der Landnutzer sowie die verfügbaren und benötigten
+2. Die nationalen Aktionsprogramme legen die jeweilige Rolle des Staates, der
+örtlichen Gemeinschaften und der Landnutzer sowie die verfügbaren und benötigten
 Mittel im einzelnen fest. Sie müssen unter anderem
 a)
 
 langfristige Strategien zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen enthalten, besonderes Gewicht auf die Durchführung
-
-9
-
-0.451.1
-
-Natur- und Heimatschutz
-
 legen und in die nationale Politik für eine nachhaltige Entwicklung eingebunden sein;
+
 b)
 
 sich entsprechend den sich ändernden Gegebenheiten abwandeln lassen und
@@ -483,6 +491,12 @@ c)
 der Durchführung vorbeugender Massnahmen für Land, das noch nicht oder
 nur geringfügig verödet ist, besondere Aufmerksamkeit schenken;
 
+9
+
+0.451.1
+
+Natur- und Heimatschutz
+
 d)
 
 die nationalen klimatologischen, meteorologischen und hydrologischen Einrichtungen stärken und die Mittel für Dürrefrühwarnmassnahmen aufstocken;
@@ -490,15 +504,19 @@ die nationalen klimatologischen, meteorologischen und hydrologischen Einrichtung
 e)
 
 Politiken fördern und institutionelle Rahmenstrukturen stärken, die im Geist
-der Partnerschaft die Zusammenarbeit und Koordinierung zwischen der Gemeinschaft der Geber, staatlichen Stellen auf allen Ebenen, örtlichen Bevölkerungsgruppen und kommunalen Gruppen entwickeln, und den Zugang
-örtlicher Bevölkerungsgruppen zu geeigneten Informationen und Technologien erleichtern;
+der Partnerschaft die Zusammenarbeit und Koordinierung zwischen der
+Gemeinschaft der Geber, staatlichen Stellen auf allen Ebenen, örtlichen
+Bevölkerungsgruppen und kommunalen Gruppen entwickeln, und den
+Zugang örtlicher Bevölkerungsgruppen zu geeigneten Informationen und
+Technologien erleichtern;
 
 f)
 
 auf örtlicher, nationaler und regionaler Ebene für eine wirksame Beteiligung
 nichtstaatlicher Organisationen und örtlicher Bevölkerungsgruppen, und
 zwar unter Berücksichtigung von Männern und Frauen, insbesondere von
-Ressourcennutzern, einschliesslich Landwirten und Weidetierhaltern und deren Berufsorganisationen, an der politischen Planung, am Entscheidungsprozess sowie an der Durchführung und Überprüfung nationaler Aktionsprogramme sorgen;
+Ressourcennutzern, einschliesslich Landwirten und Weidetierhaltern und
+deren Berufsorganisationen, an der politischen Planung, am Entscheidungsprozess sowie an der Durchführung und Überprüfung nationaler Aktionsprogramme sorgen;
 
 g)
 
@@ -507,9 +525,6 @@ eine regelmässige Überprüfung ihrer Durchführung sowie eine Berichterstattun
 3. Die nationalen Aktionsprogramme können unter anderem einige oder die
 Gesamtheit der folgenden Massnahmen als Vorsorge gegen Dürrefolgen sowie zu
 deren Milderung umfassen:
-
-10
-
 a)
 
 gegebenenfalls Schaffung und/oder Stärkung von Frühwarnsystemen, einschliesslich örtlicher und nationaler Einrichtungen und gemeinsamer Systeme auf subregionaler und regionaler Ebene, sowie von Mechanismen zur
@@ -527,24 +542,26 @@ c)
 gegebenenfalls Schaffung und/oder Stärkung von Systemen zur Sicherung
 der Nahrungsmittelversorgung, einschliesslich Lager- und Vertriebseinrichtungen, insbesondere in ländlichen Gebieten;
 
+d)
+
+Festlegung von Vorhaben zur Förderung alternativer Möglichkeiten der
+Existenzsicherung, die Einkünfte in von Dürre bedrohten Gebieten sichern
+könnten;
+
+e)
+
+Entwicklung nachhaltiger Bewässerungsprogramme sowohl für den Landbau als auch für die Viehwirtschaft.
+
+4. Unter Berücksichtigung der besonderen Gegebenheiten und Erfordernisse jeder
+Vertragspartei, die ein betroffenes Land ist, umfassen die nationalen Aktionsprogramme gegebenenfalls unter anderem Massnahmen in einigen oder der Gesamtheit der folgenden Schwerpunktbereiche, soweit sich diese auf die Bekämpfung
+der Wüstenbildung und die Milderung von Dürrefolgen in betroffenen Gebieten und
+10
+
 Bekämpfung der Wüstenbildung insbesondere in Afrika –
 Übereink. der Vereinten Nationen
 
 0.451.1
 
-d)
-
-Festlegung von Vorhaben zur Förderung alternativer Möglichkeiten der Existenzsicherung, die Einkünfte in von Dürre bedrohten Gebieten sichern
-könnten;
-
-e)
-
-Entwicklung nachhaltiger Bewässerungsprogramme sowohl für den Landbau
-als auch für die Viehwirtschaft.
-
-4. Unter Berücksichtigung der besonderen Gegebenheiten und Erfordernisse jeder
-Vertragspartei, die ein betroffenes Land ist, umfassen die nationalen Aktionsprogramme gegebenenfalls unter anderem Massnahmen in einigen oder der Gesamtheit der folgenden Schwerpunktbereiche, soweit sich diese auf die Bekämpfung
-der Wüstenbildung und die Milderung von Dürrefolgen in betroffenen Gebieten und
 auf deren Bevölkerungsgruppen beziehen: Förderung alternativer Möglichkeiten
 der Existenzsicherung und Verbesserung des nationalen wirtschaftlichen Umfelds
 im Hinblick auf eine Stärkung von Programmen zur Beseitigung der Armut und
@@ -558,9 +575,9 @@ Art. 11
 
 Subregionale und regionale Aktionsprogramme
 
-Vertragsparteien, die betroffene Länder sind, konsultieren einander und arbeiten zusammen, um gegebenenfalls in Übereinstimmung mit den entsprechenden Anlagen
-über die regionale Durchführung subregionale und/oder regionale Aktionsprogramme auszuarbeiten, durch welche die nationalen Programme aufeinander abgestimmt, ergänzt und wirksamer gemacht werden. Artikel 10 gilt für subregionale
-und regionale Programme entsprechend. Eine solche Zusammenarbeit kann vereinbarte gemeinsame Programme für die nachhaltige Bewirtschaftung grenzüberschreitender natürlicher Ressourcen, wissenschaftliche und technische Zusammenarbeit sowie die Stärkung einschlägiger Institutionen umfassen.
+Vertragsparteien, die betroffene Länder sind, konsultieren einander und arbeiten
+zusammen, um gegebenenfalls in Übereinstimmung mit den entsprechenden Anlagen über die regionale Durchführung subregionale und/oder regionale Aktionsprogramme auszuarbeiten, durch welche die nationalen Programme aufeinander
+abgestimmt, ergänzt und wirksamer gemacht werden. Artikel 10 gilt für subregionale und regionale Programme entsprechend. Eine solche Zusammenarbeit kann vereinbarte gemeinsame Programme für die nachhaltige Bewirtschaftung grenzüberschreitender natürlicher Ressourcen, wissenschaftliche und technische Zusammenarbeit sowie die Stärkung einschlägiger Institutionen umfassen.
 Art. 12
 
 Internationale Zusammenarbeit
@@ -576,13 +593,6 @@ Unterstützung bei der Ausarbeitung und Durchführung von
 Aktionsprogrammen
 
 1. Massnahmen zur Unterstützung von Aktionsprogrammen nach Artikel 9 umfassen unter anderem
-
-11
-
-0.451.1
-
-Natur- und Heimatschutz
-
 a)
 
 finanzielle Zusammenarbeit, um die Aktionsprogramme berechenbar zu
@@ -595,11 +605,18 @@ bessere Unterstützung auf örtlicher Ebene ermöglichen, einschliesslich der
 über nichtstaatliche Organisationen durchgeführten Massnahmen, um die
 Möglichkeit zu fördern, in Betracht kommende erfolgreiche Pilotprogrammtätigkeiten nachzuahmen;
 
+11
+
+0.451.1
+
+Natur- und Heimatschutz
+
 c)
 
 grössere Flexibilität bei der Planung, Finanzierung und Durchführung von
 Vorhaben in Übereinstimmung mit der experimentellen, iterativen Methode,
-die für beteiligungsorientierte Massnahmen auf der Ebene der örtlichen Gemeinschaften angezeigt ist;
+die für beteiligungsorientierte Massnahmen auf der Ebene der örtlichen
+Gemeinschaften angezeigt ist;
 
 d)
 
@@ -613,14 +630,17 @@ Art. 14
 Koordinierung bei der Ausarbeitung und Durchführung von
 Aktionsprogrammen
 
-1. Die Vertragsparteien arbeiten bei der Ausarbeitung und Durchführung von Aktionsprogrammen unmittelbar und über einschlägige zwischenstaatliche Organisationen eng zusammen.
+1. Die Vertragsparteien arbeiten bei der Ausarbeitung und Durchführung von
+Aktionsprogrammen unmittelbar und über einschlägige zwischenstaatliche Organisationen eng zusammen.
 2. Die Vertragsparteien entwickeln insbesondere auf nationaler Ebene und vor Ort
 operationelle Mechanismen mit dem Ziel, eine möglichst umfassende Koordinierung
 zwischen Vertragsparteien, die entwickelte Länder sind, Vertragsparteien, die Entwicklungsländer sind, sowie einschlägigen zwischenstaatlichen und nicht staatlichen
 Organisationen zu gewährleisten, um Doppelarbeit zu vermeiden, ihre Schritte und
 Vorgehensweisen aufeinander abzustimmen und die Hilfe so wirkungsvoll wie
 möglich zu gestalten. In Vertragsparteien, die betroffene Entwicklungsländer sind,
-wird der Koordinierung von Tätigkeiten im Zusammenhang mit internationaler Zusammenarbeit Vorrang eingeräumt, um die Mittel so wirksam wie möglich zu nutzen, eine bedarfsgerechte Unterstützung zu gewährleisten und die Durchführung
+wird der Koordinierung von Tätigkeiten im Zusammenhang mit internationaler
+Zusammenarbeit Vorrang eingeräumt, um die Mittel so wirksam wie möglich zu
+nutzen, eine bedarfsgerechte Unterstützung zu gewährleisten und die Durchführung
 nationaler Aktionsprogramme und Prioritäten im Rahmen dieses Übereinkommens
 zu erleichtern.
 Art. 15
@@ -633,13 +653,6 @@ Entwicklungsstand kennzeichnend sind, ausgewählt und angepasst. Leitlinien für
 Ausarbeitung von Aktionsprogrammen, in denen Zielrichtung und Inhalt für einzelne Subregionen und Regionen genau angegeben werden, sind in den Anlagen
 über die regionale Durchführung enthalten.
 
-12
-
-Bekämpfung der Wüstenbildung insbesondere in Afrika –
-Übereink. der Vereinten Nationen
-
-0.451.1
-
 Abschnitt 2: Wissenschaftliche und technische Zusammenarbeit
 Art. 16
 
@@ -647,16 +660,25 @@ Sammlung, Auswertung und Austausch von Informationen
 
 Die Vertragsparteien vereinbaren, entsprechend ihren jeweiligen Möglichkeiten die
 Sammlung, die Auswertung und den Austausch einschlägiger kurz- und langfristiger
-Daten und Informationen zusammenzufassen und zu koordinieren, um eine systematische Beobachtung der Landverödung in betroffenen Gebieten zu gewährleisten
+Daten und Informationen zusammenzufassen und zu koordinieren, um eine systema12
+
+Bekämpfung der Wüstenbildung insbesondere in Afrika –
+Übereink. der Vereinten Nationen
+
+0.451.1
+
+tische Beobachtung der Landverödung in betroffenen Gebieten zu gewährleisten
 sowie die Abläufe und Auswirkungen von Dürre und Wüstenbildung besser verstehen und bewerten zu können. Dies würde unter anderem dazu beitragen, die Frühwarnung und Vorausplanung für Zeiten ungünstiger Klimaschwankungen in einer
 Form zu verwirklichen, die sich für eine praktische Anwendung durch Nutzer auf
-allen Ebenen, darunter insbesondere örtliche Bevölkerungsgruppen, eignet. Zu diesem Zweck werden sie gegebenenfalls wie folgt tätig:
+allen Ebenen, darunter insbesondere örtliche Bevölkerungsgruppen, eignet. Zu
+diesem Zweck werden sie gegebenenfalls wie folgt tätig:
 a)
 
 Sie erleichtern und stärken die Arbeit des weltweiten Netzes von Institutionen und Einrichtungen für die Sammlung, die Auswertung und den Austausch von Informationen sowie für die systematische Beobachtung auf allen
 Ebenen, das unter anderem
 i) kompatible Normen und Systeme benutzen soll,
-ii) einschlägige Daten und Stationen, auch in entlegenen Gebieten, umfasst,
+ii) einschlägige Daten und Stationen, auch in entlegenen Gebieten,
+umfasst,
 iii) moderne Technologie für die Sammlung, Übermittlung und Bewertung
 von Daten über die Landverödung verwendet und verbreitet,
 iv) nationale, subregionale und regionale Daten- und Informationszentren
@@ -683,26 +705,26 @@ e)
 
 sie messen der Sammlung, der Auswertung und dem Austausch sozioökonomischer Daten und ihrer Zusammenführung mit physikalischen und biologischen Daten gebührende Bedeutung bei;
 
-13
-
-0.451.1
-
-Natur- und Heimatschutz
-
 f)
 
 sie tauschen Informationen aus allen öffentlich verfügbaren Quellen, die für
-die Bekämpfung der Wüstenbildung und die Milderung von Dürrefolgen
-von Belang sind, aus und stellen sie vollständig, uneingeschränkt und umgehend zur Verfügung;
+die Bekämpfung der Wüstenbildung und die Milderung von Dürrefolgen von
+Belang sind, aus und stellen sie vollständig, uneingeschränkt und umgehend
+zur Verfügung;
 
 g)
 
 sie tauschen vorbehaltlich ihrer innerstaatlichen Rechtsvorschriften und/oder
 Politiken Informationen über örtliches und traditionelles Wissen aus, wobei
 sie dafür sorgen, dass dieses Wissen ausreichend geschützt wird und dass die
-betreffenden örtlichen Bevölkerungsgruppen auf der Grundlage der Gerechtigkeit und zu einvernehmlich festgelegten Bedingungen für die sich daraus
-ergebenden Vorteile eine angemessene Vergütung erhalten.
+betreffenden örtlichen Bevölkerungsgruppen auf der Grundlage der Gerech13
 
+0.451.1
+
+Natur- und Heimatschutz
+
+tigkeit und zu einvernehmlich festgelegten Bedingungen für die sich daraus
+ergebenden Vorteile eine angemessene Vergütung erhalten.
 Art. 17
 
 Forschung und Entwicklung
@@ -716,8 +738,7 @@ Zweck unterstützen sie Forschungstätigkeiten, die
 
 a)
 
-zu einem besseren Verständnis der Prozesse, die zu Wüstenbildung und
-Dürre führen, der Auswirkungen sowie der jeweiligen Bedeutung der ihnen
+zu einem besseren Verständnis der Prozesse, die zu Wüstenbildung und Dürre führen, der Auswirkungen sowie der jeweiligen Bedeutung der ihnen
 zugrundeliegenden natürlichen und menschlichen Faktoren beitragen mit
 dem Ziel, die Wüstenbildung zu bekämpfen, Dürrefolgen zu mildern und
 eine höhere Produktivität sowie eine nachhaltige Nutzung und Bewirtschaftung der Ressourcen zu erreichen;
@@ -745,11 +766,6 @@ e)
 
 gegebenenfalls das Verhältnis zwischen Armut, durch Umweltfaktoren verursachte Wanderungsbewegungen und Wüstenbildung berücksichtigen;
 
-Bekämpfung der Wüstenbildung insbesondere in Afrika –
-Übereink. der Vereinten Nationen
-
-0.451.1
-
 f)
 
 die Durchführung gemeinsamer Forschungsprogramme zwischen nationalen,
@@ -762,6 +778,11 @@ g)
 die Verfügbarkeit von Wasserressourcen in betroffenen Gebieten erhöhen,
 unter anderem durch künstliche Regenerzeugung.
 
+Bekämpfung der Wüstenbildung insbesondere in Afrika –
+Übereink. der Vereinten Nationen
+
+0.451.1
+
 2. Forschungsschwerpunkte für bestimmte Regionen und Subregionen, welche die
 unterschiedlichen örtlichen Bedingungen widerspiegeln, sollen in Aktionsprogramme einbezogen werden. Die Konferenz der Vertragsparteien überprüft die Forschungsschwerpunkte auf Empfehlung des Ausschusses für Wissenschaft und Technologie in regelmässigen Abständen.
 Art. 18
@@ -770,9 +791,10 @@ Weitergabe, Erwerb, Anpassung und Entwicklung von Technologien
 
 1. Die Vertragsparteien verpflichten sich, je nach Vereinbarung und in Übereinstimmung mit ihren innerstaatlichen Rechtsvorschriften und/oder Politiken die
 Weitergabe, den Erwerb, die Anpassung und die Entwicklung umweltverträglicher,
-wirtschaftlich durchführbarer und sozialverträglicher Technologien, die für die Bekämpfung der Wüstenbildung und/oder die Milderung von Dürrefolgen von Bedeutung sind, zu fördern, zu finanzieren und/oder ihre Finanzierung zu erleichtern, um
-zur Herbeiführung einer nachhaltigen Entwicklung in betroffenen Gebieten beizutragen. Eine solche Zusammenarbeit erfolgt auf zwei- beziehungsweise mehrseitiger
-Grundlage, wobei die Fachkenntnisse zwischenstaatlicher und nicht staatlicher
+wirtschaftlich durchführbarer und sozialverträglicher Technologien, die für die
+Bekämpfung der Wüstenbildung und/oder die Milderung von Dürrefolgen von
+Bedeutung sind, zu fördern, zu finanzieren und/oder ihre Finanzierung zu erleichtern, um zur Herbeiführung einer nachhaltigen Entwicklung in betroffenen Gebieten
+beizutragen. Eine solche Zusammenarbeit erfolgt auf zwei- beziehungsweise mehrseitiger Grundlage, wobei die Fachkenntnisse zwischenstaatlicher und nicht staatlicher
 Organisationen in vollem Umfang genutzt werden. Die Vertragsparteien werden
 insbesondere wie folgt tätig:
 a)
@@ -786,19 +808,13 @@ sie erleichtern zu günstigen Bedingungen, einschliesslich Konzessions- und
 Vorzugsbedingungen, in gegenseitigem Einvernehmen und unter Berücksichtigung der Notwendigkeit, Rechte des geistigen Eigentums zu schützen,
 den Zugang insbesondere von Vertragsparteien, die betroffene Entwicklungsländer sind, zu Technologien, die sich für eine praktische Anwendung
 im Hinblick auf besondere Bedürfnisse örtlicher Bevölkerungsgruppen am
-besten eignen, wobei sie den sozialen, kulturellen, wirtschaftlichen und
-ökologischen Auswirkungen dieser Technologien besondere Aufmerksamkeit widmen;
+besten eignen, wobei sie den sozialen, kulturellen, wirtschaftlichen und ökologischen Auswirkungen dieser Technologien besondere Aufmerksamkeit
+widmen;
 
 c)
 
 sie erleichtern die Zusammenarbeit im Technologiebereich zwischen Vertragsparteien, die betroffene Länder sind, durch finanzielle Unterstützung
 oder andere geeignete Mittel;
-
-15
-
-0.451.1
-
-Natur- und Heimatschutz
 
 d)
 
@@ -811,16 +827,21 @@ e)
 
 sie treffen geeignete Massnahmen, um binnenwirtschaftliche Bedingungen
 und Anreize steuerpolitischer oder sonstiger Art zu schaffen, die der Entwicklung, der Weitergabe, dem Erwerb und der Anpassung geeigneter Technologien, Kenntnisse, Know-how und Verfahrensweisen förderlich sind,
-darunter Massnahmen zur Gewährleistung eines angemessenen und wirksamen Schutzes von Rechten des geistigen Eigentums.
+15
 
+0.451.1
+
+Natur- und Heimatschutz
+
+darunter Massnahmen zur Gewährleistung eines angemessenen und wirksamen Schutzes von Rechten des geistigen Eigentums.
 2. Die Vertragsparteien schützen, fördern und nutzen entsprechend ihren jeweiligen
 Möglichkeiten und vorbehaltlich ihrer innerstaatlichen Rechtsvorschriften und/oder
 Politiken insbesondere einschlägige traditionelle und örtliche Technologien, Kenntnisse, Know-how und Verfahrensweisen und verpflichten sich zu diesem Zweck,
 a)
 
-Verzeichnisse von Technologien, Kenntnissen, Know-how und Verfahrensweisen und ihrer Anwendungsmöglichkeiten unter Beteiligung örtlicher Bevölkerungsgruppen aufzustellen und solche Informationen gegebenenfalls in
-Zusammenarbeit mit einschlägigen zwischenstaatlichen und nichtstaatlichen
-Organisationen zu verbreiten;
+Verzeichnisse von Technologien, Kenntnissen, Know-how und Verfahrensweisen und ihrer Anwendungsmöglichkeiten unter Beteiligung örtlicher
+Bevölkerungsgruppen aufzustellen und solche Informationen gegebenenfalls
+in Zusammenarbeit mit einschlägigen zwischenstaatlichen und nichtstaatlichen Organisationen zu verbreiten;
 
 b)
 
@@ -841,20 +862,16 @@ Art. 19
 
 Aufbau von Kapazitäten, Bildung und öffentliches Bewusstsein
 
-1. Die Vertragsparteien würdigen die Bedeutung des Aufbaus von Kapazitäten –
-das heisst Schaffung von Institutionen, Ausbildung und Erschliessung in Betracht
-kommender örtlicher und nationaler Kapazitäten – bei den Bemühungen zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen. Den Aufbau von
+1. Die Vertragsparteien würdigen die Bedeutung des Aufbaus von Kapazitäten – das
+heisst Schaffung von Institutionen, Ausbildung und Erschliessung in Betracht kommender örtlicher und nationaler Kapazitäten – bei den Bemühungen zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen. Den Aufbau von
 Kapazitäten fördern sie gegebenenfalls
-a)
 
 16
 
-durch die volle Beteiligung der Ortsbevölkerung auf allen Ebenen, insbesondere auf örtlicher Ebene, vor allem der Frauen und der Jugend, in Zusammenarbeit mit nichtstaatlichen und örtlichen Organisationen;
+a)
 
-Bekämpfung der Wüstenbildung insbesondere in Afrika –
-Übereink. der Vereinten Nationen
-
-0.451.1
+durch die volle Beteiligung der Ortsbevölkerung auf allen Ebenen, insbesondere auf örtlicher Ebene, vor allem der Frauen und der Jugend, in
+Zusammenarbeit mit nichtstaatlichen und örtlichen Organisationen;
 
 b)
 
@@ -863,7 +880,14 @@ durch die Stärkung der Ausbildungs- und Forschungskapazitäten auf nationaler E
 c)
 
 durch die Einrichtung und/oder Verstärkung von Unterstützungs- und Beratungsdiensten zur wirksameren Verbreitung einschlägiger Technologien,
-Methoden und technischer Verfahren sowie durch die Ausbildung von Beratern vor Ort und von Mitgliedern ländlicher Organisationen auf dem Gebiet beteiligungsorientierter Vorgehensweisen zur Erhaltung und nachhaltigen Nutzung natürlicher Ressourcen;
+Methoden und technischer Verfahren sowie durch die Ausbildung von Beratern vor Ort und von Mitgliedern ländlicher Organisationen auf dem Gebiet
+beteiligungsorientierter Vorgehensweisen zur Erhaltung und nachhaltigen
+Nutzung natürlicher Ressourcen;
+
+Bekämpfung der Wüstenbildung insbesondere in Afrika –
+Übereink. der Vereinten Nationen
+
+0.451.1
 
 d)
 
@@ -897,9 +921,7 @@ die Nahrungsmittelerzeugung verantwortlich sind;
 j)
 
 durch die Steigerung der Wirksamkeit bestehender nationaler Institutionen
-und rechtlicher Rahmenstrukturen sowie erforderlichenfalls durch die
-Schaffung neuer Einrichtungen bei gleichzeitiger Stärkung der strategischen
-Planung und Verwaltung;
+und rechtlicher Rahmenstrukturen sowie erforderlichenfalls durch die Schaffung neuer Einrichtungen bei gleichzeitiger Stärkung der strategischen Planung und Verwaltung;
 
 k)
 
@@ -908,26 +930,26 @@ durch Besucheraustauschprogramme mit dem Ziel, den Aufbau von Kapazitäten in Ve
 2. Vertragsparteien, die betroffene Entwicklungsländer sind, nehmen – gegebenenfalls in Zusammenarbeit mit anderen Vertragsparteien sowie zuständigen zwischenstaatlichen und nichtstaatlichen Organisationen – eine fachübergreifende
 Überprüfung der auf örtlicher und nationaler Ebene vorhandenen Kapazitäten und
 Einrichtungen sowie der Möglichkeiten zu ihrer Stärkung vor.
+3. Die Vertragsparteien arbeiten miteinander und über zuständige zwischenstaatliche Organisationen sowie mit nichtstaatlichen Organisationen zusammen, um
+Programme zur Förderung des öffentlichen Bewusstseins und Bildungsprogramme
+in Vertragsparteien, die betroffene Länder sind, sowie gegebenenfalls in solchen, die
+nicht betroffene Länder sind, einzuleiten und zu unterstützen mit dem Ziel, das
+Verständnis für die Ursachen und Wirkungen von Wüstenbildung und Dürre sowie
+für die Bedeutung der Verwirklichung des Zieles dieses Übereinkommens zu fördern. Zu diesem Zweck werden sie wie folgt tätig:
+a)
 
+Sie veranstalten Kampagnen zur Förderung des Bewusstseins in der breiten
+Öffentlichkeit;
 17
 
 0.451.1
 
 Natur- und Heimatschutz
 
-3. Die Vertragsparteien arbeiten miteinander und über zuständige zwischenstaatliche Organisationen sowie mit nichtstaatlichen Organisationen zusammen, um Programme zur Förderung des öffentlichen Bewusstseins und Bildungsprogramme in
-Vertragsparteien, die betroffene Länder sind, sowie gegebenenfalls in solchen, die
-nicht betroffene Länder sind, einzuleiten und zu unterstützen mit dem Ziel, das Verständnis für die Ursachen und Wirkungen von Wüstenbildung und Dürre sowie für
-die Bedeutung der Verwirklichung des Zieles dieses Übereinkommens zu fördern.
-Zu diesem Zweck werden sie wie folgt tätig:
-a)
-
-Sie veranstalten Kampagnen zur Förderung des Bewusstseins in der breiten
-Öffentlichkeit;
-
 b)
 
-sie fördern auf Dauer den Zugang der Öffentlichkeit zu einschlägigen Informationen sowie eine breite Beteiligung der Öffentlichkeit an Bildungsmassnahmen und Massnahmen zur Förderung des Bewusstseins;
+sie fördern auf Dauer den Zugang der Öffentlichkeit zu einschlägigen
+Informationen sowie eine breite Beteiligung der Öffentlichkeit an Bildungsmassnahmen und Massnahmen zur Förderung des Bewusstseins;
 
 c)
 
@@ -954,32 +976,37 @@ f)
 
 sie entwickeln fachübergreifende beteiligungsorientierte Programme, die
 Massnahmen zur Förderung des Bewusstseins für Wüstenbildung und Dürre
-in Bildungssysteme sowie in Bildungsprogramme einbinden, die für den ausserschulischen Bereich, die Erwachsenenbildung, den Fernunterricht und
+in Bildungssysteme sowie in Bildungsprogramme einbinden, die für den
+ausserschulischen Bereich, die Erwachsenenbildung, den Fernunterricht und
 die praktische Ausbildung bestimmt sind.
 
 4. Die Konferenz der Vertragsparteien errichtet und/oder stärkt Netze regionaler
 Bildungs- und Ausbildungszentren zur Bekämpfung der Wüstenbildung und zur
-Milderung von Dürrefolgen. Diese Netze werden durch eine zu diesem Zweck geschaffene oder benannte Institution koordiniert, um gegebenenfalls wissenschaftliches, technisches und leitendes Personal auszubilden und bestehende Institutionen,
-die für Bildung und Ausbildung in Vertragsparteien, die betroffene Länder sind, zuständig sind, zu stärken mit dem Ziel, Programme aufeinander abzustimmen und
-einen Erfahrungsaustausch zwischen ihnen herbeizuführen. Diese Netze arbeiten
-eng mit einschlägigen zwischenstaatlichen und nichtstaatlichen Organisationen zusammen, um Doppelarbeit zu vermeiden.
+Milderung von Dürrefolgen. Diese Netze werden durch eine zu diesem Zweck
+geschaffene oder benannte Institution koordiniert, um gegebenenfalls wissenschaftliches, technisches und leitendes Personal auszubilden und bestehende Institutionen,
+die für Bildung und Ausbildung in Vertragsparteien, die betroffene Länder sind,
+zuständig sind, zu stärken mit dem Ziel, Programme aufeinander abzustimmen und
+einen Erfahrungsaustausch zwischen ihnen herbeizuführen. Diese Netze arbeiten eng
+mit einschlägigen zwischenstaatlichen und nichtstaatlichen Organisationen zusammen, um Doppelarbeit zu vermeiden.
+Art. 20
+
+Finanzielle Mittel
+
+1. Angesichts der entscheidenden Bedeutung, die Finanzierungsfragen im Hinblick
+auf die Verwirklichung des Zieles des Übereinkommens zukommt, bemühen sich
+die Vertragsparteien im Rahmen ihrer Möglichkeiten nach besten Kräften, zu
+gewährleisten, dass angemessene finanzielle Mittel für Programme zur Bekämpfung
+der Wüstenbildung und zur Milderung von Dürrefolgen zur Verfügung stehen.
 
 18
 
 Bekämpfung der Wüstenbildung insbesondere in Afrika –
 Übereink. der Vereinten Nationen
 
-Art. 20
-
 0.451.1
 
-Finanzielle Mittel
-
-1. Angesichts der entscheidenden Bedeutung, die Finanzierungsfragen im Hinblick
-auf die Verwirklichung des Zieles des Übereinkommens zukommt, bemühen sich
-die Vertragsparteien im Rahmen ihrer Möglichkeiten nach besten Kräften, zu gewährleisten, dass angemessene finanzielle Mittel für Programme zur Bekämpfung
-der Wüstenbildung und zur Milderung von Dürrefolgen zur Verfügung stehen.
-2. In diesem Zusammenhang verpflichten sich die Vertragsparteien, die entwikkelte Länder sind, unter vorrangiger Berücksichtigung der Vertragsparteien, die betroffene afrikanische Länder sind, nach Artikel 7, ohne jedoch Vertragsparteien, die
+2. In diesem Zusammenhang verpflichten sich die Vertragsparteien, die entwickelte
+Länder sind, unter vorrangiger Berücksichtigung der Vertragsparteien, die betroffene afrikanische Länder sind, nach Artikel 7, ohne jedoch Vertragsparteien, die
 betroffene Entwicklungsländer sind, in anderen Regionen zu vernachlässigen,
 a)
 
@@ -1005,45 +1032,39 @@ d)
 
 in Zusammenarbeit mit Vertragsparteien, die betroffene Entwicklungsländer
 sind, innovative Methoden und Anreize im Hinblick auf die Aufbringung
-und Verteilung von Mitteln zu prüfen, einschliesslich der Mittel von Stiftungen, nichtstaatlichen Organisationen und anderen Einrichtungen des privaten Sektors, insbesondere Schuldenumwandlungs- und andere innovative
-Massnahmen, welche die finanziellen Mittel durch Senkung der Auslandsverschuldung von Vertragsparteien, die betroffene Entwicklungsländer sind,
+und Verteilung von Mitteln zu prüfen, einschliesslich der Mittel von Stiftungen, nichtstaatlichen Organisationen und anderen Einrichtungen des privaten
+Sektors, insbesondere Schuldenumwandlungs- und andere innovative Massnahmen, welche die finanziellen Mittel durch Senkung der Auslandsverschuldung von Vertragsparteien, die betroffene Entwicklungsländer sind,
 insbesondere in Afrika, erhöhen.
 
 3. Die Vertragsparteien, die betroffene Entwicklungsländer sind, verpflichten sich,
 im Rahmen ihrer Möglichkeiten angemessene finanzielle Mittel für die Durchführung ihrer nationalen Aktionsprogramme aufzubringen.
 4. Bei der Aufbringung finanzieller Mittel bemühen sich die Vertragsparteien um
 die volle Nutzung und stetige qualitative Verbesserung aller nationalen, zweiseitigen
-und mehrseitigen Finanzierungsquellen und -mechanismen unter Nutzung von Konsortien, gemeinsamen Programmen und Parallelfinanzierung und sind bestrebt,
+und mehrseitigen Finanzierungsquellen und -mechanismen unter Nutzung von
+Konsortien, gemeinsamen Programmen und Parallelfinanzierung und sind bestrebt,
 Finanzierungsquellen und -mechanismen des privaten Sektors, einschliesslich derjenigen nichtstaatlicher Organisationen, einzubeziehen. Zu diesem Zweck nutzen die
 Vertragsparteien in vollem Umfang die nach Artikel 14 entwickelten operationellen
 Mechanismen.
+5. Um die finanziellen Mittel aufzubringen, welche die Vertragsparteien, die betroffene Entwicklungsländer sind, zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen benötigen, werden die Vertragsparteien wie folgt tätig:
+a)
 
+Sie straffen und stärken die Verwaltung der für die Bekämpfung der Wüstenbildung und die Milderung von Dürrefolgen bereits zugeteilten Mittel,
+indem sie diese wirksamer und gezielter einsetzen, ihre Vorzüge und Mängel
+bewerten, die ihrer wirksamen Verwendung entgegenstehenden Hindernisse
 19
 
 0.451.1
 
 Natur- und Heimatschutz
 
-5. Um die finanziellen Mittel aufzubringen, welche die Vertragsparteien, die
-betroffene Entwicklungsländer sind, zur Bekämpfung der Wüstenbildung und zur
-Milderung von Dürrefolgen benötigen, werden die Vertragsparteien wie folgt tätig:
-a)
-
-Sie straffen und stärken die Verwaltung der für die Bekämpfung der Wüstenbildung und die Milderung von Dürrefolgen bereits zugeteilten Mittel,
-indem sie diese wirksamer und gezielter einsetzen, ihre Vorzüge und Mängel
-bewerten, die ihrer wirksamen Verwendung entgegenstehenden Hindernisse
 beseitigen und erforderlichenfalls Programme entsprechend der nach diesem
 Übereinkommen beschlossenen integrierten langfristigen Vorgehensweise
 neu ausrichten;
-
 b)
 
-sie räumen in den Verwaltungsorganen mehrseitiger Finanzierungsinstitutionen, -fazilitäten und -fonds, einschliesslich regionaler Entwicklungsbanken und -fonds, der Unterstützung für Vertragsparteien, die betroffene
-Entwicklungsländer sind, insbesondere in Afrika, bei Tätigkeiten, die der
-Durchführung des Übereinkommens förderlich sind, vor allem in bezug auf
-die von ihnen im Rahmen der Anlagen über die regionale Durchführung
-umgesetzten Aktionsprogramme, gebührenden Vorrang ein und schenken ihr
-angemessene Aufmerksamkeit;
+sie räumen in den Verwaltungsorganen mehrseitiger Finanzierungsinstitutionen, -fazilitäten und -fonds, einschliesslich regionaler Entwicklungsbanken
+und -fonds, der Unterstützung für Vertragsparteien, die betroffene Entwicklungsländer sind, insbesondere in Afrika, bei Tätigkeiten, die der Durchführung des Übereinkommens förderlich sind, vor allem in bezug auf die von
+ihnen im Rahmen der Anlagen über die regionale Durchführung umgesetzten Aktionsprogramme, gebührenden Vorrang ein und schenken ihr angemessene Aufmerksamkeit;
 
 c)
 
@@ -1054,23 +1075,20 @@ Unterstützung der auf nationaler Ebene unternommenen Bemühungen verstärkt wer
 Entwicklungsländer sind, freiwillig Kenntnisse, Know-how und technische Verfahren im Zusammenhang mit der Wüstenbildung und/oder finanzielle Mittel zur Verfügung zu stellen.
 7. Die uneingeschränkte Erfüllung der Verpflichtungen aus dem Übereinkommen
 durch Vertragsparteien, die betroffene Entwicklungsländer sind, insbesondere in
-Afrika, wird erheblich dadurch unterstützt, dass die Vertragsparteien, die entwikkelte Länder sind, ihre Verpflichtungen aus dem Übereinkommen erfüllen, darunter
-insbesondere diejenigen betreffend finanzielle Mittel und die Weitergabe von Technologie. Bei der Erfüllung ihrer Verpflichtungen sollen die Vertragsparteien, die
-entwickelte Länder sind, voll berücksichtigen, dass wirtschaftliche und soziale Entwicklung sowie die Beseitigung der Armut die dringlichsten Anliegen der Vertragsparteien darstellen, die betroffene Entwicklungsländer sind, insbesondere in Afrika.
+Afrika, wird erheblich dadurch unterstützt, dass die Vertragsparteien, die entwickelte Länder sind, ihre Verpflichtungen aus dem Übereinkommen erfüllen,
+darunter insbesondere diejenigen betreffend finanzielle Mittel und die Weitergabe
+von Technologie. Bei der Erfüllung ihrer Verpflichtungen sollen die Vertragsparteien, die entwickelte Länder sind, voll berücksichtigen, dass wirtschaftliche und
+soziale Entwicklung sowie die Beseitigung der Armut die dringlichsten Anliegen der
+Vertragsparteien darstellen, die betroffene Entwicklungsländer sind, insbesondere in
+Afrika.
 Art. 21
 
 Finanzierungsmechanismen
 
 1. Die Konferenz der Vertragsparteien fördert die Verfügbarkeit von Finanzierungsmechanismen und unterstützt solche Mechanismen bei deren Bemühungen, dafür zu
-sorgen, dass den Vertragsparteien, die betroffene Entwicklungsländer sind, insbesondere in Afrika, möglichst umfangreiche Mittel zur Durchführung des Übereinkommens zur Verfügung stehen. Zu diesem Zweck prüft die Konferenz der
-Vertragsparteien im Hinblick auf eine Beschlussfassung unter anderem Vorgehensweisen und Politiken, welche
+sorgen, dass den Vertragsparteien, die betroffene Entwicklungsländer sind, insbesondere in Afrika, möglichst umfangreiche Mittel zur Durchführung des Übereinkommens zur Verfügung stehen. Zu diesem Zweck prüft die Konferenz der Vertragsparteien im Hinblick auf eine Beschlussfassung unter anderem Vorgehensweisen und Politiken, welche
 
 20
-
-Bekämpfung der Wüstenbildung insbesondere in Afrika –
-Übereink. der Vereinten Nationen
-
-0.451.1
 
 a)
 
@@ -1083,6 +1101,11 @@ b)
 in Übereinstimmung mit Artikel 20 Vorgehensweisen, Mechanismen und
 Regelungen zur Finanzierung aus mehreren Quellen sowie ihre Bewertung
 fördern;
+
+Bekämpfung der Wüstenbildung insbesondere in Afrika –
+Übereink. der Vereinten Nationen
+
+0.451.1
 
 c)
 
@@ -1107,23 +1130,20 @@ regionaler Ebene, insbesondere in Afrika, stärken, um die Durchführung des
 mehrseitige Finanzierungsinstitutionen Unterstützung auf nationaler, subregionaler
 und regionaler Ebene für Tätigkeiten gewährt wird, die es den Vertragsparteien, die
 Entwicklungsländer sind, ermöglichen, ihre Verpflichtungen aus dem Übereinkommen zu erfüllen.
-3. Die Vertragsparteien, die betroffene Entwicklungsländer sind, nutzen und – soweit erforderlich – schaffen und/oder stärken in nationale Entwicklungsprogramme
-eingebundene nationale Koordinierungsmechanismen, welche die wirksame Verwendung aller verfügbaren finanziellen Mittel gewährleisten sollen. Sie nutzen auch
-beteiligungsorientierte Verfahren unter Einbeziehung nichtstaatlicher Organisationen, örtlicher Gruppen und des privaten Sektors, um Mittel aufzubringen, Programme auszuarbeiten sowie durchzuführen und für Gruppen auf örtlicher Ebene den
-Zugang zu finanziellen Mitteln sicherzustellen. Diese Massnahmen können durch
-eine bessere Koordinierung und eine flexible Programmgestaltung seitens derjenigen, die Hilfe zur Verfügung stellen, gefördert werden.
+3. Die Vertragsparteien, die betroffene Entwicklungsländer sind, nutzen und –
+soweit erforderlich – schaffen und/oder stärken in nationale Entwicklungsprogramme eingebundene nationale Koordinierungsmechanismen, welche die wirksame
+Verwendung aller verfügbaren finanziellen Mittel gewährleisten sollen. Sie nutzen
+auch beteiligungsorientierte Verfahren unter Einbeziehung nichtstaatlicher Organisationen, örtlicher Gruppen und des privaten Sektors, um Mittel aufzubringen,
+Programme auszuarbeiten sowie durchzuführen und für Gruppen auf örtlicher Ebene
+den Zugang zu finanziellen Mitteln sicherzustellen. Diese Massnahmen können
+durch eine bessere Koordinierung und eine flexible Programmgestaltung seitens
+derjenigen, die Hilfe zur Verfügung stellen, gefördert werden.
 4. Zur Erhöhung der Wirksamkeit und Leistungsfähigkeit bestehender Finanzierungsmechanismen wird hiermit ein Globaler Mechanismus zur Förderung von
 Massnahmen eingerichtet, die dazu führen, dass erhebliche finanzielle Mittel, auch
 für die Weitergabe von Technologie, in Form unentgeltlicher Zuschüsse und/oder zu
-Vorzugs- oder anderen Bedingungen aufgebracht und den Vertragsparteien, die betroffene Entwicklungsländer sind, zugeleitet werden. Dieser Globale Mechanismus
-arbeitet unter Aufsicht und Leitung der Konferenz der Vertragsparteien und ist dieser gegenüber verantwortlich.
-
-21
-
-0.451.1
-
-Natur- und Heimatschutz
-
+Vorzugs- oder anderen Bedingungen aufgebracht und den Vertragsparteien, die
+betroffene Entwicklungsländer sind, zugeleitet werden. Dieser Globale Mechanismus arbeitet unter Aufsicht und Leitung der Konferenz der Vertragsparteien und ist
+dieser gegenüber verantwortlich.
 5. Die Konferenz der Vertragsparteien bestimmt auf ihrer ersten ordentlichen
 Tagung eine Organisation als Rahmenstruktur für den Globalen Mechanismus. Die
 Konferenz der Vertragsparteien und die von ihr bestimmte Organisation vereinbaren
@@ -1134,6 +1154,11 @@ a)
 einschlägige zwei- und mehrseitige Programme der Zusammenarbeit, die zur
 Durchführung des Übereinkommens zur Verfügung stehen, bestimmt und
 ein Verzeichnis dieser Programme aufstellt;
+21
+
+0.451.1
+
+Natur- und Heimatschutz
 
 b)
 
@@ -1143,15 +1168,17 @@ besseren Koordinierung der Massnahmen der Zusammenarbeit auf nationaler Ebene be
 c)
 
 interessierten Vertragsparteien und einschlägigen zwischenstaatlichen und
-nichtstaatlichen Organisationen Informationen über verfügbare Finanzierungsquellen und über Finanzierungsarten zur Verfügung stellt, um die Koordinierung zwischen ihnen zu erleichtern;
+nichtstaatlichen Organisationen Informationen über verfügbare Finanzierungsquellen und über Finanzierungsarten zur Verfügung stellt, um die
+Koordinierung zwischen ihnen zu erleichtern;
 
 d)
 
 der Konferenz der Vertragsparteien ab ihrer zweiten ordentlichen Tagung
 über seine Tätigkeiten berichtet.
 
-6. Die Konferenz der Vertragsparteien trifft auf ihrer ersten Tagung mit der Organisation, die sie als Rahmenstruktur für den Globalen Mechanismus bestimmt hat, geeignete Absprachen für die Verwaltungstätigkeiten dieses Mechanismus, wobei sie
-nach Möglichkeit vorhandene Haushaltsmittel und personelle Ressourcen nutzt.
+6. Die Konferenz der Vertragsparteien trifft auf ihrer ersten Tagung mit der Organisation, die sie als Rahmenstruktur für den Globalen Mechanismus bestimmt hat,
+geeignete Absprachen für die Verwaltungstätigkeiten dieses Mechanismus, wobei
+sie nach Möglichkeit vorhandene Haushaltsmittel und personelle Ressourcen nutzt.
 7. Die Konferenz der Vertragsparteien überprüft auf ihrer dritten ordentlichen
 Tagung unter Berücksichtigung des Artikels 7 die Politiken, operationellen Modalitäten und Tätigkeiten des Globalen Mechanismus, der nach Absatz 4 ihr gegenüber
 verantwortlich ist. Auf der Grundlage dieser Überprüfung prüft und trifft sie geeignete Massnahmen.
@@ -1166,18 +1193,14 @@ Konferenz der Vertragsparteien
 2. Die Konferenz der Vertragsparteien ist das oberste Gremium des Übereinkommens. Im Rahmen ihres Auftrags fasst sie die Beschlüsse, die notwendig sind, um
 die wirksame Durchführung des Übereinkommens zu fördern. Insbesondere wird sie
 wie folgt tätig:
-a)
 
 22
+
+a)
 
 Sie überprüft anhand der auf nationaler, subregionaler, regionaler und internationaler Ebene gewonnenen Erfahrungen und der Weiterentwicklung der
 wissenschaftlichen und technologischen Kenntnisse regelmässig die Durchführung des Übereinkommens und die Wirksamkeit der institutionellen
 Regelungen;
-
-Bekämpfung der Wüstenbildung insbesondere in Afrika –
-Übereink. der Vereinten Nationen
-
-0.451.1
 
 b)
 
@@ -1193,6 +1216,11 @@ d)
 
 sie überprüft die ihr von ihren Nebenorganen vorgelegten Berichte und gibt
 ihnen Richtlinien vor,
+
+Bekämpfung der Wüstenbildung insbesondere in Afrika –
+Übereink. der Vereinten Nationen
+
+0.451.1
 
 e)
 
@@ -1224,30 +1252,35 @@ sie erfüllt die zur Verwirklichung des Zieles des Übereinkommens notwendigen s
 3. Die Konferenz der Vertragsparteien beschliesst auf ihrer ersten Tagung durch
 Konsens ihre Geschäftsordnung, die das Beschlussverfahren in Angelegenheiten
 vorsieht, für die nicht bereits im Übereinkommen selbst entsprechende Verfahren
-vorgesehen sind. Diese Verfahren können auch die Mehrheiten für bestimmte Beschlussfassungen festlegen.
+vorgesehen sind. Diese Verfahren können auch die Mehrheiten für bestimmte
+Beschlussfassungen festlegen.
 4. Die erste Tagung der Konferenz der Vertragsparteien wird von dem in Artikel 35
 vorgesehenen vorläufigen Sekretariat einberufen und findet spätestens ein Jahr nach
 Inkrafttreten des Übereinkommens statt. Sofern nicht die Konferenz der Vertragsparteien etwas anderes beschliesst, finden die zweite, dritte und vierte ordentliche
 Tagung jährlich und die ordentlichen Tagungen danach alle zwei Jahre statt.
 5. Ausserordentliche Tagungen der Konferenz der Vertragsparteien finden statt,
-wenn es die Konferenz der Vertragsparteien auf einer ordentlichen Tagung beschliesst oder eine Vertragspartei schriftlich beantragt, sofern dieser Antrag innerhalb von drei Monaten nach seiner Übermittlung durch das Ständige Sekretariat von
+wenn es die Konferenz der Vertragsparteien auf einer ordentlichen Tagung
+beschliesst oder eine Vertragspartei schriftlich beantragt, sofern dieser Antrag innerhalb von drei Monaten nach seiner Übermittlung durch das Ständige Sekretariat von
 mindestens einem Drittel der Vertragsparteien unterstützt wird.
-6. Auf jeder ordentlichen Tagung wählt die Konferenz der Vertragsparteien ein Präsidium. Struktur und Aufgaben des Präsidiums werden in der Geschäftsordnung
+6. Auf jeder ordentlichen Tagung wählt die Konferenz der Vertragsparteien ein
+Präsidium. Struktur und Aufgaben des Präsidiums werden in der Geschäftsordnung
 festgelegt. Bei der Ernennung des Präsidiums ist gebührend darauf zu achten, dass
 eine gerechte geographische Verteilung und eine angemessene Vertretung der Vertragsparteien, die betroffene Länder sind, insbesondere in Afrika, sichergestellt sind.
-23
+7. Die Vereinten Nationen, ihre Sonderorganisationen sowie jeder Mitgliedstaat
+einer solchen Organisation oder jeder Beobachter bei einer solchen Organisation, der
+nicht Vertragspartei des Übereinkommens ist, können auf den Tagungen der Konferenz der Vertragsparteien als Beobachter vertreten sein. Jede Stelle, national oder
+international, staatlich oder nichtstaatlich, die in vom Übereinkommen erfassten
+Angelegenheiten fachlich befähigt ist und dem Ständigen Sekretariat ihren Wunsch
+mitgeteilt hat, auf einer Tagung der Konferenz der Vertragsparteien als Beobachter
+vertreten zu sein, kann als solcher zugelassen werden, sofern nicht mindestens ein
+Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und die Teil23
 
 0.451.1
 
 Natur- und Heimatschutz
 
-7. Die Vereinten Nationen, ihre Sonderorganisationen sowie jeder Mitgliedstaat
-einer solchen Organisation oder jeder Beobachter bei einer solchen Organisation,
-der nicht Vertragspartei des Übereinkommens ist, können auf den Tagungen der
-Konferenz der Vertragsparteien als Beobachter vertreten sein. Jede Stelle, national
-oder international, staatlich oder nichtstaatlich, die in vom Übereinkommen erfassten Angelegenheiten fachlich befähigt ist und dem Ständigen Sekretariat ihren
-Wunsch mitgeteilt hat, auf einer Tagung der Konferenz der Vertragsparteien als Beobachter vertreten zu sein, kann als solcher zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und
-die Teilnahme von Beobachtern unterliegen der von der Konferenz der Vertragsparteien beschlossenen Geschäftsordnung.
+nahme von Beobachtern unterliegen der von der Konferenz der Vertragsparteien
+beschlossenen Geschäftsordnung.
 8. Die Konferenz der Vertragsparteien kann zuständige nationale und internationale
 Organisationen, die über einschlägige Fachkenntnisse verfügen, ersuchen, ihr Informationen im Sinne des Artikels 16 Buchstabe g, des Artikels 17 Absatz 1 Buchstabe c und des Artikels 18 Absatz 2 Buchstabe b zur Verfügung zu stellen.
 Art. 23
@@ -1259,7 +1292,8 @@ Ständiges Sekretariat
 a)
 
 Es veranstaltet die Tagungen der Konferenz der Vertragsparteien und ihrer
-aufgrund des Übereinkommens eingesetzten Nebenorgane und stellt die erforderlichen Dienste bereit;
+aufgrund des Übereinkommens eingesetzten Nebenorgane und stellt die
+erforderlichen Dienste bereit;
 
 b)
 
@@ -1276,8 +1310,7 @@ internationaler Stellen und Übereinkünfte;
 
 e)
 
-es trifft unter Aufsicht der Konferenz der Vertragsparteien die für die wirksame Erfüllung seiner Aufgaben notwendigen verwaltungsmässigen und
-vertraglichen Vorkehrungen;
+es trifft unter Aufsicht der Konferenz der Vertragsparteien die für die wirksame Erfüllung seiner Aufgaben notwendigen verwaltungsmässigen und vertraglichen Vorkehrungen;
 
 f)
 
@@ -1287,29 +1320,30 @@ vor,
 
 g)
 
-es nimmt sonstige Sekretariatsaufgaben wahr, die ihm von der Konferenz der
-Vertragsparteien zugewiesen werden.
+es nimmt sonstige Sekretariatsaufgaben wahr, die ihm von der Konferenz
+der Vertragsparteien zugewiesen werden.
 
 3. Die Konferenz der Vertragsparteien bestimmt auf ihrer ersten Tagung ein Ständiges Sekretariat und sorgt dafür, dass es ordnungsgemäss arbeiten kann.
+Art. 24
+
+Ausschuss für Wissenschaft und Technologie
+
+1. Hiermit wird als Nebenorgan der Konferenz der Vertragsparteien ein Ausschuss
+für Wissenschaft und Technologie eingesetzt, der ihr Informationen und Gutachten
+zu wissenschaftlichen und technologischen Fragen im Zusammenhang mit der
+Bekämpfung der Wüstenbildung und der Milderung von Dürrefolgen zur Verfügung
+stellt. Der Ausschuss tritt in Verbindung mit den ordentlichen Tagungen der Konferenz der Vertragsparteien zusammen, ist fachübergreifend und steht allen Vertragsparteien zur Teilnahme offen. Er setzt sich aus Regierungsvertretern zusammen, die
+auf ihrem jeweiligen Zuständigkeitsgebiet fachlich befähigt sind. Die Konferenz der
+Vertragsparteien legt auf ihrer ersten Tagung den Aufgabenbereich des Ausschusses
+fest.
 
 24
 
 Bekämpfung der Wüstenbildung insbesondere in Afrika –
 Übereink. der Vereinten Nationen
 
-Art. 24
-
 0.451.1
 
-Ausschuss für Wissenschaft und Technologie
-
-1. Hiermit wird als Nebenorgan der Konferenz der Vertragsparteien ein Ausschuss
-für Wissenschaft und Technologie eingesetzt, der ihr Informationen und Gutachten
-zu wissenschaftlichen und technologischen Fragen im Zusammenhang mit der Bekämpfung der Wüstenbildung und der Milderung von Dürrefolgen zur Verfügung
-stellt. Der Ausschuss tritt in Verbindung mit den ordentlichen Tagungen der Konferenz der Vertragsparteien zusammen, ist fachübergreifend und steht allen Vertragsparteien zur Teilnahme offen. Er setzt sich aus Regierungsvertretern zusammen, die
-auf ihrem jeweiligen Zuständigkeitsgebiet fachlich befähigt sind. Die Konferenz der
-Vertragsparteien legt auf ihrer ersten Tagung den Aufgabenbereich des Ausschusses
-fest.
 2. Die Konferenz der Vertragsparteien erstellt und führt eine Liste unabhängiger
 Sachverständiger mit Fachkenntnissen und Erfahrungen in den einschlägigen Bereichen. Die Liste beruht auf schriftlich von den Vertragsparteien eingereichten Benennungen, wobei der Notwendigkeit einer fachübergreifenden Vorgehensweise und
 einer breiten geographischen Vertretung Rechnung zu tragen ist.
@@ -1319,7 +1353,8 @@ Fragen in bezug auf den Stand der Technik in Bereichen der Wissenschaft und
 Technologie zur Verfügung stellen, welche für die Bekämpfung der Wüstenbildung
 und die Milderung von Dürrefolgen von Bedeutung sind. Diese Gruppen setzen sich
 aus Sachverständigen zusammen, deren Namen der Liste entnommen werden, wobei
-der Notwendigkeit einer fachübergreifenden Vorgehensweise und einer breiten geographischen Vertretung Rechnung zu tragen ist. Diese Sachverständigen müssen
+der Notwendigkeit einer fachübergreifenden Vorgehensweise und einer breiten
+geographischen Vertretung Rechnung zu tragen ist. Diese Sachverständigen müssen
 eine wissenschaftliche Ausbildung haben und über praktische Erfahrungen verfügen;
 sie werden von der Konferenz der Vertragsparteien auf Empfehlung des Ausschusses ernannt. Die Konferenz der Vertragsparteien legt den Aufgabenbereich und die
 Modalitäten der Arbeit dieser Gruppen fest.
@@ -1327,20 +1362,15 @@ Art. 25
 
 Vernetzung von Institutionen und Stellen
 
-1. Der Ausschuss für Wissenschaft und Technologie trifft unter Aufsicht der Konferenz der Vertragsparteien Vorkehrungen für die Erfassung und Bewertung der einschlägigen bestehenden Netze, Institutionen und Stellen, die bereit sind, Einheiten
-eines Netzes zu werden. Ein solches Netz unterstützt die Durchführung des Übereinkommens.
-2. Auf der Grundlage der Ergebnisse der in Absatz 1 genannten Erfassung und Bewertung unterbreitet der Ausschuss für Wissenschaft und Technologie der Konferenz der Vertragsparteien Empfehlungen betreffend Mittel und Wege, mit denen die
+1. Der Ausschuss für Wissenschaft und Technologie trifft unter Aufsicht der Konferenz der Vertragsparteien Vorkehrungen für die Erfassung und Bewertung der
+einschlägigen bestehenden Netze, Institutionen und Stellen, die bereit sind, Einheiten eines Netzes zu werden. Ein solches Netz unterstützt die Durchführung des
+Übereinkommens.
+2. Auf der Grundlage der Ergebnisse der in Absatz 1 genannten Erfassung und
+Bewertung unterbreitet der Ausschuss für Wissenschaft und Technologie der Konferenz der Vertragsparteien Empfehlungen betreffend Mittel und Wege, mit denen die
 Vernetzung der Einheiten auf örtlicher und nationaler sowie auf sonstigen Ebenen
 erleichtert und gestärkt werden kann, um sicherzustellen, dass den in den Artikeln
 16–19 aufgeführten sachbezogenen Erfordernissen Rechnung getragen wird.
 3. Unter Berücksichtigung dieser Empfehlungen wird die Konferenz der Vertragsparteien wie folgt tätig:
-
-25
-
-0.451.1
-
-Natur- und Heimatschutz
-
 a)
 
 Sie bestimmt diejenigen nationalen, subregionalen, regionalen und internationalen Einheiten, die sich am besten für eine Vernetzung eignen, und
@@ -1349,6 +1379,12 @@ empfiehlt für sie Arbeitsverfahren sowie einen Zeitplan;
 b)
 
 sie bestimmt diejenigen Einheiten, die am besten in der Lage sind, eine derartige Vernetzung auf allen Ebenen zu erleichtern und zu stärken.
+
+25
+
+0.451.1
+
+Natur- und Heimatschutz
 
 Teil V
 Verfahren
@@ -1359,20 +1395,20 @@ Weiterleitung von Informationen
 1. Jede Vertragspartei übermittelt der Konferenz der Vertragsparteien zur Prüfung
 auf ihren ordentlichen Tagungen über das Ständige Sekretariat Berichte über die
 Massnahmen, die sie zur Durchführung des Übereinkommens getroffen hat. Die
-Konferenz der Vertragsparteien bestimmt den Zeitplan für die Vorlage dieser Berichte sowie deren Form.
+Konferenz der Vertragsparteien bestimmt den Zeitplan für die Vorlage dieser
+Berichte sowie deren Form.
 2. Die Vertragsparteien, die betroffene Länder sind, übermitteln eine Beschreibung
 der nach Artikel 5 festgelegten Strategien sowie alle einschlägigen Informationen in
 bezug auf ihre Durchführung.
 3. Die Vertragsparteien, die betroffene Länder sind und Aktionsprogramme nach
 den Artikeln 9–15 durchführen, übermitteln eine genaue Beschreibung der Programme und ihrer Durchführung.
-4. Jede Gruppe von Vertragsparteien, die betroffene Länder sind, kann eine gemeinsame Mitteilung über Massnahmen übermitteln, die auf subregionaler und/oder regionaler Ebene im Rahmen von Aktionsprogrammen getroffen worden sind.
+4. Jede Gruppe von Vertragsparteien, die betroffene Länder sind, kann eine gemeinsame Mitteilung über Massnahmen übermitteln, die auf subregionaler und/oder
+regionaler Ebene im Rahmen von Aktionsprogrammen getroffen worden sind.
 5. Die Vertragsparteien, die entwickelte Länder sind, berichten über Massnahmen,
 die zur Unterstützung der Vorbereitung und Durchführung von Aktionsprogrammen
 getroffen worden sind, was Informationen über finanzielle Mittel einschliesst, die sie
 nach dem Übereinkommen bereitgestellt haben oder bereitstellen.
-6. Nach den Absätzen l–4 übermittelte Informationen werden vom Ständigen
-Sekretariat so bald wie möglich an die Konferenz der Vertragsparteien und jedes
-einschlägige Nebenorgan weitergeleitet.
+6. Nach den Absätzen l–4 übermittelte Informationen werden vom Ständigen Sekretariat so bald wie möglich an die Konferenz der Vertragsparteien und jedes einschlägige Nebenorgan weitergeleitet.
 7. Die Konferenz der Vertragsparteien erleichtert auf Ersuchen die technische und
 finanzielle Unterstützung betroffener Entwicklungsländer, insbesondere in Afrika,
 bei der Zusammenstellung und Weiterleitung von Informationen nach diesem Artikel sowie bei der Bestimmung des mit Aktionsprogrammen verbundenen technischen und finanziellen Bedarfs.
@@ -1381,20 +1417,23 @@ Art. 27
 Massnahmen zur Lösung von Fragen der Durchführung des
 Übereinkommens
 
-Die Konferenz der Vertragsparteien prüft und beschliesst Verfahren sowie institutionelle Mechanismen zur Lösung von Fragen, die sich in bezug auf die Durchführung des Übereinkommens ergeben.
+Die Konferenz der Vertragsparteien prüft und beschliesst Verfahren sowie institutionelle Mechanismen zur Lösung von Fragen, die sich in bezug auf die Durchführung
+des Übereinkommens ergeben.
+Art. 28
+
+Beilegung von Streitigkeiten
+
+1. Die Vertragsparteien legen zwischen ihnen entstehende Streitigkeiten über die
+Auslegung oder Anwendung des Übereinkommens durch Verhandlungen oder
+andere friedliche Mittel ihrer Wahl bei.
+
 26
 
 Bekämpfung der Wüstenbildung insbesondere in Afrika –
 Übereink. der Vereinten Nationen
 
-Art. 28
-
 0.451.1
 
-Beilegung von Streitigkeiten
-
-1. Die Vertragsparteien legen zwischen ihnen entstehende Streitigkeiten über die
-Auslegung oder Anwendung des Übereinkommens durch Verhandlungen oder andere friedliche Mittel ihrer Wahl bei.
 2. Bei der Ratifikation, der Annahme oder der Genehmigung des Übereinkommens
 oder beim Beitritt zum Übereinkommen oder jederzeit danach kann eine Vertragspartei, die keine Organisation der regionalen Wirtschaftsintegration ist, in einer dem
 Verwahrer vorgelegten schriftlichen Urkunde erklären, dass sie in bezug auf jede
@@ -1403,23 +1442,27 @@ folgenden Mittel der Streitbeilegung oder beide gegenüber jeder Vertragspartei,
 welche dieselbe Verpflichtung übernimmt, als obligatorisch anerkennt:
 a)
 
-ein Schiedsverfahren nach einem Verfahren, das von der Konferenz der
-Vertragsparteien so bald wie möglich in einer Anlage beschlossen wird;
+ein Schiedsverfahren nach einem Verfahren, das von der Konferenz der Vertragsparteien so bald wie möglich in einer Anlage beschlossen wird;
 
 b)
 
 Vorlage der Streitigkeit an den Internationalen Gerichtshof.
 
 3. Eine Vertragspartei, die eine Organisation der regionalen Wirtschaftsintegration
-ist, kann in bezug auf ein Schiedsverfahren nach dem in Absatz 2 Buchstabe a vorgesehenen Verfahren eine Erklärung mit gleicher Wirkung abgeben.
+ist, kann in bezug auf ein Schiedsverfahren nach dem in Absatz 2 Buchstabe a
+vorgesehenen Verfahren eine Erklärung mit gleicher Wirkung abgeben.
 4. Eine nach Absatz 2 abgegebene Erklärung bleibt in Kraft, bis sie gemäss den
 darin enthaltenen Bestimmungen erlischt, oder bis zum Ablauf von drei Monaten
 nach Hinterlegung einer schriftlichen Rücknahmenotifikation beim Verwahrer.
-5. Das Erlöschen einer Erklärung, eine Rücknahmenotifikation oder eine neue Erklärung berührt nicht die bei einem Schiedsgericht oder beim Internationalen Gerichtshof anhängigen Verfahren, sofern die Streitparteien nichts anderes vereinbaren.
+5. Das Erlöschen einer Erklärung, eine Rücknahmenotifikation oder eine neue
+Erklärung berührt nicht die bei einem Schiedsgericht oder beim Internationalen
+Gerichtshof anhängigen Verfahren, sofern die Streitparteien nichts anderes vereinbaren.
 6. Haben die Streitparteien nicht nach Absatz 2 demselben oder einem der Verfahren zugestimmt und konnten sie ihre Streitigkeit nicht innerhalb von zwölf Monaten,
-nachdem eine Vertragspartei einer anderen notifiziert hat, dass eine Streitigkeit zwischen ihnen besteht, beilegen, so wird die Streitigkeit auf Ersuchen einer der Streitparteien einem Vergleichsverfahren nach einem Verfahren unterworfen, das von der
-Konferenz der Vertragsparteien so bald wie möglich in einer Anlage beschlossen
-wird.
+nachdem eine Vertragspartei einer anderen notifiziert hat, dass eine Streitigkeit
+zwischen ihnen besteht, beilegen, so wird die Streitigkeit auf Ersuchen einer der
+Streitparteien einem Vergleichsverfahren nach einem Verfahren unterworfen, das
+von der Konferenz der Vertragsparteien so bald wie möglich in einer Anlage
+beschlossen wird.
 Art. 29
 
 Status der Anlagen
@@ -1429,14 +1472,7 @@ etwas anderes vorgesehen ist, stellt eine Bezugnahme auf das Übereinkommen auch
 eine Bezugnahme auf seine Anlagen dar.
 2. Die Vertragsparteien legen die Anlagen in einer Weise aus, die mit ihren Rechten
 und Pflichten aus diesem Übereinkommen im Einklang steht.
-
-27
-
-0.451.1
-
 Art. 30
-
-Natur- und Heimatschutz
 
 Änderungen des Übereinkommens
 
@@ -1444,7 +1480,15 @@ Natur- und Heimatschutz
 2. Änderungen des Übereinkommens werden auf einer ordentlichen Tagung der
 Konferenz der Vertragsparteien beschlossen. Der Wortlaut einer vorgeschlagenen
 Änderung wird den Vertragsparteien mindestens sechs Monate vor der Sitzung, auf
-der die Änderung zur Beschlussfassung vorgeschlagen wird, vom Ständigen Sekretariat übermittelt. Das Ständige Sekretariat übermittelt vorgeschlagene Änderungen
+der die Änderung zur Beschlussfassung vorgeschlagen wird, vom Ständigen Sekre-
+
+27
+
+0.451.1
+
+Natur- und Heimatschutz
+
+tariat übermittelt. Das Ständige Sekretariat übermittelt vorgeschlagene Änderungen
 auch den Unterzeichnern des Übereinkommens.
 3. Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens über eine vorgeschlagene Änderung des Übereinkommens. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als letztes
 Mittel die Änderung mit Zweidrittelmehrheit der auf der Sitzung anwesenden und
@@ -1452,11 +1496,12 @@ abstimmenden Vertragsparteien beschlossen. Die beschlossene Änderung wird vom
 Ständigen Sekretariat dem Verwahrer übermittelt, der sie an alle Vertragsparteien
 zur Ratifikation, Annahme oder Genehmigung oder zum Beitritt weiterleitet.
 4. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden in bezug
-auf eine Änderung werden beim Verwahrer hinterlegt. Eine nach Absatz 3 beschlossene Änderung tritt für die Vertragsparteien, die sie angenommen haben, am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden von mindestens zwei Dritteln der Vertragsparteien
-des Übereinkommens, die zum Zeitpunkt der Beschlussfassung über die Änderung
-Vertragsparteien waren, beim Verwahrer eingegangen sind.
+auf eine Änderung werden beim Verwahrer hinterlegt. Eine nach Absatz 3 beschlossene Änderung tritt für die Vertragsparteien, die sie angenommen haben, am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem Ratifikations-, Annahme-,
+Genehmigungs- oder Beitrittsurkunden von mindestens zwei Dritteln der Vertragsparteien des Übereinkommens, die zum Zeitpunkt der Beschlussfassung über die
+Änderung Vertragsparteien waren, beim Verwahrer eingegangen sind.
 5. Für jede andere Vertragspartei tritt die Änderung am neunzigsten Tag nach dem
-Zeitpunkt in Kraft, zu dem diese Vertragspartei ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in bezug auf die betreffende Änderung beim
+Zeitpunkt in Kraft, zu dem diese Vertragspartei ihre Ratifikations-, Annahme-,
+Genehmigungs- oder Beitrittsurkunde in bezug auf die betreffende Änderung beim
 Verwahrer hinterlegt hat.
 6. Im Sinne dieses Artikels und des Artikels 31 bedeutet «anwesende und abstimmende Vertragsparteien» die anwesenden Vertragsparteien, die eine Ja- oder eine
 Nein-Stimme abgeben.
@@ -1476,6 +1521,11 @@ oder Änderungen von Anlagen – mit Ausnahme von Änderungen einer Anlage über
 die regionale Durchführung –, die nach Absatz 1 beschlossen worden sind, treten für
 alle Vertragsparteien des Übereinkommens sechs Monate nach dem Zeitpunkt in
 Kraft, zu dem der Verwahrer diesen Vertragsparteien mitgeteilt hat, dass eine solche
+Anlage oder Änderung beschlossen worden ist; ausgenommen sind die Vertragsparteien, die dem Verwahrer innerhalb dieses Zeitraums schriftlich notifiziert haben,
+dass sie eine solche Anlage oder Änderung nicht annehmen. Für die Vertragsparteien, die ihre Notifikation über die Nichtannahme zurücknehmen, tritt eine solche
+Anlage oder Änderung am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem die
+Rücknahmenotifikation beim Verwahrer eingeht.
+
 28
 
 Bekämpfung der Wüstenbildung insbesondere in Afrika –
@@ -1483,13 +1533,9 @@ Bekämpfung der Wüstenbildung insbesondere in Afrika –
 
 0.451.1
 
-Anlage oder Änderung beschlossen worden ist; ausgenommen sind die Vertragsparteien, die dem Verwahrer innerhalb dieses Zeitraums schriftlich notifiziert haben,
-dass sie eine solche Anlage oder Änderung nicht annehmen. Für die Vertragsparteien, die ihre Notifikation über die Nichtannahme zurücknehmen, tritt eine solche
-Anlage oder Änderung am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem die
-Rücknahmenotifikation beim Verwahrer eingeht.
 3. Eine weitere Anlage über die regionale Durchführung oder eine Änderung einer
-solchen Anlage, die nach Absatz 1 beschlossen worden ist, tritt für alle Vertragsparteien des Übereinkommens sechs Monate nach dem Zeitpunkt in Kraft, zu dem
-der Verwahrer diesen Vertragsparteien mitgeteilt hat, dass eine solche Anlage oder
+solchen Anlage, die nach Absatz 1 beschlossen worden ist, tritt für alle Vertragsparteien des Übereinkommens sechs Monate nach dem Zeitpunkt in Kraft, zu dem der
+Verwahrer diesen Vertragsparteien mitgeteilt hat, dass eine solche Anlage oder
 Änderung beschlossen worden ist, ausser in bezug auf
 a)
 
@@ -1502,28 +1548,24 @@ am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem die Rücknahmenotifikatio
 b)
 
 jede Vertragspartei, die nach Artikel 34 Absatz 4 eine Erklärung zu weiteren
-Anlagen über die regionale Durchführung oder zu Änderungen solcher Anlagen abgegeben hat; in diesem Fall tritt eine solche Anlage oder Änderung
-für diese Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu
-dem sie ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in bezug auf eine solche Anlage oder Änderung beim Verwahrer hinterlegt hat.
+Anlagen über die regionale Durchführung oder zu Änderungen solcher
+Anlagen abgegeben hat; in diesem Fall tritt eine solche Anlage oder Änderung für diese Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in
+Kraft, zu dem sie ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in bezug auf eine solche Anlage oder Änderung beim Verwahrer hinterlegt hat.
 
 4. Hat die Beschlussfassung über eine Anlage oder eine Änderung einer Anlage
-eine Änderung des Übereinkommens zur Folge, so tritt diese Anlage oder diese Änderung einer Anlage erst in Kraft, wenn die Änderung des Übereinkommens selbst
-in Kraft tritt.
+eine Änderung des Übereinkommens zur Folge, so tritt diese Anlage oder diese
+Änderung einer Anlage erst in Kraft, wenn die Änderung des Übereinkommens
+selbst in Kraft tritt.
 Art. 32
 
 Stimmrecht
 
-1. Jede Vertragspartei des Übereinkommens hat eine Stimme, sofern nicht in Absatz 2 etwas anderes bestimmt ist.
+1. Jede Vertragspartei des Übereinkommens hat eine Stimme, sofern nicht in
+Absatz 2 etwas anderes bestimmt ist.
 2. Organisationen der regionalen Wirtschaftsintegration üben in Angelegenheiten
 ihrer Zuständigkeit ihr Stimmrecht mit der Anzahl von Stimmen aus, die der Anzahl
 ihrer Mitgliedstaaten entspricht, die Vertragsparteien des Übereinkommens sind.
 Eine solche Organisation übt ihr Stimmrecht nicht aus, wenn einer ihrer Mitgliedstaaten sein Stimmrecht ausübt, und umgekehrt.
-
-29
-
-0.451.1
-
-Natur- und Heimatschutz
 
 Teil VI
 Schlussbestimmungen
@@ -1533,6 +1575,13 @@ Unterzeichnung
 
 Dieses Übereinkommen wird am 14. und 15. Oktober 1994 in Paris für die Mitgliedstaaten der Vereinten Nationen oder einer ihrer Sonderorganisationen oder für
 Vertragsparteien des Statuts des Internationalen Gerichtshofs sowie für Organisationen der regionalen Wirtschaftsintegration zur Unterzeichnung aufgelegt. Danach
+
+29
+
+0.451.1
+
+Natur- und Heimatschutz
+
 liegt es am Sitz der Vereinten Nationen in New York bis zum 13. Oktober 1995
 weiterhin zur Unterzeichnung auf.
 Art. 34
@@ -1544,10 +1593,13 @@ oder des Beitritts durch die Staaten und durch die Organisationen der regionalen
 Wirtschaftsintegration. Es steht von dem Tag an, an dem es nicht mehr zur Unterzeichnung aufliegt, zum Beitritt offen. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden beim Verwahrer hinterlegt.
 2. Jede Organisation der regionalen Wirtschaftsintegration, die Vertragspartei des
 Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei des
-Übereinkommens ist, ist durch alle Verpflichtungen aus dem Übereinkommen gebunden. Sind ein oder mehrere Mitgliedstaaten einer solchen Organisation auch
-Vertragspartei des Übereinkommens, so entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung
+Übereinkommens ist, ist durch alle Verpflichtungen aus dem Übereinkommen
+gebunden. Sind ein oder mehrere Mitgliedstaaten einer solchen Organisation auch
+Vertragspartei des Übereinkommens, so entscheiden die Organisation und ihre
+Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung
 ihrer Verpflichtungen aus dem Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten nicht berechtigt, die Rechte aufgrund des Übereinkommens gleichzeitig auszuüben.
-3. Die Organisationen der regionalen Wirtschaftsintegration erklären in ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden den Umfang ihrer Zuständigkeiten in bezug auf die durch das Übereinkommen erfassten Angelegenheiten. Sie teilen auch umgehend jede wesentliche Änderung des Umfangs ihrer
+3. Die Organisationen der regionalen Wirtschaftsintegration erklären in ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden den Umfang ihrer
+Zuständigkeiten in bezug auf die durch das Übereinkommen erfassten Angelegenheiten. Sie teilen auch umgehend jede wesentliche Änderung des Umfangs ihrer
 Zuständigkeiten dem Verwahrer mit, der seinerseits die Vertragsparteien unterrichtet.
 4. Jede Vertragspartei kann in ihrer Ratifikations-, Annahme-, Genehmigungs oder
 Beitrittsurkunde erklären, dass für sie weitere Anlagen über die regionale Durchführung oder Änderungen solcher Anlagen erst mit Hinterlegung ihrer diesbezüglichen
@@ -1558,25 +1610,23 @@ Vorläufige Regelungen
 
 Bis zum Abschluss der ersten Tagung der Konferenz der Vertragsparteien werden
 die in Artikel 23 genannten Sekretariatsaufgaben vorläufig durch das von der Generalversammlung der Vereinten Nationen in ihrer Resolution 47/188 vom 22. Dezember 1992 eingesetzte Sekretariat übernommen.
-
-30
-
-Bekämpfung der Wüstenbildung insbesondere in Afrika –
-Übereink. der Vereinten Nationen
-
 Art. 36
-
-0.451.1
 
 Inkrafttreten
 
 1. Das Übereinkommen tritt am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der fünfzigsten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 2. Für jeden Staat und für jede Organisation der regionalen Wirtschaftsintegration,
 die nach Hinterlegung der fünfzigsten Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde das Übereinkommen ratifizieren, annehmen, genehmigen oder
+30
+
+Bekämpfung der Wüstenbildung insbesondere in Afrika –
+Übereink. der Vereinten Nationen
+
+0.451.1
+
 ihm beitreten, tritt das Übereinkommen am neunzigsten Tag nach dem Zeitpunkt der
 Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde
-durch den Staat oder die Organisation der regionalen Wirtschaftsintegration in
-Kraft.
+durch den Staat oder die Organisation der regionalen Wirtschaftsintegration in Kraft.
 3. Für die Zwecke der Absätze 1 und 2 zählt eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu
 den von den Mitgliedstaaten der Organisation hinterlegten Urkunden.
 Art. 37
@@ -1607,6 +1657,7 @@ wird beim Generalsekretär der Vereinten Nationen hinterlegt.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Paris am 17. Juni 1994.
 (Es folgen die Unterschriften)
+
 31
 
 0.451.1
@@ -1666,7 +1717,8 @@ die grosse Zahl betroffener Länder, die Binnenländer sind;
 
 d)
 
-die in den meisten betroffenen Ländern vorherrschende weitverbreitete Armut, die grosse Zahl von am wenigsten entwickelten Ländern unter ihnen
+die in den meisten betroffenen Ländern vorherrschende weitverbreitete
+Armut, die grosse Zahl von am wenigsten entwickelten Ländern unter ihnen
 und den Bedarf dieser Länder an erheblicher Unterstützung von aussen in
 Form von unentgeltlichen Zuschüssen und von Darlehen zu Vorzugsbedingungen, damit sie ihre Entwicklungsziele verfolgen können;
 
@@ -1724,14 +1776,15 @@ untereinander den Austausch von Informationen über geeignete Technologien, Kenn
 
 e)
 
-Katastrophenpläne zur Milderung von Dürrefolgen in Gebieten zu entwikkeln, die durch Wüstenbildung und/oder Dürre geschädigt sind.
+Katastrophenpläne zur Milderung von Dürrefolgen in Gebieten zu entwickeln, die durch Wüstenbildung und/oder Dürre geschädigt sind.
 
 2. Im Einklang mit den in den Artikeln 4 und 5 des Übereinkommens genannten
 allgemeinen und besonderen Verpflichtungen bemühen sich die Vertragsparteien,
 die betroffene afrikanische Länder sind,
 a)
 
-im Einklang mit ihren nationalen Bedingungen und Möglichkeiten angemessene finanzielle Mittel aus ihren Staatshaushalten bereitzustellen und dadurch zum Ausdruck zu bringen, dass Afrika dem Thema Wüstenbildung
+im Einklang mit ihren nationalen Bedingungen und Möglichkeiten angemessene finanzielle Mittel aus ihren Staatshaushalten bereitzustellen und
+dadurch zum Ausdruck zu bringen, dass Afrika dem Thema Wüstenbildung
 und/oder Dürre neuerdings hohen Vorrang einräumt;
 
 33
@@ -1749,7 +1802,8 @@ Gemeinschaften auszubauen;
 
 c)
 
-neue, zusätzliche nationale finanzielle Mittel zu bestimmen und aufzubringen sowie bestehende nationale Möglichkeiten und Einrichtungen zur Aufbringung finanzieller Mittel in dem betreffenden Land vordringlich zu erweitern.
+neue, zusätzliche nationale finanzielle Mittel zu bestimmen und aufzubringen sowie bestehende nationale Möglichkeiten und Einrichtungen zur Aufbringung finanzieller Mittel in dem betreffenden Land vordringlich zu
+erweitern.
 
 Art. 5
 
@@ -1813,12 +1867,14 @@ Art. 8
 
 Inhalt nationaler Aktionsprogramme
 
-1. Im Einklang mit Artikel 10 des Übereinkommens liegt die Betonung bei der allgemeinen Strategie nationaler Aktionsprogramme auf integrierten Programmen der
-örtlichen Entwicklung für betroffene Gebiete auf der Grundlage beteiligungsorientierter Mechanismen sowie der Einbindung von Strategien zur Beseitigung der
+1. Im Einklang mit Artikel 10 des Übereinkommens liegt die Betonung bei der
+allgemeinen Strategie nationaler Aktionsprogramme auf integrierten Programmen
+der örtlichen Entwicklung für betroffene Gebiete auf der Grundlage beteiligungsorientierter Mechanismen sowie der Einbindung von Strategien zur Beseitigung der
 Armut in Bemühungen zur Bekämpfung der Wüstenbildung und zur Milderung von
 Dürrefolgen. Die Programme zielen darauf ab, die Fähigkeiten örtlicher Behörden
-zu stärken und die aktive Beteiligung örtlicher Bevölkerungsgruppen, Gemeinschaften und Gruppen sicherzustellen, wobei der Schwerpunkt auf den Bereichen
-Bildung und Ausbildung, Mobilisierung nichtstaatlicher Organisationen mit erwiesener Sachkenntnis und Stärkung dezentralisierter staatlicher Strukturen liegt.
+zu stärken und die aktive Beteiligung örtlicher Bevölkerungsgruppen, Gemeinschaften und Gruppen sicherzustellen, wobei der Schwerpunkt auf den Bereichen Bildung
+und Ausbildung, Mobilisierung nichtstaatlicher Organisationen mit erwiesener
+Sachkenntnis und Stärkung dezentralisierter staatlicher Strukturen liegt.
 2. Die nationalen Aktionsprogramme weisen gegebenenfalls unter anderem folgende allgemeine Merkmale auf:
 a)
 
@@ -1828,14 +1884,13 @@ und Durchführung nationaler Aktionsprogramme;
 b)
 
 Bestimmung der Faktoren, die zu Wüstenbildung und/oder Dürre beitragen,
-sowie der verfügbaren und benötigten Ressourcen und Kapazitäten und
-Festlegung geeigneter Politiken sowie institutioneller und sonstiger Reaktionen und Massnahmen, die zur Bekämpfung dieser Erscheinungen und/oder
-zur Milderung ihrer Folgen erforderlich sind;
+sowie der verfügbaren und benötigten Ressourcen und Kapazitäten und Festlegung geeigneter Politiken sowie institutioneller und sonstiger Reaktionen
+und Massnahmen, die zur Bekämpfung dieser Erscheinungen und/oder zur
+Milderung ihrer Folgen erforderlich sind;
 
 c)
 
-Erhöhung der Beteiligung örtlicher Bevölkerungsgruppen und Gemeinschaften, einschliesslich Frauen, Landwirten und Weidetierhaltern, und
-Übertragung von mehr Verantwortung im Verwaltungsbereich auf diese.
+Erhöhung der Beteiligung örtlicher Bevölkerungsgruppen und Gemeinschaften, einschliesslich Frauen, Landwirten und Weidetierhaltern, und Übertragung von mehr Verantwortung im Verwaltungsbereich auf diese.
 
 35
 
@@ -1876,7 +1931,8 @@ Pflanzen,
 – der Wälder,
 – der Wasserressourcen,
 – der biologischen Vielfalt;
-ii) Ausbildung im Hinblick auf Kampagnen zur Förderung des öffentlichen Bewusstseins und der Aufklärung in Umweltfragen sowie Verbreitung von Kenntnissen über technische Verfahren im Zusammenhang mit der nachhaltigen Bewirtschaftung der natürlichen Ressourcen;
+ii) Ausbildung im Hinblick auf Kampagnen zur Förderung des öffentlichen Bewusstseins und der Aufklärung in Umweltfragen sowie
+Verbreitung von Kenntnissen über technische Verfahren im Zusammenhang mit der nachhaltigen Bewirtschaftung der natürlichen Ressourcen;
 iii) Gewährleistung der Erschliessung und wirksamen Nutzung verschiedener Energiequellen, Förderung alternativer Energiequellen, insbesondere der Sonnenenergie, der Windenergie und des Biogases, sowie
 gezielte Vorkehrungen für die Weitergabe, den Erwerb und die Anpassung einschlägiger Technologie mit dem Ziel, den Druck auf gefährdete
 natürliche Ressourcen zu verringern;
@@ -1926,11 +1982,9 @@ iii) Überwachung und Beurteilung der Umweltzerstörung mit dem Ziel,
 rechtzeitig verlässliche Informationen über Ablauf und Fortgang der
 Zerstörung von Ressourcen zur Verfügung stellen zu können, um so die
 Erarbeitung besserer Politiken und Gegenmassnahmen zu erleichtem.
-
 37
 
 0.451.1
-
 Art. 9
 
 Natur- und Heimatschutz
@@ -1938,13 +1992,11 @@ Natur- und Heimatschutz
 Ausarbeitung nationaler Aktionsprogramme sowie Festlegung von
 Durchführungs- und Bewertungsmassstäben
 
-Jede Vertragspartei, die ein betroffenes afrikanisches Land ist, benennt eine geeignete nationale Koordinierungsstelle, die als Katalysator bei der Ausarbeitung,
-Durchführung und Bewertung der nationalen Aktionsprogramme des betreffenden
-Landes dient. Diese Koordinierungsstelle wird unter Berücksichtigung des Artikels 3 gegebenenfalls wie folgt tätig:
+Jede Vertragspartei, die ein betroffenes afrikanisches Land ist, benennt eine geeignete nationale Koordinierungsstelle, die als Katalysator bei der Ausarbeitung, Durchführung und Bewertung der nationalen Aktionsprogramme des betreffenden Landes
+dient. Diese Koordinierungsstelle wird unter Berücksichtigung des Artikels 3 gegebenenfalls wie folgt tätig:
 a)
 
-Sie bestimmt und überprüft Massnahmen, beginnend mit Beratungen auf
-örtlicher Ebene unter Einbeziehung örtlicher Bevölkerungsgruppen und
+Sie bestimmt und überprüft Massnahmen, beginnend mit Beratungen auf örtlicher Ebene unter Einbeziehung örtlicher Bevölkerungsgruppen und
 Gemeinschaften sowie in Zusammenarbeit mit örtlichen Verwaltungsbehörden, Vertragsparteien, die entwickelte Länder sind, sowie zwischenstaatlichen und nichtstaatlichen Organisationen, nachdem zunächst die auf nationaler Ebene Betroffenen konsultiert worden sind;
 
 b)
@@ -2013,7 +2065,8 @@ Inhalt und Ausarbeitung subregionaler Aktionsprogramme
 
 Subregionale Aktionsprogramme konzentrieren sich auf Fragen, die auf subregionaler Ebene besser behandelt werden können. Sie setzen, falls erforderlich, Mechanismen für die Bewirtschaftung gemeinsamer natürlicher Ressourcen ein. Solche
 Mechanismen regeln wirksam grenzüberschreitende Probleme im Zusammenhang
-mit der Wüstenbildung und/oder Dürren und unterstützen die abgestimmte Durchführung der nationalen Aktionsprogramme. Die Schwerpunktbereiche subregionaler Aktionsprogramme konzentrieren sich gegebenenfalls auf
+mit der Wüstenbildung und/oder Dürren und unterstützen die abgestimmte Durchführung der nationalen Aktionsprogramme. Die Schwerpunktbereiche subregionaler
+Aktionsprogramme konzentrieren sich gegebenenfalls auf
 a)
 
 gemeinsame Programme für die nachhaltige Bewirtschaftung grenzüberschreitender natürlicher Ressourcen, gegebenenfalls durch zwei- und mehrseitige Mechanismen;
@@ -2047,8 +2100,8 @@ aus umweltbedingten Wanderungsbewegungen ergeben;
 
 g)
 
-die Erkundung von Möglichkeiten der Weitergabe von Erfahrungen, insbesondere bezüglich der Beteiligung örtlicher Bevölkerungsgruppen und Gemeinschaften, sowie die Schaffung eines günstigen Umfelds für eine bessere
-Landbewirtschaftung und den Einsatz geeigneter Technologien;
+die Erkundung von Möglichkeiten der Weitergabe von Erfahrungen, insbesondere bezüglich der Beteiligung örtlicher Bevölkerungsgruppen und
+Gemeinschaften, sowie die Schaffung eines günstigen Umfelds für eine bessere Landbewirtschaftung und den Einsatz geeigneter Technologien;
 
 39
 
@@ -2071,10 +2124,11 @@ Art. 12
 
 Organisatorischer Rahmen des regionalen Aktionsprogramms
 
-1. Nach Artikel 11 des Übereinkommens bestimmen Vertragsparteien, die afrikanische Länder sind, gemeinsam die Verfahren zur Ausarbeitung und Durchführung
-des regionalen Aktionsprogramms.
-2. Die Vertragsparteien können einschlägigen afrikanischen regionalen Institutionen und Organisationen geeignete Unterstützung leisten, um sie in die Lage zu versetzen, denjenigen Vertragsparteien, die afrikanische Länder sind, dabei behilflich
-zu sein, ihren Verantwortlichkeiten aus dem Übereinkommen gerecht zu werden.
+1. Nach Artikel 11 des Übereinkommens bestimmen Vertragsparteien, die afrikanische Länder sind, gemeinsam die Verfahren zur Ausarbeitung und Durchführung des
+regionalen Aktionsprogramms.
+2. Die Vertragsparteien können einschlägigen afrikanischen regionalen Institutionen
+und Organisationen geeignete Unterstützung leisten, um sie in die Lage zu versetzen, denjenigen Vertragsparteien, die afrikanische Länder sind, dabei behilflich zu
+sein, ihren Verantwortlichkeiten aus dem Übereinkommen gerecht zu werden.
 Art. 13
 
 Inhalt des regionalen Aktionsprogramms
@@ -2098,7 +2152,9 @@ regionaler Ebene besser durchgeführt werden können;
 c)
 
 gemeinsam mit der Völkergemeinschaft unternommene Bemühungen um
-Lösungen für weltweite wirtschaftliche und soziale Fragen, die sich auf betroffene Gebiete auswirken, wobei Artikel 4 Absatz 2 Buchstabe b des Übereinkommens zu berücksichtigen ist;
+Lösungen für weltweite wirtschaftliche und soziale Fragen, die sich auf
+betroffene Gebiete auswirken, wobei Artikel 4 Absatz 2 Buchstabe b des
+Übereinkommens zu berücksichtigen ist;
 
 d)
 
@@ -2112,8 +2168,7 @@ Schwerpunkte für Forschung und Entwicklung;
 e)
 
 Koordinierung von Netzen für systematische Beobachtung und Beurteilung
-sowie für den Informationsaustausch und ihre Einbindung in weltweite
-Netze;
+sowie für den Informationsaustausch und ihre Einbindung in weltweite Netze;
 
 Bekämpfung der Wüstenbildung insbesondere in Afrika –
 Übereink. der Vereinten Nationen
@@ -2128,7 +2183,8 @@ Koordinierung und Ausbau subregionaler und regionaler Frühwarnsysteme
 und Dürrekatastrophenpläne.
 Finanzielle Mittel
 
-1. Im Einklang mit Artikel 20 des Übereinkommens sowie Artikel 4 Absatz 2 bemühen sich Vertragsparteien, die betroffene afrikanische Länder sind, einen der
+1. Im Einklang mit Artikel 20 des Übereinkommens sowie Artikel 4 Absatz 2
+bemühen sich Vertragsparteien, die betroffene afrikanische Länder sind, einen der
 Aufbringung finanzieller Mittel förderlichen gesamtwirtschaftlichen Rahmen zu
 schaffen; sie entwickeln Politiken und legen Verfahren fest, mit denen örtlichen
 Entwicklungsprogrammen Mittel wirksamer zugeleitet werden können, gegebenenfalls auch über nichtstaatliche Organisationen.
@@ -2160,13 +2216,15 @@ zuzuleiten;
 
 b)
 
-bestehende Fonds und Finanzierungsmechanismen auf subregionaler und regionaler Ebene stärken.
+bestehende Fonds und Finanzierungsmechanismen auf subregionaler und
+regionaler Ebene stärken.
 
 2. Im Einklang mit den Artikeln 20 und 21 des Übereinkommens fördern diejenigen
 Vertragsparteien, die auch Mitglieder der Verwaltungsorgane einschlägiger regionaler und subregionaler Finanzierungsinstitutionen einschliesslich der Afrikanischen
 Entwicklungsbank und des Afrikanischen Entwicklungsfonds sind, Bemühungen mit
 dem Ziel, den Tätigkeiten derjenigen Institutionen, welche die Durchführung dieser
-Anlage voranbringen, den ihnen zustehenden Vorrang einzuräumen und ihnen gebührende Aufmerksamkeit zu widmen.
+Anlage voranbringen, den ihnen zustehenden Vorrang einzuräumen und ihnen
+gebührende Aufmerksamkeit zu widmen.
 
 41
 
@@ -2174,15 +2232,14 @@ Anlage voranbringen, den ihnen zustehenden Vorrang einzuräumen und ihnen gebüh
 
 Natur- und Heimatschutz
 
-3. Die Vertragsparteien straffen soweit wie möglich die Verfahren, mit denen Vertragsparteien, die betroffene afrikanische Länder sind, finanzielle Mittel zugeleitet
-werden.
+3. Die Vertragsparteien straffen soweit wie möglich die Verfahren, mit denen
+Vertragsparteien, die betroffene afrikanische Länder sind, finanzielle Mittel zugeleitet werden.
 Art. 16
 
 Technische Unterstützung und Zusammenarbeit
 
 Die Vertragsparteien verpflichten sich, im Einklang mit ihren jeweiligen Möglichkeiten die technische Unterstützung für Vertragsparteien, die afrikanische Länder
-sind, sowie die Zusammenarbeit mit diesen Ländern zu straffen, um die Wirksamkeit
-von Vorhaben und Programmen zu erhöhen, indem sie unter anderem
+sind, sowie die Zusammenarbeit mit diesen Ländern zu straffen, um die Wirksamkeit von Vorhaben und Programmen zu erhöhen, indem sie unter anderem
 a)
 
 die Kosten von Unterstützungsmassnahmen sowie von personeller und fachlicher Steuerung, insbesondere die Gemeinkosten, so begrenzen, dass sie auf
@@ -2204,11 +2261,11 @@ Art. 17
 Weitergabe, Erwerb und Anpassung umweltverträglicher
 Technologien sowie Zugang zu solchen Technologien
 
-Bei der Durchführung des Artikels 18 des Übereinkommens betreffend die Weitergabe, den Erwerb, die Anpassung und die Entwicklung von Technologien verpflichten sich die Vertragsparteien, denjenigen Vertragsparteien, die afrikanische
-Länder sind, Vorrang einzuräumen und, falls erforderlich, mit ihnen neue Formen
-der Partnerschaft und Zusammenarbeit zu entwickeln, um den Aufbau von Kapazitäten in den Bereichen wissenschaftliche Forschung und Entwicklung sowie
-Sammlung und Verbreitung von Informationen zu stärken mit dem Ziel, sie in die
-Lage zu versetzen, ihre Strategien zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen durchzuführen.
+Bei der Durchführung des Artikels 18 des Übereinkommens betreffend die Weitergabe, den Erwerb, die Anpassung und die Entwicklung von Technologien verpflichten sich die Vertragsparteien, denjenigen Vertragsparteien, die afrikanische Länder
+sind, Vorrang einzuräumen und, falls erforderlich, mit ihnen neue Formen der Partnerschaft und Zusammenarbeit zu entwickeln, um den Aufbau von Kapazitäten in
+den Bereichen wissenschaftliche Forschung und Entwicklung sowie Sammlung und
+Verbreitung von Informationen zu stärken mit dem Ziel, sie in die Lage zu versetzen, ihre Strategien zur Bekämpfung der Wüstenbildung und zur Milderung von
+Dürrefolgen durchzuführen.
 Art. 18
 
 Koordinierung und Partnerschaftsübereinkünfte
@@ -2217,9 +2274,9 @@ Koordinierung und Partnerschaftsübereinkünfte
 Aushandlung und Durchführung nationaler, subregionaler und regionaler Aktionsprogramme. Sie können gegebenenfalls andere Vertragsparteien sowie einschlägige
 zwischenstaatliche und nichtstaatliche Organisationen einbeziehen.
 2. Diese Koordinierung zielt darauf ab, sicherzustellen, dass die finanzielle und
-technische Zusammenarbeit mit dem Übereinkommen vereinbar ist, sowie die erforderliche Stetigkeit bei der Nutzung und Verwaltung von Mitteln zu gewährleisten.
+technische Zusammenarbeit mit dem Übereinkommen vereinbar ist, sowie die
+erforderliche Stetigkeit bei der Nutzung und Verwaltung von Mitteln zu gewährleisten.
 3. Vertragsparteien, die afrikanische Länder sind, leiten auf nationaler, subregionaler und regionaler Ebene Beratungsprozesse ein. Diese können
-
 42
 
 Bekämpfung der Wüstenbildung insbesondere in Afrika –
@@ -2269,20 +2326,21 @@ c)
 sie bemühen sich, zwischen Vertragsparteien, die afrikanische Länder sind,
 eine wirksame Kommunikation und Zusammenarbeit sicherzustellen.
 
-6. Die Teilnahme an den Beratungsgruppen steht gegebenenfalls Regierungen, interessierten Gruppen und Gebern, einschlägigen Organen, Fonds und Programmen
+6. Die Teilnahme an den Beratungsgruppen steht gegebenenfalls Regierungen,
+interessierten Gruppen und Gebern, einschlägigen Organen, Fonds und Programmen
 des Systems der Vereinten Nationen, einschlägigen subregionalen und regionalen
 Organisationen sowie Vertretern einschlägiger nichtstaatlicher Organisationen offen.
 Die Teilnehmer einer Beratungsgruppe bestimmen die Modalitäten der Verwaltung
 und der Arbeit ihrer Gruppe.
 7. Im Einklang mit Artikel 14 des Übereinkommens werden Vertragsparteien, die
 entwickelte Länder sind, ermutigt, aus eigenem Antrieb untereinander einen informellen Konsultations- und Koordinierungsprozess auf nationaler, subregionaler und
-regionaler Ebene zu entwickeln sowie auf Ersuchen einer Vertragspartei, die ein betroffenes afrikanisches Land ist, oder einer geeigneten subregionalen oder regionalen Organisation an einem nationalen, subregionalen oder regionalen Beratungsprozess teilzunehmen, der zum Ziel hat, den Unterstützungsbedarf zu bewerten und
+regionaler Ebene zu entwickeln sowie auf Ersuchen einer Vertragspartei, die ein
+betroffenes afrikanisches Land ist, oder einer geeigneten subregionalen oder regionalen Organisation an einem nationalen, subregionalen oder regionalen Beratungsprozess teilzunehmen, der zum Ziel hat, den Unterstützungsbedarf zu bewerten und
 darauf einzugehen, um die Durchführung des Aktionsprogramms zu erleichtern.
 
 43
 
 0.451.1
-
 Art. 19
 
 Natur- und Heimatschutz
@@ -2352,11 +2410,13 @@ zur Beanspruchung knapper Wasserressourcen führen;
 d)
 
 die bedeutenden Auswirkungen der Lage der Weltwirtschaft und sozialer
-Probleme, wie Armut, schlechter Gesundheits- und Ernährungszustand, ungesicherte Nahrungsmittelversorgung, Wanderungsbewegungen, Vertreibung und Bevölkerungsdynamik;
+Probleme, wie Armut, schlechter Gesundheits- und Ernährungszustand,
+ungesicherte Nahrungsmittelversorgung, Wanderungsbewegungen, Vertreibung und Bevölkerungsdynamik;
 
 e)
 
-ihre zunehmenden, aber immer noch unzureichenden Fähigkeiten und institutionellen Rahmenstrukturen zur Bewältigung nationaler Probleme der Wüstenbildung und Dürre;
+ihre zunehmenden, aber immer noch unzureichenden Fähigkeiten und institutionellen Rahmenstrukturen zur Bewältigung nationaler Probleme der
+Wüstenbildung und Dürre;
 
 f)
 
@@ -2368,8 +2428,8 @@ Art. 3
 
 Rahmen für nationale Aktionsprogramme
 
-1. Nationale Aktionsprogramme sind ein wesentlicher Bestandteil einer umfassenderen nationalen Politik der Vertragsparteien der Region, die betroffene Länder
-sind, für eine nachhaltige Entwicklung.
+1. Nationale Aktionsprogramme sind ein wesentlicher Bestandteil einer umfassenderen nationalen Politik der Vertragsparteien der Region, die betroffene Länder sind,
+für eine nachhaltige Entwicklung.
 
 45
 
@@ -2380,7 +2440,8 @@ Natur- und Heimatschutz
 2. Die Vertragsparteien, die betroffene Länder sind, entwickeln gegebenenfalls
 nationale Aktionsprogramme im Einklang mit den Artikeln 9–11 des Übereinkommens, wobei sie Artikel 10 Absatz 2 Buchstabe f besondere Aufmerksamkeit
 schenken. Auf Ersuchen der betreffenden Vertragspartei, die ein betroffenes Land
-ist, können gegebenenfalls zwei- und mehrseitige Kooperationsstellen in diesen Prozess einbezogen werden.
+ist, können gegebenenfalls zwei- und mehrseitige Kooperationsstellen in diesen
+Prozess einbezogen werden.
 Art. 4
 
 Nationale Aktionsprogramme
@@ -2424,7 +2485,8 @@ Verfahren und Eckwerte zur Bewertung der Durchführung ihrer Aktionsprogramme en
 
 g)
 
-die integrierte Bewirtschaftung von Einzugsgebieten, die Erhaltung von Bodenressourcen sowie die Verbesserung und wirksame Nutzung der Wasserressourcen fördern;
+die integrierte Bewirtschaftung von Einzugsgebieten, die Erhaltung von
+Bodenressourcen sowie die Verbesserung und wirksame Nutzung der Wasserressourcen fördern;
 
 h)
 
@@ -2453,18 +2515,20 @@ Art. 5
 Subregionale und gemeinsame Aktionsprogramme
 
 1. Im Einklang mit Artikel 11 des Übereinkommens können Vertragsparteien in
-Asien, die betroffene Länder sind, vereinbaren, gegebenenfalls andere Vertragsparteien zu konsultieren und mit ihnen zusammenzuarbeiten, um subregionale beziehungsweise gemeinsame Aktionsprogramme zur Ergänzung der nationalen Aktionsprogramme und zu ihrer wirksameren Durchführung auszuarbeiten und durchzuführen. In jedem Fall können die betreffenden Vertragsparteien vereinbaren,
-subregionale, einschliesslich zweiseitiger oder nationaler Organisationen, oder
-Fachinstitutionen mit Aufgaben zu betrauen, die mit der Ausarbeitung, Koordinierung und Durchführung von Programmen zusammenhängen. Solche Organisationen
-oder Institutionen können auch als Zentren für die Förderung und Koordinierung
-von Massnahmen nach den Artikeln 16–18 des Übereinkommens dienen.
+Asien, die betroffene Länder sind, vereinbaren, gegebenenfalls andere Vertragsparteien zu konsultieren und mit ihnen zusammenzuarbeiten, um subregionale
+beziehungsweise gemeinsame Aktionsprogramme zur Ergänzung der nationalen
+Aktionsprogramme und zu ihrer wirksameren Durchführung auszuarbeiten und
+durchzuführen. In jedem Fall können die betreffenden Vertragsparteien vereinbaren,
+subregionale, einschliesslich zweiseitiger oder nationaler Organisationen, oder Fachinstitutionen mit Aufgaben zu betrauen, die mit der Ausarbeitung, Koordinierung
+und Durchführung von Programmen zusammenhängen. Solche Organisationen oder
+Institutionen können auch als Zentren für die Förderung und Koordinierung von
+Massnahmen nach den Artikeln 16–18 des Übereinkommens dienen.
 2. Bei der Ausarbeitung und Durchführung subregionaler oder gemeinsamer Aktionsprogramme werden die Vertragsparteien der Region, die betroffene Länder sind,
 gegebenenfalls unter anderem wie folgt tätig:
 a)
 
-Sie bestimmen in Zusammenarbeit mit nationalen Institutionen Schwerpunkte im Zusammenhang mit der Bekämpfung der Wüstenbildung und der
-Milderung von Dürrefolgen, denen durch solche Programme besser Rechnung getragen werden kann, sowie einschlägige Tätigkeiten, die durch sie
-wirksam durchgeführt werden könnten;
+Sie bestimmen in Zusammenarbeit mit nationalen Institutionen Schwerpunkte im Zusammenhang mit der Bekämpfung der Wüstenbildung und der Milderung von Dürrefolgen, denen durch solche Programme besser Rechnung
+getragen werden kann, sowie einschlägige Tätigkeiten, die durch sie wirksam durchgeführt werden könnten;
 
 b)
 
@@ -2482,14 +2546,13 @@ d)
 sie arbeiten in Fällen, in denen internationale Zusammenarbeit, einschliesslich finanzieller und technischer Mittel, eine Rolle spielt, im Geist der Partnerschaft geeignete zwei- und/oder mehrseitige Regelungen zur Unterstützung der Programme aus.
 
 3. Subregionale oder gemeinsame Aktionsprogramme können vereinbarte gemeinsame Programme für die nachhaltige Bewirtschaftung grenzüberschreitender natürlicher Ressourcen bezüglich der Wüstenbildung, Schwerpunkte betreffend die Koordinierung sowie andere Tätigkeiten in den Bereichen Aufbau von Kapazitäten,
-
-47
+wissenschaftliche und technische Zusammenarbeit, insbesondere Dürrefrühwarn47
 
 0.451.1
 
 Natur- und Heimatschutz
 
-wissenschaftliche und technische Zusammenarbeit, insbesondere Dürrefrühwarnsysteme und Weitergabe von Informationen, sowie Mittel zur Stärkung der einschlägigen subregionalen und sonstigen Organisationen oder Institutionen umfassen.
+systeme und Weitergabe von Informationen, sowie Mittel zur Stärkung der einschlägigen subregionalen und sonstigen Organisationen oder Institutionen umfassen.
 Art. 6
 
 Regionale Tätigkeiten
@@ -2585,10 +2648,10 @@ Folgemassnahmen und der Bewertung der Durchführung von Aktionsprogrammen.
 2. Durch die nach Artikel 4 Absatz 1 Buchstabe a benannten geeigneten Stellen
 können Vertragsparteien, die betroffene Länder sind, und andere Vertragsparteien
 der Region einander auch gegebenenfalls in bezug auf die nationalen, subregionalen
-und gemeinsamen Aktionsprogramme konsultieren und diese koordinieren. Sie können gegebenenfalls andere Vertragsparteien sowie einschlägige zwischenstaatliche
-und nichtstaatliche Organisationen in diesen Prozess einbeziehen. Diese Koordinierung ist unter anderem darauf ausgerichtet, über Möglichkeiten der internationalen
-Zusammenarbeit in Übereinstimmung mit den Artikeln 20 und 21 des Übereinkommens Einvernehmen zu erzielen, die technische Zusammenarbeit zu verstärken und
-Mittel so zu verteilen, dass sie wirksam genutzt werden.
+und gemeinsamen Aktionsprogramme konsultieren und diese koordinieren. Sie
+können gegebenenfalls andere Vertragsparteien sowie einschlägige zwischenstaatliche und nichtstaatliche Organisationen in diesen Prozess einbeziehen. Diese Koordinierung ist unter anderem darauf ausgerichtet, über Möglichkeiten der internationalen Zusammenarbeit in Übereinstimmung mit den Artikeln 20 und 21 des
+Übereinkommens Einvernehmen zu erzielen, die technische Zusammenarbeit zu
+verstärken und Mittel so zu verteilen, dass sie wirksam genutzt werden.
 3. Vertragsparteien der Region, die betroffene Länder sind, halten in regelmässigen
 Abständen Koordinierungssitzungen ab, und das Ständige Sekretariat kann auf ihr
 Ersuchen nach Artikel 23 des Übereinkommens die Einberufung solcher Koordinierungssitzungen erleichtern, indem es
@@ -2604,8 +2667,7 @@ einschlägigen zwei- und mehrseitigen Stellen Informationen über Koordinierungs
 
 c)
 
-sonstige Informationen zur Verfügung stellt, die für die Einleitung oder
-Verbesserung von Koordinierungsprozessen von Bedeutung sind.
+sonstige Informationen zur Verfügung stellt, die für die Einleitung oder Verbesserung von Koordinierungsprozessen von Bedeutung sind.
 
 49
 
@@ -2643,10 +2705,7 @@ zu den bedeutendsten der Welt gehören;
 b)
 
 den häufigen Einsatz von mit einer nachhaltigen Entwicklung nicht zu vereinbarenden Verfahrensweisen in betroffenen Gebieten infolge vielschichtiger Wechselwirkungen zwischen physikalischen, biologischen, politischen,
-sozialen, kulturellen und wirtschaftlichen Faktoren, einschliesslich weltwirtschaftlicher Faktoren wie Auslandsverschuldung, sich verschlechternde
-Austauschverhältnisse und Handelspraktiken, die sich auf die Märkte für
-land- und forstwirtschaftliche Erzeugnisse sowie für Fischereierzeugnisse
-auswirken;
+sozialen, kulturellen und wirtschaftlichen Faktoren, einschliesslich weltwirtschaftlicher Faktoren wie Auslandsverschuldung, sich verschlechternde Austauschverhältnisse und Handelspraktiken, die sich auf die Märkte für landund forstwirtschaftliche Erzeugnisse sowie für Fischereierzeugnisse auswirken;
 
 c)
 
@@ -2669,8 +2728,8 @@ Aktionsprogramme
 1. Vertragsparteien der Region, die betroffene Länder sind, arbeiten in Übereinstimmung mit dem Übereinkommen, insbesondere dessen Artikeln 9–11, sowie im
 Einklang mit ihrer nationalen Entwicklungspolitik als wesentlichem Bestandteil
 ihrer nationalen Politik für eine nachhaltige Entwicklung nationale Aktionsprogramme zur Bekämpfung der Wüstenbildung und zur Milderung von Dürrefolgen
-aus beziehungsweise führen sie durch. Subregionale und regionale Programme können im Einklang mit den Erfordernissen der Region ausgearbeitet und durchgeführt
-werden.
+aus beziehungsweise führen sie durch. Subregionale und regionale Programme
+können im Einklang mit den Erfordernissen der Region ausgearbeitet und durchgeführt werden.
 2. Bei der Ausarbeitung ihrer nationalen Aktionsprogramme widmen Vertragsparteien der Region, die betroffene Länder sind, Artikel 10 Absatz 2 Buchstabe f des
 Übereinkommens besondere Aufmerksamkeit.
 Art. 4
@@ -2690,7 +2749,8 @@ Beseitigung der Armut und Verbesserung der Lebensqualität;
 
 c)
 
-Sicherung der Nahrungsmittelversorgung und nachhaltige Entwicklung sowie Leitung von Tätigkeiten in den Bereichen Landbau, Vieh- und Forstwirtschaft sowie von sektorübergreifenden Tätigkeiten;
+Sicherung der Nahrungsmittelversorgung und nachhaltige Entwicklung
+sowie Leitung von Tätigkeiten in den Bereichen Landbau, Vieh- und Forstwirtschaft sowie von sektorübergreifenden Tätigkeiten;
 
 d)
 
@@ -2730,7 +2790,8 @@ Natur- und Heimatschutz
 
 k)
 
-Prüfung demographischer Aspekte, die mit Wüstenbildung und Dürre zusammenhängen;
+Prüfung demographischer Aspekte, die mit Wüstenbildung und Dürre
+zusammenhängen;
 
 l)
 
@@ -2749,8 +2810,9 @@ in Artikel 7 vorgesehenen Koordinierungsmechanismus einzeln oder gemeinsam wie
 folgt tätig:
 a)
 
-Sie fördern die Stärkung von Netzen für die technische Zusammenarbeit sowie von nationalen, subregionalen und regionalen Informationssystemen und
-gegebenenfalls deren Eingliederung in weltweite Informationsbörsen;
+Sie fördern die Stärkung von Netzen für die technische Zusammenarbeit
+sowie von nationalen, subregionalen und regionalen Informationssystemen
+und gegebenenfalls deren Eingliederung in weltweite Informationsbörsen;
 
 b)
 
@@ -2831,7 +2893,8 @@ Ersuchen nach Artikel 23 des Übereinkommens die Einberufung solcher Koordinieru
 a)
 
 in Fragen der Festlegung wirksamer Koordinierungsregelungen auf der
-Grundlage der Erfahrungen mit anderen derartigen Regelungen beratend tätig wird;
+Grundlage der Erfahrungen mit anderen derartigen Regelungen beratend
+tätig wird;
 
 b)
 
@@ -2839,8 +2902,7 @@ einschlägigen zwei- und mehrseitigen Stellen Informationen über Koordinierungs
 
 c)
 
-sonstige Informationen zur Verfügung stellt, die für die Einleitung oder
-Verbesserung von Koordinierungsprozessen von Bedeutung sind.
+sonstige Informationen zur Verfügung stellt, die für die Einleitung oder Verbesserung von Koordinierungsprozessen von Bedeutung sind.
 
 53
 
@@ -2869,7 +2931,8 @@ ergiebige Regenfälle;
 
 b)
 
-schlechte, erosionsanfällige Böden, die durch Oberflächenverkrustung gefährdet sind;
+schlechte, erosionsanfällige Böden, die durch Oberflächenverkrustung
+gefährdet sind;
 
 c)
 
@@ -2882,8 +2945,7 @@ umfangreiche Verluste an Waldbestand aufgrund häufiger Waldbrände;
 e)
 
 Krisen in der traditionellen Landwirtschaft in Verbindung mit Landflucht
-und einer Verschlechterung der Strukturen zum Schutz von Boden und
-Wasser,
+und einer Verschlechterung der Strukturen zum Schutz von Boden und Wasser,
 
 f)
 
@@ -2892,9 +2954,8 @@ und Erschöpfung wasserführender Schichten;
 
 g)
 
-Konzentration der Wirtschaftstätigkeit in Küstengebieten infolge des
-Wachstums von Städten, gewerblicher Tätigkeiten, des Fremdenverkehrs
-und der Bewässerungslandwirtschaft.
+Konzentration der Wirtschaftstätigkeit in Küstengebieten infolge des Wachstums von Städten, gewerblicher Tätigkeiten, des Fremdenverkehrs und der
+Bewässerungslandwirtschaft.
 
 Art. 3
 
@@ -2937,12 +2998,14 @@ Durchführung ihres Programms verantwortlich sind;
 
 b)
 
-sie bezieht betroffene Bevölkerungsgruppen, einschliesslich örtlicher Gemeinschaften, in die Ausarbeitung, Koordinierung und Durchführung des
+sie bezieht betroffene Bevölkerungsgruppen, einschliesslich örtlicher
+Gemeinschaften, in die Ausarbeitung, Koordinierung und Durchführung des
 Programms durch Beratungen auf örtlicher Ebene unter Mitwirkung örtlicher Behörden und einschlägiger nichtstaatlicher Organisationen ein;
 
 c)
 
-sie untersucht den Zustand der Umwelt in betroffenen Gebieten, um die Ursachen und Folgen der Wüstenbildung zu beurteilen und Schwerpunktbereiche für ihr Vorgehen festzulegen;
+sie untersucht den Zustand der Umwelt in betroffenen Gebieten, um die
+Ursachen und Folgen der Wüstenbildung zu beurteilen und Schwerpunktbereiche für ihr Vorgehen festzulegen;
 
 d)
 
@@ -3002,8 +3065,10 @@ Art. 7
 Subregionale, regionale und gemeinsame Aktionsprogramme
 
 1. Die Vertragsparteien der Region, die betroffene Länder sind, können im Einklang
-mit Artikel 11 des Übereinkommens subregionale und/oder regionale Aktionsprogramme zur Ergänzung nationaler Aktionsprogramme und zur Erhöhung ihrer Wirksamkeit ausarbeiten und durchführen. Zwei oder mehr Vertragsparteien der Region,
-die betroffene Länder sind, können ebenso vereinbaren, ein gemeinsames Aktionsprogramm auszuarbeiten.
+mit Artikel 11 des Übereinkommens subregionale und/oder regionale Aktionsprogramme zur Ergänzung nationaler Aktionsprogramme und zur Erhöhung ihrer
+Wirksamkeit ausarbeiten und durchführen. Zwei oder mehr Vertragsparteien der
+Region, die betroffene Länder sind, können ebenso vereinbaren, ein gemeinsames
+Aktionsprogramm auszuarbeiten.
 2. Die Artikel 5 und 6 gelten für die Ausarbeitung und Durchführung subregionaler,
 regionaler und gemeinsamer Aktionsprogramme entsprechend. Ausserdem können
 solche Programme die Durchführung von Forschungs- und Entwicklungstätigkeiten
@@ -3013,8 +3078,8 @@ Länder sind, gegebenenfalls wie folgt tätig:
 a)
 
 Sie bestimmen in Zusammenarbeit mit nationalen Institutionen nationale
-Ziele bezüglich der Wüstenbildung, die durch solche Programme besser erreicht werden können, sowie einschlägige Tätigkeiten, die durch sie wirksam
-durchgeführt werden könnten;
+Ziele bezüglich der Wüstenbildung, die durch solche Programme besser
+erreicht werden können, sowie einschlägige Tätigkeiten, die durch sie wirksam durchgeführt werden könnten;
 
 b)
 
@@ -3032,9 +3097,11 @@ Art. 8
 Koordinierung subregionaler, regionaler und gemeinsamer
 Aktionsprogramme
 
-Die Vertragsparteien, die betroffene Länder sind und die ein subregionales, regionales oder gemeinsames Aktionsprogramm ausarbeiten, können einen Koordinierungsausschuss einsetzen, der sich aus Vertretern jeder Vertragspartei, die ein betroffenes Land ist, zusammensetzt und die Aufgabe hat, Fortschritte bei der Bekämpfung der Wüstenbildung zu überprüfen, nationale Aktionsprogramme aufeinander abzustimmen, in den verschiedenen Phasen der Ausarbeitung und Durchführung des subregionalen, regionalen oder gemeinsamen Aktionsprogramms Empfehlungen abzugeben und im Einklang mit den Artikeln 16–19 des Übereinkommens
-als Zentrum für die Förderung und Koordinierung der technischen Zusammenarbeit
-zu dienen,
+Die Vertragsparteien, die betroffene Länder sind und die ein subregionales, regionales oder gemeinsames Aktionsprogramm ausarbeiten, können einen Koordinierungsausschuss einsetzen, der sich aus Vertretern jeder Vertragspartei, die ein betroffenes
+Land ist, zusammensetzt und die Aufgabe hat, Fortschritte bei der Bekämpfung der
+Wüstenbildung zu überprüfen, nationale Aktionsprogramme aufeinander abzustimmen, in den verschiedenen Phasen der Ausarbeitung und Durchführung des subregionalen, regionalen oder gemeinsamen Aktionsprogramms Empfehlungen
+abzugeben und im Einklang mit den Artikeln 16–19 des Übereinkommens als Zentrum für die Förderung und Koordinierung der technischen Zusammenarbeit zu
+dienen,
 
 56
 
@@ -3047,16 +3114,16 @@ Art. 9
 
 Begrenzung des Anspruchs auf finanzielle Unterstützung
 
-Bei der Durchführung nationaler, subregionaler, regionaler und gemeinsamer
-Aktionsprogramme können Vertragsparteien der Region, die betroffene entwickelte
+Bei der Durchführung nationaler, subregionaler, regionaler und gemeinsamer Aktionsprogramme können Vertragsparteien der Region, die betroffene entwickelte
 Länder sind, keine finanzielle Unterstützung im Rahmen dieses Übereinkommens in
 Anspruch nehmen.
 Art. 10
 
 Koordinierung mit anderen Subregionen und Regionen
 
-Subregionale, regionale und gemeinsame Aktionsprogramme in der Region nördliches, Mittelmeer können in Verbindung mit denen anderer Subregionen oder Regionen, insbesondere mit denen der Subregion nördliches Afrika, ausgearbeitet und
-durchgeführt werden.
+Subregionale, regionale und gemeinsame Aktionsprogramme in der Region nördliches, Mittelmeer können in Verbindung mit denen anderer Subregionen oder
+Regionen, insbesondere mit denen der Subregion nördliches Afrika, ausgearbeitet
+und durchgeführt werden.
 
 57
 
@@ -3064,13 +3131,13 @@ durchgeführt werden.
 
 Natur- und Heimatschutz
 
-Geltungsbereich des Übereinkommens am 6. Januar 2003
+Geltungsbereich am 2. September 20076
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -3093,28 +3160,25 @@ Belarus
 Belgien
 Belize
 Benin
+Bhutan
 Bolivien
-Botswana
+Bosnien und Herzegowina
+Botsuana
 Brasilien
 Brunei
 Bulgarien
 Burkina Faso
 Burundi
+Chile
 China
 Cook-Inseln
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Dänemark
 Deutschland
+Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
-EG / EWG / EU*
-El Salvador
-Eritrea
-Fidschi
-Finnland
-Frankreich
 
 1. November 1995 B
 7. Juli
@@ -3156,8 +3220,12 @@ Frankreich
 1998 B
 29. August
 1996
+20. August
+2003 B
 1. August
 1996
+26. August
+2002 B
 11. September 1996
 25. Juni
 1997
@@ -3168,6 +3236,7 @@ Frankreich
 1996
 6. Januar
 1997
+11. November 1997
 18. Februar
 1997
 21. August
@@ -3179,20 +3248,9 @@ Frankreich
 22. Dezember 1995
 10. Juli
 1996
+8. Dezember 1997 B
 26. Juni
 1997 B
-12. Juni
-1997
-6. September 1995
-26. März
-1998
-27. Juni
-1997 B
-14. August
-1996
-26. August
-1998 B
-20. September 1995
 12. Juni
 1997
 
@@ -3201,7 +3259,8 @@ Frankreich
 26. Juli
 2000
 26. Dezember 1996
-13. Oktober 2002
+13. Oktober
+2002
 28. September 1997
 4. September 1997
 25. September 1997
@@ -3214,15 +3273,19 @@ Frankreich
 2000
 8. Februar
 2001
-12. Oktober 1997
+12. Oktober
+1997
 26. Dezember 1996
 12. August
 1997
 27. November 2001
 28. September 1997
-21. Oktober 1998
+21. Oktober
+1998
 26. Dezember 1996
+18. November 2003
 26. Dezember 1996
+24. November 2002
 26. Dezember 1996
 23. September 1997
 4. März
@@ -3232,6 +3295,8 @@ Frankreich
 26. Dezember 1996
 6. April
 1997
+9. März
+1998
 19. Mai
 1997
 19. November 1998
@@ -3241,18 +3306,17 @@ Frankreich
 1997
 26. Dezember 1996
 26. Dezember 1996
+8. März
+1998
 24. September 1997
 10. September 1997
-26. Dezember 1996
-24. Juni
-1998
-25. September 1997
-26. Dezember 1996
-24. November 1998
-26. Dezember 1996
-10. September 1997
+
+6
 
 58
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.451.1
 
@@ -3264,8 +3328,16 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Ecuador
+El Salvador
+Eritrea
+Europäische Gemeinschaft
+(EG/EU/EWG)*
+Fidschi
+Finnland
+Frankreich
 Gabun
 Gambia
 Georgien
@@ -3285,13 +3357,14 @@ Irland
 Island
 Israel
 Italien
+Jamaika
 Japan
 Jemen
 Jordanien
 Kambodscha
 Kamerun
 Kanada
-Kapverden
+Kap Verde
 Kasachstan
 Katar
 Kenia
@@ -3301,16 +3374,24 @@ Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
-Kuba
-Kuwait*
-Laos
-Lesotho
-Lettland
-Libanon
-Liberia
 
+6. September 1995
+27. Juni
+1997 B
+14. August
+1996
+
+26. Dezember 1996
+25. September 1997
+26. Dezember 1996
+
+26. März
+1998
+26. August
+1998 B
+20. September 1995
+12. Juni
+1997
 6. September 1996 B
 11. Juni
 1996
@@ -3344,6 +3425,7 @@ Liberia
 1996
 23. Juni
 1997
+12. November 1997 B
 11. September 1998
 14. Januar
 1997 B
@@ -3371,26 +3453,16 @@ Liberia
 12. Juli
 1999
 12. September 1997
-17. August
-1999
-6. Oktober
-2000
-13. März
-1997
-27. Juni
-1997
-20. September 1996
-12. September 1995
-21. Oktober
-2002 B
-16. Mai
-1996
-2. März
-1998 B
 
+24. Juni
+1998
+24. November 1998
+26. Dezember 1996
+10. September 1997
 26. Dezember 1996
 26. Dezember 1996
-21. Oktober 1999
+21. Oktober
+1999
 27. März
 1997
 26. August
@@ -3408,10 +3480,13 @@ Liberia
 29. November 1998
 28. Juli
 1997
-29. Oktober 1997
+29. Oktober
+1997
 1. September 1997
 26. Dezember 1996
 21. September 1997
+10. März
+1998
 10. Dezember 1998
 14. April
 1997
@@ -3422,7 +3497,8 @@ Liberia
 1997
 26. Dezember 1996
 26. Dezember 1996
-7. Oktober 1997
+7. Oktober
+1997
 13. Juni
 1999
 22. September 1997
@@ -3431,22 +3507,9 @@ Liberia
 6. September 1999
 1. Juni
 1998
-10. Oktober 1999
+10. Oktober
+1999
 11. Dezember 1997
-15. November 1999
-4. Januar
-2001
-11. Juni
-1997
-25. September 1997
-26. Dezember 1996
-26. Dezember 1996
-19. Januar
-2003
-26. Dezember 1996
-31. Mai
-1998
-
 59
 
 0.451.1
@@ -3458,10 +3521,21 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Kuba
+Kuwait*
+Laos
+Lesotho
+Lettland
+Libanon
+Liberia
 Libyen
 Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Malawi
@@ -3479,6 +3553,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -3493,22 +3568,29 @@ Niue
 Norwegen
 Oman
 Österreich*
-Pakistan
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Salomon-Inseln
 
+29. Dezember 2003 B
+17. August
+1999
+6. Oktober
+2000
+13. März
+1997
+27. Juni
+1997
+20. September 1996
+12. September 1995
+21. Oktober
+2002 B
+16. Mai
+1996
+2. März
+1998 B
 22. Juli
 1996
 29. Dezember 1999 B
+25. Juli
+2003 B
 4. Februar
 1997
 25. Juni
@@ -3540,6 +3622,8 @@ Salomon-Inseln
 5. März
 1999 B
 3. September 1996
+4. Juni
+2007 B
 13. März
 1997
 2. Januar
@@ -3566,37 +3650,35 @@ Salomon-Inseln
 1996 B
 2. Juni
 1997 B
-24. Februar
-1997
-15. Juni
-1999 B
-4. April
-1996
-6. Dezember 2000 B
-15. Januar
-1997
-9. November 1995
-10. Februar
-2000
-14. November 2001 B
-1. April
-1996
-22. Oktober
-1998
-19. August
-1998 B
-16. April
-1999 B
 
+28. März
+2004
+15. November 1999
+4. Januar
+2001
+11. Juni
+1997
+25. September 1997
+26. Dezember 1996
+26. Dezember 1996
+19. Januar
+2003
+26. Dezember 1996
+31. Mai
+1998
 26. Dezember 1996
 28. März
 2000
+23. Oktober
+2003
 5. Mai
 1997
 23. September 1997
 26. Dezember 1996
 23. September 1997
-2. Dezember 2002
+
+60
+
 26. Dezember 1996
 30. April
 1998
@@ -3615,6 +3697,7 @@ Salomon-Inseln
 3. Juni
 1999
 26. Dezember 1996
+2. September 2007
 11. Juni
 1997
 2. April
@@ -3624,38 +3707,17 @@ Salomon-Inseln
 21. Dezember 1998
 13. Januar
 1997
-6. Dezember 2000
 18. Mai
 1998
 26. Dezember 1996
 26. Dezember 1996
-6. Oktober 1997
+6. Oktober
+1997
 12. November 1998
 26. Dezember 1996
 26. Dezember 1996
 31. August
 1997
-25. Mai
-1997
-13. September 1999
-26. Dezember 1996
-6. März
-2001
-15. April
-1997
-26. Dezember 1996
-10. Mai
-2000
-12. Februar
-2002
-26. Dezember 1996
-20. Januar
-1999
-17. November 1998
-15. Juli
-1999
-
-60
 
 0.451.1
 
@@ -3667,12 +3729,25 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Pakistan
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Salomoninseln
 Sambia
 Samoa
 San Marino
-Sao Tome und Principe
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -3697,30 +3772,40 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
-Turkmenistan
-Tuvalu
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Vanuatu
-Venezuela
 
+24. Februar
+1997
+15. Juni
+1999 B
+4. April
+1996
+6. Dezember 2000 B
+15. Januar
+1997
+9. November 1995
+10. Februar
+2000
+14. November 2001 B
+1. April
+1996
+22. Oktober
+1998
+19. August
+1998 B
+29. Mai
+2003 B
+16. April
+1999 B
 19. September 1996
 21. August
 1998 B
 23. Juli
 1999 B
 8. Juli
-1998 B
+1998
 25. Juni
 1997 B
 12. Dezember 1995
@@ -3763,9 +3848,112 @@ Venezuela
 1997
 7. März
 2001 B
+20. August
+2003 B
 4. Oktober
 1995
 25. September 1998 B
+
+25. Mai
+1997
+13. September 1999
+26. Dezember 1996
+6. März
+2001
+15. April
+1997
+26. Dezember 1996
+10. Mai
+2000
+12. Februar
+2002
+26. Dezember 1996
+20. Januar
+1999
+17. November 1998
+27. August
+2003
+15. Juli
+1999
+26. Dezember 1996
+19. November 1998
+21. Oktober
+1999
+6. Oktober
+1998
+23. September 1997
+26. Dezember 1996
+26. Dezember 1996
+26. Dezember 1996
+24. September 1997
+24. Dezember 1997
+22. Dezember 1997
+25. Juli
+1999
+7. April
+2002
+26. September 2001
+22. Oktober
+2002
+26. Dezember 1996
+9. März
+1999
+28. September 1997
+30. September 1997
+14. Juni
+1998
+29. Dezember 1997
+26. Dezember 1996
+30. August
+2000
+5. Januar
+1997
+8. September 1997
+14. Oktober
+1997
+17. September 1997
+5. Juni
+2001
+18. November 2003
+26. Dezember 1996
+24. Dezember 1998
+61
+
+0.451.1
+
+Natur- und Heimatschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Vereinigtes Königreich
+Britische Jungferninseln
+Montserrat
+St. Helena (mit Ascension)
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
 8. Juni
 2000 B
 27. September 1996
@@ -3791,85 +3979,6 @@ Venezuela
 1999
 29. Juni
 1998 B
-
-26. Dezember 1996
-19. November 1998
-21. Oktober 1999
-6. Oktober 1998
-23. September 1997
-26. Dezember 1996
-26. Dezember 1996
-26. Dezember 1996
-24. September 1997
-24. Dezember 1997
-22. Dezember 1997
-25. Juli
-1999
-7. April
-2002
-26. September 2001
-22. Oktober 2002
-26. Dezember 1996
-9. März
-1999
-28. September 1997
-30. September 1997
-14. Juni
-1998
-29. Dezember 1997
-26. Dezember 1996
-30. August
-2000
-5. Januar
-1997
-8. September 1997
-14. Oktober 1997
-17. September 1997
-5. Juni
-2001
-26. Dezember 1996
-24. Dezember 1998
-6. September 2000
-26. Dezember 1996
-24. April
-2000
-26. Dezember 1996
-29. Juni
-1998
-26. Dezember 1996
-13. Dezember 1998
-23. September 1997
-25. November 2002
-11. Oktober 1999
-18. Mai
-1999
-26. Dezember 1996
-8. November 1999
-27. September 1998
-
-61
-
-0.451.1
-
-Natur- und Heimatschutz
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Britische Jungferninseln
-Montserrat
-St. Helena (mit Ascension)
-Vietnam
-Zentralafrikanische Republik
-Zypern
-
 21. Oktober
 1998 B
 17. November 2000
@@ -3886,6 +3995,24 @@ Zypern
 29. März
 2000 B
 
+6. September 2000
+26. Dezember 1996
+24. April
+2000
+26. Dezember 1996
+29. Juni
+1998
+26. Dezember 1996
+13. Dezember 1998
+23. September 1997
+25. November 2002
+11. Oktober
+1999
+18. Mai
+1999
+26. Dezember 1996
+8. November 1999
+27. September 1998
 19. Januar
 1999
 15. Februar
@@ -3923,14 +4050,6 @@ Die Republik Guatemala erklärt, dass sie in bezug auf jede Streitigkeit über d
 Auslegung oder Anwendung des Übereinkommens, ein Schiedsverfahren nach
 einem Verfahren, das von der Konferenz der Vertragsparteien so bald wie möglich
 in einer Anlage beschlossen wird, als Mittel der Streitbeilegung gegenüber jeder
-Vertragspartei, welche dieselbe Verpflichtung übernimmt als obligatorisch anerkennt. Diese Erklärung bleibt in Kraft bis zum Ablauf von drei Monaten nach Hinterlegung einer schriftlichen Rücknahmenotifikation beim Verwahrer.
-Europäische Gemeinschaft
-Im Einklang mit dem Vertrag zur Gründung der Europäischen Wirtschaftsgemeinschaft, geändert durch die Einheitliche Europäische Akte und den Vertrag über die
-Europäische Union, liegt es in der Zuständigkeit der Gemeinschaft, Massnahmen
-bezüglich des Umweltschutzes und insbesondere zur Bekämpfung der Wüstenbildung zu ergreifen. Die Gemeinschaft ist auch für den Bereich der Landwirtschaft zuständig. Sie ist befugt, internationale Übereinkünfte über solche Angelegenheiten
-sowie über den Bereich der Entwicklungszusammenarbeit zu unterzeichnen. Sie
-geniesst ausschliessliche Zuständigkeit im Bereich des Handels. Die nachstehend
-
 62
 
 Bekämpfung der Wüstenbildung insbesondere in Afrika –
@@ -3938,13 +4057,19 @@ Bekämpfung der Wüstenbildung insbesondere in Afrika –
 
 0.451.1
 
+Vertragspartei, welche dieselbe Verpflichtung übernimmt als obligatorisch anerkennt. Diese Erklärung bleibt in Kraft bis zum Ablauf von drei Monaten nach Hinterlegung einer schriftlichen Rücknahmenotifikation beim Verwahrer.
+Europäische Gemeinschaft
+Im Einklang mit dem Vertrag zur Gründung der Europäischen Wirtschaftsgemeinschaft, geändert durch die Einheitliche Europäische Akte und den Vertrag über die
+Europäische Union, liegt es in der Zuständigkeit der Gemeinschaft, Massnahmen
+bezüglich des Umweltschutzes und insbesondere zur Bekämpfung der Wüstenbildung zu ergreifen. Die Gemeinschaft ist auch für den Bereich der Landwirtschaft
+zuständig. Sie ist befugt, internationale Übereinkünfte über solche Angelegenheiten
+sowie über den Bereich der Entwicklungszusammenarbeit zu unterzeichnen. Sie
+geniesst ausschliessliche Zuständigkeit im Bereich des Handels. Die nachstehend
 genannten Rechtsakte und Programme der Gemeinschaft sind beispielhaft für die
 Zuständigkeitsbereiche der Gemeinschaft.
 Die Gemeinschaft wird zukünftig in der Lage sein, durch die Annahme von Rechtsakten oder Massnahmen der Zusammenarbeit, die eigens auf die Bekämpfung der
 Wüstenbildung zugeschnitten sind, zusätzliche Verantwortung zu übernehmen.
-
-Liste der Rechtsakte und Aktionen der Gemeinschaft im Bereich der
-Bekämpfung der Wüstenbildung
+Liste der Rechtsakte und Aktionen der Gemeinschaft im Bereich der Bekämpfung der Wüstenbildung
 Allgemeine Instrumente
 Entschliessung des Rates und der im Rat vereinigten Vertreter der Regierungen
 der Mitgliedstaaten vom 1. Februar 1993 über ein Gemeinschaftsprogramm für
@@ -3961,7 +4086,15 @@ und technische Hilfe zugunsten der Entwicklungsländer Asiens und Lateinamerikas
 sowie über die wirtschaftliche Zusammenarbeit mit diesen Ländern (ABl. L 52 vom
 27.2.1992, S. 1)
 Verordnung (EWG) Nr. 1762/92 des Rates vom 29. Juni 1992 zur Durchführung der
-zwischen der Gemeinschaft und den Drittländern des Mittelmeerraums geschlossenen Protokolle über die finanzielle und technische Zusammenarbeit (ABl. L 181
+zwischen der Gemeinschaft und den Drittländern des Mittelmeerraums geschlosse-
+
+63
+
+0.451.1
+
+Natur- und Heimatschutz
+
+nen Protokolle über die finanzielle und technische Zusammenarbeit (ABl. L 181
 vom 1.7.1992, S. 1)
 Verordnung (EWG) Nr. 1763/92 des Rates vom 29. Juni 1992 über die finanzielle
 Zusammenarbeit mit allen Drittländern im Mittelmeerraum (ABl. L 181 vom
@@ -3972,12 +4105,6 @@ Verordnung (EG) Nr. 1164/94 des Rates vom 16. Mai 1994 zur Errichtung des
 Kohäsionsfonds (ABl. L 130 vom 25.5.1994, S. 1)
 Verordnung (EG) Nr. 3062/95 des Rates vom 20. Dezember 1995 über Massnahmen
 im Bereich der Tropenwälder (ABl. L 327 vom 30.12.1995, S. 9)
-63
-
-0.451.1
-
-Natur- und Heimatschutz
-
 Beschluss des Rates und der Kommission vom 25. Februar 1991 über den Abschluss
 des Vierten AKP-EWG-Abkommens. Beschluss 91/400/EGKS, EWG (ABl. L 229
 vom 17.8.1991, S. 1)
@@ -3988,7 +4115,8 @@ vom 21.5.1994, S. 3)
 Verordnung (EG) Nr. 722/97 des Rates vom 22. April 1997 über Umweltaktionen in
 den Entwicklungsländern unter Berücksichtigung der Erfordernisse der nachhaltigen
 Entwicklung (ABl. L 108 vom 25.4.1997, S. 1)
-Verordnung (EWG) Nr. 1118/88 des Rates vom 25. April 1988 über eine gemeinsame Sondermassnahme zur Förderung der landwirtschaftlichen Entwicklung in bestimmten Gebieten Spaniens (ABl. L 107 vom 28.4.1988, S. 3)
+Verordnung (EWG) Nr. 1118/88 des Rates vom 25. April 1988 über eine gemeinsame Sondermassnahme zur Förderung der landwirtschaftlichen Entwicklung in
+bestimmten Gebieten Spaniens (ABl. L 107 vom 28.4.1988, S. 3)
 Verordnung (EWG) Nr. 1610/89 des Rates vom 29. Mai 1989 zum Erlass von
 Durchführungsbestimmungen zur Verordnung (EWG) Nr. 4256/88 hinsichtlich der
 Aktion zur Entwicklung und Aufwertung des Waldes in den ländlichen Gebieten der
@@ -4001,14 +4129,6 @@ Verordnung (EWG) Nr. 2080/92 des Rates vom 30. Juni 1992 zur Einführung einer
 gemeinschaftlichen Beihilferegelung für Aufforstungsmassnahmen in der Landwirtschaft (ABl. L 215 vom 30.7.1992, S. 96)
 Verordnung (EWG) Nr. 2158/92 des Rates vom 23. Juli 1992 zum Schutze des
 Waldes in der Gemeinschaft gegen Brände (ABl. L 217 vom 31.7.1992, S. 3)
-Forschungsprogramme
-Entscheidung 89/625/EWG des Rates vom 20. November 1989 über zwei spezifische Programme für Forschung und technologische Entwicklung im Bereich der
-Umwelt: STEP und EPOCH (1989-1992) (ABl. L 359 vom 8.12.1989, S. 9)
-Entscheidung 91/354/EWG des Rates vom 7. Juni 1991 über ein spezifisches Programm für Forschung und technologische Entwicklung im Bereich der Umwelt
-(1990-1994) (ABl. L 192 vom 16.7.1991, S. 29)
-Entscheidung 94/911/EG des Rates vom 15. Dezember 1994 zur Annahme eines
-spezifischen Programms für Forschung und Entwicklung, einschliesslich Demonstration, im Bereich Umwelt und Klima (1994–1998) (ABl. L 361 vom 31.12.1994,
-S. 1)
 
 64
 
@@ -4017,6 +4137,14 @@ Bekämpfung der Wüstenbildung insbesondere in Afrika –
 
 0.451.1
 
+Forschungsprogramme
+Entscheidung 89/625/EWG des Rates vom 20. November 1989 über zwei spezifische Programme für Forschung und technologische Entwicklung im Bereich der
+Umwelt: STEP und EPOCH (1989-1992) (ABl. L 359 vom 8.12.1989, S. 9)
+Entscheidung 91/354/EWG des Rates vom 7. Juni 1991 über ein spezifisches Programm für Forschung und technologische Entwicklung im Bereich der Umwelt
+(1990-1994) (ABl. L 192 vom 16.7.1991, S. 29)
+Entscheidung 94/911/EG des Rates vom 15. Dezember 1994 zur Annahme eines
+spezifischen Programms für Forschung und Entwicklung, einschliesslich Demonstration, im Bereich Umwelt und Klima (1994–1998) (ABl. L 361 vom 31.12.1994,
+S. 1)
 Kuwait
 Für den Staat Kuwait treten weitere Anlagen über die regionale Durchführung oder
 Änderungen solcher Anlagen erst mit Hinterlegung ihrer diesbezüglichen Ratifikationsurkunde in Kraft.
@@ -4024,7 +4152,8 @@ Neuseeland
 Die Regierung Neuseelands erklärt dass jede weitere Anlage über die regionale
 Durchführung des Übereinkommens oder Änderung einer Anlage betreffend die
 Durchführung des Übereinkommens auf regionaler Ebene in bezug auf Neuseeland
-in dieser Hinsicht erst mit der Hinterlegung seiner Ratifikations-, Annahme-, Zustimmungs- oder Beitrittsurkunde in Kraft treten wird.
+in dieser Hinsicht erst mit der Hinterlegung seiner Ratifikations-, Annahme-,
+Zustimmungs- oder Beitrittsurkunde in Kraft treten wird.
 Niederlande
 Das Königreich der Niederlande erklärt nach Artikel 28 Absatz 2 des Übereinkommens, dass es beide in jenem Absatz genannten Mittel der Streitbeilegung gegenüber
 jeder Vertragspartei als obligatorisch anerkennt, die eines dieser Mittel der Streitbeilegung oder beide anerkennt.
@@ -4037,24 +4166,24 @@ Vereinigte Staaten von Amerika
 Klarstellungen
 1. Auslandshilfe – Die Vereinigten Staaten sind der Auffassung, dass sie als ein
 «entwickeltes Land» nach Artikel 6 des Übereinkommens und seinen Anlagen nicht
-gehalten sind, bestimmte Verpflichtungen zur Bereitstellung finanzieller oder sonstiger Mittel, einschliesslich technologischer Mittel, für «betroffene Länder» im Sinne des Artikels 1 des Übereinkommens zu erfüllen. Die Vereinigten Staaten sind der
-Auffassung, dass ihre innerstaatlichen Verfahren zur Festlegung der Finanzierung
-der Auslandshilfe oder der Auslandshilfeprogramme durch die Ratifikation des
-Übereinkommens nicht geändert werden.
-2. Finanzielle Mittel und Finanzierungsmechanismus – Die Vereinigten Staaten
-sind der Auffassung, dass weder durch Artikel 20, noch durch Artikel 21 des Übereinkommens eine Verpflichtung auferlegt wird, zur Verwirklichung der Ziele des
-Übereinkommens finanzielle Mittel in einer bestimmten Grössenordnung für die
-Globale Umweltfazilität, den Globalen Mechanismus oder für sonstige Zwecke bereitzustellen.
-3. Landbewirtschaftung in den Vereinigten Staaten – Die Vereinigten Staaten sind
-der Auffassung, dass sie zu den «Vertragsparteien, die entwickelte Länder sind» im
-Sinne des Artikels 1 des Übereinkommens gehören, und dass sie nicht verpflichtet
-
-65
+gehalten sind, bestimmte Verpflichtungen zur Bereitstellung finanzieller oder sonstiger Mittel, einschliesslich technologischer Mittel, für «betroffene Länder» im
+Sinne des Artikels 1 des Übereinkommens zu erfüllen. Die Vereinigten Staaten sind
+der Auffassung, dass ihre innerstaatlichen Verfahren zur Festlegung der Finanzie65
 
 0.451.1
 
 Natur- und Heimatschutz
 
+rung der Auslandshilfe oder der Auslandshilfeprogramme durch die Ratifikation des
+Übereinkommens nicht geändert werden.
+2. Finanzielle Mittel und Finanzierungsmechanismus – Die Vereinigten Staaten sind
+der Auffassung, dass weder durch Artikel 20, noch durch Artikel 21 des Übereinkommens eine Verpflichtung auferlegt wird, zur Verwirklichung der Ziele des
+Übereinkommens finanzielle Mittel in einer bestimmten Grössenordnung für die
+Globale Umweltfazilität, den Globalen Mechanismus oder für sonstige Zwecke
+bereitzustellen.
+3. Landbewirtschaftung in den Vereinigten Staaten – Die Vereinigten Staaten sind
+der Auffassung, dass sie zu den «Vertragsparteien, die entwickelte Länder sind» im
+Sinne des Artikels 1 des Übereinkommens gehören, und dass sie nicht verpflichtet
 sind, ein nationales Aktionsprogramm nach Teil III Abschnitt 1 des Übereinkommens auszuarbeiten. Die Vereinigten Staaten sind ferner der Auffassung, dass zur
 Erfüllung ihrer Verpflichtungen aus Artikel 4 oder 5 des Übereinkommens keine
 Änderungen der bestehenden Methoden und Programme zur Landbewirtschaftung
