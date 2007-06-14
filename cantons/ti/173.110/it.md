@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2007-03-30"
-source: "https://www.lexfind.ch/tolv/106970/it"
+version: "2007-06-15"
+source: "https://www.lexfind.ch/tolv/106972/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -558,6 +558,9 @@ All’interno dell’Amministrazione cantonale e nei veicoli dello Stato è viet
 2
 È permesso fumare solo negli appositi spazi fumatori, separati ﬁsicamente dal resto dell’ambiente,
 debitamente contrassegnati e adeguatamente ventilati.
+3
+Il divieto non si applica ai locali e uﬃci non frequentati dall’utenza che hanno carattere esclusivamente o
+prevalentemente individuale.11)
 Protezione giuridica
 1Nell’ambito di un procedimento penale aperto contro dipendenti dello Stato e magistrati a
 Art. 55
@@ -577,10 +580,10 @@ c) i segretari generali dei dipartimenti e i collaboratori personali dei Consigl
 LORD.
 6I cpv. 1 e 3 del presente articolo non si applicano agli agenti di polizia, per i quali fanno stato le norme sulla
 protezione giuridica fissate nel Regolamento sulla polizia del 6 marzo 1990.
+
 Abrogazione delle disposizioni precedenti
 Art. 56
 È abrogato il Regolamento dei dipendenti dello Stato del 16 dicembre 1987 e le risoluzioni
-
 governative n. 3634 dell’11.5.1993 (B17), 7409 del 30.8.78 (C1), 5937 del 7.10.80 (C1), 3028 del 23.5.80
 (C4), 2862 del 10.5.88 (C4), 2864 del 10.5.88 (C4), 2863 del 10.5.88 (C4), 7805 dell’11.10.89 (C6), 949 del
 10.2.93 (C7), 2063 del 22.4.86 (C8), 3374 del 31.5.88 (C12), 2514 del 9.4.91 (C12), 6430 del 5.9.90 (C12),
@@ -597,7 +600,7 @@ l’aggiornamento.
 Per l’anno scolastico 2002-2003 la graduatoria per il passaggio dall’incarico ai posti di nomina liberi dei
 docenti cantonali in possesso dei requisiti richiesti viene allestita sulla base dei risultati alle prove di
 abllitazione. A parità di risultato fa stato (di regola) l’anzianità di servizio. Gli organi di preavviso e l’autorità
-di nomina tengono adeguatamente conto delle condizioni personali e di altre fondate ragioni.11)
+di nomina tengono adeguatamente conto delle condizioni personali e di altre fondate ragioni.12)
 Entrata in vigore
 Art. 58
 Il presente Regolamento viene pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
@@ -647,5 +650,9 @@ Art. modificato dal R 23.2.1999; in vigore dal 1.1.1999 - BU 1999, 64.
 Art. modificato dal R 27.3.2007; in vigore dal 30.3.2007 - BU 2007, 129.
 
 11)
+
+Cpv. introdotto dal R 12.6.2007; in vigore dal 15.6.2007 - BU 2007, 484.
+
+12)
 
 Cpv. introdotto dal R 7.5.2002; in vigore dal 1.9.2002 - BU 2002, 105.
