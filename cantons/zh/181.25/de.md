@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.25"
 title: "Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/127021/de"
+version: "2007-06-15"
+source: "https://www.lexfind.ch/tolv/127022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22696"
 format: "pdf"
 ---
@@ -18,40 +18,38 @@ Reglement
 und Beauftragte landeskirchlicher Behörden
 und Kommissionen
 (Entschädigungsreglement)
-(vom 31. März 1992)1
+(vom 20. März 2007)1
 Erlassen von der Kirchensynode,
-gestützt auf das Budgetrecht (Finanzreglement vom 26. August 1980, § 3
-Ziffern 3 und 4) und die §§ 28 bis 30 ihrer Geschäftsordnung sowie den
-Regierungsratsbeschluss Nr. 2426 vom 1. Juli 1981 über die Pauschalierung staatlicher Leistungen an die evangelisch-reformierte Landeskirche
+gestützt auf § 3 Ziff. 3 und 4 des Reglements über das Finanzwesen der
+evangelisch-reformierten Landeskirche des Kantons Zürich (Finanzreglement) vom 26. August 19803, §§ 35–37 der Geschäftsordnung der
+evangelisch-reformierten Kirchensynode des Kantons Zürich vom
+29. November 20054 und den Regierungsratsbeschluss Nr. 2426 vom
+1. Juli 1981 über die Pauschalierung staatlicher Leistungen an die
+evangelisch-reformierte Landeskirche.
 
 1. Allgemeines
-§ 1. Die Entschädigungen für Sitzungen, Abordnungen, Beauf- Grundsätze
-tragungen und Reisekosten betragen, soweit dieses Reglement keine
+§ 1. Die Entschädigungen für Sitzungen, Abordnungen, Beauftra- Entschädigungungen und Reisekosten betragen, soweit dieses Reglement keine gen
 Abweichungen enthält:
-– für eine ganztägige Sitzung
+a. Sitzungen:
+– für eine Ganztagessitzung
+Fr. 240
+– für eine Sitzung bis 6 Stunden
 Fr. 200
-– für eine halbtägige Sitzung
-Fr. 100
-– für die Protokollführung
-durch ein Kommissionsmitglied
-Fr. 100
-– für die Protokollführung
-durch aussenstehende Personen pro Protokoll
-(Sitzungsgeld wird nicht ausgerichtet)
+– für eine Sitzung bis 4 Stunden / Halbtagessitzung
 Fr. 150
-– für die Vorbereitungsarbeit der Kommissionspräsidenten
-bzw. Kommissionspräsidentinnen
-(nicht bei Subkommissionen) pro Sitzung
-Fr.
-80
-pro Doppelsitzung
-Fr. 150
-– für Übernachtung mit Frühstück
+– für eine Sitzung bis 2 Stunden
 Fr. 100
-– als Reiseentschädigung generell:
-Bahn-Retourbillett 2. Klasse oder Billett anderer öffentlicher Verkehrsmittel.
+b. spezielle Funktionen:
+– für die Protokollführung durch ein Kommissions- oder Behördenmitglied oder durch aussenstehende Personen, sofern sie nicht
+Angestellte der Gesamtkirchlichen Dienste der Landeskirche sind,
+pro Protokoll
+doppeltes Sitzungsgeld
+– für die Leitung der Sitzung einschliesslich Vorbereitungsarbeit
+(nicht bei Subkommissionen)
+pro Sitzung
+doppeltes Sitzungsgeld
 
-X. X. 03 - xx
+1. 7. 07 - 57
 
 1
 
@@ -59,109 +57,100 @@ X. X. 03 - xx
 
 Entschädigungsreglement
 
-Für Beauftragte oder Gäste der Kirchensynode kann das Büro der
-Kirchensynode Bahnbillette 1. Klasse bewilligen. Für die Mitglieder
-des Kirchenrates und die ihm unterstellten Beauftragten, Beamten
-und Angestellten gelten die Ansätze gemäss kantonaler Beamtenverordnung und den dazugehörigen Vollziehungsbestimmungen.
-Abrechnung
+c. Spesen:
+– für Übernachtung mit Frühstück
+Fr. 125
+– als Reiseentschädigung die Reisekosten 2. Klasse für die Benützung öffentlicher Verkehrsmittel
+Abrechnungen
+a. Grundsatz
 
-§ 2. Der Kirchenrat bestimmt, welche Entschädigungen jährlich,
-halbjährlich oder vierteljährlich abgerechnet werden. Das Sekretariat
-des Kirchenrates stellt für die Abrechnung entsprechende Formulare
-zur Verfügung, die je auf eine Abrechnungsperiode einzureichen sind.
-Abrechnungsformulare sind bis spätestens 30. November einzureichen.
-Später eingehende Formulare kommen im neuen Rechnungsjahr zur
-Abrechnung.
-Abrechnungen für die Kirchensynode (Synode, Büro, Synodalkommissionen, Abordnungen, Beauftragte und Gäste) erfolgen durch
-den 2. Sekretär bzw. die 2. Sekretärin mit Ausnahme der Fraktionsbeiträge halbjährlich. Letztere sind jeweils per Ende September zu überweisen. Das Büro nimmt vom Inhalt der Abrechnungen Kenntnis.
+§ 2. 1 Der Kirchenrat bestimmt, welche Entschädigungen jährlich, halbjährlich oder vierteljährlich abgerechnet werden. Er stellt für
+die Abrechnung entsprechende Formulare zur Verfügung.
+2 Abrechungen sind je auf eine Abrechnungsperiode einzureichen,
+in jedem Fall aber bis spätestens 30. November. Später eingehende
+Abrechnungen kommen im neuen Rechnungsjahr zur Abrechnung.
+
+b. Kirchensynode
+
+§ 3. 1 Abrechnungen für die Kirchensynode (Synodemitglieder,
+Büro, Synodalkommissionen, Abordnungen, Beauftragte und Gäste)
+besorgt die 2. Sekretärin oder der 2. Sekretär. Das Büro nimmt vom
+Inhalt der Abrechnungen Kenntnis.
+2 Abrechungen erfolgen mit Ausnahme der Fraktionsbeiträge
+halbjährlich. Letztere sind per Ende September zu überweisen.
 
 2. Kirchensynode und Fraktionen
-Mitglieder der
-Kirchensynode
-
-§ 3. Die Mitglieder der Kirchensynode erhalten neben den Entschädigungen gemäss § 1 für Synodeversammlungen einen Spesenzuschlag von Fr. 20 bzw. für Büro- und Kommissionssitzungen von Fr. 10
-pauschal. Finden am gleichen Tag mehrere Sitzungen statt, so wird dieser Betrag nur einmal ausgerichtet.
-
 Präsidium
 
-§ 4. Der Präsident bzw. die Präsidentin der Kirchensynode erhält
-neben den Entschädigungen gemäss den §§ 1 und 3:
-– eine ganztägige Sitzung eine Zulage von
-Fr. 240
-– für eine halbtägige Sitzung eine Zulage von
-Fr. 120
-– für die Arbeit in der Zwischenzeit
-eine jährliche Pauschale von
-Fr. 7000
-– eine jährliche Telefonpauschale von
-Fr. 600
+§ 4. Die Präsidentin oder der Präsident der Kirchensynode erhält
+neben den Entschädigungen gemäss § 1 als jährliche Pauschale:
+– für die Arbeit zwischen den Synodeversammlungen
+Fr. 7500
+– für Büro- und Telefonspesen
+Fr. 1200
+
+Vizepräsidium
+
+§ 5. Die Vizepräsidentinnen und Vizepräsidenten der Kirchensynode erhalten für die Arbeit zwischen den Synodeversammlungen
+sowie für Büro- und Telefonspesen neben den Entschädigungen
+gemäss § 1 lit. a und c eine jährliche Pauschale von Fr. 1200.
 
 Sekretariat
 
-§ 5. Die Sekretäre bzw. Sekretärinnen der Kirchensynode erhalten
-neben den Entschädigungen gemäss den §§ 1 und 3:
-1. Sekretär bzw. 1. Sekretärin:
-– für eine ganztägige Synodeversammlung
-einschliesslich Beschlussprotokoll und Protokollbereinigung der Synode
-Fr. 450
+§ 6. Die Sekretärinnen und Sekretäre der Kirchensynode erhalten neben den Entschädigungen gemäss § 1 lit. a und c:
+a. 1. Sekretärin oder 1. Sekretär:
+– für eine ganztägige Synodeversammlung einschliesslich
+Beschlussprotokoll und Bereinigung des Synodeprotokolls Fr. 500
+– für eine halbtägige Synodeversammlung einschliesslich
+Beschlussprotokoll und Bereinigung des Synodeprotokolls Fr. 400
 
 2
 
 Entschädigungsreglement
 
-für eine halbtägige Synodeversammlung
-einschliesslich Beschlussprotokoll und Protokollbereinigung der Synode
-2. Sekretär bzw. 2. Sekretärin:
-– für das Büroprotokoll einschliesslich Vollzugskorrespondenz pro Sitzung
-– für Arbeiten im Nachgang einer Synode
-(halb- oder ganztägig) pro Sitzung
+b. 2. Sekretärin oder 2. Sekretär:
+– für das Büroprotokoll einschliesslich
+Vollzugskorrespondenz pro Sitzung
+– für Arbeiten im Nachgang zu einer Synodeversammlung
+pro Sitzung (halb- oder ganztägig)
 – für Abrechnungen halbjährlich
 
 181.25
 
-–
-
-Fr.
-
-350
-
-Fr.
-
-380
-
-Fr.
-Fr.
-
-250
-300
-
-§ 6. Der Protokollführer bzw. die Protokollführerin erhält neben Synodeprotokoll
-den Entschädigungen gemäss den §§ 1 und 3:
-– für das Protokoll einer Ganztagssitzung
-Fr. 1000
-– für das Protokoll einer Halbtagssitzung
 Fr. 500
-§ 7. An Weibel und Angestellte des Hausdienstes wird für die Be- Hausdienste
-dienung der Synodeversammlungen eine Vergütung ausgerichtet:
-– für die Ganztagssitzung
-Fr. 100
-– für die Halbtagssitzung
-Fr.
-50
-§ 8. Dem Büro der Kirchensynode steht für besondere Auslagen Freier Kredit
-des Büros
-ein freier Kredit von Fr. 3000 pro Jahr zur Verfügung.
-§ 9. Für die Erfüllung ihrer Aufgaben im Auftrag der Kommissio- Entschädigunnen, jedoch ausserhalb der Sitzungen, beziehen die Mitglieder der GPK gen an die GPK
-und der RPK nebst dem Spesenersatz ein Sitzungsgeld nach § 1, ent- und die RPK
-sprechend dem Zeitaufwand. Die Ausrichtung der Entschädigungen
-bedarf der Prüfung und Zustimmung durch den Kommissionspräsidenten bzw. die Kommissionspräsidentin.
-§ 10. Die Fraktionen erhalten für jedes ihrer Mitglieder einen Fraktionsjährlichen Beitrag von Fr. 60. Stichtag für die dem Büro zu meldende beiträge
-Anzahl Mitglieder ist der 31. Mai. In den Jahren der Erneuerungswahl
-der Synode erfolgt nach der Neukonstituierung für das laufende Kalenderjahr keine Anpassung der Fraktionsansprüche.
-Die Beiträge sind jeweils bis Ende September und erstmals 1992
-auszurichten.
+Fr. 350
+Fr. 500
 
-X. X. 03 - xx
+§ 7. Die Protokollführerin oder der Protokollführer erhält neben Synodeprotokoll
+den Entschädigungen gemäss § 1 lit. a und c:
+– für das Protokoll einer Ganztagessitzung
+Fr. 3000
+– für das Protokoll einer Halbtagessitzung
+Fr. 2000
+§ 8. Dem Büro der Kirchensynode steht für besondere Auslagen Freier Kredit
+ein freier Kredit von Fr. 3000 pro Jahr zur Verfügung.
+§ 9. 1 Die Präsidentinnen und Präsidenten sowie die Mitglieder Geschäftsder Geschäftsprüfungskommission und der Rechnungsprüfungskom- prüfungs- und
+mission werden für die Erfüllung von Aufgaben ausserhalb von Sitzun- Rechnungsprüfungsgen auf der Grundlage von § 1 lit. a und c entschädigt, sofern dafür ein kommission
+Auftrag der Kommission oder des Präsidiums vorliegt.
+2 Die Präsidentinnen und Präsidenten der Geschäftsprüfungskommission und der Rechnungsprüfungskommission erhalten für die
+Erfüllung ihrer Aufgaben sowie für Büro- und Telefonspesen eine jährliche Pauschale von Fr. 1200.
+§ 10. Fraktionspräsidentinnen und Fraktionspräsidenten erhal- Fraktionsten für ihre Arbeit sowie für Büro- und Telefonspesen eine jährliche präsidium
+Pauschale von Fr. 1200.
+§ 11. 1 Die Fraktionen erhalten für jedes ihrer Mitglieder einen Fraktionsbeiträge
+jährlichen Beitrag von Fr. 75.
+2 Stichtag für die dem Büro zu meldende Anzahl Mitglieder ist der
+30. Juni.
+
+3. Landeskirchliche Rekurskommission
+§ 12. Mitglieder der landeskirchlichen Rekurskommission erhal- Besondere Entschädigungen
+ten neben den Entschädigungen gemäss § 1:
+– Zulage für die persönliche Vorbereitungsarbeit
+(Aktenstudium), pro Fall
+Fr. 135
+– Referatsentschädigung
+Fr. 440
+– Sitzungsprotokoll und Ausfertigung des Rekursentscheids Fr. 330
+1. 7. 07 - 57
 
 3
 
@@ -169,51 +158,22 @@ X. X. 03 - xx
 
 Entschädigungsreglement
 
-3. Landeskirchliche Rekurskommission
-Allgemeine und
-besondere Entschädigungen
-
-§ 11. Mitglieder der landeskirchlichen Rekurskommission erhalten neben den allgemeinen Entschädigungen gemäss § 1:
-– eine Zulage für die persönliche Vorbereitungsarbeit
-(Aktenstudium) pro Fall von
-Fr. 120
-– eine Referentenentschädigung von
-Fr. 400
-– für Sitzungsprotokoll und Ausfertigung
-des Rekursentscheides
-Fr. 300
-
-Administrative
-Mitarbeit des
-Kirchenratssekretariates
-
-§ 12. Über eine allfällige administrative Mitarbeit des Sekretariates des Kirchenrates hat sich der Präsident bzw. die Präsidentin mit dem
-Kirchenratsschreiber bzw. der Kirchenratsschreiberin abzusprechen.
-
 4. Kirchenrat
-Kirchenratspräsident bzw.
--präsidentin und
-Kirchenratsschreiber bzw.
--schreiberin
+Kirchenratspräsidentin oder
+-präsident,
+Kirchenratsschreiberin oder
+-schreiber
 
-§ 13. Der Präsident bzw. die Präsidentin und der Schreiber bzw.
-die Schreiberin des Kirchenrates beziehen eine Besoldung gemäss
-kantonaler Beamtenverordnung. Der Kirchenrat kann für die Abgeltung von Spesen eine Pauschale festlegen.
+§ 13. 1 Die Kirchenratspräsidentin oder der Kirchenratspräsident
+und die Kirchenratsschreiberin oder der Kirchenratsschreiber beziehen einen Lohn gemäss Vollzugsverordnung zum Personalgesetz2.
+2 Der Kirchenrat kann für die Abgeltung von Spesen eine Pauschale festlegen.
 
 Nebenamtliche
 Mitglieder
 
-§ 14. Für die nebenamtlichen Mitglieder des Kirchenrates stehen
-insgesamt die Besoldungsbetreffnisse gemäss der in der Beamtenverordnung festgelegten Besoldungsklasse einschliesslich 13. Monatsbesoldung zur Verfügung. Die eine Hälfte des Gesamtbetrages wird auf
-alle nebenamtlichen Mitglieder nach gleichen Teilen, die andere Hälfte
-nach Massgabe der Ressortbelastungen aufgeteilt. Der Kirchenrat legt
-den entsprechenden Schlüssel jeweils zu Beginn einer Amtsdauer sowie
-während einer Amtsdauer bei jeder Ressortumteilung fest. In der Pauschalentschädigung sind Leistungen für Stellvertretungen inbegriffen.
-Für Sitzungen und Abordnungen erhalten die Kirchenratsmitglieder
-ein Sitzungsgeld nach den für die Mitglieder von Kantonsratskommissionen geltenden Ansätzen.
-Für die mit der Amtstätigkeit verbundenen Auslagen werden
-Spesenentschädigungen gemäss den in der kantonalen Beamtenverordnung und den Vollziehungsbestimmungen festgelegten Ansätzen
-ausgerichtet.
+§ 14. 1 Der Kirchenrat regelt die Entschädigung seiner nebenamtlichen Mitglieder. Diese setzt sich zusammen aus einer Sitzungspauschale und einem Lohnanteil gemäss Vollzugsverordnung zum
+Personalgesetz2.
+2 Der Kirchenrat kann für die Abgeltung von Spesen eine Pauschale festlegen.
 
 Kirchenratsvikariat
 
@@ -225,53 +185,55 @@ Kommissionen
 
 § 16. Die Mitglieder kirchenrätlicher Kommissionen erhalten die
 Entschädigungen gemäss § 1.
+
+5. Bezirkskirchenpflege, Dekanat und Diakonatskapitelspräsidium
+Bezirkskirchenpflege
+a. Entschädigungen
+
+§ 17. 1 Die Mitglieder der Bezirkskirchenpflegen erhalten für
+Visitationen und Sitzungen die Entschädigungen gemäss § 1.
+2 Jeder Bezirkskirchenpflege steht für das Präsidium und weitere
+Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt:
+– für die kirchlichen Bezirke Winterthur, Zürich rechts
+und links der Limmat
+Fr. 4500
+– für die übrigen kirchlichen Bezirke
+Fr. 3500
+3 Die Bezirkskirchenpflege entscheidet zu Beginn jeder Amtsdauer
+über die Aufteilung der Pauschale. Sie meldet den Verteilerschlüssel
+dem Kirchenrat.
+
+b. Auslagenersatz
+
+§ 18. Ausgewiesene Auslagen, namentlich für Büromaterialien
+und Telefonspesen, werden auf Grund jährlicher Abrechnungen vergütet.
+
+Dekanat, Diakonatskapitelspräsidium
+
+§ 19. Der Kirchenrat regelt die Entschädigungen und den Auslagenersatz für Dekaninnen und Dekane, Vizedekaninnen und Vizedekane, Präsidentinnen und Präsidenten sowie Vizepräsidentinnen
+und Vizepräsidenten der Diakonatskapitel.
+
 4
 
 Entschädigungsreglement
 
 181.25
 
-5. Theologische Konkordatsprüfungsbehörde
-§ 17. Mitglieder der Theologischen Konkordatsprüfungsbehörde Allgemeine und
-besondere Enterhalten neben den allgemeinen Entschädigungen gemäss § 1:
-schädigungen
-– pro gelesene Examenarbeit
-Fr.
-15
-– pro gelesene und qualifizierte Seminararbeit
-Fr.
-20
-
-6. Bezirkskirchenpflegen und Dekanate
-§ 18. Die Mitglieder der Bezirkskirchenpflegen erhalten für Visi- Behördenmittationen, Besichtigungen und Sitzungen die Entschädigungen gemäss § 1. glieder, Dekan
-und Vizedekan
-Für Präsidium und Aktuariat steht jeder Bezirkskirchenpflege eine
-Pauschale zur Verfügung. Sie beträgt ab 1. Januar 1992:
-– für die kirchlichen Bezirke Winterthur,
-Zürich rechts und links der Limmat
-Fr. 4500
-– für die übrigen kirchlichen Bezirke
-Fr. 3500
-Über die Aufteilung entscheidet die Bezirkskirchenpflege zu Beginn
-jeder Amtsdauer und meldet den Verteilerschlüssel an das Sekretariat
-des Kirchenrates.
-Die Dekane und Vizedekane erhalten für die Teilnahme an Sitzungen der Bezirkskirchenpflege, an Konferenzen und für die Pfarreinsätze die Entschädigungen gemäss § 1.
-§ 19. Ausgewiesene Barauslagen der Bezirkskirchenpflegen und Büroauslagen
-Dekane für Büromaterialien, Telefonspesen usw. werden aufgrund
-jährlicher Abrechnungen vergütet.
-§ 20. Das Abrechnungsformular ist bis spätestens 30. November Abrechnung
-dem Sekretariat des Kirchenrates einzureichen.
-
-7. Schlussbestimmung
-§ 21. Änderungen dieses Reglementes werden von der Kirchen- Änderungssynode beschlossen. Sie setzen einen gemeinsamen Antrag des Büros verfahren,
-der Kirchensynode und des Kirchenrates voraus. Das Reglement tritt Inkrafttreten
-rückwirkend auf den 1. Januar 1992 in Kraft und ersetzt das bisherige
-vom 17. November 1981.
+6. Schlussbestimmungen
+§ 20. Änderungen dieses Reglements werden von der Kirchen- Revision
+synode beschlossen. Sie setzen einen gemeinsamen Antrag des Büros
+der Kirchensynode und des Kirchenrates voraus.
+§ 21. Dieses Reglement tritt auf den 15. Juni 2007 in Kraft und Inkrafttreten
+ersetzt das Entschädigungsreglement vom 31. März 1992.
 
 1
 
-OS 52, 117.
+OS 62, 110.
+LS 177.111.
+3 LS 181.13.
+4 LS 181.21.
+2
 
-X. X. 03 - xx
+1. 7. 07 - 57
 
 5
