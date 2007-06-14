@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "9.1.7.1.3"
 title: "Decreto esecutivo concernente le condizioni per l’ottenimento dei sussidi per la promozione del risanamento e della costruzione di edifici secondo gli standard MINERGIE e dello sfruttamento delle energie rinnovabili indigene"
 lang: "it"
-version: "2007-03-16"
-source: "https://www.lexfind.ch/tolv/125276/it"
+version: "2007-06-15"
+source: "https://www.lexfind.ch/tolv/125277/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22455"
 format: "pdf"
 ---
@@ -33,20 +33,20 @@ Il presente Decreto regola le condizioni e le modalità per la concessione di su
 promozione del risanamento e della costruzione di ediﬁci secondo gli standard edilizi MINERGIE e dello
 sfruttamento delle energie rinnovabili indigene.
 Ripartizione del credito quadro
-Art. 2
+Art. 21)
 La ripartizione indicativa del credito quadro tra le componenti del programma promozionale è la
 seguente:
 Impianti a legna
 1'200'000.-Promozione energia del legno AELSI
 200'000.-Minergie nuovo
-1'100'000.-Minergie risanamento
-900'000.-Minergie-P e Minergie Eco
+950'000.-Minergie risanamento
+700'000.-Minergie-P e Minergie ECO
 60'000.-Solare termico
-500'000.-Solare fotovoltaico
+850'000.-Solare fotovoltaico
 400'000.-Biogas/recupero calore
 150'000.-Promozione delle attività d’informazione
-e di politica energetica nei Comuni
-140'000.-Gestione programma promozionale
+e di politica energetica dei Comuni
+140'000.-Gestione programma promozionali
 150'000.-Capitolo II
 Autorità competente
 SPAAS
@@ -59,7 +59,7 @@ Nell’applicazione del presente decreto, la SPAAS può avvalersi di enti e spec
 3
 La SPAAS è autorizzata a pubblicare, a scopo divulgativo, i dati tecnici degli oggetti e la loro ubicazione.
 Capitolo III
-Condizioni e ammontare del sussidio1)
+Condizioni e ammontare del sussidio2)
 Condizioni per l’ottenimento dei sussidi
 1
 Art. 4
@@ -184,7 +184,7 @@ massimo
 massimo
 
 Cumulo dei sussidi
-Art. 62)
+Art. 63)
 Ogni beneﬁciario, persona ﬁsica o giuridica, può ricevere complessivamente, cumulando i
 sussidi e i contributi previsti all’art. 5, lettere da A a D, al massimo un importo di fr. 100’000.--.
 Domanda
@@ -209,7 +209,7 @@ Entrata in vigore
 1
 Art. 9
 Il presente decreto esecutivo è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
-ed entra immediatamente in vigore.3)
+ed entra immediatamente in vigore.4)
 2
 Esso decade con l’esaurimento del credito quadro o al più tardi il 31 dicembre 2009.
 
@@ -218,12 +218,16 @@ Pubblicato nel BU 2006, 305.
 Note:
 1)
 
-Titolo modificato dal DE 13.3.2007; in vigore dal 16.3.2007 - BU 2007, 98.
+Art. modificato dal DE 12.6.2007; in vigore dal 15.6.2007 - BU 2007, 483.
 
 2)
 
-Art. modificato dal DE 13.3.2007; in vigore dal 16.3.2007 - BU 2007, 98.
+Titolo modificato dal DE 13.3.2007; in vigore dal 16.3.2007 - BU 2007, 98.
 
 3)
+
+Art. modificato dal DE 13.3.2007; in vigore dal 16.3.2007 - BU 2007, 98.
+
+4)
 
 Entrata in vigore: 25 agosto 2006 - BU 2006, 305.
