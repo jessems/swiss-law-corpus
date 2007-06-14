@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "551.21"
 title: "Dienstreglement der Kantonspolizei Thurgau"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/87219/de"
+version: "2007-06-15"
+source: "https://www.lexfind.ch/tolv/87222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17703"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Leistungsauftrag
 1) Vom RR erlassen.
 2) 177.22; 177.223; 177.112
 
-1/2006
+2/2007
 
 1
 
@@ -100,7 +100,7 @@ Verwaltung.
 Sie betreut die Belange der polizeilichen Ausrüstung, Übermittlung und
 Informatik und bewirtschaftet den polizeilichen Fahrzeugpark.
 
-1/2006
+2/2007
 
 Dienstreglement der Kantonspolizei - R des RR
 
@@ -146,7 +146,7 @@ Der Polizeikommandantin oder dem Polizeikommmandanten steht ein
 Stab zur Verfügung.
 1
 
-1/2006
+2/2007
 
 Organisation
 
@@ -214,7 +214,7 @@ und für die Erfüllung von polizeilichen Aufgaben geeignet ist.
 3
 Die Anstellung erfolgt durch den Regierungsrat.
 
-1/2006
+2/2007
 
 Dienstreglement der Kantonspolizei - R des RR
 
@@ -259,7 +259,7 @@ den Aufgaben der Mitarbeitenden.
 2
 Der Regierungsrat regelt die Einzelheiten.
 
-1/2006
+2/2007
 
 Weiterbildung
 
@@ -328,7 +328,7 @@ und gewissenhaft.
 
 6
 
-1/2006
+2/2007
 
 Dienstreglement der Kantonspolizei - R des RR
 
@@ -384,7 +384,7 @@ Inkonvenienzen
 
 1) SR 312.5
 
-1/2006
+2/2007
 
 7
 
@@ -441,13 +441,13 @@ Beschwerden gegen Mitarbeitende der Kantonspolizei sind an das Polizeikommando z
 2
 Beschwerden gegen die Polizeikommandantin oder den Polizeikommandanten sind an das Departement zu richten.
 
-1) Fassung gemäss RRV vom 6. Dezember 2005, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss R vom 6. Dezember 2005, in Kraft gesetzt auf den 1. Januar
 
 2006.
 
 8
 
-1/2006
+2/2007
 
 Dienstreglement der Kantonspolizei - R des RR
 
@@ -494,7 +494,7 @@ Das Polizeikommando trifft Vorsorgemassnahmen, um die Mitarbeitenden vor schwere
 2
 Im Weiteren gewährleistet es die ärztliche Behandlung der Mitarbeitenden, die sich aus dienstlichen Gründen mit Krankheiten angesteckt haben.
 
-1/2006
+2/2007
 
 Rechtsschutz
 
@@ -573,7 +573,7 @@ Anrecht auf eine Entschädigung.
 3
 Das Polizeikommando regelt die Einzelheiten.
 
-1/2006
+2/2007
 
 Dienstreglement der Kantonspolizei - R des RR
 
@@ -615,7 +615,7 @@ verursachenden Person entfernt werden.
 Zur Verhinderung oder Beseitigung von Gefährdungen oder Gefahren
 oder zum Zwecke der Fahndung können Fahrzeuge durchsucht werden.
 
-1/2006
+2/2007
 
 Einladen,
 Befragen
@@ -648,8 +648,6 @@ oder anderen
 Zwangsmitteln
 
 Schusswaffengebrauch
-
-12
 
 Dienstreglement der Kantonspolizei - R des RR
 
@@ -685,10 +683,13 @@ Für die Erfüllung von dienstlichen Pflichten gebrauchen die Polizistinnen und 
 2
 Der Waffengebrauch ist rechtmässig, wenn:
 1. die Polizistinnen oder Polizisten selber oder Drittpersonen auf gefährliche Weise angegriffen oder mit einem gefährlichen Angriff unmittelbar bedroht werden;
-2. Personen, die ein schweres Verbrechen oder Vergehen begangen
-haben oder eines solchen dringend verdächtig sind, sich der Festnahme durch Flucht zu entziehen versuchen;
+2. 1) Personen, die mit Gewalt oder Drohung ein schweres Verbrechen
+oder Vergehen begangen haben oder eines solchen dringend verdächtig sind, sich der Festnahme durch Flucht zu entziehen versuchen;
+1) Fassung gemäss R vom 12. Juni 2007.
 
-1/2006
+12
+
+2/2007
 
 Dienstreglement der Kantonspolizei - R des RR
 
@@ -741,7 +742,7 @@ Behandeln
 
 1) SR 311.0
 
-1/2006
+2/2007
 
 13
 
@@ -807,7 +808,7 @@ Das Polizeikommando kann weitere Ausnahmen bewilligen.
 
 14
 
-1/2006
+2/2007
 
 Dienstreglement der Kantonspolizei - R des RR
 
@@ -844,6 +845,6 @@ Dieses Reglement tritt auf den 1. Juni 2004 in Kraft.
 
 Inkrafttreten
 
-1/2006
+2/2007
 
 15
