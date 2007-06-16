@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "111.1"
 title: "Verfassung des Kantons Zug"
 lang: "de"
-version: "2001-06-10"
-source: "https://www.lexfind.ch/tolv/103686/de"
+version: "2007-06-17"
+source: "https://www.lexfind.ch/tolv/103696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19965"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Die Art. 51 und 52 BV sind heute aufgehoben.
 1)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 § 51)
@@ -131,12 +131,12 @@ zu verlegenden Beitrag an die öffentlichen Lasten.
 Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 173), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
 2)
-Fassung gemäss KRB vom 3. Juni 1946, angenommen in der Volksabstimmung vom 14. Juli 1946 (GS 15,
-413), gewährleistet durch BB vom 10. Okt. 1946 (AS 62, 879).
+Fassung gemäss Änderung vom 3. Juni 1946, angenommen in der Volksabstimmung vom 14. Juli 1946
+(GS 15, 413), gewährleistet durch BB vom 10. Okt. 1946 (AS 62, 879).
 1)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 4
@@ -172,20 +172,20 @@ des öffentlichen Rechts.
 …6)
 1
 
-Fassung gemäss KRB vom 25. Mai 2000 (GS 26, 753), angenommen in der Volksabstimmung vom 26. Nov.
-2000, gewährleistet durch den BB vom 11. Dez. 2001, in Kraft am 1. Jan. 2001.
+Fassung gemäss Änderung vom 25. Mai 2000 (GS 26, 753), angenommen in der Volksabstimmung vom
+26. Nov. 2000, gewährleistet durch den BB vom 11. Dez. 2001, in Kraft am 1. Jan. 2001.
 2)
 Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 175), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
 3)
 Heute StGB.
 4)
-Fassung gemäss KRB vom 1. Sept. 1994 (GS 24, 529), angenommen in der Volksabstimmung vom
+Fassung gemäss Änderung vom 1. Sept. 1994 (GS 24, 529), angenommen in der Volksabstimmung vom
 4. Dez. 1994, gewährleistet durch BB vom 14. März 1996 (BBl 1996 I 1357), in Kraft am 1. Jan. 1995.
 5)
-Fassung gemäss KRB vom 1. Febr. 1979 (GS 21, 449), angenommen in der Volksabstimmung vom 20. Mai
-1979 (ABl 1979, 654, Ziff. 1359), gewährleistet durch BB vom 19. Juni 1980 (BBl 1980 II 650), in Kraft
-seit 1. Jan. 1981 (GS 21, 563).
+Fassung gemäss Änderung vom 1. Febr. 1979 (GS 21, 449), angenommen in der Volksabstimmung vom
+20. Mai 1979 (ABl 1979, 654, Ziff. 1359), gewährleistet durch BB vom 19. Juni 1980 (BBl 1980 II 650), in
+Kraft seit 1. Jan. 1981 (GS 21, 563).
 6)
 Aufgehoben durch Änderung vom 1. Sept. 1994 (GS 24, 529), angenommen in der Volksabstimmung vom
 4. Dez. 1994, in Kraft am 1. Jan. 1995.
@@ -198,12 +198,15 @@ Aufgehoben durch Änderung vom 1. Sept. 1994 (GS 24, 529), angenommen in der Vol
 Die Mitglieder des Kantonsrates können wegen mündlicher oder schriftlicher Äusserungen in den Verhandlungen des Kantonsrates und seiner Kommissionen rechtlich nicht zur Verantwortung gezogen werden. Den selben
 Schutz geniessen die Mitglieder des Regierungsrates für Äusserungen in Ausübung ihres Amtes. Der Kantonsrat kann die Immunität aufheben, wenn sie
 missbraucht wird.
-§ 20
-In einer richterlichen oder verwaltenden Behörde dürfen nicht gleichzeitig Mitglieder sein: Ehegatten, Eltern und Kinder, Geschwister, Onkel oder
-Tanten und Neffen oder Nichten, Stiefeltern und Stiefkinder, Schwiegereltern
-und Schwiegerkinder und Schwäger oder Schwägerinnen, solange die Personen, durch welche die Schwägerschaft begründet wurde, am Leben sind2).
+§ 202)
+In einer richterlichen oder verwaltenden Behörde dürfen nicht gleichzeitig Mitglieder sein:
+a) zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft leben oder eine dauernde Lebensgemeinschaft führen;
+b) Verwandte und Verschwägerte in gerader Linie oder bis zum vierten
+Grade in der Seitenlinie;
+c) zwei Personen, deren Ehegatten, eingetragene Partnerinnen oder Partner
+Geschwister sind.
 2
-Das gleiche ist zu beobachten zwischen Präsident und Schreiber einer
+Das Gleiche ist zu beobachten zwischen Präsident und Schreiber einer
 solchen Behörde.
 1
 
@@ -217,17 +220,11 @@ Die Leiter der Ämter und Abteilungen gemäss Gesetz über die Organisation der 
 bestätigten hauptamtlichen Beamten dürfen nicht Mitglieder des Kantonsrates, des Regierungsrates oder eines Gerichtes sein
 1
 
-§ 22
-Jeder Bürger des Kantons geniesst, unter Beobachtung der gesetzlichen
-Vorschriften, das Recht freier Niederlassung in allen Gemeinden.
-2
-Die Niederlassung der Schweizer Bürger richtet sich nach den Vorschriften des Bundes und jene der Ausländer nach den bestehenden Staatsverträgen.
-1
-
 Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 169), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-Fassung gemäss KRB vom 19. Nov. 1970, angenommen in der Volksabstimmung vom 7. Febr. 1971 (GS 20,
-75), gewährleistet durch BB vom 10. Juni 1971 (BBl 1971 I 1514).
+2)
+Fassung gemäss Änderung vom 28. Sept. 2006, angenommen in der Volksabstimmung vom 17. Juni 2007
+(GS 29, 229), gewährleistet durch BB vom 3./6. März 2008.
 3)
 Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
@@ -235,12 +232,17 @@ Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung v
 Terminologie in Angleichung an § 19 GO.
 1)
 
-2)
-
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
+§ 22
+Jeder Bürger des Kantons geniesst, unter Beobachtung der gesetzlichen
+Vorschriften, das Recht freier Niederlassung in allen Gemeinden.
+2
+Die Niederlassung der Schweizer Bürger richtet sich nach den Vorschriften des Bundes und jene der Ausländer nach den bestehenden Staatsverträgen.
+1
+
 § 23
 Das Kantonsbürgerrecht kann nur solchen Personen erteilt werden, die
 im Besitze eines Gemeindebürgerrechtes sind. Das erlangte Gemeindebürgerrecht fällt dahin, wenn das Kantonsbürgerrecht nicht innert Jahresfrist erworben wird.
@@ -277,25 +279,20 @@ Alle Kantonsbürger und -bürgerinnen und im Kanton gesetzlich niedergelassenen 
 befinden.2)
 1
 
-Fassung gemäss KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
 30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
 2)
-Fassung gemäss KRB vom 24. April 1980 (GS 22, 87), angenommen in der Volksabstimmung vom
+Fassung gemäss Änderung vom 24. April 1980 (GS 22, 87), angenommen in der Volksabstimmung vom
 28. Sept. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 88).
 1)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 3
-Der Stimmberechtigte kann das Stimmrecht frühestens 10 Tage nach der
-Hinterlegung des Heimatscheins ausüben.1)
-4–5
-. . . 2)
-6
 Wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist, hat
-kein Stimmrecht.1)
+kein Stimmrecht.1) 2)
 
 § 281)
 Das Gesetz bestimmt für jede Gemeindeart den Kreis der Stimmberechtigten.
@@ -303,14 +300,14 @@ Das Gesetz bestimmt für jede Gemeindeart den Kreis der Stimmberechtigten.
 Das Gesetz regelt die Einrichtung der Stimmregister und das Verfahren
 bei den Wahlen und Abstimmungen.
 
-Fassung gemäss KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
 30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
 2)
-Aufgehoben durch KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
+Die 10-tägige Karenzfrist im Abs. 3 wurde mit der Änderung vom 28. Sept. 2006 aufgehoben, angenommen
+in der Volksabstimmung vom 17. Juni 2007. Abs. 6 a.F. wird neu zu Abs. 3 (GS 29, 231).
 3)
-Fassung gemäss KRB vom 25. Okt. 1954, angenommen in der Volksabstimmung vom 6. Dez. 1954 (GS 17,
-192), gewährleistet durch BB vom 25. März 1955 (BBl 1955 I 567).
+Fassung gemäss Änderung vom 25. Okt. 1954, angenommen in der Volksabstimmung vom 6. Dez. 1954 (GS
+17, 192), gewährleistet durch BB vom 25. März 1955 (BBl 1955 I 567).
 1)
 
 8
@@ -334,26 +331,23 @@ d) durch die Wahl folgender Behörden und Beamten:
 1. der beiden Mitglieder des schweizerischen Ständerates für eine vierjährige Amtsdauer;
 2. der Mitglieder des Kantonsrates;
 3. der Mitglieder des Regierungsrates;
-4. der Mitglieder und Ersatzmitglieder des Kantonsgerichtes, des Obergerichtes und des Verwaltungsgerichtes; vorbehalten bleibt die Wahl
-ausserordentlicher Ersatzmitglieder durch den Kantonsrat gemäss § 41
-Bst. l;1)
+4. der Mitglieder und Ersatzmitglieder des Kantonsgerichtes, des Strafgerichtes1), des Obergerichtes und des Verwaltungsgerichtes; vorbehalten bleibt die Wahl ausserordentlicher Ersatzmitglieder durch den
+Kantonsrat gemäss § 41 Bst. l;2)
 § 32
-Jede Veränderung der schweizerischen Bundesverfassung2) muss dem
+Jede Veränderung der schweizerischen Bundesverfassung muss dem
 Volke zur Annahme oder Verwerfung vorgelegt werden.
 2
-Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme (Art. 1213) der Bundesverfassung).
+Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme der Bundesverfassung.
 1
 
+Fassung gemäss Änderung vom 28. Sept. 2006 (redaktionelle Nachführung des Strafgerichtes); angenommen in der Volksabstimmung vom 17. Juni 2007 (GS 29, 233), gewährleistet durch BB vom 3./6. März 2008.
+2)
 Fassung gemäss Änderung vom 28. März 1996, angenommen in der Volksabstimmung vom 9. Juni 1996
 (GS 25, 287), in Kraft am 1. Jan. 1997, gewährleistet durch BB vom 5. Juni 1997 (BBl 1997 III 955).
-2)
-SR 101
-3)
-Heute Art. 123 Abs. 3 BV (infolge der Änderung der Revisionsbestimmungen der BV vom 5. Juli 1891).
 1)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 § 331)
@@ -440,21 +434,23 @@ der Stimmberechtigung dürfen keine Gebühren bezogen werden.
 2. Abschnitt
 Gesetzgebende und aufsehende Gewalt
 § 381)
-1Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus wenigstens 70 und höchstens 80 Mitgliedern. Die Mitglie1)
+Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus wenigstens 70 und höchstens 80 Mitgliedern. Die Mitglie1
 
-Fassung gemäss KRB vom 28. Mai 1914, angenommen in der Volksabstimmung vom 26. Juli 1914
+1)
+
+Fassung gemäss Änderung vom 28. Mai 1914, angenommen in der Volksabstimmung vom 26. Juli 1914
 (GS 10, 287), gewährleistet durch BB vom 23. Dez. 1914 (AS 30, 669).
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 der des Kantonsrates werden durch die Einwohnergemeinden nach Massgabe
-ihrer durch die eidgenössische Volkszählung ermittelten Bevölkerungszahl
-gewählt.
+der nachgeführten kantonalen Bevölkerungsstatistik (Stand Ende Dezember
+des vorangehenden Kalenderjahres) gewählt.1)
 2
 Durch Kantonsratsbeschluss wird jeweilen festgesetzt, auf welche Bevölkerungszahl oder einen Bruchteil je ein Mitglied in den Kantonsrat zu
-wählen ist.1)
+wählen ist.
 § 392)
 § 40
 Der Kantonsrat ernennt durch geheime Abstimmung auf die Dauer von
@@ -479,7 +475,8 @@ Bundeskompetenz sowie der Verträge über Salzlieferungen;
 k) die Behandlung eingehender Bittschriften und Beschwerden;
 1
 
-Zurzeit beträgt die massgebende Bevölkerungszahl 1070, der Bruchteil 535 Einwohner; jede Gemeinde erhält mindestens zwei Vertreter (KRB vom 17. Dezember 1992 betr. die Kantonsratswahlen – GS 24, 183).
+Fassung gemäss Änderung vom 28. Sept. 2006, angenommen in der Volksabstimmung vom 17. Juni 2007
+(GS 29, 227), gewährleistet durch BB vom 3./6. März 2008.
 2)
 Aufgehoben durch Änderung vom 30. Jan. 1997, angenommen in der Volksabstimmung vom 8. Juni 1997
 (GS 25, 619), gewährleistet durch BB vom 15. Juni 1998 (BBl 1998 IV 3597).
@@ -490,7 +487,7 @@ Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung 
 Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
 5)
-Fassung gemäss KRB vom 1. April 1976, angenommen in der Volksabstimmung vom 13. Juni 1976
+Fassung gemäss Änderung vom 1. April 1976, angenommen in der Volksabstimmung vom 13. Juni 1976
 (GS 20, 689), gewährleistet durch BB vom 17. Dez. 1976 (BBl 1976 III 1547).
 1)
 
@@ -543,7 +540,7 @@ Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung 
 1)
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 2
@@ -583,7 +580,7 @@ Vgl. § 55 des KRB vom 1. Dez. 1932 über die Geschäftsordnung des Kantonsrates
 Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
 3)
-Fassung gemäss KRB vom 22. Juli 1940, angenommen in der Volksabstimmung vom 22. Sept. 1940
+Fassung gemäss Änderung vom 22. Juli 1940, angenommen in der Volksabstimmung vom 22. Sept. 1940
 (GS 14, 379), gewährleistet durch BB vom 26. März 1941 (AS 57, 321).
 1)
 2)
@@ -616,11 +613,11 @@ Wo dies nicht möglich ist und der im Gesetz vorgesehene Streitwert
 seine Zuständigkeit nicht übersteigt, hat er endschaftlich zu urteilen.
 1
 
-Fassung gemäss KRB vom 22. Juli 1940, angenommen in der Volksabstimmung vom 22. Sept. 1940
+Fassung gemäss Änderung vom 22. Juli 1940, angenommen in der Volksabstimmung vom 22. Sept. 1940
 (GS 14, 379), gewährleistet durch BB vom 26. März 1941 (AS 57, 321).
 2)
-Fassung gemäss KRB vom 1. April 1976, angenommen in der Volksabstimmung vom 13. Juni 1976 (GS 20,
-689), gewährleistet durch BB vom 17. Dez. 1976 (BBl 1976 III 1547).
+Fassung gemäss Änderung vom 1. April 1976, angenommen in der Volksabstimmung vom 13. Juni 1976
+(GS 20, 689), gewährleistet durch BB vom 17. Dez. 1976 (BBl 1976 III 1547).
 3)
 Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
@@ -630,7 +627,7 @@ Siehe KRB vom 25. April 1949 über die Geschäftsordnung des Regierungsrates und
 1)
 
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 § 51
@@ -651,6 +648,7 @@ bestimmten Zahl von Mitgliedern und Ersatzmitgliedern.3)
 …4)
 D. Obergericht
 § 545)
+1
 Das Obergericht besteht aus dem Präsidenten, sechs Mitgliedern und
 sechs Ersatzmitgliedern.
 2
@@ -659,8 +657,6 @@ Strafsachen. Es übt die Aufsicht über die gesamte Zivil- und Strafrechtspflege
 3
 In diesem Bereich kann es dem Kantonsrat den Erlass von Gesetzen und
 Beschlüssen vorschlagen.
-1
-
 E. Verwaltungsgericht 5)
 § 55
 1
@@ -729,7 +725,7 @@ Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung v
 1)
 
 17
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 § 60
@@ -769,13 +765,13 @@ Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung 
 Eingefügt durch Änderung vom 1. Sept. 1994, angenommen in der Volksabstimmung vom 4. Dez. 1994
 (GS 24, 531), gewährleistet durch BB vom 14. März 1996 (BBl 1996 I 1357), in Kraft am 1. Jan. 1995.
 4)
-Aufgehoben durch KRB vom 22. Juli 1940, angenommen in der Volksabstimmung vom 22. Sept. 1940
+Aufgehoben durch Änderung vom 22. Juli 1940, angenommen in der Volksabstimmung vom 22. Sept. 1940
 (GS 14, 379), gewährleistet durch BB vom 26. März 1941 (AS 57, 321).
 5)
-Fassung gemäss KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom 30. Nov.
-1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
+Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
 6)
-Aufgehoben durch KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
 30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
 1)
 
@@ -812,19 +808,17 @@ Das Gesetz regelt den Finanzausgleich unter den Gemeinden.
 
 § 75
 Niemand ist gehalten, Steuern zu bezahlen, welche speziell für eigentliche Kultuszwecke einer Religionsgenossenschaft, der er nicht angehört,
-auferlegt werden (Art. 49 der Bundesverfassung)3).
+auferlegt werden.
 
-Fassung gemäss KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom 30. Nov.
-1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-2)
-Aufgehoben durch KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
 30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-3)
-SR 101
+2)
+Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
 1)
 
 19
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 § 76
@@ -834,10 +828,10 @@ durch das Gesetz bestimmt.1)
 . . . 2)
 1
 
-Fassung gemäss KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom 30. Nov.
-1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
+Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
 2)
-Aufgehoben durch KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
 30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
 1)
 
@@ -860,35 +854,40 @@ An der Urne werden gewählt:
 a) die beiden Ständeräte;
 b) von den kantonalen Behörden:
 die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichts,
-des Kantonsgerichts und des Verwaltungsgerichts;
+des Kantonsgerichts, des Strafgerichts3) und des Verwaltungsgerichts;
 c) von den Behörden der Einwohnergemeinde:
 die Mitglieder des Grossen Gemeinderates, des Gemeinderates und der
-Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Gemeindeschreiber und der Friedensrichter.3)
+Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.4)
 2
 Bei diesen Wahlen muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens (Minderheitsvertretung) zur Anwendung kommen.
 3
-Die Mitglieder der Gerichte werden im Majorzverfahren gewählt.4)
+Die Mitglieder der Gerichte werden im Majorzverfahren gewählt.5)
 1
 
-4 – 5 5)
+4 – 5 6)
 
-Fassung vom 1. Sept. 1994, angenommen in der Volksabstimmung vom 4. Dez. 1994 (GS 24, 527), gewährleistet durch BB vom 14. März 1996 (BBl 1996 I 1357), in Kraft am 1. Jan. 1995.
+Fassung gemäss Änderung vom 1. Sept. 1994, angenommen in der Volksabstimmung vom 4. Dez. 1994
+(GS 24, 527), gewährleistet durch BB vom 14. März 1996 (BBl 1996 I 1357), in Kraft am 1. Jan. 1995.
 2)
 Fassung gemäss Änderung vom 30. Sept. 1999, angenommen in der Volksabstimmung vom 12. März 2000
 (GS 26, 585), gewährleistet durch BB vom 20. März 2001, in Kraft am 1. Jan. 2000.
 3)
-Fassung gemäss KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom 30. Nov.
-1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
+Fassung gemäss Änderung vom 28. Sept. 2006 (redaktionelle Nachtragung des Strafgerichts), angenommen
+in der Volksabstimmung vom 17. Juni 2007 (GS 29, 233), gewährleistet durch BB vom 3./6. März 2008.
 4)
+Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94). Die Urnenwahl der Gemeindeschreiber wurde mit Änderung vom 28. Sept. 2006 aufgehoben (angenommen in der Volksabstimmung vom
+17. Juni 2007; GS 29, 235).
+5)
 Fassung gemäss Änderung vom 25. Jan. 2001 (GS 27, 391); angenommen in der Volksabstimmung vom
 10. Juni 2001, gewährleistet durch BB vom 4. März / 12. März 2003 (GS 27, 391).
-5)
-Aufgehoben durch KRB vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
+6)
+Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
 30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
 1)
 
 21
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 5. TITEL
@@ -940,7 +939,7 @@ Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung 
 (GS 24, 177), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
 
 23
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 111.1
 7. TITEL1)
@@ -977,10 +976,28 @@ zur gleichen Zeit stattfinden.
 Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 177), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
 2)
-Eingefügt durch KRB vom 19. Nov. 1970, angenommen in der Volksabstimmung vom 7. Febr. 1971 (GS 20,
-75), gewährleistet durch BB vom 10. Juni 1971 (BBl 1971 I 1514).
+Eingefügt durch Änderung vom 19. Nov. 1970, angenommen in der Volksabstimmung vom 7. Febr. 1971
+(GS 20, 75), gewährleistet durch BB vom 10. Juni 1971 (BBl 1971 I 1514).
 3)
 Gegenstandslose UeB.
 1)
 
 24
+
+111.1
+§ 71)
+Die am 1.1.2007 beginnende Amtsdauer der Mitglieder des Ständerates
+wird um ein Jahr verlängert. Sie endet mit Beginn der Wintersession des
+Ständerates im Jahre 2011.
+§ 81)
+Die Gemeindeschreiber, die vor Inkrafttreten der Änderung in § 78 Abs. 1
+Bst. c) der Kantonsverfassung an der Urne gewählt wurden, bleiben bis zum
+Ablauf der laufenden Amtsperiode im Amt.
+
+1)
+
+Fassung gemäss Änderung vom 28. Sept. 2006, angenommen in der Volksabstimmung vom 17. Juni 2007
+(GS 29, 235, 237), gewährleistet durch BB vom 3./6. März 2008.
+
+25
+2. A. – 10. 4. 2008 – 4
