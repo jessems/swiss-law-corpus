@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "951.100"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/19895/de"
+version: "2007-06-18"
+source: "https://www.lexfind.ch/tolv/19896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4593"
 format: "pdf"
 ---
@@ -41,17 +41,21 @@ Anteil des öffentlichen Verkehrs am Gesamtverkehr an;
 b) wirkt auf die bestmögliche Bedienung von Basel-Stadt im nationalen und internationalen Fernverkehr hin;
 c) fördert die Verlagerung des Gütertransports auf umweltverträgliche Verkehrsmittel;
 d) sorgt für die Zusammenarbeit mit den Gemeinden, den Kantonen
-und der Eidgenossenschaft sowie ausländischen Gebietskörperschaften und schweizerischen Agglomerationsgemeinden.
-2
-Der Kanton und die Gemeinden achten unter Berücksichtigung der
-Wirtschaftlichkeit auf eine hohe Qualität des Angebots und auf eine
-leistungsfähige Verknüpfung der einzelnen Verkehrsarten, insbesondere auch mit dem übergeordneten öffentlichen Verkehr.
+und der Eidgenossenschaft sowie ausländischen Gebietskörperschaften und schweizerischen Agglomerationsgemeinden;
+
 1
-1. 1. 2006 72
+1. 10. 2007 77
 
 951.100
 
 Öffentlicher Verkehr
+
+e) 1) misst der Steigerung der Wohn- und Lebensqualität besonderes
+Gewicht bei.
+2
+Der Kanton und die Gemeinden achten unter Berücksichtigung der
+Wirtschaftlichkeit auf eine hohe Qualität des Angebots und auf eine
+leistungsfähige Verknüpfung der einzelnen Verkehrsarten, insbesondere auch mit dem übergeordneten öffentlichen Verkehr.
 
 ii. steuerungsinstrumente
 Programm des öffentlichen Verkehrs
@@ -71,13 +75,30 @@ Leistungsbestellung
 zur Umsetzung des ÖV-Programms, schliesst der Kanton Leistungsvereinbarungen mit den Erbringern der Verkehrsleistungen ab. Die
 Leistungsvereinbarungen umschreiben insbesondere Art, Umfang,
 Kosten und Erlöse der zu erbringenden Leistungen, die vereinbarten
-Abgeltungen sowie die Anforderungen bezüglich Qualität, Wirtschaftlichkeit und Umweltverträglichkeit der Leistungserbringung.
+Abgeltungen sowie die Anforderungen bezüglich Qualität, Wirtschaftlichkeit und Umweltverträglichkeit der Leistungserbringung. Bei der
+Bestellung von Busleistungen im Ortsverkehr werden die Emissionsanforderungen an die Fahrzeuge nach dem jeweiligen Stand der Technik
+festgelegt2).
 2
 Die Leistungsvereinbarungen werden in der Regel für eine Periode
 von einem Jahr abgeschlossen. Der Kanton kann mit Leistungserbringern mehrjährige Leistungs- oder Rahmenvereinbarungen abschliessen, sofern es die Planungssicherheit erfordert.
 3
 Der Kanton kann, mit Ausnahme des Ortsverkehrs, von ihm abzugeltende Leistungen ausschreiben. Der Entscheid über die Ausschreibung
 obliegt dem Regierungsrat.
+1)
+
+§ 3 Abs. 1 lit. e eingefügt durch GRB vom 7. 2. 2007, angenommen in der Volksabstimmung vom 17. 6. 2007 (wirksam seit 18. 6. 2007; Ratschlag Nr. 04.1871.03,
+Kommissionsbericht Nr. 04.1871.04).
+2)
+§ 5 Abs. 1: 3. Satz beigefügt durch GRB vom 7. 2. 2007, angenommen in
+der Volksabstimmung vom 17. 6. 2007 (wirksam seit 18. 6. 2007; Ratschlag
+Nr. 04.1871.03, Kommissionsbericht Nr. 04.1871.04).
+
+2
+
+Öffentlicher Verkehr: G
+
+951.100
+
 Beteiligung an Unternehmungen sowie Tarif- und Verkehrsverbünden
 § 6. Der Kanton kann Unternehmungen des öffentlichen Verkehrs
 besitzen oder sich an diesen beteiligen.
@@ -86,12 +107,6 @@ Der Kanton kann sich an Tarif- und Verkehrsverbünden beteiligen
 und ihnen Beiträge ausrichten.
 Erstellung, Unterhalt und Betrieb der kantonseigenen Verkehrsinfrastruktur
 § 7. Der Kanton kann Erstellung, Unterhalt und Betrieb der kantonseigenen Infrastruktur des öffentlichen Verkehrs an Dritte übertragen.
-
-2
-
-Öffentlicher Verkehr: G
-
-951.100
 
 iii. förderungsmassnahmen
 Förderungsgrundsätze
@@ -114,6 +129,14 @@ d) die vom Kanton bestellten Sonderverkehrsleistungen zur Sicherstellung eines �
 Die Gemeinden oder Dritte können zusätzlich zu dem vom Kanton
 bestellten Angebot weitere Leistungen bestellen. Diese Leistungen
 sind grundsätzlich vom jeweiligen Besteller abzugelten.
+
+3
+1. 10. 2007 77
+
+951.100
+
+Öffentlicher Verkehr
+
 Tarifmassnahmen und Marketing
 § 10. Der Kanton fördert attraktive Tarife im öffentlichen Verkehr.
 Er kann hierzu insbesondere finanzielle Beiträge an Tarifverbünde zur
@@ -126,14 +149,6 @@ Investitionsbeiträge
 2
 Investitionsbeiträge aufgrund anderer Rechtsgrundlagen bleiben
 vorbehalten.
-
-3
-1. 1. 2006 72
-
-951.100
-
-Öffentlicher Verkehr
-
 Bestellung von festen Anlagen und Fahrzeugen
 § 12. Der Kanton und die Gemeinden können feste Anlagen des öffentlichen Verkehrs und Fahrzeuge von sich aus bestellen und finanzieren, soweit Dritte zur Erstellung und Finanzierung der Anlagen oder
 Fahrzeuge nicht verpflichtet sind. Dabei kann die Bestellung von der
@@ -159,6 +174,12 @@ werden können, fördert der Kanton geeignete Fahrdienste.
 Die Massnahmen sind regional mit den betroffenen Gemeinwesen
 sowie den Unternehmungen des öffentlichen Verkehrs abzustimmen.
 
+4
+
+Öffentlicher Verkehr: G
+
+951.100
+
 iv. finanzierung
 Globalbudget
 § 14. Auf Basis des ÖV-Programms wird für den Bereich des öffentlichen Verkehrs jährlich ein Globalbudget erstellt, das zur Finanzierung
@@ -169,12 +190,6 @@ Leistungsvereinbarungen ein entsprechender mehrjähriger Kredit beantragt.
 Finanzierung von Investitionen und Investitionsbeiträgen
 § 15. Die Finanzierung von Investitionen und Investitionsbeiträgen
 erfolgt mit Einzelkrediten entsprechend den Bestimmungen des Finanzhaushaltsgesetzes.
-
-4
-
-Öffentlicher Verkehr: G
-
-951.100
 
 v. organisation
 Grosser Rat und Regierungsrat
@@ -201,6 +216,13 @@ Grossen Rates fallenden Geschäfte.
 3
 Der Regierungsrat erlässt die zu diesem Gesetz nötigen Ausführungsvorschriften.
 
+5
+1. 10. 2007 77
+
+951.100
+
+Öffentlicher Verkehr
+
 vi. übergangs- und schlussbestimmungen
 Übergangsbestimmungen
 § 17. Das im Zeitpunkt des Wirksamwerdens dieses Gesetzes bestehende Angebot im regionalen Personenverkehr und im Ortsverkehr
@@ -209,22 +231,14 @@ wird bis zum Abschluss neuer Leistungsvereinbarungen weitergeführt.
 Bestehende Förderungsmassnahmen nach bisherigem Recht werden
 innerhalb von spätestens drei Jahren durch Förderungsmassnahmen
 nach diesem Gesetz ersetzt.
-
-5
-1. 1. 2006 72
-
-951.100
-
-Öffentlicher Verkehr
-
 Schlussbestimmungen
 § 18. Dieses Gesetz ist zu publizieren; es ist der Gesamtheit der
 Stimmberechtigten zum Entscheid vorzulegen, falls die Volksinitiative
 «Für einen behinderten- und betagtengerechten öffentlichen Nah- und
-Regionalverkehr» nicht zurückgezogen wird.1) Wird das Initiativbegehren zurückgezogen, so ist das Gesetz erneut zu publizieren und unterliegt danach dem fakultativen Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.2)
+Regionalverkehr» nicht zurückgezogen wird.3) Wird das Initiativbegehren zurückgezogen, so ist das Gesetz erneut zu publizieren und unterliegt danach dem fakultativen Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.4)
 
-1)
-2)
+3)
+4)
 
 6
 
