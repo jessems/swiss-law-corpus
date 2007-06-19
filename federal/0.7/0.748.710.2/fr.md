@@ -4,8 +4,8 @@ sr: "0.748.710.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509"
 title: "Convention du 16 décembre 1970 pour la répression de la capture illicite d'aéronefs"
 lang: "fr"
-version: "2004-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20040907/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20040907-fr-pdf-a.pdf"
+version: "2007-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20070620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20070620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 7 juin 19711
 Instrument de ratification déposé par la Suisse le 14 septembre 1971
 Entrée en vigueur pour la Suisse le 14 octobre 1971
 
-(Etat le 5 avril 2005)
+(Etat le 20 juin 2007)
 
 Préambule
 Les Etats parties à la présente convention,
@@ -103,7 +103,6 @@ Les Etats contractants qui constituent pour le transport aérien des organisatio
 d’exploitation en commun ou des organismes internationaux d’exploitation et qui
 exploitent des aéronefs faisant l’objet d’une immatriculation commune ou internationale désignent, pour chaque aéronef, suivant les modalités appropriées, l’Etat qui
 exerce la compétence et aura les attributions de l’Etat d’immatriculation aux fins de
-la présente convention. Ils aviseront de cette désignation l’Organisation de
 
 2
 
@@ -111,6 +110,7 @@ Répression de la capture illicite d'aéronefs
 
 0.748.710.2
 
+la présente convention. Ils aviseront de cette désignation l’Organisation de
 l’Aviation civile internationale, qui en informera tous les Etats Parties à la présente
 convention.
 Art. 6
@@ -145,7 +145,6 @@ pas lié par un traité d’extradition, il a la latitude de considérer la pré
 comme constituant la base juridique de l’extradition en ce qui concerne l’infraction.
 L’extradition est subordonnée aux autres conditions prévues par le droit de l’Etat
 requis.
-
 3
 
 0.748.710.2
@@ -159,7 +158,8 @@ ayant été commise tant au lieu de sa perpétration que sur le territoire des E
 d’établir leur compétence en vertu de l’article 4, paragraphe 1.
 Art. 9
 1. Lorsque l’un des actes prévus à l’article 1er, alinéa a, est accompli ou sur le point
-d’être accompli, les Etats contractants prennent toutes mesures appropriées pour restituer ou conserver le contrôle de l’aéronef au commandant légitime.
+d’être accompli, les Etats contractants prennent toutes mesures appropriées pour
+restituer ou conserver le contrôle de l’aéronef au commandant légitime.
 2. Dans les cas visés au paragraphe précédent, tout Etat contractant sur le territoire
 duquel se trouvent l’aéronef, les passagers ou l’équipage facilite aux passagers et à
 l’équipage la poursuite de leur voyage aussitôt que possible. Il restitue sans retard
@@ -192,13 +192,14 @@ Art. 12
 1. Tout différend entre des Etats contractants concernant l’interprétation ou
 l’application de la présente convention qui ne peut pas être réglé par voie de négociation est soumis à l’arbitrage, à la demande de l’un d’entre eux. Si, dans les six
 mois qui suivent la date de la demande d’arbitrage, les Parties ne parviennent pas à
-se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles
+
 4
 
 Répression de la capture illicite d'aéronefs
 
 0.748.710.2
 
+se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles
 peut soumettre le différend à la Cour internationale de Justice, en déposant une requête conformément au Statut de la Cour.
 2. Chaque Etat pourra, au moment où il signera ou ratifiera la présente convention
 ou y adhérera, déclarer qu’il ne se considère pas lié par les dispositions du paragraphe précédent. Les autres Etats contractants ne seront pas liés par lesdites dispositions envers tout Etat contractant qui aura formulé une telle réserve.
@@ -209,7 +210,8 @@ Art. 13
 des Etats participant à la Conférence internationale de droit aérien tenue à La Haye
 du ler au 16 décembre 1970 (ci-après dénommée «la Conférence de La Haye»).
 Après le 31 décembre 1970, elle sera ouverte à la signature de tous les Etats à Washington, à Londres et à Moscou. Tout Etat qui n’aura pas signé la convention avant
-qu’elle soit entrée en vigueur conformément au paragraphe 3 du présent article pourra y adhérer à tout moment.
+qu’elle soit entrée en vigueur conformément au paragraphe 3 du présent article
+pourra y adhérer à tout moment.
 2. La présente convention est soumise à la ratification des Etats signataires. Les
 instruments de ratification ainsi que les instruments d’adhésion seront déposés auprès des gouvernements des Etats-Unis d’Amérique, du Royaume-Uni de GrandeBretagne et d’Irlande du Nord et de l’Union des Républiques socialistes soviétiques,
 qui sont désignés par les présentes comme gouvernements dépositaires.
@@ -252,10 +254,10 @@ soixante-dix, en trois exemplaires originaux comprenant chacun quatre textes aut
 
 Répression de la capture illicite d'aéronefs
 
-Champ d’application le 7 septembre 2004
+Champ d'application le 20 juin 20074
 Etats parties
 
-Ratification4
+Ratificationa
 Adhésion (A)
 Déclaration de
 succession (S)
@@ -264,7 +266,8 @@ Afghanistan
 Afrique du Sud*
 Albanie
 Algérie*
-Allemagne
+Allemagne*
+Andorre*
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite*
@@ -293,14 +296,13 @@ Cambodge
 Cameroun
 Canada
 Cap-Vert
-Chili*
-Chine (Taiwan)
 
 29 août
 30 mai
 21 octobre
 6 octobre
 11 octobre
+24 septembre
 12 mars
 22 juillet
 14 juin
@@ -329,8 +331,6 @@ Chine (Taiwan)
 14 avril
 19 juin
 20 octobre
-2 février
-27 juillet
 
 4
 
@@ -341,6 +341,7 @@ Entrée en vigueur
 1997 A
 1995 A
 1974
+2004 A
 1998 A
 1985 A
 1974 A
@@ -369,14 +370,13 @@ Entrée en vigueur
 1988 A
 1972
 1977 A
-1972
-1972
 
 28 septembre
 29 juin
 20 novembre
 5 novembre
 10 novembre
+24 octobre
 11 février
 21 août
 14 juillet
@@ -405,14 +405,13 @@ Entrée en vigueur
 14 mai
 19 juillet
 19 novembre
-3 mars
-26 août
 
 1979
 1972
 1997
 1995
 1974
+2004
 1998
 1985
 1974
@@ -441,12 +440,9 @@ Entrée en vigueur
 1988
 1972
 1977
-1972
-1972
 
-Les instruments de ratification ou d’adhésion sont déposés auprès des Gouvernements des
-Etats-Unis, du Royaume-Uni et de la Russie, soit simultanément ou à des dates différentes, soit auprès de l’un seulement ou de plusieurs des Gouvernements précités. Les dates
-figurant dans la présente liste sont celles qui ont trait à la première ratification ou adhésion intervenue.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 7
 
@@ -456,14 +452,16 @@ Aviation
 
 Etats parties
 
-Ratification4
+Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Chili*
+Chine (Taiwan)
 Chine*
-Hong Kong* a
-Macao* b
+Hong Kong* b
+Macao* c
 Chypre
 Colombie
 Comores
@@ -494,7 +492,7 @@ Géorgie
 Ghana
 Grèce
 Grenade
-Guatemala
+Guatemala*
 Guinée
 Guinée équatoriale
 Guinée-Bissau
@@ -502,10 +500,10 @@ Guyana
 Haïti
 Honduras
 Hongrie
-Iles Marshall
-Inde*
-Indonésie*
+Iles Cook
 
+2 février
+27 juillet
 10 septembre
 3 juin
 27 octobre
@@ -547,14 +545,14 @@ Indonésie*
 9 mai
 13 avril
 13 août
-31 mai
-12 novembre
-27 août
+14 avril
 
 8
 
 Entrée en vigueur
 
+1972
+1972
 1980 A
 1997
 1999
@@ -596,10 +594,10 @@ Entrée en vigueur
 1984 A
 1987 A
 1971
-1989 A
-1982
-1976
+2005 A
 
+3 mars
+26 août
 10 octobre
 1er juillet
 20 décembre
@@ -641,10 +639,10 @@ Entrée en vigueur
 8 juin
 13 mai
 14 octobre
-30 juin
-12 décembre
-26 septembre
+14 mai
 
+1972
+1972
 1980
 1997
 1999
@@ -686,21 +684,24 @@ Entrée en vigueur
 1984
 1987
 1971
-1989
-1982
-1976
-
-0.748.710.2
+2005
 
 Répression de la capture illicite d'aéronefs
 
+0.748.710.2
+
 Etats parties
 
-Ratification4
+Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Iles Marshall
+Inde*
+Indonésie*
 Iran
 Iraq
 Irlande
@@ -713,19 +714,20 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
-Koweït
+Koweït*
 Laos
 Lesotho
 Lettonie
 Liban
 Libéria
-Libye
+Libye*
 Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
 Madagascar
 Malaisie
+Malawi*
 Maldives
 Mali
 Malte
@@ -736,295 +738,257 @@ Mexique
 Moldova
 Monaco
 Mongolie*
+Monténégro
 Mozambique*
 Myanmar
+Namibie
 Nauru
+
+31 mai
+1989 A
+12 novembre 1982
+27 août
+1976
+25 janvier
+1972
+4 janvier
+1972
+24 novembre 1975 A
+29 juin
+1973 A
+16 août
+1971
+19 février
+1974
+16 septembre 1983
+19 avril
+1971
+16 novembre 1971
+4 avril
+1995 A
+11 janvier
+1977 A
+25 février
+2000 A
+25 mai
+1979
+27 mars
+1989
+27 juillet
+1978 A
+23 octobre
+1998 A
+10 août
+1973 A
+1er février
+1982 A
+4 octobre
+1978 A
+23 février
+2001
+4 décembre 1996 A
+22 novembre 1978
+7 janvier
+1998 S
+18 novembre 1986 A
+4 mai
+1985
+21 décembre 1972 A
+1er septembre 1987 A
+17 août
+1971 A
+14 juin
+1991 A
+24 octobre
+1975 A
+25 avril
+1983 A
+1er novembre 1978 A
+19 juillet
+1972
+21 mai
+1997 A
+3 juin
+1983 A
+8 octobre
+1971
+9 janvier
+2007 S
+16 janvier
+2003 A
+20 mai
+1996 A
+4 novembre 2005 A
+17 mai
+1984 A
+
+30 juin
+1989
+12 décembre 1982
+26 septembre 1976
+24 février
+1972
+3 février
+1972
+24 décembre 1975
+29 juillet
+1973
+14 octobre
+1971
+21 mars
+1974
+16 octobre
+1983
+14 octobre
+1971
+16 décembre 1971
+4 mai
+1995
+10 février
+1977
+27 mars
+2000
+24 juin
+1979
+26 avril
+1989
+26 août
+1978
+22 novembre 1998
+9 septembre 1973
+3 mars
+1982
+3 novembre 1978
+25 mars
+2001
+3 janvier
+1997
+21 décembre 1978
+17 novembre 1991
+18 décembre 1986
+3 juin
+1985
+20 janvier
+1973
+1er octobre 1987
+14 octobre
+1971
+14 juillet
+1991
+23 novembre 1975
+25 mai
+1983
+1er décembre 1978
+18 août
+1972
+20 juin
+1997
+3 juillet
+1983
+7 novembre 1971
+3 juin
+2006
+15 février
+2003
+19 juin
+1996
+4 décembre 2005
+16 juin
+1984
+9
+
+0.748.710.2
+
+Aviation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Népal
 Nicaragua
 Niger
 Nigéria
 Norvège
+Nouvelle-Zélande*
+Oman*
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée*
+Paraguay
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+Pérou*
+Philippines
+Pologne*
+Portugal*
+Qatar*
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie*
+Royaume-Uni*
+Anguilla
+Iles Salomon britanniques
+Territoires sous la souveraineté
+territoriale du Royaume-Uni
+Russiec
+Rwanda
+Sainte-Lucie
+Saint-Vincent-et-les Grenadines
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
 
-25 janvier
-4 janvier
-24 novembre
-29 juin
-16 août
-19 février
-16 septembre
-19 avril
-16 novembre
-4 avril
-11 janvier
-25 février
-25 mai
-27 mars
-27 juillet
-23 octobre
-10 août
-1er février
-4 octobre
-23 février
-4 décembre
-22 novembre
-7 janvier
-18 novembre
-4 mai
-1er septembre
-17 août
-14 juin
-24 octobre
-25 avril
-1er novembre
-19 juillet
-21 mai
-3 juin
-8 octobre
-16 janvier
-20 mai
-17 mai
 10 janvier
 6 novembre
 15 octobre
 3 juillet
 23 août
+12 février
+2 février
+27 mars
+7 février
+29 novembre
+3 août
+10 mars
+4 décembre
+4 février
+27 août
+27 août
+20 décembre
+28 avril
+26 mars
+21 mars
+27 novembre
+26 août
+1er juillet
+22 juin
+14 novembre
+10 juillet
+22 décembre
+22 décembre
+22 décembre
 
-Entrée en vigueur
-
-1972
-1972
-1975 A
-1973 A
-1971
-1974
-1983
-1971
-1971
-1995 A
-1977 A
-2000 A
-1979
-1989
-1978 A
-1998 A
-1973 A
-1982 A
-1978 A
-2001
-1996 A
-1978
-1998 S
-1986 A
-1985
-1987 A
-1971 A
-1991 A
-1975 A
-1983 A
-1978 A
-1972
-1997 A
-1983 A
-1971
-2003 A
-1996 A
-1984 A
 1979 A
 1973 A
 1971
 1973 A
 1971
-
-24 février
-3 février
-24 décembre
-29 juillet
-14 octobre
-21 mars
-16 octobre
-14 octobre
-16 décembre
-4 mai
-10 février
-27 mars
-24 juin
-26 avril
-26 août
-22 novembre
-9 septembre
-3 mars
-3 novembre
-25 mars
-3 janvier
-21 décembre
-17 novembre
-18 décembre
-3 juin
-1er octobre
-14 octobre
-14 juillet
-23 novembre
-25 mai
-1er décembre
-18 août
-20 juin
-3 juillet
-7 novembre
-15 février
-19 juin
-16 juin
-9 février
-6 décembre
-14 novembre
-2 août
-14 octobre
-
-1972
-1972
-1975
-1973
-1971
 1974
-1983
-1971
-1971
-1995
-1977
-2000
-1979
-1989
-1978
-1998
-1973
-1982
-1978
-2001
-1997
-1978
-1991
-1986
-1985
-1987
-1971
-1991
-1975
-1983
-1978
-1972
-1997
-1983
-1971
-2003
-1996
-1984
-1979
-1973
-1971
-1973
-1971
-
-9
-
-0.748.710.2
-
-Etats parties
-
-Aviation
-
-Ratification4
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Nouvelle-Zélande*
-12 février
-Iles Cook
-13 août
-Oman*
-2 février
-Ouganda
-27 mars
-Ouzbékistan
-7 février
-Pakistan
-29 novembre
-Palaos
-3 août
-Panama
-10 mars
-Papouasie-Nouvelle-Guinée*
-4 décembre
-Paraguay
-4 février
-27 août
-Pays-Bas*
-Antilles néerlandaises
-Pérou*
-28 avril
-Philippines
-26 mars
-Pologne*
-21 mars
-Portugal
-27 novembre
-26 août
-Qatar*
-République centrafricaine
-1er juillet
-République dominicaine
-22 juin
-République tchèque
-14 novembre
-Roumanie*
-10 juillet
-Royaume-Uni
-22 décembre
-Territoires sous souveraineté
-britannique et protectorat
-des Iles Salomon,
-Anguilla
-22 décembre
-Russie*
-24 septembre
-Rwanda
-3 novembre
-Sainte-Lucie
-8 novembre
-Saint-Vincent-et-les Grenadines29 novembre
-Samoa
-9 juillet
-Sénégal
-3 février
-Serbie-et-Monténégro
-23 juillet
-Seychelles
-29 décembre
-Sierra Leone
-13 novembre
-Singapour
-12 avril
-Slovaquie
-13 décembre
-Slovénie
-27 mai
-Soudan
-18 janvier
-Sri Lanka
-30 mai
-Suède
-7 juillet
-Suisse
-14 septembre
-Suriname
-27 octobre
-Swaziland
-27 décembre
-10
-
-Entrée en vigueur
-
-1974
-1986 A
 1977 A
 1972 A
 1994 A
@@ -1034,6 +998,8 @@ Entrée en vigueur
 1975 S
 1972
 1973
+1973
+1985
 1978 A
 1973
 1972
@@ -1044,9 +1010,15 @@ Entrée en vigueur
 1994 S
 1972
 1971
+1971
+1971
 
+9 février
+6 décembre
+14 novembre
+2 août
+14 octobre
 14 mars
-12 septembre
 4 mars
 26 avril
 9 mars
@@ -1057,6 +1029,7 @@ Entrée en vigueur
 5 mars
 26 septembre
 11 juillet
+1er janvier
 28 mai
 25 avril
 20 avril
@@ -1067,9 +1040,15 @@ Entrée en vigueur
 1er janvier
 9 août
 21 janvier
+21 janvier
+21 janvier
 
+1979
+1973
+1971
+1973
+1971
 1974
-1986
 1977
 1972
 1994
@@ -1080,6 +1059,7 @@ Entrée en vigueur
 1972
 1973
 1974
+1986
 1978
 1973
 1972
@@ -1090,6 +1070,23 @@ Entrée en vigueur
 1993
 1972
 1972
+1972
+1972
+
+22 décembre
+24 septembre
+3 novembre
+8 novembre
+29 novembre
+9 juillet
+8 mai
+3 février
+23 juillet
+29 décembre
+13 novembre
+12 avril
+13 décembre
+27 mai
 
 1971
 1971
@@ -1097,6 +1094,7 @@ Entrée en vigueur
 1983 A
 1991 A
 1998 A
+2006 A
 1978
 2001 S
 1978 A
@@ -1104,12 +1102,6 @@ Entrée en vigueur
 1978
 1995
 1992 S
-1979 A
-1978 A
-1971
-1971
-1978 S
-1999 A
 
 21 janvier
 24 octobre
@@ -1117,6 +1109,7 @@ Entrée en vigueur
 8 décembre
 29 décembre
 8 août
+7 juin
 5 mars
 27 avril
 28 janvier
@@ -1124,12 +1117,6 @@ Entrée en vigueur
 12 mai
 1er janvier
 25 juin
-17 février
-29 juin
-14 octobre
-14 octobre
-25 novembre
-26 janvier
 
 1972
 1971
@@ -1137,6 +1124,7 @@ Entrée en vigueur
 1983
 1991
 1998
+2006
 1978
 1992
 1979
@@ -1144,12 +1132,10 @@ Entrée en vigueur
 1978
 1993
 1991
-1979
-1978
-1971
-1971
-1975
-2000
+
+10
+
+Entrée en vigueur
 
 0.748.710.2
 
@@ -1157,11 +1143,17 @@ Répression de la capture illicite d'aéronefs
 
 Etats parties
 
-Ratification4
+Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
@@ -1182,6 +1174,12 @@ Yémen
 Zambie
 Zimbabwe
 
+18 janvier
+30 mai
+7 juillet
+14 septembre
+27 octobre
+27 décembre
 10 juillet
 29 février
 9 août
@@ -1208,8 +1206,16 @@ a
 
 b
 
+c
+
 Entrée en vigueur
 
+1979 A
+1978 A
+1971
+1971
+1978 S
+1999 A
 1980 A
 1996 A
 1983 A
@@ -1230,6 +1236,12 @@ Entrée en vigueur
 1987 A
 1989 A
 
+17 février
+29 juin
+14 octobre
+14 octobre
+25 novembre
+26 janvier
 9 août
 30 mars
 8 septembre
@@ -1250,6 +1262,12 @@ Entrée en vigueur
 2 avril
 8 mars
 
+1979
+1978
+1971
+1971
+1975
+2000
 1980
 1996
 1983
@@ -1272,10 +1290,12 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile
-internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+Les instruments de ratification ou d’adhésion sont déposés auprès des Gouvernements des
+Etats-Unis, du Royaume-Uni et de la Russie, soit simultanément ou à des dates différentes, soit auprès de l’un seulement ou de plusieurs des Gouvernements précités. Les dates
+figurant dans la présente liste sont celles qui ont trait à la première ratification ou adhésion intervenue.
 Du 21 janv. 1972 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
 Kong est devenue une Région administrative spéciale (RAS) de la République populaire
