@@ -4,8 +4,8 @@ sr: "0.748.710.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509"
 title: "Convenzione del 16 dicembre 1970 per la repressione della cattura illecita di aeromobili"
 lang: "it"
-version: "2004-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20040907/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20040907-it-pdf-a.pdf"
+version: "2007-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20070620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20070620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 7 giugno 19712
 Ratificata dalla Svizzera con strumento depositato il 14 settembre 1971
 Entrata in vigore per la Svizzera il 14 ottobre 1971
 
-(Stato 5 aprile 2005)
+(Stato 20 giugno 2007)
 
 Preambolo
 Gli Stati partecipanti alla presente convenzione,
@@ -262,7 +262,7 @@ In fede di che i plenipotenziari sottoscritti, debitamente autorizzati, hanno fi
 presente convenzione.
 Fatto all’Aia, il 16 dicembre 1970, in tre esemplari originali comprendente ciascuno
 quattro testi autentici redatti nelle lingue francese, inglese, spagnola e russa.
-(Si omettono le firme)
+(Seguono le firme)
 
 4
 5
@@ -272,14 +272,14 @@ quattro testi autentici redatti nelle lingue francese, inglese, spagnola e russa
 RS 0.120
 RS 0.748.0
 
-La repressione della cattura illecita di aeromobili – Conv.
-
 0.748.710.2
 
-Campo d'applicazione il 7 settembre 2004
+La repressione della cattura illecita di aeromobili – Conv.
+
+Campo d'applicazione il 20 giugno 20076
 Stati partecipanti
 
-Ratifica6
+Ratifica a
 Adesione (A)
 Dichiarazione di
 successione (S)
@@ -287,6 +287,7 @@ successione (S)
 Afghanistan
 Albania
 Algeria*
+Andorra*
 Angola
 Antigua e Barbuda
 Arabia Saudita*
@@ -315,13 +316,18 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile*
 Cina*
+Hong Kong* b
+Macao* c
+Cina (Taiwan)
 
 29 agosto
 21 ottobre
 6 ottobre
+24 settembre
 12 marzo
 22 luglio
 14 giugno
@@ -350,9 +356,13 @@ Cina*
 14 aprile
 19 giugno
 20 ottobre
+14 novembre
 12 luglio
 2 febbraio
 10 settembre
+3 giugno
+27 ottobre
+27 luglio
 
 6
 
@@ -361,6 +371,7 @@ Entrata in vigore
 1979
 1997 A
 1995 A
+2004 A
 1998 A
 1985 A
 1974 A
@@ -389,13 +400,18 @@ Entrata in vigore
 1988 A
 1972
 1977 A
+1994 S
 1972
 1972
 1980 A
+1997
+1999
+1972
 
 28 settembre
 20 novembre
 5 novembre
+24 ottobre
 11 febbraio
 21 agosto
 14 luglio
@@ -424,13 +440,18 @@ Entrata in vigore
 14 maggio
 19 luglio
 19 novembre
+1° gennaio
 11 agosto
 3 marzo
 10 ottobre
+1° luglio
+20 dicembre
+26 agosto
 
 1979
 1997
 1995
+2004
 1998
 1985
 1974
@@ -459,14 +480,16 @@ Entrata in vigore
 1988
 1972
 1977
+1993
 1972
 1972
 1980
+1997
+1999
+1972
 
-Gli strumenti di ratificazione o d’adesione sono depositati presso i Governi degli Stati
-Uniti d’America, del Regno Unito e dell’Unione Sovietica, sia simultaneamente o a date
-diverse, sia presso un solo o più Governi precitati. Le date nel presente elenco concernono
-la prima ratificazione o adesione.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 7
 
@@ -476,14 +499,11 @@ Aviazione
 
 Stati partecipanti
 
-Ratifica
+Ratifica a
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Cina (Taiwan)
-Hong Kong* a
-Macao* b
 Cipro
 Colombia
 Comore
@@ -492,16 +512,17 @@ Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba*
-Côte d'Ivoire
 Danimarca*
+Dominicana, Repubblica
 Ecuador*
 Egitto*
 El Salvador
 Emirati Arabi Uniti
 Estonia
-Etiopia
+Etiopia*
 Figi
 Filippine
 Finlandia
@@ -525,10 +546,9 @@ Guyana
 Haiti
 Honduras
 India*
+Indonesia*
+Iran
 
-27 luglio
-3 giugno
-27 ottobre
 6 giugno
 3 luglio
 1° agosto
@@ -537,10 +557,11 @@ India*
 28 aprile
 18 gennaio
 9 luglio
+9 gennaio
 12 giugno
 27 novembre
-9 gennaio
 17 ottobre
+22 giugno
 14 giugno
 28 febbraio
 17 gennaio
@@ -570,14 +591,13 @@ India*
 9 maggio
 13 aprile
 12 novembre
+27 agosto
+25 gennaio
 
 8
 
 Entrata in vigore
 
-1972
-1997
-1999
 1972 A
 1973
 1991 A
@@ -586,10 +606,11 @@ Entrata in vigore
 1983 A
 1973 A
 1971
+1973 A
 1993 S
 2001 A
-1973 A
 1972
+1978
 1971
 1975 A
 1973
@@ -619,10 +640,9 @@ Entrata in vigore
 1984 A
 1987 A
 1982
+1976
+1972
 
-26 agosto
-1° luglio
-20 dicembre
 6 luglio
 2 agosto
 31 agosto
@@ -631,10 +651,11 @@ Entrata in vigore
 28 maggio
 17 febbraio
 14 ottobre
+8 febbraio
 8 ottobre
 27 dicembre
-8 febbraio
 16 novembre
+22 luglio
 14 ottobre
 30 marzo
 16 febbraio
@@ -664,10 +685,9 @@ Entrata in vigore
 8 giugno
 13 maggio
 12 dicembre
+26 settembre
+24 febbraio
 
-1972
-1997
-1999
 1972
 1973
 1991
@@ -676,10 +696,11 @@ Entrata in vigore
 1983
 1973
 1971
+1973
 1991
 2001
-1973
 1972
+1978
 1971
 1975
 1973
@@ -709,21 +730,26 @@ Entrata in vigore
 1984
 1987
 1982
+1976
+1972
 
 La repressione della cattura illecita di aeromobili – Conv.
 
+0.748.710.2
+
 Stati partecipanti
 
-Ratifica
+Ratifica a
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Indonesia*
-Iran
+Entrata in vigore
+
 Iraq
 Irlanda
 Islanda
+Isole Cook
 Isole Marshall
 Israele
 Italia
@@ -754,8 +780,10 @@ Messico
 Moldova
 Monaco
 Mongolia*
+Montenegro
 Mozambico*
 Myanmar
+Namibia
 Nauru
 Nepal
 Nicaragua
@@ -763,103 +791,89 @@ Niger
 Nigeria
 Norvegia
 
-27 agosto
-25 gennaio
 4 gennaio
-24 novembre
+1972
+24 novembre 1975 A
 29 giugno
+1973 A
+14 aprile
+2005 A
 31 maggio
-16 agosto
-19 febbraio
-4 aprile
-11 gennaio
-25 febbraio
-25 maggio
-27 marzo
-27 luglio
-23 ottobre
-10 agosto
-1° febbraio
-4 ottobre
-23 febbraio
-4 dicembre
-22 novembre
-7 gennaio
-18 novembre
-21 dicembre
-4 maggio
-1° settembre
-17 agosto
-14 giugno
-24 ottobre
-1° novembre
-25 aprile
-19 luglio
-21 maggio
-3 giugno
-8 ottobre
-16 gennaio
-20 maggio
-17 maggio
-10 gennaio
-6 novembre
-15 ottobre
-3 luglio
-23 agosto
-
-0.748.710.2
-
-Entrata in vigore
-
-1976
-1972
-1972
-1975 A
-1973 A
 1989 A
+16 agosto
 1971
+19 febbraio
 1974
+4 aprile
 1995 A
+11 gennaio
 1977 A
+25 febbraio
 2000 A
+25 maggio
 1979
+27 marzo
 1989
+27 luglio
 1978 A
+23 ottobre
 1998 A
+10 agosto
 1973 A
-1982 A
+1° febbraio 1982 A
+4 ottobre
 1978 A
+23 febbraio
 2001
-1996 A
-1978
+4 dicembre 1996 A
+22 novembre 1978
+7 gennaio
 1998 S
-1986 A
-1972 A
+18 novembre 1986 A
+21 dicembre 1972 A
+4 maggio
 1985
-1987 A
+1° settembre 1987 A
+17 agosto
 1971 A
+14 giugno
 1991 A
+24 ottobre
 1975 A
-1978 A
+1° novembre 1978 A
+25 aprile
 1983 A
+19 luglio
 1972
+21 maggio
 1997 A
+3 giugno
 1983 A
+8 ottobre
 1971
+9 gennaio
+2007 S
+16 gennaio
 2003 A
+20 maggio
 1996 A
+4 novembre 2005 A
+17 maggio
 1984 A
+10 gennaio
 1979 A
-1973 A
+6 novembre 1973 A
+15 ottobre
 1971
+3 luglio
 1973 A
+23 agosto
 1971
 
-26 settembre
-24 febbraio
 3 febbraio
 24 dicembre
 29 luglio
+14 maggio
 30 giugno
 14 ottobre
 21 marzo
@@ -890,8 +904,10 @@ Entrata in vigore
 20 giugno
 3 luglio
 7 novembre
+3 giugno
 15 febbraio
 19 giugno
+4 dicembre
 16 giugno
 9 febbraio
 6 dicembre
@@ -899,11 +915,10 @@ Entrata in vigore
 2 agosto
 14 ottobre
 
-1976
-1972
 1972
 1975
 1973
+2005
 1989
 1971
 1974
@@ -934,15 +949,16 @@ Entrata in vigore
 1997
 1983
 1971
+2006
 2003
 1996
+2005
 1984
 1979
 1973
 1971
 1973
 1971
-
 9
 
 0.748.710.2
@@ -951,20 +967,21 @@ Stati partecipanti
 
 Aviazione
 
-Ratifica
+Ratifica a
 Adesione (A)
 Dichiarazione di
 successione (S)
 
 Nuova Zelanda*
 12 febbraio
-Isole Cook
-13 agosto
 Oman*
 2 febbraio
-27 agosto
 Paesi Bassi*
+27 agosto
 Antille olandesi
+27 agosto
+Aruba
+20 dicembre
 Pakistan
 29 novembre
 Palau
@@ -975,8 +992,8 @@ Papua Nuova Guinea*
 4 dicembre
 Paraguay
 4 febbraio
-Perù*
 28 aprile
+Perù*
 Polonia*
 21 marzo
 27 novembre
@@ -988,20 +1005,16 @@ Regno Unito*
 Regno Unito-Anguilla
 Regno Unito-Isole Salomone
 britanniche
-Regno Unito-Territori sotto
-la sovranità territoriale del
-Regno Unito
+Regno Unito-Territori sotto la
+sovranità territoriale del Regno
+Unito
 Rep. Centrafricana
 1° luglio
-Repubblica Ceca
-14 novembre
-Repubblica Dominicana
-22 giugno
 Romania*
 10 luglio
 Ruanda
 3 novembre
-Russia*
+Russia
 24 settembre
 Saint Lucia
 8 novembre
@@ -1009,11 +1022,13 @@ Saint Vincent e Grenadine
 29 novembre
 Samoa
 9 luglio
+São Tomé e Príncipe
+8 maggio
 Seicelle
 29 dicembre
 Senegal
 3 febbraio
-Serbia e Montenegro
+Serbia
 23 luglio
 Sierra Leone
 13 novembre
@@ -1037,14 +1052,17 @@ Sudan
 18 gennaio
 Suriname
 27 ottobre
+Svezia
+7 luglio
 10
 
 Entrata in vigore
 
 1974
-1986 A
 1977 A
 1973
+1973
+1985
 1973
 1995 A
 1972
@@ -1057,10 +1075,10 @@ Entrata in vigore
 1971
 
 14 marzo
-12 settembre
 4 marzo
 26 settembre
 11 luglio
+1° gennaio
 29 dicembre
 2 settembre
 9 aprile
@@ -1073,10 +1091,10 @@ Entrata in vigore
 21 gennaio
 
 1974
-1986
 1977
 1973
 1974
+1986
 1973
 1995
 1972
@@ -1089,14 +1107,13 @@ Entrata in vigore
 1972
 
 1991 A
-1994 S
-1978
 1972
 1987
 1971
 1983 A
 1991 A
 1998 A
+2006 A
 1978 A
 1978
 2001 S
@@ -1111,16 +1128,16 @@ Entrata in vigore
 1972
 1979 A
 1978 S
+1971
 
 31 luglio
-1° gennaio
-22 luglio
 9 agosto
 3 dicembre
 24 ottobre
 8 dicembre
 29 dicembre
 8 agosto
+7 giugno
 28 gennaio
 5 marzo
 27 aprile
@@ -1135,16 +1152,16 @@ Entrata in vigore
 29 giugno
 17 febbraio
 25 novembre
+14 ottobre
 
 1991
-1993
-1978
 1972
 1987
 1971
 1983
 1991
 1998
+2006
 1979
 1978
 1992
@@ -1159,17 +1176,19 @@ Entrata in vigore
 1972
 1979
 1975
+1971
+
+0.748.710.2
 
 La repressione della cattura illecita di aeromobili – Conv.
 
 Stati partecipanti
 
-Ratifica
+Ratifica a
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Svezia
 Svizzera
 Swaziland
 Tagikistan
@@ -1193,7 +1212,6 @@ Yemen
 Zambia
 Zimbabwe
 
-7 luglio
 14 settembre
 27 dicembre
 29 febbraio
@@ -1217,11 +1235,16 @@ Zimbabwe
 3 marzo
 6 febbraio
 
-0.748.710.2
+*
+
+a
+
+b
+
+c
 
 Entrata in vigore
 
-1971
 1971
 1999 A
 1996 A
@@ -1246,7 +1269,6 @@ Entrata in vigore
 1989 A
 
 14 ottobre
-14 ottobre
 26 gennaio
 30 marzo
 8 settembre
@@ -1270,7 +1292,6 @@ Entrata in vigore
 8 marzo
 
 1971
-1971
 2000
 1996
 1983
@@ -1293,20 +1314,30 @@ Entrata in vigore
 1987
 1989
 
-Riserve e dichiarazioni
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
-consultati sul sito internet dell’Organizzazione dell’aviazione civile internazionale:
-http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm oppure ottenuti presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Dal 21 gen. 1972 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una
+Riserve e dichiarazioni .
+Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
+Svizzera. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione
+dell’aviazione civile internazionale:
+http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm oppure ottenuti presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
+Gli strumenti di ratificazione o d’adesione sono depositati presso i Governi degli Stati
+Uniti d’America, del Regno Unito e dell’Unione Sovietica, sia simultaneamente o a date
+diverse, sia presso un solo o più Governi precitati. Le date nel presente elenco concernono
+la prima ratificazione o adesione.
+Dal 21 gen. 1972 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Dal 19 lug. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 6 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS
-Hong Kong.
-b Dal 19 lug. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 13 dic. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.
-*
+dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal
+20 dic. 1999.Dal 21 gen. 1972 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in
+base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997,
+Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
+Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile
+anche alla RAS Hong Kong dal 1° lug. 1997.
 
 11
 
