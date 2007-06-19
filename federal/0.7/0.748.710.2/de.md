@@ -4,8 +4,8 @@ sr: "0.748.710.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509"
 title: "Übereinkommen vom 16. Dezember 1970 zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen"
 lang: "de"
-version: "2004-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20040907/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20040907-de-pdf-a.pdf"
+version: "2007-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20070620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20070620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 7. Juni 19712
 Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1971
 In Kraft getreten für die Schweiz am 14. Oktober 1971
 
-(Stand am 5. April 2005)
+(Stand am 20. Juni 2007)
 
 Einleitung
 Die Vertragsstaaten dieses Übereinkommen
@@ -264,25 +264,26 @@ in vier verbindlichen Wortlauten in englischer, französischer, russischer und s
 SR 0.120
 SR 0.748.0
 
+0.748.710.2
+
 Bekämpfung der widerrechtlichen Inbesitznahme
 von Luftfahrzeugen
 
-0.748.710.2
-
-Geltungsbereich am 7. September 2004
+Geltungsbereich am 20. Juni 20076
 Vertragsstaaten
 
-Ratifikation6
+Ratifikation a
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten*
 Albanien
 Algerien*
+Andorra*
 Angola
 Antigua und Barbuda
 Äquatorialguinea
@@ -309,9 +310,10 @@ Bulgarien
 Burkina Faso
 Chile*
 China*
-Hongkong* a
-Macau* b
+Hongkong* b
+Macau* c
 China (Taiwan)
+Cook-Inseln
 Costa Rica
 Côte d'Ivoire
 
@@ -323,6 +325,7 @@ Côte d'Ivoire
 1997 B
 6. Oktober
 1995 B
+24. September 2004 B
 12. März
 1998 B
 22. Juli
@@ -374,6 +377,8 @@ Côte d'Ivoire
 1999
 27. Juli
 1972
+14. April
+2005 B
 9. Juli
 1971
 9. Januar
@@ -384,6 +389,8 @@ Côte d'Ivoire
 1975
 20. November 1997
 5. November 1995
+24. Oktober
+2004
 11. Februar
 1998
 21. August
@@ -438,6 +445,8 @@ Côte d'Ivoire
 20. Dezember 1999
 26. August
 1972
+14. Mai
+2005
 14. Oktober
 1971
 8. Februar
@@ -445,10 +454,8 @@ Côte d'Ivoire
 
 6
 
-Die Ratifikations- oder Beitrittsurkunden werden bei den Regierungen der Vereinigten
-Staaten von Amerika, des Vereinigten Königreichs und der Russischen Föderation hinterlegt, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder aber nur bei einer oder
-mehreren dieser Regierungen. Die in der Liste enthaltenen Daten betreffen die zuerst
-stattgefundene Hinterlegung.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 7
 
@@ -458,12 +465,12 @@ Luftfahrt
 
 Vertragsstaaten
 
-Ratifikation
+Ratifikation a
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Dänemark*
 Deutschland*
@@ -481,7 +488,7 @@ Georgien
 Ghana
 Grenada
 Griechenland
-Guatemala
+Guatemala*
 Guinea
 Guinea-Bissau
 Guyana
@@ -590,7 +597,8 @@ Komoren
 22. Juli
 1978
 24. Dezember 1992
-14. Oktober 1971
+14. Oktober
+1971
 16. Februar
 1973
 21. Januar
@@ -599,15 +607,18 @@ Komoren
 1972
 14. Januar
 1972
-18. Oktober 1972
-14. Oktober 1971
+18. Oktober
+1972
+14. Oktober
+1971
 28. Dezember 1978
 20. Mai
 1994
 11. Januar
 1974
 9. September 1978
-20. Oktober 1973
+20. Oktober
+1973
 15. Juni
 1979
 1. Juni
@@ -628,12 +639,16 @@ Komoren
 24. Dezember 1975
 29. Juli
 1973
-14. Oktober 1971
+14. Oktober
+1971
 21. März
 1974
-16. Oktober 1983
-14. Oktober 1971
-29. Oktober 1986
+16. Oktober
+1983
+14. Oktober
+1971
+29. Oktober
+1986
 16. Dezember 1971
 8. Dezember 1996
 14. Mai
@@ -662,12 +677,12 @@ von Luftfahrzeugen
 
 Vertragsstaaten
 
-Ratifikation
+Ratifikation a
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Kongo (Brazzaville)
 Kongo (Kinshasa)
@@ -675,18 +690,18 @@ Korea (Nord-)*
 Korea (Süd-)
 Kroatien
 Kuba*
-Kuwait
+Kuwait*
 Laos
 Lesotho
 Lettland
 Libanon
 Liberia
-Libyen
+Libyen*
 Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
-Malawi
+Malawi*
 Malaysia
 Malediven
 Mali
@@ -700,18 +715,18 @@ Mexiko
 Moldau
 Monaco
 Mongolei*
+Montenegro
 Mosambik*
 Myanmar
+Namibia
 Nauru
 Nepal
 Neuseeland*
-Cook-Inseln
 Nicaragua
 Niederlande*
+Aruba
 Niederländische Antillen
 Niger
-Nigeria
-Norwegen
 
 24. November 1989 B
 6. Juli
@@ -767,21 +782,23 @@ Norwegen
 1983 B
 8. Oktober
 1971
+9. Januar
+2007 N
 16. Januar
 2003 B
 20. Mai
 1996 B
+4. November 2005 B
 17. Mai
 1984 B
 10. Januar
 1979 B
 12. Februar
 1974
-13. August
-1986 B
 6. November 1973 B
 27. August
 1973
+20. Dezember 1985
 
 24. Dezember 1989
 5. August
@@ -790,7 +807,8 @@ Norwegen
 1983
 17. Februar
 1973
-8. Oktober 1991
+8. Oktober
+1991
 27. Dezember 2001
 24. Juni
 1979
@@ -813,8 +831,10 @@ Norwegen
 1973
 3. Juni
 1985
-1. Oktober 1987
-14. Oktober 1971
+1. Oktober
+1987
+14. Oktober
+1971
 14. Juli
 1991
 23. November 1975
@@ -831,32 +851,29 @@ Norwegen
 3. Juli
 1983
 7. November 1971
+3. Juni
+2006
 15. Februar
 2003
 19. Juni
 1996
+4. Dezember 2005
 16. Juni
 1984
 9. Februar
 1979
 14. März
 1974
-12. September 1986
 6. Dezember 1973
 26. September 1973
+1. Januar
+1986
 11. Juli
 1974
 14. November 1971
-2. August
-1973
-14. Oktober 1971
 
 15. Oktober
-3. Juli
-23. August
 
-1971
-1973 B
 1971
 
 9
@@ -867,13 +884,15 @@ Luftfahrt
 
 Vertragsstaaten
 
-Ratifikation
+Ratifikation a
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Nigeria
+Norwegen
 Oman*
 Österreich
 Pakistan
@@ -884,17 +903,18 @@ Paraguay
 Peru*
 Philippinen
 Polen*
-Portugal
+Portugal*
 Ruanda
 Rumänien*
-Russland*
+Russland
 Sambia
 Samoa
+São Tomé und Príncipe
 Saudi-Arabien*
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -915,10 +935,11 @@ Tansania
 Thailand
 Togo
 Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
 
+3. Juli
+1973 B
+23. August
+1971
 2. Februar
 1977 B
 11. Februar
@@ -946,6 +967,8 @@ Tschechische Republik
 1987 B
 9. Juli
 1998 B
+8. Mai
+2006 B
 14. Juni
 1974 B
 7. Juli
@@ -989,12 +1012,11 @@ Tschechische Republik
 1979 B
 21. Februar
 1977 B
-31. Januar
-1972
-12. Juli
-1972
-14. November 1994 N
 
+2. August
+1973
+14. Oktober
+1971
 4. März
 1977
 13. März
@@ -1016,15 +1038,20 @@ Tschechische Republik
 3. Dezember 1987
 9. August
 1972
-24. Oktober 1971
+24. Oktober
+1971
 2. April
 1987
 8. August
 1998
+7. Juni
+2006
 14. Juli
 1974
-14. Oktober 1971
-14. Oktober 1971
+14. Oktober
+1971
+14. Oktober
+1971
 5. März
 1978
 27. April
@@ -1063,29 +1090,26 @@ Tschechische Republik
 1979
 23. März
 1977
-1. März
-1972
-11. August
-1972
-1. Januar
-1993
 
 10
+
+0.748.710.2
 
 Bekämpfung der widerrechtlichen Inbesitznahme
 von Luftfahrzeugen
 
-0.748.710.2
-
 Vertragsstaaten
 
-Ratifikation
+Ratifikation a
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Trinidad und Tobago
+Tschad
+Tschechische Republik
 Tunesien*
 Türkei
 Turkmenistan
@@ -1097,15 +1121,22 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Gebiete unter britischer
-Souveränität und Protektorat
-der Salomon-Inseln
+Vereinigtes Königreich*
+Anguilla
+Britische Salomon-Inseln
+Gebiete unter territorialer
+Souveränität des Vereinigten
+Königreichs
 Vereinigte Staaten
 Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+31. Januar
+1972
+12. Juli
+1972
+14. November 1994 N
 2. Dezember 1981 B
 17. April
 1973
@@ -1127,7 +1158,13 @@ Zypern
 1983
 14. April
 1981 B
+22. Dezember 1971
+22. Dezember 1971
+22. Dezember 1971
 
+1. März
+11. August
+1. Januar
 1. Januar
 17. Mai
 24. Juni
@@ -1139,7 +1176,13 @@ Zypern
 24. März
 6. August
 14. Mai
+21. Januar
+21. Januar
+21. Januar
 
+1972
+1972
+1993
 1982
 1973
 1999
@@ -1151,6 +1194,9 @@ Zypern
 1989
 1983
 1981
+1972
+1972
+1972
 
 22. Dezember 1971
 14. September 1971
@@ -1178,21 +1224,28 @@ a
 
 b
 
+c
+
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Zivilluftfahrtsorganisation:
-http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 21. Jan. 1972 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 19. Juli 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999
-auch in der SAR Macau anwendbar.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
+Zivilluftfahrtsorganisation: http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
+Die Ratifikations- oder Beitrittsurkunden werden bei den Regierungen der Vereinigten
+Staaten von Amerika, des Vereinigten Königreichs und der Russischen Föderation hinterlegt, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder aber nur bei einer oder
+mehreren dieser Regierungen. Die in der Liste enthaltenen Daten betreffen die zuerst
+stattgefundene Hinterlegung.
+Vom 21. Januar 1972 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
+Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen
+seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Vom 19. Juli 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
+bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit
+dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 
 11
 
