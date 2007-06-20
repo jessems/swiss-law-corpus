@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 18.02"
 title: "Règlement d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions"
 lang: "fr"
-version: "2006-10-12"
-source: "https://www.lexfind.ch/tolv/170938/fr"
+version: "2007-06-21"
+source: "https://www.lexfind.ch/tolv/170941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30992"
 format: "pdf"
 ---
 
 Règlement d'application de la loi fédérale sur les
 armes, les accessoires d'armes et les munitions
+(RaLArm)
 
 I 2 18.02
 
@@ -41,15 +42,14 @@ les munitions.
 a) statuer en matière de permis d'acquisition d'armes, d'éléments essentiels d'armes, de munitions et d'éléments de munitions, ainsi que pour faire les annonces nécessaires à
 l'office fédéral;
 b) assumer la surveillance et le contrôle en matière de patentes de commerce d'armes, ainsi que pour recevoir l'inventaire comptable;
-c) statuer en matière d'autorisation d'importation, d'exportation et de transit, à titre non professionnel, d'armes, d'éléments essentiels d'armes, de munitions et d'éléments de
-munitions;
+c)(3)
 d) statuer en matière de permis de port d'arme;
 e) statuer sur les autorisations cantonales exceptionnelles;
 f) statuer sur la révocation d'autorisations;
 g) ordonner la mise sous séquestre et statuer sur la procédure à suivre après mise sous séquestre;
 h) assurer la conservation, puis la destruction, des formulaires ainsi que des documents et des résultats des examens pour la patente de commerce d'armes et ceux des examens
 pour le permis de port d'arme;
-i) statuer sur les émoluments.
+i) encaisser les émoluments prévus par l'ordonnance sur les armes, les accessoires d'armes et les munitions, du 21 septembre 1998. (3)
 Art. 4 Délégation de compétences
 Le chef de la police cantonale peut déléguer tout ou partie de ses compétences à l'un de ses subordonnés.
 Art. 5 Voies de recours
@@ -67,7 +67,7 @@ Intitulé
 
 I 2 18.02
 
-R d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions
+R d’application de la loi fédérale sur les armes, les accessoires d’armes et les munitions
 
 Date d'adoption
 
@@ -79,12 +79,13 @@ Entrée en vigueur
 
 30.05.2006
 04.10.2006
+13.06.2007
 
 30.05.2006
 12.10.2006
+21.06.2007
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : 2/3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : 3/2i; a. : 3/2c
