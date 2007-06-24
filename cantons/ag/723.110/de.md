@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "723.110"
 title: "Dekret über die Grundbuchvermessung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/1391/de"
+version: "2007-06-25"
+source: "https://www.lexfind.ch/tolv/1392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/509"
 format: "pdf"
 ---
@@ -416,7 +416,8 @@ Die Nachführung der Parzellarvermessungswerke erfolgt nach Kreisen,
 die in der Regel den Bezirken entsprechen. Der Regierungsrat kann die
 Aufteilung grosser oder den Zusammenschluss kleiner Bezirke anordnen.
 2
-Der Regierungsrat wählt für jeden Kreis einen Nachführungsgeometer.
+Der Regierungsrat wählt für die bestehenden Nachführungskreise 6–12
+Nachführungsgeometer. 3)
 
 1) Fassung gemäss Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
 
@@ -424,6 +425,9 @@ Der Regierungsrat wählt für jeden Kreis einen Nachführungsgeometer.
 2) Fassung gemäss Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
 
 (AGS Bd. 10 S. 283).
+3) Fassung gemäss Dekret vom 27. März 2007, in Kraft seit 25. Juni 2007 (AGS
+
+2007 S. 61).
 
 9
 
