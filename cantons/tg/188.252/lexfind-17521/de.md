@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "188.252"
 title: "Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich"
 lang: "de"
-version: "2002-12-12"
-source: "https://www.lexfind.ch/tolv/86136/de"
+version: "2007-06-25"
+source: "https://www.lexfind.ch/tolv/86137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17521"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Berechnung
 
 1) 188.21
 
-2/2005
+2/2007
 
 1
 
@@ -84,18 +84,18 @@ Für die Verwaltung der Zentralsteuererträge sind die Vorschriften der
 § 7
 Der Kirchenrat erstellt auf die ordentliche Jahressitzung der Synode ein
 Budget mit den von der Synode zu beschliessenden Einnahmen und
-Ausgaben gemäss § 58 KOG. 1) Es enthält allfällige Zuweisungen an die
+Ausgaben gemäss § 58 KOG 1). Es enthält allfällige Zuweisungen an die
 Baureserve sowie weitere Rückstellungen.
 
 1) 188.21
 
 2
 
-2/2005
-
-188.252
+2/2007
 
 Zentralsteuer und Finanzausgleich - V der Katholischen Synode
+
+188.252
 
 III. Finanzausgleich
 § 8
@@ -108,11 +108,11 @@ c. Kirchgemeinden, die einmalige und finanziell aufwendige Ausgaben
 zum Erhalt kunsthistorisch wertvoller Sakralbauten, -gemälde und
 -gegenstände auf sich nehmen müssen.
 § 9 3)
-2)1 Zum Bezug von Finanzausgleichsbeiträgen im Sinne von § 8 litera a
+4)1 Zum Bezug von Finanzausgleichsbeiträgen im Sinne von § 8 litera a
 und b sind grundsätzlich alle Kirchgemeinden berechtigt, deren Steuerfuss
-33 % beträgt. Anspruch haben ferner alle Kirchgemeinden, deren
-Kirchensteuerfuss 29 % und mehr beträgt, sofern der Gesamtsteuerfuss
-349 % übersteigt.
+31 % beträgt. Anspruch haben ferner alle Kirchgemeinden, deren
+Kirchensteuerfuss mindestens 27 % beträgt, sofern der Gesamtsteuerfuss
+343 % und mehr beträgt.
 2
 Für Finanzausgleichsbeiträge gemäss § 8 litera c sind die Leistungskraft
 der Gemeinde und die Grösse der Aufgabe massgebend.
@@ -122,14 +122,6 @@ Höhere Steuerfüsse als 33 % des einfachen Steuerfusses sind unzulässig.
 Die Ausrichtung von Finanzausgleichsbeiträgen kann mit Auflagen verbunden werden, insbesondere in bezug auf die Ausrichtung einer
 minimalen Pfarrbesoldung.
 
-1) 188.21
-2) Fassung gemäss V der Katholischen Synode vom 12. Dezember 2002.
-3) Fassung gemäss V der Katholischen Synode vom 17. Juni 1991,
-
-getreten auf das Rechnungsjahr 1991.
-
-2/2005
-
 Zweck
 
 Berechtigungsgrenzen
@@ -138,7 +130,15 @@ Höchststeuerfuss
 
 Auflagen
 
-in Kraft
+1) 188.21
+2) Fassung gemäss V vom 12. Dezember 2002.
+3) Fassung gemäss V vom 17. Juni 1991, in Kraft getreten auf das Rechnungsjahr
+
+1991.
+
+4) Fassung gemäss V vom 25. Juni 2007.
+
+2/2007
 
 3
 
@@ -169,4 +169,4 @@ Inkrafttreten
 § 14
 Diese Verordnung tritt sofort in Kraft.
 
-2/2005
+2/2007
