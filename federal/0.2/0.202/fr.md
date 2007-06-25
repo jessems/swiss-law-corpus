@@ -4,8 +4,8 @@ sr: "0.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/471_466_467"
 title: "Statut organique de l'Institut international pour l'Unification du droit privé, du 15 mars 1940"
 lang: "fr"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20011001-fr-pdf-a.pdf"
+version: "2007-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20070626/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20070626-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 février 19641
 Instrument d'adhésion déposé par la Suisse le 20 avril 1940
 Entré en vigueur pour la Suisse le 21 avril 1940
 
-(Etat le 26 mars 2002)
+(Etat le 26 juin 2007)
 
 Art. 1
 L’Institut international pour l’Unification du droit privé a pour objet d’étudier les
@@ -102,13 +102,13 @@ Art. 52
 L’Assemblée générale se compose d’un représentant de chaque Gouvernement participant. Les Gouvernements autres que le Gouvernement italien y seront représentés
 par leurs agents diplomatiques auprès du Gouvernement italien ou leurs délégués.
 L’Assemblée se réunit à Rome en session ordinaire au moins une fois par an, sur
-convocation du Président, pour l’approbation des comptes annuels des recettes et
-des dépenses et du budget.3
+convocation du Président, pour l’approbation des comptes annuels des recettes et des
+dépenses et du budget.3
 Tous les trois ans, elle approuve le programme des travaux de l’Institut, sur la proposition du Conseil de Direction, et, conformément au paragraphe 4 de l’article 16,
 revoit, à la majorité des deux tiers des membres présents et votants, le cas échéant,
 les résolutions prises en vertu du paragraphe 3 dudit article 16.
 Art. 6
-Le Conseil de Direction se compose du Président et de seize à vingt et un membres.4
+Le Conseil de Direction se compose du Président et de vingt-cinq membres.4
 Le Président est nommé par le Gouvernement italien.
 Les membres sont nommés par l’Assemblée générale. L’Assemblée peut nommer un
 membre en plus de ceux indiqués à l’alinéa premier en le choisissant parmi les juges
@@ -131,9 +131,8 @@ par l’Ass. féd. le 17 juin 1968 et en vigueur pour la Suisse depuis le 15 jui
 (RO 1969 454 453; FF 1967 II 1299).
 Nouvelle teneur adoptée par l’Assemblée générale de l’Institut le 18 fév. 1969, en vigueur
 pour tous les Etats parties depuis le 29 sept. 1976 (RO 1977 286 ch. I).
-Nouvelle teneur adoptée par l’Assemblée générale de l’Institut le 18 déc. 1967, approuvée
-par le CF le 15 fév. 1968 et en vigueur pour la Suisse depuis le 26 avril 1968
-(RO 1970 885 ch. I).
+Nouvelle teneur adoptée par l’Assemblée générale de l’Institut le 12 déc. 1989 et en
+vigueur pour la Suisse depuis le 26 mars 1993 (RO 2007 3471).
 
 Statut organique de l’Institut international
 pour l’unification du droit privé
@@ -143,8 +142,8 @@ pour l’unification du droit privé
 Le Conseil de Direction peut appeler à participer à ses séances, à titre consultatif,
 des représentants d’institutions ou organisations internationales, lorsque les travaux
 de l’Institut portent sur des matières concernant ces institutions ou organisations.
-Le Conseil de Direction est convoqué par le Président, chaque fois qu’il le juge
-utile, en tout cas au moins une fois par an.
+Le Conseil de Direction est convoqué par le Président, chaque fois qu’il le juge utile,
+en tout cas au moins une fois par an.
 Art. 7
 Le Comité Permanent se compose du Président et de cinq membres nommés par le
 Conseil de Direction parmi ses membres.
@@ -329,8 +328,8 @@ cours. En pareil cas, l’Assemblée générale sera convoquée par le Présiden
 Il appartiendra à l’Assemblée générale, au cas où elle déciderait la suppression de
 l’Institut, de prendre, sans préjudice des dispositions du Statut et du Règlement" relatives au Fonds de roulement, toute mesure utile concernant les propriétés acquises
 par l’Institut au cours de son fonctionnement et notamment les archives et collections de documents et livres ou périodiques.
-Il est toutefois entendu qu’en pareil cas les terrains, bâtiments et objets mobiliers
-mis à la disposition de l’Institut par le Gouvernement italien feront retour à ce dernier.
+Il est toutefois entendu qu’en pareil cas les terrains, bâtiments et objets mobiliers mis
+à la disposition de l’Institut par le Gouvernement italien feront retour à ce dernier.
 
 11
 12
@@ -352,8 +351,11 @@ entreront en vigueur dès leur approbation par la majorité des deux tiers des G
 Chaque Gouvernement communiquera par écrit son approbation au Gouvernement
 italien, qui en donnera connaissance aux autres Gouvernements participants, ainsi
 qu’au Président de l’Institut.
-Tout Gouvernement qui n’aurait pas approuvé un amendement au présent Statut aura la faculté de dénoncer son adhésion dans un délai de six mois à partir de l’entrée
-en vigueur de l’amendement. La dénonciation aura effet dès la date de sa notification au Gouvernement italien, qui en donnera connaissance aux autres Gouvernements participants, ainsi qu’au Président de l’Institut.
+Tout Gouvernement qui n’aurait pas approuvé un amendement au présent Statut aura
+la faculté de dénoncer son adhésion dans un délai de six mois à partir de l’entrée en
+vigueur de l’amendement. La dénonciation aura effet dès la date de sa notification au
+Gouvernement italien, qui en donnera connaissance aux autres Gouvernements
+participants, ainsi qu’au Président de l’Institut.
 Art. 20
 Tout Gouvernement qui entend adhérer au présent Statut notifiera par écrit son
 adhésion au Gouvernement italien.
@@ -375,12 +377,10 @@ soins du Gouvernement italien, à chacun des Gouvernements participants.
 Statut organique de l’Institut international
 pour l’unification du droit privé
 
-Champ d’application du statut organique le 1er octobre 2001
+Champ d'application le 26 juin 200713
 Etats parties
 
-Adhésion
-
-Entrée en vigueur
+Ratification
 
 Afrique du Sud
 Allemagne
@@ -389,10 +389,12 @@ Australie
 Autriche
 Belgique
 Bolivie
+Brésil
 Bulgarie
 Canada
 Chili
 Chine
+Chypre
 Colombie
 Corée (Sud)
 Croatie
@@ -400,173 +402,83 @@ Cuba
 Danemark
 Egypte
 Espagne
-Etats-Unis d’Amérique
+Estonie
+Etats-Unis
 Finlande
 France
-Grande-Bretagne
 Grèce
 Hongrie
 Inde
-Irak
 Iran
+Iraq
 Irlande
 Israël
 Italie
 Japon
+Lettonie
+Lituanie
 Luxembourg
+Malte
 Mexique
 Nicaragua
-Nigéria
-Norvège
-Pakistan
-Paraguay
-Pays-Bas
-Pologne
-Portugal
-Roumanie
-Russie
 
 27 avril
-26 avril
+9 février
 5 avril
 20 mars
 10 août
 20 avril
 22 avril
+12 janvier
 22 juin
 2 mars
 12 mai
 1er août
+1er janvier
 26 avril
 25 juin
-
-1971
-1940
-1972
-1973
-1948
-1940
-1940
-1940
-1968
-1982
-1985
-1940
-1981
-
+1er janvier
 14 octobre
 5 juin
 25 décembre
 13 avril
+10 décembre
 13 mars
 5 mai
 3 août
-24 septembre
 20 avril
 20 avril
 28 septembre
-3 mai
 4 avril
+3 mai
 18 avril
 8 avril
 15 juin
 19 décembre
+1er janvier
+1er janvier
 10 septembre
+27 septembre
 6 mai
 20 avril
-29 octobre
-16 juillet
-30 mai
-4 mai
-14 avril
-1er janvier
-18 mai
-20 avril
 
-1940
-1940
-1951
-1940
-1964
-1940
-1948
-1948
-1940
-1940
-1950
-1973
-1951
-1940
-1954
-1957
-1953
-1973
-1940
-1940
-1964
-1951
-1964
-1940
-1940
-1979
-1949
-1940
+13
 
-27 avril
-26 avril
-5 avril
-20 mars
-10 août
-21 avril
-22 avril
-22 juin
-2 mars
-12 mai
-1er janvier
-26 avril
-25 juin
-1er janvier
-14 octobre
-5 juin
-25 décembre
-21 avril
-13 mars
-5 mai
-3 août
-24 septembre
-21 avril
-21 avril
-28 septembre
-3 mai
-4 avril
-21 avril
-8 avril
-15 juin
-19 décembre
-10 septembre
-6 mai
-21 avril
-29 octobre
-16 juillet
-30 mai
-4 mai
-21 avril
-1er janvier
-18 mai
-21 avril
-1er janvier
+Entrée en vigueur
 
 1971
-1940
+1973
 1972
 1973
 1948
 1940
 1940
+1993
 1940
 1968
 1982
-1986
+1985
+1999
 1940
 1981
 1996
@@ -574,31 +486,109 @@ Russie
 1940
 1951
 1940
+2001
 1964
 1940
-1948
 1948
 1940
 1940
 1950
-1973
 1951
+1973
 1940
 1954
 1957
 1953
+2006
+2007
+1973
+1993
+1940
+1940
+
+27 avril
+9 février
+5 avril
+20 mars
+10 août
+21 avril
+22 avril
+12 janvier
+22 juin
+2 mars
+12 mai
+1er janvier
+1er janvier
+26 avril
+25 juin
+1er janvier
+14 octobre
+5 juin
+25 décembre
+21 avril
+10 décembre
+13 mars
+5 mai
+3 août
+21 avril
+21 avril
+28 septembre
+4 avril
+3 mai
+21 avril
+8 avril
+15 juin
+19 décembre
+1er janvier
+1er janvier
+10 septembre
+27 septembre
+6 mai
+21 avril
+
+1971
+1973
+1972
+1973
+1948
+1940
+1940
+1993
+1940
+1968
+1982
+1986
+1999
+1940
+1981
+1996
+1940
+1940
+1951
+1940
+2001
+1964
+1940
+1948
+1940
+1940
+1950
+1951
 1973
 1940
+1954
+1957
+1953
+2006
+2007
+1973
+1993
 1940
-1964
-1951
-1964
 1940
-1940
-1979
-1949
-1940
-1990
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 9
 
 0.202
@@ -607,63 +597,123 @@ Droit privé – Organisations
 
 Etats parties
 
-Adhésion
+Ratification
 
+Nigéria
+Norvège
+Pakistan
+Paraguay
+Pays-Bas
+Pologne
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
 Saint-Marin
+Saint-Siège
+Serbie
+Slovaquie
+Slovénie
 Suède
 Suisse
-Tchécoslovaquie
 Tunisie
 Turquie
 Uruguay
-Cité du Vatican
 Venezuela
-Yougoslavie
+
+29 octobre
+16 juillet
+30 mai
+4 mai
+14 avril
+1er janvier
+18 mai
+12 décembre
+20 avril
+24 septembre
+
+1964
+1951
+1964
+1940
+1940
+1979
+1949
+1992
+1940
+1948
 
 4 février
+19 avril
+13 avril
+13 janvier
+30 janvier
 12 avril
 20 avril
-29 mai
 1er janvier
 21 octobre
 23 avril
-19 avril
 15 mai
-20 avril
+
+1945
+1945
+2001
+1993
+1995
+1940
+1940
+1980
+1951
+1940
+1940
 
 10
 
 Entrée en vigueur
 
-1945
-1940
-1940
-1968
-1980
-1951
-1940
-1945
-1940
-1940
-
+29 octobre
+16 juillet
+30 mai
+4 mai
+21 avril
+1er janvier
+18 mai
+12 décembre
+21 avril
+24 septembre
+1er janvier
 4 février
+19 avril
+13 avril
+13 janvier
+30 janvier
 21 avril
 21 avril
-29 mai
 1er janvier
 21 octobre
 23 avril
-19 avril
 15 mai
-21 avril
 
+1964
+1951
+1964
+1940
+1940
+1979
+1949
+1992
+1940
+1948
+1990
 1945
+1945
+2001
+1993
+1995
 1940
 1940
-1968
 1980
 1951
-1940
-1945
 1940
 1940

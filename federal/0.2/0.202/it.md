@@ -4,25 +4,24 @@ sr: "0.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/471_466_467"
 title: "Statuto organico dell'Istituto internazionale per l'unificazione del diritto privato, del 15 marzo 1940"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20011001-it-pdf-a.pdf"
+version: "2007-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20070626/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20070626-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione 1
 
+0.202
+
 Statuto organico
 dell’Istituto internazionale per l’unificazione
 del diritto privato, del 15 marzo 1940
-
-0.202
-
 Conchiuso a Roma il 15 marzo 1940
 Approvato dall’Assemblea federale il 21 febbraio 19642
 Istrumento d’adesione depositato dalla Svizzera il 20 aprile 1940
 Entrato in vigore per la Svizzera il 21 aprile 1940
 
-(Stato 26 marzo 2002)
+(Stato 26 giugno 2007)
 
 Art. 1
 L’Istituto internazionale per l’Unificazione del diritto privato ha lo scopo di studiare
@@ -52,7 +51,8 @@ e.
 organizza conferenze e pubblica studi che ritiene degni di una ampia diffusione.
 
 Art. 2
-L’Istituto internazionale per l’Unificazione del diritto privato è una istituzione internazionale che dipende dai Governi partecipanti.
+L’Istituto internazionale per l’Unificazione del diritto privato è una istituzione
+internazionale che dipende dai Governi partecipanti.
 Governi partecipanti sono i Governi che avranno aderito al presente Statuto in conformità dell’articolo 20.
 L’Istituto gode, sul territorio di ciascun Governo partecipante, della capacità giuridica necessaria per esercitare la sua attività e per conseguire i suoi scopi.
 I privilegi e le immunità, di cui fruiranno l’Istituto, i suoi agenti e i suoi funzionari,
@@ -92,7 +92,7 @@ lavori dell’Istituto e, conformemente all’articolo 16 paragrafo 4, rivede, o
 alla maggioranza dei due terzi dei membri presenti e votanti, le risoluzioni prese in
 virtù del paragrafo 3 di detto articolo.
 Art. 6
-Il Consiglio di Direzione si compone del Presidente e di sedici a ventun membri.5
+Il Consiglio di Direzione si compone del Presidente e di venticinque membri.5
 Il Presidente è nominato dal Governo italiano.
 I membri sono nominati dall’Assemblea generale. L’Assemblea può nominare un
 membro in più di quelli indicati nel capoverso 1, scegliendolo fra i giudici in carica
@@ -114,14 +114,15 @@ dall’AF il 17 giu. 1968 e entrato in vigore per la Svizzera il 15 lug. 1968 (R
 451; FF 1967 II 933).
 Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 feb. 1969 e entrato
 in vigore per tutti gli Stati partecipanti il 29 set. 1969 (RU 1977 286 n. I).
-Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 dic. 1967, approvato dal
-CF il 15 feb. 1968 e entrato in vigore per la Svizzera il 26 apr. 1968 (RU 1970 883 n. I).
+Nuovo testo adottato dall’Assemblea generale dell’Istituto il 12 dic. 1989 ed entrato in
+vigore per la Svizzera il 26 mar. 1993 (RU 2007 3471).
 
 Statuto organico dell’Istituto internazionale per l’Unificazione del diritto privato
 
 0.202
 
-Con il consenso del presidente, ciascun membro può farsi rappresentare da una persona di sua scelta.
+Con il consenso del presidente, ciascun membro può farsi rappresentare da una
+persona di sua scelta.
 Il Consiglio di Direzione può chiamare a partecipare alle sue sedute, a titolo consultivo, rappresentanti di istituzioni od organizzazioni internazionali, quando i lavori
 dell’Istituto si riferiscono a materie concernenti queste istituzioni od organizzazioni.
 Il Consiglio di Direzione è convocato dal Presidente, ogniqualvolta lo reputi utile,
@@ -129,7 +130,8 @@ comunque almeno una volta l’anno.
 Art. 7
 Il Comitato Permanente si compone del Presidente e di cinque membri nominati dal
 Consiglio di Direzione fra i suoi membri.
-I membri del Comitato Permanente resteranno in funzione durante cinque anni e sono rieleggibili.
+I membri del Comitato Permanente resteranno in funzione durante cinque anni e
+sono rieleggibili.
 Il Comitato Permanente è convocato dal Presidente, ogniqualvolta lo reputi utile,
 comunque almeno una volta l’anno.
 Art. 7bis
@@ -142,7 +144,8 @@ Il Tribunale è composto di tre membri titolari e d’un membro supplente, scelt
 dell’Istituto e appartenenti, di preferenza, a nazionalità diverse. Essi sono eletti
 dall’Assemblea generale per la durata di cinque anni. In caso di vacanza, il Tribunale si completa per cooptazione.
 Il Tribunale giudicherà, in prima e ultima istanza, applicando le disposizioni dello
-Statuto e del Regolamento, come anche i principi generali del diritto. Esso potrà parimente statuire ex aequo et bono, qualora questa facoltà gli sia stata attribuita per
+Statuto e del Regolamento, come anche i principi generali del diritto. Esso potrà
+parimente statuire ex aequo et bono, qualora questa facoltà gli sia stata attribuita per
 accordo fra le parti.
 Il Presidente del Tribunale, se considera una controversia fra l’Istituto e uno dei suoi
 funzionari o impiegati come d’importanza molto limitata, può statuire egli stesso o
@@ -163,14 +166,17 @@ Non pubblicato nella RU.
 Diritto privato – Organizzazioni
 
 Art. 8
-La Segreteria comprende un Segretario generale nominato dal Consiglio di Direzione su proposta del Presidente, due Segretari generali aggiunti appartenenti a nazionalità diverse, parimente nominati dal Consiglio di Direzione, e funzionari e impiegati che saranno indicati dalle regole concernenti l’amministrazione dell’Istituto e
-il suo funzionamento interno, contenute nell’articolo 17.
-Il Segretario generale e gli aggiunti sono nominati per un periodo di durata non superiore a cinque anni. Essi sono rieleggibili.
+La Segreteria comprende un Segretario generale nominato dal Consiglio di Direzione su proposta del Presidente, due Segretari generali aggiunti appartenenti a
+nazionalità diverse, parimente nominati dal Consiglio di Direzione, e funzionari e
+impiegati che saranno indicati dalle regole concernenti l’amministrazione
+dell’Istituto e il suo funzionamento interno, contenute nell’articolo 17.
+Il Segretario generale e gli aggiunti sono nominati per un periodo di durata non
+superiore a cinque anni. Essi sono rieleggibili.
 Il Segretario generale dell’Istituto è di diritto Segretario dell’Assemblea generale.
 Art. 9
 L’Istituto possiede una biblioteca posta sotto la direzione del Segretario generale.
 Art. 10
-Le lingue ufficiali dell’Istituto sono l’italiano, il tedesco, l’inglese, lo spagnuolo e il
+Le lingue ufficiali dell’Istituto sono l’italiano, il tedesco, l’inglese, lo spagnolo e il
 francese.
 Art. 11
 Il Consiglio di Direzione prende i provvedimenti atti ad attuare i compiti enunciati
@@ -193,7 +199,8 @@ così presentati.
 
 4
 
-Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 feb. 1969 e entrato in vigore per tutti gli Stati partecipanti il 29 set. 1976 (RU 1977 286 n. I).
+Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 feb. 1969 e entrato in
+vigore per tutti gli Stati partecipanti il 29 set. 1976 (RU 1977 286 n. I).
 
 Statuto organico dell’Istituto internazionale per l’Unificazione del diritto privato
 
@@ -242,16 +249,17 @@ in vigore per tutti gli Stati partecipanti il 13 gen. 1986 (RU 1986 473 n. I).
 Diritto privato – Organizzazioni
 
 2. Ai fini della ripartizione, tra gli altri Governi partecipanti, delle aliquote delle
-spese annue non coperte dal contributo del Governo italiano o mediante entrate provenienti da altra fonte, i sopraccitati Governi verranno ripartiti in diverse categorie a
-ciascuna delle quali corrisponderà un determinato numero di unità.
+spese annue non coperte dal contributo del Governo italiano o mediante entrate
+provenienti da altra fonte, i sopraccitati Governi verranno ripartiti in diverse categorie a ciascuna delle quali corrisponderà un determinato numero di unità.
 3. Il numero di categorie, quello di unità corrispondenti a ogni categoria, l’importo
 di ogni unità così come la classificazione di ciascun Governo in una categoria saranno stabiliti dall’Assemblea generale, mediante risoluzione presa alla maggioranza
 dei due terzi dei membri presenti e votanti, su proposta di una Commissione nominata dall’Assemblea stessa. Per la classificazione va tenuto conto, tra l’altro, del reddito nazionale del paese rappresentato.
 4. Le decisioni prese in virtù del paragrafo 3 del presente articolo, possono essere
 rivedute, ogni tre anni mediante una nuova risoluzione dell’Assemblea generale,
-presa alla maggioranza dei due terzi dei membri presenti e votanti, in occasione
-della decisione prevista nell’articolo 5 capoverso 3.
-5. Le risoluzioni prese dall’Assemblea generale in virtù dei paragrafi 3 e 4 del presente articolo saranno notificate dal Governo italiano a ciascun Governo partecipante.
+presa alla maggioranza dei due terzi dei membri presenti e votanti, in occasione della
+decisione prevista nell’articolo 5 capoverso 3.
+5. Le risoluzioni prese dall’Assemblea generale in virtù dei paragrafi 3 e 4 del
+presente articolo saranno notificate dal Governo italiano a ciascun Governo partecipante.
 6. Entro un anno dalla notificazione di cui al paragrafo 510 del presente articolo,
 ogni Governo partecipante ha la facoltà di interporre reclami, alla prossima Assemblea generale, contro le risoluzioni relative alla propria classificazione. L’Assemblea
 generale si pronuncerà in merito mediante risoluzione, presa alla maggioranza dei
@@ -267,7 +275,8 @@ dal Governo italiano.
 fronteggiare sia le spese correnti sia quelle impreviste, è costituito un Fondo
 d’esercizio dell’Istituto.
 10. Le norme concernenti il Fondo d’esercizio devono far parte del Regolamento
-dell’Istituto12. Esse saranno adottate e modificate dall’Assemblea generale alla maggioranza dei due terzi dei membri presenti e votanti.
+dell’Istituto12. Esse saranno adottate e modificate dall’Assemblea generale alla
+maggioranza dei due terzi dei membri presenti e votanti.
 
 10
 11
@@ -289,7 +298,8 @@ Le regole relative all’amministrazione dell’Istituto, al suo esercizio inter
 statuto del personale saranno stabilite dal Consiglio di Direzione e dovranno essere
 approvate dall’Assemblea generale e comunicate al Governo italiano.
 Le indennità di viaggio e di soggiorno dei membri del Consiglio di Direzione e delle
-commissioni di studi, come anche gli stipendi del personale della Segreteria e qualsiasi altra spesa amministrativa, saranno a carico del bilancio di previsione dell’Istituto.
+commissioni di studi, come anche gli stipendi del personale della Segreteria e qualsiasi altra spesa amministrativa, saranno a carico del bilancio di previsione
+dell’Istituto.
 L’Assemblea generale nominerà, su proposta del Presidente, uno o due commissari
 dei conti, incaricati del controllo finanziario dell’Istituto. La durata delle loro funzioni è di cinque anni. Qualora ne fossero nominati due, essi dovranno appartenere a
 nazionalità diverse.
@@ -297,7 +307,8 @@ Il Governo italiano non incorrerà in alcuna responsabilità, finanziaria o altr
 l’amministrazione dell’Istituto, né in alcuna responsabilità civile per l’esercizio dei
 servizi del medesimo e segnatamente verso il personale dell’Istituto.
 Art. 18 13
-L’impegno del Governo italiano concernente il contributo annuo e i locali dell’Istituto, conformemente all’articolo 16, è stipulato per la durata di sei anni. Esso rimarrà in vigore per un nuovo periodo di sei anni se il Governo italiano, almeno due anni
+L’impegno del Governo italiano concernente il contributo annuo e i locali dell’Istituto, conformemente all’articolo 16, è stipulato per la durata di sei anni. Esso rimarrà
+in vigore per un nuovo periodo di sei anni se il Governo italiano, almeno due anni
 prima della fine del periodo in corso, non avrà notificato agli altri Governi partecipanti la sua intenzione di farne cessare gli effetti. In tal caso, l’Assemblea generale
 sarà convocata dal Presidente, se è necessario, in seduta straordinaria.
 Spetterà all’Assemblea generale, qualora essa decidesse la soppressione dell’Istituto,
@@ -305,14 +316,14 @@ di prendere, senza pregiudicare le disposizioni dello Statuto e del Regolamento1
 concernenti il Fondo d’esercizio, tutti i provvedimenti utili concernenti le proprietà
 acquistate dall’Istituto nel corso dei suo esercizio e, segnatamente, gli archivi e le
 raccolte di documenti e libri o periodici.
-È, tuttavia inteso che, in tal caso, i terreni, gli edifici e gli oggetti mobili messi a disposizione dell’Istituto dal Governo italiano ritorneranno allo stesso.
+È, tuttavia inteso che, in tal caso, i terreni, gli edifici e gli oggetti mobili messi a
+disposizione dell’Istituto dal Governo italiano ritorneranno allo stesso.
 Art. 19
 Le modificazioni del presente Statuto, che fossero approvate dall’Assemblea generale, entreranno in vigore non appena saranno state approvate dalla maggioranza dei
 due terzi dei Governi partecipanti.
 Ciascun Governo comunicherà per iscritto la sua approvazione al Governo italiano,
 che ne darà conoscenza agli altri Governi partecipanti, come anche al Presidente
 dell’Istituto.
-
 13
 
 14
@@ -328,14 +339,16 @@ Non pubblicato nella RU.
 
 Diritto privato – Organizzazioni
 
-Qualsiasi Governo, che non avesse approvato una modificazione del presente Statuto, potrà disdire la sua adesione entro sei mesi dall’entrata in vigore della modificazione. La disdetta avrà effetto dalla data della sua notificazione al Governo italiano, che ne darà conoscenza agli altri Governi partecipanti, come anche al Presidente
+Qualsiasi Governo, che non avesse approvato una modificazione del presente Statuto, potrà disdire la sua adesione entro sei mesi dall’entrata in vigore della modificazione. La disdetta avrà effetto dalla data della sua notificazione al Governo italiano,
+che ne darà conoscenza agli altri Governi partecipanti, come anche al Presidente
 dell’Istituto.
 Art. 20
 Qualsiasi Governo che intende aderire al presente Statuto notificherà per iscritto la
 sua adesione al Governo italiano.
 L’adesione sarà data per sei anni; essa sarà tacitamente rinnovata di sei in sei anni,
 salvo disdetta presentata per iscritto un anno prima della scadenza di ciascun periodo.
-Le adesioni e le disdette saranno notificate ai Governi partecipanti da parte del Governo italiano.
+Le adesioni e le disdette saranno notificate ai Governi partecipanti da parte del
+Governo italiano.
 Art. 21
 Il presente Statuto entrerà in vigore non appena sei Governi almeno avranno notificato la loro adesione al Governo italiano.
 Art. 22
@@ -349,29 +362,30 @@ Statuto organico dell’Istituto internazionale per l’Unificazione del diritto
 
 0.202
 
-Campo d’applicazione dello statuto organico il 1° ottobre 2001
+Campo d'applicazione il 26 giugno 200715
 Stati partecipanti
 
-Adesione
-
-Entrata in vigore
+Ratifica
 
 Argentina
 Australia
 Austria
 Belgio
 Bolivia
+Brasile
 Bulgaria
 Canada
-Cecoslovacchia
+Ceca, Repubblica
 Cile
 Cina
+Cipro
 Colombia
 Corea (Sud)
 Croazia
 Cuba
 Danimarca
 Egitto
+Estonia
 Finlandia
 Francia
 Germania
@@ -383,8 +397,10 @@ Iraq
 Irlanda
 Israele
 Italia
-Jugoslavia
+Lettonia
+Lituania
 Lussemburgo
+Malta
 Messico
 Nicaragua
 Nigeria
@@ -392,47 +408,29 @@ Norvegia
 Paesi Bassi
 Pakistan
 Paraguay
-Polonia
-Portogallo
-Regno Unito
-Romania
-Russia
-San Marino
-Santa Sede
-Spagna
 
 5 aprile
 20 marzo
 10 agosto
 20 aprile
 22 aprile
+12 gennaio
 22 giugno
 2 marzo
-29 maggio
+12 dicembre
 12 maggio
 1° agosto
+1° gennaio
 26 aprile
 25 giugno
-
-1972
-1973
-1948
-1940
-1940
-1940
-1968
-1968
-1982
-1985
-1940
-1981
-
+1° gennaio
 14 ottobre
 5 giugno
 25 dicembre
+10 dicembre
 5 maggio
 3 agosto
-26 aprile
+9 febbraio
 19 dicembre
 20 aprile
 28 settembre
@@ -441,8 +439,10 @@ Spagna
 18 aprile
 8 aprile
 15 giugno
-20 aprile
+1° gennaio
+1° gennaio
 10 settembre
+27 settembre
 6 maggio
 20 aprile
 29 ottobre
@@ -450,17 +450,33 @@ Spagna
 14 aprile
 30 maggio
 4 maggio
-1° gennaio
-18 maggio
-24 settembre
-20 aprile
 
+15
+
+Entrata in vigore
+
+1972
+1973
+1948
+1940
+1940
+1993
+1940
+1968
+1992
+1982
+1985
+1999
+1940
+1981
+1996
 1940
 1940
 1951
+2001
 1940
 1948
-1940
+1973
 1953
 1940
 1950
@@ -469,8 +485,10 @@ Spagna
 1940
 1954
 1957
-1940
+2006
+2007
 1973
+1993
 1940
 1940
 1964
@@ -478,28 +496,18 @@ Spagna
 1940
 1964
 1940
-1979
-1949
-1948
-1940
-
-4 febbraio
-19 aprile
-13 aprile
-
-1945
-1945
-1940
 
 5 aprile
 20 marzo
 10 agosto
 21 aprile
 22 aprile
+12 gennaio
 22 giugno
 2 marzo
-29 maggio
+12 dicembre
 12 maggio
+1° gennaio
 1° gennaio
 26 aprile
 25 giugno
@@ -507,9 +515,10 @@ Spagna
 14 ottobre
 5 giugno
 25 dicembre
+10 dicembre
 5 maggio
 3 agosto
-26 aprile
+9 febbraio
 19 dicembre
 21 aprile
 28 settembre
@@ -518,8 +527,10 @@ Spagna
 21 aprile
 8 aprile
 15 giugno
-21 aprile
+1° gennaio
+1° gennaio
 10 settembre
+27 settembre
 6 maggio
 21 aprile
 29 ottobre
@@ -527,34 +538,29 @@ Spagna
 21 aprile
 30 maggio
 4 maggio
-1° gennaio
-18 maggio
-24 settembre
-21 aprile
-1° gennaio
-4 febbraio
-19 aprile
-21 aprile
 
 1972
 1973
 1948
 1940
 1940
+1993
 1940
 1968
-1968
+1992
 1982
 1986
+1999
 1940
 1981
 1996
 1940
 1940
 1951
+2001
 1940
 1948
-1940
+1973
 1953
 1940
 1950
@@ -563,8 +569,10 @@ Spagna
 1940
 1954
 1957
-1940
+2006
+2007
 1973
+1993
 1940
 1940
 1964
@@ -572,14 +580,10 @@ Spagna
 1940
 1964
 1940
-1979
-1949
-1948
-1940
-1990
-1945
-1945
-1940
+
+Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 9
 
 0.202
@@ -588,10 +592,21 @@ Diritto privato – Organizzazioni
 
 Stati partecipanti
 
-Adesione
+Ratifica
 
-Stati Uniti d’America
-Sud Africa
+Polonia
+Portogallo
+Regno Unito
+Romania
+Russia
+San Marino
+Santa Sede
+Serbia
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti
+Sudafrica
 Svezia
 Svizzera
 Tunisia
@@ -600,6 +615,17 @@ Ungheria
 Uruguay
 Venezuela
 
+1° gennaio
+18 maggio
+24 settembre
+20 aprile
+1° gennaio
+4 febbraio
+19 aprile
+13 aprile
+13 gennaio
+30 gennaio
+13 aprile
 13 marzo
 27 aprile
 12 aprile
@@ -614,6 +640,17 @@ Venezuela
 
 Entrata in vigore
 
+1979
+1949
+1948
+1940
+1990
+1945
+1945
+2001
+1993
+1995
+1940
 1964
 1971
 1940
@@ -624,6 +661,17 @@ Entrata in vigore
 1940
 1940
 
+1° gennaio
+18 maggio
+24 settembre
+21 aprile
+1° gennaio
+4 febbraio
+19 aprile
+13 aprile
+13 gennaio
+30 gennaio
+21 aprile
 13 marzo
 27 aprile
 21 aprile
@@ -634,6 +682,17 @@ Entrata in vigore
 23 aprile
 15 maggio
 
+1979
+1949
+1948
+1940
+1990
+1945
+1945
+2001
+1993
+1995
+1940
 1964
 1971
 1940
