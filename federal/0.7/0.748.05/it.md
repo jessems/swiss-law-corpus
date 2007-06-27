@@ -4,8 +4,8 @@ sr: "0.748.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1626_1626_1626"
 title: "Convenzione internazionale del 13 dicembre 1960 di cooperazione per la sicurezza della navigazione aerea «EUROCONTROL» (con all.)"
 lang: "it"
-version: "2004-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1626_1626_1626/20040225/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1626_1626_1626-20040225-it-pdf-a.pdf"
+version: "2007-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1626_1626_1626/20070628/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1626_1626_1626-20070628-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,14 @@ Approvata dall’Assemblea federale il 4 ottobre 19912
 Strumento d’adesione depositato dalla Svizzera il 21 maggio 1992
 Entrata in vigore per la Svizzera il 1° luglio 1992
 
-(Stato 29 giugno 2004)
+(Stato 28 giugno 2007)
 
 Art. 1
-1. Le Parti Contraenti convengono di rafforzare la loro cooperazione nel settore della
-navigazione aerea e di sviluppare le loro attività comuni in questo settore, tenendo in
-debita considerazione le esigenze di difesa, ed assicurando a tutti gli utenti dello
-spazio aereo la massima libertà compatibile con il livello di sicurezza necessario.
-Pertanto esse convengono:
+1. Le Parti Contraenti convengono di rafforzare la loro cooperazione nel settore
+della navigazione aerea e di sviluppare le loro attività comuni in questo settore,
+tenendo in debita considerazione le esigenze di difesa, ed assicurando a tutti gli
+utenti dello spazio aereo la massima libertà compatibile con il livello di sicurezza
+necessario. Pertanto esse convengono:
 (a) di fissare obiettivi comuni a lunga scadenza in materia di navigazione aerea,
 ed in questo ambito, di stabilire un piano comune a media scadenza vertente
 sui servizi e sulle installazioni della navigazione aerea;
@@ -39,7 +39,8 @@ della circolazione aerea,
 tecnico e finanziario della navigazione aerea;
 (e) di coordinare le loro attività per quanto riguarda la gestione delle correnti di
 traffico aereo instaurando un sistema internazionale di gestione delle correnti
-di traffico, in vista di assicurare l’utilizzazione più efficace dello spazio aereo.
+di traffico, in vista di assicurare l’utilizzazione più efficace dello spazio
+aereo.
 2. A tal fine esse istituiscono una «Organizzazione europea per la sicurezza della
 navigazione aerea (Eurocontrol)», in appresso denominata «Organizzazione», che
 agirà in cooperazione con le autorità nazionali civile e militari. Questa comprende
@@ -51,7 +52,8 @@ appresso denominata «la Commissione», che rappresenta l’organo responsabile 
 
 RU 1992 1626; FF 1991 I 1145
 1
-Dai testi originali francese e tedesco sotto lo stesso numero della presenta Raccolta.
+I testi originali francese e tedesco sono pubblicati sotto lo stesso numero nell’ediz. ted. e
+franc. della presente Raccolta.
 2
 RU 1992 1625
 
@@ -68,7 +70,8 @@ sono conferite dalla Commissione.
 3. La sede dell’Organizzazione è stabilita a Bruxelles.
 Art. 2
 1. L’Organizzazione è incaricata delle seguenti mansioni:
-(a) analizzare le future esigenze del traffico aereo nonché le nuove tecniche necessarie per rispondere a tali esigenze;
+(a) analizzare le future esigenze del traffico aereo nonché le nuove tecniche
+necessarie per rispondere a tali esigenze;
 (b) elaborare ed adottare obiettivi comuni a lungo termine in materia di navigazione aerea;
 (c) coordinare i piani nazionali a medio termine per giungere alla definizione di
 un piano comune a medio termine vertente sui servizi e sulle installazioni
@@ -76,11 +79,14 @@ della circolazione aerea nell’ambito degli obiettivi a lungo termine di cui al
 paragrafo (b) di cui sopra;
 (d) promuovere politiche comuni in materia di sistemi di navigazione aerea a
 terra e a bordo, nonché la formazione del personale dei servizi della navigazione aerea;
-(e) esaminare e promuovere i provvedimenti atti ad incrementare il rapporto costo-efficienza e l’efficacia nel settore della navigazione aerea;
-(f) promuovere ed eseguire studi, saggi e sperimentazioni relativi alla navigazione aerea; raccogliere e divulgare il risultato degli studi, saggi e sperimentazioni effettuati dalle Parti contraenti nel settore della navigazione aerea;
+(e) esaminare e promuovere i provvedimenti atti ad incrementare il rapporto
+costo-efficienza e l’efficacia nel settore della navigazione aerea;
+(f) promuovere ed eseguire studi, saggi e sperimentazioni relativi alla navigazione aerea; raccogliere e divulgare il risultato degli studi, saggi e sperimentazioni effettuati dalle Parti contraenti nel settore della navigazione
+aerea;
 (g) coordinare i programmi di ricerca e di sviluppo delle Parti contraenti relativi
 alle nuove tecniche nel settore della navigazione aerea;
-(h) esaminare le questioni di competenza del settore della navigazione aerea poste allo studio dalla Organizzazione dell’Aviazione Civile Internazionale o
+(h) esaminare le questioni di competenza del settore della navigazione aerea
+poste allo studio dalla Organizzazione dell’Aviazione Civile Internazionale o
 da altre Organizzazioni internazionali che trattano l’Aviazione civile;
 (i)
 
@@ -103,14 +109,16 @@ aerea «EUROCONTROL»
 
 0.748.05
 
-fissare e riscuotere i canoni imposti agli utenti dei servizi di navigazione aerea in conformità all’Accordo3 multilaterale relativo ai canoni di rotta, per
+fissare e riscuotere i canoni imposti agli utenti dei servizi di navigazione
+aerea in conformità all’Accordo3 multilaterale relativo ai canoni di rotta, per
 conto delle Parti contraenti e degli Stati terzi parti a tale Accordo.
 
 Possono essere stipulati accordi particolari tra l’Organizzazione e gli Stati non
 membri interessati a partecipare all’esecuzione di tali mansioni.
 2. A richiesta di una o più Parti contraenti, l’Organizzazione può essere incaricata
 delle seguenti mansioni;
-(a) assistere tali Parti nell’esecuzione di mansioni specifiche di navigazione aerea, come la progettazione e la realizzazione di installazioni e di servizi di
+(a) assistere tali Parti nell’esecuzione di mansioni specifiche di navigazione
+aerea, come la progettazione e la realizzazione di installazioni e di servizi di
 circolazione aerea;
 (b) fornire ed esercire, nella loro totalità o parzialmente, le installazioni ed i servizi di circolazione aerea, per conto di dette Parti;
 (c) assistere dette Parti per quanto riguarda il calcolo e la riscossione dei canoni
@@ -118,7 +126,8 @@ imposti da queste ultime agli utenti dei servizi di navigazione aerea e che
 non sono di competenza dell’Accordo multilaterale relativo ai canoni di rotta.
 L’esecuzione di tali mansioni è regolamentata in ogni caso da accordi particolari
 stipulati tra l’Organizzazione e le Parti interessate.
-3. Inoltre l’Organizzazione può, dietro richiesta di uno o più Stati non membri, essere incaricata delle seguenti mansioni:
+3. Inoltre l’Organizzazione può, dietro richiesta di uno o più Stati non membri,
+essere incaricata delle seguenti mansioni:
 (a) assistere tali Stati per quanto riguarda la gestione delle correnti di traffico
 aereo, la pianificazione e la fornitura di servizi ed equipaggiamenti di navigazione aerea;
 (b) assistere tali Stati per quanto riguarda il calcolo e la riscossione dei canoni
@@ -127,10 +136,11 @@ sono di competenza dell’Accordo multilaterale relativo ai canoni di rotta.
 L’esecuzione di queste mansioni è regolata in ciascun caso da accordi particolari
 conclusi tra l’Organizzazione e gli Stati interessati.
 Art. 3
-1. La presente Convenzione si applica ai servizi della navigazione aerea di rotta ed ai
-servizi connessi di avvicinamento e di aerodromo inerenti alla circolazione aerea
+1. La presente Convenzione si applica ai servizi della navigazione aerea di rotta ed
+ai servizi connessi di avvicinamento e di aerodromo inerenti alla circolazione aerea
 nelle Regioni d’Informazione di Volo enumerate nell’Annesso 2.
-2. Ogni modifica che una Parte contraente desidera apportare alla lista delle sue Regioni d’informazione di Volo di cui all’Annesso 2 è subordinata all’accordo unanime della Commissione, qualora abbia come effetto una modifica dei limiti dello
+2. Ogni modifica che una Parte contraente desidera apportare alla lista delle sue
+Regioni d’informazione di Volo di cui all’Annesso 2 è subordinata all’accordo unanime della Commissione, qualora abbia come effetto una modifica dei limiti dello
 spazio aereo coperto dalla Convenzione; ogni modifica che non ha tale effetto sarà
 notificata all’Organizzazione della Parte contraente interessata.
 
@@ -144,8 +154,9 @@ RS 0.748.112.12
 
 Aviazione
 
-3. Ai sensi della presente Convenzione, il termine «Circolazione aerea» si applica sia
-agli aeromobili civili, sia agli aeromobili militari, di dogana e di polizia che si attengono alle procedure dell’Organizzazione dell’Aviazione Civile Internazionale.
+3. Ai sensi della presente Convenzione, il termine «Circolazione aerea» si applica
+sia agli aeromobili civili, sia agli aeromobili militari, di dogana e di polizia che si
+attengono alle procedure dell’Organizzazione dell’Aviazione Civile Internazionale.
 Art. 4
 L’Organizzazione ha personalità giuridica. Sul territorio delle Parti contraenti, essa
 possiede la capacità giuridica più ampia riconosciuta dalle legislazioni nazionali agli
@@ -158,7 +169,8 @@ Parte contraente può farsi rappresentare da più delegati al fine di consentire
 ma dispone di un unico diritto di voto.
 2. Per l’applicazione del paragrafo (1) del comma 1 dell’articolo 2, la Commissione
 è allargata ai rappresentanti degli Stati non membri dell’Organizzazione che sono
-parti dell’Accordo multilaterale relativo ai canoni di rotta4. La Commissione così allargata prende le sue decisioni alle condizioni stabilite da questo Accordo.
+parti dell’Accordo multilaterale relativo ai canoni di rotta4. La Commissione così
+allargata prende le sue decisioni alle condizioni stabilite da questo Accordo.
 3. Se sono previste in altri accordi disposizioni a tal fine stipulate dall’Organizzazione con Stati terzi in conformità con il comma 1 dell’articolo 2, soprattutto per
 la gestione delle correnti di traffico, la Commissione sarà allargata ed adotterà le sue
 decisioni alle condizioni previste da questi accordi.
@@ -190,9 +202,11 @@ aerea «EUROCONTROL»
 
 all’Agenzia, qualora lo ritenga necessario, per l’adempimento delle
 funzioni che le sono devolute;
-adotta ogni provvedimento necessario nell’ambito dell’esercizio dei poteri di tutela di cui dispone in virtù della presente Convenzione e degli
-Statuti dell’Agenzia;
-da quietanza all’Agenzia per quanto riguarda la gestione relativa al bilancio.
+adotta ogni provvedimento necessario nell’ambito dell’esercizio dei
+poteri di tutela di cui dispone in virtù della presente Convenzione e
+degli Statuti dell’Agenzia;
+da quietanza all’Agenzia per quanto riguarda la gestione relativa al
+bilancio.
 
 2. Inoltre la Commissione:
 (a) approva lo statuto amministrativo del personale ed il regolamento finanziario
@@ -200,7 +214,8 @@ nonché i provvedimenti da prendere in attuazione del comma 2 dell’articolo
 7 e del comma 3 dell’articolo 19 degli Statuti dell’Agenzia;
 (b) nomina, per una durata di cinque anni, i membri della missione di controllo
 in attuazione del comma 1 dell’articolo 22 degli Statuti dell’Agenzia.
-3. La Commissione autorizza l’apertura da parte dell’Agenzia di negoziati sugli accordi particolari di cui all’Articolo 2 ed approva gli accordi negoziati.
+3. La Commissione autorizza l’apertura da parte dell’Agenzia di negoziati sugli
+accordi particolari di cui all’Articolo 2 ed approva gli accordi negoziati.
 4. I ricorsi al Tribunale arbitrale previsto all’articolo 31 sono presentati della Commissione a nome dell’Organizzazione.
 Art. 7
 1. Le decisioni sono prese dalla Commissione deliberante all’unanimità delle Parti
@@ -221,15 +236,14 @@ in appresso,
 che questi voti debbono rappresentare la maggioranza delle Parti contraenti
 che votano.
 
-4. Le misure previste al paragrafo (b) del comma 2 dell’articolo 6 sono adottate dalla
-Commissione alle condizioni di cui al comma 3 precedente, sotto riserva che la
-
 5
 
 0.748.05
 
 Aviazione
 
+4. Le misure previste al paragrafo (b) del comma 2 dell’articolo 6 sono adottate
+dalla Commissione alle condizioni di cui al comma 3 precedente, sotto riserva che la
 maggioranza calcolata in conformità con questo comma raggiunga il 70 per cento
 dei voti ponderati espressi.
 5. Le raccomandazioni sono formulate dalla Commissione a maggioranza delle Parti
@@ -242,22 +256,22 @@ rapporto ai contributi annui dell’insieme delle Parti Contraenti
 Numero
 di voti
 
-Inferiore a 1%
-Da 1 a meno di 2%
-Da 2 a meno di 3%
-Da 3 a meno di 4½%
-Da 4½ a meno di 6%
-Da 6 a meno di 7½%
-Da 7½% a meno di 9
-Da 9 a meno di 11%
-Da 11 a meno di 13%
-Da 13 a meno di 15%
-Da 15 a meno di 18%
-Da 18 a meno di 21%
-Da 21 a meno di 24%
-Da 24 a meno di 27%
-Da 27 a meno di 30%
-30%
+Inferiore a 1 %
+Da 1 a meno di 2 %
+Da 2 a meno di 3 %
+Da 3 a meno di 4½ %
+Da 4½ a meno di 6 %
+Da 6 a meno di 7½ %
+Da 7½ % a meno di 9
+Da 9 a meno di 11 %
+Da 11 a meno di 13 %
+Da 13 a meno di 15 %
+Da 15 a meno di 18 %
+Da 18 a meno di 21 %
+Da 21 a meno di 24 %
+Da 24 a meno di 27 %
+Da 27 a meno di 30 %
+30 %
 
 1
 2
@@ -279,14 +293,15 @@ Da 27 a meno di 30%
 2. La determinazione iniziale del numero dei voti viene effettuata, a decorrere
 dall’entrata in vigore del Protocollo aperto alla firma a Bruxelles nel 1981, in base
 alla tabella di cui sopra ed in conformità alla regola di determinazione dei contributi
-annui delle Parti contraenti al bilancio dell’Organizzazione di cui all’articolo 19 degli Statuti dell’Agenzia.
-3. Nel caso di adesione di uno Stato, si procede nello stesso modo ad una nuova determinazione del numero dei voti delle Parti contraenti.
+annui delle Parti contraenti al bilancio dell’Organizzazione di cui all’articolo 19
+degli Statuti dell’Agenzia.
+3. Nel caso di adesione di uno Stato, si procede nello stesso modo ad una nuova
+determinazione del numero dei voti delle Parti contraenti.
 4. Si procede ogni anno ad una nuova determinazione del numero dei voti, alle condizioni previste di cui sopra.
 Art. 9
 1. La Commissione stabilisce il suo regolamento interno che deve essere adottato
 all’unanimità.
 2. Questo regolamento deve prevedere, in particolare, le norme relative alla Presidenza, alla creazione di gruppi di lavoro ed alle lingue di lavoro della Commissione.
-
 6
 
 Cooperazione per la sicurezza della navigazione
@@ -300,9 +315,10 @@ necessari al suo funzionamento.
 Art. 11
 1. La Commissione provvede a stabilire con gli Stati e con le Organizzazioni internazionali interessate, le relazioni utili alla realizzazione dell’oggetto dell’Organizzazione.
 2. La Commissione è soprattutto, sotto riserva delle disposizioni del comma 3
-dell’articolo 6 e dell’articolo 13, la sola competente a concludere a nome dell’Organizzazione, con le Organizzazioni internazionali, le Parti contraenti o gli Stati
-terzi, gli accordi necessari alla esecuzione dei compiti dell’Organizzazione previsti
-all’articolo 2.
+dell’articolo 6 e dell’articolo 13, la sola competente a concludere a nome
+dell’Organizzazione, con le Organizzazioni internazionali, le Parti contraenti o gli
+Stati terzi, gli accordi necessari alla esecuzione dei compiti dell’Organizzazione
+previsti all’articolo 2.
 3. La Commissione può, su proposta dell’Agenzia, delegare a quest’ultima la decisione di aprire negoziati e di concludere gli accordi necessari all’esecuzione dei
 compiti di cui all’articolo 2.
 Art. 12
@@ -315,14 +331,18 @@ comma 3 dell’articolo 6 ed al comma 3 dell’articolo 11.
 Art. 13
 Nell’ambito delle direttive fornite dalla Commissione, l’Agenzia può stabilire con i
 servizi tecnici interessati, pubblici o privati, dipendenti dalle Parti Contraenti, da
-Stati non contraenti o da organismi internazionali, le relazioni indispensabili al coordinamento della circolazione aerea ed al funzionamento dei suoi servizi. A tal fine
-essa può concludere a nome dell’Organizzazione, sotto riserva di informarne la
+Stati non contraenti o da organismi internazionali, le relazioni indispensabili al
+coordinamento della circolazione aerea ed al funzionamento dei suoi servizi. A tal
+fine essa può concludere a nome dell’Organizzazione, sotto riserva di informarne la
 Commissione, contratti di natura unicamente amministrativa, tecnica o commerciale
 nella misura in cui sono necessari al suo funzionamento.
 Art. 14
-1. Il carattere di pubblica utilità è riconosciuto all’occorrenza in conformità alle legislazioni nazionali, con gli effetti derivanti dalle disposizioni di queste ultime relative
-all’espropriazione per causa di pubblica utilità, alle acquisizioni di immobili necessari alla sistemazione delle installazioni dell’Organizzazione, con riserva dell’accordo dei Governi interessati. La procedura di espropriazione per causa di pubblica
-utilità potrà essere esperita dalle autorità competenti dello Stato in questione, in
+1. Il carattere di pubblica utilità è riconosciuto all’occorrenza in conformità alle
+legislazioni nazionali, con gli effetti derivanti dalle disposizioni di queste ultime
+relative all’espropriazione per causa di pubblica utilità, alle acquisizioni di immobili
+necessari alla sistemazione delle installazioni dell’Organizzazione, con riserva
+dell’accordo dei Governi interessati. La procedura di espropriazione per causa di
+pubblica utilità potrà essere esperita dalle autorità competenti dello Stato in questio-
 
 7
 
@@ -330,8 +350,8 @@ utilità potrà essere esperita dalle autorità competenti dello Stato in questi
 
 Aviazione
 
-conformità con la sua legislazione nazionale, allo scopo dell’acquisto di tali beni in
-difetto di accordo amichevole.
+ne, in conformità con la sua legislazione nazionale, allo scopo dell’acquisto di tali
+beni in difetto di accordo amichevole.
 2. Sul territorio delle Parti contraenti dove la procedura prevista al paragrafo precedente non esiste, l’Organizzazione può beneficiare delle procedure di acquisizione
 forzata utilizzabili a vantaggio dell’aviazione civile e delle telecomunicazioni.
 3. Le Parti contraenti riconoscono all’Organizzazione, per le opere e servizi istituiti
@@ -388,8 +408,10 @@ Art. 20
 dai canoni o imposizioni derivanti da servizi resi, ed esentata da ogni proibizione o
 restrizione d’importazione o esportazione per quanto riguarda i materiali, le attrezzature, le forniture ed altri oggetti importati per uso ufficiale dell’Organizzazione e
 destinati agli immobili ed alle installazioni dell’Organizzazione o al suo funzionamento.
-2. Le merci in tal guisa importate non possono essere né vendute né prestate o cedute, né a titolo gratuito né a titolo oneroso sul territorio della Parte nella quale sono
-state introdotte, a meno che ciò non sia contemplato nelle condizioni fissate dal Governo della Parte contraente interessata.
+2. Le merci in tal guisa importate non possono essere né vendute né prestate o
+cedute, né a titolo gratuito né a titolo oneroso sul territorio della Parte nella quale
+sono state introdotte, a meno che ciò non sia contemplato nelle condizioni fissate dal
+Governo della Parte contraente interessata.
 3. Potranno essere prese tutte le misure di controllo giudicate utili per assicurare che
 i materiali, le attrezzature, le forniture ed altri oggetti indicati al primo paragrafo ed
 importati a destinazione dell’Organizzazione siano stati effettivamente consegnati
@@ -418,10 +440,9 @@ Parti contraenti.
 loro beneficiano delle eccezioni alle disposizioni restrittive dell’immigrazione e che
 disciplinano la registrazione degli stranieri generalmente riconosciute ai membri del
 personale delle Organizzazioni internazionali analoghe.
-3. (a) Le Parti contraenti accordano, in periodo di crisi internazionale, ai membri del
-personale dell’Organizzazione ed ai loro familiari viventi presso di loro le
-stesse agevolazioni per il rimpatrio di quelle riconosciute al personale delle
-altre Organizzazioni internazionali.
+3. (a) Le Parti contraenti accordano, in periodo di crisi internazionale, ai membri
+del personale dell’Organizzazione ed ai loro familiari viventi presso di loro
+le stesse agevolazioni per il rimpatrio di quelle riconosciute al personale delle altre Organizzazioni internazionali.
 (b) Gli obblighi del personale dell’Organizzazione nei confronti di quest’ultima
 non sono pregiudicati dalla disposizione del paragrafo (a) di cui sopra.
 4. Può essere fatta eccezione alle disposizioni dei commi 1 e 2 del presente articolo
@@ -431,12 +452,15 @@ solamente per motivi di ordine pubblico, di sicurezza e di sanità pubblica.
 al momento della loro prima sistemazione e per la riesportazione di questi
 stessi effetti, mobili e suppellettili all’atto della cessazione delle loro funzioni;
 (b) possono, in occasione dell’assunzione delle loro finzioni sul territorio di una
-delle Parti contraenti, importare temporaneamente in franchigia la loro automobile personale e successivamente, non oltre alla fine del loro periodo di
-servizio, riesportare questo veicolo in franchigia, sotto riserva in entrambe le
-ipotesi, delle condizioni ritenute necessarie, in tutti i casi particolari, dal Governo della Parte contraente interessata;
+delle Parti contraenti, importare temporaneamente in franchigia la loro
+automobile personale e successivamente, non oltre alla fine del loro periodo
+di servizio, riesportare questo veicolo in franchigia, sotto riserva in entrambe
+le ipotesi, delle condizioni ritenute necessarie, in tutti i casi particolari, dal
+Governo della Parte contraente interessata;
 (c) godono dell’inviolabilità per tutte le loro carte e documenti ufficiali.
 6. Non è fatto obbligo alle Parti contraenti di concedere ai loro cittadini le agevolazioni previste ai paragrafi (a) e (b) del comma 5 di cui sopra.
-7. Il Direttore generale dell’Agenzia, oltre ai privilegi, alle esenzioni ed alle agevolazioni previste per il personale dell’Organizzazione, gode dell’immunità dalla giurisdizione per i suoi atti, comprese parole e scritti, compiuti nell’ambito della sua attività ufficiale; questa immunità non è applicabile in caso di infrazione alla regola-
+7. Il Direttore generale dell’Agenzia, oltre ai privilegi, alle esenzioni ed alle agevolazioni previste per il personale dell’Organizzazione, gode dell’immunità dalla giurisdizione per i suoi atti, comprese parole e scritti, compiuti nell’ambito della sua
+attività ufficiale; questa immunità non è applicabile in caso di infrazione alla regola-
 
 10
 
@@ -459,20 +483,23 @@ esistenti tra l’Organizzazione ed una Parte contraente all’entrata in vigore
 Art. 25
 1. La responsabilità contrattuale dell’Organizzazione è regolamentata dalla legge
 applicabile al contratto in causa.
-2. Per quanto concerne la responsabilità non contrattuale l’Organizzazione deve risarcire i danni causati per colpa dei suoi organi o dei suoi agenti nell’esercizio delle
-loro funzioni nella misura in cui tali danni sono loro imputabili. La disposizione
-precedente non esclude il diritto ad altre riparazioni fondate sulla legislazione nazionale delle Parti contraenti.
+2. Per quanto concerne la responsabilità non contrattuale l’Organizzazione deve
+risarcire i danni causati per colpa dei suoi organi o dei suoi agenti nell’esercizio
+delle loro funzioni nella misura in cui tali danni sono loro imputabili. La disposizione precedente non esclude il diritto ad altre riparazioni fondate sulla legislazione
+nazionale delle Parti contraenti.
 Art. 26
 1. (a) Le installazioni dell’Organizzazione sono inviolabili. I beni ed averi
 dell’Organizzazione sono esonerati da ogni sequestro, esproprio e confisca.
 (b) Gli archivi dell’Organizzazione e tutte le carte e documenti ufficiali di sua
 appartenenza sono inviolabili in qualunque luogo essi si trovino.
-2. I beni ed averi dell’Organizzazione non possono essere confiscati né essere oggetto di misure di esecuzione coatta, se non per decisione giudiziaria. Tuttavia, le
+2. I beni ed averi dell’Organizzazione non possono essere confiscati né essere
+oggetto di misure di esecuzione coatta, se non per decisione giudiziaria. Tuttavia, le
 installazioni dell’Organizzazione non possono essere confiscate né essere oggetto di
 misure di esecuzione forzata.
 3. Tuttavia, per effettuare le inchieste giudiziarie ed assicurare l’esecuzione delle
 decisioni giudiziarie nei loro rispettivi territori, le autorità competenti dello Stato di
-Sede e degli altri Paesi dove sono situate queste installazioni ed archivi hanno accesso alle installazioni ed archivi dell’Organizzazione dopo averne avvisato il Direttore generale dell’Agenzia.
+Sede e degli altri Paesi dove sono situate queste installazioni ed archivi hanno accesso alle installazioni ed archivi dell’Organizzazione dopo averne avvisato il Direttore
+generale dell’Agenzia.
 
 11
 
@@ -491,7 +518,8 @@ vicinanze degli immobili ad essa pertinenti.
 Art. 28
 Qualora l’Organizzazione eserciti le funzioni previste al paragrafo (b) del comma 2
 dell’articolo 2, gli accordi internazionali e le regolamentazioni nazionali relative
-all’accesso, al sorvolo ed alla sicurezza del territorio delle Parti contraenti sono obbligatorie per l’Agenzia che adotta ogni provvedimento necessario alla loro applicazione.
+all’accesso, al sorvolo ed alla sicurezza del territorio delle Parti contraenti sono
+obbligatorie per l’Agenzia che adotta ogni provvedimento necessario alla loro applicazione.
 Art. 29
 Qualora l’Organizzazione eserciti le funzioni di cui al paragrafo (b) del comma 2
 dell’articolo 2, l’Agenzia è tenuta a dare alle Parti contraenti che ne fanno richiesta,
@@ -505,9 +533,10 @@ Art. 31
 1. Ogni controversia che potrà nascere sia tra le Parti contraenti, sia tra le Parti contraenti e l’Organizzazione rappresentata dalla Commissione, relativa all’interpretazione o all’applicazione della presente Convenzione o dei suoi Annessi, e che non ha
 potuto essere regolata per mezzo di trattative dirette o in qualsiasi altra forma, sarà
 sottoposta ad arbitrato su richiesta di una qualsiasi delle Parti.
-2. A questo scopo ciascuna delle Parti designerà in ciascun caso un arbitro e gli arbitri si metteranno d’accordo sulla designazione di un terzo arbitro. Nel caso in cui
-una parte non avesse designato il suo arbitro entro due mesi dalla data di ricezione
-della richiesta dall’altra parte, o nel caso che gli arbitri designati non avessero potuto, entro questi due mesi, mettersi d’accordo sulla designazione del terzo arbitro,
+2. A questo scopo ciascuna delle Parti designerà in ciascun caso un arbitro e gli
+arbitri si metteranno d’accordo sulla designazione di un terzo arbitro. Nel caso in
+cui una parte non avesse designato il suo arbitro entro due mesi dalla data di ricezione della richiesta dall’altra parte, o nel caso che gli arbitri designati non avessero
+potuto, entro questi due mesi, mettersi d’accordo sulla designazione del terzo arbitro,
 ogni parte potrà chiedere al Presidente della Corte Internazionale di Giustizia di procedere a tali designazioni.
 12
 
@@ -565,9 +594,9 @@ all’Accordo multilaterale relativo ai canoni di rotta aperto alla firma a Brux
 quale ne informerà i Governi degli altri Stati firmatari ed aderenti.
 4. L’adesione avrà effetto il primo giorno del secondo mese successivo al deposito
 dello strumento di adesione.
-La presente versione della Convenzione è redatta in lingua tedesca, inglese, olandese, francese e portoghese. Conformemente alla clausola della Convenzione di cooperazione per la sicurezza della navigazione aerea «Eurocontrol» del 13 dicembre
-1960 e a quella del Protocollo di emendamento della stessa del 12 febbraio 1981, in
-caso di divergenze il testo francese sarà determinante.
+La presente versione della Convenzione è redatta in lingua tedesca, inglese, olandese, francese e portoghese. Conformemente alla clausola della Convenzione di
+cooperazione per la sicurezza della navigazione aerea «Eurocontrol» del 13 dicembre 1960 e a quella del Protocollo di emendamento della stessa del 12 febbraio 1981,
+in caso di divergenze il testo francese sarà determinante.
 
 5
 
@@ -587,8 +616,8 @@ Art. 1
 L’Agenzia istituita dall’Articolo 1 della Convenzione è regolamentata dai presenti
 Statuti.
 Art. 2
-1. L’Agenzia rappresenta l’organo incaricato dell’adempimento delle funzioni che le
-sono affidate dalla Convenzione o dalla Commissione.
+1. L’Agenzia rappresenta l’organo incaricato dell’adempimento delle funzioni che
+le sono affidate dalla Convenzione o dalla Commissione.
 2. Nell’assicurare i servizi di navigazione aerea, l’Agenzia ha come obiettivo:
 (a) di evitare le collisioni tra aeromobili;
 (b) di assicurare lo svolgimento ordinato e rapido della circolazione aerea;
@@ -623,10 +652,8 @@ può nominare vari rappresentanti al fine di consentire in particolare la rappre
 solamente ha voto deliberativo. Quest’ultimo è un alto funzionario avente nel suo
 Paese responsabilità nel campo della navigazione aerea. Ogni rappresentante deve
 avere un supplente che lo rappresenti validamente in caso di impedimento.
-2. Ai fini dell’attuazione del comma (1) del paragrafo 1 dell’articolo 2 della Convenzione, il Comitato è allargato ai rappresentanti degli Stati non membri
-dell’Organizzazione che sono parti all’Accordo6 multilaterale relativo ai canoni di
-rotta. Il Comitato allargato prende le sue decisioni alle condizioni stabilite da questo
-Accordo.
+2. Ai fini dell’attuazione del comma (1) del paragrafo 1 dell’articolo 2 della Convenzione, il Comitato è allargato ai rappresentanti degli Stati non membri dell’Organizzazione che sono parti all’Accordo6 multilaterale relativo ai canoni di rotta. Il
+Comitato allargato prende le sue decisioni alle condizioni stabilite da questo Accordo.
 3. Se sono previste disposizioni a tal fine in altri accordi stipulati dall’Organizzazione con Stati terzi in conformità con il paragrafo 1 dell’articolo 2 della Convenzione, in particolare per la gestione delle correnti di traffico, il Comitato sarà allargato e adotterà le sue decisioni alle condizioni previste da questi accordi.
 Art. 5
 1. Il Comitato delibera validamente quando almeno tutti i rappresentanti delle Parti
@@ -636,7 +663,8 @@ ulteriore, che forma oggetto di una nuova convocazione e che dovrà aver luogo n
 prima di dieci giorni dopo la precedente. Per la seconda deliberazione, il quorum
 richiesto è almeno della metà dei rappresentanti aventi voto deliberativo.
 Art. 6
-1. Il Comitato elabora il suo regolamento interno, che stabilisce in particolare le regole che governano l’elezione di un Presidente e di un vicepresidente, nonché la
+1. Il Comitato elabora il suo regolamento interno, che stabilisce in particolare le
+regole che governano l’elezione di un Presidente e di un vicepresidente, nonché la
 nomina di un Segretario.
 2. Il regolamento comporta disposizioni relative alle incompatibilità. Esso prevede
 inoltre che le convocazioni alle sedute siano inviate per lettera, o in caso di urgenza,
@@ -666,7 +694,8 @@ Art. 9
 1. Il Comitato elabora programmi di investimento e di lavori vertenti su più anni a
 domanda della Commissione. Essi sono sottoposti all’approvazione di quest’ultima.
 2. In particolare in vista di sottoporli all’approvazione della Commissione che delibera in conformità alla Convenzione, il Comitato:
-(a) prepara il programma dei compiti previsto ai commi (a), (e), (f) e (j) del paragrafo 1 dell’articolo 2 della Convenzione;
+(a) prepara il programma dei compiti previsto ai commi (a), (e), (f) e (j) del
+paragrafo 1 dell’articolo 2 della Convenzione;
 (b) elabora gli obiettivi comuni a lungo termine previsti al comma (b) del paragrafo 4 dell’articolo 2 della Convenzione;
 (c) studia i programmi di ricerca e di sviluppo previsti al comma (g) del paragrafo 1 dell’articolo 2 della Convenzione;
 (d) elabora i piani comuni a medio termine previsti al comma (c) del paragrafo 1
@@ -682,7 +711,8 @@ Art. 10
 Il Comitato elabora e sottopone all’approvazione della Commissione:
 –
 
-un regolamento per le gare di appalto e la stipula di contratti relativi alla fornitura di beni e di servizi all’Organizzazione, nonché le condizioni che governano tali contratti;
+un regolamento per le gare di appalto e la stipula di contratti relativi alla fornitura di beni e di servizi all’Organizzazione, nonché le condizioni che
+governano tali contratti;
 
 –
 
@@ -764,9 +794,9 @@ Commissione;
 (d) stipula i contratti di fornitura e di vendita di beni e servizi alle condizioni
 stabilite dal regolamento di cui all’articolo 10 e nei limiti stabiliti a tal fine
 dalla Commissione.
-4. Il Direttore generale adempie a queste funzioni senza riferirne precedentemente al
-Comitato, ma tiene comunque quest’ultimo informato di ogni provvedimento preso
-in virtù dei suddetti poteri.
+4. Il Direttore generale adempie a queste funzioni senza riferirne precedentemente
+al Comitato, ma tiene comunque quest’ultimo informato di ogni provvedimento
+preso in virtù dei suddetti poteri.
 5. Il Comitato determina le condizioni alle quali il Direttore generale è sostituito in
 caso di impedimento.
 Art. 16
@@ -783,7 +813,8 @@ Art. 17
 2. Le previsioni per ogni esercizio di bilancio sono sottoposte dal Comitato
 all’approvazione della Commissione al più tardi il 31 ottobre di ciascun anno.
 Art. 18
-Il Comitato sottopone all’approvazione della Commissione delle proposte sulle modalità di presentazione del bilancio e l’unità di conto da utilizzare.
+Il Comitato sottopone all’approvazione della Commissione delle proposte sulle
+modalità di presentazione del bilancio e l’unità di conto da utilizzare.
 19
 
 0.748.05
@@ -791,8 +822,7 @@ Il Comitato sottopone all’approvazione della Commissione delle proposte sulle 
 Aviazione
 
 Art. 19
-1. Senza pregiudizio delle disposizioni del paragrafo 2 in appresso, i contributi annui
-di ciascuna Parte contraente sono, per ciascun esercizio, determinati in base alla
+1. Senza pregiudizio delle disposizioni del paragrafo 2 in appresso, i contributi annui di ciascuna Parte contraente sono, per ciascun esercizio, determinati in base alla
 formula di ripartizione in appresso:
 (a) una prima frazione, a concorrenza del 30 per cento del contributo, è calcolata
 in proporzione all’importanza del Prodotto nazionale lordo della Parte contraente così come è definita al paragrafo 3 in appresso;
@@ -803,12 +833,10 @@ contributo superiore al 30 per cento dell’importo globale dei contributi delle
 contraenti. Se il contributo di una delle Parti contraenti calcolato in conformità con il
 paragrafo 1 precedente supera il 30 per cento, l’eccedenza sarà ripartita tra le altre
 Parti contraenti in base alle regole fissate in detto paragrafo.
-3. Il prodotto nazionale lordo considerato è quello risultante dalle statistiche stabilite
-dall’Organizzazione di Cooperazione e di Sviluppo economico – o in mancanza da
-ogni organismo che offra garanzie equivalenti e designato in virtù di una decisione
-della Commissione – calcolando la media aritmetica degli ultimi tre anni per i quali
-queste statistiche sono disponibili. Si tratta del Prodotto nazionale lordo al costo dei
-fattori ed ai prezzi correnti espressi in unità di conto europee.
+3. Il prodotto nazionale lordo considerato è quello risultante dalle statistiche stabilite dall’Organizzazione di Cooperazione e di Sviluppo economico – o in mancanza
+da ogni organismo che offra garanzie equivalenti e designato in virtù di una decisione della Commissione – calcolando la media aritmetica degli ultimi tre anni per i
+quali queste statistiche sono disponibili. Si tratta del Prodotto nazionale lordo al
+costo dei fattori ed ai prezzi correnti espressi in unità di conto europee.
 4. La base imponibile dei canoni di rotta che viene considerata è quella stabilita per
 il penultimo anno precedente l’esercizio di bilancio in questione.
 Art. 20
@@ -819,8 +847,8 @@ interni, o in mancanza di tale legislazione con l’accordo della Parte contraen
 3. Il regolamento finanziario stabilisce le procedure in base alle quali l’Organizzazione contrae e rimborsa i prestiti.
 4. Ciascun bilancio fissa l’importo massimo che l’Organizzazione può prendere a
 prestito durante l’anno coperto dal bilancio.
-5. Nei settori coperti dal presente articolo, l’Organizzazione agisce in accordo con le
-autorità competenti delle Parti contraenti o con la loro banca di emissione.
+5. Nei settori coperti dal presente articolo, l’Organizzazione agisce in accordo con
+le autorità competenti delle Parti contraenti o con la loro banca di emissione.
 Art. 21
 Il bilancio può essere riveduto in corso di esercizio, qualora le circostanze lo esigano, in base alle modalità previste per la sua determinazione ed approvazione.
 
@@ -833,12 +861,11 @@ aerea «EUROCONTROL»
 
 Art. 22
 1. I conti dell’insieme delle entrate e delle spese del bilancio sono esaminati ciascun
-anno da una commissione di controllo composta da due funzionari specializzati appartenenti alle amministrazioni delle Parti contraenti. Questi funzionari che debbono
-essere di nazionalità diversa, sono nominati dalla Commissione su proposta del Comitato in conformità con il comma (b) del paragrafo 2 dell’articolo 6 della Convenzione. Le spese relative alla commissione di controllo sono a carico dell’Organizzazione.
-2. La verifica che ha luogo su documentazione e se del caso sul posto, ha per oggetto
-di constatare la regolarità delle entrate e delle spese e di accertare al buona gestione
-finanziaria. La Commissione di controllo invia un rapporto alla Commissione dopo
-la chiusura di ciascun esercizio.
+anno da una commissione di controllo composta da due funzionari specializzati
+appartenenti alle amministrazioni delle Parti contraenti. Questi funzionari che debbono essere di nazionalità diversa, sono nominati dalla Commissione su proposta del
+Comitato in conformità con il comma (b) del paragrafo 2 dell’articolo 6 della Convenzione. Le spese relative alla commissione di controllo sono a carico dell’Organizzazione.
+2. La verifica che ha luogo su documentazione e se del caso sul posto, ha per oggetto di constatare la regolarità delle entrate e delle spese e di accertare al buona gestione finanziaria. La Commissione di controllo invia un rapporto alla Commissione
+dopo la chiusura di ciascun esercizio.
 Art. 23
 1. I servizi dell’Agenzia possono, dietro richiesta della Commissione agente di sua
 iniziativa o dietro richiesta del Comitato o del Direttore generale, essere oggetto di
@@ -880,9 +907,9 @@ Regione d’informazione di volo Monaco
 
 Regno del Belgio
 
-
-
-Granducato del Lussemburgo 
+⎫
+⎬
+Granducato del Lussemburgo ⎭
 
 Regione superiore d’informazione di
 volo Bruxelles
@@ -931,18 +958,21 @@ Regione d’informazione di volo Santa Maria
 Cooperazione per la sicurezza della navigazione
 aerea «EUROCONTROL»
 
-Campo d’applicazione della Convenzione, nella versione emendata dal
-Protocollo, il 25 febbraio 2004
+Campo d'applicazione il 28 giugno 20077
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Albania
+Armenia
 Austria
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca
@@ -952,30 +982,34 @@ Germania
 Grecia
 Irlanda
 Italia
+Lituania
 Lussemburgo
 Macedonia
 Malta
 Moldova
 Monaco
+Montenegro
 Norvegia
 Paesi Bassi
+Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
 Romania
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Svezia
 Svizzera
 Turchia
-Ungheria
 
 4 febbraio
+26 gennaio
 17 marzo
 19 novembre
 21 gennaio
 28 aprile
+27 novembre
 27 novembre
 7 gennaio
 9 giugno
@@ -985,32 +1019,38 @@ Ungheria
 15 luglio
 23 luglio
 12 febbraio
+27 luglio
 29 marzo
 28 settembre
 8 maggio
 5 gennaio
 21 ottobre
+3 giugno
 21 gennaio
 5 dicembre
+29 luglio
 16 settembre
 16 gennaio
-27 novembre
 16 luglio
+30 maggio
 26 novembre
 22 agosto
 29 novembre
 5 ottobre
 21 maggio
 12 gennaio
-12 maggio
+
+7
 
 Entrata in vigore
 
 2002 A
+2006 A
 1993 A
 1984
 2004 A
 1997 A
+1995 A
 1990 A
 1997 A
 1994 A
@@ -1020,95 +1060,111 @@ Entrata in vigore
 1988 A
 1985
 1996 A
+2006 A
 1983
 1998 A
 1989 A
 2000 A
 1997 A
+2006 S
 1994 A
 1985
+2004 A
 1983
 1984
-1995 A
 1996 A
+2005 A
 1996 A
 1995 A
 1996 A
 1995 A
 1992 A
 1989 A
-1992 A
 
 1° aprile
-1° maggio
-1° gennaio
-1° marzo
-1° giugno
-1° gennaio
-1° marzo
-1° agosto
-1° gennaio
-1° gennaio
-1° gennaio
-1° settembre
-1° gennaio
-1° aprile
-1° gennaio
-1° novembre
-1° luglio
-1° marzo
-1° dicembre
-1° marzo
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° settembre
-1° gennaio
-1° ottobre
-1° gennaio
-1° dicembre
-1° luglio
-1° marzo
-1° luglio
-
 2002
+1° marzo
+2006
+1° maggio
 1993
-1986
+1° gennaio 1986
+1° marzo
 2004
+1° giugno
 1997
-1991
+1° gennaio 1996
+1° gennaio 1991
+1° marzo
 1997
+1° agosto
 1994
-2001
-1986
-1986
-1988
-1986
+1° gennaio 2001
+1° gennaio 1986
+1° gennaio 1986
+1° settembre 1988
+1° gennaio 1986
+1° aprile
 1996
-1986
-1998
+1° settembre 2006
+1° gennaio 1986
+1° novembre 1998
+1° luglio
 1989
+1° marzo
 2000
-1997
+1° dicembre 1997
+1° luglio
+2005
+1° marzo
 1994
-1986
-1986
-1986
-1996
-1996
-1997
+1° gennaio 1986
+1° settembre 2004
+1° gennaio 1986
+1° gennaio 1986
+1° settembre 1996
+1° luglio
+2005
+1° gennaio 1997
+1° ottobre
 1995
-1997
-1995
+1° gennaio 1997
+1° dicembre 1995
+1° luglio
 1992
+1° marzo
 1989
-1992
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 23
 
 0.748.05
 
+Aviazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ucraina
+Ungheria
+
+17 marzo
+12 maggio
+
 24
 
-Aviazione
+Entrata in vigore
+
+2004
+1992 A
+
+1° maggio
+1° luglio
+
+2004
+1992
