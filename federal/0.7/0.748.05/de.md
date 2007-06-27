@@ -4,8 +4,8 @@ sr: "0.748.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1626_1626_1626"
 title: "Internationales Übereinkommen über Zusammenarbeit zur Sicherung der Luftfahrt «EUROCONTROL» vom 13. Dezember 1960, geändert durch das Protokoll vom 12. Februar 1981 (mit Anlagen)"
 lang: "de"
-version: "2004-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1626_1626_1626/20040225/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1626_1626_1626-20040225-de-pdf-a.pdf"
+version: "2007-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1626_1626_1626/20070628/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1626_1626_1626-20070628-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19911
 Schweizerische Beitrittsurkunde hinterlegt am 21. Mai 1992
 In Kraft getreten für die Schweiz am 1. Juli 1992
 
-(Stand am 29. Juni 2004)
+(Stand am 28. Juni 2007)
 
 Art. 1
 1. Die Vertragsparteien kommen überein, ihre Zusammenarbeit auf dem Gebiet der
@@ -32,17 +32,15 @@ Sie vereinbaren daher,
 (a) gemeinsame langfristige Ziele auf dem Gebiet der Flugsicherung festzulegen
 und in diesem Rahmen einen gemeinsamen mittelfristigen Plan für die Bereitstellung von Flugsicherungsdiensten und entsprechenden Einrichtungen
 zu erstellen;
-(b) gemeinsame Pläne für Fortbildung, Betriebsverfahren und für Forschungsund Entwicklungsprogramme in bezug auf Einrichtungen und Dienste zur
+(b) gemeinsame Pläne für Fortbildung, Betriebsverfahren und für Forschungsund Entwicklungsprogramme in Bezug auf Einrichtungen und Dienste zur
 sicheren, wirksamen und zügigen Abwicklung des Luftverkehrs auszuarbeiten;
-(c) alle sonstigen Massnahmen abzustimmen, die zur Gewährleistung eines
-sicheren und geregelten Ablaufs des Luftverkehrs erforderlich sind;
+(c) alle sonstigen Massnahmen abzustimmen, die zur Gewährleistung eines sicheren und geregelten Ablaufs des Luftverkehrs erforderlich sind;
 (d) eine gemeinsame Sammlung betrieblichen, technischen und finanziellen
 Fachwissens auf dem Gebiet der Flugsicherung anzulegen;
 (e) ihre Tätigkeiten auf dem Gebiet der Regelung des Flugverkehrsflusses durch
-Einrichtung eines internationalen Systems zur Verkehrsflussregelung zu koordinieren, um auf diese Weise die wirksamste Nutzung des Luftraums
-sicherzustellen.
+Einrichtung eines internationalen Systems zur Verkehrsflussregelung zu koordinieren, um auf diese Weise die wirksamste Nutzung des Luftraums sicherzustellen.
 2. Sie gründen zu diesem Zweck eine «Europäische Organisation für Flugsicherung
-(EUROCONTROL)», im folgenden als «Organisation» bezeichnet, die in Zusammenarbeit mit den Zivil- und Militärbehörden der Staaten handelt. Diese Organisation besteht aus zwei Organen:
+(EUROCONTROL)», im Folgenden als «Organisation» bezeichnet, die in Zusammenarbeit mit den Zivil- und Militärbehörden der Staaten handelt. Diese Organisation besteht aus zwei Organen:
 
 AS 1992 1626; BBl 1991 I 1433
 1
@@ -62,15 +60,13 @@ zuständige Organ;
 –
 
 einer «Agentur für Flugsicherung», im folgenden als «Agentur» bezeichnet,
-deren Satzung diesem Übereinkommen als Anlage 1 beigefügt ist. Die
-Agentur ist das Organ, das die in diesem Übereinkommen festgelegten oder
+deren Satzung diesem Übereinkommen als Anlage 1 beigefügt ist. Die Agentur ist das Organ, das die in diesem Übereinkommen festgelegten oder
 ihm gemäss dem Übereinkommen von der Kommission zugewiesenen Aufgaben durchführt.
 
 3. Sitz der Organisation ist Brüssel.
 Art. 2
 1. Die Organisation ist mit folgenden Aufgaben betraut:
-(a) Untersuchung der künftigen Erfordernisse des Luftverkehrs und neuer
-Techniken, um diesen Erfordernissen gerecht zu werden;
+(a) Untersuchung der künftigen Erfordernisse des Luftverkehrs und neuer Techniken, um diesen Erfordernissen gerecht zu werden;
 (b) Ausarbeitung und Festlegung gemeinsamer langfristiger Ziele auf dem Gebiet der Flugsicherung;
 (c) Koordinierung der nationalen mittelfristigen Pläne zum Zweck der Aufstellung eines gemeinsamen mittelfristigen Plans für Flugsicherungsdienste und
 -einrichtungen im Rahmen der unter Buchstabe (b) genannten langfristigen
@@ -81,8 +77,7 @@ Bordsysteme für die Flugsicherung und der Ausbildung des Flugsicherungspersonal
 (f) Förderung und Durchführung von Studien, Versuchen und Erprobungen auf
 dem Gebiet der Flugsicherung; Sammlung und Verteilung der Ergebnisse
 der von den Vertragsparteien durchgeführten Studien, Versuche und Erprobungen auf dem Gebiet der Flugsicherung;
-(g) Koordinierung der Forschungs- und Entwicklungsprogramme der Vertragsparteien, die sich auf neue Techniken auf dem Gebiet der Flugsicherung
-beziehen;
+(g) Koordinierung der Forschungs- und Entwicklungsprogramme der Vertragsparteien, die sich auf neue Techniken auf dem Gebiet der Flugsicherung beziehen;
 (h) Untersuchung von Fragen auf dem Gebiet der Flugsicherung, die von der
 Internationalen Zivilluftfahrt-Organisation und anderen Internationalen Organisationen, die sich mit der zivilen Luftfahrt befassen, behandelt werden;
 (i)
@@ -91,8 +86,7 @@ Prüfung der bei der Internationalen Zivilluftfahrt-Organisation vorzulegenden �
 
 (j)
 
-Durchführung aller sonstigen Aufgaben, die ihr in Anwendung des Artikels
-1 Absatz 1 Buchstabe (c) übertragen werden;
+Durchführung aller sonstigen Aufgaben, die ihr in Anwendung des Artikels 1 Absatz 1 Buchstabe (c) übertragen werden;
 
 (k) Unterstützung der Vertragsparteien und interessierter Drittstaaten beim Aufbau und Betrieb eines internationalen Systems der Verkehrsflussregelung;
 
@@ -106,7 +100,8 @@ Zusammenarbeit zur Sicherung der Luftfahrt «EUROCONTROL»
 dieser Vereinbarung beteiligten Drittstaaten.
 Besondere Vereinbarungen können zwischen der Organisation und Drittstaaten
 geschlossen werden, die an der Durchführung dieser Aufgaben teilnehmen möchten.
-2. Die Organisation kann auf Antrag einer oder mehrerer Vertragsparteien mit folgenden Aufgaben betraut werden:
+2. Die Organisation kann auf Antrag einer oder mehrerer Vertragsparteien mit
+folgenden Aufgaben betraut werden:
 (a) Unterstützung dieser Vertragsparteien bei der Durchführung spezifischer
 Aufgaben auf dem Gebiet der Flugsicherung wie Planung und Aufbau von
 Flugsicherungseinrichtungen und -diensten;
@@ -117,7 +112,8 @@ auferlegten Gebühren, die der Mehrseitigen Vereinbarung über Flugsicherungs- S
 Die Durchführung derartiger Aufgaben wird in jedem Fall durch besondere Vereinbarungen zwischen der Organisation und den betreffenden Vertragsparteien geregelt.
 3. Die Organisation kann ausserdem auf Antrag einer oder mehrerer Drittstaaten mit
 folgenden Aufgaben betraut werden:
-(a) Unterstützung der betreffenden Staaten bei der Regelung des Flugverkehrsflusses sowie bei der Planung und Bereitstellung von Flugsicherungsdiensten und -einrichtungen;
+(a) Unterstützung der betreffenden Staaten bei der Regelung des Flugverkehrsflusses sowie bei der Planung und Bereitstellung von Flugsicherungsdiensten
+und -einrichtungen;
 (b) Unterstützung der betreffenden Staaten bei der Berechnung und Einziehung
 der den Benutzern der Flugsicherungsdienste durch diese Staaten auferlegten
 Gebühren, die der Mehrseitigen Vereinbarung über FlugsicherungsStreckengebühren nicht unterliegen.
@@ -145,8 +141,8 @@ Art. 4
 Die Organisation besitzt Rechtspersönlichkeit. Sie besitzt im Hoheitsgebiet der
 Vertragsparteien die weitestgehende Rechtsfähigkeit, die juristischen Personen nach
 innerstaatlichem Recht zuerkannt wird; sie kann insbesondere bewegliches oder
-unbewegliches Eigentum erwerben und veräussern sowie vor Gericht stehen. Vorbehaltlich entgegenstehender Bestimmungen dieses Übereinkommens und der beigefügten Satzung wird sie durch die Agentur vertreten, die im Namen der Organisation
-handelt. Die Agentur verwaltet das Vermögen der Organisation.
+unbewegliches Eigentum erwerben und veräussern sowie vor Gericht stehen. Vorbehaltlich entgegenstehender Bestimmungen dieses Übereinkommens und der
+beigefügten Satzung wird sie durch die Agentur vertreten, die im Namen der Organisation handelt. Die Agentur verwaltet das Vermögen der Organisation.
 Art. 5
 1. Die Kommission besteht aus Vertretern der Vertragsparteien. Jede Vertragspartei
 kann sich insbesondere zur Wahrnehmung der Interessen der Zivilluftfahrt und der
@@ -162,15 +158,13 @@ Bestimmungen enthalten, wird die Kommission ebenfalls erweitert und beschliesst
 nach den in der betreffenden Vereinbarung vorgesehenen Regeln.
 Art. 6
 1. Zur Erfüllung der der Organisation nach Artikel 2 Absatz 1 zugewiesenen Aufgaben trifft die Kommission folgende Massnahmen:
-(a)
-Soweit die Vertragsparteien betroffen sind, fasst sie Beschlüsse:
+(a) Soweit die Vertragsparteien betroffen sind, fasst sie Beschlüsse:
 – in den in Artikel 2 Absatz 1 Buchstaben (b) und (c) genannten Fällen,
 – in den in Artikel 2 Absatz 1 Buchstaben (a) und (d) bis (k) genannten
 Fällen, wenn sie es für erforderlich hält, dass die Vertragsparteien sich
 zu einem gemeinsamen Vorgehen verpflichten; sie kann in diesen Fällen auch eine Empfehlung an die Vertragsparteien richten;
-(b)
-soweit die Agentur betroffen ist,
-– genehmigt sie das jährliche Arbeitsprogramm und die mehrjährigen Investitions- und Arbeitsprogramme, die ihr die Agentur zur Durchführung der in Artikel 2 Absatz 1 genannten Aufgaben vorlegt, sowie den
+(b) soweit die Agentur betroffen ist,
+
 3
 
 4
@@ -180,14 +174,17 @@ SR 0.748.112.12
 Zusammenarbeit zur Sicherung der Luftfahrt «EUROCONTROL»
 
 –
+
+–
 –
 
 0.748.05
 
+genehmigt sie das jährliche Arbeitsprogramm und die mehrjährigen Investitions- und Arbeitsprogramme, die ihr die Agentur zur Durchführung der in Artikel 2 Absatz 1 genannten Aufgaben vorlegt, sowie den
 Haushaltsplan und den Tätigkeitsbericht; sie erteilt der Agentur Richtlinien für die Durchführung der ihr übertragenen Aufgaben, wenn sie es
 für erforderlich hält;
 trifft sie alle erforderlichen Massnahmen im Rahmen der ihr durch dieses Übereinkommen und die Satzung der Agentur zugewiesenen Aufsichtsbefugnisse;
-erteilt sie der Agentur Entlastung in bezug auf den Haushalt.
+erteilt sie der Agentur Entlastung in Bezug auf den Haushalt.
 
 2. Die Kommission trifft ausserdem folgende Massnahmen:
 (a) Sie genehmigt das Personalstatut und die Haushaltsordnung sowie die nach
@@ -210,21 +207,21 @@ Kommission der Einstimmigkeit der Vertragsparteien.
 2. Über die Massnahmen gemäss Artikel 6 Absatz 2 Buchstabe (a) und Absatz 3
 sowie Artikel 11 Absatz 3 entscheidet die Kommission durch Einstimmigkeit der
 abgegebenen Stimmen.
-3. Soweit keine gegenteiligen Bestimmungen bestehen, werden die in den Fällen von
-Artikel 6 Absatz 1 Buchstabe (b) und Absatz 4 vorgesehenen Richtlinien und Massnahmen von der Kommission mit Mehrheit angenommen mit der Massgabe, dass
+3. Soweit keine gegenteiligen Bestimmungen bestehen, werden die in den Fällen
+von Artikel 6 Absatz 1 Buchstabe (b) und Absatz 4 vorgesehenen Richtlinien und
+Massnahmen von der Kommission mit Mehrheit angenommen mit der Massgabe,
+dass
 –
 
 die Stimmen der in Artikel 8 beschriebenen Wägung unterliegen;
-
-–
-
-diese Stimmen die Mehrheit der an der Abstimmung teilnehmenden Vertragsparteien darstellen müssen.
-
 5
 
 0.748.05
+–
 
 Luftfahrt
+
+diese Stimmen die Mehrheit der an der Abstimmung teilnehmenden Vertragsparteien darstellen müssen.
 
 4. Die in Artikel 6 Absatz 2 Buchstabe (b) vorgesehenen Massnahmen werden von
 der Kommission nach den in Absatz 3 genannten Regeln getroffen, wobei die danach berechnete Mehrheit 70% der abgegebenen gewogenen Stimmen erreichen
@@ -237,19 +234,22 @@ Verhältnis zu den Jahresbeiträgen aller Vertragsparteien
 
 Stimmenzahl
 
-Weniger als 1%
-1 bis weniger als 2%
-2 bis weniger als 3%
-3 bis weniger als 4,5%
-4,5 bis weniger als 6%
-6 bis weniger als 7,5%
-7,5 bis weniger als 9%
-9 bis weniger als 11%
-11 bis weniger als 13%
-13 bis weniger als 15%
-15 bis weniger als 18%
-18 bis weniger als 21%
-21 bis weniger als 24%
+Weniger als 1 %
+1 bis weniger als 2 %
+2 bis weniger als 3 %
+3 bis weniger als 4,5 %
+4,5 bis weniger als 6 %
+6 bis weniger als 7,5 %
+7,5 bis weniger als 9 %
+9 bis weniger als 11 %
+11 bis weniger als 13 %
+13 bis weniger als 15 %
+15 bis weniger als 18 %
+18 bis weniger als 21 %
+21 bis weniger als 24 %
+24 bis weniger als 27 %
+27 bis weniger als 30 %
+30 %
 
 1
 2
@@ -264,50 +264,43 @@ Weniger als 1%
 11
 12
 13
-
-Prozentsatz des Jahresbeitrags einer Vertragspartei im
-Verhältnis zu den Jahresbeiträgen aller Vertragsparteien
-
-Stimmenzahl
-
-24 bis weniger als 27%
-27 bis weniger als 30%
-30%
-
 14
 15
 16
 
-2. Die anfängliche Festsetzung der Stimmenzahl erfolgt für den Zeitpunkt des Inkrafttretens des 1981 in Brüssel zur Unterzeichnung aufgelegten Protokolls nach der
-vorstehenden Wägungstabelle entsprechend den Bestimmungen des Artikels 19 der
-Satzung der Agentur über die Festsetzung der Jahresbeiträge der Vertragsparteien
-zum Haushalt der Organisation.
+2. Die anfängliche Festsetzung der Stimmenzahl erfolgt für den Zeitpunkt des
+Inkrafttretens des 1981 in Brüssel zur Unterzeichnung aufgelegten Protokolls nach
+der vorstehenden Wägungstabelle entsprechend den Bestimmungen des Artikels 19
+der Satzung der Agentur über die Festsetzung der Jahresbeiträge der Vertragsparteien zum Haushalt der Organisation.
 3. Beim Beitritt eines Staates wird die Stimmenzahl der Vertragsparteien in der
 gleichen Weise neu festgesetzt.
 4. Die Stimmenzahl wird alljährlich nach denselben Regeln neu festgesetzt.
-Art. 9
-1. Die Kommission gibt sich eine Geschäftsordnung; für ihre Annahme ist Einstimmigkeit erforderlich.
+
 6
 
 Zusammenarbeit zur Sicherung der Luftfahrt «EUROCONTROL»
 
 0.748.05
 
+Art. 9
+1. Die Kommission gibt sich eine Geschäftsordnung; für ihre Annahme ist Einstimmigkeit erforderlich.
 2. In der Geschäftsordnung sind insbesondere Vorschriften über die Präsidentschaft,
 über die Bildung von Arbeitsgruppen und über die Arbeitssprachen der Kommission
 vorzusehen.
 Art. 10
 Die Agentur stellt der Kommission das Personal und die sachlichen Mittel zur Verfügung, derer sie für ihre Tätigkeit bedarf.
 Art. 11
-1. Die Kommission unterhält die für die Ziele der Organisation erforderlichen Beziehungen zu den dafür in Betracht kommenden Staaten und internationalen Organisationen.
+1. Die Kommission unterhält die für die Ziele der Organisation erforderlichen
+Beziehungen zu den dafür in Betracht kommenden Staaten und internationalen
+Organisationen.
 2. Unbeschadet der Bestimmungen von Artikel 6 Absatz 3 und Artikel 13 ist die
 Kommission insbesondere allein dafür zuständig, im Namen der Organisation mit
 internationalen Organisationen, Vertragsparteien und Drittstaaten Vereinbarungen
 zu schliessen, die zur Durchführung der in Artikel 2 genannten Aufgaben der Organisation erforderlich sind.
 3. Auf Vorschlag der Agentur kann die Kommission dieser die Befugnis übertragen,
-Verhandlungen in bezug auf Vereinbarungen aufzunehmen, die für die Durchführung der in Artikel 2 genannten Aufgaben erforderlich sind, und diese Vereinbarungen zu schliessen.
+Verhandlungen in Bezug auf Vereinbarungen aufzunehmen, die für die Durchführung der in Artikel 2 genannten Aufgaben erforderlich sind, und diese Vereinbarungen zu schliessen.
 Art. 12
-In den Vereinbarungen in bezug auf die Aufgaben nach Artikel 2 zwischen der
+In den Vereinbarungen in Bezug auf die Aufgaben nach Artikel 2 zwischen der
 Organisation und einer oder mehreren Vertragsparteien oder einem oder mehreren
 Drittstaaten oder einer internationalen Organisation sind die jeweiligen Aufgaben,
 Rechte und Pflichten der Vertragsparteien der Vereinbarungen sowie die Finanzierungsbedingungen und die zu treffenden Massnahmen festzulegen. Die Verhandlungen können von der Agentur nach den in Artikel 6 Absatz 3 und Artikel 11 Absatz 3
@@ -320,7 +313,6 @@ technischen Diensten der Vertragsparteien, Nichtvertragsstaaten und internationa
 Organe herstellen. Sie kann zu diesem Zweck im Namen der Organisation und
 vorbehaltlich einer Mitteilung an die Kommission Verträge ausschliesslich verwaltungsmässiger, technischer oder kaufmännischer Art abschliessen, soweit dies für
 ihre Tätigkeit erforderlich ist.
-
 7
 
 0.748.05
@@ -335,7 +327,9 @@ anerkannt, die sich ans diesem Recht für eine Enteignung aus Gründen des öffe
 von den zuständigen Behörden des betreffenden Staates nach innerstaatlichem Recht
 zur Herbeiführung des Erwerbs in Fällen betrieben werden, in denen eine gütliche
 Einigung nicht zustande kommt.
-2. Im Hoheitsgebiet von Vertragsparteien, in dem das in Absatz 1 bezeichnete Verfahren nicht besteht, kann die Organisation das für die Zivilluftfahrt und das Fernmeldewesen anwendbare Zwangserwerbsverfahren in Anspruch nehmen.
+2. Im Hoheitsgebiet von Vertragsparteien, in dem das in Absatz 1 bezeichnete
+Verfahren nicht besteht, kann die Organisation das für die Zivilluftfahrt und das
+Fernmeldewesen anwendbare Zwangserwerbsverfahren in Anspruch nehmen.
 3. Auf die für Rechnung der Organisation in den Hoheitsgebieten der Vertragsparteien geleisteten Arbeiten und Dienste wenden die Vertragsparteien zugunsten der
 Organisation die innerstaatlichen Vorschriften über Grundeigentumsbeschränkungen
 an, soweit solche im öffentlichen Interesse zugunsten innerstaatlicher Behörden mit
@@ -382,8 +376,8 @@ der Vertragsparteien von allen Steuern und sonstigen Abgaben anlässlich ihrer
 Gründung, Auflösung und Liquidation befreit.
 2. Sie ist von allen Steuern und sonstigen Abgaben befreit, die anlässlich des Erwerbs von unbeweglichem Eigentum erhoben werden, das zur Durchführung ihrer
 Aufgaben erforderlich ist.
-3. Sie ist für sich selbst, ihr Eigentum, ihre Vermögenswerte und Einkünfte von allen
-direkten Steuern befreit.
+3. Sie ist für sich selbst, ihr Eigentum, ihre Vermögenswerte und Einkünfte von
+allen direkten Steuern befreit.
 4. Sie ist von den indirekten steuerlichen Abgaben befreit, die bei der Begebung von
 Anleihen entstehen können, bei denen sie persönlich Schuldnerin ist.
 5. Sie ist von allen Steuern ausserordentlicher oder diskriminierender Art befreit.
@@ -415,19 +409,16 @@ Veröffentlichungen befreit.
 Art. 21
 1. Die Organisation kann, soweit dies zur Durchführung der ihrem Zweck entsprechenden Geschäfte erforderlich ist, Devisen jeder Art besitzen und Konten in jeder
 Währung unterhalten.
-2. Die Vertragsparteien verpflichten sich, der Organisation die notwendigen Genehmigungen zu erteilen, um in Übereinstimmung mit den in den einschlägigen innerstaatlichen Regelungen und internationalen Vereinbarungen vorgesehenen Verfahren
-alle Transaktionen durchzuführen, die mit der Gründung und der Tätigkeit der
-Organisation zusammenhängen, einschliesslich der Begebung und Bedienung von
-Anleihen, wenn die Regierung der beteiligten Vertragspartei deren Begebung genehmigt hat.
+2. Die Vertragsparteien verpflichten sich, der Organisation die notwendigen Genehmigungen zu erteilen, um in Übereinstimmung mit den in den einschlägigen
+innerstaatlichen Regelungen und internationalen Vereinbarungen vorgesehenen
+Verfahren alle Transaktionen durchzuführen, die mit der Gründung und der Tätigkeit der Organisation zusammenhängen, einschliesslich der Begebung und Bedienung von Anleihen, wenn die Regierung der beteiligten Vertragspartei deren Begebung genehmigt hat.
 Art. 22
 1. Die Agentur kann Staatsangehörige der Vertragsparteien als qualifiziertes Personal zur Mitarbeit heranziehen.
-2. Das Personal der Organisation geniesst Befreiung von den Einwanderungsbeschränkungen und von der Meldepflicht für Ausländer, wie sie allgemein dem Personal vergleichbarer internationaler Organisationen gewährt wird; das gleiche gilt
+2. Das Personal der Organisation geniesst Befreiung von den Einwanderungsbeschränkungen und von der Meldepflicht für Ausländer, wie sie allgemein dem
+Personal vergleichbarer internationaler Organisationen gewährt wird; das gleiche gilt
 für die in den Haushalten des Personals lebenden Familienangehörigen.
-3. (a)
-
-Im Fall einer internationalen Krise gewähren die Vertragsparteien dem
+3. (a) Im Fall einer internationalen Krise gewähren die Vertragsparteien dem
 Personal der Organisation und den in seinen Haushalten lebenden Familienangehörigen dieselben Erleichterungen bei der Rückführung in ihren Heimatstaat, wie sie dem Personal anderer internationaler Organisationen gewährt werden.
-
 (b) Die Verpflichtungen des Personals gegenüber der Organisation werden von
 den Bestimmungen unter Buchstabe (a) nicht berührt.
 4. Ausnahmen von den Bestimmungen der Absätze 1 und 2 sind nur aus Gründen
@@ -443,8 +434,7 @@ Zusammenarbeit zur Sicherung der Luftfahrt «EUROCONTROL»
 sonstigen gebrauchten Hausratsgüter, die es bei seiner erstmaligen Niederlassung aus dem Ausland mitbringt, sowie bei der Wiederausfuhr der gleichen Gebrauchsgegenstände, Möbel und sonstigen Hausratsgüter bei Beendigung seiner Tätigkeit von Zöllen und sonstigen Abgaben befreit, soweit es
 sich nicht um Gebühren oder Abgaben für geleistete Dienste handelt;
 (b) kann bei Antritt des Dienstes im Hoheitsgebiet einer Vertragspartei seine
-Kraftfahrzeuge vorübergehend zollfrei einführen und spätestens bei Beendigung der Amtszeit zollfrei wieder ausführen, jedoch in beiden Fällen vorbehaltlich der Bedingungen, welche die Regierung der beteiligten
-Vertragspartei in jedem Einzelfall für erforderlich erachtet;
+Kraftfahrzeuge vorübergehend zollfrei einführen und spätestens bei Beendigung der Amtszeit zollfrei wieder ausführen, jedoch in beiden Fällen vorbehaltlich der Bedingungen, welche die Regierung der beteiligten Vertragspartei in jedem Einzelfall für erforderlich erachtet;
 (c) geniesst Unverletzlichkeit aller seiner amtlichen Schriftstücke und Urkunden.
 6. Die Vertragsparteien sind nicht verpflichtet, die in Absatz 5 Buchstaben (a) und
 (b) genannten Erleichterungen ihren eigenen Staatsangehörigen zu gewähren.
@@ -479,11 +469,8 @@ durch Verschulden ihrer Organe oder Bediensteten in Ausübung ihrer dienstlichen
 Tätigkeit verursachten Schäden in dem Masse zu ersetzen, wie sie diesen zuzurechnen sind. Andere Schadenersatzansprüche aufgrund des innerstaatlichen Rechts der
 Vertragsparteien werden hierdurch nicht ausgeschlossen.
 Art. 26
-1. (a)
-
-Die Anlagen der Organisation sind unverletzlich. Das Eigentum und die
+1. (a) Die Anlagen der Organisation sind unverletzlich. Das Eigentum und die
 Vermögenswerte der Organisation dürfen weder beschlagnahmt noch eingezogen noch enteignet werden.
-
 (b) Die Archive der Organisation und alle ihr gehörenden amtlichen Schriftstücke und Urkunden sind, gleichviel wo sie sich befinden, unverletzlich.
 2. Das Eigentum und die Vermögenswerte der Organisation können nur aufgrund
 einer gerichtlichen Entscheidung beschlagnahmt werden oder Gegenstand von
@@ -494,8 +481,7 @@ Anlagen und Archive der Organisation befinden, zur Durchführung gerichtlicher
 Untersuchungen und zur Vollstreckung gerichtlicher Entscheidungen, nach Unterrichtung des Generaldirektors der Agentur, in ihrem jeweiligen Hoheitsgebiet Zugang zu diesen Anlagen und Archiven.
 Art. 27
 1. Die Organisation arbeitet jederzeit mit den zuständigen Behörden der Vertragsparteien zusammen, um die reibungslose Ausübung der Gerichtsbarkeit zu erleichtern, die Beachtung der Polizeivorschriften zu gewährleisten und jeden Missbrauch
-zu verhindern, zu dem die in diesem Übereinkommen erwähnten Vorrechte,
-Befreiungen, Ausnahmen oder Erleichterungen Anlass geben können.
+zu verhindern, zu dem die in diesem Übereinkommen erwähnten Vorrechte, Befreiungen, Ausnahmen oder Erleichterungen Anlass geben können.
 2. Die Organisation erleichtert nach Möglichkeit alle Arbeiten im öffentlichen
 Interesse, die im Hoheitsgebiet der Vertragsparteien innerhalb oder in der Nähe der
 von ihr benutzten Grundstücke auszuführen sind.
@@ -525,13 +511,13 @@ und der durch die Kommission vertretenen Organisation über die Auslegung oder
 Anwendung dieses Übereinkommens und seiner Anlagen entsteht und nicht durch
 unmittelbare Verhandlungen oder auf andere Weise beigelegt werden kann, wird auf
 Antrag einer Partei einem Schiedsverfahren unterworfen.
-2. Zu diesem Zweck bestellt jede Partei für jeden Einzelfall einen Schiedsrichter; die
-Schiedsrichter einigen sich über die Bestellung eines dritten Schiedsrichters. Falls
-eine Partei nicht binnen zwei Monaten nach Zugang des Antrags der anderen Partei
-ihren Schiedsrichter bestellt oder die bestellten Schiedsrichter sich nicht binnen zwei
-Monaten über die Bestellung eines dritten Schiedsrichters einigen können, kann jede
-Partei den Präsidenten des Internationalen Gerichtshofes bitten, die Ernennungen
-vorzunehmen.
+2. Zu diesem Zweck bestellt jede Partei für jeden Einzelfall einen Schiedsrichter;
+die Schiedsrichter einigen sich über die Bestellung eines dritten Schiedsrichters.
+Falls eine Partei nicht binnen zwei Monaten nach Zugang des Antrags der anderen
+Partei ihren Schiedsrichter bestellt oder die bestellten Schiedsrichter sich nicht
+binnen zwei Monaten über die Bestellung eines dritten Schiedsrichters einigen
+können, kann jede Partei den Präsidenten des Internationalen Gerichtshofes bitten,
+die Ernennungen vorzunehmen.
 3. Das Schiedsgericht regelt sein Verfahren selbst.
 4. Jede Partei trägt die Kosten ihres Schiedsrichters sowie ihrer Vertretung in dem
 Verfahren vor dem Schiedsgericht; die Kosten des dritten Schiedsrichters sowie die
@@ -569,8 +555,8 @@ eine Vertragspartei nicht spätestens zwei Jahre vor Ablauf der jeweiligen Geltu
 Notifikation ihre Absicht bekundet, das Übereinkommen zu beenden. Die Regierung
 des Königreichs Belgien setzt die Regierungen der anderen Vertragsparteien des
 Übereinkommens von dieser Notifikation in Kenntnis.
-3. Wird die Organisation nach den vorstehenden Bestimmungen aufgelöst, so gilt sie
-für die Zwecke der Liquidation als fortbestehend.
+3. Wird die Organisation nach den vorstehenden Bestimmungen aufgelöst, so gilt
+sie für die Zwecke der Liquidation als fortbestehend.
 Art. 36
 1. Voraussetzung für den Beitritt zu diesem Übereinkommen in der Fassung des
 1981 in Brüssel zur Unterzeichnung aufgelegten Protokolls ist im Fall der Staaten,
@@ -594,9 +580,8 @@ Zusammenarbeit zur Sicherung der Luftfahrt «EUROCONTROL»
 
 0.748.05
 
-Diese Neufassung der Bestimmungen des Übereinkommens ist in deutscher,
-englischer, französischer, niederländischer und portugiesischer Sprache abgefasst.
-Bei Abweichungen zwischen den Texten ist nach Massgabe der Schlussklausel des
+Diese Neufassung der Bestimmungen des Übereinkommens ist in deutscher, englischer, französischer, niederländischer und portugiesischer Sprache abgefasst. Bei
+Abweichungen zwischen den Texten ist nach Massgabe der Schlussklausel des
 internationalen Übereinkommens über Zusammenarbeit zur Sicherung der Luftfahrt
 «EUROCONTROL» vom 13. Dezember 1960 sowie nach Massgabe der Schlussklausel des Protokolls zur Änderung des vorgenannten Übereinkommens vom
 12. Februar 1981 der Wortlaut in französischer Sprache massgebend.
@@ -633,7 +618,7 @@ des Flugverkehrsflusses sowie Fortbildungs- und Fachschulen für das Personal de
 Flugsicherungsdienste erstellen und betreiben. Um jeden Doppelaufwand zu vermeiden, nimmt sie jedoch nach Möglichkeit die innerstaatlichen technischen Dienste
 sowie die bestehenden innerstaatlichen Anlagen in Anspruch.
 Art. 3
-Vorbehaltlich der Befugnisse der Kommission wird die Agentur von einem Geschäftsführenden Ausschuss, im folgenden als «Ausschuss» bezeichnet, und von
+Vorbehaltlich der Befugnisse der Kommission wird die Agentur von einem Geschäftsführenden Ausschuss, im Folgenden als «Ausschuss» bezeichnet, und von
 einem Generaldirektor geleitet.
 Art. 4
 1. Der Ausschuss besteht aus den Vertretern der Vertragsparteien. Jede Vertragspartei kann mehrere Vertreter benennen, insbesondere um die Wahrnehmung der Interessen der Zivilluftfahrt und der Landesverteidigung zu ermöglichen. Nur jeweils ein
@@ -653,7 +638,8 @@ Vereinbarung festgelegten Regeln.
 3. Wenn andere Vereinbarungen zwischen der Organisation und Drittstaaten gemäss
 Artikel 2 Absatz 1 des Übereinkommens, insbesondere über die Verkehrsflussregelung, entsprechende Bestimmungen enthalten, wird der Ausschuss ebenfalls erweitert und beschliesst nach den in der betreffenden Vereinbarung vorgesehenen Regeln.
 Art. 5
-1. Der Ausschuss ist beschlussfähig, wenn mindestens alle stimmberechtigten Vertreter der Vertragsparteien bis auf einen anwesend sind.
+1. Der Ausschuss ist beschlussfähig, wenn mindestens alle stimmberechtigten
+Vertreter der Vertragsparteien bis auf einen anwesend sind.
 2. Ist der Ausschuss nicht beschlussfähig, so wird die Beratung auf eine spätere
 Sitzung verschoben, die neu einzuberufen ist und frühestens nach zehn Tagen stattfinden darf. Für die zweite Beratung ist der Ausschuss beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Vertreter anwesend ist.
 Art. 6
@@ -691,7 +677,7 @@ Kommission, die darüber nach den Bestimmungen des Übereinkommens beschliesst:
 (c) er prüft die in Artikel 2 Absatz 1 Buchstabe (g) des Übereinkommens genannten Forschungs- und Entwicklungsprogramme;
 (d) er arbeitet die nach Artikel 2 Absatz 1 Buchstabe (c) des Übereinkommens
 aufzustellenden mittelfristigen Pläne und das im selben Artikel in Absatz 1
-Buchstabe (d) vorgesehene gemeinsame Vorgehen in bezug auf Boden- und
+Buchstabe (d) vorgesehene gemeinsame Vorgehen in Bezug auf Boden- und
 Bordsysteme und auf die Personalausbildung aus;
 (e) er nimmt die in Artikel 2 des Übereinkommens vorgesehenen Vereinbarungen an;
 (f) er veranlasst die in Artikel 2 Absatz 1 Buchstaben (h) und (i) des Übereinkommens vorgesehenen Untersuchungen.
@@ -713,16 +699,14 @@ legt die allgemeinen Vertragsbedingungen für Dienstleistungen der Organisation 
 und unterbreitet sie der Kommission zur Genehmigung.
 Art. 11
 Der Ausschuss arbeitet die Haushaltsordnung aus und legt sie der Kommission zur
-Genehmigung vor. In der Haushaltsordnung werden insbesondere die für die Einnahmen und Ausgaben anzuwendenden Verfahren der Haushalts- und Wirtschafts-
-
+Genehmigung vor. In der Haushaltsordnung werden insbesondere die für die Einnahmen und Ausgaben anzuwendenden Verfahren der Haushalts- und Wirtschaftsführung, die Regeln für die Zahlung der Beiträge der Staaten und die Bedingungen
+für die Aufnahme von Krediten durch die Organisation festgelegt.
 18
 
 Zusammenarbeit zur Sicherung der Luftfahrt «EUROCONTROL»
 
 0.748.05
 
-führung, die Regeln für die Zahlung der Beiträge der Staaten und die Bedingungen
-für die Aufnahme von Krediten durch die Organisation festgelegt.
 Art. 12
 1. Der Ausschuss arbeitet das Personalstatut aus und legt es der Kommission zur
 Genehmigung vor. Dieses hat insbesondere Bestimmungen über die Staatsangehörigkeit des Personals, die Gehaltsstufen, die Versorgungsleistungen, die Unvereinbarkeit von Ämtern, das Amtsgeheimnis und die Dienstbereitschaft vorzusehen; es
@@ -734,9 +718,8 @@ Art. 13
 1. Die Agentur kann Personal nur dann unmittelbar einstellen, wenn die Vertragsparteien nicht in der Lage sind, geeignetes Personal zur Verfügung zu stellen. Die
 Agentur kann jedoch mit Drittstaaten, die nicht der Organisation angehören, besondere Absprachen treffen, um die Beschäftigung geeigneten Personals aus diesen
 Staaten im Rahmen der Durchführung der in Artikel 5 Absätze 2 und 3 des Übereinkommens genannten Vereinbarungen zu ermöglichen.
-2. Ein Angehöriger des aus einer innerstaatlichen Verwaltung stammenden Personals
-ist während der Gesamtdauer seiner Tätigkeit bei der Agentur deren Personalstatut
-unterworfen. Unberührt bleiben die Laufbahnvergünstigungen, welche die innerstaatlichen Vorschriften vorsehen.
+2. Ein Angehöriger des aus einer innerstaatlichen Verwaltung stammenden Personals ist während der Gesamtdauer seiner Tätigkeit bei der Agentur deren Personalstatut unterworfen. Unberührt bleiben die Laufbahnvergünstigungen, welche die
+innerstaatlichen Vorschriften vorsehen.
 3. Das aus einer innerstaatlichen Verwaltung stammende Personal kann dieser
 jederzeit wieder zur Verfügung gestellt werden, ohne dass es sich dabei um eine
 Dienststrafmassnahme handelt.
@@ -756,6 +739,7 @@ diese Stimmen die Mehrheit der an der Abstimmung teilnehmenden Vertragsparteien 
 3. Bei Stimmengleichheit entscheidet der Präsident, ob während der gleichen Sitzung sofort nochmals abgestimmt werden oder ob der Vorschlag auf die Tagesordnung einer weiteren Sitzung gesetzt werden soll, deren Termin er festlegt. Ergibt
 sich bei der weiteren Sitzung ebenfalls Stimmengleichheit, so gibt die Stimme des
 Präsidenten den Ausschlag.
+
 19
 
 0.748.05
@@ -775,12 +759,13 @@ in dem von der Kommission hierfür bestimmten Umfang Kredite auf, deren
 Laufzeit ein Jahr nicht übersteigt;
 (d) er schliesst gemäss den in Artikel 10 genannten Vorschriften und innerhalb
 des von der Kommission hierfür bestimmten Umfangs Verträge über Lieferungen und Dienstleistungen ab.
-4. Der Generaldirektor kann diese Aufgaben ohne vorherige Einschaltung des Ausschusses ausüben; er muss aber den Ausschuss über die aufgrund der vorgenannten
-Befugnisse getroffenen Massnahmen in jedem Fall unterrichten.
+4. Der Generaldirektor kann diese Aufgaben ohne vorherige Einschaltung des
+Ausschusses ausüben; er muss aber den Ausschuss über die aufgrund der vorgenannten Befugnisse getroffenen Massnahmen in jedem Fall unterrichten.
 5. Der Ausschuss legt die Bedingungen fest, unter denen der Generaldirektor im
 Falle seiner Verhinderung vertreten wird.
 Art. 16
-1. Alle Einnahmen und Ausgaben der Agentur werden für jedes Haushaltsjahr veranschlagt.
+1. Alle Einnahmen und Ausgaben der Agentur werden für jedes Haushaltsjahr
+veranschlagt.
 2. Der Haushaltsplan ist in Einnahmen und Ausgaben auszugleichen. Die Einnahmen und Ausgaben der Agentur für Forschungs- und Versuchsstätten, Schulen und
 für jede aufgrund des Artikels 2 Absatz 5 geschaffene Einrichtung werden in einen
 besonderen Voranschlag aufgenommen.
@@ -804,15 +789,15 @@ Art. 19
 der einzelnen Vertragsparteien zum Haushalt für jedes Haushaltsjahr nach folgendem Verteilungsschlüssel bestimmt:
 (a) Ein erster Teil von 30% des Beitrags wird im Verhältnis zur Höhe des Bruttosozialprodukts der einzelnen Vertragsparteien berechnet, wie es nachstehend in Absatz 3 definiert ist;
 (b) ein zweiter Teil von 70% des Beitrags wird im Verhältnis zur Erhebungsgrundlage für Flugsicherungs-Streckengebühren der einzelnen Vertragsparteien berechnet, wie sie nachstehend in Absatz 4 definiert ist.
-2. Keine Vertragspartei ist verpflichtet, für ein gegebenes Haushaltsjahr einen Beitrag von mehr als 30% des Gesamtbetrags der Beiträge der Vertragsparteien zu
+2. Keine Vertragspartei ist verpflichtet, für ein gegebenes Haushaltsjahr einen
+Beitrag von mehr als 30% des Gesamtbetrags der Beiträge der Vertragsparteien zu
 leisten. Wenn die Anwendung der Regelung in Absatz 1 dazu führen würde, dass der
 Beitrag einer Vertragspartei diese 30% überstiege, so wird der überschiessende Teil
 auf die übrigen Vertragsparteien entsprechend der Regelung in Absatz 1 verteilt.
-3. Das hierbei berücksichtigte Bruttosozialprodukt ergibt sich aus den Statistiken der
-Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung, oder, wenn
-diese nicht vorliegen, aus denjenigen einer anderen Stelle, die gleichwertige Garantien bietet und durch Beschluss der Kommission bezeichnet wurde, indem das
-arithmetische Mittel der letzten drei Jahre errechnet wird, für welche diese Statistiken vorliegen. Es handelt sich um das Bruttosozialprodukt nach Faktorkosten und
-laufenden Preisen in Europäischen Rechnungseinheiten.
+3. Das hierbei berücksichtigte Bruttosozialprodukt ergibt sich aus den Statistiken
+der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung, oder, wenn
+diese nicht vorliegen, aus denjenigen einer anderen Stelle, die gleichwertige Garantien bietet und durch Beschluss der Kommission bezeichnet wurde, indem das arithmetische Mittel der letzten drei Jahre errechnet wird, für welche diese Statistiken
+vorliegen. Es handelt sich um das Bruttosozialprodukt nach Faktorkosten und laufenden Preisen in Europäischen Rechnungseinheiten.
 4. Die hierbei berücksichtigte Erhebungsgrundlage für die Flugsicherungs-Streckengebühren ist diejenige, die für das vorletzte Jahr vor dem betreffenden Haushaltsjahr
 massgebend war.
 Art. 20
@@ -821,7 +806,8 @@ den internationalen Geld- und Kapitalmärkten aufnehmen.
 2. Die Organisation kann auf dem Geld- und Kapitalmarkt einer Vertragspartei
 Anleihen entweder nach den dort für Inlandsanleihen geltenden Rechtsvorschriften
 oder, in Ermangelung solcher Vorschriften, aufgrund einer entsprechenden Vereinbarung mit der betreffenden Vertragspartei aufnehmen.
-3. Die Haushaltsordnung bestimmt das Verfahren, nach dem die Organisation Kredite aufnimmt und zurückzahlt.
+3. Die Haushaltsordnung bestimmt das Verfahren, nach dem die Organisation
+Kredite aufnimmt und zurückzahlt.
 4. Im Haushaltsplan wird der Höchstbetrag festgesetzt, bis zu dessen Höhe die
 Organisation während des betreffenden Jahres Kredite aufnehmen kann.
 
@@ -831,7 +817,8 @@ Organisation während des betreffenden Jahres Kredite aufnehmen kann.
 
 Luftfahrt
 
-5. Auf den in diesem Artikel genannten Gebieten handelt die Organisation im Einvernehmen mit den zuständigen Behörden oder der Notenbank der Vertragsparteien.
+5. Auf den in diesem Artikel genannten Gebieten handelt die Organisation im
+Einvernehmen mit den zuständigen Behörden oder der Notenbank der Vertragsparteien.
 Art. 21
 Der Haushaltsplan kann erforderlichenfalls im Lauf des Haushaltsjahres nach dem
 gleichen Verfahren überprüft werden, das für seine Aufstellung und Verabschiedung
@@ -857,7 +844,6 @@ Die Agentur veröffentlicht die für ihren Betrieb notwendigen Bekanntmachungen.
 Art. 26
 Der Ausschuss legt der Kommission unter Berücksichtigung der Bestimmungen von
 Artikel 32 Absatz 3 des Übereinkommens alle ihm notwendig erscheinenden Änderungen dieser Satzung zur Genehmigung vor.
-
 22
 
 Zusammenarbeit zur Sicherung der Luftfahrt «EUROCONTROL»
@@ -886,9 +872,9 @@ Fluginformationsgebiet München
 Königreich Belgien
 Grossherzogtum Luxemburg
 
-
-
-
+⎫
+⎬
+⎭
 
 Oberes Fluginformationsgebiet
 Brüssel
@@ -936,14 +922,14 @@ Fluginformationsgebiet Santa Maria
 
 Luftfahrt
 
-Geltungsbereich des Übereinkommens, geändert durch das Protokoll,
-25. Februar 2004
+Geltungsbereich am 28. Juni 20076
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Albanien
+Armenien
 Belgien
 Bosnien und Herzegowina
 Bulgarien
@@ -955,28 +941,34 @@ Griechenland
 Irland
 Italien
 Kroatien
+Litauen
 Luxemburg
 Malta
 Mazedonien
 Moldau
 Monaco
+Montenegro
 Niederlande
 Norwegen
 Österreich
+Polen
 Portugal
 Rumänien
 Schweden
 Schweiz
+Serbien
 Slowakei
 Slowenien
 Spanien
 Tschechische Republik
 Türkei
+Ukraine
 Ungarn
 Vereinigtes Königreich
 Zypern
 
 4. Februar
+26. Januar
 19. November
 21. Januar
 28. April
@@ -988,32 +980,40 @@ Zypern
 23. Juli
 12. Februar
 7. Januar
+27. Juli
 29. März
 8. Mai
 28. September
 5. Januar
 21. Oktober
+03. Juni
 5. Dezember
 21. Januar
 17. März
+29. Juli
 16. September
 16. Juli
 5. Oktober
 21. Mai
+30. Mai
 26. November
 22. August
 29. November
 27. November
 12. Januar
+17. März
 12. Mai
 16. Januar
 27. November
 
+6
+
 24
 
-In-Kraft-Treten
+Inkrafttreten
 
 2002 B
+2006 B
 1984
 2004 B
 1997 B
@@ -1025,28 +1025,34 @@ In-Kraft-Treten
 1985
 1996 B
 1997 B
+2006 B
 1983
 1989 B
 1998 B
 2000 B
 1997 B
+2006 N
 1985
 1994 B
 1993 B
+2004 B
 1983
 1996 B
 1995 B
 1992 B
+2005 B
 1996 B
 1995 B
 1996 B
 1995 B
 1989 B
+2004 B
 1992 B
 1984
 1990 B
 
 1. April
+1. März
 1. Januar
 1. März
 1. Juni
@@ -1058,28 +1064,34 @@ In-Kraft-Treten
 1. Januar
 1. April
 1. März
+1. September
 1. Januar
 1. Juli
 1. November
 1. März
 1. Dezember
+1. Juli
 1. Januar
 1. März
 1. Mai
+1. September
 1. Januar
 1. September
 1. Dezember
+1. Juli
 1. Juli
 1. Januar
 1. Oktober
 1. Januar
 1. Januar
 1. März
+1. Mai
 1. Juli
 1. Januar
 1. Januar
 
 2002
+2006
 1986
 2004
 1997
@@ -1091,23 +1103,31 @@ In-Kraft-Treten
 1986
 1996
 1997
+2006
 1986
 1989
 1998
 2000
 1997
+2005
 1986
 1994
 1993
+2004
 1986
 1996
 1995
 1992
+2005
 1997
 1995
 1997
 1996
 1989
+2004
 1992
 1986
 1991
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
