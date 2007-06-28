@@ -1,162 +1,236 @@
 ---
 jurisdiction: "TG"
 number: "941.21"
-title: "Vollziehungsverordnung des Regierungsrates zum Bundesgesetz vom 24. Juni 1909 über Mass und Gewicht"
+title: "Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über das Messwesen"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/87587/de"
+version: "2007-06-29"
+source: "https://www.lexfind.ch/tolv/87592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17767"
 format: "pdf"
 ---
 
 941.21
 
-Vollziehungsverordnung des Regierungsrates zum
-Bundesgesetz vom 24. Juni 1909 über Mass und
-Gewicht
-vom 20. Februar 1961 1)
+Verordnung des Regierungsrates über den Vollzug
+der Bundesgesetzgebung über das Messwesen
+vom 26. Juni 2007
 
+I. Allgemeine Bestimmungen
 § 1
-Die Aufsicht über Mass und Gewicht im Sinne des Bundesgesetzes vom
-24. Juni 1909 2) wird im Auftrage des Regierungsrates vom Departement
-für Justiz und Sicherheit 3) ausgeübt. Gegen dessen Verfügungen und
-Anordnungen kann innert 14 Tagen beim Regierungsrat Beschwerde
-geführt werden.
+Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das
+Messwesen.
+
+Zweck
+
 § 2
-Das Kantonsgebiet wird in die erforderliche Anzahl Eichkreise eingeteilt.
-Deren genaue Umgrenzung ist Sache des Departementes für Justiz und
-Sicherheit 3).
+Der Vollzug der Bundesgesetzgebung über das Messwesen obliegt dem
+Eichamt unter Aufsicht des Departementes für Justiz und Sicherheit.
+
+Zuständigkeiten
+
 § 3
-Für jeden Eichkreis wird vom Departement für Justiz und Sicherheit 3) für
-eine Amtsdauer von 3 Jahren 4) ein sachkundiger Eichmeister gewählt und
-für treue Pflichterfüllung und gewissenhafte Anwendung der massgebenden Vorschriften durch das zuständige Bezirksamt in Pflicht genommen.
-Die Eichmeister sind verpflichtet, in ihren Eichkreisen für genaue Einhaltung der eidgenössischen und kantonalen Vorschriften über Mass und
-Gewicht besorgt zu sein und diese Vorschriften selbst strengstens einzuhalten.
+Das Kantonsgebiet wird in die erforderliche Anzahl Eichkreise eingeteilt.
+Deren genaue Eingrenzung bestimmt das Amt.
+
+Eichkreise
+
+II. Öffentliche Waagen
 § 4
-Die Eichmeister haben mit den ihnen übergebenen Probemassen, Waagen,
-Gewichten, Stempeln und anderen Utensilien mit grösster Sorgfalt
-umzugehen. Sie sind für dieselben haftbar.
+Das Amt erteilt die Bewilligung für den Betrieb öffentlicher Waagen und
+genehmigt die Gebührentarife.
+§ 5
+Die Waagzeiten und der Gebührentarif sind gut sichtbar anzuschlagen.
+§ 6
+1
+Für jede Wägung ist unentgeltlich ein Waagschein auszustellen.
+2
+Die für die amtlichen Wägungen zuständigen Personen dürfen mit ihrer
+Unterschrift nur Gewichte bescheinigen, die sie persönlich mit dem bewilligten öffentlichen Wiegegerät festgestellt haben.
+3
+Ein Exemplar des Waagscheines ist während fünf Jahren aufzubewahren.
 
-1) Vom Bundesrat genehmigt am 16. März 1961.
-2) Jetzt BG über das Messwesen vom 9. Juni 1977; SR 941.20.
-3) Fassung gemäss RRB vom 18. November 1997.
-4) Jetzt vier Jahre gemäss § 32 KV; 101.
+2/2007
 
-1/2000
+Bewilligung
+
+Betriebsvorschriften
+
+Waagschein
 
 1
 
 941.21
 
-Mass und Gewicht – RRV zum BG
+Benützungsgebühr für
+öffentliche
+Waagen
 
-§ 5
-1 Mindestens alle drei Jahre haben die Eichmeister in sämtlichen Gemeinden ihres Kreises unter Beizug eines Mitgliedes des Gemeinderates nach
-Massgabe der eidgenössischen Vorschriften Nachschau zu halten und
-dabei sämtliche im Verkehr verwendeten Längen- und Hohlmasse,
-Gewichte, Waagen und Messapparate zu prüfen; vorbehalten bleiben die
-elektrischen Messgeräte und diejenigen Waagen und Messgeräte, welche
-gemäss den eidgenössischen Bestimmungen in kürzeren Zeitabständen
-nachzuprüfen sind.
-2 Die Kontrolle der Neigungswaagen und Messapparate, welche auf
-Kosten der Besitzer geprüft werden, darf mit der allgemeinen Nachschau
-verbunden werden.
-3 Die Eichmeister sind verpflichtet, über ihre Tätigkeit genaue Kontrolle
-zu führen und diese auf Verlangen den vorgesetzten Behörden jederzeit
-zur Einsichtnahme vorzulegen. Auf Ende jedes Jahres sind dem Departement für Justiz und Sicherheit 1) über die kontrollierten Gemeinden
-abgeschlossene Kontrollen einzureichen.
-§ 6
-Die Gemeindeammannämter sind verpflichtet, zuhanden der Eichmeister
-genaue Verzeichnisse über die in ihren Gemeinden bestehenden Betriebe
-zu führen, auf die das Bundesgesetz über Mass und Gewicht 2) Anwendung findet.
+Messwesen - RRV
+
 § 7
-Die Eichmeister sind berechtigt, jederzeit Stichproben vorzunehmen, und
-es wird ihnen insbesondere empfohlen, auch bei den fahrenden Händlern,
-Marktfahrern und fahrenden Läden die verwendeten Gewichte, Waagen,
-Längen- und Hohlmasse und allfälligen weiteren Messeinrichtungen zu
-kontrollieren.
-§ 8
-Die Eichmeister sind berechtigt, nötigenfalls durch Vermittlung des
-zuständigen Bezirksamtes, die kantonalen Polizeiorgane zur Mitwirkung
-beizuziehen.
+Besitzerinnen und Besitzer von öffentlichen Waagen können Benützungsgebühren verlangen.
 
-1) Fassung gemäss RRB vom 18. November 1997.
-2) Jetzt BG über das Messwesen vom 9. Juni 1977; SR 941.20.
+III. Auslagenersatz
+Grundsatz
+
+Waagen
+
+§ 8
+Zusätzlich zu den Gebühren nach der Verordnung des Bundesrates über
+die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung) 1) entschädigen die Besitzerinnen und Besitzer der zu prüfenden
+Messmittel das Amt für die Reisekosten, die Reisezeit und den Transport
+der Prüfmittel.
+§ 9
+Die Aufwandentschädigung für die Eichung von Waagen beträgt:
+1. Wägebereich:
+Fr.
+bis 20 kg
+14.–
+über 20 kg
+bis
+50 kg
+22.–
+über 50 kg
+bis
+100 kg
+29.–
+über 100 kg
+bis
+200 kg
+40.–
+über 200 kg
+bis
+500 kg
+46.–
+über 500 kg
+bis
+1 000 kg
+59.–
+über 1 000 kg
+bis
+1 500 kg
+72.–
+über 1 500 kg
+bis
+2 000 kg
+90.–
+über 2 000 kg
+Zeitaufwand,
+mindestens 90.–
+2. Zuschlag für Hebebühne:
+Fr.
+über 500 kg
+bis
+1 000 kg
+14.–
+über 1 000 kg
+bis
+2 000 kg
+28.–
+über 2 000 kg
+42.–
+3. Grosswaagen:
+Fr.
+mit Eichlastenzug inklusive
+Eichgehilfen und Nebenkosten
+12.– pro Minute
+2
+Für die Berechnung ist jeweils die Waage mit dem grössten Wägebereich
+massgebend.
+1
+
+1) SR 941.298.1
 
 2
 
-1/2000
+2/2007
 
-Mass und Gewicht – RRV zum BG
+Messwesen - RRV
+
+§ 10
+Die Aufwandentschädigung für die Eichung von Tanksäulen beträgt:
+1. Transport der Messmittel
+Fr. 24.–
+2. Messmittel pro Zapfhahn
+Fr. 5.–
+§ 11
+Die Entschädigung für die Eichung von Durchlaufzählern und
+Milchmessanlagen erfolgt nach Aufwand.
+§ 12
+Die Aufwandentschädigung für die Eichung von Abgasmessgeräten beträgt:
+1. Auslagenpauschale für ein Abgasmessgerät
+Fr. 35.–
+2. Auslagenpauschale für jedes weitere Abgasmessgerät Fr. 20.–
+3. Referenz- und Kalibriergas
+Fr. 50.–
+4. Auslagenpauschale für Graufiltermessgerät
+Fr. 50.–
+§ 13
+Die Aufwandentschädigung für Fahrspesen innerhalb des Kantons beträgt
+pauschal:
+1. Personenwagen
+Fr. 40.–
+2. Lieferwagen
+Fr. 50.–
+§ 14
+Das Amt kann für temporäre Einsätze Hilfspersonal beauftragen. Der
+Stundenansatz für die Eichgehilfinnen und -gehilfen beträgt Fr. 55.–.
+§ 15
+1
+Die Aufwandentschädigung für das Erstellen von Eich- und Prüfzertifikaten beträgt:
+1. Einzel-Eichzertifikat
+Fr. 10.–
+2. Mehrfach-Eichzertifikat
+Fr. 45.–
+3. Einzel-Prüfzertifikat
+Fr. 15.–
+2
+Ab neun Zertifikaten wird ein Rabatt von zehn Prozent gewährt.
+
+2/2007
 
 941.21
 
-§ 9
-1 Die Eigentümer von Brückenwaagen und die Waagmeister unterstehen
-ebenfalls den Eichmeistern. Die Waagenhalter und Waagmeister sind
-verpflichtet, genaue Wägungen vorzunehmen und allfällige Störungen
-oder Defekte sofort dem zuständigen Eichmeister zu melden.
-2 Die Eichmeister haben sich über die Instandhaltung der Brückenwaagen
-zu vergewissern und dürfen jederzeit Einsicht in die Waagbücher nehmen.
-3 Die Festsetzung der Waaggebühren unterliegt der Genehmigung des
-Departementes für Justiz und Sicherheit 1). Der Gebührentarif ist bei jeder
-öffentlichen Waage an leicht sichtbarer Stelle in gut leserlicher Schrift
-anzuschlagen.
-§ 10
-Alte und ungesetzliche Waagen, Gewichte und Masse dürfen nicht öffentlich versteigert werden. In zweifelhaften Fällen hat die Gantbeamtung den
-zuständigen Eichmeister auf Kosten des Gantgebers zu benachrichtigen.
-§ 11
-2)1 Für die regelmässige Nachschau in den Gemeinden werden die Eichmeister gemäss der Besoldungsverordnung des Grossen Rates 3) und der
-Verordnung des Regierungsrates zur Besoldungsverordnung 4) entschädigt. Von diesen Entschädigungen entfallen 2/3 zu Lasten der Munizipalgemeindekasse und 1/3 zu Lasten der Staatskasse.
-2 Für die bei der allgemeinen Nachschau vorgenommene Prüfung und
-allfällige Stempelung von Längen- und Hohlmassen, Gewichten und
-Waagen, die innerhalb der doppelten Fehlergrenze als richtig befunden
-werden, sind keine Gebühren zu erheben, sofern nicht für einzelne dieser
-Objekte besondere Bestimmungen bestehen. Im übrigen dürfen die Eichmeister für die amtliche Prüfung und Stempelung von Massen, Gewichten
-und Waagen die in der eidgenössischen Vollziehungsverordnung zum
-Bundesgesetz über Mass und Gewicht 5) festgesetzten Gebühren beziehen.
-3 Die Eichmeister sind verpflichtet, sich auf eigene Kosten gegen Unfall
-und Haftpflicht zu versichern.
+Tanksäulen
 
-1) Fassung gemäss RRB vom 18. November 1997.
-2) Fassung gemäss RRV zur Besoldungsverordnung vom 21. September 1999; in
+Durchlaufzähler,
+Milchmessanlagen
 
-Kraft gesetzt auf den 1. Januar 2000.
-3) 177.22
-4) 177.223
-5) Jetzt V über Gebühren und Entschädigungen für Eicharbeiten (V über Eich-
+Abgasmessgeräte
 
-gebühren) vom 13. Dezember 1971; SR 941.292.1.
+Fahrspesen
 
-1/2000
+Hilfspersonal
+
+Zertifikate
 
 3
 
 941.21
 
-Mass und Gewicht – RRV zum BG
+Aufwandentschädigung für
+Kontrollen
 
-§ 12
-Die Eichmeister sind berechtigt, in Fällen von Verhinderung, sei es aus
-verwandtschaftlichen oder geschäftlichen Beziehungen oder aus anderen
-ernsthaften Gründen, dem Departement für Justiz und Sicherheit 1) in
-bezug auf bestimmte Funktionen Stellvertretung durch einen anderen
-Eichmeister zu beantragen. Departement für Justiz und Sicherheit 1) trifft
-sodann die erforderlichen Anordnungen.
-§ 13
-Die Ahndung der in Artikel 28 und 29 des Bundesgesetzes über Mass und
-Gewicht 2) erwähnten Übertretungen erfolgt, sofern mit diesen nicht ein
-schwerer zu ahndendes Vergehen verbunden ist, nach Massgabe des
-kantonalen Gesetzes über die Abwandlung der Polizeistraffälle 3) oder an
-dessen Stelle tretender Bestimmungen durch die Bezirksämter.
-§ 14
-Durch diese Verordnung, welche mit der Veröffentlichung in Kraft tritt,
-wird die Verordnung vom 10. Mai 1912 aufgehoben.
+Messwesen - RRV
 
-1) Fassung gemäss RRB vom 18. November 1997.
-2) Jetzt Art. 21–23 BG über das Messwesen vom 9. Juni 1977; SR 941.20.
-3) Jetzt StPO; 312.1.
+§ 16
+Kann eine Eichung, Kontrolle oder Nachschau nicht erfolgreich durchgeführt werden, wird der Aufwand nach den Ansätzen der Eichgebührenverordnung 1) verrechnet.
+
+IV. Schlussbestimmungen
+Aufhebung
+bisherigen
+Rechtes
+
+Inkrafttreten
+
+§ 17
+Die Vollziehungsverordnung des Regierungsrates zum Bundesgesetz vom
+24. Juni 1909 über Mass und Gewicht vom 20. Februar 1961 wird aufgehoben.
+§ 18
+Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
+
+1) SR 941.298.1
 
 4
 
-1/2000
+2/2007
