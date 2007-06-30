@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/53225/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/53227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "pdf"
 ---
@@ -57,10 +57,12 @@ zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch ö
 geregelt werden.
 4
 
+5
+
 Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses
+
 Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss
 anzuwenden.
-5
 
 Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene
 des Gesundheitsgesetzes 2 und des Bildungsrechts, bleiben vorbehalten.
@@ -116,9 +118,9 @@ ein sozialpartnerschaftliches Verhalten zwischen Kanton und Personal anstreben,
 
 b. das Gewinnen, Erhalten, Aus- und Weiterbilden der zur Erfüllung der Aufgaben des Kantons geeigneten
 Angestellten ermöglichen,
+
 c. das Potenzial der Angestellten nutzen und entwickeln, indem diese entsprechend ihren Eignungen und
 Fähigkeiten eingesetzt und gefördert werden,
-
 d. besondere Sorgfalt auf die Auswahl und die berufliche Weiterbildung der Vorgesetzten verwenden,
 e. das Entwickeln und Umsetzen von zweckmässigen Organisationsstrukturen, flexiblen Arbeits- und
 Arbeitszeitformen sowie eine auf Zielerreichung und Entwicklung der Angestellten gerichtete
@@ -151,6 +153,7 @@ abschliessen.
 Der Gesamtarbeitsvertrag wird Bestandteil der einzelnen Arbeitsverhältnisse.
 
 IV. Arbeitsverhältnis
+
 1. Art und Begründung der Anstellung
 
 §5
@@ -227,11 +230,10 @@ verlängert werden.
 
 Während der ersten drei Monate der Probezeit beträgt die Beendigungsfrist beiderseits sieben Tage.
 
+Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig
+übernommenen gesetzlichen Pflicht verlängert sich die Probezeit entsprechend.
 4
 
-Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig
-
-übernommenen gesetzlichen Pflicht verlängert sich die Probezeit entsprechend.
 § 11
 
 Wahl auf Amtsdauer
@@ -367,7 +369,6 @@ Form
 
 Das Arbeitsverhältnis endet formlos durch Zeitablauf, durch Entscheid oder durch schriftliche Kündigung der
 oder des Angestellten.
-
 § 18
 
 Kündigungsgründe
@@ -572,6 +573,7 @@ c. für den Staatskalender, Behördenverzeichnisse und ähnliche Publikationen i
 über den Datenschutz.
 
 VI. Rechte
+
 1. Grundsätzliches
 
 § 30
@@ -747,11 +749,9 @@ Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. 
 das Dienstaltersgeschenk im gegenseitigen Einvernehmen in Form von Geld ausgerichtet werden.
 1
 
-2
-
 Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das Arbeitsverhältnis
-
 unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
+2
 
 Bei Teilzeitbeschäftigung, Beendigung oder Nichterneuerung des Arbeitsverhältnisses wegen
 Arbeitsunfähigkeit und beim Altersrücktritt besteht ein anteilsmässiger Anspruch auf das
@@ -816,7 +816,6 @@ c.
 den Anspruch der Mitarbeiterinnen auf besoldeten Urlaub vor und nach der Geburt eines Kindes,
 
 d. die Rechte und Pflichten sowie den Anspruch auf Lohnzahlung bei Krankheit und Unfall, bei
-
 öffentlichen Dienstleistungen und bei humanitären Einsätzen.
 § 48
 1
@@ -938,6 +937,7 @@ Die Angestellten können verpflichtet werden, sich einer vertrauensärztlichen U
 wenn es zur Abklärung ihrer Arbeitsfähigkeit erforderlich ist.
 
 VIII. Verschiedene Bestimmungen
+
 1. Arbeitszeit und Weiterbildung
 
 § 57
@@ -958,7 +958,7 @@ Personalförderung
 Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung und die
 Weiterbildung der Angestellten.
 
-2. Personalamt
+2. Dienststelle Personal 3a
 
 § 59
 
@@ -966,19 +966,19 @@ Aufgaben
 
 1
 
-Das Personalamt betreut als Stabsstelle das Personalwesen des Kantons.
+Die Dienststelle Personal 3a betreut als Stabsstelle das Personalwesen des Kantons.
 
 2
 
-Es wirkt im Rahmen seiner Befugnisse auf die rechtsgleiche Anwendung des Personalrechts hin.
+Sie wirkt im Rahmen ihrer Befugnisse auf die rechtsgleiche Anwendung des Personalrechts hin.
 
 3
 
-Es verkehrt direkt mit allen Verwaltungs- und Gerichtsbehörden.
+Sie verkehrt direkt mit allen Verwaltungs- und Gerichtsbehörden.
 
 4
 
-Es unterstützt die Dienststellen durch Beratung und weitere Dienstleistungen.
+Sie unterstützt die Dienststellen durch Beratung und weitere Dienstleistungen.
 
 5
 
@@ -1097,6 +1097,7 @@ Nichtberufsunfallversicherung trägt.
 3
 
 IX. Verfahren, Zuständigkeit, Rechtsschutz
+
 1. Verfahren
 
 § 65
@@ -1122,7 +1123,6 @@ Zuständig für die Wahl sowie für die Beendigung und die Umgestaltung des Arbe
 Vorbehalt abweichender Bestimmungen:
 a. der Regierungsrat für die durch Verordnung bezeichneten Angestellten, die Vorsteherin oder der
 Vorsteher der Dienststellen für die übrigen Angestellten,
-
 b. die obersten Gerichtsbehörden für ihre Angestellten und für die Angestellten der erstinstanzlichen Zivilund Strafgerichte, das Obergericht kann durch Verordnung festlegen, welche Wahlen die erstinstanzlichen
 Zivil- und Strafgerichte selber vornehmen,
 c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten
@@ -1167,12 +1167,13 @@ Weitere bundesrechtliche Vorschriften und die Bestimmungen der Europäischen Men
 3
 
 § 69
+1
 
 Schlichtungsstelle
 
 Die Schlichtungsstelle behandelt auf Gesuch der oder des Angestellten oder der zuständigen Behörde
+
 sämtliche Streitigkeiten aus einem Arbeitsverhältnis.
-1
 
 Sie versucht, zwischen den am Verfahren Beteiligten eine Einigung zu erzielen. Gelingt dies nicht, stellt sie
 dies schriftlich fest und kann Empfehlungen abgeben.
@@ -1234,10 +1235,9 @@ die aufschiebende Wirkung anzuwenden.
 2
 
 § 74
+1
 
 Amtliche Kosten
-
-1
 
 Die amtlichen Kosten werden in einem personalrechtlichen Beschwerdeverfahren um die Hälfte ermässigt.
 
@@ -1251,7 +1251,6 @@ Klage
 
 Im Klageverfahren beurteilt das Verwaltungsgericht Vermögensansprüche aus öffentlich-rechtlichen
 Arbeitsverhältnissen sowie Streitsachen aus öffentlichen Arbeitsverhältnissen, die mit öffentlich-rechtlichem
-
 Vertrag begründet worden sind.
 
 X. Übergangs- und Schlussbestimmungen
@@ -1308,6 +1307,7 @@ m. Erziehungsgesetz vom 28. Oktober 1953 23 ,
 n. Gesetz über den Feuerschutz vom 5. November 1957 24 ,
 o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7.
 September 1992 25 ,
+
 p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992
 26
 ,
@@ -1364,6 +1364,7 @@ Das Gesetz unterliegt dem fakultativen Referendum. 29
 Luzern, 26. Juni 2001
 
 Im Namen des Grossen Rates
+
 Der Präsident: Hans Walthert
 Der Staatsschreiber: Viktor Baumeler
 
@@ -1371,6 +1372,9 @@ Der Staatsschreiber: Viktor Baumeler
 1 GR 2001 429
 2 SRL Nr. 800
 3 SRL Nr. 885
+3a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle
+Personal» ersetzt.
 4 SR 831.40
 5 SR 832.20
 6 SRL Nr. 40
@@ -1394,9 +1398,9 @@ veröffentlicht wurde (G 2002 329). Bei der vorliegenden Ausgabe wird auf die Wi
 22 SRL Nr. 278
 23 SRL Nr. 400
 24 SRL Nr. 740
+
 25 SRL Nr. 880
 26 SRL Nr. 882
-
 27 SRL Nr. 892
 28 Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl.
 Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen
