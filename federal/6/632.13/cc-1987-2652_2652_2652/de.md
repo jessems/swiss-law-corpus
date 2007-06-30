@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Taraverordnung vom 4. November 1987"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070501-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Taraverordnung
 
 632.13
 
-vom 4. November 1987 (Stand am 1. Mai 2007)
+vom 4. November 1987 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 Absatz 2 des Zolltarifgesetzes vom 9. Oktober 19861,
@@ -189,8 +189,8 @@ Anhang13
 4
 
 Fassung gemäss Anhang 4 Ziff. II 5 der V vom 28. Juni 2006 (AS 2006 2995). Bereinigt
-gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006 (SR 631.01) und Art. 2
+der V vom 8. Juni 2007 (AS 2007 2885).
 
 632.13
 
@@ -715,7 +715,7 @@ Tarifnummer
 2845.1000/2846.9090
 2847.0000/2849.1000
 2849.2000
-2849.9000/2852.0000
+2849.9010/2852.0090
 2853.0000
 2901.1011/1019
 2901.1091/1099
@@ -764,7 +764,7 @@ Tarifnummer
 2912.1100
 2912.1900/5090
 2912.6000
-2913.0000
+2913.0010/0090
 2914.1100/7090
 2915.1100/1200
 2915.1300/2100
