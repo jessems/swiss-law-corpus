@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Loi du 18 mars 2005 sur les douanes (LD)"
 short: "LD"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20070501-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes∗
 631.0
 
 (LD)
-du 18 mars 2005 (Etat le 1er mai 2007)
+du 18 mars 2005 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 57, al. 2, 101, 121, al. 1, et 133 de la Constitution1,
@@ -2992,16 +2992,29 @@ poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de
 l’amende.
 Art. 126
 
-Concours de dispositions pénales
+Concours20
 
 1 Si une infraction constitue à la fois une soustraction ou une mise en péril et un
-
 trafic prohibé, la peine encourue est celle qui est prévue pour l’infraction la plus
 grave; elle peut être augmentée de façon appropriée.
 2 Si une infraction constitue à la fois une infraction douanière et une infraction dont
 
 la poursuite incombe à l’administration des douanes, la peine encourue est celle qui
 est prévue pour l’infraction la plus grave; elle peut être augmentée de façon appropriée.
+
+19
+20
+
+RS 313.0
+Nouvelle teneur selon l’art. 44 de la LF du 6 oct. 2006 sur l’imposition de la bière,
+en vigueur depuis le 1er juillet 2007 (RS 641.411).
+
+41
+
+631.0
+
+Régime général
+
 Art. 127
 
 Inobservation des prescriptions d’ordre
@@ -3010,16 +3023,6 @@ Inobservation des prescriptions d’ordre
 
 de l’amende jusqu’à 5000 francs quiconque contrevient intentionnellement ou par
 négligence grave:
-19
-
-RS 313.0
-
-41
-
-631.0
-
-Régime général
-
 a.
 
 à une disposition de la législation douanière ou d’un traité international ou à
@@ -3037,19 +3040,19 @@ amende pouvant atteindre 2000 francs. La menace de la peine prévue au présent
 article n’est pas nécessaire.
 3 Le renvoi devant le juge de l’auteur d’une infraction à l’art. 285 ou 286 du code
 
-pénal20 est réservé.
+pénal21 est réservé.
 Art. 128
 
 Poursuite pénale
 
 1 Les infractions sont poursuivies et jugées conformément à la présente loi et à la
 
-DPA21.
+DPA22.
 2 L’autorité compétente pour poursuivre et juger est l’administration des douanes.
 
 Art. 129
 Prescription de l’action pénale
-La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA22 s’applique à toutes
+La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA23 s’applique à toutes
 les infractions douanières.
 
 Titre 9
@@ -3061,13 +3064,13 @@ Exécution
 Le Conseil fédéral exécute la présente loi.
 Art. 131
 Abrogation et modification du droit en vigueur
-1 La loi fédérale du 1er octobre 1925 sur les douanes23 est abrogée.
+1 La loi fédérale du 1er octobre 1925 sur les douanes24 est abrogée.
 2 La modification du droit en vigueur est réglée en annexe.
 
-20
 21
 22
 23
+24
 
 42
 
@@ -3089,7 +3092,7 @@ Dispositions transitoires
 sont liquidées selon l’ancien droit dans le délai imparti par celui-ci.
 2 Les autorisations et les accords en vigueur lors de l’entrée en vigueur de la présente loi restent valables deux ans au plus.
 3 Les entrepôts douaniers au sens des art. 42 et 46a de la loi fédérale du 1er octobre
-1925 sur les douanes24 peuvent être exploités selon l’ancien droit pendant deux ans
+1925 sur les douanes25 peuvent être exploités selon l’ancien droit pendant deux ans
 au plus à compter de l’entrée en vigueur de la présente loi.
 4 Les cautionnements douaniers en cours lors de l’entrée en vigueur de la présente
 loi restent valables; le nouveau droit leur est applicable.
@@ -3109,10 +3112,10 @@ Art. 133
 Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-Date de l’entrée en vigueur: 1er mai 200725
+Date de l’entrée en vigueur: 1er mai 200726
 
-24
 25
+26
 
 [RS 6 469; RO 1973 644, 1995 1816, 1996 3371 annexe 2 ch. 2]
 ACF du 4 avril 2007 (RO 2007 1454)
@@ -3129,33 +3132,36 @@ Annexe
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-1. Loi fédérale du 20 décembre 1968 sur la procédure administrative26
+1. Loi fédérale du 20 décembre 1968 sur la procédure administrative27
 Art. 3, let. e
 ...
-Art. 50
+Art. 5028
 ...
 
-2. Code des obligations27
+2. Code des obligations29
 Dispositions transitoires du titre vingtième
 ...
 
-3. Loi fédérale du 22 mars 1974 sur le droit pénal administratif28
+3. Loi fédérale du 22 mars 1974 sur le droit pénal administratif30
 Art. 65, al. 1
 ...
 
 4. Loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire29
+militaire31
 Art. 110, al. 4
 ...
 
-26
 27
 28
 29
+30
+31
 
 44
 
 RS 172.021. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+La modification de cet article est sans objet (voir le ch. 10 de l’annexe à la loi du
+17 juin 2005 sur le Tribunal administratif fédéral - RS 173 32).
 RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
 RS 313.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 510.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
@@ -3164,14 +3170,14 @@ Loi sur les douanes
 
 631.0
 
-5. Loi du 13 décembre 1996 sur le matériel de guerre30
+5. Loi du 13 décembre 1996 sur le matériel de guerre32
 Art. 17, al. 2
 ...
 Art. 33, al. 1, let. c
 ...
 
-6. Loi du 20 juin 1997 sur les armes31
-Art. 22a, al. 232
+6. Loi du 20 juin 1997 sur les armes33
+Art. 22a, al. 234
 ...
 Art. 23, titre et al. 1
 ...
@@ -3180,17 +3186,17 @@ Art. 34, al. 1, let. f
 Art. 36, al. 2
 ...
 
-7. Loi du 2 septembre 1999 sur la TVA33
+7. Loi du 2 septembre 1999 sur la TVA35
 Art. 3, al. 1, let. a
 ...
 Art. 19, al. 2, ch. 3 et 6
 ...
 
-30
-31
 32
-
 33
+34
+
+35
 
 RS 514.51. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 514.54. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -3239,7 +3245,7 @@ Loi sur les douanes
 
 631.0
 
-8. Loi fédérale du 21 mars 1969 sur l’imposition du tabac34
+8. Loi fédérale du 21 mars 1969 sur l’imposition du tabac36
 Introduction d’un titre court (ne concerne que les textes allemand et italien) et d’un
 sigle: ...
 Art. 4, al. 4
@@ -3264,7 +3270,7 @@ Art. 21, al. 1, 1re phrase
 Art. 24, al. 1, let. a
 ...
 
-34
+36
 
 RS 641.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
@@ -3281,7 +3287,7 @@ Ne concerne que le texte allemand.
 Art. 47
 Abrogé
 
-9. Loi du 21 juin 1996 sur l’imposition des huiles minérales35
+9. Loi du 21 juin 1996 sur l’imposition des huiles minérales37
 Art. 19, al. 1
 Ne concerne que les textes allemand et italien.
 Art. 35, al. 1
@@ -3289,18 +3295,18 @@ Ne concerne que les textes allemand et italien.
 Art. 43
 Abrogé
 
-10. Loi du 8 octobre 1999 sur le CO236
+10. Loi du 8 octobre 1999 sur le CO238
 Art. 8, let. a
 ...
 
 11. Loi du 19 décembre 1997 relative à une redevance sur le trafic
-des poids lourds37
+des poids lourds39
 Art. 14, al. 2
 ...
 
-35
-36
 37
+38
+39
 
 48
 
@@ -3312,15 +3318,15 @@ Loi sur les douanes
 
 631.0
 
-12. Loi fédérale du 21 juin 1932 sur l’alcool38
+12. Loi fédérale du 21 juin 1932 sur l’alcool40
 Art. 49, al. 2, 1re phrase
 …
 
-13. Loi du 21 mars 2003 sur l’énergie nucléaire39
+13. Loi du 21 mars 2003 sur l’énergie nucléaire41
 Art. 89, al. 1, let. c
 ...
 
-14. Loi fédérale du 19 décembre 1958 sur la circulation routière40
+14. Loi fédérale du 19 décembre 1958 sur la circulation routière42
 Art. 25, al. 2, let. f
 ...
 Art. 27, al. 2
@@ -3330,14 +3336,14 @@ Art. 99, ch. 5
 Art. 100, ch. 4
 ...
 
-15. Loi fédérale du 20 décembre 1957 sur les chemins de fer41
+15. Loi fédérale du 20 décembre 1957 sur les chemins de fer43
 Art. 46
 Abrogé
 
-38
-39
 40
 41
+42
+43
 
 RS 680. Modification sans objet. Cet article a une nouvelle teneur.
 RS 732.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
@@ -3350,36 +3356,36 @@ RS 742.101
 
 Régime général
 
-16. Loi du 3 octobre 1951 sur les stupéfiants42
+16. Loi du 3 octobre 1951 sur les stupéfiants44
 Art. 2, al. 2, ch. 2
 ...
 
-17. Loi du 15 décembre 2000 sur les produits thérapeutiques43
+17. Loi du 15 décembre 2000 sur les produits thérapeutiques45
 Art. 18, al. 4
 ...
 
-18. Loi du 20 juin 1986 sur la chasse44
+18. Loi du 20 juin 1986 sur la chasse46
 Art. 21, al. 2, 2e phrase
 ...
 
-19. Loi du 20 juin 1933 sur le contrôle des métaux précieux45
+19. Loi du 20 juin 1933 sur le contrôle des métaux précieux47
 Art. 20, al. 4
 ...
 Art. 22, al. 3
 ...
 
 20. Loi fédérale du 25 juin 1982 sur les mesures économiques
-extérieures46
+extérieures48
 Art. 3
 ...
 Art. 7, al. 5
 ...
 
-42
-43
 44
 45
 46
+47
+48
 
 50
 
@@ -3393,11 +3399,11 @@ Loi sur les douanes
 
 631.0
 
-21. Loi du 13 décembre 1996 sur le contrôle des biens47
+21. Loi du 13 décembre 1996 sur le contrôle des biens49
 Art. 14, al. 1, let. d
 Ne concerne que les textes allemand et italien.
 
-47
+49
 
 RS 946.202
 
