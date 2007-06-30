@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.12"
 title: "Verordnung über den Vollzug der strafrechtlichen Sanktionen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19871/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/19875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4588"
 format: "pdf"
 ---
@@ -28,15 +28,20 @@ Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
+
 Objet
+
 La présente ordonnance détermine les attributions des autorités
 compétentes en matière d’application des sanctions pénales et règle les
 ordres d’écrou.
 Art. 2
-Service de l’application des sanctions pénales
-1 Le Service d’application des sanctions pénales (ci-après : le Service) est
-chargé de l’application des peines et des mesures prononcées par les
-autorités pénales compétentes, en application du droit fédéral et du
+
+Service de l’application des sanctions pénales et des prisons
+
+1 Le Service de l’application des sanctions pénales et des prisons (ci-après :
+
+le Service) est chargé de l’application des peines et des mesures prononcées
+par les autorités pénales compétentes, en application du droit fédéral et du
 concordat latin sur la détention pénale des adultes.
 2 Il exerce à ce titre notamment les tâches et compétences suivantes :
 a) il établit la planification de l’exécution de la sanction pénale ou de
@@ -44,6 +49,7 @@ l’exécution à titre anticipée ;
 b) il donne son accord au plan d’exécution de la sanction pénale ou de
 l’exécution à titre anticipé, établi par la direction de l’établissement de
 détention ;
+
 1
 
 Application des sanctions pénales – O
@@ -53,38 +59,40 @@ Application des sanctions pénales – O
 c) il fixe le début de l’exécution des sanctions pénales et place les
 personnes condamnées dans les établissements d’exécution des peines
 et des mesures (ordre d’écrou) ;
-d) il statue sur les autorisations de sortie (congés, permissions,
-conduites) ;
+d) il statue sur les autorisations de sortie (congés, permissions, conduites) ;
 e) il statue sur le transfert des personnes détenues ;
 f) il statue sur les formes d’exécution dérogatoires ;
 g) il statue sur l’interruption de l’exécution des peines et mesures ;
 h) il statue sur la participation aux frais d’exécution en matière de semidétention (avances, réductions) ;
 i) il donne son accord à une formation professionnelle ou à un
-perfectionnement lorsque des déplacements hors de l’établissement
-sont à prévoir et retire l’autorisation donnée pour une telle formation ;
+perfectionnement lorsque des déplacements hors de l’établissement sont
+à prévoir et retire l’autorisation donnée pour une telle formation ;
 j) il présente aux juges les requêtes et rapports dans les cas prévus par le
 droit pénal ;
-k) il statue en matière de libération conditionnelle ou de levée des
-mesures thérapeutiques ou des traitements ambulatoires et ordonne
-toutes les mesures annexes (assistance de probation, règles de
-conduite).
+k) il statue en matière de libération conditionnelle ou de levée des mesures
+thérapeutiques ou des traitements ambulatoires et ordonne toutes les
+mesures annexes (assistance de probation, règles de conduite).
 3 Il statue en matière de travail d’intérêt général, de semi-détention et
 d’exécution sous la forme de journées séparées, conformément aux
 dispositions de la législation spéciale.
 4 Il est désigné en qualité de service de coordination pour le traitement des
-données enregistrées dans le casier judiciaire, conformément à la
-législation fédérale sur le casier judiciaire.
+données enregistrées dans le casier judiciaire, conformément à la législation
+fédérale sur le casier judiciaire.
+5 Il est chargé de la gestion des prisons du canton.
 Art. 3
 Service de probation
 Le Service de probation exerce les tâches qui lui sont confiées par la
 législation spéciale et la réglementation concordataire.
 Art. 4
 Ordre d’écrou
-1 L’ordre d’exécuter la condamnation (ordre d’écrou) est notifié à la
+L’ordre d’exécuter la condamnation (ordre d’écrou) est notifié à la
 personne condamnée sous pli recommandé.
 2 La personne condamnée peut, dans les vingt jours, requérir auprès de
 l’autorité d’application des sanctions pénales l’ajournement du début de
 l’exécution en cas de motif grave ou l’exécution sous la forme de la semidétention ou sous la forme de journées séparées. La décision rendue est
+susceptible de recours, conformément aux dispositions du code de
+procédure et de juridiction administrative.
+1
 
 2
 
@@ -92,12 +100,14 @@ Application des sanctions pénales – O
 
 340.12
 
-susceptible de recours, conformément aux dispositions du code de
-procédure et de juridiction administrative.
-3 Si nécessaire, les ordres d’écrou peuvent donner lieu à des mandats
+3
+
+Si nécessaire, les ordres d’écrou peuvent donner lieu à des mandats
 d’arrêts, exécutés par la Police cantonale.
 Art. 5
+
 Droit transitoire
+
 Jusqu’à l’entrée en vigueur des dispositions du concordat latin du 10 avril
 2006 sur la détention pénale des adultes et de ses dispositions d’exécution,
 les recommandations édictées le 27 octobre 2006 par la Conférence
@@ -114,8 +124,8 @@ modifiée comme il suit :
 Art. 7
 b) Désignation des unités administratives
 L’ordonnance du 9 juillet 2002 désignant les unités administratives des
-Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF 122.0.13)
-est modifiée comme il suit :
+Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF 122.0.13) est
+modifiée comme il suit :
 …
 Art. 8
 
@@ -131,17 +141,20 @@ b) aux articles 4, 6, 7, 10 al. 1 et 11 de la loi du 10 novembre 1983
 d’application de la législation fédérale sur l’entraide internationale en
 matière pénale (RSF 35.2).
 Art. 9
+
 Abrogations
+
 Sont abrogés :
+a) l’arrêté du 9 janvier 1968 modifiant les tarifs d’amendes prévues par
+certains arrêtés ou règlements ainsi que l’affectation des amendes (RSF
+31.61) ;
+
 3
 
 Application des sanctions pénales – O
 
 340.12
 
-a) l’arrêté du 9 janvier 1968 modifiant les tarifs d’amendes prévues par
-certains arrêtés ou règlements ainsi que l’affectation des amendes (RSF
-31.61) ;
 b) l’ordonnance du 11 novembre 2002 sur le casier judiciaire informatisé
 (RSF 33.11) ;
 c) l’ordonnance du 9 décembre 2002 sur l’exécution des peines (RSF

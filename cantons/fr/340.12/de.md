@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.12"
 title: "Verordnung über den Vollzug der strafrechtlichen Sanktionen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19871/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/19875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4588"
 format: "pdf"
 ---
@@ -35,15 +35,20 @@ Diese Verordnung regelt die Befugnisse der im Bereich des Vollzugs der
 Strafen und Massnahmen zuständigen Behörden sowie die
 Strafvollstreckungsbefehle.
 Art. 2
-Amt für Straf- und Massnahmenvollzug
-1 Das Amt für Straf- und Massnahmenvollzug (das Amt) ist zuständig für
-den Vollzug der Strafen und Massnahmen, die von den zuständigen
-Strafbehörden in Anwendung des Bundesrechts und des Konkordats über
-den strafrechtlichen Freiheitsentzug an Erwachsenen angeordnet werden.
+
+Amt für Straf- und Massnahmenvollzug und Gefängnisse
+
+1 Das Amt für Straf- und Massnahmenvollzug und Gefängnisse (das Amt)
+
+ist zuständig für den Vollzug der Strafen und Massnahmen, die von den
+zuständigen Strafbehörden in Anwendung des Bundesrechts und des
+Konkordats über den strafrechtlichen Freiheitsentzug an Erwachsenen
+angeordnet werden.
 2 Es übt in dieser Eigenschaft namentlich folgende Aufgaben und
 Befugnisse aus:
 a) Es erstellt die Planung für den ordentlichen oder vorzeitigen Vollzug
 der strafrechtlichen Sanktionen.
+
 1
 
 Vollzug der strafrechtlichen Sanktionen – V
@@ -81,13 +86,18 @@ tageweisen Strafvollzugs.
 4 Es übt gemäss der Bundesgesetzgebung über das Strafregister die
 Aufgaben der Koordinationsstelle für die Bearbeitung der im Strafregister
 enthaltenen Daten aus.
+5 Es verwaltet die Gefängnisse des Kantons.
 Art. 3
+
 Amt für Bewährungshilfe
+
 Das Amt für Bewährungshilfe übt die Aufgaben aus, die ihm durch die
 Spezialgesetzgebung und das Konkordatsrecht übertragen werden.
 Art. 4
-Strafvollstreckungsbefehl
 1
+
+Strafvollstreckungsbefehl
+
 Die
 Anordnung
 der
@@ -114,10 +124,9 @@ Vollzug der strafrechtlichen Sanktionen – V
 Die verurteilte Person kann bei Vorliegen schwer wiegender Gründe
 innert zwanzig Tagen bei der für den Vollzug der strafrechtlichen
 Sanktionen zuständigen Behörde die Verschiebung des Strafantritts oder
-den Vollzug in Form von Halbgefangenschaft oder den tageweisen
-Vollzug beantragen. Der Entscheid hierüber kann gemäss den
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
-angefochten werden.
+den Vollzug in Form von Halbgefangenschaft oder den tageweisen Vollzug
+beantragen. Der Entscheid hierüber kann gemäss den Bestimmungen des
+Gesetzes über die Verwaltungsrechtspflege angefochten werden.
 3 Wenn nötig können die Strafvollstreckungsbefehle mit Haftbefehlen
 vollstreckt werden, die von der Kantonspolizei ausgeführt werden.
 Art. 5
@@ -147,12 +156,13 @@ Art. 8
 c) Einführung des Schweizerischen Zivilgesetzbuches –
 Internationale Rechtshilfe in Strafsachen
 Gemäss Artikel 24 des Gesetzes vom 16. Oktober 2001 über die
-Veröffentlichung der Erlasse ersetzen die Vollzugsorgane für die
-amtlichen Publikationen die Bezeichnung «Amt für Strafvollzug» durch
-die Bezeichnung «Amt für Straf- und Massnahmenvollzug»:
+Veröffentlichung der Erlasse ersetzen die Vollzugsorgane für die amtlichen
+Publikationen die Bezeichnung «Amt für Strafvollzug» durch die
+Bezeichnung «Amt für Straf- und Massnahmenvollzug»:
 a) in den Artikeln 109 und 140 des Einführungsgesetzes vom
 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den
 Kanton Freiburg (SGF 210.1);
+
 3
 
 Vollzug der strafrechtlichen Sanktionen – V
@@ -163,7 +173,9 @@ b) in den Artikeln 4, 6, 7, 10 Abs. 1 und 11 des Gesetzes vom
 10. November 1983 zur Ausführung der Bundesgesetzgebung über
 internationale Rechtshilfe in Strafsachen (SGF 35.2).
 Art. 9
+
 Aufhebung bisherigen Rechts
+
 Es werden aufgehoben:
 a) der Beschluss vom 9. Januar 1968 betreffend Änderung der in
 verschiedenen Beschlüssen und Reglementen vorgeschriebenen
