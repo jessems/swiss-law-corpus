@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.31"
 title: "Vollzugsverordnung zum Gesetz über die Urnenabstimmungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/70881/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/70882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14037"
 format: "pdf"
 ---
@@ -61,27 +61,36 @@ Stimmzettel
 Art. 9.16
 1 Stimmzettel für kantonale Urnenabstimmungen tragen neben den Angaben
 gemäss Art. 23 UAG das Kantonswappen. Stimmzettel für Abstimmungen in
-den Gemeinden können das Gemeindewappen tragen.
+den Gemeinden können das Gemeindewappen oder das Logo der Gemeinde
+tragen.
+2 Der Stimmzettel kann für jede Abstimmungsfrage ein mit «Ja» und ein mit
+«Nein» beschriftetes Feld zum Ankreuzen enthalten.
+3
+Die Gemeinden können die Abstimmungsfragen der kommunalen,
+kantonalen und eidgenössischen Sachvorlagen klar voneinander getrennt auf
+
+demselben Stimmzettel aufführen. Solche Stimmzettel werden von den
+Gemeinden auf eigene Kosten hergestellt und dem zuständigen Departement
+vor der Zustellung an die Stimmberechtigten zur Genehmigung eingereicht.
+
 Art. 10. 17
 1
 
 Fehlende Stimmausweise
 Art. 11.
-
 1 Hat ein Stimmberechtigter bis zum fünften Tag vor dem
-
 Abstimmungssonntag den Stimmausweis nicht zugestellt erhalten, so kann er
 ihn beim Stimmregisterführer bis zur letzten Bürostunde vor dem
 Abstimmungssonntag anfordern.
-2
-Im Urnenlokal dürfen keine Stimmausweise ausgestellt werden.
+2 Im Urnenlokal dürfen keine Stimmausweise ausgestellt werden.
 
 III. Proporzwahlen18
 A. Allgemeines19
 Wahlvorschläge
 (Art. 21 und 26 BPR)
 Art. 11bis.20
-1 Wahlvorschläge treffen spätestens am neuntletzten Montag vor dem
+1
+Wahlvorschläge treffen spätestens am neuntletzten Montag vor dem
 Wahltag beim Departement des Innern ein.
 2
 Die Wahlvorschläge für die Nationalrats- und Kantonsratswahlen und die
@@ -101,8 +110,7 @@ Art. 11quater.22
 Zusätzliche amtliche Wahllisten
 (Art. 33 Abs. 3 BPR, Art. 50 Abs. 2 UAG)
 Art. 12.23
-1
-Zusätzliche amtlich veröffentlichte Wahllisten für Proporzwahlen müssen
+1 Zusätzliche amtlich veröffentlichte Wahllisten für Proporzwahlen müssen
 bis zum siebtletzten Montag vor den Wahlen beim Departement des Innern,
 bei Wahlen in der Gemeinde bei der zuständigen Stelle der Gemeinde, bestellt
 werden.
@@ -126,28 +134,29 @@ annimmt. Fehlt die Bestätigung, wird sein Name gestrichen.
 Unterzeichnung der Wahlvorschläge
 (Art. 24 Abs. 2 und Art. 25 BPR)
 Art. 14.26
-1
-Jeder Wahlvorschlag muss von mindestens 15 im Wahlkreis wohnhaften
+1 Jeder Wahlvorschlag muss von mindestens 15 im Wahlkreis wohnhaften
 Stimmberechtigten eigenhändig unterzeichnet sein und soll am Kopf zu seiner
 Unterscheidung von andern Wahlvorschlägen eine Bezeichnung tragen.
-2 Ein Stimmberechtigter darf nicht mehr als einen Wahlvorschlag
+2
+Ein Stimmberechtigter darf nicht mehr als einen Wahlvorschlag
 unterzeichnen. Er kann nach Einreichung des Wahlvorschlages seine
 Unterschrift nicht zurückziehen.
-3
-Die Unterzeichner des Wahlvorschlages haben für den Verkehr mit den
+
+3 Die Unterzeichner des Wahlvorschlages haben für den Verkehr mit den
+
 Behörden einen Vertreter und einen Stellvertreter zu bezeichnen. Geschieht
 dies nicht, so gilt jener, dessen Name in der Reihenfolge der Unterzeichner an
 erster Stelle steht, als Vertreter und jener, dessen Name an zweiter Stelle
 steht, als Stellvertreter.
-4 Der Vertreter ist berechtigt und verpflichtet, im Namen der Unterzeichner
+4
+Der Vertreter ist berechtigt und verpflichtet, im Namen der Unterzeichner
 die zur Beseitigung von Anständen erforderlichen Erklärungen
 rechtsverbindlich abzugeben.
 
 Mehrfach Vorgeschlagene
 (Art. 27 BPR)
 Art. 15.27
-1
-Das Departement des Innern streicht auf allen Wahlvorschlägen jene
+1 Das Departement des Innern streicht auf allen Wahlvorschlägen jene
 Vorgeschlagenen, deren Name auf mehr als einem Wahlvorschlag steht.
 Art. 16. 28
 1
@@ -163,29 +172,31 @@ ergänzen, Ersatzvorschläge für amtlich gestrichene Vorgeschlagene
 einreichen, die Bezeichnung von Vorgeschlagenen verbessern oder die
 Bezeichnung des Wahlvorschlages zum Zweck einer bessern Unterscheidung
 von andern Vorschlägen ändern kann.
-2
-Den Ersatzvorschlägen muss die schriftliche Erklärung der
+2 Den Ersatzvorschlägen muss die schriftliche Erklärung der
 Vorgeschlagenen, dass sie die Kandidatur annehmen, beigelegt werden. Fehlt
 diese Erklärung oder findet sich der betreffende Name schon auf einem
 andern Wahlvorschlag oder ist der Kandidat nicht wahlfähig, so wird der
 Ersatzvorschlag gestrichen.
-3 Sofern der Vertreter der Unterzeichner nichts anderes verlangt, werden die
+3
+Sofern der Vertreter der Unterzeichner nichts anderes verlangt, werden die
 Ersatzvorschläge am Ende des Wahlvorschlages angereiht.
-4 Wird ein Mangel nicht fristgemäss behoben, so ist der Wahlvorschlag
+4
+Wird ein Mangel nicht fristgemäss behoben, so ist der Wahlvorschlag
 ungültig. Betrifft der Mangel nur einen Vorgeschlagenen, so wird lediglich
 dessen Name gestrichen.
-5
-Nach dem achtletzten Montag vor dem Wahltag dürfen an den
+5 Nach dem achtletzten Montag vor dem Wahltag dürfen an den
 Wahlvorschlägen keine Änderungen mehr vorgenommen werden.
 Verbundene Listen
 (Art. 31 BPR) 30
 Art. 18.
 1 ...31
-2 ...32
+2 32
+...
 3
 Erklärungen über die Verbindung von Listen können bis spätestens am
 achtletzten Montag vor dem Wahltag abgegeben werden.33
-4 ...34
+4 34
+...
 Wahlregeln
 (Art. 35 BPR)
 Art. 19.35
@@ -208,16 +219,17 @@ Art. 20.
 1
 Nach Öffnung der Urne vor dem Stimmbüro sind zunächst sämtliche
 Stimmzettel in ungültige, völlig leere und gültige Stimmzettel auszuscheiden.
+
 Die gültigen Stimmzettel sind auszuscheiden in unveränderte Stimmzettel
 jeder einzelnen Liste und in veränderte Stimmzettel. Die veränderten
 Stimmzettel jeder Liste und die Stimmzettel ohne Listenbezeichnung oder
 Ordnungsnummer sind ebenfalls zu scheiden und inhaltlich zu bereinigen.
+
 b) Bereinigen
 (Art. 37 und 38 Abs. 3 BPR)
 Art. 21.37
 1
 Enthält ein Stimmzettel weniger gültige Kandidatennamen, als Mitglieder
-
 des Kantonsrates im Wahlkreis zu wählen sind, so gelten die fehlenden
 Stimmen als Zusatzstimmen für jene Liste, deren Bezeichnung oder
 Ordnungsnummer auf dem Stimmzettel gedruckt oder geschrieben ist.
@@ -228,24 +240,24 @@ Bezeichnung den Willen des Wählers eindeutig erkennen lässt. Fehlen
 Listenbezeichnung und Ordnungsnummer oder enthält der Stimmzettel mehr
 als eine der eingereichten Listenbezeichnungen oder Ordnungsnummern, so
 gelten die fehlenden Stimmen als leer.
-2
-Enthält ein Stimmzettel mehr Namen, als Vertreter im Wahlkreis zu wählen
+2 Enthält ein Stimmzettel mehr Namen, als Vertreter im Wahlkreis zu wählen
 sind, so werden die letzten Namen gemäss Art. 35 Bst. c UAG gestrichen.
 3
 Namen, die auf keiner Liste stehen, werden ebenfalls gestrichen. Die auf sie
 gefallenen Stimmen werden jedoch als Zusatzstimmen gezählt, wenn der
 Stimmzettel eine Listenbezeichnung oder eine Ordnungsnummer trägt und
 mindestens einen gültigen Kandidatennamen enthält.
-
 Zusammenzug der Stimmen
 (Art. 39 BPR) 38
 Art. 22.
-1 Das kantonale Wahlbüro stellt aufgrund der Protokolle der Stimmbüros fest:
+1
+Das kantonale Wahlbüro stellt aufgrund der Protokolle der Stimmbüros fest:
 a)39 die Zahl der Stimmberechtigten und der Stimmenden;
 b)40 die Zahl der gültigen, der ungültigen und der leeren Stimmzettel;
 c)41 die Zahl der Stimmen, welche die einzelnen Kandidaten jeder Liste
 erhalten haben (Kandidatenstimmen);
-d)42 die Zahl der Stimmen, welche jede Liste durch leere Linien erhalten hat
+42
+d) die Zahl der Stimmen, welche jede Liste durch leere Linien erhalten hat
 (Zusatzstimmen);
 e)43 die Summen der Kandidaten- und Zusatzstimmen, welche den einzelnen
 Listen zugefallen sind (Parteistimmen);
@@ -255,8 +267,7 @@ Zuteilung der Mandate
 a) Vollmandate
 (Art. 40 Abs. 1 und 2 BPR)
 Art. 23.45
-1
-Die Gesamtzahl der gültigen Stimmen (Parteistimmenzahlen) wird durch die
+1 Die Gesamtzahl der gültigen Stimmen (Parteistimmenzahlen) wird durch die
 um eins vermehrte Zahl der im Wahlkreis zu wählenden Mitglieder des
 Kantonsrates geteilt. Die nächst höhere ganze Zahl, welche auf den so
 erhaltenen Quotienten folgt, ist die vorläufige Verteilungszahl.
@@ -278,8 +289,7 @@ Sitze zu vergeben sind.
 Ergibt die Teilung zwei oder mehr gleiche Quotienten, erhält jene Liste den
 Vorzug, die bei der Teilung mit der vorläufigen Verteilungszahl den
 grösseren Rest aufweist.
-4
-Sind auch diese Zahlen gleich, erhält diejenige Liste den Vorzug, welche die
+4 Sind auch diese Zahlen gleich, erhält diejenige Liste den Vorzug, welche die
 grösste Parteistimmenzahl aufweist.
 5
 Haben immer noch mehrere Listen den gleichen Anspruch, erhält jene
@@ -287,6 +297,7 @@ dieser Listen das nächste Mandat, bei welcher der in Betracht kommende
 Kandidat die grössere Stimmenzahl aufweist.
 6
 Sind auch die Kandidatenstimmenzahlen gleich, entscheidet das Los.
+
 Ermittlung der Gewählten und Ersatzmitglieder 47
 a) allgemein
 (Art. 43 und 44 BPR) 48
@@ -294,8 +305,8 @@ Art. 25. 49
 1
 Von jeder Liste sind entsprechend der vorgenommenen Verteilung die
 Kandidaten gewählt, welche die meisten Stimmen erhalten haben.
-2 Die nichtgewählten Kandidaten sind Ersatzmitglieder 50 in der Reihenfolge
-
+2
+Die nichtgewählten Kandidaten sind Ersatzmitglieder 50 in der Reihenfolge
 der erzielten Stimmen.
 3
 Bei Stimmengleichheit bestimmt das Los die Reihenfolge.
@@ -303,7 +314,6 @@ Bei Stimmengleichheit bestimmt das Los die Reihenfolge.
 Werden einer oder mehreren Listen mehr Sitze zugeteilt, als sie Namen
 enthalten, so sind vorerst alle ihre Kandidaten gewählt. Für die überzähligen
 Sitze findet eine Ergänzungswahl statt.
-
 b) bei verbundenen Listen
 (Art. 42 BPR) 51
 Art. 26.
@@ -324,7 +334,8 @@ weiteren Mitgliedern gezogen.
 Ungültigkeit
 (Art. 38 Abs. 1 BPR)
 Art. 27.53
-1 Ergänzend zu Art. 32 Abs. 2 UAG sind ungültig:
+1
+Ergänzend zu Art. 32 Abs. 2 UAG sind ungültig:
 a) nichtamtliche Stimmzettel;
 b) Stimmzettel mit oder ohne Listenbezeichnung und Ordnungsnummer,
 wenn kein Kandidatenname aufgeführt ist, der auf einer amtlich
@@ -356,15 +367,16 @@ so rückt das nächstfolgende an seine Stelle. Ist kein wählbares Ersatzmitglie
 vorhanden, so findet eine Ergänzungswahl statt.
 Ergänzungswahlen
 Art. 30.58
-1
-Für die Ergänzungswahl haben zunächst nur die Unterzeichner der Liste,
+1 Für die Ergänzungswahl haben zunächst nur die Unterzeichner der Liste,
 der die ausgeschiedenen Mitglieder des Kantonsrates angehörten, das Recht
 auf Einreichung eines Vorschlages. Sie sind ermächtigt, Mitunterzeichner der
 ursprünglichen Liste, deren Unterschrift nicht erhältlich ist, durch Zuzug
 anderer Stimmberechtigter zu ersetzen.
 2
 Die Regierung erklärt den Vorgeschlagenen als gewählt.
+
 3
+
 Machen die Unterzeichner der ursprünglichen Liste vom Vorschlagsrecht
 keinen Gebrauch oder können sie sich nicht auf einen Vorschlag einigen, so
 findet die Ergänzungswahl nach den Vorschriften der Art. 13 bis 28 dieser
@@ -372,7 +384,6 @@ Vollzugsverordnung statt. Dabei findet jedoch auf die Ersatzwahl für einen
 einzigen freigewordenen Sitz das relative Mehr Anwendung.
 
 IV. Schlussbestimmungen
-
 Art. 31. 59
 1
 
@@ -389,7 +400,8 @@ Art. 32.
 196661 wird aufgehoben.
 Vollzugsbeginn
 Art. 33.
-1 Diese Verordnung wird ab 1. Oktober 1971 angewendet. ...62
+1
+Diese Verordnung wird ab 1. Oktober 1971 angewendet. ...62
 
 1 nGS 7, 737; nGS 14-24; nGS 25-2; nGS 26-79; nGS 34-59. In Vollzug ab
 1. Oktober 1971. Geändert durch Nachtrag vom 12. August 1975, nGS 10-62;
@@ -398,7 +410,7 @@ Dezember 1989, nGS 25-1; IV. Nachtrag vom 4. Juni 1991, nGS 26-78; V.
 Nachtrag vom 24. Januar 1995, nGS 30-1; VI. Nachtrag vom 5. September
 1995, nGS 30-90; VII. Nachtrag vom 26. Mai 1999, nGS 34-58; VIII.
 Nachtrag vom 20. Mai 2003, nGS 38-67; IX. Nachtrag vom 29. August 2006,
-nGS 41-64.
+nGS 41-64; X. Nachtrag vom 17. April 2007, nGS 42-58.
 2 Fassung gemäss V. Nachtrag.
 3 sGS 125.3.
 4 Fassung gemäss II. Nachtrag.
@@ -413,7 +425,7 @@ nGS 41-64.
 13 Aufgehoben durch VIII. Nachtrag.
 14 Fassung gemäss IX. Nachtrag.
 15 Fassung gemäss VIII. Nachtrag.
-16 Fassung gemäss IX. Nachtrag.
+16 Fassung gemäss X. Nachtrag.
 17 Aufgehoben durch II. Nachtrag.
 18 Eingefügt durch II. Nachtrag.
 19 Eingefügt durch II. Nachtrag.
@@ -434,15 +446,15 @@ nGS 41-64.
 34 Abs. 4 aufgehoben durch VII. Nachtrag.
 35 Fassung gemäss VIII. Nachtrag.
 36 Fassung gemäss II. Nachtrag.
-37 Fassung gemäss VIII. Nachtrag.
-38 Fassung gemäss II. Nachtrag.
-39 Eingefügt durch II. Nachtrag.
-40 Eingefügt durch II. Nachtrag.
-41 Von Ziff. 1 bis 4 zu lit. c bis f geworden durch II. Nachtrag.
-42 Von Ziff. 1 bis 4 zu lit. c bis f geworden durch II. Nachtrag.
-43 Von Ziff. 1 bis 4 zu lit. c bis f geworden durch II. Nachtrag.
-44 Von Ziff. 1 bis 4 zu lit. c bis f geworden durch II. Nachtrag.
 
+37
+38
+39
+40
+41
+42
+43
+44
 45
 46
 47
@@ -462,6 +474,14 @@ nGS 41-64.
 61
 62
 
+Fassung gemäss VIII. Nachtrag.
+Fassung gemäss II. Nachtrag.
+Eingefügt durch II. Nachtrag.
+Eingefügt durch II. Nachtrag.
+Von Ziff. 1 bis 4 zu lit. c bis f geworden durch II. Nachtrag.
+Von Ziff. 1 bis 4 zu lit. c bis f geworden durch II. Nachtrag.
+Von Ziff. 1 bis 4 zu lit. c bis f geworden durch II. Nachtrag.
+Von Ziff. 1 bis 4 zu lit. c bis f geworden durch II. Nachtrag.
 Fassung gemäss VIII. Nachtrag.
 Fassung gemäss VIII. Nachtrag.
 Fassung gemäss IV. Nachtrag.
