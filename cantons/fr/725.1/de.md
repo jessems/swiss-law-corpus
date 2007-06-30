@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über den Tierschutz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/20648/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/20649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4731"
 format: "pdf"
 ---
@@ -130,7 +130,8 @@ Bewilligungsverfahren
 1 Bewilligungsgesuche für den Handel mit Tieren und für die Verwendung
 
 lebender Tiere zur Werbung sind mittels eines besonderen Formulars beim
-Amt einzureichen.
+Amt einzureichen. Das Hundehandelspatent ist im Gesetz über die
+Hundehaltung geregelt.
 2 Das Amt erteilt die Bewilligung, wenn die von der Bundesgesetzgebung
 festgesetzten Voraussetzungen erfüllt sind.
 3
@@ -144,6 +145,7 @@ Tierschutz – G
 Der Handel mit Affen und Halbaffen sowie mit Raubkatzen (mit
 Ausnahme der Hauskatzen) ist nur den verantwortlichen Leitern von
 zoologischen Gärten und Tierparks, die vom Amt anerkannt sind, erlaubt.
+
 Art. 9
 Tierbestandeskontrolle
 1 Bei gewerbsmässigem Tierhandel muss über die Wildtiere, die gemäss
@@ -163,9 +165,9 @@ Art. 11
 Bewilligungsverfahren
 1 Die Gesuche zur Bewilligung von Tierversuchen sind mittels eines
 besonderen Formulars beim Amt einzureichen.
-2 Nach Befragen der Aufsichtskommission erteilt das Amt die Bewilligung,
-wenn die von der Bundesgesetzgebung festgesetzten Voraussetzungen
-erfüllt sind.
+2 Nach Befragen der Aufsichtskommission erteilt das Amt die
+Bewilligung, wenn die von der Bundesgesetzgebung festgesetzten
+Voraussetzungen erfüllt sind.
 3 Es benachrichtigt die Aufsichtskommission über die erteilten
 Bewilligungen.
 Art. 12
@@ -189,6 +191,7 @@ Tierschutz – G
 
 Anlässlich der Kontrolle orientiert die Kommission die Verantwortlichen
 über ihren Auftrag.
+
 Art. 13
 2. Gegenstand der Kontrolle
 1 Die Kommission überprüft insbesondere, ob:
