@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "880"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/58180/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/58182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11006"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ nach Einsicht in die Botschaft des Regierungsrates vom 27. März 1992 2 ,
 beschliesst:
 
 I. Ausgleichskasse
+
 1. Organisation
 
 §1
@@ -59,12 +60,13 @@ Aufsicht des Bundes
 
 Die Ausgleichskasse erfüllt ihre Aufgaben unter direkter Aufsicht der zuständigen Organe des Bundes.
 §6
+1
 
 Aufsicht des Kantons
 
 Kantonale Oberaufsichtsbehörde ist der Regierungsrat. Er wählt die Mitglieder der Aufsichtskommission
+
 und entscheidet über Beschwerden nach § 70 Absatz 2 des Personalgesetzes 4 . 4a
-1
 
 Die dem Kanton zustehende Aufsicht in Verwaltungsangelegenheiten der Ausgleichskasse obliegt der
 Aufsichtskommission.
@@ -124,8 +126,9 @@ Missachtung der Vorschriften verursacht hat.
 
 Die Organe und das Personal der Ausgleichskasse und der AHV-Zweigstellen haften persönlich für
 Schäden, die sie dem Kanton, der Einwohnergemeinde oder der Ausgleichskasse widerrechtlich und
-vorsätzlich oder grobfahrlässig verursacht haben.
 4
+
+vorsätzlich oder grobfahrlässig verursacht haben.
 
 Soweit das Bundesrecht keine Regelung enthält, richten sich Zuständigkeit und Verfahren nach dem
 Haftungsgesetz vom 13. September 1988 5 .
@@ -193,9 +196,9 @@ h. nimmt von den Berichten der Revisionsstelle Kenntnis und genehmigt die Rechnu
 Ausgleichskasse,
 i.
 
-3
-
 bestellt ihr Sekretariat.
+
+3
 
 Die Aufsichtskommission kann die Bearbeitung einzelner Geschäfte an Ausschüsse delegieren.
 
@@ -375,7 +378,7 @@ Einwohnergemeinden mitgetragen. 8a
 1
 
 Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des
-Vorjahres gemäss den Erhebungen des Amtes für Statistik des Kantons Luzern. 8b
+Vorjahres gemäss den Erhebungen der Dienststelle Statistik 8b des Kantons Luzern. 8c
 2
 
 3
@@ -424,7 +427,10 @@ Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» e
 7 SRL Nr. 38
 8 SRL Nr. 40
 8a Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
-8b Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 269).
+8b Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch
+«Dienststelle Statistik» ersetzt.
+8c Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 269).
 9 G XIV 147 (SRL Nr. 880)
 10 G 1980 106 (SRL Nr. 880a)
 11 Die Referendumsfrist ist am 13. November 1992 unbenützt abgelaufen.
