@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Ordinanza del 5 settembre 1979 sulla segnaletica stradale (OSStr)"
 short: "OSStr"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20070101-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 sulla segnaletica stradale
 (OSStr)
-del 5 settembre 19791 (Stato 5 dicembre 2006)
+del 5 settembre 19791 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visto gli articoli 2, 6, 32, 57, 103 capoverso 1 e 106 capoverso 1
@@ -66,7 +66,8 @@ e.
 
 LCStr
 
-la legge federale 19 dicembre 1958 sulla circolazione stradale;
+la legge federale 19 dicembre 1958 sulla
+circolazione stradale;
 
 RU 1979 1961
 1
@@ -77,7 +78,7 @@ RS 741.01
 RS 725.11
 4
 Nuovo termine giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
-(RU 1998 1440). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+(RU 1998 1440). Di detta modifica è stato tenuto conto in tutto il presente testo.
 5
 Nuovo termine giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
@@ -477,7 +478,7 @@ quale il conducente deve eventualmente fermarsi. È collocato prima di segnali l
 Introdotto dal n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4495).
 Nuova espr. giusta il n. 8 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
-(RS 172.217.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+(RS 172.217.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
 Abrogata dal n. I dell’O del 25 gen. 1989 (RU 1989 438).
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
@@ -567,7 +568,7 @@ annunciati al più tardi prima dell’ultima possibilità di deviazione.
 4 Su percorsi lunghi, i segnali di prescrizione sono ripetuti se necessario a distanze
 
 convenienti, con aggiunta del «Cartello di ripetizione» (5.04) o della tavola complementare «Lunghezza del tratto» (5.03).
-Art. 17
+art. 17
 
 Eccezioni
 
@@ -696,15 +697,16 @@ nella licenza di circolazione non supera il peso indicato dal segnale, sono
 esclusi dal divieto.
 
 fbis.40 Il segnale «Divieto di circolazione per i rimorchi, eccettuati i semirimorchi
-e rimorchi a un asse» (2.09.1) vale per tutti i veicoli a motore con rimorchio,
-eccettuati i semirimorchi e i rimorchi a un asse. Il peso indicato su una tavola
-complementare significa che i rimorchi, il cui peso totale iscritto nella licenza di circolazione non supera il peso indicato dal segnate, sono esclusi dal
-divieto.41
-g.42 Il segnale «Divieto di circolazione per i veicoli che trasportano merci pericolose» (2.10.1) vale per tutti i veicoli che sono segnalati in maniera appropriata. Conformemente all’appendice 2 SDR43, il divieto vale analogamente per
+e i rimorchi ad asse centrale» (2.09.1) vale per tutti i veicoli a motore con
+rimorchio, eccettuati i semirimorchi e i rimorchi ad asse centrale.41 Il peso
+indicato su una tavola complementare significa che i rimorchi, il cui peso
+totale iscritto nella licenza di circolazione non supera il peso indicato dal
+segnate, sono esclusi dal divieto.42
+g.43 Il segnale «Divieto di circolazione per i veicoli che trasportano merci pericolose» (2.10.1) vale per tutti i veicoli che sono segnalati in maniera appropriata. Conformemente all’appendice 2 SDR44, il divieto vale analogamente per
 il trasporto di merci pericolose con veicoli non segnalati, se indicato su una
-tavola complementare.44
-h.45 il segnale «Divieto di circolazione per i veicoli il cui carico può inquinare le
-acque» (2.11) vale per tutti i veicoli che trasportano merci pericolose secondo la sezione 1.9.6 dell’allegato 2 SDR46.
+tavola complementare.45
+h.46 il segnale «Divieto di circolazione per i veicoli il cui carico può inquinare le
+acque» (2.11) vale per tutti i veicoli che trasportano merci pericolose secondo la sezione 1.9.6 dell’allegato 2 SDR47.
 i.
 
 38
@@ -716,16 +718,18 @@ i.
 44
 45
 46
+47
 
 Il segnale «Divieto di circolazione per gli animali» (2.12) vieta il transito con
 animali da traino, da sella e da soma, come anche il passaggio di bestiame.
-
 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
 Nuovo testo giusta il n. II 5 dell’all. all’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 Introdotta dal n. II 5 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i
 veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2105).
 Nuovo testo del per. giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
 Nuovo testo giusta il n. II 5 dell’all. all’O del 19 giu. 1995 concernente le esigenze
@@ -749,14 +753,14 @@ importanti (art. 22 cpv. 4) o dell’interno delle località, possono figurare s
 «Divieto di circolazione per gli autoveicoli, i motoveicoli e i ciclomotori» (2.14).
 3 Il segnale «Accesso vietato ai pedoni» (2.15) vieta l’accesso ai pedoni e agli utenti
 
-di mezzi simili a veicoli.47
+di mezzi simili a veicoli.48
 4 Il segnale «Divieto di sciare» (2.15.1) vieta qualsiasi impiego di sci, il segnale
 
 «Divieto di slittare» (2. 15.2) vieta qualsiasi impiego di slitte. I segnali devono essere
-tolti quando le condizioni invernali sono cessate.48
+tolti quando le condizioni invernali sono cessate.49
 5 Il segnale «Divieto di circolazione per mezzi simili a veicoli» (2.15.3) vieta l’uso
 
-dei mezzi simili a veicoli.49
+dei mezzi simili a veicoli.50
 Art. 20
 
 Peso massimo, pressione sull’asse
@@ -765,7 +769,7 @@ Peso massimo, pressione sull’asse
 
 nazioni di veicoli il cui peso effettivo sopra il limite indicato. Il peso effettivo è il
 peso reale del veicolo o dell’insieme dei veicoli con il conducente, i passeggeri e il
-carico (art. 7 cpv. 2 OETV50).51
+carico (art. 7 cpv. 2 OETV51).52
 2 Se una tavola complementare aggiunta al segnale «Peso massimo» permette un
 
 peso superiore, per l’insieme dei veicoli, il peso di ogni singolo veicolo dell’insieme
@@ -782,13 +786,12 @@ Larghezza, altezza, lunghezza dei veicoli
 
 larghezza, compreso il carico, supera il limite indicato; l’utilizzazione di strade
 segnalate per una larghezza massima di 2,30 m da parte di determinati veicoli più
-larghi è disciplinata nell’articolo 64 capoverso 2 ONC52. Per il collocamento dei
+larghi è disciplinata nell’articolo 64 capoverso 2 ONC53. Per il collocamento dei
 segnali
 «Larghezza massima» sulle strade principali, elencate nell’allegato 2 lettera C,
-dell’ordinanza del 6 giugno 198353 concernente le strade di grande transito non è
-necessaria né una decisione formale dell’autorità né una pubblicazione (art. 107 cpv.
-3).54
-47
+dell’ordinanza del 6 giugno 198354 concernente le strade di grande transito non è
+necessaria né una decisione formale dell’autorità né una pubblicazione (art. 107
+cpv. 3).55
 48
 49
 50
@@ -796,6 +799,7 @@ necessaria né una decisione formale dell’autorità né una pubblicazione (art
 52
 53
 54
+55
 
 12
 
@@ -818,7 +822,7 @@ Segnaletica stradale – O
 
 compreso il carico, supera il limite indicato. È collocato vicino all’ostacolo prima di
 sottopassaggi, gallerie, ponti coperti, costruzioni che sporgono sulla carreggiata,
-ecc., quando i veicoli di 4 m di altezza55 non possono passare senza pericolo in tali
+ecc., quando i veicoli di 4 m di altezza56 non possono passare senza pericolo in tali
 luoghi. Il divieto è indicato per mezzo di un segnale avanzato, all’ultima possibilità
 per una deviazione (art. 16 cpv. 3). Per il collocamento del segnale non è necessaria
 né una decisione formale dell’autorità né una pubblicazione (art. 107 cpv. 3).
@@ -837,32 +841,32 @@ Velocità massima
 (2.30.1) indicano in km/h, la velocità che i veicoli non devono superare anche se le
 condizioni della strada, della circolazione e della visibilità sono buone. La velocità
 massima segnalata è soppressa dal segnale «Fine della velocità massima» (2.53) o
-«Fine della velocità massima 50, Limite generale» (2.53.1).56
+«Fine della velocità massima 50, Limite generale» (2.53.1).57
 2 Se sulle strade con circolazione rapida è necessario ridurre fortemente la velocità
 
 dei veicoli (art. 108), la velocità massima deve essere abbassata gradualmente.
 3 L’inizio della limitazione generale di velocità a 50 km/h (art. 4a cpv. 1 lett. a
 
-ONC57) è indicato dal segnale «Velocità massima 50, Limite generale» (2.30.1)
+ONC58) è indicato dal segnale «Velocità massima 50, Limite generale» (2.30.1)
 appena esiste una zona molto fabbricata da una delle parti della strada. La fine della
 limitazione generale di velocità a 50 km/h è indicata dal segnale «Fine della velocità
 massima 50, Limite generale» (2.53.1); questo segnale è collocato nel punto a partire
-dal quale né l’uno né l’altro dei lati della strada è molto fabbricato.58
-4 I segnali che annunciano l’inizio o la fine della limitazione generale di velocità a 50
+dal quale né l’uno né l’altro dei lati della strada è molto fabbricato.59
+4 I segnali che annunciano l’inizio o la fine della limitazione generale di velocità a
 
-km/h non sono necessari sulle strade secondarie poco importanti (come strade che
+50 km/h non sono necessari sulle strade secondarie poco importanti (come strade che
 non collegano direttamente tra di loro località o quartieri esterni, strade agricole di
-accesso, strade forestali e simili; art. 4a cpv. 2 ONC).59
+accesso, strade forestali e simili; art. 4a cpv. 2 ONC).60
 5 Sulle semiautostrade, la limitazione generale di velocità (art. 4a cpv. 1 ONC) è
 
-indicata da segnali.60
+indicata da segnali.61
 
-55
 56
 57
 58
 59
 60
+61
 
 RU 1981 232
 Nuovo testo giusta il n. II dell’O del 19 ott. 1983, in vigore dal 1° gen. 1984
@@ -877,7 +881,7 @@ Introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1
 13
 
 741.21
-Art. 22a61
+Art. 22a62
 
 Circolazione stradale
 
@@ -885,7 +889,7 @@ Zona con limite di velocità massimo di 30 km/h
 
 Il segnale «Zona con limite di velocità massimo di 30 km/h» (2.59.1) designa le
 strade in quartieri o in zone residenziali su cui bisogna condurre in modo particolarmente prudente e riguardoso. La velocità massima è di 30 km/h.
-Art. 22b62
+Art. 22b63
 
 Zona d’incontro
 
@@ -893,12 +897,12 @@ Zona d’incontro
 
 commerciali su cui i pedoni e gli utenti di mezzi simili a veicoli possono utilizzare
 l’intera area di traffico. Questi hanno la precedenza rispetto ai conducenti di veicoli,
-tuttavia non devono ostacolare inutilmente i veicoli.63
+tuttavia non devono ostacolare inutilmente i veicoli.64
 2 La velocità massima è di 20 km/h.
 3 Il parcheggio è permesso soltanto nei luoghi designati da segnali e da demarca-
 
 zioni. Per il deposito di velocipedi vigono le prescrizioni generali sul parcheggio.
-Art. 22c64
+Art. 22c65
 
 Zona pedonale
 
@@ -906,7 +910,7 @@ Zona pedonale
 
 veicoli. Se, eccezionalmente, è ammesso un traffico limitato di veicoli, vi si può
 circolare soltanto a passo d’uomo; i pedoni e gli utenti di mezzi simili a veicoli
-hanno la precedenza.65
+hanno la precedenza.66
 2 Il parcheggio è permesso soltanto nei luoghi designati da segnali o da demarca-
 
 zioni. Per il deposito di velocipedi vigono le prescrizioni generali sul parcheggio.
@@ -923,11 +927,11 @@ con il segnale «Fine della velocità minima» (2.54).
 2 Se la velocità minima deve essere osservata su tutta la carreggiata, bisogna annunciarlo per tempo, al più tardi prima dell’ultima possibilità di deviazione (art. 16
 cpv. 3).
 
-61
 62
 63
 64
 65
+66
 
 14
 
@@ -971,24 +975,24 @@ il conducente non può svoltare né a destra né a sinistra.
 2 I segnali «Svoltare a destra» (2.37) e «Svoltare a sinistra» (2.38) obbligano il con-
 
 ducente a svoltare, nel punto segnalato, a destra rispettivamente a sinistra e, sulle
-autostrade, a spostarsi sulla carreggiata di contromano secondo la direzione indicata.66
+autostrade, a spostarsi sulla carreggiata di contromano secondo la direzione indicata.67
 3 I segnali «Svoltare a destra o a sinistra» (2.39), «Circolare diritto o svoltare a
 
-destra» (2.40) nonché «Circolare diritto o svoltare a sinistra» (2.41) obbligano il conducente, nel punto segnalato, a proseguire in una delle direzioni indicate.67
+destra» (2.40) nonché «Circolare diritto o svoltare a sinistra» (2.41) obbligano il conducente, nel punto segnalato, a proseguire in una delle direzioni indicate.68
 4 Il segnale «Area con percorso rotatorio obbligato» (2.41.1) indica la direzione
 
 obbligatoria da seguire nelle aree di forma circolare; è collocato sotto il segnale
 «Dare precedenza» (3.02) e può essere ripetuto sull’isola spartitraffico centrale. In
 relazione con il segnale «Area con percorso rotatorio obbligato», il segnale «Dare
 precedenza» indica al conducente che deve dare la precedenza ai veicoli che arrivano
-da sinistra nella rotatoria.68
+da sinistra nella rotatoria.69
 Art. 25
 
 Divieto di svoltare
 
 1 I segnali «Divieto di svoltare a destra» (2.42) e «Divieto di svoltare a sinistra»
 
-(2.43) significano che è vietato svoltare a destra o a sinistra nel punto indicato.69
+(2.43) significano che è vietato svoltare a destra o a sinistra nel punto indicato.70
 2 Tali segnali non sono collocati se la direzione da prendere può essere indicata sen-
 
 za equivoco mediante i segnali «svoltare a destra» (2.37) o «svoltare a sinistra» (2.38).
@@ -999,12 +1003,12 @@ Divieto di sorpasso
 1 Il segnale «Divieto di sorpasso» (2.44) vieta ai conducenti di veicoli a motore di
 
 sorpassare veicoli a motore aventi ruote affiancate nonché tranvie e ferrovie su strada
-in movimento70.
-66
+in movimento71.
 67
 68
 69
 70
+71
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
@@ -1025,12 +1029,12 @@ Circolazione stradale
 
 autoveicoli e autoarticolati, il cui peso totale secondo la licenza di circolazione
 supera 3,5 t, di sorpassare veicoli a motore aventi ruote affiancate nonché tranvie e
-ferrovie su strada in movimento 71 ; il divieto non vale per gli autobus.
+ferrovie su strada in movimento 72 ; il divieto non vale per gli autobus.
 3 Questi due segnali non impediscono ai conducenti di sorpassare, purché non vi sia
 
 pericolo, veicoli a motore la cui velocità massima è limitata a 30 km/h (monoassi,
 carri a mano provvisti di motore, carri con motore industriale, carri di lavoro, veicoli
-a motore agricoli; art. 11 cpv. 2 lett. g, 13 cpv. 3 lett. b, 17 e 161–166 OETV72).73
+a motore agricoli; art. 11 cpv. 2 lett. g, 13 cpv. 3 lett. b, 17 e 161–166 OETV73).74
 Accanto alle tranvie e alle ferrovie su strada in marcia si può avanzare sulla destra.
 4 I divieti di sorpasso segnalati sono soppressi dai segnali «Fine del divieto di sor-
 
@@ -1066,15 +1070,15 @@ con ruote disposte simmetricamente possono circolare sul tratto indicato soltant
 almeno due ruote motrici dello stesso asse o una per fianco, se si tratta di ruote
 gemellate, sono munite di catene per la neve metalliche; questa disposizione si
 applica per analogia anche ai tricicli a motore. Sono ammessi anche equipaggiamenti
-analoghi, fatti di un altro materiale, autorizzati dall’Ufficio federale.74
+analoghi, fatti di un altro materiale, autorizzati dall’Ufficio federale.75
 2 Il segnale è tolto non appena bastano dei buoni pneumatici per circolare sul tratto.
 3 La prescrizione segnalata è soppressa al segnale «Fine dell’obbligo di utilizzare le
 
 catene per la neve» (2.57).
-71
 72
 73
 74
+75
 
 16
 
@@ -1098,10 +1102,10 @@ Divieto di fermata, divieto di parcheggio
 to di parcheggio» (2.50) il parcheggio di veicoli dalla parte della strada provvista di
 un tale segnale. Il parcheggio è la sosta dei veicoli che non è destinata soltanto a far
 salire o scendere i passeggeri oppure a caricare o scaricare merci (art. 19 cpv. 1
-ONC75).
+ONC76).
 2 Se il segnale «Divieto di fermata» (2.49) è collocato sul bordo della carreggiata, il
 
-divieto vale anche per il marciapiede adiacente.76
+divieto vale anche per il marciapiede adiacente.77
 3 L’inizio, la ripetizione e la fine del divieto sono indicati dal «Cartello d’inizio»
 
 (5.05), «Cartello di ripetizione» (5.04) e «Cartello di fine» (5.06). A seconda delle
@@ -1134,15 +1138,15 @@ Segnali di fine del divieto
 
 Limite generale» (2.53.1), «Fine della velocità minima» (2.54), «Fine del divieto di
 sorpasso» (2.55), «Fine del divieto di sorpasso per gli autocarri» (2.56) indicano che
-il divieto segnalato in precedenza è soppresso.77
+il divieto segnalato in precedenza è soppresso.78
 2 Il segnale «Via libera» (2.58) indica che sono soppresse più limitazioni di circola-
 
 zione segnalate in precedenza e che sono di nuovo valide le norme generali della
 circolazione. Sulle autostrade la fine di un cantiere è indicata con questo segnale,
 
-75
 76
 77
+78
 
 RS 741.11
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
@@ -1157,14 +1161,14 @@ Nuovo testo giusta il n. II dell’O del 19 ott. 1983, in vigore dal 1° gen. 19
 Circolazione stradale
 
 purché non sussista o non inizi una restrizione segnalata. Le restrizione che restano
-valide devono essere ripetute.78
+valide devono essere ripetute.79
 3 Il segnale «Fine dell’obbligo di utilizzare le catene per la neve» (2.57) indica che le
 
 catene per la neve non sono più prescritte.
 4 I divieti parziali di circolazione su singole corsie sono soppressi mediante segnali
 
-appropriati di fine del divieto (2.56.1).79
-5 ...80
+appropriati di fine del divieto (2.56.1).80
+5 ...81
 
 Capo 4: Strade speciali, carreggiate e corsie riservate ai bus
 Art. 33
@@ -1175,14 +1179,14 @@ Ciclopista, strada pedonale, strada per cavalli da sella
 
 cui ruote sono disposte in senso longitudinale a servirsi dell’apposita strada indicata
 dal segnale. Il segnale «Fine della ciclopista» (2.60.1) può essere collocato dove
-finisce la ciclopista. Gli articoli 15 capoverso 3 e 40 ONC81 s’applicano alla precedenza e all’uso della ciclopista da parte di velocipedi e ciclomotori trainanti rimorchi
-nonché di altri utenti della strada.82
+finisce la ciclopista. Gli articoli 15 capoverso 3 e 40 ONC82 s’applicano alla precedenza e all’uso della ciclopista da parte di velocipedi e ciclomotori trainanti rimorchi
+nonché di altri utenti della strada.83
 2 Il segnale «Strada pedonale» (2.61) obbliga i pedoni a servirsi della strada che è
 
 loro indicata dal segnale; per l’uso delle strade pedonali con carrozzelle per invalidi
 e mezzi simili a veicoli si applicano gli articoli 43a, 50 e 50a ONC. Il segnale «Strada per cavalli da sella» (2.62) obbliga i cavallerizzi e le persone che conducono i
 cavalli per la cavezza a servirsi della strada che è loro indicata dal segnale. Sulle
-strade pedonali e per cavalli da sella non sono ammessi altri utenti.83
+strade pedonali e per cavalli da sella non sono ammessi altri utenti.84
 3 Per dirigere gli utenti della strada verso una ciclopista, una strada pedonale od una
 
 strada per cavalli da sella sull’altro lato della strada, è collocato il segnale corrispondente con un «Cartello di direzione» (5.07) portante una freccia diretta verso il lato
@@ -1192,12 +1196,12 @@ della strada in questione.
 pedoni/ciclisti, pedoni/cavallerizzi) e una linea discontinua o continua (art. 74 cpv. 6)
 demarca un’area di circolazione differenziata per le due categorie, sul segnale sono
 raffigurati i simboli corrispondenti, separati da una striscia verticale (per es. «Ciclopista e strada pedonale divise per categoria»; 2.63); ciascuna categoria d’utenti deve
-servirsi dell’area di circolazione che gli è attribuita mediante il simbolo corrispondente. Se una strada senza demarcazione di separazione è destinata contemporanea78
-79
+servirsi dell’area di circolazione che gli è attribuita mediante il simbolo corrispondente. Se una strada senza demarcazione di separazione è destinata contemporanea79
 80
 81
 82
 83
+84
 
 18
 
@@ -1218,7 +1222,7 @@ Segnaletica stradale – O
 
 mente a due categorie di utenti, sul segnale sono raffigurati i simboli corrispondenti
 (per es. «Ciclopista e strada pedonale»; 2.63.1). I conducenti di velocipedi e di
-ciclomotori nonché i cavallerizzi devono usare riguardo verso i pedoni e, se la sicurezza lo esige, li avvertono e all’occorrenza si fermano.84
+ciclomotori nonché i cavallerizzi devono usare riguardo verso i pedoni e, se la sicurezza lo esige, li avvertono e all’occorrenza si fermano.85
 Art. 34
 
 Carreggiate e corsie riservate ai bus
@@ -1240,7 +1244,7 @@ b.
 
 sul bordo della strada, il segnale «Disposizione delle corsie con restrizioni»
 (4.77.1) nella sua versione corrispondente, in conformità dell’articolo 59; in
-tal caso, il segnale «Carreggiata85 riservata ai bus» è riprodotto nella metà
+tal caso, il segnale «Carreggiata86 riservata ai bus» è riprodotto nella metà
 della freccia che rappresenta la corsia riservata ai bus.
 
 Capitolo 4: Segnali di precedenza
@@ -1261,16 +1265,16 @@ Segnali «Stop» e «Dare precedenza»
 
 1 Il segnale di «Stop» (3.01) obbliga il conducente ad arrestarsi e a dare la prece-
 
-denza ai veicoli che circolano sulla strada cui si avvicina.86 L’articolo 75 capoversi
+denza ai veicoli che circolano sulla strada cui si avvicina.87 L’articolo 75 capoversi
 1, 2 e 5 è determinante per la linea di arresto (6.10) che completa il segnale.
 2 Il segnale «Dare precedenza» (3.02) obbliga il conducente a dare la precedenza ai
 
 veicoli che circolano sulla strada cui si avvicina. L’articolo 75 capoversi 3–5 è
 determinante per la linea di attesa (6.13) che completa il segnale.
 
-84
 85
 86
+87
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
@@ -1290,7 +1294,7 @@ e «Dare precedenza» solo se il traffico non è regolato da segnali luminosi.
 4 I segnali sono collocati sul margine destro della carreggiata, poco prima delle
 
 intersezioni. Sulle strade a più corsie nella stessa direzione i segnali sono di norma
-ripetuti sulla sinistra.87
+ripetuti sulla sinistra.88
 5 Se i segnali devono essere collocati più di 10 m indietro, la distanza è indicata dal
 
 «Cartello di distanza» (5.01). Per il collocamento del segnale «Dare precedenza»
@@ -1299,7 +1303,7 @@ all’entrata delle autostrade e delle semiautostrade, si applica l’articolo 8
 
 alle uscite di fabbriche, di cortili o di autorimesse, alle uscite da posti di parcheggio,
 distributori di carburante, ecc., quando è necessario per rendere più chiari i rapporti
-di precedenza (art. 15 cpv. 3 ONC88).
+di precedenza (art. 15 cpv. 3 ONC89).
 7 Il segnale di «Stop» può essere collocato soltanto nei punti in cui è indispensabile
 
 fermarsi per mancanza di visibilità. Nel caso di passaggi a livello, è necessario il
@@ -1311,19 +1315,19 @@ segnali avanzati, prima delle intersezioni. I segnali cui è aggiunto un «Carte
 distanza» (5.01) sono collocati sul margine destro della carreggiata, fuori delle
 località a 150–250 m dall’intersezione e all’interno delle località a circa 50 m da
 essa. Sulle strade a più corsie nella stessa direzione i segnali sono di norma ripetuti
-sulla sinistra.89
+sulla sinistra.90
 Art. 37
 
 Strada principale
 
 1 Il segnale «Strada principale» (3.03) designa le strade con precedenza e indica al
 
-conducente che la precedenza da destra prevista dalla legge (art. 36 cpv. 2 LCStr90) è
-soppressa alla prossima intersezione. Su tali strade sono applicabili le norme di circolazione speciali per le strade principali (art. 19 ONC91).
+conducente che la precedenza da destra prevista dalla legge (art. 36 cpv. 2 LCStr91) è
+soppressa alla prossima intersezione. Su tali strade sono applicabili le norme di circolazione speciali per le strade principali (art. 19 ONC92).
 2 Il segnale «Strada principale» è collocato all’inizio delle strade di tale categoria ed
 è ripetuto all’interno delle località immediatamente prima e fuori delle località
 immediatamente dopo l’intersezione. Non è necessario collocarlo alle intersezioni
-poco importanti.92
+poco importanti.93
 3 Per la segnalazione di strade principali che cambiano direzione vale l’articolo 65
 
 capoverso 1.
@@ -1331,12 +1335,12 @@ capoverso 1.
 
 autostrade sono segnalate come strade principali.
 
-87
 88
 89
 90
 91
 92
+93
 
 20
 
@@ -1357,14 +1361,14 @@ Fine della strada principale
 
 1 Il segnale «Fine della strada principale» (3.04) indica che la precedenza è soppressa
 
-e che la precedenza da destra prevista dalla legge (art. 36 cpv. 2 LCStr93) si applica
+e che la precedenza da destra prevista dalla legge (art. 36 cpv. 2 LCStr94) si applica
 di nuovo alle intersezioni.
 2 Il segnale «Fine della strada principale» è collocato sul margine destro della car-
 
 reggiata, sulle strade a più corsie nella stessa direzione di norma sul margine destro e
 sinistro, immediatamente prima dell’intersezione. È collocato inoltre come segnale
 avanzato con il «Cartello di distanza» (5.01) fuori delle località a 150–250 m
-dall’intersezione e all’interno delle località a circa 50 m da essa.94
+dall’intersezione e all’interno delle località a circa 50 m da essa.95
 Art. 39
 
 Intersezione con strada senza precedenza
@@ -1380,7 +1384,7 @@ tavola complementare «Lunghezza del tratto» (5.03).
 collocato dove il conducente si accorgerebbe per tempo che i veicoli provenienti da
 destra non beneficiano della precedenza, ad esempio, per la presenza di un segnale di
 «Stop» (3.01) oppure «Dare precedenza» (3.02), di una linea di arresto (6.10) o di
-una linea di attesa (6.13).95
+una linea di attesa (6.13).96
 Art. 40
 
 Intersezione con precedenza da destra
@@ -1388,13 +1392,13 @@ Intersezione con precedenza da destra
 1 Il segnale «Intersezione con precedenza da destra» (3.06) annuncia, sulle strade
 
 secondarie, una intersezione dove vale la precedenza da destra prevista dalla legge
-(art. 36 cpv. 2 LCStr96).
+(art. 36 cpv. 2 LCStr97).
 2 Il segnale «Intersezione con precedenza da destra» è collocato soltanto:
 
-93
 94
 95
 96
+97
 
 a.
 
@@ -1447,7 +1451,7 @@ colante nella direzione della freccia bianca ch’egli può continuare a circola
 carreggiata si restringe, e che i veicoli aventi le ruote disposte in senso trasversale
 devono attendere che egli sia passato. Se questi veicoli si sono già immessi nel resti
 restringimento stradale, spetta a lui di attendere.
-Art. 4397
+Art. 4398
 
 Capitolo 5: Segnali di indicazione
 Capo 1: Segnali indicanti norme di comportamento
@@ -1470,7 +1474,7 @@ del tronco cui si riferisce l’indicazione, sarà iscritta sulla tavola complem
 
 di distanza» (5.01), prima del tratto cui si riferisce l’indicazione, nel seguente modo:
 
-97
+98
 
 22
 
@@ -1498,7 +1502,7 @@ Segnalazione di strade particolari
 
 1 I segnali «Autostrada» (4.01) e «Semiautostrada» (4.03) designano le strade riser-
 
-vate alla circolazione dei veicoli a motore (art. 1 cpv. 3 ONC98) sulle quali sono
+vate alla circolazione dei veicoli a motore (art. 1 cpv. 3 ONC99) sulle quali sono
 applicabili le norme speciali previste per la circolazione sulle autostrade e semiautostrade (art. 35 e 36 ONC); questi segnali sopprimono tutte le restrizioni segnalate in
 precedenza. I segnali «Fine dell’autostrada» (4.02) e «Fine della semiautostrada»
 (4.04) indicano che le norme generali della circolazione sono di nuovo applicabili.
@@ -1508,28 +1512,28 @@ Per il collocamento dei segnali si applica l’articolo 85.
 ducenti devono osservare, quando è difficile di incrociare o di sorpassare, i segni e le
 indicazioni date dal conducente di veicoli pubblici del servizio di linea (art. 38 cpv. 3
 ONC). Il segnale «Fine della strada postale di montagna» (4.06) è collocato dove
-cessa questo obbligo. ...99
+cessa questo obbligo. ...100
 3 Il segnale «Galleria» (4.07) designa un tratto di strada che passa attraverso una
 
 galleria sul quale sono applicabili le norme speciali per la circolazione nelle gallerie
-(art. 39 ONC e art. 13 cpv. 3 SDR100). Il segnale è collocato all’entrata della galleria
+(art. 39 ONC e art. 13 cpv. 3 SDR101). Il segnale è collocato all’entrata della galleria
 e, a titolo complementare, come presegnale (art. 44 cpv. 3). Sulle autostrade e
 semiautostrade, il segnale posto all’entrata della galleria riporta il nome della galleria
-stessa.101
+stessa.102
 Art. 46
 
 Senso unico, strada senza uscita, zona di protezione delle acque
 
 1 Il segnale «Senso unico» (4.08) designa le strade che possono essere percorse
 
-soltanto nella direzione indicata (art. 37 ONC102). All’altra estremità della strada è
-collocato il segnale «Divieto di accesso» (2.02).103
+soltanto nella direzione indicata (art. 37 ONC103). All’altra estremità della strada è
+collocato il segnale «Divieto di accesso» (2.02).104
 2 Il segnale «Senso unico con circolazione limitata in senso inverso» designa le
 
 strade a senso unico sulle quali è ammessa una circolazione limitata in senso inverso;
 un simbolo appropriato o una scritta corrispondente indica il genere di circolazione
 in senso inverso (ad es. «Senso unico con circolazione di ciclisti in senso inverso»;
-4.08.1).104
+4.08.1).105
 3 Il segnale «Strada senza uscita» (4.09) designa le strade a fondo chiuso.
 4 Il segnale «Zona di protezione delle acque» (4.10) designa una regione nella quale
 
@@ -1537,20 +1541,20 @@ il conducente che trasporta un carico tale da poter inquinare le acque de ve mos
 particolarmente prudente. La lunghezza del tratto sul quale bisogna usare grande
 prudenza è annunciato sulla tavola complementare «Lunghezza del tratto» (5.03).
 
-98
 99
 100
 101
+102
 
 RS 741.11
 Ultimo per. abrogato dal n. I dell’O del 12 feb. 1992 (RU 1992 514).
 RS 741.621
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-102 RS 741.11
-103 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
+103 RS 741.11
+104 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-104 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+105 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 23
@@ -1567,7 +1571,7 @@ Altri segnali indicanti norme di comportamento
 cazione di un passaggio pedonale (art. 77). È collocato sempre davanti ai passaggi
 pedonali fuori delle località nonché davanti ai passaggi pedonali inaspettati o difficilmente visibili all’interno delle località. È sufficiente un unico segnale visibile da
 entrambe le direzioni di marcia sull’isola spartitraffico per strade che ne sono dotate
-nonché al margine della carreggiata per strade secondarie strette. Per la presegnalazione con il segnale «Pedoni» (1.22) è applicabile l’articolo 11.105
+nonché al margine della carreggiata per strade secondarie strette. Per la presegnalazione con il segnale «Pedoni» (1.22) è applicabile l’articolo 11.106
 2 I segnali «sottopassaggio pedonale» (4.12) e «Cavalcavia pedonale» (4.13) sono
 
 collocati prima di sottopassaggi o cavalcavia che i pedoni devono percorrere (art. 47
@@ -1590,7 +1594,7 @@ complementare, come presegnale (art. 44 cpv. 3).
 6 Il segnale «Uscita di scampo» (4.24) indica una corsia demarcata in rossobianco
 
 seguita da un letto di ghiaia sul quale i conducenti, in caso di avaria dei freni,
-possono far fermare il veicolo.106
+possono far fermare il veicolo.107
 Art. 48
 
 Parcheggio
@@ -1598,22 +1602,22 @@ Parcheggio
 1 Il segnale «Parcheggio» (4.17) indica le aree destinate al parcheggio. Le prescri-
 
 zioni relative alla durata del parcheggio e al diritto di utilizzare l’area nonché il
-regolamento interno del parcheggio possono figurare su un cartello complementare.107
+regolamento interno del parcheggio possono figurare su un cartello complementare.108
 2 I segnali «Parcheggio con disco» (4.18) e «Fine del parcheggio con disco» (4.19)
 
 indicano l’inizio e la fine di un’area di circolazione in cui i conducenti di autoveicoli
 devono utilizzare un disco per il parcheggio conformemente all’allegato 3 numero 1.
-Il segnale «Parcheggio con disco» ha il seguente significato:108
+Il segnale «Parcheggio con disco» ha il seguente significato:109
 
-105
 106
 107
+108
 
 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 Introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 438).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-108 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+109 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 24
@@ -1622,7 +1626,7 @@ Segnaletica stradale – O
 
 741.21
 
-a.109 Senza ulteriore indicazione di una limitazione temporale (zona blu): durante i
+a.110 Senza ulteriore indicazione di una limitazione temporale (zona blu): durante i
 giorni feriali per i veicoli il tempo di parcheggio limitato vale dalle ore 08.00
 alle 19.00 . Se la limitazione è valevole pure la domenica e i giorni festivi,
 bisogna indicarlo su una tavola complementare. Il disco secondo l’allegato 3
@@ -1631,19 +1635,19 @@ b.
 
 Con ulteriore indicazione di una limitazione temporale: i veicoli possono
 essere posteggiati al massimo durante il periodo indicato sulla tavola complementare; la limitazione temporale del parcheggio deve essere di almeno
-mezz’ora.110
+mezz’ora.111
 
-3 ...111
+3 ...112
 4 Il conducente che parcheggia l’autoveicolo in un’area di circolazione segnalata
 
 conformemente al capoverso 2 deve posizionare la freccia del disco sulla lineetta
 susseguente l’ora effettiva d’arrivo e mettere il disco in maniera ben visibile dietro il
-parabrezza. Le indicazioni del disco non devono essere modificate prima della partenza del veicolo.112
-5 ...113
+parabrezza. Le indicazioni del disco non devono essere modificate prima della partenza del veicolo.113
+5 ...114
 6 Il segnale «Parcheggio contro pagamento» (4.20) indica i luoghi dove gli autovei-
 
 coli possono essere parcheggiati solo contro il pagamento di una tassa e secondo le
-prescrizioni indicate sui parchimetri.114
+prescrizioni indicate sui parchimetri.115
 7 L’indicazione «Parchimetro collettivo» figurante su una tavola complementare fis-
 
 sata al segnale «Parcheggio contro pagamento» (4.20) indica che un parchimetro è
@@ -1662,12 +1666,12 @@ parchimetro, di versare nuovamente una tassa prima della fine del tempo autorizz
 simboli dei segnali «Parcheggio con disco» (4.18), «Parcheggio contro pagamento»
 (4.20) nonché «Distanza e direzione di un parcheggio» (4.22) possono essere completati dall’immagine di un tetto stilizzato, conformemente al segnale «Parcheggio
 coperto», quando l’area di parcheggio è coperta. I simboli dei segnali «Parcheggio
-109
 110
 111
 112
 113
 114
+115
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
@@ -1689,18 +1693,18 @@ Circolazione stradale
 con disco» (4.18), «Parcheggio contro pagamento» (4.20), «Distanza e direzione di
 un parcheggio» (4.22), «Parcheggio con collegamento a un mezzo di trasporto pubblico» (4.25) nonché l’indicatore di direzione «Parcheggio con collegamento a un
 mezzo di trasporto pubblico» (4.46.1) possono essere completati dall’immagine di un
-tetto stilizzato, conformemente al segnale «Parcheggio coperto», se l’area di parcheggio è coperta.115
+tetto stilizzato, conformemente al segnale «Parcheggio coperto», se l’area di parcheggio è coperta.116
 10 Al posto di autoveicoli possono essere posteggiati, sui posti di parcheggio segnalati conformemente ai capoversi 2 e 6, anche altri veicoli a motore con ruote disposte
 simmetricamente, motoveicoli con carrozzino laterale e altri veicoli di dimensioni
 simili, a condizione che il disco sia applicato in maniera ben visibile oppure che la
-tassa di parcheggio sia stata pagata.116
+tassa di parcheggio sia stata pagata.117
 11 Se un’area è destinata al parcheggio di determinate categorie di veicoli, il simbolo
 corrispondente di questi veicoli è aggiunto nel campo blu del segnale di parcheggio o
-su una tavola complementare.117
+su una tavola complementare.118
 12 Il segnale «Parcheggio con collegamento a un mezzo di trasporto pubblico» (4.25)
 indica parcheggi destinati in particolare a conducenti che desiderano utilizzare in
 seguito un mezzo di trasporto pubblico. Il tipo del mezzo di trasporto può essere
-indicato con parole o simboli.118
+indicato con parole o simboli.119
 
 Capo 2: Indicazione della direzione
 Art. 49
@@ -1719,17 +1723,17 @@ ortografie, se la minoranza linguistica rappresenta almeno il 30 per cento degli
 zione indicano in primo luogo delle località; se necessario, possono indicare destinazioni locali importanti (ad es. stazione, centro, ospedale). L’articolo 54 capoverso 4 è
 applicabile agli indicatori di direzione «Aziende» e il capoverso 9 dello stesso articolo alla segnaletica turistica e agli indicatori di direzione per gli alberghi. I simboli,
 con relativo significato, utilizzati per gli indicatori di direzione sono elencati
-nell’allegato 2 numero 5.119
+nell’allegato 2 numero 5.120
 
-115
 116
+117
 
 Per. 2 introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 Introdotto dal n. I dell’O del 25 gen. 1989 (RU 1989 438). Nuovo testo giusta il
 n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998 (RU 1998 1440).
-117 Introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 438).
-118 Introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
-119 Per. introdotto dal n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
+118 Introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 438).
+119 Introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
+120 Per. introdotto dal n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
 
 26
@@ -1744,7 +1748,7 @@ agli indicatori di direzione avanzati e ai cartelli di preselezione collocati su
 4 Gli indicatori di direzione, gli indicatori di direzione avanzati e i cartelli di prese-
 
 lezione delle autostrade e semiautostrade possono indicare soltanto località fissate
-dal DATEC120.121
+dal DATEC121.122
 Art. 50
 
 Cartelli di località
@@ -1785,12 +1789,12 @@ Indicatori di direzione
 la strada che conduce alle autostrade e alle semiautostrade («Indicatore di direzione
 per le autostrade e semiautostrade»; 4.31). Gli indicatori di direzione con iscrizione
 di color bianco su fondo blu indicano che il luogo di destinazione annunciato può
-120
+121
 
 Competenza trasferita dal DFGP al DATEC giusta il n. I dell’O del 1° apr. 1998, in
 vigore dal 1° giu. 1998 (RU 1998 1440). Di questa modifica è stato tenuto conto in tutto
 il presente testo.
-121 Introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
+122 Introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 
 27
 
@@ -1808,7 +1812,7 @@ soprattutto su strade secondarie («Indicatore di direzione per le strade second
 dell’indicatore; tuttavia, ogni braccio dell’indicatore non può avere più di tre righe.
 3 I relativi simboli, secondo l’allegato 2 numero 5, possono essere aggiunti al nome
 
-delle località che dispongono di un aeroporto civile, di una stazione di carico ferroviario o di trasbordo su traghetto.122
+delle località che dispongono di un aeroporto civile, di una stazione di carico ferroviario o di trasbordo su traghetto.123
 4 Se una regione è servita soltanto da un’autostrada o semiautostrada, oppure da una
 
 autostrada di circonvallazione, gli indicatori di direzione per le autostrade e semiautostrade possono essere sostituiti, dove le strade di svincolo formano una intersezione con strade secondarie, con indicatori di direzione su fondo verde portanti il
@@ -1818,7 +1822,7 @@ ma senza luogo di destinazione.
 
 a forma di tabella» (4.35). Alle intersezioni, può essere fissato al di sopra della carreggiata e combinato specialmente con una istallazione di segnali luminosi. Per
 quanto concerne i colori del fondo dei singoli segnali, è applicabile il capoverso 1.
-6 ...123
+6 ...124
 
 Art. 52
 
@@ -1842,11 +1846,11 @@ preselezione.
 
 meno di 300 m le une dalle altre.
 
-122
+123
 
 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
-123 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
+124 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 
 28
 
@@ -1857,7 +1861,7 @@ Segnaletica stradale – O
 4 La direzione della strada è rappresentata da tratti corrispondenti al tracciato della
 
 carreggiata dopo un’intersezione. Prima delle aree con percorso rotatorio obbligato
-può essere usato l’«Indicatore di direzione avanzato presso aree con percorso rotatorio obbligato» (4.54).124
+può essere usato l’«Indicatore di direzione avanzato presso aree con percorso rotatorio obbligato» (4.54).125
 5 L’«Indicatore di direzione avanzato con ripartizione delle corsie su strada princi-
 
 pale» (4.38) o l’«Indicatore di direzione avanzato con ripartizione delle corsie su
@@ -1869,7 +1873,7 @@ del peso) riproducendo il segnale di prescrizione corrispondente («Indicatore d
 7 Il simbolo che figura sul segnale «Velivoli» (1.28) può essere aggiunto al nome
 
 della località che dispone di un aeroporto civile.
-8 ...125
+8 ...126
 
 Art. 53
 
@@ -1884,7 +1888,7 @@ strada secondaria»; 4.42). La freccia diretta verso il basso indica la metà de
 Le disposizioni che reggono gli indicatori di direzione avanzati (art. 52 cpv. 1) sono
 applicabili al colore del campo, quelle dell’articolo 56 al modo di apporre i numeri
 delle strade principali e delle strade europee di grande transito.
-2 ...126
+2 ...127
 
 Art. 54
 
@@ -1893,15 +1897,15 @@ avanzati
 
 1 L’«Indicatore di direzione per determinate categorie di veicoli» (4.45) indica la
 direzione che dovrebbero prendere i veicoli rappresentati mediante simboli (ad es.
-indicatore di direzione per autocarri). L’ «Indicatore avanzato di direzione per determinate categorie di veicoli» (4.23) è collocato, se necessario, come segnale avanzato.127
+indicatore di direzione per autocarri). L’ «Indicatore avanzato di direzione per determinate categorie di veicoli» (4.23) è collocato, se necessario, come segnale avanzato.128
 2 L’indicazione di direzione «Parcheggio» (4.46) indica la direzione dove è ubicata
 
 un’area di parcheggio. Se questa è riservata a certe categorie di veicoli, è aggiunto
 all’indicatore di direzione il simbolo corrispondente di tali veicoli.
-124
 125
 126
 127
+128
 
 Per. 2 introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
@@ -1917,7 +1921,7 @@ Circolazione stradale
 
 2bis L’indicatore di direzione «Parcheggio con collegamento a un mezzo di trasporto
 pubblico» (4.46.1) indica la direzione verso un tale parcheggio. Il tipo del mezzo di
-trasporto può essere indicato con parole o simboli.128
+trasporto può essere indicato con parole o simboli.129
 3 Gli indicatori di direzione «Campeggio» (4.47) e «Terreno per veicoli abitabili»
 
 (4.48) indicano la direzione delle aree riservate alle tende o alle roulottes da campeggio; se ne è il caso, i simboli di questi due indicatori possono essere riprodotti su
@@ -1927,11 +1931,11 @@ un cartello.
 aziende industriali, artigianali, commerciali, esposizioni, ecc. Indica la via da seguire
 per giungere a luoghi di destinazione spesso cercati e difficili da trovare senza indicatore di direzione, e situati fuori delle strade di grande transito (art. 110 cpv. 1) o
 delle strade secondarie importanti.
-5 ...129
+5 ...130
 6 Se è vietato di svoltare a sinistra alla prossima intersezione, il cartello «Guida del
 
 traffico» (4.52) indica al conducente il percorso da seguire per poter giungere a sinistra.
-7 ...130
+7 ...131
 8 Il cartello «Strada laterale che implica un pericolo o una restrizione» (4.55), sul
 
 quale figura un segnale di pericolo o una prescrizione appropriata alle circostanze,
@@ -1941,7 +1945,7 @@ circolazione.
 9 Il DATEC emana istruzioni concernenti la segnaletica turistica e gli indicatori di
 
 direzione per alberghi.
-Art. 54a131
+Art. 54a132
 
 Indicatori di direzione per velocipedi e mezzi simili a veicoli
 
@@ -1957,10 +1961,10 @@ situazione, si prestano particolarmente ai velocipedi e ai mezzi simili a veicol
 che si prestano particolarmente alle biciclette da montagna e obbligano i loro utilizzatori ad avere particolare riguardo per i pedoni; dove la sicurezza lo esige, i ciclisti
 devono usare l’avvisatore e, se necessario, fermarsi.
 
-128
 129
 130
 131
+132
 
 30
 
@@ -1995,7 +1999,7 @@ in un unico campo, informazioni complementari come numero e denominazione del pe
 7 Al termine di un percorso per velocipedi, mountain-bike o mezzi simili a veicoli
 
 può essere posto il corrispondente cartello di fine percorso (4.51.4).
-Art. 55132
+Art. 55133
 
 Indicatore di deviazioni
 
@@ -2010,25 +2014,25 @@ sui tratti in cui la circolazione è deviata; se si tratta di deviazioni corte s
 3 I luoghi di destinazione raggiungibili passando per la deviazione possono essere
 
 annunciati con lettere nere su fondo arancione su tutti i cartelli che servono a indicare la direzione.
-Art. 56133
+Art. 56134
 
-Numerazione delle strade, raccordi e ramificazioni134
+Numerazione delle strade, raccordi e ramificazioni135
 
 1 Le «Tavolette numerate per le strade europee» (4.56) presentano una «E» bianca e
 
 un numero di colore bianco su fondo verde; esse indicano tratti della rete delle strade
 europee di grande transito. I numeri sono retti dall’ordinanza del 18 dicembre
-1991135 concernente le strade di grande transito; presentano l’aspetto e sono collocati
+1991136 concernente le strade di grande transito; presentano l’aspetto e sono collocati
 secondo le istruzioni del DATEC.
 
-132
+133
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-133 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
-134 Nuovo testo giusta il n. I dell’O del 28 set. 2001, in vigore dal 1° gen. 2002
+134 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
+135 Nuovo testo giusta il n. I dell’O del 28 set. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2719).
-135 RS 741.272
+136 RS 741.272
 
 31
 
@@ -2039,7 +2043,7 @@ Circolazione stradale
 2 Le «Tavolette numerate per le autostrade e le semiautostrade» (4.58) presentano un
 
 numero di colore bianco su sfondo rosso; esse indicano la rete delle autostrade e
-delle semiautostrade. Il DATEC fissa la rete di base ed emana le istruzioni concernenti l’aspetto e il collocamento delle tavolette numerate.136
+delle semiautostrade. Il DATEC fissa la rete di base ed emana le istruzioni concernenti l’aspetto e il collocamento delle tavolette numerate.137
 3 Le «Tavolette numerate per le strade principali» (4.57) presentano un numero di
 
 colore bianco su fondo blu; esse indicano le strade principali più importanti. I numeri
@@ -2049,7 +2053,7 @@ transito; presentano l’aspetto e sono collocati secondo le istruzioni del DATE
 
 zioni» (4.59.1) presentano un simbolo nero e un numero di colore nero su fondo
 bianco; esse indicano i raccordi rispettivamente le ramificazioni su autostrade e
-semiautostrade. Il DATEC fissa i numeri d’intesa con i Cantoni ed emana le istruzioni concernenti l’aspetto e il collocamento delle tavolette numerate. 137
+semiautostrade. Il DATEC fissa i numeri d’intesa con i Cantoni ed emana le istruzioni concernenti l’aspetto e il collocamento delle tavolette numerate. 138
 
 Capo 3: Informazioni
 Art. 57
@@ -2092,11 +2096,11 @@ adopera il segnale «Preavviso sullo stato delle strade» (4.76).
 conto; il segnale «Preavviso sullo stato delle strade» si trova sulle strade di accesso
 che portano a tali tratti, al più tardi prima dell’ultima possibilità di deviazione.
 
-136
+137
 
 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
-137 Introdotto dal n. I dell’O del 28 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2719).
+138 Introdotto dal n. I dell’O del 28 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2719).
 
 32
 
@@ -2142,7 +2146,7 @@ Disposizioni delle corsie
 ed eventualmente la diminuzione o l’aumento di tale numero di corsie. Le frecce
 nere indicano le corsie; il fondo del cartello è bianco. Se una segnalazione è di breve
 durata, il simbolo del segnale 4.77 può figurare su un segnale triangolare pieghevole
-bianco.138
+bianco.139
 2 Se una prescrizione o l’annuncio di un pericolo è valevole soltanto per certe corsie,
 
 il relativo segnale è riprodotto nel mezzo della freccia che rappresenta la corsia in
@@ -2150,20 +2154,20 @@ questione («Disposizione delle corsie con restrizioni»; 4.77.1). Se il segnale
 3 L’articolo 89 capoverso 2 si applica per il collocamento del segnale «Disposizione
 
 delle corsie» sulle autostrade e semiautostrade.
-Art. 60139
-Art. 61140
+Art. 60140
+Art. 61141
 
 Informazione sui limiti generali di velocità
 
 Il segnale «Informazione sui limiti generali di velocità» (4.93) informa i conducenti
 in prossimità dei valichi doganali sui limiti generali di velocità vigenti in Svizzera.
 
-138
+139
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-139 Abrogato dal n. I dell’O del 25 gen. 1989 (RU 1989 438).
-140 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+140 Abrogato dal n. I dell’O del 25 gen. 1989 (RU 1989 438).
+141 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 33
@@ -2181,7 +2185,7 @@ Indicazioni diverse
 (4.84), «Albergo-motel» (4.85), «Ristorante» (4.86), «Bar» (4.87), «Informazioni»
 (4.88), «Ostello» (4.89), «Bollettino radio sulle condizioni del traffico» (4.90),
 «Funzioni religiose» (4.91) e «Estintore» (4.92) indicano le prestazioni dei servizi, le
-installazioni o gli edifici corrispondenti.141
+installazioni o gli edifici corrispondenti.142
 2 I simboli dei segnali «Campeggio» e «Terreno per veicoli abitabili» possono figu-
 
 rare nei campi interni bianchi di un cartello.
@@ -2196,7 +2200,7 @@ edifici corrispondenti; il nome degli esercizi non deve figurare su questi segna
 
 programma nazionale e la frequenza sulla quale il conducente può ricevere, per
 radio, informazioni sul traffico stradale. Sulle strade che non sono autostrade o semiautostrade (art. 89 cpv. 3) il segnale può essere collocato unicamente dove cambia la
-gamma di frequenze.142
+gamma di frequenze.143
 6 L’articolo 89 capoversi 1 e 3 si applica al collocamento dei segnali sulle autostrade
 
 e semiautostrade.
@@ -2205,7 +2209,7 @@ e semiautostrade.
 indica l’uscita di sicurezza più vicina; nelle gallerie viene collocato sulla parete
 almeno ogni 50 m ad un’altezza compresa fra 1 m e 1,5 m rispetto alla carreggiata. Il
 segnale «Uscita di sicurezza» (4.95) indica l’ubicazione di un’uscita di sicurezza e
-viene collocato nelle sue immediate vicinanze.143
+viene collocato nelle sue immediate vicinanze.144
 
 Capitolo 6: Informazioni complementari concernenti i segnali
 Art. 63
@@ -2217,13 +2221,13 @@ Principi
 complementare di forma rettangolare. Il fondo è bianco, le iscrizioni e gli eventuali
 simboli sono neri. Se si tratta di segnali a matrice il fondo può essere nero e il sim-
 
-141
+142
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-142 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
+143 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-143 Introdotto dal n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+144 Introdotto dal n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 34
@@ -2233,13 +2237,13 @@ Segnaletica stradale – O
 741.21
 
 bolo bianco. Di regola le tavole complementari sono collocate sotto i segnali; è
-riservato l’articolo 101 capoverso 7.144
+riservato l’articolo 101 capoverso 7.145
 2 Se si tratta di segnali d’indicazione (capitolo 5) con fondo blu, le informazioni
 complementari (ad es. sulla distanza o sulla direzione) vengono date se necessario
 con caratteri di color bianco o con un simbolo bianco.
 3 Le indicazioni su una tavola o un cartello complementare sono imperative come i
 
-segnali...145.
+segnali...146.
 Art. 64
 
 Tavole e cartelli complementari di uso generale
@@ -2284,14 +2288,14 @@ recante un simbolo o una relativa iscrizione significa che il segnale, cui essa
 
 b.
 
-recante la parola «eccettuato» o «permesso» in collegamento con un’iscrizione o un simbolo significa che il segnale, cui essa è aggiunta, non si applica al relativo genere di circolazione.146
+recante la parola «eccettuato» o «permesso» in collegamento con un’iscrizione o un simbolo significa che il segnale, cui essa è aggiunta, non si applica al relativo genere di circolazione.147
 
-144
+145
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-145 Per. abrogato dal n. I dell’O del 1° apr. 1998 (RU 1998 1440).
-146 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
+146 Per. abrogato dal n. I dell’O del 1° apr. 1998 (RU 1998 1440).
+147 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
 
 35
@@ -2305,7 +2309,7 @@ Circolazione stradale
 velocipedi e di ciclomotori con motore spento.
 7 Simboli, con relativo significato, utilizzabili su tavole complementari sono elencati
 
-nell’allegato 2 numero 5.147
+nell’allegato 2 numero 5.148
 Art. 65
 
 Tavole e cartelli complementari per certi segnali
@@ -2313,7 +2317,7 @@ Tavole e cartelli complementari per certi segnali
 1 Aggiunta ai segnali di «Stop» (3.01), «Dare precedenza» (3.02) nonché «Strada
 
 principale» (3.03), la tavola complementare «Direzione della strada principale»
-(5.09) indica il tracciato di una strada principale che cambia direzione.148 Insieme
+(5.09) indica il tracciato di una strada principale che cambia direzione.149 Insieme
 con i segnali di «Stop» e «Dare precedenza» essa annuncia al conducente circolante
 su una strada la cui precedenza è soppressa ch’egli deve dare la precedenza ai veicoli
 circolanti sulla strada principale o a quelli che la lasciano. La striscia larga rappresenta la strada principale.
@@ -2324,7 +2328,7 @@ ciate mediante la tavola complementare «Deroghe al divieto di fermata» (5.10) 
 3 Aggiunta ai segnali «Barriere» (1.15) e «Passaggio a livello senza barriere» (1.16)
 
 la tavola complementare «Luce lampeggiante» (5.12) designa i passaggi a livello con
-segnali a luci lampeggianti.149
+segnali a luci lampeggianti.150
 4 Il cartello complementare «Carreggiata gelata» (5.13) avverte i conducenti che la
 
 carreggiata è gelata o ricoperta di neve gelata. È applicato specialmente al segnale
@@ -2335,7 +2339,7 @@ contare su neve gelata o formazione di ghiaccio.
 segnale «Parcheggio» (4.17) presso i posti in questione il cartello complementare
 «Invalidi» (5.14); è autorizzato a parcheggiare soltanto chi è disabile o chi accompagna una persona disabile. Il «Contrassegno di parcheggio per persone disabili» (all. 3
 n. 2) deve essere collocato in maniera ben visibile dietro il parabrezza. Se necessario,
-il cartello complementare 5.14 si applica anche al segnale «Ubicazione di un passaggio pedonale» (4.11) in vicinanza di ospedali, di case di cura e simili.150
+il cartello complementare 5.14 si applica anche al segnale «Ubicazione di un passaggio pedonale» (4.11) in vicinanza di ospedali, di case di cura e simili.151
 6 Aggiunta al segnale «Strada stretta» (1.07), la tavola complementare «Larghezza
 
 della carreggiata» (5.15) indica la larghezza della carreggiata nel punto più stretto.
@@ -2344,15 +2348,15 @@ della carreggiata» (5.15) indica la larghezza della carreggiata nel punto più 
 «Altri pericoli» (1.30) mette il conducente in guardia da rumori inattesi cagionati da
 spari di artiglieria.
 
-147
 148
+149
 
 Introdotto dal n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998 (RU 1998 1440).
 Nuovo testo giusta il n. II 5 dell’all. all’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
-149 Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore dal 14 dic. 2003
+150 Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore dal 14 dic. 2003
 (RU 2003 4289).
-150 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+151 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 36
@@ -2369,21 +2373,21 @@ permesso». Il marciapiede può essere utilizzato da conducenti di velocipedi e
 di ciclomotori con motore spento. In tal caso sono valevoli le disposizioni concernenti le strade destinate contemporaneamente a due categorie di utenti secondo
 l’articolo 33 capoverso 4. La fine dell’autorizzazione può essere segnalata applicanpermesso» attraversato da tre
 do il segnale 2.61 con il cartello complementare «
-strisce nere diagonali da sinistra in basso a destra in alto.151
+strisce nere diagonali da sinistra in basso a destra in alto.152
 9 Il cartello complementare «Sdoganamento con dichiarazione a vista» (5.54) appli-
 
 cato al segnale «Divieto generale di circolazione nelle due direzioni» (2.01) indica
 che tale carreggiata può essere utilizzata soltanto da conducenti con dichiarazione a
-vista.152
+vista.153
 10 Se è aggiunta al segnale «Divieto di circolazione per gli autocarri» (2.07), la
 tavola complementare recante la parola «eccettuato» e il simbolo «Traffico S» (5.55)
 indica che tali veicoli o combinazioni di veicoli, muniti davanti e dietro di un segnale
-speciale giusta l’allegato 4 OETV153, sono esclusi dal divieto segnalato.154
+speciale giusta l’allegato 4 OETV154, sono esclusi dal divieto segnalato.155
 11 Il simbolo «Ospedale con pronto soccorso» (5.56) applicato a un indicatore di
-direzione indica un ospedale dotato di pronto soccorso aperto 24 ore su 24.155
+direzione indica un ospedale dotato di pronto soccorso aperto 24 ore su 24.156
 12 Il cartello complementare con il simbolo «Telefono d’emergenza» (5.57) o con il
 simbolo «Estintore» (5.58) applicato al segnale «Posto di fermata per veicoli in
-panna» (4.16) indica che il posto di fermata è equipaggiato in modo corrispondente.156
+panna» (4.16) indica che il posto di fermata è equipaggiato in modo corrispondente.157
 
 Capitolo 7: Segni e istruzioni della polizia
 Art. 66
@@ -2395,12 +2399,12 @@ Genere e significato dei segni
 l’agente faccia loro segnali manuali, eccetto se si trovano in una colonna in movimento che l’agente non ferma. I segnali manuali significano:
 a.
 
-151
 152
 153
 154
 155
 156
+157
 
 Un braccio alzato verticalmente:
 – Fermata prima dell’intersezione per i conducenti provenienti da tutte le
@@ -2453,10 +2457,10 @@ con luce bianca o gialla.
 trolli della circolazione). La fermata è ordinata, di notte o quando le condizioni
 atmosferiche lo esigono, mediante un bastone o una paletta con luce rossa. Gli stessi
 mezzi possono essere utilizzati per invitare i conducenti a proseguire. La paletta può
-portare l’iscrizione «Polizia».157
+portare l’iscrizione «Polizia».158
 5 La fermata può essere inoltre ordinata:
 
-a.158 dalle pattuglie scolastiche e dagli appositi servizi delle fabbriche nonché dai
+a.159 dalle pattuglie scolastiche e dagli appositi servizi delle fabbriche nonché dai
 cadetti, incaricati di regolare la circolazione, per mezzo di una paletta riflettente avente la forma e l’aspetto del segnale «Divieto generale di circolazione nelle due direzioni» (2.10) e, di notte o se le condizioni atmosferiche lo
 esigono, per mezzo di un bastone o una paletta con luce rossa;
 b.
@@ -2468,7 +2472,7 @@ c.
 
 dal personale dei cantieri di costruzione delle strade, per mezzo di una paletta
 riflettente dalla forma e dall’aspetto dei segnali «Divieto di accesso» (2.02) o
-«Divieto generale di circolazione nelle due direzioni» (2.01)159 oppure per
+«Divieto generale di circolazione nelle due direzioni» (2.01)160 oppure per
 mezzo di una bandierina rossa o rossa e bianca. L’articolo 80 capoverso 4 si
 applica alle palette a due facce adoperate presso i cantieri.
 
@@ -2479,13 +2483,13 @@ Obbligo di rispettare i segni e le istruzioni
 1 Per il comportamento sulla strada, hanno carattere obbligatorio i segni e le istru-
 
 zioni dati:
-157
+158
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-158 Nuovo testo giusta il n. I dell’O del 12 feb. 1992, in vigore dal 15 mar. 1992
+159 Nuovo testo giusta il n. I dell’O del 12 feb. 1992, in vigore dal 15 mar. 1992
 (RU 1992 514).
-159 RU 1980 447
+160 RU 1980 447
 
 38
 
@@ -2497,7 +2501,7 @@ a.
 
 dagli agenti di polizia e della polizia ausiliaria in uniforme;
 
-b.160 dagli organi militari incaricati di regolare la circolazione e dai membri in
+b.161 dagli organi militari incaricati di regolare la circolazione e dai membri in
 uniforme del servizio antincendio e della protezione civile;
 c.
 
@@ -2508,7 +2512,7 @@ d.
 
 dal personale dei cantieri di costruzione delle strade;
 
-e.161 dai funzionari doganali nei posti di dogana e dai controllori doganali in prossimità del confine;
+e.162 dai funzionari doganali nei posti di dogana e dai controllori doganali in prossimità del confine;
 f.
 
 dal personale d’esercizio presso i binari ferroviari;
@@ -2516,10 +2520,10 @@ dal personale d’esercizio presso i binari ferroviari;
 g.
 
 dai conducenti dei veicoli pubblici in servizio di linea sulle strade postali di
-montagna (art. 38 cpv. 3 ONC162);
+montagna (art. 38 cpv. 3 ONC163);
 
-h.163 dai membri di servizi della circolazione privati impiegati nell’ambito di
-manifestazioni, quando portano i segni distintivi della loro funzione.
+h.164 dai membri dei servizi della circolazione privati, quando portano i segni
+distintivi della loro funzione.
 2 I segnali e le istruzioni di altre persone devono essere rispettati se sono dati per
 
 evitare un pericolo o per regolare una difficile situazione del traffico.
@@ -2528,7 +2532,7 @@ evitare un pericolo o per regolare una difficile situazione del traffico.
 far regolare la circolazione dai pattugliatori scolastici, dal personale di
 un’azienda o dai cadetti (cpv. 1 lett. c) nonché da servizi della circolazione privati
 (cpv. 1 lett. h) occorre il permesso dell’autorità cantonale di polizia. Questa dà gli
-ordini necessari; essa può delegare la sua competenza alle autorità locali di polizia.164
+ordini necessari; essa può delegare la sua competenza alle autorità locali di polizia.165
 
 Capitolo 8: Segnali luminosi
 Art. 68
@@ -2537,24 +2541,25 @@ Genere e significato dei segnali luminosi
 
 1 I segnali luminosi hanno la priorità sulle norme di precedenza generali, sui segnali
 
-di precedenza e sulle demarcazioni.165
+di precedenza e sulle demarcazioni.166
 1bis La luce rossa significa «Fermata». Se nella luce rossa appare una freccia con i
 contorni neri, l’ordine di fermarsi è valevole soltanto per la direzione indicata. La
-luce lampeggiante rossa è adoperata solo ai passaggi a livello (art. 93 cpv. 2).166
+luce lampeggiante rossa è adoperata solo ai passaggi a livello (art. 93 cpv. 2).167
 
-160
 161
 162
 163
 164
 165
 166
+167
 
 Nuovo testo giusta il n. IV dell’O del 7 apr. 1982 (RU 1982 531).
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
 RS 741.11
-Introdotta dal n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4495).
+Introdotta dal n. I dell’O del 17 ago. 2005 (RU 2005 4495). Nuovo testo giusta il n. I
+dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2105).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
@@ -2569,13 +2574,13 @@ Circolazione stradale
 
 2 La luce verde dà via libera. I veicoli che svoltano devono dare la precedenza al
 
-traffico in senso inverso (art. 36 cpv. 3 LCStr167) e ai pedoni o agli utenti di mezzi
-simili a veicoli sulla strada trasversale (art. 6 cpv. 2 ONC168).169
+traffico in senso inverso (art. 36 cpv. 3 LCStr168) e ai pedoni o agli utenti di mezzi
+simili a veicoli sulla strada trasversale (art. 6 cpv. 2 ONC169).170
 3 Le frecce verdi permettono la circolazione nella direzione indicata. Se nel contem-
 
 po lampeggia accanto ad esse una luce gialla, i veicoli che svoltano devono dare la
 precedenza al traffico in senso inverso (art. 36 cpv. 3 LCStr) e ai pedoni o agli utenti
-di mezzi simili a veicoli sulla carreggiata trasversale (art. 6 cpv. 2 ONC).170
+di mezzi simili a veicoli sulla carreggiata trasversale (art. 6 cpv. 2 ONC).171
 4 La luce gialla significa:
 
 a.
@@ -2599,10 +2604,10 @@ prudenza.
 alla carreggiata o alla zona dei binari soltanto se il simbolo verde è illuminato. Se
 esso incomincia a lampeggiare o se appare una luce gialla intermedia o subito la luce
 rossa, i pedoni devono allontanarsi immediatamente dalla carreggiata o dalla zona
-dei binari.171
+dei binari.172
 8 Le luci con il simbolo di un velocipede sono rivolte ai conducenti di velocipedi e di
 
-ciclomotori. Per il significato delle luci si applicano i capoversi 1 a 4.172
+ciclomotori. Per il significato delle luci si applicano i capoversi 1 a 4.173
 9 Le frecce nere che figurano sulle tavole complementari applicate sotto i segnali
 
 luminosi significano che questi sono valevoli soltanto nel senso indicato.
@@ -2619,19 +2624,19 @@ luce verde.
 sivamente ai conducenti dei veicoli pubblici del servizio di linea; per essi hanno
 forza obbligatoria.
 
-167
 168
 169
+170
 
 RS 741.01
 RS 741.11
 Nuovo testo del per. giusta il n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002
 (RU 2002 1935).
-170 Nuovo testo del per. giusta il n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002
+171 Nuovo testo del per. giusta il n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002
 (RU 2002 1935).
-171 Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore dal 14 dic. 2003
+172 Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore dal 14 dic. 2003
 (RU 2003 4289).
-172 Per. 2 introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
+173 Per. 2 introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 
 40
 
@@ -2644,7 +2649,7 @@ Segnaletica stradale – O
 neamente certe corsie alla circolazione, bisogna utilizzare il sistema seguente di
 segnali luminosi collocati al di sopra della carreggiata («Sistema di segnali luminosi
 per la chiusura temporanea delle corsie»; 2.65):
-a.173 le frecce verdi dirette verticalmente verso il basso significano che la circolazione è autorizzata sulle corsie da esse indicate; devono spegnersi non appena appaiono, nello stesso punto, sbarre rosse oblique in forma di croce o
+a.174 le frecce verdi dirette verticalmente verso il basso significano che la circolazione è autorizzata sulle corsie da esse indicate; devono spegnersi non appena appaiono, nello stesso punto, sbarre rosse oblique in forma di croce o
 frecce gialle lampeggianti;
 b.
 
@@ -2669,8 +2674,8 @@ a.
 
 in relazione con una freccia verde (art. 68 cpv. 3);
 
-b.174 nelle installazioni di segnali luminosi spente;
-c.175 presso cantieri;
+b.175 nelle installazioni di segnali luminosi spente;
+c.176 presso cantieri;
 d.
 
 davanti a ostacoli pericolosi sulla carreggiata;
@@ -2684,18 +2689,18 @@ f.
 ai bordi di autostrade nel caso di incidenti, di congestionamento del traffico,
 di nebbia, gelo e simili pericoli;
 
-g.176 ...
+g.177 ...
 2 La luce girevole gialla è vietata.
 
-173
+174
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-174 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
-(RU 1998 1440).
 175 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
-176 Abrogato dal n. I dell’O del 1° apr. 1998 (RU 1998 1440).
+176 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
+(RU 1998 1440).
+177 Abrogato dal n. I dell’O del 1° apr. 1998 (RU 1998 1440).
 
 41
 
@@ -2707,16 +2712,16 @@ Circolazione stradale
 
 segnali luminosi senza luci rosse e, eccetto ai passaggi a livello (art. 93), i segnali a
 luce lampeggiante. Le luci verdi, impiegate da sole, sono permesse soltanto come
-segnali di ripetizione.177
+segnali di ripetizione.178
 4 Le installazioni luminose con luci rosse e gialle, ma sprovviste di luci verdi, possono essere adoperate soltanto in casi speciali, segnatamente alle autorimesse del
 servizio antincendio, ai cantieri, ai capolinea dei veicoli pubblici in servizio di linea,
 agli aeroporti, all’entrata e all’interno delle gallerie e nei pressi di passaggi sulle
-rotaie.178
+rotaie.179
 4bis Le installazioni luminose con luci rosse e verdi, ma sprovviste di luci gialle,
 possono essere adoperate soltanto in casi speciali e solo in connessione con la
 gestione di rampe d’accesso ad autostrade e semiautostrade. La luce lampeggiante
 verde all’atto dell’inserimento dell’impianto significa che la luce sta per diventare
-rossa.179
+rossa.180
 5 Quando le luci sono collocate le une sopra le altre nell’istallazione di segnali lumi-
 
 nosi, la luce rossa si trova in alto, la luce verde in basso e l’eventuale luce gialla in
@@ -2729,7 +2734,7 @@ verde a destra e un’eventuale luce gialla nel mezzo. Le luci sono di forma rot
 
 possono essere di formato rettangolare. Le luci destinate ai ciclisti e ai ciclomotoristi
 presentano il simbolo di un velocipede (art. 68 cpv. 8) se sono visibili anche da conducenti di altri veicoli; in combinazione con luci destinate ai pedoni possono essere
-di formato rettangolare.180
+di formato rettangolare.181
 8 Solo luci bianche disposte in maniera particolare (art. 69 cpv. 2) possono essere
 
 utilizzate come segnali speciali destinati ai conducenti di veicoli pubblici del servizio
@@ -2746,17 +2751,17 @@ Ubicazione e esigenze tecniche
 
 a.
 
-177
+178
 
 ripetute al di sopra della rispettiva corsia, sul lato sinistro o dall’altra parte
 dell’intersezione;
 
 Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore dal 14 dic. 2003
 (RU 2003 4289).
-178 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+179 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-179 Introdotto dal n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4495).
-180 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
+180 Introdotto dal n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4495).
+181 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 
 42
 
@@ -2777,7 +2782,7 @@ d.
 in casi speciali, collocate due luci (ad es. nel caso di ferrovie sul proprio
 tracciato direttamente lungo la carreggiata) per un’unica corsia, per regolare
 diverse direzioni di marcia; la corsia deve avere una larghezza di almeno 4,5
-m e le luci devono poter essere attribuite in modo evidente al flusso di traffico.181
+m e le luci devono poter essere attribuite in modo evidente al flusso di traffico.182
 
 2 Il margine inferiore delle luci si trova:
 
@@ -2788,7 +2793,7 @@ al bordo della carreggiata a un’altezza di 2,35 m fino a 3,5 m; le luci destin
 b.
 
 al di sopra della carreggiata a un’altezza di 4,50 m fino a 5,50 m; in caso di
-linee di alimentazione dei mezzi pubblici può trovarsi a un’altezza superiore.182
+linee di alimentazione dei mezzi pubblici può trovarsi a un’altezza superiore.183
 
 3 I segnali luminosi devono impedire l’incontro dei veicoli provenienti da direzioni
 diverse, eccetto l’incontro di veicoli che svoltano a sinistra con veicoli provenienti in
@@ -2803,20 +2808,20 @@ correnti di veicoli ha a disposizione una corsia propria.
 
 – rosso e contemporaneamente giallo - verde; sono riservati gli articoli 68 capoverso 7, 69 capoverso 3, 70 capoversi 4 e 4bis. La luce rossa e la luce verde non possono
 essere accese insieme. La luce rossa e la luce gialla accese contemporaneamente
-devono spegnersi solo quando si accende quella verde.183
+devono spegnersi solo quando si accende quella verde.184
 6 Le installazioni di segnali luminosi possono essere dotate di dispositivi comple-
 
-mentari destinati a determinati utenti della strada (ad es. pulsanti per pedoni e ciclisti, dispositivi acustici e/o tattili per ciechi).184
+mentari destinati a determinati utenti della strada (ad es. pulsanti per pedoni e ciclisti, dispositivi acustici e/o tattili per ciechi).185
 
-181
+182
 
 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
-182 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
+183 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
-183 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+184 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-184 Introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 438).
+185 Introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 438).
 
 43
 
@@ -2835,26 +2840,26 @@ te; le demarcazioni possono essere tracciate anche con altri mezzi (per esempio
 pietre da pavimentazione stradale), a condizione che essi soddisfino i requisiti di
 colore, dimensioni e sicurezza posti dal diritto federale alle demarcazioni. Le demarcazioni non devono sporgere in modo da disturbare e devono essere il più possibile
 antisdrucciolevoli. Se necessario, sono riflettenti. Le linee di demarcazione possono
-all’occorrenza essere munite di catarifrangenti.185
+all’occorrenza essere munite di catarifrangenti.186
 1bis Sono vietati gli elementi costruttivi simili alle demarcazioni che possono essere
 confusi con esse, che ne compromettono l’effetto o che in altro modo possono dare
-l’impressione di avere un significato attinente alle norme della circolazione stradale.186
+l’impressione di avere un significato attinente alle norme della circolazione stradale.187
 2 Se delle demarcazioni devono essere provvisoriamente spostate (ad es. in caso di
 
 cantieri o di deviazioni del traffico), vengono applicati dischi convessi di colore
 giallo-arancione con riflettori di colore giallo-arancione, demarcazioni giallo-arancione e corpi indicatori di direzione giallo-arancione per sopprimere la validità delle
 demarcazioni bianche esistenti. Allo scopo di sottolineare la rotta, anche i corpi
-indicatori di direzione e le demarcazioni possono essere completati con riflettori.187
+indicatori di direzione e le demarcazioni possono essere completati con riflettori.188
 3 Sulla carreggiata possono essere apposte indicazioni di direzione come anche le
 
 iscrizioni previste nella presente ordinanza. Il DATEC può inoltre prevedere demarcazioni speciali, segnatamente per rendere più espliciti i segnali o per segnalare
-peculiarità locali.188
+peculiarità locali.189
 4 L’articolo 90 si applica inoltre alle demarcazioni apposte sulle autostrade e semi-
 
 autostrade.
 5 Il DATEC emana istruzioni concernenti le demarcazioni.
 
-Art. 72a189
+Art. 72a190
 
 Demarcazioni tattilo-visuali
 
@@ -2863,11 +2868,11 @@ Demarcazioni tattilo-visuali
 ai pedoni (inclusi i passaggi pedonali) al fine di aumentare la sicurezza per persone
 non vedenti o ipovedenti come anche per facilitarne l’orientamento.
 
-185
 186
 187
 188
 189
+190
 
 44
 
@@ -2904,7 +2909,7 @@ dei veicoli.
 2 Le carreggiate con almeno tre corsie o, quando particolari esigenze di sicurezza lo
 
 richiedono, le carreggiate con due corsie possono essere demarcate con una doppia
-linea di sicurezza (6.02) che serve a separare i due sensi di circolazione.190
+linea di sicurezza (6.02) che serve a separare i due sensi di circolazione.191
 3 Le linee di direzione (discontinue, di color bianco; 6.03) segnano la metà della car-
 
 reggiata o delimitano le corsie.
@@ -2914,7 +2919,7 @@ cate segnatamente dove le condizioni della visibilità esigono una restrizione d
 circolazione solo in una direzione.
 5 Le linee di avvertimento (discontinue, di colore bianco; 6.05) servono ad annun-
 
-ciare linee di sicurezza e linee doppie.191 La loro demarcazione è obbligatoria fuori
+ciare linee di sicurezza e linee doppie.192 La loro demarcazione è obbligatoria fuori
 delle località e facoltativa nelle località.
 6 Le singole linee hanno il seguente significato:
 
@@ -2940,11 +2945,11 @@ Corsie, corsie riservate ai bus, corsie ciclabili
 
 doppie (art. 73). I capoversi 4 e 5 si applicano alla delimitazione delle corsie riservate ai bus e delle corsie ciclabili.
 
-190
+191
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-191 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
+192 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
 
 45
@@ -2968,33 +2973,33 @@ del servizio di linea ed eventualmente dalle tranvie o ferrovie su strada; sono 
 devono percorrere le corsie riservate ai bus; se necessario (ad es. per svoltare) possono tuttavia oltrepassarle se sono delimitate da una linea gialla discontinua.
 5 Le corsie ciclabili sono delimitate da una linea gialla discontinua o continua (6.09).
 
-È vietato oltrepassare o passare sopra alla linea gialla continua.192 Le corsie ciclabili
+È vietato oltrepassare o passare sopra alla linea gialla continua.193 Le corsie ciclabili
 possono essere demarcate sull’area d’intersezione solo se è tolta la precedenza ai
 veicoli che vi sboccano. Per l’uso delle corsie ciclabili si applica l’articolo 40
-ONC193.194
+ONC194.195
 6 La linea gialla discontinua o continua serve a separare le ciclopiste dalle strade
 
 pedonali e dalle strade per cavalli da sella (art. 33) che si trovano allo stesso livello.
 Ai conducenti di velocipedi e di ciclomotori e ai cavallerizzi è vietato oltrepassare le
-linee gialle continue o passarvi sopra.195
+linee gialle continue o passarvi sopra.196
 7 Il simbolo giallo di un velocipede nonché frecce gialle che indicano la direzione da
 
-seguire o la preselezione possono essere dipinte sulle ciclopiste e sulle corsie ciclabili.196
+seguire o la preselezione possono essere dipinte sulle ciclopiste e sulle corsie ciclabili.197
 8 Le frecce bianche di direzione indicano al conducente di un veicolo quale direzione
-deve seguire.197
+deve seguire.198
 9 Laddove una ciclopista attraversa una strada secondaria e, eccezionalmente e in
 
 deroga all’articolo 15 capoverso 3 ONC, gli utenti di detta ciclopista godono della
 precedenza, l’attraversamento della strada è indicato da linee gialle discontinue;
-occorre togliere la precedenza ai veicoli che circolano sulla strada secondaria collocando i segnali «Stop» (3.01) o «Dare precedenza» (3.02).198
+occorre togliere la precedenza ai veicoli che circolano sulla strada secondaria collocando i segnali «Stop» (3.01) o «Dare precedenza» (3.02).199
 
-192
 193
 194
 195
 196
 197
 198
+199
 
 46
 
@@ -3015,12 +3020,12 @@ Segnaletica stradale – O
 741.21
 
 10 Su strade destinate contemporaneamente a due categorie d’utenti (art. 33 cpv. 4), a
-titolo di chiarimento possono essere dipinti in colore giallo i simboli dei segnali corrispondenti.199
+titolo di chiarimento possono essere dipinti in colore giallo i simboli dei segnali corrispondenti.200
 11 Le corsie ciclabili allargate (6.26) sono corsie ciclabili con relativo settore allargato che, in casi speciali, possono essere demarcate prima di segnali luminosi. Nel
 settore ampliato, contrassegnato dal simbolo di un velocipede, ai ciclisti è permesso,
 se la luce è rossa, collocarsi accanto ad altri ciclisti in deroga agli articoli 42 capoverso 3 e 43 capoverso 1 ONC, per attraversare in seguito l’intersezione quando la
 luce è verde. Al rosso, i conducenti di altri veicoli devono fermarsi innanzi alla
-prima linea di arresto. Il DATEC definisce i particolari nelle istruzioni.200
+prima linea di arresto. Il DATEC definisce i particolari nelle istruzioni.201
 
 Art. 75
 
@@ -3030,7 +3035,7 @@ Linee di arresto e linee di attesa
 
 giata; 6.10) indica il luogo dove i veicoli devono fermarsi a un segnale di «Stop»
 (3.01) ed eventualmente ai segnali luminosi, ai passaggi a livello e alla fine delle
-corsie destinate ai veicoli che svoltano (art. 74 cpv. 2) eccetera.201 La parte frontale
+corsie destinate ai veicoli che svoltano (art. 74 cpv. 2) eccetera.202 La parte frontale
 del veicolo non deve oltrepassare la linea di arresto.
 2 La linea di arresto, come anche l’iscrizione della parola «Stop» sulla carreggiata
 
@@ -3047,25 +3052,25 @@ senza rivestimento resistente, corsie di accesso ad autostrade e semiautostrade
 essa è completata da una linea longitudinale continua (6.12). Sulle strade principali e
 sulle strade secondarie importanti, la linea di attesa può essere annunciata da un
 triangolo bianco dipinto sulla carreggiata il cui vertice è diretto verso il conducente
-(6.14).202
+(6.14).203
 5 La demarcazione delle linee di arresto e delle linee di attesa sulle strade principali
 
 che cambiano direzione a una intersezione è regolata dall’articolo 76 capoverso 2
 lettera b.
 6 Linee di arresto o linee di attesa, rivolte esclusivamente a ciclisti e ciclomotoristi
 
-(ad es. su corsie ciclabili, ciclopiste) possono essere di colore giallo.203
+(ad es. su corsie ciclabili, ciclopiste) possono essere di colore giallo.204
 
-199
 200
 201
+202
 
 Introdotto dal n. I dell’O del 12 feb. 1992, in vigore dal 15 mar. 1992 (RU 1992 514).
 Introdotto dal n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 Nuovo testo giusta il n. II 5 dell’all. all’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
-202 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
-203 Introdotto dal n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998 (RU 1998 1440).
+203 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
+204 Introdotto dal n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998 (RU 1998 1440).
 
 47
 
@@ -3096,26 +3101,26 @@ di attesa (ad es. 6.16.3);
 c.
 
 costituiscono una delimitazione tra la carreggiata e le aree contigue di circolazione che non formano una intersezione con la carreggiata (art. 1 cpv. 8 e
-art. 15 cpv. 3 ONC204).
+art. 15 cpv. 3 ONC205).
 
 3 Linee di guida non devono essere apposte alle intersezioni dove si applica la pre-
 
-cedenza da destra prevista dalla legge (art. 36 cpv. 2 LCStr205)
+cedenza da destra prevista dalla legge (art. 36 cpv. 2 LCStr206)
 Art. 77
 
 Passaggi pedonali
 
 1 I passaggi pedonali sono demarcati da una serie di strisce gialle, eventualmente
 
-bianche, sul lastricato, parallele al bordo della carreggiata (6.17).206
+bianche, sul lastricato, parallele al bordo della carreggiata (6.17).207
 2 Prima dei passaggi pedonali è demarcata parallelamente al bordo destro della car-
 
 reggiata, a distanza di 50–100 cm, una linea vietante l’arresto (gialla, continua;
 6.18), della lunghezza di almeno 10 m; essa vieta l’arresto volontario sulla carreggiata e sul marciapiede adiacente. Nelle strade a senso unico la linea vietante l’arresto è
 tracciata sui bordi destro e sinistro della carreggiata. Essa è omessa sulle superfici
 delle intersezioni, ove sono indicate demarcazioni di corsie ciclabili nonché in caso
-di aree di parcheggio e arresto prima di un passaggio pedonale.207
-3 Le corsie pedonali (art. 41 cpv. 3 ONC208) sono delimitate sulla carreggiata da
+di aree di parcheggio e arresto prima di un passaggio pedonale.208
+3 Le corsie pedonali (art. 41 cpv. 3 ONC209) sono delimitate sulla carreggiata da
 
 linee gialle continue; la superficie di queste corsie è tratteggiata con linee oblique
 (6.19).
@@ -3126,17 +3131,17 @@ Superfici vietate al traffico
 Le superfici vietate al traffico (bianche, tratteggiate e bordate; 6.20) servono alla
 guida ottica del traffico ed alla sua canalizzazione; non devono essere percorse dai
 veicoli.
-204
 205
 206
+207
 
 RS 741.11
 RS 741.01
 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
-207 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
+208 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
-208 RS 741.11
+209 RS 741.11
 
 48
 
@@ -3150,44 +3155,44 @@ Demarcazioni per i veicoli fermi
 
 1 I posti di parcheggio possono essere delimitati ovunque sia necessario creare un
 
-ordine di parcheggio particolare a complemento della segnaletica.209
+ordine di parcheggio particolare a complemento della segnaletica.210
 1bis I posti di parcheggio sono delimitati da linee ininterrotte. Al posto della linea
 ininterrotta può essere effettuata una demarcazione parziale. La demarcazione è
 bianca, per i posti nella «Zona blu» è blu e per i posti a disposizione di una determinata categoria di persone è gialla. I posti di parcheggio bianchi o blu possono anche
 essere contraddistinti da un rivestimento particolare che si distingua chiaramente dal
-resto della carreggiata.210
+resto della carreggiata.211
 1ter Laddove i posti di parcheggio sono delimitati, i veicoli possono parcheggiare
 
 soltanto entro questi posti. I posti di parcheggio possono essere utilizzati solamente
 dalle categorie di veicoli alle quali, secondo le dimensioni, sono destinati; per la
-segnaletica è applicabile l’articolo 48 capoverso 11.211
+segnaletica è applicabile l’articolo 48 capoverso 11.212
 2 L’inizio e la fine di una «zona blu» possono essere indicati per mezzo di una dop-
 
 pia linea trasversale di colore blu e bianco; la linea blu si trova dal lato interno della
-zona. 212
+zona. 213
 3 Le linee a zig-zag (gialle; 6.21) designano le aree riservate alla fermata dei mezzi
 
 pubblici del servizio di linea. Su queste aree i conducenti possono fermarsi soltanto
 per permettere ai loro passeggeri di salire o scendere purché i veicoli pubblici del
-servizio di linea non siano ostacolati (art. 18 cpv. 3 ONC213).214
+servizio di linea non siano ostacolati (art. 18 cpv. 3 ONC214).215
 4 Le linee ai bordi della carreggiata (gialle, interrotte da croci (X); 6.22) e i posti in
 
 cui è vietato il parcheggio (gialle con due diagonali che s’incrociano; 6.23) vietano
 di parcheggiare nel luogo demarcato (art. 30 cpv. 1 seconda frase). Se il posto in cui
 è vietato il parcheggio porta una iscrizione (ad es. «Taxi» o il numero di una targa),
 l’arresto per far scendere o salire i passeggeri e caricare o scaricare le merci è autorizzato soltanto se i veicoli autorizzati non ne sono ostacolati.
-5 ...215
+5 ...216
 6 Le linee (gialle, continue; 6.25) dipinte sul bordo della carreggiata vietano l’arresto
 
 volontario nel posto indicato.
 
-209
 210
 211
 212
 213
 214
 215
+216
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
@@ -3209,7 +3214,7 @@ modifica avanti l’all. 1.
 Circolazione stradale
 
 Capitolo 10: Cantieri, dispositivi di guida, barriere
-Art. 80216
+Art. 80217
 
 Demarcazioni dei cantieri
 
@@ -3242,7 +3247,7 @@ sorveglia l’esecuzione.
 
 (ad es. divieti di circolazione, limitazioni della velocità, deviazioni) soltanto se l’autorità ha dato la sua autorizzazione e se una decisione formale è stata presa (art. 107
 cpv. 1).
-3 L’articolo 54 capoverso 7217 è applicabile per annunciare deviazioni.
+3 L’articolo 54 capoverso 7218 è applicabile per annunciare deviazioni.
 4 Presso i cantieri sui quali il lavoro è interrotto per un periodo di tempo assai lungo,
 i segnali sono ricoperti o tolti se non sono necessari durante l’interruzione del lavoro.
 
@@ -3255,11 +3260,11 @@ Dispositivi di delimitazione del tracciato stradale
 gli ostacoli permanenti situati a meno di 1 m dal bordo della carreggiata. Quando il
 tracciato di una strada è facilmente riconoscibile, non deve essere segnalato lateralmente.
 
-216
+217
 
 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
-217 Ora: l’art. 55.
+218 Ora: l’art. 55.
 
 50
 
@@ -3267,7 +3272,7 @@ Segnaletica stradale – O
 
 741.21
 
-2 I dispositivi di delimitazione sono contrassegnati nel modo seguente:218
+2 I dispositivi di delimitazione sono contrassegnati nel modo seguente:219
 
 a.
 
@@ -3275,7 +3280,7 @@ le superfici frontali degli ostacoli (ad es. gli angoli sporgenti delle case, le
 entrate delle gallerie) sono demarcate con strisce nere e bianche tracciate
 obliquamente rispetto alla carreggiata;
 
-b.219 le superfici laterali (ad es. i muri laterali, i bordi dei marciapiedi, le pareti
+b.220 le superfici laterali (ad es. i muri laterali, i bordi dei marciapiedi, le pareti
 delle gallerie) sono contrassegnate con strisce verticali nere e bianche o con
 una striscia verticale a campi alternati; le frecce direttrici presentano punte di
 frecce bianche su fondo nero;
@@ -3295,15 +3300,15 @@ la colonnetta direttrice destra reca un catarifrangente bianco rettangolare, dis
 modo verticale (6.30), quella sinistra due catarifrangenti rotondi di colore bianco,
 disposti uno sopra l’altro (6.31). Su strade suddivise per direzione di marcia e su
 strade senza traffico in senso inverso, un’eventuale colonnetta direttrice sinistra reca
-un catarifrangente bianco verticale.220
+un catarifrangente bianco verticale.221
 4 Le colonnette delle isole spartitraffico sono munite di strisce orizzontali o verticali
-bianche e nere oppure gialle e nere.221
+bianche e nere oppure gialle e nere.222
 5 La suddivisione delle carreggiate su autostrade o semiautostrade può essere effet-
 
-tuata mediante spartitraffico.222
+tuata mediante spartitraffico.223
 6 Il DATEC emana istruzioni su tipo, aspetto e disposizione di impianti di direzio-
 
-ne.223
+ne.224
 Art. 83
 
 Barriere
@@ -3315,14 +3320,14 @@ L’aspetto di queste barriere è regolato dalle disposizioni relative alle barr
 ferrovie federali (art. 93 cpv. 1).
 2 Quando gli utenti della strada devono aprire loro stessi una barriera, sono tenuti a
 
-richiuderla, se ciò non avviene automaticamente.224
-218
+richiuderla, se ciò non avviene automaticamente.225
 219
 220
 221
 222
 223
 224
+225
 
 Nuovo testo giusta il n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998
 (RU 1998 1440).
@@ -3426,7 +3431,7 @@ cartello il nome del raccordo che segue la prossima uscita e, sulla parte inferi
 nomi che figurano sull’«Indicatore di direzione ai raccordi». Nelle località di frontiera è indicato un centro di destinazione, situato in territorio estero, al posto del nome
 del raccordo che segue la prossima uscita. Se dopo il raccordo vi è una ramificazione
 (art. 87 cpv. 1), bisogna indicare nella parte superiore del cartello soltanto il nome
-della ramificazione.225
+della ramificazione.226
 5 L’«Indicatore di direzione ai raccordi», reca il nome del raccordo e, al massimo,
 
 quello di due località importanti accessibili mediante questo raccordo; di regola, una
@@ -3464,14 +3469,14 @@ c.
 un cartello «Secondo indicatore di direzione avanzato alle ramificazioni»
 (4.68), 500 metri prima del luogo dove il numero delle corsie aumenta;
 
-d.226 un «Cartello di preselezione collocato al di sopra di una corsia su autostrada
+d.227 un «Cartello di preselezione collocato al di sopra di una corsia su autostrada
 o semiautostrada» (4.69), nel luogo dove il numero delle corsie aumenta; se
 la distanza fino al vertice dell’angolo formato dalla ramificazione è superiore
-225
+226
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-226 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
+227 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 
 53
 
@@ -3489,7 +3494,7 @@ un «Cartello delle distanze in chilometri» (4.65) 500 metri dopo la ramificazi
 
 2 Il nome della ramificazione è indicato su un cartello complementare collocato sotto
 
-il «Cartello di ramificazione».227
+il «Cartello di ramificazione».228
 3 Il cartello «Primo indicatore di direzione avanzato alle ramificazioni» designa i
 
 prossimi centri di destinazione di prima importanza (art. 49 cpv. 4) che possono
@@ -3499,7 +3504,7 @@ di preselezione collocato al di sopra di una corsia su autostrada o semiautostra
 
 prossimi centri di destinazione di prima importanza, eventualmente altri centri di
 destinazione di seconda importanza situati sui due rami. Il cartello può essere sostituito, se necessario, dal «Cartello di preselezione collocato al di sopra di una corsia
-su autostrada o semiautostrada».228
+su autostrada o semiautostrada».229
 5 Se il numero delle corsie non aumenta prima di una ramificazione, la distanza alla
 
 quale devono essere collocati i cartelli è misurata a partire da un posto situato 200 m
@@ -3528,11 +3533,11 @@ tributori di carburante, e altre istallazioni annesse (per es. ristoranti, posti
 all’esercizio dall’autostrada o dalla semiautostrada. Se necessario, tali segnali sono
 collocati nei luoghi seguenti:
 
-227
+228
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-228 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+229 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 54
@@ -3588,7 +3593,7 @@ dopo corsie d’accesso importanti e prima di gallerie relativamente lunghe;
 
 c.
 
-in prossimità del confine nazionale.229
+in prossimità del confine nazionale.230
 
 4 Per annunciare il prossimo telefono di soccorso, la «Tavola indicante un telefono di
 
@@ -3601,22 +3606,22 @@ sui cartelli indicanti la direzione, sotto le altre iscrizioni, in caratteri di 
 fondo bianco.
 6 Sulle autostrade e semiautostrade possono essere collocati cartelli indicanti i chi-
 
-lometri (4.72) e cartelli indicanti gli ettometri (4.73).230
+lometri (4.72) e cartelli indicanti gli ettometri (4.73).231
 7 Per annunciare il successivo posto di rifornimento, la tavola complementare «Suc-
 
-cessivo posto di rifornimento» (5.17) può essere collocata sotto le tavole di indicazione previste nel capoverso 1 lettere a e b.231
+cessivo posto di rifornimento» (5.17) può essere collocata sotto le tavole di indicazione previste nel capoverso 1 lettere a e b.232
 8 Indicazioni complementari (come l’annuncio di un ospedale, un centro città, una
 
 stazione di carico ferroviario o di trasbordo su traghetto) nonché premesse affinché
-esse possano figurare sui segnali di indicazione di direzione sono definite nelle istruzioni dell’Ufficio federale.232
-229
+esse possano figurare sui segnali di indicazione di direzione sono definite nelle istruzioni dell’Ufficio federale.233
+230
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-230 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+231 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-231 Introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 438).
-232 Introdotto dal n. I dell’O del 25 gen. 1989 (RU 1989 438). Nuovo testo giusta il n. I dell’O
+232 Introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 438).
+233 Introdotto dal n. I dell’O del 25 gen. 1989 (RU 1989 438). Nuovo testo giusta il n. I dell’O
 del 1° apr. 1998, in vigore dal 1° giu. 1998 (RU 1998 1440).
 
 55
@@ -3628,7 +3633,7 @@ Circolazione stradale
 9 Sulle autostrade e semiautostrade possono essere collocate tavole recanti informa-
 
 zioni sul traffico, l’instradamento a grande raggio e lo stato delle strade, nella misura
-richiesta dalla sicurezza della circolazione o dalla protezione ambientale.233
+richiesta dalla sicurezza della circolazione o dalla protezione ambientale.234
 Art. 90
 
 Demarcazioni
@@ -3648,11 +3653,11 @@ in preselezione per lasciare l’autostrada o la semiautostrada.
 bianchi obliqui.
 4 All’inizio delle corsie d’accesso e d’uscita di autostrade, semiautostrade e installa-
 
-zioni annesse, la direzione da prendere è precisata da frecce bianche sulla carreggiata.234
-Art. 91235
+zioni annesse, la direzione da prendere è precisata da frecce bianche sulla carreggiata.235
+Art. 91236
 
 Capitolo 12: Passaggi a livello
-Art. 92236
+Art. 92237
 
 Presegnali
 
@@ -3673,8 +3678,8 @@ passaggi a livello che, secondo la legislazione sulle ferrovie, devono essere
 segnalati con il cartello «Tram»;
 c.
 
-233
 234
+235
 
 le «Tavole indicatrici di distanza» (1.17) secondo l’articolo 10 capoversi 1
 e 3.
@@ -3682,8 +3687,8 @@ e 3.
 Introdotto dal n. I dell’O del 1° apr. 1998, in vigore dal 1° giu. 1998 (RU 1998 1440).
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-235 Abrogato dal n. I dell’O del 1° apr. 1998 (RU 1998 1440).
-236 Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore dal 14 dic. 2003
+236 Abrogato dal n. I dell’O del 1° apr. 1998 (RU 1998 1440).
+237 Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore dal 14 dic. 2003
 (RU 2003 4289).
 
 56
@@ -3699,7 +3704,7 @@ ai segnali «Barriere» e «Passaggio a livello senza barriere» la tavola compl
 3 Se i segnali ai passaggi a livello sono visibili tempestivamente i presegnali possono
 
 essere tralasciati all’interno delle località, sulle strade campestri e sulle strade pedonali nonché sulle vie di accesso private.
-Art. 93237
+Art. 93238
 
 Segnali al passaggio a livello
 
@@ -3728,13 +3733,13 @@ modo da regolare pure la circolazione ferroviaria.
 6 Se è aggiunta una tavola complementare con l’iscrizione «Passaggio privato» il
 
 passaggio a livello può essere utilizzato soltanto dai vicini o dalle persone strettamente autorizzate (art. 17).
-Art. 94238
+Art. 94239
 
-237
+238
 
 Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore dal 14 dic. 2003
 (RU 2003 4289).
-238 Abrogato dal n. I dell’O del 1° apr. 1998 (RU 1998 1440).
+239 Abrogato dal n. I dell’O del 1° apr. 1998 (RU 1998 1440).
 
 57
 
@@ -3743,7 +3748,7 @@ Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore da
 Circolazione stradale
 
 Capitolo 13: pubblicità stradale
-Art. 95239
+Art. 95240
 
 Definizioni
 
@@ -3755,7 +3760,7 @@ conducenti di veicoli mentre questi devono dedicare la loro attenzione al traffi
 
 una o più indicazioni del ramo d’attività (ad es. «Materiale da costruzione», «Giardinaggio») ed eventualmente in un emblema della ditta, collocati sull’edificio stesso
 della ditta o nelle sue immediate vicinanze.
-Art. 96240
+Art. 96241
 
 Principi
 
@@ -3798,7 +3803,7 @@ d.
 
 se contiene segnali o elementi aventi la funzione di indicatori di direzione.
 
-Art. 97241
+Art. 97242
 
 Pubblicità stradale presso segnali
 
@@ -3807,15 +3812,15 @@ Pubblicità stradale presso segnali
 
 a.
 
-239
+240
 
 la pubblicità stradale su cartelli con informazioni sull’itinerario lungo percorsi segnalati per il traffico lento, se copre al massimo un quinto della superficie del cartello;
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-240 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
-(RU 2005 4495).
 241 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+(RU 2005 4495).
+242 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 58
@@ -3833,7 +3838,7 @@ c.
 
 gli annunci inerenti all’educazione stradale e alla prevenzione degli incidenti.
 
-Art. 98242
+Art. 98243
 
 Pubblicità stradale sulle autostrade e semiautostrade
 
@@ -3854,7 +3859,7 @@ annunci possono coprire al massimo un decimo della superficie del cartello.
 
 aree di servizio ai lati delle strade nazionali di prima e seconda classe sulla base della
 legge federale dell’8 marzo 1960 sulle strade nazionali.
-Art. 99243
+Art. 99244
 
 Obbligo di autorizzazione
 
@@ -3866,7 +3871,7 @@ dell’autorità competente in base al diritto cantonale.
 2 I Cantoni possono stabilire eccezioni all’obbligo di autorizzazione per la pubblicità
 
 stradale nelle località.
-Art. 100244
+Art. 100245
 
 Diritto complementare
 
@@ -3883,13 +3888,13 @@ Principi
 si; sono riservati i segnali e le demarcazioni autorizzati dal DATEC (art. 54 cpv. 9,
 art. 61, art. 115).
 
-242
+243
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
-243 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
-(RU 2005 4495).
 244 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+(RU 2005 4495).
+245 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 59
@@ -3900,12 +3905,12 @@ Circolazione stradale
 
 2 I segnali e le demarcazioni possono essere collocati o tolti soltanto se è ordinato
 
-dall’autorità; occorre seguire la procedura secondo l’articolo 107.245
+dall’autorità; occorre seguire la procedura secondo l’articolo 107.246
 3 I segnali e le demarcazioni non devono essere prescritti e collocati senza necessità;
 
 non devono però mancare dove sono indispensabili. Devono essere disposti in maniera uniforme, particolarmente lungo una stessa arteria stradale.
-3bis Nei nuclei degli insediamenti meritevoli di protezione conformemente all’ordinanza del 9 settembre 1981246 riguardante l’inventario degli insediamenti svizzeri da
-proteggere la segnaletica deve prestare particolare riguardo alle caratteristiche architettoniche del luogo.247
+3bis Nei nuclei degli insediamenti meritevoli di protezione conformemente all’ordinanza del 9 settembre 1981247 riguardante l’inventario degli insediamenti svizzeri da
+proteggere la segnaletica deve prestare particolare riguardo alle caratteristiche architettoniche del luogo.248
 4 I segnali valgono per tutta la carreggiata, purché non risulti senza ambiguità che
 
 sono valevoli soltanto per singole corsie o aree di circolazione speciali, per il loro
@@ -3916,7 +3921,7 @@ art. 59).
 
 impellenti tre; questa disposizione non vale per gli indicatori di direzione. Di regola,
 sono applicati dall’alto verso il basso: segnali di pericolo, segnali di prescrizione o di
-precedenza, segnali di indicazione.248
+precedenza, segnali di indicazione.249
 7 I segnali possono figurare su una tavola rettangolare bianca:
 
 a.
@@ -3936,19 +3941,19 @@ Le informazioni complementari (ad es. una iscrizione, una freccia, un simbolo) s
 di colore nero e figurano sul cartello rettangolare bianco al di sotto del segnale rappresentato.
 8 I segnali gialli e neri, eccetto il segnale «Strada principale» (3.03) e «Fine della
 
-strada principale» (3.04), sono rivolti esclusivamente ai conducenti di veicoli militari.249 I segnali hanno un fondo giallo; il bordo, l’iscrizione e il simbolo sono di
-color nero. Le disposizioni relative alla protezione dei segnali (art. 98 LCStr250) sono
+strada principale» (3.04), sono rivolti esclusivamente ai conducenti di veicoli militari.250 I segnali hanno un fondo giallo; il bordo, l’iscrizione e il simbolo sono di
+color nero. Le disposizioni relative alla protezione dei segnali (art. 98 LCStr251) sono
 applicabili.
 9 Gli indicatori di direzione bianchi e arancioni indicano l’ubicazione di centri di
 
 formazione, posti sanitari di soccorso e rifugi pubblici della protezione civile di
 relativa grande capienza, difficili da reperire senza speciale indicazione. Gli indicatori di direzione hanno un fondo bianco; il bordo è arancione e l’iscrizione nera; alla
-245
 246
 247
 248
 249
 250
+251
 
 60
 
@@ -3967,7 +3972,7 @@ Segnaletica stradale – O
 
 base dell’indicatore di direzione può figurare il contrassegno internazionale della
 protezione civile. Sono applicabili le disposizioni relative alla protezione dei segnali
-(art. 98 LCStr).251
+(art. 98 LCStr).252
 Art. 102
 
 Aspetto dei segnali
@@ -3982,13 +3987,13 @@ nelle zone con limite di velocità massimo di 30 km/h. Su strade strette nelle l
 può essere collocato, in formato piccolo, il segnale «Fine della strada principale»
 (3.04). Sulle aree di traffico riservate ai pedoni o ai ciclisti in casi speciali possono
 essere adoperati i segnali di pericolo come anche i segnali triangolari di precedenza
-di piccolo formato, ridotto di un terzo.252
+di piccolo formato, ridotto di un terzo.253
 3 Dove il posto per le dimensioni previste non è sufficiente (ad es. nelle gallerie),
 
 possono essere collocati segnali di formato ridotto.
 4 I segnali devono essere retroriflettenti o illuminati di notte; fanno eccezione i
 
-segnali di cui all’articolo 54a.253
+segnali di cui all’articolo 54a.254
 Art. 103
 
 Ubicazione dei segnali
@@ -3997,7 +4002,7 @@ Ubicazione dei segnali
 
 lato sinistro, appesi al di sopra della carreggiata, istallati su isole o, in caso di necessità assoluta, collocati unicamente a sinistra. I segnali di cessazione sulle strade
 secondarie possono essere collocati unicamente a sinistra, sulla parte posteriore del
-segnale contrario.254
+segnale contrario.255
 2 I segnali sono collocati in maniera che siano scorti per tempo e che non siano
 
 coperti da ostacoli. I segnali non illuminati (art. 102 cpv. 4) devono poter essere raggiunti dalla luce dei veicoli.
@@ -4010,15 +4015,15 @@ inferiore dei segnali può trovarsi più in basso.
 4 I segnali non devono sporgere nella sagoma limite della carreggiata. La distanza tra
 
 il bordo della carreggiata e la parte del segnale più vicino ad essa è di 30 cm fino a
-2 m, nelle località, e di 50 cm fino a 2 m fuori delle località; sulle autostrade e semi251
-252
+2 m, nelle località, e di 50 cm fino a 2 m fuori delle località; sulle autostrade e semi252
+253
 
 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 1103).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495). Vedi anche il cpv. 2 delle disp. fin. di detta modifica avanti l’all. 1.
-253 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
+254 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-254 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+255 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 61
@@ -4031,7 +4036,7 @@ autostrade, non deve essere inferiore allo spazio libero laterale previsto dai p
 costruzione. La distanza tra il margine della carreggiata e la parte del segnale più
 vicina ad essa è di 30 cm fino a 2 m, nelle località, e di 50 cm fino a 2 m fuori delle
 località, in casi speciali al massimo 3.50 m; sulle autostrade e semiautostrade non
-deve essere inferiore allo spazio libero laterale previsto dai piani di costruzione.255
+deve essere inferiore allo spazio libero laterale previsto dai piani di costruzione.256
 Art. 104
 
 Competenze
@@ -4039,7 +4044,7 @@ Competenze
 1 L’autorità è competente per collocare o togliere segnali e demarcazioni. Sono riser-
 
 vati l’obbligo degli utenti della strada di segnalare gli ostacoli da loro cagionati sulla
-carreggiata (art. 4 cpv. 1 LCStr256; art. 23 e 54 ONC257) e la competenza della polizia di collocare i segnali necessari nella misura in cui ha il diritto di ordinare provvedimenti di propria iniziativa (art. 107 cpv. 4; art. 3 cpv. 6 LCStr).258
+carreggiata (art. 4 cpv. 1 LCStr257; art. 23 e 54 ONC258) e la competenza della polizia di collocare i segnali necessari nella misura in cui ha il diritto di ordinare provvedimenti di propria iniziativa (art. 107 cpv. 4; art. 3 cpv. 6 LCStr).259
 2 I Cantoni possono delegare ai Comuni i compiti concernenti la segnaletica, ma
 
 devono esercitare la sorveglianza.
@@ -4049,21 +4054,21 @@ devono esercitare la sorveglianza.
 segnali e le demarcazioni in relazione alla costruzione e alla manutenzione che non
 valgono oltre un anno e che possono essere collocati dall’autorità conformemente
 alle istruzioni emanate dal DATEC. L’articolo 110 capoverso 2 si applica quando si
-tratta di regolamentazioni del traffico.259
+tratta di regolamentazioni del traffico.260
 4 Spetta alla Confederazione provvedere alla segnaletica sulle proprie strade e fondi,
 
 segnalare i posti di dogana (art. 31 cpv. 1) nonché curare la segnaletica relativa a
-regolamentazioni militari del traffico.260
+regolamentazioni militari del traffico.261
 5 Inoltre, le persone seguenti hanno il diritto di collocare segnali, conformemente alle
 
 direttive dell’autorità:
-a.261 i proprietari di un posto di parcheggio privato: il segnale «Parcheggio»
+a.262 i proprietari di un posto di parcheggio privato: il segnale «Parcheggio»
 (4.17), che può recare il nome dell’azienda;
 
-255
 256
 257
 258
+259
 
 b.
 
@@ -4079,11 +4084,11 @@ RS 741.01
 RS 741.11
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-259 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° gen. 2003
+260 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3213).
-260 Nuovo testo giusta il n. I dell’O del 12 feb. 1992, in vigore dal 15 mar. 1992
+261 Nuovo testo giusta il n. I dell’O del 12 feb. 1992, in vigore dal 15 mar. 1992
 (RU 1992 514).
-261 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+262 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 
 62
@@ -4096,7 +4101,7 @@ Segnaletica stradale – O
 
 strazione delle ferrovie prima di far collocare o togliere delle demarcazioni nei pressi
 di passaggi a livello o dei segnali stradali che annunciano passaggi a livello o veicoli
-ferroviari su strada.262
+ferroviari su strada.263
 Art. 105
 
 Sorveglianza
@@ -4107,11 +4112,11 @@ anche i segnali collocati dai Comuni, dalle organizzazioni o dai privati giusta 
 2 L’autorità fa togliere i segnali inutili e sostituire quelli danneggiati e provvede a far
 rinnovare per tempo le demarcazioni. I segnali collocati senza permesso sono tolti a
 spese di chi è responsabile.
-3 ...263
+3 ...264
 
-Art. 106264
+Art. 106265
 
-Opposizioni265
+Opposizioni266
 
 1 L’opposizione è ammessa:
 
@@ -4120,21 +4125,21 @@ a.
 contro segnali e demarcazioni che non corrispondono alle prescrizioni,
 segnatamente quando sono stati utilizzati segnali o demarcazioni non previsti, sono stati collocati segnali o demarcazioni senza necessità, oppure mancano dove sono necessari;
 
-b.266 contro segnali che, giusta l’articolo 107 capoversi 1, 3 e 4 non devono essere
+b.267 contro segnali che, giusta l’articolo 107 capoversi 1, 3 e 4 non devono essere
 né decisi né pubblicati nonché contro demarcazioni nella misura in cui è censurata la violazione delle premesse giuridiche del loro collocamento.
 L’opposizione è esclusa contro segnali e demarcazioni il cui collocamento è
 stato ordinato o autorizzato dalla Confederazione (art. 104 cpv. 3 e 4; art. 13
-cpv. 2 SDR267 in relazione con l’art. 19 cpv. 1 lett. g e h).
-2 ...268
+cpv. 2 SDR268 in relazione con l’art. 19 cpv. 1 lett. g e h).
+2 ...269
 
-262
 263
 264
 265
-
 266
+
 267
 268
+269
 
 Nuovo testo giusta il n. II 1 dell’all. all’O del 12 nov. 2003, in vigore dal 14 dic. 2003
 (RU 2003 4289).
@@ -4164,19 +4169,19 @@ Principi
 
 1 L’autorità o l’Ufficio federale deve decidere e pubblicare, menzionando i rimedi
 
-giuridici, le regolamentazioni locali del traffico (art. 3 cpv. 3 e 4 LCStr269) che sono
+giuridici, le regolamentazioni locali del traffico (art. 3 cpv. 3 e 4 LCStr270) che sono
 indicate da segnali di prescrizione o di precedenza o da altri segnali con carattere di
-prescrizione.270 Questi segnali possono essere collocati soltanto dopo che la decisione è divenuta esecutiva. Sono salvi i capoversi 2, 3 e 4.271
+prescrizione.271 Questi segnali possono essere collocati soltanto dopo che la decisione è divenuta esecutiva. Sono salvi i capoversi 2, 3 e 4.272
 2 Se la sicurezza stradale lo esige, l’autorità o l’Ufficio federale può collocare prima
 
 della pubblicazione della decisione, per 60 giorni al massimo, segnali indicanti
-regolamentazioni locali del traffico giusta il capoverso 1.272
+regolamentazioni locali del traffico giusta il capoverso 1.273
 2bis Regolamentazioni locali del traffico introdotte a titolo sperimentale possono
-essere ordinate per un anno al massimo.273
+essere ordinate per un anno al massimo.274
 3 Per collocare le demarcazioni e i segnali seguenti non sono necessarie né decisioni
 né pubblicazioni:
 
-a.274 «Divieto di circolazione per i veicoli che trasportano merci pericolose»
+a.275 «Divieto di circolazione per i veicoli che trasportano merci pericolose»
 (2.10.1);
 b.
 
@@ -4217,16 +4222,16 @@ k.
 
 l.
 
-...275
+...276
 
 m. segnali luminosi;
-269
 270
 271
 272
 273
 274
 275
+276
 
 64
 
@@ -4250,13 +4255,13 @@ n.
 
 segnali non menzionati al capoverso 1;
 
-o.276 «Larghezza massima» (2.18) sulle strade principali elencate nell’allegato 2
-lettera C dell’ordinanza del 6 giugno 1983277 concernente le strade di grande
-transito.278
+o.277 «Larghezza massima» (2.18) sulle strade principali elencate nell’allegato 2
+lettera C dell’ordinanza del 6 giugno 1983278 concernente le strade di grande
+transito.279
 4 Le misure temporanee prese dalla polizia (art. 3 cpv. 6 LCStr), quando devono
 
 essere valide per più di 8 giorni, vanno decise e pubblicate in procedura ordinaria
-dall’autorità o dall’Ufficio federale.279
+dall’autorità o dall’Ufficio federale.280
 5 Se su un determinato tratto è necessario ordinare una regolamentazione locale del
 
 traffico, bisogna scegliere la misura che per il raggiungimento dello scopo prefisso
@@ -4280,22 +4285,22 @@ Deroghe alle limitazioni generali della velocità
 
 carico ambientale eccessivo o per migliorare la fluidità del traffico, l’autorità o
 l’Ufficio federale può ordinare deroghe alle limitazioni generali della velocità
-(art. 4a ONC280) su determinati tratti di strada.281
+(art. 4a ONC281) su determinati tratti di strada.282
 2 Le limitazioni generali della velocità possono essere ridotte se:
 
 a.
 
 un pericolo è percepibile difficilmente o troppo tardi e non può essere eliminato altrimenti;
 
-b.282 determinati utenti della strada necessitano di protezione speciale non altrimenti conseguibile;
+b.283 determinati utenti della strada necessitano di protezione speciale non altrimenti conseguibile;
 c.
-276
 277
 278
 279
 280
 281
 282
+283
 
 consentono di migliorare la fluidità del traffico su tratti molto frequentati;
 Introdotta dal n. II dell’O del 3 dic. 1990, in vigore dal 1° feb. 1991 (RU 1991 78).
@@ -4316,34 +4321,33 @@ di detta modifica avanti l’all. 1.
 
 Circolazione stradale
 
-d.283 emissioni eccessive a carico dell’ambiente (rumore, sostanze inquinanti) possono essere ridotte ai sensi della legislazione sulla protezione dell’ambiente.
-Occorre rispettare tuttavia il principio della proporzionalità.284
+d.284 emissioni eccessive a carico dell’ambiente (rumore, sostanze inquinanti) possono essere ridotte ai sensi della legislazione sulla protezione dell’ambiente.
+Occorre rispettare tuttavia il principio della proporzionalità.285
 3 Il limite generale di velocità può essere aumentato, su strade ben costruite con
 
 diritto di precedenza nelle località, se questo provvedimento permette di migliorare
-la fluidità del traffico senza arrecare svantaggi alla sicurezza e all’ambiente.285
+la fluidità del traffico senza arrecare svantaggi alla sicurezza e all’ambiente.286
 4 Prima di fissare una deroga a una limitazione generale della velocità si procede a
 
 una perizia (art. 32 cpv. 3 LCStr) per chiarire se il provvedimento è necessario
 (cpv. 2), opportuno oppure se sono da preferire altre misure. Occorre esaminare in
-particolar modo se il provvedimento può essere limitato alle ore di punta.286
+particolar modo se il provvedimento può essere limitato alle ore di punta.287
 5 Sono permesse le seguenti deroghe alle limitazioni generali della velocità:
 
-a.287 sulle autostrade: per velocità inferiori a 120 km/h fino a 60 km/h, la graduazione è di 10 km/h; nell’ambito di raccordi e ramificazioni, ulteriori riduzioni
+a.288 sulle autostrade: per velocità inferiori a 120 km/h fino a 60 km/h, la graduazione è di 10 km/h; nell’ambito di raccordi e ramificazioni, ulteriori riduzioni
 di 10 km/h secondo il grado di costruzione;
-b.288 sulle semiautostrade: per velocità inferiori a 100 km/h fino a 60 km/h, la
+b.289 sulle semiautostrade: per velocità inferiori a 100 km/h fino a 60 km/h, la
 graduazione è di 10 km/h; nell’ambito di raccordi e ramificazioni, ulteriori
 riduzioni di 10 km/h secondo il grado di costruzione;
-c.289 sulle strade fuori delle località, eccettuate le semiautostrade e le autostrade:
+c.290 sulle strade fuori delle località, eccettuate le semiautostrade e le autostrade:
 per velocità inferiori a 80 km/h, la graduazione è di 10 km/h;
-d.290 sulle strade all’interno delle località: 80/70/70 km/h; per velocità inferiori a
+d.291 sulle strade all’interno delle località: 80/70/70 km/h; per velocità inferiori a
 50 km/h, la graduazione è di 10 km/h;
-e.291 all’interno delle località con segnaletica per zone: 30 km/h giusta l’articolo 22, rispettivamente 20 km/h giusta l’articolo 22b.
+e.292 all’interno delle località con segnaletica per zone: 30 km/h giusta l’articolo 22, rispettivamente 20 km/h giusta l’articolo 22b.
 6 Il DATEC disciplina i particolari quanto al modo di fissare le deroghe alle limita-
 
 zioni generali della velocità. Fissa le esigenze relative alla morfologia, alla segnaletica e alla demarcazione per le zone con limite di velocità massimo di 30 km/h e per
-le zone d’incontro.292
-283
+le zone d’incontro.293
 284
 285
 286
@@ -4353,6 +4357,7 @@ le zone d’incontro.292
 290
 291
 292
+293
 
 66
 
@@ -4385,7 +4390,7 @@ Art. 109
 Designazione delle strade principali; regolamentazione
 della precedenza
 
-1 Le strade principali (art. 57 cpv. 2 LCStr293) e i relativi numeri sono designati in
+1 Le strade principali (art. 57 cpv. 2 LCStr294) e i relativi numeri sono designati in
 
 un’ordinanza speciale. «Tavolette numerate per le strade principali» (4.57) sono
 collocate soltanto sulle strade principali più importanti, conformemente all’articolo 56.
@@ -4393,13 +4398,13 @@ collocate soltanto sulle strade principali più importanti, conformemente all’
 
 rete delle strade principali secondo l’ordinanza di cui al capoverso 1; con il consenso
 dell’Ufficio federale può, nelle località di una certa importanza, designare o sopprimere altre strade principali. Il collocamento del segnale «Strada principale» (3.03)
-non è oggetto né di decisione né di pubblicazione (art. 107 cpv. 3).294
+non è oggetto né di decisione né di pubblicazione (art. 107 cpv. 3).295
 3 Quando due o più strade principali si incontrano, l’autorità sopprime a favore di
 
 una delle strade la precedenza delle altre collocando il segnale di «Stop» (3.01) o il
 segnale «Dare precedenza» (3.02) oppure ordina in casi speciali la precedenza da
 destra prevista dalla legge collocando il segnale «Fine della strada principale»
-(3.04).295
+(3.04).296
 4 Se le condizioni della strada o della circolazione lo esigono, quando strade secon-
 
 darie si incontrano, l’autorità può derogare alla norma della precedenza da destra
@@ -4414,26 +4419,26 @@ Art. 110
 
 Regolamentazione della circolazione sulle strade di grande traffico
 
-1 Sono strade di grande transito (art. 2 cpv. 1 lett. a e art. 3 cpv. 3 LCStr296) le auto-
+1 Sono strade di grande transito (art. 2 cpv. 1 lett. a e art. 3 cpv. 3 LCStr297) le auto-
 
 strade, le semiautostrade e le strade principali.
 2 L’Ufficio federale emana regolamentazioni locali del traffico nell’ambito dell’arti-
 
 colo 3 capoverso 4 LCStr sulle strade nazionali di 1a e 2a classe (art. 2 cpv. 3bis
 LCStr). I Cantoni possono prendere siffatti provvedimenti se questi sono in relazione
-con la costruzione o la manutenzione e non valgono oltre un anno.297
+con la costruzione o la manutenzione e non valgono oltre un anno.298
 3 Su richiesta, il Consiglio federale può far esaminare regolamentazioni locali sul
 
 traffico in vigore sulle strade di grande transito ed eventualmente sopprimerle.
-293
 294
+295
 
 RS 741.01
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-295 Nuovo testo giusta il n. II 5 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
-296 RS 741.01
-297 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° gen. 2003
+296 Nuovo testo giusta il n. II 5 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+297 RS 741.01
+298 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3213).
 
 67
@@ -4444,21 +4449,21 @@ Circolazione stradale
 
 4 I cantoni accertano quali siano i pesi e le dimensioni ammissibili sulle strade di
 
-grande transito per i veicoli e i trasporti speciali (art. 78–85 ONC298).
-5 ...299
+grande transito per i veicoli e i trasporti speciali (art. 78–85 ONC299).
+5 ...300
 
 Art. 111
 
 Strade postali di montagna; strade appartenenti alla Confederazione
 
-1 ...300
+1 ...301
 2 Le decisioni che limitano o vietano la circolazione pubblica sulle strade e sui fondi
 
-appartenenti alla Confederazione (art. 2 cpv. 5 LCStr301) sono prese dal dipartimento
+appartenenti alla Confederazione (art. 2 cpv. 5 LCStr302) sono prese dal dipartimento
 federale cui è subordinato l’ufficio o l’organismo incaricato dall’amministrazione
-della strada o dei fondi. La Posta Svizzera e il Consiglio dei politecnici sono competenti per i loro fondi.302
+della strada o dei fondi. La Posta Svizzera e il Consiglio dei politecnici sono competenti per i loro fondi.303
 3 Le decisioni sono pubblicate nel Foglio federale e indicano le possibilità di ricorso
-secondo le disposizioni generali concernenti l’organizzazione giudiziaria.303
+secondo le disposizioni generali concernenti l’organizzazione giudiziaria.304
 
 Art. 112
 
@@ -4474,7 +4479,7 @@ Aree di circolazione su proprietà privata
 
 1 Sulle aree di circolazione pubbliche appartenenti a privati, l’autorità può ordinare
 
-regolamentazioni e limitazioni del traffico dopo aver sentito il proprietario.304
+regolamentazioni e limitazioni del traffico dopo aver sentito il proprietario.305
 2 Per assicurare la sicurezza della circolazione sulle strade pubbliche, l’autorità può
 
 ordinare i provvedimenti che s’impongono, anche allo sbocco di strade e di vie che
@@ -4487,11 +4492,11 @@ direttive dell’autorità.
 4 I segnali destinati alla circolazione su fondo privato devono essere applicati in
 
 modo tale che non si rivolgano agli utenti della strada pubblica.
-298
 299
 300
 301
 302
+303
 
 RS 741.11
 Abrogato dal n. I dell’O del 3 lug. 2002 (RU 2002 3213).
@@ -4499,9 +4504,9 @@ Abrogato dal n. I dell’O del 12 feb. 1992 (RU 1992 514).
 RS 741.01
 Nuovo testo giusta il n. II 21 dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1997 704).
-303 Nuovo testo giusta il n. II 63 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+304 Nuovo testo giusta il n. II 63 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-304 Nuovo testo giusta il n. I dell’O del 12 feb. 1992, in vigore dal 15 mar. 1992
+305 Nuovo testo giusta il n. I dell’O del 12 feb. 1992, in vigore dal 15 mar. 1992
 (RU 1992 514).
 
 68
@@ -4511,17 +4516,17 @@ Segnaletica stradale – O
 741.21
 
 Capitolo 16: Disposizioni penali e disposizioni finali
-Art. 114305
+Art. 114306
 
-Disposizioni penali306
+Disposizioni penali
 
-1 È punito con l’arresto o con la multa:
+1 È punito con la multa307:
 
 a.
 
 chi colloca pubblicità stradale contrariamente alle prescrizioni;
 
-b.307 chi regola il traffico senza disporre della necessaria autorizzazione (art. 67
+b.308 chi regola il traffico senza disporre della necessaria autorizzazione (art. 67
 cpv. 3);
 c.
 
@@ -4529,9 +4534,9 @@ chi fabbrica, distribuisce o usa dischi di parcheggio non autorizzati.
 
 2 L’imprenditore o la persona responsabile della segnaletica di un cantiere che viola
 
-le disposizioni della presente ordinanza sulla segnaletica dei cantieri è punito con
-l’arresto o con la multa.
-Art. 115308
+le disposizioni della presente ordinanza sulla segnaletica dei cantieri è punito con la
+multa.
+Art. 115309
 
 Applicazione dell’ordinanza, eccezioni
 
@@ -4551,21 +4556,21 @@ Art. 116
 
 Abrogazione e modifica del diritto precedente
 
-1. L’ordinanza del 31 maggio 1963309 sulla segnaletica stradale è abrogata.
-
-305
+1. L’ordinanza del 31 maggio 1963310 sulla segnaletica stradale è abrogata.
+2. Il decreto del Consiglio federale del 2 settembre 1970311 concernente le strade di
+grande transito è modificato come segue:
 306
-
 307
 308
-
 309
+
+310
+311
 
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 438).
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2105). Di detta modifica é stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4495).
 Nuovo testo giusta il n. 8 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
@@ -4573,6 +4578,7 @@ Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle com
 (RS 172.217.1).
 [RU 1963 537, 1967 267 art. 23 cpv. 2 lett. c, 1969 811 art. 36 n. 3, 1971 1882,
 1975 1216]
+[RU 1970 1901, 1978 1701. RU 1983 678 art. 7]
 
 69
 
@@ -4580,8 +4586,6 @@ Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle com
 
 Circolazione stradale
 
-2. Il decreto del Consiglio federale del 2 settembre 1970310 concernente le strade di
-grande transito è modificato come segue:
 Art. 1
 ...
 Art. 3 cpv. 1
@@ -4592,7 +4596,7 @@ All. II, A, nota in calce*
 ...
 All. II, C, nota in calce*
 ...
-3. L’ordinanza del 24 maggio 1972311 concernente il trasporto di merci pericolose
+3. L’ordinanza del 24 maggio 1972312 concernente il trasporto di merci pericolose
 su strada è modificata come segue:
 Art. 16 cpv. 2 lett. c
 ...
@@ -4617,12 +4621,14 @@ al più tardi entro il 1° gennaio 1985 da linee di guida ai sensi dell’artico
 
 ordinanza è soppressa o adattata appena possibile: la pubblicità per terzi è sostituita
 al più tardi entro il 1° gennaio 1983; la pubblicità per conto proprio e le insegne di
-310
-311
+ditte entro il 1° gennaio 1985. La pubblicità applicata ai montanti degli indicatori di
+direzione luminosi secondo il vecchio diritto è tolta entro il 1° gennaio 1993 al più
+tardi.
+
+312
 
 70
 
-[RU 1970 1901, 1978 1701. RU 1983 678 art. 7]
 [RU 1972 2097 2308, 1973 1279, 1974 799, 1975 1553 n. I, II cpv. 2 1628 2589,
 1976 2163, 1979 1429, 1980 155 375 452 1132 1688, 1981 150 476, 1982 206 1224 1640,
 1983 478 1363. RU 1985 620 art. 36 cpv. 2]
@@ -4631,19 +4637,16 @@ Segnaletica stradale – O
 
 741.21
 
-ditte entro il 1° gennaio 1985. La pubblicità applicata ai montanti degli indicatori di
-direzione luminosi secondo il vecchio diritto è tolta entro il 1° gennaio 1993 al più
-tardi.
 4 I vecchi dischi di parcheggio che non rispondono alle esigenze della presente ordi-
 
 nanza possono essere adoperati fino al 1° gennaio 1982.
-Art. 117a312
+Art. 117a313
 
-Disposizione transitoria della modificazione del 19 giugno 1995313
+Disposizione transitoria della modifica del 19 giugno 1995314
 
 I segnali che non corrispondono alle esigenze della presente modificazione saranno
 sostituiti, non appena possibile, ma al più tardi entro il 31 dicembre 1998.
-Art. 117b314
+Art. 117b315
 
 Disposizione transitoria della modifica del 3 luglio 2002
 
@@ -4655,27 +4658,33 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1980.
 
-Disposizioni finali della modifica del 25 gennaio 1989315
+Disposizioni finali della modifica del 25 gennaio 1989316
 1 Segnali e demarcazioni non conformi alla presente modificazione devono essere
 
 sostituiti il più presto possibile, ma al massimo entro il 31 dicembre 1993. Sono salvi
 i capoversi 2–4.
 2 La segnaletica vigente per i ciclisti deve essere sostituita entro il 31 dicembre 1998
 
-mediante indicatori di direzione conformi all’articolo 54 capoverso 5316.
+mediante indicatori di direzione conformi all’articolo 54 capoverso 5317.
 3 Le demarcazioni per i conducenti dei veicoli a due ruote non conformi alla presente
 
 modificazione devono essere sostituite entro il 31 dicembre 1990 mediante le demarcazioni di cui all’articolo 74 capoversi 5–7
 4 Le croci vietanti il parcheggio (6.24) devono essere soppresse. entro il 30 giugno
 
-1989 (art. 79 cpv. 5317).
+1989 (art. 79 cpv. 5318).
 
-312
+Disposizione finale della modifica del 20 dicembre 1989319
+I segnali di velocità massima a 120 km/h sulle autostrade e a 80 km/h e oltre sulle
+strade fuori delle località (eccettuate le semiautostrade), coperti dal 1° gennaio 1985
+fino all’entrata in vigore della presente ordinanza, sono tolti entro il 1° giugno 1990.
+
 313
 314
 315
 316
 317
+318
+319
 
 Introdotto dal n. II 5 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i
 veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41)
@@ -4684,6 +4693,7 @@ Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° gen. 2003 (RU 20
 RU 1989 438
 Questo cpv. è abrogato.
 Questo cpv. è abrogato.
+RU 1990 66
 
 71
 
@@ -4691,12 +4701,7 @@ Questo cpv. è abrogato.
 
 Circolazione stradale
 
-Disposizione finale della modifica del 20 dicembre 1989318
-I segnali di velocità massima a 120 km/h sulle autostrade e a 80 km/h e oltre sulle
-strade fuori delle località (eccettuate le semiautostrade), coperti dal 1° gennaio 1985
-fino all’entrata in vigore della presente ordinanza, sono tolti entro il 1° giugno 1990.
-
-Disposizioni finali della modifica del 7 marzo 1994319
+Disposizioni finali della modifica del 7 marzo 1994320
 1 Segnali e demarcazioni che non corrispondono alla presente modificazione devono
 
 essere sostituiti il più presto possibile, salvo il capoverso 2, il più tardi però entro il
@@ -4704,7 +4709,7 @@ essere sostituiti il più presto possibile, salvo il capoverso 2, il più tardi 
 2 Le «Tavolette numerate per le strade europee» (4.56) nonché le «Tavolette numerate per le autostrade e le semiautostrade» (4.58) devono essere collocate il più tardi
 entro il 31 dicembre 1996.
 
-Disposizioni finali della modifica del 1 aprile 1998320
+Disposizioni finali della modifica del 1 aprile 1998321
 1 Segnali
 
 e demarcazioni che non corrispondono alla presente modifica devono
@@ -4713,7 +4718,7 @@ essere sostituiti entro il 31 dicembre 2002.
 2 Il disco di parcheggio che risponde al diritto vigente può essere utilizzato nelle
 zone blu e rosse fino al 31 dicembre 2002.
 
-Disposizioni finali della modifica del 28 settembre 2001321
+Disposizioni finali della modifica del 28 settembre 2001322
 1 La «Tavoletta numerata per raccordi» (4.59) e la «Tavoletta numerata per ramifica-
 
 zioni» (4.59.1) devono essere collocate entro il 31 dicembre 2003.
@@ -4726,18 +4731,23 @@ norma del traffico.
 d’incontro» (2.59.5) e «Fine della zona d’incontro» (2.59.6) devono essere collocati
 al più tardi entro il 31 dicembre 2003.
 
-Disposizioni finali relative alla modifica del 17 agosto 2005322
+Disposizioni finali relative alla modifica del 17 agosto 2005323
 1 Gli elementi costruttivi non autorizzati di cui all’articolo 72 capoverso 1bis devono
 essere rimossi entro la fine del 2010.
-318
-319
+2 Se sono in contrasto con l’articolo 102 capoverso 2 i segnali di piccolo formato
+
+secondo il diritto previgente devono essere sostituiti entro la fine del 2010.
+3 I segnali non illuminati o non retroriflettenti devono essere sostituiti entro la fine
+
+del 2012.
+
 320
 321
 322
+323
 
 72
 
-RU 1990 66
 RU 1994 1103
 RU 1998 1440
 RU 2001 2719
@@ -4747,12 +4757,6 @@ Segnaletica stradale – O
 
 741.21
 
-2 Se sono in contrasto con l’articolo 102 capoverso 2 i segnali di piccolo formato
-
-secondo il diritto previgente devono essere sostituiti entro la fine del 2010.
-3 I segnali non illuminati o non retroriflettenti devono essere sostituiti entro la fine
-
-del 2012.
 4 I segnali «Direzione della prossima uscita di sicurezza e distanza da essa» (4.94) e
 
 «Uscita di sicurezza» (4.95) devono essere collocati nelle gallerie entro la fine del
@@ -4776,7 +4780,7 @@ gente possono essere utilizzati fino alla loro scadenza, ma non oltre la fine de
 
 Circolazione stradale
 
-Allegato 1323
+Allegato 1324
 
 Dimensioni dei segnali e delle demarcazioni
 (art. 102, cpv. 1)
@@ -4811,7 +4815,7 @@ Altezza dei caratteri «Limite generale»
 – Larghezza
 – Altezza
 
-323
+324
 
 74
 
@@ -4895,6 +4899,9 @@ Aggiornato giusta il n. II delle O del 19 ott. 1983 (RU 1983 1651), del 25 gen. 
 
 Segnaletica stradale – O
 
+Formato
+grande
+
 III. Segnali di precedenza
 1. Segnali triangolari (3.02, 3.05 à 3.08)
 – Lunghezza del lato
@@ -4914,6 +4921,15 @@ provenienti in senso inverso» (3.09)
 – Larghezza del bordo
 5. ...
 6. Segnali 3.20 à 3.25
+
+Formato
+intermedio
+
+Formato
+normale
+
+Formato
+piccolo
 
 150 cm
 11 cm
@@ -5053,22 +5069,39 @@ Le istruzioni del DATEC si applicano per quel
 che concerne l’aspetto e le dimensioni
 con restrizioni»(4.77.1)
 d. Segnale «Funzioni religiose» (4.91)
-– Larghezza
-–
-–
-66 cm
-–
-– Altezza
-–
-–
-100 cm
-–
 
 75
 
 741.21
 
 Circolazione stradale
+
+Formato
+grande
+
+– Larghezza
+– Altezza
+
+–
+–
+
+Formato
+intermedio
+
+–
+–
+
+Formato
+normale
+
+Formato
+piccolo
+
+66 cm
+100 cm
+
+–
+–
 
 e. Segnale «Uscita di scampo» (4.24)
 
@@ -5136,9 +5169,8 @@ al di sopra delle corsie su strada
 seconda dell’iscriprincipale (4.41, 4.42)
 zione; l’altezza dei
 caratteri è di 17,5 cm,
-21 cm o 28 cm324
-
-324
+21 cm o 28 cm325
+325
 
 76
 
@@ -5147,6 +5179,9 @@ Come altezza dei caratteri è da intendere l’altezza delle lettere maiuscole.
 741.21
 
 Segnaletica stradale – O
+
+Formato
+grande
 
 5. Casi speciali
 a. «Indicatore di direzione per aziende»
@@ -5169,7 +5204,7 @@ restrizione» (4.55)
 – Altezza
 6. Tavolette numerate
 a. Tavolette numerate per le strade
-principali (4.57)325
+principali (4.57)326
 – Altezza
 – Altezza dei caratteri
 – Larghezza
@@ -5177,7 +5212,18 @@ principali (4.57)325
 numero 11
 – con due cifre
 
+326
+
 –
+
+Formato
+intermedio
+
+Formato
+normale
+
+Formato
+piccolo
 
 –
 
@@ -5231,16 +5277,37 @@ che concerne l’aspetto e le dimensioni
 sopra la corsia 29 cm
 14 cm, su segnali
 sopra la corsia 21 cm
-
 17 cm, su segnali collocati al di sopra della
 carreggiata 23 cm
 25 cm, su segnali collocati al di sopra della
 carreggiata 35 cm
-Per quanto concerne l’aspetto e le dimensioni si
-applicano le istruzioni del DATEC
+
+Per gli indicatori di direzione e gli indicatori di direzione avanzati, non si utilizza per la
+numerazione delle strade caratteri più grandi di quelli in uso sugli altri dati;
+eventualmente la bordatura del numero è ridotta di conseguenza.
+
+77
+
+741.21
+
+Circolazione stradale
+
+Formato
+grande
+
+Formato
+intermedio
+
+Formato
+normale
+
+Formato
+piccolo
 
 b. Tavolette numerate per le strade
+Per quanto concerne l’aspetto e le dimensioni si
 europee (4.56)
+applicano le istruzioni del DATEC
 Tavolette numerate per le
 autostrade e le semiautostrade (4.58)
 Tavoletta numerata per raccordi (4.59)
@@ -5250,27 +5317,34 @@ e sulle semiautostrade
 1. In generale
 La dimensione varia secondo l’iscrizione;
 l’altezza dei caratteri è di 28 cm, 35 cm o
-42 cm sulle autostrade e semiautostrade326
-325
-
-Per gli indicatori di direzione e gli indicatori di direzione avanzati, non si utilizza per la
-numerazione delle strade caratteri più grandi di quelli in uso sugli altri dati;
-eventualmente la bordatura del numero è ridotta di conseguenza.
-326 Come altezza dei caratteri è da intendere l’altezza delle lettere maiuscole.
-
-77
-
-741.21
-
+42 cm sulle autostrade e semiautostrade327
 2. Casi speciali
 a. Cartello Indicatore d’uscita (4.63)
 – Larghezza
+200 cm
+200 cm
+–
+–
 – Altezza
+200 cm
+200 cm
+–
+–
 b. Cartello di ramificazione (4.66)
 – Larghezza
+250 cm
+250 cm
+–
+–
 – Altezza
+275 cm
+275 cm
+–
+–
 c. Cartelli indicanti i chilometri (4.72)
+Per quanto concerne l’aspetto e le dimensioni si
 d. Cartelli indicanti gli ettometri (4.73)
+applicano le istruzioni del DATEC.
 V. Tavole e cartelli complementari
 5.01, 5.03, 5.07, 5.11, 5.12, 5.15, 5.17
 
@@ -5285,30 +5359,13 @@ V. Tavole e cartelli complementari
 5.14
 – Lunghezza del lato
 
-Circolazione stradale
+5.16
+– Lunghezza del lato
 
-200 cm
-200 cm
+327
 
-200 cm
-200 cm
+78
 
-–
-–
-
-–
-–
-
-250 cm
-250 cm
-–
-–
-275 cm
-275 cm
-–
-–
-Per quanto concerne l’aspetto e le dimensioni si
-applicano le istruzioni del DATEC.
 La larghezza delle tavole risp. dei cartelli
 corrisponde alla larghezza del segnale cui sono
 aggiunti; l’altezza è circa 1/4 della
@@ -5346,11 +5403,31 @@ utilizzati in forma rettangolare; la larghezza
 corrisponde alla larghezza del segnale cui
 sono aggiunti; l’altezza è circa 1/3 della
 larghezza.
-
-5.16
-– Lunghezza del lato
-
 100 cm
+
+80 cm
+
+60 cm
+
+Come altezza dei caratteri è da intendere l’altezza delle lettere maiuscole.
+
+40 cm
+
+741.21
+
+Segnaletica stradale – O
+
+Formato
+grande
+
+Formato
+intermedio
+
+Formato
+normale
+
+Formato
+piccolo
 
 VI. Colonnette (6.30, 6.31)
 
@@ -5362,122 +5439,91 @@ VII. Demarcazioni (6.01–6.26)
 Per quanto concerne l’aspetto e le dimensioni si
 applicano le istruzioni del DATEC
 
-78
-
-80 cm
-
-60 cm
-
-40 cm
-
-741.21
-
-Segnaletica stradale – O
-
-Allegato 2327
-
-Figure dei segnali e delle demarcazioni
-(Art. 1 cpv. 3.)
-
-1. Segnali di pericolo (art. 3–15)
-a. Pericolo inerenti alla strada (art. 4–10)
-
-1.01 Curva a destra
-(Art. 4)
-
-1.02 Curva a sinistra
-(Art. 4)
-
-1.03 Doppia curva, la prima a destra
-(Art. 4)
-
-1.04 Doppia curva, la prima a sinistra
-(Art. 4)
-
-327
-
-Aggiornato giusta il n. II delle O del 19 ott. 1983 (RU 1983 1651), del 25 gen. 1989
-(RU 1989 438), del 12 feb. 1992 (RU 1992 514), il n. II 2 dell’O del 7 mar. 1994
-(RU 1994 816), il n. I dell’O del 7 mar. 1994 (RU 1994 1103), il n. 5 dell’all. dell’O
-del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41),
-il n. II delle O del 1° apr. 1998 (RU 1998 1440), del 28 set. 2001 (RU 2001 2719),
-del 15 mag. 2002 (RU 2002 1935), del 20 set. 2002 (RU 2002 3174), il n. II 1 dell’all.
-all’O del 12. nov. 2003 (RU 2003 4289) ed il n. II cpv. 1 del’O del 17 ago. 2005, in vigore
-dal 1° mar. 2006 (RU 2005 4495). Vedi anche le disp. fin. di detta modifica avanti l’all. 1.
-
 79
 
 741.21
 
 Circolazione stradale
 
-1.05 Strada sdrucciolevole
-(Art. 5)
+Allegato 2328
 
-1.06 Cunetta
-(Art. 6)
+Figure dei segnali e delle demarcazioni
+(art. 1 cpv. 3.)
 
-1.07 Strada stretta
-(Art. 7)
+1. Segnali di pericolo (art. 3–15)
+a. Pericolo inerenti alla strada (art. 4–10)
 
-1.08 Restringimento a destra
-(Art. 7)
+1.01 Curva a destra
+(art. 4)
 
-1.09 Restringimento a sinistra
-(Art. 7)
+1.02 Curva a sinistra
+(art. 4)
 
-1.10 Discesa pericolosa
-(Art. 8)
+1.03 Doppia curva, la prima a destra
+(art. 4)
+
+1.04 Doppia curva, la prima a sinistra
+(art. 4)
+
+328
 
 80
+
+Aggiornato dai n. II delle O del 19 ott. 1983 (RU 1983 1651), del 25 gen. 1989
+(RU 1989 438), del 12 feb. 1992 (RU 1992 514), dal n. II 2 dell’O del 7 mar. 1994
+(RU 1994 816), dal n. I dell’O del 7 mar. 1994 (RU 1994 1103), dal n. 5 dell’all. dell’O
+del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41),
+dal n. II delle O del 1° apr. 1998 (RU 1998 1440), del 28 set. 2001 (RU 2001 2719), del
+15 mag. 2002 (RU 2002 1935), dal n. II 1 dell’all. all’O del 12. nov. 2003
+(RU 2003 4289), dal n. II cpv. 1 del’O del 17 ago. 2005 (RU 2005 4495, vedi anche le
+disp. fin. di detta modifica avanti l’all. 1) e dal n. II dell’O del 28 mar. 2007, in vigore dal
+1° lug. 2007 (RU 2007 2105).
 
 741.21
 
 Segnaletica stradale – O
 
-1.11 Salita ripida
-(Art. 8)
+1.05 Strada sdrucciolevole
+(art. 5)
 
-1.12 Ghiaia
-(Art. 8)
+1.06 Cunetta
+(art. 6)
 
-1.13 Caduta di sassi
-(Art. 8)
+1.07 Strada stretta
+(art. 7)
 
-1.14 Lavori
-(Art. 9)
+1.08 Restringimento a destra
+(art. 7)
 
-1.15 Barriere
-(Art. 10)
+1.09 Restringimento a sinistra
+(art. 7)
 
-1.16 Passaggio a livello senza barriere
-(Art. 10)
+1.10 Discesa pericolosa
+(art. 8)
 
 81
 
 741.21
 
-1.17 Tavole indicatrici di distanza
-(Art. 10)
-
 Circolazione stradale
 
-1.18 Tram
-(Art. 10)
+1.11 Salita ripida
+(art. 8)
 
-b. Altri pericoli (art. 11–15)
+1.12 Ghiaia
+(art. 8)
 
-1.22 Pedoni
-(Art. 11)
+1.13 Caduta di sassi
+(art. 8)
 
-1.23 Bambini
-(Art. 11)
+1.14 Lavori
+(art. 9)
 
-1.24 Passaggio di selvaggina
-(Art. 12)
+1.15 Barriere
+(art. 10)
 
-1.25 Animali
-(Art. 12)
+1.16 Passaggio a livello senza barriere
+(art. 10)
 
 82
 
@@ -5485,29 +5531,55 @@ b. Altri pericoli (art. 11–15)
 
 Segnaletica stradale – O
 
-1.26 Traffico in senso inverso
-(Art. 13)
+1.17 Tavole indicatrici di distanza
+(art. 10)
 
-1.27 Segnali luminosi
-(Art. 14)
+1.18 Tram
+(art. 10)
 
-1.28 Velivoli
-(Art. 14)
+b. Altri pericoli (art. 11–15)
 
-1.29 Vento laterale
-(Art. 14)
+1.22 Pedoni
+(art. 11)
 
-1.30 Altri pericoli
-(Art. 15)
+1.23 Bambini
+(art. 11)
 
-1.31 1.31 Colonna
-(Art. 14)
+1.24 Passaggio di selvaggina
+(art. 12)
+
+1.25 Animali
+(art. 12)
 
 83
 
 741.21
 
 Circolazione stradale
+
+1.26 Traffico in senso inverso
+(art. 13)
+
+1.27 Segnali luminosi
+(art. 14)
+
+1.28 Velivoli
+(art. 14)
+
+1.29 Vento laterale
+(art. 14)
+
+1.30 Altri pericoli
+(art. 15)
+
+1.31 1.31 Colonna
+(art. 14)
+
+84
+
+741.21
+
+Segnaletica stradale – O
 
 1.32 Ciclisti
 (art. 11)
@@ -5518,103 +5590,66 @@ a. Divieti di circolazione, limitazioni delle dimensioni e del peso (art. 18–2
 2.01 Divieto generale di
 circolazione nelle due
 direzioni
-(Art. 18)
+(art. 18)
 
 2.02 Divieto di accesso
-(Art. 18)
-
-2.04 Divieto di circolazione
-per i motoveicoli
-(Art. 19)
-
-2.05 Divieto di circolazione 2.06
-per i velocipedi e i ciclomotori
-(Art. 19)
-
-84
+(art. 18)
 
 2.03 Divieto di circolazione per gli
 autoveicoli
-(Art. 19)
+(art. 19)
+
+2.04 Divieto di circolazione
+per i motoveicoli
+(art. 19)
+
+2.05 Divieto di circolazione 2.06
+per i velocipedi e i ciclomotori
+(art. 19)
 
 Divieto di circolazione per i ciclomotori
-(Art. 19)
-
-741.21
-
-Segnaletica stradale – O
-
-2.07 Divieto di circolazione
-per gli autocarri
-(Art. 19)
-
-2.08 Divieto di circolazione
-per gli autobus
-(Art. 19)
-
-2.09 Divieto di circolazione per i rimorchi
-(Art. 19)
-
-2.09.1 Divieto di circolazione 2.10 ...
-per i rimorchi eccettuati
-i semirimorchi e i
-rimorchi a un asse
-(Art. 19)
-
-2.10.1 Divieto di circolazione per i veicoli
-che trasportano merci
-pricolose
-(Art. 19)
-
-2.11 Divieto di circolazione 2.12 Divieto di circolazione
-per i veicoli il cui carico
-per gli animali
-può inquinare le acque
-(Art. 19)
-(Art. 19)
-
-2.13 Divieto di circolazione per gli
-autoveicoli e i
-motoveicoli
-(esempio)
-(Art. 19)
+(art. 19)
 
 85
 
 741.21
 
+2.07 Divieto di circolazione
+per gli autocarri
+(art. 19)
+
 Circolazione stradale
 
-2.14 Divieto di circolazione
-per gli autoveicoli i
-motoveicoli e i ciclomotori (esempio)
-(Art. 19)
+2.08 Divieto di circolazione
+per gli autobus
+(art. 19)
 
-2.15 Accesso vietato ai
-pedoni
-(Art. 19)
+2.09 Divieto di circolazione per i rimorchi
+(art. 19)
 
-2.15.1 Divieto di sciare
-(Art. 19)
+2.09.1 Divieto di circolazione 2.10 ...
+per i rimorchi, eccettuati
+i semirimorchi e i
+rimorchi ad asse centrale
+(art. 19)
 
-2.15.2 Divieto di slittare
-(Art. 19)
+2.10.1 Divieto di circolazione per i veicoli
+che trasportano merci
+pricolose
+(art. 19)
 
-2.15.3 Divieto di circolazione
-per mezzi simili
-a veicoli (Art. 19)
+2.11 Divieto di circolazione 2.12 Divieto di circolazione
+per i veicoli il cui carico
+per gli animali
+può inquinare le acque
+(art. 19)
+(art. 19)
 
-2.16 Peso massimo
-(Art. 20)
-
-2.17 Pressione sull’asse
-(Art. 20)
-
-2.18 Larghezza massima
-(Art. 21)
-
-2.19 Altezza massima
-(Art. 21)
+2.13 Divieto di circolazione per gli
+autoveicoli e i
+motoveicoli
+(esempio)
+(art. 19)
 
 86
 
@@ -5622,34 +5657,36 @@ a veicoli (Art. 19)
 
 Segnaletica stradale – O
 
-2.20 Lunghezza
-massima
-(Art. 21)
+2.14 Divieto di circolazione
+per gli autoveicoli i
+motoveicoli e i ciclomotori (esempio)
+(art. 19)
 
-b. Prescrizioni per i veicoli in movimento e limitazioni del parcheggio
-(art. 2a e 22–32)
+2.15 Accesso vietato ai
+pedoni
+(art. 19)
 
-2.30 Velocità massima
-(Art. 22)
+2.15.1 Divieto di sciare
+(art. 19)
 
-2.30.1 Velocità massima 50,
-Limite generale
-(Art. 22)
+2.15.2 Divieto di slittare
+(art. 19)
 
-2.31 Velocità minima
-(Art. 23)
+2.15.3 Divieto di circolazione
+per mezzi simili
+a veicoli (art. 19)
 
-2.32 Direzione obbligatoria
-a destra
-(Art. 24)
+2.16 Peso massimo
+(art. 20)
 
-2.33 Direzione obbligatoria
-a sinistra
-(Art. 24)
+2.17 Pressione sull’asse
+(art. 20)
 
-2.34 Ostacolo da
-scansare a destra
-(Art. 24)
+2.18 Larghezza massima
+(art. 21)
+
+2.19 Altezza massima
+(art. 21)
 
 87
 
@@ -5657,49 +5694,34 @@ scansare a destra
 
 Circolazione stradale
 
-2.35 Direzione obbligatoria
+2.20 Lunghezza
+massima
+(art. 21)
+
+b. Prescrizioni per i veicoli in movimento e limitazioni del parcheggio
+(art. 2a e 22–32)
+
+2.30 Velocità massima
+(art. 22)
+
+2.30.1 Velocità massima 50,
+Limite generale
+(art. 22)
+
+2.31 Velocità minima
+(art. 23)
+
+2.32 Direzione obbligatoria
 a destra
-(Art. 24)
+(art. 24)
 
-2.36 Circolare diritto
-(Art. 24)
-
-2-37 Svoltare a destra
-(Art. 24)
-
-2.38 Svoltare a sinistra
-(Art. 24)
-
-2.39 Svoltare a destra o
+2.33 Direzione obbligatoria
 a sinistra
-(Art. 24)
+(art. 24)
 
-2.40 Circolare diritto o
-svoltare a destra
-(Art. 24)
-
-2.41 Circolare diritto o
-svoltare a sinistra
-(Art. 24)
-
-2.41.1 Area con percorso
-rotatorio obbligato
-(Art. 24)
-
-2.42 Divieto di svoltare
-a destra
-(Art. 25)
-
-2.43 Divieto di svoltare
-a sinistra
-(Art. 25)
-
-2.44 Divieto di sorpasso
-(Art. 26)
-
-2.45 Divieto di sorpasso
-per gli autocarri
-(Art. 26)
+2.34 Ostacolo da
+scansare a destra
+(art. 24)
 
 88
 
@@ -5707,37 +5729,49 @@ per gli autocarri
 
 Segnaletica stradale – O
 
-2.46 Divieto d’inversione
-(Art. 27)
+2.35 Direzione obbligatoria
+a destra
+(art. 24)
 
-2.47 Intervallo minimo
-(Art. 28)
+2.36 Circolare diritto
+(art. 24)
 
-2.48 Catene per la neve
-obbligatorie
-(Art. 29)
+2-37 Svoltare a destra
+(art. 24)
 
-2.49 Divieto di fermata
-(Art. 30)
+2.38 Svoltare a sinistra
+(art. 24)
 
-2.50 Divieto di parcheggio
-(Art. 30)
+2.39 Svoltare a destra o
+a sinistra
+(art. 24)
 
-2.51 Fermata al posto
-di dogana
-(Art. 31)
+2.40 Circolare diritto o
+svoltare a destra
+(art. 24)
 
-2.52 Polizia
-(Art. 31)
+2.41 Circolare diritto o
+svoltare a sinistra
+(art. 24)
 
-2.53 Fine della velocità
-massima
-(Art. 32)
+2.41.1 Area con percorso
+rotatorio obbligato
+(art. 24)
 
-2.53.1 Fine della velocità
-massima 50, Limite
-generale
-(Art. 22)
+2.42 Divieto di svoltare
+a destra
+(art. 25)
+
+2.43 Divieto di svoltare
+a sinistra
+(art. 25)
+
+2.44 Divieto di sorpasso
+(art. 26)
+
+2.45 Divieto di sorpasso
+per gli autocarri
+(art. 26)
 
 89
 
@@ -5745,41 +5779,37 @@ generale
 
 Circolazione stradale
 
-2.54 Fine della velocità
-minima
-(Art. 32)
+2.46 Divieto d’inversione
+(art. 27)
 
-2.55 Fine del divieto di
-sorpasso
-(Art. 32)
+2.47 Intervallo minimo
+(art. 28)
 
-2.56 Fine del divieto di
-sorpasso per gli
-autocarri
-(Art. 32)
+2.48 Catene per la neve
+obbligatorie
+(art. 29)
 
-2.56.1 Fine del divieto
-parziale di circolazione
-(esempio)
-(Art. 32)
+2.49 Divieto di fermata
+(art. 30)
 
-2.57 Fine dell’obbligo di
-utilizzare le catene
-per la neve
-(Art. 32)
+2.50 Divieto di parcheggio
+(art. 30)
 
-2.58 Via Libera
-(Art. 32)
+2.51 Fermata al posto
+di dogana
+(art. 31)
 
-2.59.1 Segnale per zone
-2.59.2 Fine del segnale per
-(ad es. limite di velocità
-zone (ad es. limite
-massima di 30 km/h)
-di velocità massimo
-(Art. 2a e 22a)
-di 30 km/h)
-(Art. 2a)
+2.52 Polizia
+(art. 31)
+
+2.53 Fine della velocità
+massima
+(art. 32)
+
+2.53.1 Fine della velocità
+massima 50, Limite
+generale
+(art. 22)
 
 90
 
@@ -5787,110 +5817,152 @@ di 30 km/h)
 
 Segnaletica stradale – O
 
-2.59.3 Zona pedonale
-(Art. 2a e 22c)
+2.54 Fine della velocità
+minima
+(art. 32)
 
-2.59.5 Zone d’incontro
-(Art. 2a e 22b)
+2.55 Fine del divieto di
+sorpasso
+(art. 32)
 
-2.59.4 Fine della zone
-pedonale
-(Art. 2a)
+2.56 Fine del divieto di
+sorpasso per gli
+autocarri
+(art. 32)
 
-2.59.6 Fine della zona d’incontro
-(Art. 2a)
+2.56.1 Fine del divieto
+parziale di circolazione
+(esempio)
+(art. 32)
 
-c. Strada speciali, carreggiate e corsie riservate ai bus (art. 33–34)
-Sistema di segnali luminosi per la chiusura temporanea delle corsie (art. 69)
+2.57 Fine dell’obbligo di
+utilizzare le catene
+per la neve
+(art. 32)
 
-2.60 Ciclopista
-(Art. 33)
+2.58 Via Libera
+(art. 32)
 
-2.60.1 Fine della ciclopista
-(Art. 33)
-
-2.61 Strada pedonale
-(Art. 33)
+2.59.1 Segnale per zone
+2.59.2 Fine del segnale per
+(ad es. limite di velocità
+zone (ad es. limite
+massima di 30 km/h)
+di velocità massimo
+(art. 2a e 22a)
+di 30 km/h)
+(art. 2a)
 
 91
 
 741.21
 
+2.59.3 Zona pedonale
+(art. 2a e 22c)
+
+2.59.5 Zone d’incontro
+(art. 2a e 22b)
+
 Circolazione stradale
 
-2.62 Strada per cavalli
-da sella
-(Art. 33)
+2.59.4 Fine della zone
+pedonale
+(art. 2a)
 
-2.63 Ciclopista e strada
-pedonale divise per
-categoria
-(esempio)
-(Art. 33)
+2.59.6 Fine della zona d’incontro
+(art. 2a)
 
-2.64 Carreggiata riservata ai
-bus
-(Art. 34)
+c. Strada speciali, carreggiate e corsie riservate ai bus (art. 33–34)
+Sistema di segnali luminosi per la chiusura temporanea delle corsie (art. 69)
 
-2.65 Sistema di segnali luminosi per la chiusura
-temporanea delle corsie
-(Art. 69)
-
-2.63.1 Ciclopista e
-strada pedonale
-(esempio)
-(Art. 33)
-
-3. Segnali di precedenza (art. 35–43, art. 93)
-
-3.01 Stop
-(Art. 36)
+2.60 Ciclopista
+(art. 33)
 
 92
 
-3.011 ...
+2.60.1 Fine della ciclopista
+(art. 33)
 
-3.02 Dare precedenza
-(Art. 36)
+2.61 Strada pedonale
+(art. 33)
 
 741.21
 
 Segnaletica stradale – O
 
-3.03 Strada principale
-(Art. 37)
+2.62 Strada per cavalli
+da sella
+(art. 33)
 
-3.04 Fine della strada
-principale
-(Art. 38)
+2.63 Ciclopista e strada
+pedonale divise per
+categoria
+(esempio)
+(art. 33)
 
-3.05 Intersezione con strada senza
-precedenza
-(Art. 39)
+2.64 Carreggiata riservata ai
+bus
+(art. 34)
 
-3.06 Intersezione con precedenza
-da destra
-(Art. 40)
+2.65 Sistema di segnali luminosi per la chiusura
+temporanea delle corsie
+(art. 69)
 
-3.07 Entrata da destra
-(Art. 41)
+2.63.1 Ciclopista e
+strada pedonale
+(esempio)
+(art. 33)
 
-3.08 Entrata da sinistra
-(Art. 41)
+3. Segnali di precedenza (art. 35–43, art. 93)
+
+3.01 Stop
+(art. 36)
+
+3.011 ...
+
+3.02 Dare precedenza
+(art. 36)
 
 93
 
 741.21
 
+3.03 Strada principale
+(art. 37)
+
 Circolazione stradale
+
+3.04 Fine della strada
+principale
+(art. 38)
+
+3.05 Intersezione con strada senza
+precedenza
+(art. 39)
+
+3.06 Intersezione con precedenza
+da destra
+(art. 40)
+
+3.07 Entrata da destra
+(art. 41)
+
+3.08 Entrata da sinistra
+(art. 41)
+
+94
+
+741.21
+
+Segnaletica stradale – O
 
 3.09 Lasciar passare i veicoli provenienti
 in senso inverso
-(Art. 42)
+(art. 42)
 
 3.10 Precedenza rispetto
 al traffico inverso
-(Art. 42)
+(art. 42)
 
 3.11 ...
 
@@ -5903,59 +5975,16 @@ alternativa mente (art. 93)
 (art. 93)
 
 3.22 Croce di Sant’Andrea semplice
-(Art. 93)
+(art. 93)
 
 3.23 Croce di Sant’Andrea doppia
-(Art. 93)
+(art. 93)
 
 3.24 Croce di Sant’Andrea semplice
-(Art. 93)
+(art. 93)
 
 3.25 Croce di Sant’Andrea doppia
-(Art. 93)
-
-94
-
-741.21
-
-Segnaletica stradale – O
-
-4. Segnali di indicazione (art. 44–62 e art. 84–91)
-a. Segnali indicanti norme di comportamento (art. 44–48 e art. 54)
-
-4.01 Autostrada
-(Art. 45)
-
-4.02 Fine dell’autostrada
-(Art. 45)
-
-4.03 Semiautostrada
-(Art. 45)
-
-4.04 Fine della semiautostrada
-(Art. 45)
-
-4.05 Strada postale
-di montagna
-(Art. 45)
-
-4.06 Fine della strada
-postale di
-montagne
-(Art. 45)
-
-4.07 Galleria
-(Art. 45)
-
-4.08 Senso unico
-(Art. 46)
-
-4.08.1 Senso unico con
-circolazione di
-ciclisti in senso in
-verso
-(esempio)
-(Art. 46)
+(art. 93)
 
 95
 
@@ -5963,36 +5992,42 @@ verso
 
 Circolazione stradale
 
-4.09 Strada senza uscita
-(Art. 46)
+4. Segnali di indicazione (art. 44–62 e art. 84–91)
+a. Segnali indicanti norme di comportamento (art. 44–48 e art. 54)
 
-4.10 Zona di protezione
-delle acque
-(Art. 46)
+4.01 Autostrada
+(art. 45)
 
-4.11 Ubicazione di un
-passaggio pedonale
-(Art. 47)
+4.02 Fine dell’autostrada
+(art. 45)
 
-4.12 Sottopassaggio
-pedonale
-(Art. 47)
+4.03 Semiautostrada
+(art. 45)
 
-4.13 Cavalcavia pedonale
-(Art. 47)
+4.04 Fine della semiautostrada
+(art. 45)
 
-4.14 Ospedale
-(Art. 47)
+4.05 Strada postale
+di montagna
+(art. 45)
 
-4.15 Piazzuola
-(Art. 47)
+4.06 Fine della strada
+postale di
+montagne
+(art. 45)
 
-4.16 Posto di fermata per
-veicoli in panna
-(Art. 47)
+4.07 Galleria
+(art. 45)
 
-4.17 Parcheggio
-(Art. 48)
+4.08 Senso unico
+(art. 46)
+
+4.08.1 Senso unico con
+circolazione di
+ciclisti in senso in
+verso
+(esempio)
+(art. 46)
 
 96
 
@@ -6000,40 +6035,36 @@ veicoli in panna
 
 Segnaletica stradale – O
 
-4.18 Parcheggio
-con disco
-(Art. 48)
+4.09 Strada senza uscita
+(art. 46)
 
-4.19 Fine del parcheggio
-con disco
-(Art. 48)
+4.10 Zona di protezione
+delle acque
+(art. 46)
 
-4.20 Parcheggio contro
-pagamento
-(Art. 48)
+4.11 Ubicazione di un
+passaggio pedonale
+(art. 47)
 
-4.21 Parcheggio coperto
-(Art. 48)
+4.12 Sottopassaggio
+pedonale
+(art. 47)
 
-4.22 Distanza e direzione
-di un parcheggio
-(Art. 48)
+4.13 Cavalcavia pedonale
+(art. 47)
 
-4.23 Segnale avanzato
-per determinare
-categorie di veicoli
-(ad es. autocarri)
-(Art. 54)
+4.14 Ospedale
+(art. 47)
 
-4.24 Uscita di scampo
-(esempio)
-(Art. 47)
+4.15 Piazzuola
+(art. 47)
 
-4.25 Parcheggio con
-collegamento a un mezzo
-di trasporto pubblico
-(esempio)
-(Art. 48)
+4.16 Posto di fermata per
+veicoli in panna
+(art. 47)
+
+4.17 Parcheggio
+(art. 48)
 
 97
 
@@ -6041,47 +6072,40 @@ di trasporto pubblico
 
 Circolazione stradale
 
-b. Indicazione della direzione sulle strade principali e sulle strade secondarie
-(art. 49–56)
+4.18 Parcheggio
+con disco
+(art. 48)
 
-4.27 Inizio della località
-sulle strade principali
-(Art. 50)
+4.19 Fine del parcheggio
+con disco
+(art. 48)
 
-4.28 Fine della località
-sulle strade principali
-(Art. 50)
+4.20 Parcheggio contro
+pagamento
+(art. 48)
 
-4.29 Inizio della località
-sulle strade
-secondarie
-(Art. 50)
+4.21 Parcheggio coperto
+(art. 48)
 
-4.30 Fine della località
-sulle strade secondarie
-(Art. 50)
+4.22 Distanza e direzione
+di un parcheggio
+(art. 48)
 
-4.31 Indicatore di direzione per
-le autostrade e semiautostrade
-(Art. 57)
+4.23 Segnale avanzato
+per determinare
+categorie di veicoli
+(ad es. autocarri)
+(art. 54)
 
-4.32 Indicatore di direzione
-per le strade principali
-(Art. 51)
+4.24 Uscita di scampo
+(esempio)
+(art. 47)
 
-4.33 Indicatore di direzione
-per le strade secondarie
-(Art. 51)
-
-4.34 Indicatore di direzione
-per deviazione
-(Art. 55)
-
-4.34. Indicatore di direzione per deviazione
-1
-senza menzione del luogo
-di destinazione
-(Art. 55)
+4.25 Parcheggio con
+collegamento a un mezzo
+di trasporto pubblico
+(esempio)
+(art. 48)
 
 98
 
@@ -6089,83 +6113,131 @@ di destinazione
 
 Segnaletica stradale – O
 
-4.35 Indicatore di direzione
-a forma di tabella
-(Art. 51)
+b. Indicazione della direzione sulle strade principali e sulle strade secondarie
+(art. 49–56)
 
-4.36 Indicatore di direzione
-avanzato su strada principale
-(Art. 52)
+4.27 Inizio della località
+sulle strade principali
+(art. 50)
 
-4.37 Indicatore di direzione
-avanzato su strada seconda
-(Art. 52)
+4.28 Fine della località
+sulle strade principali
+(art. 50)
 
-4.38 Indicatore di direzione
-avanzato con ripartizione
-delle corsie su strada principale
-(Art. 52))
+4.29 Inizio della località
+sulle strade
+secondarie
+(art. 50)
 
-4.39 Indicatore di direzione
-avanzato con ripartizione
-delle corsie su strada secondarie
-(Art. 52)
+4.30 Fine della località
+sulle strade secondarie
+(art. 50)
 
-4.40 Indicatore di direzione
-avanzato annunciante
-una limitazione
-(Art. 52)
+4.31 Indicatore di direzione per
+le autostrade e semiautostrade
+(art. 57)
+
+4.32 Indicatore di direzione
+per le strade principali
+(art. 51)
+
+4.33 Indicatore di direzione
+per le strade secondarie
+(art. 51)
+
+4.34 Indicatore di direzione
+per deviazione
+(art. 55)
+
+4.34. Indicatore di direzione per deviazione
+1
+senza menzione del luogo
+di destinazione
+(art. 55)
 
 99
 
 741.21
 
+Circolazione stradale
+
+4.35 Indicatore di direzione
+a forma di tabella
+(art. 51)
+
+4.36 Indicatore di direzione
+avanzato su strada principale
+(art. 52)
+
+4.37 Indicatore di direzione
+avanzato su strada seconda
+(art. 52)
+
+4.38 Indicatore di direzione
+avanzato con ripartizione
+delle corsie su strada principale
+(art. 52))
+
+4.39 Indicatore di direzione
+avanzato con ripartizione
+delle corsie su strada secondarie
+(art. 52)
+
+4.40 Indicatore di direzione
+avanzato annunciante
+una limitazione
+(art. 52)
+
+100
+
+741.21
+
+Segnaletica stradale – O
+
 4.41 Cartello di preselezione collocato
 al di sopra di una corsia su strada
 principale
-(Art. 53)
-
-Circolazione stradale
+(art. 53)
 
 4.42 Cartello di preselezione collocato
 al di sopra di una corsia su strada
 secondaria
-(Art. 53)
+(art. 53)
 
 4.43 Cartello di preselezione
-(Art. 53)
+(art. 53)
 
 4.45 Indicatore di direzione
 per determinare categorie di veicoli
 (ad es. autocarri)
-(Art. 54)
+(art. 54)
 
 4.46 Indicatore di direzione
 «Parcheggio»
-(Art. 54)
+(art. 54)
 
 4.46.1 Indicatore di direzione
 «Parcheggio con collegamento
 a un mezzo di trasporto pubblico»
-(esempio) (Art. 54)
+(esempio) (art. 54)
 
 4.47
 
 Indicatore di direzione
 «Campeggio»
-(Art. 54)
+(art. 54)
 
 4.48
 
 Indicatore di direzione
 «Terreno per veicoli abitabili»
-(Art. 54)
+(art. 54)
 
 4.49
 
 Indicatore di direzione
 per aziende
-(Art. 54)
+(art. 54)
 
 4.50
 
@@ -6174,20 +6246,20 @@ per aziende
 4.50.1 Indicatore di direzione
 «Percorso raccomandato
 per ciclisti»
-(Art. 54)
-
-100
+(art. 54)
 
 4.50.2 ...
 
+101
+
 741.21
 
-Segnaletica stradale – O
+Circolazione stradale
 
 4.50.3 Indicatore di direzione
 «Percorso per
 Mountain-Bikes» (Esempio)
-(Art. 54)
+(art. 54)
 
 4.50.4 Indicatore di direzione «Percorso
 per mezzi simili a veicoli»
@@ -6224,51 +6296,51 @@ art. 54a)
 
 4.52
 
-Guida del traffico
-(Art. 54)
+102
 
-101
+Guida del traffico
+(art. 54)
 
 741.21
 
+Segnaletica stradale – O
+
 4.53 Indicatore di direzione avanzato
 annunciante una deviazione
-(Art. 55)
-
-Circolazione stradale
+(art. 55)
 
 4.54 Indicatore di direzione avanzato
 presso aree con percorso
 rotatorio obbligato (esempio)
-(Art. 52)
+(art. 52)
 
 4.55 Strada laterale che implica
 un pericolo o una restrizione
-(Art. 54)
+(art. 54)
 
 4.56 Tavoletta numerata per le 4.57 Tavoletta numestrade europee
 rata per le strade
-(Art. 56)
+(art. 56)
 principali
-(Art. 56)
+(art. 56)
 
 4.59 Tavoletta numerata per
 raccordi
 (art. 56)
 
-102
-
 4.58 Tavoletta numerata per
 autostrade e semiautostrade
-(Art. 56)
+(art. 56)
 
 4.59.1 Tavoletta numerata per
 ramificazioni
 (art.56)
 
+103
+
 741.21
 
-Segnaletica stradale – O
+Circolazione stradale
 
 c. Indicazione della direzione sulle autostrade e semiautostrade (art. 84–91)
 
@@ -6279,56 +6351,56 @@ raccordo
 4.62 Indicatore di direzione ai raccordi
 (Art 86
 
+4.64 Cartello di biforcazione
+(art. 86 e 87)
+
+104
+
 4.61 Indicatore di direzione avanzato
 ai raccordi
 (Art 86)
 
 4.63 Indicatore d’uscita
-(Art. 86)
+(art. 86)
 
-4.64 Cartello di biforcazione
-(Art. 86 e 87)
-
-103
+Segnaletica stradale – O
 
 741.21
 
-Circolazione stradale
-
 4.65 Cartello delle distanze in chilometri
-(Art. 86 e 87)
+(art. 86 e 87)
 
 4.66 Cartello di ramificazione
-(Art. 87)
+(art. 87)
 
 4.68 Secondo indicatore di direzione avanzato
 alle ramificazioni
-(Art. 87)
-
-104
+(art. 87)
 
 4.67 Primo indicatore di direzione avanzato
 alle ramificazioni
-(Art. 87)
+(art. 87)
 
 4.69 Cartello di preselezione
 collocato al di sopra di una
 corsia su autostrada o semiautostrada
-(Art. 86 e 87)
+(art. 86 e 87)
+
+105
 
 741.21
-
-Segnaletica stradale – O
 
 4.70 Tavola indicante
 un telefono di
 soccorso
-(Art. 89)
+(art. 89)
 
 4.72
 
+Circolazione stradale
+
 4.71 Cartello indicante un centro di polizia
-(Art. 89, cpv. 5)
+(art. 89, cpv. 5)
 
 Cartello indicante i chilometri
 (art. 89)
@@ -6341,87 +6413,86 @@ Cartello indicante gli ettometri
 d. Informazioni (art. 57–62)
 
 4.75 Stato delle strade
-(Art. 58)
-
-4.76 Preavviso sullo stato delle strade
-(Art. 58)
-
-105
-
-741.21
-
-Circolazione stradale
-
-4.77 Disposizione delle corsie (esempi)
-(Art. 59)
-
-4.77.1 Disposizione delle
-corsie con restrizioni
-(esempio)
-(Art. 59)328
-
-4.78 ...
-
-4.79 Campeggio
-(Art. 62)
-
-4.80 Terreno per veicoli
-abitabili
-
-4.81 Telefono
-(Art. 62)
-
-4.82 Primo soccorso
-(Art. 62)
-
-328
+(art. 58)
 
 106
 
-RU 1980 447
+4.76 Preavviso sullo stato delle strade
+(art. 58)
 
 741.21
 
 Segnaletica stradale – O
 
-(Art. 62)
+4.77 Disposizione delle corsie (esempi)
+(art. 59)
 
-4.83 Assistenza meccanica
-(Art. 62)
+4.77.1 Disposizione delle
+corsie con restrizioni
+(esempio)
+(art. 59)329
 
-4.84 Rifornimento
-(Art. 62)
+4.78 ...
 
-4.85 Albergo-motel
-(Art. 62)
+4.79 Campeggio
+(art. 62)
 
-4.86 Ristorante
-(Art. 62)
+4.80 Terreno per veicoli
+abitabili
+(art. 62)
 
-4.87 Bar
-(Art. 62)
+4.81 Telefono
+(art. 62)
 
-4.88 Informazioni
-(Art. 62)
+4.82 Primo soccorso
+(art. 62)
 
-4.89 Ostello
-(Art. 62)
+329
 
-4.90 Bollettino radio sulle
-condizioni del traffico
-(Art. 62 e 89)
-
-4.91 Funzioni religiose
-(Art. 62)
+RU 1980 447
 
 107
 
 741.21
 
-4.92 Estintore
+Circolazione stradale
+
+4.83 Assistenza meccanica
 (art. 62)
 
-Circolazione stradale
+4.84 Rifornimento
+(art. 62)
+
+4.85 Albergo-motel
+(art. 62)
+
+4.86 Ristorante
+(art. 62)
+
+4.87 Bar
+(art. 62)
+
+4.88 Informazioni
+(art. 62)
+
+4.89 Ostello
+(art. 62)
+
+4.90 Bollettino radio sulle
+condizioni del traffico
+(art. 62 e 89)
+
+4.91 Funzioni religiose
+(art. 62)
+
+108
+
+741.21
+
+Segnaletica stradale – O
+
+4.92 Estintore
+(art. 62)
 
 4.93 Informazioni sui limiti generali
 di velocità
@@ -6435,117 +6506,56 @@ e distanza da essa
 5. Indicazioni che completano i segnali (art. 63–65)
 
 5.01 Cartello di distanza
-(Art. 64)
-
-108
+(art. 64)
 
 5.02 Cartello indicante
 5.03 Lunghezza del tratto
 la distanza e la direzione
-(Art. 64)
-(Art. 64)
-
-741.21
-
-Segnaletica stradale – O
-
-5.04 Cartello di
-ripetizione
-(Art. 64)
-
-5.05 Cartello
-d’inizio
-(Art. 64)
-
-5.08 ...
-
-5.06 Cartello di fine
-(Art. 64)
-
-5.07 Cartello di
-direzione
-(Art. 64)
-
-5.09 Direzione della strada
-principale
-(Art. 65)
-
-5.10 Deroghe al divieto
-di fermata (Art. 65)
-
-5.13 Carreggiata gelata
-(Art. 65)
-
-5.14 Invalidi
-(Art. 65)
-
-5.11 Deroghe al divieto di
-parcheggio
-(Art. 65)
-
-5.12 Luce lampeggiante
-(Art. 65)
+(art. 64)
+(art. 64)
 
 109
 
 741.21
 
+5.04 Cartello di
+ripetizione
+(art. 64)
+
 Circolazione stradale
 
-5.15 Larghezza della carreggiata
-(Art. 65)
+5.05 Cartello
+d’inizio
+(art. 64)
 
-5.16 Rumore esercizi
-di tiro
-(Art. 65)
+5.08 ...
 
-5.17 Successivo posto
-di rifornimento
-(Art. 89)
+5.06 Cartello di fine
+(art. 64)
 
-5.20 Autoveicoli leggeri
-(Art. 64)
+5.07 Cartello di
+direzione
+(art. 64)
 
-5.21 Autoveicoli pesanti
-(Art. 64)
+5.09 Direzione della strada
+principale
+(art. 65)
 
-5.22 Autocarro
-(Art. 64)
+5.10 Deroghe al divieto
+di fermata (art. 65)
 
-5.23 Autocarro con rimorchio 5.24 Autoarticolato
-(Art. 64)
-(Art. 64)
+5.13 Carreggiata gelata
+(art. 65)
 
-5.25 Autobus
-(Art. 64)
+5.14 Invalidi
+(art. 65)
 
-5.26 Rimorchio
-(Art. 64)
+5.11 Deroghe al divieto di
+parcheggio
+(art. 65)
 
-5.27 Rimorchio abitabile
-(Art. 64)
-
-5.28 Autoveicolo
-abitabile
-(Art. 64)
-
-5.29 Motoveicolo
-(Art. 64)
-
-5.30 Ciclomotore
-(Art. 64)
-
-5.31 Velocipede
-(Art. 64)
-
-5.32 Mountain-Bike
-(Art. 64)
-
-5.33 Spingere il velocipede
-(Art. 64)
-
-5.34 Pedone
-(Art. 64)
+5.12 Luce lampeggiante
+(art. 65)
 
 110
 
@@ -6553,44 +6563,105 @@ abitabile
 
 Segnaletica stradale – O
 
+5.15 Larghezza della carreggiata
+(art. 65)
+
+5.16 Rumore esercizi
+di tiro
+(art. 65)
+
+5.17 Successivo posto
+di rifornimento
+(art. 89)
+
+5.20 Autoveicoli leggeri
+(art. 64)
+
+5.21 Autoveicoli pesanti
+(art. 64)
+
+5.22 Autocarro
+(art. 64)
+
+5.23 Autocarro con rimorchio 5.24 Autoarticolato
+(art. 64)
+(art. 64)
+
+5.25 Autobus
+(art. 64)
+
+5.26 Rimorchio
+(art. 64)
+
+5.27 Rimorchio abitabile
+(art. 64)
+
+5.28 Autoveicolo
+abitabile
+(art. 64)
+
+5.29 Motoveicolo
+(art. 64)
+
+5.30 Ciclomotore
+(art. 64)
+
+5.31 Velocipede
+(art. 64)
+
+5.32 Mountain-Bike
+(art. 64)
+
+5.33 Spingere il velocipede
+(art. 64)
+
+5.34 Pedone
+(art. 64)
+
+111
+
+741.21
+
 5.35 Tram
-(Art. 64)
+(art. 64)
+
+Circolazione stradale
 
 5.36 Trattore
-(Art. 64)
+(art. 64)
 
 5.37 Carro armato
-(Art. 64)
+(art. 64)
 
 5.38 Veicolo cingolato per la 5.39 Sci di fondo
 preparazione di piste
-(Art. 64)
-(Art. 64)
+(art. 64)
+(art. 64)
 
 5.40 Sciare
-(Art. 64)
+(art. 64)
 
 5.41 Slittare
-(Art. 64)
+(art. 64)
 
 5.50 Velivolo/Aeroporto
-(Art. 64)
+(art. 64)
 
 5.51 Carico di autoveicoli su
-ferrovia (Art. 64)
+ferrovia (art. 64)
 
 5.52 Carico di autoveicoli su
 traghetto
-(Art. 64)
+(art. 64)
 
 5.53 Zona industriale e
 artigianale
-(Art. 64)
+(art. 64)
 
 5.54 Sdoganamento con
 dichiarazione a
 vista
-(Art. 65)
+(art. 65)
 
 5.55 Traffico S
 (art. 65)
@@ -6602,11 +6673,11 @@ soccorso
 5.57 Telefono d’emergenza
 (art. 65)
 
-111
+112
 
 741.21
 
-Circolazione stradale
+Segnaletica stradale – O
 
 5.58 Estintore
 (art. 65)
@@ -6614,62 +6685,23 @@ Circolazione stradale
 6. Demarcazioni e dispositivi di rotta (art. 72–79 e art. 82)
 
 6.01 Linea di sicurezza
-(Art. 73)
+(art. 73)
 
 6.02 Doppia linea di sicurezza
 6.03 Linea di direzione
-(Art. 73)
+(art. 73)
 
 6.04 Linea doppia
-(Art. 73)
+(art. 73)
 
 6.05 Linea d’avvertimento
-(Art. 73)
+(art. 73)
 
 6.06 Frecce di preselezione
-(Art. 74)
+(art. 74)
 
 6.07 Frecce di rientro
-(Art. 74)
-
-112
-
-741.21
-
-Segnaletica stradale – O
-
-6.08 Corsia riservata ai bus
-(Art. 74)
-
-6.09 Corsia ciclabile
-(Art. 74)
-
-6.10 Linea di arresto
-6.11 Stop
-6.12 Linea longitudinale continua
-(Art. 75)
-
-6.12 Linea longitudinale continua
-(Art. 75)
-6.13 Linea di attesa
-6.14 Preannuncio della linea di attesa
-(Art. 75)
-
-6.15 Linea di margine
-6.16 Linea di guida
-(Art. 76)
-
-6.16.1 Linea di guida dopo una linea
-d’attesa
-(Art. 76)
-
-6.16.2 Linea di guida su strada principale
-che cambia direzione
-(Art. 76)
-
-6.16.3 Linea di guida su strada principale
-che cambia direzione
-(Art. 76)
+(art. 74)
 
 113
 
@@ -6677,29 +6709,38 @@ che cambia direzione
 
 Circolazione stradale
 
-6.17 Passaggio pedonale
-6.18 Linea vietante l’arresto
-(Art. 77)
+6.08 Corsia riservata ai bus
+(art. 74)
 
-6.19 Corsia pedonale
-(Art. 77)
+6.09 Corsia ciclabile
+(art. 74)
 
-6.20 Superficie vietata
-(Art. 78)
+6.10 Linea di arresto
+6.11 Stop
+6.12 Linea longitudinale continua
+(art. 75)
 
-6.21 Linea a zig-zag
-(Art. 79)
+6.12 Linea longitudinale continua
+(art. 75)
+6.13 Linea di attesa
+6.14 Preannuncio della linea di attesa
+(art. 75)
 
-6.22 Linea vietante il parcheggio
-(Art. 79)
+6.15 Linea di margine
+6.16 Linea di guida
+(art. 76)
 
-6.23 Spazio con divieto di parcheggio
-(Art. 79)
+6.16.1 Linea di guida dopo una linea
+d’attesa
+(art. 76)
 
-6.24 ...
+6.16.2 Linea di guida su strada principale
+che cambia direzione
+(art. 76)
 
-6.25 Linea vietante la fermata
-(Art. 79)
+6.16.3 Linea di guida su strada principale
+che cambia direzione
+(art. 76)
 
 114
 
@@ -6707,28 +6748,52 @@ Circolazione stradale
 
 Segnaletica stradale – O
 
+6.17 Passaggio pedonale
+6.18 Linea vietante l’arresto
+(art. 77)
+
+6.19 Corsia pedonale
+(art. 77)
+
+6.20 Superficie vietata
+(art. 78)
+
+6.21 Linea a zig-zag
+(art. 79)
+
+6.22 Linea vietante il parcheggio
+(art. 79)
+
+6.23 Spazio con divieto di parcheggio
+(art. 79)
+
+6.24 ...
+
+6.25 Linea vietante la fermata
+(art. 79)
+
+115
+
+741.21
+
 6.26 Corsia ciclabile allargata
-(Art. 74)
+(art. 74)
+
+116
+
+Circolazione stradale
 
 6.30 Colonnetta
 direttrice
 destra
-(Art. 82)
+(art. 82)
 
 6.31 Colonnetta
 direttrice
 sinistra
-(Art. 82)
+(art. 82)
 
-115
-
-Allegato 3329
-
-Circolazione stradale
-
-116
-
-329
+330
 
 19.00
 09.00
@@ -6775,6 +6840,12 @@ Ora di arrivo da indicare
 
 Ora effettiva di arrivo A
 
+117
+
+Allegato 3330
+
+741.21
+
 Larghezza minima 11 cm, altezza minima 15 cm
 Recto: Fondo blu; segni grafici, freccia e incorniciatura della «P» in bianco; cifre nonché indicazione delle ore e delle mezze ore in nero su fondo bianco
 Verso: Sullo spazio rimanente accanto al testo menzionato sotto sono ammesse indicazioni supplementari anche a scopo pubblicitario.
@@ -6786,15 +6857,15 @@ essere parcheggiati soltanto per il periodo indicato nella seguente tabella:
 
 1. Disco per il parcheggio (art. 48 cpv. 2 e 4)
 
-741.21
+Segnaletica stradale – O
 
-741.21
+Circolazione stradale
+
+118
 
 (Recto)
 
 (Verso)
-
-117
 
 Il contrassegno di parcheggio è largo 14,8 cm e alto 10,6 cm. Lo sfondo del contrassegno è azzurro, il simbolo della persona disabile è bianco su sfondo blu. Per il
 resto, il contrassegno corrisponde a quanto illustrato nelle figure sottostanti.
@@ -6803,10 +6874,16 @@ resto, il contrassegno corrisponde a quanto illustrato nelle figure sottostanti.
 
 2 Contrassegno di parcheggio per persone disabili
 
+741.21
+
 Segnaletica stradale – O
 
 741.21
 
-118
+119
+
+741.21
+
+120
 
 Circolazione stradale
