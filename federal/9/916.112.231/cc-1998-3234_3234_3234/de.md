@@ -4,82 +4,72 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20060701-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung des EVD
-über Zollbegünstigungen,
-Ausbeuteziffern und Standardrezepturen1
+über die Zollbegünstigung für
+Futtermittel und Ölsaaten
 
 916.112.231
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2010)
+vom 7. Dezember 1998 (Stand am 1. Juli 2007)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes vom 29. April 19982
-und die Artikel 5b Absatz 5 und 22b Absätze 3 und 4 der Agrareinfuhrverordnung
-vom 7. Dezember 19983,4
+gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes vom 29. April 19981
+und Artikel 1 Absätze 3 und 4 der Einfuhrverordnung Getreide und Futtermittel vom
+7. Dezember 19982,3
 verordnet:
 Art. 1
 
 Zollbegünstigungen
 
-1 Für Waren nach dem Anhang 4a Ziffer 2 der Agrareinfuhrverordnung vom 7. De-
+1 Für Waren nach dem Anhang der Einfuhrverordnung Saatgetreide und Futtermittel
 
-zember 1998 mit Ursprung in den Freizonen von Hochsavoyen und der Landschaft
-Gex beträgt der Zollansatz 94 Prozent des Normalzollansatzes.5
+vom 7. Dezember 19984 mit Ursprung in den Freizonen von Hochsavoyen und der
+Landschaft Gex beträgt der Zollansatz 94 Prozent des Normalansatzes.
 2 Für die Ölsaaten im Anhang 1, die zur Speise-, Futter- oder anderen Ölherstellung
 
 verwendet werden, liegt der Zollansatz der für die anteilsmässige Berechnung massgebenden Ölschrote oder -kuchen 13 Franken je 100 kg unter dem Normalansatz.
-Art. 26
+Art. 2
 
-Ausbeuteziffern
+Ausbeuteziffern von Verarbeitungsprodukten
 
-1 Die
+Die Ausbeuteziffern von ölhaltigen landwirtschaftlichen Erzeugnissen und Verarbeitungsprodukten sind in den Anhängen 1 und 2 festgelegt.
+Art. 2a5
+1 Für Waren der Tarifnummern6 2309.9011/9082/9089 wird der Zollansatz anteils-
 
-Ausbeuteziffern von landwirtschaftlichen Erzeugnissen sind im Anhang 1
-geregelt.
+mässig nach der im Anhang 3 aufgeführten Standardrezeptur für zubereitete Tierfutter berechnet. Der so berechnete Zollansatz wird um 2 Franken je 100 kg erhöht.7
+2 Für Waren der Tarifnummer 2309.9081 wird der Zollansatz anteilsmässig nach der
 
-2 Die Ausbeuteziffern von Verarbeitungsprodukten und von Getreide zur mensch-
-
-lichen Ernährung sind im Anhang 2 geregelt.
+im Anhang 3 aufgeführten Standardrezeptur für zubereitete Tierfutter berechnet. Der
+so berechnete Zollansatz wird um 2 Franken je 100 kg erhöht.
 
 AS 1998 3234
 1
-Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009
-(AS 2008 3827).
-2
 SR 910.1
+2
+SR 916.112.211
 3
-SR 916.01
+Fassung gemäss Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006 2523).
 4
-Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009
-(AS 2008 3827).
+SR 916.112.211
 5
-Fassung gemäss Ziff. I der V des EVD vom 16. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6261).
+Eingefügt durch Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006 2523).
 6
-Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009
-(AS 2008 3827).
+SR 632.10 Anhang
+7
+Fassung gemäss Ziff I der V des EVD vom 16. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2347).
 
 1
 
 916.112.231
-Art. 2a7
+Art. 3
 
 Landwirtschaft
-
-Standardrezepturen für zubereitete Tierfutter
-
-1 Für Waren der Tarifnummern8 2309.9011/9082/9089 wird der Zollansatz anteils-
-
-mässig nach der im Anhang 3 aufgeführten Standardrezeptur für zubereitete Tierfutter berechnet.
-2 Für Waren der Tarifnummer 2309.9081 wird der Zollansatz anteilsmässig nach der
-
-im Anhang 3 aufgeführten Standardrezeptur für zubereitete Tierfutter berechnet.
-Art. 3
 
 Zollnachzahlung
 
@@ -88,7 +78,7 @@ Zollnachzahlung
 Menge der im Anhang 2 aufgeführten Waren, welche nicht zu Futterzwecken verwendet werden, unter den Ausbeuteziffern, so ist der Zoll auf der Differenz zur
 Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen Zollansatz nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der
 durchschnittliche im entsprechenden Kalenderjahr gültig gewesene Zollansatz zur
-Anwendung.9
+Anwendung.8
 2 Die Eidgenössische Zollverwaltung entscheidet über die Nachzahlung auf Grund
 
 der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen
@@ -110,29 +100,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-Übergangsbestimmung zur Änderung vom 25. Juni 200810
-Die nach Artikel 2a berechneten Zollansätze werden vom 1. Juli 2009 bis zum
-30. Juni 2011 um 1 Franken je 100 kg erhöht.
-
-7
-
 8
-9
-10
 
 2
 
-Eingefügt durch Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006 2523). Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009 (AS 2008 3827).
-Siehe auch die UeB dieser Änd. am Schluss des Textes.
-SR 632.10 Anhang
 Fassung gemäss Ziff. I der V des EVD vom 18. Dez. 2002 (AS 2003 131).
-AS 2008 3827
 
 916.112.231
 
 Zollbegünstigung für Futtermittel und Ölsaaten
 
-Anhang 111
+Anhang 19
 (Art. 2)
 
 Ausbeuteziffern von ölhaltigen landwirtschaftlichen
@@ -154,6 +132,12 @@ Raffinat
 2220
 3120
 3220
+1104.
+
+3011
+3012
+3021
+3039
 1201.
 0021
 0023
@@ -165,11 +149,8 @@ Raffinat
 1021
 1023
 1024
-1026
-1027
-2021
 
-11
+9
 
 Andere Schalenfrüchte, frisch, getrocknet, auch ohne
 Schalen oder enthäutet:
@@ -183,6 +164,15 @@ in der Schale:
 zur Ölgewinnung
 ohne Schale:
 zur Ölgewinnung
+Getreidekeime, ganz, gequetscht, in Flocken oder
+gemahlen: zur Herstellung von Ölen oder Fetten zu
+Speisezwecken oder zu technischen Zwecken:
+Maiskeime:
+für Extraktionswerke
+für Presswerke
+Weizenkeime
+andere
+Ölsaaten und ölhaltige Früchte:
 Sojabohnen, auch geschrotet:
 zur Ölgewinnung:
 zu Futterzwecken
@@ -200,14 +190,6 @@ zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
-andere:
-durch Extraktion
-durch Pressen
-geschält oder geschrotet:
-zur Ölgewinnung:
-zu Futterzwecken
-zur Herstellung von Speiseöl:
-geschält oder geschrotet:
 
 Extraktionsschrot/
 Presskuchen
@@ -216,6 +198,17 @@ Presskuchen
 87,5
 62,5
 62,5
+
+40
+35
+3
+50
+
+55
+60
+92
+45
+
 82
 17
 13
@@ -231,12 +224,8 @@ Presskuchen
 
 50
 55
-50
-55
-55.5
 
-Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2005 (AS 2005 2153) und vom
-18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6359).
+Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2005 (AS 2005 2153).
 
 3
 
@@ -244,6 +233,20 @@ Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2005 (AS 2005 2153) und vom
 
 Zolltarifnummer
 
+Landwirtschaft
+
+Warenbezeichnung
+
+Belastung beim Import
+Ausbeute pro 100 kg
+Rohware in Prozent
+Öl/Fett
+Basis
+Raffinat
+
+1026
+1027
+2021
 2023
 2024
 2026
@@ -271,18 +274,17 @@ Zolltarifnummer
 1053
 1054
 1056
-1057
-
-9021
-9023
-9024
 
 4
 
-Landwirtschaft
-
-Warenbezeichnung
-
+andere:
+durch Extraktion
+durch Pressen
+geschält oder geschrotet:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+geschält oder geschrotet:
 durch Extraktion
 durch Pressen
 andere:
@@ -326,25 +328,13 @@ durch Extraktion
 durch Pressen
 andere:
 durch Extraktion
-durch Pressen
-andere:
-Rübsensamen:
-zur Ölgewinnung:
-zu Futterzwecken
-zur Herstellung von Speiseöl:
-durch Extraktion
-durch Pressen
-
-Belastung beim Import
-Ausbeute pro 100 kg
-Rohware in Prozent
-Öl/Fett
-Basis
-Raffinat
 
 Extraktionsschrot/
 Presskuchen
 
+50
+55
+55.5
 43
 39,5
 
@@ -387,14 +377,6 @@ Presskuchen
 53
 58
 53
-58
-
-63
-37
-32
-
-58
-63
 
 916.112.231
 
@@ -411,6 +393,11 @@ Rohware in Prozent
 Basis
 Raffinat
 
+1057
+
+9021
+9023
+9024
 9026
 9027
 9051
@@ -436,12 +423,15 @@ Raffinat
 1024
 1026
 1027
-2021
-2023
-2024
-2026
-2027
 
+durch Pressen
+andere:
+Rübsensamen:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
 andere:
 durch Extraktion
 durch Pressen
@@ -486,21 +476,22 @@ durch Extraktion
 durch Pressen
 Baumwollsamen:
 zur Ölgewinnung:
-zu Futterzwecken
-zur Herstellung von Speiseöl:
-durch Extraktion
-durch Pressen
-andere:
-durch Extraktion
-durch Pressen
-Rizinussamen:
 
 Extraktionsschrot/
 Presskuchen
 
 58
+
+63
+37
+32
+
+58
 63
 58
+63
+58
+
 42
 37
 
@@ -535,15 +526,6 @@ Presskuchen
 58
 53
 58
-80
-
-20
-15
-
-75
-80
-75
-80
 
 5
 
@@ -562,6 +544,11 @@ Rohware in Prozent
 Basis
 Raffinat
 
+2021
+2023
+2024
+2026
+2027
 3021
 3023
 3024
@@ -586,14 +573,17 @@ Raffinat
 9114
 9115
 9116
-9117
-9922
-9923
-9924
-9925
 
 6
 
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
+durch Pressen
+Rizinussamen:
 zur Ölgewinnung:
 zu Futterzwecken
 zur Herstellung von Speiseöl:
@@ -637,20 +627,20 @@ durch Extraktion
 durch Pressen
 andere:
 durch Extraktion
-durch Pressen
-Sheanüsse:
-zur Ölgewinnung:
-zu Futterzwecken
-zur Herstellung von Speiseöl:
-durch Extraktion
-durch Pressen
-andere:
-durch Extraktion
 
 Extraktionsschrot/
 Presskuchen
 
+80
+20
+15
+
+75
+80
+75
+80
 55
+
 45
 40
 
@@ -693,15 +683,6 @@ Presskuchen
 55
 60
 55
-60
-65
-
-35
-30
-
-60
-65
-60
 
 916.112.231
 
@@ -718,6 +699,11 @@ Rohware in Prozent
 Basis
 Raffinat
 
+9117
+9922
+9923
+9924
+9925
 9926
 9993
 9994
@@ -725,6 +711,15 @@ Raffinat
 9996
 9997
 
+durch Pressen
+Sheanüsse:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
 durch Pressen
 andere:
 zur Ölgewinnung:
@@ -739,8 +734,17 @@ durch Pressen
 Extraktionsschrot/
 Presskuchen
 
+60
+65
+35
+30
+
+60
+65
+60
 65
 65
+
 50
 45
 
@@ -755,10 +759,10 @@ Presskuchen
 
 Landwirtschaft
 
-Anhang 212
+Anhang 210
 (Art. 2 und 3 Abs. 1)
 
-1 Ausbeuteziffern von Verarbeitungsprodukten
+Ausbeuteziffern von Verarbeitungsprodukten
 Zolltarifnummer
 
 Warenbezeichnung
@@ -794,11 +798,10 @@ mitteln
 
 1004.
 
+10
+11
+
 12
-
-13
-
-14
 
 8
 
@@ -872,7 +875,8 @@ zwecken (AusFutterzwecken beuteziffer)
 23
 15
 
-6213
+6211
+
 75
 
 1003.0070
@@ -881,22 +885,21 @@ zwecken (AusFutterzwecken beuteziffer)
 18
 25
 
-5014
+5012
 60
 
 1004.0040
 1004.0040
 
-Bereinigt durch Ziff. II der V des EVD vom 18. Dez. 2002 (AS 2003 131), Ziff. I der V
-des EVD vom 17. März 2006 (AS 2006 1137) und Ziff. II der V des EVD vom
-25. Juni 2008, in Kraft seit 1. Juli 2009 (AS 2008 3827).
+Bereinigt durch Ziff. II der V des EVD vom 18. Dez. 2002 (AS 2003 131) und I der V des
+EVD vom 17. März 2006 (AS 2006 1137).
 Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 4
 Abs. 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
-[AS 2002 4060] der Ausserkontingentszollansatz für Gerste der Tarif-Nr. 1003.0069
+(SR 916.112.211) der Ausserkontingentszollansatz für Gerste der Tarif-Nr. 1003.0069
 nachzuzahlen.
 Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 4
 Abs. 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
-[AS 2002 4060] der Ausserkontingentszollansatz für Hafer der Tarif-Nr. 1004.0039
+(SR 916.112.211) der Ausserkontingentszollansatz für Hafer der Tarif-Nr. 1004.0039
 nachzuzahlen.
 
 916.112.231
@@ -977,7 +980,7 @@ Zur menschlichen Ernährung
 2922
 1107.
 
-15
+13
 
 1012, 2012
 
@@ -992,7 +995,7 @@ des Zollanzu Futterbelasten
 satzes zu
 zwecken (AusFutterzwecken beuteziffer)
 
-5515
+5513
 80
 
 1005.9030
@@ -1084,7 +1087,7 @@ zwecken (AusFutterzwecken beuteziffer)
 
 Bei einem Mindestabsatz unter 45 Prozent ist für die fehlende Menge gemäss Art. 4
 Abs. 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
-[AS 2002 4060] der Ausserkontingentszollansatz für Mais der Tarif-Nr. 1005.9029
+(SR 916.112.211) der Ausserkontingentszollansatz für Mais der Tarif-Nr. 1005.9029
 nachzuzahlen.
 
 9
@@ -1112,6 +1115,8 @@ Tamarindenkerne
 2912
 9912
 
+10
+
 Belastung
 Mindestabsatz Unterschreitung
 beim Import
@@ -1138,172 +1143,11 @@ zwecken (AusFutterzwecken beuteziffer)
 1209.2911
 1209.9911
 
-2 Ausbeuteziffern von Getreide zur menschlichen Ernährung
-Zolltarifnummer Warenbezeichnung
-
-1101. 0043
-0048
-1102. 1049
-2010
-9011
-9051
-9061
-1103. 1119
-1199
-1390
-1919
-1929
-1939
-1992
-1999
-2019
-2029
-2099
-1104. 1290
-1919
-1929
-1992
-1999
-2220
-2390
-2913
-
-10
-
-Mehl von:
-Dinkel
-Weizen oder Mengkorn
-Roggen
-Mais
-Triticale
-Reis
-anderem Getreide
-Grütze und Griess von:
-Hartweizen
-anderer Weizen
-Mais
-Roggen, Mengkorn oder Triticale
-Hafer
-Reis
-Weizen (einschliesslich Dinkel), Roggen, Mengkorn
-oder Triticale
-anderem Getreide
-Agglomerate in Form von Pellets von:
-Weizen
-Roggen, Mengkorn oder Triticale
-anderem Getreide
-Körner gequetscht oder in Flocken von:
-Hafer
-Weizen, Roggen, Mengkorn oder Triticale
-Gerste
-Weizen (einschliesslich Dinkel), Roggen, Mengkorn
-oder Triticale
-anderem Getreide
-anders bearbeitete Körner (z.B. geschält, gerollt,
-geschnitten oder geschrotet von:
-Hafer
-Mais
-Dinkel
-
-Belastung beim Import
-in Prozent pro 100 kg
-Rohware
-
-52.5
-75.0
-75.0
-70.0
-75.0
-76.0
-75.0
-64.0
-75.0
-50.0
-75.0
-62.0
-70.0
-75.0
-75.0
-75.0
-75.0
-75.0
-60.0
-75.0
-70.0
-75.0
-75.0
-65.0
-36.0
-70.0
-
 916.112.231
 
 Zollbegünstigung für Futtermittel und Ölsaaten
 
-Zolltarifnummer Warenbezeichnung
-
-2918
-2922
-2932
-2992
-2999
-3089
-1107. 1012
-1092
-1093
-2012
-2092
-
-...
-
-2093
-2099
-
-Weizen, Roggen, Mengkorn oder Triticale
-Hirse
-Gerste
-Weizen (einschliesslich Dinkel), Roggen, Mengkorn
-oder Triticale
-anderem Getreide
-Getreidekeime, ganz, gequetscht, in Flocken oder
-gemahlen
-Malz auch geröstet:
-nicht geröstet und nicht zerkleinert
-nicht geröstet von:
-Weizen (einschliesslich Dinkel), Roggen, Mengkorn
-oder Triticale
-anderem Getreide
-geröstet, nicht zerkleinert
-Weizen (einschliesslich Dinkel), Roggen, Mengkorn
-oder Triticale
-geröstet
-anderes
-
-Belastung beim Import
-in Prozent pro 100 kg
-Rohware
-
-75.0
-75.0
-70.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-
-11
-
-916.112.231
-
-Landwirtschaft
-
-Anhang 316
+Anhang 314
 (Art. 2a Abs. 1 und 2)
 
 Standardrezeptur für zubereitetes Tierfutter
@@ -1326,10 +1170,12 @@ Bruchreis
 Übrige Futtermittel
 Fett
 Melasse
+Fischmehl
 Kleie
+Kartoffelprotein
 Maisgluten
 Sojaschrot
-Rapsschrot oder -kuchen
+Rapsschrot oder-kuchen
 Vormischungen
 Stärke
 
@@ -1342,7 +1188,9 @@ Stärke
 1107.1013
 1502.0012
 1703.9091
+2301.2010
 2302.3020
+2303.1011
 2303.1018
 2304.0010
 2306.4110
@@ -1350,36 +1198,36 @@ Stärke
 3505.1010
 
 2.00
-24.00
-21.00
-1.00
-22.50
+16.50
+18.00
+2.50
+16.00
+2.50
+4.50
 2.00
-1.50
-0.50
-2.50
-1.50
-2.50
-13.50
 3.00
-2.00
 0.50
+4.50
+1.00
+3.00
+15.00
+3.00
+3.50
+2.50
 
 Total
 
-16
-
-12
+14
 
 100.00
 
-Eingefügt durch Ziff. II der V des EVD vom 9. Juni 2006 (AS 2006 2523, 2010 509).
-Bereinigt gemäss Ziff. I der V des EVD vom 16. Nov. 2009, in Kraft seit 1. Dez. 2009
-(AS 2009 5881).
+Eingefügt durch Ziff. II der V des EVD vom 9. Juni 2006 (AS 2006 2523).
+
+11
 
 916.112.231
 
-Zollbegünstigung für Futtermittel und Ölsaaten
+Landwirtschaft
 
 Standardrezeptur für zubereitetes Tierfutter
 der Tarifnummer 2309.9081
@@ -1413,7 +1261,7 @@ Vormischungen
 2303.1011
 1109.0000
 2304.0010
-1102.9062
+1102.9042
 2309.9082
 
 41.0
@@ -1430,12 +1278,6 @@ Vormischungen
 
 Total
 
+12
+
 100.0
-
-13
-
-916.112.231
-
-14
-
-Landwirtschaft
