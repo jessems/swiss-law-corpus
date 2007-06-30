@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "fr"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/22159/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/22161/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "pdf"
 ---
@@ -189,6 +189,8 @@ les autres propositions ne sont plus soumises à l’assemblée.
 3 Lorsque la proposition du conseil communal n’obtient pas la majorité des
 voix, on vote selon la même procédure d’abord sur la proposition de la
 commission et, le cas échéant, sur les autres propositions.
+4 Les communes peuvent toutefois, par un règlement de portée générale,
+prescrire un ordre des votes différent.
 2. Conseil général
 Art. 16
 
@@ -217,16 +219,17 @@ tour, la majorité relative suffit.
 2 En cas d’égalité des voix, le président procède au tirage au sort.
 Art. 20 et 21
 ...
-Art. 22
-Renvoi (art. 51bis LCo)
-Pour le reste, les dispositions des articles 2 à 4, 6 à 8, 11 à 15 du présent
-règlement sont applicables par analogie au conseil général.
+
 5
 
 Communes – R
 
 140.11
 
+Art. 22
+Renvoi (art. 51bis LCo)
+Pour le reste, les dispositions des articles 2 à 4, 6 à 8, 11 à 15 du présent
+règlement sont applicables par analogie au conseil général.
 Art. 23
 Referendum (art. 52 LCo)
 Lorsque la totalité des dépenses d’investissement ne peut pas être couverte
@@ -263,16 +266,16 @@ présence, défraiement) ;
 g) prévention des conflits internes et procédure de règlement ;
 h) conditions de retrait d’avoirs bancaires et de remboursement des
 placements (art. 40) ;
-i) mesures d’organisation du travail et mesures préventives en matière de
-sécurité financière ;
-j) règlement des compétences en matière de visa des pièces justificatives
-(art. 43b) ;
 6
 
 Communes – R
 
 140.11
 
+i) mesures d’organisation du travail et mesures préventives en matière de
+sécurité financière ;
+j) règlement des compétences en matière de visa des pièces justificatives
+(art. 43b) ;
 k) remise des affaires à la fin du mandat (information aux successeurs,
 destruction de documents personnels).
 Art. 25
@@ -305,12 +308,6 @@ e) Décision sur l’obligation de se récuser
 3 Lorsque l’obligation de se récuser est contestée, le conseil communal
 dans son ensemble, toutefois sans l’intéressé, a qualité pour décider de
 l’obligation de se récuser.
-Art. 30
-f) Sortie de la salle de séance
-La personne récusée doit quitter la salle de séance avant toute
-délibération sur l’objet qui la concerne.
-2 ...
-1
 
 7
 
@@ -318,6 +315,11 @@ Communes – R
 
 140.11
 
+Art. 30
+f) Sortie de la salle de séance
+1 La personne récusée doit quitter la salle de séance avant toute
+délibération sur l’objet qui la concerne.
+2 ...
 Art. 31
 g) Mention au procès-verbal
 Le procès-verbal mentionne les noms des personnes récusées et les motifs
@@ -351,18 +353,19 @@ fait procéder à une remise de caisse et fait dresser un inventaire des
 documents qui sont remis au nouveau caissier.
 2 Les documents non remis au successeur sont répertoriés et intégrés aux
 archives communales.
-Art. 36
-c) Remise de caisse
-1 Toute remise de caisse fait l’objet d’un procès-verbal, lequel mentionne
-au moins :
-a) les noms des personnes présentes, le lieu et la date de la remise ;
-b) le solde en caisse et celui du compte de chèques postaux ;
+
 8
 
 Communes – R
 
 140.11
 
+Art. 36
+c) Remise de caisse
+1 Toute remise de caisse fait l’objet d’un procès-verbal, lequel mentionne
+au moins :
+a) les noms des personnes présentes, le lieu et la date de la remise ;
+b) le solde en caisse et celui du compte de chèques postaux ;
 c) l’état détaillé des créances et des dettes ;
 d) la balance intermédiaire.
 L’inventaire des documents est joint au procès-verbal.
@@ -397,21 +400,23 @@ collaborateur de l’administration ; pour des montants de minime
 importance, dont le seuil est fixé dans le règlement d’organisation, la
 double signature peut être le fait de deux collaborateurs de
 l’administration. L’établissement d'ordres en blanc est interdit.
-2 A défaut de précision dans le règlement d’organisation, les demandes de
-retrait d’avoirs bancaires ou de remboursement de placements doivent être
-signées par le syndic ou son remplaçant et par le caissier ou le secrétaire.
-Art. 41
-c) Renseignements
-1 Le caissier communique au conseil communal, d’office ou sur requête,
-les renseignements utiles à une saine gestion.
+
 9
 
 Communes – R
 
 140.11
 
-2 Il peut demander à être entendu par le conseil communal.
+2 A défaut de précision dans le règlement d’organisation, les demandes de
 
+retrait d’avoirs bancaires ou de remboursement de placements doivent être
+signées par le syndic ou son remplaçant et par le caissier ou le secrétaire.
+
+Art. 41
+c) Renseignements
+1 Le caissier communique au conseil communal, d’office ou sur requête,
+les renseignements utiles à une saine gestion.
+2 Il peut demander à être entendu par le conseil communal.
 Art. 42
 d) Directives du conseil communal
 Pour le reste, le conseil communal fixe pour le caissier, au début de chaque
@@ -442,13 +447,6 @@ La comptabilité publique est établie selon les principes généraux suivants :
 a) annualité : le budget et les comptes sont établis pour l’année civile ;
 b) antériorité du vote : le budget doit être adopté avant l’exercice qu’il
 concerne ;
-c) universalité : toute opération financière ou comptable doit figurer dans
-la comptabilité ;
-d) publicité : le budget et les comptes sont publiés ;
-e) unité : un seul budget et un seul compte doivent consigner toutes les
-dépenses et toutes les recettes de la commune ;
-f) clarté : chaque rubrique de la comptabilité doit être libellée de façon
-intelligible et non équivoque ;
 
 10
 
@@ -456,6 +454,13 @@ Communes – R
 
 140.11
 
+c) universalité : toute opération financière ou comptable doit figurer dans
+la comptabilité ;
+d) publicité : le budget et les comptes sont publiés ;
+e) unité : un seul budget et un seul compte doivent consigner toutes les
+dépenses et toutes les recettes de la commune ;
+f) clarté : chaque rubrique de la comptabilité doit être libellée de façon
+intelligible et non équivoque ;
 g) exactitude : les montants inscrits au budget doivent être estimés
 rigoureusement. La comptabilisation doit se faire sur les positions
 comptables adéquates et conformément au budget ;
@@ -485,11 +490,6 @@ notamment en compte l’évolution des chiffres des cinq dernières années
 comptables. Ce plan doit répertorier :
 a) les comptes par nature ou les chapitres du compte de fonctionnement.
 Pour ce dernier, le plan financier précise, pour les charges :
-– les participations communales aux dépenses cantonales ;
-– les participations communales aux dépenses régionales ;
-– les propres charges communales ;
-b) les rendements fiscaux, en tenant compte des dernières statistiques
-fiscales disponibles ;
 1
 
 11
@@ -498,6 +498,11 @@ Communes – R
 
 140.11
 
+– les participations communales aux dépenses cantonales ;
+– les participations communales aux dépenses régionales ;
+– les propres charges communales ;
+b) les rendements fiscaux, en tenant compte des dernières statistiques
+fiscales disponibles ;
 c) les investissements et leurs conséquences financières sur le compte de
 fonctionnement pour la période considérée, à savoir les intérêts, les
 amortissements et les éventuelles charges d’exploitation ;
@@ -532,6 +537,13 @@ Dépenses (art. 89 LCo)
 a) En cas de refus du budget
 En cas de refus du budget, le conseil communal ne peut engager que les
 dépenses indispensables à la bonne marche de l’administration.
+
+12
+
+Communes – R
+
+140.11
+
 Art. 48
 b) Rapport sur les projets d’investissement
 1 Tout projet d’investissement soumis à l’assemblée communale ou au
@@ -539,12 +551,6 @@ conseil général fait l’objet d’un rapport indiquant :
 a) le but de la dépense ;
 b) le plan de financement (couverture financière et montant annuel du
 crédit) ;
-12
-
-Communes – R
-
-140.11
-
 c) le cas échéant, la durée et le montant annuel des charges financières
 (amortissements et intérêts) ainsi qu’une estimation des charges
 d’exploitation qu’il entraîne.
@@ -578,19 +584,18 @@ b) Taux minimaux annuels
 limites de cautionnements accordés par la commune à des tiers sont les
 suivants :
 - 1 % bâtiment appartenant au patrimoine financier ;
-- 2 % endiguement, réservoir d’eau potable ;
-- 3 % bâtiment administratif ou scolaire, salle de sport, bâtiment
-édilitaire, centre de loisirs et de culture, autre bâtiment appartenant au
-patrimoine administratif ;
-- 4 % réseau de distribution d’eau potable, canalisation d’évacuation des
-eaux usées et des eaux de surface, station d’épuration des eaux,
-
 13
 
 Communes – R
 
 140.11
 
+- 2 % endiguement, réservoir d’eau potable ;
+- 3 % bâtiment administratif ou scolaire, salle de sport, bâtiment
+édilitaire, centre de loisirs et de culture, autre bâtiment appartenant au
+patrimoine administratif ;
+- 4 % réseau de distribution d’eau potable, canalisation d’évacuation des
+eaux usées et des eaux de surface, station d’épuration des eaux,
 décharge contrôlée, aménagement routier complet, trottoir, chemin
 pédestre, orgue ;
 - 7 % renouvellement ou renforcement de la couche d’usure d’une route ;
@@ -623,18 +628,17 @@ c) vérification de l’extourne des actifs et passifs transitoires ainsi que de
 provisions ;
 d) vérification du suivi des comptes débiteurs et créanciers ;
 e) concordance physique et comptable des autres actifs et passifs ;
-f) attestation par les personnes responsables de la comptabilité qu’il
-n’existe pas d’autres espèces, comptes postaux, comptes bancaires ou
-autres.
-2 Les résultats détaillés du contrôle des valeurs au bilan sont consignés
-dans le formulaire établi par le Service.
-
 14
 
 Communes – R
 
 140.11
 
+f) attestation par les personnes responsables de la comptabilité qu’il
+n’existe pas d’autres espèces, comptes postaux, comptes bancaires ou
+autres.
+2 Les résultats détaillés du contrôle des valeurs au bilan sont consignés
+dans le formulaire établi par le Service.
 Art. 55
 
 Comptes (art. 95 LCo)
@@ -672,6 +676,12 @@ Art. 60
 
 b) Vérification comptable
 
+15
+
+Communes – R
+
+140.11
+
 Art. 60a
 
 Organe de révision
@@ -679,12 +689,6 @@ a) Qualifications (art. 98a LCo)
 Pour être désignée en qualité d’organe de révision, une personne physique
 ou une entreprise de révision doit être agréée en qualité de réviseur par
 l’Autorité fédérale de surveillance en matière de révision.
-15
-
-Communes – R
-
-140.11
-
 Art. 60b b) Indépendance (art. 98b LCo)
 1 L’indépendance de l’organe de révision ne doit être restreinte ni dans les
 faits, ni en apparence.
@@ -717,30 +721,23 @@ proches de l’organe de révision, de personnes participant à la révision, de
 membres de l’organe supérieur de direction ou d’administration ou
 d’autres personnes qui exercent des fonctions décisionnelles ne remplissent
 pas les exigences relatives à l’indépendance.
-Art. 60c c) Vérification des comptes (art. 98d LCo)
-1 L’organe de révision exerce son activité notamment en s’assurant de
-l’application correcte du droit, de l’exactitude et du bien-fondé des
-écritures comptables.
-2 L’organe de révision a pour tâches de vérifier :
 16
 
 140.11
 
 Communes – R
 
-a)
-b)
-c)
-d)
-e)
-f)
-
-la comptabilité et les situations de caisse ;
-les livres tenus par les services de la commune ;
-l’existence des valeurs patrimoniales et des inventaires ;
-les décomptes finals des investissements ;
-les facturations et les encaissements ;
-l’exercice, par le conseil communal, des éventuelles délégations de
+Art. 60c c) Vérification des comptes (art. 98d LCo)
+1 L’organe de révision exerce son activité notamment en s’assurant de
+l’application correcte du droit, de l’exactitude et du bien-fondé des
+écritures comptables.
+2 L’organe de révision a pour tâches de vérifier :
+a) la comptabilité et les situations de caisse ;
+b) les livres tenus par les services de la commune ;
+c) l’existence des valeurs patrimoniales et des inventaires ;
+d) les décomptes finals des investissements ;
+e) les facturations et les encaissements ;
+f) l’exercice, par le conseil communal, des éventuelles délégations de
 compétence ;
 g) la tenue du contrôle des engagements ;
 h) l’organisation du travail et l’efficacité des mesures préventives en
@@ -767,22 +764,23 @@ Elles sont également communiquées à la commission financière.
 
 Art. 61 et 62
 …
+
+Travaux et fournitures (art. 99 LCo)
+
+17
+
+Communes – R
+
 Art. 63
 …
 
-Travaux et fournitures (art. 99 LCo)
+140.11
 
 Procédure d’affermage (art. 101 LCo)
 
 Art. 64
 Archives (art. 103 LCo)
 Les pièces suivantes doivent être conservées par la commune :
-17
-
-Communes – R
-
-140.11
-
 a) jusqu’à dix ans après la date de leur abrogation : les règlements
 communaux ;
 b) pour une durée illimitée : les procès-verbaux de l’assemblée, du conseil
@@ -809,6 +807,13 @@ Art. 69
 Procédure et organisation (art. 106 LCo)
 Les articles 2 à 4, 6 à 8, 11 à 15 du présent règlement sont applicables par
 analogie à l’assemblée bourgeoisiale.
+
+18
+
+Communes – R
+
+140.11
+
 CHAPITRE Va
 Collaboration intercommunale
 Art. 69a Associations de communes
@@ -816,12 +821,6 @@ Art. 69a Associations de communes
 analogie aux associations de communes.
 2 Chaque association détermine les conditions de retrait d’avoirs bancaires
 et, le cas échéant, de remboursement de placements. Dans tous les cas,
-18
-
-Communes – R
-
-140.11
-
 l’ordre de retrait ou de remboursement doit porter la signature d’un
 membre du comité de direction et d’un collaborateur de l’administration ;
 pour des montants de minime importance, dont le seuil est fixé par le
@@ -844,6 +843,13 @@ Art. 73b Information (art. 150b LCo)
 Le devoir d’informer le préfet de l’ouverture de l’enquête, de sa clôture et
 des mesures prises incombe à l’organe qui a pris une mesure au sens des
 articles 150 et 150a LCo.
+
+19
+
+Communes – R
+
+140.11
+
 Art. 73c
 
 Procédure d’enquête (art. 151b LCo)
@@ -857,25 +863,14 @@ Art. 73d b) Ordonnance d’ouverture d’enquête
 Le préfet rend une ordonnance d’ouverture d’enquête administrative.
 Cette ordonnance n’est pas sujette à recours.
 2 L’ordonnance d’ouverture d’enquête a pour buts :
-1
-
-19
-
-Communes – R
-
-140.11
-
-a)
-b)
-c)
-d)
-
-d’ouvrir formellement l’enquête administrative ;
-de désigner les personnes concernées par l’enquête ;
-de désigner l’enquêteur ;
-de formuler l’objet de l’enquête ainsi que les griefs éventuels sur
+a) d’ouvrir formellement l’enquête administrative ;
+b) de désigner les personnes concernées par l’enquête ;
+c) de désigner l’enquêteur ;
+d) de formuler l’objet de l’enquête ainsi que les griefs éventuels sur
 lesquels elle doit porter ;
 e) de régler la relation procédurale avec une éventuelle enquête pénale.
+1
+
 Art. 73e c) Enquête administrative
 1 L’enquête administrative est conduite par la personne désignée par
 l’ordonnance d’ouverture d’enquête.
@@ -889,22 +884,6 @@ Art. 73f d) Consultation du dossier
 2 Les personnes concernées par l’enquête peuvent se déterminer sur le
 résultat de l’enquête et demander un complément d’enquête. Elles
 disposent à cet effet d’un délai de vingt jours, non prolongeable.
-Art. 73g e) Complément d’enquête
-L’enquêteur décide si et dans quelle mesure un complément d’enquête doit
-être ordonné.
-Art. 73h
-
-f) Rapport final et clôture de l’enquête
-
-1 L’enquêteur rédige un rapport final qui contient notamment :
-
-a) un état de fait ;
-b) la qualification juridique des faits prouvés par l’enquête ;
-c) les mesures prises, si elles ressortissent exclusivement à sa
-compétence ;
-d) le cas échéant, les mesures proposées à l’autorité de surveillance.
-2 L’autorité de surveillance ordonne la clôture de l’enquête dans le même
-temps qu’elle prononce une mesure.
 
 20
 
@@ -912,6 +891,18 @@ Communes – R
 
 140.11
 
+Art. 73g e) Complément d’enquête
+L’enquêteur décide si et dans quelle mesure un complément d’enquête doit
+être ordonné.
+Art. 73h f) Rapport final et clôture de l’enquête
+1 L’enquêteur rédige un rapport final qui contient notamment :
+a) un état de fait ;
+b) la qualification juridique des faits prouvés par l’enquête ;
+c) les mesures prises, si elles ressortissent exclusivement à sa
+compétence ;
+d) le cas échéant, les mesures proposées à l’autorité de surveillance.
+2 L’autorité de surveillance ordonne la clôture de l’enquête dans le même
+temps qu’elle prononce une mesure.
 Art. 73i
 
 g) Enquêtes d’autres organes
@@ -931,6 +922,13 @@ a) du règlement général des écoles primaires
 Le règlement général du 27 octobre 1942 des écoles primaires du canton
 de Fribourg est modifié comme il suit :
 ...
+
+21
+
+Communes – R
+
+140.11
+
 Art. 79
 
 b) du règlement d’exécution de la loi sur la police du
@@ -950,13 +948,6 @@ d) du règlement d’exécution de la loi sur les constructions
 Le règlement du 15 février 1965 d’exécution de la loi sur les constructions
 est modifié comme il suit :
 ...
-
-21
-
-Communes – R
-
-140.11
-
 Art. 82
 
 e) du règlement sur la police du feu et la protection contre les
@@ -979,6 +970,12 @@ les devoirs du secrétaire réviseur des comptes attaché à la Direction de
 l’intérieur ;
 f) l’arrêté du 13 mars 1886 concernant la prise des mulots ;
 g) l’arrêté du 19 mars 1965 concernant les archives communales ;
+22
+
+Communes – R
+
+140.11
+
 h) l’arrêté du 10 novembre 1967 déléguant aux conseils communaux une
 compétence en matière de réglementation des heures d’ouverture et de
 fermeture des entreprises du commerce de détail ;
@@ -995,13 +992,6 @@ l) l’arrêté du 15 mars 1976 fixant la procédure à suivre en cas de
 désaccord entre communes relatif à la rectification des limites
 communales justifiée par un intérêt public majeur ou par des exigences
 d’ordre cadastral ;
-
-22
-
-Communes – R
-
-140.11
-
 m) l’arrêté du 31 octobre 1977 relatif à la présentation des budgets et des
 comptes des communes.
 Art. 84
