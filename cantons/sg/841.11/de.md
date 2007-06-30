@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "841.11"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/77628/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/77629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15584"
 format: "pdf"
 ---
@@ -330,20 +330,23 @@ Führt der Auftraggeber ein Verzeichnis über geeignete Anbieter, kann er neben 
 Ausschreibung aus dem Verzeichnis jene Anbieter auswählen, die er zur
 Angebotsabgabe einlädt.
 Einladungsverfahren und freihändiges Verfahren
-Art. 25.
+Art. 25.27
 1
 Im Einladungsverfahren und im freihändigen Verfahren können die vom
 Auftraggeber ausgewählten Anbieter ein Angebot einreichen.
-2
+2 Der Auftraggeber wählt nach Möglichkeit Anbieter aus, die Lehrstellen in einem für
+die Branche und die Betriebsgrösse angemessenen Umfang anbieten.
+3
 Soweit es genügend geeignete Anbieter gibt, lädt der Auftraggeber im
 Einladungsverfahren wenigstens drei Anbieter zur Angebotsabgabe ein.
 Gemeinsame Angebote
 Art. 26.
-1 Gemeinsame Angebote von mehreren Anbietern sind zulässig.
+1
+Gemeinsame Angebote von mehreren Anbietern sind zulässig.
 2
 Vorbehalten bleiben abweichende Bestimmungen in den Ausschreibungsunterlagen.
 Varianten
-Art. 27.27
+Art. 27.28
 1
 Der Anbieter kann zusätzlich zum verlangten Angebot Varianten und Teilangebote
 einreichen.
@@ -353,12 +356,12 @@ berücksichtigen.
 3
 Vorbehalten bleiben abweichende Bestimmungen in den Ausschreibungsunterlagen.
 Einreichung
-Art. 28. 28
-1
-Der Anbieter reicht den Antrag auf Teilnahme und das Angebot der in der
+Art. 28. 29
+1 Der Anbieter reicht den Antrag auf Teilnahme und das Angebot der in der
 Ausschreibung bezeichneten Stelle innert der bekannt gegebenen Frist schriftlich,
 unterzeichnet und vollständig ein.
-2 Der Antrag auf Teilnahme kann auch mit Telefax oder elektronisch eingereicht
+2
+Der Antrag auf Teilnahme kann auch mit Telefax oder elektronisch eingereicht
 werden, wenn der Auftraggeber über diese Einrichtungen verfügt.
 3
 Das Angebot kann elektronisch eingereicht werden, wenn:
@@ -367,23 +370,23 @@ zulässt;
 b) Gewähr für die Identität des Anbieters und die Vertraulichkeit des Angebots
 besteht;
 c) die Unabänderlichkeit des Angebots gewährleistet ist.
+
 4
+
 Antrag auf Teilnahme und Angebot sind vollständig, wenn alle vom Auftraggeber
 verlangten Unterlagen vollständig ausgefüllt eingereicht werden.
 
 Vergütung
-Art. 29.29
+Art. 29.30
 1
 Die Ausarbeitung des Antrags auf Teilnahme und des Angebots wird nicht vergütet.
 Vorbehalten bleiben abweichende Bestimmungen im Rahmen der Ausschreibung.
 
 4. Öffnung, Prüfung und Zuschlag
 Öffnung der Angebote
-Art. 30.30
-1
-Die Angebote bleiben bis zum Zeitpunkt der Öffnung verschlossen.
-2
-Der Auftraggeber lässt die Angebote durch wenigstens zwei Beauftragte öffnen.
+Art. 30.31
+1 Die Angebote bleiben bis zum Zeitpunkt der Öffnung verschlossen.
+2 Der Auftraggeber lässt die Angebote durch wenigstens zwei Beauftragte öffnen.
 3
 Über die Öffnung wird ein Protokoll erstellt, das wenigstens folgende Angaben
 enthält:
@@ -391,7 +394,8 @@ a) Name und Unterschrift der anwesenden Personen;
 b) Bezeichnung der Anbieter;
 c) Einreichungs- und Eingangsdaten der Angebote;
 d) Nettopreise der Angebote.
-4 Der Auftraggeber gewährt den Anbietern nach dem Zuschlag auf Gesuch Einsicht
+4
+Der Auftraggeber gewährt den Anbietern nach dem Zuschlag auf Gesuch Einsicht
 in das Protokoll.
 Prüfung der Angebote
 Art. 31.
@@ -402,24 +406,21 @@ Er korrigiert offensichtliche Schreib- und Rechnungsfehler.
 verlangen, die schriftlich festgehalten werden.
 Ungewöhnlich niedrige Angebote
 Art. 32.
-1
-Werden ungewöhnlich niedrige Angebote eingereicht, kann der Auftraggeber
+1 Werden ungewöhnlich niedrige Angebote eingereicht, kann der Auftraggeber
 zusätzliche Unterlagen und Auskünfte verlangen, um die Einhaltung der
 Teilnahmebedingungen zu prüfen.
 Verhandlungen
-Art. 33.31
+Art. 33.32
 1 Verhandlungen können geführt werden, soweit in der Ausschreibung darauf
 hingewiesen wurde und sie nicht durch internationale oder interkantonale
 Vereinbarungen ausgeschlossen sind.
-2
-Sie werden unter Wahrung der Grundsätze der Gleichbehandlung und
+2 Sie werden unter Wahrung der Grundsätze der Gleichbehandlung und
 Nichtdiskriminierung nach klaren Regeln geführt. Das Ergebnis wird schriftlich
 festgehalten.
-3
-Abgebote sind nicht zulässig, ausgenommen im freihändigen Verfahren.
+3 Abgebote sind nicht zulässig, ausgenommen im freihändigen Verfahren.
 Zuschlag
 a) Kriterien
-Art. 34.32
+Art. 34.33
 1
 Das wirtschaftlich günstigste Angebot erhält den Zuschlag.
 2 Kriterien für die Ermittlung des wirtschaftlich günstigsten Angebots sind
@@ -434,21 +435,23 @@ g) Innovationsgehalt;
 h) Ästhetik;
 i) Umweltverträglichkeit;
 k) Erfahrung;
-l) Sicherung des Ausbildungsstandes einer Berufsgattung;
+l) Sicherung des Ausbildungsstandes einer Berufsgattung, insbesondere durch
+Lehrlingsausbildung;
 m) Vereinbarkeit mit technischen Systemen von Bund, anderen Kantonen und
 Gemeinden;
 n) Arbeitssicherheit.
 3 Die Kriterien werden mit allfälligen Unterkriterien im Rahmen der Ausschreibung
 in der Reihenfolge ihrer Bedeutung oder mit ihrer Gewichtung bekannt gegeben.
 b) Eröffnung
-Art. 35.33
+
+Art. 35.34
 1 Der Auftraggeber eröffnet den Anbietern den Zuschlag durch Verfügung.
 c) Bekanntmachung
-
-Art. 36.34
-1 Bei Aufträgen, die internationalen Vereinbarungen 35 unterstehen, veröffentlicht der
-Auftraggeber den Zuschlag innert 72 Tagen im kantonalen Amtsblatt36 und im
-Internet37 mit folgenden Angaben:
+Art. 36.35
+1
+Bei Aufträgen, die internationalen Vereinbarungen 36 unterstehen, veröffentlicht der
+Auftraggeber den Zuschlag innert 72 Tagen im kantonalen Amtsblatt37 und im
+Internet38 mit folgenden Angaben:
 a) Art des Vergabeverfahrens;
 b) Gegenstand und Umfang des Auftrags;
 c) Bezeichnung und Adresse des Auftraggebers;
@@ -458,15 +461,16 @@ f) Preis des berücksichtigten Angebots oder die tiefsten und höchsten Preise d
 das Vergabeverfahren einbezogenen Angebote.
 d) Vertragsschluss
 Art. 37.
-1 Der Vertrag mit dem Anbieter darf nach dem Zuschlag geschlossen werden, wenn:
+1
+Der Vertrag mit dem Anbieter darf nach dem Zuschlag geschlossen werden, wenn:
 a) die Beschwerdefrist unbenutzt abgelaufen ist;
 b) der Beschwerde die aufschiebende Wirkung nicht erteilt wurde.
-2 Ist eine Beschwerde ohne aufschiebende Wirkung hängig, teilt der Auftraggeber
+2
+Ist eine Beschwerde ohne aufschiebende Wirkung hängig, teilt der Auftraggeber
 den Vertragsschluss umgehend dem Verwaltungsgericht mit.
 Abbruch und Wiederholung des Verfahrens
-Art. 38.38
-1
-Der Auftraggeber kann das Verfahren aus wichtigen Gründen abbrechen und
+Art. 38.39
+1 Der Auftraggeber kann das Verfahren aus wichtigen Gründen abbrechen und
 wiederholen.
 2 Abbruch und Wiederholung des Verfahrens werden den Anbietern durch Verfügung
 mitgeteilt sowie im offenen und im selektiven Verfahren nach Art. 17 dieses Erlasses
@@ -480,52 +484,49 @@ Lösungsvorschlägen:
 a) als Ideenwettbewerb zu allgemein umschriebenen und abgegrenzten Aufgaben;
 b) als Projektwettbewerb zu konkret umschriebenen Aufgaben und zur Vergabe der
 teilweisen oder umfassenden Realisierung der Lösung.
-2
-Gesamtleistungswettbewerbe werden zur Erarbeitung von Lösungsvorschlägen zu
+2 Gesamtleistungswettbewerbe werden zur Erarbeitung von Lösungsvorschlägen zu
 konkret umschriebenen Aufgaben und zur Vergabe der Realisierung dieser Lösung
 durchgeführt.
 Verfahren
-Art. 40.39
-1
-Der Auftraggeber regelt das Verfahren im Einzelfall. Er kann auf Bestimmungen
+Art. 40.40
+1 Der Auftraggeber regelt das Verfahren im Einzelfall. Er kann auf Bestimmungen
 und Empfehlungen von Fachverbänden verweisen, soweit solche diesem Erlass nicht
 widersprechen.
-2
-Er schreibt den Wettbewerb im offenen oder selektiven Verfahren aus, wenn der
+2 Er schreibt den Wettbewerb im offenen oder selektiven Verfahren aus, wenn der
 Wert des Auftrags die Beträge für diese Verfahren nach dem Anhang zu diesem
 Erlass erreicht.
 
 IV. Rechtsschutz
 Begründung von Verfügungen
-Art. 41.40
-1
-Verfügungen des Auftraggebers werden kurz begründet.
-2 Die Ausschreibung des Auftrags und der Zuschlag im freihändigen Verfahren
+Art. 41.41
+1 Verfügungen des Auftraggebers werden kurz begründet.
+2
+Die Ausschreibung des Auftrags und der Zuschlag im freihändigen Verfahren
 werden nicht begründet.
-3
-In der Zuschlagsverfügung wird kurz begründet, weshalb das berücksichtigte
+3 In der Zuschlagsverfügung wird kurz begründet, weshalb das berücksichtigte
 Angebot mit Bezug auf die Zuschlagskriterien das wirtschaftlich günstigste ist. Die
 Begründung enthält insbesondere den Preis des berücksichtigten Angebots oder die
 tiefsten und höchsten Preise der in das Vergabeverfahren einbezogenen Angebote.
-Bei Aufträgen, die internationalen Vereinbarungen41 unterstehen, gibt der
+Bei Aufträgen, die internationalen Vereinbarungen42 unterstehen, gibt der
 Auftraggeber den Anbietern auf Gesuch hin die wesentlichen Gründe für die
 Nichtberücksichtigung bekannt.
-4
-Nicht bekannt gegeben werden Angaben, soweit:
+4 Nicht bekannt gegeben werden Angaben, soweit:
+
 a) öffentliche Interessen verletzt werden;
 b) berechtigte Interessen der Anbieter oder der lautere Wettbewerb verletzt werden.
-Aufschiebende Wirkung
 
+Aufschiebende Wirkung
 Art. 42.
-1 Der Präsident des Verwaltungsgerichtes entscheidet über die aufschiebende
+1
+Der Präsident des Verwaltungsgerichtes entscheidet über die aufschiebende
 Wirkung innert zehn Tagen nach Eingang der Beschwerde.
-Art. 43.42
+Art. 43.43
 
 V. Schlussbestimmungen
 Statistik
-Art. 44.43
+Art. 44.44
 1 Für Aufträge, die nach den internationalen Vereinbarungen statistisch erfasst
-werden müssen44, erstellt der Auftraggeber nach den Weisungen der Fachstelle für
+werden müssen45, erstellt der Auftraggeber nach den Weisungen der Fachstelle für
 Statistik jährlich eine Statistik mit folgenden Angaben:
 a) den geschätzten Wert der vergebenen Aufträge über den Beträgen für das offene
 und das selektive Verfahren gesamthaft und nach Auftraggeberkategorien;
@@ -535,15 +536,17 @@ Liefer- und Dienstleistungsaufträgen;
 c) den Gesamtwert der Aufträge über den Beträgen für das offene und das selektive
 Verfahren, die freihändig vergeben wurden;
 d) den Gesamtwert der Aufträge, die aufgrund der Ausnahmeregelungen der
-internationalen Vereinbarungen45 nicht nach deren Bestimmungen vergeben
+internationalen Vereinbarungen46 nicht nach deren Bestimmungen vergeben
 wurden;
 e) soweit möglich die Ursprungsländer der bei den Vergaben berücksichtigten
 Anbieter.
-2 Die Statistik wird der Fachstelle für Statistik eingereicht. Diese veröffentlicht eine
+2
+Die Statistik wird der Fachstelle für Statistik eingereicht. Diese veröffentlicht eine
 Gesamtauswertung, erstellt die Auswertungen nach den internationalen
 Vereinbarungen und leitet diese dem Interkantonalen Organ zuhanden der
 zuständigen Stellen des Bundes weiter.
-3 Für jeden Auftrag, der internationalen Vereinbarungen 46 untersteht und der nach
+3
+Für jeden Auftrag, der internationalen Vereinbarungen 47 untersteht und der nach
 deren Bestimmungen freihändig vergeben wurde, erstellt der Auftraggeber einen
 Bericht mit folgenden Angaben:
 1. Bezeichnung des Auftraggebers;
@@ -552,13 +555,11 @@ Bericht mit folgenden Angaben:
 4. Bestimmung der internationalen Vereinbarung, nach welcher der Auftrag
 freihändig vergeben wurde.
 Archivierung
-Art. 44bis.47
-1
-Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten
+Art. 44bis.48
+1 Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten
 während wenigstens drei Jahren nach dem rechtsgültigen Abschluss des Verfahrens
 aufbewahrt.
-2
-Zu den Vergabeakten gehören:
+2 Zu den Vergabeakten gehören:
 a) die Ausschreibung;
 b) die Ausschreibungsunterlagen, wenn diese nicht Bestandteil des berücksichtigten
 Angebots sind;
@@ -567,36 +568,35 @@ d) die Korrespondenz über das Vergabeverfahren;
 e) Verfügungen im Rahmen des Vergabeverfahrens;
 f) das berücksichtigte Angebot.
 Richtlinien
-Art. 44ter.48
+Art. 44ter.49
 1 Baudepartement und Staatskanzlei erlassen gemeinsam Richtlinien über:
 a) die Ausschreibung des Auftrags und die Veröffentlichung des Zuschlags im
-Internet49;
+Internet50;
 b) die elektronische Einreichung von Angeboten.
 Änderung bisherigen Rechts
 a) VV zum EG zum eidgenössischen Gewässerschutzgesetz
 Art. 45.
 Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen
-Gewässerschutzgesetz vom 13. Mai 1975 50 wird wie folgt geändert:
+Gewässerschutzgesetz vom 13. Mai 1975 51 wird wie folgt geändert:
 
 Art. 69 wird aufgehoben.
+
 b) VV zum Finanzausgleichsgesetz
 Art. 46.
-
-Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 1985 51 wird
+Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 1985 52 wird
 wie folgt geändert:
 
 Art. 5 Abs. 3 und Art. 17 Abs. 3 werden aufgehoben.
 c) V zum G über die amtliche Vermessung
 Art. 47.
-Die Verordnung zum Gesetz über die amtliche Vermessung vom 15. Januar 1996 52
+Die Verordnung zum Gesetz über die amtliche Vermessung vom 15. Januar 1996 53
 wird wie folgt geändert:
 
 Art. 11 wird aufgehoben.
 Art. 12 Randtitel. Submissionsverfahren c) zusätzliche Arbeiten
 Aufhebung bisherigen Rechts
 Art. 48.
-1
-Die Verordnung über die Vergebung von staatlichen Bauarbeiten vom 8. Juli 1931 53
+1 Die Verordnung über die Vergebung von staatlichen Bauarbeiten vom 8. Juli 1931 54
 wird aufgehoben.
 Übergangsbestimmung
 Art. 49.
@@ -610,7 +610,7 @@ Art. 50.
 1
 Diese Verordnung wird ab 1. Juli 1998 angewendet.
 
-Schlussbestimmungen des Nachtrags vom 8. Oktober 200254
+Schlussbestimmungen des Nachtrags vom 8. Oktober 200255
 III.
 Dieser Erlass wird auf Aufträge angewendet, die nach dieser Verordnung:
 a) im offenen oder im selektiven Verfahren vergeben werden, wenn die
@@ -618,7 +618,7 @@ Ausschreibung nach dem Vollzugsbeginn erfolgt;
 b) im Einladungsverfahren oder im freihändigen Verfahren vergeben werden, wenn
 die Einladung zur Abgabe des Angebots nach dem Vollzugsbeginn erfolgt.
 
-Anhang55
+Anhang56
 Wahl des Verfahrens
 Verfahrensarten
 
@@ -652,13 +652,13 @@ Bauwerk fest verbundene Ausstattung und Ausrüstung des Bauwerks sowie die
 technischen Installationen.
 
 1 nGS 33-50. In Vollzug ab 1. Juli 1998. Geändert durch Nachtrag vom 8. Oktober
-2002, nGS 37-99.
+2002, nGS 37-99; II. Nachtrag vom 3. April 2007, nGS 42-78.
 2 sGS 841.1.
 3 SR 943.02.
+
 4 Eingefügt durch Nachtrag.
 5 Fassung gemäss Nachtrag.
 6 sGS 951.1.
-
 7 Art. 7 Abs. 1 GGA, sGS 0.1.
 8 Art. 4 Abs. 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom
 29. Mai 1874, SR 101.
@@ -693,34 +693,31 @@ Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
 1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
 der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
 Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
-27 Fassung gemäss Nachtrag.
+27 Fassung gemäss II. Nachtrag.
 28 Fassung gemäss Nachtrag.
-29 Fassung gemäss Nachtkrag.
-30 Fassung gemäss Nachtrag.
+29 Fassung gemäss Nachtrag.
+30 Fassung gemäss Nachtkrag.
 31 Fassung gemäss Nachtrag.
 32 Fassung gemäss Nachtrag.
-33 Fassung gemäss Nachtrag.
+33 Fassung gemäss II. Nachtrag.
 34 Fassung gemäss Nachtrag.
-35 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
+35 Fassung gemäss Nachtrag.
+36 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
 1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
 der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
 Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
-36 Art. 7 Abs. 1 GGA, sGS 0.1.
-37 Informationssystem über das öffentliche Beschaffungswesen in der Schweiz
+37 Art. 7 Abs. 1 GGA, sGS 0.1.
+38 Informationssystem über das öffentliche Beschaffungswesen in der Schweiz
 (www.simap.ch).
-38 Fassung gemäss Nachtrag.
 39 Fassung gemäss Nachtrag.
 40 Fassung gemäss Nachtrag.
-41 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
+41 Fassung gemäss Nachtrag.
+42 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
 1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
 der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
 Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
-42 Aufgehoben durch Nachtrag.
-43 Fassung gemäss Nachtrag.
-44 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
-1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
-der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
-Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
+43 Aufgehoben durch Nachtrag.
+44 Fassung gemäss Nachtrag.
 45 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
 1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
 der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
@@ -729,14 +726,18 @@ Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
 1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
 der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
 Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
-47 Eingefügt durch Nachtrag.
-48 Eingefügt durch Nachtrag.
+47 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
+1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
 
-49 Informationssystem über das öffentliche Beschaffungswesen in der Schweiz
+der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
+Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
+48 Eingefügt durch Nachtrag.
+49 Eingefügt durch Nachtrag.
+50 Informationssystem über das öffentliche Beschaffungswesen in der Schweiz
 (www.simap.ch).
-50 sGS 752.11.
-51 sGS 813.11.
-52 sGS 914.71.
-53 nGS 20-65 (sGS 736.1).
-54 nGS 37-99.
-55 Eingefügt durch Nachtrag.
+51 sGS 752.11.
+52 sGS 813.11.
+53 sGS 914.71.
+54 nGS 20-65 (sGS 736.1).
+55 nGS 37-99.
+56 Eingefügt durch Nachtrag.
