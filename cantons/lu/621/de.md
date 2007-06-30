@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51770/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/51771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "pdf"
 ---
@@ -46,17 +46,17 @@ und 75 StG) gelten die Vollzugsbestimmungen der direkten Bundessteuer sinngemäs
 
 Abschreibungen und Rückstellungen
 
-Die kantonale Steuerverwaltung erlässt für einzelne Gegenstände oder ganze Gruppen von Bestandteilen des
-Geschäftsvermögens Richtlinien für die Bemessung der Abschreibungen, welche die erfahrungsgemässe
-Wertverminderung berücksichtigen. Der steuerpflichtigen Person bleibt im Einzelfall der Nachweis einer
-weitergehenden Wertverminderung vorbehalten.
+Die Dienststelle Steuern des Kantons 4a erlässt für einzelne Gegenstände oder ganze Gruppen von
+Bestandteilen des Geschäftsvermögens Richtlinien für die Bemessung der Abschreibungen, welche die
+erfahrungsgemässe Wertverminderung berücksichtigen. Der steuerpflichtigen Person bleibt im Einzelfall der
+Nachweis einer weitergehenden Wertverminderung vorbehalten.
 1
 
 Preissteigerungen von Anlagegütern kann durch beschleunigte Abschreibung angemessen Rechnung
 getragen werden.
 2
 
-Die kantonale Steuerverwaltung erlässt Richtlinien über die Bemessung der steuerlich zulässigen
+Die Dienststelle Steuern des Kantons 4a erlässt Richtlinien über die Bemessung der steuerlich zulässigen
 Rückstellungen.
 3
 
@@ -424,21 +424,23 @@ Kenntnisse sowie mehrjährige Erfahrung und Bewährung in der Steuerveranlagung.
 b. Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen tätig sein. Kann eine
 Einwohnergemeinde keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum
 aus, sofern die als Veranlagungsbehörde zu wählende Person erhöhten fachlichen Anforderungen genügt.
-Die kantonale Steuerverwaltung ist vor der Anstellung anzuhören.
+Die Dienststelle Steuern des Kantons ist vor der Anstellung anzuhören.
 c.
 
 Die Stellvertretung ist gewährleistet.
 
-d. Für den Datenaustausch und die Datenbearbeitung werden die von der kantonalen Steuerverwaltung
+d. Für den Datenaustausch und die Datenbearbeitung werden die von der Dienststelle Steuern des Kantons
 definierten Anforderungen erfüllt. 12a
 
-Wird dem Gesuch der Einwohnergemeinde entsprochen, bezeichnet die kantonale Steuerverwaltung die
-Einwohnergemeinde als Veranlagungskreis und wählt mindestens eine Person zur Veranlagungsbehörde. 12a
+Wird dem Gesuch der Einwohnergemeinde entsprochen, bezeichnet die Dienststelle Steuern des Kantons
+die Einwohnergemeinde als Veranlagungskreis und wählt mindestens eine Person zur Veranlagungsbehörde.
 3
 
-Die kantonale Steuerverwaltung bestimmt, inwieweit bestimmte Personenkategorien (Pauschalierte usw.)
-nicht von der Einwohnergemeinde veranlagt werden. Für die Einkünfte aus Land- und Forstwirtschaft ist ein
-Einschätzungsvorschlag gemäss § 125 Absatz 1 StG zuhanden der kantonalen Steuerverwaltung
+12a
+
+Die Dienststelle Steuern des Kantons bestimmt, inwieweit bestimmte Personenkategorien (Pauschalierte
+usw.) nicht von der Einwohnergemeinde veranlagt werden. Für die Einkünfte aus Land- und Forstwirtschaft
+ist ein Einschätzungsvorschlag gemäss § 125 Absatz 1 StG zuhanden der Dienststelle Steuern des Kantons
 auszuarbeiten.
 4
 
@@ -447,7 +449,7 @@ Bestimmungen der Absätze 1–4 sinngemäss.
 5
 
 Für kleinere Gemeinden und für Stellvertretungen besteht ein Personalpool aus Personen, die durch die
-kantonale Steuerverwaltung als Veranlagungsbehörde gewählt werden. 12a
+Dienststelle Steuern des Kantons als Veranlagungsbehörde gewählt werden. 12a
 6
 
 § 26
@@ -463,7 +465,7 @@ keine Stimmenmehrheit, zählt die Stimme des Präsidiums doppelt.
 2
 
 Die Sekretariatsarbeiten der Steuerkommissionen werden durch die Einwohnergemeinden oder die
-kantonale Steuerverwaltung besorgt.
+Dienststelle Steuern des Kantons besorgt.
 3
 
 2. Steuerveranlagung
@@ -543,11 +545,10 @@ Die Bekanntgabe von Steuerfaktoren an Medien und deren Veröffentlichung sind un
 
 Steuerwertmeldungen
 
-Steuerwertmeldungen an ausserkantonale Steuerbehörden sind der kantonalen Steuerverwaltung zur
+Steuerwertmeldungen an ausserkantonale Steuerbehörden sind der Dienststelle Steuern des Kantons zur
 Weiterleitung einzureichen.
 
 V. Inventar
-
 § 32
 Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über die Errichtung des
 Nachlassinventars für die direkte Bundessteuer 13 sinngemäss.
@@ -656,7 +657,7 @@ a.
 
 bis 5000 Franken die Einwohnergemeinde,
 
-b. bei mehr als 5000 Franken die kantonale Steuerverwaltung,
+b. bei mehr als 5000 Franken die Dienststelle Steuern des Kantons ,
 c.
 
 bei mehr als 20000 Franken das Finanzdepartement.
@@ -667,9 +668,9 @@ nach Absatz 1 verschiedene Erlassbehörden zuständig, entscheidet die nach dem 
 Steuerperiode zuständige Behörde über das Gesuch.
 2
 
-Die kantonale Steuerverwaltung entscheidet abweichend von Absatz 1a über Erlassgesuche von juristischen
-Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft sowie über Gesuche um
-Erlass der Quellensteuer mit Ausnahme der Quellensteuer nach § 110 StG.
+Die Dienststelle Steuern des Kantons entscheidet abweichend von Absatz 1a über Erlassgesuche von
+juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft sowie über
+Gesuche um Erlass der Quellensteuer mit Ausnahme der Quellensteuer nach § 110 StG.
 3
 
 § 42
@@ -733,7 +734,6 @@ Im Übrigen gelten die Bestimmungen von § 43 sinngemäss.
 Land- oder forstwirtschaftliche Grundstücke
 
 Das Einkommen aus land- oder forstwirtschaftlichen Grundstücken, die sich in mehreren Gemeinden
-
 befinden, ist im Verhältnis der Steuerwerte zu verteilen, sofern diese auf Ertragswertschatzungen beruhen.
 § 46
 
@@ -793,11 +793,10 @@ Die Ausscheidung der Steueranteile an die anspruchsberechtigten Gemeinden ist Sa
 Einwohnergemeinde am Wohnsitz der steuerpflichtigen Person.
 1
 
+Bei juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft erfolgt die
+Ausscheidung durch die Veranlagungsbehörde.
 2
 
-Bei juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft erfolgt die
-
-Ausscheidung durch die Veranlagungsbehörde.
 § 50
 
 Eröffnung
@@ -846,6 +845,7 @@ a.
 Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986 14 ,
 
 b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990 15 ,
+
 c.
 
 Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992 16 ,
@@ -905,6 +905,9 @@ Der Staatsschreiber: Viktor Baumeler
 2 SRL Nr. 645
 3 SRL Nr. 647
 4 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2, 25, 26, 31 und 41 die Bezeichnung
+«kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 5 SR 642.118.3
 6 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
 7 Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
@@ -927,10 +930,10 @@ Absatz 6 eingefügt.
 19 G 1986 154 (SRL Nr. 647a)
 20 V XIV 900 (SRL Nr. 661)
 21 Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden
+
 gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der
 Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den
 Erlassänderungen verzichtet.
-
 22 SRL Nr. 210
 23 SRL Nr. 575a
 24 SRL Nr. 627
