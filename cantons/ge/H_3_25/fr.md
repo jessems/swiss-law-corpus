@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 25"
 title: "Loi sur l'aéroport international de Genève"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/174777/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/174779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31358"
 format: "pdf"
 ---
@@ -37,18 +37,25 @@ région qu'il dessert, ainsi que des objectifs de la protection de l'environneme
 3 Les impératifs de l'aviation militaire suisse sont réservés.
 Art. 3 Siège
 Le siège de l'établissement est à Genève.
-Art. 4 Propriété
-Immeubles
+Art. 4 (6) Propriété
+Bâtiments, installations et aménagements extérieurs
 
-1 Les immeubles, soit les terrains compris dans le périmètre aéroportuaire selon la loi du 18 septembre 1992, ainsi que les constructions édifiées ou en cours de réalisation au moment
-de l'entrée en vigueur de la loi, demeurent, avec leurs accessoires au sens de l'article 644 du code civil suisse, la propriété de l'Etat de Genève. Ils sont mis à disposition de
-l'établissement en vue de son activité.
-Droit de superficie et de propriété par étage
+1 Les bâtiments, installations et aménagements extérieurs compris dans le périmètre aéroportuaire sont propriété de l'établissement, conformément à la loi d'aliénation et
+d'investissement découlant d'opérations de transfert d'actifs entre l'Etat de Genève et l'Aéroport international de Genève, du 16 novembre 2006.
+Terrains
 
-2 Les droits de superficie et de propriété par étage régulièrement consentis par l'Etat à des tiers sont réservés.
-Biens mobiliers – Fonds d'adaptation et de renouvellement
+2 Les biens-fonds compris dans le périmètre aéroportuaire demeurent la propriété de l'Etat de Genève.
+Droit de superficie en faveur de l'établissement
 
-3 Les biens mobiliers, ainsi que le capital net du fonds d'adaptation et de renouvellement, tels qu'arrêtés au jour de l'entrée en vigueur de la loi, sont transférés à l'établissement.
+3 L'Etat constitue sur les biens-fonds visés à l'alinéa 1 un ou plusieurs droits de superficie distincts et permanents immatriculés au registre foncier en faveur de l'établissement. Le
+Conseil d'Etat fixe les conditions du droit de superficie et en particulier de la rente de superficie due par celui-ci.
+Droits existants
+
+4 Les droits de superficie, de propriété par étage, ainsi que d'autres droits éventuels, déjà consentis à des tiers, sont réservés. Les revenus y relatifs reviennent à l'établissement.
+Droits au second degré
+
+5 Sous réserve de l'accord du Conseil d'Etat, l'établissement peut constituer des droits de superficie ainsi que des droits de propriété par étage en faveur de tiers (droits au second
+degré).
 
 Chapitre II Surveillance
 Art. 5 Conseil d'Etat
@@ -99,12 +106,12 @@ Art. 10 Responsabilité
 Les membres du conseil d'administration sont personnellement responsables envers l'établissement des dommages qu'ils causent en manquant, consciemment ou par négligence, aux
 devoirs de leur fonction.
 Art. 11 Révocation
+
 Quel que soit le mode de nomination, le Conseil d'Etat peut en tout temps révoquer un membre du conseil d'administration pour justes motifs. Est notamment considéré comme tel le fait
 que, pendant la durée de ses fonctions, le membre du conseil d'administration s'est rendu coupable d'un acte grave, a manqué à ses devoirs ou est devenu incapable de bien gérer.
-Art. 12 Président, vice-présidents – Rémunération – Secrétariat
+Art. 12 Président, vice-présidents - Rémunération - Secrétariat
 1 Le président et le premier vice-président du conseil d'administration sont nommés par le Conseil d'Etat. Le conseil d'administration élit le deuxième vice-président; sa désignation est
 soumise à l'approbation du Conseil d'Etat.
-
 2 Ils sont désignés pour une durée de 4 ans et sont rééligibles au maximum deux fois.
 3 Le président et les vice-présidents sont choisis parmi les personnes mentionnées à l'article 7, alinéa 1, lettres a et b.
 4 La rémunération du président et des vice-présidents, des autres membres du conseil d'administration et du conseil de direction, est déterminée par le Conseil d'Etat.
@@ -187,11 +194,11 @@ Art. 22 Principe
 Il est institué une commission consultative pour la lutte contre les nuisances dues au trafic aérien (ci-après : commission consultative).
 Art. 23 Buts en général
 1 La commission consultative a pour but de permettre les échanges d'informations et la concertation nécessaires entre l'établissement, les communes riveraines, les associations de
+
 protection de l'environnement et les utilisateurs, soit en particulier les compagnies aériennes.
 2 Elle veille à ce que l'établissement tienne compte, dans son activité, des objectifs de protection de l'environnement conformément à l'article 2, alinéa 2.
 3 Elle donne son avis sur le bilan écologique de l'aéroport.
 4 Elle présente chaque année au conseil d'administration un rapport sur ses activités.
-
 Art. 24 Lutte contre le bruit
 La commission consultative doit en particulier donner des avis sur toutes questions concernant le bruit provoqué par les aéronefs utilisant l'aéroport international de Genève ou
 survolant le canton, conformément à l'article 93 de l'ordonnance fédérale sur la navigation aérienne, du 14 novembre 1973 (ONA).
@@ -232,11 +239,10 @@ Art. 30 En général
 L'établissement prend, sous réserve des compétences réservées au Conseil d'Etat et au Grand Conseil par la présente loi, toutes les mesures propres à remplir la mission qui lui est
 assignée par l'article 2 et veille au respect de la législation fédérale relative à la navigation aérienne et à l'exploitation d'aéroports ouverts au public, ainsi qu'aux dispositions spécifiques
 de la concession fédérale.
-Art. 31 Locations
-L'établissement peut donner en location les locaux techniques, administratifs et commerciaux, faisant partie des biens immobiliers de l'Etat sis dans le périmètre aéroportuaire, et dont il
-n'a pas lui-même l'usage.
-Art. 32 Entretien
-L'établissement assure l'entretien et l'adaptation des biens et équipements qui sont mis à sa disposition conformément à l'article 4.
+Art. 31(6) Locations
+L'établissement peut donner en location ou en concession les locaux techniques, administratifs et commerciaux dont il est propriétaire et dont il n'a pas lui-même l'usage.
+Art. 32(6) Entretien
+L'établissement assure l'entretien et l'adaptation des biens et équipements dont il est propriétaire, de sorte à garantir l'exécution de sa mission telle que définie à l'article 2.
 Art. 33 Investissements
 1 L'établissement décide des investissements dont il assure lui-même le financement, par ses ressources ou par l'emprunt.
 2 L'approbation du Conseil d'Etat est requise lorsqu'un tel investissement est décidé hors budget.
@@ -251,9 +257,8 @@ Chapitre VI Comptabilité et finances
 Art. 35 En général
 L'établissement tient une comptabilité selon les normes comptables internationales (IAS). (3)
 Art. 36 Charges financières
-1 En contrepartie de la mise à disposition par l'Etat des biens immobiliers et équipements lui appartenant en vue de l'exploitation de l'aéroport, l'établissement assure la charge des frais
-financiers, soit les intérêts et amortissements encourus par l'Etat à leur sujet, y compris – conformément aux obligations résultant de l'article 40 – les indemnités que l'Etat serait appelé
-à payer à des riverains de l'aéroport en raison des nuisances qu'ils pourraient subir du fait de l'exploitation de ce dernier.(4)
+1 L'établissement assume l'ensemble des charges liées à son exploitation, y compris les indemnités que l'Etat serait appelé à payer à des riverains de l'aéroport en raison des
+nuisances qu'ils pourraient subir du fait de l'exploitation de ce dernier.(6)
 2 De même, l'établissement assume l'amortissement de ses biens propres.
 Art. 37 Réserve générale
 1 Le 50% au plus du solde le cas échéant disponible, après paiement des charges mentionnées à l'article 36, est attribué à la réserve générale de l'établissement.
@@ -267,15 +272,13 @@ Art. 39 Liquidation des biens
 1 La dissolution, le mode de liquidation de l'établissement et la désignation des liquidateurs ne peuvent être décidés que par le Grand Conseil.
 2 Le produit net de la liquidation revient à l'Etat de Genève.
 
-Chapitre VIII Dispositions transitoires
-Art. 40 Transfert des droits et obligations
-A l'exception de sa qualité de propriétaire immobilier dans le périmètre aéroportuaire, l'ensemble des droits et obligations de l'Etat de Genève relatifs à l'aéroport tels que notamment
-contrats, tarifs et taxes à percevoir ou à payer, sont transférés de plein droit à l'établissement au moment de l'entrée en vigueur de la présente loi.
+Chapitre VIII Dispositions finales et transitoires
+Art. 40(6)
+
 Art. 41 Transfert du personnel
 Droits acquis du personnel
 
 1 Le personnel travaillant à l'aéroport de Cointrin au sein du département de l'économie, de l'emploi et des affaires extérieures au moment de l'entrée en vigueur de la présente loi est
-
 transféré de plein droit à l'établissement, avec les droits économiques et les conditions de travail acquis au moment du transfert.
 Opposition au transfert
 
@@ -309,6 +312,7 @@ Entrée en vigueur
 17.12.199827.02.1999
 10.06.199931.07.1999
 30.05.200630.05.2006
+16.11.200601.07.2007
 
 25.06.1994
 07.02.1997
@@ -319,5 +323,4 @@ Modifications :
 3. n.t. : 35
 4. n.t. : 36/1
 5. n.t. : rectification selon 7C/1, B 2 05 (25)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n.t. : 4, 31, 32, 36/1; a. : 40
