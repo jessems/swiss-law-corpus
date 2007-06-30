@@ -3,135 +3,183 @@ jurisdiction: "BE"
 number: "152.221.181.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Erziehungsdirektion"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/126911/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/126918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22681"
 format: "pdf"
 ---
 
 152.221.181.1
-22 novembre 2004
+11 mai 2007
 
 Ordonnance de Direction
 sur la délégation de compétences de la Direction de l’instruction
 publique (ODél INS)
 La Direction de l’instruction publique du canton de Berne,
-vu l’article 11 de la loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le
-personnel, LPers) [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01] , les articles 3c, alinéa
-2, 5, lettre c, 45, lettre b et 46 de l’ordonnance du 12 mai 1993 sur le statut général de la fonction publique
-(ordonnance sur le personnel, OPers) [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01;
-actuellement O du 18. 5. 2005 sur le personnel (OPers); RSB 153.011.1], les articles 27, 42, 57 et 69 de
-l’ordonnance du 26 juin 1996 sur les traitements (OTr) [Abrogée par L du 16. 9. 2004 sur le personnel (LPers);
-RSB 153.01], l’article 78 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP)
-[RSB 620.0] et l’article 153 de l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des
-prestations (OFP) [RSB 621.1],
-arrête:
-1. Champ d’application
-Article premier
-1 La présente ordonnance règle la délégation de compétences de la Direction de l’instruction publique en
+vu les articles 2, alinéa 3, 8, alinéa 2, 14, alinéa 1, lettre b, 19, alinéa 1, lettre b, 38, alinéa 1, 59, 85, alinéa
+1, 93, alinéa 1, 99, alinéa 1, 107, 108, 113, alinéa 1, 118 et 157, alinéa 1 de l’ordonnance du 18 mai 2005
+sur le personnel (OPers) [RSB 153.011.1] et l’article 153, alinéa 1 de l’ordonnance du 3 décembre 2003 sur
+le pilotage des finances et des prestations (OFP) [RSB 621.1],
+1. Champ d'application
+Art. 1
+1 La présente ordonnance règle la délégation des compétences en matière de personnel et d’autorisation
 
-matière de personnel et d’autorisation de dépenses aux unités administratives qui lui sont subordonnées.
-2 Elle n’est pas applicable aux établissements qui lui sont subordonnés, pour autant que la législation
+de dépenses de la Direction de l’instruction publique aux unités administratives qui lui sont subordonnées.
+2 Elle règle les compétences en matière d’autorisation de dépenses relatives aux investissements en
 
-spéciale n’en dispose pas autrement.
+faveur de l’Université, de la Haute école pédagogique germanophone et de la Haute école spécialisée
+bernoise.
 2. Compétences en matière de personnel
+2.1 Nominations et engagements par contrat
 Art. 2
-Nominations
-1. Conseil-exécutif
-Le Conseil-exécutif nomme les titulaires des postes de cadre visés à l’article 16, alinéa 1 de l’ordonnance
-du 27 novembre 2002 sur l’organisation et les tâches de la Direction de l’instruction publique [RSB
-152.221.181].
-Art. 3
-2. Directeur ou directrice de l’instruction publique
-Le directeur ou la directrice de l’instruction publique nomme
+Conseil-exécutif
+1 Le Conseil-exécutif nomme
+
 a
 
-les suppléants et les suppléantes des chefs et cheffes d’office et
+le secrétaire général ou la secrétaire générale,
 
 b
 
-les chefs et cheffes de section ou d’unité administrative assimilée à une section.
-
-Art. 4
-3. Secrétariat général et offices
-1 Le secrétaire général ou la secrétaire générale, le ou la responsable des ressources, le secrétaire
-
-général adjoint ou la secrétaire générale adjointe ainsi que les chefs et cheffes d’office nomment les autres
-collaborateurs et collaboratrices relevant de leur domaine d’attribution.
-2 Le secrétaire général ou la secrétaire générale ainsi que les chefs et cheffes d’office peuvent, par voie
-
-de règlement, donner aux unités administratives qui leur sont subordonnées la compétence de nommer
-des collaborateurs et des collaboratrices. Ils approuvent ces nominations.
-Art. 5
-Autres compétences
-1 Le secrétaire général ou la secrétaire générale, le ou la responsable des ressources, le secrétaire
-
-général adjoint ou la secrétaire générale adjointe ainsi que les chefs et cheffes d’office autorisent
-a
-
-le travail en dehors des locaux de service (art. 3c, al. 2 OPers),
-
-b
-
-les congés payés de courte durée (art. 44 OPers),
+les secrétaires généraux adjoints ou les secrétaires générales adjointes,
 
 c
 
-les congés payés pour une cure thermale ou de convalescence prescrite par un médecin (art. 27
-OTr),
+les chefs ou cheffes d’office,
 
 d
 
-les congés payés destinés à la formation continue ou à d’autres activités hors service servant
-l’intérêt du canton et d’une durée de 20 jours au plus par activité (art. 45, lit. b OPers),
+les autres collaborateurs et collaboratrices pour autant que la législation spéciale le prévoit.
+
+2 Il est compétent pour engager par contrat le personnel spécialement qualifié.
+
+Art. 3
+Directeur ou directrice de l’instruction publique
+Le directeur ou la directrice de l’instruction publique nomme
+a
+
+les suppléants ou suppléantes des chefs ou cheffes d’office,
+
+b
+
+les chefs ou cheffes de section ou d’unité administrative assimilée à une section.
+
+Art. 4
+Secrétariat général
+Le secrétaire général ou la secrétaire générale et les secrétaires généraux adjoints ou les secrétaires
+générales adjointes nomment les collaborateurs et collaboratrices de leur domaine d’attributions et sont
+compétents pour les engager par contrat.
+Art. 5
+Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation
+1 Les chefs ou cheffes de la Section de l’enseignement préscolaire et obligatoire partie francophone, de la
+
+Section de l’enseignement obligatoire partie germanophone, du Domaine spécialisé de l’enseignement
+
+préscolaire partie germanophone et du Service cantonal de l’orientation professionnelle nomment les
+collaborateurs et collaboratrices de leur domaine d’attributions et sont compétents pour les engager par
+contrat.
+2 Le chef ou la cheffe d’office nomme les autres collaborateurs et collaboratrices et est compétente pour
+
+les engager par contrat.
+Art. 6
+Office de l’enseignement secondaire du 2e degré et de la formation professionnelle
+1 Les directeurs ou directrices d’école cantonale dotés d’une responsabilité générale ainsi que les
+
+administrateurs ou administratrices des écoles cantonales nomment et engagent par contrat le personnel
+de leur école soumis à la législation sur le personnel.
+2 Le chef ou la cheffe d’office nomme les autres collaborateurs et collaboratrices de l’office et est
+
+compétente pour les engager par contrat.
+Art. 7
+Office de l’enseignement supérieur
+Le chef ou la cheffe d’office nomme les collaborateurs et collaboratrices de l’office et est compétente pour
+les engager par contrat.
+Art. 8
+Office de la culture
+1 Les chefs ou cheffes du service cantonal des monuments historiques et du service archéologique
+
+nomment les collaborateurs et collaboratrices de leur domaine d’attributions et sont compétents pour les
+engager par contrat.
+2 Le chef ou la cheffe d’office nomme les autres collaborateurs et collaboratrices et est compétente pour
+
+les engager par contrat.
+Art. 9
+Office des services centralisés
+Le chef ou la cheffe de l’office nomme les collaborateurs et collaboratrices de l’office et est compétente
+pour les engager par contrat.
+2.2 Autres compétences
+Art. 10
+1 Le secrétaire général ou la secrétaire générale, les chefs ou cheffes d’office, les directeurs ou directrices
+
+d’école cantonale dotés d’une responsabilité générale autorisent les primes de performance uniques (art.
+85, al. 1 OPers [RSB 153.011.1] ) et les primes d’innovation (art. 93, al. 1 OPers).
+2 Les autorités de nomination en vertu des articles 4 à 9 fixent le traitement de départ d’entente avec le
+
+secrétaire général ou la secrétaire générale ou leur chef ou cheffe d’office (art. 38, al. 1 OPers).
+3 Les autorités de nomination en vertu des articles 4 à 9 autorisent
+
+a
+
+le travail en dehors des locaux de service (art. 8, al. 2 OPers),
+
+b
+
+les congés payés pour une cure thermale ou de convalescence prescrite par un médecin (art. 59
+OPers),
+
+c
+
+la conversion de la prime de fidélité en congé payé (art. 99, al. 1 OPers),
+
+d
+
+le relèvement des indemnités pour le logement et les repas (art. 107 OPers),
 
 e
 
-les congés non payés (art. 46 OPers et art. 24, al. 3 OTr),
+les indemnités forfaitaires (art. 108 OPers),
 
 f
 
-la conversion de la prime de fidélité en congé payé (art. 42, al. 1 OTr),
+l’utilisation de véhicules automobiles privés pour des raisons de service (art. 113, al. 1 OPers),
 
 g
 
-a l’utilisation de véhicules automobiles pour raisons de service (art. 57 OTr) et
+le service de garde (art. 118 OPers) et
 
 h
 
-le service de garde (art. 69 OTr).
+les congés non payés (art. 157, al. 1 OPers).
 
-2 Le secrétaire général ou la secrétaire générale ainsi que les chefs et cheffes d’office peuvent déléguer
+4 Au surplus, les attributions au sens de l’OPers sont applicables.
 
-ces compétences par voie de règlement aux unités administratives qui leur sont subordonnées.
 3. Compétences en matière d’autorisation de dépenses
-Art. 6
+Art. 11
 Directeur ou directrice de l’instruction publique
 Le directeur ou la directrice de l’instruction publique autorise
 a
 
-les dépenses nouvelles uniques de 250 001 à 500 000 francs,
+les dépenses nouvelles uniques jusqu’à 500 000 francs,
 
 b
 
-les dépenses nouvelles périodiques de 50 001 à 100 000 francs,
+les dépenses nouvelles périodiques jusqu’à 100 000 francs,
 
 c
 
-les dépenses liées uniques de 200 001 à 1 million de francs et
+les dépenses liées uniques jusqu’à un million de francs,
 
 d
 
-les dépenses liées périodiques de 100 001 à 200 000 francs.
+les dépenses liées périodiques jusqu’à 200 000 francs.
 
-Art. 7
-Délégations
-1 Le secrétaire général ou la secrétaire générale, le ou la responsable des ressources, le secrétaire
+Art. 12
+Office de l’enseignement secondaire du 2e degré et de la formation professionnelle
+1 Le chef ou la cheffe d’office autorise
 
-général adjoint ou la secrétaire générale adjointe ainsi que les chefs et cheffes d’office autorisent
 a
 
-les dépenses nouvelles uniques jusqu’à 250 000 francs,
+les dépenses nouvelles uniques jusqu’à 200 000 francs,
 
 b
 
@@ -139,35 +187,124 @@ les dépenses nouvelles périodiques jusqu’à 50 000 francs,
 
 c
 
-les dépenses liées uniques jusqu’à 200 000 francs et
+les dépenses liées uniques jusqu’à 200 000 francs,
 
 d
 
-les dépenses liées périodiques jusqu’à 200 000 francs.
+les dépenses liées périodiques jusqu’à 100 000 francs.
 
-2 Le secrétaire général ou la secrétaire générale ainsi que les chefs et cheffes d’office peuvent déléguer
+2 Les chefs ou les cheffes de section autorisent
 
-ces compétences par voie de règlement aux unités administratives qui leur sont subordonnées.
+a
+
+les dépenses nouvelles uniques jusqu’à 100 000 francs,
+
+b
+
+les dépenses nouvelles périodiques jusqu’à 25 000 francs,
+
+c
+
+les dépenses liées uniques jusqu’à 100 000 francs,
+
+d
+
+les dépenses liées périodiques jusqu’à 50 000 francs.
+
+3 Les responsables d’examen autorisent les avances pour les examens de fin d’apprentissage jusqu’à 50
+
+000 francs.
+4 Les directeurs ou les directrices d’école cantonale dotés d’une responsabilité générale et les
+
+administrateurs ou administratrices des écoles cantonales autorisent
+a
+
+les dépenses nouvelles uniques jusqu’à 200 000 francs,
+
+b
+
+les dépenses nouvelles périodiques jusqu’à 50 000 francs,
+
+c
+
+les dépenses liées uniques jusqu’à 200 000 francs,
+
+d
+
+les dépenses liées périodiques jusqu’à 100 000 francs.
+
+Art. 13
+Autres offices et Secrétariat général
+1 Le secrétaire général ou la secrétaire générale, les secrétaires généraux adjoints ou les secrétaires
+
+générales adjointes et les chefs ou cheffes d’office autorisent
+a
+
+les dépenses nouvelles uniques jusqu’à 200 000 francs,
+
+b
+
+les dépenses nouvelles périodiques jusqu’à 50 000 francs,
+
+c
+
+les dépenses liées uniques jusqu’à 200 000 francs,
+
+d
+
+les dépenses liées périodiques jusqu’à 100 000 francs.
+
+2 Les chefs ou cheffes de section autorisent
+
+a
+
+les dépenses uniques jusqu’à 50 000 francs,
+
+b
+
+les dépenses périodiques jusqu’à 25 000 francs.
+
+Art. 14
+Université, Haute école pédagogique germanophone et Haute école spécialisée bernoise
+
+1 Les dépenses d’investissement immobilier pour l’Université, la Haute école pédagogique germanophone
+
+et la Haute école spécialisée bernoise sont autorisées par les organes cantonaux compétents en la
+matière.
+2 Au surplus, la direction de l’Université, le recteur ou la rectrice de la Haute école pédagogique
+
+germanophone ainsi que le recteur ou la rectrice de la Haute école spécialisée bernoise autorisent
+a
+
+les dépenses d’investissement nouvelles uniques jusqu’à 500 000 francs,
+
+b
+
+les dépenses d’investissement nouvelles périodiques jusqu’à 100 000 francs,
+
+c
+
+les dépenses d’investissement liées uniques jusqu’à un million de francs,
+
+d
+
+les dépenses d’investissement liées périodiques jusqu’à 200 000 francs.
+
 4. Compétences en matière de signature
-Art. 8
+Art. 15
 Est compétent en matière de signature quiconque est compétent en matière de décision ou de décision
 sur recours. En cas d’empêchement, le suppléant ou la suppléante est compétente en matière de
 signature.
-5. Dispositions transitoires et dispositions finales
-Art. 9
-Disposition transitoire
-La présente ordonnance s’applique à tous les rapports de service existants et à toutes les procédures
-d’engagement en cours au moment de son entrée en vigueur.
-Art. 10
-
-Abrogation d’un acte législatif
-L’ordonnance de Direction du 24 juin 1998 sur la délégation de compétences de la Direction de
-l’instruction publique est abrogée.
-Art. 11
+5. Dispositions finales
+Art. 16
+Abrogation d'un acte législatif
+L’ordonnance de Direction du 22 novembre 2004 sur la délégation de compétences de la Direction de
+l’instruction publique (ODél INS; RSB 152.221.181.1) est abrogée.
+Art. 17
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 2005.
-Berne, le 22 novembre 2004
-Le directeur de l’instruction publique:Annoni
+La présente ordonnance entre en vigueur le 1er juillet 2007.
+Berne, le 11 mai 2007
+Le directeur de l’instruction publique: Pulver
 Appendice
-22.11.2004 OD
-ROB 05–3; en vigueur dès le 1. 1. 2005
+11.5.2007 OD
+ROB 07–60; en vigueur dès le 1. 7. 2007
