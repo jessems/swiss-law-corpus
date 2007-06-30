@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "39b"
 title: "Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches"
 lang: "de"
-version: "1996-05-15"
-source: "https://www.lexfind.ch/tolv/54107/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/54109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10172"
 format: "pdf"
 ---
@@ -13,15 +13,14 @@ Verordnung
 über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen
 Datenaustausches
 vom 23. April 1996 *
-Der Regierungsrat des Kantons Luzern,
-gestützt auf § 25 Absatz 2 des Gesetzes über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995
-1 sowie § 7 Absatz 2 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990
-2,
 
+Der Regierungsrat des Kantons Luzern,
+gestützt auf § 25 Absatz 2 des Gesetzes über die Organisation von Regierung und Verwaltung
+(Organisationsgesetz) vom 13. März 1995 1 sowie § 7 Absatz 2 des Gesetzes über den Schutz von
+Personendaten (Datenschutzgesetz) vom 2. Juli 1990 2 ,
 auf Antrag des Finanz- und des Justizdepartementes,
 
 beschliesst:
-
 §1
 1
 
@@ -33,8 +32,8 @@ a.
 
 die für den elektronischen Datenaustausch zwischen Organen geltenden Sicherheitsgrundsätze,
 
-b. das Bewilligungsverfahren für die Errichtung von Anschlüssen zu kantonsinternen und -externen Informationssystemen, Netzwerken und
-Anwendungen.
+b. das Bewilligungsverfahren für die Errichtung von Anschlüssen zu kantonsinternen und -externen
+Informationssystemen, Netzwerken und Anwendungen.
 
 2
 
@@ -66,8 +65,11 @@ Endbenutzer
 
 alle Mitarbeiterinnen und Mitarbeiter der Netzbenutzer
 
-Informationssystem EDV-System zur Bearbeitung und Speicherung von Daten und
+Informationssystem
+
+EDV-System zur Bearbeitung und Speicherung von Daten und
 Programmen
+
 Integrität
 
 Unversehrtheit von Informationen und Programmen
@@ -87,9 +89,9 @@ Organ mit einer Anschlussbewilligung
 Organe
 
 Behörden, Dienststellen und Verwaltungseinheiten, die für ein
-
 Gemeinwesen handeln, sowie private Personen, soweit ihnen
 öffentliche Aufgaben übertragen sind
+
 Verfügbarkeit
 
 Betriebszustand, in dem Informationen und Dienstleistungen
@@ -100,7 +102,7 @@ Vertraulichkeit
 Schutz sensitiver Informationen vor unberechtigtem Zugriff
 
 Im übrigen gelten die Begriffsbestimmungen der Verordnung zum Bundesgesetz über den Datenschutz vom
-14. Juni 1993 3.
+14. Juni 1993 3 .
 2
 
 §4
@@ -152,13 +154,12 @@ Anbieters zum Anschluss vorliegen.
 2
 
 §7
-1
 
 Risikobeurteilung
 
 Bei jedem Datenkommunikationsvorhaben zwischen Organen sind das damit verbundene Risiko und die zu
-
 ergreifenden angemessenen Sicherheitsmassnahmen zu beurteilen.
+1
 
 Bei der Beurteilung arbeiten die angehenden Netzbenutzer und Anbieter nach Bedarf mit dem Netzbetreiber
 und dem kantonalen Datenschutzbeauftragten zusammen.
@@ -185,7 +186,7 @@ Gestützt auf die Risikobeurteilung treffen die angehenden Netzbenutzer die ange
 Sicherheitsvorkehrungen.
 1
 
-Die Organisations- und Informatikdienste beraten die Organisations- und Informatikbeauftragten, den
+Die Dienststelle Informatik und Dienste 4a berät die Organisations- und Informatikbeauftragten, den
 kantonalen Datenschutzbeauftragten sowie die kantonalen und kommunalen Organe auf Verlangen bei
 Fragen organisatorischer und technischer Natur.
 2
@@ -213,8 +214,9 @@ Datenkommunikationsvorhaben mit ihrem Begutachtungsbericht der zuständigen Bewi
 Anschlüsse und Verbindungen mit verwaltungsinternen oder -externen Informationssystemen, Netzwerken
 und Anwendungen bedürfen einer Bewilligung der betroffenen Departemente, der Staatskanzlei, des
 Obergerichts oder des Verwaltungsgerichts. Der Regierungsrat kann auf Antrag des Fachgremiums für beide
-Bereiche Globalbewilligungen erteilen.
 2
+
+Bereiche Globalbewilligungen erteilen.
 
 Die in Absatz 2 genannten Anschlüsse und Verbindungen kantonaler Organe, die nicht über LUnet
 abgewickelt werden sollen, bedürfen einer Ausnahmebewilligung des Regierungsrates. Das Fachgremium ist
@@ -224,8 +226,6 @@ anzuhören.
 Datenkommunikationsvorhaben unter Gemeinden, welche über LUnet abgewickelt werden sollen, bedürfen
 einer Bewilligung der betroffenen Gemeindebehörden.
 4
-
-5
 
 Die Bewilligungsbehörden stellen dem Netzbetreiber und dem kantonalen Datenschutzbeauftragten je eine
 Kopie der Bewilligung zu.
@@ -257,7 +257,7 @@ sicherzustellen. Diese werden in der Anschlussvereinbarung umschrieben.
 Der Netzbenutzer und der Anbieter sind vorbehältlich besonderer Vereinbarungen verantwortlich für die
 Integrität und Vertraulichkeit beim Einsatz ihrer Informatikmittel. Der Anbieter sorgt für die Zugangs-,
 Bekanntgabe-, Speicher-, Benutzer-, Zugriffs- und Eingabekontrolle. Es gelten die Vorschriften des § 11
-Absätze 2 und 3 der Informatikverordnung 5. Der Netzbenutzer lässt die Endbenutzer so ausbilden, dass sie
+Absätze 2 und 3 der Informatikverordnung 5 . Der Netzbenutzer lässt die Endbenutzer so ausbilden, dass sie
 ihre Verantwortung im Sicherheitsbereich wahrnehmen können.
 5
 
@@ -270,11 +270,12 @@ zuständigen Organisations- und Informatikbeauftragten und bei personenbezogenen
 kantonalen Datenschutzbeauftragten zu melden.
 1
 
-Der Netzbetreiber überprüft einmal im Jahr zusammen mit dem kantonalen Datenschutzbeauftragten die
-Sicherheitsgrundsätze für den elektronischen Datenaustausch zwischen Organen und deren Umsetzung auf
-ihre Aktualität. Das Fachgremium ist anzuhören.
 2
 
+Der Netzbetreiber überprüft einmal im Jahr zusammen mit dem kantonalen Datenschutzbeauftragten die
+
+Sicherheitsgrundsätze für den elektronischen Datenaustausch zwischen Organen und deren Umsetzung auf
+ihre Aktualität. Das Fachgremium ist anzuhören.
 § 13
 
 Übergangsbestimmungen
@@ -307,4 +308,8 @@ Der Staatsschreiber: Baumeler
 1 SRL Nr. 20
 2 SRL Nr. 38
 3 SR 235.11
-4–5 SRL Nr. 39
+4 SRL Nr. 39
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Organisations- und
+Informatikdienste» durch «Dienststelle Informatik und Dienste» ersetzt.
+5 SRL Nr. 39
