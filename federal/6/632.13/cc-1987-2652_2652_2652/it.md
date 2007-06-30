@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordinanza del 4 novembre 1987 sulla tara"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070501-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza
 sulla tara
-del 4 novembre 1987 (Stato 1° maggio 2007)
+del 4 novembre 1987 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 capoverso 2 della legge del 9 ottobre 19861
@@ -188,9 +188,9 @@ Allegato13
 
 4
 
-Nuovo testo giusta il n. II 5 dell’all. 4 all’O del 28 giu. 2006 in vigore dal 1° gen. 2007
-(RU 2006 2995). Aggiornato dal n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in
-vigore dal 1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. II 5 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995). Aggiornato
+dal n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane (RS 631.01) e dall'art. 2 dell'O
+dell'8 giu. 2007 (RU 2007 2885).
 
 632.13
 
@@ -715,7 +715,7 @@ di tara
 2845.1000/2846.9090
 2847.0000/2849.1000
 2849.2000
-2849.9000/2852.0000
+2849.9010/2852.0090
 2853.0000
 2901.1011/1019
 2901.1091/1099
@@ -831,7 +831,7 @@ di tara
 2912.1100
 2912.1900/5090
 2912.6000
-2913.0000
+2913.0010/0090
 2914.1100/7090
 2915.1100/1200
 2915.1300/2100
