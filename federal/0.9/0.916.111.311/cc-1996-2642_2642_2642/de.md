@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20050701-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Internationales Getreide-Abkommen
 von 1995
-(Stand am 28. Juni 2005)
+(Stand am 1. Juli 2007)
 
 Präambel
 Die Unterzeichnerstaaten dieses Abkommens,
@@ -139,8 +139,7 @@ f)
 
 i) «Kauf»: je nach Sachlage ein Kauf von Getreide zur Einfuhr oder die
 Menge des so gekauften Getreides;
-ii) «Verkauf»: je nach Sachlage ein Verkauf von Getreide zur Ausfuhr
-oder die Menge des so verkauften Getreides;
+ii) «Verkauf»: je nach Sachlage ein Verkauf von Getreide zur Ausfuhr oder die Menge des so verkauften Getreides;
 iii) wenn im Übereinkommen von «Kauf» oder «Verkauf» die Rede ist,
 sind darunter nicht nur Käufe oder Verkäufe zwischen den betreffenden
 Regierungen, sondern auch zwischen Privathändlern und zwischen einem Privathändler und der betreffenden Regierung zu verstehen.
@@ -883,11 +882,10 @@ Art. 34
 Verhältnis der Präambel zum Übereinkommen
 
 Die Präambel des Internationalen Getreideabkommens von 1995 ist Bestandteil dieses Übereinkommens.
-
 9
 
 Verlängert bis zum 30. Juni 2007 durch Beschluss des Internationalen Getreiderats vom
-13./14. Juni 2005 (siehe AS 2005 2597).
+13./14. Juni 2005 (AS 2005 2597) und bis zum 30. Juni 2009 durch den Beschluss des Internationalen Getreiderats vom 11. Juni 2007 (AS 2007 3349).
 
 17
 
@@ -1684,8 +1682,7 @@ Transport und Lieferung
 
 a)
 
-Die Kosten für den Transport und die Lieferung der Nahrungsmittelhilfe
-über das fob-Stadium hinaus werden soweit möglich von den Gebern getragen, insbesondere im Fall von Soforthilfemassnahmen oder Hilfsmassnahmen für vorrangig zu berücksichtigende Empfängerländer.
+Die Kosten für den Transport und die Lieferung der Nahrungsmittelhilfe über das fob-Stadium hinaus werden soweit möglich von den Gebern getragen, insbesondere im Fall von Soforthilfemassnahmen oder Hilfsmassnahmen für vorrangig zu berücksichtigende Empfängerländer.
 
 b)
 
@@ -2037,8 +2034,7 @@ Versäumnisse und Streitigkeiten
 
 a)
 
-Im Fall von Streitigkeiten über die Auslegung oder Anwendung dieses
-Übereinkommens oder von Versäumnissen gegenüber den Verpflichtungen
+Im Fall von Streitigkeiten über die Auslegung oder Anwendung dieses Übereinkommens oder von Versäumnissen gegenüber den Verpflichtungen
 aus dem Übereinkommen tritt der Ausschuss zusammen und trifft geeignete
 Massnahmen.
 
@@ -2187,10 +2183,10 @@ f)
 Bei Ausserkrafttreten dieses Übereinkommens bleibt der Ausschuss so lange
 weiter bestehen, wie es zu seiner Auflösung notwendig ist; er hat alle
 Befugnisse und nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
-
 AS 1996 2643
 Verlängert bis zum 30. Juni 2007 durch Beschluss des Nahrungsmittelhilfe-Ausschusses
-vom 13./14. Juni 2005 (AS 2005 2597).
+vom 13./14. Juni 2005 (AS 2005 2597) sowie bis zum 30. Juni 2008 durch den Beschluss
+des Nahrungsmittelhilfe-Ausschusses vom 1. Juni 2007 (AS 2007 3349).
 
 Internationales Getreide-Abkommen
 

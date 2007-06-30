@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20050701-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Texte original
 
 Accord international
 sur les céréales de 1995
-(Etat le 28 juin 2005)
+(Etat le 1er juillet 2007)
 
 Préambule
 Les signataires du présent Accord,
@@ -84,8 +84,7 @@ discriminatoires, dans l’intérêt de tous les membres, en particulier des mem
 c)
 
 de contribuer, autant que possible, à la stabilité des marchés internationaux
-des céréales dans l’intérêt de tous les membres, de renforcer la sécurité alimentaire mondiale et de contribuer au développement des pays dont l’économie dépend dans une mesure importante de la vente commerciale des
-céréales; et
+des céréales dans l’intérêt de tous les membres, de renforcer la sécurité alimentaire mondiale et de contribuer au développement des pays dont l’économie dépend dans une mesure importante de la vente commerciale des céréales; et
 
 d)
 
@@ -101,11 +100,8 @@ b)
 
 «Conseil» désigne le Conseil international des céréales constitué par l’Accord international sur le blé de 1949 et maintenu en existence par l’art. 9;
 i)
-ii)
 
 «membre» désigne une partie à la présente Convention,
-«membre exportateur» désigne un membre auquel ce statut a été conféré en vertu de l’art. 12,
-iii) «membre importateur» désigne un membre auquel ce statut a été conféré en vertu de l’art. 12;
 
 RO 1996 2643
 5
@@ -117,6 +113,10 @@ Ac. international sur les céréales
 
 0.916.111.311
 
+ii)
+
+«membre exportateur» désigne un membre auquel ce statut a été conféré en vertu de l’art. 12,
+iii) «membre importateur» désigne un membre auquel ce statut a été conféré en vertu de l’art. 12;
 c)
 
 «Comité exécutif» désigne le Comité constitué en vertu de l’art. 15;
@@ -129,8 +129,7 @@ de l’art. 16;
 e)
 
 «céréale» ou «céréales» désigne l’avoine, le blé, le maïs, le millet, l’orge, le
-seigle, le sorgho, le triticale et les produits dérivés ainsi que toute autre
-céréale et tout autre produit céréalier que le Conseil pourra décider;
+seigle, le sorgho, le triticale et les produits dérivés ainsi que toute autre céréale et tout autre produit céréalier que le Conseil pourra décider;
 
 f)
 
@@ -170,15 +169,14 @@ Information, rapports et études
 
 1) Aux fins de faciliter la réalisation des objectifs énoncés à l’article premier, de
 rendre possible un échange de vues plus complet aux sessions du Conseil et d’assurer un apport continu de renseignements dans l’intérêt général des membres, des dispositions sont prises en vue d’assurer, régulièrement, la préparation de rapports et un
-échange de renseignements ainsi que, lorsqu’il y a lieu, la préparation d’études spéciales. Ces rapports, échanges de renseignements et études ont trait aux céréales et
-portent essentiellement sur:
-
 3
 
 0.916.111.311
 
 Agriculture
 
+échange de renseignements ainsi que, lorsqu’il y a lieu, la préparation d’études spéciales. Ces rapports, échanges de renseignements et études ont trait aux céréales et
+portent essentiellement sur:
 a)
 
 la situation de l’offre, de la demande et du marché;
@@ -222,12 +220,15 @@ du présent article.
 2) «Transaction spéciale» désigne, aux fins de la présente Convention, une transaction contenant des éléments, introduits par le gouvernement d’un membre intéressé,
 qui ne sont pas conformes aux pratiques commerciales usuelles. Les transactions
 spéciales comprennent:
+a)
 
 4
 
-a)
-
 les ventes à crédit dans lesquelles, par suite d’une intervention gouvernementale, le taux d’intérêt, le délai de paiement ou d’autres conditions connexes ne sont pas conformes aux taux, aux délais ou aux conditions habituellement pratiqués dans le commerce sur le marché mondial;
+
+Ac. international sur les céréales
+
+0.916.111.311
 
 b)
 
@@ -235,22 +236,16 @@ les ventes dans lesquelles les fonds nécessaires à l’opération sont obtenus
 gouvernement du membre exportateur sous forme d’un prêt lié à l’achat des
 céréales;
 
-Ac. international sur les céréales
-
-0.916.111.311
-
 c)
 
 les ventes en devises du membre importateur, ni transférables ni convertibles
-en devises ou en marchandises destinées à être utilisées par le membre
-exportateur;
+en devises ou en marchandises destinées à être utilisées par le membre exportateur;
 
 d)
 
 les ventes effectuées en vertu d’accords commerciaux avec arrangements
 spéciaux de paiement qui prévoient des comptes de compensation servant à
-régler bilatéralement les soldes créditeurs au moyen d’échange de marchandises, sauf si le membre exportateur et le membre importateur intéressés
-acceptent que la vente soit considérée comme ayant un caractère commercial;
+régler bilatéralement les soldes créditeurs au moyen d’échange de marchandises, sauf si le membre exportateur et le membre importateur intéressés acceptent que la vente soit considérée comme ayant un caractère commercial;
 
 e)
 
@@ -292,17 +287,17 @@ stocks dans le pays bénéficiaire. De telles mesures devront, en ce qui concern
 pays qui sont membres de l’Organisation pour l’alimentation et l’agriculture (FAO),
 être conformes aux Principes et directives de la FAO en matière d’écoulement des
 excédents ainsi qu’aux obligations des membres de la FAO en matière de consultations et pourront disposer, entre autres, qu’un niveau déterminé d’importations commerciales de céréales, convenu avec le pays bénéficiaire, sera maintenu sur une base
-globale par ce pays. En formulant ou en ajustant ce niveau, il conviendra de tenir
-pleinement compte du volume des importations commerciales au cours d’une
-période représentative, des tendances récentes de l’utilisation et des importations,
+
 5
 
 0.916.111.311
 
 Agriculture
 
-ainsi que de la situation économique du pays bénéficiaire, notamment de la situation
-de sa balance des paiements.
+globale par ce pays. En formulant ou en ajustant ce niveau, il conviendra de tenir
+pleinement compte du volume des importations commerciales au cours d’une période représentative, des tendances récentes de l’utilisation et des importations, ainsi
+que de la situation économique du pays bénéficiaire, notamment de la situation de sa
+balance des paiements.
 3) Les membres, lorsqu’ils effectuent des opérations d’exportation à des conditions
 de faveur, doivent entrer en consultation avec les membres exportateurs dont les
 ventes commerciales pourraient être touchées par de telles transactions, autant que
@@ -349,15 +344,16 @@ revente, passage ou transbordement portuaire dans un pays autre que celui dont l
 céréale est originaire, les membres fournissent dans toute la mesure du possible des
 renseignements permettant d’enregistrer l’expédition en tant qu’expédition du pays
 d’origine sur le pays de destination finale. Dans le cas d’une revente, les dispositions
-du présent paragraphe ne sont applicables que si la céréale est partie du pays d’origine pendant l’année agricole en cause.
-5) Le Conseil établit un règlement concernant les notifications et les registres dont il
-est question dans le présent article. Ce règlement fixe la fréquence et les modalités
+
 6
 
 Ac. international sur les céréales
 
 0.916.111.311
 
+du présent paragraphe ne sont applicables que si la céréale est partie du pays d’origine pendant l’année agricole en cause.
+5) Le Conseil établit un règlement concernant les notifications et les registres dont il
+est question dans le présent article. Ce règlement fixe la fréquence et les modalités
 suivant lesquelles ces notifications doivent être faites et définit les obligations des
 membres à cet égard. Le Conseil arrête également la procédure de modification des
 registres et relevés dont il assure la tenue, ainsi que les modes de règlement de tout
@@ -399,16 +395,16 @@ Pouvoirs et fonctions du Conseil
 
 1) Le Conseil établit son Règlement intérieur.
 2) Le Conseil tient les registres prévus par les dispositions de la présente Convention et peut tenir tous autres registres qu’il juge souhaitables.
-3) Afin de pouvoir s’acquitter de ses fonctions en vertu de la présente Convention,
-le Conseil peut demander les statistiques et les renseignements dont il a besoin, et les
-membres s’engagent à les lui fournir, sous réserve des dispositions du par. 2 de
-l’art. 7.
 7
 
 0.916.111.311
 
 Agriculture
 
+3) Afin de pouvoir s’acquitter de ses fonctions en vertu de la présente Convention,
+le Conseil peut demander les statistiques et les renseignements dont il a besoin, et les
+membres s’engagent à les lui fournir, sous réserve des dispositions du par. 2 de
+l’art. 7.
 4) Le Conseil peut, par un vote spécial, déléguer à l’un quelconque de ses comités
 ou au Directeur exécutif l’exercice de pouvoirs ou fonctions autres que les pouvoirs
 et fonctions suivants:
@@ -423,8 +419,7 @@ l’annexe;
 
 c)
 
-détermination des membres exportateurs et des membres importateurs et
-répartition de leurs voix conformément à l’art. 12;
+détermination des membres exportateurs et des membres importateurs et répartition de leurs voix conformément à l’art. 12;
 
 d)
 
@@ -475,17 +470,18 @@ Voix pour l’entrée en vigueur et les procédures budgétaires
 
 1) Aux fins de l’entrée en vigueur de la présente Convention, les calculs à effectuer
 aux termes du par. 1 de l’art. 28 sont basés sur les voix dénombrées dans la section A de l’annexe.
-2) Aux fins de la fixation des cotisations conformément à l’art. 21, les voix des
-membres sont fondées sur celles indiquées dans l’annexe, sous réserve des dispositions du présent article et des règles associées du Règlement intérieur.
-3) Chaque fois que la présente Convention est prorogée en vertu du par. 2 de
-l’art. 33, le Conseil passe en revue et ajuste le nombre de voix des membres aux
-termes du présent article. Ces ajustements visent à faire en sorte que la répartition
+
 8
 
 Ac. international sur les céréales
 
 0.916.111.311
 
+2) Aux fins de la fixation des cotisations conformément à l’art. 21, les voix des
+membres sont fondées sur celles indiquées dans l’annexe, sous réserve des dispositions du présent article et des règles associées du Règlement intérieur.
+3) Chaque fois que la présente Convention est prorogée en vertu du par. 2 de
+l’art. 33, le Conseil passe en revue et ajuste le nombre de voix des membres aux
+termes du présent article. Ces ajustements visent à faire en sorte que la répartition
 des voix reflète plus fidèlement la structure des échanges de céréales du moment et
 ils sont effectués conformément aux méthodes stipulées dans le Règlement intérieur.
 4) Si le Conseil décide qu’il s’est produit une modification profonde de la structure
@@ -508,27 +504,25 @@ tenant compte de la structure des échanges de céréales de ces membres ainsi q
 l’avis exprimé par lesdits membres.
 2) Aussitôt que le Conseil a décidé quels membres sont membres exportateurs et
 quels membres sont membres importateurs de la présente Convention, les membres
-exportateurs, sur la base des voix qui leur sont attribuées en vertu de l’art. 11,
-divisent entre eux les voix des membres exportateurs, sous réserve des conditions
-énoncées au par. 3 du présent article, et les membres importateurs divisent leurs voix
-de la même façon.
+exportateurs, sur la base des voix qui leur sont attribuées en vertu de l’art. 11, divisent entre eux les voix des membres exportateurs, sous réserve des conditions énoncées au par. 3 du présent article, et les membres importateurs divisent leurs voix de
+la même façon.
 3) Aux fins de la répartition des voix conformément au par. 2 du présent article, les
 membres exportateurs détiennent ensemble 1000 voix et les membres importateurs
 détiennent ensemble 1000 voix. Aucun membre ne détient plus de 333 voix en tant
 que membre exportateur et aucun membre ne détient plus de 333 voix en tant que
 membre importateur. Il n’y a pas de fraction de voix.
 4) Après une période de trois années à compter de l’entrée en vigueur de cette Convention, le Conseil réexamine la liste des membres exportateurs et la liste des membres importateurs, en tenant compte de l’évolution intervenue dans la structure de
-leurs échanges de céréales. Il est également procédé à un tel réexamen toutes les fois
-que cette Convention est prorogée en vertu du par. 2 de l’art. 33.
-5) Si un membre en fait la demande, le Conseil peut, au début de tout exercice,
-décider par un vote spécial de transférer ce membre de la liste des membres exportateurs à la liste des membres importateurs ou de la liste des membres importateurs à
-la liste des membres exportateurs, selon le cas.
 9
 
 0.916.111.311
 
 Agriculture
 
+leurs échanges de céréales. Il est également procédé à un tel réexamen toutes les fois
+que cette Convention est prorogée en vertu du par. 2 de l’art. 33.
+5) Si un membre en fait la demande, le Conseil peut, au début de tout exercice,
+décider par un vote spécial de transférer ce membre de la liste des membres exportateurs à la liste des membres importateurs ou de la liste des membres importateurs à
+la liste des membres exportateurs, selon le cas.
 6) Le Conseil réexamine la répartition des voix des membres exportateurs et la
 répartition des voix des membres importateurs chaque fois que la liste des membres
 exportateurs et la liste des membres importateurs sont modifiées en vertu des dispositions du par. 4 ou du par. 5 du présent article. Toute nouvelle répartition des voix
@@ -561,20 +555,20 @@ par cinq membres, ou b) par un ou plusieurs membres détenant au total au moins 
 pour cent de l’ensemble des voix, ou c) par le Comité exécutif.
 4) A toute réunion du Conseil, la présence de délégués possédant, avant tout ajustement du nombre des voix en vertu du par. 9 de l’art. 12, la majorité des voix détenues par les membres exportateurs et la majorité des voix détenues par les membres
 importateurs est nécessaire pour constituer le quorum.
+
+10
+
+Ac. international sur les céréales
+
 Art. 14
+
+0.916.111.311
 
 Décisions
 
 1) Sauf disposition contraire de la présente Convention, les décisions du Conseil
 sont prises à la majorité des voix exprimées par les membres exportateurs et à la
 majorité des voix exprimées par les membres importateurs, comptées séparément.
-
-10
-
-Ac. international sur les céréales
-
-0.916.111.311
-
 2) Sans préjuger de la complète liberté d’action dont jouit tout membre dans
 l’élaboration et l’application de sa politique en matière d’agriculture et de prix, tout
 membre s’engage à considérer comme ayant force obligatoire toutes les décisions
@@ -606,10 +600,6 @@ Comité de la situation du marché
 1) Le Conseil établit un Comité de la situation du marché, lequel est un comité plénier. Sauf si le Conseil en décide autrement, c’est le Directeur exécutif qui est nommé Président du Comité de la situation du marché.
 2) Les représentants de gouvernements non membres ou d’organisations internationales peuvent aussi êtres invités, en qualité d’observateurs, à participer aux réunions
 du Comité de la situation du marché, si le Président du Comité le juge opportun.
-3) Le Comité examine en permanence tous les facteurs qui influent sur l’économie
-mondiale des céréales et communique ses conclusions aux membres. Le Comité tient
-compte, dans son examen, des renseignements pertinents communiqués par tout
-membre du Conseil.
 
 11
 
@@ -617,6 +607,10 @@ membre du Conseil.
 
 Agriculture
 
+3) Le Comité examine en permanence tous les facteurs qui influent sur l’économie
+mondiale des céréales et communique ses conclusions aux membres. Le Comité tient
+compte, dans son examen, des renseignements pertinents communiqués par tout
+membre du Conseil.
 4) Le Comité complète les orientations fournies par le Conseil afin de faciliter
 l’exécution par le Secrétariat des tâches prévues à l’art. 3.
 5) Le Comité émet des avis conformément aux articles pertinents de cette Convention, ainsi que sur toute question que le Conseil ou le Comité exécutif peut lui renvoyer.
@@ -648,18 +642,18 @@ mondial.
 2) Le Conseil, eu égard au rôle particulier dévolu à la Conférence des Nations Unies
 sur le commerce et le développement dans le commerce international des produits de
 base, la tiendra, selon qu’il convient, au courant de ses activités et de ses programmes de travail.
-3) Si le Conseil constate qu’une disposition quelconque de la présente Convention
-présente une incompatibilité de fond avec telles obligations que l’Organisation des
-Nations Unies, ses organes compétents ou ses institutions spécialisées peuvent établir en matière d’accords intergouvernementaux sur les produits de base, cette
-incompatibilité est réputée nuire au bon fonctionnement de la présente Convention et
-la procédure prescrite à l’art. 32 est appliquée.
+
 12
 
 Ac. international sur les céréales
 
-Art. 20
-
 0.916.111.311
+
+3) Si le Conseil constate qu’une disposition quelconque de la présente Convention
+présente une incompatibilité de fond avec telles obligations que l’Organisation des
+Nations Unies, ses organes compétents ou ses institutions spécialisées peuvent établir en matière d’accords intergouvernementaux sur les produits de base, cette incompatibilité est réputée nuire au bon fonctionnement de la présente Convention et
+la procédure prescrite à l’art. 32 est appliquée.
+Art. 20
 
 Privilèges et immunités
 
@@ -698,10 +692,6 @@ moment où le budget de l’exercice considéré est adopté.
 fixe la cotisation de chaque membre.
 3) Le Conseil, lors d’une session qu’il tient au cours du deuxième semestre de chaque exercice, vote son budget pour l’exercice suivant et fixe la cotisation de chaque
 membre pour ledit exercice.
-4) La cotisation initiale de tout membre qui adhère à la présente Convention conformément aux dispositions du par. 2 de l’art. 27 est fixée sur la base du nombre de
-voix convenu avec le Conseil comme condition de son adhésion et en fonction de la
-période de l’exercice restant à courir au moment de l’adhésion; toutefois, les cotisations fixées pour les autres membres au titre dudit exercice ne sont pas modifiées.
-5) Les cotisations sont exigibles dès leur fixation.
 
 13
 
@@ -709,19 +699,22 @@ période de l’exercice restant à courir au moment de l’adhésion; toutefois
 
 Agriculture
 
+4) La cotisation initiale de tout membre qui adhère à la présente Convention conformément aux dispositions du par. 2 de l’art. 27 est fixée sur la base du nombre de
+voix convenu avec le Conseil comme condition de son adhésion et en fonction de la
+période de l’exercice restant à courir au moment de l’adhésion; toutefois, les cotisations fixées pour les autres membres au titre dudit exercice ne sont pas modifiées.
+5) Les cotisations sont exigibles dès leur fixation.
 6) Si un membre ne verse pas intégralement sa cotisation dans un délai de six mois
 à compter de la date à laquelle sa cotisation est exigible en vertu du par. 5 du présent
 article, le Directeur exécutif lui demande d’en effectuer le paiement le plus tôt
-possible. Si, à expiration d’un délai de six mois à compter de la date de cette
-demande du Directeur exécutif, ledit membre n’a toujours pas versé sa cotisation,
-ses droits de vote au Conseil et au Comité exécutif sont suspendus jusqu’au versement intégral de la cotisation.
+possible. Si, à expiration d’un délai de six mois à compter de la date de cette demande du Directeur exécutif, ledit membre n’a toujours pas versé sa cotisation, ses
+droits de vote au Conseil et au Comité exécutif sont suspendus jusqu’au versement
+intégral de la cotisation.
 7) Un membre dont les droits de vote ont été suspendus conformément au par. 6 du
 présent article n’est privé d’aucun de ses autres droits ni déchargé d’aucune de ses
 obligations découlant de la présente Convention, à moins que le Conseil n’en décide
 ainsi par un vote spécial. Il reste tenu de verser sa cotisation et de faire face à toutes
 ses autres obligations financières découlant de la présente Convention.
-8) Le Conseil publie, au cours de chaque exercice, un état vérifié des recettes
-encaissées et des dépenses engagées au cours de l’exercice précédent.
+8) Le Conseil publie, au cours de chaque exercice, un état vérifié des recettes encaissées et des dépenses engagées au cours de l’exercice précédent.
 9) Le Conseil prend, avant sa dissolution, toutes dispositions en vue du règlement
 de son passif et de l’affectation de son actif et de ses archives.
 Art. 22
@@ -747,29 +740,27 @@ dépositaire de la présente Convention.
 signature, ratification, acceptation, approbation, application à titre provisoire de la
 présente Convention et toute adhésion, ainsi que toute notification et tout préavis
 reçus conformément aux dispositions de l’art. 29 et de l’art. 32.
+14
+
+Ac. international sur les céréales
+
 Art. 24
+
+0.916.111.311
 
 Signature
 
 La présente Convention sera ouverte, au siège de l’Organisation des Nations Unies,
 du 1er mai 1995 au 30 juin 1995 inclus, à la signature des gouvernements nommés
 dans l’annexe.
-
-14
-
-Ac. international sur les céréales
-
 Art. 25
-
-0.916.111.311
 
 Ratification, acceptation, approbation
 
 1) La présente Convention est soumise à la ratification, à l’acceptation ou à l’approbation de chacun des gouvernements signataires conformément à ses procédures
 constitutionnelles.
 2) Les instruments de ratification, d’acceptation ou d’approbation seront déposés
-auprès du dépositaire le 30 juin 1995 au plus tard. Le Conseil pourra toutefois
-accorder une ou plusieurs prolongations de délai à tout gouvernement signataire qui
+auprès du dépositaire le 30 juin 1995 au plus tard. Le Conseil pourra toutefois accorder une ou plusieurs prolongations de délai à tout gouvernement signataire qui
 n’aura pas pu déposer son instrument à cette date. Le Conseil informera le dépositaire de toutes les prolongations de délai en question.
 Art. 26
 
@@ -800,11 +791,6 @@ Entrée en vigueur
 1) La présente Convention entrera en vigueur le 1er juillet 1995 si, au 30 juin 1995
 au plus tard, des gouvernements nommés dans la section A de l’annexe et détenant
 au moins 88 % du total des voix dénombrées dans la section A de l’annexe ont
-déposé des instruments de ratification, d’acceptation, d’approbation ou d’adhésion
-ou des déclarations d’application à titre provisoire.
-2) Si la présente Convention n’entre pas en vigueur conformément aux dispositions
-du par. 1 du présent article, les gouvernements qui auront déposé des instruments de
-ratification, d’acceptation, d’approbation ou d’adhésion, ou des déclarations d’appli-
 
 15
 
@@ -812,7 +798,11 @@ ratification, d’acceptation, d’approbation ou d’adhésion, ou des déclara
 
 Agriculture
 
-cation à titre provisoire, pourront décider d’un commun accord qu’elle entrera en
+déposé des instruments de ratification, d’acceptation, d’approbation ou d’adhésion
+ou des déclarations d’application à titre provisoire.
+2) Si la présente Convention n’entre pas en vigueur conformément aux dispositions
+du par. 1 du présent article, les gouvernements qui auront déposé des instruments de
+ratification, d’acceptation, d’approbation ou d’adhésion, ou des déclarations d’application à titre provisoire, pourront décider d’un commun accord qu’elle entrera en
 vigueur entre eux-mêmes.
 Art. 29
 
@@ -853,11 +843,6 @@ Amendement
 les deux tiers des voix des membres exportateurs et de membres importateurs détenant les deux tiers des voix des membres importateurs, ou à une date ultérieure que
 le Conseil aurait fixée par un vote spécial. Le Conseil peut assigner aux membres un
 délai pour faire savoir au dépositaire qu’ils acceptent l’amendement; si l’amendement n’est pas entré en vigueur à l’expiration de ce délai, il est réputé retiré. Le
-Conseil donne au dépositaire les renseignements nécessaires pour déterminer si le
-nombre des notifications d’acceptation reçues est suffisant pour que l’amendement
-prenne effet.
-2) Tout membre au nom duquel il n’a pas été fait de notification d’acceptation d’un
-amendement à la date où celui-ci prend effet cesse, à compter de cette date, d’être
 
 16
 
@@ -865,6 +850,11 @@ Ac. international sur les céréales
 
 0.916.111.311
 
+Conseil donne au dépositaire les renseignements nécessaires pour déterminer si le
+nombre des notifications d’acceptation reçues est suffisant pour que l’amendement
+prenne effet.
+2) Tout membre au nom duquel il n’a pas été fait de notification d’acceptation d’un
+amendement à la date où celui-ci prend effet cesse, à compter de cette date, d’être
 partie à la présente Convention, à moins que ledit membre ait prouvé au Conseil
 qu’il n’a pu faire accepter l’amendement en temps voulu par suite de difficultés rencontrées pour mener à terme sa procédure constitutionnelle et que le Conseil ne
 décide de prolonger pour ledit membre le délai d’acceptation. Ce membre n’est pas
@@ -901,7 +891,8 @@ céréales de 1995.
 6
 
 Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréales des
-13/14 juin 2005 (voir RO 2005 2597).
+13/14 juin 2005 (RO 2005 2597) et jusqu’au 30 juin 2009 par la D du Conseil
+international des céréales du 11 juin 2007 (RO 2007 3349).
 
 17
 
@@ -923,7 +914,7 @@ Ac. international sur les céréales
 
 Annexe de la Convention sur le commerce des céréales de 1995
 
-Voix des membres conformément à l’art. 11
+Voix des membres conformément à l'art. 11
 (du 1er juillet 1995 au 30 juin 1998)
 Section A
 Afrique du sud
@@ -1185,7 +1176,6 @@ qu’instrument à l’appui de la sécurité alimentaire dans les pays en déve
 notamment pour réduire la pauvreté et la faim des groupes les plus vulnérables, et
 renforcer la coordination et la coopération des membres dans le domaine de l’aide
 alimentaire;
-sont convenues de ce qui suit:
 
 RO 2002 4110
 8
@@ -1196,6 +1186,8 @@ RO 1996 2664
 Ac. international sur les céréales
 
 0.916.111.311
+
+sont convenues de ce qui suit:
 
 Partie I
 Objectifs et définitions
@@ -1247,7 +1239,6 @@ vii) l’expression «pays en développement» signifie tout pays ou territoire
 viii) l’expression «produit éligible» signifie un produit, visé à l’art. IV, qui
 peut être fourni en guise d’aide alimentaire par un membre comme étant
 sa contribution aux termes de la présente Convention;
-
 23
 
 0.916.111.311
@@ -1275,13 +1266,11 @@ xvi) les «produits de deuxième transformation» comprennent:
 – tout autre produit, dont la fabrication demande l’utilisation d’un
 produit de première transformation, que le Comité pourra décider;
 xvii) le «riz» comprend le riz pelé, glacé, poli ou en brisures;
-xviii) le «Secrétariat» désigne le secrétariat du Conseil international des
-céréales;
+xviii) le «Secrétariat» désigne le secrétariat du Conseil international des céréales;
 xix) le terme «tonne» signifie une tonne métrique de 1000 kilogrammes;
 xx) les «coûts de transport et autres coûts opérationnels» qui sont énumérés
-à l’Annexe A signifient un coût associé à une opération d’aide alimentaire et encouru au-delà de la position f.o.b ou, dans le cas d’achats
-locaux, au-delà du lieu d’achat, susceptible d’être pris en compte en
-tout ou partie dans la contribution d’un membre;
+à l’Annexe A signifient un coût associé à une opération d’aide alimentaire et encouru au-delà de la position f.o.b ou, dans le cas d’achats locaux, au-delà du lieu d’achat, susceptible d’être pris en compte en tout
+ou partie dans la contribution d’un membre;
 xxi) le terme «valeur» signifie l’engagement d’un membre dans une monnaie convertible;
 xxii) l’expression «équivalent blé» désigne le montant de l’engagement ou
 de la contribution d’un membre, telle qu’évaluée selon l’art. V;
@@ -1303,9 +1292,7 @@ Ac. international sur les céréales
 instruments de ratification, d’acceptation ou d’approbation» ou d’un «instrument d’adhésion» ou d’une «déclaration d’application à titre provisoire»
 par un gouvernement est réputée, dans le cas de la CE, valoir aussi pour la
 signature ou pour la déclaration d’application à titre provisoire au nom de la
-CE par son autorité compétente, ainsi que pour le dépôt de l’instrument
-requis par la procédure institutionnelle de la CE pour la conclusion d’un
-accord international.
+CE par son autorité compétente, ainsi que pour le dépôt de l’instrument requis par la procédure institutionnelle de la CE pour la conclusion d’un accord international.
 c)
 
 Toute mention dans la présente Convention d’un «gouvernement», de «gouvernements» ou d’un «membre» sera considérée, en tant que de besoin,
@@ -1437,14 +1424,12 @@ g)
 
 En ce qui concerne les coûts de transport et autres coûts opérationnels, un
 membre ne peut pas imputer plus que le coût d’achat des produits éligibles
-en regard de son engagement, hormis dans le cas de situations d’urgence
-reconnues à l’échelle internationale.
+en regard de son engagement, hormis dans le cas de situations d’urgence reconnues à l’échelle internationale.
 
 h)
 
 Tout membre qui aura adhéré à la présente Convention aux termes du par. b)
-de l’art. XXIII sera réputé figurer au par. e) du présent article, avec son
-engagement.
+de l’art. XXIII sera réputé figurer au par. e) du présent article, avec son engagement.
 
 i)
 
@@ -1461,8 +1446,7 @@ une valeur appropriée au cours de chaque année suivante.
 j)
 
 Tous les produits fournis en tant qu’aide alimentaire doivent satisfaire aux
-normes internationales de qualité, être compatibles avec les régimes alimentaires et les besoins nutritionnels des bénéficiaires et, à l’exception des
-semences, être propres à la consommation humaine.
+normes internationales de qualité, être compatibles avec les régimes alimentaires et les besoins nutritionnels des bénéficiaires et, à l’exception des semences, être propres à la consommation humaine.
 
 Ac. international sur les céréales
 
@@ -1516,29 +1500,30 @@ fournir, le cas échéant, des produits d’aide alimentaire fortifiés, notamme
 dans les situations d’urgence et dans le cadre de projets de développement
 ciblés.
 
+Art. V
+a)
+
+Equivalence
+Les contributions sont comptabilisées en termes de leur équivalent blé de la
+façon suivante:
 27
 
 0.916.111.311
-Art. V
 
-Equivalence
+Agriculture
 
-a)
+i)
+ii)
 
-Les contributions sont comptabilisées en termes de leur équivalent blé de la
-façon suivante:
-i) les céréales propres à la consommation humaine équivalent au blé;
-ii) les contributions en riz sont déterminées selon la relation existant entre
+les céréales propres à la consommation humaine équivalent au blé;
+les contributions en riz sont déterminées selon la relation existant entre
 le prix international à l’exportation du riz et celui du blé, conformément
 aux règles établies dans le Règlement intérieur;
 iii) l’équivalence des produits de première ou de deuxième transformation
-de céréales ou de riz est déterminée selon leur teneur respective en
-céréales ou en riz, conformément aux règles établies dans le Règlement
+de céréales ou de riz est déterminée selon leur teneur respective en céréales ou en riz, conformément aux règles établies dans le Règlement
 intérieur;
-iv) l’équivalence des légumineuses, des semences de céréales, de riz ou
-autres cultures vivrières et de tous les autres produits éligibles est basée
+iv) l’équivalence des légumineuses, des semences de céréales, de riz ou autres cultures vivrières et de tous les autres produits éligibles est basée
 sur leur coût d’achat conformément aux règles établies dans le Règlement intérieur.
-
 b)
 
 Dans le cas des contributions sous forme de mélanges de produits, seule la
@@ -1557,10 +1542,6 @@ tant qu’aide alimentaire sont évaluées conformément à l’équivalent blé
 ces produits ou aux prix du blé pratiqués sur le marché international, conformément aux méthodes prescrites dans le Règlement intérieur.
 
 Art. VI
-
-28
-
-Agriculture
 
 Report ou crédit
 
@@ -1584,27 +1565,27 @@ c)
 Si un membre dépasse ses obligations au titre d’une année quelconque, jusqu’à 5 % du total de son engagement ou bien le montant de l’excédent, le
 moindre des deux peut être porté à valoir sur l’engagement du membre au titre de l’exercice suivant.
 
-Ac. international sur les céréales
-
 Art. VII
+a)
 
-0.916.111.311
+28
 
 Pays bénéficiaires
-
-a)
 
 Aux termes de la présente Convention, il peut être fourni une aide alimentaire aux pays et territoires en développement qui sont énumérés à
 l’annexe B, à savoir:
 i) les pays les moins avancés;
 ii) les autres pays à faible revenu;
+
+Ac. international sur les céréales
+
+0.916.111.311
+
 iii) les pays à revenu intermédiaire de la tranche inférieure et autres pays
 visés dans la liste de l’OMC des pays en développement importateurs
 nets de produits alimentaires au moment de la négociation de la présente Convention, lorsqu’ils connaissent des urgences alimentaires ou
 des crises financières reconnues à l’échelle internationale induisant des
-urgences alimentaires ou lorsque les opérations d’aide alimentaire
-visent des groupes vulnérables.
-
+urgences alimentaires ou lorsque les opérations d’aide alimentaire visent des groupes vulnérables.
 b)
 
 Aux fins du par. a) qui précède, toute modification apportée à la liste du
@@ -1655,22 +1636,22 @@ f)
 
 S’il s’avère qu’en raison d’un déficit marqué de la production, ou de toute
 autre difficulté, un pays donné, voire une ou plusieurs régions, se trouvent
+confrontés à des besoins alimentaires critiques, la situation sera passée en
+revue par le Comité. Le Comité pourra recommander que les membres remédient à la situation en augmentant la quantité d’aide alimentaire fournie.
+
+g)
+
+Au moment de l’identification des besoins d’aide alimentaire, les membres
+ou leurs partenaires doivent s’efforcer de se consulter au niveau régional et
+
 29
 
 0.916.111.311
 
 Agriculture
 
-confrontés à des besoins alimentaires critiques, la situation sera passée en
-revue par le Comité. Le Comité pourra recommander que les membres
-remédient à la situation en augmentant la quantité d’aide alimentaire fournie.
-g)
-
-Au moment de l’identification des besoins d’aide alimentaire, les membres
-ou leurs partenaires doivent s’efforcer de se consulter au niveau régional et
 au niveau du pays bénéficiaire, en vue d’élaborer une approche commune
 envers l’analyse des besoins.
-
 h)
 
 Les membres conviennent, le cas échéant, d’identifier les pays et les régions
@@ -1724,17 +1705,15 @@ e)
 Les membres feront en sorte que:
 i) l’octroi de l’aide alimentaire ne soit pas lié directement ou indirectement, officiellement ou officieusement, de manière expresse ou tacite, à
 des exportations commerciales de produits agricoles ou autres marchandises et services à destination des pays bénéficiaires;
+ii) les transactions relevant de l’aide alimentaire, y compris l’aide alimentaire bilatérale qui est monétisée, s’effectuent conformément aux «Principes de la FAO en matière d’écoulement des excédents et obligations
+consultatives».
 
 Ac. international sur les céréales
-
-ii)
 
 Art. X
 
 0.916.111.311
 
-les transactions relevant de l’aide alimentaire, y compris l’aide alimentaire bilatérale qui est monétisée, s’effectuent conformément aux «Principes de la FAO en matière d’écoulement des excédents et obligations
-consultatives».
 Transport et livraison
 
 a)
@@ -1793,23 +1772,24 @@ Les membres sont encouragés à coordonner leurs politiques et activités
 d’aide alimentaire vis-à-vis des organisations internationales impliquées
 dans le domaine de l’aide alimentaire, en vue de renforcer la cohérence des
 opérations d’aide alimentaire.
-31
 
-0.916.111.311
 Art. XII
+a)
 
 Achats locaux et transactions triangulaires
 
-a)
-
 Afin de promouvoir le développement agricole local, de renforcer les marchés régionaux et locaux et de rehausser la sécurité alimentaire à plus long
 terme des pays bénéficiaires, les membres doivent considérer la possibilité
+31
+
+0.916.111.311
+
+Agriculture
+
 de consacrer ou de diriger leurs contributions en espèces à l’achat de produits alimentaires:
 i) pour l’approvisionnement du pays bénéficiaire auprès d’autres pays en
 développement («transactions triangulaires»); ou
-ii) dans une région d’un pays en développement à des fins d’approvisionnement d’une autre région déficitaire du pays en question («achats
-locaux»).
-
+ii) dans une région d’un pays en développement à des fins d’approvisionnement d’une autre région déficitaire du pays en question («achats locaux»).
 b)
 
 Les contributions en espèces ne seront, en principe, pas utilisées pour acheter à un pays un produit alimentaire qui est du même type que celui que le
@@ -1827,8 +1807,6 @@ Les membres veillent tout particulièrement à éviter toute incidence préjudic
 Art. XIII
 
 32
-
-Agriculture
 
 Efficacité et impact
 
@@ -1853,14 +1831,14 @@ d’aide d’une manière qui soit compatible avec la présente Convention.
 c)
 
 Les membres doivent appuyer et, le cas échéant, contribuer au renforcement
-de la capacité et des compétences des gouvernements bénéficiaires et des
+de la capacité et des compétences des gouvernements bénéficiaires et des sociétés civiles respectives pour l’élaboration et la mise en oeuvre de stratégies
+de sécurité alimentaire afin de rehausser l’impact des programmes d’aide
+alimentaire.
 
 Ac. international sur les céréales
 
 0.916.111.311
 
-sociétés civiles respectives pour l’élaboration et la mise en oeuvre de stratégies de sécurité alimentaire afin de rehausser l’impact des programmes
-d’aide alimentaire.
 d)
 
 Lorsque l’aide alimentaire est vendue dans un pays bénéficiaire, la vente
@@ -1904,8 +1882,7 @@ j)
 
 Les membres sont incités à évaluer l’impact de leurs programmes d’aide
 alimentaire, distribués bilatéralement ou multilatéralement ou par le biais
-d’organisations non-gouvernementales, en se servant des indicateurs adéquats, tels que l’état nutritionnel des bénéficiaires et d’autres indicateurs
-associés à la sécurité alimentaire mondiale.
+d’organisations non-gouvernementales, en se servant des indicateurs adéquats, tels que l’état nutritionnel des bénéficiaires et d’autres indicateurs associés à la sécurité alimentaire mondiale.
 
 Art. XIV
 
@@ -1921,6 +1898,9 @@ de leurs contributions conformément aux dispositions du Règlement intérieur.
 b)
 
 Les membres s’engagent à fournir les données statistiques et autres informations nécessaires au bon fonctionnement de la présente Convention, notamment en ce qui concerne:
+i) leurs expéditions d’aide, y compris les achats de produits réalisés grâce
+à des contributions en espèces, des achats locaux ou des opérations
+triangulaires, et celles distribuées par le biais d’organisations internationales;
 
 33
 
@@ -1928,12 +1908,9 @@ Les membres s’engagent à fournir les données statistiques et autres informat
 
 Agriculture
 
-i)
+ii)
 
-leurs expéditions d’aide, y compris les achats de produits réalisés grâce
-à des contributions en espèces, des achats locaux ou des opérations
-triangulaires, et celles distribuées par le biais d’organisations internationales;
-ii) les accords qu’ils ont souscrits pour la fourniture à venir d’aide alimentaire;
+les accords qu’ils ont souscrits pour la fourniture à venir d’aide alimentaire;
 iii) leurs politiques en matière de fourniture et de distribution d’aide alimentaire. Dans la mesure du possible, ces notifications sont faites par
 écrit au Directeur exécutif avant chacune des sessions ordinaires du
 Comité.
@@ -2030,8 +2007,7 @@ iii) prononce l’ouverture et la clôture de chaque réunion et de chaque sessi
 iv) soumet, au début de chaque session, le projet d’ordre du jour à
 l’approbation du Comité;
 v) dirige les débats et assure l’application du Règlement intérieur;
-vi) donne la parole et statue sur toute motion d’ordre conformément au
-Règlement intérieur;
+vi) donne la parole et statue sur toute motion d’ordre conformément au Règlement intérieur;
 vii) soumet les questions à la décision du Comité et annonce les décisions;
 et
 viii) statue sur toute motion d’ordre présentée par les délégués.
@@ -2089,9 +2065,7 @@ Secrétariat
 
 a)
 
-Le Comité utilise les services du Secrétariat du Conseil international des
-céréales pour l’exécution des tâches administratives que ledit Comité peut
-demander, notamment la production et la distribution de la documentation et
+Le Comité utilise les services du Secrétariat du Conseil international des céréales pour l’exécution des tâches administratives que ledit Comité peut demander, notamment la production et la distribution de la documentation et
 des rapports.
 
 b)
@@ -2157,6 +2131,9 @@ signature, ratification, acceptation, approbation, application à titre provisoi
 de la présente Convention et toute adhésion à cette Convention.
 
 Art. XXIII
+
+Adhésion
+
 a)
 
 La présente Convention est ouverte à l’adhésion de tout gouvernement visé
@@ -2181,25 +2158,20 @@ provisoirement y être partie.
 Art. XXIV
 a)
 
-12
-
-Adhésion
-
 Entrée en vigueur
 
 La présente Convention entrera en vigueur le 1er juillet 1999 si, au 30 juin
 1999, des gouvernements dont les engagements cumulés, tels que visés au
-par. e) de l’art. III, représentent au moins 75 pour cent du total des engagements de tous les gouvernements mentionnés dans ledit paragraphe, ont
-déposé des instruments de ratification, d’acceptation, d’approbation ou
-d’adhésion, ou des déclarations d’application à titre provisoire, et sous
-réserve que la Convention sur le commerce des céréales de 199512 soit en
-vigueur.
-
-RO 1996 2643
+par. e) de l’art. III, représentent au moins 75 pour cent du total des engagements de tous les gouvernements mentionnés dans ledit paragraphe, ont déposé des instruments de ratification, d’acceptation, d’approbation ou
+d’adhésion, ou des déclarations d’application à titre provisoire, et sous ré-
 
 37
 
 0.916.111.311
+
+Agriculture
+
+serve que la Convention sur le commerce des céréales de 199512 soit en vigueur.
 b)
 
 Si la présente Convention n’entre pas en vigueur conformément aux dispositions du par. a) du présent article, les gouvernements qui auront déposé des
@@ -2208,11 +2180,10 @@ des déclarations d’application à titre provisoire, pourront décider unanime
 
 Art. XXV
 
+12
 13
 
 38
-
-Agriculture
 
 Durée et retrait
 
@@ -2227,10 +2198,7 @@ en vigueur jusqu’à cette date incluse.
 b)
 
 Le Comité pourra proroger la présente Convention au-delà du 30 juin 200213
-pour des périodes successives ne dépassant pas deux ans chacune, sous
-réserve que la Convention sur le commerce des céréales de 1995, ou une
-nouvelle Convention sur le commerce des céréales la remplaçant, reste en
-vigueur pendant toute la durée de la prorogation.
+pour des périodes successives ne dépassant pas deux ans chacune, sous réserve que la Convention sur le commerce des céréales de 1995, ou une nouvelle Convention sur le commerce des céréales la remplaçant, reste en vigueur pendant toute la durée de la prorogation.
 
 c)
 
@@ -2240,8 +2208,7 @@ soumis au réexamen des membres avant l’entrée en vigueur de chaque prorogati
 
 d)
 
-Le fonctionnement de la présente Convention fera l’objet d’un suivi,
-notamment en ce qui concerne les résultats de toutes négociations multilatérales ayant une incidence sur la fourniture d’aide alimentaire, tout particulièrement à des conditions de crédit préférentielles, et le besoin d’en appliquer
+Le fonctionnement de la présente Convention fera l’objet d’un suivi, notamment en ce qui concerne les résultats de toutes négociations multilatérales ayant une incidence sur la fourniture d’aide alimentaire, tout particulièrement à des conditions de crédit préférentielles, et le besoin d’en appliquer
 les résultats.
 
 e)
@@ -2249,6 +2216,15 @@ e)
 La situation eu égard à toutes les opérations d’aide alimentaire et, en particulier, celles réalisées à des conditions de crédit préférentielles, sera passée
 en revue avant de décider de toute prorogation de la présente Convention ou
 de toute nouvelle convention.
+
+RO 1996 2643
+Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréales des
+13/14 juin 2005 (RO 2005 2597) et jusqu’au 30 juin 2008 par la D du Conseil
+international des céréales du 11 juin 2007 (RO 2007 3349).
+
+Ac. international sur les céréales
+
+0.916.111.311
 
 f)
 
@@ -2261,22 +2237,13 @@ g)
 Tout membre peut se retirer de la présente Convention à la fin de toute année
 en notifiant son retrait par écrit au dépositaire au moins quatre-vingt-dix
 jours avant la fin de l’année en question, mais il n’est de ce fait relevé
-d’aucune des obligations résultant de la présente Convention et non exécu-
-
-Prorogée jusqu’au 30 juin 2007 par la D du Comité de l’aide alimentaire des
-13/14 juin 2005 (RO 2005 2597.
-
-Ac. international sur les céréales
-
-0.916.111.311
-
-tées avant la fin de ladite année. Ce membre avise simultanément le Comité
+d’aucune des obligations résultant de la présente Convention et non exécutées avant la fin de ladite année. Ce membre avise simultanément le Comité
 de la décision qu’il a prise.
+
 h)
 
 Tout membre qui se retire de la présente Convention peut ultérieurement y
-redevenir partie en notifiant sa décision au Comité et au dépositaire. Toutefois, il est établi comme condition à la réadmission de ce membre que celuici soit tenu de s’acquitter de son engagement à compter de l’année où il
-redevient partie à la présente Convention.
+redevenir partie en notifiant sa décision au Comité et au dépositaire. Toutefois, il est établi comme condition à la réadmission de ce membre que celuici soit tenu de s’acquitter de son engagement à compter de l’année où il redevient partie à la présente Convention.
 
 Art. XXVI
 
@@ -2379,12 +2346,9 @@ Pays à revenu intermédiaire de la tranche inférieure Algérie, Belize, Bolivi
 Botswana, Colombie, Costa Rica, Cuba, Dominique, République dominicaine, Equateur, Egypte, El Salvador, Fidji, Grenade, Guatemala, Indonésie,
 Iran, Iraq, Jamaïque, Jordanie, Kazakhstan, Corée (République démocratique
 de), Liban, Macédoine (ancienne République yougoslave), Îles Marshall,
-États fédérés de Micronésie, Moldova, Maroc, Namibie, Nioué, Palaos,
-Zones administrées par la Palestine, Panama, Papouasie-Nouvelle-Guinée,
-Paraguay, Pérou, Philippines, Saint-Vincent-et-les Grenadines, Suriname,
+États fédérés de Micronésie, Moldova, Maroc, Namibie, Nioué, Palaos, Zones administrées par la Palestine, Panama, Papouasie-Nouvelle-Guinée, Paraguay, Pérou, Philippines, Saint-Vincent-et-les Grenadines, Suriname,
 Swaziland, Syrie, Thaïlande, Timor, Tokélaou, Tonga, Tunisie, Turquie,
-Turkménistan, Ouzbékistan, Venezuela, Wallis et Futuna et République
-fédérale de Yougoslavie.
+Turkménistan, Ouzbékistan, Venezuela, Wallis et Futuna et République fédérale de Yougoslavie.
 
 d)
 

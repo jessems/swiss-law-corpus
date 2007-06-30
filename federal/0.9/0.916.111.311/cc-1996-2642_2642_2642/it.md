@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20050701-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Accordo internazionale sui cereali
 del 1995
-(Stato 28 giugno 2005)
+(Stato 1° luglio 2007)
 
 Preambolo
 I firmatari del presente Accordo,
@@ -888,7 +888,8 @@ poteri e esercita le funzioni necessarie a tale scopo.
 8
 
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
-13/14 giu. 2005 (vedi RU 2005 2597).
+13/14 giu. 2005 (RU 2005 2597) e fino al 30 giu. 2009 dalla Dec. del Consiglio
+internazionale dei cereali del 11 giu. 2007 (RU 2007 3349).
 
 17
 
@@ -2188,16 +2189,18 @@ fine del periodo di proroga.
 c)
 
 Se la presente convenzione verrà prorogata in virtù del presente articolo, gli
-impegni dei membri di cui all’articolo III, lettera e), potranno essere sottoposti a revisione da parte dei membri prima dell’entrata in vigore di ciascuna
+impegni dei membri di cui all’articolo III, lettera e), potranno essere sottopo-
 
 RU 1996 2643
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
-13/14 giu. 2005 (vedi RU 2005 2597).
+13/14 giu. 2005 (RU 2005 2597) e fino al 30 giu. 2008 dalla Dec. del Consiglio
+internazionale dei cereali del 11 giu. 2007 (RU 2007 3349).
 
 Acc. internazionale sui cereali
 
 0.916.111.311
 
+sti a revisione da parte dei membri prima dell’entrata in vigore di ciascuna
 proroga. Gli impegni individuali, nella loro forma così riveduta, rimarranno
 invariati per l’intera durata di ciascuna proroga.
 d)
@@ -2229,9 +2232,7 @@ decisione al comitato.
 h)
 
 Il membro che si ritira dalla presente convenzione potrà successivamente
-ridivenirne parte, notificando la sua decisione al comitato. Tuttavia, la riammissione è subordinata alla condizione che il membro in causa adempia
-integralmente i suoi obblighi annuali a decorrere dall’anno in cui ridiviene
-parte della convenzione.
+ridivenirne parte, notificando la sua decisione al comitato. Tuttavia, la riammissione è subordinata alla condizione che il membro in causa adempia integralmente i suoi obblighi annuali a decorrere dall’anno in cui ridiviene parte della convenzione.
 
 Art. XXVI
 
