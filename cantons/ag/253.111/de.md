@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/1747/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/1754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "pdf"
 ---
@@ -36,8 +36,9 @@ die durch den Staat zu beziehenden Gebühren vom 23. November
 5) SAR 153.100
 6) SAR 251.100
 7) SAR 661.110
-8) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+8) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 336).
 
@@ -116,17 +117,18 @@ dem Vollzug von Freiheitsstrafen bis zu 30 Tagen beauftragen. Zuständig
 ist bei Kantonseinwohnern das Bezirksamt des Wohnorts, ansonsten
 dasjenige des Urteilsorts.
 
-1) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Eingefügt
 
+durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 336).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 337).
-3) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 361).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 361).
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 337).
 
@@ -169,19 +171,20 @@ Das Verwaltungsgericht entscheidet über Beschwerden gegen Verfügungen und Ents
 soweit es, im Rahmen von § 51 Abs. 2 Satz 2 des Verwaltungsrechtspflegegesetzes 6), in dieser Verordnung oder in einem anderen Erlass als
 Beschwerdeinstanz bezeichnet wird.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 337).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 337).
 3) Dekret über die Jugendstrafrechtspflege (DJStP) vom 14. November 2006 (SAR
 251.150)
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 337).
-5) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+5) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 337).
 6) Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
@@ -222,16 +225,16 @@ Die Organisation der Strafanstalt Lenzburg wird durch separate Verordnung gerege
 
 1) Fassung
 
-gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 361).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 361).
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
 
@@ -272,23 +275,24 @@ c) 5) Personen, die ihre Strafe tageweise oder in Halbgefangenschaft
 verbüssen;
 d) 6) Personen, die von einer Anstalt zur Verfügung gestellt werden, für
 die Dauer bis zur Einweisung in eine andere Anstalt;
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
-5) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+5) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
-6) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+6) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
 
@@ -327,20 +331,21 @@ Massnahmen2
 Die Vollzugsbehörde kann Verurteilte zum Vollzug von Massnahmen vollzugsanstalten
 gemäss Art. 59 und 60 StGB auch in andere geeignete Anstalten einweisen.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
-3) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 361).
-4) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 362).
-5) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 361).
+4) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 362).
+5) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 338).
 
@@ -390,16 +395,17 @@ Die Vollzugsbehörde kann die einzuweisende Person auffordern, hin-
 
 1
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 339).
-2) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 362).
-3) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 362).
+2) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 362).
+3) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 362).
 
 8
 
@@ -446,11 +452,12 @@ In allen anderen Fällen kann das Departement Volkswirtschaft und
 Inneres von sich aus oder auf begründetes Gesuch hin die aufschiebende
 Wirkung erteilen, sofern das Begnadigungsgesuch innert 30 Tagen seit
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 339).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 339).
 
@@ -491,22 +498,22 @@ stellt die Pflege und Betreuung hilfsbedürftiger Personen dar, die mit der
 
 1) Fassung
 
-gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 362).
+gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 362).
 2) SR 210
-3) Aufgehoben durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Aufgehoben durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 339).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 339).
-5) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+5) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 339).
-6) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 362).
+6) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 362).
 
 10
 
@@ -539,26 +546,27 @@ Der tägliche oder wöchentliche Ruhebedarf der verurteilten Person darf
 durch den Vollzug der gemeinnützigen Arbeit nicht gänzlich beseitigt
 werden.
 
-1) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Eingefügt
 
+durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 339).
-2) Aufgehoben durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Aufgehoben durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 339).
-3) Aufgehoben durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Aufgehoben durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 339).
-4) Aufgehoben durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Aufgehoben durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-5) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+5) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-6) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+6) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-7) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+7) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
 
@@ -607,17 +615,18 @@ Das Departement Volkswirtschaft und Inneres bricht den Vollzug der
 gemeinnützigen Arbeit ab, wenn die verurteilte Person auf die Leistung
 gemeinnütziger Arbeit verzichtet oder trotz Mahnung 4)
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-2) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 363).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 363).
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-4) Fassung des Einleitungssatzes gemäss Ziffer I./1. der Verordnung über die
+4) Fassung des Einleitungssatzes gemäss Ziff. I./1. der Verordnung über die
 Umsetzung der neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht
 vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
 
@@ -634,7 +643,7 @@ oder auferlegte Weisungen nicht einhält, oder
 b) 1) mit der Arbeitsleistung hinter den Anforderungen zurückbleibt, welche billigerweise gestellt werden können, oder
 c) 2) durch anderes schuldhaftes Verhalten die Weiterbeschäftigung für
 den Einsatzbetrieb unzumutbar macht.
-d) 3) …
+d) … 3)
 2
 Das Departement Volkswirtschaft und Inneres orientiert die strafrichterliche Behörde schriftlich über den Abbruch und die Gründe des
 Abbruchs. 4)
@@ -651,23 +660,24 @@ vollziehenden Arbeitsleistung. Der Einsatzbetrieb bescheinigt dem
 Departement Volkswirtschaft und Inneres die ordentliche Beendigung der
 gemeinnützigen Arbeit.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-3) Aufgehoben durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Aufgehoben durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-5) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+5) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
-6) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+6) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 340).
 
@@ -706,21 +716,22 @@ Die Vollzugsbehörde setzt die Aufteilung der Vollzugszeit fest. Die
 Strafe ist in der Regel in Abschnitten von mindestens zwei Tagen zu
 verbüssen. 4)
 3
-Der tageweise Vollzug hat innerhalb einer Zeitspanne von sechs Monaten zu erfolgen; sind weniger als 14 Tage zu vollziehen, beträgt der Zeitraum drei Monate. 5)
-1) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+Der tageweise Vollzug hat innerhalb einer Zeitspanne von sechs Monaten zu erfolgen; sind weniger als 14 Tage zu vollziehen, beträgt der Zeitraum drei Monate. 1)
 
+1) Eingefügt
+
+durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 341).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 341).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 341).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 341).
-5
 
 14
 
@@ -735,7 +746,7 @@ Strafvollzugsverordnung
 die
 Vollzugsdauer
 
-§ 36 1)
+§ 36 2)
 1
 Das Gesuch, die Strafe im tageweisen Vollzug zu verbüssen, ist inner- 5. Gesuch und
 halb von 20 Tagen nach der Ankündigung des Strafvollzugs schriftlich bei Entscheid
@@ -749,7 +760,7 @@ Wird das Gesuch abgelehnt, ordnet die Vollzugsbehörde die Strafverbüssung im N
 1
 Die Vollzugsbehörde widerruft die Bewilligung des tageweisen Voll- 6. Widerruf und
 Vollzug der
-zugs, wenn 2)
+zugs, wenn 3)
 Reststrafe
 a) die verurteilte Person im Zeitpunkt des Strafantritts den Vorschuss an
 die Vollzugskosten und die Behandlungsgebühr noch nicht bezahlt
@@ -761,22 +772,20 @@ verfügten Antrittszeiten, nicht einhält oder unter Einfluss von Alkohol oder B
 d) die inhaftierte Person sich in der Vollzugsanstalt nicht wohl verhält.
 2
 Im Falle des Widerrufs ordnet die Vollzugsbehörde die Verbüssung der
-Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an. 3)
-§ 38
-Der Vollzug ist beendet mit der vollständigen Strafverbüssung.
+Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an. 4)
 
-1
+1) Fassung
 
-7. Beendigung
-
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
-
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 341).
-2) Fassung des Einleitungssatzes gemäss Ziffer I./1. der Verordnung über die
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 341).
+3) Fassung des Einleitungssatzes gemäss Ziff. I./1. der Verordnung über die
 Umsetzung der neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht
 vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 341).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 341).
 
@@ -786,15 +795,18 @@ Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 
 Strafvollzugsverordnung
 
-Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung der verurteilten Person schriftlich mit. 1)
+7. Beendigung
 
+1
+
+§ 38
+Der Vollzug ist beendet mit der vollständigen Strafverbüssung.
 2
+Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung der verurteilten Person schriftlich mit. 1)
 
 II. Halbgefangenschaft 2)
 
 1. Anwendungsbereich
-
-2. Voraussetzungen
 
 § 39
 1
@@ -811,26 +823,22 @@ gemeinsamen Vollzug mehrerer Strafen wird auf die Gesamtdauer abgestellt. 4)
 Bei Freiheitsstrafen von weniger als sechs Monaten oder bei nach
 Anrechnung der Untersuchungshaft verbleibenden Reststrafen von weniger als sechs Monaten ist die tatsächlich zu vollziehende Strafe beziehungsweise Reststrafe massgeblich. Beim gemeinsamen Vollzug mehrerer
 Strafen wird auf die Gesamtdauer abgestellt. 5)
-§ 40
-Der Vollzug in Form der Halbgefangenschaft ist anzuordnen, wenn
-a) 6) keine Flucht- oder Fortsetzungsgefahr besteht, und
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
 
+1) Fassung
+
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 341).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 342).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 342).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 342).
-5) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
-Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
-2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 342).
-6) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+5) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 342).
 
@@ -840,11 +848,15 @@ Strafvollzugsverordnung
 
 253.111
 
-b) 1) die verurteilte Person innert der von der Vollzugsbehörde gesetzten
+§ 40
+2. VorausDer Vollzug in Form der Halbgefangenschaft ist anzuordnen, wenn
+setzungen
+a) 1) keine Flucht- oder Fortsetzungsgefahr besteht, und
+b) 2) die verurteilte Person innert der von der Vollzugsbehörde gesetzten
 Frist nachweist, dass sie für die Dauer der Halbgefangenschaft ihre
 bisherige Arbeit oder Ausbildung mit einem Beschäftigungsgrad von
 mindestens 50 % fortsetzen kann.
-c) 2) …
+c) … 3)
 § 41
 1
 Soweit diese Verordnung nichts anderes bestimmt, gelten für den Voll- 3. Vollzugsmodalitäten
@@ -866,24 +878,16 @@ zugsanstalt zu verbringenden Ruhetagen.
 Vollzugsdauer
 2
 Jede in der Vollzugsanstalt verbrachte Nacht gilt als ein Tag Freiheitsentzug.
-§ 43 3)
-1
-Die verurteilte Person hat die Belege für die Fortsetzung der Arbeit oder 5. Abklärung der
-Ausbildung innerhalb von 20 Tagen nach der Ankündigung des Strafvoll- Voraussetzungen
-zugs der zuständigen Vollzugsbehörde einzureichen.
-2
-Die Vollzugsbehörde entscheidet schriftlich über den Vollzug in der
-Form der Halbgefangenschaft und legt die Vollzugsmodalitäten sowie den
-zu zahlenden Vollzugskostenvorschuss fest.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 342).
-2) Aufgehoben durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 342).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Aufgehoben durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 342).
 
@@ -893,10 +897,10 @@ Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 
 Strafvollzugsverordnung
 
-Wird der Vollzug in der Form der Halbgefangenschaft abgelehnt, ordnet
-die Vollzugsbehörde die Strafverbüssung im Normalvollzug an.
+5. Abklärung der
+Voraussetzungen
 
-3
+1
 
 6. Widerruf und
 Vollzug der
@@ -904,9 +908,19 @@ Reststrafe
 
 7. Beendigung
 
+§ 43 1)
+Die verurteilte Person hat die Belege für die Fortsetzung der Arbeit oder
+Ausbildung innerhalb von 20 Tagen nach der Ankündigung des Strafvollzugs der zuständigen Vollzugsbehörde einzureichen.
+2
+Die Vollzugsbehörde entscheidet schriftlich über den Vollzug in der
+Form der Halbgefangenschaft und legt die Vollzugsmodalitäten sowie den
+zu zahlenden Vollzugskostenvorschuss fest.
+3
+Wird der Vollzug in der Form der Halbgefangenschaft abgelehnt, ordnet
+die Vollzugsbehörde die Strafverbüssung im Normalvollzug an.
 § 44
-Die Vollzugsbehörde widerruft den Vollzug in der Form der Halbgefangenschaft, wenn 1)
-a) 2) die verurteilte Person im Zeitpunkt des Strafantritts den Vorschuss an
+Die Vollzugsbehörde widerruft den Vollzug in der Form der Halbgefangenschaft, wenn 2)
+a) 3) die verurteilte Person im Zeitpunkt des Strafantritts den Vorschuss an
 die Vollzugskosten noch nicht bezahlt hat, oder
 b) die Voraussetzungen für den besonderen Vollzug weggefallen sind,
 oder
@@ -920,22 +934,23 @@ Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an.
 
 § 45
 Der Vollzug ist beendet
-a) 3) mit der vollständigen Verbüssung der unbedingt zu vollziehenden
+a) 4) mit der vollständigen Verbüssung der unbedingt zu vollziehenden
 Strafe, oder
 b) nach Ablauf der Probezeit bei einer bedingten Entlassung.
-2
-Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung der verurteilten Person schriftlich mit.
 1
 
 1) Fassung
 
-des Einleitungssatzes gemäss Ziffer I./1. der Verordnung über die
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 342).
+2) Fassung des Einleitungssatzes gemäss Ziff. I./1. der Verordnung über die
 Umsetzung der neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht
 vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 343).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 343).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 343).
 
@@ -944,6 +959,9 @@ Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 Strafvollzugsverordnung
 
 253.111
+
+Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung der verurteilten Person schriftlich mit.
+2
 
 III. Normalvollzug 1)
 § 46
@@ -973,17 +991,15 @@ zur Frage einer allfälligen Entlassung Stellung zu nehmen.
 § 47a 3)
 Stellt die Vollzugsbehörde vor oder während des Vollzugs der Freiheits- 2bis. Änderung der
 strafe fest, dass bei der verurteilten Person die Voraussetzungen für eine Sanktion
-stationäre therapeutische Massnahme gemäss Art. 59-61 StGB oder Verwahrung gegeben sind, lässt sie beim zuständigen Gericht Antrag auf
-Änderung der Sanktion stellen.
+1) Fassung
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
-
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 343).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 343).
-3) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 343).
 
@@ -993,6 +1009,9 @@ Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 
 Strafvollzugsverordnung
 
+stationäre therapeutische Massnahme gemäss Art. 59-61 StGB oder Verwahrung gegeben sind, lässt sie beim zuständigen Gericht Antrag auf
+Änderung der Sanktion stellen.
+§ 48
 3. Beendigung
 
 Der Normalvollzug ist beendet 1)
@@ -1002,8 +1021,6 @@ b) nach Ablauf der Probezeit bei einer bedingten Entlassung.
 2
 Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung und den
 neuen Aufenthaltsort der entlassenen Person schriftlich mit.
-
-§ 48
 1
 
 IV. Arbeitsexternat und Wohnexternat 2)
@@ -1024,20 +1041,19 @@ a) die verurteilte Person mindestens die Hälfte der Strafdauer, und bei
 lebenslänglichen Freiheitsstrafen mindestens 10 Jahre verbüsst hat,
 und
 b) sie sich im Vollzug bewährt hat, und
-c) keine Fluchtgefahr sowie keine Gefährdung der öffentlichen Sicherheit besteht, und
-d) 1) anzunehmen ist, dass im weiteren Vollzugsverlauf die Voraussetzungen für eine bedingte Entlassung erfüllt werden, und
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 343).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-4) Fassung des Einleitungssatzes gemäss Ziffer I./1. der Verordnung über die
+4) Fassung des Einleitungssatzes gemäss Ziff. I./1. der Verordnung über die
 Umsetzung der neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht
 vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
 
@@ -1047,6 +1063,10 @@ Strafvollzugsverordnung
 
 253.111
 
+c)
+
+keine Fluchtgefahr sowie keine Gefährdung der öffentlichen Sicherheit besteht, und
+d) 1) anzunehmen ist, dass im weiteren Vollzugsverlauf die Voraussetzungen für eine bedingte Entlassung erfüllt werden, und
 e) 2) die verurteilte Person eine feste Arbeits- oder Ausbildungsstelle in
 Aussicht hat oder die Hausarbeit und Kinderbetreuung übernimmt.
 § 51
@@ -1055,7 +1075,7 @@ Arbeits- und Wohnexternat, wenn 3)
 a) 4) die Voraussetzungen für das Arbeits- und Wohnexternat nicht mehr
 erfüllt sind, oder
 b) 5) die verurteilte Person die Anstaltsordnung grob verletzt.
-c) 6) …
+c) … 6)
 2
 Im Falle des Widerrufs ordnet die Vollzugsbehörde die Rückversetzung
 in den Normalvollzug an.
@@ -1064,36 +1084,33 @@ Die Vollzugsanstalt beziehungsweise das Wohnheim meldet der Vollzugsbehörde, we
 1
 
 § 52
-4. Beendigung
-Das Arbeits- und Wohnexternat endet 8)
-a) in der Regel mit der bedingten Entlassung, oder
-b) 1) ausnahmsweise mit der vollständigen Verbüssung der unbedingt zu
-vollziehenden Strafe.
 1
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+Das Arbeits- und Wohnexternat endet 1)
 
+4. Beendigung
+
+1) Fassung
+
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-3) Fassung des Einleitungssatzes gemäss Ziffer I./1. der Verordnung über die
+3) Fassung des Einleitungssatzes gemäss Ziff. I./1. der Verordnung über die
 Umsetzung der neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht
 vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-5) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+5) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-6) Aufgehoben durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+6) Aufgehoben durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-7) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
-Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
-2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-8) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+7) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
 
@@ -1103,10 +1120,12 @@ Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 
 Strafvollzugsverordnung
 
-Die Vollzugsanstalt beziehungsweise das Wohnheim teilt der Vollzugsbehörde die Entlassung und den neuen Aufenthaltsort der entlassenen
-Person schriftlich mit. 2)
-
+a) in der Regel mit der bedingten Entlassung, oder
+b) 2) ausnahmsweise mit der vollständigen Verbüssung der unbedingt zu
+vollziehenden Strafe.
 2
+Die Vollzugsanstalt beziehungsweise das Wohnheim teilt der Vollzugsbehörde die Entlassung und den neuen Aufenthaltsort der entlassenen
+Person schriftlich mit. 3)
 
 F. Formen des Vollzugs von Massnahmen
 I. Ambulante Massnahmen
@@ -1116,7 +1135,7 @@ I. Ambulante Massnahmen
 § 53
 1
 Der Vollzug ambulanter Massnahmen mit Strafaufschub obliegt dem
-Departement Volkswirtschaft und Inneres. 3)
+Departement Volkswirtschaft und Inneres. 4)
 2
 Der Vollzug ambulanter Massnahmen während des Freiheitsentzugs
 erfolgt in Zusammenarbeit zwischen der Vollzugsbehörde und der Vollzugsanstalt.
@@ -1126,24 +1145,25 @@ erreichende Massnahmenziel fest und holt bei der therapeutischen Fachperson die 
 4
 Die Vollzugsbehörde kann trotz gewährtem Strafaufschub die vorübergehende stationäre Behandlung der verurteilten Person anordnen, wenn
 das zur Einleitung oder Fortführung der ambulanten Massnahme geboten
-ist. Die stationäre Behandlung darf nicht länger als zwei Monate dauern. 4)
+ist. Die stationäre Behandlung darf nicht länger als zwei Monate dauern. 5)
 5
 Die Vollzugsbehörde kann vorsorglich bis zum Entscheid des Gerichts
 über die Anrechnung des mit der ambulanten Massnahme verbundenen
-Freiheitsentzugs an die Freiheitsstrafe den Vollzug der aufgeschobenen
-Freiheitsstrafe und die Weiterführung der ambulanten Behandlung wäh-
+1) Fassung
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
-
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
-3) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 363).
-4) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 344).
+4) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 363).
+5) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 345).
 
@@ -1153,7 +1173,8 @@ Strafvollzugsverordnung
 
 253.111
 
-rend des Freiheitsentzugs anordnen, wenn beim Massnahmenvollzug in
+Freiheitsentzugs an die Freiheitsstrafe den Vollzug der aufgeschobenen
+Freiheitsstrafe und die Weiterführung der ambulanten Behandlung während des Freiheitsentzugs anordnen, wenn beim Massnahmenvollzug in
 Freiheit Dritte gefährdet erscheinen. 1)
 § 54
 1
@@ -1184,17 +1205,17 @@ Vollzugsanstalt
 2
 Die stationären Massnahmen werden in geeigneten Vollzugsanstalten
 vollzogen. 1)
+1) Eingefügt
 
-1) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
-
+durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 345).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 345).
-3) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 364).
+3) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 364).
 
 23
 
@@ -1235,11 +1256,12 @@ Die Vollzugsbehörde entlässt die bedingt entlassene Person endgültig
 aus der Massnahme, wenn sie sich bis zum Ablauf der Probezeit bewährt
 hat.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 345).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 345).
 
@@ -1285,14 +1307,15 @@ Verwahrungsvollzug beantragen, wenn aufgrund des Verhaltens der
 bedingt entlassenen Person ein schwerwiegender Rückfall ernsthaft zu
 erwarten ist.
 
-1) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Eingefügt
 
+durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 346).
-2) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 346).
-3) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 346).
 
@@ -1342,16 +1365,17 @@ Gewährung von Vollzugslockerungen entscheidet.
 § 61
 Gefangenen können Vollzugslockerungen nur bewilligt werden, wenn
 a) sie nicht oder nicht mehr als gemeingefährlich beurteilt werden, oder
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 347).
-2) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 364).
-3) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 364).
+2) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 364).
+3) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 364).
 
 26
 
@@ -1395,13 +1419,13 @@ Private oder rechtsgeschäftliche Beziehungen zwischen den Gefangenen
 und dem Vollzugspersonal sind verboten.
 1) Fassung
 
-gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 364).
-2) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 364).
+2) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 347).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 347).
 
@@ -1422,7 +1446,11 @@ Die Aufnahme in eine Vollzugsanstalt erfolgt gestützt auf einen schriftlichen A
 der richterlichen Behörde zur Bewilligung oder Anordnung des vorzeitigen Vollzugs (§ 75 StPO). Mündliche Aufträge zur Aufnahme sind
 umgehend schriftlich zu bestätigen.
 2
-Über alle Neueintritte ist ein Protokoll mit Signalement sowie ein Verzeichnis über die abgenommenen und abgegebenen Effekten zu erstellen.
+Die nicht polizeilich zugeführten Eintretenden haben sich mit einem
+amtlichen Ausweispapier mit Lichtbild über ihre Identität auszuweisen.
+Über alle Neueintritte sind ein Protokoll mit Signalement sowie ein
+Verzeichnis über die abgenommenen und abgegebenen Effekten zu
+erstellen. 1)
 3
 Das Vollzugspersonal klärt die Eintretenden über ihre Rechte und
 Pflichten auf und gibt ihnen auf Wunsch ein Exemplar der Hausordnung
@@ -1434,7 +1462,7 @@ fürsorgerischen Vorkehrungen.
 1
 Dauert der Vollzug voraussichtlich mehr als sechs Monate, bespricht die
 Vollzugsanstalt mit den Gefangenen den geplanten Vollzugsverlauf.
-Dabei berücksichtigt sie schriftliche Vorgaben der Vollzugsbehörde. 1)
+Dabei berücksichtigt sie schriftliche Vorgaben der Vollzugsbehörde. 2)
 2
 Die Vollzugsplanung umfasst insbesondere:
 a) den Arbeitseinsatz und die Ausbildung;
@@ -1448,8 +1476,11 @@ Die Vollzugsanstalt überwacht die Einhaltung des Vollzugsplans und
 passt diesen bei Bedarf an. Sie teilt der Vollzugsbehörde die wesentlichen
 Elemente der Vollzugsplanung mit und meldet, wenn diese nicht eingehalten oder angepasst wurden.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Juli 2007
+(AGS 2007 S. 63).
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 347).
 
@@ -1492,14 +1523,15 @@ Die Gefangenen erhalten dreimal täglich eine Mahlzeit. Diätkost und
 zusätzliche Verpflegung werden nur auf Anordnung einer ärztlichen
 Fachperson abgegeben.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 347).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 347).
-3) Fassung des Einleitungssatzes gemäss Ziffer I./1. der Verordnung über die
+3) Fassung des Einleitungssatzes gemäss Ziff. I./1. der Verordnung über die
 Umsetzung der neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht
 vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 347).
 
@@ -1561,8 +1593,9 @@ Das Urlaubsgesuch wird abgelehnt, wenn Fluchtgefahr besteht oder eine
 Gefährdung der öffentlichen Sicherheit zu befürchten ist.
 1
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 348).
 
@@ -1577,7 +1610,7 @@ Die Vollzugsanstalten können für einzelne Abteilungen mit höheren d) Sonderre
 Sicherheitsbedürfnissen einschränkendere Vorschriften erlassen.
 § 72
 1
-Der Besitz und der Konsum von Alkohol und Betäubungsmitteln ist 9. Suchtmittel,
+Der Besitz und der Konsum von Alkohol und Betäubungsmitteln ist 8. Suchtmittel,
 Medikamente
 während des Vollzugs und Urlaubs verboten.
 2
@@ -1592,9 +1625,8 @@ anordnen.
 Verbotene Suchtmittel und Medikamente werden eingezogen und vernichtet.
 § 72a 1)
 1
-Die persönlichen Effekten und die Unterkunft der Gefangenen können 10. Kontrollen
-Unterzum Schutz der Ordnung und Sicherheit in der Vollzugseinrichtung jeder- und
-suchungen
+Die persönlichen Effekten und die Unterkunft der Gefangenen können 9. Kontrollen und
+zum Schutz der Ordnung und Sicherheit in der Vollzugseinrichtung jeder- Untersuchungen
 zeit durchsucht werden.
 2
 Besteht der Verdacht, dass Gefangene unerlaubte Gegenstände auf sich
@@ -1604,15 +1636,16 @@ Entkleidung erforderlich, so ist die Leibesvisitation in Abwesenheit anderer Gef
 nur von einer medizinischen Fachperson vorgenommen werden.
 § 73
 1
-Disziplinarische Sanktionen werden zur Ahndung von schuldhaften 11. DisziVerstössen gegen die Anstaltsordnung oder gegen den Vollzugsplan plinarwesen
+Disziplinarische Sanktionen werden zur Ahndung von schuldhaften 10. DisziVerstössen gegen die Anstaltsordnung oder gegen den Vollzugsplan plinarwesen
 a) Anwendung 2)
 verhängt, wenn die ordentlichen Mittel der Erziehung, Führung und
 
-1) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Eingefügt
 
+durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 348).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 348).
 
@@ -1655,17 +1688,18 @@ oder bei Verdunklungsgefahr kann bereits vor Erlass der Disziplinarverfügung Si
 3
 Mit der Verhängung einer Arreststrafe können auch der Entzug, die
 Verweigerung oder die Einschränkung von Vergünstigungen für eine
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 348).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 348).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 348).
-4) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 348).
 
@@ -1708,16 +1742,17 @@ Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in
 Disziplinarsachen, die eine Arreststrafe von mehr als 10 Tagen betreffen,
 können innert 20 Tagen seit Eröffnung mit Verwaltungsgerichtsbe-
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 348).
-2) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 348).
-3) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 365).
+3) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 365).
 
 33
 
@@ -1754,16 +1789,16 @@ Begnadigungsbehörde unterstellt werden.
 
 1) Fassung
 
-gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 365).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 365).
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 349).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 349).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 349).
 
@@ -1805,17 +1840,18 @@ hilfe und
 schaft und Inneres eine polizeiliche Aufenthaltsnachforschung an oder Weisungen
 spricht eine förmliche Mahnung aus. Art. 95 Abs. 4 und 5 StGB bleiben
 vorbehalten.
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 349).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 349).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 349).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 350).
 
@@ -1866,14 +1902,15 @@ Angehörigen mildert die Folgen des Freiheitsentzugs. Sie erleichtert die
 Wiedereingliederung insbesondere durch die planmässige Vorbereitung
 der Entlassung sowie durch die Unterstützung bei der Regelung der finanziellen Verhältnisse und bei Behördengängen.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 350).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 350).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 350).
 
@@ -1911,19 +1948,19 @@ durch die Gemeindekassen eingezogen.
 
 1) Fassung
 
-gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 365).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 365).
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 350).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 350).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 350).
-5) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+5) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 350).
 
@@ -1966,19 +2003,20 @@ Behörden
 Die Strafjustiz- und Strafvollzugsbehörden (Bezirksämter, Untersuchungsrichteramt, Staatsanwaltschaft, Jugendanwaltschaft, Gerichte und
 die Sektion Straf- und Massnahmenvollzug im Departement Volkswirtschaft und Inneres) sowie die Koordinationsstelle tragen Verurteilungen
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 351).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 351).
-3) Aufgehoben durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+3) Aufgehoben durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 351).
-4) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 366).
+4) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 366).
 
 38
 
@@ -2019,11 +2057,11 @@ bis Fr. 250.– erhoben. 2)
 Auf begründetes Gesuch hin kann die Gebühr bis auf Fr. 20.– reduziert
 werden.
 
-1) Aufgehoben durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Aufgehoben durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 351).
-2) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 351).
 
@@ -2075,8 +2113,9 @@ Die Kostenverlegung bei Behandlungs- und Schutzmassnahmen erfolgt
 durch das Departement Volkswirtschaft und Inneres nach den Vorschriften von § 243 StPO. 1)
 1
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 351).
 
@@ -2118,20 +2157,21 @@ von den strafrichterlichen Behörden zusammen mit dem Vollzugsauftrag
 sowie die von der Vollzugsanstalt und den Organen der Bewährungshilfe
 bei der Entlassung übermittelten Unterlagen.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 351).
-2) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 366).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 366).
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 351).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 351).
-5) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+5) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 352).
 
@@ -2177,17 +2217,18 @@ Entlassung aus dem Straf- und Massnahmenvollzug können mit Verwaltungsgerichtsb
 Der Rechtsschutz im Disziplinarwesen richtet sich nach den
 Vorschriften des § 76.
 
-1) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Fassung
 
+gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 352).
-2) Fassung gemäss Ziff. 21 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 367).
-3) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Fassung gemäss Ziff. 21. der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 367).
+3) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 352).
-4) Fassung gemäss Ziffer I./1. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 352).
 
@@ -2229,11 +2270,12 @@ Aufhebung
 Mit Inkrafttreten dieser Verordnung sind folgende Erlasse aufgehoben:
 bisherigen Rechts
 – Verordnung über die Eintragung und die Bearbeitung der Strafregisterdaten vom 17. November 1999 3);
-1) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+1) Eingefügt
 
+durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 352).
-2) Eingefügt durch Ziffer I./1. der Verordnung über die Umsetzung der neuen
+2) Eingefügt durch Ziff. I./1. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 352).
 3) AGS 1999 S. 377; 2000 S. 55 (SAR 251.211)
