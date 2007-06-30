@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/29457/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/29459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -59,9 +59,11 @@ c) das Amt für Militär und Bevölkerungsschutz (MBSA);
 d) das Amt für Bevölkerung und Migration (BMA);
 e) das Amt für Gewerbepolizei (GePoA);
 f) das Amt für Justiz (AJ);
-g) das Amt für Straf- und Massnahmenvollzug (StrMVA);
-gbis)das Amt für Bewährungshilfe (BHA);
-h) das Amt für Gefängnisse (GefA);
+g) das Amt für Straf- und Massnahmenvollzug und Gefängnisse
+(ASMVG);
+bis
+g )das Amt für Bewährungshilfe (BHA);
+h) …
 i) das Amt für die Aufsicht über die Stiftungen und die berufliche
 Vorsorge (ASVA);
 j) das Amt für Gesetzgebung (GeGA).
@@ -81,13 +83,13 @@ a) das Generalsekretariat (GS-ILFD);
 b) das Amt für Zivilstandswesen und Einbürgerungen (ZEA);
 c) das Amt für Gemeinden (GemA);
 d) das Amt für Landwirtschaft (LwA);
-e) …
 2
 
 122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+e) …
 f) das Veterinäramt (VetA);
 g) das Amt für Wald, Wild und Fischerei (WaldA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
@@ -121,7 +123,6 @@ a) das Generalsekretariat (GS-GSD);
 b) das Amt für Gesundheit (GesA);
 c) das Kantonsarztamt (KAA);
 d) der Schulzahnpflegedienst (SZPD);
-e) der Psychosoziale Dienst (PSD);
 
 sind
 
@@ -133,6 +134,7 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+e) der Psychosoziale Dienst (PSD);
 f) der Kinder- und Jugendpsychiatrische Dienst (KJPD);
 g) der Dienst für Familienplanung und Sexualinformation (FSD);
 h) das Kantonale Laboratorium (KL);
@@ -165,16 +167,22 @@ Der Raumplanungs-, Umwelt und Baudirektion sind folgende
 Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-RUBD);
 b) das Bau- und Raumplanungsamt (BRPA);
-c) das Amt für Umwelt (AfU);
 4
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+c)
+d)
+e)
+f)
+
 122.0.13
 
-d) das Tiefbauamt (TBA);
-e) das Autobahnamt (ABA);
-f) das Hochbauamt (HBA).
+das Amt für Umwelt (AfU);
+das Tiefbauamt (TBA);
+das Autobahnamt (ABA);
+das Hochbauamt (HBA).
+
 Art. 8
 Staatskanzlei (SK)
 Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
