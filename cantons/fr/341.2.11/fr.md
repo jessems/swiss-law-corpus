@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.2.11"
 title: "Gefängnisreglement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19071/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/19073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4428"
 format: "pdf"
 ---
@@ -37,16 +37,17 @@ b) la gestion des prisons ;
 c) les droits et les devoirs des personnes qui sont détenues dans les
 prisons.
 2 Il fixe certaines dispositions particulières relatives aux collaborateurs et
-collaboratrices du Service des prisons.
+collaboratrices du Service de l’application des sanctions pénales et des
+prisons.
 3 Sont réservées les dispositions spéciales, notamment celles du code
 pénal, du code pénal militaire, du code de procédure pénale, du concordat
-latin du 10 avril 2006 sur la détention pénale des adultes (ci-après : le
 1
 
 Prisons – R
 
 341.2.11
 
+latin du 10 avril 2006 sur la détention pénale des adultes (ci-après : le
 concordat), du concordat du 24 mars 2005 sur l’exécution de la détention
 pénale des personnes mineures des cantons romands, avec leurs
 dispositions d’exécution, et du règlement concernant la détention en
@@ -81,18 +82,17 @@ séparés des femmes.
 concerne les personnes mineures.
 Art. 4
 Gestion
-1 Le Service des prisons (ci-après : le Service) assure la gestion et le bon
-fonctionnement des prisons. Celles-ci sont décentralisées en fonction des
-besoins, conformément à la liste figurant dans l’annexe 2 au présent
-règlement.
+1 Le Service de l’application des sanctions pénales et des prisons (ciaprès : le Service) assure la gestion et le bon fonctionnement des prisons.
+
 2
 
 Prisons – R
 
 341.2.11
 
+Celles-ci sont décentralisées en fonction des besoins, conformément à la
+liste figurant dans l’annexe 2 au présent règlement.
 2 Le fonctionnement des prisons est assuré par un surveillant-chef ou une
-
 surveillante-cheffe, chargé-e de veiller à la bonne marche de la prison, au
 maintien de la sécurité et de l’ordre ainsi qu’au traitement correct des
 personnes détenues. Le surveillant-chef ou la surveillante-cheffe dirige le
@@ -106,8 +106,8 @@ Art. 5
 
 Personnel
 a) Généralités
-1 Outre le surveillant-chef ou la surveillante-cheffe, le personnel du
-Service comprend :
+1 Outre le surveillant-chef ou la surveillante-cheffe, le personnel des
+prisons comprend :
 a) les collaborateurs et collaboratrices chargés de la surveillance et de
 l’encadrement (agents ou agentes de détention) ;
 b) les collaborateurs et collaboratrices chargés de l’administration et de
@@ -121,13 +121,13 @@ collaboration avec l’infirmier ou l’infirmière de prison.
 d’un contrat de prestation, conformément à la législation spéciale.
 Art. 6
 b) Formation de base et formation continue
-Les collaborateurs et collaboratrices du Service doivent suivre en cours
+Les collaborateurs et collaboratrices des prisons doivent suivre en cours
 d’emploi la formation nécessaire à l’exercice de leur fonction.
 Art. 7
 c) Assermentation
-Au terme de la période probatoire, les collaborateurs et collaboratrices du
-Service et le ou la chef-fe du Service prêtent serment ou font la promesse
-solennelle devant le conseiller d’Etat-Directeur ou la conseillère d’EtatDirectrice.
+Au terme de la période probatoire, les collaborateurs et collaboratrices des
+prisons prêtent serment ou font la promesse solennelle devant le conseiller
+d’Etat-Directeur ou la conseillère d’Etat-Directrice.
 
 3
 
@@ -137,7 +137,7 @@ Prisons – R
 
 Art. 8
 d) Habillement
-1 Les collaborateurs et collaboratrices du Service portent un uniforme ou
+1 Les collaborateurs et collaboratrices des prisons portent un uniforme ou
 un habit de service.
 2 Ils ne sont pas armés pour leur service.
 Art. 9
@@ -191,10 +191,10 @@ CHAPITRE 3
 Accueil des personnes détenues
 Art. 13
 Communications
-1 Les autorités judiciaires communiquent par écrit au Service des prisons
-leurs décisions et les éventuelles particularités du régime de détention
-applicable à la personne détenue, conformément aux dispositions de
-l’article 247 CPP.
+1 Les autorités judiciaires communiquent par écrit au Service leurs
+décisions et les éventuelles particularités du régime de détention applicable
+à la personne détenue, conformément aux dispositions de l’article 247
+CPP.
 2 Elles peuvent exceptionnellement communiquer oralement leurs
 décisions ; celles-ci devront ensuite être confirmées par écrit.
 Art. 14
@@ -405,7 +405,7 @@ Prisons – R
 
 2 Le médecin de prison intervient à la demande de la personne détenue ou
 
-des collaborateurs ou collaboratrices du Service ; si les circonstances
+des collaborateurs ou collaboratrices des prisons ; si les circonstances
 l’exigent, le médecin est appelé d’office.
 3 Les personnes détenues qui désirent une consultation médicale
 s’annoncent au personnel de service qui en informe l’infirmier ou
@@ -744,8 +744,8 @@ Protection juridique
 Art. 61
 Plaintes
 1 Chaque personne détenue a le droit de formuler des plaintes contre le ou
-la chef-fe et le personnel du Service. La plainte doit être déposée dans les
-dix jours qui suivent le comportement incriminé.
+la chef-fe du Service et le personnel des prisons. La plainte doit être
+déposée dans les dix jours qui suivent le comportement incriminé.
 2 Les plaintes sont adressées au ou à la chef-fe du Service oralement ou par
 écrit ; la plainte orale est consignée dans un procès-verbal, signé par la
 personne détenue.
@@ -823,7 +823,7 @@ comme il suit :
 
 ANNEXE 2
 Liste des prisons
-Le Service des prisons comprend les prisons suivantes :
+La liste des prisons du canton de Fribourg comprend :
 1. la Prison centrale, à Fribourg
 2. la Prison de Bulle
 3. la Prison de Romont (cette prison n’est ouverte que lorsque les
