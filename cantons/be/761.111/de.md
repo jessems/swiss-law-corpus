@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106613/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/106617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 
 Strassenverkehrsverordnung (StrVV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 19 des Kantonalen Strassenverkehrsgesetzes vom 27. März 2006 (KSVG [BSG
-761.11]),
-auf Antrag der Polizei- und Militärdirektion, [Fassung vom 17. 5. 2006]
+gestützt auf Artikel 2 Absatz 2, Artikel 10 Absatz 3, Artikel 11 Absatz 5 und Artikel 19 des Kantonalen
+Strassenverkehrsgesetzes vom 27. März 2006 (KSVG [BSG 761.11]), [Fassung vom 4. 4. 2007]
+auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
@@ -495,13 +495,20 @@ für alle übrigen Fahrzeugarten
 
 2 Vorbehalten bleibt die Versteigerung an meistbietende Personen im Sinne von Artikel 25.
 
+Art. 26b [Eingefügt am 4. 4. 2007]
+4. Rücknahme einer Kontrollschildnummer zur unbeschränkten Neuzuteilung
+Die Strassenverkehrsbehörde kann eine Kontrollschildnummer zur unbeschränkten Neuzuteilung
+zurücknehmen und die Kontrollschilder kostenlos gegen solche mit anderer Nummer austauschen. Für die
+Rücknahme zur unbeschränkten Neuzuteilung kann sie zudem eine Entschädigung bis maximal 2000
+Franken ausrichten. Voraussetzung ist die gegenseitige Einigung über die Bedingungen der Rücknahme
+
+sowie eine schriftliche Verzichtserklärung der Fahrzeughalterin oder des Fahrzeughalters.
 Art. 27
 Kontrollschildübertragung
 1. Grundsätze
 1 Die bisherige Fahrzeughalterin oder der bisherige Fahrzeughalter kann vor Ablauf der
 
 Aufbewahrungsfrist zugunsten eines Dritten auf ihre oder seine Kontrollschildnummer verzichten.
-
 2 Beim Tod der bisherigen Fahrzeughalterin oder des bisherigen Fahrzeughalters kann die Vertreterin
 
 oder der Vertreter der Erbengemeinschaft zugunsten eines Dritten auf die Kontrollschildnummer
@@ -562,6 +569,8 @@ Kontrollschild mit einstelliger Zahl 500.– bis 10 000. –
 Kontrollschild mit zwei- oder
 dreistelliger Zahlenkombination
 
+200.– bis 5 000. –
+
 b
 
 für Motorräder
@@ -575,12 +584,9 @@ Kontrollschild mit einstelliger Zahl 200.– bis 2 000. –
 Kontrollschild mit zweistelliger
 Zahlenkombination
 
-Art. 30
-
-200.– bis 5 000. –
-
 100.– bis 1 000. –
 
+Art. 30
 Tagesausweise
 1 Die Strassenverkehrsbehörde kann von den Bewerberinnen und Bewerbern um einen Tagesausweis
 
@@ -635,6 +641,7 @@ Abrechnungswesen abhängig machen.
 Anspruch.
 Art. 34
 Entschädigung
+
 1 Den mit der Verteilung der Fahrradvignetten oder Motorfahrradkontrollmarken sowie mit der Abrechnung
 
 betrauten Stellen wird eine Entschädigung ausgerichtet.
@@ -643,7 +650,6 @@ betrauten Stellen wird eine Entschädigung ausgerichtet.
 Art. 35
 Information
 Die Strassenverkehrsbehörde informiert die interessierten Kreise zweckmässig über den jährlichen Bezug
-
 der Motorfahrradkontrollmarken.
 Art. 36
 Fahrradregister
@@ -658,8 +664,10 @@ Datenschutzgesetzgebung. Die Datenweitergabe zu kommerziellen Zwecken, namentlic
 ist ausgeschlossen.
 Art. 38
 Bekanntgabe von Daten zu polizeilichen Zwecken
-Strafbehörden und Polizeistellen erhalten für die Kontrolle der Fahrberechtigung der Fahrzeuglenkerinnen
-und Fahrzeuglenker, der Verkehrsberechtigung von Fahrzeugen sowie für die Identifikation der
+Strafbehörden, Polizeistellen und mit Polizeiaufgaben betraute Bewilligungsbehörden der Gemeinden
+[Fassung vom 4. 4. 2007] erhalten für die Kontrolle der Fahrberechtigung der Fahrzeuglenkerinnen und
+
+Fahrzeuglenker, der Verkehrsberechtigung von Fahrzeugen sowie für die Identifikation der
 Fahrzeughalterinnen und Fahrzeughalter im elektronischen Abrufverfahren Lesezugriff auf die Daten der
 Strassenverkehrsbehörde.
 Art. 39
@@ -690,6 +698,7 @@ Art. 41
 1 Die Strassenverkehrsbehörde legt Inhalt und Umfang der Datenlieferung, Verwendungszweck sowie
 
 den zugriffsberechtigten Personenkreis schriftlich fest.
+
 2 Die Datenlieferung bezieht sich auf den Inhalt des Fahrzeugausweises oder der entsprechenden
 
 Datenbanken (Fahrzeugausweis-, Fahrzeug- und Kontrollschilddaten) hinsichtlich der eigenen
@@ -699,7 +708,6 @@ auch Sperrungen nach Artikel 13 DSG.
 
 und Expertenvermerke sowie Besteuerungsdaten.
 Art. 42
-
 3. Aufsicht
 1 Die Strassenverkehrsbehörde übt die Aufsicht über die Durchführung des elektronischen
 
@@ -794,7 +802,6 @@ Kenntnis zu bringen.
 2 Sponsoring- und Werbeverträge mit erheblichem Leistungsumfang sind im Rahmen der Kommentierung
 
 des Geschäftsberichtes transparent zu machen. Die Aufsichtsbehörde kann im Rahmen von Artikel 42a
-
 weiter gehende Vorgaben zur Sicherstellung einer umfassenden Transparenz vorsehen.
 11. Tierfuhrwerke
 Art. 43
@@ -846,6 +853,7 @@ Art. 45a [Eingefügt am 17. 5. 2006]
 Verkehrskonzept
 Ist durch die Veranstaltung mit einem erheblichen Verkehrsaufkommen zu rechnen, hat die Veranstalterin
 oder der Veranstalter mit dem Gesuch um Bewilligungserteilung ein Verkehrskonzept einzureichen, in
+
 welchem die Massnahmen zur Sicherung des Verkehrs, die erforderlichen Umleitungen, der
 Ordnungsdienst und die Parkraumbewirtschaftung festgelegt werden.
 Art. 46
@@ -855,7 +863,6 @@ Sportliche Veranstaltungen
 Teilnehmenden aufgrund bestimmter Kriterien gemessen und eine Rangfolge ermittelt wird (Rennen,
 wettbewerbsmässige Parcoursfahrten wie Rallies, Verbrauchswettbewerbe, Zuverlässigkeits-,
 Orientierungs-, Stern- oder Zielfahrten, Geschicklichkeitswettbewerbe mit Ranglisten nach Fehlerpunkten,
-
 Trials, Tractor-Pulling usw.).
 2 Hinsichtlich der Bewilligungserteilung sind folgende Veranstaltungen den sportlichen Veranstaltungen
 
@@ -931,7 +938,6 @@ Verhaltensregeln einzuweisen.
 5 Zu Rennen zugelassen werden dürfen nur Führerinnen und Führer, die im Besitz einer gültigen, vom
 
 zuständigen Sportverband ausgestellten Lizenz sind. Bei Tageslizenzen ist die Renntauglichkeit vorgängig
-
 von einer fachkundigen Person zu überprüfen.
 Art. 51
 Trainingsfahrten
@@ -998,7 +1004,6 @@ Anwendbares Recht
 Das SVG sowie die dazugehörenden Verordnungen gelten bei Verwendung von Fahrzeugen nach diesem
 Kapitel sinngemäss ausserhalb der öffentlichen Strassen, soweit diese Verordnung keine Ausnahmen oder
 ergänzenden Vorschriften vorsieht.
-
 Art. 57
 Voraussetzungen
 1 Die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen wird durch die
@@ -1048,6 +1053,7 @@ Zusammenarbeit mit den örtlichen Tourismusorganisationen Verhaltensrichtlinien 
 Routen bekannt geben sowie spezielle Routen festlegen und signalisieren. Die betroffenen kantonalen
 Amtsstellen sind anzuhören.
 15. Lautsprecher
+
 Art. 62
 Bewilligungspflicht
 Die Benützung von Lautsprechern von Fahrzeugen aus ist bewilligungspflichtig.
@@ -1055,7 +1061,6 @@ Art. 63
 Motorfahrzeuge und Anhänger an Motorfahrzeugen
 Liegen besondere Verhältnisse vor, kann die Strassenverkehrsbehörde Lautsprecher an Motorfahrzeugen
 und deren Anhängern auf Gesuch hin ausnahmsweise bewilligen.
-
 Art. 64
 Motorlose Fahrzeuge
 Die Bewilligungserteilung von Lautsprechern an motorlosen Fahrzeugen erfolgt durch diejenige
@@ -1107,6 +1112,7 @@ Interkantonalen Kommission für den Strassenverkehr.
 3 Der Geltungsbereich der gewährten Erleichterungen beschränkt sich in der Regel auf das
 
 Gemeindegebiet der Bewilligungsgemeinde. Ein darüber hinausgehender Geltungsumfang ist im Einzelfall
+
 durch die Bewilligungsnehmerin oder den Bewilligungsnehmer abzuklären.
 4 Es besteht kein Anspruch auf die Erteilung von Parkierungserleichterungen für die medizinische
 
@@ -1116,7 +1122,6 @@ Art. 65
 Polizeivorschriften
 Die Gemeinden können über den gesteigerten Gemeingebrauch von öffentlichen Strassen und Plätzen
 Polizeivorschriften erlassen.
-
 Art. 66
 Bewilligungspflicht
 1 Veranstaltungen und Verrichtungen, für welche die öffentliche Strasse über den Gemeingebrauch
@@ -1164,6 +1169,7 @@ Auflagen mit Busse bestraft.
 
 18. Schlussbestimmungen
 Art. 71
+
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
@@ -1172,7 +1178,6 @@ Folgende Erlasse werden geändert:
 761.611.1]):
 Art. 72
 Aufhebung von Erlassen
-
 Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 11. Januar 1978 über die Strassenpolizei und Strassensignalisation
 (Strassenpolizeiverordnung) (BSG 761.151)
@@ -1208,3 +1213,6 @@ b
 
 auf den 1. Januar 2007:
 die Artikel 26, 26a, 28, 29, 29a, 42a bis 42d
+
+4.4.2007 V
+BAG 07–44, in Kraft am 1. 7. 2007
