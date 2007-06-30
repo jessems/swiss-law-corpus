@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20070101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur l’aménagement du territoire
 700
 
 (Loi sur l’aménagement du territoire, LAT)1
-du 22 juin 1979 (Etat le 13 juin 2006)
+du 22 juin 1979 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 22quater et 34sexies de la constitution fédérale2;3
+vu les art. 22quater et 34sexies de la constitution2,3
 vu le message du Conseil fédéral du 27 février 19784,
 arrête:
 
@@ -40,26 +40,26 @@ des besoins de la population et de l’économie.
 tamment aux fins:
 a.
 
-De protéger les bases naturelles de la vie, telles que le sol, l’air, l’eau, la forêt
+de protéger les bases naturelles de la vie, telles que le sol, l’air, l’eau, la forêt
 et le paysage;
 
 b.
 
-De créer et de maintenir un milieu bâti harmonieusement aménagé et favorable à l’habitat et à l’exercice des activités économiques;
+de créer et de maintenir un milieu bâti harmonieusement aménagé et favorable à l’habitat et à l’exercice des activités économiques;
 
 c.
 
-De favoriser la vie sociale, économique et culturelle des diverses régions du
+de favoriser la vie sociale, économique et culturelle des diverses régions du
 pays et de promouvoir une décentralisation judicieuse de l’urbanisation et de
 l’économie;
 
 d.
 
-De garantir des sources d’approvisionnement suffisantes dans le pays;
+de garantir des sources d’approvisionnement suffisantes dans le pays;
 
 e.
 
-D’assurer la défense générale du pays.
+d’assurer la défense générale du pays.
 
 RO 1979 1573
 1
@@ -67,7 +67,7 @@ Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er
 (RO 1996 965 966; FF 1994 III 1059).
 2
 [RS 1 3; RO 1969 1265, 1972 1509]. Aux dispositions mentionnées correspondent
-actuellement les art. 41, 75, 108 et 147 de la cst. du 18 avril 1999 (RS 101).
+actuellement les art. 41, 75, 108 et 147 de la Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 965 966; FF 1994 III 1059).
@@ -106,25 +106,25 @@ pes suivants.
 
 a.
 
-De réserver à l’agriculture suffisamment de bonnes terres cultivables;
+de réserver à l’agriculture suffisamment de bonnes terres cultivables;
 
 b.
 
-De veiller à ce que les constructions prises isolément ou dans leur ensemble
+de veiller à ce que les constructions prises isolément ou dans leur ensemble
 ainsi que les installations s’intègrent dans le paysage;
 
 c.
 
-De tenir libres les bords des lacs et des cours d’eau et de faciliter au public
+de tenir libres les bords des lacs et des cours d’eau et de faciliter au public
 l’accès aux rives et le passage le long de celles-ci;
 
 d.
 
-De conserver les sites naturels et les territoires servant au délassement;
+de conserver les sites naturels et les territoires servant au délassement;
 
 e.
 
-De maintenir la forêt dans ses diverses fonctions.
+de maintenir la forêt dans ses diverses fonctions.
 
 3 Les territoires réservés à l’habitat et à l’exercice des activités économiques seront
 
@@ -132,27 +132,26 @@ aménagés selon les besoins de la population et leur étendue limitée. Il conv
 notamment:
 a.
 
-De répartir judicieusement les lieux d’habitation et les lieux de travail, et de
+de répartir judicieusement les lieux d’habitation et les lieux de travail, et de
 les doter d’un réseau de transports suffisant;
 
 b.
 
-De préserver autant que possible les lieux d’habitation des atteintes nuisibles
+de préserver autant que possible les lieux d’habitation des atteintes nuisibles
 ou incommodantes, telles que la pollution de l’air, le bruit et les trépidations;
 
 c.
 
-De maintenir ou de créer des voies cyclables et des chemins pour piétons;
+de maintenir ou de créer des voies cyclables et des chemins pour piétons;
 
 d.
 
-D’assurer les conditions dont dépend un approvisionnement suffisant en
-biens et services;
+d’assurer les conditions dont dépend un approvisionnement suffisant en biens
+et services;
 
 e.
 
-De ménager dans le milieu bâti de nombreux aires de verdure et espaces
-plantés d’arbres.
+de ménager dans le milieu bâti de nombreux aires de verdure et espaces plantés d’arbres.
 
 4 Il importe de déterminer selon des critères rationnels l’implantation des construc-
 
@@ -162,11 +161,12 @@ tions et installations publiques ou d’intérêt public. Il convient notamment:
 
 a.
 
-De tenir compte des besoins spécifiques des régions et de réduire les disparités choquantes entre celles-ci;
+de tenir compte des besoins spécifiques des régions et de réduire les disparités choquantes entre celles-ci;
 
 b.
 
-De faciliter l’accès de la population aux établissements tels qu’écoles, centres de loisirs et services publics;
+de faciliter l’accès de la population aux établissements tels qu’écoles, centres
+de loisirs et services publics;
 
 700
 
@@ -174,7 +174,7 @@ Loi fédérale
 
 c.
 
-D’éviter ou de maintenir dans leur ensemble à un minimum les effets défavorables qu’exercent de telles implantations sur le milieu naturel, la population
+d’éviter ou de maintenir dans leur ensemble à un minimum les effets défavorables qu’exercent de telles implantations sur le milieu naturel, la population
 et l’économie.
 
 Art. 4
@@ -224,26 +224,26 @@ lignes le cours que doit suivre l’aménagement de leur territoire.
 
 a.
 
-Se prêtent à l’agriculture;
+se prêtent à l’agriculture;
 
 b.
 
-Se distinguent par leur beauté ou leur valeur, ont une importance pour le
+se distinguent par leur beauté ou leur valeur, ont une importance pour le
 délassement ou exercent une fonction écologique marquante;
 
 c.
 
-Sont gravement menacées par des forces naturelles ou par des nuisances.
+sont gravement menacées par des forces naturelles ou par des nuisances.
 
 3 Ils définissent l’état et le développement souhaité:
 
 a.
 
-De l’urbanisation;
+de l’urbanisation;
 
 b.
 
-Des transports et communications, de l’approvisionnement ainsi que des
+des transports et communications, de l’approvisionnement ainsi que des
 constructions et installations publiques.
 
 4 Ils tiennent compte des conceptions et plans sectoriels de la Confédération, des
@@ -278,13 +278,12 @@ Contenu minimum des plans directeurs
 Les plans directeurs définissent au moins:
 a.
 
-La façon de coordonner les activités qui ont des effets sur l’organisation du
+la façon de coordonner les activités qui ont des effets sur l’organisation du
 territoire, compte tenu du développement souhaité;
 
 b.
 
-L’ordre dans lequel il est envisagé d’exercer ces activités et les moyens à
-mettre en œuvre.
+l’ordre dans lequel il est envisagé d’exercer ces activités et les moyens à mettre en œuvre.
 
 Art. 9
 
@@ -303,10 +302,28 @@ Art. 10
 Compétence et procédure
 
 1 Les cantons règlent la compétence et la procédure.
-2 Ils règlent la manière dont les communes et les autres organismes qui exercent des
+2 Ils règlent la manière dont les communes, les autres organismes qui exercent des
 
-activités ayant des effets sur l’organisation du territoire sont appelés à coopérer à
-l’élaboration des plans directeurs.
+activités ayant des effets sur l’organisation du territoire et les organisations de protection de l’environnement, de la nature ou du paysage ayant qualité pour recourir au
+sens de l’art. 55 de la loi du 7 octobre 1983 sur la protection de l’environnement5 et
+de l’art. 12 de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du
+paysage6 sont appelés à coopérer à l’élaboration des plans directeurs.7
+
+5
+6
+7
+
+4
+
+RS 814.01
+RS 451
+Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2006, en vigueur depuis le
+1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
+
+700
+
+Loi fédérale
+
 Art. 11
 
 Approbation par le Conseil fédéral
@@ -319,13 +336,6 @@ des effets sur l’organisation du territoire.
 2 L’approbation des plans directeurs par le Conseil fédéral leur confère force obliga-
 
 toire pour les autorités de la Confédération et pour celles des cantons voisins.
-
-4
-
-700
-
-Loi fédérale
-
 Art. 12
 
 Procédure de conciliation
@@ -371,19 +381,6 @@ Définition
 2 Ils délimitent en premier lieu les zones à bâtir, les zones agricoles et les zones à
 
 protéger.
-Art. 15
-
-Zones à bâtir
-
-Les zones à bâtir comprennent les terrains propres à la construction qui:
-a.
-
-Sont déjà largement bâtis, ou
-
-b.
-
-Seront probablement nécessaires à la construction dans les quinze ans à venir
-et seront équipés dans ce laps de temps.
 
 5
 
@@ -391,7 +388,21 @@ et seront équipés dans ce laps de temps.
 
 Aménagement national, régional et local du territoire
 
-Art. 165
+Art. 15
+
+Zones à bâtir
+
+Les zones à bâtir comprennent les terrains propres à la construction qui:
+a.
+
+sont déjà largement bâtis, ou
+
+b.
+
+seront probablement nécessaires à la construction dans les quinze ans à venir
+et seront équipés dans ce laps de temps.
+
+Art. 168
 
 Zones agricoles
 
@@ -414,7 +425,7 @@ certaine étendue.
 3 Dans leurs plans d’aménagement, les cantons tiennent compte de façon adéquate
 
 des différentes fonctions des zones agricoles.
-Art. 16a6
+Art. 16a9
 
 Constructions et installations conformes à l’affectation
 de la zone agricole
@@ -433,7 +444,22 @@ restent conformes à l’affectation de la zone.
 titre du développement interne peuvent être déclarées conformes à l’affectation de la
 zone et autorisées lorsqu’elles seront implantées dans une partie de la zone agricole
 que le canton a désignée à cet effet moyennant une procédure de planification.
-Art. 16b7
+
+8
+9
+
+6
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
+(RO 2000 2042 2046; FF 1996 III 485).
+
+700
+
+Loi fédérale
+
+Art. 16b10
 
 Interdiction d’utilisation
 
@@ -442,24 +468,6 @@ l’affectation de la zone et qui ne peuvent pas être affectées à un autre us
 des art. 24 à 24d doivent cesser d’être utilisées. Cette interdiction est levée dès que
 ces constructions ou installations peuvent être réaffectées à un usage conforme à
 l’affectation de la zone.
-
-5
-6
-7
-
-6
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
-(RO 2000 2042 2046; FF 1996 III 485).
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
-(RO 2000 2042 2046; FF 1996 III 485).
-
-700
-
-Loi fédérale
-
 Art. 17
 
 Zones à protéger
@@ -468,20 +476,20 @@ Zones à protéger
 
 a.
 
-Les cours d’eau, les lacs et leurs rives;
+les cours d’eau, les lacs et leurs rives;
 
 b.
 
-Les paysages d’une beauté particulière, d’un grand intérêt pour les sciences
+les paysages d’une beauté particulière, d’un grand intérêt pour les sciences
 naturelles ou d’une grande valeur en tant qu’éléments du patrimoine culturel;
 
 c.
 
-Les localités typiques, les lieux historiques, les monuments naturels ou culturels;
+les localités typiques, les lieux historiques, les monuments naturels ou culturels;
 
 d.
 
-Les biotopes des animaux et des plantes dignes d’être protégés.
+les biotopes des animaux et des plantes dignes d’être protégés.
 
 2 Au lieu de délimiter des zones à protéger, le droit cantonal peut prescrire d’autres
 
@@ -506,25 +514,14 @@ se raccorder sans frais disproportionnés pour l’alimentation en eau et en én
 ainsi que pour l’évacuation des eaux usées.
 2 Les zones à bâtir sont équipées par la collectivité intéressée dans le délai prévu par
 
-le programme d’équipement.8 Le droit cantonal règle la participation financière des
+le programme d’équipement.11 Le droit cantonal règle la participation financière des
 propriétaires fonciers.
-3 Si la collectivité intéressée n’équipe pas les zones à bâtir dans les délais prévus, elle
 
-doit permettre aux propriétaires fonciers d’équiper eux-mêmes leur terrain selon les
-plans approuvés par elle ou les autoriser à lui avancer les frais des équipements selon
-les dispositions du droit cantonal.9
-Art. 20
+10
+11
 
-Remembrement
-
-Lorsque la réalisation de plans d’affectation l’exige, le remembrement peut être
-ordonné d’office et au besoin exécuté par l’autorité compétente.
-
-8
-9
-
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996
-(RO 1996 965 966; FF 1994 III 1059).
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
+(RO 2000 2042 2046; FF 1996 III 485).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996
 (RO 1996 965 966; FF 1994 III 1059).
 
@@ -533,6 +530,18 @@ Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er
 700
 
 Aménagement national, régional et local du territoire
+
+3 Si la collectivité intéressée n’équipe pas les zones à bâtir dans les délais prévus, elle
+
+doit permettre aux propriétaires fonciers d’équiper eux-mêmes leur terrain selon les
+plans approuvés par elle ou les autoriser à lui avancer les frais des équipements selon
+les dispositions du droit cantonal.12
+Art. 20
+
+Remembrement
+
+Lorsque la réalisation de plans d’affectation l’exige, le remembrement peut être
+ordonné d’office et au besoin exécuté par l’autorité compétente.
 
 Section 2
 
@@ -557,11 +566,11 @@ risation de l’autorité compétente.
 
 a.
 
-La construction ou l’installation est conforme à l’affectation de la zone;
+la construction ou l’installation est conforme à l’affectation de la zone;
 
 b.
 
-Le terrain est équipé.
+le terrain est équipé.
 
 3 Le droit fédéral et le droit cantonal peuvent poser d’autres conditions.
 
@@ -570,12 +579,18 @@ Art. 23
 Exceptions prévues à l’intérieur de la zone à bâtir
 
 Le droit cantonal règle les exceptions prévues à l’intérieur de la zone à bâtir.
-Art. 2410
+Art. 2413
 
 Exceptions prévues hors de la zone à bâtir
 
 En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être délivrées pour de
 nouvelles constructions ou installations ou pour tout changement d’affectation si:
+
+12
+13
+
+8
+
 a.
 
 l’implantation de ces constructions ou installations hors de la zone à bâtir est
@@ -585,7 +600,16 @@ b.
 
 aucun intérêt prépondérant ne s’y oppose.
 
-Art. 24a11
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996
+(RO 1996 965 966; FF 1994 III 1059).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+
+700
+
+Loi fédérale
+
+Art. 24a14
 
 Changement d’affectation hors de la zone à bâtir ne nécessitant
 pas de travaux de transformation
@@ -605,21 +629,7 @@ il ne contrevient à aucune autre loi fédérale.
 2 L’autorisation est accordée sous réserve d’une nouvelle décision prise d’office en
 
 cas de modification des circonstances.
-10
-11
-
-8
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
-(RO 2000 2042 2046; FF 1996 III 485).
-
-700
-
-Loi fédérale
-
-Art. 24b12
+Art. 24b15
 
 Activités accessoires non agricoles hors de la zone à bâtir
 
@@ -633,11 +643,11 @@ cole.
 4 De telles activités accessoires font partie de l’entreprise agricole et sont soumises à
 
 l’interdiction de partage matériel et de morcellement au sens des art. 58 à 60 de la loi
-fédérale du 4 octobre 1991 sur le droit foncier rural13.
+fédérale du 4 octobre 1991 sur le droit foncier rural16.
 5 Les dispositions de la loi fédérale sur le droit foncier rural concernant les entrepri-
 
 ses accessoires non agricoles ne s’appliquent pas aux activités accessoires.
-Art. 24c14
+Art. 24c17
 
 Constructions et installations existantes sises hors de la zone à bâtir
 et non conformes à l’affectation de la zone
@@ -651,7 +661,26 @@ zone bénéficient en principe de la garantie de la situation acquise.
 lations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction, pour autant que les bâtiments aient été érigés ou transformés légalement. Dans
 tous les cas, les exigences majeures de l’aménagement du territoire doivent être
 satisfaites.
-Art. 24d15
+14
+15
+16
+17
+
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
+(RO 2000 2042 2046; FF 1996 III 485).
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
+(RO 2000 2042 2046; FF 1996 III 485).
+RS 211.412.11
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
+(RO 2000 2042 2046; FF 1996 III 485).
+
+9
+
+700
+
+Aménagement national, régional et local du territoire
+
+Art. 24d18
 
 Exceptions de droit cantonal hors zone à bâtir
 
@@ -670,25 +699,6 @@ b.
 leur conservation à long terme ne puisse être assurée d’une autre manière.
 
 3 Les autorisations prévues aux al. 1 et 2 ne peuvent être délivrées que si:
-
-12
-13
-14
-15
-
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
-(RO 2000 2042 2046; FF 1996 III 485).
-RS 211.412.11
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
-(RO 2000 2042 2046; FF 1996 III 485).
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
-(RO 2000 2042 2046; FF 1996 III 485).
-
-9
-
-700
-
-Aménagement national, régional et local du territoire
 
 a.
 
@@ -725,12 +735,32 @@ Compétence cantonale
 1 Les cantons règlent la compétence et la procédure.
 1bis Ils impartissent des délais dont ils règlent les effets dans toutes les procédures
 requises pour implanter, transformer ou changer d’affectation les constructions et
-installations.16
+installations.19
 2 Pour tous les projets de construction situés hors de la zone à bâtir, l’autorité canto-
 
 nale compétente décide si ceux-ci sont conformes à l’affectation de la zone ou si une
-dérogation peut être accordée.17
-Art. 25a18
+dérogation peut être accordée.20
+
+18
+19
+
+20
+
+10
+
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
+(RO 2000 2042 2046; FF 1996 III 485).
+Introduit par le ch. I de la LF du 6 oct. 1995 (RO 1996 965; FF 1994 III 1059).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+
+700
+
+Loi fédérale
+
+Art. 25a21
 
 Principes de la coordination
 
@@ -738,13 +768,6 @@ Principes de la coordination
 
 transformation d’une construction ou d’une installation nécessite des décisions émanant de plusieurs autorités.
 2 L’autorité chargée de la coordination:
-
-16
-
-17
-18
-
-10
 
 a.
 
@@ -758,18 +781,6 @@ temps à l’enquête publique;
 c.
 
 recueille les avis circonstanciés relatifs au projet auprès de toutes les autorités cantonales et fédérales concernées par la procédure;
-
-Introduit par le ch. I de la LF du 6 oct. 1995 (RO 1996 965; FF 1994 III 1059).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 965 966; FF 1994 III 1059)
-
-700
-
-Loi fédérale
 
 d.
 
@@ -801,11 +812,22 @@ entraver l’établissement du plan d’affectation.
 
 peut prolonger ce délai.
 
+21
+
+Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 965 966; FF 1994 III 1059)
+
+11
+
+700
+
+Aménagement national, régional et local du territoire
+
 Titre 3
 
 Contributions fédérales
 
-Art. 2819
+Art. 2822
 Art. 29
 
 Contribution aux indemnisations pour des mesures de protection
@@ -821,16 +843,6 @@ Lorsqu’en vertu d’autres lois fédérales, la Confédération alloue des sub
 faveur de mesures qui ont des effets sur l’organisation du territoire, elle exige que
 celles-ci soient conformes aux plans directeurs approuvés par le Conseil fédéral.
 
-19
-
-Abrogé par le ch. I de la LF du 13 déc. 2002 (RO 2003 1021; FF 2002 6482).
-
-11
-
-700
-
-Aménagement national, régional et local du territoire
-
 Titre 4
 
 Organisation
@@ -844,7 +856,7 @@ Art. 32
 
 Service fédéral de l’aménagement du territoire
 
-Le service compétent de la Confédération est l’Office fédéral du développement territorial20.
+Le service compétent de la Confédération est l’Office fédéral du développement territorial23.
 
 Titre 5
 
@@ -861,16 +873,30 @@ plans d’affectation fondés sur la présente loi et sur les dispositions canto
 fédérales d’exécution.
 3 Il prévoit
 
-a.21 que la qualité pour recourir est reconnue au moins dans les mêmes limites
+a.24 que la qualité pour recourir est reconnue au moins dans les mêmes limites
 que pour le recours en matière de droit public devant le Tribunal fédéral;
 b.
+22
+23
+24
 
-Qu’une autorité de recours au moins ait un libre pouvoir d’examen.
+12
+
+qu’une autorité de recours au moins ait un libre pouvoir d’examen.
+
+Abrogé par le ch. I de la LF du 13 déc. 2002 (RO 2003 1021; FF 2002 6482).
+Nouvelle dénomination selon l’ACF du 17 mai 2000 (non publié).
+Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+700
+
+Loi fédérale
 
 4 Les recours contre les décisions rendues par les autorités cantonales doivent être
 
-portés devant une autorité de recours unique lorsque l’art. 25a, al. 1, est applicable.22
-Art. 3423
+portés devant une autorité de recours unique lorsque l’art. 25a, al. 1, est applicable.25
+Art. 3426
 
 Droit fédéral
 
@@ -882,25 +908,6 @@ par l’autorité cantonale de dernière instance sur des indemnisations résult
 restrictions apportées au droit de propriété (art. 5), sur la reconnaissance de la
 conformité à l’affectation de la zone de constructions et d’installations sises hors de
 la zone à bâtir et sur des demandes de dérogation en vertu des art. 24 à 24d.
-
-20
-21
-22
-23
-
-12
-
-Nouvelle dénomination selon l’ACF du 17 mai 2000 (non publié).
-Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 965 966; FF 1994 III 1059)
-Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-700
-
-Loi fédérale
 
 Titre 6
 
@@ -915,12 +922,12 @@ et des plans d’affectation
 
 a.
 
-Les plans directeurs soient établis au plus tard dans un délai de cinq ans à
+les plans directeurs soient établis au plus tard dans un délai de cinq ans à
 compter de l’entrée en vigueur de la présente loi;
 
 b.
 
-Les plans d’affectation soient établis à temps, mais au plus tard dans un délai
+les plans d’affectation soient établis à temps, mais au plus tard dans un délai
 de huit ans à compter de l’entrée en vigueur de la présente loi.
 
 2 Le
@@ -943,6 +950,21 @@ pétentes, les gouvernements cantonaux sont autorisés à prendre des mesures pr
 3 Tant que le plan d’affectation n’a pas délimité des zones à bâtir, est réputée zone à
 
 bâtir provisoire la partie de l’agglomération qui est déjà largement bâtie, sauf disposition contraire du droit cantonal.
+
+25
+26
+
+Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 965 966; FF 1994 III 1059)
+Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+13
+
+700
+
+Aménagement national, régional et local du territoire
+
 Art. 37
 
 Zones d’affectation de caractère temporaire
@@ -957,13 +979,7 @@ d’un plan d’affectation.
 2 Dès qu’un plan d’affectation est établi, le Conseil fédéral supprime la zone
 d’affectation de caractère temporaire.
 
-13
-
-700
-
-Aménagement national, régional et local du territoire
-
-Art. 37a24
+Art. 37a27
 
 Constructions et installations à usage commercial sises hors zone
 à bâtir et non conformes à l’affectation de la zone
@@ -975,7 +991,7 @@ Art. 38
 
 Modification de la loi sur la protection des eaux
 
-La loi du 8 octobre 197125 sur la protection des eaux est modifiée comme il suit:
+La loi du 8 octobre 197128 sur la protection des eaux est modifiée comme il suit:
 Art. 19
 ...
 Art. 20
@@ -987,12 +1003,12 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198026
+Date de l’entrée en vigueur: 1er janvier 198029
 
-24
-25
+27
+28
 
-26
+29
 
 14
 
