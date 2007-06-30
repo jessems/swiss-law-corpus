@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "160.100"
 title: "Gesetz über die vom Volke vorzunehmenden Abstimmungen und Wahlen sowie über die Ausübung der Volksrechte"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/71045/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/71048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14073"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ Im Sinne von Art. 4 dieses Gesetzes sind stimm- und wahlberechtigt: 24)
 a) bei Abstimmungen und Wahlen in der Bürgerversammlung: die am Heimatort wohnhaften Bürger; 22)
 b) bei Beratungen, Abstimmungen und Wahlen der Einwohnergemeinden sowie bei kantonalen Abstimmungen und Wahlen: die in der
 Gemeinde wohnhaften Aktivbürger; 5)
-c) bei eidgenössischen Abstimmungen und Wahlen: die nach Bundesrecht Stimmberechtigten. 5)
 
+c) bei eidgenössischen Abstimmungen und Wahlen: die nach Bundesrecht Stimmberechtigten. 5)
 Art. 7
 Unbefugte Ausübung
 
@@ -98,7 +98,7 @@ tiefe Trauer während acht Tagen;
 Ferienabwesenheit.
 
 2 Entschuldigungen sind unter Angabe der Gründe spätestens am dritten Tage nach dem Urnengang oder der Versammlung anzubringen.
-3 Über streitige Entschuldigungsgründe entscheidet der Gemeinderat endgültig.
+3 Über streitige Entschuldigungsgründe entscheidet der Gemeinderat. 30)
 
 Art. 11
 Umstrittene Stimmberechtigung
@@ -148,7 +148,6 @@ bei Abstimmungen und Wahlen der Gemeinden: die Gemeinde selbst.
 3 Im Fall von lit. b vergütet die Staatskasse den Gemeinden die Kosten für Stimmzettel und Publikationen. 24)
 
 Art. 16 24)
-
 Ort der Ausübung des Stimmrechts
 
 Der Stimmberechtigte übt seine politischen Rechte an seinem Wohnort aus.
@@ -223,7 +222,6 @@ Mehr.
 3 Bei den Abstimmungen werden die gültigen Stimmen durch zwei geteilt. Die nächsthöhere ganze Zahl ist das absolute Mehr.
 
 Art. 25
-
 Zusammenstellung des Resultates
 1 Besteht der Abstimmungs- oder Wahlkreis aus mehreren Gemeinden, so ist das Protokoll sofort nach der Abfassung und Unterzeichnung
 
@@ -290,7 +288,6 @@ persönliche Zustellung. Das Nähere regelt eine Verordnung. 10)
 
 Art. 33 24)
 Variantenabstimmungen
-
 1 Teile oder Varianten einer Gesamtvorlage können vorgängig oder gleichzeitig zur Abstimmung gebracht werden.
 2 Wird einer Regelung in einer Gesamtvorlage eine Variante gegenübergestellt, so gelangt bei gleichzeitiger Abstimmung der Beschluss des
 
@@ -348,6 +345,7 @@ Urnenabstimmung durch Ausfüllen des Stimmzettels mit «Ja» oder «Nein» und E
 Art. 52 29)
 Art. 53
 Wahlakt
+
 1 Die Stimmenden haben zur Wahlzeit den Stimmzettel persönlich unter Abgabe ihrer Ausweiskarte in die Wahlurne einzulegen. 17)
 2 Vorbehalten bleiben die Bestimmungen von Art. 19, 53bis, und 53ter, 53 quarter und 53 quinquies. 9)
 
@@ -416,16 +414,16 @@ Wahlbüros anwesend sein, die unterschiedliche Wählergruppen vertreten. Die Zä
 
 werden. Es müssen mindestens drei Mitglieder oder Ersatzleute des Wahlbüros anwesend sein, die verschiedene Wählergruppen vertreten.
 Art. 55
+
 Zur rascheren Durchführung der Zählarbeit dürfen mehrere Büros gebildet werden. Jedes Zählbüro muss zum mindesten aus zwei Personen,
 welche sich gegenseitig kontrollieren, bestehen.
-
-Art. 56
-Ein Mitglied des Wahlbüros hat den Ausstand zu nehmen, sobald seine Wahl ernstlich in Betracht fällt. Das Büro entscheidet endgültig darüber.
+Art. 56 30)
+Ein Mitglied des Wahlbüros hat den Ausstand zu nehmen, sobald seine Wahl ernstlich in Betracht fällt. Das Büro entscheidet darüber.
 Art. 57
 Den Stimmberechtigten ist nach Massgabe des zu Gebot stehenden Raumes freier Zutritt zu dem Zählraum zu gewähren.
-Art. 58
-Der Vorsitzende des Wahlbüros übt im Zählraume die Disziplinargewalt aus. Er ist berechtigt, störende Elemente hinauszuweisen; bei
-Widerspruch entscheidet das Büro durch Mehrheitsbeschluss endgültig.
+Art. 58 30)
+Der Vorsitzende des Wahlbüros übt im Zählraum die Disziplinargewalt aus. Er ist berechtigt, störende Elemente hinauszuweisen; bei
+Widerspruch entscheidet das Büro.
 Art. 59
 Gültigkeit der Stimmzettel
 1 Über die Gültigkeit eines Stimmzettels entscheidet das Büro.
@@ -555,10 +553,10 @@ Art. 71
 Wird die Vorlage in der Volksabstimmung angenommen, so verkündet der Regierungsrat das Gesetz oder den Beschluss auf den vom
 Kantonsrat 28) hiefür durch den Erlass selbst in Aussicht genommenen Zeitpunkt und ordnet den Vollzug und die Aufnahme in die amtliche
 Gesetzessammlung an. Überdies ist dem Kantonsrat 28) in der nächstfolgenden Sitzung unter Vorlegung der Akten Bericht zu erstatten.
+
 Art. 72
 Hat die Abstimmung über die Vorlage nach einzelnen Teilen derselben stattgefunden, so wird für den Fall einer bloss teilweisen Annahme der
 angenommene Teil als besonderes Gesetz bzw. als besonderer Beschluss verkündet.
-
 Art. 73
 Ist die Vorlage nicht angenommen worden, so wird sie vom Regierungsrate als dahingefallen erklärt.
 Art. 74
@@ -619,10 +617,10 @@ Ist nach dem Ergebnis der Abstimmung über eine Abberufung die letztere ausgespr
 als aufgelöst und ordnet die Neuwahl an.
 Art. 81
 Es treten zusammen:
+
 nach einer Abberufung des Kantonsrates 28) bzw. Verfassungsrates der neugewählte Kantonsrat 28) bzw. Verfassungsrat binnen 30 Tagen seit
 dem Zeitpunkt, mit welchem zwei Dritteile der Mitglieder oder mehr neu gewählt sind, auf Einberufung durch den Regierungsrat;
 nach einer Abberufung des Regierungsrates der Kantonsrat 28) binnen 14 Tagen seit dem Zeitpunkt, mit welchem die Neuwahl des
-
 Regierungsrates beendigt ist, auf Einberufung durch den bisherigen Regierungsrat, zur Inpflichtnahme und Konstituierung des neuen und zur
 Amtsübergabe an denselben.
 Art. 82
@@ -658,7 +656,6 @@ Inkrafttreten
 Dieses Gesetz tritt, sofern es vom Volke angenommen wird, mit dem 1. Oktober 1904 in Kraft und wird durch den Regierungsrat in Vollzug
 gesetzt.
 Art. 84 26)
-
 Fussnoten:
 GS X, S. 293; Rechtsbuch 1964, Nr. 3
 1) SR 161.1ff.
@@ -683,9 +680,9 @@ GS X, S. 293; Rechtsbuch 1964, Nr. 3
 (Amtsblatt 1962, S. 1105).
 13) Eingefügt durch G vom 26. Juni 1978, in Kraft getreten am 6. Oktober 1978
 (Amtsblatt 1978, S. 763).
+
 15) SHR 161.111 und 165.111.
 16) SHR 160.200.
-
 17) Fassung gemäss G vom 20. November 1967, in Kraft getreten am 22. März
 1968 (Amtsblatt 1968, S. 504).
 18) Fassung gemäss G vom 20. Mai 1912, in Kraft getreten am 11. August 1912
@@ -716,3 +713,5 @@ August 2004.
 (Amtsblatt 2004, S. 707, S. 1263).
 29) Aufgehoben durch G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
+30) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1. Juli 2007
+(Amtsblatt 2007, S. 125, S. 900).
