@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51808/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/51809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "pdf"
 ---
@@ -2428,11 +2428,11 @@ geschuldete Steuer zurückzubehalten und bei andern Leistungen (insbesondere Nat
 Trinkgeldern) die geschuldete Steuer von der steuerpflichtigen Person einzufordern,
 b. der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über die Höhe des Steuerabzugs
 sowie auf Verlangen einen Lohnausweis auszustellen,
-c. die Steuern der kantonalen Steuerverwaltung abzuliefern, mit ihr darüber abzurechnen und ihr zur
+c. die Steuern der Dienststelle Steuern des Kantons 21a abzuliefern, mit ihr darüber abzurechnen und ihr zur
 Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren sowie auf Verlangen mündlich oder
 schriftlich Auskunft zu erteilen,
 d. Personen, die nach § 122 Absatz 2 der nachträglichen ordentlichen Veranlagung unterliegen, der
-kantonalen Steuerverwaltung unaufgefordert zu melden.
+Dienststelle Steuern des Kantons unaufgefordert zu melden.
 
 Der Steuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem andern Kanton der
 Besteuerung unterliegt.
@@ -2450,9 +2450,9 @@ Sie erhalten eine Bezugsprovision, deren Ansatz der Regierungsrat festlegt.
 
 Steuerpflichtige Person
 
-Die steuerpflichtige Person hat der kantonalen Steuerverwaltung sowie der Schuldnerin oder dem Schuldner
-der steuerbaren Leistung über die für die Erhebung der Quellensteuer massgebenden Verhältnisse mündlich
-oder schriftlich Auskunft zu erteilen.
+Die steuerpflichtige Person hat der Dienststelle Steuern des Kantons sowie der Schuldnerin oder dem
+Schuldner der steuerbaren Leistung über die für die Erhebung der Quellensteuer massgebenden Verhältnisse
+mündlich oder schriftlich Auskunft zu erteilen.
 1
 
 Bei einer ordentlichen Veranlagung gemäss § 122 Absatz 1 hat die steuerpflichtige Person fristgerecht eine
@@ -2461,7 +2461,7 @@ Steuererklärung einzureichen.
 
 3
 
-Die steuerpflichtige Person kann von der kantonalen Steuerverwaltung zur Nachzahlung verpflichtet
+Die steuerpflichtige Person kann von der Dienststelle Steuern des Kantons zur Nachzahlung verpflichtet
 
 werden, wenn die steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt ausbezahlt
 worden ist und ein Nachbezug bei der Schuldnerin oder beim Schuldner der steuerbaren Leistung nicht
@@ -2476,7 +2476,7 @@ Im Übrigen gelten die §§ 144–149 sinngemäss.
 Ausserkantonale Steuerpflicht
 
 Ist die der Quellensteuer unterliegende Person nicht im Kanton Luzern steuerpflichtig, überweist die
-kantonale Steuerverwaltung die eingegangenen Steuerbeträge der Steuerbehörde des zur Besteuerung
+Dienststelle Steuern des Kantons die eingegangenen Steuerbeträge der Steuerbehörde des zur Besteuerung
 befugten Kantons.
 § 117
 
@@ -2494,7 +2494,7 @@ Der steuerpflichtigen Person werden zuviel bezogene Steuern zinslos zurückersta
 Steuern werden von ihr zinslos nachgefordert.
 3
 
-Den Nachbezug und die Rückerstattung vollzieht die kantonale Steuerverwaltung direkt bei der
+Den Nachbezug und die Rückerstattung vollzieht die Dienststelle Steuern des Kantons direkt bei der
 steuerpflichtigen Person.
 4
 
@@ -2517,8 +2517,8 @@ rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
 Rechtsmittelverfahren
 
 Gegen eine Verfügung über die Quellensteuer kann die steuerpflichtige Person, die Schuldnerin oder der
-Schuldner der steuerbaren Leistung bei der kantonalen Steuerverwaltung Einsprache nach § 154 erheben. Im
-Übrigen gelten die §§ 154–157 sinngemäss.
+Schuldner der steuerbaren Leistung bei der Dienststelle Steuern des Kantons Einsprache nach § 154 erheben.
+Im Übrigen gelten die §§ 154–157 sinngemäss.
 1
 
 Gegen den Einspracheentscheid kann die steuerpflichtige Person, die Schuldnerin oder der Schuldner der
@@ -2531,7 +2531,7 @@ steuerbaren Leistung Verwaltungsgerichtsbeschwerde nach § 164 erheben. Für das
 Nachforderung und Rückerstattung
 
 Haben die Schuldnerin oder der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend
-vorgenommen, verpflichtet sie die kantonale Steuerverwaltung zur Nachzahlung. Der Rückgriff der
+vorgenommen, verpflichtet sie die Dienststelle Steuern des Kantons zur Nachzahlung. Der Rückgriff der
 Schuldnerin oder des Schuldners auf die steuerpflichtige Person bleibt vorbehalten.
 1
 
@@ -2588,7 +2588,7 @@ Wird eine nachträgliche Veranlagung gemäss Absatz 2 durchgeführt, unterliegt 
 ab deren Einleitung der ordentlichen Besteuerung.
 3
 
-In besonderen Fällen kann die kantonale Steuerverwaltung die nachträgliche ordentliche Veranlagung
+In besonderen Fällen kann die Dienststelle Steuern des Kantons die nachträgliche ordentliche Veranlagung
 einleiten.
 4
 
@@ -2611,9 +2611,9 @@ V. Verfahren
 a. Steuerbehörden
 § 124
 
-Kantonale Steuerverwaltung
+Dienststelle Steuern des Kantons
 
-Die kantonale Steuerverwaltung vollzieht dieses Gesetz, soweit es nichts anderes regelt. Sie übt die
+Die Dienststelle Steuern des Kantons vollzieht dieses Gesetz, soweit es nichts anderes regelt. Sie übt die
 unmittelbare Aufsicht über das Steuerwesen aus.
 1
 
@@ -2631,14 +2631,14 @@ Erlässt sie einen Vorbescheid, ist dieser für die Veranlagungsbehörde verbind
 Einwohnergemeinden
 
 Den Einwohnergemeinden obliegen die für die Veranlagung der natürlichen Personen erforderlichen
-Vorarbeiten. Sie arbeiten zuhanden der kantonalen Steuerverwaltung Einschätzungsvorschläge für die
+Vorarbeiten. Sie arbeiten zuhanden der Dienststelle Steuern des Kantons Einschätzungsvorschläge für die
 natürlichen Personen aus. Ausgenommen sind die Selbständigerwerbenden, soweit sie nicht in der Land- und
 Forstwirtschaft tätig sind, sowie die nach § 21 besteuerten Personen.
 1
 
-Die Steuerverwaltung kann auf Gesuch des Gemeinderates die Kompetenz zur Veranlagung von natürlichen
-Personen generell oder beschränkt auf einzelne Personenkategorien der Einwohnergemeinde übertragen. Der
-Regierungsrat regelt die Voraussetzungen in der Verordnung.
+Die Dienststelle Steuern kann auf Gesuch des Gemeinderates die Kompetenz zur Veranlagung von
+natürlichen Personen generell oder beschränkt auf einzelne Personenkategorien der Einwohnergemeinde
+übertragen. Der Regierungsrat regelt die Voraussetzungen in der Verordnung.
 2
 
 § 126
@@ -2652,13 +2652,13 @@ Jede Steuerkommission besteht mindestens aus einem Präsidenten oder einer Präs
 weiteren Mitglied. Diese werden vom Regierungsrat gewählt.
 2
 
-Die Zahl der Steuerkommissionen und ihre Organisation werden von der kantonalen Steuerverwaltung
+Die Zahl der Steuerkommissionen und ihre Organisation werden von der Dienststelle Steuern des Kantons
 bestimmt.
 3
 
 b. Aufsichtsbehörde
 § 127
-Die kantonale Steuerverwaltung steht unter der Aufsicht des Finanzdepartementes.
+Die Dienststelle Steuern des Kantons steht unter der Aufsicht des Finanzdepartementes.
 
 c. Verwaltungsgericht
 § 128
@@ -2693,16 +2693,16 @@ der sich der grösste Teil der steuerbaren Werte befindet.
 
 Veranlagungsort bei ungewisser oder streitiger Zuständigkeit
 
-Ist der Ort der Veranlagung im Einzelfall ungewiss oder streitig, wird er von der kantonalen
-Steuerverwaltung endgültig bestimmt.
+Ist der Ort der Veranlagung im Einzelfall ungewiss oder streitig, wird er von der Dienststelle Steuern des
+Kantons endgültig bestimmt.
 1
 
 Die Feststellung des Veranlagungsortes kann von den Veranlagungsbehörden und von den Steuerpflichtigen
 verlangt werden.
 2
 
-Die kantonale Steuerverwaltung ist befugt, Veranlagungshandlungen aufzuheben, die mit den §§ 129 und
-130 in Widerspruch stehen.
+Die Dienststelle Steuern des Kantons ist befugt, Veranlagungshandlungen aufzuheben, die mit den §§ 129
+und 130 in Widerspruch stehen.
 3
 
 2. Allgemeine Verfahrensgrundsätze
@@ -2753,8 +2753,8 @@ dieser Behörde ablehnen, sofern sie glaubhaft macht, dass sie mit diesem in ein
 Konkurrenzverhältnis steht.
 2
 
-Über Ausstandsbegehren gegenüber Mitgliedern von Behörden, die der fachlichen Aufsicht der kantonalen
-Steuerverwaltung unterstehen, entscheidet deren Vorsteherin oder Vorsteher.
+Über Ausstandsbegehren gegenüber Mitgliedern von Behörden, die der fachlichen Aufsicht der Dienststelle
+Steuern des Kantons unterstehen, entscheidet deren Vorsteherin oder Vorsteher.
 3
 
 § 134
@@ -2772,7 +2772,8 @@ Auskunft an Verwaltungsbehörden und Gerichte zulässig, soweit sie im öffentli
 2
 
 Über Auskunftsbegehren entscheidet das Finanzdepartement endgültig. Es kann für bestimmte Auskünfte
-generelle Ermächtigungen erteilen oder die Entscheidbefugnis der kantonalen Steuerverwaltung übertragen.
+generelle Ermächtigungen erteilen oder die Entscheidbefugnis der Dienststelle Steuern des Kantons
+übertragen.
 3
 
 § 135
@@ -2814,13 +2815,11 @@ Die gleiche Pflicht zur Amtshilfe haben Organe von Körperschaften und Anstalten
 öffentlichen Verwaltung wahrnehmen.
 3
 
-4
-
 Die Auskunftspflicht umfasst alle Daten, die zur Feststellung der Steuerpflicht und zur Festsetzung des
-
 Einkommens und Vermögens dienen können. Dazu gehören namentlich die Personalien, Angaben über den
 Zivilstand, den Wohn- und Aufenthaltsort, das Arbeitsverhältnis, die Erwerbstätigkeit, Rechtsgeschäfte,
 Subventionen und andere Leistungen aus öffentlichen Kassen.
+4
 
 Die Daten dürfen den mit dem Vollzug dieses Gesetzes betrauten Behörden auch auf Listen oder
 elektronischen Datenträgern weitergegeben oder mittels eines Abrufverfahrens zugänglich gemacht werden.
@@ -2864,8 +2863,9 @@ abgeschlossen ist und soweit nicht öffentliche oder private Interessen entgegen
 Wird einer steuerpflichtigen Person die Einsichtnahme in ein Aktenstück verweigert, so darf darauf zu
 ihrem Nachteil nur abgestellt werden, wenn ihr die Behörde von dem für die Sache wesentlichen Inhalt
 mündlich oder schriftlich Kenntnis gegeben und ausserdem Gelegenheit gegeben hat, sich zu äussern und
-Gegenbeweismittel zu bezeichnen.
 3
+
+Gegenbeweismittel zu bezeichnen.
 
 Auf Wunsch der steuerpflichtigen Person bestätigt die Behörde die Verweigerung der Akteneinsicht durch
 eine Verfügung, die durch Verwaltungsgerichtsbeschwerde angefochten werden kann.
@@ -2979,9 +2979,11 @@ ausfüllen, persönlich unterzeichnen und samt den vorgeschriebenen Beilagen fri
 Behörde einreichen.
 2
 
-Die Steuerpflichtigen, die ihren Pflichten nicht nachkommen, werden aufgefordert, das Versäumte innert
-angemessener Frist nachzuholen.
 3
+
+Die Steuerpflichtigen, die ihren Pflichten nicht nachkommen, werden aufgefordert, das Versäumte innert
+
+angemessener Frist nachzuholen.
 
 Mahnungen sind im Wiederholungsfall gebührenpflichtig. Der Regierungsrat setzt die Gebühren fest und
 regelt deren Aufteilung.
@@ -3094,8 +3096,8 @@ c. einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, 
 Teilhaberinnen und Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und
 Vermögen der Gesellschaft.
 
-Handelt es sich in den Fällen nach Absatz 1b um Kapitalleistungen, hat die Meldung an die kantonale
-Steuerverwaltung spätestens 30 Tage vor der Auszahlung zu erfolgen.
+Handelt es sich in den Fällen nach Absatz 1b um Kapitalleistungen, hat die Meldung an die Dienststelle
+Steuern des Kantons spätestens 30 Tage vor der Auszahlung zu erfolgen.
 2
 
 3
@@ -3218,8 +3220,8 @@ d. Überwachung der Veranlagung
 
 Unmittelbare Aufsicht
 
-Die kantonale Steuerverwaltung sorgt für eine gleichmässige und beförderliche Veranlagung im ganzen
-Kantonsgebiet.
+Die Dienststelle Steuern des Kantons sorgt für eine gleichmässige und beförderliche Veranlagung im
+ganzen Kantonsgebiet.
 1
 
 Sie kann an den Verhandlungen der Veranlagungsbehörden mit beratender Stimme teilnehmen, Anträge
@@ -3227,7 +3229,7 @@ stellen, in alle Steuerakten Einsicht nehmen, im Einzelfall Untersuchungsmassnah
 durchführen sowie verlangen, dass eine Veranlagung oder ein Einspracheentscheid auch ihr eröffnet wird.
 2
 
-Ist eine Veranlagung oder ein Einspracheentscheid der kantonalen Steuerverwaltung gemäss Absatz 2 zu
+Ist eine Veranlagung oder ein Einspracheentscheid der Dienststelle Steuern des Kantons gemäss Absatz 2 zu
 eröffnen, kann diese innert 30 Tagen nach der Eröffnung Einsprache oder Beschwerde erheben.
 3
 
@@ -3235,8 +3237,8 @@ eröffnen, kann diese innert 30 Tagen nach der Eröffnung Einsprache oder Beschw
 
 Befugnisse des Finanzdepartementes
 
-Das Finanzdepartement trifft auf Antrag der kantonalen Steuerverwaltung die nötigen Anordnungen, wenn
-die Vorbereitungs- oder Veranlagungsarbeiten in einer Gemeinde oder in einem Veranlagungskreis
+Das Finanzdepartement trifft auf Antrag der Dienststelle Steuern des Kantons die nötigen Anordnungen,
+wenn die Vorbereitungs- oder Veranlagungsarbeiten in einer Gemeinde oder in einem Veranlagungskreis
 ungenügend sind.
 1
 
@@ -3248,11 +3250,11 @@ werden.
 
 Staatssteuerregister
 
-Das Staatssteuerregister enthält die Ergebnisse der Veranlagung. Eine Ausfertigung ist der kantonalen
-Steuerverwaltung zur Kontrolle zuzustellen.
+Das Staatssteuerregister enthält die Ergebnisse der Veranlagung. Eine Ausfertigung ist der Dienststelle
+Steuern des Kantons zur Kontrolle zuzustellen.
 1
 
-Für jede Steuerperiode setzt die Steuerverwaltung im Anschluss an die durchgeführte Veranlagung und
+Für jede Steuerperiode setzt die Dienststelle Steuern im Anschluss an die durchgeführte Veranlagung und
 unter Bekanntmachung im Kantonsblatt den Zeitpunkt fest, in dem die Gemeinde das Staatssteuerregister zur
 unentgeltlichen öffentlichen Einsichtnahme während 20 Tagen aufzulegen hat.
 2
@@ -3268,12 +3270,12 @@ werden.
 Anzeige- und Einspracherecht
 
 Die Steuerpflichtigen des Kantons Luzern sind berechtigt, der zuständigen Veranlagungsbehörde oder der
-kantonalen Steuerverwaltung zu niedrige Veranlagungen Dritter anzuzeigen. Den anzeigenden Personen
+Dienststelle Steuern des Kantons zu niedrige Veranlagungen Dritter anzuzeigen. Den anzeigenden Personen
 stehen keine Parteirechte zu.
 1
 
-Die Einwohnergemeinde oder die kantonale Steuerverwaltung kann bis spätestens zwei Jahre nach Ablauf
-der Veranlagungsperiode bei der zuständigen Veranlagungsbehörde gegen zu niedrige Veranlagungen
+Die Einwohnergemeinde oder die Dienststelle Steuern des Kantons kann bis spätestens zwei Jahre nach
+Ablauf der Veranlagungsperiode bei der zuständigen Veranlagungsbehörde gegen zu niedrige Veranlagungen
 Einsprache erheben.
 2
 
@@ -3306,7 +3308,7 @@ Voraussetzungen
 
 Gegen den Einspracheentscheid kann die steuerpflichtige Person Verwaltungsgerichtsbeschwerde erheben.
 
-Das Beschwerderecht steht auch der kantonalen Steuerverwaltung zu, wenn sie zuvor gestützt auf § 161
+Das Beschwerderecht steht auch der Dienststelle Steuern des Kantons zu, wenn sie zuvor gestützt auf § 161
 Einsprache erhoben hat.
 2
 
@@ -3318,8 +3320,8 @@ Die Beschwerdefrist beträgt 30 Tage seit Zustellung des Einspracheentscheids.
 
 Verfahren
 
-Die Behörde, deren Entscheid angefochten wird, und die kantonale Steuerverwaltung erhalten Gelegenheit
-zur Vernehmlassung.
+Die Behörde, deren Entscheid angefochten wird, und die Dienststelle Steuern des Kantons erhalten
+Gelegenheit zur Vernehmlassung.
 1
 
 Im Beschwerdeverfahren hat das Verwaltungsgericht die gleichen Befugnisse wie die Veranlagungsbehörde
@@ -3344,18 +3346,18 @@ beschränkt, der Gegenstand der Rückweisung bildet.
 2
 
 Der Beschwerdeentscheid ist der beschwerdeführenden Partei, der Behörde, die den angefochtenen
-Entscheid erlassen hat, und der kantonalen Steuerverwaltung zuzustellen.
+Entscheid erlassen hat, und der Dienststelle Steuern des Kantons zuzustellen.
 3
 
-b. Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht 21a
+b. Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht 21b
 § 167
 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der
-direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 21b können die betroffene Person, die
-kantonale Steuerverwaltung und die Eidgenössische Steuerverwaltung gegen den Entscheid des
+direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 21c können die betroffene Person, die
+Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des
 Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 1
 
-21c
+21d
 
 Im Quellensteuerverfahren steht das Beschwerderecht auch dem Schuldner oder der Schuldnerin der
 steuerbaren Leistung zu.
@@ -3400,8 +3402,8 @@ zehn Jahren nach Eröffnung des Entscheids eingereicht werden.
 
 Revisionsgesuch
 
-Zur Einreichung eines Revisionsgesuches sind die steuerpflichtige Person und die kantonale
-Steuerverwaltung berechtigt.
+Zur Einreichung eines Revisionsgesuches sind die steuerpflichtige Person und die Dienststelle Steuern des
+Kantons berechtigt.
 1
 
 Im Revisionsgesuch sind namentlich der Revisionsgrund und die rechtzeitige Einreichung nachzuweisen
@@ -3496,7 +3498,7 @@ Zuständigkeit
 
 1
 
-Zuständig für die Durchführung des Nachsteuerverfahrens ist die kantonale Steuerverwaltung.
+Zuständig für die Durchführung des Nachsteuerverfahrens ist die Dienststelle Steuern des Kantons.
 
 2
 
@@ -3513,10 +3515,11 @@ Die Eröffnung der Strafverfolgung wegen Steuerhinterziehung oder Steuervergehen
 Einleitung des Nachsteuerverfahrens.
 2
 
-Das Verfahren, das beim Tod der steuerpflichtigen Person noch nicht eingeleitet oder noch nicht
-abgeschlossen ist, wird gegenüber den Erbinnen und Erben eingeleitet oder fortgesetzt.
 3
 
+Das Verfahren, das beim Tod der steuerpflichtigen Person noch nicht eingeleitet oder noch nicht
+
+abgeschlossen ist, wird gegenüber den Erbinnen und Erben eingeleitet oder fortgesetzt.
 § 177
 
 Verwirkung
@@ -3533,7 +3536,7 @@ bezieht.
 
 Untersuchung und Entscheid
 
-Die kantonale Steuerverwaltung oder die mit der Durchführung des Nachsteuerverfahrens betraute
+Die Dienststelle Steuern des Kantons oder die mit der Durchführung des Nachsteuerverfahrens betraute
 Veranlagungsbehörde führt die erforderlichen Untersuchungsmassnahmen durch. Die Vorschriften über die
 ordentliche Veranlagung sind sinngemäss auf das Nachsteuerverfahren anwendbar.
 1
@@ -3565,16 +3568,18 @@ Einkommens- und Vermögensteile bzw. Gewinn- und Kapitalanteile.
 1
 
 Er ist der steuerpflichtigen Person, den am Steuerrechtsverhältnis beteiligten Einwohnergemeinden und der
-kantonalen Steuerverwaltung zuzustellen.
+Dienststelle Steuern des Kantons zuzustellen.
 2
 
 Gegen den Entscheid stehen der steuerpflichtigen Person, den am Steuerrechtsverhältnis beteiligten
-Einwohnergemeinden und der kantonalen Steuerverwaltung das Einsprache- und das Beschwerderecht zu.
+Einwohnergemeinden und der Dienststelle Steuern des Kantons das Einsprache- und das Beschwerderecht
+zu.
 3
 
 8. Inventar
 
 a. Inventarpflicht
+
 § 182
 Nach dem Tod einer steuerpflichtigen Person wird innert zwei Wochen ein amtliches Inventar
 aufgenommen.
@@ -3704,7 +3709,7 @@ Die Staatssteuern werden von der Einwohnergemeinde des Veranlagungsortes zuhande
 bezogen.
 1
 
-Der Regierungsrat kann den Bezug für bestimmte Personenkategorien der kantonalen Steuerverwaltung
+Der Regierungsrat kann den Bezug für bestimmte Personenkategorien der Dienststelle Steuern des Kantons
 übertragen. 22
 2
 
@@ -3746,7 +3751,6 @@ In jedem Falle wird die Steuer fällig
 
 a. am Tag, an dem die steuerpflichtige Person, die das Land dauernd verlassen will, Anstalten zur Ausreise
 trifft,
-
 b. mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister,
 c. im Zeitpunkt, in dem die ausländische steuerpflichtige Person ihren Geschäftsbetrieb oder ihre
 Beteiligung an einem inländischen Geschäftsbetrieb, ihre inländische Betriebsstätte, ihren inländischen
@@ -3950,7 +3954,7 @@ Zeitpunkt der Zahlung an zu einem vom Regierungsrat festgelegten Satz verzinst.
 
 Das Gesuch um Rückerstattung ist innert fünf Jahren nach Ablauf des Kalenderjahres, in dem die Zahlung
 geleistet wurde, bei der Bezugsbehörde einzureichen, welche es mit ihrem Antrag zum Entscheid an die
-kantonale Steuerverwaltung weiterleitet.
+Dienststelle Steuern des Kantons weiterleitet.
 3
 
 Wird das Rückerstattungsgesuch abgewiesen, hat die gesuchstellende Person die Kosten des Verfahrens zu
@@ -3969,8 +3973,8 @@ Gegen den Entscheid kann innert 30 Tagen nach Zustellung schriftlich Einsprache 
 Sicherstellung
 
 Hat die steuerpflichtige Person keinen Wohnsitz in der Schweiz oder erscheint die Bezahlung der von ihr
-geschuldeten Steuer als gefährdet, kann die Bezugsbehörde oder die kantonale Steuerverwaltung auch vor
-der rechtskräftigen Feststellung des Steuerbetrags jederzeit Sicherstellung verlangen. Die
+geschuldeten Steuer als gefährdet, kann die Bezugsbehörde oder die Dienststelle Steuern des Kantons auch
+vor der rechtskräftigen Feststellung des Steuerbetrags jederzeit Sicherstellung verlangen. Die
 Sicherstellungsverfügung gibt den sicherzustellenden Betrag an und ist sofort vollstreckbar. Sie hat im
 Betreibungsverfahren die gleichen Wirkungen wie ein vollstreckbares Gerichtsurteil.
 1
@@ -3999,9 +4003,9 @@ Konkurs ist nicht zulässig.
 
 Löschung im Handelsregister
 
-Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die kantonale
-Steuerverwaltung dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern bezahlt oder
-sichergestellt sind.
+Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des
+Kantons dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt
+sind.
 § 206
 
 Gesetzliches Grundpfandrecht
@@ -4027,7 +4031,7 @@ Sicherstellung der für die Vermittlungstätigkeit an Grundstücken geschuldeten
 
 Vermittelt eine natürliche oder eine juristische Person, die in der Schweiz weder Wohnsitz noch Sitz, noch
 die tatsächliche Verwaltung hat, ein im Kanton gelegenes Grundstück, kann die Bezugsbehörde oder die
-kantonale Steuerverwaltung von einer der Parteien des Veräusserungsgeschäfts, welche die vermittelnde
+Dienststelle Steuern des Kantons von einer der Parteien des Veräusserungsgeschäfts, welche die vermittelnde
 Person beigezogen hat, verlangen, drei Prozent der Kaufsumme als Sicherheit des für die
 Vermittlungstätigkeit geschuldeten Steuerbetrags zu hinterlegen.
 
@@ -4039,9 +4043,9 @@ a. Tatbestand
 § 208
 Wer einer Pflicht, die ihr oder ihm nach den Vorschriften dieses Gesetzes oder nach einer aufgrund dieses
 Gesetzes getroffenen Anordnung obliegt, trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt,
-insbesondere
 1
 
+insbesondere
 a.
 
 die Steuererklärung oder die dazu verlangten Beilagen nicht einreicht,
@@ -4069,7 +4073,7 @@ ohne juristische Persönlichkeit gelten die Absätze 1–3 sinngemäss.
 
 b. Verfahren
 § 209
-Bussen können von der Veranlagungsbehörde, von der kantonalen Steuerverwaltung und von der
+Bussen können von der Veranlagungsbehörde, von der Dienststelle Steuern des Kantons und von der
 Beschwerdeinstanz ausgesprochen werden. Die Verfahrenskosten können der gebüssten Person auferlegt
 werden.
 1
@@ -4084,13 +4088,14 @@ erhoben werden.
 
 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der
 direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die
-kantonale Steuerverwaltung und die Eidgenössische Steuerverwaltung gegen den Entscheid des
+Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des
 Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 4
 
 24a
 
 c. Verjährung und Bezug
+
 § 210
 Die Strafverfolgung verjährt zwei Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die
 Verfahrenspflichten verletzt wurden.
@@ -4218,8 +4223,8 @@ c. Verfahren
 
 Zuständigkeit
 
-Zuständig für die Durchführung der Strafverfahren wegen Steuerhinterziehung ist die kantonale
-Steuerverwaltung.
+Zuständig für die Durchführung der Strafverfahren wegen Steuerhinterziehung ist die Dienststelle Steuern
+des Kantons.
 1
 
 2
@@ -4242,7 +4247,7 @@ Die Einleitung wird der betroffenen Person schriftlich eröffnet.
 
 Untersuchung
 
-Die kantonale Steuerverwaltung oder die mit der Durchführung des Strafverfahrens betraute
+Die Dienststelle Steuern des Kantons oder die mit der Durchführung des Strafverfahrens betraute
 Veranlagungsbehörde führt die erforderlichen Untersuchungen durch. Es stehen ihr die Befugnisse der
 Veranlagungsbehörde im Veranlagungsverfahren zu. Sie ist ausserdem zur Zeugeneinvernahme berechtigt.
 Der angeschuldigten Person wird das rechtliche Gehör gewährt. Sie kann verlangen, dass sie zur Tat
@@ -4255,9 +4260,9 @@ Die §§ 144–150 über die Vorlage der Beweismittel und die Auskunftspflicht s
 
 Besteht der begründete Verdacht, dass schwere Steuerwiderhandlungen begangen wurden oder dass zu
 solchen angestiftet oder dabei Hilfe geleistet wurde, kann die Vorsteherin oder der Vorsteher des
-Finanzdepartementes die kantonale Steuerverwaltung ermächtigen, Schriftproben anzuordnen, Akten und
-Gegenstände herauszuverlangen und zu beschlagnahmen sowie Hausdurchsuchungen durchzuführen. Die
-kantonale Steuerverwaltung kann dazu die Polizei beiziehen.
+Finanzdepartementes die Dienststelle Steuern des Kantons ermächtigen, Schriftproben anzuordnen, Akten
+und Gegenstände herauszuverlangen und zu beschlagnahmen sowie Hausdurchsuchungen durchzuführen.
+Die Dienststelle Steuern des Kantons kann dazu die Polizei beiziehen.
 3
 
 Gegen eine Beschlagnahme oder eine Hausdurchsuchung kann innert 30 Tagen Beschwerde beim
@@ -4294,7 +4299,7 @@ erhoben werden.
 
 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der
 direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die
-kantonale Steuerverwaltung und die Eidgenössische Steuerverwaltung gegen den Entscheid des
+Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des
 Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 3
 
@@ -4322,6 +4327,7 @@ ursprünglichen Dauer verlängert werden.
 
 e. Bezug
 § 224
+
 1
 
 Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden nach den §§ 18 9 ff. bezogen.
@@ -4397,7 +4403,6 @@ kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben werden.
 B. Personalsteuer
 
 I. Steuerpflicht
-
 § 230
 
 Allgemeine Voraussetzungen
@@ -4507,11 +4512,12 @@ Ist eine Person in mehreren Gemeinden steuerpflichtig, hat unter diesen eine Ste
 erfolgen. Der Regierungsrat erlässt die entsprechenden Bestimmungen.
 1
 
-Gegen den Entscheid über die Steuerausscheidung steht der steuerpflichtigen Person sowie den am
-Steuerrechtsverhältnis beteiligten Einwohnergemeinden das Einspracherecht zu. Die Einsprachefrist beträgt
-30 Tage.
 2
 
+Gegen den Entscheid über die Steuerausscheidung steht der steuerpflichtigen Person sowie den am
+
+Steuerrechtsverhältnis beteiligten Einwohnergemeinden das Einspracherecht zu. Die Einsprachefrist beträgt
+30 Tage.
 § 240
 1
 
@@ -4675,7 +4681,6 @@ III. Übergangsbestimmungen
 Das neue Recht findet erstmals Anwendung auf die im Kalenderjahr 2001 zu Ende gehende Steuerperiode.
 Veranlagung und Bezug von Steuerforderungen der Kalenderjahre bis und mit 2000 werden nach altem
 Recht vorgenommen. Vorbehalten bleiben die nachstehenden Bestimmungen.
-
 Zwischentitel 41a
 §§ 251 und 252 41a
 
@@ -4764,9 +4769,11 @@ Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im 
 besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 3
 
-Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird die Gewinnsteuer für dieses
-Geschäftsjahr nach neuem Recht festgesetzt.
 4
+
+Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird die Gewinnsteuer für dieses
+
+Geschäftsjahr nach neuem Recht festgesetzt.
 
 IV. Direkte Bundessteuer
 § 260
@@ -4832,9 +4839,13 @@ gefasst.
 19a Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 20 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 21 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
-21a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
-21b SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-21c Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+21a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 114–117, 119, 120, 122, 124–
+127, 131, 133, 134, 150, 158–161, 164–167, 170, 175, 178, 181, 189, 202, 203, 205, 207, 209, 218, 220 und 222 die Bezeichnungen
+«kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
+21b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+21c SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+21d Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 22 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 22a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 22b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
@@ -4853,11 +4864,11 @@ gefasst.
 26 G XIII 243 (SRL Nr. 620)
 27 G XI 117 (SRL Nr. 186)
 28 Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss §
+
 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung
 veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen
 verzichtet.
 29 SRL Nr. 200
-
 30 SRL Nr. 300
 31 SRL Nr. 630
 32 SRL Nr. 645
