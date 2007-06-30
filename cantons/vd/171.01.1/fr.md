@@ -1,213 +1,94 @@
 ---
 jurisdiction: "VD"
 number: "171.01.1"
-title: "RÈGLEMENT d'application de la loi du 3 février 1998 sur le Grand Conseil"
+title: "RÈGLEMENT d'application de la loi du 8 mai 2007 sur le Grand Conseil"
 lang: "fr"
-version: "1999-03-10"
-source: "https://www.lexfind.ch/tolv/115536/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/115576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21159"
 format: "pdf"
 ---
 
-171.01.1
+Adopté le 29.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.07.2007 (en vigueur)
+
 RÈGLEMENT
-d'application de la loi du 3 février 1998 sur le Grand Conseil
+d'application de la loi du 8 mai 2007 sur le Grand Conseil
 (RLGC)
-du 10 mars 1999 (état: 01.04.2004)
+
+171.01.1
+
+du 29 mai 2007
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 182 de la loi du 3 février 1998 sur le Grand Conseil A
-vu le projet du Bureau du Grand Conseil
+vu le projet de l'Extracomopar du 30 juillet 2005 (Commission extraparlemen-taire de modernisation du parlement)
+vu l'article 165 de la loi du 8 mai 2007 sur le Grand Conseil A
+arrête
 
-SECTION I
 Art. 1
-
-DISPOSITIONS GÉNÉRALES
-Champ d'application
-
 1
 
-Le présent règlement d'application fixe dans les détails les règles d'organisation
-et de fonctionnement du Grand Conseil, le statut des députés, la procédure de ses
-délibérations et toutes questions utiles à la bonne marche de l'autorité législative.
+Le présent règlement d'application fixe dans le détail les règles d'organisation et de fonctionnement du Grand Conseil
+ainsi que toutes les questions pour lesquelles les dispositions générales de la loi Anécessitent des dispositions d'application.
 Art. 2
-
-Egalité
-
 1
 
-Les substantifs figurant dans le règlement et se rapportant à des personnes englobent indifféremment les femmes et les hommes.
-
-SECTION II
+Toute désignation de personne, de statut ou de fonction dans le présent règlement vise indifféremment un homme ou une
+femme.
 Art. 3
+(art. 8 de la loi)
 1
-
-INTÉRÊTS
-Indication des intérêts (art. 8 LGC)
-
-Chaque député indique ses intérêts conformément à la loi sur le Grand Conseil. A
-
-2
-
-Les députés sont tenus d'annoncer les fonctions qu'ils exercent au sein d'organes
-de direction et de surveillance de fondations, de sociétés ou d'établissements importants, suisses ou étrangers, de droit privé ou de droit public. Est notamment
-considérée comme importante toute entité occupant plus de dix personnes ou ayant
-un chiffre d'affaires annuel supérieur à 500'000 francs.
+Est notamment considérée comme importante, au sens de l'article 8 de la loi sur le Grand Conseil (ci-après : LGC) A, toute
+entité occupant plus de dix personnes ou ayant un chiffre d'affaires annuel supérieur à 500'000 francs.
 Art. 4
-
+(art. 9 de la loi)
 1
+Le Secrétariat général du Grand Conseil est chargé, au début de la législature, puis, chaque année au mois de juillet,
+d'interpeller les députés et de leur fixer un délai pour établir les liens d'intérêts que la loi Aleur prescrit de signaler.
+2
 
-Mesures prises par le Bureau (art. 9 LGC)
+Les liens d'intérêts des députés sont publiés sur le site Internet du Canton de Vaud.
 
-Le Bureau veille au respect de l'obligation de signaler les liens d'intérêt. Il peut
-sommer un député d'inscrire les indications requises après l'avoir entendu; si ce
-
-171.01.1
-
-R. d'applic. LGC
-
-dernier ne s'exécute pas dans le délai fixé, le Bureau procède d'office à l'inscription. Mention en est faite au registre.
 Art. 5
-
-Modifications en cours de législature
-
+(art. 9 de la loi)
 1
-
-Au début de la session ordinaire de mai, le président nouvellement élu rappelle
-aux députés l'obligation de signaler les modifications intervenues durant l'année
-précédente; il fixe aux députés un délai jusqu'à la fin de la session pour porter au
-registre les changements nécessaires.
+Le Bureau veille au respect de l'obligation de signaler les liens d'intérêts. Il peut sommer un député d'inscrire les
+indications requises; si ce dernier ne s'exécute pas dans le délai fixé, le Bureau procède d'office à l'inscription. Mention en
+est faite au registre.
 Art. 6
-
-Obligation de signaler les intérêts durant les débats (art. 9 LGC)
-
+(art. 9 de la loi)
 1
-
-Chaque député est tenu, au cours des débats ou des séances de commission auxquels il participe, de signaler ses intérêts personnels et directs avant de s'exprimer
-sur un sujet en rapport avec lesdits intérêts.
-
+Chaque député est tenu, au cours des débats ou des séances de commission auxquelles il participe, de signaler ses intérêts
+et liens personnels et directs avant de s'exprimer sur un sujet en rapport avec lesdits intérêts ou liens.
 2
 
-Le président de séance ou le Bureau du Grand Conseil veille dans la mesure du
-possible au respect de cette obligation.
-
-SECTION III
+Le président de séance ou le Bureau du Grand Conseil veille au respect de cette obligation et, le cas échéant, mentionne
+lui-même ces intérêts et liens, une fois que le député concerné a terminé son intervention.
 Art. 7
-
-FIN DE MANDAT
-Fin du mandat de député (art. 13 LGC)
-
+(art. 10 de la loi)
 1
+Lorsqu'un député se voit refuser des informations par le Conseil d'Etat et ses services, le refus est notifié par écrit.
+2
 
-Lorsqu'un député quitte le Grand Conseil, il restitue tous documents et objets qui
-lui ont été remis en prêt.
+Dans les vingt jours suivant réception de la décision de refus, le député peut saisir, par requête écrite, le Bureau du Grand
+Conseil.
+3
 
-SECTION IV
+Le Bureau se détermine sur la base des documents auxquels il a eu accès et des règles fixées par la loi Apour rendre une
+décision écrite définitive et non susceptible de recours.
 Art. 8
-
-INDEMNITÉS
-Indemnités pour les séances de commissions se déroulant pendant les sessions du Grand Conseil (art. 17 LGC)
-
+(art. 12 de la loi)
 1
-
-Si une commission se réunit un jour de séance du Grand Conseil, mais hors des
-heures de séances, les députés y participant reçoivent une indemnité en fonction de
-la durée de la séance de la commission; si nécessaire, une collation leur est servie.
-Art. 9
-
-Indemnités pour les rapporteurs de majorité et de minorité des
-commissions (art. 18 LGC)
-
-1
-
-Les rapporteurs de majorité et de minorité des commissions reçoivent, pour la rédaction de leur rapport, une indemnité équivalente.
-Art. 10
-
-1
-
-Indemnités des rapporteurs des sous-commissions de finances et
-de gestion (art. 18 LGC)
-
-Les rédacteurs des rapports des sous-commissions obtiennent une rémunération
-proportionnelle au temps consacré à la rédaction du rapport, mais au maximum 3
-jours par rapport; l'indemnité correspond à celle versée pour une journée de présence au Grand Conseil.
-
-171.01.1
-
-Parlement
-
-SECTION V
-Art. 11
-
-INDEMNITÉS AUX GROUPES PARLEMENTAIRES
-Versement des indemnités aux groupes politiques (art. 19 LGC)
-
-1
-
-Les indemnités aux groupes politiques prévues par la loi A sont versées une fois
-par année, pour la période du 1er mai au 30 avril, au mois de juin.
-
-SECTION VI
-Art. 12
-
-SECRÉTAIRE DU GRAND CONSEIL
-Procédure de désignation du secrétaire du Grand Conseil (art.
-30 LGC)
-
-1
-Le secrétaire du Grand Conseil est désigné lors de la session ordinaire d'automne
-suivant son renouvellement intégral. Le secrétaire est désigné pour une période de
-quatre ans commençant le 1er janvier suivant.
+Sous réserve des règles s'appliquant aux commissions de surveillance ou d'enquête et des dispositions pénales, sont
+compétents en cas de violation du secret de fonction :
+– le Bureau, si la violation du secret de fonction a été accomplie par un député;
+– le président de la commission, si la violation du secret de fonction a été accomplie par un membre d'une
+commission.
 2
 
-En vue de cette désignation, le Bureau décide, si nécessaire par vote à la majorité,
-de la procédure préalable. Il peut procéder par voie d'annonce publiée dans la
-Feuille des avis officiels, par voie d'appel, ou par toute autre procédure qu'il juge
-appropriée.
-3
-
-Dix jours avant la session d'automne au plus tard, le Bureau élargi établit ses recommandations à l'intention du Grand Conseil.
-Art. 13
-
-Titre (art. 31 LGC)
-
-1
-
-Le secrétaire du Grand Conseil porte le titre de Secrétaire général du Grand Conseil.
-Art. 14
-
-Huissiers (art. 38 LGC)
-
-1
-
-Après consultation du Conseil d'Etat, le Bureau du Grand Conseil désigne les
-huissiers.
-
-2
-
-Lorsque le Grand Conseil engage ses propres huissiers, ces derniers sont rattachés
-au Secrétariat du Grand Conseil.
-
-SECTION VII
-Art. 15
-
-NOMINATION, TRAVAUX, RAPPORTS ET COMMUNICATIONS
-DES COMMISSIONS
-
-Désignation des membres des commissions ordinaires (art. 22
-litt. e, 47 et 149 LGC)
-
-1
-
-Les membres des commissions ordinaires sont désignés par le Bureau, sur la base
-des propositions des groupes politiques.
-
-2
-
-Le nombre de membres d'une commission dépend de la décision du Bureau, qui
-prend notamment en compte l'importance du sujet abordé et les requêtes préalables
-des groupes politiques.
+Le Bureau est chargé, en collaboration avec le Secrétariat général du Grand Conseil, d'instruire les faits et de déterminer,
+si cela est possible, qui est l'auteur de la violation du secret de fonction, sur la base d'un rapport préalable établi par le
+président et un membre désigné par le Bureau.
 
 171.01.1
 
@@ -215,358 +96,804 @@ R. d'applic. LGC
 
 3
 
-Lors de la désignation des commissions, le Bureau veille à une représentation
-équitable des groupes politiques au sein des commissions.
-Art. 16
-
-Déroulement des débats au sein des commissions (art. 49 LGC)
-
-1
-
-Le président de la commission dirige les débats et, sur la base des requêtes appuyées par une majorité de ses collègues, prend toute mesure utile afin que les débats de la commission traitent de manière exhaustive le sujet débattu.
-
-2
-
-Même si une majorité des membres de la commission propose de ne pas entrer en
-matière, la commission a l'obligation de débattre des dispositions soumises à son
-examen et de proposer ses déterminations au Grand Conseil.
-Art. 17
-
-Rapports des commissions (art. 50 LGC)
-
-1
-
-Le président de la commission établit, à la fin des travaux, un rapport écrit qui est
-transmis au Secrétariat du Grand Conseil. Ce rapport contient un descriptif des travaux de la commission et reflète sa position.
-Art. 18
-
-Rapport de minorité (art. 50 LGC)
-
-1
-
-Si un ou des membres de la commission l'estiment nécessaire, ils établissent un
-rapport de minorité dans lequel ils exposent les raisons de leur désaccord avec la
-majorité.
-2
-
-Le rapport de minorité est, comme le rapport de majorité, distribué à tous les députés cinq jours avant les débats portant sur le sujet.
-
-3
-
-Si tel n'est pas le cas, les débats sont maintenus à la date initialement prévue et le
-texte ne valant pas rapport de minorité est considéré comme une simple prise de
-position.
-Art. 19
-
-Délai pour les rapports des commissions (art. 50 LGC)
-
-1
-
-Si le rapport de majorité n'est pas remis aux députés cinq jours avant les débats,
-il n'est pas fait application de l'article 18, al. 2. Dans cette hypothèse, le Bureau
-peut autoriser la lecture des rapports devant le Grand Conseil.
-Art. 20
-
-Rapport de la Commission de gestion relatif à la gestion de l'année précédente (art. 62 LGC)
-
-1
-
-Le rapport annuel de la Commission de gestion relatif à la gestion de l'année précédente est, en règle générale, porté à l'ordre du jour de la session de septembre,
-en tenant compte des délais fixés par l'article 63 LGC A.
-
-2
-
-Toutefois, lors de la première année de la législature, le rapport annuel est porté
-à l'ordre du jour de la session de novembre.
-
-3
-
-S'agissant des réponses aux observations refusées, le Conseil d'Etat présente un
-rapport circonstancié pour la session de mai de l'année qui suit.
-
-171.01.1
-
-Parlement
-
-Art. 21
-
-Communications et informations de la Commission des finances
-au Grand Conseil (art. 68 LGC)
-
-1
-
-La Commission des finances informe régulièrement, soit au moins tous les trois
-mois, le Grand Conseil de toutes les décisions qu'elle a prises.
-2
-
-Son rapport est écrit; il est distribué à tous les députés et ne donne pas lieu à discussion.
-Art. 22
-
-(art. 68 et 167 LGC)
-
-1
-
-La Commission des finances doit informer les députés des décisions politiques
-importantes, ayant force exécutoire, qu'elle a prises. Elle transmet simultanément
-le texte de sa communication au Conseil d'Etat. Pour une diffusion publique subséquente, les services du Bureau d'information et de communication de l'Etat sont
-à sa disposition.
-Art. 23
-
-Rapport des commissions spécialisées (art. 86 LGC)
-
-1
-
-Les commissions spécialisées adressent leur rapport annuel d'activité au Grand
-Conseil en principe pour la session ordinaire de printemps.
-
-SECTION VIII
-Art. 24
-
-COMMISSION D'ENQUÊTE PARLEMENTAIRE
-
-Débats de la commission d'enquête parlementaire (art. 99 LGC)
-
-1
-
-Les membres de la commission d'enquête sont tenus au secret de fonction en ce
-qui concerne les documents secrets et confidentiels qui ont été produits et les déclarations qui étaient soumises au secret de fonction en vertu de l'article 11.
-2
-
-Si cinq députés au moins en font la demande écrite ou s'il a connaissance d'indices
-sérieux de violation du secret de fonction, le Bureau constate une éventuelle violation du secret de fonction. Il entend le député soupçonné d'avoir enfreint le secret
-de fonction et, par décision prise à la majorité, peut décider de le suspendre à titre
-immédiat; le Bureau nomme, en remplacement du député suspendu et sur proposition du groupe politique auquel il appartient, un membre remplaçant au sein de la
-commission d'enquête, jusqu'à ce que le Grand Conseil se soit prononcé en application de l'article 103 al. 2 LGC A.
-
-SECTION IX
-Art. 25
-1
-
-DÉROULEMENT DES SÉANCES ET ORGANISATION PARLEMENTAIRE
-Horaire des séances (art. 106 LGC)
-
-Les séances du matin commencent à 10 heures et s'achèvent à 12 heures; celles
-de l'après-midi se déroulent de 14 heures à 17 heures. Le Grand Conseil peut, par
-décision prise à la majorité, modifier exceptionnellement l'horaire de l'une ou
-l'autre des séances.
-
-171.01.1
-Art. 26
-
-R. d'applic. LGC
-
-Demande de modification de l'ordre du jour (art. 107 LGC)
-
-1
-
-Si une demande de modification de l'ordre du jour est déposée, le président la soumet en premier lieu à l'assemblée, au début de la séance.
-2
-
-Dans la mesure du possible, le président en informe le Conseil d'Etat dès qu'il a
-été saisi de la demande de modification.
-3
-
-L'article 25 litt. d LGC A est réservé.
-
-Art. 27
-
-Droit à la parole des rapporteurs de minorité (art. 112 LGC)
-
-1
-
-Lors des débats, le rapporteur de minorité peut s'exprimer directement après le
-rapporteur de majorité et, comme ce dernier, prendre la parole autant de fois qu'il
-la sollicite.
-Art. 28
-
-Texte soumis au vote (art. 119 et 125 LGC)
-
-1
-
-En premier débat et sous réserve d'une décision contraire de l'assemblée, le président soumet aux députés le texte du projet de loi ou de décret dans la version admise par le Conseil d'Etat.
-2
-
-En deuxième débat et sous réserve d'une décision contraire de l'assemblée, les députés se prononcent sur les projets de lois dans leur version adoptée en premier débat.
-Art. 29
-
-(art. 120 et 121 LGC)
-
-1
-
-Après le dépôt d'un amendement, le débat ne porte que sur cet amendement, le
-cas échéant sur un ou des sous-amendements. Le débat général sur l'article, voire
-sur d'autres amendements, n'est repris qu'après le vote sur l'amendement.
-Art. 30
-
-Heure des questions (art. 135 LGC)
-
-1
-Les questions sont classées dans un ordre permettant qu'il y soit répondu département par département.
-
-Art. 31
-
-Rédaction succincte des questions (art. 136 LGC)
-
-1
-
-Par rédaction succincte, on entend un texte ne dépassant pas mille signes typographiques.
-2
-
-Le Bureau veille au respect de la concision et le président, en cas d'abus, le rappelle au député.
-3
-
-Avant lecture, le texte des questions est tenu à la disposition des députés au Secrétariat du Grand Conseil.
-
-171.01.1
-
-Parlement
-
-Art. 32
-
-Forme des interpellations (art. 142 LGC)
-
-1
-
-L'interpellation au Conseil d'Etat est motivée. Son texte est déposé auprès du président du Grand Conseil; ce n'est qu'une fois que le texte est en possession du président que l'interpellation est portée à l'ordre du jour de la prochaine séance.
-
-2
-
-Le texte de l'interpellation est distribué aux députés préalablement au développement de celle-ci. Le développement consiste généralement en une évocation des
-questions mentionnées dans l'interpellation ou en une lecture du texte, essentiellement lorsque l'interpellateur souhaite qu'un délai particulier soit fixé au Conseil
-d'Etat pour sa réponse.
-Art. 33
-
-Résolution (art. 157 LGC)
-
-1
-
-Dès qu'il a reçu une résolution, le président la porte à l'ordre du jour d'une prochaine séance et en tient le texte à la disposition des députés.
-
-2
-
-Les résolutions proposées à l'assemblée par un député ne peuvent être modifiées
-que par leur auteur jusqu'au vote du Grand Conseil; si, sur le même sujet, un député
-souhaite proposer un autre texte que celui initialement présenté, les deux textes de
-résolution sont en premier lieu opposés; le président soumet ensuite à l'assemblée
-celui des deux textes qui a été préféré lors du premier vote.
-Art. 34
-
-Délai fixé pour l'envoi des documents émanant du Conseil
-d'Etat (art. 161 LGC)
-
-1
-
-Sauf cas exceptionnels et urgents, les projets de lois et de décrets, ainsi que les
-rapports ou tout autre document analogue émanant du Conseil d'Etat sont remis
-aux députés au moins un mois avant l'ouverture de la session au cours de laquelle
-ils sont examinés; de plus, réserve faite des cas exceptionnels et urgents, ils doivent
-être remis aux membres des commissions qui rapporteront sur le sujet au moins
-cinq jours avant la date de la séance de la commission.
-Art. 35
-
-Médias (art. 163 LGC)
-
-1
-
-Les médias sont autorisés à assister aux débats du Grand Conseil. Un certain nombre de places sont réservées à l'intention des représentants accrédités dans l'hémicycle et au premier rang de la tribune du public.
-2
-
-Le Bureau édicte les règles d'accréditation des représentants des médias. Il est
-compétent pour délivrer et retirer les accréditations.
-Art. 36
-
-1
-
-Prises de son et prises de vues lors des débats (art. 163 al. 3
-LGC)
-
-Les prises de vues et de son sont en principe autorisées. Le Bureau est chargé de
-l'élaboration des règles qui déterminent le mode d'activité des diffuseurs de son ou
-d'images.
-
-171.01.1
-
-R. d'applic. LGC
-
-2
-
-Les prises de vue et de son ne sont notamment pas autorisées pendant la lecture
-et le scrutin relatifs à une demande de grâce. Le Bureau du Grand Conseil s'assure
-que les personnes effectuant les prises de son et les prises de vues se conforment à
-cette obligation.
-
-SECTION X
-Art. 37
-
-BULLETIN DU GRAND CONSEIL
-Bulletin des séances (art. 169 LGC)
-
-1
-
-Le Bulletin du Grand Conseil est publié par le Secrétariat du Grand Conseil, sous
-le contrôle de la Chancellerie d'Etat.
-
-2
-
-Chaque orateur reçoit, après les débats, le texte dactylographié de son intervention. Le Secrétariat lui fixe un délai dès réception de la proposition de texte, pour
-y apporter par écrit d'éventuelles modifications ayant uniquement trait à la forme.
-
-3
-S'il existe un doute quant à la nature des modifications demandées par l'orateur,
-le Secrétariat soumet les modifications au Bureau.
+Si la violation du secret de fonction a été commise par un député, le Bureau détermine, sur la base d'un préavis du
+président et d'un de ses membres, quelles suites doivent y être données.
 4
 
-Si l'orateur concerné n'a pas réagi dans le délai fixé, il est présumé avoir accepté
-la teneur du texte qui lui a été proposé.
-5
-
-Le Bulletin du Grand Conseil est transmis aux députés.
-
-SECTION XI
-Art. 38
-
-ELECTIONS JUDICIAIRES
-Procédure préalable (art. 175 LGC)
-
+Si la violation du secret de fonction a été commise par un membre d'une commission, le Bureau détermine, sur la base
+d'un préavis de la commission, quelles suites doivent y être données.
+Art. 9
+(art. 13 de la loi)
 1
-
-Dans les trois mois précédant les élections générales du Grand Conseil, le Bureau
-prend contact avec les juges cantonaux et les juges administratifs, afin de savoir
-s'ils se représentent ou s'ils désirent quitter leurs fonctions. Les juges font connaître
-leur détermination dans un délai échéant au 15 mars suivant.
-
+Les notes de séance des commissions sont remises aux membres des commissions, à leurs remplaçants, au Secrétariat
+général du Grand Conseil, aux représentants des autorités cantonales ayant participé à la séance et aux auteurs d'un objet.
+Art. 10
+(art. 15 de la loi)
+1
+Les députés sont tenus de respecter le secret de fonction même après la fin de leur mandat.
+Art. 11
+(art. 15 de la loi)
+1
+Lorsqu'un député renonce à son mandat en cours de législature, il est invité à restituer tous documents et objets qui lui ont
+été remis en prêt.
+Art. 12
+(art. 16 de la loi)
+1
+Le projet de décret fixant les indemnités pour la législature suivante doit être adopté, par le Bureau du Grand Conseil,
+avant le 1er septembre de l'année précédant le renouvellement des autorités cantonales.
+Art. 13
+(art. 17 de la loi)
+1
+Pour bénéficier de la prise en charge de leurs frais de logement et de repas, les députés doivent remplir une des conditions
+suivantes :
+– se trouver, pour leur activité parlementaire, deux jours consécutifs hors du Canton de Vaud;
+– participer à des séances de commission deux jours consécutivement à un endroit spécifique.
 2
 
-Si un juge ne se représente pas, une élection complémentaire est organisée selon
-la procédure décrite à l'article 176 de la LGC A.
-Art. 39
+Le département en charge du dossier assume les frais de repas ou de logement pour les membres d'une commission
+siégeant plus d'une demi-journée.
+3
 
+Au surplus, pour les cas exceptionnels tels que les délégations dûment reconnues par le Bureau, les députés participant à
+de telles séances établissent des notes de frais, accompagnées de justificatifs, qui sont transmis au Secrétariat général du
+Grand Conseil; le Bureau en est informé.
+Art. 14
+(art. 17 de la loi)
 1
+Sous réserve des dispositions particulières du décret fixant le montant des indemnités versées aux membres du Grand
+Conseil A, les rapporteurs de majorité et de minorité des commissions reçoivent une indemnité pour la rédaction de leur
+rapport.
+2
 
-Liste des candidats (art. 175, 176 et 177 LGC)
-
-Les députés reçoivent, au plus tard le jour des élections judiciaires, la liste des
-candidats. Les députés reçoivent également de la part du Secrétariat du Grand Conseil le curriculum vitae des candidats à l'élection au Tribunal cantonal et au Tribunal administratif.
+En règle générale, si le nombre de séances donnant lieu à la rédaction d'un rapport n'excède pas trois demi-journées, les
+rapporteurs ne reçoivent pas d'indemnité supplémentaire; en revanche, si les travaux de la commission excèdent trois
+demi-journées, le Bureau détermine le montant d'une éventuelle indemnité supplémentaire.
+Art. 15
+(art. 17 de la loi)
+1
+Les rédacteurs des rapports des sous-commissions départementales des Commissions des finances et de gestion obtiennent
+une rémunération proportionnelle au temps consacré à la rédaction du rapport, mais au maximum trois jours par rapport;
+l'indemnité correspond à celle versée pour une journée de présence au Grand Conseil.
+Art. 16
+(art. 17 de la loi)
+1
+Pour les indemnités spéciales, les cas particuliers sont réservés et laissés à la libre appréciation du Bureau.
+Art. 17
+(art. 18 de la loi)
+1
+Aucune indemnité n'est due au député qui n'a pas signé la liste de présence ou qui, présent au début de la séance, n'a pas
+répondu lors d'une vérification de la salle. Le Bureau tranche les cas litigieux après avoir entendu la personne concernée;
+ses décisions sont définitives.
+Art. 18
+(art. 20 de la loi)
+1
+Les indemnités aux groupes politiques prévues par la loi Asont versées une fois par année, pour la période du 1er juillet
+au 30 juin, au mois de septembre.
+Art. 19
+(art. 21 et 22 de la loi)
+1
+Au terme de son mandat, le président sortant de charge, réputé démissionnaire du Bureau, est remplacé par un membre de
+son groupe, élu par le Grand Conseil.
 
 171.01.1
 
 Parlement
+2
 
-SECTION XII
+En cas d'absence prolongée d'un membre du Bureau, le groupe politique dont il est issu peut proposer un remplaçant pour
+la durée de l'absence.
+Art. 20
+(art. 23 de la loi)
+1
+Les tâches du Bureau sont les suivantes :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+l.
+
+veiller à la régularité des travaux du Grand Conseil et de ses commissions ;
+contrôler l'état de la salle et vérifier les scrutins et votes ;
+contrôler la liste de présence et le décompte des indemnités dues aux députés ;
+contrôler les absences des députés ainsi que la fin de leurs mandats, et veiller, le cas échéant, à la mise en
+oeuvre d'une élection complémentaire ;
+constituer les commissions extraordinaires, sur la base des propositions des groupes politiques ;
+pourvoir aux remplacements au sein des commissions et délégations, sous la réserve de l'article 33 du présent
+règlement, sur proposition des groupes politiques ;
+contrôler que les rapports des commissions parlementaires sont établis dans des délais raisonnables et prendre,
+en cas de retard, toutes mesures utiles ;
+adopter le projet de budget du Grand Conseil qui lui est soumis par le Secrétariat général ;
+décider des dépenses ou les autoriser, dans les limites du budget du Grand Conseil ;
+faire rapport au Grand Conseil sur les demandes de levées d'immunité parlementaire de députés ;
+adopter, le cas échéant, un règlement interne fixant son organisation et déléguant certaines tâches à une
+délégation du Bureau ou à certains de ses membres ;
+exécuter les autres tâches que lui attribuent la loi Aou le Grand Conseil, ou qui ne relèvent pas expressément
+d'un autre organe du Grand Conseil.
+
+Art. 21
+(art. 25 de la loi)
+1
+Outre ses séances régulières, le Bureau, dans un but de coordination, de consultation ou d'information, invite
+régulièrement et notamment :
+– les présidents des groupes politiques;
+– les présidents des commissions de surveillance et des commissions thématiques;
+– le Conseil d'Etat.
+Art. 22
+(art. 25 de la loi)
+1
+Le Bureau arrête la procédure de ses délibérations. En cas d'égalité des voix, celle du président est prépondérante.
+Art. 23
+(art. 26 de la loi)
+1
+Le président du Grand Conseil, outre les obligations fixées par la loi :
+a.
+b.
+
+peut faire contrôler le nombre de députés présents par un appel nominal ;
+reçoit toutes les communications officielles adressées au Grand Conseil et signe les pièces officielles.
+
+Art. 24
+(art. 28 de la loi)
+1
+Le Secrétariat général du Grand Conseil veille notamment à tenir à jour :
+a. l'état nominatif des députés, le tableau de leur présence, et de leur indemnisation;
+b. le registre des intérêts des députés;
+c. les données publiques concernant les députés (registres, site Internet, etc.);
+d. le tableau des objets à soumettre au Grand Conseil;
+e. d'entente avec le Conseil d'Etat, des tableaux de planification des objets, qui sont régulièrement soumis au
+Bureau;
+f. en collaboration avec les services de l'Etat, la comptabilité du Grand Conseil, et, trimestriellement, informe le
+Bureau de l'utilisation du budget.
+2
+
+Il a également pour tâches de :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+
+rédiger, imprimer et diffuser le Bulletin du Grand Conseil (art. 148 à 150 LGC A) ;
+établir un procès-verbal des décisions du Grand Conseil (art. 151 LGC), le jour de la séance et le rendre
+accessible aux députés dès le lendemain ;
+convoquer les séances de commissions, sur demande des premiers membres ou présidents désignés ;
+établir les notes des séances des commissions dont il a la charge et les transmettre aux présidents de celles-ci ;
+fournir aux députés, aux commissaires et aux groupes parlementaires la documentation et toutes les
+informations nécessaires à l'exercice de leur mandat ;
+classer les actes législatifs et toutes les autres pièces ;
+gérer et conserver les archives du Grand Conseil, de ses organes et commissions ;
+exercer toutes tâches relevant du fonctionnement administratif du parlement qui ne seraient pas attribuées par la
+loi ou le règlement.
+
+171.01.1
+
+R. d'applic. LGC
+
+Art. 25
+(art. 30 de la loi)
+1
+En vue de la désignation du secrétaire général du Grand Conseil, le Bureau décide de la procédure préalable. Il peut
+procéder par voie d'annonce publiée dans la Feuille des avis officiels, par voie d'appel ou par toute autre procédure qu'il
+juge appropriée.
+2
+
+Au plus tard quinze jours avant la date de l'élection, le Bureau établit ses recommandations à l'intention du Grand Conseil.
+
+Art. 26
+(art. 30 de la loi)
+1
+Indépendamment des tâches incombant au Secrétariat général du Grand Conseil, le secrétaire général dirige le service du
+parlement et rend compte, régulièrement, au président de la gestion du service; il participe notamment à un entretien
+d'appréciation annuel mené par le président et un membre du Bureau.
+Art. 27
+(art. 31 de la loi)
+1
+Lorsque la candidature du secrétaire général en fonction n'est pas retenue, les rapports de travail cessent au 31 décembre
+de l'année en cours, dans la mesure où aucun poste comparable et approprié à ses aptitudes ne peut lui être proposé dans la
+fonction publique cantonale. Une indemnité correspondant au moins à quatre mois de traitement lui est versée. Sont
+réservées les dispositions plus favorables concernant les chefs de service pour la résiliation des rapports de travail.
+2
+
+En cas de réengagement au sein de l'administration cantonale ou d'une institution rattachée à l'Etat ou subventionnée par
+lui dans un délai de quatre mois à compter de la fin des rapports de travail, l'indemnité est réduite du gain procuré par cet
+engagement.
+Art. 28
+(art. 32 de la loi)
+1
+Les groupes politiques dotés d'un secrétariat auquel sont transmis les mêmes documents que les députés veillent à ce que,
+dans le contrat de collaboration les liant aux collaborateurs du groupe, une disposition relative au secret de fonction soit
+édictée. Une attestation confirmant cet élément est remise au Secrétariat général du Grand Conseil.
+2
+
+Une fois cette attestation reçue, le Secrétariat général octroie aux collaborateurs des groupes les mêmes accès aux sources
+d'informations que ceux dont disposent les députés.
+3
+
+En tout état de cause, les collaborateurs des groupes qui auraient transmis des informations tombant sous le coup du secret
+de fonction des députés sont passibles des mêmes peines que les députés.
+Art. 29
+(art. 33 de la loi)
+1
+Les groupes de députés intéressés par un même sujet s'organisent librement; ils sont ouverts à tous les députés.
+2
+
+Les groupes de députés intéressés n'ont aucune compétence décisionnelle; ils peuvent cependant recourir aux services des
+collaborateurs du Secrétariat général du Grand Conseil pour la tenue de leurs séances.
+3
+
+Chaque groupe de députés intéressés informe le Secrétariat général du Grand Conseil de sa composition et lui
+communique les noms du président et du secrétaire. Le Secrétariat général du Grand Conseil adresse aux groupes des
+députés intéressés les convocations et invitations à leurs séances.
+Art. 30
+(art. 34 de la loi)
+1
+Une convention de collaboration est passée entre le Conseil d'Etat et le Bureau du Grand Conseil au sujet de l'engagement
+des huissiers au service du parlement. Un ordre d'engagement est déterminé chaque mois.
+2
+
+Les huissiers accompagnent les membres du Grand Conseil, du Conseil d'Etat et du Tribunal cantonal appelés à prêter
+serment devant l'assemblée.
+Art. 31
+(art. 35 de la loi)
+1
+Pour l'établissement de son budget, des crédits supplémentaires et des comptes, le Secrétariat général du Grand Conseil
+peut solliciter l'appui des services compétents de l'Etat (comptabilité, service en charge du budget, service juridique, service
+en charge des systèmes d'information, etc.).
+Art. 32
+(art. 39 de la loi)
+1
+En règle générale, toute intervention extérieure occasionnant une indemnisation est soumise à une décision préalable du
+Bureau, sous réserve des interventions sollicitées par une commission d'enquête parlementaire.
+2
+
+Après leur audition, les personnes extérieures à la commission quittent la séance.
+
+Art. 33
+(art. 41 de la loi)
+1
+En cas de vacance d'un siège au sein d'une commission de surveillance, d'une commission thématique, d'une commission
+d'enquête parlementaire ou de la Commission de présentation, le groupe politique auquel appartient le démissionnaire
+présente, à bref délai, la candidature d'un remplaçant au Bureau du Grand Conseil. Celui-ci statue sur la candidature lors de
+sa prochaine séance et, si la candidature est rejetée, en informe le candidat et son groupe, en indiquant les motifs du rejet.
+
+Parlement
+
+171.01.1
+
+2
+
+Au sein des commissions thématiques et des commissions extraordinaires, les députés désignés par le Bureau peuvent être
+remplacés par d'autres députés, moyennant communication préalable du remplacement au Secrétariat général du Grand
+Conseil, qui en informe le président du Grand Conseil, le président de la commission et le président du groupe concerné.
+Art. 34
+(art. 43 de la loi)
+1
+En principe, le Conseiller d'Etat qui ne peut participer à une séance de commission parlementaire doit en faire part avant
+la séance au président de la commission. Les cas d'urgences sont réservés.
+2
+
+Lorsque le Conseiller d'Etat est accompagné, pour une séance de commission, par des collaborateurs, il l'annonce au début
+de celle-ci.
+Art. 35
+(art. 45 de la loi)
+1
+Les rapporteurs sont responsables de délivrer leur rapport dans le respect de la planification des travaux du Grand Conseil
+établie par le Bureau. D'entente avec le rapporteur, la commission fixe le délai dans lequel le rapport est déposé au
+Secrétariat général du Grand Conseil.
+Art. 36
+(art. 45 de la loi)
+1
+Le rapport de minorité est, comme le rapport de majorité, distribué à tous les députés, au plus tard cinq jours avant les
+débats portant sur le sujet. Si tel n'est pas le cas, les débats sont maintenus à la date initialement prévue; le texte adressé
+ultérieurement, ne valant dès lors pas rapport de minorité, est considéré comme une simple prise de position.
+Art. 37
+(art. 47 de la loi)
+1
+Chaque année, lors de la dernière séance du premier semestre, les commissions de surveillance désignent leur président,
+leur premier vice-président et leur deuxième vice-président.
+Art. 38
+(art. 48 de la loi)
+1
+Chaque trimestre, les Bureaux des commissions de surveillance se réunissent pour un échange de vues. Une fois par année
+au moins, les deux commissions plénières siègent ensemble.
+Art. 39
+(art. 50 de la loi)
+1
+Les commissions de surveillance annoncent en principe leurs visites au sein des départements, services et établissements
+administrés par l'Etat. Une visite surprise peut être organisée à condition d'avertir au moins la veille le Conseiller d'Etat en
+charge du département ou du service concerné.
 Art. 40
+(art. 50 de la loi)
+1
+Les divers mandats confiés par les commissions de surveillance (gestion ou finances) sont classés dans une liste, tenue par
+le Secrétariat général du Grand Conseil, qui est à la disposition du Bureau et des commissions de surveillance.
+2
 
-MODIFICATIONS ET ENTRÉE EN VIGUEUR
+Outre les avis qui peuvent être sollicités auprès des commissions thématiques, les mandats qui leur sont confiés sont des
+mandats de suivi, et non des mandats d'investigation.
+Art. 41
+(art. 50 de la loi)
+1
+Le Contrôle cantonal des finances, la Cour des comptes et le Conseil d'Etat sont informés de la suite que les commissions
+de surveillance entendent donner aux rapports mentionnés à l'article 50 alinéa 4 de la LGC A.
+Art. 42
+(art. 52 et 57 de la loi)
+1
+Le rapport annuel et les observations de la Commission de gestion sont déposés à l'intention du Conseil d'Etat et du Grand
+Conseil avant la fin du mois d'avril.
+2
 
-Modifications du règlement (art. 182 LGC)
+Le Conseil d'Etat se prononce par écrit, avant la fin du mois de mai, sur les observations; celles-ci sont ensuite discutées
+par le plénum avant la fin du mois de juin.
+3
 
+Le Grand Conseil se prononce sur les comptes de l'année précédente avant le 30 juin; il traite des réponses du Conseil
+d'Etat aux observations de la Commission des finances avant le 30 septembre.
+Art. 43
+(art. 53 de la loi)
+1
+Si des mandats particuliers sont confiés par le Grand Conseil aux commissions de surveillance, celles-ci peuvent établir
+des rapports spécifiques, indépendants de leurs rapports annuels. Ces rapports spécifiques sont mis à l'ordre du jour d'une
+prochaine séance du Grand Conseil.
+Art. 44
+(art. 58 de la loi)
+1
+Tous les trois mois, la Commission des finances informe le Grand Conseil de toutes les décisions qu'elle a prises. Son
+rapport est écrit; il est distribué à tous les députés et ne donne pas lieu à discussion.
+
+171.01.1
+
+R. d'applic. LGC
+
+2
+
+En outre, elle doit informer sans délai les députés des décisions politiques importantes, ayant force exécutoire, qu'elle a
+prises. Elle transmet simultanément le texte de sa communication au Conseil d'Etat. Pour une diffusion publique
+subséquente, les services du Bureau d'information et de communication de l'Etat sont à sa disposition.
+Art. 45
+(art. 59 de la loi)
+1
+Durant les trois premiers mois de l'année au cours de laquelle les élections des autorités cantonales ont lieu, le Grand
+Conseil, sur la base d'une proposition de son Bureau, arrête, par voie de décret A, la liste des commissions thématiques pour
+la législature suivante. Les membres des commissions thématiques sont élus par le nouveau Grand Conseil, le jour de sa
+constitution.
+2
+
+Si le Grand Conseil décide de ne pas maintenir une commission thématique pour la législature suivante, le mandat de cette
+commission expire à la fin de la législature en cours.
+Art. 46
+(art. 59 de la loi)
+1
+Les commissions thématiques sont, sauf exception, composées de 15 membres.
+2
+
+Les membres des commissions thématiques peuvent être remplacés par des membres du même groupe politique; le
+remplacement, communiqué au préalable au Secrétariat général du Grand Conseil, est annoncé au début de la séance par le
+président de celle-ci. Le président du Grand Conseil est informé du remplacement.
+Art. 47
+(art. 59 de la loi)
+1
+Les commissions thématiques, qui s'organisent elles-mêmes, désignent chaque année leur président et leur vice-président.
+2
+
+Chacune de ces deux fonctions ne peut être occupée par la même personne que pour une durée de cinq ans.
+
+Art. 48
+(art. 59 de la loi)
+1
+Les commissions thématiques se voient attribuer, à la suite des décisions prises par le Bureau, les exposés des motifs et
+rapports du Conseil d'Etat, ainsi que les interventions parlementaires pour la prise en considération desquelles une
+commission doit être désignée.
+Art. 49
+(art. 59 de la loi)
+1
+Les commissions thématiques peuvent être consultées par le Conseil d'Etat ou l'un de ses membres.
+2
+
+Dans leur domaine, elles peuvent également collaborer avec des commissions de surveillance.
+
+3
+
+Elles peuvent aussi entreprendre des actions, dans leurs domaines d'attribution, en vue notamment de la rédaction
+d'interventions, de compléments sur les objets qui leur sont soumis et de formation de leurs membres.
+4
+
+Elles sont tenues de faire part de ces activités au Bureau, notamment lorsqu'elles auditionnent des experts ou engagent des
+dépenses de fonctionnement.
+5
+
+Les commissions thématiques n'ont pas de prérogatives en matière d'investigations.
+
+Art. 50
+(art. 66 de la loi)
+1
+Les travaux et les décisions de la Commission de rédaction sont à la disposition des députés au Secrétariat général du
+Grand Conseil.
+Art. 51
+(art. 68 et 71 de la loi)
+1
+La commission d'enquête parlementaire communique au Bureau tout engagement d'un ou de collaborateurs ou toute
+mesure ayant des incidences sur le budget du Grand Conseil.
+2
+
+En matière de rapports de travail, les règles applicables aux collaborateurs de l'Etat s'appliquent par analogie aux
+collaborateurs d'une commission d'enquête parlementaire.
+Art. 52
+(art. 80 de la loi)
+1
+Au terme de ses travaux, la commission d'enquête parlementaire établit ou fait établir par ses collaborateurs les archives
+de ses activités.
+2
+
+Les archives de la commission d'enquête parlementaire sont ensuite versées aux Archives cantonales vaudoises.
+
+3
+
+Sur préavis de la commission d'enquête parlementaire, les conditions de consultation de ses futures archives sont fixées
+dans la convention liant les Archives cantonales vaudoises et le Secrétariat général du Grand Conseil. En tout état de cause,
+lorsqu'une demande de consultation des archives d'une commission d'enquête parlementaire est formulée, la décision
+consécutive à cette demande est prise par le Bureau du Grand Conseil en exercice.
+Art. 53
+(art. 86 de la loi)
+1
+La liste de présence comprend les noms des députés qui ont été enregistrés, au plus tard trente minutes après l'heure à
+laquelle ils ont été convoqués.
+
+Parlement
+
+171.01.1
+
+2
+
+Le Bureau, qui peut décider de ne pas allouer d'indemnité au député qui quitte la séance avant l'heure de fin indiquée sur
+la convocation, tranche les cas litigieux; ses décisions sont définitives.
+Art. 54
+(art. 87 de la loi)
+1
+Tout député souhaitant, au cours des débats, faire projeter des images ou des textes pour illustrer son propos, doit, en
+principe avant le début de la séance, soumettre ces documents au président.
+2
+
+Ce dernier peut refuser l'autorisation de projeter des documents présentant un caractère inconvenant ou injurieux.
+
+Art. 55
+(art. 90 de la loi)
+1
+Lors des débats, le rapporteur de minorité peut s'exprimer directement après le rapporteur de majorité et, comme ce
+dernier, prendre la parole autant de fois qu'il la sollicite.
+Art. 56
+(art. 94 de la loi)
+1
+A l'ouverture des débats sur un objet, le président ou le rapporteur de la commission peut présenter une brève synthèse des
+travaux de la commission ou donner lecture des conclusions du rapport. Puis, le président du Grand Conseil ouvre la
+discussion sur l'entrée en matière et l'assemblée se prononce sur celle-ci.
+Art. 57
+(art. 95 et 100 de la loi)
+1
+En premier débat et sous réserve d'une décision contraire de l'assemblée, le président soumet aux députés le texte du
+projet de loi ou de décret dans la version admise par le Conseil d'Etat.
+2
+
+En deuxième débat et sous réserve d'une décision contraire de l'assemblée, le président soumet aux députés le texte adopté
+lors du premier débat.
+Art. 58
+(art. 95 de la loi)
+1
+Lorsque le projet modifie plusieurs articles d'un texte législatif antérieur, la discussion est ouverte sur chacun des articles
+modifiés.
+Art. 59
+(art. 96 de la loi)
+1
+L'amendement est une modification du texte du projet de loi, du projet de décret ou de tout autre texte modifiable et
+proposé au Grand Conseil.
+2
+
+Le sous-amendement est une modification du texte d'un amendement proposé au Grand Conseil; il ne peut porter que sur
+un texte ou une partie de texte soumise à amendement.
+Art. 60
+(art. 96 de la loi)
+1
+Après le dépôt d'un amendement, le débat ne porte que sur cet amendement, le cas échéant sur un ou des
+sous-amendements. Le débat général sur l'article, voire sur d'autres amendements au même article, n'est repris qu'après le
+vote sur l'amendement.
+Art. 61
+(art. 96 de la loi)
+1
+Lorsqu'une question peut être divisée en plusieurs parties, un vote a lieu sur chacune d'elles s'il en est fait la demande.
+2
+
+S'il est déposé sur une même question deux propositions qui se rapportent à la même partie du texte ou qui s'excluent l'une
+l'autre, elles sont opposées l'une à l'autre.
+3
+
+S'il n'est pas possible de les opposer l'une à l'autre, elles sont mises aux voix séparément.
+
+Art. 62
+(art. 97 de la loi)
+1
+Si le président constate que, sur un article, il n'y a ni proposition d'amendement ni demande de prise de parole, il peut
+déclarer l'article adopté; est réservée la possibilité, pour tout député, de demander un vote sur l'article.
+Art. 63
+(art. 99 de la loi)
+1
+Pour les votes à bulletin secret, le Bureau délivre à chaque député présent un bulletin revêtu d'un timbre spécial et les
+recueille ensuite. Les bulletins délivrés sont comptés.
+2
+
+Après que le président a prononcé la clôture du scrutin, les membres du Bureau dépouillent les bulletins et transmettent le
+résultat au président ; si le nombre de bulletins recueillis est supérieur à celui des bulletins délivrés, le vote est nul.
+Art. 64
+(art. 100 de la loi)
+1
+Lorsque tous les articles d'un projet ont été rejetés lors du premier débat, le projet est définitivement repoussé et il n'y a
+pas lieu à second débat.
+
+171.01.1
+
+R. d'applic. LGC
+
+Art. 65
+(art. 103 de la loi)
+1
+Afin de préserver l'anonymat des personnes requérant la grâce, seules les initiales de leur nom et prénom figurent sur
+l'ordre du jour du Grand Conseil et dans le Bulletin du Grand Conseil. Les rapports de grâce ne sont pas tenus à la
+disposition du public.
+Art. 66
+(art. 109 de la loi)
+1
+Le Bureau renvoie à son auteur une intervention parlementaire qui ne correspond pas à la définition de l'intervention ou ne
+remplit pas les conditions de l'article 109 de la LGC A.
+Art. 67
+(art. 109 de la loi)
+1
+Toute intervention parlementaire comportant, outre la signature de son auteur, des signatures d'autres députés est
+accompagnée d'un document où ces signatures sont inscrites en regard des prénom et nom dactylographiés des signataires.
+Le Secrétariat général du Grand Conseil tient à la disposition des députés des listes de l'ensemble des députés.
+Art. 68
+(art. 111 de la loi)
+1
+Les rapports intermédiaires sont portés à l'ordre du jour du Grand Conseil. Il n'y a pas de vote sur le fond de l'objet devant
+l'assemblée.
+2
+
+Un tableau du suivi des délais est tenu par le Secrétariat général du Grand Conseil et mis à la disposition des députés et du
+Conseil d'Etat
+Art. 69
+(art. 112 de la loi)
+1
+Les questions orales sont rédigées succinctement et ne comportent pas de développement. Par rédaction succincte, on
+entend un texte ne dépassant pas mille signes typographiques.
+Art. 70
+(art. 115 de la loi)
+1
+L'interpellation au Conseil d'Etat est motivée. Son texte est déposé auprès du président du Grand Conseil; l'interpellation
+est portée à l'ordre du jour de la prochaine séance dès que le texte est en possession du président.
+2
+
+Le texte de l'interpellation est distribué aux députés préalablement au développement éventuel de celle-ci. Le
+développement consiste généralement en une évocation des questions mentionnées dans l'interpellation ou en une lecture
+du texte.
+Art. 71
+(art. 116 de la loi)
+1
+Le délai de trois mois imparti au Conseil d'Etat pour donner réponse à une interpellation court dès le moment où celle-ci a
+été renvoyée au Conseil d'Etat. Est prise en considération, pour le calcul du délai, l'adoption de la réponse par le Conseil
+d'Etat, et non son passage effectif devant le plénum.
+Art. 72
+(art. 136 de la loi)
+1
+Dès qu'il a reçu une résolution, le président la porte à l'ordre du jour d'une prochaine séance, et en tient le texte à la
+disposition des députés.
+2
+
+Les résolutions proposées à l'assemblée par un député peuvent être amendées.
+
+3
+
+Jusqu'au vote de la résolution par le Grand Conseil, l'auteur de celle-ci peut la retirer. Dans un tel cas, l'objet est retiré de
+l'ordre du jour.
+Art. 73
+(art. 139 de la loi)
+1
+Si le Conseil d'Etat ne peut se conformer aux délais prévus par la loi A, il sollicite le Bureau par écrit, en indiquant les
+motifs pour lesquels des délais plus brefs doivent être envisagés. Le Bureau se prononce souverainement pour savoir s'il
+accepte ou refuse la demande de traitement plus rapide que celui prévu par la loi.
+Art. 74
+(art. 140 de la loi)
+1
+Le président invite, par l'intermédiaire du Secrétariat général du Grand Conseil, au moins une fois par trimestre les
+représentants du Conseil d'Etat ou de son administration, afin d'établir, sur la base des informations fournies, une
+planification des travaux du Grand Conseil.
+Art. 75
+(art. 141 de la loi)
+1
+Les collaborateurs de la police cantonale sont chargés de :
+a. contrôler l'accès à la tribune du public;
+b. exiger une pièce d'identité de la part des personnes souhaitant pénétrer dans la salle;
+c. relever leur identité sur un document.
+2
+
+A cet effet, ils tiennent un registre des personnes.
+
+Parlement
+
+171.01.1
+
+Art. 76
+(art. 142 de la loi)
+1
+Les prises de vue et de son ne sont notamment pas autorisées pendant les scrutins relatifs à une demande de grâce. Le
+Bureau s'assure que les personnes effectuant les prises de son et les prises de vue se conforment à cette obligation.
+Art. 77
+(art. 146 de la loi)
+1
+Est confidentiel tout renseignement sur la façon dont les différents membres des commissions ont voté, sur les opinions
+qu'ils ont défendues, sauf s'ils ont décidé le contraire ou si, par un rapport de minorité, des députés font état de leur propre
+position.
+Art. 78
+(art. 149 de la loi)
+1
+S'il existe un doute quant à la nature des modifications demandées par l'orateur, le Secrétariat général du Grand Conseil
+soumet le texte reproduit et les modifications proposées à l'examen du Bureau.
+Art. 79
+(art. 154 de la loi)
+1
+Au début du mois de mai de l'année au cours de laquelle ont lieu les élections générales, le Bureau du Grand Conseil
+s'adresse aux juges cantonaux et aux juges cantonaux suppléants ; il leur demande s'ils se représentent pour une nouvelle
+période ou s'ils désirent quitter leur fonction.
+2
+
+Les juges cantonaux et les juges cantonaux suppléants font connaître leur détermination dans un délai échéant au 31 mai.
+
+3
+
+Si un juge cantonal ou un juge cantonal suppléant ne se représente pas, une élection complémentaire est organisée selon
+les modalités prévues par la loi Aet le présent règlement.
+4
+
+Une procédure analogue, tenant compte de la durée de fonction, est suivie pour les membres de la Cour des comptes.
+
+Art. 80
+(art. 163 de la loi)
+1
+Les députés reçoivent, au plus tard cinq jours avant les élections judiciaires, le préavis de la commission, qui contient la
+liste des candidats. Le Secrétariat général du Grand Conseil leur transmet également le curriculum vitae de ces candidats.
+Art. 81
+(art. 165 de la loi)
+1
+Les modifications apportées au présent règlement seront soumises à la même procédure que celle qui a présidé à son
+élaboration. Pour le surplus, il est renvoyé à l'article 165 de la LGC A.
+Art. 82
 1
 
-Les modifications apportées au présent règlement seront soumises à la même procédure que celle qui a présidé à son élaboration. Pour le surplus, il est renvoyé à
-l'article 182 de la loi A.
+Le règlement du 10 mars 1999 d'application de la loi du 3 février 1998 sur le Grand Conseil est abrogé.
+
+Art. 83
+(art. 165 de la loi)
+1
+Le Grand Conseil est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juillet 2007.
+
+Tableau des modifications ( RLGC )
+
+171.01.1
+
+en vigueur
+Etat au 01.07.2007
+
+Règlement d'application de la loi du 8 mai 2007 sur le Grand
+Conseil (RLGC)
+du 29.05.2007
+
+(RA/FAO 08.06.2007)
+
+ev le 01.07.2007
+
+(RA/FAO 08.06.2007)
+
+171.01.1
+
+Tableau des commentaires (RLGC)
+
+en vigueur
+
+lien vers acte en vigueur
+
+Règlement d'application de la loi du 8 mai 2007 sur le Grand Conseil (RLGC)
+du 29.05.2007
+Préambule
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
+
+Art. 1
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
+
+Art. 3
+
+lien vers article
+
+Comm. A : Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
+
+Art. 4
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
+
+Art. 7
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
+
+Art. 14
+
+lien vers article
+
+Comm. A : Décret du 07.06.2007 ﬁxant le montant des indmnités des membres du Grand Conseil pour la
+législature 2007-2012 (FAO 15.06.2007)
+
+Art. 18
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
+
+Art. 20
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
+
+Art. 24
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
 
 Art. 41
-1
 
-Entrée en vigueur
+lien vers article
 
-Le Grand Conseil est chargé de l'exécution du présent règlement, qui entre immédiatement en vigueur.
+Comm. A :
+
+Art. 45
+
+lien vers article
+
+Comm. A : Pas encore adopté par le Grand Conseil
+
+Art. 66
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
+
+Art. 73
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
+
+Art. 79
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
+
+Art. 81
+
+lien vers article
+
+Comm. A : Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
