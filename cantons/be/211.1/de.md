@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122081/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/122083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -148,7 +148,7 @@ Art. 14 Abs. 2. Ermächtigung eines eingetragenen Partners bei Rechtsgeschäften
 Wohnung;
 Art. 15 Abs. 2 und 4. Erweiterung und Entzug der Vertretungsbefugnis eines eingetragenen Partners;
 Art. 16 Abs. 2. Verpflichtung zur Auskunfterteilung;
-Art. 17 Abs. 2 und 4 . Massnahmen bei der Aufhebung des Zusammenlebens;
+Art. 17 Abs. 2 und 4. Massnahmen bei der Aufhebung des Zusammenlebens;
 Art. 20, 22, 23, 24. Massnahmen zum Schutz des Vermögens eines eingetragenen Partners;
 EG
 Art. 118. Bewilligung von Verboten.
@@ -357,8 +357,14 @@ Art. 18 [Fassung vom 26. 11. 1998]
 2 Der Regierungsrat kann durch Verordnung Vorschriften erlassen, die vom öffentlichen Dienstrecht
 
 abweichen oder dieses ergänzen.
+Art. 18a [Eingefügt am 28. 11. 2006]
+3. Abgleich der Einwohnerregister mit INFOSTAR
+Die Zivilstandsämter leiten die Mutationen in der zentralen Datenbank gemäss Artikel 45a des
+Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) [SR 210] an die für die
+Einwohnerregisterführung zuständigen Gemeinden weiter. Die Meldung kann auf elektronischem Weg
+erfolgen.
 Art. 19 [Fassung vom 26. 11. 1998]
-3. Vorschriften des Regierungsrates [Fassung vom 26. 11. 1998]
+4. Vorschriften des Regierungsrates [Fassung vom 28. 11. 2006]
 1 Der Regierungsrat erlässt die zum Vollzug des Bundesrechts und des kantonalen Rechts nötigen
 
 Bestimmungen.
@@ -454,13 +460,13 @@ Güterrechtsregisters.
 
 Art. 21a [Eingefügt am 22. 11. 1989]
 C. Feststellung der Vaterschaft; Befragung der Mutter
+
 Sobald eine unverheiratete Frau während der Schwangerschaft die Vormundschaftsbehörde darum
 ersucht oder diese von der Niederkunft Kenntnis erhält, hört die von der Vormundschaftsbehörde
 bezeichnete Amtsstelle oder der für das Kind ernannte Beistand (Art. 309 ZGB [SR 210]) die Mutter an
 und nimmt ihre Antworten zu Protokoll.
 Art. 22 [Fassung vom 8. 2. 1978]
 D. Elterliche Sorge
-
 I. Entziehung [Fassung vom 19. 2. 2004]
 1 Soll den Eltern nach Artikel 311 ZGB die elterliche Sorge [Fassung vom 19. 2. 2004] entzogen werden, so
 
@@ -516,6 +522,7 @@ Gesetzes vom 15. März 1995 über das Strafverfahren [BSG 321.1] (StrV) befreit.
 Art. 26 [Fassung vom 22. 11. 1989]
 III. Pflegekinderwesen
 1. Bewilligungspflicht; Bewilligungsbehörden für die Familien- und Heimpflege [Fassung vom 29. 10. 1997]
+
 1 Die Vormundschaftsbehörde oder eine andere von der Gemeinde gemäss Artikel 316 ZGB [SR 210]
 
 bezeichnete Stelle (Fachkommission, gemeindeeigener Sozialdienst) erteilen die Bewilligung zur
@@ -587,7 +594,6 @@ V. Anhörung von Kindern bei Anordnungen betreffend Kinderbelange
 Treffen die vormundschaftlichen Behörden Anordnungen, welche Kinderbelange betreffen (Art. 134, 298f.
 und 314 Ziffer 1 ZGB), so sind die Bestimmungen über die Anhörung von Kindern gemäss Artikel 304e
 des Gesetzes vom 7. Juli 1918 über die Zivilprozessordnung (ZPO [BSG 271.1]) sinngemäss anwendbar.
-
 Art. 27 [Fassung vom 23. 6. 1993]
 F. Vormundschaftsordnung
 I. Vormundschaftliche Behörden
@@ -639,6 +645,7 @@ geordnet.
 
 Art. 31
 II. Entmündigungsverfahren
+
 1. Antrag
 1 Die Vormundschaftsbehörde hat, sobald ihr der Eintritt eines Bevormundungsfalles in der Gemeinde zur
 
@@ -702,6 +709,7 @@ c Weiterziehung
 1 Den Entscheid des Gerichtspräsidenten können sowohl der zu Bevormundende als der Antragsteller
 
 binnen zehn Tagen an den Appellationshof des Obergerichts weiterziehen. Die Weiterziehung kann
+
 schriftlich begründet werden. Der Gegenpartei ist diesfalls Gelegenheit zur schriftlichen Stellungnahme zu
 geben.
 2 Der Appellationshof hat von Amtes wegen die zur Feststellung der Tatsachen erforderlichen
@@ -709,7 +717,6 @@ geben.
 Erhebungen vorzunehmen und die geeignet erscheinenden Beweismassnahmen zu treffen; den Parteien
 ist Gelegenheit zur Stellungnahme zu geben. Werden die Akten als vollständig erachtet, entscheidet der
 Appellationshof und eröffnet sein Urteil den Beteiligten und dem Regierungsstatthalter.
-
 Art. 37 [Fassung vom 22. 10. 1961]
 5. Kostentragung
 1 Die Kosten des Verfahrens trägt der zu Bevormundende, wenn dem Antrag ganz oder teilweise
@@ -760,12 +767,13 @@ Art. 41
 IV. Amtsvormund [Fassung vom 14. 3. 1995]
 Die Führung von Vormundschaften, für die keine geeigneten Vormünder vorhanden sind, und von
 Beistandschaften in den hierzu geeigneten Fällen, insbesondere für aussereheliche Kinder (Art. 309
+
 [Fassung vom 22. 11. 1989] ZGB), sowie die Aufsicht über die in der Gemeinde untergebrachten
 Pflegekinder (Art. 26 EG) kann einem ständigen Amtsvormund übertragen werden, der von der Gemeinde
 angemessen zu entschädigen ist.
+
 Art. 42
 V. Ablehnung des Amtes des Vormundes [Fassung vom 14. 3. 1995]
-
 Ausser den in Artikel 383 ZGB, 1 bis 5, genannten Fällen können die Übernahme des
 vormundschaftlichen Amtes ablehnen: die Mitglieder des Regierungsrates und des Obergerichts, die
 Staatsanwälte, Regierungsstatthalter und Gerichtspräsidenten.
@@ -818,13 +826,13 @@ Art. 48
 
 soweit tunlich, die Rechnung zur Durchsicht übergeben und sich dies auf der Rechnung bescheinigen
 lassen.
+
 2 Sie bestimmt sodann dem Vormund und dem Bevormundeten einen Termin zur Prüfung der Rechnung.
 3 Die Erben des Bevormundeten sind berechtigt, von der Rechnung des Vormundes Einsicht zu nehmen.
 
 Art. 49
 4. Prüfung und Genehmigung
 a Durch die Vormundschaftsbehörde
-
 1 Die Vormundschaftsbehörde prüft die Rechnung sowohl hinsichtlich der gesetzlichen Erfordernisse als
 
 der Zweckmässigkeit der einzelnen Verhandlungen und der Richtigkeit.
@@ -879,11 +887,11 @@ Auslagenersatz und Entschädigung durch Verordnung.
 
 Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG [BSG 620.0])
 Rechnung.
+
 Art. 53b [Eingefügt am 19. 2. 2004]
 XII. Fürsorgerische Freiheitsentziehung
 Die fürsorgerische Freiheitsentziehung richtet sich nach den Bestimmungen des besonderen Gesetzes.
 Art. 54
-
 G. Ertragsgemeinderschaft [Fassung vom 22. 11. 1989]
 Die Festsetzung des Anteils am Reingewinn einer Ertragsgemeinderschaft nach Artikel 347 ZGB findet
 bei Grundstücken durch die in Artikel 113 Ziffer 1 EG genannten ständigen Kommissionen statt.
@@ -928,10 +936,10 @@ II. Inventar
 Die Aufnahme eines Inventars wird angeordnet:
 1. wenn ein Erbe zu bevormunden ist oder unter Vormundschaft steht;
 2. wenn ein Erbe dauernd und ohne Vertretung abwesend ist;
+
 3. wenn einer der Erben sie verlangt;
 4. wenn der Vater oder die Mutter gestorben ist und unmündige Kinder vorhanden sind.
 Art. 61 [Fassung vom 21. 5. 2000]
-
 2. Verfahren
 1 Das Erbschaftsinventar wird durch eine im Notariatsregister des Kantons Bern eingetragene Notarin
 
@@ -988,12 +996,12 @@ verkauft werden.
 5 Prozesse dürfen nur mit Genehmigung des Regierungsstatthalters angehoben werden.
 
 Art. 67
+
 4. Fortsetzung des Geschäftes
 1 Der Massaverwalter hat die Massnahmen dafür zu treffen, dass das Geschäft des Erblassers auf eine
 
 für die Gläubiger ungefährliche Weise fortgesetzt wird, wenn eine Unterbrechung des Geschäftsbetriebes
 der Erbschaft zum Nachteil gereichen könnte.
-
 2 Die Fortsetzung des Geschäftes durch einen Erben bedarf der Genehmigung des
 
 Regierungsstatthalters, der, wenn die Miterben es verlangen, auch die Sicherstellung verfügen kann (Art.
@@ -1044,11 +1052,11 @@ III. Übrige Gebühren
 Das Regierungsstatthalteramt erhebt für seine Tätigkeiten Gebühren.
 Art. 73b [Eingefügt am 21. 5. 2000]
 IV. Massaverwalter und Schätzer
+
 1 Die Massaverwalterin oder der Massaverwalter erhält ihre oder seine Barauslagen vergütet und bezieht
 
 eine angemessene Entschädigung. Die Regierungsstatthalterin oder der Regierungsstatthalter bestimmt
 sie nach Arbeitsaufwand und Umfang des reinen Vermögens.
-
 2 Die Regierungsstatthalterin oder der Regierungsstatthalter bestimmt die Entschädigung der
 
 beigezogenen Schätzerinnen oder Schätzer.
@@ -1106,10 +1114,10 @@ und Flussbetten der Schwellengenossenschaft ausschliesslich überlassen oder sie
 erheblichem Umfange ist, von der Bezahlung einer Gebühr abhängig machen.
 Art. 78a [Eingefügt am 21. 6. 1995]
 III. Dauernde Bodenverschiebung
+
 Die Gemeinden bezeichnen im Rahmen der amtlichen Vermessung die Gebiete mit dauernder
 Bodenverschiebung gemäss Artikel 660a ZGB [SR 210].
 Art. 79 [Fassung vom 7. 6. 1970]
-
 C. Nachbarrecht
 I. Bauten und Pflanzungen
 1. Grenzabstände
@@ -1167,7 +1175,6 @@ der beteiligten Nachbarn an der Brandmauer festzulegen ist.
 
 können im Grundbuch angemerkt werden.
 Art. 79g [Eingefügt am 7. 6. 1970]
-
 c Erhöhung
 Jeder Miteigentümer ist berechtigt, die Brandmauer auf seine Kosten zu erhöhen oder tiefer in den Boden
 hinunterzuführen. Baut der Nachbar an das neuerstellte Mauerstück an, so hat er sich gemäss Artikel 79f
@@ -1226,9 +1233,9 @@ Entschädigung auf ein tragbares Mass zurückzuschneiden und sie nötigenfalls z
 
 Heimatschutzes und des Schutzes von Alleen.
 Art. 79n [Eingefügt am 7. 6. 1970]
+
 11. Benützung von Mauern an der Grenze
 An Mauern und Wänden, die sich an oder auf der Grenze befinden, darf der Nachbar unentgeltlich
-
 unschädliche Vorrichtungen, namentlich Spaliere, anbringen.
 Art. 79o [Eingefügt am 7. 6. 1970]
 12. Betreten des nachbarlichen Grundes
@@ -1285,9 +1292,9 @@ Aufstellung von Alignementsplänen und von baupolizeilichen Vorschriften [Aufgeh
 9. 6. 1985; BSG 721.0] eingeräumten Rechte bleiben vorbehalten.
 Art. 84
 II. Schutzvorrichtungen gegen Naturereignisse
+
 Dem Staat und den Gemeinden steht das Recht zu, behufs Erstellung von Schutzvorrichtungen gegen
 Naturereignisse wie Lawinen, Schneewehen, Erdrutsche, Überschwemmungen und dergleichen die
-
 Abtretung des nötigen Grund und Bodens oder die Einräumung dinglicher Rechte gegen volle
 Entschädigung zu verlangen. Schon bestehende derartige Schutzvorrichtungen dürfen ohne Zustimmung
 des Gemeinderates nicht beseitigt werden.
@@ -1338,10 +1345,10 @@ nötigen Bestimmungen aufstellen.
 Kuhrechte die gleichen Wirkungen wie die Eintragungen in das Grundbuch.
 Art. 105
 2. Kuhrechte
+
 1 Zum Erwerb der Kuhrechte und dinglicher Rechte an denselben bedarf es der Eintragung in das
 
 Seybuch.
-
 2 Kuhrechte können veräussert und verpfändet werden, doch ist eine Verteilung unter einem Viertel
 
 Kuhrecht untersagt und darf nicht in das Seybuch eingetragen werden.
@@ -1395,12 +1402,12 @@ die Beiträge der Grundeigentümer (Ziff. 6) nachgehend, für die Erbschafts- un
 Schenkungssteuer auf den in der Erbschaft oder Schenkung inbegriffenen Grundstücken,
 insofern die Steuerforderung binnen zwei Jahren vom Empfang der Erbschafts- und
 Schenkungsanzeige an gerechnet geltend gemacht wird;
+
 6. zu Gunsten der Gemeinde, allen übrigen Pfandrechten nachgehend, für die durch Reglement
 geordneten Beiträge der Grundeigentümer an den Kosten der Erstellung und des Unterhalts von
 Strasse, Trottoirs, Abzugskanälen, Beleuchtungs- und Wasserleitungsanlagen und dergleichen
 auf den betreffenden Grundstücken. Die Gemeinden sind berechtigt, dieses Pfandrecht in das
 Grundbuch eintragen zu lassen;
-
 7. zu Gunsten der Gemeinde, allen übrigen Pfandrechten nachgehend, zur Sicherung ihres
 Rückforderungsanspruchs für die dem Grundeigentümer auf Grund des Sozialhilfegesetzes
 gewährte wirtschaftliche Hilfe auf den Grundstücken des Hilfeempfängers. [Eingefügt am 11. 6.
@@ -1455,14 +1462,13 @@ III. Pfandbriefe
 Die Bezeichnung der Pfandbriefanstalten, die Vorschriften über deren Ermächtigung und die Bedingungen
 für die Ausgabe von Pfandbriefen erfolgt bis zum Inkrafttreten der bundesrechtlichen Ordnung durch
 Dekret des Grossen Rates.
+
 Art. 117 [Fassung vom 10. 2. 1952]
 IV. Retentionsrecht des Staates
 1 Dem Staate steht an den Effekten und dem baren Gelde, die eine verhaftete Person bei ihrer Verhaftung
 
 in den Händen hat, sowie an den im Strafverfahren beschlagnahmten Gegenständen, Waren und Geldern,
-soweit diese dem Angeschuldigten zurückzuerstatten wären, ein gesetzliches Retentionsrecht öffentlich-
-
-rechtlicher Natur zur Deckung der Staatskosten und allfälliger Bussen zu, zu denen der Angeschuldigte
+soweit diese dem Angeschuldigten zurückzuerstatten wären, ein gesetzliches Retentionsrecht öffentlichrechtlicher Natur zur Deckung der Staatskosten und allfälliger Bussen zu, zu denen der Angeschuldigte
 rechtskräftig verurteilt wird. Von diesem Retentionsrecht sind Gegenstände befreit, die gemäss Artikel 92
 SchKG [SR 281.1] der Pfändung nicht unterliegen.
 2 Im Rahmen der Voruntersuchung hat der Untersuchungsrichter die zur Sicherstellung des
@@ -1517,11 +1523,11 @@ Art. 121
 L. Grundbuch
 I. Anlage [Fassung vom 14. 3. 1995]
 Die Anlage des Grundbuches erfolgt nach Einwohnergemeinden.
+
 Art. 121a [Fassung vom 14. 3. 1995]
 Ia. Elektronische Datenverarbeitung
 Die Justiz-, Gemeinde- und Kirchendirektion kann im Rahmen der Vorschriften des Bundes die Führung
 des Grundbuches mit Hilfe der elektronischen Datenverarbeitung verfügen.
-
 Art. 122 [Fassung vom 14. 3. 1995]
 II. Kreisgrundbuchämter
 1. Kreiseinteilung
@@ -1604,11 +1610,11 @@ Art. 125 [Fassung vom 14. 3. 1995]
 III. Haftung [Fassung vom 14. 3. 1995]
 Die Haftung der Beamten und Angestellten der Kreisgrundbuchämter richtet sich nach den Bestimmungen
 des Personalgesetzes.
+
 Art. 126
 IV. Eintragung ins Grundbuch
 1. Öffentliche Grundstücke
 Die öffentlichen Grundstücke des Staates und der Gemeinden sind in das Grundbuch aufzunehmen.
-
 Art. 127
 2. Alignementspläne
 ... [Aufgehoben am 7. 6. 1970]
@@ -1655,10 +1661,10 @@ Verabreichung geistiger Getränke und der Versuch einer solchen Einwirkung sind 
 
 Art. 135
 B. Verbot der Güterschlächterei
+
 ... [Aufgehoben am 5. 12. 1986]
 Art. 136 [Fassung vom 14. 3. 1995]
 C. Hinterlegung von Miet- und Pachtzinsen [Fassung vom 14. 3. 1995]
-
 Die Hinterlegung von Miet- und Pachtzinsen nach Artikel 259 g und 288 Absatz 1 OR hat beim Mietamt
 am Ort der Miet- oder Pachtsache zu erfolgen.
 Art. 137
@@ -1707,10 +1713,10 @@ Amtsblatt zu veröffentlichen.
 Dritter Teil: Übergangsbestimmungen
 Erster Abschnitt: Familienrecht
 Art. 141 bis 156
+
 ... [Aufgehoben am 22. 11. 1989]
 Art. 157
 Familiengüter
-
 1 Für die im alten Kantonsteile bestehenden Familienkisten und Familienstiftungen bleiben die
 
 Bestimmungen des Gesetzes vom 6. Mai 1837 [BSG 212.225.1] vorbehalten.
@@ -1762,6 +1768,7 @@ vorbehaltenen Pfandrechtes an Stelle der alten Pfandtitel Schuldbriefe des neuen
 der Pfandstelle ausgestellt werden.
 Art. 164
 5. Gebühren
+
 1 Für die Eintragung und die Ausstellung der gemäss den Bestimmungen in Artikel 160 und 161
 
 ausgefertigten neuen Titel darf keine Gebühr erhoben werden.
@@ -1769,7 +1776,6 @@ ausgefertigten neuen Titel darf keine Gebühr erhoben werden.
 
 Titel darf keine Prozentgebühr, sondern nur eine fixe Gebühr erhoben werden, deren Höhe durch ein
 Dekret des Grossen Rates festzusetzen ist.
-
 3 Die Kosten der Anmeldung tragen die Beteiligten gemeinsam.
 
 Art. 165
@@ -1823,12 +1829,12 @@ gehalten, das innerhalb einer vom Regierungsrat zu bestimmenden Frist zu tun.
 Säumigen von Amtes wegen zu veranlassen.
 Art. 169
 III. Unzulässige dingliche Rechte
+
 Dingliche Rechte, die nach dem Zivilgesetzbuch nicht mehr begründet werden können, sind entweder auf
 Verlangen der Beteiligten in zulässige dingliche Rechte (z. B. Miteigentum oder Grunddienstbarkeit)
 umzuwandeln und als solche einzutragen oder in zweckdienlicher Weise anzumerken.
 Art. 170 [Fassung vom 14. 3. 1995]
 IV. Leitung der Bereinigungs- und Einführungsarbeiten [Fassung vom 14. 3. 1995]
-
 1 Für die Leitung der Arbeiten zur Bereinigung der kantonalen Grundbücher und zur Einführung des
 
 Schweizerischen Grundbuches ernennt der Regierungsrat für das ganze Kantonsgebiet einen besonderen
@@ -1883,7 +1889,6 @@ entsprechend besonders zu ordnen. Der Grosse Rat stellt ferner die geeigneten Vo
 Amtsdauer der Betreibungsbeamten mit derjenigen der andern vom Volke gewählten Bezirksbeamten in
 Übereinstimmung zu bringen.
 Art. 177
-
 E. Aufhebung des kantonalen Zivilrechtes
 1 Die zivilrechtlichen Bestimmungen der kantonalen Gesetzgebung sind mit dem Inkrafttreten dieses
 
@@ -1934,12 +1939,12 @@ GS II/457, in Kraft am 1. 1. 1912
 26. 5. 1963 G
 über Bodenverbesserungen und landwirtschaftliche Hochbauten (Meliorationsgesetz), GS 1963/95 (Art.
 75), in Kraft am 1. 10. 1963
+
 4. 5. 1969 G
 über Handel, Gewerbe und Industrie (Gewerbegesetz), GS 1969/109 (Art. 84), in Kraft am 1. 1. 1972
 7. 6. 1970 G
 Baugesetz, GS 1970/203 (Art. 118), in Kraft am 1. 1. 1971
 7. 6. 1970 G
-
 über Grundsätze des verwaltungsinternen Verfahrens sowie die Delegation von Verwaltungsbefugnissen
 des Regierungsrates, GS 1970/210 (Art. 18), in Kraft am 1. 1. 1971
 7. 6. 1970 G
@@ -1986,12 +1991,12 @@ BAG 97–96, in Kraft am 1. 1. 1998
 26. 11. 1998 G
 BAG 99–60, in Kraft am 1. 1. 2000
 21.5.2000 G
+
 Steuergesetz, BAG 00–124 (Art. 290), in Kraft am 1. 1. 2001
 11.6.2001 G
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
 20.11.2002 G
 BAG 03–44, in Kraft am 1. 8. 2003
-
 19.2.2004 G
 über die Zivilprozessordnung; BAG 04–70 (II.), in Kraft am 1. 1. 2005
 14.12.2004 G
@@ -2000,3 +2005,5 @@ BAG 05–46, in Kraft am 1. 8. 2005
 BAG 06–39, in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+28.11.2006 G
+über die Harmonisierung amtlicher Register, BAG 07–50 (Art. 16), in Kraft am 1. 7. 2007
