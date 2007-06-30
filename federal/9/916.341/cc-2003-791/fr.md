@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordonnance du 26 novembre 2003 sur les marchés du bétail de boucherie et de la viande (Ordonnance sur le bétail de boucherie, OBB)"
 short: "OBB"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20060801-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les marchés du bétail de boucherie et de la viande
 (Ordonnance sur le bétail de boucherie, OBB)
-du 26 novembre 2003 (Etat le 27 juin 2006)
+du 26 novembre 2003 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 21, al. 2, 22, al. 4, 23, al. 1, 48, al. 2, 49, 51, al. 1, et 177 de la loi
@@ -825,6 +825,41 @@ animaux et de gélatine (ex 0206.3091, ex 0206.4191 et ex 0206.4991) faisant par
 du CTP n° 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions réversales prévues à l’art. 18 de la loi fédérale du 1er octobre 1925 sur les
 douanes20.
 
+Section 521
+Contrôle de la viande bovine de premier choix lors de son importation
+par voie aérienne
+Art. 25a
+
+Viande bovine de premier choix
+
+Le Service vétérinaire de frontière contrôle les lots de viande bovine de premier
+choix selon les critères fixés dans les Obligations contractées par la Suisse le
+12 avril 1979 en matière d’importation de viande bovine22, conformément aux
+instructions de l’Office fédéral de l’agriculture.
+
+19
+20
+
+21
+
+22
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2539).
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2,
+1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41,
+2004 4763 annexe ch. II 1, 2006 2197annexe ch. 50. RO 2007 1411 art. 131 al. 1].
+Voir actuellement la loi du 18 mars 2005 (RS 631.0).
+Introduite par le ch. 3 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+RS 0.632.231.53
+
+Bétail de boucherie
+
 Chapitre 6
 
 Transfert de tâches
@@ -832,6 +867,8 @@ Transfert de tâches
 Art. 26
 
 Appel d’offres
+
+916.341
 
 1 L’office confie à une ou plusieurs organisations privées les tâches suivantes:
 
@@ -851,20 +888,7 @@ organisation de campagnes de stockage et de ventes à prix réduits.
 
 2 Il publie un appel d’offres dans la Feuille officielle suisse du commerce.
 
-19
-20
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-RS 631.0
-
-Bétail de boucherie
-
 Art. 27
-
-916.341
 
 Conventions de prestations
 
@@ -896,8 +920,18 @@ Art. 29
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et de la
-viande21 est abrogée.
+viande23 est abrogée.
+
+23
+
+[RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495]
+
+13
+
+916.341
 Art. 30
+
+Agriculture
 
 Dispositions transitoires concernant les contingents tarifaires
 en 2004
@@ -925,16 +959,7 @@ b.
 prévues à l’art. 19, al. 1 et 2, sont remplies, on part du principe que, durant une
 période d’importation, la part mise en adjudication est toujours importée avant la
 part utilisée selon l’art. 32, al. 5.
-21
-
-[RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495]
-
-13
-
-916.341
 Art. 32
-
-Agriculture
 
 Dispositions transitoires concernant l’attribution des parts
 de contingent tarifaire en 2005 et 2006
@@ -968,6 +993,13 @@ sont régies par le droit en vigueur.
 parés de la cuisse de bœuf ainsi que la viande de porc en demi-carcasses sont attribués selon le droit en vigueur, à raison de 67 % en 2005 et de 34 % en 2006.
 4 La viande de volaille est attribuée en fonction de la prestation en faveur de la production suisse conformément à l’art. 33, à raison de 67 % en 2005 et de 34 % en
 2006.
+
+14
+
+Bétail de boucherie
+
+916.341
+
 5 Les détenteurs d’une part de contingent tarifaire peuvent importer les quantités
 
 fixées par l’office en vertu de l’art. 16 conformément aux parts qui leur ont été attribuées.
@@ -986,19 +1018,11 @@ en volailles entières.
 
 1er octobre au 30 septembre précédant la période contingentaire concernée.
 3 Les demandes de parts de contingent tarifaire doivent être envoyées à l’office au
-
 plus tard le 1er novembre précédant la période contingentaire.
 4 Les parts de contingent tarifaire sont attribuées en fonction de la prestation des
 
 ayants droit en faveur de la production suisse, proportionnellement à l’ensemble des
 prestations fournies.
-
-14
-
-Bétail de boucherie
-
-916.341
-
 5 A la demande de l’office, les abattoirs doivent attester leur rendement à l’aide des
 
 documents mentionnant le poids vif.
@@ -1021,7 +1045,13 @@ La convention de prestations relative à l’enregistrement des demandes de part
 contingent tarifaire et à l’exécution des contrôles concernant les catégories de viande
 et de produits à base de viande 5.71 à 5.76 et 6.41 est régie par le droit en vigueur
 jusqu’au 31 décembre 2005.
-Art. 35a22
+
+15
+
+916.341
+Art. 35a24
+
+Agriculture
 
 Dispositions transitoires concernant la modification du 9 juin 2006
 
@@ -1045,18 +1075,18 @@ Entrée en vigueur
 2 L’art. 7, al. 2, entre en vigueur le 1er juillet 2004.
 3 Les art. 8, 9 et 17, al. 3, entrent en vigueur le 1er janvier 2007.
 
-22
+24
+
+16
 
 Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2539).
 
-15
-
 916.341
 
-Agriculture
+Bétail de boucherie
 
-Annexe23
+Annexe25
 (art. 1)
 Numéro du tarif douanier
 
@@ -1126,16 +1156,16 @@ préparations et conserves de porcs (sangliers exceptés)
 1602.5011/5099
 préparations et conserves d’animaux de l’espèce bovine
 
-23
-
-16
+25
 
 Mise à jour selon le ch. II de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4913).
 
+17
+
 916.341
 
-Bétail de boucherie
+Agriculture
 
 Numéro du tarif douanier
 
@@ -1174,10 +1204,4 @@ charcuterie à base de volaille
 préparations et conserves de volaille (produits diététiques et
 produits pour enfants exceptés)
 
-17
-
-916.341
-
 18
-
-Agriculture
