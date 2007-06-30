@@ -4,8 +4,8 @@ sr: "414.110.373.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/532"
 title: "Ordonnance du 2 juin 2004 concernant l'habilitation à l'École polytechnique fédérale de Zurich (Ordonnance d'habilitation à l'EPF de Zurich)"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/532/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-532-20040701-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/532/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-532-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant l’habilitation à l’Ecole polytechnique
 fédérale de Zurich
 (Ordonnance d’habilitation à l’EPF de Zurich)
-du 2 juin 2004 (Etat le 24 août 2004)
+du 2 juin 2004 (Etat le 1er juillet 2007)
 
 La Direction de l’Ecole polytechnique fédérale de Zurich,
 vu l’art. 10, al. 3, de l’ordonnance du 13 novembre 2003 sur l’EPFZ et l’EPFL1,
@@ -222,10 +222,15 @@ peut compléter utilement l’offre de cours.
 
 3 La venia legendi est décernée ou refusée par décision du recteur. Elle est décernée
 
-le 1er avril ou le 1er octobre de chaque année universitaire.
+le 1er février ou le 1er août de chaque année universitaire.2
 4 Le privat-docent reçoit un document, signé du recteur, attestant que la venia le-
 
 gendi lui a été décernée.
+
+2
+
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFZ du 21 mai 2007, en vigueur
+depuis le 1er juillet 2007 (RO 2007 3361).
 
 3
 
@@ -326,17 +331,22 @@ Section 5
 
 Disposition finales
 
-Art. 15
+Art. 153
 
-Disposition transitoire
+Disposition transitoire de la modification du 21 mai 2007
 
-L’ancien droit s’applique aux demandes d’habilitation présentées avant l’entrée en
-vigueur de la présente ordonnance.
+Le renouvellement d’une venia legendi décernée avant le 1er juillet 2007 devient
+effectif aux nouvelles dates définies à l’art. 8, al. 3.
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2004.
+
+3
+
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPFZ du 21 mai 2007, en vigueur
+depuis le 1er juillet 2007 (RO 2007 3361).
 
 5
 
