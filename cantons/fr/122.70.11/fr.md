@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23074/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/23075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -2146,8 +2146,8 @@ est tenu-e d’occuper est fixé par le Service des bâtiments, conformément
 au prix du marché et compte tenu d’éventuels avantages ou inconvénients
 de service.
 2 Il est adapté tous les deux ans à l’évolution du prix du marché.
-7. Prestation en cas de décès consécutif à un accident professionnel ou
-à une maladie professionnelle
+7. Prestation en cas de décès consécutif à un accident professionnel ou à
+une maladie professionnelle
 Art. 134
 L’Etat prend en charge les frais d’inhumation du collaborateur ou de la
 collaboratrice victime d’un accident professionnel ou d’une maladie
@@ -2158,9 +2158,9 @@ Art. 135 Champ d’application
 Le présent chapitre ne concerne que les catégories de personnel pour
 lesquelles des réglementations spéciales n’ont pas été adoptées.
 Art. 136 Agents et agentes de détention des prisons
-Les agents et agentes de détention au Service des prisons le 1er janvier
-1992 reçoivent une indemnité de service forfaitaire mensuelle dont le
-montant est fixé dans l’annexe III du présent règlement. Les indemnités
+Les agents et agentes de détention au service de la Prison centrale le 1er
+janvier 1992 reçoivent une indemnité de service forfaitaire mensuelle dont
+le montant est fixé dans l’annexe III du présent règlement. Les indemnités
 ponctuelles prévues à l’article 48 pour le travail accompli, dans le cadre de
 l’horaire ordinaire, la nuit, le dimanche ou un jour chômé ne sont versées à
 48
@@ -2349,10 +2349,10 @@ dispositions spéciales sont en outre réservées.
 Personnel de l'Etat – R
 
 122.70.11
-
-2. Décompte des années de service pour la période précédant le
 er
-1 janvier 2003
+
+2. Décompte des années de service pour la période précédant le 1 janvier
+2003
 Art. 149
 1 Le décompte des années de service accomplies par le personnel soumis à
 la LStP avant le 1er janvier 2003 se fait conformément à la LStP, sous
