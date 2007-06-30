@@ -3,14 +3,15 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/71458/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/71459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
 
 Verordnung
-über die Organisation der kantonalen Verwaltung
+über die Organisation
+der kantonalen Verwaltung
 (Organisationsverordnung)
 vom 6. Mai 1986
 
@@ -42,6 +43,7 @@ l) Gastgewerbe und Spielautomaten
 m) Warenhandel und Hausierwesen
 n) Jagd und Fischerei
 o) Opferhilfe 8)
+p) Bewilligung von Lotterie- und Ausspielgeschäften (OR Art. 515) 21)
 2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
 
 a)
@@ -68,20 +70,31 @@ zugeordnet. 18)
 § 2 11)
 1 Der Aufgabenbereich des Erziehungsdepartementes umfasst:
 
-a) Kindergarten
-b) Volksschule
-c) Sonderschulen
-d) Kantonsschule
-e) Hochschulen
-f) Fachhochschulen und höhere Fachschulen
-g) Berufsberatung
-h) Berufliches Bildungswesen
-i) Ausbildungen für Berufe im Gesundheitswesen
-j) Schulärztliche und schulzahnärztliche Aufgaben
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+
+Kindergarten
+Volksschule
+Sonderschulen
+Kantonsschule
+Hochschulen
+Fachhochschulen und höhere Fachschulen
+Berufsberatung
+Berufliches Bildungswesen
+Ausbildungen für Berufe im Gesundheitswesen
+Schulärztliche und schulzahnärztliche Aufgaben
+
 k) Schulpsychologie / Erziehungsberatung
 l) Jugendhilfe
 m) Jugend und Sport
-
 n) Sport-Toto
 o) Eltern- und Erwachsenenbildung
 p) Stipendien
@@ -156,18 +169,12 @@ b) Regionale Verkehrsbetriebe Schaffhausen RVSH
 Volkswirtschaftsdepartement
 1 Der Aufgabenbereich des Volkswirtschaftsdepartementes umfasst:
 
-a)
-b)
-c)
-d)
-e)
+a) Industrie, Gewerbe und Arbeit
+b) Wirtschaftsförderung
 
-Industrie, Gewerbe und Arbeit
-Wirtschaftsförderung
-Landwirtschaft
-Tourismus
-Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
-
+c) Landwirtschaft
+d) Tourismus
+e) Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
 f) Justizverwaltung (inkl. Staatsanwaltschaft)
 g) Justizvollzug 20)
 h) Gefängnis 5)
@@ -180,7 +187,7 @@ n) Bodenrecht
 o) Vermessung
 p) Meliorationswesen
 q) Handelsregister
-r) Aufsicht über die berufliche Vorsorge und Stiftungen
+r) Aufsicht über die Stiftungen 22)
 s) Statistik
 t) Datenschutz
 2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
@@ -264,6 +271,7 @@ i) Feuerpolizei 14)
 3 Dem Finanzdepartement werden zugeordnet:
 a) Kantonale Pensionskasse Schaffhausen
 b) Gebäudeversicherung
+
 c) Finanzkontrolle 10)
 
 II.
@@ -331,9 +339,13 @@ Amtsblatt 1986, S. 435
 17) Aufgehoben durch RRB vom 20. Dezember 2005, in Kraft getreten am 1.
 Januar 2006 (Amtsblatt 2005, S. 1785).
 18) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft getreten am 1. Januar
+
 2006 (Amtsblatt 2005, S. 1785).
 19) Fassung gemäss RRB vom 17. Januar 2006, in Kraft getreten am 1. Februar
 2006 (Amtsblatt 2006, S. 86).
-
 20) Fassung gemäss V vom 19. Dezember 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 1851).
+21) Eingefügt durch RRB vom 19. Juni 2007, in Kraft getreten am 1. Juli 2007
+(Amtsblatt 2007, S. 901).
+22) Fassung gemäss RRB vom 19. Juni 2007, in Kraft getreten am 1. Juli 2007
+(Amtsblatt 2007, S. 901).
