@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/13078/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/13080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -1326,21 +1326,6 @@ sind.
 
 1
 
-131.1
-
-24
-5
-
-Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer
-Namensliste ausgedruckt, wenn namentliche Abstimmung verlangt worden ist. Die
-Namensliste wird öffentlich zugänglich gemacht.
-6
-Durch Handerheben wird abgestimmt:
-a. in besonderen Fällen auf Anordnung der Präsidentin oder des Präsidenten;
-b. wenn die elektronische Abstimmungsanlage ihren Dienst versagt.
-
-7
-
 § 83
 Protokoll der Landratssitzungen
 1
@@ -1359,16 +1344,30 @@ Einsprachen sind unverzüglich beim Büro einzureichen. Wenn das Büro einen
 Der Antragsteller oder die Antragstellerin kann den Entscheid des Büros innert
 fünf Tagen seit Bekanntgabe beim Landrat anfechten.
 
+131.1
+
+24
+5
+
+Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer
+Namensliste im Internet öffentlich zugänglich gemacht.1
+6
+Durch Handerheben wird abgestimmt:
+a. in besonderen Fällen auf Anordnung der Präsidentin oder des Präsidenten;
+b. wenn die elektronische Abstimmungsanlage ihren Dienst versagt.
+
+7
+
 In den Fällen gemäss Absatz 6 stellt die Ratspräsidentin oder der Ratspräsident
 fest, ob das Mehr unzweifelhaft ist oder ob die Stimmen gezählt werden müssen.
 Jedes Ratsmitglied kann die Zählung verlangen.
 8
 Die Ratspräsidentin oder der Ratspräsident kann mitstimmen und gibt bei
 Stimmengleichheit den Stichentscheid.
-§ 86
-Namentliche Abstimmung
-Bei einer namentlichen Abstimmung sind die Namen mit dem Entscheid der
-Stimmenden zu protokollieren.
+§ 86 2
+Abstimmungen mit Namensliste
+Bei einer Abstimmung gemäss § 85 Absatz 5 sind die Namen mit dem Entscheid
+der Stimmenden zu protokollieren.
 
 IV.
 
@@ -1422,13 +1421,15 @@ Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 
 § 88
 Einzelwahl
-1
 Bei Stimmengleichheit im zweiten Wahlgang findet ein dritter Wahlgang statt.
 Sind auch dann die Stimmen gleich, so entscheidet das vom Ratspräsidenten
 oder der Ratspräsidentin gezogene Los.
 2
 Sind mehrere gleichartige Einzelwahlen vorzunehmen, so kann der Landrat die
 Durchführung aller Wahlen in einem Wahlakt beschliessen.
+
+1
+
 § 89
 Listenwahl
 1
@@ -1438,13 +1439,18 @@ Diese darf höchstens so viele Namen aufweisen, als Personen zu wählen sind.
 2
 Das absolute Mehr wird errechnet, indem die Zahl der gültigen Stimmen durch
 die doppelte Zahl der zu Wählenden geteilt wird. Die auf den Quotienten folgende
-höhere ganze Zahl ist das absolute Mehr.
+1
+2
+
+Fassung vom 15. Februar 2007 (GS 36.26), in Kraft seit 1. Juli 2007 (berichtigt am22. März 2007 (GS 36.67).
+Fassung vom 15. Februar 2007 (GS 36.26), in Kraft seit 1. Juli 2007.
 
 131.1
 
 25
-3
 
+höhere ganze Zahl ist das absolute Mehr.
+3
 Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so sind jene
 mit der höheren Stimmenzahl gewählt. Ergeben sich wegen gleicher Stimmenzahl
 überzählige Gewählte, so findet ein zweiter Wahlgang statt, bei dem das relative
@@ -1458,6 +1464,8 @@ Stimmengleichheit, so entscheidet das vom Ratspräsidenten oder der Ratspräside
 V.
 
 26
+§ 93
+Inkrafttreten
 Die Geschäftsordnung tritt zusammen mit dem Landratsgesetz in Kraft1 .
 
 Medien
@@ -1498,9 +1506,6 @@ unterbreiten.
 
 1
 
-§ 93
-
-Inkrafttreten
 1
 
 77 - 1.9.2006
