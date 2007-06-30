@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Verordnung über das EDV-Grundbuch"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/10796/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/10798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "pdf"
 ---
@@ -15,65 +15,23 @@ format: "pdf"
 
 Verordnung
 über das EDV-Grundbuch
-Vom 7. April 1998 1
+
+211.61
+
+2
+
+Als weitere Hilfsregister dürfen Listen erstellt werden über alle im Grundbuch
+eingetragenen Rechte, die Personen zustehen.
+§ 61
+
+Vom 7. April 1998
+
+1
 
 GS 33.0257
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 Verfassung des Kantons Basel-Landschaft vom vom 17. Mai 1984 beschliesst:
-§1
-EDV-Grundbuch
-Der Regierungsrat ermächtigt die Bezirksschreibereien einzeln zur Führung des
-EDV-Grundbuchs, wenn
-a. die Schulung des Personals abgeschlossen ist,
-b. das Grundbuch zu Ausbildungszwecken während einer bestimmten Zeitspanne sowohl auf Papier als auch auf EDV geführt wurde,
-c. eine Liste mit den Benutzeridentifikationen vorliegt.
-
-1
-
-2
-
-Der Bezirksschreiber bzw. die Bezirksschreiberin hat der Justiz-, Polizei- und
-Militärdirektion einen schriftlichen Antrag auf Ermächtigung einzureichen.
-§2
-Datenschutz- und Datensicherheitskonzept
-Die Justiz-, Polizei- und Militärdirektion erlässt für das EDV-Grundbuch ein
-Datenschutz- und Datensicherheitskonzept.
-§ 32
-Miteigentumsanteile an Grundstücken
-Miteigentumsanteile von Ehegatten und eingetragenen Partnerinnen oder eingetragenen Partnern sowie Miteigentumsanteile bei Autoabstellplätzen und dergleichen müssen nicht als eigene Grundstücke im Grundbuch aufgenommen werden.
-§4
-Weitere Personendaten in EDV-Eigentümerregister
-In das EDV-Eigentümerregister werden ausser den durch die Grundbuchverordnung vorgeschriebenen Daten folgende Personendaten aufgenommen:
-
-1
-2
-
-Vom Bund genehmigt am 3. September 1998.
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-
-78 - 1.1.2007
-
-211.61
-
-2
-a.
-b.
-c.
-d.
-e.
-
-Allianzname,
-Zivilstand,
-Güterstand,
-Wohnadresse,
-Heimatort oder Staatsangehörigkeit.
-
-§5
-Weitere Hilfsregister
-Als weitere Hilfsregister dürfen Listen erstellt werden über alle im Grundbuch
-eingetragenen Rechte, die Personen zustehen.
-§ 61
 
 Online-Zugriff auf Daten des Grundbuchs für Behörden,
 Gemeinden und Träger öffentlicher Aufgaben2
@@ -82,13 +40,46 @@ Einen Online-Zugriff auf alle Daten des Grundbuchs haben:
 a. die Bezirksschreibereien,
 b. die Finanzkontrolle,
 c. das Inspektorat der Bezirksschreibereien,
-d. die Steuerverwaltung.
-e.3 die Bezirksgerichte.
+d. die Steuerverwaltung,
+e.3 die Bezirksgerichte,
+f.4 der Ombudsman.
 2
+
+§1
+
+2
+
+§2
+Datenschutz- und Datensicherheitskonzept
+Die Justiz-, Polizei- und Militärdirektion erlässt für das EDV-Grundbuch ein
+Datenschutz- und Datensicherheitskonzept.
+§ 33
+Miteigentumsanteile an Grundstücken
+Miteigentumsanteile von Ehegatten und eingetragenen Partnerinnen oder eingetragenen Partnern sowie Miteigentumsanteile bei Autoabstellplätzen und dergleichen müssen nicht als eigene Grundstücke im Grundbuch aufgenommen werden.
+§4
+Weitere Personendaten in EDV-Eigentümerregister
+In das EDV-Eigentümerregister werden ausser den durch die Grundbuchverordnung vorgeschriebenen Daten folgende Personendaten aufgenommen:
+a. Allianzname,
+b. Zivilstand,
+c. Güterstand,
+d. Wohnadresse,
+e. Heimatort oder Staatsangehörigkeit.
+§5
+1
+2
+3
+
+Weitere Hilfsregister
+
+Vom Bund genehmigt am 3. September 1998.
+Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+
+79 - 1.9.2007
 
 Einen Online-Zugriff auf alle Daten des Grundbuchs ihres Gemeindebanns
 haben die Notarinnen und Notare der Gemeinden.
-3 4
+3 5
 Einen Online-Zugriff auf Grundstücksbeschreibung, Namen und Identifikation
 der Eigentümerschaft, Eigentumsform und Erwerbsdatum, Dienstbarkeiten,
 Grundlasten und Anmerkungen haben:
@@ -114,54 +105,39 @@ das Forstamt beider Basel,
 11 das Generalsekretariat der Direktionen,
 12 das Kantonale Amt für Industrie, Gewerbe und Arbeit,
 13 das Kantonale Sozialamt,
+14 das Kantonsgericht,
+15 die Landeskanzlei,
+16 das Landwirtschaftliche Zentrum Ebenrain,
+17 das Lufthygieneamt beider Basel,
+18 die mandatierten Nachführungsgeometerinnen und Nachführungsgeometer,
 1
 2
 3
 4
+5
 
 Fassung vom 14. Oktober 2003 (GS 35.2), in Kraft seit 1. Februar 2004. Vom Bund genehmigt am 22. Dezember 2003.
 Fassung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
 Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
+Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
 Fassung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
 
 211.61
 
 3
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-
-das Kantonsgericht,
-die Landeskanzlei,
-das Landwirtschaftliche Zentrum Ebenrain,
-das Lufthygieneamt beider Basel,
-die mandatierten Nachführungsgeometerinnen und Nachführungsgeometer,
-die Polizei Basel-Landschaft
-der Rechtsdienst des Regierungsrates,
-die Rheinhäfen,
-das Sicherheitsinspektorat,
-das Staatsarchiv,
-das Statistische Amt,
-die Statthalterämter,
-das Tiefbauamt,
-das Verfahrensgericht in Strafsachen,
-das Vermessungs- und Meliorationsamt,
-die Betreiberinnen und Betreiber von Elektrizitätsverteilnetzen.
-
-4 1
+19 die Polizei Basel-Landschaft
+20 der Rechtsdienst des Regierungsrates,
+21 die Rheinhäfen,
+22 das Sicherheitsinspektorat,
+23 das Staatsarchiv,
+24 das Statistische Amt,
+25 die Statthalterämter,
+26 das Tiefbauamt,
+27 das Verfahrensgericht in Strafsachen,
+28 das Vermessungs- und Meliorationsamt,
+29 ...1
+30 2 Baurekurskommission.
+4 3
 
 Einen Online-Zugriff auf Grundstücksbeschreibung, Namen und Identifikation
 der Eigentümerschaft, Eigentumsform und Erwerbsdatum, Dienstbarkeiten,
@@ -170,9 +146,9 @@ a. das Amt für Liegenschaftsverkehr,
 b. das Steuer- und Enteignungsgericht.
 5-8
 
-...2
+...4
 
-§ 6a 3
+§ 6a 5
 
 Online-Zugriff auf Daten des Grundbuchs für weitere
 Benutzerkreise
@@ -182,27 +158,33 @@ Aufgaben im Hypothekargeschäft benötigen, können erhalten:
 a. die Banken,
 b. die Pensionskassen,
 c. die Versicherungen.
+1 bis 6
+Einen Online-Zugriff auf Grundstücksbeschreibung, Namen und Identifikation der Eigentümerschaft, Eigentumsform und Erwerbsdatum, Dienstbarkeiten,
+Grundlasten und öffentliche Anmerkungen erhalten:
+a. die Betreiberinnen und Betreiber von Elektrizitätsverteilnetzen,
+b. die Konzessionärinnen und Konzessionäre für die Grundversorgung mit
+Fernmeldediensten,
 2
-
-Der Online-Zugriff für diese Benutzerkreise ist kostenpflichtig. Es können
-Gebühren erhoben werden, die sich nach der Anzahl der Online-Zugriffe und
-dem Aufwand für die Kontrolle des Online-Zugriffs richten.
 
 1
 2
 3
-
-Fassung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
-Aufgehoben am 27. September 2005 (GS 35.667), mit Wirkung ab 1. Oktober 2005.
-Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
-
-78 - 1.1.2007
+4
+5
+6
+7
 
 211.61
 
 4
+3
 
-§ 6b1
+Im öffentlichen Datennetz hat jede Person einen Online-Zugriff auf die Daten
+des Grundbuchs, über die ohne Glaubhaftmachen eines Interesses Auskunft
+verlangt werden kann. Die Suche erfolgt grundstücksbezogen. Serienanfragen
+sind unzulässig.1
+
+§ 6b2
 Bewilligung und Modalitäten des Online-Datenbezugs
 1
 Die Suche erfolgt grundstücksbezogen und personenbezogen.
@@ -228,6 +210,7 @@ d.
 sie liefern dem Inspektorat der Bezirksschreibereien oder der vom ihm
 beauftragten Fachstelle die erforderlichen Auskünfte und Unterlagen.
 5
+
 Das Inspektorat der Bezirksschreibereien überprüft, ob der Online-Datenbezug
 bestimmungsgemäss erfolgt ist. Es kann dafür zulasten der Benutzerkreise
 externe Fachleute beiziehen. Bei Missbrauch kann der Online-Zugriff entzogen
@@ -236,48 +219,81 @@ werden.
 Die im Abrufverfahren bezogenen Daten des Grundbuchs stellen nur ein Informationsmittel dar. Für die Richtigkeit dieser Daten wird jede Gewährleistung
 ausgeschlossen. Rechtswirkung haben nur die von den Grundbuchämtern
 ausgestellten beglaubigten Grundbuchauszüge.
-
 §7
 Rechtwirksamkeit von Grundbucheintragungen
 Der Grundbuchverwalter kann die Berechtigung zur Erklärung der Rechtswirksamkeit von Grundbucheintragungen an geeignete Personen übertragen.
+
+...7
+Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
+Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
+Fassung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
+Aufgehoben am 27. September 2005 (GS 35.667), mit Wirkung ab 1. Oktober 2005.
+Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
+Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
+Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
+
+79 - 1.9.2007
+
 §8
 Handänderungsanzeigen
 Handänderungsanzeigen dürfen elektronisch erstellt und übermittelt werden.
-§9
-Datenübernahme
-Bei der Datenübernahme in das EDV-Grundbuch können die Stichworte der
-Grundbucheintragungen der geltenden Wegleitung über die Stichwortwahl
-angepasst werden.
-§ 10
-Inspektorat der Bezirksschreibereien
-Das Inspektorat der Bezirksschreibereien ist zuständig für:
+§ 93
 1
+2
+3
 
+Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
 Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
-
-5
+Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
 
 211.61
 
-a.
+5
 
-die Meldung von wesentlichen Änderungen des Systems zur Führung des
+§ 9a 1
+Einsicht in raumbezogene Daten des GIS
+Die Benutzerkreise gemäss §§ 6 und 6a dieser Verordnung haben zugleich
+Einsicht in die raumbezogenen Daten der Informationsdienste des Geografischen
+Informationssystems.
+§ 10
+Inspektorat der Bezirksschreibereien
+Das Inspektorat der Bezirksschreibereien ist zuständig für:
+a. die Meldung von wesentlichen Änderungen des Systems zur Führung des
 EDV-Grundbuchs an das Eidgenössische Amt für Grundbuch- und Bodenrecht,
-den Erlass von ergänzenden Weisungen betreffend Führung des EDVGrundbuches.
+b. den Erlass von ergänzenden Weisungen betreffend Führung des EDVGrundbuches.
+§ 10a 2
+Gebühren
+Der Online-Zugriff für die Benutzerkreise gemäss § 6a Absätze 1 und 1 bis ist
+kostenpflichtig.
+2
+Pro antragstellende Unternehmung werden erhoben:
+a. eine Jahrespauschale von 500 Franken (inklusive Kontoeinrichtung und
+Routinekontrolle der Zugriffe ohne Beizug Dritter),
+b. die effektiven Auslagen für den Beizug externer Fachleute gemäss § 6b
+Absatz 5, sofern auf Grund der Resultate der Routinekontrolle konkrete
+Hinweise auf einen missbräuchlichen Datenbezug vorliegen.
 
-b.
+1
+
+3
+
+Angebrochene Jahresperioden werden anteilmässig in Rechnung gestellt.
 
 § 11
 Inkrafttreten
-Die Verordnung bedarf der Genehmigung des Bundes 1 .
+Die Verordnung bedarf der Genehmigung des Bundes 3 .
 2
-Der Regierungsrat beschliesst das Inkrafttreten2 .
+Der Regierungsrat beschliesst das Inkrafttreten4 .
 1
 
 1
 2
+3
+4
 
+Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
+Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
 Vom Bund genehmigt am 3. September 1998.
 Vom Regierungsrat am 22. September 1998 auf den 1. Oktober 1998 in Kraft gesetzt.
 
-78 - 1.1.2007
+79 - 1.9.2007
