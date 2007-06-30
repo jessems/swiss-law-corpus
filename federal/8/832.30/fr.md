@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, OPA)"
 short: "OPA"
 lang: "fr"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20061101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des maladies professionnelles
 832.30
 
 (Ordonnance sur la prévention des accidents, OPA)
-du 19 décembre 1983 (Etat le 24 octobre 2006)
+du 19 décembre 1983 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -1396,7 +1396,8 @@ téléphériques de chantiers;
 installations techniques de l’armée qui, en temps de paix, sont entretenues ou
 exploitées par les travailleurs des entreprises en régie;
 
-10. installations de sécurité aérienne (art. 2, al. 3, let. d).
+10. installations de sécurité aérienne (art. 2, al. 3, let. d);
+11.72 équipements sous pression.
 3 La CNA surveille dans toutes les entreprises l’application des prescriptions sur la
 
 prévention des risques particuliers d’accidents inhérents à la personne du travailleur.
@@ -1417,7 +1418,7 @@ d’annoncer des travaux particulièrement dangereux pour la santé; il consulte
 3 La CNA peut émettre des directives sur les valeurs limites de concentration des
 
 substances toxiques et sur les valeurs admissibles des agents physiques aux postes de
-travail.72
+travail.73
 Art. 51
 
 Organisations spécialisées
@@ -1438,6 +1439,7 @@ Aux fins de coordonner les domaines de compétence des organes d’exécution, l
 commission de coordination peut notamment:
 
 72
+73
 
 22
 
@@ -1450,12 +1452,8 @@ b.
 organiser, d’entente avec la CNA, la collaboration des organes cantonaux
 d’exécution de la LTr dans le domaine de compétence de la CNA;
 
-c.
-
-confier aux organes fédéraux d’exécution de la LTr ou à la CNA des tâches
-qu’un organe cantonal n’est pas en mesure de remplir, faute de personnel ou
-de moyens matériels ou techniques, et cela jusqu’à ce que cet organe dispose
-des moyens nécessaires.
+Introduit par l'art. 17 al. 2 de l'O du 15 juin 2007 relative à l'utilisation des équipements
+sous pression (RS 832.312.12).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
@@ -1463,7 +1461,14 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 
 Ordonnance
 
-Art. 52a73
+c.
+
+confier aux organes fédéraux d’exécution de la LTr ou à la CNA des tâches
+qu’un organe cantonal n’est pas en mesure de remplir, faute de personnel ou
+de moyens matériels ou techniques, et cela jusqu’à ce que cet organe dispose
+des moyens nécessaires.
+
+Art. 52a74
 
 Directives de la commission de coordination
 
@@ -1478,7 +1483,7 @@ concrétisées par les directives, s’il observe ces dernières.
 
 autre manière que celle qui est prévue par les directives, s’il prouve que la sécurité
 des travailleurs est également garantie.
-Art. 5374
+Art. 5375
 
 Compétences de la commission de coordination
 
@@ -1499,9 +1504,14 @@ c.
 promouvoir l’information et l’instruction des employeurs et des travailleurs
 dans l’entreprise, l’information des organes d’exécution ainsi que la formation et le perfectionnement de leurs agents;
 
-d.75 charger les organes d’exécution de la LTr d’annoncer des entreprises, installations, équipements de travail et travaux de construction déterminés qui
+d.76 charger les organes d’exécution de la LTr d’annoncer des entreprises, installations, équipements de travail et travaux de construction déterminés qui
 relèvent du domaine de compétence de la CNA ainsi que certains travaux
 dangereux pour la santé;
+
+74
+75
+76
+
 e.
 
 développer la coordination entre l’exécution de la présente ordonnance et
@@ -1512,17 +1522,6 @@ f.
 organiser et coordonner avec d’autres institutions la formation complémentaire ou postgraduée et la formation continue des spécialistes de la sécurité
 au travail dans le cadre des prescriptions du Conseil fédéral.
 
-Art. 54
-
-Règlement d’indemnisation
-
-La commission de coordination établit le règlement d’indemnisation des organes
-d’exécution et le soumet à l’approbation du département.
-
-73
-74
-75
-
 Introduit par le ch. I de l’O du 5 mai 1999 (RO 1999 1752).
 Nouvelle teneur selon le ch. I de l’O du 5 mai 1999 (RO 1999 1752).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
@@ -1531,9 +1530,15 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 23
 
 832.30
-Art. 55
+Art. 54
 
 Prévention des accidents et des maladies professionnels
+
+Règlement d’indemnisation
+
+La commission de coordination établit le règlement d’indemnisation des organes
+d’exécution et le soumet à l’approbation du département.
+Art. 55
 
 Organisation
 
@@ -1541,12 +1546,12 @@ Organisation
 
 l’approbation du département. Elle peut, selon les besoins, charger des commissions
 spécialisées d’examiner des questions particulières et se faire assister par des experts
-et des représentants d’organisations intéressées.76
+et des représentants d’organisations intéressées.77
 2 La CNA assure le secrétariat de la commission de coordination.
 
 Art. 56
 
-Acquisition de données77
+Acquisition de données78
 
 Les organes d’exécution et les assureurs doivent fournir à la commission de coordination les renseignements lui permettant de constituer les bases nécessaires à son
 action, notamment à l’établissement de statistiques et au calcul du supplément de
@@ -1559,7 +1564,7 @@ Consultation des organisations intéressées
 
 La commission de coordination doit consulter les organisations intéressées avant
 toute décision importante. Par décisions importantes on entend notamment:
-a.78 l’émission de directives;
+a.79 l’émission de directives;
 b.
 
 l’élaboration de programmes de sécurité;
@@ -1584,13 +1589,10 @@ Rapports d’activité
 1 Les organes d’exécution présentent chaque année à la commission de coordination
 
 un rapport sur leur activité en matière de sécurité au travail.
-2 Chaque année, jusqu’à la fin juillet au plus tard, la commission de coordination
 
-soumet à l’approbation du Conseil fédéral un rapport sur son activité de l’année précédente. Une fois approuvé, ce rapport est rendu public.
-
-76
 77
 78
+79
 
 24
 
@@ -1604,6 +1606,10 @@ Nouvelle teneur selon le ch. I du l’O du 5 mai 1999 (RO 1999 1752).
 
 Ordonnance
 
+2 Chaque année, jusqu’à la fin juillet au plus tard, la commission de coordination
+
+soumet à l’approbation du Conseil fédéral un rapport sur son activité de l’année précédente. Une fois approuvé, ce rapport est rendu public.
+
 Chapitre 2
 
 Prévention des accidents non professionnels
@@ -1613,10 +1619,10 @@ Art. 59
 
 CNA et les autres assureurs gèrent une institution de droit privé appelée
 «Bureau suisse de prévention des accidents» (bpa), dont le champ d’activité s’étend
-à toute la Suisse.79
+à toute la Suisse.80
 
 2 Le bpa encourage la prévention des accidents non professionnels, en particulier des
-accidents de la circulation, de sport et au foyer, notamment:80
+accidents de la circulation, de sport et au foyer, notamment:81
 
 a.
 
@@ -1633,7 +1639,7 @@ donne les efforts entrepris dans ce domaine.
 4 Chaque année, jusqu’à la fin juillet au plus tard, le bpa présente au Conseil fédéral
 
 un rapport sur l’activité qu’il a déployée durant l’année précédente à charge du supplément de prime pour la prévention des accidents et maladies professionnels
-(art. 88, al. 2, LAA). Ce rapport est rendu public.81
+(art. 88, al. 2, LAA). Ce rapport est rendu public.82
 
 Titre 3
 Chapitre 1
@@ -1649,15 +1655,14 @@ Conseils
 
 1 Les organes d’exécution informent de manière appropriée les employeurs et les
 
-travailleurs ou leurs représentants au sein de l’entreprise des obligations leur incombant et des possibilités s’offrant à eux en matière de sécurité au travail.82
+travailleurs ou leurs représentants au sein de l’entreprise des obligations leur incombant et des possibilités s’offrant à eux en matière de sécurité au travail.83
 2 L’employeur a le droit de demander conseil à l’organe d’exécution compétent au
 
 sujet des mesures de sécurité qu’il doit prendre.
-
-79
 80
 81
 82
+83
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
@@ -1683,7 +1688,7 @@ tenu de permettre aux organes d’exécution compétents, pendant les heures de 
 et, en cas d’urgence, également en dehors de celles-ci, d’accéder à tous les locaux et
 postes de travail, d’effectuer des vérifications et de prélever des échantillons.
 1bis Les travailleurs ou leurs représentants au sein de l’entreprise doivent, à leur
-demande, être associés d’une manière appropriée aux visites d’entreprises et enquêtes effectuées par les organes d’exécution.83
+demande, être associés d’une manière appropriée aux visites d’entreprises et enquêtes effectuées par les organes d’exécution.84
 2 Les organes d’exécution sont autorisés à interroger l’employeur et, hors de la pré-
 
 sence de tiers, les travailleurs occupés dans l’entreprise, sur l’application des prescriptions relatives à la sécurité au travail.
@@ -1715,7 +1720,7 @@ L’organe d’exécution compétent est tenu d’examiner les plaintes pour ino
 de prescriptions sur la sécurité au travail et, lorsqu’elles sont fondées, de procéder
 conformément aux art. 62, 64 à 69.
 
-83
+84
 
 26
 
@@ -1730,7 +1735,7 @@ Section 2
 
 Instructions
 
-Art. 6484
+Art. 6485
 
 Décision
 
@@ -1745,7 +1750,7 @@ doit informer les travailleurs ou leurs représentants au sein de
 l’entreprise des exigences formulées par les organes d’exécution.
 Art. 65
 
-Confirmation d’exécution de l’employeur85
+Confirmation d’exécution de l’employeur86
 
 1 L’employeur doit aviser l’organe d’exécution qui a pris la décision, au plus tard à
 l’expiration du délai qui lui a été imparti, de l’exécution des mesures ordonnées.
@@ -1768,7 +1773,7 @@ d’une autre manière aux prescriptions sur la sécurité au travail, son entre
 En cas d’urgence, les mesures nécessaires de contrainte (art. 67) seront prises.
 2 L’augmentation
 
-de prime est fixée conformément à l’art. 113, al. 2, de l’ordonnance du 20 décembre 198286 sur l’assurance-accidents et ordonnée par l’organe
+de prime est fixée conformément à l’art. 113, al. 2, de l’ordonnance du 20 décembre 198287 sur l’assurance-accidents et ordonnée par l’organe
 d’exécution compétent qui indiquera à partir de quand et pour quelle durée elle est
 valable. L’assureur doit prendre immédiatement la décision d’augmentation. Il
 adresse un double de celle-ci à l’organe d’exécution.
@@ -1776,16 +1781,10 @@ adresse un double de celle-ci à l’organe d’exécution.
 
 tation de prime, le nouvel assureur doit percevoir la surprime. Avant de fixer la
 prime, il doit s’assurer qu’elle n’a pas fait l’objet d’une augmentation.
-Art. 67
 
-Mesures de contrainte
-
-1 Si un employeur ne donne pas suite à une décision exécutoire, l’organe d’exécution
-
-compétent peut, au besoin avec le concours de l’autorité cantonale (art. 68), prendre
-84
 85
 86
+87
 
 Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2374).
@@ -1799,8 +1798,15 @@ RS 832.202
 
 Prévention des accidents et des maladies professionnels
 
+Art. 67
+
+Mesures de contrainte
+
+1 Si un employeur ne donne pas suite à une décision exécutoire, l’organe d’exécution
+
+compétent peut, au besoin avec le concours de l’autorité cantonale (art. 68), prendre
 les mesures nécessaires au rétablissement de l’ordre légal (art. 41 de la LF du
-20 déc. 1968 sur la procédure administrative87); ces mesures peuvent s’accompagner
+20 déc. 1968 sur la procédure administrative88); ces mesures peuvent s’accompagner
 d’une augmentation de prime.
 2 Si la vie ou la santé de travailleurs est directement et sérieusement menacée, l’or-
 
@@ -1827,15 +1833,12 @@ a.
 
 l’employeur prend une autre mesure aussi efficace, ou
 
-b.88
-
-l’application de la prescription serait d’une rigueur excessive et que la dérogation demandée est compatible avec la protection des travailleurs.
-
+b.89 l’application de la prescription serait d’une rigueur excessive et que la dérogation demandée est compatible avec la protection des travailleurs.
 2 Avant
 
 de présenter sa demande, l’employeur doit consulter, conformément à
 l’art. 6a, les travailleurs touchés ou leurs représentants au sein de l’entreprise. Il doit
-consigner le résultat de cette consultation dans sa requête.89
+consigner le résultat de cette consultation dans sa requête.90
 3 L’octroi ou le refus de l’autorisation est notifié à l’employeur au moyen d’une
 
 décision. L’employeur doit porter à la connaissance des travailleurs intéressés, de
@@ -1843,12 +1846,12 @@ manière appropriée, l’autorisation qui lui a été accordée.
 4 Lorsque c’est l’organe cantonal d’exécution de la LTr qui est compétent pour
 
 accorder une autorisation, il requiert au préalable le rapport de l’organe d’exécution
-fédéral et, par son intermédiaire, celui de la CNA.90
+fédéral et, par son intermédiaire, celui de la CNA.91
 
-87
 88
 89
 90
+91
 
 28
 
@@ -1864,7 +1867,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 
 Ordonnance
 
-Chapitre 391 Banque de données de la commission de coordination
+Chapitre 392 Banque de données de la commission de coordination
 Art. 69a
 1 La banque de données relatives à l’exécution des prescriptions sur la sécurité au
 
@@ -1910,7 +1913,7 @@ le département peut édicter des prescriptions sur la prévention des maladies 
 travaux ainsi que sur la prévention de risques particuliers d’accidents inhérents à la
 personne du travailleur.
 
-91
+92
 
 Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2917).
@@ -1934,14 +1937,14 @@ Généralités
 criptions sur la prévention dans le domaine de la médecine du travail soient soumis à
 des examens médicaux préventifs. Un examen préventif doit en outre être demandé à
 la CNA dès qu’il apparaît qu’un travailleur court un danger accru.
-2 La CNA détermine le genre des examens et surveille leur exécution.92
+2 La CNA détermine le genre des examens et surveille leur exécution.93
 3 L’employeur doit confier ces examens au médecin le plus proche qui soit apte à y
 
-procéder. La CNA peut aussi les faire elle-même ou y faire procéder.93
+procéder. La CNA peut aussi les faire elle-même ou y faire procéder.94
 4 Les examens faits, le médecin adresse à la CNA le rapport qui lui est demandé,
 
 dans lequel il fait part de son avis quant à l’aptitude du travailleur (art. 78). S’il y a
-des raisons pour que le travailleur cesse immédiatement d’exercer l’activité dangereuse, le médecin en informe la CNA sans délai.94
+des raisons pour que le travailleur cesse immédiatement d’exercer l’activité dangereuse, le médecin en informe la CNA sans délai.95
 Art. 72
 
 Examens d’embauche
@@ -1952,24 +1955,24 @@ vaux, tout nouveau travailleur auquel s’appliquent les prescriptions sur la pr
 dans le domaine de la médecine du travail. Celle-ci examine si le travailleur a déjà
 fait l’objet d’une décision quant à son aptitude à exécuter les travaux en cause
 (art. 78) et indique à l’employeur si un examen d’embauche est nécessaire. La CNA
-peut autoriser des dérogations à l’obligation d’annoncer les nouveaux travailleurs.95
+peut autoriser des dérogations à l’obligation d’annoncer les nouveaux travailleurs.96
 2 Les travailleurs auxquels s’appliquent les prescriptions sur les examens préventifs
 
 et qui n’ont pas fait l’objet d’une décision quant à leur aptitude, doivent subir un
 examen médical au plus tard 30 jours après réception de la communication de la
-CNA.96
+CNA.97
 3 Les travailleurs appelés à exécuter des travaux dans l’air comprimé, comme les tra-
 
 vaux en plongée ou en caissons, doivent être immédiatement annoncés. L’examen
 d’embauche doit avoir lieu avant le début des travaux. Le travailleur ne doit pas être
-occupé à de tels travaux avant que la CNA ne se soit prononcée sur son aptitude.97
+occupé à de tels travaux avant que la CNA ne se soit prononcée sur son aptitude.98
 
-92
 93
 94
 95
 96
 97
+98
 
 30
 
@@ -1994,19 +1997,19 @@ Ordonnance
 
 examen d’embauche avant le début des travaux ou y procéder elle-même si une
 occupation, même de courte durée, peut mettre en danger le travailleur ou que la
-poursuite de sa formation dépende de la décision d’aptitude.98
+poursuite de sa formation dépende de la décision d’aptitude.99
 Art. 73
 
 Examens de contrôle
 
 1 Selon le résultat de l’examen médical et les conditions de travail, la CNA prescrit
 
-des examens de contrôle périodiques.99
+des examens de contrôle périodiques.100
 2 Les travailleurs qui, à la date fixée pour un examen de contrôle, n’exercent pas de
 
 travaux rendant ce contrôle obligatoire, ne doivent être réexaminés que lorsqu’ils
 sont réaffectés à de tels travaux. Dans ce cas, l’examen de contrôle doit avoir lieu
-dans les 30 jours qui suivent la reprise de l’activité en cause.100
+dans les 30 jours qui suivent la reprise de l’activité en cause.101
 Art. 74
 
 Examens ultérieurs
@@ -2037,13 +2040,13 @@ prochain examen ultérieur.
 
 remet au travailleur, à l’intention du nouvel employeur.
 
-98
 99
+100
 
 Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1895).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-100 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+101 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 31
@@ -2064,7 +2067,7 @@ tant que l’examen n’a pas été effectué et que la CNA ne s’est pas prono
 la maladie professionnelle en cause ou qu’il en résulte une aggravation de celle-ci ou
 encore si le travailleur subit un accident en raison d’un risque inhérent à sa personne,
 les prestations d’assurance en espèces sont réduites ou refusées conformément à
-l’art. 21, al. 1, LPGA.101
+l’art. 21, al. 1, LPGA.102
 
 Chapitre 3
 
@@ -2079,14 +2082,14 @@ Décision quant à l’aptitude d’un travailleur
 auquel s’appliquent les prescriptions sur la prévention dans le domaine de la médecine du travail, ou de l’autoriser à exécuter ce travail à certaines conditions (aptitude
 conditionnelle). L’employeur reçoit une copie de la décision. Si le travailleur est en
 mesure d’exécuter sans condition le travail considéré (aptitude), la CNA l’en
-informe ainsi que l’employeur.102
+informe ainsi que l’employeur.103
 2 L’inaptitude ne peut être prononcée que si le travailleur est sérieusement menacé
 
 par la poursuite de l’activité exercée jusqu’alors. Elle peut être temporaire ou permanente. La décision doit attirer l’attention du travailleur sur les possibilités qu’il a
-d’être conseillé et indemnisé (art. 82, 83 et 86).103
-3 ...104
+d’être conseillé et indemnisé (art. 82, 83 et 86).104
+3 ...105
 
-Art. 79105
+Art. 79106
 
 Obligation d’annoncer
 
@@ -2095,11 +2098,11 @@ les travailleurs auxquels les prescriptions sur l’inaptitude leur paraissent a
 même s’il s’agit de travailleurs d’une entreprise non assujettie aux prescriptions sur
 la prévention dans le domaine de la médecine du travail.
 
-101
 102
 103
 104
 105
+106
 
 32
 
@@ -2124,7 +2127,7 @@ Effets des décisions
 1 Si une décision constate l’aptitude, elle est valable jusqu’à la date fixée pour un
 
 nouvel examen de contrôle ou jusqu’à l’expiration du délai au terme duquel un examen de contrôle est prévu (art. 73). Sa validité expire cependant de manière anticipée lorsque des symptômes de maladie ou un accident viennent entre-temps remettre
-en cause l’aptitude. Dans ce cas, l’employeur doit informer la CNA.106
+en cause l’aptitude. Dans ce cas, l’employeur doit informer la CNA.107
 2 Si une décision constate une aptitude conditionnelle, le travailleur doit respecter les
 
 conditions qui lui sont imposées en vue de protéger sa santé.
@@ -2135,7 +2138,7 @@ S’il est déjà occupé à un travail de ce genre, il doit l’abandonner dans
 par la CNA.
 4 L’employeur est solidairement responsable de l’exécution de la décision.
 
-Art. 81107
+Art. 81108
 
 Inobservation d’une décision
 
@@ -2154,22 +2157,22 @@ Art. 82
 Le travailleur qui est définitivement ou temporairement exclu d’un travail peut
 demander conseil à la CNA. Celle-ci doit le renseigner de manière complète sur la
 portée pratique de l’exclusion et lui indiquer les organismes auxquels il peut s’adresser dans la recherche d’un emploi approprié.
-Art. 82a108
+Art. 82a109
 
 Emoluments
 
 La réglementation prévue à l’art. 72a de l’ordonnance du 20 décembre 1982 sur
-l’assurance-accidents109 est applicable par analogie.
+l’assurance-accidents110 est applicable par analogie.
 
-106
+107
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-107 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+108 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3921).
-108 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+109 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3921).
-109 RS 832.202
+110 RS 832.202
 
 33
 
@@ -2179,9 +2182,9 @@ Prévention des accidents et des maladies professionnels
 
 Section 2
 
-Indemnité journalière de transition110
+Indemnité journalière de transition111
 
-Art. 83111
+Art. 83112
 
 Droit
 
@@ -2194,7 +2197,7 @@ Montant et durée
 
 1 L’indemnité journalière de transition correspond à la pleine indemnité journalière
 
-prévue à l’art. 17, al. 1, de la loi.112
+prévue à l’art. 17, al. 1, de la loi.113
 2 Elle est versée pendant quatre mois au plus.
 
 Art. 85
@@ -2202,7 +2205,7 @@ Art. 85
 Versement
 
 1 L’indemnité journalière de transition est payée mensuellement, après coup.
-2 ...113
+2 ...114
 
 Section 3
 
@@ -2216,17 +2219,17 @@ Droit
 
 a été déclaré apte à l’accomplir à certaines conditions reçoit de l’assureur une
 indemnité pour changement d’occupation lorsque:
-a.114 du fait de la décision et malgré des conseils personnels et le versement d’une
+a.115 du fait de la décision et malgré des conseils personnels et le versement d’une
 indemnité journalière de transition, et compte tenu par ailleurs de l’effort que
 l’on peut raisonnablement attendre de lui pour qu’il compense le préjudice
 qu’il subit sur le marché du travail, ses possibilités de gain demeurent considérablement réduites;
 b.
 
-110
 111
 112
 113
 114
+115
 
 34
 
@@ -2248,7 +2251,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 
 Ordonnance
 
-c.115 il présente à l’assureur de l’employeur qui l’occupait au moment où la décision a été prise, une demande à cet effet dans une période de deux ans à
+c.116 il présente à l’assureur de l’employeur qui l’occupait au moment où la décision a été prise, une demande à cet effet dans une période de deux ans à
 compter du moment où la décision est passée en force ou de l’extinction du
 droit à une indemnité journalière de transition.
 2 Si durant le délai de deux ans prévu à l’al. 1, let. b, le travailleur a été empêché
@@ -2259,7 +2262,7 @@ d’une période équivalente à celle de l’incapacité de travail.
 3 Si le travailleur n’a pas exercé l’activité dangereuse pendant la durée de 300 jours
 prévue à l’al. 1, let. b, pour la seule raison que le genre de ce travail ne le permettait
 pratiquement pas, il a néanmoins droit à l’indemnité pour changement d’occupation
-s’il a régulièrement travaillé.116
+s’il a régulièrement travaillé.117
 
 Art. 87
 
@@ -2275,24 +2278,24 @@ salaire le gain assuré au sens de l’art. 15 de la loi.
 rement des indemnités journalières ou une rente pour les suites d’un accident ou
 d’une maladie professionnels en rapport avec l’activité qui avait fait l’objet de la
 décision, l’indemnité pour changement d’occupation peut être imputée totalement ou
-partiellement sur ces prestations.117
+partiellement sur ces prestations.118
 3 L’indemnité pour changement d’occupation est versée pendant quatre ans au plus.
 
-Art. 88118
+Art. 88119
 
 Versement
 
 L’indemnité pour changement d’occupation est payable d’avance chaque mois.
 
-115
+116
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1393).
-116 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 117 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 118 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+119 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 35
@@ -2303,15 +2306,15 @@ Prévention des accidents et des maladies professionnels
 
 Section 4
 Réduction des indemnités journalières de transition ou des indemnités
-pour changement d’occupation119
+pour changement d’occupation120
 Art. 89
 1 Si l’indemnité journalière de transition ou l’indemnité pour changement d’occupa-
 
-tion concourt avec les prestations d’autres assurances sociales, elle est réduite conformément à l’art. 69 LPGA.120
+tion concourt avec les prestations d’autres assurances sociales, elle est réduite conformément à l’art. 69 LPGA.121
 2 L’indemnité pour changement d’occupation est réduite ou refusée conformément à
 
 l’art. 21, al. 1 et 4, LPGA, si l’ayant droit a aggravé sa situation sur le marché du
-travail:121
+travail:122
 a.
 
 en n’observant pas les prescriptions sur les examens préventifs dans le
@@ -2321,7 +2324,7 @@ b.
 
 en n’abandonnant pas l’activité interdite ou
 
-c.122 en ne se respectant pas les conditions figurant dans une décision d’aptitude
+c.123 en ne se respectant pas les conditions figurant dans une décision d’aptitude
 conditionnelle.
 
 Titre 5
@@ -2343,7 +2346,7 @@ Le supplément de prime pour la prévention des accidents et maladies profession
 (art. 87 LAA) sert à couvrir les frais suivants:
 a.
 
-119
+120
 
 les frais des organes d’exécution de la LTr, pour la surveillance exercée, en
 vertu de la présente ordonnance, sur l’application des prescriptions de sécurité au travail dans les entreprises à l’exception des frais occasionnés par la
@@ -2352,11 +2355,11 @@ procédure d’approbation des plans et d’autorisation d’exploiter (art. 7 e
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-120 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3921).
 121 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3921).
-122 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+122 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3921).
+123 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 36
@@ -2388,8 +2391,8 @@ e.
 les frais occasionnés aux assureurs par l’exécution de mandats spéciaux de la
 commission de coordination;
 
-f.123 les frais occasionnés aux organes d’exécution par la mise en oeuvre de la loi
-fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils techniques124 dans le domaine de la sécurité au travail.
+f.124 les frais occasionnés aux organes d’exécution par la mise en oeuvre de la loi
+fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils techniques125 dans le domaine de la sécurité au travail.
 Art. 92
 
 Affectation du supplément de prime
@@ -2420,11 +2423,11 @@ Fixation du supplément de prime
 Le Conseil fédéral fixe le supplément de prime dans une ordonnance spéciale. En
 règle générale, ce supplément sera adapté aux circonstances tous les cinq ans.
 
-123
+124
 
 Introduite par le ch. II 1 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 853).
-124 RS 819.1
+125 RS 819.1
 
 37
 
@@ -2475,23 +2478,23 @@ Calcul du supplément de prime
 
 supplément de prime pour la prévention des accidents non professionnels
 (art. 88, al. 2, LAA) doit être calculé de manière à permettre aux assureurs qui participent à la gestion de l’assurance-accidents de payer au moins leur quote-part
-annuelle au bpa (art. 59).125
+annuelle au bpa (art. 59).126
 
 2 La CNA et les autres assureurs présentent leur proposition concernant la fixation
 du supplément de prime au Conseil fédéral. Celui-ci consulte les organisations intéressées.
 
-Art. 99126
+Art. 99127
 
 Fixation du supplément de prime
 
 Le Conseil fédéral fixe le supplément de prime dans une ordonnance spéciale. En
 règle générale, ce supplément sera adapté aux circonstances tous les cinq ans.
 
-125
+126
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-126 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+127 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 38
@@ -2506,25 +2509,25 @@ Affectation du supplément de prime
 
 1 Les assureurs ne peuvent utiliser le supplément de prime que pour:
 
-a.127 payer leur quote-part au bpa;
+a.128 payer leur quote-part au bpa;
 b.
 
 financer des mesures de prévention des accidents non professionnels prises
 par eux-mêmes ou par des tiers;
 
-c.128 réunir des données statistiques spéciales destinées au bpa, aux fins de prévenir des accidents non professionnels.
+c.129 réunir des données statistiques spéciales destinées au bpa, aux fins de prévenir des accidents non professionnels.
 2 Les assureurs tiennent un compte séparé au sujet de l’affectation du supplément de
 
 prime.
 
-...129
-Art. 101130
+...130
+Art. 101131
 
 Titre 6
 
 ...
 
-Art. 102 et 103131
+Art. 102 et 103132
 
 Titre 7
 
@@ -2543,14 +2546,14 @@ Abrogation de dispositions en vigueur
 Sont abrogées:
 a.
 
-127
 128
 129
 130
 131
 132
+133
 
-l’ordonnance du 23 décembre 1960132 relative à la prévention des maladies
+l’ordonnance du 23 décembre 1960133 relative à la prévention des maladies
 professionnelles;
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
@@ -2570,17 +2573,17 @@ Prévention des accidents et des maladies professionnels
 
 b.
 
-l’ordonnance du 8 mai 1968133 sur la coordination de l’exécution de la loi
+l’ordonnance du 8 mai 1968134 sur la coordination de l’exécution de la loi
 sur l’assurance en cas de maladie et d’accidents et de la loi sur le travail dans
 le domaine de la prévention des accidents et des maladies professionnelles;
 
 c.
 
-l’ordonnance du Département fédéral de l’intérieur du 9 février 1970134 relative à l’exécution des mesures de prévention des accidents dans l’agriculture;
+l’ordonnance du Département fédéral de l’intérieur du 9 février 1970135 relative à l’exécution des mesures de prévention des accidents dans l’agriculture;
 
 d.
 
-l’ordonnance du Département fédéral de l’intérieur du 14 janvier 1965135
+l’ordonnance du Département fédéral de l’intérieur du 14 janvier 1965136
 concernant la composition de la Commission technique prévue à l’art. 22 de
 l’ordonnance II sur l’assurance-accidents, du 3 décembre 1917, et les
 indemnités à verser à ses membres.
@@ -2589,11 +2592,11 @@ Art. 106
 
 Modifications de dispositions existantes
 
-1. L’ordonnance du 14 novembre 1979136 réglant la communication des décisions
+1. L’ordonnance du 14 novembre 1979137 réglant la communication des décisions
 pénales prises par les autorités cantonales est modifiée comme il suit:
 Art. 4, ch. 19bis
 ...
-2. L’ordonnance du 26 janvier 1972137 relative à la loi sur la durée du travail est
+2. L’ordonnance du 26 janvier 1972138 relative à la loi sur la durée du travail est
 modifiée comme il suit:
 Art. 24, al. 1, let. a et b
 ...
@@ -2603,7 +2606,6 @@ Maintien en vigueur de dispositions existantes
 
 Demeurent provisoirement en vigueur:
 
-133
 134
 135
 136
@@ -2611,20 +2613,21 @@ Demeurent provisoirement en vigueur:
 138
 139
 140
+141
 
 40
 
 a.
 
-l’ordonnance III du 26 mars 1969138 concernant l’exécution de la loi fédérale
+l’ordonnance III du 26 mars 1969139 concernant l’exécution de la loi fédérale
 sur le travail dans l’industrie, l’artisanat et le commerce. (Hygiène et prévention des accidents dans les entreprises industrielles), en ce qui concerne la
 procédure d’approbation des plans et d’autorisation d’exploiter ainsi que
 l’hygiène;
 
 b.
 
-les ordonnances concernant la prévention des accidents et des maladies professionnelles139 qui ont été édictées en application de la loi fédérale du
-13 juin 1911140 sur l’assurance en cas de maladie et d’accidents;
+les ordonnances concernant la prévention des accidents et des maladies professionnelles140 qui ont été édictées en application de la loi fédérale du
+13 juin 1911141 sur l’assurance en cas de maladie et d’accidents;
 
 [RO 1968 641]
 [RO 1970 287]
@@ -2632,7 +2635,7 @@ les ordonnances concernant la prévention des accidents et des maladies professi
 [RO 1979 1953, 1980 1031, 1981 572 art. 72 ch. 1. RO 1984 1350 art. 6 al. 1]
 RS 822.211. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
 [RO 1969 569. RO 1993 2553 art. 41 al. 1]
-RS 832.311.12, 832.311.16, 832.312.11, 832.312.13, 832.312.16/.314.12
+RS 832.311.12, 832.311.16, 832.312.13, 832.312.17/.314.12
 [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2 ,
 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,
 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511.
@@ -2644,23 +2647,23 @@ Ordonnance
 
 c.
 
-l’ordonnance du 12 mai 1971141 sur les mesures de prévention des accidents
+l’ordonnance du 12 mai 1971142 sur les mesures de prévention des accidents
 à prendre en cas de construction ou de transformation de bâtiments ruraux;
 
 d.
 
-l’ordonnance du Département fédéral de l’intérieur du 26 décembre 1960142
+l’ordonnance du Département fédéral de l’intérieur du 26 décembre 1960143
 concernant les mesures techniques pour la prévention des maladies professionnelles provoquées par des substances chimiques;
 
 e.
 
 l’ordonnance I du Département fédéral de l’économie du 8 septembre
-1948143 concernant les mesures techniques de protection et de lutte contre la
+1948144 concernant les mesures techniques de protection et de lutte contre la
 silicose;
 
 f.
 
-l’ordonnance II du Département fédéral de l’économie du 10 octobre 1951144
+l’ordonnance II du Département fédéral de l’économie du 10 octobre 1951145
 concernant les mesures techniques de protection et de lutte contre la silicose.
 
 Art. 108
@@ -2670,7 +2673,7 @@ Dispositions transitoires
 1 Les directives d’ordre technique et administratif édictées avant l’entrée en vigueur
 
 de la présente ordonnance ainsi que les décisions passées en force concernant la
-soumission d’entreprises aux prescriptions sur les mesures d’ordre médical de l’ordonnance du 23 décembre 1960145 relative à la prévention des maladies professionnelles conservent leur validité. Il en est de même des décisions d’aptitude ou d’inaptitude.
+soumission d’entreprises aux prescriptions sur les mesures d’ordre médical de l’ordonnance du 23 décembre 1960146 relative à la prévention des maladies professionnelles conservent leur validité. Il en est de même des décisions d’aptitude ou d’inaptitude.
 2 Les bâtiments et autres constructions existants ainsi que les installations et appa-
 
 reils techniques existants qui ne répondent pas aux exigences de la présente ordonnance ne peuvent continuer d’être utilisés que si la sécurité des travailleurs est
@@ -2687,17 +2690,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-Disposition finale de la modification du 1er juin 1993146
+Disposition finale de la modification du 1er juin 1993147
 La commission de coordination informe le département, dans le délai d’un an à
 compter de l’entrée en vigueur de la présente modification, de l’état d’avancement
 des travaux d’élaboration des directives prévues à l’art. 11b.
 
-141
 142
 143
 144
 145
 146
+147
 
 [RO 1971 749. RO 2005 4289 art. 85 let. g]
 RS 832.321.11
