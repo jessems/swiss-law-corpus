@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/349"
 title: "Ordonnance du 27 avril 2005 sur les mesures de lutte contre une pandémie d'influenza (Ordonnance sur la pandémie d'influenza, OPI)"
 short: "OPI"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20050601-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les mesures de lutte contre une pandémie d’influenza
 (Ordonnance sur la pandémie d’influenza, OPI)
-du 27 avril 2005 (Etat le 17 mai 2005)
+du 27 avril 2005 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 10 et 38, al. 1, de la loi du 18 décembre 1970 sur les épidémies1,
@@ -33,27 +33,36 @@ Art. 2
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
-
-menace de pandémie: l’intervalle entre la première apparition d’un nouveau
-type de virus Influenza, pathogène pour l’être humain et se propageant rapidement, et le début de la pandémie d’influenza;
-
+a.2 menace de pandémie: l’intervalle entre la première apparition d’un nouveau
+type de virus Influenza, pathogène pour l’être humain et ayant un potentiel
+élevé d’évolution en virus pandémique, et le début de la pandémie d’influenza;
 b.
+
+Art. 3
 
 pandémie: une poussée à l’échelle mondiale, massive et limitée dans le
 temps, de cas de maladie chez l’être humain, causée par un nouveau type de
 virus Influenza se propageant rapidement, très contagieux et contre lequel
 une grande partie de la population mondiale n’a pas d’immunité.
-
-Art. 3
-
 Communication
 
 Se fondant sur une déclaration correspondante de l’Organisation mondiale de la
 santé (OMS), le Conseil fédéral, sur proposition du Département fédéral de
 l’intérieur (département), annonce aux autorités et à la population le début et la fin
 de la menace de pandémie ou de la pandémie.
+
+RO 2005 2137
+1
+RS 818.101
+2
+Nouvelle teneur selon le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
+
+1
+
+818.101.23
 Art. 4
+
+Lutte contre les maladies
 
 Cellule spéciale
 
@@ -62,16 +71,6 @@ Cellule spéciale
 met en place, sur proposition du département, une cellule spéciale chargée de le
 conseiller et de soutenir la Confédération et les cantons dans la coordination des
 mesures d’exécution. La cellule spéciale est dirigée par le département.
-RO 2005 2137
-1
-RS 818.101
-
-1
-
-818.101.23
-
-Lutte contre les maladies
-
 2 La cellule spéciale est composée de représentants des départements, de la Chancel-
 
 lerie fédérale, des cantons et de l’économie ainsi que, selon les besoins, d’autres
@@ -132,6 +131,10 @@ population en vaccins contre l’influenza (vaccins), en médicaments ayant
 une action spécifique contre l’influenza (médicaments antiviraux) et autres
 médicaments appropriés contre l’influenza et à la constitution de réserves;
 
+Ordonnance sur la pandémie d'influenza
+
+818.101.23
+
 e.
 
 des critères permettant d’établir un ordre de priorité des personnes auxquelles les vaccins, les médicaments antiviraux et autres médicaments
@@ -142,11 +145,7 @@ f.
 des recommandations sur les mesures concernant la vaccination de la population et l’administration de médicaments antiviraux et autres médicaments
 appropriés contre l’influenza, en cas de pandémie;
 
-Ordonnance sur la pandémie d'influenza
-
 g.
-
-818.101.23
 
 des recommandations sur les mesures de santé publique à prendre en vue
 d’empêcher l’introduction, la propagation et la réapparition de l’influenza
@@ -160,18 +159,7 @@ Mesures
 
 Le département établit, en se fondant sur le plan en cas de pandémie, des mesures à
 prendre en vue d’une menace de pandémie ou d’une pandémie.
-Art. 9
-
-Approvisionnement en médicaments
-
-1 L’office prend, en cas de menace de pandémie ou de pandémie, les mesures adé-
-
-quates pour l’approvisionnement en vaccins, en médicaments antiviraux et autres
-médicaments appropriés contre l’influenza.
-2 Il peut conclure des contrats de livraison, ou tout autre accord adéquat, avec les
-
-personnes fabriquant ou distribuant les médicaments susmentionnés, les matières
-premières ou les produits intermédiaires inclus.
+Art. 93
 Art. 10
 
 Réserves de médicaments antiviraux et autres médicaments
@@ -190,7 +178,17 @@ Exportation de médicaments
 En cas de menace de pandémie ou de pandémie, le Conseil fédéral peut limiter ou
 interdire l’exportation de vaccins, de médicaments antiviraux ou d’autres médicaments appropriés contre l’influenza, face à, ou en prévision d’une pénurie de ces
 médicaments.
+
+3
+
+Abrogé par le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
+
+3
+
+818.101.23
 Art. 12
+
+Lutte contre les maladies
 
 Ordre de priorité
 
@@ -200,13 +198,6 @@ caments antiviraux ou d’autres médicaments appropriés contre l’influenza, 
 menace et en utilisant un ordre de priorité et une clé de distribution. A cet effet, il
 travaille en collaboration avec les cantons et tient compte dans la mesure du possible
 de leurs desiderata.
-
-3
-
-818.101.23
-
-Lutte contre les maladies
-
 2 L’attribution vise à assurer le plus grand bénéfice pour la santé de la population; en
 
 particulier, des soins de santé adéquats et le fonctionnement de services essentiels
@@ -229,31 +220,47 @@ les personnes présentant un risque de mortalité élevé en cas d’influenza.
 3 Au demeurant, l’attribution s’applique selon des critères médicaux et éthiques
 
 reconnus. Les besoins économiques doivent être pris en considération.
-Art. 13
+Art. 134
 
-Prise en charge des coûts de l’achat et de la distribution du vaccin
+Prise en charge des coûts de distribution des vaccins
 
-1 La Confédération prend en charge, pendant une menace de pandémie ou pendant la
-
-pandémie, les coûts de l’achat du vaccin, si ce n’est qu’ainsi que l’approvisionnement et une distribution équitable peuvent être assurés.
-2 Les coûts de la distribution de ce vaccin, en particulier l’organisation et l’exploitation de centres de vaccination, sont pris en charge par les cantons.
+Les cantons prennent en charge, pendant une menace de pandémie ou pendant la
+pandémie, les coûts de la distribution des vaccins prépandémiques et pandémiques.
 
 Section 4
 Mesures à prendre après une menace de pandémie ou une pandémie
-Art. 14
+Art. 145
 
 Renseignements
 
-Sur demande de l’office, l’Institut suisse des produits thérapeutiques lui fournit des
-renseignements sur les effets et les événements indésirables qui sont dus ou pourraient être dus aux vaccins contre l’influenza.
-Art. 15
+Sur demande de l’office, l’Institut suisse des produits thérapeutiques (institut) lui
+fournit des renseignements sur les effets indésirables ou les incidents qui sont dus ou
+peuvent être dus aux vaccins, aux médicaments antiviraux et aux autres médicaments appropriés contre l’influenza.
+Art. 156
 
-Appréciation des lésions postvaccinales
+Appréciation des effets des médicaments
 
-L’office édicte, après avoir pris l’avis des cantons, des recommandations concernant
-l’appréciation médicale des lésions postvaccinales consécutives à la vaccination
-contre l’influenza effectuée en cas de menace de pandémie ou de pandémie.
+En cas de menace de pandémie ou de pandémie, l’office édicte, après avoir pris
+l’avis des cantons et de l'institut, des recommandations concernant l’appréciation
+médicale des effets indésirables ou des incidents qui sont dus ou peuvent être dus
+aux vaccins, aux médicaments antiviraux et aux autres médicaments appropriés
+contre l’influenza.
+
+4
+5
+6
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
+Nouvelle teneur selon le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
+Nouvelle teneur selon le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
+
+Ordonnance sur la pandémie d'influenza
+
 Art. 16
+
+818.101.23
 
 Fin des mesures
 
@@ -266,13 +273,8 @@ Rapport
 Après la fin de la menace de pandémie ou de la pandémie, le département établit, en
 collaboration avec les cantons et à l’intention du Conseil fédéral, un rapport sur
 l’adéquation, l’efficacité et l’efficience des mesures prises.
-4
-
-Ordonnance sur la pandémie d'influenza
 
 Section 5
-
-818.101.23
 
 Entrée en vigueur
 
