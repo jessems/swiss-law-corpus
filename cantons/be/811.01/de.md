@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105852/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/105855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -346,9 +346,10 @@ Art. 17 [Fassung vom 6. 2. 2001]
 4. Aufsichtsrechtliche Massnahmen
 4.1 Verwarnung
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann mittels Verwarnung den
-Bewilligungsentzug androhen, wenn die Betriebsinhaberin oder der Betriebsinhaber berufliche oder
-betriebliche Pflichten verletzt, Auflagen oder Bedingungen missachtet oder auf andere Weise gegen die
-Vorschriften dieses Gesetzes oder dessen Ausführungserlasse verstossen hat.
+Bewilligungsentzug androhen, wenn die Inhaberin oder der Inhaber einer Berufsausübungs- oder einer
+Betriebsbewilligung [Fassung vom 28. 11. 2006] berufliche oder betriebliche Pflichten verletzt, Auflagen
+oder Bedingungen missachtet oder auf andere Weise gegen die Vorschriften dieses Gesetzes oder
+dessen Ausführungserlasse verstossen hat.
 Art. 17a [Eingefügt am 6. 2. 2001]
 4.2 Widerruf und Entzug der Bewilligung
 1 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion widerruft eine Berufsausübungs- oder
@@ -682,32 +683,22 @@ nichts anderes verfügt haben.
 
 zuständigen Stelle der Gesundheits- und Fürsorgedirektion zur Sicherung der Diagnose.
 Art. 35a [Eingefügt am 6. 2. 2001]
-14. Organentnahme
-14.1 bei Verstorbenen
-1 Die Entnahme von Organen und Gewebe bei Verstorbenen zu Transplantationszwecken oder von
+14. Organ- und Gewebeentnahme [Fassung vom 28. 11. 2006]
+1 Die Entnahme von Organen und Gewebe zu Transplantationszwecken richtet sich nach der
 
-Gewebe zu Forschungszwecken ist zulässig, wenn die verstorbene Person oder an ihrer Stelle die
-nächsten Angehörigen oder eine ihr nahe stehende Person nichts anderes verfügt haben.
-2 Die Entnahme von Organen oder Gewebe zu anderen Zwecken ist nur zulässig, wenn die verstorbene
+Transplantationsgesetzgebung des Bundes. [Fassung vom 28. 11. 2006]
+2 Die Entnahme von Gewebe bei Verstorbenen zu Forschungszwecken ist zulässig, wenn die verstorbene
 
-Person oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende Person ausdrücklich
-eingewilligt haben.
-3 Der Tod ist durch eine Ärztin oder durch einen Arzt festzustellen, die oder der weder an der Entnahme
+Person oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende Person nichts anderes
+verfügt haben. [Fassung vom 28. 11. 2006]
+3 Die Entnahme von Organen und Gewebe bei Verstorbenen zu anderen Zwecken ist nur zulässig, wenn
 
-und Verpflanzung noch an der Betreuung der Organempfängerin oder des Organempfängers beteiligt ist.
+die verstorbene Person oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende Person
+ausdrücklich eingewilligt haben. [Fassung vom 28. 11. 2006]
 4 Die Bevölkerung ist auf angemessene Weise über die Rechte und Pflichten bei der Organentnahme zu
 
 informieren.
-Art. 35b [Eingefügt am 6. 2. 2001]
-14.2 bei Lebenden
-1 Die Entnahme von Organen oder Gewebe an Lebenden zu Transplantationszwecken ist nur zulässig,
-
-wenn die betroffene Person schriftlich eingewilligt hat.
-2 Die Einwilligung darf nicht von einer Person eingeholt werden, die die Empfängerin oder den Empfänger
-
-ärztlich betreut.
-3 Die Entnahme lebenswichtiger, nicht regenerierbarer Organe ist unzulässig.
-4 Die Entnahme von Fötalgewebe ist nur zulässig, wenn die betroffene Frau schriftlich eingewilligt hat.
+Art. 35b... [Aufgehoben am 28. 11. 2006]
 
 Art. 36 [Fassung vom 6. 2. 2001]
 15. Behandlung von Sterbenden
@@ -720,16 +711,14 @@ Massnahmen, so ist dieser Wille zu respektieren.
 anerkannten Regeln, unter welchen medizinischen Voraussetzungen ausnahmsweise auch ohne
 ausdrückliche Einwilligung einer Patientin oder eines Patienten auf lebenserhaltende Massnahmen
 verzichtet werden kann.
-Art. 37 [Fassung vom 6. 2. 2001]
+Art. 37
 16. Todesfeststellung
-1 Der Tod ist durch eine Ärztin oder einen Arzt nach den Regeln der Fachkunde festzustellen.
-2 Der Regierungsrat bestimmt in Übereinstimmung mit den gesamtschweizerisch anerkannten Regeln,
+Die Todesfeststellung richtet sich nach der Transplantationsgesetzgebung des Bundes. [Fassung vom 28.
+11. 2006]
 
-wie der Todeseintritt im Hinblick auf Organtransplantationen festzulegen ist.
 Art. 38 [Fassung vom 6. 2. 2001]
 17. Ausführungsbestimmungen
 Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen über die Rechte und Pflichten
-
 der Fachpersonen. Er kann den Erlass und den Vollzug von Ausführungsbestimmungen betreffend die
 Berufsausübung und die Fort- und Weiterbildung an interkantonale Institutionen, an Private oder an die
 Gesundheits- und Fürsorgedirektion delegieren.
@@ -737,6 +726,7 @@ Gesundheits- und Fürsorgedirektion delegieren.
 III. Rechte und Pflichten der Patientinnen und Patienten [Titel Fassung vom 6. 2. 2001]
 1. Allgemeine Bestimmungen [Titel eingefügt am 6. 2. 2001]
 Art. 39 [Fassung vom 6. 2. 2001]
+
 1. Aufklärung
 1 Die Fachperson hat die Patientin oder den Patienten im Rahmen ihrer Zuständigkeit vollständig,
 
@@ -813,6 +803,7 @@ Art. 40b [Eingefügt am 6. 2. 2001]
 
 Behandlungsmassnahmen sie im Fall ihrer Urteilsunfähigkeit in einer bestimmten Situation erhalten oder
 verweigern will, so hat die Fachperson dies im Rahmen der Rechtsordnung zu beachten.
+
 2 Jede Person kann im Voraus bestimmen, wer im Fall ihrer Urteilsunfähigkeit über die zu treffenden
 
 Massnahmen aufzuklären und anzuhören ist.
@@ -869,7 +860,6 @@ können. Den betroffenen Personen ist soweit Freiheit zu belassen, als es mit ih
 3 Es ist die jeweils mildeste geeignete Zwangsmassnahme zu wählen. Sie darf nur so lange andauern, als
 
 die sie rechtfertigenden Voraussetzungen gegeben sind.
-
 Art. 41c [Eingefügt am 6. 2. 2001]
 4. Aufklärung, Patientenverfügung
 1 Die betroffene Person ist über die angeordneten medizinischen Zwangsmassnahmen sowie über ihr
@@ -880,6 +870,7 @@ geeigneter Form zu informieren.
 
 Zweck der medizinischen Zwangsmassnahme nicht verunmöglicht wird.
 Art. 41d [Eingefügt am 6. 2. 2001]
+
 5. Rekurs
 Die von der Zwangsmassnahme betroffene oder eine ihr nahe stehende Person kann gegen die
 Anordnung der Zwangsmassnahme innert zehn Tagen bei der Rekurskommission für fürsorgerische
@@ -916,7 +907,6 @@ Art. 46 [Fassung vom 17. 9. 1992]
 Für Rechtsmittel gegen Verfügungen und für Klagen gegenüber Staat und Gemeinden gelten die
 Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] und des Gemeindegesetzes
 [BSG 170.11].
-
 Art. 47 [Fassung vom 6. 2. 2001]
 2. Strafbestimmungen
 2.1 Verstoss gegen Vorschriften
@@ -985,7 +975,6 @@ der Verletzung zugunsten des Staates Bern.
 steht dem Staate ihm gegenüber eine Ersatzforderung in der Höhe des unrechtmässigen Vorteils zu.
 2. Einführungs- und Übergangsbestimmungen
 Art. 51
-
 Bewilligungen
 Bei Inkrafttreten dieses Gesetzes bestehende Bewilligungen behalten ihre Gültigkeit für die vorgesehene
 Dauer. Ein Widerruf oder Entzug richtet sich nach den Vorschriften dieses Gesetzes.
@@ -994,6 +983,7 @@ Privatapotheken
 1 Ärzte, welche beim Inkrafttreten dieses Gesetzes eine Privatapotheke führen, für welche die
 
 Voraussetzungen von Artikel 29 Absatz 2 nicht erfüllt sind, sind zu deren Weiterführung während
+
 längstens zehn Jahren berechtigt, sofern die fachlich einwandfreie Führung der Apotheke gewährleistet ist
 und die erforderlichen Einrichtungen vorhanden sind. Sie haben der Gesundheitsdirektion innert eines
 Jahres Meldung zu erstatten.
@@ -1037,7 +1027,6 @@ GS 1993/211, in Kraft am 1. 1. 1993
 GS 1993/233, in Kraft am 1. 1. 1994
 II.
 Der Fonds zur Krankheitsbekämpfung wird auf den 1. Januar 1994 aufgelöst. Ein allfälliger Aktiv- oder
-
 Passivsaldo ist im Jahre 1994 bei der Lastenverteilung zwischen Staat und Gemeinden gemäss Artikel 43
 des Gesundheitsgesetzes zu berücksichtigen.
 25.6.1996 G
@@ -1045,6 +1034,7 @@ BAG 97–3, in Kraft am 1. 2. 1997
 29.10.1997 V
 BAG 97–95, in Kraft am 1. 1. 1998
 9.9.1997 G
+
 über das Fürsorgewesen, BAG 98–12 (II.), in Kraft am 1. 7. 1998
 27.11. 2000 G
 über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
@@ -1073,3 +1063,5 @@ beschränkte Bewilligungsdauer.
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 5.6.2005 G
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
+28.11.2006 G
+BAG 07–51, in Kraft am 1. 7. 2007
