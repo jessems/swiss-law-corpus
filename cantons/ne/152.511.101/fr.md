@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.101"
 title: "Arrêté fixant les conditions et les modalités de remplacement de personnel et de création de nouveaux postes au sein de l'Etat"
 lang: "fr"
-version: "2006-03-08"
-source: "https://www.lexfind.ch/tolv/62897/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/62898/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11950"
 format: "pdf"
 ---
@@ -16,8 +16,11 @@ mars
 
 Arrêté
 fixant les conditions et les modalités
-de remplacement de personnel et de création de nouveaux
-postes au sein de l'Etat
+de remplacement de personnel et de création
+de nouveaux postes au sein de l'Etat
+
+Etat au
+1er juillet 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le programme de législature et le plan financier 2006-2009;
@@ -47,14 +50,13 @@ Les exceptions à ces principes sont définies à l'article 2.
 
 Exceptions
 
-Art. 2 Le Conseil d'Etat peut autoriser un nouvel engagement, un
-remplacement ou une compensation de la diminution de taux d'activité du
-personnel lorsque l'une des conditions suivantes est remplie:
+Art. 22) Le Conseil d'Etat peut autoriser de nouveaux engagements, des
+remplacements ou des compensations de la diminution de taux d'activité du
+personnel lorsque l'une au moins des conditions suivantes est remplie:
 a) la création d'un nouveau poste découle obligatoirement d'une
 réorganisation ou d'une restructuration préalablement approuvée par le
 Conseil d'Etat;
-b) une décision d'engagement a été prise avant l'entrée en vigueur du présent
-arrêté;
+b) abrogé
 c) l'engagement, le remplacement ou la compensation de la diminution de taux
 d'activité sont à charge de tiers, à hauteur de 75% au moins;
 d) l'activité de l'entité est gravement compromise en raison de sa taille et de
@@ -69,9 +71,12 @@ Art. 3 Les postes autorisés sont pourvus, par ordre de priorité, par:
 a) la mobilité professionnelle;
 b) les mesures d'insertion professionnelle;
 c) la voie de mise au concours ordinaire.
+
 FO 2006 No 19
 1)
 RSN 152.510
+2)
+Teneur selon A du 13 juin 2007 (FO 2007 N° 44)
 
 1
 
@@ -132,6 +137,8 @@ Perreux sur Boudry en s'inspirant du présent arrêté.
 Entrée en vigueur
 et exécution
 
+2
+
 Art. 8
 2
 
@@ -141,5 +148,3 @@ Le présent arrêté entre immédiatement en vigueur.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-2
