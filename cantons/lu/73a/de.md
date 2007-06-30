@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/59989/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/59994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -136,8 +136,8 @@ gemäss § 3 der Besoldungsordnung nicht einer Lohnklasse zugeordnet ist.
 5
 
 Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in den Anhängen zu
-dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Das
-Personalamt erlässt Weisungen dazu.
+dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die
+Dienststelle Personal 3a erlässt Weisungen dazu.
 6
 
 §7
@@ -179,7 +179,7 @@ ausserberufliche Erfahrung wie namentlich aus Familienarbeit oder Freiwilligenar
 
 Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder
 wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die
-Funktion vorgesehenen Lohnklasse eingereiht werden. 3a
+Funktion vorgesehenen Lohnklasse eingereiht werden. 3b
 3
 
 §9
@@ -297,7 +297,7 @@ aufgrund der erbrachten, abgerechneten Leistung ausgerichtet.
 Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen zusprechen.
 
 Die Departemente, die Staatskanzlei und die Gerichte können Vergütungen für gleichartige Tätigkeiten von
-Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die Stellungnahme des Personalamtes
+Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal
 einzuholen.
 3
 
@@ -394,7 +394,7 @@ aufgrund der tatsächlichen, abgerechneten Auslagen vergütet.
 
 Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der
 Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch Weisung einen pauschalen
-Spesenersatz festlegen. Zuvor ist die Stellungnahme des Personalamtes einzuholen.
+Spesenersatz festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal einzuholen.
 2
 
 3
@@ -402,7 +402,7 @@ Spesenersatz festlegen. Zuvor ist die Stellungnahme des Personalamtes einzuholen
 Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
 
 Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt.
-Das Personalamt erlässt dazu eine Wegleitung.
+Die Dienststelle Personal erlässt dazu eine Wegleitung.
 4
 
 § 23
@@ -437,7 +437,7 @@ Privatfahrzeuges ersetzt.
 Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie folgt ersetzt:
 
 Auto
-Motorräder bis 125 cm3
+Motorräder bis 125 cm 3
 Motorräder mit mehr als 125
 cm3
 Mofas
@@ -568,9 +568,9 @@ VI. Bewertung und Verrechnung von Naturalleistungen
 
 Mietwert der Dienstwohnung
 
-Das Personalamt legt nach Rücksprache mit dem kantonalen Amt für Hochbauten und Immobilien 4a den
-Mietwert der Dienstwohnungen periodisch fest. Es berücksichtigt den Marktwert und allfällige Nachteile, die
-mit der Benützung der Dienstwohnung verbunden sind.
+Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien 4a den Mietwert
+der Dienstwohnungen periodisch fest. Sie berücksichtigt den Marktwert und allfällige Nachteile, die mit der
+Benützung der Dienstwohnung verbunden sind.
 
 VII. Verschiedenes
 § 32
@@ -619,7 +619,7 @@ Leistung nach dem Beschäftigungsgrad.
 Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder
 einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen dieser Erben andere Personen, denen
 gegenüber eine Unterstützungspflicht bestand, ist die Besoldung mit den Sozialzulagen für einen weiteren
-Monat zu entrichten. 4b
+Monat zu entrichten.4b
 2
 
 § 36
@@ -687,12 +687,15 @@ Der Staatsschreiber: Viktor Baumeler
 2 G 2002 339 (SRL Nr. 73). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 2a Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 3 G 2002 342 (SRL Nr. 52). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-3a Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 415).
+3a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung
+«Personalamt» durch «Dienststelle Personal» ersetzt.
+3b Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 415).
 4 SRL Nr. 885. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-4a Gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente
-in Dienststellen vom 23. September 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde die Bezeichnung
-«Liegenschaftsverwaltung» durch «Amt für Hochbauten und Immobilien» ersetzt.
-4b Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2007 377).
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und
+Immobilien» durch «Dienststelle Immobilien» ersetzt.
+4b Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 5 SR 281.1
 6 K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
 
@@ -5807,7 +5810,7 @@ Schlichtungsstelle
 Schlichtungsstelle
 – Mitglieder der Schlichtungsstelle
 
-Justiz-, Gemeinde- und Kulturdepartement
+Justiz- und Sicherheitsdepartement 1
 – Präsident oder Präsidentin der
 Schlichtungsbehörde
 – Vizepräsident oder Vizepräsidentin der
@@ -5879,8 +5882,13 @@ Tierseuchenbekämpfung
 für amtliche Tätigkeiten inklusive
 Sitzungen mit Ausnahme des Ausstellens
 von Verkehrsscheinen
+– Präsident oder Präsidentin der
+Schlichtungsstelle nach dem Gesetz über
+soziale Einrichtungen
+– Mitglieder der Schlichtungsstelle nach dem
+Gesetz über soziale Einrichtungen
 
-Wirtschaftsdepartement
+Bau-, Umwelt- und Wirtschaftsdepartement 1
 – Viehwirtschaftsberater oder
 Viehwirtschaftsberaterin
 – Präsident oder Präsidentin der
@@ -5889,14 +5897,6 @@ Bodenrechtskommission
 – Sekretär oder Sekretärin der
 Bodenrechtskommission sowie deren
 Stellvertretung
-– Präsident oder Präsidentin der
-Kostenverteilerkommission für
-Landzusammenlegungen
-–
-
-Sekretär oder Sekretärin der
-Kostenverteilerkommission für
-Landzusammenlegungen
 
 Fr. 90.–/Stunde
 
@@ -5908,20 +5908,30 @@ Fr. 90.–/Stunde
 Fr. 50.–/Stunde
 Fr. 40.–/Stunde
 
+Fr. 80.–/Stunde 2
+Fr. 60.–/Stunde 2
+
 Fr. 45.–/Stunde
 Fr. 60.–/Stunde
 Fr. 50.–/Stunde
 Fr. 55.–/Stunde
-Fr. 60.–/Stunde
-
-Fr. 55.–/Stunde
 
 –
+–
+–
 
+Präsident oder Präsidentin der
+Kostenverteilerkommission für
+Landzusammenlegungen
+Sekretär oder Sekretärin der
+Kostenverteilerkommission für
+Landzusammenlegungen
 Sekretär oder Sekretärin der
 Schätzungskommission für die
 Zusammenlegung von Land und Wald
 
+Fr. 60.–/Stunde
+Fr. 55.–/Stunde
 Fr. 55.–/Stunde
 
 Gerichte
@@ -5976,30 +5986,40 @@ Arbeitsgerichts
 – Fachrichter oder Fachrichterin des
 Fr. 65.–/Stunde
 Arbeitsgerichts
-– Mitglieder der kantonalen
-Fr. 100.–/Stunde
-Schätzungskommission nach
-Enteignungsgesetz
-– Sekretär oder Sekretärin der kantonalen Fr. 65.–/Stunde
+
+–
+
+Mitglieder der kantonalen
 Schätzungskommission nach
 Enteignungsgesetz
 
 –
 
+Sekretär oder Sekretärin der kantonalen Fr. 65.–/Stunde
+Schätzungskommission nach
+Enteignungsgesetz
 Präsident oder Präsidentin der
-Kommission für bäuerliches Erbrecht
-
 Fr. 60.–/Stunde
-
-–
-
+Kommission für bäuerliches Erbrecht
 Mitglieder der Kommission für
+Fr. 50.–/Stunde
 bäuerliches Erbrecht
 
-Fr. 50.–/Stunde
+–
+–
+
+Fr. 100.–/Stunde
 
 Die Erhaltung der Kaufkraft dieser Lohnansätze wird aufgrund des Indexstandes November 2002 gemäss
 dem Landesindex der Konsumentenpreise (Mai 2000 = 100) berechnet.
+
+1
+
+Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft
+seit dem 1. Juli 2003 (G 2003 89).
+2
+Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008
+375).
 
 Anhang 4
 
@@ -6118,7 +6138,9 @@ Art der
 3.
 4.
 5.
+6.
 
+Änderung
 Änderung
 Änderung
 Änderung
@@ -6130,7 +6152,9 @@ Art der
 22. 11. 05
 11. 4. 06
 1. 12. 06
+14. 10. 08
 
+—
 —
 —
 —
@@ -6142,14 +6166,17 @@ G 2005 221
 G 2005 415
 G 2006 91
 G 2006 377
+G 2008 375
 
 Anhang 2
 Anhang 5
 §8
 §1
 § 35
+§§ 15, 32, Anhang 3
 
 eingefügt
+geändert
 geändert
 geändert
 geändert
