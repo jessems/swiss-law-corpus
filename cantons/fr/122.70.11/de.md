@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23074/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/23075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -2380,9 +2380,7 @@ Dieses Kapitel betrifft nur diejenigen Personalkategorien, für die keine
 besonderen Regelungen getroffen wurden.
 Art. 136 Fachleute für Justizvollzug in den Gefängnissen
 Die Fachleute für Justizvollzug, die am 1. Januar 1992 im Dienste des
-Amtes
-für
-Gefängnisse
+Zentralgefängnisses
 standen,
 erhalten
 eine
