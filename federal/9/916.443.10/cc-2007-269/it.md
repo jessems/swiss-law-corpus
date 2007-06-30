@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE)"
 short: "OITE"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20070501-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali
 (OITE)
-del 18 aprile 2007 (Stato 1° maggio 2007)
+del 18 aprile 2007 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 9 della legge federale del 9 marzo 19781 sulla protezione
@@ -1112,7 +1112,7 @@ di una partita proveniente da un Paese terzo mediante un’annotazione nel DVCE.
 
 34
 
-RS 632.10, All.
+RS 632.10 all.
 
 15
 
@@ -1397,22 +1397,31 @@ le partite soggette all’obbligo di controllo devono essere notificate presso u
 ufficio doganale designato dall’UFV d’intesa con l’Amministrazione delle
 dogane;
 
-c.
-
-le partite provenienti da Paesi terzi devono essere controllate dal veterinario
-di confine se non viene provato che sono state sottoposte a un controllo
 RS 631.0
-RS 916.443.11
+[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
+art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
+3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
+2006 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60]
 
 19
 
 916.443.10
 
+43
+44
+
+20
+
 Agricoltura
 
+c.
+
+le partite provenienti da Paesi terzi devono essere controllate dal veterinario
+di confine se non viene provato che sono state sottoposte a un controllo
 documentale, a un controllo d’identità e a un controllo fisico in un posto
 d’ispezione frontaliero dell’Unione europea e che sono state ammesse
 all’importazione nell’Unione europea;
+
 d.
 
 vengono controllate a campione le partite provenienti da:
@@ -1461,32 +1470,29 @@ transito per via aerea di animali provenienti da Paesi terzi e nell’ordinanza
 del 18 aprile 2007 concernente l’importazione e il transito per via aerea di
 prodotti animali provenienti da Paesi terzi.
 
-Art. 53
-
-Entrata in vigore
-
-1 Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° luglio 2007.
-2 Gli articoli 23–30 entrano in vigore il 1° maggio 2007.
-
-43
-44
-
-20
-
 RS 916.443.12
 RS 916.443.13
 
 Importazione, il transito ed esportazione di animali e prodotti animali
 
+Art. 53
+
 916.443.10
 
+Entrata in vigore
+
+1 Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° luglio 2007.
+2 Gli articoli 23–30 entrano in vigore il 1° maggio 2007.
 3 Gli articoli 64–75 dell’ordinanza del 20 aprile 198845 concernente l’importazione,
 il transito e l’esportazione di animali e prodotti animali sono abrogati il 1° maggio
 2007.
 
 45
 
-RS 916.443.11
+[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
+art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
+3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
+2006 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60]
 
 21
 
@@ -1732,180 +1738,50 @@ Le seguenti ordinanze sono modificate come segue:
 
 1. Ordinanza del 27 maggio 198147 sulla protezione degli animali
 Titolo prima dell’art. 57
-
-Capitolo 6a: Trasporti internazionali di animali
+...
 Art. 57
+....
+Art. 57a a 57g
+....
+Art. 66a e 66b
+...
 
-Controllo delle partite di animali
+2. Ordinanza del 17 ottobre 200148 sull’autorizzazione dei medicamenti
+Art. 35 cpv. 2 e 3
+...
 
-1 Nei posti d’ispezione frontalieri deve essere data priorità alle partite di animali.
-2 Le partite di animali possono essere trattenute soltanto se è necessario per la prote-
-
-zione degli animali o per i controlli di polizia sanitaria.
-3 I posti d’ispezione in cui si espletano le formalità di importazione e transito vanno
-
-informate quanto prima dell’arrivo degli animali.
-Art. 57a
-
-Autorizzazione
-
-1 Le imprese che trasportano animali verso l’estero o dall’estero a titolo professiona-
-
-le devono essere titolari di un’autorizzazione rilasciata dal Cantone.
-2 L’autorizzazione è rilasciata soltanto se l’impresa soddisfa i requisiti posti dalla
-
-presente ordinanza.
-3 L’autorizzazione è rilasciata per un anno.
-4 Le imprese con domicilio in un Paese membro dell’Unione europea devono pre-
-
-sentare, su richiesta, un’autorizzazione rilasciata dall’autorità competente di detto
-Paese.
-5 A ogni partita di animali è allegata una copia dell’autorizzazione.
-
-Art. 57b
-
-Notifica di infrazioni
-
-L’Ufficio federale comunica allo Stato in cui è registrata l’impresa i dettagli sulle
-violazioni accertate se esso è parte contraente della Convenzione europea del
-6 novembre 200348 sulla protezione degli animali nel trasporto internazionale.
+3. Ordinanza del 26 novembre 200349 sul bestiame da macello
+Titolo prima dell’art. 25a
+...
+Art. 25a
+...
 
 47
 48
+49
 
 26
 
-RS 455.1
-RS 0.452
+RS 455.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 812.212.1. La modifica qui appresso é inserita nell’O menzionata.
+RS 916.341. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Importazione, il transito ed esportazione di animali e prodotti animali
 
-Art. 57c
-
 916.443.10
 
-Piano di trasporto
+4. Ordinanza del 27 giugno 199550 sulle epizoozie
+Art. 303
+...
 
-1 Per il trasporto a titolo professionale di bovini, bufali, cavalli, ovini, caprini e suini
-
-verso l’estero e dall’estero deve essere redatto un piano di trasporto secondo le
-indicazioni dell’Ufficio federale qualora il trasporto duri più di otto ore.
-2 La persona responsabile del benessere degli animali registra nel piano di trasporto
-
-l’ora e il luogo in cui gli animali sono stati alimentati, abbeverati e hanno potuto
-riposarsi. Il documento va presentato all’autorità competente che ne faccia richiesta.
-Art. 57d
-
-Equipaggiamento particolare
-
-I veicoli devono essere muniti di attrezzature adeguate per il carico e lo scarico.
-Art. 57e
-
-Precauzioni particolari
-
-1 Le mammifere gravide non devono essere trasportate prima della data prevista del
-
-parto per un periodo corrispondente ad almeno il 10 per cento della durata della
-gestazione e per almeno una settimana dopo il parto.
-2 I mammiferi molto giovani non devono essere trasportati prima della cicatrizzazio-
-
-ne completa dell’ombelico.
-3 Prima che gli animali siano caricati per trasporti internazionali a titolo professiona-
-
-le, il veterinario ufficiale deve esaminarne l’idoneità al trasporto. Fa eccezione il
-trasporto di cavalli muniti di passaporto equino.
-Art. 57f
-
-Transito di animali
-
-Il transito di bovini, bufali, ovini, caprini e suini in Svizzera è limitato al traffico
-ferroviario e aereo.
-Art. 57g
-
-Trasporto via aerea
-
-Il trasporto via aerea degli animali deve rispettare le disposizioni IATA49.
-Art. 66a
-
-Esportazione temporanea di animali per l’attuazione di pratiche
-vietate
-
-1 È vietata l’esportazione temporanea di animali per l’attuazione di pratiche vietate
-di cui agli articoli 20 capoverso 1 e 22 capoverso 2 lettera g della legge del 9 marzo
-197850 sulla protezione degli animali e all’articolo 66 capoverso 1 lettere d, h e k
-della presente ordinanza.
-2 Gli animali sottoposti a pratiche vietate di cui al capoverso 1 non possono essere
-
-reimportati se sono stati esportati dalla Svizzera allo scopo di attuare tali pratiche.
-
-49
 50
 
-http://www.iata.org/ps/publications/9105.htm
-RS 455
+RS 916.401. La modifica qui appresso é inserita nell’O menzionata.
 
 27
 
 916.443.10
-Art. 66b
-
-Agricoltura
-
-Importazione di cani con orecchie o code recise
-
-1 È vietata l’importazione di cani con orecchie o code recise.
-2 Sono consentiti l’importazione temporanea di cani appartenenti a cittadini stranieri
-
-che vengono in Svizzera per vacanze o soggiorni di breve durata nonché le importazioni a titolo di trasloco di masserizie.
-
-2. Ordinanza del 17 ottobre 200151 sull’autorizzazione dei medicamenti
-Art. 35 cpv. 2 e 3
-2 Il richiedente deve fare in modo che l’autorizzazione sia presentata all’ufficio
-doganale al momento dell’importazione.
-3 Al momento dell’imposizione doganale l’ufficio doganale oblitera l’autorizzazione
-
-e la spedisce all’Istituto di virologia e immunoprofilassi dell’Ufficio federale di
-veterinaria.
-
-3. Ordinanza del 26 novembre 200352 sul bestiame da macello
-Titolo prima dell’art. 25a
-
-Sezione 5:
-Controllo della carne bovina di prima qualità in caso
-di importazione per via aerea
-Art. 25a
-
-Carne bovina di prima qualità
-
-Il servizio veterinario di confine controlla le partite di carne bovina di alta qualità in
-base ai criteri fissati negli Obblighi assunti dalla Svizzera il 12 aprile 197953 in
-materia d’importazione di carne bovina, conformemente alle istruzioni dell’Ufficio
-federale dell’agricoltura.
-
-4. Ordinanza del 27 giugno 199554 sulle epizoozie
-Art. 303
-
-Controlli nei macelli
-
-Il Dipartimento disciplina:
-
-51
-52
-53
-54
 
 28
 
-a.
-
-l’analisi degli animali da macello e delle carcasse nei macelli per accertare la
-presenza di eventuali epizoozie; e
-
-b.
-
-le misure da prendere in seguito al risultato dell’analisi.
-
-RS 812.212.1
-RS 916.341
-RS 0.632.231.53
-RS 916.401
+Agricoltura

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV)"
 short: "EDAV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20070501-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Tierprodukten
 916.443.10
 
 (EDAV)
-vom 18. April 2007 (Stand am 1. Mai 2007)
+vom 18. April 2007 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 9 des Tierschutzgesetzes vom 9. März 19781,
@@ -173,8 +173,9 @@ Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.10
 
-dern in die Gemeinschaft eingeführten Tieren sowie der Verordnung (EG) Nr.
-136/2004 der Kommission vom 22. Januar 200413 mit Verfahren für die Veterinärkontrollen von aus Drittländern eingeführten Erzeugnissen an den
+dern in die Gemeinschaft eingeführten Tieren sowie der Verordnung (EG)
+Nr. 136/2004 der Kommission vom 22. Januar 200413 mit Verfahren für die
+Veterinärkontrollen von aus Drittländern eingeführten Erzeugnissen an den
 Grenzkontrollstellen der Gemeinschaft;
 l.
 
@@ -185,7 +186,9 @@ TRACES-Systems und zur Änderung der Entscheidung 92/486/EWG;
 m. Tierprodukt: Erzeugnis nach Artikel 1 Absatz 1 Buchstaben b–g;
 n.
 
-tierische Nebenprodukte: Tierkörper sowie nicht zur Verwendung als Lebensmittel bestimmte Schlachttierkörper und Erzeugnisse tierischen Ursprungs, ganz oder in Teilen, roh oder verarbeitet;
+tierische Nebenprodukte: Tierkörper sowie nicht zur Verwendung als
+Lebensmittel bestimmte Schlachttierkörper und Erzeugnisse tierischen
+Ursprungs, ganz oder in Teilen, roh oder verarbeitet;
 
 o.
 
@@ -194,7 +197,8 @@ Nebenprodukten;
 
 p.
 
-Einfuhrbedingungen: Bestimmungen der Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung sowie gegebenenfalls der Tierzuchtgesetzgebung,
+Einfuhrbedingungen: Bestimmungen der Tierseuchen-, Tierschutz- und
+Lebensmittelgesetzgebung sowie gegebenenfalls der Tierzuchtgesetzgebung,
 die für die Einfuhr von Tieren und Tierprodukten anwendbar sind;
 
 q.
@@ -209,7 +213,9 @@ beiliegen;
 
 s.
 
-Dokumentenkontrolle: Kontrolle der vorgeschriebenen Dokumente wie Bewilligungen und Bescheinigungen, die eine Sendung von Tieren oder Tierprodukten begleiten;
+Dokumentenkontrolle: Kontrolle der vorgeschriebenen Dokumente wie
+Bewilligungen und Bescheinigungen, die eine Sendung von Tieren oder
+Tierprodukten begleiten;
 
 t.
 
@@ -226,9 +232,10 @@ Art. 3
 
 Verantwortung für Sendungen und Dokumente
 
-1 Wer Tiere und Tierprodukte ein-, durch- oder ausführt, ist für die vorschriftsge-
+1 Wer Tiere und Tierprodukte ein-, durch- oder ausführt, ist für die vorschrifts-
 
-mässe Beschaffenheit der Sendungen und die Vollständigkeit der Dokumente verantwortlich.
+gemässe Beschaffenheit der Sendungen und die Vollständigkeit der Dokumente
+verantwortlich.
 
 13
 14
@@ -304,11 +311,14 @@ Europäischen Union bestimmt sind;
 
 f.
 
-natürliche und juristische Personen, die Tiere nach Mitgliedstaaten der Europäischen Union ausführen; und
+natürliche und juristische Personen, die Tiere nach Mitgliedstaaten der
+Europäischen Union ausführen; und
 
 g.
 
-natürliche und juristische Personen mit Domizil in der Schweiz, die gewerbsmässig Tiere ins Ausland und aus dem Ausland in die Schweiz transportieren.
+natürliche und juristische Personen mit Domizil in der Schweiz, die
+gewerbsmässig Tiere ins Ausland und aus dem Ausland in die Schweiz
+transportieren.
 
 2 Die Registrierung nach Absatz 1 Buchstaben a–c erfolgt durch das BVET, nach den
 
@@ -548,7 +558,8 @@ Art. 17
 
 Sömmerung, Winterung, täglicher Weidegang
 
-Für die Sömmerung, die Winterung und den täglichen Weidegang gelten die Bestimmungen nach Anlage 5 von Anhang 11 des Abkommens.
+Für die Sömmerung, die Winterung und den täglichen Weidegang gelten die
+Bestimmungen nach Anlage 5 von Anhang 11 des Abkommens.
 Art. 18
 
 Kontrolle an der Grenze
@@ -646,9 +657,10 @@ Landwirtschaft
 vorgeschrieben, von der zuständigen kantonalen Stelle eine Traces-Meldung zu
 erstatten und eine Bescheinigung auszustellen. Die Bescheinigung muss die Sendung
 bis zum Bestimmungsort begleiten.
-3 Für Ausfuhrsendungen von Tierprodukten ist, soweit von der Europäischen Ge-
+3 Für
 
-meinschaft vorgeschrieben, von der zuständigen kantonalen Stelle eine Bescheinigung auszustellen oder vom Herkunftsbetrieb ein Handelspapier auszufertigen. Die
+Ausfuhrsendungen von Tierprodukten ist, soweit von der Europäischen
+Gemeinschaft vorgeschrieben, von der zuständigen kantonalen Stelle eine Bescheinigung auszustellen oder vom Herkunftsbetrieb ein Handelspapier auszufertigen. Die
 Bescheinigung oder das Handelspapier muss die Sendung bis zum Bestimmungsort
 begleiten.
 Art. 24
@@ -963,7 +975,8 @@ kel 29 Absatz 1 Buchstabe c des Zollgesetzes vom 18. März 200532 befinden.
 2 Eine Grenzkontrollstelle muss über die Einrichtungen verfügen, die für die Durch-
 
 führung der Kontrollen durch den grenztierärztlichen Dienst notwendig sind. Die
-Einrichtungen müssen räumlich so angeordnet sein, dass ein kontinuierlicher Arbeitsablauf ermöglicht wird, bei dem eine Verunreinigung der Sendungen ausgeschlossen und eine Trennung von kontrollierten und unkontrollierten Sendungen
+Einrichtungen müssen räumlich so angeordnet sein, dass ein kontinuierlicher
+Arbeitsablauf ermöglicht wird, bei dem eine Verunreinigung der Sendungen ausgeschlossen und eine Trennung von kontrollierten und unkontrollierten Sendungen
 sichergestellt ist.
 3 Die Anforderungen an die Räume, Einrichtungen und Anlagen sind in Anhang 2
 
@@ -1351,7 +1364,11 @@ Die Änderung bisherigen Rechts wird in Anhang 3 geregelt.
 
 SR 455.1
 SR 631.0
-SR 916.443.11
+[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
+Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3,
+1999 303 Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2,
+2003 1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104,
+2007 1469 Anhang 4 Ziff. 60]
 
 19
 
@@ -1400,9 +1417,9 @@ Stichprobenweise kontrolliert werden Sendungen aus:
 1. Mitgliedstaaten der Europäischen Union;
 2. Andorra, Monaco, Norwegen und San Marino;
 3. Island, soweit es sich um Fische und Fischerzeugnisse handelt, und
-4. anderen Drittstaaten, sofern der Nachweis erbracht wird, dass sie an einer Grenzkontrollstelle der Europäischen Union einer Dokumenten- und
-Identitätskontrolle und einer physischen Kontrolle unterzogen worden
-sind.
+4. anderen Drittstaaten, sofern der Nachweis erbracht wird, dass sie an
+einer Grenzkontrollstelle der Europäischen Union einer Dokumentenund Identitätskontrolle und einer physischen Kontrolle unterzogen
+worden sind.
 
 e.
 
@@ -1462,7 +1479,11 @@ Ausfuhr von Tieren und Tierprodukten werden auf den 1. Mai 2007 aufgehoben.
 
 44
 
-SR 916.443.11
+[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
+Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3,
+1999 303 Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2,
+2003 1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104,
+2007 1469 Anhang 4 Ziff. 60]
 
 21
 
@@ -1480,11 +1501,12 @@ Formale Anforderungen an Bescheinigungen
 1.
 
 Die Vertreterin oder der Vertreter der zuständigen Versandbehörde oder der
-Unternehmung, die oder der eine Bescheinigung ausstellt, muss die Bescheinigung unterzeichnen und mit einem amtlichen Stempel versehen. Dies
-gilt bei mehrseitigen Bescheinigungen für jede Seite. Die Unterschrift und der
-Stempel müssen in einer anderen Farbe als die übrigen Angaben vorliegen.
-Der Name und die Amtsbezeichnung der unterzeichnenden Person sind in
-einem gut leserlichen Aufdruck in Grossbuchstaben beizufügen.
+Unternehmung, die oder der eine Bescheinigung ausstellt, muss die
+Bescheinigung unterzeichnen und mit einem amtlichen Stempel versehen.
+Dies gilt bei mehrseitigen Bescheinigungen für jede Seite. Die Unterschrift
+und der Stempel müssen in einer anderen Farbe als die übrigen Angaben
+vorliegen. Der Name und die Amtsbezeichnung der unterzeichnenden Person
+sind in einem gut leserlichen Aufdruck in Grossbuchstaben beizufügen.
 
 2.
 
@@ -1542,7 +1564,8 @@ Tieren unnötiges Warten zu ersparen;
 
 leicht zu reinigende und zu desinfizierende Anlagen, die das Ent- und Beladen
 der verschiedenen Transportmittel, die Kontrolle, die Versorgung und die
-Pflege der Tiere ermöglichen und deren Fläche, Beleuchtung, Be- und Entlüftung und Versorgungsbereich der Zahl der zu kontrollierenden Tiere gerecht wird;
+Pflege der Tiere ermöglichen und deren Fläche, Beleuchtung, Be- und Entlüftung und Versorgungsbereich der Zahl der zu kontrollierenden Tiere
+gerecht wird;
 
 3.
 
@@ -1644,7 +1667,8 @@ c.
 einen geschlossenen oder überdachten Bereich zum Entladen von Transportmitteln; die Überdachungsanforderung gilt nicht für Sendungen von nicht
 containerisierter Wolle, für Schüttgutsendungen von nicht zum Genuss für
 Menschen bestimmtem tierischem Eiweiss, von Gülle oder von Guano und
-für Massengutsendungen von Flüssigölen und -fetten, die auf Schiffen befördert werden;
+für Massengutsendungen von Flüssigölen und -fetten, die auf Schiffen
+befördert werden;
 
 d.
 
@@ -1652,17 +1676,17 @@ einen Untersuchungsraum, in dem Erzeugnisse inspiziert und Proben für
 weitere Untersuchungen entnommen werden können; der Probenahmebereich
 kann sich innerhalb des Kontrollraums befinden;
 
-e.
-
-geeignete Lagerräume oder -bereiche, in denen vorläufig beschlagnahmte
-Sendungen unter amtstierärztlicher Kontrolle gleichzeitig gekühlt, gefroren
-
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.10
 
+e.
+
+geeignete Lagerräume oder -bereiche, in denen vorläufig beschlagnahmte
+Sendungen unter amtstierärztlicher Kontrolle gleichzeitig gekühlt, gefroren
 und bei Umgebungstemperatur gelagert werden können, bis die Ergebnisse
 etwaiger Laboranalysen oder anderer Untersuchungen vorliegen;
+
 f.
 
 angemessene, den Hygieneanforderungen genügende Räumlichkeiten und
@@ -1724,192 +1748,49 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 1. Tierschutzverordnung vom 27. Mai 198146
 Gliederungstitel vor Art. 57
 
-6a. Kapitel: Internationale Tiertransporte
+...
 Art. 57
+...
+Art. 57a−57g
+...
+Art. 66a und 66b
+...
+2. Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200147
+Art. 35 Abs. 2 und 3
+...
 
-Kontrolle von Tiersendungen
+3. Schlachtviehverordnung vom 26. November 200348
+Gliederungstitel vor Art. 25a
 
-1 Tiersendungen sind an den Grenzkontrollstellen vorrangig zu behandeln.
-2 Tiersendungen dürfen nur festgehalten werden, wenn dies zum Schutz der Tiere
-
-oder für gesundheitspolizeiliche Kontrollen notwendig ist.
-3 Kontrollstellen, an denen Ein- und Durchfuhrformalitäten erledigt werden müssen,
-
-sind so früh wie möglich über das Eintreffen von Tiersendungen zu benachrichtigen.
-Art. 57a
-
-Bewilligung
-
-1 Unternehmen, die Tiere gewerbsmässig ins Ausland transportieren oder von dort
-
-holen, benötigen eine Bewilligung des Kantons.
-2 Die Bewilligung wird nur erteilt, wenn das Unternehmen die Voraussetzungen
-
-dieser Verordnung erfüllt.
-3 Die Bewilligung wird für ein Jahr erteilt.
-4 Wer sein Geschäftsdomizil in einem Mitgliedstaat der Europäischen Union hat,
-
-muss auf Verlangen eine Bewilligung der zuständigen Behörde dieses Staates vorweisen.
-5 Eine Kopie der Bewilligung ist mit jeder Tiersendung mitzuführen.
-
-Art. 57b
-
-Meldung von Verstössen
-
-Das Bundesamt übermittelt dem Staat, in dem das Unternehmen registriert ist,
-detaillierte Informationen über einen festgestellten Verstoss, wenn der Staat Vertragspartei des Europäischen Übereinkommens vom 6. November 200347 über den
-Schutz von Tieren beim internationalen Transport ist.
-
+...
+Art. 25a
+...
 46
 47
+48
 
 26
 
-SR 455.1
-SR 0.452
+SR 455.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 812.212.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 916.341. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
-Art. 57c
-
 916.443.10
 
-Transportplan
+4. Tierseuchenverordnung vom 27. Juni 199549
+Art. 303
+...
 
-1 Für den gewerbsmässigen Transport von Rindvieh, Wasserbüffeln, Pferden, Scha-
+49
 
-fen, Ziegen und Schweinen ins Ausland oder aus dem Ausland ist ein Transportplan
-nach der Vorlage des Bundesamtes zu erstellen, sofern der Transport länger als acht
-Stunden dauert.
-2 Die für das Wohlergehen der Tiere verantwortliche Person trägt in den Transport-
-
-plan die Zeiten und Orte ein, an denen die transportierten Tiere gefüttert und getränkt
-wurden und eine Ruhepause erhalten haben. Das Dokument ist der zuständigen
-Behörde auf Verlangen vorzuweisen.
-Art. 57d
-
-Besondere Ausrüstung
-
-Fahrzeuge müssen geeignete Einrichtungen zum Verladen und Ausladen mitführen.
-Art. 57e
-
-Besondere Vorkehrungen
-
-1 Trächtige Säugetiere sind vor dem vorgesehenen Geburtstermin während eines
-
-Zeitraums, der mindestens 10 Prozent der Trächtigkeitsdauer entspricht, sowie
-mindestens eine Woche nach der Geburt nicht zu transportieren.
-2 Sehr junge Säugetiere sind nicht zu transportieren, bevor der Nabel vollständig
-
-verheilt ist.
-3 Bevor Tiere für gewerbsmässige internationale Transporte verladen werden, sind sie
-
-von einer amtlichen Tierärztin oder einem amtlichen Tierarzt auf ihre Transportfähigkeit zu untersuchen. Davon ausgenommen sind Transporte von Pferden, die über
-einen Pferdepass verfügen.
-Art. 57f
-
-Durchfuhr von Tieren
-
-Rindvieh, Wasserbüffel, Schafe, Ziegen und Schweine dürfen nur im Bahn- oder
-Luftverkehr durch die Schweiz geführt werden.
-Art. 57g
-
-Transport mit Flugzeugen
-
-Für den Transport mit Flugzeugen müssen die Anforderungen der IATA48 erfüllt sein.
-Art. 66a
-
-Vorübergehende Ausfuhr von Tieren zur Vornahme verbotener
-Handlungen
-
-1 Die vorübergehende Ausfuhr von Tieren zur Vornahme von verbotenen Handlungen
-
-nach den Artikeln 20 Absatz 1 und 22 Absatz 2 Buchstabe g des Tierschutzgesetzes
-vom 9. März 1978 und nach Artikel 66 Absatz 1 Buchstaben d, h und k dieser Verordnung ist verboten.
-
-48
-
-http://www.iata.org/ps/publications/9105.htm
+SR 916.401. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 27
 
 916.443.10
 
-Landwirtschaft
-
-2 Tiere, an denen eine verbotene Handlung nach Absatz 1 vorgenommen worden ist,
-
-dürfen nicht wieder eingeführt werden, wenn sie zur Vornahme dieser verbotenen
-Handlung aus der Schweiz ausgeführt worden sind.
-Art. 66b
-
-Einfuhr von Hunden mit coupierten Ohren oder Ruten
-
-1 Die Einfuhr von Hunden mit coupierten Ohren oder Ruten ist verboten.
-2 Erlaubt sind das vorübergehende Verbringen in die Schweiz von Hunden auslän-
-
-discher Halterinnen und Halter für Ferien oder andere Kurzaufenthalte sowie die
-Einfuhr als Übersiedlungsgut.
-2. Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200149
-Art. 35 Abs. 2 und 3
-2 Die Gesuchstellerin muss dafür sorgen, dass die Bewilligung bei der Einfuhr der
-
-Zollstelle vorgelegt wird.
-3 Bei der Zollveranlagung löscht die Zollstelle die Bewilligung und stellt sie dem
-
-Institut für Viruskrankheiten und Immunprophylaxe des Bundesamtes für Veterinärwesen zu.
-
-3. Schlachtviehverordnung vom 26. November 200350
-Gliederungstitel vor Art. 25a
-
-5. Abschnitt:
-Kontrolle von High Quality Beef bei der Einfuhr im Luftverkehr
-Art. 25a
-
-High Quality Beef
-
-Der grenztierärztliche Dienst kontrolliert die Sendungen von High Quality Beef nach
-den Kriterien der Verpflichtung der Schweiz vom 12. April 1979 51 betreffend
-Marktzutritt für Rindfleisch nach den Anweisungen des Bundesamtes für Landwirtschaft.
-
-49
-50
-51
-
 28
-
-SR 812.212.1
-SR 916.341
-SR 0.632.231.53
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
-916.443.10
-
-4. Tierseuchenverordnung vom 27. Juni 199552
-Art. 303
-
-Kontrollen in Schlachtanlagen
-
-Das Departement regelt:
-
-52
-
-a.
-
-die Untersuchung der Schlachttiere und der Schlachttierkörper in den
-Schlachtanlagen auf Tierseuchen; und
-
-b.
-
-die Massnahmen aufgrund des Ergebnisses der Untersuchung.
-
-SR 916.401
-
-29
-
-916.443.10
-
-30
 
 Landwirtschaft
