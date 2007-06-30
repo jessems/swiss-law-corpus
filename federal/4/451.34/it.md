@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Ordinanza del 15 giugno 2001 sulla protezione dei siti di riproduzione di anfibi di importanza nazionale (Ordinanza sui siti di riproduzione degli anfibi; OSRA)"
 short: "OSRA"
 lang: "it"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20031201-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ importanza nazionale
 451.34
 
 (Ordinanza sui siti di riproduzione degli anfibi; OSRA)
-del 15 giugno 2001 (Stato 2 dicembre 2003)
+del 15 giugno 2001 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661 sulla
@@ -67,8 +67,7 @@ debba essere escluso dall’Inventario.
 
 3 Nella sua richiesta giusta il capoverso 2, il DATEC tiene conto delle condizioni
 
-locali e collabora strettamente con i Cantoni interessati, i quali, dal canto loro,
-sentono gli interessati ai sensi dell’articolo 5 capoverso 2.
+locali e collabora strettamente con i Cantoni interessati, i quali, dal canto loro, sentono gli interessati ai sensi dell’articolo 5 capoverso 2.
 RU 2001 2273
 1
 RS 451
@@ -86,8 +85,8 @@ Descrizione degli oggetti
 
 parte integrante della presente ordinanza.
 2 La pubblicazione può essere consultata in ogni momento presso l’Ufficio federale
-dell’ambiente, delle foreste e del paesaggio (Ufficio federale, UFAFP) e presso i
-Cantoni.2 I Cantoni designano i servizi competenti.
+dell’ambiente2 (Ufficio federale, UFAFP) e presso i Cantoni.3 I Cantoni designano i
+servizi competenti.
 
 Art. 5
 
@@ -131,27 +130,33 @@ dell’oggetto quale elemento all’interno di un sistema di biotopi.
 3 Se la conservazione o la promozione di popolazioni di anfibi di specie diverse si
 
 escludono a vicenda, valgono le priorità giusta le indicazioni dell’allegato 3.
-Art. 7
-
-Deroghe allo scopo della protezione
-
-1 Una deroga allo scopo della protezione degli oggetti fissi è ammessa solo per
-
-progetti a ubicazione vincolata e utili a un interesse pubblico preponderante, parimenti d’importanza nazionale. Il responsabile è tenuto ad adottare le migliori misure
-di protezione e di ripristino possibili, o provvedimenti sostitutivi adeguati.
 
 2
 
+3
+
 2
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I 4 dell’O del 15 gen. 2003 che modifica le disposizioni sulla
 consultazione delle pubblicazioni relative alle ordinanze sui biotopi conformemente
 all’art. 18a LPN (RU 2003 249).
 
 Siti di riproduzione degli anfibi
 
+Art. 7
+
 451.34
 
+Deroghe allo scopo della protezione
+
+1 Una deroga allo scopo della protezione degli oggetti fissi è ammessa solo per pro-
+
+getti a ubicazione vincolata e utili a un interesse pubblico preponderante, parimenti
+d’importanza nazionale. Il responsabile è tenuto ad adottare le migliori misure di
+protezione e di ripristino possibili, o provvedimenti sostitutivi adeguati.
 2 È inoltre possibile derogare allo scopo della protezione degli oggetti fissi in caso
 
 di:
@@ -166,11 +171,11 @@ utilizzazione di impianti di piscicoltura esistenti;
 
 c.
 
-misure giusta la legge del 24 gennaio 19913 sulla protezione delle acque;
+misure giusta la legge del 24 gennaio 19914 sulla protezione delle acque;
 
 d.
 
-misure giusta l’ordinanza del 26 agosto 19984 sui siti contaminati;
+misure giusta l’ordinanza del 26 agosto 19985 sui siti contaminati;
 
 e.
 
@@ -186,10 +191,11 @@ Misure di protezione e di manutenzione
 1 I Cantoni, dopo aver sentito il parere dei proprietari fondiari e degli usufruttuari,
 
 adottano le misure di protezione e di manutenzione atte al raggiungimento dello
-scopo della protezione. Nel caso di oggetti mobili, tali misure di protezione e di manutenzione sono oggetto degli accordi giusta l’articolo 5 capoverso 2.
+scopo della protezione. Nel caso di oggetti mobili, tali misure di protezione e di
+manutenzione sono oggetto degli accordi giusta l’articolo 5 capoverso 2.
 2 I Cantoni provvedono segnatamente affinché i piani e le prescrizioni che regolano
 
-l’utilizzazione del suolo consentita ai sensi della legge del 22 giugno 19795 sulla
+l’utilizzazione del suolo consentita ai sensi della legge del 22 giugno 19796 sulla
 pianificazione del territorio corrispondano a tale ordinanza.
 Art. 9
 
@@ -204,16 +210,10 @@ Protezione preventiva
 Fintanto che non hanno adottato misure di protezione e di manutenzione, i Cantoni
 s’impegnano a evitare il deterioramento dello stato degli oggetti fissi e a mantenere
 la funzionalità degli oggetti mobili mediante misure urgenti appropriate.
-Art. 11
 
-Riparazione dei danni
-
-I Cantoni vigilano affinché i danni precedentemente arrecati all’oggetto siano riparati, per quanto possibile, non appena se ne presenti l’occasione. Nel caso di oggetti
-mobili saranno considerati gli accordi giusta l’articolo 5 capoverso 2.
-
-3
 4
 5
+6
 
 RS 814.20
 RS 814.680
@@ -222,9 +222,15 @@ RS 700
 3
 
 451.34
-Art. 12
+Art. 11
 
 Protezione della natura e del paesaggio
+
+Riparazione dei danni
+
+I Cantoni vigilano affinché i danni precedentemente arrecati all’oggetto siano riparati, per quanto possibile, non appena se ne presenti l’occasione. Nel caso di oggetti
+mobili saranno considerati gli accordi giusta l’articolo 5 capoverso 2.
+Art. 12
 
 Obblighi della Confederazione
 
@@ -250,8 +256,7 @@ Prestazioni della Confederazione
 previsti dalla presente ordinanza.
 2 Le indennità della Confederazione per le misure previste agli articoli 5, 8, 11 e 16
 
-della presente ordinanza sono rette dagli articoli 17 e 19 dell’ordinanza del
-16 gennaio 19916 sulla protezione della natura e del paesaggio (OPN).
+della presente ordinanza sono rette dagli articoli 17 e 19 dell’ordinanza del 16 gennaio 19917 sulla protezione della natura e del paesaggio (OPN).
 Art. 15
 
 Raccomandazioni dell’UFAFP
@@ -264,21 +269,16 @@ Disposizione transitoria
 
 1 Sino alla decisione su un loro inserimento nell’allegato 1 o 2, la protezione degli
 
-oggetti elencati nell’allegato 4 si basa sull’articolo 29 capoverso 1 lettera a OPN7,
+oggetti elencati nell’allegato 4 si basa sull’articolo 29 capoverso 1 lettera a OPN8,
 nonché sull’articolo 10 della presente ordinanza.
 2 Tali oggetti sono descritti nella documentazione relativa alla procedura di consul-
 
-tazione del 21 giugno 19948. Detta documentazione può essere consultata presso i
+tazione del 21 giugno 19949. Detta documentazione può essere consultata presso i
 servizi indicati all’articolo 4 capoverso 2.
-Art. 17
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° agosto 2001.
-
-6
 7
 8
+9
 
 4
 
@@ -286,11 +286,23 @@ RS 451.1
 RS 451.1
 Non pubblicata nella RU.
 
-451.34
-
 Siti di riproduzione degli anfibi
 
-Allegato 19
+Art. 17
+
+451.34
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° agosto 2001.
+
+5
+
+451.34
+
+Protezione della natura e del paesaggio
+
+Allegato 110
 (art. 1 cpv. 2)
 
 Elenco dei siti di riproduzione di anfibi di importanza
@@ -299,40 +311,67 @@ N.
 
 Località
 
-ZH 1
-ZH 2
-ZH 11
-
-Eselacherried
-Ried beim Scheibenstand
-Mülliweiher, Weiher am
-Rossweg
-Türlersee NW-Ufer
-Hätteliweiher Oberholz
-Erlenhofweiher
-Mülichrammweiher
-Feuerweiher am Homberg
-Kiesgrube SW Runsberg
-Gruben Hard und Gubel
-Kiesgrube Egghau
-Weiher und Grube bei
-Ribacher
-Waldweiher im Oberholz/
-Iffertsmoos
-Gurisee
-Längerenweiher
-Kiesgrube Garwid
-Hungerseeli
-Altwässer Thurspitz
-Präuselen
-Kiesgruben Ebnet
-Seewadel
-Isert Weiher
-Kiesgrube Ebertswil
-
-Comune(i)10
+Comune(i)11
 
 Iscrizione Revisione
+
+Cantone di Zurigo
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+10
+11
+
+6
+
+1 Eselacherried
+2 Ried beim Scheibenstand
+11 Mülliweiher, Weiher am
+Rossweg
+16 Türlersee NW-Ufer
+34 Hätteliweiher Oberholz
+38 Erlenhofweiher
+53 Mülichrammweiher
+71 Feuerweiher am Homberg
+72 Kiesgrube SW Runsberg
+76 Gruben Hard und Gubel
+33 Kiesgrube Büelhüsli
+101 Kiesgrube Egghau
+110 Weiher und Grube bei
+Ribacher
+144 Waldweiher im Oberholz/
+Iffertsmoos
+148 Gurisee
+162 Längerenweiher
+201 Kiesgrube Garwid
+264 Hungerseeli
+284 Altwässer Thurspitz
+289 Kiesgrube Buchbrunnen
+294 Präuselen
+295 Kiesgruben Ebnet
+310 Seewadel
+322 Isert Weiher
 
 Adlikon, Andelfingen
 Adlikon
@@ -349,6 +388,7 @@ Bäretswil
 Bassersdorf
 Dietlikon
 Bassersdorf
+Altikon
 Birmensdorf
 Bonstetten
 
@@ -359,6 +399,7 @@ Bonstetten
 2001
 2001
 2001
+2007
 2001
 2001
 
@@ -373,200 +414,79 @@ Fehraltorf
 Flaach
 Flaach
 Flaach
+Flaach
 Gossau
 Gossau
-Hausen a.A.
 
 2001
 2001
 2001
 2001
 2001
+2007
 2001
 2001
 2001
 2001
-2001
 
-Cantone di Zurigo
-
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-
-16
-34
-38
-53
-71
-72
-76
-101
-110
-
-ZH 144
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-
-148
-162
-201
-264
-284
-294
-295
-310
-322
-352
-
-9
-
-Nuovo testo giusta il n. I 1 dell'O del 29 ott. 2003, in vigore del 1° dic. 2003
-(RU 2003 4147).
+Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2619).
 Iscrizione 2001: Elenco ufficiale dei comuni della Svizzera, mutazione n. 50, giu. 2001.
 Iscrizione 2003: Elenco ufficiale dei comuni della Svizzera, mutazione n. 58, feb. 2002.
-
-10
-
-5
+Iscrizione 2007: Elenco ufficiale dei comuni della Svizzera, edizione 2006.
 
 451.34
 
-Protezione della natura e del paesaggio
-
-Comune(i)10
+Siti di riproduzione degli anfibi
 
 N.
 
+ZH
+ZH
+
 Località
 
-ZH 358
-
-Weiher Fromoos (Gerhau- Hedingen
-2001
-weiher)
-Kiesgrube Hasel
-Hittnau
-2001
-Örmis
-Illnau-Effretikon
-2001
-Ried Schlimberg/Vogelholz Illnau-Effretikon, Lindau 2001
-Laichgebiet BogenFehraltorf, Illnau2001
-Mesikon-Brand
-Effretikon
-Ried südl. Uerzlikon
-Kappel a.A.
-2001
-Alter Torfstich im Hagen- Kappel a.A.
-2001
-holz
-Mördersee und Pfaffensee Kleinandelfingen,
-2001
-Ossingen
-Enteler-Weiher
-Kleinandelfingen,
-2001
-Marthalen
-Waldried Homberg
-Kloten
-2001
-Lehmgrube beim
-Kloten
-2001
-Gwerfihölzli
-Elliker Auen
-Flaach, Marthalen
-2001
-Kiesgrube Grischei
-Maschwanden
-2001
-Kiesgrube Hinterfeld
-Maschwanden
-2001
-Biotop Süessplätz
-Maur
-2001
-Schützenweiher
-Mettmenstetten
-2001
-Biotop bei NOK Breite
-Nürensdorf
-2001
-Glattaltlaufgebiet Schloss- Oberglatt, Rümlang
-2001
-winkel-Peterli-Solachten
-Kiesgrube Härdli
-Oberstammheim
-2001
-Raffoltersee
-Oberstammheim
-2001
-Laichgebiet Lorzespitz
-Obfelden
-2001
-Weiher bei Hermatswil
-Pfäffikon
-2001
-Chatzensee, Chräenriet
-Regensdorf, Zürich
-2001
-Kiesgrube Rhinauer
-Rheinau
-2001
-Feld und Oberboden
-Kiesgrube Ebnet
-Rickenbach (ZH)
-2001
-Russiker Ried
-Russikon
-2001
-Weiher Gütighausen
-Thalheim a.d.Thur
-2001
-Truttiker Ried
-Truttikon
-2001
-Seewädeli
-Unterstammheim
-2001
-Torfstiche im Seewadel
-Uster
-2001
-Werriker-/Glattenried
-Uster
-2001
-
 ZH
 ZH
 ZH
 ZH
 
-403
-444
-450
+352 Kiesgrube Ebertswil
+358 Weiher Fromoos
+(Gerhauweiher)
+367 Mittelfeld-Kiesgrube
+403 Kiesgrube Hasel
+444 Örmis
+450 Ried Schlimberg/Vogelholz
+
+ZH
+
 458
 
-ZH 468
-ZH 469
-ZH 485
-ZH 487
-ZH 496
-ZH 506
+ZH
+ZH
+ZH
+ZH
+
+468
+469
+476
+485
+
+ZH
+
+487
+
+ZH
+ZH
+
+496
+502
+
+ZH
+
+506
+
 ZH
 ZH
 ZH
@@ -589,13 +509,122 @@ ZH
 ZH
 ZH
 ZH
+ZH
+ZH
 
 628
 629
 638
+680
+682
 694
 714
 726
+
+Comune(i)
+
+Hausen a.A.
+Hedingen
+
+Hettlingen
+Hittnau
+Illnau-Effretikon
+Illnau-Effretikon,
+Lindau
+Laichgebiet Bogen-Mesikon- Fehraltorf, IllnauBrand
+Effretikon
+Ried südl. Uerzlikon
+Kappel a.A.
+Alter Torfstich im Hagenholz Kappel a.A.
+Räubrichseen
+Kleinandelfingen
+Mördersee und Pfaffensee
+Kleinandelfingen,
+Ossingen
+Enteler-Weiher
+Kleinandelfingen,
+Marthalen
+Waldried Homberg
+Kloten
+Eigental, Pantliried
+Kloten, Oberembrach,
+Nürensdorf, Bassersdorf
+Lehmgrube beim
+Kloten
+Gwerfihölzli
+Elliker Auen
+Flaach, Marthalen
+Grischei
+Maschwanden
+Kiesgrube Hinterfeld
+Maschwanden
+Biotop Süessplätz
+Maur
+Schützenweiher
+Mettmenstetten
+Biotop bei NOK Breite
+Nürensdorf
+Glattaltlaufgebiet SchlossOberglatt, Rümlang
+winkel-Peterli-Solachten
+Kiesgrube Härdli
+Oberstammheim
+Raffoltersee
+Oberstammheim
+Laichgebiet Lorzespitz
+Obfelden
+Ried Gmeimatt
+Ottenbach
+Kiesgrube Mülibach
+Ottenbach
+Weiher bei Hermatswil
+Pfäffikon
+Chatzensee, Chräenriet
+Regensdorf, Zürich
+Kiesgrube Rhinauer
+Rheinau
+Feld und Oberboden
+
+Iscrizione Revisione
+
+2001
+2001
+2007
+2001
+2001
+2001
+2001
+2001
+2001
+2007
+2001
+2001
+2001
+2007
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+2007
+
+2001
+2001
+2001
+2007
+2007
+2001
+2001
+2001
+
+7
+
+451.34
+
+N.
 
 ZH
 ZH
@@ -604,6 +633,16 @@ ZH
 ZH
 ZH
 ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+
+Protezione della natura e del paesaggio
+
+Località
 
 732
 752
@@ -612,81 +651,35 @@ ZH
 860
 868
 870
+872
+877
 
-6
-
-Iscrizione Revisione
-
-451.34
-
-Siti di riproduzione degli anfibi
-
-N.
-
-Località
-
-Comune(i)10
-
-Iscrizione Revisione
-
-ZH 872
-ZH 877
-
+Kiesgrube Ebnet
+Russiker Ried
+Weiher Gütighausen
+Truttiker Ried
+Seewädeli
+Torfstiche im Seewadel
+Werriker-/Glattenried
 Hoperenried
 Grube Seefeld und
 Stopperweiher
-Grabenriet
-Kiesgrube Kindhausen
+881 Grabenriet
+887 Kiesgrube im Türli
+896 Chrutzelried, Heidenried
+
+ZH
+ZH
+ZH
+ZH
+
+899 Kiesgrube Kindhausen
 (Blutzwies)
-Wollwisli
-Weiher Lochrüti
-Robenhauserried
+944 Wollwisli
+946 Weiher Lochrüti
+953 Kiesgrube Rüteren
+973 Robenhauserried
 
-Uster
-Uster
-
-2001
-2001
-
-Uster
-Illnau-Effretikon,
-Volketswil
-Wangen-Brüttisellen
-Wangen-Brüttisellen
-Pfäffikon, Seegraeben,
-Wetzikon
-Gossau, Wetzikon
-Wila
-Winterthur
-Winterthur
-Winterthur
-Winterthur
-Regensdorf, Zürich
-Oberembrach
-Rüti
-Winterthur
-Zürich
-
-2001
-2001
-
-Adliswil, Zürich
-Dietikon11
-
-2001
-2001
-
-Altikon12
-Kappel a.A., Knonau13
-
-2001
-2001
-
-ZH 881
-ZH 899
-ZH 944
-ZH 946
-ZH 973
 ZH
 ZH
 ZH
@@ -711,10 +704,70 @@ ZH
 1211
 1212
 
-ZH 1213
-AG 742
-TG 197
-ZG 46
+Comune(i)
+
+Rickenbach (ZH)
+Russikon
+Thalheim a.d.Thur
+Truttikon
+Unterstammheim
+Uster
+Uster
+Uster
+Uster
+
+8
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+Uster
+2001
+Uster, Volketswil
+200112
+Dübendorf, Schwerzen2007
+bach, Volketswil
+Illnau-Effretikon,
+2001
+Volketswil
+Wangen-Brüttisellen
+2001
+Wangen-Brüttisellen
+2001
+Weiach
+2007
+Pfäffikon, Seegraeben,
+2001
+Wetzikon
+Gossau, Wetzikon
+2001
+Wila
+2001
+Winterthur
+2001
+Winterthur
+2001
+Winterthur
+2001
+Winterthur
+2001
+Regensdorf, Zürich
+2001
+Oberembrach
+2001
+Rüti
+2001
+Winterthur
+2001
+Zürich
+2001
 
 Ambitzgi-/Bönlerried
 Kiesgrube Rosengarten
@@ -728,245 +781,25 @@ Kiesgrube Goldbach
 Sandlochgrube Chomberg
 Amphibienbiotope
 Allmend III
-Tüfi-Weiher
-Franzosenweiher und
+ZH 1213 Tüfi-Weiher
+Adliswil, Zürich
+ZH 1252 Alte Oelerdeponie/Munimatt Wettswil a.A.
+AG 742 Franzosenweiher und
+Dietikon13
 Altes Bad
-Kiesweiher Weidacker
-Steinhauser Weiher
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-Cantone di Berna
-BE 10
-BE 16
-
-Büeltigen-Weiher
-Waldgrube Tannholz
-
-Kallnach
-Kappelen
-
-2001
-
-BE 20
-BE 47
-
-Grube Hardern
-Mumenthaler Weiher
-
-2003
-2001
-
-BE 49
-
-Vogelraupfi
-
-Lyss
-Aarwangen, Roggwil,
-Wynau
-Bannwil, Walliswil bei
-Niederbipp
-
-11
 12
 13
 
-2001
-
-2003
-
-L’oggetto è situato nei Comuni di Dietikon ZH/Spreitenbach AG.
-L’oggetto è situato nei Comuni di Altikon ZH/Uesslingen-Buch TG.
-L’oggetto è situato nei Comuni di Kappel a.A., Knonau ZH/Baar, Steinhausen ZG.
-
-7
-
-451.34
-
-Protezione della natura e del paesaggio
-
-Comune(i)10
-
-N.
-
-Località
-
-BE 51
-
-Bleienbacher Torfsee
-Bleienbach, Thunstetten 2001
-und Sängeli
-Schmittenweiher
-Roggwil
-2001
-Alte Kiesgrube Schwarz- Schwarzhäusern
-2001
-häusern
-Chlyrot Weiher
-Untersteckholz
-2003
-Elfenaureservat
-Bern, Muri b. Bern
-2001
-Schnydere ob Eichholz
-Köniz
-2001
-Wehrliau Muribadparkplatz Muri b. Bern
-2003
-Mettlenweiher
-Bern, Muri b. Bern
-2001
-Leubachbucht, Wohlensee- Wohlen b. Bern
-2001
-Nordufer
-Lörmoos
-Wohlen b. Bern
-2001
-Mettmoos
-Biel
-2001
-Kieswerk Schopsberg
-Arch
-2003
-Widi
-Arch
-2001
-Tümpel b. Schulhaus
-Dotzigen
-2003
-Tümpel bei Alter Aare
-Dotzigen, Meienried
-2003
-Meienried
-Wengimoos
-Wengi
-2001
-Bermoos
-Bäriswil, Mattstetten,
-2001
-Urtenen
-Sessenais
-La Heutte,
-2001
-Sonceboz-Sombeval
-Le Bain, Oversat
-Romont
-2003
-Tourbière de la Chaux
-Saint-Imier, Sonvilier
-2001
-d’Abel
-La Marnière
-Tramelan
-2001
-Etang de Sagne
-Plagne, Vauffelin
-2001
-Lätti Gals
-Gals
-2001
-Nordteil Fanel
-Gampelen
-2001
-Leuschelzmoos
-Ins
-2001
-Inser-Weiher
-Ins
-2001
-Hahnenmoosbergli
-Adelboden, Lenk
-2003
-Stirple
-Frutigen
-2003
-Spittelmatte
-Kandersteg
-2001
-Kanderauen bei Mülenen Reichenbach im Kandertal 2001
-Chratzera
-Grindelwald
-2003
-Tümpel östl. Underläger
-Grindelwald
-2003
-
-BE 57
-BE 61
-BE
-BE
-BE
-BE
-BE
-BE
-
-65
-71
-116
-120
-121
-132
-
-BE
-BE
-BE
-BE
-BE
-BE
-
-140
-149
-151
-152
-171
-174
-
-BE 181
-BE 183
-BE 223
-BE 237
-BE 240
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-8
-
-254
-262
-269
-274
-281
-283
-323
-337
-341
-358
-383
-397
-
 Iscrizione Revisione
+
+L’oggetto è stato incluso 2001 nell’allegato 2.
+L’oggetto è situato nei Comuni di Dietikon ZH/Spreitenbach AG.
+
+2001
+2007
+2001
+
+2007
 
 451.34
 
@@ -974,6 +807,206 @@ Siti di riproduzione degli anfibi
 
 N.
 
+TG
+TG
+ZG
+
+Località
+
+197 Kiesweiher Weidacker
+276 Bichelsee
+46 Steinhauser Weiher
+
+Comune(i)
+
+Iscrizione Revisione
+
+Altikon14
+Turbenthal15
+Kappel a.A., Knonau16
+
+2001
+2007
+2001
+
+Kallnach
+Kappelen
+Lyss
+Aarwangen, Roggwil,
+Wynau
+Bannwil, Walliswil
+bei Niederbipp
+Bleienbach, Thunstetten
+
+2001
+2001
+2003
+2001
+
+Roggwil
+Schwarzhäusern
+
+2001
+2001
+
+Untersteckholz
+Bern, Muri b. Bern
+Köniz
+Muri b. Bern
+Bern, Muri b. Bern
+Wohlen b. Bern
+
+2003
+2001
+2001
+2003
+2001
+2001
+
+Wohlen b. Bern
+Biel
+Arch
+Arch
+Dotzigen
+Dotzigen, Meienried
+
+2001
+2001
+2003
+2001
+2003
+2003
+
+Wengi
+Bäriswil, Mattstetten,
+Urtenen
+Hindelbank
+La Heutte,
+Sonceboz-Sombeval
+
+2001
+2001
+
+Cantone di Berna
+BE
+BE
+BE
+BE
+
+10
+16
+20
+47
+
+BE
+
+49 Vogelraupfi
+
+BE
+
+BE
+BE
+
+51 Bleienbacher Torfsee
+und Sängeli
+57 Schmittenweiher
+61 Alte Kiesgrube Schwarzhäusern
+65 Chlyrot Weiher
+71 Elfenaureservat
+116 Schnydere ob Eichholz
+120 Wehrliau Muribadparkplatz
+121 Mettlenweiher
+132 Leubachbucht, WohlenseeNordufer
+140 Lörmoos
+149 Mettmoos
+151 Kieswerk Schopsberg
+152 Widi
+171 Tümpel b. Schulhaus
+174 Tümpel bei Alter Aare
+Meienried
+181 Wengimoos
+183 Bermoos
+
+BE
+BE
+
+199 Bärmatten
+223 Sessenais
+
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+
+14
+15
+16
+
+Büeltigen-Weiher
+Waldgrube Tannholz
+Grube Hardern
+Mumenthaler Weiher
+
+2003
+2001
+
+2007
+2001
+
+L’oggetto è situato nei Comuni di Altikon ZH/Uesslingen-Buch TG.
+L’oggetto è situato nei Comuni di Turbenthal ZH/Bichelsee-Balterswil TG.
+L’oggetto è situato nei Comuni di Kappel a.A., Knonau ZH/Baar, Steinhausen ZG.
+
+9
+
+451.34
+
+N.
+
+Località
+
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+
+237
+240
+254
+262
+269
+274
+281
+283
+323
+332
+
+BE
+BE
+BE
+
+337
+341
+358
+
+BE
+BE
 BE
 BE
 BE
@@ -990,6 +1023,8 @@ BE
 BE
 BE
 
+383
+397
 403
 524
 534
@@ -1011,141 +1046,220 @@ BE
 BE
 BE
 BE
-BE
 
 678
 684
 696
 705
 708
-710
 
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
+10
 
-719
-742
-756
-783
-815
-862
-897
-898
-913
-917
-930
-939
-947
-962
-968
+Protezione della natura e del paesaggio
 
-Località
+Comune(i)
 
-Comune(i)10
+Le Bain, Oversat
+Romont
+Tourbière de la Chaux d’Abel Saint-Imier, Sonvilier
+La Marnière
+Tramelan
+Etang de Sagne
+Plagne, Vauffelin
+Lätti Gals
+Gals
+Nordteil Fanel
+Gampelen
+Leuschelzmoos
+Ins
+Inser-Weiher
+Ins
+Hahnenmoosbergli
+Adelboden, Lenk
+Sumpf unterh. Station
+Aeschi bei Spiez
+Heustrich
+Stirple
+Frutigen
+Spittelmatte
+Kandersteg
+Kanderauen bei Mülenen
+Reichenbach im
+Kandertal
+Chratzera
+Grindelwald
+Tümpel östl. Underläger
+Grindelwald
+Grosse Scheidegg
+Grindelwald
+Wyssensee
+Hofstetten b. Brienz
+Wengernalp Weiher
+Lauterbrunnen
+Weissenau
+Unterseen
+Neuenzälgau
+Kiesen
+Märchligenau-Flühli
+Allmendingen, Rubigen
+Kleinhöchstettenau
+Rubigen
+Feuerweiher Houti
+Worb
+Rüfenachtmoos
+Worb
+Oltigenmatt
+Golaten, Wileroltigen
+Röselisee
+Kriechenwil
+Mont Girod 1
+Champoz
+Lac Vert
+Court
+Mont Girod 2
+Court
+La Noz, tourbière
+Saicourt
+de La Sagne
+Les Chaufours
+Sorvilier
+Le Châtelet
+Tavannes
+Grube uf der Hole
+Bühl
+Römerareal
+Orpund
+Reservat Gryfeberg
+Safnern
 
 Iscrizione Revisione
 
-Grosse Scheidegg
-Wyssensee
-Wengernalp Weiher
-Weissenau
-Neuenzälgau
-Märchligenau-Flühli
-Kleinhöchstettenau
-Feuerweiher Houti
-Rüfenachtmoos
-Oltigenmatt
-Röselisee
-Mont Girod 1
-Lac Vert
-Mont Girod 2
-La Noz, tourbière de La
-Sagne
-Les Chaufours
-Le Châtelet
-Grube uf der Hole
-Römerareal
-Reservat Gryfeberg
-Waldgrube Scheuren,
+2003
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2003
+2007
+2003
+2001
+2001
+2003
+2003
+2003
+2001
+2003
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2003
+2001
+2001
+2001
+
+2003
+
+451.34
+
+Siti di riproduzione degli anfibi
+
+N.
+
+BE
+
+Località
+
+Comune(i)
+
+Iscrizione Revisione
+
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+
+710 Waldgrube Scheuren,
 Orpundinsel
-Grien nordwestl. Dotzigen
-Ägelsee-Moor
-Flachmoor Oberste Gurbs
-Au-Gand Kander
-Juchli Käserstatt
-Weiher am Fuss der Gryde
-Weiher am Rüschbach
-Riedgebiet Saligrabe
-Lauenensee
-Weiher Obere Brüesche
-Tümpel Hornberg Läger
-Weiher ob Ottenleuebad
-Fischbächen Weiher
-Waldgass-Grube
-Aareaue bei Jägerheim
+719 Grien nordwestl. Dotzigen
+742 Ägelsee-Moor
+756 Flachmoor Oberste Gurbs
+770 Weiher Hinter Richisalp
+783 Au-Gand Kander
+815 Juchli Käserstatt
+862 Weiher am Fuss der Gryde
+897 Weiher am Rüschbach
+898 Riedgebiet Saligrabe
+913 Lauenensee
+917 Weiher Obere Brüesche
+930 Tümpel Hornberg Läger
+939 Weiher ob Ottenleuebad
+947 Fischbächen Weiher
+962 Waldgass-Grube
+968 Aareaue bei Jägerheim
+973 Belpau
+998 Fischzuchtteich Gurnigelbad
+1023 Schallenberg Tümpel
+1027 Seeli-Egg, Lochsiten
+1063 Schintere Lerchenfeld
+1064 Gwattmösli
+1065 Thuner Allmend
+1081 Buechholz Weiher
+1095 Colas Grube
+1101 Erlimoos
+1120 Heideweg
+1127 Muttli
+1135 Cornez de la Mairie
+1136 Vieille Birse
+1139 Biaufond
 
-Grindelwald
-Hofstetten b. Brienz
-Lauterbrunnen
-Unterseen
-Kiesen
-Allmendingen, Rubigen
-Rubigen
-Worb
-Worb
-Golaten, Wileroltigen
-Kriechenwil
-Champoz
-Court
-Court
-Saicourt
-
-2003
-2001
-2003
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-Sorvilier
-Tavannes
-Bühl
-Orpund
-Safnern
 Safnern, Scheuren
 
-2001
-2003
-2001
-2001
-2001
 2001
 
 Dotzigen, Schwadernau
 Diemtigen
 Diemtigen
+Oberwil i.S.
 Wimmis
 Hasliberg
 Lenk
@@ -1158,48 +1272,8 @@ Guggisberg
 Rüschegg
 Wahlern
 Belp
-
-2003
-2001
-2001
-2003
-2003
-2001
-2001
-2001
-2001
-2003
-2003
-2001
-2003
-2001
-2001
-
-2003
-
-9
-
-451.34
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-Comune(i)10
-
-Iscrizione Revisione
-
-BE 973
-BE 998
-
 Belp
 Rüti b. Riggisberg
-
-2001
-2003
-
 Röthenbach i.E.
 Schangnau
 Thun, Uetendorf
@@ -1212,8 +1286,26 @@ Erlach, Twann
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière14
+La Ferrière17
 
+2003
+2001
+2001
+2007
+2003
+2003
+2001
+2001
+2001
+2001
+2003
+2003
+2001
+2003
+2001
+2001
+2001
+2003
 2001
 2001
 2001
@@ -1228,84 +1320,27 @@ La Ferrière14
 2001
 2001
 
-Alberswil
-Altishofen
-Ballwil
-Ballwil
-Buchs, Dagmersellen,
-Uffikon
-Buttisholz
+17
 
-2001
+L’oggetto è situato nei Comuni di La Ferrière BE/La Chaux-de-Fonds NE/Les Bois JU.
 
-Doppleschwand,
-Entlebuch
-Risch, Rotseeried
-Ebikon
-Ottigenbüel
-Ebikon
-Riffigweiher
-Emmen
-Fuchseren
-Entlebuch
-Gürmschmoos
-Entlebuch
-Moos
-Eschenbach
-Mettlenmoos
-Eschenbach
-Naturlehrgebiet Buechwald Ettiswil, Grosswangen
-Unter Chlotisberg
-Gelfingen
-Unterbüel
-Gelfingen
+2007
 
-2003
+11
 
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
+451.34
 
-1023
-1027
-1063
-1064
-1065
-1081
-1095
-1101
-1120
-1127
-1135
-1136
-1139
+Protezione della natura e del paesaggio
 
-Belpau
-Fischzuchtteich Gurnigelbad
-Schallenberg Tümpel
-Seeli-Egg, Lochsiten
-Schintere Lerchenfeld
-Gwattmösli
-Thuner Allmend
-Buechholz Weiher
-Colas Grube
-Erlimoos
-Heideweg
-Muttli
-Cornez de la Mairie
-Vieille Birse
-Biaufond
+N.
 
+Località
+
+Comune(i)
+
+Iscrizione Revisione
+
+Cantone di Lucerna
 LU
 LU
 LU
@@ -1318,28 +1353,29 @@ LU
 13
 33
 
-Stadelmoosweiher
-Schlossweiher Altishofen
-Hasliweiher
-Gütschweiher
-Uffikonermoos
+LU
+LU
 
-Cantone di Lucerna
+36 Hetzligermoos
+47 Chalchloch
 
-LU 36
-
-Hetzligermoos
-
-LU 47
-
-Chalchloch
-
-2001
-2001
-2001
-2001
-2001
-
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
 LU
 LU
 LU
@@ -1361,50 +1397,6 @@ LU
 133
 155
 156
-
-14
-
-Loggetto è situato nei Comuni di La Ferrière BE/La Chaux-de-Fonds NE/Les Bois JU.
-
-10
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2003
-
-451.34
-
-Siti di riproduzione degli anfibi
-
-N.
-
-Località
-
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-
 210
 213
 222
@@ -1423,6 +1415,145 @@ LU
 434
 454
 
+12
+
+Stadelmoosweiher
+Schlossweiher Altishofen
+Hasliweiher
+Gütschweiher
+Uffikonermoos
+
+Risch, Rotseeried
+Ottigenbüel
+Riffigweiher
+Fuchseren
+Gürmschmoos
+Moos
+Mettlenmoos
+Naturlehrgebiet Buechwald
+Unter Chlotisberg
+Unterbüel
+Schützenfeld – Moospünten
+Turbiweiher/Ronfeldweiher
+Gütsch/Feldhof
+Steinibachried
+Burgschachen
+Wolermoos
+Hagimoos
+Tuetenseeli
+Vogelmoos
+Moosschürweiher
+Chüsenrainwald
+Mühleweiher
+Staudenschachen Südarm
+Unterallmend
+Turbemoos (Forenwäldli)
+Steinibüelweier
+Wauwilermoos
+
+Alberswil
+Altishofen
+Ballwil
+Ballwil
+Buchs, Dagmersellen,
+Uffikon
+Buttisholz
+Doppleschwand,
+Entlebuch
+Ebikon
+Ebikon
+Emmen
+Entlebuch
+Entlebuch
+Eschenbach
+Eschenbach
+Ettiswil, Grosswangen
+Gelfingen
+Gelfingen
+Hochdorf
+Hochdorf, Römerswil
+Gisikon, Honau
+Horw
+Buchrain, Inwil
+Knutwil
+Kottwil, Mauensee
+Menznau
+Neudorf
+Littau, Neuenkirch
+Neuenkirch
+Nottwil
+Root
+Root
+Ruswil
+Sempach
+Egolzwil, Ettiswil,
+Kottwil, Schötz, Wauwil
+
+2001
+2001
+2001
+2001
+2001
+2001
+2003
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2003
+2003
+2001
+2001
+2001
+2001
+2001
+2003
+2003
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+451.34
+
+Siti di riproduzione degli anfibi
+
+N.
+
+Località
+
+Comune(i)
+
+NE Hirsboden
+Hinter Roren
+Grueb Grossfeld
+Wagenmoos
+Ostergau
+
+Schwarzenberg
+Schwarzenberg
+Triengen
+Udligenswil
+Grosswangen, Willisau
+Land
+Zell, Ufhusen
+Adligenswil, Meggen
+Adligenswil,
+Udligenswil
+Buchrain, Emmen
+Inwil
+Gettnau
+
 LU
 LU
 LU
@@ -1438,114 +1569,45 @@ LU
 LU
 LU
 LU
+
+519 Grube Stoos Hüswil
+523 Forenmoos
+524 Moosweiher
+
 LU
 LU
 LU
 
-519
-523
-524
-532
-606
-669
-
-Comune(i)10
+532 Chänzeli/Schachen
+606 Wannenholz
+669 Lättloch
 
 Iscrizione Revisione
 
-Schützenfeld – Moospünten Hochdorf
-2003
-Turbiweiher/Ronfeldweiher Hochdorf, Römerswil
 2001
-Gütsch/Feldhof
-Gisikon, Honau
 2001
-Steinibachried
-Horw
 2001
-Burgschachen
-Buchrain, Inwil
 2001
-Wolermoos
-Knutwil
 2001
-Hagimoos
-Kottwil, Mauensee
-2003
-Tuetenseeli
-Menznau
-2003
-Vogelmoos
-Neudorf
 2001
-Moosschürweiher
-Littau, Neuenkirch
 2001
-Chüsenrainwald
-Neuenkirch
 2001
-Mühleweiher
-Nottwil
 2001
-Staudenschachen Südarm Root
 2001
-Unterallmend
-Root
 2001
-Turbemoos (Forenwäldli) Ruswil
-2001
-Steinibüelweier
-Sempach
-2001
-Wauwilermoos
-Egolzwil, Ettiswil,
-2001
-Kottwil, Schötz, Wauwil
-NE Hirsboden
-Schwarzenberg
-2001
-Hinter Roren
-Schwarzenberg
-2001
-Grueb Grossfeld
-Triengen
-2001
-Wagenmoos
-Udligenswil
-2001
-Ostergau
-Grosswangen, Willisau 2001
-Land
-Grube Stoos Hüswil
-Zell, Ufhusen
-2001
-Forenmoos
-Adligenswil, Meggen
-2001
-Moosweiher
-Adligenswil, Udligenswil 2001
-Chänzeli/Schachen
-Buchrain, Emmen
-2001
-Wannenholz
-Inwil
-2001
-Lättloch
-Gettnau
-2001
+
 Cantone di Uri
+UR
+UR
+UR
 
-UR 59
-UR 76
-UR 77
+59 Bi den Seelenen
+76 Schlossried
+77 Reussdelta
 
-Bi den Seelenen
-Schlossried
-Reussdelta
+UR
 
-UR 104
-
-Alpler See
+104 Alpler See
 
 Isenthal
 Seedorf
@@ -1556,21 +1618,6 @@ Sisikon
 2001
 2001
 2001
-2001
-
-11
-
-451.34
-
-N.
-
-Protezione della natura e del paesaggio
-
-Località
-
-Comune(i)10
-
-Iscrizione Revisione
 
 Einsiedeln, Unteriberg
 Einsiedeln
@@ -1600,53 +1647,19 @@ Tuggen
 2001
 2001
 
-Alpnach
-
-2001
-
-Giswil
-Kerns
-Sachseln
-Sachseln
-Sarnen
-Kerns
-
-2001
-2001
-2001
-2001
-2001
-2001
-
-Stans
-Stansstad
-
-2001
-2001
-
-Stansstad
-Stansstad
-
-2001
-2001
-
-Bilten
-Filzbach, Mollis
-Filzbach
-Glarus
-Luchsingen
-
-2001
-2001
-2001
-2001
 2001
 
 Cantone di Svitto
-SZ 2
-SZ 3
-SZ 4
-SZ 5
+SZ
+SZ
+SZ
+SZ
+
+2
+3
+4
+5
+
 SZ
 SZ
 SZ
@@ -1680,84 +1693,114 @@ Aazopf
 Bätzimatt
 Cantone di Obvaldo
 
-OW 1
-OW 45
-OW 78
-OW 123
-OW 127
-OW 167
-OW 213
+OW
+OW
+OW
 
-Schlierenrüti, Reservat
-Sarna
-Mörlisee
+1 Schlierenrüti, Reservat Sarna Alpnach
+35 Glaubenbielen Ribihütte
+Giswil
+45 Mörlisee
+Giswil
+
+2001
+2007
+2001
+13
+
+451.34
+
+Protezione della natura e del paesaggio
+
+N.
+
+OW
+OW
+OW
+OW
+OW
+OW
+OW
+OW
+OW
+
+47
+63
+78
+123
+127
+167
+201
+204
+213
+
+Località
+
+Comune(i)
+
+Iscrizione Revisione
+
+Jänzimatt
+Usser Allmend
 Gerzensee, Blindseeli
 Hanenriet
 Sachsler Seefeld
 Sewenseeli
+Ritzenmattseeli
+Obermatteggweiher
 Melbach
-Cantone di Nidvaldo
 
-NW 59
-NW 61
-NW 62
-NW 69
+Giswil
+Giswil
+Kerns
+Sachseln
+Sachseln
+Sarnen
+Sarnen
+Sarnen
+Kerns
 
-Gnappiried
-Vierwaldstättersee
-Hüttenort
-Stansstader Ried/Rotzloch
-Chrotteseeli Obbürgen
+2007
+2007
+2001
+2001
+2001
+2001
+2007
+2007
+2001
 
-GL
-GL
-GL
-GL
-GL
+Stans
+Stansstad
 
-Niederriet
-Walenberg
-Talsee
-Klöntalersee Nordostufer
-Oberblegisee
+2001
+2001
 
-Cantone di Glarona
+Stansstad
+Stansstad
 
-12
+2001
+2001
 
-2
-17
-18
-20
-37
-
-451.34
-
-Siti di riproduzione degli anfibi
-
-N.
-
-Località
-
-Comune(i)10
-
-Iscrizione Revisione
-
-GL 47
-GL 96
-
-Feldbach
-Klöntalersee Vorauen
-
+Bilten
+Filzbach, Mollis
+Filzbach
+Glarus
+Luchsingen
 Mollis
 Glarus
 
 2001
 2001
+2001
+2001
+2001
+2001
+2001
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen15
+Baar, Steinhausen18
 
 2001
 2001
@@ -1769,97 +1812,87 @@ Charmey
 Estavannens
 Grandvillard
 Gruyères
-Lessoc
-Essert, Ferpicloz
-Essert
-La Brillaz, Cottens
-La Brillaz
-Corpataux-Magnedens
-Rossens
-Liebistorf
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2003
-
-Kleinbösingen
-Düdingen
-Düdingen
-Düdingen
-Plaffeien
-Plasselb
-Rechthalten
-Châtel Saint-Denis
-Estavayer-le-Lac
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-Autavaux, Estavayer-leLac, Forel
-Cheyres
 
 2001
 
+Cantone di Nidvaldo
+NW
+NW
+NW
+NW
+
+59 Gnappiried
+61 Vierwaldstättersee
+Hüttenort
+62 Stansstader Ried/Rotzloch
+69 Chrotteseeli Obbürgen
+
+GL
+GL
+GL
+GL
+GL
+GL
+GL
+
+2
+17
+18
+20
+37
+47
+96
+
+ZG
+ZG
+ZG
+
+12 Rüss-Spitz
+43 Binzmüli
+46 Steinhauser Weiher
+
+FR
+
+5 Les Grèves, GletterensPortalban
+35 Poutes Paluds
+43 Le Liti
+52 Gros Chadoua
+53 Le Mongeron
+
+Cantone di Glarona
+Niederriet
+Walenberg
+Talsee
+Klöntalersee Nordostufer
+Oberblegisee
+Feldbach
+Klöntalersee Vorauen
 Cantone di Zugo
-ZG 12
-ZG 43
-ZG 46
 
-Rüss-Spitz
-Binzmüli
-Steinhauser Weiher
 Cantone di Friburgo
 
-FR 5
+FR
+FR
+FR
+FR
+18
 
-FR 211
+14
 
-Les Grèves, GletterensPortalban
-Poutes Paluds
-Le Liti
-Gros Chadoua
-Le Mongeron
-Le Lity
-Le Taconnet
-Le Mouret
-La Tuilerie
-Les Nex
-Les Dailles
-Sur Plian, Les Cases
-Ehemalige Kiesgrube
-Reben
-Auried
-Saaneboden
-Stöckholz
-Düdingermoos
-Rohrmoos
-Nümatt
-Entenmoos
-Lac des Joncs
-La Grève, La Grande
-Gouille
-La Grève, Autavaux, Forel
+2001
+2001
+2001
+2001
 
-FR 214
+L’oggetto è situato nei Comuni di Baar, Steinhausen ZG/Kappel a.A., Knonau ZH.
 
-Les Grèves, Cheyres sud
+451.34
+
+Siti di riproduzione degli anfibi
+
+N.
+
+Località
 
 FR
 FR
@@ -1873,11 +1906,13 @@ FR
 FR
 FR
 FR
+FR
+FR
+FR
+FR
+FR
+FR
 
-35
-43
-52
-53
 59
 88
 89
@@ -1886,17 +1921,6 @@ FR
 102
 115
 133
-
-FR
-FR
-FR
-FR
-FR
-FR
-FR
-FR
-FR
-
 132
 144
 145
@@ -1906,63 +1930,114 @@ FR
 170
 201
 210
-
-15
-
-2001
-
-L’oggetto è situato nei Comuni di Baar, Steinhausen ZG/Kappel a.A., Knonau ZH.
-
-13
-
-451.34
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-FR 215
-
-Les Grèves, Cheyres-Font
+211
 
 FR
 FR
+
+214
+215
+
 FR
 FR
 
 216
 217
+
+FR
+FR
+
 218
 220
 
-FR 276
+FR
 
-Comune(i)10
+276
 
-Iscrizione Revisione
+Comune(i)
 
+Le Lity
+Lessoc
+Le Taconnet
+Essert, Ferpicloz
+Le Mouret
+Essert
+La Tuilerie
+La Brillaz, Cottens
+Les Nex
+La Brillaz
+Les Dailles
+Corpataux-Magnedens
+Sur Plian, Les Cases
+Rossens
+Ehemalige Kiesgrube Reben Liebistorf
+Auried
+Kleinbösingen
+Saaneboden
+Düdingen
+Stöckholz
+Düdingen
+Düdingermoos
+Düdingen
+Rohrmoos
+Plaffeien
+Nümatt
+Plasselb
+Entenmoos
+Rechthalten
+Lac des Joncs
+Châtel Saint-Denis
+La Grève, La Grande Gouille Estavayer-le-Lac
+La Grève, Autavaux, Forel
+Autavaux, Estavayerle-Lac, Forel
+Les Grèves, Cheyres sud
+Cheyres
+Les Grèves, Cheyres-Font
 Châbles, Cheyres,
-2001
 Estavayer-le-Lac, Font
 Ancienne carrière Les Saus Châbles
-2003
 Pra-les-Bous
-Léchelles, Montagny (FR) 2001
+Léchelles, Montagny
+(FR)
 Overesses
 Villarepos
-2001
 Petite Sarine
-Arconciel, Corpataux2001
-Magnedens, Hauterive
+Arconciel, CorpatauxMagnedens, Hauterive
 (FR), Marly, Rossens,
 Treyvaux
 Vuibroye
 Ecublens, Rue
-2001
-Cantone di Soletta
 
+Iscrizione Revisione
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2003
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2003
+2001
+2001
+2001
+
+2001
+
+Cantone di Soletta
 SO
 SO
 SO
@@ -1997,21 +2072,30 @@ Feldbrunnen-St. Niklaus
 2001
 2001
 2001
+15
 
-Riehen
+451.34
 
-2001
+Protezione della natura e del paesaggio
 
-Riehen
+N.
 
-2001
+Località
+
+Comune(i)
+
+Iscrizione Revisione
 
 Cantone di Basilea Città
-BS 4
-BS 10
+BS
+BS
 
-Eisweiher und Wiesenmatten
-Autal
+4 Eisweiher und Wiesenmatten Riehen
+10 Autal
+Riehen
+
+2001
+2001
 
 Cantone di Basilea Campagna
 BL
@@ -2028,6 +2112,17 @@ Ziegelei Oberwil
 Buechloch
 Mooswasen
 Talweiher
+
+Oberwil (BL)
+Therwil
+Therwil
+Anwil, Oltingen,
+Rothenfluh
+Bottmingen
+Binningen, Oberwil (BL)
+Laufen
+Liesberg
+Liesberg
 
 BL
 BL
@@ -2047,28 +2142,44 @@ Uf Sal Tonwarenfabrik
 Steinbruch Andil
 Steingrube Bohlberg
 
-Oberwil
-Therwil
-Therwil
-Anwil, Oltingen,
-Rothenfluh
-Bottmingen
-Binningen, Oberwil
-Laufen
-Liesberg
-Liesberg
+SH
+SH
 
-2001
-2001
-2001
-2001
-
+21 Morgetshofsee
 Thayngen
+31 Bohnerzgruben
 Beringen
+Färberwiesli
+43 Eschheimer Weiher
+Schaffhausen
+69 Lehmlöcher Rüti
+Lohn
+70 Lehmlöcher Dicki
+Büttenhardt, Lohn
+0401 Feuchtgebiet Widen
+Neunkirch
+1501 Bachtelli/Seeli
+Dörflingen
+1901 Rohrenbüeli-Stritholz
+Schaffhausen, Stetten
+3201 Bohnerzgruben
+Beringen
+Chäferhölzli
+3902 Moos-Buck Herblingen
+Schaffhausen, Stetten
+6203 Alte Biberschleife
+Hemishofen
+6301 Ried/Lehmgrueb Hofenacker Ramsen
+6401 Egelsee Degerfeld
+Stein am Rhein
+Wagenhausen
+7101 Weiher Lochgraben
+Hallau
 
 2001
 2001
-
+2001
+2001
 2001
 2001
 2001
@@ -2076,108 +2187,69 @@ Beringen
 2001
 
 Cantone di Sciaffusa
-SH 21
-SH 31
 
-14
+SH
+SH
+SH
+SH
+SH
+SH
+SH
+SH
+SH
+SH
+SH
+SH
 
-Morgetshofsee
-Bohnerzgruben
-Färberwiesli
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+Cantone di Appenzello Esterno
+AR
+19
+
+16
+
+118 Wissenbachschlucht
+
+Herisau19
+
+L’oggetto è situato nei Comuni di Herisau AR/Flawil SG.
+
+2001
+
+2007
 
 451.34
 
 Siti di riproduzione degli anfibi
 
-Località
-
-Comune(i)10
-
-Iscrizione Revisione
-
-Schaffhausen
-Lohn
-Büttenhardt, Lohn
-Neunkirch
-Dörflingen
-Schaffhausen, Stetten
-Beringen
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-Schaffhausen, Stetten
-Hemishofen
-Ramsen
-
-2001
-2001
-2001
-
-Stein am Rhein
-
-2001
-
-SH 7101
-
-Eschheimer Weiher
-Lehmlöcher Rüti
-Lehmlöcher Dicki
-Feuchtgebiet Widen
-Bachtelli/Seeli
-Rohrenbüeli-Stritholz
-Bohnerzgruben
-Chäferhölzli
-Moos-Buck Herblingen
-Alte Biberschleife
-Ried/Lehmgrueb Hofenacker
-Egelsee Degerfeld Wagenhausen
-Weiher Lochgraben
-
-Hallau
-
-2001
-
-AR 118
-
-Wissenbachschlucht
-
 N.
 
-SH
-SH
-SH
-SH
-SH
-SH
-SH
+Località
 
-43
-69
-70
-0401
-1501
-1901
-3201
+Comune(i)
 
-SH 3902
-SH 6203
-SH 6301
-SH 6401
-
-Cantone di Appenzello Esterno
-Herisau16
-
-2001
+Iscrizione Revisione
 
 Cantone di Appenzello Interno
 Nessun oggetto
 Cantone di San Gallo
+SG
+SG
+SG
 SG
 SG
 SG
@@ -2209,96 +2281,9 @@ SG
 140
 170
 177
-
-Bildweiher
-Wenigerweiher
-Ochsenweid
-Ziegelei Bruggwald
-Huebermoos
-Kiesgrube Schuppis
-Schlossweiher
-Moosanger
-Bisen
-Eselschwanz
-Bodenseeriet, Altenrhein
-Fuchsloch-Buriet
-Banriet/Burst
-Alte Lehmgrube Hilpert
-Wichenstein
-
-St. Gallen
-St. Gallen
-St. Gallen, Gaiserwald
-Wittenbach
-Berg (SG), Wittenbach
-Goldach
-Untereggen
-Diepoldsau
-Rheineck, Thal
-St. Margrethen
-Thal
-Thal
-Altstätten
-Oberriet
-Oberriet
-
-16
-
-L’oggetto è situato nei Comuni di Herisau AR/Flawil SG.
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-15
-
-451.34
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-Comune(i)10
-
-Iscrizione Revisione
-
-SG 179
-SG 201
-SG 205
-
-Spitzmäder
-Wiesenfurt
-Retentionsbecken Ceres
-Rhein-Au
-Burstried, Galgenmad
-Egelsee bei Bad Forstegg
-Kiessammler Vilters
-Kiesgrube Feerbach
-Baggerseen im Staffelriet
-Mösli
-Kaltbrunnerriet
-
-Altstätten, Oberriet
-Buchs, Sennwald
-Buchs
-
-2001
-2001
-2001
+179
+201
+205
 
 SG
 SG
@@ -2316,6 +2301,33 @@ SG
 367
 374
 
+Bildweiher
+Wenigerweiher
+Ochsenweid
+Ziegelei Bruggwald
+Huebermoos
+Kiesgrube Schuppis
+Schlossweiher
+Moosanger
+Bisen
+Eselschwanz
+Bodenseeriet, Altenrhein
+Fuchsloch-Buriet
+Banriet/Burst
+Alte Lehmgrube Hilpert
+Wichenstein
+Spitzmäder
+Wiesenfurt
+Retentionsbecken Ceres
+Rhein-Au
+Burstried, Galgenmad
+Egelsee bei Bad Forstegg
+Kiessammler Vilters
+Kiesgrube Feerbach
+Baggerseen im Staffelriet
+Mösli
+Kaltbrunnerriet
+
 SG
 SG
 SG
@@ -2323,6 +2335,97 @@ SG
 SG
 SG
 SG
+
+384
+396
+398
+399
+405
+496
+506
+
+St. Sebastian
+Siessenweiher
+Briggisweiher N Auenhof
+Joner Allmeind
+Allmeind
+Zuckenmattweiher
+Turpenriet
+
+St. Gallen
+St. Gallen
+St. Gallen, Gaiserwald
+Wittenbach
+Berg (SG), Wittenbach
+Goldach
+Untereggen
+Diepoldsau
+Rheineck, Thal
+St. Margrethen
+Thal
+Thal
+Altstätten
+Oberriet
+Oberriet
+Altstätten, Oberriet
+Buchs, Sennwald
+Buchs
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+Sennwald
+Sennwald
+Vilters-Wangs
+Vilters-Wangs
+Benken
+Benken
+Benken, Kaltbrunn,
+Uznach
+Schänis
+Eschenbach
+Goldingen
+Jona
+Schmerikon
+Bütschwil
+Kirchberg
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+17
+
+451.34
+
+N.
+
 SG
 SG
 SG
@@ -2338,13 +2441,6 @@ SG
 AR
 TG
 
-384
-396
-398
-399
-405
-496
-506
 515
 525
 552
@@ -2360,102 +2456,58 @@ TG
 118
 40
 
-17
-18
-
-L’oggetto è situato nei Comuni di Flawil SG/Herisau AR.
-L’oggetto è situato nei Comuni di Muolen SG/Amriswil, Zihlschlacht-Sitterdorf TG.
-
-16
-
-Sennwald
-Sennwald
-Vilters-Wangs
-Vilters-Wangs
-Benken
-Benken
-Benken, Kaltbrunn,
-Uznach
-St. Sebastian
-Schänis
-Siessenweiher
-Eschenbach
-Briggisweiher N Auenhof Goldingen
-Joner Allmeind
-Jona
-Allmeind
-Schmerikon
-Zuckenmattweiher
-Bütschwil
-Turpenriet
-Kirchberg
-Magdenau
-Degersheim
-Glatttal
-Flawil, Gossau
-Bettenauerweier
-Jonschwil, Oberuzwil
-Gill-Henau Reservat
-Uzwil
-Hasenlooweiher
-Bronschhofen
-Huserfelsen, Himmelbleichi Niederbüren
-Ehemalige Kiesgrube Au Oberbüren
-Riet Zuzwil
-Zuzwil
-Arniger Witi
-Gossau
-Espel
-Gossau
-Waffenplatz Breitfeld
-Gossau, St. Gallen
-Weiher NE Hohfirst
-Waldkirch
-Wissenbachschlucht
-Flawil17
-Hudelmoos
-Muolen18
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-451.34
-
-Siti di riproduzione degli anfibi
-
-N.
+Protezione della natura e del paesaggio
 
 Località
 
-Comune(i)10
+Comune(i)
 
 Iscrizione Revisione
+
+Magdenau
+Glatttal
+Bettenauerweier
+Gill-Henau Reservat
+Hasenlooweiher
+Huserfelsen, Himmelbleichi
+Ehemalige Kiesgrube Au
+Riet Zuzwil
+Arniger Witi
+Espel
+Waffenplatz Breitfeld
+Weiher NE Hohfirst
+Wissenbachschlucht
+Hudelmoos
+
+Degersheim
+Flawil, Gossau
+Jonschwil, Oberuzwil
+Uzwil
+Bronschhofen
+Niederbüren
+Oberbüren
+Zuzwil
+Gossau
+Gossau
+Gossau, St. Gallen
+Waldkirch
+Flawil20
+Muolen21
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
 
 Bever
 Stampa
@@ -2477,23 +2529,6 @@ Vrin
 Waltensburg/Vuorz
 Ilanz
 Laax
-Safien
-Malix
-Maienfeld
-Mastrils
-Fläsch
-Trimmis, Zizers
-Tamins
-Bonaduz, Domat/Ems,
-Rhäzüns
-Maienfeld
-Rhäzüns
-Feldis/Veulden
-Says
-Fuldera
-S-chanf
-Rhäzüns
-Fläsch
 
 2001
 2001
@@ -2549,14 +2584,6 @@ GR
 GR
 GR
 GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
 
 141
 143
@@ -2567,14 +2594,6 @@ GR
 319
 325
 338
-339
-361
-386
-391
-392
-395
-396
-397
 
 Plaun Schumpeder
 Schler dal Podestà
@@ -2585,6 +2604,118 @@ Ils Lags Alp Ramosa
 Ogna da Pardiala
 Plaun da Foppas
 Lag digl Oberst
+
+20
+21
+
+18
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+L’oggetto è situato nei Comuni di Flawil SG/Herisau AR.
+L’oggetto è situato nei Comuni di Muolen SG/Amriswil, Zihlschlacht-Sitterdorf TG.
+
+451.34
+
+Siti di riproduzione degli anfibi
+
+N.
+
+Località
+
+Comune(i)
+
+Safien
+Malix
+Maienfeld
+Mastrils
+Fläsch
+Trimmis, Zizers
+Tamins
+Bonaduz, Domat/Ems,
+Rhäzüns
+Maienfeld
+Rhäzüns
+Feldis/Veulden
+Says
+Fuldera
+S-chanf
+Rhäzüns
+Fläsch
+Soglio
+Maienfeld
+San Vittore22
+
+2003
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+Aarau
+Aristau, Rottenschwil
+Aristau
+Boniswil, Seengen
+Boswil
+Boswil
+Böttstein
+Bremgarten
+Bremgarten
+Brittnau
+Brugg, Windisch
+Buchs, Suhr
+Burg
+Dürrenäsch
+Eiken
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+
+339
+361
+386
+391
+392
+395
+396
+397
+
 Liger Alp Falätscha
 Malixer Alp
 Siechenstuden
@@ -2602,6 +2733,9 @@ GR
 GR
 GR
 GR
+GR
+GR
+TI
 
 412
 442
@@ -2611,6 +2745,9 @@ GR
 568
 569
 570
+572
+591
+16
 
 Länder
 Alp da Razen
@@ -2620,65 +2757,10 @@ Punt Planet
 Flin
 Lag Miert
 Tola
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2003
-2001
-2001
-2003
-2001
-2003
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-17
-
-451.34
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-Comune(i)10
-
-Iscrizione Revisione
-
-GR 572
-GR 591
-TI 16
-
 Fröschaboda Val Madris
 Neugüeter
 Isola Sgraver
 
-Soglio
-Maienfeld
-San Vittore19
-
-2001
-2001
-2001
-
-Cantone di Argovia
-AG
-AG
 AG
 AG
 AG
@@ -2710,8 +2792,6 @@ AG
 163
 176
 181
-183
-201
 
 Zurlindeninsel
 Halbmond
@@ -2728,186 +2808,90 @@ Lostorf
 Burger Weiher
 Kiesgrube Egg
 Mattenplätz
-Weiher im Tal
-Dickhölzli
-
-AG 202
-
-Zelgli/Höll
-
-AG 203
-
-Fischbacher Moos
-
-AG 206
-AG 208
-AG 233
-
-Tote Reuss
-Letzi
-Mättenfeld
-
-AG 254
-AG 260
-AG 268
-
-Wolfshüsli
-Binsenweiher
-Steinrüti
-
-AG 276
-AG 279
-
-Kohlschwärzi
-Schümel
-
-19
-
-18
-
-Aarau
-2001
-Aristau, Rottenschwil
-2001
-Aristau
-2001
-Boniswil, Seengen
-2001
-Boswil
-2001
-Boswil
-2001
-Böttstein
-2001
-Bremgarten
-2001
-Bremgarten
-2001
-Brittnau
-2001
-Brugg, Windisch
-2001
-Buchs, Suhr
-2001
-Burg
-2001
-Dürrenäsch
-2001
-Eiken
-2001
-Eiken
-2001
-Bremgarten, Fischbach- 2001
-Göslikon
-Fischbach-Göslikon,
-2001
-Niederwil (AG)
-Bremgarten, Fischbach- 2001
-Göslikon
-Fischbach-Göslikon
-2001
-Fischbach-Göslikon
-2001
-Gontenschwil, Oberkulm, 2001
-Zetzwil
-Hägglingen, Wohlen (AG) 2001
-Hausen b. Brugg
-2001
-Hermetschwil-Staffeln, 2001
-Rottenschwil
-Muhen
-2001
-Holderbank
-2001
-
-Loggetto è situato nei Comuni di San Vittore GR/Lumino TI.
-
-451.34
-
-Siti di riproduzione degli anfibi
-
-N.
-
-Località
-
-Comune(i)10
 
 Iscrizione Revisione
 
-Holziken
-Jonen
-Kaisten
-Eiken, Kaisten
-Kaisten, Sulz (AG),
-Laufenburg
-Kaisten
-Koblenz
-Kölliken
-Kölliken
-Kölliken
-Kölliken
-Eggenwil, Künten
-Künten
-Künten, Stetten
-Leuggern
-Linn
-Magden
-Mellingen, Stetten
-Burg, Menziken
-Menziken
-Merenschwand
-Aristau, Merenschwand
-Merenschwand
-Merenschwand
-Merenschwand
-Möhlin
-Möhlin
-Mühlau
-Niederrohrdorf
-Niederrohrdorf
-Niederwil (AG), Wohlen
-(AG)
-Niederwil (AG), Tägerig
-Niederwil (AG), Tägerig
-Niederwil (AG)
-Niederwil (AG)
-Niederwil (AG)
+2001
+2001
+2001
+2003
+2001
+2001
+2003
+2001
 
-2001
-2001
-2001
-2001
-2001
+Cantone di Argovia
+
+22
+
+L’oggetto è situato nei Comuni di San Vittore GR/Lumino TI.
+
+19
+
+451.34
+
+N.
+
+Protezione della natura e del paesaggio
+
+Località
+
+AG
+AG
+
+183 Weiher im Tal
+201 Dickhölzli
+
+AG
+
+202 Zelgli/Höll
+
+AG
+
+203 Fischbacher Moos
 
 AG
 AG
 AG
+
+206 Tote Reuss
+208 Letzi
+233 Mättenfeld
+
+AG
+
+254 Wolfshüsli
+
 AG
 AG
 
+260 Binsenweiher
+268 Steinrüti
+
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+
+276
+279
 284
 294
 303
 304
 305
 
+Kohlschwärzi
+Schümel
 Graströchni Hard
 Rüssmatten
 Birristrott
 Ankematt
 Heuberg
 
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
 AG
 AG
 AG
@@ -2939,17 +2923,6 @@ AG
 436
 439
 440
-449
-453
-454
-459
-461
-468
-471
-493
-522
-523
-525
 
 Tägerhau
 Giriz
@@ -2966,12 +2939,162 @@ Talweiher
 Äbereich
 Burgergrube
 Schmulzenchopf
+
+20
+
+Comune(i)
+
+Eiken
+Bremgarten, FischbachGöslikon
+Fischbach-Göslikon,
+Niederwil (AG)
+Bremgarten, FischbachGöslikon
+Fischbach-Göslikon
+Fischbach-Göslikon
+Gontenschwil, Oberkulm, Zetzwil
+Hägglingen, Wohlen
+(AG)
+Hausen b. Brugg
+Hermetschwil-Staffeln,
+Rottenschwil
+Muhen
+Holderbank
+Holziken
+Jonen
+Kaisten
+Eiken, Kaisten
+Kaisten, Sulz (AG),
+Laufenburg
+Kaisten
+Koblenz
+Kölliken
+Kölliken
+Kölliken
+Kölliken
+Eggenwil, Künten
+Künten
+Künten, Stetten
+Leuggern
+Linn
+Magden
+Mellingen, Stetten
+Burg, Menziken
+Menziken
+
+Iscrizione Revisione
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+451.34
+
+Siti di riproduzione degli anfibi
+
+N.
+
+Località
+
+Comune(i)
+
+Merenschwand
+Aristau, Merenschwand
+Merenschwand
+Merenschwand
+Merenschwand
+Möhlin
+Möhlin
+Möhlin
+Mühlau
+Niederrohrdorf
+Niederrohrdorf
+Niederwil (AG), Wohlen
+(AG)
+Niederwil (AG), Tägerig
+Niederwil (AG), Tägerig
+Niederwil (AG)
+Niederwil (AG)
+Niederwil (AG)
+Oberrüti
+Oftringen
+Baldingen, Rekingen
+(AG), Tegerfelden
+Möhlin, Rheinfelden
+Rheinfelden
+Rietheim
+Rohr
+Rothrist
+Rottenschwil
+Rottenschwil,
+Unterlunkhofen
+Jonen, Rottenschwil
+Rottenschwil
+Sarmenstorf
+Sins
+Spreitenbach23
+
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+
+449
+453
+454
+459
+461
+468
+469
+471
+493
+522
+523
+525
+
 Oberschachen
 Birri-Weiher
 Schorengrindel
 Unterrütiweiher
 Sibeneichen
 Breitsee
+Wolfhöhli/Chüelespitz
 Haumättli
 Schoren Schachen
 Torfmoos
@@ -2983,61 +3106,27 @@ AG
 AG
 AG
 AG
+AG
+AG
+AG
 
 526
 527
 530
 533
 534
+569
+582
+613
 
 Löliweiher
 Chlosteräcker
 Hard
 Krähhübel
 Breiti
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-19
-
-451.34
-
-N.
-
-Protezione della natura e del paesaggio
-
-Località
-
-Comune(i)10
+Schachen
+Looweiher/Heidenloch
+Musital
 
 AG
 AG
@@ -3046,13 +3135,7 @@ AG
 AG
 AG
 AG
-AG
-AG
-AG
 
-569
-582
-586
 619
 620
 640
@@ -3060,6 +3143,14 @@ AG
 655
 667
 668
+
+Steppberg
+Tannenchopf
+Chli Rhy
+Eiholz
+Stockmösli
+Giriz
+Schnäggenmatten
 
 AG
 AG
@@ -3074,6 +3165,106 @@ AG
 742
 
 AG
+23
+
+Heftihof
+Stille Reuss
+Langenmoos
+Töniweiher
+Franzosenweiher und
+Altes Bad
+749 Kaltacker
+
+Staffelbach
+
+Iscrizione Revisione
+
+2001
+2001
+2001
+2001
+2001
+2001
+2007
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2007
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+L’oggetto è situato nei Comuni di Spreitenbach AG/Dietikon ZH.
+
+21
+
+451.34
+
+N.
+
+Protezione della natura e del paesaggio
+
+Località
+
+Comune(i)
+
+Stetten
+Strengelbach
+Strengelbach
+Sulz (AG)
+Unterbözberg
+Hermetschwil-Staffeln,
+Rottenschwil
+Untersiggenthal
+Brugg, Villnachern
+Windisch
+Windisch
+Mellingen,
+Wohlenschwil
+Zeihen
+Zeiningen
+Zofingen
+Zurzach
+Aristau
+Aristau
+Bremgarten
+Möriken-Wildegg
+Niederwil (AG)
+Oberlunkhofen,
+Rottenschwil
+Niederrohrdorf, Stetten
+Villmergen
+Reinach
+Schafisheim, Staufen
+Merenschwand
+Bünzen, HermetschwilStaffeln
+Muri
+Densbüren
+Tägerig
+Dintikon
+Villmergen
+Niederwil (AG)
+Eggenwil
+
 AG
 AG
 AG
@@ -3081,7 +3272,6 @@ AG
 AG
 AG
 
-749
 759
 765
 766
@@ -3089,13 +3279,13 @@ AG
 799
 815
 
-AG
-AG
-AG
-AG
-AG
-AG
-AG
+Wildenau
+Ramoos
+Ziegelmatt
+Schwarzrain
+Schwarzmatt
+Rottenschwiler Moos
+
 AG
 AG
 AG
@@ -3107,6 +3297,24 @@ AG
 881
 882
 910
+
+Breitmoos
+Umiker Schachen
+Windischer Schachen
+Fröschegräbe
+Ägelmoos
+
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+
 925
 931
 941
@@ -3114,117 +3322,104 @@ AG
 2002
 2003
 2005
+2008
+2011
+2012
 
-20
+Lochmatt
+Ägelsee
+Bärenmoosweiher
+Im See
+Butzenmoos
+Bremengrien
+Folenweid
+Lindimatt
+Eggimoos
+Friedgraben
 
-L’oggetto è situato nei Comuni di Spreitenbach AG/Dietikon ZH.
+AG
+AG
+AG
+AG
+AG
+AG
 
-20
+2015
+2016
+2150
+2230
+2409
+2419
 
-Schachen
-Looweiher/Heidenloch
-Ruebank
-Steppberg
-Tannenchopf
-Chli Rhy
-Eiholz
-Stockmösli
-Giriz
-Schnäggenmatten
+Bösimoos
+Unterzelg
+Zollester
+Buech/Steiacher
+Dorfrüti
+Forenmoos
+
+AG
+AG
+AG
+AG
+AG
+AG
+AG
+
+2725
+2795
+2933
+3035
+3054
+3431
+3432
+
+Maiholz
+Feret
+Weihermatthau
+Ebni
+Chalofe
+Schlaufe
+Foort
+
+22
 
 Iscrizione Revisione
 
-Oberrüti
 2001
-Oftringen
 2001
-Oftringen
 2001
-Möhlin, Rheinfelden
 2001
-Rheinfelden
 2001
-Rietheim
 2001
-Rohr
 2001
-Rothrist
 2001
-Rottenschwil
 2001
-Rottenschwil, Unter2001
-lunkhofen
-Heftihof
-Jonen, Rottenschwil
 2001
-Stille Reuss
-Rottenschwil
 2001
-Langenmoos
-Sarmenstorf
 2001
-Töniweiher
-Sins
 2001
-Franzosenweiher und Altes Spreitenbach20
 2001
-Bad
-Kaltacker
-Staffelbach
 2001
-Wildenau
-Stetten
 2001
-Ramoos
-Strengelbach
 2001
-Ziegelmatt
-Strengelbach
 2001
-Schwarzrain
-Sulz (AG)
 2001
-Schwarzmatt
-Unterbözberg
 2001
-Rottenschwiler Moos
-Hermetschwil-Staffeln, 2001
-Rottenschwil
-Breitmoos
-Untersiggenthal
 2001
-Umiker Schachen
-Brugg, Villnachern
 2001
-Windischer Schachen
-Windisch
 2001
-Fröschegräbe
-Windisch
 2001
-Ägelmoos
-Mellingen, Wohlenschwil 2001
-Lochmatt
-Zeihen
+2007
 2001
-Ägelsee
-Zeiningen
 2001
-Bärenmoosweiher
-Zofingen
 2001
-Im See
-Zurzach
+2007
 2001
-Butzenmoos
-Aristau
 2001
-Bremengrien
-Aristau
 2001
-Folenweid
-Bremgarten
-2001
+2007
+2007
 
 451.34
 
@@ -3234,85 +3429,23 @@ N.
 
 Località
 
-Comune(i)10
+Comune(i)
 
 Iscrizione Revisione
 
-AG 2008
-AG 2011
-AG 2012
+Cantone di Turgovia
+TG
+TG
+TG
 
-Lindimatt
-Eggimoos
-Friedgraben
-
-2001
-2001
-2001
-
-AG
-AG
-AG
-AG
-AG
-
-Bösimoos
-Unterzelg
-Zollester
-Dorfrüti
-Forenmoos
-
-AG 2725
-AG 2933
-AG 3035
-
-Maiholz
-Weihermatthau
-Ebni
-
-Möriken-Wildegg
-Niederwil (AG)
-Oberlunkhofen,
-Rottenschwil
-Niederrohrdorf, Stetten
-Villmergen
-Reinach
-Merenschwand
-Bünzen, HermetschwilStaffeln
-Muri
-Tägerig
-Dintikon
-
-AG 3054
-
-Chalofe
-
-Villmergen
-
-2001
-2001
-
-TG 7
-
-Kiesgrube Atzenholz
-
-Egnach
+7 Kiesgrube Atzenholz
+34 Biessenhofer Weiher
+40 Hudelmoos
 
 2003
-
-TG 34
-TG 40
-
-Biessenhofer Weiher
-Hudelmoos
-
 2001
 2001
 
-TG
-TG
-TG
-TG
 TG
 TG
 TG
@@ -3322,8 +3455,25 @@ TG
 
 49
 62
+69
 72
 82
+89
+
+2003
+2001
+2007
+2003
+2003
+2007
+
+TG
+TG
+TG
+TG
+TG
+TG
+
 93
 94
 104
@@ -3331,17 +3481,17 @@ TG
 117
 127
 
-Hauptwiler Weiher
-Kiesgrube Freudenberg
-Wiimoos
-Sürch
-Bächli – Gishalde
-Riet
-Luggeseeli
-Baggersee Chasperäcker
-Ägelsee
-Allmend
-
+TG
+TG
+TG
+TG
+TG
+TG
+TG
+TG
+TG
+TG
+TG
 TG
 TG
 TG
@@ -3351,67 +3501,109 @@ TG
 166
 170
 177
+179
+197
+200
+213
+231
+242
+244
+261
+264
+276
+294
 
-Mösliweiher
-Müliweier
-Barchetsee
-Kiesgrube Bärg
+24
+25
+26
 
+Egnach
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf21
+Amriswil, ZihlschlachtSitterdorf24
+Hauptwiler Weiher
 Hauptwil-Gottshaus
+Kiesgrube Freudenberg
 Hohentannen
+Langstuden Befang
+Sulgen
+Wiimoos
 Erlen, Sulgen
+Sürch
 Basadingen-Schlattingen
-Schlatt
-Schlatt
+Schaarenwies/Schaarenwald Schlatt (TG),
+Diessenhofen
+Bächli – Gishalde
+Schlatt (TG)
+Riet
+Schlatt (TG)
+Luggeseeli
 Aadorf
+Baggersee Chasperäcker
 Frauenfeld
+Ägelsee
 Gachnang
+Allmend
 Felben-Wellhausen,
 Frauenfeld
+Mösliweiher
 Neunforn
+Müliweier
 Neunforn
+Barchetsee
 Neunforn
+Kiesgrube Bärg
 Stettfurt
+Grüt – Bietenhart – Wolfsbüel Hüttlingen, Thundorf
+Kiesweiher Weidacker
+Uesslingen-Buch25
+Googlete
+Uesslingen-Buch
+Bommer Weiher
+Kemmental
+Espen Riet
+Ermatingen, Gottlieben
+Lengwiler Weiher
+Kreuzlingen, Lengwil
+Seeburg
+Kreuzlingen
+Seerhein Chuehorn – Paradies Tägerwilen
+Kiesgrube Wolfsbüel
+Wäldi
+Bichelsee
+Bichelsee-Balterswil26
+Lommiser Riet
+Lommis
 
-21
+2003
+2003
+2003
+2001
+2001
+2001
+2003
+2003
+2001
+2003
+2001
+2001
+2003
+2003
+2007
+2001
+2001
+2007
+2003
+2007
+2003
 
-Loggetto è situato nei Comuni di Amriswil, Zihlschlacht-Sitterdorf TG/
+2007
+
+L’oggetto è situato nei Comuni di Amriswil, Zihlschlacht-Sitterdorf TG/
 Muolen SG.
+L’oggetto è situato nei Comuni di Uesslingen-Buch TG/Altikon ZH.
+L’oggetto è situato nei Comuni di Bichelsee-Balterswil TG/Turbenthal ZH.
 
-2015
-2016
-2150
-2409
-2419
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-Cantone di Turgovia
-
-2003
-2001
-2003
-2003
-2003
-2003
-2003
-2001
-2001
-2001
-2003
-2003
-2001
-2003
-
-21
+23
 
 451.34
 
@@ -3421,50 +3613,6 @@ N.
 
 Località
 
-Comune(i)10
-
-Iscrizione Revisione
-
-TG 179
-
-Grüt – Bietenhart –
-Wolfsbüel
-Kiesweiher Weidacker
-Googlete
-Bommer Weiher
-Lengwiler Weiher
-Seeburg
-Kiesgrube Wolfsbüel
-Lommiser Riet
-Kiesgruben NeuhusBälisteig
-Bächler
-Grube Trubeschloo
-Hüttwiler Seen
-
-Hüttlingen, Thundorf
-
-2001
-
-Uesslingen-Buch22
-Uesslingen-Buch
-Kemmental
-Kreuzlingen, Lengwil
-Kreuzlingen
-Wäldi
-Lommis
-Eschenz, Wagenhausen
-
-2001
-2003
-2003
-2001
-2001
-2003
-2003
-2001
-
-TG
-TG
 TG
 TG
 TG
@@ -3472,19 +3620,21 @@ TG
 TG
 TG
 
-197
-200
-213
-242
-244
-264
-294
+316
+349
 367
+386
+387
+388
 
-TG 386
-TG 387
-TG 388
-TG 413
+TG
+
+413
+
+TG
+TG
+TG
+TG
 TG
 TG
 TG
@@ -3500,6 +3650,8 @@ TG
 TG
 
 424
+425
+429
 432
 438
 440
@@ -3510,91 +3662,141 @@ TG
 488
 494
 498
+506
 507
 508
+509
 
+Comune(i)
+
+Ägelsee
+Sirnach, Wilen (TG)
+Grütried
+Wängi
+Kiesgruben Neuhus-Bälisteig Eschenz, Wagenhausen
+Bächler
 Homburg
-2003
+Grube Trubeschloo
 Homburg
-2001
-Hüttwilen, Uesslingen2001
-Buch
+Hüttwiler Seen
+Hüttwilen, UesslingenBuch
 Schoren Riet
-Uesslingen-Buch, Warth- 2003
-Weiningen
+Uesslingen-Buch,
+Warth-Weiningen
 Ägelsee
 Salenstein
-2003
+Grube Gündelhart
+Homburg
+Wolfsgrueb
+Homburg
 Waldriet Grosswis
 Homburg
-2001
 Heeristobel
 Berlingen, Steckborn
-2003
 Etzwilerriet
 Wagenhausen
-2001
 Reservat Schule Kaltenbach Wagenhausen
-2003
 Grube Moos N Weerswilen Weinfelden
-2003
 Sangen – Mülifang
 Bürglen, Weinfelden
-2001
 Lehmgrube Opfershofen
 Bürglen
-2001
 Kiesgrube Schürliwiesen
 Kemmental
-2001
 Pflanzgarten Tätsch
 Weinfelden
-2003
 Güttingersrüti
 Weinfelden
-2001
+Weierwies
+Warth-Weiningen
 Aue N Aachmündung
 Romanshorn
-2001
 Stockrüti
 Warth-Weiningen
+Kiesgrube Buech
+Amlikon-Bisseg
+
+Iscrizione Revisione
+
+2007
+2007
+2001
 2003
-Cantone del Ticino
+2001
+2001
+2003
+2003
+2007
+2007
+2001
+2003
+2001
+2003
+2003
+2001
+2001
+2001
+2003
+2001
+2007
+2001
+2003
+2007
 
+Cantone Ticino
 TI
 TI
 
-2
-5
+2 Laghetto d’Orbello
+5 Ciossa Antognini
 
-Laghetto d’Orbello
-Ciossa Antognini
-
+TI
+TI
+TI
+TI
 TI
 TI
 
 8
 10
+12
+16
+19
+21
+
+27
+
+24
 
 Vigna lunga – Trebbione
 Stagno di Progero
-
-22
-
-Loggetto è situato nei Comuni di Uesslingen-Buch TG/Altikon ZH.
-
-22
+Malcantone
+Isola Sgraver
+Stagno Motto della Costa
+Canale Demanio
 
 Arbedo-Castione
 Cadenazzo, Cugnasco,
 Gudo, Locarno
 Gudo
 Gudo
+Gudo
+Lumino27
+Medeglia
+Gudo, Sant’Antonino
+
+L’oggetto è situato nei Comuni di Lumino TI/San Vittore GR.
 
 2001
 2001
 2001
 2001
+2001
+2001
+2001
+2001
+
+2007
 
 2003
 
@@ -3606,59 +3808,19 @@ N.
 
 Località
 
-Comune(i)10
-
-Gudo
-2001
-Lumino23
-2001
-Medeglia
-2001
-Gudo, Sant’Antonino
-2001
-Biasca, Malvaglia
-2001
-Quinto
-2001
-Intragna
-2001
-Gordola, Locarno,
-2001
-Magadino, Tenero-Contra
-Losone
-2001
-
-TI
-TI
-TI
 TI
 TI
 TI
 TI
 TI
 
-12
-16
-19
-21
 34
 114
+127
 139
 152
 
-Malcantone
-Isola Sgraver
-Stagno Motto della Costa
-Canale Demanio
-Bolla di Loderio
-Cassina di Lago
-Pescicoltura Golino
-Bolle di Magadino
-
 TI
-
-153
-
 TI
 TI
 TI
@@ -3667,6 +3829,7 @@ TI
 TI
 TI
 
+153
 158
 161
 171
@@ -3675,40 +3838,32 @@ TI
 195
 199
 
-Barbescio – Bolletina
-Lunga
-Piano di Arbigo
-Bolle di Mondrigo
-Stagno Paron
-Stagno Figino-Cásoro
-Cava Rivaccia
-Stagno Agra
-Gola di Lago
-
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
 TI
 TI
 
 200
 201
-
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-
 202
 209
 211
+212
+215
 223
 228
 232
@@ -3721,129 +3876,6 @@ TI
 243
 250
 
-23
-
-L’oggetto è situato nei Comuni di Lumino TI/San Vittore GR.
-
-Laghetto
-Lago di Lugano a
-Cantonetto
-Cava Gere Croglio
-Ressiga
-Bosco Agnuzzo
-Pozza a est di Motto
-Bolle di S. Martino
-Stagno Avra
-Pozza Bosco Penz
-Stagni Campagna Seseglio
-Pozza Moreggi Pedrinate
-Stagno Pra Vicc
-Prato Grande
-Stagno Roggio
-Pra Coltello
-Meandri del Laveggio e
-Colombera
-
-Iscrizione Revisione
-
-Losone
-Losone
-Piazzogna
-Barbengo
-Bedigliora
-Cademario
-Camignolo, Tesserete,
-Vaglio
-Camignolo
-Caslano
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-Croglio
-Monteggio
-Gentilino, Muzzano
-Sessa
-Vezia
-Castel San Pietro
-Chiasso
-Chiasso
-Chiasso
-Genestrerio
-Genestrerio
-Meride
-Novazzano
-Genestrerio, Ligornetto,
-Stabio
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-2001
-2001
-
-23
-
-451.34
-
-N.
-
-Protezione della natura e del paesaggio
-
-Località
-
-Comune(i)10
-
-Iscrizione Revisione
-
-Stabio
-Iragna
-Lodrino
-Maggia
-Maggia
-Porza
-Coglio, Lodano, Maggia,
-Moghegno
-Iragna
-Camorino
-Coldrerio, Novazzano
-Giubiasco
-Meride
-Besazio, Ligornetto
-Novazzano
-Barbengo, Grancia
-Ascona, Locarno
-Besazio, Ligornetto
-Novazzano
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-TI
-TI
-TI
 TI
 TI
 TI
@@ -3853,15 +3885,147 @@ TI
 258
 263
 284
+
+Bolla di Loderio
+Cassina di Lago
+Belladrum
+Pescicoltura Golino
+Bolle di Magadino
+
+Comune(i)
+
+Biasca, Malvaglia
+Quinto
+Ascona, Losone
+Intragna
+Gordola, Locarno,
+Magadino, TeneroContra
+Barbescio – Bolletina Lunga Losone
+Piano di Arbigo
+Losone
+Bolle di Mondrigo
+Losone
+Stagno Paron
+Piazzogna
+Stagno Figino-Cásoro
+Barbengo
+Cava Rivaccia
+Bedigliora
+Stagno Agra
+Cademario
+Gola di Lago
+Camignolo, Tesserete,
+Vaglio
+Laghetto
+Camignolo
+Lago di Lugano a Cantonetto Caslano
+Cava Gere Croglio
+Croglio
+Ressiga
+Monteggio
+Bosco Agnuzzo
+Gentilino, Muzzano
+Palude San Giorgio
+Neggio, Agno
+Lago d’Origlio
+Origlio
+Pozza a est di Motto
+Sessa
+Bolle di S. Martino
+Vezia
+Stagno Avra
+Castel San Pietro
+Pozza Bosco Penz
+Chiasso
+Stagni Campagna Seseglio
+Chiasso
+Pozza Moreggi Pedrinate
+Chiasso
+Stagno Pra Vicc
+Genestrerio
+Prato Grande
+Genestrerio
+Stagno Roggio
+Meride
+Pra Coltello
+Novazzano
+Meandri del Laveggio e
+Genestrerio, Ligornetto,
+Colombera
+Stabio
+Cava Boschi
+Stabio
+Lanche di Iragna
+Iragna
+Stagno Campi Grandi
+Lodrino
+Laghetto Pianca
+Maggia
+
+Iscrizione Revisione
+
+2001
+2001
+2007
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+2007
+
+2001
+2001
+2001
+2001
+2001
+2007
+2007
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+25
+
+451.34
+
+Protezione della natura e del paesaggio
+
+N.
+
+Località
+
+Comune(i)
+
+TI
+TI
+TI
+TI
+
 285
+306
 308
 323
 
-Cava Boschi
-Lanche di Iragna
-Stagno Campi Grandi
-Laghetto Pianca
 Lago di Masnee
+Scairolo Vecchio
 Pian Gallina
 Lanca Saligni
 
@@ -3876,37 +4040,69 @@ TI
 TI
 TI
 TI
+TI
+TI
+TI
+TI
+TI
+TI
 
+333
 334
 335
 336
 337
+339
 343
 347
 352
 362
+373
 375
 376
 378
-
-Pozza Monzell
-Cava Motto Grande
-Valle della Motta
-Basciocca (ovest)
-Stagno Guana
-Pre Murin
-Valle della Motta/Ai Prati
-Rompiga
-Delta della Maggia
-Vigna
-Torrazza – Pra Signora
-
-TI
-
 379
+387
+464
 
-Dosso dell’Ora – Dosso
-Bello
+Maggia
+Collina d’Oro
+Porza
+Coglio, Lodano,
+Maggia, Moghegno
+Campi Grandi
+Lodrino
+Pozza Monzell
+Iragna
+Cava Motto Grande
+Camorino
+Valle della Motta
+Coldrerio, Novazzano
+Basciocca (ovest)
+Giubiasco
+Stagni San Giorgio
+Morbio inferiore
+Stagno Guana
+Meride
+Pre Murin
+Besazio, Ligornetto
+Valle della Motta/Ai Prati
+Novazzano
+Rompiga
+Barbengo, Grancia
+Santa Maria
+Gudo
+Delta della Maggia
+Ascona, Locarno
+Vigna
+Besazio, Ligornetto
+Torrazza – Pra Signora
+Novazzano
+Dosso dell’Ora – Dosso Bello Castel S.Pietro
+Canton del Marcio
+Locarno
+Ca del Boscat
+Stabio
 
 VD
 VD
@@ -3933,57 +4129,73 @@ VD
 133
 140
 
-Castel S.Pietro
+Etang de Vigny
+Etang du Sépey
+Etang du Buron, Les Bioles
+Etang de la Scie
+
+VD
+VD
+
+145 La Combaz, L’Abbaye
+177 Arborex
+
+VD
+
+213 Les Bidonnes
+
+Iscrizione Revisione
 
 2001
+2007
+2001
+2001
+2007
 2001
 2001
 2001
 2001
+2007
 2001
 2001
 2001
 2001
+2007
 2001
 2001
 2001
+2001
+2007
+2007
 
 Cantone di Vaud
 
-VD 145
-VD 177
-VD 213
-
-24
+26
 
 Bex
-2001
 Bière, Saint-Livres
-2001
 Saubraz
-2001
-Bettens, Bioley-Orjulaz, 2003
+Bettens, Bioley-Orjulaz,
 Boussens
-Etang de Vigny
 Cossonay, La Chaux
-2001
-Etang du Sépey
 Cossonay
-2001
-Etang du Buron, Les Bioles Penthéréaz
-2001
-Etang de la Scie
-Fiez, Fontaines-sur2001
-Grandson
-La Combaz, L’Abbaye
+Penthéréaz
+Fiez, Fontaines-surGrandson
 Romairon
+Lavigny, Villars-sousYens
+Bogis-Bossey, Chavannes-de-Bogis, Crassier
+
 2001
-Arborex
-Lavigny, Villars-sous2001
-Yens
-Les Bidonnes
-Bogis-Bossey, Chavannes- 2001
-de-Bogis, Crassier
+2001
+2001
+2003
+2001
+2001
+2001
+2001
+2001
+2001
+2001
 
 451.34
 
@@ -3993,85 +4205,52 @@ N.
 
 Località
 
-Comune(i)10
+VD
 
-Iscrizione Revisione
+224 Bois de Porte, Les Dailles
 
-VD 224
+VD
 
-Bois de Porte, Les Dailles
-
-2001
-
-VD 225
-
-Grand Bataillard,
+225 Grand Bataillard,
 Marais de la Versoix
-Ballastière
-Bioute, Etang d’Arnex
-Entremur
-Pré Bernard,
+229 Bois de Chênes, Lac Vert
+232 Ballastière
+251 Bioute, Etang d’Arnex
+253 Entremur
+265 Pré Bernard,
 Creux-de-Terre
-Planches de Sergey,
+275 Planches de Sergey,
 Chassagne
-Tourbière des Mosses
-Prés de Rosex
-
-Commugny, Chavannesdes-Bois, Mies, Tannay
-Chavannes-de-Bogis,
-Commugny
-Gland
-Arnex-sur-Orbe
-Baulmes
-Chavornay
-Les Clées, Sergey,
-Valeyres-sous-Rances
-La Rogivue, Maracon
-Corcelles-près-Payerne,
-Payerne
-Payerne
-
-2001
+286 Les Mosses de la Rogivue
+292 Prés de Rosex
 
 VD
 VD
 VD
 VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
 
-232
-251
-253
-265
-
-VD 275
-VD 286
-VD 292
-VD 299
-VD 300
-VD 357
-VD 362
-
-2001
-2001
-2001
-2001
-2001
-
-2001
-2001
-
-Vernez-de-Chaux, La
-2001
+299 Vernez-de-Chaux, La
 Coula
-Ancienne Broye
-Payerne
-2001
-Bendes
-Saint-Légier – La Chiésaz 2001
-Les Echelettes, La Léchère Chamblon
-2001
-Cantone del Vallese
+300 Ancienne Broye
+357 Bendes
 
+VD
+VD
+
+362 Les Echelettes, La Léchère
+463 Canal de la Tuilière
+
+VS
+VS
+VS
+VS
 VS
 VS
 VS
@@ -4091,7 +4270,62 @@ VS
 142
 269
 349
+417
+427
+432
+476
 
+Comune(i)
+
+Iscrizione Revisione
+
+Commugny, Chavannesdes-Bois, Mies, Tannay
+Chavannes-de-Bogis,
+Commugny
+Coinsins, Genolier
+Gland
+Arnex-sur-Orbe
+Baulmes
+Chavornay
+
+2001
+
+Les Clées, Sergey,
+Valeyres-sous-Rances
+Maracon
+Corcelles-près-Payerne,
+Payerne
+Payerne
+
+2001
+
+Payerne
+Saint-Légier –
+La Chiésaz
+Chamblon
+Bex
+
+2001
+2001
+
+2001
+2007
+2001
+2001
+2001
+2001
+
+2001
+2001
+
+2007
+
+2001
+
+2001
+2007
+
+Cantone del Vallese
 Pfyn West
 Pfyn Ost, Rosensee
 Canal de Ceinture
@@ -4101,6 +4335,10 @@ Lac de Tanay
 Montagne de l’Au
 Lac de Mont d’Orge
 Bonigersee
+Bettmeralp
+Chiebodenstafel
+Lüsga
+Le Malévoz
 
 Salgesch
 Leuk, Salgesch
@@ -4111,22 +4349,6 @@ Vouvry
 Vouvry
 Sion
 Törbel
-
-VS
-VS
-VS
-VS
-
-417
-427
-432
-476
-
-Bettmeralp
-Chiebodenstafel
-Lüsga
-Le Malévoz
-
 Betten
 Fiesch
 Naters
@@ -4141,138 +4363,317 @@ Monthey
 2001
 2001
 2001
+2001
+2001
+2001
+2001
+2001
 
+2007
 2003
 
-2001
-2001
-2001
-2001
-2001
-
-Cantone di Neuchâtel
-NE 1
-
-Marnière du Plan du Bois
-
-Bôle
-
-2001
-
-NE 5
-
-La Gare
-
-Boudry
-
-2003
-
-25
+27
 
 451.34
 
 Protezione della natura e del paesaggio
 
+N.
+
 Località
 
-Comune(i)10
+Comune(i)
 
 Iscrizione Revisione
 
+Cantone di Neuchâtel
+NE
+1
+NE
+5
+NE
+13
+NE
+18
+NE
+56
+NE
+58
+NE
+68
+NE
+99
+NE 106
+NE 107
+NE 108
+BE 1139
+
+Marnière du Plan du Bois
+La Gare
 Les Eplatures
 La Galandrure
 La Marnière d’Hauterive
 Le Loclat
 La Paulière
+Le Foulet
+Les Goudebas
+La Fabrique
+Pointe du Grain
+Biaufond
 
+Bôle
+Boudry
 La Chaux-de-Fonds
 Les Brenets
 Saint-Blaise
 Saint-Blaise
 Coffrane
-
-2003
-2001
-2001
-2001
-
-NE 99
-NE 106
-NE 107
-
-Le Foulet
-Les Goudebas
-La Fabrique
-
 La Chaux-de-Fonds
 Les Brenets
 Cortaillod
+Cortaillod, Bevaix
+La Chaux-de-Fonds28
 
+2001
+2003
+2003
+2001
+2001
+2001
 2001
 2001
 2003
 2001
-
-NE 108
-BE 1139
-
-Pointe du Grain
-Biaufond
-
-Cortaillod, Bevaix
-La Chaux-de-Fonds24
-
 2001
 2001
 
+Bernex, Onex,
+Confignon
+Cartigny
+Cartigny
+Chancy
+Collonge-Bellerive
+Dardagny, Russin,
+Satigny
+Gy
+Jussy
+Laconnex
+Meinier, Choulex
+Meyrin
+Dardagny, Russin
+Versoix
+Versoix
+Jussy
+Choulex
+Cartigny, Bernex,
+Aire-la-Ville
+Plan-les-Ouates
+
+2001
+
+2007
+
+2001
+2001
+2001
+2001
+2001
+
+2007
+2007
+2007
+2007
+2007
+
+2001
+2007
+2001
+2007
+2001
+2001
+2007
+2001
+2001
+2001
+2007
+
+2007
+
+Cantone di Ginevra
 GE
-GE
-GE
-GE
-GE
-GE
-GE
-GE
-GE
-GE
+
+10 Bois des Mouilles
+
 GE
 GE
 GE
 GE
 GE
 
-10
 11
 14
 15
 19
 22
-25
-27
-28
-30
-31
-33
-42
-43
-44
 
-Bois des Mouilles
 La Petite Grave
 Moulin de Vert
 Raclerets
 Pointe à la Bise
 L’Allondon
-Prés de Villette
-Prés Bordon
-Réserve de Laconnex
-Marais des Crêts
-Marais des Fontaines
-Teppes de Verbois
-Bois des Douves
-Vieux Bois
-Marais du Château
 
+GE
+GE
+GE
+GE
+GE
+GE
+GE
+GE
+GE
+GE
+GE
+
+25
+26
+28
+29
+30
+33
+40
+42
+43
+44
+46
+
+Prés de Villette
+Arales
+Laconnex
+Haute Seymaz
+Mategnin
+Teppes de Verbois
+Pré-Béroux
+Douves
+Rappes
+Château de Choulex
+Saint-Victor
+
+GE
+
+49 Bistoquette et Paradis
+
+28
+
+28
+
+2007
+2007
+2007
+2007
+2007
+2007
+
+2007
+
+L’oggetto è situato nei Comuni di La Chaux-de-Fonds NE/La Ferrière BE/Les Bois JU.
+
+451.34
+
+Siti di riproduzione degli anfibi
+
+N.
+
+GE
+GE
+GE
+
+Località
+
+50 Combes Chappuis
+59 Dolliets
+68 Miolan
+
+Comune(i)
+
+Iscrizione Revisione
+
+Versoix
+Jussy, Presinge
+Meinier, Choulex
+
+2007
+2007
+2007
+
+Boécourt
+Courfaivre
+Courfaivre
+Courroux
+Courtetelle
+Glovelier
+Glovelier
+Glovelier
+Mettembert
+Pleigne
+Soyhières
+Le Noirmont, Les Bois
+Le Noirmont,
+Les Breuleux
+Les Genevez
+Goumois
+Lajoux (JU)
+Montfaucon
+Goumois, Le Noirmont
+Le Noirmont
+Les Pommerats
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+Les Pommerats
+Le Bémont, Saignelégier
+Le Bémont, Saignelégier
+Lajoux (JU), Saint-Brais
+Vendlincourt
+Saint-Ursanne
+Saint-Ursanne
+Porrentruy
+Bonfol, Vendlincourt
+Bonfol
+Bonfol
+Coeuve
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2003
+2001
+2001
+2001
+2007
+
+Cantone del Giura
+JU
+JU
+JU
+JU
+JU
+JU
 JU
 JU
 JU
@@ -4288,6 +4689,12 @@ JU
 1002
 1400
 1405
+1406
+1600
+1902
+2400
+4200
+4300
 
 Les Esserti
 Sous Bâme
@@ -4296,97 +4703,12 @@ Le Colliard
 Bois de Chaux
 Combe Tabeillon
 Combe du Bez
-
-24
-
-L’oggetto è situato nei Comuni di La Chaux-de-Fonds NE/La Ferrière BE/Les Bois JU.
-
-N.
-
-NE
-NE
-NE
-NE
-NE
-
-13
-18
-56
-58
-68
-
-Cantone di Ginevra
-Bernex
-2001
-Cartigny
-2001
-Cartigny
-2001
-Chancy
-2001
-Collonge-Bellerive
-2001
-Dardagny, Russin, Satigny 2001
-Gy
-2001
-Gy, Jussy
-2001
-Laconnex
-2001
-Meyrin
-2001
-Meyrin
-2001
-Dardagny, Russin
-2001
-Versoix
-2001
-Jussy
-2001
-Choulex
-2001
-
-Cantone del Giura
-
-26
-
-Boécourt
-Courfaivre
-Courfaivre
-Courroux
-Courtetelle
-Glovelier
-Glovelier
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-451.34
-
-Siti di riproduzione degli anfibi
-
-N.
-
-Località
-
-JU
-JU
-JU
-JU
-JU
-JU
-
-1406
-1600
-1902
-2400
-4200
-4300
+Foradrai
+Les Charbonnières
+Moulin de Bavelier
+La Réselle
+Le Refrain – La Bouège
+Les Saignes
 
 JU
 JU
@@ -4411,17 +4733,11 @@ JU
 JU
 JU
 JU
-
-Comune(i)10
-
-Foradrai
-Les Charbonnières
-Moulin de Bavelier
-La Réselle
-Le Refrain – La Bouège
-Les Saignes
-
-Iscrizione Revisione
+JU
+JU
+JU
+JU
+JU
 
 5606
 5701
@@ -4430,93 +4746,34 @@ Iscrizione Revisione
 6400
 6600
 6604
-
-Glovelier
-Mettembert
-Pleigne
-Soyhières
-Le Noirmont, Les Bois
-Le Noirmont,
-Les Breuleux
-La Sagne à Droz
-Les Genevez
-La Vauchotte – Bois Banal Goumois
-Dos le Cras
-Lajoux (JU)
-Plain de Saigne
-Montfaucon
-La Goule – Le Theusseret Goumois, Le Noirmont
-La Bouège – La Goule
-Le Noirmont
-Bois Banal – Moulin
-Les Pommerats
-Jeannotat
-Les Pommerats
-Les Pommerats
-La Gruère
-Le Bémont, Saignelégier
-Les Royes
-Le Bémont, Saignelégier
-Côte d’Oye
-Lajoux (JU), Saint-Brais
-Etangs de Vendlincourt
-Vendlincourt
-Lorette
-Saint-Ursanne
-Bellefontaine
-Saint-Ursanne
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-JU
-JU
-JU
-JU
-JU
-JU
-BE
-
 7000
 7500
 7501
 7508
-8400
-8700
-1139
+8101
 
+La Sagne à Droz
+La Vauchotte – Bois Banal
+Dos le Cras
+Plain de Saigne
+La Goule – Le Theusseret
+La Bouège – La Goule
+Bois Banal – Moulin
+Jeannotat
+Les Pommerats
+La Gruère
+Les Royes
+Côte d’Oye
+Etangs de Vendlincourt
+Lorette
+Bellefontaine
 Etang Corbat
 Etangs Rougeat
 Etangs de Bonfol
 Les Queues de Chats
-Le Martinet
-Les Coeudres
-Biaufond
+La Coeuvatte
 
-2003
-2001
-2001
-2001
-2001
-2003
-2001
-
-25
-
-L’oggetto è situato nei Comuni di Les Bois JU/La Ferrière BE/La Chaux-de-Fonds NE.
-
-Porrentruy
-Bonfol, Vendlincourt
-Bonfol
-Bonfol
-Courgenay
-Damphreux
-Les Bois25
+2007
 
 2001
 2001
@@ -4525,20 +4782,44 @@ Les Bois25
 2001
 2001
 2001
-2001
-2001
-2001
-2001
-2001
-2001
 
-27
+29
 
 451.34
 
+N.
+
 Protezione della natura e del paesaggio
 
-Allegato 226
+Località
+
+JU 8400 Le Martinet
+JU 8700 Les Coeudres
+BE 1139 Biaufond
+
+29
+
+30
+
+Comune(i)
+
+Courgenay
+Damphreux
+Les Bois29
+
+Iscrizione Revisione
+
+2001
+2003
+2001
+
+L’oggetto è situato nei Comuni di Les Bois JU/La Ferrière BE/La Chaux-de-Fonds NE.
+
+451.34
+
+Siti di riproduzione degli anfibi
+
+Allegato 230
 (art. 1 cpv. 2)
 
 Elenco dei siti di riproduzione di anfibi di importanza
@@ -4547,78 +4828,73 @@ N.
 
 Località
 
-Comune(i)27
+Comune(i)31
 
 Iscrizione Revisione
 
 Cantone di Zurigo
-ZH 61
-ZH 140
-ZH 306
-ZH 318
-ZH 343
-ZH 542
-ZH 591
-ZH 636
-ZH 704
-ZH 712
-ZH 883
-ZH 887
-ZH 906
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
+ZH
 
-Kiesgrube Schürli
-Bäretswil, Wetzikon
-Kiesgrube Zelgli und
-Bülach, Glattfelden
+61 Kiesgrube Schürli
+140 Kiesgrube Zelgli und
 Flachweiher im Hardwald
-Kiesgruben Mittlerboden
-Glattfelden
-Kiesgrube Langfuhr
-Gossau
-Kiesgrube Hochfurenzelg Hagenbuch
+306 Kiesgruben Mittlerboden
+318 Kiesgrube Langfuhr
+343 Kiesgrube Hochfurenzelg
 (Tobelacker)
-Lehmgrube Häuli
-Lufingen
-Kiesgrube Riedt
-Neftenbach
-Laichgebiet TambrigObfelden
-Oberholz
-Lehmgrube Tonwarenfabrik Pfungen
-Ziegelei Rafz
-Rafz
-Kiesgrubenbiotope Zimiker Uster
+542 Lehmgrube Häuli
+591 Kiesgrube Riedt
+636 Laichgebiet TambrigOberholz
+704 Lehmgrube Tonwarenfabrik
+712 Ziegelei Rafz
+883 Kiesgrubenbiotope Zimiker
 Eichli-Breiti
-Kiesgrube Im Türli
+906 Kiesgrube Härdacher
+
+Bäretswil, Wetzikon
+Bülach, Glattfelden
+
+2001
+2001
+
+Glattfelden
+Gossau
+Hagenbuch
+
+2001
+2001
+2001
+
+Lufingen
+Neftenbach
+Obfelden
+
+2001
+2001
+2001
+
+Pfungen
+Rafz
 Uster
-Kiesgrube Härdacher
+
+2001
+2001
+2001
+
 Volketswil
 
 2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-Cantone di Berna
-BE 19
-
-Kies- und Betonwerk
-Bangerter
-Ziegelei Roggwil
-Ziegeleigrube Oberburg
-Steinbruch Oberacher
-Kiesgrube Balmgüeter
-Oberfeld - Oberholz
-Grube Gugleracher
-Kiesgrube Mattehölzli
 
 Lyss
 
@@ -4640,6 +4916,8 @@ Walperswil
 2003
 2003
 
+Cantone di Berna
+BE
 BE
 BE
 BE
@@ -4648,53 +4926,67 @@ BE
 BE
 BE
 
-58
-206
-381
-837
-1122
-1126
-1204
+30
+31
 
-26
+19 Kies- und Betonwerk
+Bangerter
+58 Ziegelei Roggwil
+206 Ziegeleigrube Oberburg
+381 Steinbruch Oberacher
+837 Kiesgrube Balmgüeter
+1122 Oberfeld – Oberholz
+1126 Grube Gugleracher
+1204 Kiesgrube Mattehölzli
 
-Nuovo testo giusta il n. I 2 dell'O del 29 ott. 2003, in vigore del 1° dic. 2003
-(RU 2003 4147).
+Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2619).
 Iscrizione 2001: Elenco ufficiale dei comuni della Svizzera, mutazione n. 50, giu. 2001.
 Iscrizione 2003: Elenco ufficiale dei comuni della Svizzera, mutazione n. 58, feb. 2002.
+Iscrizione 2007: Elenco ufficiale dei comuni della Svizzera, edizione 2006.
 
-27
-
-28
+31
 
 451.34
 
-Siti di riproduzione degli anfibi
+Protezione della natura e del paesaggio
 
 N.
 
 Località
 
-LU 12
-
-Gruben Pfannenstil/
-Morgenhalden/Höchi
-Kiesgrube Eschenbach
-(Rüchlig)
-Grube Hohrüti
-Lehmgrube Pfaffwil
-Grube Utigen
-Kiesgrube Hombrig
-Hochrüti/Vogelmoos
-Kiesgrube Sticherlöchli
-Booler
-Lehmgrube Ober Huwil
-Grube Briseck
-Kiesgrube Hübeli
-
-Comune(i)27
+Comune(i)
 
 Iscrizione Revisione
+
+Cantone di Lucerna
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+LU
+
+12 Gruben Pfannenstil/
+Morgenhalden/Höchi
+118 Kiesgrube Eschenbach
+(Rüchlig)
+233 Grube Hohrüti
+234 Lehmgrube Pfaffwil
+240 Grube Utigen
+268 Kiesgrube Hombrig
+271 Hochrüti/Vogelmoos
+333 Kiesgrube Sticherlöchli
+384 Booler
+392 Lehmgrube Ober Huwil
+521 Grube Briseck
+587 Kiesgrube Hübeli
 
 Ballwil
 
@@ -4738,15 +5030,64 @@ Oberdorf
 
 2001
 
+10 Chrüzegg
 Baar
-Neuheim
-
-2001
-2001
-
+38 Kiesgrube Sarbach/Hintertann Neuheim
+59 Chrüzstross
 Cham
 
 2001
+2001
+2001
+
+Cantone di Svitto
+SZ
+
+153 Unterschönenbuch
+Cantone di Obvaldo
+
+OW
+
+8 Steinbruch Guber
+Cantone di Nidvaldo
+
+NW
+
+48 Ennerberg
+Cantone di Zugo
+
+ZG
+ZG
+ZG
+
+Cantone di Friburgo
+FR
+FR
+FR
+FR
+FR
+FR
+FR
+FR
+32
+
+64
+69
+80
+81
+142
+152
+221
+222
+
+Le Villaret
+La Delèse
+Côte à Bourgeois
+Vurzy
+Les Baumes
+Unter Balliswil
+Le Chaney
+Monteynan
 
 La Roche
 Villars-sous-Mont
@@ -4766,94 +5107,26 @@ Arconciel
 2001
 2001
 
-Cantone di Lucerna
-
-LU 118
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-
-233
-234
-240
-268
-271
-333
-384
-392
-521
-587
-
-Cantone di Svitto
-SZ
-
-153
-
-Unterschönenbuch
-Cantone di Obvaldo
-
-OW 8
-
-Steinbruch Guber
-
-NW 48
-
-Ennerberg
-
-Cantone di Nidvaldo
-Cantone di Zugo
-ZG 10
-ZG 38
-ZG 59
-
-Chrüzegg
-Kiesgrube Sarbach/Hintertann
-Chrüzstross
-
-FR
-FR
-FR
-FR
-FR
-FR
-FR
-FR
-
-Le Villaret
-La Delèse
-Côte à Bourgeois
-Vurzy
-Les Baumes
-Unter Balliswil
-Le Chaney
-Monteynan
-
-Cantone di Friburgo
-64
-69
-80
-81
-142
-152
-221
-222
-
-29
-
 451.34
 
-Protezione della natura e del paesaggio
+Siti di riproduzione degli anfibi
 
-Comune(i)27
+N.
+
+Località
+
+Comune(i)
 
 Iscrizione Revisione
+
+Cantone di Soletta
+SO
+SO
+SO
+
+6 Ägertengrube
+9 Äbisholzgrube
+101 Allmend-Forenban
 
 Neuendorf
 Oensingen
@@ -4863,101 +5136,24 @@ Boningen, Gunzgen
 2001
 2001
 
-Lättgrueb
-
 Bibern
-
-2001
-
-SH 3907
-SH 7402
-
-Kiesgrube Solenberg
-Kiesgrube Bannen
-
 Schaffhausen
 Wilchingen
 
+2001
 2003
 2001
 
-AR 2
-
-Kiesgrube List
-
-SG
-SG
-SG
-SG
-
-96
-504
-517
-527
-
-Kieswerk Sieber Agersten
-Kiesgrube Wisgraben
-Kiesgrube NW Büel
-Kiesgruben Burgauerfeld
-
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-
-31
-99
-117
-243
-378
-432
-498
-695
-710
-750
-755
-
-Steinbruch Jakobsberg
-Kiesgrube Bürlihübel
-Tongrube Böttstein
-Kiesgrube Moortel
-Galmet
-Steinbruch Mellikon
-Kiesgrube Eichrüteli
-Tongrube Eriwis
-Am Schöftler
-Stolten
-Kiesgrube Ägerten/Steinächer
-Kiesgrube Honert
-Steinbruch Gabenchopf
-Lugibach
-
-N.
-
-Località
-
-SO 6
-SO 9
-SO 101
-
-Ägertengrube
-Äbisholzgrube
-Allmend-Forenban
-
-SH 1301
-
-Cantone di Soletta
-
 Cantone di Sciaffusa
+SH 1301 Lättgrueb
+SH 3907 Kiesgrube Solenberg
+SH 7402 Kiesgrube Bannen
 
 Cantone di Appenzello Esterno
+AR
+
+2 Kiesgrube List
+
 Stein (AR)
 
 2001
@@ -4972,92 +5168,133 @@ Flawil
 2001
 2001
 
+Cantone di San Gallo
+SG
+SG
+SG
+SG
+
+96
+504
+517
+527
+
+Kieswerk Sieber Agersten
+Kiesgrube Wisgraben
+Kiesgrube NW Büel
+Kiesgruben Burgauerfeld
+Cantone di Argovia
+
+AG
+31
+AG 117
+AG 243
+AG 378
+AG 432
+AG 498
+AG 695
+AG 710
+AG 750
+AG 755
+AG 758
+AG 830
+AG 2013
+
+Steinbruch Jakobsberg
 Auenstein
-Boswil
+Tongrube Böttstein
 Böttstein
+Kiesgrube Moortel
 Gränichen
+Galmet
 Küttigen
+Steinbruch Mellikon
 Mellikon
+Kiesgrube Eichrüteli
 Mülligen
+Tongrube Eriwis
 Schinznach Dorf
+Am Schöftler
 Holziken, Schöftland
+Stolten
 Staffelbach
+Kiesgrube Ägerten/Steinächer Stetten
+Kiesgrube Honert
 Stetten
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-
-Stetten
+Steinbruch Gabenchopf
 Villigen
+Lugibach
 Wettingen
 
 2001
 2001
 2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
 
-Cantone di San Gallo
+Cantone di Turgovia
+TG
+TG
+TG
 
-Cantone di Argovia
+78 Kiesgrube HEVA
+Dietenboden
+90 Tongrube Paradies
+98 Kiesgruben Steig
 
-AG 758
-AG 830
-AG 2013
+Diessenhofen
 
-30
+2001
+
+Schlatt (TG)
+Aadorf
+
+2001
+2001
+33
 
 451.34
 
-Siti di riproduzione degli anfibi
+Protezione della natura e del paesaggio
 
 N.
 
-Località
-
-Comune(i)27
-
-Iscrizione Revisione
-
-Cantone di Turgovia
-TG 78
-TG
-TG
 TG
 TG
 TG
 TG
 TG
 
-90
-98
 211
 455
 468
 470
 511
 
-Kiesgrube HEVA Dieten- Diessenhofen
-boden
-Tongrube Paradies
-Schlatt (TG)
-Kiesgruben Steig
-Aadorf
+Località
+
+Comune(i)
+
+Iscrizione Revisione
+
 Kiesgrube Lätten
-Warth-Weiningen
 Lehmgrube Bergerwilen
-Berg (TG)
-Kiesgrube Mayer Grossfeld Bürglen
+Kiesgrube Mayer Grossfeld
 Zil
-Bürglen
 Tongrube Ziegelei
+
+Warth-Weiningen
+Berg (TG)
+Bürglen
+Bürglen
 Basadingen-Schlattingen
 
 2001
@@ -5065,20 +5302,10 @@ Basadingen-Schlattingen
 2001
 2001
 2001
-2001
-2001
-2001
 
-Cantone di Ginevra
-GE 5
-GE 36
+Novazzano
 
-Champs Grillet
-Peney
-
-JU
-
-Le Tayment
+2007
 
 Avusy
 Satigny
@@ -5090,97 +5317,81 @@ Courrendlin
 
 2001
 
+Cantone Ticino
+TI
+
+472 ESR interna
+Cantone di Ginevra
+
+GE
+GE
+
+5 Champs Grillet
+36 Peney
 Cantone del Giura
-800
 
-31
+JU
 
-451.34
+34
 
-Protezione della natura e del paesaggio
-
-Allegato 3
-(art. 4 cpv. 1)
-
-Descrizione dei siti di riproduzione di anfibi di importanza
-nazionale28
-
-28
-
-32
-
-Testo non pubblicato nella RU né nella RS. Conformemente all’art. 4 cpv. 2, il testo, con
-le sue modifiche, può essere consultato presso l’Ufficio federale dell’ambiente,
-delle foreste e del paesaggio, 3003 Berna e presso i Cantoni (RU 2003 4175).
+800 Le Tayment
 
 451.34
 
 Siti di riproduzione degli anfibi
 
-Allegato 429
+Allegato 332
+(art. 4 cpv. 1)
+
+Descrizione dei siti di riproduzione di anfibi di importanza
+nazionale
+
+32
+
+Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
+(vedi RU 2003 4175, 2007 2619). Conformemente all’art. 4 cpv. 2, può essere consultato
+presso l’Ufficio federale dell’ambiente (UFAM), 3003 Berna e presso i Cantoni.
+
+35
+
+451.34
+
+Protezione della natura e del paesaggio
+
+Allegato 433
 (art. 16 cpv. 1)
 
 Elenco dei siti di riproduzione di anfibi di importanza nazionale,
 non ancora delimitati in modo definitivo
 N.
 
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-
-72
-184
-199
-332
-567
-770
-835
-991
-1137
-1138
-
 Località
 
 Comune(i)
 
 Cantone di Berna
-Ziegelei Rehhag
-Ziegelei Fischermätteli
-Grube Fa. Hofstetter
-Sumpf unterh. Station Heustrich
-Kiesgrube Oppligen
-Weiher Hinter Richisalp
-Junzlensee
-Kiesgrube Oechtlen
-Gravière sous Graitery
-Gravière + STEP
+BE
+72 Ziegelei Rehhag
+BE 184 Ziegelei Fischermätteli
+BE 567 Kiesgrube Oppligen
+BE 835 Junzlensee
+BE 991 Kiesgrube Oechtlen
+BE 1137 Gravière sous Graitery
+BE 1138 Gravière + STEP
 
 Bern
 Burgdorf, Heimiswil
-Hindelbank
-Aeschi b. Spiez
 Oppligen
-Oberwil i. S.
 Meiringen
 Riggisberg
 Court
 Loveresse
 
 Cantone di Uri
-UR 79
+UR
 
-Weidbach
+79 Weidbach
 
-Seedorf
-
-Cantone di Svitto
 SZ
 SZ
 SZ
@@ -5193,6 +5404,23 @@ SZ
 150
 154
 
+OW
+OW
+
+9 Kiesgrube Zelgenwald
+109 Lungerer See Nordende
+
+NW
+
+37 Challenbiel, Cholwald
+
+ZG
+
+27 Chälenmoor
+
+Seedorf
+
+Cantone di Svitto
 Schindellegi
 Seeboden
 Hinter Ibach
@@ -5206,60 +5434,32 @@ Tuggen, Wangen
 Vorderthal
 
 Cantone di Obvaldo
-OW 9
-OW 35
-OW 47
-OW 63
-OW 109
-OW 201
-OW 204
-
-29
-
-Kiesgrube Zelgenwald
-Glaubenbielen Ribihütte
-Jänzimatt
-Usser Allmend
-Lungerer See Nordende
-Ritzenmattseeli
-Obermatteggweiher
-
 Alpnach
-Giswil
-Giswil
-Giswil
 Lungern
-Sarnen
-Sarnen
 
-Nuovo testo giusta il n. I 4 dell'O del 29 ott. 2003, in vigore del 1° dic. 2003
-(RU 2003 4147).
+Cantone di Nidvaldo
+Ennetmoos
+
+Cantone di Zugo
 
 33
 
+36
+
+Menzingen
+
+Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2619).
+
 451.34
 
-N.
+Siti di riproduzione degli anfibi
 
-Protezione della natura e del paesaggio
+N.
 
 Località
 
 Comune(i)
-
-Cantone di Nidvaldo
-NW 37
-
-Challenbiel, Cholwald
-
-Ennetmoos
-
-Cantone di Zugo
-ZG 27
-
-Chälenmoor
-
-Menzingen
 
 Cantone di Friburgo
 FR
@@ -5272,46 +5472,46 @@ FR
 FR
 
 10
-63
 68
 95
 96
+110
 159
 181
 200
 
 La Russille, Vers les Gours
-Frangueires
 Verchaux
 Le Chaney
 Contramont
+Froideville
 Stein Bruch
 Galmisgrube Filistorf
 Rathevi
 
 Montagny
-La Roche
 Villarbeney
 Farvagny
 Farvagny
+Hauterive
 Plaffeien
 Schmitten
 Châtel Saint-Denis
 
 Cantone di Basilea Campagna
-BL 3
-BL 98
+BL
+BL
 
-Ziegelei Allschwil
-Zurlindengrube
+3 Ziegelei Allschwil
+98 Zurlindengrube
 
 Allschwil
 Pratteln
 
 Cantone di Appenzello Esterno
-AR 44
+AR
 
-Dorfweiher
+44 Dorfweiher
 
 Grub
 
@@ -5319,127 +5519,70 @@ Cantone di Appenzello Interno
 AI
 AI
 
-36
-38
-
-Feuerweiher Kellenberg
-Alter Feuerweiher Fegg
+36 Feuerweiher Kellenberg
+38 Alter Feuerweiher Fegg
 
 Oberegg
 Oberegg
 
 Cantone di San Gallo
-SG 190
-SG 341
+SG
+SG
 
-Au Büchel
-Malerba
+190 Au Büchel
+341 Malerba
 
 Rüthi
 Sargans
 
 Cantone dei Grigioni
-GR 37
-GR 90
+GR
+GR
 
-Flaz Golfweiher
-Val Piogn
+37 Flaz Golfweiher
+90 Val Piogn
 
 Samedan
 Zernez
 
 Cantone di Argovia
-AG 134
+AG
 
-34
+134 Eichholz
 
-Eichholz
+TI
+TI
+TI
+
+26 Lanca Sant’Antonio
+147 Lanche Al Pizzante
+251 Palazzetta – Sta. Margherita –
+Colorina
 
 Bremgarten, FischbachGöslikon
 
-451.34
+Cantone Ticino
+Sementina
+Cugnasco, Locarno
+Stabio
 
-Siti di riproduzione degli anfibi
+37
+
+451.34
 
 N.
 
+Protezione della natura e del paesaggio
+
 Località
-
-TG 69
-TG 89
-TG 231
-
-Cantone di Turgovia
-Kiesgruben Befang/Auholz
-Schaarenwies/Schaarenwald
-Riet Espen Ermatingen-Gottlieben
-
-TG
-TG
-TG
-TG
-TG
-TG
-TG
-
-Seerhein Chuehorn – Paradies
-Kiesgrube Heerenwis
-Grütriet
-Grube Gündelhart
-Weierwies
-Kiesgrube Buech
-Kiesgrube Sunnenhof
-
-261
-338
-349
-425
-506
-509
-510
 
 Comune(i)
 
-Sulgen
-Schlatt
-Ermatingen, Gottlieben,
-Tägerwilen
-Tägerwilen
-Braunau
-Wängi
-Gündelhart - Hörhausen
-Warth-Weiningen
-Amlikon-Bissegg
-Eschenz
-
-Cantone del Ticino
-TI
-TI
-TI
-TI
-
-26
-147
-246
-251
-
-TI
-TI
-TI
-
-344
-346
-373
-
-Lanca Sant’Antonio
-Lanche Al Pizzante
-Pozza a sud di Lischee
-Palazzetta – Sta. Margherita –
-Colorina
-Pozza Pavú Ronco
-Basciocca 2 (est)
-Santa Maria
-
+Cantone di Vaud
+VD
+VD
+VD
+VD
 VD
 VD
 VD
@@ -5468,7 +5611,11 @@ VD
 171
 221
 223
-229
+244
+260
+274
+290
+366
 
 Les Grangettes
 Col d’Isenau
@@ -5483,68 +5630,6 @@ Le Taulard, Bois Genoud
 La Grève
 Vettanes
 La Tourbière
-Bois de Chênes
-
-Sementina
-Cugnasco, Locarno
-Rancate
-Stabio
-Besazio, Rancate
-Giubiasco
-Gudo
-
-Cantone di Vaud
-Noville
-Ormont-Dessus
-Mollens
-Chabrey
-Cudrefin
-Eclepens
-Penthalaz
-Bioley-Orjulaz
-Grandson
-Crissier, Lausanne
-Buchillon
-Coinsins
-Coinsins
-Genolier
-
-35
-
-451.34
-
-N.
-
-Protezione della natura e del paesaggio
-
-Località
-
-Comune(i)
-
-Trelex
-Bavois
-Rances
-Chevroux
-Cheseaux-Noreaz,
-Yverdon-les-Bains
-Grandson, Yverdon-les-Bains
-Yvonand
-Yvonand
-Yvonand
-Yvonand
-
-VD
-VD
-VD
-VD
-VD
-
-244
-260
-274
-290
-366
-
 Molard Parelliet
 La Bernoise
 Vy des Buissons, Creux du Lavoir
@@ -5599,26 +5684,34 @@ Lac Noir
 Les Briesses
 Fontaine de la Combe
 
-JU
-
-7801
-
-Cantone del Giura
-Place d’armes, le Nalé
-
-Bure
-
-JU
-
-8101
-
-La Coeuvatte
-
-Coeuve
+Noville
+Ormont-Dessus
+Mollens
+Chabrey
+Cudrefin
+Eclepens
+Penthalaz
+Bioley-Orjulaz
+Grandson
+Crissier, Lausanne
+Buchillon
+Coinsins
+Coinsins
+Trelex
+Bavois
+Rances
+Chevroux
+Cheseaux-Noreaz,
+Yverdon-les-Bains
+Grandson, Yverdon-les-Bains
+Yvonand
+Yvonand
+Yvonand
+Yvonand
 
 Cantone del Vallese
 
-36
+38
 
 Port-Valais
 Fully
@@ -5629,3 +5722,38 @@ Martigny-Combe
 Nendaz
 Chermignon
 Collombey-Muraz
+
+451.34
+
+Siti di riproduzione degli anfibi
+
+N.
+
+Località
+
+Comune(i)
+
+Canton di Neuchâtel
+NE
+NE
+
+2 Planeyse
+109 Les Crosettes
+
+Bôle, Colombier
+La Chaux-de-Fonds
+
+Cantone del Giura
+JU
+
+7801 Place d’armes, le Nalé
+
+Bure
+
+39
+
+451.34
+
+40
+
+Protezione della natura e del paesaggio
