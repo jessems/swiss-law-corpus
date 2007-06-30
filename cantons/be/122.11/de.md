@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.11"
 title: "Gesetz über Niederlassung und Aufenthalt der Schweizer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129584/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/129587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23060"
 format: "pdf"
 ---
@@ -87,13 +87,22 @@ Auskunftspflicht
 
 Person des Zugezogenen zu machen. Insbesondere sind ausreichende Bescheinigungen über den
 Zivilstand und den Familienbestand vorzulegen.
-2 Wer Unterkunft gewährt, hat der Einwohnerkontrolle über Zu- und Weggezogene Auskunft zu erteilen.
+2 Wer Unterkunft gewährt oder eine Wohnung vermietet, hat der Einwohnerkontrolle über Zu- und
 
-Arbeitgeber haben über die Namen der Arbeitnehmer Auskunft zu geben.
-3 Der zur Auskunft Verpflichtete kann zum Nachweis seiner Angaben angehalten werden. Aufenthalter
+Weggezogene oder Mieter Auskunft zu erteilen. Arbeitgeber haben über die Namen der Arbeitnehmer
+Auskunft zu geben. [Fassung vom 28. 11. 2006]
+3 Industrielle Werke haben über die Daten Auskunft zu erteilen, die zur Bestimmung und Nachführung des
+
+Wohnungsidentifikators einer Person nach dem eidgenössischen Gebäude- und Wohnungsregister
+gemäss der eidgenössischen Verordnung vom 31. Mai 2000 über das eidgenössische Gebäude- und
+Wohnungsregister (GWR-VO) [SR 431.841] erforderlich sind. Die Ausführungsbestimmungen können
+vorsehen, dass die Auskunft über ein elektronisches Melde- oder Abrufverfahren erteilt wird. [Fassung vom
+28. 11. 2006]
+4 Die Auskünfte werden unentgeltlich erteilt. [Eingefügt am 28. 11. 2006]
+5 Der zur Auskunft Verpflichtete kann zum Nachweis seiner Angaben angehalten werden. Aufenthalter
 
 haben auf Verlangen nachzuweisen, dass sie die Voraussetzungen zur Niederlassung (Art. 3) in einer
-anderen Gemeinde erfüllen.
+anderen Gemeinde erfüllen. [Entspricht dem bisherigen Absatz 3]
 Art. 9
 Meldung von Änderungen
 1 Niedergelassene und Aufenthalter haben der Einwohnerkontrolle innert 14 Tagen zu melden:
@@ -111,13 +120,14 @@ im Ausland eingetretene Änderungen ihres Zivilstandes.
 Ausweisschriften zu hinterlegen.
 Art. 10
 Wegzug
-1 Wer von einer Gemeinde wegzieht, hat sich spätestens am Tage des Wegzugs persönlich abzumelden
+1 Wer von einer Gemeinde wegzieht, hat sich spätestens am Tage des Wegzugs abzumelden und den
 
-und den neuen Wohnort anzugeben.
+neuen Wohnort anzugeben. Die Gemeinde kann die persönliche Abmeldung vorschreiben. [Fassung vom
+28. 11. 2006]
 2 Die hinterlegten Ausweisschriften werden gegen Rückgabe des Niederlassungs- oder
 
-Aufenthaltsausweises ausgehändigt, wenn nicht eine Person oder Behörde, die nach Gesetz über den
-Aufenthalt zu bestimmen hat, sich der Herausgabe widersetzt.
+Aufenthaltsausweises herausgegeben [Fassung vom 28. 11. 2006] , wenn nicht eine Person oder Behörde,
+die nach Gesetz über den Aufenthalt zu bestimmen hat, sich der Herausgabe widersetzt.
 Art. 11
 Register
 Die Gemeinden führen ein Register der Niedergelassenen und Aufenthalter (Einwohnerregister).
@@ -132,7 +142,6 @@ Art. 13
 Polizeiliche Vorführung
 Wer der gesetzlichen Meldepflicht trotz Mahnung nicht nachkommt, kann polizeilich vorgeführt werden.
 Art. 14
-
 Ersatzvornahme
 1 Wird die benötigte Ausweisschrift trotz Mahnung nicht hinterlegt, kann sie vom Gemeinderat oder von
 
@@ -177,5 +186,8 @@ GS 1986/30, in Kraft am 1. 7. 1986
 GS 1992/332, in Kraft am 15. 12. 1992
 8. 6.1997 G
 Polizeigesetz, BAG 97–135 (Art. 65), in Kraft am 1. 1. 1998
+
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+28.11.2006 G
+über die Harmonisierung amtlicher Register, BAG 07–50 (Art. 16), in Kraft am 1. 7. 2007
