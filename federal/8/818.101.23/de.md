@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/349"
 title: "Verordnung vom 27. April 2005 über Massnahmen zur Bekämpfung einer Influenza-Pandemie (Influenza-Pandemieverordnung, IPV)"
 short: "IPV"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20050601-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ einer Influenza-Pandemie
 818.101.23
 
 (Influenza-Pandemieverordnung, IPV)
-vom 27. April 2005 (Stand am 17. Mai 2005)
+vom 27. April 2005 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 und 38 Absatz 1 des Epidemiengesetzes
@@ -35,20 +35,17 @@ Art. 2
 Begriffe
 
 In dieser Verordnung gelten als:
-a.
-
-Pandemiebedrohung: Zeitraum zwischen dem erstmaligen Auftreten eines
-neuartigen, zu Erkrankungen führenden und sich schnell ausbreitenden
-Influenzavirus beim Menschen und dem Beginn der Influenza-Pandemie;
-
+a.2 Pandemiebedrohung: Zeitraum zwischen dem erstmaligen Auftreten eines
+neuartigen, zu Erkrankungen des Menschen führenden Influenzavirus, der
+ein hohes Potential hat, sich zu einem Pandemievirus zu entwickeln, und
+dem Beginn der Influenza-Pandemie;
 b.
+
+Art. 3
 
 Pandemie: Zeitlich begrenzte, weltweite und massive Häufung von Erkrankungen beim Menschen, die durch ein neuartiges Influenzavirus verursacht
 werden, das sich rasch ausbreitet, hoch ansteckend ist und gegen das ein
 grosser Teil der Weltbevölkerung keine Immunität besitzt.
-
-Art. 3
-
 Bekanntgabe
 
 Gestützt auf eine entsprechende Ankündigung der Weltgesundheitsorganisation
@@ -59,6 +56,8 @@ Pandemiebedrohung oder Pandemie bekannt.
 AS 2005 2137
 1
 SR 818.101
+2
+Fassung gemäss Ziff. I der V vom 15. Juni 2007 (AS 2007 2941).
 
 1
 
@@ -156,18 +155,7 @@ Massnahmen
 
 Das Departement trifft auf der Grundlage des Pandemieplans Massnahmen im
 Hinblick auf eine Pandemiebedrohung oder Pandemie.
-Art. 9
-
-Versorgung mit Arzneimitteln
-
-1 Das Bundesamt trifft im Hinblick auf eine Pandemiebedrohung oder Pandemie die
-
-geeigneten Massnahmen zur Versorgung mit Impfstoffen, antiviralen Medikamenten
-und anderen geeigneten Arzneimitteln gegen Influenza.
-2 Es kann mit Personen, die solche Arzneimittel oder deren Ausgangs- oder Zwi-
-
-schenprodukte herstellen oder vertreiben, Lieferverträge oder andere geeignete
-Vereinbarungen abschliessen.
+Art. 93
 Art. 10
 
 Vorräte an antiviralen Medikamenten und anderen geeigneten
@@ -187,13 +175,7 @@ Der Bundesrat kann im Fall einer Pandemiebedrohung oder Pandemie die Ausfuhr
 von Impfstoffen, antiviralen Medikamenten oder anderen geeigneten Arzneimitteln
 gegen Influenza beschränken oder verbieten, sofern Mängel in der Versorgung mit
 solchen Arzneimitteln auftreten oder absehbar sind.
-
-3
-
-818.101.23
 Art. 12
-
-Krankheitsbekämpfung
 
 Prioritätenliste
 
@@ -203,6 +185,16 @@ ralen Medikamenten oder anderen geeigneten Arzneimitteln gegen Influenza der
 Bedrohungslage angemessen mit einer Prioritätenliste und einem Verteilerschlüssel
 regeln. Es arbeitet dabei mit den Kantonen zusammen und berücksichtigt nach
 Möglichkeit ihre Anliegen.
+3
+
+Aufgehoben durch Ziff. I der V vom 15. Juni 2007 (AS 2007 2941).
+
+3
+
+818.101.23
+
+Krankheitsbekämpfung
+
 2 Mit der Zuteilung ist der grösstmögliche Nutzen für die Gesundheit der Bevölke-
 
 rung anzustreben, insbesondere sollen eine angemessene Gesundheitsversorgung
@@ -224,50 +216,51 @@ Personen, für die eine Influenzaerkrankung ein erhöhtes Sterberisiko darstellt
 3 Im Übrigen richtet sich die Zuteilung nach anerkannten medizinischen und ethi-
 
 schen Kriterien. Wirtschaftliche Bedürfnisse sind zu berücksichtigen.
-Art. 13
+Art. 134
 
-Übernahme der Kosten von Kauf und Verteilung des Impfstoffes
+Übernahme der Kosten für die Verteilung von Impfstoffen
 
-1 Der
-
-Bund übernimmt während einer Pandemiebedrohung oder Pandemie die
-Kosten für den Kauf des Impfstoffs, wenn nur so die Versorgung und gerechte
-Verteilung sichergestellt werden können.
-
-2 Die Kantone tragen die Kosten für die Verteilung dieses Impfstoffes, namentlich
-
-für die Organisation und den Betrieb von Impfzentren.
+Die Kantone tragen während einer Pandemiebedrohung oder Pandemie die Kosten
+für die Verteilung von Präpandemie- und Pandemie-Impfstoffen.
 
 4. Abschnitt:
 Massnahmen nach einer Pandemiebedrohung oder Pandemie
-Art. 14
+Art. 145
 
 Auskunft
 
-Das Schweizerische Heilmittelinstitut gibt dem Bundesamt auf Anfrage Auskunft
-über unerwünschte Wirkungen und Vorkommnisse, die auf Impfungen gegen
-Influenza zurückzuführen sind oder zurückgeführt werden könnten.
-Art. 15
+Das Schweizerische Heilmittelinstitut (Institut) gibt dem Bundesamt auf Anfrage
+Auskunft über unerwünschte Wirkungen und Vorkommnisse, die auf Impfstoffe,
+antivirale Medikamente oder andere geeignete Arzneimittel gegen Influenza zurückzuführen sind oder zurückgeführt werden könnten.
+Art. 156
 
-Beurteilung von Impffolgen
+Beurteilung von Arzneimittelwirkungen
 
-Das Bundesamt stellt nach Anhörung der Kantone Empfehlungen auf für die
-medizinische Beurteilung von Folgen aus Impfungen gegen Influenza bei einer
-Pandemiebedrohung oder Pandemie.
-
-4
-
-Influenza-Pandemieverordnung
-
+Das Bundesamt stellt nach Anhörung der Kantone und des Instituts bei einer Pandemiebedrohung oder Pandemie Empfehlungen auf für die medizinische Beurteilung
+unerwünschter Wirkungen und Vorkommnisse, die auf Impfstoffe, antivirale Medikamente oder andere geeignete Arzneimittel gegen Influenza zurückzuführen sind
+oder zurückgeführt werden könnten.
 Art. 16
-
-818.101.23
 
 Ende der Massnahmen
 
 Mit der Bekanntgabe des Endes der Pandemiebedrohung oder Pandemie legt der
 Bundesrat fest, welche angeordneten Massnahmen zu welchem Zeitpunkt dahinfallen oder aufzuheben sind.
+
+4
+5
+6
+
+4
+
+Fassung gemäss Ziff. I der V vom 15. Juni 2007 (AS 2007 2941).
+Fassung gemäss Ziff. I der V vom 15. Juni 2007 (AS 2007 2941).
+Fassung gemäss Ziff. I der V vom 15. Juni 2007 (AS 2007 2941).
+
+Influenza-Pandemieverordnung
+
 Art. 17
+
+818.101.23
 
 Berichterstattung
 

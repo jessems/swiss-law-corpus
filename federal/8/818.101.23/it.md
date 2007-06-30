@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/349"
 title: "Ordinanza del 27 aprile 2005 sui provvedimenti per lottare contro una pandemia d'influenza (Ordinanza sulla pandemia di influenza, OPI)"
 short: "OPI"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20050601-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sui provvedimenti per lottare contro una pandemia
 d’influenza
 (Ordinanza sulla pandemia d’influenza, OPI)
-del 27 aprile 2005 (Stato 17 maggio 2005)
+del 27 aprile 2005 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 e 38 capoverso 1 della legge del 18 dicembre 19701
@@ -32,43 +32,42 @@ Art. 2
 Definizioni
 
 Nella presente ordinanza s’intende per:
-a.
-
-minaccia di pandemia: il periodo tra la prima apparizione nell’uomo di un
-nuovo virus influenzale patogeno e a rapida diffusione e l’inizio di una pandemia d’influenza;
-
+a.2 minaccia di pandemia: il periodo tra la prima apparizione di un nuovo virus
+influenzale, patogeno per l’uomo e con un elevato potenziale di sviluppo in
+virus pandemico, e l’inizio di una pandemia d’influenza;
 b.
+
+Art. 3
 
 pandemia: un aumento massiccio, limitato nel tempo e su scala mondiale, di
 casi di malattia nell’uomo, causati da un nuovo virus influenzale a rapida
 diffusione, molto contagioso e contro il quale gran parte della popolazione
 mondiale non è immune.
-
-Art. 3
-
 Comunicazione
 
 Fondandosi su una pertinente dichiarazione dell’Organizzazione mondiale della
 sanità (OMS), il Consiglio federale su proposta del Dipartimento federale dell’interno
 (Dipartimento) comunica alle autorità e al pubblico l’inizio e la fine di una minaccia
 di pandemia o di una pandemia.
+
+RU 2005 2137
+1
+RS 818.101
+2
+Nuovo testo giusta il n. I dell'O del 15 giu. 2007 (RU 2007 2941).
+
+1
+
+818.101.23
 Art. 4
+
+Lotta contro le malattie
 
 Stato maggiore speciale
 
 1 Durante il periodo di minaccia di pandemia o di pandemia il Consiglio federale
 
 istituisce, su proposta del Dipartimento, uno stato maggiore speciale incaricato di
-RU 2005 2137
-1
-RS 818.101
-
-1
-
-818.101.23
-
-Lotta contro le malattie
-
 prestargli consulenza e di assistere la Confederazione e i Cantoni nel coordinamento
 delle misure esecutive. Lo stato maggiore speciale è posto sotto la direzione del
 Dipartimento.
@@ -128,15 +127,15 @@ raccomandazioni per provvedimenti concernenti l’approvvigionamento della
 popolazione con vaccini antinfluenzali (vaccini), con medicamenti specificamente efficaci contro l’influenza (medicamenti antivirali) e con altri
 medicamenti adeguati contro l’influenza e concernenti la tenuta di scorte;
 
+Ordinanza sulla pandemia d’influenza
+
+818.101.23
+
 e.
 
 criteri per stabilire un ordine di priorità delle persone da vaccinare o a cui
 somministrare medicamenti antivirali e altri medicamenti adeguati contro
 l’influenza in caso di difficoltà di approvvigionamento;
-
-Ordinanza sulla pandemia d’influenza
-
-818.101.23
 
 f.
 
@@ -157,18 +156,7 @@ Provvedimenti
 
 Fondandosi sul piano in caso di pandemia, il Dipartimento stabilisce i provvedimenti
 da adottare in caso di minaccia di pandemia e in caso di pandemia.
-Art. 9
-
-Approvvigionamento con medicamenti
-
-1 In vista di una minaccia di pandemia o di una pandemia, l’Ufficio adotta i provve-
-
-dimenti adeguati per garantire l’approvvigionamento con vaccini, medicamenti
-antivirali e altri medicamenti adeguati contro l’influenza.
-2 Può concludere contratti di fornitura o altri accordi appropriati con i fabbricanti e i
-
-distributori dei medicamenti di cui al capoverso 1, inclusi i loro prodotti di partenza e
-intermedi.
+Art. 93
 Art. 10
 
 Scorte di medicamenti antivirali e di altri medicamenti adeguati
@@ -198,6 +186,11 @@ Ordine di priorità
 medicamenti antivirali e di altri medicamenti adeguati contro l’influenza in funzione
 della minaccia e applicando un ordine di priorità e una chiave di ripartizione. A tal
 fine collabora con i Cantoni e tiene per quanto possibile conto delle loro esigenze.
+2 La distribuzione persegue la massima utilità per la salute della popolazione e in
+particolare mira a salvaguardare un adeguato approvvigionamento sanitario nonché i
+3
+
+Abrogato dal n. I dell'O del 15 giu. 2007 (RU 2007 2941).
 
 3
 
@@ -205,10 +198,7 @@ fine collabora con i Cantoni e tiene per quanto possibile conto delle loro esige
 
 Lotta contro le malattie
 
-2 La distribuzione persegue la massima utilità per la salute della popolazione e in
-particolare mira a salvaguardare un adeguato approvvigionamento sanitario nonché i
 servizi importanti. Può segnatamente essere accordata la priorità alle seguenti categorie di persone:
-
 a.
 
 il personale medico e di cura;
@@ -226,32 +216,28 @@ le persone che presentano un rischio elevato di mortalità in caso di influenza.
 3 Del rimanente, la distribuzione è retta da criteri medici ed etici riconosciuti. Le
 
 esigenze economiche vanno considerate.
-Art. 13
+Art. 134
 
-Assunzione dei costi di acquisto e di distribuzione del vaccino
+Assunzione dei costi per la distribuzione dei vaccini
 
-1 Durante una minaccia di pandemia o una pandemia la Confederazione assume i costi
-
-di acquisto del vaccino qualora questo sia l’unico modo per assicurare
-l’approvvigionamento e l’equa distribuzione.
-2 I Cantoni assumono i costi di distribuzione del vaccino, segnatamente quelli relativi
-all’organizzazione e alla gestione dei centri di vaccinazione.
+Durante una minaccia di pandemia o una pandemia i Cantoni assumono i costi per la
+distribuzione dei vaccini prepandemici e pandemici.
 
 Sezione 4:
 Provvedimenti dopo una minaccia di pandemia o una pandemia
-Art. 14
+Art. 145
+Su domanda, l’Istituto svizzero per gli agenti terapeutici (Istituto) fornisce all’Ufficio
+informazioni sugli effetti e sugli eventi indesiderati che sono o che possono essere
+dovuti ai vaccini, ai medicamenti antivirali o ad altri medicamenti appropriati contro
+l’influenza.
+Art. 156
 
-Informazioni
+Valutazione degli effetti dei medicinali
 
-Su domanda, l’Istituto svizzero per gli agenti terapeutici fornisce all’Ufficio informazioni sugli effetti ed eventi indesiderati che sono o che possono essere dovuti ai
-vaccini contro l’influenza.
-Art. 15
-
-Valutazione delle lesioni postvaccinali
-
-Dopo aver sentito i Cantoni, l’Ufficio emana raccomandazioni per la valutazione
-medica delle lesioni derivanti dai vaccini contro l’influenza durante una minaccia di
-pandemia o durante una pandemia.
+Dopo aver sentito i Cantoni e l’Istituto, in caso di minaccia di pandemia o di pandemia
+l’Ufficio emana raccomandazioni per la valutazione medica degli effetti e degli eventi
+indesiderati che sono o che possono essere dovuti ai vaccini, ai medicamenti antivirali
+o ad altri medicamenti appropriati contro l’influenza.
 Art. 16
 
 Fine dei provvedimenti
@@ -261,6 +247,14 @@ federale stabilisce quando e quali provvedimenti ordinati si estinguono o vanno
 abrogati.
 
 4
+5
+6
+
+4
+
+Nuovo testo giusta il n. I dell'O del 15 giu. 2007 (RU 2007 2941).
+Nuovo testo giusta il n. I dell'O del 15 giu. 2007 (RU 2007 2941).
+Nuovo testo giusta il n. I dell'O del 15 giu. 2007 (RU 2007 2941).
 
 Ordinanza sulla pandemia d’influenza
 
