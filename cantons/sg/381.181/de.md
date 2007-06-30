@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/181059/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/181061/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -145,7 +145,7 @@ Altersheim Rotmonten
 
 St.Gallen
 
-51
+55
 
 Verein Altersheime Sömmerli
 
@@ -1020,13 +1020,14 @@ Pflegestufen
 
 1 Im Amtsblatt veröffentlicht am 29. August 2005, ABl 2005, 1695; in
 Vollzug ab 1. September 2005. Geändert durch Nachtrag vom 3. Oktober
-2006, nGS 42-15; II. Nachtrag vom 19. Dezember 2006, nGS 42-49.
+2006, nGS 42-15; II. Nachtrag vom 19. Dezember 2006, nGS 42-49; III.
+Nachtrag vom 30. Mai 2007, nGS 42-97.
 2 SR 832.10.
 3 sGS 331.11.
 4 nGS 33-26 (sGS 381.181).
 5 SR 832.10.
 6 SR 172.021.
-7 Fassung gemäss Nachtrag
+7 Fassung gemäss III. Nachtrag
 8 Fassung gemäss Nachtrag
 9 Fassung gemäss Nachtrag.
 10 Fassung gemäss Nachtrag.
