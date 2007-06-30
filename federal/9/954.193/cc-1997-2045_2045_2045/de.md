@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045"
 title: "Verordnung der Eidgenössischen Bankenkommission vom 25. Juni 1997 über die Börsen und den Effektenhandel (Börsenverordnung-EBK, BEHV-EBK)"
 short: "BEHV-EBK"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2045_2045_2045-20060101-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2045_2045_2045-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Eidgenössischen Bankenkommission
 954.193
 
 (Börsenverordnung-EBK; BEHV-EBK)
-vom 25. Juni 1997 (Stand am 20. Dezember 2005)
+vom 25. Juni 1997 (Stand am 1. Juli 2007)
 
 Die Eidgenössische Bankenkommission (Bankenkommission),
 gestützt auf die Artikel 15 Absatz 3, 19 Absatz 3, 20 Absatz 5 sowie 32 Absätze 2
@@ -381,21 +381,17 @@ Wandel-, Erwerbs- und Veräusserungsrechte
 
 a.
 
-der Erwerb oder die Veräusserung von Wandel- und Erwerbsrechten (insbesondere Call-Optionen), soweit diese eine Realerfüllung vorsehen oder
-zulassen;
+der Erwerb oder die Veräusserung von Wandel- und Erwerbsrechten (insbesondere Call-Optionen);
 
 b.
 
-das Einräumen (Schreiben) von Veräusserungsrechten (insbesondere PutOptionen), soweit diese eine Realerfüllung vorsehen oder zulassen.
+das Einräumen (Schreiben) von Veräusserungsrechten (insbesondere PutOptionen).3
 
 2 Einer erneuten Meldepflicht unterstehen zudem die bereits nach Absatz 1 gemelde-
 
 ten Rechte, sofern im Falle ihrer Ausübung oder Nicht-Ausübung ein Grenzwert
 erreicht, über- oder unterschritten wird.
-3 Der Erwerb oder die Veräusserung von Wandel- und Erwerbsrechten bzw. das Ein-
-
-räumen (Schreiben) von Veräusserungsrechten auf weniger als 5 Prozent der Stimmrechte ist unabhängig vom Umfang der bestehenden Beteiligung von der Meldepflicht befreit. Die Meldepflicht besteht hingegen, wenn bei der Ausübung ein
-Grenzwert erreicht oder überschritten wird.
+3 ...4
 4 Nicht der Meldepflicht unterstehen:
 
 a.
@@ -413,6 +409,10 @@ Weitere meldepflichtige Tatbestände
 
 Eine Meldepflicht besteht insbesondere auch, wenn ein Grenzwert erreicht, überoder unterschritten wird:
 
+3
+4
+5
+
 6
 
 a.
@@ -424,17 +424,23 @@ b.
 bei Erwerb und Veräusserung eigener Beteiligungspapiere durch eine
 Gesellschaft;
 
-Börsenverordnung-EBK
-
 c.
-
-954.193
 
 bei Erwerb und Veräusserung von Beteiligungspapieren für bankinterne
 Sondervermögen nach Artikel 4 des Anlagefondsgesetzes vom 18. März
-19943; sie sind den eigenen Beständen der Bank zuzurechnen.
+19945; sie sind den eigenen Beständen der Bank zuzurechnen.
+Fassung gemäss Ziff. I der V der EBK vom 23. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2953).
+Aufgehoben durch Ziff. I der V der EBK vom 23. Mai 2007, mit Wirkung seit 1. Juli
+2007 (AS 2007 2953).
+[AS 1994 2523, 2000 2355 Anhang Ziff. 27, 2004 1985 Anhang Ziff. II 4. AS 2006 5379
+Anhang Ziff. I]. Siehe heute: das Kollektivanlagengesetz vom 23. Juni 2006 (SR 951.31).
+
+Börsenverordnung-EBK
 
 Art. 15
+
+954.193
 
 Handeln in gemeinsamer Absprache und organisierte Gruppen
 (Art. 20 Abs. 1, 3 und 5 BEHG)
@@ -481,16 +487,6 @@ gleichen Fondsleitung verwalteten Anlagefonds gesamthaft zu erfüllen sowie je
 Anlagefonds, wenn diese einzeln Grenzwerte erreichen, über- oder unterschreiten.
 2 Angaben über die Identität der Investoren sind nicht erforderlich.
 
-3
-
-SR 951.31
-
-7
-
-954.193
-
-Kredit
-
 2. Abschnitt: Meldung
 Art. 17
 
@@ -504,6 +500,12 @@ a.
 Stimmrechtsanteil, Art und Anzahl der von den beteiligten Personen gehaltenen Beteiligungspapiere oder Wandel-, Erwerbs- und Veräusserungsrechte
 und der mit diesen verbundenen Stimmrechte. Beim Unterschreiten des
 Grenzwertes von 5 Prozent kann die Meldung auf die Tatsache des Unterschreitens ohne Angabe des Stimmrechtsanteils beschränkt werden;
+
+7
+
+954.193
+
+Kredit
 
 b.
 
@@ -561,13 +563,7 @@ welche Börseninformationen verbreiten.
 2 Für die Fristwahrung ist der Zeitpunkt der Übermittlung der Meldung an die elek-
 
 tronischen Medien massgebend.
-8
-
-Börsenverordnung-EBK
-
 Art. 20
-
-954.193
 
 Ausnahmen und Erleichterungen
 (Art. 20 Abs. 1 und 5, Art. 21 BEHG)
@@ -575,6 +571,9 @@ Ausnahmen und Erleichterungen
 1 Aus wichtigen Gründen können Ausnahmen oder Erleichterungen von der Melde-
 
 und Veröffentlichungspflicht gewährt werden, insbesondere wenn die Geschäfte
+
+8
+
 a.
 
 kurzfristiger Natur sind;
@@ -586,6 +585,10 @@ mit keiner Absicht verbunden sind, das Stimmrecht auszuüben; oder
 c.
 
 an Bedingungen geknüpft sind.
+
+Börsenverordnung-EBK
+
+954.193
 
 2 Für bereits abgeschlossene Geschäfte wird keine Ausnahme von der Meldepflicht
 
@@ -637,13 +640,6 @@ die Börse sie um einen Entscheid ersucht.
 5 Will die Bankenkommission selber in der Sache entscheiden, so erklärt sie dies in-
 
 nert einer Frist von fünf Börsentagen.
-
-9
-
-954.193
-
-Kredit
-
 6 Die Ablehnung einer Empfehlung hat der Gesuchsteller innert einer Frist von fünf
 
 Börsentagen mit einer schriftlichen Eingabe an die Offenlegungsstelle zu begründen.
@@ -655,7 +651,13 @@ die von der Bankenkommission genehmigt werden muss.
 8 Unterlässt eine Gesellschaft eine Veröffentlichung, ohne ein entsprechendes Aus-
 
 nahmegesuch gestellt zu haben, so kann die Börse unverzüglich die Veröffentlichung der gesetzlich vorgeschriebenen Informationen veranlassen.
+
+9
+
+954.193
 Art. 23
+
+Kredit
 
 Überwachung
 (Art. 4, Art. 20 Abs. 4 und 5, Art. 21 BEHG)
@@ -692,14 +694,7 @@ Indirekter Erwerb
 (Art. 32 Abs. 1 und 6 BEHG)
 
 Für den indirekten Erwerb von angebotspflichtigen Beteiligungen der Zielgesellschaft gilt Artikel 9 Absatz 3 sinngemäss.
-
-10
-
-Börsenverordnung-EBK
-
 Art. 27
-
-954.193
 
 Handeln in gemeinsamer Absprache und organisierte Gruppen
 (Art. 32 Abs. 1, 3 und 6 BEHG)
@@ -710,10 +705,18 @@ Art. 28
 Berechnung des Grenzwertes
 (Art. 32 Abs. 1 und 6 BEHG)
 
-1 Der Grenzwert ist gestützt auf die Gesamtzahl der Stimmrechte gemäss dem Eintrag im Handelsregister zu berechnen.
+1 Der Grenzwert ist gestützt auf die Gesamtzahl der Stimmrechte gemäss dem Ein-
+
+trag im Handelsregister zu berechnen.
 2 Die für das Überschreiten des Grenzwertes massgebliche Beteiligung des Erwer-
 
 bers umfasst sämtliche in seinem Eigentum stehende oder ihm Stimmrechte vermittelnde Beteiligungspapiere, ungeachtet, ob die Stimmrechte ausübbar sind oder
+10
+
+Börsenverordnung-EBK
+
+954.193
+
 nicht, ausgenommen die Erteilung von Vollmachten ausschliesslich zur Vertretung
 an einer Generalversammlung.
 Art. 29
@@ -747,13 +750,7 @@ Wer nach Inkrafttreten des Gesetzes eine vorbestandene Beteiligung von 50 oder
 mehr Prozent der Stimmrechte einer Gesellschaft auf einen Anteil von unter
 50 Prozent reduziert, muss ein Angebot nach Artikel 32 des Gesetzes unterbreiten,
 wenn er später den Grenzwert von 50 Prozent wieder überschreitet.
-
-11
-
-954.193
 Art. 32
-
-Kredit
 
 Pflichtangebot und Bedingungen
 (Art. 32 Abs. 1, 3 und 6 BEHG)
@@ -778,7 +775,12 @@ c.
 der Anbieter will, dass die konkret bezeichnete wirtschaftliche Substanz der
 Zielgesellschaft nicht verändert wird.
 
+11
+
+954.193
 Art. 33
+
+Kredit
 
 Allgemeine Ausnahmen
 (Art. 32 Abs. 2, 3 und 6 BEHG)
@@ -817,9 +819,6 @@ zur Unterbreitung eines Angebots befreit werden.
 2 Als weitere berechtigte Fälle nach Artikel 32 Absatz 2 des Gesetzes können ins-
 
 besondere auch die Fälle gelten, in denen:
-
-12
-
 a.
 
 der Erwerber die Zielgesellschaft nicht kontrollieren kann, weil eine andere
@@ -829,11 +828,7 @@ b.
 
 ein Mitglied einer organisierten Gruppe nach Artikel 32 Absatz 2 Buchstabe a des Gesetzes auch einzeln den Grenzwert überschreitet; oder
 
-Börsenverordnung-EBK
-
 c.
-
-954.193
 
 der vorausgegangene Erwerb indirekt im Sinne von Artikel 26 in Verbindung mit Artikel 9 Absatz 3 Buchstabe c erfolgte, dieser Erwerb nicht zu den
 Hauptzielen der Transaktion zählt und die Interessen der Aktionäre der Zielgesellschaft gewahrt bleiben.
@@ -844,9 +839,20 @@ sondere können dem Erwerber Verpflichtungen für die Zukunft auferlegt werden.
 Die Auflagen gehen auf einen Rechtsnachfolger, der eine Beteiligung von über
 331/3 Prozent erwirbt, über, wenn er nach Artikel 32 Absatz 3 des Gesetzes von der
 Angebotspflicht befreit ist.
-4 ...4
+4 ...6
+
+6
+
+12
+
+Aufgehoben durch Ziff. I der V der EBK vom 29. Juni 2005, mit Wirkung seit
+1. Jan. 2006 (AS 2005 5671).
+
+Börsenverordnung-EBK
 
 Art. 35
+
+954.193
 
 Verfahren
 (Art. 32 Abs. 2 und 6 BEHG)
@@ -857,26 +863,20 @@ Zulassung von Bedingungen sowie für besondere Ausnahmen sind an die Übernahmek
 2 Die Übernahmekommission lädt die Zielgesellschaft zur Abgabe einer Stellung-
 
 nahme ein und erlässt eine Empfehlung, welche sie begründet. Die Empfehlung wird
-dem Gesuchsteller, den beteiligten Parteien und der Bankenkommission zugestellt.5
+dem Gesuchsteller, den beteiligten Parteien und der Bankenkommission zugestellt.7
 2bis Stellt die Übernahmekommission fest, dass keine Angebotspflicht besteht oder
 eine besondere Ausnahme zu gewähren ist, so wird dies mit der Auflage für die
 Zielgesellschaft verbunden, ihre Stellungnahme zu veröffentlichen, welche zudem
 den Wortlaut von Artikel 35 Absatz 2quater wiedergibt. Artikel 29 Absatz 1 des
-Gesetzes findet analog Anwendung.6
+Gesetzes findet analog Anwendung.8
 2ter Die Feststellung des Nichtbestehens einer Angebotspflicht oder das Gewähren
 
 einer besonderen Ausnahme durch die Übernahmekommission wird im SHAB
-publiziert.7
+publiziert.9
 2quater Die an der Zielgesellschaft Beteiligten können innert zehn Börsentagen bei der
 Bankenkommission den Erlass einer anfechtbaren Verfügung verlangen. Die Frist
-beginnt am ersten Börsentag nach der Veröffentlichung im SHAB zu laufen.8
+beginnt am ersten Börsentag nach der Veröffentlichung im SHAB zu laufen.10
 3 Die Bankenkommission erlässt eine Verfügung, wenn:
-
-4
-5
-6
-7
-8
 
 a.
 
@@ -889,22 +889,6 @@ der Gesuchsteller die Empfehlung ablehnt oder missachtet; oder
 c.
 
 die Übernahmekommission sie um einen Entscheid ersucht.
-Aufgehoben durch Ziff. I der V der EBK vom 29. Juni 2005, mit Wirkung seit
-1. Jan. 2006 (AS 2005 5671).
-Fassung gemäss Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5671).
-Eingefügt durch Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5671).
-Eingefügt durch Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5671).
-Eingefügt durch Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5671).
-
-13
-
-954.193
-
-Kredit
 
 4 Will die Bankenkommission selber in der Sache entscheiden, so hat sie dies:
 
@@ -916,13 +900,36 @@ im SHAB zu erklären;
 
 b.
 
-in allen andern Fällen innert einer Frist von fünf Börsentagen zu erklären.9
+in allen andern Fällen innert einer Frist von fünf Börsentagen zu erklären.11
 
 5 Die Ablehnung einer Empfehlung hat der Gesuchsteller innert einer Frist von fünf
 
 Börsentagen mit einer schriftlichen Eingabe an die Übernahmekommission zu
 begründen. Die Übernahmekommission kann diese Frist verlängern. Die Akten sind
 an die Bankenkommission weiterzuleiten.
+7
+8
+9
+10
+11
+
+Fassung gemäss Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5671).
+Eingefügt durch Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5671).
+Eingefügt durch Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5671).
+Eingefügt durch Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5671).
+Fassung gemäss Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5671).
+
+13
+
+954.193
+
+Kredit
+
 6 Die Übernahmekommission kann für die zu erfüllenden Aufgaben bei der Behand-
 
 lung der Gesuche eine angemessene Entschädigung verlangen.
@@ -947,14 +954,22 @@ Börsenkurs
 1 Der Preis des Angebotes muss für jede Art von Beteiligungspapieren der Ziel-
 
 gesellschaft mindestens dem Börsenkurs entsprechen.
-2 Der Börsenkurs nach Artikel 32 Absatz 4 des Gesetzes entspricht dem Durch-
+2 Der Börsenkurs nach Artikel 32 Absatz 4 BEHG entspricht dem volumengewichte-
 
-schnitt der während der letzten 30 Börsentage vor Veröffentlichung des Angebots an
-einer Schweizer Börse ermittelten Eröffnungskurse.
+ten Durchschnittskurs der börslichen Abschlüsse der letzten 60 Börsentage vor
+Veröffentlichung des Angebots beziehungsweise der Voranmeldung.12
 3 Er ist von erheblichen Kurseinflüssen durch besondere Ereignisse innerhalb dieses
 
 Zeitraumes wie zum Beispiel Dividendenausschüttung oder Kapitaltransaktionen zu
-bereinigen.
+bereinigen. Eine Prüfstelle (Art. 25 BEHG) hat in ihrem Bericht die Angemessenheit
+der Bereinigung zu bestätigen und die Berechnungsgrundlagen aufzuzeigen.13
+4 Sind
+
+die kotierten Beteiligungspapiere vor der Veröffentlichung des Angebots
+beziehungsweise der Voranmeldung nicht liquid, so ist auf eine Bewertung einer
+Prüfstelle (Art. 25 BEHG) abzustellen. Diese Prüfstelle hat in ihrem Bericht die
+Bewertungsmethode sowie die Bewertungsgrundlagen aufzuzeigen.14
+
 Art. 38
 
 Preis des vorausgegangenen Erwerbs
@@ -963,14 +978,24 @@ Preis des vorausgegangenen Erwerbs
 1 Der Preis des vorausgegangenen Erwerbs entspricht dem höchsten Preis, den der
 
 Erwerber im Laufe der letzten zwölf Monate vor Veröffentlichung des Angebotes
-für Beteiligungspapiere der Zielgesellschaft bezahlt hat.
+beziehungsweise der Voranmeldung für Beteiligungspapiere der Zielgesellschaft
+bezahlt hat.15
 
-9
+12
+13
+14
+15
 
 14
 
-Fassung gemäss Ziff. I der V der EBK vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5671).
+Fassung gemäss Ziff. I der V der EBK vom 23. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2953).
+Fassung gemäss Ziff. I der V der EBK vom 23. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2953).
+Eingefügt durch Ziff. I der V der EBK vom 23. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2953).
+Fassung gemäss Ziff. I der V der EBK vom 23. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2953).
 
 Börsenverordnung-EBK
 
@@ -984,9 +1009,12 @@ zum Nominalwert höchstbezahlten Beteiligungspapiers zugrundezulegen.
 
 liche Leistungen des Erwerbers beziehungsweise Veräusserers, wie z. B. die Gewährung von Sicherheiten oder Sachleistungen, eingerechnet worden, so kann der Mindestpreis um den Betrag, der diesen Leistungen entspricht, erhöht beziehungsweise
 gemindert werden.
-4 Die Erhöhung oder Minderung ist durch eine Prüfstelle (Art. 25 BEHG) beurteilen
+4 Eine
 
-zu lassen. Die Prüfstelle verfasst einen Bericht und unterbreitet ihn der Übernahmekommission mindestens eine Woche vor der Veröffentlichung des Angebots.
+Prüfstelle (Art. 25 BEHG) hat in ihrem Bericht die Angemessenheit der
+Erhöhung oder Minderung nach Absatz 3 zu bestätigen und ihre Berechnungen
+aufzuzeigen.16
+
 Art. 39
 
 Abgeltung des Angebotspreises
@@ -1021,6 +1049,10 @@ Indirekter vorausgegangener Erwerb
 
 Erfolgte der vorausgegangene Erwerb indirekt im Sinne von Artikel 26 in Verbindung mit Artikel 9 Absatz 3 Buchstabe c, so hat der Anbieter den auf die Beteiligungspapiere der Zielgesellschaft entfallenden Anteil des bezahlten Preises im
 Angebotsprospekt offenzulegen; die Bewertung dieses Anteils ist durch eine Prüfstelle zu überprüfen.
+16
+
+Fassung gemäss Ziff. I der V der EBK vom 23. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2953).
 
 15
 
@@ -1054,7 +1086,7 @@ Art. 44
 
 Aufhebung bisherigen Rechts
 
-Die Börsenverordnung-EBK vom 21. Oktober 199610 wird aufgehoben.
+Die Börsenverordnung-EBK vom 21. Oktober 199617 wird aufgehoben.
 Art. 45
 
 Offenlegung von Beteiligungen
@@ -1082,7 +1114,7 @@ in der Zusammensetzung des Personenkreises einer gemeinsamen
 Absprache oder organisierten Gruppe während der Übergangsfrist lösen keine Meldepflicht aus, es sei denn, dass die Art der Absprache oder der Gruppe durch die
 Änderung wesentlich verändert wird.
 
-10
+17
 
 16
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045"
 title: "Ordinanza della Commissione federale delle banche sulle borse del 25 giugno 1997 sulle borse e il commercio di valori mobiliari (Ordinanza sulle borse CFB, OBVM-CFB)"
 short: "OBVM-CFB"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2045_2045_2045-20060101-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2045_2045_2045-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e il commercio di valori mobiliari
 954.193
 
 (Ordinanza sulle borse CFB, OBVM-CFB)
-del 25 giugno 1997 (Stato 20 dicembre 2005)
+del 25 giugno 1997 (Stato 1° luglio 2007)
 
 La Commissione federale delle banche (Commissione delle banche),
 visti gli articoli 15 capoverso 3, 19 capoverso 3, 20 capoverso 5 e 32 capoversi 2 e 6
@@ -387,23 +387,18 @@ Diritti di conversione, di acquisto e di alienazione
 
 a.
 
-l’acquisto o l’alienazione di diritti di conversione e di acquisto (segnatamente le opzioni call), sempre che prevedano o ammettano un adempimento reale;
+l’acquisto o l’alienazione di diritti di conversione e di acquisto (segnatamente le opzioni call);
 
 b.
 
 la concessione (sottoscrizione) di diritti di alienazione (segnatamente le
-opzioni put), sempre che prevedano o ammettano un adempimento reale.
+opzioni put).3
 
 2 Sono inoltre soggetti a un nuovo obbligo di dichiarazione i diritti già dichiarati
 
 secondo il capoverso 1, qualora, nel caso in cui essi siano o non siano esercitati, si
 raggiunga, si superi o si scenda al di sotto di un limite.
-3 L’acquisto o l’alienazione di diritti di conversione e di acquisto o la concessione
-
-(sottoscrizione) di diritti di alienazione per un volume inferiore al 5 per cento dei
-diritti di voto sono esonerati dall’obbligo di dichiarazione, indipendentemente
-dall’entità della partecipazione esistente. L’obbligo di dichiarazione sussiste tuttavia
-se con l’esercizio dei diritti di voto viene raggiunto o superato un limite.
+3 ...4
 4 Non sono soggetti all’obbligo di dichiarazione:
 
 a.
@@ -422,6 +417,9 @@ Altri obblighi di dichiarazione
 Un obbligo di dichiarazione sussiste inoltre se si raggiunge, si supera o si scende al
 di sotto di un limite:
 
+3
+4
+
 6
 
 a.
@@ -434,6 +432,11 @@ b.
 in caso di acquisto e alienazione di titoli di partecipazione propri da parte di
 una società;
 
+Nuovo testo giusta il n. I dell'O della CFB del 23 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2953).
+Abrogato dal n. I dell'O della CFB del 23 mag. 2007, con effetto dal 1° lug. 2007
+(RU 2007 2953).
+
 954.193
 
 Credito
@@ -442,7 +445,7 @@ c.
 
 in caso di acquisto e alienazione di titoli di partecipazione per portafogli
 collettivi interni della banca ai sensi dell’articolo 4 della legge federale del
-18 marzo 19943 sui fondi d’investimento; questi titoli di partecipazione
+18 marzo 19945 sui fondi d’investimento; questi titoli di partecipazione
 devono essere annoverati tra i titoli detenuti dalla banca per proprio conto.
 
 Art. 15
@@ -491,6 +494,18 @@ nonché per ogni fondo d’investimento, se tali fondi, singolarmente, raggiungo
 superano o scendono al di sotto dei limiti.
 2 Indicazioni circa l’identità degli investitori non sono necessarie.
 
+5
+
+[RU 1994 2523, 2000 2355 all. n. 27, 2004 1985 all. n. II 4, 2006 2197 all. n. 135.
+RU 2006 5379 all. n . I]. Vedi ora la LF del 23 giu. 2006 sugli investimenti collettivi di
+capitale (RS 951.31).
+
+7
+
+954.193
+
+Ordinanza sulle borse – CFB
+
 Sezione 2: Dichiarazione
 Art. 17
 
@@ -500,19 +515,11 @@ Contenuto
 1 La dichiarazione contiene le seguenti indicazioni:
 
 a.
-3
 
 quota dei diritti di voto, categoria e numero dei titoli di partecipazione o dei
-diritti di conversione, di acquisto e di alienazione, detenuti dalle persone parRS 951.31
-
-7
-
-954.193
-
-Ordinanza sulle borse – CFB
-
-tecipanti e dei diritti di voto ad essi vincolati. Se la partecipazione scende al
+diritti di conversione, di acquisto e di alienazione, detenuti dalle persone partecipanti e dei diritti di voto ad essi vincolati. Se la partecipazione scende al
 di sotto del 5 per cento è possibile limitare la dichiarazione a questa circostanza senza indicare la quota dei diritti di voto;
+
 b.
 
 momento (data) dell’acquisto, dell’alienazione o dell’intesa, con il quale si è
@@ -567,6 +574,13 @@ borsistiche.
 2 Per l’osservanza dei termini è determinante il momento della trasmissione della
 
 dichiarazione ai media elettronici.
+
+8
+
+954.193
+
+Credito
+
 Art. 20
 
 Deroghe e agevolazioni
@@ -575,13 +589,6 @@ Deroghe e agevolazioni
 1 Per ragioni importanti possono essere concesse deroghe e agevolazioni riguardo
 
 all’obbligo di dichiarazione e di pubblicazione, segnatamente se le transazioni
-
-8
-
-954.193
-
-Credito
-
 a.
 
 sono a breve scadenza;
@@ -647,17 +654,16 @@ entro un termine di cinque giorni di borsa.
 
 termine di cinque giorni di borsa all’organo per la pubblicità. L’organo per la pubblicità può prorogare tale termine. Gli atti devono essere trasmessi alla Commissione
 delle banche.
-7 Per i compiti da svolgere su incarico della Commissione delle banche nell’ambito
-
-della trattazione delle richieste, le borse possono chiedere un adeguato indennizzo,
-che deve essere approvato dalla Commissione delle banche.
-
 9
 
 954.193
 
 Ordinanza sulle borse – CFB
 
+7 Per i compiti da svolgere su incarico della Commissione delle banche nell’ambito
+
+della trattazione delle richieste, le borse possono chiedere un adeguato indennizzo,
+che deve essere approvato dalla Commissione delle banche.
 8 Se una società omette una pubblicazione senza aver presentato la relativa richiesta
 di deroga, la borsa può immediatamente predisporre la pubblicazione delle informazioni prescritte dalla legge.
 
@@ -704,7 +710,6 @@ Operazioni effettuate d’intesa e gruppi organizzati
 
 L’articolo 15 capoversi 1 e 2 è applicabile per analogia all’acquirente di partecipazioni della società mirata soggette all’obbligo di presentare un’offerta che agisce
 d’intesa o come gruppo organizzato in vista del controllo della società mirata.
-
 10
 
 954.193
@@ -769,16 +774,15 @@ sull’esistenza dell’obbligo di presentare un’offerta.
 
 salvi importanti motivi, l’offerta obbligatoria deve essere incondizionata;
 importanti motivi sono in particolare dati se:
+a.
+
+per l’acquisto è necessaria un’autorizzazione dell’autorità;
 
 11
 
 954.193
 
 Ordinanza sulle borse – CFB
-
-a.
-
-per l’acquisto è necessaria un’autorizzazione dell’autorità;
 
 b.
 
@@ -831,9 +835,6 @@ essere esonerato dall’obbligo di presentare un’offerta.
 2 Altri casi giustificati secondo l’articolo 32 capoverso 2 della legge possono in par-
 
 ticolare risultare se:
-
-12
-
 a.
 
 l’acquirente non può controllare la società mirata, poiché un’altra persona o
@@ -850,16 +851,18 @@ correlazione con l’articolo 9 capoverso 3 lettera c, tale acquisto non rientra
 negli scopi principali della transazione e gli interessi degli azionisti della
 società mirata sono salvaguardati.
 
-954.193
-
-Credito
-
 3 La concessione di deroghe può essere vincolata a condizioni; in particolare, all’ac-
 
 quirente possono essere imposti obblighi per il futuro. Le condizioni passano a un
 successore di diritto che acquista una partecipazione di almeno il 331/3 per cento, se
+12
+
+954.193
+
+Credito
+
 egli è esonerato dall’obbligo di presentare un’offerta ai sensi dell’articolo 32 capoverso 3 della legge.
-4 ...4
+4 ...6
 
 Art. 35
 
@@ -875,27 +878,21 @@ alla Commissione delle offerte pubbliche di acquisto.
 Commissione delle offerte pubbliche d’acquisto invita la società mirata a
 esprimere un parere e formula una raccomandazione motivata. La raccomandazione
 deve essere comunicata al richiedente, alle parti partecipanti e alla Commissione
-delle banche.5
+delle banche.7
 
 2bis Se la Commissione delle offerte pubbliche d’acquisto constata che non sussiste
 
 l’obbligo di presentare un’offerta o che deve essere concessa una deroga particolare,
 la società mirata deve pubblicare il suo parere riportandovi il testo dell’articolo 35
-capoverso 2quater. L’articolo 29 capoverso 1 della legge si applica per analogia.6
+capoverso 2quater. L’articolo 29 capoverso 1 della legge si applica per analogia.8
 2ter La constatazione della Commissione delle offerte pubbliche d’acquisto, che non
 sussiste obbligo di presentare un’offerta o che deve essere concessa una deroga
-particolare, è pubblicata nel FUSC.7
+particolare, è pubblicata nel FUSC.9
 2quater I detentori di una partecipazione nella società mirata possono, entro il termine
 di dieci giorni di borsa, chiedere una decisione impugnabile alla Commissione delle
 banche. Il termine decorre dal primo giorno di borsa che segue la pubblicazione nel
-FUSC.8
+FUSC.10
 3 La Commissione delle banche emana una decisione, se:
-
-4
-5
-6
-7
-8
 
 a.
 
@@ -909,6 +906,16 @@ c.
 
 la Commissione delle offerte pubbliche di acquisto le chiede di emanare una
 decisione.
+
+4 Se vuole statuire essa stessa in una causa, la Commissione delle banche lo dichiara
+
+entro un termine di:
+
+6
+7
+8
+9
+10
 
 Abrogato dal n. I dell’O della CFB del 29 giu. 2005, con effetto dal 1° gen. 2006
 (RU 2005 5671).
@@ -927,9 +934,6 @@ Introdotto dal n. I dell’O della CFB del 29 giu. 2005, in vigore dal 1° gen. 
 
 Ordinanza sulle borse – CFB
 
-4 Se vuole statuire essa stessa in una causa, la Commissione delle banche lo dichiara
-
-entro un termine di:
 a.
 
 dieci giorni di borsa dopo la pubblicazione nel FUSC nel caso di una raccomandazione sulla concessione di una deroga particolare o sull’esistenza
@@ -937,7 +941,7 @@ dell’obbligo di presentare un’offerta;
 
 b.
 
-cinque giorni di borsa in tutti gli altri casi.9
+cinque giorni di borsa in tutti gli altri casi.11
 
 5 Il richiedente deve motivare il rifiuto di una raccomandazione per scritto entro un
 
@@ -967,33 +971,49 @@ Corso in borsa
 1 Il prezzo offerto per ogni categoria di titoli di partecipazione della società mirata
 
 deve corrispondere almeno al corso in borsa.
-2 Il corso in borsa secondo l’articolo 32 capoverso 4 della legge corrisponde al corso
+2 Il corso in borsa secondo l’articolo 32 capoverso 4 LBVM corrisponde al corso
 
-medio dei corsi d’apertura determinati durante gli ultimi trenta giorni di borsa prima
-della pubblicazione dell’offerta a una borsa svizzera.
+medio, calcolato in funzione della ponderazione dei volumi, delle transazioni in
+borsa degli ultimi 60 giorni di borsa prima della pubblicazione dell’offerta, rispettivamente dell’annuncio preliminare.12
 3 Il corso in borsa va rettificato in caso di circostanze speciali occorse durante questo
 
-periodo, come ad esempio la ripartizione dei dividendi o le transazioni di capitale.
-Art. 38
+periodo che influenzano considerevolmente il corso, come ad esempio la ripartizione
+dei dividendi o le transazioni di capitale. Un organo di controllo (art. 25 LBVM)
+conferma in un rapporto l’adeguatezza delle rettifiche e indica le basi del calcolo.13
+4 Se i titoli di partecipazione quotati non sono liquidi prima della pubblicazione
 
-Prezzo dell’acquisto anteriore
-(art. 32 cpv. 4, 5 e 6 LBVM)
+dell’offerta, rispettivamente dell’annuncio preliminare, un organo di controllo
 
-1 Il prezzo dell’acquisto anteriore corrisponde al prezzo più elevato pagato dall’ac-
-
-quirente per titoli di partecipazione della società mirata nel corso degli ultimi dodici
-mesi prima della pubblicazione dell’offerta.
-
-9
+11
+12
+13
 
 14
 
 Nuovo testo giusta n. I dell’O della CFB del 29 giu. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5671).
+Nuovo testo giusta il n. I dell'O della CFB del 23 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2953).
+Nuovo testo giusta il n. I dell'O della CFB del 23 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2953).
 
 954.193
 
 Credito
+
+(art. 25 LBVM) procederà alla loro valutazione. L’organo di controllo indica nel suo
+rapporto i metodi e le basi del calcolo.14
+Art. 38
+
+Prezzo dell’acquisto anteriore
+(art. 32 cpv. 4, 5 e 6 LBVM)
+
+1 Il
+
+prezzo dell’acquisto anteriore corrisponde al prezzo più elevato pagato
+dall’acquirente per titoli di partecipazione della società mirata nel corso degli ultimi
+dodici mesi prima della pubblicazione dell’offerta, rispettivamente dell’annuncio
+preliminare.15
 
 2 Il prezzo deve essere determinato separatamente per ogni categoria di titoli di par-
 
@@ -1003,12 +1023,9 @@ prezzo più elevato pagato per un titolo di partecipazione rispetto al valore no
 
 contanti, anche altre prestazioni importanti dell’acquirente o dell’alienante, come ad
 esempio la concessione di garanzie o prestazioni in natura, il prezzo minimo può essere aumentato o diminuito dell’importo corrispondente a queste altre prestazioni.
-4 L’aumento
+4 Un organo di controllo (art. 25 LBVM) conferma nel suo rapporto l’adeguatezza
 
-o la diminuzione deve essere giudicato da un organo di controllo
-(art. 25 LBVM), che redige un rapporto e lo sottopone alla Commissione delle
-offerte pubbliche di acquisto almeno una settimana prima della pubblicazione
-dell’offerta.
+dell’aumento o della diminuzione ai sensi del capoverso 3 ed espone il suo calcolo.16
 Art. 39
 
 Pagamento del prezzo offerto
@@ -1027,6 +1044,24 @@ Acquisto anteriore mediante permuta di titoli di partecipazione
 
 l’offerente può offrire la stessa permuta con una diminuzione del rapporto di permuta del 25 per cento al massimo, anche se il valore dei titoli corrispondenti della
 società mirata è nel frattempo diminuito. Al momento della pubblicazione dell’offerta il valore dei titoli di partecipazione offerti in permuta deve tuttavia corrispondere almeno al corso in borsa dei titoli di partecipazione domandati.
+
+14
+15
+16
+
+Introdotto dal n. I dell'O della CFB del 23 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2953).
+Nuovo testo giusta il n. I dell'O della CFB del 23 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2953).
+Nuovo testo giusta il n. I dell'O della CFB del 23 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2953).
+
+15
+
+954.193
+
+Ordinanza sulle borse – CFB
+
 2 In caso di offerta contro pagamento in contanti, i titoli di partecipazione della
 
 società mirata acquistati mediante permuta in occasione dell’acquisto anteriore
@@ -1040,13 +1075,7 @@ Acquisto anteriore indiretto
 Se l’acquisto anteriore è avvenuto indirettamente ai sensi dell’articolo 26 in correlazione con l’articolo 9 capoverso 3 lettera c, l’offerente deve pubblicare nel prospetto
 dell’offerta la quota del prezzo pagato concernente l’acquisto dei titoli di partecipazione della società mirata; la valutazione di questa quota deve essere esaminata da
 un organo di controllo.
-
-15
-
-954.193
 Art. 42
-
-Ordinanza sulle borse – CFB
 
 Valutazione dei titoli di partecipazione
 (art. 32 cpv. 4, 5 e 6 LBVM)
@@ -1072,7 +1101,7 @@ Art. 44
 
 Diritto previgente: abrogazione
 
-L’ordinanza CFB del 21 ottobre 199610 sulle borse è abrogata.
+L’ordinanza CFB del 21 ottobre 199617 sulle borse è abrogata.
 Art. 45
 
 Pubblicità delle partecipazioni
@@ -1083,6 +1112,17 @@ Pubblicità delle partecipazioni
 sone che, all’entrata in vigore della legge, direttamente, indirettamente, d’intesa o
 come gruppi organizzati dispongono di una partecipazione di almeno il 5 per cento
 dei diritti di voto di una società quotata almeno parzialmente in Svizzera.
+
+17
+
+16
+
+[RU 1997 108]
+
+954.193
+
+Credito
+
 2 L’alienazione di titoli di partecipazione acquistati prima dell’entrata in vigore della
 
 legge non è soggetta, durante il termine transitorio dell’articolo 51 della legge,
@@ -1097,17 +1137,6 @@ secondo il capoverso 2 in correlazione con l’articolo 51 della legge.
 
 gruppo organizzato durante il termine transitorio non originano l’obbligo di dichiarazione, a meno che non venga mutata in modo essenziale la natura dell’intesa o del
 gruppo.
-
-10
-
-16
-
-[RU 1997 108]
-
-954.193
-
-Credito
-
 Art. 46
 
 Contenuto della dichiarazione secondo l’articolo 51 della legge
