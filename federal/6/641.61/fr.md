@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin)"
 short: "Limpmin"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20070501-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’imposition des huiles minérales
 641.61
 
 (Limpmin)
-du 21 juin 1996 (Etat le 1er mai 2007)
+du 21 juin 1996 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 36ter, al. 2, et 41ter, al. 1 et 4, let. a, de la constitution1,
@@ -519,7 +519,8 @@ un délai de 30 jours à compter de la date d’exigibilité de l’impôt, l’
 
 2 La surtaxe sur les huiles minérales est remboursée lorsque le carburant a été utilisé
 
-dans l’agriculture, la sylviculture ou la pêche professionnelle.
+dans l’agriculture, la sylviculture, l’extraction de pierre de taille naturelle ou la
+pêche professionnelle.5
 3 Le Département fédéral des finances peut autoriser le remboursement de l’impôt
 
 lorsque la preuve de la nécessité économique est fournie et que la marchandise a été
@@ -543,6 +544,18 @@ même temps que la déclaration en douane, une déclaration fiscale.
 2 Quiconque est habilité à remettre périodiquement la déclaration fiscale peut décla-
 
 rer provisoirement les marchandises importées. Il doit fournir des sûretés pour l’impôt et les autres redevances.
+
+5
+
+Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le
+1er juillet 2007 (RO 2007 2693 2694; FF 2006 2383 2403).
+
+7
+
+641.61
+
+Impôts
+
 Art. 20
 
 Déclaration fiscale périodique
@@ -552,12 +565,6 @@ Déclaration fiscale périodique
 déclaration fiscale périodique et les entrepositaires agréés remettent périodiquement
 une déclaration fiscale définitive.
 2 Le Conseil fédéral fixe les délais de remise de la déclaration fiscale périodique.
-
-7
-
-641.61
-
-Impôts
 
 Art. 21
 
@@ -599,7 +606,7 @@ si le recouvrement de l’impôt paraît compromis pour d’autres motifs.
 2 La décision de réquisition de sûretés est immédiatement exécutoire. Elle est répu-
 
 tée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889
-sur la poursuite pour dettes et la faillite5; l’opposition à l’ordonnance de séquestre
+sur la poursuite pour dettes et la faillite6; l’opposition à l’ordonnance de séquestre
 est exclue.
 Art. 24
 
@@ -612,7 +619,18 @@ montant manquant dans le délai d’un an à compter de la notification de la d�
 2 Si un contrôle officiel de la taxation révèle, dans le délai d’une année, qu’un impôt
 
 a été perçu à tort, l’autorité fiscale rembourse d’office le montant payé en trop.
+
+6
+
+8
+
+RS 281.1
+
+Imposition des huiles minérales – LF
+
 Art. 25
+
+641.61
 
 Prescription de la créance fiscale
 
@@ -623,18 +641,9 @@ durant laquelle elle a pris naissance.
 
 a.
 
-5
-
-8
-
 par la reconnaissance de la créance fiscale par la personne assujettie à l’impôt;
-RS 281.1
-
-Imposition des huiles minérales – LF
 
 b.
-
-641.61
 
 par tout acte officiel faisant valoir la créance fiscale et communiqué à la personne assujettie à l’impôt.
 
@@ -698,6 +707,12 @@ consommation propre.
 matière d’équipement et d’exploitation; l’autorité fiscale délivre l’autorisation.
 4 L’autorisation est retirée:
 
+9
+
+641.61
+
+Impôts
+
 a.
 
 si les conditions d’octroi de l’autorisation ne sont plus remplies, ou
@@ -710,13 +725,6 @@ en vertu de la présente loi.
 5 Le Conseil fédéral peut édicter des prescriptions spéciales pour les marchandises
 
 faisant l’objet de réserves obligatoires.
-
-9
-
-641.61
-
-Impôts
-
 Art. 29
 
 Surveillance
@@ -766,7 +774,13 @@ lorsque l’exportation de la marchandise a été attestée par la douane.
 
 ses non imposées.
 
+10
+
+Imposition des huiles minérales – LF
+
 Section 7
+
+641.61
 
 Statistique
 
@@ -778,10 +792,6 @@ ses à la présente loi.
 
 l’établissement de statistiques. Le Conseil fédéral fixe les modalités d’application.
 
-10
-
-Imposition des huiles minérales – LF
-
 Section 8
 
 Voies de droit
@@ -790,15 +800,13 @@ Art. 34
 
 Réclamation
 
-641.61
-
 1 Les décisions rendues en première instance par la Direction générale des douanes
 
 peuvent faire l’objet d’une réclamation dans un délai de 30 jours. Font exception les
 décisions de réquisition de sûretés.
 2 Les dispositions de la procédure de recours (art. 51 ss de la LF du 20 déc. 1968 sur
 
-la procédure administrative6) sont applicables par analogie à la procédure de réclamation.
+la procédure administrative7) sont applicables par analogie à la procédure de réclamation.
 Art. 35
 
 Recours auprès des directions d’arrondissement et de la Direction
@@ -810,31 +818,17 @@ un délai de 30 jours, auprès de la direction d’arrondissement.
 2 Les décisions rendues en première instance par les directions d’arrondissement
 
 peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction
-générale des douanes.7
-Art. 368
+générale des douanes.8
+Art. 369
 Art. 37
 
 Recours contre des décisions de réquisition de sûretés
 
-1 ...9
+1 ...10
 2 Les recours contre des décisions de réquisition de sûretés n’ont pas d’effet suspen-
 
 sif.
 
-Section 9
-
-Dispositions pénales10
-
-Art. 38
-
-Mise en péril ou soustraction de l’impôt
-
-1 Quiconque aura intentionnellement ou par négligence soustrait l’impôt, l’aura mis
-
-en péril, se sera procuré ou aura procuré à un tiers, ou aura tenté de le faire, un
-avantage fiscal illicite, sera puni d’une amende pouvant aller jusqu’au quintuple de
-
-6
 7
 8
 9
@@ -847,9 +841,6 @@ Abrogé par le ch. 55 de l’annexe à la loi du 17 juin 2005 sur le Tribunal ad
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Abrogé par le ch. 55 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
 
 11
 
@@ -857,8 +848,20 @@ de la LF du 13 déc. 2002 (RO 2006 3459).
 
 Impôts
 
+Section 9
+
+Dispositions pénales11
+
+Art. 38
+
+Mise en péril ou soustraction de l’impôt
+
+1 Quiconque aura intentionnellement ou par négligence soustrait l’impôt, l’aura mis
+
+en péril, se sera procuré ou aura procuré à un tiers, ou aura tenté de le faire, un
+avantage fiscal illicite, sera puni d’une amende pouvant aller jusqu’au quintuple de
 l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des
-art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif11 est
+art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif12 est
 réservée.
 2 En cas de circonstances aggravantes, le maximum de l’amende est augmenté de
 
@@ -896,7 +899,23 @@ Quiconque aura omis, intentionnellement ou par négligence, de tenir la comptabi
 prescrite à l’art. 31 ou ne l’aura tenue qu’imparfaitement, ou aura omis totalement
 ou partiellement de faire périodiquement rapport à l’autorité fiscale, sera puni de
 l’amende jusqu’à 10 000 francs.
+
+11
+
+12
+
+12
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+RS 313.0
+
+Imposition des huiles minérales – LF
+
 Art. 41
+
+641.61
 
 Inobservation des prescriptions d’ordre
 
@@ -906,7 +925,7 @@ prescriptions ou une décision individuelle faisant référence à la sanction p
 selon le présent article, sera puni de l’amende jusqu’à 2000 francs.
 Art. 42
 
-Relation avec la loi fédérale sur le droit pénal administratif12
+Relation avec la loi fédérale sur le droit pénal administratif13
 
 1 Les
 
@@ -916,19 +935,7 @@ infractions sont poursuivies et jugées conformément à la loi fédérale du
 2 L’autorité compétente pour poursuivre et juger est l’Administration fédérale des
 
 douanes.
-11
-12
-
-12
-
-RS 313.0
-RS 313.0
-
-Imposition des huiles minérales – LF
-
-641.61
-
-Art. 4313
+Art. 4314
 
 Section 10
 
@@ -962,7 +969,20 @@ l’entrée en vigueur de la présente loi pour des marchandises se trouvant dan
 entrepôt agréé le jour de l’entrée en vigueur, sont remboursées sur requête à adresser
 à l’autorité fiscale dans un délai de 30 jours à compter de l’entrée en vigueur de la
 présente loi.
+
+13
+14
+
+RS 313.0
+Abrogé par le ch. 9 de l’annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
+1er mai 2007 (RS 631.0).
+
+13
+
+641.61
 Art. 47
+
+Impôts
 
 Huile de chauffage
 
@@ -981,18 +1001,7 @@ douanier leur restent applicables.
 
 consommateurs assujettis au revers en vertu du droit douanier, dans la mesure où ces
 derniers s’engagent à utiliser eux-mêmes la marchandise aux fins de combustion.
-
-13
-
-Abrogé par le ch. 9 de l'annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
-1er mai 2007 (RS 631.0).
-
-13
-
-641.61
 Art. 48
-
-Impôts
 
 Remboursements
 
@@ -1008,9 +1017,9 @@ Art. 49
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199714
+Date de l’entrée en vigueur: 1er janvier 199715
 
-14
+15
 
 14
 
@@ -1019,7 +1028,7 @@ ACF du 20 nov. 1996 (RO 1996 3383)
 Imposition des huiles minérales – LF
 
 641.61
-Annexe 115
+Annexe 116
 (art. 12, al. 1)
 
 Tarif de l’impôt sur les huiles minérales
@@ -1053,7 +1062,7 @@ Fr.
 2709.
 2710.
 
-15
+16
 
 0010
 0090
@@ -1624,20 +1633,20 @@ Annexe 2
 
 Modification du droit en vigueur
 1. La loi fédérale du 8 octobre 1982 sur l’approvisionnement
-économique du pays16 est modifiée comme suit:
+économique du pays17 est modifiée comme suit:
 Art. 57, al. 3
 ...
 
-2. La loi du 1er octobre 1925 sur les douanes17 est modifiée comme suit:
+2. La loi du 1er octobre 1925 sur les douanes18 est modifiée comme suit:
 Art. 42, al. 3
 Abrogé
 
-3. L’annexe à la loi du 9 octobre 1986 sur le tarif des douanes18 (LTaD)
+3. L’annexe à la loi du 9 octobre 1986 sur le tarif des douanes19 (LTaD)
 est modifiée comme suit:
 ...
 
 4. L’arrêté fédéral du 22 mars 1985 concernant la différenciation
-des droits de douane sur les carburants19 est modifié comme suit:
+des droits de douane sur les carburants20 est modifié comme suit:
 Titre
 ...
 Art. 2
@@ -1645,17 +1654,17 @@ Art. 2
 Art. 4, al. 3
 ...
 
-16
 17
-
 18
+
 19
+20
 
 RS 531. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
 1980 1793, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1997 2465 appendice ch. 13,
-2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006
-2197annexe ch. 50. RO 2007 1411 art. 131 al. 1].
+2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1,
+2006 2197annexe ch. 50. RO 2007 1411 art. 131 al. 1].
 RS 632.10 annexe. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [RO 1985 829, 1987 2325. RO 1999 2498 ch. II let. a]
 
@@ -1666,7 +1675,7 @@ RS 632.10 annexe. La modification mentionnée ci-dessous est insérée dans ladi
 Impôts
 
 5. La loi du 22 mars 1985 concernant l’utilisation du produit des droits
-d’entrée sur les carburants20 est modifiée comme suit:
+d’entrée sur les carburants21 est modifiée comme suit:
 Titre
 ...
 Art. 1 et 2
@@ -1676,7 +1685,7 @@ Titre précédant l’art. 3 et art. 3, art. 4, al. 1 et 5, art. 5
 ...
 
 6. La loi fédérale du 7 octobre 1983 sur la protection
-de l’environnement21 est modifiée comme suit:
+de l’environnement22 est modifiée comme suit:
 Art. 35b, al. 1
 ...
 Art. 35c, al. 1, 3 et 3bis
@@ -1684,9 +1693,9 @@ Art. 35c, al. 1, 3 et 3bis
 Art. 61a, al. 4
 ...
 
-20
-
 21
+
+22
 
 22
 

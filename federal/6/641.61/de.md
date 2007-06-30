@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG)"
 short: "MinöStG"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20070501-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Mineralölsteuergesetz
 641.61
 
 (MinöStG)
-vom 21. Juni 1996 (Stand am 1. Mai 2007)
+vom 21. Juni 1996 (Stand am 1. Juli 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 36ter Absatz 2 sowie 41ter Absatz 1 und 4 Buchstabe a
@@ -141,7 +141,9 @@ b.
 
 c.
 
-«zugelassener Lagerinhaber»: wer eine Bewilligung der Steuerbehörde besitzt, unversteuerte Waren in einem zugelassenen Lager zu bearbeiten, zu gewinnen, zu erzeugen oder zu lagern.
+«zugelassener Lagerinhaber»: wer eine Bewilligung der Steuerbehörde
+besitzt, unversteuerte Waren in einem zugelassenen Lager zu bearbeiten, zu
+gewinnen, zu erzeugen oder zu lagern.
 
 Art. 3
 
@@ -497,7 +499,8 @@ einen Rückerstattungsantrag stellt.
 
 2 Der Mineralölsteuerzuschlag wird rückerstattet, wenn der Treibstoff für die Land-
 
-oder Forstwirtschaft oder für die Berufsfischerei verwendet worden ist.
+oder Forstwirtschaft, den Naturwerkstein-Abbau oder die Berufsfischerei verwendet
+worden ist.5
 3 Das Eidgenössische Finanzdepartement kann die Rückerstattung der Steuer zulas-
 
 sen, wenn dafür eine wirtschaftliche Notwendigkeit nachgewiesen wird und die Ware
@@ -514,7 +517,7 @@ Steueranmeldung
 
 1 Wer Waren nach diesem Gesetz einführt, muss gleichzeitig mit der Zollanmeldung
 
-eine Steueranmeldung abgeben.5
+eine Steueranmeldung abgeben.6
 2 Personen, die zur periodischen Steueranmeldung berechtigt sind, können die ein-
 
 geführten Waren provisorisch anmelden. Sie müssen für die Steuer und die anderen
@@ -538,10 +541,11 @@ Steuerveranlagung
 1 Bei periodischer Steueranmeldung wird der Steuerbetrag aufgrund der definitiven
 
 Steueranmeldung erhoben.
-2 In den anderen Fällen setzt die Steuerbehörde den Steuerbetrag fest.
-
 5
+6
 
+Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2693
+2694; BBl 2006 2427 2449).
 Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit
 1. Mai 2007 (SR 631.0).
 
@@ -551,6 +555,7 @@ Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft sei
 
 Steuern
 
+2 In den anderen Fällen setzt die Steuerbehörde den Steuerbetrag fest.
 3 Die Steueranmeldung ist für die Person, die sie ausgestellt hat, als Grundlage für die
 
 Festsetzung des Steuerbetrages verbindlich. Das Ergebnis einer amtlichen Prüfung
@@ -585,7 +590,7 @@ wenn der Steueranspruch aus anderen Gründen als gefährdet erscheint.
 2 Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im
 
 Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs vom
-11. April 18896; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
+11. April 18897; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
 Art. 24
 
 Nachforderung und Rückzahlung der Steuer
@@ -616,8 +621,7 @@ b.
 durch jede Amtshandlung, mit der die Steuerforderung bei der steuerpflichtigen Person geltend gemacht wird.
 
 3 Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
-
-6
+7
 
 8
 
@@ -780,7 +784,7 @@ Sicherstellung.
 2 Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Ver-
 
 waltungsbeschwerdeverfahren (Art. 51 ff. Verwaltungsverfahrensgesetz vom
-20. Dez. 19687).
+20. Dez. 19688).
 Art. 35
 
 Beschwerde an die Zollkreisdirektionen und
@@ -788,25 +792,25 @@ an die Oberzolldirektion
 
 1 Gegen Verfügungen der Zollstellen kann innerhalb von 30 Tagen Beschwerde bei
 
-der Zollkreisdirektion erhoben werden.8
+der Zollkreisdirektion erhoben werden.9
 2 Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von
 
-30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.9
-Art. 3610
+30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.10
+Art. 3611
 Art. 37
 
 Beschwerde gegen Sicherstellungsverfügungen
 
-1 ...11
+1 ...12
 2 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
 
 kung.
 
-7
 8
 9
 10
 11
+12
 
 SR 172.021
 Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit
@@ -824,7 +828,7 @@ mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Steuern
 
-9. Abschnitt: Strafbestimmungen12
+9. Abschnitt: Strafbestimmungen13
 Art. 38
 
 Gefährdung oder Hinterziehung der Steuer
@@ -834,10 +838,11 @@ Gefährdung oder Hinterziehung der Steuer
 einer anderen Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder
 zu verschaffen versucht, wird mit Busse bis zum Fünffachen der gefährdeten oder
 hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben
-die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197413.
+die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197414.
 2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die
 
-Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende Umstände gelten:
+Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende
+Umstände gelten:
 a.
 
 die Anwerbung mehrerer Personen für eine Widerhandlung;
@@ -875,9 +880,9 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder eines Au
 unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie gerichteten
 Einzelverfügung zuwiderhandelt, wird mit Busse bis zu 2000 Franken bestraft.
 
-12
-
 13
+
+14
 
 12
 
@@ -892,14 +897,14 @@ Art. 42
 
 641.61
 
-Verhältnis zum Verwaltungsstrafrechtsgesetz14
+Verhältnis zum Verwaltungsstrafrechtsgesetz15
 
 1 Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März
 
 1974 verfolgt und beurteilt.
 2 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
 
-Art. 4315
+Art. 4316
 
 10. Abschnitt: Übergangsbestimmungen
 Art. 44
@@ -938,8 +943,8 @@ zwecken verzollt worden sind und die nicht vorschriftsgemäss gefärbt und geken
 für Dieselöl am Tag des Inkrafttretens dieses Gesetzes bezahlen, ausgenommen für
 Heizöl mittel und Heizöl schwer.
 
-14
 15
+16
 
 SR 313.0
 Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit
@@ -971,9 +976,9 @@ Art. 49
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199716
+Datum des Inkrafttretens: 1. Januar 199717
 
-16
+17
 
 14
 
@@ -983,11 +988,11 @@ BRB vom 20. Nov. 1996 (AS 1996 3383).
 
 Mineralölsteuergesetz
 
-Anhang 117
+Anhang 118
 (Art. 12 Abs. 1)
 
 Mineralölsteuertarif
-Zolltarifnummer18
+Zolltarifnummer19
 
 Warenbezeichnung
 
@@ -1016,8 +1021,8 @@ bei 15 °C
 2709.
 2710.
 
-17
 18
+19
 
 0010
 0090
@@ -1539,20 +1544,20 @@ Steuern
 Anhang 2
 
 Änderung bisherigen Rechts
-1. Das Bundesgesetz vom 8. Oktober 198219 über die wirtschaftliche
+1. Das Bundesgesetz vom 8. Oktober 198220 über die wirtschaftliche
 Landesversorgung wird wie folgt geändert:
 Art. 57 Abs. 3
 ...
 
-2. Das Zollgesetz vom 1. Oktober 192520 wird wie folgt geändert:
+2. Das Zollgesetz vom 1. Oktober 192521 wird wie folgt geändert:
 Art. 42 Abs. 3
 Aufgehoben
 
-3. Der Anhang zum Zolltarifgesetz vom 9. Oktober 198621 (ZTG)
+3. Der Anhang zum Zolltarifgesetz vom 9. Oktober 198622 (ZTG)
 wird wie folgt geändert:
 ...
 
-4. Der Bundesbeschluss vom 22. März 198522 über die Differenzierung
+4. Der Bundesbeschluss vom 22. März 198523 über die Differenzierung
 des Treibstoffzolles wird wie folgt geändert:
 Titel
 ...
@@ -1560,11 +1565,11 @@ Art. 2
 ...
 Art. 4 Abs. 3
 ...
-19
 20
-
 21
+
 22
+23
 
 20
 
@@ -1581,7 +1586,7 @@ Mineralölsteuergesetz
 
 641.61
 
-5. Das Treibstoffzollgesetz vom 22. März 198523 wird wie folgt geändert:
+5. Das Treibstoffzollgesetz vom 22. März 198524 wird wie folgt geändert:
 Titel
 ...
 Art. 1 und 2
@@ -1591,7 +1596,7 @@ Gliederungstitel vor Art. 3 und Art. 3, Art. 4 Abs. 1 und 5, Art. 5:
 Der Ausdruck «Treibstoffzölle» wird unter grammatikalischer Anpassung der
 betreffenden Textstellen durch «...» ersetzt.
 
-6. Das Umweltschutzgesetz vom 7. Oktober 198324 wird wie folgt
+6. Das Umweltschutzgesetz vom 7. Oktober 198325 wird wie folgt
 geändert:
 Art. 35b Abs. 1
 ...
@@ -1600,8 +1605,8 @@ Art. 35c Abs. 1, 3 und 3bis
 Art. 61a Abs. 4
 ...
 
-23
 24
+25
 
 SR 725.116.2. Heute: BG über die Verwendung der zweckgebundenen Mineralölsteuer.
 Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
