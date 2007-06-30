@@ -1,80 +1,50 @@
 ---
 jurisdiction: "ZH"
 number: "935.311"
-title: "Verordnung über die Einführung des eidgenössischen Reisendengewerberechts"
+title: "Märkte- und Reisendengewerbeverordnung"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/124428/de"
+version: "2007-07-01"
+source: "https://zh.odat.ch/cc/935.311-057.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22348"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-V – Einführung des eidgenössischen Reisendengewerberechts
+Märkte- und Reisendengewerbeverordnung
 
-935.311
+(vom 30. Mai 2007)[^1]
 
-Verordnung
-über die Einführung des eidgenössischen
-Reisendengewerberechts
-(vom 11. Dezember 2002)1
-Der Regierungsrat beschliesst:
-§ 1. Kantonale Behörde gemäss Bundesgesetz über das Gewerbe Kantonale
-der Reisenden vom 23. März 20014 und Verordnung vom 4. September Behörde
-2002 über das Gewerbe der Reisenden5 ist die Sicherheitsdirektion6.
-§ 2. Öffentliche Sammlungen mit gemeinnützigem oder wohltäti- Öffentliche
-gem Zweck bedürfen einer Bewilligung der Gemeinde, auf deren Sammlungen
-Gebiet die Sammlung durchgeführt wird.
-§ 3. 1 Die Geltungsdauer der Bewilligung für ausländische Rei- Geltungsdauer
-sende mit Aufenthalt oder Wohnsitz in einem Staat der Europäischen der Bewilligung
-Union (EU) oder der Europäischen Freihandelszone (EFTA) wird auf
-die Dauer ihres ausländerrechtlichen Anwesenheitsrechts, längstens
-aber auf ein Jahr, beschränkt.
-2 Die Geltungsdauer der Bewilligung für ausländische Reisende
-mit Aufenthalt oder Wohnsitz ausserhalb der EU oder der EFTA wird
-auf längstens drei Monate beschränkt.
-§ 4. Bei Bewilligungen für Reisende mit einer Geltungsdauer von Gebühren
-weniger als fünf Jahren wird die Gebühr gemäss Art. 28 Abs. 1 lit. a der
-Verordnung vom 4. September 2002 über das Gewerbe der Reisenden5
-wie folgt reduziert
-a. bei einer Geltungsdauer von bis zu einem Jahr auf Fr. 100,
-b. bei einer Geltungsdauer von bis zu drei Monaten auf Fr. 50.
-§ 5. 1 Ausgenommen vom Verbot des Reisendengewerbes gemäss Ausübungs§ 23 Abs. 2 des Gesetzes über die Märkte und Wandergewerbe vom zeiten
-18. Februar 19793 ist der Verkauf von
-a. Blumen,
-b. Getränken und genussfertigen Speisen,
-c. Waren aller Art in Verbindung mit einem besonderen Anlass.
-2 Zulässig ist die Ausübung von Reisendengewerbe zudem an denjenigen Tagen, an denen gemäss § 5 Abs. 3 des Ruhetags- und Ladenöffnungsgesetzes vom 26. Juni 20002 die Läden offen gehalten werden
-dürfen.
+Der Regierungsrat,
 
-1. 7. 06 - 53
+gestützt auf §§ 4 und 6 Abs. 2 des Gesetzes über die Märkte und das Reisendengewerbe vom 11. April 2005[^2] und Art. 28 Abs. 2 der Verordnung über das Gewerbe der Reisenden vom 4. September 2002[^3],
 
-1
+beschliesst:
 
-935.311
+###### § 1 Kantonale Behörde
 
-V – Einführung des eidgenössischen Reisendengewerberechts
+Zuständige Direktion gemäss § 4 des Gesetzes[^2] ist die Sicherheitsdirektion.
 
-Kontrolle
+###### § 2 Geltungsdauer der Bewilligung
 
-§ 6. Bestehen Anhaltspunkte für die vorschriftswidrige Führung
-eines Reisendengewerbes, können die kontrollierenden Organe die
-Ausweiskarte für Reisende sicherstellen und der Sicherheitsdirektion6
-zur weiteren Veranlassung überweisen.
+Bewilligungen für ausländische Reisende mit Aufenthalt oder Wohnsitz im Ausland gelten längstens ein Jahr.
 
-Inkrafttreten
+###### § 3 Gebühren
 
-§ 7. 1 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-2 Auf denselben Zeitpunkt hin wird die Verordnung zum Marktund Wandergewerbegesetz vom 21. Oktober 1981 aufgehoben.
+Die Gebühr gemäss Art. 28 Abs. 1 lit. a der Verordnung[^3] beträgt für Bewilligungen mit einer Geltungsdauer von weniger als fünf Jahren Fr. 150.
 
-1
+###### § 4 Ausübung an Ruhetagen
 
-OS 57, 357.
-LS 822.4.
-3 LS 935.31.
-4 SR 943.1.
-5 SR 943.11.
-6 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
-seit 1. Mai 2006.
-2
+Ausgenommen vom Verbot gemäss § 6 Abs. 2 des Gesetzes[^2] sind Zirkusvorstellungen und der Verkauf von
 
-2
+- a. Blumen,
+- b. genussfertigen Speisen und Getränken,
+- c. Waren und Dienstleistungen aller Art in Verbindung mit einem besonderen Anlass wie Jahrmarkt, Festanlass, Sportanlass, Ausstellung oder einem behördlich bewilligten Sonntagsverkauf im Sinne von § 5 Abs. 3 des Ruhetags- und Ladenöffnungsgesetzes vom 26. Juni 2000[^4].
+
+###### § 5 Inkrafttreten
+
+Diese Verordnung tritt am 1. Juli 2007 in Kraft.
+
+[^1]: OS 62, 149. Begründung siehe ABl 2007, 998.
+[^2]: LS 935.31.
+[^3]: SR 943.11.
+[^4]: LS 822.4.
