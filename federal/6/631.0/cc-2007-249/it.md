@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Legge del 18 marzo 2005 sulle dogane (LD)"
 short: "LD"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20070501-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulle dogane
 631.0
 
 (LD)
-del 18 marzo 2005 (Stato 1° maggio 2007)
+del 18 marzo 2005 (Stato 1° luglio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 57 capoverso 2, 101, 121 capoverso 1 e 133 della Costituzione
@@ -841,9 +841,10 @@ doganale accettata.
 dell’Amministrazione delle dogane, la persona soggetta all’obbligo di dichiarazione
 può presentare all’ufficio doganale una domanda di modifica dell’imposizione; essa
 deve presentare in pari tempo una dichiarazione doganale rettificata.
-4 L’ufficio doganale accoglie la domanda se la persona soggetta all’obbligo di di-
+4 L’ufficio
 
-chiarazione prova che:
+doganale accoglie la domanda se la persona soggetta all’obbligo di
+dichiarazione prova che:
 a.
 
 la merce è stata erroneamente dichiarata per il regime doganale indicato
@@ -1389,9 +1390,6 @@ Art. 59
 1 Le merci introdotte nel territorio doganale per essere sottoposte al perfezionamento
 
 attivo devono essere dichiarate come sottoposte a tale regime.
-2 Per introdurre merci nel territorio doganale al fine di sottoporle al perfezionamento
-
-attivo è necessaria un’autorizzazione dell’Amministrazione delle dogane. L’autoriz-
 
 19
 
@@ -1399,7 +1397,9 @@ attivo è necessaria un’autorizzazione dell’Amministrazione delle dogane. L�
 
 Ordinamento generale
 
-zazione può essere vincolata a oneri, in particolare limitata quantitativamente e
+2 Per introdurre merci nel territorio doganale al fine di sottoporle al perfezionamento
+
+attivo è necessaria un’autorizzazione dell’Amministrazione delle dogane. L’autorizzazione può essere vincolata a oneri, in particolare limitata quantitativamente e
 nel tempo.
 3 Nel regime del perfezionamento attivo:
 
@@ -1437,6 +1437,8 @@ namento passivo è necessaria un’autorizzazione dell’Amministrazione delle d
 L’autorizzazione può essere vincolata a oneri, in particolare limitata quantitativamente e nel tempo.
 3 Nel regime del perfezionamento passivo:
 
+20
+
 a.
 
 sono determinati i tributi doganali all’esportazione nel regime di restituzione
@@ -1460,17 +1462,15 @@ e.
 
 si applicano i disposti federali di natura non doganale.
 
+631.0
+
+L sulle dogane
+
 4 Se il regime del perfezionamento passivo non è concluso regolarmente, i tributi
 
 doganali all’esportazione diventano esigibili e il diritto alla reimportazione delle
 merci in esenzione parziale o totale dei tributi doganali decade; ciò non si applica se
 è comprovato che le merci perfezionate sono state reimportate nel territorio doganale
-20
-
-631.0
-
-L sulle dogane
-
 entro il termine fissato. La domanda dev’essere presentata entro 60 giorni dalla
 scadenza del termine fissato per questo regime doganale.
 
@@ -2781,7 +2781,7 @@ procaccia altrimenti a sé o a un terzo un profitto doganale indebito.
 
 38
 
-Nuovo testo giusta l'art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale
+Nuovo testo giusta l’art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale
 (RS 173.32).
 RS 313.0
 
@@ -2906,7 +2906,7 @@ dette persone e, in loro vece, condannare l’azienda (art. 7 DPA) al pagamento 
 multa.
 Art. 126
 
-Concorso di disposizioni penali
+Concorso di infrazioni24
 
 1 Se una fattispecie costituisce in pari tempo una frode o una messa in pericolo del
 
@@ -2919,10 +2919,13 @@ infrazione il cui perseguimento incombe all’Amministrazione delle dogane, si a
 aumentata.
 
 23
+24
 
 40
 
 RS 313.0
+Nuovo testo giusta l’art. 44 della L del 6 ott. 2006 sull’imposizione della birra, in vigore
+dal 1° lug. 2007 (RS 641.411).
 
 631.0
 
@@ -2952,13 +2955,13 @@ dogane o di un ordine impartito mediante segnali o tavole è punita con la multa
 a 2000 franchi. L’ordine impartito non deve necessariamente comminare la pena
 prevista nel presente articolo.
 
-3 È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale24.
+3 È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale25.
 
 Art. 128
 
 Azione penale
 
-1 Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA25.
+1 Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA26.
 2 L’Amministrazione delle dogane è l’autorità competente per il perseguimento e il
 
 giudizio.
@@ -2966,7 +2969,7 @@ Art. 129
 
 Prescrizione dell’azione penale
 
-La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA26 si
+La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA27 si
 applica a tutte le infrazioni doganali.
 
 Titolo nono: Disposizioni finali
@@ -2979,21 +2982,21 @@ Art. 131
 
 Abrogazione e modifica del diritto vigente
 
-1 La legge del 1º ottobre 192527 sulle dogane è abrogata.
+1 La legge del 1º ottobre 192528 sulle dogane è abrogata.
 2 La modifica del diritto vigente è disciplinata in allegato.
 
-24
 25
 26
 27
+28
 
 RS 311.0
 RS 313.0
 RS 313.0
-[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
-1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
-2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
-all. n. II 1, 2006 2197 all. n. 50]
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
+1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
+1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41,
+2004 4763 all. n. II 1, 2006 2197 all. n. 50]
 
 41
 
@@ -3013,7 +3016,7 @@ assegnato dallo stesso.
 presente legge rimangono validi per un periodo massimo di due anni.
 3 A contare dall’entrata in vigore della presente legge i depositi doganali a tenore
 
-degli articoli 42 e 46a della legge federale del 1° ottobre 192528 sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di due
+degli articoli 42 e 46a della legge federale del 1° ottobre 192529 sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di due
 anni.
 4 Le fideiussioni doganali esistenti al momento dell’entrata in vigore della presente
 legge rimangono valide; si applica il nuovo diritto.
@@ -3041,10 +3044,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° maggio 200729
+Data dell’entrata in vigore: 1° maggio 200730
 
-28
 29
+30
 
 42
 
@@ -3061,32 +3064,35 @@ Allegato
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
 
-1. Legge federale del 20 dicembre 196830 sulla procedura amministrativa
+1. Legge federale del 20 dicembre 196831 sulla procedura amministrativa
 Art. 3 lett. e
 ...
-Art. 50
+Art. 5032
 ...
 
 ...
 
-2. Codice delle obbligazioni31
+2. Codice delle obbligazioni33
 Disposizioni transitorie del titolo XX
 ...
 
-3. Legge federale del 22 marzo 197432 sul diritto penale amministrativo
+3. Legge federale del 22 marzo 197434 sul diritto penale amministrativo
 Art. 65 cpv. 1
 ...
 
-4. Legge militare del 3 febbraio 199533
+4. Legge militare del 3 febbraio 199535
 Art. 110 cpv. 4
 ...
 
-30
 31
 32
 33
+34
+35
 
 RS 172.021. Le modifiche qui appresso sono inserite nella L menzionata.
+La modifica di questo art. è priva d’oggetto (vedi n. 10 dell’all. della L del 17 giu. 2005
+sul Tribunale amministrativo federale - RS 173.32).
 RS 220. La modifica qui appresso é inserita nel Codice menzionato.
 RS 313.0. La modifica qui appresso é inserita nella L menzionata.
 RS 510.10. La modifica qui appresso é inserita nella L menzionata.
@@ -3097,14 +3103,14 @@ RS 510.10. La modifica qui appresso é inserita nella L menzionata.
 
 Ordinamento generale
 
-5. Legge federale del 13 dicembre 199634 sul materiale bellico
+5. Legge federale del 13 dicembre 199636 sul materiale bellico
 Art. 17 cpv. 2
 ...
 Art. 33 cpv. 1 lett. c
 ...
 
-6. Legge del 20 giugno 199735 sulle armi
-Art. 22a cpv. 236
+6. Legge del 20 giugno 199737 sulle armi
+Art. 22a cpv. 238
 ...
 Art. 23 rubrica e cpv. 1
 ...
@@ -3113,17 +3119,17 @@ Art. 34 cpv. 1 lett. f
 Art. 36 cpv. 2
 ...
 
-7. Legge del 2 settembre 199937 sull’IVA
+7. Legge del 2 settembre 199939 sull’IVA
 Art. 3 cpv. 1 lett. a
 ...
 Art. 19 cpv. 2 n. 3 e 6
 ...
 
-34
-35
 36
-
 37
+38
+
+39
 
 44
 
@@ -3174,7 +3180,7 @@ Abrogato
 
 Ordinamento generale
 
-8. Legge federale del 21 marzo 196938 sull’imposizione del tabacco
+8. Legge federale del 21 marzo 196940 sull’imposizione del tabacco
 Introduzione di un titolo abbreviato e di un’abbreviazione:
 ...
 Art. 4 cpv. 4
@@ -3199,7 +3205,7 @@ Art. 21 cpv. 1 primo periodo
 Art. 24 cpv. 1 lett. a
 ...
 
-38
+40
 
 46
 
@@ -3218,7 +3224,7 @@ Concerne soltanto il testo tedesco.
 Art. 47
 Abrogato
 
-9. Legge del 21 giugno 199639 sull’imposizione degli oli minerali
+9. Legge del 21 giugno 199641 sull’imposizione degli oli minerali
 Art. 19 cpv. 1
 ...
 Art. 35 cpv. 1
@@ -3226,17 +3232,17 @@ Art. 35 cpv. 1
 Art. 43
 Abrogato
 
-10. Legge dell’8 ottobre 199940 sul CO2
+10. Legge dell’8 ottobre 199942 sul CO2
 Art. 8 lett. a
 ...
 
-11. Legge del 19 dicembre 199741 sul traffico pesante
+11. Legge del 19 dicembre 199743 sul traffico pesante
 Art. 14 cpv. 2
 ...
 
-39
-40
 41
+42
+43
 
 RS 641.61. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 641.71. La modifica qui appresso é inserita nella L menzionata.
@@ -3248,15 +3254,15 @@ RS 641.81. La modifica qui appresso é inserita nella L menzionata.
 
 Ordinamento generale
 
-12. Legge del 21 giugno 193242 sull’alcool
+12. Legge del 21 giugno 193244 sull’alcool
 Art. 49 cpv. 2 primo periodo
 ...
 
-13. Legge federale del 21 marzo 200343 sull’energia nucleare
+13. Legge federale del 21 marzo 200345 sull’energia nucleare
 Art. 89 cpv. 1 lett. c
 ...
 
-14. Legge federale del 19 dicembre 195844 sulla circolazione stradale
+14. Legge federale del 19 dicembre 195846 sulla circolazione stradale
 Art. 25 cpv. 2 lett. f
 ...
 Art. 27 cpv. 2
@@ -3266,14 +3272,14 @@ Art. 99 n. 5
 Art. 100 n. 4
 ...
 
-15. Legge del 20 dicembre 195745 sulle ferrovie
+15. Legge del 20 dicembre 195747 sulle ferrovie
 Art. 46
 Abrogato
 
-42
-43
 44
 45
+46
+47
 
 48
 
@@ -3286,36 +3292,36 @@ RS 742.101
 
 L sulle dogane
 
-16. Legge del 3 ottobre 195146 sugli stupefacenti
+16. Legge del 3 ottobre 195148 sugli stupefacenti
 Art. 2 cpv. 2 n. 2
 ...
 
-17. Legge del 15 dicembre 200047 sugli agenti terapeutici
+17. Legge del 15 dicembre 200049 sugli agenti terapeutici
 Art. 18 cpv. 4
 ...
 
-18. Legge del 20 giugno 198648 sulla caccia
+18. Legge del 20 giugno 198650 sulla caccia
 Art. 21 cpv. 2 secondo periodo
 ...
 
-19. Legge del 20 giugno 193349 sul controllo dei metalli preziosi
+19. Legge del 20 giugno 193351 sul controllo dei metalli preziosi
 Art. 20 cpv. 4
 ...
 Art. 22 cpv. 3
 ...
 
-20. Legge federale del 25 giugno 198250 sulle misure economiche
+20. Legge federale del 25 giugno 198252 sulle misure economiche
 esterne
 Art. 3
 ...
 Art. 7 cpv. 5
 ...
 
-46
-47
 48
 49
 50
+51
+52
 
 RS 812.121. La modifica qui appresso é inserita nella L menzionata.
 RS 812.21. La modifica qui appresso é inserita nella L menzionata.
@@ -3329,11 +3335,11 @@ RS 946.201. Le modifiche qui appresso sono inserite nella L menzionata.
 
 Ordinamento generale
 
-21. Legge del 13 dicembre 199651 sul controllo dei beni a duplice impiego
+21. Legge del 13 dicembre 199653 sul controllo dei beni a duplice impiego
 Art. 14 cpv. 1 lett. d
 ...
 
-51
+53
 
 50
 
