@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS)"
 short: "OAE-DDPS"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20070101-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’amministrazione dell’esercito
 510.301.1
 
 (OAE-DDPS)
-del 12 dicembre 1995 (Stato 7 novembre 2006)
+del 12 dicembre 1995 (Stato 1° luglio 2007)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -56,7 +56,7 @@ la truppa comandata ai funerali.4
 RU 1996 388
 1
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Di detta modifica è stato tenuto conto in tutto il presente testo.
 2
 RS 510.301
 3
@@ -85,57 +85,48 @@ Art. 4a
 1 Per tutti i militari che assolvono i seguenti servizi d’istruzione di base per i quadri,
 
 indipendentemente dal grado, il supplemento di soldo giornaliero ammonta a:6
-a.7 5 franchi nelle scuole per aspiranti, nelle scuole sottufficiali per caporali, nei
-corsi di formazione per capicucina, nei corsi di formazione per sottufficiali
-superiori e nei corsi d’istruzione per sergenti capi;
-b.8 10 franchi nelle scuole sottufficiali per sergenti capigruppo, nei corsi di
-formazione tecnica per sergenti maggiori tecnici, nei corsi d’istruzione per
-capisezione della logistica, nelle scuole per aspiranti ufficiali, nei corsi di
-formazione per ufficiali, nei corsi preparatori dei quadri preliminari agli
-stage pratici e negli stage pratici come sottufficiali;
+a.7 5 franchi nelle scuole sottufficiali, nei corsi di formazione per capicucina,
+nei corsi di formazione per sottufficiali superiori e nei corsi d’istruzione per
+sergenti capi;
+b.8 10 franchi nei corsi di formazione tecnica per sergenti maggiori tecnici, nei
+corsi d’istruzione per capisezione della logistica, nei corsi di formazione per
+ufficiali, nei corsi preparatori dei quadri preliminari agli stage pratici e negli
+stage pratici come sottufficiali;
+c.
+
+20 franchi nei corsi preparatori dei quadri preliminari agli stage pratici e
+negli stage pratici come sottufficiali superiori;
+
+d.9 10 franchi nelle scuole ufficiali (compresi i relativi stage pratici) fino al
+venerdì della dodicesima settimana, in seguito 25 franchi;
+e.10 40 franchi nei corsi preparatori dei quadri preliminari ai servizi pratici e nei
+servizi pratici come caporali e sergenti;
+f.11 50 franchi nei corsi preparatori dei quadri preliminari ai servizi pratici e nei
+servizi pratici come aiutanti sottufficiali e tenenti;
+g.
 
 5
 6
 7
 8
 9
+10
+11
 
 2
 
-c.
-
-20 franchi nei corsi preparatori dei quadri preliminari agli stage pratici e
-negli stage pratici come sottufficiali superiori;
-
-d.
-
-25 franchi nelle scuole ufficiali, compreso il relativo stage pratico;
-
-e.
-
-40 franchi nei corsi preparatori dei quadri preliminari ai servizi pratici e nei
-servizi pratici come caporali, sergenti, sergenti maggiori, furieri e sergenti
-maggiori capi;
-
-f.9
-
-50 franchi nei corsi preparatori dei quadri preliminari ai servizi pratici e nei
-servizi pratici come aiutanti sottufficiali e tenenti;
-
-g.
-
 80 franchi nei servizi d’istruzione di base ai gradi di sottufficiale superiore o,
 per gli ufficiali subalterni, alla funzione di comandante d’unità o di aiuto di
-comando a livello di corpo di truppa.
+comando a livello di corpo di truppa;
 
 Introdotto dal n. I dell’O del DDPS del 25 giu. 2004, in vigore dal 1° gen. 2004
 (RU 2004 3515).
 Nuovo testo giusta il n. I dell’O del DDPS del 17 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4273).
-Nuovo testo giusta il n. I dell’O del DDPS del 17 ott. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4273).
-Nuovo testo giusta il n. I dell’O del DDPS del 17 ott. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4273).
+Nuovo testo giusta il n. I dell’O del DDPS del 4 giu. 2007 (RU 2007 2825).
+Nuovo testo giusta il n. I dell’O del DDPS del 4 giu. 2007 (RU 2007 2825).
+Nuovo testo giusta il n. I dell’O del DDPS del 4 giu. 2007 (RU 2007 2825).
+Nuovo testo giusta il n. I dell’O del DDPS del 4 giu. 2007 (RU 2007 2825).
 Nuovo testo giusta il n. I dell’O del DDPS del 17 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4273).
 
@@ -143,30 +134,32 @@ Amministrazione dell’esercito − O del DDPS
 
 510.301.1
 
+h.12 45 franchi nei corsi preparatori dei quadri preliminari ai servizi pratici e nei
+servizi pratici come sergenti maggiori, furieri e sergenti maggiori capi.
 2 I fine settimana tra due servizi d’istruzione di base conformemente all’articolo 13
 
-capoverso 1 dell’ordinanza del 19 novembre 200310 concernente l’obbligo di prestare servizio militare (OOPSM) danno diritto al supplemento di soldo del servizio
+capoverso 1 dell’ordinanza del 19 novembre 200313 concernente l’obbligo di prestare servizio militare (OOPSM) danno diritto al supplemento di soldo del servizio
 d’istruzione di base successivo.
 3 Durante i congedi generali di lunga durata di cui all’articolo 40 OOPSM non
 
 sussiste alcun diritto al supplemento di soldo.
 
 Capitolo 3: Sussistenza in natura
-Art. 511
+Art. 514
 
 Indennità per il servizio
 (art. 70 OAE)
 
 Per la sussistenza fornita dall’ordinario della truppa e servita dal cantiniere, l’indennità per il servizio (servizio, coperto, biancheria da tavola e ingredienti usuali),
 compresa l’imposta sul valore aggiunto all’aliquota normale, è di al massimo 8 franchi al giorno per ufficiale o sottufficiale superiore.
-Art. 612
+Art. 615
 
 Sussistenza agli impiegati dell’Amministrazione federale
 (Art. 71 cpv. 1 lett. b OAE)
 
 Gli impiegati dell’Amministrazione federale, compresi i militari di professione e i
 militari a contratto temporaneo ai sensi dell’articolo 47 della legge federale del
-3 febbraio 199513 sull’esercito e sull’amministrazione militare, che forniscono la
+3 febbraio 199516 sull’esercito e sull’amministrazione militare, che forniscono la
 prova del ritiro, nell’interesse del servizio, della sussistenza dalla truppa, pagano
 7 franchi per ogni colazione e 10 franchi per ogni pranzo e ogni cena.
 Art. 7
@@ -177,6 +170,13 @@ Preparazione delle vivande
 1 Per la preparazione delle vivande da parte di ristoranti o privati è pagata la seguen-
 
 te indennità, compreso l’uso della cucina e il combustibile:
+
+12
+13
+14
+15
+16
+17
 
 Fr.
 
@@ -192,18 +192,9 @@ b.
 tuttavia, a partire da 21 persone, per giorno al massimo:
 (colazione fr. 24.–, pranzo o cena fr. 48.–)
 
-120.–.14
+120.–.17
 
-2 In casi speciali, l’Ufficio federale delle intendenze delle forze terrestri può aumen-
-
-tare adeguatamente questi importi.
-
-10
-11
-12
-13
-14
-
+Introdotta dal n. I dell’O del DDPS del 4 giu. 2007 (RU 2007 2825).
 RS 512.21
 Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
 Nuovo testo giusta il n. I dell’O del DDPS del 20 dic. 2004 (RU 2004 5295).
@@ -217,12 +208,16 @@ Nuovo testo giusta il n. I dell’O del DDPS del 22 nov. 2000, in vigore dal 1°
 
 Organizzazione e amministrazione
 
+2 In casi speciali, l’Ufficio federale delle intendenze delle forze terrestri può aumen-
+
+tare adeguatamente questi importi.
+
 Capitolo 4: Alloggio
 Sezione 1: Accantonamenti
 Art. 8
 
 Diritto alla paglia
-(art. 42 cpv. 2 dell’AF del 30 mar. 1949 sull’amministrazione dell’esercito - DAE15)
+(art. 42 cpv. 2 dell’AF del 30 mar. 1949 sull’amministrazione dell’esercito - DAE18)
 
 1 La truppa ha diritto al seguente quantitativo di paglia:
 
@@ -272,7 +267,7 @@ negli accantonamenti.
 duta dalla truppa alle migliori condizioni possibili. Il ricavo della vendita è versato
 alla cassa di servizio.
 
-15
+18
 
 4
 
@@ -310,7 +305,7 @@ Fr.
 
 50. –
 
-b.16 Indennità oraria
+b.19 Indennità oraria
 Per la sorveglianza durante il tiro in impianti elettrici con bersagli
 scorrevoli o di duello come pure in impianti elettrici, per ora
 c.
@@ -332,11 +327,11 @@ per colpo
 
 2 La marcatura e il servizio di sicurezza sono assicurati dalla truppa stessa.
 
-Sezione 4:17...
+Sezione 4:20...
 Art. 13
 
-16
-17
+19
+20
 
 Nuovo testo giusta il n. I dell’O del DDPS del 21 ott. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2623).
@@ -348,7 +343,7 @@ Abrogata dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
 
 Organizzazione e amministrazione
 
-Capitolo 5:18...
+Capitolo 5:21...
 Art. 14
 
 Capitolo 6: Servizio sanitario
@@ -360,7 +355,7 @@ Indennità per le inconvenienze
 1 Per le inconvenienze arrecate dai militari delle truppe sanitarie che prestano servi-
 
 zio negli ospedali civili è pagata, per persona e giorno, un’indennità globale di:
-a.19 franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
+a.22 franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
 corpo di truppa è ordinato o autorizzato dallo stato maggiore di condotta
 dell’esercito;
 b.
@@ -373,7 +368,7 @@ di pratica ospedaliera compiuta durante la scuola reclute sanitaria (prestazioni
 uffici, la pulizia dei locali di lavoro, la fornitura, la pulizia e la riparazione della
 biancheria d’ospedale e le altre spese accessorie, come pure, di regola, le spese per
 l’assicurazione di responsabilità civile.
-Art. 1620
+Art. 1623
 
 Contributo degli ospiti
 (art. 128 OAE)
@@ -394,9 +389,9 @@ per ogni animale da macello.
 2 Per il giorno del licenziamento o della macellazione il diritto alla razione di paglia
 
 da lettiera cade.
-18
-19
-20
+21
+22
+23
 
 6
 
@@ -449,14 +444,14 @@ Per l’attività fuori del servizio con i cani militari, il Gruppo della logist
 maggiore generale paga al conducente del cane un’indennità annua di 200 franchi.
 
 Capitolo 8: Veicoli
-Art. 2321
+Art. 2324
 
 Indennità chilometrica
 (art. 145 OAE)
 
 Per l’uso di veicoli civili in servizio, per ogni chilometro percorso, indipendentemente dalla cilindrata del veicolo, le indennità sono di:
 
-21
+24
 
 a.
 
@@ -527,25 +522,34 @@ Fr.
 2 La truppa non indennizza l’uso di installazioni per lubrificare ad alta pressione e di
 
 apparecchi d’evaporizzazione.
-Art. 2522
+Art. 2525
 
 Capitolo 9: Disposizioni finali
 Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 15 agosto 198623 concernente l’amministrazione
+L’ordinanza del DDPS del 15 agosto 198626 concernente l’amministrazione
 dell’esercito è abrogata.
+Art. 26a27
+
+Disposizione transitoria relativa alla modifica del 4 giugno 2007
+
+I militari che prestano servizi d’istruzione di base per i quadri secondo il precedente
+modello d’istruzione ricevono il supplemento di soldo conformemente al diritto
+anteriore.
 Art. 27
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-22
-23
+25
+26
+27
 
 8
 
 Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2978).
 [RU 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
+Introdotto dal n. I dell’O del DDPS del 4 giu. 2007 (RU 2007 2825).
