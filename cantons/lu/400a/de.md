@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/53997/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/53998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "pdf"
 ---
@@ -89,10 +89,9 @@ gemeinsamen Erziehungsauftrag wahr und berücksichtigt dabei die gesellschaftlic
 
 III. Gliederung der Volksschule
 §6
+1
 
 Übersicht
-
-1
 
 Die Volksschule gliedert sich wie folgt 1a :
 
@@ -129,10 +128,9 @@ Jugendlicher.
 Der Regierungsrat regelt die Sonderschule in einer Verordnung.
 
 §8
+1
 
 Förderangebote
-
-1
 
 Die Förderangebote dienen der bestmöglichen Ausbildung und Erziehung der Lernenden, die
 
@@ -146,10 +144,12 @@ In den Förderangeboten werden die schulischen Anforderungen auf die individuell
 Lernenden ausgerichtet.
 2
 
+3
+
 Die Förderangebote umfassen den Spezialunterricht, die Spezialklassen und weitere Massnahmen zur
+
 Förderung der Durchlässigkeit, zur Unterstützung der Integration in die Schulen und zur Gewährleistung der
 bestmöglichen Ausbildung.
-3
 
 4
 
@@ -209,9 +209,11 @@ Sie haben die Schule gemäss den in Lehrplänen festgehaltenen Anforderungen zu 
 abzuschliessen.
 2
 
-Die Schulpflege kann Lernende vom obligatorischen Besuch des Kindergartens in Ausnahmefällen
-dispensieren.
 3
+
+Die Schulpflege kann Lernende vom obligatorischen Besuch des Kindergartens in Ausnahmefällen
+
+dispensieren.
 
 Der Regierungsrat regelt die Einzelheiten des Schulbesuchs, insbesondere die Aufnahmebedingungen, in
 Reglementen.
@@ -276,6 +278,7 @@ a.
 auf Gesuch hin bewilligen oder
 
 b. ihn verfügen, insbesondere nach dem Besuch von neun Schuljahren an der Primar- und der
+
 Sekundarstufe I.
 § 15
 1
@@ -347,6 +350,7 @@ Begriff
 
 Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des Schweizerischen
 Zivilgesetzbuchs 2 berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten.
+
 § 19
 
 Mitwirkung
@@ -536,9 +540,11 @@ Der Kanton trägt die Gesamtverantwortung für die Volksschule, die aus dem kant
 kommunalen Volksschulangebot besteht.
 1
 
-Das kommunale Volksschulangebot ist eine gemeinsame Aufgabe des Kantons und der Gemeinden
-(Verbundaufgabe).
 2
+
+Das kommunale Volksschulangebot ist eine gemeinsame Aufgabe des Kantons und der Gemeinden
+
+(Verbundaufgabe).
 
 Der Kanton setzt die von der Volksschule zu erreichenden Ziele fest und kontrolliert sie, sorgt für ein in
 allen Gemeinden vergleichbares, gutes Volksschulangebot, entwickelt das Bildungssystem laufend weiter
@@ -582,14 +588,13 @@ Kommunales Volksschulangebot der Gemeinde
 Die Gemeinden legen das zum Erreichen der Bildungsziele notwendige kommunale Volksschulangebot der
 Gemeinde fest.
 § 32
-1
 
 Leistungsaufträge
 
 Die Leistungsaufträge umschreiben für alle kantonalen und kommunalen Volksschulangebote die zu
-
 erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die
 Mitwirkungs- und die Kontrollrechte der Trägerschaft.
+1
 
 Die Schulpflegen legen die Leistungsaufträge für das kommunale Volksschulangebot fest, welche vom
 Gemeinderat zu genehmigen sind.
@@ -657,8 +662,9 @@ ihrem Wohnort.
 
 Wird der Besuch des Unterrichts ausserhalb des Wohnorts beabsichtigt, kann die Schulpflege beim
 Vorliegen spezieller Gründe und nach Anhören der Schulpflege des Wohnortes die Aufnahme in ihren
-Primarschulkreis bewilligen.
 5
+
+Primarschulkreis bewilligen.
 
 Der Regierungsrat legt auf Vorschlag des Gemeinderates und der Schulpflege die Schulkreise und Schulorte
 (regionale Schulzentren) für die Sekundarstufe I, die Sonderschulen, die Förderangebote und die schulischen
@@ -725,6 +731,7 @@ arbeitet mit anderen Kantonen im Rahmen von regionalen und schweizerischen Konfe
 
 k. kann eine Gemeinde unter Wahrung ihrer Mitwirkungsrechte dazu verpflichten, das kommunale
 Volksschulangebot für eine oder mehrere andere Gemeinden gegen Entschädigung der vollen Kosten zu
+
 erbringen,
 l.
 
@@ -857,10 +864,9 @@ Der Regierungsrat regelt die einzelnen Aufgaben in einer Verordnung und durch Be
 
 IX. Organe der Gemeinden
 § 44
+1
 
 Organisation
-
-1
 
 Die Einwohnergemeinden regeln die Organisation des kommunalen Volksschulangebots.
 
@@ -928,6 +934,7 @@ Die Schulpflege
 
 a. legt die Ausgestaltung und die Organisation des vom Gemeinderat festgelegten kommunalen
 Volksschulangebots der Gemeinde im Rahmen der kantonalen Vorgaben und des Voranschlags auf Antrag
+
 der Schulleitung fest,
 b. legt die Leistungsaufträge mit den zu erreichenden Zielen fest,
 c.
@@ -988,6 +995,7 @@ geregelt.
 2
 
 X. Zusammenarbeit zwischen Kanton und Gemeinden
+
 § 49
 
 Mitwirkung
@@ -997,6 +1005,22 @@ a. wirken bei der Planung und der Vorbereitung aller wichtigen Entscheidungen na
 finanziellen und organisatorischen Auswirkungen auf die Gemeinden mit,
 b. unterbreiten Vorschläge für die Schulkreiseinteilung und die Schulorte bei regionalen
 Volksschulangeboten.
+§ 49a 2a
+1
+
+Lehrmittel und Schulmaterial
+
+Der Kanton sorgt für die kostengünstige Beschaffung und Abgabe der Lehrmittel und der Schulmaterialien.
+
+Der Regierungsrat kann zu diesem Zweck ein Unternehmen gründen, sich an einem bestehenden
+Unternehmen finanziell beteiligen oder Verträge abschliessen.
+2
+
+Er wird ermächtigt, die für die Verselbständigung des Lehrmittelverlages, für den Zusammenschluss mit
+anderen Lehrmittelverlagen, für die Beteiligung an einem neuen Lehrmittel-Unternehmen oder für andere
+Verträge erforderlichen Mittel in eigener Kompetenz zu sprechen.
+3
+
 § 50
 
 Interessenvertretung
@@ -1166,8 +1190,9 @@ untereinander vereinbart werden.
 
 Für den Besuch von regionalen Schulzentren (Sekundarstufe I, Sonderschule), von Förderangeboten und
 von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern der
-Förderangebote und der schulischen Dienste Beiträge, die untereinander vereinbart werden.
 2
+
+Förderangebote und der schulischen Dienste Beiträge, die untereinander vereinbart werden.
 
 Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde und die
 Standortgemeinde oder die Träger der Förderangebote und der schulischen Dienste nicht einigen können.
@@ -1231,7 +1256,6 @@ sie das Gesetz über die Verwaltungsrechtspflege 5 nicht ausschliesst.
 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspfleg e 5 .
 
 XV. Schlussbestimmungen
-
 § 65
 1
 
@@ -1277,10 +1301,11 @@ Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrec
 vier Jahre, zusammen mit den übrigen Gemeindebehörden.
 2
 
-Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen
-an.
 3
 
+Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen
+
+an.
 § 67
 
 Übergangsbestimmungen
@@ -1298,7 +1323,10 @@ gemäss § 62 dieses Gesetzes dürfen die Abweichungen gegenüber dem bisher gel
 als 10 Prozent betragen.
 3
 
-§ 67a 8a Übergangsbestimmung zu § 62
+§ 67a 8a
+
+Übergangsbestimmung zu § 62
+
 Die Staatsbeiträge an die Betriebskosten basieren auf dem Beitragsvolumen für das Jahr 2002. Diese
 Summe wird vom Regierungsrat ab 2003 nach Verhandlungen mit dem Verband Luzerner Gemeinden
 jährlich an die Kostenentwicklung im Volksschulwesen angepasst.
@@ -1335,6 +1363,7 @@ August 2006.
 1b Aufgehoben durch Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1.
 August 2006.
 2 SR 210
+2a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 171).
 3 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 3a Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 4 SRL Nr. 610
@@ -1357,19 +1386,26 @@ Nr. der
 
 Gesetz über den
 5. 3. 02
+K 2002 549
 Finanzausgleich
 Gesetz über die
 12. 9. 05
-Berufsbildung und
-die Weiterbildung
+K 2005 2243
+Berufsbildung und die Weiterbildung
+Änderung
+19. 3. 07
+K 2007 802
 
 2.
+3.
 
 Datum
 
 Kantonsblatt
 Jahrgang
 Seite
+
+1
 
 Gesetzessammlung
 Jahrgang
@@ -1380,12 +1416,7 @@ Geänderte Stellen
 Art der
 Änderung
 
-K 2002 549
-
 G 2002 257
-
-K 2005 2243
-
 G 2006 97
 
 §§ 60, 62
@@ -1396,4 +1427,8 @@ geändert
 eingefügt
 geändert
 
-1
+G 2007 171
+
+§ 49a
+
+eingefügt
