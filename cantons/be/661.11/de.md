@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/109888/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/109909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -3322,19 +3322,17 @@ Aufgaben der kantonalen Steuerverwaltung
 
 Durchführung der Steuerveranlagung und des Steuerbezugs.
 2 Sie führt die Aufsicht über die Gemeinden und Dritte, die am Vollzug beteiligt sind.
-3 Sie betreibt in Zusammenarbeit mit den Gemeinden ein zentrales elektronisches Personenregister.
+3 ... [Aufgehoben am 28. 11. 2006]
 
-Darin sind insbesondere Angaben über Name, Vorname, Adresse, AHV-Nummer, Zivilstand und die
-Zugehörigkeit zu einer Landeskirche enthalten.
 Art. 150
 Aufgaben der Gemeinden
 1 Die Gemeinden erfüllen im Steuerwesen die Aufgaben, die ihnen durch die Gesetzgebung und im
 
 gegenseitigen Einvernehmen durch die Finanzdirektion übertragen werden.
-
 2 Die Kosten für das steuerrechtliche Verfahren werden unter Berücksichtigung der gegenseitigen
 
 Dienstleistungen auf Kanton und Gemeinden aufgeteilt.
+
 3 Der Regierungsrat setzt die Vergütungen nach Anhörung der Gemeinden durch Verordnung fest und
 
 bewilligt die erforderlichen Ausgaben abschliessend.
@@ -3408,10 +3406,10 @@ kantonale Steuerverwaltung die Steuerbehörde des andern Kantons über die Steue
 Veranlagung in Kenntnis.
 Art. 155
 Amtshilfe anderer Behörden
-
 1 Die Behörden des Kantons und der Gemeinden erteilen den Steuerbehörden auf Ersuchen hin kostenlos
 
 alle erforderlichen Auskünfte.
+
 2 Sie können die Steuerbehörden von sich aus darauf aufmerksam machen, wenn sie vermuten, dass
 
 eine Veranlagung unvollständig ist. Vorbehalten bleiben Geheimhaltungspflichten der besonderen
@@ -3477,10 +3475,10 @@ handschriftlichen Unterzeichnung eine andere Form der Unterzeichnung zulassen.
 geeignet sind, die für die Veranlagung erheblichen Tatsachen festzustellen.
 Art. 159
 Eröffnung
-
 1 Verfügungen und Entscheide werden der steuerpflichtigen Person schriftlich eröffnet und müssen eine
 
 Rechtsmittelbelehrung enthalten.
+
 2 Die Zustellung erfolgt in der Regel mit gewöhnlicher Post.
 3 Steuerpflichtige mit Wohnsitz oder Sitz im Ausland sind verpflichtet, eine Vertreterin, einen Vertreter
 
@@ -3564,6 +3562,7 @@ Steuervergehens.
 4 Das Recht, eine Steuer zu veranlagen, ist 15 Jahre nach Ablauf der Steuerperiode auf jeden Fall
 
 verjährt.
+
 5 Bei Grundstückgewinnen beginnt die Verjährungsfrist nach Ablauf des Kalenderjahres, in dem der
 
 Gewinn erzielt worden ist.
@@ -3620,10 +3619,10 @@ andern zur Auskunft verpflichteten Person auferlegt werden, die diese durch eine
 von Verfahrenspflichten notwendig gemacht haben.
 Art. 167
 Mitwirkungspflichten
-
 1 Die steuerpflichtige Person muss alles tun, um eine vollständige und richtige Veranlagung zu
 
 ermöglichen.
+
 2 Sie muss auf Verlangen der Steuerverwaltung insbesondere mündlich oder schriftlich Auskunft erteilen,
 
 Geschäftsbücher, Belege und weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr
@@ -3705,6 +3704,7 @@ Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden.
 müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der
 Steuerperiode oder, wenn eine kaufmännische Buchhaltung fehlt, Aufstellungen über Aktiven und
 Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
+
 Art. 172
 Meldepflicht Dritter
 1 Der kantonalen Steuerverwaltung müssen für jede Steuerperiode Bescheinigungen einreichen
@@ -3777,11 +3777,11 @@ allfälliger Verlustvortrag eröffnet werden.
 beteiligten Gemeinden.
 4.3 Veranlagung der Grundstückgewinnsteuer
 Art. 176
-
 Handänderungsmeldung und Kurzdeklaration
 1 Mit der Anmeldung einer Grundstückveräusserung ist die Kurzdeklaration des mutmasslichen
 
 Grundstückgewinnes beim Grundbuchamt einzureichen.
+
 2 Das Grundbuchamt meldet der kantonalen Steuerverwaltung jeden ihm bekannt gewordenen
 
 Tatbestand, der zu einer Besteuerung eines Grundstückgewinns Anlass geben kann. Die Meldung erfolgt
@@ -3953,11 +3953,11 @@ Bemessungsperiode.
 2 Zur Vorbereitung einer allgemeinen Neubewertung bestellt der Regierungsrat eine kantonale
 
 Schatzungskommission.
-
 3 Die kantonale Schatzungskommission stellt im Rahmen der Bewertungsgrundsätze für die
 
 verschiedenen nichtlandwirtschaftlichen Grundstückarten und die Wasserkräfte Bewertungsnormen auf.
 Art. 183
+
 Ausserordentliche Neubewertung
 1 Der amtliche Wert wird von Amtes wegen neu festgesetzt unter Berücksichtigung der am Grundstück
 
@@ -4102,11 +4102,11 @@ nicht angefochten werden.
 5 Die Einsprache ist zu begründen und muss allfällige Beweismittel nennen.
 
 Art. 192
-
 Einspracheverfahren
 1 Im Einspracheverfahren hat die kantonale Steuerverwaltung dieselben Befugnisse wie im
 
 Veranlagungsverfahren.
+
 2 Einem Rückzug der Einsprache wird keine Folge gegeben, wenn nach den Umständen anzunehmen ist,
 
 dass die Veranlagung unrichtig ist.
@@ -4167,7 +4167,6 @@ angeben sowie Beweisurkunden beilegen oder genau bezeichnen.
 
 Androhung des Nichteintretens eine angemessene Frist zur Verbesserung angesetzt.
 Art. 198
-
 Rekursverfahren
 1 Die Steuerrekurskommission fordert die kantonale Steuerverwaltung zur Stellungnahme und zur
 
@@ -4234,10 +4233,10 @@ wenn ein Verbrechen oder ein Vergehen die Verfügung oder den Entscheid beeinflu
 
 Sorgfalt schon im ordentlichen Verfahren hätte geltend gemacht werden können.
 Art. 203
-
 Frist
 Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes, spätestens aber
 innert zehn Jahren nach Eröffnung der Verfügung oder des Entscheids schriftlich eingereicht werden.
+
 Art. 204
 Verfahren und Entscheid
 1 Für die Behandlung des Revisionsbegehrens ist die Behörde zuständig, welche die frühere Verfügung
@@ -4305,6 +4304,7 @@ für die Kosten von Beweismassnahmen, die wegen schuldhafter Verletzung von
 Verfahrenspflichten nötig geworden sind.
 
 4 Es werden keine Parteikosten gesprochen.
+
 5 Im Übrigen sind die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs-, das Rekurs- und
 
 das Beschwerdeverfahren sinngemäss anwendbar.
@@ -4374,7 +4374,6 @@ Verfügung gestanden haben.
 
 häuslicher Gemeinschaft gelebt oder deren Vermögensgegenstände verwahrt oder verwaltet haben,
 müssen auch Einsicht in ihre Räume und Behältnisse gewähren.
-
 3 Erhalten die Erben sowie die Personen, welche die gesetzliche Vertretung von Erben, die
 
 Erbschaftsverwaltung oder die Willensvollstreckung innehaben, nach Aufnahme des Inventars Kenntnis
@@ -4457,7 +4456,6 @@ das Inventarverfahren einschliesslich eines minimalen Vermögenswertes, ab dem e
 aufgenommen werden muss, und der Kostenregelung (Art. 209 ff.).
 
 VII. Steuerstrafrecht
-
 1. Verletzung von Verfahrenspflichten und Steuerhinterziehung
 Art. 216
 Verletzung von Verfahrenspflichten
@@ -4543,6 +4541,7 @@ Franken.
 
 Strafe kann milder sein als bei vollendeter Begehung.
 Art. 221
+
 Erben, Ehegatten
 1 Stirbt die steuerpflichtige Person, so entfällt die Busse.
 2 Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die
@@ -4599,7 +4598,6 @@ diese Zuständigkeit für alle. Dasselbe gilt für Verfahren gegen gemeinsam ver
 kann die kantonale Steuerverwaltung oder eine Rechtsmittelbehörde die gerichtliche Beurteilung
 anordnen. Diese Anordnung ist endgültig.
 Art. 226
-
 Einleitung des Verfahrens
 1 Die Einleitung des Verfahrens wird der steuerpflichtigen Person schriftlich mitgeteilt. Sie wird auf ihr
 
@@ -4704,6 +4702,7 @@ strafbare Tätigkeit ausgeführt hat.
 2 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der steuerpflichtigen Person oder
 
 gegenüber einer der in Artikel 219 genannten Personen unterbrochen. Die Unterbrechung wirkt gegenüber
+
 allen diesen Personen.
 3 Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen. Sie kann aber insgesamt nicht um
 
@@ -4790,6 +4789,7 @@ beim Tod der steuerpflichtigen Person.
 
 Art. 233
 Provisorischer Steuerbezug
+
 1 Grundlage für die Raten der periodischen Steuern und für provisorische Steuerrechnungen ist die
 
 Steuererklärung, die letzte Veranlagung oder der mutmasslich geschuldete Betrag.
@@ -4843,7 +4843,6 @@ des Bundesgesetzes über Schuldbetreibung und Konkurs [SR 281.1] gleichgestellt.
 3. Zahlungserleichterungen und Erlass
 Art. 239
 Zahlungserleichterungen
-
 1 Ist die Zahlung von Steuern, Zinsen, Gebühren oder Bussen innert der vorgeschriebenen Frist mit einer
 
 erheblichen Härte verbunden, so können Zahlungsfristen erstreckt oder Teilzahlungen bewilligt werden.
@@ -4920,13 +4919,13 @@ machen.
 
 Zwangsverwertung.
 Art. 242
-
 Sicherstellung
 1 Hat die steuerpflichtige Person keinen Wohnsitz in der Schweiz oder erscheint die Bezahlung der von ihr
 
 geschuldeten Steuer oder Busse als gefährdet, so kann die kantonale Steuerverwaltung auch vor der
 rechtskräftigen Feststellung des Steuerbetrags jederzeit Sicherstellung für die Kantonssteuern und die
 obligatorischen Gemeindesteuern verlangen.
+
 2 Die Sicherstellungsverfügung nennt den sicherzustellenden Betrag und ist sofort vollstreckbar. Sie hat
 
 im Betreibungsverfahren die gleichen Wirkungen wie ein vollstreckbares Gerichtsurteil.
@@ -5094,10 +5093,10 @@ eine Quellensteuer auf dem Einkommen von bestimmten natürlichen und juristische
 2 Soweit die Kantonssteuern auf bestimmten Einkünften natürlicher und juristischer Personen an der
 
 Quelle erhoben werden, richtet sich auch die Erhebung der Gemeindesteuern nach den Bestimmungen für
-
 die Kantonssteuern.
 Art. 250
 Steuerberechnung
+
 1 Die Tarife, die Steuerfaktoren sowie allfällige Steuererleichterungen für die Kantonssteuern gelten auch
 
 für die Gemeindesteuern.
@@ -5174,6 +5173,7 @@ Gewinne aus der Veräusserung von Grundstücken, Wasserkräften oder Teilen davo
 Einkommens- oder Gewinnsteuer unterliegen.
 
 Art. 255
+
 c Selbstständiger Wohnsitz
 1 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und haben sie am Ende der
 
@@ -5242,6 +5242,7 @@ abgeschlossen hat. [Eingefügt am 5. 6. 2005]
 
 anwendbar.
 Art. 260
+
 c Steuerberechnung
 1 Steuerperiode ist das Kalenderjahr.
 2 Die Liegenschaftssteuer wird auf dem amtlichen Wert am Ende des Steuerjahres ohne Abzug der
@@ -5307,10 +5308,10 @@ Personen vermietet wird. [Eingefügt am 25. 1. 2006]
 3 Die Steuer bemisst sich nach dem Nutzen und der Wertschöpfung, welche die Steuerpflichtigen aus
 
 dem Tourismus ziehen.
-
 Art. 265
 ... [Aufgehoben am 22. 2. 2002]
 4. Verfahren
+
 Art. 266
 Rechtspflege
 1 Die fakultativen Gemeindesteuern werden von der Gemeinde veranlagt.
@@ -5371,10 +5372,10 @@ Art. 271
 Rückerstattung der Verrechnungssteuer sowie die Rückerstattung des zusätzlichen Steuerrückbehalts
 Vereinigte Staaten von Amerika.
 XI. Übergangsbestimmungen
-
 1. Steuern der natürlichen Personen
 Art. 272
 Übergang zur jährlichen Veranlagung
+
 1 Der Wechsel der zeitlichen Bemessung erfolgt auf den Beginn des Kalenderjahres 2001.
 2 Die Einkommenssteuer der natürlichen Personen für die Steuerperiode 2001 wird nach neuem Recht
 
@@ -5439,7 +5440,6 @@ Folgeperiode zugewiesen sind, werden vollumfänglich in die Veranlagung des Kale
 einbezogen.
 Art. 276
 Verlustvortrag geschäftlicher Betriebe
-
 1 Geschäftsverluste der Jahre 1999 und 2000 können mit ausserordentlichem Einkommen dieser Jahre
 
 sowie mit Grundstückgewinnen auf zum Geschäftsvermögen gehörenden Grundstücken der Jahre 1999
@@ -5508,6 +5508,7 @@ gleichen Verhältnis gekürzt.
 4 Liquidation und Löschung der Immobiliengesellschaft müssen bis spätestens zu dem im Bundesgesetz
 
 vom 14. Dezember 1990 über die direkte Bundessteuer [SR 642.11] festgesetzten Termin vorgenommen
+
 werden.
 5 Erwirbt der Aktionär oder die Aktionärin einer Mieter-Aktiengesellschaft durch Hingabe der
 
@@ -5561,7 +5562,6 @@ Grundbuch eingetragen worden sind, berechnet sich im Falle der Weiterveräusseru
 Besitzesdauerabzug nach Artikel 144 Absatz 2.
 Art. 285
 Wiederkehrende Leistungen vor 1975
-
 1 Aus wiederkehrenden Leistungen (Rente, Wohnrecht und dergleichen) bestehende Erlöse aus der
 
 Veräusserung von Grundstücken vor dem 1. Januar 1975 werden unter Anrechnung eines Anteils des
@@ -5570,6 +5570,7 @@ Erwerbspreises an die einzelne wiederkehrende Leistung als Einkommen, Ertrag ode
 
 wiederkehrender Leistungen erbracht wird, gilt der Kapitalwert dieser Leistungen zum Zeitpunkt des
 Erwerbs als anrechenbarer Erwerbspreis. Erreichen die tatsächlich erbrachten Leistungen den Kapitalwert
+
 nicht oder übersteigen sie diesen, findet Artikel 28 Absatz 2 Anwendung.
 Art. 286
 Erwerb vor 1991
@@ -5628,10 +5629,10 @@ anzupassen. Andernfalls hebt sie der Regierungsrat auf.
 XII. Schlussbestimmungen
 Art. 290
 Änderung von Erlassen
-
 Folgende Erlasse werden geändert:
 1. Gesetz vom 18. März 1992 über die Handänderungs- und Pfandrechtssteuern (HPG) [BSG
 215.326.2]:
+
 2. Gesetz vom 2. Dezember 1973 über das Spitalwesen (SpG) [Aufgehoben durch
 Spitalversorgungsgesetz vom 5. 6. 2005, BSG 812.11; BAG 05-141]:
 3. Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches (EG
@@ -5692,9 +5693,9 @@ BAG 03–8, in Kraft am 1. 1. 2004
 BAG 05–27, in Kraft am 1. 1. 2005Übergangsbestimmung
 Auf die vor dem 1. Januar 2005 durchgeführten Umstrukturierungen (Art. 22 und 88) finden die
 Bestimmungen des Steuergesetzes in der Fassung vom 21. Mai 2000 Anwendung.
-
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+
 5.6.2005 G
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 8.9.2005 G
@@ -5703,3 +5704,5 @@ BAG 06–39, in Kraft am 1. 1. 2007
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 25.1.2006 G
 BAG 06–74, in Kraft am 1. 7. 2006
+28.11.2006 G
+über die Harmonisierung amtlicher Register, BAG 07–50 (Art. 16), in Kraft am 1. 7. 2007
