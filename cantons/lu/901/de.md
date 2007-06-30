@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "901"
 title: "Einführungsgesetz zum Bundesbeschluss zugunsten wirtschaftlicher Erneuerungsgebiete vom 6. Oktober 1995"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/57523/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/57526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10889"
 format: "pdf"
 ---
@@ -89,7 +89,7 @@ Bundesstelle weiter.
 
 Vollzug
 
-Die kantonale Steuerverwaltung verfügt nach dem Entscheid des Eidgenössischen
+Die Dienststelle Steuern des Kantons 4a verfügt nach dem Entscheid des Eidgenössischen
 Volkswirtschaftsdepartementes die Steuererleichterungen bei der direkten Bundessteuer.
 1
 
@@ -126,6 +126,9 @@ Der Staatsschreiber: Viktor Baumeler
 2 SR 951.93
 3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 148).
 4 SR 951.93
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch
+«Dienststelle Steuern des Kantons» ersetzt.
 5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 148).
 6 Die Referendumsfrist lief am 2. September 1998 unbenützt ab (K 1998 2156).
 
