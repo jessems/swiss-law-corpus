@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045"
 title: "Ordonnance de la Commission fédérale des banques du 25 juin 1997 sur les bourses et le commerce des valeurs mobilières (Ordonnance de la CFB sur les bourses, OBVM-CFB)"
 short: "OBVM-CFB"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2045_2045_2045-20060101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2045_2045_2045-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 de la Commission fédérale des banques
 sur les bourses et le commerce des valeurs mobilières
 (Ordonnance de la CFB sur les bourses, OBVM-CFB)
-du 25 juin 1997 (Etat le 20 décembre 2005)
+du 25 juin 1997 (Etat le 1er juillet 2007)
 
 La Commission fédérale des banques (Commission des banques),
 vu les art. 15, al. 3, 19, al. 3, 20, al. 5, et 32, al. 2 et 6, de la loi du 24 mars 1995
@@ -397,24 +397,17 @@ Droits d’échange, d’acquisition et d’aliénation
 
 a.
 
-l’acquisition ou l’aliénation de droits d’échange ou d’acquisition (en particulier d’options «call») pour autant que ces droits prévoient ou permettent
-l’exécution en nature;
+l’acquisition ou l’aliénation de droits d’échange ou d’acquisition (en particulier d’options «call»);
 
 b.
 
-l’émission de droits d’aliénation (en particulier d’options «put») pour autant
-que ces droits prévoient ou permettent l’exécution en nature.
+l’émission de droits d’aliénation (en particulier d’options «put»).3
 
 2 Les droits déjà déclarés en application de l’al. 1 doivent en outre être déclarés de
 
 nouveau si, du fait qu’ils sont exercés ou non, la participation atteint, dépasse ou
 descend en-dessous d’un seuil.
-3 L’acquisition ou l’aliénation de droits d’échange ou d’acquisition et l’émission de
-
-droits d’aliénation pour un volume inférieur à 5 % des droits de vote ne sont pas
-soumises à l’obligation de déclarer, indépendamment du pourcentage des titres de
-participation déjà détenus. L’obligation de déclarer s’applique par contre lorsque, du
-fait qu’ils sont exercés, la participation atteint ou dépasse un seuil.
+3 ...4
 4 Ne sont pas soumises à l’obligation de déclarer:
 
 a.
@@ -434,6 +427,8 @@ Une obligation de déclarer existe en particulier lorsqu’une participation att
 dépasse ou descend en-dessous d’un seuil:
 
 3
+4
+5
 
 6
 
@@ -450,16 +445,22 @@ c.
 
 parce que des titres de participation font l’objet d’une acquisition ou d’une
 aliénation pour des portefeuilles collectifs internes des banques au sens de
-l’art. 4 de la loi fédérale du 18 mars 1994 sur les fonds de placement3; ces
-RS 951.31
+l’art. 4 de la loi fédérale du 18 mars 1994 sur les fonds de placement5; ces
+titres de participation doivent être ajoutés aux titres détenus par la banque
+pour son propre compte.
+Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2953).
+Abrogé par le ch. I de l'O de la CFB du 23 mai 2007, avec effet au 1er juillet 2007
+(RO 2007 2953).
+[RO 1994 2523, 2000 2355 annexe ch. 27, 2004 1985 annexe ch. II 4. RO 2006 5379
+annexe ch. I]. Voir actuellement la loi du 23 juin 2006 sur les placements collectifs
+(RS 951.31).
 
 Ordonnance de la CFB sur les bourses
 
-954.193
-
-titres de participation doivent être ajoutés aux titres détenus par la banque
-pour son propre compte.
 Art. 15
+
+954.193
 
 Action de concert avec des tiers et groupes organisés
 (art. 20, al. 1, 3 et 5, LBVM)
@@ -517,14 +518,15 @@ Contenu de la déclaration
 a.
 
 le pourcentage des droits de vote, le type et le nombre des titres de participation ou des droits d’échange, d’acquisition et d’aliénation détenus par les
-personnes concernées et les droits de vote qu’ils confèrent. Lorsque la parti7
+personnes concernées et les droits de vote qu’ils confèrent. Lorsque la participation descend en-dessous du seuil de 5 pour cent, il suffit de déclarer que
+le seuil est franchi, sans indiquer le pourcentage de droits de vote;
+
+7
 
 954.193
 
 Crédits
 
-cipation descend en-dessous du seuil de 5 pour cent, il suffit de déclarer que
-le seuil est franchi, sans indiquer le pourcentage de droits de vote;
 b.
 
 le moment (date) de l’acquisition, de l’aliénation ou de la concertation par
@@ -590,8 +592,6 @@ d’opérations:
 
 8
 
-Ordonnance de la CFB sur les bourses
-
 a.
 
 à court terme;
@@ -603,6 +603,8 @@ qui ne sont liées à aucune intention d’exercer le droit de vote, ou
 c.
 
 qui sont assorties de conditions.
+
+Ordonnance de la CFB sur les bourses
 
 954.193
 
@@ -666,18 +668,17 @@ banques.
 
 portionné à l’ampleur des tâches déléguées par la Commission des banques; celle-ci
 doit approuver le montant de ce dédommagement.
-
-9
-
-954.193
-
-Crédits
-
 8 Si une société omet une publication, sans avoir déposé une demande d’exemption,
 
 la bourse peut immédiatement procéder à la publication des informations prescrites
 par la loi.
+
+9
+
+954.193
 Art. 23
+
+Crédits
 
 Surveillance
 (art. 4, art. 20, al. 4 et 5, art. 21 LBVM)
@@ -734,17 +735,17 @@ Calcul du seuil
 1 Le seuil se calcule sur la base de l’ensemble des droits de vote inscrits au registre
 
 du commerce.
-10
-
-Ordonnance de la CFB sur les bourses
-
-954.193
-
 2 La participation de l’acquéreur déterminante pour le dépassement du seuil com-
 
 prend tous les titres de participation dont il est propriétaire ou qui lui procurent un
 droit de vote, qu’il soit habilité à en faire usage ou non, à l’exception des procurations conférées exclusivement à des fins de représentation à une assemblée générale.
+10
+
+Ordonnance de la CFB sur les bourses
+
 Art. 29
+
+954.193
 
 Objet de l’offre obligatoire
 (art. 32, al. 1 et 6, LBVM)
@@ -866,9 +867,9 @@ société visée ne soient pas lésés.
 peut se voir imposer certaines obligations pour l’avenir. Ces conditions passent à
 l’ayant cause qui acquiert une participation de plus de 331/3 % et qui est dispensé de
 présenter une offre en vertu de l’art. 32, al. 3, de la loi.
-4 ...4
+4 ...6
 
-4
+6
 
 12
 
@@ -891,17 +892,17 @@ publiques d’acquisition.
 2 La Commission des offres publiques d’acquisition invite la société visée à prendre
 
 position et édicte une recommandation. Celle-ci doit être motivée et communiquée
-au requérant, aux autres parties et à la Commission des banques.5
+au requérant, aux autres parties et à la Commission des banques.7
 2bis Si la Commission des offres publiques d’acquisition constate l’absence d’une
 
 obligation de présenter une offre ou est d’avis qu’il convient d’octroyer une dérogation particulière, la société visée devra publier sa prise de position qui reprendra la
-teneur de l’art. 35, al. 2quater. L’art. 29, al. 1, de la loi est applicable par analogie.6
+teneur de l’art. 35, al. 2quater. L’art. 29, al. 1, de la loi est applicable par analogie.8
 2ter La constatation de l’absence d’une obligation de présenter une offre ou l’octroi
 
-d’une dérogation particulière est publié dans la FOSC.7
+d’une dérogation particulière est publié dans la FOSC.9
 2quater Les détenteurs d’une participation dans la société visée peuvent demander
 dans les dix jours de bourse à la Commission des banques de rendre une décision. Le
-délai court dès le premier jour de bourse qui suit la publication dans la FOSC.8
+délai court dès le premier jour de bourse qui suit la publication dans la FOSC.10
 3 La Commission des banques rend une décision si:
 
 a.
@@ -926,7 +927,7 @@ l’existence d’une obligation de présenter une offre;
 
 b.
 
-dans les cinq jours de bourse dans les autres cas.9
+dans les cinq jours de bourse dans les autres cas.11
 
 5 S’il rejette une recommandation, le requérant doit le motiver par écrit, dans un
 
@@ -934,11 +935,11 @@ délai de cinq jours de bourse, auprès de la Commission des offres publiques d�
 6 La Commission des offres publiques d’acquisition peut exiger pour l’examen des
 
 requêtes un dédommagement proportionné à l’ampleur des tâches à exécuter.
-5
-6
 7
 8
 9
+10
+11
 
 Nouvelle teneur selon le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 5671).
@@ -980,13 +981,20 @@ Cours de bourse
 1 Le prix de l’offre doit correspondre au minimum au cours de bourse pour chaque
 
 catégorie de titres de participation.
-2 Le cours de bourse au sens de l’art. 32, al. 4, de la loi correspond à la moyenne des
+2 Le cours de bourse au sens de l’art. 32, al. 4 LBVM correspond au cours moyen,
 
-cours d’ouverture auprès d’une bourse suisse pendant les 30 jours boursiers précédant la publication de l’offre.
-3 Il est corrigé de l’impact d’événements particuliers survenus durant cette période,
+calculé en fonction de la pondération des volumes, des transactions en bourse des
+60 jours de bourse précédant la publication de l’offre ou l’annonce préalable.12
+3 Les événements particuliers survenus durant cette période, comme des paiements
 
-tels que des paiements de dividendes ou des transactions portant sur le capital, si cet
-impact est important.
+de dividende ou des transactions portant sur le capital, qui influencent considérablement le cours, ne sont pas pris en compte dans le calcul de ce dernier. Dans son
+rapport, l’organe de contrôle (art. 25 LBVM) atteste que les corrections ont été
+correctement effectuées et expose les bases de calculs.13
+4 Si les titres de participation cotés ne sont pas liquides avant la publication de
+
+l’offre ou l’annonce préalable, l’organe de contrôle (art. 25 LBVM) procède à leur
+évaluation. L’organe de contrôle indique la méthode de calcul ainsi que les bases de
+calcul dans son rapport.14
 Art. 38
 
 Prix de l’acquisition préalable
@@ -995,25 +1003,43 @@ Prix de l’acquisition préalable
 1 Le
 
 prix de l’acquisition préalable correspond au prix le plus élevé payé par
-l’acquéreur pour des titres de participation de la société visée au cours des douze
-mois précédant la publication de l’offre.
+l’acquéreur pour des titres de participation de la société visée pendant les douze
+mois précédant la publication de l’offre ou l’annonce préalable.15
 
 2 Il doit être calculé séparément pour chaque catégorie de titres de participation. Le
 
 rapport raisonnable entre les prix de plusieurs catégories de titres de participation au
 sens de l’art. 32, al. 5, de la loi se détermine en fonction du prix le plus élevé payé
 pour un titre de participation par rapport à sa valeur nominale.
+12
+13
+14
+15
+
+14
+
+Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2953).
+Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2953).
+Introduit par le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2953).
+Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2953).
+
+Ordonnance de la CFB sur les bourses
+
+954.193
+
 3 Lorsque le prix de l’acquisition préalable inclut non seulement la valeur des titres
 
 de participation payés en espèces, mais aussi d’autres prestations importantes de
 l’acquéreur ou de l’aliénateur, telles l’octroi de garanties ou des prestations en
 nature, le prix minimum peut être augmenté ou diminué du montant correspondant à
 la valeur de ces autres prestations.
-4 L’augmentation
+4 Dans son rapport, l’organe de contrôle (art. 25 LBVM) atteste que l’augmentation
 
-ou la diminution doit être vérifiée par un organe de contrôle
-(art. 25 de la loi). Celui-ci établit un rapport et le soumet à la Commission des offres
-publiques d’acquisition au moins une semaine avant la publication de l’offre.
+ou la diminution selon l’al. 3 a été correctement effectuée et expose son calcul.16
 Art. 39
 
 Règlement du prix de l’offre
@@ -1022,12 +1048,6 @@ Règlement du prix de l’offre
 1 Le prix de l’offre peut être versé en espèces ou sous la forme d’un échange de
 
 titres de participation.
-14
-
-Ordonnance de la CFB sur les bourses
-
-954.193
-
 2 L’échange avec des titres de participation est possible même si l’acquisition pré-
 
 alable a eu lieu en espèces.
@@ -1067,6 +1087,17 @@ Evaluation des titres de participation
 
 participation offerts en échange; l’évaluation doit être vérifiée par un organe de
 contrôle.
+16
+
+Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2953).
+
+15
+
+954.193
+
+Crédits
+
 2 Lorsque des titres de participation non cotés, ou des titres de participation cotés
 
 mais dont le marché est peu liquide, sont offerts en échange ou ont été échangés lors
@@ -1080,12 +1111,6 @@ En accord avec la Commission des banques, la Commission des offres publiques
 d’acquisition peut, pour de justes motifs, accorder à l’offrant des dérogations aux
 dispositions de cette section (art. 37 à 42) dans des cas particuliers.
 
-15
-
-954.193
-
-Crédits
-
 Chapitre 5
 
 Dispositions finales
@@ -1094,7 +1119,7 @@ Art. 44
 
 Abrogation du droit en vigueur
 
-L’ordonnance de la CFB du 21 octobre 1996 sur les bourses10 est abrogée.
+L’ordonnance de la CFB du 21 octobre 1996 sur les bourses17 est abrogée.
 Art. 45
 
 Publicité des participations
@@ -1121,7 +1146,18 @@ peut plus être invoquée.
 de concert avec des tiers ou des membres d’un groupe organisé ne sont pas soumises
 à l’obligation de déclarer, sauf si elles entraînent un changement important du type
 de concertation ou de groupe.
+
+17
+
+16
+
+[RO 1997 108]
+
+Ordonnance de la CFB sur les bourses
+
 Art. 46
+
+954.193
 
 Contenu de la déclaration selon l’art. 51 de la loi
 (art. 51 LBVM)
@@ -1134,8 +1170,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-10
+17
 
-16
+954.193
 
-[RO 1997 108]
+18
+
+Crédits
