@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/97088/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/97092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Loi
 sur la procédure et la juridiction administratives
 du 6 octobre 1976
 ______________________________________________________________
+
 Le Grand Conseil du canton du Valais
 vu l'article 65 de la Constitution cantonale;
 sur proposition du Conseil d'Etat,
@@ -23,17 +24,25 @@ arrête:
 
 Première partie: Champ d'application et définitions
 1. Champ d'application
-Article premier Principe
-La présente loi régit la procédure suivie pour les affaires administratives relevant de l'administration et de la juridiction administrative.
-Art. 2
+Article premier11 Principes
+1
+La présente loi régit la procédure suivie pour les affaires administratives
+relevant de l'administration et de la juridiction administrative.
+2
+En outre, elle trouve application dans les affaires du droit des assurances
+sociales relevant de la Cour des assurances sociales.
+3
+Demeurent réservées les dispositions spéciales du droit public et du droit des
+assurances sociales.
+Art. 211
 Exceptions
 La présente loi n'est pas applicable:
 a) aux décisions administratives de première instance dont la nature exige
 qu'elles soient tranchées sur-le-champ et deviennent immédiatement exécutoires. Demeurent réservés les articles 62 et 63;
 b) à la procédure par-devant les autorités fiscales et à la procédure par-devant
 la commission cantonale de recours en matière d'impôt;
-c) lorsqu'il existe une voie de recours auprès du Tribunal cantonal des assurances ou auprès du Grand Conseil, ou encore lorsqu'il existe une autre
-voie de droit.
+c) lorsqu'il existe une voie de recours auprès du Grand Conseil, ou encore
+lorsqu'il existe une autre voie de droit.
 
 2. Définitions
 Art. 3
@@ -43,16 +52,16 @@ Sont considérés comme des autorités administratives les organes de l'administ
 et établissements de droit public.
 2
 Il en va de même des personnes et des organes privés chargés de l'accomplissement de tâches relevant du droit public.
-Art. 44
-Affaires administratives
-Sont réputées affaires administratives celles qui font l'objet d'une décision de
-la part d'une autorité administrative ou du Tribunal cantonal, appliquant le
-droit public fédéral, cantonal ou communal.
 
 172.6
 -24
 
-Art. 5
+Art. 4
+Affaires administratives
+Sont réputées affaires administratives celles qui font l'objet d'une décision de
+la part d'une autorité administrative ou du Tribunal cantonal, appliquant le
+droit public fédéral, cantonal ou communal.
+Art. 54
 Décision administrative
 1
 Sont considérées comme des décisions, au sens de l'article 4, les mesures
@@ -98,14 +107,13 @@ partie conteste sa compétence (art. 42, litt. a).
 2
 L'autorité qui se tient pour incompétente prend une décision d'irrecevabilité,
 si une partie prétend qu'elle est compétente (art. 42, litt. a).
-Art. 94
+
+172.6
+-3Art. 94
 Cour des conflits
 Les litiges relatifs à la compétence de l'autorité administrative de dernière
 instance ou du Tribunal cantonal sont tranchés définitivement par la Cour des
 conflits de compétence.
-
-172.6
--3-
 
 2. Récusation
 Art. 101,4
@@ -128,7 +136,7 @@ des voix, celui qui préside tranche.
 En cas de conflit sur la récusation d'un membre d'une autorité collégiale, la
 décision est prise par cette dernière en l'absence de ce membre. Dans les autres cas, la décision est prise par l'autorité ordinaire de recours (art. 42, litt. b).
 
-3. Représentation et assis tance, jonction et disjonction des causes
+3. Représentation et assistance, jonction et disjonction des causes
 Art. 114
 Mandataire et domicile élus
 1
@@ -148,17 +156,15 @@ Art. 11a4 Représentant ou mandataire désigné
 1
 Sauf disposition contraire de la législation spéciale, les parties peuvent agir
 collectivement pour la défense d'un intérêt juridique commun reposant sur un
-même état de fait. Un représentant doit être désigné; à défaut, le premier des
+
+172.6
+-4même état de fait. Un représentant doit être désigné; à défaut, le premier des
 signataires est considéré comme représentant.
 2
 Si de nombreuses personnes agissent collectivement ou individuellement
 pour défendre les mêmes intérêts, elles peuvent être invitées à choisir un ou
 plusieurs représentants communs pour la procédure.
-
-172.6
--44
-
-Art. 11b Jonction et disjonction
+Art. 11b4 Jonction et disjonction
 1
 L'autorité peut, d'office ou sur requête, joindre en une même procédure des
 affaires qui se rapportent à une situation de fait identique ou à une cause juridique commune.
@@ -203,15 +209,15 @@ réputés effectués dans le délai.
 Au surplus, les dispositions du Code des obligations (art. 77 et suivants) sont
 applicables.
 
+172.6
+-5-
+
 5. Entraide
 Art. 164
 1
 Les autorités administratives cantonales et communales sont tenues de fournir sans frais au Tribunal cantonal les renseignements et documents qu'il sollicite.
 2
 Abrogé.
-
-172.6
--5-
 
 6. Etablissement des faits
 a) Règles générales
@@ -249,7 +255,10 @@ membres, au bénéfice d'une formation juridique, ou de son secrétaire juriste.
 Il y a audition formelle d'un témoin lorsqu'il est avisé de son droit de refuser
 de déposer, invité à dire la vérité et rendu attentif aux sanctions pénales que le
 Code pénal suisse attache au faux témoignage (art. 307 et 309 CPS).
-4
+
+172.6
+-64
+
 Le Tribunal cantonal procède à l'audition des témoins selon les dispositions
 du Code de procédure civile.
 
@@ -258,10 +267,7 @@ Art. 194
 Principe
 1
 Les parties ont le droit d'être entendues par l'autorité compétente, verbalement ou par écrit, avant que ne soit prise une décision.
-
-172.6
--62
-
+2
 Lorsqu'un nombre indéterminé de personnes peut être touché par une décision, l'autorité, avant de prendre celle-ci, peut, pour les entendre, mettre à
 l'enquête publique la requête ou le projet de décision, en indiquant le lieu où
 les dossiers peuvent être consultés. L'autorité impartit un délai suffisant pour
@@ -303,22 +309,29 @@ avancées en temps utile et les allégations tardives qui paraissent décisives.
 Art. 24
 Modification ultérieure
 Lorsque la situation juridique d'une partie a été fixée par une décision, celle-ci
-ne doit pas être modifiée à son détriment, soit par l'autorité qui a pris la décision, soit par une autre autorité, sans que la possibilité ait été offerte à la partie
+ne doit pas être modifiée à son détriment, soit par l'autorité qui a pris la déci-
+
+172.6
+-7sion, soit par une autre autorité, sans que la possibilité ait été offerte à la partie
 de se déterminer sur les motifs invoqués.
 
 c) Consultation du dossier
 Art. 254
-Principe
-1
-La partie ou son mandataire a le droit de consulter le dossier de l'affaire administrative en cause au siège de l'autorité ou auprès de l'office que celle-ci
 
-172.6
--7désigne pour autant que cet envoi ne provoque pas de charges excessives.
+Principe
+
+1
+
+La partie ou son mandataire a le droit de consulter le dossier de l'affaire administrative en cause au siège de l'autorité ou auprès de l'office que celle-ci
+désigne pour autant que cet envoi ne provoque pas de charges excessives.
 2
 Elle peut exiger, en règle générale, la délivrance de copies contre émolument.
 Art. 26
+
 Exceptions: a) document secret
+
 1
+
 Lorsqu'un intérêt public ou privé prépondérant requiert qu'un document soit
 tenu secret à l'égard d'une partie, l'autorité appréciera s'il est possible de le
 porter confidentiellement à la connaissance de son mandataire.
@@ -331,8 +344,11 @@ son désavantage que si l'autorité lui en a communiqué, oralement ou par écri
 le contenu essentiel se rapportant à l'affaire et lui a donné en outre l'occasion
 de s'exprimer et de fournir des contre-preuves.
 Art. 27
+
 b) enquête officielle
+
 1
+
 L'autorité peut différer la consultation du dossier lorsque l'intérêt d'une enquête officielle non encore close l'exige.
 2
 La consultation par la partie de ses propres mémoires et des documents
@@ -346,6 +362,9 @@ Les dispositions du Code de procédure civile relatives à la preuve sont applic
 Art. 28a4
 L'autorité ou son président prend d'office ou sur demande les mesures provisionnelles nécessaires au maintien d'un état de fait ou de droit, ou à la sauvegarde d'intérêts compromis.
 
+172.6
+-8-
+
 Troisième partie: La procédure devant les autorités
 administratives
 1. La décision
@@ -357,10 +376,7 @@ L'autorité notifie sa décision à chaque partie par écrit. Même lorsque la d
 Si la nature de l'affaire l'exige, la décision est notifiée verbalement. Elle sera
 confirmée par écrit si l'intéressé, informé de son droit lors de la notification
 orale, le demande dans les cinq jours.
-
-172.6
--83
-
+3
 La décision écrite doit être motivée en fait et en droit. Elle est datée et signée. Elle mentionne les voies de recours ordinaires ouvertes aux parties et le
 délai de recours.
 4
@@ -403,7 +419,9 @@ Demande de reconsidération
 Une demande de reconsidération peut être déposée en tout temps; elle n'entraîne aucune interruption de délai.
 2
 L'autorité n'est tenue de reconsidérer sa décision que:
-a) si les circonstances ont été modifiées dans une notable mesure depuis la
+
+172.6
+-9a) si les circonstances ont été modifiées dans une notable mesure depuis la
 première décision;
 b) si le requérant invoque des faits ou des moyens de preuve importants dont
 il ne s'est pas prévalu dans la procédure antérieure, soit qu'il n'était pas en
@@ -413,10 +431,7 @@ Défaut de décision
 1
 Une partie peut en tout temps recourir pour déni de justice ou retard injustifié
 à l'autorité ordinaire de recours (art. 5, al. 4).
-
-172.6
--92
-
+2
 Si l'autorité saisie admet le recours, elle renvoie l'affaire à l'autorité inférieure en lui donnant des instructions impératives.
 3
 La partie qui subit un dommage du fait du retard non justifié a droit à une
@@ -451,17 +466,16 @@ La décision sur réclamation est seule susceptible de recours.
 Art. 34f
 Retrait
 La réclamation peut être retirée aussi longtemps que l'autorité n'a pas statué.
-Art. 34g Renvoi
+
+172.6
+- 10 Art. 34g Renvoi
 Les dispositions générales (art. 7-31) sont pour le surplus applicables à la procédure de réclamation.
 
 b) En droit pénal administratif
 Art. 34h9,10 Compétence matérielle§
 1
 La législation cantonale ou communale peut attribuer à une autorité administrative la poursuite et le jugement d'une contravention.
-
-172.6
-- 10 2
-
+2
 L'autorité administrative compétente doit se dessaisir en faveur de l'autorité
 d'instruction du for de l'infraction:
 a) si le contrevenant requiert un travail d'intérêt général à la place d'une
@@ -498,16 +512,15 @@ administratif, selon les modalités arrêtées par l'autorité administrative.
 Art. 35
 1
 L'autorité compétente a qualité pour constater par une décision, d'office ou
-sur demande, l'existence, l'inexistence ou l'étendue de droits ou d'obligations
+
+172.6
+- 11 sur demande, l'existence, l'inexistence ou l'étendue de droits ou d'obligations
 fondés sur le droit public.
 2
 Elle donne suite à une demande en constatation si le requérant rend vraisemblable qu'il a un intérêt digne de protection.
 3
 Aucun désavantage ne peut résulter pour la partie du fait qu'elle a agi en se
 fondant légitimement sur une décision de constatation.
-
-172.6
-- 11 -
 
 3. Exécution
 Art. 364
@@ -546,6 +559,9 @@ Art. 39
 c) proportionnalité
 L'autorité n'emploie pas de moyens de contrainte plus rigoureux que ne l'exigent les circonstances.
 
+172.6
+- 12 -
+
 4. Restitution de l'indu
 Art. 404
 1
@@ -555,9 +571,7 @@ qui a été versé en trop.
 Tant l'autorité que l'administré peuvent demander le remboursement de ce
 qui a été versé par erreur. La demande doit être faite dans le délai d'un an à
 partir du moment où le requérant a eu connaissance de son erreur et au plus
-
-172.6
-- 12 tard dans les dix ans dès le paiement sous peine de déchéance. L'autorité statue par décision sujette à recours.
+tard dans les dix ans dès le paiement sous peine de déchéance. L'autorité statue par décision sujette à recours.
 3
 Le montant à restituer porte intérêt au taux légal dès la demande.
 
@@ -597,7 +611,9 @@ Art. 444
 A qualité pour recourir:
 a) quiconque est atteint par la décision et a un intérêt digne de protection à ce
 qu'elle soit annulée ou modifiée;
-b) toute autre personne, organisation ou autorité que la loi autorise à recourir.
+
+172.6
+- 13 b) toute autre personne, organisation ou autorité que la loi autorise à recourir.
 2
 En revanche n'a pas qualité pour recourir celui qui a négligé d'agir devant
 une instance inférieure alors qu'il en avait la possibilité.
@@ -605,9 +621,6 @@ une instance inférieure alors qu'il en avait la possibilité.
 La qualité pour recourir est examinée d'office par l'autorité saisie.
 Art. 454
 Abrogé.
-
-172.6
-- 13 -
 
 3. Délais, motifs et mémoire de recours
 Art. 464
@@ -644,24 +657,20 @@ moyens de preuve, ainsi que des conclusions. Il est daté et signé par le recou
 3
 La décision attaquée et les documents servant de moyens de preuve, en possession du recourant, sont joints au mémoire.
 Art. 494
-
 Rectification
-
 1
-
 Si le recours ne satisfait pas aux exigences qui précèdent, ou si les conclusions ou les motifs du recourant n'ont pas la clarté nécessaire, sans que le recours soit manifestement irrecevable, l'autorité impartit au recourant un court
 délai supplémentaire pour rectifier son mémoire.
 2
 Elle avise en même temps le recourant que si le délai n'est pas utilisé, elle
 statuera sur la base du dossier ou, si les conclusions, les motifs ou la signature
 manquent, elle déclarera le recours irrecevable.
-Art. 50
+
+172.6
+- 14 Art. 50
 Mémoire complémentaire sollicité
 L'autorité de recours peut accorder, pour de justes motifs, au recourant qui le
 demande, un délai convenable pour compléter son recours.
-
-172.6
-- 14 -
 
 4. Effets du recours et instructions
 Art. 514
@@ -709,15 +718,14 @@ Art. 55
 c) échange d'écritures et conciliation
 L'autorité de recours invite les parties à un nouvel échange d'écritures, si elle
 le juge utile. Elle recherche la conciliation des parties, si l'affaire s'y prête.
-Art. 564
+
+172.6
+- 15 Art. 564
 d) dispositions applicables
 1
 Les règles générales de procédure, notamment celles relatives à l'établissement des faits (art. 17 à 28a) sont applicables.
 2
-Toutefois, l'autorité de recours notifiera aux parties la note ou le procèsverbal se rapportant à l'audition de personnes entendues à titre de renseigne-
-
-172.6
-- 15 ment lorsqu'ils sont versés au dossier postérieurement à sa consultation par les
+Toutefois, l'autorité de recours notifiera aux parties la note ou le procèsverbal se rapportant à l'audition de personnes entendues à titre de renseignement lorsqu'ils sont versés au dossier postérieurement à sa consultation par les
 parties.
 Art. 57
 Nouvelle décision
@@ -761,14 +769,12 @@ Elle peut modifier la décision attaquée à l'avantage d'une partie.
 2
 Elle peut modifier la décision attaquée au détriment d'une partie, lorsque
 celle-là viole la loi ou repose sur une constatation inexacte ou incomplète des
-faits.
-3
-Si l'autorité de recours envisage de modifier la décision attaquée au détriment de la partie recourante, elle l'informe de son intention et lui donne l'occasion de s'exprimer.
 
 172.6
-- 16 4
-
-Art. 61a Délai pour statuer
+- 16 faits.
+3
+Si l'autorité de recours envisage de modifier la décision attaquée au détriment de la partie recourante, elle l'informe de son intention et lui donne l'occasion de s'exprimer.
+Art. 61a4 Délai pour statuer
 1
 Le délai pour statuer est fixé à six mois à compter du dépôt du recours.
 2
@@ -809,14 +815,16 @@ premier alinéa.
 observé et contenir les conclusions prises pour le cas où une nouvelle décision
 sur recours interviendrait.
 
+172.6
+- 17 -
+
 7. Interprétation et rectifications
 Art. 644
 1
+
 A la demande écrite d'une partie, l'autorité de recours interprète sa décision
 lorsqu'elle contient des obscurités ou des contradictions dans le dispositif ou
-
-172.6
-- 17 entre le dispositif et les motifs.
+entre le dispositif et les motifs.
 2
 Un nouveau délai de recours ne commence à courir qu'en cas d'interprétation
 et dès sa notification.
@@ -825,46 +833,48 @@ D'office ou à la demande écrite d'une partie, l'autorité de recours peut rect
 
 Cinquième partie: La juridiction du Tribunal cantonal
 1. Organisation du Tribunal cantonal
-Art. 654
-Cour de droit public
+Art. 654,11 Juridiction de droit administratif et de droit des assurances
+sociales
 1
-Le Tribunal administratif cantonal au sens de l'article 65 de la Constitution
-cantonale forme une cour du Tribunal cantonal: la Cour de droit public.
+
+Le Tribunal administratif cantonal constitue une cour du Tribunal cantonal:
+la Cour de droit public.
 2
-Le Tribunal cantonal, par sa Cour de droit public, connaît des recours de
-droit administratif (art. 72) et des actions de droit administratif (art. 82).
+Le Tribunal cantonal des assurances constitue une cour du Tribunal cantonal:
+la Cour des assurances sociales.
 3
-La Cour de droit public se compose de trois juges; elle siège à cinq juges
-lorsqu'elle est appelée à trancher des questions de principe intéressant la jurisprudence ou l'administration.
+La Cour de droit public et la Cour des assurances sociales peuvent connaître
+par un juge unique:
+a) des recours contre une décision d'un département;
+b) des recours portant sur un point de procédure;
+c) des recours contre les décisions provisionnelles, incidentes et préjudicielles
+susceptibles d'un recours séparé.
 4
-Des décisions peuvent être prises par voie de circulation, dans les limites du
-règlement.
-Art. 664
-Organisation judiciaire
-Les dispositions de la loi d'organisation judiciaire et de son décret d'exécution
-sont applicables en ce qui concerne:
+Abrogé
+Art. 664,11 Organisation judiciaire
+Les dispositions de la loi d'organisation judiciaire et de son règlement d'exécution sont applicables en ce qui concerne:
 a) les juges, les greffiers, les huissiers et le personnel de chancellerie;
-b) le fonctionnement de la Cour de droit public;
+b) le fonctionnement de la Cour de droit public et de la Cour des assurances
+sociales;
 c) la haute surveillance exercée par le Grand Conseil;
 d) l'autonomie financière.
 Art. 67-714
 Abrogés.
 
+172.6
+- 18 -
+
 2. Le Tribunal cantonal comme autorité de recours
-Art. 724
-Compétence
-Le Tribunal cantonal connaît des recours de droit administratif formés contre
-les décisions rendues en dernière instance par les autorités administratives
-(art. 3) dans les affaires administratives (art. 4 et 5).
+a) Juridiction de droit administratif
+Art. 724,11 Compétence
+Sous réserve de dispositions légales contraires, le Tribunal cantonal connaît
+des recours de droit administratif formés contre les décisions rendues en dernière instance par les autorités administratives (art. 3) dans les affaires administratives (art. 4 et 5).
 Art. 734
 Délégation de compétence
 Dans les affaires administratives, pour lesquelles le Conseil d'Etat était jusqu'ici (1er janvier 1978) seule autorité de décision, mais qui seront en dernière
 instance de la compétence du Tribunal cantonal dès l'entrée en vigueur de la
 présente loi, la compétence de statuer en première instance est transférée du
-Conseil d'Etat au département intéressé, sauf si la Constitution cantonale pré-
-
-172.6
-- 18 voit la compétence unique du Conseil d'Etat.
+Conseil d'Etat au département intéressé, sauf si la Constitution cantonale prévoit la compétence unique du Conseil d'Etat.
 Art. 73a4 Recours direct
 1
 Lorsque, dans une affaire sujette à recours auprès du Tribunal cantonal, le
@@ -879,52 +889,43 @@ sans rendre une décision, saisir directement le Tribunal cantonal du litige si:
 a) seule une question de droit est soulevée (art. 78, litt. a);
 b) l'inopportunité est invoquée et que ce grief est recevable devant le Tribunal
 cantonal (art. 78, litt. b).
-Art. 744
-
-Irrecevabilité du recours de droit administratif:
+Art. 744,11 Irrecevabilité du recours de droit administratif:
 a) en raison de l'instance compétente
 Le recours de droit administratif n'est pas recevable lorsque l'affaire relève de
-la compétence du Grand Conseil, du Tribunal cantonal des assurances ou lorsqu'il existe une autre voie de droit ordinaire.
-Art. 751,4,5,6
-b) selon l'objet de décisions
+la compétence du Grand Conseil, de la Cour des assurances sociales ou lorsqu'il existe une autre voie de droit ordinaire.
+Art. 751,4,5,6,11 b) selon l'objet de décisions
 Le recours de droit administratif n'est pas recevable:
-a) contre les décisions relatives à l'approbation d'actes législatifs et de plans
-d'affectation;
-b) contre l'octroi ou le refus d'un sursis ou de la remise de contributions dues;
+a) contre les décisions relatives à l'approbation d'actes législatifs;
+b) abrogé;
 c) abrogé;
 d) contre les décisions relatives à l'exercice de la haute surveillance sur l'administration cantonale;
-e) contre l'octroi ou le refus de subventions, de crédits, de garanties, d'indemnités et d'autres prestations pécuniaires de droit public auxquels la législation ne confère pas un droit;
-f) contre les décisions sur le résultat d’examen, sauf pour arbitraire ou violation des règles de procédure;
+e) contre l'octroi ou le refus de subventions, de crédits, de garanties, d'indemnités et d'autres prestations pécuniaires de droit public auxquels la législa-
+
+172.6
+- 19 tion ne confère pas un droit;
+f) abrogé;
 g) contre les décisions en matière de planification sanitaire;
 h) contre les décisions concernant les nominations, les promotions et les
 transferts d'agents exerçant une fonction publique.
-Art. 764
-c) selon le domaine juridique
+Art. 764,11 c) selon le domaine juridique
 Le recours de droit administratif n'est pas recevable:
-a) contre les décisions en matière de défense nationale et de protection civile
-dans la mesure où elles ne peuvent pas faire directement l'objet d'un recours de droit administratif devant le Tribunal fédéral, ainsi que contre les
-décisions concernant la sûreté intérieure du canton;
-b) contre les décisions admettant ou refusant l'inscription d'un électeur sur la
-liste électorale;
-
-172.6
-- 19 c) contre les décisions en matière de poursuite pénale;
+a) contre les décisions concernant la sûreté intérieure du canton;
+b) abrogé;
+c) abrogé;
 d) abrogé;
 e) abrogé;
 f) abrogé;
 g) abrogé;
-h) contre les décisions en matière de ponts et de chaussées lorsqu'elles ont
-trait à la division, à la classification, à l'affectation, à la désaffectation et à
-la cancellation des routes;
-i) contre les décisions en matière de circulation routière lorsqu'elles concernent les mesures réglant la circulation en fonction des conditions locales et
-la signalisation des routes;
-k) contre les décisions relatives au droit des assurances sociales;
+h) contre les décisions du Grand Conseil en matière de ponts et de chaussées
+lorsqu'elles ont trait à la classification des routes;
+i) abrogé;
+k) abrogé;
 l) contre les décisions en matière d'impôt lorsqu'elles concernent l'indexation
 sur le plan communal (art. 178 de la loi fiscale), le principe d'adhérer à une
 convention sur la répartition intercommunale de l'impôt ou les modalités de
 répartition (art. 186 de la loi fiscale) et le dépôt des comptes et du budget
 (art. 231 de la loi fiscale);
-m) contre les décisions relatives à l'emplacement d'une décharge ou d'une installation pour traiter des déchets.
+m) abrogé.
 Art. 77
 d) selon la nature procédurale des décisions
 Le recours de droit administratif n'est pas recevable:
@@ -937,12 +938,18 @@ c) contre les mesures relatives à l'exécution de décisions, sauf pour violati
 de l'article 39 (principe de la proportionnalité);
 d) contre les décisions sur la révocation totale ou partielle de décisions contre
 lesquelles le recours de droit administratif n'est pas ouvert.
+Art. 77bis11 e) exception à l'irrecevabilité du recours de droit administratif
+Dans les causes visées aux articles 75 et 76, le recours de droit administratif
+est néanmoins recevable lorsque le droit fédéral exige qu'un tribunal supérieur
+statue comme autorité précédant immédiatement le Tribunal fédéral.
 Art. 78
 Règles de procédure: a) motifs de recours
 Le recours peut être formé:
 a) pour violation du droit, y compris l'excès ou l'abus du pouvoir d'appréciation et la constatation inexacte ou incomplète de faits pertinents;
 b) pour inopportunité:
-1. de décisions sur l'accès à un établissement de droit public;
+
+172.6
+- 20 1. de décisions sur l'accès à un établissement de droit public;
 2. de décisions sur la protection des mineurs;
 3. de décisions sur l'internement administratif;
 4. de décisions susceptibles d'être attaquées auprès d'une instance fédérale
@@ -955,10 +962,7 @@ Le Tribunal cantonal ne peut aller au-delà des conclusions du recourant, ni
 modifier la décision attaquée à son détriment.
 2
 Il n'est pas lié par la motivation des conclusions du recourant.
-
-172.6
-- 20 3
-
+3
 La présentation de moyens nouveaux en fait et en droit est recevable, sauf
 disposition légale contraire.
 4
@@ -987,7 +991,23 @@ d) application subsidiaire
 Pour le surplus, les dispositions du Code de procédure civile sont applicables
 subsidiairement.
 
-3. Le Tribunal administratif comme juridiction unique
+b) Juridiction de droit des assurances sociales
+Art. 81bis11 Compétence
+1
+Le Tribunal cantonal connaît, en instance unique, des recours dans le domaine des assurances sociales.
+2
+Sous réserve des dispositions spéciales de la législation fédérale et cantonale,
+la procédure devant la juridiction de droit administratif s'applique par analogie.
+3
+Toutefois, la Cour des assurances sociales n'est pas liée par les conclusions
+
+172.6
+- 21 des parties. Elle peut réformer la décision au détriment du recourant ou lui
+accorder plus que requis; elle doit cependant donner aux parties l'occasion de
+se prononcer ou de retirer le recours.
+
+3. Le Tribunal cantonal comme juridiction unique
+a) Action de droit public
 Art. 824
 Compétence: a) recevabilité de l'action
 Le Tribunal cantonal connaît, comme juridiction unique, des actions relatives
@@ -1006,9 +1026,7 @@ sous réserve de la compétence du Grand Conseil concernant l'attribution
 d'un territoire;
 e) abrogé;
 f) abrogé;
-
-172.6
-- 21 g) autres affaires à trancher par le Tribunal cantonal, comme instance unique,
+g) autres affaires à trancher par le Tribunal cantonal, comme instance unique,
 en vertu d'une loi cantonale;
 h) autres contestations de droit public pour lesquelles la loi fédérale prévoit
 une autorité judiciaire cantonale en première instance.
@@ -1027,7 +1045,9 @@ Art. 854
 Procédure: a) application par analogie
 Sont applicables par analogie à l'action de droit administratif les règles de
 procédure régissant le recours de droit administratif devant le Tribunal cantonal, sous réserve
-a) des dispositions spéciales contraires;
+
+172.6
+- 22 a) des dispositions spéciales contraires;
 b) des articles 86 et 87 de la présente loi.
 Art. 86
 b) conciliation
@@ -1048,8 +1068,10 @@ d) Le prononcé mentionne brièvement les opérations de l'instruction, les déc
 e) Le jugement rendu en l'absence des parties n'a pas les effets d'un jugement
 contumacial.
 
-172.6
-- 22 -
+b) Action de droit des assurances sociales
+Art. 87bis11 Procédure
+La procédure de l'action de droit public s'applique par analogie devant la Cour
+des assurances sociales statuant sur une action de droit des assurances sociales.
 
 Sixième partie: Frais et dépens
 Art. 884,8 Frais: a) en général
@@ -1071,7 +1093,9 @@ Celui qui provoque des frais inutiles est tenu de les supporter dans chaque
 cas, même s'il obtient gain de cause.
 6
 Si l'administration de preuves entraîne des frais relativement élevés, l'autorité
-peut subordonner l'admission des preuves à la condition que la partie avance
+
+172.6
+- 23 peut subordonner l'admission des preuves à la condition que la partie avance
 les frais dans le délai qui lui est imparti.
 Art. 894,8 b) en cas de recours
 1
@@ -1103,9 +1127,7 @@ Le dispositif indique le montant des dépens alloués qui, lorsqu'il n'est pas
 fisc cantonal ou communal.
 3
 Aucune indemnité pour les frais de procédure n'est allouée, en règle générale, aux autorités et organismes chargés de tâches de droit public qui obtiennent gain de cause.
-
-172.6
-- 23 Art. 924,8
+Art. 924,8
 
 Frais et dépens devant le Tribunal cantonal comme instance unique
 Aucune sûreté ni aucun cautionnement ne seront requis des corporations publiques.
@@ -1122,7 +1144,10 @@ Art. 95
 Abrogations
 1
 Sont abrogées toutes les dispositions contraires à la présente loi, notamment:
-1. la loi du 1er décembre 1877 sur l'organisation et les attributions du Tribunal du contentieux de l'administration;
+1. la loi du 1er décembre 1877 sur l'organisation et les attributions du Tribu-
+
+172.6
+- 24 nal du contentieux de l'administration;
 2. l'arrêté du 11 octobre 1966 concernant la procédure administrative pardevant le Conseil d'Etat et ses départements
 2
 La présente loi et ses dispositions d'exécution sont applicables en lieu et
@@ -1153,9 +1178,7 @@ membres du Tribunal cantonal.
 Article 3:
 La Cour est assistée du chancelier ou du vice-chancelier d'Etat agissant en
 qualité de greffier.
-
-172.6
-- 24 Article 4:
+Article 4:
 Les dispositions relatives à la procédure de recours devant la Cour de droit
 public du Tribunal cantonal sont applicables par analogie.
 Article 5:
@@ -1173,7 +1196,9 @@ Article 7:
 La décision doit être rendue et le dispositif du jugement notifié dans les 30
 jours suivant le dépôt de la dernière écriture.
 Article 8: abrogé.
-3. Loi fiscale du 10 avril 1976
+
+172.6
+- 25 3. Loi fiscale du 10 avril 1976
 cf. texte de la loi fiscale
 4. Loi du 29 janvier 1988 sur la profession d'avocat et l'assistance judiciaire
 et administrative.
@@ -1199,8 +1224,8 @@ Le président du Grand Conseil: H. Bumann
 Les secrétaires: E. Rossier, P. Pfammater
 
 172.6
-- 25 Intitulé et modifications
-L sur la procédure et la juridiction administratives
+- 26 Intitulé et modifications
+L sur la procédure et la juridi ction administratives
 du 6 octobre 1976
 1
 L sur le régime communal du 13 novembre 1980: a.:
@@ -1233,6 +1258,9 @@ L modifiant le code de procédure pénale du 27 juin
 2000 : n.t.: art. 34h,k,l; n.: art. 34m
 10
 modification du 14 septembre 2006: n.t.: art. 34h34l
+11
+modification du 9 novembre 2006: n.: art. 77bis,
+81bis, 87bis; n.t.: art. 1, 2, 65, 66, 72, 74-76
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -1281,3 +1309,7 @@ RO/VS 2000, 55
 BO No 38/2006
 
 1.1.2007
+
+BO No 48/2006
+
+1.7.2007
