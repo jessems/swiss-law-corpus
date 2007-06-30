@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Ordinanza del 7 settembre 1994 sulla protezione delle paludi d'importanza nazionale (Ordinanza sulle paludi)"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20050801-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla protezione delle paludi d’importanza nazionale
 451.33
 
 (Ordinanza sulle paludi)
-del 7 settembre 1994 (Stato 12 luglio 2005)
+del 7 settembre 1994 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
@@ -38,8 +38,8 @@ Descrizione degli oggetti
 grante della presente ordinanza.
 2 La pubblicazione può essere consultata in ogni momento presso l’Ufficio federale
 
-dell’ambiente, delle foreste e del paesaggio (Ufficio federale) e presso i Cantoni.3
-Questi ultimi designano i servizi interessati.
+dell’ambiente3 (Ufficio federale) e presso i Cantoni.4 Questi ultimi designano i
+servizi interessati.
 Art. 3
 
 Delimitazione degli oggetti
@@ -50,11 +50,6 @@ netto sufficienti dal punto di vista ecologico. Sentono dapprima i proprietari f
 e i gestori, quali agricoltori e selvicoltori, nonché i titolari di concessioni e autorizzazioni per costruzioni ed impianti.
 2 Nell’ambito di concezioni e piani settoriali della Confederazione che si riferiscono
 a costruzioni ed impianti, i Cantoni sentono anche i servizi federali competenti.
-3 Se non sono stati ancora definiti i tracciati di confine, l’autorità cantonale com-
-
-petente adotta, su richiesta, provvedimenti per l’accertamento dell’appartenenza di
-un fondo a un oggetto. Il richiedente deve poter dimostrare che tale accertamento ha
-un interesse degno di protezione.
 
 RU 1994 2092
 1
@@ -62,6 +57,10 @@ RS 451
 2
 [CS 1 3; RU 1988 352]
 3
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+4
 Nuovo testo giusta il n. I 3 dell’O del 15 gen. 2003 che modifica le disposizioni sulla
 consultazione delle pubblicazioni relative alle ordinanze sui biotopi conformemente
 all’art. 18a LPN (RU 2003 249).
@@ -69,9 +68,15 @@ all’art. 18a LPN (RU 2003 249).
 1
 
 451.33
-Art. 4
 
 Protezione della natura e del paesaggio
+
+3 Se non sono stati ancora definiti i tracciati di confine, l’autorità cantonale com-
+
+petente adotta, su richiesta, provvedimenti per l’accertamento dell’appartenenza di
+un fondo a un oggetto. Il richiedente deve poter dimostrare che tale accertamento ha
+un interesse degno di protezione.
+Art. 4
 
 Finalità della protezione
 
@@ -94,17 +99,17 @@ i piani e le prescrizioni che regolano le modalità di utilizzazione del suolo, 
 sensi della legislazione in materia di pianificazione del territorio, siano
 conformi alla presente ordinanza;
 
-b.4 siano vietati gli impianti o le costruzioni e qualsiasi modificazione del terreno, in particolare prosciugamenti, l’aratura del suolo paludoso e l’apporto di
-sostanze o preparati ai sensi dell’ordinanza del 18 maggio 20055 sui prodotti
-chimici o di biocidi ai sensi dell’ordinanza del 18 maggio 20056 sui biocidi;
+b.5 siano vietati gli impianti o le costruzioni e qualsiasi modificazione del terreno, in particolare prosciugamenti, l’aratura del suolo paludoso e l’apporto di
+sostanze o preparati ai sensi dell’ordinanza del 18 maggio 20056 sui prodotti
+chimici o di biocidi ai sensi dell’ordinanza del 18 maggio 20057 sui biocidi;
 fanno eccezione, fatte salve le lettere d ed e, unicamente le costruzioni, gli
 impianti e le modificazioni del terreno destinati a preservare la finalità della
 protezione;
 
-4
-
 5
+
 6
+7
 
 2
 
@@ -122,15 +127,8 @@ e.
 
 provvedimenti direttamente legati all’ubicazione presi per far fronte a
 catastrofi naturali vengano eseguiti nel pieno rispetto della natura ed esclusivamente per proteggere gli esseri umani; sono vietati i provvedimenti per
-proteggere costruzioni ed impianti attuati dopo il 1° giugno 1983 in zone
-delimitate quali pericolose o in regioni notoriamente pericolose;
 
-f.
-
-siano demoliti le costruzioni e gli impianti attuati dopo il 1° giugno 1983 e
-rimosso il terreno modificato dopo tale data, a spese di chi li ha eseguiti e
-causati, qualora dette opere o modifiche siano in contrasto con la finalità
-della protezione e non siano state autorizzate con decisione passata in giudiNuovo testo giusta il n. II 3 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+Nuovo testo giusta il n. II 3 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
 RS 813.11
@@ -140,9 +138,17 @@ RS 813.12
 
 O sulle paludi
 
-cato in base a zone di utilizzazione conformi alla legge federale del 22 giugno 1979 7 sulla pianificazione del territorio; ove non fosse possibile ripristinare lo stato originario del 1° giugno 1983 o il ripristino non sia
+proteggere costruzioni ed impianti attuati dopo il 1° giugno 1983 in zone
+delimitate quali pericolose o in regioni notoriamente pericolose;
+f.
+
+siano demoliti le costruzioni e gli impianti attuati dopo il 1° giugno 1983 e
+rimosso il terreno modificato dopo tale data, a spese di chi li ha eseguiti e
+causati, qualora dette opere o modifiche siano in contrasto con la finalità
+della protezione e non siano state autorizzate con decisione passata in giudicato in base a zone di utilizzazione conformi alla legge federale del 22 giugno 19798 sulla pianificazione del territorio; ove non fosse possibile ripristinare lo stato originario del 1° giugno 1983 o il ripristino non sia
 proporzionato alla finalità della protezione occorrerà provvedere ad una
 sostituzione o ad una compensazione confacente;
+
 g.
 
 sia mantenuto, e all’occorrenza migliorato, il regime idrico locale ove favorisse la rigenerazione della palude;
@@ -182,7 +188,7 @@ presi entro tre anni.
 
 paludi costituisce un onere considerevole, sarà concesso un termine di sei anni al
 massimo qualora si tratti di oggetti la cui conservazione non sia minacciata. Il
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni8 designa questi Cantoni.
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni9 designa questi Cantoni.
 Art. 7
 
 Protezione cautelare
@@ -190,15 +196,8 @@ Protezione cautelare
 Le costruzioni, gli impianti e le modificazioni del terreno come anche modificazioni
 notevoli dell’utilizzazione del suolo sono vietati fintanto che i Cantoni non avranno
 adottato provvedimenti di protezione e di manutenzione. I Cantoni possono autorizzare deroghe se compatibili con l’articolo 5.
-Art. 8
-
-Rimozione dei danni
-
-I Cantoni provvedono affinché in ogni occasione che si presenti siano rimossi per
-quanto possibile i danni esistenti agli oggetti.
-
-7
 8
+9
 
 RS 700
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
@@ -207,9 +206,15 @@ La designazione dell’unità amministrativa è stata adattata giusta l’art. 1
 3
 
 451.33
-Art. 9
+Art. 8
 
 Protezione della natura e del paesaggio
+
+Rimozione dei danni
+
+I Cantoni provvedono affinché in ogni occasione che si presenti siano rimossi per
+quanto possibile i danni esistenti agli oggetti.
+Art. 9
 
 Obblighi della Confederazione
 
@@ -237,8 +242,8 @@ previsti dalla presente ordinanza.
 2 Le indennità della Confederazione per i provvedimenti previsti giusta gli articoli 3,
 
 5 e 8 della presente ordinanza sono retti dagli articoli 17 e 19 dell’ordinanza del
-16 gennaio 19919 sulla protezione della natura e del paesaggio (OPN).10
-Art. 1211
+16 gennaio 199110 sulla protezione della natura e del paesaggio (OPN).11
+Art. 1212
 Art. 13
 
 Entrata in vigore
@@ -248,13 +253,13 @@ Entrata in vigore
 capoverso 2 lettera f.
 2 L’articolo 5 capoverso 2 lettera f entra in vigore simultaneamente alla modifica-
 
-zione della LPN12, proposta con messaggio del 26 giugno 199113.
+zione della LPN13, proposta con messaggio del 26 giugno 199114.
 
-9
 10
 11
 12
 13
+14
 
 4
 
@@ -268,17 +273,55 @@ FF 1991 III 897
 
 O sulle paludi
 
-Allegato 114
-(Art. 1)
+Allegato 115
+(art. 1)
 
 Elenco delle paludi di importanza nazionale
-N.
-
-Località
+N. Località
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
+
+Revisioni
+
+Cantone di Zurigo
+4 Langnauer Berg
+6 Gmeimatt
+7 Bibelaas
+9 Lunnergrien
+10 Lunnerallmend
+13 Riede im Jonental
+14 Bislikerhau-Riede
+18 Sennweid
+19 Hexengraben
+20 Südlich Seehüsli
+24 Schnabellücke
+26 Stumpenhölzlimoos
+27 Langmoos
+29 Gattikerweier
+31 Ägelsee
+34 Häglimoos
+36 Moos südlich Grünholz
+37 Arbach
+38 Rorholz
+39 Brüggen
+43 Ägertenried
+44 Chrutzelenmoos
+46 Grindel
+47 Grindelmoos
+48 Östlich Ändenholz
+49 Geeristegried/Spitzenmoos
+51 Streuweid
+52 Waldriede am Pfannenstiel
+55 Hinter Guldenen
+56 Bergmeilen
+57 Ambitzgi
+58 Wetziker Riet/Oberhöfler
+Riet/Schwändi/Hiwiler Riet
+65 Freecht
+68 Auen
+15
 
 Langnau am Albis
 Ottenbach
@@ -352,79 +395,6 @@ Stäfa
 1994
 1994
 
-Canton Zurigo
-4
-6
-7
-9
-10
-13
-14
-18
-19
-20
-24
-26
-27
-29
-31
-34
-36
-37
-38
-39
-43
-44
-46
-47
-48
-49
-51
-52
-55
-56
-57
-58
-65
-68
-14
-
-Langnauer Berg
-Gmeimatt
-Bibelaas
-Lunnergrien
-Lunnerallmend
-Riede im Jonental
-Bislikerhau-Riede
-Sennweid
-Hexengraben
-Südlich Seehüsli
-Schnabellücke
-Stumpenhölzlimoos
-Langmoos
-Gattikerweier
-Ägelsee
-Häglimoos
-Moos südlich Grünholz
-Arbach
-Rorholz
-Brüggen
-Ägertenried
-Chrutzelenmoos
-Grindel
-Grindelmoos
-Östlich Ändenholz
-Geeristegried/Spitzenmoos
-Streuweid
-Waldriede am Pfannenstiel
-Hinter Guldenen
-Bergmeilen
-Ambitzgi
-Wetziker Riet/Oberhöfler
-Riet/Schwändi/Hiwiler Riet
-Freecht
-Auen
-
 1996
 
 1996
@@ -432,101 +402,68 @@ Auen
 1996
 
 1996
-
+2007
 1996/
 2004
+2007
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 25 feb. 2004, in vigore dal 1° mag. 2004
-(RU 2004 1799).
+Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2585).
 
 5
 
 451.33
 
-Protezione della natura e del paesaggio
+N. Località
 
-N.
-
-Località
-
-69
-70
-71
-73
-75
-76
-77
-78
-79
-80
-83
-86
-87
-88
-91
-92
-149
-154
-156
-211
-236
-432
-434
-435
-834
-836
-838
-839
-841
-842
-
-Ütziker Riet
-Seeweidsee
-Lutiker Ried
-Adletshuser Riet
-Itziker Riet/Reitbacher Riet
-Laufenriet
-Bergli-Riet
-Hüsliriet
-Kämmoos
-Egelsee
-Turbenried im Rütiwald
-Sennhus
-Vorder Au
-Am Ausee
-Tüfiried/Katzentobel
-Feldbach
-Seelisberg
-Gmeindrüti-Ried/Moosried
-Grossweier
-Bichelsee
-Seewadel
-Hofschür
-Wappenswiler Riet
-Fischenthaler Riet
-Neerer See
-Überg Mas
-Warpeltal
-Mettmenhasler See
-Steinmaurer Riet
-Klotener Riet
-
-845
-846
-848
-849
-850
-851
-852
-853
-856
-859
-862
-865
-868
-15
+69 Ütziker Riet
+70 Seeweidsee
+71 Lutiker Ried
+73 Adletshuser Riet
+75 Itziker Riet/Reitbacher Riet
+76 Laufenriet
+77 Bergli-Riet
+78 Hüsliriet
+79 Kämmoos
+80 Egelsee
+83 Turbenried im Rütiwald
+86 Sennhus
+87 Vorder Au
+88 Am Ausee
+91 Tüfiried/Katzentobel
+92 Feldbach
+149 Seelisberg
+154 Gmeindrüti-Ried/Moosried
+156 Grossweier
+211 Bichelsee
+236 Seewadel
+432 Hofschür
+434 Wappenswiler Riet
+435 Fischenthaler Riet
+834 Neerer See
+836 Überg Mas
+838 Warpeltal
+839 Mettmenhasler See
+841 Steinmaurer Riet
+842 Klotener Riet
+845 Goldenes Tor/Rüti Allmend
+846 Winkler Allmend
+848 Chräenriet
+849 Chatzensee
+850 Hänsiried
+851 Allmend beim Chatzensee
+852 Gstöck/Ifang
+853 Schlosswinkel/Peterli
+856 Eigental-Riede
+859 Boppelser Weid
+862 Langenmoos
+865 Schachen
+868 Moos Schönenhof
+16
 
 6
+
+Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -549,7 +486,7 @@ Hombrechtikon
 Fischenthal
 Rüti
 Rüti, Wald
-Turbenthal15
+Turbenthal16
 Gossau
 Bäretswil
 Bäretswil
@@ -561,34 +498,23 @@ Niederhasli
 Dielsdorf, Steinmaur
 Kloten, Winkel, Oberglatt,
 Rümlang
-Goldenes Tor/Rüti Allmend Kloten, Winkel
-Winkler Allmend
+Kloten, Winkel
 Winkel, Oberglatt
-Chräenriet
 Regensdorf
-Chatzensee
 Regensdorf, Zürich
-Hänsiried
 Zürich
-Allmend beim Chatzensee Zürich
-Gstöck/Ifang
+Zürich
 Oberglatt, Rümlang
-Schlosswinkel/Peterli
 Oberglatt, Rümlang
-Eigental-Riede
 Kloten
-Boppelser Weid
 Boppelsen
-Langenmoos
 Weiningen
-Schachen
 Dietikon
-Moos Schönenhof
 Wallisellen
 
 La palude è situata nei Comuni di Turbenthal ZH/Bichelsee TG.
 
-Iscrizione Revisioni
+Iscrizione
 
 1994
 1994
@@ -633,6 +559,10 @@ Iscrizione Revisioni
 1994
 1994
 1994
+
+Revisioni
+
+2007
 
 1996
 1996
@@ -641,188 +571,143 @@ Iscrizione Revisioni
 
 O sulle paludi
 
-N.
+N. Località
 
-Località
+869 Hueb
+871 Beerimoos
+981 Erztal
+983 Rod
+1146 Rechbergmoosbachriede
+1147 Chaltenboden
+1151 Hinterbergried
+1152 Sagenhölzliriede
+1155 Mülibachried
+1156 Hüttner Seeli
+1297 Neeracher Riet
+1515 Oerlinger Riet
+1516 Dachsenhuser Riet
+1518 Husemersee
+1519 Truttikerried
+1521 Barchetsee
+1527 Dürrenbiel
+1528 Baldisriet
+1529 Gurisee
+2168 Wollwisli
+2169 Örmis
+2170 Wildert
+2174 Russiker Riet
+2175 Madetswiler Riet
+2182 Schnäggenwald
+2184 Ried Reinisbachtal
+2186 Chrutzelried
+2187 Storen
+2188 Böschen/Suelen/Stritgfänn
+2189 Hoperen/Hirzerenweid
+2190 Glattenriet
+2197 Bergholzriet/Ankenriet
+2199 Seewisen/Hostig
+2201 Sackriet
+2202 Seewadel
+2203 Pfaffenbrunnen
+2204 Zisetsriet
+2205 Grabenriet/Grossriet
+2207 Hüttenriet
+2209 Näppenacher
+2210 Hofhalden
+17
+18
 
 Comune(i)
 
-869
-871
-981
-983
-1146
-1147
-1151
-1152
-1155
-1156
-1297
-1515
-1516
-1518
-1519
-1521
-1527
-1528
-1529
-2168
-2169
-2170
-2174
-2175
-2182
-2184
-2186
-2187
-2188
-
-Hueb
-Beerimoos
-Erztal
-Rod
-Rechbergmoosbachriede
-Chaltenboden
-Hinterbergried
-Sagenhölzliriede
-Mülibachried
-Hüttner Seeli
-Neeracher Riet
-Oerlinger Riet
-Dachsenhuser Riet
-Husemersee
-Truttikerried
-Barchetsee
-Dürrenbiel
-Baldisriet
-Gurisee
-Wollwisli
-Örmis
-Wildert
-Russiker Riet
-Madetswiler Riet
-Schnäggenwald
-Ried Reinisbachtal
-Chrutzelried
-Storen
-Böschen/Suelen/Stritgfänn
-
-2189
-2190
-2197
-2199
-2201
-2202
-2203
-2204
-2205
-2207
-2209
-2210
-2211
-
-Hoperen/Hirzerenweid
-Glattenriet
-Bergholzriet/Ankenriet
-Seewisen/Hostig
-Sackriet
-Seewadel
-Pfaffenbrunnen
-Zisetsriet
-Grabenriet/Grossriet
-Hüttenriet
-Näppenacher
-Hofhalden
-Giwitzenried/Bächliried
-
 Zürich
-1994
 Wettswil
-1994
 Schlatt, Zell
-1994
 Wila, Wildberg
-1994
 Schönenberg
-1994
 Schönenberg, Wädenswil
-1994
 Schönenberg
-1994
 Schönenberg
-1994
 Schönenberg
-1994
-Hütten16
-1994
+Hütten17
 Höri, Neerach, Niederglatt
-1994
 Kleinandelfingen
-1994
 Ossingen
-1994
 Ossingen
-1994
 Truttikon
-1996
-Waltalingen17
-1996
+Waltalingen18
 Hettlingen
-1994
 Hettlingen
-1994
 Dägerlen, Dinhard
-1994
 Wangen-Brüttisellen
-1996
 Illnau
-1994
 Illnau
-1994
 Russikon
-1994
 Russikon
-1994
 Wila, Wildberg
-1994
 Wildberg
-1994
-Schwerzenbach, Volketswil 1994
+Schwerzenbach, Volketswil
 Greifensee, Uster
-1994
 Fällanden, Greifensee,
-1994
 Schwerzenbach
 Uster
-1994
 Uster
-1994
 Uster
-1994
-Egg, Maur, Mönchaltorf, Uster 1994
+Egg, Maur, Mönchaltorf,
+Uster
 Seegräben
-1994
 Uster
-1996
 Hittnau
-1994
 Bäretswil, Hittnau
-1994
 Bäretswil
-1994
 Bäretswil
-1998
 Bäretswil
-1994
 Hittnau
+
+Iscrizione
+
 1994
-Seegräben, Pfäffikon
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1996
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1998
+1994
 1994
 
-16
-17
-
-Iscrizione Revisioni
+Revisioni
 
 1996
 
@@ -830,9 +715,9 @@ Iscrizione Revisioni
 
 1996
 1996
-1996
+1996/
+2007
 
-1996
 1996
 
 La palude è situata nei Comuni di Hütten ZH/Wollerau SZ.
@@ -842,94 +727,61 @@ La palude è situata nei Comuni di Waltalingen ZH/Oberneunforn TG.
 
 451.33
 
-N.
-
 Protezione della natura e del paesaggio
 
-Località
+N. Località
 
 Comune(i)
 
+2211 Giwitzenried/Bächliried
+Seegräben, Pfäffikon
 2212 Robenhauserriet/Pfäffikersee Seegräben, Wetzikon,
 Pfäffikon
 2334 Weberzopf
-Richterswil18
+Richterswil19
 2616 Gubelried
 Schönenberg
 2779 Rüss-Spitz/Wannhüseren
-Maschwanden19
+Maschwanden20
 3848 Hagenholz
 Kappel am Albis
 3849 Chrutzelen
 Hausen am Albis, Rifferswil
 
-Iscrizione Revisioni
+Iscrizione
+
+Revisioni
 
 1994
+1994
+
+1996
+
 1996
 1994
 1994
 1996
 1996
 
-Canton Berna
-245
-247
-252
-264
+2007
 
-Mederlouwenen
-Träjen
-Schärpfi
-Turen/Chaltenbrunnen/
+Cantone di Berna
+245 Mederlouwenen
+247 Träjen
+252 Schärpfi
+264 Turen/Chaltenbrunnen/
 Stäckewäld
-Feldmoos
-Sytenvorsess
-Höhenschwandmoor
-Moore hinder der Egg
-Seemad
-Ueschisee
-
-265
-267
-268
-269
-280
-326
-328
-331
-361
-364
-367
-371
-373
-374
-382
-386
-490
-491
-1157
-1183
-1190
-1312
-1314
-1511
-1597
-1599
-18
-19
-
-8
+265 Feldmoos
+267 Sytenvorsess
+268 Höhenschwandmoor
+269 Moore hinder der Egg
+280 Seemad
+326 Ueschisee
 
 Guttannen
 Innertkirchen
 Meiringen
 Meiringen, Schattenhalb
-
-2004
-1996
-1994
-1996
 
 Gadmen
 Hasliberg
@@ -938,82 +790,88 @@ Hasliberg
 Hasliberg
 Amsoldingen, Höfen,
 Uebeschi
+328 Dittligsee
 Längenbühl
+331 Gwattlischenmoos
 Spiez, Thun
+361 Moor südlich Vorderi Schneit Saanen
+364 Glawis Fäng
 Saanen
-
-1994
-1996
-1996
-1998
-1996
-1996
-
-1996
-
-1994
-1994
-1994
-
-1996
-1996
-1996
-
-1994
-1996
-1994
-1998
-1996
-1996
-1996
-1996
-
-1996
-
-Dittligsee
-Gwattlischenmoos
-Moor südlich Vorderi
-Schneit
-Glawis Fäng
+367 Rossweidli/Horefäng
 Saanen
-Rossweidli/Horefäng
-Saanen
-Fidertschi
+371 Fidertschi
 Zweisimmen
-Füürbüel, Raafgarte
+373 Füürbüel, Raafgarte
 Zweisimmen, Saanen
-Lischigi Weid/Vierschröti
+374 Lischigi Weid/Vierschröti
 Zweisimmen, Saanen
-Am vordere Parwenge
+382 Am vordere Parwenge
 St. Stephan
-Albristmeder
+386 Albristmeder
 St. Stephan
-Tourbières de la Chaux
+490 Tourbières de la Chaux d’Abel Saint-Imier
+491 Les Pontins
 Saint-Imier
-d’Abel
-Les Pontins
-Saint-Imier
-Rohr Gsteig
-Gsteig
-Moore nördlich Toffelsweid Boltigen
-Seeberg
+1178 Chuchifang
+Boltigen
+1183 Moore nördlich Toffelsweid Boltigen
+1190 Seeberg
 Zweisimmen
-Etang de la Gruère
+1312 Etang de la Gruère
 Tramelan
-Pâturage du Droit
+1314 Pâturage du Droit
 Tramelan
-Oberste Gurbs
+1511 Oberste Gurbs
 Diemtigen
-Zubenweid
+1597 Zubenweid
 Gsteig
-Reusch
+1599 Reusch
 Gsteig
+1620 Tschärzis
+Gsteig
+19
+20
 
+8
+
+2004
+1996
+1994
+1996
+
+1996
+
+1994
+1996
 1996
 1998
 1996
 1996
+
+1996
+
 1994
+1994
+1994
+1994
+1996
+1994
+1998
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1994
+1996
+1996
+1996
+1996
+1996
+
 1996
 1996
 1996
@@ -1026,24 +884,18 @@ La palude è situata nei Comuni di Maschwanden ZH/Cham, Hünenberg ZG.
 
 1996
 
-1996
-
 451.33
 
 O sulle paludi
 
-N.
-
-Località
+N. Località
 
 Comune(i)
 
-1620 Tschärzis
-Gsteig
-1735 Moore südwestlich Hasler- Lenk
-berg
-1736 Moore südöstlich HaslerLenk
-berg
+Iscrizione
+
+1735 Moore südwestlich Haslerberg Lenk
+1736 Moore südöstlich Haslerberg Lenk
 1739 Moore auf Betelberg
 Lenk
 1740 Portweid Golderne
@@ -1058,8 +910,7 @@ Lenk
 Lenk
 1749 Cheerweid/Ufem Lähe
 Lenk
-1756 Schmidsfang/SatteleggGsteig
-bärgli
+1756 Schmidsfang/Satteleggbärgli Gsteig
 1757 Rohr Gsteig
 Gsteig
 1758 am ussere Saligrabe
@@ -1075,8 +926,7 @@ Lauenen
 Lauenen
 1768 Färrich
 Lauenen
-1770 Moor östlich TrütlisbergLauenen
-pass
+1770 Moor östlich Trütlisbergpass Lauenen
 1771 Ustigwald
 Lenk
 1775 Pöris
@@ -1086,14 +936,14 @@ Lenk
 1778 Lauenensee
 Lauenen
 2294 Le Fanel
-Gampelen, Ins20
+Gampelen, Ins21
 2376 Am See
 Mörigen, Täuffelen
 2377 Täuffeler Riet
 Täuffelen
 2383 Heidenweg
 Erlach, Twann
-2486 Wilermoos/Fräschelsweiher Kallnach21
+2486 Wilermoos/Fräschelsweiher Kallnach22
 2489 Wengi Moos
 Wengi
 2620 Chänelegg
@@ -1113,41 +963,37 @@ Zweisimmen
 Zweisimmen
 3034 Schwarzesee
 Zweisimmen
-20
+3035 Sparemoos
+Zweisimmen
+3036 Uf em Hubel
+Boltigen, Zweisimmen
+3038 Gammerschal
+Zweisimmen
+3040 Fäng/Hinder der Egg/Göüch Saanen
+3046 Lerchmatt/Schmittmoos
+Thierachern
 21
-
-Iscrizione Revisioni
-
-1996
-1996
-1996
-1996
-1994
-1996
-1994
-1994
-1994
-1996
-1996
+22
 
 1996
 1996
 1996
+1994
 1996
-
-1996
-1996
-1996
-1996
-1996
+1994
+1994
+1994
 1996
 1996
 1996
 1996
-
-1998
-1998
-
+1996
+1996
+1996
+1996
+1996
+1996
+1996
 1994
 1996
 1996
@@ -1161,14 +1007,27 @@ Iscrizione Revisioni
 1996
 1996
 1994
-
-1996
-
 1994
 1998
 1996
 1996
 1996
+1994
+1996
+1994
+1998
+1994
+
+Revisioni
+
+1996
+1996
+1996
+1996
+1998
+1998
+
+1996
 
 1996
 1996
@@ -1179,179 +1038,135 @@ Iscrizione Revisioni
 1996
 1996
 
-La palude è situata nei Comuni di Gampelen, Ins BE/Marin-EpagnierNE.
+1996
+1996
+1996
+
+La palude è situata nei Comuni di Gampelen, Ins BE/Marin-Epagnier NE.
 La palude è situata nei Comuni di Kallnach BE/Fräschels FR.
 
 9
 
 451.33
 
-Protezione della natura e del paesaggio
+N. Località
 
-N.
-
-Località
-
-3035
-3036
-3038
-3040
-3046
-3048
-3049
-3056
-3058
-3064
-3068
-3079
-3088
-3091
-3092
-3096
-3097
-
-Sparemoos
-Zweisimmen
-Uf em Hubel
-Boltigen, Zweisimmen
-Gammerschal
-Zweisimmen
-Fäng/Hinder der Egg/Göüch Saanen
-Lerchmatt/Schmittmoos
-Thierachern
-Grundmoos
-Rüti bei Riggisberg
-Büelberg/Würtnere
-Lenk
-Moore oberhalb Geilsbüel Adelboden
-Chlusi
-Adelboden
-Spittelmatte
-Kandersteg
-Dälmoos Achseten
-Frutigen
-Filfalle
-Kandersteg
-Schleifgraben
-Rüschegg
-Sortel/Althuser
-Guggisberg, Rüschegg
-Fischbächen
-Rüschegg
-Moore südlich Ottenleuebad Guggisberg
-Horbüelallmid/Schwanten- Guggisberg, Rüschegg
-büelallmid
-Schwarzenbühl/Fettbeder
-Rüschegg
-Ruuschi/Magerbad
-Rüschegg
-Selital
-Rüschegg
-Selibüel
-Rüschegg
-Walenhütten/Lauchboden
-Rüschegg
-Schwarzwasser/Bärgli
-Rüschegg
-Dürrentännli
-Rüschegg
-Schalenberg
-Rüschegg
-Moor westl. Wissenbach/
-Rüschegg
+3048 Grundmoos
+3049 Büelberg/Würtnere
+3056 Moore oberhalb Geilsbüel
+3058 Chlusi
+3064 Spittelmatte
+3068 Dälmoos Achseten
+3079 Filfalle
+3088 Schleifgraben
+3091 Sortel/Althuser
+3092 Fischbächen
+3096 Moore südlich Ottenleuebad
+3097 Horbüelallmid/Schwantenbüelallmid
+3099 Schwarzenbühl/Fettbeder
+3100 Ruuschi/Magerbad
+3101 Selital
+3105 Selibüel
+3106 Walenhütten/Lauchboden
+3108 Schwarzwasser/Bärgli
+3110 Dürrentännli
+3114 Schalenberg
+3115 Moor westl. Wissenbach/
 Grunigel
-Stierenberg/Alp Brändli
-Rüeggisberg, Rüti bei
-Riggisberg
-Chueberg/Schwändli
-Rüeggisberg, Rüti bei
-Riggisberg
-Ladengrat/Stäckhüttenberg Guggisberg
-Stierenmoos/Im lätzen
-Rüschegg
-Hengst
-Schönisei/Harzisboden
-Habkern, Oberried am
-Brienzersee22
-Schöriz
-Horrenbach-Buchen,
-Sigriswil
-Moos
-Horrenbach-Buchen
-Moore östlich Pfidertschegg Horrenbach-Buchen
-Fuchser
-Horrenbach-Buchen
-Horneggwald
-Horrenbach-Buchen
-Hornmettlen/Ruer
-Sigriswil
+3118 Stierenberg/Alp Brändli
 
-3099
-3100
-3101
-3105
-3106
-3108
-3110
-3114
-3115
-3118
-3120
-3121
-3135
-3360
-3457
-3458
-3459
-3460
-3463
-3464
-22
-
-10
+Protezione della natura e del paesaggio
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-1994
-1996
-1994
-1998
-1994
-1996
-1996
-1998
-1996
-1994
-1994
-1994
-1998
-1996
-1996
-1996
-1996
-1996
-1996
-1998
-1996
-1996
-1996
-1996
-1996
-1998
+Revisioni
+
+Rüti bei Riggisberg
+Lenk
+Adelboden
+Adelboden
+Kandersteg
+Frutigen
+Kandersteg
+Rüschegg
+Guggisberg, Rüschegg
+Rüschegg
+Guggisberg
+Guggisberg, Rüschegg
 
 1996
 1996
-1996
 1998
-
+1996
+1994
+1994
+1994
+1998
+1996
 1996
 1996
 1996
 
 1998
 
+Rüschegg
+Rüschegg
+Rüschegg
+Rüschegg
+Rüschegg
+Rüschegg
+Rüschegg
+Rüschegg
+Rüschegg
+
+1996
+1996
+1998
+1996
+1996
+1996
+1996
+1996
+1998
+
+Rüeggisberg, Rüti bei
+Riggisberg
+3120 Chueberg/Schwändli
+Rüeggisberg, Rüti bei
+Riggisberg
+3121 Ladengrat/Stäckhüttenberg
+Guggisberg
+3135 Stierenmoos/Im lätzen Hengst Rüschegg
+3360 Schönisei/Harzisboden
+Habkern, Oberried am
+Brienzersee23
+3457 Schöriz
+Horrenbach-Buchen,
+Sigriswil
+3458 Moos
+Horrenbach-Buchen
+3459 Moore östlich Pfidertschegg Horrenbach-Buchen
+3460 Fuchser
+Horrenbach-Buchen
+3463 Horneggwald
+Horrenbach-Buchen
+3464 Hornmettlen/Ruer
+Sigriswil
+3468 Schwändli/Hungerschwand
+Eriz, Horrenbach-Buchen
+3469 Moore nordöstlich Ober Sol Horrenbach-Buchen
+3470 Ällgäu
+Habkern
+3474 Hintere und Vordere Nollen Habkern
+3476 Moor zwischen Lombachalp Habkern
+und Teufen
+
+23
+
+10
+
 1996
 1996
 1996
@@ -1359,6 +1174,11 @@ Iscrizione Revisioni
 1996
 1996
 1996
+1996
+1996
+1996
+1996
+1998
 1996
 1996
 1996
@@ -1366,140 +1186,108 @@ Iscrizione Revisioni
 
 La palude è situata nei Comuni di Habkern, Oberried am Brienzersee BE/Flühli LU.
 
+1996
+1996
+1996
+
+1998
+
 451.33
 
 O sulle paludi
 
-N.
-
-Località
-
-3468
-3469
-3470
-3474
-3476
-
-Schwändli/Hungerschwand Eris, Horrenbach-Buchen
-Moore nordöstlich Ober Sol Horrenbach-Buchen
-Ällgäu
-Habkern
-Hintere und Vordere Nollen Habkern
-Moor zwischen Lombachalp Habkern
-und Teufen
-Dünzenegg/Tönimoos
-Sigriswil
-Im Rüeggers
-Sigriswil
-Moor östlich Unteres Hörnli Sigriswil
-Untere und Obere Mäscher Sigriswil
-Obere Zettenalp
-Sigriswil
-Zettenalp
-Sigriswil
-Hubelhörnli
-Sigriswil
-Moore südwestlich Grünen- Beatenberg, Habkern
-bergpass
-Wagenmoos/Mittleres See- Beatenberg, Eriz
-feld
-Schwendli
-Beatenberg
-Schluchhole
-Beatenberg, Eriz
-Teuftal
-Habkern
-Moore westlich RotenHabkern
-schwand
-Mad
-Habkern
-Bolsitenallmi/Chuelibrunnen Habkern
-In Erlen
-Habkern
-Schwendallmi
-Habkern
-Widmoos/Endorfallmi
-Sigriswil
-Allmi westlich Läger
-Habkern
-Bröndlisegg/Hinters Läger Habkern
-Moore westlich Bröndlisegg Habkern
-Waldeggallmi
-Beatenberg
-Büelbach
-Beatenberg, Habkern
-Vorderes Rotmösli
-Eriz
-Moor östlich Ober Breitwang Eriz
-Trogenmoos Süd
-Habkern
-Trogenmoos Nord
-Habkern
-Trogen
-Habkern
-Moore nördl. Grünenberg- Habkern
-pass
-Chüematte
-Beatenberg
-Moor östlich Gemmenalp
-Beatenberg
-Moor bei Lombachalp
-Habkern
-Bodmi
-Habkern
-Luegiboden
-Habkern
-Moore südlich Habchegg
-Habkern
-Habchegg
-Habkern
-
-3479
-3482
-3483
-3484
-3485
-3486
-3488
-3491
-3496
-3503
-3504
-3505
-3506
-3507
-3512
-3516
-3518
-3520
-3525
-3526
-3527
-3529
-3530
-3537
-3538
-3542
-3543
-3544
-3545
-3553
-3554
-3555
-3556
-3558
-3562
-3563
+N. Località
 
 Comune(i)
 
-Iscrizione Revisioni
+3479 Dünzenegg/Tönimoos
+Sigriswil
+3482 Im Rüeggers
+Sigriswil
+3483 Moor östlich Unteres Hörnli Sigriswil
+3484 Untere und Obere Mäscher
+Sigriswil
+3485 Obere Zettenalp
+Sigriswil
+3486 Zettenalp
+Sigriswil
+3488 Hubelhörnli
+Sigriswil
+3491 Moore südwestlich
+Beatenberg, Habkern
+Grünenbergpass
+3496 Wagenmoos/Mittleres Seefeld Beatenberg, Eriz
+3503 Schwendli
+Beatenberg
+3504 Schluchhole
+Beatenberg, Eriz
+3505 Teuftal
+Habkern
+3506 Moore westlich Rotenschwand Habkern
+3507 Mad
+Habkern
+3512 Bolsitenallmi/Chuelibrunnen Habkern
+3516 In Erlen
+Habkern
+3518 Schwendallmi
+Habkern
+3520 Widmoos/Endorfallmi
+Sigriswil
+3525 Allmi westlich Läger
+Habkern
+3526 Bröndlisegg/Hinters Läger
+Habkern
+3527 Moore westlich Bröndlisegg Habkern
+3529 Waldeggallmi
+Beatenberg
+3530 Büelbach
+Beatenberg, Habkern
+3537 Vorderes Rotmösli
+Eriz
+3538 Moor östlich Ober Breitwang Eriz
+3542 Trogenmoos Süd
+Habkern
+3543 Trogenmoos Nord
+Habkern
+3544 Trogen
+Habkern
+3545 Moore nördl. Grünenbergpass Habkern
+3553 Chüematte
+Beatenberg
+3554 Moor östlich Gemmenalp
+Beatenberg
+3555 Moor bei Lombachalp
+Habkern
+3556 Bodmi
+Habkern
+3558 Luegiboden
+Habkern
+3562 Moore südlich Habchegg
+Habkern
+3563 Habchegg
+Habkern
+3564 Moor zwischen Mirrenegg
+Oberried am Brienzersee
+und Ällgäu
+3565 Schärpfenberg
+Habkern
+3580 Alte Stand/Wischbääch
+Grindelwald
+3586 Hambiel/Rossboden
+Grindelwald
+3590 Uf Brandsbort/Schopfweid
+Grindelwald
+3593 In Schroteggen
+Grindelwald
+3595 Breitenmoostor/Alpiglen
+Grindelwald
+3599 nordöstlich Oberläger
+Grindelwald
 
-1998
-1996
-1996
-1996
-1996
+Iscrizione
+
+Revisioni
+
 1996
 1998
 1996
@@ -1513,9 +1301,6 @@ Iscrizione Revisioni
 1994
 1996
 1996
-
-1996
-
 1996
 1996
 1996
@@ -1535,6 +1320,19 @@ Iscrizione Revisioni
 1996
 1996
 1996
+1996
+1996
+1996
+1996
+1994
+
+1996
+
+1996
+
+1996
+1996
+1998
 1996
 1996
 1996
@@ -1543,120 +1341,99 @@ Iscrizione Revisioni
 
 451.33
 
-N.
-
 Protezione della natura e del paesaggio
 
-Località
+N. Località
 
 Comune(i)
 
-Iscrizione Revisioni
-
-3564 Moor zwischen Mirrenegg Oberried am Brienzersee
-1994
-und Ällgäu
-3565 Schärpfenberg
-Habkern
-1996
-3580 Alte Stand/Wischbääch
-Grindelwald
-1996
-3586 Hambiel/Rossboden
-Grindelwald
-1998
-3590 Uf Brandsbort/Schopfweid Grindelwald
-1996
-3593 In Schroteggen
-Grindelwald
-1996
-3595 Breitenmoostor/Alpiglen
-Grindelwald
-1996
-3599 nordöstlich Oberläger
-Grindelwald
-1996
 3614 Feldmoos
 Grindelwald
-1998
 3615 Sattelegg/Am undren Brand Grindelwald
-1998
 3616 Breitmoos
 Grindelwald
-1996
 3625 Station Wengernalp
 Lauterbrunnen
-1996
 3626 Wengernalp
 Lauterbrunnen
-1996
 3636 Wachseldornmoos
 Buchholterberg
-1994
 3640 Pfaffenmoos
 Eggiwil
-1996
 3655 Rotmoos
 Eriz
-1996
 3658 Wimmisalp/Innerer
 Schangnau
-1996
 Windbruch
 3662 Oberes Roseggli
 Schangnau
-1998
 3663 Gustiweidli/Obere Mastweid Schangnau
-1996
-3667 Schwandweid/
-Schangnau
-1996
-Büelmeschwand
+3667 Schwandweid/Büelmeschwand Schangnau
 3671 Weissenau
 Unterseen
-1994
 3680 Fulwasser
 Leissigen
-1994
 3685 Höll
 Büren an der Aare, Safnern
-1994
 3688 Alte Zihl
-Meienried, Safnern, Scheuren 1994
+Meienried, Safnern,
+Scheuren
 4001 Garti
 Lenk
-1994
 4002 Trüthartsweid
 Lenk
-1994
 4003 Stigelbergmad
 Lenk
-1994
 4004 Stieretungel
 Lauenen
-1994
 4005 Obers-Plani
 Saanen
-1994
 4006 Rüwlisepass
 St. Stephan
-1994
 4007 Chatzberg
 Lenk
-1994
 4008 Uf de Schibene
 Lenk
-1994
 
+Iscrizione
+
+1998
+1998
 1996
+1996
+1996
+1994
+1996
+1996
+1996
+
+Revisioni
 
 1998
 1996
 
+1998
+1996
+1996
+1994
+1994
+1994
+1994
+
 1996
 1996
 1996
 1996
+
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+
 1996
 1996
 1996
@@ -1666,19 +1443,23 @@ Lenk
 1996
 1996
 
-Canton Lucerna
-1238
-1240
-1241
-1244
-
-Forenmoos/Langenried
-Moosweiher
-Rotseeried Abfluss
-Forrenmoos/Meienstossmoos
+Cantone di Lucerna
+1238 Forenmoos/Langenried
+1240 Moosweiher
+1241 Rotseeried Abfluss
+1244 Forrenmoos/Meienstossmoos
 1245 Furenmoos/Dorschnei
 1246 Grüebli/Hintergrüebli
 1247 Leitiboden
+1251 Steinibachried
+1254 Röhrli
+2387 Seezopf/Seematt
+2393 Ronfeld
+2395 Mettlenmoos
+2399 Unterallmend/Perlen
+2401 Uffikoner Moos
+2402 Wauwilermoos
+2403 Hagimoos
 
 12
 
@@ -1686,73 +1467,9 @@ Adligenswil, Meggen
 Adligenswil, Udligenswil
 Ebikon
 Schwarzenberg
-
-1994
-1994
-1994
-1996
-
 Kriens
 Kriens
 Kriens
-
-1994
-1994
-1994
-
-1996
-
-451.33
-
-O sulle paludi
-
-N.
-
-Località
-
-Comune(i)
-
-Iscrizione Revisioni
-
-1251
-1254
-2387
-2393
-2395
-2399
-2401
-
-Steinibachried
-Röhrli
-Seezopf/Seematt
-Ronfeld
-Mettlenmoos
-Unterallmend/Perlen
-Uffikoner Moos
-
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-
-2402
-2403
-2405
-2407
-2409
-2411
-2480
-2785
-2913
-2926
-2928
-2931
-2938
-2944
-
 Horw
 Kriens
 Hitzkirch, Retschwil
@@ -1763,6 +1480,85 @@ Buchs, Dagmersellen,
 Uffikon
 Schötz
 Kottwil
+
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+
+1996
+
+1996
+
+451.33
+
+O sulle paludi
+
+N. Località
+
+2405 Zällmoos
+2407 Juchmoos
+2409 Ostergau
+2411 Schorenmoos
+2480 Tuetenseeli
+2785 Altmoos
+2913 Ärtig/Feldimoos
+2926 Riede um Boneren
+2928 Rotstock/Unter Honegg
+2931 Schofberg
+2938 Mülimäs
+2944 Breitried/Cholhütten/Hohrüti
+2950 Rischigenmatt/Chrüzliegg
+3002 Weiherried
+3253 Hefti/Salzboden
+3254 Tällenmoos im Hilferental
+3255 Hilferenpass
+3256 Toregg
+3257 Portenalp
+3258 Ahornenweid
+3261 Bleikenboden/Schüfilimoos
+3273 Trogenwald
+3274 Glaubenberg/Hinter Rotbach
+3279 Junkholz
+3280 Gloggenmatt
+3283 Stächelegg
+3285 Salwiden
+3286 Ochsenweid/Schwand/Gwün
+3289 Hagleren
+3296 Schwarzenegg/Steinetli
+3297 Laubersmadghack/Bärsel
+3300 Totmoos
+3317 Egghütten
+3321 Schaftelenmoos/Stäldili/
+Sattelpass
+3324 Guggenen
+3328 Wasserfallenegg/Grön
+3352 Müseren
+3353 Südlich Ober Saffertberg
+24
+25
+26
+27
+28
+29
+30
+
+Comune(i)
+
+Iscrizione
+
 Sursee
 Oberkirch
 Grosswangen, Willisau Land
@@ -1770,79 +1566,33 @@ Nottwil
 Menznau
 Aesch, Mosen
 Schwarzenberg
-Kriens, Schwarzenberg23
+Kriens, Schwarzenberg24
 Schwarzenberg
 Schwarzenberg
 Kriens
 Horw
-
-Wauwilermoos
-Hagimoos
-Zällmoos
-Juchmoos
-Ostergau
-Schorenmoos
-Tuetenseeli
-Altmoos
-Ärtig/Feldimoos
-Riede um Boneren
-Rotstock/Unter Honegg
-Schofberg
-Mülimäs
-Breitried/Cholhütten/
-Hohrüti
-Rischigenmatt/Chrüzliegg Entlebuch24
-Weiherried
-Udligenswil25
-Hefti/Salzboden
+Entlebuch25
+Udligenswil26
 Escholzmatt, Flühli
-Tällenmoos im Hilferental Flühli
-Hilferenpass
 Flühli
-Toregg
 Flühli
-Portenalp
 Flühli
-Ahornenweid
 Flühli
-Bleikenboden/Schüfilimoos Flühli
-Trogenwald
-Entlebuch26
-Glaubenberg/Hinter RotEntlebuch27
-bach
-Junkholz
 Flühli
-Gloggenmatt
 Flühli
-Stächelegg
+Entlebuch27
+Entlebuch28
 Flühli
-Salwiden
 Flühli
-Ochsenweid/Schwand/Gwün Flühli
-
-2950
-3002
-3253
-3254
-3255
-3256
-3257
-3258
-3261
-3273
-3274
-3279
-3280
-3283
-3285
-3286
-23
-24
-25
-26
-27
-
-1996
+Flühli
+Flühli
+Flühli
+Flühli
+Flühli
+Flühli
+Flühli29
+Flühli
+Flühli30
 
 1994
 1994
@@ -1857,8 +1607,6 @@ Ochsenweid/Schwand/Gwün Flühli
 1994
 1994
 1994
-1994
-1994
 1996
 1996
 1996
@@ -1874,237 +1622,143 @@ Ochsenweid/Schwand/Gwün Flühli
 1996
 1994
 1994
+1996
+1994
+1994
+1994
+1996
+1996
+
+Flühli
+Flühli
+Escholzmatt
+Flühli
+
+1996
+1996
+1994
+1996
+
+Revisioni
 
 1996
 
 1996
+
+1996
+2007
 
 La palude è situata nei Comuni di Kriens, Schwarzenberg LU/Hergiswil NW.
 La palude è situata nei Comuni di Entlebuch LU/Alpnach OW.
-La palude è situata nei Comuni di Udligenswil LU/Küssnacht am Rigi/SZ.
+La palude è situata nei Comuni di Udligenswil LU/Küssnacht am Rigi SZ.
 La palude è situata nei Comuni di Entlebuch LU/Sarnen OW.
 La palude è situata nei Comuni di Entlebuch LU/Sarnen OW.
+La palude è situata nei Comuni di Flühli LU/Giswil OW.
+La palude è situata nei Comuni di Flühli LU/Giswil OW.
 
 13
 
 451.33
 
-Protezione della natura e del paesaggio
+N. Località
 
-N.
-
-Località
-
-3289
-3296
-3297
-3300
-3317
-3321
-
-Hagleren
-Flühli
-Schwarzenegg/Steinetli
-Flühli
-Laubersmadghack/Bärsel
-Flühli
-Totmoos
-Flühli28
-Egghütten
-Flühli
-Schaftelenmoos/Stäldili/
-Flühli29
-Sattelpass
-Guggenen
-Flühli
-Wasserfallenegg/Grön
-Flühli
-Müseren
-Escholzmatt
-Südlich Ober Saffertberg
-Flühli
-Wagliseichnubel
-Flühli
-Arnibergli
-Flühli
-Schöniseischwand/Spierweid Flühli
-Schönisei/Harzisboden
-Flühli30
-Chadhus
-Marbach
-NesslenbrunnenboEntlebuch
-den/Geugelhusenmoos
-Spinnegg/Neuenmoos
-Schwarzenberg
-Fuchserenmoos
-Entlebuch
-HindersandboHasle
-den/Stächtenmösli
-Juchmoos/Angstboden
-Hasle
-Ober-Längenberg
-Hasle
+3354 Wagliseichnubel
+3357 Arnibergli
+3359 Schöniseischwand/Spierweid
+3360 Schönisei/Harzisboden
+3362 Chadhus
+3371 Nesslenbrunnenboden/
+Geugelhusenmoos
+3374 Spinnegg/Neuenmoos
+3379 Fuchserenmoos
+3385 Hindersandboden/
 Stächtenmösli
-Hasle
-Äbnistetten
-Hasle
-Luchterlimoos, Schluck
-Hasle
-Schwandmoos
-Hasle
-Gfellen/Rossweid
-Entlebuch
-Vorder Rotbach/Grundmoos Entlebuch
-Mittler Risch
-Entlebuch
-Ober Lauenberg
-Entlebuch
-Tällenmoos Eschholzmatt
-Escholzmatt
-östlich Brandchnubel
-Flühli, Schüpfheim
-Brandmöser
-Flühli
-Riede von Herrenmoos
-Hasle, Schüpfheim
-Änggenlauenen/Grünholz
-Schüpfheim
-Unter Wasserfallen
-Entlebuch, Hasle
-Bärenboden
-Entlebuch
-Gürmschmoos
-Entlebuch
-Gugel
-Entlebuch
-Gürmschwald/Gugelwald
-Entlebuch
+3386 Juchmoos/Angstboden
+3389 Ober-Längenberg
+3391 Stächtenmösli
+3394 Äbnistetten
+3398 Luchterlimoos, Schluck
+3400 Schwandmoos
+3406 Gfellen/Rossweid
+3407 Vorder Rotbach/Grundmoos
+3408 Mittler Risch
+3409 Ober Lauenberg
+3413 Tällenmoos Eschholzmatt
+3414 östlich Brandchnubel
+3415 Brandmöser
+3417 Riede von Herrenmoos
+3418 Änggenlauenen/Grünholz
+3420 Unter Wasserfallen
+3423 Bärenboden
+3424 Gürmschmoos
+3426 Gugel
+3427 Gürmschwald/Gugelwald
+3443 Mettilimoos
+3446 Schimbrig/Hirsboden
+3448 Riedboden
+3646 Marbachegg
+3649 Habchegg
+3651 Gustiweid
+3728 Hinterschild
+3729 Oberer Fischerenboden
+3802 Hinter Rohren
 
-3324
-3328
-3352
-3353
-3354
-3357
-3359
-3360
-3362
-3371
-3374
-3379
-3385
-3386
-3389
-3391
-3394
-3398
-3400
-3406
-3407
-3408
-3409
-3413
-3414
-3415
-3417
-3418
-3420
-3423
-3424
-3426
-3427
-28
-29
-30
+31
+32
 
 14
 
-Comune(i)
-
-Iscrizione Revisioni
-
-1996
-1994
-1994
-1994
-1996
-1996
-
-1996
-
-1996
-1996
-1994
-1996
-1996
-1996
-1994
-1996
-1996
-1996
-1994
-1996
-1996
-1994
-1994
-1996
-1994
-1996
-1996
-1996
-1994
-1996
-1994
-1994
-1996
-1996
-1996
-1996
-1996
-1994
-1996
-1996
-1996
-
-La palude è situata nei Comuni di Flühli LU/Giswil OW.
-La palude è situata nei Comuni di Flühli LU/Giswil OW.
-La palude è situata nei Comuni di Flühli LU/Habkern, Oberried am Brienzersee BE.
-
-451.33
-
-O sulle paludi
-
-N.
-
-Località
+Protezione della natura e del paesaggio
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-3443
-3446
-3448
-3646
-3649
-3651
-3728
-3729
-3802
+Flühli
+Flühli
+Flühli
+Flühli31
+Marbach
+Entlebuch
 
-Mettilimoos
-Schimbrig/Hirsboden
-Riedboden
-Marbachegg
-Habchegg
-Gustiweid
-Hinterschild
-Oberer Fischerenboden
-Hinter Rohren
+1996
+1996
+1994
+1996
+1996
+1996
 
+Schwarzenberg
 Entlebuch
 Hasle
-Entlebuch31
+
+1994
+1996
+1996
+
+Hasle
+Hasle
+Hasle
+Hasle
+Hasle
+Hasle
+Entlebuch
+Entlebuch
+Entlebuch
+Entlebuch
+Escholzmatt
+Flühli, Schüpfheim
+Flühli
+Hasle, Schüpfheim
+Schüpfheim
+Entlebuch, Hasle
+Entlebuch
+Entlebuch
+Entlebuch
+Entlebuch
+Entlebuch
+Hasle
+Entlebuch32
 Marbach
 Marbach
 Marbach
@@ -2112,6 +1766,26 @@ Kriens, Schwarzenberg
 Kriens
 Schwarzenberg
 
+1994
+1994
+1996
+1994
+1996
+1996
+1996
+1994
+1996
+1994
+1994
+1996
+1996
+1996
+1996
+1996
+1994
+1996
+1996
+1996
 1996
 1996
 1994
@@ -2122,7 +1796,43 @@ Schwarzenberg
 1994
 1994
 
-Andermatt32
+Revisioni
+
+La palude è situata nei Comuni di Flühli LU/Habkern, Oberried am Brienzersee BE.
+La palude è situata nei Comuni di Entlebuch LU/Alpnach OW.
+
+1996
+
+451.33
+
+O sulle paludi
+
+N. Località
+
+Comune(i)
+
+Iscrizione
+
+Revisioni
+
+Cantone di Uri
+1643 Oberalppass
+1860 Mättenwang Urnerboden
+1862 Argseeli Urnerboden
+2440 Berg beim Göscheneralpsee
+2455 Auf den Lägern
+2561 Zu den Staflen
+2562 Sunnsbiel
+2592 Niemerstafel
+2671 Eggberge
+2674 Selez
+2693 Riedboden/Galtenäbnet
+2740 Chneuwis/Gitschenen
+2743 Flüeler Ried
+2744 Seedorfer Ried
+2760 Fulensee
+
+Andermatt33
 Spiringen
 Spiringen
 Göschenen
@@ -2162,12 +1872,15 @@ Einsiedeln
 Einsiedeln
 Einsiedeln
 Einsiedeln
-Wollerau33
+Wollerau34
 Arth
 Gersau
 Vorderthal
 Vorderthal
 Vorderthal
+Schübelbach, Reichenburg35
+Schübelbach
+Innerthal
 
 1994
 1994
@@ -2183,160 +1896,120 @@ Vorderthal
 1996
 1998
 1998
-
+1998
+1996
 1996
 
-Canton Uri
-1643
-1860
-1862
-2440
-2455
-2561
-2562
-2592
-2671
-2674
-2693
-2740
-2743
-2744
-2760
+Reichenburg
+Innerthal
+Innerthal
+Muotathal
+Tuggen
 
-Oberalppass
-Mättenwang Urnerboden
-Argseeli Urnerboden
-Berg beim Göscheneralpsee
-Auf den Lägern
-Zu den Staflen
-Sunnsbiel
-Niemerstafel
-Eggberge
-Selez
-Riedboden/Galtenäbnet
-Chneuwis/Gitschenen
-Flüeler Ried
-Seedorfer Ried
-Fulensee
+1996
+1996
+1996
+1996
+1996
 
-196
-1126
-1134
-1136
-1137
-1141
-1143
-1144
-1156
-1217
-1221
-1539
-1540
-1544
-
-Bätzimatt
-Roblosen
-Giritz
-Trachslauer Moos
-Hessenmoos
-Sulzel
-Erlen/Hinterwis
-Sprädenegg
-Hüttner Seeli
-Rotenflue Allmig
-Gersauer Alp
-Brunnen
-Langriet/Schneeloch
-Gnossenweid/Mutzenwald
-
-Canton Svitto
-
-31
-32
+Cantone di Svitto
+196 Bätzimatt
+1126 Roblosen
+1134 Giritz
+1136 Trachslauer Moos
+1137 Hessenmoos
+1141 Sulzel
+1143 Erlen/Hinterwis
+1144 Sprädenegg
+1156 Hüttner Seeli
+1217 Rotenflue Allmig
+1221 Gersauer Alp
+1539 Brunnen
+1540 Langriet/Schneeloch
+1544 Gnossenweid/Mutzenwald
+1550 Lachen
+1551 Rossweid
+1552 Schwarzeneggehöchi/
+Hinter Gwürz
+1555 Nöchen
+1719 nördlich Eggstofel
+1720 Salzläcki
+1731 Pragel
+1832 Rüschenzopf
 33
+34
+35
+
+2007
 
 1996
 
-La palude è situata nei Comuni di Entlebuch LU/Alpnach OW.
+2007
+
 La palude è situata nei Comuni di Andermatt UR/Tujetsch GR.
 La palude è situata nei Comuni di Wollerau SZ/Hütten ZH.
+La palude è situata nei Comuni di Schübelbach, Reichenburg/SZ Bilten GL.
 
 15
 
 451.33
 
-N.
+N. Località
+
+1838 Scheidegg
+1844 Nuoler Ried
+1951 Altmatt/Ägeriried
+2295 Obermoos
+2334 Weberzopf
+2335 Itlimoosweiher/Schöni
+2336 Schwantenau
+2338 Brüschegg
+2339 Ried bei Grossbach
+2342 Hirzegg
+2344 Sattelegg
+2345 Beim Bannholz
+2347 Moor westlich Etzel
+2350 Etzelweid
+2353 Langacher
+2354 Moor westlich Unterdorf
+2355 Frauenwinkel
+2680 Teufböni
+2684 Guetentalboden
+2689 Goldplangg
+2690 Chrüzgütsch
+2698 Charetalp
+2709 Glattalp
+2896 Schlänggli-Biberbrugg
 
 Protezione della natura e del paesaggio
 
-Località
-
 Comune(i)
 
-1550 Lachen
-Schübelbach, Reichenburg34
-1551 Rossweid
-Schübelbach
-1552 Schwarzeneggehöchi/Hinter Innerthal
-Gwürz
-1555 Nöchen
-Reichenburg
-1719 nördlich Eggstofel
-Innerthal
-1720 Salzläcki
-Innerthal
-1731 Pragel
-Muotathal
-1832 Rüschenzopf
-Tuggen
-1838 Scheidegg
-Innerthal35
-1844 Nuoler Ried
+Innerthal36
 Wangen
-1951 Altmatt/Ägeriried
-Rothenthurm36
-2295 Obermoos
+Rothenthurm37
 Feusisberg
-2334 Weberzopf
-Wollerau37
-2335 Itlimoosweiher/Schöni
+Wollerau38
 Feusisberg, Wollerau
-2336 Schwantenau
 Einsiedeln
-2338 Brüschegg
 Einsiedeln
-2339 Ried bei Grossbach
 Einsiedeln
-2342 Hirzegg
 Einsiedeln, Vorderthal
-2344 Sattelegg
 Vorderthal
-2345 Beim Bannholz
 Einsiedeln
-2347 Moor westlich Etzel
 Feusisberg
-2350 Etzelweid
 Feusisberg, Freienbach
-2353 Langacher
 Freienbach
-2354 Moor westlich Unterdorf
 Freienbach
-2355 Frauenwinkel
 Freienbach
-2680 Teufböni
 Morschach
-2684 Guetentalboden
 Muotathal
-2689 Goldplangg
 Muotathal, Riemenstalden
-2690 Chrüzgütsch
 Muotathal
-2698 Charetalp
 Muotathal
-2709 Glattalp
 Muotathal
-2896 Schlänggli-Biberbrugg
 Einsiedeln, Rothenthurm
+
 2897 Witi
 Feusisberg
 2898 Ängiried
@@ -2353,78 +2026,9 @@ Ingenbohl
 Ingenbohl
 3001 Schlittenried
 Küssnacht am Rigi
-34
-35
-36
-37
-
-16
-
-Iscrizione Revisioni
-
-1998
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1994
-1994
-1996
-1998
-1996
-1994
-1996
-1996
-1996
-1998
-1996
-1996
-1996
-1998
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1998
-1996
-1994
-1994
-1998
-1994
-1996
-1994
-1996
-1998
-
-La palude è situata nei Comuni di Schübelbach, Reichenburg/SZ Bilten GL.
-La palude è situata nei Comuni di Innerthal SZ/Oberurnen GL.
-La palude è situata nei Comuni di Rothenthurm SZ/Oberägeri ZG.
-La palude è situata nei Comuni di Wollerau SZ/Hütten ZH.
-
-1998
-
-451.33
-
-O sulle paludi
-
-N.
-
-Località
-
-Comune(i)
-
 3002 Weiherried
-Küssnacht am Rigi38
-3017 Langerli/Riedhütte/
-Lauerz
-Rohrboden
+Küssnacht am Rigi39
+3017 Langerli/Riedhütte/Rohrboden Lauerz
 3020 Schornen
 Schwyz
 3021 Auw
@@ -2437,78 +2041,48 @@ Arth, Lauerz, Steinen
 Sattel
 3153 Eigenrieter
 Einsiedeln
-3154 Chlösterliweid
-Alpthal
-3160 Stäubrig/Schrä
-Einsiedeln, Unteriberg
-3163 Euthal
-Einsiedeln
-3164 Breitried
-Einsiedeln, Unteriberg
-3165 Nätsch
-Einsiedeln
-3166 Rütiwijer
-Einsiedeln
-3185 Bannegg
-Rothenthurm
-3189 Hunds-Chotten
-Rothenthurm
-3190 Chessiloch
-Alpthal
-3191 Brüschrain
-Alpthal, Schwyz
-3193 Langeggried/Unter
-Oberiberg
-Heikentobel
-3196 Chli Seebli
-Oberiberg
-3197 Stockrietli
-Oberiberg
-3198 Gross Seebli
-Oberiberg
-3199 Ober Heikentobel
-Oberiberg
-3200 Regenegg/Lang Gschwänd Oberiberg, Unteriberg
-3201 Heitlenen
-Einsiedeln
-3204 Stöckweid/Wyer
-Oberiberg, Unteriberg
-3206 Platten
-Unteriberg
-3208 Tierfäderen
-Unteriberg
-3211 nordöstlich Schlund
-Unteriberg
-3213 Sennenried
-Einsiedeln, Unteriberg
-3216 Unteriberg/Ried
-Unteriberg
-3218 Gross Underbäch
-Oberiberg, Schwyz
-3219 Wüest Wald
-Schwyz
-3220 Furenwald
-Oberiberg
-3221 Rieter südl. Schwarzenstock Alpthal
-3222 Seiler/Zwäcken
-Alpthal
-3223 Chaspersboden
-Alpthal
-3224 Lünzelblätz/Cholhüttli
-Alpthal
-3226 Langried
-Alpthal
-3227 Rund Blätz
-Alpthal
-3228 Gleitboden/Streuneren
-Alpthal
-3229 Bueffen
-Oberiberg
+36
+37
 38
+39
 
-Iscrizione Revisioni
+16
+
+Iscrizione
 
 1996
+1994
+1994
+1996
+1998
+1996
+1994
+1996
+1996
+1996
+1998
+1996
+1996
+1996
+1998
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1998
+1996
+1994
+1994
+1998
+1994
+1996
+1994
+1996
+1998
+1996
 1998
 1994
 1994
@@ -2516,75 +2090,118 @@ Iscrizione Revisioni
 1994
 1998
 1996
-1996
-1994
-1994
-1994
-1998
-1996
-1996
-1996
-1996
-1996
-1994
-1998
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1998
-1994
-1994
-1994
-1994
-1994
-1994
-1998
 
+La palude è situata nei Comuni di Innerthal SZ/Oberurnen GL.
+La palude è situata nei Comuni di Rothenthurm SZ/Oberägeri ZG.
+La palude è situata nei Comuni di Wollerau SZ/Hütten ZH.
 La palude è situata nei Comuni di Küssnacht am Rigi SZ/Udligenswil LU.
 
-17
+Revisioni
+
+1998/
+2007
 
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
-N.
+N. Località
 
-Località
+3154 Chlösterliweid
+3160 Stäubrig/Schrä
+3163 Euthal
+3164 Breitried
+3165 Nätsch
+3166 Rütiwijer
+3185 Bannegg
+3189 Hunds-Chotten
+3190 Chessiloch
+3191 Brüschrain
+3193 Langeggried/
+Unter Heikentobel
+3196 Chli Seebli
+3197 Stockrietli
+3198 Gross Seebli
+3199 Ober Heikentobel
+3200 Regenegg/Lang Gschwänd
+3201 Heitlenen
+3204 Stöckweid/Wyer
+3206 Platten
+3208 Tierfäderen
+3211 nordöstlich Schlund
+3213 Sennenried
+3216 Unteriberg/Ried
+3218 Gross Underbäch
+3219 Wüest Wald
+3220 Furenwald
+3221 Rieter südl. Schwarzenstock
+3222 Seiler/Zwäcken
+3223 Chaspersboden
+3224 Lünzelblätz/Cholhüttli
+3226 Langried
+3227 Rund Blätz
+3228 Gleitboden/Streuneren
+3229 Bueffen
+3230 Tubenmoos
+3234 Hobacher
+3241 Inner und Usser Schnabel
+3242 Ibergeregg-West
+3243 Brestenburg/Rieter
+3244 Strit
+3246 Chaisten
+3248 Seebli, Fuederegg
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-3230
-3234
-3241
-3242
-3243
-3244
-3246
-3248
+Alpthal
+Einsiedeln, Unteriberg
+Einsiedeln
+Einsiedeln, Unteriberg
+Einsiedeln
+Einsiedeln
+Rothenthurm
+Rothenthurm
+Alpthal
+Alpthal, Schwyz
+Oberiberg
 
-Tubenmoos
-Hobacher
-Inner und Usser Schnabel
-Ibergeregg-West
-Brestenburg/Rieter
-Strit
-Chaisten
-Seebli, Fuederegg
+1996
+1994
+1994
+1994
+1998
+1996
+1996
+1996
+1996
+1996
+1994
 
+Oberiberg
+Oberiberg
+Oberiberg
+Oberiberg
+Oberiberg, Unteriberg
+Einsiedeln
+Oberiberg, Unteriberg
+Unteriberg
+Unteriberg
+Unteriberg
+Einsiedeln, Unteriberg
+Unteriberg
+Oberiberg, Schwyz
+Schwyz
+Oberiberg
+Alpthal
+Alpthal
+Alpthal
+Alpthal
+Alpthal
+Alpthal
+Alpthal
+Oberiberg
 Oberiberg
 Oberiberg
 Illgau, Schwyz
@@ -2594,6 +2211,29 @@ Schwyz, Illgau
 Schwyz
 Oberiberg
 
+1998
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1998
+1994
+1994
+1994
+1994
+1994
+1994
+1998
 1994
 1994
 1994
@@ -2602,6 +2242,71 @@ Oberiberg
 1998
 1996
 1998
+
+Revisioni
+
+1996
+
+17
+
+451.33
+
+Protezione della natura e del paesaggio
+
+N. Località
+
+Comune(i)
+
+Iscrizione
+
+Revisioni
+
+Cantone di Obvaldo
+281 Distelboden
+290 Melchsee
+297 Tannen
+1953 Städerried
+2568 Riedboden bei Zischlig
+2569 Gross Lucht
+2579 Hanenried
+2580 Usser Allmend
+2582 Siechenried
+2589 Sachsler Seefeld
+2757 Feldmoos
+2946 Gschwänt/Längenschwand
+2947 Meien
+2950 Rischigenmatt/Chrüzliegg
+2951 Rischigenmatt
+2952 Rotibachried
+2958 Steinstössi
+2961 Blätz
+2962 Mättli/Schoni
+2963 Riedzöpf
+2966 Längenfeldmoos
+2969 Teilenboden
+2973 Rossweid
+2975 Häsiseggboden
+2976 Gerenstock
+2979 Rischi
+2981 Wengli
+3262 Schwand
+3263 Dörsmatt/Miesen
+3264 Miesenegg
+3266 Dörsmattgraben
+3267 Chesselsmatt
+3269 Riedmatt
+3270 Sewen
+3271 Unter Sewen
+3272 Ober Sewen
+3273 Trogenwald
+3274 Glaubenberg/Hinter Rotbach
+3275 Chli Trogen
+3276 Münchenboden/Ochsenalp
+40
+41
+42
+
+18
 
 Kerns
 Kerns
@@ -2616,7 +2321,7 @@ Sachseln
 Engelberg
 Alpnach
 Alpnach
-Alpnach39
+Alpnach40
 Alpnach
 Alpnach
 Alpnach
@@ -2636,116 +2341,58 @@ Giswil
 Giswil
 Giswil
 Giswil
-
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
-1996
-
-Canton Obvaldo
-281
-290
-297
-1953
-2568
-2569
-2579
-2580
-2582
-2589
-2757
-2946
-2947
-2950
-2951
-2952
-2958
-2961
-2962
-2963
-2966
-2969
-2973
-2975
-2976
-2979
-2981
-3262
-3263
-3264
-3266
-3267
-3269
-39
-
-18
-
-Distelboden
-Melchsee
-Tannen
-Städerried
-Riedboden bei Zischlig
-Gross Lucht
-Hanenried
-Usser Allmend
-Siechenried
-Sachsler Seefeld
-Feldmoos
-Gschwänt/Längenschwand
-Meien
-Rischigenmatt/Chrüzliegg
-Rischigenmatt
-Rotibachried
-Steinstössi
-Blätz
-Mättli/Schoni
-Riedzöpf
-Längenfeldmoos
-Teilenboden
-Rossweid
-Häsiseggboden
-Gerenstock
-Rischi
-Wengli
-Schwand
-Dörsmatt/Miesen
-Miesenegg
-Dörsmattgraben
-Chesselsmatt
-Riedmatt
+Sarnen
+Sarnen
+Sarnen
+Sarnen41
+Sarnen42
+Giswil, Sarnen
+Giswil, Sarnen
 
 La palude è situata nei Comuni di Alpnach OW/Entlebuch LU.
+La palude è situata nei Comuni di Sarnen OW/Entlebuch LU.
+La palude è situata nei Comuni di Sarnen OW/Entlebuch LU.
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
 
 1996
 
@@ -2753,115 +2400,59 @@ La palude è situata nei Comuni di Alpnach OW/Entlebuch LU.
 
 O sulle paludi
 
-N.
+N. Località
 
-Località
+3288 Rormettlen
+3300 Totmoos
+3301 Emmen
+3304 Alpoglen
+3321 Schaftelenmoos/Stäldili/
+Sattelpass
+3330 Heustettli/Bösen-Ritzenmatt
+3333 Glatt-Allmend
+3336 Mettlen
+3341 Zwirchi
+3343 Rossboden/Looegg
+3344 Dälenboden
+3429 Marchmettlen
+3431 Unteres Schlierental
+3433 Lochalp
+3434 Nüwenalp
+3436 Obermattboden
+3437 Schwendi Kaltbad
+3438 Lengenschwand
+3448 Riedboden
 
 Comune(i)
 
-3270
-3271
-3272
-3273
-3274
-3275
-3276
-3288
-3300
-3301
-3304
-3321
-3330
-3333
-3336
-3341
-3343
-3344
-3429
-3431
-3433
-3434
-3436
-3437
-3438
-3448
+Iscrizione
 
-Sewen
-Sarnen
-Unter Sewen
-Sarnen
-Ober Sewen
-Sarnen
-Trogenwald
-Sarnen40
-Glaubenberg/Hinter Rotbach Sarnen41
-Chli Trogen
-Giswil, Sarnen
-Münchenboden/Ochsenalp Giswil, Sarnen
-Rormettlen
 Giswil
-Totmoos
-Giswil42
-Emmen
-Giswil
-Alpoglen
-Giswil
-Schaftelenmoos/Stäldili/
 Giswil43
-Sattelpass
-Heustettli/Bösen-Ritzenmatt Sarnen
-Glatt-Allmend
-Sarnen
-Mettlen
 Giswil
-Zwirchi
 Giswil
-Rossboden/Looegg
+Giswil44
+
+1996
+1996
+1996
+1996
+1996
+
+Sarnen
+Sarnen
 Giswil
-Dälenboden
 Giswil
-Marchmettlen
+Giswil
+Giswil
 Sarnen
-Unteres Schlierental
 Sarnen
-Lochalp
 Sarnen
-Nüwenalp
 Sarnen
-Obermattboden
 Sarnen
-Schwendi Kaltbad
 Sarnen
-Lengenschwand
 Sarnen
-Riedboden
-Alpnach44
-
-1957
-2583
-2717
-2725
-2726
-2727
-2728
-2729
-2745
-2747
-2926
-
-Grossriet/Gnappiriet
-Eggen Rieter
-Chastenmatt
-Fäng/Rinderbüel
-Isital
-Hohberg
-Scheidegg im Choltal
-Seeliboden im Choltal
-Ried bei Altzellen
-Rieter bei Oberrickenbach
-Riede um Boneren
-
-Iscrizione Revisioni
+Alpnach45
 
 1996
 1996
@@ -2877,30 +2468,6 @@ Iscrizione Revisioni
 1996
 1996
 1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
-1996
-
-1996
-
-Canton Nidvaldo
-
-40
-41
-42
-43
-44
 
 Stans
 Wolfenschiessen
@@ -2912,7 +2479,12 @@ Emmetten
 Emmetten
 Wolfenschiessen
 Wolfenschiessen
-Hergiswil45
+Hergiswil46
+Hergiswil
+Stansstad
+Dallenwil
+Dallenwil
+Dallenwil
 
 1994
 1994
@@ -2925,12 +2497,45 @@ Hergiswil45
 1994
 1994
 1994
+1996
+1994
+1994
+1994
+1994
 
-La palude è situata nei Comuni di Sarnen OW/Entlebuch LU.
-La palude è situata nei Comuni di Sarnen OW/Entlebuch LU.
+Revisioni
+
+1996
+
+1996
+
+Cantone di Nidvaldo
+1957 Grossriet/Gnappiriet
+2583 Eggen Rieter
+2717 Chastenmatt
+2725 Fäng/Rinderbüel
+2726 Isital
+2727 Hohberg
+2728 Scheidegg im Choltal
+2729 Seeliboden im Choltal
+2745 Ried bei Altzellen
+2747 Rieter bei Oberrickenbach
+2926 Riede um Boneren
+2939 Seewli/Riedboden
+2945 Schulried/Uertiried
+2986 Litzli
+2987 Eggwaldried
+2991 Vorderegg
+
+43
+44
+45
+46
+
 La palude è situata nei Comuni di Giswil OW/Flühli LU.
 La palude è situata nei Comuni di Giswil OW/Flühli LU.
 La palude è situata nei Comuni di Alpnach OW/Entlebuch LU.
+La palude è situata nei Comuni di Hergiswil NW/Kriens, Schwarzenberg LU.
 
 19
 
@@ -2938,94 +2543,53 @@ La palude è situata nei Comuni di Alpnach OW/Entlebuch LU.
 
 Protezione della natura e del paesaggio
 
-N.
-
-Località
+N. Località
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-2939
-2945
-2986
-2987
-2991
+Revisioni
 
-Seewli/Riedboden
-Schulried/Uertiried
-Litzli
-Eggwaldried
-Vorderegg
+Cantone di Glarona
+627 Meur bei Britteren
+1550 Lachen
+1834 Niderriet
+1838 Scheidegg
+1840 Gross Moos im Schwendital
+1845 Boggenberg
+1846 Türliboden
+1858 Etzelhüsli
+1868 Längriet
+1869 Rossweid
+1876 Garichti
+1877 Matt
+1882 Werbenrüsli
+1894 Unter Jetz
+1918 Mürtschen
+1919 Ober Mürtschen
+1932 Gnappetriet
+3697 Blossen
 
-Hergiswil
-Stansstad
-Dallenwil
-Dallenwil
-Dallenwil
-
-1996
-1994
-1994
-1994
-1994
-
-627
-1550
-1834
-1838
-1840
-1845
-1846
-1858
-1868
-1869
-1876
-1877
-1882
-1894
-1918
-1919
-1932
-3697
-
-Meur bei Britteren
 Mollis
-Lachen
-Bilten46
-Niderriet
+Bilten47
 Bilten
-Scheidegg
-Oberurnen47
-Gross Moos im Schwendital Oberurnen
-Boggenberg
+Oberurnen48
+Oberurnen
 Näfels, Oberurnen
-Türliboden
 Näfels
-Etzelhüsli
 Haslen
-Längriet
 Engi, Matt
-Rossweid
 Engi, Matt
-Garichti
 Schwanden
-Matt
 Schwanden
-Werbenrüsli
 Haslen
-Unter Jetz
 Elm
-Mürtschen
 Obstalden
-Ober Mürtschen
 Obstalden
-Gnappetriet
 Matt
-Blossen
 Niederurnen
 
-Canton Glarona
 1994
 1998
 1994
@@ -3045,55 +2609,25 @@ Canton Glarona
 1996
 1994
 
-Canton Zugo
-1223
-1224
-1225
-1231
-1233
-1236
-1951
-2779
-2789
-2790
-2795
-2800
-2803
-45
-46
-47
-48
-49
-
-20
-
-Heumoos
-Chnoden
-Langmösli/Feldriedli
-Im Fang
-Blimoos
-Rieter/Sagen/Neselen
-Altmatt/Ägeriried
-Rüss-Spitz/Wannhüseren
-Heiligchrüz
-Zimbel
-Oberschwelli
-Muserholz
-Muserholz/Tännlimoos
-
 Walchwil
 Walchwil
 Walchwil
 Unterägeri
 Unterägeri
 Oberägeri
-Oberägeri48
-Cham, Hünenberg49
+Oberägeri49
+Cham, Hünenberg50
 Baar
 Baar, Steinhausen
 Menzingen, Neuheim
 Menzingen
 Menzingen
+Neuheim
+Menzingen
+Risch
+Zug
+Unterägeri, Zug
+Zug
 
 1994
 1994
@@ -3108,8 +2642,40 @@ Menzingen
 1994
 1994
 1994
+1994
+1994
+1994
+1994
+1994
+1994
 
-La palude è situata nei Comuni di Hergiswil NW/Kriens, Schwarzenberg LU.
+Cantone di Zugo
+1223 Heumoos
+1224 Chnoden
+1225 Langmösli/Feldriedli
+1231 Im Fang
+1233 Blimoos
+1236 Rieter/Sagen/Neselen
+1951 Altmatt/Ägeriried
+2779 Rüss-Spitz/Wannhüseren
+2789 Heiligchrüz
+2790 Zimbel
+2795 Oberschwelli
+2800 Muserholz
+2803 Muserholz/Tännlimoos
+2804 Sarbach
+2808 Chälenhof
+2813 Dersbach
+2820 Schindellegi
+2830 Zigermoos
+2839 Golperen/Girenmoos
+47
+48
+49
+50
+
+20
+
 La palude è situata nei Comuni di Bilten GL/Schübelbach, Reichenburg SZ.
 La palude è situata nei Comuni di Oberurnen GL/Innerthal SZ.
 La palude è situata nei Comuni di Oberägeri ZG/Rothenthurm SZ.
@@ -3123,82 +2689,37 @@ La palude è situata nei Comuni di Cham, Hünenberg ZG/Maschwanden ZH.
 
 O sulle paludi
 
-N.
+N. Località
 
-Località
+2841 Birchriedli
+2842 Eigenried
+2843 Eigen/Elsisried
+2844 Tubenloch
+2846 Chnodenried
+2849 Erlenried
+2851 Walchwiler Oberallmig
+2853 Rainli
+2858 Geissmatt
+2861 Riederen I
+2862 Riederen II
+2866 Vorderes Hürital
+2868 Frauental III
+2869 Choller/Sumpf
+2872 Twerfallen
+2873 Neugrundmoor
+2877 Chlausenchappeli
+2883 Zigerhüttli
+2887 Brämenegg
+2888 Hunntal
+2889 Giregg
+2892 Chrottenboden
+2893 Wissenbach
+2903 Breitried
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-2804
-2808
-2813
-2820
-2830
-2839
-2841
-2842
-2843
-2844
-2846
-2849
-2851
-2853
-2858
-2861
-2862
-2866
-2868
-2869
-2872
-2873
-2877
-2883
-2887
-2888
-2889
-2892
-2893
-2903
-
-Sarbach
-Chälenhof
-Dersbach
-Schindellegi
-Zigermoos
-Golperen/Girenmoos
-Birchriedli
-Eigenried
-Eigen/Elsisried
-Tubenloch
-Chnodenried
-Erlenried
-Walchwiler Oberallmig
-Rainli
-Geissmatt
-Riederen I
-Riederen II
-Vorderes Hürital
-Frauental III
-Choller/Sumpf
-Twerfallen
-Neugrundmoor
-Chlausenchappeli
-Zigerhüttli
-Brämenegg
-Hunntal
-Giregg
-Chrottenboden
-Wissenbach
-Breitried
-
-Neuheim
-Menzingen
-Risch
-Zug
-Unterägeri, Zug
-Zug
 Zug
 Walchwil, Zug
 Unterägeri
@@ -3248,23 +2769,40 @@ Oberägeri
 1994
 1994
 1994
-1994
-1994
-1994
-1994
-1994
+
+645 Grèves du lac
+
+Delley51
+
 1994
 
-Delley50
-Gletterens, Portalban51
+647 Grèves du lac
+648 Grèves du lac
+649 Grèves du lac
+650 Grèves du lac
+652 La Grève
+657 Grèves du lac de Morat
+1094 Les Gurles
+1102 L’Ochère
+1104 La Mosse d’en Bas
+1105 Les Tourbières
+1112 Grèves du lac
+1114 Lac de Seedorf
+1118 Düdingermoos
+
+Gletterens, Portalban52
 Autavaux
-Forel52
+Forel53
 Châbles, Cheyres, Font
 Estavayer-le-Lac
 Galmiz, Muntelier
 Maules
 Villaraboud
 Le Crêt
+Fiaugères, Porsel
+Cheyres54
+Corjolens, Noréaz
+Düdingen
 
 1994
 1994
@@ -3276,43 +2814,32 @@ Le Crêt
 1994
 1994
 1994
+1994
+1994
+1994
 
-Canton Friburgo
-645
-647
-648
-649
-650
-652
-657
-1094
-1102
-1104
-50
+Revisioni
+
+Cantone di Friburgo
+
 51
 52
+53
+54
 
-Grèves du lac
-Grèves du lac
-Grèves du lac
-Grèves du lac
-Grèves du lac
-La Grève
-Grèves du lac de Morat
-Les Gurles
-L’Ochère
-La Mosse d’en Bas
-
-2001
+2001/
+2007
 2001
 
 2001
+1996
 1996
 1996
 
 La palude è situata nei Comuni di Delley FR/Chabrey, Champmartin, Cudrefin VD.
 La palude è situata nei Comuni di Gletterens, Portalban FR/Chevroux VD.
 La palude è situata nei Comuni di Forel FR/Chevroux VD.
+La palude è situata nei Comuni di Cheyres FR/Yvonand VD.
 
 21
 
@@ -3320,150 +2847,124 @@ La palude è situata nei Comuni di Forel FR/Chevroux VD.
 
 Protezione della natura e del paesaggio
 
-N.
+N. Località
 
-Località
-
-1105
-1112
-1114
-1118
-1122
-1161
-1164
-
-Les Tourbières
-Fiaugères, Porsel
-Grèves du lac
-Cheyres53
-Lac de Seedorf
-Corjolens, Noréaz
-Düdingermoos
-Düdingen
-Fragnière-Moos
-Schmitten
-Rohrmoos
-Plaffeien
-La Spielmannda/Untertierli- Cerniat
-berg
-Im Roten Herd
-Jaun
-Grattavache
-Charmey
-La Tourbière d’Echarlens
-Echarlens
-Lac de Lussy
-Châtel-Saint-Denis
-Les Mosses de la Rogivue Saint-Martin54
-Les Alpettes
-Semsales
-Rathevi
-Châtel-Saint-Denis
-La Léchire
-Enney
-Gros Mont
-Charmey
-Fessu Derrière
-Charmey55
-Le Penny
-Gruyères
-Torry d’Arau
-Cerniat
-Moore am Schwyberg
-Plaffeien
-Wilermoos/Fräschelsweiher Fräschels56
-Chablais-Nord
-Galmiz
-Niremont, arête nord
-Semsales
-Gros Niremont
-Semsales
-
-1203
-1292
-1393
-1399
-1400
-1402
-1405
-1422
-1423
-1425
-1433
-1481
-1503
-2486
-3701
-3711
-3712
+1120 Waldeggmoos
+1122 Fragnière-Moos
+1161 Rohrmoos
+1164 La Spielmannda/Untertierliberg
+1203 Im Roten Herd
+1292 Grattavache
+1393 La Tourbière d’Echarlens
+1399 Lac de Lussy
+1400 Les Mosses de la Rogivue
+1402 Les Alpettes
+1422 La Léchire
+1423 Gros Mont
+1425 Fessu Derrière
+1433 Le Penny
+1481 Torry d’Arau
+1503 Moore am Schwyberg
+2486 Wilermoos/Fräschelsweiher
+3701 Chablais-Nord
+3710 Petit Niremont
+3711 Niremont, arête nord
+3712 Gros Niremont
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1996
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1996
-1996
+Düdingen
+Schmitten
+Plaffeien
+Cerniat
 
-Canton Soletta
-Senza oggetti
-Canton Basilea Città
-Senza oggetti
-Canton BasileaCampagna
-Senza oggetti
-Canton Sciaffusa
-396
-397
-408
+2007
+1994
+1994
+1994
 
-53
-54
-55
-56
+Jaun
+Charmey
+Echarlens
+Châtel-Saint-Denis
+Saint-Martin55
+Semsales
+Enney
+Charmey
+Charmey56
+Gruyères
+Cerniat
+Plaffeien
+Fräschels57
+Galmiz
+Châtel-Saint-Denis
+Semsales
+Semsales
 
-22
-
-Weierwisen/Moos
-Alteweier
-Ramser Moos
+1996
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+2007
+1996
+1996
 
 Thayngen, Schaffhausen
 Thayngen
 Ramsen
 
-La palude è situata nei Comuni di Cheyres FR/Yvonand VD.
+1994
+1994
+1994
+
+Gais58
+Gais
+
+1994
+1994
+
+Revisioni
+
+1996
+
+1996
+
+Cantone di Soletta
+Senza oggetti
+Cantone di Basilea Città
+Senza oggetti
+Cantone di Basilea Campagna
+Senza oggetti
+Cantone di Sciaffusa
+396 Weierwisen/Moos
+397 Alteweier
+408 Ramser Moos
+Cantone di Appenzello Esterno
+108 Höch Hirschberg
+111 Gross Moos/Rietlerwald
+55
+56
+57
+58
+
+22
+
 La palude è situata nei Comuni di Saint-Martin FR/La Rogivue VD.
 La palude è situata nei Comuni di Charmey FR/Rougemont VD.
 La palude è situata nei Comuni di Fräschels FR/Kallnach BE.
-
-1994
-1994
-1994
-
-1996
-
-1996
+La palude è situata nei Comuni di Gais AR/Appenzell, Rüte AI.
 
 1996
 
@@ -3471,25 +2972,39 @@ La palude è situata nei Comuni di Fräschels FR/Kallnach BE.
 
 O sulle paludi
 
-N.
+N. Località
 
-Località
+112 Langmoos/Foren
+115 Hofguetmoor
+145 Östlich Haumösli
+531 Potersalp
+880 Egg
+885 Moor nordwestlich
+Gisleren/Schönauwald
+888 Breitmoos
+889 Untere Fischeren
+891 Burket Wald
+892 Forenmösli/Burketwald/
+Paradisli
+894 Moore zwischen Alp Stöck
+und Gschwend
+899 Stillert
+913 Moore im Trämelloch
+914 Cholwald Schwägalp
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-Gais57
-Gais
+Revisioni
+
 Gais
 Gais
 Urnäsch
-Hundwil58
+Hundwil59
 Urnäsch
 Urnäsch
 
-1994
-1994
 1994
 1996
 1994
@@ -3497,6 +3012,8 @@ Urnäsch
 1994
 1996
 
+1996
+
 Urnäsch
 Urnäsch
 Urnäsch
@@ -3512,14 +3029,14 @@ Urnäsch
 1996
 
 Urnäsch
-Hundwil, Urnäsch59
+Hundwil, Urnäsch60
 Hundwil, Urnäsch
 
 1994
 1994
 1994
 
-Appenzell, Rüte60
+Appenzell, Rüte61
 Gonten
 Gonten
 Gonten
@@ -3530,7 +3047,7 @@ Schwende
 Gonten
 Gonten
 Schwende
-Schwende61
+Schwende62
 Schwende
 
 1996
@@ -3549,101 +3066,60 @@ Schwende
 
 Jona, Rapperswil
 Goldingen
+Ernetschwil
+Ernetschwil
+Ernetschwil
+St. Gallenkappel
+Wattwil
 
 1996
 1996
-
-Canton Appenzello Esterno
-108
-111
-112
-115
-145
-531
-880
-885
-888
-889
-891
-892
-894
-899
-913
-914
-
-Höch Hirschberg
-Gross Moos/Rietlerwald
-Langmoos/Foren
-Hofguetmoor
-Östlich Haumösli
-Potersalp
-Egg
-Moor nordwestlich
-Gisleren/Schönauwald
-Breitmoos
-Untere Fischeren
-Burket Wald
-Forenmösli/Burketwald/
-Paradisli
-Moore zwischen Alp Stöck
-und Gschwend
-Stillert
-Moore im Trämelloch
-Cholwald Schwägalp
-
 1996
+1994
 1996
+1994
+1994
+
 1996
 
 1996
 1996
 
-Canton Appenzello Interno
-108
-120
-121
-122
-123
-124
-125
-522
-523
-524
-526
-531
-532
-
-Höch Hirschberg
-Gontenmoos
-Gontenmoos
-Gontenmoos
-Gontenmoos
-Hüttenberg
-Hütten
-Vordere Wartegg
-Löchli
-Gschwend
-Rossweid
-Potersalp
-Potersalp
+Cantone di Appenzello Interno
+108 Höch Hirschberg
+120 Gontenmoos
+121 Gontenmoos
+122 Gontenmoos
+123 Gontenmoos
+124 Hüttenberg
+125 Hütten
+522 Vordere Wartegg
+523 Löchli
+524 Gschwend
+526 Rossweid
+531 Potersalp
+532 Potersalp
 
 1996
 
 1996
 
-Canton San Gallo
-94
-158
-57
-58
+Cantone di San Gallo
+94 Busskircher Riet
+158 Mattliriet
+161 Eggweid auf dem Ricken
+162 östlich Hinter Schümberg
+163 Moore auf dem Rickenpass
+164 Bodenwis
+166 südöstlich Niderlaad
 59
 60
 61
+62
 
-Busskircher Riet
-Mattliriet
+1996
+1996
 
-La palude è situata nei Comuni di Gais AR/Appenzell, Rüte AI.
 La palude è situata nei Comuni di Hundwil AR/Schwende AI.
 La palude è situata nei Comuni di Hundwil, Urnäsch AR/Krummenau SG.
 La palude è situata nei Comuni di Appenzell, Rüte AI/Gais AR.
@@ -3653,106 +3129,65 @@ La palude è situata nei Comuni di Schwende AI/Hundwil AR.
 
 451.33
 
+N. Località
+
+167 Hell
+168 Ottenbach
+169 nordöstlich Reisenbach
+170 Hüttenbüel
+171 Unter Hüttenbüel
+174 Usser Wald
+175 Meilacher
+178 Joner Allmend
+179 Johannisberg
+180 Joner Wald
+183 Erlen
+185 Wurmsbach
+189 Chlosterwald
+190 südlich Rüeggenschlee
+192 Grosswisli
+193 Schwellbüel
+195 Schmerikoner Riet
+198 Benkner-, Burgerund Kaltbrunner Riet
+201 Chamm
+205 Gärtensberg/Oberholz
+216 Hudelmoos
+218 Lenggenwiler Moos
+219 Zuzwiler Riet
+227 Rüeggetschwiler Moos
+229 Andwiler Moos
+237 Bleiken
+238 Girenmoos
+389 Buriet/Buechsee
+393 Huebermoos
+394 Schlossweier
+426 Turpenriet/Torf-Riet
+427 Nördli Riet
+429 Vordersenis
+430 Riet bei Ganterschwil
+431 Hinterbitzi
+536 Mösli/Schachen
+537 Tüfmoos
+540 Galgenmad/Schribersmad
+545 Dreihütten/Gamplüt
+546 Oberhag/Müselen/Langriet
+550 Schwendiseen
+551 Munzenriet
+63
+
+24
+
 Protezione della natura e del paesaggio
-
-N.
-
-Località
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-161
-162
-163
-164
-166
-167
-168
-169
-170
-
-Eggweid auf dem Ricken
-östlich Hinter Schümberg
-Moore auf dem Rickenpass
-Bodenwis
-südöstlich Niderlaad
-Hell
-Ottenbach
-nordöstlich Reisenbach
-Hüttenbüel
-
-1996
-1994
-1996
-1994
-1994
-1996
-1996
-1994
-1996
-
-171
-174
-175
-178
-179
-180
-183
-185
-189
-190
-192
-193
-195
-198
-
-Unter Hüttenbüel
-Usser Wald
-Meilacher
-Joner Allmend
-Johannisberg
-Joner Wald
-Erlen
-Wurmsbach
-Chlosterwald
-südlich Rüeggenschlee
-Grosswisli
-Schwellbüel
-Schmerikoner Riet
-Benkner-, Burger- und
-Kaltbrunner Riet
-Chamm
-Gärtensberg/Oberholz
-Hudelmoos
-Lenggenwiler Moos
-Zuzwiler Riet
-Rüeggetschwiler Moos
-Andwiler Moos
-Bleiken
-Girenmoos
-Buriet/Buechsee
-Huebermoos
-Schlossweier
-Turpenriet/Torf-Riet
-Nördli Riet
-Vordersenis
-Riet bei Ganterschwil
-Hinterbitzi
-Mösli/Schachen
-Tüfmoos
-
-Ernetschwil
-Ernetschwil
-Ernetschwil
-St. Gallenkappel
 Wattwil
 Wattwil
 Wattwil
-Wattwil
-Gommiswald, Ebnat-Kappel,
-Wattwil
+Gommiswald,
+Ebnat-Kappel, Wattwil
 Wattwil
 Jona
 Jona
@@ -3784,7 +3219,7 @@ Benken, Kaltbrunn, Uznach
 1994
 
 Gommiswald
-Bronschhofen62
+Bronschhofen63
 Muolen
 Niederhelfenschwil
 Zuzwil
@@ -3802,6 +3237,11 @@ Ganterschwil
 Mosnang
 Sennwald
 Sennwald
+Sennwald
+Wildhaus
+Gams, Wildhaus
+Alt St. Johann, Wildhaus
+Wildhaus
 
 1996
 1996
@@ -3822,34 +3262,20 @@ Sennwald
 1996
 1994
 1994
-
-201
-205
-216
-218
-219
-227
-229
-237
-238
-389
-393
-394
-426
-427
-429
-430
-431
-536
-537
-62
-
-24
+1994
+1994
+1994
+1994
+1994
 
 La palude è situata nei Comuni di Bronschhofen SG/Wuppenau TG.
 
 1996
 1996
+1994
+1996
+
+Revisioni
 
 1996
 
@@ -3860,142 +3286,63 @@ La palude è situata nei Comuni di Bronschhofen SG/Wuppenau TG.
 1996
 1996
 
+1996
 1996
 
 451.33
 
 O sulle paludi
 
-N.
+N. Località
 
-Località
+553 Älpli/Eggenriet
+555 Hirzenbäder/Sommerweid
+556 Risiwald
+559 Loch
+560 Salegg/Chaltenbach/Rohr
+563 Grossriet
+568 Malunriet
+570 Sabrens
+572 Cholau
+579 westlich Hobisbüel
+580 Padüra
+583 Fulriet/Mädems
+584 Chapfensee
+585 Tamons
+593 Vilterser-Alp
+597 Bodmen
+600 Goldach
+603 Teuffenrohr/Stocklerriet
+607 Ijental
+608 Au/Hinterlaad
+611 Schärsboden-Moor
+612 Schönenboden
+613 Altstofel
+617 Espel
+624 Altschenchopf
+625 Engenriet
+629 Steinacher
+873 Salomonstempel
+874 Unter-Schlatt
+879 Ober Bad
+901 Müslen
+905 Moore bei Steig
+und Schartegg
+906 Unterloch/Grundlosen
+908 Ruchweid
+909 Chellen/Allmeindswald
+910 ChlosterwaldMoore/Ampferenbödeli
+913 Moore im Trämelloch
+918 Tanzboden-Guetental
+922 nordöstlich Chüeboden
+926 Feldmoos
+930 Schneit
+64
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-540
-545
-546
-550
-551
-553
-555
-556
-559
-560
-563
-568
-570
-572
-579
-580
-583
-584
-585
-593
-597
-600
-603
-607
-608
-611
-612
-613
-617
-624
-625
-629
-873
-
-Galgenmad/Schribersmad
-Dreihütten/Gamplüt
-Oberhag/Müselen/Langriet
-Schwendiseen
-Munzenriet
-Älpli/Eggenriet
-Hirzenbäder/Sommerweid
-Risiwald
-Loch
-Salegg/Chaltenbach/Rohr
-Grossriet
-Malunriet
-Sabrens
-Cholau
-Westlich Hobisbüel
-Padüra
-Fulriet/Mädems
-Chapfensee
-Tamons
-Vilterser-Alp
-Bodmen
-Goldach
-Teuffenrohr/Stocklerriet
-Ijental
-Au/Hinterlaad
-Schärsboden-Moor
-Schönenboden
-Altstofel
-Espel
-Altschenchopf
-Engenriet
-Steinacher
-Salomonstempel
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1996
-1994
-1996
-1996
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1996
-1996
-1996
-
-874
-879
-901
-905
-
-Unter-Schlatt
-Ober Bad
-Müslen
-Moore bei Steig und
-Schartegg
-Unterloch/Grundlosen
-Ruchweid
-Chellen/Allmeindswald
-ChlosterwaldMoore/Ampferenbödeli
-
-Sennwald
-Wildhaus
-Gams, Wildhaus
-Alt St. Johann, Wildhaus
-Wildhaus
 Grabs, Wildhaus
 Grabs
 Grabs
@@ -4029,6 +3376,36 @@ Hemberg
 Hemberg
 Ebnat-Kappel
 Krummenau
+
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1996
+1994
+1996
+1996
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1996
+1996
+1996
+
 Krummenau
 Ebnat-Kappel
 Ebnat-Kappel, Hemberg
@@ -4039,12 +3416,19 @@ Krummenau
 1996
 1994
 
-906
-908
-909
-910
+Krummenau64
+Ebnat-Kappel
+Ebnat-Kappel
+Nesslau
+Nesslau
 
+1994
 1996
+1996
+1996
+1996
+
+Revisioni
 
 1996
 1996
@@ -4061,87 +3445,50 @@ Krummenau
 1996
 1994
 
+1996
+
+La palude è situata nei Comuni di Krummenau SG/Hundwil, Urnäsch AR.
+
 25
 
 451.33
 
 Protezione della natura e del paesaggio
 
-N.
+N. Località
 
-Località
+931 Schattenhalbriet/Zilmüslen
+933 Friessen
+936 Risipass
+938 Hinterschluchen
+939 Gruen/Neuhüttli
+942 Palfris
+1830 Vorder Benkner Riet
+1833 Gastermatt
+1901 Panüöler-Spigen
+1903 Schwarzsee
+1909 Madils
+1911 Prodriet
+1913 Schmalzlad
+1926 Murgsee
+1934 Gräppelen
+1935 Wisenfurt
+1936 Moosanger
+1937 Höchstern
+1938 Spitzmäder
+1939 Bannriet Nordost
+1940 Bannriet
+1943 Altenrhein
+2162 Naserina
+2163 Tobelwald/Guetental
+2164 Nüchenstöck
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-913
-918
-922
-926
-930
-931
-933
-936
-938
-939
-942
-1830
-1833
-1901
-1903
-1909
-1911
-1913
-1926
-1934
-1935
-1936
-1937
-1938
-1939
-1940
-1943
-2162
-2163
-2164
+Revisioni
 
-Moore im Trämelloch
-Tanzboden-Guetental
-nordöstlich Chüeboden
-Feldmoos
-Schneit
-Schattenhalbriet/Zilmüslen
-Friessen
-Risipass
-Hinterschluchen
-Gruen/Neuhüttli
-Palfris
-Vorder Benkner Riet
-Gastermatt
-Panüöler-Spigen
-Schwarzsee
-Madils
-Prodriet
-Schmalzlad
-Murgsee
-Gräppelen
-Wisenfurt
-Moosanger
-Höchstern
-Spitzmäder
-Bannriet Nordost
-Bannriet
-Altenrhein
-Naserina
-Tobelwald/Guetental
-Nüchenstöck
-
-Krummenau63
-Ebnat-Kappel
-Ebnat-Kappel
-Nesslau
-Nesslau
 Krummenau, Nesslau
 Nesslau
 Krummenau, Stein (SG)
@@ -4171,11 +3518,6 @@ Quarten
 1994
 1996
 1996
-1996
-1996
-1994
-1996
-1996
 1994
 1994
 1994
@@ -4197,6 +3539,8 @@ Quarten
 1994
 1996
 1994
+1996
+
 1996
 
 Davos
@@ -4220,41 +3564,44 @@ Jenins, Maienfeld
 1994
 
 Jenins, Seewis im Prättigau
+Seewis im Prättigau
+Fanas
+Fanas
+Scuol
+Tschierv
+Tschierv
+Sent
 
 1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
 
-Canton Grigioni
-438
-453
-456
-461
-462
-463
-467
-470
-471
-472
-63
+Cantone dei Grigioni
+438 Sältenüeb
+453 Cani
+456 Palus
+461 Hintersäss
+462 Vorder Cavell
+463 Hinter Cavell
+467 Chrüzböden (Alp Ortasee)
+470 Obersäss (Alp Ortasee)
+471 Nördlich Obersäss
+(Alp Ortasee)
+472 Alpnova
+474 Sadrein
+483 Solcs
+485 Wal
+683 Tamangur
+684 Jufplaun
+685 Buffalora
+691 Palü Marscha
 
 26
-
-Sältenüeb
-Cani
-Palus
-Hintersäss
-Vorder Cavell
-Hinter Cavell
-Chrüzböden (Alp Ortasee)
-Obersäss (Alp Ortasee)
-Nördlich Obersäss
-(Alp Ortasee)
-Alpnova
-
-La palude è situata nei Comuni di Krummenau SG/Hundwil, Urnäsch AR.
-
-1996
-
-1996
 
 1996
 
@@ -4264,84 +3611,58 @@ La palude è situata nei Comuni di Krummenau SG/Hundwil, Urnäsch AR.
 
 O sulle paludi
 
-N.
+N. Località
 
-Località
-
-474
-483
-485
-683
-684
-685
-691
-694
-698
-700
-701
-704
-705
-706
-722
-723
-731
-
-Sadrein
-Solcs
-Wal
-Tamangur
-Jufplaun
-Buffalora
-Palü Marscha
-Naluns
-Furmièrs
-Lai Nair
-Palü Lunga
-Salaaser Wisen
-Val Fenga West
-Val Fenga Ost
-Bargaboden
-Gauderböden
-Teilenmäder/Seebüelen
-
-732
-734
-735
-738
-742
-744
-746
-751
-760
-761
-762
-765
-783
-789
-790
-797
-804
-805
-807
-816
-822
-829
-949
-955
-958
-961
-963
-964
+694 Naluns
+698 Furmièrs
+700 Lai Nair
+701 Palü Lunga
+704 Salaaser Wisen
+705 Val Fenga West
+706 Val Fenga Ost
+722 Bargaboden
+723 Gauderböden
+731 Teilenmäder/Seebüelen
+732 Sapüner Mäder
+734 Faniner Galtihütte
+735 Riedböden
+738 Triemel/Cunggel
+742 Ried Faninpass
+744 Fideriser Heuberge
+746 Clun
+751 Fondei
+760 Riede südlich Joch
+761 Riede westlich Schwarzwald
+762 Usserberg
+765 Unter Prätschsee
+783 Heidsee, Pedra Grossa
+789 Lenzerheide
+790 Nordufer Heidsee
+797 Capelgin/Leng Ried
+804 Uf den Riederen
+805 Birchenbüelen
+807 Bi den Hüscheren
+816 Girsch
+822 Weihermühle
+829 Alp dil Plaun
+949 Riet (Fadära)
+955 Stelsersee
+958 Fulried am Stelserberg
+961 Loch
+963 Rongg
+964 Rongg
+967 Güferlitzi
+973 Geisswis/Gaschneida/
+Plustorna
+974 Promisaun
+976 Tanail
+991 Alp Trida
+992 Alp Bella
 
 Comune(i)
 
-Seewis im Prättigau
-Fanas
-Fanas
-Scuol
-Tschierv
-Tschierv
-Sent
+Iscrizione
+
 Ftan, Scuol
 Ftan, Scuol
 Tarasp
@@ -4353,81 +3674,60 @@ Langwies
 Conters im Prättigau
 Conters im Prättigau,
 Langwies
-Sapüner Mäder
 Langwies
-Faniner Galtihütte
 Jenaz, Peist
-Riedböden
 Jenaz
-Triemel/Cunggel
 Pagig, St. Peter
-Ried Faninpass
 Peist
-Fideriser Heuberge
 Fideris
-Clun
 Fideris
-Fondei
 Langwies
-Riede südlich Joch
 Churwalden
-Riede westlich Schwarzwald Churwalden
-Usserberg
+Churwalden
 Parpan
-Unter Prätschsee
 Peist
-Heidsee, Pedra Grossa
 Vaz/Obervaz
-Lenzerheide
 Vaz/Obervaz
-Nordufer Heidsee
 Vaz/Obervaz
-Capelgin/Leng Ried
 Luzein
-Uf den Riederen
 Conters im Prättigau
-Birchenbüelen
 Conters im Prättigau
-Bi den Hüscheren
 Klosters-Serneus
-Girsch
 Tamins
-Weihermühle
 Bonaduz, Rhäzüns
-Alp dil Plaun
 Scheid
-Riet (Fadära)
 Seewis im Prättigau
-Stelsersee
 Luzein, Schiers
-Fulried am Stelserberg
 Schiers
-Loch
 Valzeina
-Rongg
 Furna
-Rongg
 Furna, Jenaz
+Furna
+Luzein
 
-Iscrizione Revisioni
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+
+Luzein
+Fideris
+Samnaun
+Samnaun
 
 1994
 1994
 1994
 1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
+
+Revisioni
+
 1994
 1994
 1994
@@ -4456,213 +3756,89 @@ Iscrizione Revisioni
 1994
 1998
 1998
+1994
+1994
+
 27
 
 451.33
 
+N. Località
+
 Protezione della natura e del paesaggio
 
-N.
-
-Località
-
 Comune(i)
 
-Iscrizione Revisioni
-
-967
-973
-
-Güferlitzi
-Geisswis/Gaschneida/
-Plustorna
-Promisaun
-Tanail
-Alp Trida
-Alp Bella
-Alp da Schnaus
-Tschessas
-Prau Grass
-Paliu Marscha
-Tegia Sura
-Cavarschons
-Lag digl Oberst
-Cuolms da Breil
-Alp Dado Sura
-Val Frisal
-Affeier/Pifal
-Cuolm Sura
-Prau Mitgiert
-Moore nordwestlich
-Plitsches
-Paliu Marscha
-Bosch
-Ruschneras
-Ligneida
-Cuolm Sura
-Alp Nova
-Riederen
-Bannwald
-Wallengaden
-Tschafanna
-Kartitscha
-Wuost
-Nordöstlich Lavadinas
-Murtes
-Rietboden (Tamboalp)
-Isla Sut
-Quadras
-Lagh Doss
-Bosch de San Remo
-Oberalppass
-Tgatlems
-
-Furna
-Luzein
-
-1994
-1994
-
-Luzein
-Fideris
-Samnaun
-Samnaun
+999 Alp da Schnaus
 Schnaus
+1000 Tschessas
 Falera
+1001 Prau Grass
 Luzein, Ruschein
+1004 Paliu Marscha
 Falera
+1005 Tegia Sura
 Falera
+1011 Cavarschons
 Falera
+1028 Lag digl Oberst
 Laax
+1030 Cuolms da Breil
 Breil/Brigels
+1036 Alp Dado Sura
 Waltensburg/Vuorz
+1039 Val Frisal
 Breil/Brigels
+1040 Affeier/Pifal
 Obersaxen
+1043 Cuolm Sura
 Surcuolm
+1046 Prau Mitgiert
 Surcuolm
-Surcuolm
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1996
-1998
-1998
-1994
-1994
-
+1048 Moore nordwestlich Plitsches Surcuolm
+1050 Paliu Marscha
 Luven
+1053 Bosch
 Luven
+1054 Ruschneras
 Surcuolm, Luven
+1057 Ligneida
 Luven
+1060 Cuolm Sura
 Castrisch, Valendas
+1062 Alp Nova
 Obersaxen
+1068 Riederen
 Obersaxen
+1069 Bannwald
 Obersaxen
+1071 Wallengaden
 Obersaxen
+1077 Tschafanna
 Obersaxen
+1081 Kartitscha
 Obersaxen
+1083 Wuost
 Obersaxen
+1088 Nordöstlich Lavadinas
 Vella
+1091 Murtes
 Degen, Vella
+1318 Rietboden (Tamboalp)
 Medels im Rheinwald
+1457 Isla Sut
 Castrisch
+1458 Quadras
 Sagogn, Schluein
+1626 Lagh Doss
 Mesocco
+1640 Bosch de San Remo
 Mesocco
-Tujetsch64
+1643 Oberalppass
+Tujetsch65
+1644 Tgatlems
 Tujetsch
-
-1998
-1994
-1998
-1998
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1996
-1994
-1994
-1998
-1996
-1994
-
-974
-976
-991
-992
-999
-1000
-1001
-1004
-1005
-1011
-1028
-1030
-1036
-1039
-1040
-1043
-1046
-1048
-1050
-1053
-1054
-1057
-1060
-1062
-1068
-1069
-1071
-1077
-1081
-1083
-1088
-1091
-1318
-1457
-1458
-1626
-1640
-1643
-1644
-64
-
-28
-
-La palude è situata nei Comuni di Tujetsch GR/Andermatt UR.
-
-451.33
-
-O sulle paludi
-
-N.
-
-Località
-
-Comune(i)
-
-1645 Plaun Pardatsch/Crest
-Tujetsch
-Darvun
+1645 Plaun Pardatsch/Crest Darvun Tujetsch
 1651 Val Val
 Tujetsch
 1654 Plidutscha/Trutg Nurschalas Tujetsch
@@ -4678,87 +3854,47 @@ Tujetsch
 Vals
 1694 Tgiern Grond
 Trun
-1695 Alp Nadels
-Trun
-1699 Rossbodensee
-Obersaxen
-1704 Stavels Veders
-Medel (Lucmagn)
-1715 Crap la Crusch
-Vrin65
-1946 Alp Sura
-Innerferrera
-1954 Gletti/Hubelboda
-Avers
-1956 Plattner Berga
-Avers
-1963 Alp Anarosa I
-Casti-Wergenstein
-1969 Alp Stierva, Sigliots
-Mon, Stierva
-1975 Schatschas
-Mon, Salouf
-1980 Alp Anarosa II
-Casti-Wergenstein
-2013 Farreras/Scargneras
-Riom-Parsonz
-2042 Salignas/Combras
-Portein, Flerden, Sarn
-2045 Glaspass
-Tschappina
-2059 Engi
-Safien
-2072 Chilchalp
-Hinterrhein
-2082 Lai Neir
-Sur
-2085 Alp Flix
-Sur
-2086 Tga d’Meir
-Sur
-2089 Son Roc
-Sur
-2094 Val Savriez
-Sur
-2097 Muttariet
-Marmorera, Sur
-2100 Ransung
-Marmorera
-2101 Alp Ses
-Marmorera
-2102 Val da Natons
-Marmorera
-2122 Barscheinz
-Bivio
-2130 Jufer Alpa
-Avers
-2135 Alp Tgavretga
-Bivio
-2141 Am Eva dal Sett
-Bivio
-2145 Mot Scalotta
-Bivio
-2148 Cuolmens
-Bivio
-2151 Tgavretga
-Bivio
-2156 Passo del Maloja/Aira da
-Stampa
-la Palza
 65
 
-Iscrizione Revisioni
+28
+
+La palude è situata nei Comuni di Tujetsch GR/Andermatt UR.
+
+Iscrizione
 
 1994
 1994
 1994
 1994
 1994
+1996
+1994
+1994
+1994
+1996
+1998
+1998
+1994
+1994
+1998
+1994
+1998
+1998
+1994
+1994
+1994
+1996
 1994
 1994
 1994
 1994
+1996
 1994
+1994
+1996
+1994
+1994
+1998
 1996
 1994
 1994
@@ -4769,77 +3905,133 @@ Iscrizione Revisioni
 1994
 1994
 1994
-1998
-1998
-1994
-1994
-1994
-1998
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1996
 1994
 
-La palude è situata nei Comuni di Vrin GR/Aquila TI.
-
-29
+Revisioni
 
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
-N.
+N. Località
 
-Località
+1695 Alp Nadels
+1699 Rossbodensee
+1704 Stavels Veders
+1715 Crap la Crusch
+1946 Alp Sura
+1954 Gletti/Hubelboda
+1956 Plattner Berga
+1963 Alp Anarosa I
+1969 Alp Stierva, Sigliots
+1975 Schatschas
+1980 Alp Anarosa II
+2013 Farreras/Scargneras
+2042 Salignas/Combras
+2045 Glaspass
+2059 Engi
+2072 Chilchalp
+2082 Lai Neir
+2085 Alp Flix
+2086 Tga d’Meir
+2089 Son Roc
+2094 Val Savriez
+2097 Muttariet
+2100 Ransung
+2101 Alp Ses
+2102 Val da Natons
+2122 Barscheinz
+2130 Jufer Alpa
+2135 Alp Tgavretga
+2141 Am Eva dal Sett
+2145 Mot Scalotta
+2148 Cuolmens
+2151 Tgavretga
+2156 Passo del Maloja/Aira da
+la Palza
+2214 Prada da Tuoi
+2215 Prümarans
+2217 Clavadeler Berg
+2222 Plansena
+2225 Munt da San Franzesch
+2237 Plan Nai/Marangun
+2241 Güvè/Crasta
+2242 Muotta da Güvè/
+Chantunatsch
+2243 Chalcheras
+66
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-2214
-2215
-2217
-2222
-2225
-2237
-2241
-2242
+Trun
+Obersaxen
+Medel (Lucmagn)
+Vrin66
+Innerferrera
+Avers
+Avers
+Casti-Wergenstein
+Mon, Stierva
+Mon, Salouf
+Casti-Wergenstein
+Riom-Parsonz
+Portein, Flerden, Sarn
+Tschappina
+Safien
+Hinterrhein
+Sur
+Sur
+Sur
+Sur
+Sur
+Marmorera, Sur
+Marmorera
+Marmorera
+Marmorera
+Bivio
+Avers
+Bivio
+Bivio
+Bivio
+Bivio
+Bivio
+Stampa
 
-Prada da Tuoi
-Prümarans
-Clavadeler Berg
-Plansena
-Munt da San Franzesch
-Plan Nai/Marangun
-Güvè/Crasta
-Muotta da Güvè/
-Chantunatsch
-Chalcheras
-Val Fedoz
-Val Fex, Alp Suot
-Val Madris, Preda
-Palü Granda
-Pè d’Munt/Pradè
-Lej da Staz
-God da Staz
-Choma Suot - Palüd Chapè
-Alp Neaza
-Plan Palé
-Alp Tobel
-Lambegn
-Plaun Segnas Sut
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1998
+1998
+1994
+1994
+1994
+1998
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1996
+1994
 
 Guarda
 Ardez
@@ -4860,6 +4052,39 @@ Stampa, Sils i. E./Segl
 1994
 
 Sils i. E./Segl
+
+1994
+
+Revisioni
+
+La palude è situata nei Comuni di Vrin GR/Aquila TI.
+
+29
+
+451.33
+
+Protezione della natura e del paesaggio
+
+N. Località
+
+2250 Val Fedoz
+2257 Val Fex, Alp Suot
+2264 Val Madris, Preda
+2269 Palü Granda
+2279 Pè d’Munt/Pradè
+2284 Lej da Staz
+2285 God da Staz
+2286 Choma Suot – Palüd Chapè
+2360 Alp Neaza
+2361 Plan Palé
+2364 Alp Tobel
+2365 Lambegn
+3698 Plaun Segnas Sut
+
+Comune(i)
+
+Iscrizione
+
 Stampa
 Sils i. E./Segl
 Soglio
@@ -4876,7 +4101,6 @@ Flims
 
 1994
 1994
-1994
 1998
 1994
 1998
@@ -4889,132 +4113,69 @@ Flims
 1994
 1996
 
-2243
-2250
-2257
-2264
-2269
-2279
-2284
-2285
-2286
-2360
-2361
-2364
-2365
-3698
+Jonen
+Merenschwand
+Merenschwand
+Aristau
+Merenschwand
+Merenschwand
+Unterlunkhofen,
+Rottenschwil
+Rottenschwil
+Rottenschwil
+Aristau, Rottenschwil
+Aristau
+Rottenschwil
+Böttstein
 
-Canton Argovia
-5
-306
-307
-309
-311
-313
-314
-315
-316
-320
-322
-323
-2370
-2371
-2763
-2767
-2768
-2769
-2774
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+
+Cantone di Argovia
+5 Rüssmatten
+306 Sibeneichen
+307 Schorengrindel
+309 Seematten
+311 Burenholz
+313 Bunau
+314 Rottenschwilermoos
+315 Stille Reuss
+316 Rottenschwiler Schachen
+320 Obersee Althäusern
+322 Aristauer Schachen
+323 Schnäggenmatten
+2370 Verlandung im Klingnauer
+Stausee
+2371 Gippinger Grien
+2763 Fronwald
+2767 Tote Reuss
+2768 Rütermoos
+2769 Fischbacher Moos
+2774 Egelsee/Seematten
+2777 Hagnauer Schachen
+2778 Schoren Schachen
+2783 Rickenbacher Schachen
+2786 Schachen Oberlunkhofen
+2787 Boniswiler-Seenger Ried
 
 30
 
-Rüssmatten
-Sibeneichen
-Schorengrindel
-Seematten
-Burenholz
-Bunau
-Rottenschwilermoos
-Stille Reuss
-Rottenschwiler Schachen
-Obersee Althäusern
-Aristauer Schachen
-Schnäggenmatten
-Verlandung im Klingnauer
-Stausee
-Gippinger Grien
-Fronwald
-Tote Reuss
-Rütermoos
-Fischbacher Moos
-Egelsee/Seematten
-
-Jonen
-1994
-Merenschwand
-1994
-Merenschwand
-1994
-Aristau
-1994
-Merenschwand
-1994
-Merenschwand
-1994
-Unterlunkhofen, Rottenschwil 1994
-Rottenschwil
-1994
-Rottenschwil
-1994
-Aristau, Rottenschwil
-1994
-Aristau
-1994
-Rottenschwil
-1994
-Böttstein
-1994
 Leuggern
 Arni
 Fischbach-Göslikon
 Niederwil
 Fischbach-Göslikon
 Bergdietikon
-
-1994
-1994
-1994
-1994
-1994
-1994
-
-451.33
-
-O sulle paludi
-
-N.
-
-Località
-
-Comune(i)
-
-Iscrizione Revisioni
-
-2777
-2778
-2783
-2786
-2787
-
-Hagnauer Schachen
-Schoren Schachen
-Rickenbacher Schachen
-Schachen Oberlunkhofen
-Boniswiler-Seenger Ried
-
 Merenschwand
 Mühlau
 Merenschwand
-Oberlunkhofen, Rottenschwil
+Oberlunkhofen,
+Rottenschwil
 Boniswil, Seengen
 
 1994
@@ -5022,13 +4183,64 @@ Boniswil, Seengen
 1994
 1994
 1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+
+Revisioni
+
+451.33
+
+O sulle paludi
+
+N. Località
+
+Comune(i)
+
+Iscrizione
+
+Revisioni
+
+Cantone di Turgovia
+96 Bommer Weier
+97 Neuweier
+100 Weinmoos
+205 Gärtensberg/Oberholz
+210 Hagelriet
+211 Bichelsee
+212 Awiler Riet
+213 Mooswangen
+214 Ägelsee
+215 Mettlen Moos
+217 Hudelmoos
+222 Wilener Moos/
+Hauptwiler Weiher
+400 Schaarenwis
+402 Espi/Hölzli
+406 Etzwiler Riet
+421 Friltschener Riet/
+Märwiler Riet
+985 Eschenzer Horn
+988 Espen Riet bei Ziegelhof
+989 Espen Riet/Ermatinger Riet
+1521 Barchetsee
+2259 Luxburger Bucht
 
 Alterswilen
 Kreuzlingen
 Sulgen, Hessenreuti
-Wuppenau66
+Wuppenau67
 Aadorf
-Bichelsee67
+Bichelsee68
 Fischingen
 Fischingen, Wiezikon
 Wilen bei Wil, Busswil
@@ -5057,14 +4269,20 @@ Friltschen
 Eschenz
 Tägerwilen
 Ermatingen, Gottlieben
-Oberneunforn68
+Oberneunforn69
 Egnach, Salmsach
 
 1994
 1994
 1996
 1994
+1996
+1996
+1996
+1994
+1994
 
+Olivone
 Olivone
 Olivone
 Olivone
@@ -5073,10 +4291,15 @@ Quinto
 Dalpe
 Chironico
 Fusio
-Aquila69
+Aquila70
+Locarno
+Gudo
+Sementina
+Cugnasco, Locarno
 
 1994
 1994
+2007
 1994
 1994
 1994
@@ -5084,77 +4307,32 @@ Aquila69
 1994
 1994
 1994
-
-Canton Turgovia
-96
-97
-100
-205
-210
-211
-212
-213
-214
-215
-217
-222
-
-Bommer Weier
-Neuweier
-Weinmoos
-Gärtensberg/Oberholz
-Hagelriet
-Bichelsee
-Awiler Riet
-Mooswangen
-Ägelsee
-Mettlen Moos
-Hudelmoos
-Wilener Moos/Hauptwiler
-Weiher
-400 Schaarenwis
-402 Espi/Hölzli
-406 Etzwiler Riet
-421 Friltschener Riet/
-Märwiler Riet
-985 Eschenzer Horn
-988 Espen Riet bei Ziegelhof
-989 Espen Riet/Ermatinger Riet
-1521 Barchetsee
-2259 Luxburger Bucht
-
-1996
-1996
-1996
+1994
+1994
 1994
 1994
 
 1996
 
-Canton Ticino
-335
-336
-342
-345
-351
-356
-357
-1258
-1715
-66
+Cantone Ticino
+335 Alpe Gana
+336 Campo Solario
+340 Pian Segno II
+342 Frodalera
+345 Val Scura (Alpe di Chièra)
+351 Bolle di Cassina di Lago
+356 Bolle di Piana Selva
+357 Vél (Gribbio)
+1258 Alpe Zaria
+1715 Crap la Crusch
+2299 Bograsso/Bolette
+2301 Malcantone
+2302 Lanca Sant’Antonio
+2303 Isoletta
 67
 68
 69
-
-Alpe Gana
-Campo Solario
-Frodalera
-Val Scura (Alpe di Chièra)
-Bolle di Cassina di Lago
-Bolle di Piana Selva
-Vél (Gribbio)
-Alpe Zaria
-Crap la Crusch
+70
 
 1996
 
@@ -5167,112 +4345,57 @@ La palude è situata nei Comuni di Aquila TI/Vrin GR.
 
 451.33
 
+N. Località
+
+2304 Lanche al Pizzante
+2305 Vigna Lunga-Trebbione
+2306 Canale Demanio
+2310 Ciossa Antognini
+2312 Stagno Cugnoli Curti
+2314 Piattone-Lischedo
+2324 Pian Casoro
+2329 Pian Segna
+2330 Barbescio
+2331 Stagno Piano di Arbigo 2
+2333 Delta della Maggia
+2430 Bolle di Paltano
+2469 Alpe di Sceng
+2470 Larasèd
+2499 Pre Murin
+2500 Lischetto Fossèe Seseglio
+2501 Pra Coltello
+2502 Colombera
+2503 Molino
+2507 Monti di Medeglia est
+2508 Monti di Medeglia ovest
+2509 Gola di Lago
+2512 Bolle di S. Martino
+2518 Lanche di Iragna nord
+2519 Lanche di Iragna sud
+2521 Alpe Corte Nuovo
+2527 Pian Segno
+2528 Cassinal
+2534 Vall’Ambròsa est
+2535 Vall’Ambròsa ovest
+2537 Campra di là
+2543 Alpe di Vignone
+2549 Addi
+2551 Carà-Foppa
+2553 Cò
+2555 Alpe di Quarnéi
+2654 Passo dell’Uomo
+2659 Cadagno di dentro
+2663 Cadagno di fuori
+2666 Pinett (Ritom)
+3704 Verengo
+3727 Piano di Arbigo 5
+
+32
+
 Protezione della natura e del paesaggio
-
-N.
-
-Località
 
 Comune(i)
 
-Iscrizione Revisioni
-
-2299
-2301
-2302
-2303
-2304
-2305
-2306
-2310
-2312
-2314
-2324
-2329
-2330
-2331
-2333
-2430
-2469
-2470
-2499
-2500
-2501
-2502
-2503
-2507
-2508
-2509
-2512
-2518
-2519
-2521
-2527
-2528
-2534
-2535
-2537
-2543
-2549
-2551
-2553
-2654
-2659
-2663
-2666
-3704
-3727
-
-Bograsso/Bolette
-Malcantone
-Lanca Sant’Antonio
-Isoletta
-Lanche al Pizzante
-Vigna Lunga-Trebbione
-Canale Demanio
-Ciossa Antognini
-Stagno Cugnoli Curti
-Piattone-Lischedo
-Pian Casoro
-Pian Segna
-Barbescio
-Stagno Piano di Arbigo 2
-Delta della Maggia
-Bolle di Paltano
-Alpe di Sceng
-Larasèd
-Pre Murin
-Lischetto Fossèe Seseglio
-Pra Coltello
-Colombera
-Molino
-Monti di Medeglia est
-Monti di Medeglia ovest
-Gola di Lago
-Bolle di S. Martino
-Lanche di Iragna nord
-Lanche di Iragna sud
-Alpe Corte Nuovo
-Pian Segno
-Cassinal
-Vall’Ambròsa est
-Vall’Ambròsa ovest
-Campra di là
-Alpe di Vignone
-Addi
-Carà-Foppa
-Cò
-Passo dell’Uomo
-Cadagno di dentro
-Cadagno di fuori
-Pinett (Ritom)
-Verengo
-Piano di Arbigo 5
-
-Locarno
-Gudo
-Sementina
-Cugnasco, Locarno
 Locarno
 Gudo
 Gudo, Sant’Antonio
@@ -5308,6 +4431,7 @@ Rossura
 Prugiasco
 Leontica, Prugiasco
 Calonico
+Malvaglia
 Quinto
 Quinto
 Quinto
@@ -5315,6 +4439,8 @@ Quinto
 Chironico
 Losone
 
+Iscrizione
+
 1994
 1994
 1994
@@ -5350,10 +4476,7 @@ Losone
 1994
 1994
 1994
-1994
-1994
-1994
-1994
+2007
 1994
 1994
 1994
@@ -5361,7 +4484,7 @@ Losone
 1994
 1994
 
-32
+Revisioni
 
 1996
 
@@ -5372,13 +4495,13 @@ Losone
 
 O sulle paludi
 
-N.
-
-Località
+N. Località
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
+
+Revisioni
 
 Le Chenit, Le Lieu
 Le Lieu
@@ -5405,15 +4528,15 @@ Le Chenit
 Le Chenit
 Ballens, Yens
 Chabrey, Champmartin,
-Cudrefin70
-Chevroux71
+Cudrefin71
 Chevroux72
+Chevroux73
 Cudrefin
 Chavornay
 Cheseaux-Noréaz,
 Yverdon-les-Bains
 Yvonand
-Yvonand73
+Yvonand74
 Bettens, Bournens
 Ormont-Dessous
 Ormont-Dessus
@@ -5432,82 +4555,41 @@ Noville
 1996
 1996
 
-Canton Vaud
-500
-501
-502
-503
-504
-
-506
-507
-508
-633
-645
-
-Pontet
-Lac Ter
-La Sagne du Séchey
-La Thomassette
-Tourbière de Derrière la
-Côte, sud-ouest
-Tourbière de Derrière la
-Côte, sud-est
-Chez le Poisson
-Le Brassus
-La Burtignière
-Le Paudex
-Grèves du lac
-
-647
-649
-655
-1101
-1110
-
-Grèves du lac
-Grèves du lac
-Grèves
-Pré Bernard
-Grèves du lac
-
-1111
-1112
-1291
-1330
-1345
-1348
-1356
-1378
-1379
-
-Grèves du lac
-Grèves du lac
-Champ-Buet
-Les Preises
-Les Nicolets
-Marais d’Ensex
-Les Verneys
-La Muraz
-Les Saviez
-
-1380
-1381
-1382
-1400
-1421
-
-L’Aulagniez
-Clos Montet
-Gros Brasset
-Les Mosses de la Rogivue
-Les Tenasses
-
-505
-
+Cantone di Vaud
+500 Pontet
+501 Lac Ter
+502 La Sagne du Séchey
+503 La Thomassette
+504 Tourbière de Derrière
+la Côte, sud-ouest
+505 Tourbière de Derrière
+la Côte, sud-est
+506 Chez le Poisson
+507 Le Brassus
+508 La Burtignière
+633 Le Paudex
+645 Grèves du lac
+647 Grèves du lac
+649 Grèves du lac
+655 Grèves
+1101 Pré Bernard
+1110 Grèves du lac
+1111 Grèves du lac
+1112 Grèves du lac
+1291 Champ-Buet
+1330 Les Preises
+1345 Les Nicolets
+1348 Marais d’Ensex
+1356 Les Verneys
+1378 La Muraz
+1379 Les Saviez
+1380 L’Aulagniez
+1381 Clos Montet
+1382 Gros Brasset
+1400 Les Mosses de la Rogivue
+1421 Les Tenasses
 1424 Les Chapelles
 1425 Fessu Derrière
-70
 71
 72
 73
@@ -5517,10 +4599,10 @@ Les Tenasses
 Noville
 Noville
 Noville
-La Rogivue74
+La Rogivue75
 Blonay, Saint-LégierLa Chiésaz
 Rougemont
-Rougemont75
+Rougemont76
 
 1998
 1994
@@ -5563,7 +4645,6 @@ La palude è situata nei Comuni di Chevroux VD/Gletterens, Portalban FR.
 La palude è situata nei Comuni di Chevroux VD/Forel FR.
 La palude è situata nei Comuni di Yvonand VD/Cheyres FR.
 La palude è situata nei Comuni di La Rogivue VD/Saint-Martin FR.
-La palude è situata nei Comuni di Rougemont VD/Charmey FR.
 
 33
 
@@ -5571,43 +4652,48 @@ La palude è situata nei Comuni di Rougemont VD/Charmey FR.
 
 Protezione della natura e del paesaggio
 
-N.
+N. Località
 
-Località
+1429 Les Roseys
+1442 La Manche
+1444 Ciernes Picat
+1445 Les Cases
+1446 Vers Champ
+1465 Le Bucley
+1467 Grand Bataillard
+1483 Les Cruilles
+1484 Lac Brenet
+1486 Sèche de Gimel
+1489 Creux du Croue
+1495 Cua Boussan
+1496 Marais de Bercher
+1562 Col des Mosses
+1563 Tourbière à l’ouest
+de la Lécherette
+1566 Communs des Mosses,
+est de la route
+1567 La Mossette
+1569 Corne du Soere
+1570 Grandes Charbonnières
+1571 Anteinettes d’en Haut
+1573 Sonna
+1574 Fonds de l’Hongrin
+1576 Tourbière de Pra Cornet
+1582 Pâquier Mottier
+1585 Planzalard
+1587 Les Rouvenes
+1593 Retaud
+1606 Monts Chevreuils
+1608 Tourbière sous les
+Plans-Les Tésailles
+1618 Les Moilles
+2031 Vers le Marais
+3690 Mouille de la Vraconnaz
+3691 Mouille des Creux
 
 Comune(i)
 
-Iscrizione Revisioni
-
-1429
-1442
-1444
-1445
-1446
-1465
-1467
-1483
-1484
-1486
-1489
-1495
-1496
-1562
-
-Les Roseys
-La Manche
-Ciernes Picat
-Les Cases
-Vers Champ
-Le Bucley
-Grand Bataillard
-Les Cruilles
-Lac Brenet
-Sèche de Gimel
-Creux du Croue
-Cua Boussan
-Marais de Bercher
-Col des Mosses
+Iscrizione
 
 Rougemont
 Rougemont
@@ -5648,7 +4734,8 @@ Château-d’Oex
 
 1998
 
-Château-d’Oex, OrmontDessous
+Château-d’Oex,
+Ormont-Dessous
 Château-d’Oex
 Château-d’Oex
 Ormont-Dessous
@@ -5695,44 +4782,23 @@ Ardon, Chamoson
 1994
 
 Nax
-Oberwald
-Obergesteln
 
 1998
-1994
-1998
 
-1563 Tourbière à l’ouest de la
-Lécherette
-1566 Communs des Mosses,
-est de la route
-1567 La Mossette
-1569 Corne du Soere
-1570 Grandes Charbonnières
-1571 Anteinettes d’en Haut
-1573 Sonna
-1574 Fonds de l’Hongrin
-1576 Tourbière de Pra Cornet
-1582 Pâquier Mottier
-1585 Planzalard
-1587 Les Rouvenes
-1593 Retaud
-1606 Monts Chevreuils
-1608 Tourbière sous les
-Plans-Les Tésailles
-1618 Les Moilles
-2031 Vers le Marais
-3690 Mouille de la Vraconnaz
-3691 Mouille des Creux
-Canton Vallese
+Cantone del Vallese
 1363 Poutafontana
-1364 Marais d’Ardon et de
-Chamoson
+1364 Marais d’Ardon
+et de Chamoson
 1453 Ar du Tsan
-1783 Triest
-1786 Zwisched Bäch
+76
 
 34
+
+Revisioni
+
+La palude è situata nei Comuni di Rougemont VD/Charmey FR.
+
+2007
 
 1996
 
@@ -5748,52 +4814,35 @@ Chamoson
 
 O sulle paludi
 
-N.
+N. Località
 
-Località
+1783 Triest
+1786 Zwisched Bäch
+1787 Blasestafel
+1796 Oxefeld
+1801 Ninda
+1807 Mutt
+1808 Boniger See
+1809 Bieltini
+1813 Lac de Champex
+1815 Vouasson
+1820 Villette
+1821 Chevillard
+2020 Les Rigoles
+2022 Lac de Morgins
+2025 Les Moilles
+2027 Champoussin
+2030 Bochasse
+3702 Bärfel
+3703 Les Esserts
+3734 L’Echereuse
 
 Comune(i)
 
-Iscrizione Revisioni
+Iscrizione
 
-1787
-1796
-1801
-1807
-1808
-1809
-1813
-1815
-1820
-1821
-2020
-2022
-2025
-2027
-2030
-3702
-3703
-3734
-
-Blasestafel
-Oxefeld
-Ninda
-Mutt
-Boniger See
-Bieltini
-Lac de Champex
-Vouasson
-Villette
-Chevillard
-Les Rigoles
-Lac de Morgins
-Les Moilles
-Champoussin
-Bochasse
-Bärfel
-Les Esserts
-L’Echereuse
-
+Oberwald
+Obergesteln
 Oberwald, Ulrichen
 Binn
 Savièse
@@ -5814,6 +4863,8 @@ Bagnes
 Champéry
 
 1994
+1998
+1994
 1994
 1994
 1994
@@ -5832,87 +4883,72 @@ Champéry
 1998
 1998
 
-Les Goudebas
+Le Locle
+Le Locle
 Les Brenets
-Les Eplatures-Temple
 La Chaux-de-Fonds
-Vers le Maix Rochat
 La Brévine
-La Sagnette/Les Tourbières Les Verrières
-Le Bied des Ponts-de-Martel Les Ponts-de-Martel
-Le Fanel
-Marin-Epagnier76
+Les Verrières
+Les Ponts-de-Martel
+Marin-Epagnier77
 
+2007
+2007
 1994
 1994
 1994
 1994
 1996
 1994
-
-Canton Neuchâtel
-233
-235
-511
-1471
-1828
-2294
-
-1996
-
-Canton Ginevra
-1470 Prés de Villette
 
 Gy
 
 1994
 
 Le Noirmont
+Damphreux
 Bonfol
 Les Enfers
 Montfaucon
 Les Genevez
 Lajoux
-Saignelégier
-Le Bémont, Saignelégier
-Le Bémont
-Le Bémont, Montfaucon
 
 1994
-1994
-1994
-1994
-1994
+2007
 1994
 1994
 1994
 1994
 1994
 
-Canton Giura
-488
-494
-1298
-1300
-1302
-1303
-1306
-1307
-1309
-1310
+Revisioni
 
-76
+Cantone di Neuchâtel
+231 Les Saignolis I
+232 Les Saignolis II
+233 Les Goudebas
+235 Les Eplatures-Temple
+511 Vers le Maix Rochat
+1471 La Sagnette/Les Tourbières
+1828 Le Bied des Ponts-de-Martel
+2294 Le Fanel
 
-Tourbières de Chanteraine
-Neuf Etang
-La Tourbière des Enfers
-Plain de Saigne
-Les Embreux
-Dos le Cras
-Saignes des Fondrais
-Les Royes
-Gros Bois Derrière
-Le Droit
+2007
+
+1996/
+2007
+
+Cantone di Ginevra
+1470 Prés de Villette
+Cantone del Giura
+488 Tourbières de Chanteraine
+492 Les Coeudres
+494 Neuf Etang
+1298 La Tourbière des Enfers
+1300 Plain de Saigne
+1302 Les Embreux
+1303 Dos le Cras
+77
 
 La palude è situata nei Comuni di Marin-Epagnier NE/Gampelen, Ins BE.
 
@@ -5920,37 +4956,62 @@ La palude è situata nei Comuni di Marin-Epagnier NE/Gampelen, Ins BE.
 
 451.33
 
+N. Località
+
+1306 Saignes des Fondrais
+1307 Les Royes
+1309 Gros Bois Derrière
+1310 Le Droit
+3901 En Pratchie
+
+36
+
 Protezione della natura e del paesaggio
 
-Allegato 277
+Comune(i)
+
+Saignelégier
+Le Bémont, Saignelégier
+Le Bémont
+Le Bémont, Montfaucon
+Damphreux
+
+Iscrizione
+
+1994
+1994
+1994
+1994
+2007
+
+Revisioni
+
+O sulle paludi
+
+451.33
+Allegato 278
 (art. 2)
 
 Elenco delle paludi d’importanza nazionale
 
-77
-
-36
-
-Il testo del presente all. e delle sue modifiche non è pubblicato nella RU
-(vedi RU 1997 311, 1998 922, 2001 1861, 2004 1799). Conformemente all’art. 2 cpv. 2
-dell’O può essere consultato presso la Cancelleria federale, l’Ufficio federale
-dell’ambiente, delle foreste e del paesaggio e presso i Cantoni.
-
-451.33
-
-O sulle paludi
-
-Allegato 378
-
 78
 
-Abrogato dal n. II cpv. 3 dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004
-(RU 2004 1799).
+Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
+(vedi RU 1997 311, 1998 922, 2001 1861, 2004 1799, 2007 2585). Conformemente
+all’art. 2 cpv. 2, può essere consultato presso l’Ufficio federale dell’ambiente (UFAM),
+3003 Berna e presso i Cantoni.
 
 37
 
 451.33
 
+Protezione della natura e del paesaggio
+
+Allegato 379
+
+79
+
 38
 
-Protezione della natura e del paesaggio
+Abrogato dal n. II cpv. 3 dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004
+(RU 2004 1799).
