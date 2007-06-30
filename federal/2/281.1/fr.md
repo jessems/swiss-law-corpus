@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)"
 short: "LP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20070101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la poursuite pour dettes et la faillite (LP)1
 
 281.1
 
-du 11 avril 1889 (Etat le 27 décembre 2006)
+du 11 avril 1889 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64 de la constitution2,3
@@ -449,9 +449,9 @@ Loi fédérale
 
 Art. 20a27
 5. Procédure devant les autorités
-cantonales 28
+cantonales28
 
-1 ... 29
+1 ...29
 2 Les
 
 dispositions suivantes s’appliquent à la procédure devant les
@@ -499,18 +499,18 @@ retarde l’accomplissement.
 
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
 (RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I 6 de l'O de l'Ass. féd. du 20 déc. 2006 concernant
-l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+Nouvelle teneur selon le ch. I 6 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
 sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
 Abrogé par le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet
 au 1er janv. 2007 (RS 173.110).
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
 en vigueur depuis le 1er janv. 2007 (RS 173.110).
-Nouvelle teneur selon le ch. I 6 de l'O de l'Ass. féd. du 20 déc. 2006 concernant
-l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+Nouvelle teneur selon le ch. I 6 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
 sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
-Introduit par le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en
-vigueur depuis le 1er janv. 2007 (RS 173.110).
+Introduit par le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
+en vigueur depuis le 1er janv. 2007 (RS 173.110).
 
 7
 
@@ -716,10 +716,6 @@ Art. 31
 A. Délais
 1. Calcul
 
-1 Le délai fixé par jours ne comprend pas celui duquel il court.
-2 Le délai fixé par mois ou par années expire le jour qui correspond,
-
-par son quantième, à celui duquel il court; s’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois.
 42
 
 43
@@ -729,8 +725,10 @@ par son quantième, à celui duquel il court; s’il n’y a pas de jour corresp
 
 10
 
-Nouvelle teneur selon le ch. I 6 de l'O de l'Ass. féd. du 20 déc. 2006 concernant
-l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+1 Le délai fixé par jours ne comprend pas celui duquel il court.
+
+Nouvelle teneur selon le ch. I 6 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
 sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
 (RO 1995 1227 1309; FF 1991 III 1).
@@ -744,6 +742,9 @@ RS 291
 
 Loi fédérale
 
+2 Le délai fixé par mois ou par années expire le jour qui correspond,
+
+par son quantième, à celui duquel il court; s’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois.
 3 Lorsque le dernier jour du délai est un samedi, un dimanche ou un
 
 jour légalement férié, le délai expire le premier jour utile qui suit.47
@@ -787,7 +788,9 @@ lorsqu’une partie à la procédure habite à l’étranger ou qu’elle est as
 
 n’a pas été observé, si celui-ci a été institué exclusivement en sa
 faveur.51
+4 Quiconque a été empêché sans sa faute d’agir dans le délai fixé peut
 
+demander à l’autorité de surveillance ou à l’autorité judiciaire compétente qu’elle lui restitue ce délai. L’intéressé doit, à compter de la fin
 47
 48
 49
@@ -810,9 +813,6 @@ Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv.
 
 Poursuite pour dettes et faillite
 
-4 Quiconque a été empêché sans sa faute d’agir dans le délai fixé peut
-
-demander à l’autorité de surveillance ou à l’autorité judiciaire compétente qu’elle lui restitue ce délai. L’intéressé doit, à compter de la fin
 de l’empêchement, déposer une requête motivée dans un délai égal au
 délai échu et accomplir auprès de l’autorité compétente l’acte juridique
 omis.52
@@ -842,15 +842,15 @@ suspensif
 La plainte, l’appel et le recours ne suspendent la décision que s’il en
 est ainsi ordonné par l’autorité appelée à statuer ou par son président.
 Les parties sont informées immédiatement de la suspension.
+Art. 3754
 
 D. Définitions
 
 1 L’expression «hypothèque» dans le sens de la présente loi comprend
 
-Art. 3754
 les hypothèques, les cédules hypothécaires, les lettres de rente, les
-gages immobiliers de l’ancien droit, les charges foncières, les privilèges spéciaux sur certains immeubles et le gage sur les accessoires d’un
-immeuble.
+gages immobiliers de l’ancien droit, les charges foncières, les privilèges spéciaux sur certains immeubles et le gage sur les accessoires
+d’un immeuble.
 2 L’expression «gage mobilier» comprend le nantissement, l’engage-
 
 ment du bétail, le droit de rétention, le gage des créances et autres
@@ -1764,6 +1764,10 @@ poursuite sont notifiés à son représentant légal; s’il n’a pas de repré
 
 sentant légal, la notification est faite à l’autorité responsable.
 
+2 Néanmoins, si la créance résulte de l’exercice d’une activité autorisée
+
+ou si elle est en rapport avec l’administration des revenus de son travail ou des biens laissés à sa disposition (art. 321, al. 2, 323, al. 1, 412,
+
 119
 120
 
@@ -1781,9 +1785,6 @@ Introduit par le ch. II 3 de la LF du 5 oct. 1984 modifiant le CC, en vigueur de
 
 Poursuite pour dettes et faillite
 
-2 Néanmoins, si la créance résulte de l’exercice d’une activité autorisée
-
-ou si elle est en rapport avec l’administration des revenus de son travail ou des biens laissés à sa disposition (art. 321, al. 2, 323, al. 1, 412,
 414, CC123), les actes de poursuite sont notifiés au débiteur et à son
 représentant légal.
 3 Si le débiteur est pourvu d’un conseil légal chargé de la gestion de
@@ -2414,7 +2415,8 @@ ou société de secours en cas de maladie, d’indigence, de décès,
 etc.;
 9.167 les rentes, indemnités en capital et autres prestations allouées à
 la victime ou à ses proches pour lésions corporelles, atteinte à
-la santé ou mort d’homme, en tant qu’elles constituent une indemnité à titre de réparation morale, sont destinées à couvrir
+la santé ou mort d’homme, en tant qu’elles constituent une
+indemnité à titre de réparation morale, sont destinées à couvrir
 les frais de soins ou l’acquisition de moyens auxiliaires;
 9a.168 les rentes au sens de l’art. 20 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants169, ou de
 l’art. 50 de la loi fédérale du 19 juin 1959 sur l’assuranceinvalidité170, les prestations au sens de l’art. 12 de la loi fédérale du 19 mars 1965 sur les prestations complémentaires à
@@ -3027,8 +3029,8 @@ au débiteur.
 
 205
 
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
-vigueur depuis le 1er janv. 2007 (RS 211.231).
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
 206 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
 (RO 1995 1227 1309; FF 1991 III 1).
 207 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
@@ -4955,9 +4957,9 @@ Art. 205
 C. Paiements en
 mains du failli
 
-1 A partir de l’ouverture de la faillite, le débiteur ne peut recevoir au-
+1 A partir de l’ouverture de la faillite, le débiteur ne peut recevoir
 
-cun paiement. Quiconque paie entre ses mains n’est libéré, à l’égard
+aucun paiement. Quiconque paie entre ses mains n’est libéré, à l’égard
 des créanciers du failli, que jusqu’à concurrence de la somme ou
 valeur qui se retrouve dans la masse.
 2 Toutefois, le débiteur du failli qui s’est acquitté entre ses mains avant
@@ -6489,9 +6491,6 @@ séquestre
 1 Le créancier d’une dette échue et non garantie par gage peut requérir
 
 le séquestre des biens du débiteur:435
-1.
-
-lorsque le débiteur n’a pas de domicile fixe;
 
 432
 
@@ -6509,6 +6508,10 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 281.1
 
 Poursuite pour dettes et faillite
+
+1.
+
+lorsque le débiteur n’a pas de domicile fixe;
 
 2.436 lorsque le débiteur, dans l’intention de se soustraire à ses obligations, fait disparaître ses biens, s’enfuit ou prépare sa fuite;
 3.437 lorsque le débiteur est de passage ou rentre dans la catégorie
@@ -6551,15 +6554,8 @@ qu’il existe des biens appartenant au débiteur.
 domicile en Suisse, il est réputé domicilié à l’office des poursuites.
 Art. 273441
 C. Responsabilité en cas de
-séquestre injustifié
-
-1 Le créancier répond du dommage qu’un séquestre injustifié peut cau-
-
-ser tant au débiteur qu’aux tiers. Le juge peut l’astreindre à fournir des
-sûretés.
-2 L’action en dommages-intérêts peut aussi être intentée au for du
-
-séquestre.
+séquestre
+injustifié
 
 436
 437
@@ -6569,6 +6565,11 @@ séquestre.
 441
 
 94
+
+1 Le créancier répond du dommage qu’un séquestre injustifié peut cau-
+
+ser tant au débiteur qu’aux tiers. Le juge peut l’astreindre à fournir des
+sûretés.
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
 (RO 1995 1227 1309; FF 1991 III 1).
@@ -6582,16 +6583,19 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
 (RO 1995 1227 1309; FF 1991 III 1).
 
-Loi fédérale
-
 281.1
 
+Loi fédérale
+
+2 L’action en dommages-intérêts peut aussi être intentée au for du
+
+séquestre.
+Art. 274
 D. Ordonnance
 de séquestre
 
 1 Le juge du séquestre charge le préposé ou tel autre fonctionnaire ou
 
-Art. 274
 employé de l’exécution du séquestre et lui remet à cet effet une ordonnance de séquestre.442
 2 Cette ordonnance énonce:
 
@@ -6708,22 +6712,12 @@ débiteur.
 
 poursuite préalable, il doit requérir la poursuite dans les dix jours à
 compter de la notification du jugement.
-Art. 280448
-K. Caducité du
-séquestre
 
 446
-
-Les effets du séquestre cessent lorsque le créancier:
-1.
-
-laisse écouler les délais qui lui sont assignés à l’art. 279;
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
 (RO 1995 1227 1309; FF 1991 III 1).
 447 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-448 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
 (RO 1995 1227 1309; FF 1991 III 1).
 
 96
@@ -6731,6 +6725,15 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 281.1
 
 Loi fédérale
+
+Art. 280448
+K. Caducité du
+séquestre
+
+Les effets du séquestre cessent lorsque le créancier:
+1.
+
+laisse écouler les délais qui lui sont assignés à l’art. 279;
 
 2.
 
@@ -6774,23 +6777,21 @@ force publique ou des autorités communales.
 
 assigne au bailleur un délai pour requérir la poursuite en réalisation
 des gages.
-Art. 284
-Réintégration
-des biens
 
-Les objets emportés clandestinement ou avec violence peuvent être
-réintégrés avec l’assistance de la force publique, dans les dix jours de
-leur déplacement. Sont réservés les droits des tiers de bonne foi. En cas
-de contestation, le juge statue en la forme de la procédure accélérée.
-
+448
 449
+450
+451
+452
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
 (RO 1995 1227 1309; FF 1991 III 1).
-450 Abrogé par le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+Abrogé par le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
 ferme) (RS 220 in fine, disp. fin. tit. VIII et VIIIbis).
-451 RS 220
-452 Nouvelle teneur selon le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO
+RS 220
+Nouvelle teneur selon le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO
 (bail à loyer et bail à ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp.
 fin. tit. VIII et VIIIbis).
 
@@ -6800,15 +6801,70 @@ fin. tit. VIII et VIIIbis).
 
 Poursuite pour dettes et faillite
 
-Titre dixième: Révocation453
-Art. 285454
+Art. 284
+Réintégration
+des biens
+
+Les objets emportés clandestinement ou avec violence peuvent être
+réintégrés avec l’assistance de la force publique, dans les dix jours de
+leur déplacement. Sont réservés les droits des tiers de bonne foi. En cas
+de contestation, le juge statue en la forme de la procédure accélérée.
+
+Titre neuvièmebis:453
+Dispositions particulières sur les relations de trust
+Art. 284a
+A. Poursuite
+pour dettes du
+patrimoine d’un
+trust
+
+1 Lorsque le patrimoine d’un trust au sens du chap. 9a de la loi fédé-
+
+rale du 18 décembre 1987 sur le droit international privé (LDIP)454
+répond d’une dette, la poursuite doit être dirigée contre un trustee en
+qualité de représentant du trust.
+2 Le for de la poursuite est le siège du trust selon l’art. 21, al. 3, LDIP.
+
+Lorsque le lieu de l’administration désigné n’est pas en Suisse, le trust
+est poursuivi dans le lieu où il est administré en fait.
+3 La poursuite se continue par voie de faillite. La faillite est limitée au
+
+patrimoine du trust.
+Art. 284b
+B. Faillite d’un
+trustee
+
+Dans la faillite d’un trustee, le patrimoine du trust est distrait de la
+masse en faillite après déduction des créances du trustee contre ce
+patrimoine.
+
+Titre dixième: Révocation455
+Art. 285456
 A. But. Qualité
 pour agir
+
+453
 
 1 La révocation a pour but de soumettre à l’exécution forcée les biens
 
 qui lui ont été soustraits par suite d’un acte mentionné aux art. 286 à
 288.
+
+Introduit par l’art. 3 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la
+conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur
+depuis le 1er juillet 2007 (RO 2007 2849 2853; FF 2006 561).
+454 RS 291
+455 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+456 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+
+98
+
+281.1
+
+Loi fédérale
+
 2 Peut demander la révocation:
 
 1.
@@ -6827,7 +6883,7 @@ B. Différents cas
 1 Toute donation et toute disposition à titre gratuit, à l’exception des
 
 cadeaux usuels, sont révocables si elles ont été faites par le débiteur
-dans l’année qui précède la saisie ou la déclaration de faillite.455
+dans l’année qui précède la saisie ou la déclaration de faillite.457
 2 Sont assimilés aux donations:
 
 1.
@@ -6835,7 +6891,7 @@ dans l’année qui précède la saisie ou la déclaration de faillite.455
 les actes par lesquels le débiteur a accepté un prix notablement
 inférieur à la valeur de sa prestation;
 
-2.456 les actes par lesquels le débiteur a constitué en sa faveur ou en
+2.458 les actes par lesquels le débiteur a constitué en sa faveur ou en
 faveur d’un tiers une rente viagère, un entretien viager, un usufruit ou un droit d’habitation.
 Art. 287
 2. Surendettement
@@ -6843,39 +6899,13 @@ Art. 287
 1 Les actes suivants sont révocables lorsqu’ils ont été accomplis par un
 
 débiteur surendetté dans l’année qui précède la saisie ou l’ouverture de
-la faillite:457
-1.458 toute constitution de sûretés pour une dette existante que le
+la faillite:459
+1.460 toute constitution de sûretés pour une dette existante que le
 débiteur ne s’était pas auparavant engagé à garantir;
 2.
 
-453
-454
-455
-456
-457
-458
-
-98
-
 tout paiement opéré autrement qu’en numéraire ou valeurs
 usuelles;
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
 
 3.
 
@@ -6884,15 +6914,39 @@ tout paiement de dette non échue.
 2 La révocation est exclue lorsque celui qui a profité de l’acte établit
 
 qu’il ne connaissait pas ni ne devait connaître le surendettement du
-débiteur.459
-Art. 288460
+débiteur.461
+
+457
+458
+459
+460
+461
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+
+99
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 288462
 3. Dol
 
 Sont enfin révocables tous actes faits par le débiteur dans les cinq ans
 qui précèdent la saisie ou la déclaration de faillite dans l’intention
 reconnaissable par l’autre partie de porter préjudice à ses créanciers ou
 de favoriser certains créanciers au détriment des autres.
-Art. 288a461
+Art. 288a463
 
 4. Calcul des
 délais
@@ -6906,7 +6960,7 @@ la faillite;
 2.
 
 la durée d’un ajournement de la faillite conformément aux
-art. 725a, 764, 817 ou 903 du code des obligations462;
+art. 725a, 764, 817 ou 903 du code des obligations464;
 
 3.
 
@@ -6918,37 +6972,15 @@ en cas de succession selon les règles de la faillite, le temps
 
 la durée de la poursuite préalable.
 
-Art. 289463
+Art. 289465
 C. Action
 révocatoire
 1. For
 
-459
-460
-461
-462
-463
-
 L’action révocatoire est intentée au domicile du défendeur. Si le défendeur n’a pas de domicile en Suisse, l’action peut être intentée au for de
 la saisie ou de la faillite.
+Art. 290466
 
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 220
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-99
-
-281.1
-
-Poursuite pour dettes et faillite
-
-Art. 290464
 2. Qualité pour
 défendre
 
@@ -6966,13 +6998,35 @@ D. Effets
 versé lui est restitué, en tant que la chose se trouve encore en mains du
 débiteur ou que celui-ci en est enrichi. Le surplus ne peut être réclamé
 au débiteur qu’à titre de créance.
+462
+463
+464
+465
+466
+
+100
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+RS 220
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
 2 Le créancier qui a restitué ce qui lui a été payé en vertu d’un acte
 
-révocable rentre dans ses droits.465
+révocable rentre dans ses droits.467
 3 Le donataire de bonne foi n’est tenu à restitution que pour le montant
 
 dont il se trouve enrichi.
-Art. 292466
+Art. 292468
 E. Péremption
 
 Le droit d’intenter l’action révocatoire est périmé:
@@ -6986,7 +7040,7 @@ biens après saisie (art. 285, al. 2, ch. 1);
 par deux ans à compter de l’ouverture de la faillite (art. 285,
 al. 2, ch. 2).
 
-Titre onzième:467 Procédure concordataire
+Titre onzième:469 Procédure concordataire
 I. Sursis concordataire
 Art. 293
 A. Procédure
@@ -6994,30 +7048,12 @@ A. Procédure
 mesures
 provisionnelles
 
-464
-
 1 Le débiteur qui a l’intention d’obtenir un concordat adresse au juge
 
 du concordat une requête motivée et un projet. Il y joint un bilan
 détaillé, un compte d’exploitation ou tous autres documents correspondants laissant apparaître l’état de son patrimoine et de ses revenus,
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-465 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-466 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-467 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-100
-
-281.1
-
-Loi fédérale
-
 ainsi qu’un état de ses livres, s’il est soumis à l’obligation d’en tenir
-(art. 957 CO468).
+(art. 957 CO470).
 2 Tout
 
 créancier en mesure de requérir la faillite peut également
@@ -7030,6 +7066,22 @@ d’office (art. 173a, al. 2), le juge ordonne immédiatement les mesures
 conservatoires nécessaires. Lorsque cela s’avère justifié, il peut décréter un sursis provisoire de deux mois au plus, et nommer un commissaire provisoire chargé d’examiner l’état de la fortune et des revenus
 du débiteur, ainsi que les perspectives de concordat.
 4 Les art. 296, 297 et 298 sont applicables au sursis provisoire.
+
+467
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+468 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+469 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+470 RS 220
+
+101
+
+281.1
+
+Poursuite pour dettes et faillite
 
 Art. 294
 2. Convocation,
@@ -7067,8 +7119,6 @@ accorde au débiteur un sursis de quatre à six mois (sursis concordataire) et n
 
 2 Le commissaire:
 
-468
-
 a.
 
 surveille l’activité du débiteur;
@@ -7076,14 +7126,6 @@ surveille l’activité du débiteur;
 b.
 
 exerce les fonctions prévues par les art. 298 à 302 et 304;
-
-RS 220
-
-101
-
-281.1
-
-Poursuite pour dettes et faillite
 
 c.
 
@@ -7102,12 +7144,18 @@ mois, les créanciers doivent être entendus.
 sursis peut être révoqué sur demande du commissaire, avant
 l’expiration du délai accordé, lorsque cela est nécessaire pour conserver le patrimoine du débiteur ou lorsqu’il est manifeste qu’un concordat ne pourra pas être conclu. Le débiteur et les créanciers seront
 entendus. Les art. 307 à 309 sont applicables par analogie.
-Art. 296
 
+102
+
+281.1
+
+Loi fédérale
+
+Art. 296
 4. Publication
 
 Le sursis est rendu public et communiqué sans délai tant à l’office des
-poursuites qu’au registre foncier. Le sursis concordataire est mentionné au registre foncier au plus tard deux jours après son octroi.469
+poursuites qu’au registre foncier. Le sursis concordataire est mentionné au registre foncier au plus tard deux jours après son octroi.471
 Art. 297
 
 B. Effets du
@@ -7140,21 +7188,7 @@ de disposition contraire.
 
 sursis et, le cas échéant, celle de l’ajournement préalable de la faillite
 tiennent, conformément aux art. 725a, 764, 817 et 903 du code des
-obligations470, lieu d’ouverture de la faillite.
-
-469
-
-Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2004 (Mention de la faillite
-au registre foncier), en vigueur depuis le 1er janv. 2005 (RO 2004 4033 4034;
-FF 2003 5935 5943).
-470 RS 220
-
-102
-
-281.1
-
-Loi fédérale
-
+obligations472, lieu d’ouverture de la faillite.
 Art. 298
 2. Sur les droits
 du débiteur
@@ -7171,6 +7205,20 @@ l’entreprise à la place du débiteur.
 nullité, d’aliéner ou de grever l’actif immobilisé, de constituer un
 gage, de se porter caution et de disposer à titre gratuit pendant la durée
 du sursis.
+
+471
+
+Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2004 (Mention de la faillite
+au registre foncier), en vigueur depuis le 1er janv. 2005 (RO 2004 4033 4034;
+FF 2003 5935 5943).
+472 RS 220
+
+103
+
+281.1
+
+Poursuite pour dettes et faillite
+
 3 Si le débiteur contrevient à cette disposition ou aux injonctions du
 
 commissaire, le juge du concordat peut, sur le rapport de celui-ci, retirer au débiteur le pouvoir de disposer de ses biens ou révoquer le sursis. Le débiteur et les créanciers sont entendus. Les art. 307 à 309 sont
@@ -7210,19 +7258,13 @@ connus.
 2 Le commissaire invite le débiteur à se prononcer sur les créances
 
 produites.
-
-103
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 301
 3. Convocation
 de l’assemblée
 des créanciers
 
 1 Lorsque le projet de concordat a été établi, le commissaire convoque
+
 par publication l’assemblée des créanciers, et les avise qu’ils peuvent
 prendre connaissance des pièces pendant les vingt jours qui précèdent
 l’assemblée. Celle-ci ne peut avoir lieu qu’un mois au plus tôt après la
@@ -7239,6 +7281,13 @@ rapport sur la situation du débiteur.
 2 Le débiteur est tenu d’assister à l’assemblée pour fournir les rensei-
 
 gnements nécessaires.
+
+104
+
+281.1
+
+Loi fédérale
+
 3 Le projet de concordat est soumis à l’assemblée des créanciers pour
 
 signature.
@@ -7255,7 +7304,7 @@ contre les coobligés, cautions et garants du débiteur (art. 216).
 
 au moins dix jours à l’avance, du jour et du lieu de l’assemblée, en leur
 offrant de leur céder ses droits contre paiement (art. 114, 147, 501
-CO471).
+CO473).
 3 Le créancier peut aussi, sans préjudice à son recours, les autoriser à
 
 assister eux-mêmes aux délibérations et s’en remettre à leur décision.
@@ -7277,16 +7326,6 @@ l’octroi ou le refus du concordat.
 Les opposants sont avisés qu’ils peuvent s’y présenter pour faire valoir
 leurs moyens d’opposition.
 
-471
-
-104
-
-RS 220
-
-281.1
-
-Loi fédérale
-
 II. Dispositions générales sur le concordat
 Art. 305
 1 Le concordat est accepté lorsque, jusqu’à la décision d’homologaA. Acceptation
@@ -7300,8 +7339,22 @@ les trois quarts des créances à recouvrer, y ont adhéré.
 
 débiteur ne sont comptés ni à raison de leur personne ni à raison de
 leurs créances. Les créances garanties par gage ne comptent que pour
-le montant réputé non garanti suivant l’estimation du commissaire.472
-3 Le juge du concordat473 décide si et dans quelle mesure les créances
+le montant réputé non garanti suivant l’estimation du commissaire.474
+
+473
+474
+
+RS 220
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+
+105
+
+281.1
+
+Poursuite pour dettes et faillite
+
+3 Le juge du concordat475 décide si et dans quelle mesure les créances
 contestées ou subordonnées à une condition suspensive ou à un terme
 incertain doivent être comptées; le tout sous réserve des jugements qui
 pourront intervenir ultérieurement.
@@ -7332,21 +7385,6 @@ une pour sa propre créance.
 3 Le juge peut compléter une réglementation insuffisante d’office ou
 
 sur demande d’un participant.
-
-472
-
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-473 Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1). Il a été tenu compte de cette
-modification dans tout le présent texte.
-
-105
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 306a
 2. Suspension de
 la réalisation des
@@ -7364,6 +7402,19 @@ que la réalisation risquerait de compromettre sa situation matérielle.
 
 vations écrites avant les débats sur l’homologation du concordat
 (art. 304); ils sont convoqués personnellement à l’assemblée des créanciers (art. 302) et aux débats devant l’autorité de concordat.
+
+475
+
+106
+
+Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1). Il a été tenu compte de cette
+modification dans tout le présent texte.
+
+281.1
+
+Loi fédérale
+
 3 La suspension de la réalisation est caduque de plein droit lorsque le
 
 débiteur aliène volontairement le gage, s’il est déclaré en faillite ou s’il
@@ -7401,12 +7452,6 @@ exécutoire, à l’office des poursuites et au registre foncier. Il est égalem
 est inscrit a obtenu un concordat par abandon d’actif.
 2 Les effets du sursis cessent à partir de la publication.
 
-106
-
-281.1
-
-Loi fédérale
-
 Art. 309
 C. Effets
 1. Refus
@@ -7432,6 +7477,13 @@ du montant couvert par leur gage.
 
 missaire, constituent des dettes de la masse dans un concordat par
 abandon d’actif ou dans une faillite subséquente.
+
+107
+
+281.1
+
+Poursuite pour dettes et faillite
+
 Art. 311
 b. Extinction des
 poursuites
@@ -7444,15 +7496,15 @@ c. Nullité des
 promesses
 
 Est nulle de plein droit toute promesse faite par le débiteur à l’un de
-ses créanciers en sus des stipulations du concordat (art. 20 CO474).
-Art. 313
+ses créanciers en sus des stipulations du concordat (art. 20 CO476).
 
 D. Révocation
 du concordat
 
 1 Tout créancier peut demander la révocation d’un concordat entaché
 
-de mauvaise foi (art. 20, 28, 29 CO475).
+Art. 313
+de mauvaise foi (art. 20, 28, 29 CO477).
 2 Les art. 307 à 309 sont applicables par analogie.
 
 III. Concordat ordinaire
@@ -7463,19 +7515,6 @@ A. Contenu
 
 leurs créances, comment le débiteur exécutera ses obligations et, au
 besoin, les sûretés qu’il fournira.
-
-474
-475
-
-RS 220
-RS 220
-
-107
-
-281.1
-
-Poursuite pour dettes et faillite
-
 2 Le commissaire ou un tiers peut être chargé de prendre les mesures
 
 de surveillance, de gestion et de liquidation nécessaires pour assurer
@@ -7493,9 +7532,22 @@ dividende.
 
 débiteur à la caisse des dépôts et consignations jusqu’au jugement
 définitif, si le juge du concordat l’ordonne.
+
+476
+477
+
+108
+
+RS 220
+RS 220
+
+281.1
+
+Loi fédérale
+
 Art. 316
 C. Révocation du 1 Pareillement, tout créancier peut demander la révocation d’un conconcordat à
-cordat entaché de mauvaise foi.476
+cordat entaché de mauvaise foi.478
 l’égard d’un
 créancier
 2 L’art. 307 s’applique par analogie.
@@ -7512,22 +7564,6 @@ droit de disposer des biens du débiteur, ou peut consister dans le transfert à
 teurs et d’une commission des créanciers, élus par l’assemblée qui se
 prononce sur le concordat. Les commissaires au sursis peuvent être
 liquidateurs.
-
-476
-
-108
-
-Dans les textes allemand «Wird einem Gläubiger gegenüber der Nachlassvertrag nicht
-erfüllt, so kann er beim Nachlassrichter für seine Forderung die Aufhebung des Nachlassvertrages verlangen, ohne seine Rechte daraus zu verlieren.» et italien «Ogni creditore
-riguardo al quale non sia stato adempito il concordato può, senza pregiudizio dei diritti che
-questo gli assicura, domandare al giudice del concordato la revoca per il suo credito.».
-Il faut lire en français « Tout créancier à l’égard duquel le concordat n’est pas exécuté peut
-en faire prononcer la révocation par le juge du concordat pour ce qui le concerne, tout en
-conservant les droits nouveaux acquis en vertu du concordat.».
-
-281.1
-
-Loi fédérale
 
 Art. 318
 B. Contenu
@@ -7559,6 +7595,22 @@ publications destinées aux créanciers doivent être faites.
 2 Lorsque le concordat ne porte pas sur la totalité des biens du débi-
 
 teur, il indiquera exactement toutes les distinctions nécessaires.
+478
+
+Dans les textes allemand «Wird einem Gläubiger gegenüber der Nachlassvertrag nicht
+erfüllt, so kann er beim Nachlassrichter für seine Forderung die Aufhebung des Nachlassvertrages verlangen, ohne seine Rechte daraus zu verlieren.» et italien «Ogni creditore
+riguardo al quale non sia stato adempito il concordato può, senza pregiudizio dei diritti che
+questo gli assicura, domandare al giudice del concordato la revoca per il suo credito.».
+Il faut lire en français « Tout créancier à l’égard duquel le concordat n’est pas exécuté peut
+en faire prononcer la révocation par le juge du concordat pour ce qui le concerne, tout en
+conservant les droits nouveaux acquis en vertu du concordat.».
+
+109
+
+281.1
+
+Poursuite pour dettes et faillite
+
 Art. 319
 C. Effets de
 l’homologation
@@ -7592,12 +7644,6 @@ vent être attaquées devant la commission des créanciers et les prononcés de 
 3 Les art. 8 à 11, 14, 34 et 35 s’appliquent en outre par analogie à la
 gestion des liquidateurs.
 
-109
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 321
 E. Détermination 1 Pour déterminer les personnes qui participeront à la répartition du
 des créanciers en
@@ -7623,6 +7669,13 @@ publiques s’il s’agit d’autres biens.
 2 Les liquidateurs fixent le mode et le moment de la réalisation, d’en-
 
 tente avec la commission des créanciers.
+
+110
+
+281.1
+
+Loi fédérale
+
 Art. 323
 2. Immeubles
 grevés d’un gage
@@ -7650,20 +7703,10 @@ d’une vente de gré à gré ou par une vente en bourse.
 
 liquidateurs peuvent impartir au créancier gagiste un délai de six mois
 au moins pour procéder à la réalisation. Ils somment simultanément,
-sous menace des peines prévues par la loi (art. 324, ch. 4, CP477), le
+sous menace des peines prévues par la loi (art. 324, ch. 4, CP479), le
 créancier gagiste qui n’agit pas dans ce délai de leur remettre le gage et
 l’avise qu’à défaut et sauf excuse suffisante, il sera déchu de son droit
 de préférence.
-477
-
-110
-
-RS 311.0
-
-281.1
-
-Loi fédérale
-
 Art. 325
 4. Cession de
 prétentions aux
@@ -7681,13 +7724,23 @@ des deniers
 1. Tableau de
 distribution
 
+479
+
 Avant toute répartition, même provisoire, les liquidateurs établiront un
 tableau de distribution, dont ils adresseront un extrait à chacun des
 créanciers. Ils tiendront ce tableau à leur disposition pendant dix jours.
 Dans ce délai, ledit tableau peut faire l’objet d’une plainte à l’autorité
 de surveillance.
-Art. 327
 
+RS 311.0
+
+111
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 327
 2. Découvert en 1 Les créanciers gagistes dont les gages ont déjà été réalisés au
 cas de créance
 garantie par gage moment du dépôt d’un tableau de distribution provisoire participent à
@@ -7721,13 +7774,6 @@ liquidateurs seront déposés auprès de la caisse des dépôts et consignations
 
 seront répartis par l’office des faillites; l’art. 269 est applicable par
 analogie.
-
-111
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 330
 H. Rapport
 d’activité
@@ -7742,19 +7788,26 @@ et des biens non encore réalisés, ainsi qu’un rapport sur leur activité.
 Dans les deux premiers mois de l’année suivante, ils communiqueront
 cet état et ce rapport au juge du concordat par l’intermédiaire de la
 commission des créanciers et les mettront à la disposition des créanciers.
-Art. 331
+
+112
+
+Loi fédérale
+
+281.1
+
 I. Révocation
 d’actes
 juridiques
 
 1 Les actes juridiques accomplis par le débiteur avant l’homologation
 
+Art. 331
 du concordat sont sujets à révocation, conformément aux principes
 établis aux art. 285 à 292.
 2 L’octroi
 
 du sursis concordataire ou l’ajournement de la faillite
-(art. 725a, 764, 817 ou 903 CO478), lorsque ce dernier précède le sursis, tient lieu de saisie ou d’ouverture de la faillite pour le calcul des
+(art. 725a, 764, 817 ou 903 CO480), lorsque ce dernier précède le sursis, tient lieu de saisie ou d’ouverture de la faillite pour le calcul des
 délais.
 3 Dans la mesure où elles permettent d’écarter des créances en tout ou
 
@@ -7775,16 +7828,6 @@ l’homologation.
 en cas d’homologation, celle-ci demande la révocation de la faillite au
 juge qui l’a prononcée.
 
-478
-
-112
-
-RS 220
-
-281.1
-
-Loi fédérale
-
 VI. Règlement amiable des dettes
 Art. 333
 1. Demande du
@@ -7801,11 +7844,21 @@ Art. 334
 désignation d’un
 commissaire
 
+480
+
 1 Lorsqu’un
 
 règlement avec les créanciers n’apparaît pas exclu
 d’emblée et si les frais de la procédure sont garantis, le juge accorde au
 débiteur un sursis de trois mois au plus et nomme un commissaire.
+
+RS 220
+
+113
+
+281.1
+
+Poursuite pour dettes et faillite
 
 2 Sur demande du commissaire, le sursis peut être prolongé jusqu’à six
 
@@ -7842,28 +7895,34 @@ concordataire
 En cas de procédure concordataire subséquente, la durée du sursis
 selon les art. 333 et suivants est imputée sur celle du sursis concordataire.
 
-113
-
-281.1
-
-Poursuite pour dettes et faillite
-
-Titre douzième:479 Sursis extraordinaire
+Titre douzième:481 Sursis extraordinaire
 Art. 337
 A. Application
+
+481
+
+114
 
 Dans des circonstances extraordinaires, particulièrement en cas de
 crise économique persistante, le gouvernement cantonal peut, avec
 l’assentiment de la Confédération, déclarer les dispositions du présent
 titre applicables, pour une durée déterminée, aux débiteurs d’un certain
 territoire qui sont touchés par ces circonstances.
-Art. 338
+
+Introduit par le ch. IV de la LF du 3 avril 1924 (RO 40 379; FF 1921 I 579). Nouvelle
+teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 1309; FF 1991 III 1).
+
+Loi fédérale
+
+281.1
 
 B. Octroi
 1. Conditions
 
 1 Le débiteur qui, par suite des circonstances extraordinaires prévues à
 
+Art. 338
 l’art. 337, se trouve, sans sa faute, hors d’état de remplir ses obligations, peut requérir du juge du concordat un sursis extraordinaire de six
 mois au plus, si les circonstances permettent d’espérer que, le sursis
 expiré, il pourra désintéresser intégralement ses créanciers.
@@ -7893,19 +7952,6 @@ besoin des experts.
 
 relativement petit de créanciers et que le juge du concordat l’estime
 digne de foi, la convocation publique des créanciers, cautions et codébiteurs peut être remplacée par une convocation personnelle.
-
-479
-
-114
-
-Introduit par le ch. IV de la LF du 3 avril 1924 (RO 40 379; FF 1921 I 579). Nouvelle
-teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
-
 3 Les créanciers peuvent consulter le dossier avant l’audience; ils ont
 
 aussi la faculté de formuler par écrit leurs objections contre la
@@ -7927,6 +7973,12 @@ cantonale supérieure.
 
 débiteur et les créanciers qui étaient présents ou représentés
 devant la première instance sont cités aux débats de l’instance supérieure.
+
+115
+
+281.1
+
+Poursuite pour dettes et faillite
 
 3 Le sursis extraordinaire accordé en première instance déploie ses
 
@@ -7963,18 +8015,11 @@ faillite. Les salaires saisis sont aussi encaissés pendant le sursis. Il en
 est de même pour les loyers et fermages, en tant qu’ils sont compris
 dans la garantie réelle en vertu d’une poursuite requise avant ou pendant le sursis. En revanche, aucune suite ne peut être donnée à une
 réquisition de vente ou à une réquisition de faillite.
-
-115
-
-281.1
-
-Poursuite pour dettes et faillite
-
 2 Les délais prévus aux art. 116, 154, 166, 188, 219, 286, 287 et 288
 
 sont prolongés de la durée du sursis. Il en va de même de la garantie
 réelle pour les intérêts des créances garanties par gage immobilier
-(art. 818, al. 1, ch. 3, CC480).
+(art. 818, al. 1, ch. 3, CC482).
 Art. 344
 2. Sur le pouvoir
 de disposition du
@@ -7991,11 +8036,23 @@ b. En vertu de la
 décision du juge
 du concordat
 
+482
+
+116
+
+RS 210
+
 1 Le juge du concordat peut, en accordant le sursis, statuer que le
 
 débiteur ne pourra valablement, sans le consentement du commissaire
 ou, à défaut d’un commissaire, sans le consentement du juge, aliéner
-ou grever des immeubles, constituer des gages, se porter caution, disposer à titre gratuit, ni faire des paiements sur des dettes nées antérieurement au sursis. Le consentement n’est toutefois pas exigé pour le
+ou grever des immeubles, constituer des gages, se porter caution, disposer à titre gratuit, ni faire des paiements sur des dettes nées antérieu-
+
+281.1
+
+Loi fédérale
+
+rement au sursis. Le consentement n’est toutefois pas exigé pour le
 paiement de dettes de deuxième classe conformément à l’art. 219,
 al. 4, et pour le versement des acomptes visés à l’art. 339, al. 4.
 2 Si le juge, en accordant le sursis, formule cette réserve, il l’indiquera
@@ -8023,17 +8080,6 @@ peut, à la requête du débiteur, prolonger de quatre mois au plus le sursis ac
 faute du débiteur.
 2 Le débiteur doit joindre à sa requête un complément de la liste de ses
 créanciers et, s’il est sujet à la poursuite par voie de faillite, un nouveau bilan.
-
-480
-
-116
-
-RS 210
-
-281.1
-
-Loi fédérale
-
 3 Le juge du concordat communique la demande de prolongation aux
 
 créanciers, par voie de publication, en leur assignant un délai pour
@@ -8060,6 +8106,12 @@ lorsque le débiteur n’effectue pas ponctuellement les versements qui lui ont 
 lorsqu’il contrevient aux instructions du commissaire, lèse les
 intérêts légitimes des créanciers ou favorise certains d’entre
 eux au détriment d’autres;
+
+117
+
+281.1
+
+Poursuite pour dettes et faillite
 
 3.
 
@@ -8091,13 +8143,6 @@ accordé ni sursis concordataire ni nouveau sursis extraordinaire.
 
 la demande a été rejetée ne peut pas présenter de nouvelle requête
 avant six mois.
-
-117
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 350
 G. Rapport avec
 l’ajournement de
@@ -8106,11 +8151,11 @@ la faillite
 1 Lorsqu’une société anonyme a obtenu un sursis extraordinaire, aucun
 
 ajournement de la déclaration de la faillite ne peut lui être accordé en
-vertu de l’art. 725 du code des obligations481 dans le délai d’une année
+vertu de l’art. 725 du code des obligations483 dans le délai d’une année
 à compter de l’expiration du sursis.
 2 Lorsque le juge a ajourné la déclaration de la faillite d’une société
 
-anonyme en vertu de l’art. 725 du code des obligations482, aucun sursis
+anonyme en vertu de l’art. 725 du code des obligations484, aucun sursis
 extraordinaire ne peut lui être accordé dans le délai d’une année à
 compter de l’expiration de cet ajournement.
 3 Ces dispositions s’appliquent aussi à l’ajournement de la déclaration
@@ -8119,7 +8164,19 @@ de la faillite de la société en commandite par actions, de la société à
 responsabilité limitée et de la société coopérative (art. 764, 817 et 903
 CO).
 
-Titre treizième:483 Dispositions finales
+483
+484
+
+118
+
+RS 220. Actuellement art. 725a.
+Actuellement art. 725a.
+
+281.1
+
+Loi fédérale
+
+Titre treizième:485 Dispositions finales
 Art. 351
 A. Entrée en
 vigueur
@@ -8135,29 +8192,12 @@ abrogées, sauf les exceptions résultant des articles ci-après.
 Art. 352
 B. Publication
 
-481
-482
-483
-
 Le Conseil fédéral est chargé, conformément aux dispositions de la loi
-fédérale du 17 juin 1874484 concernant les votations populaires sur les
+fédérale du 17 juin 1874486 concernant les votations populaires sur les
 lois et arrêtés fédéraux, de publier la présente loi.
 
-RS 220. Actuellement art. 725a.
-Actuellement art. 725a.
-Nouvelle numérotation selon le ch. V de la LF du 3 avril 1924
-(RO 40 379; FF 1921 I 579). Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994,
-en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-484 [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
-
-118
-
-281.1
-
-Loi fédérale
-
 Dispositions finales de la modification
-du 16 décembre 1994485
+du 16 décembre 1994487
 Art. 1
 A. Dispositions
 d’exécution
@@ -8183,11 +8223,26 @@ vigueur de la présente loi.
 
 spéciale, située entre la deuxième et la troisième classe, dans les cas
 suivants:
+
+485
+
+Nouvelle numérotation selon le ch. V de la LF du 3 avril 1924
+(RO 40 379; FF 1921 I 579). Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994,
+en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+486 [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
+487 RO 1995 1227; FF 1991 III 1
+
+119
+
+281.1
+
+Poursuite pour dettes et faillite
+
 a.
 
 lorsque les époux continuent à vivre sous le régime de l’union
 des biens ou sous le régime externe de la communauté de biens
-selon les art. 211 et 224 du code civil486 dans sa teneur de
+selon les art. 211 et 224 du code civil488 dans sa teneur de
 1907;
 
 b.
@@ -8209,39 +8264,29 @@ Art. 4
 D. Entrée en
 vigueur
 
-485
-486
-
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-RO 1995 1227; FF 1991 III 1
-RS 210
-
-119
-
-281.1
-
-Poursuite pour dettes et faillite
-
-Disposition finale de la modification du 24 mars 2000487
+Disposition finale de la modification du 24 mars 2000489
 Les privilèges prévus par l’ancien droit (art. 146 et 219) s’appliquent
 aux faillites prononcées, aux saisies exécutées et aux sursis concordataires octroyés avant l’entrée en vigueur de la présente loi.
 
-Disposition finale de la modification du 19 décembre 2003488
+Disposition finale de la modification du 19 décembre 2003490
 Les privilèges prévus par l’ancien droit s’appliquent aux faillites prononcées, aux saisies exécutées et aux sursis concordataires octroyés
 avant l’entrée en vigueur de la présente modification.
 
-Disposition finale de la modification du 17 juin 2005489 490
+Disposition finale de la modification du 17 juin 2005491 492
 Les ordonnances d’exécution du Tribunal fédéral qui ne dérogent pas
 matériellement au nouveau droit restent en vigueur jusqu’à leur abrogation ou leur modification par le Conseil fédéral.
 
-487
 488
 489
 490
+491
+492
 
 120
 
+RS 210
 RO 2000 2531; FF 1999 8486 8886
 RO 2004 4031; FF 2003 5811 5819
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl - RS 171.10).
@@ -9200,6 +9245,14 @@ Réintégration des biens
 Art. 283
 Art. 284
 
+Titre neuvièmebis: Dispositions particulières sur les
+relations de trust
+A. Poursuite pour dettes du patrimoine d’un trust
+B. Faillite d’un trustee
+
+Art. 284a
+Art. 284b
+
 Titre dixième: Révocation
 A. But. Qualité pour agir
 B. Différents cas
@@ -9231,21 +9284,23 @@ Titre onzième: Procédure concordataire
 I. Sursis concordataire
 A. Procédure
 1. Requête; mesures provisionnelles
-2. Convocation, décision et recours
-3. Octroi et durée du sursis, désignation et fonctions du
-commissaire
-4. Publication
 
 Art. 293
-Art. 294
-Art. 295
-Art. 296
 
 133
 
 281.1
 
 Poursuite pour dettes et faillite
+
+2. Convocation, décision et recours
+3. Octroi et durée du sursis, désignation et fonctions du
+commissaire
+4. Publication
+
+Art. 294
+Art. 295
+Art. 296
 
 B. Effets du sursis
 1. Sur les droits des créanciers
@@ -9313,18 +9368,15 @@ Art. 316
 
 IV. Concordat par abandon d’actif
 A. Principe
-B. Contenu
-C. Effets de l’homologation
-D. Situation des liquidateurs
 134
 
 Art. 317
-Art. 318
-Art. 319
-Art. 320
 
 Loi fédérale
 
+B. Contenu
+C. Effets de l’homologation
+D. Situation des liquidateurs
 E. Détermination des créanciers en droit de participer
 à la répartition
 F. Réalisation
@@ -9335,6 +9387,9 @@ F. Réalisation
 
 281.1
 
+Art. 318
+Art. 319
+Art. 320
 Art. 321
 Art. 322
 Art. 323
@@ -9391,14 +9446,8 @@ Art. 342
 C. Effets du sursis extraordinaire
 1. Sur les poursuites et les délais
 2. Sur le pouvoir de disposition du débiteur
-a. En général
-b. En vertu de la décision du juge du concordat
-3. Créances non touchées par le sursis
 
 Art. 343
-Art. 344
-Art. 345
-Art. 346
 
 135
 
@@ -9406,10 +9455,18 @@ Art. 346
 
 Poursuite pour dettes et faillite
 
+a. En général
+b. En vertu de la décision du juge du concordat
+3. Créances non touchées par le sursis
+
 D. Prolongation
 E. Révocation
 F. Rapport avec le sursis concordataire
 G. Rapport avec l’ajournement de la faillite
+
+Art. 344
+Art. 345
+Art. 346
 
 Art. 347
 Art. 348
