@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/96545/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/96548/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19032"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Loi d'application
 de la loi fédérale sur la poursuite pour dettes
 et la faillite
 du 20 juin 1996
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 vu l'article premier du chiffre II de la loi fédérale sur la poursuite pour dettes et
@@ -198,11 +199,11 @@ b) de la loi sur la gestion et le contrôle administratifs et financiers du cant
 
 Chapitre 2: De l'autorité de surveillance et de la plainte
 1. De l'autorité de surveillance
-Art. 19
+Art. 192
 Autorité supérieure
 1
 Le Tribunal cantonal est l'autorité supérieure de surveillance. Il exerce cette
-fonction par l'entremise d'une section formée de trois membres et de deux suppléants.
+fonction par l'entremise d'une section formée de trois membres et de deux suppléants. Un juge unique peut toutefois connaître du recours contre une décision sur plainte.
 2
 L'autorité supérieure de surveillance peut intervenir auprès des offices par
 des instructions générales ou par des mesures spéciales prescrites à tel office
@@ -214,7 +215,7 @@ procéder à des inspections extraordinaires.
 Elle connaît des recours formés contre les décisions des autorités inférieures
 de surveillance.
 5
-Elle est compétente pour prononcer les peines disciplinaires prévues à l'article 14, alinéa 2 LP.
+Elle est compétente pour prononcer les peines disciplinaires prévues à l'article 14 alinéa 2 LP.
 
 281.1
 -5Art. 20
@@ -331,17 +332,17 @@ chaque affaire un dossier particulier.
 
 Chapitre 3: De l'autorité judiciaire et de la procédure
 1. De la compétence des autorités judiciaires
-Art. 301
-En qualité d'organes de la poursuite
+Art. 301,2 En qualité d'organes de la poursuite
 1
 Le juge de district est compétent:
 a) pour rendre les décisions unilatérales que la LP attribue à un juge;
 b) pour connaître des contestations de droit des poursuites.
 2
-En ces matières, le Tribunal cantonal connaît des décisions du juge de district
-lorsque le recours est expressément prévu par la LP. Dans le cas contraire, les
-décisions du juge de district peuvent faire l'objet d'un pourvoi en nullité au
-Tribunal cantonal.
+En ces matières:
+a) le Tribunal cantonal connaît des décisions du juge de district lorsque le recours est expressément prévu par la LP; dans le cas contraire, les décisions
+du juge de district peuvent faire l'objet d'un pourvoi en nullité au Tribunal
+cantonal;
+b) la cause peut être confiée à un juge unique.
 Art. 31
 En qualité d'autorité juridictionnelle
 Relèvent du juge compétent selon les dispositions du code de procédure civile:
@@ -452,19 +453,30 @@ Le président du Grand Conseil: Hermann Fux
 Les secrétaires: Florian Boisset, Herbert Marty
 Intitulé et modifications
 
-Publication
-
 L d’application de la LF sur la poursuite
-pour de ttes et la faillite du 20 juin 1996
-RO/VS 1996, 174
+pour dettes et la faillite du 20 juin 1996
 1
 Code de procédure civile du 24 mars 1998: a.:
 art. 34-39; n.t : art. 30, 33
-RO/VS 1998, 85
-a.: abrogé; n.: nouveau; n.t : nouvelle t eneur
+2
+modification du 9 novembre 2006: n.t: art.
+19, 30
+a.: abrogé; n.: nouveau; n.t: nouvelle t eneur
+
+Publication
 
 Entrée
 en
 vigueur
+
+RO/VS 1996, 174
+
 1.1.1997
+
+RO/VS 1998, 85
+
 1.1.1999
+
+BO No 48/2006
+
+1.7.2007

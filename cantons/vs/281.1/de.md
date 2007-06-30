@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/96545/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/96548/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19032"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Einführungsgesetz
 zum Bundesgesetz über Schuldbetreibung
 und Konkurs
 vom 20. Juni 1996
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen den ersten Artikel von Ziffer 2 des Bundesgesetzes über Schuldbetreibung und Konkurs, abgeändert am 16. Dezember 1994 (SchKG);
 eingesehen die Artikel 31, Absatz 1, Ziffer 1 und Absatz 3, Ziffer 1 und 42,
@@ -200,16 +200,18 @@ Kontrolle.
 
 2. Kapitel: Aufsichtsbehörde und Beschwerde
 1. Aufsichtsbehörde
-Art. 19
+Art. 192
 Obere Aufsichtsbehörde
 1
 Das Kantonsgericht ist die obere Aufsichtsbehörde. Es bildet zu diesem
-Zweck eine dreigliedrige Abteilung mit zwei Stellvertretern.
+Zweck eine Abteilung mit drei Mitgliedern und zwei Stellvertretern. Über den
+Rekurs gegen einen Beschwerdeentscheid kann gleichwohl ein Einzelrichter
+urteilen.
 2
 Die obere Aufsichtsbehörde kann den Ämtern allgemeine Weisungen erteilen
 oder Massnahmen ergreifen, die ein bestimmtes Amt betreffen.
 3
-Sie inspiziert jedes Amt wenigstens einmal im Jahr; wenn nötig, können ausserordentliche Inspektionen stattfinden.
+Sie inspiziert jedes Amt wenigstens einmal im Jahr. Wenn nötig, können ausserordentliche Inspektionen stattfinden.
 4
 Sie beurteilt Beschwerden gegen Entscheide der untern Aufsichtsbehörden.
 5
@@ -330,16 +332,19 @@ wird ein spezielles Dossier erstellt.
 
 3. Kapitel: Gerichtsbehörden und Verfahren
 1. Zuständigkeit der Gerichtsbehörden
-Art. 301
-In der Eigenschaft als Betreibungsorgane
+Art. 301,2 In der Eigenschaft als Betreibungsorgane
 1
 Der Bezirksrichter ist zuständig:
 a) für den Erlass der einseitigen Verfügungen, die das SchKG dem Richter
 zuweist;
 b) für die Beurteilung betreibungsrechtlicher Streitigkeiten.
 2
-In diesen Bereichen beurteilt das Kantonsgericht die Entscheide des Bezirksrichters, soweit die Beschwerde im SchKG ausdrücklich vorgesehen ist. In den
-andern Fällen können die Entscheide des Bezirksrichters mit Nichtigkeitsbeschwerde beim Kantonsgericht angefochten werden.
+In diesen Bereichen:
+a) beurteilt das Kantonsgericht die Entscheide des Bezirksrichters, soweit die
+Beschwerde im SchKG ausdrücklich vorgesehen ist. In den anderen Fällen
+können die Entscheide des Bezirksrichters mit Nichtigkeitsbeschwerde
+beim Kantonsgericht angefochten werden;
+b) kann der Fall einem Einzelrichter übertragen werden.
 Art. 31
 In der Eigenschaft als gerichtliche Behörde
 Der gemäss den Bestimmungen der Zivilprozessordnung zuständige Richter
@@ -450,16 +455,22 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 20. Juni
 Der Präsident des Grossen Rates: Hermann Fux
 Die Schriftführer: Herbert Marty, Florian Boisset
 Titel und Änderungen
-Publikation
 EG zum BG über Schuldbetreibung und
 Konkurs vom 20. Juni 1996
-GS/VS 1996, 179
 1
 Zivilprozessordnung vom 24. März 1998: a.:
-GS/VS 1998, 92
 Art. 34-39; n.W .: Art. 30, 33
+2
+Änderung vom 9. November 2006: n.W.: Art.
+19, 30
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
+Publikation
+
 In Kraft
-1.1.1997
-1.1.1999
+
+GS/VS 1996, 179 1.1.1997
+GS/VS 1998, 92 1.1.1999
+Abl. Nr. 48/2006
+
+1.7.2007
