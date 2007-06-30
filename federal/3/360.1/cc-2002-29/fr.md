@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Ordonnance du 30 novembre 2001 concernant l'exécution de tâches de police judiciaire au sein de l'Office fédéral de la police"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20050701-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ au sein de l’Office fédéral de la police
 
 360.1
 
-du 30 novembre 2001 (Etat le 28 juin 2005)
+du 30 novembre 2001 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 1, 2, 4, al. 1, 6, al. 2, 11, al. 1, 13, al. 1, de la loi fédérale du 7 octobre
@@ -28,7 +28,8 @@ Art. 1
 
 Police judiciaire fédérale au sein de l’Office fédéral de la police
 
-La Police judiciaire fédérale au sein de l’Office fédéral de la police exécute des tâches:
+La Police judiciaire fédérale au sein de l’Office fédéral de la police exécute des
+tâches:
 a.
 
 en tant que police judiciaire de la Confédération;
@@ -56,8 +57,8 @@ efficace contre le trafic criminel connu sous le nom de traite des blanches6;
 
 f.
 
-en tant qu’office central de lutte contre la circulation des publications obscènes selon l’art. 1 de l’Arrangement du 4 mai 1910 relatif à la répression
-de la circulation des publications obscènes7.
+en tant qu’office central de lutte contre la circulation des publications
+obscènes selon l’art. 1 de l’Arrangement du 4 mai 1910 relatif à la répression de la circulation des publications obscènes7.
 
 RO 2002 163
 1
@@ -65,7 +66,8 @@ RS 360
 2
 RS 312.0
 3
-RS 311.0
+RS 311.0. Aux art. 340, 340bis, 351ter à 351sexies correspondent actuellement les art. 336,
+337, 350 à 353.
 4
 RS 812.121
 5
@@ -88,7 +90,8 @@ Tâches de police judiciaire
 1 En tant que police judiciaire de la Confédération, la Police judiciaire fédérale
 
 mène, en présence d’indices ou d’informations liés à la commission d’une infraction,
-des procédures d’enquêtes préliminaires et d’enquêtes relevant du domaine de compétences de la Confédération, placées sous la direction du Ministère public de la
+des procédures d’enquêtes préliminaires et d’enquêtes relevant du domaine de
+compétences de la Confédération, placées sous la direction du Ministère public de la
 Confédération.
 2 Dans le cadre de ses activités de police judiciaire, la Police judiciaire fédérale pro-
 
@@ -169,9 +172,10 @@ les organes de surveillance des frontières et les services douaniers;
 
 d.
 
-les autorités de la Confédération et des cantons assumant des tâches de police des étrangers, compétentes en matière d’entrée et de séjour d’étrangers
-ou d’octroi du droit d’asile ou chargées de rendre les décisions d’admission
-provisoire;
+les autorités de la Confédération et des cantons assumant des tâches de
+police des étrangers, compétentes en matière d’entrée et de séjour
+d’étrangers ou d’octroi du droit d’asile ou chargées de rendre les décisions
+d’admission provisoire;
 
 e.
 
@@ -189,14 +193,14 @@ les autorités chargées de délivrer les autorisations de la circulation pour c
 
 2 Les autorités mentionnées à l’al. 1 sont tenues de fournir des renseignements dans
 
-la mesure où les données personnelles réclamées sont indispensables à l'accomplissement des tâches légales de la Police judiciaire fédérale. En outre, elles communiquent à cette dernière tous les renseignements sans caractère personnel qui lui sont
+la mesure où les données personnelles réclamées sont indispensables à l’accomplissement des tâches légales de la Police judiciaire fédérale. En outre, elles communiquent à cette dernière tous les renseignements sans caractère personnel qui lui sont
 nécessaires pour accomplir ses tâches légales et elles lui fournissent un appui logistique.
 3
 
 Les renseignements selon l’al. 2 comportent notamment:
 a.
 
-la communication de renseignements techniques et statistiques, d'informations sur les délits, les pays et les peuples, et d’indications concernant les
+la communication de renseignements techniques et statistiques, d’informations sur les délits, les pays et les peuples, et d’indications concernant les
 méthodes d’action criminelle;
 
 b.
@@ -207,9 +211,10 @@ personnelles des autorités concernées.
 
 4 La Police judiciaire fédérale doit en règle générale motiver brièvement par oral la
 
-demande d’entraide administrative auprès des services auxquels celle-ci est adressée.
-Elle peut refuser de le faire s’il s’agit de peu de renseignements ou si les droits de la
-personnalité de la personne concernée peuvent s’en trouver menacés. Lorsque beaucoup de renseignements sont demandés, le service sollicité peut exiger une motiva9
+demande d’entraide administrative auprès des services auxquels celle-ci est adressée. Elle peut refuser de le faire s’il s’agit de peu de renseignements ou si les droits
+de la personnalité de la personne concernée peuvent s’en trouver menacés. Lorsque
+beaucoup de renseignements sont demandés, le service sollicité peut exiger une
+9
 
 RS 120
 
@@ -219,7 +224,8 @@ RS 120
 
 Coordination et prestation de service de la police
 
-tion écrite. S’il y a péril en la demeure, la motivation écrite peut être fournie ultérieurement.
+motivation écrite. S’il y a péril en la demeure, la motivation écrite peut être fournie
+ultérieurement.
 5 La Police judiciaire fédérale peut fixer un ordre d’importance des informations et
 
 standardiser la communication de renseignements. Ce faisant, elle tient particulièrement compte des besoins des autorités de poursuite pénale et de police des cantons.
@@ -228,9 +234,10 @@ Art. 5
 Communication de données à des autorités tenues de fournir
 des renseignements
 
-1 Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin et mo-
+1 Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin et
 
-tiver ses demandes d’entraide administrative, la Police judiciaire fédérale peut communiquer des données personnelles aux autorités citées à l’art. 4.
+motiver ses demandes d’entraide administrative, la Police judiciaire fédérale peut
+communiquer des données personnelles aux autorités citées à l’art. 4.
 2 Afin de les assister dans l’accomplissement de leurs tâches légales, la Police judi-
 
 ciaire fédérale peut en outre communiquer spontanément des données personnelles
@@ -248,7 +255,8 @@ la LMSI10;
 
 c.
 
-les autorités mentionnées à l’art. 4, al. 1, let. d, chargées d’accomplir des tâches de police des étrangers, d’empêcher ou de réprimer les infractions aux
+les autorités mentionnées à l’art. 4, al. 1, let. d, chargées d’accomplir des
+tâches de police des étrangers, d’empêcher ou de réprimer les infractions aux
 dispositions relatives à l’entrée et au séjour des étrangers et à la législation
 en matière d’asile.
 
@@ -256,9 +264,10 @@ Art. 6
 
 Communication de données à d’autres destinataires
 
-1 Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin et mo-
+1 Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin et
 
-tiver ses demandes d’entraide administrative, la Police judiciaire fédérale peut communiquer des données personnelles à d’autres destinataires, à savoir:
+motiver ses demandes d’entraide administrative, la Police judiciaire fédérale peut
+communiquer des données personnelles à d’autres destinataires, à savoir:
 
 10
 
@@ -359,7 +368,8 @@ l’art. 13, al. 2, LOC sont remplies;
 
 d.
 
-les autorités financières de la Confédération et des cantons, pour leurs enquêtes de police judiciaire dans le domaine fiscal;
+les autorités financières de la Confédération et des cantons, pour leurs
+enquêtes de police judiciaire dans le domaine fiscal;
 
 e.
 
@@ -379,9 +389,9 @@ de surveillance découlant de la législation sur les maisons de jeu;
 
 h.
 
-l’autorité de contrôle en matière de lutte contre le blanchiment d’argent, pour
-l’assister dans son activité de surveillance découlant de la loi du 10 octobre
-1997 sur le blanchiment d’argent12, s’il s’agit d’informations fiables qui sont
+l’autorité de contrôle en matière de lutte contre le blanchiment d’argent,
+pour l’assister dans son activité de surveillance découlant de la loi du
+10 octobre 1997 sur le blanchiment d’argent12, s’il s’agit d’informations fia-
 
 RS 120
 RS 955.0
@@ -392,8 +402,8 @@ RS 955.0
 
 Coordination et prestation de service de la police
 
-nécessaires à une procédure ou susceptibles d’entraîner l’ouverture d’une
-procédure;
+bles qui sont nécessaires à une procédure ou susceptibles d’entraîner
+l’ouverture d’une procédure;
 i.
 
 les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 4, let. c et d,
@@ -401,10 +411,13 @@ LMSI, pour leurs investigations, s’il s’agit d’informations fiables.
 
 3 Toutes les données personnelles sont communiquées sur requête aux autorités de
 
-surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des données, pour l’exercice de leurs fonctions de contrôle.
+surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la
+protection des données et à la transparence13, pour l’exercice de leurs fonctions de
+contrôle.
 4 Tous les dossiers dont la Police judiciaire fédérale n’a plus besoin en permanence
 
-sont proposés aux Archives fédérales en vue d’archivage, conformément à la loi fédérale du 26 juin 1998 sur l’archivage13.
+sont proposés aux Archives fédérales en vue d’archivage, conformément à la loi
+fédérale du 26 juin 1998 sur l’archivage14.
 Art. 7
 
 Restrictions de communication de données
@@ -415,20 +428,20 @@ doivent être respectées. La Police judiciaire fédérale ne peut communiquer �
 Etats étrangers des données concernant des demandeurs d’asile, des réfugiés, des
 personnes à protéger ou des personnes provisoirement admises qu’après consultation
 de l’office fédéral compétent.
-2 La Police judiciaire fédérale refuse ou restreint la communication de données si des
+2 La Police judiciaire fédérale refuse ou restreint la communication de données si
 
-intérêts prépondérants publics ou privés s’y opposent.
+des intérêts prépondérants publics ou privés s’y opposent.
 3 Dans le cadre d’une enquête de police judiciaire, les autorités de poursuite pénale
 
 et les services de police coopérant avec la Police judiciaire fédérale peuvent transmettre les données personnelles qui leur ont été communiquées aux autres autorités
 de poursuite pénale et de police de leur canton. La Police judiciaire fédérale doit en
 être informée.
 4 Lors de toute communication de données, le destinataire doit être informé de leur
-
 fiabilité et de leur actualité. Il ne peut les utiliser que dans le but en vue duquel elles
 lui ont été communiquées. Il doit être prévenu des restrictions d’emploi et du fait
 que la Police judiciaire fédérale se réserve le droit d’exiger des informations sur
 l’utilisation qui aura été faite de ces données.
+
 Art. 8
 
 Agents de liaison
@@ -444,18 +457,21 @@ la direction de la Police judiciaire fédérale.
 a.
 
 13
+14
 
 6
 
 défendre tous les intérêts des autorités de poursuite pénale suisses dans l’Etat
-d’accueil, dans les domaines de la criminalité organisée, dans d’autres affaires importantes de police judiciaire susceptibles de donner lieu à une entraide judiciaire et, de manière subsidiaire, dans le domaine de la criminalité
-économique;
+d’accueil, dans les domaines de la criminalité organisée, dans d’autres affaiLa désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 152.1
 
 Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police
 
 360.1
 
+res importantes de police judiciaire susceptibles de donner lieu à une
+entraide judiciaire et, de manière subsidiaire, dans le domaine de la criminalité économique;
 b.
 
 assister les autorités de poursuite pénale de l’Etat d’accueil dans des affaires
@@ -470,11 +486,13 @@ de formes nouvelles de criminalité;
 
 d.
 
-conseiller les autorités de poursuite pénale de l’Etat d’accueil dans les domaines relevant de la compétence de la Police judiciaire fédérale;
+conseiller les autorités de poursuite pénale de l’Etat d’accueil dans les
+domaines relevant de la compétence de la Police judiciaire fédérale;
 
 e.
 
-participer à des conférences et congrès organisés dans la région de stationnement sur des thèmes relevant de la compétence de la Police judiciaire fédérale;
+participer à des conférences et congrès organisés dans la région de stationnement sur des thèmes relevant de la compétence de la Police judiciaire
+fédérale;
 
 f.
 
@@ -492,10 +510,12 @@ Art. 9
 
 Obligation d’informer dans le domaine du crime organisé
 
-1 Les autorités de poursuite pénale citées à l’art. 8, al. 1, LOC comprennent les mi-
+1 Les autorités de poursuite pénale citées à l’art. 8, al. 1, LOC comprennent les
 
-nistères publics, les juges d’instruction, les autorités d’entraide judiciaire et les organes de la police judiciaire de la Confédération et des cantons. Les déclarations de
-ces autorités à la Police judiciaire fédérale sont faites dans un but d’assistance réciproque dans l’accomplissement de leurs tâches légales.
+ministères publics, les juges d’instruction, les autorités d’entraide judiciaire et les
+organes de la police judiciaire de la Confédération et des cantons. Les déclarations
+de ces autorités à la Police judiciaire fédérale sont faites dans un but d’assistance
+réciproque dans l’accomplissement de leurs tâches légales.
 2 Ces autorités doivent fournir des renseignements sur l’ouverture et la suspension
 
 des enquêtes et des informations de police judiciaire concernant:
@@ -518,18 +538,17 @@ d.
 des personnes que l’on peut raisonnablement soupçonner de préparer, de
 commettre ou de soutenir des infractions au sens de l’art. 340bis CP.
 
-3 La Police judiciaire fédérale peut fournir régulièrement des informations sur des
-
-indices qui permettent de conclure à l’existence d’organisations au sens de l’art.
-260ter, ch. 1, CP.
-
 7
 
 360.1
 
-Art. 10
-
 Coordination et prestation de service de la police
+
+3 La Police judiciaire fédérale peut fournir régulièrement des informations sur des
+
+indices qui permettent de conclure à l’existence d’organisations au sens de
+l’art. 260ter, ch. 1, CP.
+Art. 10
 
 Obligation d’informer dans le domaine du trafic illicite
 de stupéfiants
@@ -538,18 +557,19 @@ de stupéfiants
 
 de poursuite pénale, notamment les ministères publics, les juges d’instruction, les
 autorités d’entraide judiciaire et les organes de la police judiciaire des cantons, qui
-sont chargées de réprimer les infractions à la LStup14.
+sont chargées de réprimer les infractions à la LStup15.
 2 Ces autorités doivent signaler conformément à l’art. 10 LOC toutes les enquêtes
 
 ouvertes sur une infraction à la LStup, ainsi que les mesures techniques de surveillance en rapport avec ces enquêtes. Si l’infraction concerne exclusivement la
 consommation ou le commerce de petites quantités de stupéfiants, le service soumis
-à l’obligation d’informer est autorisé, tout en invoquant ces circonstances, à ne fournir que de brèves informations.
+à l’obligation d’informer est autorisé, tout en invoquant ces circonstances, à ne
+fournir que de brèves informations.
 Art. 11
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 19 novembre 1997 sur les Offices centraux de police criminelle
-près l’Office fédéral de la police15 est abrogée.
+près l’Office fédéral de la police16 est abrogée.
 Art. 12
 
 Entrée en vigueur
@@ -559,14 +579,20 @@ Entrée en vigueur
 30 juin 2005.
 2 La durée de validité de la présente ordonnance est prorogée jusqu’au 30 juin
 
-2007.16
+2007.17
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
-14
+2008.18
+
 15
 16
+17
+18
 
 8
 
 RS 812.121
 [RO 1998 34, 2000 766 art. 125 ch. 1]
-Introduit par le ch. I de l'O du 22 juin 2005 (RO 2005 2503).
+Introduit par le ch. I de l’O du 22 juin 2005 (RO 2005 2503).
+Introduit par le ch. I de l’O du 16 mai 2007, en vigueur depuis le 1er juillet 2007
+(RO 2007 2549).
