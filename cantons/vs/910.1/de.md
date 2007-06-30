@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "910.1"
-title: "Gesetz über die Landwirtschaft"
+title: "Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/96110/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/96117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18971"
 format: "pdf"
 ---
@@ -13,818 +13,1623 @@ format: "pdf"
 -1-
 
 Gesetz
-über die Landwirtschaft
-vom 28. September 1993
-
+über die Landwirtschaft und die Entwicklung des
+ländlichen Raumes (Landwirtschaftsgesetz;
+GLER)
+vom 8. Februar 2007
 Der Grosse Rat des Kantons Wallis
-erwägend die soziale und wirtschaftliche Bedeutung der Landwirtschaft im
-Kanton und ihren Beitrag, den sie für den Tourismus und die verschiedenen
-menschlichen Tätigkeiten leistet;
-eingesehen die Notwendigkeit, die Versorgung der Bevölkerung mit gesunden
-Lebensmitteln sicherzustellen und ein genügendes Produktionspotential zu
-erhalten;
-erwägend, dass die Landwirtschaft den Unterhalt der bäuerlichen Landschaft
-gewährleistet und zum Umweltschutz und der Erhaltung der Bodenfruchtbarkeit beiträgt;
-eingesehen die Notwendigkeit, die Familienbetriebe im Haupt- und Nebenerwerb zu erhalten, die eine dezentralisierte Besiedelung des Bodens erlauben;
-eingesehen die in Kraft befindliche Bundesgesetzgebung;
-eingesehen die Artikel 15, 16, 20, 30 und 100 der Kantonsverfassung;
+eingesehen den Artikel 104 der Schweizerischen Bundesverfassung;
+eingesehen den Artikel 178 des Bundesgesetzes über die Landwirtschaft vom
+29. April 1998;
+gestützt auf die Artikel 702 und 703 des Schweizerischen Zivilgesetzbuches
+vom 10. Dezember 1907;
+eingesehen die Artikel 31 Absatz 1 Ziffer 1 und 42 Absatz 1 der
+Kantonsverfassung;
 auf Antrag des Staatsrates,
-beschliesst:
+verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
+1. Titel:
+
+Allgemeine Bestimmungen
+
 Art. 1
-Zweck
+Ziele
 1
-Dieses Gesetz bezweckt die Förderung einer den Produktionsgegebenheiten
-angepassten Landwirtschaft im Kanton Wallis, die auf die Bedürfnisse des
-Marktes ausgerichtet ist und die Belange der Umwelt beachtet.
+Das vorliegende Gesetz bezweckt die Verbesserung der ganzheitlichen
+Leistungsfähigkeit der Walliser Land- und Agrarwirtschaft bezüglich
+folgender Aspekte:
+a) Wirtschaftlich durch:
+1. die Schaffung und Verteilung von Wertschöpfung um:
+1.1. die finanzielle Situation der Produzenten und Wirtschaftsakteure
+im ländlichen Raum zu verbessern;
+1.2. die Mittel zur Verarbeitung und Verwertung in der ländlichen
+Wirtschaftskette zu erhalten und zu entwickeln;
+2. die
+Herstellung,
+Verarbeitung
+und
+Vermarktung
+von
+Qualitätslebensmitteln und -leistungen;
+3. die Förderung der landwirtschaftlichen Vielseitigkeit und deren
+Integration in die regionale Wirtschaft.
+b) Raumplanerisch durch:
+1. die Erhaltung und Entwicklung von Aktivitäten mit hoher
+Wertschöpfung im Wallis;
+2. die ausgewogene Bewirtschaftung, Bewahrung und den Schutz des
+bewirtschafteten Bodens und den Kampf gegen Brachlegung und
+Waldeinwuchs;
+3. die Förderung einer dezentralen Besiedlung im Wallis;
+4. Projekte, die zur Entwicklung des ländlichen Raumes auf kommunaler
+oder regionaler Stufe beitragen.
+c) Organisatorisch durch:
+
+910.1
+-21. eine gezielte und effiziente Organisation des Nahrungsmittel- und
+Landwirtschaftsbereichs;
+2. eine institutionelle, an die regionale Entwicklung angepasste
+Organisation.
+d) Umweltspezifisch durch:
+1. die Erhaltung und Verbesserung der biologischen Vielfalt des Wallis;
+2. die Inwertsetzung der Umweltleistungen der Tätigkeiten im ländlichen
+Bereich.
+e) Soziokulturell durch:
+1. die Erfüllung der Erwartungen der Gesellschaft an den ländlichen
+Raum;
+2. das Respektieren und Fördern der ländlich-kulturellen Identität;
+3. die Herstellung und Förderung von Nahrungsmitteln, von Lebensraum
+und Leistungen, die sich zugunsten der Volksgesundheit auswirken.
 2
-Es zielt auf die Verbesserung der Lebensbedingungen der bäuerlichen Bevölkerung ab und fördert die Familienbetriebe im Haupt- und Nebenerwerb
-sowie die Betriebsgemeinschaften.
-3
-Es begünstigt die harmonische Eingliederung der Landwirtschaft in die Gesamtheit der sozio-ökonomischen Tätigkeiten.
-4
-Es ergänzt und wendet die Bundesgesetzgebung an.
+Es wendet die Bundesgesetzgebung über die Landwirtschaft an und ergänzt
+diese.
 Art. 2
 Geltungsbereich
 1
-Dieses Gesetz findet Anwendung auf alle landwirtschaftlichen Tätigkeiten
-sowie auf die Förderung und Verwertung der Produkte der Walliser Landwirtschaft.
+Das vorliegende Gesetz wird auf alle sozioökonomischen Tätigkeiten im
+ländlichen Raum angewendet, die zur Umsetzung der in Artikel 1 enthaltenen
+Ziele beitragen.
 2
-Bei der Anwendung des Gesetzes ist den erschwerten Produktionsbedingungen im Berggebiet Rechnung zu tragen.
+Landwirtschaft umfasst:
+a) die Produktion von Pflanzen und anderen Produkten, die sich zum
+Konsum oder zur Verarbeitung eignen und aus dem Pflanzenbau oder der
+Nutztierhaltung stammen;
+b) die Verwertung, die Lagerung und den Verkauf landwirtschaftlicher
+Erzeugnisse.
+3
+Das vorliegende Gesetz ist anwendbar für Strukturverbesserungen, die unter
+Mitwirkung der öffentlichen Hand vorgenommen werden und Anspruch auf
+Investitionshilfen haben.
+4
+Die
+Baulandumlegungen
+werden
+durch
+die
+kantonale
+Raumplanungsgesetzgebung geregelt.
+Art. 3
+Umfang
+1
+Der Kanton unterstützt und fördert insbesondere:
+a) folgende Agrarzweige und deren Erzeugnisse:
+1. den Reb- und Weinbau;
+2. den Obst-, den Gemüse- und Gartenbau;
+3. die Viehzucht, Tierproduktion und Bienenzucht;
+4. den Acker- und Futterbau;
+5. den Anbau von Heilpflanzen und Kräutern;
+6. die Alpwirtschaft;
+b) die Diversifikation der landwirtschaftlichen Tätigkeiten, namentlich die
+Förderung und Entwicklung des Agrotourismus, und deren Koordination
+mit den anderen wirtschaftlichen Tätigkeiten.
+2
+Bei der Anwendung des vorliegenden Gesetzes wird dem Schwierigkeitsgrad
+der Produktionsbedingungen Rechnung getragen.
 
 910.1
--2Art. 3
-Finanzielle Massnahmen
-1
-Die in diesem Gesetz vorgesehenen finanziellen Leistungen werden in den
-Dekreten festgesetzt in Berücksichtigung:
-a) der Bedeutung der Massnahme in landwirtschaftlicher Hinsicht;
-b) des Grades des öffentlichen Interesses, insbesondere auf dem Gebiet der
-Raumplanung und des Umweltschutzes;
-c) der finanziellen Lage der Interessierten;
-d) der Beteiligung der Interessierten, der Berufsorganisationen und der öffentlichen Körperschaften;
-e) der natürlichen Produktionserschwernisse sowie der Lage im Berggebiet;
-f) der Ausbildung oder Berufserfahrung der Interessierten.
-2
-Diese Kriterien sind anwendbar sowohl für die Festsetzung des Höchstbeitrages als auch für den Einzelbeitrag.
+-3Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann oder Frau.
 3
-In den in diesem Gesetz ausdrücklich erwähnten Fällen sind die interessierten Gemeinden verpflichtet, sich an der Finanzierung dieser Leistungen zu
-beteiligen. Sie beteiligen sich im Rahmen ihrer Finanzkraft bis maximal
-50 Prozent des kantonalen Globalansatzes.
+
 Art. 4
-Kantonale Beteiligung
-Der Kanton beteiligt sich im Rahmen seiner finanziellen Möglichkeiten an
-den Massnahmen des Bundes, die einen kantonalen Beitrag voraussetzen.
-Art. 5
-Zusammenarbeit mit Spezialorganisationen
-Der Kanton kann Organisationen, die den allgemeinen Interessen der Landwirtschaft dienen, beitreten oder darin mitarbeiten.
-Art. 6
-Landwirtschaftliche Angaben
-1
-Der Kanton erhebt die für die Führung der Landwirtschaftspolitik unabdingbaren Angaben und führt diese nach.
-2
-Die Gemeinden, landwirtschaftlichen Organisationen, Eigentümer, Bewirtschafter und Handelsleute sind verpflichtet, die erforderlichen Auskünfte zu
-erteilen.
-Art. 7
-Verweis auf die Dekrete
-1
-Die Detailbestimmungen zu diesem Gesetz werden über Dekrete geregelt,
-die nicht der Volksabstimmung unterliegen.
-2
-Sie bezeichnen die zuständigen Behörden und regeln namentlich die Organisation, die Koordination, das Verfahren und das Beschwerderecht.
-
-2. Kapitel: Erhaltung des landwirtschaftlichen Bodens
-der Kulturlandschaft
-Massnahmen zugunsten der Strukturverbesserungen
-Art. 8
-Ziele
-1
-Der Boden muss geschützt und seine Fruchtbarkeit erhalten werden.
-2
-Der Kanton und die Gemeinden fördern die Massnahmen mit dem Ziel:
-
-und
-
-910.1
--3a) die Erhaltung des landwirtschaftlichen Raumes, eine ausgeglichene Bodenbewirtschaftung und die Bewahrung der Produktionsbereitschaft des
-Bodens zu gewährleisten;
-b) die landwirtschaftlichen Böden gegen Erosion und Verbrachung zu schützen und sie, sofern erforderlich, wieder her- oder instandzustellen;
-c) Bewirtschaftungsmethoden zu erhalten oder zu entwickeln, welche zur
-Bewahrung der Bodenfruchtbarkeit beitragen.
-3
-Sie befolgen dabei die Grundsätze des Umwelt- und Raumplanungsrechtes
-und berücksichtigen die ökologischen und landschaftlichen Werte.
-Art. 9
-Massnahmen
-1
-Unter Massnahmen versteht man namentlich die Güterzusammenlegungen in
-den Landwirtschaftszonen und im Waldgebiet, Pachtlandzusammenlegungen,
-freiwillige Güterzusammenlegungen, Strassen- und Wegebau, Entwässerungen, Bewässerungen, Wiederherstellungsarbeiten, Alpverbesserungen, Trinkwasserversorgung, Elektrizitätsversorgung sowie die kleinen Bodenverbesserungen.
-2
-Der an im öffentlichen Interesse stehenden Werken unerlässliche und gesteigerte Unterhalt, der durch juristische Personen des öffentlichen oder Privatrechts ausgeführt wird, fällt ebenfalls unter diese Massnahmen.
-3
-Der Kanton und die Gemeinden können diese Massnahmen, die landwirtschaftlichen Bauten und die für den Schutz und die Verbesserung der Kulturen erforderlichen Einrichtungen sowie die im Rahmen einer im kantonalen
-Richtplan vorgesehenen Planung aufgeführten Wiederherstellungsarbeiten
-von Äckern, Wiesen, Weiden und Brachland subventionieren.
-4
-Sie fördern die Schaffung von Hecken, Windschutzstreifen, ökologischen
-Schutzräumen und den Biotopverbund, die im Interesse des natürlichen
-Gleichgewichts und insbesondere der Landwirtschaft sind. Sie können diese
-subventionieren.
-5
-Der Kanton kann die für die Qualitätsförderung und die Verarbeitung und
-Lagerung der landwirtschaftlichen Produkte erforderlichen Einrichtungen
-subventionieren und im Berggebiet für den Erwerb landwirtschaftlicher Maschinen eine Unterstützung gewähren.
-Art. 10
-Vorbedingungen
-1
-Die Unterstützung wird gewährt, wenn die Zweckmässigkeit des Vorhabens
-feststeht und, grundsätzlich, sofern der Bund ebenfalls eine Hilfe vorsieht.
-2
-Der Kanton kann auch Massnahmen ohne Beteiligung des Bundes unterstützen.
-Art. 11
-Art und Höhe der Unterstützung
-1
-Der Kanton leistet seine Unterstützung in Form von Beiträgen, durch Übernahme der Kosten technischer Vorarbeiten, welche für die Gründung einer
-Bodenverbesserungsgenossenschaft erforderlich sind, wenn die Ausführung
-des Unternehmens von den Interessierten abgelehnt wird. Er richtet auch Subventionen aus, vermittelt Bundesbeiträge, unterstützt die Interessierten durch
-Beratung und Überwachung der Ausführung, der Sicherung und des Unter-
-
-910.1
--4halts von Bodenverbesserungswerken und landwirtschaftlichen Bauten. Für
-kleine Bodenverbesserungen kann der Kanton die Projektierung und Bauleitung gegen Verrechnung des Aufwandes übernehmen.
-2
-Der Globalsubventionsansatz des Kantons und der Gemeinde liegt je nach
-Bodenverbesserungsart zwischen 5 Prozent und 40 Prozent der subventionierten Kosten. In Härtefällen kann der Kanton den Gemeindebeitrag teilweise
-übernehmen.
-3
-Es wird eine zusätzliche kantonale Subvention von 3 Prozent ausgerichtet
-zugunsten von Bodenverbesserungen in Berggebieten, die durch Genossenschaften ausgeführt sind, bei welchen die Eigentümer zu Beiträgen herangezogen werden. Diese Subvention dient zur Verminderung der von diesen letzteren zu zahlenden Beiträge.
-4
-Wenn die Dringlichkeit eines Sanierungsprogrammes es erfordert, kann der
-Kanton den normalerweise gewährten Bundesbeitrag ganz oder teilweise
-übernehmen.
-5
-Die beitragsberechtigten Kosten werden im Dekret umschrieben.
-Art. 12
-Rechtsform des Unternehmens
-Die Bodenverbesserungen und die landwirtschaftlichen Bauten können durch
-juristische Personen des öffentlichen und Privatrechts sowie durch natürliche
-Personen ausgeführt werden.
-Art. 13
-Bodenverbesserungsgenossenschaften
-1
-Eine durch eine Gemeinschaft von Eigentümern im Sinne von Artikel 703
-ZGB unternommene Bodenverbesserung gilt als beschlossen, wenn innerhalb
-eines bestimmten Perimeters die Hälfte der Eigentümer, die zugleich mehr als
-die Hälfte des Bodens besitzen, sie angenommen haben. Die betroffenen Eigentümer, die an der Abstimmung nicht teilgenommen haben, gelten als zustimmend. Alle betroffenen Eigentümer müssen beitreten. Dieser Beitritt wird
-im Grundbuch angemerkt.
-2
-Für die Ausführung eines gemeinschaftlichen Bodenverbesserungswerkes
-bilden die betroffenen Eigentümer eine öffentlich-rechtliche Körperschaft,
-deren Statuten vom Staatsrat homologiert werden müssen.
-Art. 14
-Obligatorische Güterzusammenlegungen
-Der Staatsrat kann auf Begehren der Urversammlung und gegebenenfalls des
-Generalrates oder auf eigene Initiative hin aus wichtigen öffentlichen Interessen von Amtes wegen eine Güterzusammenlegung anordnen, insbesondere
-beim Strassen- oder Eisenbahnbau oder bei Flussverbauungen. Das Unternehmen wird in einer Bodenverbesserungsgenossenschaft organisiert.
-Art. 15
-Bewirtschaftungs- und Unterhaltspflicht
-Die subventionierten Werke und der verbesserte Boden müssen gemäss ihrer
-Bestimmung unterhalten und bewirtschaftet werden. Der Kanton und die Gemeinden können Zwangsmassnahmen anordnen.
-
-910.1
--5Art. 16
-Zweckentfremdungs- und Zerstückelungsverbot
-1
-Die mit öffentlichen Beiträgen verbesserten Grundstücke, die Bodenverbesserungen sowie die subventionierten landwirtschaftlichen Gebäude dürfen
-während einer Dauer von 20 Jahren ohne Bewilligung nicht zweckentfremdet
-werden. Eine Bewilligung, verbunden mit der Rückerstattungspflicht, darf nur
-aus wichtigen Gründen erteilt werden.
-2
-Die Zerstückelung von Grundstücken, die Gegenstand einer Güterzusammenlegung waren, ist grundsätzlich untersagt. Dieses Verbot ist unbefristet.
-Aus wichtigen Gründen können Ausnahmen gewährt werden.
-Art. 17
-Eigentumsbeschränkungen
-1
-Die mit der Ausführung von Bodenverbesserungsmassnahmen unzertrennlich verbundenen Eigentumsbeschränkungen werden im Dekret geregelt.
-2
-Eigentumsbeschränkungen werden entsprechend den folgenden Grundsätzen
-behandelt:
-a) die für die Durchführung einer umfassenden Güterzusammenlegung (Gesamtmelioration) erforderlichen Flächen (Wege, Kanäle, Hecken, Naturräume, usw.) werden in der Form des entschädigungslosen prozentualen
-Abzuges auf den Einlagewert der in das Unternehmen einbezogenen
-Grundstücke erworben. Der für bedeutende Werke im öffentlichen Interesse erforderliche Landerwerb erfolgt gegen Verkehrswertentschädigung;
-b) die Ansprüche, welche nicht 20 Prozent des Durchschnittsanspruches erreichen, können gegen Verkehrswertentschädigung von der Neuzuteilung
-ausgeschlossen werden;
-c) kann einem Eigentümer bei der Neuzuteilung sein Anspruch nicht flächenoder wertgleich zugeteilt werden, so sind Mehr- oder Minderzuteilungen in
-Geld auszugleichen;
-d) die Dienstbarkeiten sind aufzuheben, den neuen Gegebenheiten entsprechend anzupassen oder neu festzulegen;
-e) während der Ausarbeitung des neuen Zustandes darf ohne Zustimmung des
-Departementes keine Eigentumsübertragung vorgenommen und ins
-Grundbuch eingetragen werden;
-f) zur Sicherstellung der von den Eigentümern geschuldeten Beiträge kann
-die Genossenschaft den Eintrag eines gesetzlichen Grundpfandes auf allen
-im Beizugsgebiet gelegenen Grundstücken ins Grundbuch verlangen. Diese geht jeder anderen im Grundbuch eingetragenen Belastung vor;
-g) die für die Durchführung von Bodenverbesserungsprojekten erforderlichen
-Enteignungen werden nach den Bestimmungen des Enteignungsgesetzes
-behandelt unter Vorbehalt der nachstehenden Ausnahmen bezüglich:
-– der Zusammensetzung der Schatzungskommission;
-– der Ausscheidung der Restparzellen;
-– des gesetzlichen Zuschlages;
-– des Beschwerdeweges.
-Diese Ausnahmen werden im Dekret geregelt.
-Art. 18
-Beschwerderecht
-1
-Die Rekurskommission für Bodenverbesserungen entscheidet mit voller Entscheidungsbefugnis als letzte kantonale Instanz über Beschwerden:
-
-910.1
--6a) gegen die Gültigkeit der Abstimmung oder die zwangsweise Einverleibung
-in ein Bodenverbesserungsunternehmen;
-b) gegen die Entscheide der Genossenschaft oder der Ausführungskommission.
-2
-Die Rekurskommission wird vom Grossen Rat ernannt.
-
-3. Kapitel: Berufsbildung, Betriebsberatung und
-liche Versuche
-
-landwirtschaft-
-
-Art. 19
-Ziel
-1
-Der Kanton gewährleistet die Berufsausbildung der Landwirte sowie der
-Personen, die Spezialberufe in der Landwirtschaft ausüben.
-2
-Die Ausbildung vermittelt die notwendigen Kenntnisse für die Berufe in der
-Landwirtschaft, erweitert die allgemeinen Kenntnisse, weckt und regt das
-Interesse am kulturellen Leben an.
-3
-Sie bereitet ebenfalls auf den Zu- und Nebenerwerb und auf die der Landwirtschaft nahestehenden wirtschaftlichen Tätigkeiten vor, wie den Tourismus, die sozialen Tätigkeiten in der bäuerlichen Umwelt, die Forstwirtschaft
-sowie die Landschaftspflege.
-Art. 20
-Mittel
-Der Kanton erfüllt diese Aufgaben durch:
-a) die landwirtschaftlichen Schulen;
-b) die Institutionen, die Ausbildungsmöglichkeiten für die Spezialberufe in
-der Landwirtschaft und für die Ingenieure und Techniker anbieten;
-c) die Organisation der Fortbildung in allen Bereichen der Landwirtschaft;
-d) die landwirtschaftliche Betriebsberatung;
-e) die landwirtschaftlichen Versuche und Studien.
-Art. 21
-Landwirtschaftliche Schulen
-1
-Die Schulen verfügen über die für die Ausbildung und Versuche erforderlichen Gutsbetriebe.
-2
-Die Schulen müssen in ihrer Organisation und in ihrem Programm den regionalen Bedürfnissen Rechnung tragen.
-3
-Die Bedürfnisse der Nebenerwerbslandwirtschaft sind ebenfalls zu berücksichtigen.
-Art. 22
-Spezialberufe und Ingenieurschulen
-1
-Für Ausbildungen, die im Kanton nicht erteilt werden, kann der Staatsrat
-Verträge und Konkordate mit anderen Schulen abschliessen.
-2
-Ist ein Lehrling gezwungen, die Berufsschule ausserhalb des Kantons zu
-besuchen, hat er Anspruch auf die Beteiligung des Staates am Schulgeld und
-den Reisespesen.
-Art. 23
-Fortbildung und Betriebsberatung
-Der Kanton fördert die Fortbildung in allen Sektoren der Landwirtschaft. Er
-
-910.1
--7gewährleistet die landwirtschaftliche Beratung in den technischen Bereichen,
-in der Geschäftsführung und in der Hauswirtschaft.
-Art. 24
-Versuche, Studien
-Der Kanton kann landwirtschaftliche Versuche und Studien durchführen oder
-unterstützen, wobei er den regionalen Gegebenheiten Rechnung zu tragen hat.
-Er bemüht sich um eine gute Koordination mit den vom Bund durchgeführten
-Forschungsarbeiten.
-
-4. Kapitel: Technologische Neuerungen
-Art. 25
-Ziel
-1
-Der Kanton unterstützt die Anstrengungen auf dem Gebiet der technologischen Neuerungen, die es erlauben, die Konkurrenzfähigkeit der Walliser
-Landwirtschaft zu stärken.
-2
-Er kann insbesondere unterstützen:
-a) die Einführung neuer Kulturen;
-b) die Aufnahme neuer Produktions- und Verarbeitungsverfahren, vor allem
-jener, die zu einem besseren Schutz der Umwelt und einer besseren Qualität beitragen;
-c) die Erzeugung neuer landwirtschaftlicher Lebensmittel, die eine Aufwertung der Rohprodukte erlaubt;
-d) den Zugang zu neuen Märkten in der Schweiz und im Ausland;
-e) die Studien und Forschungsprojekte, die speziell die Walliser Landwirtschaft interessieren;
-f) die Massnahmen, die es erlauben, Produktionsüberschüsse zu vermeiden;
-g) neue Mittel zur Abnahme, Verwertung und Vernichtung von Abfällen.
-Art. 26
-Mittel
-1
-Der Kanton gewährt seine Hilfe an die technologischen Neuerungen in Form
-von nicht zurückzuzahlenden Leistungen, zinslosen oder zinsgünstigen Darlehen.
-2
-Die Hilfe des Kantons kann auch darin bestehen, dass den Projektverfassern
-Sachleistungen und qualifiziertes Personal auf eine bestimmte Dauer zur Verfügung gestellt werden.
-Art. 27
-Zuständigkeit
-Der Staatsrat setzt die Bedingungen für die Erteilung der Hilfe für technologische Neuerungen fest.
-
-5. Kapitel: Bestimmungen über die Produktionszweige
-Art. 28
-Allgemeines Ziel
-1
-Die landwirtschaftliche Produktion muss die Umwelt und die Gesundheit der
-Konsumenten beachten und dem wirtschaftlichen Interesse des Produzenten
-Rechnung tragen.
-
-910.1
--82
-
-Der Kanton fördert die Produktionsmethoden, die diese Ziele beachten. Er
-kann den Organisationen und Produzenten, die in diesem Sinne arbeiten, eine
-Hilfe gewähren.
-3
-Der Kanton fördert die Erhaltung des tierischen und pflanzlichen Erbgutes.
-Art. 29
-
-Qualität der Produkte, Gütezeichen, Ursprungs- und andere
-Bezeichnungen
-1
-Um die Qualität der landwirtschaftlichen Roh- oder verarbeiteten Produkte
-zu verbessern und deren Echtheit zu gewährleisten, kann der Staatsrat Vorschriften betreffend der landwirtschaftlichen, lebensmittelspezifischen und
-handelsmässigen Handlungsweisen erlassen, welche:
-a) die Bezeichnung der Walliser Landwirtschaftsprodukte regeln und schützen, insbesondere Ursprungsbezeichnungen, geographische Angaben, Qualitätsmarken und Gütezeichen festlegen;
-b) die Anforderungen festsetzen, denen die Roh- und verarbeiteten Produkte
-entsprechen müssen, um Anspruch auf die aufgestellte Bezeichnung zu haben. Er kann insbesondere Massnahmen zur Ertragsbeschränkung beschliessen;
-c) die Kontrollsysteme und -organe bezeichnen;
-d) jede Massnahme im Interesse des Konsumenten fördern, die im Hinblick
-auf die Garantie der Echtheit und der Qualität der Walliser Landwirtschaftsprodukte getroffen wird oder die deren Vermarktung begünstigt.
-2
-Diese Massnahmen finden Anwendung auf die Produzenten, die Verarbeiter
-und Handelsleute von und mit Landwirtschaftsprodukten, die von Betrieben
-stammen, die im Wallis liegen, Walliser Bezeichnungen tragen oder eine Walliser Echtheit beanspruchen.
-Art. 30
-Bewirtschaftungsbeiträge
-1
-Der Kanton kann ausnahmsweise Beiträge für die landwirtschaftliche Bewirtschaftung des Bodens in schwierigen Verhältnissen als Ergänzung der
-entsprechenden Bundesleistungen ausrichten.
-2
-Die in der Bundesgesetzgebung vorgesehene Duldungspflicht in bezug auf
-die Bewirtschaftung von Brachland, sowie die Nutzniesser und die Bedingung
-für die Erteilung dieser Beiträge, werden im Dekret festgesetzt.
-Art. 31
-Kulturlandschaft, Ökobeiträge
-Der Kanton unterstützt die landwirtschaftlichen Tätigkeiten, die der Qualität
-der Kulturlandschaft förderlich sind. Die landwirtschaftlichen Böden, die wegen ihrer Qualität oder ihrem besonderen Gepräge zu erhalten sind, können
-Gegenstand eines besonderen Schutzes sein. Dafür kann der Kanton Ökobeiträge gewähren und von den Gemeinden eine Beteiligung verlangen.
-
-1. Sektion: Tierzucht
-Art. 32
-Ziel
-1
-Der Kanton unterstützt die Zucht namentlich der Rinder-, Schweine-, Schaf-,
-Ziegen-, Pferde-, Geflügel- und Bienengattungen.
-
-910.1
--92
-
-Der Kanton kann auf besondere Weise die einheimischen Rassen fördern.
-
-Art. 33
-Mittel
-Zwecks Verbesserung der Zucht kann der Kanton in Zusammenarbeit mit den
-Zuchtverbänden die notwendigen Massnahmen treffen.
-Art. 34
-Nutzniesser
-1
-Nur die Züchter, die einer anerkannten Zuchtgenossenschaft oder einem
--verband angehören, können in den Genuss der Unterstützung des Kantons
-gelangen.
-2
-Die Genossenschaftsstatuten unterliegen der Homologation durch den Staatsrat.
-Art. 35
-Finanzielle Massnahmen
-1
-Der Kanton kann sich mit Beiträgen an den Kosten der Organisation und der
-Massnahmen zur Förderung der Aufzucht, zur Tierzuchtverbesserung und
-zugunsten der Produktionsorientierung beteiligen.
-2
-Er kann Aktionen für die Vermittlung, Ausfuhr und Ausmerzung von Tieren
-finanziell unterstützen.
-Art. 36
-Ringkuhkämpfe
-Der Staatsrat setzt die Bewilligungsbedingungen fest und reglementiert die
-Organisation der Ringkuhkämpfe. Er kann diese Befugnisse an die betreffenden Vereinigungen delegieren.
-
-2. Sektion: Milchproduktion
-Art. 37
-Ziel
-Der Kanton erlässt in Zusammenarbeit mit den betreffenden Organisationen
-Massnahmen zur Förderung der Qualität von Milch und Milchprodukten.
-Art. 38
-Mittel
-1
-Der Kanton organisiert einen milchwirtschaftlichen Inspektions- und Beratungsdienst.
-2
-Er kann Qualitätsprämien ausrichten und Fabrikationswettbewerbe organisieren.
-3
-Der Kanton unterstützt und fördert Massnahmen, die die Qualitätsproduktion
-und ihre Verwertung begünstigen.
-
-3. Sektion: Gesundheitspolizei
-Art. 39
-Zuständige Behörde
-Dem Staatsrat obliegt die Oberaufsicht über die Tierseuchenpolizei, die
-Fleischschauen und den Viehhandel; er erlässt alle hiezu erforderlichen Bestimmungen.
-
-910.1
-- 10 Art. 40
-Leistungen und Entschädigungen
-Der Kanton kann Leistungen erbringen und Entschädigungen entrichten:
-a) zur Bekämpfung von Seuchen, jene inbegriffen, welche in der Bundesgesetzgebung nicht erwähnt sind;
-b) zur Sicherstellung der Fleischhygiene;
-c) zur Begünstigung des Tierschutzes im Sinne der Bundesgesetzgebung.
-
-4. Sektion: Ackerbau, Futterbau und Alpwirtschaft
-Art. 41
-Ziel
-Der Kanton fördert die Erhaltung und Entwicklung des Ackerbaus, des Futterbaus und der Alpwirtschaft.
-Art. 42
-Anbauprämien
-Der Kanton kann zur Förderung gewisser Kulturen oder spezieller Bewirtschaftungen Anbauprämien ausrichten.
-Art. 43
-Zentrale für Getreide und Ölsaaten
-Der Kanton organisiert die Übernahme der Brotgetreide- und Ölernte im Sinne der Bundesgesetzgebung.
-
-5. Sektion: Obst-, Gemüse- und Gartenbau
-Art. 44
-Ziel
-Der Kanton arbeitet mit den Berufsverbänden auf eine marktorientierte und
-standortgerechte Produktion des Obst-, Gemüse- und Gartenbaus hin.
-Art. 45
-Mittel
-Der Kanton kann:
-a) Prämien für die Lenkung und Unterstützung gewisser Produktionen gewähren;
-b) Massnahmen unterstützen und fördern, die die Qualitätsproduktion und
-ihre Verwertung begünstigen.
-
-6. Sektion: Rebbau und Weinwirtschaft
-Art. 46
-Ziel
-Der Kanton fördert eine gesunde, rationelle und zur Produktion von Qualitätsweinen geeignete Weinwirtschaft.
-Art. 47
-Rebbaufläche
-1
-Die Rebbaufläche und ihre Ausdehnung sind durch das Bundesrecht geregelt.
-2
-Für die Schaffung von Reben für den persönlichen Gebrauch ausserhalb des
-Rebkatasters benötigen die Personen, die keine Reben besitzen, eine Bewilligung.
-
-910.1
-- 11 3
-
-Ausnahmsweise kann der Kanton an die Erneuerung von Rebbergen Beiträge
-leisten.
-4
-Kanton und Gemeinden führen ein Inventar über die Fläche des Rebgebietes
-und die Rebsorten.
-Art. 48
-Rebsorten
-Der Kanton veröffentlicht eine Liste der zugelassenen Rebsorten. Er kann auf
-dem ganzen Kantonsgebiet oder auf einem Teil desselben Rebsorten oder
-Züchtungen verbieten, die sich nachteilig auf den Ruf des Rebbergs und die
-Walliser Weine auswirken.
-Art. 49
-Pflanzenmaterial
-1
-Die Produktion und der Handel mit Pflanzenmaterial bedürfen der Bewilligung.
-2
-Der Kanton setzt fest:
-a) die Bedingungen für die Erteilung und den Entzug der Bewilligung;
-b) die Anforderungen an die berufliche Ausbildung der Rebzüchter;
-c) die Kontrollnormen.
-3
-Eine Ausnahme wird den Weinbauern gewährt, die für ihre eigenen Bedürfnisse veredeln.
-Art. 50
-Blockierung-Finanzierung
-Bei Absatzschwierigkeiten kann der Kanton:
-a) sich an den vom Bund beschlossenen Finanzsperraktionen beteiligen;
-b) zur Gewährung von Bankkrediten für Weine Blockierungsfinanzierungsaktionen durchführen.
-
-7. Sektion: Pflanzenschutz
-Art. 51
-Aufsicht und Beratung
-Der Kanton übt die Aufsicht über den Gesundheitszustand der Kulturen und
-des Bodens aus. Er berät die Landwirte über die geeigneten Behandlungen.
-Art. 52
-Obligatorische und gemeinschaftliche Bekämpfungsmassnahmen
-1
-Wenn das allgemeine Interesse es verlangt, hat der Kanton die Möglichkeit,
-die Bekämpfung gewisser Schädlinge und Krankheiten anzuordnen.
-2
-Er kann die Kollektiv- oder die Einzelbekämpfung begünstigen, indem er
-sich insbesondere an den Kosten der von ihm vorgeschriebenen Massnahmen
-beteiligt.
-3
-Die betroffenen Gemeinden können zur finanziellen Beteiligung an diesen
-Massnahmen aufgefordert werden.
-
-6. Kapitel: Berufsorganisationen
-Art. 53
-Konsultativorgan
-1
-Die Walliser Landwirtschaftskammer ist das Konsultativorgan des Staatsrates für die Belange der Landwirtschaft. Sie umfasst die Berufsverbände und
-
-910.1
-- 12 die an der Produktion und der Vermarktung von Walliser Landwirtschaftsprodukten Interessierten.
-2
-Ihre Organisation berücksichtigt insbesondere die sprachlichen und strukturellen Eigenheiten jeder Region.
-3
-Der Kanton gewährt ihr eine jährliche Subvention.
-Art. 54
-Übertragene Aufgaben
-1
-Der Kanton kann mittels Vereinbarung gegen Entgelt Aufgaben, die mit der
-Anwendung der Landwirtschaftsgesetzgebung verbunden sind, an die Walliser
-Landwirtschaftskammer delegieren.
-2
-Sie kann diese Aufgaben entweder selber oder, unter ihrer Verantwortung, in
-der Regel durch ihr angeschlossene Organe erfüllen.
-3
-Wenn das Gesamtinteresse es verlangt, kann der Grosse Rat auf dem Dekretsweg die Aufgaben der Absatzförderung an eine durch ihn bezeichnete
-Organisation delegieren.
-Art. 55
-Aufsicht
-Der Staatsrat überwacht die Ausführung der an die Walliser Landwirtschaftskammer übertragenen Aufgaben. Diese erstattet ihm jährlich einen Geschäftsbericht, welcher der Genehmigung unterliegt.
-
-7. Kapitel: Information,
-Absatzförderung
-der Landwirtschaftsprodukte
-
-und
-
-Verwertung
-
-Art. 56
-Information, Absatzförderung und Verwertung
-Der Kanton unterstützt die Informations-, Förderungs- und Verwertungstätigkeiten für Produkte der Walliser Landwirtschaft.
-Art. 57
 Finanzierung
-Diese Tätigkeiten werden finanziert durch:
-a) vom Staat erhobene Abgaben, deren Erhebung an die Walliser Landwirtschaftskammer delegiert werden kann;
-b) eine jährliche auf dem Voranschlagsweg festgesetzte Subvention des Kantons.
-Art. 58
+1
+Im Rahmen des Budgets beteiligt sich der Kanton finanziell oder durch
+Erbringen von anderen Leistungen an allen Massnahmen, die geeignet sind,
+die festgelegten Ziele zu erreichen.
+2
+Er beteiligt sich an den Massnahmen des Bundes, welche eine kantonale
+Gegenleistung erfordern, mindestens zu den minimal vorgeschriebenen
+Anteilen.
+3
+Der Kanton unterstützt auch Massnahmen, die vom Bund nicht unterstützt
+werden.
+Art. 5
+Allgemeine Kompetenzen
+1
+Der Grosse Rat legt die Ziele und die Ausrichtung der kantonalen
+Agrarpolitik fest und beschliesst den jeweiligen Budgetrahmen.
+2
+Der Staatsrat legt die Massnahmen fest, die der Zielumsetzung dienen.
+3
+Er koordiniert die Agrarpolitik mit den übrigen Aktivitäten der öffentlichen
+Hand, insbesondere mit der Regionalpolitik, dem Tourismus und der
+Raumplanung.
+4
+Das für Landwirtschaft zuständige Departement erlässt die erforderlichen
+Vorschriften zur Konkretisierung der agrarpolitischen Massnahmen.
+Insbesondere definiert es:
+a) die Anspruchsberechtigten;
+b) die Bedingungen;
+c) die Unterstützungsbeiträge;
+d) die Berechnungsverfahren;
+e) die Auflagen und Pflichten.
+
+2. Titel:
+
+Organisation
+
+Art. 6
+Staatsrat
+Der Staatsrat übt die Oberaufsicht über den Vollzug der eidgenössischen und
+kantonalen Landwirtschaftsgesetzgebung sowie über die gestützt auf Artikel 5
+Absatz 2 beschlossenen agrarpolitischen Massnahmen aus.
+Art. 7
+Das für Landwirtschaft zuständige Departement
+1
+Das für Landwirtschaft zuständige Departement (nachgenannt: das
+Departement) übt den Vollzug der eidgenössischen und kantonalen
+Landwirtschaftsgesetzgebung aus, unter Vorbehalt der ausdrücklich anderen
+Organen zugeordneten Kompetenzen und der Gesetzgebung über die
+Geschäftsführung und den Finanzhaushalt.
+2
+Es kann seine Befugnisse ganz oder teilweise einer ihm unterstellten
+Organisationseinheit übertragen.
+
+910.1
+-4Art. 8
+
+Das für Lebensmittelkontrolle und Veterinärwesen zuständige
+Departement
+Das für die Lebensmittelkontrolle und Veterinärwesen zuständige
+Departement ist verantwortlich für die Kontrolle landwirtschaftlicher
+Nahrungsmittel sowie für den Handel mit Pflanzenschutz- und Düngemitteln,
+sowie das Veterinärwesen.
+Art. 9
+Kantonale Rekurskommission
+1
+Auf Vorschlag des Staatsrates ernennt der Grosse Rat für jede Amtsperiode
+eine kantonale Rekurskommission für den Bereich Landwirtschaft und
+Landumlegungen.
+2
+Der Staatsrat regelt deren Arbeitsweise und Organisation.
+Art. 10
+Gemeinden
+1
+Die Gemeinden setzen die ihnen durch das vorliegende Gesetz übertragenen
+Aufgaben auf eigene Kosten um. Das Departement kann ihnen jedoch einen
+Beitrag gewähren.
+2
+Das Departement kann ihnen gegen Entschädigung andere Aufgaben
+übertragen.
+3
+Ausser bei dringendem Handlungsbedarf werden sie zu allen Vorhaben und
+Entscheidungen, die ihr Gebiet betreffen, angehört.
+Art. 11
+Walliser Landwirtschaftskammer
+1
+Die Walliser Landwirtschaftskammer ist die Dachorganisation der Branche.
+2
+Insofern der Staatsrat ihre Statuten genehmigt, ist sie das Konsultativorgan
+des Kantons in landwirtschaftlichen Belangen.
+3
+Der Kanton leistet ihr einen jährlichen Beitrag.
+Art. 12
+Branchenorganisationen
+1
+Branchenorganisationen sind repräsentative Organisationen eines
+Agrarzweiges.
+2
+Sie sind berechtigt, in ihrem Tätigkeitsbereich Anträge zu stellen, sofern der
+Staatsrat ihre Statuten genehmigt hat.
+3
+Sie können nach Qualitätsstufen differenzierte Richtpreise herausgeben. Das
+einzelne Unternehmen kann nicht zur Einhaltung der Richtpreise gezwungen
+werden. Für Konsumentenpreise dürfen keine Richtpreise festgelegt werden.
+Art. 13
+Kompetenzübertragung
+1
+Die Walliser Landwirtschaftskammer, die Branchenorganisationen oder
+andere private Organisationen können unter Aufsicht des zuständigen
+Departements am Vollzug der eidgenössischen und kantonalen
+Landwirtschaftsgesetzgebung beteiligt werden.
+2
+Die Delegationsmodalitäten sowie die Aufgaben sind in Form von
+Leistungsaufträgen festgelegt.
+3
+Durch Leistungsaufträge können diese Organe ermächtigt werden, zur
+Deckung der Kosten angemessene Gebühren zu erheben.
+
+910.1
+-5Die mit öffentlichrechtlichen Aufgaben betrauten Organisationen reichen
+jährlich beim zuständigen Departement einen Tätigkeitsbericht ein.
+4
+
+3. Titel:
+
+Qualitäts- und Absatzförderung
+
+Art. 14
+Grundsatz und Finanzierung
+1
+Der Kanton unterstützt Massnahmen zur Qualitätsverbesserung und
+Information sowie die Absatzförderung und Verwertung der Walliser
+Landwirtschaftsprodukte.
+2
+Diese Tätigkeiten werden namentlich durch staatlich erhobene Abgaben
+finanziert.
+Art. 15
 Abgabepflicht
 1
 Abgabepflichtig sind:
-a) die Eigentümer, die mehr als 400 m2 Reben besitzen;
-b) die Einkellerer, die der Bücher- und Kellerkontrolle unterstehen und alle
-übrigen Einkellerer, die Rebgut verarbeiten oder in Wein umwandeln, um
-dieses vollständig oder teilweise in den Handel zu bringen;
-c) die Eigentümer, die mehr als 400 m2 Obst- oder Gemüsekulturen besitzen;
-d) die Spediteure und die Inhaber von Betrieben, die Früchte und Gemüse
-verarbeiten oder in den Handel bringen;
-e) die Produzenten und die Händler von Walliser Käse.
-
-910.1
-- 13 2
-
-Nach Anhören der interessierten Berufsorganisationen kann der Staatsrat
-andere Produktionszweige nach den gleichen Grundsätzen der Abgabepflicht
-unterwerfen.
+a) die Eigentümer von Reben;
+b) die Einkellerer die zur ganzen oder teilweisen Vermarktung die
+Traubenernte verarbeiten oder vinifizieren;
+c) die Eigentümer von Obst- und Gemüsekulturen;
+d) die Spediteure und Unternehmer, die Obst und Gemüse vermarkten oder
+verarbeiten;
+e) die Produzenten und Händler von Walliser Käse.
+2
+Abgaben unter zehn Franken werden nicht erhoben. Der Staatsrat sieht in
+gewissen Agrarzweigen eine Abgabebefreiung für den Eigenverbrauch vor.
 3
-Wer seine eigene Ernte in den Handel bringt oder verarbeitet, muss die Abgaben sowohl für die Produktion als auch für den Handel entrichten. Das gleiche gilt für den, der seine Ernte einem ausserhalb des Kantons ansässigen
-Käufer liefert.
-Art. 59
+Nach Anhörung der interessierten Branchenorganisationen kann der Staatsrat
+andere Agrarzweige nach den gleichen Grundsätzen der Abgabepflicht
+unterwerfen.
+4
+Wer seine eigene Ernte vermarktet oder verarbeitet, muss Abgaben für die
+Produktion und für die Vermarktung entrichten. Gleiches gilt für denjenigen,
+der seine Ernte einem ausserhalb des Kantons ansässigen Käufer liefert.
+5
+Für die Abgaben ist der Stand des Eigentums am 31. Dezember massgebend.
+Art. 16
 Abgaben
 1
-Der Staatsrat setzt den Betrag der Abgaben nach Anhören der Walliser
-Landwirtschaftskammer fest.
+Der Staatsrat legt den Betrag der Abgaben nach Anhörung der Walliser
+Landwirtschaftskammer, der Branchenorganisationen oder - in deren
+Ermangelung - der repräsentativen Organisationen fest.
 2
-Die Abgaben belaufen sich:
-1. für die Produktion auf:
-1.1. 1,5 Rappen bis 2 Rappen pro Quadratmeter Reben;
-1.2. 2 Rappen bis 3 Rappen pro Quadratmeter Obst- oder Gemüsekulturen;
-1.3. 15 Rappen bis 30 Rappen pro Kilo in den Handel gebrachten Käse;
-2. für den Handel auf:
-2.1. 1,5 Rappen bis 2 Rappen pro Kilo eingekellertes Traubengut;
-2.2. 0,8 Rappen bis 1 Rappen pro Kilo in den Handel gebrachtes oder verarbeitetes Obst und Gemüse;
-2.3. 15 Rappen bis 30 Rappen pro in den Handel gebrachtes Kilo Käse.
+Die Abgaben können variieren:
+1. für die Produktion:
+1.1. von 1,5 bis 5 Rappen pro Quadratmeter Reben;
+1.2. von 2 bis 3 Rappen pro Quadratmeter Obst- und Gemüsekultur;
+1.2. von 15 bis 30 Rappen pro Kilo produzierten Käse;
+2. für den Handel:
+2.1. von 1,5 bis 5 Rappen pro Kilo eingekellerte Weinernte;
+2.2. von 0,8 bis 1 Rappen pro Kilo vermarktetes oder verarbeitetes Obst
+und Gemüse;
+2.3. von 15 bis 30 Rappen Kilo vermarkteter Käse.
 3
-Für die gemäss Artikel 58, Absatz 2, neu der Abgabepflicht unterstellten
-Produzenten wird diese nach den gleichen Kriterien auf die Produktion und
-den Handel erhoben. Sie übersteigt im gesamten nicht 4 Prozent des Handelspreises.
-4
-Der Höchstbetrag der Abgabe kann indexiert werden, sofern der Lebenskostenindex sich um 10 Prozent verändert.
-5
-Die Ansätze sind so festzusetzen, dass im Durchschnitt der Jahre ein Gleichgewicht zwischen den Beiträgen von Produktion und Handel erreicht wird.
-Art. 60
-Erhebung
-1
-Die Abgaben werden mittels einer Veranlagungsverfügung im Jahr, das dem
-Erntejahr folgt, erhoben.
-2
-Gegen diese einem Entscheid gleichgestellte Veranlagungsverfügung kann
-innert 30 Tagen bei der Veranlagungsbehörde Einsprache erhoben werden.
-3
-Der Einspracheentscheid kann mittels Beschwerde innert 30 Tagen bei einer
-vom Staatsrat ernannten paritätischen Kommission angefochten werden. Der
-Kommissionsentscheid unterliegt der Beschwerde an das Kantonsgericht.
-4
-Bei Grundstücken im Gesamteigentum können die Abgaben bei einem der
-Gesamteigentümer erhoben werden.
-Art. 61
-Auskunftspflicht
-Eigentümer, Bewirtschafter, Spediteure, Händler sowie die betroffenen
-Dienststellen der Gemeinden und des Staates sind verpflichtet, die notwendigen Angaben zu liefern für:
-a) die Berechnung und Erhebung der Abgaben;
+Für die gemäss Artikel 15 Absatz 2 neu der Abgabepflicht unterstellten
+Produzenten werden die Abgaben für Produktion und Vermarktung nach
+demselben Prinzip erhoben. Sie betragen insgesamt höchstens vier Prozent des
 
 910.1
-- 14 b) den Vollzug der Aufgaben im Bereich der Information, Absatzförderung
-und Verwertung namentlich im Hinblick auf die Erntevorhersagen und die
-periodischen Inventare.
-Art. 62
-Einschätzung von Amtes wegen
-Der Abgabepflichtige, der sich weigert, die für die Veranlagung erforderlichen Unterlagen einzureichen, oder falsche Angaben macht, wird von Amtes
-wegen eingeschätzt.
-Art. 63
+-6Marktpreises
+Art. 17
+Erhebung
+1
+Die Abgabe wird innert zwölf Monaten nach der Produktion anhand eines
+Verzeichnisses erhoben.
+2
+Bei Grundstücken in gemeinschaftlichem Eigentum kann die Abgabe bei
+einem der Eigentümer erhoben werden.
+3
+Bei Miteigentum wird die Abgabe anteilmässig aufgeteilt.
+4
+Die
+Gebührenerhebung,
+die
+Entscheide
+und
+die
+definitiven
+Veranlagungsverfügungen der Vollzugsbehörden gelten als vollstreckbare
+Urteile im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs.
+Art. 18
+Auskunftspflicht
+1
+Eigentümer, Bewirtschafter, Spediteure, Händler sowie die betroffenen
+Dienststellen der Gemeinden und des Staates sind gehalten, die notwendigen
+Angaben zu liefern für:
+a) die Berechnung und Erhebung der Abgaben;
+b) den Vollzug der Aufgaben im Bereich Information, Absatzförderung und
+Verwertung, insbesondere zur Erstellung von Ernteschätzungen und
+periodischen Bestandesaufnahmen.
+2
+Der Abgabepflichtige, der die erforderlichen Taxierungsunterlagen nicht
+einreicht oder falsche Angaben macht, wird von Amtes wegen veranlagt.
+Art. 19
 Verwendung der Abgaben
 1
 Die Abgaben gehen vollumfänglich an die Walliser Landwirtschaftskammer,
-die sie für die Information, Absatzförderung und Verwertung im Verhältnis
-zum finanziellen Beitrag jedes Produktionszweiges verwendet.
+die sie für Information, Absatzförderung und Verwertung im Verhältnis der
+von den einzelnen Agrarzweigen abgelieferten Abgaben einsetzt.
 2
-Die Walliser Landwirtschaftskammer verwendet den wesentlichen Teil der
-Abgaben für die direkte Absatzförderung.
+Die Mittel werden zur Hauptsache für die Absatzförderung eingesetzt.
 3
-Sie entschädigt die betroffenen Organisationen entsprechend den Aufgaben,
-welche diesen in bezug auf die Information, Absatzförderung und Verwertung
-delegiert werden.
-Art. 64
+Sie entschädigt die beteiligten Organisationen im Verhältnis zu den ihnen im
+Bereich Information, Absatzförderung und Verwertung übertragenen
+Aufgaben.
+Art. 20
 Eidgenössische Abgaben
-Wenn eidgenössische Abgaben erhoben werden, die ähnliche Ziele verfolgen
-und auf die gleichen Produkte erhoben werden, kann der Kanton die kantonalen Abgaben anpassen oder aufheben.
+Werden auf Bundesebene auf den gleichen Produkten Abgaben mit ähnlicher
+Zielsetzung erhoben, kann der Staatsrat die kantonalen Abgaben anpassen
+oder aufheben.
 
-8. Kapitel: Soziale Fragen
-Art. 65
-Arbeitsverträge
-Der Staatsrat fördert den Abschluss von Gesamtarbeitsverträgen, und bei Fehlen derselben stellt er gemäss Obligationenrecht einen Normalarbeitsvertrag
-für die in der Landwirtschaft tätigen Angestellten auf. Er wacht über die
-Gleichheit der Löhne für Frauen und Männer.
-Art. 66
-Versicherungspflicht
-Auf die landwirtschaftlichen Betriebe ist die Bundesgesetzgebung über die
-Unfallversicherung anwendbar.
-Art. 67
-Betriebshelferdienst
-Der Kanton kann die Schaffung von Betriebshelferdiensten durch die Berufsorganisationen fördern, indem er eine finanzielle Unterstützung gewährt.
+4. Titel:
 
-9. Kapitel: Die Ländliche Wirtschaftsordnung
-Art. 68
-Ziel
-Die ländliche Wirtschaftsordnung bezweckt eine harmonische Entwicklung
-der Landwirtschaft und ihre Integration in die Gesamtheit der sozioökonomischen Tätigkeiten, die es der bäuerlichen Bevölkerung ermöglichen
-sollen, ihre wirtschaftlichen, sozialen und ökologischen Aufgaben zu erfüllen.
+Reb- und Weinbau
+
+1. Kapitel:
+
+Allgemeine Bestimmungen
+
+Art. 21
+Rebbaukataster
+1
+Der kantonale Rebbaukataster umfasst die Gesamtheit der mit Reben
+bepflanzten Parzellen.
+2
+Er besteht aus den Katasterplänen und dem Rebbergregister.
 
 910.1
-- 15 Art. 69
-Zu- und Nebenerwerb
+-7Art. 22
+Katasterplan
 1
-Um die Erhaltung der Landwirtschaft namentlich im Berggebiet sicherzustellen, fördert der Kanton den Zu- und Nebenerwerb.
+Jede Gemeinde erstellt in Zusammenarbeit mit dem Departement einen Plan
+seines Rebbaukatasters.
 2
-Er trägt bei zur:
-a) landwirtschaftlichen Ausbildung von Personen, die eine landwirtschaftliche Nebenbeschäftigung ausüben;
-b) Ergänzungsausbildung von Landwirten, die eine Nebenbeschäftigung in
-einem anderen Sektor, wie in der Forstwirtschaft, dem Handwerk, dem
-Fremdenverkehr und der Kleinindustrie, ausüben möchten.
+Der Plan unterscheidet das Weingebiet, bestehend aus der Gesamtheit der zur
+Weinproduktion geeigneten Parzellen und die mit Reben bepflanzten
+Parzellen ausserhalb des Weingebietes.
 3
-Er fördert den landwirtschaftlichen Zuerwerb.
-Art. 70
-Landwirtschaft und Tourismus
+Der Staatsrat legt das Genehmigungsverfahren fest und homologiert die
+Pläne.
+Art. 23
+Rebbergregister
 1
-Der Kanton fördert die Zusammenarbeit zwischen der Landwirtschaft und
-dem Tourismus und unterstützt die Organisationen, die diese fördern.
+Das Rebbergregister beschreibt sämtliche Parzellen des Rebbaukatasters.
 2
-Er kann den Landwirten im Haupt- oder Nebenerwerb zinslose oder mit einem reduzierten Zins belastete Darlehen auf eine Dauer von höchstens zehn
-Jahren für den Bau und den Umbau von bestehenden Gebäuden gewähren, um
-darin eine nichtlandwirtschaftliche, aber doch dem Betrieb nahestehende Tätigkeit auszuüben, wie die handwerkliche Verarbeitung von Rohstoffen, die
-aus der Gegend stammen, die Beherbergung und Verpflegung von Touristen.
-Art. 71
-Bäuerliches Kulturgut
-Der Kanton fördert die Tätigkeiten zur Erhaltung des bäuerlichen Kulturgutes.
-Er führt ein Inventar der schützenswerten Ortschaften, Gebäude und kulturtechnischen Anlagen.
+Der Staatsrat legt den Inhalt sowie die Grundsätze der Registerführung fest.
+Art. 24
+Bewilligung und Anmeldung
+1
+Wer Reben neu anpflanzt, braucht eine Bewilligung.
+2
+Erneuerungen von Kulturen müssen zwingend gemeldet werden.
+3
+Der Staatsrat legt das Verfahren fest.
+Art. 25
+Bedingungen
+1
+Das Anpflanzen von Reben, die zur Weinbereitung bestimmt sind, kann nur
+im Weingebiet und das Anpflanzen von Reben, die zur
+Tafeltraubenproduktion bestimmt sind, nur ausserhalb dieses Gebietes
+bewilligt werden.
+2
+Der Staatsrat kann spezifische Regeln für gewisse Tafeltraubensorten
+vorsehen.
+Art. 26
+Rebsorten und Rebunterlagen
+1
+Der Staatsrat bestimmt die Rebsorten und Rebunterlagen, deren Anpflanzung
+im Wallis erlaubt ist.
+2
+Andere Rebsorten und Rebunterlagen können nur zu vertraglich vereinbarten
+Versuchszwecken bewilligt werden. Der Inhalt der Verträge wird vom
+Departement bestimmt.
+3
+Diese Rebsorten haben keinen Anspruch auf die kontrollierte
+Ursprungsbezeichnung und dürfen nicht mit solchen Weinen vermischt
+werden.
+Art. 27
+Anpflanzungsvorschriften
+1
+Die Standortgemeinden können einen von
+Ausrichtungsplan vorschreiben.
+2
+Der Staatsrat kann weitere Vorschriften erlassen.
 
-10. Kapitel: Verschiedene Bestimmungen
+ihnen
+
+ausgearbeiteten
+
+Art. 28
+Rolle der Gemeinden
+1
+Die Gemeinden informieren das Departement über sämtliche Veränderungen
+der Rebparzellen.
+
+910.1
+-8Sie sind verpflichtet, die Einhaltung der Bestimmungen dieses Kapitels zu
+überwachen und dem Departement allfällige Verstösse zu melden.
+2
+
+2. Kapitel:
+
+Rebbausektoren
+
+Art. 29
+Ziel, Begriff und Genehmigung
+1
+Um die Eignung der Rebsorten bezüglich Bodenbeschaffenheit und Klima
+sicherzustellen, bezeichnen die Gemeinden in Zusammenarbeit mit dem
+Departement für ihre Weingebiete Rebbausektoren.
+2
+Gestützt auf die vom Departement festgelegten Kriterien unterscheiden sie
+für ihre Sektoren angepasste, erlaubte, ungeeignete und verbotene Rebsorten.
+3
+Die Sektoren werden mindestens einmal alle zehn Jahre überprüft.
+4
+Der Staatsrat legt das Bewilligungsverfahren der Rebsortenzonen fest und
+homologiert diese.
+Art. 30
+Tragweite
+1
+Weinernten, die aus Rebsorten stammen, welche nach Inkrafttreten des
+vorliegenden Gesetzes in Sektoren angepflanzt wurden, in welchen sie als
+verboten angesehen sind, haben keinen Anspruch auf die
+Ursprungsbezeichnung ''AOC Wallis''.
+2
+Der Staatsrat kann die Verwendung der Ursprungsbezeichnung «AOC
+Wallis» für Weinernten aus Rebsorten verbieten, sofern diese nach
+Inkrafttreten des vorliegenden Gesetzes in Sektoren angepflanzt werden, in
+denen sie als ungeeignet erachtet werden.
+
+3. Kapitel:
+
+Anforderungen an die Reben, die Weinernte und die
+Weine
+
+Art. 31
+Qualitative und quantitative Anforderungen
+1
+Der Staatsrat legt nach Anhörung der zuständigen Branchenorganisation die
+qualitativen und quantitativen Anforderungen an die Weinernte fest.
+2
+Insbesondere bestimmt er die Mindestzuckergehalte und die Ertragsgrenze
+der Produktion.
+3
+In Jahren mit aussergewöhnlichen klimatischen Bedingungen kann das
+Departement zu Beginn der Ernte eine Herabsetzung der natürlichen
+Mindestzuckergehalte verfügen oder andere zweckdienliche Massnahmen zur
+Gewährleistung der Weinqualität ergreifen.
+4
+Der Staatsrat kann die Zuständigkeit, die Ertragsgrenzen der Weine mit
+kontrollierter Ursprungsbezeichnung ''AOC Wallis'' um maximal 0,2 kg/m2
+Trauben oder 0,16 l/m2 Most zu senken und bei der Kategorie II um maximal
+0,3 kg/m2 Trauben oder um 0,24 l/m2 Most zu erhöhen oder zu senken, der
+Branchenorganisation übertragen.
+Art. 32
+Ursprungsregeln
+1
+Der Staatsrat legt nach Anhörung der zuständigen Branchenorganisation die
+Ursprungsregeln der Weinernte und der Weine fest, die insbesondere
+vorsehen, dass Weine mit kontrollierter Ursprungsbezeichnung «AOC Wallis»
+
+910.1
+-9oder Walliser Herkunftsbezeichnung von Trauben stammen, die im Wallis
+geerntet, gewogen, geprüft und zu Wein verarbeitet wurden.
+2
+Er kann zu gegebener Zeit für Weine mit kontrollierter
+Ursprungsbezeichnung «AOC Wallis» oder Walliser Herkunftsbezeichnung
+die Verpflichtung zur Abfüllung im Wallis vorschreiben.
+3
+Er kann von diesen Grundsätzen abweichen und entsprechende Bedingungen
+festlegen.
+Art. 33
+Traditionelle Benennung und spezifische Bezeichnungen
+1
+Der Staatsrat erstellt eine Liste der traditionellen Walliser Benennungen und
+legt die Verwendungs- und Schutzvorschriften fest.
+2
+Diese Benennungen sind gegen jeglichen widerrechtlichen Gebrauch,
+Nachahmung, Evokation oder Übersetzung geschützt, selbst in Verbindung
+mit Ausdrücken wie « Art », « Typ », « Nachahmung », « Methode » oder
+analogen Ausdrücken.
+3
+Der Staatsrat kann die Verwendung spezifischer Bezeichnungen
+reglementieren.
+Art. 34
+Andere Vorschriften
+1
+Der Staatsrat erlässt Vorschriften bezüglich Bewirtschaftung des Weinbergs,
+Herstellung, Bezeichnung und Etikettieren des Weines.
+2
+Er ergreift alle Massnahmen, die der Verbesserung der Weinqualität und der
+Glaubwürdigkeit der kontrollierten Ursprungsbezeichnung ''AOC Wallis''
+dienen.
+
+4. Kapitel:
+
+Kontrollen
+
+Art. 35
+Selbstkontrollen
+1
+Jeden Sommer prüft der Einkellerer gemeinsam mit seinen Lieferanten die
+Produktionsbedingungen der Weinernte.
+2
+Jede Weinernte wird durch den Einkellerer und seine Lieferanten bezüglich
+Qualität und Menge kontrolliert.
+3
+Vor dem Vertrieb kontrolliert der Einkellerer die organoleptische Qualität
+seiner Weine.
+Art. 36
+Kontrollen
+Der Staatsrat kann die Kontrolle der Reifeentwicklung der Trauben, der
+Ernteschätzungen, die Rebbergkontrolle, die qualitative und quantitative
+Kontrolle der Weinernte, die organoleptische Kontrolle, die Keller- und
+Vermarktungskontrolle einführen.
+Art. 37
+Rebbergkontrolle
+1
+Die Rebbergkontrolle dient der Einhaltung der qualitativen und quantitativen
+Anforderungen.
+2
+Sie betrifft namentlich den Gesundheitszustand, die Pflege und die
+Auslastung des Rebbergs.
+
+910.1
+3
+
+- 10 Werden diese Anforderungen nicht erfüllt, wird die Weinernte deklassiert.
+
+Art. 38
+Qualitative und quantitative Kontrolle der Weinernte
+1
+Die Kontrolle umfasst die Einhaltung der festgelegten Anforderungen.
+2
+Sie umfasst alle Weinernten, die zur Vermarktung bestimmt sind.
+3
+Werden die Anforderungen nicht erfüllt, wird die Weinernte deklassiert.
+Art. 39
+Organoleptische Kontrolle
+1
+Die Kontrolle umfasst die Qualität und Echtheit der Walliser Weine mit
+kontrollierter Ursprungsbezeichnung ''AOC Wallis''.
+2
+Erfüllt ein Wein die vorgeschriebenen Qualitätsanforderungen nicht, ergeht
+ein Deklassierungsentscheid. Dieser Wein darf nicht unter der kontrollierten
+Ursprungsbezeichnung ''AOC Wallis'' vermarktet werden.
+3
+Eine Beschwerde gegen den Einspracheentscheid hat keine aufschiebende
+Wirkung.
+Art. 40
+Zuständigkeit
+1
+Der Staatsrat reglementiert die errichteten Kontrollen.
+2
+Er achtet auf deren Ausführung und auf die Durchführung der erlassenen
+Entscheide.
+3
+Der Staatsrat und das Departement können ihre Befugnisse ganz oder
+teilweise der repräsentativen Branchenorganisation übertragen. Diese kann
+Ad-hoc-Kommissionen ernennen.
+4
+Die übertragenen Kontrollen bilden Gegenstand von Reglementen, die
+homologiert werden müssen.
+
+5. Kapitel:
+
+Bezeichnung Grand Cru
+
+Art. 41
+Allgemeine Bestimmungen
+1
+Ein Wein mit der Bezeichnung Grand Cru ist ein Wein mit kontrollierter
+Ursprungsbezeichnung ''AOC Wallis'' von höherer Qualität, der die typischen
+Eigenschaften seines Terroirs und die Eigenart der heimischen und
+traditionellen Walliser Rebsorten hervorhebt.
+2
+Ein Terroir ist ein begrenzter Weinbergperimeter, dessen bodenklimatische
+Eigenschaften die Herstellung eines ursprünglichen, ausgeprägten Weins
+ermöglichen, der sich von Weinen anderer Herkunft unterscheidet.
+Art. 42
+Reglement
+1
+Die Anforderungen an Weine mit der Bezeichnung Grand Cru müssen in
+einem Gemeindereglement oder in einem Reglement einer aus der Sicht des
+Departements repräsentativen Organisation festgehalten werden. Dieses
+bedarf der Zustimmung des gesetzgebenden Gemeindeorgans.
+2
+Der Staatsrat legt den Inhalt und das Genehmigungsverfahren des
+Reglements fest und homologiert dieses.
+3
+Mehrere Gemeinden können ein gemeinsames Reglement erlassen, sofern sie
+über einheitliche bodenklimatische Voraussetzungen verfügen.
+
+910.1
+4
+
+- 11 Es kann nur ein Reglement pro Gemeinde oder Gemeindeverband geben.
+
+Art. 43
+Rebsorten
+1
+Der Staatsrat bestimmt, welchen Rebsorten die Bezeichnung Grand Cru
+zukommt.
+2
+Das Reglement bezeichnet maximal vier Rebsorten, respektive vier Weine,
+die die Bezeichnung Grand Cru verwenden dürfen.
+3
+Es bezeichnet ein oder mehrere Gebiete, in denen die entsprechenden
+Rebsorten als besonders geeignet angesehen werden.
+4
+Eine besonders geeignete Rebsorte ist eine Rebsorte, welche den Beweis,
+sich vollkommen den lokalen bodenklimatischen Bedingungen angepasst zu
+haben, erbracht hat und welche die Herstellung eines besonderen, typischen
+und sich von anderen Herkunftsgebieten unterscheidenden Weins ermöglicht.
+Art. 44
+Anforderungen
+1
+Der Staatsrat legt namentlich die natürlichen Mindestzuckergehalte, die
+Ertragsgrenzen, die Anbauverfahren, die Weinbereitungsregeln, die
+Benennungen, die Etikettierungs- und Vermarktungsvorschriften sowie die
+Kontrollvorschriften fest.
+2
+Die Verwendung der Bezeichnung Grand Cru ist für Weine verboten, die den
+homologierten Reglementen nicht entsprechen.
+3
+Nur die Gemeinden, deren bestehende Rebbausektoren nachgeprüft,
+verfeinert und homologiert wurden, dürfen aus der Bezeichnung Grand Cru
+Nutzen ziehen.
+
+5. Titel:
+
+Aufsicht, Kulturpflege und Schutzperimeter
+
+Art. 45
+Kantonale Bekämpfungsmassnahmen
+Das Departement kann durch einen im Amtsblatt veröffentlichten Entscheid
+die obligatorische Bekämpfung auf Organismen ausweiten, die nicht auf der
+eidgenössischen Liste aufgeführt sind.
+Art. 46
+Immissionen, Parasiten und Krankheiten
+1
+Jeder Bewirtschafter, und bei Fehlen desselben der Eigentümer, ist gehalten,
+innert nützlicher Zeit die geeigneten Behandlungen gegen Parasiten
+vorzunehmen und die notwendigen Massnahmen zur Zerstörung von
+schädlichen Gewächsen, die eine gesundheitliche Gefahr für die
+Nachbarparzellen darstellen, zu ergreifen.
+2
+Mit Einverständnis des Departements und wenn das allgemeine Interesse
+dies
+erfordert,
+kann
+die
+Gemeinde
+durch
+Reglement
+eine
+Bekämpfungsmethode vorschreiben.
+3
+Werden Massnahmen vom Kanton finanziell unterstützt, haben sich die
+betroffenen Gemeinden maximal bis zur Höhe des kantonalen Beitrages zu
+beteiligen.
+
+910.1
+- 12 Art. 47
+Rückverfolgbarkeit von Pflanzen und Gewächsen
+Jegliches Anpflanzen von importierten Reb- und Baumgewächsen muss
+spätestens bis am 30. Juni nach Anpflanzung dem Departement gemeldet
+werden.
+Art. 48
+Brachland und vernachlässigter Boden
+1
+Das Departement ergreift geeignete Massnahmen, wenn eine brachliegende
+oder vernachlässigte Parzelle eine Gefahr darstellen oder der Nachbarschaft
+Schaden zufügen kann.
+2
+Falls es im öffentlichen Interesse liegt, kann jeder Bewirtschafter das
+Departement um eine Bewilligung ersuchen, dieses Land kostenlos zu
+bewirtschaften.
+3
+Die Bewilligung wird für eine Dauer von maximal drei Jahren erteilt.
+4
+Ohne Kündigung durch den Eigentümer oder Bewirtschafter sechs Monate
+vor Verfall wird die Duldungspflicht jeweils für weitere drei Jahre verlängert.
+Art. 49
+Schutzperimeter
+1
+Die Abgrenzung von Schutzzonen und Nutzungseinschränkungen sind im
+eidgenössischen und kantonalen Recht geregelt.
+2
+Das Departement kann besondere Schutzperimeter ausscheiden und die
+entsprechenden Vorschriften erlassen.
+Art. 50
+Anbringen eines Banns
+Die Gemeinden können durch einen im Amtsblatt veröffentlichten Entscheid
+gewisse Teile ihres Gebietes für eine bestimmte Dauer unter Bann stellen.
+
+6. Titel:
+
+Strukturverbesserungen
+
+1. Kapitel:
+
+Allgemeine Bestimmungen
+
+Art. 51
+Definitionen
+Unter Strukturverbesserungen versteht man namentlich:
+a) Bodenverbesserungen, nämlich Werke und Anlagen im Bereich des
+ländlichen Tiefbaus, die Neuordnung des Grundeigentums und der
+Pachtverhältnisse und die Verbesserung der Produktionsbedingungen;
+b) den Bau und die Sanierung von landwirtschaftlichen Gebäuden,
+Alpsanierungen und Verbesserungen der Lebensbedingungen der
+ländlichen Bevölkerung;
+c) die periodische Instandsetzung und technische Anpassung der
+Strukturverbesserungswerke, der landwirtschaftlichen Bauten und der
+Alpinfrastrukturen;
+d) regionale Entwicklungsprojekte, die Förderung von einheimischen und
+regionalen Produkten und sämtliche Strukturverbesserungen im ländlichen
+Raum;
+e) Gebäude und Einrichtungen für die Lagerung, Verwertung, Verarbeitung
+und Verpackung landwirtschaftlicher Erzeugnisse;
+f) der Erhalt und die Verbesserung traditioneller Strukturen wie Suonen,
+Trockenmauern und alpwirtschaftliche Gebäude.
+
+910.1
+- 13 Art. 52
+Rechtsform des Unternehmens
+1
+Die Strukturverbesserungen können ausgeführt werden von:
+a) Strukturverbesserungsgenossenschaften;
+b) Körperschaften des öffentlichen Rechts;
+c) Privaten.
+2
+Das Departement kann die Verfahren im Fall von Bodenverbesserungen
+leiten, die nicht ausschliesslich die Landwirtschaft betreffen, wie
+Landumlegungen in Verbindung mit Grossprojekten.
+Art. 53
+Öffentliche Auflage
+1
+Nach Prüfung durch das Departement legt der Bauherr oder der Initiant alle
+wichtigen Bauphasen, die das Departement festlegt, sowie jede nachträgliche
+Änderung öffentlich auf.
+2
+Wurde der Beschluss von einer übergeordneten Behörde erlassen, ist das
+Departement befugt, geringe Änderungen zu verordnen.
+3
+Projekte
+für
+periodische
+Instandsetzungen
+und
+dringende
+Wiederherstellungen infolge Zerstörung durch Naturereignisse oder höhere
+Gewalt werden nicht öffentlich aufgelegt.
+Art. 54
+Genehmigung
+1
+Die für die Gewährung von Investitionshilfen zuständige Behörde erteilt alle
+erforderlichen Genehmigungen zur Ausführung der mit Beiträgen
+unterstützten Werke.
+2
+Vorbehalten bleiben Spezialbewilligungen, namentlich in den Bereichen
+Wald, Fischerei, Strassen, Umwelt und Gewässerschutz.
+3
+Der Staatsrat bestimmt die von den zuständigen Stellen zu treffenden
+Entscheide und integriert diese in einen Globalentscheid.
+4
+Die zuständige Behörde wendet sinngemäss die entsprechenden
+Gesetzgebungen an, insbesondere die Baugesetzgebung in Bezug auf die
+Baubewilligungen.
+Art. 55
+Gebührenbefreiung
+Alle Geschäfte, die zur Ausführung der mit Investitionshilfen unterstützten
+Strukturverbesserungen erforderlich sind, werden von Handänderungssteuern
+und sonstigen Gebühren befreit.
+Art. 56
+Departement
+Das Departement berät den Bauherrn, leitet die Verfahren zur
+Projektgenehmigung und Gewährung von Investitionshilfen und übt die
+Oberaufsicht über die Ausführung und den Unterhalt der unterstützten Werke
+aus.
+Art. 57
+Grundbuchanmerkung
+1
+Eine Grundbuchanmerkung wird für sämtliche durch Beiträge unterstützte
+Werke verlangt.
+2
+Die Anmerkung verbleibt während 20 Jahren ab der Schlusszahlung des
+Beitrags im Grundbuch aufgeführt. Im Falle einer Landumlegung verbleibt die
+
+910.1
+- 14 Anmerkung für unbegrenzte Zeit, auf Grund des Verbots der Zerstückelung
+gemäss Artikel 87 nachstehend.
+3
+Das Departement kann bei der obligatorischen Anmerkungspflicht
+Ausnahmen vorsehen.
+Art. 58
+Anschluss weiterer Bauwerke
+1
+Eigentümer von Grundstücken, Bauwerken oder Anlagen, die mit Beiträgen
+unterstützt worden sind, haben den Anschluss weiterer Bauwerke zu dulden,
+wenn dieser aufgrund der natürlichen und technischen Verhältnisse
+zweckmässig ist.
+2
+Das Departement entscheidet über den Anschluss und setzt nötigenfalls eine
+angemessene Vergütung fest.
+Art. 59
+Pläne
+1
+Der Staatsrat bestimmt Inhalt und Tragweite eines Entwicklungsplanes für
+den ländlichen Raum und eines Alpbewirtschaftungsplanes.
+2
+Erachtet das Departement die Ausarbeitung eines solchen Planes als
+erforderlich, kann es eine Gemeinde dazu verpflichten.
+3
+Ein Entwicklungsplan für den ländlichen Raum rechtfertigt sich namentlich:
+a) wenn eine ungeeignete Bodenbewirtschaftung festgestellt wird;
+b) wenn ein offenkundiger Koordinierungsbedarf festgestellt wird;
+c) wenn
+der
+landwirtschaftlichen
+Nutzung
+durch
+aufwändige
+Infrastrukturprojekte beträchtliche Teile des fruchtbaren Bodens entzogen
+werden.
+4
+Ein Alpbewirtschaftungsplan rechtfertigt sich namentlich:
+a) wenn dies für eine gute Alpbewirtschaftung erforderlich ist;
+b) wenn der Alpbetrieb oder Infrastrukturprojekte die Wasserqualität der
+Trinkwasserversorgung beeinträchtigen;
+c) wenn ein offenkundiger Koordinierungsbedarf, insbesondere bei der
+Bestimmung von Natur- und Landschaftsschutzzonen, festgestellt wird.
+5
+Die Gewährung von Kantonsbeiträgen kann von der Ausarbeitung eines
+solchen Planes abhängig gemacht werden.
+
+2. Kapitel:
+
+Bodenverbesserungen
+
+Art. 60
+Initiative und Vorstudie
+1
+Die Initiative für eine freiwillige Bodenverbesserung steht jedem
+Eigentümer, jeder Gemeinde und dem Kanton offen.
+2
+Der Initiant reicht einen formellen Antrag beim Departement ein, welches
+ihm die Ausarbeitung einer Vorstudie in Bezug auf:
+a) die technische und wirtschaftliche Machbarkeit;
+b) die Festlegung des Perimeters des Werkes bewilligt oder verweigert.
+Art. 61
+Perimeter
+1
+Der Perimeter umfasst alle Grundstücke, die geeignet sind aus den geplanten
+Bauwerken einen Vorteil zu ziehen.
+
+910.1
+- 15 Bauzonen und Waldgebiete gehören nicht zum Perimeter, ausser wenn das
+Vorhaben dies erfordert.
+2
+
+Art. 62
+Genehmigung des Perimeters
+1
+Der vom Projektverfasser vorgeschlagene Perimeter muss vom Departement
+genehmigt werden. Dieses kann Änderungen oder Anpassungen verlangen.
+2
+Die Vorstudie und der Perimeter des vom Departement genehmigten Werkes
+werden während 30 Tagen öffentlich aufgelegt.
+3
+Der Perimeter wird erst nach Erledigung aller Einsprachen endgültig.
+Art. 63
+Obligatorische Bodenverbesserungen
+1
+Wenn es das öffentliche Interesse verlangt, kann der Staatsrat eine
+obligatorische Bodenverbesserung beschliessen.
+2
+Die Ausführung wird entweder einer Bodenverbesserungsgenossenschaft,
+deren Gründung von Amtes wegen angeordnet werden kann, oder einer
+Körperschaft des öffentlichen Rechts übertragen.
+Art. 64
+Landumlegung
+1
+Eine Landumlegung besteht im Zusammenschluss von Grundstücken eines
+bestimmten Gebietes und deren Aufteilung unter den beteiligten Eigentümern
+um eine geeignete Nutzung und eine bessere Bodenbewirtschaftung zu
+gewährleisten.
+2
+Die Durchführung einer Gesamtmelioration umschliesst ebenfalls weitere im
+allgemeinen Interesse erforderliche Verbesserungen, namentlich den Bau oder
+die Verbesserung der Wegnetze, der Be- und Entwässerungsanlagen, sowie
+weitere Vorhaben, die im Interesse des Umweltschutzes im weitesten Sinne
+liegen und Naturgefahren vorbeugen.
+3
+Landumlegungen können nur von einer Bodenverbesserungsgenossenschaft
+durchgeführt werden.
+Art. 65
+Landumlegung nach Vereinbarung
+1
+Mehrere Grundeigentümer können schriftlich eine Landumlegung
+vereinbaren. Der Staatsrat legt das Verfahren fest.
+2
+In komplexen Fällen kann das Departement die öffentliche Beurkundung
+verlangen.
+Art. 66
+Eigentumsbeschränkung bei Landumlegung
+Eigentumsbeschränkungen werden, im Rahmen der Landumlegungen, nach
+folgenden Grundsätzen behandelt:
+a) die für die Durchführung einer Gesamtmelioration erforderlichen Flächen
+werden in Form des entschädigungslosen prozentualen Abzuges auf den
+Wert der in das Unternehmen einbezogenen Grundstücke erworben. Für
+bedeutende Arbeiten, die im öffentlichen Interesse liegen, entspricht die
+Entschädigung dem Verkehrswert;
+b) die Ansprüche, welche nicht 20 Prozent des Durchschnittsanspruches
+erreichen, können von der Verkehrswertentschädigung ausgeschlossen
+werden;
+
+910.1
+- 16 c) können einem Eigentümer bei der Neuzuteilung seine abgetretenen
+Flächen und Werte nicht ersetzt werden, so werden Mehr- oder
+Minderzuteilungen zum Verkehrswert abgerechnet;
+d) die Dienstbarkeiten sind aufzuheben, den neuen Gegebenheiten
+entsprechend anzupassen oder neu zu begründen. Bei Landumlegungen,
+mit Inbesitznahme der neuen Parzellen, werden alle Dienstbarkeiten des
+alten Zustandes aufgehoben, mit Ausnahme von übertragenen oder neuen
+Lasten und Dienstbarkeiten;
+e) während der Ausarbeitung des neuen Zustandes darf ohne Zustimmung
+des Departements keine Eigentumsübertragung vorgenommen und ins
+Grundbuch eingetragen werden.
+Art. 67
+Enteignungen
+Die für die Ausführung von Bodenverbesserungsprojekten erforderlichen
+Enteignungen werden nach den Bestimmungen der Enteignungsgesetzgebung
+geregelt unter Vorbehalt folgender Abweichungen:
+a) wird eine Ausführungskommission ernannt, ist sie für die
+Grundstückschätzung zuständig;
+b) die Teile der Parzellen, die für eine rationelle Nutzung oder für eine
+Erschliessung der Nachbargrundstücke zu gering sind, werden nach
+Möglichkeit und im Rahmen des endgültigen Vorhabens durch
+Verbindung mit den angrenzenden Grundstücken ausgeschieden;
+c) die Rekursbehörde ist die kantonale Rekurskommission für den Bereich
+Landwirtschaft und Landumlegungen.
+Art. 68
+Rechte und Pflichten der Nachbarn
+1
+Erfordert die Durchführung einer Bodenverbesserung ausserhalb des
+Beizugsgebietes einen Raumbedarf oder eine Dienstbarkeit, sind die
+Eigentümer gegen volle Entschädigung zur Duldung verpflichtet.
+2
+Ziehen Grundstücke oder Werke ausserhalb des Beizugsgebietes durch die
+ausgeführten Bauten einen Vorteil, haben die Eigentümer eine angemessene
+Entschädigung zu leisten und sich gegebenenfalls an den Unterhaltskosten zu
+beteiligen.
+3
+Die Nachbarn haben gegen Entschädigung die erforderlichen Arbeiten zur
+Ausführung des Werkes zu dulden.
+Art. 69
+Änderungen
+Von der Eintragung der Anmerkung Bodenverbesserung bis zum Inkrafttreten
+des neuen Zustandes dürfen an Gebäuden, die Bestandteil des Perimeters sind,
+ohne Bewilligung des Departements keine Änderungen von Tatsachen und
+Rechten vorgenommen werden.
+Art. 70
+Ausführungskommission
+1
+Der Staatsrat ernennt zur Ausführung eines Strukturverbesserungswerkes
+eine Ausführungskommission. Er legt das Vorgehen zu Bezeichnung der
+Experten fest.
+2
+Er ernennt für jede Legislaturperiode eine Expertenkommission, die als
+Ausführungskommission handeln kann.
+
+910.1
+- 17 Art. 71
+Neuer Zustand
+1
+Der neue Zustand muss vom Staatsrat genehmigt werden.
+2
+Die Rechtsänderungen, die sich aus der neuen Verteilung ergeben, wirken
+von Gesetzes wegen ab Genehmigung des neuen Zustandes.
+
+3. Kapitel:
+
+Bodenverbesserungsgenossenschaft
+
 Art. 72
+Definition und Gründung
+1
+Eine Bodenverbesserungsgenossenschaft ist eine öffentlich-rechtliche
+Körperschaft, welche gegenüber ihren Mitgliedern im erforderlichen Masse
+hoheitliche Befugnisse ausüben kann, um geplante Verbesserungswerke zu
+verwirklichen.
+2
+Die Gründung einer Genossenschaft und die Ausführung des Werkes werden
+mit Flächenmehr des betroffenen Gebietes beschlossen.
+3
+Die an der Beschlussfassung nicht mitwirkenden Grundeigentümer gelten als
+zustimmend.
+4
+Für alle übrigen Beschlüsse reicht das absolute Mehr der anwesenden
+Mitglieder.
+Art. 73
+Statuten der Genossenschaft
+1
+Die Gründungsversammlung genehmigt die Statuten der Genossenschaft,
+deren Mindestinhalt vom Departement festgelegt wird.
+2
+Die Statuten und deren Änderungen müssen nach Anhörung der betroffenen
+Gemeinden vom Staatsrat genehmigt werden.
+3
+Die Genehmigung der Statuten verleiht der Genossenschaft
+öffentlich-rechtlichen Charakter.
+4
+Nicht genehmigte Statuten und Änderungen sind nichtig.
+Art. 74
+Organe
+1
+Die Organe der Genossenschaft sind die Generalversammlung, der Vorstand
+und die Rechnungsprüfungskommission.
+2
+Der Vorstand und die Rechnungsprüfungskommission werden von der
+Generalversammlung ernannt.
+Art. 75
+Kompetenzaufteilung
+Der Staatsrat regelt die Kompetenzaufteilung zwischen den verschiedenen
+Genossenschaftsorganen und der Ausführungskommission.
+Art. 76
+Haftung
+1
+Die Genossenschaft haftet einzig mit ihrem Genossenschaftsvermögen.
+2
+Der Staatsrat kann die Genossenschaft zum Abschluss einer
+Haftpflichtversicherung verpflichten, deren Höhe er im Zeitpunkt der
+Statutengenehmigung festsetzt.
+
+910.1
+- 18 Art. 77
+Entscheide
+Die Entscheide der Genossenschaftsorgane gelten gegenüber ihren
+Mitgliedern als vollstreckbare Urteile im Sinne von Artikel 80 Absatz 2 des
+Bundesgesetzes über Schuldbetreibung und Konkurs.
+Art. 78
+Übernahme der Anlagen
+1
+Vorbehalten gegenteilige Vereinbarung werden Strassenwerke, die im
+Rahmen eines Projekts ausgeführt wurden, von der Standortgemeinde
+entschädigungslos übernommen und gehören ab Beendigung der Arbeiten von
+Amtes wegen zum öffentlichen Eigentum.
+2
+Werden weitere Werke von der Standortgemeinde übernommen, erfolgt dies
+im Einvernehmen mit den Eigentümern und in der Regel ohne Entschädigung.
+3
+Die Beteiligung der betroffenen Eigentümer an der Finanzierung der Werke
+wird dennoch berücksichtigt.
+Art. 79
+Auflösung der Genossenschaft
+1
+Sind das Ziel der Genossenschaft erreicht, ihre Pflichten erfüllt und der
+Unterhalt der Werke gewährleistet, beruft der Vorstand eine
+Generalversammlung ein, die die Auflösung beschliesst.
+2
+Diese tritt erst durch Genehmigung des Staatsrates in Kraft.
+Art. 80
+Unterhalts- und Bewirtschaftungsgenossenschaft
+1
+Ist ein Werk von einer Bodenverbesserungsgenossenschaft verwirklicht
+worden, kann diese als Unterhalts- und Bewirtschaftungsgenossenschaft
+weiter bestehen.
+2
+Wird der Unterhalt eines Bodenverbesserungswerkes nicht anderweitig
+gewährleistet, kann das Departement die Erhaltung der Genossenschaft oder
+die Gründung einer Unterhaltsgenossenschaft verlangen.
+3
+Die betroffenen Eigentümer können jederzeit die Gründung einer solchen
+Genossenschaft beschliessen.
+4
+Die Unterhaltsgenossenschaft unterliegt den gleichen Bestimmungen wie die
+gewöhnliche Genossenschaft und geniesst die gleichen Vorrechte.
+Art. 81
+Subsidiäre Bestimmungen
+Bei Fehlen gesetzlicher oder statutarischer Vorschriften gelten sinngemäss die
+Bestimmungen des Schweizerischen Zivilgesetzbuches über die Vereine.
+
+4. Kapitel:
+
+Finanzierung
+
+Art. 82
+Gewährung der Unterstützung
+1
+Strukturverbesserungen werden einzeln in der Regel nur unterstützt, wenn sie
+nicht gemeinschaftlich umgesetzt werden können.
+2
+Vorbehalten gegenteilige Bestimmungen werden für die Gewährung
+kantonaler Beiträge die bundesrechtlichen Vorschriften angewendet, selbst
+wenn die Massnahme nicht mit eidgenössischen Investitionshilfen unterstützt
+wird.
+
+910.1
+- 19 Art. 83
+Gemeindebeteiligung
+1
+Die Standortgemeinde des Werkes beteiligt sich im Umfang von 25 Prozent
+des kantonalen Beitrages.
+2
+Sind mehrere Gemeinden betroffen, berechnet sich die Beteiligung im
+Verhältnis ihrer jeweiligen Interessen.
+Art. 84
+Kostenverteilung
+1
+Die betroffenen Eigentümer beteiligen sich an den Ausführungskosten im
+Verhältnis der erhaltenen Vorteile.
+2
+Die endgültigen Entscheide über die Beitragspflicht gelten als vollstreckbare
+Urteile im Sinne von Artikel 80 Absatz 2 des Bundesgesetzes über
+Schuldbetreibung und Konkurs.
+Art. 85
+Kosten im Falle der Nichtausführung
+Der Kanton übernimmt die Kosten der
+Genossenschaftsgründung nicht zustande kommt.
+
+Vorstudien,
+
+falls
+
+eine
+
+Art. 86
+Eigentümerwechsel
+1
+Alle Rechte und Pflichten gegenüber dem Bauherrn gehen beim Erwerb
+eines Grundstücks innerhalb des Perimeters vom bisherigen Eigentümer auf
+den Erwerber über.
+2
+Im Falle einer Eigentumsübertragung während der Ausführung des Werkes
+wird der Beitrag von demjenigen geschuldet, der im Zeitpunkt der
+öffentlichen Auflage des Kostenverteilers Eigentümer ist.
+3
+Die gleiche Regelung gilt in Bezug auf die Erhebung von
+Zwischenleistungen.
+
+5. Kapitel:
+
+Sicherung der Strukturverbesserungen
+
+Art. 87
+Verbot der Zweckentfremdung und der Zerstückelung
+1
+Grundstücke, Werke und Anlagen sowie Alp- und landwirtschaftliche
+Gebäude, die mit öffentlichen Beiträgen unterstützt worden sind, dürfen
+während 20 Jahren nach der Schlusszahlung der kantonalen Beiträge ihrem
+landwirtschaftlichen Zweck nicht entfremdet werden.
+2
+Boden, der Gegenstand einer Landumlegung war, darf nicht zerstückelt
+werden. Dieses Verbot gilt auf unbestimmte Dauer.
+3
+Wer das Verbot der Zweckentfremdung oder der Zerstückelung verletzt, hat
+die erhaltenen Beiträge zurückzuerstatten und allen verursachten Schaden zu
+ersetzen.
+4
+Das Departement kann Ausnahmen vom Zweckentfremdungs- und
+Zerstückelungsverbot bewilligen, wenn wichtige Gründe vorliegen. Es
+entscheidet, ob die geleisteten Beiträge ganz oder teilweise zurückzuerstatten
+sind oder ob auf eine Rückerstattung verzichtet wird.
+
+910.1
+- 20 Art. 88
+Unterhalt und Bewirtschaftung
+1
+Das Departement wacht darüber, dass nach einer mit Beiträgen unterstützten
+Strukturverbesserung:
+a) landwirtschaftlich genutzte Flächen nachhaltig bewirtschaftet werden;
+b) Werke, Anlagen und landwirtschaftliche Gebäude gut unterhalten werden.
+2
+Bei Vernachlässigung der Bewirtschaftung oder des Unterhaltes setzt das
+Departement den Verantwortlichen eine angemessene Frist, um Abhilfe zu
+schaffen.
+3
+Wird dieser Aufforderung nicht Folge geleistet, wird die Rückerstattung der
+Beiträge gefordert.
+Art. 89
+Versicherungsschutz
+1
+Die Gebäude müssen ausreichend gegen Feuer und gegen Zerstörung durch
+Naturereignisse versichert sein.
+2
+Ein fehlender Versicherungsschutz gilt als ungenügender Unterhalt.
+Art. 90
+Rückerstattung der Beiträge
+1
+Das Departement fordert die ganze oder teilweise Rückerstattung der
+kantonalen Beiträge, namentlich wenn:
+a) die Bedingungen und Auflagen nicht erfüllt sind;
+b) das Werk nur zum Teil fertig gestellt, in seinem Charakter verändert oder
+die Frist zur Ausführung ohne triftigen Grund nicht eingehalten worden
+ist;
+c) das Werk nicht oder nur teilweise die Funktion erfüllt, die zur
+Beitragsgewährung geführt hat;
+d) ein zerstörtes Gebäude nicht wieder aufgebaut wird.
+2
+Fordert das Departement die Rückerstattung von kantonalen Beiträgen,
+informiert es die Standortgemeinde des Werks über ihr Recht, die
+Rückerstattung zu verlangen.
+Art. 91
+Rückerstattung bei gewinnbringender Veräusserung
+Wird ein mit Beiträgen unterstütztes Werk gewinnbringend veräussert,
+müssen diese zurückerstattet werden, ausser wenn die letzte Zahlung vor mehr
+als 20 Jahren erfolgte.
+Art. 92
+Gesetzliches Pfandrecht
+1
+Die mit Beiträgen unterstützten Liegenschaften sind ohne Eintragung im
+Grundbuch mit einem gesetzlichen Grundpfand im Sinne von Art. 836
+Zivilgesetzbuch belastet, um:
+a) die Rückzahlung der Beiträge zu garantieren;
+b) die
+Ausführungs-,
+Unterhaltsund
+Nutzungskosten
+eines
+Bodenverbesserungswerkes zu decken.
+2
+Dieses Pfandrecht geht allen bereits auf dem Grundstück lastenden
+Pfandrechten vor, mit Ausnahme der gesetzlichen Pfandrechte der kantonalen
+Steuergesetzgebung.
+3
+Die kantonalen und kommunalen Beiträge sind in Rangparität sichergestellt.
+
+910.1
+- 21 Das gesetzliche Pfandrecht erlischt, wenn es nicht innerhalb von sechs
+Monaten nach Eintritt der Rechtskraft der Zahlungsverfügung eingetragen
+wird.
+4
+
+6. Kapitel:
+
+Investitionskredite
+
+Art. 93
+Investitionskredite
+1
+Der Kanton ist für die Verwaltung und für die Auszahlung der vom Bund
+finanzierten Investitionskredite verantwortlich.
+2
+Das Departement erlässt die erforderlichen Ausführungsbestimmungen.
+Art. 94
+Verwaltungsentscheide
+Wenn die Eintragung des Pfandrechts, die der Sicherstellung des Darlehens
+dient, aufgrund eines Verwaltungsentscheides gefordert wird, kann die
+zuständige Behörde eine Gebühr erheben.
+
+7. Titel:
+
+Bildung, Beratung, Forschung und Entwicklung
+
+Art. 95
+Bildung und Beratung
+1
+Der Kanton gewährleistet durch das Departement die landwirtschaftliche
+Grundausbildung, Weiterbildung und Beratung.
+2
+Er verfügt über Bildungsinstitute und die erforderlichen Staatsgüter,
+insbesondere für die praktische Ausbildung.
+3
+Für nicht vermittelte Ausbildungen kann der Staatsrat Verträge mit anderen
+Schulen oder Kantonen abschliessen.
+Art. 96
+Kantonale Kommission für landwirtschaftliche Berufsbildung
+1
+Der Staatsrat ernennt für jede Amtsperiode eine kantonale
+landwirtschaftliche Berufsbildungskommission.
+2
+Diese Kommission ist das Beratungsorgan des Kantons in sämtlichen
+Belangen der landwirtschaftlichen Berufsbildung.
+3
+Der Staatsrat regelt die Zusammensetzung und die Organisation.
+Art. 97
+Forschung und Entwicklung
+1
+Der Kanton unterstützt die praktische Forschung, die Entwicklung von neuen
+Produkten und Produktionstechniken und -arten sowie alle Projekte, die der
+Zielerreichung dieses Gesetzes dienen.
+2
+Das Departement erlässt die Ausführungsbestimmungen.
+
+8. Titel:
+
+Verschiedene Bestimmungen
+
+Art. 98
 Landwirtschaftliche Pacht
 1
-Die Nachkommen des Verpächters, welche das landwirtschaftliche Gewerbe
-selber bewirtschaften wollen und dafür geeignet sind, haben ein Vorpachtrecht
-an demselben.
+Die Nachkommen des Verpächters, die einen Landwirtschaftsbetrieb selber
+bewirtschaften wollen und dafür geeignet sind, haben ein Vorpachtrecht.
 2
-Es wird für Landwirte im Berggebiet ein Vorpachtrecht an benachbarten
-Alpweiden errichtet.
-Art. 73
-Ausschlüsse
-Das Bundesgesetz über das bäuerliche Bodenrecht findet keine Anwendung
-auf Anteils- und Nutzungsrechte an Allmenden, Alpen, Wald und Weiden, die
-im Eigentum von Allmendgenossenschaften, Alpgenossenschaften, Waldkorporationen oder ähnlichen Körperschaften stehen (Art. 5, Bst. b BGBB).
-Art. 74
-Landwirtschaftskredit und bäuerliche Betriebshilfe
-Der Vollzug des Bundesgesetzes über Investitionskredite und Betriebshilfe in
-der Landwirtschaft steht unter der Verantwortung und der Aufsicht des Staatsrates. Bei der Kreditgewährung ist den besonderen Verhältnissen der kantonalen Landwirtschaft Rechnung zu tragen.
+Ein Vorpachtrecht an benachbarten Alpweiden wird für Landwirte in
+Bergregionen eingeführt.
 
 910.1
-- 16 Art. 75
-Katastrophen und nicht versicherbare Elementarschäden
-1
-Bringen durch Naturereignisse bewirkte nichtversicherbare Schäden schwere
-wirtschaftliche Folgen für landwirtschaftliche Betriebe mit sich, kann der
-Kanton eine besondere Hilfe gewähren.
-2
-Der Kanton beteiligt sich an den durch den Schweizerischen Fonds für Hilfe
-bei nicht versicherbaren Elementarschäden vorgesehenen Entschädigungen.
-
-11. Kapitel: Strafbestimmungen
-Art. 76
-Strafen
-1
-Zuwiderhandlungen werden mit einer Busse von 100 bis 10 000 Franken
-bestraft.
-2
-Auch die fahrlässige Begehung ist strafbar.
+- 22 Der Staatsrat regelt die Einzelheiten und das Verfahren.
+4
+Er kann den Pachtwert der Alpweiden und Nutzungs- und Beteiligungsrechte
+an diesen anpassen, wenn dies für ihren Unterhalt erforderlich ist.
 3
-In schweren Fällen kann die Busse mit dem Rückzug der Bewilligungen oder
-der Rückforderung der gemäss diesem Gesetz erteilten Subventionen und
-Darlehen verbunden werden.
-Art. 77
-Widerhandlungen in Geschäftsbetrieben
+
+Art. 99
+Landwirtschaftliches Kulturerbe
 1
-Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen andern begangen, so finden
-die Strafbestimmungen auf diejenigen natürlichen Personen Anwendung, die
-die Tat verübt haben.
+Der Kanton unterstützt in besonderem Mass die einheimischen und
+traditionellen Rassen, Rebsorten und Sorten des Wallis um deren Erhalt,
+Schutz und Förderung zu garantieren.
 2
-Der Geschäftsherr oder Arbeitgeber, Auftraggeber oder Vertretene, der es
+Der Kanton gewährt auch eine spezielle Unterstützung für
+landwirtschaftliche Kulturwerte wie Suonen, Trockenmauern und
+Alpgebäude.
+3
+Der Staatsrat erlässt die Ausführungsbestimmungen.
+Art. 100 Geografische und traditionelle Bezeichnungen
+Der Staatsrat kann die Verwendung von geografischen und traditionellen
+Walliser Bezeichnungen regeln.
+Art. 101 Ringkuhkämpfe
+Der Staatsrat kann die Bewilligungsvoraussetzungen von Ringkuhkämpfen
+festlegen und deren Organisation regeln.
+Art. 102 Landwirtschaftliche Daten
+1
+Das Departement beschafft und aktualisiert die für die Umsetzung der
+Agrarpolitik notwendigen Daten.
+2
+Die Gemeinden sind verpflichtet, die erforderlichen Daten zu liefern, deren
+Genauigkeit zu überprüfen und zu gewährleisten.
+3
+Der Staatsrat kann regionale Verantwortliche ernennen.
+
+9. Titel:
+
+Rechtsmittel, Verwaltungsmassnahmen und
+Strafbestimmungen
+
+1. Kapitel:
+
+Rechtsmittel
+
+Art. 103 Einsprache
+Ausser in ausdrücklich erwähnten Fällen kann gegen jeden Entscheid, der
+gestützt auf die landwirtschaftliche Bundesgesetzgebung, dieses Gesetz oder
+dessen Ausführungsbestimmungen erlassen wurde, Einsprache erhoben
+werden.
+Art. 104 Beschwerde
+1
+Ausser in ausdrücklich erwähnten Fällen kann jeder Einspracheentscheid an
+die kantonale Rekurskommission für den Bereich Landwirtschaft und
+Landumlegungen, die in letzter Instanz entscheidet, weitergezogen werden.
+2
+Gegen die auf Grund einer Kompetenzübertragung erlassenen Entscheide ist
+die Beschwerde an die kompetenzübertragende Behörde nicht zulässig.
+
+910.1
+- 23 Art. 105 Strukturverbesserungsprojekte
+1
+Gegen Entscheide zur Genehmigung von Strukturverbesserungsprojekten
+kann weder Einsprache noch Beschwerde bei der kantonalen
+Rekurskommission für den Bereich Landwirtschaft und Landumlegungen
+erhoben werden.
+2
+Eine Beschwerde ans Kantonsgericht ist zulässig.
+Art. 106 Aufschiebende Wirkung
+1
+Ausser in ausdrücklich erwähnten Fällen haben Einsprache und Beschwerde
+an die kantonale Rekurskommission eine aufschiebende Wirkung.
+2
+Wenn ein Fall es rechtfertigt, kann die zuständige Behörde die aufschiebende
+Wirkung entziehen.
+Art. 107 Verfahren
+Im Übrigen wird das Gesetz über das Verwaltungsverfahren und die
+Verwaltungsrechtspflege sinngemäss angewendet.
+
+2. Kapitel:
+
+Verwaltungsmassnahmen und Strafbestimmungen
+
+Art. 108 Verwaltungsmassnahmen
+Bei Widerhandlungen gegen das vorliegende Gesetz, dessen
+Ausführungsbestimmungen oder die gestützt darauf erlassenen Verfügungen
+können folgende Verwaltungsmassnahmen ergriffen werden:
+a) Verwarnung;
+b) Entzug von Anerkennung oder Bewilligung;
+c) Deklassierung der Ware;
+d) Rechtsentzug;
+e) Verbot der Verwendung einer Bezeichnung oder Benennung;
+f) Verbot der Direktvermarktung;
+g) Verbot der Vermarktung;
+h) Rücktritt vom Verkauf;
+i) Information der potentiellen Marktteilnehmer;
+j) Ersatzvornahme auf Kosten des Zuwiderhandelnden;
+k) Beschlagnahme;
+l) Ordnungsbusse in Höhe des Betrags der unrechtmässig vermarkteten
+Produkte oder der zu Unrecht bezogenen Beiträge oder des aufgrund
+falscher Angaben erzielten Gewinns.
+Art. 109 Übertretungen
+1
+Wer gegen das vorliegende Gesetz, dessen Ausführungsbestimmungen oder
+die gestützt darauf erlassenen Verfügungen verstösst, wird auf Klage oder
+Anzeige mit Gefängnis oder Busse bis zu 100'000 Franken bestraft.
+2
+Der Versuch und die Mittäterschaft sind strafbar.
+Art. 110 Juristische Personen und Personengemeinschaften
+1
+Wird eine Widerhandlung bei der Geschäftsführung einer juristischen
+Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder
+Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung
+
+910.1
+- 24 geschäftlicher oder dienstlicher Verrichtungen für einen Dritten begangen, so
+finden die Strafbestimmungen auf diejenigen natürlichen Personen
+Anwendung, die die Tat verübt haben.
+2
+Der Geschäftsführer oder Arbeitgeber, Auftraggeber oder Vertretene, der es
 vorsätzlich oder fahrlässig in Verletzung einer Rechtspflicht unterlässt, eine
 Widerhandlung des Untergebenen, Beauftragten oder Vertreters abzuwenden
-oder in ihren Wirkungen aufzuheben, untersteht den Strafbestimmungen, die
-für den entsprechend handelnden Täter gelten.
+oder deren Wirkung aufzuheben, untersteht den entsprechenden
+Strafbestimmungen, die für den vorsätzlich oder fahrlässig handelnden Täter
+gelten.
 3
-Ist der Geschäftsherr oder Arbeitgeber, Auftraggeber oder Vertretene eine
+Ist der Geschäftsführer oder Arbeitgeber, Auftraggeber oder Vertretene eine
 juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder
-Personengesamtheit ohne Rechtspersönlichkeit, so findet Absatz 2 auf die
-schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen oder Liquidatoren Anwendung.
-Art. 78
-Untersuchung
+Personengesamtheit ohne Rechtspersönlichkeit, findet Absatz 2 auf die
+schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter,
+tatsächlich leitenden Personen oder Liquidatoren Anwendung.
+4
+Fällt eine Busse von höchstens 5'000 Franken in Betracht und würde die
+Ermittlung gegen die strafbaren Personen einen Aufwand bedingen, der im
+Vergleich zur Busse unverhältnismässig wäre, kann von einer Verfolgung
+dieser Personen Umgang genommen und an ihrer Stelle die juristische Person,
+die Kollektiv- oder Kommanditgesellschaft oder die Einzelfirma zur
+Bezahlung der Busse verurteilt werden.
+Art. 111 Anwendung
 1
-Das zuständige Departement führt die Strafuntersuchung durch und spricht
-die Bussen aus.
+Das Departement entscheidet gemäss dem Verfahren, das für administrative
+Strafentscheide anwendbar ist.
 2
-Gegen Bussenverfügungen kann innert 30 Tagen Berufung beim Instruktionsrichter eingelegt werden.
+Der Staat und die Gemeinden können im Strafverfahren Parteistellung
+einnehmen.
+3
+Die Berufung ans Kantonsgericht ist durch die Strafprozessordnung geregelt.
 
-12. Kapitel: Übergangs- und Schlussbestimmungen
-Art. 79
+10. Titel:
+
+Schlussbestimmungen
+
+1. Kapitel:
+
 Vollzug
+
+Art. 112 Ausführungsbestimmungen
+Der Staatsrat erlässt die Ausführungsbestimmungen zum vorliegenden Gesetz.
+Art. 113 Auskunftspflicht
+Soweit es die Anwendung des vorliegenden Gesetzes, der
+Ausführungsbestimmungen oder der gestützt darauf erlassenen Verfügungen
+erfordert, sind die betroffenen Personen, Unternehmen und Organisationen
+verpflichtet, den zuständigen Organen insbesondere die verlangten Auskünfte
+zu erteilen sowie Belege vorübergehend zur Prüfung auszuhändigen, den
+Zutritt zum Betrieb und zu Geschäfts- und Lagerräumen sowie Einsicht in
+Bücher und Korrespondenzen zu gewähren und Probeentnahmen zu dulden.
+Art. 114 Amtshilfe unter Behörden
 1
-Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
-2
-Zu diesem Zwecke erlässt er die Ausführungsbestimmungen.
+Der Kanton, die Gemeinden und die zuständigen Organe erteilen den mit
+dem Vollzug des vorliegenden Gesetzes und der Ausführungsbestimmungen
 
 910.1
-- 17 Art. 80
-Hängige Verfahren
-1
-Ab Inkrafttreten dieses Gesetzes findet das neue Recht Anwendung.
+- 25 betrauten Behörden auf Ersuchen hin kostenlos die erforderlichen Auskünfte.
 2
-Hängige Beschwerden und Einsprachen werden nach altem Recht abgeschlossen.
-Art. 81
-Aufhebungen
+Vermuten sie, dass ein Strafbestand erfüllt ist, informieren sie von sich aus
+die Vollzugsbehörden.
+Art. 115 Ersatzmassnahmen
 1
-Alle diesem Gesetz widersprechenden Gesetzes- und Ausführungsbestimmungen, mit Ausnahme des Gesetzes vom 8. März 1907 über die Viehversicherung, sind nach dessen Inkrafttreten aufgehoben.
+Das Departement greift zu Ersatzmassnahmen, wenn die Behörden oder die
+zuständigen Organe ihren Aufgaben nicht nachkommen.
 2
-Es sind namentlich aufgehoben:
-a) das Gesetz vom 17. Mai 1919 betreffend die Organisation des landwirtschaftlichen Fachunterrichts;
-b) das Gesetz vom 24. November 1884 betreffend Verbesserung des Grossund Kleinviehs und der Pferdegattung;
-c) das Gesetz vom 10. Mai 1978 über die Förderung der Qualität und des
-Absatzes der Walliser Wein-, Obst- und Gemüseproduktion;
-d) das Gesetz vom 26. März 1980 über den Rebbau;
-e) das Gesetz vom 2. Februar 1961 über die Bodenverbesserungen und andere
-Massnahmen zugunsten der Landwirtschaft.
-Art. 82
-Inkraftsetzung
+Es kann die Kosten diesen Behörden oder Organen überbinden.
+
+2. Kapitel:
+
+Übergangs- und Aufhebungsbestimmungen
+
+Art. 116 Weinwirtschaft
 1
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Gesetzes fest. Er
-kann kapitelweise vorgehen.
+Gemeinden, die über ein Grand-Cru-Reglement verfügen, müssen dieses den
+Anforderungen
+des
+vorliegenden
+Gesetzes
+und
+dessen
+Ausführungsbestimmungen bis zum 31. Dezember 2008 anpassen.
 2
-Die Kapitel, welche Detail- und Ausführungsbestimmungen erfordern, können erst in Kraft gesetzt werden, wenn jene Bestimmungen erlassen sind.
+Die bestehenden Pläne des Rebbaukatasters und die bestehenden
+Rebbausektoren müssen bis zum 31. Dezember 2009 nachgeprüft und
+genehmigt werden.
+Art. 117 Aufhebung
+Das Gesetz über die Landwirtschaft vom 28. September 1993 wird
+aufgehoben.
+
+3. Kapitel:
+
+Änderungen des bisherigen Rechts
+
+Das Gesetz über die Landumlegung und die Grenzregulierung vom 16.
+November 1989 wird wie folgt geändert:
+Art. 1 Abs. 1
+1
+Das vorliegende Gesetz regelt das Verfahren über die Landumlegung sowie
+die Grenzregulierung; es findet keine Anwendung auf Grundstücke in
+Landwirtschaftszonen, in Waldzonen oder im übrigen Gemeindegebiet, die
+unter Vorbehalt von Artikel 7 Absatz 3 den Bestimmungen des Gesetzes über
+die Landwirtschaft und die Entwicklung des ländlichen Raumes (GLER)
+unterliegen.
+Art. 2
+1
+Der Staatsrat übt durch das mit den Strukturverbesserungen betraute
+Departement die Oberaufsicht über die Landumlegungen und die
+Grenzregulierungen aus.
+2
+Der Kanton berechnet seine Dienstleistungen anhand eines Stundenlohnes
+zwischen 50 und 150 Franken.
 3
-Solange ein Kapitel dieses Gesetzes nicht in Kraft gesetzt ist, bleibt das betreffende alte Recht anwendbar.
-Art. 83
-Volksabstimmung
-Dieses Gesetz unterliegt der Volksabstimmung.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. September 1993.
-Der Präsident des Grossen Rates: Maurice Puippe
-Die Schriftführer: Hermann Fux, Florian Boisset
-Die Artikel 29, 79 und 82 treten am 1. Januar 1996 in Kraft, die übrigen Bestimmungen am 1. Januar 1997.
+Der Staatsrat legt den genauen Tarif fest.
+Art. 4bis
+Der Kanton kann für die von seinen Dienststellen ausgeführten Leistungen
+Gebühren erheben, deren Höhe vom Staatsrat bestimmt wird.
+Art. 15 Abs. 6
+
+910.1
+- 26 Bei Gesamteigentum (Erbgemeinschaften usw.) entscheidet die Mehrheit der
+Berechtigten, sofern keine Vertretung bestellt wurde.
+Art. 23
+Wird die Landumlegung durch eine Genossenschaft durchgeführt, sind unter
+Vorbehalt der nachstehenden Bestimmungen die Bestimmungen des Gesetzes
+über die Landwirtschaft und die Entwicklung des ländlichen Raumes
+betreffend die Genossenschaften anwendbar.
+Art. 50
+1
+Die Beschlüsse der Ausführungskommission können mit Beschwerde an die
+kantonale Rekurskommission für den Bereich Landwirtschaft und
+Landumlegungen weitergezogen werden (Art. 9 des Gesetzes über die
+Landwirtschaft und die Entwicklung des ländlichen Raumes).
+2
+Aufgehoben.
+3
+Aufgehoben.
+4
+Aufgehoben.
+Art. 51
+Aufgehoben.
+Art. 52
+Aufgehoben.
+6
+
+4. Kapitel:
+
+Referendum und Inkrafttreten
+
+Art. 118 Referendum
+1
+Das vorliegende Gesetz untersteht dem fakultativen Referendum.
+2
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden
+Gesetzes.1
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 8. Februar
+2007.
+Der Präsident des Grossen Rates: Albert Bétrisey
+Der Chef des Parlamentsdienstes: Claude Bumann
+1
+
+Powered by TCPDF (www.tcpdf.org)
+
+Inkrafttreten am 1. Juli 2007
