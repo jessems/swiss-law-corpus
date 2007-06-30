@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2006-05-21"
-source: "https://www.lexfind.ch/tolv/17082/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/17084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ IV. Kennzeichnung der Gebäude (§ 76 BPG) . . . . . . . . . . . . . . . . . . .
 11
 
 1
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -329,7 +329,7 @@ B. Verfahren der Nutzungsplanung (§§ 109–118 BPG) . . . . . . . . . . . . . 
 27
 
 3
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -491,7 +491,7 @@ wegen oder auf Begehren eines beteiligten Amtes oder einer Gemeinde einberufen.
 SG 730.100.
 
 5
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -573,7 +573,7 @@ Einfriedungen im Einzelfall verfügt.
 2006).
 
 7
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -662,7 +662,7 @@ Auf Entscheide über Planentwürfe, die nicht oder nur teilweise berücksichtigt
 § 16 Abs. 2 in der Fassung des RRB vom 28. 10. 2003 (wirksam seit 1. 1. 2004).
 
 9
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -736,7 +736,7 @@ oder im Einzelfall nachgeordneten Verwaltungseinheiten delegieren.
 Ausnahmebewilligungen für Bauten und Anlagen in den Landgemeinden dürfen nur mit Zustimmung des Gemeinderates erteilt werden.
 
 11
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -830,7 +830,7 @@ Titel vor § 32 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
 12)
 
 13
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -909,7 +909,7 @@ Koordinationspflicht bezeichnen.
 § 35 Abs. 2 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
 
 15
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1002,7 +1002,7 @@ b) andere Behörden oder Sachverständige mit den Beurteilungen beauftragen, die
 2006).
 
 17
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1094,7 +1094,7 @@ Ein begonnenes Bauwerk muss innerhalb angemessener Frist beendet werden. Das Bau
 2006).
 
 19
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1186,7 +1186,7 @@ oder gemeldet werden, hat die sachlich zuständige Behörde zu sorgen.
 Abs. 2 aufgehoben durch RRB vom 28. 10. 2003 (wirksam seit 1. 1. 2004).
 
 21
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1277,7 +1277,7 @@ beauftragt war.
 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 23
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1301,8 +1301,8 @@ b) für den Teilplan Verkehr: die Koordinationskommission für Verkehrsplanung;
 c) für den Teilplan Versorgung und Entsorgung: die Industriellen
 Werke Basel (Energie- und Wasserversorgung) und das Amt für
 Umwelt und Energie (Abwasser- und Abfallbeseitigung);
-d) für den Teilplan öffentliche Bauten und Anlagen: die Zentralstelle
-für staatlichen Liegenschaftsverkehr (ZLV) des Finanzdepartements.29)
+d) für den Teilplan öffentliche Bauten und Anlagen: die Immobilien
+Basel-Stadt des Finanzdepartements.29)
 2. Teilpläne
 § 71. Die beteiligten Behörden wirken gemeinsam darauf hin, dass
 die Teilpläne vollständig, aktuell und klar sind und dass sie in sich und
@@ -1313,7 +1313,8 @@ untereinander keine Widersprüche enthalten. Auf verbleibende Differenzen ist im
 24
 
 § 70 Abs. 3 lit. d in der Fassung des RRB vom 22. 2. 2005 (wirksam seit 27. 2.
-2005).
+2005) und geändert durch Abschn. II Ziff. 1 des RRB vom 5. 12. 2006 (wirksam
+seit 1. 7. 2007).
 
 Bau- und PlanungsV
 
@@ -1358,7 +1359,7 @@ berühren, wird in einem Bericht Stellung genommen, der beim Hochbau- und Planun
 § 73 Abs. 1 in der Fassung des RRB vom 22. 2. 2005 (wirksam seit 27. 2. 2005).
 
 25
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1429,7 +1430,7 @@ von Grundstücken.
 33)
 
 27
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1509,7 +1510,7 @@ Anerkennung der Begehren oder bestimmt, wer an seiner Stelle zu entscheiden hat.
 § 86 Abs. 1 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 29
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1587,7 +1588,7 @@ die Planwerke der amtlichen Vermessung.
 § 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 31
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1665,7 +1666,7 @@ Berechnungsgrundlagen wesentlich geändert haben.38)
 § 101 Abs. 2 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 33
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
@@ -1745,7 +1746,7 @@ die nicht mehr erhoben werden können.
 Abs. 5) in der Fassung des vorgenannten RRB.
 
 35
-1. 10. 2006 74
+1. 10. 2007 77
 
 730.110
 
