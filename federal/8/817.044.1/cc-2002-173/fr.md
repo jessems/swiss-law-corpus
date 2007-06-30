@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20070101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.044.1
 
 (Ordonnance sur les jouets, OSJo)
-du 27 mars 2002 (Etat le 12 décembre 2006)
+du 27 mars 2002 (Etat le 1er juillet 2007)
 
 Le Département fédéral de l’intérieur,
 vu les art. 31, al. 5, et 43, al. 3, de l’ordonnance du 23 novembre 2005 sur les
@@ -819,32 +819,34 @@ Titre
 Réf. JOCE
 
 EN 71-1:2005
-
 Sécurité des jouets – Partie 1: Propriétés
-mécaniques et physiques*
-
-(en suspens)
-
-avec amendement AC:2006
-
-(en suspens)
-* La norme EN 71-1:2005 ne s’applique qu’aux
-risques causés par de «petites balles» (définies
-dans la norme comme «objet sphérique, ovoïde
-ou ellipsoïde»), conçues ou prévues pour être
-lancées ou frappées et que l’on peut frapper du
-pied, faire rouler, laisser tomber ou faire rebondir. Les jouets contenant de petites balles qui ne
-sont pas couverts par la norme doivent avoir
-reçu une attestation de type avant d’être mis sur
-2003/C 297/05
-le marché.
+2007/C 127/02
+avec amendement A3 :2006 mécaniques et physiques*
+et rectificatif AC:2006
+* La norme EN 71-1 :2005 ne s’applique aux
+risques causés par les « petites balles » (une
+« petite balle » étant définie dans la norme comme un « objet sphérique, ovoïde ou ellipsoïdal ») destinées à être jetées, tapées, frappées,
+roulées, lancées ou conçues pour rebondir. Les
+jouets contenant des petites balles qui ne sont
+pas couverts par la norme doivent avoir obtenu
+un certificat d’examen de type avant d’être mis
+sur le marché.
+Les jouets en forme de tasses, de bols ou semiovoïdes ayant une ouverture quasi-circulaire, ovale
+ou elliptique et qui sont destinés à recevoir des
+boissons, notamment les services à thé, peuvent
+présenter un risque pour la santé des enfants.
+Ces jouets n’étant pas couverts par la norme, les
+produits concernés doivent obtenir un certificat
+d’examen de type.
 EN 71-2:2006
 Sécurité des jouets – Partie 2: Inflammabilité
-(en suspens)
+2006/C 258/07
+avec rectificatif AC:2006
 EN 71-3:1994
 Sécurité des jouets – Partie 3: Migration
-2005/C 188/02
-avec amendement A1:2000 de certains éléments
+2006/C 258/07
+avec rectificatif AC:2002, de certains éléments
+amendement A1:2000
 et rectificatif AC:2000
 EN 71-4:1990
 Sécurité des jouets – Partie 4: Coffrets
@@ -854,10 +856,11 @@ et A2:2003
 EN 71-5:1993
 Sécurité des jouets – Partie 5: Jeux chimiques
 2005/C 188/02
+avec
 (coffrets), autres que les coffrets d’expériences
-Amendement A1
+amendement A1:2006
 chimiques
-(en suspens)
+2006/C 258/07
 EN 71-6:1994
 Sécurité des jouets – Partie 6: Symbole
 2005/C 188/02
@@ -866,23 +869,14 @@ EN 71-7:2002
 Sécurité des jouets – Partie 7: Peintures
 2005/C 188/02
 au doigt – Exigences et méthodes d’essai
-EN 71-8:2003
-Sécurité des jouets – Partie 8: Balançoires,
-2005/C 188/02
-toboggans et jouets d’activité similaires à usage
-avec amendement A2
-familial en extérieur et en intérieur
-(en suspens)
 
 29
-
 30
 
 14
 
 Introduite par le ch. II al. 3 de l’O du DFI du 23 nov. 2005 (RO 2005 6585). Nouvelle
-teneur selon le ch. II de l’O de l’OFSP du 15 nov. 2006, en vigueur depuis le 1er janv.
-2007 (RO 2006 5157).
+teneur selon le ch. I de l’O de l’OFSP du 19 juin 2007 (RO 2007 2937).
 Les normes référencées dans ce tableau sont disponibles auprès du Centre suisse
 d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour
 (tél.: 052 224 54 54, fax: 052 224 54 74, Internet: www.snv.ch), sauf les normes électrotechniques, qui sont disponibles auprès de l’Association suisse des électriciens
@@ -897,23 +891,32 @@ Numéro
 
 Titre
 
-EN 50088:1996
-Sécurité des jouets électriques
-avec amendements A1:1996,
-A2:1997 et A3:2002**
-EN 62115:2005
-Jouets électriques – Sécurité
-(IEC 62115 + A1:2004 [modifié])
-**
-
-Cette norme et ses amendements A1–A3 peut encore être utilisée
-jusqu’au 31.12.2007 pour l’évaluation de conformité.
-
 Réf. JOCE
 
+EN 71-8:2003
+avec
+amendement A1:2006,
+amendement A2:2005
+EN 62115:2005**
+
+Sécurité des jouets – Partie 8: Balançoires,
+toboggans et jouets d’activité similaires à usage
+familial en extérieur et en intérieur
+
 2005/C 188/02
+
+**
+
+2006/C 258/07
+(en suspens)
 2006/C 56/03
+
+Jouets électriques – Sécurité
+(IEC 62115 + A1:2004 [modifié])
+La norme EN 50088:1996 et ses amendements A1:1996, A2:1997 et
 2006/C 56/03
+A3:2002 peut encore être utilisée jusqu’au 31.12.2007 pour l’évaluation de
+conformité.
 
 15
 
