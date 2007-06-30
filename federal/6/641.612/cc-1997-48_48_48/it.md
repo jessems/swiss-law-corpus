@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Ordinanza del DFF del 28 novembre 1996 sulle agevolazioni fiscali e l'interesse di mora per l'imposta sugli oli minerali"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20070101-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFF
 sulle agevolazioni fiscali e l’interesse di mora per l’imposta
 sugli oli minerali1
-del 28 novembre 1996 (Stato 3 ottobre 2006)
+del 28 novembre 1996 (Stato 1° luglio 2007)
 
 Il Dipartimento federale delle finanze,
 vista la legge federale del 21 giugno 19962 sull’imposizione degli oli minerali
@@ -32,9 +32,7 @@ Art. 2
 Interesse di mora
 
 1 L’interesse di mora è del 5 per cento.
-2 Le opposizioni e i ricorsi contro le decisioni concernenti la determinazione di tri-
-
-buti non sospendono l’inizio dell’assoggettamento all’interesse.
+2 Le opposizioni e i ricorsi contro le decisioni concernenti la determinazione di tributi non sospendono l’inizio dell’assoggettamento all’interesse.
 
 Sezione 1a:4 Esenzione dall’imposta di carburanti per aeromobili
 Art. 2a
@@ -114,9 +112,11 @@ Art. 6
 
 Superfici determinanti
 
-1 Per determinare le cifre di superficie si tiene conto delle superfici e colture se-
+1 Per
 
-guenti:
+determinare le cifre di superficie si tiene conto delle superfici e colture
+seguenti:
+
 5
 6
 
@@ -134,17 +134,21 @@ Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
 a.
 
 terreno prativo (naturale o artificiale), ossia le superfici foraggere sulle quali
-è stata effettuata almeno una falciatura foraggera con un apparecchio a motore durante il periodo di restituzione (art. 59 cpv. 2 OIOm);
+è stata effettuata almeno una falciatura foraggera con un apparecchio a
+motore durante il periodo di restituzione (art. 59 cpv. 2 OIOm);
 
 b.
 
-aerodromi, piazze d’esercizio e campi militari sui quali è stata effettuata almeno una falciatura foraggera con un apparecchio a motore durante il periodo di restituzione;
+aerodromi, piazze d’esercizio e campi militari sui quali è stata effettuata
+almeno una falciatura foraggera con un apparecchio a motore durante il
+periodo di restituzione;
 
 c.
 
 terreni coltivi, ossia le colture di cereali, mais, barbabietole da foraggio o
 barbabietole da zucchero, patate, frutti oleosi, piselli da trebbiare, tabacco,
-luppolo, piante tessili e piante medicinali e il cui suolo è stato lavorato almeno una volta con un apparecchio a motore durante il periodo di restituzione;
+luppolo, piante tessili e piante medicinali e il cui suolo è stato lavorato
+almeno una volta con un apparecchio a motore durante il periodo di restituzione;
 
 d.
 
@@ -186,9 +190,7 @@ colture di fiori da recidere.
 superfici in ettari per i coefficienti qui appresso:
 Coefficiente
 
-a.7
-
-terreno prativo:
+a.7 terreno prativo:
 –
 
 sfruttato in modo estensivo
@@ -282,7 +284,6 @@ Computo delle superfici di terreni prativi nelle regioni di montagna
 regione di montagna, la superficie di terreni prativi è calcolata secondo l’effettivo
 del bestiame.9
 2 Il numero di animali è moltiplicato per i coefficienti qui appresso:
-
 Coefficiente
 
 a.
@@ -341,9 +342,7 @@ pecore e capre, eccettuati i greggi transumanti, cervi, struzzi
 
 3 La somma dei risultati delle singole moltiplicazioni è considerata superficie terreni
 prativi in ettari.
-4 L’effettivo del bestiame è quello accertato all’atto della stima primaverile per l’as-
-
-sicurazione del bestiame; se il bestiame non è assicurato fa stato il giorno di riferimento fissato dalla Direzione generale delle dogane. Si terrà conto anche dei propri
+4 L’effettivo del bestiame è quello accertato all’atto della stima primaverile per l’assicurazione del bestiame; se il bestiame non è assicurato fa stato il giorno di riferimento fissato dalla Direzione generale delle dogane. Si terrà conto anche dei propri
 animali dati in estivazione.
 5 Le corporazioni alpestri non hanno diritto alla restituzione dell’imposta.
 
@@ -397,29 +396,57 @@ benzina o di motore diesel.
 
 persone che sfruttano una foresta a proprio rischio e pericolo.
 
-Sezione 4a:13 Altre restituzioni dell’imposta
+Sezione 4a:13
+Restituzione dell’imposta per l’estrazione della pietra da taglio naturale
 Art. 10a
-1 Le merci la cui utilizzazione non è nota al momento in cui sorge il credito fiscale
-vanno assoggettate all’aliquota d’imposta più elevata.
-2 Se è comprovato l’uso conforme all’agevolazione doganale, è rimborsata la diffe-
+1 La restituzione dell’imposta è accordata per i seguenti lavori effettuati con le
 
-renza tra l’aliquota più elevata e quella inferiore.
+macchine di cui al capoverso 2:
 
 11
 12
 13
 
+a.
+
+lavori preparatori dell’estrazione della pietra da taglio naturale;
+
+b.
+
+sezionatura e spaccatura di grandi blocchi di roccia in loco;
+
 Nuovo testo giusta il n. I dell’O del DFF dell’11 set. 2006, in vigore dal 1° gen. 2007
 (RU 2006 3929).
 Abrogato dal n. I dell’O del DFF dell’11 set. 2006, con effetto dal 1° gen. 2007
 (RU 2006 3929).
-Introdotta dal n. I dell’O del DFF del 15 ott. 2002 (RU 2002 3647).
+Introdotta dal n. I dell’O del DFF del 29 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2697).
 
 5
 
 641.612
 
 Imposte
+
+c.
+
+trasporto dei blocchi al piazzale di lavorazione situato nel sedime della
+cava o nelle immediate vicinanze;
+
+d.
+
+sezionatura dei blocchi in lastrame.
+
+2 La restituzione dell’imposta è accordata per le macchine seguenti: scavatrici cingolate, scavatrici a ragno, trax, caricatrici pneumatiche, elevatori a forche, autogrù,
+dumper e compressori.
+
+Sezione 4b:14 Altre restituzioni dell’imposta
+Art. 10b15
+1 Le merci la cui utilizzazione non è nota al momento in cui sorge il credito fiscale
+vanno assoggettate all’aliquota d’imposta più elevata.
+2 Se è comprovato l’uso conforme all’agevolazione doganale, è rimborsata la diffe-
+
+renza tra l’aliquota più elevata e quella inferiore.
 
 Sezione 5: Disposizioni finali
 Art. 11
@@ -429,18 +456,42 @@ Abrogazione e modifica del diritto vigente
 1. Sono abrogate:
 a.
 
-l’ordinanza del 28 maggio 197514 concernente la restituzione del dazio sui
+l’ordinanza del 28 maggio 197516 concernente la restituzione del dazio sui
 carburanti;
 
 b.
 
-l’ordinanza del 15 agosto 197215 che regola la restituzione dei tributi doganali riscossi sui carburanti impiegati per scopi agricoli e forestali.
+l’ordinanza del 15 agosto 197217 che regola la restituzione dei tributi doganali riscossi sui carburanti impiegati per scopi agricoli e forestali.
 
-2. L’ordinanza del DFF del 5 novembre 198716 sulle merci reversali è modificata
+2. L’ordinanza del DFF del 5 novembre 198718 sulle merci reversali è modificata
 come segue:
 Allegato, parte II
 Abrogato
-3. L’ordinanza del DFF del 15 giugno 199017 sulle competenze penali dell’Amministrazione delle dogane è modificata come segue:
+
+14
+15
+16
+17
+18
+
+6
+
+Introdotta dal n. I dell’O del DFF del 15 ott. 2002 (RU 2002 3647). Originaria Sez. 4a.
+Originario art. 10a.
+[RU 1975 989, 1987 2345]
+[RU 1972 2117, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883 n. I, II, 1995 4425
+all. 1 n. II 1]
+[RU 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912, 1994 396
+808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 650 1409 2415 2553 2757, 1997
+48 art. 11 n. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063
+1381 1448 2201. RU 1999 2474 art. 3 lett. a]
+
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
+
+641.612
+
+3. L’ordinanza del DFF del 15 giugno 199019 sulle competenze penali
+dell’Amministrazione delle dogane è modificata come segue:
 Preambolo
 ...
 Art. 2 lett. a
@@ -451,32 +502,21 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1997.
 
-14
-15
-16
+19
 
-17
-
-6
-
-[RU 1975 989, 1987 2345]
-[RU 1972 2117, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883 n. I, II, 1995 4425
-all. 1 n. II 1]
-[RU 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912, 1994 396
-808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 650 1409 2415 2553 2757, 1997
-48 art. 11 n. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063
-1381 1448 2201. RU 1999 2474 art. 3 lett. a]
 [RU 1990 1036. RU 1999 746 art. 5]
+
+7
 
 641.612
 
-Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
+Imposte
 
-Allegato 118
+Allegato 120
 (art. 1)
 
 Agevolazioni fiscali
-Voce di tariffa19 Designazione della merce
+Voce di tariffa21 Designazione della merce
 
 Aliquota di favore
 Imposta
@@ -626,8 +666,10 @@ fr.
 2110
 2910
 
-18
-19
+20
+21
+
+8
 
 – gassosi:
 – – gas di petrolio
@@ -639,17 +681,15 @@ fr.
 esente
 esente
 
-Nuovo testo giusta il n. I dell’O del DFF del 23 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3383).
-RS 632.10, Allegato
-
-7
+Nuovo testo giusta il n. I dell’O del DFF del 23 nov. 2001 (RU 2001 3383). Aggiornato
+dal n. II dell’O del DFF del 29 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2697).
+RS 632.10, All.
 
 641.612
 
-Voce di tariffa
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
 
-Imposte
+Voce di tariffa
 
 Designazione della merce
 
@@ -718,24 +758,21 @@ Gruppo 2: Agricoltura, silvicoltura, pesca professionale
 benzina e sue frazioni
 olio diesel
 
-154.—
+154.–
 172.80
 
 esente
 esente
 
-Per l’agricoltura,
-la silvicoltura e la
-pesca professionale
+Per l’agricoltura, la
+silvicoltura,
+l’estrazione della
+pietra da taglio
+naturale e la pesca
+professionale
 
-Gruppo 3: Carburanti per determinate utilizzazioni stazionarie20
+Gruppo 3: Carburanti per determinate utilizzazioni stazionarie22
 2707.
-
-1010
-2010
-3010
-4010
-5010
 
 8.80
 8.80
@@ -777,22 +814,16 @@ o di minerali bituminosi
 1112
 1119
 1911
-1912
-1919
 
 benzina e sue frazioni
 white spirit
 oli di questa voce
 petrolio
-olio diesel
-oli di questa voce
 
 8.80
 9.20
 3.—
 9.50
-3.—
-3.—
 
 esente
 esente
@@ -802,17 +833,21 @@ esente
 esente
 esente
 
+1010
+2010
+3010
+4010
+5010
 6010
 9110
 9910
+
 2709.
 2710.
 
-20
+22
 
-21
-
-8
+23
 
 – Propulsione di
 motori per impianti
@@ -821,7 +856,7 @@ di cogenerazione
 produzione di
 energia elettrica
 (propulsione di
-generatori)21
+generatori)23
 – Prova al banco
 di motori nuovi di
 costruzione propria
@@ -833,17 +868,21 @@ Sono reputati impianti fissi per la produzione d’energia elettrica anche gli i
 trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine
 e veicoli diesel-elettrici.
 
+9
+
 641.612
 
-Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
-
 Voce di tariffa
+
+Imposte
 
 Designazione della merce
 
 Aliquota di favore
 Imposta
 
+1912
+1919
 2901.
 
 2902.
@@ -857,6 +896,8 @@ Imposta
 3814.
 
 3817.
+
+10
 
 1091
 2421
@@ -895,6 +936,8 @@ Imposta
 
 0010
 
+olio diesel
+oli di questa voce
 Idrocarburi aciclici,
 diversi da quelli gassosi
 Idrocarburi ciclici
@@ -924,11 +967,11 @@ per togliere pitture e vernici
 Alchilbenzeni e alchilnaftaleni
 in miscele
 
-Impiego
-
 Supplemento
 fiscale
 
+3.—
+3.—
 8.80
 8.80
 8.80
@@ -1011,13 +1054,13 @@ esente
 
 esente
 
-9
+Impiego
 
 641.612
 
-Voce di tariffa
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
 
-Imposte
+Voce di tariffa
 
 Designazione della merce
 
@@ -1071,10 +1114,10 @@ fiscale
 esente
 
 – Propulsione di motori per impianti di
-cogenerazione22
+cogenerazione24
 – Impianti fissi per la
 produzione di energia elettrica
-(propulsione di generatori) 23
+(propulsione di generatori) 25
 
 per 1000 l
 a 15°C
@@ -1151,10 +1194,8 @@ fr.
 
 2901.
 
-22
-23
-
-10
+24
+25
 
 1011
 2110
@@ -1193,11 +1234,13 @@ Sono reputati impianti fissi per la produzione d’energia elettrica anche gli i
 trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine
 e veicoli diesel-elettrici.
 
+11
+
 641.612
 
-Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
-
 Voce di tariffa
+
+Imposte
 
 Designazione della merce
 
@@ -1221,6 +1264,8 @@ Gruppo 4: Altri
 2710.
 2905.
 3824.
+
+12
 
 1191
 
@@ -1301,11 +1346,9 @@ nella silvicoltura,
 sempre che non si
 eseguano trasporti
 
-11
-
 641.612
 
-Imposte
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
 
 Allegato 2
 (art. 4 cpv. 2)
@@ -1314,18 +1357,18 @@ Consumo secondo norma (agricoltura)
 Cifra
 di superficie
 
-Consumo secondo le norme in litri
-
-Benzina
-
-Olio diesel
-
 1
 2
 3
 4
 5
 6
+
+Consumo secondo le norme in litri
+
+Benzina
+
+Olio diesel
 
 242
 397
@@ -1341,16 +1384,8 @@ Olio diesel
 638
 741
 
-12
-
 Cifra
 di superficie
-
-Consumo secondo le norme in litri
-
-Benzina
-
-Olio diesel
 
 7
 8
@@ -1358,6 +1393,12 @@ Olio diesel
 10
 11
 12
+
+Consumo secondo le norme in litri
+
+Benzina
+
+Olio diesel
 
 1092
 1216
@@ -1373,9 +1414,11 @@ Olio diesel
 1196
 1275
 
+13
+
 641.612
 
-Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
+Imposte
 
 Allegato 3
 (art. 10 cpv. 1)
@@ -1384,7 +1427,10 @@ Consumo secondo norma (silvicoltura)
 Consumo secondo le norme
 in litri
 
-1. Trasporti, nelle foreste, sino al posto di lavoro, di operai, materiale e macchine con trattori, carri con motore, automezzi di trasporto con dispositivo di caricamento a griffa e veicoli per terreno vario propri:
+1. Trasporti, nelle foreste, sino al posto di lavoro, di operai,
+materiale e macchine con trattori, carri con motore, automezzi di
+trasporto con dispositivo di caricamento a griffa e veicoli per
+terreno vario propri:
 – sino a 500 ettari di bosco, per ettaro
 – di più di 500 ettari di bosco, per ettaro
 2. Lavori di piantagione e di cura delle piante con macchine proprie
@@ -1418,6 +1464,8 @@ per m3 di legname trasportato
 b. trasporto con argani a motore, gru-teleferiche fisse e mobili
 – sino a 800 metri, per m3 di legname trasportato
 – più di 800 metri, per m3 di legname trasportato
+
+14
 
 Benzina
 
@@ -1478,11 +1526,3 @@ Olio diesel
 
 0,8
 0,9
-
-13
-
-641.612
-
-14
-
-Imposte

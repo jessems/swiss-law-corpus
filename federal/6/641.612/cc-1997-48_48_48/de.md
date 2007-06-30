@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Verordnung des EFD vom 28. November 1996 über die Steuerbegünstigungen und den Verzugszins bei der Mineralölsteuer"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20070101-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ den Verzugszins bei der Mineralölsteuer1
 
 641.612
 
-vom 28. November 1996 (Stand am 3. Oktober 2006)
+vom 28. November 1996 (Stand am 1. Juli 2007)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf das Mineralölsteuergesetz vom 21. Juni 19962
@@ -33,9 +33,9 @@ Art. 2
 Verzugszins
 
 1 Der Verzugszinssatz beträgt 5 Prozent.
-2 Einsprachen und Beschwerden gegen Verfügungen, mit denen eine Abgabe festge-
+2 Einsprachen und Beschwerden gegen Verfügungen, mit denen eine Abgabe fest-
 
-setzt wird, hemmen den Beginn der Zinspflicht nicht.
+gesetzt wird, hemmen den Beginn der Zinspflicht nicht.
 
 1a. Abschnitt:4 Steuerbefreiung von Flugtreibstoffen
 Art. 2a
@@ -146,7 +146,8 @@ gemäht wurden;
 
 c.
 
-offenes Ackerland, das heisst Flächen, auf denen Getreide, Mais, Futteroder Zuckerrüben, Kartoffeln, Ölfrüchte, Drescherbsen, Tabak, Hopfen, Gespinstpflanzen oder Heilpflanzen angebaut und deren Böden während der
+offenes Ackerland, das heisst Flächen, auf denen Getreide, Mais, Futteroder Zuckerrüben, Kartoffeln, Ölfrüchte, Drescherbsen, Tabak, Hopfen,
+Gespinstpflanzen oder Heilpflanzen angebaut und deren Böden während der
 Rückerstattungsperiode mindestens einmal mit einem Motorgerät bearbeitet
 wurden;
 
@@ -191,12 +192,10 @@ Faktor
 
 a.7 Wiesland:
 – extensiv genutzt
-–
+– anderes
 
 7
 8
-
-anderes
 
 1
 0,7
@@ -258,6 +257,8 @@ Fassung gemäss Ziff. I der V des EFD vom 11. Sept. 2006, in Kraft seit 1. Jan. 
 641.612
 
 Steuern
+
+Faktor
 
 k.
 
@@ -353,9 +354,7 @@ Verschiedene Treibstoffarten
 1 Der Normverbrauch nach Artikel 4 wird wie folgt auf die Treibstoffarten aufge-
 
 teilt: 16 % Benzin, 84 % Dieselöl.11
-2 Petrol, White Spirit und Treibstoffe aus erneuerbaren Rohstoffen sind dem Dieselöl
 
-gleichgestellt.
 9
 10
 11
@@ -373,13 +372,17 @@ Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
 641.612
 
+2 Petrol, White Spirit und Treibstoffe aus erneuerbaren Rohstoffen sind dem Die-
+
+selöl gleichgestellt.
 Art. 912
 
 4. Abschnitt: Steuerrückerstattung an die Forstwirtschaft
 Art. 10
 1 Die Rückerstattung wird für die im Anhang 3 aufgeführten Maschinen, Fahrzeuge,
 
-Arbeiten und Transporte gewährt und nach den dort aufgeführten Normsätzen berechnet.
+Arbeiten und Transporte gewährt und nach den dort aufgeführten Normsätzen
+berechnet.
 2 Werden verschiedene Treibstoffarten verwendet, so wird der Normverbrauch für
 
 die verschiedenen Transporte und Arbeiten nach Anhang 3 wie folgt berechnet:
@@ -398,8 +401,48 @@ Maschinen mit Benzin- bzw. mit Dieselmotor getrennte Angaben über Mengen und Fl
 
 nen, die den Wald auf eigene Rechnung und Gefahr bewirtschaften.
 
-4a. Abschnitt:13 Andere Steuerrückerstattungen
+4a. Abschnitt:13
+Steuerrückerstattung an den Naturwerkstein-Abbau
 Art. 10a
+1 Die Rückerstattung wird für folgende mit Maschinen nach Absatz 2 durchgeführte
+
+Arbeiten gewährt:
+a.
+
+Vorbereitungsarbeiten für den Naturwerkstein-Abbau;
+
+b.
+
+Spalten und Sägen grosser Blöcke aus dem gewachsenen Fels;
+
+c.
+
+Beförderung der Blöcke zum Verarbeitungswerkplatz im Steinbruchareal
+oder in dessen unmittelbarer Nähe;
+
+d.
+
+Sägen der Blöcke zu Unmassplatten.
+
+2 Die Rückerstattung wird für folgende Maschinen gewährt: Raupenbagger, Schreit-
+
+bagger, Trax, Pneulader, Hubstapler, Motorkräne, Dumper, Kompressoren.
+12
+13
+
+Aufgehoben durch Ziff. I der V des EFD vom 11. Sept. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 3929).
+Eingefügt durch Ziff. I der V des EFD vom 29. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2697).
+
+5
+
+641.612
+
+Steuern
+
+4b. Abschnitt:14 Andere Steuerrückerstattungen
+Art. 10b15
 1 Waren, deren Verwendung im Zeitpunkt der Entstehung der Steuerforderung nicht
 
 bekannt ist, sind zum höheren Satz zu versteuern.
@@ -415,65 +458,67 @@ Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
 a.
 
-12
-13
-14
+die Verordnung vom 28. Mai 197516 über die Rückerstattung von Treibstoffzöllen;
 
-die Verordnung vom 28. Mai 197514 über die Rückerstattung von Treibstoffzöllen;
-
-Aufgehoben durch Ziff. I der V des EFD vom 11. Sept. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 3929).
-Eingefügt durch Ziff. I der V des EFD vom 15. Okt. 2002 (AS 2002 3647).
-[AS 1975 989, 1987 2345]
-
-5
-
-641.612
 b.
 
-Steuern
+die Verordnung vom 15. August 197217 über die Rückerstattung der Treibstoff-Zollabgaben an die Land- und Forstwirtschaft.
 
-die Verordnung vom 15. August 197215 über die Rückerstattung der Treibstoff-Zollabgaben an die Land- und Forstwirtschaft.
-
-2. Die Revers-Verordnung vom 5. November 198716 wird wie folgt geändert:
+2. Die Revers-Verordnung vom 5. November 198718 wird wie folgt geändert:
 Anhang, Teil II
 Aufgehoben
-3. Die Verordnung des EFD vom 15. Juni 199017 über die Strafkompetenzen der
+3. Die Verordnung des EFD vom 15. Juni 199019 über die Strafkompetenzen der
 Zollverwaltung wird wie folgt geändert:
 Ingress
 ...
 Art. 2 Bst. a
 ...
+
+14
+
+15
+16
+17
+18
+
+19
+
+6
+
+Ursprünglich 4a. Abschn. Eingefügt durch Ziff. I der V des EFD vom 15. Okt. 2002
+(AS 2002 3647). Fassung gemäss Ziff. I der V des EFD vom 29. Mai 2007, in Kraft seit
+1. Juli 2007(AS 2007 2697).
+Bisheriger Art. 10a.
+[AS 1975 989, 1987 2345]
+[AS 1972 2287, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883, 1995 4425 Anhang
+1 Ziff. II 1]
+[AS 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912,
+1994 396 808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757,
+1997 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063 1381 1448
+2201. AS 1999 2474 Art. 3 Bst. a]
+[AS 1990 1036. AS 1999 746 Art. 5]
+
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
+
 Art. 12
+
+641.612
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-15
-16
-
-17
-
-6
-
-[AS 1972 2287, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883, 1995 4425 Anhang
-1 Ziff. II 1]
-[AS 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912, 1994 396
-808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757, 1997 205
-880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063 1381 1448 2201. AS
-1999 2474 Art. 3 Bst. a]
-[AS 1990 1036. AS 1999 746 Art. 5]
+7
 
 641.612
 
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
+Steuern
 
-Anhang 118
+Anhang 120
 (Art. 1)
 
 Steuerbegünstigungen
-Zolltarifnummer19
+Zolltarifnummer21
 
 Warenbezeichnung
 
@@ -620,9 +665,11 @@ Fr.
 2110
 2910
 
-18
+20
 
-19
+21
+
+8
 
 – in gasförmigem Zustand:
 – – Erdgas
@@ -635,17 +682,15 @@ frei
 frei
 
 Bereinigt gemäss Ziff. I der V des EFD vom 8. Dez. 1998 (AS 1999 595), 30. März 1999
-(AS 1999 2707), 30. Okt. 2001 (AS 2001 2754) und 23. Nov. 2001, in Kraft seit
-1. Jan. 2002 (AS 2001 3383).
+(AS 1999 2707), 30. Okt. 2001 (AS 2001 2754), 23. Nov. 2001(AS 2001 3383) und
+Ziff. II der V des EFD vom 29. Mai 2007, in Kraft seit 1. Juli 2007 (AS 2007 2697).
 Siehe SR 632.10 Anhang
-
-7
 
 641.612
 
-Zolltarifnummer
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
-Steuern
+Zolltarifnummer
 
 Warenbezeichnung
 
@@ -720,11 +765,10 @@ Dieselöl
 frei
 frei
 
-Für die Land- und
-Forstwirtschaft sowie
+Für die Land- und Forstwirtschaft, den Naturwerkstein-Abbau sowie
 die Berufsfischerei
 
-Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen20
+Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen22
 2707.
 
 1010
@@ -739,8 +783,6 @@ Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen20
 2709.
 
 2710.
-
-20
 
 Benzol
 Toluol
@@ -805,25 +847,27 @@ frei
 für Wärme-KraftKopplungsanlagen
 – Stationäre Stromerzeugungsanlagen
 (Antrieb von
-Generatoren)21
+Generatoren)23
 – Ausprobieren von
 neuen Motoren eigener Konstruktion auf
 dem Prüfstand
 
+22
+
 Stationäre Verbrennungsmotoren und Gasturbinen dürfen nur mit Brenn- und Treibstoffen
 nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dez. 1985 (SR 814.318.142.1)
 betrieben werden.
-21 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
+23 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
 arbeitende Stromerzeugungsanlagen, hingegen nicht Generatoren von dieselelektrischen
 Maschinen und Fahrzeugen.
 
-8
+9
 
 641.612
 
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
-
 Zolltarifnummer
+
+Steuern
 
 Warenbezeichnung
 
@@ -844,6 +888,8 @@ Steuer
 3811.
 
 3814.
+
+10
 
 1091
 2421
@@ -996,13 +1042,11 @@ frei
 
 frei
 
-9
-
 641.612
 
-Zolltarifnummer
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
-Steuern
+Zolltarifnummer
 
 Warenbezeichnung
 
@@ -1035,18 +1079,12 @@ Heizöle zu Feuerungszwecken:
 Verwendung
 Steuerzuschlag
 
+8.80 frei
 8.80
 
 frei
 
-8.80
-
-frei
-
-8.80
-
-frei
-
+8.80 frei
 3.—
 
 frei
@@ -1061,10 +1099,10 @@ Fr.
 frei
 
 – Antrieb von Motoren
-für Wärme-KraftKopplungsanlagen22
+für Wärme-KraftKopplungsanlagen24
 – Stationäre Stromerzeugungsanlagen
 (Antrieb von
-Generatoren)23
+Generatoren)25
 
 je 1000 l
 bei 15 °C
@@ -1137,8 +1175,6 @@ Fr.
 
 2901.
 
-22
-
 1011
 2110
 
@@ -1155,19 +1191,21 @@ frei
 Gasturbinen und
 -motoren stationärer
 
+24
+
 Heizöl zu Feuerungszwecken darf nur verwendet werden, wenn der Verbraucher bei der
 Oberzolldirektion eine Verwendungsverpflichtung hinterlegt hat.
-23 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
+25 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
 arbeitende Stromerzeugungsanlagen, hingegen nicht Generatoren von dieselelektrischen
 Maschinen und Fahrzeugen.
 
-10
+11
 
 641.612
 
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
-
 Zolltarifnummer
+
+Steuern
 
 Warenbezeichnung
 
@@ -1210,6 +1248,8 @@ Gruppe 4: andere
 2905.
 3824.
 
+12
+
 1191
 
 Benzin und seine Fraktionen
@@ -1229,10 +1269,6 @@ frei
 1911
 
 Flugpetrol
-
-frei
-
-frei
 
 1911
 
@@ -1266,6 +1302,10 @@ Rapsmethylester
 
 frei
 
+frei
+
+frei
+
 Petrochemische
 Umwandlung
 Industrielle Feuerung
@@ -1287,11 +1327,9 @@ Forstwirtschaft,
 sofern nicht Transporte
 ausgeführt werden
 
-11
-
 641.612
 
-Steuern
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
 Anhang 2
 (Art. 4 Abs. 2)
@@ -1305,8 +1343,6 @@ Flächenziffer
 4
 5
 6
-
-12
 
 Normverbrauch in Liter
 Benzin
@@ -1355,9 +1391,11 @@ Dieselöl
 1196
 1275
 
+13
+
 641.612
 
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
+Steuern
 
 Anhang 3
 (Art. 10 Abs. 1)
@@ -1373,11 +1411,13 @@ im Wald:
 2. Arbeiten zur Bestandesbegründung und Bestandespflege mit
 eigenen oder fremden Maschinen:
 a. Pflanz- bzw. Forstgartenbetriebe:
-– Bodenbearbeitungsmaschinen, je Hektare bearbeitete Fläche
+– Bodenbearbeitungsmaschinen, je Hektare bearbeitete
+Fläche
 – Motorspritzen, je Hektare gespritzte Fläche
 b. Pflanzungen und Jungwaldpflege:
 – Pflanzlochbohrer, je Hektare bepflanzte Fläche
-– Säuberungs- und Durchforstungsgeräte, je Hektare gepflegte Fläche
+– Säuberungs- und Durchforstungsgeräte, je Hektare
+gepflegte Fläche
 3. Arbeiten zur Holzgewinnung, Fällen und Aufrüsten mit eigenen
 oder fremden Maschinen:
 – Motorsägen, je Kubikmeter Festmeter
@@ -1390,11 +1430,14 @@ oder fremden Maschinen:
 – Gross-Schnitzelmaschinen über 100 PS, je Kubikmeter
 Schnitzel
 4. Holztransporte mit eigenen oder fremden Maschinen und Fahrzeugen:
-a. Rücken mit Traktoren, Motorkarren, Rückezügen und Geländefahrzeugen, ausgenommen Vollernter, je Kubikmeter
+a. Rücken mit Traktoren, Motorkarren, Rückezügen und
+Geländefahrzeugen, ausgenommen Vollernter, je Kubikmeter
 transportiertes Holz
 b. Rücken mit Motorseilwinden, Festseilkranen und Mobilseilkranen
 – bis 800 m, je Kubikmeter geseiltes Holz
 – über 800 m, je Kubikmeter geseiltes Holz
+
+14
 
 Benzin
 
@@ -1451,11 +1494,3 @@ Dieselöl
 
 0,8
 0,9
-
-13
-
-641.612
-
-14
-
-Steuern
