@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG)"
 short: "OSG"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20070101-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la sicurezza dei giocattoli
 817.044.1
 
 (Ordinanza sui giocattoli, OSG)
-del 27 marzo 2002 (Stato 12 dicembre 2006)
+del 27 marzo 2002 (Stato 1° luglio 2007)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 31 capoverso 5 e 43 capoverso 3 dell’ordinanza del
@@ -414,7 +414,7 @@ strangolamento o soffocazione.
 Nuovo testo giusta il n. I dell’O del DFI del 2 ott. 2003 (RU 2003 3733). Aggiornato dal
 n. II 4 dell’O del DFI del 28 giu. 2005 concernente l’abrogazione e la modifica di ordinanze
 in relazione con l’entrata in vigore della legge sui prodotti chimici (RU 2005 3389), dal n. II
-cpv. 2 dell’O del DFI del 23 nov. 2005 (RU 2005 6585) e dal n. I dell’O dell'UFSP del
+cpv. 2 dell’O del DFI del 23 nov. 2005 (RU 2005 6585) e dal n. I dell’O dell’UFSP del
 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5157).
 
 Giocattoli
@@ -835,105 +835,93 @@ Gazzetta Ufficiale
 CE
 
 EN 71-1:2005
-
-Sicurezza dei giocattoli – Parte 1: proprietà
-meccaniche e fisiche *
-
-(pendente)
-
-con corrigendum AC:2006
-
+Sicurezza dei giocattoli – Parte 1: Proprietà
+2007/C 127/02
+con emendamento A3:2006 meccaniche e fisiche*
+e corrigendum AC:2006
 * La norma EN 71-1:2005 riguarda solo i rischi
 causati da «palline» (che la norma definisce
-«oggetti sferici, ovoidali o ellissoidali»)
-destinate a essere lanciate, spinte, colpite con
-un calcio, lasciate cadere o fatte rimbalzare. I
-giocattoli contenenti palline che non rientrano
-nella norma sono soggetti a un certificato di
-prova del campione prima di essere immessi
-sul mercato.
+«oggetti sferici, ovoidali, o ellissoidali») destinate a essere lanciate, spinte, colpite con un
+calcio, lasciate cadere o fatte rimbalzare. I giocattoli contenenti palline che non rientrano nella
+norma devono aver ottenuto un certificato del
+tipo prima di essere immessi in commercio.
+I giocattoli in forma di tazza, ciotola o in forma di
+una metà d’uovo aventi un’apertura più o meno
+rotonda, ovale o ellittica destinati ad essere usati per
+bere, come ad esempio i servizi da tè giocattolo,
+possono presentare un rischio per la salute dei
+bambini. Tali giocattoli non sono coperti dalla
+norma, ragion per cui questi prodotti devono essere
+corredati di un certificato del tipo.
 EN 71-2:2006
-Sicurezza dei giocattoli – Parte 2: infiammabilità
+Sicurezza dei giocattoli – Parte 2: Infiammabilità 2006/C 258/07
+con corrigendum AC:2006
 EN 71-3:1994
-Sicurezza dei giocattoli – Parte 3: migrazione di
-con emendamento A1:2000 ecerti elementi
+Sicurezza dei giocattoli – Parte 3: Migrazione
+2006/C 258/07
+con corrigendum AC:2002, di alcuni elementi
+emendamento A1:2000 e
 corrigendum AC:2000
 EN 71-4:1990
-Sicurezza dei giocattoli – Parte 4: valigette per
-con emendamenti A1:1998 esperimenti chimici e attività connesse
+Sicurezza dei giocattoli – Parte 4: Set sperimentali 2005/C 188/02
+con emendamenti A1:1998 per chimica e attività connesse
 e A2:2003
 EN 71-5:1993
-Sicurezza dei giocattoli – Parte 5: giochi chimici
-(set), escluse valigette per esperimenti chimici
-emendamento A1
+Sicurezza dei giocattoli – Parte 5: Giochi chimici 2005/C 188/02
+(set), esclusi i set sperimentali per chimica
+con emendamento A1:2006
+2006/C 258/07
 EN 71-6:1994
+Sicurezza dei giocattoli – Parte 6: Simbolo
+2005/C 188/02
+grafico per l’etichettatura di avvertimento sull’età
 EN 71-7:2002
-EN 71-8:2003
-con emendamento A2
-EN 50088:1996
-con emendamenti A1:1996,
-A2:1997 e A3:2002**
+Sicurezza dei giocattoli – Parte 7: Pitture a dito – 2005/C 188/02
+Requisiti e metodi di prova
 
 29
-
 30
 
-(pendente)
-
-2003/C 297/05
-(pendente)
-2005/C 188/02
-2005/C 188/02
-2005/C 188/02
-
-(pendente)
-Sicurezza dei giocattoli – Parte 6: simbolo grafico 2005/C 188/02
-per l’etichettatura di avvertenze sull’età
-Sicurezza dei giocattoli – Parte 7: pitture a dito
-2005/C 188/02
--Requisiti e metodi di prova
-Sicurezza dei giocattoli – Parte 8: altalene, scivoli e2005/C 188/02
-altri giocattoli simili per uso domestico all’aperto e
-in casa
-(pendente)
-Sicurezza dei giocattoli elettrici
-2005/C 188/02
-
 Introdotto dal n. II cpv. 3 dell’O del DFI del 23 nov. 2005 (RU 2005 6585). Nuovo testo
-giusta il n. II dell’O dell'UFSP del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006
-5157).
+giusta il n. I dell’O dell’UFSP del 19 giu. 2007 (RU 2007 2937).
 I testi delle presenti norme, escluse quelle elettrotecniche, possono essere ottenuti presso il
-Centro d’informazione svizzero per norme tecniche della SNV (switec),
-Bürglistrasse 29, 8400 Winterthur, telefono: 052 224 54 54, fax: 052 224 54 74. Le norme
-elettrotecniche sono ottenibili presso l’Associazione svizzera degli elettrotecnici (ASE),
+Centro d’informazione svizzero per norme tecniche della SNV (switec), Bürglistrasse 29,
+8400 Winterthur, telefono: 052 224 54 54, fax: 052 224 54 74; www.snv.ch. Le norme elettrotecniche sono ottenibili presso l’Associazione svizzera degli elettrotecnici (ASE),
 Vendita norme e stampati, Luppmenstrasse 1, 8320 Fehraltdorf; telefono:
-044 956 11 65/66, fax: 044 956 11 68; www.snv.ch
+044 956 11 65/66, fax: 044 956 11 68; www.electrosuisse.ch
 
 13
 
 817.044.1
 
-Derrate alimentari e oggetti d'uso
-
 Numero
 
+EN 71-8:2003
+
+Derrate alimentari e oggetti d'uso
+
 Titolo
+
+Sicurezza dei giocattoli – Parte 8: Altalene,
+scivoli e giocattoli di attività similari ad uso
+con emendamento A1:2006, familiare per interno ed esterno
+emendamento A2:2005
+EN 62115:2005**
+Sicurezza dei giocattoli elettrici
+(IEC 62115 + A1:2004 [Modificata])
+**
+
+14
 
 Riferimenti
 Gazzetta Ufficiale
 CE
 
-EN 62115:2005
-
-Sicurezza dei giocattoli elettrici
-(IEC 62115 + A1:2004 [Modificata])
-
+2005/C 188/02
+2006/C 258/07
+(pendente)
 2006/C 56/03
 
-**
-
-14
-
-La presente norma e i suoi emendamenti A1 - A3 possono essere
-2006/C 56/03
-applicati per la valutazione di conformità ancora fino al 31 dicembre 2007.
+La norma EN 50088 e i suoi emendamenti A1:1996, A2:1997 e A3:2002 2006/C 56/03
+possono essere applicati per la valutazione di conformità ancora fino al
+31 dicembre 2007.
