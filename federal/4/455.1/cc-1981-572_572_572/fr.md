@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/572_572_572"
 title: "Ordonnance du 27 mai 1981 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2006-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/572_572_572/20060502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-572_572_572-20060502-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/572_572_572/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-572_572_572-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455.1
 
 (OPAn)1
-du 27 mai 1981 (Etat le 29 août 2006)
+du 27 mai 1981 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 33 de la loi du 9 mars 1978 sur la protection des animaux2 et 6, al. 3,
@@ -985,7 +985,9 @@ Protection des animaux – O
 
 a.42 mammifères, à l’exclusion des lamas, des alpagas et de leurs hybrides, des
 insectivores et des petits rongeurs;
-b.43 autruches, kiwis, manchots, pélicans, cormorans, anhingas, échassiers, flamants, rapaces diurnes, grues, limicoles, aras et cacatoès de grande taille, rapaces nocturnes, engoulevents, colibris, trogons, calaos de grande taille, nectariniidés, paradisiers;
+b.43 autruches, kiwis, manchots, pélicans, cormorans, anhingas, échassiers, flamants, rapaces diurnes, grues, limicoles, aras et cacatoès de grande taille,
+rapaces nocturnes, engoulevents, colibris, trogons, calaos de grande taille,
+nectariniidés, paradisiers;
 c.44 tortues géantes et sillonnées, tortues de mer, crocodiles, iguanes de grande
 taille, Chamaeleo calyptratus, tégus de grande taille, sphénodons, varans
 dont la longueur totale dépasse un mètre à l’âge adulte, Varanus mitchelli,
@@ -1237,13 +1239,7 @@ teur n’entend pas les exposer, l’autorité cantonale peut également délivr
 3 L’autorisation de faire de la publicité au moyen d’animaux est délivrée au requé-
 
 rant qui offre toute garantie que les animaux ne subiront ni maux ni dommages.
-Art. 48
 
-Teneur de l’autorisation
-
-1 L’autorité cantonale détermine s’il y a lieu de faire appel à des gardiens titulaires
-
-du certificat de capacité et, dans l’affirmative, elle en fixe le nombre. L’autorisation
 50
 
 18
@@ -1252,8 +1248,15 @@ RS 916.401
 
 Protection des animaux – O
 
+Art. 48
+
 455.1
 
+Teneur de l’autorisation
+
+1 L’autorité cantonale détermine s’il y a lieu de faire appel à des gardiens titulaires
+
+du certificat de capacité et, dans l’affirmative, elle en fixe le nombre. L’autorisation
 de pratiquer le commerce d’un nombre limité d’animaux peut aussi être délivrée au
 requérant qui n’a pas de certificat de capacité mais peut attester de connaissances
 suffisantes en matière de détention des animaux entrant en ligne de compte.
@@ -1311,7 +1314,6 @@ Art. 51a51
 Limite d’âge pour l’achat d’animaux
 
 Il est interdit de vendre des animaux à des personnes de moins de 16 ans sans le consentement exprès de ceux qui exercent l’autorité parentale.
-
 51
 
 Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
@@ -1433,7 +1435,8 @@ Moyens de transport
 a.
 
 toutes les parties avec lesquelles les animaux entrent en contact doivent être
-faites d’un matériau non préjudiciable à leur santé et être conçues de telle façon que le risque de blessure soit minime.
+faites d’un matériau non préjudiciable à leur santé et être conçues de telle
+façon que le risque de blessure soit minime.
 
 b.
 
@@ -1519,8 +1522,9 @@ façon que le risque de blessure soit minime;
 
 b.
 
-être assez solides pour pouvoir supporter sans dommages essentiels les efforts normaux auxquels ils sont soumis durant le transport et pour ne pas être
-détruits par les animaux,
+être assez solides pour pouvoir supporter sans dommages essentiels les
+efforts normaux auxquels ils sont soumis durant le transport et pour ne pas
+être détruits par les animaux,
 
 c.
 
@@ -1576,15 +1580,157 @@ Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er
 
 Protection de la nature et du paysage
 
-Art. 5764
+Chapitre 6a Transports internationaux d’animaux64
+Art. 5765
+
+Contrôles des lots d’animaux
+
+1 Les
+
+lots d’animaux doivent bénéficier d’un traitement prioritaire aux postes
+d’inspection frontaliers.
+
+2 Les lots d’animaux ne peuvent être retenus que si cette mesure est nécessaire pour
+
+la protection des animaux ou pour les contrôles sanitaires.
+3 Les postes d’inspection où sont accomplies les formalités d’entrée et de transit
+
+doivent être informés le plus rapidement possible de l’arrivée des lots d’animaux.
+Art. 57a66
+
+Autorisation
+
+1 Les entreprises qui transportent des animaux à destination ou en provenance de
+
+l’étranger à titre professionnel doivent être titulaires d’une autorisation du canton.
+2 L’autorisation est délivrée uniquement si l’entreprise remplit les conditions fixées
+
+dans la présente ordonnance.
+3 L’autorisation est délivrée pour un an.
+4 L’entreprise qui a son domicile dans un Etat membre de l’Union européenne doit
+
+présenter sur demande une autorisation délivrée par l’autorité compétente de ce pays.
+5 Une copie de l’autorisation doit accompagner tout lot d’animaux.
+
+Art. 57b67
+
+Annonce d’infractions
+
+L’Office fédéral transmet à l’Etat dans lequel l’entreprise est enregistrée des informations détaillées sur les infractions constatées si cet Etat est partie à la Convention
+européenne du 6 novembre 2003 sur la protection des animaux en transport international68.
+
+64
+
+65
+
+66
+
+67
+
+68
+
+24
+
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+Abrogé par le ch. I de l’O du 14 mai 1997 (RO 1997 1121). Nouvelle teneur selon le
+ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation, le transit et
+l’exportation d’animaux et de produits animaux, en vigueur depuis le 1er juillet 2007
+(RS 916.443.10).
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+RS 0.452
+
+Protection des animaux – O
+
+Art. 57c69
+
+455.1
+
+Plan de marche
+
+1 Si la durée du transport à destination ou en provenance de l’étranger dépasse huit
+
+heures, un plan de marche conforme au modèle de l’Office fédéral doit être établi
+pour le transport professionnel de bétail bovin, de buffles, de chevaux, de moutons,
+de chèvres et de porcs.
+2 La personne responsable du bien-être des animaux inscrit dans le plan de marche
+
+les heures et les lieux où les animaux ont été affouragés et abreuvés et où ils ont eu
+du repos. Le document doit être présenté sur demande à l’autorité compétente.
+Art. 57d70
+
+Equipements particuliers
+
+Des équipements appropriés pour le chargement et le déchargement doivent être
+emportés dans les véhicules.
+Art. 57e71
+
+Dispositions particulières
+
+1 Les femelles mammifères gestantes ne doivent pas être transportées pendant une
+
+période correspondant au moins à 10% de la durée de la gestation avant la mise bas,
+et pendant au moins une semaine après la mise bas.
+2 Les très jeunes mammifères ne doivent pas être transportés avant la cicatrisation
+
+complète de l’ombilic.
+3 Avant leur chargement en vue d’un transport international à titre professionnel, les
+
+animaux doivent être examinés par un vétérinaire officiel quant à leur aptitude au
+transport. Sont exceptés les transports de chevaux, si ces animaux sont munis d’un
+passeport pour chevaux.
+Art. 57f72
+
+Transit d’animaux
+
+Le transit par la Suisse du bétail bovin, des buffles, des moutons, des chèvres et des
+porcs ne peut s’opérer que par le rail ou par avion.
+
+69
+
+70
+
+71
+
+72
+
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+
+25
+
+455.1
+Art. 57g73
+
+Protection de la nature et du paysage
+
+Transport par avion
+
+Le transport d’animaux par avion doit remplir les conditions fixées par l’IATA74.
 
 Chapitre 7
 Section 1
 
 Expériences sur animaux
-Animaux d’expérience65
+Animaux d’expérience75
 
-Art. 5866
+Art. 5876
 
 Champ d’application et définition
 
@@ -1594,7 +1740,7 @@ vertébrés, aux décapodes (Decapoda) et aux céphalopodes (Cephalopoda).
 2 Sont réputés animaux d’expérience tous les animaux selon l’al. 1 qui sont utilisés
 
 pour des expériences ou qui sont destinés à l’être.
-Art. 58a67
+Art. 58a77
 
 Détention
 
@@ -1605,7 +1751,7 @@ animaux d’expérience.
 
 sont nécessaires pour atteindre le but de l’expérience et où elles sont autorisées; leur
 durée doit être la plus courte possible.
-Art. 5968
+Art. 5978
 
 Prescriptions particulières concernant la détention
 
@@ -1622,19 +1768,20 @@ doivent aussi être évités lorsqu’on s’occupe des animaux.
 3 Les animaux d’expérience doivent être accoutumés au contact de l’homme avant
 
 que ne débute une expérience.
-4 Les primates, les chats et les chiens, à l’exception des animaux insociables, doivent
+73
 
-être détenus avec leurs congénères.
+74
+75
+76
+77
+78
 
-64
-65
-66
-67
-68
+26
 
-24
-
-Abrogé par le ch. I de l’O du 14 mai 1997 (RO 1997 1121).
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+http://www.iata.org/ps/publications/9105.htm
 Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
 (RO 1997 1121).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
@@ -1646,9 +1793,12 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1e
 
 Protection des animaux – O
 
-Art. 59a69
-
 455.1
+
+4 Les primates, les chats et les chiens, à l’exception des animaux insociables, doivent
+
+être détenus avec leurs congénères.
+Art. 59a79
 
 Provenance
 
@@ -1663,7 +1813,7 @@ s’ils appartiennent à des espèces qu’il est difficile d’élever en nombr
 
 n’ont pas été élevés spécialement à cette fin. Font exception les chats, les chiens et
 les lapins.
-Art. 59b70
+Art. 59b80
 
 Elevages et commerces d’animaux d’expérience reconnus
 
@@ -1672,33 +1822,18 @@ Elevages et commerces d’animaux d’expérience reconnus
 cer à l’autorité cantonale en déposant une demande de reconnaissance de l’exploitation. Il indiquera notamment la personne responsable, l’espèce et le nombre d’animaux ainsi que le volume du commerce.
 2 Une exploitation sera reconnue si les conditions énoncées aux art. 11, 58a et 59, et
 
-si les conditions pour le contrôle d’effectif visé à l’art. 63 sont réunies.71
-Art. 59c72
+si les conditions pour le contrôle d’effectif visé à l’art. 63 sont réunies.81
+Art. 59c82
 
 Marquage
 
 Les primates, les chiens et les chats prévus pour les expériences doivent être marqués
 de manière indélébile, en règle générale avant le sevrage.
 
-Section 1a
-
-Formation et perfectionnement du personnel spécialisé73
-
-Art. 59d74 Responsables d’expériences et personnes effectuant des expériences
-sur animaux
-1 Les spécialistes qui supervisent les expériences sur animaux doivent:
-
-a.
-
-69
-70
-71
-72
-73
-74
-
-avoir suivi une formation universitaire complète, en principe en biologie, en
-médecine vétérinaire ou en médecine humaine, ou une formation équivalente;
+79
+80
+81
+82
 
 Introduit par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
 (RO 1991 2349).
@@ -1708,16 +1843,25 @@ Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er
 (RO 1997 1121).
 Introduit par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
 (RO 1991 2349).
-Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-Introduit par le ch. I de l’O du 23 oct. 1991 (RO 1991 2349). Nouvelle teneur selon le
-ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1999 (RO 1997 1121).
 
-25
+27
 
 455.1
 
 Protection de la nature et du paysage
+
+Section 1a
+
+Formation et perfectionnement du personnel spécialisé83
+
+Art. 59d84 Responsables d’expériences et personnes effectuant des expériences
+sur animaux
+1 Les spécialistes qui supervisent les expériences sur animaux doivent:
+
+a.
+
+avoir suivi une formation universitaire complète, en principe en biologie, en
+médecine vétérinaire ou en médecine humaine, ou une formation équivalente;
 
 b.
 
@@ -1743,23 +1887,36 @@ animale. Elles doivent justifier de leur perfectionnement à l’autorité canto
 4 Les établissements où sont effectuées des expériences sur animaux organisent en
 
 collaboration avec les associations spécialisées des cours pour la formation particulière et des séances de perfectionnement.
-Art. 59e75
+Art. 59e85
 
 Matières à enseigner au cours de la formation et du perfectionnement
 
 L’Office fédéral réglemente la formation particulière des responsables d’expériences
 et des personnes qui effectuent des expériences sur animaux, notamment les matières
 à enseigner et leur volume, la durée de l’enseignement, y compris les stages pratiques, ainsi que le perfectionnement.
-Art. 59f 76
+
+83
+84
+85
+
+28
+
+Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+Introduit par le ch. I de l’O du 23 oct. 1991 (RO 1991 2349). Nouvelle teneur selon le
+ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1999 (RO 1997 1121).
+Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+
+Protection des animaux – O
+
+Art. 59f 86
+
+455.1
 
 Contrôle de la formation et du perfectionnement
 
 1 L’autorité cantonale:
-
-75
-76
-
-26
 
 a.
 
@@ -1783,15 +1940,6 @@ d.
 peut reconnaître une expérience pratique plus courte chez un responsable
 d’expérience lorsqu’il peut justifier d’une formation spécifique suffisante.
 
-Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1999
-(RO 1997 1121).
-
-Protection des animaux – O
-
-455.1
-
 2 L’autorité cantonale reconnaît des formations, des cours de perfectionnement et des
 
 cours spéciaux équivalents suivis à l’étranger.
@@ -1800,7 +1948,7 @@ Section 2
 
 Autorisation de pratiquer des expériences sur animaux
 
-Art. 6077
+Art. 6087
 
 Régime de l’autorisation
 
@@ -1808,6 +1956,9 @@ Régime de l’autorisation
 
 risation.
 2 L’autorisation est notamment requise dans le cadre d’expériences où:
+
+86
+87
 
 a.
 
@@ -1835,6 +1986,17 @@ f.
 
 on travaille sur des animaux sous anesthésie, même si les animaux sont sacrifiés sous anesthésie;
 
+Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1999
+(RO 1997 1121).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+
+29
+
+455.1
+
+Protection de la nature et du paysage
+
 g.
 
 on travaille sur des animaux dont on doit admettre, sur la base de leur morphologie ou de leurs gènes, qu’ils peuvent avoir des maux, des douleurs, des
@@ -1855,28 +2017,13 @@ k.
 
 les animaux sont détenus en dérogation des art. 58a et 59.
 
-Art. 6178
+Art. 6188
 
 Conditions d’octroi d’une autorisation
 
 1 Une expérience sur animaux selon l’art. 13, al. 1, de la loi peut être autorisée en
 
 particulier si:
-
-77
-78
-
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-
-27
-
-455.1
-
-Protection de la nature et du paysage
-
 a.
 
 l’expérience poursuit l’un des buts de l’art. 14 de la loi;
@@ -1911,11 +2058,17 @@ h.
 
 le responsable d’expériences et les personnes qui effectuent les expériences
 remplissent les exigences prévues à la section 1a en matière de formation et
-de perfectionnement.79
+de perfectionnement.89
 
 2 Les expériences sur animaux ci-après ne peuvent être autorisées qu’aux conditions
 
 supplémentaires suivantes:
+
+88
+89
+
+30
+
 a.
 
 pour l’enseignement dans les hautes écoles et la formation de spécialistes, il
@@ -1925,19 +2078,27 @@ l’exercice de la profession ou à l’exécution d’expériences sur animaux;
 b.
 
 pour l’enregistrement de substances et de produits dans un autre Etat, les
-exigences de l’enregistrement doivent correspondre aux réglementations internationales ou, mesurées à celles de la Suisse, ne pas nécessiter notablement plus d’expériences sur animaux ni plus d’animaux pour une expérience,
+exigences de l’enregistrement doivent correspondre aux réglementations
+internationales ou, mesurées à celles de la Suisse, ne pas nécessiter notable-
+
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+
+Protection des animaux – O
+
+455.1
+
+ment plus d’expériences sur animaux ni plus d’animaux pour une expérience,
 et ne pas nécessiter d’expériences qui occasionneraient sensiblement plus de
 contraintes pour les animaux.
-
 3 Une expérience ne peut être autorisée si:
-
-79
-
-28
 
 a.
 
-son but peut être atteint par des méthodes qui sont fiables d’après l’état actuel des connaissances et qui ne nécessitent pas d’expériences sur animaux;
+son but peut être atteint par des méthodes qui sont fiables d’après l’état
+actuel des connaissances et qui ne nécessitent pas d’expériences sur animaux;
 
 b.
 
@@ -1946,20 +2107,15 @@ santé, humaines ou animales, si elle n’est pas censée apporter de connaissan
 
 c.
 
-elle sert au contrôle de produits, et que l’information recherchée peut être obtenue par l’exploitation des données sur les composants ou que le risque potentiel est suffisamment connu;
+elle sert au contrôle de produits, et que l’information recherchée peut être
+obtenue par l’exploitation des données sur les composants ou que le risque
+potentiel est suffisamment connu;
 
 d.
 
 vu le résultat qu’on en attend, elle occasionne à l’animal des maux, des douleurs ou des dommages disproportionnés.
 
-Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-
-Protection des animaux – O
-
-Art. 61a80
-
-455.1
+Art. 61a90
 
 Autorisation
 
@@ -1970,11 +2126,15 @@ l’autorisation.
 2 L’autorisation est valable chaque fois pour des expériences ou des séries d’expé-
 
 riences pratiquées aux fins d’apporter des réponses à un certain nombre de questions
-précises ou visant un but bien déterminé. Elle est valable trois ans au plus.81
+précises ou visant un but bien déterminé. Elle est valable trois ans au plus.91
 3 Les éventuelles dérogations aux prescriptions concernant la détention et aux pres-
 
 criptions concernant la provenance d’animaux sont mentionnée dans l’autorisation.
 Cette dernière peut faire état de conditions et de charges concernant:
+
+90
+91
+
 a.
 
 l’espèce et le nombre des animaux;
@@ -1993,7 +2153,18 @@ d.
 
 la provenance des animaux et leur réutilisation après l’expérience.
 
-Art. 6282
+Introduit par le ch. I de l’o du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+
+31
+
+455.1
+
+Protection de la nature et du paysage
+
+Art. 6292
 
 Procédure d’autorisation
 
@@ -2013,28 +2184,11 @@ la commission en lui faisant part de ses motifs.
 
 qu’aucune voie de droit n’a été utilisée.
 
-80
-81
-82
-
-Introduit par le ch. I de l’o du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-
-29
-
-455.1
-
-Protection de la nature et du paysage
-
 Section 3
 
 Contrôles et communications
 
-Art. 6383
+Art. 6393
 
 Contrôles
 
@@ -2060,7 +2214,7 @@ le marquage éventuel (registre).
 
 ces sur animaux ainsi que les élevages et les commerces d’animaux d’expérience.
 Elle les contrôle chaque année.
-Art. 63a84
+Art. 63a94
 
 Annonces
 
@@ -2069,20 +2223,31 @@ Annonces
 formule de l’Office fédéral, annoncer à l’autorité cantonale:
 a.
 
+92
+93
+94
+
+32
+
 la clôture de l’expérience ou de la série d’expériences dans les trois mois qui
 suivent celle-ci;
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+Introduit par le ch. I de l’0 du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+
+Protection des animaux – O
 
 b.
+
+455.1
 
 pour les expériences s’étendant sur plusieurs années, avant la fin mars, les
 indications concernant les expériences effectuées lors d l’année précédente.
 
 2 Les cantons transmettent à l’Office fédéral:
-
-83
-84
-
-30
 
 a.
 
@@ -2094,16 +2259,7 @@ chaque fois avant la fin avril:
 1. les annonces prévues au al. 1;
 2. une liste des élevages et des commerces d’animaux d’expérience reconnus.
 
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-Introduit par le ch. I de l’0 du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-
-Protection des animaux – O
-
 Section 4
-
-455.1
 
 Commission fédérale pour les expériences sur animaux
 
@@ -2112,7 +2268,7 @@ Art. 64
 
 neuf membres. Elle comprend au moins un représentant des cantons, des spécialistes
 des expériences sur animaux, des spécialistes de la détention d’animaux d’expérience
-et des spécialistes des questions touchant à la protection des animaux.85
+et des spécialistes des questions touchant à la protection des animaux.95
 2 Le Conseil fédéral nomme les membres de la commission et en désigne le prési-
 
 dent. Pour le surplus, la commission se constitue elle-même et établit son règlement.
@@ -2120,12 +2276,12 @@ L’Office fédéral en assure le secrétariat.
 3 L’Office fédéral peut faire appel à la commission pour toutes les questions concer-
 
 nant les expériences sur animaux, mais aussi pour celles qui ont trait à l’examen des
-décisions cantonales selon l’art. 26a de la loi.86
+décisions cantonales selon l’art. 26a de la loi.96
 4 Si des cantons font appel aux services de la commission, les frais leur sont facturés
 
 selon le tarif de la Confédération.
 
-Section 587
+Section 597
 
 Service de documentation et statistiques
 
@@ -2139,6 +2295,23 @@ ces sur animaux et les méthodes de substitution sont à la disposition des auto
 la Confédération et des cantons. Pour autant que des raisons dues à la protection des
 données personnelles ou des secrets commerciaux ne s’y opposent pas, elles sont
 aussi à la disposition des scientifiques et des particuliers qu’elles intéressent.
+95
+96
+97
+
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+Introduite par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+
+33
+
+455.1
+
+Protection de la nature et du paysage
+
 2 Le service de documentation informe périodiquement les autorités cantonales des
 
 nouveaux acquis en matière de connaissance du problème et de l’état de ses informations.
@@ -2149,24 +2322,7 @@ Statistiques
 Pour la présentation et la publication des statistiques, l’Office fédéral tient compte
 des réglementations et des recommandations internationales.
 
-85
-86
-87
-
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-Introduite par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-
-31
-
-455.1
-
-Protection de la nature et du paysage
-
-Chapitre 7a88Abattage d’animaux
+Chapitre 7a98Abattage d’animaux
 Art. 64c
 
 Arrivée des animaux
@@ -2205,6 +2361,18 @@ hébergés sur une aire suffisamment grande et protégés contre les conditions 
 hébergés conformément aux exigences minimales figurant à l’annexe 1 et protégés
 contre les conditions météorologiques extrêmes; ils doivent être abreuvés et, le cas
 échéant, affouragés.
+
+98
+
+34
+
+Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+
+455.1
+
+Protection des animaux – O
+
 4 Les animaux qui ne se supportent pas en raison de leur espèce ou de leur sexe, de
 
 leur âge ou de leur provenance, doivent être détenus séparément.
@@ -2214,18 +2382,6 @@ dans le cas contraire, il faut les traire.
 6 Lorsque des animaux sont détenus toute la nuit à l’abattoir, une personne désignée
 
 par l’établissement doit vérifier, le soir et le matin, leur bien-être et leur état de santé.
-
-88
-
-32
-
-Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-
-455.1
-
-Protection des animaux – O
-
 Art. 64e
 
 Acheminement des animaux
@@ -2254,16 +2410,12 @@ Procédés d’étourdissement
 
 1 Les procédés d’étourdissement suivants sont admis:
 
-a.
-
-89
-
 animaux de l’espèce équine:
 
 – balle ou cheville percutante atteignant le
 cerveau
 
-b.89 animaux de l’espèce bovine:
+b.99 animaux de l’espèce bovine:
 
 – balle ou cheville percutante atteignant le
 cerveau,
@@ -2290,6 +2442,18 @@ moutons et chèvres:
 cerveau,
 – électricité;
 
+a.
+
+99
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 28 mars 2001 (RO 2001 1337).
+
+35
+
+455.1
+
+Protection de la nature et du paysage
+
 e.
 
 lapins:
@@ -2300,15 +2464,7 @@ cerveau,
 instrument non tranchant,
 – électricité;
 
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 28 mars 2001 (RO 2001 1337).
-
-33
-
-455.1
-
 f.
-
-Protection de la nature et du paysage
 
 volaille:
 
@@ -2341,7 +2497,7 @@ Saignée
 1 La saignée doit être effectuée en sectionnant ou en incisant des vaisseaux sanguins
 
 principaux dans la région du cou. Elle doit intervenir aussi rapidement que possible
-après l’étourdissement et tant que l’animal est inconscient.90
+après l’étourdissement et tant que l’animal est inconscient.100
 2 Si du retard est pris lors de la saignée des animaux étourdis, il ne faut pas étourdir
 
 d’autres animaux.
@@ -2354,28 +2510,24 @@ Dispositions d’exécution des cantons
 en matière d’exécution de la législation sur la protection des animaux dans les abattoirs.
 2 La surveillance officielle de l’exécution de la législation sur la protection des animaux lors de l’abattage n’est pas soumise à émoluments.
 
-Chapitre 8
+100
 
-Dérogations à l’obligation d’anesthésier
-
-Art. 6591
-1 Une anesthésie n’est pas exigée pour effectuer des interventions si, de l’avis du
-
-vétérinaire, elle n’est pas opportune du point de vue médical ou ne semble pas pouvoir être exécutée.
-
-90
-91
-
-34
+36
 
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 28 mars 2001 (RO 2001 1337).
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er sept. 2001
-(RO 2001 2063).
 
 Protection des animaux – O
 
+Chapitre 8
+
 455.1
 
+Dérogations à l’obligation d’anesthésier
+
+Art. 65101
+1 Une anesthésie n’est pas exigée pour effectuer des interventions si, de l’avis du
+
+vétérinaire, elle n’est pas opportune du point de vue médical ou ne semble pas pouvoir être exécutée.
 2 Les personnes compétentes sont autorisées à procéder sans anesthésie aux inter-
 
 ventions suivantes:
@@ -2416,6 +2568,8 @@ Pratiques interdites
 Art. 66
 1 Outre les pratiques mentionnées à l’art. 22 de la loi, il est interdit:
 
+101
+
 a.
 
 de donner aux animaux des coups sur les yeux ou les parties génitales ainsi
@@ -2447,30 +2601,82 @@ g.
 
 de faire participer à des compétitions sportives des chevaux dont on a sectionné ou rendu insensibles des nerfs des jambes;
 
-h.92 de couper la queue des chiens et de produire par une opération des oreilles
-tombantes chez les chiens;
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er sept. 2001
+(RO 2001 2063).
 
-92
-
-Introduite par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-
-35
+37
 
 455.1
 
 Protection de la nature et du paysage
 
-i.93 d’offrir, de vendre ou d’exposer des chiens essorillés ou ayant la queue coupée, s’ils ont subi cette intervention ou s’ils ont été importés en infraction
+h.102 de couper la queue des chiens et de produire par une opération des oreilles
+tombantes chez les chiens;
+i.103 d’offrir, de vendre ou d’exposer des chiens essorillés ou ayant la queue coupée, s’ils ont subi cette intervention ou s’ils ont été importés en infraction
 aux dispositions suisses sur la protection des animaux;
-k.94 de procéder à des interventions chirurgicales destinées à faciliter la détention
+k.104 de procéder à des interventions chirurgicales destinées à faciliter la détention
 des animaux de compagnie, telles que l’amputation des griffes et des dents.
 L’ablation des ergots des chiens et les interventions pour empêcher la reproduction sont réservées;
-l.95 de recourir à des moyens auxiliaires lésant les parties molles des décapodes
+l.105 de recourir à des moyens auxiliaires lésant les parties molles des décapodes
 (Decapoda) pour limiter leurs mouvements.
 2 L’autorité cantonale peut obliger les organisateurs de compétitions sportives à pro-
 
 céder à des contrôles de dopage des animaux.
+Art. 66a106
+
+Exportation temporaire d’animaux pour leur faire subir des
+pratiques interdites
+
+1 L’exportation temporaire d’animaux en vue de leur faire subir des pratiques inter-
+
+dites visées aux art. 20, al. 1, et 22, al. 2, let. g, de la loi fédérale du 9 mars 1978 sur
+la protection des animaux et à l’art. 66, al. 1, let. d, h et k, de la présente ordonnance
+est interdite.
+2 Il est interdit de réimporter des animaux ayant subi des pratiques interdites visées à
+
+l’al. 1, s’ils ont été exportés dans le but de leur faire subir ces pratiques.
+Art. 66b107
+
+Importation de chiens aux oreilles ou à la queue coupées
+
+1 L’importation de chiens ayant les oreilles ou la queue coupées est interdite.
+2 L’importation temporaire desdits chiens est autorisée s’il s’agit d’animaux apparte-
+
+nant à des personnes étrangères qui viennent en Suisse pour des vacances ou d’autres
+séjours de courte durée ou si le chien importé est un bien de déménagement.
+102
+103
+
+104
+105
+
+106
+
+107
+
+38
+
+Introduite par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+Anciennemant let. h. Introduite par l’art. 89 ch. 1 de l’O du 20 avril 1988 concernant
+l’importation, le transit et l’exportation d’animaux et de produits animaux [RO 1988 800].
+Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+Introduite par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+Anciennemant let. i. Introduite par le ch. I de l’O du 23 oct. 1991 (RO 1991 2349).
+Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
+1er juillet 2007 (RS 916.443.10).
+
+Protection des animaux – O
+
+455.1
 
 Chapitre 10 Subventions pour la recherche
 Art. 67
@@ -2492,29 +2698,7 @@ Les cantons peuvent subordonner au versement d’une caution l’octroi des auto
 d’animaux. Le montant de la caution dépend de l’espèce et du nombre des animaux.
 La caution permet de couvrir les frais résultant de mesures que doit prendre le canton
 conformément à l’art. 25 de la loi.
-
-93
-
-94
-95
-
-36
-
-Anciennemant let. h. Introduite par l’art. 89 ch. 1 de l’O du 20 avril 1988 concernant
-l’importation, le transit et l’exportation d’animaux et de produits animaux
-(RS 916.443.11). Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1121).
-Introduite par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-Anciennemant let. i. Introduite par le ch. I de l’O du 23 oct. 1991 (RO 1991 2349).
-Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-
-Protection des animaux – O
-
 Art. 69
-
-455.1
 
 Refus et retrait d’autorisations
 
@@ -2542,7 +2726,14 @@ nance de manière uniforme.
 2 Il peut organiser des cours à l’intention des organes cantonaux d’exécution. La
 
 Confédération n’indemnise pas les participants.
-Art. 7196
+
+39
+
+455.1
+
+Protection de la nature et du paysage
+
+Art. 71108
 
 Prescriptions d’exécution de caractère technique et formules
 
@@ -2551,9 +2742,6 @@ Prescriptions d’exécution de caractère technique et formules
 3 Les modèles des formules pour les annonces et les demandes selon l’art. 62, al. 1,
 
 doivent prescrire la fourniture de renseignements sur:
-
-96
-
 a.
 
 le but de l’expérience;
@@ -2580,65 +2768,52 @@ f.
 
 les personnes responsables.
 
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-
-37
-
-455.1
-
 Section 2
-
-Protection de la nature et du paysage
 
 Modification du droit en vigueur
 
 Art. 72
-1. L’ordonnance du 14 novembre 197997 réglant la communication des décisions
+1. L’ordonnance du 14 novembre 1979109 réglant la communication des décisions
 pénales prises par les autorités cantonales est modifiée comme il suit:
 Art. 1, ch. 19
 Abrogé
 Art. 4, ch. 32
 ...
-2. L’ordonnance du 13 novembre 1962 sur les règles de la circulation routière98 est
+2. L’ordonnance du 13 novembre 1962 sur les règles de la circulation routière110 est
 modifiée comme il suit:
 Art. 74
 ...
 Annexe II
 (Directives pour le chargement d’animaux vivants sur des véhicules automobiles)
 Abrogée
-3. L’ordonnance du 27 août 196999 sur la construction et l’équipement des véhicules
-routiers (OCE) est modifiée comme il suit:
+
+108
+
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+109 [RO 1979 1953, 1980 1031, 1983 1968 art. 106 al. 1. RO 1984 1350 art. 6 al. 1]
+110 RS 741.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+
+40
+
+Protection des animaux – O
+
+455.1
+
+3. L’ordonnance du 27 août 1969111 sur la construction et l’équipement
+des véhicules routiers (OCE) est modifiée comme il suit:
 Deuxième partie, section 2
 9. ...
 Art. 47a
 ...
 Art. 64, al. 4
 ...
-
-97
-98
-99
-
-38
-
-[RO 1979 1953, 1980 1031, 1983 1968 art. 106 al. 1. RO 1984 1350 art. 6 al. 1]
-RS 741.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-[RO 1969 841, 1972 1609, 1975 541 ch. II 2, 1976 2611 2867, 1979 1922, 1982 495 531
-ch. II 1107, 1983 627 art. 88 ch. 1, 1984 1338, 1985 608 620 art. 36 al. 1, 1986 1833,
-1989 410 ch. II 2 1195, 1991 78 ch. III, 1992 536, 1994 167ch. II 214 ch. I, II 816 ch. II 3
-1326. RO 1995 4425 annexe 1 ch. I let. a]
-
-Protection des animaux – O
-
-455.1
-
-4. L’ordonnance du 15 décembre 1967100 sur les épizooties est modifiée comme il
+4. L’ordonnance du 15 décembre 1967112 sur les épizooties est modifiée comme il
 suit:
 Art. 13, ch. 13.11
 ...
 5. Le tarif des taxes pour les vacations de l’Office vétérinaire fédéral du
-13 juin 1977101 est modifié comme il suit:
+13 juin 1977113 est modifié comme il suit:
 Titre
 ...
 Art. 1, al. 1
@@ -2648,6 +2823,25 @@ Section 6a
 Art. 14a
 ...
 
+111
+
+[RO 1969 841, 1972 1609, 1975 541 ch. II 2, 1976 2611 2867, 1979 1922, 1982 495 531
+ch. II 1107, 1983 627 art. 88 ch. 1, 1984 1338, 1985 608 620 art. 36 al. 1, 1986 1833,
+1989 410 ch. II 2 1195, 1991 78 ch. III, 1992 536, 1994 167ch. II 214 ch. I, II 816 ch. II 3
+1326. RO 1995 4425 annexe 1 ch. I let. a]
+112 [RO 1967 2086, 1971 371, 1973 2266, 1974 840, 1976 1136, 1977 1194 art. 84 al. 1,
+1978 325, 1980 1064, 1981 572 art. 72 ch. 4, 1982 1300, 1984 1039, 1985 1346,
+1988 206 800 art. 89 ch. 4, 1990 375, 1991 370 annexe ch. 22 1333, 1993 920 art. 29 ch. 4
+3373. RO 1995 3716 art. 314 ch. 1].
+113 [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2. RO 1985 1727 art. 25
+ch. 1]
+
+41
+
+455.1
+
+Protection de la nature et du paysage
+
 Section 3
 
 Dispositions transitoires
@@ -2656,7 +2850,7 @@ Art. 73
 
 Délais transitoires
 
-1 et 2 ...102
+1 et 2 ...114
 2bis Sur demande du détenteur d’animaux, l’autorité cantonale peut autoriser pour
 
 une période transitoire que les étables pour bétail laitier qui existaient le 1er juillet
@@ -2674,25 +2868,7 @@ ou
 c.
 
 si les étables font partie d’exploitations qui cesseront leur activité dans le
-domaine du bétail laitier au plus tard à la fin de 1999.103
-
-100
-
-[RO 1967 2086, 1971 371, 1973 2266, 1974 840, 1976 1136, 1977 1194 art. 84 al. 1,
-1978 325, 1980 1064, 1981 572 art. 72 ch. 4, 1982 1300, 1984 1039, 1985 1346,
-1988 206 800 art. 89 ch. 4, 1990 375, 1991 370 annexe ch. 22 1333, 1993 920 art. 29 ch. 4
-3373. RO 1995 3716 art. 314 ch. 1].
-101 [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2. RO 1985 1727 art. 25
-ch. 1]
-102 Abrogés par le ch. I de l’O du 14 mai 1997 (RO 1997 1121).
-103 Introduit par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-
-39
-
-455.1
-
-Protection de la nature et du paysage
+domaine du bétail laitier au plus tard à la fin de 1999.115
 
 2ter Les détenteurs d’animaux qui sollicitent une autorisation d’exception au sens de
 
@@ -2712,13 +2888,36 @@ soit effectuée immédiatement;
 c.
 
 les autres exigences de la législation sur la protection des animaux soient
-remplies.104
+remplies.116
 
-3 ...105
+3 ...117
 
-Art. 74106
-Art. 75107
+Art. 74118
+Art. 75119
+
+114
+115
+116
+117
+118
+119
+
+42
+
+Abrogés par le ch. I de l’O du 14 mai 1997 (RO 1997 1121).
+Introduit par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+Introduit par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+Abrogé par le ch. I de l’O du 14 mai 1997 (RO 1997 1121).
+Abrogé par le ch. I de l’O du 27 juin 2001 (RO 2001 2063).
+Abrogé par le ch. I de l’O du 14 mai 1997 (RO 1997 1121).
+
+Protection des animaux – O
+
 Art. 76
+
+455.1
 
 Exceptions
 
@@ -2727,44 +2926,28 @@ Exceptions
 a.
 
 des systèmes de stabulation et des aménagements pour la détention de bovins
-et de porcs, si leurs conditions ne sont pas inférieures aux valeurs limites indiquées entre parenthèses à l’annexe 1;
+et de porcs, si leurs conditions ne sont pas inférieures aux valeurs limites
+indiquées entre parenthèses à l’annexe 1;
 
 b.
 
 des enclos existants pour lapins, chats et chiens domestiques, animaux sauvages ou rongeurs de laboratoire, si leurs dimensions dépassent les 90 % de
 celles prévues dans les annexes;
 
-c.108 les étables pour bétail laitier qui existaient le 1er juillet 1981 et dont les dimensions des couches sont inférieures de 5 % au plus aux valeurs limites selon la let. a figurant entre parenthèses à l’annexe 1, tableau 11, ch. 17 et 18:
+c.120 les étables pour bétail laitier qui existaient le 1er juillet 1981 et dont les
+dimensions des couches sont inférieures de 5 % au plus aux valeurs limites
+selon la let. a figurant entre parenthèses à l’annexe 1, tableau 11, ch. 17 et
+18:
 1. si les animaux n’y séjournent pas plus de dix semaines durant l’affouragement hivernal et que le reste du temps ils sont logés dans des étables
 conformes aux prescriptions ou
 2. si, durant l’estivage, les animaux n’y séjournent en règle générale pas
 plus de huit heures par jour; et
 3. si les autres exigences de la législation sur la protection des animaux
 sont remplies.
-104
-105
-106
-107
-108
-
-40
-
-Introduit par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-Abrogé par le ch. I de l’O du 14 mai 1997 (RO 1997 1121).
-Abrogé par le ch. I de l’O du 27 juin 2001 (RO 2001 2063).
-Abrogé par le ch. I de l’O du 14 mai 1997 (RO 1997 1121).
-Introduite par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-
-Protection des animaux – O
-
-455.1
-
 1bis L’amélioration des couches, moyennant des frais et un travail supportables, doit
-être effectuée immédiatement.109
+être effectuée immédiatement.121
 1ter Dans les cas où cela se justifie, l’autorité cantonale peut accorder sur demande
-des dérogations temporaires à l’obligation de sortir le bétail bovin de l’étable.110
+des dérogations temporaires à l’obligation de sortir le bétail bovin de l’étable.122
 2 En cas de dérogations notables aux prescriptions sur la protection des animaux,
 
 l’autorité cantonale peut ordonner que la situation légale soit établie dans un délai
@@ -2772,7 +2955,24 @@ transitoire qui sera réduit en conséquence.
 3 Les exigences supplémentaires en matière de formation visées à l’art. 59d, al. 1,
 
 let. b, pour les responsables d’expériences et à l’al. 2, pour les personnes qui effectuent des expériences sur animaux, ne sont applicables qu’à des personnes qui
-n’exercent pas encore cette fonction le 1er juillet 1999.111
+n’exercent pas encore cette fonction le 1er juillet 1999.123
+
+120
+
+Introduite par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+121 Introduit par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2349).
+122 Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+123 Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+
+43
+
+455.1
+
+Protection de la nature et du paysage
 
 Section 4
 
@@ -2781,22 +2981,7 @@ Entrée en vigueur
 Art. 77
 La présente ordonnance entre en vigueur le 1er juillet 1981.
 
-109
-
-Introduit par le ch. I de l’O du 23 oct. 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2349).
-110 Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-111 Introduit par le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-
-41
-
-455.1
-
-Protection de la nature et du paysage
-
-Dispositions finales de la modification du 23 octobre 1991112
+Dispositions finales de la modification du 23 octobre 1991124
 1 Les dispositions actuelles s’appliquent:
 
 a.
@@ -2853,12 +3038,12 @@ jusqu’à 3
 40 cm
 40–60 cm suivant la race
 40–60 cm suivant la
-race113
+race125
 
-3 ...114
+3 ...126
 4 Les cages à lapins construites avant le 1er décembre 1991 ne doivent pas être adaptées si leur surface au sol correspond au minimum à 85 pour cent des valeurs indiquées au tableau 141, ch. 11.
 
-Dispositions finales de la modification du 14 mai 1997115
+Dispositions finales de la modification du 14 mai 1997127
 1 Jusqu’à fin juin 1998, les autorités cantonales doivent avoir reçu les annonces con-
 
 cernant:
@@ -2872,6 +3057,21 @@ les élevages et les détentions d’animaux de compagnie à titre professionnel
 (art. 34b, al. 2)
 
 existant le 1er juillet 1997.
+124
+125
+
+RO 1991 2349
+Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1121).
+126 Abrogé par le ch. I de l’O du 14 mai 1997 (RO 1997 1121).
+127 RO 1997 1121
+
+44
+
+Protection des animaux – O
+
+455.1
+
 2 Jusqu’à fin juin 1998, on indiquera sur les véhicules existant le 1er juillet 1997 utili-
 
 sés pour le transport d’animaux à titre professionnel la surface de chargement en m2
@@ -2879,21 +3079,6 @@ sés pour le transport d’animaux à titre professionnel la surface de chargeme
 let. h).
 3 Pour les détentions d’animaux existant le 1er juillet 1997, un délai transitoire est
 applicable jusqu’à fin juin 1999, en ce qui concerne:
-
-112
-113
-
-RO 1991 2349
-Nouvelle teneur selon le ch. I de l’O du 14 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1121).
-114 Abrogé par le ch. I de l’O du 14 mai 1997 (RO 1997 1121).
-115 RO 1997 1121
-
-42
-
-Protection des animaux – O
-
-455.1
 
 a.
 
@@ -2912,7 +3097,8 @@ l’art. 16a, al. 1 (détention à l’attache des veaux);
 
 b.
 
-l’art. 16a, al. 2, en liaison avec l’annexe 1, tableau 11, ch. 11, 12 et 22 (détention de veaux en groupe);
+l’art. 16a, al. 2, en liaison avec l’annexe 1, tableau 11, ch. 11, 12 et 22
+(détention de veaux en groupe);
 
 c.
 
@@ -2941,34 +3127,34 @@ l’art. 22a, al. 2 (largeur des couloirs);
 c.
 
 l’art. 23, al. 1 (logettes qui ne peuvent être ouvertes, situées dans les box de
-mise bas); les box de mise bas avec logettes doivent être conçus de telle façon qu’il y ait suffisamment de place de chaque côté de la truie pour que les
-porcelets puissent s’étendre complètement et téter.
+mise bas); les box de mise bas avec logettes doivent être conçus de telle
+façon qu’il y ait suffisamment de place de chaque côté de la truie pour que
+les porcelets puissent s’étendre complètement et téter.
 
-Dispositions finales de la modification du 27 juin 2001116
+45
+
+455.1
+
+Protection de la nature et du paysage
+
+Dispositions finales de la modification du 27 juin 2001128
 1 Les personnes ou les établissements qui, le 1er septembre 2001, détiennent des aras
-
 et des cacatoès de grande taille ainsi que des iguanes de grande taille doivent déposer
 une demande d’autorisation auprès de l’autorité cantonale avant fin août 2002.
 2 Concernant les détentions d’animaux sauvages existant le 1er septembre 2001, les
 délais transitoires ci-dessous sont applicables pour l’adaptation aux nouvelles exigences minimales:
 
-a.
+128
 
-116
+46
+
+a.
 
 fin août 2002 pour les enclos de aras et de cacatoès de grande taille ainsi que
 d’iguanes de grande taille lorsque les dimensions des enclos sont inférieures
 à 30 % des dimensions minimales prescrites à l’annexe 2 (animaux sauvages)
 ou lorsque les exigences en matière d’aménagement des enclos ne sont pas
 remplies;
-
-RO 2001 2063
-
-43
-
-455.1
-
-Protection de la nature et du paysage
 
 b.
 
@@ -2989,14 +3175,14 @@ d’animaux sauvages, lorsque leurs dimensions sont inférieures à 90 % des
 dimensions minimales prescrites à l’annexe 2 (animaux sauvages) ou lorsque
 les exigences en matière d’aménagement des enclos ne sont pas remplies.
 
-44
+RO 2001 2063
 
-Annexe 1117
+Annexe 1129
 (art. 5, al. 5)
 
 455.1
 
-45
+47
 
 85
 85
@@ -3056,7 +3242,7 @@ veaux de 2 semaines à 4 mois
 21
 22
 
-117
+129
 
 Stabulation entravée
 veaux jusqu’à 3 semaines
@@ -3139,7 +3325,7 @@ Aire de repos avec litière
 
 455.1
 
-46
+48
 
 Remarques
 a)
@@ -3238,7 +3424,7 @@ Truies
 
 455.1
 
-47
+49
 
 Remarques
 a)
@@ -3289,7 +3475,7 @@ Surface de sol par animal1)
 
 2
 
-48
+50
 
 112
 
@@ -3438,7 +3624,7 @@ jusqu’à l’âge de
 
 455.1
 
-49
+51
 
 Remarques
 1)
@@ -3473,7 +3659,7 @@ Surface supplémentaire pour le compartiment du nid
 
 800 cm2
 
-50
+52
 
 a)
 
@@ -3569,7 +3755,7 @@ Surface par animal 3)
 3500 cm2
 50 cm
 
-51
+53
 
 Remarques
 1)
@@ -3655,7 +3841,7 @@ plus de 4,3 m2
 
 Surface de base
 
-52
+54
 
 Remarque
 1)
@@ -3733,7 +3919,7 @@ pour un poids vif
 de 16 à 28 kg
 m2
 
-53
+55
 
 Remarque
 1)
@@ -3788,14 +3974,14 @@ m2
 
 455.1
 
-Annexe 2118
+Annexe 2130
 (art. 5, al. 5)
 
 455.1
 
-54
+56
 
-118
+130
 
 Nouvelle teneur selon le ch. II de l’O du 27 juin 2001, en vigueur depuis le 1er sept. 2001 (RO 2001 2063). Voir aussi les disp. fin. de cette modification
 ci-devant.
@@ -3837,7 +4023,7 @@ Protection de la nature et du paysage
 5
 5
 
-55
+57
 
 –
 –
@@ -4061,7 +4247,7 @@ correspondre au moins aux dimensions des enclos extérieurs ou, si des enclos ex
 
 Protection des animaux – O
 
-56
+58
 
 Tamandua
 Grand fourmilier
@@ -4384,7 +4570,7 @@ Maras
 4
 8
 
-57
+59
 
 Volume
 
@@ -4630,7 +4816,7 @@ Tayra
 
 2
 
-58
+60
 
 Volume
 
@@ -4862,7 +5048,7 @@ Fossa, binturong, civette, chat sauvage,
 chat des marais, jaguarondi
 2
 
-59
+61
 
 2
 2
@@ -5167,7 +5353,7 @@ Rhinocéros
 
 2
 
-60
+62
 
 Volume
 
@@ -5436,7 +5622,7 @@ Chameau, dromadaire
 
 2
 
-61
+63
 
 Volume
 
@@ -5619,14 +5805,15 @@ Exigences particulières
 
 455.1
 
-62
+64
 
 Ourébi, beira
 Céphalophes de grande taille
 Gazelles (y compris antidorcas,
 cervicapre, impala)
 Gérénuk, gazelle de Clarke, antilopes de
-taille moyenne, antilope-chèvre américaine, saiga
+taille moyenne, antilope-chèvre
+américaine, saiga
 Chamois, goral, capricorne, chèvre des
 Montagnes Rocheuses, takin
 Mouflon
@@ -5811,7 +5998,7 @@ Exigences particulières
 
 455.1
 
-63
+65
 
 Exigences particulières
 1) Possibilité de creuser le sol.
@@ -5849,7 +6036,7 @@ comparables. Les animaux capturés dans la nature ne conviennent pas pour la dé
 
 Protection des animaux – O
 
-64
+66
 
 34)
 
@@ -5926,7 +6113,7 @@ Protection de la nature et du paysage
 6
 2
 
-65
+67
 
 100
 
@@ -6181,7 +6368,7 @@ Exigences particulières
 
 455.1
 
-66
+68
 
 Grues de grande taille (grues cendrées)
 Grues de petite taille (demoiselles de
@@ -6556,7 +6743,7 @@ Exigences particulières
 
 455.1
 
-67
+69
 
 Remarques
 a)
@@ -6615,7 +6802,7 @@ Protection des animaux – O
 
 455.1
 
-68
+70
 
 Exigences particulières
 1)
@@ -6660,7 +6847,7 @@ Beaucoup de branches permettant aux animaux de ronger et de grimper.
 
 Protection de la nature et du paysage
 
-69
+71
 
 1
 2
@@ -6849,7 +7036,7 @@ Exigences particulières
 
 455.1
 
-70
+72
 
 Exigences particulières
 1)
@@ -6895,7 +7082,7 @@ Volume
 
 m3
 
-71
+73
 
 1)
 
@@ -6995,7 +7182,7 @@ Iguanes noirs (Ctenosaurus acanthura,
 Ctenosaurus similis)
 2
 
-72
+74
 
 3
 
@@ -7235,7 +7422,7 @@ Varan à deux bandes
 
 Varanus varius
 
-73
+75
 
 6
 6
@@ -7446,7 +7633,7 @@ Varanus semiremex
 Hélodermes
 Heloderma horridum
 
-74
+76
 
 –
 1
@@ -7650,7 +7837,7 @@ particulières
 
 Eunectes sp.
 
-75
+77
 
 Dendroaspis angusticeps, Dendroaspis
 jamesoni, Dendroaspis viridis,
@@ -7859,7 +8046,7 @@ m2
 
 3) 4)
 
-76
+78
 
 Exigences particulières
 1)
@@ -7973,7 +8160,7 @@ Protection de la nature et du paysage
 
 455.1
 
-77
+79
 
 18)
 
@@ -8143,18 +8330,18 @@ Remarque
 S’il s’agit de rats de souches vivant en harmonie, deux animaux peuvent occuper une cage
 de cette taille.
 
-78
+80
 
 455.1
 
 Protection des animaux - O
 
-Annexe 4119
+Annexe 4131
 (art. 54, let. e)
 
 Surfaces minimales de chargement pour le transport d’animaux
 de rente
-Surface moyenne minimale120, en m2, nécessaire par animal:
+Surface moyenne minimale132, en m2, nécessaire par animal:
 Chevaux
 Poulains
 Chevaux légers
@@ -8241,19 +8428,19 @@ d’élevage
 
 0,50
 
-119
+131
 
 Introduite par le ch. II al. 2 de l’O du 14 mai 1997 (RO 1997 1121). Nouvelle teneur selon
 le ch. II de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
 (RO 1998 2303).
-120 En fonction de la durée du transport, de l’état des animaux ou des conditions
+132 En fonction de la durée du transport, de l’état des animaux ou des conditions
 météorologiques, il peut être nécessaire d’augmenter de façon adéquate les surfaces
 minimales.
 
-79
+81
 
 455.1
 
-80
+82
 
 Protection de la nature et du paysage
