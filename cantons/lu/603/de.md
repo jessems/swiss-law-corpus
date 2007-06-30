@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "603"
 title: "Verordnung über die Berechtigung zur Verfügung über Kredite und zu Kreditbeschlüssen"
 lang: "de"
-version: "2004-11-30"
-source: "https://www.lexfind.ch/tolv/52009/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/52011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9815"
 format: "pdf"
 ---
@@ -169,16 +169,20 @@ Vergabe von Bauarbeiten
 
 Zuständig für die Vergabe von Bauarbeiten des Baunebengewerbes sind im Einzelfall
 
-a. unter Fr. 150 000.– das Amt für Hochbauten und Immobilien und die Dienststelle Verkehr und
-Infrastruktur,
+a.
+
+unter Fr. 150 000.– die Dienststelle Immobilien 16a und die Dienststelle Verkehr und Infrastruktur,
+
 b. unter Fr. 250 000.– das Bau-, Umwelt- und Wirtschaftsdepartement und das Finanzdepartement.
 
 2
 
 Zuständig für die Vergabe von Bauarbeiten des Bauhauptgewerbes sind im Einzelfall
 
-a. unter Fr. 300 000.– das Amt für Hochbauten und Immobilien und die Dienststelle Verkehr und
-Infrastruktur,
+a.
+
+unter Fr. 300 000.– die Dienststelle Immobilien 16a und die Dienststelle Verkehr und Infrastruktur,
+
 b. unter Fr. 500 000.– das Bau-, Umwelt- und Wirtschaftsdepartement und das Finanzdepartement.
 § 11 17
 
@@ -186,7 +190,10 @@ Landerwerb und -veräusserung
 
 Zuständig für den Erwerb und die Veräusserung von Land bis zum Preis von Fr. 10 0 000.– im Einzelfall ist
 das Finanzdepartement.
-§ 11a 18 Informatikprojekte
+§ 11a 18
+
+Informatikprojekte
+
 § 9 gilt auch für Informatikprojekte, die den Vorschriften über die öffentlichen Beschaffungen nicht oder nur
 teilweise unterstehen, insbesondere für die Beschaffung von Lizenzen. Der Wert solcher Beschaffungen ist
 mit dem Beschaffungswert gemäss § 9 zusammenzurechnen.
@@ -195,7 +202,6 @@ mit dem Beschaffungswert gemäss § 9 zusammenzurechnen.
 Sonstige Verpflichtungen des Staates
 
 Zuständig für sonstige Verpflichtungen im Einzelfall sind
-
 a.
 
 bis zu Fr. 50 000.– die Dienststellen,
@@ -220,7 +226,10 @@ Bei gemischten öffentlichen Beschaffungen ist bezüglich der Zuständigkeit der
 und 10 massgebend.
 2
 
-§ 13a 24 Kreditbeschlüsse der Departemente
+§ 13a 24
+
+Kreditbeschlüsse der Departemente
+
 Die Departemente sind befugt, im Rahmen des Gesamtbetrags nach § 13 Absatz 1c des
 Finanzhaushaltgesetzes 25 für freibestimmbaren, nicht voraussehbaren Aufwand und für freibestimmbare,
 nicht voraussehbare Ausgaben gesamthaft für einen Betrag bis je 0,2 Promille des Ertrags einer Einheit der
@@ -251,8 +260,8 @@ Folgende Erlasse werden geändert:
 a.
 
 Vollzugsverordnung zum Armengesetz vom 11. Dezember 1978 28
-
 § 16 Absatz 2 wird aufgehoben;
+
 b. Verordnung zum Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten vom 24.
 April 1972 29
 § 5 wird aufgehoben;
@@ -285,8 +294,8 @@ Die Verordnung tritt am 1. April 1989 in Kraft. Sie ist zu veröffentlichen.
 Luzern, 24. Februar 1989
 
 Im Namen des Regierungsrates
-
 Der Schultheiss: Bühler
+
 Der Staatsschreiber: Baumeler
 
 * G 1989 66. Fassung des Titels gemäss Änderung vom 22. August 1995, in Kraft seit dem 1. Oktober 1995 (G 1995 349).
@@ -309,6 +318,9 @@ ersetzt.
 14 SRL Nr. 595
 15 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
 16 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
+16a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten
+und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 17 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
 18 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
 19 Fassung gemäss Änderung vom 22. August 1995, in Kraft seit dem 1. Oktober 1995 (G 1995 349).
@@ -318,9 +330,9 @@ Heilanstalten» durch «kantonale Spitäler» ersetzt.
 22 Gemäss Änderung vom 7. Januar 1997, in Kraft seit dem 1. Februar 1997 (G 1997 23), wurde Unterabsatz c eingefügt , die bisherigen
 Unterabsätze c und d wurden neu zu den Unterabsätzen d und e.
 23 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
+
 24 Eingefügt durch Änderung vom 22. August 1995, in Kraft seit dem 1. Oktober 1995 (G 1995 349).
 25 SRL Nr. 600
-
 26 Der Titel «III. Verfahren bei der Vergebung von Arbeiten, Dienstleistungen und Lieferungen» wurde durch Änderung vom 7. Dezember
 1998, in Kraft seit dem 1. Januar 1999 (G 1998 489), aufgehoben.
 27 Aufgehoben durch Änderung vom 7. Dezember 1998, in Kraft seit dem 1. Januar 1999 (G 1998 489).
@@ -388,19 +400,7 @@ eingefügt
 
 G 1995 349
 
-Titel, Ingress
-§§ 1, 3, 5, 8–11, 12, 16
-§ 13a
-§ 12
-§§ 9, 10
-
 geändert
-
-2.
-3.
-
-4.
-5.
 
 7. 1. 97
 22. 9. 98
@@ -423,11 +423,19 @@ der Departemente
 in Dienststellen
 Änderung
 
+Titel, Ingress
+§§ 1, 3, 5, 8–11, 12, 16
+§ 13a
+§ 12
+§§ 9, 10
+
 7. 12. 98
 
 —
 
 G 1998 489
+
+aufgehoben
 
 7.
 8.
@@ -454,8 +462,6 @@ G 2001 61
 G 2003 139
 G 2004 507
 
-1
-
 Titel vor § 14,
 §§ 14–16
 §1
@@ -464,11 +470,18 @@ Titel vor § 14,
 § 10
 §§ 1, 6, 7, 9–13
 
+2.
+3.
+
+4.
+5.
+
+1
+
 eingefügt
 geändert
 geändert
 
-aufgehoben
 geändert
 geändert
 geändert
