@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/26060/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/26062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
@@ -96,10 +96,37 @@ public.
 2 Le majeur pourvu d’un tuteur ou assisté d’un conseil légal ne jouit pas
 des droits civiques.
 Art. 16
-...
+CCS 28b
+1 La Police cantonale est compétente, par un officier de police judiciaire,
+pour prendre à l’égard de l’auteur de violence, de menaces ou de
+harcèlement les décisions suivantes :
+a) l’expulsion immédiate du logement commun en cas de crise, pour une
+durée maximale de dix jours, avec l’interdiction d’y retourner et le
+retrait des clés y donnant accès ;
+b) les arrêts de police pour une durée maximale de vingt-quatre heures,
+dans le but d’assurer l’exécution de la décision d’expulsion immédiate,
+ou de protéger une victime d’un danger sérieux et imminent pour son
+intégrité physique ou psychique. Pour le surplus, les modalités des
+arrêts de police sont réglées par les dispositions du code de procédure
+pénale en matière de garde à vue, applicables par analogie.
+2 La décision est notifiée par l’officier de police judiciaire à l’auteur de
+l’atteinte. Celui-ci est informé de son droit de contester la décision et de la
+possibilité de s’adresser à un organisme de consultation.
 
-CCS 15, 431 al. 2, 422 ch. 6
+3
 
+Code civil – Loi d'application
+
+210.1
+
+3 Une copie de la décision est communiquée à la personne menacée. Celle-
+
+ci est informée de son droit de s'adresser à un centre de consultation LAVI
+et de requérir des mesures protectrices prévues par le droit fédéral.
+4 Les décisions prises par la Police cantonale peuvent, dans les trois jours,
+faire l’objet d’une contestation auprès du président du tribunal. Les règles
+de la procédure sommaire sont applicables ; toutefois, la contestation n’a
+pas d’effet suspensif.
 Art. 16bis CCS 281
 1 Le président du tribunal d’arrondissement est compétent pour statuer sur
 les contestations relatives à l’exercice du droit de réponse.
@@ -111,18 +138,9 @@ c) aucune exception ne peut être soulevée ni jugée séparément du fond ;
 d) les délais ne sont pas suspendus et il n’y a pas de vacances judiciaires
 au sens des articles 40a et 41 du code de procédure civile ;
 e) le délai de rédaction de la décision est de cinq jours.
-
-3
-
-Code civil – Loi d'application
-
-210.1
-
 3 Le jugement peut faire l’objet d’un recours en appel (art. 390 du code de
-
 procédure civile). Les délais de recours et de réponse au recours sont de
 dix jours. Le recours n’a pas d’effet suspensif.
-
 Art. 17
 CCS 30
 1 Le Service de l’état civil et des naturalisations est compétent pour
@@ -137,11 +155,20 @@ CCS 35 à 38, 50
 président du tribunal d’arrondissement. Après avoir constaté que cette
 requête correspond aux exigences légales, le président ouvre l’enquête sur
 les circonstances de la disparition et pourvoit aux sommations prescrites.
+
+4
+
+Code civil – Loi d'application
+
+210.1
+
 2 Le tribunal statue, après les délais légaux, sur la déclaration d’absence ;
+
 s’il la prononce, il fixe, en même temps, la date à laquelle en remontent les
 effets.
 3 La déclaration est, par les soins du greffe, communiquée sans retard à
 l’officier de l’état civil du dernier domicile et du lieu d’origine de l’absent.
+
 Art. 19
 CCS 35 à 38
 1 Le président fait publier la déclaration dans la Feuille officielle. En même
@@ -158,13 +185,6 @@ Art. 20
 Le tribunal d’arrondissement statue sur la révocation de la déclaration
 d’absence. Il donne avis de la révocation aux officiers de l’état civil qui
 ont inscrit la déclaration d’absence, ainsi qu’à la justice de paix, qui
-
-4
-
-Code civil – Loi d'application
-
-210.1
-
 pourvoit à la restitution des biens au propriétaire indûment déclaré absent
 ou à ses ayants droit.
 Art. 21
@@ -180,10 +200,18 @@ général, tous les établissements relevant du droit cantonal qui sont destiné
 à être perpétués et qui ont un but expressément approuvé par le
 gouvernement ou sont, en fait, reconnus par lui, sont des personnes
 morales.
+5
+
+Code civil – Loi d'application
+
+210.1
+
 2 Ces personnes morales sont soumises aux lois civiles dans tous les actes
+
 de la vie civile ; mais elles ne peuvent accomplir ces actes qu’avec
 l’autorisation requise et dans les limites et formes prescrites par les lois,
 ordonnances, règlements, statuts et actes de fondation qui leur sont relatifs.
+
 Art. 28
 CCS 59 al. 3
 Les sociétés d’allmends et autres semblables acquièrent la personnalité
@@ -202,12 +230,6 @@ disposer, dans une assemblée, de plus du tiers des suffrages.
 de dissolution, les biens et les charges de la corporation sont répartis entre
 les membres d’après le nombre et la valeur des parts dont ils sont
 détenteurs.
-5
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 30
 CCS 75, 78
 Sont déférées au tribunal d’arrondissement, qui statue, sous réserve du
@@ -225,7 +247,15 @@ fondations et de la prévoyance professionnelle.
 2 Les fondations qui relèvent par leur but d’une commune ou d’une
 paroisse sont placées sous la surveillance du conseil communal ou du
 conseil paroissial concerné et sous la surveillance supérieure du Service.
-3 L’officier public qui a instrumenté ou l’autorité qui a procédé à
+6
+
+Code civil – Loi d'application
+
+210.1
+
+3
+
+L’officier public qui a instrumenté ou l’autorité qui a procédé à
 l’ouverture du testament sont tenus de délivrer au Service une copie
 authentique de tous les actes de fondation. Le préposé au registre du
 commerce doit lui faire connaître les actes de fondation dont l’inscription
@@ -245,12 +275,6 @@ répondre aux intentions des fondateurs.
 judiciairement parce que son but était illicite ou contraire aux mœurs.
 1) Actuellement : Direction de la sécurité et de la justice.
 
-6
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 33a CCS 84, 85, 86
 1 Les décisions des autorités de surveillance sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
@@ -261,6 +285,13 @@ paroissial sont sujettes à recours auprès du Service.
 professionnelle vieillesse, survivants et invalidité demeurent réservées
 concernant les institutions de prévoyance en faveur du personnel
 constituées sous forme de fondation.
+
+7
+
+Code civil – Loi d'application
+
+210.1
+
 CHAPITRE II
 Droit de la famille
 PREMIÈRE PARTIE
@@ -278,13 +309,6 @@ Art. 34ter et 35
 Art. 36
 CCS 103
 La célébration du mariage est réglée par la législation sur l’état civil.
-
-7
-
-Code civil – Loi d'application
-
-210.1
-
 IV. De l’action en annulation du mariage, en divorce et en séparation
 de corps
 Art. 37
@@ -298,8 +322,16 @@ mariage pour une cause absolue.
 d’une commune sont tenus d’aviser le Ministère public d’un cas
 d’annulation pour une cause absolue parvenu à leur connaissance dans
 l’exercice de leur fonction.
+8
+
+Code civil – Loi d'application
+
+210.1
+
 3 Le tribunal d’arrondissement connaît, sous réserve de recours en appel,
+
 des actions en annulation.
+
 Art. 39
 CCS 111, 112, 114, 115
 Le président du tribunal d’arrondissement connaît, sous réserve de
@@ -322,18 +354,9 @@ accord avec les termes de la convention.
 2 L’instance est périmée si aucune confirmation n’est produite dans un
 délai de huit mois à compter de la dernière audition. L’article 40a al. 1 du
 code de procédure civile n’est pas applicable à ce délai.
-1 Le
-
-8
-
-Code civil – Loi d'application
-
-210.1
-
-3
-
-La teneur de cette disposition figure au procès-verbal de l’audition
+3 La teneur de cette disposition figure au procès-verbal de l’audition
 adressé aux parties.
+1 Le
 
 Art. 42
 CCS 113, 116
@@ -348,9 +371,17 @@ d’arrondissement.
 3 Lorsque la requête commune est remplacée par une demande unilatérale,
 il n’y a pas de tentative préalable de conciliation. Le début de la
 litispendance est reporté au jour du dépôt de la requête commune.
-4 Le juge saisi demeure compétent dans les hypothèses de l’article 116 du
-code civil.
 1
+
+9
+
+Code civil – Loi d'application
+
+210.1
+
+4 Le juge saisi demeure compétent dans les hypothèses de l’article 116 du
+
+code civil.
 
 Art. 43
 CCS 110, 114, 115, 117 al. 2
@@ -375,15 +406,7 @@ le domicile et la désignation exacte des époux, la convention complète sur
 les effets de leur divorce, leurs conclusions communes relatives aux
 enfants, la date de la requête ainsi que leur signature. Les pièces sont
 jointes à la requête avec un bordereau.
-9
-
-Code civil – Loi d'application
-
-210.1
-
-2 La
-
-requête commune avec accord partiel (art. 112 CC) contient les
+2 La requête commune avec accord partiel (art. 112 CC) contient les
 indications prévues à l’alinéa précédent. Chaque époux joint à la requête
 ses conclusions relatives aux points litigieux, un exposé clair des faits à
 l’appui de ceux-ci rangés par numéros d’ordre, les preuves offertes pour
@@ -397,6 +420,13 @@ CCS 129, 134
 1 Le président du tribunal d’arrondissement est compétent, sous réserve de
 recours en appel, pour modifier le jugement de divorce.
 2 Toutefois, la justice de paix est compétente :
+
+10
+
+Code civil – Loi d'application
+
+210.1
+
 a) pour modifier l’attribution de l’autorité parentale et pour ratifier la
 convention qui détermine la répartition des frais d’entretien de l’enfant
 en cas d’accord entre les père et mère ou au décès de l’un d’eux (art.
@@ -420,13 +450,6 @@ Lorsque le débiteur ne satisfait pas à son obligation d’entretien, le
 président du tribunal d’arrondissement est compétent, sous réserve de
 recours en appel, pour prendre les mesures prévues à l’article 132 du code
 civil.
-
-10
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 48
 CCS 137
 1 A la demande des intéressés, les mesures provisoires nécessaires pour la
@@ -444,7 +467,15 @@ CCS 138
 1 La production de nouveaux moyens d’attaque et de défense est admise en
 première instance et en appel dans les limites fixées par l’article 130 du
 code de procédure civile.
-2 La modification des conclusions est admise dans les limites de
+11
+
+Code civil – Loi d'application
+
+210.1
+
+2
+
+La modification des conclusions est admise dans les limites de
 l’article 131 du code de procédure civile.
 Art. 50
 
@@ -469,13 +500,6 @@ L’enfant est informé de son droit de refuser de s’exprimer.
 2 En principe, l’audition de l’enfant a lieu hors de la salle d’audience. La
 personne qui entend l’enfant dresse un compte rendu de l’audition. Elle
 décide si les parents ou le curateur de l’enfant peuvent assister à l’audition.
-
-11
-
-Code civil – Loi d'application
-
-210.1
-
 Elle informe, oralement ou par écrit, les parents et le curateur qui n’ont pas
 assisté à l’audition des résultats de celle-ci.
 3 L’enfant qui, en violation de l’article 144 al. 2 du code civil, n’a pas été
@@ -491,6 +515,13 @@ paix.
 146 du code civil peut recourir en appel au Tribunal cantonal.
 3 Les frais de représentation de l’enfant entrent dans les débours ; ils
 suivent le sort des frais judiciaires.
+
+12
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 53
 CCS 148 al. 2
 Le tribunal d’arrondissement connaît, sous réserve de recours en appel, des
@@ -511,23 +542,15 @@ requérant sur les revenus, les biens et les dettes de son conjoint (art.
 170 al. 2 CC) ;
 d) les autres mesures protectrices de l’union conjugale (art. 172 à 179
 CC).
-
-12
-
-Code civil – Loi d'application
-
-210.1
-
-Art 54a
+Art. 54a
 1 La procédure sommaire (art. 360 ss du code de procédure civile) est
 applicable, sous réserve des règles qui suivent :
 a) les parties sont citées immédiatement à comparaître (disposition
 assortie de directives du Tribunal cantonal) ;
 b) en cas d’urgence, le président prend, à réception de la requête, les
 mesures provisoires commandées par les circonstances. Les règles sur
-les mesures provisionnelles sont en ce cas applicables. Le jugement
-peut faire l'objet d'un recours au tribunal d’arrondissement qui statue
-définitivement ;
+les mesures provisionnelles sont applicables ; toutefois, le président
+statue définitivement ;
 c) le président tente la conciliation.
 2 Le jugement peut faire l’objet d’un recours au tribunal d’arrondissement
 dans un délai de trente jours. Pour le surplus, les articles 376 et suivants du
@@ -536,6 +559,12 @@ code de procédure civile sont applicables au recours.
 en appel au Tribunal cantonal limité à la violation du droit et à la
 constatation inexacte des faits. Le délai de recours et de réponse est de
 trente jours.
+13
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 55
 CCS 171
 Le Conseil d’Etat est compétent pour reconnaître ou instituer les offices de
@@ -552,13 +581,6 @@ a) la séparation de biens ou le rétablissement du régime antérieur (art.
 185, 187 al. 2, 189 et 191 al. 1 CC) ;
 b) la confection d’un inventaire (art. 195 a CC) en cas de refus du
 conjoint ou de désaccord ;
-
-13
-
-Code civil – Loi d'application
-
-210.1
-
 c) la fixation de délais de paiement et l’ordre de fournir des sûretés (art.
 203 al. 2, 218 al. 1, 235 al. 2, 250 al. 2 CC ; art. 11 T.f.CC) sous
 réserve des cas où le juge ordinaire est déjà saisi du litige au fond ;
@@ -570,6 +592,13 @@ compétente au sens de l’article 36 let. b de la loi fédérale du 25 juin 189
 sur les rapports de droit civil des citoyens établis ou en séjour.
 Art. 61 à 67
 ...
+
+14
+
+Code civil – Loi d'application
+
+210.1
+
 DEUXIÈME PARTIE
 Des parents
 VII. De l’établissement de la filiation
@@ -587,13 +616,6 @@ l’Etat, si le père prétendu a eu son dernier domicile dans le canton.
 décédé, le président du tribunal fait notifier à l’épouse un avis l’informant
 du dépôt de la demande, de la possibilité d’en obtenir un exemplaire et de
 son droit d’intervenir dans le procès.
-
-14
-
-Code civil – Loi d'application
-
-210.1
-
 Adoption
 Art. 69
 CCS 268
@@ -610,6 +632,13 @@ tutélaire, par la chambre des tutelles du tribunal d’arrondissement.
 nécessaire, entend l’adoptant, le tuteur et la personne à adopter.
 3 Lorsque son consentement est devenu définitif, la chambre des tutelles
 transmet le dossier au Service de l’état civil et des naturalisations.
+
+15
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 70bis CCS 265c, 265d
 1 Au cas où il est fait abstraction du consentement d’un des parents (art.
 265d al. 3), le greffe de l’autorité tutélaire lui notifie la décision.
@@ -629,15 +658,9 @@ est effectuée par une autorité tutélaire ou par un intermédiaire, elle fait
 l’objet d’un rapport écrit au Service de l’enfance et de la jeunesse.
 3 Les autorités tutélaires et les intermédiaires qui font de tels placements
 peuvent confier cette enquête au Service de l’enfance et de la jeunesse.
-
-15
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 72bis CCS 269c
 1 La surveillance des placements d’enfants en vue d’adoption effectués par
+
 l’autorité tutélaire et par les intermédiaires est exercée par le Service de
 l’enfance et de la jeunesse.
 2…
@@ -649,6 +672,13 @@ Art. 74
 Le prononcé d’adoption ou le jugement d’annulation d’adoption est
 communiqué au Service de l’état civil et des naturalisations qui pourvoit
 aux communications prévues par le droit fédéral.
+
+16
+
+Code civil – Loi d'application
+
+210.1
+
 VIII. Des effets de la filiation
 Art. 75
 CCS 271
@@ -671,13 +701,6 @@ CCS 281 à 284
 2 La juridiction de première instance statue sur les requêtes de mesures
 provisoires suivant la procédure accélérée et sous réserve du recours en
 appel au Tribunal cantonal.
-
-16
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 78
 CCS 286 al. 2, 329 al. 2
 Le président du tribunal d’arrondissement est compétent, sous réserve du
@@ -694,6 +717,13 @@ CCS 291, 292
 Le président du tribunal d’arrondissement est compétent, sous réserve du
 recours en appel au Tribunal cantonal, pour prendre les mesures prévues
 aux articles 291 et 292 du code civil.
+
+17
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 81
 CCS 293 al. 2
 1 Le Conseil d’Etat désigne le service chargé :
@@ -716,13 +746,6 @@ l’autorité parentale à un seul des époux, sous réserve du recours en appel
 au Tribunal cantonal.
 2 L’attribution de l’autorité parentale à un seul des époux par la juridiction
 prononçant la séparation de corps demeure réservée.
-
-17
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 83
 CCS 307
 Les autorités, les fonctionnaires de police ou d’assistance et le personnel
@@ -739,9 +762,17 @@ Art. 85
 CCS 314
 1 Avant d’ordonner une mesure de protection de l’enfant, la justice de paix
 procède à une enquête.
+
+18
+
+Code civil – Loi d'application
+
+210.1
+
 2 A cet effet, elle peut faire appel notamment au Service de l’enfance et de
+
 la jeunesse.
-3 S’il y a péril en la demeure, le juge de paix peut ordonner, à titre
+S’il y a péril en la demeure, le juge de paix peut ordonner, à titre
 provisoire, une mesure de protection de l’enfant, y compris le retrait du
 droit de garde des père et mère.
 4 Les mesures provisoires deviennent caduques si la justice de paix ne leur
@@ -751,6 +782,8 @@ d’organisation tutélaire.
 5 La justice de paix provoque, s’il y a lieu, le retrait de l’autorité parentale
 auprès de l’autorité tutélaire de surveillance qui statue après avoir procédé
 à une enquête et entendu le père et la mère.
+3
+
 Art. 85bis CCS 314a al. 1, 315a
 Le contrôle judiciaire des décisions du juge du divorce en matière de
 privation de liberté à des fins d’assistance est exercé par la Chambre des
@@ -759,16 +792,12 @@ Art. 85ter CCS 314a al. 3
 S’il y a péril en la demeure ou en cas de maladie psychique, la décision de
 placement peut être prise par les autorités prévues par la législation
 concernant la privation de liberté à des fins d’assistance.
-
-18
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 86
+
 CCS 316
+
 1 Le Service de l’enfance et de la jeunesse est compétent pour délivrer
+
 l’autorisation d’accueil et pour exercer la surveillance des milieux
 d’accueil. Dans les cas de l’article 13 de l’ordonnance fédérale réglant le
 placement d’enfants, le préavis communal du siège de l’institution est
@@ -783,6 +812,13 @@ encourage la création de structures nécessaires.
 3 Toutefois, la Direction dont relève le Service 1) peut déléguer, sur préavis
 de celui-ci, certaines tâches de surveillance des milieux d’accueil à des
 services et institutions publics ou privés qui ont des connaissances
+
+19
+
+Code civil – Loi d'application
+
+210.1
+
 appropriées dans le domaine de l’éducation ou de la garde d’enfants et qui
 sont organisés à cet effet.
 4 L’accueil, pendant moins de six mois, d’un enfant dans sa parenté
@@ -805,13 +841,6 @@ archives de la justice de paix et l’autre conservé par le détenteur de
 l’autorité parentale.
 3 L’inventaire doit être complété aussi souvent que de nouveaux biens
 échoient à l’enfant.
-
-19
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 89
 CCS 321, 322, 324, 325
 1 Les parents et les fonctionnaires ou officiers publics qui ont connaissance
@@ -827,6 +856,13 @@ la consignation forcée et sous réserve du recours prévu par la loi
 d’organisation tutélaire.
 Art. 91 à 94bis
 ...
+
+20
+
+Code civil – Loi d'application
+
+210.1
+
 IX. De la famille
 Art. 95
 CCS 329
@@ -846,13 +882,6 @@ Art. 98
 CCS 338
 La date du 22 février et celle du 11 novembre font règle pour la
 dénonciation d’une indivision comprenant une exploitation rurale.
-
-20
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 99
 CCS 348
 Le président du tribunal d’arrondissement prononce, sous réserve du
@@ -869,6 +898,13 @@ X. De l’organisation de la tutelle
 Art. 101 CCS 361
 L’organisation des autorités de tutelle est régie par la loi d’organisation
 tutélaire.
+
+21
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 102 CCS 368, 369
 La justice de paix est saisie de tous les cas de tutelle ou d’interdiction par
 les parents, par les autorités ou fonctionnaires qui sont tenus de les lui
@@ -885,13 +921,6 @@ Art. 104 CCS 362
 pupilles paraissent avoir intérêt à vivre dans l’indivision avec des parents
 qui jouissent de la capacité civile. Elle prend, à ce sujet, l’avis de l’autorité
 locale et des plus proches parents.
-
-21
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 105 CCS 363, 365, 366
 1 La chambre des tutelles du tribunal d’arrondissement statue sur la
 constitution et la suppression de la tutelle privée, sur la révocation des
@@ -909,20 +938,6 @@ Art. 107 CCS 362 al. 2, 422
 Le conseil de famille soumet, avec son préavis, à l’approbation de la
 chambre des tutelles du tribunal d’arrondissement les opérations pour
 lesquelles l’assentiment de l’autorité de surveillance est nécessaire.
-Art. 108 CCS 366, 425
-La chambre des tutelles du tribunal d’arrondissement peut, en tout temps,
-et doit, en cas de remise des biens au pupille ou à ses ayants droit, se faire
-présenter l’état de la fortune confiée à la tutelle privée.
-Art. 109 CCS 371
-En cas de jugement privatif de liberté, pour un an et plus, prononcé contre
-un majeur, le Service de l’application des sanctions pénales avise la justice
-de paix du commencement d’exécution de la peine. La justice de paix
-enregistre l’interdiction qui résulte de la condamnation et invite l’autorité
-locale à présenter des candidats pour la tutelle.
-Art. 110 CCS 372, 394
-Si un majeur demande lui-même sa mise sous tutelle, un conseil légal ou
-un curateur, la justice de paix prononce après enquête, sous réserve de
-recours.
 
 22
 
@@ -930,6 +945,20 @@ Code civil – Loi d'application
 
 210.1
 
+Art. 108 CCS 366, 425
+La chambre des tutelles du tribunal d’arrondissement peut, en tout temps,
+et doit, en cas de remise des biens au pupille ou à ses ayants droit, se faire
+présenter l’état de la fortune confiée à la tutelle privée.
+Art. 109 CCS 371
+En cas de jugement privatif de liberté, pour un an et plus, prononcé contre
+un majeur, le Service de l’application des sanctions pénales et des prisons
+avise la justice de paix du commencement d’exécution de la peine. La
+justice de paix enregistre l’interdiction qui résulte de la condamnation et
+invite l’autorité locale à présenter des candidats pour la tutelle.
+Art. 110 CCS 372, 394
+Si un majeur demande lui-même sa mise sous tutelle, un conseil légal ou
+un curateur, la justice de paix prononce après enquête, sous réserve de
+recours.
 Art. 111 CCS 373, 374
 En cas de procès en vue d’interdiction, la justice de paix ouvre une
 enquête, entend celui dont l’interdiction est demandée et, s’il ne peut
@@ -950,6 +979,13 @@ Art. 113 CCS 373
 être remise au moins trois jours d’avance. Le tribunal entend le dénoncé
 qui peut envoyer par écrit ses moyens de défense et il prononce après
 avoir, s’il y a lieu, vérifié lui-même ou fait vérifier par la justice de paix
+
+23
+
+Code civil – Loi d'application
+
+210.1
+
 les faits allégués. Il peut ordonner l’interdiction ou la privation partielle de
 l’exercice des droits civils avec institution d’un conseil légal.
 2 Le tribunal peut statuer même en l’absence du dénoncé.
@@ -964,15 +1000,7 @@ de l’exercice des droits civils est faite par l’autorité qui a prononcé.
 journal officiel de son lieu d’origine.
 3 L’ajournement de la publication peut être décidé par la chambre des
 tutelles du tribunal d’arrondissement.
-
-23
-
-Code civil – Loi d'application
-
-210.1
-
 4 Le jugement définitif portant privation totale ou partielle de l’exercice
-
 des droits civils est immédiatement communiqué à la justice de paix pour
 être mis à exécution.
 5 La justice de paix communique aux responsables de la tenue des registres
@@ -990,6 +1018,13 @@ domicile, par l’entremise du Ministère public.
 tutélaire du lieu d’origine d’un autre canton, l’action est portée devant le
 tribunal d’arrondissement, sous réserve du recours en appel au Tribunal
 cantonal. Le Ministère public intervient au procès.
+
+24
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 118 CCS 379 à 382
 1 Les tuteurs sont choisis parmi les personnes honorables et capables qui
 disposent du temps et de l’autorité nécessaires. S’il s’agit de la tutelle d’un
@@ -1003,13 +1038,6 @@ Peuvent se faire dispenser de la tutelle :
 – les représentants du Ministère public ;
 – les préfets ;
 – le secrétaire général du Grand Conseil.
-
-24
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 120 CCS 388
 Si la justice de paix estime que le refus du tuteur est fondé ou l’opposition
 à sa nomination justifiée, elle fait un choix nouveau. Dans le cas contraire,
@@ -1028,6 +1056,13 @@ mineurs en collaboration avec les autorités de tutelle et le Service de
 l’enfance et de la jeunesse ; il en arrête l’organisation et le nombre et
 nomme leurs membres ; il détermine leurs attributions et leurs rapports
 entre eux, avec les autorités de tutelle et avec le Service. ...
+
+25
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 124 CCS 392 à 397
 1 La justice de paix nomme, sans autre formalité, le curateur chargé de
 représenter une personne dans les cas spéciaux prévus par la loi.
@@ -1040,13 +1075,6 @@ La privation de liberté à des fins d’assistance est régie par la législati
 spéciale.
 Art. 124b à 124r
 ...
-
-25
-
-Code civil – Loi d'application
-
-210.1
-
 XI. De l’administration de la tutelle
 Art. 125 CCS 398
 1 L’inventaire dressé par le tuteur, lors de son entrée en fonction, doit être
@@ -1067,6 +1095,12 @@ et avec les précautions qu’elle juge utiles.
 Art. 127 CCS 404
 La vente des immeubles du pupille se fait aux enchères publiques, selon
 les conditions approuvées par la justice de paix. Elle a lieu en présence du
+26
+
+Code civil – Loi d'application
+
+210.1
+
 tuteur qui est assisté, dans les cas importants, d’un membre de la justice de
 paix. Elle est annoncée par insertion dans la Feuille officielle et par affiche
 dans les communes où les immeubles sont situés. La justice de paix peut,
@@ -1081,12 +1115,6 @@ d’arrondissement.
 Art. 129 CCS 405
 Le tuteur doit faire annuellement à la justice de paix un rapport sur la
 personne, le développement physique et intellectuel du mineur.
-26
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 129bis CCS 405a al. 2
 S’il y a péril en la demeure, la décision de placement peut être prise par les
 autorités prévues par la législation concernant la privation de liberté à des
@@ -1107,6 +1135,12 @@ puissent être établis par le greffier aux frais du tuteur.
 Art. 131 CCS 413, 451, 452
 Le tuteur ou curateur qui cesse ses fonctions doit remettre dans les quinze
 jours, en trois exemplaires, son compte final et un rapport de gestion.
+27
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 132 CCS 413, 451, 452
 Les comptes du tuteur ou curateur sont dressés d’après le modèle prescrit
 et expédiés, sauf le compte final, en deux exemplaires. Les quittances et
@@ -1120,15 +1154,7 @@ Art. 133
 1 Pendant la durée de la mesure tutélaire, l’autorité tutélaire veillera à ce
 que le pupille soit dûment informé du contenu du rapport de gestion et des
 comptes périodiques, le cas échéant, en l’appelant à comparaître.
-
-27
-
-Code civil – Loi d'application
-
-210.1
-
 2 Avant de se prononcer sur le rapport et le compte définitifs (art. 452 CC),
-
 l’autorité tutélaire entendra, si possible, le pupille ou un de ses proches ou
 de ses héritiers.
 3 Les communes peuvent être autorisées par la justice de paix à consulter
@@ -1147,6 +1173,13 @@ Tout arrangement concernant les opérations de la tutelle entre le tuteur et
 le pupille qui a obtenu ou recouvré l’exercice de ses droits civils, est
 interdit s’il n’a été précédé de la reddition et de l’acceptation des comptes
 dans les formes prévues par la loi.
+
+28
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 136 CCS 420
 La justice de paix peut être saisie en tout temps, pendant la durée de la
 tutelle, des réclamations contre les actes du tuteur.
@@ -1160,13 +1193,6 @@ autorités tutélaires pour la bonne administration des tutelles et curatelles.
 Art. 138 CCS 430, 454, 455
 1 Les actions en responsabilité dirigées contre un tuteur, les membres de
 l’autorité tutélaire ou de l’autorité inférieure de surveillance sont portées
-
-28
-
-Code civil – Loi d'application
-
-210.1
-
 directement devant le Tribunal cantonal (cour d’appel), conformément à
 l’article 149 LOJ, et instruites dans la forme ordinaire.
 2 L’action en responsabilité dirigée contre les membres de l’autorité
@@ -1188,24 +1214,23 @@ XII. De la fin de la tutelle
 Art. 139 CCS 433
 Celui qui veut obtenir la mainlevée de la tutelle ou du conseil légal
 s’adresse à la justice de paix. Celle-ci procède aux mêmes enquêtes que
-pour l’interdiction et transmet le dossier avec préavis au tribunal
-d’arrondissement qui statue, sous réserve du recours en appel au Tribunal
-cantonal.
-Art. 140 CCS 432
-La justice de paix enregistre, sans autre formalité, la levée de
-l’interdiction, dès qu’elle est avisée par le Service de l’application des
-sanctions pénales que le détenu a été définitivement libéré.
-Art. 141 CCS 434
-Si la demande en libération de l’interdiction est rejetée, elle ne peut être
-renouvelée par le pupille avant le terme d’une année à dater du jugement
-définitif qui en a décidé le rejet.
-
 29
 
 Code civil – Loi d'application
 
 210.1
 
+pour l’interdiction et transmet le dossier avec préavis au tribunal
+d’arrondissement qui statue, sous réserve du recours en appel au Tribunal
+cantonal.
+Art. 140 CCS 432
+La justice de paix enregistre, sans autre formalité, la levée de
+l’interdiction, dès qu’elle est avisée par le Service de l’application des
+sanctions pénales et des prisons que le détenu a été définitivement libéré.
+Art. 141 CCS 434
+Si la demande en libération de l’interdiction est rejetée, elle ne peut être
+renouvelée par le pupille avant le terme d’une année à dater du jugement
+définitif qui en a décidé le rejet.
 Art. 142 CCS 439
 La justice de paix met fin à la curatelle soit d’office, soit à la demande de
 l’intéressé, quand la cause qui l’avait provoquée a cessé.
@@ -1222,6 +1247,13 @@ CCS 463 al. 2, 464
 Art. 144 CCS 466
 A défaut d’héritiers, la succession est dévolue à la commune du dernier
 domicile dans le canton.
+
+30
+
+Code civil – Loi d'application
+
+210.1
+
 XIV. Des dispositions pour cause de mort
 Art. 145 CCS 490
 La justice de paix statue, sous réserve du recours en appel au Tribunal
@@ -1232,13 +1264,6 @@ notaire.
 Art. 147 CCS 505 al. 2
 Le notaire a qualité pour recevoir le dépôt des testaments olographes. Il
 délivre un récépissé au testateur.
-
-30
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 148
 1 Toute autorité, fonctionnaire ou officier public qui, à un titre quelconque,
 a connaissance de l’existence d’un testament doit garder le secret jusqu’au
@@ -1257,6 +1282,13 @@ Art. 151 CCS 510
 le lui remet et dresse un procès-verbal authentique du retrait.
 2 Le retrait du testament olographe est constaté par simple récépissé et
 mention au registre.
+
+31
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 152 CCS 507
 1 Les deux témoins d’un testament oral se présentent, sans délai, ensemble
 et personnellement devant le président du tribunal d’arrondissement et lui
@@ -1268,13 +1300,6 @@ Art. 153 CCS 508
 Lorsque le testament oral a cessé d’être valable, le président du tribunal
 d’arrondissement restitue au testateur qui le demande, l’écrit établi par les
 témoins ou le procès-verbal de leurs déclarations.
-
-31
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 154 CCS 517
 Le notaire ou, en cas de testament oral, le greffier du tribunal
 d’arrondissement avise les exécuteurs testamentaires du mandat qui leur a
@@ -1294,6 +1319,12 @@ l’ouverture du testament.
 Art. 157 CCS 546, 548 al. 3
 Saisie du résultat des sommations faites ensuite d’une déclaration
 d’absence, la justice de paix :
+32
+
+Code civil – Loi d'application
+
+210.1
+
 1. exige du curateur ou du représentant qui aurait été constitué par
 l’absent, la remise du compte final ;
 2. invite le juge de paix à dresser ou à compléter l’inventaire des biens
@@ -1306,13 +1337,6 @@ possession. Si les sûretés ne sont pas fournies, elle pourvoit à la gestion
 des biens dont le revenu net est distribué aux intéressés ;
 5. garde dans ses archives un double de l’inventaire, un double du procèsverbal de l’estimation des biens et de l’état des immeubles, ainsi que
 les originaux des actes de sûreté et de cautionnement.
-
-32
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 158 CCS 546, 548 al. 3
 Après l’envoi en possession, la justice de paix continue à veiller aux
 intérêts de l’absent.
@@ -1329,6 +1353,13 @@ L’acceptation expresse d’une succession est déclarée au juge de paix.
 Art. 162 CCS 552
 L’apposition des scellés est obligatoire, à moins que l’inventaire ne puisse
 se faire de suite :
+
+33
+
+Code civil – Loi d'application
+
+210.1
+
 a) lorsque l’héritier n’a pas déclaré immédiatement et expressément au
 juge de paix l’acceptation de la succession ;
 b) à la demande de l’un des héritiers ;
@@ -1339,13 +1370,6 @@ L’apposition des scellés est faite, selon les dispositions du code de
 procédure civile, par le juge de paix, sans aucun retard et nonobstant toute
 opposition, soit à l’instance des intéressés ou du conseil communal, soit
 d’office.
-
-33
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 164 CCS 552, 553
 Dans les huit jours qui suivent leur apposition, les scellés sont levés et il
 est pris inventaire, à moins que la cause qui aurait provoqué la mise sous
@@ -1364,6 +1388,13 @@ Art. 167 CCS 555
 En cas d’incertitude sur l’existence d’héritiers ou sur leur nombre, le juge
 de paix, par insertion dans la Feuille officielle, somme les ayants droit de
 faire leur déclaration d’héritier.
+
+34
+
+Code civil – Loi d'application
+
+210.1
+
 De l’ouverture des dispositions pour cause de mort
 Art. 168 CCS 556
 1 Le notaire qui a la garde d’une disposition pour cause de mort en avise,
@@ -1378,13 +1409,6 @@ En vue de l’ouverture d’une disposition pour cause de mort le juge de paix
 fait convoquer par le notaire, dix jours d’avance, au domicile du défunt ou
 dans tout autre local convenable, les héritiers légaux et institués qui lui
 sont connus, leurs tuteurs ou autres représentants.
-
-34
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 170 CCS 557
 1 Au jour fixé, le juge de paix préside la séance, produit la disposition pour
 cause de mort, l’ouvre et charge le notaire d’en faire la lecture.
@@ -1405,6 +1429,12 @@ nécessaires dans la Feuille officielle.
 2 Sur demande et à leur frais, il remet aux personnes justifiant d’un intérêt
 légitime une copie de la disposition pour cause de mort telle qu’elle a été
 ouverte.
+35
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 173 CCS 557
 La publication du testament oral est faite par le président du tribunal
 d’arrondissement du lieu d’ouverture de la succession.
@@ -1416,13 +1446,6 @@ Art. 175 CCS 557
 déclarations des témoins est lu aux personnes convoquées en audience
 publique du président.
 2 Elles peuvent demander que les témoins du testament prêtent serment.
-
-35
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 176 CCS 558
 En ce qui concerne l’expédition des clauses du testament oral et les avis à
 donner, le greffier du tribunal d’arrondissement se conforme aux
@@ -1440,6 +1463,13 @@ Art. 178 CCS 570
 1 La répudiation de la succession est déclarée au président du tribunal
 d’arrondissement.
 2 Le greffier du tribunal tient le registre des répudiations.
+
+36
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 179 CCS 574, 575
 1 Le président du tribunal d’arrondissement avise le conjoint survivant ou
 le partenaire enregistré survivant de la répudiation faite par les
@@ -1454,12 +1484,6 @@ Art. 181 CCS 580
 tribunal d’arrondissement du lieu d’ouverture de la succession.
 2 Si sa demande est rejetée, il peut recourir au Tribunal cantonal, par la
 voie du recours en appel.
-36
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 182
 Les personnes morales régies par le droit cantonal ne peuvent accepter des
 successions qu’après avoir demandé le bénéfice d’inventaire.
@@ -1478,6 +1502,13 @@ première publication, sous peine de la forclusion légale. Le dernier jour
 utile est expressément indiqué dans la publication.
 2. sommation aux débiteurs d’avoir à déclarer leurs dettes dans le même
 délai.
+
+37
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 185 CCS 581
 Les déclarations de créances ou de dettes sont faites au greffe du tribunal
 d’arrondissement ou à l’étude du notaire désigné. Le créancier peut
@@ -1494,12 +1525,6 @@ Art. 187 CCS 581
 nommés et assermentés par le président du tribunal.
 2 Les linges de corps et les vêtements des membres de la famille du défunt
 sont considérés comme leur propriété et ne sont pas portés à l’inventaire.
-37
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 188 CCS 581
 Sont portés à l’inventaire, mais laissés à la famille du défunt, les denrées,
 linges, meubles et ustensiles qui lui sont nécessaires pendant la durée du
@@ -1516,6 +1541,13 @@ dispendieuse.
 Art. 191 CCS 581, 585
 1 Si les circonstances l’exigent et, notamment, s’il y a lieu de continuer
 l’exploitation commerciale, industrielle ou agricole du défunt, le président
+
+38
+
+Code civil – Loi d'application
+
+210.1
+
 nomme un administrateur qui gère tout ou partie de la succession, à charge
 de rendre compte à qui il appartiendra.
 2 Les honoraires de l’administrateur, ainsi que les sûretés qu’il doit fournir
@@ -1530,13 +1562,6 @@ Le président du tribunal d’arrondissement statue, sous réserve du recours
 en appel au Tribunal cantonal, sur la demande de liquidation officielle
 d’une succession et sur les mesures conservatoires réclamées par le
 légataire ; il pourvoit à la liquidation.
-
-38
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 194 CCS 597, 566, 573
 L’Office des faillites est saisi par le président du tribunal d’arrondissement
 des cas de répudiation définitive ou présumée pour cause d’insolvabilité
@@ -1553,6 +1578,12 @@ Tribunal cantonal, pour désigner un représentant de la communauté
 héréditaire (art. 602 al. 3 CC), pour intervenir au partage à la requête d’un
 créancier en lieu et place de l’héritier (art. 609 CC), pour former les lots
 (art. 611 al. 2 CC), pour fixer le mode des enchères (art. 612 al. 3 CC),
+39
+
+Code civil – Loi d'application
+
+210.1
+
 pour décider de la vente ou de l’attribution de certains objets (art. 613 al. 3
 CC) et pour désigner les experts officiels (art. 618 CC).
 Art. 195bis CCS 621, 621quater, 625
@@ -1568,13 +1599,6 @@ tenir compte à la succession de la valeur de ces objets.
 argent, soit en créances.
 – Les lots peuvent être mis aux enchères entre cohéritiers ou tirés au sort.
 S’ils sont tirés au sort, le plus jeune des cohéritiers tire le premier et
-
-39
-
-Code civil – Loi d'application
-
-210.1
-
 ainsi de suite jusqu’à l’aîné ; cependant, le cohéritier qui aurait fait les
 lots tire le dernier, quel que soit son rang d’âge.
 Art. 197 et 198
@@ -1589,6 +1613,13 @@ Sont considérées comme parties intégrantes de l’immeuble, d’après l’us
 local, notamment :
 1. les conduites d’eau avec bassins et réservoirs, les tuyaux à gaz, les fils
 électriques et autres appareils de transmission, établis pour le service
+
+40
+
+Code civil – Loi d'application
+
+210.1
+
 de l’immeuble, sous réserve des droits de l’entreprise dont ils
 dépendent ;
 2. les objets mobiliers scellés à chaux, plâtre ou ciment, cloués ou vissés,
@@ -1606,12 +1637,6 @@ l’incendie, etc. ;
 2. les ustensiles, machines, mobilier nécessaires à l’exploitation d’un
 hôtel, d’un établissement industriel ou commercial (moulins, scieries,
 laiteries, etc.) ;
-40
-
-Code civil – Loi d'application
-
-210.1
-
 3. les pressoirs ;
 4. les greniers en bois, même s’ils ne sont pas fixés au sol ;
 5. les pailles et engrais d’un domaine ou qui sont déposés sur d’autres
@@ -1629,6 +1654,13 @@ Art. 200bis CCS 647
 les actes d’administration indispensables au maintien de la valeur et de
 l’utilité de la chose commune (art. 647 al. 2 ch. 1).
 2 La procédure s’instruit en la forme sommaire.
+
+41
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 201 CCS 651, 654
 En cas de dissentiment entre les copropriétaires sur le mode de partage, le
 président du tribunal d’arrondissement ordonne, sous réserve du recours en
@@ -1642,18 +1674,9 @@ modification du cours ou du niveau d’une eau publique, sont attribués aux
 propriétaires riverains.
 2 Il en est de même des relais formés par les rivières et torrents qui se
 retirent insensiblement de l’une des rives en se portant sur l’autre.
-
-41
-
-Code civil – Loi d'application
-
-210.1
-
 3 Dans ces deux cas, les propriétaires riverains sont tenus de laisser le
-
 marchepied et l’espace nécessaire à la construction des berges ou digues,
 quand ils n’en ont pas la charge.
-
 Art. 203 CCS 659
 Les îles, îlots ou atterrissements formés par les eaux du domaine public,
 appartiennent à l’Etat, à moins qu’il n’en ait fait concession.
@@ -1667,7 +1690,15 @@ Art. 204bis CCS 660a
 permanent peut demander à la Direction dont relève la mensuration
 officielle 1) que soit défini le périmètre des fonds concernés par ce
 mouvement.
+
+42
+
+Code civil – Loi d'application
+
+210.1
+
 2 La Direction ne prend la décision de procéder à cette définition que si
+
 cette procédure est justifiée, en particulier vu la nature des immeubles
 concernés ; les frais liés à cette décision sont à la charge du requérant.
 3 Les cas où cette définition a lieu d’office, conformément à la législation
@@ -1685,15 +1716,7 @@ de celui-ci. Elle a lieu au Registre foncier et dure trente jours ; toute
 personne concernée peut, durant ce délai, former une réclamation auprès
 de la Direction. La décision de celle-ci est sujette à un recours au Tribunal
 administratif.
-
-42
-
-Code civil – Loi d'application
-
-210.1
-
 3 Le Conseil d’Etat désigne les territoires en mouvement permanent en
-
 approuvant le plan du périmètre ; cette décision est publiée dans la Feuille
 officielle et mentionnée au registre foncier sur les feuillets des immeubles
 concernés. Le conservateur en informe les propriétaires.
@@ -1710,6 +1733,13 @@ De la prescription extraordinaire
 Art. 205 CCS 662
 1 Le possesseur d’un immeuble non immatriculé qui veut en requérir
 l’inscription à titre de propriétaire s’adresse, par écrit, au président du
+
+43
+
+Code civil – Loi d'application
+
+210.1
+
 tribunal d’arrondissement dans le ressort duquel est situé soit l’immeuble
 entier, soit la plus grande partie de l’immeuble.
 2 Il en est de même du possesseur d’un immeuble dont le nom n’est pas
@@ -1726,13 +1756,6 @@ Art. 206 CCS 664
 appartiennent à l’Etat ou à ceux à qui le droit a été reconnu de les occuper.
 2 Les immeubles immatriculés comme biens sans maître deviennent
 propriété de l’Etat.
-
-43
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 207 CCS 664
 L’exploitation et le commun usage des biens du domaine public, tels que
 routes, places, cours d’eau, lits de rivières, lacs, font l’objet de lois
@@ -1743,6 +1766,13 @@ L’abornement et l’établissement du plan cadastral sont régis par la
 législation sur la mensuration officielle.
 Art. 209 à 211quater
 ...
+
+44
+
+Code civil – Loi d'application
+
+210.1
+
 Restrictions dans les constructions
 Art. 212 CCS 686
 Nul ne peut faire creuser un puits, une citerne, une fosse d’aisance, des
@@ -1763,13 +1793,6 @@ propriétaire peut élever un mur dans l’alignement des bornes de son fonds.
 Ce mur deviendra mitoyen en tout ou en partie, sur la demande du voisin,
 s’il rembourse la moitié de la valeur de la partie mitoyenne du mur et la
 moitié de la valeur du sol sur lequel cette partie est construite.
-
-44
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 215 CCS 686
 1 Tout mur servant de séparation entre bâtiments est présumé mitoyen
 jusqu’à l’héberge, sauf preuve ou marque du contraire.
@@ -1784,6 +1807,12 @@ Art. 217 CCS 686
 Le propriétaire dont le bâtiment n’est pas soutenu par le mur mitoyen peut
 se dispenser de contribuer à l’entretien et aux réparations en abandonnant
 son droit de mitoyenneté.
+45
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 218 CCS 686
 Tout copropriétaire peut faire bâtir contre un mur mitoyen et y placer des
 poutres ou solives jusqu’à la moitié de l’épaisseur.
@@ -1803,12 +1832,6 @@ commune.
 Art. 221 CCS 686
 Si le mur mitoyen n’est pas en état de supporter la surélévation, celui qui
 veut l’exhausser le reconstruit en entier à ses frais et l’excédent de
-45
-
-Code civil – Loi d'application
-
-210.1
-
 l’épaisseur se prend de son côté ; il doit, le cas échéant, indemniser le
 voisin du dommage qui lui est causé.
 Art. 222 CCS 686
@@ -1824,6 +1847,12 @@ Art. 224 CCS 686
 Aucun des copropriétaires ne peut pratiquer de cavité dans le mur mitoyen.
 Il ne peut y appliquer ou appuyer aucun ouvrage dont l’effet serait
 d’affaiblir ou de dégrader le mur.
+46
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 225 CCS 686
 Lorsque différentes parties contiguës d’un même bâtiment appartiennent à
 divers propriétaires, aucun d’eux ne peut y apporter des modifications de
@@ -1838,13 +1867,6 @@ Art. 227 CCS 686
 Tout propriétaire doit établir ses toits de manière que les eaux pluviales
 s’écoulent sur son terrain ou sur la voie publique ; il ne peut les faire se
 déverser sur le fonds voisin.
-
-46
-
-Code civil – Loi d'application
-
-210.1
-
 Ouvertures
 Art. 228 CCS 686
 1 Des vues droites ou fenêtres d’aspect, des terrasses, des balcons ou autres
@@ -1864,6 +1886,12 @@ obliques.
 Art. 230 CCS 686
 1 Les jours (ouvertures destinées uniquement à l’aération ou à l’éclairage
 d’un local) peuvent être établis du côté du fonds voisin, sans limitation de
+47
+
+Code civil – Loi d'application
+
+210.1
+
 distance, s’ils sont pratiqués à plus de 2 m au-dessus du plancher ou
 ménagés de manière à empêcher, en tout temps, la vue sur le fonds voisin.
 2 Peuvent également être établies, sans limitation de distance, les
@@ -1877,13 +1905,6 @@ voisin.
 Art. 231
 Les dispositions relatives aux vues et jours ne sont point applicables
 lorsque les fonds sont séparés par le domaine public.
-
-47
-
-Code civil – Loi d'application
-
-210.1
-
 Restrictions dans les plantations
 Art. 232 CCS 688 al. 3
 1 Les arbres de haute futaie qui ne sont pas des arbres fruitiers, les noyers
@@ -1904,6 +1925,13 @@ une moindre distance dans un délai de dix ans dès la fin de l’année où la
 plantation a dépassé la hauteur légale. Si les arbres ont crû spontanément,
 le voisin peut exiger qu’ils soient arrachés tant qu’ils sont encore
 susceptibles d’être transplantés.
+
+48
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 234 CCS 687, 688
 1 Les branches qui avanceraient sur le fonds du voisin doivent, à sa
 demande, être coupées à 4,50 m du sol s’il s’agit d’arbres fruitiers, à 6 m,
@@ -1917,13 +1945,6 @@ fonds et s’approprier tous ceux qui y tombent.
 Art. 235 CCS 687, 688
 Les arbres ou branches coupés, arrachés ou brisés par le vent et projetés
 sur le fonds voisin, doivent être enlevés incessamment par le propriétaire.
-
-48
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 236 CCS 687, 688
 1 Les arbres sur la ligne séparative appartiennent aux deux propriétaires,
 dans la proportion selon laquelle le tronc empiète sur l’un et l’autre des
@@ -1939,6 +1960,13 @@ forestiers et de la laisser constamment ouverte, afin que la vue d’une borne
 2 Le voisin peut couper lui-même les bois et exiger le paiement du travail
 si, après mise en demeure, le propriétaire ne les a pas enlevés dans un délai
 convenable. Le bois abattu revient au propriétaire des arbres.
+
+49
+
+Code civil – Loi d'application
+
+210.1
+
 Aqueducs et autres conduites
 Art. 237 CCS 691
 Si les intéressés ne peuvent convenir à l’amiable de la direction des
@@ -1954,13 +1982,6 @@ Art. 239 CCS 694
 Le passage nécessaire peut être requis pour l’exploitation de tous les
 produits du sol, des forêts et même des arbres isolés que l’on ne peut
 enlever que par les fonds inférieurs.
-
-49
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 240 CCS 694
 Dans les cas d’urgence, la démarcation du passage est faite par le président
 du tribunal d’arrondissement, qui fixe, en même temps, l’indemnité à
@@ -1975,6 +1996,13 @@ mesures provisionnelles.
 Art. 242 CCS 694
 Si le défendeur affirme que le demandeur a un droit de passage sur un
 autre fonds, le propriétaire de ce fonds est appelé en cause.
+
+50
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 243 CCS 694
 L’autorité judiciaire fait procéder aux constatations nécessaires et nomme,
 selon l’importance du cas, un ou plusieurs experts. Si le litige relève d’une
@@ -1993,13 +2021,6 @@ Le droit de passage à char implique le droit de passer à pied et avec des
 chevaux ou du bétail. Si le chemin est marqué, mais non borné, ni
 autrement limité, il doit être large de 3,60 m, dans les contours, et de 2,40
 m, partout ailleurs.
-
-50
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 246 CCS 695
 Le propriétaire peut, sans demander le droit de passage nécessaire et sans
 formalité quelconque, utiliser les terres voisines pour le transport des
@@ -2017,6 +2038,12 @@ Le propriétaire d’une clôture ou construction élevée à la limite de son
 terrain peut, si cela est nécessaire, pour l’édifier, la restaurer ou la
 reconstruire, emprunter le fonds voisin, moyennant avis préalable et
 réparation du dommage causé.
+51
+
+Code civil – Loi d'application
+
+210.1
+
 Des chemins ruraux
 (Chemins de fins, etc.)
 Art. 249 CCS 695, 740
@@ -2030,13 +2057,6 @@ qu’ils en retirent.
 Art. 251 CCS 695, 740
 Le chemin rural ne peut être supprimé que du consentement de tous les
 propriétaires qui ont le droit de s’en servir.
-
-51
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 252 CCS 695, 740
 Le propriétaire d’un fonds qui ne peut être commodément exploité que par
 un chemin rural dont il n’a pas l’usage, est admis à utiliser ce chemin,
@@ -2059,6 +2079,12 @@ de répartition des frais. Il les dépose au greffe à la disposition des partie
 estimative des fonds desservis et des avantages que les travaux procurent à
 chacun d’eux.
 
+52
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 255 CCS 695, 740
 Les chemins publics de dévestiture sont ceux qui servent à l’exploitation
 d’un nombre indéterminé de fonds. Ils sont abornés et entretenus par la
@@ -2073,13 +2099,6 @@ L’entretien du sentier privé est à la charge du propriétaire du fonds pour
 lequel est dû le passage. Si le sentier sert à l’exploitation de plusieurs
 fonds, il est fait application des dispositions concernant les chemins
 ruraux.
-
-52
-
-Code civil – Loi d'application
-
-210.1
-
 Du sentier public
 Art. 258 CCS 695, 740
 Le sentier public, qui doit comporter une largeur de 90 cm, peut être utilisé
@@ -2096,6 +2115,13 @@ elles se répartissent les frais par moitié.
 Art. 260 CCS 695, 740
 Toute personne intéressée à l’entretien d’un sentier public peut recourir à
 la voie administrative pour obliger la commune à le maintenir en bon état.
+
+53
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 261 CCS 695, 740
 Le propriétaire du fonds ne peut ni supprimer de lui-même le sentier, ni en
 restreindre la largeur, ni en changer la direction de manière à le rendre
@@ -2110,13 +2136,6 @@ officielle et par affiche aux deux issues du sentier et au pilier public des
 communes intéressées.
 2 L’adaptation des sentiers publics en vertu de la législation sur les
 améliorations foncières est réservée.
-
-53
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 263 CCS 695, 740
 Le préfet prononce la suppression ou le maintien du sentier public, après
 avoir pris le préavis du conseil communal intéressé. Sa décision est sujette
@@ -2136,11 +2155,19 @@ Art. 266 CCS 697
 plantée qu’à 60 cm de la ligne séparative des fonds. Si elle doit servir de
 clôture entre deux pâturages, elle peut être plantée dans l’alignement des
 bornes.
+54
+
+Code civil – Loi d'application
+
+210.1
+
 2 La haie vive ne peut excéder 120 cm de hauteur après la tonte, qui doit
+
 s’effectuer au moins tous les deux ans ou tous les quatre ans, si la haie
 sépare deux pâturages.
 3 Le voisin a toujours le droit d’élaguer les branches de la haie qui
 avancent sur son fonds.
+
 Art. 267 CCS 697
 1 Toute clôture, hormis la haie vive, peut être établie dans l’alignement des
 bornes, à condition de ne pas excéder 120 cm de hauteur. Si elle doit
@@ -2150,13 +2177,6 @@ peut être surélevée suivant les besoins.
 2 Le voisin acquiert la mitoyenneté de tout ou partie de la clôture, en
 payant la moitié de la valeur de la partie mitoyenne et du sol qu’elle
 occupe.
-
-54
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 268 CCS 697
 1 Le fossé de clôture doit être creusé de manière que le bord extérieur se
 trouve dans l’alignement des bornes et forme, du côté du fonds voisin, un
@@ -2177,9 +2197,17 @@ Art. 271 CCS 697
 pâturage depuis plus d’une année, le propriétaire d’une haie mitoyenne qui
 n’est pas tenu de clore son fonds, peuvent renoncer à la mitoyenneté de la
 haie, sans cependant pouvoir exiger qu’elle soit supprimée.
+55
+
+Code civil – Loi d'application
+
+210.1
+
 2 Si la haie mitoyenne est une haie vive, ils peuvent couper les branches
+
 qui avancent sur leur fonds, sans que le propriétaire voisin puisse être
 astreint à enlever la haie ou à la remplacer par une autre clôture.
+
 Art. 272 CCS 697
 Si la haie entre deux fonds de même nature est supprimée du consentement
 des deux propriétaires, ils en font le partage, à moins de droits acquis.
@@ -2190,17 +2218,8 @@ charge de clore peut s’en affranchir en abandonnant la clôture mise en bon
 état selon l’usage local et en payant au voisin une indemnité équivalente à
 douze ans d’entretien.
 2 En cas de difficulté, le montant de cette indemnité est fixé par experts.
-
-55
-
-Code civil – Loi d'application
-
-210.1
-
 3 Cette prescription n’est pas valable si l’obligation de clore résulte soit
-
 d’une convention, soit d’une disposition expresse de la loi.
-
 Art. 274 CCS 697
 1 Le mur de clôture entre deux fonds de niveau, mais de différente nature,
 est présumé appartenir exclusivement au propriétaire du fonds le plus
@@ -2221,7 +2240,15 @@ sur un fonds sous commination d’une amende de 50 fr. au plus. La défense
 est publiée dans la Feuille officielle et par affiche sur le terrain. Elle est
 subordonnée à l’autorisation préalable du Conseil d’Etat, s’il s’agit d’une
 forêt ou d’un pâturage.
-2 L’amende est prononcée par le préfet conformément à la procédure
+56
+
+Code civil – Loi d'application
+
+210.1
+
+2
+
+L’amende est prononcée par le préfet conformément à la procédure
 pénale.
 3 Si le contrevenant prétend que la défense n’est pas justifiée, il est sursis à
 la poursuite et les parties sont renvoyées à se pourvoir devant le juge
@@ -2232,11 +2259,6 @@ par des prescriptions spéciales.
 Restrictions de droit public
 Art. 277 et 278
 ...
-56
-
-Code civil – Loi d'application
-
-210.1
 
 Art. 279 CCS 702
 1 Les arbres d’ornement plantés au bord et pour l’agrément d’une route
@@ -2261,6 +2283,12 @@ Art. 282 CCS 702
 Le Conseil d’Etat édicte les prescriptions réglementaires nécessaires à
 l’application des dispositions relatives aux restrictions de droit public qui
 précèdent, ainsi qu’à la protection des sources d’eaux minérales. Il fixe les
+57
+
+Code civil – Loi d'application
+
+210.1
+
 amendes dont le maximum ne peut dépasser 1000 francs et qui sont
 prononcées par le préfet conformément à la procédure pénale.
 Art. 283 CCS 703
@@ -2275,15 +2303,7 @@ inscrite au registre du commerce.
 pourvoir successivement à la construction des routes et canaux prévus dans
 le plan d’extension. Elle peut acquérir, par voie d’expropriation, les
 immeubles et les droits nécessaires à l’exécution des travaux.
-
-57
-
-Code civil – Loi d'application
-
-210.1
-
 3 La corporation supporte la moitié au moins de la dépense qui est répartie
-
 entre les propriétaires, suivant la valeur de leurs immeubles et des
 avantages qu’ils retirent des travaux. L’autre partie incombe à la commune
 qui prend aussi à sa charge l’entretien de la route terminée et acceptée. En
@@ -2304,6 +2324,13 @@ Des eaux du domaine privé
 Art. 286 CCS 704, 664
 Les eaux de pluie, de neige ou d’égout, répandues ou rassemblées dans un
 fonds constituent, comme les sources, une partie intégrante de ce fonds.
+
+58
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 287 CCS 704, 664
 1 Le propriétaire riverain est tenu de recevoir, sur son fonds, les eaux qui
 découlent naturellement de la voie publique, sans pouvoir opposer
@@ -2315,13 +2342,6 @@ ouvrages faits par le propriétaire de ce fonds.
 3 Lorsqu’il est apporté à une voie publique des changements de direction,
 de niveau ou de toute autre nature qui ont pour effet de modifier
 l’écoulement des eaux, les intéressés ne sont pas admis à s’y opposer.
-
-58
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 288 CCS 705
 1 Aucune source ou eau quelconque, propriété privée, ne peut être dérivée
 du cours d’eau où elle afflue, ni amenée à un point en aval de son
@@ -2344,6 +2364,13 @@ supérieur.
 l’augmentation de la section ou du parcours du canal.
 3 Les frais d’entretien du canal sont répartis dans la même proportion que
 les frais d’établissement.
+
+59
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 291 CCS 691
 Si le collecteur commun devient insuffisant, par suite de nouveaux travaux
 effectués par l’un ou l’autre des propriétaires, il est transformé aux frais de
@@ -2356,12 +2383,6 @@ augmenter à ses frais la section du collecteur.
 Art. 293 CCS 691
 Le propriétaire du fonds inférieur peut utiliser, pour l’assainissement de
 son fonds, le collecteur construit par le propriétaire du fonds supérieur, à
-59
-
-Code civil – Loi d'application
-
-210.1
-
 condition de contribuer, pour sa juste part, aux frais d’entretien et, en cas
 de besoin, de donner, à ses frais, au collecteur la longueur et la section
 nécessaires.
@@ -2381,6 +2402,12 @@ Les délais pour recourir et pour répondre au recours sont de dix jours.
 nommer l’administrateur (art. 712q) et pour le révoquer (art. 712r al. 2 et
 3).
 3 La procédure s’instruit en la forme sommaire.
+60
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 311ter ORF 33b
 1 Le Service des constructions et de l’aménagement est compétent pour
 délivrer l’attestation officielle prévue à l’article 33b de l’ordonnance
@@ -2389,14 +2416,12 @@ fédérale sur le registre foncier.
 celui-ci dispose d’un service édilitaire bien équipé.
 XX. De la propriété mobilière
 Art. 312 CCS 720 à 722
-Le juge de paix est compétent pour recevoir les communications relatives
+1 Le juge de paix est compétent pour recevoir les communications relatives
 aux choses trouvées et pour en permettre la vente. Il pourvoit à toutes les
 mesures légales.
-60
-
-Code civil – Loi d'application
-
-210.1
+2 L’autorité compétente pour recueillir les annonces d’animaux trouvés est
+le Service en charge des affaires vétérinaires 1).
+1) Actuellement : Service vétérinaire.
 
 Art. 313 CCS 724
 1 Les curiosités naturelles offrant un intérêt scientifique considérable,
@@ -2411,6 +2436,13 @@ registre foncier.
 protection des biens culturels.
 Art. 314
 ...
+
+61
+
+Code civil – Loi d'application
+
+210.1
+
 DEUXIÈME PARTIE
 Des autres droits réels
 XXI. De l’usufruit
@@ -2426,13 +2458,6 @@ Art. 316 CCS 763
 A la demande du propriétaire ou de l’usufruitier, le notaire requis dresse
 l’inventaire, en présence des intéressés ou de leurs représentants dûment
 convoqués.
-
-61
-
-Code civil – Loi d'application
-
-210.1
-
 XXII. Du gage immobilier
 Dispositions générales
 Art. 317
@@ -2449,8 +2474,17 @@ garantir les prêts accordés au titre d’aides structurelles à l’agricultur
 (crédits d’investissements fédéraux et prêts du Fonds rural) et d’aides aux
 exploitations paysannes.
 2 L’acte authentique est reçu en la forme simplifiée.
+
+62
+
+Code civil – Loi d'application
+
+210.1
+
 3 Les opérations relatives à la constitution de ces droits de gages, sous
+
 forme d’hypothèques, sont exemptées des droits sur les gages immobiliers.
+
 Art. 319 CCS 808, 809, 810, 811, 822
 1 Le président du tribunal d’arrondissement est compétent pour intimer au
 propriétaire de l’immeuble grevé l’ordre de cesser tous actes
@@ -2466,13 +2500,6 @@ Art. 320 CCS 828, 829
 1 Si un immeuble est grevé au-delà de sa valeur, l’acquéreur qui n’est pas
 personnellement tenu des dettes, peut offrir aux créanciers, par
 l’intermédiaire du conservateur du registre foncier, le prix d’achat ou, en
-
-62
-
-Code civil – Loi d'application
-
-210.1
-
 cas d’acquisition à titre gratuit, le montant de son évaluation de
 l’immeuble.
 2 Dès qu’elle est parvenue au conservateur, l’offre de l’acquéreur ne peut
@@ -2490,6 +2517,13 @@ lui sont versés.
 conservateur avise le juge de paix du lieu où se trouve situé l’immeuble.
 Le juge de paix pourvoit aux publications nécessaires, fait procéder aux
 enchères et transmet au conservateur le procès-verbal avec les sommes
+
+63
+
+Code civil – Loi d'application
+
+210.1
+
 encaissées, défalcation faite des frais, s’il y a lieu. Le conservateur dresse
 le tableau de distribution et opère le règlement dans les deux mois.
 3 Aussitôt que les fonds ont été remis aux créanciers, le conservateur radie
@@ -2509,13 +2543,6 @@ lettre recommandée.
 la communication, exiger le remboursement de la dette, par l’entremise du
 conservateur. Après l’expiration du délai, si le créancier a gardé le silence,
 la répartition est inscrite au registre foncier.
-
-63
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 324 CCS 836
 Sont garantis par une hypothèque légale, sans inscription, de même rang et
 primant tous les gages immobiliers inscrits :
@@ -2531,6 +2558,13 @@ courante.
 6. les frais avancés par l’Etat pour l’exécution, en application de la
 législation sur la protection des biens culturels, de mesures concernant
 un bien culturel protégé.
+
+64
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 325 CCS 836
 Les immeubles compris dans le plan d’extension d’un quartier urbain ou le
 périmètre d’une entreprise ayant pour but l’amélioration du sol, sont
@@ -2548,13 +2582,6 @@ Art. 331 CCS 843–848
 L’estimation officielle des immeubles en vue de la constitution des lettres
 de rente a lieu sur les bases indiquées par le code civil et suivant les
 prescriptions fixées par le Conseil d’Etat.
-
-64
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 332 CCS 849
 Le canton est responsable, sans réserve, de l’estimation officielle des
 immeubles, dans la mesure où ils sont grevés en garantie de lettres de rente
@@ -2570,6 +2597,13 @@ Le président du tribunal d’arrondissement du lieu où sont situés les
 immeubles désigne, sur requête, un successeur à tout fondé de pouvoir
 constitué en vue d’une cédule hypothécaire ou d’une lettre de rente et dont
 les pouvoirs seraient éteints.
+
+65
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 335 CCS 861
 Lorsque le créancier n’a pas de domicile connu ou que son changement de
 domicile est préjudiciable au débiteur hypothécaire, le président du
@@ -2586,13 +2620,6 @@ cantonal.
 Art. 337 CCS 882
 Le préfet contrôle le tirage au sort et l’annulation des lettres de rente
 émises en séries.
-
-65
-
-Code civil – Loi d'application
-
-210.1
-
 XXIII. Du gage mobilier
 Art. 338 CCS 884
 1 Les titres et autres objets mobiliers compris dans une succession doivent
@@ -2609,6 +2636,13 @@ transfert de possession.
 un contrôle régulier.
 3 Le Conseil d’Etat arrête le tarif des émoluments perçus pour les
 inscriptions et les opérations qui leur sont liées.
+
+66
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 340 CCS 907
 L’autorisation d’exercer le métier de prêteur sur gage n’est accordée qu’à
 des établissements publics du canton, à des communes ou à des entreprises
@@ -2627,12 +2661,6 @@ règles concernant l’organisation, la comptabilité et le contrôle de ces
 Art. 342 CCS 916, 918
 1 Le Conseil d’Etat est compétent pour autoriser des établissements de
 crédit foncier à émettre des lettres de gage garanties sans contrat
-66
-
-Code civil – Loi d'application
-
-210.1
-
 d’engagement spécial et sans nantissement par leurs titres hypothécaires et
 par les créances résultant de leurs opérations ordinaires.
 2 L’autorisation n’est accordée qu’aux établissements qui, ayant leur siège
@@ -2651,6 +2679,12 @@ responsables, sont garantis par un gage sur les papiers-valeurs et autres
 créances de ces établissements, sans contrat d’engagement spécial et sans
 nantissement. Ces papiers-valeurs et autres créances ne constituent une
 garantie que s’ils figurent dans un compte spécial ouvert à cet effet.
+67
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 344 Titre final 57
 1 Les titres de chaque établissement d’épargne doivent, en tout temps,
 former une couverture suffisante pour assurer le remboursement des
@@ -2665,13 +2699,6 @@ Art. 345
 Le registre foncier est régi par la législation spéciale.
 Art. 346 à 349bis
 ...
-
-67
-
-Code civil – Loi d'application
-
-210.1
-
 CHAPITRE V
 Du droit des obligations
 Art. 349ter CO 83, 92, 93, 107, 204, 322a, 322c, 356b, 366, 367, 383, 427,
@@ -2689,6 +2716,12 @@ convention collective de travail (art. 356b) ;
 7. Fixation d’un délai à l’entrepreneur en demeure (art. 366) ;
 8. Désignation d’experts en cas de livraison d’ouvrage prétendu
 défectueux (art. 367) ;
+68
+
+Code civil – Loi d'application
+
+210.1
+
 9. Fixation d’un délai pour la publication d’une édition nouvelle (art.
 383) ;
 10. Constatation de l’état de marchandises expédiées en commission ;
@@ -2706,13 +2739,6 @@ suivantes du code des obligations :
 2) ;
 2. Détermination du mode d’aliénation d’immeubles dans le cadre de la
 liquidation d’une société en nom collectif (art. 585 al. 3) ;
-
-68
-
-Code civil – Loi d'application
-
-210.1
-
 3. Désignation d’un expert pour le contrôle de la comptabilité d’une
 société en commandite (art. 600 al. 3) ;
 4. Injonction de renseigner les actionnaires ou les créanciers d’une société
@@ -2731,6 +2757,13 @@ al. 2) ;
 10. Injonction de renseigner les membres d’une société coopérative (art.
 857 al. 3) ;
 11. Annulation d’un papier-valeur perdu (art. 971, 981 et 1074) ;
+
+69
+
+Code civil – Loi d'application
+
+210.1
+
 12. Autorisation de convoquer l’assemblée des créanciers d’emprunts par
 obligations (art. 1165 al. 3).
 2 Dans les cas mentionnés à l’alinéa 1, la procédure accélérée (art. 382ss du
@@ -2745,13 +2778,6 @@ procédure préliminaire en cas de garantie dans le commerce du bétail.
 De la vente des immeubles agricoles
 Art. 350bis CO 218bis
 ...
-
-69
-
-Code civil – Loi d'application
-
-210.1
-
 Des enchères publiques
 Art. 351 CO 236
 1 Les ventes aux enchères publiques sont forcées ou volontaires.
@@ -2772,6 +2798,12 @@ dernière publication et le jour des enchères.
 Art. 353 CO 236
 La publication des enchères volontaires a lieu selon la convenance des
 intéressés.
+70
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 354 CO 236
 Dans les cas où la loi n’exige pas expressément une estimation préalable
 des objets, le préposé aux enchères peut l’ordonner s’il la juge utile.
@@ -2789,12 +2821,6 @@ La proclamation des offres et surenchères est faite par un huissier de
 l’autorité judiciaire. Les objets sont exposés au prix de l’estimation, s’il en
 a été fait une. L’adjudication ne peut avoir lieu qu’après la troisième
 proclamation de la dernière offre.
-70
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 358 CO 236
 1 Lorsque l’adjudication doit être soumise à une ratification, les conditions
 de mise mentionnent cette réserve en indiquant le délai dans lequel
@@ -2812,6 +2838,13 @@ des adjudications, à moins que le secrétaire du préposé aux enchères ou un
 notaire n’en ait été chargé.
 2 Toutefois, lorsqu’il s’agit d’une vente immobilière, le procès-verbal doit
 être tenu par un notaire.
+
+71
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 359bis
 1 Le chef d’un établissement public n’est pas admis à former une action en
 justice pour la valeur du vin et autres boissons qu’il aurait vendus à crédit,
@@ -2827,13 +2860,6 @@ l’autorisation et à la surveillance du Service de la police du commerce
 lorsque cette activité concerne des personnes venant de l’étranger.
 2 La législation sur l’exercice du commerce règle les dispositions
 d’exécution nécessaires.
-
-71
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 359quinquies et 359sexies
 ...
 TITRE FINAL
@@ -2851,6 +2877,15 @@ Titre final 8b
 Art. 362 Titre final 9 à 10b
 Les articles 59 à 67, dans leur teneur au 31 décembre 1987, restent
 applicables aux causes soumises à l’ancien droit (cf. art. 9, 9a al. 2, 9c, 9d
+
+1
+
+72
+
+Code civil – Loi d'application
+
+210.1
+
 al. 2 et 3, 10 et 10b al. 2 T.f.CC), en particulier, le président du tribunal
 d’arrondissement est compétent, sous réserve du recours civil au Tribunal
 cantonal, pour prononcer la séparation de biens à la demande d’un
@@ -2861,8 +2896,6 @@ prolongée (art. 234 CC 1907).
 prescriptions relatives au registre des régimes matrimoniaux ; ils
 enregistrent notamment les déclarations prévues aux articles 9e al. 1 et 10b
 alinéa 1 du Titre final.
-1
-
 Art. 363 à 366
 ...
 Art. 366bis Titre final 14a
@@ -2871,12 +2904,6 @@ fins d’assistance en cours au 1er janvier 1981 sont immédiatement transmis
 aux autorités compétentes selon le nouveau droit.
 2 Les dossiers des personnes privées de liberté à des fins d’assistance au 1er
 janvier 1981 sont transmis jusqu’au 31 janvier 1981 par les autorités qui en
-72
-
-Code civil – Loi d'application
-
-210.1
-
 ont décidé sous l’ancien droit aux autorités compétentes selon le nouveau
 droit pour placer ces personnes dans des établissements appropriés.
 Art. 366ter
@@ -2892,6 +2919,13 @@ Art. 367 Titre final 17
 L’immeuble dont les divers étages appartiennent à différents propriétaires
 deviendra, à partir du 1er janvier 1912, leur copropriété
 proportionnellement à la valeur de la part que chacun possédait.
+
+73
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 368
 Dans la supputation du délai de dix ans admis pour le maintien des droits
 de vues et des arbres plantés le long du fonds voisin, il y a lieu de tenir
@@ -2911,12 +2945,6 @@ provisoire qui pourra en être faite à teneur des dispositions transitoires du
 code civil suisse, les prescriptions contraires à la présente loi, notamment :
 1. le code civil fribourgeois, sauf le Titre II du Livre V, relatif aux
 preuves et aux présomptions légales ;
-73
-
-Code civil – Loi d'application
-
-210.1
-
 2. le code rural ;
 3. la loi du 6 juin 1834 concernant le mode de promulgation des lois et
 des actes du gouvernement ;
@@ -2931,7 +2959,15 @@ Art. 373
 1 Le Conseil d’Etat est chargé de la publication de la présente loi, qui entre
 en vigueur le 1er janvier 1912, sous réserve des dispositions transitoires
 immédiatement applicables.
+
+74
+
+Code civil – Loi d'application
+
+210.1
+
 2 Il est autorisé à y apporter les modifications qui pourraient être exigées
+
 par l’autorité fédérale.
 
 Approbation
@@ -2946,6 +2982,10 @@ Les modifications suivantes ont été approuvées :
 8.
 9.
 10.
+11.
+12.
+13.
+14.
 
 loi du 6.5.1970 : approuvée par le Conseil fédéral le 21.7.1970
 loi du 8.2.1973 : approuvée par le Conseil fédéral le 21.3.1973
@@ -2958,20 +2998,19 @@ loi du 15.5.1986 : approuvée par le Conseil fédéral le 27.6.1986
 loi du 14.5.1987 : approuvée par le Conseil fédéral le 31.8.1987
 loi du 28.9.1993 : approuvée par le Département fédéral de justice et
 police le 3.6.1994
+loi du 4.10.1999 : approuvée par le Département fédéral de justice et
+police le 12.11.1999
+loi du 14.11.2002 : approuvée par le Département fédéral de justice et
+police le 30.12.2002
+loi du 10.2.2004 : approuvée par le Département fédéral de justice et
+police le 18.3.2004
+loi du 12.2.2004 : approuvée par le Département fédéral de justice et
+police le 18.3.2004
 
-74
+75
 
 Code civil – Loi d'application
 
 210.1
 
-11. loi du 4.10.1999 : approuvée par le Département fédéral de justice et
-police le 12.11.1999
-12. loi du 14.11.2002 : approuvée par le Département fédéral de justice et
-police le 30.12.2002
-13. loi du 10.2.2004 : approuvée par le Département fédéral de justice et
-police le 18.3.2004
-14. loi du 12.2.2004 : approuvée par le Département fédéral de justice et
-police le 18.3.2004
-
-75
+76
