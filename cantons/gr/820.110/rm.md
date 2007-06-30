@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41326/rm"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/41334/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
 
-820.110 Ordinaziun chantunala davart la protecziun da l’ambient (OCPAmb)
-sa basond sin l’art. 57 da la lescha introductiva davart la protecziun da l’ambient (lescha chantunala davart la protecziun
-da l’ambient, LCPAmb) dals 2 da december 2001 1
-relaschada da la regenza ils 13 d’avust 2002
+820.110 Ordinaziun chantunala davart la protecziun da l'ambient (OCPAmb)
+sa basond sin l'art. 57 da la lescha introductiva davart la protecziun da l'ambient (lescha chantunala davart la protecziun
+da l'ambient, LCPAmb) dals 2 da december 2001 1
+relaschada da la regenza ils 13 d'avust 2002
 I.
 
 Disposiziuns generalas
@@ -34,7 +34,7 @@ Art.
 
 Stipular contracts
 
-1 En lur champs d’incumbensa èn la regenza, il departament ed il post spezialisà autorisads da stipular contracts cun
+1 En lur champs d'incumbensa èn la regenza, il departament ed il post spezialisà autorisads da stipular contracts cun
 
 persunas privatas e cun corporaziuns da dretg public per excorporar incumbensas executivas.
 2 La regenza, il departament ed il post spezialisà pon stipular contracts da cooperaziun cun interpresas u cun
@@ -51,19 +51,19 @@ Procedura en connex cun stadis illegals
 
 1 Sche la vischnanca prenda enconuschientscha da cumportaments u stadis che cuntrafan probablamain a la legislaziun
 
-federala u chantunala davart la protecziun da l’ambient, sclerescha ella ils fatgs. Ella intimescha las persunas obligadas
-(ils chaschunaders resp. ils disturbaders) da reconstituir il stadi legal. Sch’ina autoritad chantunala u federala è
+federala u chantunala davart la protecziun da l'ambient, sclerescha ella ils fatgs. Ella intimescha las persunas obligadas
+(ils chaschunaders resp. ils disturbaders) da reconstituir il stadi legal. Sch'ina autoritad chantunala u federala è
 cumpetenta, annunzia ella il medem mument a quella.
-2 Sche las persunas obligadas n’adempleschan betg l’intimaziun da la vischnanca, ordinescha l’autoritad cumpetenta la
+2 Sche las persunas obligadas n'adempleschan betg l'intimaziun da la vischnanca, ordinescha l'autoritad cumpetenta la
 
 reconstituziun dal stadi legal e fa valair quel.
-3 En connex cun stadis illegals che violeschan il medem mument la legislaziun davart la protecziun da l’ambient e la
+3 En connex cun stadis illegals che violeschan il medem mument la legislaziun davart la protecziun da l'ambient e la
 
 legislaziun davart la planisaziun dal territori, sa drizza la reconstituziun dal stadi legal tenor la lescha davart la
-planisaziun dal territori per il chantun Grischun 3 , premess ch’igl existia en emprima lingia ina cuntravenziun cunter il
+planisaziun dal territori per il chantun Grischun 3), premess ch'igl existia en emprima lingia ina cuntravenziun cunter il
 dretg da construcziun e da planisaziun. Sche la cuntravenziun pertutga per gronda part prescripziuns davart la
-protecziun da l’ambient, vegn la reconstituziun ordinada e fatga valair da l’autoritad cumpetenta tenor la legislaziun
-davart la protecziun da l’ambient. En cas da dubi sa cunvegnan las autoritads probablamain cumpetentas davart la
+protecziun da l'ambient, vegn la reconstituziun ordinada e fatga valair da l'autoritad cumpetenta tenor la legislaziun
+davart la protecziun da l'ambient. En cas da dubi sa cunvegnan las autoritads probablamain cumpetentas davart la
 cumpetenza.
 II.
 
@@ -71,15 +71,15 @@ II. Protecziun cunter immissiuns
 
 1.
 
-IMPESTAZIUNS DA L’ARIA
+IMPESTAZIUNS DA L'ARIA
 
 Art.
 
 4
 
-Stabiliments cun impestaziuns considerablas da l’aria
+Stabiliments cun impestaziuns considerablas da l'aria
 
-1 Ils sequents stabiliments valan sco stabiliments che chaschunan impestaziuns da l’aria considerablas:
+1 Ils sequents stabiliments valan sco stabiliments che chaschunan impestaziuns da l'aria considerablas:
 
 a)
 
@@ -91,11 +91,11 @@ stgaudaments da laina e charvun cun dapli che 70 kW prestaziun termica da combus
 
 c)
 
-stgaudaments d’ieli e da gas cun dapli che 350 kW prestaziun termica;
+stgaudaments d'ieli e da gas cun dapli che 350 kW prestaziun termica;
 
 d)
 
-indrizs da stgaudar che funcziunan cun retagls da laina (en il senn da l’agiunta 5 cifra 3 al. 1 lit. c ed al. 2 OAP) u
+indrizs da stgaudar che funcziunan cun retagls da laina (en il senn da l'agiunta 5 cifra 3 al. 1 lit. c ed al. 2 OAP) u
 cun ieli grev;
 
 e)
@@ -104,27 +104,27 @@ centralas termoelectricas sin distanza e motors termics staziunars;
 
 f)
 
-stabiliments da mastergnanza e d’industria tenor l’agiunta 1;
+stabiliments da mastergnanza e d'industria tenor l'agiunta 1;
 
 g)
 
-stabiliments per la tratga d’animals tenor l’agiunta 2;
+stabiliments per la tratga d'animals tenor l'agiunta 2;
 
 h)
 
-auters stabiliments, dals quals igl è da spetgar ina impestaziun d’odurs considerabla.
+auters stabiliments, dals quals igl è da spetgar ina impestaziun d'odurs considerabla.
 
 2 Avant che la vischnanca dettia la permissiun da construcziun per in stabiliment tenor alinea 1 dumonda ella
 
-l’approvaziun dal servetsch spezialisà. La procedura sa drizza tenor ils artitgels 33 e 34.
+l'approvaziun dal servetsch spezialisà. La procedura sa drizza tenor ils artitgels 33 e 34.
 Art.
 
 5
 
-Autezza minimala da chamins e chanals d’aria persa
+Autezza minimala da chamins e chanals d'aria persa
 
-Per l’autezza minimala da chamins e chanals d’aria persa che na pon betg vegnir calculads tenor l’ordinaziun per
-mantegnair l’aria pura ston vegnir applitgadas las recumandaziuns da la confederaziun.
+Per l'autezza minimala da chamins e chanals d'aria persa che na pon betg vegnir calculads tenor l'ordinaziun per
+mantegnair l'aria pura ston vegnir applitgadas las recumandaziuns da la confederaziun.
 Art.
 
 6
@@ -134,23 +134,23 @@ Lavurs en il liber
 1 Lavurs en il liber, da las qualas igl è da spetgar immissiuns donnegiusas u mulestusas, spezialmain lavurs per proteger
 
 cunter la corrusiun, sco sablunar u vernischar a squitta, ston vegnir annunziadas, cun inditgar las mesiras da protecziun
-previsas, en scrit almain duas emnas avant l’entschatta da la lavur al post spezialisà, premess che la surfatscha che
+previsas, en scrit almain duas emnas avant l'entschatta da la lavur al post spezialisà, premess che la surfatscha che
 vegn elavurada surpassia 50 m2.
-2 Obligads d’annunziar èn il manaschi ch’exequescha las lavurs e la possessura u il possessur da l’object che vegn
+2 Obligads d'annunziar èn il manaschi ch'exequescha las lavurs e la possessura u il possessur da l'object che vegn
 
 elavurà.
 3 Il post spezialisà po ordinar ulteriuras mesiras da protecziun. El po scumandar che lavurs per proteger cunter la
 
-corrusiun vegnian fatgas en il liber, sche quai n’è betg stringentamain necessari.
+corrusiun vegnian fatgas en il liber, sche quai n'è betg stringentamain necessari.
 Art.
 
 7
 
-Controllas d’indrizs da stgaudar
+Controllas d'indrizs da stgaudar
 
 1 Las vischnancas procuran per la controlla periodica dals indrizs da stgaudar che funcziunan cun "ieli da stgaudar
 
-extralev" u cun gas e ch’han ina prestaziun termica da fin 1 MW.
+extralev" u cun gas e ch'han ina prestaziun termica da fin 1 MW.
 2 Las vischnancas èn autorisadas da laschar far las controllas dals indrizs da stgaudar pli savens che mintga dus onns.
 
 Art.
@@ -159,16 +159,16 @@ Art.
 
 Controlladers dals indrizs da stgaudar
 
-1 Las controllas dals indrizs da stgaudar dastgan vegnir fatgas be da spezialists scolads ch’èn independents dal
+1 Las controllas dals indrizs da stgaudar dastgan vegnir fatgas be da spezialists scolads ch'èn independents dal
 
 mastergn da brischaders e stgauderas.
-2 Sco spezialists scolads valan persunas cun ina scolaziun tecnica u manuala che s’obligheschan d’absolver aifer trais
+2 Sco spezialists scolads valan persunas cun ina scolaziun tecnica u manuala che s'obligheschan d'absolver aifer trais
 
-onns l’examen da professiun renconuschì da l’uffizi federal da la furmaziun professiunala e tecnologia, u ch’han fatg ina
+onns l'examen da professiun renconuschì da l'uffizi federal da la furmaziun professiunala e tecnologia, u ch'han fatg ina
 scolaziun equivalenta.
 3 Las persunas incumbensadas cun la controlla uffiziala dals indrizs da stgaudar èn obligadas da prender part als curs
 
-d’introducziun e da furmaziun supplementara organisads e renconuschids dal post spezialisà.
+d'introducziun e da furmaziun supplementara organisads e renconuschids dal post spezialisà.
 Art.
 
 9
@@ -188,24 +188,24 @@ Art.
 Sanaziun cunter la canera
 1. vias
 
-1 Il post spezialisà concepescha e mantegna ils catasters da l’exposiziun a la canera per las vias naziunalas e
+1 Il post spezialisà concepescha e mantegna ils catasters da l'exposiziun a la canera per las vias naziunalas e
 
 chantunalas, las vischnancas quels per las vias communalas.
-2 L’uffizi da construcziun bassa fa, cun consultar il post spezialisà, ils plans da plirs onns per mauns da la confederaziun
+2 L'uffizi da construcziun bassa fa, cun consultar il post spezialisà, ils plans da plirs onns per mauns da la confederaziun
 
-ed ils projects da sanaziun da las vias naziunalas e chantunalas per l’exposiziun publica. El è cumpetent per la
+ed ils projects da sanaziun da las vias naziunalas e chantunalas per l'exposiziun publica. El è cumpetent per la
 realisaziun da las mesiras.
-3 Las vischnancas annunzian a l’uffizi da construcziun bassa lur projects da sanaziun previs per la recepziun en il plan
+3 Las vischnancas annunzian a l'uffizi da construcziun bassa lur projects da sanaziun previs per la recepziun en il plan
 
-da plirs onns. Ellas preschentan ils projects da sanaziun al post spezialisà per l’examinaziun. Per pudair pretender las
-contribuziuns federalas inoltreschan las vischnancas ils projects da sanaziun examinads a l’uffizi da construcziun bassa.
+da plirs onns. Ellas preschentan ils projects da sanaziun al post spezialisà per l'examinaziun. Per pudair pretender las
+contribuziuns federalas inoltreschan las vischnancas ils projects da sanaziun examinads a l'uffizi da construcziun bassa.
 Art.
 
 11
 
 2. viafiers
 
-Il departament da construcziun, traffic e selvicultura è cumpetent per la realisaziun da las mesiras d’isolaziun cunter
+Il departament da construcziun, traffic e selvicultura è cumpetent per la realisaziun da las mesiras d'isolaziun cunter
 canera vi dals edifizis existents en connex cun la correcziun acustica da viafiers. El po surdar questas cumpetenzas dal
 tuttafatg u parzialmain a ses uffizis.
 Art.
@@ -214,66 +214,92 @@ Art.
 
 3. ulteriurs stabiliments
 
-1 Avant che l’autoritad communala cumpetenta concedia, en connex cun la sanaziun d’in stabiliment existent stabel che
+1 Avant che l'autoritad communala cumpetenta concedia, en connex cun la sanaziun d'in stabiliment existent stabel che
 
-chaschuna canera facilitaziuns en il senn da l’art. 14 da l’ordinaziun davart la protecziun cunter canera 4 , expona ella
+chaschuna canera facilitaziuns en il senn da l'art. 14 da l'ordinaziun davart la protecziun cunter canera 4) , expona ella
 publicamain ils documents en la vischnanca.
-2 La procedura d’exposiziun sa drizza tenor las prescripziuns davart l’exposiziun da dumondas da construcziun. Durant
+2 La procedura d'exposiziun sa drizza tenor las prescripziuns davart l'exposiziun da dumondas da construcziun. Durant
 
-l’exposiziun publica pon ins far protesta en scrit e cun motivaziun tar l’autoritad communala cumpetenta.
+l'exposiziun publica pon ins far protesta en scrit e cun motivaziun tar l'autoritad communala cumpetenta.
 Art.
 
 13
 
-Excepziuns dal scumond da l’avertura da zonas da construcziun
+Excepziuns dal scumond da l'avertura da zonas da construcziun
 
-Sche la vischnanca prevesa en il rom d’ina procedura dal plan da quartier u en il rom d’ina procedura da permissiun da
-construcziun, da permetter excepziuns dal scumond d’avertura per pitschnas parts da zonas da construcziun, en las
-qualas las valurs da planisaziun n’èn betg cuntegnidas, alura dumonda ella l’approvaziun dal post spezialisà avant
-ch’exponer publicamain il plan da quartier u la dumonda da construcziun.
+Sche la vischnanca prevesa en il rom d'ina procedura dal plan da quartier u en il rom d'ina procedura da permissiun da
+construcziun, da permetter excepziuns dal scumond d'avertura per pitschnas parts da zonas da construcziun, en las
+qualas las valurs da planisaziun n'èn betg cuntegnidas, alura dumonda ella l'approvaziun dal post spezialisà avant
+ch'exponer publicamain il plan da quartier u la dumonda da construcziun.
 Art.
 
 14
 
 Occurrenzas cun influenzas acusticas e radis da laser
 
-1 La surdada da tschertas incumbensas tar l’execuziun da l’ordinaziun davart la protecziun dal public cunter influenzas
+1 La surdada da tschertas incumbensas tar l'execuziun da l'ordinaziun davart la protecziun dal public cunter influenzas
 
 acusticas da suns e da radis da laser che pericliteschan la sanadad al post spezialisà succeda sin proposta da las
-vischnancas u sch’ins na po betg garantir ad autra moda che las prescripziuns vegnian observadas.
+vischnancas u sch'ins na po betg garantir ad autra moda che las prescripziuns vegnian observadas.
 2 Il post spezialisà metta a quint ils custs per las controllas e per prestaziuns da servetsch spezialas als organisaturs.
 
 Ulteriurs custs che resultan al post spezialisà sto per regla purtar la vischnanca.
 III.
 Art.
 
-Substanzas privlusas per l’ambient
+Substanzas privlusas per l'ambient
 15
 
-Execuziun da l’ordinaziun davart las substanzas
+Execuziun da l'ordinaziun davart las substanzas
 
-La regenza regla las cumpetenzas per l’execuziun da l’ordinaziun davart las substanzas 5 tras las autoritads
+La regenza regla las cumpetenzas per l'execuziun da l'ordinaziun davart las substanzas 5 tras las autoritads
 chantunalas en in conclus separà.
 IV.
-Art.
 
 Ruments
+
+Art.
+
+15a 6
+
+Export da ruments chasans combustibels
+
+1 Contracts tranter vischnancas e corporaziuns per la gestiun da ruments ston vegnir approvads da la regenza pertutgant
+
+l'export da ruments chasans combustibels en arderas extrachantunalas.
+2 L'approvaziun vegn concedida mo:
+
+a)
+
+per contracts limitads che duran maximalmain dus onns;
+
+b)
+
+sch'il transport dals ruments vegn fatg cun la viafier, e quai en il senn da l'artitgel 34 da la lescha introductiva tar la
+lescha federala davart la protecziun da l'ambient 7 ;
+
+c)
+
+sch'il dretg surordinà na scumonda betg l'export.
+
+Art.
+
 16
 
 Ruments da construcziun
 
-1 Indicaziuns davart la spezia e la quantitad dals ruments che resultan cun realisar in project sco er davart lur
+1 Indicaziuns davart la spezia e davart la quantitad dals ruments che resultan cun realisar in project sco er davart lur
 
-allontanament (decleranza, concept d’allontanament) ston vegnir inoltradas cun in formular spezial.
-2 En dumondas da construcziun per projects sin bains immobigliars ch’èn engrevgiads cun ruments u cun substanzas
+allontanament (decleranza, concept d'allontanament) ston vegnir inoltradas cun in formular spezial.
+2 En dumondas da construcziun per projects sin bains immobigliars ch'èn engrevgiads cun ruments u cun substanzas
 
-nuschaivlas ston vegnir indi-tgadas er las grevezzas dal terren e dal material da stgavament sco er l’allontanament
-previs da quel en il concept d’allontanament.
-3 L’autoritad communala da construcziun examinescha, sche l’allontanament previs dals ruments da construcziun
+nuschaivlas ston vegnir indi-tgadas en il concept d'allontanament er las grevezzas dal terren e dal material da
+stgavament sco er l'allontanament ch'è previs da quel .
+3 L'autoritad communala da construcziun examinescha, sche l'allontanament ch'è previs per ils ruments da construcziun
 
 correspunda a las pretensiuns ed ordinescha tenor necessitad in allontanament confurm a la lescha. Questa
 examinaziun succeda per regla avant che dar la permissiun da construcziun.
-4 En cas difficils lascha l’autoritad da construcziun valitar il concept d’allontanament al post spezialisà.
+4 En cas difficils lascha l'autoritad da construcziun valitar il concept d'allontanament al post spezialisà.
 
 Art.
 
@@ -281,16 +307,16 @@ Art.
 
 Emballadis da bavrondas
 
-Il laboratori chantunal e la controlla da victualias dal Grischun exequeschan ils artitgels 4 - 6 da l’ordinaziun davart
+Il laboratori chantunal e la controlla da victualias dal Grischun exequeschan ils artitgels 4 - 6 da l'ordinaziun davart
 emballadis per bavrondas.
 Art.
 
 18
 
 Vehichels ord diever
-1. noziuns
 
-1 Sco vehichels valan vehichels a motor en il senn da la lescha federala davart il traffic sin via 6 sco er vehichels betg
+1. noziuns
+1 Sco vehichels valan vehichels a motor en il senn da la lescha federala davart il traffic sin via 8 sco er vehichels betg
 
 motorisads sco velos e chars annexs.
 2 Sco vehichels ord diever valan vehichels che na vegnan constantamain betg pli duvrads confurm a lur intent. Vehichels
@@ -301,22 +327,21 @@ Art.
 
 19
 
-2. admoniziun, execuziun d’uffizi
+2. admoniziun, execuziun d'uffizi
 
 1 Sche vehichels ord diever u singuls elements da quels, spezialmain pneus, vegnan laschads or en il liber sin terren
 
-public u privat, envida la vischnanca la possessura u il possessur d’allontanar l’object tenor lescha entaifer in termin
-adequat. Sche la vischnanca na s’occupa betg da la chaussa, succeda l’invitaziun tras il post spezialisà.
-2 Sch’i na vegn betg dà suatientscha a l’invitaziun, infurmescha la vischnanca il post spezialisà. Quel fixescha in davos
+public u privat, envida la vischnanca la possessura u il possessur d'allontanar l'object tenor lescha entaifer in termin
+adequat. Sche la vischnanca na s'occupa betg da la chaussa, succeda l'invitaziun tras il post spezialisà.
+2 Sch'i na vegn betg dà suatientscha a l'invitaziun, infurmescha la vischnanca il post spezialisà. Quel fixescha in davos
 
-termin per l’allontanament cun smanatschar il medem mument in chasti ed ina execuziun d’uffizi sin donn e cust da la
-possessura u dal possessur. Suenter ch’il termin è scrudà senza ch’i saja vegnì fatg diever dad el, ordinescha il post
-
-spezialisà l’execuziun d’uffizi ed adossescha ils custs a la possessura u al possessur.
-3 Sch’ins na po betg eruir la possessura u il possessur u sch’els èn insolvents, vegnan ils custs adossads a la
+termin per l'allontanament cun smanatschar il medem mument in chasti ed ina execuziun d'uffizi sin donn e cust da la
+possessura u dal possessur. Suenter ch'il termin è scrudà senza ch'i saja vegnì fatg diever dad el, ordinescha il post
+spezialisà l'execuziun d'uffizi ed adossescha ils custs a la possessura u al possessur.
+3 Sch'ins na po betg eruir la possessura u il possessur u sch'els èn insolvents, vegnan ils custs adossads a la
 
 vischnanca.
-4 L’obligaziun d’allontanar l’object scroda, sch’ils vehichels ord diever u sch’ils elements da quels n’èn betg ruments.
+4 L'obligaziun d'allontanar l'object scroda, sch'ils vehichels ord diever u sch'ils elements da quels n'èn betg ruments.
 
 Art.
 
@@ -330,23 +355,23 @@ Art.
 21
 
 Cataster dals lieus contaminads
-1. obligaziun d’annunzia
 
+1. obligaziun d'annunzia
 Las vischnancas annunzian al post spezialisà ils lieus engrevgiads cun ruments sco er probablamain contaminads che
-n’èn betg anc registrads en il cataster.
+n'èn betg anc registrads en il cataster.
 Art.
 
 22
 
-2. construcziun e midada d’edifizis e stabiliments
+2. construcziun e midada d'edifizis e stabiliments
 
-1 L’autoritad da construcziun examinescha a chaschun da mintga dumonda da construcziun, sch’il project cumpiglia
+1 L'autoritad da construcziun examinescha a chaschun da mintga dumonda da construcziun, sch'il project cumpiglia
 
-intervenziuns en bains immobigliars ch’èn menziunads en il cataster dals lieus contaminads.
-2 Sch’in lieu menziunà en il cataster è pertutgà, suttametta l’autoritad da construcziun la dumonda al post spezialisà,
+intervenziuns en bains immobigliars ch'èn menziunads en il cataster dals lieus contaminads.
+2 Sch'in lieu menziunà en il cataster è pertutgà, suttametta l'autoritad da construcziun la dumonda al post spezialisà,
 
-avant ch’ella l’expona publicamain. Questa autoritad examinescha aifer trais emnas, sch’ils documents per giuditgar il
-project tenor l’artitgel 3 da l’ordinaziun davart deponias veglias 7 èn suffizients. Sch’ins basegna ulteriuras indicaziuns,
+avant ch'ella l'expona publicamain. Questa autoritad examinescha aifer trais emnas, sch'ils documents per giuditgar il
+project tenor l'artitgel 3 da l'ordinaziun davart deponias veglias 9 èn suffizients. Sch'ins basegna ulteriuras indicaziuns,
 rinviescha la vischnanca la dumonda da construcziun per la cumplettaziun.
 3 Il consentiment dal post spezialisà per la permissiun da construcziun succeda tenor ils artitgels 33 e 34.
 
@@ -356,31 +381,41 @@ Art.
 
 Surprender ils custs da sanaziuns
 
-1 Sch’ins na po betg eruir singuls u tut ils chaschunaders u las chaschunadras ch’èn obligads da pajar per in lieu
+1 Sch'ins na po betg eruir singuls u tut ils chaschunaders u las chaschunadras ch'èn obligads da pajar per in lieu
 
-contaminà ch’è necessari da sanar u sch’els èn insolvents, vegnan ils custs surprendids, suenter la deducziun
-d’eventualas indemnisaziuns da la confederaziun, purtadas dal chantun e da las vischnancas da staziunament.
+contaminà ch'è necessari da sanar u sch'els èn insolvents, vegnan ils custs surprendids, suenter la deducziun
+d'eventualas indemnisaziuns da la confederaziun, purtadas dal chantun e da las vischnancas da staziunament.
 2 Las vischnancas da staziunament sa participeschan a norma da lur forza finanziala vi dals custs restants:
 
 gruppa da forza finanziala 1:
 
-60 pertschient
+60
+
+pertschient
 
 gruppa da forza finanziala 2:
 
-50 pertschient
+50
+
+pertschient
 
 gruppa da forza finanziala 3:
 
-40 pertschient
+40
+
+pertschient
 
 gruppa da forza finanziala 4:
 
-30 pertschient
+30
+
+pertschient
 
 gruppa da forza finanziala 5:
 
-20 pertschient
+20
+
+pertschient
 
 3 Il chantun surpiglia ils custs restants.
 
@@ -398,13 +433,13 @@ Art.
 
 Contribuziuns al transport a lunga distanza da ruments chasans
 
-1 Contribuziuns vegnan prestadas be a transports a lunga distanza tar stabiliments per dismetter ruments, sch’ils
+1 Contribuziuns vegnan prestadas be a transports a lunga distanza tar stabiliments per dismetter ruments, sch'ils
 
-ruments chasans èn resultads en il territori cumpiglià dal stabiliment u sche l’allontanament en il stabiliment respectiv
+ruments chasans èn resultads en il territori cumpiglià dal stabiliment u sche l'allontanament en il stabiliment respectiv
 succeda en enclegientscha cun la regenza.
-2 Sch’i vegnan transportadas quantitads considerablas d’ulteriurs ruments maschadads cun ils ruments chasans
+2 Sch'i vegnan transportadas quantitads considerablas d'ulteriurs ruments maschadads cun ils ruments chasans
 
-combustibels sco per exempel ruments da construcziun u da producziun artisanala ed industriala, decida la regenza
+combustibels sco per exempel ruments da construcziun u da producziun artisanala ed industriala , decida la regenza
 davart ina reducziun proporziunala da las contribuziuns.
 Art.
 
@@ -418,27 +453,27 @@ custs per il transport a lunga distanza cun la viafier):
 a)
 
 transport da ruments chasans cun la viafier davent da las staziuns da transtgargiada Plaun Grond, Unterrealta, Cho
+d'Punt, Scuol, Tavau ed Arosa tar in stabiliment per dismetter ruments;
 
-d’Punt, Scuol, Tavau ed Arosa tar in stabiliment per dismetter ruments;
 b)
 
 transport da ruments chasans sin via davent da las staziuns da transtgargiada a la proxima staziun da viafier da
-martganzia, sche l’ulteriur transport succeda cun la viafier;
+martganzia, sche l'ulteriur transport succeda cun la viafier;
 
 c)
 
 transport da ruments chasans sin via davent da la proxima staziun da viafier da martganzia al stabiliment per
-dismetter ruments, sch’il transport a lunga distanza è succedì cun la viafier.
+dismetter ruments, sch'il transport a lunga distanza è succedì cun la viafier.
 
 2 Ils custs tenor alinea 1 litera a cumpiglian spezialmain ils custs per vitgira da viafier, vagun da viafier, container, taxas
 
 da manevra, transtgargiada da la Viafier retica a las Viafiers federalas svizras e transport da return dals containers vids.
-3 Sin dumonda decida la regenza davart l’imputabilitad dals custs per il transport a lunga distanza cun la viafier davent
+3 Sin dumonda decida la regenza davart l'imputabilitad dals custs per il transport a lunga distanza cun la viafier davent
 
-d’ulteriuras staziuns da transtgargiada.
+d'ulteriuras staziuns da transtgargiada.
 4 Ils custs per chargiar e stgargiar ils ruments chasans tar las staziuns da tanstgargiada e tar ils stabiliments per
 
-dismetter ruments n’èn betg imputabels.
+dismetter ruments n'èn betg imputabels.
 Art.
 
 26
@@ -450,21 +485,21 @@ Documents
 documents:
 a)
 
-ina glista da las quantitads da rument ch’èn resultadas il davos onn chalendar sin il territori da la corporaziun,
+ina glista da las quantitads da rument ch'èn resultadas il davos onn chalendar sin il territori da la corporaziun,
 spezialmain la quantitad dals ruments chasans allontanads en in stabiliment per dismetter ruments sco er la
 quantitad dals ruments chasans transportads davent da la staziun da transtgargiada al stabiliment per dismetter
 ruments;
 
 b)
 
-ina glista dals custs per ils transports a lunga distanza cun la viafier ch’èn vegnids fatgs il davos onn chalendar
-tenor l’artitgel 25 alinea 1.
+ina glista dals custs per ils transports a lunga distanza cun la viafier ch'èn vegnids fatgs il davos onn chalendar
+tenor l'artitgel 25 alinea 1.
 
-2 Sch’ina corporaziun fa il transport da ses ruments dal tuttafatg u parzialmain sin la via u sch’ella n’inoltrescha betg ina
+2 Sch'ina corporaziun fa il transport da ses ruments dal tuttafatg u parzialmain sin la via u sch'ella n'inoltrescha betg ina
 
 glista dals custs, vegnan eruids ils custs presumptivs per il transport a lunga distanza cun la viafier, a moda che las
-singulas corporaziuns per economisar ils ruments u ch’il post spezialisà dumondan offertas directivas correspundentas
-da la Viafier retica e da la Viafiers federalas svizras. Sch’i dat midadas essenzialas da las relaziuns, èsi da dumandar
+singulas corporaziuns per economisar ils ruments u ch'il post spezialisà dumondan offertas directivas correspundentas
+da la Viafier retica e da la Viafiers federalas svizras. Sch'i dat midadas essenzialas da las relaziuns, èsi da dumandar
 novas offertas directivas.
 Art.
 
@@ -480,7 +515,7 @@ allontanads il medem onn chalendar da la corporaziun en in stabiliment per disme
 2 Il post spezialisà eruescha ils custs en media per il transport a lunga distanza cun la viafier da tut las corporaziuns
 
 chantunalas per dismetter ruments. Per quest intent vegn partida la summa annuala dals transports a lunga distanza cun
-la viafier da tut las corporaziuns (tenor l’artitgel 26 alinea 1 litera b ed alinea 2) cun ils ruments chasans allontanads il
+la viafier da tut las corporaziuns (tenor l'artitgel 26 alinea 1 litera b ed alinea 2) cun ils ruments chasans allontanads il
 medem onn chalendar da tut las corporaziuns en in stabiliment per dismetter ruments.
 Art.
 
@@ -490,17 +525,18 @@ Mesiraziun e pajament da las contribuziuns chantunalas
 
 1 Las contribuziuns chantunalas a las corporaziuns importan 50 pertschient da la differenza tranter il transport a lunga
 
-distanza cun la viafier da mintga corporaziun tenor l’artitgel 27 alinea 1 ed ils custs en media per il transport a lunga
-distanza cun la viafier da tut las corporaziuns tenor l’artitgel 27 alinea 2.
-2 Fin la fin da november da l’onn chalendar current paja il chantun a mintga corporaziun cun dretg da contribuziun in
+distanza cun la viafier da mintga corporaziun tenor l'artitgel 27 alinea 1 ed ils custs en media per il transport a lunga
+distanza cun la viafier da tut las corporaziuns tenor l'artitgel 27 alinea 2.
+
+2 Fin la fin da november da l'onn chalendar current paja il chantun a mintga corporaziun cun dretg da contribuziun in
 
 pajament parzial dad 80 pertschient da las contribuziuns probablas.
-3 Il post spezialisà paja las contribuziuns tenor il quint final enfin il pli tard la fin da zercladur da l’onn chanlendar
+3 Il post spezialisà paja las contribuziuns tenor il quint final enfin il pli tard la fin da zercladur da l'onn chanlendar
 
 suandant.
 4 Sche las contribuziuns probablas surpassan ils meds mess a disposiziun dal grond cussegl en il rom dal preventiv,
 
-vegn la tariffa da la contribuziun reducida correspundentamain per l’onn current tenor alinea 1.
+vegn la tariffa da la contribuziun reducida correspundentamain per l'onn current tenor alinea 1.
 
 2.
 Art.
@@ -510,9 +546,8 @@ CONTRIBUZIUNS A SANAZIUNS DA LIEUS CONTAMINADS SUSTEGNIDAS DA LA CONFEDERAZIUN
 
 Dretg da contribuziun, custs imputabels
 
-Il dretg da contribuziun e l’eruida dals custs imputabels per las sanaziuns sustegnidas da la confederaziun per lieus, nua
-
-ch’èn vegnids depositads per ina part considerabla ruments chasans, sa drizza tenor las prescripziuns da la
+Il dretg da contribuziun e l'eruida dals custs imputabels per las sanaziuns sustegnidas da la confederaziun per lieus, nua
+ch'èn vegnids depositads per ina part considerabla ruments chasans, sa drizza tenor las prescripziuns da la
 confederaziun.
 Art.
 
@@ -525,25 +560,35 @@ Graduaziun tenor forza finanziala, cumpetenza, procedura da contribuziuns
 tenor la forza finaziala da las vischnancas suandantamain:
 gruppa da forza finanziala 1:
 
-8 pertschient
+8
+
+pertschient
 
 gruppa da forza finanziala 2:
 
-16 pertschient
+16
+
+pertschient
 
 gruppa da forza finanziala 3:
 
-24 pertschient
+24
+
+pertschient
 
 gruppa da forza finanziala 4:
 
-32 pertschient
+32
+
+pertschient
 
 gruppa da forza finanziala 5:
 
-40 pertschient
+40
 
-2 Cumpetenza e procedura da contribuziuns sa drizzan tenor ils artitgels 16 - 20 da l’ordinaziun da contribuziuns.
+pertschient
+
+2 Cumpetenza e procedura da contribuziuns sa drizzan tenor ils artitgels 16 - 20 da l'ordinaziun da contribuziuns.
 
 VI.
 Art.
@@ -556,9 +601,9 @@ Audienza tar stabiliments cun radis betg ionisants
 
 La vischnanca consegna al post spezialisà directamain suenter il retschaviment da la dumonda ils documents da la
 dumonda da construcziun (inclusiv il fegl cun las datas dal lieu) per stabiliments cun radis betg ionisants. Eventualas
-protestas encunter l’intenziun ston er vegnir consegnadas al post spezialisà, sche quellas pertutgan l’applicaziun da la
-legislaziun davart la protecziun da l’ambient e davart la protecziun da las auas da la confederaziun.
-2 Il post spezialisà giuditgescha sch’il stabiliment resguarda las prescripziuns per la protecziun dals radis betg ionisants.
+protestas encunter l'intenziun ston er vegnir consegnadas al post spezialisà, sche quellas pertutgan l'applicaziun da la
+legislaziun davart la protecziun da l'ambient e davart la protecziun da las auas da la confederaziun.
+2 Il post spezialisà giuditgescha sch'il stabiliment resguarda las prescripziuns per la protecziun dals radis betg ionisants.
 
 El communitgescha il resultat da ses giudicat a la vischnanca, sche quai è necessari pretenda el exposiziuns e
 cundiziuns.
@@ -568,9 +613,9 @@ Art.
 
 2. dador la zona da construcziun
 
-1 Tar edifizis e stabiliments dodor la zona da construcziun che han basegn la l’examinaziun dal departament da l'intern e
+1 Tar edifizis e stabiliments dodor la zona da construcziun che han basegn la l'examinaziun dal departament da l'intern e
 
-da l'economia publica (disposiziun EOZ), succeda in’audienza dal post spezialisà en il rom da la procedura EOZ.
+da l'economia publica (disposiziun EOZ), succeda in'audienza dal post spezialisà en il rom da la procedura EOZ.
 2 Il departament da l'intern e da l'economia publica trensmetta il giudicat al post speialisà ensemen cun la disposiziun
 
 EOZ da la vischnanca.
@@ -579,17 +624,18 @@ Art.
 33
 
 Approvaziun da la permissiun da construcziun
+
 1. annunzia tras la vischnanca
+1 Sche la concessiun d'ina permissiun da construcziun communala dovra il consentiment dal post spezialisà (artitgel 13
 
-1 Sche la concessiun d’ina permissiun da construcziun communala dovra il consentiment dal post spezialisà (artitgel 13
-
-alinea 1, artitgel 25 alinea 2, artitgel 42 alinea 2, artitgel 48 alinea 1 ed artitgel 52 alinea 2 LCPAmb 8 ), consegna la
+alinea 1, artitgel 25 alinea 2, artitgel 42 alinea 2, artitgel 48 alinea 1 ed artitgel 52 alinea 2 LCPAmb 10 ), consegna la
 vischnanca suenter il retschaviment da la dumonda ils documents da la dumonda da construcziun sco er ils ulteriurs
-documents necessaris al post spezialisà. Resalvà resta l’artitgel 22.
-2 Eventualas protestas encunter l’intenziun ston er vegnir consegnadas al post spezialisà, sche quellas pertutgan
+documents necessaris al post spezialisà. Resalvà resta l'artitgel 22.
+2 Eventualas protestas encunter l'intenziun ston er vegnir consegnadas al post spezialisà, sche quellas pertutgan
 
-l’applicaziun da la legislaziun davart la protecziun da l’ambient e davart la protecziun da las auas da la confederaziun.
-3 Sch’igl è supplementarmain necessari d’ina disposiziun EOZ, ston vegnir inoltrads ils documents sur l’uffizi per
+l'applicaziun da la legislaziun davart la protecziun da l'ambient e davart la protecziun da las auas da la confederaziun.
+
+3 Sch'igl è supplementarmain necessari d'ina disposiziun EOZ, ston vegnir inoltrads ils documents sur l'uffizi per
 
 planisaziun dal territori.
 Art.
@@ -598,19 +644,18 @@ Art.
 
 2. communicaziun da la decisiun
 
-1 Il post spezialisà conceda ses consentiment u sia refusa en furma d’ina disposiziun. El consegna quella a la vischnanca
+1 Il post spezialisà conceda ses consentiment u sia refusa en furma d'ina disposiziun. El consegna quella a la vischnanca
 
-per la communicaziun als petents ed ad eventualas persunas che fan protesta. Sch’igl è supplementarmain necessari
-d’ina disposiziun EOZ, cosegna il post spezialisà sia disposiziun a l’autoritad cumpetenta per la disposiziun EOZ per la
+per la communicaziun als petents ed ad eventualas persunas che fan protesta. Sch'igl è supplementarmain necessari
+d'ina disposiziun EOZ, cosegna il post spezialisà sia disposiziun a l'autoritad cumpetenta per la disposiziun EOZ per la
 transmetter a la vischnanca.
-2 La vischnanca communitgescha l’ordinaziun dal post spezialisà en general ensemen cun la permissiun da
+2 La vischnanca communitgescha l'ordinaziun dal post spezialisà en general ensemen cun la permissiun da
 
 construcziun.
-3 Sch’ina intenziun dovra supplementariamain tar il consemtiment dal post spezialisà ina permissiun sin fundament da la
+3 Sch'ina intenziun dovra supplementariamain tar il consemtiment dal post spezialisà ina permissiun sin fundament da la
 
-legislaziun per protecziun da las auas u per protecziun da l’ambient da la confederaziun, po il consentiment vegnir
+legislaziun per protecziun da las auas u per protecziun da l'ambient da la confederaziun, po il consentiment vegnir
 consegnà en quella pemissiun.
-
 Art.
 
 35
@@ -622,8 +667,8 @@ Permissiun per eriger deponias
 necessaris la vischnanca.
 2 La procedura per la concessiun da la permissiun sa drizza tenor las prescripziuns per la concessiun da permissiun
 
-legalas da la protecziun da las auas che stattan en connex cun ina dumonda da construcziun, tenor l’ordinaziun
-chantunala davart la protecziun da las auas 9 .
+legalas da la protecziun da las auas che stattan en connex cun ina dumonda da construcziun, tenor l'ordinaziun
+chantunala davart la protecziun da las auas 11 .
 Art.
 
 36
@@ -632,9 +677,9 @@ Permissiun da manschi per stabiliments per dismetter il rument
 
 Dumondas per ina permissiun da manaschi per in stabiliment per dismetter il rument ston vegnir inoltradas cun ils
 documents da dumonda necessaris a la vischnanca per las transmetter al post spezalisà.
-2 Il post spezialisà consegna la permissiun da manaschi, sche la dismessa da rument adattada a l’ambient è garantida
+2 Il post spezialisà consegna la permissiun da manaschi, sche la dismessa da rument adattada a l'ambient è garantida
 
-sin fundament d’in concept davart las mesiras tecnicas ed organisatoricas tar il manaschi dal stabiliment e sche las
+sin fundament d'in concept davart las mesiras tecnicas ed organisatoricas tar il manaschi dal stabiliment e sche las
 pretensiuns legalas èn vegnidas observadas.
 VII.
 
@@ -646,8 +691,8 @@ Art.
 
 Obligaziun da denunzia
 
-Las collavuraturas ed ils collavurturs dal post spezialisà ston annunziar a l’uffizi per l’ambient tut las cuntravenziuns
-encunter la legislaziun davart la protecziun da l’ambient e davart la protecziun da las auas, da las qualas ellas/els
+Las collavuraturas ed ils collavurturs dal post spezialisà ston annunziar a l'uffizi per l'ambient tut las cuntravenziuns
+encunter la legislaziun davart la protecziun da l'ambient e davart la protecziun da las auas, da las qualas ellas/els
 vegnan a savair tar lur activitad uffiziala. Las cuntravenziuns puniblas ston vegnir annunziadas a la polizia chantunala.
 VIII.
 
@@ -660,8 +705,8 @@ Art.
 Disposiziuns transitorias
 1. cataster dals lieus contaminads
 
-Enfin ch’il cataster dals lieus contaminads n’è anc betg avant maun, preschenta l’autoritad communala al post spezialisà
-tut las dumondas da construcziun che pertutgan lieus ch’èn enconuschents ad ella sezza u a la suprastanza communala
+Enfin ch'il cataster dals lieus contaminads n'è anc betg avant maun, preschenta l'autoritad communala al post spezialisà
+tut las dumondas da construcziun che pertutgan lieus ch'èn enconuschents ad ella sezza u a la suprastanza communala
 sco lieus contaminads u sco probabelmain contaminads.
 Art.
 
@@ -671,24 +716,24 @@ Art.
 
 1 Il chantun paja contribuziuns per cumpensar chargias spezialmain autas per il transport a lunga distanza da ruments
 
-chasans per l’onn 2002 pro rata (davent da l’entrada en vigur da l’ordinaziun).
+chasans per l'onn 2002 pro rata (davent da l'entrada en vigur da l'ordinaziun).
 Art.
 
 40
 
 Entrada en vigur
 
-1 Quest’ordinaziun entra en vigur 10 cun la lescha introductiva da la lescha federala davart la protecziun da l’ambient
+1 Quest'ordinaziun entra en vigur 12 cun la lescha introductiva da la lescha federala davart la protecziun da l'ambient
 
-(lescha chantunala davart la protecziun da l’ambient LCPAmb dals 2 da december 2001 11 .
-Agiunta 1: Stabiliments da mastergn e d’industria (art. 4 al. 1 lit. f)
-L’enumeraziun suandanta n’è betg a la fin. Ulteriurs stabiliments, dals quals ins sto spetgar emissiuns d’ina sumeglianta
-sort e d’ina sumeglianta dimensiun, dovran er il consentiment dal post spezialisà e ston er vegnir annunziads a quel.
+(lescha chantunala davart la protecziun da l'ambient LCPAmb dals 2 da december 2001 13 .
+Agiunta 1: Stabiliments da mastergn e d'industria (art. 4 al. 1 lit. f)
+L'enumeraziun suandanta n'è betg a la fin. Ulteriurs stabiliments, dals quals ins sto spetgar emissiuns d'ina sumeglianta
+sort e d'ina sumeglianta dimensiun, dovran er il consentiment dal post spezialisà e ston er vegnir annunziads a quel.
 branscha
 
 sort dal stabiliment resp. dal manaschi
 
-industria d’aliments
+industria d'aliments
 
 stanza da fimentar charn
 brassaria da café
@@ -707,20 +752,22 @@ elavuraziun da laina
 resgia
 ufficina da splaunar
 scrinaria
-ufficinas d’empizzida e da polier
+ufficinas d'empizzida e da polier
 
 elavuraziun da materia artificiala ufficina da surtratgas da pulvra
-ufficinas d’injecziuns da plastic
+ufficinas d'injecziuns da plastic
 stabiliment per producir materia artificiala u rauba da
 gumma
-
-demontascha ed elavuraziun da chava da crappa
+demontascha ed elavuraziun da
 crappa e terras
+
+chava da crappa
 implant da glera
 implant da cement, chaltschina e gip
 stabiliment per maschadar asfalt
 fabrica da quadrels
 stabiliment per elavurar material
+
 industria da metal
 
 fuschina
@@ -741,8 +788,8 @@ energia
 
 stabiliments per producir biogas, gas da serenera e
 raubas sumegliantas
-stabiliments per l’utilisaziun energetica da biogas, da
-gas da serenera e raubas sumegliantas
+stabiliments per l'utilisaziun energetica da biogas, da gas
+da serenera e raubas sumegliantas
 
 allontanament dal rument
 
@@ -750,8 +797,8 @@ stabiliment per dismetter rument
 
 commerzi
 
-stabiliments per il commerzi cun ieli da stgaudar,
-diesel, benzin u gas liquid
+stabiliments per il commerzi cun ieli da stgaudar, diesel,
+benzin u gas liquid
 tancadi
 stabiliments per transtgargiar rauba che fa pulvra
 
@@ -766,18 +813,20 @@ nettegiament da tancs
 crematori
 ospital
 
-Agiunta 2: Stabiliments per la tratga d’animals (art. 4 al. 1 lit. g)
-Dadens las zonas da construcziun
-Sco stabiliments per la tratga d’animals che chaschunan impestaziuns considerablas da l’aria, valan stabiliments per la
-tratga d’animals cun ina capacitad per uschè blers animals che quels chaschunan ensemen ina imissiun d’odurs (IO) da
+Agiunta 2: Stabiliments per la tratga d'animals (art. 4 al. 1 lit. g)
+
+DADENS LAS ZONAS DA CONSTRUCZIUN
+Sco stabiliments per la tratga d'animals che chaschunan impestaziuns considerablas da l'aria, valan stabiliments per la
+tratga d'animals cun ina capacitad per uschè blers animals che quels chaschunan ensemen ina imissiun d'odurs (IO) da
 dapli che 4.
-Dador las zonas da construcziun
-Sco stabiliments per la tratga d’animals che chaschunan impestaziuns considerablas da l’aria, valan stabiliments per la
-tratga d’animals cun ina capacitad per uschè blers animals che quels chaschunan ensemen ina imissiun d’odurs (IO) da
+
+DADOR LAS ZONAS DA CONSTRUCZIUN
+Sco stabiliments per la tratga d'animals che chaschunan impestaziuns considerablas da l'aria, valan stabiliments per la
+tratga d'animals cun ina capacitad per uschè blers animals che quels chaschunan ensemen ina imissiun d'odurs (IO) da
 dapli che 6.
-L’imissiun d’odurs (IO) vegn eruida tenor las recumandaziuns vertentas davart distanzas minimalas da manaschis per la
-tratga d’animals da l’institut da perscrutaziun federal per agricultura e tecnica agrara, Tänikon, sin fundament da la
-quantitad d’animals e dals facturs da l’imissiun d’odurs per differentas spezias d’animals.
+L'imissiun d'odurs (IO) vegn eruida tenor las recumandaziuns vertentas davart distanzas minimalas da manaschis per la
+tratga d'animals da l'institut da perscrutaziun federal per agricultura e tecnica agrara, Tänikon, sin fundament da la
+quantitad d'animals e dals facturs da l'imissiun d'odurs per differentas spezias d'animals.
 annotaziun finala
 1
 
@@ -801,24 +850,32 @@ CS 814.013
 
 6
 
-CS 741.01
+integraziun tenor CR dals 26 da zercladur 2007; entrà en vigur il 1. da fanadur 2007
 
 7
 
-CS 814.680
+DG 820.100
 
 8
 
-DG 820.100
+CS 741.01
 
 9
 
-DG 815.200
+CS 814.680
 
 10
 
-DG 820.100 messa en vigur cun CR dals 13 d’avust 2002 per il 1. da settember 2002.
+DG 820.100
 
 11
+
+DG 815.200
+
+12
+
+DG 820.100 messa en vigur cun CR dals 13 d’avust 2002 per il 1. da settember 2002.
+
+13
 
 DG 820.100

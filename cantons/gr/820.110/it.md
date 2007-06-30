@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41326/it"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/41334/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -209,7 +209,7 @@ Art.
 
 3. Altri impianti
 
-1 Prima di concedere facilitazioni secondo l'articolo 14 dell'ordinanza contro l'inquinamento fonico 4 per il risanamento di
+1 Prima di concedere facilitazioni secondo l'articolo 14 dell'ordinanza contro l'inquinamento fonico 4) per il risanamento di
 
 un impianto fisso esistente che causa rumore, l'autorità comunale competente procede all'esposizione pubblica della
 
@@ -250,6 +250,30 @@ Esecuzione dell'ordinanza sulle sostanze
 
 Il Governo regola in un decreto separato le competenze per l'esecuzione dell'ordinanza sulle sostanze 5 da parte delle
 autorità cantonali.
+Art.
+
+15a 6
+
+Esportazione di rifiuti urbani combustibili
+
+1 I contratti di comuni e di consorzi per la gestione dei rifiuti per l'esportazione di rifiuti urbani combustibili in impianti di
+
+smaltimento extracantonali richiedono l'approvazione del Governo prima della loro stipulazione.
+2 L'approvazione viene concessa soltanto:
+
+a)
+
+per contratti di durata limitata di al massimo due anni;
+
+b)
+
+se i rifiuti vengono trasportati per ferrovia ai sensi dell'articolo 34 della legge d'introduzione alla legge federale sulla
+protezione dell'ambiente 7 ;
+
+c)
+
+se il diritto di rango superiore non vieta l'esportazione.
+
 IV.
 
 Rifiuti
@@ -277,7 +301,7 @@ Art.
 
 Imballaggi per bevande
 
-6 L'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali attua gli articoli 4 - 6 dell'ordinanza sugli
+8 L'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali attua gli articoli 4 - 6 dell'ordinanza sugli
 
 imballaggi per bevande.
 Art.
@@ -285,15 +309,15 @@ Art.
 18
 
 Veicoli fuori uso
-1. Concetti
 
-1 Sono considerati veicoli i veicoli a motore ai sensi della legge federale sulla circolazione stradale 7 , nonché i veicoli non
+1. Concetti
+1 Sono considerati veicoli i veicoli a motore ai sensi della legge federale sulla circolazione stradale 9 , nonché i veicoli non
 
 motorizzati come le biciclette ed i rimorchi.
 2 Sono considerati fuori uso i veicoli che non vengono più utilizzati in conformità alla loro destinazione. Sono considerati
 
 fuori uso anche i veicoli non più utilizzabili la cui risistemazione nello stato legale provocherebbe costi che superano il
-valore del veicolo sistemato.
+valore del veicolo sistemato .
 Art.
 
 19
@@ -327,8 +351,8 @@ Art.
 21
 
 Catasto dei siti inquinati
-1. Obbligo di notifica
 
+1. Obbligo di notifica
 I comuni notificano al Servizio siti inquinati da rifiuti e siti probabilmente inquinati che non sono ancora stati registrati nel
 catasto.
 Art.
@@ -343,7 +367,7 @@ catasto dei siti inquinati.
 2 Quando è interessato un sito registrato nel catasto, l'autorità edilizia sottopone la domanda al Servizio, prima di esporla
 
 pubblicamente. Quest'ultimo esamina entro tre settimane se la documentazione è sufficiente per la valutazione del
-progetto conformemente all'articolo 3 dell'ordinanza sui siti inquinati 8 . Qualora siano necessarie ulteriori indicazioni, il
+progetto conformemente all'articolo 3 dell'ordinanza sui siti inquinati 10 . Qualora siano necessarie ulteriori indicazioni, il
 comune respinge la domanda di costruzione per il completamento.
 3 Il consenso del Servizio al rilascio della licenza edilizia avviene conformemente agli articoli 33 e 34.
 
@@ -361,23 +385,33 @@ del sito.
 
 gruppo di capacità finanziaria 1:
 
-60 percento
+60
+
+percento
 
 gruppo di capacità finanziaria 2:
 
-50 percento
+50
+
+percento
 
 gruppo di capacità finanziaria 3:
 
-40 percento
+40
+
+percento
 
 gruppo di capacità finanziaria 4:
 
-30 percento
+30
+
+percento
 
 gruppo di capacità finanziaria 5:
 
-20 percento
+20
+
+percento
 
 3 Il Cantone si assume le spese residue.
 
@@ -420,8 +454,8 @@ Arosa fino ad un impianto di incenerimento dei rifiuti;
 b)
 
 trasporto stradale di rifiuti urbani dalle stazioni di carico fino alla stazione merci più vicina, se l'ulteriore trasporto
-
 avviene con la ferrovia;
+
 c)
 
 trasporto stradale di rifiuti urbani dalla stazione merci più vicina fino all'impianto di incenerimento, se il trasporto su
@@ -491,6 +525,7 @@ lunga distanza di tutti i consorzi conformemente all'articolo 27 capoverso 2.
 
 pari all'80 percento dei sussidi presumibili.
 3 Il Servizio versa i sussidi sulla base del conteggio finale entro la fine di giugno dell'anno civile successivo.
+
 4 Qualora i sussidi cantonali presumibili superino i fondi messi a disposizioni dal Gran Consiglio nell'ambito del
 
 preventivo, l'aliquota di sussidio per l'anno in corso secondo il capoverso 1 viene ridotta in modo corrispondente.
@@ -514,26 +549,35 @@ Graduazione secondo capacità finanziaria, competenza e procedura di sovvenzione
 1 I sussidi cantonali ai costi computabili per risanamenti sovvenzionati dalla Confederazione vengono graduati come
 
 segue secondo la capacità finanziaria:
-
 gruppo di capacità finanziaria 1:
 
-8 percento
+8
+
+percento
 
 gruppo di capacità finanziaria 2:
 
-16 percento
+16
+
+percento
 
 gruppo di capacità finanziaria 3:
 
-24 percento
+24
+
+percento
 
 gruppo di capacità finanziaria 4:
 
-32 percento
+32
+
+percento
 
 gruppo di capacità finanziaria 5:
 
-40 percento
+40
+
+percento
 
 2 La competenza e la procedura di sovvenzione si conformano agli articoli 16 – 20 dell'ordinanza sui sussidi.
 
@@ -556,7 +600,7 @@ sulla protezione dell'ambiente e sulla protezione delle acque.
 risultato della sua valutazione al comune; se necessario chiede che vengano posti oneri e condizioni.
 Art.
 
-32 9
+32 11
 
 2. Al di fuori della zona edificabile
 
@@ -571,16 +615,16 @@ Art.
 33
 
 Approvazione della licenza edilizia
-1. Notifica da parte del comune
 
+1. Notifica da parte del comune
 1 Qualora il rilascio di una licenza edilizia comunale necessiti dell'approvazione del Servizio (art. 13 cpv. 1, art. 25 cpv. 2,
 
-art. 42 cpv. 2, art. 48 cpv. 1 e art. 52 cpv. 2 LCPAmb 10 ), il comune trasmette al Servizio la documentazione relativa alla
+art. 42 cpv. 2, art. 48 cpv. 1 e art. 52 cpv. 2 LCPAmb 12 ), il comune trasmette al Servizio la documentazione relativa alla
 domanda di costruzione, nonché gli altri documenti necessari dopo aver ricevuto la domanda. È fatto salvo l'articolo 22.
 2 Eventuali opposizioni al progetto devono anch'esse essere presentate al Servizio, qualora concernano l'applicazione
 
 della legislazione federale sulla protezione dell'ambiente o sulla protezione delle acque.
-3 11 Se è inoltre necessaria una decisione EFZ, la documentazione deve essere inoltrata per il tramite dell'Ufficio per lo
+3 13 Se è inoltre necessaria una decisione EFZ, la documentazione deve essere inoltrata per il tramite dell'Ufficio per lo
 
 sviluppo del territorio.
 Art.
@@ -593,6 +637,7 @@ Art.
 
 per la comunicazione ai richiedenti e ad eventuali opponenti. Se è inoltre necessaria una decisione EFZ, il Servizio
 trasmette la sua decisione all'autorità competente per la decisione EFZ per l'inoltro al comune.
+
 2 Il comune comunica la decisione del Servizio di regola contemporaneamente alla licenza edilizia.
 3 Se un progetto necessita, oltre dell'approvazione del Servizio, di un'autorizzazione sulla base della legislazione
 
@@ -610,7 +655,7 @@ documentazione necessaria.
 2 La procedura per il rilascio dell'autorizzazione si orienta alle prescrizioni relative al rilascio di autorizzazioni in materia di
 
 diritto sulla protezione delle acque che si trovano in relazione ad una domanda di costruzione, conformemente
-all'ordinanza cantonale sulla protezione delle acque 12 .
+all'ordinanza cantonale sulla protezione delle acque 14 .
 Art.
 
 36
@@ -655,7 +700,8 @@ Art.
 
 39
 
-2. Compensazione delle spese di trasporto
+2. Compensa
+zione delle spese di trasporto
 
 1 Il Cantone versa pro rata sussidi per compensare oneri particolarmente elevati per il trasporto di rifiuti urbani su lunga
 
@@ -666,9 +712,9 @@ Art.
 
 Entrata in vigore
 
-1 La presente ordinanza entra in vigore 13 con la legge d'introduzione alle legge federale sulla protezione dell'ambiente
+1 La presente ordinanza entra in vigore 15 con la legge d'introduzione alle legge federale sulla protezione dell'ambiente
 
-(Legge cantonale sulla protezione dell'ambiente, LCPAmb) del 2 dicembre 2001 14 .
+(Legge cantonale sulla protezione dell'ambiente, LCPAmb) del 2 dicembre 2001 16 .
 Appendice 1: impianti artigianali e industriali (art. 4 cpv. 1 lett. f)
 L'elenco seguente non è esaustivo. Anche altri impianti dai quali ci si devono attendere emissioni simili per genere e
 quantità, necessitano dell'approvazione del Servizio e devono essere notificati a quest'ultimo.
@@ -697,14 +743,10 @@ Impianto di piallatura
 Falegnameria
 Officina di verniciatura e di lucidatura
 
-Lavorazione di materie
-sintetiche
-
-Impianto per rivestimento a polverizzazione
+Lavorazione di materie sintetiche Impianto per rivestimento a polverizzazione
 Impianto di stampaggio ad iniezione
 Impianto per la produzione di materie sintetiche o di
 articoli di gomma
-
 Estrazione e lavorazione di
 pietre e terra
 
@@ -761,15 +803,17 @@ Crematorio
 Ospedale
 
 Appendice 2: impianti di allevamento (art. 4 cpv. 1 lett. g)
-All'interno delle zone edificabili
+
+ALL'INTERNO DELLE ZONE EDIFICABILI
 Sono considerati impianti di allevamento che causano un considerevole inquinamento dell'aria gli impianti di allevamento
 con una capacità per un numero di animali totale tale da causare un valore di immissione di odori superiore a 4.
-Al di fuori delle zone edificabili
 
+AL DI FUORI DELLE ZONE EDIFICABILI
 Sono considerati impianti di allevamento che causano un considerevole inquinamento dell'aria gli impianti di allevamento
 con una capacità per un numero di animali totale tale da causare un valore di immissione di odori superiore a 6.
 Secondo le vigenti raccomandazioni della Stazione federale di ricerche in economia e tecnologia agricole di Tänikon
 sulle distanze minime da aziende di allevamento, l'immissione di odori viene misurata in base al numero di animali e dei
+
 fattori di immissione di odori per le diverse specie animali.
 Note finali
 1
@@ -794,36 +838,44 @@ RS 814.013
 
 6
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4301; entrato in vigore il 1° gen. 2007
+Introduzione giusta DG del 26 giu. 2007; entrata in vigore il 1° lug. 2007
 
 7
 
-RS 741.01
+CSC 820.100
 
 8
 
-RS 814.680
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4301; entrato in vigore il 1° gen. 2007
 
 9
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4301; entrato in vigore il 1° gen. 2007
+RS 741.01
 
 10
 
-CSC 820.100
+RS 814.680
 
 11
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4301; entrato in vigore il 1° gen. 2007
 
 12
 
-CSC 815.200
+CSC 820.100
 
 13
 
-Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002.
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 14
+
+CSC 815.200
+
+15
+
+Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002.
+
+16
 
 CSC 820.100
