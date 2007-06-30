@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "910.100"
-title: "Verordnung betreffend die allgemeinen Bestimmungen zum Landwirtschaftsgesetz"
+title: "Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/96979/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/96982/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19090"
 format: "pdf"
 ---
@@ -13,259 +13,819 @@ format: "pdf"
 -1-
 
 Ordonnance
-sur les dispositions générales
-de la loi sur l'agriculture
-du 2 octobre 1996
+sur l’agriculture et le développement rural
+(OcADR)
+du 20 juin 2007
+______________________________________________________________
 
-Le Conseil d'Etat du canton du Valais
-vu l'article 57 de la Constitution cantonale;
-vu les articles 5 à 8, 30 à 35, 42 à 44, 49 à 51 et 58 de la loi fédérale du
-4 octobre 1985 sur le bail à ferme agricole (LBFA);
-vu les articles 7, 19 à 24, 53 à 55, 72, 76 à 82 de la loi sur l'agriculture du
-28 septembre 1993 (LcAgr.);
-sur la proposition du Département de l'économie publique,
+Le Conseil d’Etat du canton du Valais
+vu la loi sur l’agriculture et le développement rural du 8 février 2007
+(LcADR);
+sur la proposition du Département de l’économie et du territoire,
 ordonne:
 
-Partie 1: Organisation générale
-Chapitre 1: Structures
-Article premier Autorité cantonale
+Titre 1:
+
+Commissions cantonales
+
+Chapitre 1: Commission de recours en matière agricole et de
+remaniements parcellaires
+Art. 1
+Compétences
 1
-Le département chargé de l'agriculture (département) est compétent, sous
-réserve des attributions expresses du Conseil d'Etat, pour l'application de la
-LcAgr, au sens de son article 79, ainsi que pour l'application de la législation
-agricole fédérale.
+La Commission cantonale de recours en matière agricole et de remaniements
+parcellaires (ci-après: la Commission) tranche en instance de recours, conformément à l’article 104 LcADR.
 2
-Le département peut déléguer l'application de ses tâches aux services.
+Dans les cas où aucune autre autorité n’est compétente pour rendre une décision, elle est saisie des litiges en première instance.
 Art. 2
-Chambre valaisanne d'agriculture a) Homologation des statuts
+Composition
 1
-Les statuts de la Chambre valaisanne d'agriculture (CVA) sont soumis à approbation du Conseil d'Etat.
+La commission est composée de neuf membres, dont trois de langue allemande.
 2
-L'examen des statuts porte essentiellement sur les points suivants:
-a) l'assurance de la promotion des intérêts de l'ensemble de l'agriculture valaisanne;
-b) la garantie d'une large représentation des différents milieux agricoles et des
-régions;
-c) la définition du mode de participation des différents secteurs constitués à la
-prise de décision;
-d) la prise en compte des spécificités linguistiques cantonales;
-e) la mise en place des structures nécessaires à l'exécution des tâches déléguées par l'Etat, comprenant notamment la création d'une antenne dans le
-Haut-Valais.
-
-910.100
--2Art. 3
-b) Subvention
-Le montant annuel versé à la CVA selon l'article 53 de la loi cantonale sur
-l'agriculture est fixé chaque année par le Conseil d'Etat par voie budgétaire.
-Art. 4
-c) Délégation de tâches
-1
-Lorsque le Conseil d'Etat, par convention et contre rémunération, délègue à
-la CVA des tâches liées à l'application de la législation agricole, la convention
-doit prévoir:
-a) la description de la tâche déléguée;
-b) les directives générales concernant l'exécution de cette tâche;
-c) la durée de validité et les termes de dénonciation;
-d) la rémunération accordée;
-e) les conditions particulières;
-f) les mesures de surveillance, notamment l'établissement et le contenu du
-rapport annuel;
-g) la possibilité de sous-délégation et les règles y relatives;
-h) les sanctions éventuelles;
-i) l'obligation de renseigner le Conseil d'Etat.
+Elle est assistée de deux greffiers juristes, dont un de langue allemande, et de
+deux greffiers juristes suppléants, dont un de langue allemande.
+Art. 3
+Organisation
+1 Le Conseil d’Etat désigne le président et le vice-président pour une période
+administrative. Les mandats sont renouvelables.
 2
-Lorsque l'accomplissement des tâches n'est pas conforme à la convention, le
-Conseil d'Etat peut prendre les mesures appropriées et, si nécessaire, retirer la
-délégation.
-
-Chapitre 2: Dispositions financières
-Art. 5
-Mesures ponctuelles
-Le Conseil d'Etat peut prendre par voie d'arrêté des mesures ponctuelles de
-soutien financier.
-Art. 6
-Frais de décision
-Les dispositions relatives aux frais et aux dépens de la loi sur la procédure et
-la juridiction administratives sont applicables.
-Art. 7
-Frais d'expertise
-Les expertises effectuées par le département ne découlant pas de l'application
-d'une législation au sens de l'article 1 sont facturées selon un tarif fixé par le
-Conseil d'Etat compte tenu:
-a) des heures de travail effectuées;
-b) des frais administratifs effectifs;
-c) des déplacements et indemnités selon le règlement du Conseil d'Etat en
-vigueur.
-
-Chapitre 3: Procédure de réclamation et de recours
-Art. 8
-Réclamation
-1
-Une réclamation au sens de l'article 34 de la loi sur la procédure et la juridiction administratives peut être déposée contre les décisions du département ou
-de la CVA auprès de ces mêmes instances.
-
-910.100
--32
-
-La procédure de réclamation n'est pas applicable pour les domaines suivants:
-a) améliorations foncières, à l'exception des dispositions prévoyant expressément la voie de la réclamation;
-b) bail à ferme agricole.
-Art. 9
-Recours
-1
-Contre les décisions du département et de la CVA prises en application de la
-LcAgr, un recours peut en principe être déposé auprès du Conseil d'Etat.
-2
-Demeurent réservés les recours auprès de la commission cantonale de recours en matière d'améliorations foncières selon l'article 18 LcAgr et auprès
-de la commission cantonale de recours en matière de contributions agricoles
-selon l'article 60 LcAgr.
+Chaque décision est prise par une cour de trois membres, dont un greffier
+juriste de la langue de traitement du dossier.
 3
-Contre les décisions du département et de la CVA prises en application de la
-législation fédérale, un recours peut être déposé auprès de la commission cantonale de recours en matière de contributions agricoles.
-Art. 10
-Commission de recours en matière de contributions
-1
-Le Conseil d'Etat nomme les membres de la commission cantonale de recours.
-2
-Celle-ci se compose de cinq membres, dont deux juristes, et de deux suppléants.
-3
-Elle décide valablement si au moins trois membres sont présents.
+Le président décide de la composition de la cour appelée à rendre la décision.
 4
-Elle se charge du secrétariat.
-Art. 11
-Attributions
-La commission tranche notamment les recours relatifs:
-a) aux redevances agricoles;
-b) à la reconnaissance des formes d'exploitation, des communautés partielles
-d'exploitations, communautés d'exploitations et des étables communautaires;
-c) à l'orientation de la production végétale;
-d) aux paiements directs;
-e) aux contributions écologiques;
-f) aux contributions aux détenteurs de vaches dont le lait n'est pas commercialisé;
-g) aux contributions aux frais des détenteurs de bétail;
-h) aux contributions agricoles du sol dans des conditions difficiles;
-i) à l'octroi de crédits agricoles.
+Le greffier juriste instruit le dossier et rédige un rapport.
 
-Partie 2: Formation, vulgarisation et essais agricoles
-Art. 12
-Formation de base
+910.100
+-2Art. 4
+Secrétariat
 1
-La formation de base théorique et pratique est donnée par l'Ecole d'agriculture du Valais (ci-après EAV). Pour tenir compte des besoins régionaux,
-l'EAV dispose des infrastructures nécessaires, notamment des internats.
+Les recours sont à adresser à la commission. Celle-ci informe le service, les
+offices concernés et transmet le recours au président de la commission.
 2
-Le département règle l'organisation de l'EAV.
+La Commission instruit le dossier, assume son propre secrétariat et transmet
+copie des décisions rendues au service.
+Art. 5
+Indemnisation
+Le Conseil d’Etat fixe par arrêté le mode d’indemnisation des membres de la
+commission.
+
+Chapitre 2: Commission de formation professionnelle agricole
+Art. 6
+Composition
+1
+La Commission cantonale de formation professionnelle agricole est composée de sept à neuf membres représentant les différents secteurs de
+l’agriculture, les régions de production et les régions linguistiques, ainsi que le
+Service de la formation professionnelle.
+2
+Le service fait partie d’office de la commission et en assure le secrétariat.
+Art. 7
+Organisation et indemnisation
+1
+Le Conseil d’Etat désigne le président et le vice-président pour une période
+administrative. Le mandat est renouvelable.
+2
+L’indemnisation intervient conformément à la réglementation sur les indemnités de commissions.
+
+Titre 2: Information, promotion et mise en valeur
+Art. 8
+Définition
+Par information, promotion et mise en valeur des produits agricoles valaisans,
+on entend:
+a) la publicité générale, presse et autres médias;
+b) les opérations de relations publiques;
+c) les informations générales sur les techniques de production, la qualité intrinsèque des produits, leur utilisation, ainsi que la diffusion, la protection
+et la défense des signes de reconnaissance (AOP, IGP, marques collectives,
+etc.);
+d) les études de marché;
+e) l'élaboration et le contrôle de critères qualitatifs et quantitatifs visant une
+meilleure commercialisation des produits;
+f) les mesures générales et ponctuelles en faveur de l'écoulement des produits
+agricoles et de l’organisation des marchés en Suisse et à l'étranger;
+g) les activités de caractère général liées à la commercialisation des produits,
+telles que l'organisation de bourses, la fixation des prix, les enquêtes sur les
+prévisions de récolte, sur l'état des stocks, les actions d'assainissement du
+marché, l'orientation des productions ou autres prestations analogues.
+
+910.100
+-3Art. 9
+Délégation
+1
+La taxation et la perception des redevances sont déléguées à la Chambre
+valaisanne d'agriculture (ci-après CVA).
+2
+Les activités d'information, de promotion et de mise en valeur des produits
+agricoles valaisans (ci-après: la promotion), sont déléguées à la CVA.
+3
+Par convention, la CVA peut confier certaines tâches à des organisations qui
+lui sont, en principe, rattachées.
+Art. 10
+Organisation
+1
+Les activités de promotion se déroulent dans le cadre d'un règlement spécifique de la CVA soumis à approbation du département.
+2
+L'examen en vue de l'approbation porte notamment sur les points suivants:
+a) l'organisation, notamment les organes de décision et d'exécution. Il sera
+pourvu à une représentation équitable des divers secteurs de production de
+même que du commerce en tenant compte de leur contribution financière;
+b) l’assujettissement;
+c) les procédures et les bases de taxation, de perception et de paiements des
+redevances;
+d) les contrôles;
+e) la répartition et l'affectation des fonds et l'imputation des frais sous condition que l'activité promotionnelle soit proportionnelle à la contribution financière de chacun des secteurs.
+Art. 11
+Base de taxation
+1
+Pour les producteurs, font foi les données cadastrales transmises par les responsables communaux et vérifiées par l'autorité de taxation qui procède à des
+contrôles périodiques.
+2
+Lorsque le canton dispose déjà des données nécessaires, il les transmet à
+l'autorité de taxation.
+3
+Pour les encaveurs, font foi les données du contrôle de la vendange établies
+par le laboratoire cantonal.
+4
+Pour les autres produits assujettis, les producteurs et les commerçants devront communiquer les données nécessaires à l'autorité de taxation jusqu'au 30
+avril au plus tard de l'année qui suit l'année de la production, sur les formules
+ad hoc qui leur seront adressées.
+5
+Pour la production fromagère, la date de remise des données est fixée au 31
+octobre.
+Art. 12
+Modalités de paiement
+1
+La notification interviendra au plus tard au 30 mai, respectivement au 30
+novembre pour la production fromagère, les redevances devant être acquittées
+dans les 30 jours après la notification.
+2
+Les redevances non acquittées dans le délai légal portent l'intérêt de cinq
+pour cent.
+3
+Les frais de sommation et de poursuite sont à la charge de l'assujetti.
 
 910.100
 -4Art. 13
-Professions spéciales
-1
-Le Conseil d'Etat décide des formations de base dans les professions spéciales de l'agriculture enseignées par l'EAV.
-2
-Pour les professions spéciales pour lesquelles la formation de base n'est pas
-organisée en Valais, comme laitier, fromager, etc., le Conseil d'Etat peut
-conclure des arrangements avec des institutions hors canton.
-3
-Dans ce cas, l'Etat participe en outre aux frais de la formation des apprentis
-par la prise en charge de la différence entre l'écolage demandé aux apprentis
-domiciliés dans le canton où siège l'institution et celui exigé aux apprentis
-valaisans ainsi qu'aux frais de transports publics nécessités par le déplacement.
+
+Exonération pour la consommation individuelle
+
+Les producteurs et commerçants de fromages valaisans au sens de l’article 15
+alinéa 1 lettre e LcADR sont exonérés de la redevance pour les fromages fabriqués dans l’exploitation ou dans l’exploitation d’estivage, à raison de 40 kg
+de fromage par personne vivant en permanence dans leur exploitation, au titre
+de l’auto-approvisionnement.
+
+Titre 3:
+
+Améliorations des structures
+
+Chapitre 1: Dispositions générales
+Section 1:
 Art. 14
-Formations supérieures
-1
-L'EAV, en collaboration avec les écoles professionnelles, prépare les candidats aux écoles techniques et hautes écoles spécialisées.
-2
-L'EAV, en collaboration avec d'autres institutions et avec les organisations
-professionnelles, prépare les candidats aux cours de chefs d'exploitation, de
-paysannes diplômées et aux examens de brevets et de maîtrises.
+
+Examen préalable
+Demande préalable
+
+Toute demande tendant à l'exécution d'une amélioration structurelle individuelle ou collective doit être adressée préalablement à toute étude technique
+au Département qui donne les instructions quant à la suite de la procédure.
 Art. 15
-Formation à la pluriactivité
+
+Examen de la demande
+
 1
-Pour répondre à des besoins nouveaux, le Conseil d'Etat peut introduire des
-formations nouvelles en relation avec l'agriculture, notamment:
-a) une formation complémentaire pour les personnes n'ayant pas reçu une
-formation agricole de base;
-b) la préparation aux métiers de l'économie familiale;
-c) des cours concernant l'entretien de la nature, de l'environnement, du
-paysage et des forêts;
-d) l'introduction au tourisme rural;
-e) la formation dans les domaines de l'agroalimentaire, de la transformation
-des produits agricoles et de la nutrition;
-f) des cours de formation concernant la mise en valeur, la commercialisation,
-le marketing des produits agricoles.
+
+Sur la base des documents exigés, le département évalue les demandes en
+prenant en compte les critères suivants:
+a) amélioration des conditions de vie et économiques du monde rural dans la
+région concernée;
+b) contenance d'éléments pouvant bénéficier d'aides aux investissements;
+c) respect, par le requérant, des conditions d'entrée en matière;
+d) faisabilité technique et économique de l'ouvrage.
 2
-Les formations peuvent être données par l'EAV ou par d'autres institutions.
-L'article 13, alinéa 3 est applicable par analogie.
+L'étude du projet ne peut débuter que si les conditions d'acceptation sont
+remplies. Le département fixe les bases d’étude et autorise le requérant à procéder aux études techniques.
 3
-L'organisation de ces formations tiendra notamment compte des besoins particuliers des agriculteurs à temps partiel.
+Le département peut ordonner de procéder à une étude préliminaire et
+d’établir un avant-projet.
+4
+A ce stade de la procédure, seule la décision du département rejetant la demande peut être contestée.
 Art. 16
-Règlement d'apprentissage et d'examens de fin d'apprentissage
-1
-Le Conseil d'Etat est compétent pour l'application de la législation fédérale
-en matière de formation agricole.
-2
-Il adopte les règlements d'apprentissage et d'examens pour agriculteur et
-pour les professions spéciales de l'agriculture dont la formation est organisée
-en Valais, notamment pour les professions:
-a) d'agriculteur,
-b) de viticulteur,
-c) d'arboriculteur,
+
+Mandat d’étude
+
+Lorsque le mandat d’étude doit être attribué selon les règles applicables aux
+marchés publics, les réserves suivantes sont applicables:
+a) le mandat est en principe attribué en adoptant pour hypothèse que l’œuvre
+complète sera effectuée;
+b) la description du mandat peut être scindée comme suit: avant-projet, projet
+et direction des travaux;
+c) le mandat peut être interrompu à l’issue de chaque phase, sans indemnité
+autre que pour le travail accompli.
 
 910.100
--5d) de maraîcher,
-e) de caviste.
+-5-
+
+Section 2: Approbation du projet
 Art. 17
-Commission de formation professionnelle
+Enquête publique et coordination des procédures
 1
-Le Conseil d'Etat nomme la commission cantonale de formation professionnelle agricole, composée de sept à neuf membres représentant les différents
-secteurs de l'agriculture, les régions de production et les régions linguistiques.
+Cette procédure comporte toutes les enquêtes nécessaires en vue de l'obtention des autorisations requises, notamment en vertu des législations sur les
+forêts, les eaux, les constructions, l'aménagement du territoire, la protection de
+l'environnement, la chasse et la pêche, la protection de la nature et du paysage
+et la protection des animaux.
 2
-La commission de formation professionnelle agricole a les tâches consultatives suivantes pour:
-a) l'élaboration des règlements;
-b) l'orientation de la politique d'enseignement;
-c) l'adaptation des programmes d'enseignement.
+Pour les projets nécessitant des expropriations, les documents d’enquête
+comprendront, outre le rapport et les plans du projet, un plan et un tableau des
+emprises, une description des rectifications de limites projetées et le sort des
+excédants.
 3
-Le directeur de l'EAV fait partie d'office de la commission de formation professionnelle agricole; le secrétariat en est assuré par l'EAV.
+Sont exemptés d’enquête publique les projets de remise en état périodique et
+d’assainissement ne modifiant nullement l’aspect et la fonctionnalité d’un
+ouvrage ainsi que les projets de remise en état de terres et d’infrastructures
+suite à des événements naturels ou des accidents majeurs.
 Art. 18
-Domaines de l'EAV
-L'EAV est dotée de domaines agricoles dont les tâches sont notamment:
-a) l'enseignement pratique aux élèves, dans des conditions représentatives
-d'exploitation, dans les différentes branches de production: animales, végétales et cultures spéciales;
-b) l'enseignement pratique en matière de machinisme agricole, utilisation,
-entretien, réparation des machines et des installations ainsi que l'entretien
-des bâtiments.
+Autorité compétente
+1
+L’autorité compétente est déterminée en fonction de la législation sur la gestion financière et administrative.
+2
+En cas d’octroi simultané d’un crédit d’investissement et de contributions, la
+compétence est définie par le montant le plus important.
+3
+La même autorité est compétente pour l’ensemble des décisions nécessaires,
+sous réserve des autorisations spéciales au sens de l’article 19 ci-dessous.
+4
+Les contributions fédérales n’entrent pas dans le calcul des valeurs décisives.
 Art. 19
-Formation continue - Vulgarisation
+Préavis et autorisations spéciales
 1
-La vulgarisation comprend la formation continue, l'information et le conseil
-individuel ou en groupe dans les domaines:
-a) des méthodes de travail et les techniques de production;
-b) de la gestion d'entreprise;
-c) de l'économie familiale et
-d) de l'économie alpestre.
+Les autorités concernées par le projet sont consultées et délivrent des préavis
+dont l’autorité de décision ne peut s’écarter qu’en cas de motifs pertinents.
 2
-Le département peut collaborer avec des institutions publiques ou privées en
-matière de vulgarisation pour des mandats spécifiques.
-3
-Dans l'organisation des tâches de vulgarisation, il sera tenu compte des
-conditions difficiles de production des régions de montagnes et des spécificités régionales.
+Les autorisations spéciales délivrées par les autorités compétentes sont
+transmises à l’autorité de décision qui les intègre dans sa décision globale. Il
+s’agit notamment des:
+a) autorisations de défricher et servitudes forestières;
+b) autorisations piscicoles;
+c) autorisations de prélèvement d’eau.
 Art. 20
-Essais agricoles
+Opposition
 1
-Le département organise et encourage les essais agricoles:
-a) sur ses domaines;
-b) décentralisés, en collaboration avec des organisations ou des particuliers
-dans les différentes régions, selon les nécessités de la pratique.
+Ont qualité pour faire opposition:
+a) les personnes qui se trouvent directement lésées dans leurs propres intérêts
+dignes de protection par le projet;
+b) toute autre personne physique ou morale que la loi autorise à recourir.
 2
-L'organisation de ces essais tiendra compte des nécessités des différentes
-branches de production et des spécificités régionales.
-3
-Les programmes d'essais sont coordonnés avec les travaux des stations fédérales.
+L’opposition doit être motivée, à défaut de quoi elle est irrecevable, et les
+motifs ne peuvent porter que sur la violation de dispositions de droit public.
+Art. 21
+Séance de conciliation
+1
+En cas d’opposition, l’autorité compétente peut inviter les parties à une
+séance de conciliation.
 
 910.100
--6-
+-62
 
-Partie 3: Bail à ferme agricole
+Le résultat des pourparlers et l’indication des oppositions non liquidées seront consignés dans un procès-verbal.
+Art. 22
+Approbation du projet
+1
+L’autorité compétente statue sur les oppositions non liquidées et approuve
+partiellement ou en totalité le projet définitif.
+2
+Les modifications apportées au projet définitif doivent être soumises à la
+même procédure que celle appliquée pour l'approbation de celui-ci, à moins
+qu'il ne s'agisse de changements peu importants, lesquels peuvent être approuvés par le Service.
+
+Section 3: Réalisation de l’oeuvre
+Art. 23
+Mise en chantier
+1
+Les travaux d'exécution et les acquisitions ne peuvent être entrepris qu'avec
+l'autorisation écrite de l’autorité compétente.
+2
+Celle-ci statue uniquement lorsque les décisions d’approbation du projet et
+d’allocation des aides financières sont entrées en force.
+3
+Elle peut accorder une autorisation anticipée sans préjuger de l’octroi ultérieur des aides à l’investissement lorsque l’urgence est démontrée ou qu’une
+coordination avec d’autres objets permet des économies substantielles pour le
+maître de l’ouvrage. Cette autorisation ne constitue pas un droit d’exiger des
+aides à l’investissement.
+Art. 24
+Exécution
+1
+Le maître de l’ouvrage ainsi que le bureau technique mandaté sont responsables de la réalisation des projets selon les règles de l’art et dans le respect des
+charges et conditions ressortant de la décision globale.
+2
+Ils doivent assumer leur mandat en accord avec le Département, conformément aux bases légales fédérales et cantonales et aux règles professionnelles
+reconnues.
+Art. 25
+Reconnaissance des travaux
+1
+Les travaux exécutés nécessitent la reconnaissance du département qui vérifie que les mesures bénéficiant d’aides à l’investissement ont été réalisées et
+que les conditions ont été observées.
+2
+En cas de défauts constatés, un délai est accordé au maître de l’ouvrage pour
+procéder aux modifications nécessaires.
+Art. 26
+Délai d’exécution
+1
+Le canton fixe, d’entente avec la Confédération et le maître de l’ouvrage, le
+délai d’exécution des travaux et de présentation du décompte final.
+2
+Si le délai ne peut être respecté, une demande de prolongation motivée doit
+être adressée au département deux mois au moins avant son expiration, sous
+peine de caducité du solde des contributions.
+
+910.100
+-73
+
+Si l’œuvre n’est pas mise en chantier dans les douze mois suivant
+l’autorisation du département et qu’une sommation est restée sans suite, les
+décisions cessent de déployer leurs effets.
+Art. 27
+Mise à contribution temporaire du sol
+La mise à contribution temporaire du sol à l'intérieur du périmètre ne donne en
+principe pas droit à un dédommagement, pour autant que cette utilisation soit
+nécessaire à l'exécution des travaux et que cette utilisation ne menace pas la
+viabilité d’exploitations agricoles.
+Art. 28
+Contributions intercalaires
+En cours d'exécution de l'oeuvre, des contributions intercalaires peuvent être
+réclamées sur la base des dépenses prévisibles.
+Art. 29
+Versement d'acomptes
+1
+Des acomptes peuvent être versés pour chaque projet, en fonction de l'avancement des travaux.
+2
+Le montant minimal par acompte est fixé à 20'000 francs.
+Art. 30
+Droits d’eau existants
+Dans le cadre de projets d’irrigation, l’autorité compétente peut ordonner une
+redistribution des droits d’eau existants lorsque cela est nécessaire à la réalisation de l’œuvre.
+
+Chapitre 2: Mesures collectives exécutées par un syndicat
+d’améliorations foncières et projets de développement régional
+Section 1:
+
+Examen préalabl e
+
+Art. 31
+Demande préalable
+1
+Lorsqu'il est prévu qu’une amélioration structurelle soit exécutée par un syndicat d’améliorations foncières ou dans le cas d’un projet de développement
+régional, la demande est adressée au Département par un comité d'initiative ou
+par une ou des communes
+2
+La demande doit être motivée et comprendre une esquisse de projet comprenant:
+a) un plan du périmètre prévu;
+b) un catalogue des améliorations envisagées;
+c) les objectifs poursuivis.
+Art. 32
+Etude préliminaire
+1
+Lorsque le Département le juge utile, il ordonne l’élaboration d’une étude
+préliminaire et, dans les cas de projets régionaux, offre son appui pour
+l’encadrement professionnel du comité d’initiative.
+
+910.100
+-82
+
+L’étude préliminaire peut notamment comprendre les éléments suivants:
+a) un plan du périmètre prévu, le cas échéant des sous-périmètres;
+b) un plan général des améliorations projetées et un rapport sur les avantages
+escomptés au niveau de l’économie agricole, du développement territorial
+et vis-à-vis d'autres projets régionaux;
+c) un plan parcellaire du périmètre et un rapport donnant une description statistique de l’état de propriété;
+d) le cas échéant un plan de gestion de l’espace rural ou un plan
+d’exploitation d’alpage;
+e) un rapport circonstancié et un devis estimatif des investissements prévus;
+f) un projet de statuts du syndicat.
+3
+Pour les projets de développements régionaux, l’étude préliminaire comprendra en outre:
+a) une analyse de marché et le potentiel de valeur ajoutée durable des actions
+prévues;
+b) une analyse des forces et faiblesses, respectivement des chances et risques;
+c) une analyse générale de la rentabilité et du financement;
+d) une analyse de la coordination avec d’autres projets régionaux en cours ou
+envisagés;
+e) une proposition d’organisation pour la conduite du projet.
+4
+Le périmètre englobe tous les fonds qui sont susceptibles de retirer un avantage des améliorations envisagées.
+Art. 33
+Analyse de l’étude préliminaire
+1
+Le département consulte les services intéressés, procède à l’analyse des documents produits et coordonne les contacts avec les autorités fédérales compétentes.
+2
+Des modifications telles que extensions ou réductions du périmètre prévu ou
+révision des mesures envisagées peuvent être proposées aux initiateurs.
+3
+Pour les projets régionaux, le département décide, en accord avec la Confédération, de la poursuite de la procédure.
+4
+Le département fixe les éléments nécessaires à l’étude d’un avant-projet général et soutient les initiants dans les démarches administratives.
+5
+Il définit dans un même temps la structure souhaitée de direction et opérationnelle du projet.
+Art. 34
+Avant-projet
+1
+Le département ordonne l’élaboration de l’avant-projet.
+2
+Pour les projets régionaux, il autorise ou non les initiants à établir un avantprojet.
+Art. 35
+Consultation interne
+1
+Le département procède à l’analyse de l’avant-projet, consulte les services
+intéressés et coordonne les contacts avec les autorités fédérales compétentes.
+2
+Des modifications de l’avant-projet peuvent être demandées.
+
+910.100
+-9Art. 36
+Consultation publique
+1
+L’avant-projet épuré est mis en consultation publique dans la ou les communes intéressées durant 30 jours.
+2
+L’état de propriété est, si nécessaire, également mis en consultation publique.
+3
+Une séance d'orientation et d'information a lieu durant les 15 premiers jours
+de la consultation publique.
+4
+Les propositions et observations doivent être adressées au département dans
+les 30 jours dès l’avis de consultation publié au bulletin officiel.
+5
+L’autorité compétente approuve partiellement ou en totalité l’avant-projet en
+l’assortissant au besoin de charges et de conditions. En l’approuvant, il décide
+sur le principe et le mode d’octroi des aides financières.
+6
+L’approbation de l’autorité compétente dans les cas d’ouvrages devant être
+réalisés par un syndicat d’améliorations foncières, permet la convocation de
+l’assemblée constitutive.
+
+Section 2:
+
+Décision de réalisation par un syndicat d’améliorations foncières
+
+Art. 37
+Convocation
+1
+Le département convoque les propriétaires concernés à l'assemblée constitutive au moins 30 jours à l'avance.
+2
+La convocation est effectuée par lettre recommandée à chaque propriétaire et
+par voie de publication au bulletin officiel.
+3
+La convocation comprendra notamment l’ordre du jour ainsi que les
+prescriptions relatives aux droits de vote des propriétaires. En particulier, les
+informations sont données sur les conséquences d’une absence lors de la votation.
+4
+Sur demande, un bulletin de vote permettant au propriétaire de donner sa
+position par correspondance lui est transmis.
+Art. 38
+Tenue de l’assemblée et décision
+1
+L'assemblée est présidée par le préfet du district. Le juge de commune y
+participe et identifie au besoin les propriétaires.
+2
+Les propriétaires sont informés sur le contenu de l’avant-projet approuvé par
+le département.
+3
+L'assemblée décide simultanément de la création du syndicat et de la réalisation de l'oeuvre.
+4
+Le vote a lieu par écrit, sur la base de bulletins délivrés par état de propriété.
+5
+Si le syndicat se créée, la décision est publiée au bulletin officiel.
+Art. 39
+Etat des propriétés
+1
+L'état des propriétés est attesté par le registre foncier ou, à défaut, par les
+documents cadastraux et les rôles d'impôt existants.
+2
+En cas de litige, les documents officiels font foi.
+
+910.100
+- 10 3
+
+Les communes fournissent gratuitement aux initiateurs tous les renseignements nécessaires.
+4
+Les frais de mise à jour de ces documents incombent également aux communes.
+5
+Le département fixe les exigences des informations devant figurer sur les
+états de propriété.
+Art. 40
+Décision
+1
+Les propriétaires disposent d’un droit de vote proportionnel à leurs surfaces,
+parts de copropriété comprises. En cas de propriété commune, un représentant
+doit être désigné.
+2
+Les propriétaires peuvent faire connaître leur vote par correspondance. Les
+bulletins sont adressés au Département au moins dix jours à l'avance ou déposés au bureau de vote lors de l'assemblée.
+3
+La représentation à l’assemblée est possible moyennant procuration avec
+signature légalisée.
+
+Section 3: Organes du syndicat
+Art. 41
+Assemblée générale
+1
+L'assemblée générale se compose de tous les propriétaires des biens-fonds
+compris dans le périmètre. Elle est l’organe suprême du syndicat.
+2
+Les propriétaires disposent d’un droit de vote proportionnel à leurs surfaces,
+parts de copropriété comprises. En cas de propriété commune, un représentant
+doit être désigné.
+3
+La composition du comité et de la commission de vérification des comptes
+est faite de telle sorte que les intérêts de tous les sous-périmètres soient représentés. Un représentant au comité est désigné par la ou les communes de situation de l’ouvrage.
+4
+L’assemblée générale contrôle les activités financières et administratives du
+syndicat et dispose de toutes les compétences non attribuées à d’autres organes.
+Art. 42
+Comité
+1
+Le comité a pour tâche essentielle de diriger les activités du syndicat.
+2
+Il a notamment pour compétence de traiter les éléments suivants sans en référer au préalable à l’assemblée générale:
+a) d’entretenir les rapports nécessaires à l’exécution de l’œuvre avec les bureaux et entreprises mandatés, les autorités administratives communales et
+cantonales, ainsi qu’avec la commission d’exécution;
+b) de procéder aux attributions de mandats et d’adjudications de travaux;
+c) de décider de la perception de contributions intercalaires;
+d) de procéder à l’ouverture de comptes de construction pour la réalisation de
+l’oeuvre.
+3
+Il informe l’assemblée générale de ses décisions.
+
+910.100
+- 11 Art. 43
+Commission d’exécution
+1
+La commission d’exécution est composée d’un président, de deux membres
+assesseurs et d’un suppléant, non intéressés à l'œuvre, choisis parmi les experts désignés par le Conseil d’Etat en début de chaque période administrative.
+2
+Le président et le suppléant sont choisis par le département.
+3
+Le deuxième membre est proposé par le conseil municipal et le troisième par
+le comité du syndicat ou par le préfet lorsque le maître de l'ouvrage n'est pas
+un syndicat.
+Art. 44
+Rôle de la commission
+1
+La commission d'exécution accomplit, en collaboration avec le bureau technique, notamment les tâches suivantes:
+a) estimation du sol et des diverses cultures;
+b) établissement des échelles de répartition des frais lorsque le maître
+d’œuvre est un syndicat;
+c) taxation des immeubles lorsqu’une expropriation s’avère nécessaire;
+d) collecte des voeux quant à la nouvelle répartition;
+e) élaboration du tableau des prétentions et fixation des critères d'élimination;
+f) élaboration du projet du nouvel état et du plan des servitudes maintenues,
+abolies, ou créées;
+g) estimation des valeurs passagères;
+h) élaboration du tableau des soultes;
+i) fixation des principes de répartition des frais;
+j) préparation des enquêtes publiques pour lesquelles elle est compétente
+pour la liquidation des réclamations;
+k) traitement des réclamations et recherche d’une solution consensuelle;
+l) mise à jour des plans et registres suite au règlement des réclamations et
+oppositions, et notifications aux propriétaires concernés.
+2
+Elle dispose en outre de toutes les compétences non expressément attribuées
+à un autre organe.
+3
+Le département donne les instructions utiles aux membres de la commission
+d’exécution pour faciliter l’exécution de leur mandat.
+
+Section 4:
+
+Dispositions spécifiques concernant les remaniements parcellaires
+
+Art. 45
+Remaniement parcellaire obligatoire
+1
+Un remaniement parcellaire obligatoire peut être entrepris notamment lorsque:
+a) la réalisation d'ouvrages importants perturbe profondément les conditions
+d'exploitation rationnelle du sol agricole ou rend inopérantes des installations d'améliorations foncières existantes;
+b) des événements naturels ou des accidents majeurs détruisent des infrastructures AF et que le rétablissement de l'état antérieur du parcellaire et des
+équipements s'avère trop onéreux;
+
+910.100
+- 12 c) lorsque des intérêts de l'agriculture, d'aménagement du territoire ou de
+protection de la nature et du paysage exigent la mise en oeuvre d'une gestion appropriée et judicieuse de l'aire agricole.
+2
+Après consultation publique de l’avant-projet le Conseil d’Etat ordonne la
+réalisation du remaniement parcellaire, décide à qui il confie l’exécution de
+l’oeuvre et publie sa décision au bulletin officiel.
+3
+Le Conseil d'Etat peut constituer un syndicat et nommer les membres du
+comité.
+Art. 46
+Remaniement parcellaire de gré à gré
+1
+Les tâches d’exécution d’un remaniement parcellaire de gré à gré incombent
+à un expert désigné par les propriétaires, avec l’accord du département.
+2
+La convention définitive et le plan de mutation, signés par tous les propriétaires et approuvés par le département, tiennent lieu de pièces justificatives
+pour la réquisition d'inscription au registre foncier.
+Art. 47
+Ancien état
+1
+Les opérations de l'ancien état s'effectuent sur la base des données cadastrales existantes et, si nécessaire, des données du registre foncier.
+2
+S'il n'existe pas de mensuration officielle, il y a lieu de vérifier l'état des documents cadastraux.
+3
+Les revendications relatives à l’état de propriétés ou aux limites des parcelles
+sont à régler selon les procédures civiles ordinaires.
+Art. 48
+Estimation du sol
+1
+L'estimation des sols est effectuée en tenant compte de la nature et de la valeur agricole des terres.
+2
+La valeur des parcelles en zone à bâtir est déterminée à la valeur vénale et en
+zone forestière conformément aux normes forestières.
+3
+Les bâtiments, arbres fruitiers ou d’ornement, sources et autres cultures sp éciales sont à estimer séparément.
+Art. 49
+Prétentions
+1
+L'ensemble des valeurs des immeubles d'un chapitre constitue la prétention
+brute du propriétaire à l’ancien état.
+2
+Une déduction pour les travaux collectifs est opérée sur les prétentions brutes
+de l’ancien état. Cette déduction s'opère soit sur les surfaces, soit sur les valeurs.
+3
+La valeur des immeubles d'un chapitre après déduction du pourcentage pour
+les travaux collectifs constitue la prétention nette du propriétaire à l’ancien
+état.
+Art. 50
+Acquisition des terrains nécessaires à l'entreprise
+Les terrains nécessaires à la réalisation de l'entreprise peuvent être notamment
+acquis:
+
+910.100
+- 13 a) par voie d'élimination des prétentions;
+b) par déduction sans indemnisation sur les propriétés comprises dans l'entreprise, sous forme d'un pourcentage des prétentions brutes ou des surfaces;
+c) par acquisition de gré à gré par le syndicat;
+d) par déduction complémentaire ordonnée par la commune ou le Conseil
+d'Etat pour des oeuvres d'intérêt public ou de protection; cette déduction
+complémentaire est indemnisée au syndicat à la valeur vénale.
+Art. 51
+Cancellation du registre foncier
+1
+Le projet de la nouvelle répartition se base sur l'état de propriété une fois
+l'ancien état approuvé. A partir de cette approbation, la cancellation est introduite au registre foncier. Dès sa publication, aucune modification de droit et
+de fait ne peut être effectuée, sauf autorisation sp éciale délivrée par le Département, avec l’accord du comité du syndicat.
+2
+Le comité annonce 30 jours à l'avance par insertion au bulletin officiel le
+début de la cancellation du registre foncier. Cette mesure prend fin à la
+répartition définitive des parcelles.
+3
+Des transferts de propriété intervenus après cette date ne peuvent pas obliger
+la commission d'exécution à revoir les principes de répartition du nouvel état.
+4
+Le cas de réalisation forcée est réservé.
+Art. 52
+Elaboration du nouvel état
+1
+La commission d'exécution, en collaboration avec le bureau technique, tient
+compte dans la mesure du possible des principes suivants lors de l'élaboration
+du nouvel état:
+a) la possibilité doit être donnée au propriétaire d'émettre ses voeux quant à la
+nouvelle répartition;
+b) en considérant les conditions locales, le regroupement des parcelles doit
+être le plus intense possible;
+c) autant que possible, les nouvelles parcelles doivent présenter une forme
+régulière et disposer d'un accès;
+d) chaque propriétaire doit, autant que possible, recevoir en échange des
+fonds cédés, des terrains de même nature et de même valeur; à titre exceptionnel, si l'opération ne permet pas d'attribuer à un propriétaire l'équivalent des parcelles qu'il cède, les différences en plus ou en moins seront
+compensées en argent, à sa charge ou à son profit;
+e) les servitudes seront abolies ou adaptées à la nouvelle situation;
+f) il doit être tenu compte des besoins des collectivités publiques;
+g) toutes les prétentions n'atteignant pas le 20 pour cent de la prétention
+moyenne peuvent être éliminées, à l'exception des immeubles de nature
+jardins et vergers attenant aux maisons d'habitations ou consistant en terrains à bâtir;
+h) les copropriétés et les propriétés en main communes doivent, dans toute la
+mesure du possible, être dissoutes par actes authentiques exonérés des
+droits de timbre et d’enregistrement. Les parts respectives sont reportées au
+chapitre des différents ayant droit.
+
+910.100
+- 14 2
+
+Les surfaces acquises par le syndicat et non utilisées pour les ouvrages collectifs constituent les masses. Elles comprennent notamment les terrains dont
+les propriétaires font acte de déréliction.
+Art. 53
+Approbation et prise de possession du nouvel état
+1
+Après piquetage des parcelles, le département propose au Conseil d'Etat l'approbation totale ou partielle ainsi que la prise de possession du nouvel état.
+2
+Le Conseil d'Etat approuve la nouvelle répartition en totalité ou en partie, s'il
+est possible de le faire sans préjudice pour les parties dont les recours sont
+encore pendants.
+3
+Le nouvel état entre en force par la décision d’approbation du Conseil d’Etat.
+4
+L’approbation du nouvel état radie la cancellation du registre foncier.
+Art. 54
+Modification de droits
+Avec l’approbation du nouvel état, les modifications de droit prévues par la
+loi entrent en force.
+Art. 55
+Valeurs passagères
+Les valeurs passagères (arbres, pylônes, guérites, etc.) des parcelles ainsi que
+les infrastructures existantes récupérables qui, au nouvel état, sont attribuées à
+un nouveau propriétaire, font seules l'objet d'une taxation.
+Art. 56
+Soulte
+La soulte est constituée de:
+a) la différence entre la prétention nette ancien état et la prétention nouvel
+état;
+b) la différence entre valeurs passagères cédées à l'ancien état et reçues au
+nouvel état.
+Art. 57
+Vente des masses
+1
+Les parcelles qui restent au syndicat après l'entrée en force du nouvel état
+sont vendues en première enchère interne aux membres du syndicat.
+2
+Les propriétaires des masses participent aux frais de l'entreprise.
+Art. 58
+Abornement
+Les opérations géométriques liées aux remaniements doivent être effectuées
+de manière à pouvoir être utilisées pour la mensuration cadastrale subséquente
+et pour l'établissement du registre foncier.
+Art. 59
+Tableau des soultes
+1
+Après liquidation des recours à l'encontre du nouvel état, le tableau des soultes est établi.
+2
+Lors du transfert de propriété avant l'enquête publique des soultes, celles-ci
+seront à charge ou au bénéfice de l'ancien propriétaire.
+
+910.100
+- 15 Art. 60
+Transfert de propriété
+1
+Après liquidation des recours à l'encontre du nouvel état, de l'abornement et
+du plan des servitudes, le département requiert du registre foncier l'inscription
+du nouvel état parcellaire et des servitudes.
+2
+A cette fin, les documents suivants seront remis au registre foncier et aux
+administrations communales intéressées:
+a) les plans du nouvel état;
+b) le tableau corrélatif entre l’ancien et le nouvel état;
+c) les plans et registres des servitudes.
+3
+Ces documents servent de base aux modifications à apporter au cadastre et
+aux registres publics.
+4
+Les instances compétentes procèdent gratuitement aux modifications, inscriptions et notifications nécessaires.
+Art. 61
+Droits de gage immobilier
+Le transfert des hypothèques, le rachat facultatif des droits de gage par le
+débiteur et le paiement d'indemnités ou de compensations pour les immeubles
+grevés de droits de gage ont lieu conformément aux dispositions des articles
+802 à 804 du code civil.
+Art. 62
+Enquêtes publiques
+1
+Au fur et à mesure de l'avancement des travaux, le comité met à l'enquête
+publique pendant 30 jours chaque phase du projet à réaliser et les documents y
+relatifs, notamment:
+a) l'ancien état;
+b) les projets d'exécution;
+c) les taxes des diverses parcelles et cultures;
+d) le tableau des prétentions ancien état ainsi que le tableau des éliminations
+éventuelles;
+e) les contributions intercalaires;
+f) le nouvel état, au plan des servitudes et au tableau des prétentions nouvel
+état;
+g) le tableau des soultes;
+h) l'abornement du nouvel état;
+i) le projet de répartition des frais;
+j) le décompte final et à la répartition des frais à charge des intéressés.
+2
+Le comité peut, avec l'accord du département, prévoir d'autres mises à l'enquête publique.
+3
+La commission d'exécution est l'autorité compétente pour liquider les réclamations déposées à l'encontre:
+a) de l'ancien état;
+b) des taxes des diverses parcelles et cultures;
+c) du tableau des prétentions ancien état ainsi que du tableau des éliminations
+éventuelles;
+d) du nouvel état, des servitudes et du tableau des prétentions nouvel état;
+e) du tableau des soultes;
+
+910.100
+- 16 f) de l'abornement du nouvel état;
+g) du projet de répartition des frais.
+
+Section 5: Restitution des subventions
+Art. 63
+Débiteur de la créance en restitution
+Si, en cas d’aliénation d’un immeuble amélioré à l’aide de contributions publiques, l’acte de vente ne mentionne pas expressément le débiteur de la
+somme à rembourser et qu’il ne peut pas être clairement déterminé au regard
+des articles 87 à 92 LcADR, ce dernier est le propriétaire de l’immeuble au
+moment où le remboursement est exigé.
+
+Titre 4:
+Bail à ferme agricole
 Chapitre 1: Droit de préaffermage des descendants du bailleur
-Art. 21
+Art. 64
 Principes
 1
 Lorsqu'une entreprise agricole est affermée, les descendants du propriétaire
@@ -275,7 +835,7 @@ Le droit de préaffermage devient caduc lorsque:
 a) l'affermage aux descendants est objectivement intolérable pour le bailleur;
 b) le bailleur afferme l'exploitation à un autre descendant;
 c) le bail à ferme est reconduit ou prolongé.
-Art. 22
+Art. 65
 Exercice
 1
 Si le bailleur entend affermer son entreprise, il doit tout d'abord faire une
@@ -286,7 +846,7 @@ le bailleur par écrit, dans les 30 jours à compter de la réception de l'offre
 3
 Si aucun des titulaires dûment informés n'a déposé de requête en temps utile,
 le bailleur est libre d'affermer l'entreprise à un tiers.
-Art. 23
+Art. 66
 Reconnaissance
 1
 Le droit de préaffermage est réputé admis si le bailleur ne le conteste pas aux
@@ -297,61 +857,56 @@ La contestation doit être écrite et motivée.
 3
 Si plusieurs descendants ont exercé leur droit, le bailleur décide avec lequel
 d'entre eux il entend conclure le contrat de bail à ferme agricole.
-Art. 241
-Abrogé.
-
-Contestation
-
-Art. 25
+Art. 67
 Suites de droit
 1
 Si le juge constate qu'un descendant a un droit sur l'entreprise affermée, la
 tierce personne qui est entrée en jouissance de la chose affermée doit remettre
 l'entreprise à l'ayant droit au prochain terme de printemps ou d'automne, sous
 réserve du respect du délai de résiliation de six mois.
-2
+
+910.100
+- 17 2
+
 Le bailleur répond du dommage causé à la tierce personne par la reprise de
 l'entreprise par le descendant.
 
-Chapitre 2: Préaffermage d'alpages
-Art. 26
-Principe
+Chapitre 2: Préaffermage d’alpages
+Art. 68
+Principes
 1
-Un droit de préaffermage sur les pâturages de montagne voisins en faveur
-des paysans de ces régions est institué.
+Il est institué un droit de préaffermage sur les pâturages d’alpage et les bâtiments d’alpage voisins en faveur des exploitations agricoles de ces régions.
 2
-Le droit de préaffermage est limité aux paysans de ces régions:
-
-910.100
--7a) qui entendent placer sur le pâturage de montagne leur propre bétail;
-b) qui gèrent une entreprise agricole sise sur le territoire de la commune où se
-trouve le pâturage de montagne ou dans une commune voisine.
+Le droit de préaffermage est limité aux exploitations agricoles de ces régions:
+a) qui entendent placer sur le pâturage d’alpage leur propre bétail;
+b) qui gèrent une exploitation d'au moins 0,75 UMOS sise sur le territoire de
+la commune où se trouve le pâturage d‘alpage ou dans une commune voisine.
 3
-Le droit de préaffermage est sans effet lorsque:
+Le droit de préaffermage ne peut pas être exercé lorsque:
 a) le bailleur afferme à un autre titulaire du droit de préaffermage;
-b) le bail porte sur un alpage en même temps que l'affermage d'une entreprise
-agricole;
+b) le bail porte sur un alpage en même temps que l'affermage d'une exploitation agricole;
 c) le bailleur afferme en tout moins de cinq droits de jouissance sur un même
 alpage;
 d) le bail à ferme est reconduit ou prolongé;
 e) l'affermage est objectivement intolérable pour le bailleur.
-Art. 27
+Art. 69
 Publication
-L'affermage des pâturages de montagne doit faire l'objet d'une publication aux
-frais du bailleur, au Bulletin officiel du canton du Valais et au pilier public de
-la commune de situation de l'alpage, avec indication des conditions d'affermage, jusqu'au 31 janvier de l'année d'entrée en jouissance.
-Art. 28
+L'affermage des pâturages d’alpage et des bâtiments d’alpage doit faire l'objet
+d'une publication aux frais du bailleur, au Bulletin officiel du canton du Valais
+et au pilier public de la commune de situation de l'alpage, avec indication des
+conditions d'affermage, jusqu'au 31 janvier de l'année d'entrée en jouissance.
+Art. 70
 Exercice
 1
 Quiconque entend exercer le droit de préaffermage en informe le bailleur par
 écrit dans les 30 jours qui suivent la publication de l'offre d'affermage.
 2
 Si plusieurs ayants droit au préaffermage se portent preneurs, le bailleur décide avec lequel d'entre eux il entend conclure le contrat de bail à ferme agricole.
-Art. 29
+Art. 71
 Communication
-Le bailleur communique par écrit aux ayants droit écartés, dans les 10 jours
+Le bailleur communique par écrit aux ayants droit écartés, dans les dix jours
 après la conclusion du contrat, le nom du cocontractant.
-Art. 30
+Art. 72
 Contestation
 1
 Si le bailleur décline l'offre d'un ayant droit au préaffermage ou que l'ayant
@@ -359,10 +914,13 @@ droit et le bailleur ne parviennent pas à s'entendre sur les modalités du bail
 ferme, l'ayant droit au préaffermage peut intenter une action auprès du juge
 instructeur au domicile du bailleur afin que ce dernier constate son droit ou
 qu'il fixe les modalités du contrat de bail à ferme.
-2
+
+910.100
+- 18 2
+
 Le droit qu'a l'ayant droit au préaffermage évincé d'intenter une action devient caduc à l'échéance d'un délai de 30 jours à compter de la communication
 écrite par le bailleur de la conclusion du contrat de bail à ferme.
-Art. 31
+Art. 73
 Suites de droit
 1
 Si le juge constate qu'une personne évincée a un droit sur la chose affermée,
@@ -371,26 +929,27 @@ sous réserve du respect du délai de résiliation de six mois.
 2
 Le bailleur répond des dommages causés à la tierce personne par la conclusion du nouveau contrat de bail à ferme avec l'ayant droit au préaffermage.
 
-910.100
--8-
+Chapitre 3: Contributions d'estivage et fermage licite des alpages
+Art. 74
+Part revenant au propriétaire
+Dans le cas des exploitations d'estivage qui ne sont pas gérées par les propriétaires eux-mêmes, mais se trouvent en fermage licite, une partie des contributions d'estivage est versée aux propriétaires, mais à concurrence de 25 pour
+cent au plus, s'ils prennent à leur charge les frais d'entretien du bien-fonds et
+procèdent aux améliorations nécessaires des alpages.
 
-Chapitre 3: Autorité compétente
-Art. 32
+Chapitre 4: Autorités compétentes
+Art. 75
 Autorité de décision
-Le département est compétent pour:
-a) approuver les accords prévoyant une durée initiale du bail inférieure à neuf
-ans pour les entreprises agricoles et inférieure à six ans pour les immeubles
-agricoles et les reconductions d'une durée inférieure à six ans;
-b) autoriser la distraction d'un immeuble ou de parties d'immeubles d'une
+Le Département est compétent pour:
+a) autoriser la distraction d'un immeuble ou de parties d'immeubles d'une
 entreprise agricole en vue de leur affermage;
-c) traiter les oppositions contre l'affermage complémentaire et contre l'affermage d'un immeuble très éloigné du centre de l'entreprise du fermier;
-d) approuver le fermage d'une entreprise et traiter les oppositions contre le
-fermage convenu pour un immeuble;
-e) prendre des décisions en constatation relatives à la réduction de la durée du
+b) traiter les oppositions contre l'affermage complémentaire et contre l'affermage d'un immeuble très éloigné du centre de l'entreprise du fermier;
+c) approuver le fermage d'une entreprise et traiter les oppositions contre
+le fermage convenu pour un immeuble;
+d) prendre des décisions en constatation relatives à la réduction de la durée du
 bail, l'affermage par parcelles, l'affermage complémentaire ou au montant
 du fermage.
-Art. 33
-Autorité d'opposition
+Art. 76
+Autorité d’opposition
 La CVA a la faculté de former opposition au sens de la législation fédérale sur
 le bail à ferme agricole auprès du département contre:
 a) l'affermage complémentaire d'une entreprise agricole ou d'une parcelle, si
@@ -398,42 +957,35 @@ les immeubles que le fermier exploite déjà offrent à une famille paysanne
 les moyens d'existence particulièrement bons;
 b) l'affermage d'un immeuble très éloigné du centre de l'entreprise des fermiers;
 c) le montant du fermage.
-Art. 341
-Abrogé.
-
-Litiges
-
-Art. 35
-Abrogation des dispositions
-Le décret du 26 septembre 1986 concernant l'application provisoire de la loi
-fédérale sur le bail à ferme agricole du 4 octobre 1985 est abrogé.
-Art. 36
-Entrée en vigueur
-1
-Les articles 21 à 35 sont soumis à approbation du Conseil fédéral.
-2
-La présente ordonnance sera publiée au Bulletin officiel et entre en vigueur
-au 1er janvier 1997.
-Ainsi adopté en Conseil d'Etat, à Sion, le 2 octobre 1996.
-Le président du Conseil d'Etat: Serge Sierro
-Le chancelier d'Etat: Henri v. Roten
-Approuvé en séance du Grand Conseil, le 12 novembre 1996.
 
 910.100
--9Intitulé et modifications
+- 19 -
 
-Publication
-
-O sur les dispositions générales de la loi sur
-l'agricultu re du 2 octobre 1996
-RO/VS 1996, 297
-1
-Code de procédure civile du 24 mars 1998: a.:
-art. 24, 34
-RO/VS 1998, 85
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
-
-Entrée en
-vigueur
-1.1.1997
-1.1.1999
+Titre 5: Dispositions finales
+Art. 77
+Dispositions abrogatoires
+Sont abrogés:
+a) l’ordonnance sur les dispositions générales de la loi sur l’agriculture du 2
+octobre 1996;
+b) l’ordonnance sur les structures agricoles du 2 octobre 1996;
+c) le règlement de base fixant le mode de calcul de la subvention différentielle du 3 mai 1978;
+d) le règlement fixant le mode de calcul de la subvention différentielle pour
+les travaux d’améliorations foncières 5 mars 1997;
+e) le règlement concernant l’examen de capacité dans la profession
+d’agriculteur pour les élèves ayant suivi l’ECA de Châteauneuf du 18 mai
+1983;
+f) le règlement concernant l’apprentissage et l’examen de fin d’apprentissage
+pour agriculteurs à l’école d’agriculture de Viège du 7 décembre 1994;
+g) le règlement concernant l’examen d’apprentissage en viticulture du 18 mai
+1983;
+h) l’ordonnance sur la production agricole du 2 octobre 1996;
+i) le règlement relatif à l’organisation de la Centrale cantonale des blés 17
+mars 1939;
+j) l’ordonnance concernant l’assurance contre les accidents professionnels et
+la prévention des accidents dans l’agriculture du 2 décembre 1955.
+Art. 78
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er juillet 2007.
+Ainsi décidé en Conseil d'Etat à Sion, le 20 juin 2007.
+Le président du Conseil d’Etat: Jean-Jacques Rey-Bellet
+Le chancelier d’Etat: Henri v. Roten
