@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.130"
 title: "Dekret über die Löhne des kantonalen Personals"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3008/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/3011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/954"
 format: "pdf"
 ---
@@ -193,10 +193,14 @@ d) die Lohnentwicklung im Lehrbereich und in der Wirtschaft;
 e) die Entwicklung des Indexes der Konsumentenpreise.
 § 11 2)
 1
-Die durch den Grossen Rat gemäss § 13 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 11.
-Januar 2005 3) beschlossene durchschnittliche prozentuale Veränderung
-der Löhne wird durch den Regierungsrat in einen generellen und
-individuellen Anteil aufgeteilt. Sie wird auf der Basis der Summe der
+Die durch den Grossen Rat gemäss § 13 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom
+11. Januar
+2005 3)
+beschlossene
+durchschnittliche
+prozentuale
+Veränderung der Löhne wird durch den Regierungsrat in einen generellen
+und individuellen Anteil aufgeteilt. Sie wird auf der Basis der Summe der
 Positions- und Grundlöhne sowie der Leistungs- und Erfahrungsanteile
 gerechnet. Dabei sind die Löhne gemäss §§ 5 ff. und diejenigen gemäss §
 22 in der durchschnittlichen Lohnentwicklung auf die Dauer gleich zu
@@ -204,8 +208,8 @@ gerechnet. Dabei sind die Löhne gemäss §§ 5 ff. und diejenigen gemäss §
 1) Fassung
 
 gemäss Dekret über die Löhne der Lehrpersonen (Lohndekret
-Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
-2004 S. 209).
+Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 209).
 2) Fassung gemäss § 33 Abs. 4 des Dekrets über die Rechnungslegung und
 Vermögensverwaltung (DRV) vom 11. Januar 2005, in Kraft seit 1. August
 2005 (AGS 2005 S. 244).
@@ -256,11 +260,11 @@ Berufsgruppen oder für einzelne Mitarbeiterinnen und Mitarbeiter eine
 3) Fassung
 
 gemäss Dekret über die Löhne der Lehrpersonen (Lohndekret
-Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
-2004 S. 209).
+Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 209).
 4) Aufgehoben durch Dekret über die Löhne der Lehrpersonen (Lohndekret
-Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
-2004 S. 209).
+Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 209).
 
 5
 
@@ -313,9 +317,10 @@ Taggeldversicherungen, sind dem Kanton abzutreten.
 Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet,
 kann der Anspruch gekürzt werden.
 
-1) Fassung gemäss Dekret vom 20. März 2001, in Kraft seit 1. April 2001 (AGS
+1) Fassung
 
-2001 S. 77).
+gemäss Dekret vom 20. März 2001, in Kraft seit 1. April 2001
+(AGS 2001 S. 77).
 
 6
 
@@ -396,7 +401,7 @@ Leistungsanteils ein fester Grundlohn ausbezahlt:
 a) die vom Volk oder vom Grossen Rat gewählten Richterinnen und
 Richter;
 b) Chefärztinnen und Chefärzte sowie Leitende Ärztinnen und Ärzte;
-c) 2)
+c) … 2)
 d) Personen mit einem fest vereinbarten Beschäftigungsgrad von weniger als 20 % der Jahresarbeitszeit;
 e) weitere in Anhang II aufgeführte Personalgruppen, bei denen auf
 Grund der besonderen Natur der Arbeitsverhältnisse oder der Tätigkeitsbereiche eine Leistungsbeurteilung nicht sinnvoll ist.
@@ -422,10 +427,10 @@ Stellungnahme einzuholen.
 
 1) Fassung gemäss Ziffer 3 des Dekrets über die Anpassungen der kantonalen
 
-Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
-Januar 2007 (AGS 2006 S. 248).
-2) Aufgehoben durch Dekret vom 20. März 2001, in Kraft seit 1. April 2001 (AGS
-2001 S. 77).
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit
+1. Januar 2007 (AGS 2006 S. 248).
+2) Aufgehoben durch Dekret vom 20. März 2001, in Kraft seit 1. April 2001
+(AGS 2001 S. 77).
 
 8
 
@@ -809,26 +814,16 @@ Fr.
 
 14
 
-Lohndekret
-
-165.130
-
-15
-
 165.130
 
 Lohndekret
 
 Anhang II 1)
-
-Personalgruppen
-nach § 22 Abs. 1
-
-Grundlöhne
-
 Ziff. 1
 1
-Die Mitarbeiterinnen und Mitarbeiter, die den besonderen Personalgruppen nach § 22 Abs. 1 angehören, erhalten einen Grundlohn.
+Die Mitarbeiterinnen und Mitarbeiter, die den besonderen Personal- Personalgruppen
+nach § 22 Abs. 1
+gruppen nach § 22 Abs. 1 angehören, erhalten einen Grundlohn.
 2
 Die nachfolgenden Personalgruppen fallen unter § 22 Abs. 1 lit. e:
 a) Staatsanwältinnen bzw. Staatsanwälte, Jugendanwältinnen bzw.
@@ -843,6 +838,8 @@ Ziff. 2
 Die Grundlöhne betragen:
 
 1
+
+Grundlöhne
 
 § 22 Abs. 1 lit. a und b Lohndekret
 
@@ -867,8 +864,8 @@ Lohnstufenplanes in Anhang I
 und unter Berücksichtigung des
 Alters fest.
 
-Der Regierungsrat reiht die Funktionen dieser Mitarbeiterinnen und Mitarbeiter nach § 5 Abs. 1–4 in den Lohnstufenplan ein.
 2
+Der Regierungsrat reiht die Funktionen dieser Mitarbeiterinnen und Mitarbeiter nach § 5 Abs. 1–4 in den Lohnstufenplan ein.
 
 1) Eingefügt durch Dekret vom 29. August 2000, in Kraft seit 1. Oktober 2000
 
@@ -877,41 +874,33 @@ Der Regierungsrat reiht die Funktionen dieser Mitarbeiterinnen und Mitarbeiter n
 
 2001 S. 77).
 
-16
+15
+
+165.130
 
 Lohndekret
+
+Anfangslohn
 
 Ziff. 3
 Bei der Festlegung des Anfangslohnes gilt § 8 analog.
 
-165.130
-
-Anfangslohn
-
-17
-
-165.130
+16
 
 Lohndekret
 
+165.130
+
 Anhang III 1)
 Überführungsregelungen
-
-Festlegung der
-individuellen
-Löhne per
-1. April 2001
-
-Differenzzahlungen bei
-Personen mit
-Leistungslohn
-
 Ziff. 1
 1
+Festlegung der
 Die bisherigen Besoldungen werden per 1. April 2001 überführt.
+individuellen
 2
-Der Regierungsrat regelt das Verfahren der Überführung, den Inhalt der
-Lohnverfügungen und bezeichnet die für deren Erlass zuständigen Stellen.
+Der Regierungsrat regelt das Verfahren der Überführung, den Inhalt der Löhne per
+Lohnverfügungen und bezeichnet die für deren Erlass zuständigen Stellen. 1. April 2001
 3
 Die als Grundlage für die Festlegung der individuellen Löhne dienende
 Bruttobesoldung setzt sich zusammen aus der bisherigen Grundbesoldung
@@ -920,8 +909,11 @@ der Teuerungszulage gemäss dem Dekret über das Dienstverhältnis und
 die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November
 1971 2).
 Ziff. 2
-Ist bei einer Mitarbeiterin oder einem Mitarbeiter die bisherige Bruttobesoldung gemäss Ziffer 1 am 31. März 2001 nominal kleiner als das für
-ihre bzw. seine Funktion entsprechende Minimum der Lohnstufe, erfolgt
+1
+Ist bei einer Mitarbeiterin oder einem Mitarbeiter die bisherige Brutto- Differenzbei
+besoldung gemäss Ziffer 1 am 31. März 2001 nominal kleiner als das für zahlungen
+Personen mit
+ihre bzw. seine Funktion entsprechende Minimum der Lohnstufe, erfolgt Leistungslohn
 für die Differenz folgende gestaffelte Erhöhung der bisherigen Bruttobesoldung:
 a) per 1.4.2001 wird der Bruttolohn um 50 % der Differenz erhöht;
 b) per 1.1.2002 wird der Bruttolohn um weitere 50 % der Differenz
@@ -934,34 +926,41 @@ a) per 1.4.2001 wird der Bruttolohn um 20 % der Differenz gesenkt;
 b) per 1.1.2002 wird der Bruttolohn um weitere 35 % der Differenz
 gesenkt;
 c) per 1.1.2003 wird der Bruttolohn um die restlichen 45 % der Differenz gesenkt.
-1
 
 1) Eingefügt durch Dekret vom 29. August 2000, in Kraft seit 1. Oktober 2000
 
 (AGS 2000 S. 189).
 2) SAR 161.110
 
-18
-
-Lohndekret
+17
 
 165.130
 
-bis
+Lohndekret
+
+Anfangslöhne
+zwischen 1. April
+und 31. Dezember 2001
 
 Ziff. 2 1)
-Die zwischen dem 1. April und dem 31. Dezember 2001 festzulegenden Anfangslöhne
-1. April
-Anfangslöhne dürfen die Bruttolöhne der Mitarbeiterinnen und Mitarbei- zwischen
-und 31. Dezemter gemäss Ziff. 2 Abs. 1, die eine vergleichbare Stelle besetzen, nicht ber 2001
+Die zwischen dem 1. April und dem 31. Dezember 2001 festzulegenden
+Anfangslöhne dürfen die Bruttolöhne der Mitarbeiterinnen und Mitarbeiter gemäss Ziff. 2 Abs. 1, die eine vergleichbare Stelle besetzen, nicht
 übersteigen.
-Ziff. 3
-Ist bei einer Mitarbeiterin oder einem Mitarbeiter die bisherige Brutto- Differenzbei
-besoldung gemäss Ziffer 1 am 31. März 2001 nominal kleiner als der für zahlungen
+
+bis
+
+Differenzzahlungen bei
 Personalgruppen
-ihre bzw. seine Funktion entsprechende Grundlohn, erfolgt für die Diffe- mit festem
+mit festem
 Grundlohn
-renz folgende gestaffelte Erhöhung der bisherigen Bruttobesoldung:
+
+Wahrung des
+Besitzstandes
+a) allgemein 2)
+
+Ziff. 3
+Ist bei einer Mitarbeiterin oder einem Mitarbeiter die bisherige Bruttobesoldung gemäss Ziffer 1 am 31. März 2001 nominal kleiner als der für
+ihre bzw. seine Funktion entsprechende Grundlohn, erfolgt für die Differenz folgende gestaffelte Erhöhung der bisherigen Bruttobesoldung:
 a) per 1.4.2001 wird der Bruttolohn um 50 % der Differenz erhöht;
 b) per 1.1.2002 wird der Bruttolohn um weitere 50 % der Differenz
 erhöht.
@@ -977,8 +976,8 @@ c) per 1.1.2003 wird der Bruttolohn um die restlichen 45 % der Differenz gesenkt
 
 Ziff. 4
 1
-Bei Mitarbeiterinnen und Mitarbeitern, deren Bruttobesoldung gemäss Wahrung des
-Ziffer 1 am 31. März 2001 nominal höher ist als das für ihre Funktion Besitzstandes
+Bei Mitarbeiterinnen und Mitarbeitern, deren Bruttobesoldung gemäss
+Ziffer 1 am 31. März 2001 nominal höher ist als das für ihre Funktion
 entsprechende Maximum der Lohnstufe oder nominal höher ist als der
 Grundlohn zuzüglich 20 % Erfahrungsanteil, wird eine nominelle Besitzstandsgarantie gewährt, wenn die Summe gebildet aus deren Lebensaltersund Dienstaltersjahren mindestens 60 ergibt.
 2
@@ -988,16 +987,18 @@ Lohnerhöhungen ausgenommen.
 3
 Eine Erhöhung des Beschäftigungsgrades führt zu keiner entsprechenden
 Erhöhung des Besitzstandsbetrages.
-
 1) Eingefügt durch Dekret vom 20. März 2001, in Kraft seit 1. April 2001 (AGS
 
 2001 S. 77).
+2) Fassung gemäss Dekret vom 20. März 2007, in Kraft seit 1. Juli 2007 (AGS
 
-19
+2007 S. 59).
 
-165.130
+18
 
 Lohndekret
+
+165.130
 
 Eine Herabsetzung des Beschäftigungsgrades führt zu einer anteilsmässigen Reduktion des Besitzstandsbetrages.
 5
@@ -1007,19 +1008,22 @@ entsprechende Funktion vorgesehenen Lohnstufe bzw. tiefer als der
 Grundlohn zuzüglich 20 % zu liegen kommen.
 4
 
-Erstmalige
-individuelle
-Lohnanpassungen
-
+Ziff. 4bis 1)
+Übernimmt der Kanton nach dem 1. April 2001 Personal von öffentlich- b) bei Übernahme
+von Personal
+rechtlichen oder privaten Organisationen, gilt Ziff. 4 sinngemäss.
+durch den Kanton
 Ziff. 5
-Individuelle Lohnanpassungen gemäss §§ 6 und 22 Abs. 2 erfolgen unter
-Berücksichtigung der ordentlichen Mitarbeiterbeurteilungen bzw.
+Individuelle Lohnanpassungen gemäss §§ 6 und 22 Abs. 2 erfolgen unter Erstmalige
+Berücksichtigung der ordentlichen Mitarbeiterbeurteilungen bzw. individuelle
+Lohnanpassungen
 Gesamtbeurteilungen auf den 1. Januar 2002.
-
-Soziale Härtefälle
-
 Ziff. 6
-Für besonders begründete soziale Härtefälle kann der Regierungsrat
+Für besonders begründete soziale Härtefälle kann der Regierungsrat Soziale Härtefälle
 ausnahmsweise individuelle Lösungen vereinbaren.
 
-20
+1) Eingefügt durch Dekret vom 20. März 2007, in Kraft seit 1. Juli 2007 (AGS
+
+2007 S. 59).
+
+19
