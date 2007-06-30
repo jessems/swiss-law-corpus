@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "370"
 title: "Gesetz über zivile Schutzmassnahmen"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/54296/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/54299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10207"
 format: "pdf"
 ---
@@ -59,10 +59,11 @@ und für den Kulturgüterschutz. Sie organisieren eine Katastrophenhilfe und ste
 bereit. Der Regierungsrat kann den Gemeinden dafür Fristen setzen.
 1
 
-Kommt eine Gemeinde ihren Verpflichtungen nicht nach, trifft der Regierungsrat auf Kosten der Gemeinde
-die notwendigen Massnahmen.
 2
 
+Kommt eine Gemeinde ihren Verpflichtungen nicht nach, trifft der Regierungsrat auf Kosten der Gemeinde
+
+die notwendigen Massnahmen.
 §4
 
 Zivilschutz und Feuerwehr
@@ -71,6 +72,7 @@ Zivilschutz und Feuerwehr sind im Kanton und in den Gemeinden zu koordinieren. D
 die Bereitstellung und den Einsatz der Mittel.
 
 II. Zivilschutz
+
 1. Schutzmassnahmen
 
 §5
@@ -120,12 +122,13 @@ verpflichtet sind oder davon befreit werden.
 Für die kantonalen Betriebe erlässt er besondere Vorschriften.
 
 §8
+1
 
 Spitäler
 
 Der Regierungsrat kann die Spitäler verpflichten, geschützte Operationsstellen und Pflegeräume nach
+
 Massgabe der sanitätsdienstlichen Bedürfnisse einzurichten.
-1
 
 2
 
@@ -178,9 +181,12 @@ Die Kosten der Vorbereitung, Durchführung und Auswertung von Grund- und Weiterb
 Vorgesetzte und Spezialisten, von Schulungskursen für höhere Funktionäre sowie die Schulung von hauptund nebenamtlichen Instruktoren trägt der Kanton.
 2
 
-Für freiwillige Instruktionsdienste ist die Bewilligung des Amtes für Militär und Zivilschutz 6 einzuholen,
-welches auch über die Kostentragung entscheidet.
 3
+
+6
+
+Für freiwillige Instruktionsdienste ist die Bewilligung der Dienststelle Militär, Zivilschutz und Justizvollzug
+einzuholen, welche auch über die Kostentragung entscheidet.
 
 § 13
 
@@ -188,9 +194,10 @@ Bau und Ausrüstung
 
 An die Kosten für die Erstellung und Ausrüstung von Anlagen der Schutzorganisationen, für geschützte
 Operationsstellen und Pflegeräume der Spitäler, für die Errichtung von Notspitälern, öffentlicher
+1
+
 Schutzräume sowie der Ausbildungszentren leistet der Kanton Beiträge. Diese betragen die Hälfte der nach
 Abzug des Bundesbeitrages verbleibenden Kosten.
-1
 
 Werden Anlagen des Zivilschutzes einem anderen Verwendungszweck zugeführt oder genügen sie durch
 bauliche Veränderungen den Mindestanforderungen nicht mehr, müssen die Kantonsbeiträge in dem Masse
@@ -252,7 +259,6 @@ und Kostentragung.
 Bundeshilfe
 
 Bundeshilfe ist über den Regierungsrat anzubegehren.
-
 § 19
 
 Kompetenz des Justiz- und Sicherheitsdepartementes
@@ -316,12 +322,13 @@ Sachverständiger
 Die Gemeinden, auf deren Gebiet sich Kulturgüter befinden, haben im Rahmen der Zivilschutzorganisation
 einen Sachverständigen für Kulturgüterschutz zu bestimmen.
 § 26
+1
 
 Kantonsbeiträge
 
 An die Kosten baulicher und nichtbaulicher Schutzmassnahmen leistet der Kanton einen Beitrag, soweit
+
 auch der Bund einen solchen leistet.
-1
 
 2
 
@@ -376,8 +383,8 @@ Aufhebung bisherigen Rechts
 
 Das Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz und über die baulichen Massnahmen im
 Zivilschutz vom 19. September 1967 9 sowie der Grossratsbeschluss über die Kostenbeiträge im Zivilschutz
-vom 26. Januar 1965 10 werden aufgehoben.
 
+vom 26. Januar 1965 10 werden aufgehoben.
 § 30
 
 Inkrafttreten
@@ -397,7 +404,9 @@ Der Staatsschreiber: Franz Schwegler
 4 GR 1986 1023
 5 Departementsbezeichnung in den §§ 9 und 19 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1.
 Juli 2003 (G 2003 89).
-6 Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+6 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Militär und Zivilschutz»
+durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
 7 SRL Nr. 740
 8 SR 520.1
 9 G XVII 284
