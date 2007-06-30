@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/54314/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/54324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -126,7 +126,7 @@ Führung des Finanzhaushaltes,
 b. Finanzaufsicht über die Gemeinden,
 c.
 
-rechtsetzende Vorarbeiten im Finanzausgleich,
+Finanzausgleich, 2a
 
 d. Erhebung von Steuern,
 e.
@@ -219,7 +219,7 @@ f. allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Depart
 sind,
 g.
 
-Durchführung des Finanzausgleichs,
+Gemeindeförderung, 3a
 
 h. Organisation und Durchführung von Wahlen und Abstimmungen,
 i.
@@ -348,17 +348,13 @@ c.
 Finanzdepartement
 1. Departementssekretariat
 administrativ zugeordnet: Informatikgesamtverantwortlicher oder -verantwortliche
-2. Personalamt
-3. Finanzverwaltung; Leitung: Finanzverwalter oder -verwalterin
-4. Amt für Finanzdienstleistungen
-5. Organisations- und Informatikdienste
-6. Amt für Statistik; Leitung: Kantonsstatistiker oder -statistikerin
+2. Dienststelle Finanzen
+3. Dienststelle Personal
+4. Dienststelle Immobilien
+5. Dienststelle Steuern
+6. Dienststelle Informatik und Dienste
 
-7. Kantonale Steuerverwaltung
-8. Amt für Hochbauten und Immobilien; Leitung: Kantonsbaumeister oder
--baumeisterin 9
-9. Lehrmittelverlag, Drucksachen- und Materialzentrale
-Ziffer 10 9
+7. Dienststelle Statistik 9
 
 d. Gesundheits- und Sozialdepartement
 1. Departementssekretariat
@@ -384,11 +380,11 @@ Leitung Ärztliche Dienste: Chefärzte und Chefärztinnen
 Leitung Pflegedienst: Leiter oder Leiterin Pflegedienst
 Leitung Betriebswirtschaft und Infrastruktur: Leiter oder Leiterin Betriebswirtschaft und
 Infrastruktur
-
 Leitung Personal- und Stabsdienste: Leiter oder Leiterin Personal- und Stabsdienste 10a
 11. Luzerner Höhenklinik Montana
 Leitung Gesamtklinik: Klinikleitung mit Klinikdirektor oder -direktorin
 Leitung ärztlicher Dienst: Chefarzt oder -ärztin
+
 Leitung Pflegedienst: Leiter oder Leiterin Pflegedienst
 Leitung Verwaltung: Verwaltungsdirektor oder -direktorin
 12. Kantonales Sozialamt
@@ -405,10 +401,8 @@ Datenschutzbeauftragte
 5. Kantonspolizei; Leitung: Polizeikommandant oder -kommandantin
 6. Amt für Migration
 7. Strassenverkehrsamt
-8. Amt für Militär und Zivilschutz
-9. Vollzugs- und Bewährungsdienste 11
-10. Haft- und Untersuchungsgefängnis Grosshof; Leitung: Direktor oder Direktorin 11
-11. Strafanstalt Wauwilermoos; Leitung: Direktor oder Direktorin 11
+8. Dienststelle Militär, Zivilschutz und Justizvollzug 11
+Ziffern 9–11 11
 
 Dienstaufsicht:
 Ziffer 12 12
@@ -416,11 +410,12 @@ Ziffer 12 12
 14. Schlichtungsbehörde für Miete und Pacht
 15. Staatsanwaltschaft
 unterstellt:
+
+f.
+
 –
 
 Amtsstatthalterämter
-
-f.
 
 –
 
@@ -455,20 +450,22 @@ Staatsschreiber: Viktor Baumeler
 * G 2003 127
 1 SRL Nr. 20
 2 SRL Nr. 20
+2a Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 3 Gemäss Änderung vom 21. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 637), wurde ein neuer Unterabsatz f eingefügt. Die
 bisherigen Unterabsätze f–l wurden neu zu den Unterabsätzen g–m.
+3a Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 4 Fassung gemäss Änderung der Verordnung über die Stiftungsaufsicht vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005
 404).
 5 Gemäss Änderung vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76), wurde Unterabsatz a neu gefasst.
 6 Aufgehoben durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 562).
 7 Aufgehoben durch Änderung vom 9. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 389).
 8 Aufgehoben durch Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 484).
-9 Gemäss Änderung vom 23. September 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde Ziffer 8 neu gefasst und Ziffer 10
-aufgehoben.
+9 Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 9a Fassung gemäss Änderung vom 17. Februar 2006, in Kraft seit dem 1. Januar 2006 (G 2006 37).
 10 Fassung gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456).
 10a Fassung gemäss Änderung der Spitalverordnung vom 24. Januar 2006, in Kraft seit dem 1. April 2006 (G 2006 25).
-11 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 558).
+11 Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11
+wurden aufgehoben.
 12 Aufgehoben durch Änderung der Verordnung über die Stiftungsaufsicht vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G
 2005 404).
 13 Gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde Unterabsatz e neu gefasst.
@@ -510,6 +507,8 @@ Spitalverordnung, 24. 1. 06
 Änderung
 Änderung
 17. 2. 06
+Änderung
+16. 3. 07
 
 6.
 7.
@@ -518,6 +517,7 @@ Spitalverordnung, 24. 1. 06
 10.
 11.
 12.
+13.
 
 Datum
 
@@ -591,11 +591,15 @@ geändert
 geändert
 
 —
+—
 
 G 2006 37
+G 2007 33
 
 §8
+§§ 4, 6, 8
 
+geändert
 geändert
 
 1
