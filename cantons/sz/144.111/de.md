@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.111"
 title: "Vollzugsverordnung zur Verordnung über den Finanzhaushalt"
 lang: "de"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/81800/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/81802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf-layout"
 ---
@@ -68,7 +68,7 @@ beschliesst:
 - a) bei den Mobilien und Investitionsbeiträgen 25 Prozent;
 - b) bei den übrigen Sachgütern 10 Prozent.
 
-<sup>2</sup> Die Abschreibungen der Darlehen und Beteiligungen des Verwaltungsvermögens richten sich nach § 12, diejenigen der Vorräte nach § 11 Abs. 1 Buchstabe e.
+<sup>2</sup> Die Abschreibungen der Darlehen und Beteiligungen des Verwaltungsvermögens richten sich nach § 12, diejenigen der Vorräte nach § 11 Abs. 1 Bst. e.
 
 ###### § 4 Interne Zinsen
 
@@ -94,7 +94,7 @@ Der Zinssatz auf Verpflichtungen und Vorschüssen der Spezialfinanzierungen und 
 
 ###### § 6 Investitionen
 
-<sup>1</sup> Investitionen bis Fr. 100000.- im Einzelfall werden der Laufenden Rechnung, darüberliegende der Investitionsrechnung belastet.
+<sup>1</sup> Investitionen bis Fr. 100 000.- im Einzelfall werden der Laufenden Rechnung, darüberliegende der Investitionsrechnung belastet.
 
 <sup>2</sup> Vorbehalten bleiben besondere Regelungen für Anstalten, die interkantonal geführt werden.
 
@@ -159,11 +159,19 @@ Die Anlagen des Finanzvermögens umfassen die festverzinslichen Wertpapiere, Dar
 
 <sup>1</sup> Das Finanzvermögen wird wie folgt bewertet:
 
-- a) flüssige Mittel und Guthaben: Nominalwert;
+- a) flüssige Mittel und Guthaben:
+
+Nominalwert;
+
 - b) festverzinsliche Wertpapiere, Schuldbuchforderungen, Darlehen und Hypotheken: Nominalwert; bei Gefährdung der Kapitalrückzahlung ist die Bewertung dem Risiko anzupassen;
 - c) Aktien und Anteilscheine: Jahresschlusskurs der Börse; Titel ohne Handel werden zum Ertragswert bei einem Zinsfuss von 5 Prozent kapitalisiert; zur Vermeidung ständiger oder übermässiger Bewertungsschwankungen kann die Finanzverwaltung die Bewertung abweichend vom Jahresschlusskurs festsetzen;
-- d) Liegenschaften: Anschaffungswert;
-- e) Vorräte: Anschaffungswert.
+- d) Liegenschaften:
+
+Anschaffungswert;
+
+- e) Vorräte:
+
+Anschaffungswert.
 
 <sup>2</sup> Allfällige Wertberichtigungen sind über die Laufende Rechnung zu verbuchen.
 
@@ -235,18 +243,18 @@ Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan u
 
 <sup>3</sup> Das Finanzdepartement bringt der Staatswirtschaftskommission Ausgaben zur Kenntnis, welche die Voranschlagskredite übersteigen, für die aber beim Kantonsrat keine Nachkredite eingeholt werden müssen.
 
-###### § 24 Ausgabenkompetenzen
+###### § 24[^3] Ausgabenkompetenzen
 
 <sup>1</sup> Über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite entscheiden:
 
 - a) der Regierungsrat: Beschlüsse des Regierungsrates bleiben vorbehalten für:
   - - Verträge, die den Erwerb von Grundstücken, die Miete und Pacht zum Gegenstand haben;
-  - - die Vergebung von Arbeiten und Lieferungen über Fr. 20 000.-;
-  - - die Vergebung von Projektaufträgen, Gutachten und Studien über 20 000.-;
+  - - die Vergebung von Arbeiten und Lieferungen über Fr. 50 000.–
+  - - die Vergebung von Projektaufträgen, Gutachten und Studien über Fr. 50 000.–;
   - - die Zusicherung von Investitionsbeiträgen;
-  - - Ehrenkosten über Fr. 1000.-;
+  - - Ehrenkosten über Fr. 5 000.–;
   - - Verpflichtungen, Zusicherungen und Ausgaben, die in der Gesetzgebung ausdrücklich dem Regierungsrat vorbehalten sind.
-- b) die Departemente: Die Departemente verfügen über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite, soweit sie nicht dem Regierungsrat vorbehalten sind. Für die Vergebung von Arbeiten und Lieferungen sowie von Projektaufträgen, Gutachten und Studien über Fr. 2000.- müssen von den Departementsvorstehern entsprechende Aufträge erteilt werden.
+- b) die Departemente: Die Departemente verfügen über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite, soweit sie nicht dem Regierungsrat vorbehalten sind. Für die Vergebung von Arbeiten und Lieferungen sowie von Projektaufträgen, Gutachten und Studien über Fr. 10 000.– müssen von den Departementsvorstehern entsprechende Aufträge erteilt werden. Die Departementsvorsteher können sich die Auftragserteilung auch für Vergebungen mit niedrigerem Auftragswert vorbehalten.
 - c) die Gerichte: Die Gerichte verfügen selbständig über die bewilligten Voranschlags- und Nachkredite.
 
 <sup>2</sup> Der Regierungsrat kann über die Ausgabenkompetenzen der Departemente zusätzliche Weisungen erlassen und insbesondere die Mitwirkung des Finanzdepartements regeln.
@@ -307,14 +315,16 @@ Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan u
 
 ###### § 31 Aufhebung bisherigen Rechts
 
-Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den Finanzhaushalt des Kantons Schwyz vom 19. November 1973[^3] wird aufgehoben.
+Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den Finanzhaushalt des Kantons Schwyz vom 19. November 1973[^4] wird aufgehoben.
 
 ###### § 32
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.
+<sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.[^5]
 
-[^1]: GS 17-633.
+[^1]: GS 17-633 mit Änderung vom 12. Juni 2007 (GS 21-130)
 [^2]: SRSZ 144.110.
-[^3]: GS 16-364, 16-857.
+[^3]: Abs. 1 Bst. a und b in der Fassung vom 12. Juni 2007.
+[^4]: GS 16-364, 16-857.
+[^5]: Änderung vom 12. Juni 2007 ist am 1. Juli 2007 (Abl 2007 1090) in Kraft getreten.
