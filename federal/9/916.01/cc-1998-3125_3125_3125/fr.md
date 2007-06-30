@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070601-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er juin 2007)
+du 7 décembre 1998 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -438,8 +438,7 @@ qualité marchande.
 2 On ne peut faire valoir une prestation en faveur de la production suisse que si les
 
 produits agricoles sont pris en charge directement du producteur et lui sont payés.
-Les exceptions à la prise en charge directe du producteur sont réglées dans les
-ordonnances spécifiques par produit.
+Les exceptions à la prise en charge directe du producteur sont réglées dans les ordonnances spécifiques par produit.
 3 Les exigences de qualité sont supposées remplies lorsque les produits agricoles
 
 correspondent aux critères de qualité des maisons ou des organisations chargées, par
@@ -564,11 +563,14 @@ Trafic touristique
 1 Dans le trafic touristique, les importations destinées à l’usage personnel de pro-
 
 duits agricoles faisant l’objet d’un contingent tarifaire peuvent être :
+a.
 
 28
 29
 30
 31
+
+exclues du PGI selon l’annexe 5; et
 
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
 (RO 2000 384).
@@ -582,18 +584,15 @@ en vigueur depuis le 1er mai 2007 (RS 631.01).
 9
 
 916.01
-a.
 
 Agriculture
-
-exclues du PGI selon l’annexe 5; et
 
 b.32 admises au TC, selon annexe 6, sans être imputées au contingent, aux taux
 forfaitaires prévus selon l’annexe 1 de l’ordonnance du Département fédéral
 des finances du 4 avril 2007 sur les douanes33.
-2 L’art. 66 de l’ordonnance du 1er novembre 2006 sur les douanes34 ne s’applique
-pas aux quantités passibles de droits selon le taux hors contingent tarifaire.
+2 L’art. 66 de l’ordonnance du 1er novembre 2006 sur les douanes34 ne s’applique pas
 
+aux quantités passibles de droits selon le taux hors contingent tarifaire.
 Art. 2735
 
 Modification des annexes
@@ -736,7 +735,7 @@ Annexe 142
 (art. 5)
 
 Liste des droits de douane applicables lors de l’importation
-de produits agricoles, de même que des exceptions au régime
+de produits agricoles de même que des exceptions au régime
 de l’autorisation
 1. Organisation de marché: animaux de l’espèce chevaline
 Numéro du
@@ -774,10 +773,11 @@ modification du tarif des douanes annexé à la loi sur le tarif des douanes ain
 d’autres actes législatifs en relation avec l’accord du 26 oct. 2004 entre la Suisse et la CE
 sur les produits agricoles transformés (RO 2005 503), le ch. II al. 1 de l’O
 du 23 nov. 2005 (RO 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889),
-le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du
-28 juin 2006 (RO 2006 2995), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327),
-le ch. I des O du DFE du 22 mai 2007 (RO 2007 2345) et de l'OFAG du 22 mai 2007
-(RO 2007 2419).
+le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O
+du 28 juin 2006 (RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006, en vigueur depuis le
+1er juillet 2007 (RO 2006 4845), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327),
+le ch. I des O du DFE du 22 mai 2007 (RO 2007 2345) et de l’OFAG du 25 juin 2007
+(RO 2007 3257).
 
 13
 
@@ -1904,8 +1904,8 @@ en caractères italiques gras
 
 Importations agricoles
 
-13. Organisations de marché: semences de céréales, aliments pour
-animaux et oléagineux
+13. Organisations de marché: semences de céréales,
+aliments pour animaux et oléagineux
 13.1 Droits de douane
 Numéro
 du tarif
@@ -1965,24 +1965,24 @@ Droit de
 douane
 [1]
 
-16.00
-15.00
-9.00 *
+12.00 *
+11.00 *
+7.00 *
 4.85
-9.00 *
+7.00 *
 0.35
-0.80 *
-8.00 *
+0.60 *
+6.00 *
 4.85
-8.00 *
+6.00 *
 0.35
-0.80 *
-9.00 *
+0.60 *
+7.00 *
 4.85
-9.00
-9.00
-7.00
-7.00
+5.00 *
+5.00 *
+4.00 *
+4.00 *
 3.35
 28.35
 28.35
@@ -1991,15 +1991,15 @@ douane
 0.95
 0.00
 45.90
-7.00
-14.00
-7.00
-0.35
+4.00 *
+11.00 *
+4.00 *
+0.25 *
 0.95
 28.35
-13.00
-13.00
-11.00
+10.00 *
+7.00 *
+7.00 *
 38.00
 38.00
 4.85
@@ -2010,9 +2010,9 @@ douane
 10.35
 10.35
 10.35
-42.85
+32.75 *
 10.35
-11.00 *
+10.00 *
 0.00
 2.00
 
@@ -2074,54 +2074,54 @@ Droit de
 douane
 [1]
 
-14.00
-9.00 *
-0.90 *
-9.00 *
+11.00 *
+6.00 *
+0.70 *
+7.00 *
 4.85
-8.00 *
+6.00 *
 1.25
-0.80 *
-8.00 *
+0.60 *
+6.00 *
 4.85
-8.00 *
+6.00 *
 0.35
+0.70 *
+16.00 *
 0.90 *
-19.00
-4.40
-3.15
-7.00
-14.00
-13.00
-13.00
-7.00
-5.00
-10.00
-0.00
-49.00
+0.65 *
+4.00 *
+10.00 *
 9.00 *
+9.00 *
+2.00 *
+4.00 *
+8.00 *
+0.00
+43.00 *
+6.00 *
 0.95
 3.35
-0.20
+0.10 *
 0.95
-16.00
-12.00
-0.40
-10.00
-19.00
-19.00
-14.00
-12.00
-19.00
-21.00
-19.00
-24.00
+12.00 *
+9.00 *
+0.30 *
+5.00 *
 15.00 *
-8.00
-24.00
-96.65
-23.00
-22.00
+14.00 *
+8.00 *
+8.00 *
+14.00 *
+17.00 *
+14.00 *
+21.00 *
+11.00 *
+6.00 *
+20.00 *
+90.80 *
+18.00 *
+19.00 *
 0.00
 0.00
 
@@ -2184,39 +2184,39 @@ douane
 [1]
 
 0.00
-9.00 *
+6.00 *
 1.25
-0.90 *
-8.00 *
+0.70 *
+6.00 *
 4.85
-8.00 *
+6.00 *
 1.25
-0.80 *
-8.00 *
+0.60 *
+6.00 *
 4.85
-8.00 *
+6.00 *
 0.35
-18.00
-12.00
-12.00
-14.00
-1.00
-1.30
-1.30
-0.70
-0.30
-1.50
+16.00 *
+8.00 *
+8.00 *
+10.00 *
+0.00 *
+0.90 *
+0.90 *
+0.20 *
+0.25 *
+1.20 *
 45.90
 0.85
-0.90 *
-8.00
-7.00
+0.60 *
+5.00 *
+4.00 *
 0.95
-3.00
-0.50
-1.20
-19.00
-12.00 *
+1.00 *
+0.35 *
+0.90 *
+14.00 *
+8.00 *
 4.85
 4.85
 10.35
@@ -2227,10 +2227,10 @@ douane
 10.35
 37.00
 10.35
-80.25
-31.00
-14.00
-19.00
+78.05 *
+27.00 *
+10.00 *
+16.00 *
 1.00
 3.00
 
@@ -2292,53 +2292,53 @@ Droit de
 douane
 [1]
 
-15.00
-9.00 *
-9.00 *
+11.00 *
+6.00 *
+7.00 *
 0.35
-0.80 *
-8.00 *
+0.60 *
+6.00 *
 4.85
-8.00 *
+6.00 *
 1.25
-0.80 *
-8.00 *
+0.60 *
+6.00 *
 4.85
-9.00 *
-16.00
-4.40
-3.15
-14.00
+7.00 *
+13.00 *
+0.90 *
+0.65 *
+10.00 *
 11.90
-46.00
-61.00
-56.50 *
-2.30
-48.00
+40.00 *
+55.00 *
+51.50 *
+1.85 *
+42.00 *
 0.00
-2.25 *
+1.50 *
 0.95
 3.35
 0.95
-12.00
-0.10
-62.00
+9.00 *
+0.05 *
+57.00 *
 0.95
-16.00
-16.00
-19.00
+11.00 *
+12.00 *
+14.00 *
+11.00 *
+11.00 *
+17.00 *
+8.00 *
 15.00 *
-14.00
-21.00
-14.00
-17.00
-19.00
-17.00
-18.00
-19.00
-74.10
-24.00
-16.00
+16.00 *
+15.00 *
+13.00 *
+16.00 *
+71.70 *
+20.00 *
+12.00 *
 0.00
 0.00
 10.35
@@ -2420,7 +2420,7 @@ douane
 5.00
 6.00
 18.90
-16.00
+13.00 *
 0.10
 62.65
 14.00
@@ -2449,25 +2449,25 @@ douane
 36.25
 18.00
 0.10
-8.00
-2.20
-16.00
-6.00
-6.00
-15.00
-19.00
-0.00
-31.00
-0.00
-19.00
-0.00
-0.00
-15.00
-0.00
-0.00
-0.00
-0.00
+6.00 *
+1.90 *
+14.00 *
+5.00 *
 3.00 *
+15.00
+15.00 *
+0.00
+15.00 *
+0.00
+15.00 *
+0.00
+0.00
+15.00
+0.00
+0.00
+34.00 *
+34.00 *
+0.00 *
 15.00
 0.00
 0.00
@@ -2539,7 +2539,7 @@ douane
 10.35
 10.35
 10.35
-6.00
+1.00 *
 0.10
 0.10
 0.10
@@ -2571,23 +2571,23 @@ douane
 0.10
 0.10
 12.00
-23.00
+20.00 *
 0.00
-9.00 *
+9.00
 0.00
 0.00
 0.00
-17.00
+15.00 *
 0.00
-41.00
+38.00 *
 0.00
 0.00
 15.00
 0.00
 16.00
-37.00
+34.00 *
 0.00
-0.00
+34.00 *
 9.00
 0.00
 0.00
@@ -2663,10 +2663,10 @@ douane
 0.10
 0.10
 51.70
-18.00
+14.00 *
 0.10
 83.95
-2.00
+0.00 *
 0.10
 53.60
 0.00
@@ -2675,7 +2675,7 @@ douane
 0.00
 0.10
 59.10
-3.00 *
+3.00
 0.10
 29.00
 14.00
@@ -2690,26 +2690,26 @@ douane
 5.00
 0.10
 72.80
-8.00
+2.00 *
 1.20
-8.00
-17.00
-4.00 *
+6.00 *
+14.00 *
+4.00
 15.00
 0.00
 0.00
-7.50
-41.00
-19.00
+0.00 *
+38.00 *
+18.00 *
 0.00
 26.00
 0.00
-27.00
+25.00 *
 0.00
 0.00
-37.00
-21.00
-16.00
+34.00 *
+34.00 *
+11.00 *
 0.00
 0.00
 0.00
@@ -2811,28 +2811,28 @@ douane
 0.10
 0.10
 65.55
-8.00
-22.00
-12.00
+2.00 *
+19.00 *
+10.00 *
 0.00
 9.00
 0.00
 15.00
 0.00
-12.00
+0.00 *
 9.00
 0.00
-8.00
+0.00 *
 2.00
-27.00
+25.00 *
 15.00
-16.00
-37.00
+15.00 *
+34.00 *
 0.00
 17.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 
 916.01
@@ -2860,15 +2860,15 @@ douane
 
 0.00
 0.00
-5.00 *
+5.00
 0.00
-10.00
-6.00 *
-16.00
-13.00
+7.00 *
+6.00
+13.00 *
+12.00 *
 0.00
 0.00
-17.00
+11.00 *
 
 Numéro
 du tarif
@@ -2889,17 +2889,17 @@ Droit de
 douane
 [1]
 
-17.00
-5.00 *
-5.00 *
-1.00 *
-1.00
-6.00 *
-2.00
+14.00 *
+5.00
+5.00
 0.00 *
-171.00 *
-22.00
-16.00
+1.00
+6.00
+2.00
+0.00
+170.00 *
+18.00 *
+2.00 *
 
 Numéro
 du tarif
@@ -2919,16 +2919,16 @@ douane
 2309.9082
 3809.1010
 
-27.00
-5.00 *
+23.00 *
+5.00
 0.00
-8.00 *
-5.00 *
-2.00 *
-7.00
-6.00
-11.00 *
-28.00
+8.00
+1.00 *
+0.00 *
+6.00 *
+4.00 *
+7.00 *
+24.00 *
 
 Numéro
 du tarif
@@ -2948,16 +2948,16 @@ Droit de
 douane
 [1]
 
-27.00
-9.00 *
-10.00 *
-5.00
-5.00 *
-9.00 *
-0.00
+24.00 *
+9.00
+8.00 *
+1.00 *
+2.00 *
+7.00 *
+3.00 *
+7.00 *
+7.00 *
 11.00 *
-11.00 *
-17.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
 
@@ -3132,13 +3132,13 @@ Texte complémentaire
 26
 
 1.00
-26.30
-26.30
-26.30
-26.30
-26.30
-26.30
-26.30
+23.30
+23.30
+23.30
+23.30
+23.30
+23.30
+23.30
 148.00
 148.00
 148.00
@@ -3817,9 +3817,7 @@ Annexe 243
 (art. 6)
 
 Prix-seuils par groupe de produits
-Numéro du tarif
-
-Désignation de la marchandise
+Numéro du tarif44 Désignation de la marchandise
 
 Prix-seuils
 Fr. par 100 kg
@@ -3832,30 +3830,30 @@ suivantes
 Pois, entiers, non transformés,
 pour l’alimentation des animaux
 
-46.00
+43.00
 
 1003.0010
 
 Orge, pour le semis
 
-92.00
+87.00
 
 1003.0070
 
-Orge, pour l’alimentation des
-animaux
+Orge pour l’alimentation
+des animaux
 
-43.00
+40.00
 
 1201.0010
 
 Fèves de soja, pour l’alimentation
-59.00
 des animaux
-Farine et agglomérés sous forme de
-37.00
-pellets de luzerne, pour l’alimentation
-des animaux
+Farine et agglomérés sous forme
+de pellets de luzerne, pour
+l’alimentation des animaux
+
+56.00
 
 0708.9010–0813.5092
 sans 0709.9091 et
@@ -3887,10 +3885,11 @@ ainsi que 1802.0010 et
 3505.1010
 
 43
+44
 
-Graisse de porc (y compris le
-saindoux), brute, pour l’alimentation
-des animaux
+Graisse de porc (y compris
+le saindoux), brute, pour
+l’alimentation des animaux
 Glucose, chimiquement pur,
 à l’état solide, pour l’alimentation
 des animaux
@@ -3898,41 +3897,43 @@ Levures mortes, pour l’alimentation
 des animaux
 Protéines de pommes de terre,
 pour l’alimentation des animaux
+Tourteaux (pression et extraction)
+de soja, pour l’alimentation
+des animaux
+Dextrine et autres amidons modifiés,
+pour l’alimentation des animaux
 
-71.00
-47.00
+35.00
 
-1702.3021–1702.9011 et
+67.00
+44.00
+
+1702.3021–9011 et
 1703.9091
 
-57.00
+54.00
 
-2102.1091–2102.2021
+2102.1091–2021
 
-73.00
+65.00
 
 0505.9011–0511.9919,
 2301.1011–2010,
 2303.1011–3010 et
 2309.9041
-2304.0010–2306.9021
+2304.0010–2306.9010
 
-Tourteaux (pression et extraction) de 50.00
-soja, pour l’alimentation des animaux
-Dextrine et autres amidons modifiés, 48.00
-pour l’alimentation des animaux
+47.00
+45.00
 
-1101.0012–1108.2020,
+1101.0051–1108.2020,
 1905.9021,
 2302.1010–5010,
-3505.1010, 3809.1010
+3505.1010–3809.1010
 
-Nouvelle teneur selon le ch. I 2 de l’O du 10 nov. 2004 (RO 2004 5473). Mise à jour
-selon le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif des douanes
-annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en relation avec
-l’accord du 26 octobre 2004 entre la Suisse et la CE sur les produits agricoles transformés
-(RO 2005 503), le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507) et le ch. II 11 de
-l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2995).
+Nouvelle teneur selon le ch. I al. 2 de l’O du 8 nov. 2006, en vigueur depuis le
+1er juillet 2007 (RO 2006 4845).
+RS 632.10 annexe
 
 33
 
@@ -3940,11 +3941,11 @@ l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2
 
 Agriculture
 
-Annexe 344
+Annexe 345
 (art. 7)
 
 Valeurs indicatives d’importation des aliments pour animaux
-Numéro du tarif
+N° du tarif46
 
 0505.
 0508.
@@ -3955,7 +3956,9 @@ Numéro du tarif
 0712.
 0713.
 
-44
+45
+46
+47
 
 34
 
@@ -3965,13 +3968,13 @@ Fr./100 kg
 
 Poudre de plumes
 
-70.00
+66.00
 
 0091
 
 Carapaces de crevettes
 
-55.00
+52.00
 
 9110
 9911
@@ -3981,27 +3984,27 @@ Petits poissons
 Farine de sang animal
 Autres
 
-68.00
-73.00
-66.00
+64.00
+69.00
+62.00
 
 9010
 
 Graines de guarées
 
-45.00
+42.00
 
 9091
 
 Maïs doux, frais ou réfrigéré
 
-45.00
+42.00
 
 9070
 
 Maïs doux, séché
 
-45.00
+42.00
 
 1011
 1091
@@ -4019,20 +4022,20 @@ Maïs doux, séché
 4091
 5012
 
-46.00a
-46.00
-46.00
-46.00
-45.00
-45.00
-45.00
-45.00
-45.00
-45.00
-45.00
-45.00
-45.00
-45.00
+43.0047
+43.00
+43.00
+43.00
+42.00
+42.00
+42.00
+42.00
+42.00
+42.00
+42.00
+42.00
+42.00
+42.00
 
 9011
 9091
@@ -4040,7 +4043,7 @@ Maïs doux, séché
 Pois en grains entiers
 Pois, travaillés
 Pois chiches en grains entiers
-Pois chiches, travaillés
+Poix chiches travaillés
 Haricots des espèces Vigna mungo en grains entiers
 Haricots des espèces Vigna mungo, travaillés
 Haricots «petits rouges» (haricots Adzuki) en grains entiers
@@ -4055,8 +4058,8 @@ Fèves (Vicia faba var. major) et féveroles (Vicia faba var.
 equina, Vicia faba) en grains entiers
 Fèves (Vicia faba var. major) et féveroles (Vicia faba var.
 equina, Vicia faba), travaillées
-Autres légumes à cosse en grains entiers
-Autres légumes à cosse, travaillés
+Autres légumineuses à cosse en grains entiers
+Autres légumineuses à cosse, travaillés
 
 1010
 2010
@@ -4064,11 +4067,11 @@ Autres légumes à cosse, travaillés
 
 Racines de manioc
 Patates douces
-Topinambours
+Topinambour
 
-44.00
-44.00
 41.00
+41.00
+38.00
 
 5091
 
@@ -4076,22 +4079,19 @@ Topinambours
 
 Désignation de la marchandise
 
-45.00
-45.00
-46.00
-46.00
+42.00
+42.00
+43.00
+43.00
 
-Etablie par le DFE (voir art. 20, al. 3 et 4 LAgr – RS 910.1). Nouvelle teneur selon le
-ch. I de l’O du DFE du 2 mai 2005 (RO 2005 2143). Mise à jour selon le ch. 5 de
-l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le tarif des douanes
-et d’autres actes législatifs en relation avec la suppression de la dénaturation de blé
-panifiable (RO 2006 867), le ch. I de l’O du DFE du 9 juin 2006 (RO 2006 2515) et le
-ch. II 11 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2995).
+Nouvelle teneur selon le ch. I de l’O du DFE du 16 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2335).
+RS 632.10 annexe
+Simultanément prix-seuils
 
 Importations agricoles
 
-Numéro du tarif
+N° du tarif
 
 0802.
 
@@ -4099,20 +4099,20 @@ Numéro du tarif
 
 Noisettes en coque
 Noisettes décortiquées
-Noix communes en coque
+Noix communes en coques
 Noix communes décortiquées
 
-63.00
-66.00
-63.00
-66.00
+59.00
+62.00
+59.00
+62.00
 
 4081
 4092
 5012
 
-42.00
-42.00
+39.00
+39.00
 
 5092
 
@@ -4131,7 +4131,7 @@ Autres, contenant des fruits des nos 0813.4081 à 0813.4099
 
 Coques et pellicules de café
 
-9.00
+8.00
 
 1011
 1060
@@ -4143,10 +4143,10 @@ Blé dur
 Semences de blé tendre
 Blé tendre
 
-107.00
-45.00
-107.00
-45.00
+101.00
+42.00
+101.00
+42.00
 
 0011
 0060
@@ -4154,8 +4154,8 @@ Blé tendre
 Semences de seigle
 Seigle
 
-217.00
-43.00
+205.00
+40.00
 
 0010
 0070
@@ -4163,8 +4163,8 @@ Seigle
 Semences d’orge
 Orge
 
-92.00a
-43.00a
+87.0048
+40.0049
 
 0010
 0040
@@ -4172,8 +4172,8 @@ Orge
 Semences d’avoine
 Avoine
 
-102.00
-39.00
+96.00
+36.00
 
 1000
 9030
@@ -4181,8 +4181,8 @@ Avoine
 Semences de maïs
 Maïs
 
-840.00
-45.00
+794.00
+42.00
 
 1020
 2020
@@ -4194,16 +4194,16 @@ Riz brun
 Riz poli
 Riz en brisures
 
+41.00
+42.00
 44.00
-45.00
-47.00
-47.00
+44.00
 
 0030
 
-Sorgo à grains
+Sorgho à grains
 
-43.00
+40.00
 
 1030
 2030
@@ -4218,16 +4218,13 @@ Alpiste
 Semences de triticale
 Triticale
 Autres céréales
-Farine de:
-froment (blé) de gonflement
-froment (blé) pour l’affouragement
 
-45.00
-40.00
-55.00
-97.00
-45.00
-45.00
+42.00
+37.00
+51.00
+92.00
+42.00
+42.00
 
 5081
 
@@ -4242,7 +4239,8 @@ froment (blé) pour l’affouragement
 1007.
 1008.
 
-1101.
+48
+49
 
 Fr./100 kg
 
@@ -4259,36 +4257,41 @@ Désignation de la marchandise
 
 916.01
 
-0051
-0059
+50.00
+50.00
+39.00
+50.00
 
-54.00
-54.00
-42.00
-54.00
-
-51.00
-48.00
+Simultanément prix-seuils
+Simultanément prix-seuils
 
 35
 
 916.01
 
-Agriculture
+N° du tarif
 
-Numéro du tarif
-
-Désignation de la marchandise
-
+1101.
 1102.
 
-Farine:
-de seigle de gonflement
-de seigle pour l’affouragement
-de maïs pour l’affouragement
-de triticale pour l’affouragement
-de riz pour l’affouragement
-d’autres céréales pour l’affouragement
+1103.
+
+47.00
+44.00
+
+1051
+1059
+2020
+9013
+9052
+9062
+
+Farine de seigle de gonflement
+Farine de seigle pour l’affouragement
+Farine de maïs pour l’affouragement
+Farine de triticale pour l’affouragement
+Farine de riz pour l’affouragement
+Farine d’autres céréales pour l’affouragement
 Gruaux et semoules:
 de blé dur
 de blé tendre
@@ -4306,7 +4309,7 @@ d’avoine
 de blé, seigle, méteil ou triticale
 d’orge
 d’autres céréales
-Autres grains travaillés (p. ex. mondés, perlés, coupés ou
+Grains travaillés autrement (p. ex. mondés, perlés, coupés ou
 concassés):
 d’avoine
 de maïs
@@ -4315,19 +4318,17 @@ de millet
 d’orge
 d’autres céréales
 Germes de céréales:
-pour la production d’huile
-provenant du froment (blé) (y compris l’épeautre), du seigle, du
-méteil ou du triticale
+pour production d’huile
+provenant de céréales panifiables
 d’autres céréales
 
-1103.
+45.00
+43.00
+44.00
+45.00
+47.00
+47.00
 
-1051
-1059
-2020
-9013
-9052
-9062
 1112
 1192
 1320
@@ -4335,69 +4336,74 @@ d’autres céréales
 1922
 1932
 1993
-2012
-2022
-2092
-
-1104.
 
 1220
 1912
 1922
 1993
+
+3070
+3081
+3093
+
+1106.
+
+1107.
+
+36
+
+Fr./100 kg
+
+Farine de froment (blé) de gonflement
+Farine de froment (blé) pour l’affouragement
+
 2230
 2320
 2912
 2923
 2933
 2993
-3070
-3081
-3093
 
 1105.
-1106.
 
-1107.
+Désignation de la marchandise
 
-1108.
+0051
+0059
 
-36
+2012
+2022
+2092
+1104.
+
+Agriculture
 
 1021
 2021
 
-Fr./100 kg
-
-49.00
+47.00
+47.00
+47.00
 46.00
+49.00
 48.00
 49.00
-51.00
-51.00
-51.00
-51.00
-51.00
-50.00
+47.00
+46.00
+49.00
+52.00
+47.00
+48.00
 53.00
 52.00
-53.00
-51.00
-50.00
-53.00
-56.00
-51.00
+47.00
+46.00
+42.00
+48.00
 52.00
-57.00
-56.00
-51.00
 50.00
-45.00
 52.00
-56.00
-54.00
-56.00
-54.00
+50.00
 
 1010
 2010
@@ -4406,15 +4412,15 @@ Fr./100 kg
 Farine, semoule et poudre de pommes de terre
 Flocons de pommes de terre
 Farines, semoule et poudre de:
-légumes à cosse secs du no 0713
+légumineuses à cosse secs du no 0713
 sagou, racines ou tubercules du no 0714
 farines et semoules de produits du chapitre 8
 
-48.00
-50.00
-50.00
-47.00
-60.00
+44.00
+46.00
+46.00
+44.00
+56.00
 
 1013
 1094
@@ -4426,49 +4432,55 @@ Malt non torréfié
 Malt torréfié, non concassé
 Malt torréfié
 
+41.00
+42.00
+43.00
 44.00
-45.00
-46.00
-47.00
-
-1120
-1220
-1320
-1420
-1912
-
-Amidon de froment (blé)
-Amidon de maïs
-Fécule de pommes de terre
-Fécule de manioc (cassave)
-Amidon de riz
-
-48.00
-48.00
-46.00
-46.00
-48.00
 
 Importations agricoles
 
-Numéro du tarif
+N° du tarif
+
+1108.
 
 1201.
 1202.
 1203.
 1204.
 
+Désignation de la marchandise
+
+Fr./100 kg
+
+1120
+1220
+1320
+1420
+1912
+1992
+2020
+
+Amidon de froment (blé)
+Amidon de maïs
+Fécule de pommes de terre
+Fécule de manioc (cassave)
+Amidon de riz
 Autres amidons
 Inuline
 
-48.00
-49.00
+44.00
+44.00
+42.00
+42.00
+44.00
+44.00
+45.00
 
 0010
 
 Fèves de soja en grains entiers
 
-59.00a
+56.0050
 
 1010
 2010
@@ -4476,26 +4488,25 @@ Fèves de soja en grains entiers
 Arachides en coques
 Arachides décortiquées
 
-59.00
-61.00
+56.00
+57.00
 
 0010
 
 Coprah
 
-57.00
+54.00
 
 0010
 
-57.00
-51.00
-51.00
+54.00
 
 9010
 9040
 
 Graines de lin
-Graines de navette ou de colza à faible teneur en acide érucique:
+Graines de navette ou de colza à faible teneur en acide
+érucique:
 graines de navette
 graines de colza
 Autres:
@@ -4508,49 +4519,49 @@ graines de colza
 Graines de tournesol avec enveloppes
 Graines de tournesol décortiquées
 
-48.00
-54.00
+45.00
+51.00
 
 2010
 4010
 5010
 9111
-9911
 9921
 9931
 9941
 9951
+9991
 
 Graines de coton
 Graines de sésame
 Semences de moutarde
 Graines d’oeillette
-Autres, à l’exception des faînes
 Graines de karité
 Noix et amandes de palmiste
 Graines de ricin
 Graines de carthame
+Autres, à l’exception des faînes
 
-57.00
-57.00
-55.00
-55.00
-61.00
-55.00
+54.00
+54.00
 52.00
-59.00
-48.00
+52.00
+52.00
+49.00
+56.00
+45.00
+57.00
 
 1010
 9010
 
-Farine de fèves de soja
+Farines de fèves de soja
 Autres farines de graines et de fruits oléagineux, à l’exception
 de la farine de moutarde
 
-61.00
+57.00
 
-1110
+1010
 2911
 9911
 9991
@@ -4560,76 +4571,44 @@ Vesces et lupins
 Graines de tamarin
 Autres
 
-30.00
-52.00
-52.00
-53.00
-
-2010
-9110
-9911
-9922
-9991
-
-Farines d’algues
-Betteraves à sucre
-Racines de chicorée, séchée
-Caroubes
-Autres produits de plantes comme farine de lupin et tourteaux
-de lupin
-
 28.00
-40.00
-39.00
-36.00
-47.00
+49.00
+49.00
+50.00
 
-0091
-0099
-
-Pailles, non travaillées
-Pailles, travaillées
-
-12.00
-16.00
-
+1205.
 1010
 1040
 
+1206.
 1207.
 
 1208.
 
 1209.
 
-1212.
-
-1213.
-
-Fr./100 kg
-
-1992
-2020
-
-1205.
-
-1206.
-
-Désignation de la marchandise
+50
 
 916.01
 
-51.00
-51.00
+48.00
+48.00
+48.00
+48.00
 
-61.00
+57.00
+
+Simultanément prix-seuils
 
 37
 
 916.01
 
-Numéro du tarif
+N° du tarif
 
+1212.
+
+1213.
 1214.
 
 1404.
@@ -4644,28 +4623,49 @@ Numéro du tarif
 
 1506.
 
-1509.
-1510.
-
 38
 
 Fr./100 kg
 
-37.00a
-30.00
+Farines d’algues
+Betteraves à sucre
+Racines de chicorée
+Caroubes
+Autres produits de plantes comme farine de lupin et tourteaux
+de lupin
+
+26.00
+38.00
+37.00
+34.00
+44.00
+
+0091
+0099
+
+Pailles, non travaillées
+Pailles, travaillées
+
+11.00
+15.00
+
+1010
+9011
+9019
 
 Farines de luzerne
-Foin
-Farines d’herbe, choux et betteraves fourragères
-(MS=90 %), etc.
+Foin (grandes balles)
+Farines d’herbe, choux et betteraves fourragères (MS=90 %), etc.
 
-38.00
+35.0051
+27.00
+36.00
 
 9010
 
 Noyaux de dattes et brisures de guarée
 
-41.00
+38.00
 
 0012
 0013
@@ -4677,29 +4677,29 @@ Autres (raffinées)
 Graisses de volailles brutes
 Autres (raffinées)
 
-71.00a
-90.00
-71.00
-90.00
+66.0052
+84.00
+66.00
+84.00
 
 0011
 0012
 0019
 
-Graisses de boeuf, de mouton ou de chèvre, ni fondues,
-ni autrement extraites
-Graisses brutes de boeuf, de mouton ou de chèvre
+Graisses de bœuf, de mouton ou de chèvre, ni fondues ni
+autrement extraites
+Graisses brutes de bœuf, de mouton ou de chèvre
 Autres (raffinées)
 
-44.00
-71.00
-90.00
+41.00
+66.00
+84.00
 
 0010
 
 Stéarine et huile solaires, huile de suif (raffinées)
 
-90.00
+84.00
 
 1091
 2010
@@ -4709,18 +4709,19 @@ Huiles de foies de poissons
 Graisses et huiles de poissons
 Graisses et huiles de mammifères marins
 
-71.00
-71.00
-71.00
+66.00
+66.00
+66.00
 
 0011
 0091
 
 Graisse de suint brute
-Autres substances grasses dérivées de graisse de suint,
+Autres substances grasses dérivées de graisses de suint,
 y compris la lanoline (raffinées)
 
-71.00
+66.00
+84.00
 
 0011
 
@@ -4729,17 +4730,24 @@ extraites
 Autres graisses et huiles animales brutes
 Autres (raffinées)
 
+41.00
+66.00
+84.00
+
 1010
 9011
 9091
 
-1508.
+51
+52
 
 Désignation de la marchandise
 
-1010
-9011
-9019
+2010
+9110
+9911
+9922
+9991
 
 0012
 0019
@@ -4747,34 +4755,35 @@ Désignation de la marchandise
 
 Agriculture
 
-1010
-9011
-
 Huile de soja brute
 Fractions d’huile de soja ayant un point de fusion situé
 au-dessus de celui de l’huile de soja (partiellement hydratées/
 fractionnées)
 Autres (raffinées)
 
-90.00
-44.00
-71.00
-90.00
-71.00
-112.00
-90.00
+Simultanément prix-seuils
+Simultanément prix-seuils
 
+66.00
+104.00
+84.00
+
+Importations agricoles
+
+N° du tarif
+
+1508.
+
+1509.
+1510.
+1511.
+
+1010
+9011
 9091
 
-Huile d’arachide
-Fractions d’huile d’arachide ayant un point de fusion situé
-au-dessus de celui de l’huile d’arachide (partiellement
-hydratées/ fractionnées)
-Autres (raffinées)
-
-71.00
-112.00
-90.00
+104.00
+84.00
 
 1010
 9010
@@ -4782,26 +4791,25 @@ Autres (raffinées)
 Huile d’olive brute
 Autres (raffinées)
 
-71.00
-90.00
+66.00
+84.00
 
 0010
 
 Autres huiles d’olives, mélanges
 
-71.00
-
-Importations agricoles
-
-Numéro du tarif
-
-1511.
+66.00
 
 1010
 9011
-9091
 
-1512.
+Huile de palme brute
+Fractions d’huile de palme ayant un point de fusion situé
+au-dessus de celui de l’huile de palme (fractionnées)
+Autres (raffinées)
+
+66.00
+95.00
 
 1110
 1911
@@ -4813,28 +4821,6 @@ Numéro du tarif
 
 1110
 1911
-
-1516.
-1517.
-
-1518.
-
-Huile de tournesol ou de carthame brute
-Fractions ayant un point de fusion situé au-dessus de celui de
-l’huile de tournesol ou de carthame (partiellement hydratées/
-fractionnées)
-Huile raffinée de tournesol ou de carthame
-Huile de coton brute
-Huile de coton raffinée
-
-71.00
-102.00
-90.00
-71.00
-112.00
-90.00
-71.00
-90.00
 
 9110
 9910
@@ -4851,86 +4837,57 @@ Huile de coton raffinée
 9091
 
 Huile de lin brute
-Huile de lin (partiellement hydratées/fractionnées)
+Huile de lin (partiellement hydratée/fractionnée)
 Huile de maïs, brute
-Huile de maïs (partiellement hydratées/fractionnées)
-Huile de ricin (partiellement hydratées/fractionnées)
+Huile de maïs (partiellement hydratée/fractionnée)
+Huile de ricin (partiellement hydratée/fractionnée)
 Huile de sésame, brute
-Huile de sésame (partiellement hydratées/fractionnées)
+Huile de sésame (partiellement hydratée/fractionnée)
 Huile de germes de céréales
-Huile de jojoba et ses fraction
-Huile de tung (partiellement hydratées/fractionnées)
+Huile de jojoba et ses fractions
+Huile de tung (partiellement hydratée/fractionnée)
 Autres (partiellement hydratées/fractionnées)
-
-71.00
-112.00
-71.00
-112.00
-112.00
-71.00
-112.00
-71.00
-112.00
-112.00
-112.00
-
-1010
-2010
-
-Graisses et huiles animales, hydrogénées
-Graisses et huiles végétales, hydrogénées
-
-110.00
-110.00
-
-1010
-9010
-
-Margarine (raffinée)
-Autres graisses et huiles animales ou végétales alimentaires
-(raffinées)
-
-90.00
-
-0011
-0081
-0093
-
-Mélanges d’huiles végétales non alimentaires
-Huile de soja, époxidée (raffinée)
-Autres mélanges de graisses et huiles animales ou végétales non
-alimentaires
 
 2991
 
 1515.
 
-Huile de palme brute
-Fractions d’huile de palme ayant un point de fusion situé
-au-dessus de celui de l’huile de palme (fractionnées)
-Autres (raffinées)
-
-Fr./100 kg
-
+Huile de tournesol ou de carthame brutes
+Fractions ayant un point de fusion situé au-dessus de celui
+de l’huile de tournesol (partiellement hydratées/fractionnées)
+Huiles raffinée de tournesol ou de carthame
+Huile de coton brute
+Huile de coton raffinée
 Huile de coco brute
-Fractions ayant un point de fusion situé au-dessus de celui de
-l’huile de coco (fractionnées)
+Fractions ayant un point de fusion situé au-dessus de celui
+de l’huile de coco (fractionnées)
 Autres (raffinées)
-Huile de palmiste ou de babassu brute
-Autres ayant un point de fusion situé au-dessus de celui de
-l’huile de palmiste ou de babassu (fractionnées)
+Huiles de palmiste ou de babassu brute
+Autres huiles ayant un point de fusion situé au-dessus de celui
+de l’huile de palmiste ou de babassu (fractionnées)
 Autres (raffinées)
-Huiles de navette ou de colza à faible teneur en acide érucique:
-huile de colza, de navette ou de moutarde brute
-autres (partiellement hydratées/fractionnées)
+Huiles à faible teneur en acide érucique:
+huile de navette ou de colza brute
+huile de navette ou de colza (partiellement hydratées/
+fractionnées)
 Autres:
-huiles de navette, colza ou de moutarde brutes
-huiles de navette, colza ou de moutarde raffinées
+huile de navette, de colza ou de moutarde brute
+huile de navette, de colza ou de moutarde raffinée
 
 1991
 2110
 2911
 1514.
+
+Fr./100 kg
+
+Huile d’arachide
+Fractions d’huile d’arachide ayant un point de fusion situé
+au-dessus de celui de l’huile d’arachide (partiellement hydratées/fractionnées)
+Autres (raffinées)
+
+9091
+1512.
 
 Désignation de la marchandise
 
@@ -4939,27 +4896,46 @@ Désignation de la marchandise
 1110
 1910
 
-71.00
-102.00
-90.00
-71.00
-102.00
-90.00
-71.00
-112.00
-71.00
-90.00
+66.00
 
-90.00
-71.00
-90.00
-71.00
+84.00
+66.00
+104.00
+84.00
+66.00
+84.00
+66.00
+95.00
+84.00
+66.00
+95.00
+84.00
+66.00
+104.00
+66.00
+84.00
+66.00
+104.00
+66.00
+104.00
+104.00
+66.00
+104.00
+66.00
+104.00
+104.00
+104.00
 
 39
 
 916.01
 
-Numéro du tarif
+N° du tarif
+
+1516.
+1517.
+
+1518.
 
 1702.
 
@@ -4975,13 +4951,40 @@ Numéro du tarif
 
 2303.
 
-2304.
-2305.
-2306.
+40
 
 Désignation de la marchandise
 
 Fr./100 kg
+
+1010
+2010
+
+Graisses et huiles animales, hydrogénées
+Graisses et huiles végétales, hydrogénées
+
+102.00
+102.00
+
+1010
+9010
+
+Margarine (raffinée)
+Autres graisses et huiles animales ou végétales alimentaires
+(raffinées)
+
+84.00
+
+0011
+0081
+0093
+
+Mélanges d’huiles végétales non alimentaires
+Huile de soja, époxidée (raffinée)
+Autres mélanges de graisses et huiles animales ou végétales
+non alimentaires
+
+66.00
 
 3021
 3033
@@ -4995,29 +4998,29 @@ Glucose, à l’état solide
 Sirop de fructose
 Sucre inverti, à l’état solide
 
-47.00a
-47.00
-47.00
-33.00
-47.00
+44.0053
+44.00
+44.00
+31.00
+44.00
 
 9091
 
 Mélasse
 
-28.00
+26.00
 
 0010
 
 Déchets de cacao (coques)
 
-18.00
+17.00
 
 9021
 
 Chapelure
 
-48.00
+45.00
 
 1091
 2011
@@ -5027,15 +5030,15 @@ Levures vivantes
 Levures mortes
 Autres micro-organismes morts
 
-55.00
-57.00a
-61.00
+52.00
+54.0054
+57.00
 
 3011
 
 Farine de moutarde
 
-56.00
+53.00
 
 1011
 1019
@@ -5045,9 +5048,9 @@ Cretons
 Farines de viandes 60 %
 Farines de hareng 72 %
 
-66.00
-57.00
-69.00
+62.00
+54.00
+65.00
 
 1010
 3020
@@ -5055,112 +5058,94 @@ Farines de hareng 72 %
 4091
 5010
 
-Sons de maïs
-Sons de blé
+Son de maïs
+Son de blé
 Résidus de riz
 Autres sons de céréales
 Résidus de la mouture de légumineuses
 
-34.00
-34.00
-38.00
-34.00
-34.00
+32.00
+32.00
+36.00
+32.00
+32.00
 
 1011
 1012
 
-73.00a
-
-1018
-2010
-3010
-
 Protéine de pommes de terre
-Résidus de l’extraction de l’amidon et résidus similaires dont la
-teneur en protéine, calculée par rapport à la matière sèche,
+Résidus de l’extraction de l’amidon et résidus similaires dont
+la teneur en protéine, calculée par rapport à la matière sèche,
 ne dépasse pas 30 % en poids
 Autres
 Pulpes de betteraves
 Drêches à l’état sec
 
-43.00
-61.00
-39.00
+65.0055
+
+1018
+2010
+3010
+53
+54
+55
+
+Agriculture
+
+Simultanément prix-seuils
+Simultanément prix-seuils
+Simultanément prix-seuils
+
+84.00
+66.00
+84.00
+
+41.00
+57.00
+37.00
 38.00
 
-0010
+Importations agricoles
 
-Tourteaux (pression et extraction) de soja (47 %)
+N° du tarif
 
-50.00a
+2304.
+2305.
+2306.
+
+Tourteau (pression et extraction) de soja (44 %)
+
+47.0056
 
 0010
 
 Tourteaux (pression et extraction) d’arachide
 
-51.00
+48.00
 
 1010
 2010
 3010
 
-Tourteaux (pression et extraction) de coton
-Tourteaux (pression et extraction) de lin
-Tourteaux (pression et extraction) de tournesol
-Tourteaux de navette ou de colza à faible teneur en acide
-érucique:
-tourteaux (pression et extraction) de colza et de navette
-Autres:
-tourteaux (pression et extraction) de colza et de navette
-Tourteaux (pression et extraction) de noix de coco ou de coprah
-Tourteaux (pression et extraction) de noix de palmiste ou de
-graines de palmiste
-
-42.00
-43.00
-38.00
-
-4110
-4910
-5010
-6010
-
-40
-
-Agriculture
-
-36.00
-36.00
-35.00
-35.00
-
-Importations agricoles
-
-Numéro du tarif
-
-2308.
-
-2309.
-
-3505.
-3809.
-3823.
-
-Désignation de la marchandise
-
-916.01
-
-Fr./100 kg
+39.00
+40.00
+33.00
 
 9011
 9021
 
-Tourteaux (pression et extraction) de germes de maïs
+Tourteaux (pression et extraction) de coton
+Tourteaux (pression et extraction) de lin
+Tourteaux (pression et extraction) de tournesol
+Tourteaux à faible teneur en acide érucique:
+Tourteaux (pression et extraction) de colza ou de navette
+Autres:
+tourteaux (pression et extraction) de colza ou de navette
+tourteaux (pression et extraction) de noix de coco ou de coprah
+tourteaux (pression et extraction) de noix de palmiste ou de
+graines de palmiste
+tourteaux de germes de maïs
 Autres
-
-45.00
-45.00
 
 0020
 0030
@@ -5174,29 +5159,17 @@ Résidus de l’extraction de café ou de camomille
 Produits de plantes de maïs
 Autres
 
-24.00
-34.00
-28.00
-39.00
-33.00
+23.00
+32.00
+27.00
+37.00
+31.00
 
-9011
 9041
-9081
-9082
 
-86.00
-65.00
-281.00
-
-9089
-
-Aliments pour animaux, mélassés ou sucrés
 Solubles de poissons
-Autres mélanges contenant de la poudre de lait ou du petit-lait
-Préparations de substances minérales, d’oligo-éléments,
-de vitamines ou de substances actives
-Autres mélanges
+
+61.00
 
 1010
 2010
@@ -5204,14 +5177,14 @@ Autres mélanges
 Dextrine et autres amidons modifiés
 Colles
 
-48.00a
-60.00
+45.0057
+56.00
 
 1010
 
 Agents d’apprêt à base de matières amylacées
 
-60.00
+56.00
 
 1110
 1210
@@ -5221,17 +5194,46 @@ Acide stéarique
 Acide oléique
 Autres acides gras à usage technique
 
-90.00
-90.00
-71.00
+84.00
+84.00
+66.00
 
-86.00
-86.00
+4910
+5010
+6010
 
-a Simultanément prix-seuils.
+2309.
+3505.
+3809.
+3823.
+
+Fr./100 kg
+
+0010
+
+4110
+
+2308.
+
+Désignation de la marchandise
+
+916.01
+
+34.00
+34.00
+33.00
+33.00
+42.00
+42.00
 
 Fourchette
 Les montants relatifs aux prix-seuils et aux valeurs indicatives d’importation figurant dans la présente annexe peuvent fluctuer de plus/moins 3 francs par 100 kg.
+
+56
+57
+
+Simultanément prix-seuils
+Simultanément prix-seuils
 
 41
 
@@ -5239,7 +5241,7 @@ Les montants relatifs aux prix-seuils et aux valeurs indicatives d’importation
 
 Agriculture
 
-Annexe 445
+Annexe 458
 (art. 10)
 
 Liste des contingents tarifaires et des contingents tarifaires
@@ -5309,7 +5311,7 @@ Animaux de l’espèce porcine
 
 100
 
-45
+58
 
 42
 
@@ -5332,7 +5334,8 @@ relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867
 al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du 28 juin
 2006 (RO 2006 2995), le ch. I de l’O de l’OFAG du 25 juillet 2006 (RO 2006 3311), le
 ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. I de l’O du DFE du 30 janv. 2007
-(RO 2007 383) et le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327).
+(RO 2007 383), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327) et le ch. I de l’O de
+l’OFAG du 14 juin 2007 (RO 2007 2949).
 
 916.01
 
@@ -5358,21 +5361,15 @@ Contingent tarifaire
 [1]
 
 04
-
-Le contingent tarifaire No 04 est subdivisé
-
 04.1
 04.2
 
+Le contingent tarifaire No 04 est subdivisé
 comme suit:
 Animaux de l’espèce ovine
-Animaux de l’espèce caprine
-
 0104.1010
+Animaux de l’espèce caprine
 .2010
-
-500
-100
 
 12
 
@@ -5380,6 +5377,8 @@ Semences de taureaux
 
 0511.1010
 
+500
+100
 (doses)
 800 000
 
@@ -5591,7 +5590,6 @@ Contingent tarifaire
 4210
 4310
 5010
-
 0205. 0010
 0206. 1011
 1021
@@ -5613,6 +5611,8 @@ Contingent tarifaire
 05.711
 
 05.712
+
+05.713
 
 dont viande de bœuf figurant aux
 numéros 05.711, 05.712 et 05.713
@@ -5644,6 +5644,11 @@ du tarif suivants:
 2011
 2091
 3011
+3091
+[c] au sens d’une quantité minimale
+dont solde:
+0201. 2091
+3091
 
 2000
 [a]
@@ -5653,6 +5658,8 @@ du tarif suivants:
 
 500
 [c]
+
+–
 
 45
 
@@ -5677,19 +5684,14 @@ Contingent tarifaire
 
 [1]
 
-05.713
-
-[c] au sens d’une quantité minimale
-dont solde:
-
 05.72
-
-dont viande de mouton figurant
-aux numéros du tarif suivants:
 
 05.73
 06
 06.1
+
+dont viande de mouton figurant
+aux numéros du tarif suivants:
 
 [d] au sens d’une quantité minimale
 dont viande de cheval figurant
@@ -5721,16 +5723,10 @@ Autres viandes:
 de volaille, y compris volaille
 en conserves et abats de volaille
 
-3091
-0201. 2091
-3091
 0202. 2091
 3091
 0206. 1011
 2110
-
-–
-
 0204. 1010
 2110
 2210
@@ -5739,11 +5735,10 @@ en conserves et abats de volaille
 4110
 4210
 4310
+0205. 0010
 
 4500
 [d]
-
-0205. 0010
 
 4000
 [e]
@@ -5773,6 +5768,16 @@ en conserves et abats de volaille
 1491
 2410
 2510
+2611
+2621
+2781
+2791
+3211
+3291
+3311
+3391
+3511
+3591
 
 50 698
 42 200
@@ -5799,16 +5804,6 @@ Contingent tarifaire
 
 [1]
 
-2611
-2621
-2781
-2791
-3211
-3291
-3311
-3391
-3511
-3591
 3691
 0210. 9931
 9941
@@ -5850,8 +5845,6 @@ contingent
 tarifaire
 [1]
 
-07
-
 Produit
 
 Numéro(s)
@@ -5861,11 +5854,36 @@ du tarif
 
 [1]
 
+07
+
 Produits laitiers en équivalents de lait,
 dont:
 
 0401/0406
 [2]
+
+07.1
+
+Lait provenant des zones franches
+
+0401. 1010
+2010
+
+07.2
+
+Poudre de lait
+
+07.3
+
+Divers produits laitiers
+
+0402. 2111
+2911
+0403. 1091
+9041
+9051
+9091
+0404. 9081
 
 Volume du
 contingent
@@ -5874,6 +5892,14 @@ tarifaire (t)
 
 527 000
 (litres par jour)
+
+60 000
+[3]
+(tonnes)
+
+[4]
+200
+[5]
 
 47
 
@@ -5895,48 +5921,17 @@ du tarif
 
 [1]
 
-07.1
-
-Lait provenant des zones franches
-
-0401. 1010
-2010
-
-Volume du
-contingent
-tarifaire (t)
-[1]
-
-60 000
-[3]
-(tonnes)
-
-07.2
-
-Poudre de lait
-
-07.3
-
-Divers produits laitiers
-
 07.4
 07.41
+
+07.42
+07.5
 
 Beurre
 frais, non salé
 autres
-
-07.41.1 à
-0.7.41.3
-07.41.4
-0.741.5
-07.42
-07.5
-
-...
-...
 Augmentation temporaire du contingent tarifaire
-pour l’an 2006
+pour l’an 2007
 autres matières grasses du lait
 «Contingent de fontal»
 
@@ -5944,19 +5939,19 @@ autres matières grasses du lait
 
 Autres produits laitiers
 
+Volume du
+contingent
+tarifaire (t)
+[1]
+
+0405. 2010
+
+07.41.1
+
 48
 
-0402. 2111
-2911
-0403. 1091
-9041
-9051
-9091
-0404. 9081
-0405. 2010
 0405. 1011
 1091
-
 0405. 1011
 1091
 9010
@@ -5991,15 +5986,23 @@ ex
 3010
 3090
 4010
-
-[4]
-200
-[5]
+4021
+4029
+4081
+4089
+9011
+9019
+9021
+9031
+9039
+ex
+9051
+ex
+9059
 
 [6]
 1 100
-
-4500
+3000
 10
 2 624
 [7]
@@ -6023,34 +6026,19 @@ du tarif
 
 [1]
 
-ex
-ex
-
 Volume du
 contingent
 tarifaire (t)
 [1]
 
-4021
-4029
-4081
-4089
-9011
-9019
-9021
-9031
-9039
-9051
-9059
 9060
 9091
 9099
-
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Sans 0401.1090, 2090; 0402.2119, 2919; 0403.1010; 0403.1099, 9049, 9059, 9099;
 0404.9081; 0405.1019, 1099, 2091/2099, 9090 (LF du 13 déc. 1974 sur l’importation et
-l’exportation de produits agricoles transformés46)
+l’exportation de produits agricoles transformés59)
 [3] En équivalents de lait: 22 560 tonnes
 [4] Importation selon un barème de prise en charge
 [5] En équivalents de lait: 1000 tonnes
@@ -6103,33 +6091,6 @@ Produits d’œufs séchés
 
 977
 
-46
-
-RS 632.111.72
-
-49
-
-916.01
-
-Agriculture
-
-Numéro du contingent tarifaire
-
-Désignation de la marchandise
-
-Numéro du tarif
-
-Contingent tarifaire
-(tonnes, brut)
-
-[1]
-
-[1]
-
-[1]
-
-[1]
-
 11
 
 Produits d’œufs autrement que séchés
@@ -6142,6 +6103,16 @@ Produits d’œufs autrement que séchés
 
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères
 italiques gras
+
+59
+
+RS 632.111.72
+
+49
+
+916.01
+
+Agriculture
 
 6. Organisation de marché: fleurs coupées
 Numéro du
@@ -6209,7 +6180,7 @@ terre et produits à base de pommes de terre, dont:
 Pommes de terre, y compris plants de pommes de
 terre
 Augmentation temporaire du contingent tarifaire
-pour 200747
+pour 200760
 Produits à base de pommes de terre
 
 0701. 1010
@@ -6226,46 +6197,6 @@ Produits à base de pommes de terre
 2001. 9031
 2004. 1012
 1013
-
-4 000
-
-14.1
-14.1.1
-14.2
-
-47
-
-50
-
-valable à partir du 1er fév. 2007.
-
-44 000
-
-916.01
-
-Importations agricoles
-
-Numéro du
-contingent
-tarifaire
-
-Désignation de la marchandise
-
-Numéro(s)
-du tarif
-
-Contingent
-tarifaire
-(tonnes)
-
-[1]
-
-[1]
-
-[1]
-
-[1]
-
 1092
 1093
 9028
@@ -6276,8 +6207,27 @@ tarifaire
 2093
 9921
 9951
+
+4 000
+
+14.1
+14.1.1
+14.2
+
+44 000
+
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
 gras
+
+60
+
+50
+
+valable à partir du 1er fév. 2007.
+
+916.01
+
+Importations agricoles
 
 8. Organisation de marché: légumes
 Numéro du
@@ -6324,6 +6274,28 @@ du tarif
 0704. 1010
 1011
 1020
+1021
+1090
+1091
+2010
+2011
+9011
+9018
+9020
+9021
+9030
+9031
+9040
+9041
+9050
+9051
+9060
+9061
+9063
+9064
+9070
+9071
+9080
 
 Contingent
 tarifaire
@@ -6349,28 +6321,6 @@ Numéro(s)
 du tarif
 [1]
 
-1021
-1090
-1091
-2010
-2011
-9011
-9018
-9020
-9021
-9030
-9031
-9040
-9041
-9050
-9051
-9060
-9061
-9063
-9064
-9070
-9071
-9080
 9081
 0705. 1111
 1118
@@ -6403,6 +6353,29 @@ du tarif
 2950
 2951
 2960
+2961
+2970
+2971
+0706. 1010
+1011
+1020
+1021
+1030
+1031
+9011
+9018
+9021
+9028
+9030
+9031
+9040
+9041
+9050
+9051
+9060
+9061
+ex
+9090
 
 52
 
@@ -6430,29 +6403,6 @@ tarifaire
 (en tonnes)
 [1]
 
-2961
-2970
-2971
-0706. 1010
-1011
-1020
-1021
-1030
-1031
-9011
-9018
-9021
-9028
-9030
-9031
-9040
-9041
-9050
-9051
-9060
-9061
-ex
-9090
 0707. 0010
 0011
 0020
@@ -6485,28 +6435,6 @@ ex
 4010
 4011
 4020
-
-53
-
-916.01
-
-Numéro du
-contingent
-tarifaire
-
-Agriculture
-
-Désignation de la marchandise
-
-Numéro(s)
-du tarif
-[1]
-
-Contingent
-tarifaire
-(en tonnes)
-[1]
-
 4021
 4090
 4091
@@ -6529,6 +6457,28 @@ tarifaire
 9060
 9061
 9070
+
+53
+
+916.01
+
+Numéro du
+contingent
+tarifaire
+
+Agriculture
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+[1]
+
+Contingent
+tarifaire
+(en tonnes)
+[1]
+
 9071
 9080
 9083
@@ -6564,13 +6514,12 @@ Légumes congelés
 
 4500
 
-54
+Contingent
+tarifaire
+(tonnes)
+[1]
 
-916.01
-
-Importations agricoles
-
-10. Organisation du marché: fruits frais
+10. Organisation de marché: fruits frais
 Numéro du
 contingent
 tarifaire
@@ -6580,11 +6529,6 @@ Désignation de la marchandise
 
 Numéro(s)
 du tarif
-
-Contingent
-tarifaire
-(tonnes)
-[1]
 
 [1]
 
@@ -6627,6 +6571,26 @@ Abricots, cerises, prunes et prunelles
 16 340
 [2]
 
+54
+
+916.01
+
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+[1]
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+[1]
+
+[1]
+
 19
 
 Autres fruits, frais
@@ -6650,6 +6614,11 @@ ex
 9094
 ex
 9096
+
+Contingent
+tarifaire
+(tonnes)
+[1]
 
 13 360
 [2]
@@ -6681,10 +6650,7 @@ Fruits pour la cidrerie et la distillation
 
 21
 
-Produits à base de fruits à pépins
-(en équivalents de fruits à pépins)
-
-ex
+31
 
 Contingent
 tarifaire
@@ -6696,10 +6662,44 @@ tarifaire
 
 172
 
+Produits à base de fruits à pépins
+(en équivalents de fruits à pépins)
+
 2009. 7111
 7121
+7910
+8028
+8031
+8041
+9011
+9031
+9041
+9051
+9071
+9081
+2202. 9021
+9051
+9071
+2206. 0011
 
 244
+
+Produits à base de fruits à pépins
+(en équivalents de fruits à pépins);
+contingent tarifaire autonome
+
+2009. 7111
+7121
+7910
+8028
+8031
+8041
+9011
+9031
+
+3100
+
+ex
 
 55
 
@@ -6726,12 +6726,6 @@ tarifaire
 (tonnes)
 [1]
 
-7910
-8028
-8031
-8041
-9011
-9031
 9041
 9051
 9071
@@ -6740,31 +6734,6 @@ tarifaire
 9051
 9071
 2206. 0011
-31
-
-Produits à base de fruits à pépins
-(en équivalents de fruits à pépins);
-contingent tarifaire autonome
-
-2009. 7111
-7121
-7910
-8028
-8031
-8041
-9011
-9031
-9041
-9051
-9071
-9081
-2202. 9021
-9051
-9071
-2206. 0011
-
-3100
-
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 
@@ -6803,39 +6772,19 @@ Céréales panifiables
 1008. 1021
 2021
 9022
+9051
 
 70 000
 [2]
-
-56
-
-916.01
-
-Importations agricoles
-
-Numéro du
-contingent
-tarifaire
-
-Désignation de la marchandise
-
-Numéro(s)
-du tarif
 
 28
 
 Céréales secondaire destinées à l’alimentation de
 l’homme
 
-9051
 1003. 0061
 1004. 0031
 1005. 9021
-
-Contingent
-tarifaire
-(tonnes)
-[1]
 
 70 000
 [2]
@@ -6866,11 +6815,33 @@ Jus de raisin
 0806. 1021
 2009. 6111
 6122
+
+[2]
+
+56
+
+916.01
+
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
 6910
 2202. 9018
 9041
-
-[2]
+23, 24 et 25 Vin
 
 2204. 2121
 2131
@@ -6881,8 +6852,6 @@ Jus de raisin
 2932
 
 1 700 000
-
-23, 24 et 25 Vin
 
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
@@ -6901,6 +6870,11 @@ Désignation de la marchandise
 Numéro(s)
 du tarif
 
+Contingent
+tarifaire
+(tonnes)
+[1]
+
 [1]
 
 [1]
@@ -6911,21 +6885,10 @@ des animaux pour les produits provenant de la CE
 2309 1021
 1029
 
-Contingent
-tarifaire
-(tonnes)
-[1]
-
 6000
 
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
-
-57
-
-916.01
-
-Agriculture
 
 15. Organisation de marché: caséines
 Numéro du
@@ -6952,12 +6915,13 @@ Caséine
 
 [1] Le dépassement du contingent tarifaire est possible
 
-58
-
-Importations agricoles
+57
 
 916.01
-Annexe 548
+
+Agriculture
+
+Annexe 561
 (art. 26)
 
 Exceptions au régime du permis général d’importation
@@ -6999,7 +6963,9 @@ Vins naturels, rouges et blancs
 
 20 kg
 
-48
+61
+
+58
 
 20 kg
 20 kg
@@ -7026,13 +6992,11 @@ illimitée
 Mise à jour selon le ch. 2 de l’annexe 2 à l’O du 30 janv. 2002 sur le trafic des voyageurs,
 en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
-59
-
 916.01
 
-Agriculture
+Importations agricoles
 
-Annexe 649
+Annexe 662
 (art. 26)
 
 Importations dans le trafic des voyageurs non imputées
@@ -7065,9 +7029,7 @@ poiré
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-49
-
-60
+62
 
 Quantité maximale
 
@@ -7102,10 +7064,13 @@ au total
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 16 mai 2007 (RO 2007 2327).
 
-Importations agricoles
+59
 
 916.01
-Annexe 750
+
+Agriculture
+
+Annexe 763
 (art. 29)
 
 Tarif des émoluments
@@ -7126,7 +7091,9 @@ i.
 j.
 k.
 
-50
+63
+
+60
 
 Fruits et légumes, y compris légumes congelés et oignons à planter
 Fruits pour la cidrerie et la distillation, y compris les produits de fruits
@@ -7165,13 +7132,10 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du 9 juin 2006 (RO 2006 2507). Mi
 selon le ch. 49 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le
 1er mai 2007 (RS 631.01).
 
-61
+Importations agricoles
 
 916.01
-
-Agriculture
-
-Annexe 851
+Annexe 864
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -7182,9 +7146,7 @@ Numéro du tarif
 0105. 1200
 0105. 9400
 
-51
-
-62
+64
 
 Désignation de la marchandise
 
@@ -7197,3 +7159,11 @@ Désignation de la marchandise
 Introduite par le ch. II al. 3 de l’O du 23 juin 2004 (RO 2004 3055). Mise à jour selon le
 ch. II 11 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2995).
+
+61
+
+916.01
+
+62
+
+Agriculture
