@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/128157/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/128160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 152.04
 19. Februar 1986
 
-Datenschutzgesetz
+Datenschutzgesetz (KDSG) [Titel Fassung vom 28. 11. 2006]
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -35,9 +35,11 @@ Auskunftgeben, Weitergeben oder Veröffentlichen.
 5 Behörden im Sinne dieses Gesetzes sind
 
 a
-b
 
 Amtsstellen des Staates und der Gemeinden mit ihren Mitarbeitern;
+
+b
+
 Organe von Körperschaften und Anstalten sowie Private, soweit ihnen öffentliche Aufgaben
 übertragen sind.
 
@@ -49,15 +51,21 @@ Art. 3
 Besonders schützenswerte Personendaten
 Besonders schützenswerte Personendaten sind Angaben über
 a
-b
-c
-d
 
 die religiöse, weltanschauliche oder politische Ansicht, Zugehörigkeit und Betätigung sowie die
 Rassenzugehörigkeit;
+
+b
+
 den persönlichen Geheimbereich, insbesondere den seelischen, geistigen oder körperlichen
 Zustand;
+
+c
+
 Massnahmen der sozialen Hilfe oder fürsorgerischen Betreuung;
+
+d
+
 polizeiliche Ermittlungen, Strafverfahren, Straftaten und die dafür verhängten Strafen oder
 Massnahmen.
 
@@ -67,10 +75,12 @@ Geltungsbereich
 2 Es findet keine Anwendung,
 
 a
-b
 
 wenn eine Behörde mit privaten Personen im wirtschaftlichen Wettbewerb steht und nicht
 hoheitlich handelt. Die Aufsicht richtet sich jedoch nach den Artikeln 32–37;
+
+b
+
 wenn ein Mitarbeiter einer Behörde Personendaten zu ausschliesslich persönlichem Gebrauch
 bearbeitet, namentlich um über ein persönliches Arbeitsmittel zu verfügen;
 
@@ -83,9 +93,9 @@ II. Bearbeiten von Personendaten
 Art. 5
 Zulässigkeit
 a allgemein
-1 Personendaten dürfen nur bearbeitet werden, wenn das Gesetz ausdrücklich dazu ermächtigt oder wenn
+1 Personendaten dürfen nur bearbeitet werden, wenn das Gesetz ausdrücklich dazu ermächtigt oder
 
-das Bearbeiten der Erfüllung einer gesetzlichen Aufgabe dient.
+wenn das Bearbeiten der Erfüllung einer gesetzlichen Aufgabe dient.
 2 Der Zweck des Bearbeitens muss bestimmt sein.
 3 Die Personendaten und die Art des Bearbeitens müssen für die Aufgabenerfüllung geeignet und
 
@@ -100,11 +110,15 @@ Art. 6
 b besonders schützenswerte Personendaten
 Besonders schützenswerte Personendaten dürfen nur bearbeitet werden, wenn zusätzlich
 a
-b
-c
 
 die Zulässigkeit sich aus einer gesetzlichen Grundlage klar ergibt, oder
+
+b
+
 die Erfüllung einer gesetzlichen Aufgabe es zwingend erfordert, oder
+
+c
+
 die betroffene Person ausdrücklich zugestimmt hat.
 
 Art. 7
@@ -118,6 +132,7 @@ gesetzlichen Aufgaben bearbeitet oder bearbeiten lässt.
 2 Bearbeiten mehrere Behörden Personendaten einer Datensammlung, so ist eine zu bezeichnen, die für
 
 den Datenschutz insgesamt sorgt. Jede Behörde bleibt für ihren Bereich verantwortlich.
+
 Art. 9
 Beschaffen
 1 Personendaten sind in der Regel bei der betroffenen und nicht bei einer anderen privaten Person zu
@@ -129,12 +144,15 @@ beschaffen.
 
 werden, wenn
 a
-b
 
 diese es verlangen oder
+
+b
+
 Personendaten systematisch, namentlich mittels Fragebogen, erhoben werden.
 
 Art. 10
+
 Bekanntgabe
 a an Behörden
 1 Personendaten werden einer anderen Behörde bekanntgegeben, wenn
@@ -148,10 +166,11 @@ b
 
 die Behörde, die Personendaten verlangt, nachweist, dass sie zu deren Bearbeitung gesetzlich
 befugt ist und keine Geheimhaltungspflicht entgegensteht, oder
-trotz Unvereinbarkeit der Zwecke die betroffene Person ausdrücklich zugestimmt hat oder es in
-ihrem Interesse liegt.
 
 c
+
+trotz Unvereinbarkeit der Zwecke die betroffene Person ausdrücklich zugestimmt hat oder es in
+ihrem Interesse liegt.
 
 2 Die Einwohnerkontrolle gewährt zu amtlichen Zwecken Einsicht in das Register der Niedergelassenen
 
@@ -162,10 +181,12 @@ b an private Personen
 1 Personendaten werden privaten Personen bekanntgegeben, wenn
 
 a
-b
 
 die verantwortliche Behörde zur Erfüllung ihrer Aufgabe gesetzlich dazu verpflichtet oder
 ermächtigt ist oder
+
+b
+
 die betroffene Person ausdrücklich zugestimmt hat oder es in ihrem Interesse liegt.
 
 2 Personendaten, die in einer allgemein zugänglichen amtlichen oder amtlich bewilligten Veröffentlichung
@@ -189,15 +210,17 @@ zivilrechtlicher Handlungsfähigkeit, Titel sowie Sprache einer Einzelperson ges
 allgemeiner Weise oder zu näher umschriebenen Zwecken gestatten.
 Art. 13
 3. Recht auf Sperrung
-1 Jede betroffene Person kann die Bekanntgabe ihrer Daten sperren lassen, wenn sie ein schützenswertes
+1 Jede betroffene Person kann die Bekanntgabe ihrer Daten sperren lassen, wenn sie ein
 
-Interesse nachweist.
+schützenswertes Interesse nachweist.
 2 Die Bekanntgabe ist trotz Sperre zulässig, wenn
 
 a
-b
 
 die verantwortliche Behörde zur Bekanntgabe gesetzlich verpflichtet ist oder
+
+b
+
 die betroffene Person rechtsmissbräuchlich handelt.
 
 3 Die betroffene Person kann Daten im Sinne von Artikel 12 Absatz 2 und die systematisch geordnete
@@ -214,15 +237,16 @@ schützenswerten privaten Interessen verweigert, eingeschränkt oder mit Auflage
 bekanntgegeben werden, wenn der Empfänger einer entsprechenden Geheimhaltungspflicht untersteht.
 Art. 15
 Bearbeiten für Forschung, Statistik oder Planung
-
 1 Eine verantwortliche Behörde kann Personendaten zu einem nicht personenbezogenen Zweck,
 
 namentlich für Forschung, Statistik oder Planung, bearbeiten, wenn sie
 a
-b
 
 die Personendaten, sobald es der Bearbeitungszweck erlaubt, anonymisiert oder zumindest ohne
 direkte Personenkennzeichnung verwendet und
+
+b
+
 die Ergebnisse der Bearbeitung so bekanntgibt, dass die betroffenen Personen nicht bestimmbar
 sind.
 
@@ -230,11 +254,15 @@ sind.
 
 bekanntgeben, wenn Gewähr besteht, dass der Empfänger
 a
-b
-c
 
 die in Absatz 1 aufgestellten Anforderungen erfüllt,
+
+b
+
 die Personendaten nicht an Dritte weitergibt und
+
+c
+
 für die Datensicherung sorgt.
 
 Art. 16
@@ -252,26 +280,38 @@ Register
 2 Das Register enthält für jede Datensammlung die Angaben über
 
 a
-b
-c
-d
-e
-f
 
 die Rechtsgrundlage;
+
+b
+
 die verantwortlichen Behörden;
+
+c
+
 den Zweck und die Mittel der Bearbeitung;
+
+d
+
 Art und Umfang der bearbeiteten Personendaten;
+
+e
+
 die Personendaten, die andern Behörden oder privaten Personen regelmässig bekanntgegeben
 werden sowie die Empfänger;
+
+f
+
 die ordentliche Aufbewahrungszeit der Personendaten.
 
 3 Nicht in das Register aufgenommen werden Datensammlungen, die
 
 a
-b
 
 nur kurzfristig geführt werden oder
+
+b
+
 rechtmässig veröffentlicht sind.
 
 Diese Datensammlungen sind der Aufsichtsstelle zu melden.
@@ -281,19 +321,21 @@ Vernichtung und Archivierung
 2 Die verantwortliche Behörde legt für jede Datensammlung fest, wann die Personendaten zu vernichten
 
 sind.
+
 3 Personendaten dürfen über diesen Zeitpunkt hinaus nur aufbewahrt werden, soweit sie
 
 a
-b
 
 Sicherungs- oder Beweiszwecken dienen;
+
+b
+
 für die wissenschaftliche Forschung von Bedeutung sind.
 
 4 Vorbehalten bleiben besondere Aufbewahrungsvorschriften sowie die Vorschriften über die öffentlichen
 
 Archive.
 IV. Rechte der betroffenen Person
-
 Art. 20
 Einsicht in das Register
 Jede Person kann in das Register der Datensammlungen Einsicht nehmen.
@@ -305,17 +347,17 @@ a Grundsatz
 Datensammlung bearbeitet werden. Sie hat sich über ihre Identität auszuweisen.
 2 Auf dieses Recht kann nicht zum voraus verzichtet werden.
 3 Die Auskunft wird in allgemeinverständlicher Form und auf Verlangen schriftlich erteilt.
-4 Die betroffene Person erhält auf Verlangen Einsicht in ihre Daten, wenn nicht wichtige und überwiegende
+4 Die betroffene Person erhält auf Verlangen Einsicht in ihre Daten, wenn nicht wichtige und
 
-öffentliche Interessen oder besonders schützenswerte Interessen Dritter entgegenstehen.
+überwiegende öffentliche Interessen oder besonders schützenswerte Interessen Dritter entgegenstehen.
 Art. 22
 b Einschränkungen
 1 Die Auskunft kann soweit verweigert oder aufgeschoben werden, als ein Gesetz dies verlangt oder
 
 besonders schützenswerte Interessen Dritter es erfordern.
-2 Kann die Auskunft dem Gesuchsteller selber nicht erteilt werden, weil sie ihn zu stark belasten würde, so
+2 Kann die Auskunft dem Gesuchsteller selber nicht erteilt werden, weil sie ihn zu stark belasten würde,
 
-kann sie einer Person seines Vertrauens gegeben werden.
+so kann sie einer Person seines Vertrauens gegeben werden.
 Art. 23
 Berichtigung
 1 Jede Person hat Anspruch darauf, dass unrichtige oder nicht notwendige Personendaten über sie
@@ -345,6 +387,7 @@ Beauftragten durch widerrechtliches Bearbeiten von Personendaten den betroffenen
 2 Sofern es die Schwere der Verletzung rechtfertigt und diese nicht anders wieder gutgemacht werden
 
 kann, so besteht Anspruch auf Genugtuung.
+
 3 Wurde der Schaden vorsätzlich oder grobfahrlässig verursacht, steht dem Ersatzpflichtigen der Rückgriff
 
 zu.
@@ -352,7 +395,6 @@ V. Verfahren und Rechtsschutz
 Art. 26 [Fassung vom 17. 9. 1992]
 Anwendbare Bestimmungen
 Soweit dieses Gesetz nichts anderes bestimmt, gelten für das Verfahren und den Rechtsschutz die
-
 Bestimmungen des Verwaltungsrechtspflege- und des Gemeindegesetzes [BSG 155.21 bzw. 170.11] .
 Art. 27
 Beschwerden gegen die Aufsichtsstelle
@@ -396,28 +438,42 @@ Art. 34
 Aufgaben
 Die Aufsichtsstelle
 a
-b
-c
-d
-e
-f
-g
 
 führt das Register der Datensammlungen und deren allfällige Verknüpfungen;
+
+b
+
 überwacht die Anwendung der Vorschriften über den Datenschutz;
+
+c
+
 berät die betroffenen Personen über ihre Rechte;
+
+d
+
 vermittelt zwischen betroffenen Personen und verantwortlichen Behörden;
+
+e
+
 berät die verantwortlichen Behörden in Fragen des Datenschutzes und überwacht die
 Datensicherung; [Fassung vom 29. 8. 1989]
+
+f
+
 wahrt die Interessen von Personen, denen keine oder nur eine beschränkte Auskunft erteilt
 werden kann;
+
+g
+
 nimmt Stellung zu Erlassen, soweit sie für den Datenschutz erheblich sind;
 
 h
-i
 
 reicht auf Ersuchen von Verfügungs- und Rechtsmittelbehörden Vernehmlassungen zu
 Datenschutzfragen ein;
+
+i
+
 informiert die Öffentlichkeit periodisch über ihre Tätigkeit.
 
 Art. 35
@@ -429,9 +485,9 @@ unterstützen.
 
 mündliche Auskünfte einholen. Sie kann Einsicht in alle Unterlagen von bestimmten Bearbeitungen
 nehmen, Besichtigungen durchführen und sich Bearbeitungen vorführen lassen.
-3 Sie empfiehlt die Beseitigung von Verstössen und Mängeln und macht Vorschläge zur Verbesserung des
+3 Sie empfiehlt die Beseitigung von Verstössen und Mängeln und macht Vorschläge zur Verbesserung
 
-Datenschutzes.
+des Datenschutzes.
 4 Werden schutzwürdige Interessen einer betroffenen Person offensichtlich gefährdet oder verletzt, fordert
 
 die Aufsichtsstelle die verantwortliche oder deren vorgesetzte Behörde auf, die erforderlichen
@@ -470,26 +526,35 @@ Orientierung des zuständigen Direktionsvorstehers bzw. des Staatsschreibers.
 3 Die Gemeinden und andern gemeinderechtlichen Körperschaften regeln die Berichterstattung ihrer
 
 Aufsichtsstellen.
+
 VII. Schlussbestimmungen
 Art. 38
 Ausführungsbestimmungen
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 Art. 39
 Inkrafttreten
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft [1. 1. 1988] tritt. Er kann einzelne Bestimmungen,
-
-insbesondere die Vorschriften über die Aufsicht, vorzeitig in Kraft setzen.
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft [1. 1. 1988] tritt. Er kann einzelne
+Bestimmungen, insbesondere die Vorschriften über die Aufsicht, vorzeitig in Kraft setzen.
 Bern, 19. Februar 1986
 Im Namen des Grossen Rates
 Der Präsident: Rentsch
 Der Staatsschreiber: Nuspliger
 Anhang
-19. 2. 1986 G GS 1986/108, in Kraft am 1. 1. 1988
+19.2.1986 G
+GS 1986/108, in Kraft am 1. 1. 1988
 Änderungen
-8. 11. 1988 G über den Grossen Rat, GS 1989/20 (Art. 71), in Kraft am 1. 6. 1990
-29. 8. 1989 G über die BEDAG Informatik GS 1990/1 (Art. 23), in Kraft am 1. 2. 1990
-17. 9. 1992 D GS 1992/332, in Kraft am 15. 12. 1992
-15. 3. 1995 G über das Strafverfahren, BAG 95–65 (Art. 447), in Kraft am 1. 1. 1997
-20. 6. 1995 G über die Organisation des Regierungsrates und der Verwaltung, BAG 95–116 (Art. 52), in
-Kraft am 1. 1. 1996
-5. 6. 2002 G über die Aktiengesellschaft Bedag Informatik, BAG 02–69 (Art. 15), in Kraft am 1. 1. 2003
+8.11.1988 G
+über den Grossen Rat, GS 1989/20 (Art. 71), in Kraft am 1. 6. 1990
+29.8.1989 G
+über die BEDAG Informatik GS 1990/1 (Art. 23), in Kraft am 1. 2. 1990
+17.9.1992 D
+GS 1992/332, in Kraft am 15. 12. 1992
+15.3.1995 G
+über das Strafverfahren, BAG 95–65 (Art. 447), in Kraft am 1. 1. 1997
+20.6.1995 G
+über die Organisation des Regierungsrates und der Verwaltung, BAG 95–116 (Art. 52), in Kraft am 1. 1.
+1996
+5.6.2002 G
+über die Aktiengesellschaft Bedag Informatik, BAG 02–69 (Art. 15), in Kraft am 1. 1. 2003
+28.11.2006 G
+über die Harmonisierung amtlicher Register, BAG 07–50 (Art. 16), in Kraft am 1. 7. 2007
