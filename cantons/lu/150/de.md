@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "150"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56807/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/56808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10760"
 format: "pdf"
 ---
@@ -1631,13 +1631,13 @@ fest, innerhalb deren eine gesunde Entwicklung des Finanzhaushalts sicherzustell
 
 Gemeindefinanzstatistik
 
+Die Dienststelle Statistik 10a berechnet die Finanzkennzahlen und veröffentlicht sie in der
+Gemeindefinanzstatistik.
 1
-
-Das Amt für Statistik berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
 
 2
 
-Die Gemeinden sind verpflichtet, dem Amt für Statistik die dafür notwendigen Daten zu übermitteln.
+Die Gemeinden sind verpflichtet, der Dienststelle Statistik 10a die dafür notwendigen Daten zu übermitteln.
 
 3. Verfahren
 
@@ -1684,7 +1684,6 @@ Regierungsrat zur Genehmigung.
 2
 
 c. Rechnungsablage über Sonder- und Zusatzkredite
-
 § 97
 
 Abrechnungspflicht und Genehmigung
@@ -1809,7 +1808,6 @@ die Amtsenthebung,
 
 d. der Entzug der Selbstverwaltung und die Einsetzung einer kantonalen Verwaltung, deren Aufgaben vom
 Regierungsrat umschrieben werden.
-
 § 104
 
 Aufsichtsorgane, Zuständigkeiten
@@ -1927,6 +1925,7 @@ Verwaltungsgerichtsbeschwerde ist unzulässig.
 6
 
 VIII. Schlussbestimmungen
+
 § 110
 
 Erlass einer Gemeindeordnung
@@ -1997,7 +1996,6 @@ Aufhebung eines Erlasses
 
 Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von
 Einwohnergemeinden vom 16. Juni 2003 12 wird aufgehoben.
-
 § 116
 
 Änderung von Erlassen
@@ -2066,6 +2064,9 @@ Der Staatsschreiber: Viktor Baumeler
 8 SRL Nr. 30
 9 SR 210
 10 SRL Nr. 29
+10a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch
+«Dienststelle Statistik» ersetzt.
 11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 12 G 2003 265 (SRL Nr. 156)
 13 Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116
@@ -2083,9 +2084,9 @@ Erlassänderungen verzichtet.
 22 SRL Nr. 546
 23 SRL Nr. 770
 24 SRL Nr. 775
+
 25 SRL Nr. 892
 26 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202).
-
 27 Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
 
 Anhang 1
