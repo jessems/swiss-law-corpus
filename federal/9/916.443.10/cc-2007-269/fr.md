@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE)"
 short: "OITE"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20070501-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation, le transit
 et l’exportation d’animaux et de produits animaux
 (OITE)
-du 18 avril 2007 (Etat le 1er mai 2007)
+du 18 avril 2007 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 9 de la loi fédérale du 9 mars 1978 sur la protection des animaux1,
@@ -23,7 +23,7 @@ vu l’art. 37 de la loi du 9 octobre 1992 sur les denrées alimentaires2,
 vu l’art. 25, al. 1, de la loi du 1er juillet 1966 sur les épizooties3,
 vu l’art. 2, al. 2, de la loi du 15 décembre 2000 sur les produits thérapeutiques4,
 vu l’annexe 11 de l’Accord du 21 juin 1999 entre la Confédération suisse et la
-Communauté européenne relatif aux échanges de produits agricoles (Accord),5
+Communauté européenne relatif aux échanges de produits agricoles (Accord)5,
 arrête:
 
 Chapitre 1
@@ -183,7 +183,8 @@ l.
 Traces: système informatique vétérinaire intégré au sens de la décision
 2004/292/CE de la Commission du 30 mars 2004 relative à la mise en application du système TRACES et modifiant la décision 92/486/CEE14;
 
-m. produit animal: tout produit visé à l’art. 1, al. 1, let. b à g de la présente ordonnance;
+m. produit animal: tout produit visé à l’art. 1, al. 1, let. b à g de la présente
+ordonnance;
 
 12
 13
@@ -218,7 +219,8 @@ un lot;
 
 s.
 
-contrôle documentaire: vérification des documents prescrits, tels que les autorisations et les certificats accompagnant le lot d’animaux ou de produits
+contrôle documentaire: vérification des documents prescrits, tels que les
+autorisations et les certificats accompagnant le lot d’animaux ou de produits
 animaux;
 
 t.
@@ -491,7 +493,8 @@ le biais de sous-produits animaux; ou
 
 b.
 
-si leur élimination en Suisse nécessiterait l’utilisation de l’ensemble des capacités des entreprises d’élimination concernées.
+si leur élimination en Suisse nécessiterait l’utilisation de l’ensemble des
+capacités des entreprises d’élimination concernées.
 
 Art. 15
 
@@ -500,7 +503,7 @@ Certificats requis
 1 Les
 
 certificats requis pour l’importation d’animaux en provenance de l’Union
-européenne doivent être établis à l’aide du système Traces ; cette règle ne s’applique
+européenne doivent être établis à l’aide du système Traces; cette règle ne s’applique
 pas aux animaux de compagnie au sens de l’art. 3, al. 2, de l’ordonnance du 18 avril
 2007 concernant l’importation d’animaux de compagnie20.
 
@@ -866,9 +869,11 @@ Art. 33
 
 OVF
 
-1 L’OVF exploite un Service vétérinaire de frontière. Il peut faire appel à des ex-
+1 L’OVF
 
-perts.
+exploite un Service vétérinaire de frontière. Il peut faire appel à des
+
+experts.
 2 Si des motifs relevant de la police des épizooties le justifient, l’OVF peut, en sus
 
 des mesures prévues dans la présente ordonnance:
@@ -1291,7 +1296,8 @@ Voies de droit
 1 La personne assujettie à l’obligation de déclarer et le propriétaire des animaux ou
 
 des produits animaux contestés peuvent former opposition auprès de l’OVF contre la
-décision du Service vétérinaire de frontière dans les dix jours et par écrit. L’opposition n’a pas d’effet suspensif; ce dernier peut être accordé par l’OVF sur demande.
+décision du Service vétérinaire de frontière dans les dix jours et par écrit. L’opposition n’a pas d’effet suspensif; ce dernier peut être accordé par l’OVF sur
+demande.
 2 Les recours et oppositions relevant du champ d’application de la loi du 9 octobre
 
 1992 sur les denrées alimentaires sont régis par les art. 52 et 55 de ladite loi.
@@ -1395,14 +1401,16 @@ Art. 51
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe 3.
-
 39
 40
 41
 
 RS 455.1
 RS 631.0
-RS 916.443.11
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
+3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
+2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
+2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60]
 
 19
 
@@ -1511,7 +1519,10 @@ transit et l’exportation d’animaux et de produits animaux44 sont abrogés le
 
 RS 916.443.12
 RS 916.443.13
-RS 916.443.11
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
+3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
+2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
+2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60]
 
 21
 
@@ -1693,8 +1704,8 @@ c.
 d’une zone réservée au déchargement des lots, qui sera fermée ou couverte
 par un toit ; l’exigence relative au toit ne s’applique pas aux lots de laine qui
 ne sont pas transportés dans des conteneurs, ni aux protéines animales qui
-sont transportées en vrac et qui ne sont pas destinées à la consommation humaine, ni au fumier et au guano transportés en vrac, ni aux huiles et graisses
-liquides transportées en vrac par bateau;
+sont transportées en vrac et qui ne sont pas destinées à la consommation
+humaine, ni au fumier et au guano transportés en vrac, ni aux huiles et graisses liquides transportées en vrac par bateau;
 
 d.
 
@@ -1774,203 +1785,55 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 1. Ordonnance du 27 mai 1981 sur la protection des animaux46
 Titre précédant l’art. 57
-
-Chapitre 6a
+...
 Art. 57
+...
+Art. 57a à 57g
+...
+Art. 66a et 66b
+...
 
-Transports internationaux d’animaux
-Contrôles des lots d’animaux
-
-1 Les
-
-lots d’animaux doivent bénéficier d’un traitement prioritaire aux postes
-d’inspection frontaliers.
-
-2 Les lots d’animaux ne peuvent être retenus que si cette mesure est nécessaire pour
-
-la protection des animaux ou pour les contrôles sanitaires.
-3 Les postes d’inspection où sont accomplies les formalités d’entrée et de transit
-
-doivent être informés le plus rapidement possible de l’arrivée des lots d’animaux.
-Art. 57a
-
-Autorisation
-
-1 Les entreprises qui transportent des animaux à destination ou en provenance de
-
-l’étranger à titre professionnel doivent être titulaires d’une autorisation du canton.
-2 L’autorisation est délivrée uniquement si l’entreprise remplit les conditions fixées
-
-dans la présente ordonnance.
-3 L’autorisation est délivrée pour un an.
-4 L’entreprise qui a son domicile dans un Etat membre de l’Union européenne doit
-
-présenter sur demande une autorisation délivrée par l’autorité compétente de ce
-pays.
-5 Une copie de l’autorisation doit accompagner tout lot d’animaux.
-
-Art. 57b
-
-Annonce d’infractions
-
-L’Office fédéral transmet à l’Etat dans lequel l’entreprise est enregistrée des informations détaillées sur les infractions constatées si cet Etat est partie à la Convention
-européenne du 6 novembre 2003 sur la protection des animaux en transport international47.
+2. Ordonnance du 17 octobre 2001 sur les autorisations dans le domaine
+des médicaments47
+Art. 35, al. 2 et 3
+...
 
 46
 47
 
 26
 
-RS 455.1
-RS 0.452
+RS 455.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+RS 812.212.1. La modification mentionnée ci-dessous est insérée dans ladite
+ordonnance.
 
 Importation, transit et exportation d’animaux et de produits animaux
 
-Art. 57c
-
 916.443.10
 
-Plan de marche
+3. Ordonnance du 26 novembre 2003 sur le bétail de boucherie48
+Titre précédant l’art. 25a
+...
+Art. 25a
+...
 
-1 Si la durée du transport à destination ou en provenance de l’étranger dépasse huit
+4. Ordonnance du 27 juin 1995 sur les épizooties49
+Art. 303
+...
 
-heures, un plan de marche conforme au modèle de l’Office fédéral doit être établi
-pour le transport professionnel de bétail bovin, de buffles, de chevaux, de moutons,
-de chèvres et de porcs.
-2 La personne responsable du bien-être des animaux inscrit dans le plan de marche
-
-les heures et les lieux où les animaux ont été affouragés et abreuvés et où ils ont eu
-du repos. Le document doit être présenté sur demande à l’autorité compétente.
-Art. 57d
-
-Equipements particuliers
-
-Des équipements appropriés pour le chargement et le déchargement doivent être
-emportés dans les véhicules.
-Art. 57e
-
-Dispositions particulières
-
-1 Les femelles mammifères gestantes ne doivent pas être transportées pendant une
-
-période correspondant au moins à 10% de la durée de la gestation avant la mise bas,
-et pendant au moins une semaine après la mise bas.
-2 Les très jeunes mammifères ne doivent pas être transportés avant la cicatrisation
-
-complète de l’ombilic.
-3 Avant leur chargement en vue d’un transport international à titre professionnel, les
-
-animaux doivent être examinés par un vétérinaire officiel quant à leur aptitude au
-transport. Sont exceptés les transports de chevaux, si ces animaux sont munis d’un
-passeport pour chevaux.
-Art. 57f
-
-Transit d’animaux
-
-Le transit par la Suisse du bétail bovin, des buffles, des moutons, des chèvres et des
-porcs ne peut s’opérer que par le rail ou par avion.
-Art. 57g
-
-Transport par avion
-
-Le transport d’animaux par avion doit remplir les conditions fixées par l’IATA48.
-Art. 66a
-
-Exportation temporaire d’animaux pour leur faire subir des
-pratiques interdites
-
-1 L’exportation temporaire d’animaux en vue de leur faire subir des pratiques inter-
-
-dites visées aux art. 20, al. 1, et 22, al. 2, let. g, de la loi fédérale du 9 mars 1978 sur
-la protection des animaux49 et à l’art. 66, al. 1, let. d, h et k, de la présente ordonnance est interdite.
-2 Il est interdit de réimporter des animaux ayant subi des pratiques interdites visées à
-
-l’al. 1, s’ils ont été exportés dans le but de leur faire subir ces pratiques.
 48
 49
 
-http://www.iata.org/ps/publications/9105.htm
-RS 455
+RS 916.341. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+RS 916.401. La modification mentionnée ci-dessous est insérée dans ladite
+ordonnance.
 
 27
 
 916.443.10
-Art. 66b
-
-Agriculture
-
-Importation de chiens aux oreilles ou à la queue coupées
-
-1 L’importation de chiens ayant les oreilles ou la queue coupées est interdite.
-2 L’importation temporaire desdits chiens est autorisée s’il s’agit d’animaux appar-
-
-tenant à des personnes étrangères qui viennent en Suisse pour des vacances ou
-d’autres séjours de courte durée ou si le chien importé est un bien de déménagement.
-
-2. Ordonnance du 17 octobre 2001 sur les autorisations dans le domaine
-des médicaments50
-Art. 35, al. 2 et 3
-2 Le requérant doit veiller à ce que l’autorisation soit présentée au bureau de douane
-
-lors de l’importation.
-3 Lors de la taxation douanière, le bureau de douane décharge l’autorisation et la
-
-transmet à l’Institut de virologie et d’immunoprophylaxie de l’Office vétérinaire
-fédéral.
-
-3. Ordonnance du 26 novembre 2003 sur le bétail de boucherie51
-Titre précédant l’art. 25a
-
-Section 5
-Contrôle de la viande bovine de premier choix lors de son importation
-par voie aérienne
-Art. 25a
-
-Viande bovine de premier choix
-
-Le Service vétérinaire de frontière contrôle les lots de viande bovine de premier
-choix selon les critères fixés dans les Obligations contractées par la Suisse le
-12 avril 1979 en matière d’importation de viande bovine52, conformément aux
-instructions de l’Office fédéral de l’agriculture.
-
-50
-51
-52
 
 28
-
-RS 812.212.1
-RS 916.341
-RS 0.632.231.53
-
-Importation, transit et exportation d’animaux et de produits animaux
-
-916.443.10
-
-4. Ordonnance du 27 juin 1995 sur les épizooties53
-Art. 303
-
-Contrôles dans les abattoirs
-
-Le département règle:
-
-53
-
-a.
-
-l’examen des animaux de boucherie et le contrôle des carcasses dans les
-abattoirs en vue de détecter des épizooties; et
-
-b.
-
-les mesures à prendre sur la base des résultats de cet examen.
-
-RS 916.401
-
-29
-
-916.443.10
-
-30
 
 Agriculture
