@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.821"
 title: "Verordnung über die Bewertung und Einreihung subventionierter Funktionen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/29730/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/29733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6223"
 format: "pdf"
 ---
@@ -42,19 +42,18 @@ Personal und Organisation beschloss der Staatsrat, die Einreihung der
 bewerteten Funktionen zu bestätigen oder zu ändern. Somit wurde am 3.
 Mai 2004 eine Verordnung des Staatsrats zur Änderung des Beschlusses
 über die Einreihung der Funktionen des Staatspersonals erlassen.
-
+Für die Behandlung noch hängiger Anträge erteilte der Staatsrat der KBF ein
+drittes, mehr als 70 Funktionen betreffendes Mandat. Die ersten Bewertungen
 1
 
 Subventionierte Funktionen, Bewertung und Einreihung – V
 
 122.72.821
 
-Für die Behandlung noch hängiger Anträge erteilte der Staatsrat der KBF ein
-drittes, mehr als 70 Funktionen betreffendes Mandat. Die ersten
-Bewertungen betrafen Funktionen, die mit den neuen FH-/PHAusbildungslehrgängen verbunden sind, und zwei neue Referenzfunktionen.
-Die Ergebnisse wurden mit der Verordnung vom 17. August 2005 zur
-Änderung des Beschlusses über die Einreihung der Funktionen des
-Staatspersonals verabschiedet.
+betrafen Funktionen, die mit den neuen FH-/PH-Ausbildungslehrgängen
+verbunden sind, und zwei neue Referenzfunktionen. Die Ergebnisse wurden
+mit der Verordnung vom 17. August 2005 zur Änderung des Beschlusses
+über die Einreihung der Funktionen des Staatspersonals verabschiedet.
 Bestimmte Funktionen sind nicht in den Referenzfunktionen des Staates
 Freiburg aufgeführt (subventionierte Funktionen). Diese Funktionen
 betreffen nicht die Kantonsverwaltung, sondern die vom Staat Freiburg
@@ -70,11 +69,13 @@ entspricht.
 
 beschliesst:
 Art. 1
-In den subventionierten Institutionen, die in die Zuständigkeit der
-Direktion für Gesundheit und Soziales fallen, werden die nachstehend
-aufgeführten Funktionen bis zur Höhe der angegebenen Einreihung
-subventioniert.
+In den subventionierten Institutionen, die in die Zuständigkeit der Direktion
+für Gesundheit und Soziales fallen, werden die nachstehend aufgeführten
+Funktionen bis zur Höhe der angegebenen Einreihung subventioniert.
 Funktion
+
+Klasse
+
 Sanitätsleitstellendisponent/in
 Aktivierungstherapeut/in
 Werkstattleiter/in im sozialpädagogischen Bereich
@@ -84,14 +85,17 @@ Schwesternhilfe
 der Funktionen des Staates: Pflegeassistent/in)
 Sozialpädagoge/Sozialpädagogin
 
-Klasse
 14
 5–7
 16–17
-8
+8–10
 5–7
 
 17–18
+
+Art. 2
+Die Direktion für Gesundheit und Soziales erlässt Weisungen für die
+Anwendung dieser Verordnung.
 
 2
 
@@ -99,11 +103,9 @@ Subventionierte Funktionen, Bewertung und Einreihung – V
 
 122.72.821
 
-Art. 2
-Die Direktion für Gesundheit und Soziales erlässt Weisungen für die
-Anwendung dieser Verordnung.
 Art. 3
 1 Diese Verordnung tritt für alle aufgeführten Funktionen mit Ausnahme
+
 der Funktion Sozialpädagogin/Sozialpädagoge rückwirkend auf den 1.
 Januar 2006 in Kraft. Für die Funktion Sozialpädagogin/Sozialpädagoge
 gilt bis zum 1. Januar 2008 die Funktionsklasse 17.
