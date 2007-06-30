@@ -4,8 +4,8 @@ sr: "812.214.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/561"
 title: "Verordnung vom 22. Juni 2006 über die Gebühren des Schweizerischen Heilmittelinstituts (Heilmittel-Gebührenverordnung)"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20061001-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Schweizerischen Heilmittelinstituts
 (Heilmittel-Gebührenverordnung)
-vom 22. Juni 2006 (Stand am 12. September 2006)
+vom 22. Juni 2006 (Stand am 1. Juli 2007)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institut),
 gestützt auf Artikel 65 Absätze 4 und 5 und 72 Buchstabe f des Heilmittelgesetzes
@@ -21,7 +21,7 @@ vom 15. Dezember 20001 (HMG)
 und Artikel 69 der Betäubungsmittelverordnung vom 29. Mai 19962
 sowie Artikel 30 der Vorläuferverordnung vom 29. Mai 19963,
 verordnet:
-Art. 1
+Art. 14
 
 Grundsatz
 
@@ -29,11 +29,13 @@ Das Institut erhebt Gebühren:
 a.
 
 für die Verfügungen und Dienstleistungen (Verwaltungsakte), die es im
-Rahmen seiner Vollzugskompetenz im Bereich des Heilmittel- und Betäubungsmittelrechts erbringt;
+Rahmen seiner Vollzugskompetenz im Bereich des Heilmittel- und Betäubungsmittelrechts sowie des Transplantationsgesetzes vom 8. Oktober 20045
+erbringt;
 
 b.
 
-auf dem Verkauf zugelassener Arzneimittel in der Schweiz (Verkaufsabgabe).
+auf dem Verkauf zugelassener Arzneimittel und Transplantatprodukte in der
+Schweiz (Verkaufsabgabe).
 
 Art. 2
 
@@ -52,16 +54,11 @@ eine Dienstleistung beansprucht.
 2 Verkaufsabgaben
 
 müssen alle Zulassungsinhaberinnen entrichten, die in der
-Schweiz zugelassene Arzneimittel in Verkehr bringen.
+Schweiz zugelassene Arzneimittel und Transplantatprodukte in Verkehr bringen.6
 
 3 Sind mehrere Personen gemeinsam gebührenpflichtig, so haften sie für die gesamte
 
 Gebühr solidarisch.
-Art. 3
-
-Bemessung
-
-Die Gebühren bemessen sich nach den Ansätzen im Anhang zu dieser Verordnung.
 
 AS 2006 3681
 1
@@ -70,13 +67,26 @@ SR 812.21
 SR 812.121.1
 3
 SR 812.121.3
+4
+Fassung gemäss Ziff. I der V des Instituts vom 15. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2041).
+5
+SR 810.21
+6
+Fassung gemäss Ziff. I der V des Instituts vom 15. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2041).
 
 1
 
 812.214.5
-Art. 4
+Art. 3
 
 Heilmittel
+
+Bemessung
+
+Die Gebühren bemessen sich nach den Ansätzen im Anhang zu dieser Verordnung.
+Art. 4
 
 Zuschlag
 
@@ -127,11 +137,8 @@ Gebührenerlass
 1 Das Institut kann Gebühren auf begründetes Gesuch hin teilweise oder vollständig
 
 erlassen, wenn:
-a.
-
-die Zulassung oder der Vertrieb von wichtigen Arzneimitteln für seltene
-Krankheiten nur so gewährleistet werden kann;
-
+a.7 die Zulassung oder der Vertrieb von wichtigen Arzneimitteln für seltene
+Krankheiten oder von wichtigen Transplantatprodukten für seltene Krankheiten nur so gewährleistet werden kann;
 b.
 
 ein Gesuch zurückgezogen wird.
@@ -139,7 +146,19 @@ ein Gesuch zurückgezogen wird.
 2 Das Institut kann den Gebührenerlass an Bedingungen knüpfen und mit Auflagen
 
 verbinden.
+
+7
+
+2
+
+Fassung gemäss Ziff. I der V des Instituts vom 15. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2041).
+
+Heilmittel-Gebührenverordnung
+
 Art. 8
+
+812.214.5
 
 Veranlagung der Verkaufsabgabe
 
@@ -148,15 +167,9 @@ Veranlagung der Verkaufsabgabe
 sungsinhaberin fest.
 2 Die Zulassungsinhaberin hat für jedes Kalenderjahr eine Selbstdeklaration einzu-
 
-reichen; diese enthält die Anzahl der in der Schweiz in jeder Preisstufe in Verkehr
-gebrachten Arzneimittelpackungen und die entsprechenden Belege.
-
-2
-
-Heilmittel-Gebührenverordnung
-
-812.214.5
-
+reichen. Diese enthält die Anzahl der in der Schweiz in jeder Preisstufe in Verkehr
+gebrachten Arzneimittelpackungen und Einheiten von Transplantationsprodukten
+und die entsprechenden Belege.8
 3 Reicht sie die Selbstdeklaration trotz Mahnung nicht oder unvollständig ein, so
 
 schätzt das Institut die gemäss Absatz 2 zu deklarierenden Werte und nimmt die
@@ -196,6 +209,8 @@ Fälligkeit
 
 1 Die Gebühren und die Verkaufsabgabe werden fällig:
 
+8
+
 a.
 
 bei Verfügungen: mit deren Rechtskraft;
@@ -207,6 +222,15 @@ bei Verwaltungsakten ohne Verfügung: mit der Rechnungstellung;
 c.
 
 bei bestrittener Rechnung: mit der Rechtskraft der Gebührenverfügung.
+
+Fassung gemäss Ziff. I der V des Instituts vom 15. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2041).
+
+3
+
+812.214.5
+
+Heilmittel
 
 2 Die Zahlungsfrist beträgt 30 Tage ab Fälligkeit. Das Institut kann in besonderen
 
@@ -223,16 +247,11 @@ Verjährung
 Gebührenforderung bei der gebührenpflichtigen Person geltend gemacht wird.
 3 Mit der Unterbrechung beginnt die Verjährung von neuem.
 
-3
-
-812.214.5
 Art. 14
-
-Heilmittel
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 9. November 20014 über die Gebühren des Schweizerischen
+Die Verordnung vom 9. November 20019 über die Gebühren des Schweizerischen
 Heilmittelinstituts wird aufgehoben.
 Art. 15
 
@@ -240,7 +259,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2006 in Kraft.
 
-4
+9
 
 4
 
@@ -249,7 +268,7 @@ Diese Verordnung tritt am 1. Oktober 2006 in Kraft.
 Heilmittel-Gebührenverordnung
 
 812.214.5
-Anhang
+Anhang10
 
 I. Gebühren für Humanarzneimittel
 Franken
@@ -277,7 +296,7 @@ Herstellungsverfahrens
 d.
 
 Arzneimittels nach Artikel 12 der Arzneimittelverordnung vom
-17. Oktober 20015 (VAM) aufgrund einer Änderung
+17. Oktober 200111 (VAM) aufgrund einer Änderung
 an einem gentechnisch veränderten Organismus in einem
 Arzneimittel
 
@@ -313,7 +332,8 @@ g.
 
 2 Prüfung eines Gesuchs um vereinfachte Zulassung eines:
 
-5
+10
+11
 
 a.
 
@@ -349,13 +369,8 @@ Artikel 12 VAM
 
 3 000.–
 
-f.
-
-homöopathischen, anthroposophischen oder asiatischen
-Arzneimittels ohne Indikation
-
-1 500.–
-
+Bereinigt gemäss Ziff. II der V des Instituts vom 15. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2041).
 SR 812.212.21
 
 5
@@ -365,6 +380,11 @@ SR 812.212.21
 Heilmittel
 
 Franken
+
+f.
+
+homöopathischen, anthroposophischen oder asiatischen
+Arzneimittels ohne Indikation
 
 g.
 
@@ -393,6 +413,7 @@ Arzneimittels gegen lebensbedrohende Krankheiten
 
 3 000.–
 
+1 500.–
 500.–
 3 000.–
 
@@ -494,19 +515,19 @@ einer Zulassung für ein Herstellungsverfahren
 
 8 Prüfung eines Gesuchs um Änderung:
 
-a.
-
 6
-
-eines Arzneimittels mit wissenschaftlicher Begutachtung
-
-2 000.–
 
 Heilmittel-Gebührenverordnung
 
 812.214.5
 
 Franken
+
+a.
+
+eines Arzneimittels mit wissenschaftlicher Begutachtung
+
+2 000.–
 
 b.
 
@@ -590,12 +611,12 @@ für Arzneimittel
 
 400.–
 
-f.
-
 der Ein- oder Ausfuhr eines Arzneimittels, von Blut oder
 eines Blutprodukts
 
 100.–
+
+f.
 
 11 Prüfung eines Gesuchs um Umteilung in eine andere
 
@@ -634,13 +655,13 @@ Arzneimittel
 
 500.–
 
-d.
-
 von Einzelmeldungen für homöopathische, anthroposophische
 oder asiatische Arzneimittel ohne Indikation für jedes weitere
 Arzneimittel
 
 10.–
+
+d.
 
 7
 
@@ -688,6 +709,195 @@ c.
 einer Beilage zu einem Zertifikat
 
 100.–
+
+Ia. Gebühren für Transplantatprodukte
+Franken
+1 Prüfung eines Gesuchs um Zulassung eines:
+
+a.
+
+Transplantatprodukts
+
+3 000.–
+
+b.
+
+Transplantatprodukts im beschleunigten Verfahren
+
+10 000.–
+
+c.
+
+Herstellungsverfahrens
+
+3 000.–
+
+d.
+
+Transplantatprodukts nach Artikel 12 VAM
+
+3 000.–
+
+e.
+
+Transplantatprodukts nach Artikel 12 VAM im beschleunigten
+Verfahren
+
+10 000.–
+
+2 Prüfung eines Gesuchs um vereinfachte Zulassung eines Transplantat-
+
+produkts gegen lebensbedrohende Krankheiten:
+
+1 000.–
+
+3 Prüfung:
+
+a.
+b.
+
+der Qualitätsspezifikationen eines Transplantatprodukts im
+Rahmen eines Chargenfreigabegesuchs
+
+500.–
+
+eines Periodic Safety Update Report (PSUR) eines Transplantatprodukts
+
+500.–
+
+4 Prüfung eines Gesuchs um Durchführung des beschleunigten
+
+Zulassungsverfahrens für ein Transplantatprodukt
+
+500.–
+
+5 Kontrolle einer Zulassungsauflage oder -bedingung beim Monitored
+
+Release eines Transplantatprodukts
+
+500.–
+
+6 Prüfung eines Gesuchs um Änderung:
+
+8
+
+a.
+
+eines Transplantatprodukts im beschleunigten Verfahren
+
+b.
+
+einer Zulassung für ein Herstellungsverfahren
+
+5 000.–
+500.–
+
+Heilmittel-Gebührenverordnung
+
+812.214.5
+
+Franken
+7 Prüfung eines Gesuchs um Änderung:
+
+a.
+
+eines Transplantatprodukts mit wissenschaftlicher Begutachtung
+500.–
+
+b.
+c.
+
+eines Transplantatprodukts ohne wissenschaftliche Begutachtung
+
+200.–
+
+der Angaben und Texte auf Behälter und Packungsmaterial
+eines Transplantatprodukts (exkl. Packungsbeilage)
+
+100.–
+
+8 Prüfung eines Gesuchs um Anerkennung des Status als wichtiges
+
+Transplantatprodukt für seltene Krankheiten
+
+500.–
+
+9 Prüfung eines Gesuchs um Bewilligung:
+
+a.
+
+b.
+
+eines klinischen Versuchs der somatischen Gentherapie mit
+Transplantatprodukten, die gentechnisch veränderte Mikroorganismen enthalten
+der Änderung eines klinischen Versuchs der somatischen
+Gentherapie mit Transplantatprodukten oder mit Transplantatprodukten, die gentechnisch veränderte Mikroorganismen
+enthalten
+
+2 000.–
+
+500.–
+
+10 Prüfung eines Gesuchs um Verlängerung:
+
+a.
+
+der Zulassung eines Transplantatprodukts
+
+200.–
+
+b.
+
+der Zulassung für ein Herstellungsverfahren
+
+200.–
+
+11 Entgegennahme einer Meldung:
+
+a.
+
+für die Änderung eines Transplantatprodukts
+
+b.
+
+für einen klinischen Versuch mit einem Transplantatprodukt
+
+1 000.–
+
+200.–
+
+c.
+
+für die Änderung eines klinischen Versuchs mit einem Transplantatprodukt
+
+200.–
+
+12 Ausstellen oder Bestätigen:
+
+a.
+
+eines Betriebs-, Chargenfreigabe-, Einfuhr- oder
+Ausfuhrzertifikats
+
+100.–
+
+b.
+
+eines Produktzertifikats
+
+200.–
+
+c.
+
+einer Beilage zu einem Zertifikat
+
+100.–
+
+9
+
+812.214.5
+
+Heilmittel
 
 II. Gebühren für Medizinprodukte
 Franken
@@ -739,8 +949,6 @@ eines Arzneimittels mit bekanntem Wirkstoff
 
 2 Prüfung eines Gesuchs um vereinfachte Zulassung eines:
 
-8
-
 a.
 
 wichtigen Arzneimittels für seltene Krankheiten
@@ -753,12 +961,6 @@ Arzneimittels gegen lebensbedrohende Krankheiten
 (Art. 9 Abs. 4 HMG)
 
 500.–
-
-Heilmittel-Gebührenverordnung
-
-812.214.5
-
-Franken
 
 c.
 
@@ -794,6 +996,8 @@ von Änderungen einer Präparate-Monografie
 
 5 Prüfung eines Gesuchs um Änderung:
 
+10
+
 a.
 
 eines Arzneimittels mit wissenschaftlicher Begutachtung
@@ -811,6 +1015,12 @@ c.
 jedes weiteren Arzneimittel im Rahmen eines Sammelgesuchs
 
 125.–
+
+Heilmittel-Gebührenverordnung
+
+812.214.5
+
+Franken
 
 d.
 
@@ -871,6 +1081,9 @@ Franken
 1 Prüfung eines Gesuchs um Erteilung oder Erneuerung einer
 
 Betriebsbewilligung für:
+
+12
+
 a.
 
 die Herstellung von Arzneimitteln
@@ -888,13 +1101,6 @@ c.
 die Einfuhr von verwendungsfertigen Arzneimitteln
 
 500.–
-9
-
-812.214.5
-
-Heilmittel
-
-Franken
 
 d.
 
@@ -937,14 +1143,53 @@ den Handel mit und die Vermittlung von Betäubungsmitteln
 j.
 
 den Verkehr mit Vorläuferchemikalien nach Artikel 6 Absatz 1
-der Vorläuferverordnung vom 29. Mai 1996
+der Vorläuferverordnung vom 29. Mai 199612
 
 200.–
+
+SR 812.121.3
+
+11
+
+812.214.5
+
+Heilmittel
+
+Franken
 
 k.
 
 die Beimischung von Tierarzneimitteln auf betriebseigenen
 Anlagen
+
+500.–
+
+l.
+
+die Herstellung von Transplantatprodukten
+
+500.–
+
+m. den Grosshandel mit Transplantatprodukten
+
+500.–
+
+n.
+
+die Einfuhr von verwendungsfertigen Transplantatprodukten
+
+500.–
+
+o.
+
+die Ausfuhr von verwendungsfertigen Transplantatprodukten
+
+500.–
+
+p.
+
+den Handel mit Transplantatprodukten von der Schweiz aus im
+Ausland
 
 500.–
 
@@ -1021,12 +1266,48 @@ Anlagen
 
 200.–
 
+l.
+
+die Herstellung von Transplantatprodukten
+
+200.–
+
+m. den Grosshandel mit Transplantatprodukten
+
+200.–
+
+n.
+
+die Einfuhr von verwendungsfertigen Transplantatprodukten
+
+200.–
+
+o.
+
+die Ausfuhr von verwendungsfertigen Transplantatprodukten
+
+200.–
+
+p.
+
+den Handel mit Transplantatprodukten von der Schweiz aus im
+Ausland
+
+200.–
+
 3 Inspektion nach Aufwand pro halber Tag und Inspektor
 
 bzw. Inspektorin
 
+12
+
 800.–
 
+812.214.5
+
+Heilmittel-Gebührenverordnung
+
+Franken
 4 Prüfung eines Gesuchs um Bewilligung der Einfuhr oder Ausfuhr
 
 von Betäubungsmitteln, psychotropen Stoffen, Vorläufern oder
@@ -1034,18 +1315,10 @@ anderen Chemikalien, die zur Herstellung von Betäubungsmitteln und
 psychotropen Stoffen verwendet werden:
 a.
 
-10
-
 für einmalige Einfuhr oder Ausfuhr mit einem Warenwert
 bis zu 100 Franken
 
 50.–
-
-812.214.5
-
-Heilmittel-Gebührenverordnung
-
-Franken
 
 b.
 
@@ -1087,10 +1360,12 @@ Stufe
 15
 
 Fabrikabgabepreis des Arzneimittels
+oder Transplantatprodukts
 in Franken
 
-Abgabe
-pro verkaufte Packung
+Abgabe pro verkaufte
+Packung (pro Einheit
+Transplantatprodukt)
 in Franken
 
 0– 1.99
@@ -1125,10 +1400,10 @@ ab 1000
 3.1
 5
 
-11
+13
 
 812.214.5
 
-12
+14
 
 Heilmittel

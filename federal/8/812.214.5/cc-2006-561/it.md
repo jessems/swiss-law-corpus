@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/561"
 title: "Ordinanza del 22 giugno 2006 sugli emolumenti dell'Istituto svizzero per gli agenti terapeutici (Ordinanza sugli emolumenti per gli agenti terapeutici, OEAT)"
 short: "OEAT"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20061001-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per gli agenti terapeutici
 812.214.5
 
 (Ordinanza sugli emolumenti per gli agenti terapeutici, OEAT)
-del 22 giugno 2006 (Stato 12 settembre 2006)
+del 22 giugno 2006 (Stato 1° luglio 2007)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Istituto),
 visti gli articoli 65 capoversi 4 e 5 nonché 72 lettera f della legge del
@@ -25,20 +25,21 @@ visti gli articoli 65 capoversi 4 e 5 nonché 72 lettera f della legge del
 visto l’articolo 69 dell’ordinanza del 29 maggio 19962 sugli stupefacenti;
 visto l’articolo 30 dell’ordinanza del 29 maggio 19963 sui precursori (OPrec),
 ordina:
-Art. 1
+Art. 14
 
 Principio
 
 L’Istituto riscuote emolumenti:
 a.
 
-per le decisioni e le prestazioni (atti amministrativi) che fornisce nell’ambito
-della sua competenza esecutiva nel settore del diritto sugli agenti terapeutici
-e sugli stupefacenti;
+per le decisioni e le prestazioni di servizio (atti amministrativi) che fornisce
+nell’ambito della sua competenza esecutiva nel settore del diritto sugli agenti
+terapeutici e sugli stupefacenti nonché della legge dell’8 ottobre 20045 sui
+trapianti;
 
 b.
 
-sulla vendita di medicamenti omologati in Svizzera (tasse per la vendita).
+sulla vendita di medicamenti ed espianti standardizzati omologati in Svizzera (tasse per la vendita).
 
 Art. 2
 
@@ -54,18 +55,13 @@ b.
 
 domanda una prestazione.
 
-2 Tutti i titolari di omologazioni che immettono in commercio in Svizzera medica-
+2 Tutti i titolari di omologazioni che immettono in commercio in Svizzera medi-
 
-menti omologati sono tenuti a versare le tasse per la vendita.
+camenti ed espianti standardizzati omologati sono tenuti a versare le tasse per la
+vendita.6
 3 Se l’emolumento per una prestazione è dovuto da più persone congiuntamente,
 
 esse ne rispondono solidalmente.
-Art. 3
-
-Calcolo
-
-Gli emolumenti si calcolano secondo gli importi previsti nell’allegato della presente
-ordinanza.
 
 RU 2006 3681
 1
@@ -74,13 +70,27 @@ RS 812.21
 RS 812.121.1
 3
 RS 812.121.3
+4
+Nuovo testo giusta il n. I dell’O dell’Istituto del 15 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2041).
+5
+RS 810.21
+6
+Nuovo testo giusta il n. I dell’O dell’Istituto del 15 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2041).
 
 1
 
 812.214.5
-Art. 4
+Art. 3
 
 Sostanze terapeutiche
+
+Calcolo
+
+Gli emolumenti si calcolano secondo gli importi previsti nell’allegato della presente
+ordinanza.
+Art. 4
 
 Supplemento
 
@@ -132,11 +142,8 @@ Condono degli emolumenti
 1 L’Istituto può condonare gli emolumenti parzialmente o interamente su domanda
 
 giustificata, se:
-a.
-
-l’omologazione o lo smercio di medicamenti importanti per malattie rare
-può essere assicurato soltanto in questo modo;
-
+a.7 l’omologazione o lo smercio di medicamenti o di espianti standardizzati
+importanti per malattie rare può essere assicurato soltanto in questo modo;
 b.
 
 una domanda viene ritirata.
@@ -150,23 +157,26 @@ Determinazione della tassa per la vendita
 1 L’Istituto fissa la tassa per la vendita sulla base di una dichiarazione del titolare
 
 dell’omologazione.
-2 Il
+7
 
-titolare dell’omologazione deve presentare una dichiarazione per ogni anno
-civile; la dichiarazione comprende il numero delle confezioni di medicamenti
-immesse in commercio in Svizzera per ogni livello di prezzi e i giustificativi corrispondenti.
+2
 
+Nuovo testo giusta il n. I dell’O dell’Istituto del 15 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2041).
+
+Emolumenti per gli agenti terapeutici
+
+812.214.5
+
+2 Il titolare dell’omologazione deve presentare una dichiarazione autonoma per ogni
+
+anno civile. Questa comprende il numero delle confezioni di medicamenti immesse
+in commercio in Svizzera per ogni livello di prezzi e di unità di espianti standardizzati e i giustificativi corrispondenti.8
 3 Se, nonostante diffida, il titolare dell’omologazione non presenta la dichiarazione o
 
 presenta documenti incompleti, l’Istituto stima il valore da dichiarare secondo il
 capoverso 2 e fissa la tassa in base a tale stima.
-2
-
-Emolumenti per gli agenti terapeutici
-
 Art. 9
-
-812.214.5
 
 Costi presumibili
 
@@ -218,7 +228,18 @@ casi speciali l’Istituto può prorogare il termine di pagamento.
 3 Trascorso questo termine è dovuto un interesse di mora del cinque per cento
 
 all’anno.
+
+8
+
+Nuovo testo giusta il n. I dell’O dell’Istituto del 15 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2041).
+
+3
+
+812.214.5
 Art. 13
+
+Sostanze terapeutiche
 
 Prescrizione
 
@@ -227,16 +248,11 @@ Prescrizione
 valere il credito presso la persona tenuta a pagarlo.
 3 Con l’interruzione decorre un nuovo termine di prescrizione.
 
-3
-
-812.214.5
 Art. 14
-
-Sostanze terapeutiche
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 9 novembre 20014 sugli emolumenti dell’Istituto svizzero per gli
+L’ordinanza del 9 novembre 20019 sugli emolumenti dell’Istituto svizzero per gli
 agenti terapeutici è abrogata.
 Art. 15
 
@@ -244,7 +260,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2006.
 
-4
+9
 
 4
 
@@ -253,7 +269,7 @@ La presente ordinanza entra in vigore il 1° ottobre 2006.
 Emolumenti per gli agenti terapeutici
 
 812.214.5
-Allegato
+Allegato10
 
 I. Emolumenti per medicamenti per uso umano
 franchi
@@ -281,7 +297,7 @@ procedimento di fabbricazione
 d.
 
 medicamento di cui all’articolo 12 dell’ordinanza del
-17 ottobre 20015 sui medicamenti (OM) sulla base di una
+17 ottobre 200111 sui medicamenti (OM) sulla base di una
 modifica relativa a un organismo geneticamente modificato
 in un medicamento
 
@@ -317,7 +333,8 @@ g.
 
 2 Esame di una domanda per l’omologazione semplificata di un:
 
-5
+10
+11
 
 a.
 
@@ -353,13 +370,8 @@ secondo l’articolo 12 OM
 
 3 000.–
 
-f.
-
-medicamento omeopatico, antroposofico o asiatico senza
-indicazione
-
-1 500.–
-
+Aggiornato dal n. II dell’O dell’Istituto del 15 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2041).
 RS 812.212.21
 
 5
@@ -369,6 +381,11 @@ RS 812.212.21
 Sostanze terapeutiche
 
 franchi
+
+f.
+
+medicamento omeopatico, antroposofico o asiatico senza
+indicazione
 
 g.
 
@@ -399,6 +416,7 @@ medicamento per malattie suscettibili di avere esito letale
 
 3 000.–
 
+1 500.–
 500.–
 
 3 Esame di una domanda per l’omologazione di un medicamento con
@@ -695,6 +713,204 @@ un allegato a un certificato
 
 100.–
 
+Ia. Emolumenti per espianti standardizzati
+franchi
+1 Esame di una domanda per l’omologazione di un:
+
+a.
+
+un espianto standardizzato
+
+3 000.–
+
+b.
+
+un espianto standardizzato nell’ambito della procedura
+accelerata
+
+10 000.–
+
+c.
+
+procedimento di fabbricazione
+
+3 000.–
+
+d.
+
+espianto standardizzato di cui all’articolo 12 OM
+
+3 000.–
+
+e.
+
+espianto standardizzato di cui all’articolo 12 OM nell’ambito
+della procedura accelerata
+
+10 000.–
+
+2 Esame di una domanda per un’omologazione semplificata di
+
+un espianto standardizzato per malattie suscettibili di avere esito letale
+
+1 000.–
+
+3 Esame di:
+
+a.
+
+le specifiche sulla qualità di un espianto standardizzato
+nell’ambito di una domanda di liberazione dei lotti
+
+500.–
+
+b.
+
+un Periodic Safety Update Report (PSUR)
+
+500.–
+
+4 Esame di una domanda per l’esecuzione di una procedura
+
+di omologazione accelerata per un espianto
+standardizzato
+
+500.–
+
+5 Controllo di un onere o di una condizione di omologazione in caso
+
+di Monitored Release di un espianto standardizzato
+
+8
+
+500.–
+
+Emolumenti per gli agenti terapeutici
+
+812.214.5
+
+franchi
+6 Esame di una domanda per la modifica di:
+
+a.
+b.
+
+un espianto standardizzato nell’ambito
+della procedura accelerata
+un’omologazione per un procedimento di fabbricazione
+
+5 000.–
+500.–
+
+7 Esame di una domanda per la modifica di:
+
+a.
+b.
+c.
+
+un espianto standardizzato con perizia
+scientifica
+
+500.–
+
+un espianto standardizzato senza perizia
+scientifica
+
+200.–
+
+dati e testi apposti su contenitori e confezioni di
+un espianto standardizzato
+(escluso il foglietto illustrativo)
+
+100.–
+
+8 Esame di una domanda per il riconoscimento dello statuto di espianto
+
+standardizzato importante per malattie rare
+
+500.–
+
+9 Esame di una domanda per l’autorizzazione:
+
+a.
+
+di una sperimentazione clinica della terapia genica somatica
+con un espianto standardizzato o con espianti standardizzati
+che contengono microrganismi geneticamente modificati
+
+2 000.–
+
+b.
+
+della modifica di una sperimentazione clinica della terapia
+genica somatica con un espianto standardizzato o con espianti
+standardizzati che contengono microrganismi geneticamente
+modificati
+
+500.–
+
+10 Esame di una domanda per la proroga:
+
+a.
+
+dell’omologazione di un espianto standardizzato
+
+200.–
+
+b.
+
+dell’omologazione per un procedimento di fabbricazione
+
+200.–
+
+11 Ricezione di una notifica:
+
+a.
+
+per la modifica di un espianto standardizzato
+
+200.–
+
+b.
+
+per una sperimentazione clinica con un espianto standardizzato
+
+1 000.–
+
+c.
+
+per la modifica di una sperimentazione clinica con un espianto
+standardizzato
+
+200.–
+
+12 Rilascio o conferma di:
+
+a.
+
+un certificato di esercizio, di liberazione dei lotti,
+di importazione o di esportazione
+
+100.–
+
+b.
+
+un certificato per un prodotto
+
+200.–
+
+c.
+
+un allegato a un certificato
+
+100.–
+
+9
+
+812.214.5
+
+Sostanze terapeutiche
+
 II. Emolumenti per dispositivi medici
 franchi
 1 Designazione di un servizio di valutazione della conformità per
@@ -726,13 +942,7 @@ non conforme
 
 dispositivo medico
 
-8
-
 300.–
-
-Emolumenti per gli agenti terapeutici
-
-812.214.5
 
 III. Emolumenti per medicamenti veterinari
 franchi
@@ -796,6 +1006,8 @@ modifiche di una monografia dei preparati
 
 5 Esame di una domanda per la modifica di:
 
+10
+
 a.
 
 un medicamento con perizia scientifica
@@ -808,6 +1020,12 @@ un medicamento senza perizia scientifica
 
 250.–
 
+Emolumenti per gli agenti terapeutici
+
+812.214.5
+
+franchi
+
 c.
 
 ogni altro medicamento nell’ambito di una domanda collettiva
@@ -819,9 +1037,10 @@ d.
 dati e testi apposti su contenitori e confezioni di un
 medicamento (escluso il foglietto illustrativo)
 
+125.–
+
 6 Esame di una domanda per la proroga dell’omologazione di
 
-125.–
 250.–
 
 un medicamento
@@ -866,17 +1085,14 @@ un allegato a un certificato
 
 100.–
 
-9
-
-812.214.5
-
-Sostanze terapeutiche
-
 IV. Emolumenti per autorizzazioni di esercizio e ispezioni
 franchi
-1 Esame di una domanda per il rilascio o il rinnovo di
+1 Esame di una domanda per il rilascio o il rinnovo di un’autorizzazione
 
-un’autorizzazione di esercizio per:
+di esercizio per:
+
+12
+
 a.
 
 la fabbricazione di medicamenti
@@ -909,8 +1125,8 @@ il commercio di medicamenti dalla Svizzera all’estero
 
 f.
 
-il prelievo di sangue per trasfusioni o per la fabbricazione di
-medicamenti di cui all’articolo 34 LATer
+il prelievo di sangue per trasfusioni o per la fabbricazione
+di medicamenti di cui all’articolo 34 LATer
 
 500.–
 
@@ -922,8 +1138,7 @@ la fabbricazione e la lavorazione di stupefacenti
 
 h.
 
-la coltivazione di piante o di funghi per l’ottenimento di
-stupefacenti
+la coltivazione di piante o funghi per estrarne stupefacenti
 
 500.–
 
@@ -935,10 +1150,20 @@ il commercio e la mediazione di stupefacenti
 
 j.
 
-il commercio di prodotti chimici precursori di cui all’articolo 6
-capoverso 1 OPrec
+il commercio di precursori di cui all’articolo 6 capoverso 1
+dell’ordinanza del 29 maggio 199612 sui precursori
 
 200.–
+
+RS 812.121.3
+
+11
+
+812.214.5
+
+Sostanze terapeutiche
+
+franchi
 
 k.
 
@@ -947,13 +1172,38 @@ all’azienda
 
 500.–
 
+l.
+
+la fabbricazione di espianti standardizzati
+
+500.–
+
+m. il commercio all’ingrosso di espianti standardizzati
+
+500.–
+
+n.
+
+l’importazione di espianti standardizzati pronti per l’uso
+
+500.–
+
+o.
+
+l’esportazione di espianti standardizzati pronti per l’uso
+
+500.–
+
+p.
+
+il commercio di espianti standardizzati dalla Svizzera all’estero
+
+500.–
+
 2 Esame di una domanda per la modifica di un’autorizzazione
 
-di esercizio o ricezione di una notifica di una modifica importante agli
-impianti, all’attrezzatura o ai procedimenti per:
-
-10
-
+di esercizio o ricezione di una notifica di una modifica importante
+agli impianti, all’attrezzatura o ai procedimenti per:
 a.
 
 la fabbricazione di medicamenti
@@ -999,8 +1249,7 @@ la fabbricazione e la lavorazione di stupefacenti
 
 h.
 
-la coltivazione di piante o di funghi per l’ottenimento di
-stupefacenti
+la coltivazione di piante o di funghi per estrarne stupefacenti
 
 200.–
 
@@ -1012,7 +1261,7 @@ il commercio e la mediazione di stupefacenti
 
 j.
 
-il commercio di prodotti chimici precursori
+il commercio di precursori
 
 100.–
 
@@ -1023,33 +1272,66 @@ all’azienda
 
 200.–
 
-812.214.5
+l.
 
-Emolumenti per gli agenti terapeutici
+la fabbricazione di espianti standardizzati
 
-franchi
-3 Ispezione, per mezza giornata e per ispettore
+200.–
+
+m. il commercio all’ingrosso di espianti standardizzati
+
+200.–
+
+n.
+
+l’importazione di espianti standardizzati pronti per l’uso
+
+200.–
+
+o.
+
+l’esportazione di espianti standardizzati pronti per l’uso
+
+200.–
+
+p.
+
+il commercio di espianti standardizzati dalla Svizzera all’estero
+
+200.–
+
+3 Ispezione per mezza giornata e per ispettore
 
 800.–
 
 4 Esame di una domanda per l’autorizzazione di importazione
 
 o di esportazione di stupefacenti, sostanze psicotrope, precursori
-o altre sostanze chimiche impiegate nella fabbricazione di stupefacenti e
-sostanze psicotrope:
+o altre sostanze chimiche impiegate nella fabbricazione di stupefacenti
+e sostanze psicotrope:
 a.
-b.
-c.
+
+12
 
 per un’unica importazione o esportazione con un valore
 delle merci fino a 100 franchi
 
 50.–
 
+812.214.5
+
+Emolumenti per gli agenti terapeutici
+
+franchi
+
+b.
+
 per un’unica importazione o esportazione con un valore
 delle merci oltre 100 franchi
 
 100.–
+
+c.
 
 per l’importazione e l’esportazione generali
 
@@ -1062,7 +1344,7 @@ Emolumento amministrativo in funzione del tempo impiegato, all’ora
 
 200.–
 
-VI. Tassa per la vendita di medicamenti
+VI. Tassa per la vendita di medicamenti e espianti standardizzati
 Livello
 
 1
@@ -1082,13 +1364,12 @@ Livello
 15
 
 Prezzo di fabbrica per la consegna di un
-medicamento
-
-Tassa per confezione
-venduta
-
+medicamento o di un espianto standardizzato
 in franchi
 
+Tassa per confezione
+venduta (per unità di
+espianti standardizzati)
 in franchi
 
 0– 1.99
@@ -1123,10 +1404,10 @@ a partire da 1000
 3.1
 5
 
-11
+13
 
 812.214.5
 
-12
+14
 
 Sostanze terapeutiche
