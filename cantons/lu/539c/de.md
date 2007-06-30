@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/52739/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/52743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "pdf"
 ---
@@ -26,75 +26,62 @@ I. Aufgaben der Universität
 
 Forschung
 
-Die Universität Luzern forscht, indem sie wissenschaftliche Untersuchungen durchführt und an nationalen
+1 Die Universität Luzern forscht, indem sie wissenschaftliche Untersuchungen durchführt und an nationalen
+
 und internationalen Forschungsvorhaben mitwirkt.
-1
 
-2
+2 Die Forschung berücksichtigt die Bedürfnisse der Lehre und die Fragestellungen unserer Gesellschaft.
 
-Die Forschung berücksichtigt die Bedürfnisse der Lehre und die Fragestellungen unserer Gesellschaft.
-
-3
-
-Das Nähere wird im Leitbild festgelegt.
+3 Das Nähere wird im Leitbild festgelegt.
 
 §2
 
 Lehre
 
-Die Universität Luzern bildet Studierende für eine qualifizierte Tätigkeit in den Wissenschaftsbereichen
+1 Die Universität Luzern bildet Studierende für eine qualifizierte Tätigkeit in den Wissenschaftsbereichen
+
 ihrer Fakultäten und für entsprechende Berufe aus, vermittelt das notwendige und methodische Wissen und
 fördert persönliche sowie soziale Kompetenzen.
-1
 
-Die Lehre beruht auf dem jeweiligen Stand des Wissens in den einzelnen Fächern und auf der Forschung
+2 Die Lehre beruht auf dem jeweiligen Stand des Wissens in den einzelnen Fächern und auf der Forschung
+
 der Professorinnen und Professoren sowie der wissenschaftlichen Mitarbeiterinnen und Mitarbeiter der
 Universität. Sie verfolgt, über die Vermittlung von Fachwissen hinaus, das Ziel, die Studierenden zu
 wissenschaftlichem Fragen und Denken und, durch Beteiligung an der Forschung, zu selbständiger
 wissenschaftlicher Arbeit anzuleiten.
-2
 
-Zur Lehre gehört auch die Pflege fächerübergreifender Gebiete und die Vorbereitung der Studierenden auf
+3 Zur Lehre gehört auch die Pflege fächerübergreifender Gebiete und die Vorbereitung der Studierenden auf
+
 fächerübergreifendes Arbeiten.
-3
 
-4
-
-Das Nähere wird im Leitbild festgelegt.
+4 Das Nähere wird im Leitbild festgelegt.
 
 §3
 
 Nachwuchsförderung
 
-Die Universität Luzern bildet den wissenschaftlichen Nachwuchs heran und fördert ihn. Die Förderung ist
+1 Die Universität Luzern bildet den wissenschaftlichen Nachwuchs heran und fördert ihn. Die Förderung ist
+
 auf eine zukünftige Tätigkeit sowohl in der Forschung als auch in der Lehre ausgerichtet. Sie berücksichtigt
 die Chancengleichheit der Geschlechter.
-1
 
-Sie sieht, insbesondere in Zusammenarbeit mit Bundesorganen, anderen Universitäten und Hochschulen,
+2 Sie sieht, insbesondere in Zusammenarbeit mit Bundesorganen, anderen Universitäten und Hochschulen,
+
 besondere Förderungsmassnahmen und Förderungsprogramme für den wissenschaftlichen Nachwuchs vor.
 Dabei trägt sie dem Praxisbezug Rechnung.
-2
-
 §4
 
 Dienstleistungen
 
-Die Universität Luzern erbringt im Rahmen ihrer personellen und sachlichen Möglichkeiten
+1 Die Universität Luzern erbringt im Rahmen ihrer personellen und sachlichen Möglichkeiten
+
 wissenschaftliche Dienstleistungen zugunsten Dritter.
-1
 
-2
+2 Dienstleistungen dürfen Forschung und Lehre nicht behindern. Sie sind sinnvoll in diese zu integrieren.
 
-Dienstleistungen dürfen Forschung und Lehre nicht behindern. Sie sind sinnvoll in diese zu integrieren.
+3 Dienstleistungen sind wettbewerbsgerecht, in der Regel mindestens kostendeckend in Rechnung zu stellen.
 
-3
-
-Dienstleistungen sind wettbewerbsgerecht, in der Regel mindestens kostendeckend in Rechnung zu stellen.
-
-4
-
-Die Einzelheiten sowie die Verwendung der Erträge werden in einem besonderen Reglement festgelegt.
+4 Die Einzelheiten sowie die Verwendung der Erträge werden in einem besonderen Reglement festgelegt.
 
 2. Übrige Aufgaben
 
@@ -102,30 +89,28 @@ Die Einzelheiten sowie die Verwendung der Erträge werden in einem besonderen Re
 
 Weiterbildung
 
-Die Weiterbildung ist eine gesamtuniversitäre Aufgabe und wird in der Form von Nachdiplomstudien,
+1 Die Weiterbildung ist eine gesamtuniversitäre Aufgabe und wird in der Form von Nachdiplomstudien,
+
 Zertifikats- und Weiterbildungskursen sowie in besonderen Lehrveranstaltungen, die für eine breitere
 Öffentlichkeit bestimmt sind, angeboten.
-1
 
-Sie wird durch die Fakultäten, die Seminare und Institute sowie die weiteren Organisationseinheiten
+2 Sie wird durch die Fakultäten, die Seminare und Institute sowie die weiteren Organisationseinheiten
+
 getragen.
-2
 
-Das Weiterbildungsangebot wird durch Studiengebühren, Beiträge Dritter sowie Mittel der Universität
+3 Das Weiterbildungsangebot wird durch Studiengebühren, Beiträge Dritter sowie Mittel der Universität
+
 finanziert.
-3
 
-Die Fakultäten legen ihr Weiterbildungsangebot, die Voraussetzungen für die Zulassung zu den
+4 Die Fakultäten legen ihr Weiterbildungsangebot, die Voraussetzungen für die Zulassung zu den
+
 Weiterbildungsstudien und die Abschlüsse fest.
-4
-
 §6
 
 Mitwirkung an anderen Ausbildungen
 
 Die Universität Luzern wirkt im Rahmen ihrer Kapazitäten an der Lehrerinnen- und Lehrerbildung sowie an
 weiteren Ausbildungsgängen, insbesondere im Fachhochschul- und sonstigen Tertiärbereich (Campus
-
 Luzern), mit.
 §7
 
@@ -136,19 +121,16 @@ Die Universität Luzern sorgt für den Wissenstransfer in Gesellschaft und Wirts
 
 Qualitätssicherung
 
-Die Universität Luzern sorgt dafür, dass auf allen Stufen und in allen Bereichen ihrer Tätigkeit,
+1 Die Universität Luzern sorgt dafür, dass auf allen Stufen und in allen Bereichen ihrer Tätigkeit,
+
 insbesondere in Forschung, Lehre und Nachwuchsförderung, die Qualität ermittelt, gesichert und verbessert
 wird.
-1
 
-2
+2 Die Qualitätssicherung orientiert sich an bereichsspezifischen und international anerkannten Massstäben.
 
-Die Qualitätssicherung orientiert sich an bereichsspezifischen und international anerkannten Massstäben.
+3 Sie wird im Rahmen der von den schweizerischen Universitäten dafür entwickelten Instrumente
 
-Sie wird im Rahmen der von den schweizerischen Universitäten dafür entwickelten Instrumente
 wahrgenommen.
-3
-
 §9
 
 Ethische Verantwortung
@@ -156,15 +138,14 @@ Ethische Verantwortung
 Die Wahrnehmung der ethischen Verantwortung in Forschung, Lehre und Dienstleistung obliegt allen an der
 Universität Tätigen, insbesondere den Wissenschafterinnen und Wissenschaftern.
 § 10
-1
 
 Kommunikation
 
-Die Universität Luzern pflegt eine umfassende Kommunikation nach innen und aussen.
+1 Die Universität Luzern pflegt eine umfassende Kommunikation nach innen und aussen.
 
-Die Verantwortung für die Festlegung eines gesamtuniversitären Kommunikationskonzepts liegt bei der
+2 Die Verantwortung für die Festlegung eines gesamtuniversitären Kommunikationskonzepts liegt bei der
+
 Rektorin oder dem Rektor.
-2
 
 II. Organisation der Universität
 
@@ -180,17 +161,12 @@ und in diesem Statut festgelegten Aufgaben wahr. Insbesondere erlässt er eine H
 
 Rektorin oder Rektor
 
-1
+1 Der Rektorin oder dem Rektor obliegt die operative Leitung der Universität Luzern.
 
-Der Rektorin oder dem Rektor obliegt die operative Leitung der Universität Luzern.
-
-2
-
-Der Rektorin oder dem Rektor obliegen die folgenden Aufgaben in abschliessender Kompetenz. Sie oder er
+2 Der Rektorin oder dem Rektor obliegen die folgenden Aufgaben in abschliessender Kompetenz. Sie oder er
 
 a. unterbreitet dem Universitätsrat zuhanden des Regierungsrates den Leistungsauftrag und ist
 verantwortlich für dessen Umsetzung,
-
 b. beantragt beim Universitätsrat die Verabschiedung des Finanz- und Entwicklungsplans zuhanden des
 Regierungsrates,
 c.
@@ -232,26 +208,20 @@ s. erstattet Bericht an den Universitätsrat, kann für bestimmte Aufgaben Deleg
 alle gesamtuniversitären Geschäfte, soweit die Universitätsgesetzgebung keine anderen Zuständigkeiten
 vorsieht.
 
-Die Rektorin oder der Rektor kann nach Anhören des Senats beim Universitätsrat zur Unterstützung bei der
+3 Die Rektorin oder der Rektor kann nach Anhören des Senats beim Universitätsrat zur Unterstützung bei der
+
 ihr oder ihm übertragenen Aufgaben die Wahl von Prorektorinnen und Prorektoren beantragen. Deren
 Amtsdauer beträgt in der Regel zwei Jahre.
-3
 
-4
-
-Die Rektorin oder der Rektor regelt ihre beziehungsweise seine Stellvertretung.
+4 Die Rektorin oder der Rektor regelt ihre beziehungsweise seine Stellvertretung.
 
 § 13
 
 Senat
 
-1
+1 Der Senat steht der Rektorin oder dem Rektor als Führungs- und Koordinationsorgan zur Seite.
 
-Der Senat steht der Rektorin oder dem Rektor als Führungs- und Koordinationsorgan zur Seite.
-
-2
-
-Der Senat
+2 Der Senat
 
 a.
 
@@ -281,38 +251,36 @@ l. wählt Angehörige der Universität in wissenschafts- und hochschulpolitische
 Kommissionen und Delegationen auf Universitätsebene,
 m. prüft das Ausbildungs-, Prüfungs-, Promotions- und Habilitationsrecht sowie die Lehrpläne und
 Studienordnungen der einzelnen Fakultäten und stellt entsprechend Antrag an den Universitätsrat,
-n. genehmigt die Fakultätsreglemente.
+n. genehmigt die Fakultätsreglemente,
+o. verleiht den Titel eines Ehrensenators oder einer Ehrensenatorin der Universität; er regelt das Nähere in
+einem Reglement 2a .
 
-Der Senat versammelt sich auf Anordnung der Rektorin oder des Rektors oder auf Verlangen von
+3 Der Senat versammelt sich auf Anordnung der Rektorin oder des Rektors oder auf Verlangen von
+
 mindestens drei stimmberechtigten Mitgliedern. Die Rektorin oder der Rektor leitet die Senatssitzung.
-3
 
-4
-
-Der Senat erlässt ein Organisationsreglement.
+4 Der Senat erlässt ein Organisationsreglement.
 
 § 14
 
 Verwaltungsdirektorin oder Verwaltungsdirektor
 
-Der Universitätsrat wählt auf Antrag der Rektorin oder des Rektors eine Verwaltungsdirektorin oder einen
+1 Der Universitätsrat wählt auf Antrag der Rektorin oder des Rektors eine Verwaltungsdirektorin oder einen
+
 Verwaltungsdirektor.
-1
 
-Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist der Rektorin oder dem Rektor unterstellt und
+2 Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist der Rektorin oder dem Rektor unterstellt und
+
 unterstützt sie oder ihn in der betrieblichen Leitung der Universität Luzern.
-2
 
-Sie oder er trägt die Verantwortung für das Finanz- und Rechnungswesen, das Personalmanagement, die
+3 Sie oder er trägt die Verantwortung für das Finanz- und Rechnungswesen, das Personalmanagement, die
+
 Infrastruktur und das Beschaffungswesen der Universität Luzern. Insbesondere
-3
-
 a. erbringt sie oder er im Auftrag der Rektorin oder des Rektors zentrale Dienstleistungen für die
 Gesamtuniversität sowie für die Fakultäten und Institute,
 b. stellt sie oder er den Führungsinstanzen der Universität Luzern Informationen, Instrumente und
 Dienstleistungen, die für die Führung und Entwicklung der Universität erforderlich sind, stufengerecht zur
 Verfügung,
-
 c.
 
 leitet sie oder er die Administration der Universität Luzern und die Universitätskanzlei,
@@ -327,9 +295,9 @@ Rahmen von Zielsetzung und Leistungsauftrag der Universität Luzern zur Verfügu
 g. ist sie oder er zuhanden der Rektorin oder des Rektors für die Erstellung und den Vollzug des Budgets
 verantwortlich.
 
-Die Rektorin oder der Rektor kann der Verwaltungsdirektorin oder dem Verwaltungsdirektor weitere
+4 Die Rektorin oder der Rektor kann der Verwaltungsdirektorin oder dem Verwaltungsdirektor weitere
+
 Aufgaben zur selbständigen Erledigung übertragen.
-4
 
 2. Organisation und Aufgaben der Fakultäten und Institute
 
@@ -362,17 +330,12 @@ g.
 für die Pflege der Beziehungen zu anderen Forschungs- und Bildungseinrichtungen.
 Dekanin oder Dekan
 
-1
+1 Die Dekanin oder der Dekan hat die operative Leitung der Fakultät inne.
 
-Die Dekanin oder der Dekan hat die operative Leitung der Fakultät inne.
-
-2
-
-Sie oder er führt die Geschäfte der Fakultät. Sie oder er
+2 Sie oder er führt die Geschäfte der Fakultät. Sie oder er
 
 a. ist verantwortlich für die Personalführung, für die Personalplanung sowie für die Fortbildung und die
 Information des Personals,
-
 b. vertritt die Fakultät nach innen und nach aussen,
 c.
 
@@ -402,13 +365,11 @@ l.
 
 erledigt alle Geschäfte der Fakultät, soweit kein anderes Organ zuständig ist.
 
-Die Fakultätsversammlung kann der Dekanin oder dem Dekan eine Prodekanin oder einen Prodekan zur
+3 Die Fakultätsversammlung kann der Dekanin oder dem Dekan eine Prodekanin oder einen Prodekan zur
+
 Seite stellen. Deren Amtsdauer beträgt in der Regel zwei Jahre.
-3
 
-4
-
-Die Dekanin oder der Dekan regelt ihre beziehungsweise seine Stellvertretung.
+4 Die Dekanin oder der Dekan regelt ihre beziehungsweise seine Stellvertretung.
 
 § 17
 
@@ -419,10 +380,9 @@ Die Fakultäten organisieren die Dekanatsverwaltung.
 
 Fakultätsversammlung
 
-Die Fakultätsversammlung steht der Dekanin oder dem Dekan als Entscheidungs-, Konsultations- und
-Koordinationsorgan zur Seite. Sie setzt sich zusammen aus Mitgliedern folgender Gruppierungen:
-1
+1 Die Fakultätsversammlung steht der Dekanin oder dem Dekan als Entscheidungs-, Konsultations- und
 
+Koordinationsorgan zur Seite. Sie setzt sich zusammen aus Mitgliedern folgender Gruppierungen:
 a.
 
 den hauptamtlichen Professorinnen und Professoren,
@@ -440,16 +400,13 @@ dem administrativen und technischen Personal.
 
 Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultätsreglement festgelegt.
 
-2
-
-Die Fakultätsversammlung hat insbesondere die Aufgaben
+2 Die Fakultätsversammlung hat insbesondere die Aufgaben
 
 a.
 
 das Fakultätsreglement zu erlassen,
 
 b. Antrag auf Schaffung oder Änderung von Studiengängen und den Erlass oder die Änderung der
-
 entsprechenden Reglemente zu stellen,
 c.
 
@@ -468,56 +425,48 @@ g.
 
 Kommissionen zu wählen.
 
-3
-
-Im Fakultätsreglement können der Fakultätsversammlung weitere Aufgaben übertragen werden.
+3 Im Fakultätsreglement können der Fakultätsversammlung weitere Aufgaben übertragen werden.
 
 § 19
 
 Verleihung akademischer Titel
 
-Wer die entsprechenden Leistungen erbracht hat, hat Anspruch auf den mit dem universitären Abschluss
+1 Wer die entsprechenden Leistungen erbracht hat, hat Anspruch auf den mit dem universitären Abschluss
+
 verbundenen Titel. Dieser wird von der Fakultät verliehen.
-1
 
-2
+2 Die Fakultät entzieht Titel, die durch Täuschung erworben oder irrtümlich verliehen wurden.
 
-Die Fakultät entzieht Titel, die durch Täuschung erworben oder irrtümlich verliehen wurden.
+3 Titel können entzogen werden, wenn die Trägerin oder der Träger in schwerwiegender Weise gegen die
 
-Titel können entzogen werden, wenn die Trägerin oder der Träger in schwerwiegender Weise gegen die
 Regeln der wissenschaftlichen Lauterkeit verstossen hat.
-3
 
 b. Seminare
 § 20
 
 Organisation und Aufgaben
 
-Die Seminare regeln ihre Organisation und die Wahl der Seminarleitung in einem Reglement. Reglement
-und Wahl der Leitung bedürfen der Genehmigung durch die Dekanin oder den Dekan.
-1
+1 Die Seminare regeln ihre Organisation und die Wahl der Seminarleitung in einem Reglement. Reglement
 
-Die Seminarleitung sorgt für die Koordination der entsprechenden Studiengänge und ist verantwortlich für
+und Wahl der Leitung bedürfen der Genehmigung durch die Dekanin oder den Dekan.
+
+2 Die Seminarleitung sorgt für die Koordination der entsprechenden Studiengänge und ist verantwortlich für
+
 einen für die Studierenden und für die Forschungstätigkeit förderlichen Betrieb. Sie erstellt das Budget des
 Seminars zuhanden der Dekanin oder des Dekans.
-2
 
-3
-
-Für das Theologische Seminar Dritter Bildungsweg bleiben besondere Bestimmungen vorbehalten.
+3 Für das Theologische Seminar Dritter Bildungsweg bleiben besondere Bestimmungen vorbehalten.
 
 c. Institute
 § 21
 
 Organisation und Aufgaben
 
-Die Institute regeln ihre Organisation und die Wahl der Institutsleitung in einem Reglement. Reglement und
-Wahl der Leitung bedürfen der Genehmigung durch die Rektorin oder den Rektor. 2a
-1
+1 Die Institute regeln ihre Organisation und die Wahl der Institutsleitung in einem Reglement. Reglement
 
-2
+und Wahl der Leitung bedürfen der Genehmigung durch die Rektorin oder den Rektor. 2b
 
-Den Instituten obliegen insbesondere folgende Aufgaben:
+2 Den Instituten obliegen insbesondere folgende Aufgaben:
 
 a. die gezielte Wahrnehmung eines umschriebenen Wissenschaftsbereiches insbesondere in koordinierter
 Forschung und Dienstleistung,
@@ -526,9 +475,9 @@ c. die Bereitstellung eines Lehr- und Weiterbildungsangebots im Wissenschafts-, 
 Forschungsbereich des Instituts,
 d. die Erstellung des Budgets des Instituts zuhanden der Dekanin oder des Dekans.
 
-Für das Katechetische Institut Luzern (KIL) und das Institut für Fort- und Weiterbildung (IFOK) bleiben
+3 Für das Katechetische Institut Luzern (KIL) und das Institut für Fort- und Weiterbildung (IFOK) bleiben
+
 besondere Bestimmungen vorbehalten.
-3
 
 3. Kommissionen auf Universitätsebene
 
@@ -536,128 +485,117 @@ besondere Bestimmungen vorbehalten.
 
 Errichtung und Aufgaben
 
-Der Senat kann zur Wahrnehmung bestimmter Aufgaben und zur Bearbeitung besonderer Fragen auf
+1 Der Senat kann zur Wahrnehmung bestimmter Aufgaben und zur Bearbeitung besonderer Fragen auf
+
 Universitätsebene Kommissionen einsetzen.
-1
 
-2
+2 Insbesondere besteht eine Forschungs-, eine Lehr- und eine Gleichstellungskommission.
 
-Insbesondere besteht eine Forschungs-, eine Lehr- und eine Gleichstellungskommission.
+3 Er kann für einzelne Aufgaben weitere ständige Kommissionen schaffen.
 
-3
-
-Er kann für einzelne Aufgaben weitere ständige Kommissionen schaffen.
-
-4
-
-Die Kommissionen sind für ihre Tätigkeit der Rektorin oder dem Rektor verantwortlich.
+4 Die Kommissionen sind für ihre Tätigkeit der Rektorin oder dem Rektor verantwortlich.
 
 § 23 3
 
 Forschungskommission der Universität Luzern
 
-Die Forschungskommission der Universität Luzern entscheidet über die Zuteilung der Mittel aus dem
+1 Die Forschungskommission der Universität Luzern entscheidet über die Zuteilung der Mittel aus dem
+
 Forschungsfonds der Universität Luzern. Sie kann sich zu Gesuchen an den Schweizerischen Nationalfonds
 und an andere Institutionen der Forschungsförderung äussern.
-1
 
-Die Forschungskommission besteht aus neun Mitgliedern, wobei die Fakultäten mit je zwei Professorinnen
+2 Die Forschungskommission besteht aus neun Mitgliedern, wobei die Fakultäten mit je zwei Professorinnen
+
 oder Professoren und das übrige wissenschaftliche Personal sowie die Studierenden mit je einer Person
 vertreten sind. Die Präsidentin oder der Präsident wird von der Rektorin oder vom Rektor vorgeschlagen.
-2
 
-Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten und der Rektorin
+3 Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten und der Rektorin
+
 oder des Rektors beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren.
 Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes sowie der Präsidentin oder des Präsidenten
 der Forschungskommission darf die Dauer von 12 Jahren nicht überschreiten.
-3
-
 § 23a 4
 
 Forschungskommission SNF
 
-Die Forschungskommission des Schweizerischen Nationalfonds an der Universität Luzern
+1 Die Forschungskommission des Schweizerischen Nationalfonds an der Universität Luzern
+
 (Forschungskommission SNF) ist für die Zusprache von Forschungsstipendien an angehende Forscherinnen
 und Forscher der Universität Luzern zuständig.
-1
 
-Sie nimmt Stellung zu den aus der Universität Luzern beim Schweizerischen Nationalfonds eingereichten
+2 Sie nimmt Stellung zu den aus der Universität Luzern beim Schweizerischen Nationalfonds eingereichten
+
 Gesuchen für Forschungsstipendien an fortgeschrittene Forscherinnen und Forscher.
-2
 
-Die Forschungskommission SNF besteht aus sieben Mitgliedern, wobei die Fakultäten angemessen
+3 Die Forschungskommission SNF besteht aus sieben Mitgliedern, wobei die Fakultäten angemessen
+
 vertreten sind. Sie setzt sich ausschliesslich aus Vertreterinnen und Vertretern des professoralen Lehrkörpers
 zusammen.
-3
 
-Der Senat wählt die Mitglieder der Forschungskommission SNF auf Vorschlag der Fakultäten für eine
+4 Der Senat wählt die Mitglieder der Forschungskommission SNF auf Vorschlag der Fakultäten für eine
+
 Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes sowie der
 Präsidentin oder des Präsidenten der Forschungskommission SNF darf die Dauer von 12 Jahren nicht
 überschreiten.
-4
 
-Die Wahl der Präsidentin oder des Präsidenten muss vom Nationalen Forschungsrat des Schweizerischen
+5 Die Wahl der Präsidentin oder des Präsidenten muss vom Nationalen Forschungsrat des Schweizerischen
+
 Nationalfonds bestätigt werden.
-5
-
 § 24
 
 Lehrkommission
 
-Die Lehrkommission befasst sich mit Fragen der Entwicklung der Lehre und der Hochschuldidaktik. Sie
+1 Die Lehrkommission befasst sich mit Fragen der Entwicklung der Lehre und der Hochschuldidaktik. Sie
+
 beurteilt und fördert neue Lehrformen und die Entwicklung neuer Technologien für die Lehre.
-1
 
-Die Lehrkommission besteht aus fünf Mitgliedern, wobei die Fakultäten mit je einer Professorin oder einem
-Professor und das übrige wissenschaftliche Personal sowie die Studierenden mit je einer Person vertreten
-sind.
-2
+2 Die Lehrkommission besteht aus sechs Mitgliedern, wobei die Fakultäten mit je einer Professorin oder
 
-Der Senat wählt die Mitglieder der Lehrkommission auf Vorschlag der Fakultäten beziehungsweise der
+einem Professor und das übrige wissenschaftliche Personal, die Studierenden und das Prorektorat Lehre mit
+je einer Person vertreten sind. 4a
+
+3 Der Senat wählt die Mitglieder der Lehrkommission auf Vorschlag der Fakultäten beziehungsweise der
+
 einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
-3
 
 § 25
 
 Gleichstellungskommission
 
-Die Gleichstellungskommission unterstützt die Universitätsorgane in ihren Bestrebungen zur
+1 Die Gleichstellungskommission unterstützt die Universitätsorgane in ihren Bestrebungen zur
+
 Verwirklichung der Gleichstellung der Geschlechter. Sie arbeitet zu diesem Zweck mit den zuständigen
 Instanzen der Universität Luzern und mit den Fakultäten, Seminaren und Instituten zusammen. Sie erhält
 dazu die notwendigen Informationen.
-1
 
-Die Gleichstellungskommission besteht aus fünf Mitgliedern, wobei die Fakultäten, das wissenschaftliche
+2 Die Gleichstellungskommission besteht aus fünf Mitgliedern, wobei die Fakultäten, das wissenschaftliche
+
 Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person sowie die
 Gleichstellungsbeauftragte vertreten sind. Es ist auf eine ausgewogene Vertretung der Geschlechter zu
 achten.
-2
 
-Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten und der
+3 Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten und der
+
 einzelnen Gruppierungen auf eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
-3
 
 4. Bibliothekarische Versorgung
 
 § 26
-1
+1 Die Universität Luzern wird bibliothekarisch durch die Zentral- und Hochschulbibliothek Luzern versorgt.
 
-Die Universität Luzern wird bibliothekarisch durch die Zentral- und Hochschulbibliothek Luzern versorgt.
+2 Die Rektorin oder der Rektor der Universität Luzern ist verantwortlich für den Vollzug der
 
-Die Rektorin oder der Rektor der Universität Luzern ist verantwortlich für den Vollzug der Zusammenarbeit
-zwischen der Universität und der Zentral- und Hochschulbibliothek.
-2
+Zusammenarbeit zwischen der Universität und der Zentral- und Hochschulbibliothek.
 
 III. Angehörige der Universität
 
 1. Wissenschaftliches Universitätspersonal
 
 § 27
-1
 
 Professorinnen und Professoren
 
-Professorinnen und Professoren sind
+1 Professorinnen und Professoren sind
 
 a. ordentliche Professorinnen und Professoren: sie betreuen als Inhaberinnen oder Inhaber einer Professur
 Forschung, Lehre und Dienstleistungen in ihrem Fachgebiet,
@@ -668,32 +606,30 @@ c. Titularprofessorinnen und -professoren: sie haben sich während längerer Zei
 Forschungsbeauftragte in besonderer Weise wissenschaftlich verdient gemacht,
 d. Gastprofessorinnen und -professoren: sie haben als Professorinnen und Professoren anderer universitärer
 Hochschulen einen Lehr- oder Forschungsauftrag an der Universität Luzern,
+
 e. Assistenzprofessorinnen und -professoren: sie haben eine befristete Anstellung als Lehr- oder
 Forschungsbeauftragte und befinden sich in einer Qualifizierungsphase für eine akademische Lehr- und
 Forschungstätigkeit,
 f. Honorarprofessorinnen und -professoren: sie haben sich durch hervorragende Leistungen um ein
 Wissenschaftsgebiet verdient gemacht.
 
-Die ordentlichen und die ausserordentlichen Professorinnen und Professoren sind grundsätzlich zur
+2 Die ordentlichen und die ausserordentlichen Professorinnen und Professoren sind grundsätzlich zur
+
 Mitarbeit in den Organen der Universität Luzern und zur Übernahme von weiteren Aufgaben der Universität
 Luzern verpflichtet.
-2
 
-3
-
-Der Universitätsrat erlässt für die Berufung von Professorinnen und Professoren Rahmenbestimmungen
+3 Der Universitätsrat erlässt für die Berufung von Professorinnen und Professoren Rahmenbestimmungen
 
 zuhanden der Fakultäten.
 
-Für externe Gutachten, welche im Zusammenhang mit Berufungen oder Beförderungen auf eine Professur
+4 Für externe Gutachten, welche im Zusammenhang mit Berufungen oder Beförderungen auf eine Professur
+
 erstellt werden, gilt folgende Anforderung: Sie müssen über Beziehungen zwischen Gutachterin und
 begutachteter Person Auskunft geben. Offenzulegen sind insbesondere Verhältnisse Lehrerin/Schüler
 beziehungsweise solche der Promotionsbetreuung, die gemeinsame Tätigkeit im Vorstand einer
 wissenschaftlichen Vereinigung, die gemeinsame Herausgeberschaft von Sammelbänden oder
 wissenschaftlichen Zeitschriften, häufige gemeinsame Auftritte und biologische oder soziale Verwandtschaft.
-4
-
-4a
+4b
 
 § 28
 
@@ -705,40 +641,37 @@ nehmen im Rahmen der Habilitationsordnung ihre Lehrbefugnisse wahr.
 
 Lehr- und Forschungsbeauftragte
 
-Lehrbeauftragte beteiligen sich im Rahmen des Lehrauftrags und im Einvernehmen mit den zuständigen
+1 Lehrbeauftragte beteiligen sich im Rahmen des Lehrauftrags und im Einvernehmen mit den zuständigen
+
 Professorinnen und Professoren oder mit den zuständigen Instituts- und Seminarleitungen an der Lehre.
-1
 
-Forschungsbeauftragte betreiben eigenverantwortlich Forschung in dem mit der Fakultät vereinbarten
+2 Forschungsbeauftragte betreiben eigenverantwortlich Forschung in dem mit der Fakultät vereinbarten
+
 Fachgebiet und können zur Mitarbeit in der Lehre beigezogen werden.
-2
-
 § 30
-1
 
 Wissenschaftliche Mitarbeiterinnen und Mitarbeiter
 
-Wissenschaftliche Mitarbeiterinnen und Mitarbeiter sind Assistentinnen und Assistenten.
+1 Wissenschaftliche Mitarbeiterinnen und Mitarbeiter sind Assistentinnen und Assistenten.
 
-Assistentinnen und Assistenten haben sich durch wissenschaftliche Qualifikation in ihrem Fachgebiet
+2 Assistentinnen und Assistenten haben sich durch wissenschaftliche Qualifikation in ihrem Fachgebiet
+
 ausgewiesen, unterstützen die Forschung und Lehre der zuständigen ordentlichen und ausserordentlichen
 Professorinnen und Professoren, können nach Massgabe ihrer Qualifikation in eigener Verantwortung
 Lehraufträge wahrnehmen und leisten insbesondere im Hinblick auf die Promotion oder Habilitation eigene
 Forschungsarbeit.
-2
 
-Assistentinnen und Assistenten mit Promotion führen die Bezeichnung Oberassistentin beziehungsweise
+3 Assistentinnen und Assistenten mit Promotion führen die Bezeichnung Oberassistentin beziehungsweise
+
 Oberassistent.
-3
 
 2. Studierende
 
 § 31
-1
 
 Immatrikulation
 
-Studierende werden durch die Rektorin oder den Rektor immatrikuliert, wenn sie über
+1 Studierende werden durch die Rektorin oder den Rektor immatrikuliert, wenn sie über
 
 a.
 
@@ -753,71 +686,61 @@ d. einen gleichwertigen Abschluss eines anderen Landes oder
 e. in einem von der Rektorin oder dem Rektor festgelegten Aufnahmeverfahren nachweisen, dass sie über
 andere gleichwertige Qualifikationen verfügen.
 
-2
+2 Die Immatrikulation hat spätestens einen Monat nach Semesterbeginn zu erfolgen.
 
-Die Immatrikulation hat spätestens einen Monat nach Semesterbeginn zu erfolgen.
-
-3
-
-Die Rektorin oder der Rektor entscheidet über Ausnahmen.
+3 Die Rektorin oder der Rektor entscheidet über Ausnahmen.
 
 § 32
 
 Exmatrikulation
 
-Studierende, welche die Universität Luzern verlassen, haben sich durch die Rektorin oder den Rektor
-exmatrikulieren zu lassen.
-1
+1 Studierende, welche die Universität Luzern verlassen, haben sich durch die Rektorin oder den Rektor
 
-Studierende können von der Universität Luzern exmatrikuliert werden, wenn sie die Bedingungen für ein
+exmatrikulieren zu lassen.
+
+2 Studierende können von der Universität Luzern exmatrikuliert werden, wenn sie die Bedingungen für ein
+
 Weiterstudium nicht erfüllen oder in schwerwiegender Weise gegen die Ordnung der Universität Luzern
 verstossen haben.
-2
-
 § 33
 
 Mobilitätsstudierende
 
-Mobilitätsstudierende sind Personen, die an einer anderen in- oder ausländischen Universität immatrikuliert
+1 Mobilitätsstudierende sind Personen, die an einer anderen in- oder ausländischen Universität immatrikuliert
+
 und im Rahmen eines gesamtschweizerisch oder international anerkannten Austauschprogramms oder einer
 Partnerschaftsvereinbarung der Universität Luzern mit einer anderen Universität für Gastsemester an der
 Universität Luzern eingeschrieben sind.
-1
 
-Sie haben die gleichen Rechte und Pflichten wie immatrikulierte Studierende, bleiben aber an ihrer
+2 Sie haben die gleichen Rechte und Pflichten wie immatrikulierte Studierende, bleiben aber an ihrer
+
 Herkunftsuniversität immatrikuliert und zahlen dort ihre Studiengebühren.
-2
 
-Mobilitätsstudierende haben Anspruch auf Evaluationen, insbesondere Credit-Prüfungen, nicht jedoch auf
+3 Mobilitätsstudierende haben Anspruch auf Evaluationen, insbesondere Credit-Prüfungen, nicht jedoch auf
+
 die Ausstellung von Abschlusszeugnissen.
-3
 
-Der Status als Mobilitätsstudierende oder -studierender ist in der Regel auf zwei Semester beschränkt. Er
+4 Der Status als Mobilitätsstudierende oder -studierender ist in der Regel auf zwei Semester beschränkt. Er
+
 kann auf begründetes Gesuch hin auf höchstens vier Semester ausgedehnt werden.
-4
-
 § 34
-1
 
 Gaststudierende
 
-Gaststudierende sind Personen, die an anderen Universitäten ihr Hauptfachstudium absolvieren.
+1 Gaststudierende sind Personen, die an anderen Universitäten ihr Hauptfachstudium absolvieren.
 
-Sie unterliegen an der Universität Luzern den gleichen Regelungen wie Mobilitätsstudierende, soweit ihre
+2 Sie unterliegen an der Universität Luzern den gleichen Regelungen wie Mobilitätsstudierende, soweit ihre
+
 Herkunftsuniversität Studierenden der Universität Luzern Gegenrecht bietet.
-2
 
-3
-
-Gaststudierende werden im Nebenfach zu den Abschlussprüfungen zugelassen und erhalten ein
+3 Gaststudierende werden im Nebenfach zu den Abschlussprüfungen zugelassen und erhalten ein
 
 entsprechendes Zertifikat.
 § 35
-1
 
 Gasthörerinnen und -hörer
 
-Gasthörerinnen und -hörer sind Personen, die nicht immatrikuliert werden und
+1 Gasthörerinnen und -hörer sind Personen, die nicht immatrikuliert werden und
 
 a.
 
@@ -825,33 +748,33 @@ nur einzelne Lehrveranstaltungen besuchen oder
 
 b. ein Studium ohne die Absicht durchlaufen, einen Abschluss zu erwerben.
 
-Sie können zu Evaluationen in den belegten Fächern, insbesondere zu Credit-Prüfungen zugelassen werden,
-jedoch keine Abschlusszeugnisse erwerben.
-2
+2 Sie können zu Evaluationen in den belegten Fächern, insbesondere zu Credit-Prüfungen zugelassen werden,
 
+jedoch keine Abschlusszeugnisse erwerben.
 § 36
 
 Massnahmen bei Pflichtverletzungen
 
-Studierende, die Bestimmungen oder Weisungen der Universität Luzern zuwiderhandeln, können verwarnt
-werden.
-1
+1 Studierende, die Bestimmungen oder Weisungen der Universität Luzern zuwiderhandeln, können verwarnt
 
-Im Wiederholungsfall oder bei schweren Zuwiderhandlungen gegen Bestimmungen oder Weisungen der
+werden.
+
+2 Im Wiederholungsfall oder bei schweren Zuwiderhandlungen gegen Bestimmungen oder Weisungen der
+
 Universität sowie im Fall einer schweren strafrechtlichen Verfehlung, die sich mit dem Status einer oder
 eines Studierenden nicht vereinbaren lässt, können vorübergehende oder dauernde Einschränkungen der
 Benutzungsrechte gemäss § 42 oder die Exmatrikulation für ein oder mehrere Semester oder die dauernde
 Exmatrikulation verfügt werden.
-2
 
-Zuständig für die Anordnung von Massnahmen ist die Rektorin oder der Rektor. Die Fakultäten können
+3 Zuständig für die Anordnung von Massnahmen ist die Rektorin oder der Rektor. Die Fakultäten können
+
 entsprechend Antrag stellen.
-3
 
 3. Administratives und technisches Personal
 
 § 37
 Mitarbeiterinnen und Mitarbeiter im Verwaltungs-, im Informations-/Kommunikationstechnologie-Bereich
+
 und im technischen Betriebsbereich unterstützen die Universität Luzern in der Wahrnehmung ihrer
 Aufgaben.
 
@@ -867,23 +790,21 @@ die Personalführung und -entwicklung auf allen Stufen.
 
 Gleichstellung der Geschlechter
 
-Die Universität Luzern, die Fakultäten, Seminare und Institute fördern durch geeignete Massnahmen die
-tatsächliche Gleichstellung der Geschlechter.
-1
+1 Die Universität Luzern, die Fakultäten, Seminare und Institute fördern durch geeignete Massnahmen die
 
-Sie streben eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und in allen Gremien an.
+tatsächliche Gleichstellung der Geschlechter.
+
+2 Sie streben eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und in allen Gremien an.
+
 Beim Erlass und beim Vollzug von Regelungen, insbesondere bezüglich Habilitation und Berufung, ist der
 Chancengleichheit der Geschlechter Rechnung zu tragen.
-2
 
-Die Rektorin oder der Rektor ernennt eine Gleichstellungsbeauftragte oder einen
+3 Die Rektorin oder der Rektor ernennt eine Gleichstellungsbeauftragte oder einen
+
 Gleichstellungsbeauftragten. Sie oder er berät und unterstützt die Angehörigen und die Organe der
 Universität Luzern sowie der Fakultäten, Seminare und Institute in Gleichstellungsfragen.
-3
 
-4
-
-Der Senat legt Grundsätze für die Gleichstellung der Geschlechter fest.
+4 Der Senat legt Grundsätze für die Gleichstellung der Geschlechter fest.
 
 § 40
 
@@ -913,55 +834,50 @@ IV. Forschung und Lehre
 
 Grundsatz
 
-In der Forschung hat die Universität Luzern die Aufgabe, die wissenschaftlichen Erkenntnisse zu vermehren
-und zu vertiefen.
-1
+1 In der Forschung hat die Universität Luzern die Aufgabe, die wissenschaftlichen Erkenntnisse zu
 
-Im Rahmen der Forschung sollen interdisziplinäre, inner- und interuniversitäre beziehungsweise
+vermehren und zu vertiefen.
+
+2 Im Rahmen der Forschung sollen interdisziplinäre, inner- und interuniversitäre beziehungsweise
+
 hochschulübergreifende Forschungspartnerschaften gefördert und eine entsprechende
 Forschungszusammenarbeit angestrebt werden.
-2
 
-Die Forscherinnen und Forscher beachten bei ihrer Arbeit die Würde des Menschen und der Umwelt, sie
+3 Die Forscherinnen und Forscher beachten bei ihrer Arbeit die Würde des Menschen und der Umwelt, sie
+
 bedenken die moralischen Implikationen ihrer Arbeit in eigener Verantwortung und berücksichtigen die
 einschlägigen wissenschaftsethischen Richtlinien.
-3
-
 § 44
-1
 
 Forschungsfonds
 
-Die Universität Luzern führt einen Forschungsfonds, aus dem ausgewählte Forschungsprojekte von
+1 Die Universität Luzern führt einen Forschungsfonds, aus dem ausgewählte Forschungsprojekte von
 
 Angehörigen der Universität finanziert oder teilfinanziert werden können.
 
-Die Mittel aus dem Forschungsfonds werden auf der Grundlage der Qualität der bisher erzielten sowie der
+2 Die Mittel aus dem Forschungsfonds werden auf der Grundlage der Qualität der bisher erzielten sowie der
+
 zu erwartenden Ergebnisse verteilt. Bei der Verteilung der Mittel ist auch der Förderung des
 Forschungsnachwuchses Rechnung zu tragen.
-2
-
 § 45
 
 Publikationen
 
-Das wissenschaftliche Universitätspersonal hat die Erkenntnisse und Ergebnisse seiner Forschung in
+1 Das wissenschaftliche Universitätspersonal hat die Erkenntnisse und Ergebnisse seiner Forschung in
+
 angemessener Form zu publizieren.
-1
 
-In Veröffentlichungen müssen alle Personen, die wissenschaftlich mitgearbeitet haben oder deren Arbeiten
+2 In Veröffentlichungen müssen alle Personen, die wissenschaftlich mitgearbeitet haben oder deren Arbeiten
+
 mitverwendet werden, genannt werden.
-2
 
-Die Angehörigen der Universität Luzern sind verpflichtet, der Zentral- und Hochschulbibliothek Luzern von
-jedem selbständigen wissenschaftlichen Werk, das sie während ihrer Tätigkeit an der Universität
+3 Die Angehörigen der Universität Luzern sind verpflichtet, der Zentral- und Hochschulbibliothek Luzern
+
+von jedem selbständigen wissenschaftlichen Werk, das sie während ihrer Tätigkeit an der Universität
 veröffentlichen, unmittelbar nach dessen Publikation unentgeltlich drei Exemplare abzugeben. Für
 Promotionsarbeiten sind die Bestimmungen der jeweiligen Promotionsordnungen zu berücksichtigen.
-3
 
-4
-
-Diese Bestimmung gilt für alle Publikationsmedien sinngemäss.
+4 Diese Bestimmung gilt für alle Publikationsmedien sinngemäss.
 
 2. Lehre
 
@@ -975,25 +891,21 @@ Die Studiengänge werden in den Studien- und Prüfungsordnungen der einzelnen Fa
 
 Studiengestaltung
 
-Die Fakultäten unterstützen die Studierenden mit Wegleitungen oder Richtlinien beim Aufbau und bei der
+1 Die Fakultäten unterstützen die Studierenden mit Wegleitungen oder Richtlinien beim Aufbau und bei der
+
 Gestaltung der Studiengänge.
-1
 
-2
-
-Sie sorgen für die Beratung der Studierenden in Fragen ihrer Studien.
+2 Sie sorgen für die Beratung der Studierenden in Fragen ihrer Studien.
 
 § 48
 
 Studiendauer
 
-Die Studiengänge sind so auszugestalten, dass die Studierenden ihr Studium grundsätzlich in der
+1 Die Studiengänge sind so auszugestalten, dass die Studierenden ihr Studium grundsätzlich in der
+
 Normalstudiendauer abschliessen können.
-1
 
-2
-
-Der Universitätsrat erlässt besondere Regelungen für Teilzeitstudierende.
+2 Der Universitätsrat erlässt besondere Regelungen für Teilzeitstudierende.
 
 § 49
 
@@ -1007,133 +919,119 @@ Qualifikation gefördert.
 
 Didaktische und pädagogische Weiterbildung
 
-Die Fakultäten sorgen für ein genügendes Angebot an hochschuldidaktischen und pädagogischen
+1 Die Fakultäten sorgen für ein genügendes Angebot an hochschuldidaktischen und pädagogischen
+
 Weiterbildungsmöglichkeiten für die in der Lehre tätigen Angehörigen des wissenschaftlichen
 Universitätspersonals.
-1
 
-Das in der Lehre tätige wissenschaftliche Universitätspersonal ist verpflichtet, sich hochschuldidaktisch
+2 Das in der Lehre tätige wissenschaftliche Universitätspersonal ist verpflichtet, sich hochschuldidaktisch
+
 weiterzubilden.
-2
 
 b. Lehrveranstaltungen
 § 51
 
 Lehrangebot
 
-In den Lehrveranstaltungen werden wissenschaftliche Kenntnisse und Fähigkeiten vermittelt und vertieft.
+1 In den Lehrveranstaltungen werden wissenschaftliche Kenntnisse und Fähigkeiten vermittelt und vertieft.
+
 Die Studierenden werden mit den wissenschaftlichen Arbeitsweisen vertraut gemacht.
-1
 
-Das Lehrangebot ist so zu gestalten, dass die sozialen und persönlichen Kompetenzen der Studierenden
+2 Das Lehrangebot ist so zu gestalten, dass die sozialen und persönlichen Kompetenzen der Studierenden
+
 gefördert werden. Dabei werden nach Möglichkeit partizipative Lernformen eingesetzt.
-2
 
-Das Angebot an Lehrveranstaltungen ermöglicht den Studierenden, die für den Studienabschluss
+3 Das Angebot an Lehrveranstaltungen ermöglicht den Studierenden, die für den Studienabschluss
+
 erforderlichen Leistungsausweise innert der Normalstudiendauer zu erlangen.
-3
 
 § 52
 
 Lehrveranstaltungen
 
-Die für die Studiengänge verantwortlichen Organisationseinheiten der Universität Luzern entscheiden über
+1 Die für die Studiengänge verantwortlichen Organisationseinheiten der Universität Luzern entscheiden über
+
 die zweckmässige Verteilung der Lehrveranstaltungen.
-1
 
-Sie sorgen in ihrem Bereich für die Qualität der Lehre und für eine angemessene Stundenverteilung in den
+2 Sie sorgen in ihrem Bereich für die Qualität der Lehre und für eine angemessene Stundenverteilung in den
+
 einzelnen Fächern.
-2
 
-Sie bezeichnen die Lehrveranstaltungen und Leistungen, die an der Universität Luzern zu erbringen sind,
+3 Sie bezeichnen die Lehrveranstaltungen und Leistungen, die an der Universität Luzern zu erbringen sind,
+
 und benennen Studienmöglichkeiten in Kooperation mit Fachhochschulen und anderen
 Bildungsinstitutionen, die für das Universitätsstudium anrechenbar sind.
-3
-
 § 53
 
 Vorlesungsverzeichnis
 
 Alle Lehrveranstaltungen eines Semesters sind im Vorlesungsverzeichnis anzukündigen, das von der
 Rektorin oder vom Rektor publiziert wird.
-
 § 54
 
 Semester
 
-Die Semesterdaten werden von der Rektorin oder vom Rektor in Koordination mit den anderen
+1 Die Semesterdaten werden von der Rektorin oder vom Rektor in Koordination mit den anderen
+
 schweizerischen Universitäten festgesetzt.
-1
 
-2
-
-Besondere Veranstaltungen können auch in der lehrveranstaltungsfreien Zeit durchgeführt werden.
+2 Besondere Veranstaltungen können auch in der lehrveranstaltungsfreien Zeit durchgeführt werden.
 
 V. Drittmittel und Eigenfinanzierung
 § 55
 
 Drittmittel
 
-Die finanzielle Unterstützung der Universität Luzern durch Dritte darf nicht mit Gegenleistungen verbunden
-werden, welche die Freiheit von Forschung und Lehre beeinträchtigen könnten.
-1
+1 Die finanzielle Unterstützung der Universität Luzern durch Dritte darf nicht mit Gegenleistungen
 
-Der Abschluss von Drittmittelverträgen für die Gesamtuniversität obliegt der Rektorin oder dem Rektor, der
-Abschluss von Drittmittelverträgen auf Stufe der Fakultäten den Dekaninnen und Dekanen. Die Rektorin
+verbunden werden, welche die Freiheit von Forschung und Lehre beeinträchtigen könnten.
+
+2 Der Abschluss von Drittmittelverträgen für die Gesamtuniversität obliegt der Rektorin oder dem Rektor,
+
+der Abschluss von Drittmittelverträgen auf Stufe der Fakultäten den Dekaninnen und Dekanen. Die Rektorin
 oder der Rektor hat gegen Drittmittelverträge der Fakultäten ein Vetorecht.
-2
 
-3
+3 Drittmittel werden im Budget gesondert ausgewiesen.
 
-Drittmittel werden im Budget gesondert ausgewiesen.
-
-4
-
-Der Universitätsrat erlässt Richtlinien betreffend den Umgang mit Drittmitteln.
+4 Der Universitätsrat erlässt Richtlinien betreffend den Umgang mit Drittmitteln.
 
 § 56
 
 Eigenfinanzierung
 
-Die Fakultäten und Institute tragen mit den Einnahmen aus Weiterbildungsangeboten zu ihrer Finanzierung
+1 Die Fakultäten und Institute tragen mit den Einnahmen aus Weiterbildungsangeboten zu ihrer Finanzierung
+
 bei.
-1
 
-2
-
-Der Universitätsrat erlässt Richtlinien betreffend den Umgang mit Drittmitteln.
+2 Der Universitätsrat erlässt Richtlinien betreffend den Umgang mit Drittmitteln.
 
 VI. Urheberrecht
 § 57
-Hat das Universitätspersonal bei der Schaffung von urheberrechtlich geschützten Werken, die in seinem
+1 Hat das Universitätspersonal bei der Schaffung von urheberrechtlich geschützten Werken, die in seinem
+
 Eigentum verbleiben, die Infrastruktur oder Arbeitskräfte der Universität Luzern beansprucht und werden aus
 der Nutzung des urheberrechtlich geschützten Werks Nettoeinnahmen von mehr als 30000 Franken pro Werk
 erzielt, ist das Universitätspersonal zur Bezahlung einer Entschädigung in der Höhe von 10 Prozent der
 erzielten Nettoeinnahmen verpflichtet.
-1
 
-Die an der Schaffung eines urheberrechtlich geschützten Werks beteiligten Mitarbeiterinnen und Mitarbeiter
-sind angemessen an den entsprechenden Nettoeinnahmen zu beteiligen.
-2
+2 Die an der Schaffung eines urheberrechtlich geschützten Werks beteiligten Mitarbeiterinnen und
+
+Mitarbeiter sind angemessen an den entsprechenden Nettoeinnahmen zu beteiligen.
 
 VII. Schlussbestimmungen
 § 58
 
 Vorbehalt abweichender Bestimmungen
 
-Die Fakultäten können in ihren Fakultätsreglementen in einzelnen Bereichen aus triftigen Gründen,
+1 Die Fakultäten können in ihren Fakultätsreglementen in einzelnen Bereichen aus triftigen Gründen,
+
 insbesondere zur Durchführung von Innovationen im Interesse von Organisation, Lehre und Forschung, von
 Bestimmungen dieses Statuts abweichen. Sie dürfen den Bestimmungen des Universitätsgesetzes 5 nicht
 widersprechen.
-1
 
-2
+2 Abweichungen bedürfen der Zustimmung des Senats und des Universitätsrats.
 
-Abweichungen bedürfen der Zustimmung des Senats und des Universitätsrats.
-
-3
-
-Fallen die triftigen Gründe dahin, sind die Abweichungen zu beseitigen.
+3 Fallen die triftigen Gründe dahin, sind die Abweichungen zu beseitigen.
 
 § 59
 
@@ -1155,10 +1053,12 @@ Der Rektor: Prof. Dr. Markus Ries
 * G 2002 65. Vom Senat genehmigt am 28. Oktober 2002.
 1 SRL Nr. 539
 2 SRL Nr. 539
-2a Fassung gemäss Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 411).
+2a Eingefügt durch Änderung vom 27. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 215).
+2b Fassung gemäss Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 411).
 3 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 319).
 4 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 319).
-4a Eingefügt durch Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 411).
+4a Fassung gemäss Änderung vom 27. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 215).
+4b Eingefügt durch Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 411).
 5 SRL Nr. 539
 6 G 1996 210 (SRL Nr. 540)
 
@@ -1194,21 +1094,28 @@ Art der
 G 2005 319
 
 2.
+3.
 
+Änderung
 Änderung
 
 6. 12. 06
+27. 6. 07
 
+—
 —
 
 G 2006 411
+G 2007 215
 
 § 23
 § 23a
 §§ 21, 27
+§§ 13, 24
 
 geändert
 eingefügt
+geändert
 geändert
 
 1
