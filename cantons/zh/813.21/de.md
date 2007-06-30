@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.21"
 title: "Verordnung über die Staatsbeiträge an die Krankenpflege"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/127334/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/127336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22746"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Verunfallten;
 5. an die Gemeindekranken- und Hauspflege.
 
 I. Krankenhäuser
-§ 2. Als Krankenhäuser im Sinne dieser Verordnung gelten ins- Umschreibung
+§ 2. 1 Als Krankenhäuser im Sinne dieser Verordnung gelten ins- Umschreibung
 besondere:
 1. Spitäler für die kurzfristige Kranken- und Unfallbehandlung und
 die Geburtshilfe;
@@ -40,10 +40,10 @@ des Rheumatismus und anderer Krankheiten;
 Verunfallter und Kranker;
 5. Psychiatrische Krankenhäuser für die Behandlung und Pflege
 Psychischkranker.
-Die Gesundheitsdirektion bezeichnet die Krankenheimabteilungen in den Spitälern und die Pflegeabteilungen in den Altersheimen.
+2 Die Gesundheitsdirektion bezeichnet die Krankenheimabteilungen in den Spitälern und die Pflegeabteilungen in den Altersheimen.
 Sie legt die anrechenbare Zahl Betten je Krankenheim und Pflegeabteilung fest.9
 
-1. 1. 04 - 43
+1. 7. 07 - 57
 
 1
 
@@ -57,20 +57,20 @@ für die kantonalen Krankenhäuser
 Taxgestaltung
 und Einrichtung
 
-§ 3. Als Krankenhäuser im Sinne dieses Abschnitts A gelten
+§ 3. 1 Als Krankenhäuser im Sinne dieses Abschnitts A gelten
 solche, deren Taxen sich im Rahmen der Taxordnung für die kantonalen Krankenhäuser halten.
-Für halbprivate und Privatabteilungen kann die Gesundheitsdirektion abweichende Taxgrundsätze zulassen.
-Die Krankenhäuser müssen eine allgemeine Abteilung führen,
+2 Für halbprivate und Privatabteilungen kann die Gesundheitsdirektion abweichende Taxgrundsätze zulassen.
+3 Die Krankenhäuser müssen eine allgemeine Abteilung führen,
 deren Bettenzahl diejenige aller anderen Abteilungen zusammen
 übertrifft.
 
 Betriebsführung
 
-§ 4. Die Krankenhäuser sind zu wirtschaftlicher, ihrer Eigenart
+§ 4. 1 Die Krankenhäuser sind zu wirtschaftlicher, ihrer Eigenart
 angemessener Betriebsführung verpflichtet.
-Aufwendungen werden höchstens bis zu dem in den kantonalen
+2 Aufwendungen werden höchstens bis zu dem in den kantonalen
 Krankenhäusern üblichen Mass berücksichtigt.
-Die Krankenhäuser können zur Benützung gemeinsamer Einrichtungen wie Zentralwäscherei, Einkaufsorganisationen und Datenverarbeitungsanlagen angehalten werden, sofern daraus wirtschaftliche
+3 Die Krankenhäuser können zur Benützung gemeinsamer Einrichtungen wie Zentralwäscherei, Einkaufsorganisationen und Datenverarbeitungsanlagen angehalten werden, sofern daraus wirtschaftliche
 Vorteile zu erwarten sind.
 
 Aufsichtsorgane
@@ -82,12 +82,12 @@ gewähren.
 Zuweisung
 von Patienten
 
-§ 6. Die Gesundheitsdirektion kann den Krankenhäusern nach
+§ 6. 1 Die Gesundheitsdirektion kann den Krankenhäusern nach
 Voranzeige Patienten zuweisen, die andernorts nicht untergebracht
 werden können oder deren Krankheit eine Verlegung als geboten
 erscheinen lässt. Die Aufnahmebereitschaft des Krankenhauses für
 Kranke seines eigenen Einzugsbereiches darf dadurch nicht beeinträchtigt werden.
-Bei Krankenhäusern, die zeitweise oder dauernd nicht ausreichend
+2 Bei Krankenhäusern, die zeitweise oder dauernd nicht ausreichend
 belegt sind, kann die Gesundheitsdirektion besondere Massnahmen
 anordnen.
 
@@ -116,31 +116,34 @@ Ausstattung;
 2. an die Kosten von Anschaffungen und Unterhaltsarbeiten;
 3. an den jährlichen Überschuss der Betriebsaufwendungen.
 
-a) Kostenanteile an Investitionen8
+a. Kostenanteile an Investitionen8
 § 10. Bei Neu- und Erweiterungsbauten sind der Gesundheits- Vorprüfung
 direktion zur Genehmigung einzureichen:
 1. vor Beginn der Projektierungsarbeiten ein Raumprogramm der
 vorgesehenen Bauten;
 2. vor der Ausarbeitung von Bauplänen ein Situationsplan und allgemeine Planskizzen mit einer Schätzung der Baukosten.
-§ 11. Die Projekte sind vor Baubeginn einzureichen. Sie müssen Projektgenehmigung
+§ 11. 1 Die Projekte sind vor Baubeginn einzureichen. Sie müssen Projektgenehmigung
 von einem Kostenvoranschlag begleitet sein.
-und BeitragsDie Projekte unterliegen der Genehmigung des Regierungsrates, zusicherung
+und Beitrags2 Die Projekte unterliegen der Genehmigung des Regierungsrates,
+zusicherung
 der auf Antrag der Gesundheits- und der Baudirektion beschliesst. Er
 prüft insbesondere die Zweckmässigkeit, Ausgestaltung und Wirtschaftlichkeit der projektierten Bauten sowie den Voranschlag.
-Gleichzeitig mit der Projektgenehmigung wird der Staatsbeitrag
+3 Gleichzeitig mit der Projektgenehmigung wird der Staatsbeitrag
 zugesichert. Es können damit Bedingungen und Auflagen verbunden
 werden, bei deren Nichtbeachtung der Staatsbeitrag gekürzt oder verweigert werden kann.
 § 12. Die Gesundheitsdirektion bestimmt die Anforderungen, Formdenen die in den §§ 10 und 11 genannten Unterlagen zu entsprechen vorschriften
 haben.
-§ 13. Es werden keine Kostenanteile8 geleistet an:
-1. Ausgaben für Landerwerb, soweit er über das Mass des zurzeit und Ausnahmen
-für spätere Erweiterungen notwendigen Baugrundes und Um- von der
-Beitragsgeländes hinausgeht, sowie für Minderwertsentschädigungen;
-berechtigung
+§ 13. 1 Es werden keine Kostenanteile8 geleistet an:
+Ausnahmen
+der
+1. Ausgaben für Landerwerb, soweit er über das Mass des zurzeit und von
+Beitragsfür spätere Erweiterungen notwendigen Baugrundes und Um- berechtigung
+geländes hinausgeht, sowie für Minderwertsentschädigungen;
 2. Arbeiten ausserhalb des Baugrundstückes (Zufahrtsstrassen, Kanalisationen usw.);
 3. Ausgaben für Bauten, Räume und Einrichtungsgegenstände, die
-nicht zum eigentlichen Krankenhausbetrieb gehören, sowie Ausgaben für Anlagen, Einrichtungen und Ausstattungen, die den Verhältnissen nicht angemessen sind;
-1. 1. 04 - 43
+nicht zum eigentlichen Krankenhausbetrieb gehören, sowie Ausgaben für Anlagen, Einrichtungen und Ausstattungen, die den
+Verhältnissen nicht angemessen sind;
+1. 7. 07 - 57
 
 3
 
@@ -149,49 +152,51 @@ nicht zum eigentlichen Krankenhausbetrieb gehören, sowie Ausgaben für Anlagen,
 Verordnung über die Staatsbeiträge an die Krankenpflege
 
 4. Gratifikationen, Trinkgelder, Kosten der Aufrichte und der Einweihung sowie Kreditrückstellungen.
-Vorprojekte und Wettbewerbe können subventioniert werden,
-wenn sie vorgängig von der Gesundheitsdirektion als wünschbar anerkannt worden sind.
+2 Vorprojekte und Wettbewerbe können subventioniert werden,
+wenn sie vorgängig von der Gesundheitsdirektion als wünschbar
+anerkannt worden sind.
 Anrechnung
 gewonnener
 Werte
 
-§ 14. Der Wert oder der Erlös von entbehrlich gewordenen Gebäuden samt Umschwung sowie von Altmaterialien sind der Baurechnung gutzuschreiben.
+§ 14. Der Wert oder der Erlös von entbehrlich gewordenen
+Gebäuden samt Umschwung sowie von Altmaterialien sind der Baurechnung gutzuschreiben.
 
 Baubeginn
 
-§ 15. Mit dem Bau soll erst begonnen werden, wenn das Projekt
-samt Kostenvoranschlag vom Regierungsrat genehmigt und der
-Staatsbeitrag zugesichert ist.
-Bei Verstoss gegen diese Vorschrift kann der Staatsbeitrag gekürzt
-oder verweigert werden.
+§ 15. 1 Mit dem Bau soll erst begonnen werden, wenn das Projekt
+samt Kostenvoranschlag vom Regierungsrat genehmigt und der Staatsbeitrag zugesichert ist.
+2 Bei Verstoss gegen diese Vorschrift kann der Staatsbeitrag
+gekürzt oder verweigert werden.
 
 Bauverbindungsleute
 
-§ 16. Der Regierungsrat kann zur Überwachung der Bauausführung ständige Verbindungsleute abordnen.
-Diese sind zu den Sitzungen der bestellten Baukommissionen und
+§ 16. 1 Der Regierungsrat kann zur Überwachung der Bauausführung ständige Verbindungsleute abordnen.
+2 Diese sind zu den Sitzungen der bestellten Baukommissionen und
 -ausschüsse beizuziehen und über alle wichtigen mit dem Bau zusammenhängenden Massnahmen zu unterrichten. Sie haben beratende
 Stimme und können jederzeit alle den Bau betreffenden Akten und
 Belege einsehen.
-Die Verbindungsleute unterrichten die zuständigen Direktionen
+3 Die Verbindungsleute unterrichten die zuständigen Direktionen
 über die Bauausführung, insbesondere über Anordnungen, die dem
 Projekt widersprechen, eine unzweckmässige oder zu kostspielige
 Bauausführung zur Folge haben oder offensichtlich eine Überschreitung des Kostenvoranschlages bewirken.
 
 Projektänderungen
 
-§ 17. Nachträgliche kleine Projektänderungen, die ohne Überschreitung des Kostenvoranschlages ausgeführt werden können, sind
+§ 17. 1 Nachträgliche kleine Projektänderungen, die ohne Überschreitung des Kostenvoranschlages ausgeführt werden können, sind
 der Gesundheitsdirektion vorgängig zu melden.
-Für nachträgliche wesentliche Projektänderungen ist, auch wenn
+2 Für nachträgliche wesentliche Projektänderungen ist, auch wenn
 sie keine Mehrkosten verursachen, in gleicher Weise wie für das ursprüngliche Projekt die Genehmigung des Regierungsrates einzuholen.
 
 Überschreitung
 des Kostenvoranschlages
 
-§ 18. Ist durch eine Projektänderung oder aus andern Gründen
-eine Überschreitung des bei der Projektgenehmigung zu Grunde gelegten Kostenvoranschlages zu erwarten, so hat der Bauherr, sofern er
-einen Kostenanteil8 an die Mehrkosten wünscht, ein entsprechendes
+§ 18. 1 Ist durch eine Projektänderung oder aus andern Gründen
+eine Überschreitung des bei der Projektgenehmigung zu Grunde
+gelegten Kostenvoranschlages zu erwarten, so hat der Bauherr, sofern
+er einen Kostenanteil8 an die Mehrkosten wünscht, ein entsprechendes
 Gesuch zu stellen.
-Führt er die Mehrkosten verursachenden Arbeiten aus, bevor das
+2 Führt er die Mehrkosten verursachenden Arbeiten aus, bevor das
 Gesuch bewilligt ist, geschieht es auf eigene Gefahr.
 
 4
@@ -206,33 +211,32 @@ gen, denen die Bauabrechnung zu entsprechen hat, und die Unterlagen, die mit ihr
 § 20. Die zu Lasten des Krankenhauses verbleibenden Baukos- Eigenanteil
 ten dürfen nicht der Betriebsrechnung belastet werden.
 
-b) Kostenanteile8 an Anschaffungen und Unterhaltsarbeiten
-§ 21. Vor Anschaffungen und Arbeitsvergebungen im Kosten- Genehmigung
+b. Kostenanteile8 an Anschaffungen und Unterhaltsarbeiten
+§ 21. 1 Vor Anschaffungen und Arbeitsvergebungen im Kosten- Genehmigung
 betrag von mehr als Fr. 80003 im Einzelfall ist der Gesundheitsdirektion
-ein begründetes Gesuch mit den notwendigen Unterlagen (Kostenvoranschlag, Offerten, Projektskizzen usw.) zur Genehmigung einzureichen. Der Regierungsrat ist befugt, diesen Kostenbetrag, insbesondere
-zur Berücksichtigung von Geldwertschwankungen, abzuändern.
-Bei Unterlassung des Gesuches kann der Kostenanteil8 gekürzt
+ein begründetes Gesuch mit den notwendigen Unterlagen (Kostenvoranschlag, Offerten, Projektskizzen usw.) zur Genehmigung einzureichen. Der Regierungsrat ist befugt, diesen Kostenbetrag, insbesondere zur Berücksichtigung von Geldwertschwankungen, abzuändern.
+2 Bei Unterlassung des Gesuches kann der Kostenanteil8 gekürzt
 oder verweigert werden.
 § 22. Der Kostenanteil8 wird zusammen mit dem Kostenanteil an Auszahlung
 des Beitrags
 den Betrieb8 ausbezahlt.
 
-c) Kostenanteile an den Betrieb8
-§ 23. Die Krankenhäuser haben der Gesundheitsdirektion je- Voranschlag
+c. Kostenanteile an den Betrieb8
+§ 23. 1 Die Krankenhäuser haben der Gesundheitsdirektion je- Voranschlag
 weils den Voranschlag über die voraussichtlichen Einnahmen und Aus- und Jahresgaben des nächsten Jahres sowie die Jahresrechnung für das abgelau- rechnung
 fene Jahr im Doppel zur Genehmigung zu unterbreiten.
-Die Jahresrechnung hat auch nähere Angaben über allfällige
+2 Die Jahresrechnung hat auch nähere Angaben über allfällige
 Fonds, Spezialkassen und dergleichen zu enthalten.
-Die Gesundheitsdirektion bestimmt die Einreichungsfristen.
-Die Gesundheitsdirektion kann verlangen, dass ihr Taxordnungen,
-Taxverträge, Stellenpläne, Verträge mit Chefärzten und andere Beschlüsse mit finanziell wichtigen Auswirkungen gesondert zur vorherigen Genehmigung unterbreitet werden.
+3 Die Gesundheitsdirektion bestimmt die Einreichungsfristen.
+4 Die Gesundheitsdirektion kann verlangen, dass ihr Taxordnungen, Taxverträge, Stellenpläne, Verträge mit Chefärzten und andere
+Beschlüsse mit finanziell wichtigen Auswirkungen gesondert zur vorherigen Genehmigung unterbreitet werden.
 § 24. Soweit verfügbare Fonds und Schenkungen keine beson- Eigenmittel
 dere Zweckbestimmung haben, können sie zur Deckung der dem
 Krankenhaus verbleibenden Kosten herangezogen werden, ebenso
 Erträgnisse von Haussammlungen, Bazaren und dergleichen.
 § 25.7
 
-1. 1. 04 - 43
+1. 7. 07 - 57
 
 5
 
@@ -241,7 +245,7 @@ Erträgnisse von Haussammlungen, Bazaren und dergleichen.
 Verordnung über die Staatsbeiträge an die Krankenpflege
 
 3. Höhe der Kostenanteile8
-a) Kommunale und regionale Krankenhäuser
+a. Kommunale und regionale Krankenhäuser
 Umschreibung
 
 § 26. Als kommunale und regionale Krankenhäuser gelten solche
@@ -251,18 +255,21 @@ Landspitäler sowie die Krankenheime.
 Abstufung der
 Kostenanteile8
 
-§ 27. Die Kostenanteile für kommunale und regionale Krankenhäuser werden nach dem Finanzkraftindex der zum Einzugsbereich
+§ 27. 1 Die Kostenanteile für kommunale und regionale Krankenhäuser werden nach dem Finanzkraftindex der zum Einzugsbereich
 gehörenden Gemeinden abgestuft.8
-Die Gesundheitsdirektion bestimmt die Einzugsbereiche nach der
-Lage der Gemeinden und der Herkunft der Patienten in dem betreffenden Krankenhaus. Sie hört zuvor die Aufsichtsorgane der einzelnen
-Krankenhäuser an.
-. . .5
+2 Die Gesundheitsdirektion bestimmt die Einzugsbereiche nach
+der Lage der Gemeinden und der Herkunft der Patienten in dem
+betreffenden Krankenhaus. Sie hört zuvor die Aufsichtsorgane der
+einzelnen Krankenhäuser an.
+3 . . .5
 § 28.7
 
 Kostenanteilsätze
 
 § 29.11
 Finanzkraftindex
+
+1
 
 Die Kostenanteile betragen:
 Spitäler
@@ -317,9 +324,11 @@ bis 105
 37
 29
 3
-Die Gesundheitsdirektion legt die Ausscheidung der auf Krankenheimabteilungen in den Spitälern und Pflegeabteilungen in den Altersheimen entfallenden Betriebsverluste fest. Sie kann einen Pauschalbeitrag je Pflegetag festsetzen.
-Bei unterschiedlichen Kostenanteilen werden die Anteile für Bauten, Anschaffungen und Unterhaltsarbeiten nach der Zweckbestimmung der Aufwendungen bemessen.
-Für Investitionen von Pflegeabteilungen in Altersheimen gelten
+2 Die Gesundheitsdirektion legt die Ausscheidung der auf Krankenheimabteilungen in den Spitälern und Pflegeabteilungen in den
+Altersheimen entfallenden Betriebsverluste fest. Sie kann einen Pauschalbeitrag je Pflegetag festsetzen.
+3 Bei unterschiedlichen Kostenanteilen werden die Anteile für
+Bauten, Anschaffungen und Unterhaltsarbeiten nach der Zweckbestimmung der Aufwendungen bemessen.
+4 Für Investitionen von Pflegeabteilungen in Altersheimen gelten
 die für Altersheime massgebenden Beitragssätze.
 
 6
@@ -330,14 +339,14 @@ Verordnung über die Staatsbeiträge an die Krankenpflege
 
 § 30.7
 § 31.7
-§ 32. Jede Gemeinde, die zum Einzugsbereich eines kommunalen Kostenoder regionalen Krankenhauses gehört, soll an die nach Abzug des beteiligungsder
+§ 32. 1 Jede Gemeinde, die zum Einzugsbereich eines kommuna- Kostenlen oder regionalen Krankenhauses gehört, soll an die nach Abzug des beteiligungsder
 Staatsbeitrages verbleibenden Kosten einen angemessenen Anteil leis- pflicht
 Gemeinden
 ten.
-Widersetzt sich eine Gemeinde dieser Kostenbeteiligungspflicht,
+2 Widersetzt sich eine Gemeinde dieser Kostenbeteiligungspflicht,
 kommt das Verfahren nach § 7 des Gesetzes über das Gemeindewesen2 zur Anwendung.
 
-b) Überregionale Krankenhäuser
+b. Überregionale Krankenhäuser
 § 33. Als überregionale Krankenhäuser gelten solche, deren Ein- Umschreibung
 zugsbereich sich ihrer Eigenart entsprechend auf grosse Teile des Kantons, den ganzen Kanton oder mehrere Kantone erstreckt, insbesondere:
 – Spezialspitäler für Kinderkrankheiten,
@@ -347,20 +356,20 @@ zugsbereich sich ihrer Eigenart entsprechend auf grosse Teile des Kantons, den g
 – Bäderheilstätten,
 – Rehabilitationsheilstätten,
 – psychiatrische Krankenhäuser.
-§ 34. Die Höhe der Kostenanteile8 an überregionale Kranken- Bemessung
+§ 34. 1 Die Höhe der Kostenanteile8 an überregionale Kranken- Bemessung
 der Beiträge
 häuser wird vom Regierungsrat bestimmt.
-Er nimmt Rücksicht auf die Bedeutung des Krankenhauses und die
-Finanzkraft des Rechtsträgers.
-§ 35. Bei der Festsetzung der Kostenanteile8 kann der Regie- Beitragsform
+2 Er nimmt Rücksicht auf die Bedeutung des Krankenhauses und
+die Finanzkraft des Rechtsträgers.
+§ 35. 1 Bei der Festsetzung der Kostenanteile8 kann der Regie- Beitragsform
 rungsrat von den Vorschriften der §§ 9–25 abweichen und eine andere
 Art der Kostenanteilsgewährung8, insbesondere feste Kostenanteile8,
 vorsehen.
-Bei Krankenhäusern, die den Bedürfnissen mehrerer Kantone
+2 Bei Krankenhäusern, die den Bedürfnissen mehrerer Kantone
 dienen, ist der Kostenanteil8 der Zahl der auf zürcherische Patienten
 entfallenden Pflegetage anzupassen.
 
-1. 1. 04 - 43
+1. 7. 07 - 57
 
 7
 
@@ -381,30 +390,29 @@ kantonalen Krankenhäuser berechnen oder die keine allgemeine Abteilung im Sinne
 
 Subventionsbemessung8
 
-§ 38. Der Regierungsrat entscheidet über die Subventionsberechtigung8 sowie über Art, Höhe und Voraussetzungen der Subventionen8. Er nimmt Rücksicht auf die Bedeutung des Krankenhauses
+§ 38. 1 Der Regierungsrat entscheidet über die Subventionsberechtigung8 sowie über Art, Höhe und Voraussetzungen der Subventionen8. Er nimmt Rücksicht auf die Bedeutung des Krankenhauses
 und die Finanzkraft des Rechtsträgers.
-Die Taxen dieser Krankenhäuser müssen für grössere Teile der
+2 Die Taxen dieser Krankenhäuser müssen für grössere Teile der
 Bevölkerung erschwinglich sein.
 
 II. Subventionen8 an Akutkranke wegen Platzmangels
 in den kantonalen Krankenhäusern
 Subventionsmöglichkeit8
 
-§ 39. Akutkranken, die wegen Platzmangels in den allgemeinen
+§ 39. 1 Akutkranken, die wegen Platzmangels in den allgemeinen
 Abteilungen der Kantonsspitäler Zürich und Winterthur oder der kantonalen Krankenhäuser für Psychischkranke in Krankenhäuser mit
 höheren Taxen eingewiesen werden müssen, können Subventionen8 an
 die Mehrkosten gewährt werden.
-Die Gesundheitsdirektion regelt die Einzelheiten.
+2 Die Gesundheitsdirektion regelt die Einzelheiten.
 
 III. Schulen für Krankenpflege- und Krankenhauspersonal
 Subventionsberechtigung8
 
-§ 40. Gemeinnützige Schulen, die Krankenpflegepersonal und
+§ 40. 1 Gemeinnützige Schulen, die Krankenpflegepersonal und
 Fachpersonal für Krankenhäuser ausbilden, können vom Regierungsrat mit Subventionen8 unterstützt werden, sofern sie eine ausreichende
 Ausbildung gewährleisten und einem Bedürfnis des Kantons Zürich
 dienen.
-Unter den gleichen Voraussetzungen können auch solchen Schulen
-Subventionen8 ausgerichtet werden, die eine Vorschulung für einen
+2 Unter den gleichen Voraussetzungen können auch solchen Schulen Subventionen8 ausgerichtet werden, die eine Vorschulung für einen
 Fachberuf dieser Art vermitteln.
 8
 
@@ -412,12 +420,11 @@ Verordnung über die Staatsbeiträge an die Krankenpflege
 
 813.21
 
-§ 41. Der Regierungsrat entscheidet über Art, Höhe und Voraus- Subventionsbemessung und
+§ 41. 1 Der Regierungsrat entscheidet über Art, Höhe und Voraus- Subventionsbemessung und
 setzungen der Subventionen8.
 -bedingung8
-8
-Die Subventionen sind an die Bedingung geknüpft, dass die Fachschule den zürcherischen Krankenhäusern in angemessenem Umfang
-Personal zur Verfügung stellt.
+2 Die Subventionen8 sind an die Bedingung geknüpft, dass die
+Fachschule den zürcherischen Krankenhäusern in angemessenem Umfang Personal zur Verfügung stellt.
 
 IV. Anschaffung von Wagen für den Transport von Kranken
 und Verunfallten
@@ -426,13 +433,10 @@ und Verunfallten
 V. Spitalexterne Kranken- und Gesundheitspflege6
 § 47.8 Der Staat leistet Gemeinden und gemeinnützigen Körper- Berechtigung
 schaften Kostenanteile an die Aufwendungen der Gemeindekrankenpflege, der Hauspflege und der Haushilfe.
-§ 48. Beitragsberechtigt sind 60% der Betriebsaufwendungen.6 BeitragsDie Kostenanteile werden nach dem Finanzkraftindex der zum berechnung
+§ 48. 1 Beitragsberechtigt sind 60% der Betriebsaufwendungen.6 Beitrags2 Die Kostenanteile werden nach dem Finanzkraftindex der zum berechnung
 Tätigkeitsgebiet der spitalexternen Kranken- und Gesundheitspflege
 gehörenden Gemeinden abgestuft.8
-§ 49.8
-
-Die Kostenanteile betragen:
-
+§ 49.8 Die Kostenanteile betragen:
 Finanzkraftindex
 
 Kostenanteil in %
@@ -461,7 +465,7 @@ bis 103
 14
 13
 
-1. 1. 04 - 43
+1. 7. 07 - 57
 
 Kostenanteile
 
@@ -480,16 +484,16 @@ Unterhaltsarbeiten zu Lasten der Betriebsrechnung zugelassen wurden, dürfen sie
 Erhöhte
 Betriebsbeiträge
 
-§ 51. Spitälern, für welche diese Verordnung niedrigere Betriebsbeiträge vorsieht als die bisherige Verordnung betreffend Staatsbeiträge an Krankenanstalten und Krankenpflegeschulen, werden vorübergehend erhöhte Betriebsbeiträge gewährt, sofern
+§ 51. 1 Spitälern, für welche diese Verordnung niedrigere Betriebsbeiträge vorsieht als die bisherige Verordnung betreffend Staatsbeiträge an Krankenanstalten und Krankenpflegeschulen, werden vorübergehend erhöhte Betriebsbeiträge gewährt, sofern
 1. in den Jahren 1964 bis 1967 mindestens die Hälfte des nach Abzug
 der Staatsbeiträge verbliebenen Betriebsrückschlages aus privaten
 Mitteln gedeckt wurde oder
 2. der Neubau des Spitals nach dem Jahre 1960 begonnen wurde und
 mehr als 50% der Baukosten aus nichtstaatlichen Mitteln gedeckt
 werden.
-Die erhöhten Betriebsbeiträge betragen zunächst 90% des Betriebsrückschlages; sie werden unter den Voraussetzungen von Ziffer 1
+2 Die erhöhten Betriebsbeiträge betragen zunächst 90% des Betriebsrückschlages; sie werden unter den Voraussetzungen von Ziff. 1
 bis und mit dem Betriebsjahr 1968, unter den Voraussetzungen von
-Ziffer 2 bis und mit dem Betriebsjahr 1973 ausgerichtet. In den folgenden Jahren ermässigen sie sich jedes Jahr um 5% des Betriebsrückschlages, bis der sich nach § 29 ergebende Ansatz erreicht ist.
+Ziff. 2 bis und mit dem Betriebsjahr 1973 ausgerichtet. In den folgenden Jahren ermässigen sie sich jedes Jahr um 5% des Betriebsrückschlages, bis der sich nach § 29 ergebende Ansatz erreicht ist.
 
 VII. Schlussbestimmungen
 Vollzugsauftrag
@@ -501,13 +505,13 @@ Kontrolle,
 Grenzen
 der Beitragsberechtigung
 
-§ 53. Die zuständigen Direktionen sind befugt, zur Überprüfung
+§ 53. 1 Die zuständigen Direktionen sind befugt, zur Überprüfung
 der Voraussetzungen und zur Berechnung der Beiträge Inspektionen
 durchzuführen und die Betriebsführung der Krankenhäuser und der
 anderen beitragsberechtigten Einrichtungen zu kontrollieren.10
-Den Organen der zuständigen Direktionen sind die erforderlichen
+2 Den Organen der zuständigen Direktionen sind die erforderlichen
 Auskünfte sowie Einsicht in die Bücher und Belege zu gewähren.10
-An unnötige, unzweckmässige oder unangemessene Aufwendungen werden keine Beiträge ausgerichtet.
+3 An unnötige, unzweckmässige oder unangemessene Aufwendungen werden keine Beiträge ausgerichtet.
 10
 
 Verordnung über die Staatsbeiträge an die Krankenpflege
@@ -516,34 +520,33 @@ Verordnung über die Staatsbeiträge an die Krankenpflege
 
 § 54.10 Die zuständigen Direktionen können auf Rechnung zuge- Vorschusssicherter Beiträge für Bauten und kostspielige Anschaffungen, aus- zahlungen
 nahmsweise auch auf Rechnung künftiger Betriebsbeiträge, Vorschusszahlungen bewilligen.
-§ 55. Ausgerichtete Beiträge können in jedem Zeitpunkt zurück- Rückforderung
+§ 55. 1 Ausgerichtete Beiträge können in jedem Zeitpunkt zurück- Rückforderung
 gefordert werden, wenn sich zeigt, dass ihre Voraussetzungen nicht von Beiträgen
 vorhanden waren oder wenn diese nachträglich dahinfallen, insbesondere wenn Bauten oder Anschaffungen ihrem Zweck entfremdet werden.
-Unter der gleichen Voraussetzung kann die Zusicherung eines
+2 Unter der gleichen Voraussetzung kann die Zusicherung eines
 Beitrags rückgängig gemacht werden.
-Zurückgeforderte Beiträge sind vom Zeitpunkt ihrer Ausrichtung
+3 Zurückgeforderte Beiträge sind vom Zeitpunkt ihrer Ausrichtung
 oder vom nachträglichen Wegfall ihres Rechtsgrundes an zu verzinsen;
 der Zinsfuss richtet sich nach dem jeweiligen Ansatz für Gemeindedarlehen der Zürcher Kantonalbank.
-§ 56. Baubeiträge an private Rechtsträger werden in der Regel in Baubeiträge
-Form von Darlehen gewährt. Sie können von einer angemessenen an Private
-Sicherstellung abhängig gemacht werden.
-§ 57. Wo in Einzelfällen unter aussergewöhnlichen Umständen Ausnahmeeine andere Art der Beitragsgewährung angezeigt ist, als sie diese Ver- regelungen
+§ 56.12
+§ 57. 1 Wo in Einzelfällen unter aussergewöhnlichen Umständen Ausnahmeeine andere Art der Beitragsgewährung angezeigt ist, als sie diese Ver- regelungen
 den
 ordnung vorsieht, kann der Regierungsrat eine Ausnahmeregelung durch
 Regierungsrat
 treffen.
-Er kann auch Beiträge an Pflegeanstalten ausrichten, welche die in
-§ 2 für Krankenhäuser erwähnten Voraussetzungen nur teilweise erfüllen, aber zur Aufnahme von Kranken geeignet sind und die Krankenhäuser entlasten.
-An Gemeinden an der Kantonsgrenze, die ihren Einwohnern Beiträge an die Kosten der stationären Behandlung in benachbarten ausserkantonalen Krankenhäusern entrichten, können Staatsbeiträge an
+2 Er kann auch Beiträge an Pflegeanstalten ausrichten, welche die
+in § 2 für Krankenhäuser erwähnten Voraussetzungen nur teilweise
+erfüllen, aber zur Aufnahme von Kranken geeignet sind und die Krankenhäuser entlasten.
+3 An Gemeinden an der Kantonsgrenze, die ihren Einwohnern Beiträge an die Kosten der stationären Behandlung in benachbarten ausserkantonalen Krankenhäusern entrichten, können Staatsbeiträge an
 diese Auslagen gewährt werden.
-§ 58. Diese Verordnung tritt nach der Genehmigung durch den Inkrafttreten
+§ 58. 1 Diese Verordnung tritt nach der Genehmigung durch den Inkrafttreten
 Kantonsrat4 am Tage nach ihrer Veröffentlichung im Amtsblatt in
 Kraft.
-Auf den gleichen Zeitpunkt werden die Verordnung betreffend
+2 Auf den gleichen Zeitpunkt werden die Verordnung betreffend
 Staatsbeiträge an Krankenanstalten und Krankenpflegeschulen vom
 3. Dezember 1934 und die Verordnung über Staatsbeiträge an die Gemeindekranken- und Hauspflege sowie an die Anschaffung von Krankentransportwagen vom 23. Dezember 1954 aufgehoben.
 
-1. 1. 04 - 43
+1. 7. 07 - 57
 
 11
 
@@ -551,7 +554,7 @@ Staatsbeiträge an Krankenanstalten und Krankenpflegeschulen vom
 
 Verordnung über die Staatsbeiträge an die Krankenpflege
 
-Die Betriebsbeiträge werden erstmals für das Betriebsjahr 1968
+3 Die Betriebsbeiträge werden erstmals für das Betriebsjahr 1968
 nach dieser Verordnung berechnet. Hängige Gesuche um Beiträge für
 Bauten, Anschaffungen und Unterhaltsarbeiten werden nach dieser
 Verordnung entschieden.
@@ -559,8 +562,8 @@ Verordnung entschieden.
 1
 
 OS 43, 15 und GS VI, 156. Vom Regierungsrat erlassen.
-131.1.
-3 Heutiger Ansatz siehe 813.211.
+LS 131.1.
+3 Heutiger Ansatz siehe LS 813.211.
 4 Vom Kantonsrat genehmigt am 26. Februar 1968.
 5 Aufgehoben durch RRB vom 18. Mai 1983 (OS 49, 402). In Kraft seit 1. Januar
 1986 (OS 49, 404).
@@ -575,6 +578,8 @@ OS 43, 15 und GS VI, 156. Vom Regierungsrat erlassen.
 2002.
 11 Fassung gemäss RRB vom 16. Juli 2003 (OS 58, 204). In Kraft seit 1. Januar
 2004.
+12 Aufgehoben durch RRB vom 16. November 2005 (OS 62, 141). In Kraft seit
+1. Juli 2007.
 2
 
 12
