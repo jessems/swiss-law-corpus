@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "975.2"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65946/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/65948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12780"
 format: "pdf"
 ---
@@ -12,203 +12,168 @@ format: "pdf"
 975.2
 Gesetz
 über die öffentlichen Ruhetage (Ruhetagsgesetz)
-vom 2. März 19751
+vom 27. April 20071
 
-Das Volk des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 24, 32 und 65 der Kantonsverfassung vom 19. Mai 19682,
-als Gesetz:
+Der Kantonsrat des Kantons Obwalden,
+gestützt auf Artikel 9, 24 und 60 der Kantonsverfassung vom 19. Mai 19682,
+beschliesst:
+
+I. Allgemeine Bestimmungen
 Art. 1
+
+Zweck
+
+Das Gesetz soll an öffentlichen Ruhetagen Besinnung, Ruhe und Erholung
+sowie gemeinsame soziale, kulturelle, religiöse und sportliche Betätigung
+ermöglichen.
+Art. 2
 
 Öffentliche Ruhetage
 
 1
-Als öffentliche Ruhetage gelten für das ganze Kantonsgebiet die Sonntage
-sowie die gemäss Art. 9 der Kantonsverfassung3 durch den Kantonsrat
-festgelegten Feiertage.
+
+Öffentliche Ruhetage sind:
+a. die Sonntage;
+b. die Feiertage:
+Neujahr, Auffahrt (Christi Himmelfahrt), Fronleichnam, Bundesfeiertag
+(1. August)3, Mariä Himmelfahrt (15. August), Bruderklausenfest
+(25. September), Allerheiligen (1. November), Mariä Empfängnis
+(8. Dezember);
+c. die hohen Feiertage:
+Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Bettag,
+Weihnachten (25. Dezember).
 2
 
-Der Kantonsrat bestimmt die Voraussetzungen für die Festlegung von
-Lokalfeiertagen, die für das Gebiet der Einwohnergemeinde als öffentliche
-Ruhetage gelten.
+Die Einwohnergemeinden können durch Verordnung einen den Sonntagen
+gleichgestellten Lokalfeiertag festlegen.
 3
+Neujahr, Karfreitag, Auffahrt, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis und Weihnachten sind auch im Sinne des
+Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel
+(Arbeitsgesetz)4 den Sonntagen gleichgestellt.
 
-Der Kantonsrat bestimmt ferner, welche öffentlichen Ruhetage auch als
-Feiertage im Sinne von Art. 18 Abs. 2 des eidgenössischen Arbeitsgesetzes4
-gelten.
-Art. 2
-
-Hohe Feiertage
-
-Als hohe Feiertage für das ganze Kantonsgebiet gelten der Karfreitag, der
-Oster- und der Pfingstsonntag, der Eidgenössische Bettag sowie der
-Weihnachtstag.
+II. Sicherung der öffentlichen Ruhe
 Art. 3
 
-Sicherung der öffentlichen Ruhe
-a. im allgemeinen
+An öffentlichen Ruhetagen
 
-1
-
-An öffentlichen Ruhetagen ist jede Arbeit oder Veranstaltung, welche durch
-Lärm oder auf andere Weise die dem Sonn- oder Feiertag angemessene
-Ruhe stört oder öffentliches Ärgernis erregt, sowie jede Störung von
-Gottesdiensten, namentlich durch geräuschvolle Veranstaltungen in der
-Nähe von Kirchen, untersagt.
-2
-
-Insbesondere sind verboten:
-a. die Arbeit in industriellen,
-forstwirtschaftlichen Betrieben,
-b. die Ausübung des HausierHandelsreisendentätigkeit.
+An öffentlichen Ruhetagen sind untersagt:
+a. Arbeiten, Betätigungen oder Veranstaltungen, welche die dem Tag
+angemessene Ruhe und Würde stören;
+b. jede Störung des Gottesdienstes, namentlich durch geräuschvolle
+Veranstaltungen in der Nähe von Kirchen;
+c. die Arbeit in industriellen, gewerblichen sowie land- und forstwirtschaftlichen Betrieben.
 Art. 4
 
-gewerblichen
-und
+An hohen Feiertagen
 
-sowie
-
-Wandergewerbes
-
-land-
-
-und
-
-und
-
-der
-
-b. an hohen Feiertagen
-
-An hohen Feiertagen sind überdies verboten:
-a. öffentliche Veranstaltungen nicht religiöser Art,
-b. organisierte sportliche Übungen und Wettkämpfe in der Öffentlichkeit.
-Art. 55
+An hohen Feiertagen sind überdies öffentliche Veranstaltungen nicht
+religiöser Art sowie organisierte sportliche Übungen und Wettkämpfe in der
+Öffentlichkeit verboten.
 
 Ruhetagsgesetz
 
-Art. 6
-
 975.2
 
-d. Sonntagsfahrverbot für schwere Motorwagen
-zur Güterbeförderung
-
-1
-
-Die für den Motorfahrzeugverkehr massgebenden eidgenössischen
-Vorschriften gelten auch für die kantonalen öffentlichen Ruhetage.
-2
-Schwere Motorwagen zur Güterbeförderung, die ihren Standort im Kanton
-haben, dürfen an nur kantonalen öffentlichen Ruhetagen morgens bis 07.00
-Uhr den Kanton verlassen und abends nach 18.00 Uhr an den Standort
-zurückkehren.
-
-Art. 7
+III. Ausnahmen und Ladenöffnung
+Art. 5
 
 Ausnahmen
-a. im allgemeinen
 
 1
 
 An öffentlichen Ruhetagen sind erlaubt:
-a. die durch die täglichen Bedürfnisse bedingten Arbeiten und
-Verrichtungen, deren Unterlassung nicht möglich oder nicht zumutbar ist,
-namentlich das Einbringen von Gras, Heu und Emd in begründeten
-Fällen;
-b. Hilfeleistungen und Arbeiten bei Naturereignissen, Bränden, Unfällen und
-ähnlichen Vorkommnissen;
-c. unaufschiebbare Wartungs- und Reparaturarbeiten;
-d. der Betrieb der öffentlichen Dienste;
-e. sportliche Anlässe und andere Veranstaltungen, sofern diese die
-Sonntagsruhe nicht in unzumutbarer Weise stören.
+a. Tätigkeiten in Betrieben, die gemäss Verordnung 2 zum Arbeitsgesetz5
+vom Verbot der Sonntagsarbeit ausgenommen sind oder für die eine
+Bewilligung von Sonntagsarbeit nach dem Arbeitsgesetz vorliegt;
+b. die durch die täglichen Bedürfnisse bedingten Arbeiten und Verrichtungen, deren Unterlassung nicht möglich oder nicht zumutbar ist;
+c. Hilfeleistungen und Arbeiten bei Schadenereignissen, Katastrophen und
+in Notlagen;
+d. unaufschiebbare Arbeiten in Gärtnereien und Landwirtschaftsbetrieben
+sowie in der Tierhaltung;
+e. unaufschiebbare Wartungs- und Reparaturarbeiten;
+f. der Betrieb der öffentlichen Dienste;
+g. sportliche Anlässe und andere Veranstaltungen sowie der direkt damit
+verbundene Verkauf von Verpflegung und Getränken;
+h. das Schiessen in unterirdischen Anlagen.
 2
-
-Der Regierungsrat kann für besondere Verhältnisse weitergehende
-Ausnahmen gestatten.
+Der Einwohnergemeinderat kann für besondere Verhältnisse weitergehende Ausnahmen gestatten. Er legt bei Schiessübungen und
+Schiessanlässen im Freien, die an öffentlichen Ruhetagen abgehalten
+werden, die Durchführungszeiten fest.
 3
 
-Bei der Ausführung erlaubter Arbeiten und Verrichtungen gemäss den
-Absätzen 1 und 2 ist die Störung der öffentlichen Ruhe auf das
-unumgängliche Mindestmass zu beschränken.
-Art. 8
-
-b. Schiessen
-
-Schiessübungen und Schiessanlässe dürfen an öffentlichen Ruhetagen nicht
-vor 10.00 Uhr vormittags beginnen. Der Einwohnergemeinderat kann auf
-begründetes Gesuch hin einen früheren Beginn des Schiessens gestatten,
-insbesondere für Schützenfeste und Schiessanlässe, an denen sich zwei
-oder mehrere Schiessvereine beteiligen. Auf Gottesdienste ist nach
-Möglichkeit Rücksicht zu nehmen. Die Bewilligungen sind gebührenfrei.
-Art. 9
+Bei erlaubten Tätigkeiten und Veranstaltungen ist die Störung der
+öffentlichen Ruhe auf das unumgängliche Mindestmass zu beschränken.
+Art. 6
+1
 
 Ladenöffnung
 
-1
+Verkaufsgeschäfte sind an öffentlichen Ruhetagen geschlossen zu halten.
 
-Der Einwohnergemeinderat kann in jenen Fällen, in denen ein echtes
-Bedürfnis besteht, Bewilligungen für das Offenhalten von Ladengeschäften
-sowie Kiosken und Wanderläden erteilen. Er kann ferner das Offenhalten
-von Ladengeschäften an öffentlichen Ruhetagen und hohen Feiertagen
-während bestimmten Tageszeiten bewilligen. 6
 2
 
-Für den Verkauf und die Abgabe von Waren bei einzelnen Anlässen, wie
-Wohltätigkeits- und Festveranstaltungen, Ausstellungen und Sportanlässen,
-kann der Einwohnergemeinderat Ausnahmebewilligungen erteilen. Er kann
-diese Zuständigkeit dem Präsidenten oder einem andern Mitglied des Rates
-übertragen.
+Ausgenommen sind:
+a. Geschäfte, die gemäss Verordnung 2 zum Arbeitsgesetz6 vom Verbot der
+Sonntagsarbeit ausgenommen sind;
+b. der Verkauf eigener Frischprodukte auf dem Landwirtschaftsbetrieb.
 3
 
-Für Kioske, die zu öffentlichen Verkehrsbetrieben gehören, bleiben die
-Vorschriften des Bundes vorbehalten.
-Art. 107
+Die Einwohnergemeinden können im Einzelfall auf Gesuch hin Verkaufsgeschäften an zwei öffentlichen Ruhetagen in der Adventszeit den Betrieb
+erlauben. Die Vorschriften von Art. 19 Abs. 3 und 5 des Arbeitsgesetzes7
+bilden einen integrierenden Bestandteil der Bewilligung.
+
+IV. Aufsicht, Gebühren und Strafbestimmungen
+Art. 7
+
+Aufsicht und Gebühren
+
+1
+
+Die Einwohnergemeinde beaufsichtigt die Einhaltung der Bestimmungen
+dieses Gesetzes. Die Polizeiorgane vollziehen die Aufsicht.
+2
+
+Die Einwohnergemeinde regelt die Gebühren für Ausnahmebewilligungen
+gemäss Art. 5 Abs. 2 sowie Art. 6 Abs. 3 dieses Gesetzes.
+Art. 8
+1
+
+Strafbestimmungen
+
+Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder gegen die
+gestützt darauf erlassenen Vorschriften oder Verfügungen verstösst, wird mit
+Busse bestraft.
 
 Ruhetagsgesetz
 
-Art. 11
-
 975.2
 
-Widerhandlungen
-
-1
-
-Wer Vorschriften dieses Gesetzes oder Verfügungen, die gestützt auf
-dieses Gesetz erlassen sind, zuwiderhandelt, wird mit Busse bestraft.8
 2
 
-In leichten Fällen kann eine Verwarnung ausgesprochen werden.
+Insbesondere wird bestraft, wer:
+a. durch unzulässige Arbeiten, Betätigungen oder Veranstaltungen die
+Ruhe und Würde der öffentlichen Ruhetage stört;
+b. an hohen Feiertagen unzulässige Veranstaltungen oder sportliche
+Übungen und Wettkämpfe in der Öffentlichkeit durchführt;
+c. Verkaufsgeschäfte an öffentlichen Ruhetagen ohne Ermächtigung offen
+hält.
 
-Art. 12
+V. Schlussbestimmungen
+Art. 9
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden die damit im Widerspruch
-stehenden Vorschriften aufgehoben, insbesondere:
-a. das Gesetz über die Handhabung der Sonn- und Festtagspolizei vom
-24. April 18879;
-b. das Ladenschlussgesetz vom 14. Mai 193910.
-Art. 13
+Es werden aufgehoben:
+a. das Gesetz über die öffentlichen Ruhetage vom 2. März 19758,
+b. die Kantonale Feiertagsverordnung vom 6. Februar 19699.
+Art. 10
 
-Vollzugsvorschriften
+Inkrafttreten
 
-Der Kantonsrat ist ermächtigt, Einzelheiten durch Verordnungen zu regeln.
-Art. 14
-
-Inkrafttreten und Vollzug
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt10. Es unterliegt
+dem fakultativen Referendum.
 
 1
-
-Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
-
-2
-
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-1
-
 2
 3
 4
@@ -219,19 +184,13 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 9
 10
 
-LB XV, 160; geändert durch das Markt- und Gewerbegesetz vom 20. Februar 1994, in
-Kraft seit 1. Juli 1994 (LB XXIII, 14), das Gesetz über die Bereinigung des Landbuches
-(Bereinigungsgesetz) vom 30. November 2000, in Kraft seit 1. Januar 2001 (ABl 2000,
-1371), das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005
-(ABl 2005, 553), und das Einführungsgesetz zur Änderung des Strafgesetzbuches und
-des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in
-Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+ABl 2007, 732
 GDB 101
-GDB 101
+SR 116
+SR 822.11 (Art. 20a)
+SR 822.112
+SR 822.112
 SR 822.11
-Aufgehoben durch Art. 2 Abs. 2 des Bereinigungsgesetzes vom 30. November 2000
-Geändert durch Art. 29 Abs. 2 des Markt- und Gewerbegesetzes vom 20. Februar 1994
-Aufgehoben durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. I.5.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 19.)
-LB II, 1
-LB VII, 310
+LB XV, 160
+LB Xll, 201
+Vom Regierungsrat auf 1. Juli 2007 in Kraft gesetzt
