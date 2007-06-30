@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/72175/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/72177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14283"
 format: "pdf"
 ---
@@ -67,6 +67,7 @@ Kanton. 38)
 Art. 6
 Schulkreise
 1 Die Schulkreise werden auf Antrag des Erziehungsrates durch den Regierungsrat festgelegt 4). Die Gemeinden sind anzuhören.
+
 2 Der Regierungsrat regelt die Verhältnisse zwischen den Gemeinden eines Schulkreises durch Verordnung.
 
 Art. 7
@@ -75,9 +76,9 @@ Gemeinsame Schulen
 2 Der Zusammenschluss von einzelnen Gemeinden zur Einrichtung und Führung einer gemeinsamen Primarschule oder der Anschluss an die
 
 Primarschule einer anderen Gemeinde sind zulässig, wenn die Bildung der Schüler nicht beeinträchtigt wird.
-3 Der Zusammenschluss einzelner Gemeinden zur Einrichtung und Führung gemeinsamer Schulen kann in Gemeindeverbänden
+3 Der Zusammenschluss einzelner Gemeinden zur Einrichtung und Führung gemeinsamer Schulen kann in Zweckverbände 53) erfolgen. Solche
 
-(Zweckverbänden) erfolgen. Solche Vereinbarungen der Gemeinden bedürfen der Zustimmung des Regierungsrates.
+Vereinbarungen der Gemeinden bedürfen der Zustimmung des Regierungsrates.
 Art. 8
 Aufhebung von Schulen oder Klassen von Schulen
 1 Primar- und Orientierungsschulen oder deren Klassen können auf Antrag des Erziehungsrates und nach Rücksprache mit dem Schulträger
@@ -99,7 +100,7 @@ Ferien.
 4 Das Schuljahr und die Ferien der Pädagogischen Hochschule entsprechen der Regelung der Pädagogischen Hochschule Zürich. 38)
 
 Art. 10
-Unentgeltlichkeit des Unterrichtes, Schulgeld
+Unentgeltlich- keit des Unterrichtes, Schulgeld
 1 Der Unterricht an den öffentlichen Schulen ist vorbehältlich von Abs. 4 unentgeltlich:
 
 a) während der Dauer der Schulpflicht für Schüler mit tatsächlichem Aufenthalt im Kanton,
@@ -133,6 +134,7 @@ Berufsberatung
 Die allgemeine Berufsberatung wird aufgrund des Bundesgesetzes über die Berufsbildung 2) durch besondere gesetzliche Erlasse 9) geregelt.
 Die Führung der Berufsberatung für Mittelschüler wird durch Verordnung des Regierungsrates geregelt.
 Art. 14
+
 Schülerversicherung
 
 Die Schulträger versichern die Schüler der öffentlichen Schulen gegen die Folgen von Unfällen auf dem Schulweg, während des Unterrichts und
@@ -166,7 +168,7 @@ a) aus den Bildungszielen,
 b) aus der Kindergarten- und Schulpflicht,
 c) aus dem Recht auf Schulbildung.
 Art. 17 43)
-Kindergartenund Schulpflicht
+Kindergarten- und Schulpflicht
 1 Alle Kinder mit tatsächlichem Aufenthalt im Kanton unterstehen der Kindergarten- und Schulpflicht.
 2 Vor der Schulpflicht ist der Besuch des 2. Kindergartenjahres für alle Kinder obligatorisch. Vorbehalten bleibt der vorzeitige Schuleintritt in
 
@@ -179,7 +181,7 @@ Regel auf Ende des Schulhalbjahres.
 
 und die Eltern bzw. Erziehungsberechtigten sind anzuhören.
 Art. 18 43)
-Erfüllung der Kindergartenbzw. Schulpflicht
+Erfüllung der Kindergarten- bzw. Schulpflicht
 1 Die Kinder erfüllen ihre Kindergarten- bzw. Schulpflicht durch den Besuch der öffentlichen Schulen. Verantwortlich für die Erfüllung sind die
 
 Eltern bzw. Erziehungsberechtigten. Sind diese um die Erfüllung der Kindergarten- bzw. Schulpflicht durch die Kinder nicht genügend besorgt,
@@ -204,8 +206,8 @@ Stipendien
 
 Vorschriften, an den öffentlichen Schulen unterrichtet werden.
 3 Nach Erfüllen der Schulpflicht oder beim Besuch einer Mittelschule haben die im Kanton wohnhaften Schüler Anspruch auf
-Ausbildungsbeiträge im Rahmen des Stipendiendekretes 12) , sofern die wirtschaftlichen Verhältnisse und die persönliche Eignung die
 
+Ausbildungsbeiträge im Rahmen des Stipendiendekretes 12) , sofern die wirtschaftlichen Verhältnisse und die persönliche Eignung die
 Gewährung solcher Beiträge rechtfertigen.
 
 III. Die Schulen
@@ -290,7 +292,6 @@ Ordnungsbefugnis der Schule
 1 Die Schüler unterstehen während der Zeit des Unterrichts, während Schulveranstaltungen, auf dem Schulareal und auf dem Schulweg der
 
 Ordnungsbefugnis der Schule.
-
 2 Für die öffentlichen Schulen erlässt der Erziehungsrat Schulordnungen 16). Diese haben den Persönlichkeitsrechten der Schüler innerhalb der
 
 Schule Rechnung zu tragen. Notwendige Strafen und disziplinarische Massnahmen sind erzieherisch sinnvoll zu gestalten.
@@ -361,7 +362,6 @@ Schüler
 
 Art. 35
 Schülerzahl
-
 1 Die Zahl der Schüler in einer Klasse darf in der Regel in der ersten bis sechsten Klasse 25 nicht übersteigen. 41)
 2 Die Höchstzahl der Schüler in zusammengelegten Klassen, Sonderklassen und im Fachunterricht wird durch Dekret des Kantonsrates 11) 48)
 
@@ -425,6 +425,7 @@ Anforderungen an den Schulabschluss möglich macht.
 3 Der Unterricht wird in der Regel vom Klassenlehrer erteilt.
 
 Art. 44
+
 Lehrpläne
 
 Die Lehrpläne der beiden Abteilungen müssen den Leistungsmöglichkeiten der Schüler angemessen sein und den besonderen Begabungen
@@ -500,7 +501,6 @@ und an der Gesellschaft teilzuhaben.
 
 Dienstes – durch die Schulbehörde angeordnet. Die Eltern sind in jedem Fall zur Mitsprache berechtigt. Die Anordnung von Sonderschulung ist
 dem Erziehungsdepartement zur Genehmigung zu unterbreiten. 1)
-
 3 Der Erziehungsrat erlässt in Anlehnung an sein Sonderschulkonzept eine Verordnung über die Organisation des Sonderschulwesens. 1), 19)
 
 Art. 52a 45)
@@ -572,6 +572,7 @@ festgelegt.
 IV. Die Lehrer
 Art. 55
 Arbeitgeber
+
 1 Die Lehrer der öffentlichen Schulen sind Arbeitnehmer des Kantons.
 2 Die Bestimmungen des Personalgesetzes 20) gelten sinngemäss für alle Lehrer, soweit das Schulgesetz keine besonderen Vorschriften aufstellt.
 
@@ -636,7 +637,6 @@ ausdrücklich zugewiesen ist.
 
 Art. 70
 Erziehungsrat
-
 1 Die Aufsicht über das gesamte Schulwesen übt der Erziehungsrat aus. Er stellt zuhanden des Regierungsrates Anträge über die Genehmigung
 
 von Regelungen in Schulangelegenheiten, aus denen sich finanzielle Mehrbelastungen ergeben. Im übrigen ist der Erziehungsrat abschliessend
@@ -660,10 +660,9 @@ Wahl der Schulbehörde
 Die Schulbehörde und deren Präsident werden gemäss den Bestimmungen des Wahlgesetzes 23) durch die Gemeinde gewählt. Sie besteht aus
 mindestens fünf Mitgliedern. Ein Mitglied des Gemeinderates ist als Schulreferent von Amtes wegen Mitglied der Schulbehörde.
 Art. 73
-Zusammensetzung
-und Wahl der
-Schulbehörden
-von gemeinsamen
+Zusammensetzung und Wahl
+der Schulbehörden von
+gemeinsamen
 Schulen und von
 Kreisschulen
 1 In Schulkreisen haben die Gemeinden, die nicht Schulort sind, zusammen Anspruch auf mindestens einen Vertreter in der Schulbehörde der
@@ -700,6 +699,7 @@ und den privaten Unterricht.
 3 Aufgaben und Stellung der Inspektoren und der Aufsichtskommissionen werden durch Dekret des Kantonsrates 48) geregelt. 39)
 
 Art. 77
+
 Informationspflicht
 
 Erziehungs- und Schulbehörden sind verpflichtet, Eltern und Lehrer über wichtige Vorgänge im Schulwesen zu unterrichten und ihnen die
@@ -709,7 +709,7 @@ VI. Die Schullasten
 Art. 78
 Schulanlagen
 1 Die Erstellung und der Unterhalt der Schulgebäude und der Turnanlagen mit allen erforderlichen Einrichtungen sind Sache des Schulträgers.
-2 Die Beiträge des Kantons an die Gemeinden und die Gemeindeverbände werden durch Gesetz 24) geregelt.
+2 Die Beiträge des Kantons an die Gemeinden und die Zweckverbände 53) werden durch Gesetz 24) geregelt.
 
 Art. 79
 Besoldungen
@@ -718,8 +718,7 @@ Besoldungen
 
 Kanton.
 3 Die Besoldungen und die Aufwendungen für die Sozialversicherungen der Lehrer an Schulen, deren Schulträger die Gemeinden oder
-
-Gemeindeverbände sind, werden von den Gemeinden bezahlt.
+Zweckverbände 53) sind, werden von den Gemeinden bezahlt.
 4 Die Gemeinden können Zulagen auf den kantonalen Ansätzen 47) gewähren. Über 5 Prozent hinausgehende Zulagen werden beim
 Kantonsbeitrag in Abzug gebracht. Vergünstigungen der Gemeinden gelten als Zulagen. 26)
 5 Zusätzlich können die Gemeinden einzelne Lehrkräfte für Leistungs- und andere Administrativtätigkeiten separat entschädigen. 27)
@@ -770,6 +769,7 @@ Fortbildungsunterricht
 
 Art. 84
 Versicherung
+
 1 Die Kosten für die Versicherung der Schüler und der Lehrer werden durch den Schulträger getragen.
 2 Die Beitragspflicht der Eltern der Schüler sowie der Lehrer wird durch den Schulträger geregelt.
 
@@ -835,6 +835,7 @@ Beitragsleistung des Kantons
 beträgt 40-60 Prozent der Aufwendungen für die Lehrerbesoldungen gemäss kantonalen Ansätzen 47), eingeschlossen die Arbeitgeberbeiträge
 für Sozialversicherungen. 26)
 2 Die Verteilung der Schullasten zwischen Gemeinden und Kanton wird durch Dekret geregelt. Der Ansatz wird durch den Regierungsrat
+
 periodisch überprüft und falls erforderlich gestützt darauf vom Kantonsrat 48) neu festgelegt. 26)
 3 In Härtefällen kann der Regierungsrat auf Gesuch hin ausnahmsweise und vorübergehend den Kantonsbeitrag für einzelne Gemeinden
 
@@ -955,6 +956,7 @@ beiden Seminare weiterhin anwendbar.
 2003 (Amtsblatt 2003, S. 265, S. 992).
 42) Fassung gemäss G vom 22. September 2003, in Kraft getreten am 1. Januar
 2004 (Amtsblatt 2003, S. 1387; 2004 S. 33).
+
 43) Fassung gemäss G vom 1. März 2004, in Kraft getreten am 1. August 2004
 (Amtsblatt 2004, S. 303, S. 882).
 44) Fassung gemäss G vom 19. Januar 2004, in Kraft getreten am 1. Januar 2005
@@ -963,9 +965,9 @@ beiden Seminare weiterhin anwendbar.
 (Amtsblatt 2004, S. 1317, S. 1320).
 46) Aufgehoben durch G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
+
 47) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
-
 48) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
 (Amtsblatt 2004, S. 707, S. 1263).
 49) Sonderschulen, die bis anhin nach Art. 15a dieses Gesetzes Gelder der
@@ -979,4 +981,5 @@ gemäss G vom 19. Januar 2004, Amtsblatt 2004, S. 1319).
 (Amtsblatt 2006, S. 611, S. 1160).
 52) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
 (Amtsblatt 2006, S. 913, S. 1545).
-1/2007
+53) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1. Juli 2007
+(Amtsblatt 2007, S. 115, S. 900).
