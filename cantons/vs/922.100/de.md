@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/94903/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/94904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -395,14 +395,13 @@ Unter Vorbehalt gegenteiliger Bestimmungen im 5-Jahresbeschluss oder
 Nachtrag, gilt der Montag, Mittwoch und Freitag als Schontag.
 2
 Für die Jagd auf Raub- und Wasserwild gibt es keine Schontage.
-Art. 353
-Jagd während der Nacht
+Art. 353,4 Jagd während der Nacht
 1
 Ausgenommen für die Raubwildjagd, ist die Jagd zur Nachtzeit verboten:
 – im September von 20 Uhr 30 bis 6 Uhr 30;
 – vom 1. bis 15. Oktober von 19 Uhr 30 bis 7 Uhr;
 – vom 16. bis 31. Oktober von 19 Uhr bis 7 Uhr 30;
-– vom 1. November bis 15. Februar von 17 Uhr bis 8 Uhr.
+– vom 1. November bis 15. Februar von 18 Uhr bis 8 Uhr.
 2
 Das Departement kann die Ausübung gewisser Jagdarten während der Nacht
 erlauben.
@@ -486,7 +485,7 @@ Art. 45
 Verkauf von Wildbret; Fleischschau
 1
 Alles Wildbret, welches an Metzger oder Dritte verkauft wird, untersteht der
-Fleischschau des Standortes. Diese Fleischschau si t obligatorisch für das
+Fleischschau des Standortes. Diese Fleischschau ist obligatorisch für das
 Wildbret vom Wildschwein, auch wenn es zu persönlichem Gebrauch verwendet wird (Trichinenträger).
 2
 Für alles durch Private, Wirte oder Geschäfte eingeführte Wildbret ist auf
@@ -679,12 +678,14 @@ GS/VS 1991, 366
 4, 5, 25, 27, 57
 GS/VS 1999, 313
 2
-Änderung vom 13. Juni 2002: n.W.: Art. 34, 40
-Abl. Nr. 25/2002
+Änderung vom 13. Juni 2002: n.W.: Art. 34, 40 GS/VS 2002, 164
 3
 Änderung vom 14. Juni 2006: a.: Art. 14; n.: Art.
 26bis, 58bis; n.W.: Art. 3, 10-13, 15, 16, 23, 2629, 32, 34-37, 39, 40, 42-44, 46, 54, 58
 Abl. Nr. 26/2006
+4
+Änderung vom 13. Juni 2007: n.W.: Art. 35
+Abl. Nr. 25/2007
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
@@ -692,3 +693,4 @@ In Kraft
 17.12.1999
 15.7.2002
 1.7.2006
+1.7.2007
