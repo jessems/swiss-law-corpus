@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.2.11"
 title: "Gefängnisreglement"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19071/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/19073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4428"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ b) den Betriebsablauf in den Gefängnissen;
 c) die Rechte und Pflichten der in den Gefängnissen inhaftierten
 Personen.
 2 Es enthält zudem besondere Bestimmungen über das Personal des Amtes
-für Gefängnisse.
+für Straf- und Massnahmenvollzug und Gefängnisse.
 3
 Die besonderen Bestimmungen, namentlich diejenigen des
 Strafgesetzbuchs, des Militärstrafrechts, der Strafprozessordnung, des
@@ -87,10 +87,10 @@ Ausländer befinden, sind zu trennen.
 abgewichen werden, wenn sich dies als notwendig erweist.
 Art. 4
 Betriebsablauf
-1 Das Amt für Gefängnisse (das Amt) sorgt für den geordneten
-Betriebsablauf in den Gefängnissen. Den Bedürfnissen entsprechend und
-gemäss der in Anhang 2 aufgeführten Liste sind die Gefängnisse
-dezentralisiert.
+1 Das Amt für Straf- und Massnahmenvollzug und Gefängnisse (das Amt)
+sorgt für den geordneten Betriebsablauf in den Gefängnissen. Den
+Bedürfnissen entsprechend und gemäss der in Anhang 2 aufgeführten Liste
+sind die Gefängnisse dezentralisiert.
 2 Der Betrieb der Gefängnisse untersteht der Oberaufseherin oder dem
 Oberaufseher; diese Person ist für den geordneten Ablauf, die Wahrung
 2
@@ -110,7 +110,8 @@ Art. 5
 
 Personal
 a) Allgemeines
-1 Neben der Oberaufseherin oder dem Oberaufseher umfasst das Personal:
+1 Neben der Oberaufseherin oder dem Oberaufseher umfasst das
+Gefängnispersonal:
 a) die mit der Aufsicht und Betreuung beauftragten Mitarbeiterinnen und
 Mitarbeiter (Fachfrau/Fachmann für Justizvollzug);
 b) die für die Verwaltung und den Betrieb zuständigen Mitarbeiterinnen
@@ -126,19 +127,18 @@ Religionen (vgl. Art. 37 – 39) werden in einer Leistungsvereinbarung
 gemäss der Spezialgesetzgebung geregelt.
 Art. 6
 b) Aus- und Weiterbildung
-Die Mitarbeiterinnen und Mitarbeiter des Amtes müssen die für die
+Die Mitarbeiterinnen und Mitarbeiter der Gefängnisse müssen die für die
 Ausübung ihrer Tätigkeiten nötigen Ausbildungskurse besuchen.
 Art. 7
 c) Vereidigung
-Am Ende der Probezeit leisten die Mitarbeiterinnen und Mitarbeiter sowie
-die Amtsvorsteherin oder der Amtsvorsteher vor der Direktionsvorsteherin
-oder dem Direktionsvorsteher den Eid oder das feierliche Versprechen.
+Am Ende der Probezeit leisten die Mitarbeiterinnen und Mitarbeiter vor
+der Direktionsvorsteherin oder dem Direktionsvorsteher den Eid oder das
+feierliche Versprechen.
 Art. 8
 d) Bekleidung
-1 Die Mitarbeiterinnen und Mitarbeiter des Amtes tragen eine Uniform
-oder eine Dienstkleidung.
+1 Die Mitarbeiterinnen und Mitarbeiter der Gefängnisse tragen eine
+Uniform oder eine Dienstkleidung.
 2 Sie sind während ihres Dienstes nicht bewaffnet.
-
 3
 
 Gefängnisreglement
@@ -206,12 +206,13 @@ Art. 13
 
 Mitteilungen
 
-1 Die Gerichtsbehörden teilen dem Amt für Gefängnisse ihre Entscheide
+1 Die Gerichtsbehörden teilen dem Amt ihre Entscheide sowie allfällige für
 
-sowie allfällige für die gefangene Person geltende Besonderheiten im
-Haftregime gemäss Artikel 247 StPO schriftlich mit.
+die gefangene Person geltende Besonderheiten im Haftregime gemäss
+Artikel 247 StPO schriftlich mit.
 2 Sie können ihre Entscheide ausnahmsweise mündlich mitteilen; diese
 müssen anschliessend schriftlich bestätigt werden.
+
 Art. 14
 Eintrittsformalitäten
 1 Jeder Neueintritt muss im Gefangenenregister eingetragen werden mit
@@ -428,10 +429,10 @@ Art. 31
 Im Allgemeinen
 1 Gefangene Personen, die krank oder verletzt sind, haben Anspruch auf
 den Umständen angemessene ärztliche Hilfe.
-2 Auf Verlangen der gefangenen Person oder der Mitarbeiterinnen oder
-Mitarbeiter des Amtes wird die Gefängnisärztin oder der Gefängnisarzt
-beigezogen; wenn die Umstände es erfordern, erfolgt der Beizug der Ärztin
-oder des Arztes von Amtes wegen.
+2 Auf Verlangen der gefangenen Person oder der Mitarbeiterinnen und
+Mitarbeiter der Gefängnisse wird die Gefängnisärztin oder der
+Gefängnisarzt beigezogen; wenn die Umstände es erfordern, erfolgt der
+Beizug der Ärztin oder des Arztes von Amtes wegen.
 
 9
 
@@ -798,7 +799,7 @@ Rechtsschutz
 Art. 61
 Aufsichtsbeschwerde
 1 Jede gefangene Person hat das Recht, sich über das Verhalten der
-Amtsvorsteherin oder des Amtsvorstehers oder des Personals zu
+Amtsvorsteherin oder des Amtsvorstehers oder des Gefängnispersonals zu
 beschweren. Die Beschwerde muss innert zehn Tagen nach dem
 beanstandeten Verhalten eingereicht werden.
 2 Beschwerden müssen mündlich oder schriftlich bei der Amtsvorsteherin
@@ -880,7 +881,7 @@ Gefängnisreglement
 
 ANHANG 2
 Liste der Gefängnisse
-Das Amt für Gefängnisse umfasst folgende Gefängnisse:
+Die Liste der Freiburger Gefängnisse umfasst:
 1. Das Zentralgefängnis in Freiburg
 2. Das Gefängnis Bulle
 3. Das Gefängnis Romont. (Dieses Gefängnis wird nur geöffnet, wenn
