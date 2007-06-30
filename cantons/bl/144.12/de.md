@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/12642/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/12643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ Geschäfte verantwortlich.
 
 GS 28.436, SGS 140
 GS 28.448, SGS 140.1
-Aufgehoben am 12. April 2005 (GS 35524), rückwirkend ab 1. Januar 2005.
+Aufgehoben am 12. April 2005 (GS 35.524), rückwirkend ab 1. Januar 2005.
 
 79 - 1.9.2007
 
@@ -581,6 +581,7 @@ der Stellungnahmen kantonaler Amtsstellen mit abschliessender Berichterstattung 
 
 1
 
+12
 e.
 
 Erlass von Verfügungen betreffend Entfernung oder Änderung vorschriftswidriger Gebäude, Gebäudeteile, Anlagen und Zweckänderungen, Schliessung von Betrieben sowie Erlass von Einspracheverfügungen und Gebührenverfügungen;
@@ -598,43 +599,76 @@ j. Behandlung von Anfragen und Aufträgen, die nicht im Zusammenhang mit
 hängigen Baugesuchsverfahren stehen;
 k. Betreuung des Rechnungswesens des Bauinspektorates;
 l. Katalogisierung und Archivierung der Baugesuche;
-m. Instruktion der Entscheide der Bau- und Umweltschutzdirektion betreffend
-Art. 24 RPG sowie betreffend Zwangsvollzugskosten in Baubewilligungssachen des Bauinspektorates;
+m.2 Instruktion der Entscheide der Bau- und Umweltschutzdirektion betreffend
+die Zonenkonformität von Vorhaben ausserhalb Baugebiet und betreffend die
+Erteilung von Ausnahmebewilligungen gemäss Artikel 24 ff. RPG;
 n. Federführung bei der Vertretung der kant. Baubewilligungsbehörde vor der
 Baurekurskommission und bei Entscheidbestätigung vor Verwaltungsgericht
 und vor Bundesgericht.
+o.3 Instruktion der Entscheide der Bau- und Umweltschutzdirektion betreffend
+Zwangsvollzugskosten in Baubewilligungssachen des Bauinspektorates.
+3
 
+Ist ein Vorhaben ausserhalb Baugebiet zonenkonform, stellt die Bau- und
+Umweltschutzdirektion die Zonenkonformität fest und entscheidet über sich auf
+die Frage der Zonenkonformität beziehende Einsprachen.4
+4
+Wird die Zonenkonformität eines Vorhabens ausserhalb Baugebiet nicht bejaht,
+entscheidet die Bau- und Umweltschutzdirektion unter gleichzeitiger Beurteilung,
+ob eine Ausnahmebewilligung im Sinne von Artikel 24 ff. RPG erteilt werden
+
+1
+2
+3
+4
+
+79 - 1.9.2007
+
+144.12
+
+SGS 485
+Fassung vom 11. Juni 2007 (GS 36.134), in Kraft seit 1. Juli 2007.
+Ergänzung vom 11. Juni 2007 (GS 36.134), in Kraft seit 1. Juli 2007.
+Ergänzung vom 11. Juni 2007 (GS 36.134), in Kraft seit 1. Juli 2007.
+
+144.12
+
+13
+kann.1
+
+14
+
+144.12
+
+d.
+
+die Verwaltung der Liegenschaften im Verwaltungsvermögen des Kantons,
+der zugemieteten Objekte sowie der Parkplätze,
+die Sicherstellung der Werterhaltung der Gebäudesubstanz (inkl. Umgelände) durch notwendige und planbare Unterhaltsarbeiten sowie die Schaffung
+von nutzergerechten Raumbedingungen durch gezielte bauliche Anpassungen,
+die Sicherstellung der Betriebsbereitschaft und Werterhaltung der kantonalen
+Hochbauten (inkl. Einmietungen) durch fachgerechte Instandhaltungsarbeiten an Gebäuden, technischen Anlagen inklusive dem Umgelände sowie der
+Unterstützung der Nutzer in betriebsspezifischen Belangen,
+das Erarbeiten und Begleiteten von technischen und energetischen Konzepten und Projekten sowie deren fachgerechte Umsetzung bei der Planung und
+Realisierung (Neubauten, Umbauten und bestehende Gebäude),
+die Planung, Einrichtung und Bewirtschaftung von zeitgerechten, ergonomischen und funktionstauglichen Arbeitsplätzen,
+die Bereitstellung, Bewirtschaftung und Archivierung von Plangrundlagen und
+grafischen Dokumenten (inkl. Bildmaterial) von Bauten im Verwaltungsvermögen des Kantons,
+die Erbringung von administrativen Dienstleistungen in den Aufgabengebieten Sekretariat, Submissionen, Finanzen, Telefonzentrale und Personal.
+
+e.
 G.
 
 Hochbauamt
 
 § 21 2
 Leitung und Organisation
+1
 Die Dienststellenleiterin oder der Dienststellenleiter führt das Hochbauamt. Sie
 oder er bildet zusammen mit der Stellvertreterin oder dem Stellvertreter, der oder
 dem Qualitätsbeauftragten sowie dem oder der Personalverantwortlichen im Amt
 die Amtsleitung.
-
-1
-
-1
 2
-
-79 - 1.9.2007
-
-144.12
-
-12
-
-SGS 485
-Fassung vom 12. April 2005 (GS 35.524), rückwirkend in Kraft seit 1. Januar 2005.
-
-13
-
-144.12
-
-2
-
 Das Hochbauamt gliedert sich in folgende Bereiche:
 a. Projektierung Bauvorhaben,
 b. Realisierung Bauvorhaben,
@@ -646,34 +680,13 @@ g. Gebäudetechnik,
 h. Mobiliar,
 i. Zeichnungsbetrieb,
 j. Administration.
-
-14
-
-144.12
-
-g.
-
-das Erarbeiten und Begleiteten von technischen und energetischen Konzepten und Projekten sowie deren fachgerechte Umsetzung bei der Planung und
-Realisierung (Neubauten, Umbauten und bestehende Gebäude),
-die Planung, Einrichtung und Bewirtschaftung von zeitgerechten, ergonomischen und funktionstauglichen Arbeitsplätzen,
-die Bereitstellung, Bewirtschaftung und Archivierung von Plangrundlagen und
-grafischen Dokumenten (inkl. Bildmaterial) von Bauten im Verwaltungsvermögen des Kantons,
-die Erbringung von administrativen Dienstleistungen in den Aufgabengebieten Sekretariat, Submissionen, Finanzen, Telefonzentrale und Personal.
-
-h.
-i.
-
-j.
-
-H.
 § 22
 Aufgaben
-1
 Als Baufachorgan des Kantons Basel-Landschaft ist das Hochbauamt für die
 Bereitstellung von Raum mit den erforderlichen technischen und betrieblichen
 Infrastrukturen zuständig, welcher den Verwaltungstätigkeiten im notwendigen
 Mass dienen soll. Oeffentliche Hochbauten des Kantons werden vom Hochbauamt geplant, erstellt, bewirtschaftet, eingerichtet, unterhalten und gewartet.
-2 1
+2 3
 Der Leistungsauftrag des Hochbauamtes umfasst namentlich folgende Aufgaben:
 a. die Auslösung, Überwachung und Steuerung sämtlicher Planungsarbeiten für
 die Umsetzung von räumlichen Bedürfnissen in baureife Projekte,
@@ -682,19 +695,29 @@ Umsetzung von genehmigten Bauprojekten in realisierte Bauvorhaben,
 c. das Flächen- und Bedarfsmanagement für die Kantonale Verwaltung sowie
 das Erfassen und Bewirtschaften sämtlicher Objekt- und raumrelevanten
 Gebäudedaten,
-d. die Verwaltung der Liegenschaften im Verwaltungsvermögen des Kantons,
-der zugemieteten Objekte sowie der Parkplätze,
-e. die Sicherstellung der Werterhaltung der Gebäudesubstanz (inkl. Umgelände) durch notwendige und planbare Unterhaltsarbeiten sowie die Schaffung
-von nutzergerechten Raumbedingungen durch gezielte bauliche Anpassungen,
-f. die Sicherstellung der Betriebsbereitschaft und Werterhaltung der kantonalen
-Hochbauten (inkl. Einmietungen) durch fachgerechte Instandhaltungsarbeiten an Gebäuden, technischen Anlagen inklusive dem Umgelände sowie der
-Unterstützung der Nutzer in betriebsspezifischen Belangen,
 
 1
 
+1
+2
+3
+
+Ergänzung vom 11. Juni 2007 (GS 36.134), in Kraft seit 1. Juli 2007.
+Fassung vom 12. April 2005 (GS 35.524), rückwirkend in Kraft seit 1. Januar 2005.
 Fassung vom 12. April 2005 (GS 35.524), rückwirkend in Kraft seit 1. Januar 2005.
 
 79 - 1.9.2007
+
+f.
+
+g.
+
+h.
+i.
+
+j.
+
+H.
 
 Lufthygieneamt beider Basel
 
@@ -715,20 +738,7 @@ Sicherheitsinspektorat
 § 24
 Leitung und Organisation
 1
-Die Dienststellenleiterin oder der Dienststellenleiter führt das Sicherheitsinspektorat. Sie oder er bildet zusammen mit der Stellvertreterin oder dem Stellvertreter
-die Amtsleitung.
-2
-Das Sicherheitsinspektorat gliedert sich in folgende Bereiche:
-a. Technik,
-b. Administration.
-§ 25
-Aufgaben
-Das Sicherheitsinspektorat besorgt die Aufgaben, die der Direktion beim Vollzug
-der Gesetzgebung über den Katastrophenschutz, über den Schutz vor Störfällen
-
-1
-
-1
+Die Dienststellenleiterin oder der Dienststellenleiter führt das Sicherheitsinspek1
 2
 
 Vereinbarung über das Lufthygieneamt beider Basel vom 21. Mai 1985, GS 29.105, SGS 144.6.
@@ -736,8 +746,19 @@ Dienstordnung des Lufthygieneamtes beider Basel vom 22. Dezember 1998, GS 33.628
 
 144.12
 
-16
+15
 
+torat. Sie oder er bildet zusammen mit der Stellvertreterin oder dem Stellvertreter
+die Amtsleitung.
+2
+Das Sicherheitsinspektorat gliedert sich in folgende Bereiche:
+a. Technik,
+b. Administration.
+§ 25
+Aufgaben
+1
+Das Sicherheitsinspektorat besorgt die Aufgaben, die der Direktion beim Vollzug
+der Gesetzgebung über den Katastrophenschutz, über den Schutz vor Störfällen
 im Umgang mit Organismen in geschlossenen Systemen und in der Umwelt
 sowie über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf
 Strasse, Schiene und Gewässer übertragen sind. Die Dienststellen der kantonalen Verwaltung sind verpflichtet, dem Sicherheitsinspektorat die für seine
@@ -759,17 +780,13 @@ h. Bereitstellung von Unterlagen, die zur Bewältigung von Ereignissen dienen,
 i. Wahrnehmung der ABC-Belange im Ereignisfall inklusive Ausbildung,
 j. Leitung der Sitzungen der Kommission zur Beurteilung von Risikoermittlungen.
 
-c.
-d.
-e.
-
-15
-
 J.
 
-Tiefbauamt
+1
 
-§ 262
+16
+
+§ 261
 Leitung und Organisation
 1
 Die Dienststellenleiterin oder der Dienststellenleiter als Kantonsingenieurin oder
@@ -779,20 +796,10 @@ Tiefbauamtes. Die Stellvertreterin oder der Stellvertreter sowie die Bereichslei
 Das Tiefbauamt gliedert sich in folgende Geschäftsbereiche
 a. Verkehr,
 b. Hochleistungsstrassen,
-1
-2
-
-Fassung vom 12. April 2005 (GS 35.524), rückwirkend in Kraft seit 1. Januar 2005.
-Fassung vom 17. Juni 2003 (GS 34.1089), in Kraft seit 1. Juli 2003.
-
-79 - 1.9.2007
-
-144.12
-Kantonsstrassen,
-Wasserbau,
-Zentrale Dienste.
-
-§ 271
+c. Kantonsstrassen,
+d. Wasserbau,
+e. Zentrale Dienste.
+§ 272
 Aufgaben
 1
 Das Tiefbauamt erfüllt die Aufgaben, die der Direktion auf den Gebieten der
@@ -811,24 +818,38 @@ e. Planen und Realisieren der Radrouten;
 f. Planen, Realisieren und Erhalten (Erneuern und Verändern) der Verkehrsinfrastruktur für den regionalen öffentlichen Verkehr;
 g. Planen, Realisieren und Bewirtschaften (Betreiben und Erhalten) der öffentlichen Gewässer;
 h. Fachspezifische Berichte zu Baugesuchen, Nutzungsplanungen und Grundstücksmutationen in Bezug auf die bestehenden und geplanten Verkehrsinfrastrukturen und Gewässer;
-i. Erteilen von Bewilligungen im Zusammenhang mit der Sondernutzung von
-Kantons- und Nationalstrassen 2 sowie Gewässern 3 ;
-j. Sicherstellen eines Ereignisdienstes als technischer Betrieb für die Anlagen
-der Kantons- und Nationalstrassen sowie der Gewässer im Rahmen des
-kantonalen Bevölkerungsschutzes;
-k. Evaluieren, Beschaffen und Bewirtschaften der Fahrzeugflotte der kantonalen Verwaltung.
 
-1
-2
-3
+Tiefbauamt
 
-Fassung vom 17. Juni 2003 (GS 34.1089), in Kraft seit 1. Juli 2003.
-Strassengesetz vom 24. März 1986 (GS29.252, SGS 430), § 41
-Gesetz über den Wasserbau und die Nutzung der Gewässer vom 02. September 1974 (GS25.653, SGS 445), § 22
+Fassung vom 12. April 2005 (GS 35.524), rückwirkend in Kraft seit 1. Januar 2005.
+
+79 - 1.9.2007
 
 144.12
 
+1
+2
+
+Fassung vom 17. Juni 2003 (GS 34.1089), in Kraft seit 1. Juli 2003.
+Fassung vom 17. Juni 2003 (GS 34.1089), in Kraft seit 1. Juli 2003.
+
 17
+
+144.12
+
+i.
+
+Erteilen von Bewilligungen im Zusammenhang mit der Sondernutzung von
+Kantons- und Nationalstrassen 1 sowie Gewässern 2 ;
+Sicherstellen eines Ereignisdienstes als technischer Betrieb für die Anlagen
+der Kantons- und Nationalstrassen sowie der Gewässer im Rahmen des
+kantonalen Bevölkerungsschutzes;
+Evaluieren, Beschaffen und Bewirtschaften der Fahrzeugflotte der kantonalen Verwaltung.
+
+j.
+
+k.
+
 III.
 
 Schlussbestimmungen
@@ -836,31 +857,37 @@ Schlussbestimmungen
 § 28
 Aufhebung bisherigen Rechts
 Es werden aufgehoben:
-a. Dienstordnung des Direktionssekretariates der Bau- und Umweltschutzdirektion vom 22. Dezember 1998 1 ,
-b. Dienstordnung des Amtes für Industrielle Betriebe vom 30. November 1993 2 ,
+a. Dienstordnung des Direktionssekretariates der Bau- und Umweltschutzdirektion vom 22. Dezember 1998 3 ,
+b. Dienstordnung des Amtes für Industrielle Betriebe vom 30. November 1993 4 ,
 c. Dienstordnung des Amtes für Liegenschaftsverkehr vom 22. Dezember
-19983 ,
-d. Dienstordnung des Amtes für Raumplanung vom 22. Dezember 1998 4 ,
+19985 ,
+d. Dienstordnung des Amtes für Raumplanung vom 22. Dezember 1998 6 ,
 e. Dienstordnung des Amtes für Umweltschutz und Energie vom 29. August
-19895 ,
-f. Dienstordnung des Bauinspektorates vom 22. Dezember 19986 ,
-g. Dienstordnung des Hochbauamtes vom 22. Dezember 1998 7 ,
-h. Dienstordnung des Tiefbauamtes vom 24. September 1991 8 ,
-i. Dienstordnung des Sicherheitsinspektorates vom 18. Januar 1994 9 .
+19897 ,
+f. Dienstordnung des Bauinspektorates vom 22. Dezember 19988 ,
+g. Dienstordnung des Hochbauamtes vom 22. Dezember 1998 9 ,
+h. Dienstordnung des Tiefbauamtes vom 24. September 1991 10 ,
+i. Dienstordnung des Sicherheitsinspektorates vom 18. Januar 1994 11 .
 § 29
 Inkrafttreten
 Diese Dienstordnung tritt am 1. Januar 2002 in Kraft.
-Anhang 10
+Anhang 12
 
-1 GS 33.537,SGS 144.12
-2 GS 31.428, SGS 144.26
-3 GS 33.502, SGS 144.13
-4 GS 33.523, SGS 144.21
-5 GS 30.129, SGS 144.31
-6 GS 33.531, SGS 144.23
-7 GS 33.528, SGS 144.22
-8 GS 30.656, SGS 144.24
-9 GS 31.552, SGS 144.27
-10 Aufgehoben am 12. April 2005 (GS 35524), rückwirkend ab 1. Januar 2005.
+1 Strassengesetz vom 24. März 1986 (GS29.252, SGS 430), § 41
+2 Gesetz über den Wasserbau und die Nutzung der Gewässer vom 02. September 1974 (GS25.653, SGS 445), § 22
+3 GS 33.537,SGS 144.12
+4 GS 31.428, SGS 144.26
+5 GS 33.502, SGS 144.13
+6 GS 33.523, SGS 144.21
+7 GS 30.129, SGS 144.31
+8 GS 33.531, SGS 144.23
+9 GS 33.528, SGS 144.22
+10 GS 30.656, SGS 144.24
+11 GS 31.552, SGS 144.27
+12 Aufgehoben am 12. April 2005 (GS 35524), rückwirkend ab 1. Januar 2005.
 
 79 - 1.9.2007
+
+18
+
+144.12
