@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/94903/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/94904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -406,14 +406,13 @@ Sous réserve de dispositions contraires dans l’arrêté quinquennal ou
 l’avenant, les lundi, mercredi et vendredi sont des jours de trêve.
 2
 Il n'y a pas de jours de trêve pour la chasse aux carnassiers et au gibier d'eau.
-Art. 353
-Chasse de nuit
+Art. 353,4 Chasse de nuit
 1
 Hormis la chasse aux carnassiers, la chasse de nuit est interdite, soit:
 – en septembre: de 20 heures 30 à 6 heures 30;
 – du 1er au 15 octobre: de 19 heures 30 à 7 heures;
 – du 16 au 31 octobre: de 19 heures à 7 heures 30;
-– du 1er novembre au 15 février: de 17 heures à 8 heures.
+– du 1er novembre au 15 février: de 18 heures à 8 heures.
 2
 Le département peut autoriser la pratique de certaines chasses pendant la
 nuit.
@@ -547,7 +546,7 @@ Art. 49
 Mesures préventives
 1
 Les plantations seront entourées d'une protection efficace ou traitées avec
-des produits répulsifs expérimentés et conseillés par les stations arboricoles et
+des produits rép ulsifs expérimentés et conseillés par les stations arboricoles et
 viticoles; celles-ci rappellent ces mesures préventives en temps opportun par
 des communiqués et donnent périodiquement des conseils aux intéressés.
 2
@@ -707,7 +706,9 @@ modification du 13 juin 2002: n.t.: art. 34, 40
 modification du 14 juin 2006: a.: art. 14; n.:
 art. 26bis, 58bis; n.t.: art. 3, 10-13, 15, 16, 23,
 26-29, 32, 34-37, 39, 40, 42-44, 46, 54, 58
-a.: abrogé; n.: nouveau; n.t.: nouvelle t eneur
+4
+modification du 13 juin 2007: n.t.: art. 35
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
 RO/VS 1991, 344
@@ -717,11 +718,13 @@ vigueur
 20.12.1991
 
 RO/VS 1999, 303
-BO No 25/2002
+RO/VS 2002, 196
 
 17.12.1999
 15.7.2002
 
 BO No 26/2006
+BO No 25/2007
 
 1.7.2006
+1.7.2007
