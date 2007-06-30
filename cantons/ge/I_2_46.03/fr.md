@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "I 2 46.03"
 title: "Règlement relatif aux traducteurs-jurés"
 lang: "fr"
-version: "2004-12-14"
-source: "https://www.lexfind.ch/tolv/175543/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/175546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31435"
 format: "pdf"
 ---
 
 Règlement relatif aux traducteurs-jurés
+(RTJ)
 
 I 2 46.03
 
@@ -53,8 +54,9 @@ candidat.
 3 La procédure décrite aux alinéas 1 et 2 du présent article s'applique également aux demandes d'assermentation complémentaire.
 Art. 4 Instruction
 1 Après s'être assurée que le dossier est complet et que les conditions énumérées à l'article 2 sont remplies, la chancellerie d'Etat soumet la candidature au département des
-institutions pour préavis.
-2 Si le préavis du département des institutions est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des traducteurs-jurés, prévue à l'article 14.
+institutions(1) pour préavis.
+2 Si le préavis du département des institutions (1) est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des traducteurs-jurés, prévue à l'article
+14.
 3 Cette commission vérifie l'admissibilité du candidat à l'examen d'aptitude, au regard des documents produits et visés à l'article 2 du présent règlement.
 Art. 5 Examen d'aptitude
 1 La commission d'examen des traducteurs-jurés contrôle les connaissances du candidat en français et dans les langues pour lesquelles ce dernier sollicite l'assermentation.
@@ -93,10 +95,10 @@ Art. 9 Sceau
 2 Ils sont tenus de restituer d'office ce sceau à la chancellerie d'Etat, si leur autorisation est suspendue ou prend fin.
 Art. 10 Tableau
 La chancellerie d'Etat dresse un tableau des traducteurs-jurés, qui est publié mensuellement dans la Feuille d'avis officielle.
+
 Art. 11 Obligations et responsabilités
 1 Les traducteurs-jurés ne peuvent apposer leur sceau que sur les traductions réalisées dans les combinaisons linguistiques pour lesquelles ils ont été assermentés.
 2 Ils sont tenus de procéder en priorité aux traductions qui leur sont demandées par les services de l'Etat.
-
 3 Ils sont également tenus d'effectuer en priorité les traductions, ainsi que les révisions de traductions réalisées par des tiers, qui leur sont demandées par les particuliers lorsqu'elles
 nécessitent une certification officielle.
 4 Les traductions de documents officiels ne peuvent être effectuées qu'à partir de pièces originales ou de copies certifiées conformes par un officier public suisse.
@@ -145,12 +147,13 @@ Art. 13 Validité et renouvellement de l'autorisation
 nécessaires à exercer cette activité et à en porter le titre.
 2 Elle contrôle notamment le domicile de celui-ci, son statut professionnel et s'il a une pratique régulière de la traduction dans les combinaisons linguistiques pour lesquelles il a été
 assermenté.
-3 La confirmation de l'autorisation pour une nouvelle période de 5 ans a lieu par simple lettre de la chancellerie d'Etat.
+3 La confirmation de l'autorisation pour une nouvelle période de cinq ans a lieu par lettre de la chancellerie d'Etat. (2)
+4 Il est perçu un émolument de 100 F. (2)
 Art. 14 Commission d'examen des traducteurs-jurés
 1 Les membres de la commission d'examen des traducteurs-jurés sont nommés pour 4 ans par le Conseil d'Etat, au début de chaque législature.
 2 La commission précitée se compose de 3 membres ayant chacun un suppléant, soit :
 a) un représentant de la chancellerie d'Etat;
-b) un représentant du département des institutions;
+b) un représentant du département des institutions; (1)
 c) un représentant de l'Association suisse des traducteurs-jurés.
 3 La commission a pour tâche d'examiner l'aptitude des candidats à exercer l'activité de traducteur-juré et d'émettre un préavis à l'intention de la chancellerie d'Etat. Elle peut également
 être amenée à donner un préavis sur toute question que la chancellerie d'Etat lui soumet en rapport avec l'autorisation d'exercer l'activité de traducteur-juré et le port de ce titre.
@@ -188,10 +191,20 @@ I 2 46.03
 
 R relatif aux traducteurs-jurés
 
-Modification : néant
-
 Date d'adoption
-06.12.2004
 
 Entrée en vigueur
+
+06.12.2004
+
 14.12.2004
+
+28.02.2006
+10.01.2007
+
+28.02.2006
+01.07.2007
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (4, 14)
+2. n. : 13/4; n.t. : 13/3
