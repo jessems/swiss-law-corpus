@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.31"
 title: "Verordnung über die Gebühren der Gerichte und der Strafverfolgungsbehörden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/11492/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/11495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2981"
 format: "pdf"
 ---
@@ -12,41 +12,44 @@ format: "pdf"
 170.31
 
 1
+Erlasstitel
+
+Verordnung
+über die Gebühren der Gerichte und der Strafverfolgungsbehörden (Gebührentarif, GebT)
+
+SGS-Nr.
+
+170.31
+
+GS-Nr.
+
+35.0155
+
+Erlass-Datum
+
+3. Mai 2004
+
+In Kraft seit
+
+1. Juli 2004
+
+Inkrafttreten der
+letzten Änderung
+
+1. Juli 2007
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
 Verordnung
 über die Gebühren der Gerichte und der
 Strafverfolgungsbehörden (Gebührentarif, GebT)
-
-170.31
-
-2
-
-Das Kantonsgericht des Kantons Basel-Landschaft, gestützt auf § 10 Absatz 4
-Buchstabe c des Gerichtsorganisationsgesetzes vom 22. Februar 2001 1 , beschliesst:
-
-§3
-Grundsätze der Gebührenbemessung
-Wo ein Gebührenrahmen mit einem Mindest- und einem Höchstbetrag vorgesehen ist, setzt die zuständige Behörde die Gebühr im konkreten Fall nach
-dem Streitwert und der Bedeutung der Streitsache fest. Sie berücksichtigt ferner
-die Schwierigkeit des Falles sowie den Zeit- und Arbeitsaufwand.
-2
-In Verfahren mit umfangreichem Aktenmaterial, mit verwickelten tatsächlichen
-oder rechtlichen Verhältnissen, in solchen mit besonders hohem Streitwert und
-in Strafsachen mit zivilen Adhäsionsklagen können die Gebühren bis auf das
-Doppelte des ordentlichen Ansatzes, in Ausnahmefällen bis auf die in § 52
-Absatz 3 Gerichtsorganisationsgesetz (GOG)1 vorgesehene Maximalgebühr
-erhöht werden.
-3
-In besonderen Fällen und in Fällen mit geringem Aufwand kann die zuständige
-Behörde bei der Festsetzung der Gebühr die nachfolgend verankerten Minimalansätze unterschreiten oder von der Erhebung einer Gebühr gänzlich absehen.
-
-A.
-
-§4
-
 Vom 3. Mai 2004
 
 GS 35.0155
+
+Das Kantonsgericht des Kantons Basel-Landschaft, gestützt auf § 10 Absatz 4
+Buchstabe c des Gerichtsorganisationsgesetzes vom 22. Februar 2001 1 , beschliesst:
+A.
 
 Allgem eine Bestimmungen
 
@@ -71,16 +74,41 @@ dieses erfolgt, in allen anderen Fällen durch das Gerichtspräsidium.
 Die Auslagen werden von der Kanzlei der zuständigen Behörde erfasst und
 zusammen mit den Gerichts- und Kanzleigebühren in die Kostenrechnung
 übernommen.
-
 1
 
 1
 
 GS 34.161, SGS 170
 
-78 - 1.1.2007
+79 - 1.9.2007
+
+170.31
+
+3
+
+§3
+Grundsätze der Gebührenbemessung
+Wo ein Gebührenrahmen mit einem Mindest- und einem Höchstbetrag vorgesehen ist, setzt die zuständige Behörde die Gebühr im konkreten Fall nach
+dem Streitwert und der Bedeutung der Streitsache fest. Sie berücksichtigt ferner
+die Schwierigkeit des Falles sowie den Zeit- und Arbeitsaufwand.
+2
+In Verfahren mit umfangreichem Aktenmaterial, mit verwickelten tatsächlichen
+oder rechtlichen Verhältnissen, in solchen mit besonders hohem Streitwert und
+in Strafsachen mit zivilen Adhäsionsklagen können die Gebühren bis auf das
+Doppelte des ordentlichen Ansatzes, in Ausnahmefällen bis auf die in § 52
+Absatz 3 Gerichtsorganisationsgesetz (GOG)1 vorgesehene Maximalgebühr
+erhöht werden.
+3
+In besonderen Fällen und in Fällen mit geringem Aufwand kann die zuständige
+Behörde bei der Festsetzung der Gebühr die nachfolgend verankerten Minimalansätze unterschreiten oder von der Erhebung einer Gebühr gänzlich absehen.
+
+4
+
+2
 
 1
+
+§4
 
 Ermässigung und Verzicht auf die Auferlegung von
 Verfahrenskosten
@@ -98,7 +126,6 @@ jeglicher Möglichkeit liegt oder ein Härtefall nach § 5 Absatz 2 dieser Veror
 gegeben ist.
 §5
 Nachträglicher Erlass auferlegter Verfahrenskosten
-1
 In Härtefällen können bereits festgesetzte und einer Partei auferlegte Verfahrenskosten auf begründetes Gesuch hin vom Präsidium beziehungsweise von
 der Leitung der zuständigen Behörde ganz oder teilweise erlassen oder gestundet werden.
 2
@@ -113,17 +140,11 @@ des Strafzweckes dies erfordern.
 
 1
 
+1
+
 GS 34.161, SGS 170
 
 170.31
-
-3
-
-170.31
-
-4
-
-4
 
 Erfolgt der Kosteneinzug durch die Justizverwaltung, so ist diese für die Bewilligung der Stundung zuständig.
 5
@@ -137,29 +158,8 @@ a. in Zivil- und Strafsachen bei der Dreierkammer des Kantonsgerichts, Abteilung
 b. in Verfassungs- und Verwaltungssachen beim Kantonsgericht, Abteilung
 Verfassungs- und Verwaltungsrecht.
 
-§8
-Die einzelnen Gebühren
-1
-Für Kanzleitätigkeiten können von den Gerichten und Strafverfolgungsbehörden
-folgende Gebühren erhoben werden:
-a. für das Kopieren von Akten pro Seite
-1-2 Fr.
-bei Massenkopien pro Seite
-0.50 Fr.
-b. für Rechtskraftbescheinigungen
-20 Fr.
-c. für andere Bescheinigungen und Beurkundungen
-20 - 50 Fr.
-d. für die Gewährung von Akteneinsicht
-20 - 200 Fr.
-e. für das Erstellen oder die Abschrift von Protokollauszügen pro
-10 Fr.
-Seite
-2
-
 §6
 Auslagen
-1
 Ausser den Gebühren sind auch die Auslagen (Reiseentschädigungen, Zeugengelder, Dolmetscher- und Expertenhonorare, Schatzungskosten, Post-, Fax- und
 Telefontaxen, Publikationskosten usw.) in die Kostenrechnung aufzunehmen.
 2
@@ -171,18 +171,8 @@ Die Behörde, die den Fall endgültig erledigt, hat darüber zu entscheiden, inw
 Strafe angerechneten Untersuchungshaft und die Kosten der Offizialverteidigung
 zu belasten sind.
 
-Für die Verwahrung von Geld, Wertpapieren und Sachen bis 5'000 Fr. wird für
-jedes angefangene Jahr eine Gebühr von 1% des hinterlegten Wertes erhoben,
-mindestens aber 20 Fr. sowie 1/2 % vom 5'000 Fr. übersteigenden Wert, mindestens aber 50 Fr. Die Hinterlage haftet für Gebühren und Auslagen.
-3
-Hinterlegte Geldsummen ab 5'000 Fr. sind vom dritten Monat an zu dem jeweils
-bei der Basellandschaftlichen Kantonalbank gültigen Kontokorrent-Zinssatz zu
-verzinsen.
-4
-Für übrige Verrichtungen der Kanzlei kann eine Gebühr von 20 bis 1'000 Fr.
-erhoben werden.
+1
 
-C.
 §7
 Rechtsmittel
 1
@@ -198,42 +188,22 @@ Verwaltungsrecht.
 Die Beschwerde ist innert 10 Tagen ab Zustellung der Kostenrechnung zu
 erheben und zu begründen. Im Beschwerdeverfahren kann lediglich die Anwendung dieses Gebührentarifs überprüft werden.2
 
-Gebühren im Zivilverfahren
-
-§9
-Gebühren der Friedensrichterämter
-Vor dem Friedensrichteramt werden folgende Gebühren erhoben:
-a. für die Abschreibung eines Verfahrens zufolge Klagrückzugs, 20 - 200 Fr.
-Klaganerkennung oder aus anderen Gründen sowie für das
-Ausstellen eines Akzessscheines, sofern in diesen Fällen keine Verhandlung durchgeführt wurde
-b. in allen übrigen Fällen, namentlich für ein Urteil, für das Aus- 50 - 300 Fr.
-stellen eines Akzessscheines oder bei Abschreibung eines
-Verfahrens zufolge Vergleichs, Klagrückzugs bzw. Klaganerkennung, wenn zuvor eine Verhandlung durchgeführt wurde
-§ 10
-Gebühren der bezirksgerichtlichen Instanzen
-Die Gebühren des Bezirksgerichts betragen:
-a. für die Anordnung von Massnahmen und den Erlass
-provisorischer Verfügungen
-
-1
-
-B.
 1
 2
 
-Kanzleigebühren
 Fassung vom 27. November 2006 (GS 35.1062), in Kraft seit 1. Januar 2007.
 Fassung vom 27. November 2006 (GS 35.1062), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007
-
-50 - 5'000 Fr.
-
-5
+79 - 1.9.2007
 
 170.31
 
-6
+4
+B.
+
+Kanzleigebühren
+
+5
 
 170.31
 
@@ -272,11 +242,58 @@ für Ehescheidungen und Auflösungen eingetragener
 200 - 15'000 Fr.
 Partnerschaften
 
-c.
-d.
+§8
+Die einzelnen Gebühren
+Für Kanzleitätigkeiten können von den Gerichten und Strafverfolgungsbehörden
+folgende Gebühren erhoben werden:
+a. für das Kopieren von Akten pro Seite
+1-2 Fr.
+bei Massenkopien pro Seite
+0.50 Fr.
+b. für Rechtskraftbescheinigungen
+20 Fr.
+c. für andere Bescheinigungen und Beurkundungen
+20 - 50 Fr.
+d. für die Gewährung von Akteneinsicht
+20 - 200 Fr.
+e. für das Erstellen oder die Abschrift von Protokollauszügen pro
+10 Fr.
+Seite
 
-für den Entscheid über Aufhebung oder Bestätigung eines Versäumnisurteils;
-für die Erledigung des Verfahrens durch Vergleich, Klagverzicht, Klagrückzug, Klaganerkennung oder infolge Gegenstandslosigkeit.
+1
+
+2
+
+Für die Verwahrung von Geld, Wertpapieren und Sachen bis 5'000 Fr. wird für
+jedes angefangene Jahr eine Gebühr von 1% des hinterlegten Wertes erhoben,
+mindestens aber 20 Fr. sowie 1/2% vom 5'000 Fr. übersteigenden Wert, mindestens aber 50 Fr. Die Hinterlage haftet für Gebühren und Auslagen.
+3
+Hinterlegte Geldsummen ab 5'000 Fr. sind vom dritten Monat an zu dem jeweils
+bei der Basellandschaftlichen Kantonalbank gültigen Kontokorrent-Zinssatz zu
+verzinsen.
+4
+Für übrige Verrichtungen der Kanzlei kann eine Gebühr von 20 bis 1'000 Fr.
+erhoben werden.
+
+C.
+
+Gebühren im Zivilverfahren
+
+§9
+Gebühren der Friedensrichterämter
+Vor dem Friedensrichteramt werden folgende Gebühren erhoben:
+a. für die Abschreibung eines Verfahrens zufolge Klagrückzugs, 20 - 200 Fr.
+Klaganerkennung oder aus anderen Gründen sowie für das
+Ausstellen eines Akzessscheines, sofern in diesen Fällen keine Verhandlung durchgeführt wurde
+b. in allen übrigen Fällen, namentlich für ein Urteil, für das Aus- 50 - 300 Fr.
+stellen eines Akzessscheines oder bei Abschreibung eines
+Verfahrens zufolge Vergleichs, Klagrückzugs bzw. Klaganerkennung, wenn zuvor eine Verhandlung durchgeführt wurde
+§ 10
+Gebühren der bezirksgerichtlichen Instanzen
+1
+Die Gebühren des Bezirksgerichts betragen:
+a. für die Anordnung von Massnahmen und den Erlass
+provisorischer Verfügungen
 
 c.
 d.1
@@ -311,13 +328,52 @@ a. für Zwischenentscheide;
 b. für die Verlegung einer angeordneten Verhandlung auf Begehren einer
 Partei, ohne dass ein anderer Fall auf die Tagesordnung gesetzt werden
 konnte;
+
+50 - 5'000 Fr.
 1
 2
 
 Fassung vom 27. November 2006 (GS 35.1062), in Kraft seit 1. Januar 2007.
 Fassung vom 27. November 2006 (GS 35.1062), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007
+79 - 1.9.2007
+
+6
+
+170.31
+
+7
+
+c.
+d.
+
+für den Entscheid über Aufhebung oder Bestätigung eines Versäumnisurteils;
+für die Erledigung des Verfahrens durch Vergleich, Klagverzicht, Klagrückzug, Klaganerkennung oder infolge Gegenstandslosigkeit.
+
+i.
+
+170.31
+vom Strafgerichtspräsidium für Endentscheide im Verfahren auf Privatklage
+
+100 - 4'000 Fr.
+
+2
+
+Die Gebühr für das Verfahren vor dem Friedensrichteramt richtet sich nach § 9.
+Die Gebühr für Endentscheide des Strafgerichtspräsidiums bei Appellationen
+gegen gemeinderätliche Urteile (§ 3 Absatz 4 Buchstabe d StPO) beträgt 100 2'000 Fr.
+4
+Die vom Verfahrensgericht in Strafsachen sowie von dessen Präsidium für
+Entscheide gemäss § 6 Absatz 2 und 3 StPO festzulegende Gebühr beträgt 50 5'000 Fr.
+5
+Eine Gebühr bis zur Hälfte der Gebühr des Endurteils wird erhoben:
+a. für Zwischenentscheide;
+b. für Abschreibungsbeschlüsse;
+c. für die Verlegung einer angeordneten Verhandlung auf Begehren einer
+Partei, ohne dass ein anderer Fall auf die Tagesordnung gesetzt werden
+konnte.
+
+3
 
 D.
 
@@ -325,6 +381,7 @@ Gebühren im Strafverfahren
 
 § 11
 Die einzelnen Gebühren
+1
 Im Strafverfahren werden folgende Gebühren erhoben:
 a. von den Statthalterämtern für die Durchführung einer
 50 - 30'000 Fr.
@@ -354,46 +411,10 @@ h. vom Präsidium, Dreiergericht und von den Kammern des 100 - 30'000 Fr.
 Strafgerichts für Endentscheide im Verfahren auf öffentliche Klage
 
 1
-
-1
 2
 
 Fassung vom 27. November 2006 (GS 35.1062), in Kraft seit 1. Januar 2007.
 GS 33.825, SGS 251
-
-7
-i.
-
-vom Strafgerichtspräsidium für Endentscheide im Verfahren auf Privatklage
-
-170.31
-
-8
-
-170.31
-
-100 - 4'000 Fr.
-
-g.
-
-der Entscheid über eine Entschädigung wegen ungerechtfertigter Strafverfolgung gemäss § 33 der Strafprozessordnung (StPO).
-
-2
-
-Die Gebühr für das Verfahren vor dem Friedensrichteramt richtet sich nach § 9.
-Die Gebühr für Endentscheide des Strafgerichtspräsidiums bei Appellationen
-gegen gemeinderätliche Urteile (§ 3 Absatz 4 Buchstabe d StPO) beträgt 100 2'000 Fr.
-4
-Die vom Verfahrensgericht in Strafsachen sowie von dessen Präsidium für
-Entscheide gemäss § 6 Absatz 2 und 3 StPO festzulegende Gebühr beträgt 50 5'000 Fr.
-5
-Eine Gebühr bis zur Hälfte der Gebühr des Endurteils wird erhoben:
-a. für Zwischenentscheide;
-b. für Abschreibungsbeschlüsse;
-c. für die Verlegung einer angeordneten Verhandlung auf Begehren einer
-Partei, ohne dass ein anderer Fall auf die Tagesordnung gesetzt werden
-konnte.
-3
 
 6
 
@@ -413,17 +434,53 @@ des Verfahrens
 50 - 1'000 Fr.
 50 - 2'000 Fr.
 
-§ 131
+§ 122
+Kostenlose Entscheide
+Kostenlos sind:
+a. der Widerruf und die Änderung der bedingten Strafe bzw. der Verzicht auf
+Widerruf (Art. 46 StGB);
+b. Der Entscheid bei Nichtbewährung und über die Aufhebung von Massnahmen
+(Art. 62a, 62c, 63b StGB);
+c. aufgehoben
+d. aufgehoben
+e. die Umwandlung gemeinnütziger Arbeit in Geld- oder Freiheitsstrafe (Art. 39
+StGB);
+f. die Beurteilung eines Kostenerlassgesuchs gemäss § 5 dieser Verordnung;
+
+1
+2
+
+GS 18.592, SGS 241
+Fassung vom 20. Juni 2007 (GS 36.231), in Kraft seit 1. Juli 2007.
+
+79 - 1.9.2007
+
+170.31
+
+9
+
+g. der Entscheid über eine Entschädigung wegen ungerechtfertigter Strafverfolgung gemäss § 33 der Strafprozessordnung (StPO)1 ;
+h. der Entscheid über die Sistierung des Vollzugs einer Ersatzfreiheitsstrafe bei
+Geldstrafen (Art. 36 Abs. 3 StGB) und Bussen (Art. 106 Abs. 5 in Verbindung
+mit Art. 36 Abs. 3 StGB).
+
+c.
+
+8
+
+§ 132
 Kostenregelung im Verfahren gegen Kinder und Jugendliche
 Im Verfahren gegen Kinder und Jugendliche ist das Gericht nicht an die Minimalansätze gemäss § 11 gebunden.
 § 14
 Kostenregelung bei Rechtshilfe
-1
 Die Rechtshilfe wird unentgeltlich geleistet, jedoch hat die ersuchende Behörde
 Auslagen für wissenschaftliche oder technische Gutachten zu ersetzen.
 2
 Werden einer Partei Kosten auferlegt, sind ihr die bei Leistung der Rechtshilfe
 entstandenen Kosten im gleichen Masse zu überbinden, auch wenn die ersuchende Behörde zum Ersatz nicht verpflichtet ist (Artikel 354 StGB).
+
+1
+
 § 15
 Appellationskostenvorschuss
 Der Kostenvorschuss für die Appellation in Strafsachen beträgt mindestens:
@@ -439,18 +496,6 @@ E.
 
 Gebühren des Kantonsgerichts, Abteilung Zivil- und Strafrecht
 
-§ 12
-Kostenlose Entscheide
-Kostenlos sind:
-a. der Widerruf des bedingten Strafvollzugs (Artikel 41 Ziffer 3 StGB);
-b. der Entscheid über die Vollstreckung einer aufgeschobenen Strafe (Artikel 43
-Ziffern 3 und 5, Artikel 44 Ziffern 3 und 5 StGB);
-c. die Löschung des Urteils im Strafregister infolge Bewährung während der
-Probezeit (Artikel 41 Ziffer 4 StGB);
-d. die Löschung einer Busse gemäss Artikel 49 Ziffer 4 StGB;
-e. die Umwandlung einer Busse in Haft (Artikel 49 Ziffer 3 StGB) bzw. in Arbeitsleistung (Art. 49 Ziffer 1 Absatz 2 StGB);
-f. die Beurteilung eines Kostenerlassgesuchs gemäss § 5 dieser Verordnung;
-
 § 16
 Die einzelnen Gebühren
 1
@@ -465,25 +510,20 @@ a. für die Anordnung von Massnahmen und den Erlass pro100 - 5'000 Fr.
 visorischer Verfügungen
 b. für das Amortisationsverfahren
 100 - 3'000 Fr.
-c. für Endentscheide bei Fällen, in denen das Präsidium als 300 - 10'000 Fr.
-einzige kantonale Instanz zuständig ist, prozessleitende
-Verfügungen inbegriffen
-
 1
+2
 
-1
-
-GS 18.592, SGS 241
-
-78 - 1.1.2007
-
+GS 33.825, SGS 251
 Fassung vom 27. November 2006 (GS 35.1062), in Kraft seit 1. Januar 2007.
 
 170.31
+für Endentscheide bei Fällen, in denen das Präsidium als
+einzige kantonale Instanz zuständig ist, prozessleitende
+Verfügungen inbegriffen
 
-10
+300 - 10'000 Fr.
 
-170.31
+3
 
 Die von der Dreierkammer der Abteilung Zivil- und Strafrecht festzulegende
 Gebühr für Endentscheide, prozessleitende Verfügungen inbegriffen, beträgt:
@@ -491,27 +531,14 @@ a. für Fälle, in denen die Dreierkammer als einzige kan500 - 30'000 Fr.
 tonale Instanz zuständig ist
 b. für die Beurteilung von Appellationen
 500 - 30'000 Fr.
-
-b.
-
-für einen Endentscheid der Dreierkammer, inbegriffen pro- 400 - 2'000 Fr.
-zessleitende Verfügungen
-für einen Endentscheid der Fünferkammer, inbegriffen pro- 500 - 5'000 Fr.
-zessleitende Verfügungen
-
 4
+
 Die von der Fünferkammer der Abteilung Zivil- und Strafrecht festzulegende
 Gebühr für Endentscheide, prozessleitende Verfügungen inbegriffen, beträgt:
 a. für Fälle, in denen die Fünferkammer als einzige kan800 - 30'000 Fr.
 tonale Instanz zuständig ist
 b. für die Beurteilung von Appellationen
 1'500 - 30'000 Fr.
-
-§ 191
-
-9
-3
-
 5
 
 Ausserdem erhebt das Kantonsgericht, Abteilung Zivil- und Strafrecht, folgende
@@ -526,7 +553,6 @@ c. für Verfügungen und Entscheide des Präsidiums gemäss
 Artikel 3 des Konkordats über die Schiedsgerichtsbarkeit2
 § 17
 Kostenlose Entscheide
-1
 Die Behandlung von Beschwerden betreffend die unentgeltliche Prozessführung
 oder die unentgeltliche Verbeiständung erfolgt kostenlos.
 2
@@ -536,9 +562,15 @@ wird keine Gebühr erhoben.
 Desgleichen wird namentlich bei Gutheissung von Beschwerden gemäss § 136
 Absatz 2 Strafprozessordnung (StPO)4 und von Aufsichtsbeschwerden gemäss
 Gerichtsorganisationsgesetz (GOG)5 wie z.B. Rechtsverzögerungs- und Rechtsverweigerungsbeschwerden keine Gebühr erhoben.
+1
 
 F.
 
+Gebühren in der Verwaltungsrechtspflege
+
+§ 18
+Gebühren des Steuer- und Enteignungsgerichts
+Das Steuer- und Enteignungsgericht erhebt folgende Gebühren:
 1
 2
 3
@@ -551,7 +583,25 @@ GS 33.825, SGS 251
 GS 33.825, SGS 251
 GS 34.161, SGS 170
 
-78 - 1.1.2007
+79 - 1.9.2007
+
+10
+
+170.31
+
+a.
+
+für einen Endentscheid des Präsidiums, inbegriffen pro50 - 500 Fr.
+zessleitende Verfügungen
+für einen Endentscheid der Dreierkammer, inbegriffen pro- 400 - 2'000 Fr.
+zessleitende Verfügungen
+für einen Endentscheid der Fünferkammer, inbegriffen pro- 500 - 5'000 Fr.
+zessleitende Verfügungen
+
+b.
+c.
+
+§ 191
 
 Gebühren des Kantonsgerichts, Abteilung Verfassungs- und
 Verwaltungsrecht
@@ -581,26 +631,12 @@ Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Die Verordnung vom 21. Dezember 1999 4 über die Gebühren der Gerichte und
 der Strafverfolgungsbehörden wird aufgehoben.
-
-Gebühren in der Verwaltungsrechtspflege
-
-§ 18
-Gebühren des Steuer- und Enteignungsgerichts
-Das Steuer- und Enteignungsgericht erhebt folgende Gebühren:
-a. für einen Endentscheid des Präsidiums, inbegriffen prozessleitende Verfügungen
-
-c.
-
 § 21
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 2
 Sie ist auf alle an diesem Datum noch nicht abgeschlossenen Verfahren anzuwenden.
-
-1
-
-50 - 500 Fr.
-
 1
 2
 3
