@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.111"
 title: "Vollzugsverordnung zur Gesundheitsverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/81996/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/81998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16637"
 format: "pdf"
 ---
@@ -56,13 +56,16 @@ Das Amt für Gesundheit und Soziales ist für die Koordination der Massnahmen
 und Projekte im Bereich der Gesundheitsförderung und Prävention zuständig.
 §4
 
+3
+
 Ambulante Dienste
 
 Kantonale ambulante Dienste sind (§ 10 Abs. 1 GesV):
 a) der Sozialpsychiatrische Dienst (SPD),
 b) der Kinder- und Jugendpsychiatrische Dienst (KJPD),
-c) die Frühberatungs- und Therapiestellen für Kinder (F+T).
-SRSZ 1.2.2004
+c) die Frühberatungs- und Therapiestellen für Kinder (F+T);
+d) das Care Team (CT).
+SRSZ 1.2.2008
 
 1
 
@@ -185,7 +188,7 @@ sind. Als Nachweis gilt die Bescheinigung einer staatlichen oder staatlich anerk
 und Soziales über die Gleichwertigkeit gestützt auf eine Stellungnahme des
 entsprechenden Berufsverbandes.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2008
 
 3
 
@@ -284,7 +287,7 @@ c) die für ihre Tätigkeit nötigen Laboruntersuchungen durchzuführen,
 d) eine Röntgenanlage für diagnostische Zwecke im Rahmen von Buchstabe a)
 zu betreiben, sofern sie im Besitz der notwendigen Betriebsbewilligung gemäss der eidgenössischen Strahlenschutzgesetzgebung sind.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch3
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch4
 stellenden die in der KVV genannten Bedingungen erfüllen.
 § 18
 
@@ -299,7 +302,7 @@ mit psychotherapeutischen Methoden berechtigt.
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass sich die Gesuchstellenden über folgende Voraussetzungen ausweisen können:
 a) Eine Grundausbildung, in der Regel in Psychologie als Hauptfach unter Einschluss der Psychopathologie oder einer anderen gleichwertigen Fächerverbindung mit Abschluss an einer schweizerischen Hochschule. Das Amt für
 Gesundheit und Soziales kann eine abweichende Grundausbildung ausnahmsweise anerkennen, wenn die Gesuchstellenden eine dem Hochschulabschluss gleichwertige Ausbildung im Fach Psychologie nachweisen.
-SRSZ 1.2.2004
+SRSZ 1.2.2008
 
 5
 
@@ -322,7 +325,7 @@ c) die Wöchnerinnen und die Neugeborenen zu pflegen,
 d) Still- und Laktationsberatungen anzubieten,
 e) bei entsprechendem Nachweis (SDK und SRK) die Versorgung von Geburtsverletzungen und Episiotomien zu erbringen.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch4
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch5
 stellenden die in der KVV genannten Bedingungen erfüllen.
 3
 Die Gemeinden können den Hebammen und Entbindungspflegern für Hausgeburten und für Wochenbettpflege bei ambulanten Geburten eine Entschädigung
@@ -339,7 +342,7 @@ b) die Behandlungspflege nach ärztlicher Anordnung sowie die Grundpflege
 auszuüben,
 c) die Ausübung der Lebensaktivitäten zu unterstützen, Präventionsmassnahmen durchzuführen sowie die Patienten zu informieren und zu beraten.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch5
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch6
 stellenden die in der KVV genannten Bedingungen erfüllen.
 § 21
 1
@@ -354,7 +357,7 @@ Physiotherapeutinnen und Physiotherapeuten sind berechtigt, Kranke, Verletzte un
 tik, durch Massage oder durch anerkannte physikalische Behandlungsmethoden
 zu behandeln und ihre Bewegungsfunktion zu erhalten oder zu verbessern.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch6
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch7
 stellenden die in der KVV genannten Bedingungen erfüllen.
 § 22
 
@@ -364,7 +367,7 @@ Ergotherapeutinnen und Ergotherapeuten
 
 Ergotherapeutinnen und Ergotherapeuten sind berechtigt, physisch und psychisch Kranke oder Behinderte im Hinblick darauf zu behandeln, die Selbstständigkeit/Handlungsfähigkeit in persönlichen, sozialen und beruflichen Lebensbereichen wieder zu erlangen und zu erhalten.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch7
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch8
 stellenden die in der KVV genannten Bedingungen erfüllen.
 § 23
 
@@ -403,9 +406,9 @@ Behandlungen von Patienten mit komplexen Sprach-, Sprech-, Stimm- oder
 Schluckstörungen unter Berücksichtigung des klinisch-medizinischen Zustandes
 sowie die Beratung der Angehörigen durchzuführen.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch8
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch9
 stellenden die in der KVV genannten Bedingungen erfüllen.
-SRSZ 1.2.2004
+SRSZ 1.2.2008
 
 7
 
@@ -419,7 +422,7 @@ Ernährungsberaterinnen und Ernährungsberater
 Ernährungsberaterinnen und Ernährungsberater sind berechtigt, Ernährungsberatungen im Bereiche der Gesundheitsvorsorge und der Gesundheitsförderung
 vorzunehmen sowie Patientinnen und Patienten zu beraten und Ernährungstherapien zu planen, durchzuführen und zu überwachen.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch9
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch10
 stellenden die in der KVV genannten Bedingungen erfüllen.
 § 27
 
@@ -494,7 +497,7 @@ Labors zur Durchführung von medizinischen und pharmazeutischen Analysen
 berechtigt. Verboten sind diagnostische und therapeutische Tätigkeiten an
 Patientinnen und Patienten.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch10
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuch11
 stellenden die in der KVV genannten Bedingungen erfüllen.
 
 C. Stellvertretung und unselbstständige Tätigkeiten
@@ -524,7 +527,8 @@ Unselbstständige Tätigkeiten
 
 Die unselbstständige Berufsausübung der bewilligungspflichtigen Berufe bedarf keiner Bewilligung. Unselbstständige Fachpersonen arbeiten im Namen
 und auf Rechnung der zur selbstständigen Berufsausübung zugelassenen Fachperson.
-SRSZ 1.2.2004
+
+SRSZ 1.2.2008
 
 9
 
@@ -551,7 +555,7 @@ e) Organisationen der Krankenpflege und Hilfe zu Hause,
 f) Einrichtungen, die der ambulanten Krankenpflege durch Ärztinnen und
 Ärzte dienen.
 2
-Für Spitäler und ähnliche Einrichtungen bleiben die besonderen Bestimmun11
+Für Spitäler und ähnliche Einrichtungen bleiben die besonderen Bestimmun12
 gen, insbesondere der Spitalverordnung, vorbehalten.
 § 35
 
@@ -566,8 +570,8 @@ b) der Nachweis über die Eignung der Räumlichkeiten, Einrichtungen und Ausrüs
 c) der Nachweis über den Einsatz von fachlich hinreichend ausgebildetem Personal,
 d) die allfälligen Berufsausübungsbewilligungen oder Betriebsbewilligungen
 anderer Kantone,
-12
 13
+14
 e) der Nachweis, dass die Bestimmungen der KVV und der KLV erfüllt sind.
 2
 Das Amt für Gesundheit und Soziales kann bei Bedarf weitere Unterlagen verlangen.
@@ -616,27 +620,27 @@ V. Schlussbestimmungen
 Änderung eines Erlasses
 
 Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften
-14
+15
 (Giftgesetz) vom 3. September 1973 wird wie folgt geändert:
 
 §9
 Mit der Bewilligung zur selbstständigen Berufsausübung an Ärzte, Zahnärzte
 und Tierärzte sowie mit der Bewilligung zur Führung einer Apotheke oder Drogerie wird gleichzeitig ohne besonderes Gesuch die allgemeine Bewilligung A bzw.
-15
+16
 B zum Verkehr mit allen Giften erteilt (Art. 31 und 32 der Giftverordnung ).
 § 39
 
 Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
-a) Verordnung über die Zulassung medizinischer Fachpersonen und Organisa16
-tionen vom 25. November 1997,
+a) Verordnung über die Zulassung medizinischer Fachpersonen und Organisati17
+onen vom 25. November 1997,
 b) Verordnung über die Stellvertreter und Assistenten von Medizinalpersonen
-17
-vom 17. Dezember 1979,
 18
+vom 17. Dezember 1979,
+19
 c) Verordnung über das Hebammenwesen vom 23. Mai 1989.
-SRSZ 1.2.2004
+SRSZ 1.2.2008
 
 11
 
@@ -644,7 +648,7 @@ SRSZ 1.2.2004
 § 40
 
 Inkrafttreten
-19
+20
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft. Sie wird im Amtsblatt
 veröffentlicht und in die Gesetzsammlung aufgenommen.
@@ -659,31 +663,32 @@ veröffentlicht und in die Gesetzsammlung aufgenommen.
 8
 9
 
-Abl 2003 2083.
-Abl 2002 1802.
+GS 20-492 mit Änderung vom 3. Juli 2007 (GS 21-135).
+SRSZ 571.110.
+Bst. d neu eingefügt am 3. Juli 2007.
 Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV, SR 832.102); Art. 44 KVV.
 Art. 45 KVV.
 Art. 49 KVV.
 Art. 47 KVV.
 Art. 48 KVV.
 Art. 50 KVV.
-Art. 50a KVV.
 
 10
 11
 12
+13
 
+Art. 50a KVV.
 Art. 53 KVV.
 Abl 2003 1698.
 Art. 51 ff. KVV;
 
-13
+14
 
 Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV)
 vom 29. September 1995, SR 832.112.31.
-14
-SRSZ 573.311.
 15
+SRSZ 573.311.
 16
 17
 18
@@ -693,6 +698,10 @@ SR 813.01.
 GS 19-247.
 GS 17-191.
 GS 17-838.
-Abl 2003 2094.
+
+20
+
+Abl 2003 2094. Änderung vom 3. Juli 2007 ist am 1. Juli 2007 (Abl 2007 1259) in Kraft
+getreten.
 
 12
