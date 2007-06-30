@@ -4,8 +4,8 @@ sr: "172.222.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/107"
 title: "Legge federale del 23 giugno 2000 sulla Cassa pensioni della Confederazione (Legge sulla CPC)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20070101-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla Cassa pensioni della Confederazione
 172.222.0
 
 (Legge sulla CPC)
-del 23 giugno 2000 (Stato 13 giugno 2006)
+del 23 giugno 2000 (Stato 1° luglio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 111, 113 e 173 capoverso 2 della Costituzione federale1;
@@ -212,8 +212,8 @@ raggiungimento dell’età di pensionamento ordinaria, la Cassa pensioni della C
 vecchiaia. La pensione transitoria è interamente o parzialmente rimborsabile.
 9
 
-Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore fino al 30 giu. 2007
-(RU 2004 5265; FF 2004 4783).
+Nuovo testo giusta il n. I della LF del 17 dic. 2004 (RU 2004 5265, 2007 2821;
+FF 2004 4783, 2005 5171).
 
 3
 
@@ -272,8 +272,8 @@ I datori di lavoro possono versare contributi per scopi speciali.
 
 4
 
-Introdotto dal n. I della LF del 17 dic. 2004, in vigore fino al 30 giu. 2007
-(RU 2004 5265; FF 2004 4783).
+Introdotto dal n. I della LF del 17 dic. 2004 (RU 2004 5265, 2007 2821; FF 2004 4783,
+2005 5171).
 
 Cassa pensioni della Confederazione
 
@@ -733,8 +733,8 @@ altre riserve e gli altri accantonamenti necessari siano costituiti completament
 
 10
 
-Introdotto dal n. I della LF del 17 dic. 2004, in vigore fino al 30 giu. 2007
-(RU 2004 5265; FF 2004 4783).
+Introdotto dal n. I della LF del 17 dic. 2004 (RU 2004 5265, 2007 2821; FF 2004 4783,
+2005 5171).
 
 Cassa pensioni della Confederazione
 
@@ -898,7 +898,7 @@ RS 172.221.10
 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2002 2471, 2003 535 4265 5191,
 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]
 RS 783.1. Le modifiche qui appresso sono inserite nel testo menzionato.
-DCF del 21 feb. 2001 (RU 2001 719)
+DCF del 21 feb. 2001 (RU 2001 719).
 
 13
 
