@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/58282/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/58283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11023"
 format: "pdf"
 ---
@@ -249,7 +249,7 @@ Einwohnergemeinde kostenpflichtig. 10
 Das Gesundheits- und Sozialdepartement 11 macht die Bundesbeiträge geltend.
 
 Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des
-Vorjahres gemäss den Erhebungen des Amtes für Statistik des Kantons Luzern. 12
+Vorjahres gemäss den Erhebungen der Dienststelle Statistik 11a des Kantons Luzern. 12
 3
 
 § 10a 13
@@ -554,6 +554,9 @@ wird zu Absatz 4.
 10 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 11 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde die
 Bezeichnung «Gesundheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+11a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch
+«Dienststelle Statistik» ersetzt.
 12 Gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 267), wurde Absatz 1 neu gefasst und Absatz 3
 eingefügt.
 13 Eingefügt durch Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
@@ -568,9 +571,9 @@ eingefügt.
 3 wird zu Absatz 4.
 22 SRL Nr. 40
 23 SR 311.0
+
 24 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
 2006 277).
-
 25 SRL Nr. 620
 26 Gemäss Mitteilung des Eidgenössischen Departements des Innern vom 18. April 1995 bedarf das Gesetz über die Verbilligung von
 Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 keiner Genehmigung durch den Bund, weil es nicht
