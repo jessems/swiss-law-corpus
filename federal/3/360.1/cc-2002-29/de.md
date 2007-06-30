@@ -4,16 +4,18 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20050701-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-360.1
 Verordnung
-über die Wahrnehmung kriminalpolizeilicher Aufgaben
-im Bundesamt für Polizei
-vom 30. November 2001 (Stand am 28. Juni 2005)
+über die Wahrnehmung kriminalpolizeilicher
+Aufgaben im Bundesamt für Polizei
+
+360.1
+
+vom 30. November 2001 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1, 2, 4 Absatz 1, 6 Absatz 2, 11 Absatz 1, 13 Absatz 1 des
@@ -51,7 +53,7 @@ e.
 
 als Zentralstelle für die Bekämpfung des Mädchenhandels nach Artikel 1 des
 Internationalen Übereinkommens vom 18. Mai 19046 zur Gewährleistung
-eines wirksamen Schutzes gegen das unter dem Namen “Mädchenhandel”
+eines wirksamen Schutzes gegen das unter dem Namen «Mädchenhandel»
 bekannte verbrecherische Treiben;
 
 f.
@@ -65,7 +67,8 @@ SR 360
 2
 SR 312.0
 3
-SR 311.0
+SR 311.0. Den Art. 340, 340bis und 351ter−351sexies entsprechen heute die Art. 336, 337
+und 350-353.
 4
 SR 812.121
 5
@@ -88,12 +91,14 @@ Aufgaben als Gerichtspolizei
 1 Als
 
 gerichtliche Polizei des Bundes führt die Bundeskriminalpolizei unter der
-Leitung der Bundesanwaltschaft Vorermittlungs- und Ermittlungsverfahren im Zuständigkeitsbereich des Bundes durch, wenn tatverdachtsbegründende Hinweise und
-Informationen vorliegen.
+Leitung der Bundesanwaltschaft Vorermittlungs- und Ermittlungsverfahren im
+Zuständigkeitsbereich des Bundes durch, wenn tatverdachtsbegründende Hinweise
+und Informationen vorliegen.
 
 2 Im Rahmen ihrer gerichtspolizeilichen Tätigkeit führt die Bundeskriminalpolizei
 
-operative Analysen durch, die der laufenden Begleitung und Unterstützung der Bearbeitung komplexer Fälle dienen.
+operative Analysen durch, die der laufenden Begleitung und Unterstützung der
+Bearbeitung komplexer Fälle dienen.
 3 Die Weitergabe von Daten aus gerichtspolizeilichen Ermittlungsverfahren richtet
 
 sich nach den Vorschriften des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege sowie dem Rechtshilfegesetz vom 20. März 19818.
@@ -128,7 +133,8 @@ die Betreuung der ausländischen Polizeiverbindungsleute in der Schweiz.
 vom Dienst für Analyse und Prävention im Bundesamt für Polizei ausgeführt. Zu
 dieser Aufgabe gehört die Analyse von Daten in Bezug auf Tätergruppen, insbesondere deren Herkunft, Zusammensetzung, Delinquenz und Eigenart, sowie hinsichtlich Deliktsarten und Verbrechensbegehungsmethoden, ferner Lageberichte, welche
 zuhanden des Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden des Bundes und der Kantone erstellt werden. Sie können in anonymisierter Form auch weiteren Behörden und Organisationen zugänglich gemacht
-werden, soweit es für deren Aufgabenerfüllung erforderlich ist. Auf eine Anonymisierung kann verzichtet werden, wenn die Öffentlichkeit über die Identität der betroffenen Personen und die sie betreffenden Sachverhalte bereits durch eine Strafverfolgungsbehörde informiert ist. Die Weitergabe von Personendaten nach den
+werden, soweit es für deren Aufgabenerfüllung erforderlich ist. Auf eine Anonymisierung kann verzichtet werden, wenn die Öffentlichkeit über die Identität der
+betroffenen Personen und die sie betreffenden Sachverhalte bereits durch eine Strafverfolgungsbehörde informiert ist. Die Weitergabe von Personendaten nach den
 Artikeln 5–7 bleibt vorbehalten.
 
 8
@@ -150,8 +156,7 @@ Zusammenarbeit mit Behörden
 arbeit und Erteilung von Auskünften im Sinne von Artikel 4 ZentG verpflichtet:
 a.
 
-Strafverfolgungsbehörden; insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden und die Organe der gerichtlichen Polizei
-des Bundes und der Kantone;
+Strafverfolgungsbehörden; insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden und die Organe der gerichtlichen Polizei des Bundes und der Kantone;
 
 b.
 
@@ -201,10 +206,10 @@ der Zentralstellen.
 
 4 Die Bundeskriminalpolizei gibt der um Auskunft ersuchten Stelle in der Regel eine
 
-summarische mündliche Begründung für das Amtshilfegesuch. Sie kann eine Begründung ablehnen, wenn es sich um wenig umfangreiche Auskünfte handelt
-oder wenn die Persönlichkeitsrechte der betroffenen Person durch die Begründung
-des Amtshilfegesuches gefährdet werden könnten. In Fällen von umfangreichen
-Auskünften kann die ersuchte Stelle eine schriftliche Begründung des Amtshilfe9
+summarische mündliche Begründung für das Amtshilfegesuch. Sie kann eine
+Begründung ablehnen, wenn es sich um wenig umfangreiche Auskünfte handelt oder
+wenn die Persönlichkeitsrechte der betroffenen Person durch die Begründung des
+Amtshilfegesuches gefährdet werden könnten. In Fällen von umfangreichen Auskünften kann die ersuchte Stelle eine schriftliche Begründung des Amtshilfe9
 
 SR 120
 
@@ -232,7 +237,8 @@ genannten Behörden Personendaten weitergeben.
 den zur Unterstützung deren gesetzlicher Aufgaben unaufgefordert weitergeben:
 a.
 
-Behörden nach Artikel 4 Absatz 1 Buchstabe a für deren Strafverfahren, gerichtspolizeiliche Ermittlungs- und Rechtshilfeverfahren;
+Behörden nach Artikel 4 Absatz 1 Buchstabe a für deren Strafverfahren,
+gerichtspolizeiliche Ermittlungs- und Rechtshilfeverfahren;
 
 b.
 
@@ -319,8 +325,9 @@ m. den Behörden, welche zuständig sind für den Erwerb von Grundstücken
 durch Personen im Ausland;
 n.
 
-nichtstaatlichen Organisationen, namentlich solchen, die sich für die Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es um
-die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
+nichtstaatlichen Organisationen, namentlich solchen, die sich für die
+Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es
+um die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
 
 o.
 
@@ -343,7 +350,9 @@ den Behörden anderer Länder, welche Strafverfolgungsfunktionen wahrnehmen, fü
 
 c.
 
-den internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen, namentlich EUROPOL und INTERPOL, für die Bearbeitung konkreter Fälle, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
+den internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen, namentlich EUROPOL und INTERPOL, für die
+Bearbeitung konkreter Fälle, sofern die Voraussetzungen nach Artikel 13
+Absatz 2 ZentG erfüllt sind;
 
 d.
 
@@ -385,10 +394,10 @@ Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS betrauten Bundesbehörden f
 
 3 Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes
 
-und der Kantone sowie dem Eidgenössischen Datenschutzbeauftragten auf Verlangen alle Personendaten bekanntgegeben.
-4 Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unterla-
+und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten13 auf Verlangen alle Personendaten bekannt gegeben.
+4 Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unter-
 
-gen werden gemäss Bundesgesetz vom 26. Juni 199813 über die Archivierung dem
+lagen werden gemäss Bundesgesetz vom 26. Juni 199814 über die Archivierung dem
 Bundesarchiv zur Übernahme angeboten.
 Art. 7
 
@@ -396,8 +405,7 @@ Beschränkungen der Datenweitergabe
 
 1 Bei der Weitergabe von Daten sind Verwertungsverbote zu beachten. Die Bundes-
 
-kriminalpolizei darf Daten über Asylsuchende, anerkannte Flüchtlinge, Schutzbedürftige und vorläufig Aufgenommene erst nach Rücksprache mit dem zuständigen
-Bundesamt an ausländische Staaten weitergeben.
+kriminalpolizei darf Daten über Asylsuchende, anerkannte Flüchtlinge, Schutzbedürftige und vorläufig Aufgenommene erst nach Rücksprache mit dem zuständigen Bundesamt an ausländische Staaten weitergeben.
 2 Die Bundeskriminalpolizei verweigert oder beschränkt die Weitergabe von Daten,
 
 wenn überwiegende öffentliche oder private Interessen entgegenstehen.
@@ -419,23 +427,26 @@ sche Attachés der Schweizer Botschaft angemeldet. Fachlich werden sie durch die
 Bundeskriminalpolizei geführt.
 2 Sie haben insbesondere folgende Aufgaben:
 
+a.
+
 13
+14
 
 6
 
-a.
+Wahrnehmung aller Interessen der schweizerischen Strafverfolgungsbehörden im Empfangsstaat in den Bereichen organisierte Kriminalität und weiteren wichtigen rechtshilfefähigen kriminalpolizeilichen Fällen sowie ergänzend im Bereich der Wirtschaftskriminalität;
 
-Wahrnehmung aller Interessen der schweizerischen Strafverfolgungsbehörden im Empfangsstaat in den Bereichen organisierte Kriminalität und weiteren wichtigen rechtshilfefähigen kriminalpolizeilichen Fällen sowie ergänzend im Bereich der Wirschaftskriminalität;
-
-b.
-
-Unterstützung der Strafverfolgungsbehörden des Empfangsstaates in wichtigen rechtshilfefähigen kriminalpolizeilichen Fällen;
-
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 152.1
 
 Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei
 
 360.1
+
+b.
+
+Unterstützung der Strafverfolgungsbehörden des Empfangsstaates in wichtigen rechtshilfefähigen kriminalpolizeilichen Fällen;
 
 c.
 
@@ -470,7 +481,8 @@ Meldepflicht im Bereich des organisierten Verbrechens
 1 Unter die von Artikel 8 Absatz 1 ZentG genannten Strafverfolgungsbehörden fal-
 
 len die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden und die
-Organe der gerichtlichen Polizei des Bundes und der Kantone. Die von diesen Behörden an die Bundeskriminalpolizei zu erstattenden Meldungen erfolgen zum
+Organe der gerichtlichen Polizei des Bundes und der Kantone. Die von diesen
+Behörden an die Bundeskriminalpolizei zu erstattenden Meldungen erfolgen zum
 Zwecke der gegenseitigen Unterstützung bei der Erfüllung ihrer gesetzlichen Aufträge.
 2 Zu melden sind die Eröffnung und Einstellung von Ermittlungsverfahren sowie
 
@@ -508,10 +520,11 @@ Polizeikoordination und Dienstleistungen
 
 Meldepflicht im Bereich des unerlaubten Betäubungsmittelverkehrs
 
-1 Meldepflichtig nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbe-
+1 Meldepflichtig
 
-sondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden sowie
-die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195114 befasst
+nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden
+sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von
+Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195115 befasst
 sind.
 2 Zu melden sind nach Artikel 10 ZentG alle wegen Widerhandlungen gegen das
 
@@ -524,7 +537,7 @@ Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 199715 über kriminalpolizeiliche Zentralstellen
+Die Verordnung vom 19. November 199716 über kriminalpolizeiliche Zentralstellen
 im Bundesamt für Polizeiwesen wird aufgehoben.
 Art. 12
 
@@ -536,14 +549,21 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft und gilt längstens bis zum
 30. Juni 2005.
 2
 
-Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2007 verlängert.16
+Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2007 verlängert.17
 
-14
+3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2008 verlän-
+
+gert.18
+
 15
 16
+17
+18
 
 8
 
 SR 812.121
-[AS 1998 34, 2000 766 Art.125 Ziff. 1]
+[AS 1998 34, 2000 766 Art. 125 Ziff. 1]
 Eingefügt durch Ziff. I der V vom 22. Juni 2005 (AS 2005 2503).
+Eingefügt durch Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2549).

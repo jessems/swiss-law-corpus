@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Ordinanza del 30 novembre 2001 sull'adempimento di compiti di polizia giudiziaria in seno all'Ufficio federale di polizia"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20050701-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ in seno all’Ufficio federale di polizia
 
 360.1
 
-del 30 novembre 2001 (Stato 28 giugno 2005)
+del 30 novembre 2001 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1, 2, 4 capoverso 1, 6 capoverso 2, 11 capoverso 1, 13 capoverso 1
@@ -70,7 +70,8 @@ RS 360
 2
 RS 312.0
 3
-RS 311.0
+RS 311.0. Agli art. 340, 340bis, 351ter–351sexies corrispondono ora gli art. 336, 337, 350
+a 353.
 4
 RS 812.121
 5
@@ -367,11 +368,13 @@ organizzazioni internazionali che svolgono compiti in materia di perseguimento p
 
 d.
 
-autorità federali e cantonali competenti in materia di finanze, per le loro investigazioni di polizia giudiziaria in ambito fiscale;
+autorità federali e cantonali competenti in materia di finanze, per le loro
+investigazioni di polizia giudiziaria in ambito fiscale;
 
 e.
 
-Amministrazione federale delle finanze, per i suoi procedimenti penali amministrativi;
+Amministrazione federale delle finanze, per i suoi procedimenti penali
+amministrativi;
 
 f.
 
@@ -408,11 +411,11 @@ informazioni attendibili.
 
 3 Tutti i dati personali sono comunicati, su richiesta, alle autorità di vigilanza della
 Confederazione e dei Cantoni nonché all’Incaricato federale della protezione dei dati
-per l’adempimento delle loro funzioni di controllo.
+e della trasparenza13 per l’adempimento delle loro funzioni di controllo.
 4 La Polizia giudiziaria federale deve offrire all’Archivio federale, per l’archivia-
 
 zione, tutti i documenti di cui non ha più bisogno in modo permanente ai sensi della
-legge federale del 26 giugno 199813 sull’archiviazione.
+legge federale del 26 giugno 199814 sull’archiviazione.
 Art. 7
 
 Restrizioni della comunicazione di dati
@@ -448,27 +451,29 @@ qualità di addetti diplomatici dell’Ambasciata di Svizzera. Sul piano tecnico
 subordinati alla Polizia giudiziaria federale.
 2 Gli agenti di collegamento svizzeri adempiono segnatamente i compiti seguenti:
 
+a.
+
 13
+14
 
 6
-
-a.
 
 tutela di tutti gli interessi delle autorità svizzere di perseguimento penale nello
 Stato ospitante nei settori della criminalità organizzata come pure in altri casi
 rilevanti di polizia giudiziaria suscettibili d’assistenza giudiziaria, nonché, a
 titolo supplementare, nel campo della criminalità economica;
-
-b.
-
-sostegno alle autorità di perseguimento penale dello Stato ospitante in casi
-rilevanti di polizia giudiziaria suscettibili d’assistenza giudiziaria;
-
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 RS 152.1
 
 Adempimento di compiti di polizia giudiziaria in seno all’Ufficio federale di polizia
 
 360.1
+
+b.
+
+sostegno alle autorità di perseguimento penale dello Stato ospitante in casi
+rilevanti di polizia giudiziaria suscettibili d’assistenza giudiziaria;
 
 c.
 
@@ -547,7 +552,7 @@ di stupefacenti
 1 Soggiacciono all’obbligo d’informazione di cui all’articolo 10 LUC le autorità di
 
 perseguimento penale, segnatamente i pubblici ministeri, i giudici istruttori, le autorità preposte all’assistenza giudiziaria nonché gli organi della polizia giudiziaria dei
-Cantoni, incaricati di perseguire le infrazioni alla legge federale del 3 ottobre 195114
+Cantoni, incaricati di perseguire le infrazioni alla legge federale del 3 ottobre 195115
 sugli stupefacenti.
 2 Conformemente all’articolo 10 LUC vanno comunicate tutte le procedure d’inve-
 
@@ -558,7 +563,7 @@ Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 novembre 199715 sugli Uffici centrali di polizia giudiziaria in seno
+L’ordinanza del 19 novembre 199716 sugli Uffici centrali di polizia giudiziaria in seno
 all’Ufficio federale di polizia è abrogata.
 Art. 12
 
@@ -567,14 +572,18 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° gennaio 2002 con effetto al più tardi sino
 
 al 30 giugno 2005.
-2 La sua validità è prorogata fino al 30 giugno 2007.16
+2 La sua validità è prorogata fino al 30 giugno 2007.17
+3 La sua validità è prorogata fino al 31 dicembre 2008.18
 
-14
 15
 16
+17
+18
 
 8
 
 RS 812.121
 [RU 1998 34, 2000 766 art. 125 n. 1]
 Introdotto dal n. I dell’O del 22 giu. 2005 (RU 2005 2503).
+Nuovo testo giusta il n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2549).
