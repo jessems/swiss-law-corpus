@@ -4,8 +4,8 @@ sr: "172.222.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/107"
 title: "Bundesgesetz vom 23. Juni 2000 über die Pensionskasse des Bundes (PKB-Gesetz)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20070101-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 172.222.0
 
 (PKB-Gesetz)
-vom 23. Juni 2000 (Stand am 13. Juni 2006)
+vom 23. Juni 2000 (Stand am 1. Juli 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 111, 113 und 173 Absatz 2 der Bundesverfassung1,
@@ -209,12 +209,12 @@ chen des ordentlichen Rentenalters, richtet die Pensionskasse des Bundes den Bez
 aus. Die Überbrückungsrente ist ganz oder teilweise rückzahlbar.
 7 Sofern die Pensionskasse eine Invalidenrente nach Absatz 4 ausrichtet, wird den
 Bezügerinnen und Bezügern längstens bis zur Entstehung des Anspruchs auf eine
-ganze Rente der IV oder auf eine Altersrente der AHV ein fester Zuschlag ausge-
+ganze Rente der IV oder auf eine Altersrente der AHV ein fester Zuschlag aus-
 
 9
 
-Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft bis 30. Juni 2007
-(AS 2004 5265; BBl 2004 5415).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 2004 (AS 2004 5265, 2007 2821;
+BBl 2004 5415, 2005 5829).
 
 3
 
@@ -222,8 +222,8 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft bis 30. Juni 2007
 
 Pensionskasse des Bundes
 
-richtet. Der Arbeitgeber übernimmt die volle Finanzierung. Der feste Zuschlag muss
-von den Versicherten nicht zurückbezahlt werden.
+gerichtet. Der Arbeitgeber übernimmt die volle Finanzierung. Der feste Zuschlag
+muss von den Versicherten nicht zurückbezahlt werden.
 Art. 5a10
 
 Ausserordentliche Teuerungsanpassung durch die Arbeitgeber
@@ -271,8 +271,8 @@ Die Arbeitgeber können Beiträge für besondere Zwecke entrichten.
 
 4
 
-Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft bis 30. Juni 2007
-(AS 2004 5265; BBl 2004 5415).
+Eingefügt durch Ziff. I des BG vom 17. Dez. 2004 (AS 2004 5265, 2007 2821;
+BBl 2004 5415, 2005 5829).
 
 172.222.0
 
@@ -651,9 +651,9 @@ Art. 22
 
 Übergangsrenten und Teuerungsausgleich
 
-1 Personen, deren versicherter Verdienst nach Artikel 4 Absätze 1 und 2 herabge-
+1 Personen, deren versicherter Verdienst nach Artikel 4 Absätze 1 und 2 herab-
 
-setzt wird und die bei Inkrafttreten der neuen Ausführungsbestimmungen das
+gesetzt wird und die bei Inkrafttreten der neuen Ausführungsbestimmungen das
 55. Altersjahr vollendet haben, können ihren bisherigen versicherten Verdienst beibehalten.
 2 Personen, die beim Inkrafttreten dieses Gesetzes von der Pensionskasse des Bun-
 
@@ -717,8 +717,8 @@ und Rückstellungen vollständig gebildet sind.14
 
 10
 
-Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft bis 30. Juni 2007
-(AS 2004 5265; BBl 2004 5415).
+Eingefügt durch Ziff. I des BG vom 17. Dez. 2004 (AS 2004 5265, 2007 2821;
+BBl 2004 5415, 2005 5829).
 
 172.222.0
 
