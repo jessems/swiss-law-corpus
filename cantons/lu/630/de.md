@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51583/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/51585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9774"
 format: "pdf"
 ---
@@ -261,9 +261,9 @@ keinen Wohnsitz hatte, an seinem luzernischen Bürgerort.
 Verwaltungsrechtspflegegesetzes und gegen seinen Einspracheentscheid die Verwaltungsgerichtsbeschwerde
 zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
 
-3 Der Gemeinderat hat die Veranlagungs- und die Einspracheentscheide auch der kantonalen
+3 Der Gemeinderat hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des
 
-Steuerverwaltung und dem Regierungsstatthalter zuzustellen. Diese sind zur Einsprache und zur
+Kantons 12a und dem Regierungsstatthalter zuzustellen. Diese sind zur Einsprache und zur
 Verwaltungsgerichtsbeschwerde befugt. 13
 
 4 Die Rechtsmittelfristen betragen 30 Tage.
@@ -271,9 +271,9 @@ Verwaltungsgerichtsbeschwerde befugt. 13
 § 16
 1 Der Regierungsrat erlässt die zur Vollziehung dieses Gesetzes dienenden Verordnungen.
 
-2 Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über
+2 Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht
 
-das Erbschaftssteuerwesen aus. 14
+über das Erbschaftssteuerwesen aus. 14
 
 3 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und
 
@@ -315,6 +315,9 @@ Die Sekretäre: C. Fischer, Frz. Jos. Lang
 2001 1).
 11 Aufgehoben durch § 1 des G über den Gebührenbezug vom 15. Mai 1945, in Kraft seit dem 1. Juli 1945 (SRL Nr. 680).
 12 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40).
+12a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 15 und 16 die Bezeichnung
+«kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 13 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 14 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden die Absätze 2–4 eingefügt.
 15 G III 231 und Z II 341
