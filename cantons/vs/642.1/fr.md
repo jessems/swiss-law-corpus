@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/97475/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/97486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Loi fiscale
 du 10 mars 1976
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 23 et 24 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
@@ -344,7 +344,7 @@ frais spécifiques et de structure fixés de manière forfaitaire. Les modalité
 sont fixées par ordonnance.
 Art. 155,10,16 Restructurations
 1
-Les réserves latentes d’une entreprise de personnes (raison individuelle, société de personnes) ne sont pas imposées lors de restructurat ions, notamment
+Les réserves latentes d’une entreprise de personnes (raison individuelle, société de personnes) ne sont pas imposées lors de restructurations, notamment
 lors d’une fusion, d’une scission ou d’une transformation, pour autant que
 cette entreprise reste assujettie à l’impôt en Suisse et que les éléments soient
 repris à leur dernière valeur déterminante pour l’impôt sur le revenu:
@@ -960,7 +960,7 @@ b) les contributions de plus-values, notamment, les contributions foncières de
 c) les frais qui sont liés à l'acquisition ou à l'aliénation de l'immeuble, y compris les commissions et les frais de courtage.
 2
 Les impenses qui ont été déduites au titre de l'impôt sur le revenu et la valeur
-du travail du propriétaire sur son propre immeuble, qui n'a pas été soumise à
+du travail du prop riétaire sur son propre immeuble, qui n'a pas été soumise à
 l'impôt sur le revenu, ne peuvent pas être invoquées.
 3
 Les prestations d'assurances, ainsi que les indemnités versées par la Confédération, le canton ou les communes, que l'aliénateur n'est pas tenu de rembourser, sont déduites des dépenses d'investissement.
@@ -2221,7 +2221,7 @@ Art. 11610 c) Taux
 Le taux de l’impôt est de:
 10% pour les parts attribuées dans la parentèle des pères et mères;
 15% pour les parts attribuées dans la parentèle des grands-parents;
-20% pour les parts attribuées dans la parentèle des arrière-grands-parents;
+20% pour les parts at tribuées dans la parentèle des arrière-grands-parents;
 25% pour les autres attributions.
 2
 Les dispositions de l'article 112 demeurent réservées.
@@ -2615,15 +2615,19 @@ Pour le surplus, le règlement définira la procédure de taxation et de percept
 de l’impôt sur les successions et les donations.
 
 Chapitre 6: Procédure de recours
-Art. 1501,9 I. Par devant la commission cantonale de recours en matière
-fiscale. - 1. Droit de recours.
-1
-Le contribuable peut recourir auprès de la Commission cantonale de recours
+Art. 1501,9,17
+
+Par devant la commission cantonale de recours en matière
+d’impôt. - 1. Droit de recours.
+Le contribuable peut recourir auprès de la commission cantonale de recours
 en matière d’impôt contre la décision sur réclamation de l'autorité de taxation,
 dans les 30 jours dès sa notification.
-Alinéas 2 à 4: abrogés.
-Art. 150bis 9
-2. Conditions
+2
+La commission cantonale de recours en matière d'impôt statue comme
+autorité précédant immédiatement le Tribunal fédéral.
+1
+
+Art. 150bis9 2. Conditions
 1
 Le recours est déposé dans les 30 jours dès la notification de la décision sur
 réclamation. L'article 140 est applicable par analogie.
@@ -2649,11 +2653,11 @@ Art. 151bis 9
 1
 La commission cantonale de recours en matière d’impôt n'est pas liée par les
 conclusions des parties. Elle dispose d'un pouvoir d'examen illimité en fait et
-en droit et peut modifier la décision en défaveur du recourant après avoir entendu celui-ci.
+en droit et peut modifier la décision en défaveur du recourant après avoir en-
 
 642.1
-- 50 2
-
+- 50 tendu celui-ci.
+2
 Elle ordonne d'office dans le cadre de l'instruction toutes les mesures d'enquête nécessaires, notamment le dépôt de pièces, l'audition des parties ou de
 témoins, l'aménagement d'expertises et d'inspections des lieux.
 3
@@ -2719,9 +2723,11 @@ deux langues officielles doivent être représentées.
 La présidence des cours est assurée par le président ou les vice-présidents de
 la commission.
 3
+
 Lorsque l'un des membres d'une cour le demande, l'affaire est traitée en
 séance plénière de la commission.
 4
+
 Les décisions qui créent une nouvelle jurisprudence ou modifient une jurisprudence existante doivent en tous les cas être traitées en séance plénière de la
 commission.
 Art. 1531,5,9
@@ -2734,11 +2740,13 @@ En règle générale, les frais de procédure devant la Commission cantonale de
 recours en matière d’impôt comprennent le droit de sceau, les émoluments de
 chancellerie, ainsi que les autres dépenses nécessitées par l’instruction (honoraires des experts, indemnités aux témoins, etc.).
 2
+
 Le droit de sceau est fixé de 50 francs à 2000 francs selon l'importance et la
 difficulté de l'affaire. Il est réduit de moitié lorsqu'il est renoncé à une expédition complète du jugement (art. 152 al. 4). Les indemnités pour les témoins et
 les personnes entendues à titre de renseignement sont fixées conformément au
 tarif des frais et dépens en matière administrative.
 3
+
 Les frais de procédure sont mis à la charge de la partie qui succombe; lorsque le recours est partiellement admis, ils sont répartis proportionnellement.
 Les frais peuvent ne pas être mis à la charge du recourant, lorsque des circonstances spéciales le justifient.
 4
@@ -2748,24 +2756,18 @@ pu obtenir satisfaction dans la procédure de taxation ou de réclamation déjà
 lorsqu’il a entravé l’instruction de la Commission cantonale de recours en
 matière d’impôt par son attitude dilatoire.
 5
+
 Sauf les cas dans lesquels l’article 88, alinéa 5, LPJA est applicable,
 l’autorité de recours allouera, sur requête, à la partie ayant entièrement ou
 partiellement gain de cause le remboursement des frais nécessaires qui lui ont
 été occasionnés (dépens) au sens de l’article 91 LPJA.
 6
+
 L'autorité de recours, ou son secrétaire, peut exiger du recourant une avance
 de frais en lui impartissant un délai de 30 jours et en l'avertissant qu'à défaut le
 recours sera déclaré irrecevable. L'article 140 est applicable par analogie.
-Art. 153bis 1,5
-1
-
-II. Par devant le Tribunal cantonal
-
-Les décisions de la Commission cantonale de recours sont susceptibles de
-recours au Tribunal cantonal.
-2
-Les dispositions de la loi sur la procédure et la juridiction administratives
-sont applicables à la procédure de recours.
+Art. 153bis 1,5,17
+Abrogé
 
 642.1
 - 52 -
@@ -3432,7 +3434,7 @@ c) par toutes les communes à raison de 0,5‰ du revenu imposable total;
 d) par les communes dont la force contributive et économique est supérieure à
 la moyenne cantonale à raison de:
 – 3% du produit des redevances hydrauliques et des impôts perçus en vertu de la présente loi au coefficient 1 qui dépasse la moyenne cantonale
-par tête et multiplié par le nombre d'habitants, indexation exclue;
+par tête et multiplié par le nombre d'habitants, indexation exc lue;
 – 0,4% du revenu qui dépasse le revenu moyen par tête de la population
 multiplié par le nombre d'habitants.
 2
@@ -3781,13 +3783,12 @@ Autorité pour la péréquation financière intercommunale: l'Inspection cantona
 
 Abrogé
 
-Art. 219bis 9
-b) commission cantonale de recours en matière d’impôt
+Art. 219bis9,17 b) commission cantonale de recours en matière d’impôt
 1
-Une commission cantonale de recours en matière d’impôt statue en qualité
-d’autorité judiciaire indépendante de l’administration sur tous les recours
-contre les décisions des autorités de taxation mentionnées à l’article 218 et les
-décisions en matière de répétition de l’impôt (art. 168) et de répartition intercommunale de l’impôt (art. 184ss).
+Une commission cantonale de recours en matière d'impôt statue en qualité
+d'autorité judiciaire indépendante de l'administration précédant immédiatement le Tribunal fédéral sur tous les recours contre les décisions des autorités
+de taxa tion mentionnées à l'article 218 et les décisions en matière de répétition
+de l'impôt (art. 168) et de répartition intercommunale de l'impôt (art. 184ss).
 2
 Elle se compose:
 a) d’un président:
@@ -4301,6 +4302,9 @@ Décret du 17 juin 2005: n.: art. 31a, 92a, 92b,
 110c, 159a, 164a, 241sexies; n.t.: art. 15, 24-26,
 29, 32, 33, 59, 79, 84, 85, 89, 92, 93, 99, 101, 158,
 162, 163, 189, 203, 207, 208, 240, 241bis
+17
+modification du 9 novembre 2006: a.: art. 153bis;
+n.t.: art. 150, 219bis
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 RO/VS 1992, 141
@@ -4343,3 +4347,7 @@ RO/VS 2004, 128
 BO No 28/2005
 
 1.1.2006
+
+BO No 48/2006
+
+1.7.2007
