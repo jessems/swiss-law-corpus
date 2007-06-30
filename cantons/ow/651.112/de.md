@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.112"
 title: "Ausführungsbestimmungen über die Jagdbann-, Wildschutz- und Sondergebiete"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/66853/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/66854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13000"
 format: "pdf"
 ---
@@ -138,28 +138,24 @@ Sondergebiete
 Als Sondergebiete mit besonderen Abschussbestimmungen, welche in den
 jährlichen Ausführungsbestimmungen über die Jagdausübung festgelegt
 werden, gelten:
-a. Sarneraatal
+a. Sarneraatal:
 Vom Lopper der Kantonsgrenze entlang Richtung Rengg bis Pilatus
-Kulm. Der Zahnradbahnlinie abwärts bis Ämsigen, dem höheren Weg zur
-Schluecht folgend, nach der Vorderen Unteren Chretzenalp, der Strasse
-nach Lütholdsmatt bis Schybachbrücke. Weiter in nördlicher Richtung
-aufwärts nach Feldalp bis zur Kantonsgrenze (P. 1701), in westlicher
-Richtung der Kantonsgrenze folgend bis zur Panoramastrasse, dieser
-weiter bis zur Einmündung Brosmattsträssli, entlang dem Brosmattsträssli über Fluonalp zur Rüebenhütte, dann in südlicher Richtung zu
-den Hochspannungsmasten (Dundelegg). Der Hochspannungsleitung
-folgend bis zur Brünigstrasse, dieser entlang bis Abzweigung Obsee, der
-Obseestrasse entlang bis Diesselbach, von hier auf der linksufrigen
-Strasse dem Lungerersee entlang bis Kaiserstuhl, von hier der Brunnenmadstrasse folgend bis Brücke über Kl. Melchaa, der Strasse folgend
-über Wägis, Altersboden, Flüeli, Sachseln, Edisried zur Kantonsstrasse.
-In Giswil Abzweigung Mörlistrasse, über gedeckte Brücke über Laui nach
-Grossteil, Forst Wilen, Strasse über Husen nach Stalden, der Kantonsstrasse folgend nach Ramersberg, über Tumli zur Zimmertalstrasse,
-Schwandiriedstrasse, Schwarzenberg- und Guberstrasse nach Schoried,
-über Chlewigen zur Schlierenbrücke der Kantonsstrasse, dieser folgend
-nach Alpnachstad, dem See entlang zum Lopper.
-b. Engelberg
-Von Grafenort der Kantonsgrenze folgend bis zur Banngebietsgrenze
-Hahnen, dieser folgend über Horbis zum Wissberg P. 2627.2, bis zur
-Engelbergeraa, dieser entlang bis Grafenort.
+Kulm. Von dort der Kantonsgrenze in westlicher Richtung folgend bis zur
+Panoramastrasse, dieser weiter bis zur Einmündung Brosmattsträssli,
+entlang dem Brosmattsträssli über Fluonalp zur Rüebenhütte, dann in
+südlicher Richtung zu den Hochspannungsmasten (Dundelegg). Der
+Hochspannungsleitung folgend bis zur Brünigstrasse, dieser entlang bis
+Abzweigung Obsee, der Obseestrasse entlang bis Diesselbach, von hier
+auf der linksufrigen Strasse dem Lungerersee entlang bis Kaiserstuhl,
+von hier der Brunnenmadstrasse folgend bis Brücke über Kl. Melchaa,
+der Strasse folgend über Wägis, Altersboden, Flüeli, Sachseln, Edisried
+zur Kantonsstrasse. In Giswil Abzweigung Mörlistrasse, über gedeckte
+Brücke über Laui nach Grossteil, Forst Wilen, Strasse über Husen nach
+Stalden, der Kantonsstrasse folgend nach Ramersberg, über Tumli zur
+Zimmertalstrasse, Schwandiriedstrasse, Schwarzenberg- und Guberstrasse nach Schoried, über Chlewigen zur Schlierenbrücke der
+Kantonsstrasse, dieser folgend nach Alpnachstad, dem See entlang zum
+Lopper.
+b. ...10
 Art. 5
 
 Inkrafttreten
@@ -176,14 +172,16 @@ Diese Ausführungsbestimmungen treten auf den 1. Juni 1991 in Kraft.
 7
 8
 9
+10
 
 LB XXI, 211 / ABl 1991, 582; geändert durch Nachtrag vom 25. Juni 1991, in Kraft seit
 25. Juni 1991 (ABl 1991, 689), Nachtrag vom 9. Juni 1992, in Kraft seit 1. Juli 1992
 (LB XXII, 88), Nachtrag vom 25. Mai 1999, in Kraft seit 1. Juli 1999 (LB XXV, 249),
 Nachtrag vom 27. Mai 2002, in Kraft seit 1. Juli 2002 (ABl 2002, 716), Nachtrag vom
 3. Juni 2003, in Kraft seit 1. Juli 2003 (ABl 2003, 693), Nachtrag vom 25. Mai 2004, in
-Kraft seit 1. Juli 2004 (ABl 2004, 732), und Nachtrag vom 31. Mai 2005, in Kraft seit
-1. Juli 2005 (ABl 2005, 751)
+Kraft seit 1. Juli 2004 (ABl 2004, 732), Nachtrag vom 31. Mai 2005, in Kraft seit 1. Juli
+2005 (ABl 2005, 751), und Nachtrag vom 29. Mai 2007, in Kraft seit 1. Juli 2007
+(ABl 2007, 953)
 SR 922.31
 GDB 651.11
 SR 922.31
@@ -191,4 +189,5 @@ Fassung gemäss Nachtrag vom 25. Juni 1991
 Fassung gemäss Nachtrag vom 27. Mai 2002
 Fassung gemäss Nachtrag vom 27. Mai 2002
 SR 922.31
-Fassung gemäss Nachtrag vom 31. Mai 2005
+Fassung gemäss Nachtrag vom 29. Mai 2007
+Aufgehoben durch Nachtrag vom 29. Mai 2007
