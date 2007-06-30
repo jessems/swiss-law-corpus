@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "897a"
 title: "Verordnung über die Förderung des preisgünstigen Wohnungsbaus, der Erneuerung bestehender Wohnungen und des Erwerbs von Wohnungs- und Hauseigentum"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/57711/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/57714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10924"
 format: "pdf"
 ---
@@ -430,8 +430,8 @@ Sind die Belegungsvorschriften dieser Bestimmung nicht eingehalten, werden die S
 erhöhten Zusatzverbilligungen nicht ausgerichtet.
 5
 
-Das Amt für Hochbauten und Immobilien 5a kann in Härtefällen Ausnahmen von diesen
-Belegungsvorschriften bewilligen.
+Die Dienststelle Immobilien 5a kann in Härtefällen Ausnahmen von diesen Belegungsvorschriften
+bewilligen.
 6
 
 2. Unterstützung der Erneuerung bestehender Wohnungen
@@ -815,9 +815,9 @@ Der Anspruch auf den Basismietzins und den grundverbilligten Mietzins setzt vora
 nicht mehr als zwei Personen unterbelegt ist.
 6
 
-Das Amt für Hochbauten und Immobilien kann in Härtefällen Ausnahmen von diesen
-Belegungsvorschriften bewilligen.
 7
+
+Die Dienststelle Immobilien kann in Härtefällen Ausnahmen von diesen Belegungsvorschriften bewilligen.
 
 3. Unterstützung der Erneuerung bestehender Wohnungen
 
@@ -893,6 +893,15 @@ Wohnungskategorien
 
 a.
 
+b.
+
+Normalwohnungen
+1.–10. Jahr
+11.–15. Jahr
+16.–20. Jahr
+Grosswohnungen
+1.–10. Jahr
+
 Anteil
 Kanton
 
@@ -903,37 +912,32 @@ Gemeinde
 
 **(total)
 
-Normalwohnungen
-1.–10. Jahr
 0,45%
-11.–15. Jahr
 0,5%
+0,25%
 
 0,45%
 0,5%
+0,25%
 
 (0,6%)
+(—)
 (—)
 
 (1,5%)
 (1,0%)
-
-16.–20. Jahr
-
-0,25%
-
-(—)
-
 (0,5%)
 
-0,25%
+0,75%
 
-b.
+0,75%
+
+(0,6%)
+
+(2,1%)
 
 c.
 
-Grosswohnungen
-1.–10. Jahr
 11.–15. Jahr
 16.–20. Jahr
 Alters- und Invalidenwohnungen
@@ -942,19 +946,15 @@ Alters- und Invalidenwohnungen
 16.–20. Jahr
 21.–25. Jahr
 
-0,75%
 0,7%
 0,35%
 
-0,75%
 0,7%
 0,35%
 
-(0,6%)
 (—)
 (—)
 
-(2,1%)
 (1,4%)
 (0,7%)
 
@@ -1019,18 +1019,16 @@ V. Verfahren und Vollzug
 
 Technische Vorabklärungen
 
-Vor der Verwirklichung eines Bauvorhabens kann das Amt für Hochbauten und Immobilien auf Gesuch hin
-oder von Amtes wegen technische Vorabklärungen in geeigneter Form durchführen.
+Vor der Verwirklichung eines Bauvorhabens kann die Dienststelle Immobilien auf Gesuch hin oder von
+Amtes wegen technische Vorabklärungen in geeigneter Form durchführen.
 1
 
+Das Ergebnis der technischen Vorabklärung wird in der Regel in Form eines schriftlichen Berichts
+abgegeben. Diesem Bericht kommt kein Entscheidcharakter zu.
 2
 
-Das Ergebnis der technischen Vorabklärung wird in der Regel in Form eines schriftlichen Berichts
-
-abgegeben. Diesem Bericht kommt kein Entscheidcharakter zu.
-
-Das Amt für Hochbauten und Immobilien kann für die Durchführung von technischen Vorabklärungen
-Gebühren erheben. Diese richten sich nach den kantonalen Gebührenerlassen 7 .
+Die Dienststelle Immobilien kann für die Durchführung von technischen Vorabklärungen Gebühren
+erheben. Diese richten sich nach den kantonalen Gebührenerlassen 7 .
 3
 
 § 50
@@ -1039,8 +1037,8 @@ Gesuchseingaben
 
 Wer für ein Bauvorhaben oder den Erwerb von Wohneigentum Beiträge nach diesen Bestimmungen
 beansprucht, hat das entsprechende Gesuch zusammen mit dem Gesuch um Bundesleistungen gemäss WEG
-dem Amt für Hochbauten und Immobilien des Kantons Luzern einzureichen. Nach erfolgter Prüfung werden
-die erforderlichen Gesuchsunterlagen dem Bundesamt für Wohnungswesen und dem Gemeinderat zur
+der Dienststelle Immobilien des Kantons Luzern einzureichen. Nach erfolgter Prüfung werden die
+erforderlichen Gesuchsunterlagen dem Bundesamt für Wohnungswesen und dem Gemeinderat zur
 Mitbeurteilung und Zusicherung der Beitragsleistungen überwiesen.
 § 51
 
@@ -1055,9 +1053,9 @@ Gesuche um kantonale Hilfe, die aufgrund der Prioritätenordnung nicht innert ei
 berücksichtigt werden können, weist die zuständige Behörde zurück.
 2
 
-Der Gesuchsteller hat innerhalb von 30 Tagen seit Erhalt der Beitragszusicherung dem Amt für Hochbauten
-und Immobilien schriftlich mitzuteilen, ob er den an die Zusicherung geknüpften Verpflichtungen zustimmt.
-Die Zustimmung hat vorbehaltlos zu erfolgen.
+Der Gesuchsteller hat innerhalb von 30 Tagen seit Erhalt der Beitragszusicherung der Dienststelle
+Immobilien schriftlich mitzuteilen, ob er den an die Zusicherung geknüpften Verpflichtungen zustimmt. Die
+Zustimmung hat vorbehaltlos zu erfolgen.
 3
 
 Stimmt der Gesuchsteller den an die Beitragszusicherung geknüpften Verpflichtungen zu, so wird dadurch
@@ -1065,8 +1063,8 @@ ein öffentlich-rechtliches Vertragsverhältnis begründet.
 4
 
 Stimmt der Gesuchsteller den an die Beitragszusicherung geknüpften Verpflichtungen nicht fristgerecht zu,
-so fällt die Beitragszusicherung dahin. Das Amt für Hochbauten und Immobilien kann diese Frist nach
-Absatz 3 erstrecken.
+so fällt die Beitragszusicherung dahin. Die Dienststelle Immobilien kann diese Frist nach Absatz 3
+erstrecken.
 5
 
 § 52
@@ -1086,8 +1084,8 @@ gestatten. Mit der Bewilligung des vorzeitigen Baubeginns entsteht kein Rechtsan
 Mietzinsfestlegung und Überprüfung
 
 Die aufgrund dieser Bestimmungen erstellten, erworbenen oder erneuerten Wohnungen unterliegen während
-mindestens 25 Jahren der amtlichen Mietzinsfestlegung durch das Amt für Hochbauten und Immobilien des
-Kantons Luzern.
+mindestens 25 Jahren der amtlichen Mietzinsfestlegung durch die Dienststelle Immobilien des Kantons
+Luzern.
 1
 
 Bei der Mietzinsfestlegung sind die Verzinsung des Fremd- und des Eigenkapitals und die Kosten für
@@ -1095,8 +1093,8 @@ Unterhalt, Verwaltung, Abgaben und Amortisation angemessen zu berücksichtigen.
 2
 
 Die Beitragsberechtigung aufgrund der finanziellen und persönlichen Verhältnisse der Bewohner der durch
-Kapitalzinsbeiträge begünstigten Wohnbauten ist periodisch zu überprüfen. Diese Überprüfung obliegt dem
-Amt für Hochbauten und Immobilien des Kantons Luzern.
+Kapitalzinsbeiträge begünstigten Wohnbauten ist periodisch zu überprüfen. Diese Überprüfung obliegt der
+Dienststelle Immobilien des Kantons Luzern.
 3
 
 § 54
@@ -1137,7 +1135,7 @@ rechtliche Änderungen.
 
 3
 
-Das Sekretariat der Kommission wird durch das Amt für Hochbauten und Immobilien geführt.
+Das Sekretariat der Kommission wird durch die Dienststelle Immobilien geführt.
 
 VI. Schlussbestimmungen
 § 57
@@ -1148,12 +1146,13 @@ Die Verordnung über die Förderung des preisgünstigen Wohnungsbaues, der Erneu
 Wohnungen und des Erwerbs von Wohnungs- und Hauseigentum vom 7. November 1983 9 wird
 aufgehoben.
 § 58
+1
 
 Übergangsbestimmungen
 
 Hängige Gesuche, über die der Bund bei Inkrafttreten dieser Verordnung noch nicht rechtskräftig
+
 entschieden hat, werden nach dem neuen Recht behandelt.
-1
 
 Für die Einkommens- und Vermögensgrenzen sowie die Belegungsvorschriften werden im Zusammenhang
 mit der Mietzinsgestaltung bei allen Leistungsverhältnissen seit dem 1. Januar 1984 die jeweils geänderten
@@ -1183,9 +1182,9 @@ Der Staatsschreiber: Baumeler
 4 SR 642.1
 4a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 5 SR 843.1
-5a Gemäss Änderung vom 23. September 2003 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde in den §§ 20, 38, 49–51, 53 und 56
-die Bezeichnung «Liegenschaftsverwaltung» durch «Amt für Hochbauten und Immobilien» ersetzt.
+5a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 20, 38, 49–51, 53 und 56 die Bezeichnung
+«Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 6 SR 642.1
 6a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 7 Vor allem SRL Nr. 681
