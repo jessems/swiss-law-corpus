@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.32"
 title: "Verordnung über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/20345/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/20347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4677"
 format: "pdf"
 ---
@@ -57,14 +57,14 @@ g) einer Psychologin-Psychotherapeutin oder einem PsychologenPsychotherapeuten, 
 2 Sie kann eine Subkommission zur Abklärung der Gemeingefährlichkeit
 der verurteilten Person gemäss Artikel 3 Abs. 2 bilden.
 3 Die Vorsteherin oder der Vorsteher des Amtes für Straf- und
-Massnahmenvollzug nimmt an den Sitzungen der Kommission mit
-beratender Stimme teil.
-4 Das Sekretariat wird vom Amt für Straf- und Massnahmenvollzug
-geführt.
+Massnahmenvollzug und Gefängnisse nimmt an den Sitzungen der
+Kommission mit beratender Stimme teil.
+4 Das Sekretariat wird vom Amt für Straf- und Massnahmenvollzug und
+Gefängnisse geführt.
 Art. 3
 Aufgaben
 1 Die Kommission nimmt zu Handen des Amtes für Straf- und
-Massnahmenvollzug Stellung:
+Massnahmenvollzug und Gefängnisse Stellung:
 a) bevor dieses die bedingte Entlassung einer Person anordnet, die zu
 einer Strafe von mehr als zwei Jahren (Art. 86 StGB), zu einer
 stationären therapeutischen Massnahme (Art. 62 Abs. 1 und 62d StGB)
