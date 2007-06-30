@@ -4,8 +4,8 @@ sr: "451.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080"
 title: "Verordnung vom 28. Oktober 1992 über den Schutz der Auengebiete von nationaler Bedeutung (Auenverordnung)"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20031201-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von nationaler Bedeutung
 451.31
 
 (Auenverordnung)
-vom 28. Oktober 1992 (Stand am 2. Dezember 2003)
+vom 28. Oktober 1992 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -26,7 +26,8 @@ Art. 1
 
 Bundesinventar
 
-Das Bundesinventar der Auengebiete von nationaler Bedeutung (Aueninventar) umfasst die im Anhang 1 aufgezählten Objekte.
+Das Bundesinventar der Auengebiete von nationaler Bedeutung (Aueninventar)
+umfasst die im Anhang 1 aufgezählten Objekte.
 Art. 2
 
 Umschreibung der Objekte
@@ -34,10 +35,10 @@ Umschreibung der Objekte
 1 Die Umschreibung der Objekte ist Gegenstand einer gesonderten Publikation. Sie
 
 bildet als Anhang 2 Bestandteil dieser Verordnung.
-2 Die Publikation kann jederzeit beim Bundesamt für Umwelt, Wald und Landschaft
+2 Die Publikation kann jederzeit beim Bundesamt für Umwelt2 (Bundesamt) und bei
 
-(Bundesamt) und bei den Kantonen eingesehen werden.2 Die Kantone bezeichnen
-die entsprechenden Stellen.
+den Kantonen eingesehen werden.3 Die Kantone bezeichnen die entsprechenden
+Stellen.
 Art. 3
 
 Abgrenzung der Objekte
@@ -57,11 +58,13 @@ Schutzziel
 1 Die Objekte sollen ungeschmälert erhalten werden. Zum Schutzziel gehören ins-
 
 besondere:
-
 AS 1992 2080
 1
 SR 451
 2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+3
 Fassung gemäss Ziff. I 1 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG (AS 2003 249).
 
 1
@@ -82,7 +85,7 @@ der natürlichen Dynamik des Gewässer- und Geschiebehaushalts;
 
 c.
 
-die Erhaltung der geomorphologischen Eigenart.3
+die Erhaltung der geomorphologischen Eigenart.4
 
 2 Ein Abweichen vom Schutzziel ist nur zulässig für unmittelbar standortgebundene
 
@@ -95,7 +98,7 @@ Schutz- und Unterhaltsmassnahmen
 
 zur Erhaltung der Objekte geeigneten Schutz- und Unterhaltsmassnahmen. Dabei
 kommt der Erhaltung und Förderung einer angepassten, nachhaltigen land- und
-forstwirtschaftlichen Nutzung eine besondere Bedeutung zu.4
+forstwirtschaftlichen Nutzung eine besondere Bedeutung zu.5
 2 Die Kantone sorgen insbesondere dafür, dass:
 
 a.
@@ -133,8 +136,8 @@ Fristen
 
 getroffen werden.
 
-3
 4
+5
 
 2
 
@@ -149,15 +152,17 @@ Auenverordnung
 
 2 Für die finanzschwachen und mittelstarken Kantone, die durch den Auenschutz
 
-stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung nicht gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement für Umwelt,
-Verkehr, Energie und Kommunikation5 bezeichnet diese Kantone.
+stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung nicht
+gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement für Umwelt,
+Verkehr, Energie und Kommunikation6 bezeichnet diese Kantone.
 Art. 7
 
 Vorsorglicher Schutz
 
 Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben,
-sorgen sie mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand der Objekte nicht verschlechtert.
-Art. 86
+sorgen sie mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand der
+Objekte nicht verschlechtert.
+Art. 87
 
 Beseitigung von Beeinträchtigungen
 
@@ -171,9 +176,9 @@ Pflichten des Bundes
 1 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
 
 sind bei ihrer Tätigkeit zur schutzzielgerechten Erhaltung der Objekte verpflichtet.
-2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in de-
+2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in
 
-nen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
+denen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
 Art. 10
 
 Berichterstattung
@@ -194,13 +199,14 @@ dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
 dieser Verordnung richten sich nach den Artikeln 17 und 19 der Verordnung vom
-16. Januar 19917 über den Natur- und Heimatschutz.
+16. Januar 19918 über den Natur- und Heimatschutz.
 
-5
 6
 7
+8
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Dez. 2003
 (AS 2003 4131).
 SR 451.1
@@ -208,7 +214,6 @@ SR 451.1
 3
 
 451.31
-
 Art. 12
 
 Natur- und Heimatschutz
@@ -223,7 +228,7 @@ Diese Verordnung tritt am 15. November 1992 in Kraft.
 
 Auenverordnung
 
-Anhang 18
+Anhang 19
 (Art. 1)
 
 Liste der Auengebiete von nationaler Bedeutung
@@ -231,28 +236,33 @@ Nr. Lokalität
 
 Gemeinde(n)
 
-AufRevision
-nahme
+Aufnahme
+
+Revision
 
 Kanton Zürich
 5 Eggrank–Thurspitz
-
-Andelfingen, Flaach, Kleinandel- 1992
-fingen, Marthalen9
-1992
 92 Still Rüss–Rickenbach
-Obfelden, Ottenbach10
-95 Ober Schachen–Rüssspitz Obfelden11
-1992
+95 Ober Schachen–Rüssspitz
 343 Freienstein–Tössegg
-Eglisau, Freienstein-Teufen,
-2003
-Rorbas
 344 Dättlikon–Freienstein
-Dättlikon, Embrach, Freienstein- 2003
-Teufen, Rorbas
 345 Oberglatt
+
+Andelfingen, Flaach, Kleinandelfingen, Marthalen10
+Obfelden, Ottenbach11
+Obfelden12
+Eglisau, Freienstein-Teufen,
+Rorbas
+Dättlikon, Embrach,
+Freienstein-Teufen, Rorbas
 Oberglatt, Rümlang
+
+1992
+1992
+1992
+2003
+
+2003
 2003
 
 2003
@@ -260,50 +270,58 @@ Oberglatt, Rümlang
 
 Kanton Bern
 44 Oberburger Schachen
-
-Burgdorf, Hasle bei Burgdorf,
-1992
-Heimiswil, Rüegsau
 46 Utzenstorfer Schachen
-Utzenstorf
-1992
 47 Altwässer der Aare und
-Büren an der Aare, Dotzigen,
-1992
 der Zihl
-Meienried, Meinisberg, Safnern,
-Scheuren, Schwadernau
-48 Alte Aare: Lyss–Dotzigen Büetigen, Busswil bei Büren,
-1992
-Dotzigen, Kappelen, Lyss,
-Schwadernau, Studen, Worben
-49 Alte Aare: Aarberg–Lyss Aarberg, Kappelen, Lyss
-1992
+48 Alte Aare: Lyss–Dotzigen
+
+49 Alte Aare: Aarberg–Lyss
 53 Niederried–Oltigenmatt
-Golaten, Mühleberg, Niederried 1992
-bei Kallnach, Radelfingen,
-Wileroltigen
 55 Senseauen
-Albligen, Guggisberg, Köniz,
-1992
-Neuenegg, Wahlern12
-58 Teuffengraben–Sackau
-Rüeggisberg, Rüschegg, Wahlern 1992
-59 Laupenau
-Ferenbalm, Laupen, Mühleberg 1992
-8
+
 9
 10
 11
 12
+13
+
+Burgdorf, Hasle bei Burgdorf, Heimiswil, Rüegsau
+Utzenstorf
+Büren an der Aare, Dotzigen,
+Meienried, Meinisberg,
+Safnern, Scheuren,
+Schwadernau
+Büetigen, Busswil bei Büren,
+Dotzigen, Kappelen, Lyss,
+Schwadernau, Studen,
+Worben
+Aarberg, Kappelen, Lyss
+Golaten, Mühleberg,
+Niederried bei Kallnach,
+Radelfingen, Wileroltigen
+Albligen, Guggisberg, Köniz,
+Neuenegg, Wahlern13
+
+1992
 
 2003
 
-2003
+1992
+1992
+
+1992
+
 2003
 
-Fassung gemäss Ziff. II der V vom 29. Okt. 2003, in Kraft seit 1. Dez. 2003
-(AS 2003 4131).
+1992
+1992
+
+2003
+
+1992
+
+Fassung gemäss Ziff. I Abs. 1 der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2551).
 Das Objekt liegt in den Gemeinden Buchberg, Rüdlingen SH/ Andelfingen, Flaach,
 Kleinandelfingen, Marthalen ZH.
 Das Objekt liegt in den Gemeinden Aristau, Jonen, Merenschwand, Oberlunkhofen,
@@ -311,7 +329,7 @@ Rottenschwil, Unterlunkhofen AG/Obfelden, Ottenbach ZH.
 Das Objekt liegt in den Gemeinden Merenschwand, Mühlau AG/Hünenberg ZG/
 Obfelden ZH.
 Das Objekt liegt in den Gemeinden Albligen, Guggisberg, Köniz, Neuenegg,
-Wahlern BE/ Alterswil, Heitenried, Plaffeien, St. Antoni, Ueberstorf, Zumholz FR.
+Wahlern BE/Alterswil, Heitenried, Plaffeien, St. Antoni, Ueberstorf, Zumholz FR.
 
 5
 
@@ -321,15 +339,18 @@ Nr. Lokalität
 
 Gemeinde(n)
 
-69 Belper Giessen
+58 Teuffengraben–Sackau
 
+Rüeggisberg, Rüschegg,
+Wahlern
+Ferenbalm, Laupen,
+Mühleberg
 Allmendingen, Belp, Bern,
 Kehrsatz, Köniz, Münsingen,
 Muri bei Bern, Rubigen
 Spiez
 Reutigen, Spiez, Wimmis
-Aeschi bei Spiez, Reichenbach
-im Kandertal, Wimmis
+Aeschi bei Spiez, Reichenbach im Kandertal, Wimmis
 Kandersteg
 Diemtigen, Erlenbach
 im Simmental, Wimmis
@@ -339,6 +360,8 @@ Därstetten, Erlenbach
 im Simmental
 Frutigen
 
+59 Laupenau
+69 Belper Giessen
 70 Chandergrien
 71 Augand
 72 Heustrich
@@ -368,13 +391,9 @@ Bim Stei–Oybedly
 324 Lochweid
 325 Gastere bei Selden
 326 Tschingel
-327 Ganzenlouwina
-1121 Kanderfirn
-1132 Rezligletscher
-1139 Geltengletscher
-13
 14
 15
+16
 
 6
 
@@ -386,35 +405,26 @@ Grindelwald
 Brienz
 Meiringen
 Innertkirchen
-Gampelen, Ins13
-Arch, Leuzigen14
+Gampelen, Ins14
+Arch, Leuzigen15
 Erlach, Twann
-Hagneck, Lüscherz, Täuffelen
+Hagneck, Lüscherz,
+Täuffelen
 Lauenen
-Guggisberg15
+Guggisberg16
 Guggisberg, Rüschegg
 Eggiwil, Schangnau
-Habkern, Oberried am Brienzersee
+Habkern, Oberried am
+Brienzersee
 Lenk
 Adelboden
 Adelboden
 Kandersteg
 Reichenbach im Kandertal
-Grindelwald
-Kandersteg
-Lenk
-Lauenen
 
-AufRevision
-nahme
+Aufnahme
 
-1992
-1992
-1992
-1992
-
-2003
-2003
+Revision
 
 1992
 1992
@@ -422,6 +432,16 @@ nahme
 1992
 1992
 1992
+
+2003
+2003
+
+1992
+1992
+1992
+1992
+1992
+1992
 1992
 1992
 1992
@@ -441,10 +461,6 @@ nahme
 2003
 2003
 2003
-2003
-2001
-2001
-2001
 
 Das Objekt liegt in den Gemeinden Gampelen, Ins BE/Marin-Epagnier NE.
 Das Objekt liegt in den Gemeinden Arch, Leuzigen BE/Bettlach, Selzach SO.
@@ -458,6 +474,10 @@ Auenverordnung
 
 Nr. Lokalität
 
+327 Ganzenlouwina
+1121 Kanderfirn
+1132 Rezligletscher
+1139 Geltengletscher
 1206 Gauligletscher
 1214 Diechtergletscher
 1216 Rosenlauigletscher
@@ -468,17 +488,24 @@ Nr. Lokalität
 
 Gemeinde(n)
 
-AufRevision
-nahme
+Aufnahme
 
+Grindelwald
+Kandersteg
+Lenk
+Lauenen
 Innertkirchen
 Guttannen
 Schattenhalb
 Guttannen
 Adelboden
-Kandersteg16
+Kandersteg17
 Reichenbach im Kandertal
 
+2003
+2001
+2001
+2001
 2001
 2001
 2001
@@ -501,7 +528,7 @@ Silenen
 Hospental, Realp
 Isenthal
 Spiringen, Unterschächen
-Attinghausen17
+Attinghausen18
 Wassen
 Gurtnellen
 Silenen
@@ -532,13 +559,7 @@ Göschenen
 2001
 2001
 
-Muotathal
-Einsiedeln, Rothenthurm18
-Lachen
-
-1992
-1992
-1992
+Revision
 
 Kanton Luzern
 98 Ämmenmatt
@@ -573,24 +594,17 @@ Kanton Uri
 1228 Kartigelfirn
 1229 Wallenburfirn
 
+17
+18
+
 2003
 2003
 2003
 
 2001
 
-Kanton Schwyz
-104 Tristel
-110 Biber im Ägeriried
-225 Aahorn
-
-16
-17
-18
-
 Das Objekt liegt in den Gemeinden Kandersteg BE/Leukerbad VS.
 Das Objekt liegt in den Gemeinden Engelberg OW/Attinghausen UR.
-Das Objekt liegt in den Gemeinden Einsiedeln, Rothenthurm SZ/Oberägeri ZG.
 
 7
 
@@ -602,21 +616,28 @@ Nr. Lokalität
 
 Gemeinde(n)
 
-AufRevision
-nahme
+Aufnahme
 
-Kanton Obwalden
-99 Schlierenrüti
-100 Städerried
-101 Laui
-102 Steinibach
-352 Alpenrösli–Herrenrüti
+Revision
+
+Kanton Schwyz
+104 Tristel
+110 Biber im Ägeriried
+225 Aahorn
+
+Muotathal
+Einsiedeln, Rothenthurm19
+Lachen
+
+1992
+1992
+1992
 
 Alpnach
 Alpnach
 Giswil
 Giswil, Sarnen
-Engelberg19
+Engelberg20
 
 1992
 1992
@@ -632,8 +653,38 @@ Linthal
 1992
 2001
 
+Hünenberg21
+Cham
+Oberägeri22
+
+1992
+1992
+1992
+
+Villeneuve23
+Alterswil, Heitenried,
+Plaffeien, St. Antoni,
+Ueberstorf, Zumholz24
+Hauterive, Marly
+Giffers, Marly,
+Pierrafortscha, Plasselb,
+St. Silvester, Tentlingen,
+Villarsel-sur-Marly
+
+1992
+1992
+
+Kanton Obwalden
+99 Schlierenrüti
+100 Städerried
+101 Laui
+102 Steinibach
+352 Alpenrösli–Herrenrüti
+
+2007
+
 Kanton Nidwalden
-keine Objekte
+Keine Objekte
 Kanton Glarus
 109 Hinter Klöntal
 216 Chrauchbach: Haris
@@ -643,15 +694,9 @@ Kanton Glarus
 2003
 
 Kanton Zug
-95 Ober Schachen–Rüssspitz Hünenberg20
+95 Ober Schachen–Rüssspitz
 97 Frauental
-Cham
 110 Biber im Ägeriried
-Oberägeri21
-
-1992
-1992
-1992
 
 2003
 
@@ -660,43 +705,22 @@ Kanton Freiburg
 55 Senseauen
 60 Bois du Dévin
 61 Ärgera: Plasselb–Marly
-62 La Sarine: Rossens–
-Fribourg
-
-64 Broc
 
 19
 20
 21
 22
 23
+24
 
 8
-
-Villeneuve22
-Alterswil, Heitenried, Plaffeien,
-St. Antoni, Ueberstorf, Zumholz23
-Hauterive, Marly
-Giffers, Marly, Pierrafortscha,
-Plasselb, St. Silvester, Tentlingen, Villarsel-sur-Marly
-Arconciel, CorpatauxMagnedens, Fribourg, Hauterive,
-Marly, Pierrafortscha, Pont-laVille, Rossens, Treyvaux,
-Villars-sur-Glâne
-Botterens, Broc, La Tour-deTrême, Morlon
-
-1992
-1992
 
 2001
 
 1992
 1992
-1992
 
-2003
-
-2003
-
+Das Objekt liegt in den Gemeinden Einsiedeln, Rothenthurm SZ/Oberägeri ZG.
 Das Objekt liegt in den Gemeinden Engelberg OW/Attinghausen UR.
 Das Objekt liegt in den Gemeinden Merenschwand, Mühlau AG/Hünenberg ZG/
 Obfelden ZH.
@@ -713,101 +737,94 @@ Nr. Lokalität
 
 Gemeinde(n)
 
+62 La Sarine: Rossens–Fribourg Arconciel, CorpatauxMagnedens, Fribourg,
+Hauterive, Marly,
+Pierrafortscha, Pont-la-Ville,
+Rossens, Treyvaux,
+Villars-sur-Glâne
+64 Broc
+Botterens, Broc, La Tourde-Trême, Morlon
 65 Les Auges d’Estavannens
-
 Enney, Estavannens,
 Grandvillard, Gruyères
+66 Les Auges de Neirivue
 Grandvillard, Haut-Intyamon,
 Villars-sous-Mont
-Cheyres24
-
-1992
-
-Châbles, Cheyres, Font
-
-1992
-
-Autavaux, Estavayer-le-Lac,
-Forel25
-Gletterens, Portalban26
-
-1992
-
-Delley27
-
-1992
-
-2001
-
-Autigny, Le Glèbe, Massonnens,
-Villaz-Saint-Pierre, Villorsonnens
-Bas-Vully, Galmiz, Muntelier
-Charmey
-Plaffeien
-Plaffeien28
-
-1992
-
-2003
-
-2003
-2003
-2003
-2003
-
-Luterbach, Zuchwil
-Bettlach, Selzach29
-
-1992
-1992
-
-Schleitheim
-Buchberg, Rüdlingen30
-Hemishofen, Ramsen
-
-1992
-1992
-2003
-
-66 Les Auges de Neirivue
 203 Les Grèves d’Yvonand–
+Cheyres25
 Cheyres
-204 Les Grèves de Cheyres–
-Font
-205 Les Grèves d’Estavayerle-Lac–Chevroux
+204 Les Grèves de Cheyres–Font Châbles, Cheyres, Font
+205 Les Grèves d’EstavayerAutavaux, Estavayer-le-Lac,
+le-Lac–Chevroux
+Forel26
 206 Les Grèves de Chevroux–
+Gletterens, Portalban27
 Portalban
 207 Les Grèves de Portalban–
+Delley28
 Cudrefin
 217 La Neirigue et la Glâne
+Autigny, Le Glèbe,
+Massonnens, Villaz-SaintPierre, Villorsonnens
 307 Le Chablais
+Bas-Vully, Galmiz,
+Muntelier
 310 Lac de Montsalvens
+Charmey
 313 Muscherensense
+Plaffeien
 314 Kalte Sense
+Plaffeien29
 
-AufRevision
-nahme
+Aufnahme
+
+Revision
+
+1992
+
+2003
+
+2003
+1992
+1992
+1992
+
+2001
 
 1992
 1992
-2001
 
 2001
 
-1992 2001/03
+1992
+1992
+
+2001/
+03/07
+2001
+
+1992
+
+2003
+
+2003
+2003
+2003
+2003
 
 Kanton Solothurn
 45 Emmenschachen
 221 Aare bei Altreu
+
+Luterbach, Zuchwil
+Bettlach, Selzach30
+
+1992
+1992
+
 Kanton Basel-Stadt
-keine Objekte
-Kanton Basel-Land
-keine Objekte
-Kanton Schaffhausen
-4 Seldenhalde
-5 Eggrank–Thurspitz
-342 Bibermüli
-24
+Keine Objekte
+
 25
 26
 27
@@ -815,15 +832,12 @@ Kanton Schaffhausen
 29
 30
 
-2003
-
 Das Objekt liegt in den Gemeinden Cheyres FR/, Yvonand VD.
 Das Objekt liegt in den Gemeinden Autavaux, Estavayer-le-Lac, Forel FR/Chevroux VD.
 Das Objekt liegt in den Gemeinden Gletterens, Portalban FR/Chevroux VD.
 Das Objekt liegt in den Gemeinden Delley FR/Chabrey, Cudrefin VD.
 Das Objekt liegt in den Gemeinden Guggisberg BE/Plaffeien FR.
 Das Objekt liegt in den Gemeinden Arch, Leuzigen BE/Bettlach, Selzach SO.
-Das Objekt liegt in den Gemeinden Buchberg, Rüdlingen SH/Andelfingen, Flaach, Kleinandelfingen, Marthalen ZH.
 
 9
 
@@ -835,19 +849,36 @@ Nr. Lokalität
 
 Gemeinde(n)
 
-Kanton
-Appenzell-Ausserrhoden
-371 Ampferenboden
-Urnäsch31
+Aufnahme
 
-AufRevision
-nahme
+Revision
+
+1992
+1992
+2003
 
 2003
 
-Kanton
-Appenzell-Innerrhoden
-keine Objekte
+Kanton Basel-Land
+Keine Objekte
+Kanton Schaffhausen
+4 Seldenhalde
+5 Eggrank–Thurspitz
+342 Bibermüli
+
+Schleitheim
+Buchberg, Rüdlingen31
+Hemishofen, Ramsen
+
+Kanton Appenzell-Ausserrhoden
+371 Ampferenboden
+
+Urnäsch32
+
+2003
+
+Kanton Appenzell-Innerrhoden
+Keine Objekte
 Kanton St. Gallen
 12 Ghöggerhütte
 14 Glatt nordwestlich Flawil
@@ -862,16 +893,18 @@ Lütisburg
 374 Rheinau/Cholau
 376 Sarelli–Rosenbergli
 
-Niederbüren32
-Flawil, Oberbüren, Oberuzwil
-Niederhelfenschwil, Oberbüren,
-Uzwil, Zuzwil
+Niederbüren33
+Flawil, Oberbüren,
+Oberuzwil
+Niederhelfenschwil,
+Oberbüren, Uzwil, Zuzwil
 Uzwil, Wil, Zuzwil
-Bütschwil, Ganterschwil, Lütisburg, Mogelsberg
+Bütschwil, Ganterschwil,
+Lütisburg, Mogelsberg
 Thal
-Goldach, Mörschwil, St. Gallen,
-Untereggen
-Krummenau33
+Goldach, Mörschwil,
+St. Gallen, Untereggen
+Krummenau34
 Flums
 Sevelen, Wartau
 Bad Ragaz
@@ -879,50 +912,6 @@ Bad Ragaz
 1992
 1992
 1992
-
-Bonaduz, Domat/Ems, Rhäzüns,
-Rothenbrunnen
-Fürstenau, Scharans, Sils im
-Domleschg, Thusis
-Castrisch, Sagogn, Schluein
-Ilanz, Rueun, Schnaus
-Sumvitg, Trun
-Disentis/Mustér, Sumvitg
-Disentis/Mustér
-Tujetsch
-Breil/Brigels, Rueun, Waltensburg/Vuorz
-San Vittore34
-Roveredo, San Vittore
-
-1992
-
-2003
-
-1992
-
-2003
-
-1992
-1992
-1992
-1992
-1992
-1992
-1992
-
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-
-1992
-1992
-
-2003
-
 1992
 1992
 
@@ -940,13 +929,6 @@ Kanton Graubünden
 28 Cumparduns
 29 Cauma
 30 Plaun da Foppas
-31 Cahuons
-32 Disla–Pardomat
-33 Fontanivas–Sonduritg
-34 Gravas
-35 Ogna da Pardiala
-157 Isola
-158 Ai Fornas
 31
 32
 33
@@ -954,10 +936,32 @@ Kanton Graubünden
 
 10
 
+Bonaduz, Domat/Ems,
+Rhäzüns, Rothenbrunnen
+Fürstenau, Scharans, Sils
+im Domleschg, Thusis
+Castrisch, Sagogn, Schluein
+Ilanz, Rueun, Schnaus
+
+1992
+
+2003
+
+1992
+
+2003
+
+1992
+1992
+
+2003
+2003
+
+Das Objekt liegt in den Gemeinden Buchberg, Rüdlingen SH/Andelfingen, Flaach,
+Kleinandelfingen, Marthalen ZH.
 Das Objekt liegt in den Gemeinden Urnäsch AR/Krummenau SG.
 Das Objekt liegt in den Gemeinden Niederbüren SG/Bischofszell TG.
 Das Objekt liegt in den Gemeinden Urnäsch AR/Krummenau SG.
-Das Objekt liegt in den Gemeinden San Vittore GR/Lumino TI.
 
 451.31
 
@@ -967,6 +971,22 @@ Nr. Lokalität
 
 Gemeinde(n)
 
+31 Cahuons
+32 Disla–Pardomat
+33 Fontanivas–Sonduritg
+34 Gravas
+35 Ogna da Pardiala
+
+Sumvitg, Trun
+Disentis/Mustér, Sumvitg
+Disentis/Mustér
+Tujetsch
+Breil/Brigels, Rueun,
+Waltensburg/Vuorz
+157 Isola
+San Vittore35
+158 Ai Fornas
+Roveredo, San Vittore
 160 Pascoletto
 Grono, Leggia
 161 Rosera
@@ -991,12 +1011,11 @@ Susch
 Susch
 188 San Batrumieu
 Madulain, Zuoz
-190 Isla Glischa–Arvins–
-Bever, La Punt-Chamues-ch,
-Seglias
+190 Isla Glischa–Arvins–Seglias Bever, La Punt-Chamues-ch,
 Samedan
 194 Flaz
-Celerina/Schlarigna, Samedan
+Celerina/Schlarigna,
+Samedan
 195 II Rom Valchava-Graveras Müstair, Santa Maria
 (Müstair)
 Val Müstair, Valchava
@@ -1021,7 +1040,8 @@ Bondo
 1046 Vadrec del Forno
 Stampa
 1057 Tambogletscher
-Medels im Rheinwald, Splügen
+Medels im Rheinwald,
+Splügen
 1061 Paradiesgletscher
 Hinterrhein
 1063 Canal Gletscher
@@ -1034,31 +1054,23 @@ Stampa
 Samedan
 1238 Vadret da Morteratsch
 Pontresina
-1246 Glatscher da Plattas
-Medel (Lucmagn)
-1247 Glatscher da Lavaz
-Medel (Lucmagn)
-1252 Vadret da Porchabella
-Bergün/Bravuogn, S-chanf
-1254 Vadret da Palü
-Poschiavo
-1258 Vadret da Fenga «Süd»
-Ramosch, Sent
-1262 Glatschiu dil Segnas
-Flims
-1301 Val Frisal
-Breil/Brigels
-1310 Rabiusa Engi
-Safien
-1315 Pradatsch, Val Plavna
-Tarasp
-1316 Plaun Segnas Sut
-Flims
-1320 Plaun la Greina
-Vrin
+35
 
-AufRevision
-nahme
+Aufnahme
+
+Revision
+
+1992
+1992
+1992
+1992
+1992
+
+2003
+2003
+2003
+2003
+2003
 
 1992
 1992
@@ -1073,7 +1085,10 @@ nahme
 1992
 1992
 1992
+1992
+1992
 
+2003
 2003
 2003
 2003
@@ -1103,19 +1118,9 @@ nahme
 2001
 2001
 2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-1992
 
-2001
+Das Objekt liegt in den Gemeinden San Vittore GR/Lumino TI.
+
 11
 
 451.31
@@ -1124,6 +1129,17 @@ Natur- und Heimatschutz
 
 Nr. Lokalität
 
+1246 Glatscher da Plattas
+1247 Glatscher da Lavaz
+1252 Vadret da Porchabella
+1254 Vadret da Palü
+1258 Vadret da Fenga «Süd»
+1262 Glatschiu dil Segnas
+1301 Val Frisal
+1310 Rabiusa Engi
+1315 Pradatsch, Val Plavna
+1316 Plaun Segnas Sut
+1320 Plaun la Greina
 1323 Lampertschalp
 1342 Bergalga
 1347 Ragn d’Err
@@ -1133,9 +1149,17 @@ Nr. Lokalität
 
 Gemeinde(n)
 
-AufRevision
-nahme
-
+Medel (Lucmagn)
+Medel (Lucmagn)
+Bergün/Bravuogn, S-chanf
+Poschiavo
+Ramosch, Sent
+Flims
+Breil/Brigels
+Safien
+Tarasp
+Flims
+Vrin
 Vals
 Avers
 Tinizong-Rona
@@ -1143,6 +1167,21 @@ Sils im Engadin/Segl
 Stampa
 Medel (Lucmagn)
 
+Aufnahme
+
+Revision
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+1992
 2001
 2001
 2001
@@ -1150,63 +1189,145 @@ Medel (Lucmagn)
 2001
 2001
 
-Möhlin
-Koblenz, Rietheim
-
-1992
-1992
+2001
 
 Kanton Aargau
 2 Haumättli
-3 Koblenzer Rhein und
-Laufen
-36 Auenreste Klingnauer
-Stausee
-37 Wasserschloss
-Brugg–Stilli
-40 Umiker Schachen–
-Stierenhölzli
-51 Reussinsel Risi
-87 Rüsshalden
-88 Tote Reuss–Alte Reuss
-
-Böttstein, Klingnau, Koblenz,
-1992
+Möhlin
+3 Koblenzer Rhein und Laufen Koblenz, Rietheim
+36 Auenreste Klingnauer Stausee Böttstein, Klingnau, Koblenz,
 Leuggern
-Brugg, Gebenstorf, Stilli, Unter- 1992
-siggenthal, Windisch
-Brugg, Schinznach-Bad, Schinz- 1992
-nach-Dorf, Umiken, Villnachern
+37 Wasserschloss
+Brugg, Gebenstorf, Stilli,
+Brugg–Stilli
+Untersiggenthal, Windisch
+40 Umiker Schachen–
+Brugg, Schinznach-Bad,
+Stierenhölzli
+Schinznach-Dorf, Umiken,
+Villnachern
+51 Reussinsel Risi
 Mellingen, Stetten, Tägerig
-1992
+87 Rüsshalden
 Mellingen, Wohlenschwil
-1992
-Bremgarten, Eggenwil, Fisch1992
-bach-Göslikon, Künten
+88 Tote Reuss–Alte Reuss
+Bremgarten, Eggenwil,
+Fischbach-Göslikon, Künten
 91 Rottenschwiler Moos
-Hermetschwil-Staffeln, Rot1992
-tenschwil, Unterlunkhofen
+Hermetschwil-Staffeln,
+Rottenschwil,
+Unterlunkhofen
 92 Still Rüss–Rickenbach
-Aristau, Jonen, Merenschwand, 1992
-Oberlunkhofen, Rottenschwil,
-Unterlunkhofen35
-95 Ober Schachen–Rüssspitz Merenschwand, Mühlau36
+Aristau, Jonen, Merenschwand, Oberlunkhofen,
+Rottenschwil,
+Unterlunkhofen36
+95 Ober Schachen–Rüssspitz
+Merenschwand, Mühlau37
+
+36
+37
+
+12
+
 1992
-220 Rossgarten
-Leibstadt, Schwaderloch
 1992
-337 Möriken–Wildegg
-Möriken-Wildegg, Othmarsingen 2003
+1992
 
 2003
+
+1992
 
 2001
 
-2003
-2003
+1992
+1992
+1992
+1992
 
 2003
 2003
+
+1992
+1992
+
+2003
+
+1992
+
+2003
+
+Das Objekt liegt in den Gemeinden Aristau, Jonen, Merenschwand, Oberlunkhofen,
+Rottenschwil, Unterlunkhofen AG/Obfelden, Ottenbach ZH.
+Das Objekt liegt in den Gemeinden Merenschwand, Mühlau AG/Hünenberg ZG/
+Obfelden ZH.
+
+451.31
+
+Auenverordnung
+
+Nr. Lokalität
+
+220 Rossgarten
+337 Möriken–Wildegg
+
+Gemeinde(n)
+
+Aufnahme
+
+Revision
+
+Leibstadt, Schwaderloch
+Möriken-Wildegg,
+Othmarsingen
+
+1992
+2003
+
+Neunforn
+Frauenfeld, Uesslingen-Buch,
+Warth-Weiningen
+Frauenfeld,
+Warth-Weiningen
+Felben-Wellhausen,
+Hüttlingen, Pfyn
+Bischofszell
+Bischofszell38
+
+1992 2003
+1992 2003/07
+
+Bedretto
+Bedretto
+Airolo
+Airolo
+Biasca, Malvaglia, Semione
+Aquila, Castro, Corzoneso,
+Dongio, Largario, Leontica,
+Lottigna, Ludiano, Olivone,
+Ponto Valentino, Prugiasco,
+Torre
+Olivone
+Lumino
+Lumino39
+Gudo, Sementina
+Cadenazzo, Cugnasco, Gudo,
+Locarno
+Gordola, Locarno, Magadino
+Aurigeno, Gordevio, Maggia,
+Moghegno
+Bignasco, Cevio, Coglio,
+Giumaglio, Lodano, Maggia,
+Moghegno, Someo
+Broglio, Peccia, PratoSornico
+Bignasco, Cavergno
+Ascona, Locarno
+
+1992
+1992
+1992
+1992
+1992
+1992
 
 Kanton Thurgau
 6 Schäffäuli
@@ -1215,25 +1336,13 @@ Kanton Thurgau
 9 Wyden bei Pfyn
 11 Unteres Ghögg
 12 Ghöggerhütte
-35
-36
-37
 
-12
-
-Neunforn
-Frauenfeld, Uesslingen-Buch,
-Warth-Weiningen
-Frauenfeld, Warth-Weiningen
-Felben-Wellhausen, Hüttlingen,
-Pfyn
-Bischofszell
-Bischofszell37
-
-1992
 1992
 
 2003
+
+1992
+
 2003
 
 1992
@@ -1241,29 +1350,6 @@ Bischofszell37
 
 2003
 2003
-
-1992
-1992
-
-2003
-2003
-
-Das Objekt liegt in den Gemeinden Aristau, Jonen, Merenschwand, Oberlunkhofen,
-Rottenschwil, Unterlunkhofen AG/Obfelden, Ottenbach ZH.
-Das Objekt liegt in den Gemeinden Merenschwand, Mühlau AG/Hünenberg ZG/
-Obfelden ZH.
-Das Objekt liegt in den Gemeinden Niederbüren SG/Bischofszell TG.
-
-451.31
-
-Auenverordnung
-
-Nr. Lokalität
-
-Gemeinde(n)
-
-AufRevision
-nahme
 
 Kanton Tessin
 146 Bosco dei Valloni
@@ -1284,6 +1370,40 @@ Kanton Tessin
 172 Somprei–Lovalt
 227 Sonlèrt–Sabbione
 228 Foce della Maggia
+38
+39
+
+2003
+
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+
+2003
+
+1992
+1992
+
+2003
+
+1992
+1992
+
+Das Objekt liegt in den Gemeinden Niederbüren SG/Bischofszell TG.
+Das Objekt liegt in den Gemeinden San Vittore GR/Lumino TI.
+
+13
+
+451.31
+
+Natur- und Heimatschutz
+
+Nr. Lokalität
+
 229 Madonna del Piano
 357 Ghirone
 358 Chiggiogna–Lavorgo
@@ -1298,33 +1418,13 @@ Kanton Tessin
 367 Caslano
 1079 Ghiacciaio del
 Basòdino W
-38
 
-Bedretto
-Bedretto
-Airolo
-Airolo
-Biasca, Malvaglia, Semione
-Aquila, Castro, Corzoneso,
-Dongio, Largario, Leontica,
-Lottigna, Ludiano, Olivone,
-Ponto Valentino, Prugiasco,
-Torre
-Olivone
-Lumino
-Lumino38
-Gudo, Sementina
-Cadenazzo, Cugnasco, Gudo,
-Locarno
-Gordola, Locarno, Magadino
-Aurigeno, Gordevio, Maggia,
-Moghegno
-Bignasco, Cevio, Coglio,
-Giumaglio, Lodano, Maggia,
-Moghegno, Someo
-Broglio, Peccia, Prato-Sornico
-Bignasco, Cavergno
-Ascona, Locarno
+Gemeinde(n)
+
+Aufnahme
+
+Revision
+
 Croglio, Monteggio
 Ghirone
 Chiggiogna, Chironico
@@ -1333,8 +1433,8 @@ Malvaglia
 Malvaglia
 Bignasco, Cavergno
 Campo (Vallemaggia)
-Brione (Verzasca), Frasco, Gerra
-(Verzasca), Sonogno
+Brione (Verzasca), Frasco,
+Gerra (Verzasca), Sonogno
 Cresciano
 Aranno, Breno, Fescoggia,
 Miglieglia
@@ -1342,29 +1442,6 @@ Caslano, Magliaso
 Bignasco
 
 1992
-1992
-1992
-1992
-1992
-1992
-
-2003
-
-1992
-1992
-1992
-1992
-1992
-1992
-1992
-
-2003
-
-1992
-1992
-1992
-1992
-1992
 2003
 2003
 2003
@@ -1374,44 +1451,11 @@ Bignasco
 2003
 2003
 
-2003
-
-2003
-2003
 2003
 2001
 
-Das Objekt liegt in den Gemeinden San Vittore GR/Lumino TI.
-
-13
-
-451.31
-
-Natur- und Heimatschutz
-
-Nr. Lokalität
-
-Gemeinde(n)
-
-AufRevision
-nahme
-
-Kanton Waadt
-50 Sagnes de la Burtignière
-52 Les Iles de Villeneuve
-68 La Sarine près Châteaud’Oex
-118 Grand Bataillard
-
-39
-40
-41
-42
-43
-
-14
-
 Le Chenit
-Granges-près-Marnand39
+Granges-près-Marnand40
 Château-d’Oex
 
 1992
@@ -1423,89 +1467,91 @@ Château-d’Oex
 2001
 
 Chavannes-de-Bogis,
-1992
-Chavannes-des-Bois, Commugny
-119 Embouchure de l’Aubonne Allaman, Buchillon
-1992
-120 Les Iles de Bussigny
-Aclens, Bremblens, Bussigny1992
-près-Lausanne, Echandens
-121 La Roujarde
-Gollion, Penthaz, Vufflens-la1992
-Ville
-122 Bois de Vaux
+Chavannes-des-Bois,
+Commugny
+Allaman, Buchillon
+Aclens, Bremblens,
+Bussigny-près-Lausanne,
+Echandens
+Gollion, Penthaz, Vufflensla-Ville
 Lussery-Villars, Penthalaz
-1992
-123 Les Grangettes
 Noville
-1992
-124 Iles des Clous
 Yvorne
-1992
-198 Les Grèves de Concise
 Concise
+Bonvillars, Grandson,
+Onnens
+Grandson, Montagny-prèsYverdon, Yverdon-les-Bains
+Cheseaux-Noréaz, Yverdonles-Bains, Yvonand
+Yvonand41
+
 1992
-200 Les Grèves de Grandson– Bonvillars, Grandson, Onnens
+
+2001
+
 1992
-Bonvillars–Onnens
-201 Les Grèves d’Yverdon–
-Grandson, Montagny-près1992
-Les Tuileries
-Yverdon, Yverdon-les-Bains
-202 Les Grèves d’Yverdon–
-Cheseaux-Noréaz, Yverdon-les- 1992
-Yvonand
-Bains, Yvonand
-203 Les Grèves d’Yvonand–
-Yvonand40
 1992
-Cheyres
-205 Les Grèves d’Estavayer-le- Chevroux41
+
+2001
+2001
+
 1992
-Lac–Chevroux
-206 Les Grèves de Chevroux– Chevroux42
+
+2001
+
 1992
-Portalban
-207 Les Grèves de Portalban– Chabrey, Cudrefin43
 1992
-Cudrefin
-208 Les Grèves du Chablais de Cudrefin
 1992
-Cudrefin
-211 Les Monod
-Apples, Ballens, Mollens,
 1992
-Montricher, Pampigny
-226 La Torneresse à l’Etivaz
-Château-d’Oex
 1992
-301 Les Iles de Bogis
-Bogis-Bossey, Chavannes-de2003
-Bogis
 
 2001
 2001
 2001
 2001
+
+1992
+
 2001
+
+1992
+
 2001
+
+1992
+
 2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
+
+2003
+2003
+
+Kanton Waadt
+50 Sagnes de la Burtignière
+52 Les Iles de Villeneuve
+68 La Sarine près
+Château-d’Oex
+118 Grand Bataillard
+119 Embouchure de l’Aubonne
+120 Les Iles de Bussigny
+121 La Roujarde
+122 Bois de Vaux
+123 Les Grangettes
+124 Iles des Clous
+198 Les Grèves de Concise
+200 Les Grèves de Grandson–
+Bonvillars–Onnens
+201 Les Grèves d’Yverdon–
+Les Tuileries
+202 Les Grèves d’Yverdon–
+Yvonand
+203 Les Grèves d’Yvonand–
+Cheyres
+40
+41
+
+14
 
 Das Objekt liegt in den Gemeinden Villeneuve FR/Granges-près-Marnand VD.
 Das Objekt liegt in den Gemeinden Cheyres FR/Yvonand VD.
-Das Objekt liegt in den Gemeinden Autavaux, Estavayer-le-Lac, Forel FR/Chevroux VD.
-Das Objekt liegt in den Gemeinden Gletterens, Portalban FR/Chevroux VD.
-Das Objekt liegt in den Gemeinden Delley FR/Chabrey, Cudrefin VD.
 
 451.31
 
@@ -1513,123 +1559,163 @@ Auenverordnung
 
 Nr. Lokalität
 
+205 Les Grèves d’Estavayerle-Lac–Chevroux
+206 Les Grèves de Chevroux–
+Portalban
+207 Les Grèves de Portalban–
+Cudrefin
+208 Les Grèves du Chablais
+de Cudrefin
+211 Les Monod
+226 La Torneresse à l’Etivaz
+301 Les Iles de Bogis
 303 Solalex
 304 Embouchure de la Broye
 305 Embouchure du Chandon
 
 Gemeinde(n)
 
-AufRevision
-nahme
+Aufnahme
 
+Revision
+
+Chevroux42
+
+1992
+
+2001
+
+Chevroux43
+
+1992
+
+2001
+
+Chabrey, Cudrefin44
+
+1992
+
+2001
+
+Cudrefin
+
+1992
+
+2001
+
+Apples, Ballens, Mollens,
+Montricher, Pampigny
+Château-d’Oex
+Bogis-Bossey, Chavannesde-Bogis
 Bex
 Bellerive
 Avenches, Faoug
 
+1992
+
+2001
+
+1992
+2003
+
+2001
+
 2003
 2003
 2003
-
-Trient
-Evolène
-Evolène
-Evolène
-
-1992
-1992
-1992
-1992
-
-Evolène
-Evolène
-Conthey
-Leuk, Salgesch, Sierre, Varen
-Blatten, Wiler (Lötschen)
-Blatten
-Brig-Glis, Ried-Brig
-Filet, Mörel
-Grafschaft
-Gluringen, Reckingen
-Oberwald
-Ayer
-Saas Almagell
-Blatten
-
-1992
-1992
-1992
-1992
-1992
-1992
-1992
-1992
-1992
-1992
-1992
-2001
-2001
-1992
-
-Baltschieder
-
-2001
-
-Leukerbad
-Zermatt
-Randa, Täsch
-Saas Fee
-St. Niklaus
-Bourg-Saint-Pierre
-Bagnes
-Bagnes
-Bagnes
-Bagnes
-Hérémence
-Nendaz
-Oberwald
-Leukerbad44
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-1992
-2001
-2001
-2001
-2001
-1992
-2001
 
 Kanton Wallis
 125 Source du Trient
+Trient
 127 Lotrey
+Evolène
 128 Pramousse–Satarma
-129 La Borgne en amont
-d’Arolla
+Evolène
+129 La Borgne en amont d’Arolla Evolène
 130 Salay
+Evolène
 131 Ferpècle
+Evolène
 132 Derborence
+Conthey
 133 Pfynwald
+Leuk, Salgesch, Sierre, Varen
 134 Tännmattu
+Blatten, Wiler (Lötschen)
 135 Chiemadmatte
+Blatten
 138 Grund
+Brig-Glis, Ried-Brig
 139 Bilderne
+Filet, Mörel
 140 Zeiterbode
+Grafschaft
 141 Matte
+Gluringen, Reckingen
 142 Sand
+Oberwald
 1038 Glacier de Zinal
+Ayer
 1085 Ofental Gletscher
-1115 Langgletscher/Jegigletscher
-1118 Üssre Baltschiedergletscher
+Saas Almagell
+1115 Langgletscher/Jegigletscher Blatten
+1118 Üssre Baltschiedergletscher Baltschieder
 1129 Wildstrubelgletscher
+Leukerbad
 1147 Triftgletscher VS
+Zermatt
 1148 Hohlichtgletscher
+Randa, Täsch
 1154 Feegletscher N
+Saas Fee
 1160 Abberggletscher
+St. Niklaus
+42
+43
+44
+
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+1992
+2001
+2001
+1992
+2001
+2001
+2001
+2001
+2001
+2001
+
+2003
+
+2003
+2001
+
+Das Objekt liegt in den Gemeinden Autavaux, Estavayer-le-Lac, Forel FR/Chevroux VD.
+Das Objekt liegt in den Gemeinden Gletterens, Portalban FR/Chevroux VD.
+Das Objekt liegt in den Gemeinden Delley FR/Chabrey, Cudrefin VD.
+
+15
+
+451.31
+
+Natur- und Heimatschutz
+
+Nr. Lokalität
+
 1161 Glacier de Valsorey
 1163 Glacier d’Otemma
 1165 Glacier du Brenay
@@ -1640,36 +1726,31 @@ d’Arolla
 1215 Rhonegletscher
 1354 Spittelmatte
 
-44
-
-2003
-
-2003
-2001
-
-2001
-
-2001
-
-Das Objekt liegt in den Gemeinden Kandersteg BE/Leukerbad VS.
-
-15
-
-451.31
-
-Natur- und Heimatschutz
-
-Nr. Lokalität
-
 Gemeinde(n)
 
-AufRevision
-nahme
+Aufnahme
 
-Kanton Neuenburg
-209 Seewald–Fanel
+Bourg-Saint-Pierre
+Bagnes
+Bagnes
+Bagnes
+Bagnes
+Hérémence
+Nendaz
+Oberwald
+Leukerbad45
 
-Marin-Epagnier45
+2001
+2001
+1992
+2001
+2001
+2001
+2001
+1992
+2001
+
+Marin-Epagnier46
 
 1992
 
@@ -1687,10 +1768,14 @@ Chancy
 
 Epiquerez
 Montmelon, Saint-Ursanne
+Les Pommerats, Soubey
 
 1992
 1992
+2007
 
+Kanton Neuenburg
+209 Seewald–Fanel
 Kanton Genf
 112 Vallon de la Laire
 113 Vallon de l’Allondon
@@ -1700,27 +1785,36 @@ Kanton Genf
 Kanton Jura
 144 La Réchesse
 145 La Lomenne
+399 Clairbief
 
 45
+46
 
 16
 
+Das Objekt liegt in den Gemeinden Kandersteg BE/Leukerbad VS.
 Das Objekt liegt in den Gemeinden Gampelen, Ins BE/Marin-Epagnier NE.
+
+Revision
+
+2001
+
+2001
 
 451.31
 
 Auenverordnung
 
-Anhang 246
+Anhang 247
 (Art. 2)
 
 Umschreibung der Auengebiete von nationaler Bedeutung
 
-46
+47
 
-Der Text dieses Anhangs wird in der AS nicht veröffentlicht (AS 2003 4131). Nach Art. 2
-Abs. 2 kann er jederzeit bei der Bundeskanzlei, dem Bundesamt für Umwelt, Wald und
-Landschaft und den Kantonen eingesehen werden.
+Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht
+(siehe AS 2003 4131, 2007 2551). Nach Art. 2 Abs. 2 kann er jederzeit beim Bundesamt
+für Umwelt und bei den Kantonen eingesehen werden.
 
 17
 
