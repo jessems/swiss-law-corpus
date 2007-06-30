@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.4.1"
 title: "Gesetz über die Staatsanwaltschaft"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21394/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/21395/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4884"
 format: "pdf"
 ---
@@ -46,9 +46,11 @@ Staatsanwaltschaft – G
 122.4.1
 
 Art. 4
-Sie werden vom Staatsrate beeidigt und stehen unter seiner Aufsicht oder
-derjenigen des Kantonsgerichtes, je nach den Amtsverrichtungen, die sie
-jeweilen ausüben.
+1 Die Staatsanwaltschaft untersteht der Aufsicht des Justizrats; die
+Einzelheiten werden in der Spezialgesetzgebung geregelt.
+2 Sie unterbreitet dem Justizrat alljährlich einen Tätigkeitsbericht und
+erteilt ihm alle Auskünfte, die ihm zur Wahrnehmung seiner Aufgaben
+dienlich sein können.
 Art. 5
 Der Substitut übt die Verrichtungen der Staatsanwaltschaft unter der
 Leitung des General-Prokurators aus.
@@ -77,13 +79,16 @@ Art. 9
 1 Der General-Prokurator darf sich nicht über vier Tage entfernen, ohne
 vorher den Präsidenten des Kantonsgerichts hievon in Kenntnis gesetzt zu
 haben.
-2 Für jede Abwesenheit von über acht Tagen wird die Erlaubnis des
-Kantonsgerichts erheischt.
 2
 
 Staatsanwaltschaft – G
 
 122.4.1
+
+2
+
+Für jede Abwesenheit von über acht Tagen wird die Erlaubnis des
+Kantonsgerichts erheischt.
 
 Art. 10
 Der Substitut darf für seine eigenen Geschäfte nicht ohne die Einwilligung
@@ -114,7 +119,6 @@ Staatsrat kann indessen einen andern Verteidiger wählen, aber in diesem
 Falle hat der General-Prokurator nichtsdestoweniger die Pflicht, seine
 Meinung über die Frage abzugeben, wenn er von der Direktion, welche es
 betrifft, dazu aufgefordert wird.
-
 3
 
 Staatsanwaltschaft – G
@@ -134,25 +138,8 @@ Erhält sie auf amtlichem Wege Kenntnis, dass die Interessen eines
 Minderjährigen, einer verheirateten Frau oder eines Interdizierten entweder
 gar nicht oder schlecht gewahrt werden, so handelt sie zu ihren Gunsten
 und sorgt dafür, dass ihre Rechte geschützt werden.
-Art. 20
-Am Ende eines jeden Jahres und im Laufe desselben, so oft es notwendig
-ist oder verlangt wird, stattet die Staatsanwaltschaft dem Staatsrat Bericht
-ab über alle Zivil-, Fiskal- und andere ihr anvertrauten Geschäfte. Sie
-bezeichnet ihm zu gleicher Zeit die Mängel, die ihr durch die Erfahrung in
-der Gesetzgebung bemerkbar geworden sind, sowie die Verbesserungen,
-die in derselben zu machen wären. Sie stellt ferners die Art und Weise dar,
-mit welcher, so weit ihr solches bekannt ist, die Gerichtschreiber, die
-Weibel und die öffentlichen Beamten im Allgemeinen ihre Pflichten
-erfüllen.
-Art. 21
-Die Staatsanwaltschaft gibt ebenso dem Kantonsgericht jährlich einen
-Rechenschaftsbericht über den Gang der Strafsachen ab. Sie führt über
-diese ein genaues Verzeichnis, welches am Schlusse jeden Jahres durch
-eine Delegation, bestehend aus dem zuständigen Direktionsvorsteher 1) und
-aus einem Mitglied des Kantonsgerichts, untersucht wird, welche sich
-zugleich auch von der guten Haltung ihres Bureaus vergewissern.
-1) Heute: Vorsteher der Sicherheits- und Justizdirektion.
-
+Art. 20 und 21
+…
 Art. 22
 Abgesehen von diesen hier angeführten allgemeinen Pflichten, erfüllt die
 Staatsanwaltschaft
@@ -163,12 +150,6 @@ alle
 die
 besondern
 Amtsverrichtungen, zu welchen sie durch besondere Gesetze befugt ist.
-4
-
-Staatsanwaltschaft – G
-
-122.4.1
-
 DRITTES KAPITEL
 Besoldung der Staatsanwaltschaft
 Art. 23
@@ -179,9 +160,19 @@ Art. 24
 1 In Straf- und in Fiskalsachen erhält die vor den Gerichtsbehörden
 funktionierende Staatsanwaltschaft eine Entschädigung von 10 Franken für
 jeden Sitzungstag.
-2 Muss sich dieselbe von der Hauptstadt entfernen, so hat sie auf die
+
+4
+
+Staatsanwaltschaft – G
+
+122.4.1
+
+2
+
+Muss sich dieselbe von der Hauptstadt entfernen, so hat sie auf die
 Reiseentschädigungen Anspruch, welche durch die in Kraft bestehenden
 Tarife festgesetzt sind.
+
 Art. 25
 Wenn die Staatsanwaltschaft in Zivilsachen die Rechte des Staates vor den
 Gerichten zu verteidigen berufen ist, so erhält sie, wenn der Staat den
@@ -201,13 +192,6 @@ Organisation der Staatsanwaltschaft;
 3. das Dekret vom 4. Juni 1844 bezüglich des General-Prokurators;
 4. der Artikel 4 des Beschlusses vom 16. Juni 1848 bezüglich der
 Besoldung des General-Prokurators.
-
-5
-
-Staatsanwaltschaft – G
-
-122.4.1
-
 1) Datum des Inkrafttretens: 1. Januar 1874 (StRB 29. 11. 1873).
 
-6
+5
