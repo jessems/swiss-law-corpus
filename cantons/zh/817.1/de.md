@@ -1,223 +1,133 @@
 ---
 jurisdiction: "ZH"
 number: "817.1"
-title: "Verordnung zum eidgenössischen Lebensmittelgesetz"
+title: "Einführungsverordnung zum eidgenössischen Lebensmittelgesetz"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/130223/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/130226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23153"
 format: "pdf"
 ---
 
-Verordnung zum eidgenössischen Lebensmittelgesetz
+Einführungsverordnung zum eidgenössischen Lebensmittelgesetz
 
 817.1
 
-Verordnung
+Einführungsverordnung
 zum eidgenössischen Lebensmittelgesetz
-(vom 28. Juni 1995)1
-I. Organisatorische Bestimmungen
-§ 1. Die dem Kanton durch die Bundesgesetzgebung über die Grundsatz
-Lebensmittel und Gebrauchsgegenstände3 zugewiesenen Vollzugsaufgaben werden von den Direktionen je in ihrem Zuständigkeitsbereich
-wahrgenommen.
-§ 2. 1 Es gelten insbesondere folgende Zuständigkeiten:
-Gesundheitsund
-1. Gesundheitsdirektion
-Baudirektion10
-a. Kontrolle der Lebensmittel, sobald sie für den Konsum geeignet
-und bestimmt oder in einen Nahrungsmittelfertigungsprozess
-einbezogen sind, bei Fleisch ab der Schlachtanlage oder ab angegliederten Kühlräumen (unter Vorbehalt von Ziff. 2 lit. d–f),
-b. Kontrolle des Trink- und Badewassers,
-c. Kontrolle von Tabak ab Einbezug in einen Fertigungsprozess zu
-Raucher-, Schnupf-, Lutsch- und Kauzwecken,
-d. Kontrolle der Gebrauchsgegenstände,
-e.6 Kontrolle der Tiere und deren Haltung, soweit sie zur Herstellung von Lebensmitteln bestimmt sind,
-f.6 Kontrolle der Schlachtung und Beurteilung der Schlachttierkörper,
-g.6 Kontrolle des Fleisches und der Fleischerzeugnisse in Schlachtanlagen und diesen angegliederten Zerlege- und Verarbeitungsbetrieben,
-6
-h. Kontrolle von kleingewerblichen Metzgereibetrieben ohne Verkaufslokal mit Direktvermarktung an Privatkundschaft und
-Kollektivbetriebe,
-i.6 Kontrolle der für die Ausfuhr anerkannten Zerlege-, Verarbeitungs-, Kühl- und Lagerbetriebe im Bereich Fleisch und
-Fleischerzeugnisse,
-j.8 Kontrolle der Deklaration gemäss Landwirtschaftlicher Deklarationsverordnung vom 3. November 19994.
-2.7 Baudirektion10
-2 Kontrolle der Pflanzen, bis sie zum Konsum geeignet und bestimmt
-sind.
-7
-
-1. 10. 06 - 54
+(vom 2. Mai 2007)1
+Der Regierungsrat beschliesst:
+§ 1. 1 Soweit der Vollzug der Bundesgesetzgebung über Lebens- Zuständigkeit
+mittel und Gebrauchsgegenstände dem Kanton übertragen ist, sind
+dafür zuständig:
+a. das Veterinäramt in folgenden Bereichen:
+1. Tierproduktion und Primärproduktion von tierischen Lebensmitteln,
+2. Schlachten und Fleischkontrolle,
+3. bewilligungspflichtige Zerlegereien,
+4. Überwachung der Einhaltung der Bestimmungen über die Ausschlachtung und das Schlachtgewicht,
+b. das Amt für Landschaft und Natur im Bereich der Primärproduktion von Pflanzen,
+c. das Kantonale Laboratorium in allen übrigen Bereichen.
+2 Das Kantonale Laboratorium kann für Amtsstellen und für
+Private Laboruntersuchungen durchführen und weitere Dienstleistungen erbringen. Es erhebt dafür kostendeckende Gebühren.
+§ 2. 1 Die Gemeindebehörden vollziehen das Lebensmittelgesetz2 Gemeindeselbstständig neben den kantonalen Ämtern. Bei bewilligungspflichti- behörden
+gen Betrieben, bei Betrieben der Primärproduktion und bei Drogerien
+und Apotheken liegt der Vollzug bei den kantonalen Ämtern.
+2 Die Gemeindebehörden sind insbesondere zuständig für:
+a. den Vollzug der Bestimmungen über die Schlachttier- und Fleischuntersuchung,
+b. den Vollzug der Schlachthygienevorschriften,
+c. die Zulassung von Abweichungen von Art. 7–20 der Hygieneverordnung vom 23. November 20054,
+d. die Pilzkontrolle.
+3 Die Gemeinden bestellen nach ihrer Grösse mindestens eine
+Lebensmittelkontrolleurin oder einen Lebensmittelkontrolleur und,
+soweit erforderlich, eine Fleischkontrolleurin oder mehrere Fleischkontrolleurinnen bzw. einen Fleischkontrolleur oder mehrere Fleischkontrolleure. Sie können gemeinsame Kontrolleurinnen oder Kontrolleure bestellen.
+1. 7. 07 - 57
 
 1
 
 817.1
 
-Verordnung zum eidgenössischen Lebensmittelgesetz
+Einführungsverordnung zum eidgenössischen Lebensmittelgesetz
 
-Kantonales
-Laboratorium,
-Veterinäramt
-
-§ 3. 1 Im Zuständigkeitsbereich der Gesundheitsdirektion vollzieht das Kantonale Laboratorium die Kontrollen gemäss § 2 Ziff. 1
-lit. a–d und j und das Veterinäramt die Kontrollen gemäss § 2 Ziff. 1
-lit. e–i.9
-2 Das Kantonale Laboratorium kann für Amtsstellen und Private
-Laboruntersuchungen durchführen. Es begutachtet die Pläne für den
-Bau, den Umbau, die Einrichtung sowie die Verfahren der Lebensmittelproduktion und der Verarbeitung von Lebensmitteln. Es erhebt
-dafür kostendeckende Gebühren2.
-3 Das Veterinäramt überwacht die Einhaltung der Bestimmungen
-über die Ausschlachtung und die Ermittlung des Schlachtgewichts. Die
-Fleischkontrolleure melden dem Amt Verstösse gegen diese Bestimmungen.6
-
-Amt für Landschaft und Natur
-
-§ 4.7 Das Amt für Landschaft und Natur vollzieht die Bestimmungen über Pflanzen.
+4 Die Gemeinden können die Lebensmittelkontrollen gegen kostendeckende Gebühren im Rahmen von Vereinbarungen dem Kantonalen Laboratorium übertragen.
+5 Die kantonalen Ämter führen Aus- und Weiterbildungen der
+Kontrollorgane durch.
 
 Aufsicht
 
-§ 5. 1 Die kantonalen Aufsichtsbehörden sind befugt, Anordnungen der Gemeindebehörden aufzuheben oder zu ändern und in Fällen,
-wo es ihnen zweckmässig erscheint, unmittelbar einzuschreiten.
-2 Im Bereich der Gesundheitsdirektion sind das Kantonale Laboratorium und das Veterinäramt unmittelbare kantonale Aufsichtsbehörde, im Bereich der Baudirektion10 das Amt für Landschaft und
-Natur.7
+§ 3. Die kantonalen Ämter sind befugt, Anordnungen der
+Gemeindebehörden aufzuheben oder zu ändern und in Fällen, wo es
+ihnen zweckmässig erscheint, unmittelbar einzuschreiten.
 
-Gemeindebehörden
+Kontrollfrequenz
 
-§ 6. 1 Die Gemeinden vollziehen das Lebensmittelgesetz selbstständig neben den kantonalen Behörden. Davon ausgenommen ist die
-Kontrolle der Drogerien und Apotheken. Im Bereich Fleischhygiene
-vollziehen sie die Bestimmungen über die Schlachttier- und Fleischuntersuchung sowie die Schlachthygienevorschriften.
-2 Die Gemeinden bestellen nach ihrer Grösse je mindestens einen
-Lebensmittelkontrolleur und, soweit erforderlich, einen oder mehrere
-Fleischkontrolleure. Mehrere Gemeinden können gemeinsam einen
-oder mehrere Kontrolleure bestellen.
-3 Die Direktionen des Regierungsrates führen die Aus- und Weiterbildung der Kontrollorgane durch.
+§ 4. 1 Soweit das Bundesrecht nichts anderes vorschreibt, richtet
+sich die Kontrollfrequenz nach der Risikoklasse, in die der Betrieb
+eingestuft ist.
+2 Kontrollen finden statt:
+a. mindestens zweimal jährlich in Betrieben der höchsten Risikoklasse,
+b. mindestens einmal jährlich in Betrieben der mittleren Risikoklasse,
+c. mindestens einmal alle zwei Jahre in Betrieben der tiefsten Risikoklasse,
+d. mindestens einmal alle vier Jahre in Betrieben der Primärproduktion.
+3 Die Einstufung in die Risikoklassen erfolgt nach den Richtlinien
+des Verbands der Kantonschemiker der Schweiz vom 1. Februar 2006
+in der jeweils gültigen Fassung6 und den weiteren Kriterien gemäss
+Art. 56 Abs. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005 (LGV)3. Die Festsetzung des jeweiligen
+Kontrollintervalls richtet sich insbesondere nach den bisherigen
+Kontrollergebnissen.
 
-Kontrollintervalle
+Betriebsregister
 
-§ 7. Die Kontrollorgane der Gemeinden kontrollieren jeden kontrollpflichtigen Betrieb in der Regel mindestens zweimal jährlich.
-Schwerwiegende Missstände sind ohne Verzug den kantonalen Aufsichtsbehörden zu melden.
+§ 5. 1 Das Kantonale Laboratorium führt über die meldepflichtigen Tätigkeiten im Sinn von Art. 12 LGV3 ein Betriebsregister und
+informiert die Gemeindebehörden über die erhobenen Daten. Die
+Gemeindebehörden überprüfen deren Richtigkeit.
+2 Das Amt für Landschaft und Natur führt über die meldepflichtigen Tätigkeiten im Sinn von Art. 3 der Verordnung über die Primärproduktion vom 23. November 20055 ein Betriebsregister. Das Veterinäramt hat in seinem Zuständigkeitsbereich Zugriff auf das Register
+und meldet dem Amt für Landschaft und Natur Ergänzungen und
+Änderungen.
 
+Berichterstattung
+
+§ 6. 1 Die Gemeindebehörden erstatten über ihre Kontrolltätigkeiten Bericht gemäss den Weisungen der Gesundheitsdirektion.
+2 Stellen sie schwerwiegende Missstände fest, erstatten sie den kantonalen Ämtern unverzüglich Bericht.
 2
 
-Verordnung zum eidgenössischen Lebensmittelgesetz
+Einführungsverordnung zum eidgenössischen Lebensmittelgesetz
 
 817.1
 
-§ 8. Die Gemeindebehörden erstellen eine Liste der kontroll- Betriebsliste,
-pflichtigen Betriebe und führen sie laufend nach. Über ihre Tätigkeit Berichterstatten sie Bericht gemäss den Weisungen der Direktionen des erstattung
-Regierungsrates.
-
-II. Vollzugsbestimmungen
-§ 9. Der Kontrolle unterstehen Personen und Betriebe, die KontrollpflichLebensmittel und andere Waren im Sinne des Lebensmittelgesetzes in tige Personen
-und Betriebe
-Verkehr bringen.
-§ 10. 1 Die Kontrollorgane sind befugt, jederzeit unangemeldet KontrollKontrollen und Inspektionen durchzuführen, Beweismittel zu erheben befugnisse
-und Anordnungen zu treffen.
-2 Den Kontrollorganen ist zu allen Einrichtungen und Räumen, die
-in Zusammenhang mit dem Inverkehrbringen von Lebensmitteln und
-Gebrauchsgegenständen stehen, Zutritt zu gewähren.
-3 Die Kontrollorgane können Pläne gemäss § 3 zur Prüfung einfordern.
-
-III. Allgemeine Bestimmungen über Lebensmittelbetriebe
-§ 11. Das Herstellen von Lebensmitteln zu kommerziellen Zwe- Verbotene Hercken in privaten Räumen, wie Wohnungen oder Garagen, ist verboten. stellungsorte
-Ausnahmen können bewilligt werden, wenn die Lebensmittelsicherheit gewährleistet ist.
-§ 12. Lebensmittelbetriebe müssen über eine Garderobe für das Nebenräume
-Personal und über eine eigene, der Grösse des Betriebs angepasste
-Toilettenanlage mit Handwaschgelegenheit verfügen.
-§ 13. Das Kantonale Laboratorium erlässt Richtlinien über die Richtlinien
-Anforderungen an Lebensmittelräume und -fahrzeuge.
-§ 14. Mobile Verkaufsstände, in denen Lebensmittel verarbeitet Mobile
-werden, müssen an die öffentliche Wasserversorgung angeschlossen Verkaufsstände
-sein, wenn sie länger als drei Tage in Betrieb stehen.
-
-1. 10. 06 - 54
-
-3
-
-817.1
-
-Verordnung zum eidgenössischen Lebensmittelgesetz
-
-IV. Inverkehrbringen von Pilzen
-Pilzkontrolle
-
-§ 15. 1 Die Gemeinden bestellen Pilzkontrolleure. Mehrere Gemeinden können einen oder mehrere gemeinsame Pilzkontrolleure
-bestellen.
-2 Die Pilzkontrolleure müssen die vom Bund vorgeschriebenen
-Fachprüfungen ablegen.
-3 Die Gemeinden melden die Pilzkontrolleure dem Kantonalen
-Laboratorium.
-§ 16. Das Hausieren mit Pilzen ist verboten.
-
-Hausierverbot
-Reglemente
-
-§ 17. Die Gemeinden können über den Verkehr mit Pilzen Reglemente erlassen.
-
-V. Rechtsmittel
-Einsprache
-
-§ 18. 1 Gegen Massnahmen der Gemeindebehörden und kantonalen Amtsstellen kann bei der verfügenden Instanz innert fünf Tagen
-schriftlich Einsprache erhoben werden.
-2 Einsprachen im Rahmen der Schlachttier- und Fleischuntersuchung behandelt das Veterinäramt.
-
-Rekurs
-
-§ 19. 1 Gegen Einspracheentscheide der Gemeindebehörden kann
-bei den mit der Aufsicht befassten Amtsstellen der Direktionen des
-Regierungsrates schriftlich Rekurs erhoben werden.
-2 Gegen Einspracheentscheide der kantonalen Amtsstellen kann
-bei der vorgesetzten Direktion des Regierungsrates schriftlich Rekurs
-erhoben werden.
-3 Die Rekursfrist beträgt zehn Tage, für Rekurse im Rahmen der
-Schlachttier- und Fleischuntersuchung fünf Tage.
-
-Beschwerde
-
-§ 20. Gegen Rekursentscheide der Direktionen des Regierungsrates kann innert 30 Tagen5 schriftlich Beschwerde an das Verwaltungsgericht erhoben werden.
-
-VI. Schlussbestimmungen
-Ausführungsbestimmungen
-
-§ 21. Die Direktionen erlassen Gebührenordnungen. Sie können
+§ 7. Die Kontrollorgane sind befugt, jederzeit unangemeldet Kont- Kontrollrollen und Inspektionen durchzuführen, Beweismittel zu erheben und befugnisse
+Anordnungen zu treffen.
+§ 8. 1 Die Gemeinden bestellen Pilzkontrolleurinnen und Pilz- Pilzkontrolle
+kontrolleure. Sie können gemeinsame Kontrolleurinnen und Kontrolleure bestellen.
+2 Die Pilzkontrolleurinnen und Pilzkontrolleure müssen die vom
+Bund vorgeschriebene Fachprüfung ablegen.
+3 Die Gemeinden melden die Pilzkontrolleurinnen und Pilzkontrolleure dem Kantonalen Laboratorium.
+§ 9. Gegen Einspracheentscheide der Gemeindebehörden kann Rekurs
+bei der Gesundheitsdirektion Rekurs erhoben werden.
+§ 10. Die Direktionen erlassen Gebührenordnungen. Sie können Ausführungsbestimmungen
 weitere Ausführungsbestimmungen erlassen.
+§ 11. 1 Die Eigentümerin oder der Eigentümer von Warenproben, Entschädigundie nicht beanstandet wurden, kann die Vergütung des Ankaufspreises gen für Proben
+verlangen, sofern dieser den vom Bund festgesetzten Mindestbetrag
+erreicht.
+2 Die Vergütung ist von derjenigen Gemeinde zu entrichten, in der
+die Probe erhoben wurde.
+§ 12. Die Strafverfolgungsbehörden und Gerichte melden den Meldepflicht bei
+zuständigen kantonalen Ämtern sowie den Gemeinden, in denen die Strafverfahren
+strafbaren Handlungen begangen worden sind, die Erledigung von
+Verfahren wegen Verstössen gegen das Lebensmittelgesetz2.
+§ 13. Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-4
-
-Verordnung zum eidgenössischen Lebensmittelgesetz
-
-817.1
-
-§ 22. 1 Der Eigentümer von Warenproben, die nicht beanstandet Entschädigung
-wurden, kann die Vergütung des Ankaufspreises verlangen, sofern für Proben
-dieser den vom Bund festgesetzten Mindestbetrag erreicht.
-2 Die Vergütung ist von derjenigen Gemeinde zu entrichten, in
-welcher die Probe erhoben wurde.
-§ 23. 1 Übertretungen dieser Verordnung oder von Vollzugsver- Strafbestimmungen
-fügungen werden mit Busse bestraft.
-2 Die Strafuntersuchungs- und Gerichtsinstanzen melden Straferledigungsbescheide aus Verfahren wegen Verstössen gegen das Lebensmittelgesetz dem Generalsekretariat der zuständigen Direktion.7
-§ 24. Die Gemeinden sind berechtigt, nach der Vollzugsverord- Übergangsrecht
-nung zur Bundesgesetzgebung über die Lebensmittel und Gebrauchsgegenstände vom 29. August 1979 bestellte Ortsexperten bis Ende der
-Amtsperiode 1994/1998 für die Lebensmittelkontrolle einzusetzen.
-§ 25. Diese Verordnung tritt am 1. Juli 1995 in Kraft. Auf den Inkrafttreten
-gleichen Zeitpunkt werden die Vollzugsverordnung zur Bundesgesetzgebung über die Lebensmittel und Gebrauchsgegenstände vom 29. August 1979 und die kantonale Fleischschauverordnung vom 14. Januar
-1960 aufgehoben.
+Inkrafttreten
 
 1
 
-OS 53, 213.
-LS 817.11.
-3 SR 817.0.
-4 SR 916.51.
-5 Fassung gemäss RRB vom 22. April 1998 (OS 54, 553).
-6 Eingefügt durch RRB vom 4. November 1998 (OS 54, 801). In Kraft seit
-1. Januar 1999.
-7 Fassung gemäss RRB vom 4. November 1998 (OS 54, 801). In Kraft seit
-1. Januar 1999.
-8 Eingefügt durch RRB vom 29. August 2001 (OS 56, 706). In Kraft seit 1. Oktober 2001.
-9 Fassung gemäss RRB vom 29. August 2001 (OS 56, 706). In Kraft seit 1. Oktober 2001.
-10 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
-seit 15. Mai 2006.
+OS 62, 138. Begründung siehe ABl 2007, 966.
+SR 817.0.
+3 SR 817.02.
+4 SR 817.024.1.
+5 SR 916.020.
+6 Bezugsquelle: Kantonales Laboratorium, Fehrenstr. 15, Postfach, 8032 Zürich.
 2
 
-1. 10. 06 - 54
+1. 7. 07 - 57
 
-5
+3
