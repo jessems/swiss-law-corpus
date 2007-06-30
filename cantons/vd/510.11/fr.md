@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "510.11"
 title: "LOI sur la protection de la population"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/991ab08c-a1ea-462c-9f6e-6b47b33843d7/html"
+version: "2007-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8372672e-267b-496c-bc7f-c3b4134600d2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22526"
 format: "portal-html"
 ---
@@ -167,23 +167,11 @@ décrète
 
 # Chapitre IV Garantie de l'activité gouvernementale
 
-###### Art. 17 Clause générale de police[^3]
+###### Art. 17 …[^3]
 
-<sup>1</sup> Le Conseil d'Etat peut, sans base légale, prendre toutes les mesures nécessaires pour parer à des graves menaces ou à d'autres situations d'exception.
+###### Art. 18 …[^4]
 
-###### Art. 18 Prolongation des mandats et activité gouvernementale[^4]
-
-<sup>1</sup> Si l'élection du Grand Conseil, du Conseil d'Etat et des autorités judiciaires ne peut avoir lieu, leur mandat est prolongé jusqu'au rétablissement d'une situation normale.
-
-<sup>2</sup> Si moins de quatre membres du Conseil d'Etat peuvent exercer leur charge, le Bureau du Grand Conseil désigne, en tenant compte de la répartition politique antérieure, le nombre de députés nécessaires pour pallier cette vacance.
-
-<sup>3</sup> Les personnes désignées ont les mêmes droits et obligations qu'un membre élu du Conseil d'Etat.
-
-###### Art. 19 Activité du Grand Conseil[^5]
-
-<sup>1</sup> Dès que les circonstances le permettent, le Conseil d'Etat convoque sans délai le Grand Conseil.
-
-<sup>2</sup> Il lui soumet pour approbation les mesures prises sans base légale et lui remet un rapport détaillé sur son activité.
+###### Art. 19 …[^5]
 
 # Chapitre V Demandes d'aide
 
