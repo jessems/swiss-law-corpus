@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 4 05.20"
 title: "Règlement sur la recherche biomédicale avec des personnes"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/178690/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/178694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31731"
 format: "pdf"
 ---
 
 Règlement sur la recherche biomédicale avec des
 personnes
+(RRBP)
 
 K 4 05.20
 
@@ -20,7 +21,8 @@ du 22 août 2006
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi fédérale sur les médicaments et les dispositifs médicaux, du 15 décembre 2000 (ci-après : loi fédérale sur les produits thérapeutiques); vu l'ordonnance sur les essais cliniques
-de produits thérapeutiques, du 17 octobre 2001;vu la loi sur la santé, du 7 avril 2006,
+de produits thérapeutiques, du 17 octobre 2001;vu la loi fédérale sur la transplantation d'organes, de tissus et de cellules (ci‑après : loi sur la transplantation), du 8 octobre 2004; (1)
+vu la loi sur la santé, du 7 avril 2006, (1)
 arrête :
 Art. 1 But
 Le présent règlement a pour but de définir les modalités d'application des dispositions :
@@ -30,9 +32,11 @@ Art. 2 Autorités compétentes
 1 Le département de l'économie et de la santé (ci-après : le département), soit pour lui le médecin cantonal et le pharmacien cantonal, est chargé de l'exécution du présent règlement.
 2 Le pharmacien cantonal est compétent pour les essais avec des produits thérapeutiques, le médecin cantonal pour les autres domaines de la recherche.
 Art. 3 Principe
-1 Tout essai clinique doit obtenir l'avis favorable d'une commission d'éthique. 2 Il en va de même pour des essais épidémiologiques incluant une intervention sur une personne ou une
-récolte de données à partir de dossiers de patients tenus par des professionnels de santé.
-3 Avant de débuter, tout essai clinique avec un produit thérapeutique doit être autorisé par l'Institut suisse des produits thérapeutiques.
+1 Tout essai clinique doit obtenir l'avis favorable d'une commission d'éthique.
+2 Il en va de même pour des essais épidémiologiques incluant une intervention sur une personne ou une récolte de données à partir de dossiers de patients tenus par des
+professionnels de santé.
+3 Avant de débuter, tout essai clinique avec un produit thérapeutique doit être autorisé par l'Institut suisse des produits thérapeutiques. Tout essai clinique de transplantation d'organes,
+de tissus ou de cellules doit être autorisé par l'office fédéral de la santé publique ou lui être annoncé, conformément à la loi sur la transplantation.(1)
 4 Avantde débuter, tout autre essai doit être notifié au médecin cantonal selon l'article 4.
 Art. 4 Notification cantonale
 1 L'investigateur doit transmettre au médecin cantonal :
@@ -92,12 +96,18 @@ K 4 05.20
 
 R sur la recherche biomédicale avec des personnes
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-22.08.2006
 
 Entrée en vigueur
+
+22.08.2006
+
 01.09.2006
+
+13.06.2007
+
+01.07.2007
+
+Modifications :
+1. n. : (d. : 3°cons. >> 4°cons.) 3°cons.;
+n.t. : 3/3
