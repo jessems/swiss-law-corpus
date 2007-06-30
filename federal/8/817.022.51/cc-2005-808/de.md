@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Verordnung des EDI vom 23. November 2005 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20070101-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.51
 
 (VGVL)
-vom 23. November 2005 (Stand am 12. Dezember 2006)
+vom 23. November 2005 (Stand am 1. Juli 2007)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 22 Absatz 4, 23 Absatz 2, 24 Absatz 5, 25 Absatz 2,
@@ -233,6 +233,22 @@ Y = Namen der gentechnisch veränderten Mikroorganismen.
 
 Lebensmittel und Gebrauchsgegenstände
 
+7bis Auf den Hinweis kann bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen verzichtet werden, wenn:
+
+a.
+
+sie aus gentechnisch veränderten Mikroorganismen gewonnen wurden;
+
+b.
+
+sie von den Organismen abgetrennt, gereinigt und chemisch definierbar sind;
+und
+
+c.
+
+die Herstellung im geschlossenen System nach Artikel 3 Buchstabe d der
+Einschliessungsverordnung vom 25. August 19997 erfolgte.8
+
 8 Mit dem Hinweis «ohne Gentechnik hergestellt» können Lebensmittel, Zusatzstof-
 
 fe oder Verarbeitungshilfsstoffe versehen werden, wenn:
@@ -262,7 +278,23 @@ Ausgangsprodukten produziert werden dürfen, die gentechnisch veränderte Organi
 9 Andere Hinweise als die Hinweise nach diesem Artikel sind nicht zulässig. Davon
 
 ausgenommen ist der Hinweis nach Artikel 13 Absatz 1 Buchstabe b der Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom
-22. September 20037 über genetisch veränderte Lebensmittel und Futtermittel.
+22. September 20039 über genetisch veränderte Lebensmittel und Futtermittel.
+
+7
+8
+9
+
+4
+
+SR 814.912
+Eingefügt durch Ziff. I der V des EDI vom 20. Juni 2007 (AS 2007 2935).
+ABl. Nr. L 268 vom 18.10.2003, S. 1. Der Verordnungstext kann beim Bundesamt für
+Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
+bezogen werden.
+
+Gentechnisch veränderte Lebensmittel
+
+817.022.51
 
 4. Abschnitt: Dokumentation
 Art. 8
@@ -270,12 +302,6 @@ Art. 8
 Inhalt
 
 1 Aus der Dokumentation nach Artikel 24 LGV muss hervorgehen:
-
-7
-
-8
-
-4
 
 a.
 
@@ -289,25 +315,16 @@ die Bezeichnung der GVO, die im Lebensmittel, Zusatzstoff oder Verarbeitungshilf
 c.
 
 die Bezeichnung des Warenloses, sofern eine solche nach Artikel 20 der
-Verordnung des EDI vom 23. November 20058 über die Kennzeichnung und
-Anpreisung von Lebensmitteln erforderlich ist; und
+Verordnung des EDI vom 23. November 200510 über die Kennzeichnung
+und Anpreisung von Lebensmitteln erforderlich ist; und
 
 d.
 
 die Namen und die Adressen der Personen, die das GVO-Erzeugnis abgeben, und der Personen, die es entgegennehmen.
 
-ABl. Nr. L 268 vom 18.10.2003, S. 1. Der Verordnungstext kann beim Bundesamt für
-Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
-bezogen werden.
-SR 817.022.21
-
-Gentechnisch veränderte Lebensmittel
-
-817.022.51
-
 2 Die Bezeichnung der GVO hat mit dem Erkennungsmarker nach dem Anhang der
 
-Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 20049 über ein
+Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 200411 über ein
 System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für
 genetisch veränderte Organismen zu erfolgen. Fehlt ein solcher, so ist die Identität
 der Organismen unter Angabe der wesentlichen Eigenschaften und Merkmale zu
@@ -329,15 +346,24 @@ Wer mit Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen umgeht, die
 GVO sind oder enthalten, muss zur Gewährleistung der Trennung des Warenflusses
 nach Artikel 25 LGV über ein geeignetes System zur Qualitätssicherung verfügen,
 welches namentlich Folgendes umfassen muss:
-
-9
-
 a.
+
+10
+11
 
 die Identifikation von Punkten entlang des Warenflusses beim Umgang mit
 Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen, an denen unerwünschte Vermischungen auftreten können;
+SR 817.022.21
+ABl. Nr. L 10 vom 16.1.2004, S. 5. Der Verordnungstext kann beim Bundesamt für
+Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
+bezogen werden.
 
+5
+
+817.022.51
 b.
+
+Lebensmittel und Gebrauchsgegenstände
 
 die Festlegung von Vorgaben und Massnahmen an den Punkten nach Buchstabe a, um unerwünschte Vermischungen zu vermeiden;
 
@@ -357,22 +383,12 @@ f.
 
 die Dokumentation der Vorgaben und Massnahmen nach den Buchstaben a–e.
 
-ABl. Nr. L 10 vom 16.1.2004, S. 5. Der Verordnungstext kann beim Bundesamt für
-Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
-bezogen werden.
-
-5
-
-817.022.51
-
-Lebensmittel und Gebrauchsgegenstände
-
 6. Abschnitt: Schlussbestimmungen
 Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 199610 über das Bewilligungsverfahren für
+Die Verordnung vom 19. November 199612 über das Bewilligungsverfahren für
 GVO-Lebensmittel, GVO-Zusatzstoffe und GVO-Verarbeitungshilfsstoffe wird aufgehoben.
 Art. 12
 
@@ -381,13 +397,13 @@ Art. 12
 In Abweichung von Artikel 80 Absatz 7 LGV:
 a.
 
-gilt für die Änderung vom 26. Januar 200511 der Lebensmittelverordnung
+gilt für die Änderung vom 26. Januar 200513 der Lebensmittelverordnung
 vom 1. März 1995 eine Übergangsfrist bis zum 28. Februar 2006;
 
 b.
 
 kann bis zum 30. Juni 2007 auf den Hinweis nach Artikel 7 Absätze 1 und 2
-verzichtet werden bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen, die aus gentechnisch veränderten Mikroorganismen gewonnen wurden, wenn die Herstellung im geschlossenen System nach Artikel 3 Buchstabe d der Einschliessungsverordnung vom 25. August 199912 erfolgte und
+verzichtet werden bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen, die aus gentechnisch veränderten Mikroorganismen gewonnen wurden, wenn die Herstellung im geschlossenen System nach Artikel 3 Buchstabe d der Einschliessungsverordnung vom 25. August 199914 erfolgte und
 die Stoffe von den Organismen abgetrennt und gereinigt wurden.
 
 Art. 13
@@ -396,9 +412,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-10
-11
 12
+13
+14
 
 6
 
