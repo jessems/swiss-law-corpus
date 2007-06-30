@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/80098/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/80100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16181"
 format: "pdf"
 ---
@@ -1454,50 +1454,48 @@ Art. 124bis. 219
 Naturkörpern, Altertümern und wertvollen Kunstgegenständen und zu ihrer
 Erhaltung im Kanton 221 sowie zum Schutze wildlebender Tiere und
 wildwachsender Pflanzen.222
-2. Rechtsmittel der Vereinigungen für Natur- und Heimatschutz 223
-Art. 124ter. 224
-1 In den Angelegenheiten, die gemäss Art. 124bis dieses Gesetzes geregelt
-werden, stehen die Rechtsmittel auch den Vereinigungen zu, die sich in
-ideeller Weise dem Natur- und Heimatschutz widmen.225
+Art. 124ter. 223
 XVII. Bodenverbesserungen
 (ZGB 703)
-Art. 125 bis 143. 226
+Art. 125 bis 143. 224
 1
 
 XVIII. Zusammenlegung landwirtschaftlicher Güter
-Art. 144 bis 147. 227
+Art. 144 bis 147. 225
 1
 
 XIX. Öffentliche Werke
 Art. 148.
 1 Die Regelung der von öffentlichen Behörden auszuführenden Fluss- und
 Bachverbauungen, der damit zusammenhängenden Entsumpfungen und
-ähnlicher grosser Werke bleibt der Spezialgesetzgebung vorbehalten.228
-2 Im Zweifelsfalle entscheidet die Regierung 229, ob ein geplantes
+ähnlicher grosser Werke bleibt der Spezialgesetzgebung vorbehalten.226
+2 Im Zweifelsfalle entscheidet die Regierung 227, ob ein geplantes
 Unternehmen dieser Spezialgesetzgebung zu unterstellen sei.
 XX. Umlegung von Baugebiet
-Art. 149 bis 157. 230
+Art. 149 bis 157. 228
 1
 
 XXI. Grenzregelung
-Art. 158.231
+Art. 158.229
 1
 
 XXII. Fortleitung von Quellen
 (ZGB 705)
-Art. 159 bis 162. 232
+Art. 159 bis 162. 230
 1
 
 XXIII. Benützung von Brunnen und Quellen Dritter
 (ZGB 709)
 1. Umfang des Rechtes
 Art. 163.
-1 In Zeiten ausserordentlichen Wassermangels kann das Recht des
+1
+In Zeiten ausserordentlichen Wassermangels kann das Recht des
 Wasserbezuges und des Tränkens von Vieh aus Quellen und Brunnen solcher
 Besitzer, die darunter nicht erheblich zu leiden haben, beansprucht werden.
 2. Bewilligung und Bedingungen
 Art. 164.
-1 Bei Widerspruch des Quellen- oder Brunnenbesitzers entscheidet der
+1
+Bei Widerspruch des Quellen- oder Brunnenbesitzers entscheidet der
 Gemeinderat über das Recht zum Wasserbezug und die Art der Ausübung
 abschliesslich.
 2 Die Benützung des fremden Wassers hat unter möglichster Rücksicht auf
@@ -1505,7 +1503,7 @@ das Interesse des Besitzers zu geschehen; jeder entstehende Schaden ist zu
 ersetzen.
 XXIV. Verlegung einer Dienstbarkeit
 (ZGB 742)
-Art. 165 und 166. 233
+Art. 165 und 166. 231
 1
 
 XXV. Öffentlich-rechtliche Grundlasten
@@ -1513,28 +1511,27 @@ XXV. Öffentlich-rechtliche Grundlasten
 Gesetzliche Pfandrechte
 (ZGB 836)
 Art. 167.
-1
-Die gemäss Gesetz 234 oder Gewohnheitsrecht bestehenden öffentlichen
+1 Die gemäss Gesetz 232 oder Gewohnheitsrecht bestehenden öffentlichen
 Strassen-, Weg-, Brücken- und Wasserbaupflichten und dergleichen gelten als
-
 öffentlich-rechtliche Grundlasten.
 2 Ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten
-vorgeht, besteht besonders für:235
-1.236 die nach dem Gesetz über die Gebäudeversicherung237 und dem Gesetz
+vorgeht, besteht besonders für:233
+1.234 die nach dem Gesetz über die Gebäudeversicherung235 und dem Gesetz
+
 über den Feuerschutz auf den versicherten Gebäuden ruhenden
 Verpflichtungen,
 2. die Einkaufsforderungen nach Art. 101 Abs. 2,
-3.238 die durch die zuständigen Organe festgesetzten Beiträge für die Anlage,
-den Bau, die Korrektion und den Unterhalt von Strassen und Wegen239,
-Gewässerkorrektionen240, Abwasseranlagen 241, Bodenverbesserungen242
+3.236 die durch die zuständigen Organe festgesetzten Beiträge für die Anlage,
+den Bau, die Korrektion und den Unterhalt von Strassen und Wegen237,
+Gewässerkorrektionen238, Abwasseranlagen 239, Bodenverbesserungen240
 und dergleichen,
-3bis.243 Anschlussbeiträge für die Lieferung von Wasser und Elektrizität,
-4.244 die Forderung auf Deckung der Kosten, die nach dem Gesetz über den
+3bis.241 Anschlussbeiträge für die Lieferung von Wasser und Elektrizität,
+4.242 die Forderung auf Deckung der Kosten, die nach dem Gesetz über den
 Feuerschutz aus der Mängelbehebung durch den Gemeinderat zulasten des
-Eigentümers entstehen.245
-246
+Eigentümers entstehen.243
+244
 5. die Grundstückgewinnsteuern, Grundsteuern und
-Handänderungssteuern nach dem Steuergesetz 247. Das Pfandrecht erlöscht
+Handänderungssteuern nach dem Steuergesetz 245. Das Pfandrecht erlöscht
 drei Jahre nach Entstehen des Steueranspruchs.
 3 Die Perimeterpflichten sind im Grundbuch anzumerken, jedoch ohne
 Bezifferung der Beiträge.
@@ -1543,36 +1540,38 @@ XXVI. Amtliche Schätzung
 (ZGB 843 und 848)
 1. Pflicht zur Schätzung beim Schuldbrief
 Art. 168.
-1 248
+1 246
 
 2. Schätzungskommission für Schuldbrief und Gült
-Art. 169.249
+Art. 169.247
 1
 
 3. Vornahme der Schätzung
-Art. 170.250
+Art. 170.248
 1
 
 4. Verordnung
-Art. 171.251
+Art. 171.249
 XXVII. Gleichstellung altrechtlicher Pfandarten
 Art. 172.
 1 Die Pfandbriefe, Versicherungsbriefe und Kaufschuldversicherungsbriefe
 des alten kantonalen Rechtes werden dem Schuldbriefe des
-Zivilgesetzbuches252 gleichgestellt. 253
-2 254
-...
+Zivilgesetzbuches250 gleichgestellt. 251
+2 ...252
 XXVIII. Viehverpfändung
 (ZGB 885)
 Art. 173.
-1 Das zuständige Departement255 kann Geldinstitute und Genossenschaften
+1
+Das zuständige Departement253 kann Geldinstitute und Genossenschaften
 ermächtigen, sich zur Sicherung ihrer Darlehensforderungen ein Pfandrecht
-an Vieh ohne Übertragung des Besitzes bestellen zu lassen.256
-2 Die hiefür erforderlichen Protokolle sind durch die Betreibungsbeamten zu
+an Vieh ohne Übertragung des Besitzes bestellen zu lassen.254
+2
+Die hiefür erforderlichen Protokolle sind durch die Betreibungsbeamten zu
 führen.
 XXVIIIbis. Administrativer Besitzesschutz
-Art. 173bis. 257
-1 Die politische Gemeinde erlässt auf Begehren des Besitzers zum Schutz
+Art. 173bis. 255
+1
+Die politische Gemeinde erlässt auf Begehren des Besitzers zum Schutz
 eines Grundstücks ein allgemeinverbindliches Verbot, wenn dieser ein
 schützenswertes Interesse dartut. Private Rechte Dritter bleiben vorbehalten.
 XXIX. Grundbuch
@@ -1580,45 +1579,46 @@ XXIX. Grundbuch
 a) Öffentliche Grundstücke
 (ZGB 944 Abs. 1)
 Art. 174.
-1
-Die dem öffentlichen Gebrauche dienenden Grundstücke sind in das
+1 Die dem öffentlichen Gebrauche dienenden Grundstücke sind in das
 Grundbuch aufzunehmen.
 b) Dingliche Rechte
 (ZGB 949)
 Art. 175.
-
-1 258
+1 256
 
 2. Anlage des Grundbuches
-Art. 176.259
+Art. 176.257
+
 1
+
 Die Anlage der Grundbücher erfolgt nach Grundbuchkreisen. Für jeden
 Grundbuchkreis wird ein Grundbuch geführt.
+
 3. Organisation
 (ZGB 951, 953)
 a) Grundbuchkreise
-Art. 177.260
+Art. 177.258
 1 Jede politische Gemeinde bildet einen Grundbuchkreis.
 2
 Bei einer Vereinigung von politischen Gemeinden können deren
-Grundbuchkreise beibehalten werden.261
+Grundbuchkreise beibehalten werden.259
 3 Politische Gemeinden können durch rechtsetzende Vereinbarung einen
 gemeinsamen Grundbuchkreis bilden.
 b) Grundbuchverwalter
 aa) Wahlbehörde
 Art. 178.
-1 Der Grundbuchverwalter wird vom Gemeinderat gewählt.
+1
+Der Grundbuchverwalter wird vom Gemeinderat gewählt.
 2
 Im Falle der Vereinigung mehrerer Gemeinden zu einem Grundbuchkreise
 wird die Wahl, sofern die Gemeinderäte sich darüber nicht einigen, auf deren
-Vorschlag von der Regierung262 getroffen.
+Vorschlag von der Regierung260 getroffen.
 bb) Fähigkeitsausweis
 Art. 179.
-1
-Wählbar sind nur Personen, welche im Besitze eines von der
-Aufsichtsbehörde ausgestellten Fähigkeitsausweises sind. 263
+1 Wählbar sind nur Personen, welche im Besitze eines von der
+Aufsichtsbehörde ausgestellten Fähigkeitsausweises sind. 261
 cc) Kaution
-Art. 180.264
+Art. 180.262
 1
 
 dd) Haftung der Gemeinde
@@ -1632,46 +1632,45 @@ Gemeinde und im Falle der Vereinigung mehrerer Gemeinden zu einem
 Grundbuchkreise auf diese Gemeinden im Verhältnis ihrer Bevölkerungszahl.
 c) Aufsicht
 (ZGB 956)
-Art. 182.265
+Art. 182.263
 1
-Das zuständige Departement266 übt die Aufsicht über die
+Das zuständige Departement264 übt die Aufsicht über die
 Grundbuchführung aus.
 4. Einführung des Grundbuches
 a) Grundsätze der Durchführung
 Art. 183.
 1
 Die Einführung des Grundbuches erfolgt aufgrund von amtlichen
-Vermessungen.267
+Vermessungen.265
 2 Die Einführung kann gleichzeitig für das ganze Kantonsgebiet oder nach
 und nach für bestimmte Teile desselben stattfinden.
 3
-Die Regierung 268 setzt den Zeitpunkt der Einführung des Grundbuches fest;
-er trifft die hiefür erforderlichen Anordnungen.269
+Die Regierung 266 setzt den Zeitpunkt der Einführung des Grundbuches fest;
+er trifft die hiefür erforderlichen Anordnungen.267
 b) Bereinigung der dinglichen Rechte
 (ZGB Schlusstitel 43)
 Art. 184.
-1
-Die Regierung 270 bestimmt das Verfahren für die Bereinigung der
-dinglichen Rechte.271
+1 Die Regierung 268 bestimmt das Verfahren für die Bereinigung der
+dinglichen Rechte.269
 2
 Mit der Bereinigung der dinglichen Rechte kann diejenige der Wasserrechte
 gemäss Art. 16 des Gesetzes über Benützung von Gewässern vom 1. Januar
-1894272 verbunden werden. Die Regierung 273 kann die Bestimmungen des
+1894270 verbunden werden. Die Regierung 271 kann die Bestimmungen des
 angeführten Artikels auf dem Verordnungswege abändern oder ergänzen.
 c) Verordnung
 Art. 185.
-
 1 Die weiter erforderlichen Bestimmungen über das Grundbuchwesen,
-
 insbesondere über den zweckmässigen, sicheren und einheitlichen Einsatz der
-technischen Hilfsmittel für die Grundbuchführung274 und über die
+technischen Hilfsmittel für die Grundbuchführung272 und über die
+
 Stellvertretung des Grundbuchverwalters, werden auf dem Verordnungswege
-erlassen.275
+erlassen.273
 
 d) Einstweilige Grundbuchwirkung
 (ZGB Schlusstitel 48)
 Art. 186.
-1 Bis zur Einführung des Grundbuches kommt die Grundbuchwirkung im
+1
+Bis zur Einführung des Grundbuches kommt die Grundbuchwirkung im
 Sinne von Art. 48 Schlusstitel zum ZGB in bezug auf Entstehung,
 Übertragung, Umänderung und Untergang dinglicher Rechte
 nachbezeichneten Formen zu:
@@ -1687,11 +1686,11 @@ Vormerkungsprotokoll;
 960 ZGB:der Vormerkung beim letzten Eigentumseintrag im
 Handänderungsprotokoll.
 XXX. Korporationsvermögen nach Art. 44 und 45
-1. Anteil- und Verfügungsrechte276
+1. Anteil- und Verfügungsrechte274
 Art. 187.
 1 Bei privatrechtlichen Korporationen nach Art. 44 und 45 mit selbständigen
 Anteilrechten können diese wie Grundstücke veräussert und verpfändet
-werden.277 Doch kann ein kleinerer Teil als ein Viertel eines Anteilrechtes,
+werden.275 Doch kann ein kleinerer Teil als ein Viertel eines Anteilrechtes,
 besonders eines Alpstosses, weder veräussert oder verpfändet noch in das
 Grundbuch aufgenommen werden. Andere Dienstbarkeiten als
 Nutzniessungsrechte können auf den Anteilrechten nicht errichtet werden.
@@ -1701,7 +1700,7 @@ Geldmitteln für Verbesserungen an demselben (Gebäude, Wege,
 Verbauungen usw.) Pfandrechte errichten, die allen eingetragenen
 Belastungen vorgehen. Die Pfandschuld ist jedoch durch Annuitäten von
 mindestens fünf Prozent der eingetragenen Pfandsumme nach Anordnung des
-zuständigen Departementes278 zu tilgen. 279,280
+zuständigen Departementes276 zu tilgen. 277,278
 2. Alpbuch
 Art. 188.
 1
@@ -1716,65 +1715,64 @@ eingetragen oder verpfändet worden, so sind sie als Anteilrechte im Sinne von
 Art. 187 von Amtes wegen samt ihrer Verpfändung in das Alpbuch
 einzutragen.
 2
-Die Regierung 281 erlässt durch Verordnung über die Einrichtung und
-Führung des Alpbuches die weiter erforderlichen Bestimmungen. 282
+Die Regierung 279 erlässt durch Verordnung über die Einrichtung und
+Führung des Alpbuches die weiter erforderlichen Bestimmungen. 280
 XXXI. Erlass provisorischer sachenrechtlicher Bestimmungen
 Art. 189.
 1
-Bis zur Einführung des Grundbuches erlässt die Regierung 283 alle weitern
+Bis zur Einführung des Grundbuches erlässt die Regierung 281 alle weitern
 zur Anwendung der sachenrechtlichen Bestimmungen des Zivilgesetzbuches
-erforderlichen Vorschriften.284
+erforderlichen Vorschriften.282
 
-V. Obligationenrecht285
+V. Obligationenrecht283
 Feriendauer
-(OR 329a und 345a) 286
-Art. 189bis. 287
+(OR 329a und 345a) 284
+Art. 189bis. 285
 1
 
 Freiwillige Versteigerungen
 (OR 236)
-
-Art. 189a. 288
+Art. 189a. 286
 1 Der Gemeinderat ordnet die Durchführung freiwilliger Versteigerungen.
 2
 Der Verwaltungsrat einer Ortsgemeinde oder einer öffentlich-rechtlichen
+
 Korporation kann Versteigerungen, die er im eigenen Bereich der Gemeinde
 oder der Korporation veranstaltet und die nicht Grundeigentum betreffen,
-ohne Bewilligung des Gemeinderates selbst leiten. Die Regierung289 kann
+ohne Bewilligung des Gemeinderates selbst leiten. Die Regierung287 kann
 durch Verordnung nähere Vorschriften erlassen.
-Art. 189b.290
+
+Art. 189b.288
 Werbung für Rechtsberatung
-Art. 189c.291
+Art. 189c.289
 1
 Für berufsmässige Beratung in Rechtsfragen darf Werbung gemacht
 werden, solange diese objektiv bleibt und dem Informationsbedürfnis der
 Öffentlichkeit entspricht.
-2
-Art. 10 Abs. 2, Art. 37, 39 und 40 des Anwaltsgesetzes vom 11. November
-1993292 werden sachgemäss angewendet.
-Art. 189d.293
-Art. 189e.294
+2 Art. 10 Abs. 2, Art. 37, 39 und 40 des Anwaltsgesetzes vom 11. November
+1993290 werden sachgemäss angewendet.
+Art. 189d.291
+Art. 189e.292
 
 C. ÜBERGANGSBESTIMMUNGEN
 1. Fortbestand des kantonalen ehelichen Güterrechts
 (ZGB Schlusstitel 9)
-Art. 190 und 191. 295
+Art. 190 und 191. 293
 2. Strafbehörde nach Art. 943 OR
 Art. 192.
 1
 Art. 2 Abs. 3 des Gesetzes betreffend die Führung des Handelsregisters vom
-29. Dezember 1890296 erhält folgenden Wortlaut: Die Aufsichtsbehörde
+29. Dezember 1890294 erhält folgenden Wortlaut: Die Aufsichtsbehörde
 verhängt die in Art. 943 OR vorgesehenen Ordnungsbussen.
 3. Zuständiger Richter nach Art. 496 Abs. 2 und Art. 501 Abs. 2 OR
-Art. 193.297
+Art. 193.295
 1
 
 4. Weitere Vollzugsvorschriften
 Art. 194.
-1
-Die Regierung 298 erlässt durch Verordnung die zur Anwendung des
+1 Die Regierung 296 erlässt durch Verordnung die zur Anwendung des
 eidgenössischen Zivilrechtes weiter erforderlichen Bestimmungen, soweit
-nicht gesetzliche Vorschriften bestehen.299
+nicht gesetzliche Vorschriften bestehen.297
 5. Aufhebung bestehenden Rechts
 Art. 195.
 1
@@ -1783,40 +1781,39 @@ Gesetze widersprechenden Bestimmungen bestehender Gesetze und
 Verordnungen sowie die auf Grund solcher erlassenen Kreisschreiben,
 Beschlüsse, Bekanntmachungen, örtlichen Reglemente usw. sind aufgehoben,
 insbesondere:
-1. der Art. 33 der Kantonsverfassung vom 16. November 1890,300
-2.301
-3. bis 31.302
-32.303
-33.304
-34.305
-35.306
-36.307
-37.308
-38.309
+1. der Art. 33 der Kantonsverfassung vom 16. November 1890,298
+2.299
+3. bis 31.300
+32.301
+33.302
+34.303
+35.304
+36.305
+37.306
+38.307
 
-Schlussbestimmungen des IV. Nachtragsgesetzes vom 20. Juni 1974310
+Schlussbestimmungen des IV. Nachtragsgesetzes vom 20. Juni 1974308
 II.
-In Art. 47 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964 311
+In Art. 47 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964 309
 wird das Wort «Blutsverwandten» durch «Verwandten» ersetzt.
-
 Das III. Nachtragsgesetz zum Einführungsgesetz zum Schweizerischen
-Zivilgesetzbuch vom 15. Juni 1971312 wird aufgehoben.
+Zivilgesetzbuch vom 15. Juni 1971310 wird aufgehoben.
 
-Schlussbestimmung des V. Nachtragsgesetzes vom 5. Januar 1978313
+Schlussbestimmung des V. Nachtragsgesetzes vom 5. Januar 1978311
 II.
-Das Bürgerrechtsgesetz vom 5. Dezember 1955 314 wird wie folgt geändert:
+Das Bürgerrechtsgesetz vom 5. Dezember 1955 312 wird wie folgt geändert:
 
 Art. 23 Abs. 2 (neu). Anträge auf Anerkennung als
 Schweizerbürger gemäss Art. 57 Abs. 6 des Bundesgesetzes
-über Erwerb und Verlust des Schweizerbürgerrechts315 sind an
+über Erwerb und Verlust des Schweizerbürgerrechts313 sind an
 das zuständige Departement zu richten.
 
-Schlussbestimmungen des VI. Nachtragsgesetzes vom 8. Januar 1981316
+Schlussbestimmungen des VI. Nachtragsgesetzes vom 8. Januar 1981314
 II.
 Die Bezeichnung «Waisenamt» wird in der Gesetzgebung durch die
 Bezeichnung «Vormundschaftsbehörde» ersetzt.
 III.
-Das Gesetz über die öffentliche Fürsorge vom 18. Mai 1964 317 wird wie folgt
+Das Gesetz über die öffentliche Fürsorge vom 18. Mai 1964 315 wird wie folgt
 geändert:
 
 Art. 24 und 60 lit. b werden aufgehoben.
@@ -1824,54 +1821,54 @@ In Art. 60 lit. c werden die Worte «sowie Versetzung in ein
 anderes Heim» gestrichen.
 IV.
 Das Gesetz über die Verhütung und Bekämpfung des Alkoholmissbrauchs
-vom 18. Juni 1968318 wird wie folgt geändert:
+vom 18. Juni 1968316 wird wie folgt geändert:
 Einweisung in eine Anstalt
 
 Art. 12.
-1 Der Alkoholgefährdete kann nach den Vorschriften des
-Zivilgesetzbuches über die fürsorgerische Freiheitsentziehung319
+1
+Der Alkoholgefährdete kann nach den Vorschriften des
+Zivilgesetzbuches über die fürsorgerische Freiheitsentziehung317
 in eine geeignete Anstalt eingewiesen werden.
 Art. 13 bis 19 werden aufgehoben.
 Rechtsschutz
 
 Art. 22.
 1 Der Rechtsschutz richtet sich nach dem Gesetz über die
-Verwaltungsrechtspflege320.
-2 Vorbehalten bleiben die Vorschriften des Gesetzes über die
+Verwaltungsrechtspflege318.
+2
+Vorbehalten bleiben die Vorschriften des Gesetzes über die
 Zivilrechtspflege über die Anfechtung der fürsorgerischen
 Freiheitsentziehung.
 
 Schlussbestimmungen des VII. Nachtragsgesetzes vom 11. Januar
-1996321
+1996319
 II.
 
 1.
-Das Gesetz über die öffentliche Fürsorge vom 18. Mai 1964 322 wird wie folgt
+Das Gesetz über die öffentliche Fürsorge vom 18. Mai 1964 320 wird wie folgt
 geändert:
 Versorgung Minderjähriger
 
 Art. 25.
-1 Die Versorgung Minderjähriger richtet sich nach den
-Vorschriften des Schweizerischen Zivilgesetzbuches323, auch
+1
+Die Versorgung Minderjähriger richtet sich nach den
+Vorschriften des Schweizerischen Zivilgesetzbuches321, auch
 wenn die öffentliche Fürsorge die Kosten zu tragen hat.
 2.
-
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 324 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 322 wird wie
 folgt geändert:
 Klagefälle
 
 Art. 71a.
-1
-Die Verwaltungsrekurskommission beurteilt Anfechtungen:
+1 Die Verwaltungsrekurskommission beurteilt Anfechtungen:
 a)der fürsorgerischen Freiheitsentziehung gemäss Art. 314a,
 397a bis 397f, 405a und 406 des Schweizerischen
-Zivilgesetzbuches325;
+Zivilgesetzbuches323;
 b)der Bevormundung, Verbeiratung und Verbeiständung von
 Erwachsenen gemäss Art. 369 bis 372 und 392 bis 395 des
-Schweizerischen Zivilgesetzbuches326.
+Schweizerischen Zivilgesetzbuches324.
 Art. 71c Abs. 1.
-1
-Die Klage gegen die fürsorgerische Freiheitsentziehung muss
+1 Die Klage gegen die fürsorgerische Freiheitsentziehung muss
 keine Begründung enthalten.
 Art. 71c Abs. 2.
 1
@@ -1879,52 +1876,55 @@ Wird die fürsorgerische Freiheitsentziehung angefochten,
 veranlasst der Präsident unverzüglich eine richterliche
 Einvernahme.
 Art. 71d erster Satz.
-1 Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich
+1
+Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich
 die richterliche Beurteilung sachgemäss nach den Vorschriften
 über den Rekurs und ergänzend nach den Vorschriften des
 zweiten Teils dieses Gesetzes über das Verfahren vor den
 Verwaltungsbehörden.
 3.
-Das Zivilprozessgesetz vom 27. September 1990 327 wird wie folgt geändert:
+Das Zivilprozessgesetz vom 27. September 1990 325 wird wie folgt geändert:
 Einzelrichter des Kantonsgerichtes
 a) allgemein
 
 Art. 16.
-1 Ein Einzelrichter des Kantonsgerichtes ist zuständig für
+1
+Ein Einzelrichter des Kantonsgerichtes ist zuständig für
 Rekurse gegen:
 a)Entscheide des Bezirksgerichtspräsidenten, des
 Arbeitsgerichtes, der Gerichtskommission und des
 Bezirksgerichtes;
 b)Verfügungen und Entscheide des zuständigen Departementes,
 soweit es das Einführungsgesetz zum Schweizerischen
-Zivilgesetzbuch328 vorsieht.
+Zivilgesetzbuch326 vorsieht.
 Art. 20 Abs. 1 lit. b.
-1 Das Kantonsgericht in der Besetzung von drei Richtern ist
+1
+Das Kantonsgericht in der Besetzung von drei Richtern ist
 zuständig für:
 b)Berufungen gegen Verfügungen und Entscheide des
 zuständigen Departementes, soweit es das Einführungsgesetz
-zum Schweizerischen Zivilgesetzbuch329 vorsieht;
+zum Schweizerischen Zivilgesetzbuch327 vorsieht;
 Art. 217 lit.c (neu).
-1
-Der Rekurs an den Einzelrichter des Kantonsgerichtes ist
+1 Der Rekurs an den Einzelrichter des Kantonsgerichtes ist
 zulässig gegen:
 c)Verfügungen und Entscheide des zuständigen Departementes,
 soweit es das Einführungsgesetz zum Schweizerischen
-Zivilgesetzbuch vorsieht330.
+Zivilgesetzbuch vorsieht328.
 Art. 224 Abs. 2.
-1 Sie ist zulässig gegen Verfügungen und Entscheide des
+1
+Sie ist zulässig gegen Verfügungen und Entscheide des
 zuständigen Departementes, soweit es das Einführungsgesetz
-zum Schweizerischen Zivilgesetzbuch331 vorsieht.
+zum Schweizerischen Zivilgesetzbuch329 vorsieht.
 IV.
 Die Zuständigkeit der Instanz, bei der ein Verfahren im Zeitpunkt des
 Vollzugsbeginns dieses Nachtragsgesetzes anhängig ist, dauert nach
 bisherigem Recht weiter.
-
 Entscheide des Bezirksgerichtes und des zuständigen Departementes über die
 Bevormundung, Verbeiratung und Verbeiständung sind nach bisherigem
 Recht weiterziehbar.
 
-Schlussbestimmungen des VIII. Nachtragsgesetzes vom 1. April 2004332
+Schlussbestimmungen des VIII. Nachtragsgesetzes vom 1. April 2004330
+
 III.
 Die nach bisherigem Recht zuständige Instanz schliesst Verfahren, die bei
 Vollzugsbeginn dieses Erlasses bei ihr hängig sind, nach bisherigem Recht ab.
@@ -1978,7 +1978,8 @@ II. NG zum AnwG vom 7. November 2002, nGS 37-102 (sGS 963.70);
 Abschnitt VI des III. Nachtrags zum GerG vom 7. November 2002, nGS 3854 (sGS 941.1); VIII. Nachtrag vom 1. April 2004, nGS 39-63; Abschnitt II
 Ziff. 2 der V über die Änderung des Gesundheitsgesetzes vom 6. Dezember
 2005, nGS 41-5 (sGS 311.110); Abschnitt II Ziff. 24 des V. Nachtrags zur
-VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
+VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1); Abschnitt II des VI.
+Nachtrags VRP vom 17. Juni 2007, nGS 42-99 (sGS 951.1).
 2 Art. 52 Schlusstitel zum Schweizerischen Zivilgesetzbuch vom
 10. Dezember 1907, SR 210.
 3 ABl 1910 II, 353.
@@ -1986,13 +1987,13 @@ VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 5 Aufgehoben durch Art. 312 ZPG.
 6 Fassung gemäss VIII. Nachtrag.
 7 Aufgehoben durch NG zum StVG.
-
 8 Fassung gemäss VIII. Nachtrag.
 9 Fassung gemäss VIII. Nachtrag.
 10 Geändert durch NG zum GG.
 11 Fassung gemäss VIII. Nachtrag.
 12 Geändert durch V. Nachtrag zur VRP.
 13 Fassung gemäss VIII. Nachtrag.
+
 14 Art. 360b des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
@@ -2059,13 +2060,13 @@ SR 210.
 66 Aufgehoben durch Art. 312 ZPG.
 67 Aufgehoben durch Art. 312 ZPG.
 68 Aufgehoben durch Art. 312 ZPG.
-
 69 Vgl. Abschnitt II des VI. NG.
 70 Vgl. Abschnitt II des VI. NG.
 71 Geändert durch II. NG zum VG.
 72 ZStV, sGS 912.1.
 73 Eingefügt durch II. NG zum VG.
 74 Geändert durch Art. 219 OG.
+
 75 Geändert durch Art. 219 OG.
 76 Art. 24 KV, sGS 111.1; KonfG, sGS 171.1; VKK, sGS 173.5; VERK,
 sGS 175.1.
@@ -2132,13 +2133,13 @@ SR 211.222.338.
 126 Eingefügt durch SHG.
 127 Eingefügt durch SHG.
 128 Aufgehoben durch V. NG.
-
 129 Aufgehoben durch VII. NG.
 130 Aufgehoben durch VII. NG.
 131 Fassung gemäss VI. NG.
 132 Fassung gemäss VI. NG.
 133 Fassung gemäss VII. NG.
 134 Eingefügt durch VII. NG.
+
 135 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
 136 Fassung gemäss VII. NG.
 137 Aufgehoben durch StVG.
@@ -2205,13 +2206,13 @@ durch V. NG.
 191 Aufgehoben durch VII. NG.
 192 Abs. 3 und 4 aufgehoben durch ZPG.
 193 Abs. 6 aufgehoben durch ZPG.
-
 194 Geändert durch BauG.
 195 Eingefügt durch BauG.
 196 Geändert durch BauG.
 197 Geändert durch BauG.
 198 Eingefügt durch BauG.
 199 Aufgehoben durch ZPG.
+
 200 sGS 853.
 201 sGS 854.
 202 Fassung gemäss NG.
@@ -2237,139 +2238,126 @@ durch V. NG.
 221 V betreffend den Schutz von Naturkörpern und Altertümern, sGS
 271.51; V über das Strahlen, sGS 271.52.
 222 NSV, sGS 671.1.
-223 Geändert durch BauG.
-224 Eingefügt durch Art. 128 lit. e VRP; geändert durch BauG.
-225 Art. 45 VRP, sGS 951.1.
-226 Aufgehoben durch MelG.
-227 Aufgehoben durch MelG.
-228 sGS 734.
-229 Fassung gemäss VII. NG.
-230 Aufgehoben durch BauG.
-231 Aufgehoben durch BauG.
-232 Aufgehoben durch GNG.
-233 Aufgehoben durch ZPG.
-234 sGS 732 und 734.
-235 Vgl. auch Art. 181 und 188 StG, sGS 811.1.
-236 Geändert durch II. NG zum FSG.
-237 sGS 873.1.
-238 Geändert durch EG zum eidg Gewässerschutzgesetz.
-239 sGS 732.
-240 sGS 734.
-241 sGS 752.
-242 sGS 633.
-243 Eingefügt durch II. NG zum FSG.
-244 Eingefügt durch FSG.
-245 Art. 23 Abs. 3 und Art. 27 Abs. 3 FSG, sGS 871.1.
-246 Eingefügt durch StG.
-247 sGS 811.1.
-248 Aufgehoben durch VII. NG.
-249 Aufgehoben durch V über die amtlichen Grundstückschätzungen.
-250 Aufgehoben durch VG.
-251 Aufgehoben durch GGS.
-252 Art. 842 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+223 Aufgehoben durch VI. Nachtrag zum VRP.
+224 Aufgehoben durch MelG.
+225 Aufgehoben durch MelG.
+226 sGS 734.
+227 Fassung gemäss VII. NG.
+228 Aufgehoben durch BauG.
+229 Aufgehoben durch BauG.
+230 Aufgehoben durch GNG.
+231 Aufgehoben durch ZPG.
+232 sGS 732 und 734.
+233 Vgl. auch Art. 181 und 188 StG, sGS 811.1.
+234 Geändert durch II. NG zum FSG.
+235 sGS 873.1.
+236 Geändert durch EG zum eidg Gewässerschutzgesetz.
+237 sGS 732.
+238 sGS 734.
+239 sGS 752.
+240 sGS 633.
+241 Eingefügt durch II. NG zum FSG.
+242 Eingefügt durch FSG.
+243 Art. 23 Abs. 3 und Art. 27 Abs. 3 FSG, sGS 871.1.
+244 Eingefügt durch StG.
+245 sGS 811.1.
+246 Aufgehoben durch VII. NG.
+247 Aufgehoben durch V über die amtlichen Grundstückschätzungen.
+248 Aufgehoben durch VG.
+249 Aufgehoben durch GGS.
+250 Art. 842 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-253 Art. 33 SchlT zum Schweizerischen Zivilgesetzbuch vom 10. Dezember
+251 Art. 33 SchlT zum Schweizerischen Zivilgesetzbuch vom 10. Dezember
 1907.
-254 Aufgehoben durch VII. NG.
-255 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
-256 Geändert durch DelG.
-257 Eingefügt durch Art. 17 UeStG.
-258 Aufgehoben durch VII. NG.
-259 Fassung gemäss Ziff. 30 lit. m des Bereinigungsgesetzes.
-260 Fassung gemäss VIII. Nachtrag.
-261 In der Stadt St.Gallen bestehen die Grundbuchkreise St.Gallen, St.Fiden
-
+252 Aufgehoben durch VII. NG.
+253 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
+254 Geändert durch DelG.
+255 Eingefügt durch Art. 17 UeStG.
+256 Aufgehoben durch VII. NG.
+257 Fassung gemäss Ziff. 30 lit. m des Bereinigungsgesetzes.
+258 Fassung gemäss VIII. Nachtrag.
+259 In der Stadt St.Gallen bestehen die Grundbuchkreise St.Gallen, St.Fiden
 und Bruggen.
-262 Fassung gemäss VII. NG.
-263 V über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter,
+260 Fassung gemäss VII. NG.
+261 V über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter,
 sGS 914.45.
-264 Aufgehoben durch NG zum VG.
-265 Geändert durch DelG.
-266 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
+262 Aufgehoben durch NG zum VG.
+263 Geändert durch DelG.
+264 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
+265 Geändert durch VermG.
+
+266 Fassung gemäss VII. NG.
 267 Geändert durch VermG.
 268 Fassung gemäss VII. NG.
-269 Geändert durch VermG.
-270 Fassung gemäss VII. NG.
-271 GBBV, sGS 914.31.
-272 bGS 3, 523 (aufgehoben). Siehe nunmehr Art. 45 GNG, sGS 751.1.
-273 Fassung gemäss VII. NG.
-274 Art. 949a des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+269 GBBV, sGS 914.31.
+270 bGS 3, 523 (aufgehoben). Siehe nunmehr Art. 45 GNG, sGS 751.1.
+271 Fassung gemäss VII. NG.
+272 Art. 949a des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-275 Fassung gemäss VII. NG.
-276 Geändert durch Bereinigungsgesetz.
-277 Geändert durch Bereinigungsgesetz.
-278 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
-279 Zweiter Satz geändert durch DelG.
-280 Art. 820 und 821 des Schweizerischen Zivilgesetzbuchs vom 10.
+273 Fassung gemäss VII. NG.
+274 Geändert durch Bereinigungsgesetz.
+275 Geändert durch Bereinigungsgesetz.
+276 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
+277 Zweiter Satz geändert durch DelG.
+278 Art. 820 und 821 des Schweizerischen Zivilgesetzbuchs vom 10.
 Dezember 1907, SR 210, SR 210.
+279 Fassung gemäss VII. NG.
+280 V über das Alpbuch, sGS 914.41.
 281 Fassung gemäss VII. NG.
-282 V über das Alpbuch, sGS 914.41.
-283 Fassung gemäss VII. NG.
-284 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11; siehe ferner
+282 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11; siehe ferner
 sGS 914.
-285 Eingefügt durch III. NG
-286 Fassung gemäss IV. NG.
-287 Eingefügt durch III. NG; aufgehoben durch ZPG.
-288 Eingefügt durch GG.
-289 Fassung gemäss VII. NG.
-290 Aufgehoben durch VIII. Nachtrag.
-291 Geändert durch II. Nachtrag zum AnwG.
-292 sGS 963.70
-293 Aufgehoben durch VIII. Nachtrag.
-294 Aufgehoben durch VIII. Nachtrag.
-295 Überholt durch Art. 9 des Schlusstitels zum Schweizerischen
+283 Eingefügt durch III. NG
+284 Fassung gemäss IV. NG.
+285 Eingefügt durch III. NG; aufgehoben durch ZPG.
+286 Eingefügt durch GG.
+287 Fassung gemäss VII. NG.
+288 Aufgehoben durch VIII. Nachtrag.
+289 Geändert durch II. Nachtrag zum AnwG.
+290 sGS 963.70
+291 Aufgehoben durch VIII. Nachtrag.
+292 Aufgehoben durch VIII. Nachtrag.
+293 Überholt durch Art. 9 des Schlusstitels zum Schweizerischen
 Zivilgesetzbuch vom 10. Dezember 1907, SR 210, Änderung vom 5. Oktober
 1984 (AS 1986, 122).
-296 sGS 915.1.
-297 Überholt durch Art. 314 lit. a ZPG, sGS 961.2.
-298 Fassung gemäss VII. NG.
-299 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
-300 Art. 33 KV, sGS 111.1, wurde formell nicht aufgehoben (vgl. Art. 114
+294 sGS 915.1.
+295 Überholt durch Art. 314 lit. a ZPG, sGS 961.2.
+296 Fassung gemäss VII. NG.
+297 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
+298 Art. 33 KV, sGS 111.1, wurde formell nicht aufgehoben (vgl. Art. 114
 ff. KV).
-301 Überholt durch Nachtrag zur KV (Stimmrecht und Wahlart) vom 2.
+299 Überholt durch Nachtrag zur KV (Stimmrecht und Wahlart) vom 2.
 Oktober 1949 (ABl 1945, 435; GS 19, 359; sGS 111.1).
+300 Überholt durch Art. 4 GGA, sGS 0.1.
+301 Überholt durch Art. 65 MelG, sGS 633.1.
 302 Überholt durch Art. 4 GGA, sGS 0.1.
-303 Überholt durch Art. 65 MelG, sGS 633.1.
-304 Überholt durch Art. 4 GGA, sGS 0.1.
-305 Überholt durch Art. 71 EntG, sGS 735.1.
-306 Überholt durch Art. 44 lit. a FoG, sGS 651.1.
+303 Überholt durch Art. 71 EntG, sGS 735.1.
+304 Überholt durch Art. 44 lit. a FoG, sGS 651.1.
+305 Überholt durch Art. 4 GGA, sGS 0.1.
+306 Überholt durch Art. 12 Ziff. 1 bzw. Art. 4 GGA, sGS 0.1.
 307 Überholt durch Art. 4 GGA, sGS 0.1.
-308 Überholt durch Art. 12 Ziff. 1 bzw. Art. 4 GGA, sGS 0.1.
-309 Überholt durch Art. 4 GGA, sGS 0.1.
-310 nGS 9, 671.
-311 sGS 381.1.
-312 nGS 7, 667.
-313 nGS 13-5.
-314 sGS 121.1.
-315 BG über Erwerb und Verlust des Schweizer Bürgerrechts
+308 nGS 9, 671.
+309 sGS 381.1.
+310 nGS 7, 667.
+311 nGS 13-5.
+312 sGS 121.1.
+313 BG über Erwerb und Verlust des Schweizer Bürgerrechts
 (Bürgerrechtsgesetz) vom 29. September 1952, SR 141.0.
-316 nGS 16-12.
-317 sGS 381.1.
-318 nGS 31-10 (sGS 385.1).
-319 Art. 397a ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+314 nGS 16-12.
+315 sGS 381.1.
+316 nGS 31-10 (sGS 385.1).
+317 Art. 397a ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-320 sGS 951.1.
-321 nGS 31-53.
-322 sGS 381.1.
+318 sGS 951.1.
+319 nGS 31-53.
+320 sGS 381.1.
+321 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+322 sGS 951.1.
+323 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+324 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+325 sGS 961.2.
+326 sGS 911.1.
+327 sGS 911.1.
+328 sGS 911.1.
 
-323
-324
-325
-326
-327
-328
-329
-330
-331
-332
-
-Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-sGS 951.1.
-Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-sGS 961.2.
-sGS 911.1.
-sGS 911.1.
-sGS 911.1.
-sGS 911.1.
-nGS 39-63.
+329 sGS 911.1.
+330 nGS 39-63.
