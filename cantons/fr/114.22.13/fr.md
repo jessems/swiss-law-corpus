@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22886/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/22887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ du 8 avril 1997
 concernant la détention en matière de droit des étrangers
 
 Le Conseil d’Etat du canton de Fribourg
-Vu la modification du 8 octobre 1996 de l’article 5b de la loi du 17
-novembre 1933 d’application de la loi fédérale du 26 mars 1931 sur le
+Vu la modification du 8 octobre 1996 de l’article 5b de la loi du
+17 novembre 1933 d’application de la loi fédérale du 26 mars 1931 sur le
 séjour et l’établissement des étrangers ;
 Sur la proposition de la Direction de la justice, de la police et des affaires
 militaires,
@@ -60,10 +60,11 @@ entraînant des frais. Le montant de l’indemnité due peut être prélevé sur
 pécule ou sur le compte personnel du détenu.
 Art. 4
 c) Dérogations en faveur des mineurs
-Lors de l’application du présent règlement, le chef du Service des prisons
-(ci-après : le chef du Service) tient compte du jeune âge du détenu. Il peut
-à cet effet, après avoir consulté le Service de la population et des migrants,
-y déroger en faveur des détenus mineurs.
+Lors de l’application du présent règlement, le chef du Service de
+l’application des sanctions pénales et des prisons (ci-après : le chef du
+Service) tient compte du jeune âge du détenu. Il peut à cet effet, après
+avoir consulté le Service de la population et des migrants, y déroger en
+faveur des détenus mineurs.
 II. Lieu d’exécution de la détention
 Art. 5
 
@@ -88,16 +89,15 @@ III. Régime de détention
 Art. 7
 Communications
 Le Service de la population et des migrants et le Tribunal administratif
-communiquent au chef du Service de l’établissement leurs décisions
-
+communiquent au chef du Service leurs décisions concernant la détention
 2
 
 Détention en matière de droit des étrangers – R
 
 114.22.13
 
-concernant la détention et les éventuelles particularités du régime de
-détention applicables au détenu.
+et les éventuelles particularités du régime de détention applicables au
+détenu.
 Art. 8
 Formalités d’entrée
 1 Tout nouvel arrivant à l’établissement est inscrit dans le registre d’écrou,
@@ -107,7 +107,7 @@ l’heure d’entrée.
 son aptitude à supporter son incarcération, l’assistance d’un médecin ou de
 l’infirmière de prison est requise.
 3 Un entretien d’entrée a lieu avec le surveillant-chef ou l’un de ses
-remplaçants de l’établissement, en principe dans les quarante-huit heures.
+remplaçants, en principe dans les quarante-huit heures.
 Art. 9
 
 Information
@@ -146,6 +146,7 @@ Détention en matière de droit des étrangers – R
 4 L’argent est déposé contre quittance. Le détenu peut en disposer. Sur
 
 demande, il est informé de la situation de son compte.
+
 Art. 11
 
 Inventaire et restitution
@@ -180,8 +181,8 @@ Art. 15
 
 Occupations
 a) Principe
-1 Le surveillant-chef ou l’un de ses remplaçants de l’établissement propose
-aux détenus, dans la mesure du possible, des travaux et des occupations.
+1 Le surveillant-chef ou l’un de ses remplaçants propose aux détenus, dans
+la mesure du possible, des travaux et des occupations.
 2 Les détenus peuvent se procurer eux-mêmes un travail, dans les limites
 compatibles avec la bonne marche de l’établissement.
 3 A l’exception du service intérieur, les détenus ne peuvent être astreints au
@@ -523,8 +524,8 @@ Service.
 Art. 51
 Plaintes
 détenu a le droit de formuler des plaintes contre les membres du
-personnel et contre le chef du Service. La plainte doit être déposée dans les
-dix jours qui suivent le comportement incriminé.
+personnel des prisons et contre le chef du Service. La plainte doit être
+déposée dans les dix jours qui suivent le comportement incriminé.
 2 Les plaintes à l’encontre du personnel sont adressées au chef du Service,
 oralement ou par écrit ; la plainte orale est consignée dans un procèsverbal, signé par le détenu.
 3 Les plaintes contre le chef du Service sont déposées sous pli fermé auprès

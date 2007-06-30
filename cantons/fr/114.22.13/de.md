@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22886/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/22887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "pdf"
 ---
@@ -64,10 +64,11 @@ abgezogen werden.
 Art. 4
 c) Abweichungen zugunsten der Minderjährigen
 Bei der Anwendung dieses Reglements berücksichtigt der Vorsteher des
-Amtes für Gefängnisse (der Amtsvorsteher) das Alter eines minderjährigen
-Inhaftierten. Er kann zu diesem Zweck, nach Einholen der Stellungnahme
-des Amtes für Bevölkerung und Migration, zugunsten der minderjährigen
-Inhaftierten vom Reglement abweichen.
+Amtes für Straf- und Massnahmenvollzug und Gefängnisse (der
+Amtsvorsteher) das Alter eines minderjährigen Inhaftierten. Er kann zu
+diesem Zweck, nach Einholen der Stellungnahme des Amtes für
+Bevölkerung und Migration, zugunsten der minderjährigen Inhaftierten
+vom Reglement abweichen.
 II. Ort des Vollzugs der Haft
 Art. 5
 
@@ -115,7 +116,7 @@ des Datums und des Zeitpunkts des Eintritts.
 seiner Hafterstehungsfähigkeit, so wird ein Arzt oder die
 Gefängniskrankenschwester beigezogen.
 3 In der Regel findet innert 48 Stunden ein Eintrittsgespräch mit dem
-Oberaufseher oder einer seiner Stellvertreter statt.
+Oberaufseher oder einem seiner Stellvertreter statt.
 Art. 9
 Information
 1 Jeder Inhaftierte muss die Möglichkeit haben, in dieses Reglement
@@ -403,7 +404,8 @@ Die Inhaftierten dürfen vom ersten Tag an die Fernseh- und
 Radioapparate benützen, die ihnen von der Anstalt zur Verfügung gestellt
 werden. Eigene Fernseh- und Radioapparate sind nicht erlaubt.
 2 Der Besitz und der Gebrauch anderer Apparate und Instrumente wird
-vom Oberaufseher oder einer seiner Stellvertreter von Fall zu Fall geregelt.
+vom Oberaufseher oder einem seiner Stellvertreter von Fall zu Fall
+geregelt.
 1
 
 Art. 36
@@ -443,7 +445,6 @@ Einschränkungen
 1 Die Besuche und andere Kontakte zur Aussenwelt können aus Ordnungs-
 
 oder Sicherheitsgründen eingeschränkt oder aufgehoben werden. Wird ein
-
 9
 
 Vollzug der Haft im Bereich des Ausländerrechts – R
@@ -572,13 +573,13 @@ Unterredung
 Der Inhaftierte hat Anspruch darauf, sich mit dem Oberaufseher oder mit
 dem Amtsvorsteher auszusprechen.
 Art. 51
-
 Aufsichtsbeschwerde
+Der Inhaftierte hat das Recht, sich über das Verhalten des
+Gefängnispersonals oder des Amtsvorstehers zu beschweren. Die
+Beschwerde muss innert zehn Tagen nach dem beanstandeten Verhalten
+eingereicht werden.
 
-1 Der Inhaftierte hat das Recht, sich über das Verhalten des Personals oder
-
-des Amtsvorstehers zu beschweren. Die Beschwerde muss innert zehn
-Tagen nach dem beanstandeten Verhalten eingereicht werden.
+1
 
 12
 
