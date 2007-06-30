@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/57884/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/57886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "pdf"
 ---
@@ -725,10 +725,10 @@ gemäss § 42 der Verordnung.
 
 § 44 38
 
-Kantonales Amt für Hochbauten und Immobilien 39
+Kantonale Dienststelle Immobilien 39
 
-Das kantonale Amt für Hochbauten und Immobilien begutachtet das angemeldete Projekt, das Vorprojekt
-und das definitive Projekt, ermittelt die anrechenbaren Baukosten und prüft die Bauabrechnung. Es kann
+Die kantonale Dienststelle Immobilien 39 begutachtet das angemeldete Projekt, das Vorprojekt und das
+definitive Projekt, ermittelt die anrechenbaren Baukosten und prüft die Bauabrechnung. Sie kann
 verwaltungsexterne Baufachleute beiziehen.
 1
 
@@ -742,7 +742,7 @@ Die Kosten der Begutachtung gehen zu Lasten der Trägerschaft des Heims.
 
 4
 
-Das kantonale Amt für Hochbauten und Immobilien erstattet dem Kantonalen Sozialamt Bericht.
+Die kantonale Dienststelle Immobilien 39 erstattet dem Kantonalen Sozialamt Bericht.
 
 § 45
 
@@ -1042,8 +1042,8 @@ Absatz 3 53
 
 Rechnungsstellung
 
-Das Kantonale Sozialamt erstellt in Zusammenarbeit mit dem Amt für Statistik eine Übersicht über die
-Beiträge des Lastenausgleichspools. Diese ist den Gemeinden bis 30. September des Abrechnungsjahres
+Das Kantonale Sozialamt erstellt in Zusammenarbeit mit der Dienststelle Statistik 54a eine Übersicht über
+die Beiträge des Lastenausgleichspools. Diese ist den Gemeinden bis 30. September des Abrechnungsjahres
 zuzustellen.
 1
 
@@ -1056,7 +1056,7 @@ Abrechnungsjahres aus.
 3
 
 X. Übergangs- und Schlussbestimmungen
-§ 59 54a
+§ 59 54b
 § 60
 
 Weisungen und Formulare
@@ -1157,9 +1157,9 @@ bisherige Unterabsatz g wurde zu Unterabsatz h.
 36 Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
 37 Aufgehoben durch Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
 38 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 366).
-39 Gemäss Änderung vom 23. September 2003 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde die Bezeichnung «Hochbauamt»
-durch «Amt für Hochbauten und Immobilien» ersetzt.
+39 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und
+Immobilien» durch «Dienststelle Immobilien» ersetzt.
 40 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 41 SRL Nr. 610
 42 Gemäss Änderung vom 9. April 1991, in Kraft seit dem 1. Mai 1991 (G 1991 130), wurden die Absätze 1 –3 neu gefasst und die Absätze
@@ -1179,7 +1179,10 @@ durch «Amt für Hochbauten und Immobilien» ersetzt.
 53 Gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298), wurde Absatz 2 neu gefasst und Absatz 3
 aufgehoben.
 54 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
-54a Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+54a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch
+«Dienststelle Statistik» ersetzt.
+54b Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 55 Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 56 Eingefügt durch Änderung vom 21. Januar 2005, in Kraft seit dem 1. Februar 2005 (G 2005 15).
 57 SRL Nr. 603
