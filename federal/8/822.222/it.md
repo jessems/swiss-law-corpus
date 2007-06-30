@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/480_480_480"
 title: "Ordinanza del 6 maggio 1981 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti (OLR 2)"
 short: "OLR 2"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20061101-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ il trasporto di persone e di automobili pesanti
 822.222
 
 (OLR2)1
-del 6 maggio 1981 (Stato 9 maggio 2006)
+del 6 maggio 1981 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 56 e 103 della legge federale del 19 dicembre 19582
@@ -49,11 +49,6 @@ c.
 
 OAV per l’ordinanza del 20 novembre 19598 sull’assicurazione dei veicoli;
 
-d.
-
-OAC per l’ordinanza del 27 ottobre 19769 sull’ammissione alla circolazione
-di persone e veicoli;
-
 RU 1981 480
 1
 Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
@@ -81,6 +76,11 @@ RS 741.31
 822.222
 
 Tutela dei lavoratori
+
+d.
+
+OAC per l’ordinanza del 27 ottobre 19769 sull’ammissione alla circolazione
+di persone e veicoli;
 
 e.
 
@@ -182,9 +182,9 @@ veicoli noleggiati con autista.20
 2 Se un conducente circola all’estero con un veicolo immatricolato in Svizzera, per il
 
 quale, oltre a quello del conducente, è ammesso un numero di posti a sedere di
-8 persone al massimo, la presente ordinanza è applicabile nella misura in cui gli accordi internazionali ratificati dalla Svizzera non contengano prescrizioni più severe.
-Per conducenti di veicoli con più di 8 posti a sedere oltre a quello del conducente è
-applicabile l’OLR 1.21
+8 persone al massimo, la presente ordinanza è applicabile nella misura in cui gli
+accordi internazionali ratificati dalla Svizzera non contengano prescrizioni più
+severe. Per conducenti di veicoli con più di 8 posti a sedere oltre a quello del conducente è applicabile l’OLR 1.21
 3 I conducenti che circolano in Svizzera con veicoli immatricolati all’estero (condu-
 
 centi di veicoli stranieri) sono tenuti a osservare gli articoli 7–11 della presente
@@ -888,10 +888,8 @@ Comuni.
 3 I Cantoni sorvegliano l’applicazione delle prescrizioni comunali.
 4 I Cantoni possono prescrivere che i conducenti di tassì debbano riempire, al posto
 
-del libretto di lavoro (art. 17 e 18), carte di lavoro che applicheranno al parabrezza
-del veicolo in maniera ben visibile. Le carte di lavoro devono contenere le principali
-indicazioni previste nel libretto di lavoro e soggiacciono all’approvazione dell’Ufficio federale.
-Art. 2643
+del libretto di lavoro (art. 17 e 18), carte di lavoro. Le carte di lavoro devono contenere le principali indicazioni previste nel libretto di lavoro.43
+Art. 2644
 Art. 27
 
 Conducente a titolo accessorio
@@ -911,6 +909,21 @@ casalinghe, pensionati), l’autorità d’esecuzione stabilisce un numero d’o
 base di durata del lavoro, nella misura in cui ciò s’imponga a causa dell’occupazione
 nella loro professione principale o a titolo privato.
 
+42
+43
+44
+
+14
+
+Abrogato dal n. I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1701).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 4028).
+
+Durata del lavoro – Autisti
+
+822.222
+
 Capo 6:
 Disposizioni penali, perseguimento penale,
 provvedimenti amministrativi
@@ -920,30 +933,12 @@ Disposizioni penali
 
 1 Chiunque viola le disposizioni sulla durata del lavoro, della guida e del riposo
 
-(art. 5–13) è punito con l’arresto o con la multa.
-42
-43
+(art. 5–13) è punito con la multa.45
+2 È punito con la multa chiunque viola le disposizioni sul controllo (art. 15–23), in
 
-14
-
-Abrogato dal n. I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1701).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 4028).
-
-Durata del lavoro – Autisti
-
-822.222
-
-2 Chiunque contravviene alle disposizioni sul controllo (art. 15–23), segnatamente:44
-
-a.
-
-chi non fa uso dei mezzi di controllo oppure non li usa correttamente;
-
-b.
-
-chi non mantiene l’odocronografo in funzione, lo adopera scorrettamente o
-falsifica le registrazioni;
-
+particolare chi:46
+a.47 non fa uso dei mezzi di controllo oppure non li usa correttamente;
+b.48 non mantiene l’odocronografo in funzione, lo adopera scorrettamente o falsifica le registrazioni;
 c.
 
 chi fa iscrizioni inveritiere o incomplete su un documento di controllo, in
@@ -954,13 +949,12 @@ oppure ne rende difficile la lettura;
 d.
 
 chi ostacola l’autorità d’esecuzione nei suoi controlli, rifiuta a essa l’accesso
-all’azienda o la consegna dei documenti di controllo o le informazioni necessarie oppure le rilascia informazioni inveritiere,
-è punito con l’arresto o con la multa.
+all’azienda o la consegna dei documenti di controllo o le informazioni necessarie oppure le rilascia informazioni inveritiere.
 
 3 Chiunque
 
 contravviene agli obblighi o alle prescrizioni da osservare giusta le
-disposizioni speciali (art. 25 e 27) è punito con l’arresto o con la multa.45
+disposizioni speciali (art. 25 e 27) è punito con la multa.49
 
 4 Il datore di lavoro che induce un conducente a commettere un atto punibile ai sensi
 
@@ -976,7 +970,30 @@ stata commessa, il Cantone che l’accerta è pure competente.
 2 Il perseguimento penale deve essere portato a conoscenze dell’autorità d’esecu-
 
 zione del Cantone nel quale il veicolo è immatricolato.
+
+45
+46
+47
+48
+49
+
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+
+15
+
+822.222
 Art. 30
+
+Tutela dei lavoratori
 
 Provvedimenti amministrativi
 
@@ -993,20 +1010,6 @@ Compiti dei Cantoni
 
 per l’esecuzione e presentano ogni due anni una relazione all’Ufficio federale.
 2 Le autorità d’esecuzione effettuano controlli sulla strada e nelle aziende.
-44
-45
-
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995
-(RU 1995 4028).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995
-(RU 1995 4028).
-
-15
-
-822.222
-
-Tutela dei lavoratori
-
 3 I controlli delle aziende sono effettuati presso la sede sociale delle imprese o nelle
 
 succursali (art. 23 cpv. 4). Se la sede sociale dell’azienda non si trova nel Cantone
@@ -1023,7 +1026,7 @@ impongono. Se, in caso di denuncia, essa non interviene o prende provvedimenti
 insufficienti, l’autorità superiore e se necessario l’Ufficio federale ne possono essere
 investiti.
 
-Art. 3246
+Art. 3250
 
 Compiti della Confederazione
 
@@ -1033,24 +1036,38 @@ sente ordinanza da parte dei Cantoni; può impartire alle autorità d’esecuzio
 2 Il DATEC può emanare istruzioni generali per l’applicazione della presente ordi-
 
 nanza.
-Art. 33
 
-Abrogazione del diritto precedente
-
-L’ordinanza del 18 gennaio 196647 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore è abrogata.
-Art. 34
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° settembre 1981.
-
-46
-
-47
+50
 
 16
 
 Nuovo testo giusta il n. 13 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
 (RS 172.217.1).
+
+Durata del lavoro – Autisti
+
+Art. 33
+
+822.222
+
+Abrogazione del diritto precedente
+
+L’ordinanza del 18 gennaio 196651 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore è abrogata.
+Art. 34
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° settembre 1981.
+
+51
+
 [RU 1966 39, 1969 811 art. 36 n. 2, 1973 949, 1975 375]
+
+17
+
+822.222
+
+18
+
+Tutela dei lavoratori
