@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20070101-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulla tariffa delle dogane
 632.10
 
 (LTD)
-del 9 ottobre 1986 (Stato 10 ottobre 2006)
+del 9 ottobre 1986 (Stato 1° luglio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 28 e 29 della Costituzione federale1;
@@ -421,7 +421,7 @@ www.dogana.admin.ch (vedi RU 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art
 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514
 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 cpv. 2, 2002 3643, 2003 529
 art. 1, 2005 503 art. 1 e 2 5447 art. 1, 2006 867 art. 1 - 3; RS 641.51 all. n. 1,
-641.61 all. 2 n. 3; RU 2006 2995).
+641.61 all. 2 n. 3; RU 2006 2995 art. 1 - 3, 2007 2885 art. 1 2887 art. 1).
 Quest’ultime saranno parimenti riprese nella tariffa doganale pubblicata in virtù
 dell’art. 15 cpv. 2 della L sulla tariffa delle dogane del 9 ott. 1986 consultabile su internet
 all’indirizzo www.tares.ch.
