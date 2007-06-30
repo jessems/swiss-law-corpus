@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/29342/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/29344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
@@ -41,7 +41,6 @@ wenn dazu ein Polizeieinsatz notwendig wird;
 d) bei schwerer Gefahr oder bei Unfällen Beistand zu leisten;
 e) in einem Katastrophenfall Alarm auszulösen und erste Massnahmen zu
 ergreifen.
-
 1
 
 551.1
@@ -95,8 +94,8 @@ Einheit der Polizeigewalt
 1 Die Kantonspolizei übt die Gesamtheit ihrer Aufgaben auf dem ganzen
 Kantonsgebiet aus.
 2 Ihre Beamten allein sind befugt, polizeiliche Handlungen vorzunehmen
-und Zwang anzuwenden. Vorbehalten bleiben die vom Gesetz ausdrücklich
-anderen Beamten zugewiesenen Befugnisse.
+und Zwang anzuwenden. Vorbehalten bleiben die vom Gesetz
+ausdrücklich anderen Beamten zugewiesenen Befugnisse.
 
 2
 
@@ -176,6 +175,7 @@ a) Aufgaben
 Komplexität oder besonderen Natur den Einsatz der Sicherheitspolizei
 erfordern.
 3 Sie besorgt den Erkennungsdienst und führt die Polizeidossiers.
+
 Art. 13
 b) Standort
 Die Sicherheitspolizei ist in Freiburg stationiert.
@@ -326,6 +326,7 @@ Kantonspolizei – G
 2 Sie haben in bezug auf das Amtsgeheimnis dieselben Verpflichtungen
 
 wie die Polizeibeamten.
+
 4. KAPITEL
 Befugnisse der Polizei
 Art. 31
@@ -427,7 +428,9 @@ Eindringen in eine Wohnung in Notfällen
 Die Polizei kann, wenn nötig mit Gewalt, in eine Wohnung eindringen:
 a) wenn im Innern jemand um Hilfe ruft;
 b) im Falle schwerer und unmittelbar drohender Gefahr für Personen, die
-sich in der Wohnung und in deren Nähe befinden.
+sich in der Wohnung und in deren Nähe befinden;
+c) wenn ernsthafte Anzeichen für Gewalt, Drohungen oder
+Nachstellungen bestehen.
 Art. 37
 Körperlicher Zwang und Waffengebrauch
 1 Steht kein anderes Mittel zur Verfügung, so kann die Polizei in einer den
@@ -445,10 +448,9 @@ c) wenn eine Person, die für andere eine schwere und unmittelbar
 drohende Gefahr für Leib und Leben darstellt, sich durch Flucht der
 Festnahme oder der Haft zu entziehen versucht;
 d) um Geiseln zu befreien;
-e) um ein schweres und unmittelbar drohendes Verbrechen oder Vergehen
-an Einrichtungen zu verhindern, die der Allgemeinheit dienen und
-deren Zerstörung einen grossen Schaden anrichten würde.
-
+e) um ein schweres und unmittelbar drohendes Verbrechen oder
+Vergehen an Einrichtungen zu verhindern, die der Allgemeinheit
+dienen und deren Zerstörung einen grossen Schaden anrichten würde.
 10
 
 Kantonspolizei – G
@@ -525,6 +527,7 @@ Datensammlungen.
 den anderen Polizeidatensammlungen.
 3 Sie trennt in den Datensammlungen für Verbrechensermittlung die
 Personen mit Vorgängen von den anderen Personen.
+
 Art. 38f
 
 b) Reglement für die Bearbeitung der Datensammlungen für
@@ -595,10 +598,10 @@ b) Aufnahmen an öffentlichen Versammlungen
 fotografieren oder auf Film aufnehmen, wenn die konkrete Gefahr besteht,
 dass anlässlich dieser Versammlung oder im Zusammenhang damit
 Verbrechen oder Vergehen begangen werden.
-2 Sie vernichtet die Aufnahmen, sobald feststeht, dass diese zur Verfolgung
-von anlässlich der Versammlung begangenen strafbaren Handlungen nicht
-benötigt werden, spätestens jedoch drei Monate nach der Versammlung,
-wenn keine Untersuchung eröffnet wurde.
+2 Sie vernichtet die Aufnahmen, sobald feststeht, dass diese zur
+Verfolgung von anlässlich der Versammlung begangenen strafbaren
+Handlungen nicht benötigt werden, spätestens jedoch drei Monate nach der
+Versammlung, wenn keine Untersuchung eröffnet wurde.
 Art. 42
 Kosten
 1 Die Einsätze der Kantonspolizei erfolgen in der Regel unentgeltlich.
