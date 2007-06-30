@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV)"
 short: "VUV"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20061101-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,8 +16,8 @@ und Berufskrankheiten
 
 832.30
 
-(Verordnung über die Unfallverhütung [VUV])
-vom 19. Dezember 1983 (Stand am 24. Oktober 2006)
+(Verordnung über die Unfallverhütung, VUV)
+vom 19. Dezember 1983 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
@@ -1318,7 +1318,8 @@ Werkseilbahnen;
 technische Anlagen der Armee, die in Friedenszeiten von Arbeitnehmern der
 Regiebetriebe instandgehalten oder betrieben werden;
 
-10. Flugsicherungsanlagen (Art. 2 Abs. 3 Bst. d).
+10. Flugsicherungsanlagen (Art. 2 Abs. 3 Bst. d);
+11.59Druckgeräte.
 3 Die SUVA beaufsichtigt in allen Betrieben die Anwendung der Vorschriften über
 
 die Verhütung von besonderen in der Person des Arbeitnehmers liegenden Berufsunfallgefahren.
@@ -1348,13 +1349,10 @@ Der Zuständigkeitsbereich einer geeigneten Organisation nach Artikel 85 Absatz 
 zweiter Satz des Gesetzes (Fachorganisation) sowie deren Befugnis, Verfügungen zu
 erlassen, werden im Vertrag umschrieben, der zwischen der SUVA und der Fachorganisation abgeschlossen wird.
 
-2. Abschnitt: Koordinationskommission
-Art. 52
+59
 
-Koordination der Durchführungsbereiche
-
-Um die Zuständigkeitsbereiche der Durchführungsorgane aufeinander abzustimmen,
-kann die Koordinationskommission insbesondere:
+Eingefügt durch Art. 17 Abs. 2 der Druckgeräteverwendungsverordnung vom 15. Juni
+2007 (SR 832.312.12).
 
 21
 
@@ -1362,6 +1360,13 @@ kann die Koordinationskommission insbesondere:
 
 Verhütung von Unfällen und Berufskrankheiten
 
+2. Abschnitt: Koordinationskommission
+Art. 52
+
+Koordination der Durchführungsbereiche
+
+Um die Zuständigkeitsbereiche der Durchführungsorgane aufeinander abzustimmen,
+kann die Koordinationskommission insbesondere:
 a.
 
 die Aufgaben der Durchführungsorgane näher abgrenzen;
@@ -1374,7 +1379,7 @@ c.
 
 die eidgenössischen Durchführungsorgane des ArG oder die SUVA mit Aufgaben betrauen, die ein kantonales Durchführungsorgan mangels personeller, fachlicher oder sachlicher Mittel nicht erfüllen kann, dies bis das kantonale Organ über die erforderlichen Mittel verfügt.
 
-Art. 52a59
+Art. 52a60
 
 Richtlinien der Koordinationskommission
 
@@ -1389,7 +1394,7 @@ Vorschriften über die Arbeitssicherheit erfüllt, welche durch die Richtlinien 
 
 erfüllen, als dies die Richtlinien vorsehen, wenn er nachweist, dass die Sicherheit
 der Arbeitnehmer gleichermassen gewährleistet ist.
-Art. 5360
+Art. 5361
 
 Zuständigkeiten der Koordinationskommission
 
@@ -1410,27 +1415,24 @@ die Information und Instruktion der Arbeitgeber und Arbeitnehmer im
 Betrieb sowie die Information der Durchführungsorgane und die Aus- und
 Weiterbildung ihrer Mitarbeiter fördern;
 
-d.61 die Durchführungsorgane des ArG beauftragen, bestimmte in den Zuständigkeitsbereich der SUVA fallende Betriebe, Einrichtungen, Arbeitsmittel und
+d.62 die Durchführungsorgane des ArG beauftragen, bestimmte in den Zuständigkeitsbereich der SUVA fallende Betriebe, Einrichtungen, Arbeitsmittel und
 Bauarbeiten sowie bestimmte gesundheitsgefährdende Arbeiten zu melden;
-e.
-
-59
 60
 61
 
 22
 
-die Koordination der Anwendung dieser Verordnung mit derjenigen anderer
-Gesetzgebungen fördern;
-
 Eingefügt durch Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
 Fassung gemäss Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1393).
 
 832.30
 
 Verordnung
+
+e.
+
+die Koordination der Anwendung dieser Verordnung mit derjenigen anderer
+Gesetzgebungen fördern;
 
 f.
 
@@ -1468,7 +1470,11 @@ Anhören der interessierten Organisationen
 
 Vor wichtigen Beschlüssen muss die Koordinationskommission die interessierten
 Organisationen anhören. Als wichtige Beschlüsse gelten insbesondere:
-a.62 der Erlass von Richtlinien;
+a.63 der Erlass von Richtlinien;
+
+62
+63
+
 b.
 
 das Aufstellen von Sicherheitsprogrammen;
@@ -1487,23 +1493,22 @@ e.
 
 der Auftrag an die SUVA zum Abschluss eines Vertrages mit einer Fachorganisation (Art. 85 Abs. 3 Satz 2 UVG).
 
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
+
+23
+
+832.30
 Art. 58
+
+Verhütung von Unfällen und Berufskrankheiten
 
 Berichterstattung
 
 1 Die Durchführungsorgane erstatten der Koordinationskommission jährlich Bericht
 
 über ihre Tätigkeit auf dem Gebiete der Arbeitssicherheit.
-62
-
-Fassung gemäss Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
-
-23
-
-832.30
-
-Verhütung von Unfällen und Berufskrankheiten
-
 2 Die Koordinationskommission legt dem Bundesrat jährlich bis spätestens Ende Juli
 
 einen Bericht über ihre Tätigkeit im Vorjahr zur Genehmigung vor. Der genehmigte
@@ -1542,18 +1547,12 @@ Beratung
 
 1 Die Durchführungsorgane informieren die Arbeitgeber und die Arbeitnehmer oder
 
-deren Vertretung im Betrieb in zweckmässiger Weise über ihre Pflichten und Möglichkeiten zur Wahrung der Arbeitssicherheit.63
+deren Vertretung im Betrieb in zweckmässiger Weise über ihre Pflichten und Möglichkeiten zur Wahrung der Arbeitssicherheit.64
 2 Der Arbeitgeber ist berechtigt, hinsichtlich der von ihm zu treffenden Sicherheits-
 
 massnahmen den Rat des zuständigen Durchführungsorgans einzuholen.
-Art. 61
 
-Betriebsbesuche und Befragungen
-
-1 Betriebsbesuche können mit oder ohne vorherige Anmeldung vorgenommen wer-
-
-den. Zu diesem Zweck hat der Arbeitgeber den zuständigen Durchführungsorganen
-den Zutritt zu allen Arbeitsräumen und Arbeitsplätzen des Betriebes sowie die Vor63
+64
 
 24
 
@@ -1564,10 +1563,17 @@ Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
 
 Verordnung
 
-nahme von Feststellungen und die Entnahme von Proben während und, in dringenden Fällen, auch ausserhalb der Arbeitszeit zu gestatten.
+Art. 61
+
+Betriebsbesuche und Befragungen
+
+1 Betriebsbesuche können mit oder ohne vorherige Anmeldung vorgenommen wer-
+
+den. Zu diesem Zweck hat der Arbeitgeber den zuständigen Durchführungsorganen
+den Zutritt zu allen Arbeitsräumen und Arbeitsplätzen des Betriebes sowie die Vornahme von Feststellungen und die Entnahme von Proben während und, in dringenden Fällen, auch ausserhalb der Arbeitszeit zu gestatten.
 1bis Die Arbeitnehmer oder ihre Vertretung im Betrieb sind auf ihren Wunsch in
 geeigneter Form zu Betriebsbesuchen und Abklärungen der Durchführungsorgane
-beizuziehen.64
+beizuziehen.65
 2 Die Durchführungsorgane können den Arbeitgeber und, auch ohne Anwesenheit
 
 von Drittpersonen, die im Betrieb beschäftigten Arbeitnehmer über die Anwendung
@@ -1599,21 +1605,9 @@ Anzeigen
 Das zuständige Durchführungsorgan ist verpflichtet, Anzeigen wegen Nichtbefolgung von Vorschriften über die Arbeitssicherheit zu prüfen und, falls sie begründet
 sind, nach den Artikeln 62 sowie 64–69 zu verfahren.
 
-2. Abschnitt: Anordnungen
-Art. 6465
-
-Verfügung
-
-1 Wird einer Ermahnung keine Folge geleistet, so ordnet das zuständige Durchfüh-
-
-rungsorgan, nach Anhörung des Arbeitgebers und der unmittelbar betroffenen
-
-64
 65
 
 Eingefügt durch Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2374).
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2374).
 
 25
@@ -1622,6 +1616,14 @@ Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
 
 Verhütung von Unfällen und Berufskrankheiten
 
+2. Abschnitt: Anordnungen
+Art. 6466
+
+Verfügung
+
+1 Wird einer Ermahnung keine Folge geleistet, so ordnet das zuständige Durchfüh-
+
+rungsorgan, nach Anhörung des Arbeitgebers und der unmittelbar betroffenen
 Arbeitnehmer, die erforderlichen Massnahmen durch Verfügung an und setzt dem
 Arbeitgeber eine angemessene Frist zum Vollzug der Massnahmen.
 2 Der Arbeitgeber hat die Arbeitnehmer oder ihre Vertretung im Betrieb über die
@@ -1653,7 +1655,7 @@ getroffen.
 2 Die
 
 Prämienerhöhung wird nach Artikel 113 Absatz 2 der Verordnung vom
-20. Dezember 198266 über die Unfallversicherung festgesetzt und, unter Angabe von
+20. Dezember 198267 über die Unfallversicherung festgesetzt und, unter Angabe von
 Beginn und Dauer, vom zuständigen Durchführungsorgan angeordnet. Sie muss vom
 Versicherer unverzüglich verfügt werden. Der Versicherer übermittelt dem Durchführungsorgan eine Kopie seiner Verfügung.
 
@@ -1668,23 +1670,24 @@ Zwangsmassnahmen
 1 Leistet ein Arbeitgeber einer vollstreckbaren Verfügung keine Folge, so kann das
 
 zuständige Durchführungsorgan, wenn nötig unter Beizug der kantonalen Behörde
-(Art. 68), allenfalls neben einer Prämienerhöhung die zur Herbeiführung des rechtmässigen Zustandes erforderlichen Massnahmen nach Artikel 41 des Bundesgesetzes vom 20. Dezember 196867 über das Verwaltungsverfahren ergreifen.
-2 Werden Leben oder Gesundheit von Arbeitnehmern unmittelbar schwer gefährdet,
-
-so ersucht das zuständige Durchführungsorgan die kantonale Behörde (Art. 68), die
-in Artikel 86 Absatz 2 des Gesetzes vorgesehenen vorsorglichen Massnahmen zu
 66
 67
 
 26
 
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
 SR 832.202
-SR 172.021
 
 832.30
 
 Verordnung
 
+(Art. 68), allenfalls neben einer Prämienerhöhung die zur Herbeiführung des rechtmässigen Zustandes erforderlichen Massnahmen nach Artikel 41 des Bundesgesetzes vom 20. Dezember 196868 über das Verwaltungsverfahren ergreifen.
+2 Werden Leben oder Gesundheit von Arbeitnehmern unmittelbar schwer gefährdet,
+
+so ersucht das zuständige Durchführungsorgan die kantonale Behörde (Art. 68), die
+in Artikel 86 Absatz 2 des Gesetzes vorgesehenen vorsorglichen Massnahmen zu
 treffen. Die kantonale Behörde benachrichtigt das zuständige Durchführungsorgan
 über die getroffenen Massnahmen.
 Art. 68
@@ -1710,7 +1713,7 @@ würde und die Abweichung mit dem Schutz der Arbeitnehmer vereinbar ist.
 2 Bevor der Arbeitgeber den Antrag stellt, muss er den betroffenen Arbeitnehmern
 
 oder deren Vertretung im Betrieb die Mitspracherechte im Sinne von Artikel 6a
-gewähren. Er muss das Ergebnis dieser Mitsprache im Antrag festhalten.68
+gewähren. Er muss das Ergebnis dieser Mitsprache im Antrag festhalten.69
 3 Der Entscheid über den Antrag wird dem Arbeitgeber durch Verfügung eröffnet.
 
 Der Arbeitgeber hat eine erteilte Ausnahmebewilligung den betroffenen Arbeitnehmern in geeigneter Weise bekannt zu geben.
@@ -1719,7 +1722,20 @@ Der Arbeitgeber hat eine erteilte Ausnahmebewilligung den betroffenen Arbeitnehm
 es vorher den Bericht des eidgenössischen Durchführungsorgans und durch dessen
 Vermittlung den Mitbericht der SUVA ein.
 
-3. Kapitel:69 Datenbank der Koordinationskommission
+68
+69
+
+SR 172.021
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+
+27
+
+832.30
+
+Verhütung von Unfällen und Berufskrankheiten
+
+3. Kapitel:70 Datenbank der Koordinationskommission
 Art. 69a
 1 Die Arbeitssicherheits-Vollzugsdatenbank der Koordinationskommission wird von
 
@@ -1729,20 +1745,8 @@ der SUVA betrieben.
 Vollzug der Vorschriften über die Arbeitssicherheit und die Sicherheit technischer
 Einrichtungen und Geräte mittels Abrufverfahren auf diese Datenbank zugreifen:
 a.
-68
-69
 
 die SUVA;
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2374).
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2917).
-
-27
-
-832.30
-
-Verhütung von Unfällen und Berufskrankheiten
 
 b.
 
@@ -1770,6 +1774,17 @@ höchstens vier Jahren verfügt werden.
 essierten Organisationen Vorschriften über die Verhütung von Berufskrankheiten in
 bestimmten Betriebskategorien oder bei bestimmten Arbeitsarten sowie von besonderen in der Person des Arbeitnehmers liegenden Unfallgefahren erlassen.
 
+70
+
+28
+
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2917).
+
+832.30
+
+Verordnung
+
 2. Kapitel: Vorsorgeuntersuchungen
 Art. 71
 
@@ -1791,13 +1806,6 @@ selbst durchführen oder durchführen lassen.
 Befund mit seinem Antrag zur Frage der Eignung des Arbeitnehmers (Art. 78) an die
 SUVA. Bestehen Gründe dafür, dass der Arbeitnehmer die gefährdende Arbeit
 sofort aufgeben muss, teilt dies der Arzt der SUVA unverzüglich mit.
-
-28
-
-832.30
-
-Verordnung
-
 Art. 72
 
 Eintrittsuntersuchungen
@@ -1820,8 +1828,18 @@ bezogen hat.
 suchungen vor der Arbeitsaufnahme durchführen lassen oder selbst durchführen,
 wenn bereits kurzdauernde Einsätze zu einer Gefährdung der Arbeitnehmer führen
 können oder der Eignungsentscheid für die weitere Ausbildung der Arbeitnehmer
-bedeutsam ist.70
+bedeutsam ist.71
+
+71
+
+Eingefügt durch Ziff. I der V vom 1. Juni 1993 (AS 1993 1895).
+
+29
+
+832.30
 Art. 73
+
+Verhütung von Unfällen und Berufskrankheiten
 
 Kontrolluntersuchungen
 
@@ -1845,17 +1863,7 @@ Entschädigung
 
 Die SUVA vergütet dem Arbeitnehmer die durch arbeitsmedizinische Vorsorgeuntersuchungen entstehenden notwendigen Reise-, Unterkunfts- und Verpflegungskosten sowie, im Rahmen des versicherten Höchstverdienstes (Art. 15 UVG), den
 Lohnausfall.
-
-70
-
-Eingefügt durch Ziff. I der V vom 1. Juni 1993 (AS 1993 1895).
-
-29
-
-832.30
 Art. 76
-
-Verhütung von Unfällen und Berufskrankheiten
 
 Kontrollbüchlein
 
@@ -1879,8 +1887,16 @@ durchgeführt, so darf der Arbeitnehmer bei der gefährdenden Arbeit nicht besch
 2 Entzieht sich der Arbeitnehmer einer Vorsorgeuntersuchung und erwirbt er in der
 
 Folge eine damit zusammenhängende Berufskrankheit, verschlimmert sich diese
-oder erleidet er wegen der in seiner Person liegenden Gefährdung einen Berufsunfall, so werden ihm die Geldleistungen nach Artikel 21 Absatz 1 ATSG gekürzt
-oder verweigert.71
+oder erleidet er wegen der in seiner Person liegenden Gefährdung einen Berufs-
+
+30
+
+832.30
+
+Verordnung
+
+unfall, so werden ihm die Geldleistungen nach Artikel 21 Absatz 1 ATSG gekürzt
+oder verweigert.72
 
 3. Kapitel: Ausschluss gefährdeter Arbeitnehmer
 Art. 78
@@ -1895,20 +1911,7 @@ mit.
 2 Die Nichteignung kann nur dann verfügt werden, wenn der Arbeitnehmer bei der
 
 weiteren Ausübung seiner bisherigen Tätigkeit einer erheblichen Gefährdung ausgesetzt ist. Sie kann befristet oder dauernd sein. Die Verfügung muss auf die Beratungs- und Entschädigungsmöglichkeiten (Art. 82, 83 und 86) verweisen.
-3 ...72
-71
-72
-
-30
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-Aufgehoben durch Art. 140 Abs. 2 der Strahlenschutzverordnung vom 22. Juni 1994
-(SR 814.501).
-
-832.30
-
-Verordnung
+3 ...73
 
 Art. 79
 
@@ -1935,9 +1938,24 @@ Schutz seiner Gesundheit auferlegten Verpflichtungen einzuhalten.
 Arbeitnehmer die gefährdende Arbeit nicht oder nicht vor Ablauf der angesetzten
 Frist aufnehmen. Ist er bereits mit einer solchen Arbeit beschäftigt, so muss er sie
 auf den von der SUVA festgesetzten Zeitpunkt verlassen.
+
+72
+73
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+Aufgehoben durch Art. 140 Abs. 2 der Strahlenschutzverordnung vom 22. Juni 1994
+(SR 814.501).
+
+31
+
+832.30
+
+Verhütung von Unfällen und Berufskrankheiten
+
 4 Der Arbeitgeber ist für den Vollzug der Verfügung mitverantwortlich.
 
-Art. 8173
+Art. 8174
 
 Nichtbefolgung einer Verfügung
 
@@ -1954,23 +1972,11 @@ Der von einer Arbeit befristet oder dauernd ausgeschlossene Arbeitnehmer kann vo
 der SUVA persönliche Beratung beanspruchen. Die SUVA hat ihn über die praktische Tragweite des Ausschlusses umfassend zu informieren und ihm die Stellen
 bekannt zu geben, an die er sich bei der Suche eines geeigneten Arbeitsplatzes
 wenden kann.
-
-73
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-
-31
-
-832.30
-
-Verhütung von Unfällen und Berufskrankheiten
-
-Art. 82a74
+Art. 82a75
 
 Gebühren
 
-Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 198275 über
+Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 198276 über
 die Unfallversicherung gilt sinngemäss.
 
 2. Abschnitt: Übergangstaggeld
@@ -1990,6 +1996,22 @@ Höhe und Dauer
 1 Das Übergangstaggeld entspricht dem vollen Taggeld nach Artikel 17 Absatz 1 des
 
 Gesetzes.
+74
+75
+76
+
+32
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+SR 832.202
+
+832.30
+
+Verordnung
+
 2 Es wird während höchstens vier Monaten entrichtet.
 
 Art. 85
@@ -1997,7 +2019,7 @@ Art. 85
 Auszahlung
 
 1 Das Übergangstaggeld wird monatlich im Nachhinein ausbezahlt.
-2 ...76
+2 ...77
 
 3. Abschnitt: Übergangsentschädigung
 Art. 86
@@ -2007,13 +2029,6 @@ Anspruch
 1 Der Arbeitnehmer, der von einer Arbeit befristet oder dauernd ausgeschlossen oder
 
 nur als bedingt geeignet erklärt worden ist, erhält vom Versicherer eine Übergangsentschädigung, wenn er:
-
-74
-75
-76
-
-32
-
 a.
 
 durch die Verfügung trotz persönlicher Beratung, trotz Bezuges von Übergangstaggeld und trotz des ihm zumutbaren Einsatzes, den ökonomischen
@@ -2024,17 +2039,8 @@ b.
 
 in einem Zeitraum von zwei Jahren unmittelbar vor Erlass der Verfügung
 oder vor einem medizinisch notwendigen und tatsächlich vollzogenen
-
-Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-SR 832.202
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3921).
-
-832.30
-
-Verordnung
-
 Wechsel der Beschäftigung bei einem der Versicherung unterstellten Arbeitgeber mindestens 300 Tage lang die gefährdende Arbeit ausgeübt hat;
+
 c.
 
 innert zweier Jahre, nachdem die Verfügung in Rechtskraft erwachsen oder
@@ -2059,6 +2065,16 @@ Höhe und Dauer
 
 nehmer wegen des befristeten oder dauernden Ausschlusses von der ihn gefährdenden Arbeit oder infolge der Verfügung auf bedingte Eignung auf dem Arbeitsmarkt
 erleidet. Als Lohn gilt der versicherte Verdienst nach Artikel 15 des Gesetzes.
+77
+
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3921).
+
+33
+
+832.30
+
+Verhütung von Unfällen und Berufskrankheiten
+
 2 Erhält ein Arbeitnehmer, dem eine Übergangsentschädigung zugesprochen wurde,
 
 später Taggelder oder eine Rente für die Folgen eines Berufsunfalls oder einer
@@ -2066,7 +2082,7 @@ Berufskrankheit, die mit der in der Verfügung bezeichneten Arbeit zusammenhäng
 so kann die Übergangsentschädigung an diese Leistungen ganz oder teilweise angerechnet werden.
 3 Die Übergangsentschädigung wird während höchstens vier Jahren ausgerichtet.
 
-Art. 8877
+Art. 8878
 
 Auszahlung
 
@@ -2078,22 +2094,10 @@ Art. 89
 1 Trifft das Übergangstaggeld oder die Übergangsentschädigung mit anderen Sozial-
 
 versicherungsleistungen zusammen, so wird es oder sie nach Artikel 69 ATSG
-gekürzt.78
-
-77
-
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1393).
-
-33
-
-832.30
-
-Verhütung von Unfällen und Berufskrankheiten
-
+gekürzt.79
 2 Die Übergangsentschädigung wird nach Artikel 21 Absätze 1 und 4 ATSG gekürzt
 
-oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:79
+oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:80
 a.
 
 die Vorschriften über die arbeitsmedizinischen Vorsorgeuntersuchungen
@@ -2114,6 +2118,24 @@ Art. 90
 Kosten zu Lasten des Arbeitgebers
 
 Der Arbeitgeber trägt die Kosten der von ihm zu treffenden Massnahmen zur Wahrung der Arbeitssicherheit sowie diejenigen allfälliger Zwangsmassnahmen.
+
+78
+79
+80
+
+34
+
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+
+832.30
+
+Verordnung
+
 Art. 91
 
 Durch den Prämienzuschlag gedeckte Kosten
@@ -2144,21 +2166,7 @@ e.
 
 die Kosten der Versicherer für die Erfüllung besonderer Aufträge der Koordinationskommission;
 
-f.80 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 19. März 197681 über die Sicherheit von technischen Einrichtungen und Geräten im Bereich der Arbeitssicherheit.
-78
-79
-
-34
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-
-832.30
-
-Verordnung
-
+f.81 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 19. März 197682 über die Sicherheit von technischen Einrichtungen und Geräten im Bereich der Arbeitssicherheit.
 Art. 92
 
 Verwendung des Prämienzuschlages
@@ -2181,6 +2189,20 @@ dieser festgesetzten Zeitpunkt die im nächsten Jahr zu erwartenden Nettoprämie
 3 Gestützt auf die nach den Absätzen 1 und 2 eingereichten Angaben erstellt die
 
 Koordinationskommission ihren Voranschlag.
+
+81
+82
+
+Eingefügt durch Ziff. II 1 der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 853).
+SR 819.1
+
+35
+
+832.30
+
+Verhütung von Unfällen und Berufskrankheiten
+
 4 Der
 
 Voranschlag der Koordinationskommission bildet die Grundlage für den
@@ -2216,20 +2238,6 @@ lich eine Abrechnung mit Belegen über ihre Aufwendungen.
 2 Geben die Abrechnungen zu keinen Beanstandungen Anlass, so werden die Vergü-
 
 tungen nach der Vergütungsordnung (Art. 54) den betreffenden Durchführungsorganen ausgerichtet.
-
-80
-81
-
-Eingefügt durch Ziff. II 1 der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 853).
-SR 819.1
-
-35
-
-832.30
-
-Verhütung von Unfällen und Berufskrankheiten
-
 3 Die Koordinationskommission kann die Abrechnungen der Durchführungsorgane
 
 revidieren oder durch eine Revisionsstelle revidieren lassen.
@@ -2253,6 +2261,13 @@ der obligatorischen Unfallversicherung beteiligenden Versicherer für die BfU
 2 Die SUVA und die anderen Versicherer unterbreiten dem Bundesrat ihren Antrag
 
 zur Festsetzung des Prämienzuschlages. Der Bundesrat hört die interessierten Organisationen an.
+
+36
+
+832.30
+
+Verordnung
+
 Art. 99
 
 Festsetzung des Prämienzuschlages
@@ -2282,21 +2297,9 @@ Nichtberufsunfällen für die BfU.
 2 Die Versicherer rechnen über die Verwendung des Prämienzuschlages gesondert
 ab.
 
-...82
-Art. 10183
-82
-83
-
-36
-
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917).
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917).
-
-832.30
-
-Verordnung
-
-Art. 102–10384
+...83
+Art. 10184
+Art. 102–10385
 Art. 104
 
 Vorbehalt des Polizeirechts
@@ -2309,53 +2312,28 @@ Art. 105
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
 
-die Verordnung vom 23. Dezember 196085 über die Verhütung von Berufskrankheiten;
-
-b.
-
-die Verordnung vom 8. Mai 196886 über die Koordination der Durchführung
-des Kranken- und Unfallversicherungsgesetzes und des Arbeitsgesetzes auf
-dem Gebiete der Verhütung von Unfällen und Berufskrankheiten;
-
-c.
-
-die Verfügung vom 9. Februar 197087 des Eidgenössischen Departementes
-des Innern über die Durchführung der Unfallverhütung in der Landwirtschaft;
-
-d.
-
-die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 196588 betreffend Zusammensetzung und Entschädigung der gemäss
-Artikel 22 der Verordnung II vom 3. Dezember 1917 über die Unfallversicherung zu bestellenden technischen Kommission.
-
-Art. 106
-
-Änderung bisherigen Rechts
-
-1. Die Verordnung vom 14. November 197989 über die Mitteilung kantonaler Strafentscheide wird wie folgt geändert:
-Art. 4 Ziff. 19bis
-...
-2. Die Verordnung vom 26. Januar 197290 über die Arbeit in Unternehmen
-des öffentlichen Verkehrs wird wie folgt geändert:
-Art. 24 Abs. 1 Bst. a und b
-...
-
+83
 84
 85
 86
 87
-88
-89
-90
 
+a.
+
+die Verordnung vom 23. Dezember 196086 über die Verhütung von Berufskrankheiten;
+
+b.
+
+die Verordnung vom 8. Mai 196887 über die Koordination der Durchführung
+des Kranken- und Unfallversicherungsgesetzes und des Arbeitsgesetzes auf
+dem Gebiete der Verhütung von Unfällen und Berufskrankheiten;
+
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917).
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3921).
 [AS 1960 1660]
 [AS 1968 617]
-[AS 1970 283]
-[AS 1965 81]
-[AS 1979 1953, 1980 1031, 1981 572 Art. 72 Ziff. 1. AS 1984 1350 Art. 6 Abs. 1]
-SR 822.211. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 37
 
@@ -2363,40 +2341,90 @@ SR 822.211. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Verhütung von Unfällen und Berufskrankheiten
 
+c.
+
+die Verfügung vom 9. Februar 197088 des Eidgenössischen Departementes
+des Innern über die Durchführung der Unfallverhütung in der Landwirtschaft;
+
+d.
+
+die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 196589 betreffend Zusammensetzung und Entschädigung der gemäss
+Artikel 22 der Verordnung II vom 3. Dezember 1917 über die Unfallversicherung zu bestellenden technischen Kommission.
+
+Art. 106
+
+Änderung bisherigen Rechts
+
+1. Die Verordnung vom 14. November 197990 über die Mitteilung kantonaler Strafentscheide wird wie folgt geändert:
+Art. 4 Ziff. 19bis
+...
+2. Die Verordnung vom 26. Januar 197291 über die Arbeit in Unternehmen
+des öffentlichen Verkehrs wird wie folgt geändert:
+Art. 24 Abs. 1 Bst. a und b
+...
 Art. 107
 
 Weitergeltung von Erlassen
 
 Folgende Erlasse bleiben vorläufig in Kraft:
+
+88
+89
+90
+91
+92
+93
+94
+
+95
+
+38
+
 a.
 
-die Verordnung III vom 26. März 196991 zum Bundesgesetz über die Arbeit
+die Verordnung III vom 26. März 196992 zum Bundesgesetz über die Arbeit
 in Industrie, Gewerbe und Handel (Gesundheitsvorsorge und Unfallverhütung in industriellen Betrieben), für das Plangenehmigungs- und Betriebsbewilligungsverfahren sowie für die allgemeine Gesundheitsvorsorge;
 
 b.
 
-die Verordnungen über die Verhütung von Unfällen und Berufskrankheiten92, die gestützt auf das Bundesgesetz vom 13. Juni 191193 über die Kranken- und Unfallversicherung erlassen worden sind;
+die Verordnungen über die Verhütung von Unfällen und Berufskrankheiten93, die gestützt auf das Bundesgesetz vom 13. Juni 191194 über die Kranken- und Unfallversicherung erlassen worden sind;
 
 c.
 
-die Verordnung vom 12. Mai 197194 über Unfallverhütungsmassnahmen bei
+die Verordnung vom 12. Mai 197195 über Unfallverhütungsmassnahmen bei
 landwirtschaftlichen Neu- und Umbauten;
+
+[AS 1970 283]
+[AS 1965 81]
+[AS 1979 1953, 1980 1031, 1981 572 Art. 72 Ziff. 1. AS 1984 1350 Art. 6 Abs. 1]
+SR 822.211. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+[AS 1969 561. AS 1993 2553 Art. 41 Abs. 1]
+SR 832.311.12, 832.311.16, 832.312.13, 832.312.17/.314.12
+[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
+1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
+Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350,
+1995 511. AS 1995 1328 Anhang Ziff. 1]
+[AS 1971 749. AS 2005 4289 Art. 85 Bst. g]
+
+832.30
+
+Verordnung
 
 d.
 
-die Verfügung des Eidgenössischen Departementes des Innern vom 26. Dezember 196095 über die technischen Massnahmen zur Verhütung von
+die Verfügung des Eidgenössischen Departementes des Innern vom 26. Dezember 196096 über die technischen Massnahmen zur Verhütung von
 Berufskrankheiten, die durch chemische Stoffe verursacht werden;
 
 e.
 
 die Verfügung I des Eidgenössischen Volkswirtschaftsdepartementes vom
-8. September 194896 über die technischen Massnahmen zur Verhütung und
+8. September 194897 über die technischen Massnahmen zur Verhütung und
 Bekämpfung der Quarzstaublunge;
 
 f.
 
 die Verfügung II des Eidgenössischen Volkswirtschaftsdepartementes vom
-10. Oktober 195197 über die technischen Massnahmen zur Verhütung und
+10. Oktober 195198 über die technischen Massnahmen zur Verhütung und
 Bekämpfung der Quarzstaublunge.
 
 Art. 108
@@ -2407,40 +2435,12 @@ Art. 108
 
 schen Weisungen sowie die rechtskräftigen Verfügungen über die Unterstellung von
 Betrieben unter die Vorschriften über die medizinischen Vorbeugungsmassnahmen
-der Verordnung vom 23. Dezember 196098 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung oder
+der Verordnung vom 23. Dezember 196099 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung oder
 Nichteignung.
 2 Bestehende Gebäude und andere Konstruktionen sowie bestehende technische Ein-
 
 richtungen und Geräte, die den Anforderungen dieser Verordnung nicht entsprechen,
 dürfen nur dann weiter benützt werden, wenn die Sicherheit der Arbeitnehmer durch
-91
-92
-93
-
-94
-95
-96
-97
-98
-
-38
-
-[AS 1969 561. AS 1993 2553 Art. 41 Abs. 1]
-SR 832.311.12, 832.311.16, 832.312.11, 832.312.13, 832.312.16/.314.12
-[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
-1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
-Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350,
-1995 511. AS 1995 1328 Anhang Ziff. 1]
-[AS 1971 749. AS 2005 4289 Art. 85 Bst. g]
-SR 832.321.11
-[AS 1948 970. AS 2005 4289 Art. 85 Bst. e]
-SR 832.323.112
-[AS 1960 1660]
-
-832.30
-
-Verordnung
-
 andere ebenso wirksame Massnahmen gewährleistet wird, dies jedoch spätestens bis
 31. Dezember 1987.
 3 Die in Artikel 86 Absatz 1 Buchstabe b (Anspruch auf Übergangsentschädigung)
@@ -2454,19 +2454,29 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-Schlussbestimmung der Änderung vom 1. Juni 199399
-Die Koordinationskommission berichtet innerhalb eines Jahres nach Inkrafttreten
-dieser Änderung dem Departement über die Erarbeitung der Richtlinien nach Artikel
-11b.
-
+96
+97
+98
 99
 
-AS 1993 1895
+SR 832.321.11
+[AS 1948 970. AS 2005 4289 Art. 85 Bst. e]
+SR 832.323.112
+[AS 1960 1660]
 
 39
 
 832.30
 
+Verhütung von Unfällen und Berufskrankheiten
+
+Schlussbestimmung der Änderung vom 1. Juni 1993100
+Die Koordinationskommission berichtet innerhalb eines Jahres nach Inkrafttreten
+dieser Änderung dem Departement über die Erarbeitung der Richtlinien nach Artikel
+11b.
+
+100
+
 40
 
-Verhütung von Unfällen und Berufskrankheiten
+AS 1993 1895
