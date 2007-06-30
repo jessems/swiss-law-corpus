@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/29342/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/29344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
@@ -50,6 +50,7 @@ Police cantonale – L
 2 Elle accomplit en outre les tâches qui lui sont attribuées par la législation
 
 spéciale.
+
 Art. 3
 Subordination
 La Police cantonale relève de la Direction en charge de la sécurité et de
@@ -157,6 +158,7 @@ a) Tâches
 complexité ou la nature particulière exigent son intervention.
 3 Elle assure le service d’identification judiciaire et la gestion des dossiers
 de police.
+
 Art. 13
 b) Stationnement
 La police de sûreté est stationnée à Fribourg.
@@ -391,7 +393,9 @@ Intervention d’urgence dans un domicile
 La police peut pénétrer, au besoin par la force, dans un domicile :
 a) lorsqu’on appelle au secours de l’intérieur ;
 b) en cas de danger grave et imminent pour des personnes se trouvant
-dans le domicile ou à proximité de celui-là.
+dans le domicile ou à proximité de celui-là ;
+c) lorsque des indices sérieux font présumer de la violence, des menaces
+ou du harcèlement.
 Art. 37
 Contrainte physique et usage des armes
 1 Lorsqu’il n’existe pas d’autre moyen d’agir, la police peut recourir à la
@@ -417,7 +421,6 @@ possible, de mettre la vie en danger. Elle porte secours à celui qu’elle a
 blessé.
 5 L’agent qui a fait usage de son arme en avise dès que possible ses
 supérieurs.
-
 10
 
 Police cantonale – L
@@ -455,6 +458,7 @@ recueillir des données de façon non reconnaissable, notamment en
 observant une personne ou en la prenant en filature.
 2 Toutefois, des mesures portant atteinte à la sphère privée des personnes
 ne peuvent être prises que dans les cas prévus par la loi.
+
 Art. 38c b) Données sensibles
 La Police cantonale ne peut recueillir des données sensibles que dans la
 mesure où les besoins d’une enquête en cours l’exigent.
@@ -482,6 +486,7 @@ de police et constitue les fichiers nécessaires à cet effet.
 fichiers de police.
 3 Elle distingue, dans les fichiers tenus à des fins de recherche criminelle,
 les personnes avec antécédents des autres personnes.
+
 Art. 38f
 
 b) Règlement de traitement pour les fichiers de recherche
@@ -575,11 +580,8 @@ l’auteur.
 CHAPITRE 6
 Dispositions finales
 Art. 44
-
 Abrogations
-
 1 Sont abrogées :
-
 a) la loi du 16 mars 1852 sur l’organisation du corps de la gendarmerie ;
 b) la loi du 12 mai 1920 instituant un corps d’agents de la sûreté ;
 c) la loi du 28 septembre 1988 concernant la suppression de la justice
