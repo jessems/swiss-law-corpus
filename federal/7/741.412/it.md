@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145"
 title: "Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi (OETV 1)"
 short: "OETV 1"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20051001-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di trasporto e i loro rimorchi
 741.412
 
 (OETV 1)
-del 19 giugno 1995 (Stato 23 agosto 2005) (Stato 23 agosto 2005)
+del 19 giugno 1995 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 9 capoverso 1, 25 e 106 della legge del 19 dicembre 19581 sulla
@@ -296,15 +296,13 @@ dagli assi del rimorchio, se quest’ultimo è collegato al veicolo trattore e
 se è caricato sino al valore massimo tecnicamente ammesso.
 
 2
-
-Esigenze tecniche
-
 2.1
 
+4
+
+Esigenze tecniche
 Le prescrizioni della CE (direttive e regolamenti CE) o della Commissione economica per l’Europa (regolamenti ECE) menzionate ai numeri
 2.4-2.14 si applicano alle singole esigenze tecniche per i veicoli di trasporto, corrispondentemente alla loro classificazione.
-
-4
 
 741.412
 
@@ -461,6 +459,7 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 2.5.1
 2.5.217
 2.5.318
+
 2.5.4
 2.5.519
 2.5.6
@@ -476,6 +475,10 @@ benzina/Diesel
 Emissioni
 88/77/CEE
 Diesel
+abrogata il
+9 novembre
+2006
+2005/55/CE
 Fumo Diesel 72/306/CEE
 Consumo di
 80/1268/CEE
@@ -529,18 +532,25 @@ ECE-R 49
 
 x
 x
-
 x
 
 x
+x
+
+x
+x
+
+x
+x
+x
 
 x
 x
 
 x
-
 x
 
+ECE-R …
 ECE-R 24
 ECE-R 101
 
@@ -573,7 +583,13 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 2.6.220
 2.6.321
 
-2.7
+17
+18
+19
+20
+21
+
+6
 
 Retromarcia/
 tachimetro
@@ -612,36 +628,32 @@ x
 
 ECE-R 89
 
-Assi/Sospensione
-Direttiva
-di base CE
-
-Applicabile alle classi di veicoli
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.7.1
-
-17
-18
-19
-20
-21
-
-6
-
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2177).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4177).
 Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2447).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4177).
 
-Reg. ECE n.
-
 741.412
 
 Esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi
+
+2.7
+
+Assi/Sospensione
+Direttiva
+di base CE
+
+Applicabile alle classi di veicoli
+
+Reg. ECE n.
+
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
+
+2.7.1
 
 2.8
 
@@ -688,10 +700,13 @@ x
 
 x
 
-x ECE-R 30
+x
+
+ECE-R 30
 ECE-R 54
 ECE-R 64
-ECE-R 117
+ECE-R
+117
 
 Reg. ECE n.
 
@@ -754,12 +769,18 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 2.10.123
 2.10.224
 
-2.11
+22
+23
+24
 
 Impianti
 di frenatura
 Impianti
 di frenatura
+
+71/320/CEE
+
+x
 
 71/320/CEE
 
@@ -776,15 +797,6 @@ x
 x
 
 x
-
-71/320/CEE
-
-x
-
-Direttiva
-di base CE
-
-Applicabile alle classi di veicoli
 
 x
 
@@ -797,23 +809,100 @@ ECE-R 90
 ECE-R
 13H
 
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4177).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
+
+7
+
+741.412
+
+2.11
+
+Circolazione stradale
+
 Carrozzeria
+Direttiva
+di base CE
+
+Applicabile alle classi di veicoli
+
 Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.11.1
 
-22
-23
-24
+2.11.225
+2.11.3
+2.11.4
+2.11.5
+2.11.6
+2.11.7
+2.11.8
+2.11.9
+2.11.1026
 
-70/221/CEE
+2.11.1127
+2.11.1228
+2.11.1329
+2.11.1430
+
+25
+26
+27
+28
+29
+30
+
+8
+
 Dispositivo
+70/221/CEE
 di protezione
 posteriore/
 serbatoio
 del carburante
+70/387/CEE
+Chiusura
+di porte e
+cerniere
+Sporgenze
+74/483/CEE
+esterne
+Sporgenze
+92/114/CEE
+esterne
+77/649/CEE
+Campo
+di visibilità
+Parafanghi
+78/549/CEE
+delle ruote
+89/297/CEE
+Protezione
+laterale
+91/226/CEE
+Sistemi di
+protezione
+da spruzzi
+92/22/CEE
+Vetri di
+sicurezza
+Collisione
+96/27/CE
+laterale
+Collisione
+frontale
+Collisione
+frontale
+Sovrastruttura
+Parte frontale
+
+96/79/CE
+
+x
 
 x
 
@@ -837,98 +926,6 @@ x
 
 ECE-R 58
 
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4177).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
-Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
-
-7
-
-741.412
-
-Circolazione stradale
-
-Direttiva
-di base CE
-
-Applicabile alle classi di veicoli
-
-Reg. ECE n.
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.11.1225
-2.11.1326
-2.11.1427
-
-Collisione
-2000/40/CE
-frontale
-Sovra2001/85/CE
-struttura
-Parte frontale 2003/102/CE
-*
-**
-
-2.11.228
-2.11.3
-2.11.4
-2.11.5
-2.11.6
-2.11.7
-2.11.8
-2.11.9
-2.11.1029
-2.11.1130
-
-2.12
-
-x
-x
-
-x
-
-ECE-R 93
-
-x
-
-x*
-
-ECE-R 66
-x**
-
-Di massa massima non superiore a 2,5 tonnellate.
-Derivati da veicoli della categoria M1.
-
-Chiusura
-di porte e
-cerniere
-Sporgenze
-esterne
-Sporgenze
-esterne
-Campo
-di visibilità
-Parafanghi
-delle ruote
-Protezione
-laterale
-Sistemi di
-protezione
-da spruzzi
-Vetri di
-sicurezza
-Collisione
-laterale
-Collisione
-frontale
-
-70/387/CEE
-
-x
-
-74/483/CEE
-
 x
 
 x
@@ -940,54 +937,6 @@ x
 x
 
 x
-
-x
-
-x
-
-ECE-R 26
-
-92/114/CEE
-
-x
-
-x
-
-x
-
-89/297/CEE
-
-x
-
-x
-
-x
-
-x
-
-91/226/CEE
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-77/649/CEE
-
-x
-
-78/549/CEE
 
 x
 
@@ -995,29 +944,94 @@ ECE-R 11
 
 x
 
+ECE-R 26
 x
 
 x
 
 x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x*
+
+x
+
+ECE-R 43
+
+ECE R 94
+x
+
+2001/85/CE
 
 x
 
 ECE-R 73
 
-92/22/CEE
+ECE-R 95
 
 x
 
-96/27/CE
+2000/40/CE
+
+2003/102/CE
 
 x
 
-96/79/CE
+x
 
 x
 
-ECE R 94
+ECE-R 93
+ECE-R 66
+
+x**
+
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
+Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
+Introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
+
+741.412
+
+Esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi
 
 Direttiva
 di base CE
@@ -1026,31 +1040,82 @@ Applicabile alle classi di veicoli
 
 Reg. ECE n.
 
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
+
+2.11.1531
+
+Sistemi di
+protezione
+frontale
+
+2005/66/CE
+
+x
+***
+
 x
 
-ECE-R 43
-ECE-R 95
+*
+Di massa massima non superiore a 2,5 tonnellate.
+** Derivati da veicoli della categoria M1.
+*** Di massa massima non superiore a 3,5 tonnellate.
+
+2.12
 
 Abitacolo
+Direttiva
+di base CE
+
+Applicabile alle classi di veicoli
+
+Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.12.1
 2.12.2
+2.12.3
+2.12.432
 
-25
-26
-27
-28
-29
-30
+2.12.5
+2.12.633
 
-8
+2.12.734
+
+2.12.835
+
+31
+32
+33
+34
+35
 
 Finiture interne 74/60/CEE
 74/408/CEE
 Ancoraggio
 dei sedili
+76/115/CEE
+Ancoraggio
+delle cinture
+di sicurezza
+Cinture di
+77/541/CEE
+sicurezza come
+anche i sistemi
+di ritenuta per
+fanciulli
+Poggiatesta
+78/932/CEE
+Identificazio- 78/316/CEE
+ne dei comandi, spie
+ed indicatori
+Dispositivi di 78/317/CEE
+sbrinamento e
+di disappannamento
+Riscaldamento 78/548/CEE
+abrogata il 9
+maggio 2004
+2001/56/CE
 
 x
 x
@@ -1067,53 +1132,6 @@ x
 
 ECE-R 21
 ECE-R 17
-
-Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
-Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
-Introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
-Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447).
-Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447).
-
-741.412
-
-Esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi
-
-Direttiva
-di base CE
-
-Applicabile alle classi di veicoli
-
-Reg. ECE n.
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.12.3
-2.12.431
-
-2.12.5
-2.12.6
-
-2.12.732
-
-2.12.8
-
-2.12.933
-
-2.13
-
-Ancoraggio
-76/115/CEE
-delle cinture
-di sicurezza
-Cinture di
-77/541/CEE
-sicurezza come
-anche i sistemi
-di ritenuta per
-fanciulli
-Poggiatesta
-78/932/CEE
 
 x
 
@@ -1145,46 +1163,43 @@ ECE-R 16
 ECE-R 44
 
 x
-
-Identificazione 78/316/CEE x
-dei comandi,
-spie ed
-indicatori
-Dispositivi di 78/317/CEE x
-sbrinamento e
-di disappannamento
-Riscaldamento 78/548/CEE x
-abrogata dal
-9 maggio 2004
-2001/56/CE
 x
-Comporta95/28/CE
-mento alla
-combustione
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 ECE-R 25
 ECE-R 17
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+ECE-R 121
 
 x
 x
@@ -1197,13 +1212,60 @@ x
 
 x
 
-x
+ECE-R 122
+
+Introdotto dal n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2177).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 3178).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2177).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 3178).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2177).
+
+9
+
+741.412
+
+Circolazione stradale
+
+Direttiva
+di base CE
+
+Applicabile alle classi di veicoli
+
+Reg. ECE n.
+
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
+
+2.12.936
+
+Comportamento alla
+combustione
+
+2.12.1037
+
+Emissioni
+2006/40/CE
+degli impianti
+di condizionamento
+d’aria
+
+95/28/CE
 
 x
 
 x
+
 ECE-R
 118
+
+x*
+
+* Solo per veicoli della classe I
+
+2.13
 
 Dispositivo d’illuminazione
 Direttiva
@@ -1217,22 +1279,36 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.13.1
 2.13.2
-2.13.334
+2.13.338
 
-31
-32
-33
+2.13.439
+2.13.5
 
+36
+37
+38
+39
+
+10
+
+76/756/CEE
 Installazione
-76/756/CEE x
 dei dispositivi
-Catarifrangenti 76/757/CEE x
+Catarifrangenti 76/757/CEE
 Luci di
-76/758/CEE x
+76/758/CEE
 posizione, di
 coda, d’ingombro, di fermata,
 di circolazione
 diurna e d’ingombro laterali
+Indicatori
+76/759/CEE
+di direzione
+lampeggianti
+Luci per illumi- 76/760/CEE
+nare la targa
+
+x
 
 x
 
@@ -1281,69 +1357,13 @@ x
 x
 x
 
+x
+x
+
 ECE-R 3
 ECE-R 7
 ECE-R 87
 ECE-R 91
-
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 3178).
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 3178).
-Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447). Nuovo testo giusta il n. I dell’O
-del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
-
-9
-
-741.412
-
-Circolazione stradale
-
-Direttiva
-di base CE
-
-Applicabile alle classi di veicoli
-
-Reg. ECE n.
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.13.435
-2.13.5
-2.13.636
-
-2.13.7
-2.13.8
-2.13.9
-2.13.10
-
-2.14
-
-Indicatori
-76/759/CEE
-di direzione
-lampeggianti
-Luci per illumi- 76/760/CEE
-nare la targa
-Fari di profon- 76/761/CEE
-dità e fari a
-luce anabbagliante,
-lampade a
-incandescenza
-nonché proiettori a scarica
-di gas e loro
-sorgenti di luce
-76/762/CEE
-Fari
-fendinebbia
-Fari fendineb- 77/538/CEE
-bia di coda
-Luci di
-77/539/CEE
-retromarcia
-77/540/CEE
-Luci di
-posteggio
 
 x
 
@@ -1380,6 +1400,55 @@ x
 x
 
 ECE-R 4
+
+Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447). Nuovo testo giusta il n. I dell’O
+del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
+Introdotto dal n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2177).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4177).
+
+741.412
+
+Esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi
+
+Direttiva
+di base CE
+
+Applicabile alle classi di veicoli
+
+Reg. ECE n.
+
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
+
+2.13.640
+
+2.13.7
+2.13.8
+2.13.9
+2.13.10
+
+2.14
+
+Fari di profon- 76/761/CEE
+dità e fari a
+luce anabbagliante,
+lampade a
+incandescenza
+nonché proiettori a scarica
+di gas e loro
+sorgenti di luce
+Fari
+76/762/CEE
+fendinebbia
+Fari fendineb- 77/538/CEE
+bia di coda
+77/539/CEE
+Luci di
+retromarcia
+Luci di
+77/540/CEE
+posteggio
 
 x
 
@@ -1484,29 +1553,34 @@ Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.14.137
+2.14.141
 
-2.14.238
+2.14.242
 
-34
-35
-36
-37
-38
-39
+2.14.344
+2.14.4
 
-10
+40
+41
+42
+43
+44
 
 Soppressione 72/245/CEE x
 delle perturbazioni radioelettriche
 Specchio
-71/127/CEE39 x
+71/127/CEE43 x
 retrovisore
 Dispositivi
 2003/97/CE
 x
 per la visione
 indiretta
+Tergicristallo/ 78/318/CEE x
+lavacristallo
+70/388/CEE x
+Avvisatore
+acustico
 
 x
 
@@ -1525,72 +1599,32 @@ x
 x
 
 x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-ECE-R 46
-
-x
-
-x
-
-x
-
-x
-
-x
-
-ECE-R 46
-
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4177).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4177).
-In vigore fino al 26 gen. 2010.
 
 ECE-R 10
 
-741.412
+x
 
-Esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi
-
-Direttiva
-di base CE
-
-Applicabile alle classi di veicoli
-
-Reg. ECE n.
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.14.340
-2.14.4
-2.14.541
-2.14.642
-
-Tergicristallo/ 78/318/CEE
-lavacristallo
-70/388/CEE
-Avvisatore
-acustico
-Dispositivo
-74/61/CEE
-antifurto
+x
 
 x
 
 x
+
+x
+
+ECE-R 46
+
+x
+
+x
+
+x
+
+x
+
+x
+
+ECE-R 46
 
 x
 
@@ -1614,39 +1648,35 @@ x
 
 ECE-R 28
 
-x
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4177).
+In vigore fino al 26 gen. 2010.
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 3178).
 
-x
+11
 
-x
+741.412
 
-x
+Circolazione stradale
 
-x
+Direttiva
+di base CE
 
-x
+Applicabile alle classi di veicoli
 
-ECE-R 18
-ECE-R 97
-ECE-R 116
+Reg. ECE n.
 
-x
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-x
+2.14.545
 
-x
+Dispositivo
+antifurto
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+74/61/CEE
 
 x
 
@@ -1660,7 +1690,7 @@ x
 
 x
 
-2.14.843
+2.14.646
 
 Dispositivo di 94/20/CE
 collegamento
@@ -1672,6 +1702,66 @@ destinati al
 trasporto di
 merci
 pericolose
+Riutilizzabi- 2005/64/CE
+lità, riciclabilità e recuperabilità
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+2.14.7
+2.14.847
+
+2.14.948
+
+x
+
+ECE-R 18
+ECE-R 97
+ECE-R 116
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 3
 
@@ -1695,54 +1785,35 @@ Disposizioni transitorie
 
 I veicoli ammessi a circolare innanzi il 1° ottobre 1995 devono essere
 conformi alle esigenze del diritto previgente. Essi beneficiano delle facilitazioni accordate dalla presente ordinanza se soddisfano le condizioni e
-gli obblighi che potrebbero accompagnare queste facilitazioni. Conseguentemente, per l’applicazione dei regolamenti internazionali menzionati in Allegato 2 OETV44 vigono le disposizioni transitorie di detti regolamenti; tuttavia, la data dell’importazione o della costruzione in Svizzera è
+gli obblighi che potrebbero accompagnare queste facilitazioni. Conseguentemente, per l’applicazione dei regolamenti internazionali menzionati in Allegato 2 OETV49 vigono le disposizioni transitorie di detti regolamenti; tuttavia, la data dell’importazione o della costruzione in Svizzera è
 determinante per l’immatricolazione.
 
-2.14.7
+45
+46
+47
+48
+49
 
-40
-41
-42
-43
-44
+12
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 3178).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4177).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
 Introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
+Introdotto dal n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2177).
 RS 741.41
 
-11
+Esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi
 
 741.412
-
-Circolazione stradale
 
 3.3.2
 
 Le approvazioni generali CE, le approvazioni parziali CE, altre approvazioni e i marchi di conformità, rilasciati dagli Stati esteri secondo il diritto
-internazionale, menzionato in Allegato 2 OETV, come anche le dichiarazioni di conformità giusta gli articoli 2 lettera f45 e 14 OATV sono riconosciuti già dal 1° luglio 1995 nel quadro della procedura d’approvazione
+internazionale, menzionato in Allegato 2 OETV, come anche le dichiarazioni di conformità giusta gli articoli 2 lettera f50 e 14 OATV sono riconosciuti già dal 1° luglio 1995 nel quadro della procedura d’approvazione
 del tipo.
 
-3.3.346
+3.3.351
 
 Per l’applicazione dei regolamenti internazionali menzionati in Allegato 2 OETV vigono le disposizioni transitorie dei rispettivi regolamenti;
 tuttavia la data dell’importazione o della costruzione in Svizzera è determinante per l’immatricolazione.
@@ -1752,27 +1823,22 @@ tuttavia la data dell’importazione o della costruzione in Svizzera è determin
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-45
-46
-
-12
+50
+51
 
 Nuova espressione giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447).
-
-Esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi
-
-741.412
-Allegato47
-
-47
-
-Abrogato dal n. II dell’O del 21 ago. 2002 (RU 2002 3178).
 
 13
 
 741.412
 
+Circolazione stradale
+
+Allegato52
+
+52
+
 14
 
-Circolazione stradale
+Abrogato dal n. II dell’O del 21 ago. 2002 (RU 2002 3178).
