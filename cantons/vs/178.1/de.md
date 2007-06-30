@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.1"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/94838/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/94842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18790"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ format: "pdf"
 
 Notariatsgesetz
 vom 15. Dezember 2004
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 55 des Schlusstitels des Schweizerischen Zivilgesetzbuches;
@@ -539,7 +540,9 @@ wahren.
 Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die Ausstandspflicht.
 
 178.1
-- 12 Art. 40
+- 12 1
+
+Art. 40
 Berufsgeheimnis
 1
 Der Notar hat über Tatsachen und Erklärungen, die ihm von den Parteien
@@ -552,10 +555,7 @@ Die Mitarbeiter des Notars, die Sachverständigen, die Dolmetscher und die
 3
 Das Berufsgeheimnis entfällt:
 a) wenn sämtliche Beteiligten den Notar davon entbinden;
-b) wenn der Notar auf sein Gesuch hin vom Departement die Erlaubnis erhalten hat, ein Geheimnis zu offenbaren; diese Bewilligung wird nur erteilt,
-wenn die Entbindung zum Schutze eines überwiegenden öffentlichen oder
-privaten Interesses zwingend erforderlich ist. Das Departement entscheidet
-als einzige kantonale Instanz;
+b) wenn der Notar auf sein Gesuch hin vom Departement vom Berufsgeheimnis entbunden wurde. Diese Bewilligung wird nur erteilt, wenn die Entbindung zum Schutze eines überwiegenden öffentlichen oder privaten Interesses zwingend erforderlich ist;
 c) wenn die richtige Erfüllung seiner beruflichen Verpflichtungen die Bekanntgabe an Dritte erfordert.
 Art. 41
 Anträge
@@ -969,7 +969,7 @@ b) die Streichungen;
 c) die Quittungen;
 d) die Hinterlegungsurkunden;
 e) die Unterschriftenbeglaubigungen;
-f) die beglaubigten Kopien;
+f) die beglaubigt en Kopien;
 g) die Vollmachten;
 h) die Feststellungen;
 i) die Offenkundigkeitsurkunden;
@@ -1413,7 +1413,7 @@ Art. 108 Empfänger der Abschriften
 Grundsätzlich händigt der Notar all jenen Personen eine erste Abschrift aus,
 welchen die Urkunde Rechte oder Pflichten verleiht. Bei Schuldtiteln hingegen darf dem/n Gläubiger(n) insgesamt nur eine Abschrift ausgehändigt werden.
 2
-Bei Testamenten oder Erbverträgen wird eine Abschrift nur dem Verfügenden oder den Vertragsschliessenden ausgehändigt .
+Bei Testamenten oder Erbverträgen wird eine Abschrift nur dem Verfügenden oder den Vertragsschliessenden ausgehändigt.
 3
 Die Abschrift erwähnt die Einregistrierung oder gegebenenfalls die Eintragung im Grundbuch.
 4
@@ -1434,7 +1434,7 @@ Abschrift erwähnt, dass es sich um einen Ersatztitel handelt.
 3
 Die Bestimmungen über die Wertpapiere bleiben vorbehalten.
 
-3. Ka pitel: Straf-, Schluss- und Übergangsbestimmungen
+3. Kapitel: Straf-, Schluss- und Übergangsbestimmungen
 Art. 110 Anmassung der Berufsbezeichnung
 1
 Wer ohne Berechtigung den Titel eines Notars führt, wird mit Busse bestraft.
@@ -1478,13 +1478,23 @@ Art. 117 Inkrafttreten
 Das vorliegende Gesetz ist dem fakultativen Referendum unterstellt.
 2
 Der Staatsrat ist mit der Ausführung des vorliegenden Gesetzes beauftragt
-und bestimmt dessen Inkrafttreten.1 Das Inkrafttreten der Alterslimite wird für
+und bestimmt dessen Inkrafttreten. Das Inkrafttreten der Alterslimite wird für
 drei Jahre aufgeschoben.
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 15. Dezember 2004.
 Der Präsident des Grossen Rates: Patrice Clivaz
 Der Chef des Parlamentsdienstes: Claude Bumann
 Genehmigt durch das Eidgenössische Justiz- und Polizeidepartement am
 1. September 2005.
+Titel und Änderungen
+Publikation
+Notariatsgesetz vom 15. Dezember 2004
+GS/VS 2005, 16
 1
+Änderung vom 9. November 2006: n. W.: Art.
+40
+Abl Nr. 48/2006
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Inkrafttreten am 1. Januar 2006
+In Kraft
+1.1.2006
+1.7.2007

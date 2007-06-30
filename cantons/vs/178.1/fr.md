@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.1"
 title: "Notariatsgesetz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/94838/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/94842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18790"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur le notariat
 du 15 décembre 2004
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu l'article 55 du Titre final du code civil suisse;
 vu les articles 31 alinéa 1 chiffre 1 et 42 alinéa 1 de la Constitution cantonale;
@@ -55,11 +55,11 @@ Le notaire a seul le droit, sous réserve des attributions conférées par la lo
 d'autres officiers publics ou à des autorités, de dresser acte des déclarations et
 constatations auxquelles les intéressés doivent ou veulent donner un caractère
 authentique.
+2
+Le notaire autorisé à pratiquer en application de la présente loi peut instru-
 
 178.1
--22
-
-Le notaire autorisé à pratiquer en application de la présente loi peut instrumenter sur l'ensemble du territoire cantonal.
+-2menter sur l'ensemble du territoire cantonal.
 3
 Le notaire peut instrumenter un acte hors du canton s'il est autorisé par l'autorité compétente du lieu de stipulation.
 4
@@ -110,13 +110,11 @@ Elle désigne une Chambre de surveillance composée de cinq à sept de ses
 membres tenus d'accepter leur désignation pendant une période de quatre ans.
 Pour le surplus, l'organisation de la Chambre de surveillance est arrêtée par le
 règlement du Conseil d'Etat et les statuts.
-
-178.1
--35
-
+5
 Elle assure la formation continue de ses membres.
 
-Art. 8
+178.1
+-3Art. 8
 Compétence générale et procédure
 1
 Sauf disposition contraire, le département dont relèvent les notaires (ci-après:
@@ -168,12 +166,11 @@ Une partie de ce stage doit être effectuée dans un office du registre foncier 
 du registre du commerce. Une partie du stage peut, en outre, se faire auprès
 d'un service de l'administration cantonale ayant des activités en rapport direct
 avec l'activité ministérielle du notaire.
+6
+Pour être admis à l'examen, le stagiaire doit suivre les cours de formation
 
 178.1
--46
-
-Pour être admis à l'examen, le stagiaire doit suivre les cours de formation
-organisés par l'Association des notaires en collaboration avec le département.
+-4organisés par l'Association des notaires en collaboration avec le département.
 Le financement de ces cours est assuré à raison de 30 pour cent par les stagiaires et à raison de 70 pour cent par l'Association des notaires.
 7
 Le règlement du Conseil d'Etat fixe la durée et les modalités des stages obligatoires.
@@ -201,8 +198,11 @@ Conseil d'Etat. Cet émolument ne sera toutefois pas supérieur à l'émolument
 de justice que peut percevoir un département dans les affaires administratives
 non pécuniaires.
 Art. 14
+
 Matières d'examen
+
 1
+
 L'examen écrit comprend la rédaction de quatre actes ou contrats, authentiques ou non.
 2
 L'examen oral porte sur les domaines suivants:
@@ -217,8 +217,10 @@ g) les notions générales de comptabilité commerciale.
 La commission d'examen établit une liste détaillée des matières pour chaque
 examen.
 Art. 15
-Brevet de capacité
 1
+
+Brevet de capacité
+
 Pour obtenir le brevet de notaire, il faut avoir accompli le stage et réussi
 l'examen.
 2
@@ -285,7 +287,8 @@ La pratique du notariat est incompatible avec toute autre activité lucrative
 prépondérante, sauf celle d'avocat. Demeurent réservés les articles 21 et 22.
 2
 Un notaire ne peut pas instrumenter un acte en relation directe avec une affaire dont lui-même ou un de ses associés s'est occupé comme avocat.
-Art. 21 Cas d'incompatibilités
+Art. 21
+Cas d'incompatibilités
 Sont incompatibles avec la pratique du notariat:
 a) les fonctions et emplois exercés au service des collectivités publiques d'une
 part, des corporations et établissements de droit public d'autre part;
@@ -326,10 +329,10 @@ En cas d’association, le notaire doit:
 a) tenir séparément ses répertoires, ses minutes, ses testaments olographes et
 autres documents confiés, ainsi que ses copies d'actes en brevet; il conserve
 en annexe à ces actes toutes les pièces justificatives qui y sont mentionnées;
-b) tenir séparément la comptabilité de son activité ministérielle et professionnelle (art. 42 et 43).
+b) tenir séparément la comptabilité de son activité ministérielle et profession-
 
 178.1
--7-
+-7nelle (art. 42 et 43).
 
 c) Fin des fonctions
 Art. 24
@@ -375,13 +378,15 @@ de numérotation des répertoires.
 3
 En cas de décès du notaire, ses ayants droit doivent tolérer toutes les opérations en vue de la liquidation de l'étude.
 Art. 27
+
 Notaire liquidateur - Principes
-1
-Le département désigne un notaire liquidateur:
-a) si le notaire manque à ses obligations en cas de cessation des fonctions;
 
 178.1
--8b) si la fin des fonctions survient consécutivement au décès, au retrait de l'autorisation d'exercer ou à la destitution.
+-81
+
+Le département désigne un notaire liquidateur:
+a) si le notaire manque à ses obligations en cas de cessation des fonctions;
+b) si la fin des fonctions survient consécutivement au décès, au retrait de l'autorisation d'exercer ou à la destitution.
 2
 Tout notaire autorisé à pratiquer est tenu d'accepter le mandat de notaire
 liquidateur, à moins qu'il ne puisse invoquer de justes motifs.
@@ -392,7 +397,7 @@ opposer ou accomplir valablement eux-mêmes les actes de liquidation. Il a,
 notamment, le pouvoir de donner quittance et de solder des comptes.
 4
 Il est civilement responsable de tout dommage qu'il cause par sa faute dans
-l'exercice de sa mission; son assurance responsabilité civile s'étend à sa gestion de notaire liquidateur.
+l'exercice de sa mission; son assu rance responsabilité civile s'étend à sa gestion de notaire liquidateur.
 Art. 28
 Mission du notaire liquidateur
 1
@@ -555,7 +560,7 @@ présence.
 2
 Demeurent réservées les dispositions de cette loi sur le devoir de récusation
 du notaire.
-Art. 40
+Art. 401
 Secret professionnel
 1
 Le notaire garde secrets les faits et déclarations qui lui sont confiés par les
@@ -568,9 +573,8 @@ les traducteurs et les interprètes; le notaire y veille.
 3
 Le notaire n'est pas tenu au secret professionnel:
 a) si toutes les parties intéressées l'en délient;
-b) si, à sa requête, il a obtenu du département l'autorisation de révéler un secret; cette autorisation n'est délivrée que si la révélation est indispensable à
-la protection d'intérêts prépondérants, publics ou privés. Le département
-statue en instance cantonale unique;
+b) si, à sa requête, il a obtenu du département l'autorisation de révéler un secret. Cette autorisation n'est délivrée que si la révélation est indispensable à
+la protection d'intérêts prépondérants, publics ou privés;
 c) si, pour qu'il accomplisse correctement son devoir professionnel, des tiers
 doivent être informés de certains faits.
 Art. 41
@@ -629,7 +633,7 @@ Art. 46
 Mode de rétribution
 1
 Le notaire a droit:
-a) à un émolument de base, proport ionnel ou fixe;
+a) à un émolument de base, proportionnel ou fixe;
 b) à un émolument horaire pour les démarches, opérations et formalités exceptionnelles exi gées par la passation d'un acte complexe;
 c) au remboursement de ses débours;
 d) au versement d'une provision pour sa rémunération;
@@ -1304,7 +1308,7 @@ En outre, le notaire mentionne dans le répertoire prescrit:
 a) la date de l'inscription au registre foncier pour les actes portant sur un droit
 immobilier;
 b) la date d'avis à la centrale valaisanne des testaments et au registre central
-des testaments pour les actes p our cause de mort;
+des testaments pour les actes pour cause de mort;
 c) la date d'enregistrement pour tous les autres actes.
 5
 Pour le surplus, le règlement du Conseil d'Etat arrête les prescriptions quant
@@ -1455,7 +1459,7 @@ Art. 117 Entrée en vigueur
 La présente loi est soumise au référendum facultatif.
 2
 Le Conseil d'Etat est chargé de l'exécution de la présente loi et fixe la date de
-son entrée en vigueur.1 L’entrée en vigueur de la limite d’âge est différée de
+son entrée en vigueur. L’entrée en vigueur de la limite d’âge est différée de
 trois ans.
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 15
 décembre 2004.
@@ -1463,6 +1467,19 @@ Le président du Grand Conseil: Patrice Clivaz
 Le chef du Service parlementaire: Claude Bumann
 Approuvé par le Département fédéral de justice et police le 1er septembre
 2005.
-1
+Intitulé et modifications
 
-Entrée en vigueur le 1er janvier 2006
+Publication
+
+L sur le notariat du 15 décembre 2004
+1
+modification du 9 novembre 2006: n.t.: art. 40
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+RO/VS 2005, 16
+BO No 48/2006
+
+Entrée en
+vigueur
+1.1.2006
+1.7.2007
