@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2006-09-21"
-source: "https://www.lexfind.ch/tolv/178719/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/178722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
 
 Règlement sur les professions de la santé
+(RPS)
 
 K 3 02.01
 
@@ -29,30 +30,30 @@ féminin) :
 a) les personnes qui exercent les professions médicales de médecins, médecins-dentistes, pharmaciens et vétérinaires au sens de la loi fédérale concernant l'exercice des
 professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse, du 19 décembre 1877;(1)
 b) les autres professionnels de la santé :
-– ambulanciers;
-– assistants dentaires;
-– assistants en médecine dentaire;
-– assistants en podologie;
-– assistants en soins et santé communautaire;
-– assistants médicaux;
-– assistants-pharmaciens;
-– chiropraticiens;
-– diététiciens;
-– droguistes;
-– ergothérapeutes;
-– hygiénistes dentaires;
-– infirmiers;
-– logopédistes;
-– opticiens;
-– ostéopathes;
-– physiothérapeutes;
-– podologues;
-– préparateurs en pharmacie;
-– psychologues;
-– sages-femmes;
-– techniciens ambulanciers;
-– techniciens en radiologie médicale;
-– thérapeutes en psychomotricité.
+- ambulanciers;
+- assistants dentaires;
+- assistants en médecine dentaire;
+- assistants en podologie;
+- assistants en soins et santé communautaire;
+- assistants médicaux;
+- assistants-pharmaciens;
+- chiropraticiens;
+- diététiciens;
+- droguistes;
+- ergothérapeutes;
+- hygiénistes dentaires;
+- infirmiers;
+- logopédistes;
+- opticiens;
+- ostéopathes;
+- physiothérapeutes;
+- podologues;
+- préparateurs en pharmacie;
+- psychologues;
+- sages-femmes;
+- techniciens ambulanciers;
+- techniciens en radiologie médicale;
+- thérapeutes en psychomotricité.
 Art. 2 Autorités compétentes
 1 Les demandes d'autorisation de pratiquer l'une des professions de la santé visées à l'article 1 sont adressées à la direction générale de la santé. Celle-ci les adresse pour préavis :
 a) au pharmacien cantonal pour les professions de pharmacien, de préparateur en pharmacie, d'opticien, d'assistant-pharmacien et de droguiste;
@@ -74,23 +75,23 @@ Art. 4 Exclusivité des professions de la santé les unes par rapport aux autres
 professionnels qui les exercent maintiennent leurs compétences dans chacune des professions exercées et soient inscrits dans chacun des registres des professions exercées.
 2 Le patient doit être informé du titre auquel le professionnel effectue ses prestations.
 3 Sont exclusives les unes des autres, au sens de l'article 79, alinéa 4 de la loi, les professions de :
-– médecin, à l'exception du médecin qui est également médecin-dentiste;
-– médecin-dentiste;
-– pharmacien;
-– assistant en médecine dentaire;
-– assistant-pharmacien;
-– chiropraticien;
-– droguiste;
-– opticien;
-– préparateur en pharmacie.
+- médecin, à l'exception du médecin qui est également médecin-dentiste;
+- médecin-dentiste;
+- pharmacien;
+- assistant en médecine dentaire;
+- assistant-pharmacien;
+- chiropraticien;
+- droguiste;
+- opticien;
+- préparateur en pharmacie.
 Art. 5 Service de garde
 1 En application de l'article 93 de la loi, les ambulanciers ainsi que les professionnels de la santé exerçant à titre indépendant une des professions suivantes sont astreints à un service
 de garde :
-– médecin;
-– médecin-dentiste;
-– pharmacien;
-– infirmier;
-– sage-femme.
+- médecin;
+- médecin-dentiste;
+- pharmacien;
+- infirmier;
+- sage-femme.
 2 Les modalités d'organisation et d'application des services de garde sont soumises, pour approbation, par les associations professionnelles concernées, à la direction générale de la
 santé.
 Art. 6 Formation continue
@@ -123,7 +124,7 @@ Art. 12 Proches
 1 Sont réputés proches, au sens de la loi :
 a) le conjoint, le partenaire ayant conclu un partenariat de droit fédéral ou de droit cantonal ainsi que la personne menant une vie de couple avec le patient;
 b) les enfants, les parents, les frères et soeurs;
-c) les grands-parents;
+c) les grands-parents et les petits-enfants;(2)
 d) les autres personnes qui ont un lien étroit avec le patient.
 2 S'agissant des mesures de contrainte au sens des articles 50 et 51 de la loi, sont à considérer également comme des proches, les personnes qui connaissent bien, de par leur
 fonction ou de par leur activité professionnelle, le patient de sorte qu'ils ont établi avec celui-ci une relation de confiance.
@@ -143,8 +144,8 @@ autorités.
 Art. 15 Publicité interdite
 Tout autre contenu et toute publicité mensongère, trompeuse ou qui encourage une surconsommation médicale, sont interdits.
 Art. 16 Enseignes et autres supports
-Un professionnel de la santé qui exploite un cabinet ne peut mentionner – dans les textes de ses enseignes, portes d'entrée, devantures, plaques professionnelles, réclames, papiers
-d'affaires, en-têtes de lettres, certificats médicaux, ordonnances, factures, sceaux, étiquettes et autres supports – que le nom de personnes inscrites dans les registres de leur
+Un professionnel de la santé qui exploite un cabinet ne peut mentionner - dans les textes de ses enseignes, portes d'entrée, devantures, plaques professionnelles, réclames, papiers
+d'affaires, en-têtes de lettres, certificats médicaux, ordonnances, factures, sceaux, étiquettes et autres supports - que le nom de personnes inscrites dans les registres de leur
 profession.
 Art. 17 Contrôle
 Lorsqu'une publicité contrevient aux règles qui précèdent, l'autorité compétente peut exiger son retrait. Dans ce cas, elle peut faire publier un rectificatif par le contrevenant ou rendre
@@ -183,8 +184,8 @@ c) de donner, en cas d'urgence, les soins immédiatement nécessaires.
 Art. 24 Devoirs
 1 Le pharmacien doit user de son autorité pour inciter le patient à prendre toute mesure propre à la sauvegarde de sa santé. Il l'engage notamment à consulter un médecin lorsqu'il a
 connaissance d'un état pathologique ou d'un usage abusif de médicaments.
-2 Lorsqu'il estime qu'un patient abuse d'un médicament pouvant engendrer les phénomènes de dépendance physique ou psychique, le pharmacien doit en informer le médecin traitant
 
+2 Lorsqu'il estime qu'un patient abuse d'un médicament pouvant engendrer les phénomènes de dépendance physique ou psychique, le pharmacien doit en informer le médecin traitant
 ou, à défaut, le médecin cantonal.
 
 Titre III Exercice des autres professions de la santé
@@ -265,8 +266,8 @@ ou d'un titre jugé équivalent par la commission désignée par la direction g�
 Art. 39 Droits
 1 La profession d'assistant-pharmacien ne peut être exercée qu'à titre dépendant.
 2 Les assistants-pharmaciens ont le droit d'assister les pharmaciens dans toutes leurs activités sous l'entière responsabilité de ces derniers.
-3 Les assistants-pharmaciens porteurs du diplôme universitaire de pharmacien ou d'un titre jugé équivalent par la commission peuvent remplacer le pharmacien responsable; à ce titre,
 
+3 Les assistants-pharmaciens porteurs du diplôme universitaire de pharmacien ou d'un titre jugé équivalent par la commission peuvent remplacer le pharmacien responsable; à ce titre,
 ils sont soumis à toutes les obligations imposées aux pharmaciens.
 
 Chapitre VIII Chiropraticiens
@@ -350,8 +351,8 @@ a) de donner professionnellement des soins aux malades;
 b) de contribuer à la prévention des maladies et à l'amélioration de la santé;
 c) de participer à la réinsertion sociale des malades.
 2 Dans l'exécution des mesures diagnostiques et leur interprétation, ainsi que dans l'exécution des traitements médicaux, les infirmiers doivent se conformer aux directives et
-prescriptions du médecin traitant.
 
+prescriptions du médecin traitant.
 3 Les infirmiers n'ont pas le droit de modifier de leur propre initiative le traitement des patients. Les cas d'extrême urgence et l'assistance à personne en danger sont réservés.
 Art. 56 Lieu de pratique
 Les infirmiers inscrits ont le droit de pratiquer leur profession, dans le cabinet d'un médecin, ou dans une institution de santé au sens de l'article 100 de la loi, ainsi qu'à titre indépendant.
@@ -526,8 +527,8 @@ c) d'intervenir dans la prise en charge de patients, planifiée et réputée non
 3 En situation complexe et/ou exceptionnelle, ils interviennent en position d'assistance à l'ambulancier diplômé et au médecin pour les soins préhospitaliers.
 4 Les techniciens ambulanciers inscrits sont formés aux mesures de suppléance des fonctions vitales et peuvent appliquer les mesures immédiates pour sauver des vies.
 Art. 81 Devoirs
-1 Les techniciens ambulanciers sont tenus de se renseigner systématiquement sur le problème principal du patient au moment de sa prise en charge et d'identifier les signes cliniques
 
+1 Les techniciens ambulanciers sont tenus de se renseigner systématiquement sur le problème principal du patient au moment de sa prise en charge et d'identifier les signes cliniques
 de péjoration du bénéficiaire au cours de son transport.
 2 Lorsqu'ils déterminent la nécessité d'avoir recours au renfort d'ambulanciers diplômés et/ou d'un médecin, ils appellent la centrale 144 sans délai. Dès l'arrivée des renforts sur les
 lieux, ils se conforment à leurs instructions.
@@ -623,8 +624,11 @@ Entrée en vigueur
 
 21.09.2006
 
+13.06.2007
+
+01.07.2007
+
 Modifications :
 1. n. : chap. XXV, 85A, 85B, 85C, 85D, 89;
 n.t. : 1/a
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : 12/1c
