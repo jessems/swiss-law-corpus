@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.821"
 title: "Verordnung über die Bewertung und Einreihung subventionierter Funktionen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/29730/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/29733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6223"
 format: "pdf"
 ---
@@ -43,21 +43,20 @@ Conseil d’Etat, modifiant l’arrêté concernant la classification des foncti
 du personnel de l’Etat, a été prise le 3 mai 2004.
 Afin de traiter les requêtes en suspens, le Conseil d’Etat a donné à la CEF un
 troisième mandat qui porte sur plus de 70 fonctions. Les premières
-
+évaluations concernaient les fonctions liées aux nouvelles filières de
 1
 
 Fonctions subventionnées, évaluation et classification – O
 
 122.72.821
 
-évaluations concernaient les fonctions liées aux nouvelles filières de
 formation HES/HEP et deux nouvelles fonctions de référence. Les résultats
 ont été adoptés par l’ordonnance du 17 août 2005 modifiant l’arrêté
 concernant la classification des fonctions du personnel de l’Etat.
-Certaines fonctions ne figurent pas dans les fonctions de référence de
-l’Etat de Fribourg (fonctions subventionnées). Ces fonctions ne concernent
-pas l’administration cantonale mais les institutions subventionnées par
-l’Etat de Fribourg.
+Certaines fonctions ne figurent pas dans les fonctions de référence de l’Etat
+de Fribourg (fonctions subventionnées). Ces fonctions ne concernent pas
+l’administration cantonale mais les institutions subventionnées par l’Etat de
+Fribourg.
 La classification de la fonction de « maître/sse socio-professionnel/le » a
 été adaptée à la suite des discussions concernant la nouvelle Convention
 collective de travail (CCT), menées entre les représentants de l’Etat (DSAS
@@ -73,6 +72,9 @@ Dans les institutions subventionnées relevant de la compétence de la
 Direction de la santé et des affaires sociales, les fonctions mentionnées cidessous sont subventionnées jusqu’à concurrence de la classification
 indiquée.
 Fonction
+
+Classe
+
 Régulateur/trice sanitaire
 Animateur/trice
 Maître/sse socio-professionnel/le
@@ -82,11 +84,10 @@ Aide-infirmier/ière
 des fonctions de l’Etat : aide soignante)
 Educateur/trice spécialisé/e
 
-Classe
 14
 5–7
 16–17
-8
+8–10
 5–7
 
 17–18
