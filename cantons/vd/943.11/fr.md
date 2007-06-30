@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "943.11"
 title: "LOI sur les procédés de réclame"
 lang: "fr"
-version: "2005-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/583c8189-c7a4-44fb-a87c-668566e0901a/html"
+version: "2007-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/96945990-dc7f-448c-a431-6bf15bcb571b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32163"
 format: "portal-html"
 ---
@@ -66,14 +66,15 @@ décrète
 - d. tout procédé de réclame susceptible de créer une confusion avec les marques et signaux routiers ou de diminuer leur efficacité ;
 - e. l'utilisation d'un véhicule dépourvu de plaques de contrôle à des fins de réclame autres que celles destinées à vendre le véhicule.
 
-###### Art. 5 Procédés soumis à restriction ou à interdiction[^6]
+###### Art. 5 Protection du patrimoine et des sites[^6]
 
-<sup>1</sup> L'autorité compétente peut restreindre ou interdire:
+<sup>1</sup> L'autorité compétente peut restreindre ou interdire la pose de procédés de réclame dans un site, sur un monument classé à l'inventaire cantonal des monuments naturels et des sites ou figurant sur la liste des monuments historiques du Canton de Vaud.
 
-- a. la pose de procédés de réclame dans un site, sur un monument classé à l'inventaire cantonal des monuments naturels et des sites ou figurant sur la liste des monuments historiques du Canton de Vaud;
-- b. l'emploi de procédés de réclame pour des produits dont l'usage engendre la dépendance, notamment pour le tabac et les alcools de plus de 15 volumes pour cent, sur le domaine public ou privé de l'Etat ou des communes.
+###### Art. 5a Interdiction des procédés pour des produits dont l'usage engendre la dépendance{4}[^7]
 
-###### Art. 6 Autorisation préalable[^7] – a) Principe
+<sup>1</sup> Les procédés de réclame pour le tabac, les alcools de plus de 15 pour cent volume ainsi que les boissons distillées sucrées au sens de l'article 23bis, alinéa 2bis, de la loi fédérale sur l'alcool[^8] (alcopops), sont interdits sur le domaine public et sur le domaine privé, visible du domaine public.
+
+###### Art. 6 Autorisation préalable[^9] – a) Principe
 
 <sup>1</sup> Doivent être préalablement autorisées par l'autorité compétente, l'apposition, l'installation, l'utilisation ou la modification d'un procédé de réclame.
 
@@ -133,7 +134,7 @@ décrète
 
 <sup>4</sup> Le règlement alloue une surface totale pour l'ensemble des procédés apposés sur une même façade.
 
-###### Art. 13 c) Distance à la chaussée[^8]
+###### Art. 13 c) Distance à la chaussée[^10]
 
 <sup>1</sup> Aux abords des autoroutes et semi-autoroutes hors localités, seule une enseigne est admise par commerce et par entreprise et par sens de circulation. Les enseignes d'entreprise ayant leur propre support se trouveront à dix mètres au moins du bord extérieur de la bande d'arrêt d'urgence ou de la chaussée.
 
@@ -157,7 +158,7 @@ décrète
 
 <sup>3</sup> Les drapeaux, oriflammes, banderoles, calicots publicitaires sont autorisés pour des manifestations temporaires.
 
-###### Art. 16 Procédés de réclame pour compte de tiers[^9] – a) Hors des localités
+###### Art. 16 Procédés de réclame pour compte de tiers[^11] – a) Hors des localités
 
 <sup>1</sup> Les procédés de réclame pour compte de tiers sont interdits hors des localités.
 
@@ -182,7 +183,7 @@ décrète
 
 <sup>2</sup> En l'absence de règlement communal[^2] , les dispositions du règlement cantonal s'appliquent.
 
-###### Art. 19 Approbation par le chef de département[^10]
+###### Art. 19 Approbation par le chef de département[^12]
 
 <sup>1</sup> Les règlements communaux sont soumis à l'approbation du chef de département concerné et n'entrent en vigueur qu'après cette approbation.
 
@@ -196,7 +197,7 @@ décrète
 
 # Titre V Autorités compétentes et recours
 
-###### Art. 21 Conseil d'Etat[^11]
+###### Art. 21 Conseil d'Etat[^13]
 
 <sup>1</sup> Le Conseil d'Etat est l'autorité de surveillance en matière de procédés de réclame.
 
@@ -206,23 +207,23 @@ décrète
 - b. il approuve les règlements communaux;
 - c. il approuve les règlements communaux;
 
-###### Art. 22 Département des travaux publics, de l'aménagement et des transports[^12]
+###### Art. 22 Département[^14]
 
 <sup>1</sup> Le département exerce la haute surveillance sur l'application de la loi sur les procédés de réclame. Il est compétent dans tous les cas où une autre autorité n'est pas expressément désignée.
 
 <sup>2</sup> Il est notamment compétent sur toute la surface d'une bande de dix mètres de large, mesurée du bord extérieur de la bande d'arrêt d'urgence ou de la chaussée d'une autoroute ou semi-autoroute.
 
-<sup>3</sup> Le département est également compétent dans tous les cas visés par les articles 5, lettre a et 6, alinéa 2 de la loi.
+<sup>3</sup> Le département est également compétent dans tous les cas visés par les articles 5 et 6, alinéa 2, de la loi.
 
-###### Art. 23 Municipalité[^13]
+###### Art. 23 Municipalité[^15]
 
 <sup>1</sup> La municipalité est chargée de l'application de la loi et de ses dispositions d'exécution sur tout le territoire communal, à l'exception d'une bande de dix mètres depuis le bord de la bande d'arrêt d'urgence ou de la chaussée le long d'une autoroute ou d'une semi-autoroute.
 
-###### Art. 24 Commission consultative sur les procédés de réclame[^14]
+###### Art. 24 Commission consultative sur les procédés de réclame[^16]
 
 <sup>1</sup> La Commission consultative sur les procédés de réclame désignée par le Conseil d'Etat préavise sur toutes les questions qui relèvent de l'application de la loi et de ses dispositions d'exécution et qui lui sont soumises par le département ou les municipalités.
 
-###### Art. 25 …[^15]
+###### Art. 25 …[^17]
 
 # Titre VI Dispositions pénales
 
@@ -243,9 +244,9 @@ décrète
 
 <sup>1</sup> Lorsqu'une infraction a été commise par une société de personnes dépourvue de la personnalité juridique, les membres de cette société répondent solidairement du paiement de l'amende et des frais auxquels ont été condamnées les personnes physiques qui ont agi ou auraient du agir en leur nom.
 
-###### Art. 29 Poursuite des infractions[^16]
+###### Art. 29 Poursuite des infractions[^18]
 
-<sup>1</sup> Les contraventions se poursuivent conformément à la loi sur les contraventions[^17] .
+<sup>1</sup> Les contraventions se poursuivent conformément à la loi sur les contraventions[^19] .
 
 <sup>2</sup> Pour la partie du territoire communal ou la municipalité est compétente pour l'application de la présente loi, le règlement communal peut prévoir que les contraventions se poursuivront selon les dispositions de la loi sur les sentences municipales.
 
@@ -256,6 +257,10 @@ décrète
 ###### Art. 30
 
 <sup>1</sup> Les procédés de réclame autorisés et apposés avant l'entrée en vigueur de la présente loi mais non conformes à celle-ci peuvent subsister jusqu'à leur première modification ou au plus tard pendant dix ans. Dans l'intervalle, ils doivent être convenablement entretenus.
+
+###### Art. 30a[^20]
+
+<sup>1</sup> Les procédés de réclame autres que les affiches autorisés et apposés avant l'entrée en vigueur de l'article 5a mais non conformes à celui-ci peuvent subsister jusqu'à leur première modification ou au plus tard pendant dix ans. Dans l'intervalle, ils doivent être convenablement entretenus.
 
 ###### Art. 31
 
@@ -270,22 +275,24 @@ décrète
 [^3]: Ordonnance du 19.06.1995 concernant les exigences techniques requises pour les voitures automobiles de transport et leur remorques (RS 741.412)
 [^4]: Ordonnance du 05.09.1979 sur la signalisation routière (RS 741.21)
 [^5]: Historique: Modif. 6 du 26.03.2013 (Modification Al. 1 a; entrée en vigueur au 01.06.2013)
-[^6]: Historique: Modif. 4 du 13.12.2006 (Modification Art. 5; entrée en vigueur au 01.07.2007; Introduction Art. 5a; entrée en vigueur au 01.07.2007; Introduction Art. 30a; entrée en vigueur au 01.07.2007)
-[^7]: Historique: Modif. 6 du 26.03.2013 (Modification Al. 2; entrée en vigueur au 01.06.2013)
-[^8]: Historique: Modif. 2 du 20.06.1995 (Modification Al. 1,2; entrée en vigueur au 29.08.1995)
+[^6]: Historique: Modif. 4 du 13.12.2006 (Modification Art. 5; entrée en vigueur au 01.07.2007)
+[^7]: Historique: Modif. 4 du 13.12.2006 (Introduction Art. 5a; entrée en vigueur au 01.07.2007) / Modif. 8 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 2; entrée en vigueur au 15.07.2024)
+[^8]: Loi fédérale du 21.06.1932 sur l’alcool (RS 680)
 [^9]: Historique: Modif. 6 du 26.03.2013 (Modification Al. 2; entrée en vigueur au 01.06.2013)
-[^10]: Historique: Modif. 3 du 03.05.2005 (Modification Art. 19; entrée en vigueur au 01.07.2005)
-[^11]: Historique: Modif. 1 du 27.02.1991 (Abrogation Al. 1 c; entrée en vigueur au 01.07.1991) / Modif. 3 du 03.05.2005 (Abrogation Al. 1 b; entrée en vigueur au 01.07.2005)
-[^12]: Historique: Modif. 2 du 20.06.1995 (Modification Art. 22; entrée en vigueur au 29.08.1995) / Modif. 4 du 13.12.2006 (Introduction Art. 5a; entrée en vigueur au 01.07.2007; Modification Al. t,3; entrée en vigueur au 01.07.2007; Introduction Art. 30a; entrée en vigueur au 01.07.2007) / Modif. 6 du 26.03.2013 (Abrogation Al. 3; entrée en vigueur au 01.06.2013)
-[^13]: Historique: Modif. 2 du 20.06.1995 (Modification Art. 23; entrée en vigueur au 29.08.1995)
-[^14]: Historique: Modif. 7 du 18.06.2019 (Introduction Art. 5b; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Introduction Al. 2; entrée en vigueur au 01.01.2020)
-[^15]: Historique: Modif. 1 du 27.02.1991 (Abrogation Art. 25; entrée en vigueur au 01.07.1991)
-[^16]: Historique: Modif. 5 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^17]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^18]: Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame (BLV 943.11.1)
-[^19]: Voir l'organigramme de l'Etat de Vaud
-[^20]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
-[^21]: Loi fédérale du 21.06.1932 sur l’alcool (RS 680)
-[^22]: Ordonnance du 14.11.1973 sur l'aviation (RS 748.01)
-[^23]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux, RS 812.21
-[^24]: Loi fédérale du 21.06.1932 sur l'alcool, RS 680
+[^10]: Historique: Modif. 2 du 20.06.1995 (Modification Al. 1,2; entrée en vigueur au 29.08.1995)
+[^11]: Historique: Modif. 6 du 26.03.2013 (Modification Al. 2; entrée en vigueur au 01.06.2013)
+[^12]: Historique: Modif. 3 du 03.05.2005 (Modification Art. 19; entrée en vigueur au 01.07.2005)
+[^13]: Historique: Modif. 1 du 27.02.1991 (Abrogation Al. 1 c; entrée en vigueur au 01.07.1991) / Modif. 3 du 03.05.2005 (Abrogation Al. 1 b; entrée en vigueur au 01.07.2005)
+[^14]: Historique: Modif. 2 du 20.06.1995 (Modification Art. 22; entrée en vigueur au 29.08.1995) / Modif. 4 du 13.12.2006 (Modification Al. t,3; entrée en vigueur au 01.07.2007) / Modif. 6 du 26.03.2013 (Abrogation Al. 3; entrée en vigueur au 01.06.2013)
+[^15]: Historique: Modif. 2 du 20.06.1995 (Modification Art. 23; entrée en vigueur au 29.08.1995)
+[^16]: Historique: Modif. 7 du 18.06.2019 (Introduction Art. 5b; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Introduction Al. 2; entrée en vigueur au 01.01.2020)
+[^17]: Historique: Modif. 1 du 27.02.1991 (Abrogation Art. 25; entrée en vigueur au 01.07.1991)
+[^18]: Historique: Modif. 5 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^19]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^20]: Historique: Modif. 4 du 13.12.2006 (Introduction Art. 30a; entrée en vigueur au 01.07.2007)
+[^21]: Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame (BLV 943.11.1)
+[^22]: Voir l'organigramme de l'Etat de Vaud
+[^23]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+[^24]: Ordonnance du 14.11.1973 sur l'aviation (RS 748.01)
+[^25]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux, RS 812.21
+[^26]: Loi fédérale du 21.06.1932 sur l'alcool, RS 680
