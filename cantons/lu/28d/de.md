@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28d"
 title: "Verordnung über die Bevölkerungsstatistik"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/61457/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/61460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11616"
 format: "pdf"
 ---
@@ -108,9 +108,9 @@ einer Kurzaufenthaltsbewilligung unter einem Jahr, berechnet im Jahresmittel.
 
 Durchführung der Bevölkerungsstatistik
 
-1 Das Amt für Statistik führt als zentrale Statistikstelle des Kantons Luzern die Bevölkerungsstatistik. Es
+1 Die Dienststelle Statistik 1a führt als zentrale Statistikstelle des Kantons Luzern die Bevölkerungsstatistik.
 
-stützt sich dabei auf
+Sie stützt sich dabei auf
 a.
 
 die Einwohnerkontrollen der Gemeinden,
@@ -120,17 +120,17 @@ c.
 
 das Zentrale Ausländerregister des Bundes.
 
-2 Das Amt für Statistik ordnet die einzelnen Erhebungen an.
+2 Die Dienststelle Statistik 1a ordnet die einzelnen Erhebungen an.
 
-3 Die Gemeinden übermitteln dem Amt für Statistik die angeforderten Daten. Die Übermittlung erfolgt
+3 Die Gemeinden übermitteln der Dienststelle Statistik 1a die angeforderten Daten. Die Übermittlung erfolgt
 
-elektronisch über die vom Amt für Statistik definierten Schnittstellen.
+elektronisch über die von der Dienststelle Statistik 1a definierten Schnittstellen.
 §4
 
 Kosten
 
 Die Gemeinden tragen die bei ihnen entstehenden Kosten für die Durchführung der angeordneten
-Erhebungen und für die Datenübermittlungen an das Amt für Statistik.
+Erhebungen und für die Datenübermittlungen an die Dienststelle Statistik.
 §5
 
 Aufhebung bisherigen Rechts
@@ -151,5 +151,8 @@ Staatsschreiber: Viktor Baumeler
 
 * G 2007 28
 1 SRL Nr. 28a
+1a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 3 und 4 die Bezeichnung «Amt für Statistik»
+durch «Dienststelle Statistik» ersetzt.
 2 G 1986 117 (SRL Nr. 7a)
 3 SRL Nr. 28a
