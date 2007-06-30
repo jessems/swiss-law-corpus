@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Verkehrsversicherungsverordnung vom 20. November 1959 (VVV)"
 short: "VVV"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20070201-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verkehrsversicherungsverordnung
 741.31
 
 (VVV)1
-vom 20. November 1959 (Stand am 16. Januar 2007)
+vom 20. November 1959 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 25, 64, 67 Absatz 3, 70 Absatz 3, 72 Absatz 1, 74 Absatz 3,
@@ -189,12 +189,8 @@ sind, gelten als nicht vorhanden.
 stellt und vom Versicherer an das automatisierte Fahrzeug- und Fahrzeughalterregister (MOFIS) übermittelt werden. Die Ausgestaltung
 und die Übermittlung der Versicherungsnachweise richten sich nach
 Anhang 1.9
-Art. 5
-Ausstellung der
-Nachweise
-9
 
-1 Versicherungsnachweise können ausgestellt werden:
+9
 
 Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
 
@@ -203,6 +199,12 @@ Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS
 741.31
 
 Strassenverkehr
+
+Art. 5
+Ausstellung der
+Nachweise
+
+1 Versicherungsnachweise können ausgestellt werden:
 
 a.
 
@@ -310,20 +312,11 @@ Artikel 16 Absatz 1 SVG, beauftragt die Polizei, Fahrzeugausweis und
 Kontrollschilder einzuziehen, und schreibt letztere zum Einzug im
 RIPOL aus.21
 
-Art. 8
-Hinterlegung
-von Fahrzeugausweis und
-Kontrollschildern
 17
 18
 19
 20
 21
-
-1 Der Halter, der die Versicherung ruhen lassen will, hat die Kontroll-
-
-schilder bei der zuständigen Behörde zu hinterlegen (Art. 68 Abs. 3
-SVG). Nimmt er das Fahrzeug nicht mehr in Betrieb, so hat er auch
 
 Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
 Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
@@ -338,6 +331,15 @@ Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS
 
 Strassenverkehr
 
+Art. 8
+Hinterlegung
+von Fahrzeugausweis und
+Kontrollschildern
+
+1 Der Halter, der die Versicherung ruhen lassen will, hat die Kontroll-
+
+schilder bei der zuständigen Behörde zu hinterlegen (Art. 68 Abs. 3
+SVG). Nimmt er das Fahrzeug nicht mehr in Betrieb, so hat er auch
 den Fahrzeugausweis abzugeben, damit die Behörde diesen als ungültig kennzeichnet; sonst werden die Kontrollschilder für eine vom Bundesamt für Strassen22 zu bestimmende Dauer gesperrt.23 24
 2 Ausweis und Kontrollschilder können jederzeit der Behörde abgege-
 
@@ -364,8 +366,9 @@ betriebssicher ist.26
 
 ordnung vom 19. Juni 199527 über die technischen Anforderungen für
 Strassenfahrzeuge sinngemäss.28
-
 4 Als Ersatzfahrzeug kann nur bewilligt werden:
+
+a.
 
 22
 23
@@ -377,13 +380,7 @@ Strassenfahrzeuge sinngemäss.28
 
 6
 
-a.
-
 für ein Motorrad ein anderes Motorrad und für ein Kleinmotorrad ein anderes Kleinmotorrad;
-
-b.
-
-für ein Leichtmotorfahrzeug ein anderes Leichtmotorfahrzeug;
 
 Ausdruck gemäss Art. 1 Ziff. 6 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
 (AS 1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -402,6 +399,10 @@ Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
 Verkehrsversicherungsverordnung
 
 741.31
+
+b.
+
+für ein Leichtmotorfahrzeug ein anderes Leichtmotorfahrzeug;
 
 c.
 
@@ -455,7 +456,6 @@ Ersatzfahrzeug bewilligen. Das Führen des Arbeitsbuches richtet sich
 in diesem Fall nach Artikel 18 Absatz 4 der Verordnung vom 6. Mai
 198132 über die Arbeits- und Ruhezeit der berufsmässigen Führer von
 leichten Personentransportfahrzeugen und schweren Personenwagen
-
 29
 30
 31
@@ -588,29 +588,28 @@ Sie gilt jedoch nicht für Motorfahrzeuge und Anhänger, die provisorisch immatr
 4 Massgeblich für die Ausser- und die Inverkehrsetzung ist das Datum
 
 des Poststempels.
-
 5 Wurde der Versicherungsnachweis nicht oder nicht rechtzeitig über-
 
 mittelt, so erstreckt sich die für das ursprüngliche Fahrzeug geltende
-Haftpflichtversicherung während höchstens 30 Tagen ab Inverkehrset-
+Haftpflichtversicherung während höchstens 30 Tagen ab Inverkehrsetzung des neuen Fahrzeuges auch auf dieses. Der Versicherer kann
+Rückgriff auf den fehlbaren Halter nehmen.41
 
 38
 39
 40
+41
 
 Eingefügt durch Ziff. I der V vom 14. Jan. 2004, in Kraft seit 1. März 2004
 (AS 2004 649).
 SR 741.51
 SR 641.811
+Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
 
 9
 
 741.31
 
 Strassenverkehr
-
-zung des neuen Fahrzeuges auch auf dieses. Der Versicherer kann
-Rückgriff auf den fehlbaren Halter nehmen.41
 
 2. Abschnitt: Besondere Verhältnisse
 I. Erhöhte Risiken
@@ -641,20 +640,19 @@ Mindestversicherung für Motorfahrzeuge und Anhängerzüge,
 mit denen gefährliche Güter befördert werden, beträgt je Unfallereignis für Personen- und Sachschäden zusammen 15 Millionen Franken.44
 Personenschäden sind zuerst zu decken. Werden gefährliche Güter nur
 auf einem Anhänger befördert, so ist für diesen Anhänger eine Zusatzversicherung erforderlich.45
-
 2 Sofern der Versicherungsvertrag nichts anderes bestimmt, gilt die
 
-erhöhte Versicherungsdeckung gemäss Absatz 1 nur, wenn der Scha-
+erhöhte Versicherungsdeckung gemäss Absatz 1 nur, wenn der Schaden durch die gefährlichen Eigenschaften der beförderten Güter46 verursacht wurde.
+3 Die Liste der gefährlichen Güter wird vom Bundesrat aufgestellt.
 
-41
 42
 43
 44
 45
+46
 
 10
 
-Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
 Fassung gemäss Anhang Ziff. 2 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
 (AS 1998 1188).
 Fassung gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
@@ -662,13 +660,11 @@ Fassung gemäss Ziff. I der V vom 14. Jan. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 649).
 Fassung gemäss Art. 29 Abs. 2 Ziff. 4 der V vom 29. Nov. 2002 über die Beförderung
 gefährlicher Güter auf der Strasse, in Kraft seit 1. Jan. 2003 (SR 741.621).
+Ausdruck gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
 
 Verkehrsversicherungsverordnung
 
 741.31
-
-den durch die gefährlichen Eigenschaften der beförderten Güter46 verursacht wurde.
-3 Die Liste der gefährlichen Güter wird vom Bundesrat aufgestellt.
 
 II. Wechsel-Kontrollschilder
 Art. 13
@@ -712,11 +708,15 @@ erforderlich, der besonders gekennzeichnet sein kann.
 2 Wird ein Fahrzeug, dem ein Wechselschild oder Wechselschilderpaar
 
 zugeteilt war, unter Zuteilung eines Kontrollschildes mit anderer
-46
+Nummer neu immatrikuliert, so ist ein neuer Versicherungsnachweis
+beizubringen.
+3 Der Versicherer kann Geschädigten die unerlaubte gleichzeitige
+Verwendung von mehr als einem der Motorfahrzeuge nicht entgegenhalten; er kann jedoch in solchen Fällen auf den Halter Rückgriff
+nehmen.
+
 47
 48
 
-Ausdruck gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
 Fassung gemäss Art. 152 Ziff. 1 VZV (SR 741.51).
 Fassung gemäss Ziff. I des BRB vom 5. Sept. 1967, in Kraft seit 1. Jan. 1968
 (AS 1967 1295).
@@ -726,12 +726,6 @@ Fassung gemäss Ziff. I des BRB vom 5. Sept. 1967, in Kraft seit 1. Jan. 1968
 741.31
 
 Strassenverkehr
-
-Nummer neu immatrikuliert, so ist ein neuer Versicherungsnachweis
-beizubringen.
-3 Der Versicherer kann Geschädigten die unerlaubte gleichzeitige
-Verwendung von mehr als einem der Motorfahrzeuge nicht entgegenhalten; er kann jedoch in solchen Fällen auf den Halter Rückgriff
-nehmen.
 
 III. Provisorische Immatrikulation
 Art. 16
@@ -768,30 +762,26 @@ zuständigen Behörde aus zureichenden Gründen verlängert werden. Ist
 die Gültigkeit der provisorischen Immatrikulation während eines Auslandaufenthaltes abgelaufen, können die Zollbehörden bei einer Wiedereinreise die Verwendung des Fahrzeugs für höchstens 48 Stunden
 bewilligen; Voraussetzung dazu ist der Abschluss einer Grenzversicherung im Sinne von Artikel 45 dieser Verordnung.50
 
+4 Als Standort des Fahrzeugs gilt während der Gültigkeitsdauer der
+
+provisorischen Immatrikulation der Ort, der für die Ausstellung des
+Ausweises massgebend war. Für die Verlängerung ist jedoch der allfällige neue Standortkanton zuständig.51
+
 49
 50
+51
 
 12
 
 Fassung gemäss Art. 152 Ziff. 1 VZV (SR 741.51).
 Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976
 (AS 1975 1857).
+Fassung gemäss Ziff. II der V vom 15. April 1987 (AS 1987 628).
 
 Verkehrsversicherungsverordnung
 
 741.31
 
-4 Als Standort des Fahrzeugs gilt während der Gültigkeitsdauer der
-
-provisorischen Immatrikulation der Ort, der für die Ausstellung des
-
-13
-
-741.31
-
-Strassenverkehr
-
-Ausweises massgebend war. Für die Verlängerung ist jedoch der allfällige neue Standortkanton zuständig.51
 5 Die Erteilung des Ausweises kann von der Bezahlung oder Sicher-
 
 stellung der Gebühren und der für die Gültigkeitsdauer des Ausweises
@@ -837,23 +827,21 @@ ten Dauer der provisorischen Immatrikulation das Aussetzen oder
 Aufhören der Versicherung, so trifft die Behörde geeignete Massnahmen für die Einziehung von Ausweis und Kontrollschildern.
 5 ...55
 
-51
 52
 53
 54
 55
 
-14
-
-Fassung gemäss Ziff. II der V vom 15. April 1987 (AS 1987 628).
 Fassung gemäss Ziff. II der V vom 15. April 1987 (AS 1987 628).
 Fassung gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
 Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
 Aufgehoben durch Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
 
-Verkehrsversicherungsverordnung
+13
 
 741.31
+
+Strassenverkehr
 
 IV. Tagesausweise
 Art. 2056
@@ -903,6 +891,8 @@ Fahrzeug befinden.
 56
 57
 
+14
+
 a.
 
 den Transport gefährlicher Güter, wofür nach Artikel 12 eine
@@ -920,11 +910,9 @@ Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
 Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1383).
 
-15
-
 741.31
 
-Strassenverkehr
+Verkehrsversicherungsverordnung
 
 Art. 21
 Versicherung
@@ -990,11 +978,11 @@ den:61
 a.62 Händlerschilder für Motorwagen an allen mehrspurigen
 Motorfahrzeugen, die keine Motorräder sind;
 
-16
-
-Verkehrsversicherungsverordnung
+15
 
 741.31
+
+Strassenverkehr
 
 b.63 das Händlerschild für Motorräder an allen Motorfahrzeugen,
 die keine Motorwagen sind;
@@ -1032,6 +1020,8 @@ die im Anhang 4 aufgeführten Voraussetzungen erfüllen und:
 67
 68
 
+16
+
 a.
 
 über die für die Art des Betriebes erforderlichen Bewilligungen verfügen;
@@ -1065,15 +1055,14 @@ Eingefügt durch Anhang 1 Ziff. II 6 der V vom 19. Juni 1995 über die technisch
 Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 Fassung gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
 
-17
+Verkehrsversicherungsverordnung
 
 741.31
 
-Strassenverkehr
-
 2 Die
 
-kantonale Behörde kann von den Voraussetzungen des Anhangs 4 zu Gunsten des Bewerbers oder Inhabers ausnahmsweise
+kantonale Behörde kann von den Voraussetzungen des
+Anhangs 4 zu Gunsten des Bewerbers oder Inhabers ausnahmsweise
 abweichen, wenn die Gesamtbeurteilung des Betriebes ergibt, dass die
 Händlerschilder ohne Gefahr für die Verkehrssicherheit und die
 Umwelt abgegeben werden können.69
@@ -1110,8 +1099,6 @@ verantwortlich (Art. 93 Ziff. 2 SVG).
 71
 72
 
-18
-
 a.
 
 zu Fahrten für die Behebung von Pannen und zum Abschleppen;
@@ -1140,11 +1127,13 @@ Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1383).
 Fassung gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
 
-Verkehrsversicherungsverordnung
-
-f.
+17
 
 741.31
+
+Strassenverkehr
+
+f.
 
 für alle weiteren unentgeltlichen Fahrten, sofern sich mit Einschluss des Führers höchstens neun Personen im oder auf dem
 Fahrzeug befinden.
@@ -1173,14 +1162,14 @@ Automobilsteuergesetz vom 21. Juni 199673 versteuerten Fahrzeugen
 verwendet werden. Im Falle von Absatz 4 Buchstabe a dürfen Händlerschilder auch an unverzollten oder unversteuerten Fahrzeugen
 verwendet werden, sofern die transportierten Teile für Arbeiten am
 Fahrzeug selbst bestimmt sind.74
-6 Werden Händlerschilder an beladenen Motorfahrzeugen oder Anhän-
+6 Werden
 
-gern zum Sachentransport verwendet, ist mit dem Kollektiv-Fahrzeugausweis ein Beleg über das zulässige Gesamtgewicht (wie z. B. der
-Typenschein, die Herstellergarantie oder der Fahrzeugausweis einer
-früheren Zulassung), bei der Verwendung der Händlerschilder an
-Anhängerzügen zusätzlich ein Beleg über die zulässige Anhängelast
-mitzuführen.75 Die Beförderung gefährlicher Güter bedarf einer behördlichen Bewilligung und der Zusatzversicherung nach Artikel 12.
-
+Händlerschilder an beladenen Motorfahrzeugen oder
+Anhängern zum Sachentransport verwendet, ist mit dem KollektivFahrzeugausweis ein Beleg über das zulässige Gesamtgewicht (wie
+z. B. der Typenschein, die Herstellergarantie oder der Fahrzeugausweis einer früheren Zulassung), bei der Verwendung der Händlerschilder an Anhängerzügen zusätzlich ein Beleg über die zulässige
+Anhängelast mitzuführen.75 Die Beförderung gefährlicher Güter bedarf
+einer behördlichen Bewilligung und der Zusatzversicherung nach
+Artikel 12.
 Art. 2576
 Berechtigte
 Personen
@@ -1189,10 +1178,15 @@ Personen
 74
 75
 76
+77
+
+18
 
 1 Ein Motorfahrzeug, das mit Händlerschildern versehen ist oder einen
 
 mit Händlerschild versehenen Anhänger zieht, darf unter Vorbehalt der
+Absätze 2 und 3 nur verkehren, wenn eine der folgenden Personen das
+Fahrzeug führt oder den Führer begleitet:77
 
 SR 641.51
 Fassung gemäss Anhang Ziff. 4 der Automobilsteuerverordnung vom 20. Nov. 1996,
@@ -1200,15 +1194,13 @@ in Kraft seit 1. Jan. 1997 (SR 641.511)
 Fassung gemäss Anhang 1 Ziff. II 6 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 Fassung gemäss Art. 152 Ziff. 1 VZV (SR 741.51).
+Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1383).
 
-19
+Verkehrsversicherungsverordnung
 
 741.31
 
-Strassenverkehr
-
-Absätze 2 und 3 nur verkehren, wenn eine der folgenden Personen das
-Fahrzeug führt oder den Führer begleitet:77
 a.
 
 Inhaber oder Angestellte des Betriebes;
@@ -1245,7 +1237,7 @@ Versicherungsnachweises erteilte Händlerschild trägt.84
 wendung durch eine nicht berechtigte Person, kann dem Geschädigten
 nicht entgegengehalten werden. Vorbehalten bleiben die Bestimmungen über die Schadendeckung bei der Entwendung von Fahrzeugen
 zum Gebrauch (Art. 75 SVG).
-77
+
 78
 79
 80
@@ -1254,10 +1246,6 @@ zum Gebrauch (Art. 75 SVG).
 83
 84
 
-20
-
-Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1383).
 Fassung gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
 Fassung gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
 Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
@@ -1268,9 +1256,11 @@ Ausdruck gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5465). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Art. 152 Ziff. 1 VZV (SR 741.51).
 
-Verkehrsversicherungsverordnung
+19
 
 741.31
+
+Strassenverkehr
 
 3. Abschnitt: Haftpflichtversicherung für Unternehmungen
 und Veranstaltungen
@@ -1324,6 +1314,8 @@ a.
 85
 86
 
+20
+
 der Meldepflicht gemäss Absatz 1 nicht nachkommt oder die
 Versicherungspflicht bestreitet,
 
@@ -1332,11 +1324,9 @@ Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976
 Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976
 (AS 1975 1857).
 
-21
+Verkehrsversicherungsverordnung
 
 741.31
-
-Strassenverkehr
 
 b.
 
@@ -1363,8 +1353,8 @@ abzugeben.
 2 Aussetzen und Aufhören der Versicherung nach Artikel 71 Absatz 2
 
 SVG sind vom Versicherer der kantonalen Behörde zu melden und
-werden gegenüber Geschädigten erst wirksam nach Ablauf von 60
-Tagen seit dem Empfang der Meldung bei der Behörde.
+werden gegenüber Geschädigten erst wirksam nach Ablauf von
+60 Tagen seit dem Empfang der Meldung bei der Behörde.
 3 Bringt
 
 ein Unternehmer trotz behördlich festgestellter und nicht
@@ -1380,8 +1370,6 @@ Anwendungsfälle
 87
 88
 
-22
-
 1 Artikel 72 SVG gilt:
 
 a.
@@ -1395,11 +1383,13 @@ Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976
 (AS 1975 1857).
 SR 311.0
 
-Verkehrsversicherungsverordnung
-
-b.
+21
 
 741.31
+
+Strassenverkehr
+
+b.
 
 für die Veranstaltungen dieser Art auf abgesperrten Strassen,
 auf Rennbahnen oder im Gelände, sofern als Teilnehmer oder
@@ -1440,26 +1430,26 @@ Strassenbaumaschinen
 ausweis und Kontrollschilder bei Arbeiten auf Strassen, die dem Verkehr nicht völlig verschlossen sind, ist nur gestattet, wenn der Unternehmer nachweist, dass er als Halter aller eingesetzten Maschinen dieser Art nach Massgabe des SVG gegen Haftpflicht versichert ist.
 2 Artikel 29 dieser Verordnung gilt sinngemäss.
 
+89
+
+22
+
+Fassung des Satzes gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5465).
+
+Verkehrsversicherungsverordnung
+
+741.31
+
 Art. 33
 Werkinterner
 Verkehr auf
 öffentlichen
 Strassen
-89
 
 1 Muss für den Fahrverkehr zwischen benachbarten Teilen eines Fab-
 
 rik- oder Werkbetriebes die öffentliche Strasse benützt werden, so
-
-Fassung des Satzes gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5465).
-
-23
-
-741.31
-
-Strassenverkehr
-
 kann die zuständige kantonale Behörde dem Unternehmer die Verwendung von Motorfahrzeugen ohne Fahrzeugausweis und Kontrollschilder auf kurzer Strassenstrecke gestatten, sofern er nachweist, dass
 er als Halter aller dieser Fahrzeuge nach Massgabe des SVG gegen
 Haftpflicht versichert ist.
@@ -1507,21 +1497,28 @@ netten.
 
 Fahrräder des Bundes tragen besondere, unbefristet gültige
 Kennzeichen (Anhang 3, Bst. B).
-Art. 35
 
+90
+91
+
+Fassung gemäss Ziff. I der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 1189).
+Fassung gemäss Anhang 1 Ziff. II 6 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+23
+
+741.31
+
+Strassenverkehr
+
+Art. 35
 Versicherung
 
 1 Die Versicherung muss die Ersatzrechte der Geschädigten mindes-
 
 tens bis zum Betrag von 2 Millionen Franken je Unfallereignis für
 Personen- und Sachschäden zusammen decken.92
-
-24
-
-Verkehrsversicherungsverordnung
-
-741.31
-
 1bis Die Kantone schliessen eine Kollektiv- Haftpflichtversicherung für
 Radfahrer ab. Radfahrerverbände können für ihre Mitglieder eine solche Versicherung abschliessen. Es steht dem Radfahrer frei, sich einzeln zu versichern.93
 2 Die Haftpflichtversicherung für Radfahrer muss bei Versicherungs-
@@ -1541,7 +1538,6 @@ Fahrradvignetten
 
 Versicherungsgesellschaften, welche Verbands- oder Einzelversicherungen abschliessen, beziehen die entsprechenden Vignetten zu den
 Selbstkosten von den Kantonen.
-
 2 Die Kantone sorgen dafür, dass die Vignetten zu kantonalen Kollek-
 
 tiv-Haftpflichtversicherungen bei den von ihnen bezeichneten Ausgabestellen bezogen werden können. Die Versicherungsgesellschaften,
@@ -1555,18 +1551,14 @@ einen Abschnitt mit dem Namen und der Adresse der zuständigen Versicherungsgese
 der Haftpflichtversicherungsgesellschaft bei der Polizei allgemein
 zugänglich aufliegt.
 
-90
-91
 92
 93
 94
 95
 96
 
-Fassung gemäss Ziff. I der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 1189).
-Fassung gemäss Anhang 1 Ziff. II 6 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+24
+
 Eingefügt durch Ziff. I der V vom 15. Okt. 1975 (AS 1975 1857). Fassung gemäss Ziff. I
 der V vom 14. Jan. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 649).
 Ursprünglich Abs. 1
@@ -1576,11 +1568,9 @@ Aufgehoben durch Ziff. I der V vom 22. Nov. 1995 (AS 1995 5465).
 Fassung gemäss Ziff. I der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 1189).
 
-25
+Verkehrsversicherungsverordnung
 
 741.31
-
-Strassenverkehr
 
 2. Abschnitt: Gleichgestellte Fahrzeuge
 Art. 3797
@@ -1632,8 +1622,6 @@ Bundesamt für Strassen festlegt, vorschriftsgemäss ausgefüllt übergeben:106
 105
 106
 
-26
-
 Fassung gemäss Ziff. I der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 1189).
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
@@ -1653,9 +1641,11 @@ SR 741.51
 Fassung des Satzes gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5465).
 
-Verkehrsversicherungsverordnung
+25
 
 741.31
+
+Strassenverkehr
 
 a.
 
@@ -1695,17 +1685,38 @@ Motorfahrzeugen auf dem Gebiet der Schweiz verursacht werden.112
 schen Motorfahrzeugs oder Motorfahrzeuganhängers nach Artikel 69
 SVG und Artikel 2 dieser Verordnung für den von einem Anhänger
 oder einem geschleppten Fahrzeug auf dem Gebiet der Schweiz verursachten Schaden einstehen muss.
+
+107
+108
+109
+110
+111
+112
+
+26
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5465).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+
+Verkehrsversicherungsverordnung
+
+741.31
+
 3 Fahrzeuge gelten als ausländisch, wenn sie aufgrund eines ausländi-
 
 schen Fahrzeugausweises und ausländischer Kontrollschilder zugelassen sind.113
 
-27
-
-741.31
-
-Strassenverkehr
-
-... 114
+...114
 Art. 40
 Deckungsanspruch
 
@@ -1738,34 +1749,22 @@ Deckungspflicht
 
 1 Das Nationale Versicherungsbüro ist für die Deckung der Schäden
 
-nach Artikel 39 zuständig. Es wird dabei durch eine Mitgliedgesell-
+nach Artikel 39 zuständig. Es wird dabei durch eine Mitgliedgesellschaft, einen geschäftsführenden Versicherer oder ein Schadenregulierungsunternehmen vertreten (Vertreter).
+2 Das Nationale Versicherungsbüro bezeichnet seinen Vertreter unter
 
-107
-108
-109
-110
-111
-112
+Berücksichtigung der internationalen Zusammenarbeitsverträge.
+3 Die Zusammenarbeit zwischen dem Nationalen Versicherungsbüro
+
+und dem Vertreter ist vertraglich zu regeln.
+4 Das Nationale Versicherungsbüro bezeichnet innert 30 Tagen einen
+
+anderen Vertreter, wenn:
 113
 114
 115
 116
 117
 
-28
-
-Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5465).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 136).
 Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
@@ -1776,20 +1775,12 @@ Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 136).
 
-Verkehrsversicherungsverordnung
+27
 
 741.31
 
-schaft, einen geschäftsführenden Versicherer oder ein Schadenregulierungsunternehmen vertreten (Vertreter).
-2 Das Nationale Versicherungsbüro bezeichnet seinen Vertreter unter
+Strassenverkehr
 
-Berücksichtigung der internationalen Zusammenarbeitsverträge.
-3 Die Zusammenarbeit zwischen dem Nationalen Versicherungsbüro
-
-und dem Vertreter ist vertraglich zu regeln.
-4 Das Nationale Versicherungsbüro bezeichnet innert 30 Tagen einen
-
-anderen Vertreter, wenn:
 a.
 
 sich eine Kollision zwischen den Interessen des zunächst
@@ -1834,20 +1825,6 @@ Hinweis, ob ein Polizeirapport erstellt wurde.
 2 Verletzt der Geschädigte diese Meldepflicht schuldhaft, so kann die
 
 Entschädigung um den Mehraufwand, der dem Nationalen Versicherungsbüro dadurch entsteht, gekürzt werden.119
-
-118
-
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-119 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-
-29
-
-741.31
-
-Strassenverkehr
-
 Art. 43120
 Pflichten des
 Vertreters
@@ -1857,8 +1834,23 @@ Vertreters
 behandelten Schadenfälle mit den Angaben zu melden, die es letzterem ermöglichen:
 a.
 
+118
+
 dem Geschädigten Auskunft zu erteilen, welcher Vertreter den
 Schadenfall bearbeitet;
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+119 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+120 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+
+28
+
+Verkehrsversicherungsverordnung
+
+741.31
 
 b.
 
@@ -1904,19 +1896,6 @@ Voraussetzungen nach Artikel 45 nicht erfüllt sind.
 Fahrzeugs und den Personen, für die er verantwortlich ist, in den auf
 dem Grenzversicherungsnachweis aufgeführten Staaten mindestens
 einen Versicherungsschutz, der der Mindestdeckungspflicht im jeweiligen Staat entspricht.
-
-120
-
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-121 Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
-
-30
-
-Verkehrsversicherungsverordnung
-
-741.31
-
 3 Die Prämien werden vom nationalen Versicherungsbüro festgelegt.
 
 Sie bedürfen der Genehmigung des Bundesamtes für Privatversicherungen.
@@ -1925,8 +1904,18 @@ Sie bedürfen der Genehmigung des Bundesamtes für Privatversicherungen.
 werden vom nationalen Versicherungsbüro oder, mit dessen Genehmigung, von in der Schweiz zur
 Motorfahrzeug-Haftpflichtversicherung zugelassenen Versicherern
 herausgegeben.
-Art. 45
 
+121
+
+Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
+
+29
+
+741.31
+
+Strassenverkehr
+
+Art. 45
 Gleichwertige
 Versicherungsnachweise
 
@@ -1966,27 +1955,29 @@ Veranstaltungen
 Führt eine ausländische motorsportliche Veranstaltung über schweizerisches Gebiet, so darf der betroffene Kanton die erforderliche Bewilligung nur erteilen, wenn ein in der Schweiz zur MotorfahrzeugHaftpflichtversicherung zugelassener Versicherer beim Nationalen
 Versicherungsbüro den Nachweis einer ausreichenden Deckung allfälliger Schäden hinterlegt hat.
 
-122
-
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-123 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-
-31
-
-741.31
-
-Strassenverkehr
-
 ...124
 Art. 48
 Aufgaben der
 Polizei
 
+122
+
 1 In den Rapporten hält die Polizei über die von ausländischen Motor-
 
 fahrzeugen verursachten Unfälle die Angaben fest, die für die Ermittlung des Haftpflichtigen und seines Versicherers notwendig sind.
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+123 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+124 Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
+
+30
+
+Verkehrsversicherungsverordnung
+
+741.31
+
 2 Sie erstellt die Rapporte unverzüglich und sendet dem Nationalen
 Versicherungsbüro oder dem Vertreter eine Kopie davon sowie das
 Doppel oder eine Kopie der Grünen Karte oder des Grenzversicherungsnachweises. Können die beiden letztgenannten Dokumente nicht
@@ -1995,7 +1986,6 @@ kopiert werden, so wird deren Inhalt im Polizeirapport festgehalten.125
 
 Dokument (Art. 44 und 45) nicht vorlegen, so ist dies unter Angabe
 der geltend gemachten Gründe im Rapport zu vermerken und festzuhalten, ob und bei welcher Unternehmung eine Haftpflichtversicherung für das Fahrzeug besteht.
-
 Art. 49
 Ausschluss des
 Arrestes
@@ -2009,38 +1999,36 @@ II.126 Auskunftsstelle
 Art. 49a
 Register
 
-1 Die Auskunftsstelle (Art. 79a SVG) nutzt zur Erfüllung ihrer Aufga-
+1 Die Auskunftsstelle (Art. 79a SVG) nutzt zur Erfüllung ihrer Auf-
 
-ben das automatisierte Fahrzeug- und Fahrzeughalterregister des
+gaben das automatisierte Fahrzeug- und Fahrzeughalterregister des
 Bundes.
 2 Sie führt zusätzlich ein eigenes Register, das folgende Informationen
 
 enthält:
 a.
 
-124
-125
-
 die Versicherungseinrichtungen, die in der Schweiz zum
 Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassen
+sind sowie die von diesen im Ausland benannten Schadenregulierungsbeauftragten (Art. 79b SVG);
 
-Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
+b.
+
+die von Bund und Kantonen nach Artikel 73 Absatz 3 SVG
+bezeichneten Schadenregulierungsstellen.
+
+125
+
 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 136).
 126 Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 136).
 
-32
-
-Verkehrsversicherungsverordnung
+31
 
 741.31
 
-sind sowie die von diesen im Ausland benannten Schadenregulierungsbeauftragten (Art. 79b SVG);
-b.
-
-die von Bund und Kantonen nach Artikel 73 Absatz 3 SVG
-bezeichneten Schadenregulierungsstellen.
+Strassenverkehr
 
 Art. 49b
 Zugriffsberechtigung
@@ -2092,14 +2080,18 @@ oder des Kantons, wenn der Schaden durch ein Fahrzeug verursacht worden ist, fü
 über in der Schweiz immatrikulierte Motorfahrzeuge
 werden erteilt, sofern der Unfall nicht länger als sieben Jahre zurückliegt. Ist ein Motorfahrzeug im Ausland immatrikuliert, werden Auskünfte erteilt, sofern die Information bei der ausländischen Auskunftsstelle erhältlich ist.
 
-33
-
-741.31
-
-Strassenverkehr
-
 3 Die Auskunftserteilung richtet sich nach Artikel 126 der VZV127
 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr.
+
+127
+
+32
+
+SR 741.51
+
+Verkehrsversicherungsverordnung
+
+741.31
 
 2. Abschnitt: Nationaler Garantiefonds128
 I. Ausländische Fahrräder129
@@ -2131,16 +2123,23 @@ sches Gebiet führen, gilt Artikel 47 sinngemäss.
 ...131
 Art. 51132
 
-127
+II. Unbekannte oder nichtversicherte Fahrzeuge133
+Art. 52
+Obliegenheiten
+des Geschädigten; Selbstbehalt
+
 128
 129
 130
 131
 132
+133
+134
 
-34
+1 Will ein Geschädigter die Schadendeckung nach Artikel 76 Absatz 2
 
-SR 741.51
+Buchstabe a SVG beanspruchen, so muss er:134
+
 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 136).
 Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
@@ -2149,19 +2148,17 @@ Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 136).
 Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
 Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
 
-Verkehrsversicherungsverordnung
+33
 
 741.31
 
-II. Unbekannte oder nichtversicherte Fahrzeuge133
-Art. 52
-Obliegenheiten
-des Geschädigten; Selbstbehalt
+Strassenverkehr
 
-1 Will ein Geschädigter die Schadendeckung nach Artikel 76 Absatz 2
-
-Buchstabe a SVG beanspruchen, so muss er:134
 a.135 den Schadenfall unverzüglich dem Nationalen Garantiefonds
 melden und alle Angaben machen, die zur Ermittlung der
 schädigenden und haftpflichtigen Personen führen können;
@@ -2175,7 +2172,7 @@ wurde.
 angemessen gekürzt werden.
 3 Verursachen unbekannte Motorfahrzeuge, Anhänger oder Fahrräder
 
-Sachschäden, beträgt der Selbstbehalt pro Geschädigter 1000 Franken.136
+Sachschäden, so beträgt der Selbstbehalt pro Geschädigter 1000 Franken. Haftet der Schädiger aus demselben Ereignis für einen erheblichen Personenschaden, so entfällt der Selbstbehalt.136
 4 Ist
 
 das Fehlen eines leistungspflichtigen Haftpflichtversicherers
@@ -2202,33 +2199,6 @@ dem Vertreter ist vertraglich zu regeln.
 Nationale Garantiefonds bezeichnet einen anderen Vertreter,
 
 wenn:
-
-133
-134
-135
-136
-137
-138
-
-Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-
-35
-
-741.31
-
-Strassenverkehr
-
 a.
 
 sich eine Kollision zwischen den Interessen des zunächst
@@ -2241,6 +2211,24 @@ dies zur ordnungsgemässen Abwicklung der Schadenregulierung erforderlich ist.
 5 Der Vertreter hat dem Nationalen Garantiefonds die Angaben zu
 
 melden, die es letzterem ermöglichen:
+
+135
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+136 Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2107).
+137 Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+138 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+
+34
+
+Verkehrsversicherungsverordnung
+
+741.31
+
 a.
 
 dem Geschädigten Auskunft zu erteilen, welcher Vertreter den
@@ -2288,20 +2276,6 @@ Haftpflichtansprüche gegen die Entschädigungsstelle
 die Behandlung des Falles erfüllt sind. Gegebenenfalls unterrichtet sie
 unverzüglich folgende Stellen darüber, dass ein Antrag auf Entschädigung bei ihr eingegangen ist und dass sie innert zweier Monate auf
 diesen eingehen werde:
-
-139
-
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-140 Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-
-36
-
-Verkehrsversicherungsverordnung
-
-741.31
-
 a.
 
 die Versicherungseinrichtung, bei der das schädigende Fahrzeug versichert ist;
@@ -2313,6 +2287,19 @@ den für die Schweiz zuständigen Schadenregulierungsbeauftragten derjenigen Ver
 c.
 
 die Entschädigungsstelle des Staates, in dem die Versicherungspolice ausgestellt worden ist;
+
+139
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+140 Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+
+35
+
+741.31
+
+Strassenverkehr
 
 d.
 
@@ -2356,23 +2343,23 @@ Haftung für die Schäden.
 2 Das Bundesamt für Privatversicherungen regelt die Modalitäten im
 
 Einzelfall.
-141
-
-Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-
-37
-
-741.31
-
-Strassenverkehr
-
 3 Muss das Nationale Versicherungsbüro für im Ausland verursachte
 
 Schäden aufkommen, die durch Fahrzeuge oder Anhänger verursacht
 worden sind, die bei einer schweizerischen Versicherungseinrichtung
 versichert sind, über welche der Konkurs eröffnet worden ist, so
 nimmt es Rückgriff auf den Nationalen Garantiefonds.
+
+141
+
+36
+
+Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+
+Verkehrsversicherungsverordnung
+
+741.31
 
 3. Abschnitt:
 Gemeinsame Bestimmungen für das Nationale
@@ -2410,6 +2397,12 @@ nationalen Versicherungsbüros nachträglich, so nimmt er Rückgriff
 auf das Nationale Versicherungsbüro. Das Nationale Versicherungsbüro erstattet dem Geschädigten den zurückbehaltenen Selbstbehalt,
 sobald die Rückgriffszahlung aus dem Ausland eingegangen ist.
 
+4 Das Nationale Versicherungsbüro und der Nationale Garantiefonds
+
+sind verpflichtet, einander gegenseitig alle Tatsachen zu melden, die
+einen Rückgriff nach den Absätzen 2 und 3 begründen.
+Art. 57145
+
 142
 
 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
@@ -2418,18 +2411,13 @@ Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 136).
 144 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 136).
+145 Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
 
-38
-
-Verkehrsversicherungsverordnung
+37
 
 741.31
 
-4 Das Nationale Versicherungsbüro und der Nationale Garantiefonds
-
-sind verpflichtet, einander gegenseitig alle Tatsachen zu melden, die
-einen Rückgriff nach den Absätzen 2 und 3 begründen.
-Art. 57145
+Strassenverkehr
 
 ...146
 Art. 58
@@ -2472,44 +2460,50 @@ den doppelten Grundbeitrag für jedes schwere Motorfahrzeug.150
 
 Dauer versichert ist, anteilmässig geschuldet. Massgebend ist der
 Grundbeitrag des Jahres, in dem die Versicherungsperiode beginnt.
-145
-146
-147
-
-Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
-Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-148 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-149 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-150 Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-
-39
-
-741.31
-
-Strassenverkehr
-
 3 Die Zinsen der Beiträge verbleiben dem nationalen Versicherungs-
 
 büro, dem nationalen Garantiefonds und den Versicherern als Sicherheitsmarge.
-4 Für die Genehmigungsverfügung gilt Artikel 46 des Versicherungs-
+4 Für die Genehmigungsverfügung gilt Artikel 84 des Versicherungs-
 
-aufsichtsgesetzes vom 23. Juni 1978151 sinngemäss.
+aufsichtsgesetzes vom 17. Dezember 2004151 sinngemäss.152
+146
+147
+148
+149
+150
+151
+152
+
+38
+
+Aufgehoben durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+SR 961.01
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2107).
+
+Verkehrsversicherungsverordnung
+
+741.31
+
 Art. 59a
 Pflichten der
 Eidgenössischen
-Fahrzeugkontrolle152
+Fahrzeugkontrolle153
 
 1 Die Eidgenössische Fahrzeugkontrolle meldet dem Nationalen Versi-
 
 cherungsbüro und dem Nationalen Garantiefonds jährlich bis Ende
 März die Anzahl der versicherten Fahrzeuge pro Versicherer und
 Fahrzeugkategorie und die Anzahl Tage, während denen die einzelnen
-Fahrzeuge im vorangehenden Jahr versichert waren.153
+Fahrzeuge im vorangehenden Jahr versichert waren.154
 2 Fahrzeuge, die mit provisorischen, Tages- oder Händlerschildern im
 
 Verkehr verwendet werden, sind von den Vorschriften des Absatzes 1
@@ -2535,98 +2529,66 @@ vorangehenden Jahr versichert waren;
 
 c.
 
-die Anzahl Händlerschilder, für die er Deckung gewährt.154
+die Anzahl Händlerschilder, für die er Deckung gewährt.155
 
 2 Die Versicherer erheben die Beiträge gleichzeitig mit der Prämie.
 3 Sie überweisen diese Beiträge dem Nationalen Versicherungsbüro
 
-und dem Nationalen Garantiefonds innert 30 Tagen nach deren Rechnungsstellung.155
+und dem Nationalen Garantiefonds innert 30 Tagen nach deren Rechnungsstellung.156
+Art. 59c157
+Leistungskoordination
 
-151
-
-152
 153
 154
 155
-
-40
-
-[AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
-Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355
-Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12. AS 2005
-5269 Anhang Ziff. I 3]. Siehe heute: das BG vom vom 17. Dez. 2004 (SR 961.01).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
-(AS 2003 136).
-
-Verkehrsversicherungsverordnung
-
-741.31
-
-Art. 59c156
-Leistungskoordination
+156
+157
+158
 
 Die Koordination der Leistungen der Sozialversicherungen mit den
 Schadenersatzleistungen des Nationalen Versicherungsbüros oder des
 Nationalen Garantiefonds richtet sich nach den Artikeln 72 bis 75 des
-Bundesgesetzes vom 6. Oktober 2000157 über den Allgemeinen Teil
+Bundesgesetzes vom 6. Oktober 2000158 über den Allgemeinen Teil
 des Sozialversicherungsrechts.
 
-5. Teil:158 Strafbestimmungen159
-Art. 60
-1. Wer eine durch diese Verordnung vorgeschriebene Bewilligung
-nicht einholt, wer die zu einem Tagesausweis gehörenden Kontrollschilder oder die Ersatzfahrzeugbewilligung nicht rechtzeitig der
-Behörde zurückgibt,
-wird mit Haft oder mit Busse bestraft.160
-2. Wer Beschränkungen, Auflagen oder Befristungen missachtet, die
-mit Bewilligungen oder besondern Fahrzeugausweisen im Sinne dieser
-Verordnung verbunden sind, insbesondere
-wer die Bestimmung von Artikel 14 Absatz 1 dieser Verordnung über
-die Verwendung von Fahrzeugen mit Wechselschildern übertritt,
-wer ohne Berechtigung Händlerschilder verwendet, die nach Artikel 24 Absatz 6161 verlangten Belege nicht mitführt oder ein mit Händlerschildern versehenes Fahrzeug zu Fahrten verwendet, die nach
-dieser Verordnung nicht gestattet sind,162
-wird mit Haft oder mit Busse bestraft.
-3. Wer ein den Fahrrädern nach Artikel 37 Absatz 1 Buchstaben a und
-b gleichgestelltes Fahrzeug führt, das nicht mit gültigen Kennzeichen
-versehen ist,163
-wer ein ausländisches Fahrrad, das nicht mit gültigem Kennzeichen
-versehen ist, zu regelmässigen Fahrten in der Schweiz verwendet,
-wird mit Haft oder mit Busse bestraft.
-
-156
-157
-158
-159
-
-160
-161
-162
-163
-
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 136).
 Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 136).
 SR 830.1
-Ursprünglich 7. Teil
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1383).
-Verweis gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
-Fassung dieses Absatzes gemäss Art. 152 Ziff. 1 VZV (SR 741.51).
-Fassung dieses Absatzes gemäss Art. 152 Ziff. 1 VZV (SR 741.51).
 
-41
+39
 
 741.31
 
 Strassenverkehr
 
+5. Teil:159 Strafbestimmungen
+Art. 60
+1. Wer eine durch diese Verordnung vorgeschriebene Bewilligung
+nicht einholt, wer die zu einem Tagesausweis gehörenden Kontrollschilder oder die Ersatzfahrzeugbewilligung nicht rechtzeitig der
+Behörde zurückgibt,
+wird mit Busse160 bestraft.161
+2. Wer Beschränkungen, Auflagen oder Befristungen missachtet, die
+mit Bewilligungen oder besondern Fahrzeugausweisen im Sinne dieser
+Verordnung verbunden sind, insbesondere
+wer die Bestimmung von Artikel 14 Absatz 1 dieser Verordnung über
+die Verwendung von Fahrzeugen mit Wechselschildern übertritt,
+wer ohne Berechtigung Händlerschilder verwendet, die nach Artikel 24 Absatz 6162 verlangten Belege nicht mitführt oder ein mit Händlerschildern versehenes Fahrzeug zu Fahrten verwendet, die nach
+dieser Verordnung nicht gestattet sind,163
+wird mit Busse bestraft.
+3. Wer ein den Fahrrädern nach Artikel 37 Absatz 1 Buchstaben a und
+b gleichgestelltes Fahrzeug führt, das nicht mit gültigen Kennzeichen
+versehen ist,164
+wer ein ausländisches Fahrrad, das nicht mit gültigem Kennzeichen
+versehen ist, zu regelmässigen Fahrten in der Schweiz verwendet,
+wird mit Busse bestraft.
 4. Wer ausländische Kontrollschilder für Motorfahrzeuge, in die
 Schweiz einführt, um sie unter Umgehung bestehender Vorschriften zu
 verwenden, wird mit Haft oder mit Busse bestraft. Die Zollbehörden
@@ -2634,547 +2596,130 @@ können Kontrollschilder beschlagnahmen, wenn anzunehmen ist, dass
 sie missbräuchlicher Verwendung dienen sollen, und sie zur weiteren
 Abklärung des Sachverhaltes der zuständigen kantonalen Behörde
 übermitteln; diese zieht die Schilder endgültig ein, wenn die Absicht
-missbräuchlicher Verwendung festgestellt ist.164 165
+missbräuchlicher Verwendung festgestellt ist.165 166
+
+159
+160
+161
+162
+163
+164
+165
+166
+
+40
+
+Ursprünglich 7. Teil
+Bezeichnung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2107). Die Anpassung wurde im ganzen Art. vorgenommen.
+Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1383).
+Verweis gemäss Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
+Fassung dieses Absatzes gemäss Art. 152 Ziff. 1 VZV (SR 741.51).
+Fassung dieses Absatzes gemäss Art. 152 Ziff. 1 VZV (SR 741.51).
+Fassung des Satzes gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1383).
+Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976
+(AS 1975 1857).
+
+Verkehrsversicherungsverordnung
+
+741.31
+
 5. Der Fahrzeughalter oder Inhaber eines Kollektiv- Fahrzeugausweises und Personen, die an ihrer Stelle über Fahrzeug oder Ausweis verfügen, unterstehen der gleichen Strafdrohung wie der Täter, wenn sie
 von der Widerhandlung Kenntnis hatten oder bei pflichtgemässer
 Aufmerksamkeit haben konnten.
 6. Die vorstehenden Strafbestimmungen finden keine Anwendung,
 wenn die Tat unter eine Strafdrohung des SVG fällt.
 
-6. Teil:166 Einführungs- und Übergangsbestimmungen
-1. Abschnitt: Allgemeines
-Art. 61
-Inkrafttreten
+6. Teil:167 Schlussbestimmungen168
+1. Abschnitt: Inkrafttreten169
+Art. 61170
+1 Die Artikel 58–89 SVG (Haftpflicht und Versicherung) und diese
 
-1 Die Artikel 58–89167 SVG (Haftpflicht und Versicherung) und diese
-Verordnung treten am 1. Jan. 1960 in Kraft; ebenso die Artikel 96, 97
-und 99 Ziffer 4 SVG (Strafbestimmungen). Vorbehalten bleiben die in
-Absatz 2 und in den Artikeln 68–75 vorgesehenen Ausnahmen.
-2 Die Artikel 62–67 dieser Verordnung treten am 20. November 1959
-
-in Kraft.
-3 Die
+Verordnung treten am 1. Januar 1960 in Kraft; ebenso die Artikel 96,
+97 und 99 Ziffer 4 SVG (Strafbestimmungen).
+2 Die
 
 einzelnen Haftpflicht- und Versicherungsbestimmungen des
 SVG und dieser Verordnung gelten nicht für Schäden, die vor ihrem
 Inkrafttreten verursacht wurden.
-Art. 62
-
-Bisherige
-Versicherungsverträge;
-Mitteilung an
-den Versicherungsnehmer
-
-164
-
-1 Die nachfolgenden Bestimmungen gelten für die unter dem bisheri-
-
-gen Recht zur Erfüllung der gesetzlichen Versicherungspflicht abgeschlossenen Haftpflichtversicherungsverträge für Motorfahrzeuge, die
-nicht vor dem 1. Januar 1960 erlöschen.
-
-Fassung des Satzes gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1383).
-165 Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976
-(AS 1975 1857).
-166 Ursprünglich 8. Teil
-167 Art. 78 und 85 sind heute aufgehoben.
-
-42
-
-Verkehrsversicherungsverordnung
-
-741.31
-
-2 Der Versicherer hat dem Versicherungsnehmer schriftlich mitzutei-
-
-len:
-a.
-
-die vom Bundesamt für Privatversicherungen genehmigten
-neuen Allgemeinen Versicherungsbedingungen;
-
-b.
-
-die vom Versicherungsnehmer im Falle der Anpassung des
-Vertrages an das neue SVG gemäss dem vom Bundesamt für
-Privatversicherungen genehmigten Tarif geschuldete Bruttoprämie (ohne Abzug für schadenfreien Verlauf des Vertrages);
-
-c.
-
-den wesentlichen Inhalt der beiden nachfolgenden Artikel
-(Kündigungsrecht gemäss Art. 63 Abs. 1 und Folgen des
-Unterlassens der Kündigung).
-
-3 Es ist Sache des Versicherers, den Tag nachzuweisen, an dem der
-
-Versicherungsnehmer diese Mitteilung empfängt.
-Art. 63
-Kündigung
-bisheriger
-Versicherungsverträge
-
-1 Würde eine dem Artikel 64 Absatz 2 entsprechende Anpassung des
-
-Vertrages an die neue Strassenverkehrsgesetzgebung eine Bruttoprämie (Art. 62 Abs. 2 Bst. b) bedingen, die höher ist als die bisher
-geschuldete Prämie (Tarifprämie vermindert um einen allfälligen
-Mehrheitsrabatt), so kann der Versicherungsnehmer innert 20 Tagen
-seit dem Empfang der in Artikel 62 Absatz 2 vorgesehenen Mitteilung
-des Versicherers den Vertrag durch eingeschriebenen Brief kündigen.
-Die Kündigung erfolgt rechtzeitig, wenn der Brief spätestens am letzten Tag der Frist der schweizerischen Post zuhanden des Versicherers
-übergeben wird.
-2 Versäumt der Versicherungsnehmer die Kündigung ohne sein Ver-
-
-schulden, so kann er sie sofort nach Beseitigung des Hindernisses
-nachholen.
-3 Der Vertrag erlischt mit dem 14. Tag nach der Kündigung, jedoch
-
-nicht vor dem 1. Januar 1960. Eine für die Folgezeit bezahlte Prämie
-ist dem Versicherungsnehmer zurückzuerstatten.
-4 Der Versicherer kann das Aufhören des Vertrages der kantonalen
-
-Behörde sofort nach Erhalt der Kündigung melden; die Meldung wird
-jedoch nicht vor dem 1. Januar 1960 wirksam. Gibt der Versicherungsnehmer der kantonalen Behörde bis zum 5. Januar keinen neuen
-Versicherungsnachweis ab, so werden Ausweis und Kontrollschilder
-des Fahrzeugs polizeilich eingezogen.
-5 Erlischt der Versicherungsvertrag erst nach dem 31. Dezember 1959,
-
-so hat der Versicherer für Unfälle, die sich nach diesem Tag und bis
-zum Erlöschen des Vertrages ereignen, Versicherungsschutz zu
-gewähren, wie wenn der Vertrag im Sinne von Artikel 64 angepasst
-worden wäre. Der Versicherungsnehmer schuldet für die auf den
-31. Dezember 1959 folgende Vertragsdauer, jedoch längstens bis zum
-43
-
-741.31
-
-Strassenverkehr
-
-31. März 1960 (Art. 65 Abs. 1) anteilsmässig die im bisherigen Vertrag vorgesehene Prämie. Ein Betrag, den er darüber hinaus bezahlt
-haben sollte, ist ihm vom Versicherer zurückzuerstatten.
-Art. 64
-Anpassung
-bisheriger
-Versicherungsverträge
-
-1 An
-
-die neue Strassenverkehrsgesetzgebung werden im Sinne von
-Absatz 2 ohne weiteres angepasst die Verträge, bei denen dies keine
-höhere Bruttoprämie (Art. 62 Abs. 2 Bst. b) bedingt. Bei den andern
-Verträgen kann der Versicherungsnehmer durch Abgabe einer schriftlichen Erklärung die Anpassung des Vertrages verlangen. Bezahlt der
-Versicherungsnehmer nach Empfang der Mitteilung gemäss Artikel 62
-Absatz 2 die neue Prämie oder unterlässt er die Kündigung, so gilt dies
-ebenfalls als Zustimmung zur Anpassung des Vertrages.
-
-2 Der Vertrag wird in diesen Fällen mit folgenden Änderungen weiter-
-
-geführt:
-a.
-
-Versichert ist für die Schadenereignisse, die vom 1. Januar
-1960 an eintreten, nach Massgabe der im SVG vorgesehenen
-Versicherungspflicht und insbesondere bis zu den gesetzlichen
-Mindestversicherungsbeträgen die Haftpflicht des Fahrzeughalters und der Personen, für die er nach diesem Gesetz verantwortlich ist; eine im Vertrag vorgesehene weitergehende
-Deckung bleibt unberührt.
-
-b.
-
-Die vom Bundesamt für Privatversicherungen genehmigten
-neuen Allgemeinen Versicherungsbedingungen ersetzen die
-bisherigen Allgemeinen Versicherungsbedingungen. Soweit
-die bisherigen Allgemeinen Versicherungsbedingungen für den
-Versicherungsnehmer günstiger sind, behalten sie jedoch ihre
-Gültigkeit.
-
-c.
-
-Besondere Bestimmungen eines Versicherungsvertrages, die
-dem neuen vom Bundesamt für Privatversicherungen genehmigten Tarif zuwiderlaufen, wie namentlich hinsichtlich eines
-Mehrheitsrabattes, fallen dahin; im übrigen bleiben die besondern Bestimmungen des Vertrages unberührt.
-
-d.
-
-Der Versicherungsnehmer schuldet die vom Versicherer mitgeteilte neue Prämie.
-
-Art. 65
-Verspätete
-Mitteilung des
-Versicherers
-
-1 Erhält
-
-der Versicherungsnehmer die Mitteilung des Versicherers
-gemäss Artikel 62 Absatz 2 nicht vor dem 16. März 1960, so ist er für
-die Zeit nach dem 31. März 1960 nicht mehr an den Vertrag gebunden.
-
-2 Der Versicherer hat jedoch, solange der auf Grund des Vertrages
-
-ausgestellte Versicherungsnachweis gültig ist, Versicherungsschutz zu
-
-44
-
-Verkehrsversicherungsverordnung
-
-741.31
-
-gewähren, wie wenn der Vertrag im Sinne von Artikel 64 an die neue
-Strassenverkehrsgesetzgebung angepasst worden wäre.
-3 Der Versicherer kann sich von seiner Pflicht gemäss Absatz 2 befrei-
-
-en, indem er frühestens 14 Tage nach entsprechender Benachrichtigung des Versicherungsnehmers den Versicherungsnachweis durch
-Meldung an die kantonale Behörde zurückruft. Das Erlöschen seiner
-Pflicht richtet sich nach Artikel 66 Absatz 3.
-Art. 66
-Versicherungsnachweise
-
-1 Versicherungsnachweise
-
-für Motorfahrzeuge, die den kantonalen
-Behörden vor dem 1. Januar 1960 übergeben wurden, bleiben unter
-Vorbehalt von Absatz 2 gültig. Geschädigten kann der Versicherer die
-Nichtanpassung des zugrunde liegenden Versicherungsvertrages nicht
-entgegenhalten.
-
-2 Die Gültigkeit bisheriger Versicherungsnachweise endet:
-
-a.
-
-wenn der Versicherer der Behörde das Aussetzen oder Aufhören des Versicherungsvertrages meldet;
-
-b.
-
-wenn der Versicherer den Versicherungsnachweis im Sinne
-von Artikel 65 Absatz 3 zurückruft;
-
-c.
-
-wenn der Ausweis und die Kontrollschilder des Fahrzeugs bei
-der Behörde hinterlegt werden;
-
-d.
-
-wenn der Versicherungsnehmer einen neuen Versicherungsnachweis abgibt, nachdem der bisherige Vertrag erloschen oder für ihn im Sinne von Artikel 65 Absatz 1 unverbindlich
-geworden ist.
-
-3 Aussetzen und Aufhören des Versicherungsvertrages werden gegen-
-
-über Geschädigten wirksam:
-a.
-
-wenn der Versicherungsnachweis vor dem 1. Januar 1960 gültig war und die Meldung des Versicherers bis zum 31. März
-1960 bei der Behörde eintrifft: 14 Tage nach ihrem Eintreffen;
-
-b.
-
-in den übrigen Fällen: 60 Tage nach dem Eintreffen der Meldung.
-
-4 Die
-
-kantonale Behörde benachrichtigt den bisherigen Versicherer
-eines Motorfahrzeugs, wenn der Versicherungsnehmer einen neuen
-Versicherungsnachweis eines andern Versicherers abgibt. Die Benachrichtigung ist nicht erforderlich, wenn der bisherige Versicherer ein
-Aussetzen oder Aufhören des Vertrages meldet.
-Art. 67
-
-Zusätzliche
-HaftpflichtVersicherungsverträge
-
-Besteht für ein Motorfahrzeug ausser dem gesetzlich vorgeschriebenen
-Versicherungsvertrag (Grundvertrag) zur Erhöhung der Deckungssummen bei einem zweiten Versicherer ein Zusatzvertrag, so kann der
-45
-
-741.31
-
-Strassenverkehr
-
-Zweitversicherer für die Zeit nach dem 31. Dezember 1959 nur noch
-die Prämie fordern, die gemäss dem vom Bundesamt für Privatversicherungen genehmigten Tarif der von ihm noch zu tragenden, verminderten Gefahr entspricht; ein vom Versicherungsnehmer bezahlter
-Mehrbetrag ist ihm zurückzuerstatten. Für die Bestimmung der dem
-Zweitversicherer noch zukommenden Prämie ist die Verminderung der
-von ihm zu tragenden Gefahr nur massgebend, soweit sie zufolge einer
-gesetzlich erforderlichen Anpassung oder Ersetzung des Grundvertrages eintritt.
-
-2. Abschnitt: Besondere Fälle
-Art. 68
-Landwirtschaftstraktoren,
-Arbeitsmaschinen,
-Motor-Handwagen
-
-1 Für
-
-die Motorfahrzeugarten, die bisher nicht der Versicherungspflicht unterlagen, nämlich:
-a.
-
-landwirtschaftliche Traktoren und landwirtschaftliche Arbeitsmaschinen, deren Geschwindigkeit 20 km/Std. nicht übersteigen kann,
-
-b.
-
-gewerbliche Arbeitsmaschinen, deren Geschwindigkeit 10 km/
-Std. nicht übersteigen kann,
-
-c.
-
-Motor-Handwagen,
-
-gelten die Haftpflicht- und Versicherungsbestimmungen des SVG und
-dieser Verordnung mit Wirkung ab 1. Januar 1961.
-2 Die für solche Fahrzeuge erforderlichen Fahrzeugausweise und Kon-
-
-trollschilder oder Kennzeichen werden von den Kantonen vom 1. Oktober 1960 an abgegeben. Vorausgesetzt ist das Bestehen der vorgeschriebenen, spätestens am 1. Januar 1961 in Kraft tretenden Versicherung.
-Art. 69
-Besondere
-Risiken
-
-1 Artikel 11 dieser Verordnung tritt unter Vorbehalt der nachfolgenden
-
-Bestimmungen am 1. Januar 1960 in Kraft.
-2 Ist der Fahrzeugausweis eines Motorwagens, der zu gewerbsmässi-
-
-gen Personentransporten verwendet oder gewerbsmässig an Selbstfahrer vermietet wird, unter dem bisherigen Recht ausgestellt worden, so
-hat der Halter die erforderliche Bewilligung bis zum 30. April 1960 in
-den Fahrzeugausweis eintragen zu lassen. Die Bewilligung wird nur
-erteilt, wenn der Einschluss des erhöhten Risikos in die Haftpflichtversicherung aus dem bisherigen Versicherungsnachweis oder aus einer
-der Behörde zu übergebenden Bescheinigung des Versicherers hervorgeht.
-
-46
-
-Verkehrsversicherungsverordnung
-
-741.31
-
-3 Auf Motorwagen mit mehr als acht Plätzen einschliesslich des Füh-
-
-rersitzes, für die unter dem bisherigen Recht ein Fahrzeugausweis
-bestand, ist Artikel 11 Absatz 2 dieser Verordnung anzuwenden, wenn
-nach dem 1. Januar 1960 der Behörde für das Fahrzeug ein neuer Versicherungsnachweis abgegeben wird.
-4 Die Bestimmungen dieser Verordnung über die Beförderung gefähr-
-
-licher Güter (Art. 11 Abs. 1 Bst. c, Art. 12) treten am 1. Januar 1961 in
-Kraft. Für die zur Beförderung solcher Ladungen bestimmten Fahrzeuge kann die erforderliche Bewilligung vom 1. Oktober 1960 an in
-den Fahrzeugausweis eingetragen werden. Das Bestehen der vorgeschriebenen, spätestens am 1. Januar 1961 wirksam werdenden Versicherungsdeckung ist durch einen neuen Versicherungsnachweis zu
-belegen; Absatz 5 bleibt vorbehalten.
-5 Zusätzliche Haftpflicht-Versicherungsverträge, die unter dem bisherigen Recht neben der gesetzlich vorgeschriebenen Versicherung und
-bei einem andern Versicherer zur Deckung des mit der Beförderung
-von gefährlichen Gütern verbundenen Risikos abgeschlossen wurden,
-können zur Erfüllung der Anforderungen von Artikel 11 Absatz 1
-Buchstabe c dieser Verordnung weitergeführt werden, wenn sie ausreichend sind. Das Eidgenössische Departement für Umwelt, Verkehr,
-Energie und Kommunikation trifft die zur Durchführung dieses
-Grundsatzes erforderlichen Verfügungen.
-
-Art. 70
-Anhänger zur
-Personenbeförderung
-
-1 Anhängerausweise für Anhänger zur Personenbeförderung können
-
-vom 1. Dezember 1959 an nur ausgestellt werden, wenn der Behörde
-ein spätestens ab 1. Januar 1960 gültiger Versicherungsnachweis im
-Sinne von Artikel 69 Absatz 3 SVG übergeben wird.
-2 Ausweise für solche Anhänger, die vor dem 1. Dezember 1959 aus-
-
-gestellt wurden, verlieren ihre Gültigkeit am 31. Januar 1960 und sind
-durch neue Ausweise zu ersetzen.
-Art. 71
-Versicherung der 1 Die Bestimmungen über die Versicherungspflicht der Unternehmer
-Unternehmer im
-im Motorfahrzeuggewerbe (Art. 71 Abs. 2 SVG und Art. 27–29 dieser
-Motorfahrzeuggewerbe
-Verordnung) treten am 1. Juli 1960 in Kraft.
-2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-
-Kommunikation erteilt den kantonalen Behörden die erforderlichen
-Weisungen für den Vollzug dieser Bestimmung.
-
-47
-
-741.31
-
-Strassenverkehr
-
-Art. 72168
-Art. 73
-Fahrräder
-
-1 Die Bestimmungen über die Haftpflichtversicherung schweizerischer
-
-Fahrräder (Art. 70 SVG und Art. 34–36 dieser Verordnung) gelten ab
-1. Januar 1960 für die Fahrräder, die mit dem Kennzeichen für das
-Jahr 1960 versehen sind, und allgemein ab 16. Mai 1960. Die Ausgestaltung der Kennzeichen für 1960 wird von den Kantonen bestimmt.
-2 Die
-
-bestehenden Kollektiv-Haftpflichtversicherungsverträge für
-Fahrräder sind vor der Abgabe von Fahrradkennzeichen für das Jahr
-1960 den neuen Bestimmungen anzupassen.
-
-3 Fahrradkennzeichen für 1959 bleiben gültig, solange sie nicht durch
-
-ein Kennzeichen für 1960 ersetzt werden, längstens jedoch bis zum
-15. Mai 1960. Solange das Kennzeichen für 1959 gültig ist, kann der
-Versicherer den Anspruchsberechtigten das Ablaufen des HaftpflichtVersicherungsvertrages, auf Grund dessen das Kennzeichen erteilt
-wurde, oder das Ende der vertraglichen Versicherungsperiode, nicht
-entgegenhalten.
-4 Die Bestimmungen über die Deckung der von ausländischen Fahr-
-
-rädern verursachten Schäden (Art. 51 dieser Verordnung) treten am
-16. Mai 1960 in Kraft. Soweit sie für ausländische, den Fahrrädern
-gleichgestellte Fahrzeuge gelten, finden sie Anwendung von dem Tage
-an, da diese Verordnung für gleichartige schweizerische Fahrzeuge in
-Kraft tritt.
-Art. 74
-Motorfahrräder
-
-Die in den Artikeln 37 und 38 dieser Verordnung enthaltenen Bestimmungen über die Motorfahrräder treten am gleichen Tag in Kraft wie
-die für diese Fahrzeuge zu erlassenden administrativen und technischen Vorschriften.
-Art. 75
-
-Strolchenfahrten,
-unbekannte und
-nichtversicherte
-Schädiger
-
+Art. 62–71171
+Art. 72172
+Art. 73–76173
+
+167
 168
 169
-
-48
-
-Die Bestimmungen über die Deckung der auf Strolchenfahrten und der
-von unbekannten oder nichtversicherten Fahrzeugen verursachten
-Schäden durch den Bund (Art. 75 Abs. 3 und 4169 und 76 SVG sowie
-Art. 52–54 dieser Verordnung) gelten nicht für Schäden, die verursacht werden, bevor die Versicherungsbestimmungen der Strassenverkehrsgesetzgebung für die Fahrzeugart in Kraft getreten sind, der das
-schadenstiftende Fahrzeug angehört.
-
-Aufgehoben durch Ziff. I der V vom 19. Okt. 1983 (AS 1983 1655).
-Art. 75 hat eine neue Fassung. Heute deckt der Bund nicht mehr die durch Strolchenfahrten entstandenen Schäden.
-
-Verkehrsversicherungsverordnung
-
-741.31
-
-3. Abschnitt: Schlussbestimmungen
-Art. 76
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten der Bestimmungen dieser Verordnung sind die
-entsprechenden frühern Vorschriften aufgehoben, namentlich Artikel 28 der Vollziehungsverordnung vom 25. November 1932170 zum
-Bundesgesetz über den Motorfahrzeug- und Fahrradverkehr sowie der
-Bundesratsbeschluss vom 29. Januar 1957171 über die Deckung der
-von ausländischen Motorfahrzeuge verursachten Schäden und der
-Bundesratsbeschluss vom 6. Juni 1958172 über Kollektiv-Fahrzeugausweise für Motorfahrzeuge und Anhänger.
-Art. 76a173
-
-Ausnahmen,
-Weisungen
-
-1 Das Bundesamt für Strassen174 kann für die Durchführung dieser
-
-Verordnung Weisungen erlassen. Es kann in besonderen Fällen Ausnahmen von einzelnen Bestimmungen gestatten, wenn dabei die Schadendeckung nicht vermindert wird.
-2 Es trifft allgemeine Anordnungen in der Regel nach Rücksprache mit
-
-den Kantonen und betroffenen Kreisen.
-Art. 76b175
-Art. 77176
-
 170
 171
 172
 173
 
-[BS 7 615 676. AS 1969 793 Art. 36 Ziff. 4 Ziff. 1]
-[AS 1957 78]
-[AS 1958 286]
-Eingefügt durch Ziff. I des BRB vom 5. Sept. 1967 (AS 1967 1295). Fassung gemäss
-Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
-174 Ausdruck gemäss Anhang Ziff. 10 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(SR 172.217.1). Diese Änd. ist im ganzen Erlass berücksichtigt.
-175 Eingefügt durch Ziff. I des BRB vom 5. Sept. 1967 (AS 1967 1295). Aufgehoben durch
-Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 83).
-176 Eingefügt durch Ziff. I der V vom 22. Nov. 1995 (AS 1995 5465). Aufgehoben durch
-Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 83).
+Ursprünglich 8. Teil
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2107).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2107).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2107).
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2107).
+Aufgehoben durch Ziff. I der V vom 19. Okt. 1983 (AS 1983 1655).
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2107).
 
-49
+41
 
 741.31
 
 Strassenverkehr
 
-Schlussbestimmungen der Änderung vom 15. Oktober 1975177
-1 Die Versicherungsverträge sind – unter Vorbehalt von Absatz 3 – auf 1. Januar
+2. Abschnitt: Ausnahmen, Weisungen174
+Art. 76a175
+...176
 
-1976 an die neuen Bestimmungen anzupassen. Der Versicherer hat spätestens
-25 Tage vor dem 1. Januar 1976 dem Versicherungsnehmer für in Kraft stehende
-Verträge schriftlich mitzuteilen:
-a.
+1 Das Bundesamt für Strassen177 kann für die Durchführung dieser
 
-die vom Bundesrat gestützt auf Artikel 64 SVG vorgeschriebene Mindestversicherung;
+Verordnung Weisungen erlassen. Es kann in besonderen Fällen Ausnahmen von einzelnen Bestimmungen gestatten, wenn dabei die Schadendeckung nicht vermindert wird.
+2 Es trifft allgemeine Anordnungen in der Regel nach Rücksprache mit
 
-b.
+den Kantonen und betroffenen Kreisen.
+Art. 76b178
+Art. 77179
 
-die durch die Revision des SVG erforderlichen Änderungen der Allgemeinen
-Versicherungsbedingungen;
-
-c.
-
-die vom Bundesamt für Privatversicherungen genehmigte Grundprämie,
-ohne Abzug für schadenfreien Verlauf oder Zuschlag wegen Schadenverlauf.
-Diese Mitteilung kann auf der Prämienrechnung enthalten sein.
-
-Der Versicherungsnehmer ist zudem auf seine Rechte nach den Absätzen 2 und 4
-aufmerksam zu machen.
-2 Ändert die Grundprämie des Tarifs (Abs. 1 Bst. c), so kann der Versicherungsneh-
-
-mer den Vertrag schriftlich bis 31. Dezember 1975 kündigen. Die Kündigung erfolgt
-rechtzeitig, wenn die Mitteilung spätestens am letzten Tag der Frist der schweizerischen Post zuhanden des Versicherers übergeben wird. Unterlässt der Versicherungsnehmer die Kündigung, so gilt dies als Zustimmung zur Anpassung des Vertrages.
-Bei Kündigung erlischt der Vertrag am 31. Dezember 1975. Für das Aufhören der
-Versicherung gegenüber Geschädigten gilt Artikel 68 Absätze 2 und 3 SVG.
-3 Der Versicherer kann bei Verträgen mit Fälligkeit der Prämien im Laufe des Jahres
-
-1976 die in Absatz 1 vorgesehenen Mitteilungen den Versicherungsnehmern spätestens 25 Tage vor Ablauf des Versicherungsjahres zustellen. Macht der Versicherer
-von dieser Möglichkeit Gebrauch, sind für Schadenereignisse, die ab 1. Januar 1976
-eintreten, die von diesem Zeitpunkt an geltenden Bestimmungen der Strassenverkehrsgesetzgebung über die Haftpflicht und Versicherung, insbesondere die vorgeschriebene Mindestversicherung anwendbar. Für die Kündigung der Versicherungsverträge gilt Absatz 2 sinngemäss.
-4 Erfolgt die Mitteilung des Versicherers nach den Absätzen 1 und 3 nicht frist-
-
-gemäss, so ist der Versicherungsnehmer für die Zeit nach dem 31. Dezember 1975
-bzw. nach Ablauf der Versicherungsperiode nicht mehr an den Vertrag gebunden.
-Der Versicherer hat jedoch, solange der auf Grund des Vertrages ausgestellte Versicherungsnachweis gültig ist, Versicherungsschutz zu gewähren, wie wenn der Vertrag im Sinne von Absatz 1 an die neuen Bestimmungen angepasst worden wäre.
-5 Die Haftpflichtversicherungsverträge für Fahrräder und gleichgestellte Fahrzeuge
-
-sind vor der Abgabe der Fahrradkennzeichen für das Jahr 1976 den neuen Bestimmungen anzupassen.
-6 Fahrradkennzeichen für 1975 bleiben gültig, solange sie nicht durch ein Kennzei-
-
-chen für 1976 ersetzt werden, längstens jedoch bis zum 31. Mai 1976. Solange das
+174
+175
+176
 177
 
-50
+178
+179
 
-AS 1975 1857
+42
+
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2107).
+Eingefügt durch Ziff. I des BRB vom 5. Sept. 1967 (AS 1967 1295). Fassung gemäss
+Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2107).
+Ausdruck gemäss Anhang Ziff. 10 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
+(SR 172.217.1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. I des BRB vom 5. Sept. 1967 (AS 1967 1295). Aufgehoben durch
+Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 83).
+Eingefügt durch Ziff. I der V vom 22. Nov. 1995 (AS 1995 5465). Aufgehoben durch
+Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 83).
 
 Verkehrsversicherungsverordnung
 
 741.31
 
-Kennzeichen für 1975 gültig ist, sind die Bestimmungen des bisherigen Haftpflichtversicherungsvertrages massgebend.
-7 Besondere Bestimmungen eines Versicherungsvertrages bleiben von der Anpas-
-
-sung unberührt, soweit sie dem SVG, dieser Verordnung oder den neuen Allgemeinen Versicherungsbedingungen nicht widersprechen.
-
-Schlussbestimmung der Änderung vom 24. Mai 1989178
-Die kantonalen Behörden bewahren die bisher ausgefüllten Fahrradpapiere (bisheriger Art. 38 VVV) nach Ablauf der Gültigkeit des Kennzeichens noch zwei Jahre auf.
-
-Schlussbestimmungen der Änderung vom 1. Juli 1992179
-1 Inhaber von nach bisherigem Recht erteilten Kollektiv- Fahrzeugausweisen müssen
-
-die neuen Voraussetzungen innerhalb von zwei Jahren nach Inkrafttreten dieser
-Änderung erfüllen.
-2 Die Kantone müssen die neuen Versicherungsnachweise innerhalb von drei Jahren
-
-nach Inkrafttreten dieser Änderung einführen. Sie können nach den neuen Bestimmungen gestaltete Versicherungsnachweise bereits vor diesem Zeitpunkt entgegennehmen.
-3 Die Versicherer dürfen nach Einführung der neuen Versicherungsnachweise die
-
-Nachweisgarnituren nach bisherigem Recht noch drei Jahre lang weiterverwenden.
-Der Kanton kann nach neuem Recht oder mit den Abschnitten 2 und 5 (nach bisherigem Recht)180 dem Versicherer die In- und Ausserverkehrsetzung melden.
-
-Schlussbestimmungen zur Änderung vom 14. Januar 2004181
+Schlussbestimmungen der Änderung vom 15. Oktober 1975180
+Schlussbestimmung der Änderung vom 24. Mai 1989181
+Schlussbestimmungen der Änderung vom 1. Juli 1992182
+Schlussbestimmungen zur Änderung vom 14. Januar 2004183
 1 Die neuen Mindestversicherungssummen sind auf alle Schadenereignisse anwend-
 
 bar, die ab dem 1. Januar 2005 eintreten.
@@ -3190,37 +2735,32 @@ der Prämienerhöhung auf dieses Kündigungsrecht hinweisen. Die Kündigung ist
 gültig, wenn sie spätestens am Tage vor dem Inkrafttreten der Prämienerhöhung
 beim Versicherer eintrifft.
 
-178
-179
+Übergangsbestimmung zur Änderung vom 29. November 2006184
+Versicherungsnachweise dürfen bis am 31. Dezember 2008 in Papierform ausgestellt
+werden
+
 180
 181
+182
+183
+184
 
-AS 1989 1189
-AS 1992 1338
-AS 1967 1295
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2107).
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2107).
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2107).
 AS 2004 649. In Kraft seit 1. Nov. 2004.
+AS 2007 83
 
-51
+43
 
 741.31
 
 Strassenverkehr
 
-Übergangsbestimmung zur Änderung vom 29. November 2006182
-Versicherungsnachweise dürfen bis am 31. Dezember 2008 in Papierform ausgestellt
-werden
-
-182
-
-52
-
-AS 2007 83
-
-741.31
-
-Verkehrsversicherungsverordnung
-
-Anhang 1183
+Anhang 1185
 
 Versicherungsnachweise
 A. Versicherungsnachweise für Motorfahrzeuge
@@ -3294,6 +2834,11 @@ Schildart
 Anzahl Plätze
 
 2. Folgende Rubriken des Versicherungsnachweises müssen vom Versicherer übermittelt werden:
+
+185
+
+44
+
 –
 
 Angaben des Kontrollschildes (wenn dem Versicherer bekannt)
@@ -3321,21 +2866,16 @@ Besondere Verhältnisse
 –
 
 Datum des Beginns der Gültigkeit
+Fassung gemäss Ziff. II der V vom 1. Juli 1992 (AS 1992 1338). Bereinigt gemäss Ziff. III
+der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
+
+Verkehrsversicherungsverordnung
+
+741.31
 
 –
 
 Befristungsdatum (nur bei befristeten Versicherungsnachweisen)
-
-183
-
-Fassung gemäss Ziff. II der V vom 1. Juli 1992 (AS 1992 1338). Bereinigt gemäss Ziff. III
-der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
-
-53
-
-741.31
-
-Strassenverkehr
 
 –
 
@@ -3354,9 +2894,6 @@ Name, Code und Adresse des Versicherers
 Police-Nummer
 
 3. Dem Versicherer werden über das MOFIS folgende Daten rückübermittelt:
-
-54
-
 –
 
 Fahrzeugart
@@ -3464,12 +3001,17 @@ Gesamtgewicht
 –
 
 Leergewicht
+45
+
+741.31
+
+46
+
+Strassenverkehr
 
 –
 
 Karosserieform
-
-Verkehrsversicherungsverordnung
 
 –
 
@@ -3501,21 +3043,17 @@ Leistung Kilowatt
 
 741.31
 
-55
-
-741.31
-
-Strassenverkehr
+Verkehrsversicherungsverordnung
 
 B. Versicherungsnachweis für Unternehmungen
 und Veranstaltungen
 1. Die Versicherungsnachweise sind 21 cm breit und 14,8 cm hoch (Format A5).
 Die Grundfarbe des Papiers ist grau.
 2. Die Versicherungsnachweise müssen wie folgt gestaltet sein:
-Interne Kontrollnummer des Versicherers Versicherungs-Nachweis für Unternehmnungen
 Police
-No de contrôle interne de l’assureur
+Interne Kontrollnummer des Versicherers Versicherungs-Nachweis für Unternehmnungen
 und Veranstaltungen
+No de contrôle interne de l’assureur
 No di controllo interno dell’assicuratore
 Attestation d’assurance pour entreprises et manifestations
 No
@@ -3620,22 +3158,26 @@ Fr. ________________
 
 Fr. ________________
 
-Die auf Grund obiger Police abgeschlossene Versicherung entspricht den Ort und Datum Stempel und UnterBestimmungen des Bundesgesetzes vom 19. Dezember 1958
-Lieu et date
-schrift des Versicherers
-Luogo e date
+Die auf Grund obiger Police abgeschlossene Versicherung entspricht den
+Bestimmungen des Bundesgesetzes vom 19. Dezember 1958
 über den Strassenverkehr.
-L’assurance conlure sur la base de la police indiquée ci-dessus est conformes aux exigences des dispositions de la loi fédérale du 19 décembre 1958
+L’assurance conlure sur la base de la police indiquée ci-dessus est
+conformes aux exigences des dispositions de la loi fédérale du
+19 décembre 1958
 sur la circulation routière.
 L’assicurazione stipulata in base alla polizza sopra citate è conforme alle
 disposizioni della legge federale del 19 dicembre 1958 sulla circolazione
 stradale.
 
-56
+Ort und Datum Stempel und UnterLieu et date
+schrift des Versicherers
+Luogo e date
+
+47
 
 741.31
 
-Verkehrsversicherungsverordnung
+Strassenverkehr
 
 C. Meldungen an die Versicherer (Art. 3a Abs. 4 Bst. a und b)
 1. Die Zulassungsbehörden übermitteln die Kontrollmeldungen (Art. 3a Abs. 4
@@ -3677,6 +3219,9 @@ Befristungsdatum (nur bei befristeten Versicherungsnachweisen)
 Mutationsgrund (Mindestunterscheidung: Neueinlösung/WIK nach Hinterlegung der Kontrollschilder/WIK nach Abmeldung durch Versicherer)
 
 Zusätzlich bei der Meldung der Ausserverkehrsetzung:
+
+48
+
 –
 
 Ausserverkehrsetzungsdatum
@@ -3686,13 +3231,10 @@ Ausserverkehrsetzungsdatum
 Mutationsgrund (Mindestunterscheidung: Depot Kontrollschilder/übrige
 Ausserverkehrsetzungsgründe)
 
-57
+Verkehrsversicherungsverordnung
 
 741.31
-
-Strassenverkehr
-
-Anhang 2184
+Anhang 2186
 
 Provisorische Immatrikulation
 A. Kontrollschilder
@@ -3701,8 +3243,8 @@ von den übrigen Kontrollschildern numeriert. Mit der Numerierung kann von vorne
 begonnen werden, wenn Gewähr besteht, dass sich nicht gleichzeitig zwei verschiedene provisorisch immatrikulierte Motorwagen oder Motorräder mit gültigen Kontrollschildern gleicher Nummer in Verkehr befinden.
 2. Die Schilder für provisorisch immatrikulierte Motorfahrzeuge sind aus dünnem
 Blech und entsprechen in Ausführung und Beschriftung den Vorschriften, die für die
-übrigen Kontrollschilder gelten (Art. 83 und 85 VZV185). Das Bundesamt für Strassen kann die Verwendung anderer Materialien zulassen.
-3.186 Die Schilder für provisorisch immatrikulierte Motorfahrzeuge tragen anschliessend an die Kontrollnummer einen erhaben gepressten, senkrechten roten Balken;
+übrigen Kontrollschilder gelten (Art. 83 und 85 VZV187). Das Bundesamt für Strassen kann die Verwendung anderer Materialien zulassen.
+3.188 Die Schilder für provisorisch immatrikulierte Motorfahrzeuge tragen anschliessend an die Kontrollnummer einen erhaben gepressten, senkrechten roten Balken;
 Schilder unverzollter Fahrzeuge tragen zusätzlich den Buchstaben «Z». Auf den vorderen Schildern für Motorwagen und den Schildern für Motorräder und für Kleinmotorräder ist der rote Balken 33 mm breit und 67 mm hoch, auf den hinteren Schildern für Motorwagen 36 mm breit und 75 mm hoch.
 4. Auf dem roten Balken wird die Jahrzahl des dem Verfalljahr vorangehenden Jahres vertieft eingepresst.
 
@@ -3714,29 +3256,28 @@ Verfalljahres sind in weisser Schrift gemäss untenstehendem Muster auf der Mark
 plaziert. Die Zahl des Verfallmonats steht in schwarzer, 3,3 cm hoher Schrift mit
 einer Strichstärke von 0,45 cm in der Mitte der Marke.
 
-184
+186
 
 Fassung gemäss Ziff. II der V vom 15. April 1987 (AS 1987 628). Bereinigt gemäss
 Ziff. I der V vom 1. Juli 1992 (AS 1992 1338) und vom 22. Nov. 1995, in Kraft seit
 1. Jan. 1996 (AS 1995 5465).
-185 SR 741.51
-186 AS 1987 1350
+187 SR 741.51
+188 AS 1987 1350
 
-58
-
-Verkehrsversicherungsverordnung
+49
 
 741.31
 
 3. Die Kontrollmarken werden von den Kantonen beschafft.
 
-59
-
-741.31
+50
 
 Strassenverkehr
 
-Anhang 3187
+Verkehrsversicherungsverordnung
+
+741.31
+Anhang 3189
 
 Kennzeichen der Fahrräder
 A. Fahrradvignetten
@@ -3781,19 +3322,19 @@ Dabei bedeutet «1» kantonale Kollektiv-Haftpflichtversicherung, «2», «3»,
 «4» oder «5» Verbandsversicherung, «6» Einzelversicherung, «0» Fahrräder
 der Kantone (Art. 73 Abs. 2 SVG).
 
-187
+189
 
-60
-
-Bereinigt gemäss Ziff. I der V vom 24. Mai 1989 (AS 1989 1189), Anhang 1 Ziff. II 6 der
-V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
+Bereinigt gemäss Ziff. I der V vom 24. Mai 1989 (AS 1989 1189), Anhang 1 Ziff. II 6 der V vom 19. Juni
+1995 über die technischen Anforderungen an Strassenfahrzeuge
 (SR 741.41), Anhang 1 Ziff. 2 der V vom 2. Sept. 1998 (AS 1998 2352) und Anhang
-Ziff. II 2 der V vom 23. Febr. 2005 über die Fahrzeuge des Bundes und ihre Führer und
-Führerinnen (SR 514.31).
+Ziff. II 2 der V vom 23. Febr. 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (SR
+514.31).
+
+51
 
 741.31
 
-Verkehrsversicherungsverordnung
+Strassenverkehr
 
 4. Die Kantone werden auf der Vignette mit zwei Ziffern wie folgt bezeichnet:
 Zürich
@@ -3861,11 +3402,11 @@ fortlaufende Seriennummer geführt.
 7. Das Bundesamt für Strassen kann weitere Anforderungen, namentlich über das
 für die Vignette zu verwendende Material, mittels Weisungen festlegen.
 
-61
+52
+
+Verkehrsversicherungsverordnung
 
 741.31
-
-Strassenverkehr
 
 B. Kennzeichen für Fahrräder des Bundes
 Die Kennzeichen sind 8 cm hoch und 5 cm breit. Sie sind aus Metall hergestellt. Im
@@ -3894,13 +3435,13 @@ c.
 von der Oberzolldirektion:
 für Fahrräder der Zollverwaltung (Buchstaben ZD).
 
-62
+53
 
 741.31
 
-Verkehrsversicherungsverordnung
+Strassenverkehr
 
-Anhang 4188
+Anhang 4190
 
 Mindestanforderungen für die Erteilung
 von Kollektiv-Fahrzeugausweisen
@@ -3963,7 +3504,9 @@ Betrieb verantwortlichen Person:
 – Fähigkeitszeugnis als Automechaniker und insgesamt 5-jährige Tätigkeit in der Branche oder in einer Reparaturwerkstätte oder
 – 6-jährige Berufstätigkeit in der Branche oder in einer Reparaturwerkstätte.
 
-188
+190
+
+54
 
 Aufgehoben durch Ziff. I der V vom 24. Mai 1989 (AS 1989 1189). Fassung gemäss
 Ziff. II der V vom 1. Juli 1992 (AS 1992 1338). Bereinigt gemäss Anhang 1 Ziff. II 6 der
@@ -3971,11 +3514,9 @@ V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
 (SR 741.41) und Art. 1 Ziff. 6 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
 (AS 1998 1796).
 
-63
-
 741.31
 
-Strassenverkehr
+Verkehrsversicherungsverordnung
 
 2.2
 
@@ -4041,13 +3582,12 @@ Verkauf pro Jahr von mindestens
 – 20 Kleinmotorfahrzeugen oder
 – 20 Leichtmotorfahrzeugen.
 
-64
+55
 
 741.31
-
-Verkehrsversicherungsverordnung
-
 3.22
+
+Strassenverkehr
 
 weitere Kollektiv-Fahrzeugausweise:
 Anzahl Kollektiv-Fahrzeugausweise ≤
@@ -4114,11 +3654,11 @@ Anzahl Kollektiv-Fahrzeugausweise ≤
 der direkt im Motorfahrzeugbereich hauptberuflich beschäftigten Personen
 ist. Zudem müssen pro Jahr je Kollektiv-Fahrzeugausweis an weiteren
 50 Fahrzeugen entgeltliche Reparaturarbeiten ausgeführt werden, die Probeoder Überführungsfahrten notwendig machen.
-65
+56
 
 741.31
 
-Strassenverkehr
+Verkehrsversicherungsverordnung
 
 4.3
 
@@ -4143,7 +3683,8 @@ Reparaturwerkstätte für schwere Motorwagen
 
 Fachkenntnisse und Erfahrungen des Gesuchstellers oder einer andern im
 Betrieb verantwortlichen Person:
-– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt 5jährige Tätigkeit in der Branche oder
+– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt
+5-jährige Tätigkeit in der Branche oder
 – 6-jährige Berufstätigkeit in der Branche.
 
 5.2
@@ -4183,11 +3724,11 @@ Motorwagen,
 – Lift oder Grube, Batterieladegerät, Schweissanlage, Wagenheber, Reifenmontiermaschine, Auswuchtmaschine, vom UVEK anerkanntes
 Abgasmessgerät, optisches Lichteinstellgerät.
 
-66
+57
 
 741.31
 
-Verkehrsversicherungsverordnung
+Strassenverkehr
 
 6
 
@@ -4257,12 +3798,13 @@ Umfang des Betriebes für
 einen Kollektiv-Fahrzeugausweis:
 Entgeltliche Reparaturarbeiten, die Probe- oder Überführungsfahrten notwendig machen, an mindestens 30 Fahrzeugen pro Jahr;
 
-67
+58
 
 741.31
-7.22
 
-Strassenverkehr
+Verkehrsversicherungsverordnung
+
+7.22
 
 weitere Kollektiv-Fahrzeugausweise:
 Anzahl Kollektiv-Fahrzeugausweise ≤
@@ -4335,12 +3877,11 @@ Räumlichkeiten:
 Betriebseinrichtungen:
 – Einrichtungen und Werkzeugsortiment für Reparaturen an Anhängern,
 – Schweissanlage, Wagenheber.
-
-68
+59
 
 741.31
 
-Verkehrsversicherungsverordnung
+Strassenverkehr
 
 9
 
@@ -4361,7 +3902,8 @@ Umfang des Betriebes für
 9.21
 
 einen Kollektiv-Fahrzeugausweis:
-Entgeltliche Arbeiten, die Probe- oder Überführungsfahrten notwendig machen, an mindestens 30 Fahrzeugen pro Jahr;
+Entgeltliche Arbeiten, die Probe- oder Überführungsfahrten notwendig
+machen, an mindestens 30 Fahrzeugen pro Jahr;
 
 9.22
 
@@ -4407,11 +3949,11 @@ Umfang des Betriebes für
 10.21 einen Kollektiv-Fahrzeugausweis:
 Entgeltliche Reparaturarbeiten, die Probe- oder Überführungsfahrten notwendig machen, an mindestens 50 Fahrzeugen pro Jahr;
 
-69
+60
 
 741.31
 
-Strassenverkehr
+Verkehrsversicherungsverordnung
 
 10.22 weitere Kollektiv-Fahrzeugausweise:
 Anzahl Kollektiv-Fahrzeugausweise ≤
@@ -4480,11 +4022,11 @@ Betriebseinrichtungen:
 – Einrichtungen und Werkzeugsortiment für Autospritzwerk,
 – Spritzkabine, Farbmischanlage.
 
-70
+61
 
 741.31
 
-Verkehrsversicherungsverordnung
+Strassenverkehr
 
 12
 
@@ -4547,11 +4089,11 @@ Umfang des Betriebes für
 Entgeltliche Arbeiten, die Probe- oder Überführungsfahrten notwendig
 machen, an mindestens 50 Fahrzeugen pro Jahr;
 
-71
+62
 
 741.31
 
-Strassenverkehr
+Verkehrsversicherungsverordnung
 
 13.22 weitere Kollektiv-Fahrzeugausweise:
 Anzahl Kollektiv-Fahrzeugausweise ≤
@@ -4584,7 +4126,9 @@ Lenkgeometrie-Werkstätte
 
 Fachkenntnisse und Erfahrungen des Gesuchstellers oder einer andern im
 Betrieb verantwortlichen Person:
-– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt 5jährige Tätigkeit in der Branche oder in einer Reparaturwerkstätte oder
+– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt
+5-jährige Tätigkeit in der Branche oder in einer Reparaturwerkstätte
+oder
 – 6-jährige Berufstätigkeit in der Branche.
 
 14.2
@@ -4616,12 +4160,11 @@ Räumlichkeiten:
 Betriebseinrichtungen:
 – Einrichtungen und Werkzeugsortiment für Lenkgeometrie-Werkstatt,
 – optisches Achsvermessungsgerät, Lift oder Grube, LenkgeometriePrüfgerät (Messplatte).
-
-72
+63
 
 741.31
 
-Verkehrsversicherungsverordnung
+Strassenverkehr
 
 15
 
@@ -4673,7 +4216,9 @@ Diesel-Spezialwerkstätte
 
 Fachkenntnisse und Erfahrungen des Gesuchstellers oder einer andern im
 Betrieb verantwortlichen Person:
-– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt 5jährige Tätigkeit in der Branche oder in einer Reparaturwerkstätte oder
+– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt
+5-jährige Tätigkeit in der Branche oder in einer Reparaturwerkstätte
+oder
 – 6-jährige Berufstätigkeit in der Branche.
 
 16.2
@@ -4684,11 +4229,11 @@ Umfang des Betriebes für
 Entgeltliche Arbeiten, die Probe- oder Überführungsfahrten notwendig
 machen, an mindestens 50 Fahrzeugen pro Jahr;
 
-73
+64
 
 741.31
 
-Strassenverkehr
+Verkehrsversicherungsverordnung
 
 16.22 weitere Kollektiv-Fahrzeugausweise:
 Anzahl Kollektiv-Fahrzeugausweise ≤
@@ -4721,7 +4266,9 @@ Bremsen-Spezialwerkstätte
 
 Fachkenntnisse und Erfahrungen des Gesuchstellers oder einer andern im
 Betrieb verantwortlichen Person:
-– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt 5jährige Tätigkeit in der Branche oder in einer Reparaturwerkstätte oder
+– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt
+5-jährige Tätigkeit in der Branche oder in einer Reparaturwerkstätte
+oder
 – 6-jährige Berufstätigkeit in der Branche.
 
 17.2
@@ -4753,11 +4300,11 @@ Räumlichkeiten:
 Betriebseinrichtungen:
 Einrichtungen und Werkzeugsortiment für Bremsenreparaturen, Bremsenprüfstand.
 
-74
+65
 
 741.31
 
-Verkehrsversicherungsverordnung
+Strassenverkehr
 
 18
 
@@ -4767,7 +4314,8 @@ Betriebe mit grossem Motorfahrzeugpark
 
 Fachkenntnisse und Erfahrungen des Gesuchstellers oder einer andern im
 Betrieb verantwortlichen Person:
-– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt 5jährige Tätigkeit in der Branche oder
+– Fähigkeitszeugnis als Automechaniker oder -monteur und insgesamt
+5-jährige Tätigkeit in der Branche oder
 – 6-jährige Berufstätigkeit in der Branche.
 
 18.2
@@ -4785,8 +4333,8 @@ Anzahl Kollektiv-Fahrzeugausweise ≤
 , wobei y die Anzahl der
 
 direkt im Motorfahrzeugbereich hauptberuflich beschäftigten Personen ist.
-Zudem muss der eigene Fahrzeugpark je Kollektiv- Fahrzeugausweis 30
-weitere Fahrzeuge umfassen.
+Zudem muss der eigene Fahrzeugpark je Kollektiv- Fahrzeugausweis
+30 weitere Fahrzeuge umfassen.
 18.3
 
 Räumlichkeiten:
@@ -4828,11 +4376,11 @@ direkt im Motorfahrzeugbereich hauptberuflich beschäftigten Personen ist.
 Zudem müssen pro Jahr je Kollektiv-Fahrzeugausweis weitere 20 Fahrzeuge
 erprobt werden.
 
-75
+66
+
+Verkehrsversicherungsverordnung
 
 741.31
-
-Strassenverkehr
 
 19.3
 
@@ -4854,13 +4402,13 @@ Betrieben, die in mehreren Betriebsarten tätig sind, deren Betriebsumfang je
 Betriebsart jedoch die geforderte Mindestgrösse nicht erreicht, kann ein Kollektiv-Fahrzeugausweis abgegeben werden, wenn der gesamte Betriebsumfang den für eine Betriebsart allein vorgeschriebenen Mindestumfang
 erreicht und die Räumlichkeiten und Betriebseinrichtungen den Anforderungen für jede einzelne Betriebsart insgesamt entsprechen.
 
-76
+67
 
 741.31
 
-Verkehrsversicherungsverordnung
+Strassenverkehr
 
-Anhang 5189
+Anhang 5191
 (Art. 10b)
 
 Vorläufige Verkehrsberechtigung in der Schweiz
@@ -4892,7 +4440,6 @@ Gültig ab:
 b.
 
 Datum:
-189
 
 Versicherer:
 
@@ -4921,18 +4468,24 @@ Abs. 2 der Schwerverkehrsabgabeverordnung, SVAV) oder auf den
 Halter/die Halterin lautende Befreiungserklärung der Oberzolldirektion (Art. 15 Abs. 5 SVAV)
 Unterschrift (Halter/in):
 
-Aufgehoben durch Ziff. II des BRB vom 5. Sept. 1967 (AS 1967 1295). Fassung gemäss
-Ziff. II der V vom 14. Jan. 2004, in Kraft seit 1. März 2004 (AS 2004 649).
+Aufgehoben durch Ziff. II des BRB vom 5. Sept. 1967 (AS 1967 1295). Fassung gemäss Ziff. II der V
+vom 14. Jan. 2004, in Kraft seit 1. März 2004 (AS 2004 649).
 
-77
+68
+
+Verkehrsversicherungsverordnung
 
 741.31
-
-Strassenverkehr
 
 Hinweis: Das wahrheitsgemäss ausgefüllte Formular ist nach Artikel 10b Absatz 1
 der Verkehrsversicherungsverordnung in Fahrzeugen, welche vor der Erteilung des
 Fahrzeugausweises verwendet werden dürfen, mitzuführen. Die vorläufige Verkehrsberechtigung gilt für Fahrten in der Schweiz bis zur Zustellung des Fahrzeugausweises, längstens aber 30 Tage ab Gültigkeitsbeginn des Versicherungsnachweises. Sie gilt nicht für Motorfahrzeuge und Anhänger, die provisorisch immatrikuliert
 sind oder mit Tagesausweisen verwendet werden.
 
-78
+69
+
+741.31
+
+70
+
+Strassenverkehr
