@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51496/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/51497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9764"
 format: "pdf"
 ---
@@ -458,9 +458,10 @@ Einsprache erhoben werden. Die Bestimmungen von § 154 des Steuergesetzes gelten
 
 2
 
-Einspracheberechtigt sind der Veräusserer, die kantonale Steuerverwaltung, der Regierungsstatthalter sowie
+Einspracheberechtigt sind der Veräusserer, die Dienststelle Steuern des Kantons 40a , der
 
-der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat.
+Regierungsstatthalter sowie der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer
+übernommen hat.
 
 3
 
@@ -474,8 +475,8 @@ Liegen Grundstücke, welche eine wirtschaftliche Einheit bilden, in mehreren Gem
 Veranlagung und der Bezug von jener Gemeinde vorzunehmen, in welcher der wertmässig grösste Teil liegt.
 1
 
-Sind die Gemeinden uneinig über die Zuständigkeit zur Veranlagung, entscheidet darüber die kantonale
-Steuerverwaltung endgültig.
+Sind die Gemeinden uneinig über die Zuständigkeit zur Veranlagung, entscheidet darüber die Dienststelle
+Steuern des Kantons endgültig.
 2
 
 Der Steuerertrag wird im Verhältnis der auf die einzelnen Grundstücke entfallenden Steuern unter die
@@ -490,8 +491,8 @@ angefochten werden.
 
 Aufsicht über den Vollzug
 
-Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über
-das Grundstückgewinnsteuerwesen aus.
+Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht
+über das Grundstückgewinnsteuerwesen aus.
 1
 
 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen.
@@ -516,12 +517,11 @@ Nach Ablauf der Einsprachefrist ist der Steuerbetrag nach einem vom Regierungsra
 Zinssatz zu verzinsen. Einsprache und Verwaltungsgerichtsbeschwerde hemmen den Zinsenlauf nicht.
 2
 
-3
-
 Ist sechs Monate nach der steuerbegründenden Veräusserung keine Veranlagung ergangen, wird eine
-
 Akontozahlung nach dem mutmasslich geschuldeten Steuerbetrag in Rechnung gestellt. Die Bestimmungen
 des Steuergesetzes über die Akontozahlung und die Verzinsung gelten sinngemäss.
+3
+
 § 31a 44
 
 Zahlungserleichterungen und Erlass
@@ -747,7 +747,7 @@ Beschwerde an das Bundesgericht
 
 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der
 direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 67a können die betroffene Person, die
-kantonale Steuerverwaltung und die Eidgenössische Steuerverwaltung gegen den Entscheid des
+Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des
 Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 
 9. Aufteilung des Steuerertrags 68
@@ -905,6 +905,9 @@ Kraft seit dem 1. Januar 2001, in neuer Fassung wieder eingefügt.
 38 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 39 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 40 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+40a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 28–30 und 48 die Bezeichnung
+«kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 41 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 42 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 43 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
@@ -916,9 +919,9 @@ aufgehoben.
 48 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 49 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 50 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz neu gefasst sowie
+
 Ziffer 4 eingefügt.
 51 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95).
-
 52 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz sowie Ziffer 3 neu
 gefasst.
 53 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95).
@@ -949,9 +952,9 @@ der Paragraphierung zu § 53; gleichzeitig wurde ein neuer § 50 eingefügt.
 73 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
 74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung
 der Paragraphierung zu § 52.
+
 75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 76 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung
-
 der Paragraphierung zu § 53.
 77 G X 266
 78 Dieses Gesetz wurde am 11. November 1961 im Kantonsblatt veröffentlicht (K 1961 1112). Die Referendumsfrist lief am 21. Dezember
