@@ -1,122 +1,130 @@
 ---
 jurisdiction: "ZH"
 number: "852.15"
-title: "Verordnung zur Erprobung neuer Strukturen der Jugendhilfe"
+title: "Verordnung über Versuche mit neuen Strukturen der Jugendhilfe"
 lang: "de"
-version: "2005-08-01"
-source: "https://zh.odat.ch/cc/852.15-050.html"
+version: "2007-07-01"
+source: "https://zh.odat.ch/cc/852.15-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22759"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung zur Erprobung neuer Strukturen der Jugendhilfe
+Verordnung über Versuche mit neuen Strukturen der Jugendhilfe[^1]
 
-(vom 20. Juli 2005)[^1]
+(vom 20. Juli 2005)[^2]
 
 Der Regierungsrat,
 
-gestützt auf § 3 a des Jugendhilfegesetzes vom 14. Juni 1981[^2],
+gestützt auf § 3 a des Jugendhilfegesetzes vom 14. Juni 1981[^3],
 
 beschliesst:
 
-###### § 1 Jugendhilferegion
+###### § 1[^1] Jugendhilferegionen
 
-Die Bezirke Hinwil, Pfäffikon und Uster bilden die Jugendhilferegion zur Erprobung neuer Strukturen.
+<sup>1</sup> Für Versuche mit neuen Strukturen der Jugendhilfe bilden die Bezirke Hinwil, Pfäffikon und Uster die Jugendhilferegion Ost, die Bezirke Affoltern, Dietikon und Horgen die Jugendhilferegion Süd.
 
-Der Regierungsrat kann Gemeinden dieser Bezirke aus wichtigen Gründen einem angrenzenden Bezirk zuweisen.
+<sup>2</sup> Der Regierungsrat kann Gemeinden dieser Bezirke aus wichtigen Gründen einer angrenzenden Jugendhilferegion zuweisen.
 
-###### § 2 Regionale Jugendkommission – a) Zusammensetzung
+###### § 2[^1] Regionale Jugendkommission – a. Zusammensetzung und Wahl
 
-Für die Jugendhilferegion besteht eine regionale Jugendkommission mit neun Mitgliedern.
+<sup>1</sup> Für jede Jugendhilferegion besteht eine regionale Jugendkommission mit drei bis vier Mitgliedern pro beteiligtem Bezirk.
 
-Die Jugendkommissionen der Bezirke Hinwil, Pfäffikon und Uster entsenden je drei ihrer Mitglieder in die regionale Jugendkommission.
+<sup>2</sup> Für die Wahl gelten die Bestimmungen über die Wahl der Bezirksjugendkommissionen.
 
-###### § 3 b) Organisation
+###### § 3[^1] b. Organisation
 
-Die regionale Jugendkommission erlässt ein Geschäftsreglement, das der Genehmigung durch die Bildungsdirektion bedarf.
+<sup>1</sup> Die regionale Jugendkommission erlässt ein Geschäftsreglement, das der Genehmigung durch die Bildungsdirektion bedarf.
 
-Die regionale Jugendkommission bezeichnet zwei Revisoren für die Jugendhilferegion.
+<sup>2</sup> Sie bezeichnet zwei Revisorinnen oder Revisoren für die Jugendhilferegion.
 
-###### § 4 c) Kommissionen
+<sup>3</sup> Sie konstituiert sich selbst. Sie wählt eine Präsidentin oder einen Präsidenten und kann einen Vorstand bestellen.
 
-Die regionale Jugendkommission kann aus ihren Mitgliedern Kommissionen bilden und diesen Aufgaben und Kompetenzen übertragen.
+###### § 4[^1] c. Entschädigung
 
-Sie bezeichnet den Vorsitz der Kommissionen.
+Für die Sitzungen und die Entschädigung der regionalen Jugendkommissionen und ihrer Ausschüsse gelten die Bestimmungen über die Bezirksjugendkommissionen. Die Präsidentin oder der Präsident der regionalen Jugendkommission erhält zusätzlich eine feste jährliche Entschädigung von Fr. 3000.
 
-###### § 5 d) Ausschüsse
+###### § 5 d. Ausschüsse
 
-Die regionale Jugendkommission kann Aufgaben an Ausschüsse übertragen.
+<sup>1</sup> Die regionale Jugendkommission kann Aufgaben an Ausschüsse übertragen.
 
-Die Ausschüsse setzen sich aus mindestens einem Mitglied der regionalen Jugendkommission, aus Mitgliedern der Jugendkommissionen der Bezirke und nach Bedarf aus weiteren Fachleuten zusammen.
+<sup>2</sup> Ein Mitglied der regionalen Jugendkommission oder die Regionalleitung leitet die Ausschüsse. In die Ausschüsse können auch Nichtmitglieder der regionalen Jugendkommission gewählt werden.[^1]
 
-###### § 6 e) Aufgaben
+###### § 6 e. Aufgaben
 
-Die regionale Jugendkommission leitet und koordiniert die Hilfe an Kinder und Jugendliche sowie an ihre Familien in der Jugendhilferegion.
+<sup>1</sup> Die regionale Jugendkommission leitet und koordiniert die Hilfe an Kinder und Jugendliche sowie an ihre Familien in der Jugendhilferegion.
 
-Sie führt die Aufträge des Amtes für Jugend und Berufsberatung in Projekten zur Weiterentwicklung der Jugendhilfe aus.
+<sup>2</sup> Sie führt die Aufträge des Amtes für Jugend und Berufsberatung in Projekten zur Weiterentwicklung der Jugendhilfe aus.
 
-Die regionale Jugendkommission
+<sup>3</sup> Die regionale Jugendkommission
 
-- a) legt die Aufgaben der Regionalstelle fest,
-- b) übt die Aufsicht über die Regionalstelle aus,
-- c) gewährleistet die Zusammenarbeit zwischen der Regionalstelle und Organisationen sowie den Behörden in den Gemeinden und den Bezirken,
-- d) führt regelmässig Zusammenkünfte mit Vertretern der Gemeinden und der Jugendhilferegion über Fach- und Finanzfragen durch,
-- e) kann weitere Aufgaben im Bereich der Jugendhilfe erfüllen.
+- a. legt die Aufgaben der Regionalstelle fest,
+- b. übt die Aufsicht über die Regionalstelle aus,
+- c. gewährleistet die Zusammenarbeit zwischen der Regionalstelle und Organisationen sowie den Behörden in den Gemeinden und den Bezirken,
+- d. [^1] führt regelmässig Zusammenkünfte mit Vertretungen der Gemeinden und der Jugendhilferegion über Fach- und Finanzfragen durch,
+- e. kann weitere Aufgaben im Bereich der Jugendhilfe erfüllen,
+- f. [^4] unterbreitet dem Amt für Jugend und Berufsberatung den Voranschlag der Regionalstelle zur Genehmigung,
+- g. [^4] beschliesst über die Abnahme der Jahresrechnungen und leitet diese mit dem Revisorenbericht an das Amt für Jugend und Berufsberatung weiter.
 
-###### § 7 Regionalstelle – a) Grundsatz
+###### § 7[^1] Regionalstelle – a. Grundsatz
 
-Für die Jugendhilferegion besteht eine Regionalstelle mit dezentralen Beratungsstellen.
+Für jede Jugendhilferegion besteht eine Regionalstelle mit dezentralen Beratungsstellen.
 
-###### § 8 b) Aufgaben der Regionalstelle
+###### § 8 b. Aufgaben der Regionalstelle
 
-Die Regionalstelle gewährleistet die Erfüllung der generellen und der individuellen Hilfe an Kinder und Jugendliche sowie an ihre Familien.
+<sup>1</sup> Die Regionalstelle gewährleistet die Erfüllung der generellen und der individuellen Hilfe an Kinder und Jugendliche sowie an ihre Familien.
 
-Sie hilft bei der Vollstreckung von Unterhaltsansprüchen, bei Abklärung und Vollzug der Bevorschussung von Unterhaltsbeiträgen und leistet Beiträge für die Betreuung von Kleinkindern.
+<sup>2</sup> Sie hilft bei der Vollstreckung von Unterhaltsansprüchen, bei Abklärung und Vollzug der Bevorschussung von Kinderalimenten, der Überbrückungshilfen sowie der Beiträge für die Betreuung von Kleinkindern.[^1]
 
-###### § 9 c) Aufgaben der Beratungsstellen
+###### § 9 c. Aufgaben der Beratungsstellen
 
 Die Beratungsstellen der Regionalstelle
 
-- a) leisten auf Ersuchen Beratung und Hilfe im Einzelfall,
-- b) übernehmen im Auftrag von Behörden die Betreuung von Kindern und Jugendlichen,
-- c) unterstützen vorbeugende Massnahmen und fördern Selbsthilfe und private Initiative,
-- d) informieren und beraten Behörden und Privatpersonen in allen Fragen der Jugend- und Familienhilfe,
-- e) erfüllen weitere ihnen übertragene Aufgaben.
+- a. leisten auf Ersuchen Beratung und Hilfe im Einzelfall,
+- b. übernehmen im Auftrag von Behörden die Betreuung von Kindern und Jugendlichen,
+- c. unterstützen vorbeugende Massnahmen und fördern Selbsthilfe und private Initiative,
+- d. informieren und beraten Behörden und Privatpersonen in allen Fragen der Jugend- und Familienhilfe,
+- e. erfüllen weitere ihnen übertragene Aufgaben.
 
-###### § 10 d) Regionalleiter
+###### § 10 d. Regionalleiter
 
-Die regionale Jugendkommission stellt eine Leiterin oder einen Leiter für die Regionalstelle an. Die Anstellung bedarf der Genehmigung durch die Bildungsdirektion.
+<sup>1</sup> Die regionale Jugendkommission stellt eine Leiterin oder einen Leiter für die Regionalstelle an. Die Anstellung bedarf der Genehmigung durch die Bildungsdirektion.
 
-Die Regionalleiterin oder der Regionalleiter nimmt an den Sitzungen der regionalen Jugendkommission mit beratender Stimme teil.
+<sup>2</sup> Die Regionalleiterin oder der Regionalleiter nimmt an den Sitzungen der regionalen Jugendkommission mit beratender Stimme teil.
 
-###### § 11 e) Mitarbeitende
+###### § 11 e. Mitarbeitende
 
-Die regionale Jugendkommission stellt die Mitarbeitenden der Regionalstelle im Einverständnis mit dem Amt für Jugend und Berufsberatung im Rahmen der bewilligten Stellenpläne der Bezirke Hinwil, Pfäffikon und Uster und gemäss kantonalem Personalrecht an.
+<sup>1</sup> Die regionale Jugendkommission stellt die Mitarbeitenden der Regionalstelle im Einverständnis mit dem Amt für Jugend und Berufsberatung im Rahmen der bewilligten Stellenpläne und gemäss kantonalem Personalrecht an.[^1]
 
-Sie kann damit eines ihrer Organe, die Regionalleiterin oder den Regionalleiter betrauen.
+<sup>2</sup> Sie kann damit eines ihrer Organe, die Regionalleiterin oder den Regionalleiter betrauen.
 
-Die Regionalleiterin oder der Regionalleiter ist für die Einhaltung des Gesamtstellenplans der Jugendhilferegion verantwortlich. Sie oder er ist für die Planung und den Einsatz des Personals der Regionalstelle zuständig.
+<sup>3</sup> Die Regionalleiterin oder der Regionalleiter ist für die Einhaltung des Gesamtstellenplans der Jugendhilferegion verantwortlich. Sie oder er ist für die Planung und den Einsatz des Personals der Regionalstelle zuständig.
 
-###### § 12 f) Räumlichkeiten
+<sup>4</sup> Aus wichtigen Gründen kann die regionale Jugendkommission mit Zustimmung der Bildungsdirektion für die Dauer von höchstens sechs Monaten die Anstellung von Personal der Regionalstelle ausserhalb des Stellenplans vornehmen.[^4]
+
+###### § 12 f. Räumlichkeiten
 
 Die regionale Jugendkommission schliesst Mietverträge über Büroräumlichkeiten der Regionalstelle ab. Die Verträge bedürfen der Genehmigung durch das Amt für Jugend und Berufsberatung.
 
-###### § 13 Finanzierung
+###### § 13[^1] Finanzierung
 
-Die Anteile der Bezirke Hinwil, Pfäffikon und Uster an den Globalbudgets des Amtes für Jugend und Berufsberatung werden pro Leistungsgruppe für die Jugendhilferegion zusammengefasst.
+<sup>1</sup> Die Anteile der Bezirke an den Globalbudgets des Amtes für Jugend und Berufsberatung werden pro Leistungsgruppe für die Jugendhilferegion zusammengefasst.
 
-Für die Entwicklung von regionalen Angeboten wird aus dem Gesamtbudget der Jugendhilferegion ein Betrag ausgeschieden. Die regionale Jugendkommission beschliesst im Rahmen der kantonalen Angebotsplanung die entsprechenden Projektmittel. Sie holt vorgängig die Beurteilung durch das Amt für Jugend und Berufsberatung ein.
+<sup>2</sup> Die Kosten der Regionalstelle und ihrer dezentralen Beratungsstellen werden je Leistungsgruppe entsprechend dem Bevölkerungsanteil auf die beteiligten Bezirke aufgeteilt.
 
-Die Regionalleiterin oder der Regionalleiter ist für die Einhaltung des Gesamtbudgets verantwortlich. Sie oder er ist für die Planung und den Einsatz der finanziellen Mittel für die Regionalstelle und ihrer Beratungsstellen zuständig.
+<sup>3</sup> Für die Entwicklung von regionalen Angeboten wird aus dem Gesamtbudget der Jugendhilferegion ein Betrag ausgeschieden. Die regionale Jugendkommission beschliesst im Rahmen der kantonalen Angebotsplanung die entsprechenden Projektmittel. Sie holt vorgängig die Beurteilung durch das Amt für Jugend und Berufsberatung ein.
 
-###### § 14 Kostenanteile der Gemeinden
+<sup>4</sup> Die Regionalleiterin oder der Regionalleiter ist für die Einhaltung des Gesamtbudgets verantwortlich. Sie oder er ist für die Planung und den Einsatz der finanziellen Mittel für die Regionalstelle und ihrer Beratungsstellen zuständig.
 
-Die Regionalstelle meldet den beteiligten Gemeinden der Jugendhilferegion bis Ende September die voraussichtlichen Kostenanteile für das folgende Jahr.
+###### § 14[^1] Kostenanteile der Gemeinden
 
-###### § 15 Inkrafttreten und Geltungsdauer
+Die Regionalstelle meldet den beteiligten Gemeinden der Jugendhilferegion bis Ende Juli die voraussichtlichen Kostenanteile für das folgende Jahr.
 
-Die Verordnung tritt am 1. August 2005 in Kraft; sie gilt bis 31. Dezember 2008.
+###### § 15[^1] Inkrafttreten und Geltungsdauer
 
-[^1]: OS 60, 279; ABl 2005, 896.
-[^2]: 852.1.
+Diese Verordnung tritt am 1. August 2005 in Kraft; sie gilt bis 31. Dezember 2009.
+
+[^1]: Fassung gemäss RRB vom 4. Juli 2007 (OS 62, 226; ABl 2007, 1174). In Kraft seit 1. Juli 2007.
+[^2]: OS 60, 279; Begründung siehe ABl 2005, 896.
+[^3]: LS 852.1.
+[^4]: Eingefügt durch RRB vom 4. Juli 2007 (OS 62, 226; ABl 2007, 1174). In Kraft seit 1. Juli 2007.
