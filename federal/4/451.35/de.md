@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Verordnung vom 1. Mai 1996 über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung)"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20040501-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über den Schutz der Moorlandschaften
 von besonderer Schönheit und von nationaler Bedeutung
 (Moorlandschaftsverordnung)
-vom 1. Mai 1996 (Stand am 13. April 2004)
+vom 1. Mai 1996 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 23b Absatz 3 und 23c Absatz 1 des Bundesgesetzes
@@ -39,10 +39,10 @@ Umschreibung der Objekte
 1 Die Umschreibung der Objekte ist Gegenstand einer gesonderten Publikation. Sie
 
 bildet als Anhang 2 Bestandteil dieser Verordnung.
-2 Die Publikation kann jederzeit beim Bundesamt für Umwelt, Wald und Landschaft
+2 Die Publikation kann jederzeit beim Bundesamt für Umwelt2 (Bundesamt) und bei
 
-(Bundesamt) und bei den Kantonen eingesehen werden.2 Die Kantone bezeichnen
-die entsprechenden Stellen.
+den Kantonen eingesehen werden.3 Die Kantone bezeichnen die entsprechenden
+Stellen.
 Art. 3
 
 Abgrenzung der Objekte
@@ -63,18 +63,13 @@ c.
 die Inhaberinnen und Inhaber von Konzessionen und Bewilligungen für
 Bauten und Anlagen;
 
-d.
-
-die Gemeinden;
-
-e.
-
-die nach Artikel 12 Absatz 2 NHG beschwerdeberechtigten Organisationen.
-
 AS 1996 1839
 1
 SR 451
 2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+3
 Fassung gemäss Ziff. I 5 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG (AS 2003 249).
 
 1
@@ -82,6 +77,14 @@ Fassung gemäss Ziff. I 5 der V vom 15. Jan. 2003 über die Änderung der Einsic
 451.35
 
 Natur- und Heimatschutz
+
+d.
+
+die Gemeinden;
+
+e.
+
+die nach Artikel 12 Absatz 2 NHG beschwerdeberechtigten Organisationen.
 
 2 Im Bereich von Konzepten und Sachplänen des Bundes, die sich auf Bauten und
 
@@ -109,7 +112,7 @@ zu erhalten, namentlich geomorphologische Elemente, Biotope, Kulturelemente sowi
 
 c.
 
-ist auf die nach Artikel 20 der Verordnung vom 16. Januar 19913 über den
+ist auf die nach Artikel 20 der Verordnung vom 16. Januar 19914 über den
 Natur- und Heimatschutz (NHV) geschützten Pflanzen- und Tierarten sowie
 die in den vom Bundesamt erlassenen oder genehmigten Roten Listen aufgeführten, gefährdeten und seltenen Pflanzen- und Tierarten besonders
 Rücksicht zu nehmen;
@@ -131,7 +134,7 @@ Schutz- und Unterhaltsmassnahmen
 Erreichen der Schutzziele erforderlichen Schutz- und Unterhaltsmassnahmen.
 2 Die Kantone sorgen insbesondere dafür, dass:
 
-3
+4
 
 2
 
@@ -149,18 +152,18 @@ c.
 die nach Artikel 23d Absatz 2 NHG zulässige Gestaltung und Nutzung der
 Erhaltung der für die Moorlandschaften typischen Eigenheiten nicht widersprechen;
 
-d.
-
-Bauten und Anlagen, die weder mit der Gestaltung und Nutzung nach Buchstabe c in Zusammenhang stehen, noch der Biotoppflege oder der Aufrechterhaltung der typischen Besiedlung dienen, nur ausgebaut oder neu errichtet
-
 SR 451.1
 
 Moorlandschaftsverordnung
 
 451.35
 
+d.
+
+Bauten und Anlagen, die weder mit der Gestaltung und Nutzung nach Buchstabe c in Zusammenhang stehen, noch der Biotoppflege oder der Aufrechterhaltung der typischen Besiedlung dienen, nur ausgebaut oder neu errichtet
 werden, wenn sie nationale Bedeutung haben, unmittelbar standortgebunden
 sind und den Schutzzielen nicht widersprechen;
+
 e.
 
 die touristische Nutzung und die Nutzung zur Erholung mit den Schutzzielen
@@ -171,7 +174,7 @@ f.
 dort, wo eine Wiederherstellung nach Artikel 25a NHG nicht möglich oder
 für die Erreichung der Schutzziele unverhältnismässig ist, angemessener
 Ersatz oder Ausgleich erfolgt, insbesondere durch die Schaffung, Vergrösserung oder Revitalisierung von Biotopen, die Aufwertung von für die Moorlandschaft charakteristischen Elementen und Strukturen, die Verbesserung
-der nachhaltigen moor- und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV4.
+der nachhaltigen moor- und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV5.
 
 Art. 6
 
@@ -184,7 +187,7 @@ getroffen werden.
 
 schaftsschutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer
 Erhaltung nicht gefährdet sind, sechs Jahre. Das Eidgenössische Departement für
-Umwelt, Verkehr, Energie und Kommunikation5 bezeichnet die betreffenden Kantone.
+Umwelt, Verkehr, Energie und Kommunikation6 bezeichnet die betreffenden Kantone.
 Art. 7
 
 Vorsorglicher Schutz
@@ -208,12 +211,12 @@ sind bei ihrer Tätigkeit zur Einhaltung der Schutzziele verpflichtet.
 2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in
 
 denen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
-
-4
 5
+6
 
 SR 451.1
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 3
 
@@ -235,24 +238,24 @@ Leistungen des Bundes
 dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
-dieser Verordnung richten sich nach Artikel 22 NHV6.
+dieser Verordnung richten sich nach Artikel 22 NHV7.
 Art. 12
 
 Änderung bisherigen Rechts
 
-Die Öko-Beitragsverordnung vom 24. Januar 19967 wird wie folgt geändert:
+Die Öko-Beitragsverordnung vom 24. Januar 19968 wird wie folgt geändert:
 Art. 7 Abs. 3
 ...
-Art. 138
+Art. 139
 Art. 14
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
-6
 7
 8
+9
 
 4
 
@@ -265,110 +268,93 @@ Aufgehoben durch Ziff. I der V vom 25. Febr. 2004, mit Wirkung seit 1. Mai 2004
 
 Moorlandschaftsverordnung
 
-Anhang 19
+Anhang 110
 (Art. 1)
 
 Liste der Moorlandschaften von besonderer Schönheit
 und von nationaler Bedeutung
-Nr.
-
-Lokalität
-
-1
-
-Rothenthurm
-
-2
-3
-5
-6
-7
-8
-9
-10
-11
-12
-13
-
-15
-
-16
-19
-21
-22
-25
-27
-
-9
+Nr. Lokalität
 
 Kanton(e)
 
+1 Rothenthurm
+
+ZG, SZ
+
+2 Les Ponts-de-Martel
+3 Schwantenau
+5 Pfäffikersee
+6 Zugerberg
+7 Etang de la Gruère
+8 Hinter Höhi
+9 La Vraconnaz
+10 Breitried/Unteriberg
+11 Chaltenbrunnen
+12 La Chaux-desBreuleux
+13 Habkern/Sörenberg
+
+15 Glaubenberg
+
+16 Bellelay
+19 Lauenensee
+21 Vallée de Joux
+22 Gamperfin
+25 Ibergeregg
+27 Les Pontins
+33 Les Gurles
+
+10
+
 Gemeinde(n)
 
-ZG, SZ Einsiedeln, Feusisberg,
+Einsiedeln, Feusisberg,
 Oberägeri, Rothenthurm
-Les Ponts-de-Martel
 NE
 Brot-Plamboz, Les Pontsde-Martel, Noiraigue,
 Travers
-Schwantenau
 SZ
 Einsiedeln
-Pfäffikersee
 ZH
 Fehraltorf, Pfäffikon,
 Seegräben, Wetzikon
-Zugerberg
 ZG
 Walchwil, Zug
-Etang de la Gruère
 JU, BE Le Bémont, Montfaucon,
 Saignelégier, Tramelan
-Hinter Höhi
 SG
 Amden, Nesslau
-La Vraconnaz
 VD
 Sainte-Croix
-Breitried/Unteriberg
 SZ
 Einsiedeln, Unteriberg
-Chaltenbrunnen
 BE
 Meiringen, Schattenhalb
-La Chaux-des-Breuleux JU, BE La Chaux-des-Breuleux,
+JU, BE La Chaux-des-Breuleux,
 Mont-Tramelan,
 Saignelégier, Tramelan
-Habkern/Sörenberg
 LU, BE Beatenberg, Eriz, Flühli,
 Habkern, HorrenbachBuchen, Niederried bei
 Interlaken, Oberried am
 Brienzersee, Schangnau
-Glaubenberg
 OW, LU Alpnach, Entlebuch,
 Flühli, Giswil, Hasle,
 Sarnen, Schüpfheim,
 Schwarzenberg
-Bellelay
 BE
 Châtelat, Saicourt
-Lauenensee
 BE
 Gsteig, Lauenen
-Vallée de Joux
 VD
 L’Abbaye, Le Chenit
-Gamperfin
 SG
 Grabs
-Ibergeregg
 SZ
-Alpthal, Einsiedeln,
-Oberiberg, Schwyz,
-Unteriberg
-Les Pontins
+Alpthal, Einsiedeln, Oberiberg, Schwyz, Unteriberg
 BE
 Saint-Imier, Sonvilier
+FR
+Grangettes, Marsens,
+Maules, Riaz, Romanens
 
 Aufnahme Revisionen
 
@@ -391,6 +377,8 @@ Aufnahme Revisionen
 1966
 1996
 
+2007
+
 1996
 
 1996
@@ -398,13 +386,16 @@ Aufnahme Revisionen
 1996
 1996
 1996
+1996
+1996
 
+2007
 2001
+2007
+2007
 
-1996
-
-Fassung gemäss Ziff. II Abs. 1 der V vom 25. Febr. 2004, in Kraft seit 1. Mai 2004
-(AS 2004 1833).
+Fassung gemäss Ziff. I Abs. 1 der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2655).
 
 5
 
@@ -412,142 +403,122 @@ Fassung gemäss Ziff. II Abs. 1 der V vom 25. Febr. 2004, in Kraft seit 1. Mai 2
 
 Natur- und Heimatschutz
 
-Nr.
-
-Lokalität
+Nr. Lokalität
 
 Kanton(e)
 
-33
+35 La Chaux-d’Abel
 
-Les Gurles
+BE, JU
 
-FR
+37 Hirzel
+38 Rotmoos/Eriz
+39 Lac de Lussy
+45 God da Staz/Stazerwald
+53 San Bernardino
+55 Schwändital
+56 Alp Nadéls
+59 Wolzenalp
+62 Schwägalp
 
-35
-37
-38
-39
-45
-53
-55
-56
-59
-62
+66 Chellen
+88 Creux du Croue
+93 Le Niremont
+94 La Brévine
+98 Klein Entlen
+99 Col des Mosses/
+La Lécherette
+105 Unterägeri
+106 Wetzikon/Hinwil
 
-66
-88
-93
-94
-98
-99
-105
-106
-109
-110
-118
-119
-132
-163
-189
-6
-
-Gemeinde(n)
-
-Grangettes, Marsens,
-Maules, Riaz, Romanens
-La Chaux-d’Abel
-BE, JU Le Noirmont, Les Bois,
+Le Noirmont, Les Bois,
 Muriaux, Saint-Imier,
 Sonvilier
-Hirzel
 ZH
 Hirzel, Horgen, Schönenberg, Wädenswil
-Rotmoos/Eriz
 BE
 Eriz, Horrenbach-Buchen,
 Schangnau, Sigriswil
-Lac de Lussy
 FR
 Châtel-Saint-Denis,
 Remaufens
-God da Staz/Stazerwald GR
+GR
 Celerina/Schlarigna,
 St. Moritz
-San Bernardino
 GR
 Hinterrhein, Mesocco
-Schwändital
 GL
 Näfels, Oberurnen
-Alp Nadéls
 GR
 Trun
-Wolzenalp
 SG
 Ebnat-Kappel, Nesslau
-Schwägalp
 SG, AR, Alt St. Johann, Gonten,
 AI
 Hundwil, Krummenau,
 Nesslau, Schwende, Stein,
 Urnäsch
-Chellen
 SG
 Ebnat-Kappel, Hemberg,
 Krummenau, Wattwil
-Creux du Croue
 VD
 Arzier
-Le Niremont
 FR
 Châtel-Saint-Denis,
 Semsales
-La Brévine
 NE
 La Brévine,
 La Chaux-du-Milieu,
 Le Cerneux-Péquignot
-Klein Entlen
 LU
 Entlebuch, Flühli, Hasle,
 Schüpfheim
-Col des Mosses/
 VD
-Château-d’Oex, OrmontLa Lécherette
-Dessous
-Unterägeri
+Château-d’Oex,
+Ormont-Dessous
 ZG
 Unterägeri, Zug
-Wetzikon/Hinwil
 ZH
 Dürnten, Gossau, Hinwil,
 Wetzikon
-Furner Berg
 GR
 Furna, Jenaz, Schiers
-Fulensee
 UR
 Erstfeld
-Sparenmoos/Neuenberg BE
-Boltigen, Zweisimmen
-Haslerberg/Betelberg BE
-Lauenen, Lenk
-Unter Hüttenbüel
-SG
-Ebnat-Kappel, Gommiswald, Rieden, Wattwil
-Gurnigel/Gantrisch
 BE
+Boltigen, Zweisimmen
+
+109 Furner Berg
+110 Fulensee
+118 Sparenmoos/
+Neuenberg
+119 Haslerberg/Betelberg BE
+132 Unter Hüttenbüel
+SG
+163 Gurnigel/Gantrisch
+
+BE
+
+189 Lucomagno/Dötra
+204 Göscheneralp
+
+TI
+UR
+
+6
+
+Gemeinde(n)
+
+Lauenen, Lenk
+Ebnat-Kappel, Gommiswald, Rieden, Wattwil
 Blumenstein, Guggisberg,
 Rüeggisberg, Rüschegg,
 Rüti bei Riggisberg
-Lucomagno/Dötra
-TI
 Olivone
+Göschenen
 
 Aufnahme Revisionen
 
-1996
 1996
 1996
 1996
@@ -578,6 +549,7 @@ Aufnahme Revisionen
 
 2004
 
+1996
 1996
 1996
 1996
@@ -590,155 +562,121 @@ Aufnahme Revisionen
 
 Moorlandschaftsverordnung
 
-Nr.
+Nr. Lokalität
 
-Lokalität
+Kanton(e)
 
-204
-217
-226
-227
-232
-235
-251
+Gemeinde(n)
 
-Göscheneralp
-UR
-Göschenen
-Alp Flix
+217 Alp Flix
 GR
 Sur
-Val Fenga
+226 Val Fenga
 GR
 Ramosch, Sent
-Faninpass
+227 Faninpass
 GR
 Fideris, Jenaz, Peist
-Oberbauen/Scheidegg NW, UR Emmetten, Seelisberg
-Sägel/Lauerzersee
+232 Oberbauen/Scheidegg NW, UR Emmetten, Seelisberg
+235 Sägel/Lauerzersee
 SZ
 Arth, Lauerz, Steinen
-Maschwander Allmend ZG, ZH Cham, Hünenberg,
+251 Maschwander
+ZG, ZH Cham, Hünenberg,
+Allmend
 Maschwanden, Obfelden
-Piano di Magadino
+260 Piano di Magadino
 TI
 Cadenazzo, Cugnasco,
 Giubiasco, Gordola, Gudo,
 Locarno, Magadino,
 S. Antonino, Sementina
-Val da Sett
+263 Val da Sett
 GR
 Bivio
-Tamangur
+265 Tamangur
 GR
 Scuol, Valchava
-Grimsel
+268 Grimsel
 BE
 Guttannen
-Petersinsel
+275 Petersinsel
 BE
 Erlach, Twann
-Aare/Giessen
+280 Aare/Giessen
 BE
 Allmendingen, Belp, Muri
 bei Bern, Rubigen
-Les Grangettes
+289 Les Grangettes
 VD
 Noville
-Le Marais des Monod VD
+296 Le Marais des Monod VD
 Apples, Ballens, Mollens,
 Montricher, Pampigny
-Val de Réchy
+302 Val de Réchy
 VS
 Nax
-Maighels
+315 Maighels
 GR
 Tujetsch
-Riet/Tamons
+319 Riet/Tamons
 SG
 Mels
-Tratza-Pany
+320 Tratza-Pany
 GR
 Luzein
-Albrun
+322 Albrun
 VS
 Binn
-Vorder Höhi
+324 Vorder Höhi
 SG
 Alt St. Johann, Amden
-Alpe di Chièra
+325 Alpe di Chièra
 TI
 Osco, Quinto
-Monti di Medeglia
+326 Monti di Medeglia
 TI
 Isone, Medeglia,
 Robasacco
-Amsoldingen
+336 Amsoldingen
 BE
 Amsoldingen, Höfen,
 Thierachern, Uebeschi
-Albrist
+339 Albrist
 BE
 St. Stephan
-Alpe Zaria
+347 Alpe Zaria
 TI
 Fusio
-Frauenwinkel
+351 Frauenwinkel
 SZ
 Freienbach
-Urnerboden
+357 Urnerboden
 UR, GL Linthal, Spiringen
-Plaun Segnas Sut
+359 Plaun Segnas Sut
 GR
 Flims
-Alp da Stierva
+364 Alp da Stierva
 GR
 Mon, Salouf, Stierva
-Alp Anarosa
+365 Alp Anarosa
 GR
 Casti-Wergenstein
-Buffalora
+368 Buffalora
 GR
 Tschierv
-Plan da San Franzesch GR
+369 Plan da San Franzesch GR
 Poschiavo
-Hilferenpass
+370 Hilferenpass
 LU
 Escholzmatt, Flühli,
 Marbach
-
-260
-
-263
-265
-268
-275
-280
-289
-296
-302
-315
-319
-320
-322
-324
-325
-326
-336
-339
-347
-351
-357
-359
-364
-365
-368
-369
-370
-
-Kanton(e)
-
-Gemeinde(n)
+378 Neeracher Ried
+ZH
+Dielsdorf, Hochfelden,
+Höri, Neerach, Niederglatt,
+Niederhasli, Stadel,
+Steinmaur
 
 Aufnahme Revisionen
 
@@ -748,7 +686,6 @@ Aufnahme Revisionen
 1996
 1996
 1996
-1996
 
 2004
 
@@ -762,20 +699,23 @@ Aufnahme Revisionen
 1996
 1996
 
-2004
-
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
+2007
 
 2004
 
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
+2004
+
+1996
 1996
 1996
 1996
@@ -791,23 +731,13 @@ Aufnahme Revisionen
 
 451.35
 
-Nr.
-
-Lokalität
-
-378 Neeracher Ried
+Nr. Lokalität
 
 385 Lützelsee
-387
-390
-391
-414
-
-Gräppelen
-Bachsee
-Grosse Scheidegg
-Durannapass
-
+387 Gräppelen
+390 Bachsee
+391 Grosse Scheidegg
+414 Durannapass
 416 Grande Cariçaie
 
 419 Steingletscher
@@ -825,11 +755,9 @@ ZH
 
 Gemeinde(n)
 
-Dielsdorf, Hochfelden,
-Höri, Neerach, Niederglatt, Niederhasli, Stadel,
-Steinmaur
-ZH
-Bubikon, Gossau, Grüningen, Hombrechtikon, Stäfa
+Bubikon, Gossau,
+Grüningen, Hombrechtikon,
+Stäfa
 SG
 Alt St. Johann
 BE
@@ -839,15 +767,13 @@ Grindelwald
 GR
 Conters im Prättigau,
 Langwies
-VD, FR, Autavaux, Chabrey,
-BE, NE Champmartin, CheseauxNoréaz, Chevroux,
-Cheyres, Châbles,
-Cudrefin, Delley,
-Estavayer-le-Lac, Font,
-Forel, Gampelen,
-Gletterens, Haut-Vully,
-Ins, Marin-Epagnier,
-Portalban, Yverdon-lesBains, Yvonand
+VD, FR, Chabrey, Cheseaux-Noréaz,
+BE, NE Chevroux, Cheyres,
+Châbles, Cudrefin, DelleyPortalban, Estavayer-leLac, Font, Gampelen,
+Gletterens, Haut-Vully, Ins,
+Marin-Epagnier, Vernay,
+Yverdon-les-Bains,
+Yvonand
 BE
 Gadmen
 AI, SG Altstätten, Oberriet, Rüte
@@ -857,37 +783,35 @@ Poschiavo
 Aufnahme Revisionen
 
 1996
+1996
+1996
+1996
+1996
+1996
 
 1996
 1996
 1996
-1996
-1996
-1996
 
-2001
-
-1996
-1996
-1996
+2001/
+2007
 
 2004
 
 Moorlandschaftsverordnung
 
 451.35
-Anhang 210
+Anhang 211
 (Art. 2 und 4)
 
 Umschreibung der Moorlandschaften von besonderer Schönheit
 und von nationaler Bedeutung
 
-10
+11
 
-Der Text des Anhangs und seiner Änderung wird in der AS nicht veröffentlicht
-(AS 2001 1894, 2004 1833). Der Text kann nach Artikel 2 Absatz 2 jederzeit bei der
-Bundeskanzlei, beim Bundesamt für Umwelt, Wald und Landschaft und bei den Kantonen
-eingesehen werden.
+Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht
+(siehe AS 2001 1894, 2004 1833, 2007 2655). Nach Art. 2 Abs. 2 kann er jederzeit beim
+Bundesamt für Umwelt und bei den Kantonen eingesehen werden.
 
 9
 
@@ -895,9 +819,9 @@ eingesehen werden.
 
 Natur- und Heimatschutz
 
-Anhang 311
+Anhang 312
 
-11
+12
 
 10
 

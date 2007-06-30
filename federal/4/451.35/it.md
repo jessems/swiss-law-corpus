@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Ordinanza del 1° maggio 1996 sulla protezione delle zone palustri di particolare bellezza e di importanza nazionale (Ordinanza sulle zone palustri)"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20040501-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di particolare bellezza e di importanza nazionale
 451.35
 
 (Ordinanza sulle zone palustri)
-del 1° maggio 1996 (Stato 13 aprile 2004)
+del 1° maggio 1996 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 23b capoverso 3 e 23c capoverso 1 della legge federale
@@ -30,7 +30,6 @@ Inventario federale
 
 nazionale (inventario delle zone palustri) comprende gli oggetti enumerati nell’allegato 1.
 2 L’inventario non è esaustivo; è regolarmente controllato e aggiornato.
-
 Art. 2
 
 Descrizione degli oggetti
@@ -40,8 +39,8 @@ Descrizione degli oggetti
 sta pubblicazione è parte integrante della presente ordinanza.
 2 La pubblicazione può essere consultata in ogni momento presso l’Ufficio federale
 
-dell’ambiente, delle foreste e del paesaggio (Ufficio federale) e presso i Cantoni.2
-Questi ultimi designano i servizi interessati.
+dell’ambiente2 (Ufficio federale) e presso i Cantoni.3 Questi ultimi designano i
+servizi interessati.
 Art. 3
 
 Delimitazione degli oggetti
@@ -64,14 +63,14 @@ d.
 
 i Comuni;
 
-e.
-
-le organizzazioni che hanno diritto di ricorrere in virtù dell’articolo 12 capoverso 2 LPN.
-
 RU 1996 1839
 1
 RS 451
 2
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+3
 Nuovo testo giusta il n. I 5 dell’O del 15 gen. 2003 che modifica le disposizioni sulla
 consultazione delle pubblicazioni relative alle ordinanze sui biotopi conformemente
 all’art. 18a LPN (RU 2003 249).
@@ -79,8 +78,11 @@ all’art. 18a LPN (RU 2003 249).
 1
 
 451.35
+e.
 
 Protezione della natura e del paesaggio
+
+le organizzazioni che hanno diritto di ricorrere in virtù dell’articolo 12 capoverso 2 LPN.
 
 2 Nel settore delle concezioni e dei piani settoriali della Confederazione che si riferi-
 
@@ -109,7 +111,7 @@ tradizionali costruzioni e strutture dell’insediamento;
 
 c.
 
-si ha particolarmente riguardo delle piante e degli animali delle specie protette in virtù dell’articolo 20 dell’ordinanza del 16 gennaio 19913 sulla protezione della natura e del paesaggio (OPN), nonché delle specie vegetali e
+si ha particolarmente riguardo delle piante e degli animali delle specie protette in virtù dell’articolo 20 dell’ordinanza del 16 gennaio 19914 sulla protezione della natura e del paesaggio (OPN), nonché delle specie vegetali e
 animali minacciate e rare che figurano nelle Liste rosse pubblicate o approvate dall’Ufficio federale;
 
 d.
@@ -129,7 +131,7 @@ Provvedimenti di protezione e di manutenzione
 menti di protezione e di manutenzione necessari per conseguire gli scopi di protezione.
 2 Essi provvedono segnatamente affinché:
 
-3
+4
 
 2
 
@@ -148,25 +150,25 @@ c.
 
 la configurazione e l’utilizzazione ammissibili secondo l’articolo 23d capoverso 2 LPN non danneggino gli elementi caratteristici delle zone palustri;
 
-d.
-
-costruzioni e impianti diversi da quelli relativi alla configurazione e all’utilizzazione disciplinati nella lettera c e che non servono né alla manutenzione
-dei biotopi, né al mantenimento dell’insediamento tipico, siano eretti o
-
 RS 451.1
 
 O sulle zone palustri
 
 451.35
 
+d.
+
+costruzioni e impianti diversi da quelli relativi alla configurazione e all’utilizzazione disciplinati nella lettera c e che non servono né alla manutenzione
+dei biotopi, né al mantenimento dell’insediamento tipico, siano eretti o
 ingranditi soltanto se hanno un’importanza nazionale, sono di ubicazione
 strettamente vincolata e non contraddicono gli obiettivi della protezione;
+
 e.
 
 l’utilizzazione turistica e l’utilizzazione a fini ricreativi siano in accordo con
 gli scopi della protezione;
 
-f.4
+f.5
 
 laddove il ripristino dello stato originario giusta l’articolo 25b LPN non è
 possibile o è sproporzionato per il conseguimento degli scopi della protezione, si fornisca una sostituzione o una compensazione adeguate, in particolare creando, ingrandendo e rivitalizzando biotopi, rivalorizzando elementi
@@ -184,7 +186,7 @@ presi entro il termine di 3 anni.
 2 Per i Cantoni di media e debole capacità finanziaria, per i quali la protezione delle
 
 zone palustri rappresenta un onere considerevole, questo termine è di sei anni quando si tratta di oggetti la cui conservazione non è minacciata. Il Dipartimento federale
-dell’ambiente, dei trasporti, dell’energia e delle comunicazioni5 designa i Cantoni
+dell’ambiente, dei trasporti, dell’energia e delle comunicazioni7 designa i Cantoni
 interessati.
 Art. 7
 
@@ -207,26 +209,27 @@ Obblighi della Confederazione
 1 Nella loro attività, le autorità, i servizi, gli istituti e le aziende federali sono tenuti a
 
 rispettare gli obiettivi della protezione.
-2 Prendono i provvedimenti previsti negli articoli 5, 7 e 8 nei settori di loro compe-
 
-tenza in virtù della legislazione speciale federale applicabile.
-
-4
-6
 5
+6
+7
 
 Nuovo testo giusta il n. III dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1869).
 RS 451.1
-La designazione del’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 3
 
 451.35
-Art. 10
 
 Protezione della natura e del paesaggio
+
+2 Prendono i provvedimenti previsti negli articoli 5, 7 e 8 nei settori di loro compe-
+
+tenza in virtù della legislazione speciale federale applicabile.
+Art. 10
 
 Resoconto
 
@@ -241,25 +244,25 @@ Prestazioni della Confederazione
 previsti dalla presente ordinanza.
 2 Le indennità della Confederazione per i provvedimenti previsti negli articoli 3, 5 e
 
-8 della presente ordinanza sono rette dall’articolo 22 OPN6.
+8 della presente ordinanza sono rette dall’articolo 22 OPN8.
 Art. 12
 
 Modificazione del diritto previgente
 
-L’ordinanza del 24 gennaio 19967 sui contributi a fini ecologici è modificata come
+L’ordinanza del 24 gennaio 19969 sui contributi a fini ecologici è modificata come
 segue:
 Art. 7 cpv. 3
 ...
-Art. 138
+Art. 1310
 Art. 14
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1996.
 
-6
-7
 8
+9
+10
 
 4
 
@@ -271,70 +274,42 @@ Abrogato dal n. I dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004 (RU 2
 
 O sulle zone palustri
 
-Allegato 19
+Allegato 111
 (art. 1)
 
 Lista delle zone palustri di particolare bellezza
 e di importanza nazionale
-N.
-
-Località
+N. Località
 
 Cantoni
 
-1
-
-Rothenthurm
+1 Rothenthurm
 
 ZG, SZ
 
-2
-
-Les Ponts-de-Martel
-
-3
-5
-
-Schwantenau
-Pfäffikersee
-
-6
-7
-
-Zugerberg
-Etang de la Gruère
-
-8
-9
-10
-11
-12
-
-Hinter Höhi
-La Vraconnaz
-Breitried/Unteriberg
-Chaltenbrunnen
-La Chaux-des-Breuleux
-
+2 Les Ponts-de-Martel
+3 Schwantenau
+5 Pfäffikersee
+6 Zugerberg
+7 Etang de la Gruère
+8 Hinter Höhi
+9 La Vraconnaz
+10 Breitried/Unteriberg
+11 Chaltenbrunnen
+12 La Chaux-desBreuleux
 13 Habkern/Sörenberg
 
 15 Glaubenberg
 
-16
-19
-21
-22
-25
-
-Bellelay
-Lauenensee
-Vallée de Joux
-Gamperfin
-Ibergeregg
-
+16 Bellelay
+19 Lauenensee
+21 Vallée de Joux
+22 Gamperfin
+25 Ibergeregg
 27 Les Pontins
+33 Les Gurles
 
-9
+11
 
 Comuni
 
@@ -380,13 +355,17 @@ L’Abbaye, Le Chenit
 SG
 Grabs
 SZ
-Alpthal, Einsiedeln,
-Oberiberg, Schwyz,
-Unteriberg
+Alpthal, Einsiedeln, Ober
+iberg, Schwyz, Unteriberg
 BE
 Saint-Imier, Sonvilier
+FR
+Grangettes, Marsens,
+Maules, Riaz, Romanens
 
-Iscrizione Revisioni
+Iscrizione
+
+Revisioni
 
 1996
 1996
@@ -407,6 +386,8 @@ Iscrizione Revisioni
 1966
 1996
 
+2007
+
 1996
 
 1996
@@ -414,39 +395,41 @@ Iscrizione Revisioni
 1996
 1996
 1996
+1996
+1996
 
+2007
 2001
+2007
+2007
 
-1996
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del 25 feb. 2004, in vigore dal 1° mag. 2004
-(RU 2004 1833).
+Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2655).
 
 5
 
 451.35
 
-N.
+Protezione della natura e del paesaggio
 
-Località
+N. Località
 
-33 Les Gurles
+Cantoni
+
 35 La Chaux-d’Abel
+
+BE, JU
+
 37 Hirzel
 38 Rotmoos/Eriz
 39 Lac de Lussy
-45 God da Staz/Stazerwald
-53
-55
-56
-59
-62
-
-San Bernardino
-Schwändital
-Alp Nadéls
-Wolzenalp
-Schwägalp
+45 God da
+Staz/Stazerwald
+53 San Bernardino
+55 Schwändital
+56 Alp Nadéls
+59 Wolzenalp
+62 Schwägalp
 
 66 Chellen
 88 Creux du Croue
@@ -457,33 +440,8 @@ Schwägalp
 La Lécherette
 105 Unterägeri
 106 Wetzikon/Hinwil
-109
-110
-118
-119
-132
 
-Furner Berg
-Fulensee
-Sparenmoos/Neuenberg
-Haslerberg/Betelberg
-Unter Hüttenbüel
-
-163 Gurnigel/Gantrisch
-189 Lucomagno/Dötra
-6
-
-Protezione della natura e del paesaggio
-
-Cantoni
-
-FR
-
-Comuni
-
-Grangettes, Marsens,
-Maules, Riaz, Romanens
-BE, JU Le Noirmont, Les Bois,
+Le Noirmont, Les Bois,
 Muriaux, Saint-Imier,
 Sonvilier
 ZH
@@ -526,7 +484,8 @@ LU
 Entlebuch, Flühli, Hasle,
 Schüpfheim
 VD
-Château-d’Oex, OrmontDessous
+Château-d’Oex,
+Ormont-Dessous
 ZG
 Unterägeri, Zug
 ZH
@@ -538,20 +497,40 @@ UR
 Erstfeld
 BE
 Boltigen, Zweisimmen
-BE
-Lauenen, Lenk
+
+109 Furner Berg
+110 Fulensee
+118 Sparenmoos/
+Neuenberg
+119 Haslerberg/Betelberg BE
+132 Unter Hüttenbüel
 SG
-Ebnat-Kappel, Gommiswald, Rieden, Wattwil
+163 Gurnigel/Gantrisch
+
 BE
+
+189 Lucomagno/Dötra
+204 Göscheneralp
+
+TI
+UR
+
+6
+
+Comuni
+
+Lauenen, Lenk
+Ebnat-Kappel, Gommiswald, Rieden, Wattwil
 Blumenstein, Guggisberg,
 Rüeggisberg, Rüschegg,
 Rüti bei Riggisberg
-TI
 Olivone
+Göschenen
 
-Iscrizione Revisioni
+Iscrizione
 
-1996
+Revisioni
+
 1996
 1996
 1996
@@ -589,194 +568,130 @@ Iscrizione Revisioni
 1996
 1996
 1996
+1996
 
 451.35
 
 O sulle zone palustri
 
-N.
-
-Località
+N. Località
 
 Cantoni
 
-204
-217
-226
-227
-232
-235
-251
-
-Göscheneralp
-Alp Flix
-Val Fenga
-Faninpass
-Oberbauen/Scheidegg
-Sägel/Lauerzersee
-Maschwander Allmend
-
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
-263 Val da Sett
-265 Tamangur
-268 Grimsel
-
-UR
-Göschenen
-GR
-Sur
-GR
-Ramosch, Sent
-GR
-Fideris, Jenaz, Peist
-NW, UR Emmetten, Seelisberg
-SZ
-Arth, Lauerz, Steinen
-ZG, ZH Cham, Hünenberg,
-Maschwanden, Obfelden
-TI
-Cadenazzo, Cugnasco,
-Giubiasco, Gordola,
-Gudo, Locarno,
-Magadino, S. Antonino,
-Sementina
-GR
-Bivio
-GR
-Scuol, Valchava
-BE
-Guttannen
-
-275 Petersinsel
-280 Aare/Giessen
-
-BE
-BE
-
-1996
-1996
-
-260 Piano di Magadino
-
-289 Les Grangettes
-296 Le Marais des Monod
-302
-315
-319
-320
-322
-324
-325
-326
-
-Val de Réchy
-Maighels
-Riet/Tamons
-Tratza-Pany
-Albrun
-Vorder Höhi
-Alpe di Chièra
-Monti di Medeglia
-
-336 Amsoldingen
-339
-347
-351
-357
-359
-364
-365
-368
-369
-370
-
-Albrist
-Alpe Zaria
-Frauenwinkel
-Urnerboden
-Plaun Segnas Sut
-Alp da Stierva
-Alp Anarosa
-Buffalora
-Plan da San Franzesch
-Hilferenpass
-
 Comuni
 
+217 Alp Flix
+GR
+Sur
+226 Val Fenga
+GR
+Ramosch, Sent
+227 Faninpass
+GR
+Fideris, Jenaz, Peist
+232 Oberbauen/Scheidegg NW, UR Emmetten, Seelisberg
+235 Sägel/Lauerzersee
+SZ
+Arth, Lauerz, Steinen
+251 Maschwander AllmendZG, ZH Cham, Hünenberg,
+Maschwanden, Obfelden
+260 Piano di Magadino
+TI
+Cadenazzo, Cugnasco,
+Giubiasco, Gordola, Gudo,
+Locarno, Magadino,
+S. Antonino, Sementina
+263 Val da Sett
+GR
+Bivio
+265 Tamangur
+GR
+Scuol, Valchava
+268 Grimsel
+BE
+Guttannen
+275 Petersinsel
+BE
 Erlach, Twann
+280 Aare/Giessen
+BE
 Allmendingen, Belp,
 Muri bei Bern, Rubigen
+289 Les Grangettes
 VD
 Noville
-VD
+296 Le Marais des Monod VD
 Apples, Ballens, Mollens,
 Montricher, Pampigny
+302 Val de Réchy
 VS
 Nax
+315 Maighels
 GR
 Tujetsch
+319 Riet/Tamons
 SG
 Mels
+320 Tratza-Pany
 GR
 Luzein
+322 Albrun
 VS
 Binn
+324 Vorder Höhi
 SG
 Alt St. Johann, Amden
+325 Alpe di Chièra
 TI
 Osco, Quinto
+326 Monti di Medeglia
 TI
 Isone, Medeglia,
 Robasacco
+336 Amsoldingen
 BE
 Amsoldingen, Höfen,
 Thierachern, Uebeschi
+339 Albrist
 BE
 St. Stephan
+347 Alpe Zaria
 TI
 Fusio
+351 Frauenwinkel
 SZ
 Freienbach
+357 Urnerboden
 UR, GL Linthal, Spiringen
+359 Plaun Segnas Sut
 GR
 Flims
+364 Alp da Stierva
 GR
 Mon, Salouf, Stierva
+365 Alp Anarosa
 GR
 Casti-Wergenstein
+368 Buffalora
 GR
 Tschierv
-GR
+369 Plan da San Franzesch GR
 Poschiavo
+370 Hilferenpass
 LU
 Escholzmatt, Flühli,
 Marbach
+378 Neeracher Ried
+ZH
+Dielsdorf, Hochfelden,
+Höri, Neerach, Niederglatt,
+Niederhasli, Stadel,
+Steinmaur
 
-Iscrizione Revisioni
+Iscrizione
 
-2004
+Revisioni
 
-1996
-
-1996
-1996
-2004
-
-1996
-1996
-
-2004
-
-1996
-1996
-1996
 1996
 1996
 1996
@@ -786,6 +701,33 @@ Iscrizione Revisioni
 
 2004
 
+1996
+
+1996
+1996
+2004
+1996
+1996
+1996
+1996
+
+2007
+
+2004
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
+2004
+
+1996
 1996
 1996
 1996
@@ -801,23 +743,20 @@ Iscrizione Revisioni
 
 451.35
 
-N.
+Protezione della natura e del paesaggio
 
-Località
+N. Località
 
-378 Neeracher Ried
+Cantoni
 
 385 Lützelsee
-387
-390
-391
-414
 
-Gräppelen
-Bachsee
-Grosse Scheidegg
-Durannapass
+ZH
 
+387 Gräppelen
+390 Bachsee
+391 Grosse Scheidegg
+414 Durannapass
 416 Grande Cariçaie
 
 419 Steingletscher
@@ -827,18 +766,8 @@ Passo del Bernina
 
 8
 
-Protezione della natura e del paesaggio
-
-Cantoni
-
-ZH
-
 Comuni
 
-Dielsdorf, Hochfelden,
-Höri, Neerach, Niederglatt, Niederhasli, Stadel,
-Steinmaur
-ZH
 Bubikon, Gossau,
 Grüningen,
 Hombrechtikon, Stäfa
@@ -851,55 +780,54 @@ Grindelwald
 GR
 Conters im Prättigau,
 Langwies
-VD, FR, Autavaux, Chabrey,
-BE, NE Champmartin, CheseauxNoréaz, Chevroux,
-Cheyres, Châbles,
-Cudrefin, Delley,
-Estavayer-le-Lac, Font,
-Forel, Gampelen,
-Gletterens, Haut-Vully,
-Ins, Marin-Epagnier,
-Portalban, Yverdon-lesBains, Yvonand
+VD, FR, Chabrey, Cheseaux-Noréaz,
+BE, NE Chevroux, Cheyres,
+Châbles, Cudrefin, DelleyPortalban, Estavayerle-Lac, Font, Gampelen,
+Gletterens, Haut-Vully, Ins,
+Marin-Epagnier, Vernay,
+Yverdon-les-Bains,
+Yvonand
 BE
 Gadmen
 AI, SG Altstätten, Oberriet, Rüte
 GR
 Poschiavo
 
-Iscrizione Revisioni
+Iscrizione
 
-1996
-
-1996
-1996
-1996
-1996
-1996
-1996
-
-2001
+Revisioni
 
 1996
 1996
 1996
+1996
+1996
+1996
+
+1996
+1996
+1996
+
+2001/
+2007
 
 2004
 
 O sulle zone palustri
 
 451.35
-Allegato 210
+Allegato 212
 (art. 2 e 4)
 
 Descrizione delle zone palustri di particolare bellezza
 e d’importanza nazionale
 
-10
+12
 
-Il testo del presente all. e delle sue modifiche, non è pubblicato nella RU
-(vedi RU 2001 1894, 2004 1833). Conformemente all’art. 2 cpv. 2, può essere consultato
-in ogni momento presso la Cancelleria federale, l’Ufficio federale dell’ambiente, delle
-foreste e del paesaggio e i Cantoni.
+Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
+(vedi RU 2001 1894, 2004 1833, 2007 2655). Conformemente all’art. 2 cpv. 2, può essere
+consultato presso l’Ufficio federale dell’ambiente (UFAM), 3003 Berna e presso i
+Cantoni.
 
 9
 
@@ -907,9 +835,9 @@ foreste e del paesaggio e i Cantoni.
 
 Protezione della natura e del paesaggio
 
-Allegato 311
+Allegato 313
 
-11
+13
 
 10
 

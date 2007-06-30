@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Ordonnance du 1<sup>er</sup> mai 1996 sur la protection des sites marécageux d'une beauté particulière et d'importance nationale (Ordonnance sur les sites marécageux)"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20040501-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ particulière et d’importance nationale
 451.35
 
 (Ordonnance sur les sites marécageux)
-du 1er mai 1996 (Etat le 13 avril 2004)
+du 1er mai 1996 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
-vu les art. 23b, al. 3, et 23c, al. 1, de la loi fédérale du 1er juillet 19661 sur
-la protection de la nature et du paysage (LPN),
+vu les art. 23b, al. 3, et 23c, al. 1, de la loi fédérale du 1er juillet 19661
+sur la protection de la nature et du paysage (LPN),
 arrête:
 Art. 1
 
@@ -41,7 +41,7 @@ Description des objets
 cation fait partie intégrante de la présente ordonnance.
 2 La publication peut être consultée en tout temps à l’Office fédéral de l’environne-
 
-ment, des forêts et du paysage (office fédéral) et auprès des cantons.2 Ceux-ci désignent les services concernés.
+ment2 (office fédéral) et auprès des cantons.3 Ceux-ci désignent les services concernés.
 Art. 3
 
 Délimitation des objets
@@ -61,18 +61,14 @@ c.
 des bénéficiaires de concessions et d’autorisations pour des installations et
 constructions;
 
-d.
-
-des communes;
-
-e.
-
-des organisations habilitées à recourir en vertu de l’art. 12, al. 2 LPN.
-
 RO 1996 1839
 1
 RS 451
 2
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+3
 Nouvelle teneur selon le ch. I 5 de l’O du 15 janv. 2003 concernant la modification de la
 réglementation sur la consultation dans les ordonnances en matière de biotopes selon
 l’art. 18a LPN (RO 2003 249).
@@ -82,6 +78,14 @@ l’art. 18a LPN (RO 2003 249).
 451.35
 
 Protection de la nature et du paysage
+
+d.
+
+des communes;
+
+e.
+
+des organisations habilitées à recourir en vertu de l’art. 12, al. 2 LPN.
 
 2 Dans le secteur des conceptions et des plans sectoriels de la Confédération qui se
 
@@ -112,7 +116,7 @@ de l’habitat;
 
 c.
 
-les espèces végétales et animales protégées en vertu de l’art. 20 de l’ordonnance du 16 janvier 19913 sur la protection de la nature et du paysage
+les espèces végétales et animales protégées en vertu de l’art. 20 de l’ordonnance du 16 janvier 19914 sur la protection de la nature et du paysage
 (OPN), ainsi que les espèces végétales et animales menacées et rares figurant
 dans les Listes rouges publiées ou approuvées par l’office fédéral seront particulièrement ménagées;
 
@@ -134,7 +138,7 @@ mesures de protection et d’entretien nécessaires pour atteindre les buts vis�
 protection.
 2 Ils veillent en particulier à ce que:
 
-3
+4
 
 2
 
@@ -149,16 +153,16 @@ b.
 les biotopes au sens de l’art. 18, al. 1bis LPN, qui se trouvent à l’intérieur
 d’un site marécageux soient désignés;
 
-c.
-
-l’aménagement et l’exploitation admissibles selon l’art. 23d, al. 2, LPN, ne
-portent pas atteinte aux éléments caractéristiques des sites marécageux;
-
 RS 451.1
 
 Ordonnance sur les sites marécageux
 
 451.35
+
+c.
+
+l’aménagement et l’exploitation admissibles selon l’art. 23d, al. 2, LPN, ne
+portent pas atteinte aux éléments caractéristiques des sites marécageux;
 
 d.
 
@@ -172,12 +176,12 @@ e.
 l’exploitation à des fins touristiques et récréatives soient en accord avec les
 buts visés par la protection;
 
-f.4
+f.5
 
 lorsqu’une remise en état selon l’art. 25b LPN n’est pas possible ou qu’elle
-est disproportionnée par rapport aux buts visés par la protection, il y ait remplacement ou compensation adéquats, notamment par la création, l’agrandissement ou la revitalisation de biotopes, la revalorisation d’élé-ments et de
+est disproportionnée par rapport aux buts visés par la protection, il y ait remplacement ou compensation adéquats, notamment par la création, l’agrandissement ou la revitalisation de biotopes, la revalorisation d’éléments et de
 structures caractéristiques des sites marécageux, l’amélioration de l’exploitation durable et typique des marais et des sites marécageux ou par des
-mesures de compensation écologique selon l’art. 15 OPN5.
+mesures de compensation écologique selon l’art. 15 OPN6.
 
 Art. 6
 
@@ -190,7 +194,7 @@ trois ans.
 
 tion des sites marécageux représente une charge considérable, ce délai est de six ans
 lorsqu’il s’agit d’objets dont la conservation n’est pas menacée. Le Département
-fédéral de l’environnement, des transports, de l’énergie et de la communication6
+fédéral de l’environnement, des transports, de l’énergie et de la communication7
 désigne les cantons concernés.
 Art. 7
 
@@ -205,30 +209,29 @@ Réparation des dommages
 
 Les cantons veillent à ce que les atteintes déjà portées à des objets soient réparées le
 mieux possible, chaque fois que l’occasion s’en présente.
+
+5
+6
+7
+
+Nouvelle teneur selon le ch. III de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1869).
+RS 451.1
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+3
+
+451.35
 Art. 9
+
+Protection de la nature et du paysage
 
 Devoirs de la Confédération
 
 1 Dans leur activité, les autorités, services, instituts et établissements fédéraux sont
 
 tenus de respecter les buts visés par la protection.
-
-4
-5
-6
-
-Nouvelle teneur selon le ch. III de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1869).
-RS 451.1
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1).
-
-3
-
-451.35
-
-Protection de la nature et du paysage
-
 2 Ils prennent les mesures prévues aux art. 5, 7 et 8 dans les domaines relevant de
 
 leur compétence en vertu de la législation fédérale spéciale.
@@ -248,25 +251,25 @@ Prestations de la Confédération
 tâches prévues par la présente ordonnance.
 2 Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de la
 
-présente ordonnance sont réglés par l’art. 22 OPN7.
+présente ordonnance sont réglés par l’art. 22 OPN8.
 Art. 12
 
 Modification du droit en vigueur
 
-L’ordonnance du 24 janvier 19968 sur les contributions écologiques est modifiée
+L’ordonnance du 24 janvier 19969 sur les contributions écologiques est modifiée
 comme suit:
 Art. 7, al. 3
 ...
-Art. 139
+Art. 1310
 Art. 14
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1996.
 
-7
 8
 9
+10
 
 4
 
@@ -278,78 +281,46 @@ Abrogé par le ch. I de l’O du 25 fév. 2004, avec effet au 1er mai 2004 (RO 2
 
 Ordonnance sur les sites marécageux
 
-Annexe 110
+Annexe 111
 (art. 1)
 
 Liste des sites marécageux d’une beauté particulière
 et d’importance nationale
-No
-
-Localité
+N° Localité
 
 Canton(s)
 
+1 Rothenthurm
+
+ZG, SZ
+
+2 Les Ponts-de-Martel
+3 Schwantenau
+5 Pfäffikersee
+6 Zugerberg
+7 Etang de la Gruère
+8 Hinter Höhi
+9 La Vraconnaz
+10 Breitried/Unteriberg
+11 Chaltenbrunnen
+12 La Chaux-desBreuleux
+13 Habkern/Sörenberg
+
+15 Glaubenberg
+
+16 Bellelay
+19 Lauenensee
+21 Vallée de Joux
+22 Gamperfin
+25 Ibergeregg
+27 Les Pontins
+33 Les Gurles
+
+11
+
 Commune(s)
 
-Inscription Révisions
-
-1
-
-Rothenthurm
-
-2
-
-Les Ponts-de-Martel
-
-3
-5
-
-Schwantenau
-Pfäffikersee
-
-6
-7
-
-Zugerberg
-Etang de la Gruère
-
-8
-9
-10
-11
-12
-
-Hinter Höhi
-La Vraconnaz
-Breitried/Unteriberg
-Chaltenbrunnen
-La Chaux-des-Breuleux
-
-13
-
-Habkern/Sörenberg
-
-15
-
-Glaubenberg
-
-16
-19
-21
-22
-25
-
-Bellelay
-Lauenensee
-Vallée de Joux
-Gamperfin
-Ibergeregg
-
-27
-
-Les Pontins
-
-ZG, SZ Einsiedeln, Feusisberg,
+Einsiedeln, Feusisberg,
 Oberägeri, Rothenthurm
 NE
 Brot-Plamboz, Les Pontsde-Martel, Noiraigue,
@@ -377,10 +348,9 @@ LU, BE Beatenberg, Eriz, Flühli,
 Habkern, HorrenbachBuchen, Niederried bei
 Interlaken, Oberried am
 Brienzersee, Schangnau
-OW, LU Alpnach, Entlebuch,
-Flühli, Giswil, Hasle,
-Sarnen, Schüpfheim,
-Schwarzenberg
+OW, LU Alpnach, Entlebuch, Flühli,
+Giswil, Hasle, Sarnen,
+Schüpfheim, Schwarzenberg
 BE
 Châtelat, Saicourt
 BE
@@ -390,16 +360,16 @@ L’Abbaye, Le Chenit
 SG
 Grabs
 SZ
-Alpthal, Einsiedeln,
-Oberi-berg, Schwyz,
-Unteriberg
+Alpthal, Einsiedeln, Oberiberg, Schwyz, Unteriberg
 BE
 Saint-Imier, Sonvilier
+FR
+Grangettes, Marsens,
+Maules, Riaz, Romanens
 
-10
+Inscription
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 25 fév. 2004, en vigueur depuis le
-1er mai 2004 (RO 2004 1833).
+Révisions
 
 1996
 
@@ -420,6 +390,8 @@ Nouvelle teneur selon le ch. II al. 1 de l’O du 25 fév. 2004, en vigueur depu
 1966
 1996
 
+2007
+
 1996
 
 1996
@@ -427,10 +399,16 @@ Nouvelle teneur selon le ch. II al. 1 de l’O du 25 fév. 2004, en vigueur depu
 1996
 1996
 1996
+1996
+1996
 
+2007
 2001
+2007
+2007
 
-1996
+Nouvelle teneur selon le ch. I al. 1 de l’O du 16 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2655).
 
 5
 
@@ -438,95 +416,36 @@ Nouvelle teneur selon le ch. II al. 1 de l’O du 25 fév. 2004, en vigueur depu
 
 Protection de la nature et du paysage
 
-No
-
-Localité
+N° Localité
 
 Canton(s)
 
-33
+35 La Chaux-d’Abel
 
-Les Gurles
+BE, JU
 
-FR
+37 Hirzel
+38 Rotmoos/Eriz
+39 Lac de Lussy
+45 God da Staz/
+Stazerwald
+53 San Bernardino
+55 Schwändital
+56 Alp Nadéls
+59 Wolzenalp
+62 Schwägalp
 
-35
-
-La Chaux-d’Abel
-
-37
-
-Hirzel
-
-38
-
-Rotmoos/Eriz
-
-39
-
-Lac de Lussy
-
-45
-
-God da Staz/Stazerwald
-
-53
-55
-56
-59
-62
-
-San Bernardino
-Schwändital
-Alp Nadéls
-Wolzenalp
-Schwägalp
-
-66
-
-Chellen
-
-88
-93
-
-Creux du Croue
-Le Niremont
-
-94
-
-La Brévine
-
-98
-
-Klein Entlen
-
-99
-
-Col des Mosses/
+66 Chellen
+88 Creux du Croue
+93 Le Niremont
+94 La Brévine
+98 Klein Entlen
+99 Col des Mosses/
 La Lécherette
 105 Unterägeri
 106 Wetzikon/Hinwil
-109
-110
-118
-119
-132
 
-Furner Berg
-Fulensee
-Sparenmoos/Neuenberg
-Haslerberg/Betelberg
-Unter Hüttenbüel
-
-163 Gurnigel/Gantrisch
-189 Lucomagno/Dötra
-6
-
-Commune(s)
-
-Grangettes, Marsens,
-Maules, Riaz, Romanens
-BE, JU Le Noirmont, Les Bois,
+Le Noirmont, Les Bois,
 Muriaux, Saint-Imier,
 Sonvilier
 ZH
@@ -569,7 +488,8 @@ LU
 Entlebuch, Flühli, Hasle,
 Schüpfheim
 VD
-Château-d’Oex, OrmontDessous
+Château-d’Oex,
+Ormont-Dessous
 ZG
 Unterägeri, Zug
 ZH
@@ -581,20 +501,40 @@ UR
 Erstfeld
 BE
 Boltigen, Zweisimmen
-BE
-Lauenen, Lenk
+
+109 Furner Berg
+110 Fulensee
+118 Sparemoos/
+Neuenberg
+119 Haslerberg/Betelberg BE
+132 Unter Hüttenbüel
 SG
-Ebnat-Kappel, Gommiswald, Rieden, Wattwil
+163 Gurnigel/Gantrisch
+
 BE
+
+189 Lucomagno/Dötra
+204 Göscheneralp
+
+TI
+UR
+
+6
+
+Commune(s)
+
+Lauenen, Lenk
+Ebnat-Kappel, Gommiswald, Rieden, Wattwil
 Blumenstein, Guggisberg,
 Rüeggisberg, Rüschegg,
 Rüti bei Riggisberg
-TI
 Olivone
+Göschenen
 
-Inscription Révisions
+Inscription
 
-1996
+Révisions
+
 1996
 1996
 1996
@@ -632,170 +572,132 @@ Inscription Révisions
 1996
 1996
 1996
+1996
 
 451.35
 
 Ordonnance sur les sites marécageux
 
-No
-
-Localité
+N° Localité
 
 Canton(s)
 
-204
-217
-226
-227
-232
-235
-251
+Commune(s)
 
-Göscheneralp
-Alp Flix
-Val Fenga
-Faninpass
-Oberbauen/Scheidegg
-Sägel/Lauerzersee
-Maschwander Allmend
-
-UR
-Göschenen
+217 Alp Flix
 GR
 Sur
+226 Val Fenga
 GR
 Ramosch, Sent
+227 Faninpass
 GR
 Fideris, Jenaz, Peist
-NW, UR Emmetten, Seelisberg
+232 Oberbauen/Scheidegg NW, UR Emmetten, Seelisberg
+235 Sägel/Lauerzersee
 SZ
 Arth, Lauerz, Steinen
+251 Maschwander
 ZG, ZH Cham, Hünenberg,
+Allmend
 Maschwanden, Obfelden
+260 Piano di Magadino
 TI
 Cadenazzo, Cugnasco,
 Giubiasco, Gordola, Gudo,
 Locarno, Magadino,
 S. Antonino, Sementina
+263 Val da Sett
 GR
 Bivio
+265 Tamangur
 GR
 Scuol, Valchava
+268 Grimsel
 BE
 Guttannen
+275 Petersinsel
 BE
 Erlach, Twann
+280 Aare/Giessen
 BE
-Allmendingen, Belp, Muri
-bei Bern, Rubigen
+Allmendingen, Belp,
+Muri bei Bern, Rubigen
+289 Les Grangettes
 VD
 Noville
-VD
+296 Le Marais des Monod VD
 Apples, Ballens, Mollens,
 Montricher, Pampigny
+302 Val de Réchy
 VS
 Nax
+315 Maighels
 GR
 Tujetsch
+319 Riet/Tamons
 SG
 Mels
+320 Tratza-Pany
 GR
 Luzein
+322 Albrun
 VS
 Binn
+324 Vorder Höhi
 SG
 Alt St. Johann, Amden
+325 Alpe di Chièra
 TI
 Osco, Quinto
+326 Monti di Medeglia
 TI
 Isone, Medeglia,
 Robasacco
+336 Amsoldingen
 BE
 Amsoldingen, Höfen,
 Thierachern, Uebeschi
+339 Albrist
 BE
 St. Stephan
+347 Alpe Zaria
 TI
 Fusio
+351 Frauenwinkel
 SZ
 Freienbach
+357 Urnerboden
 UR, GL Linthal, Spiringen
+359 Plaun Segnas Sut
 GR
 Flims
+364 Alp da Stierva
 GR
 Mon, Salouf, Stierva
+365 Alp Anarosa
 GR
 Casti-Wergenstein
+368 Buffalora
 GR
 Tschierv
-GR
+369 Plan da San Franzesch GR
 Poschiavo
+370 Hilferenpass
 LU
 Escholzmatt, Flühli,
 Marbach
+378 Neeracher Ried
+ZH
+Dielsdorf, Hochfelden,
+Höri, Neerach, Niederglatt,
+Niederhasli, Stadel,
+Steinmaur
 
-260 Piano di Magadino
+Inscription
 
-263
-265
-268
-275
-280
+Révisions
 
-Val da Sett
-Tamangur
-Grimsel
-Petersinsel
-Aare/Giessen
-
-289 Les Grangettes
-296 Le Marais des Monod
-302
-315
-319
-320
-322
-324
-325
-326
-
-Val de Réchy
-Maighels
-Riet/Tamons
-Tratza-Pany
-Albrun
-Vorder Höhi
-Alpe di Chièra
-Monti di Medeglia
-
-336 Amsoldingen
-339
-347
-351
-357
-359
-364
-365
-368
-369
-370
-
-Albrist
-Alpe Zaria
-Frauenwinkel
-Urnerboden
-Plaun Segnas Sut
-Alp da Stierva
-Alp Anarosa
-Buffalora
-Plan da San Franzesch
-Hilferenpass
-
-Commune(s)
-
-Inscription Révisions
-
-1996
 1996
 1996
 1996
@@ -815,20 +717,23 @@ Inscription Révisions
 1996
 1996
 
-2004
-
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
+2007/
 
 2004
 
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
+2004
+
+1996
 1996
 1996
 1996
@@ -844,23 +749,13 @@ Inscription Révisions
 
 451.35
 
-No
-
-Localité
-
-378 Neeracher Ried
+N° Localité
 
 385 Lützelsee
-387
-390
-391
-414
-
-Gräppelen
-Bachsee
-Grosse Scheidegg
-Durannapass
-
+387 Gräppelen
+390 Bachsee
+391 Grosse Scheidegg
+414 Durannapass
 416 Grande Cariçaie
 
 419 Steingletscher
@@ -878,13 +773,11 @@ ZH
 
 Commune(s)
 
-Inscription Révisions
+Inscription
 
-Dielsdorf, Hochfelden,
-Höri, Neerach, Niederglatt, Niederhasli, Stadel,
-Steinmaur
-ZH
-Bubikon, Gossau, Grüningen, Hombrechtikon, Stäfa
+Bubikon, Gossau,
+Grüningen, Hombrechtikon,
+Stäfa
 SG
 Alt St. Johann
 BE
@@ -894,12 +787,12 @@ Grindelwald
 GR
 Conters im Prättigau,
 Langwies
-VD, FR, Autavaux, Chabrey,
-BE, NE Champmartin, CheseauxNoréaz, Chevroux,
-Cheyres, Châbles, Cudrefin, Delley, Estavayer-leLac, Font, Forel,
-Gampelen, Gletterens,
-Haut-Vully, Ins, MarinEpagnier, Portalban,
-Yverdon-les-Bains,
+VD, FR, Chabrey, Cheseaux-Noréaz,
+BE, NE Chevroux, Cheyres,
+Châbles, Cudrefin, DelleyPortalban, Estavayer-leLac, Font, Gampelen,
+Gletterens, Haut-Vully,
+Anet, Marin-Epagnier,
+Vernay, Yverdon-les-Bains,
 Yvonand
 BE
 Gadmen
@@ -907,7 +800,7 @@ AI, SG Altstätten, Oberriet, Rüte
 GR
 Poschiavo
 
-1996
+Révisions
 
 1996
 1996
@@ -916,11 +809,12 @@ Poschiavo
 1996
 1996
 
-2001
+1996
+1996
+1996
 
-1996
-1996
-1996
+2001/
+2007
 
 2004
 
@@ -928,18 +822,17 @@ Poschiavo
 
 Ordonnance sur les sites marécageux
 
-Annexe 211
+Annexe 212
 (art. 2 et 4)
 
 Description des sites marécageux d’une beauté particulière
 et d’importance nationale
 
-11
+12
 
-Non publiées au RO, cette annexe et ses modifications ne figurent pas dans le
-présent recueil. Conformément à l’art. 2 al. 2, elle peut être consultée en tout temps à la
-Chancellerie fédérale, à l’Office fédéral de l’environnement, des forêts et du paysage et
-auprès des cantons (voir RO 2001 1894, 2004 1833).
+Non publié au RO, le texte de cette annexe et de ses modifications ne figure pas dans le
+présent recueil (voir RO 2001 1894, 2004 1833, 2007 2655). Conformément à l’art. 2,
+al. 2, il peut être consulté à l’Office fédéral de l’environnement et auprès des cantons.
 
 9
 
@@ -947,9 +840,9 @@ auprès des cantons (voir RO 2001 1894, 2004 1833).
 
 Protection de la nature et du paysage
 
-Annexe 312
+Annexe 313
 
-12
+13
 
 10
 
