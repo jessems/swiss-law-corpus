@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/29457/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/29459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -70,9 +70,11 @@ c) le Service des affaires militaires et de la protection de la population
 d) le Service de la population et des migrants (SPoMi) ;
 e) le Service de la police du commerce (SPoCo) ;
 f) le Service de la justice (SJ) ;
-g) le Service de l’application des sanctions pénales (SASP) ;
-gbis) le Service de probation (SProb) ;
-h) le Service des prisons (SPri) ;
+g) le Service de l’application des sanctions pénales et des prisons
+(SASPP) ;
+bis
+g ) le Service de probation (SProb) ;
+h) …
 i) le Service de la surveillance des fondations et de la prévoyance
 professionnelle (SSFP) ;
 j) le Service de législation (SLeg).
@@ -88,13 +90,13 @@ Direction des institutions, de l’agriculture et des forêts (DIAF)
 1 La Direction des institutions, de l’agriculture et des forêts comprend les
 unités administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DIAF) ;
-b) le Service de l’état civil et des naturalisations (SECiN) ;
 2
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+b) le Service de l’état civil et des naturalisations (SECiN) ;
 c) le Service des communes (SCom) ;
 d) le Service de l’agriculture (SAgri) ;
 e) …
@@ -127,13 +129,13 @@ Direction de la santé et des affaires sociales (DSAS)
 administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DSAS) ;
 b) le Service de la santé publique (SSP) ;
-c) le Service du médecin cantonal (SMC) ;
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+c) le Service du médecin cantonal (SMC) ;
 d) le Service dentaire scolaire (SDS) ;
 e) le Service psycho-social (SPsy) ;
 f) le Service de pédopsychiatrie (SPP) ;
@@ -163,32 +165,25 @@ RFBr, RFVe).
 2 Lui sont rattachées administrativement les unités suivantes :
 a) l’Inspection des finances (IF) ;
 b) la Caisse de prévoyance du personnel de l’Etat (CPPEF).
+
+4
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
 Art. 7
 
 Direction de l’aménagement, de l’environnement
 et des constructions (DAEC)
 La Direction de l’aménagement, de l’environnement et des constructions
 comprend les unités administratives subordonnées suivantes :
-4
-
-Unités administratives des Directions et de la Chancellerie – O
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-122.0.13
-
-le Secrétariat général (SG-DAEC) ;
-le Service des constructions et de l’aménagement (SeCA) ;
-le Service de l’environnement (SEn) ;
-le Service des ponts et chaussées (SPC) ;
-le Service des autoroutes (SAR) ;
-le Service des bâtiments (SBat).
-
+a) le Secrétariat général (SG-DAEC) ;
+b) le Service des constructions et de l’aménagement (SeCA) ;
+c) le Service de l’environnement (SEn) ;
+d) le Service des ponts et chaussées (SPC) ;
+e) le Service des autoroutes (SAR) ;
+f) le Service des bâtiments (SBat).
 Art. 8
 Chancellerie d’Etat (CHA)
 La Chancellerie d’Etat comprend les unités administratives subordonnées
