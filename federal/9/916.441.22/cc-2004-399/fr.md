@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/399"
 title: "Ordonnance du 23 juin 2004 concernant l'élimination des sous-produits animaux (OESPA)"
 short: "OESPA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20070101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’élimination des sous-produits animaux
 (OESPA)
-du 23 juin 2004 (Etat le 12 décembre 2006)
+du 23 juin 2004 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 1, 10a, 22 et 53 de la loi du 1er juillet 1966 sur les
@@ -226,7 +226,7 @@ les carcasses ou les parties de carcasses autres que celles des catégories 1 et
 2 et que le contrôle des viandes a déclaré:
 
 RS 916.401
-[RO 2001 17. RO 2005 6043 art. 85 ch. 1]. Voir actuellement l'O du DFI du 23 nov. 2005
+[RO 2001 17. RO 2005 6043 art. 85 ch. 1]. Voir actuellement l’O du DFI du 23 nov. 2005
 sur les denrées alimentaires d’origine animale (RS 817.022.108).
 RS 817.021.23
 
@@ -303,16 +303,18 @@ Art. 9
 Autorisation
 
 1 Quiconque élimine des sous-produits animaux doit être titulaire d’une autorisation.
-2 Une autorisation n’est pas requise pour:
 
-a.
 4
-
-l’élimination des déchets du métabolisme;
 
 Elimination des sous-produits animaux
 
 916.441.22
+
+2 Une autorisation n’est pas requise pour:
+
+a.
+
+l’élimination des déchets du métabolisme;
 
 b.
 
@@ -366,9 +368,6 @@ animaux.
 
 vent pouvoir être consultées à tout moment par les organes de contrôle fédéraux et
 cantonaux compétents.
-5 Les exigences applicables à l’identification et aux fiches d’accompagnement sont
-
-fixées à l’annexe 1.
 
 9
 
@@ -378,9 +377,13 @@ Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueu
 5
 
 916.441.22
-Art. 12
 
 Agriculture
+
+5 Les exigences applicables à l’identification et aux fiches d’accompagnement sont
+
+fixées à l’annexe 1.
+Art. 12
 
 Transformation des sous-produits animaux
 
@@ -441,24 +444,24 @@ d’animaux qui pourraient être contaminés par des substances radioactives.
 
 que spécifié au sens des art. 179d et 180c de l’ordonnance du 27 juin 1995 sur les
 épizooties12 peuvent être utilisés à des fins de diagnostic, d’enseignement et de
-recherche ou pour la fabrication de trophées. Les sous-produits animaux de catégorie 1 qui contiennent du matériel à risque au sens précité ne peuvent être utilisés à
-ces fins qu’avec une autorisation de l’office fédéral.
 10
 11
 12
 
 6
 
-[RO 2001 17. RO 2005 6043 art. 85 ch. 1]. Voir actuellement l'O du DFI du 23 nov. 2005
+[RO 2001 17. RO 2005 6043 art. 85 ch. 1]. Voir actuellement l’O du DFI du 23 nov. 2005
 sur les denrées alimentaires d’origine animale (RS 817.022.108).
 RS 817.021.23
 RS 916.401
 
 Elimination des sous-produits animaux
 
-Art. 14
-
 916.441.22
+
+recherche ou pour la fabrication de trophées. Les sous-produits animaux de catégorie 1 qui contiennent du matériel à risque au sens précité ne peuvent être utilisés à
+ces fins qu’avec une autorisation de l’office fédéral.
+Art. 14
 
 Elimination des sous-produits animaux de catégorie 2
 
@@ -521,6 +524,12 @@ b.
 
 les cadavres d’animaux mêlés à des corps étrangers et qui, de ce fait, ne peuvent être éliminés dans une usine ou une installation;
 
+7
+
+916.441.22
+
+Agriculture
+
 c.
 
 les cadavres d’animaux morts ou tués en raison d’une épizootie ou d’une
@@ -530,11 +539,6 @@ d.
 
 des animaux isolés de petite taille, d’un poids maximal de dix kilogrammes,
 sur terrain privé;
-7
-
-916.441.22
-
-Agriculture
 
 e.
 
@@ -608,11 +612,6 @@ g.
 
 la farine d’os dégraissés;
 
-h.
-
-la graisse extraite de parties de la carcasse qui présentent des signes d’une
-maladie transmissible à l’homme ou à l’animal;
-
 Nouvelle teneur selon le ch. II 9 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements
 de déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
 RS 814.600
@@ -622,9 +621,14 @@ Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueu
 
 Elimination des sous-produits animaux
 
-i.
-
 916.441.22
+
+h.
+
+la graisse extraite de parties de la carcasse qui présentent des signes d’une
+maladie transmissible à l’homme ou à l’animal;
+
+i.
 
 les aliments pour animaux qui contiennent des composants visés aux let. a à
 h.
@@ -766,14 +770,10 @@ utilisés sans avoir été stérilisés sous pression pour la fabrication d’al
 à des animaux dont la viande n’est pas admise comme denrée alimentaire, aux
 conditions supplémentaires suivantes:
 
-a.
-
 20
 21
 
 10
-
-ils sont exclusivement transportés dans des récipients prévus à cet effet;
 
 RS 916.401
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
@@ -782,6 +782,10 @@ Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueu
 Elimination des sous-produits animaux
 
 916.441.22
+
+a.
+
+ils sont exclusivement transportés dans des récipients prévus à cet effet;
 
 b.
 
@@ -819,37 +823,42 @@ Art. 23
 
 Conditions
 
-1 Quiconque veut construire ou transformer une usine ou une installation servant à
+1 ...24
+2 Une autorisation du canton est requise pour exploiter une usine ou une installation
 
-l’élimination des sous-produits animaux doit faire approuver les plans avant le début
-des travaux.
-2 Une autorisation du canton est requise pour exploiter l’usine ou l’installation.
+servant à l’élimination de sous-produits animaux.25
 3 Les autres autorisations et procédures d’examen prévues par le droit fédéral ou
 
 cantonal sont réservées.
 4 L’art. 29 est applicable aux installations de faible capacité de transformation fabri-
 
 quées en série.
+
+22
+23
+24
+25
+
+Introduit par le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5217).
+RS 916.401
+Abrogé par le ch. II 2 de l’O du 16 mai 2007, avec effet au 1er juillet 2007
+(RO 2007 2711).
+Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2711).
+
+11
+
+916.441.22
 Art. 24
+
+Agriculture
 
 Exigences applicables aux usines ou aux installations
 
 1 Les usines ou les installations doivent être construites et équipées de telle manière
 
 que les activités «souillées» soient séparées des activités «propres» et que la contamination des sous-produits animaux transformés soit impossible.
-22
-23
-
-Introduit par le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5217).
-RS 916.401
-
-11
-
-916.441.22
-
-Agriculture
-
 2 Si les usines ou les installations sont rattachées à une exploitation détenant des
 
 animaux de rente, à un abattoir ou à une entreprise du secteur alimentaire, il doit y
@@ -862,96 +871,33 @@ son exploitation avec des usines ou installations destinées à d’autres caté
 4 Les exigences applicables aux bâtiments, à l’équipement et à l’exploitation des
 
 usines ou des installations sont fixées aux annexes 2 et 3.
-Art. 25
-
-Procédure d’approbation des plans
-
-1 La demande d’approbation des plans doit être déposée auprès de l’autorité dési-
-
-gnée par le canton.
-2 Le canton transmet à l’office fédéral les demandes pour des usines ou installations
-
-éliminant plus de 10 000 tonnes de sous-produits animaux par an, en y joignant un
-rapport et un préavis. L’office fédéral décide de l’approbation.
-3 L’autorité désignée par le canton est compétente pour l’approbation des autres
-
-demandes.
-Art. 26
-
-Documents accompagnant la demande d’approbation des plans
-
-La demande d’approbation des plans doit comprendre les indications et documents
-suivants:
-a.
-
-le plan de situation à l’échelle 1:50 000;
-
-b.
-
-les plans à l’échelle 1:100 de l’ensemble de l’enceinte et de chaque étage,
-avec l’indication des équipements prévus et de l’affectation des locaux;
-
-c.
-
-les coupes;
-
-d.
-
-les façades;
-
-e.
-
-les plans selon la let. b (en réduction sur format A4 ou A3), avec un schéma
-des mouvements du personnel, des véhicules, des sous-produits animaux;
-
-f.
-
-un descriptif du bâtiment;
-
-g.
-
-un descriptif des équipements techniques et des capacités de l’entreprise sur
-le plan technique et sur le plan de la gestion.
-
-Art. 27
-
-Approbation des plans
-
-1 L’autorité compétente approuve les plans si les exigences auxquelles doivent satis-
-
-faire les usines ou les installations selon la présente ordonnance et la législation
-fédérale en général, notamment la législation sur la protection de l’environnement,
-sont remplies.
-
-12
-
-Elimination des sous-produits animaux
-
-916.441.22
-
-2 Elle fixe dans la décision d’approbation des plans la fonction de l’usine ou de
-
-l’installation, la catégorie de sous-produits animaux admise, les capacités maximales
-autorisées sur le plan de la gestion et les conditions et charges à respecter.
-3 Elle notifie la décision d’approbation des plans:
-
-a.
-
-au requérant, et
-
-b.
-
-à l’autorité cantonale, si l’office fédéral est compétent pour l’approbation
-des plans.
-
+Art. 25 à 2726
 Art. 28
 
 Autorisation d’exploiter
 
-1 L’autorité cantonale délivre l’autorisation d’exploiter si l’usine ou l’installation a
+1 L’autorité cantonale délivre l’autorisation d’exploiter si l’usine ou l’installation
 
-été construite conformément à l’approbation des plans. Elle délivre un numéro de
-contrôle à l’usine ou à l’installation.
+remplit les exigences de la présente ordonnance et des autres dispositions du droit
+fédéral, notamment celles de la législation sur la protection de l’environnement.27
+1bis Elle fixe dans l’autorisation d’exploiter:
+
+a.
+
+le but de l’usine ou de l’installation;
+
+b.
+
+la catégorie de sous-produits animaux dont l’élimination est admise;
+
+c.
+
+la capacité d’exploitation maximale admise; et
+
+d.
+
+les conditions et les charges.28
+
 2 L’autorisation
 
 d’exploiter est valable dix ans au plus. Elle est renouvelée sur
@@ -966,12 +912,29 @@ gement d’exploitant.
 animaux éliminés au cours de l’année, répartie par catégories, groupes de produits,
 fournisseurs et destinataires, soit communiquée à l’autorité cantonale au plus tard le
 31 janvier de l’année suivante.
+
+26
+27
+28
+
+12
+
+Abrogés par le ch. II 2 de l’O du 16 mai 2007, avec effet au 1er juillet 2007
+(RO 2007 2711).
+Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2711).
+Introduit par le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le 1er juillet 2007
+(RO 2007 2711).
+
+Elimination des sous-produits animaux
+
+916.441.22
+
 5 Elle peut être retirée si:
 
 a.
 
-des transformations importantes ont été entreprises sans que les plans n’aient
-été approuvés;
+...29
 
 b.
 
@@ -1000,17 +963,7 @@ fédéral avec les documents requis.
 3 L’office fédéral délivre l’autorisation si les mesures de sécurité requises pour pré-
 
 venir le risque d’épizootie sont prévues dans l’installation et publie l’autorisation
-dans le «Bulletin de l’Office vétérinaire fédéral»24.
-24
-
-Diffusion: Office vétérinaire fédéral, 3003 Berne.
-
-13
-
-916.441.22
-
-Agriculture
-
+dans le «Bulletin de l’Office vétérinaire fédéral»30.
 4 L’exploitation de l’installation est soumise à une autorisation du canton.
 5 Les autorisations ou procédures de contrôle prévues par ailleurs par le droit fédéral
 
@@ -1036,6 +989,10 @@ Mesures ordonnées par le vétérinaire cantonal
 1 Lorsqu’une épizootie est constatée, le vétérinaire cantonal décide comment les
 
 sous-produits animaux doivent être éliminés, en particulier:
+
+29
+30
+
 a.
 
 dans quelles usines ou installations les cadavres d’animaux doivent être éliminés, si plusieurs usines ou installations entrent en ligne de compte;
@@ -1043,6 +1000,16 @@ dans quelles usines ou installations les cadavres d’animaux doivent être éli
 b.
 
 quelles mesures de précaution particulières doivent être prises.
+
+Abrogée par le ch. II 2 de l’O du 16 mai 2007, avec effet au 1er juillet 2007
+(RO 2007 2711).
+Diffusion: Office vétérinaire fédéral, 3003 Berne.
+
+13
+
+916.441.22
+
+Agriculture
 
 2 Si, en raison de la propagation massive d’une épizootie ou en raison d’autres cir-
 
@@ -1056,9 +1023,6 @@ Art. 32
 Mesures ordonnées par l’office fédéral
 
 Lorsqu’une épizootie hautement contagieuse est constatée, l’office fédéral peut:
-
-14
-
 a.
 
 ordonner que tous les sous-produits animaux soient éliminés dans la région
@@ -1073,11 +1037,7 @@ sous-produits animaux à modifier ses activités ou à les coordonner avec
 d’autres entreprises de telle sorte que la capacité d’élimination totale soit
 disponible. Les cantons indemnisent l’entreprise pour les frais supplémentaires ou les manques à gagner éventuels.
 
-Elimination des sous-produits animaux
-
 Art. 33
-
-916.441.22
 
 Autocontrôle
 
@@ -1104,14 +1064,25 @@ Contrôles officiels
 
 1 Les cantons surveillent l’élimination des sous-produits animaux. Ils contrôlent au
 
-moins une fois par année les usines ou les installations construites selon des plans
-approuvés.
+moins une fois par an les usines ou les installations.31
+
+31
+
+14
+
+Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2711).
+
+Elimination des sous-produits animaux
+
+916.441.22
+
 2 L’office fédéral édicte des dispositions d’exécution de caractère technique sur la
 
 surveillance du traitement thermique des sous-produits animaux.
 3 Le contrôle de la production et de la mise en circulation des aliments pour animaux
 
-est régi par l’ordonnance du 26 mai 1999 sur les aliments pour animaux25.
+est régi par l’ordonnance du 26 mai 1999 sur les aliments pour animaux32.
 
 Section 7
 
@@ -1136,16 +1107,7 @@ garantie.
 4 Tout autre détenteur de sous-produits animaux doit livrer ceux-ci au centre de col-
 
 lecte désigné par le canton s’il n’est pas en mesure d’assumer lui-même leur élimination.
-25
-
-RS 916.307
-
-15
-
-916.441.22
 Art. 36
-
-Agriculture
 
 Elimination par le canton
 
@@ -1161,6 +1123,9 @@ Art. 37
 Infrastructure cantonale
 
 Le canton veille:
+
+32
+
 a.
 
 à ce qu’une infrastructure appropriée pour la collecte et l’entreposage des
@@ -1171,7 +1136,14 @@ b.
 à ce que des emplacements appropriés pour l’enfouissement éventuel de
 cadavres d’animaux soient prévus.
 
+RS 916.307
+
+15
+
+916.441.22
 Art. 38
+
+Agriculture
 
 Infrastructure nécessaire au transport
 
@@ -1191,10 +1163,9 @@ restreindrait ou en interdirait l’importation. Les conventions internationales
 2 Une garantie de prise en charge, établie par écrit, doit apporter la preuve que les
 
 sous-produits animaux pourraient être éliminés en Suisse en cas de restrictions
-d’importation. L’usine ou l’installation ne peut établir une garantie de prise en
-charge que dans la mesure où et tant qu’elle a des réserves de capacités. Ces réserves
-équivalent à la différence entre les capacités fixées dans l’approbation des plans et la
-quantité annuelle totale effectivement éliminée.
+d’importation. L’usine ou l’installation ne peut établir de garantie de prise en charge
+que dans la mesure où et tant qu’elle a des réserves de capacités. Ces réserves équivalent à la différence entre les capacités fixées dans l’autorisation d’exploiter et la
+quantité annuelle totale effectivement éliminée.33
 3 La garantie de prise en charge n’est pas exigée pour les peaux ou fourrures pouvant
 
 être entreposées, ni pour les sous-produits animaux soumis à une stérilisation sous
@@ -1202,19 +1173,8 @@ pression.
 4 Pour le reste, l’exportation de sous-produits animaux est régie par l’art. 77 de
 
 l’ordonnance du 20 avril 1988 concernant l’importation, le transit et l’exportation
-d’animaux et de produits animaux26.
-
-26
-
-16
-
-RS 916.443.11
-
-Elimination des sous-produits animaux
-
+d’animaux et de produits animaux34.
 Art. 40
-
-916.441.22
 
 Frais
 
@@ -1228,7 +1188,24 @@ l’intérêt général ou qu’il en résulterait des dépenses administratives
 4 Les cantons règlent la participation financière des communes à l’élimination.
 5 Les réglementations cantonales dérogatoires sont réservées.
 
+33
+34
+
+16
+
+Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2711).
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
+3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
+2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
+2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60.
+RO 2007 1847 art. 50]. Voir actuellement l’O du 18 avril 2007 (RS 916.443.10).
+
+Elimination des sous-produits animaux
+
 Art. 41
+
+916.441.22
 
 Indemnisation des entreprises d’élimination par les cantons
 
@@ -1270,33 +1247,41 @@ Art. 42
 Exécution
 
 Les cantons exécutent la présente ordonnance.
-
-17
-
-916.441.22
 Art. 43
-
-Agriculture
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 3 février 1993 concernant l’élimination des déchets animaux27
+1 L’ordonnance du 3 février 1993 concernant l’élimination des déchets animaux35
 
 est abrogée.
 2 Les ordonnances ci-après sont modifiées comme suit:
 
-1. Ordonnance du 1er mars 1995 sur l’hygiène des viandes28:
+1. Ordonnance du 1er mars 1995 sur l’hygiène des viandes36:
 Aux art. 9, 30, 33, 38, 40 et dans les annexes 1.2, ch. 2, et 1.3, le terme
 «déchets animaux» est remplacé par le terme «sous-produits animaux».
 Art. 4, al. 6, let. b
 ...
+35
+36
+
+[RO 1993 920, 1996 1215 ch. II, 1998 1575 annexe ch. 2, 1999 1523 annexe ch. 2,
+2001 259 ch. II 1337 annexe ch. 4, 2002 4325 art. 5]
+[RO 1995 1666, 1998 1575 annexe ch. 1, 1999 1523 annexe ch. 1, 2003 4955 art. 5,
+2004 4057 annexe 3 ch. 2. RO 2005 5493 annexe ch. I].
+
+17
+
+916.441.22
+
+Agriculture
+
 Art. 24, al. 1
 ...
 Annexe 1.1, ch. 9 et 10
 ...
 Disposition transitoire de la modification du 23 juin 2004
 ...
-2. Ordonnance du 10 décembre 1990 sur le traitement des déchets29:
+2. Ordonnance du 10 décembre 1990 sur le traitement des déchets37:
 Art. 16, al. 2
 ...
 Art. 30
@@ -1309,29 +1294,7 @@ Dispositions transitoires
 
 1 Les aliments liquides qui contiennent des protéines animales de porcs peuvent être
 
-affouragés à des porcs jusqu’au 31 décembre 2007 (art. 18, al. 1 et 20, al. 1,
-let. b).30
-
-27
-28
-29
-30
-
-18
-
-[RO 1993 920, 1996 1215 ch. II, 1998 1575 annexe ch. 2, 1999 1523 annexe ch. 2,
-2001 259 ch. II 1337 annexe ch. 4, 2002 4325 art. 5]
-[RO 1995 1666, 1998 1575 annexe ch. 1, 1999 1523 annexe ch. 1, 2003 4955 art. 5,
-2004 4057 annexe 3 ch. 2. RO 2005 5493 annexe ch. I].
-RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5217).
-
-Elimination des sous-produits animaux
-
-916.441.22
-
+affouragés à des porcs jusqu’au 31 décembre 2007 (art. 18, al. 1 et 20, al. 1, let. b).38
 2 De nouvelles autorisations d’exploiter doivent être délivrées aux usines ou aux
 
 installations existantes d’ici au 31 décembre 2004; elles doivent être assorties d’une
@@ -1349,13 +1312,20 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2004.
 
-19
+37
+38
+
+18
+
+RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5217).
+
+Elimination des sous-produits animaux
 
 916.441.22
-
-Agriculture
-
-Annexe 131
+Annexe 139
 (art. 10, 11 et 21)
 
 Exigences applicables à la collecte, à l’entreposage
@@ -1406,16 +1376,16 @@ d’un type particulier de sous-produits animaux transformés.
 Les conteneurs pour sous-produits animaux ne doivent pas être utilisés pour
 des carcasses et des abats destinés à être utilisés comme denrées alimentaires.
 
-31
-
-20
+39
 
 Mise à jour selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5217).
 
-Elimination des sous-produits animaux
+19
 
 916.441.22
+
+Agriculture
 
 25
 
@@ -1430,7 +1400,8 @@ transport.
 
 3
 
-Fiches d’accompagnement et décisions du contrôle des viandes
+Fiches d’accompagnement et décisions du contrôle
+des viandes
 
 31
 
@@ -1464,14 +1435,14 @@ d. le poids des matières;
 e. l’utilisation visée;
 f. le nom, l’adresse et le numéro du destinataire.
 
-21
+20
 
-916.441.22
-
-Agriculture
+Elimination des sous-produits animaux
 
 4
 41
+
+916.441.22
 
 Centres de collecte
 Conception du site
@@ -1527,11 +1498,12 @@ d’oiseaux et de rongeurs et pour lutter contre les insectes.
 Les centres de collecte doivent être dotés d’un dispositif d’évacuation des
 eaux résiduaires satisfaisant aux exigences en matière d’hygiène.
 
-22
-
-Elimination des sous-produits animaux
+21
 
 916.441.22
+
+Agriculture
+
 Annexe 2
 (art. 24)
 
@@ -1591,13 +1563,13 @@ catégorie 1 ou 2 doivent prévoir un processus de prétraitement permettant de
 retenir et de collecter les matières animales comme première étape du traitement des eaux résiduaires. Les dispositifs de prétraitement sont constitués
 de systèmes garantissant que les particules de tissus organiques qui parviennent dans les eaux résiduaires ont une taille qui n’excède pas 1 mm (= longueur des côtés).
 
-23
+22
 
-916.441.22
-
-Agriculture
+Elimination des sous-produits animaux
 
 13
+
+916.441.22
 
 Nettoyage et désinfection
 
@@ -1633,8 +1605,9 @@ d’agents pathogènes.
 
 Exigences spécifiques
 Exigences applicables aux usines ou aux installations où
-sont entreposés, valorisés ou incinérés des cadavres d’animaux
-contaminés ou des sous-produits animaux contaminés
+sont entreposés, valorisés ou incinérés des cadavres
+d’animaux contaminés ou des sous-produits
+animaux contaminés
 
 211
 
@@ -1660,34 +1633,35 @@ d’incinération
 
 Les sous-produits animaux doivent être incinérés de telle manière que les
 résidus puissent être éliminés conformément à l’ordonnance du 10 décembre
-1990 sur le traitement des déchets32.
-
-32
-
-24
-
-RS 814.600
-
-Elimination des sous-produits animaux
-
-916.441.22
+1990 sur le traitement des déchets40.
 
 222
 
 Les usines ou les installations doivent être construites, aménagées et exploitées de telle manière qu’il n’y ait pas de dissémination d’agents pathogènes;
 d’une manière générale, les art. 38 à 42 de l’ordonnance du 10 décembre
-1990 sur le traitement des déchets et l’ordonnance du 16 décembre 1985 sur
-la protection de l’air33 sont applicables.
+
+40
+
+RS 814.600
 
 23
 
-Exigences applicables aux usines ou aux installations de
-production de biogaz et de compostage
+916.441.22
+
+Agriculture
+
+1990 sur le traitement des déchets et l’ordonnance du 16 décembre 1985 sur
+la protection de l’air41 sont applicables.
+
+23
+
+Exigences applicables aux usines ou aux installations
+de production de biogaz et de compostage
 
 231
 
 Les art. 43 à 45 de l’ordonnance du 10 décembre 1990 sur le traitement des
-déchets et l’annexe 4.5 de l’ordonnance du 9 juin 1986 sur les substances34
+déchets et l’annexe 4.5 de l’ordonnance du 9 juin 1986 sur les substances42
 sont applicables. Les directives et les recommandations concernant les
 engrais à base de déchets, émises par les stations de recherches agroscope
 correspondantes, sont également applicables.
@@ -1705,8 +1679,10 @@ mesures au niveau du bâtiment ou de l’exploitation.
 L’office fédéral peut exiger des capacités et quantités minimales auxquelles
 les usines ou les installations doivent se conformer.
 
-33
-34
+41
+42
+
+24
 
 RS 814.318.142.1
 [RO 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2106, 1992 1749, 1994 678,
@@ -1715,13 +1691,10 @@ annexe 5 ch. 3, 1999 39 1362 2045 annexe 2 ch. 3, 2000 ch. II 9 1949 art. 22 al.
 2001 522 annexe ch. 2 1758 3294 ch. II 6, 2003 940 1345 5421 ch. II 2,
 2004 3209 4037 ch I 7. RO 2005 2695 ch. I 1]
 
-25
+Elimination des sous-produits animaux
 
 916.441.22
-
-Agriculture
-
-Annexe 335
+Annexe 343
 (art. 24)
 
 Exigences applicables à l’exploitation des usines ou des
@@ -1784,16 +1757,16 @@ recontamination.
 Les eaux résiduaires provenant du secteur «souillé» des usines ou des installations qui éliminent des sous-produits animaux de catégorie 1 ou 2 doivent
 subir un processus de prétraitement conformément à l’annexe 2, ch. 124
 
-35
-
-26
+43
 
 Mise à jour selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5217).
 
-Elimination des sous-produits animaux
+25
 
 916.441.22
+
+Agriculture
 
 avant leur évacuation de l’usine ou de l’installation. Tout broyage ou macération pouvant faciliter le passage de matières animales au-delà du stade du
 prétraitement est exclu. Les particules solides retenues, considérées comme
@@ -1802,8 +1775,8 @@ conformément aux exigences de la présente ordonnance.
 
 2
 
-Exigences particulières applicables à l’exploitation des usines ou
-des installations d’incinération
+Exigences particulières applicables à l’exploitation
+des usines ou des installations d’incinération
 
 21
 
@@ -1821,8 +1794,9 @@ moyen de mesures parallèles par les méthodes de référence.
 
 3
 
-Exigences particulières applicables à l’exploitation des usines ou
-des installations de production de biogaz et de compostage
+Exigences particulières applicables à l’exploitation
+des usines ou des installations de production de biogaz et
+de compostage
 
 31
 
@@ -1845,13 +1819,13 @@ fourrures, sabots, cornes, soies, plumes et poils classés en catégorie 3. Il f
 prévenir une contamination du produit fini par des mesures au niveau des
 bâtiments ou de l’exploitation.
 
-27
+26
 
 916.441.22
 
-Agriculture
+Elimination des sous-produits animaux
 
-Annexe 436
+Annexe 444
 (art. 12 à 15, 18a, 20 et 21, al. 1 et 1bis)
 
 Méthodes de transformation des sous-produits animaux
@@ -1895,9 +1869,10 @@ b. dans un système continu à 140 °C à 2 bars pendant 8 minutes.
 31
 
 Méthodes de transformation visant à obtenir des produits
-techniques ou des aliments pour animaux dérivés de matières
-de catégorie 3
-Graisses destinées à être utilisées comme aliments pour animaux
+techniques ou des aliments pour animaux dérivés de
+matières de catégorie 3
+Graisses destinées à être utilisées comme aliments
+pour animaux
 
 311
 
@@ -1909,16 +1884,16 @@ Les graisses fondues issues de ruminants doivent être purifiées de manière à
 ce que les niveaux maximaux des quantités totales d’impuretés non solubles
 n’excèdent pas 0,15 % du poids.
 
-36
-
-28
+44
 
 Mise à jour selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5217).
 
-Elimination des sous-produits animaux
+27
 
 916.441.22
+
+Agriculture
 
 313
 
@@ -1927,8 +1902,8 @@ La graisse d’animaux autres que des mammifères doit faire l’objet d’un tr
 32
 
 Aliments pour animaux et articles à mâcher destinés
-à des animaux dont la viande n’est pas admise comme denrée
-alimentaire
+à des animaux dont la viande n’est pas admise comme
+denrée alimentaire
 
 321
 
@@ -1956,8 +1931,8 @@ heure ou s’ils sont destinés à la fabrication de protéines hydrolysées.
 
 34
 
-Valorisation dans les usines ou les installations de production
-de biogaz et de compostage
+Valorisation dans les usines ou les installations de
+production de biogaz et de compostage
 Les matières de catégorie 3 doivent être soumises avant ou pendant leur
 valorisation dans une installation de fermentation ou de compostage à une
 stérilisation sous pression conformément au ch. 12. Cela ne concerne pas les
@@ -1968,13 +1943,13 @@ n’excédant pas 12 mm. Pour les plumes, un chaulage avec de la chaux
 transformation peuvent être autorisées si un effet comparable sur l’hygiène
 est établi.
 
-29
+28
 
-916.441.22
+Elimination des sous-produits animaux
 
 35
 
-Agriculture
+916.441.22
 
 Gélatine
 La gélatine doit être produite selon un procédé garantissant que les matières
@@ -2026,13 +2001,13 @@ de 30 °C à 65 °C.
 Le phosphate dicalcique dérivé d’os dégraissés doit provenir d’os déclarés
 propres à la consommation par le contrôle des viandes.
 
-30
-
-Elimination des sous-produits animaux
-
-38
+29
 
 916.441.22
+
+Agriculture
+
+38
 
 Phosphate tricalcique
 Le phosphate tricalcique doit être produit selon un procédé garantissant:
@@ -2046,8 +2021,8 @@ lit fluidisé avec de l’air à 200 °C.
 
 39
 
-Produits au sens des art. 18, al. 2, et 18a destinés à l’utilisation
-comme aliments pour animaux
+Produits au sens des art. 18, al. 2, et 18a destinés
+à l’utilisation comme aliments pour animaux
 Ces produits doivent être fabriqués selon une méthode qui garantit le respect
 des normes microbiologiques suivantes:
 a. Clostridium perfringens: non détecté dans 1 g (échantillons prélevés
@@ -2055,6 +2030,9 @@ directement après traitement thermique);
 b. Salmonella spp.: non détecté dans 25 g: n=5, c=0, m=0, M=0 (échantillons prélevés au cours ou au terme du déstockage dans l’usine de transformation);
 c. Enterobacteriaceae: n=5, c=2, m=10, M=300 dans 1 g (échantillons
 prélevés au cours ou au terme du déstockage dans l’usine de transformation).
+
+30
+
 n
 m
 
@@ -2080,12 +2058,9 @@ nombre d’échantillons dans lesquels le nombre de bactéries peut se situer
 entre m et M, l’échantillon étant considéré comme acceptable si le nombre
 de bactéries dans les autres échantillons est égal ou inférieur à m.
 
-31
+Elimination des sous-produits animaux
 
 916.441.22
-
-Agriculture
-
 Annexe 5
 (art. 16, al. 2)
 
@@ -2124,7 +2099,7 @@ d’au moins 1,2 m.
 Si de grandes quantités de cadavres d’animaux sont enfouies, l’emplacement
 doit être choisi dans un autre secteur déterminé par le canton conformément
 à l’art. 29, al. 1, de l’ordonnance du 28 octobre 1998 sur la protection des
-eaux37. L’emplacement doit être clôturé pendant deux ans et ne pas être
+eaux45. L’emplacement doit être clôturé pendant deux ans et ne pas être
 exploité.
 
 23
@@ -2132,15 +2107,16 @@ exploité.
 Les cimetières pour animaux doivent être clôturés ou séparés d’une autre
 manière des alentours.
 
-37
-
-32
+45
 
 RS 814.201
 
-Elimination des sous-produits animaux
+31
 
 916.441.22
+
+Agriculture
+
 Annexe 6
 (art. 33, al. 4)
 
@@ -2175,10 +2151,4 @@ Toutes les personnes travaillant dans l’entreprise doivent avoir connaissance
 des instructions relatives à la sécurité de l’élimination. Le responsable
 d’entreprise fera appliquer ces instructions et en contrôlera l’application.
 
-33
-
-916.441.22
-
-34
-
-Agriculture
+32
