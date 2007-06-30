@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordonnance du DFI du 23 novembre 2005 concernant l'hygiène lors de l'abattage d'animaux (OHyAb)"
 short: "OHyAb"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20070401-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ concernant l’hygiène lors de l’abattage d’animaux
 817.190.1
 
 (OHyAb)
-du 23 novembre 2005 (Etat le 1er avril 2007)
+du 23 novembre 2005 (Etat le 1er juillet 2007)
 
 Le Département fédéral de l’économie,
 vu les art. 4, al. 4, 6, al. 5, 17, al. 5, 27, al. 4, 30, al. 2, 34, al. 1, 39, al. 3 et 41 de
 l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle
 des viandes1,
+vu l’art. 303 de l’ordonnance du 27 juin 1995 sur les épizooties2,3
 arrête:
 
 Section 1
@@ -33,11 +34,7 @@ Art. 1
 Exigences applicables aux abattoirs
 
 Les abattoirs doivent satisfaire aux exigences fixées à l’annexe 1.
-Art. 2
-
-Documents accompagnant la demande d’approbation des plans
-
-Les demandes d’approbation des plans doivent être déposées auprès du service désigné par le canton en fournissant les données et les documents visés à l’annexe 2.
+Art. 24
 
 Section 2
 
@@ -56,6 +53,14 @@ Le contrôle des animaux avant l’abattage est réglementé à l’annexe 4.
 RO 2005 6591
 1
 RS 817.190
+2
+RS 916.401
+3
+Nouvelle teneur selon l’art. 6 ch. 2 de l’O du DFE du 16 mai 2007 sur les contrôles OITE,
+en vigueur depuis le 1er juillet 2007 (RS 916.443.106).
+4
+Abrogé par le ch. II 3 de l’O du 16 mai 2007, avec effet au 1er juillet 2007
+(RO 2007 2711).
 
 1
 
@@ -77,7 +82,7 @@ carcasses et les parties de la carcasse à contrôler conformément à l’annex
 2 Les organes doivent être présentés avec les ganglions lymphatiques correspondants
 
 lorsque ceux-ci sont soumis au contrôle.
-3 Pour des spécialités gastronomiques, le vétérinaire officiel2 peut autoriser de cas en
+3 Pour des spécialités gastronomiques, le vétérinaire officiel5 peut autoriser de cas en
 
 cas des dérogations au mode de présentation.
 Art. 6
@@ -108,7 +113,7 @@ nations.
 
 parties d’un animal, tous les résultats s’écartant de l’état normal doivent être communiqués à la personne qui effectue l’évaluation finale.
 6 Pour des spécialités gastronomiques, le vétérinaire officiel peut autoriser au cas par
-cas des dérogations aux procédures de contrôle.3
+cas des dérogations aux procédures de contrôle.6
 
 Art. 7
 
@@ -118,20 +123,14 @@ Décision
 
 contestation prévus à l’annexe 7, le vétérinaire officiel décide si les carcasses et les
 abats sont propres à la consommation.
-2 Il peut:
 
-a.
+5
 
-2
-
-3
+6
 
 2
 
-ordonner que les carcasses ou les parties de carcasses impropres à la
-consommation soient dénaturées ou marquées de manière particulière;
-
-Nouvelle expression selon le ch. 3 de l'annexe 2 à l’O du 24 janv. 2007 concernant la
+Nouvelle expression selon le ch. 3 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
 formation de base, la formation qualifiante et la formation continue des personnes
 travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
 (RS 916.402). Il a été tenu compte de cette modification dans tout le présent texte.
@@ -140,9 +139,16 @@ Introduit par le ch. I de l’O du DFE du 15 nov. 2006, en vigueur depuis le 1er
 
 Hygiène lors de l’abattage d’animaux
 
-b.
-
 817.190.1
+
+2 Il peut:
+
+a.
+
+ordonner que les carcasses ou les parties de carcasses impropres à la
+consommation soient dénaturées ou marquées de manière particulière;
+
+b.
 
 assortir de charges l’utilisation de la viande provenant d’animaux accidentés
 qui ont été abattus en dehors d’un abattoir.
@@ -179,7 +185,7 @@ l’estampille et le libellé du texte sont fixés à l’annexe 9.
 4 Seules
 
 des couleurs indélébiles, bien visibles et admises par l’ordonnance du
-23 novembre 2005 sur les additifs4 peuvent être utilisées pour les estampillages de
+23 novembre 2005 sur les additifs7 peuvent être utilisées pour les estampillages de
 salubrité et pour tous les marquages non officiels.
 
 Section 5
@@ -194,17 +200,25 @@ Temps disponible pour le contrôle des viandes
 
 cadence de telle sorte que pour chaque carcasse et les parties qui lui correspondent le
 laps de temps disponible pour le contrôle des viandes soit au minimum de:
-
-4
-
 a.
+
+7
 
 pour les animaux de l’espèce bovine âgés de plus
 de six semaines:
 
 4 minutes;
 
+[RO 2005 6191. RO 2007 2977 art. 7]. Voir actuellement l'O du 22 juin 2007
+(RS 817.022.31).
+
+3
+
+817.190.1
+
 b.
+
+Denrées alimentaires et divers objets usuels
 
 pour les animaux de l’espèce bovine âgés de moins
 de six semaines:
@@ -217,21 +231,14 @@ pour les animaux des espèces ovine et caprine:
 
 1 minute;
 
-RS 817.022.31
-
-3
-
-817.190.1
-
 d.
-e.
-
-Denrées alimentaires et divers objets usuels
 
 pour les animaux de l’espèce porcine (sans prélèvement
 d’échantillons pour l’examen de recherche des trichinelles):
 
 1 minute;
+
+e.
 
 pour les animaux de l’espèce équine (sans prélèvement
 d’échantillons pour l’examen de recherche des trichinelles):
@@ -306,14 +313,18 @@ comme sous-produit animal pour l’un des motifs de contestation prévus à l’
 l’un des éléments de l’annexe 7 qui doivent être pris en considération pour décider
 de l’utilisation de la carcasse. Le résultat favorable de l’analyse microbiologique ne
 suffit pas à lui seul pour déclarer sans autres une carcasse propre à la consommation.
+
+4
+
+Hygiène lors de l’abattage d’animaux
+
 Art. 11
+
+817.190.1
 
 Formulaires
 
 Les formulaires suivants doivent être utilisés:
-
-4
-
 a.
 
 rapport officiel de prélèvement d’échantillons selon le modèle figurant à
@@ -323,10 +334,6 @@ b.
 
 contestation lors du contrôle des animaux avant l’abattage et lors du contrôle
 des viandes selon le modèle figurant à l’annexe 11;
-
-Hygiène lors de l’abattage d’animaux
-
-817.190.1
 
 c.
 
@@ -358,20 +365,20 @@ et 2, la limite d’âge des animaux de l’espèce bovine est fixée à 6 mois 
 2 Jusqu’au 31 décembre 2006, on pourra utiliser, à la place de l’estampille de salu-
 
 brité (annexe 9), l’estampille du contrôle des viandes selon le modèle figurant à
-l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes5.
+l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes8.
 Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 3 mars 1995 sur le contrôle des viandes6 est abrogée.
+L’ordonnance du 3 mars 1995 sur le contrôle des viandes9 est abrogée.
 Art. 14
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-5
-6
+8
+9
 
 [RO 1995 1703]
 [RO 1995 1703]
@@ -609,7 +616,7 @@ d’un local spécial pour les grandes quantités ou l’entreposage.
 pouvoir être fermés à clé afin d’empêcher les personnes non autorisées d’y accéder.
 Ces sous-produits doivent être réfrigérés s’ils ne sont pas évacués chaque jour. Leur
 identification est régie par l’annexe 1, ch. 12, de l’ordonnance du 23 juin 2004
-concernant l’élimination des sous-produits animaux7.
+concernant l’élimination des sous-produits animaux10.
 5 Un emplacement clos se trouvant dans l’enceinte de l’abattoir servira à entreposer
 
 les déchets du métabolisme (fumier, contenu de la panse, de l’estomac, des intestins)
@@ -656,7 +663,7 @@ suivantes:
 
 a.
 
-7
+10
 
 des rampes ou une plate-forme élévatrice permettant de décharger les animaux;
 
@@ -1040,48 +1047,12 @@ des viandes mises sous séquestre.
 Hygiène lors de l’abattage d’animaux
 
 817.190.1
-Annexe 2
-(art. 2)
+Annexe 211
 
-Documents accompagnant la demande d’approbation des plans
-La demande d’approbation des plans doit comprendre les données et documents suivants:
-a.
+11
 
-le plan de situation à l’échelle 1 : 50 000;
-
-b.
-
-les plans à l’échelle 1 : 100:
-1. de l’enceinte dans son ensemble,
-2. de chaque étage avec indication des installations prévues et de
-l’affectation des locaux,
-3. du local d’abattage, notamment de l’équipement servant à l’étourdissement, des autres postes de travail et des postes de contrôle;
-
-c.
-
-les coupes;
-
-d.
-
-les façades;
-
-e.
-
-les plans visés à la let. b (en réduction sur format A4 ou A3) avec un dessin
-des mouvements du personnel, des véhicules, des animaux, des carcasses,
-des abats et des sous-produits animaux;
-
-f.
-
-la description de l’ouvrage;
-
-g.
-
-les espèces animales auxquelles l’abattoir est destiné;
-
-h.
-
-la cadence d’abattage maximale par heure pour chaque espèce animale.
+Abrogée par le ch. II 3 de l’O du 16 mai 2007, avec effet au 1er juillet 2007
+(RO 2007 2711).
 
 15
 
@@ -1204,8 +1175,7 @@ sont à présenter séparément au contrôle des viandes;
 
 c.
 
-sont à enlever, le cas échéant, en application des dispositions de
-l’ordonnance du 3 mars 1995 sur le pesage des animaux abattus8.
+sont à enlever, le cas échéant, en application des dispositions de l’ordonnance du 3 mars 1995 sur le pesage des animaux abattus12.
 
 2.3
 
@@ -1220,7 +1190,7 @@ porcs ne sont pas dépouillés, ils doivent être épilés. Le vétérinaire off
 permettre des dérogations dans des cas particuliers pour des spécialités gastronomiques.
 3 Lors du dépouillement, la viande ne doit entrer en contact
 
-8
+12
 
 a.
 
@@ -1453,7 +1423,7 @@ réglementations du ch. 3.3.
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 49
+Annexe 413
 (art. 4)
 
 Contrôle des animaux avant l’abattage
@@ -1501,7 +1471,7 @@ animale pourraient être compromises.
 
 2 Outre le contrôle des animaux avant l’abattage, le vétérinaire officiel doit effectuer
 
-un examen clinique de tous les animaux que le personnel de l’abattoir ou l'auxiliaire
+un examen clinique de tous les animaux que le personnel de l’abattoir ou l’auxiliaire
 officiel a écartés.
 3 Les systèmes de contrôle de qualité des unités d’élevage qui se rapportent à des
 animaux clairement identifiés peuvent être pris en considération.
@@ -1511,7 +1481,7 @@ provenance et lorsque l’examen global et le contrôle de la déclaration sanit
 (annexe 13) ne font rien suspecter de particulier, aucun contrôle supplémentaire
 n’est requis.
 
-9
+13
 
 22
 
@@ -1577,7 +1547,7 @@ de l’abattoir.
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 510
+Annexe 514
 (art. 5, al. 1)
 
 Préparation de la carcasse pour le contrôle des viandes
@@ -1632,7 +1602,7 @@ les organes génitaux femelles.
 1.2.9
 1.2.10
 
-10
+14
 
 24
 
@@ -1652,9 +1622,9 @@ alimentaire;
 les organes génitaux mâles.
 
 Mise à jour selon le ch. II de l’O du DFE du 15 nov. 2006 (RO 2006 4811) et le ch. 3 de
-l'annexe 2 à l'O du 24 janv. 2007 concernant la formation de base, la formation qualifiante
-et la formation continue des personnes travaillant dans le Service vétérinaire public, en
-vigueur depuis le 1er avril 2007 (RS 916.402).
+l’annexe 2 à l’O du 24 janv. 2007 concernant la formation de base, la formation
+qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire
+public, en vigueur depuis le 1er avril 2007 (RS 916.402).
 
 Hygiène lors de l’abattage d’animaux
 
@@ -1789,8 +1759,8 @@ La carcasse doit être présentée comme suit:
 la carcasse: avec ou sans la tête, éviscérée, avec ou sans les reins dégagés
 de leur capsule et de leur enveloppe graisseuse, épilée ou sans la couenne,
 sans les onglons, avec la queue; en demi-carcasses, quartiers ou en six
-morceaux; les truies: sans les mamelles; les truies et les verrats adultes: les
-membres sectionnés au-dessus du canon (os metacarpale et os metatarsale);
+morceaux; les truies: sans les mamelles; les truies et les verrats adultes:
+les membres sectionnés au-dessus du canon (os metacarpale et os metatarsale);
 la tête: séparée ou non de la carcasse, sans les yeux, les paupières,
 les conduits auditifs externes;
 la trachée et l’œsophage, le poumon, le cœur non ouvert et
@@ -1977,7 +1947,7 @@ concernant l’abattage d’animaux et le contrôle des viandes.
 
 Hygiène lors de l’abattage d’animaux
 
-Annexe 611
+Annexe 615
 (art. 6, al. 1)
 
 Instructions pour le contrôle des viandes
@@ -2008,7 +1978,7 @@ amygdales
 
 1.2
 
-11
+15
 
 poumons
 
@@ -2763,7 +2733,8 @@ officiel effectue les examens
 complémentaires nécessaires.
 Gibier à l’exception du gibier d’élevage à onglons
 Le contrôle doit prendre en compte le certificat visé à l’annexe 14 et les
-autres indications du chasseur, notamment en cas de comportement anormal du gibier avant la mise à mort.
+autres indications du chasseur, notamment en cas de comportement
+anormal du gibier avant la mise à mort.
 Les lièvres et le gibier à plumes font l’objet d’un contrôle par sondage,
 tant qu’il n’y a pas de suspicion particulière.
 
@@ -3147,7 +3118,7 @@ Estampille de salubrité
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 912
+Annexe 916
 (art. 8)
 
 Estampille de salubrité
@@ -3182,14 +3153,14 @@ b. Hauteur des chiffres: au moins 1 cm
 Pour la viande issue des porcs qui n’ont pas été soumis à un examen à l’égard des
 trichinelles et qui proviennent d’établissements au sens de l’art. 31, al. 4, de
 l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle
-des viandes13, l’estampille de salubrité est ovale, a une largeur de 4,5 cm et une
+des viandes17, l’estampille de salubrité est ovale, a une largeur de 4,5 cm et une
 hauteur de 2,7 cm et contient le numéro d’agrément de l’établissement. L’utilisation
 des estampilles du contrôle des viandes au sens de l’annexe 5 de l’ordonnance du
-3 mars 1995 sur le contrôle des viandes14 reste admise.
+3 mars 1995 sur le contrôle des viandes18 reste admise.
 
-12
-13
-14
+16
+17
+18
 
 44
 
@@ -3458,16 +3429,16 @@ Lieu, date, heure:
 Pour l’établissement:
 Autres remarques: voir au verso
 
-15
+19
 
 48
 
 Denrées alimentaires et divers objets usuels
 
-Vétérinaire officiel15:
+Vétérinaire officiel19:
 Lettre suit
 
-Nouvelle expression selon le ch. 3 de l'annexe 2 à l'O du 24 janv. 2007 concernant la
+Nouvelle expression selon le ch. 3 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
 formation de base, la formation qualifiante et la formation continue des personnes
 travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
 (RS 916.402).
@@ -3511,7 +3482,7 @@ exigences légales et n’empêchent pas de procéder à l’abattage des animau
 –
 
 dans le cas de l’abattage d’un animal accidenté ou de gibier d’élevage à
-onglons16: que la mise à mort et l’éviscération ont été effectuées le … (jour)
+onglons20: que la mise à mort et l’éviscération ont été effectuées le … (jour)
 à … (heure) dans le respect des règles d’hygiène.
 
 Etabli le
@@ -3522,7 +3493,7 @@ Signature
 
 Sceau officiel
 
-16
+20
 
 Cette déclaration peut aussi être faite sur le document d’accompagnement.
 
