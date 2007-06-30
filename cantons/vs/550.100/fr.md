@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/181957/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/181960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 de la loi sur la police cantonale
 du 1er octobre 1986
-
+_______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu les articles 8 et 29 de la loi sur la police cantonale, du 20 janvier 1953;
 sur la proposition du Département de la sécurité et des institutions,
@@ -51,7 +51,7 @@ Les polices cantonale et communale(s) recherchent une collaboration réciproque 
 2
 Sous réserve des dispositions légales contraires, la police cantonale peut déléguer à la police communale, par convention, une partie de ses attributions.
 
-Chapitre 2 : Organisation
+Chapitre 2: Organisation
 Art. 42
 Organisation structurelle
 1
@@ -350,6 +350,54 @@ l'intéressé lors de l'arrestation.
 2
 Si le mandat d'arrêt n'est pas en mains du policier, il est donné connaissance
 à l'intéressé du motif de son arrestation.
+Art. 25a7 Violence domestique: a) décision d'expulsion
+1
+L'officier de service ordonne l'audition de la personne concernée par un acte
+de violence domestique et celle de l'auteur de l'atteinte; l'occasion leur est
+donnée de s'exprimer sur une mesure d'expulsion immédiate.
+2
+L'expulsion est prononcée séance tenante par écrit, pour 14 jours au plus.
+Cette durée ne peut pas être prolongée.
+3
+L'intéressé peut faire recours contre la décision d'expulsion auprès d'un juge
+du Tribunal cantonal. La loi sur la procédure et la juridiction administratives
+est applicable; toutefois, le recours de droit administratif n'a pas d'effet suspensif sauf décision contraire du juge saisi.
+4
+La police cantonale:
+a) communique séance tenante à la victime un double de sa décision;
+b) la rend attentive au fait que la mesure d'expulsion prend fin à l'expiration
+de la durée fixée;
+c) l'informe de son droit de requérir du juge civil une mesure de protection au
+sens des articles 28b et suivants du code civil suisse dans un délai n'exc édant pas la durée de validité de l'expulsion;
+d) communique, dans les 24 heures, un double de sa décision au juge civil
+compétent pour la mesure de protection.
+
+550.100
+-87
+
+Art. 25b b) exécution de la décision d'expulsion
+1
+Sous la surveillance d'un agent de la police, l'auteur de l'atteinte peut emporter les objets dont il a absolument besoin.
+2
+Il doit déposer toutes les clés donnant accès au logement auprès de l'agent de
+la police.
+3
+Il doit fournir une adresse à laquelle des notifications peuvent lui être adressées.
+4
+Au besoin, un lieu d'hébergement lui est proposé.
+5
+Il est informé de l'utilité et des possibilités d'aides appropriées afin de prévenir la récidive.
+6
+En cas d'opposition à la décision d'expulsion, la police peut faire usage de la
+force.
+Art. 25c7 c) aide aux victimes d'infractions
+1
+La police informe sans délai la victime des aides dont elle peut bénéficier
+auprès d'un centre de consultation LAVI.
+2
+Si une mesure d'expulsion s'avère inappropriée, la police prend sans délai les
+mesures urgentes nécessaires, notamment en dénonçant l'agresseur au juge
+pénal ou en intervenant auprès de l'autorité tutélaire.
 
 Chapitre 5: Statut des membres de la police cantonale
 Art. 262,3 Principe
@@ -371,19 +419,18 @@ Art. 28
 Réprimande
 1
 La réprimande, infligée sous forme de blâme oral ou écrit, est de la compétence du commandant; la commission disciplinaire n'est pas saisie du cas.
-
-550.100
--82
-
+2
 La décision est susceptible de recours au Conseil d'Etat.
-
 Art. 29
 Domicile
 1
 Sauf circonstance exceptionnelle, les membres de la police cantonale doivent
 être domiciliés à un endroit leur permettant de se rendre à leur lieu habituel de
 travail dans un délai fixé par le commandant selon les impératifs de la fonction.
-2
+
+550.100
+-92
+
 Pour les besoins du service, ils peuvent être tenus d'occuper les logements de
 service.
 Art. 30
@@ -428,14 +475,14 @@ Sont notamment modifiées et adoptées les dispositions suivantes:
 1. Abrogé.
 2. L'article 7 de l'arrêté du 13 décembre 1976 concernant la perception de
 la taxe sur les chiens (texte inséré dans l'arrêté mentionné).
-
-550.100
--93. L'article 3 du règlement d'exécution du 21 janvier 1930, modifié le 28
+3. L'article 3 du règlement d'exécution du 21 janvier 1930, modifié le 28
 octobre 1966, de la loi sur les affiches-réclame (texte inséré dans le règlement d'exécution mentionné).
 4. L'article 18 du règlement d'exécution du 21 avril 1954 de la loi sur le
 timbre du 14 novembre 1953 (texte inséré dans le règlement d'exécution
 mentionné).
-5. L'article 27 du règlement d'exécution du 3 mai 1937 de la loi du 11 novembre 1926 concernant l'exécution de la loi fédérale du 8 juin 1923 sur
+
+550.100
+- 10 5. L'article 27 du règlement d'exécution du 3 mai 1937 de la loi du 11 novembre 1926 concernant l'exécution de la loi fédérale du 8 juin 1923 sur
 les loteries et les paris professionnels (texte inséré dans le règlement
 d'exécution mentionné).
 6. Sans objet par l'approbation de la loi sur les représentations cinématographiques et autres spectacles analogues.
@@ -448,21 +495,15 @@ site paléontologique du Vieux-Emosson (texte inséré dans l'arrêté mentionn�
 11. L'article 9, alinéa 1, de l'ordonnance du 5 février 1958 concernant l'établissement et l'exploitation de téléphériques et skilifts sans concession
 fédérale (texte inséré dans l'ordonnance mentionnée).
 Art. 35
-
 Disposition transitoire
-
 Les avoirs constitués sous les dénominations «Masse de police» ainsi que
 «Caisse au décès et de secours» seront transférés aux ayants droit et soumis au
 droit privé.
 Art. 36
-
 Droits acquis
-
 La situation matérielle et le grade des membres de la police cantonale actuellement en service ne sont pas modifiés du fait de l'entrée en vigueur de la présente ordonnance.
 Art. 37
-
 Entrée en vigueur
-
 Le Conseil d'Etat veillera à l'exécution de la présente ordonnance dont il fixe
 l'entrée en vigueur.
 Ainsi adopté en séance du Conseil d'Etat, à Sion, le 1er octobre 1986, pour
@@ -471,7 +512,7 @@ Le président du Conseil d'Etat: Bernard Comby
 Le chancelier d'Etat: Gaston Moulin
 
 550.100
-- 10 Intitulé et modifications
+- 11 Intitulé et modifications
 O de la loi sur la police cantonale du 1er octobre 1986.
 1
 D sur la procédure d'autorisation de construire du
@@ -486,11 +527,14 @@ O concernant le traitement des membres du corps
 de la police cantonale du 20 décembre 1995: n.t.:
 art. 26
 4
-Modification du 6 juillet 2001: n.t.: art. 13, 16
+modification du 6 juillet 2001: n.t.: art. 13, 16
 5
-Modification du 23 mars 2005: n.t.: art. 33
+modification du 23 mars 2005: n.t.: art. 33
 6
-Modification du 16 février 2006: n.t.: art. 18
+modification du 16 février 2006: n.t.: art. 18
+7
+modification du 14 mars 2007: n.: art. 25a, 25b,
+25c
 a.: abrogé; n.: nouveau; n.t.: nouvelle t eneur
 
 Publication
@@ -519,3 +563,7 @@ BO No 17/2006
 1.1.2002
 1.1.2005
 1.1.2006
+
+BO No 28/2007
+
+1.7.2007
