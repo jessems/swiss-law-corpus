@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "120.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/70729/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/70731/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14012"
 format: "pdf"
 ---
@@ -144,7 +144,11 @@ a)
 
 in den Gemeinderat, den Einwohnerrat und die Schulbehörde, als
 Präsidentin oder Präsident und Vizepräsidentin oder Vizepräsident der
-Gemeindeversammlung sowie als Stimmenzählerin oder
+Gemeindeversammlung
+sowie
+als
+Stimmenzählerin
+oder
 Stimmenzähler jede in der Gemeinde stimmberechtigte Person;
 
 b)
@@ -161,10 +165,15 @@ die Mitglieder des Gemeinderates nicht dem Einwohnerrat angehören.
 2 Die im Dienst der Gemeinde stehenden Personen können nicht der Rechnungs- oder Geschäftsprüfungskommission und der Behörde
 
 angehören, der die entsprechende Aufsichtsbefugnis zukommt. Sie können aber Mitglieder des Einwohnerrates sein.
-Art. 9
-Amtsdauer
+Art. 9a 24)
+Gemeinde-zusammen-schluss
+1 Schliessen sich Gemeinden zusammen, so können sie im Vertrag über den Zusammenschluss vorsehen, für die laufende und eine weitere
 
-Die Wahlen erfolgen auf die verfassungsmässige Amtsdauer.
+Amtsperiode von den in diesem Gesetz oder im Gemeinderecht festgelegten Obergrenzen für die Zahl von Behördemitglieder abzuweichen.
+2 Für die gleiche Zeit können sie im Vertrag den vor dem Zusammenschluss selbständigen Gemeinden feste Sitzansprüche im Gemeinderat, der
+
+Schulbehörde sowie der Bürgerkommission einräumen. In diesem Fall ist als Mitglied in die Behörde für den festen Sitz nur wählbar, wer in den
+entsprechenden Ortsteilen Wohnsitz hat.
 
 3. Grundsätze der Geschäftsführung
 Art. 10
@@ -176,6 +185,7 @@ Ausstand. Die Gemeindeverfassung kann weitere Ausstandsgründe vorsehen.
 nach dem Verwaltungsrechtspflegegesetz 3).
 
 Art. 11
+
 Protokoll
 1 Über die Verhandlungen der Gemeindeversammlung, des Einwohnerrates, der Gemeindebehörden und der Kommissionen ist Protokoll zu
 
@@ -188,9 +198,9 @@ Ort und Zeit der Versammlung;
 
 b)
 
-der Name der vorsitzenden Person, bei Gemeindeversammlungen und bei
-Sitzungen des Einwohnerrates die Zahl der anwesenden Personen; bei
-anderen Sitzungen die Namen aller Anwesenden;
+der Name der vorsitzenden Person, bei Gemeindeversammlungen und
+bei Sitzungen des Einwohnerrates die Zahl der anwesenden Personen;
+bei anderen Sitzungen die Namen aller Anwesenden;
 
 c)
 
@@ -258,7 +268,6 @@ Verantwortlichkeit
 
 II. Organisation der Gemeinde
 1. Allgemeines
-
 Art. 19
 Organe
 1 Oberstes Organ der Gemeinde sind die Stimmberechtigten, die ihre Rechte an der Urne oder in der Gemeindeversammlung ausüben.
@@ -368,7 +377,10 @@ Erlass und Änderung der Gemeindeverfassung;
 
 e)
 
-Erlass und Änderung von allgemeinverbindlichen Gemeindereglementen;
+Erlass
+und
+Änderung
+Gemeindereglementen;
 
 f)
 
@@ -377,13 +389,18 @@ Festlegung des Voranschlages zusammen mit dem Steuerfuss;
 g)
 
 Beschlussfassung über andere Gemeindesteuern und Erlass oder
-Änderung von allgemeinverbindlichen Reglementen, in denen Gebühren
-und Beiträge festgelegt werden;
+Änderung von allgemeinverbindlichen Reglementen, in denen
+Gebühren und Beiträge festgelegt werden;
 
 h)
 
-Genehmigung der Gemeinderechnung und allfälliger Separatrechnungen
-sowie gegebenenfalls des Rechenschaftsberichtes des Gemeinderates;
+Genehmigung
+der
+Gemeinderechnung
+und
+allfälliger
+Separatrechnungen sowie gegebenenfalls des Rechenschaftsberichtes
+des Gemeinderates;
 
 i)
 
@@ -392,13 +409,19 @@ Gemeinderat zuständig ist;
 
 k)
 
-Beschlussfassung über den Beitritt zu einem Gemeindeverband, einen
-allfälligen Austritt sowie über die Auflösung eines Verbandes;
+Beschlussfassung über den Beitritt zu einem Zweckverband,
+einen allfälligen Austritt sowie über die Auflösung eines Verbandes;
+
+von
+
+allgemeinverbindlichen
+
+23)
 
 l)
 
-Beschlussfassung über die Errichtung öffentlichrechtlicher Anstalten und
-Beteiligung an solchen;
+Beschlussfassung über die Errichtung öffentlichrechtlicher Anstalten
+und Beteiligung an solchen;
 
 m)
 
@@ -408,8 +431,8 @@ Organisationen sowie über die Gewährung von Darlehen an solche;
 
 n)
 
-Oberaufsicht über die Gemeindebehörden und über die
-Gemeindeverwaltung, einschliesslich Gemeindeanstalten
+Oberaufsicht über die Gemeindebehörden und
+Gemeindeverwaltung, einschliesslich Gemeindeanstalten;
 
 o)
 
@@ -418,13 +441,23 @@ besonderen Bedeutung wegen der Gemeindeversammlung unterbreitet;
 
 p)
 
-die in weiteren Gesetzen und in der Gemeindeverfassung umschriebenen
-zusätzlichen Befugnisse.
+die in weiteren Gesetzen und in
+umschriebenen zusätzlichen Befugnisse.
+
+der
+
+über
+
+die
+
+Gemeindeverfassung
 
 2 In der Gemeindeverfassung kann vorgesehen werden, dass die Stimmenzählerinnen und Stimmenzähler an der Urne gewählt werden.
 3 Im Weiteren kann festgelegt werden, dass die Schlussabstimmung über bestimmte Geschäfte an der Urne stattfindet, sofern es ein Drittel der
 
 anwesenden Stimmberechtigten in der Gemeindeversammlung verlangt.
+4 Der Entscheid der Gemeindeversammlung gemäss Abs. 1 lit. c unterliegt der Gemeindeabstimmung an der Urne. 24)
+
 Art. 27
 Einberufung
 1 Die Gemeindeversammlung tritt zusammen:
@@ -459,7 +492,6 @@ Reglementen sowie zu bedeutenden Kreditbegehren, legt der Gemeinderat den Stimmb
 schriftlich Bericht und Antrag vor.
 Art. 30
 Öffentlichkeit
-
 1 In der Gemeinde wohnhafte Personen oder die im Dienst der Gemeinde stehenden Personen, die nicht stimmberechtigt sind, und die bei der
 
 Versammlungsleitung angemeldeten Medienvertreterinnen und Medienvertreter können der Versammlung als Zuhörerinnen oder Zuhörer
@@ -515,6 +547,7 @@ Abstimmungsverfahren im Kantonsrat 6) 21) gilt sinngemäss. Wird ein Einwand erh
 
 Art. 37
 Stimmrecht der Versammlungsleitung und der Mitglieder des Gemeinderates
+
 1 Die Versammlungsleitung und die Mitglieder des Gemeinderates sind stimmberechtigt.
 2 Die Mitglieder des Gemeinderates und die Gemeindeschreiberin oder der Gemeindeschreiber haben sich der Stimme zu enthalten bei der
 
@@ -526,7 +559,6 @@ Neue Anträge
 
 liegende Geschäfte unterbreiten.
 2 Die Gemeindeversammlung entscheidet über die Erheblichkeit des Antrages.
-
 3 Wird der Antrag erheblich erklärt, kommt dem Gemeinderat das Vorprüfungsrecht zu. Spätestens innerhalb eines Jahres ist das Geschäft mit
 
 dem Bericht des Gemeinderates der Gemeindeversammlung zu unterbreiten. Die Gemeindeversammlung kann die Frist angemessen verlängern.
@@ -578,6 +610,7 @@ obligatorische Referendum vorgesehen werden.
 
 verworfen, so gilt auch der Voranschlag als verworfen.
 Art. 45
+
 Initiative
 1. Gegenstand
 1 Einer in der Gemeindeverfassung festzulegenden Zahl von Stimmberechtigten steht das Recht zu, Vorschläge für die Übernahme neuer
@@ -603,7 +636,7 @@ beratende Stimme und das Recht, Anträge zu stellen.
 5 Der Beschluss über die Unterstellung unter das Referendum ist zu veröffentlichen.
 
 Art. 48
-Rechnungs oder Geschäftsprüfungskommission
+Rechnungs- oder Geschäftsprüfungskommission
 
 Der Einwohnerrat wählt die Rechnungs- oder Geschäftsprüfungskommission gemäss Art. 66 ff.
 
@@ -642,6 +675,7 @@ zugewiesen sind.
 4 Er erlässt in der Regel Benützungs- und Gebührenordnungen für öffentliche Gebäude, Anlagen und andere Einrichtungen.
 
 Art. 53
+
 Vertretung der Gemeinde nach aussen
 1 Der Gemeinderat vertritt die Gemeinde nach aussen. Auszüge aus dem Protokoll sind von der Gemeindeschreiberin oder vom
 
@@ -653,7 +687,6 @@ Rechtsmittel und Rechtsbehelfe, sofern die Gemeindeverfassung nichts anderes vor
 Art. 54
 Geschäftsbereich
 1 Der Gemeinderat legt vorbehältlich einer anderen Regelung die Referate fest und teilt sie seinen Mitgliedern zu.
-
 2 Er regelt die Zeichnungsbefugnis in den einzelnen Referaten.
 3 Der Gemeinderat kann die Besorgung bestimmter Geschäfte einem Ausschuss oder einzelnen seiner Mitglieder übertragen.
 4 Die Mitglieder bereiten die in ihren Amtsbereich fallenden Geschäfte vor und stellen dem Rat Antrag.
@@ -728,7 +761,12 @@ Leitung der Sitzungen des Gemeinderates;
 
 b)
 
-Überwachung des Vollzugs der Beschlüsse der
+Überwachung
+des
+Vollzugs
+der
+Beschlüsse
+der
 Gemeindeversammlung, des Einwohnerrates und des Gemeinderates,
 der Anordnungen des Regierungsrates sowie der Gesetze und
 Verordnungen des Bundes und des Kantons, soweit sie von der
@@ -752,7 +790,6 @@ Vertretung des Gemeinderates nach aussen.
 
 Art. 59
 Inpflichtnahme
-
 1 Die Gemeindepräsidentin oder der Gemeindepräsident wird vom Regierungsrat in Pflicht genommen.
 2 Sie oder er nimmt die Mitglieder des Gemeinderates in Pflicht.
 
@@ -776,8 +813,16 @@ Aufgaben
 Die Gemeindeschreiberin oder der Gemeindeschreiber hat folgende Aufgaben:
 a)
 
-Führung des Protokolls der Gemeindeversammlung und des
+Führung des Protokolls
 Gemeinderates;
+
+der
+
+Gemeindeversammlung
+
+und
+
+des
 
 b)
 
@@ -818,13 +863,15 @@ Stellvertretung
 Der Gemeinderat regelt die Stellvertretung.
 
 7. Rechnungs- oder Geschäftsprüfungskommission
+
 Art. 66
 Wahl
 1 Die Rechnungsprüfungskommission besteht aus zwei oder mehr Mitgliedern. Mindestens ein Mitglied muss in der Gemeinde stimmberechtigt
 
 sein; bei Organisation mit Einwohnerrat müssen mindestens zwei Mitglieder dem Rat angehören.
-2 Sie wird durch die Gemeindeversammlung, den Einwohnerrat oder an der Urne gewählt.
+2 Sie wird durch die Gemeindeversammlung, den Einwohnerrat
 
+oder an der Urne gewählt.
 Art. 67
 Aufgaben
 
@@ -832,13 +879,17 @@ Die Rechnungsprüfungskommission hat folgende Aufgaben:
 a)
 
 sie prüft die Rechnungsführung der Gemeinde und ihrer
-
 unselbständigen Anstalten; sie kann dem Gemeinderat zusätzliche
 Revisionen durch Fachpersonen beantragen;
+
 b)
 
-sie prüft, ob der Voranschlag den Vorschriften über den
+sie prüft, ob der Voranschlag den Vorschriften
 Gemeindehaushalt und das Rechnungswesen entspricht.
+
+über
+
+den
 
 Art. 68
 Akteneinsicht
@@ -886,6 +937,7 @@ Die Gemeindeverfassung bestimmt, welche Ausgaben durch die Gemeindeversammlung o
 Einwohnerrat, allenfalls unter Vorbehalt des fakultativen Referendums, und durch die Gemeindebehörden bewilligt werden.
 Art. 73
 Rechnungsablage
+
 1 Der Gemeinderat unterbreitet spätestens innert sechs Monaten nach Ende des Kalenderjahres die Jahresrechnung der Gemeindeversammlung
 
 oder dem Einwohnerrat zur Genehmigung.
@@ -909,6 +961,8 @@ verpflichtet ist oder wenn sie es für die Überprüfung der Wirtschaftlichkeit 
 2 Die Betriebsrechnung wird beim Jahresabschluss in die allgemeine Gemeinderechnung einbezogen. Betriebsgewinne und -verluste können auf
 
 Spezialfinanzierungskonten vorgetragen werden. Sie dürfen eine für die Bedürfnisse des Betriebes angemessene Höhe nicht übersteigen.
+Dasselbe gilt auch für Aufgaben, die aufgrund des übergeordneten Rechts oder eines allgemein verbindlichen Gemeindereglements vollständig
+durch Abgaben finanziert werden und für die keine separate Betriebsrechnung geführt wird. 23)
 3 Das für Gemeindeangelegenheiten zuständige Departement kann in begründeten Fällen Ausnahmen von der Konsolidierungspflicht
 
 bewilligen.
@@ -925,7 +979,14 @@ b)
 zur Vorfinanzierung von Investitionen, für die ein Grundsatzbeschluss
 oder ein Projektierungskredit vorliegt. Die Zweckbindung wird
 aufgehoben, wenn der Zweck erfüllt oder seit fünf Jahren nicht mehr
-verfolgt worden ist.
+verfolgt worden ist;
+
+c)
+
+zur Speisung eines Fonds des Gemeinderechts, mit dem
+ausserordentliche Einnahmen wie Mittel aus Devestitionen einem
+besonderen Zweck gewidmet werden. Fonds mit allgemeiner
+Zweckbestimmung sind unzulässig. 24)
 
 Art. 77
 Selbständige Sonderrechnungen
@@ -941,12 +1002,13 @@ sie unzeitgemäss oder unwirksam geworden ist.
 Art. 79
 Gemeindeverbindungen
 1 Erfüllt eine Gemeinde öffentliche Aufgaben gemeinsam mit anderen Gemeinden, stellt sie ihren Anteil jährlich in die Rechnung ein.
-2 Gemeindeverbände teilen die Betriebsgewinne oder -verluste sowie die Investitionslasten auf die Gemeinden auf.
+2 Zweckverbände teilen die Betriebsgewinne oder -verluste sowie die Investitionslasten auf die Gemeinden auf. 23)
 
 c) Haushaltsführung
 Art. 80
 Voranschlag
 1 Der Voranschlag wird nach den Aufgaben und dem Kontenrahmen gegliedert. Der Regierungsrat erlässt einen Kontenplan.
+
 2 Die Gemeinden können den Voranschlag überdies nach dem organisatorischen Aufbau der Verwaltung gestalten.
 
 Art. 81
@@ -966,7 +1028,6 @@ Voranschlag vor. Bei abermaliger Verwerfung entscheidet der Regierungsrat und se
 Art. 83
 Bilanzierung
 1. Finanzvermögen
-
 1 Das Finanzvermögen wird nach kaufmännischen Grundsätzen bilanziert.
 2 Abschreibungen sind vorzunehmen, wenn Verluste oder wesentliche Wertveränderungen eingetreten sind.
 
@@ -1014,19 +1075,12 @@ Gemeinde aufhält;
 b)
 
 in einer Heil-, Pflege-, Erziehungs- oder Strafanstalt untergebracht
+
 wird.
-
-Art. 91
-Schriften
-1 Wer sich ausserhalb seiner Heimatgemeinde niederlassen will, hat Anspruch auf einen Heimatschein.
-2 Wer vorübergehend ausserhalb der Niederlassungsgemeinde Aufenthalt nehmen will, kann von dieser einen befristeten Heimatausweis
-
-verlangen.
+Art. 91 25)
 Art. 92
 Hinterlegung
-1 Wer sich mit der Absicht dauernden Verbleibens in einer Gemeinde niederlässt, hat seinen Heimatschein gegen Ausstellung eines
-
-Niederlassungsausweises zu hinterlegen.
+1 Wer sich mit der Absicht dauernden Verbleibens in einer Gemeinde niederlässt, hat ein aktuelles amtliches Dokument über seinen Personenbeziehungsweise Familienstand zu hinterlegen. 23)
 2 Wer sich nur vorübergehend in einer Gemeinde aufhält oder die wöchentliche Freizeit regelmässig bei Angehörigen in einer anderen
 
 Gemeinde verbringt, hat seinen Heimatausweis gegen Ausstellung eines Aufenthaltsausweises zu hinterlegen.
@@ -1044,7 +1098,7 @@ hinterlegten Schriften wieder auszuhändigen.
 Art. 94
 Auskunftspflicht
 1 Die Meldepflichtigen haben der Einwohnerkontrolle die nötigen Angaben zur Person zu machen.
-2 Bei der Anmeldung ist ein Ausweis über den Familienbestand vorzulegen.
+2 ... 25)
 
 Art. 95
 Strafen
@@ -1096,7 +1150,7 @@ Formen
 
 a)
 
-Gemeindeverbände errichten;
+Zweckverbände errichten; 23)
 
 b)
 
@@ -1104,9 +1158,10 @@ Aufgaben anderen Gemeinden übertragen;
 
 c)
 
-gemeinsame Verwaltungsstellen, Einrichtungen und
-
+gemeinsame
+Verwaltungsstellen,
 öffentlichrechtliche Anstalten schaffen;
+
 d)
 
 Einrichtungen anderer Gemeinden benützen und deren Personal
@@ -1115,6 +1170,10 @@ beanspruchen;
 e)
 
 sich an Unternehmen des privaten Rechts beteiligen.
+
+Einrichtungen
+
+und
 
 2 Die Gemeinden begründen eine solche Zusammenarbeit durch den Abschluss entsprechender Verträge beziehungsweise mit der Zustimmung
 
@@ -1133,89 +1192,123 @@ An der Zusammenarbeit können sich nach den Grundsätzen dieses Gesetzes auch Ge
 Aufsichtsorgane werden dadurch nicht berührt.
 Art. 103
 Beteiligung an ausserkantonalen Einrichtungen
-1 Die Gemeinden können sich an Gemeindeverbänden von Gemeinden ausserhalb des Kantons beteiligen und Verträge über die Benützung von
-
-Einrichtungen und die Beanspruchung von Personal ausserkantonaler Gemeinden abschliessen.
+1 Die Gemeinden können sich an Zweck- beziehungsweise Gemeindeverbänden von Gemeinden ausserhalb des Kantons beteiligen und Verträge
+über die Benützung von Einrichtungen und die Beanspruchung von Personal ausserkantonaler Gemeinden abschliessen. 23)
 2 Die entsprechenden Vereinbarungen bedürfen der Genehmigung des Regierungsrates.
 3 Vorbehalten bleiben staatsvertragliche Regelungen.
 
-2. Gemeindeverband
-Art. 104
+2. Zweckverband 23)
+Art. 104 23)
 Rechtsnatur
-1 Der Gemeindeverband ist eine Körperschaft des öffentlichen Rechts mit eigener Rechtspersönlichkeit zur Erfüllung einer oder mehrerer
+1 Der Zweckverband ist eine Körperschaft des öffentlichen Rechts mit eigener Rechtspersönlichkeit zur Erfüllung einer oder mehrerer
 
 Gemeindeaufgaben.
-2 Das Recht des Gemeindeverbandes wird bestimmt durch die Verbandsordnung sowie durch die Regelungen dieses Gesetzes.
-3 Der Gemeindeverband tritt im Umfang der ihm übertragenen Aufgaben an die Stelle der betreffenden Gemeinde. Sein Recht geht demjenigen
+2 Das Recht des Zweckverbandes wird bestimmt durch die Verbandsordnung sowie durch die Regelungen dieses Gesetzes.
+3 Der Zweckverband tritt im Umfang der ihm übertragenen Aufgaben an die Stelle der betreffenden Gemeinde. Sein Recht geht demjenigen der
 
-der Gemeinden vor.
-Art. 105
+Gemeinden vor.
+Art. 105 23)
 Gründung
-1 Der Gemeindeverband wird durch Vereinbarung zwischen den beteiligten Gemeinden und durch Genehmigung der Verbandsordnung
+1 Der Zweckverband wird durch Vereinbarung zwischen den beteiligten Gemeinden und durch Genehmigung der Verbandsordnung begründet.
+2 Zuständig zur Genehmigung der Verbandsordnung ist die Gemeindeversammlung beziehungsweise unter Vorbehalt von Art. 43 der
 
-begründet.
-2 Zuständig zur Genehmigung der Verbandsordnung ist die Gemeindeversammlung jeder angeschlossenen Gemeinde oder, wo es die
-
-Gemeindeverfassung vorsieht, der Einwohnerrat unter Vorbehalt von Art. 43.
+Einwohnerrat jeder angeschlossenen Gemeinde.
 3 Die Verbandsordnung bedarf der Genehmigung durch den Regierungsrat.
 
-Art. 106
-Verbandsordnung
+Art. 106 23)
+Verbands-ordnung
+1 Die Verbandsordnung hat Bestimmungen zu enthalten über:
 
-Die Verbandsordnung hat Bestimmungen zu enthalten über:
 a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
 
 Name, Sitz und Zweck des Verbandes;
+
+b)
+
 angeschlossene Gemeinden und deren Rechte und Pflichten;
+
+c)
+
 Bezeichnung, Zusammensetzung, Wahl und Einberufung der Verbandsorgane;
+
+d)
+
 Befugnisse der Verbandsorgane und Mitwirkungsrechte der Vertragsparteien;
+
+e)
+
 Beschlussfassung innerhalb der Verbandsorgane;
+
+f)
+
 Beschaffung der finanziellen Mittel;
+
+g)
+
+die Mitwirkungsrechte der Stimmberechtigen;
+
+h)
+
 Voraussetzungen und Verfahren für Beitritt und Austritt;
+
+i)
+
 Verfahren bei Auflösung des Verbandes und ihre Folgen;
+
+j)
+
 Verfahren zur Änderung der Verbandsordnung.
 
-Art. 107
-Mittelbeschaffung und Haushalt
-1 Der Gemeindeverband erhebt von den beteiligten Gemeinden gemäss der Verbandsordnung Beiträge, soweit er seine Ausgaben nicht aus
+2 Der Aufbau des Verbandes richtet sich nach dem Grundsatz der Gewaltenteilung (Art. 8 KV). Unter Vorbehalt der Verbandsordnung gilt für
+
+das Exekutivorgan Art. 52 Abs. 3 sinngemäss.
+3 Beschlüsse des Verbandes gemäss Art. 26 Abs. 1 lit. e und lit. g sowie Beschlüsse über neue Ausgaben, die einen in der Verbandsordnung
+
+festzulegenden Betrag überschreiten, bedürfen der Zustimmung der Gemeindeversammlung beziehungsweise der Einwohnerräte der
+Verbandsgemeinden. Die Verbandsordnung kann stattdessen die Möglichkeit des fakultativen oder obligatorischen Referendums durch die
+Stimmberechtigten der Verbandsgemeinden vorsehen.
+4 Die Gemeinderäte der Verbandsgemeinden haben das Recht, den Verbandsorganen Anträge zu unterbreiten. Sie sind vor der Beschlussfassung
+
+über Geschäfte mit finanziellen Folgen für die Gemeinde anzuhören.
+Art. 107 23)
+Mittel-beschaffung und Haushalt
+1 Der Zweckverband erhebt von den beteiligten Gemeinden gemäss der Verbandsordnung Beiträge, soweit er seine Ausgaben nicht aus
 
 Gebühren oder anderen Einnahmen decken kann.
+2 Der Zweckverband untersteht den Vorschriften über den Gemeindehaushalt und das Rechnungswesen.
 
-2 Der Gemeindeverband untersteht den Vorschriften über den Gemeindehaushalt und das Rechnungswesen.
-
-Art. 108
+Art. 108 23)
 Haftung
-1 Für die Verbindlichkeiten gegenüber Dritten haftet der Gemeindeverband.
+1 Für die Verbindlichkeiten gegenüber Dritten haftet der Zweckverband.
 2 Die beteiligten Gemeinden haften subsidiär entsprechend ihrem Anteilsverhältnis bei der Beitragspflicht.
-3 Die Verantwortlichkeit der Verbandsorgane richtet sich nach dem Haftungsgesetz 5).
+3 Die Verantwortlichkeit der Verbandsorgane richtet sich nach dem Haftungsgesetz.
 
-Art. 109
+Art. 109 23)
 Reglemente und Verfügungen
-1 Der Gemeindeverband erlässt die zur Erfüllung seiner Aufgaben notwendigen Reglemente und trifft die entsprechenden Verfügungen.
-2 Das Verwaltungsrechtspflegegesetz 3) ist sinngemäss anwendbar.
+1 Der Zweckverband erlässt die zur Erfüllung seiner Aufgaben notwendigen Reglemente und trifft die entsprechenden Verfügungen.
+2 Das Verwaltungsrechtspflegegesetz ist sinngemäss anwendbar.
 
-Art. 110
+Art. 110 23)
 Anschluss weiterer Gemeinden
 
-Der Gemeindeverband ist nach Möglichkeit als offener Verband einzurichten.
-Art. 111
+Der Zweckverband ist nach Möglichkeit als offener Verband einzurichten.
+Art. 110a 24)
+Gemeinde-zusammen-schluss
+1 Schliessen sich Gemeinden, welche an einem Zweckverband beteiligt sind, zusammen, wird die neue Gemeinde im Zeitpunkt der Vereinigung
+
+mit den Rechten und Pflichten der bisherigen Gemeinden Mitglied.
+2 Schliessen sich alle am Zweckverband beteiligten Gemeinden zusammen, wird der Verband im Vertrag über den Zusammenschluss aufgelöst.
+
+Art. 111 23)
 Austritt
-1 Eine Gemeinde kann aus dem Gemeindeverband austreten, wenn dies die Erfüllung der Verbandsaufgaben nicht übermässig erschwert.
+1 Eine Gemeinde kann aus dem Zweckverband austreten, wenn dies die Erfüllung der Verbandsaufgaben nicht übermässig erschwert.
 2 Eine austretende Gemeinde hat keinen Anspruch auf das Verbandsvermögen, sofern die Verbandsordnung keine andere Regelung vorsieht.
 
 Die durch den Austritt dem Verband entstehenden Kosten gehen zulasten der austretenden Gemeinde.
 
-Art. 112
+Art. 112 23)
 Auflösung
-1 Der Gemeindeverband wird aufgelöst:
+1 Der Zweckverband wird aufgelöst:
 
 a)
 
@@ -1223,10 +1316,9 @@ nach den Bestimmungen der Verbandsordnung;
 
 b)
 
-durch Beschluss des Regierungsrates, wenn die Aufgaben des
-Verbandes unbedeutend geworden sind oder zweckmässiger ohne
-Verband erfüllt werden können. Der Beschluss bedarf der
-Genehmigung durch den Kantonsrat 21) .
+durch Beschluss des Regierungsrates, wenn die Aufgaben des Verbandes unbedeutend geworden sind, zweckmässiger ohne Verband
+erfüllt werden können, oder wenn er funktionsunfähig geworden ist und sich der rechtmässige Zustand innert angemessener Frist nicht
+erreichen lässt. Der Beschluss bedarf der Genehmigung durch den Kantonsrat.
 
 2 Die Liquidation obliegt den Verbandsorganen.
 
@@ -1235,14 +1327,9 @@ Art. 113
 Gemeindevertrag
 
 Der zwischen den beteiligten Gemeinden abgeschlossene Vertrag hat Bestimmungen zu enthalten über:
-a)
-b)
-c)
-
 Art und Umfang der Zusammenarbeit;
 die Finanzierung;
 die Auflösung.
-
 Art. 114
 Verantwortlichkeit
 1 Eine Gemeinde, die für eine andere eine Aufgabe erfüllt, handelt in eigenem Namen und ist gegenüber den Angehörigen der anderen
@@ -1265,7 +1352,6 @@ Aufsicht
 
 Art. 115
 Zuständigkeit
-
 1 Die Gemeinden unterstehen der staatlichen Aufsicht.
 2 Aufsichtsorgane sind:
 
@@ -1312,6 +1398,7 @@ die Gemeinderechnung;
 Reglemente über Gemeindeanstalten.
 
 Art. 120
+
 Ermahnung
 
 Wird ein Missstand in der Gemeindeverwaltung oder eine Vernachlässigung öffentlicher Aufgaben festgestellt, mahnt der Regierungsrat den
@@ -1354,7 +1441,6 @@ entziehen.
 2 Der Regierungsrat kann die nötigen vorsorglichen Massnahmen bis zum Entscheid des Kantonsrates 21) treffen.
 
 Art. 124
-
 2. Sachwalterin und Sachwalter
 1 Der Regierungsrat bestellt für die Gemeinde eine oder mehrere Sachwalterinnen oder einen oder mehrere Sachwalter, welche anstelle der
 
@@ -1366,10 +1452,10 @@ Art. 125
 Kosten
 
 Die Kosten der Untersuchung sowie der angeordneten Massnahmen hat die Gemeinde zu tragen, die hierfür Anlass gegeben hat.
-Art. 126
+Art. 126 23)
 Aufsicht über interkommunale Organisationen
 
-Die Gemeindeverbände und die übrigen der Zusammenarbeit der Gemeinde dienenden öffentlichrechtlichen Organisationen unterliegen wie die
+Der Zweckverband und die übrigen der Zusammenarbeit der Gemeinden dienenden öffentlichrechtlichen Organisationen unterliegen wie die
 Gemeinden der Staatsaufsicht.
 
 2. Rechtsschutz
@@ -1396,6 +1482,7 @@ haben.
 Art. 128
 Rekurs
 1 Anordnungen einer unteren Gemeindebehörde können bei dem in der Sache zuständigen obersten Gemeindeorgan angefochten werden.
+
 2 Gegen die Anordnungen und Entscheide des obersten zuständigen Gemeindeorgans kann Rekurs gemäss Art. 16 Abs. 2 des
 Verwaltungsrechtspflegegesetzes 3) an den Regierungsrat erhoben werden.
 
@@ -1409,28 +1496,27 @@ Beschwerde an den Regierungsrat erhoben werden.
 dem Regierungsrat anzeigen.
 3 Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz 3).
 
-Art. 130
-Entscheide der interkommunalen Organisationen
+Art. 130 23)
+Entscheide der interkom-munalen Organisationen
 
-Die Anordnungen und Entscheide der Gemeindeverbände sowie der übrigen der Zusammenarbeit der Gemeinden dienenden
-öffentlichrechtlichen Organisationen sind nach den Vorschriften dieses Abschnittes anfechtbar.
+Die Anordnungen und Entscheide der Zweckverbände sowie der übrigen der Zusammenarbeit dienenden öffentlichrechtlichen Organisationen
+sind nach den Vorschriften dieses Abschnittes anfechtbar.
 Art. 131
 Sonderregelungen
 
 Abweichende Bestimmungen über besondere Gegenstände und Zuständigkeiten bleiben vorbehalten.
 
 VI. Schlussbestimmungen
-1. Änderung bisherigen Rechts
+Änderung bisherigen Rechts
 Art. 132
 Änderung bis-herigen Rechts
 
 Die nachstehenden Gesetze werden wie folgt geändert:
-
 a)
 
 das Gesetz über die vom Volke vorzunehmenden Abstimmungen und
-Wahlen sowie über die Ausübung der Volksrechte (Wahlgesetz) vom 15.
-März 1904 2):
+Wahlen sowie über die Ausübung der Volksrechte (Wahlgesetz) vom
+15. März 1904 2):
 
 Art. 2 lit. c
 Dieses Gesetz ist massgebend für das Verfahren bei:
@@ -1456,6 +1542,7 @@ Aufgehoben
 Art. 45
 Unter Vorbehalt von Art. 6 Gemeindegesetz regelt die Gemeindeverfassung, welche Wahlen in der Gemeindeversammlung oder an der Urne
 erfolgen.
+
 Art. 64
 Die Wahlen in den Gemeinden gemäss Art. 6 Gemeindegesetz sowie die Bezirkswahlen sind der Staatskanzlei zur Kenntnis zu bringen.
 b)
@@ -1484,16 +1571,13 @@ Art. 17 Abs. 2
 geregelt. Darin wird auch der Rahmen für die von den
 Einwohnergemeinden zu erhebenden Einbürgerungsgebühren festgesetzt, welche im einzelnen im von der Einwohnergemeinde zu erlassenden
 Reglement festzulegen sind.
-
 d) das Gesetz über die direkten Steuern vom 17. Dezember 1956 11):
 Art. 23 Ziff. I lit. e
 Vom rohen Einkommen werden abgezogen
 I.
-
-bei allen steuerpflichtigen Personen
-
 e)
 
+bei allen steuerpflichtigen Personen
 Zuwendungen an den Kanton und die Schaffhauser Einwohner- und
 Kirchgemeinden und deren Anstalten;
 
@@ -1524,6 +1608,7 @@ Anpassung der Gemeindeverfassung
 
 Die Gemeinden haben ihre Verfassungen innert drei Jahren seit dem Inkrafttreten diesem Gesetz anzupassen.
 Art. 135
+
 Weitergeltung bisherigen Rechts
 1 Erlasse der Gemeinden sowie die Verbandsordnungen von Gemeindeverbänden, die gestützt auf das bisherige Recht erlassen worden sind,
 
@@ -1603,6 +1688,7 @@ Amtsblatt 1999, S. 1123
 18) Aufgehoben durch G vom 22. September 2003, in Kraft getreten am 1. Januar
 2004 (Amtsblatt 2003, S. 1387; 2004, S. 33).
 19) Fassung gemäss G vom 8. Dezember 2003, in Kraft getreten am 1. Januar
+
 2005 (Amtsblatt 2003, S. 1747; 2004, S. 1918).
 20) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
@@ -1610,3 +1696,9 @@ Amtsblatt 1999, S. 1123
 (Amtsblatt 2004, S. 707, S. 1263).
 22) Aufgehoben durch G vom 17. Mai 2004, in Kraft getreten am 1. September
 2004 (Amtsblatt 2004, S. 735, S. 1263).
+23) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1. Juli 2007
+(Amtsblatt 2007, S. 115, S. 900).
+24) Eingefügt durch G vom 22. Januar 2007, in Kraft getreten am 1. Juli 2007
+(Amtsblatt 2007, S. 115, S. 900).
+25) Aufgehoben durch G vom 22. Januar 2007, in Kraft getreten am 1. Juli 2007
+(Amtsblatt 2007, S. 115, S. 900).
