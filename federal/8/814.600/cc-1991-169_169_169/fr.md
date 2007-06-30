@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Ordonnance du 10 décembre 1990 sur le traitement des déchets (OTD)"
 short: "OTD"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20060101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le traitement des déchets
 814.600
 
 (OTD)
-du 10 décembre 1990 (Etat le 23 août 2005)
+du 10 décembre 1990 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 30b, 30c, 30d, 30h, al. 1, 39, al. 1, 45 et 46, al. 2, de la loi
@@ -357,7 +357,12 @@ Inventaire des déchets
 
 duites sur leur territoire, en distinguant par type de déchet, par commune, par installation de traitement et par type de traitement, et notamment entre la valorisation, l’incinération, le stockage définitif et le stockage provisoire.
 2 Ils communiquent chaque année une copie de cet inventaire à l’Office fédéral de
-l’environnement, des forêts et du paysage (office).
+l’environnement13 (office).
+
+13
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 5
 
@@ -425,14 +430,14 @@ prolongée;
 l.
 
 les priorités arrêtées, les mesures mises en œuvre et les délais retenus pour la
-réalisation du plan de gestion des déchets.13
+réalisation du plan de gestion des déchets.14
 
 3 Le plan de gestion des déchets est établi compte tenu notamment des principes sui-
 
-vants:14
+vants:15
 
-13
 14
+15
 
 6
 
@@ -456,7 +461,7 @@ Traitement des déchets
 
 814.600
 
-c.15 les déchets urbains, les boues d’épuration, les déchets de chantier combustibles et les autres types de déchets combustibles doivent être incinérés s’il
+c.16 les déchets urbains, les boues d’épuration, les déchets de chantier combustibles et les autres types de déchets combustibles doivent être incinérés s’il
 n’est pas possible de les valoriser (art. 11);
 d.
 
@@ -498,7 +503,7 @@ Bases d’évaluation
 
 ment des déchets doit fournir à l’autorité des indications sur:
 
-15
+16
 
 a.
 
@@ -547,13 +552,13 @@ soumet à aucune disposition particulière, l’autorité se fonde sur l’état
 
 requérant communique les indications au sens de l’al. 1 dans le cadre de la procédure
 décisive.
-Art. 2016
+Art. 2017
 
 Coordination des procédures d’autorisation
 
 Dans les limites de leurs compétences, les cantons coordonnent les différentes procédures d’autorisation nécessaires à la construction ou à l’exploitation des installations de traitement des déchets, notamment en ce qui concerne les autorisations en
 matière d’aménagement du territoire, de défrichement et de protection des eaux, les
-autorisations au sens de la loi du 13 mars 1964 sur le travail17 et de l’OMD18 et, pour
+autorisations au sens de la loi du 13 mars 1964 sur le travail18 et de l’OMD19 et, pour
 les décharges contrôlées, les autorisations d’aménager et d’exploiter.
 
 Chapitre 3
@@ -580,9 +585,9 @@ Types de décharges contrôlées
 
 décharges contrôlées suivants:
 
-16
 17
 18
+19
 
 8
 
@@ -617,8 +622,8 @@ Inventaire des décharges contrôlées
 1 Les cantons établissent un inventaire des décharges contrôlées en exploitation sur
 
 leur territoire, où figureront également les décharges contrôlées qui ne sont plus en
-service et qui font l’objet d’une surveillance selon la présente ordonnance.19
-2 L’inventaire indique au moins:20
+service et qui font l’objet d’une surveillance selon la présente ordonnance.20
+2 L’inventaire indique au moins:21
 
 a.
 
@@ -637,7 +642,7 @@ d.
 
 l’emplacement des points de prélèvement des échantillons d’eaux souterraines.
 
-3 ...21
+3 ...22
 4 L’inventaire est accessible au public. Le canton en communique une copie à l’of-
 
 fice dès qu’il est établi et chaque fois qu’il est remis à jour.
@@ -669,9 +674,9 @@ eaux usées et de dégazage, sur l’aménagement s’il est prévu en plusieurs
 
 2 L’autorité peut demander des informations supplémentaires.
 
-19
 20
 21
+22
 
 Nouvelle teneur de la phrase selon l’art. 26 de l’O du 26 août 1998 sur les sites
 contaminés, en vigueur depuis le 1er oct. 1998 (RS 814.680).
@@ -754,7 +759,7 @@ e.
 de la preuve que les restrictions d’utilisation au sens de l’art. 25, al. 2, let. c,
 ont été mentionnées au registre foncier;
 
-f.22 de la preuve relative à la couverture intégrale des coûts engendrés par la fermeture définitive de la décharge et par les interventions ultérieures.
+f.23 de la preuve relative à la couverture intégrale des coûts engendrés par la fermeture définitive de la décharge et par les interventions ultérieures.
 2 L’autorité peut demander des informations supplémentaires.
 
 Art. 27
@@ -766,7 +771,7 @@ Délivrance de l’autorisation d’exploiter
 de délivrer l’autorisation d’exploiter, l’autorité contrôle les installations
 d’étanchéification, d’évacuation des eaux usées et de dégazage obligatoires.
 
-22
+23
 
 10
 
@@ -787,7 +792,7 @@ b.
 
 elle a la garantie que les déchets feront l’objet d’un stockage définitif conforme aux dispositions en vigueur;
 
-c.23 la preuve relative à la couverture intégrale des coûts engendrés par la fermeture définitive de la décharge et par les interventions ultérieures est fournie.
+c.24 la preuve relative à la couverture intégrale des coûts engendrés par la fermeture définitive de la décharge et par les interventions ultérieures est fournie.
 3 Sur l’autorisation qu’elle délivre, l’autorité indique:
 
 a.
@@ -838,7 +843,7 @@ installations obligatoires, les eaux souterraines, les eaux usées et les gaz de
 soient contrôlés jusqu’à ce qu’elle estime qu’il est improbable que la décharge contrôlée puisse encore porter à l’environnement des atteintes nuisibles ou incommodantes; à compter de la date de la fermeture définitive, ce contrôle aura toutefois lieu
 en tout état de cause:
 
-23
+24
 
 a.
 
@@ -884,10 +889,10 @@ Section 2
 
 Aménagement et exploitation
 
-Art. 3024
+Art. 3025
 Le site, l’aménagement et la fermeture définitive sont soumis aux dispositions de
 l’annexe 2. Les prescriptions sur l’enfouissement selon l’ordonnance du 23 juin 2004
-concernant l’élimination des sous-produits animaux25 sont réservées.
+concernant l’élimination des sous-produits animaux26 sont réservées.
 Art. 31
 
 Volume utile minimal
@@ -920,8 +925,8 @@ Admissibilité des déchets
 
 dispositions de l’annexe 1. Les restrictions figurant dans l’autorisation d’aménager
 ou dans l’autorisation d’exploiter sont réservées.
-24
 25
+26
 
 12
 
@@ -947,16 +952,16 @@ c.
 
 déchets infectieux;
 
-d.26
+d.27
 
 sous-produits animaux devant être éliminés conformément à l’ordonnance du
-23 juin 2004 concernant l’élimination des sous-produits animaux27;
+23 juin 2004 concernant l’élimination des sous-produits animaux28;
 
 e.
 
 déchets devant être traités conformément à la législation relative à la protection contre les radiations;
 
-f.28 déchets urbains, boues d’épuration, déchets de chantier combustibles et
+f.29 déchets urbains, boues d’épuration, déchets de chantier combustibles et
 autres déchets combustibles.
 Art. 33
 
@@ -980,9 +985,9 @@ Exploitation
 
 Le détenteur d’une décharge contrôlée doit:
 
-26
 27
 28
+29
 
 a.
 
@@ -1217,13 +1222,13 @@ des déchets urbains
 
 de déchets spéciaux en installation d’incinération des déchets
 urbains n’est autorisée que si:
-a.29 leur teneur en l’un ou plusieurs des composés organiques halogénés visés par
+a.30 leur teneur en l’un ou plusieurs des composés organiques halogénés visés par
 l’annexe 1.1 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés
-aux produits chimiques (ORRChim)30 est inférieure à 50 ppm;
-
-29
+aux produits chimiques (ORRChim)31 est inférieure à 50 ppm;
 
 30
+
+31
 
 16
 
@@ -1413,8 +1418,8 @@ c.
 faire analyser au moins une fois par an la teneur du compost en métaux
 lourds et en nutriments.
 
-2 Si la remise du compost est interdite par l’annexe 2.6 de l’ORRChim31, le détenteur
-doit en informer l’autorité.32
+2 Si la remise du compost est interdite par l’annexe 2.6 de l’ORRChim32, le détenteur
+doit en informer l’autorité.33
 3 Si des circonstances particulières l’exigent, l’autorité demande que les analyses au
 
 sens de l’al. 1, let. c, soient effectuées plus fréquemment.
@@ -1439,7 +1444,7 @@ Section 1
 Dispositions finales
 Exécution
 
-Art. 4633
+Art. 4634
 1 Les
 
 cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
@@ -1450,10 +1455,10 @@ l’exécution à la Confédération.
 nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 41, al. 2 et 4, LPE; les dispositions
 légales sur l’obligation de garder le secret sont réservées.
 
-31
 32
-
 33
+
+34
 
 RS 814.81
 Nouvelle teneur selon le ch. II 11 de l’O du 18 mai 2005 sur l’abrogation et la
@@ -1474,7 +1479,7 @@ Modification du droit en vigueur
 
 Art. 47
 1. L’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux
-(ODS)34 est modifiée comme il suit:
+(ODS)35 est modifiée comme il suit:
 Modification d’une expression
 Aux art. 1, al. 1, 3 et 30, al. 1, «annexe 3» est remplacé par «annexe 2».
 Art. 1, al. 4
@@ -1501,7 +1506,7 @@ Annexe 3, ch. 21, catégorie 11, code 2850
 ...
 Annexe 3, ch. 21, catégorie 12, codes 3020
 ...
-34
+35
 
 20
 
@@ -1517,13 +1522,13 @@ Abrogé
 Annexe 3, ch. 22, catégorie 13, codes 3210, 3212 et 3250
 ...
 L’annexe 3 devient l’annexe 2
-2. L’ordonnance du 9 juin 1986 sur les substances35 est modifiée comme il suit:
+2. L’ordonnance du 9 juin 1986 sur les substances36 est modifiée comme il suit:
 Annexe 4.3, ch. 3, al. 2, let. c
 ...
 Annexe 4.10, ch. 32, al. 2 et 3
 ...
 3. L’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur
-l’environnement (OEIE)36 est modifiée comme il suit:
+l’environnement (OEIE)37 est modifiée comme il suit:
 Annexe, nos 40.4, 40.5 et 40.6
 ...
 
@@ -1550,9 +1555,9 @@ Déchets urbains triés après la collecte
 La remise de produits ou objets fabriqués à partir de déchets urbains non conformes
 aux dispositions de l’art. 14, est encore autorisée jusqu’au 1er février 1992.
 
-35
-
 36
+
+37
 
 [RO 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2106, 1992 1749, 1994 678,
 1995 1491 art. 440 ch. 2 4425 annexe 1 ch. II 14 5505, 1997 697, 1998 2009 2863
@@ -1664,7 +1669,7 @@ la partie existante de la décharge contrôlée répond aux dispositions de l’
 
 l’autorisation d’exploiter, mais en imposant au détenteur un délai de trois ans au plus
 pour remplir les conditions au sens de l’al. 1, let. f.
-Art. 53a37
+Art. 53a38
 
 Stockage définitif de déchets urbains, de boues d’épuration et
 d’autres déchets combustibles
@@ -1711,7 +1716,7 @@ Le détenteur d’un dépôt provisoire existant au moment de l’entrée en vig
 présente ordonnance doit le rendre conforme aux dispositions de l’art. 37 avant le
 1er février 1993.
 
-37
+38
 
 Introduit par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
 (RO 1996 905).
@@ -1756,7 +1761,7 @@ vigueur de la présente ordonnance doit la rendre conforme aux dispositions de
 l’art. 43, let. b et c, avant le 1er février 1993.
 2 Il est encore autorisé à exploiter une installation de compostage située en zone
 
-S 338 de protection des eaux souterraines jusqu’au 1er février 1996.
+S 339 de protection des eaux souterraines jusqu’au 1er février 1996.
 
 Section 4
 
@@ -1765,7 +1770,7 @@ Entrée en vigueur
 Art. 58
 La présente ordonnance entre en vigueur le 1er février 1991.
 
-38
+39
 
 24
 
@@ -1775,7 +1780,7 @@ RO 1991 628
 
 Traitement des déchets
 
-Annexe 139
+Annexe 140
 (art. 32)
 
 Déchets admissibles en décharge contrôlée
@@ -1791,7 +1796,11 @@ matériaux inertes au sens du ch. 11;
 
 b.
 
-déchets de chantier au sens du ch. 12.
+déchets de chantier au sens du ch. 12;
+
+c.
+
+résidus vitrifiés au sens du ch. 13.
 
 11
 
@@ -1800,8 +1809,8 @@ Matériaux inertes
 Sont considérés comme des matériaux inertes les déchets dont il a été prouvé à l’aide
 d’analyses chimiques que:
 
-39
 40
+41
 
 a.
 
@@ -1841,13 +1850,10 @@ d.
 l’analyse du lixiviat des déchets révèle que les valeurs limites applicables
 aux substances figurant dans les tableaux suivants ne sont pas dépassées.
 Cette analyse consiste en deux tests distincts. Pour effectuer le test no 1, on
-utilise comme agent de lixiviation de l’eau saturée en continu de gaz carbonique, pour le test no 2, de l’eau distillée.40 Il n’est pas nécessaire de vérifier
-que sont respectées les valeurs limites pour lesquelles il a pu être prouvé, au
-vu de la composition et de l’origine des déchets, que leur dépassement est
-impossible. L’office édicte des directives sur la manière d’effectuer les tests.
+utilise comme agent de lixiviation de l’eau saturée en continu de gaz carbonique, pour le test no 2, de l’eau distillée.41 Il n’est pas nécessaire de vérifier
 
-Mise à jour par le ch. II de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
+Mise à jour par le ch. II de l’O du 14 fév. 1996 (RO 1996 905) et le ch. I de l'O du
+8 juin 2007 (RO 2007 2929).
 RO 1991 628
 
 25
@@ -1856,6 +1862,9 @@ RO 1991 628
 
 Protection de l'équilibre écologique
 
+que sont respectées les valeurs limites pour lesquelles il a pu être prouvé, au
+vu de la composition et de l’origine des déchets, que leur dépassement est
+impossible. L’office édicte des directives sur la manière d’effectuer les tests.
 Test no 1
 Substance
 
@@ -1918,16 +1927,19 @@ Solvants chlorés
 pH
 6–12
 
+26
+
+Traitement des déchets
+
 12
+
+814.600
 
 Déchets de chantier
 
 1 Le stockage définitif de déchets de chantier en décharge contrôlée pour matériaux
 
 inertes n’est autorisé que si:
-
-26
-
 a.
 
 les déchets ne sont pas mélangés avec des déchets spéciaux;
@@ -1938,11 +1950,7 @@ les déchets sont constitués pour au moins 95 pour cent poids de pierres ou de
 matières minérales telles que béton, tuiles, fibrociment, verre, gravats ou
 déblais provenant de la réfection de routes;
 
-Traitement des déchets
-
 c.
-
-814.600
 
 les métaux, les matières plastiques, le papier, le bois et les textiles en ont
 préalablement été retirés dans la mesure où le permettent l’état de la technique et les conditions d’exploitation, et pour autant que cela soit économiquement supportable.
@@ -1951,7 +1959,75 @@ préalablement été retirés dans la mesure où le permettent l’état de la t
 
 d’excavation et déblais non pollués est autorisé dans la mesure où il n’est pas possible de les utiliser pour des remises en culture.
 
+13
+
+Résidus vitrifiés
+
+Le stockage définitif de résidus vitrifiés en décharge contrôlée pour matériaux inertes
+n’est autorisé que si:
+a.
+
+les déchets vitrifiés résultent d’un processus qui produit une masse fondue
+homogène. C’est généralement le cas lorsque la masse fondue atteint une
+température minimale de 1200 °C;
+
+b.
+
+la teneur en oxyde de silicium est de 25 % poids au minimum et le rapport
+pondéral entre l’oxyde de silicium et l’oxyde de calcium est de 0,54 au
+minimum;
+
+c.
+
+les résidus vitrifiés ne sont pas moulus avant d’être stockés définitivement;
+
+d.
+
+la solubilité des résidus vitrifiés est assez faible pour que, s’ils sont lixiviés à
+90 °C pendant trois jours, les concentrations obtenues dans le lixiviat soient
+inférieures à 12 mg/l pour le silicium et à 15 mg/l pour le calcium. Le test de
+lixiviation est effectué sur la fraction de résidus vitrifiés moulus dont la taille
+se situe entre 100 et 125 μm. L’analyse porte sur 50 mg de résidus moulus
+dissous dans 100 ml d’eau;
+
+e.
+
+les métaux contenus dans les déchets sous forme de particules sont récupérés, conformément à l’état de la technique, avant, pendant ou après l’application du processus thermique;
+
+27
+
+814.600
+f.
+
+Protection de l'équilibre écologique
+
+la teneur en métaux lourds des résidus vitrifiés n’excède pas les valeurs limites suivantes:
+Métal lourd
+
+Valeur limite
+
+Plomb
+Cadmium
+Chrome
+Cuivre
+Nickel
+Zinc
+
+1000 mg/kg
+10 mg/kg
+4000 mg/kg
+3000 mg/kg
+500 mg/kg
+6000 mg/kg
+
+Dans le cadre de l’autorisation d’exploiter, l’autorité peut, en accord avec
+l’office fédéral, admettre de cas en cas des teneurs en métaux lourds supérieures si la vitrification est plus respectueuse de l’environnement que ne le
+serait un autre mode d’élimination;
+g.
+
 2
+
+les résidus vitrifiés sont stockés de manière à exclure tout échange de substances avec d’autres déchets.
 
 Décharges contrôlées pour résidus stabilisés
 
@@ -1977,16 +2053,16 @@ peuvent produire ni gaz, ni substances très solubles dans l’eau.
 4 Le lixiviat des déchets doit être soumis à une analyse chimique, consistant en deux
 tests distincts, qui doit faire apparaître que les valeurs limites applicables aux substances figurant dans les tableaux suivants ne sont pas dépassées. Pour effectuer le
 test no 1, on utilise comme agent de lixiviation de l’eau saturée en continu de gaz
-carbonique, pour le test no 2, de l’eau distillée. Il n’est pas nécessaire de vérifier que
-sont respectées les valeurs limites pour lesquelles il a pu être prouvé, au vu de la
-composition et de l’origine des déchets, que leur dépassement est impossible. L’office édicte des directives sur la manière d’effectuer les tests.
 
-27
+28
 
 814.600
 
-Protection de l'équilibre écologique
+Traitement des déchets
 
+carbonique, pour le test no 2, de l’eau distillée. Il n’est pas nécessaire de vérifier que
+sont respectées les valeurs limites pour lesquelles il a pu être prouvé, au vu de la
+composition et de l’origine des déchets, que leur dépassement est impossible. L’office édicte des directives sur la manière d’effectuer les tests.
 Test no 1
 Substance
 
@@ -2079,16 +2155,15 @@ b.
 au vu de la composition et de l’origine des déchets, que ceux-ci ne peuvent
 être toxiques.
 
-6 L’autorité peut renforcer les valeurs limites au sens de l’al. 3, let. a et b, pour des
-
-déchets de même type remis par un détenteur si:
-
-28
-
-Traitement des déchets
+29
 
 814.600
 
+Protection de l'équilibre écologique
+
+6 L’autorité peut renforcer les valeurs limites au sens de l’al. 3, let. a et b, pour des
+
+déchets de même type remis par un détenteur si:
 a.
 
 le détenteur en remet plus de 500t par an;
@@ -2120,7 +2195,7 @@ Décharges contrôlées bioactives
 
 a.
 
-déchets admissibles en décharge contrôlée pour matériaux inertes41 (ch. 1);
+déchets admissibles en décharge contrôlée pour matériaux inertes42 (ch. 1);
 
 b.
 
@@ -2134,15 +2209,7 @@ d.
 
 autres déchets, lorsque leur composition, leur solubilité dans l’eau et leur
 comportement sont comparables à ceux des déchets au sens des let. a à c, et à
-l’exclusion des déchets spéciaux;
-
-e.
-
-Abrogée;
-
-f
-
-Abrogée.
+l’exclusion des déchets spéciaux.
 
 2 L’autorité peut autoriser le détenteur d’une décharge contrôlée bioactive à stocker
 
@@ -2152,7 +2219,9 @@ résidus stabilisés vers d’autres déchets et inversement.
 
 bioactive à stocker définitivement une quantité limitée d’un déchet spécial donné, si:
 
-41
+42
+
+30
 
 a.
 
@@ -2168,13 +2237,10 @@ il a été prouvé que sa composition, sa solubilité dans l’eau et son compor
 
 RO 1991 1370
 
-29
+Traitement des déchets
 
 814.600
-
-Protection de l'équilibre écologique
-
-Annexe 2
+Annexe 243
 (art. 30)
 
 Dispositions applicables au site, à l’aménagement
@@ -2198,44 +2264,54 @@ ainsi que des effets possibles du vieillissement et des intempéries.
 
 des risques de crue, de chute de pierres, de glissement de terrain, d’avalanche ou à
 des risques d’érosion particulièrement importants.
-4 Il devra être prouvé que le site prévu ne se trouve pas dans une région présentant
+4 Il devra être prouvé que le site prévu se trouve hors du secteur Au de protection des
+eaux au sens de l’art. 29, al. 1, let. a, de l’ordonnance du 28 octobre 1998 sur la
+protection des eaux44, sous réserve de l’al. 5.
+5 Les décharges contrôlées pour matériaux inertes peuvent être aménagées dans la
 
-les caractéristiques suivantes:
+zone attenante du secteur Au de protection des eaux dans les cas suivants:
 a.
 
-région dans laquelle se trouvent des roches meubles où se forment des nappes d’eau souterraines qui se prêtent à l’approvisionnement en eau ou région
-qui se prête à l’alimentation artificielle des nappes d’eau souterraines, ainsi
-que les terrains situés à proximité immédiate de ces régions;
+il existe une barrière géologique naturelle, pour une grande part homogène et
+d’une épaisseur d’au moins 2 m (coefficient de perméabilité moyen k de
+1,0 × 10-7 m/s au plus dans toutes les directions);
 
 b.
 
-région karstique dont les eaux souterraines ont de l’importance pour l’approvisionnement en eau potable;
+le sous-sol est amélioré par la mise en place d’au moins trois couches de
+pose minérales homogènes appliquées l’une après l’autre selon les règles de
+l’art du génie civil, dont l’épaisseur totale est d’au moins 60 cm (coefficient
+de perméabilité moyen k de 1,0 × 10-8 m/s au plus).
 
-c.
+5bis En ce qui concerne les décharges contrôlées pour résidus stabilisés et les décharges contrôlées bioactives, il devra en outre être prouvé:
 
-région où se trouvent des terrains meubles et fissurés contenant des eaux souterraines et situés dans le bassin d’alimentation de sources dont l’exploitation
-en vue de l’approvisionnement en eau potable présente un intérêt public.
+a.
 
-5 Il devra être prouvé que les caractéristiques du sous-sol font apparaître comme
+43
+44
 
-improbable toute infiltration des eaux de lixiviation. En règle générale, la preuve est
-faite lorsqu’on se trouve en présence de couches naturelles, pour une grande part
-homogènes, dont l’épaisseur est d’au moins 7 m, et le coefficient de perméabilité k,
-de 1 × 10-7 m/s au plus. Si l’épaisseur des couches naturelles est inférieure à 7 m, il
-sera possible de tenir compte de couches supplémentaires réalisées artificiellement
-selon les règles de l’art du génie civil.
+qu’il existe une barrière géologique naturelle, pour une grande part homogène et d’une épaisseur d’au moins 7 m (coefficient de perméabilité moyen k
+de 1,0 × 10-7 m/s au plus dans toutes les directions); ou
 
-30
+Mise à jour selon le ch. I de l'O du 8 juin 2007 (RO 2007 2929).
+RS 814.201
 
-Traitement des déchets
+31
 
 814.600
+b.
 
-6 Les preuves au sens des al. 3 à 5 devront être fournies à l’aide des résultats d’études
+Protection de l'équilibre écologique
 
-géologiques et hydrogéologiques. En ce qui concerne les décharges contrôlées pour
-matériaux inertes, il sera simplement nécessaire, parmi les preuves au sens des al. 3 à
-5, de fournir la preuve au sens de l’al. 4 ou 5.
+qu’il existe une barrière géologique naturelle, pour une grande part homogène et d’une épaisseur d’au moins 2 m (coefficient de perméabilité moyen k
+de 1,0 × 10-7 m/s au plus dans toutes les directions) et qu’elle sera complétée
+par au moins trois couches de pose minérales homogènes appliquées l’une
+après l’autre selon les règles de l’art du génie civil, dont l’épaisseur totale est
+d’au moins 60 cm (coefficient de perméabilité moyen k de 1,0 × 10-8 m/s au
+plus).
+
+6 Les preuves au sens des al. 3 à 5bis doivent être fournies à l’aide des résultats
+d’études géologiques et hydrogéologiques.
 7 L’aménagement de décharges contrôlées bioactives souterraines est interdit.
 
 2
@@ -2262,7 +2338,8 @@ Etanchéification
 1 Les décharges contrôlées seront étanchées au fond et sur les talus. Cette disposition
 
 ne s’applique pas aux décharges contrôlées pour matériaux inertes pour lesquelles a
-été fournie la preuve au sens du ch. 1, al. 4.
+été fournie la preuve au sens du ch. 1, al. 4, ou dont le sous-sol a été amélioré
+conformément au ch. 1, al. 5, let. b.
 2 Lorsqu’une décharge contrôlée doit être étanchée et qu’elle est aménagée par éta-
 
 pes, chaque étape sera étanchée séparément. Cette disposition s’applique également
@@ -2275,8 +2352,14 @@ de drainage. En règle générale, l’une des étanchéifications suivantes ser
 
 a.
 
+32
+
 étanchéification minérale: elle doit avoir une épaisseur d’au moins 80 cm et
 un coefficient de perméabilité k inférieur ou égal à 1 × 10–9 m/s, et doit consister en trois couches au moins, chaque couche devant être compactée individuellement et protégée contre le risque de dessèchement;
+
+Traitement des déchets
+
+814.600
 
 b.
 
@@ -2290,12 +2373,8 @@ c.
 étanchéification au moyen de feuilles en matière plastique: elle doit avoir une
 épaisseur d’au moins 2,5 mm et recouvrir une étanchéification minérale au
 sens de la let. a d’une épaisseur d’au moins 50 cm;
-31
 
-814.600
 d.
-
-Protection de l'équilibre écologique
 
 autres types d’étanchéification: il devra être prouvé au moyen d’essais effectués en laboratoire et in situ que l’efficacité de ces étanchéifications est au
 moins équivalente à celle des étanchéifications au sens des let. a à c.
@@ -2347,19 +2426,18 @@ devront à tout moment pouvoir être contrôlés et faire l’objet de travaux d
 6 Les eaux de lixiviation qui ont été collectées et évacuées devront être déversées
 
 dans un exutoire ou dans une station d’épuration des eaux usées, après avoir fait si
-nécessaire l’objet d’un traitement approprié. Les eaux de lixiviation collectées à l’intérieur même du corps de la décharge contrôlée devront être déversées à part. Les
+nécessaire l’objet d’un traitement approprié. Les eaux de lixiviation collectées à l’in33
+
+814.600
+
+Protection de l'équilibre écologique
+
+térieur même du corps de la décharge contrôlée devront être déversées à part. Les
 installations devront permettre pour chaque déversement le prélèvement d’échantillons et la réalisation de mesures de débit.
 7 Si les eaux de lixiviation sont destinées à être déversées dans un exutoire, on pren-
 
 dra les mesures de construction nécessaires pour garantir qu’elles puissent à tout
 moment être traitées ou amenées à une station d’épuration des eaux usées.
-
-32
-
-Traitement des déchets
-
-814.600
-
 8 Les ruisseaux qui traversent le périmètre de la décharge contrôlée seront captés et,
 
 au plus tard une fois la décharge contrôlée définitivement fermée, déviés de manière
@@ -2406,10 +2484,4 @@ que l’utilisation prévue ne puisse, même à long terme, endommager l’étan
 vironnement naturel et, si le site n’est pas destiné à l’agriculture, on y plantera une
 végétation aussi proche que possible de la végétation naturelle.
 
-33
-
-814.600
-
 34
-
-Protection de l'équilibre écologique
