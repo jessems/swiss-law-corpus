@@ -1,144 +1,111 @@
 ---
 jurisdiction: "BL"
 number: "427.11"
-title: "Verordnung über Bewilligungsgebühren für Abfallanlagen"
+title: "Verordnung über Bewilligungs- und Kontrollgebühren im Abfallwesen"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/8862/de"
+version: "2007-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/427.11/versions/479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2450"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 427.11
 
-Verordnung
-über Bewilligungsgebühren für Abfallanlagen
+Verordnung<br>über Bewilligungs- und Kontrollgebühren im Abfallwesen
 
-2
+Vom 08.05.2007 (Stand 01.07.2007)
 
-427.11
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 5 Absatz 1 des Finanzhaushaltsgesetzes vom 18. Juni 1987[^2] beschliesst:
 
-§4
-Nicht bewilligte Gesuche
-1
-Für Gesuche, die abgelehnt werden müssen, wird die ganze Gebühr erhoben.
-2
-Wird ein Gesuch vor Ablauf der Prüfung zurückgezogen, so wird die Gebühr
-entsprechend dem eingesparten Arbeitsaufwand reduziert.
+###### § 1 Bewilligungsgebühren
 
-Vom 14. September 1993
-§5
-Änderung und Erneuerung von Bewilligungen
-Für die Änderung bestehender Bewilligungen und für die Erneuerung befristeter
-Bewilligungen wird die Hälfte der ordentlichen Gebühr erhoben.
-GS 31.356
+<sup>1</sup> Für die Erteilung von Betriebsbewilligungen bei Abfallanlagen gemäss § 27 des Umweltschutzgesetzes Basel-Landschaft vom 27. Februar 1991 [^3] gelten folgende Gebühren:
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 44 des Umweltschutzgesetzes Basel-Landschaft vom 27. Februar 19911 und § 24 des Verwaltungsverfahrensgesetzes vom 13. Juni 19882, beschliesst:
-§1
-Geltungsbereich
-Diese Verordnung regelt die Gebühren der Bau- und Umweltschutzdirektion für
-die Prüfung und die Erteilung von Bewilligungen:
-a. zur Annahme und Behandlung von Sonderabfällen,
-b. zum Betrieb von Abfallbehandlungsanlagen,
-c. zur Errichtung und zum Betrieb von Deponien.
-§2
-Ordentliche Gebühren
-1
-Die ordentlichen Gebühren werden entsprechend dem Umfang der Anlage bzw.
-dem Bearbeitungsaufwand erhoben. Sie sind im Anhang zu dieser Verordnung
-aufgeführt.
-2
-Auslagen werden gesondert berechnet, jedoch zusammen mit der Gebühr
-erhoben.
+- a. für kleine, technisch einfache Anlagen mit wenigen Abfallkategorien: 800 Fr.
+- b. für mittelgrosse, technisch durchschnittlich ausgestattete Anlagen mit mehreren Abfallkategorien: 1200 Fr.
+- c. für grosse oder technisch komplexe Abfallanlagen mit umfangreichem Materialkatalog sowie für Anlagen mit neuen Technologien: 1800 Fr.
 
-§6
-Gebührenverfügung; Rechtsmittel
-1
-Die Gebühren werden im Rahmen des Entscheides über die Bewilligung des
-Gesuchs oder in einer speziellen Verfügung erhoben.
-2
-Gegen die Gebührenfestlegung kann innert 10 Tagen beim Regierungsrat
-Beschwerde eingereicht werden.
-§7
-Fälligkeit, Verzugszins
-1
-Die Zahlungsfrist für rechtskräftig verfügte Gebühren beträgt 30 Tage.
-2
-Nach Ablauf der Zahlungsfrist wird ein Verzugszins erhoben. Die Höhe richtet
-sich nach dem für die Staatssteuer geltenden Zinssatz.
-3
-Die Mahngebühren betragen für die erste Mahnung 20 Franken, für jede weitere
-Mahnung 40 Franken.
-§8
-Aufhebung bisherigen Rechts
-Die Regierungsratsverordnung über die Gebühren für Materialgruben und Abfallbeseitigungsanlagen vom 22. September 19811 wird aufgehoben.
-§9
-Inkrafttreten
-Diese Verordnung tritt am 1. Oktober 1993 in Kraft.
+<sup>2</sup> Für die Erteilung der Errichtungsbewilligung bei Deponien gemäss Artikel 21 der Technischen Verordnung über Abfälle vom 10. Dezember 1990[^4]: 2500 Fr.
 
-§3
-Zusatzgebühren
-1
-Zusatzgebühren entsprechend dem Zeitaufwand werden erhoben, wenn:
-a. der für die Bearbeitung eines Gesuches nötige Aufwand den mit der ordentlichen Gebühr abgegoltenen Aufwand wesentlich übersteigt,
-b. Arbeiten wegen mangelhafter Unterlagen des Gesuchstellers bzw. der Gesuchstellerin wiederholt oder selbst erledigt werden müssen.
-2
-3
-...
+###### § 2 Kontrollgebühren
 
-1
-2
-3
+<sup>1</sup> Für die Kontrolle von Abfallanlagen, welche eine Betriebsbewilligung gemäss § 27 des Umweltschutzgesetzes Basel-Landschaft vom 27. Februar 1991[^5] benötigen, gelten folgende Gebühren:
 
-GS 30.787, SGS 780
-GS 29.677, SGS 175
-Aufgehoben am 26. November 1996 (GS 32.681), mit Wirkung ab 1. Januar 1997.
+- a. für kleine, technisch einfache Anlagen: 200 Fr.
+- b. für mittelgrosse, technisch durchschnittlich ausgestattete Anlagen: 500 Fr.
+- c. für grosse oder technisch komplexe Abfallanlagen sowie für Anlagen mit neuen Technologien: 900 Fr.
 
-58 - 1.1.1997
+<sup>2</sup> Für Kontrollen der Abfallbewirtschaftung bei Industrie- und Gewerbebetrieben, die sich einer für die Branche geltenden Vollzugsvereinbarung nicht anschliessen, werden Gebühren nach dem erforderlichen Zeitaufwand zu kostendeckenden Stundensätzen erhoben.
 
-1
+###### § 3 Erlass von Sanierungs- und Räumungsverfügungen
 
-GS 27.748
+<sup>1</sup> Für den Erlass von Sanierungs- und Räumungsverfügungen werden Gebühren nach dem erforderlichen Zeitaufwand zu kostendeckenden Stundensätzen erhoben.
 
-3
+###### § 4 Gebührenerhöhung
 
-427.11
+<sup>1</sup> Die Gebühren gemäss § 1 und § 2 Absatz 1 werden entsprechend dem zusätzlichen Zeitaufwand erhöht, wenn:
 
-Anhang (zu § 2)
-Gebührentarif
-1. Die Gebühren für die Erteilung von Bewilligungen zur Annahme und Behandlung von Sonderabfällen (Artikel 16 der Verordnung vom 12. November 19861 über den Verkehr mit Sonderabfällen) betragen:
-a. Empfängerbewilligungen für bis zu fünf VVS-Codes
-450 Fr.
-b. Empfängerbewilligungen für 6–25 VVS-Codes
-700 Fr.
-c. Empfängerbewilligungen für mehr als 25 VVS-Codes
-950 Fr.
-2. Die Gebühren für die Erteilung von Betriebsbewilligungen für Abfallanlagen
-(§ 27 des Umweltschutzgesetzes Basel-Landschaft vom 27. Februar
-19912) betragen:
-a. Bewilligungen für einfache Anlagen mit bekanntem
-Tätigkeitsbereich und geringen Stoffflüssen
-350 Fr.
-b. Bewilligungen für durchschnittliche Anlagen
-500 Fr.
-c. Bewilligungen für komplexe Abfallanlagen mit umfangreichen
-Stoffflüssen oder neuer Technologie
-750 Fr.
-3. Die Gebühren für die Erteilung von Errichtungs- und Betriebsbewilligungen
-für Deponien (Artikel 21 der Technischen Verordnung über Abfälle vom 10.
-Dezember 19903) betragen:
-a. Betriebsbewilligungen für bereits bestehende Deponien
-500 Fr.
-b. Errichtungs- bzw. Betriebsbewilligungen für neue Deponien je 750 Fr.
+- a. der für die Bearbeitung eines Gesuches nötige Aufwand den mit der Bewilligungsgebühr abgegoltenen Aufwand wesentlich übersteigt,
+- b. Arbeiten wegen mangelhafter Unterlagen des Gesuchstellers bzw. der Gesuchstellerin wiederholt oder selbst erledigt werden müssen,
+- c. der effektive Kontrollaufwand den mit der Kontrollgebühr abgegoltenen Aufwand wesentlich übersteigt.
 
-1
-2
-3
+<sup>2</sup> Der zusätzliche Zeitaufwand wird zu kostendeckenden Stundensätzen in Rechnung gestellt.
 
-SR 814.014
-GS 30.787, SGS 780
-SR 814.015
+###### § 5 Gebührenreduktion
 
-58 - 1.1.1997
+<sup>1</sup> Für die Änderung oder die Erneuerung von Bewilligungen wird die Hälfte der Bewilligungsgebühr gemäss § 1 erhoben.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen unter § 4.
+
+###### § 6 Abgelehnte oder zurückgezogene Gesuche
+
+<sup>1</sup> Für Gesuche, die abgelehnt werden, wird die ganze Bewilligungsgebühr erhoben.
+
+<sup>2</sup> Wird ein Gesuch vor Erteilung der Bewilligung zurückgezogen, so kann der effektive Aufwand in Rechnung gestellt werden.
+
+###### § 7 Erfolglose Kontrollen, Nachkontrollen
+
+<sup>1</sup> Können Kontrollen auf Grund des Verhaltens der Kontrollierten nicht ordnungsgemäss durchgeführt werden, wird die ganze Kontrollgebühr in Rechnung gestellt.
+
+<sup>2</sup> Bei Beanstandungen, Sanierungs- oder Räumungsverfügungen wird der Zeitaufwand für die Nachkontrollen zu kostendeckenden Stundensätzen in Rechnung gestellt.
+
+###### § 8 Sachauslagen und Laboruntersuchungen
+
+<sup>1</sup> Sachauslagen und Laboruntersuchungen werden nach dem effektiven Aufwand zusätzlich in Rechnung gestellt.
+
+###### § 9 Fälligkeit, Verzugszins
+
+<sup>1</sup> Die Fälligkeit zur Bezahlung der Gebühren tritt 30 Tage nach der Rechnungsstellung ein.
+
+<sup>2</sup> Nach Eintritt des Fälligkeitstermins wird ein Verzugszins von 5% erhoben.
+
+<sup>3</sup> Die Mahngebühren betragen ab der zweiten und für jede weitere Mahnung 60 Fr.
+
+###### § 10 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 14. September 1993[^6] über Bewilligungsgebühren für Abfallanlagen wird aufgehoben.
+
+###### § 11 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2007 in Kraft.
+
+GS 36.0104
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 08.05.2007 | 01.07.2007 | Erlass | Erstfassung | GS 36.0104 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 08.05.2007 | 01.07.2007 | Erstfassung | GS 36.0104 |
+
+[^1]: GS 29.276, SGS 100
+[^2]: GS 29.492, SGS 310
+[^3]: GS 30.787, SGS 780
+[^4]: SR 814.600
+[^5]: GS 30.787, SGS 780
+[^6]: GS 31.356, SGS 427.11
