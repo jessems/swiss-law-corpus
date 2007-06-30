@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96409/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/96410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Loi
 sur la police cantonale
 du 20 janvier 1953
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 sur la proposition du Conseil d'Etat,
@@ -30,6 +31,15 @@ règlements et arrêtés n'est possible, sauf disposition légale expresse contr
 que pour la mise en œuvre d'un moyen de contrainte. Demeurent réservés les
 cas de force majeure où un danger sérieux pour l'ordre public pourrait
 directement résulter de l'inobservation d'une prescription.
+Art. 1a3
+Violence domestique
+Lorsque la commission d'un acte de violence domestique est avérée ou
+vraisemblable, l'officier de service de la police cantonale est l'autorité
+compétente au sens de l'article 28b du Code civil suisse pour ordonner
+l'expulsion immédiate de l'auteur de l'atteinte, s'il est nécessaire d'agir sans
+délai et si aucune autre mesure moins contraignante n'est propre à écarter le
+danger eu égard à la situation de l'agresseur et de l'agressé.
+La procédure est arrêtée dans l'ordonnance de la loi sur la police cantonale.
 Art. 2
 Subordination
 Le corps de la police cantonale est organisé militairement. Il est placé
@@ -42,7 +52,9 @@ a) la gendarmerie;
 b) la police de sûreté;
 c) les services généraux.
 Son effectif est fixé par l'ordonnance.
-Art. 4
+
+550.1
+-2Art. 4
 Commandement. Etat-major
 Le chef de la police cantonale porte le titre de commandant. Il a à sa
 disposition un état-major et le personnel de bureau nécessaire ordinairement
@@ -53,9 +65,7 @@ Les présidents de commune et les tribunaux de police peuvent requérir l'aide
 de la police cantonale lorsque la police communale est absente ou
 impuissante. Dans ce cas, la police cantonale peut aussi intervenir d'office;
 elle prend contact avec les autorités communales.
-
-550.1
--2Les polices communales sont également tenues, en cas de besoin, de prêter
+Les polices communales sont également tenues, en cas de besoin, de prêter
 aide à la police cantonale, si celle-ci le requiert.
 Lorsqu'il y a coopération des deux polices dans une même action, c'est en
 principe la police cantonale qui assume la direction.
@@ -95,7 +105,9 @@ Conditions d'admission
 Pour être admis dans la gendarmerie, il faut:
 a) être citoyen suisse;
 b) être soldat suisse incorporé dans une des armes de l'élite;
-c) en règle générale, ne pas être âgé de plus de 25 ans;
+
+550.1
+-3c) en règle générale, ne pas être âgé de plus de 25 ans;
 d) avoir une bonne instruction primaire et connaître si possible les deux
 langues du canton;
 e) justifier d'une bonne conduite;
@@ -106,9 +118,7 @@ Nomination
 Le Conseil d'Etat nomme les officiers, sous-officiers et agents de la police
 cantonale sur la proposition du chef du Département de la sécurité et des
 institutions.
-
-550.1
--3Les nominations sont faites pour la durée de quatre ans ou jusqu'à la fin de la
+Les nominations sont faites pour la durée de quatre ans ou jusqu'à la fin de la
 période administrative en cours. L'engagement part de la date d'entrée comme
 aspirant. A défaut d'avertissement donné de part ou d'autre par écrit, trois mois
 avant leur expiration, les engagements sont considérés comme renouvelés de
@@ -147,7 +157,9 @@ de ces cours dont il établit le programme d'instruction. Celui-ci doit être
 approuvé par le Conseil d'Etat. Les officiers, sous-officiers et agents de la
 police cantonale peuvent être astreints à suivre les cours de l'Institut suisse de
 police et d'autres cours similaires.
-Art. 15
+
+550.1
+-4Art. 15
 Promotions
 L'avancement a lieu en tenant compte des aptitudes et des années de service. Il
 peut toutefois être dérogé à cette règle lorsque des mérites exceptionnels, des
@@ -158,11 +170,7 @@ Art. 161
 Tâches communales
 La police locale incombe à la commune qui peut l'exercer par une police
 communale.
-
-550.1
--41
-
-Art. 16bis Collaboration des polices cantonale et communale
+Art. 16bis1 Collaboration des polices cantonale et communale
 Si les circonstances le justifient et contre rétribution, la police cantonale peut,
 par convention, s'acquitter de certaines tâches de police locale que la
 commune n'est pas en mesure d'accomplir, soit par ses propres moyens, soit
@@ -199,7 +207,9 @@ parties, témoins ou experts, sur les constatations se rapportant à leurs
 obligations ou faites en raison de leurs fonctions ou dans l'accomplissement de
 leur service, qu'avec l'autorisation du chef du Département de la sécurité et
 des institutions.
-Cette autorisation est nécessaire, même après la cessation des rapports de
+
+550.1
+-5Cette autorisation est nécessaire, même après la cessation des rapports de
 service.
 Le recours au Conseil d'Etat dans les vingt jours est réservé.
 Art. 20
@@ -211,9 +221,7 @@ Art. 21
 Services spéciaux
 Ils ne peuvent prétendre à aucun supplément de traitement du fait de services
 exceptionnels.
-
-550.1
--5Art. 22
+Art. 22
 Flagrant délit
 Les membres de la police cantonale peuvent, s'il y a péril en la demeure,
 appréhender toute personne:
@@ -252,7 +260,9 @@ Art. 26
 Recours aux armes
 En service, les membres de la police cantonale sont constamment armés.
 L'usage des armes n'est autorisé qu'en cas de nécessité.
-Il sera judicieux et proportionné aux circonstances.
+
+550.1
+-6Il sera judicieux et proportionné aux circonstances.
 Dans l'exercice de ses fonctions, la police ne fera usage de ses armes que dans
 les cas suivants:
 1. lorsqu'elle est l'objet d'une attaque sérieuse ou que cette attaque est
@@ -266,9 +276,7 @@ l'arrestation par la fuite;
 La police est tenue de porter secours à celui qu'elle a blessé. L'agent qui a dû
 faire usage de l'arme avise immédiatement le commandant par la voie de
 service.
-
-550.1
--6Art. 27
+Art. 27
 Constatations par un agent
 Les faits constatés personnellement par un agent de la police cantonale font
 foi, jusqu'à preuve du contraire, en matière de contravention aux lois
@@ -296,13 +304,17 @@ qui édictera les dispositions nécessaires à son application
 Ainsi adoptée en seconds débats, en Grand Conseil, à Sion, le 20 janvier 1953.
 Le président du Grand Conseil: F. Imhof
 Les secrétaires: Al. Theytaz, L. Stoffel
-Intitulé et modifications
+
+550.1
+-7Intitulé et modifications
 L sur la police cantonale du 20 janvier 1953
 1
 modification du 23 novembre 1995: n.: 16bis; n.t.:
 1, 3, 8, 16.
 2
 modification du 16 septembre 2004: n.t.: art. 25
+3
+modification du 15 mars 2007: n.: art. 1a
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -313,6 +325,8 @@ RO/VS 1954, 11
 1.1.1955
 RO/VS 1996, 77
 BO No 3/2005
+BO No 14/2007
 
 1.5.1996
 1.1.2005
+1.7.2007
