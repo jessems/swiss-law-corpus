@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/58224/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/58226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -180,10 +180,10 @@ Liegt der gesamte Anspruch auf Prämienverbilligung unter 300 Franken, wird der 
 Dies gilt auch bei einem Gesamtanspruch im Sinn von § 5 Absatz 2 des Prämienverbilligungsgesetzes.
 § 7a 25
 
-Meldung an die kantonale Steuerverwaltung
+Meldung an die Dienststelle Steuern des Kantons 25a
 
 Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer
-vom 14. Dezember 1990 26 meldet die Ausgleichskasse der kantonalen Steuerverwaltung diejenigen
+vom 14. Dezember 1990 26 meldet die Ausgleichskasse der Dienststelle Steuern des Kantons 25a diejenigen
 Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
 
 V. Schlussbestimmungen
@@ -235,6 +235,10 @@ Der Staatsschreiber: Baumeler
 23 Eingefügt durch Änderung vom 14. Mai 2002, in Kraft seit dem 1. Juni 2002 (G 2002 142).
 24 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
 25 Eingefügt durch Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
+25a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale
+Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
+
 26 SR 642.11
 
 Tabelle der Änderungen der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 (G 1995 502)
