@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "374"
 title: "Verordnung über die Bestellung und die Tätigkeit der Vertrauensärzte im Zivilschutz"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/54266/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/54267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10200"
 format: "pdf"
 ---
@@ -24,11 +24,11 @@ beschliesst:
 
 Vertrauensärzte
 
-Das kantonale Amt für Militär und Zivilschutz 3 bezeichnet im Einvernehmen mit dem Kantonsarzt zehn
-Vertrauensärzte der Gemeinden. Sie sind zugleich auch die Kursärzte der vier regionalen Ausbildungszentren
-Blattig, Hitzkirch, Schötz und Schüpfheim und des kantonalen Zivilschutzausbildungszentrums Sempach.
-Zudem ist der zum Einsatz kommende UC-Vorsitzende der militärischen Aushebung Vertrauensarzt des
-Zivilschutzes.
+Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug 3 bezeichnet im Einvernehmen mit dem
+Kantonsarzt zehn Vertrauensärzte der Gemeinden. Sie sind zugleich auch die Kursärzte der vier regionalen
+Ausbildungszentren Blattig, Hitzkirch, Schötz und Schüpfheim und des kantonalen
+Zivilschutzausbildungszentrums Sempach. Zudem ist der zum Einsatz kommende UC-Vorsitzende der
+militärischen Aushebung Vertrauensarzt des Zivilschutzes.
 §2
 
 Aufgaben der Vertrauensärzte
@@ -67,7 +67,7 @@ Die Kommission berät und entscheidet mindestens in Dreierbesetzung.
 
 Der Vorsitzende kann Spezialärzte als Berater zuziehen und von diesen Gutachten einholen.
 
-Das kantonale Amt für Militär und Zivilschutz besorgt das Sekretariat der
+Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug besorgt das Sekretariat der
 Zivilschutzuntersuchungskommission.
 4
 
@@ -84,8 +84,8 @@ Die Berechnung der Kosten für die Tätigkeiten der Kursärzte in den Ausbildung
 Dienstanlässe in den Gemeinden erfolgt nach den Vorschriften des Bundesamtes für Zivilschutz.
 2
 
-Das kantonale Amt für Militär und Zivilschutz erstellt einen Auszug der einschlägigen Positionen des
-SUVA-Tarifs.
+Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug erstellt einen Auszug der einschlägigen
+Positionen des SUVA-Tarifs.
 3
 
 §6
@@ -134,8 +134,8 @@ Der Staatsschreiber: Baumeler
 * G 1993 307
 1 SR 522.5
 2 SRL Nr. 370
-3 Gemäss Änderung vom 11. Juni 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
-der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 1, 4 und 5 die Bezeichnung «Amt für
-Zivilschutz» durch «Amt für Militär und Zivilschutz» ersetzt.
+3 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1, 4 und 5 die Bezeichnung «Amt für Militär
+und Zivilschutz» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
 4 SR 520.11
 5 V XVII 429 (SRL Nr. 374)
