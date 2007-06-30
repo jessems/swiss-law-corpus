@@ -4,8 +4,8 @@ sr: "172.010.421"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/269"
 title: "Ordinanza del 28 maggio 2003 concernente la consulenza interna da parte di quadri con esperienza dell'Amministrazione federale"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/269/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-269-20030701-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/269/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-269-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente la consulenza interna da parte di quadri
 con esperienza dell’Amministrazione federale
-del 28 maggio 2003 (Stato 1° luglio 2003)
+del 28 maggio 2003 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55 della legge federale del 21 marzo 19971 sull’organizzazione del
@@ -51,8 +51,7 @@ La consulenza interna effettuata dai consulenti senior serve a:
 a.
 
 mettere a disposizione delle unità amministrative dell’Amministrazione
-federale prestazioni in materia di consulenza qualitativamente elevate e
-economiche, nonché a istituire la possibilità di utilizzare in modo mirato le
+federale prestazioni in materia di consulenza qualitativamente elevate e economiche, nonché a istituire la possibilità di utilizzare in modo mirato le
 conoscenze interne all’Amministrazione;
 
 b.
@@ -63,8 +62,7 @@ nuovi quadri;
 c.
 
 mantenere la motivazione e il rendimento dei quadri con esperienza
-dell’Amministrazione federale mediante nuove sfide e un’impostazione
-flessibile del lavoro;
+dell’Amministrazione federale mediante nuove sfide e un’impostazione flessibile del lavoro;
 
 d.
 
@@ -79,7 +77,6 @@ RS 172.220.1
 1
 
 172.010.421
-
 Art. 3
 
 Organizzazione dell’Amministrazione federale
@@ -95,22 +92,24 @@ Unità organizzativa
 
 1 I consulenti senior sono raggruppati in un’unità organizzativa centrale.
 2 L’unità organizzativa è subordinata al Dipartimento federale delle finanze (DFF) e,
-dal profilo amministrativo, all’Ufficio federale del personale (UFPER).
 
+dal profilo amministrativo, all’Ufficio federale del personale (UFPER).
 Art. 5
 
 Organizzazione e direzione
 
-1 L’unità organizzativa si organizza autonomamente secondo principi del partena-
+1 L’unità organizzativa si organizza autonomamente secondo principi del partenaria-
 
-riato.
+to.
 2 È gestita secondo principi di economia aziendale.
 3 Il DFF nomina il direttore su proposta dell’unità organizzativa.
-4 L’unità organizzativa decide, d’intesa con il dipartimento presso il quale è impiegato il quadro interessato, sull’impiego in qualità di consulente senior. Se non vi è
+4 L’unità organizzativa decide, d’intesa con il dipartimento presso il quale è impie-
+
+gato il quadro interessato, sull’impiego in qualità di consulente senior. Se non vi è
 intesa, il DFF funge da mediatore.
 5 Il DFF può designare un comitato consultivo composto di persone interne ed
-esterne all’Amministrazione che affianchi l’unità organizzativa.
 
+esterne all’Amministrazione che affianchi l’unità organizzativa.
 Art. 6
 
 Regolamento
@@ -124,8 +123,7 @@ i principi della gestione;
 
 b.
 
-la distribuzione dei compiti, delle competenze e delle responsabilità
-all’interno dell’unità organizzativa;
+la distribuzione dei compiti, delle competenze e delle responsabilità all’interno dell’unità organizzativa;
 
 c.
 
@@ -203,10 +201,9 @@ Art. 10
 
 Confidenzialità
 
-1I
+1 I contenuti della consulenza e i documenti allestiti nell’ambito di mandati di consu-
 
-contenuti della consulenza e i documenti allestiti nell’ambito di mandati di
-consulenza sono confidenziali.
+lenza sono confidenziali.
 2 Possono essere comunicati soltanto con l’autorizzazione del mandante.
 
 Capitolo 3: Statuto giuridico
@@ -220,15 +217,16 @@ quadri con esperienza adatti a svolgere funzioni di consulenza interna.
 2 I quadri sono adatti a svolgere la funzione di consulenti senior in virtù della loro
 
 esperienza e del loro potenziale. Di norma, essi devono inoltre:
-a.
-
-avere almeno 58 anni;
 
 3
 
 172.010.421
 
 Organizzazione dell’Amministrazione federale
+
+a.
+
+avere almeno 58 anni;
 
 b.
 
@@ -254,12 +252,15 @@ Contratto di lavoro
 contratto di lavoro scritto. Convengono il cambiamento dall’attuale impiego
 all’unità organizzativa conformemente all’articolo 29 dell’ordinanza del 3 luglio
 20013 sul personale federale (OPers).
-2 Il rapporto di lavoro termina di norma al raggiungimento dell’età ordinaria
+2 Il
+
+rapporto di lavoro termina di norma al raggiungimento dell’età ordinaria
 dell’AVS. In singoli casi può essere prolungato sino al compimento del 70° anno di
 età conformemente all’articolo 35 OPers.
-3 Gli ex consulenti senior possono continuare a collaborare con l’unità organizzativa
 
+3 Gli ex consulenti senior possono continuare a collaborare con l’unità organizzativa
 sulla base di mandati.
+
 Art. 13
 
 Condizioni di impiego
@@ -280,15 +281,13 @@ Occupazioni accessorie e attività lucrative accessorie
 
 organizzativa decide conformemente all’articolo 91 OPers4 in merito
 all’autorizzazione di occupazioni accessorie dei consulenti senior.
-2 I consulenti senior che utilizzano l’infrastruttura dell’unità organizzativa per le lo-
 
-ro occupazioni accessorie la indennizzano sulla base dei costi integrali.
+2 I consulenti senior che utilizzano l’infrastruttura dell’unità organizzativa per le loro
+
+occupazioni accessorie la indennizzano sulla base dei costi integrali.
 3 Nell’ambito dell’occupazione accessoria, i consulenti senior non possono accettare
 
 mandati dell’Amministrazione federale.
-4 Comunicano all’unità organizzativa le occupazioni accessorie svolte e i relativi
-
-proventi.
 
 3
 4
@@ -301,9 +300,12 @@ RS 172.220.111.3
 Consulenza interna
 da parte di quadri con esperienza
 
-Art. 15
-
 172.010.421
+
+4 Comunicano all’unità organizzativa le occupazioni accessorie svolte e i relativi
+
+proventi.
+Art. 15
 
 Stipendio
 
@@ -313,13 +315,13 @@ per cento dell’ultimo stipendio percepito nella funzione precedente (stipendio
 riferimento).
 2 Oltre allo stipendio mimino, i consulenti senior ricevono uno stipendio individuale
 
-commisurato alle prestazioni. A tal fine si considerano le giornate di consulenza fornite eccedenti le 80 unità. Se il cumulo dello stipendio minimo e di quello
-commisurato alle prestazioni supera lo stipendio di riferimento, lo stipendio minimo
-è ridotto di conseguenza.
+commisurato alle prestazioni. A tal fine si considerano le giornate di consulenza
+fornite eccedenti le 80 unità. Se il cumulo dello stipendio minimo e di quello commisurato alle prestazioni supera lo stipendio di riferimento, lo stipendio minimo è
+ridotto di conseguenza.
 3 Lo stipendio minimo è versato in 13 parti. Lo stipendio commisurato alle prestazioni è versato sulla base delle prestazioni fornite nel mese precedente.
 4 Lo stipendio in caso di malattia e infortunio è retto dall’articolo 29 LPers e dagli
-articoli 56 e seguenti OPers5. Quale base per il computo e per il versamento si
-considera lo stipendio di riferimento.
+
+articoli 56 e seguenti OPers5. Quale base per il computo e per il versamento si considera lo stipendio di riferimento.
 5 Lo stipendio di riferimento tiene conto degli adeguamenti degli stipendi della
 
 Confederazione.
@@ -328,18 +330,18 @@ Art. 16
 Cassa pensioni
 
 1 I consulenti senior rimangono assicurati presso PUBLICA.
-2 L’unità organizzativa comunica a PUBLICA lo stipendio di riferimento (salario
-determinante conformemente all’O del 25 apr. 20016 concernente l’assicurazione nel
-piano di base della Cassa pensioni della Confederazione e all’O del 25 apr. 20017
-concernente l’assicurazione nel piano complementare della Cassa pensioni della
-Confederazione).
+2 L’unità
+
+organizzativa comunica a PUBLICA lo stipendio di riferimento quale
+salario determinante.6
+
 3 Per la previdenza professionale, lo stipendio di riferimento rimane invariato sino a
 
 un eventuale versamento di una rendita di vecchiaia parziale al consulente senior,
 ma al massimo sino al compimento del 65° anno di età.
-4 L’unità organizzativa e il consulente senior versano a PUBLICA i contributi
-dovuti dal datore di lavoro e dal lavoratore, conformemente alle disposizioni sulla
-previdenza professionale per il personale della Confederazione.
+4 L’unità organizzativa e il consulente senior versano a PUBLICA i contributi dovuti
+
+dal datore di lavoro e dal lavoratore, conformemente alle disposizioni sulla previdenza professionale per il personale della Confederazione.
 
 Capitolo 4: Finanziamento
 Art. 17
@@ -352,11 +354,9 @@ della Confederazione.
 2 L’unità organizzativa non deve lavorare a scopo di lucro.
 5
 6
-7
 
 RS 172.220.111.3
-RS 172.222.034.1
-RS 172.222.034.2
+Nuovo testo giusta il n. II 1 dell'all. all'O del 15 giu. 2007 (RU 2007 2871).
 
 5
 
@@ -366,10 +366,12 @@ Organizzazione dell’Amministrazione federale
 
 3 L’unità organizzativa dispone di un conto provvisorio presso l’UFPER.
 4 All’inizio di ogni anno, il dipartimento che ha impiegato il consulente senior
+
 accredita all’unità organizzativa un importo di base individuale mediante il credito
 «Dienstleistungen Dritter» sino allo scioglimento del contratto di lavoro. L’importo
 di base serve a garantire i costi di gestione, in particolare i salari minimi garantiti. Il
-dipartimento ha la precedenza sulle 80 giornate di consulenza che il consulente senior deve prestare.
+dipartimento ha la precedenza sulle 80 giornate di consulenza che il consulente
+senior deve prestare.
 5 L’unità amministrativa dell’Amministrazione federale che conferisce direttamente
 un mandato all’unità organizzativa o al consulente senior accredita all’unità organizzativa l’importo corrispondente alla prestazione ricevuta mediante la rubrica di
 credito «Dienstleistungen Dritter».
@@ -384,21 +386,20 @@ Art. 19
 
 Modifica del diritto vigente
 
-L’ordinanza dell’11 dicembre 20008 sull’organizzazione del Dipartimento federale
+L’ordinanza dell’11 dicembre 20007 sull’organizzazione del Dipartimento federale
 delle finanze (Org-DFF) è modificata come segue:
 Art. 1 cpv. 1 lett. a n. 5
 ...
 Art. 12 cpv. 3
 ...
-
 Art. 20
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2003.
 
-8
+7
 
 6
 
-RS 172.215.1. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+RS 172.215.1. Le modifiche qui appresso sono inserite nell’O menzionata.
