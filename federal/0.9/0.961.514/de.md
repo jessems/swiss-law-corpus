@@ -4,8 +4,8 @@ sr: "0.961.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/43"
 title: "Abkommen vom 19. Dezember 1996 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die Direktversicherung sowie die Versicherungsvermittlung (mit Anhang)"
 lang: "de"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-43-20040201-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-43-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ Originaltext
 
 Abkommen
 zwischen der Schweizerischen Eidgenossenschaft
-und dem Fürstentum Liechtenstein
-betreffend die Direktversicherung
+und dem Fürstentum Liechtenstein betreffend die
+Direktversicherung sowie die Versicherungsvermittlung1
 Abgeschlossen am 19. Dezember 1996
-Von der Bundesversammlung genehmigt am 21. März 19971
+Von der Bundesversammlung genehmigt am 21. März 19972
 Ratifikationsurkunden ausgetauscht am 9. Juli 1998
 In Kraft getreten am 9. Juli 1998
 
-(Stand am 11. Mai 2004)
+(Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat
 und
@@ -35,20 +35,25 @@ angesichts der Tatsache, dass Liechtenstein seit dem 1. Mai 1995 am Abkommen
 über den Europäischen Wirtschaftsraum (EWR) teilnimmt und auf den 1. Januar
 1996 ein Versicherungsaufsichtsgesetz (VersAG) in Kraft gesetzt hat,
 angesichts der, unter Berücksichtigung der Bestimmungen dieses Abkommens,
-bestehenden Gleichwertigkeit des Aufsichtsrechts im Bereich der Direktversicherungen der Schweiz und Liechtensteins,
-entschlossen, die Hemmnisse für die Aufnahme und Ausübung des direkten Versicherungsgeschäftes in den Hoheitsgebieten der Schweiz und Liechtensteins auf der
-Grundlage der Gegenseitigkeit und der Nichtdiskriminierung zu beseitigen und
-damit zwischen den beiden Staaten und beschränkt auf das beiderseitige Staatsgebiet
-die Niederlassungsfreiheit und die Dienstleistungsfreiheit herzustellen,
+bestehenden Gleichwertigkeit des Aufsichtsrechts im Bereich der Direktversicherungen und der Versicherungsvermittlung der Schweiz und Liechtensteins,3
+entschlossen, die Hemmnisse für die Aufnahme und Ausübung des direkten Versicherungsgeschäftes und der Vermittlertätigkeit in den Hoheitsgebieten der
+Schweiz und Liechtensteins auf der Grundlage der Gegenseitigkeit und der Nichtdiskriminierung zu beseitigen und damit zwischen den beiden Staaten und
+beschränkt auf das beiderseitige Staatsgebiet die Niederlassungsfreiheit und die
+Dienstleistungsfreiheit herzustellen,4
 sind übereingekommen, in Verfolgung dieser Ziele das vorliegende Abkommen zu
 schliessen, und haben zu diesem Zweck zu ihren Bevollmächtigten ernannt:
 (Es folgen die Namen der Bevollmächtigten)
 die nach Bekanntgabe ihrer in guter und gehöriger Form befundenen Vollmachten
 vereinbart haben:
-
 AS 2001 175; BBl 1997 II 1
 1
+Fassung gemäss Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+2
 AS 2001 174
+3
+Fassung gemäss Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+4
+Fassung gemäss Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
 
 1
 
@@ -57,21 +62,37 @@ AS 2001 174
 Versicherungen
 
 A. Grundbestimmungen
-Art. 1
+Art. 15
 
 Ziel des Abkommens
 
 Das Abkommen soll auf der Basis der Gegenseitigkeit die Bedingungen regeln, die
-erforderlich und hinreichend sind, um Versicherungsunternehmen, die ihren Sitz im
-Hoheitsgebiet einer Vertragspartei haben, die Niederlassungs- und Dienstleistungsfreiheit bei der Direktversicherungstätigkeit im Gebiet der anderen Vertragspartei zu
+erforderlich und hinreichend sind, um:
+a)
+
+Versicherungsunternehmen, die ihren Sitz im Hoheitsgebiet einer Vertragspartei haben, die Niederlassungs- und Dienstleistungsfreiheit bei der Direktversicherungstätigkeit im Gebiet der anderen Vertragspartei zu ermöglichen;
+
+b)
+
+Versicherungsvermittlern, die im Hoheitsgebiet einer Vertragspartei registriert sind, ihre Vermittlertätigkeit im Gebiet der anderen Vertragspartei zu
 ermöglichen.
-Art. 2
+
+Art. 26
 
 Sachlicher Geltungsbereich
 
-Dieses Abkommen findet Anwendung auf Versicherungsunternehmen im Bereich
-der Direktversicherung, deren Sitz sich im Hoheitsgebiet der Vertragsparteien befindet und die nach Massgabe des jeweiligen innerstaatlichen Rechts der Aufsicht über
-die privaten Versicherungsunternehmen (Versicherungsaufsicht) unterliegen.
+Dieses Abkommen findet Anwendung auf:
+a)
+
+Versicherungsunternehmen im Bereich der Direktversicherung, deren Sitz
+sich im Hoheitsgebiet der Vertragsparteien befindet und die nach Massgabe
+des jeweiligen innerstaatlichen Rechts der Aufsicht über die privaten Versicherungsunternehmen (Versicherungsaufsicht) unterliegen;
+
+b)
+
+Versicherungsvermittler, die im Hoheitsgebiet der Vertragsparteien registriert sind und die nach Massgabe des jeweiligen innerstaatlichen Rechts der
+Aufsicht über die Versicherungsvermittlung (Vermittleraufsicht) unterliegen.
+
 Art. 3
 
 Räumlicher Geltungsbereich
@@ -85,52 +106,68 @@ Feststellung der Gleichwertigkeit
 
 1 Die Vertragsparteien erklären übereinstimmend, dass ihre Rechtsordnungen im
 
-Bereich des Versicherungsaufsichtsrechts, unter Berücksichtigung der Bestimmungen dieses Abkommens, gleichwertige Regelungen enthalten in bezug auf
+Bereich des Versicherungsaufsichtsrechts und des Vermittleraufsichtsrechts, unter
+Berücksichtigung der Bestimmungen dieses Abkommens, gleichwertige Regelungen
+enthalten in Bezug auf:7
+
+5
+6
+7
+8
+
+2
+
 a)
 
 den Schutz der Versicherten;
 
-b)
+b)8
 
-die Zulassung und Ausübung der Geschäftstätigkeit durch Direktversicherungsunternehmen;
+die Zulassung und Ausübung der Geschäftstätigkeit durch Direktversicherungsunternehmen und Versicherungsvermittler;
 
-c)
+Fassung gemäss Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+Fassung gemäss Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+Fassung gemäss Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+Fassung gemäss Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
 
-die Kontrolle der Geschäftstätigkeit der privaten Versicherungsunternehmen
-durch die Versicherungsaufsichtsbehörde;
+Direktversicherung sowie Versicherungsvermittlung - Abk. mit Liechtenstein
 
+0.961.514
+
+c)9 die Kontrolle der Geschäftstätigkeit der privaten Versicherungsunternehmen
+und der Versicherungsvermittler durch die Versicherungsaufsichtsbehörde;
 d)
 
-die gesetzlich vorgesehenen Massnahmen im Falle von Insolvenz, Verstössen gegen Rechtsnormen und amtliche Anordnungen und bei sonstigen Unregelmässigkeiten in der Geschäftstätigkeit der privaten Versicherungsunternehmen.
+die gesetzlich vorgesehenen Massnahmen im Falle von Insolvenz, Verstössen gegen Rechtsnormen und amtliche Anordnungen und bei sonstigen
+Unregelmässigkeiten in der Geschäftstätigkeit der privaten Versicherungsunternehmen;
 
+e)10 die gesetzlich vorgesehenen Massnahmen im Falle von Verstössen gegen
+Rechtsnormen und amtliche Anordnungen und bei sonstigen Unregelmässigkeiten bei der Geschäftstätigkeit der Versicherungsvermittler.
 2 Diese Feststellung gilt für den Zeitpunkt der Unterzeichnung dieses Abkommens.
 
 Sie ist bei jeder Änderung des innerstaatlichen Rechts gemäss dem Verfahren von
 Artikel 11 zu überprüfen.
-
-2
-
-Direktversicherung - Abk. mit Liechtenstein
-
 Art. 5
-
-0.961.514
 
 Sitzlandprinzip
 
 1 Versicherungsunternehmen mit Sitz im Hoheitsgebiet einer Vertragspartei dürfen
 
 das Versicherungsgeschäft im Gebiet der anderen Vertragspartei durch eine Niederlassung oder im Dienstleistungsverkehr betreiben.
-2 Die zur Ergänzung des innerstaatlichen Rechts notwendigen Bedingungen sind im
+2 Versicherungsvermittler, die im Hoheitsgebiet einer Vertragspartei registriert sind,
 
-Anhang konkretisiert.
+dürfen ihre Tätigkeit im Gebiet der anderen Vertragspartei ausüben.11
+3 Die zur Ergänzung des innerstaatlichen Rechts notwendigen Bedingungen sind im
+
+Anhang konkretisiert.12
 Art. 6
 
 Anwendung innerstaatlichen Rechts
 
 Das innerstaatliche Recht der Vertragsparteien wird angewandt auf Sachverhalte, die
-nicht unter dieses Abkommen fallen, sowie auf Fragen, die zu den unter dieses Abkommen fallenden Sachverhalten gehören, sofern sie von diesem Abkommen nicht
-geregelt werden.
+nicht unter dieses Abkommen fallen, sowie auf Fragen, die zu den unter dieses
+Abkommen fallenden Sachverhalten gehören, sofern sie von diesem Abkommen
+nicht geregelt werden.
 
 C. Vollzug des Abkommens
 Art. 7
@@ -143,16 +180,36 @@ führung der Versicherungsaufsicht in direkter Kontaktnahme zusammen.
 2 Sie übermitteln einander alle Unterlagen und Auskünfte, die für die Ausübung der
 
 Aufsicht zweckdienlich sind, und verpflichten sich, die ausgetauschten Informationen nur zur Erfüllung ihrer Aufsichtsaufgabe zu verwenden.
+
+9
+10
+11
+12
+
+Fassung gemäss Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+Eingefügt durch Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+Eingefügt durch Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+Ursprünglich Abs. 2
+
+3
+
+0.961.514
+
+Versicherungen
+
 3 Die Aufsichtsbehörden sind nicht verpflichtet, Informationen zu übermitteln, mit
 
 denen ein Geschäftsgeheimnis des betreffenden Versicherungsunternehmens offengelegt würde oder deren Übermittlung gegen die öffentliche Ordnung verstiesse.
+4 Die Absätze 1–3 gelten für die Vermittleraufsicht sinngemäss.13
+
 Art. 8
 
 Gemischte Kommission
 
 1 Es wird eine Gemischte Kommission aus Vertretern der Vertragsparteien einge-
 
-setzt, die mit der Durchführung des Abkommens beauftragt ist und in den im Abkommen vorgesehenen Fällen Entscheidungen trifft. Die Kommission handelt in
+setzt, die mit der Durchführung des Abkommens beauftragt ist und in den im
+Abkommen vorgesehenen Fällen Entscheidungen trifft. Die Kommission handelt in
 gemeinsamem Einvernehmen.
 2 Zur reibungslosen Durchführung des Abkommens tauschen die Vertragsparteien
 
@@ -161,18 +218,13 @@ Kommission Konsultationen durch.
 3 Die Gemischte Kommission gibt sich eine Geschäftsordnung.
 4 Der Vorsitz in der Gemischten Kommission wird nach Massgabe der Geschäfts-
 
-ordnung von den beiden Vertragsparteien abwechselnd wahrgenommen. Die Gemischte Kommission wird von ihrem Vorsitzenden auf Antrag einer Vertragspartei
-und nach Massgabe ihrer Geschäftsordnung zu einer Sitzung einberufen, so oft dies
-erforderlich ist.
+ordnung von den beiden Vertragsparteien abwechselnd wahrgenommen. Die
+Gemischte Kommission wird von ihrem Vorsitzenden auf Antrag einer Vertragspartei und nach Massgabe ihrer Geschäftsordnung zu einer Sitzung einberufen, so
+oft dies erforderlich ist.
 5 Die Gemischte Kommission kann Arbeitsgruppen einsetzen, die sie in der Erfül-
 
 lung ihrer Aufgaben unterstützen.
-3
-
-0.961.514
 Art. 9
-
-Versicherungen
 
 Beilegung von Streitigkeiten
 
@@ -194,6 +246,16 @@ der Schweiz oder Liechtensteins sein darf.
 
 anderen Partei an sie gerichteten Aufforderung nicht nach, diese Bestellung innerhalb von zwei Monaten vorzunehmen, so wird der Schiedsrichter auf Antrag der
 letztgenannten Partei vom Präsidenten des Internationalen Gerichtshofes ernannt.
+13
+
+4
+
+Eingefügt durch Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+
+Direktversicherung sowie Versicherungsvermittlung - Abk. mit Liechtenstein
+
+0.961.514
+
 4 Können sich die beiden Schiedsrichter innerhalb von zwei Monaten nach ihrer
 
 Bestellung nicht auf die Wahl eines Obmanns einigen, so wird dieser auf Antrag
@@ -214,17 +276,13 @@ Art. 10
 
 Drittlandbeziehungen
 
-Dieses Abkommen ändert nichts am Verhältnis der Versicherungsunternehmen mit
+1 Dieses Abkommen ändert nichts am Verhältnis der Versicherungsunternehmen mit
+
 Sitz im Hoheitsgebiet der Vertragsparteien zu den Ländern der Europäischen Union
 bzw. des Europäischen Wirtschaftsraumes sowie zu anderen Staaten und umgekehrt.
-
-4
-
-Direktversicherung - Abk. mit Liechtenstein
+2 Absatz 1 gilt für im Hoheitsgebiet der Vertragsparteien registrierte Versicherungsvermittler sinngemäss.14
 
 Art. 11
-
-0.961.514
 
 Entwicklung der innerstaatlichen Rechtsordnung
 
@@ -242,7 +300,17 @@ dieses Abkommen fallenden Bereichen.
 das gute Funktionieren dieses Abkommens. Die Gemischte Kommission empfiehlt
 allfällige Änderungen des Abkommens und beschliesst gegebenenfalls Änderungen
 des Anhangs dieses Abkommens. Diese Beschlüsse sind durch den Austausch diplomatischer Noten zu bestätigen.
+
+14
+
+Eingefügt durch Art. 1 des Abk. vom 20. Juni 2007 (AS 2007 3767).
+
+5
+
+0.961.514
 Art. 12
+
+Versicherungen
 
 Revision des Abkommens
 
@@ -271,12 +339,6 @@ Bern ausgetauscht.
 
 Kraft.
 
-5
-
-0.961.514
-
-Versicherungen
-
 Zu Urkund dessen haben die Bevollmächtigten dieses Abkommen mit ihren Unterschriften versehen.
 Geschehen in Bern, in doppelter Ausfertigung in deutscher Sprache am 19. Dezember 1996.
 
@@ -292,13 +354,13 @@ Michael Ritter
 
 6
 
-Direktversicherung - Abk. mit Liechtenstein
+Direktversicherung sowie Versicherungsvermittlung - Abk. mit Liechtenstein
 
 0.961.514
-Anhang2
+Anhang15
 
 Aufsicht nach dem Sitzlandprinzip
-I. Allgemeines
+I. Versicherungsaufsicht
 Art. 1
 
 Bewilligung
@@ -336,14 +398,16 @@ Art. 3
 
 Zuständigkeit der Aufsichtsbehörden
 
-1. Die Finanzaufsicht über ein Versicherungsunternehmen, einschliesslich der Tätigkeiten, die es über Niederlassungen und im Dienstleistungsverkehr ausübt, liegt in
-der alleinigen Zuständigkeit der Aufsichtsbehörde des Sitzlandes.
+1 Die Finanzaufsicht über ein Versicherungsunternehmen, einschliesslich der Tätigkei-
 
-2
+ten, die es über Niederlassungen und im Dienstleistungsverkehr ausübt, liegt in der
+alleinigen Zuständigkeit der Aufsichtsbehörde des Sitzlandes.
 
-Bereinigt durch Art. 2 des Beschlusses 2/2001 der Gemischten Kommission SchweizLiechtenstein vom 19. Dez. 2001 (AS 2004 2327) und Art. 1 des Beschlusses 5/2003 der
-Gemischten Kommission Liechtenstein-Schweiz vom 19. Dez. 2003, in Kraft seit 1. Febr.
-2004 (AS 2004 2447).
+15
+
+Bereinigt durch Art. 2 des Beschlusses 2/2001 der Gemischten Kommission SchweizLiechtenstein vom 19. Dez. 2001 (AS 2004 2327), Art. 1 des Beschlusses 5/2003 der
+Gemischten Kommission Liechtenstein-Schweiz vom 19. Dez. 2003 (AS 2004 2447) und
+Art. 2 des Abk. vom 20. Juni 2007 (AS 2007 3767).
 
 7
 
@@ -351,10 +415,11 @@ Gemischten Kommission Liechtenstein-Schweiz vom 19. Dez. 2003, in Kraft seit 1. 
 
 Versicherungen
 
-2. Die Finanzaufsicht umfasst, bezogen auf die gesamte Geschäftstätigkeit des
-Versicherungsunternehmens, insbesondere die Prüfung seiner Solvabilität und die
-Prüfung der Bildung versicherungstechnischer Rückstellungen und der Vermögenswerte zu deren Bedeckung.
-3. Die Geldwäschereiaufsicht richtet sich nach Abschnitt IV.
+2 Die Finanzaufsicht umfasst, bezogen auf die gesamte Geschäftstätigkeit des Versicherungsunternehmens, insbesondere die Prüfung seiner Solvabilität und die Prüfung der Bildung versicherungstechnischer Rückstellungen und der Vermögenswerte
+zu deren Bedeckung.
+3 Die Geldwäschereiaufsicht über die Versicherungsunternehmen richtet sich nach
+Abschnitt IV.
+
 Art. 4
 
 Inspektionen vor Ort
@@ -401,7 +466,7 @@ nicht einhält, fordert die Aufsichtsbehörde des Sitzlandes auf Verlangen der A
 
 8
 
-Direktversicherung - Abk. mit Liechtenstein
+Direktversicherung sowie Versicherungsvermittlung - Abk. mit Liechtenstein
 
 0.961.514
 
@@ -519,7 +584,7 @@ gleichen Bedingungen die gleichen Angaben und Bestätigungen mit wie die Aufsich
 
 10
 
-Direktversicherung - Abk. mit Liechtenstein
+Direktversicherung sowie Versicherungsvermittlung - Abk. mit Liechtenstein
 
 Art. 15
 
@@ -550,7 +615,8 @@ Art. 18
 
 Bewilligungsentzug
 
-Ein Versicherungsunternehmen muss der schweizerischen Aufsichtsbehörde unverzüglich Meldung erstatten, wenn ihm in Liechtenstein die Bewilligung zur Geschäftstätigkeit entzogen worden ist.
+Ein Versicherungsunternehmen muss der schweizerischen Aufsichtsbehörde unverzüglich Meldung erstatten, wenn ihm in Liechtenstein die Bewilligung zur
+Geschäftstätigkeit entzogen worden ist.
 
 B. Niederlassung
 Art. 19
@@ -597,7 +663,9 @@ Vorlage einer Erklärung, dass das Versicherungsunternehmen
 – in der Schweiz Mitglied des nationalen Versicherungsbüros und des
 nationalen Garantiefonds geworden ist,
 – vom Versicherungsnehmer den Unfallverhütungsbeitrag nach Artikel 1
-Absatz 3 des Unfallverhütungsbeitragsgesetzes vom 25. Juni 19763 erhebt und ihn dem Schweizerischen Fonds für Unfallverhütung im Strassenverkehr überweist,
+Absatz 3 des Unfallverhütungsbeitragsgesetzes vom 25. Juni 197616
+erhebt und ihn dem Schweizerischen Fonds für Unfallverhütung im
+Strassenverkehr überweist,
 sofern es die Motorfahrzeug-Haftpflichtversicherung zu tätigen beabsichtigt.
 
 Art. 20
@@ -612,8 +680,9 @@ Art. 21
 Aufnahme der Geschäftstätigkeit
 
 Die Niederlassung kann ihre Tätigkeit in der Schweiz aufnehmen, sobald ihr die sich
-aus dem Allgemeininteresse ergebenden Ausübungsbedingungen zur Kenntnis gebracht worden sind, spätestens nach Ablauf der vorgehend erwähnten Frist von zwei
-Monaten.
+aus dem Allgemeininteresse ergebenden Ausübungsbedingungen zur Kenntnis
+gebracht worden sind, spätestens nach Ablauf der vorgehend erwähnten Frist von
+zwei Monaten.
 Art. 22
 
 Änderung der Angaben
@@ -630,13 +699,13 @@ Voraussetzungen und Verfahren
 
 der Schweiz abschliessen, so ist die Aufnahme und Ausübung einer solchen Tätigkeit nur zulässig, wenn die liechtensteinische Aufsichtsbehörde der schweizerischen
 Aufsichtsbehörde folgende Angaben und Bestätigungen macht:
-3
+16
 
 12
 
 SR 741.81
 
-Direktversicherung - Abk. mit Liechtenstein
+Direktversicherung sowie Versicherungsvermittlung - Abk. mit Liechtenstein
 
 0.961.514
 
@@ -678,7 +747,7 @@ Schweiz beitreten und sich an der Finanzierung dieser Institutionen beteiligen;
 c)
 
 vom Versicherungsnehmer den Unfallverhütungsbeitrag nach Artikel 1
-Absatz 3 des Unfallverhütungsbeitragsgesetzes vom 25. Juni 19764 erheben
+Absatz 3 des Unfallverhütungsbeitragsgesetzes vom 25. Juni 197617 erheben
 und ihn dem Schweizerischen Fonds für Unfallverhütung im Strassenverkehr überweisen.
 
 Art. 25
@@ -687,7 +756,7 @@ Aufgaben des Vertreters für die Abwicklung von Schadenfällen
 
 Dem in Artikel 24 genannten Vertreter obliegen folgende Aufgaben:
 
-4
+17
 
 a)
 
@@ -724,22 +793,118 @@ Versicherungen
 Änderungen der in den Artikeln 23 und 24 erwähnten Angaben sind vom Versicherungsunternehmen der liechtensteinischen Aufsichtsbehörde spätestens einen Monat
 vor deren Durchführung schriftlich mitzuteilen. Letztere teilt diese der schweizerischen Aufsichtsbehörde unverzüglich mit.
 
-IV. Geldwäschereiaufsicht
+IV. Geldwäschereiaufsicht über die Versicherungsunternehmen
 Art. 27
 
 Zuständigkeit der Aufsichtsbehörden
 
-1. Die Aufsicht über die Massnahmen zur Bekämpfung der Geldwäscherei obliegt
-bei Niederlassungsgeschäften der Aufsichtsbehörde des Tätigkeitslandes, bei Dienstleistungsgeschäften derjenigen des Sitzlandes.
-2. Als Niederlassungsgeschäfte gelten die durch eine Niederlassung im Tätigkeitsland, als Dienstleistungsgeschäfte die vom Sitzland aus abgeschlossenen Versicherungsverträge.
+1 Die Aufsicht über die Massnahmen zur Bekämpfung der Geldwäscherei obliegt bei
+
+Niederlassungsgeschäften der Aufsichtsbehörde des Tätigkeitslandes, bei Dienstleistungsgeschäften derjenigen des Sitzlandes.
+2 Als Niederlassungsgeschäfte gelten die durch eine Niederlassung im Tätigkeitsland, als Dienstleistungsgeschäfte die vom Sitzland aus abgeschlossenen Versicherungsverträge.
+
 Art. 28
 
 Anwendbares Recht
 
-1. Im Hinblick auf die Massnahmen zur Bekämpfung der Geldwäscherei unterliegen
+1 Im Hinblick auf die Massnahmen zur Bekämpfung der Geldwäscherei unterliegen
 
 Niederlassungsgeschäfte der Gesetzgebung des Tätigkeitslandes, Dienstleistungsgeschäfte derjenigen des Sitzlandes; Absatz 2 bleibt vorbehalten.
-2. Die Beträge nach Artikel 4 Absatz 2 Buchstaben b und c des liechtensteinischen
+2 Die Beträge nach Artikel 4 Absatz 2 Buchstaben b und c des liechtensteinischen
 Gesetzes vom 22. Mai 1996 über die beruflichen Sorgfaltspflichten bei Finanzgeschäften gelten auch für Dienstleistungsgeschäfte schweizerischer Versicherungsunternehmen.
 
+V. Vermittleraufsicht
+Art. 29
+
+Definitionen
+
+1 Sitzland im Sinne dieses Abkommens ist die Vertragspartei, in deren Hoheitsgebiet
+
+ein Versicherungsvermittler registriert ist.
+2 Versicherungsvermittler im Sinne dieses Abkommens sind in einer Vertragspartei
+
+registrierte Versicherungs- oder Rückversicherungsvermittler.
+3 Vermittlertätigkeit im Sinne dieses Abkommens ist die Vermittlung von Versiche-
+
+rungs- und Rückversicherungsverträgen.
+Art. 30
+
+Missachtung der Rechtsvorschriften
+
+1 Falls ein Versicherungsvermittler die anwendbaren Rechtsvorschriften einer Ver-
+
+tragspartei nicht einhält, fordert die Aufsichtsbehörde des Sitzlandes auf Verlangen
+der anderen Aufsichtsbehörde den Versicherungsvermittler mit allen geeigneten
+Massnahmen auf, die Unregelmässigkeiten einzustellen.
 14
+
+Direktversicherung sowie Versicherungsvermittlung - Abk. mit Liechtenstein
+
+0.961.514
+
+2 Bei anhaltenden Verstössen kann letztere Aufsichtsbehörde nach Unterrichtung der
+
+Aufsichtsbehörde des Sitzlandes dem Versicherungsvermittler in ihrem Gebiet die
+weitere Geschäftstätigkeit untersagen sowie alle erforderlichen Massnahmen anordnen.
+Art. 31
+
+Inspektionen vor Ort
+
+1 Wenn ein Versicherungsvermittler über eine Geschäftsstelle im Hoheitsgebiet der
+
+anderen Vertragspartei tätig ist, kann die Aufsichtsbehörde des Sitzlandes – nach
+vorheriger Unterrichtung der anderen Aufsichtsbehörde – selbst oder durch ihre
+Beauftragten Inspektionen vor Ort vornehmen.
+2 Die andere Aufsichtsbehörde kann sich an diesen Inspektionen beteiligen.
+
+Art. 32
+
+Vermittlertätigkeit
+
+Versicherungsvermittler, die im Hoheitsgebiet einer Vertragspartei registriert sind,
+dürfen ihre Vermittlertätigkeit im Hoheitsgebiet der anderen Vertragspartei ohne
+zusätzliche Bewilligung oder Registrierung betreiben, sofern die nachfolgenden
+Bedingungen erfüllt sind.
+Art. 33
+
+Berufshaftpflichtversicherung
+
+Legen die Versicherungsvermittler als finanzielle Sicherheit eine Berufshaftpflichtversicherung vor, muss deren örtlicher Geltungsbereich die Gebiete Liechtensteins
+und der Schweiz umfassen.
+Art. 34
+
+Vermittlertätigkeit in Liechtenstein
+
+1 Die
+
+in der Schweiz registrierten Versicherungsvermittler unterstehen für ihre
+Tätigkeit in Liechtenstein mit Ausnahme von Absatz 2 den gleichen Bestimmungen
+wie die in einem EWR-Staat registrierten Versicherungsvermittler.
+
+2 Sie können ihre Tätigkeit aufnehmen, ohne die schweizerische Aufsichtsbehörde
+
+zu benachrichtigen.
+Art. 35
+
+Vermittlertätigkeit in der Schweiz
+
+1 In
+
+Liechtenstein registrierte Versicherungsvermittler, die in der Schweiz tätig
+werden wollen, sind verpflichtet, dies der liechtensteinischen Aufsichtsbehörde
+mitzuteilen.
+
+2 Sie können ihre Tätigkeit aufnehmen, sobald sie ihrer Mitteilungspflicht nachge-
+
+kommen sind.
+3 Sie unterliegen für ihre Tätigkeit in der Schweiz den gleichen Informations- und
+
+Beratungspflichten wie in Liechtenstein.
+
+15
+
+0.961.514
+
+16
+
+Versicherungen
