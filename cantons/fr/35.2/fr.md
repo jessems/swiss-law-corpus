@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "35.2"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über internationale Rechtshilfe in Strafsachen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24555/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/24556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5501"
 format: "pdf"
 ---
@@ -59,9 +59,9 @@ cantonale en vertu du droit fédéral.
 Art. 4
 b) de la Suisse (art. 30 EIMP)
 Les autorités judiciaires d’instruction et de répression et le Service de
-l’application des sanctions pénales sont compétents pour requérir l’Office
-fédéral de la police de demander l’extradition d’une personne se trouvant à
-l’étranger.
+l’application des sanctions pénales et des prisons sont compétents pour
+requérir l’Office fédéral de la police de demander l’extradition d’une
+personne se trouvant à l’étranger.
 III. Autres actes d’entraide (Art. 63–84 EIMP)
 Art. 5
 
@@ -77,24 +77,24 @@ lorsque leur présence en facilite notablement l’exécution.
 Art. 6
 b) de la Suisse (art. 17 al. 2 EIMP)
 Les autorités judiciaires d’instruction et de répression et le Service de
-l’application des sanctions pénales sont compétents pour adresser à
-l’Office fédéral de la police des demandes d’entraide à l’intention
-d’autorités étrangères. Les dispositions des accords internationaux
-prévoyant la correspondance directe entre autorités sont réservées.
+l’application des sanctions pénales et des prisons sont compétents pour
+adresser à l’Office fédéral de la police des demandes d’entraide à
+l’intention d’autorités étrangères. Les dispositions des accords
+internationaux prévoyant la correspondance directe entre autorités sont
+réservées.
 Art. 7
 Compétences de la police (art. 81 EIMP, 35 OEIMP)
-Le Service de l’application des sanctions pénales, le commandant de la
-Police cantonale, le chef de la police de sûreté et les remplaçants de ces
-personnes sont compétents pour faire en leur propre nom des demandes
-
+Le Service de l’application des sanctions pénales et des prisons, le
+commandant de la Police cantonale, le chef de la police de sûreté et les
+remplaçants de ces personnes sont compétents pour faire en leur propre
 2
 
 Entraide internationale en matière pénale – L
 
 35.2
 
-d’entraide et donner suite à celles qui leur parviennent d’autorités
-étrangères, dans le cadre tracé par la législation fédérale.
+nom des demandes d’entraide et donner suite à celles qui leur parviennent
+d’autorités étrangères, dans le cadre tracé par la législation fédérale.
 IV. Délégation de la poursuite pénale (Art. 85–93 EIMP)
 Art. 8
 
@@ -118,16 +118,16 @@ Art. 10
 
 Demandes
 a) d’Etats étrangers
-1 Le Service de l’application des sanctions pénales est compétent pour
-conférer avec l’Office fédéral de la police de demandes d’exécution de
-sanctions prononcées à l’étranger.
+1 Le Service de l’application des sanctions pénales et des prisons est
+compétent pour conférer avec l’Office fédéral de la police de demandes
+d’exécution de sanctions prononcées à l’étranger.
 2 Le président de la Chambre pénale est compétent pour désigner le juge de
 l’exequatur.
 Art. 11
 b) de la Suisse (art. 30 EIMP)
-Le Service de l’application des sanctions pénales est compétent pour
-adresser à l’Office fédéral de la police la demande d’exécution à l’étranger
-de décisions pénales prononcées en Suisse.
+Le Service de l’application des sanctions pénales et des prisons est
+compétent pour adresser à l’Office fédéral de la police la demande
+d’exécution à l’étranger de décisions pénales prononcées en Suisse.
 VI. Protection juridique (Art. 21–26 EIMP)
 Art. 12
 Recours à la Chambre pénale
