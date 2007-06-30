@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.43"
 title: "Beschluss über die rechtliche Stellung der Besucher von Gefangenen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22460/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/22462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5121"
 format: "pdf"
 ---
@@ -53,7 +53,8 @@ jeweils um zwei Jahre verlängert werden.
 
 Art. 3
 Die Gesuche werden der Direktion der Anstalten von Bellechasse und dem
-Vorsteher des Amtes für Gefängnisse zur Stellungnahme vorgelegt.
+Vorsteher des Amtes für Straf- und Massnahmenvollzug und Gefängnisse
+zur Stellungnahme vorgelegt.
 Art. 4
 1 Der Besucher erhält eine obligatorische Grundausbildung und ist
 verpflichtet, die vom Amt für Bewährungshilfe bestimmten Kurse und
@@ -80,14 +81,16 @@ gemacht werden.
 Art. 7
 1 Der Besucher hat sich des ihm erwiesenen Vertrauens würdig zu
 erweisen.
-2 Er ist gehalten - selbst nach Ablauf seiner Bewilligung - sich an die
-Geheimhaltungspflicht über das zu halten, was er während oder im
+
 2
 
 Besucher von Gefangenen – B
 
 340.43
 
+2 Er ist gehalten - selbst nach Ablauf seiner Bewilligung - sich an die
+
+Geheimhaltungspflicht über das zu halten, was er während oder im
 Zusammenhang mit seiner Tätigkeit erfahren hat. Die Strafbestimmungen
 über die Verletzung der Geheimhaltungspflicht sind vorbehalten.
 3 Es ist ihm untersagt, ohne schriftliche Bewilligung des Amtes für
@@ -118,3 +121,9 @@ Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
 3
+
+Besucher von Gefangenen – B
+
+340.43
+
+4
