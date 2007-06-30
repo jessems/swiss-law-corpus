@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/178801/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/178804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
 
 Loi sur la santé
+(LS)
 
 K 1 03
 
@@ -93,8 +94,8 @@ toxiques.
 5 Ils conseillent le département dans ces différents domaines.
 Art. 10 Commission de surveillance
 1 Une commission de surveillance des professions de la santé et des droits des patients (ci-après : la commission de surveillance) est instituée.
-2 Son organisation et ses compétences sont réglées par la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006.
 
+2 Son organisation et ses compétences sont réglées par la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006.
 Art. 11 Instance de médiation
 1 Pour aider les patients et les professionnels de la santé à résoudre leurs différends, il est institué une instance de médiation.
 2 Ses compétences sont réglées par la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006.
@@ -173,6 +174,7 @@ Art. 26 Prévention des accidents
 Art. 27 Prévention des dépendances
 1 L'Etat soutient les actions de prévention des addictions ainsi que les mesures de réduction des risques dans ce domaine, en particulier auprès des mineurs.
 2 La publicité pour les boissons alcoolisées, les produits du tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales
+
 et cantonales.
 
 Chapitre IV Planification sanitaire
@@ -254,7 +256,6 @@ commission de surveillance, il peut être proposé aux parties de résoudre à l
 3 La procédure est réglée par la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006.
 
 Section 2 Principaux droits du patient
-
 Art. 42 Droit aux soins
 Toute personne a droit aux soins qu'exige son état de santé à toutes les étapes de la vie, dans le respect de sa dignité et, dans la mesure du possible, dans son cadre de vie habituel.
 Art. 43 Libre choix du professionnel de la santé
@@ -338,8 +339,8 @@ professionnel.
 Art. 56 Traitement des données
 1 Le traitement des données du patient, en particulier la communication de données à autrui, est régi par la législation fédérale, la législation cantonale sur la protection des données
 personnelles ainsi que par les dispositions spéciales de la présente loi.
-2 Le traitement des données dans le cadre du réseau communautaire d'informatique médicale est au surplus régi par la loi spéciale y relative.
 
+2 Le traitement des données dans le cadre du réseau communautaire d'informatique médicale est au surplus régi par la loi spéciale y relative.
 Art. 57 Conservation du dossier
 1 Les éléments du dossier doivent être conservés aussi longtemps qu'ils présentent un intérêt pour la santé du patient, mais au moins pendant dix ans dès la dernière consultation.
 2 Si aucun intérêt prépondérant pour la santé du patient ou pour la santé publique ne s'y oppose, le dossier est détruit après vingt ans au plus tard. Sont réservées les dispositions de
@@ -423,6 +424,7 @@ Art. 70 Autopsie
 devant toujours être respectée.
 2 Les proches peuvent être informés des conclusions de l'autopsie par le truchement d'un médecin, à moins que la personne décédée ne s'y soit opposée.
 3 Si l'intérêt de la santé publique l'exige, la direction générale de la santé peut ordonner une autopsie, même contre la volonté de la personne décédée ou de ses proches.
+
 4 Demeurent réservées les décisions des autorités judiciaires.
 
 Chapitre VI Professions de la santé
@@ -503,9 +505,9 @@ Art. 86 Formation continue
 une disposition fédérale.
 Art. 87 Secret professionnel - Principe
 1 Les professionnels de la santé et leurs auxiliaires sont tenus au secret professionnel.
+
 2 Le secret professionnel a pour but de protéger la sphère privée du patient. Il interdit aux personnes qui y sont astreintes de transmettre des informations dont elles ont eu
 connaissance dans l'exercice de leur profession. Il s'applique également entre professionnels de la santé.
-
 3 Lorsque les intérêts du patient l'exigent, les professionnels de la santé peuvent toutefois, avec son consentement, se transmettre des informations le concernant.
 Art. 88 Secret professionnel - Libération du secret
 1 Une personne tenue au secret professionnel peut en être déliée par le patient ou, s'il existe de justes motifs, par l'autorité supérieure de levée du secret professionnel.
@@ -587,9 +589,9 @@ i) les pharmacies publiques;
 j) les drogueries;
 k) les commerces d'opticien.
 3 Les cabinets individuels ou de groupe ne sont pas soumis au présent chapitre.
+
 Art. 101 Autorisation d'exploitation
 1 Afin de protéger la santé des patients et de la population et de garantir des soins appropriés de qualité, la création, l'extension, la transformation et l'exploitation de toute institution de
-
 santé sont soumises à autorisation.
 2 L'autorisation d'exploitation est délivrée par le département lorsque l'institution, compte tenu de sa mission :
 a) est dirigée par une ou des personnes responsables qui possèdent la formation ou les titres nécessaires;
@@ -668,9 +670,9 @@ Art. 116 Autorisation du commerce de détail
 compétente étant réservées.
 4 La remise des médicaments rangés par l'Institut suisse des produits thérapeutiques dans la catégorie des médicaments en vente libre n'est pas soumise à autorisation.
 Art. 117 Publicité
+
 Les dispositions de l'article 89 concernant la publicité s'appliquent par analogie au titulaire d'une autorisation de commerce de détail.
 Art. 118 Stockage du sang et des produits sanguins
-
 1 Les institutions qui entendent stocker du sang et des produits sanguins doivent être au bénéfice d'une autorisation délivrée par le département.
 2 Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 Art. 119 Surveillance et inspection
@@ -754,9 +756,9 @@ d) si la personne se livre, sous couvert de l'exercice d'une pratique complémen
 2 La limitation du recours à des pratiques complémentaires ou l'interdiction de poursuivre cette activité est rendue publique, les sanctions pénales étant réservées.
 Art. 130 Sanctions administratives - Limitation ou retrait de l'autorisation d'exploitation
 1 L'autorisation d'exploiter une institution de santé peut être limitée ou retirée :
+
 a) si l'une des conditions d'octroi n'est plus remplie;
 b) si la ou les personnes responsables ne s'acquittent pas, de manière grave ou répétée, de leurs devoirs découlant de la présente loi;
-
 c) en cas de manquements graves ou répétés dans l'organisation de l'institution, qui en compromettent la mission;
 d) en cas de manquements graves ou répétés dans la qualité des soins.
 2 Si l'institution ne remédie pas à la situation aux conditions et dans les délais fixés par le département, l'autorisation est retirée.
@@ -813,7 +815,7 @@ Art. 136 Clause abrogatoire
 Sont abrogées:
 a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
 b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre 1988;
-c) la loi sur les prélèvements et les transplantations d'organes et de tissus, du 28 mars 1996;
+c) la loi sur les prélèvements et les transplantations d'organes et de tissus, du 28 mars 1996; (a)
 d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
 e) la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001.
 Art. 137 Entrée en vigueur
@@ -824,3 +826,26 @@ dès l'entrée en vigueur de la présente loi.
 2 Les autorisations délivrées avant l'entrée en vigueur de la présente loi sur la base de l'ancien droit restent valables à l'exception des autorisations délivrées aux permanences et aux
 médecins-assistants qui y exercent, lesquels disposent d'un délai de 5 ans pour s'adapter aux nouvelles exigences et conditions légales. Dans l'intervalle, les médecins-assistants
 continuent à travailler sous la responsabilité et la surveillance d'un médecin inscrit au registre de sa profession.
+
+RSG
+
+Intitulé
+
+K 1 03
+
+L sur la santé
+
+Date d'adoption
+
+Entrée en vigueur
+
+07.04.2006
+
+01.09.2006
+
+07.04.2006
+
+01.07.2007
+
+Modifications et commentaires :
+a. ad 59, 136/c : (autre date d’entrée en vigueur)
