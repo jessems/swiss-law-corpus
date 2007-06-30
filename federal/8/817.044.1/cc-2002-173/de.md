@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Verordnung des EDI vom 27. März 2002 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS)"
 short: "VSS"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20070101-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.044.1
 
 (Spielzeugverordnung, VSS)
-vom 27. März 2002 (Stand am 12. Dezember 2006)
+vom 27. März 2002 (Stand am 1. Juli 2007)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 31 Absatz 5 und 43 Absatz 3 der Lebensmittel- und
@@ -821,78 +821,63 @@ Fundstelle
 EG-Amtsblatt
 
 EN 71-1:2005
-
-Sicherheit von Spielzeug – Teil 1: Mechanische
+Sicherheit von Spielzeug – Teil 1: Mechanische 2007/C127/02
+mit Änderung A3:2006
 und physikalische Eigenschaften*
-
-(pendent)
-
-mit Korrigendum AC:2006
-
-EN 71-2:2006
-EN 71-3:1994
-mit Änderung A1:2000
-und Berichtigung
-AC:2000
-EN 71-4:1990
-mit Änderung A1:1998
-und A2:2003
-EN 71-5:1993
-Änderung A1
-EN 71-6:1994
-EN 71-7:2002
-EN 71-8:2003
-mit Änderung A2
-
-29
-
-30
-
-14
-
-(pendent)
+und Korrigendum AC:2006
 * In der Norm EN 71-1:2005 werden ausschliesslich die Risiken behandelt, die von (in der Norm
-als «kugelförmige, ovale oder ellip-soide
-Gegenstände» definierten) Kleinbällen ausgehen, die zum Werfen, Schlagen, Treten,
+als «kugelförmige, ovale oder ellipsoide
+Ge-genstände» definierten) Kleinbällen ausgehen, die zum Werfen, Schlagen, Treten,
 Fallenlassen oder Aufspringen vorgesehen oder
 bestimmt sind. Für Spielzeug mit Kleinbällen,
 die nicht in der Norm berücksichtigt sind, muss
 eine Baumusterprüfungsbescheinigung ausgestellt werden, bevor es in Verkehr gebracht
-2003/C 297/05
 wird.
-Sicherheit von Spielzeug – Teil 2: Entflamm(pendent)
-barkeit
+Tassen-, schalen- oder halbeiförmige zum Trinken
+vorgesehene Spielzeuge mit annähernd kreisrunden, ovalen oder elliptischen Öffnungen, wie
+Tassen von Spielzeug-Teeservices, können die
+Gesundheit von Kindern gefährden. Da diese
+Spielzeuge nicht unter die Norm fallen, muss für
+sie eine Baumusterprüfbescheinigung vorliegen.
+EN 71-2:2006
+Sicherheit von Spielzeug – Teil 2: Entflamm2006/C 258/07
+mit Berichtigung AC:2006 barkeit
+EN 71-3:1994
 Sicherheit von Spielzeug – Teil 3: Migration
-2005/C 188/02
-bestimmter Elemente
+2006/C 258/07
+mit Berichtigung AC:2002, bestimmter Elemente
+Änderung A1:2000
+und Berichtigung AC:2000
+EN 71-4:1990
 Sicherheit von Spielzeug – Teil 4: Experimentier- 2005/C 188/02
+mit Änderung A1:1998
 kästen für chemische und ähnliche Versuche
+und A2:2003
+EN 71-5:1993
 Sicherheit von Spielzeug – Teil 5: Chemisches
-Spielzeug (Sets), ausgenommen Experimentierkästen
+2005/C 188/02
+Spielzeug (Sets), ausgenommen Experimentiermit Änderung A1:2006
+kästen
+2006/C 258/07
+EN 71-6:1994
 Sicherheit von Spielzeug – Teil 6: Graphisches
+2005/C 188/02
 Symbol zur Kennzeichnung mit einem
 altersgruppenbezogenen Warnhinweis
-Sicherheit von Spielzeug – Teil 7: Fingermalfarben – Anforderungen und Prüfverfahren
-Sicherheit von Spielzeug – Teil 8: Schaukeln,
-Rutschen und ähnliches Aktivitätsspielzeug
-für den häuslichen Gebrauch (Innen- und
-Aussenbereich)
+EN 71-7:2002
+Sicherheit von Spielzeug – Teil 7: Fingermal2005/C 188/02
+29
+30
 
-2005/C 188/02
-(pendent)
-2005/C 188/02
-2005/C 188/02
-2005/C 188/02
-(pendent)
+14
 
 Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 23. Nov. 2005 (AS 2005 6585).
-Fassung gemäss Ziff. II der V des BAG vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5157).
-Die Texte dieser Normen, elektrotechnische ausgenommen, können beim
+Fassung gemäss Ziff. I der V des BAG vom 19. Juni 2007 (AS 2007 2937).
+Die Texte dieser Normen, elektrotechnische ausgenommen, können bezogen werden beim
 Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29,
-8400 Winterthur; Telefon: 052 224 54 54, Fax: 052 224 54 74, bezogen werden. Bezugsquelle für elektrotechnische Normen: Schweizerischer Elektrotechnischer Verein (SEV),
+8400 Winterthur; Telefon: 052 224 54 54, Fax: 052 224 54 74; www.snv.ch. Bezugsquelle für elektrotechnische Normen: Schweizerischer Elektrotechnischer Verein (SEV),
 Normen- und Drucksachenverkauf, Luppmenstrasse 1, 8320 Fehraltdorf;
-Telefon: 044 956 11 65/66, Telefax: 044 956 11 68; www.snv.ch.
+Telefon: 044 956 11 65/66, Telefax: 044 956 11 68; www.electrosuisse.ch.
 
 817.044.1
 
@@ -900,30 +885,35 @@ Spielzeugverordnung
 
 Nummer
 
+EN 71-8:2003
+mit Änderung A1:2006,
+
 Titel
+
+farben – Anforderungen und Prüfverfahren
+Sicherheit von Spielzeug – Teil 8: Schaukeln,
+Rutschen und ähnliches Aktivitätsspielzeug
+für den häuslichen Gebrauch (Innen- und
+Aussenbereich)
 
 Fundstelle
 EG-Amtsblatt
 
-EN 50088:1996
-mit Änderungen A1:1996,
-A2:1997 und A3:2002**
-EN 62115:2005
-
-Sicherheit von elektrischem Spielzeug
-
 2005/C 188/02
+2006/C 258/07
 
-Elektrische Spielzeuge -Sicherheit)
-(IEC 62115 + A1:2004 [modifiziert])
-
-2006/C 56/03
-
+Änderung A2:2005
+EN 62115:2005**
 **
 
-Diese Norm und ihre Änderungen A1–A3 kann für die Konformitätsbewertung noch bis zum 31.12.2007 benutzt werden.
-
+(pendent)
+Elektrische Spielzeuge -Sicherheit)
 2006/C 56/03
+(IEC 62115 + A1:2004 [modifiziert])
+Für die Konformitätsbewertung von elektrischem Spielzeug können bis
+2006/C 56/03
+zum 31.12.2007 noch die Norm EN 50088:1996 mit Änderungen A1:1996,
+A2:1997 und A3:2002 benutzt werden.
 
 15
 
