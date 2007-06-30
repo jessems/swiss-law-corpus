@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400"
 title: "Erziehungsgesetz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/54052/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/54054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10163"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ V. Wissenschaftliche Bildungsanstalte n 81
 Zwischentitel 110
 §§ 50 – 5 111
 4
-§ 54a und 54b 115
+§§ 54a und 54b 115
 § 55 117a
 
 4. Hochschule 118
@@ -86,7 +86,10 @@ Zwischentitel 110
 § 56 119
 
 VI. Weitere Institutionen für Bildung und Kultur, Sportförderun g 120
-§ 57 120a Zentralbibliothek
+§ 57 120a
+
+Zentralbibliothek
+
 Der Staat unterhält eine Zentralbibliothek.
 § 57 bis 121
 1
@@ -117,7 +120,6 @@ namentlich Verwendung für Beiträge an wissenschaftliche Veröffentlichungen.
 § 58 ter 125
 
 Dritter Teil: Kindergärten
-
 §§ 59 –59c 126
 
 Vierter Teil: Privatunterricht
@@ -139,7 +141,10 @@ Fünfter Teil: Schuldienste 139
 Sechster Teil: Lehrer
 
 I. Gemeinsame Bestimmungen
-§ 67 143 Arbeitsverhältnis 143a
+§ 67 143
+
+Arbeitsverhältnis 143a
+
 Absatz 1 143b
 
 Absatz 2 144
@@ -147,8 +152,8 @@ Absatz 2 144
 § 71 147
 §§ 72–77 148
 §§ 78 und 79 162
-
 § 80 163
+
 Zwischentitel 163a
 §§ 81 und 82 164
 § 83 170
@@ -156,7 +161,10 @@ Zwischentitel 163a
 
 III. Besoldungen und Versicherung gegen Unfall und Berufskrankheite n 193
 §§ 93 und 94 194
-§ 95 197 Staatsbeiträge
+§ 95 197
+
+Staatsbeiträge
+
 Absätze 1 und 2 198
 
 Absatz 3 198a
@@ -235,6 +243,7 @@ Steuereinheit der Standortgemeinde.
 
 Bei der Kaufmännischen Berufsschule Luzern wird der Standortbeitrag von 10 Prozent gemeinsam vom
 Staat und vom Kaufmännischen Verein Luzern getragen. 268a
+
 2
 
 3
@@ -253,16 +262,17 @@ Berufsbildung.
 
 An die Aufwendungen für Bauten für Berufsschulen und Einführungskurse einschliesslich deren
 Erstausstattung sowie an Mietkosten leistet der Staat einen Beitrag von 30 Prozent der vom Bundesamt für
-2
-
 Industrie, Gewerbe und Arbeit (BIGA) anerkannten Kosten. 271
+2
 
 An die Aufwendungen für Besoldungen und allgemeine Weiterbildung im Bereich der beruflichen Aus- und
 Weiterbildung leistet der Staat Beiträge. 271a
+
 3
 
 An Einrichtungen und Veranstaltungen der übrigen Berufsbildung können Beiträge nach Massgabe der vom
 Grossen Rat im Voranschlag beschlossenen Kredite gewährt werden. 270
+
 4
 
 5
@@ -272,7 +282,9 @@ Der Regierungsrat regelt das Nähere durch Verordnung. 271 ))
 III. Kantonale Unterrichtsanstalten und Sammlunge n 272
 Z
 
-§ 141 Staatliche Kostentragung
+§ 141
+
+Staatliche Kostentragung
 
 Die Kosten der staatlichen Sonderschulheime, der staatlichen Berufs- und Fachschulen und der staatlichen
 wissenschaftlichen Bildungsanstalten und Sammlungen trägt der Staat, soweit sie nicht durch den Ertrag
@@ -287,7 +299,9 @@ Absatz 3 276
 Neunter Teil: Gesundheitspflege
 V
 
-§ 142 Schulärztlicher Dienst und Schulzahnpflege 278
+§ 142
+
+Schulärztlicher Dienst und Schulzahnpflege 278
 
 1
 
@@ -310,16 +324,7 @@ Zwischentitel 280
 § 143 und 144 280
 
 Elfter Teil: Lehrmittelverlag, didaktische Zentren 281
-§ 145
-
-Lehrmittelverlag 282
-
-Für die Beschaffung und Abgabe von Lehrmitteln und Schulmaterialien unterhält der Staat den kantonalen
-Lehrmittelverlag als Zentralstelle. Es kann ihm auch die Beschaffung und Abgabe von Büromaterialien für
-die Staatsverwaltung übertragen werden.
-1
-
-Absatz 2 283
+§ 145 282
 § 145a 283a
 
 Zwölfter Teil: Beschwerden 284
@@ -334,7 +339,9 @@ Dreizehnter Teil: Übergangs- und Schlussbestimmungen
 § 153bis und 154 298a
 S
 
-§ 155 Inkrafttreten
+§ 155
+
+Inkrafttreten
 
 Das Gesetz tritt auf den 15. April 1954 in Kraft. Die Bestimmungen über die Schulkreise (§§ 6 und 48), die
 Amtsdauer der Lehrer und die nächsten Wahlen (§ 72), die Wahlkörper (§§ 85–87) und das Wahlverfahren
@@ -572,8 +579,8 @@ eingefügt.
 280 Der zehnte Teil «Stipendien» sowie die §§ 143 und 144 wurden aufgehoben durch G über Stipendien und Studiendarlehen vom 13.
 Dezember 1960, in Kraft seit dem 1. Januar 1961 (G XVI 60).
 281 Fassung gemäss Änderung vom 3. Juli 1984, in Kraft seit dem 1. August 1985 (G 1984 85).
-282 Fassung gemäss Änderung vom 21. Januar 1991, in Kraft seit dem 1. August 1991 (G 1991 93).
-283 Aufgehoben durch Änderung vom 21. Januar 1991, in Kraft seit dem 1. August 1991 (G 1991 93).
+282 Aufgehoben gemäss Änderung vom 19. März 2007 des Gesetzes über die Volksschulbildung, in Kraft seit dem 1. Juli 2007 (G 2007
+171).
 283a Aufgehoben durch das Gesetz über die Volksschulbildung vom 22. März 1999 (G 1999 429), in Kraft seit dem 1. Januar 2000.
 284 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
 285 Aufgehoben durch das Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem
@@ -704,17 +711,20 @@ aufgehoben
 
 8.
 
+G über die Abänderung des
+Erziehungsgesetzes
+G über die Abänderung des
+Erziehungsgesetzes
+G über die Abänderung des
+Erziehungsgesetzes
+
+G zur Abänderung des
+Erziehungsgesetzes
+
 geändert
 
 eingefügt
 verschoben
-
-G über die Abänderung des
-Erziehungsgesetzes
-G über die Abänderung des
-Erziehungsgesetzes
-G über die Abänderung des
-Erziehungsgesetzes
 
 12. 11. 63
 
@@ -746,9 +756,6 @@ G XVII 256
 
 aufgehoben
 geändert
-
-G zur Abänderung des
-Erziehungsgesetzes
 
 2. 3. 71
 
@@ -821,6 +828,37 @@ Titel vor §§ 19, 30,
 G zur Abänderung des
 Erziehungsgesetzes
 
+14.
+
+G über die
+Verwaltungsrechtspflege
+G über die
+Ausrichtung der
+Besoldung an das
+Staatspersonal
+und an die Lehrer
+im Falle von
+Krankheit und
+Unfall
+G zur Abänderung des
+Erziehungsgesetzes
+G über die Strafprozessordnung
+Änderung
+
+15.
+
+Änderung
+
+16.
+
+Änderung
+
+11.
+
+12.
+
+13.
+
 29. 11. 71
 
 K 1971 1922
@@ -847,68 +885,6 @@ aufgehoben
 geändert
 Änderung
 der Paragraphierung
-
-14.
-
-G über die
-Verwaltungsrechtspflege
-G über die
-Ausrichtung der
-Besoldung an das
-Staatspersonal
-und an die Lehrer
-im Falle von
-Krankheit und
-Unfall
-G zur Abänderung des
-Erziehungsgesetzes
-G über die Strafprozessordnung
-Änderung
-
-27. 1. 76
-
-K 1976 108
-
-G 1976 33
-
-§ 75
-
-geändert
-
-15.
-
-Änderung
-
-1. 2. 77
-
-K 1977 132
-
-G 1977 29
-
-geändert
-
-16.
-
-Änderung
-
-27. 11. 79
-
-K 1979 1478
-
-G 1980 31
-
-§§ 7, 23, 25, 27, 38bis,
-42, 48, 50, 106; Titel vor
-§ 114; §§ 114, 129
-Titel vor § 29 und § 29
-§§ 5, 6, 7, 11, 12, 23;
-Titel vor § 24; §§ 24, 25,
-
-11.
-
-12.
-
-13.
 
 3. 7. 72
 
@@ -944,6 +920,37 @@ G XVIII 406
 § 13
 
 geändert
+
+27. 1. 76
+
+K 1976 108
+
+G 1976 33
+
+§ 75
+
+geändert
+
+1. 2. 77
+
+K 1977 132
+
+G 1977 29
+
+geändert
+
+27. 11. 79
+
+K 1979 1478
+
+G 1980 31
+
+§§ 7, 23, 25, 27, 38bis,
+42, 48, 50, 106; Titel vor
+§ 114; §§ 114, 129
+Titel vor § 29 und § 29
+§§ 5, 6, 7, 11, 12, 23;
+Titel vor § 24; §§ 24, 25,
 
 2
 
@@ -1396,9 +1403,21 @@ geändert
 119, 126 und 127, 138–140,
 146–147bis, 149, 150bis–152,
 
-153bis und 154
-§ 58
+47.
+
+Gesetz über die
+19. 3. 07
+Volksschulbildung, Änderung
+
+K 2007 802
+
+G 2007 171
 
 5
 
+153bis und 154
+§ 58
+§ 145
+
 geändert
+aufgehoben
