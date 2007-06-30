@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "734"
 title: "Verordnung zum Gesetz über die öffentlichen Beschaffungen"
 lang: "de"
-version: "2004-11-30"
-source: "https://www.lexfind.ch/tolv/60210/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/60211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11391"
 format: "pdf"
 ---
@@ -58,9 +58,11 @@ Dienstleistung oder Baute. Bei der Berechnung ist jede Art der Vergütung, ausge
 Mehrwertsteuer, zu berücksichtigen.
 1
 
-Können Organisationseinheiten eines Gemeinwesens selbständig Lieferungen, Dienstleistungen oder Bauten
-beschaffen, ist der nach Absatz 1 berechnete Wert pro Organisationseinheit massgebend.
 2
+
+Können Organisationseinheiten eines Gemeinwesens selbständig Lieferungen, Dienstleistungen oder Bauten
+
+beschaffen, ist der nach Absatz 1 berechnete Wert pro Organisationseinheit massgebend.
 
 Eine Beschaffung darf nicht aufgeteilt werden in der Absicht, die Vergabevorschriften zu umgehen. Bei
 Hochbauten ist in der Regel von einer dreistelligen Baukostenplan(BKP)-Position auszugehen.
@@ -101,6 +103,7 @@ massgebend.
 §45
 
 II. Vergabeverfahren
+
 1. Verfahrensarten und Wahl des Verfahrens
 
 §56
@@ -119,6 +122,7 @@ c.
 250 000 Franken bei Aufträgen im Baunebengewerbe,
 
 d. 500 000 Franken bei Aufträgen im Bauhauptgewerbe.
+
 §6
 
 Freihändige Vergabe
@@ -247,9 +251,9 @@ Ort und Zeitpunkt einer allfälligen Begehung,
 
 m. Ort und Zeitpunkt der Offertöffnung, Hinweis auf die Teilnahmeberechtigung im offenen und im
 selektiven Verfahren,
+
 n. die Stelle, wo zusätzliche Auskünfte verlangt werden können,
 o. Ort und Frist für die Einreichung der Angebote oder der Anträge auf Teilnahme im selektiven Verfahren,
-
 p. die Zahlungsbedingungen.
 
 Anbieterinnen mit Wohnsitz oder Sitz im Ausland können aufgefordert werden, ein Zustellungsdomizil in
@@ -304,10 +308,11 @@ Angebote und Anträge auf Teilnahme im selektiven Verfahren gelten als fristgere
 bis zum festgelegten Zeitpunkt bei der bezeichneten Stelle eintreffen.
 2
 
-Angebote haben bei der Endsumme den Nettopreis (nach Abzug von Rabatten, Skonti usw.) in Schweizer
-Franken oder in einer der verlangten Währungen zu enthalten.
 3
 
+Angebote haben bei der Endsumme den Nettopreis (nach Abzug von Rabatten, Skonti usw.) in Schweizer
+
+Franken oder in einer der verlangten Währungen zu enthalten.
 § 12
 
 Teilangebote und Varianten
@@ -364,16 +369,16 @@ wird ihr das Offertöffnungsprotokoll auf Wunsch kostenlos ausgehändigt. Im Ein
 den beteiligten Anbieterinnen kostenlos zugestellt.
 3
 
-In den übrigen Fällen können die Anbieterinnen, die ein Angebot eingereicht haben, auf eigene Kosten ein
-Offertöffnungsprotokoll verlangen. Die interessierten paritätischen Berufskommissionen können das
-Offertöffnungsprotokoll im Einzelfall verlangen.
 4
 
+In den übrigen Fällen können die Anbieterinnen, die ein Angebot eingereicht haben, auf eigene Kosten ein
+
+Offertöffnungsprotokoll verlangen. Die interessierten paritätischen Berufskommissionen können das
+Offertöffnungsprotokoll im Einzelfall verlangen.
 § 17
+1
 
 Prüfung der Angebote
-
-1
 
 Die eingereichten Angebote sind nach den festgelegten Kriterien zu prüfen und miteinander zu vergleichen.
 
@@ -435,7 +440,6 @@ Ausschluss vom Verfahren anwendbar.
 4. Spezielle Wettbewerbe
 
 a. Allgemeine Bestimmungen
-
 § 22
 
 Zweck
@@ -463,7 +467,6 @@ insoweit, als sie den Bestimmungen dieses Abschnitts der Verordnung nicht widers
 2
 
 b. Planungs- und Gesamtleistungswettbewerbe
-
 § 25
 1
 
@@ -557,12 +560,13 @@ werden.
 
 III. Vergabeverfahren nach internationalem und interkantonalem Recht
 § 31 15
+1
 
 Anwendungsbereich
 
 Für den interkantonalen Bereich gelten nebst den Bestimmungen des öBG die §§ 1–30 und die §§ 38–41
+
 dieser Verordnung.
-1
 
 Im internationalen Bereich (Staatsvertragsbereich) unterstehen den Bestimmungen des dritten Teils des öBG
 als Auftraggeberinnen folgende Beschaffungsstellen:
@@ -631,7 +635,6 @@ a.
 verlangte Leistung,
 
 b. Frist für die Einreichung der Angebote oder der Anträge auf Teilnahme am selektiven Verfahren,
-
 c.
 
 die Bezugsstelle der Ausschreibungsunterlagen.
@@ -664,7 +667,10 @@ Publikation des Zuschlags
 
 Die Auftraggeberin veröffentlicht den Zuschlag spätestens 72 Tage nach dessen Erteilung mindestens im
 Luzerner Kantonsblatt mit den Angaben gemäss § 17 Unterabsätze a–f öBG.
-§ 37a 19 Bericht über Vergaben
+§ 37a 19
+
+Bericht über Vergaben
+
 Die Auftraggeberin erstellt über jeden freihändig oder im Einladungsverfahren vergebenen Auftrag einen
 Bericht. Dieser enthält
 a.
@@ -699,7 +705,6 @@ c.
 Namen der verantwortlichen internen Projektleitung,
 
 d. mit dem Verfahren betraute externe Beteiligte,
-
 e.
 
 berücksichtigte Anbieterinnen,
@@ -721,7 +726,7 @@ eingesehen werden. Nach Ablauf von drei Jahren muss die Statistik nicht mehr auf
 Auf Aufforderung des Interkantonalen Organs gemäss Artikel 4 der Interkantonalen Vereinbarung über das
 öffentliche Beschaffungswesen vom 25. November 1994/15. März 2001 22 erstellen die im
 Staatsvertragsbereich verpflichteten Auftraggeberinnen über die meldepflichtigen Aufträge gesondert eine
-jährliche Statistik und stellen sie dem Amt für Statistik zu. Dieses leitet sie dem Interkantonalen Organ
+jährliche Statistik und stellen sie der Dienststelle Statistik 22a zu. Diese leitet sie dem Interkantonalen Organ
 zuhanden des Bundes weiter. 20
 3
 
@@ -796,8 +801,12 @@ Absätze 3 und 4 neu gefasst.
 21 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003
 89).
 22 G 2004 484 (SRL Nr. 733a)
+22a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch
+«Dienststelle Statistik» ersetzt.
 23 V XVIII 694 (SRL Nr. 734)
 24 G 1997 177 (SRL Nr. 733b)
+
 25 K 1998 2610. Das Gesetz über die öffentlichen Beschaffungen (SRL Nr. 733) trat nach unbenütztem Ablauf der Referendumsfrist am
 23. Dezember 1998 am 1. Januar 1999 in Kraft.
 
@@ -833,6 +842,7 @@ technische Beratung, technische Versuche und Analysen, soweit nicht Bauvorhaben 
 1
 
 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004
+
 498).
 
 Anhang 2 1
@@ -951,8 +961,6 @@ private Unternehmen im
 Bereich der
 Telekommunikation
 
-1
-
 Auftragswert CHF
 (Auftragswert EURO)
 Bauarbeiten
@@ -995,14 +1003,13 @@ Dienstleistungen
 960 000
 (600 000)
 
+1
+
 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004
 498).
 2
-
 SR 0.632.231.422
-
 3
-
 SR 0.172.052.68
 
 Tabelle der Änderungen der Verordnung zum Gesetz über die öffentlichen Beschaffungen vom 7.
