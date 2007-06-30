@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/96196/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/96197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi d'application
 du code civil suisse
 du 24 mars 1998
-
+_______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu l'article 52 du Titre final du code civil suisse;
 vu les articles 31 et 42, alinéas 1 et 2 de la Constitution cantonale;
@@ -39,8 +39,11 @@ hommes.
 Titre 1: Application du droit privé fédéral
 Chapitre 1: Généralités
 Art. 2
+
 Affaires judiciaires et administratives
+
 1
+
 L'application du droit privé fédéral est confiée soit aux autorités administratives (chapitre 2 du titre premier) soit aux autorités judiciaires (chapitre 3
 du titre premier).
 2
@@ -49,8 +52,10 @@ attribuant la compétence de statuer aux autorités administratives, les autorit
 judiciaires sont seules compétentes, sous réserve des prescriptions contraires
 du droit fédéral.
 Art. 3
-Affaires contentieuses et non contentieuses
 1
+
+Affaires contentieuses et non contentieuses
+
 La compétence des autorités judiciaires couvre les affaires contentieuses et
 les affaires non contentieuses.
 2
@@ -1163,7 +1168,7 @@ du secrétaire de commission.
 Bailleurs et locataires sont représentés paritairement par l'intermédiaire de
 leurs associations et d'autres organisations défendant des intérêts semblables.
 3
-Le président et les deux présidents substitut s sont choisis en dehors de ces
+Le président et les deux présidents substituts sont choisis en dehors de ces
 organisations.
 4
 Les membres de la commission sont convoqués à tour de rôle par le secrétariat de la commission.
@@ -1272,7 +1277,7 @@ al. 2 ch. 1 CCS);
 230 CCS, 40 al. 2 de la loi fédérale sur le droit foncier rural);
 10. l'ordre au débiteur de payer en mains du représentant légal de l'enfant ou
 de fournir des sûretés (art. 291, 292 CCS), lorsque ces mesures ne sont
-pas p rises dans le cadre d'un procès en réclamation de l'entretien;
+pas prises dans le cadre d'un procès en réclamation de l'entretien;
 11. la participation à l'exploitation du gérant dans l'indivision (art. 348 al. 2
 CCS);
 12. le contrôle judiciaire en matière de privation de liberté à des fins d'assistance (art. 397d CCS);
@@ -1850,8 +1855,12 @@ se déterminer sur l'appel.
 - 34 -
 
 h) De la reconnaissance de paternité
-Art. 119 Reconnaissance de paternité
+Art. 119
+
+Reconnaissance de paternité
+
 1
+
 La reconnaissance de paternité devant le juge a lieu par déclaration faite en
 personne devant le juge saisi de l'action du droit de la filiation. Elle est transmise, outre aux autorités prévues par le droit fédéral de l'état civil, à la mère, à
 l'enfant ou aux descendants de ce dernier s'il est décédé, ainsi qu'aux communes d'origine et de domicile de l'enfant.
@@ -1884,22 +1893,42 @@ Il en avise préalablement l'autre partie au rapport de droit.
 Art. 123 Consignation par le locataire
 L'office compétent pour consigner des loyers est la Banque cantonale du Valais.
 
-Titre 2 : Droit cantonal complémentaire et organique
-Chapitre 1 : Dispositions de droit cantonal complémentaire
-a) Dispositions générales
-Art. 124 Partie générale
+j) Protection de la possession en matière de place de parc
+Art. 123bis6
+Autorisation d'évacuation
 1
-Les principes généraux du code civil suisse sont applicables à titre de droit
-civil valaisan supplétif, à moins que la présente loi n'en dispose différemment.
+Sur requête orale de l'ayant droit, un fonctionnaire de police peut autoriser
+l'évacuation d'un véhicule qui stationne sans droit sur une place de parc privée.
+2
+La décision est notifiée immédiatement à l'ayant droit et à l'usurpateur
+connu.
 
 211.1
-- 35 2
+- 35 3
 
+Les frais d'évacuation, de garde et de décision sont mis à la charge de l'usurpateur.
+
+Titre 2: Droit cantonal complémentaire et organique
+Chapitre 1 : Dispositions de droit cantonal complémentaire
+a) Dispositions générales
+Art. 124
+
+Partie générale
+
+1
+
+Les principes généraux du code civil suisse sont applicables à titre de droit
+civil valaisan supplétif, à moins que la présente loi n'en dispose différemment.
+2
 La compétence et la procédure judiciaires en matière de causes de droit civil
 cantonal sont fixées par le code de procédure civile et la loi d'organisation
 judiciaire, à moins que la présente loi n'en dispose différemment.
-Art. 125 Coutumes et usages locaux
+Art. 125
+
+Coutumes et usages locaux
+
 1
+
 Lorsque la présente loi ne réglemente pas exhaustivement une question laissée au droit cantonal par le droit fédéral, les coutumes et usages locaux en
 vigueur dans les différentes parties du canton conservent leur force obligatoire.
 2
@@ -1923,13 +1952,19 @@ réserve des dispositions légales impératives;
 b) par la présente loi, à défaut par l'usage local;
 c) subsidiairement, par les dispositions de la société coopérative appliquées à
 titre de droit cantonal supplétif.
-Art. 127 Acquisition de la personnalité juridique
+Art. 127
 1
+
+Acquisition de la personnalité juridique
+
 Les sociétés d'allmends et autres consortages acquièrent la personnalité morale par l'approbation de leurs statuts ou règlements par le Conseil d'Etat.
 L'approbation n'est accordée que si le but social n'implique pas la mise en
 place d'une structure commerciale ou industrielle propre aux corporations de
 droit privé fédéral.
-2
+
+211.1
+- 36 2
+
 Il en va de même pour les nouvelles sociétés ou consortages résultant de
 fusion ou d'absorption.
 3
@@ -1942,41 +1977,29 @@ Art. 128 Fin de la personnalité juridique
 1
 Les sociétés d'allmends et autres consortages sont dissous :
 a) en conformité des statuts;
-
-211.1
-- 36 b) par décision de l'assemblée générale prise conformément aux statuts;
+b) par décision de l'assemblée générale prise conformément aux statuts;
 c) par un jugement lorsque des consorts représentant plus de 10 % des parts
 requièrent la dissolution pour de justes motifs; en lieu et place, le juge peut
 adopter une autre solution adaptée aux circonstances et acceptable pour les
 intéressés.
 2
-
 La liquidation s'opère conformément aux principes de la société coopérative;
 il n'y a qu'un seul appel aux créanciers. Le solde d'actifs revient aux consorts
 en proportion de leurs parts, à moins que les statuts et règlements en aient
 disposé autrement.
-Art. 129
-
-Protection du but social
-
+Art. 129 Protection du but social
 1
-
 Le but social d'exploitation des alpages, forêts, fontaines et bisses ne peut
 être modifié.
 2
 Les biens sociaux objets de cette exploitation ne peuvent être aliénés ou engagés de façon à l'entraver ou à la rendre difficile à l'excès.
-Art. 130
-
-Droit des consorts
-
+Art. 130 Droit des consorts
 1
-
 Chaque consort dispose d'un droit de sociétariat auquel est rattachée une part
 de jouissance des biens sociaux, sauf disposition contraire des statuts.
 2
 Chaque société tient un registre des consorts.
 3
-
 Sauf disposition contraire des statuts, lorsque les droits des consorts emportent jouissance de droits d'alpages ou de bisses, ou autres semblables, le
 droit de vote à l'assemblée générale est proportion de l'importance des parts.
 4
@@ -1987,27 +2010,21 @@ Il ne peut être porté atteinte par décision sociale à la substance des droit
 d'un consort, qu'il soit ou non allodiateur.
 6
 Chaque consort, allodiateur ou non, a de par la loi le droit d'attaquer en justice dans les deux mois qui suivent sa communication la décision sociale contraire à la loi, à l'usage avéré ou aux statuts.
-Art. 131
-
-Droit de disposition
-
+Art. 131 Droit de disposition
 1
-
 Chaque consort dispose librement de sa part dans les limites de la loi et des
 statuts.
-2
+
+211.1
+- 37 2
 
 Le transfert est subordonné au respect de la forme écrite; demeure réservée
 la forme authentique lorsque les droits sont immatriculés au registre foncier.
 Le transfert est en outre porté dans le registre des consorts.
 3
-
 Les dispositions du droit civil fédéral sont réservées si la part aliénée fait
 partie d'une entreprise agricole (art. 5 lettre b de la loi fédérale sur le droit
 foncier rural).
-
-211.1
-- 37 -
 
 c) Responsabilité des corporations publiques à raison de tâches
 de droit civil fédéral
@@ -2044,16 +2061,16 @@ e) Droit des successions
 Art. 137 Succession de l'Etat et des communes
 A défaut d'héritier, la succession ouverte dans le canton du Valais est dévolue
 par moitié à l'Etat et par moitié à la commune du dernier domicile du défunt.
-Art. 138 Partage successoral
+
+211.1
+- 38 Art. 138 Partage successoral
 En matière de partage successoral, les articles 862 et 863 du code civil valaisan restent en vigueur à titre d'usage local dont la teneur est la suivante :
 Art. 862
 Dans la formation et composition des lots, on doit éviter autant que possible
 de morceler les fonds; et il convient de faire entrer dans chaque lot, s'il se
 peut, la même quantité de meubles, d'immeubles, de droits ou de créances de
 même nature et valeur.
-
-211.1
-- 38 Art. 863
+Art. 863
 L'inégalité des lots en nature se compense par un retour, soit en créances, soit
 en argent.
 
@@ -2083,23 +2100,19 @@ les échalas et tuteurs, dès qu'ils ont été employés une fois, mais non pas 
 bétail appartenant à l'exploitation agricole.
 
 g) Des rapports de voisinage en général
-Art. 141
+Art. 141 1. Installations nuisibles
 1
-
-1. Installations nuisibles
-
 A moins qu'il ne fasse du côté de son fonds un mur ou un contre-mur pour
-éviter de nuire au voisin, nul ne peut établir :
-a) des puits, citernes, fosses d'aisance ou toute excavation nuisible au voisin à
+éviter de nuire au voisin, nul ne peut établir:
+
+211.1
+- 39 a) des puits, citernes, fosses d'aisance ou toute excavation nuisible au voisin à
 une distance moindre de deux mètres du mur limitrophe, qu'il soit mitoyen
 ou appartienne entièrement au voisin;
 b) une installation de combustion à une distance moindre d'un mètre du mur
 limitrophe, qu'il soit mitoyen ou appartienne entièrement au voisin;
 c) un dépôt ou un écoulement de matières corrosives contre le mur limitrophe, qu'il soit mitoyen ou appartienne entièrement au voisin.
-
-211.1
-- 39 2
-
+2
 Le propriétaire d'un fonds qui entend l'excaver, en tout ou partie, doit laisser
 jusqu'à la limite des fonds voisins autant de distance que l'excavation a de
 profondeur, à moins qu'il n'établisse les installations et ouvrages nécessaires à
@@ -2124,7 +2137,7 @@ Si les fonds ne sont pas de niveau, et qu'un mur soutienne le terrain le plus
 le mur soutient.
 Art. 494
 Il y a marque de non-mitoyenneté :
-a) lorsqu'il y a des ouv ertures existantes, telles que portes et fenêtres, ou des
+a) lorsqu'il y a des ouvertures existantes, telles que portes et fenêtres, ou des
 signes de ces anciennes ouvertures, comme tablettes, cadres et corniches;
 b) lorsqu'il y a un égout;
 c) lors encore qu'il n'y a que d'un côté, ou un chaperon, ou des filets et corbeaux qui auraient été mis en bâtissant le mur.
@@ -2139,15 +2152,15 @@ Le fossé est censé appartenir exclusivement à celui du côté duquel le rejet
 trouve.
 Cette présomption cesse, lorsque la disposition en pente du terrain ou tout
 autre obstacle évident oblige de jeter la terre d'un côté seulement.
-Art. 143 b) régime de mitoyenneté
+
+211.1
+- 40 Art. 143 b) régime de mitoyenneté
 Le régime de la mitoyenneté des murs demeure réglé par les dispositions du
 code civil valaisan, dans la teneur qui suit :
 Art. 495
 La réparation et la reconstruction du mur mitoyen sont à la charge de tous
 ceux qui y ont droit, et proportionnellement au droit de chacun.
-
-211.1
-- 40 Art. 496
+Art. 496
 Cependant, tout copropriétaire d'un mur mitoyen peut se dispenser de contribuer aux réparations et reconstructions, en abandonnant le droit de mitoyenneté, pourvu que le mur mitoyen ne soutienne pas un bâtiment qui lui appartienne, et pourvu qu'il n'y ait pas obligation de clore.
 Cet abandon ne peut empêcher que celui qui a renoncé à la mitoyenneté ne
 soit tenu aux réparations auxquelles il aurait donné lieu par son fait.
@@ -2178,11 +2191,15 @@ maître du mur la moitié de sa valeur, ou la moitié de la valeur de la portion
 qu'il veut rendre mitoyenne, et moitié de la valeur utile du sol sur lequel le
 mur est bâti, a la charge, en outre, de faire exécuter les travaux qui seraient
 jugés nécessaires pour ne pas nuire au voisin.
-La mitoyenneté peut être inscrite comme servitude (art. 33 al. 2 de l'ordonnance fédérale sur le registre foncier) sur réquisition écrite des propriétaires du mur.
 
 211.1
-- 41 Art. 144 3. Remblais et terrassements
+- 41 La mitoyenneté peut être inscrite comme servitude (art. 33 al. 2 de l'ordonnance fédérale sur le registre foncier) sur réquisition écrite des propriétaires du mur.
+Art. 144
+
+3. Remblais et terrassements
+
 1
+
 Le propriétaire d'un fonds ne peut en surélever le niveau du sol qu'à la condition de respecter une distance à la limite égale à la hauteur de la surélévation.
 2
 Les règles du droit public des constructions sont au surplus réservées.
@@ -2218,19 +2235,23 @@ Dans tous les cas, la hauteur ne doit pas dépasser deux fois la distance à la 
 Il n'est pas nécessaire d'observer ces distances lorsque le fonds est séparé de
 celui du voisin par un mur de séparation, une palissade, une haie, pourvu que
 les plantes soient maintenues à une hauteur qui ne dépasse pas celle du mur.
-Art. 147 c) règles spéciales
+Art. 147
 1
+
+c) règles spéciales
+
 Entre fonds viticoles, les distances sont prescrites par la législation sur la
 viticulture.
 2
 Les plantations d'une forêt au sens du droit fédéral ne sont pas astreintes au
 respect des distances et limites de la présente loi.
-3
-L'Etat et les communes peuvent autoriser la plantation ou le maintien de
-plantations dérogeant aux distances et hauteurs de la présente loi dans la mesure où la protection contre le vent ou d'autres événements naturels dommageables l'exigent.
 
 211.1
-- 42 Art. 148
+- 42 3
+
+L'Etat et les communes peuvent autoriser la plantation ou le maintien de
+plantations dérogeant aux distances et hauteurs de la présente loi dans la mesure où la protection contre le vent ou d'autres événements naturels dommageables l'exigent.
+Art. 148
 
 d) action en justice
 
@@ -2279,10 +2300,9 @@ Si cette mesure équivaut, dans ses effets, à une expropriation, elle ne peut
 être prise que moyennant versement préalable d'une juste indemnité aux
 ayants droit.
 Art. 151
+1
 
 b) liberté de ne pas clore et obligation de clore
-
-1
 
 Chacun est libre de ne pas clore son fonds.
 Tout propriétaire qui ne peut exploiter son fonds autrement sans causer des
@@ -2296,17 +2316,16 @@ La clôture des pâturages et alpages doit garantir selon l'usage local le libre
 passage sur les sentiers et autres lieux de passages usuels (art. 699 al. 1 CCS).
 2
 
-Art. 152
-1
+211.1
+- 43 Art. 152
 
 c) distances et hauteurs
 
+1
+
 Les clôtures constituées en haies vives sont soumises aux articles 145 à 149
 de la présente loi.
-
-211.1
-- 43 2
-
+2
 Les murs, palissades et autres clôtures non ajourées qui ne sont pas intégrés
 à un bâtiment ne peuvent excéder 1.50 mètres de hauteur à la limite. Si la clôture dépasse cette hauteur, elle doit être reculée à une distance égale à la moitié du surplus.
 Art. 153
@@ -2341,10 +2360,9 @@ en enlèvement se périme par 5 ans dès la survenance de la situation illicite.
 
 h) Des accès et passages
 Art. 155
+1
 
 Echelage
-
-1
 
 Si la reconstruction, la restauration ou l'agrandissement d'un bâtiment ou
 d'un mur de clôture, ou la taille de haies vives, ou autres travaux d'exploitation, tels que travaux d'irrigation ou de drainage, ou encore de nettoyage de
@@ -2358,17 +2376,12 @@ de tout dommage causé.
 Les dispositions qui précèdent ne peuvent être appliquées aux travaux afférents à de nouveaux bâtiments, ou à la pose d'ancrages temporaires, que
 moyennant paiement d'une indemnité préalable à l'exercice du droit et, sur requête du voisin, dépôt d'une garantie suffisante pour la réparation d'éventuels
 dommages.
-Art. 156
-1
-
-Passages agricoles et forestiers
-
-Les coutumes et usages des diverses régions ou localités du canton sont applicables aux droits de passage et d'usage, tels que droits de charrue,
 
 211.1
-- 44 d'abreuvoir, d'entretien des vignes, de sortie des vendanges, de sortie des
-champs ou des bois, de passage en saison morte, de dévalage ou autres droits
-analogues.
+- 44 Art. 156 Passages agricoles et forestiers
+1
+Les coutumes et usages des diverses régions ou localités du canton sont applicables aux droits de passage et d'usage, tels que droits de charrue, d'abreuvoir, d'entretien des vignes, de sortie des vendanges, de sortie des champs ou
+des bois, de passage en saison morte, de dévalage ou autres droits analogues.
 2
 Toutefois, les dispositions suivantes doivent être observées sur tout le territoire cantonal :
 a) lorsque cela lui est indispensable pour travailler son fonds, l'exploitant
@@ -2390,12 +2403,8 @@ sur les fonds intermédiaires, cela moyennant le paiement de l'indemnité
 prévue à l'alinéa précédent;
 e) si, par suite du froid ou de la neige, le propriétaire d'un fonds ne peut temporairement utiliser l'abreuvoir ordinaire, il a le droit, moyennant indemnité équitable, de mener son bétail à l'abreuvoir en utilisant le passage le
 moins préjudiciable au voisin.
-Art. 157
-
-Passage du public
-
+Art. 157 Passage du public
 1
-
 Tout piéton a le droit d'utiliser les chemins frayés dans les terres et forêts privées non clôturées, si aucune interdiction n'est affichée par un ayant droit. Le
 droit fédéral touchant à l'accès aux forêts est, au surplus, réservé.
 2
@@ -2405,29 +2414,29 @@ résulte aucun dommage pour les cultures.
 3
 Le même droit est accordé pour le passage à ski, à luge ou traîneau, à condition que la neige soit suffisante et que les clôtures ne dépassent pas le niveau
 de celle-ci.
-Art. 158
+Art. 158 Chasse et pêche
 1
-
-Chasse et pêche
-
 Pendant la période de la chasse, le chasseur est autorisé à pénétrer sur le
 fonds d'autrui, à l'exclusion :
 a) du pourtour des bâtiments habités sur un rayon de 100 mètres;
 b) des cultures maraîchères, des jardins, pépinières, vergers, de même que
 dans les vignes avant la récolte;
-c) des cimetières et parcs d'agrément.
 
 211.1
-- 45 2
-
+- 45 c) des cimetières et parcs d'agrément.
+2
 L'exercice licite de la pêche autorise le pêcheur à passer à pied et à stationner
 le long des rives des eaux sur les quelles s'étend la régale de l'Etat, ainsi qu'à
 traverser les fonds, à l'exclusion des espaces bâtis, pour rejoindre la rive par le
 chemin le moins dommageable.
 3
 Le chasseur et le pêcheur empruntant le fonds d'autrui le font sous leur propre responsabilité et répondent de tout dommage à la propriété.
-Art. 159 Autres passages
+Art. 159
+
+Autres passages
+
 1
+
 En cas de nécessité, le propriétaire de la rive d'un cours d'eau ou d'un lac a
 l'obligation de tenir ouvert le marchepied, notamment pour les besoins de la
 navigation ou des travaux d'endiguement.
@@ -2440,8 +2449,12 @@ L'Etat et les communes protègent et facilitent, en usant au besoin de l'expropr
 naturels, des sites et points de vue.
 
 i) Des sources et eaux privées
-Art. 160 Dérivation et comblement
+Art. 160
+
+Dérivation et comblement
+
 1
+
 Nul ne peut combler ou dériver, sous peine de l'amende infligée conformément aux dispositions sur les prononcés pénaux administratifs, sa source ou
 une eau privée sans l'autorisation préalable de la commune où elle jaillit,
 qu'elle traverse ou qu'elle alimente.
@@ -2450,8 +2463,11 @@ L'autorisation est accordée, le cas échéant par expropriation, sauf :
 a) si elle est contraire à des prescriptions fédérales ou cantonales, ou
 b) si la commune décide sans délai d'acquérir tout ou partie de l'eau à dériver
 ou la source à combler.
-Art. 161 Usages mineurs
+Art. 161
 1
+
+Usages mineurs
+
 Chacun a le droit d'utiliser, pour puiser de l'eau et abreuver le bétail, les ruisseaux qui sont propriété privée, pourvu que cet usage puisse s'exercer sans
 empiétement illicite sur la propriété et qu'il ne soit pas préjudiciable à l'usage
 de l'eau par ses ayants droit.
@@ -2464,23 +2480,22 @@ de ce droit ne soit préjudiciable aux besoins du propriétaire.
 Demeurent réservés aux coutumes et usages locaux des différentes parties du
 canton les autres droits des voisins ou habitants des hameaux et villages d'utilisation de l'eau privée d'autrui à des fins domestiques, agricoles ou forestières.
 
+211.1
+- 46 -
+
 j) Du domaine public et des immeubles sans maître
-Art. 162 Immeubles sans maître
+Art. 162
+
+Immeubles sans maître
+
 1
+
 Les immeubles sans maître sont la propriété de la commune sur le territoire
 de laquelle ils se trouvent.
-
-211.1
-- 46 2
-
+2
 Ils ne peuvent être occupés par un tiers qu'avec son autorisation.
-
-Art. 163
-
-Domaine public cantonal et communal
-
+Art. 163 Domaine public cantonal et communal
 1
-
 Les routes nationales et cantonales, le Rhône et la partie valaisanne du lac
 Léman, ses rivages et ses ports jusqu'à la limite supérieure de leurs eaux
 moyennes, sont dans le domaine public du canton.
@@ -2509,12 +2524,8 @@ Le commun usage des biens du domaine public est réglé par le droit public
 cantonal, ainsi que par les usages établis et les règlements en vigueur du canton et des communes.
 2
 
-Art. 165
-
-Riverains
-
+Art. 165 Riverains
 1
-
 Les riverains du domaine public ont les droits et les obligations fixés par les
 légis lations sur les routes et les cours d'eau.
 2
@@ -2532,13 +2543,13 @@ Nouvelles terres
 
 L'alluvion formée le long des cours d'eau profite au propriétaire riverain,
 sous réserve de l'alinéa 2, à charge pour lui de laisser le marchepied du public
-sur la nouvelle terre ainsi formée, de même que le terrain nécessaire pour la
+
+211.1
+- 47 sur la nouvelle terre ainsi formée, de même que le terrain nécessaire pour la
 construction des digues.
 2
 Les dispositions suivantes du code civil valaisan demeurent au surplus en vigueur :
-
-211.1
-- 47 Art. 399
+Art. 399
 Il en est de même des relais que forme l'eau courante qui se retire insensiblement de l'une de ses rives, en se portant sur l'autre. Le propriétaire de la
 rive découverte profite de l'alluvion, sans que le riverain du côté opposé y
 puisse venir réclamer le ter rain qu'il a perdu.
@@ -2572,12 +2583,11 @@ Si le Rhône, une rivière ou un torrent se forme un nouveau cours en abandonnan
 le droit d'obtenir, sur l'ancien lit abandonné, une portion du sol correspondante à la valeur des fonds occupés.
 Si ces propriétaires étant indemnisés, il reste encore une partie du sol, elle
 appartiendra aux propriétaires riverains du lit abandonné.
-Art. 408
-Les dispositions de la présente section ne dérogent point au droit de maintenir
-ou remettre dans leurs limites le fleuve et les rivières.
 
 211.1
-- 48 -
+- 48 Art. 408
+Les dispositions de la présente section ne dérogent point au droit de maintenir
+ou remettre dans leurs limites le fleuve et les rivières.
 
 k) De l'appropriation de certains meubles ou parties d'immeubles
 Art. 167 à 1692
@@ -2600,12 +2610,8 @@ Celui qui a un droit de passage à char a aussi le droit de passer à cheval sur
 chemin et d'y conduire du bétail ou d'y passer avec tout autre véhicule.
 2
 La largeur du passage à char est fixée à 3 mètres, sauf stipulation contraire.
-Art. 172
-
-Droit de pacage
-
+Art. 172 Droit de pacage
 1
-
 La servitude de pacage n'emporte, sauf stipulation contraire, que le droit de
 faire paître l'herbe par son propre bétail, et non de la faire couper.
 2
@@ -2629,24 +2635,21 @@ La liberté des conventions déterminant le taux de l'intérêt hypothécaire pe
 être limitée par un taux maximum fixé par une ordonnance du Conseil d'Etat.
 2
 Le taux est alors applicable également au nantissement de titres hypothécaires ou aux opérations de transfert qui lui sont analogues.
-Art. 175 Restrictions à l'engagement
+Art. 175 Restrictions à l'engage ment
 1
 Le domaine public cantonal et communal ne peut être mis en gage.
 2
 L'engagement des biens de l'Etat relevant du patrimoine administratif et financier n'est valable qu'avec l'approbation du Grand Conseil.
-3
+
+211.1
+- 49 3
+
 L'engagement des biens des sociétés d'allmends, de consortages et autres
 corporations du droit privé cantonal est régi par l'article 129 de la présente loi.
 La part du consort peut être librement engagée, sauf disposition contraire des
 statuts.
-
-211.1
-- 49 Art. 176
-
-Purge hypothécaire
-
+Art. 176 Purge hypothécaire
 1
-
 Les dispositions relatives à la purge hypothécaire sont applicables dans le
 canton.
 2
@@ -2687,18 +2690,14 @@ L'hypothèque légale prend naissance avec la créance qu'elle garantit. Elle
 grève l'immeuble à raison duquel la créance existe; s'il y a plusieurs immeubles, le gage est collectif.
 3
 Lorsque la loi exige l'inscription, le gage naît au moment de celle-ci.
-Art. 178
+
+211.1
+- 50 Art. 178 Privilège de l'hypothèque légale
 1
-
-Privilège de l'hypothèque légale
-
 L'hypothèque légale n'est privilégiée que si la loi qui l'institue le prévoit; elle
 prime alors toutes les autres charges de l'immeuble, y compris les droits de
 gages dispensés de l'inscription des articles 808 et 810 CCS.
-
-211.1
-- 50 2
-
+2
 Sauf disposition contraire de la loi, les hypothèques léga les privilégiées concourent entre elles à égalité de rang.
 3
 L'hypothèque non privilégiée prend rang au moment de la naissance de la
@@ -2742,34 +2741,25 @@ requiert.
 Art. 183 Dénonciation
 1
 Les cédules hypothécaires qui ne sont pas stipulées amortissables pour l'entier de leur capital ne peuvent être dénoncées que moyennant préavis écrit de
-6 mois pour l'un des termes prévus pour le paiement des intérêts, à défaut,
+
+211.1
+- 51 6 mois pour l'un des termes prévus pour le paiement des intérêts, à défaut,
 pour le 1er mars ou le 1er septembre de chaque année.
 2
 Dans tous les cas, la dénonciation par le débiteur ne peut être exclue passés 6
 ans après l'émission du titre.
 
-211.1
-- 51 -
-
 p) Registre foncier
-Art. 184
-
-Immatriculation du domaine public
-
+Art. 184 Immatriculation du domaine public
 1
-
 Les biens du domaine public et ses dépendances sont immatriculés au registre foncier dans les cas prévus par le droit fédéral.
 2
 Ils peuvent en outre être immatriculés dans d'autres cas.
 3
 L'immatriculation ne modifie pas la nature juridique des biens du domaine
 public et de ses dépendances.
-Art. 185
-
-Registre des droits d'alpage et des bisses
-
+Art. 185 Registre des droits d'alpage et des bisses
 1
-
 Les droits d'alpage, de bisses et autres semblables peuvent être, à la réquisition de leurs titulaires, immatriculés comme immeubles au registre foncier, à moins que cette immatriculation ne soit exclue par les statuts.
 2
 Cette immatriculation est opérée dans des registres annexes qui forment une
@@ -2804,12 +2794,12 @@ l'habitation, au commerce ou à l'industrie.
 6
 Le nom de l'administrateur en charge sera communiqué au conservateur du
 registre foncier qui le portera dans la rubrique "observations" du feuillet ouvert au bien-fonds ou au droit distinct et permanent.
-7
-Le Conseil d'Etat édicte par voie d'ordonnance les prescriptions techniques
-relatives aux opérations du conservateur du registre foncier touchant la propriété par étages.
 
 211.1
-- 52 -
+- 52 7
+
+Le Conseil d'Etat édicte par voie d'ordonnance les prescriptions techniques
+relatives aux opérations du conservateur du registre foncier touchant la propriété par étages.
 
 q) De la vente
 Art. 187 Dette d'auberge
@@ -2845,10 +2835,9 @@ désigné par la chambre pupillaire.
 5
 L'adjudication est prononcée conformément aux usages locaux.
 Art. 190
+1
 
 Enchères publiques forcées
-
-1
 
 Dans tous les cas d'enchères publiques prévus par le droit privé fédéral ou la
 présente loi, les enchères doivent être annoncées publiquement au moins 8
@@ -2862,18 +2851,15 @@ L'article 189 est au surplus applicable.
 Demeurent réservées les dispositions de la loi fédérale sur la poursuite pour
 dettes et la faillite.
 
+211.1
+- 53 -
+
 r) Du bail
-Art. 191
+Art. 191 Garanties des loyers
 1
-
-Garanties des loyers
-
 En matière de baux à loyer d'habitations, la garantie ne peut pas être fournie
 sous forme de cautionnement solidaire à peine de nullité.
-
-211.1
-- 53 2
-
+2
 En cas de changement de bailleur, la libération prévue par l'alinéa 3 de l'article 257e CO doit intervenir du seul consentement du propriétaire bailleur actuel, ou de l'un d'eux si l'objet du bail n'a été que partiellement aliéné.
 Art. 192 Formule officielle pour la conclusion du bail
 En cas de pénurie de logements, le Conseil d'Etat est compétent pour rendre
@@ -2881,12 +2867,8 @@ obligatoire, sur tout ou partie du territoire cantonal, à la conclusion de tout
 nouveau bail d'habitation ou de local commercial, la formule officielle de l'article 270, alinéa 2 CO.
 
 s) Du contrat d'assurance
-Art. 193
-
-Droit des créanciers-gagistes
-
+Art. 193 Droit des créanciers-gagistes
 1
-
 L'assureur d'un objet situé dans le canton peut notifier aux tiers intéressés inconnus, par deux avis successifs insérés à deux semaines d'intervalle dans le
 bulletin officiel du canton, le montant de l'indemnité offerte par lui, l'identité
 de l'assuré, l'indication de l'objet assuré et de la nature du sinistre.
@@ -2916,12 +2898,11 @@ d) sommation de produire les créances et de déclarer les dettes (art. 582 CCS,
 e) fixation d'un délai pour faire valoir les oppositions en cas de prétention à
 l'acquisition d'un droit immobilier par prescription extraordinaire (art. 662
 CCS);
-f) sommation d'annoncer et de faire inscrire des droits réels immobiliers lors
-de l'introduction du registre foncier (art. 43 Titre final CCS, 211 de la présente loi).
 
 211.1
-- 54 3
-
+- 54 f) sommation d'annoncer et de faire inscrire des droits réels immobiliers lors
+de l'introduction du registre foncier (art. 43 Titre final CCS, 211 de la présente loi).
+3
 L'autorité ou le juge compétent pour la publication peut ordonner d'autres
 mesures de publicité si elles lui apparaissent adéquates, notamment la publication dans la Feuille officielle d'autres cantons ou dans la feuille officielle
 suisse du commerce.
@@ -2931,12 +2912,8 @@ conservateur du registre foncier; le Conseil d'Etat établit la procédure à su
 et fixe par ordonnance les exceptions au principe de la publication.
 
 b) Légalisation
-Art. 195
-
-Légalisation des signatures
-
+Art. 195 Légalisation des signatures
 1
-
 L'authenticité de la signature ne peut être attestée que lorsqu'elle est apposée
 en présence de la personne qui légalise ou confirmée à celle-ci par le signataire.
 2
@@ -2952,12 +2929,8 @@ Les dispositions qui précèdent sont applicables à la légalisation de marques
 de personnes ne pouvant signer; cet empêchement est authentifié avec la marque.
 
 c) Actes authentiques
-Art. 196
-
-Forme authentique en général
-
+Art. 196 Forme authentique en général
 1
-
 La forme authentique est dans le canton du Valais celle de l'acte notarié prévue par la loi sur le notariat.
 2
 Demeurent réservées les dispositions de la présente loi relatives à l'inventaire
@@ -2976,7 +2949,7 @@ dans le contrat ou la valeur d'échange ne dépasse pas 5000 francs.
 211.1
 - 55 -
 
-Titre 3 : Dispositions transitoires et finales
+Titre 3: Dispositions transitoires et finales
 Chapitre 1 : Droit transitoire en général
 Art. 198 Droit applicable
 Les dispositions du Titre final CCS sont applicables au droit transitoire cantonal, à moins que la présente loi n'en dispose autrement.
@@ -3273,6 +3246,9 @@ RO/VS, 2003, 13
 5
 modification du 11 octobre 2006: n.t.: art. 5, 78
 BO No 43/2006
+6
+modification du 9 novembre 2006: n.: art. 123bis
+BO No 48/2006
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Entrée en
@@ -3284,3 +3260,4 @@ vigueur
 1.3.2003
 1.9.2003
 1.1.2007
+1.7.2007
