@@ -5,18 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/480_480_480"
 title: "Verordnung vom 6. Mai 1981 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2)"
 short: "ARV 2"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20061101-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-822.222
 Verordnung
-über die Arbeits- und Ruhezeit der berufsmässigen Führer
-von leichten Personentransportfahrzeugen und
-schweren Personenwagen
+über die Arbeits- und Ruhezeit der berufsmässigen
+Führer von leichten Personentransportfahrzeugen
+und schweren Personenwagen
+
+822.222
+
 (ARV 2)1
-vom 6. Mai 1981 (Stand am 9. Mai 2006)
+vom 6. Mai 1981 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 56 und 103 des Strassenverkehrsgesetzes vom
@@ -568,9 +570,9 @@ ARV 1.35
 Vermerke auf den Einlageblättern dürfen die Auswertung nicht
 
 erschweren.
-8 Die gebrauchten Einlageblätter und Wochenbündel sind dem Arbeitgeber späte-
+8 Die gebrauchten Einlageblätter und Wochenbündel sind dem Arbeitgeber spätes-
 
-stens am ersten Arbeitstag der folgenden Woche abzugeben, bei Fahrten im Ausland
+tens am ersten Arbeitstag der folgenden Woche abzugeben, bei Fahrten im Ausland
 nach der Rückkehr in die Schweiz. Das einzelne Wochenbündel muss geheftet werden. Einlageblätter und Wochenbündel sind in zeitlicher Reihenfolge und nach
 Fahrzeugen geordnet aufzubewahren (Art. 23 Abs. 3).
 Art. 17
@@ -673,10 +675,6 @@ vor Beginn der Fahrt das Datum, die Kontrollschildnummer und den Kilometerstand
 des Fahrzeugs sowie die zusammenhängende Ruhezeit vor Aufnahme der Fahrt ein.
 In der Grafik hat er lediglich die Lenkzeiten laufend einzutragen. Nach Beendigung
 der beruflichen Tätigkeit trägt er die Gesamtdauer der Lenkzeit und den neuen Kilometerstand ein und unterschreibt das Blatt.
-7 Spätestens am ersten Arbeitstag der folgenden Woche, bei Fahrten im Ausland
-
-nach der Rückkehr in die Schweiz, muss der Führer die vollständig ausgefüllten
-Wochen- und Tagesblätter des Arbeitsbuches (perforierte Originale), allfällige
 
 10
 
@@ -685,6 +683,10 @@ Personentransportfahrzeugen und schweren Personenwagen
 
 822.222
 
+7 Spätestens am ersten Arbeitstag der folgenden Woche, bei Fahrten im Ausland
+
+nach der Rückkehr in die Schweiz, muss der Führer die vollständig ausgefüllten
+Wochen- und Tagesblätter des Arbeitsbuches (perforierte Originale), allfällige
 betriebsinterne Tagesrapporte und Kontrollkarten (Art. 19 Abs. 1 und 25 Abs. 4)
 dem Arbeitgeber abgeben.
 8 Das Arbeitsbuch ist dem Arbeitgeber zurückzugeben, wenn alle Blätter ausgefüllt
@@ -726,20 +728,19 @@ Tagesrapporte und Stundenpläne nach den Absätzen 1 und 3.
 6 Die Befreiungsverfügung (Abs. 1 und 3) gilt nur für die Schweiz. Im Ausland ist
 
 das Arbeitsbuch immer zu führen.
+
+11
+
+822.222
 Art. 20
+
+Arbeitnehmerschutz
 
 Notfälle
 
 1 Der Führer darf in Notfällen, wie bei höherer Gewalt oder zur Hilfeleistung, von
 
 den Bestimmungen über die Arbeits-, Lenk- und Ruhezeit (Art. 5–12) soweit abweichen, als die Notsituation es tatsächlich erfordert und es mit der Verkehrssicherheit
-
-11
-
-822.222
-
-Arbeitnehmerschutz
-
 vereinbar ist. Grund und Umfang der Abweichung sind im Arbeitsbuch sowie in der
 Aufstellung über die Arbeits-, Lenk- und Ruhezeit (Art. 21) einzutragen.
 2 Abweichungen wegen Notfällen muss der Führer möglichst bald, spätestens aber
@@ -794,7 +795,15 @@ angegangene Woche vollständig sein. Für im Ausland tätige Führer ist die Auf
 6 Der Arbeitgeber, der die Aufstellung durch Dritte ausführen lässt, bleibt für die
 
 Richtigkeit der Angaben verantwortlich.
+
+12
+
+Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
+Personentransportfahrzeugen und schweren Personenwagen
+
 Art. 22
+
+822.222
 
 Weitere Pflichten des Arbeitgebers und des Führers
 
@@ -806,13 +815,6 @@ Der Führer muss dem Arbeitgeber rechtzeitig melden, wenn dies nicht möglich is
 
 Arbeits-, Lenk- und Ruhezeit (Art. 5–12) einhält, die Kontrollmittel (Art. 15–19)
 vorschriftsgemäss führt und ihm rechtzeitig abgibt.
-12
-
-Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
-Personentransportfahrzeugen und schweren Personenwagen
-
-822.222
-
 3 Der Arbeitgeber muss dem Führer das Arbeitsbuch sowie die für den Fahrtschrei-
 
 ber erforderlichen Schlüssel und Einlageblätter zur Verfügung stellen. Der Führer
@@ -861,6 +863,16 @@ mente an ihrem Sitz auf.
 senden.
 Art. 2437
 
+37
+
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028).
+
+13
+
+822.222
+
+Arbeitnehmerschutz
+
 5. Abschnitt: Sonderbestimmungen
 Art. 25
 
@@ -871,25 +883,12 @@ Taxiführer
 kel 5, 6, 8, 9, 11, 12, 17, 18 und 21 andere Bestimmungen erlassen und diese auch
 für selbständigerwerbende Taxiführer anwendbar erklären. Sie können diese Zuständigkeit an die Gemeinden delegieren.
 2 ...38
-37
-38
-
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028).
-Aufgehoben durch Ziff. I der V vom 29. März 2006, mit Wirkung seit 1. Nov. 2006
-(AS 2006 1701).
-
-13
-
-822.222
-
-Arbeitnehmerschutz
-
 3 Die Kantone überwachen den Vollzug der kommunalen Bestimmungen.
 4 Die Kantone können anordnen, dass die Taxiführer anstelle des Arbeitsbuches
 
-(Art. 17 und 18) Kontrollkarten führen, die von aussen sichtbar an der Windschutzscheibe der Fahrzeuge anzubringen sind. Die Kontrollkarten müssen die wesentlichen Angaben des Arbeitsbuches enthalten und bedürfen der Genehmigung des
-Bundesamtes.
-Art. 2639
+(Art. 17 und 18) Kontrollkarten führen. Die Kontrollkarten müssen die wesentlichen
+Angaben des Arbeitsbuches enthalten.39
+Art. 2640
 Art. 27
 
 Führer im Nebenberuf
@@ -915,14 +914,31 @@ Strafbestimmungen
 
 1 Wer die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit (Art. 5–13) verletzt,
 
-wird mit Haft oder mit Busse bestraft.
-2 Wer die Kontrollbestimmungen (Art. 15–23) verletzt, insbesondere wer:40
+wird mit Busse bestraft.41
 
+38
 39
 40
+41
 
 14
 
+Aufgehoben durch Ziff. I der V vom 29. März 2006, mit Wirkung seit 1. Nov. 2006
+(AS 2006 1701).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2193).
+Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2193).
+
+Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
+Personentransportfahrzeugen und schweren Personenwagen
+
+822.222
+
+2 Mit Busse wird bestraft, wer die Kontrollbestimmungen (Art. 15–23) verletzt,
+
+insbesondere wer:42
 a.
 
 die Kontrollmittel nicht oder nicht vorschriftsgemäss führt,
@@ -938,24 +954,14 @@ der Aufstellung über die Arbeit, Lenk- und Ruhezeit, im Arbeitsbuch oder
 im Verzeichnis der Führer, wahrheitswidrige oder unvollständige Angaben
 macht oder ihre Lesbarkeit erschwert,
 
-Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
-(AS 1995 4028).
-
-Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
-Personentransportfahrzeugen und schweren Personenwagen
-
 d.
 
-822.222
-
 die Vollzugsbehörde in ihrer Kontrolltätigkeit behindert, den Zutritt zum
-Betrieb, die Herausgabe der Kontrolldokumente oder die notwendigen Auskünfte verweigert oder ihr wahrheitswidrige Angaben erteilt,
-wird mit Haft oder mit Busse bestraft.
+Betrieb, die Herausgabe der Kontrolldokumente oder die notwendigen Auskünfte verweigert oder ihr wahrheitswidrige Angaben erteilt.
 
 3 Wer die nach den Sonderbestimmungen (Art. 25 und 27) bestehenden Pflichten
 
-oder anzuwendenden Vorschriften verletzt, wird mit Haft oder mit Busse bestraft.41
+oder anzuwendenden Vorschriften verletzt, wird mit Busse bestraft.43
 4 Der Arbeitgeber, der eine nach dieser Verordnung strafbare Handlung eines Füh-
 
 rers veranlasst oder nicht nach seinen Möglichkeiten verhindert hat, untersteht der
@@ -985,6 +991,21 @@ Aufgaben der Kantone
 
 zuständigen Behörden und erstatten dem Bundesamt alle zwei Jahre Bericht.
 2 Die Vollzugsbehörde führt auf der Strasse und in den Betrieben Kontrollen durch.
+
+42
+43
+
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2193).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2193).
+
+15
+
+822.222
+
+Arbeitnehmerschutz
+
 3 Die
 
 Betriebskontrollen werden am Geschäftssitz des Betriebs oder in dessen
@@ -996,22 +1017,10 @@ Immatrikulationskanton die zur Betriebskontrolle zuständige Behörde.
 
 Geschäftssitz oder eine Zweigniederlassung haben und Fahrzeuge nach Artikel 3
 einsetzen. Sie führt eine Liste der jedem Betrieb abgegebenen Arbeitsbücher.
-
-41
-
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
-(AS 1995 4028).
-
-15
-
-822.222
-
-Arbeitnehmerschutz
-
 5 Die Vollzugsbehörde ist verpflichtet, Anzeigen wegen Nichtbefolgung der Verord-
 
 nung zu prüfen und, falls sie begründet sind, die notwendigen Massnahmen zu treffen. Trifft sie auf Anzeige hin keine oder ungenügende Vorkehren, so kann die übergeordnete Behörde und nötigenfalls das Bundesamt angerufen werden.
-Art. 3242
+Art. 3244
 
 Aufgaben des Bundes
 
@@ -1026,16 +1035,16 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Januar 196643 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer wird aufgehoben.
+Die Verordnung vom 18. Januar 196645 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer wird aufgehoben.
 Art. 34
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 1981 in Kraft.
 
-42
+44
 
-43
+45
 
 16
 
