@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778"
 title: "Règlement de visite des bateaux du Rhin du 18 mai 1994"
 short: "RVBR"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20070401-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 

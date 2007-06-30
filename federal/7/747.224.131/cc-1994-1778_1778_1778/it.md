@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778"
 title: "Regolamento del 18 maggio 1994 per l'ispezione dei battelli del Reno"
 short: "RIBR"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20070401-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
