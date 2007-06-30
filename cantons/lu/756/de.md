@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "756"
 title: "Strassenverordnung"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/59694/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/59696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11299"
 format: "pdf"
 ---
@@ -284,12 +284,12 @@ Strassengesetzes wird zu drei Vierteln nach deren Einwohnerzahl und zu einem Vie
 auf die Einwohnergemeinden aufgeteilt.
 1
 
-Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss den letzten Erhebungen des
-Amtes für Statistik des Kantons Luzern. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher
+Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss den letzten Erhebungen der
+Dienststelle Statistik 13a des Kantons Luzern. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher
 Vermessung. 14
 2
 
-Das Amt für Statistik des Kantons Luzern berechnet die Aufteilung des Gemeindeanteils auf die
+Die Dienststelle Statistik 13a des Kantons Luzern berechnet die Aufteilung des Gemeindeanteils auf die
 Gemeinden.
 3
 
@@ -389,15 +389,24 @@ a. das Bau-, Umwelt- und Wirtschaftsdepartement, wenn der Entscheid des Gemeinde
 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit Bewilligungen oder
 Verfügungen mindestens eines Departementes zu koordinieren ist,
 b. die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in den übrigen Fällen.
-§ 10b 21 Koordination
+§ 10b 21
+
+Koordination
+
 Ist der Entscheid des Gemeinderates nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1
 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in der gleichen Sache zu koordinieren,
 finden die Vorschriften in § 65 der Planungs- und Bauverordnung vom 27. November 2001 22 sinngemäss
 Anwendung.
-§ 10c 23 Einsprachen
+§ 10c 23
+
+Einsprachen
+
 Die Bewilligungsbehörde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen
 an den Zivilrichter.
-§ 10d 24 Vereinfachtes Projektbewilligungsverfahren
+§ 10d 24
+
+Vereinfachtes Projektbewilligungsverfahren
+
 Wenn keine wesentlichen öffentlichen oder privaten Interessen dagegen sprechen, kann im vereinfachten
 Projektbewilligungsverfahren nach § 72 des Strassengesetzes entschieden werden über
 1
@@ -471,9 +480,15 @@ den §§ 67–71 und 72 des Strassengesetzes.
 
 X. Nationalstrassen 26
 
-§ 13a 27 Eigentum
+§ 13a 27
+
+Eigentum
+
 Die Nationalstrassen stehen im Eigentum des Kantons.
-§ 13b 28 Bauliche Massnahmen innerhalb von Projektierungszonen
+§ 13b 28
+
+Bauliche Massnahmen innerhalb von Projektierungszonen
+
 Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden
 die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und
 Baugesetz vom 7. März 1989 29 , im Strassengesetz, im Weggesetz vom 23. Oktober 1990 30 oder im
@@ -487,7 +502,10 @@ nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vors
 Verwaltungsrechtspflege vom 3. Juli 1972 32 für die Wiederherstellung des rechtmässigen Zustandes.
 2
 
-§ 13c 33 Generelle Projekte
+§ 13c 33
+
+Generelle Projekte
+
 Die Gemeinden haben das generelle Projekt während 30 Tagen öffentlich aufzulegen. Die Auflage ist
 öffentlich bekannt zu machen. Den betroffenen Grundeigentümerinnen und -eigentümern ist Gelegenheit zu
 geben, sich während der Auflagefrist vernehmen zu lassen.
@@ -501,7 +519,10 @@ Der Regierungsrat unterbreitet seine Vorschläge unter Beilage der Stellungnahme
 zuständigen Bundesamt.
 3
 
-§ 13d 34 Bauliche Massnahmen innerhalb von Nationalstrassenbaulinien
+§ 13d 34
+
+Bauliche Massnahmen innerhalb von Nationalstrassenbaulinien
+
 Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Nationalstrassenbaulinien
 finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungsund Baugesetz, im Strassengesetz, im Weggesetz oder im Wasserbaugesetz sinngemäss Anwendung.
 1
@@ -511,10 +532,13 @@ dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach d
 über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustandes.
 2
 
-§ 13e 35 Landerwerb
+§ 13e 35
+
+Landerwerb
+
 Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben, soweit eine Einigung
-über angemessene Erwerbsbedingungen erzielt werden kann. Das Amt für Hochbauten und Immobilien
-arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
+über angemessene Erwerbsbedingungen erzielt werden kann. Die Dienststelle Immobilien 35a arbeitet die
+Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
 1
 
 Verfügt der Regierungsrat die Durchführung eines Landumlegungsverfahrens (Art. 36 des Bundesgesetzes
@@ -547,7 +571,10 @@ dafür nach den in Absatz 2 angeführten Erlassen jeweils zuständig ist, nach d
 über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustandes.
 3
 
-§ 13g 37 Nebenanlagen
+§ 13g 37
+
+Nebenanlagen
+
 Für den Bau, die Erweiterung und den Betrieb von Nebenanlagen auf Strassengebiet (Tankstellen,
 Versorgungs-, Verpflegungs- und Beherbergungsbetriebe sowie die dazugehörigen Parkplätze) bedarf es
 einer Konzession des Regierungsrates.
@@ -557,7 +584,10 @@ In der Konzessionsurkunde sind die erforderlichen Bedingungen und Auflagen sowie
 Konzessionsgebühren festzulegen.
 2
 
-§ 13h 38 Ergänzendes Recht
+§ 13h 38
+
+Ergänzendes Recht
+
 Soweit dem Bundesgesetz über die Nationalstrassen, den Ausführungsvorschriften des Bundes und dieser
 Verordnung keine Bestimmung entnommen werden kann, findet das Strassengesetz sinngemäss Anwendung.
 
@@ -632,6 +662,9 @@ Der Staatsschreiber: Baumeler
 in Kraft seit dem 1. Januar 2002 (G 2001 385), aufgehoben.
 12 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219), wurde die Sachüberschrift aufgehoben.
 13 Eingefügt durch Änderung vom 16. April 2002, in Kraft seit dem 1. Januar 2002 (G 2002 104).
+13a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch
+«Dienststelle Statistik» ersetzt.
 14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 15 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219), wurde die Sachüberschrift aufgehoben.
 16 SRL Nr. 200
@@ -650,11 +683,14 @@ in Kraft seit dem 1. Januar 2002 (G 2001 385), aufgehoben.
 29 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 30 SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 31 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
 32 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 33 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 34 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
 35 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+35a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten
+und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 36 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 37 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 38 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
