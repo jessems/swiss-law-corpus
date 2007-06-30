@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "903"
 title: "Kantonale Landwirtschaftsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/57478/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/57479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10881"
 format: "pdf"
 ---
@@ -82,15 +82,15 @@ Für die Kontrolle kann sie Dritte beiziehen.
 Datenaustausch
 
 Die Dienststelle Landwirtschaft und Wald, die Dienststelle Umwelt und Energie, die Dienststelle
-Raumentwicklung, Wirtschaftsförderung und Geoinformation, die Kantonale Steuerverwaltung, das Amt für
-Statistik, das Kantonale Veterinäramt und die Landwirtschaftliche Kreditkasse des Kantons Luzern haben
-Zugang zu den landwirtschaftlichen Betriebsdaten.
+Raumentwicklung, Wirtschaftsförderung und Geoinformation, die Dienststelle Steuern des Kantons 9a , die
+Dienststelle Statistik 9b , das Kantonale Veterinäramt und die Landwirtschaftliche Kreditkasse des Kantons
+Luzern haben Zugang zu den landwirtschaftlichen Betriebsdaten.
 1
 
 Die Dienststelle Landwirtschaft und Wald darf die landwirtschaftlichen Betriebsdaten den in Absatz 1
 genannten Stellen bekannt geben, wenn dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
 Desgleichen darf sie die Adressen der Landwirtschaftsbetriebe den landwirtschaftlichen Bildungs- und
-Beratungszentren Hohenrain und Schüpfheim in elektronischer Form bekannt geben. 9a
+Beratungszentren Hohenrain und Schüpfheim in elektronischer Form bekannt geben. 9c
 2
 
 3
@@ -1748,7 +1748,13 @@ Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G
 59, 64, 67, 68, 72, 73, 75, 77, 78, 80, 81 und 141 die Bezeichnung «Landwirtschaftsamt» durch «Dienststelle Landwirtschaft und Wald»
 ersetzt.
 9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
-9a Fassung gemäss Änderung vom 24. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 126).
+9a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch
+«Dienststelle Steuern des Kantons» ersetzt.
+9b Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch
+«Dienststelle Statistik» ersetzt.
+9c Fassung gemäss Änderung vom 24. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 126).
 10 Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
 11 Der Zwischentitel «1. Organe» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben.
 12 Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
@@ -1762,12 +1768,12 @@ aufgehoben.
 (G 2006 180), aufgehoben.
 19 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
 34 Fassung gemäss Änderung vom 17. Dezember 2002, in Kraft seit dem 1. Januar 2003 (G 2002 669).
+
 35 Der Zwischentitel «4. Prüfungen» und § 23 wurden durch Änderung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 240),
 aufgehoben.
 35a Der Zwischentitel «5. Disziplinarordnung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180),
 aufgehoben.
 36 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
-
 37 Der Zwischentitel «6. Beratung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben.
 38 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
 39 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
@@ -1798,11 +1804,11 @@ Bezeichnung «Kantonsforstamt» durch «Dienststelle Landwirtschaft und Wald» e
 54 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 351).
 55 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 56 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+
 57 Fassung gemäss Änderung vom 17. Dezember 2002, in Kraft seit dem 1. Januar 2003 (G 2002 667).
 58 Der Zwischentitel «1. Bodenrechtskommission» und die §§ 103–107 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1.
 April 2004 (G 2004 254), aufgehoben.
 59 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
 60 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 61 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 62 Der Zwischentitel «1. Ökologie in der Landwirtschaft» und § 116 wurden durch Änderung vom 17. Dezember 2002, in Kraft seit dem 1.
@@ -1830,11 +1836,11 @@ aufgehoben.
 seit dem 1. April 2004 (G 2004 254), aufgehoben.
 80 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 81 SR 910.12
+
 82 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 83 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 84 SR 910.91
 85 G 1978 101 (SRL Nr. 430)
-
 86 G 1993 436 (SRL Nr. 906)
 87 G 1986 180 (SRL Nr. 908)
 88 G 1990 425 (SRL Nr. 909)
