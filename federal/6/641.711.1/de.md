@@ -4,19 +4,19 @@ sr: "641.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/521"
 title: "Verordnung vom 22. Juni 2005 über die Anrechnung der im Ausland erzielten Emissionsverminderungen (CO<sub>2</sub>-Anrechnungsverordnung)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20060101-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die Anrechnung der im Ausland erzielten
-Emissionsverminderungen
+über die Anrechnung der im Ausland
+erzielten Emissionsverminderungen
 
 641.711.1
 
 (CO2-Anrechnungsverordnung)
-vom 22. Juni 2005 (Stand am 9. August 2005)
+vom 22. Juni 2005 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 7 und 15 Absatz 1 des CO2-Gesetzes
@@ -44,20 +44,22 @@ b.
 
 im Ausland ausgestellte Bewilligungen, eine bestimmte Menge CO2 zu emittieren (Emissionsrechte), soweit diese Bewilligungen in Staaten mit vergleichbaren Emissionshandelsregelungen ausgestellt wurden.
 
-2 Eine Tonne Kohlendioxidäquivalent (tCO2eq) ist eine metrische Tonne Kohlendi-
+2 Eine Tonne Kohlendioxidäquivalent (tCO2eq) ist eine metrische Tonne Kohlen-
 
-oxid oder eine Menge eines anderen in Anhang A des Kyoto-Protokolls aufgeführten
-Treibhausgases mit gleichwertigem Erderwärmungspotenzial.
-3 Das nationale Register ist das vom Bundesamt für Umwelt, Wald und Landschaft
+dioxid oder eine Menge eines anderen in Anhang A des Kyoto-Protokolls aufgeführten Treibhausgases mit gleichwertigem Erderwärmungspotenzial.
+3 Das nationale Register ist das vom Bundesamt für Umwelt (BAFU)3 geführte
 
-(BUWAL) geführte Verzeichnis über die Ein- und Ausgänge der von der Schweiz
-anerkannten Bescheinigungen und Bewilligungen über erzielte Emissionsverminderungen; es erfasst alle Inhaber von Emissionsrechten und Zertifikaten sowie sämtliche Transaktionen.
-
+Verzeichnis über die Ein- und Ausgänge der von der Schweiz anerkannten Bescheinigungen und Bewilligungen über erzielte Emissionsverminderungen; es erfasst alle
+Inhaber von Emissionsrechten und Zertifikaten sowie sämtliche Transaktionen.
 AS 2005 3581
 1
 SR 641.71
 2
 SR 0.814.011
+3
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
 
 1
 
@@ -74,13 +76,13 @@ Anrechnungsverfahren
 
 1 Wer im Ausland erzielte Emissionsverminderungen auf das Reduktionsziel nach
 
-Artikel 2 des Gesetzes anrechnen lassen will, muss beim BUWAL ein Gesuch
-einreichen.
-2 Das BUWAL prüft das Gesuch und entscheidet über die Anrechnung.
+Artikel 2 des Gesetzes anrechnen lassen will, muss beim BAFU ein Gesuch einreichen.
+2 Das BAFU prüft das Gesuch und entscheidet über die Anrechnung.
 3 Die
 
 angerechneten Emissionsverminderungen werden im nationalen Register
-eingetragen und dem Staatskonto gutgeschrieben. Das BUWAL informiert regelmässig über den Stand des nationalen Registers.
+eingetragen und dem Staatskonto gutgeschrieben. Das BAFU informiert regelmässig
+über den Stand des nationalen Registers.
 Art. 4
 
 Projekte nach Artikel 12 des Kyoto-Protokolls
@@ -91,7 +93,7 @@ aus Projekten nach Artikel 12 des Kyoto-Protokolls
 müssen von einer für diese Zwecke akkreditierten privaten Prüfstelle validiert,
 kontrolliert und bescheinigt werden.
 
-2 Bei Auf- und Wiederaufforstungsprojekten kann das BUWAL im Hinblick darauf,
+2 Bei Auf- und Wiederaufforstungsprojekten kann das BAFU im Hinblick darauf,
 
 dass das Projekt an Wirkung einbüssen könnte, jederzeit eine angemessene Sicherstellung verlangen.
 3 Von der Anrechnung ausgeschlossen sind Auf- und Wiederaufforstungsprojekte
@@ -109,14 +111,17 @@ Umfang von höchstens 1,6 Mio. tCO2eq pro Jahr auf das Reduktionsziel angerechne
 
 die sich nach Artikel 9 des Gesetzes gegenüber dem Bund zur
 Emissionsbegrenzung verpflichten, dürfen höchstens 8 Prozent ihres Begrenzungsziels (CO2-Frachtziel) mit im Ausland erzielten Emissionsverminderungen erfüllen.
-Für Unternehmen nach Artikel 8 der CO2-Verordnung vom 22. Juni 20053 beträgt
-dieser Anteil höchstens 30 Prozent.
+Für Unternehmen nach Artikel 9 der CO2-Verordnung vom 8. Juni 20074 beträgt
+dieser Anteil höchstens 30 Prozent.5
 
-3
+4
+5
 
 2
 
-SR 641.712.1
+SR 641.712
+Fassung des letzten Satzes gemäss Art. 33 der CO2-Verordnung vom 8. Juni 2007
+(SR 641.712).
 
 CO2-Anrechnungsverordnung
 
@@ -127,7 +132,7 @@ Art. 6
 
 Vollzugsbehörde
 
-Das BUWAL vollzieht diese Verordnung.
+Das BAFU vollzieht diese Verordnung.
 Art. 7
 
 Inkrafttreten
