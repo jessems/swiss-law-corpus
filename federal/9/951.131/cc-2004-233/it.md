@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinanza del 18 marzo 2004 relativa alla legge federale sulla Banca nazionale svizzera (Ordinanza sulla Banca nazionale, OBN)"
 short: "OBN"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20040501-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 relativa alla legge federale sulla Banca nazionale svizzera
 (Ordinanza sulla Banca nazionale, OBN)
-del 18 marzo 2004 (Stato 20 aprile 2004)
+del 18 marzo 2004 (Stato 1° luglio 2007)
 
 La Banca nazionale svizzera,
 visti gli articoli 15 capoverso 3, 17 capoverso 2, 18 capoverso 5, 20 capoverso 3 e 23
@@ -58,11 +58,8 @@ commerciante di valori mobiliari: ogni persona e società che dispone di
 un’autorizzazione ai sensi dell’articolo 10 della legge federale del 24 marzo
 19953 sulle borse;
 
-c.
-
-direzione del fondo di un fondo d’investimento: ogni persona e società che
-dispone di un’autorizzazione ai sensi dell’articolo 10 della legge del
-18 marzo 19944 sui fondi d’investimento;
+c.4 direzione del fondo di un fondo d’investimento: ogni società ai sensi
+dell’articolo 28 della legge del 23 giugno 20065 sugli investimenti collettivi;
 
 RU 2004 2033
 1
@@ -72,6 +69,9 @@ RS 952.0
 3
 RS 954.1
 4
+Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2791).
+5
 RS 951.31
 
 1
@@ -80,21 +80,17 @@ RS 951.31
 
 Credito
 
-d.
-
-rappresentante di un fondo d’investimento estero: ogni persona e società che
-dispone di un’autorizzazione ai sensi dell’articolo 45 della legge del
-18 marzo 1994 sui fondi d’investimento;
-
+d.6 rappresentante di un fondo d’investimento estero: ogni persona e società ai
+sensi dell’articolo 123 delle legge del 23 giugno 2006 sugli investimenti collettivi (LICol);
 e.
 
 assicurazione: ogni istituto ai sensi dell’articolo 3 della legge del 23 giugno
-19785 sulla sorveglianza degli assicuratori;
+19787 sulla sorveglianza degli assicuratori;
 
 f.
 
 istituto di previdenza professionale: ogni istituto di previdenza iscritto nel
-registro della previdenza professionale presso l’autorità di vigilanza preposta, conformemente all’articolo 48 della legge federale del 25 giugno 19826
+registro della previdenza professionale presso l’autorità di vigilanza preposta, conformemente all’articolo 48 della legge federale del 25 giugno 19828
 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
 
 g.
@@ -117,27 +113,31 @@ pagamento o di gestione delle operazioni su titoli;
 
 j.
 
-Posta: la Posta Svizzera conformemente alla legge del 30 aprile 19977 sulle
+Posta: la Posta Svizzera conformemente alla legge del 30 aprile 19979 sulle
 poste (LPO).
 
-2 La
+2 La Banca nazionale fornisce ulteriori definizioni nell’allegato alla presente ordi-
 
-Banca nazionale fornisce ulteriori definizioni nell’allegato alla presente
-ordinanza e nel modulo di notifica.
-
+nanza e nel modulo di notifica.
 3 A complemento sono determinanti le definizioni contenute nelle prescrizioni della
 
-Commissione federale delle banche in materia di allestimento dei conti delle
-banche8.
+Commissione federale delle banche in materia di allestimento dei conti delle banche10.
 
-5
 6
 7
+
 8
+9
+10
 
 2
 
-RS 961.01
+Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2791).
+[RU 1978 1837, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
+1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all n. 28, 2003 232, 2004 1677
+all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la LF del del 17 dic. 2004
+sulla sorveglianza degli assicuratori (RS 961.01).
 RS 831.40
 RS 783.0
 Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e direttive della CFB del
@@ -303,10 +303,9 @@ Partecipazione delle persone interpellate
 1 Le persone tenute a informare sono invitate dalla Banca nazionale a partecipare
 
 alla rilevazione.
-2 Esse
+2 Esse devono fornire le informazioni in modo veritiero, tempestivo e gratuito non-
 
-devono fornire le informazioni in modo veritiero, tempestivo e gratuito
-nonché nella forma prescritta.
+ché nella forma prescritta.
 
 4
 
@@ -332,15 +331,14 @@ non collegare la rilevazione effettuata per la Banca nazionale con altre rilevaz
 
 c.
 
-ritornare tutti i dati alla Banca nazionale e cancellare i dati memorizzati
-elettronicamente dopo la cessazione del mandato.
+ritornare tutti i dati alla Banca nazionale e cancellare i dati memorizzati elettronicamente dopo la cessazione del mandato.
 
 2 Per beneficiare di una deroga a questi obblighi è necessaria l’autorizzazione scritta
 della Banca nazionale.
 3 I terzi devono provare di avere adottato le misure tecniche e organizzative neces-
 
 sarie all’elaborazione di questi dati conformemente all’ordinanza del 14 giugno
-19939 relativa alla legge federale sulla protezione dei dati.
+199311 relativa alla legge federale sulla protezione dei dati.
 Art. 10
 
 Forma delle dichiarazioni
@@ -358,7 +356,7 @@ Confidenzialità e protezione dei dati
 confidenziale i dati raccolti. Esse provvedono affinché i dati raccolti siano conservati in un luogo sicuro.
 2 La conservazione delle dichiarazioni delle persone tenute a informare dopo la loro
 
-elaborazione è retta dalla legge federale del 26 giugno 199810 sull’archiviazione.
+elaborazione è retta dalla legge federale del 26 giugno 199812 sull’archiviazione.
 
 Capitolo 3: Riserve minime
 Art. 12
@@ -370,8 +368,8 @@ Campo d’applicazione
 
 tenere riserve minime a livello di gruppo.
 
-9
-10
+11
+12
 
 RS 235.11
 RS 152.1
@@ -476,15 +474,16 @@ Interessi
 
 1 La banca che omette di mantenere le riserve minime per un periodo di riferimento
 
-chiuso deve versare alla Banca nazionale, per 30 giorni, un interesse sull’importo
-mancante (art. 23 cpv. 1 LBN). Il saggio d’interesse supera di 3 punti percentuali il
-libor mensile per gli investimenti in franchi, che doveva essere versato nella media
-del rispettivo periodo di riferimento.
+chiuso deve versare alla Banca nazionale, per il numero di giorni del rispettivo
+periodo di riferimento, un interesse sull’importo mancante. Il saggio d’interesse
+supera di 4 punti percentuali il tasso overnight per gli investimenti in franchi, che
+doveva essere versato nella media del rispettivo periodo di riferimento. La base è
+costituita dal «repo overnight index» (BNS). In caso di inadempimento è dovuto un
+importo di almeno 500 franchi.13
 2 La Banca nazionale impone alla banca di pagare l’interesse fino alla fine del
 
 secondo mese successivo alla chiusura del periodo di riferimento. La banca che non
-è d’accordo di pagare l’interesse può chiedere entro 30 giorni una decisione
-impugnabile ai sensi dell’articolo 52 della legge sulla Banca nazionale.
+è d’accordo di pagare l’interesse può chiedere entro 30 giorni una decisione impugnabile ai sensi dell’articolo 52 della legge sulla Banca nazionale.
 
 Capitolo 4:
 Sorveglianza dei sistemi di pagamento e di gestione delle
@@ -518,7 +517,18 @@ raggiungere, nell’anno successivo all’inizio dell’esercizio, il volume di 
 attraverso i quali sono computati e gestiti crediti e impegni monetari tra clienti di un
 unico e medesimo intermediario finanziario (cosiddetti sistemi di pagamento interni
 o «inhouse») qualora l’esercente sia assoggettato a una vigilanza prudenziale.
+
+13
+
+Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2791).
+
+7
+
+951.131
 Art. 19
+
+Credito
 
 Procedura
 
@@ -527,13 +537,6 @@ Procedura
 finanziario svizzero ai sensi dell’articolo 20 capoverso 2 della legge sulla Banca
 nazionale. A questo scopo essa richiede dall’esercente i dati e i documenti necessari,
 stabilisce un termine per il loro inoltro e la forma della dichiarazione.
-
-7
-
-951.131
-
-Credito
-
 2 Prima di constatare se il sistema è importante per la stabilità del sistema finanziario
 
 svizzero e se l’esercente deve pertanto adempiere le esigenze minime, essa gli fornisce la possibilità di prendere posizione e consulta la Commissione federale delle
@@ -564,11 +567,13 @@ presso gli intermediari finanziari gravi problemi di credito o di liquidità.
 2 Per accertare se un sistema è importante per la stabilità del sistema finanziario
 
 svizzero, la Banca nazionale considera in particolare:
+
+8
+
 a.
 
-il genere delle operazioni computate o gestite attraverso il sistema,
-segnatamente se si tratta di operazioni in valuta estera nel mercato monetario
-o in quello di capitali oppure di operazioni che sostengono l’attuazione della
+il genere delle operazioni computate o gestite attraverso il sistema, segnatamente se si tratta di operazioni in valuta estera nel mercato monetario o in
+quello di capitali oppure di operazioni che sostengono l’attuazione della
 politica monetaria;
 
 b.
@@ -594,15 +599,16 @@ f.
 la possibilità dei partecipanti di ripiegare rapidamente sul sistema di un altro
 esercente per la gestione di operazioni.
 
+Ordinanza sulla Banca nazionale
+
 Art. 21
+
+951.131
 
 Esenzione dall’osservanza delle esigenze minime
 
 Gli esercenti di un sistema di pagamento o di gestione delle operazioni su titoli con
 sede all’estero sono esentati in tutto o in parte dall’osservanza delle esigenze minime, se:
-
-8
-
 a.
 
 questo sistema soggiace a una sorveglianza analoga da parte di un’autorità
@@ -611,10 +617,6 @@ estera; e
 b.
 
 questa autorità è disposta a collaborare con la Banca nazionale conformemente all’articolo 21 della legge sulla Banca nazionale.
-
-Ordinanza sulla Banca nazionale
-
-951.131
 
 Sezione 2: Esigenze minime
 Art. 22
@@ -640,11 +642,22 @@ rischi nonché procedure decisionali trasparenti e un’elevata qualità della d
 
 adeguati e garantisce l’osservanza delle disposizioni legali, normative e interne
 all’azienda (compliance).
-6 Esso fa esaminare l’adeguatezza e l’osservanza delle procedure e delle concezioni
+6 Esso
 
-tecniche, in particolare nell’ambito della politica di sicurezza e della gestione dei
-rischi, almeno una volta l’anno da un ufficio interno o esterno qualificato.
+fa esaminare periodicamente da un ufficio interno o esterno qualificato
+l’adeguatezza e l’osservanza delle procedure e delle concezioni tecniche, in particolare nell’ambito della politica di sicurezza e della gestione dei rischi.14
+
+14
+
+Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2791).
+
+9
+
+951.131
 Art. 23
+
+Credito
 
 Informazione del pubblico
 
@@ -676,22 +689,16 @@ d.
 stabilire il momento a partire dal quale una transazione è irrevocabilmente e
 incondizionatamente svolta (finalità).
 
-9
-
-951.131
-
-Credito
-
 2 Le basi contrattuali devono consentire ai partecipanti di riconoscere e comprendere
 
 i rischi legati alla partecipazione al sistema.
 3 L’esercente stipula con i terzi, le cui prestazioni sono essenziali alla gestione del
 
 sistema, accordi esaurienti sui diritti e sugli obblighi reciproci.
-4 Esso garantisce che le basi contrattuali siano efficaci e attuabili secondo il diritto di
+4 L’esercente verifica periodicamente l’efficacia e l’attuabilità delle basi contrattuali
 
-tutti gli ordinamenti giuridici determinanti. Se è applicabile il diritto straniero, esso
-ne adduce la prova.
+secondo gli ordinamenti giuridici applicabili e prende provvedimenti adeguati per
+limitare eventuali rischi giuridici.15
 Art. 25
 
 Controllo dei rischi legati ai crediti e alla liquidità da parte
@@ -709,7 +716,19 @@ di partecipazione al sistema.
 3 Un esercente che contrae rischi legati ai crediti o alla liquidità deve disporre di
 
 procedimenti e strumenti tali da consentire la registrazione, limitazione e sorveglianza ininterrotte di questi rischi.
+
+15
+
+10
+
+Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2791).
+
+Ordinanza sulla Banca nazionale
+
 Art. 26
+
+951.131
 
 Limitazione dei rischi legati ai crediti e alla liquidità dei partecipanti
 
@@ -746,13 +765,6 @@ Requisiti supplementari posti agli esercenti di sistemi speciali
 (sistema di netting) assicura che gli affari siano gestiti tempestivamente anche se
 entrambi i partecipanti con i maggiori impegni di gestione delle operazioni non sono
 in grado di far fronte ai loro impegni.
-
-10
-
-Ordinanza sulla Banca nazionale
-
-951.131
-
 2 Un esercente che funge da contraente principale adotta misure adeguate per coprire
 
 le proprie perdite e affinché le transazioni siano gestite tempestivamente anche se
@@ -796,6 +808,12 @@ Mezzi di pagamento
 
 essere estinti preferibilmente tramite il trasferimento di depositi a vista presso una
 banca centrale.
+11
+
+951.131
+
+Credito
+
 2 È ammessa l’utilizzazione di un altro mezzo di pagamento, se:
 
 a.
@@ -822,13 +840,7 @@ mazione. Ogni tre anni esso fa esaminare in modo approfondito da un servizio
 esterno abilitato l’adeguatezza e l’osservanza degli standard scelti. Negli altri anni
 questo esame deve essere effettuato per sondaggio da un ufficio interno o esterno
 abilitato e indipendente.
-
-11
-
-951.131
 Art. 30
-
-Credito
 
 Disponibilità del sistema
 
@@ -858,7 +870,14 @@ corretta e completa delle operazioni tramite misure appropriate e controlli effi
 2 L’esercente adotta misure che consentono di garantire la confidenzialità dei dati, in
 
 particolare durante il loro trasferimento.
+
+12
+
+Ordinanza sulla Banca nazionale
+
 Art. 32
+
+951.131
 
 Verificabilità
 
@@ -879,13 +898,6 @@ Principio dell’accesso aperto
 2 L’esercente può subordinare la partecipazione in particolare a un’adeguata vigilan-
 
 za dell’esercente, a mezzi finanziari sufficienti o a competenze tecniche e operazionali sufficienti.
-
-12
-
-Ordinanza sulla Banca nazionale
-
-951.131
-
 3 Esso può limitare l’accesso, se in tal modo è possibile ottenere una diminuzione
 
 dei rischi o un aumento dell’efficienza e tale effetto non è ottenibile con altre misure. Se l’accesso a un sistema è limitato per ragioni d’efficienza, la Banca nazionale
@@ -917,9 +929,14 @@ disposizione i documenti di cui la Banca nazionale necessita per la verifica
 dell’osservanza delle esigenze minime secondo gli articoli 22–34.
 2 Esso deve consentire alla Banca nazionale o a un terzo da essa determinato di
 
-ispezionare gli impianti in loco, qualora ciò sia necessario per la verifica
-dell’osservanza delle esigenze minime.
+ispezionare gli impianti in loco, qualora ciò sia necessario per la verifica dell’osservanza delle esigenze minime.
+
+13
+
+951.131
 Art. 36
+
+Credito
 
 Rapporto alla Banca nazionale
 
@@ -960,19 +977,13 @@ b.
 
 i dati concernenti il controllo dei rischi legati ai crediti e alla liquidità
 dell’esercente e dei partecipanti.
-13
-
-951.131
-
-Credito
 
 4 Esso notifica ogni mese alla Banca nazionale:
 
 a.
 
 i dati concernenti la disponibilità del sistema nonché i guasti del sistema e i
-disturbi, comprese le cause e le misure adottate (statistica d’esercizio e
-rapporto sulla produzione);
+disturbi, comprese le cause e le misure adottate (statistica d’esercizio e rapporto sulla produzione);
 
 b.
 
@@ -982,11 +993,9 @@ capoverso 2.
 5 D’intesa con l’esercente la Banca nazionale fissa le scadenze, i termini e la forma
 
 per la presentazione dei documenti e delle notifiche secondo i capoversi 1–4.
-6 L’esercente
+6 L’esercente informa spontaneamente e senza indugio la Banca nazionale in merito
 
-informa spontaneamente e senza indugio la Banca nazionale in
-
-merito a:
+a:
 a.
 
 le modifiche prospettate degli obiettivi nazionali e della strategia ai sensi
@@ -997,13 +1006,18 @@ b.
 gli eventi che limitano in maniera essenziale la disponibilità del sistema
 secondo l’articolo 30.
 
-Art. 37
+Art. 3716
 
-Obbligo d’approvazione
+Adeguamento delle basi contrattuali
 
-1 L’esercente sottopone all’approvazione della Banca nazionale le modifiche delle
+1 L’esercente informa tempestivamente la Banca nazionale di eventuali modifiche
 
-basi legali, nella misura in cui concernono:
+delle basi contrattuali concernenti:
+
+16
+
+14
+
 a.
 
 la gestione dei rischi, in particolare i procedimenti di controllo dei rischi
@@ -1016,15 +1030,21 @@ il mezzo di pagamento utilizzato nel sistema;
 c.
 
 le condizioni di partecipazione al sistema;
+Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2791).
+
+Ordinanza sulla Banca nazionale
 
 d.
+
+951.131
 
 gli accordi con i terzi le cui prestazioni sono essenziali per la gestione del
 sistema.
 
-2 Prima di concedere l’approvazione, la Banca nazionale consulta la Commissione
+2 Se le modifiche non soddisfano le esigenze minime, la Banca nazionale formula
+una raccomandazione all’attenzione dell’esercente.
 
-federale delle banche.
 Art. 38
 
 Raccomandazioni della Banca nazionale
@@ -1032,9 +1052,9 @@ Raccomandazioni della Banca nazionale
 1 Se un sistema non soddisfa le esigenze minime del presente capitolo, la Banca
 
 nazionale formula una raccomandazione all’attenzione dell’esercente.
-2 Prima di emanare la raccomandazione, la Banca nazionale consulta la Commissio-
+2 Prima di emanare la raccomandazione, la Banca nazionale consulta la Commis-
 
-ne federale delle banche e concede all’esercente la possibilità di prendere posizione.
+sione federale delle banche e concede all’esercente la possibilità di prendere posizione.
 Art. 39
 
 Decisioni della Banca nazionale
@@ -1045,12 +1065,6 @@ Banca nazionale emana una decisione qualora l’esercente non osservi una
 raccomandazione o chieda l’emanazione di una decisione.
 
 2 Prima di emanare la decisione, la Banca nazionale consulta la Commissione federale delle banche e concede all’esercente la possibilità di prendere posizione.
-
-14
-
-Ordinanza sulla Banca nazionale
-
-951.131
 
 Capitolo 5: Controllo
 Art. 40
@@ -1076,19 +1090,25 @@ adempiuto per la prima volta nel periodo d’applicazione che va dal 20 gennaio 
 
 e dei sistemi di gestione delle operazioni su titoli devono annunciarsi entro il
 31 luglio 2004 presso la Banca nazionale, allegando un estratto del registro di commercio o un documento equivalente nonché l’ultimo rapporto di gestione.
+
+15
+
+951.131
 Art. 42
+
+Credito
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2004.
 
-15
+16
 
 951.131
 
-Credito
+Ordinanza sulla Banca nazionale
 
-Allegato
+Allegato17
 Denominazione della
 rilevazione:
 
@@ -1098,11 +1118,12 @@ Oggetto della rilevazione:
 
 Poste di bilancio e operazioni fiduciarie conformemente alle disposizioni della Commissione federale
 delle banche concernenti l’allestimento dei conti
-delle banche11; suddivisione per durata residua,
-valuta (franco svizzero, dollaro US, euro, yen) e
-secondo sede o domicilio dei clienti in Svizzera o
-all’estero; operazione di prestito su titoli (securities
-lending and borrowing)
+delle banche18; suddivisione per durata residua,
+valuta (franco svizzero, dollaro US, euro, yen), sede
+o domicilio dei clienti in Svizzera o all’estero nonché
+settori economici; registrazione dei crediti e impegni
+non monetari iscritti a bilancio per operazioni di
+prestito e di pronti contro termine
 
 Tipo di rilevazione:
 
@@ -1113,6 +1134,8 @@ Istituti tenuti a informare:
 Banche il cui totale proveniente dalla somma di
 bilancio e dalle operazioni fiduciarie supera 150
 milioni di franchi e la cui somma di bilancio raggiunga da sola almeno 100 milioni di franchi
+Ripartizione per settori economici: banche i cui attivi
+in Svizzera superano 1,5 miliardi di franchi
 
 Livello della rilevazione:
 
@@ -1130,24 +1153,23 @@ giorno di riferimento:
 della rilevazione di poste di bilancio scelte per la
 statistica relativa alla massa monetaria)
 
-Partecipanti:
-
-–
-
 Disposizioni speciali:
 
+17
+18
+
 –
 
-11
+Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2791).
+Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e direttive della CFB
+del 14 dic. 1994 concernenti le prescrizioni sull’allestimento dei conti (PAC-CFB).
 
-16
-
-Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e direttive della CFB del
-14 dic. 1994 concernenti le prescrizioni sull’allestimento dei conti (PAC-CFB).
+17
 
 951.131
 
-Ordinanza sulla Banca nazionale
+Credito
 
 Denominazione della
 rilevazione:
@@ -1182,19 +1204,15 @@ giorno di riferimento:
 
 10 giorni
 
-Partecipanti:
-
-–
-
 Disposizioni speciali:
 
 –
 
-17
+18
 
 951.131
 
-Credito
+Ordinanza sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -1204,9 +1222,11 @@ Statistica dettagliata di fine anno
 Oggetto della rilevazione:
 
 Poste di bilancio e operazioni fuori bilancio conformemente alle prescrizioni della Commissione federale delle banche concernenti l’allestimento dei conti
-delle banche12 (in funzione dell’impiego degli utili);
+delle banche19 (in funzione dell’impiego degli utili);
 suddivisione per durata residua, valuta (franco svizzero, dollaro US, euro, yen), sede o domicilio dei
-clienti in Svizzera o all’estero nonché settori economici; conto economico e dati complementari; ripartizione per Stato degli attivi e passivi e delle operazioni fiduciarie; operazione di prestito su titoli (securities lending and borrowing)
+clienti in Svizzera o all’estero nonché settori economici; conto economico e dati complementari; ripartizione per Stato degli attivi e passivi e delle operazioni fiduciarie; registrazione dei crediti e impegni
+non monetari iscritti a bilancio per operazioni di
+prestito e di pronti contro termine
 
 Tipo di rilevazione:
 
@@ -1216,11 +1236,11 @@ nonché per la ripartizione per settori economici
 
 Istituti tenuti a informare:
 
-Tutte le banche (senza il Principato del Liechtenstein)
+Tutte le banche
 Ripartizione per Stato: banche che devono inoltrare
 la statistica relativa alle divise in euro
-Ripartizione secondo settori economici: banche i cui
-attivi in Svizzera superano 900 milioni di franchi
+Ripartizione per settori economici: banche i cui attivi
+in Svizzera superano 900 milioni di franchi
 
 Livello della rilevazione:
 
@@ -1233,27 +1253,22 @@ Annuale
 Termine d’inoltro dopo il
 giorno di riferimento:
 
-3 mesi; dati del gruppo di società (conglomerato):
-6 mesi
-
-Partecipanti:
-
-–
+3 mesi
 
 Disposizioni speciali:
 
 –
 
-12
+19
 
-18
+Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e direttive della CFB
+del 14 dic. 1994 concernenti le prescrizioni sull’allestimento dei conti (PAC-CFB).
 
-Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e direttive della CFB del
-14 dic. 1994 concernenti le prescrizioni sull’allestimento dei conti (PAC-CFB).
+19
 
 951.131
 
-Ordinanza sulla Banca nazionale
+Credito
 
 Denominazione della
 rilevazione:
@@ -1275,7 +1290,7 @@ Rilevazione parziale
 
 Istituti tenuti a informare:
 
-Banche i cui crediti al settore non bancario in Svizzera rispettivamente all’estero superano 300 milioni
+Banche i cui crediti al settore non bancario in Svizzera rispettivamente all’estero superano 280 milioni
 di franchi
 
 Livello della rilevazione:
@@ -1291,19 +1306,15 @@ giorno di riferimento:
 
 20 giorni
 
-Partecipanti:
-
-–
-
 Disposizioni speciali:
 
 –
 
-19
+20
 
 951.131
 
-Credito
+Ordinanza sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -1338,19 +1349,15 @@ giorno di riferimento:
 
 10 giorni
 
-Partecipanti:
-
-–
-
 Disposizioni speciali:
 
 –
 
-20
+21
 
 951.131
 
-Ordinanza sulla Banca nazionale
+Credito
 
 Denominazione della
 rilevazione:
@@ -1380,69 +1387,12 @@ Direzione
 
 Periodicità:
 
-Trimestrale; la notifica concerne le operazioni di
-credito rilevanti del secondo mese del trimestre
+Mensile
 
 Termine d’inoltro dopo il
 giorno di riferimento:
 
 1 mese
-
-Partecipanti:
-
-–
-
-Disposizioni speciali:
-
-–
-
-21
-
-951.131
-
-Credito
-
-Denominazione della
-rilevazione:
-
-Portafogli titoli
-
-Oggetto della rilevazione:
-
-Entità dei titoli nei depositi dei clienti aperti; ripartizione per categorie di titoli (in particolare valori del
-mercato monetario, obbligazioni di cassa, obbligazioni, azioni, certificati di fondi d’investimento, altri
-titoli), provenienza dell’emittente (in Svizzera o
-all’estero) e valuta; ripartizione dei titolari di deposito per settori economici e per sede o domicilio in
-Svizzera o all’estero; entità dei titoli prestati
-
-Tipo di rilevazione:
-
-Rilevazione parziale; rilevazione totale
-
-Istituti tenuti a informare:
-
-Le banche la cui situazione di deposito supera
-1 miliardo di franchi procedono a una notifica mensile; tutte le altre banche procedono a una notifica
-annuale nell’ambito della statistica dettagliata di fine
-anno
-
-Livello della rilevazione:
-
-Direzione
-
-Periodicità:
-
-Mensile; annuale
-
-Termine d’inoltro dopo il
-giorno di riferimento:
-
-Notifica mensile: 25 giorni
-Notifica annuale: 3 mesi
-
-Partecipanti:
-
-–
 
 Disposizioni speciali:
 
@@ -1457,17 +1407,112 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
+Statistica relativa ai tassi d’interesse
+
+Oggetto della rilevazione:
+
+Tassi d’interesse pubblicati alla fine del mese per le
+nuove operazioni; tassi d’interesse su ipoteche variabili, su ipoteche a tasso fisso e su ipoteche legate al
+Libor; tassi d’interesse su depositi di risparmio,
+depositi a vista, investimenti finanziari a termine
+nonché obbligazioni di cassa
+
+Tipo di rilevazione:
+
+Rilevazione parziale
+
+Istituti tenuti a informare:
+
+Banche che inoltrano dati nel quadro della rilevazione di poste di bilancio scelte per la statistica relativa
+alla massa monetaria (senza i banchieri privati che
+non si rivolgono al pubblico per raccogliere depositi
+di capitali)
+
+Livello della rilevazione:
+
+Direzione
+
+Periodicità:
+
+Mensile
+
+Termine d’inoltro dopo il
+giorno di riferimento:
+
+10 giorni
+
+Disposizioni speciali:
+
+–
+
+23
+
+951.131
+
+Credito
+
+Denominazione della
+rilevazione:
+
+Portafogli titoli
+
+Oggetto della rilevazione:
+
+Entità dei titoli nei depositi dei clienti aperti; ripartizione per categorie di titoli (in particolare valori del
+mercato monetario, obbligazioni di cassa, obbligazioni, azioni, quote di investimenti collettivi di capitale, prodotti strutturati, altri titoli), provenienza
+dell’emittente (Svizzera o estero) e valuta; ripartizione dei titolari di deposito per settori economici e per
+sede o domicilio in Svizzera o all’estero; entità dei
+titoli prestati
+
+Tipo di rilevazione:
+
+Rilevazione parziale; rilevazione totale
+
+Istituti tenuti a informare:
+
+Le banche la cui situazione di deposito supera 4,3
+miliardi di franchi procedono a una notifica mensile;
+tutte le altre banche procedono a una notifica annuale
+nell’ambito della statistica dettagliata di fine anno
+
+Livello della rilevazione:
+
+Direzione
+
+Periodicità:
+
+Mensile; annuale
+
+Termine d’inoltro dopo il
+giorno di riferimento:
+
+Notifica mensile 25 giorni
+Notifica annuale: 3 mesi
+
+Disposizioni speciali:
+
+24
+
+–
+
+951.131
+
+Ordinanza sulla Banca nazionale
+
+Denominazione della
+rilevazione:
+
 Cifre d’affari concernenti titoli
 
 Oggetto della rilevazione:
 
 Cifre d’affari concernenti depositi di clienti aperti
-provenienti da operazioni di compravendita; ripartizione dei titolari di deposito per settori economici
-per sede o domicilio in Svizzera o all’estero; ripartizione delle cifre d’affari per categorie di titoli (in
-particolare valori del mercato monetario, obbligazioni di cassa, obbligazioni, azioni, certificati di
-fondi d’investimento, altri titoli), provenienza
-dell’emittente (in Svizzera o all’estero) nonché per
-valuta
+provenienti da operazioni di compravendita; ripartizione dei titolari di deposito per sede o domicilio in
+Svizzera o all’estero; ripartizione delle cifre d’affari
+per categorie di titoli (in particolare valori del mercato monetario, obbligazioni di cassa, obbligazioni,
+azioni, quote di investimenti collettivi di capitale,
+prodotti strutturati, altri titoli), provenienza
+dell’emittente (Svizzera o estero) nonché per valuta
 
 Tipo di rilevazione:
 
@@ -1490,15 +1535,11 @@ giorno di riferimento:
 
 25 giorni
 
-Partecipanti:
-
-–
-
 Disposizioni speciali:
 
 –
 
-23
+25
 
 951.131
 
@@ -1507,19 +1548,20 @@ Credito
 Denominazione della
 rilevazione:
 
-Statistica relativa ai fondi d’investimento
+Statistica relativa agli investimenti collettivi
 
 Oggetto della rilevazione:
 
-Situazione e variazione della sostanza dei fondi
-d’investimento; valore delle quote emesse e riscattate; ripartizione dei valori patrimoniali in Svizzera e
+Situazione e variazione della sostanza degli investimenti collettivi di capitale; valore delle quote emesse
+e riscattate dagli investimenti collettivi di capitale;
+ripartizione dei valori patrimoniali in Svizzera e
 all’estero per valuta e categorie d’investimento
 (strumenti del mercato monetario, crediti da operazioni di pensione, obbligazioni, azioni e altri titoli di
-partecipazione, parti di altri fondi d’investimento,
-fondi e immobili, altri titoli); ripartizione degli
-impegni in Svizzera e all’estero; ripartizione dei
-fondi d’investimento per tipo di fondo legale; conto
-economico
+partecipazione, quote di altri investimenti collettivi
+di capitale, fondi e immobili, altri titoli); ripartizione
+degli impegni in Svizzera e all’estero; ripartizione
+degli investimenti collettivi di capitale secondo la
+forma giuridica; conto economico
 
 Tipo di rilevazione:
 
@@ -1527,8 +1569,11 @@ Rilevazione totale
 
 Istituti tenuti a informare:
 
-Direzioni di fondi svizzeri, rappresentanti di fondi
-esteri in Svizzera, fondi del Liechtenstein e rappresentanti di fondi esteri in Liechtenstein
+Direzioni di fondi svizzeri, società svizzere per
+investimenti collettivi di capitale secondo la legge
+del 23 giugno 200620 sugli investimenti collettivi,
+nonché rappresentanti di investimenti collettivi esteri
+in Svizzera
 
 Livello della rilevazione:
 
@@ -1543,16 +1588,15 @@ giorno di riferimento:
 
 20 giorni
 
-Partecipanti:
-
-Commissione federale delle banche, Borsa svizzera
-SWX
-
 Disposizioni speciali:
 
 –
 
-24
+20
+
+26
+
+RS 951.31
 
 951.131
 
@@ -1561,7 +1605,8 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
-Rischi di perdita degli indirizzi in ambito interbancario
+Rischi di perdita degli indirizzi in ambito
+interbancario
 
 Oggetto della rilevazione:
 
@@ -1575,8 +1620,7 @@ Rilevazione totale
 
 Istituti tenuti a informare:
 
-Tutte le banche e i gruppi bancari (tranne le banche
-del Liechtenstein)
+Tutte le banche e i gruppi bancari
 
 Livello della rilevazione:
 
@@ -1591,17 +1635,13 @@ giorno di riferimento:
 
 2 mesi
 
-Partecipanti:
-
-Commissione federale delle banche
-
 Disposizioni speciali:
 
 Se le condizioni dell’articolo 5 capoverso 2 OBN
 sono adempiute, il termine d’inoltro può essere
 ridotto a 24 ore
 
-25
+27
 
 951.131
 
@@ -1610,17 +1650,16 @@ Credito
 Denominazione della
 rilevazione:
 
-Ripartizione per Stato dei portafogli titoli (IMF
-Coordinated Portfolio Investment Survey)
+Ripartizione per Stato dei portafogli titoli
+(IMF Coordinated Portfolio Investment Survey)
 
 Oggetto della rilevazione:
 
 Annotazione delle entità dei titoli di emittenti esteri
 in depositi bancari di clienti svizzeri; ripartizione per
 categorie delle entità di titoli (titoli del mercato
-monetario, obbligazioni, azioni, certificati di fondi
-d’investimento e altri titoli) e Stato d’origine degli
-emittenti
+monetario, obbligazioni, azioni, quote di investimenti collettivi di capitale, prodotti strutturati, e altri
+titoli) e Stato d’origine degli emittenti
 
 Tipo di rilevazione:
 
@@ -1629,7 +1668,7 @@ Rilevazione parziale
 Istituti tenuti a informare:
 
 Banche la cui entità dei depositi da rilevare supera
-1,7 miliardi di franchi
+1,8 miliardi di franchi
 
 Livello della rilevazione:
 
@@ -1644,15 +1683,11 @@ giorno di riferimento:
 
 3 mesi
 
-Partecipanti:
-
-Fondo monetario internazionale
-
 Disposizioni speciali:
 
 –
 
-26
+28
 
 951.131
 
@@ -1692,15 +1727,11 @@ giorno di riferimento:
 
 2 mesi
 
-Partecipanti:
-
-Banca dei regolamenti internazionali
-
 Disposizioni speciali:
 
 –
 
-27
+29
 
 951.131
 
@@ -1740,15 +1771,11 @@ giorno di riferimento:
 
 25 giorni
 
-Partecipanti:
-
-Banca dei regolamenti internazionali
-
 Disposizioni speciali:
 
 –
 
-28
+30
 
 951.131
 
@@ -1757,13 +1784,13 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
-Rilevazione delle divise e dei derivati (BIS OTC
-Derivatives Statistics)
+Rilevazione delle divise e dei derivati
+(BIS OTC Derivatives Statistics)
 
 Oggetto della rilevazione:
 
 Operazioni di cambio e sui derivati conformemente
-alle disposizioni della Banca dei regolamenti internazionali; entità; cifre d’affari
+alle disposizioni della Banca dei regolamenti internazionali; consistenze; cifre d’affari
 
 Tipo di rilevazione:
 
@@ -1771,11 +1798,13 @@ Rilevazione parziale
 
 Istituti tenuti a informare:
 
-Statistica semestrale: i 3 maggiori gruppi di società
+Statistica semestrale: i 2 maggiori gruppi di società
 bancari
 Ogni tre anni: banche il cui volume contrattuale degli
-strumenti finanziari derivati non scaduti superano
-3,5 miliardi di franchi
+strumenti finanziari derivati non scaduti supera 8
+miliardi di franchi (per la statistica relativa alle cifre
+d’affari), rispettivamente 3,5 miliardi di franchi (per
+la statistica relativa alle consistenze)
 
 Livello della rilevazione:
 
@@ -1783,23 +1812,19 @@ Direzione (cifre d’affari); gruppo di società (consistenze)
 
 Periodicità:
 
-Cifre d’affari: ogni tre anni
-Entità: semestralmente e ogni tre anni
+Cifre d’affari: ogni 3 anni
+Consistenze: semestralmente e ogni 3 anni
 
 Termine d’inoltro dopo il
 giorno di riferimento:
 
 2 mesi
 
-Partecipanti:
-
-Banca dei regolamenti internazionali
-
 Disposizioni speciali:
 
 –
 
-29
+31
 
 951.131
 
@@ -1808,26 +1833,29 @@ Credito
 Denominazione della
 rilevazione:
 
-Rilevazioni nel settore della bilancia dei
-pagamenti
+Rilevazioni nel settore della bilancia
+dei pagamenti
 
 Oggetto della rilevazione:
 
-Commercio internazionale con merci (tranne il commercio con l’estero in base alla rilevazione della
+Commercio internazionale con merci (tranne il
+commercio con l’estero in base alla rilevazione della
 Direzione generale delle dogane) e servizi, commercio di transito, redditi internazionali da lavoro e
-capitale, trasferimenti e movimenti di capitale (flussi) conformemente alle direttive del Fondo monetario
-internazionale. Ripartizione per Stati, tipo di transazione e settori economici
+capitale, trasferimenti e movimenti di capitale
+(flussi) conformemente alle direttive del Fondo
+monetario internazionale. Ripartizione per Stati, tipo
+di transazione e settori economici
 
 Tipo di rilevazione:
 
 Rilevazione parziale
 
-Persone tenute a informare:
+Istituti tenuti a informare:
 
-Persone giuridiche e società, se il valore di transazione nel trimestre supera i 100 000 franchi per
-oggetto di rilevazione (1 milione di franchi per
-oggetto di rilevazione nell’ambito del traffico dei
-capitali)
+Persone giuridiche e società, se il valore di transazione nel periodo di riferimento supera i 100 000
+franchi per oggetto di rilevazione (1 milione di
+franchi per oggetto di rilevazione nell’ambito del
+traffico dei capitali)
 
 Livello della rilevazione:
 
@@ -1835,23 +1863,19 @@ Livello della rilevazione:
 
 Periodicità:
 
-Trimestrale
+Trimestrale o annuale
 
 Termine d’inoltro dopo il
 giorno di riferimento:
 
 1 mese
 
-Partecipanti:
-
-Ufficio federale di statistica
-
 Disposizioni speciali:
+
+32
 
 L’obbligo di fornire informazioni è adempiuto anche
 se la transazione è annunciata dalla banca che partecipa alle operazioni di pagamento
-
-30
 
 951.131
 
@@ -1893,19 +1917,13 @@ Trimestrale o annuale
 
 Termine d’inoltro dopo il
 giorno di riferimento:
+Disposizioni speciali:
 
 1 mese (notifiche trimestrali), 3 mesi (notifiche
 annuali)
-
-Partecipanti:
-
 –
 
-Disposizioni speciali:
-
-–
-
-31
+33
 
 951.131
 
@@ -1914,21 +1932,24 @@ Credito
 Denominazione della
 rilevazione:
 
-Operazioni su interessi, in commissione e di
-negoziazione
+Operazioni su interessi, in commissione
+e di negoziazione
 
 Oggetto della rilevazione:
 
-Operazioni su interessi, in commissione e di negoziazione delle banche con clienti e banche all’estero
+Operazioni su interessi, in commissione e di negoziazione con clienti e banche all’estero
 
 Tipo di rilevazione:
 
 Rilevazione parziale
 
-Persone tenute a informare:
+Istituti tenuti a informare:
 
-Banche, i cui beni all’estero rispettivamente impegni
-all’estero superano 500 milioni di franchi e/o amministrano per clienti stranieri titoli di un valore superiore a 500 milioni di franchi
+Banche, commercianti di titoli e gestori patrimoniali
+i cui beni all’estero, rispettivamente impegni
+all’estero, superano 500 milioni di franchi e/o che
+amministrano per clienti stranieri titoli di un valore
+superiore a 500 milioni di franchi
 
 Livello della rilevazione:
 
@@ -1943,103 +1964,6 @@ giorno di riferimento:
 
 1 mese
 
-Partecipanti:
-
-–
-
-Disposizioni speciali:
-
-–
-
-32
-
-951.131
-
-Ordinanza sulla Banca nazionale
-
-Denominazione della
-rilevazione:
-
-Traffico scritturale dei pagamenti – sistemi di
-pagamento
-
-Oggetto della rilevazione:
-
-Ammontare e numero delle transazioni svolte ripartite per valuta; numero dei partecipanti diretti
-
-Tipo di rilevazione:
-
-Rilevazione parziale
-
-Istituti tenuti a informare:
-
-Gli esercenti di sistemi di pagamento, che effettuano
-pagamenti per un ammontare superiore a 100 milioni
-di franchi (al lordo) per esercizio (senza i cosiddetti
-sistemi di pagamento «inhouse»
-
-Livello della rilevazione:
-
-–
-
-Periodicità:
-
-Trimestrale
-
-Termine d’inoltro:
-
-1 mese
-
-Partecipanti:
-
-–
-
-Disposizioni speciali:
-
-–
-
-33
-
-951.131
-
-Credito
-
-Denominazione della
-rilevazione:
-
-Traffico scritturale dei pagamenti – applicazioni
-su supporti di dati
-
-Oggetto della rilevazione:
-
-Ammontare e numero delle transazioni svolte
-
-Tipo di rilevazione:
-
-Rilevazione parziale
-
-Istituti tenuti a informare:
-
-Gli esercenti di applicazioni su supporti di dati, che
-effettuano pagamenti per un ammontare superiore a
-100 milioni di franchi (al lordo) per esercizio
-
-Livello della rilevazione:
-
-–
-
-Periodicità:
-
-Trimestrale
-
-Termine d’inoltro:
-
-1 mese
-
-Partecipanti:
-
-–
-
 Disposizioni speciali:
 
 –
@@ -2053,14 +1977,12 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
-Traffico scritturale dei pagamenti – carte
-di addebito
+Traffico scritturale dei pagamenti – sistemi
+di pagamento
 
 Oggetto della rilevazione:
 
-Ammontare e numero delle transazioni svolte; numero di carte; numero di rapporti contrattuali e luoghi di
-pagamento; suddivisione per luogo dei pagamenti (in
-Svizzera e all’estero)
+Ammontare e numero delle transazioni svolte ripartite per valuta; numero dei partecipanti diretti
 
 Tipo di rilevazione:
 
@@ -2068,8 +1990,10 @@ Rilevazione parziale
 
 Istituti tenuti a informare:
 
-Emittenti di carte di addebito, che effettuano pagamenti per un importo superiore a 100 milioni di
-franchi (al lordo) per esercizio
+Esercenti di sistemi di pagamento che effettuano
+pagamenti per un ammontare superiore a 100 milioni
+di franchi (al lordo) per esercizio (senza i cosidetti
+sistemi di pagamento «inhouse»)
 
 Livello della rilevazione:
 
@@ -2077,15 +2001,12 @@ Livello della rilevazione:
 
 Periodicità:
 
-Trimestrale
+Mensile
 
-Termine d’inoltro:
+Termine d’inoltro dopo il
+giorno di riferimento:
 
 1 mese
-
-Partecipanti:
-
-–
 
 Disposizioni speciali:
 
@@ -2100,15 +2021,13 @@ Credito
 Denominazione della
 rilevazione:
 
-Traffico scritturale dei pagamenti – carte di
-credito
+Traffico scritturale dei pagamenti – applicazioni
+su supporti di dati
 
 Oggetto della rilevazione:
 
-Ammontare e numero delle transazioni svolte ripartite per luogo della transazione (in Svizzera e
-all’estero) e tipo di transazione (acquisto di merci e
-servizi per settori economici, prelievo di denaro in
-contanti); numero di carte; numero degli accettanti
+Ammontare e numero delle transazioni svolte;
+numero di partecipanti diretti
 
 Tipo di rilevazione:
 
@@ -2116,8 +2035,9 @@ Rilevazione parziale
 
 Istituti tenuti a informare:
 
-Emittenti di carte di credito, che effettuano pagamenti per un importo superiore a 100 milioni di franchi
-(al lordo) per esercizio
+Esercenti di sistemi di pagamento che effettuano
+pagamenti per un ammontare superiore a 100 milioni
+di franchi (al lordo) per esercizio
 
 Livello della rilevazione:
 
@@ -2125,15 +2045,12 @@ Livello della rilevazione:
 
 Periodicità:
 
-Trimestrale
+Mensile
 
-Termine d’inoltro:
+Termine d’inoltro dopo il
+giorno di riferimento:
 
 1 mese
-
-Partecipanti:
-
-–
 
 Disposizioni speciali:
 
@@ -2148,12 +2065,110 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
+Traffico scritturale dei pagamenti –
+carte di addebito
+
+Oggetto della rilevazione:
+
+Ammontare e numero delle transazioni svolte,
+ripartite per luogo della transazione (in Svizzera e
+all’estero), tipo di transazione (acquisto di merci e
+servizi, prelievo di contanti) e provenienza delle
+carte (dalla Svizzera e dall’estero); ripartizione dei
+prelievi in contanti per valuta; numero di carte;
+numero degli accettanti e dei terminali
+
+Tipo di rilevazione:
+
+Rilevazione parziale
+
+Istituti tenuti a informare:
+
+Emittenti di carte di addebito che effettuano pagamenti per un ammontare superiore a 100 milioni di
+franchi (al lordo) per esercizio
+
+Livello della rilevazione:
+
+–
+
+Periodicità:
+
+Mensile
+
+Termine d’inoltro dopo il
+giorno di riferimento:
+
+1 mese
+
+Disposizioni speciali:
+
+–
+
+37
+
+951.131
+
+Credito
+
+Denominazione della
+rilevazione:
+
+Traffico scritturale dei pagamenti –
+carte di credito
+
+Oggetto della rilevazione:
+
+Ammontare e numero delle transazioni svolte,
+ripartite per luogo della transazione (in Svizzera e
+all’estero), tipo di transazione (acquisto di merci e
+servizi, prelievo di denaro in contanti) e provenienza
+delle carte (Svizzera e estero); numero di carte;
+numero degli accettanti; numero di carte con sistema
+di addebitamento diretto
+
+Tipo di rilevazione:
+
+Rilevazione parziale
+
+Istituti tenuti a informare:
+
+Emittenti di carte di credito che effettuano pagamenti
+per un ammontare superiore a 100 milioni di franchi
+(al lordo) per esercizio
+
+Livello della rilevazione:
+
+–
+
+Periodicità:
+
+Mensile
+
+Termine d’inoltro dopo il
+giorno di riferimento:
+
+1 mese
+
+Disposizioni speciali:
+
+–
+
+38
+
+951.131
+
+Ordinanza sulla Banca nazionale
+
+Denominazione della
+rilevazione:
+
 Traffico scritturale dei pagamenti – traffico
 degli assegni
 
 Oggetto della rilevazione:
 
-Ammontare e numero delle transazioni svolte ripartite per luogo della transazione (in Svizzera e
+Ammontare e numero delle transazioni svolte,
+ripartite per luogo della transazione (in Svizzera e
 all’estero) e domicilio del cliente (in Svizzera e
 all’estero)
 
@@ -2171,21 +2186,18 @@ Livello della rilevazione:
 
 Periodicità:
 
-Trimestrale
+Mensile
 
-Termine d’inoltro:
+Termine d’inoltro dopo il
+giorno di riferimento:
 
 1 mese
-
-Partecipanti:
-
-–
 
 Disposizioni speciali:
 
 –
 
-37
+39
 
 951.131
 
@@ -2199,7 +2211,10 @@ elettronico
 
 Oggetto della rilevazione:
 
-Ammontare e numero delle transazioni svolte; numero degli accettanti
+Ammontare e numero delle transazioni svolte;
+ammontare e numero dei caricamenti; flottante;
+numero degli accettanti e dei terminali; numero di
+carte
 
 Tipo di rilevazione:
 
@@ -2215,21 +2230,18 @@ Livello della rilevazione:
 
 Periodicità:
 
-Trimestrale
+Mensile
 
-Termine d’inoltro:
+Termine d’inoltro dopo il
+giorno di riferimento:
 
 1 mese
-
-Partecipanti:
-
-–
 
 Disposizioni speciali:
 
 –
 
-38
+40
 
 951.131
 
@@ -2238,14 +2250,11 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
-Prelievi di denaro in contanti presso i distributori
-automatici di banconote
+Distributori automatici di banconote
 
 Oggetto della rilevazione:
 
-Ammontare e numero delle transazioni svolte ripartite per luogo della transazione (in Svizzera e
-all’estero) e per provenienza delle carte (in Svizzera
-e all’estero); numero di distributori automatici
+Numero di distributori automatici
 
 Tipo di rilevazione:
 
@@ -2253,8 +2262,7 @@ Rilevazione totale
 
 Istituti tenuti a informare:
 
-Gli esercenti di reti di distributori automatici di
-banconote
+Esercenti di reti di distributori automatici di banconote
 
 Livello della rilevazione:
 
@@ -2262,24 +2270,21 @@ Livello della rilevazione:
 
 Periodicità:
 
-Trimestrale
+Mensile
 
-Termine d’inoltro:
+Termine d’inoltro dopo il
+giorno di riferimento:
 
 1 mese
-
-Partecipanti:
-
-–
 
 Disposizioni speciali:
 
 –
 
-39
+41
 
 951.131
 
-40
+42
 
 Credito
