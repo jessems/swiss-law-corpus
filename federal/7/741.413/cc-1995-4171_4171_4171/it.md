@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171"
 title: "Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i trattori agricoli e i loro rimorchi (OETV 2)"
 short: "OETV 2"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20051001-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ agricoli e i loro rimorchi1
 741.413
 
 (OETV 2)
-del 19 giugno 1995 (Stato 23 agosto 2005)
+del 19 giugno 1995 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 9 capoverso 1, 25 e 106 della legge del 19 dicembre 19582
@@ -935,10 +935,9 @@ ECE-R 28
 x x
 
 2.1534 Dispositivi di protezione del conducente
-Direttiva di
-base CE/CEE
-
-Applicabile alle classi di veicoli
+Direttiva di base Applicabile alle classi di veicoli
+CE/CEE o norma
+OCSE
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.15.1
@@ -946,6 +945,7 @@ T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 2.15.3
 2.15.4
 2.15.5
+2.15.6
 
 33
 34
@@ -953,42 +953,56 @@ T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 10
 
 Prova dinamica
-del pendolo
-Prova statica
 
-77/536/CEE, x
-allegato III
-79/622/CEE, x
-allegato IV
+77/536/CEE* x
+x x x
+o norma
+OCSE n. III *
+Prova statica
+79/622/CEE* x
+x x x
+o norma
+OCSE n. IV*
 Dispositivo di
-86/298/CEE,
+86/298/CEE*
 x
-protezione fissato allegato VII
+x
+protezione fissato o norma
 posteriormente
+OCSE n. VII*
 Dispositivo di
-87/402/CEE,
+87/402/CEE*
 x
-protezione fissato allegato VI
+x
+protezione fissato o norma
 anteriormente
+OCSE n. VI*
+Dispositivo di
+…/…/CE*
+protezione per i
+o norma
+trattori a cingoli OCSE n. VIII*
 Stabilità
 …/…/CE
+x
+* In combinato disposto con la direttiva n. 76/115/CEE
 
 Reg.
 ECE n.
 C4.1 R
 
-x x x x
-x x x x
-x x
-x x
-x
-
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4181).
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4181).
-
 S
+
+x
+x
+x
+x
+x x
+
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4181).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2181).
 
 Esigenze tecniche per i trattori agricoli
 
