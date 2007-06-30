@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "922.71"
 title: "Reglement über die Förderung von Partikelfiltern bei schweren landwirtschaftlichen Fahrzeugen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/114908/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/114910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21098"
 format: "pdf"
 ---
@@ -30,19 +30,22 @@ Er leistet damit einen Beitrag zu einer umweltschonenden Landbewirtschaftung und
 §2
 Beitragsberechtigung
 1
-Beitragsberechtigt sind Bewirtschafter und Bewirtschafterinnen mit
-Wohnsitz und Betriebsstandort im Kanton Zug, welche die Bedingungen von
-Art. 57 Abs. 1 der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV)3) erfüllen.
-
+Beitragsberechtigt sind Bewirtschafterinnen und Bewirtschafter mit
+Wohnsitz und Betriebsstandort im Kanton Zug, welche3)
+a) die Bedingungen von Art. 2 der Verordnung über landwirtschaftliche
+Begriffe und die Anerkennung von Betriebsformen (LBV)4) erfüllen und
+b) einen Betrieb nach Art. 6 LBV bewirtschaften.
 GS 28, 799
 BGS 921.1
 3)
-SR 910.13
+Fassung gemäss Änderung vom 11. Juni 2007 (GS 29, 221); in Kraft am 1. Juli 2007.
+4)
+SR 910.91
 1)
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 922.71
 2
@@ -101,4 +104,4 @@ Dieses Reglement tritt am 1. Januar 2007 in Kraft und gilt für 5 Jahre,
 längstens jedoch bis zu einem gesetzlichen Filterobligatorium für die in diesem Reglement umschriebenen Fahrzeuge.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
