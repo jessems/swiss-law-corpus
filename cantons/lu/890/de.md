@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890"
 title: "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/58002/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/58003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10975"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999 2 ,
 beschliesst:
 
 I. Vollzug der Arbeitslosenversicherung
+
 1. Organe und Aufgaben
 
 §1
@@ -149,7 +150,7 @@ Absatz 1 des Bundesgesetzes. Besteht keine Bürgergemeinde, trägt die Einwohner
 1
 
 Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des
-Vorjahrs gemäss den Erhebungen des Amtes für Statistik des Kantons Luzern auf der Grundlage des
+Vorjahrs gemäss den Erhebungen der Dienststelle Statistik 8a des Kantons Luzern auf der Grundlage des
 Gesetzes über die Bevölkerungsstatistik vom 23. Juni 1986 9 .
 2
 
@@ -184,7 +185,6 @@ Auf Beiträge besteht kein Anspruch.
 Ausrichtung von Beiträgen
 
 Über die Ausrichtung von Beiträgen aus dem Arbeitslosenhilfsfonds entscheidet der Regierungsrat.
-
 § 11
 
 Äufnung des Fonds
@@ -247,9 +247,10 @@ beschäftigen, sind von der Beitragspflicht befreit.
 2
 
 § 14
-1
 
 Erhebung und Überweisung der Arbeitgeberbeiträge
+
+1
 
 Die Arbeitgeberbeiträge werden durch die zuständige Dienststelle erhoben. 11
 
@@ -312,6 +313,9 @@ Der Staatsschreiber: Viktor Baumeler
 6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
 7 SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
+8a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 3 und 4 die Bezeichnung «Amt für Statistik»
+durch «Dienststelle Statistik» ersetzt.
 9 SRL Nr. 7a
 10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
 11 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
