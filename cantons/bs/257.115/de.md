@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.115"
 title: "Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen Rechts"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/19801/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/19807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4577"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Bussenbeträge die Höchstgrenze nach § 1 Abs. 1, so werden alle Übertretungen
 SG 257.100.
 
 1
-1. 1. 2006 72
+1. 10. 2007 77
 
 257.115
 
@@ -121,7 +121,7 @@ Baden in den öffentlichen Gewässern des Kantons Basel-Stadt vom 5. August 1985
 vom 3. Juni 1982) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100.–
 
 3
-1. 1. 2006 72
+1. 10. 2007 77
 
 257.115
 
@@ -146,26 +146,20 @@ der Stadt Basel vom 11. Mai 1993) . . . . . . . . . . . . . . . . . .
 der Verordnung über Abfallsammlungen in der Stadt
 Basel vom 11. Mai 1993) . . . . . . . . . . . . . . . . . . . . . . . . . .
 921. Parkieren auf Naturboden (§ 56 Abs. 2 und 4 ÜStG) . . .
-930. Missachten des allgemeinen Zutrittsverbots für Hunde
-(§ 89 ÜStG und § 3 Abs. 1 der Verordnung betreffend
-das Halten von Hunden vom 30. März 1982) . . . . . . . . .
-931. Verbotenes Baden von Hunden in öffentlichen Brunnen (§ 89 ÜStG und § 3 Abs. 1 letzter Satz der Verordnung betreffend das Halten von Hunden vom 30. März
-1982) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-932. Missachten von Signalisierten Hundeverboten (§ 89
-ÜStG und § 3 Abs. 2 der Verordnung betreffend das
-Halten von Hunden vom 30. März 1982) . . . . . . . . . . . .
-933. Missachten der vorgeschriebenen Hundeführung an
-der kurzen Leine (§ 89 ÜStG und § 3 Abs. 3 der Verordnung betreffend das Halten von Hunden vom 30. März
-1982) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-934. Missachten der Vorschriften über die Beseitigung von
-Hundekot (§ 89 ÜStG und § 3 Abs. 6 der Verordnung
-betreffend das Halten von Hunden vom 30. März 1982)
-935. Nichtanbringen der Hundemarke (§ 89 ÜStG und § 11
-Abs. 1 der Verordnung betreffend das Halten von Hunden vom 30. März 1982) . . . . . . . . . . . . . . . . . . . . . . . . . .
-940. Nichtmitführen der Fischerkarte sowie eines amtlichen
-Ausweises beim Fischen (§ 90 ÜStG und § 11 der Fischereiverordnung vom 18. März 2003) . . . . . . . . . . . . . . . . .
-
-4
+930.2) Missachten des Zutrittsverbots für Hunde (§ 89 ÜStG
+und § 4 Abs. 1 der Verordnung betreffend das Halten
+von Hunden vom 10. Juli 2007) . . . . . . . . . . . . . . . . . . . .
+931.3) Verbotenes Baden von Hunden in öffentlichen Brunnen (§ 89 ÜStG und § 4 Abs. 2 der Verordnung betreffend das Halten von Hunden vom 10. Juli 2007) . . . . . . .
+932.4) Missachten von signalisierten Hundeverboten (§ 89
+ÜStG und § 4 Abs. 4 der Verordnung betreffend das
+Halten von Hunden vom 10. Juli 2007) . . . . . . . . . . . . . .
+933.5) Missachten der vorgeschriebenen Hundeführung an
+der kurzen Leine (§ 89 ÜStG und § 5 Abs. 5 der Verordnung betreffend das Halten von Hunden vom 10. Juli
+2007) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+934.6) Missachten der Vorschriften über die Beseitigung von
+Hundekot (§ 89 ÜStG und § 3 Abs. 1 der Verordnung
+betreffend das Halten von Hunden vom 10. Juli 2007)
+935.7)
 
 80.–
 
@@ -179,18 +173,42 @@ Ausweises beim Fischen (§ 90 ÜStG und § 11 der Fischereiverordnung vom 18. M�
 100.–
 100.–
 100.–
-
 100.–
 100.–
 
 100.–
 100.–
-20.–
-20.–
+
+2)3)4)5)6)7)
+
+2)
+
+Ziff. 930–934 in der Fassung von § 33 Ziff. 2 der Hundeverordnung vom 10. 7.
+2007 (wirksam seit 1. 7. 2007, publiziert am 18. 7. 2007, SG 365.110).
+Ziff. 931: Siehe Fussnote 2.
+4)
+Ziff. 932: Siehe Fussnote 2.
+5)
+Ziff. 933: Siehe Fussnote 2.
+6)
+Ziff. 934: Siehe Fussnote 2.
+7)
+Ziff. 935 aufgehoben durch § 33 Ziff. 2 der Hundeverordnung vom 10. 7. 2007
+(wirksam seit 1. 7. 2007, publiziert am 18. 7. 2007, SG 365.110).
+3)
+
+4
 
 Ordnungsbussen: V
 
+940.
+
+Nichtmitführen der Fischerkarte sowie eines amtlichen
+Ausweises beim Fischen (§ 90 ÜStG und § 11 der Fischereiverordnung vom 18. März 2003) . . . . . . . . . . . . . . . . .
+
 257.115
+
+20.–
 
 Taxigesetz vom 17. Januar 1996 (TG)
 950.
@@ -216,4 +234,4 @@ Abs. 1 der Taxiverordnung vom 3. Dezember 1996) . . .
 50.–
 
 5
-1. 1. 2006 72
+1. 10. 2007 77
