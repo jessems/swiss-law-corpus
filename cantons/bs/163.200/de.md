@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "163.200"
 title: "Verordnung betreffend Dienstwohnungen"
 lang: "de"
-version: "2004-07-11"
-source: "https://www.lexfind.ch/tolv/19307/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/19309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4479"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Ingress in der Fassung des RRB vom 12. 12. 1995 (wirksam seit 21. 12. 1995).
 3)
 
 1
-1. 10. 2004 68
+1. 10. 2007 77
 
 163.200
 
@@ -56,10 +56,8 @@ Berechnung des Mietzinses
 § 4.6)
 a) Grundsatz
 1
-Die Mietzinse für Dienstwohnungen werden von der Zentralstelle
-für Staatlichen Liegenschaftsverkehr – ausgehend von einem orts- und
-quartierüblichen Mietzins und unter Berücksichtigung eines Abzuges
-von 35% für Inkonvenienzen – festgelegt.
+Die Mietzinse für Dienstwohnungen werden von der Immobilien
+Basel-Stadt – ausgehend von einem orts- und quartierüblichen Mietzins und unter Berücksichtigung eines Abzuges von 35% für Inkonvenienzen – festgelegt.
 b) Reduktion des Mietzinses
 2
 Wird eine Dienstwohnung unterbelegt, kann der betroffene Dienstwohnungsinhaber bzw. die betroffene Dienstwohnungsinhaberin beim
@@ -76,10 +74,10 @@ d) Überprüfung des Mietzinses
 Werden vom Vermieter während der Mietdauer wertvermehrende,
 über die ordentliche Unterhaltspflicht des Vermieters hinaus gehende
 Verbesserungen am Mietobjekt gemacht, so wird der Mietzins durch
-die Zentralstelle für Staatlichen Liegenschaftsverkehr neu festgelegt.
+die Immobilien Basel-Stadt neu festgelegt.
 5
 Haben sich erhebliche Veränderungen am Mietwert einer Dienstwohnung ergeben, kann der Vermieter einen Antrag für eine ausserordentliche Anpassung (Erhöhung oder Reduktion) des Mietzinses an
-das Personalamt7) stellen. Die Zentralstelle für Staatlichen Liegenschaftsverkehr wird den Mietwert einer Dienstwohnung neu festlegen.
+das Personalamt7) stellen. Die Immobilien Basel-Stadt wird den Mietwert einer Dienstwohnung neu festlegen.
 e) Garagen, Einstellplätze und Parkplätze
 6
 Die Gebühren für Garagen, Einstellhallenplätze und offene Parkplätze richten sich nach dem Reglement betreffend Parkieren von Motorfahrzeugen der Mitarbeiterinnen und Mitarbeiter auf Staatsarealen
@@ -87,11 +85,11 @@ Die Gebühren für Garagen, Einstellhallenplätze und offene Parkplätze richten
 
 6)
 
-§ 4: Abs. 1 lit. a, Abs. 2 lit. b, Abs. 4 lit. d und Abs. 6 lit. e in der Fassung des RRB
-vom 12. 12. 1995 (wirksam seit 21. 12. 1995); Abs. 3 lit. c in der Fassung des RRB
-vom 20. 2. 1996 (wirksam seit 25. 2. 1996); Abs. 5 lit. d (ursprünglich Abs. 4 lit. c,
-durch RRB vom 15. 2. 1994 zu Abs. 5 lit. d geworden) in der Fassung des RRB
-vom 8. 6. 1993 (wirksam seit 13. 6. 1993).
+§ 4: Abs. 1, 2, 4 und 6 in der Fassung des RRB vom 12. 12. 1995 (wirksam seit
+21. 12. 1995); Abs. 1, 4 und 5 geändert durch Abschn. II. Ziff. 2 des RRB vom
+5. 12. 2006 (wirksam seit 1. 7. 2007); Abs. 3 in der Fassung des RRB vom 20. 2.
+1996 (wirksam seit 25. 2. 1996); Abs. 5 (ursprünglich Abs. 4, durch RRB vom
+15. 2. 1994 zu Abs. 5 geworden) in der Fassung des RRB vom 8. 6. 1993 (wirksam seit 13. 6. 1993).
 7)
 § 4 Abs. 5: Siehe Fussnote 5.
 
@@ -142,7 +140,7 @@ nicht.
 RRB vom 21. 7. 1998.
 
 3
-1. 10. 2004 68
+1. 10. 2007 77
 
 163.200
 
@@ -225,4 +223,4 @@ Wirksamkeit.
 2004).
 
 5
-1. 10. 2004 68
+1. 10. 2007 77
