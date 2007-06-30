@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato del bestiame da macello e della carne (Ordinanza sul bestiame da macello, OBM)"
 short: "OBM"
 lang: "it"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20060801-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e della carne
 916.341
 
 (Ordinanza sul bestiame da macello, OBM)
-del 26 novembre 2003 (Stato 27 giugno 2006)
+del 26 novembre 2003 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoverso 2, 22 capoverso 4, 23 capoverso 1, 48 capoverso 2, 49,
@@ -62,7 +62,7 @@ RS 910.1
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2539).
 3
-RS 632.10 all.
+RS 632.10, All.
 
 1
 
@@ -797,6 +797,41 @@ ex 0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno all
 disposizioni reversali di cui all’articolo 18 della legge del 1° ottobre 192520 sulle
 dogane.
 
+Sezione 5:21
+Controllo della carne bovina di prima qualità in caso
+di importazione per via aerea
+Art. 25a
+
+Carne bovina di prima qualità
+
+Il servizio veterinario di confine controlla le partite di carne bovina di alta qualità in
+base ai criteri fissati negli Obblighi assunti dalla Svizzera il 12 aprile 197922 in
+materia d’importazione di carne bovina, conformemente alle istruzioni dell’Ufficio
+federale dell’agricoltura.
+
+19
+20
+
+21
+22
+
+12
+
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2539).
+[CS 6 475; RU 1956 639, 1959 1397 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
+1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
+1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
+all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del
+18 mar. 2005 sulle dogane (RS 631.0).
+Introdotta dal n. 3 dell’all. 3 all’O del 18 apr. 2007 concernente l’importazione, il transito
+e l’esportazione di animali e prodotti animali, in vigore dal 1° lug. 2007 (RS 916.443.10).
+RS 0.632.231.53
+
+Bestiame da macello
+
+916.341
+
 Capitolo 6: Delega di compiti
 Art. 26
 
@@ -822,20 +857,7 @@ l’organizzazione di azioni d’immagazzinamento e di vendita a prezzo ridotto.
 
 2 L’Ufficio federale pubblica i bandi nel Foglio ufficiale svizzero di commercio.
 
-19
-20
-
-12
-
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
-RS 631.0
-
-Bestiame da macello
-
 Art. 27
-
-916.341
 
 Accordi di prestazioni
 
@@ -862,9 +884,19 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199821 concernente il mercato del bestiame da macello e
+L’ordinanza del 7 dicembre 199823 concernente il mercato del bestiame da macello e
 della carne è abrogata.
+
+23
+
+[RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
+
+13
+
+916.341
 Art. 30
+
+Agricoltura
 
 Disposizioni transitorie applicabili ai contingenti doganali nel 2004
 
@@ -891,17 +923,7 @@ per il 66 per cento nel 2006.
 
 capoversi 1 o 2 sia adempiuto, si parte dal presupposto che in un periodo d’importazione la quota messa all’asta sia importata sempre prima della quota utilizzata
 secondo l’articolo 32 capoverso 5.
-
-21
-
-[RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
-
-13
-
-916.341
 Art. 32
-
-Agricoltura
 
 Disposizioni transitorie applicabili all’assegnazione delle quote
 del contingente doganale nel 2005 e 2006
@@ -938,6 +960,13 @@ per il 67 per cento nel 2005 e per il 34 cento nel 2006.
 4 La carne di pollame è assegnata per il 67 per cento nel 2005 e per il 34 per cento
 
 nel 2006, in funzione della prestazione all’interno del Paese conformemente all’articolo 33.
+
+14
+
+Bestiame da macello
+
+916.341
+
 5I
 
 titolari di quote del contingente doganale possono utilizzare i quantitativi
@@ -959,13 +988,6 @@ e il 30 settembre precedenti il corrispondente periodo di contingentamento.
 
 presentate all’Ufficio federale entro il 1° novembre precedente l’inizio del periodo
 di contingentamento.
-
-14
-
-Bestiame da macello
-
-916.341
-
 4 Le quote del contingente doganale sono assegnate in funzione della prestazione
 
 all’interno del Paese del singolo avente diritto a quote del contingente doganale
@@ -988,7 +1010,13 @@ Disposizioni transitorie applicabili agli accordi di prestazioni
 
 L’accordo di prestazioni concernente la registrazione delle domande per l’ottenimento di quote del contingente doganale e l’esecuzione dei relativi controlli delle
 categorie di carne e di prodotti carnei 5.71–5.76 e 6.41 rimane in vigore, conformemente al diritto anteriore, sino al 31 dicembre 2005.
-Art. 35a22
+
+15
+
+916.341
+Art. 35a24
+
+Agricoltura
 
 Disposizioni transitorie relative alla modifica del 9 giugno 2006
 
@@ -1012,18 +1040,18 @@ Entrata in vigore
 2 L’articolo 7 capoverso 2 entra in vigore il 1° luglio 2004.
 3 Gli articoli 8, 9 e 17 capoverso 3 entrano in vigore il 1° gennaio 2007.
 
-22
+24
+
+16
 
 Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2539).
 
-15
-
 916.341
 
-Agricoltura
+Bestiame da macello
 
-Allegato23
+Allegato25
 (art. 1)
 Voce di tariffa
 
@@ -1089,7 +1117,8 @@ degli animali menzionati nelle voci di tariffa 0101–0104
 (eccettuati quelli di cinghiale e gli alimenti dietetici e per
 bambini)
 1602.4111/4990
-Preparati e conserve di animali della specie suina (eccettuati quelli di cinghiale)
+Preparati e conserve di animali della specie suina
+(eccettuati quelli di cinghiale)
 1602.5011/5099
 Preparati e conserve di animali della specie bovina
 1602.9011, 9019
@@ -1099,17 +1128,17 @@ animali menzionati nelle voci di tariffa 0102 e 0103
 (eccettuati quelli di cinghiale e gli alimenti dietetici e per
 bambini)
 
-23
-
-16
+25
 
 Aggiornato dal n. II dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4927).
 
+17
+
 916.341
 
-Bestiame da macello
-
 Voce di tariffa
+
+Agricoltura
 
 Designazione della merce
 
@@ -1138,10 +1167,4 @@ Insaccati di volatili
 Preparati a base di pollame e conserve
 (eccettuati alimenti dietetici e per bambini)
 
-17
-
-916.341
-
 18
-
-Agricoltura

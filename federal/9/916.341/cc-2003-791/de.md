@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Verordnung vom 26. November 2003 über den Schlachtvieh- und Fleischmarkt (Schlachtviehverordnung, SV)"
 short: "SV"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20060801-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.341
 
 (Schlachtviehverordnung, SV)
-vom 26. November 2003 (Stand am 27. Juni 2006)
+vom 26. November 2003 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absatz 2, 22 Absatz 4, 23 Absatz 1, 48 Absatz 2, 49,
@@ -793,6 +793,18 @@ und -saucen, Mehl, Pulver und dergleichen (ex 0210.1991, ex 0210.2010,
 ex 1602.3110, ex 1602.3210, ex 1602.3910, ex 1602.4191, ex 1602.4210,
 ex 1602.4910, ex 1602.5091, 1602.9011) der Zollkontingente Nr. 05 und 06 wird
 auf eine Regelung zur Verteilung verzichtet.19
+
+19
+
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
+
+11
+
+916.341
+
+Landwirtschaft
+
 2 Bei
 
 genusstauglichen Schlachtnebenprodukten für die Tiernahrungskonservenindustrie und für die Herstellung von Gelatine (ex 0206.3091, ex 0206.4191 und
@@ -800,18 +812,15 @@ ex 0206.4991) des T-K Nr. 5.7 wird auf eine Regelung zur Verteilung verzichtet.
 Die Einfuhren unterliegen den Reversbestimmungen von Artikel 18 des Zollgesetzes
 vom 1. Oktober 192520.
 
-19
-20
+5. Abschnitt:21
+Kontrolle von High Quality Beef bei der Einfuhr im Luftverkehr
+Art. 25a
 
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-SR 631.0
+High Quality Beef
 
-11
-
-916.341
-
-Landwirtschaft
+Der grenztierärztliche Dienst kontrolliert die Sendungen von High Quality Beef
+nach den Kriterien der Verpflichtung der Schweiz vom 12. April 197922 betreffend
+Marktzutritt für Rindfleisch nach den Anweisungen des Bundesamtes für Landwirtschaft.
 
 6. Kapitel: Übertragung von Aufgaben
 Art. 26
@@ -844,6 +853,27 @@ Leistungsvereinbarungen
 1 Das Bundesamt überträgt die Aufgaben mittels einer oder mehrerer Leistungsver-
 
 einbarungen. Umfang, Verfahren, Bedingungen und Vergütung der verlangten Leistungen sind im Vertrag geregelt.
+20
+
+21
+22
+
+12
+
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang
+Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816,
+1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891
+Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang
+Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005
+(SR 631.0).
+Eingefügt durch Anhang 3 Ziff. 3 der V vom 18. April 2007 über die Ein-, Durch- und
+Ausfuhr von Tieren und Tierprodukten, in Kraft seit 1. Juli 2007 (SR 916.443.10).
+SR 0.632.231.53
+
+Schlachtviehverordnung
+
+916.341
+
 2 Die Vertragsdauer beträgt maximal vier Jahre.
 3 Die
 
@@ -865,20 +895,9 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199821 über den Schlachtvieh- und Fleischmarkt
+Die Verordnung vom 7. Dezember 199823 über den Schlachtvieh- und Fleischmarkt
 wird aufgehoben.
-
-21
-
-12
-
-[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495]
-
-Schlachtviehverordnung
-
 Art. 30
-
-916.341
 
 Übergangsbestimmungen für Zollkontingente im Jahr 2004
 
@@ -904,7 +923,17 @@ im Jahr 2006 zu 66 Prozent.
 2 Die Zahlungsfristen richten sich nach Artikel 19. Bei der Beurteilung, ob Arti-
 
 kel 19 Absatz 1 oder 2 erfüllt ist, wird davon ausgegangen, dass in einer Einfuhrperiode der versteigerte Anteil immer vor dem nach Artikel 32 Absatz 5 ausgenützten Anteil eingeführt wird.
+
+23
+
+[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495]
+
+13
+
+916.341
 Art. 32
+
+Landwirtschaft
 
 Übergangsbestimmungen für die Zuteilung
 der Zollkontingentsanteile in den Jahren 2005 und 2006
@@ -941,12 +970,7 @@ Inlandleistung gemäss Artikel 33 zugeteilt.
 5 Zollkontingentanteilsinhaberinnen und -inhaber können die vom Bundesamt nach
 
 Artikel 16 festgelegten Einfuhrmengen gemäss der ihnen zugeteilten Zollkontingentsanteile ausnützen.
-13
-
-916.341
 Art. 33
-
-Landwirtschaft
 
 Übergangsbestimmungen für die Inlandleistung Geflügelfleisch
 in den Jahren 2005 und 2006
@@ -971,6 +995,12 @@ gemachten Inlandleistung zugeteilt.
 Schlachtbetriebe müssen auf Verlangen des Bundesamtes ihren Ausstoss
 anhand des Lebendgewichteingangs belegen.
 
+14
+
+Schlachtviehverordnung
+
+916.341
+
 6 Eine Ersatzabgabe kann je Kontingentsperiode bis maximal 1000 Kilogramm für
 im Inland nicht erhältliche Spezialitäten geleistet werden. Die Abgabe beträgt
 3.15 Franken pro Kilogramm netto und fällt in die allgemeine Bundeskasse.
@@ -985,7 +1015,7 @@ Art. 35
 Übergangsbestimmungen für Leistungsvereinbarungen
 
 Die Leistungsvereinbarung über die Erfassung der Gesuche um Zollkontingentsanteile und die Durchführung der entsprechenden Kontrollen der Fleisch- und Fleischwarenkategorien 5.71–5.76 und 6.41 wird bis zum 31. Dezember 2005 nach bisherigem Recht weitergeführt.
-Art. 35a22
+Art. 35a24
 
 Übergangsbestimmungen zur Änderung vom 9. Juni 2006
 
@@ -997,19 +1027,7 @@ Recht sowohl Koscher- wie auch Halalfleisch zugeteilt worden ist, bleiben bis zu
 2 Für Zollkontingentsanteile, die für die Kontingentsperiode 2006 zugeteilt werden,
 
 gelten die Zahlungsfristen von Artikel 19 Absätze 3 und 4 nach bisherigem Recht.
-
-22
-
-14
-
-Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-
-Schlachtviehverordnung
-
 Art. 36
-
-916.341
 
 Inkrafttreten
 
@@ -1019,13 +1037,18 @@ Kraft.
 2 Artikel 7 Absatz 2 tritt am 1. Juli 2004 in Kraft.
 3 Artikel 8, 9 und 17 Absatz 3 treten am 1. Januar 2007 in Kraft.
 
+24
+
+Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
+
 15
 
 916.341
 
 Landwirtschaft
 
-Anhang23
+Anhang25
 (Art. 1)
 Tarifnummer
 
@@ -1099,7 +1122,7 @@ Zubereitungen und Konserven von Schweinen
 1602.5011/5099
 Zubereitungen und Konserven von Tieren der Rindergattung
 
-23
+25
 
 16
 
