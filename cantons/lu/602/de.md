@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "602"
 title: "Verordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/52017/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/52018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9816"
 format: "pdf"
 ---
@@ -65,6 +65,7 @@ mit dem Voranschlag beziehungsweise der Rechnung der Gemeinde vorgelegt werden.
 2
 
 II. Finanzordnung
+
 1. Grundsätze
 
 §4
@@ -180,9 +181,11 @@ Das Verwaltungsvermögen ist innerhalb der Nutzungsdauer mit gleichmässigen lin
 planmässig auf Null abzuschreiben.
 1
 
-Grund und Boden sind nicht abzuschreiben. Sind Grund und Boden klar überbewertet, sind sie höchstens bis
-auf den Verkehrswert abzuschreiben.
 2
+
+Grund und Boden sind nicht abzuschreiben. Sind Grund und Boden klar überbewertet, sind sie höchstens bis
+
+auf den Verkehrswert abzuschreiben.
 
 Beim Verwaltungsvermögen können in der Finanzbuchhaltung zusätzliche Abschreibungen vorgenommen
 werden. Diese sind separat auszuweisen.
@@ -320,10 +323,12 @@ aufzuführen.
 Abgrenzungen
 
 Die Abgrenzungen sind in der Regel bereits in der Finanzbuchhaltung vorzunehmen:
-a. Zeitliche Abgrenzungen: Diese sind mit transitorischen Buchungen in der Finanzbuchhaltung beim
+a.
+
+Zeitliche Abgrenzungen: Diese sind mit transitorischen Buchungen in der Finanzbuchhaltung beim
+
 Jahresabschluss vorzunehmen. Die Abrechnungsperiode für den Jahresabschluss soll ein volles Jahr
 ausweisen.
-
 b. Sachliche Abgrenzungen: Beim Jahresabschluss sollen Kosten und Erlöse so bereinigt werden, dass
 keine sachfremden Posten in die Kore einfliessen. Alle Posten, die kostenrechnerisch zu berücksichtigen sind
 und in der Finanzbuchhaltung nicht erfasst werden, sind abzugrenzen.
@@ -394,10 +399,7 @@ a.
 flüssige Mittel und Guthaben in der Regel zum Nominalwert,
 
 b. festverzinsliche Wertpapiere, Aktien, Anteilscheine und Darlehen in der Regel zum Nominalwert,
-c.
-
-unüberbaute Liegenschaften zum Erwerbspreis inklusive Erschliessungskosten, jedoch höchstens zum
-
+c. unüberbaute Liegenschaften zum Erwerbspreis inklusive Erschliessungskosten, jedoch höchstens zum
 Verkehrswert,
 d. überbaute Liegenschaften zum Erwerbspreis, jedoch höchstens zum Verkehrswert,
 e.
@@ -430,7 +432,7 @@ werden, sind zum Buchwert in das Finanzvermögen umzuteilen.
 Finanzstatistik
 
 Die Gemeinden stellen sicher, dass die notwendigen finanzstatistischen Angaben, wie Artengliederung,
-funktionale Gliederung und Finanzkennzahlen, nach den Vorgaben des Amtes für Statistik aus der
+funktionale Gliederung und Finanzkennzahlen, nach den Vorgaben der Dienststelle Statistik 2a aus der
 Finanzbuchhaltung und der Kore erstellt werden können.
 § 28
 
@@ -519,6 +521,7 @@ linear und innerhalb der verbleibenden Nutzungsdauer planmässig auf Null abgesc
 b. Alle Objekte inklusive Grund und Boden, deren Nutzungsdauer noch nicht abgelaufen ist, müssen in die
 Anlagebuchhaltung aufgenommen werden. Sie sind in der Kostenrechnung entsprechend der verbleibenden
 Nutzungsdauer kalkulatorisch abzuschreiben und kalkulatorisch zu verzinsen. Grund und Boden sind nicht
+
 abzuschreiben, jedoch zu verzinsen.
 
 Die bisherigen Ausnahmebewilligungen nach § 68 Absatz 5 des Gemeindegesetzes in der Fassung vom 9.
@@ -541,5 +544,8 @@ Der Staatsschreiber: Viktor Baumeler
 * G 2004 473
 1 SRL Nr. 150
 2 SRL Nr. 150. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch
+«Dienststelle Statistik» ersetzt.
 3 G 1989 241 (SRL Nr. 602)
 4 G XVI 273 (SRL Nr. 150)
