@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "216.330"
 title: "Tariffa per la tenuta a giorno della misurazione ufficiale nel Cantone Ticino"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121811/it"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/121822/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22003"
 format: "pdf"
 ---
@@ -161,7 +161,6 @@ PC o PS)
 determinazione quota con
 livello
 
-Standard tecnico della misurazione
 Unità
 
 E1
@@ -170,32 +169,30 @@ INC
 INC
 INC
 
-*
-*
-
 G
 
+*
+*
+
+Standard tecnico della misurazione
 SG
-
 NP
-
 CN
-
 MU93
 
 388.-128.-164.--
 
 388.-128.-164.--
 
+196.--
+
+196.--
+
 406.-140.-184.--
 
 440.-178.-221.--
 
 440.-178.-221.--
-
-196.--
-
-196.--
 
 208.-207.-Da concordare
 33.-33.--
@@ -460,6 +457,68 @@ MU93
 
 20.--
 
+2.1.9. PFP in vigore (ripr):
+determinazione quota con
+tacheometro
+
+PFP
+
+2.1.10. PFP nuovo: ricognizione,
+stazionamento e misure
+2.1.11. PFP nuovo: stazionamento
+su PFP di raccordo e misure
+2.1.12. PFP nuovo: misure di
+assicurazione eccentrica
+2.2. Punti di confine (PC)
+2.2.1. PC in vigore: ricerca
+semplice
+2.2.2. PC in vigore: ricerca con
+mezzi ausiliari
+2.2.3. PC in vigore scomparso:
+ripristino
+2.2.4. PC in vigore trovato:
+controllo
+2.2.5. PC nuovo: tracciamento
+diretto
+2.2.6. PC nuovo: tracciamento
+legato a condizioni
+2.2.7. PC nuovo: tracciamento
+con elementi precalcolati
+2.2.8. PC nuovo: determinazione
+confine all’interno di
+fabbricati
+2.2.9. PC nuovo: rilievo PC e PCA
+(PC ausiliari)
+2.3. Punti di situazione
+2.3.1. PS nuovo: rilievo semplice
+o misure lineari
+2.3.1.1
+PS: 01 – 05 (per i primi
+PS, fino a 5)
+2.3.1.2
+PS: 06 – 10 (per ulteriori
+PS, fino a 10)
+2.3.1.3
+PS: 11 – .. (per ulteriori
+PS)
+2.3.2 PS nuovo: doppio rilievo
+TERMINAZIONE PFP e PC
+3.1. Standard
+3.1.1. Posa cippo o termine (PFP o
+PC)
+3.1.2. Raddrizzamento e
+consolidamento cippo o
+termine esist.
+3.1.3. Innalzamento cippo o
+termine esistente
+3.1.4. Abbassamento cippo o
+termine esistente
+3.1.5. Incisione di un punto e
+pittura (punto scolpito)
+3.1.6. Posa bollone con bussola
+
+PFP
+
 *
 
 143.--
@@ -620,68 +679,6 @@ PC/PCA
 
 8.--
 
-2.1.9. PFP in vigore (ripr):
-determinazione quota con
-tacheometro
-
-PFP
-
-2.1.10. PFP nuovo: ricognizione,
-stazionamento e misure
-2.1.11. PFP nuovo: stazionamento
-su PFP di raccordo e misure
-2.1.12. PFP nuovo: misure di
-assicurazione eccentrica
-2.2. Punti di confine (PC)
-2.2.1. PC in vigore: ricerca
-semplice
-2.2.2. PC in vigore: ricerca con
-mezzi ausiliari
-2.2.3. PC in vigore scomparso:
-ripristino
-2.2.4. PC in vigore trovato:
-controllo
-2.2.5. PC nuovo: tracciamento
-diretto
-2.2.6. PC nuovo: tracciamento
-legato a condizioni
-2.2.7. PC nuovo: tracciamento
-con elementi precalcolati
-2.2.8. PC nuovo: determinazione
-confine all’interno di
-fabbricati
-2.2.9. PC nuovo: rilievo PC e PCA
-(PC ausiliari)
-2.3. Punti di situazione
-2.3.1. PS nuovo: rilievo semplice
-o misure lineari
-2.3.1.1
-PS: 01 – 05 (per i primi
-PS, fino a 5)
-2.3.1.2
-PS: 06 – 10 (per ulteriori
-PS, fino a 10)
-2.3.1.3
-PS: 11 – .. (per ulteriori
-PS)
-2.3.2 PS nuovo: doppio rilievo
-TERMINAZIONE PFP e PC
-3.1. Standard
-3.1.1. Posa cippo o termine (PFP o
-PC)
-3.1.2. Raddrizzamento e
-consolidamento cippo o
-termine esist.
-3.1.3. Innalzamento cippo o
-termine esistente
-3.1.4. Abbassamento cippo o
-termine esistente
-3.1.5. Incisione di un punto e
-pittura (punto scolpito)
-3.1.6. Posa bollone con bussola
-
-PFP
-
 PC
 
 PS
@@ -819,6 +816,8 @@ cemento (30/30/30 cm)
 (lunghezza ali 4 cm)
 3.1.13. Incisione croce grande
 (lunghezza ali 8 cm)
+3.1.14. Restauro e colorazione
+croce esistente
 
 Standard tecnico della misurazione
 Unità
@@ -908,11 +907,6 @@ PZ
 
 46.--
 
-3.1.14. Restauro e colorazione
-croce esistente
-3.1.15. Posa termine artificiale
-(lunghezza minima 60 cm)
-
 PZ
 
 19.--
@@ -925,9 +919,25 @@ PZ
 
 19.--
 
+3.1.15. Posa termine artificiale
+(lunghezza minima 60 cm)
 3.1.15.1.
 Tramite
 conficcamento
+
+PZ
+PZ
+
+19.--
+
+19.--
+
+19.--
+
+19.--
+
+19.--
+
 3.1.15.2.
 Tramite battitura
 3.1.15.3.
@@ -977,18 +987,6 @@ stradale o bordura in pietra
 rimozione cippo o termine
 
 PZ
-
-19.--
-
-19.--
-
-19.--
-
-19.--
-
-19.--
-
-PZ
 PZ
 
 30.-37.--
@@ -1180,8 +1178,6 @@ PZ
 19.--
 
 19.--
-
-PZ
 
 Descrizione
 Posizione
@@ -1226,6 +1222,9 @@ LAVORI D’UFFICIO
 PFP in vigore: calcolo
 orientamento stazione
 ("abriss")
+4.1.2.
+PFP in vigore: calcolo
+nuova quota
 
 Standard tecnico della misurazione
 Unità
@@ -1367,29 +1366,28 @@ PZ
 
 18.--
 
+27.--
+
+27.--
+
+18.--
+
+18.--
+
+18.--
+
+PFP
 PFP
 
 *
 
-4.1.2.
-
-PFP in vigore: calcolo
-nuova quota
 4.1.3.
+
 PFP in vigore: aggiornamento elenchi /
 piani
-
-PFP
-
-27.--
-
-27.--
-
-18.--
-
-18.--
-
-18.--
+- Aggiornamento altri
+piani (esigenza
+cantonale)
 
 PFP
 
@@ -1403,10 +1401,18 @@ PFP
 
 22.--
 
-- Aggiornamento altri
-piani (esigenza
-cantonale)
-4.1.4.
+PFP
+
+6.--
+
+6.--
+
+6.--
+
+6.--
+
+6.--
+
 PFP in vigore:
 aggiornamento protocollo di
 assic.ne
@@ -1435,18 +1441,6 @@ cantonale)
 
 PFP
 
-6.--
-
-6.--
-
-6.--
-
-6.--
-
-6.--
-
-PFP
-
 9.--
 
 9.--
@@ -1456,6 +1450,8 @@ PFP
 9.--
 
 9.--
+
+4.1.4.
 
 PFP
 
@@ -1607,6 +1603,12 @@ mutazione e
 aggiornamento piani
 4.2.13.1 PC: 01 – 05 (per i primi
 PC, fino a 5)
+4.2.13.2 PC: 06 – 10 (per ulteriori
+PC, fino a 10)
+4.2.13.3 PC: 11 – 20 (per ulteriori
+PC, fino a 20)
+4.2.13.4 PC: 21 – … (per ulteriori
+PC)
 
 Standard tecnico della misurazione
 Unità
@@ -1807,13 +1809,6 @@ PC
 
 36.--
 
-4.2.13.2 PC: 06 – 10 (per ulteriori
-PC, fino a 10)
-4.2.13.3 PC: 11 – 20 (per ulteriori
-PC, fino a 20)
-4.2.13.4 PC: 21 – … (per ulteriori
-PC)
-
 PC
 
 TI
@@ -1864,36 +1859,37 @@ cancellazione coordinate
 4.2.15. PC eliminato: piano
 mutazione e aggiornamento
 piani
+
+PC
+
+11.--
+
+11.--
+
+11.--
+
+11.--
+
+11.--
+
+PC
+
+–
+
+–
+
+11.--
+
+3.--
+
+3.--
+
 4.2.15.1 PC: 01 – 05 (per i primi
 PC, fino a 5)
 4.2.15.2 PC: 06 – 10 (per ulteriori
 PC, fino a 10)
 4.2.15.3 PC: 11 – 20 (per ulteriori
 PC, fino a 20)
-
-PC
-
-11.--
-
-11.--
-
-11.--
-
-11.--
-
-11.--
-
-PC
-
-–
-
-–
-
-11.--
-
-3.--
-
-3.--
 
 PC
 
@@ -2048,6 +2044,15 @@ e catastrino federale
 (originale e copia)
 4.4.4.1 Fondo: 01 (per primo
 fondo)
+4.4.4.2 Fondo: 02-05 (per
+ulteriori fondi, fino a 5)
+4.4.4.3 Fondo: 06-… (per ulteriori
+fondi)
+4.4.5
+Trapasso di proprietà:
+aggiornamento catastrino
+fiscale (originale)
+Descrizione
 
 Standard tecnico della misurazione
 
@@ -2274,15 +2279,6 @@ TI
 
 10.--
 
-4.4.4.2 Fondo: 02-05 (per
-ulteriori fondi, fino a 5)
-4.4.4.3 Fondo: 06-… (per ulteriori
-fondi)
-4.4.5
-Trapasso di proprietà:
-aggiornamento catastrino
-fiscale (originale)
-
 FONDO
 
 TI
@@ -2310,6 +2306,8 @@ TI
 4.--
 
 4.--
+
+Standard tecnico della misurazione
 
 Unità
 
@@ -2458,7 +2456,6 @@ copia
 5.1.5.3.
 2A4: prima copia
 
-Descrizione
 Posizione
 
 5.
@@ -2472,8 +2469,6 @@ ulteriore copia
 5.1.5.6.
 3A4: ogni
 ulteriore copia
-
-Standard tecnico della misurazione
 
 KM
 
@@ -2670,6 +2665,48 @@ ORA
 TI
 TI
 
+PIANO
+
+TI
+
+100.--
+
+100.--
+
+100.--
+
+100.--
+
+100.--
+
+PART
+
+TI
+
+27.--
+
+27.--
+
+27.--
+
+27.--
+
+27.--
+
+PC
+
+TI
+
+7.50
+
+7.50
+
+7.50
+
+7.50
+
+7.50
+
 Descrizione
 Posizione
 5.1.5.7.
@@ -2696,6 +2733,21 @@ Oltre 6 mappali
 5.1.6.3.
 Modifiche e
 correzioni
+5.1.7.
+Allestimento piano di
+mutazione singola dopo
+mutazione generale (es.
+espropriazioni strade)
+5.1.7.1.
+
+Per piano di
+mutazione
+5.1.7.2.
+Per ogni
+particella interessata
+5.1.7.3.
+Per ogni nuovo
+punto di confine
 
 1.65
 3.30
@@ -2743,23 +2795,6 @@ Standard tecnico della misurazione
 A Regia (massimo categoria F)
 A Regia (massimo categoria F)
 
-5.1.7.
-
-Allestimento piano di
-mutazione singola dopo
-mutazione generale (es.
-espropriazioni strade)
-
-5.1.7.1.
-
-Per piano di
-mutazione
-5.1.7.2.
-Per ogni
-particella interessata
-5.1.7.3.
-Per ogni nuovo
-punto di confine
 5.1.7.4.
 
 Per piano di
@@ -2805,48 +2840,6 @@ primo PCR)
 5.2.3.2.
 PCR: 02-... (per
 ulteriori PCR)
-
-PIANO
-
-TI
-
-100.--
-
-100.--
-
-100.--
-
-100.--
-
-100.--
-
-PART
-
-TI
-
-27.--
-
-27.--
-
-27.--
-
-27.--
-
-27.--
-
-PC
-
-TI
-
-7.50
-
-7.50
-
-7.50
-
-7.50
-
-7.50
 
 A4
 
@@ -2987,6 +2980,16 @@ TI
 
 21.--
 
+Unità
+
+E1
+
+PCR
+
+TI
+
+PCR
+
 Vedi posizione 5.1.3 e 5.1.5
 Vedi posizione 5.1.4
 
@@ -3021,16 +3024,6 @@ Planimetrie
 ufficiali su carta
 
 Standard tecnico della misurazione
-Unità
-
-E1
-
-PCR
-
-TI
-
-PCR
-
 G
 
 SG
@@ -3165,6 +3158,55 @@ TI
 
 4.40
 
+A4
+
+TI
+
+-
+
+-
+
+-
+
+-
+
+-
+
+A3
+A3
+
+TI
+TI
+
+24.10
+6.15
+
+24.10
+6.15
+
+24.10
+6.15
+
+24.10
+6.15
+
+24.10
+6.15
+
+A3
+
+TI
+
+4.40
+
+4.40
+
+4.40
+
+4.40
+
+4.40
+
 5.2.4.
 
 5.3.1.1.1.
@@ -3180,7 +3222,6 @@ ulteriore
 § Supplemento
 per
 coordinate
-
 § Supplemento
 per
 piegatura in
@@ -3194,55 +3235,6 @@ ulteriore
 per
 coordinate
 
-A4
-
-TI
-
--
-
--
-
--
-
--
-
--
-
-A3
-A3
-
-TI
-TI
-
-24.10
-6.15
-
-24.10
-6.15
-
-24.10
-6.15
-
-24.10
-6.15
-
-24.10
-6.15
-
-A3
-
-TI
-
-4.40
-
-4.40
-
-4.40
-
-4.40
-
-4.40
-
 § Supplemento
 per
 piegatura in
@@ -3253,6 +3245,42 @@ Piano intero
 § Ogni copia
 ulteriore
 stesso piano
+
+A3
+
+TI
+
+0.45
+
+0.45
+
+0.45
+
+0.45
+
+0.45
+
+PIANO
+PIANO
+
+TI
+TI
+
+31.15
+14.05
+
+31.15
+14.05
+
+31.15
+14.05
+
+31.15
+14.05
+
+31.15
+14.05
+
 § Supplemento
 per
 piegatura in
@@ -3265,41 +3293,7 @@ di un Comune
 piano
 § Copia piani
 successivi
-
-A3
-
-TI
-
-0.45
-
-0.45
-
-0.45
-
-0.45
-
-0.45
-
-PIANO
-PIANO
-
-TI
-TI
-
-31.15
-14.05
-
-31.15
-14.05
-
-31.15
-14.05
-
-31.15
-14.05
-
-31.15
-14.05
+Descrizione
 
 PIANO
 
@@ -3346,10 +3340,14 @@ TI
 14.05
 
 14.05
+
+Posizione
 
 Unità
 
 E1
+
+G
 
 ORA
 
@@ -3375,8 +3373,6 @@ TI
 
 A3
 
-Descrizione
-Posizione
 § Eventuale
 analisi
 mutazioni in
@@ -3423,10 +3419,25 @@ stato piani al
 momento
 della
 comanda
+5.3.2.
+Prodotti grafici standard a
+partire dal catalogo dei
+dati di base (dati
+numerici)
+5.3.2.1.
+Planimetrie
+ufficiali su carta
+(incluso dati
+di base)
+5.3.2.1.1.
+Prezzo
+iniziale
+5.3.2.1.2.
+Formato A4
+– prima
+copia
 
 Standard tecnico della misurazione
-G
-
 SG
 
 NP
@@ -3531,50 +3542,6 @@ ORA
 
 TI
 
-A regia
-
-PIANO
-
-A regia
-
-5.3.2.
-
-Prodotti grafici standard a
-partire dal catalogo dei
-dati di base (dati
-numerici)
-5.3.2.1.
-Planimetrie
-ufficiali su carta
-(incluso dati
-di base)
-5.3.2.1.1.
-Prezzo
-iniziale
-5.3.2.1.2.
-Formato A4
-– prima
-copia
-– ogni
-copia ulteriore
-Formato A3
-– prima
-copia
-– ogni
-copia ulteriore
-5.3.2.1.4.
-Formato
-piano intero
-5.3.2.1.5.
-Serie
-completa piani
-di un Comune
-5.3.2.2.
-Planimetrie
-ufficiali su film
-(incluso dati
-di base)
-
 INC
 
 TI
@@ -3603,6 +3570,29 @@ TI
 
 76.65
 
+A regia
+
+PIANO
+
+A regia
+
+– ogni
+copia ulteriore
+5.3.2.1.3.
+Formato A3
+– prima
+copia
+– ogni
+copia ulteriore
+5.3.2.1.4.
+Formato
+piano intero
+5.3.2.1.5.
+Serie
+completa piani
+di un Comune
+5.3.2.2.
+
 A4
 
 TI
@@ -3659,12 +3649,14 @@ TI
 
 119.--
 
-5.3.2.1.3.
-
 TI
 
 Secondo prestazioni effettive
 
+Planimetrie
+ufficiali su film
+(incluso dati
+di base)
 Descrizione
 
 Standard tecnico della misurazione
@@ -3783,6 +3775,22 @@ censuario
 5.3.4.1.1.
 Prezzo
 iniziale
+5.3.4.1.2.
+Supplemento
+per estratto
+5.3.4.1.3.
+Supplemento
+per fondo o
+subalterno
+5.3.4.2.
+Aggiornamento
+estratto censuario
+5.3.4.2.1.
+Prezzo
+iniziale
+5.3.4.2.2.
+Supplemento
+per estratto
 
 Secondo costi effettivi
 
@@ -3893,8 +3901,6 @@ TI
 
 25.--
 
-5.3.4.1.2.
-
 EC
 
 TI
@@ -3949,55 +3955,13 @@ TI
 
 5.--
 
-F/S
+5.-
 
-TI
-
-0.50
-
-0.50
-
-0.50
-
-0.50
-
-0.50
-
-INC.
-A4/A3
-
-TI
-TI
-
-25.-1.--
-
-25.-1.--
-
-25.-1.--
-
-25.-1.--
-
-25.-1.--
-
-Supplemento
-per estratto
-5.3.4.1.3.
-Supplemento
-per fondo o
-subalterno
-5.3.4.2.
-Aggiornamento
-estratto censuario
-5.3.4.2.1.
-Prezzo
-iniziale
-5.3.4.2.2.
-Supplemento
-per estratto
 5.3.4.2.3.
 Supplemento
 per fondo o
 subalterno
+5.3.5.
 Liste e documenti tecnici
 (catasto geometrico)
 5.3.5.1.
@@ -4007,17 +3971,66 @@ Supplemento,
 per fotocopia formato
 A4/A3
 
-5.-
+F/S
 
-5.3.5.
+TI
+
+0.50
+
+0.50
+
+0.50
+
+0.50
+
+0.50
+
+INC.
+A4/A3
+
+TI
+TI
+
+25.-1.--
+
+25.-1.--
+
+25.-1.--
+
+25.-1.--
+
+25.-1.--
+
+Unità
+
+E1
+
+G
+
+SG
+
+NP
+
+CN
+
+MU93
+
+1.50
+
+1.50
+
+1.50
+
+1.50
+
+1.50
 
 Descrizione
 Posizione
 
 Standard tecnico della misurazione
-Unità
 
-E1
+5.3.5.3.
 
 Supplementi per
 estrazione dalla banca
@@ -4101,53 +4114,72 @@ SEZ
 o Sezione:01–10
 (per prime
 10 unità)
+5.4.1.3.2.
+Per Comune
+COM/
+TI
+SEZ
+o Sezione:11–
+20
+(ulteriori,
+fino a 20)
+5.4.1.3.3.
+Per Comune
+COM/
+TI
+SEZ
+o Sezione:21– …
+(ulteriori)
+5.4.2.
+Dati non informatizzati
+COM
+TI
+5.5. Conservazione
+5.5.1.
+Indennità per il mobilio e
+l’affitto dei locali
+5.5.1.1. Prezzo base per
+Comune o Sezione
+5.5.1.2. Supplemento per n°
+piani
+Descrizione
+Posizione
+5.6. Rilascio informazioni in
+relazione alla MU
 
-G
+COM/
+SEZ
+PIANO
 
-SG
+TI
 
-NP
+Unità
 
-CN
-
-MU93
-
-1.50
-
-1.50
-
-1.50
-
-1.50
-
-1.50
-
-5.3.5.3.
-
-A regia
-
-25.-1.--
-
-25.-1.--
-
-25.-1.--
-
-25.-1.--
-
-25.-1.--
-
-1.50
-
-1.50
-
-1.50
-
-1.50
-
-1.50
+E1
 
 A regia
 
+25.-1.--
+
+25.-1.--
+
+25.-1.--
+
+25.-1.--
+
+25.-1.--
+
+1.50
+
+1.50
+
+1.50
+
+1.50
+
+1.50
+
+A regia
 13.--
 
 13.--
@@ -4214,35 +4246,6 @@ A regia
 
 1315.--
 
-5.4.1.3.2.
-
-5.4.2.
-
-Per Comune
-o Sezione:11–
-20
-(ulteriori,
-fino a 20)
-5.4.1.3.3.
-Per Comune
-o Sezione:21– …
-(ulteriori)
-Dati non informatizzati
-
-5.5. Conservazione
-5.5.1.
-Indennità per il mobilio e
-l’affitto dei locali
-5.5.1.1. Prezzo base per
-Comune o Sezione
-5.5.1.2. Supplemento per n°
-piani
-
-COM/
-SEZ
-
-TI
-
 *
 
 -
@@ -4254,11 +4257,6 @@ TI
 877.--
 
 877.--
-
-COM/
-SEZ
-
-TI
 
 *
 
@@ -4272,10 +4270,6 @@ TI
 
 438.--
 
-COM
-
-TI
-
 -
 
 -
@@ -4285,12 +4279,6 @@ TI
 -
 
 -
-
-COM/
-SEZ
-PIANO
-
-TI
 
 200.--
 
@@ -4311,13 +4299,6 @@ TI
 10.--
 
 10.--
-
-Unità
-
-E1
-
-Descrizione
-Posizione
 
 Standard tecnico della misurazione
 G
@@ -4330,6 +4311,92 @@ CN
 
 MU93
 
+5.6.1.
+
+Indennità per rilascio
+CIFRA AFFARI
+d’informazioni legate alla
+MU e corrispondenza
+con
+autorità non connesse con
+mandati
+5.7. Estratti per il Registro
+fondiario
+5.7.1.
+Invio elettronico dati
+catasto amministrativo
+tramite strutture IMURFTI
+(caricamento iniziale
+Comune / Sezione / Lotto)
+5.7.1.1. per Comune / Sezione
+C/S/L
+/ Lotto
+5.7.1.2. Per fondo inviato
+5.7.2.
+Invio elettronico dati
+catasto amministrativo
+tramite strutture SIFTI
+(mutazioni)
+5.7.2.1.
+Mutazioni di
+confine
+5.7.2.1.1.
+Fino a 3
+particelle
+coinvolte
+5.7.2.1.2.
+Per ogni
+ulteriore
+particella
+5.7.2.2.
+Mutazioni
+copertura suolo
+5.7.2.2.1.
+Per prima
+particella
+(incluso
+1° edificio)
+5.7.2.2.2.
+
+Per ogni
+edificio
+supplementare
+in
+medesima
+particella
+5.7.2.2.3.
+Per ogni
+ulteriore
+particella
+(incluso 1°
+edificio)
+5.7.3.
+Fornitura copie piani per
+RF su carta
+5.7.4.
+Fornitura fotocopie
+sommarione / descrizione
+fondo
+5.8. Estratti per tenuta banca dati
+cantonale SIT-TI
+5.8.1.
+Invio automatico dati
+mutazione a CSI
+5.8.1.1.
+Tramite strutture
+IMURFTI
+5.8.1.2.
+Tramite strutture
+Interlis
+5.9. Estratti per Ufficio cantonale
+di stima
+5.9.1.
+Estrazione e fornitura su
+supporto informatico dati
+completi catasto
+amministrativo (materiale
+incluso)
+
 3%
 
 3%
@@ -4352,6 +4419,8 @@ TI
 
 438.60
 
+FONDO
+
 TI
 
 –
@@ -4363,6 +4432,8 @@ TI
 0.35
 
 0.35
+
+MUT
 
 TI
 
@@ -4376,6 +4447,8 @@ TI
 
 15.80
 
+PART
+
 TI
 
 –
@@ -4387,6 +4460,8 @@ TI
 5.--
 
 5.--
+
+PART
 
 TI
 
@@ -4452,121 +4527,16 @@ TI
 
 Vedi tariffa speciale
 
-5.6. Rilascio informazioni in
-relazione alla MU
-5.6.1.
-Indennità per rilascio
-CIFRA AFFARI
-d’informazioni legate alla
-MU e corrispondenza
-con
-autorità non connesse con
-mandati
-5.7. Estratti per il Registro
-fondiario
-5.7.1.
-Invio elettronico dati
-catasto amministrativo
-tramite strutture IMURFTI
-(caricamento iniziale
-Comune / Sezione / Lotto)
-5.7.1.1. per Comune / Sezione
-C/S/L
-/ Lotto
-5.7.1.2. Per fondo inviato
-FONDO
-5.7.2.
-Invio elettronico dati
-catasto amministrativo
-tramite strutture SIFTI
-(mutazioni)
-5.7.2.1.
-Mutazioni di
-confine
-5.7.2.1.1.
-Fino a 3
-MUT
-particelle
-coinvolte
-5.7.2.1.2.
-Per ogni
-PART
-ulteriore
-particella
-5.7.2.2.
-Mutazioni
-copertura suolo
-5.7.2.2.1.
-Per prima
-PART
-particella
-(incluso
-1° edificio)
-5.7.2.2.2.
-
-Per ogni
-edificio
-supplementare
-in
-medesima
-particella
-5.7.2.2.3.
-Per ogni
-ulteriore
-particella
-(incluso 1°
-edificio)
-5.7.3.
-Fornitura copie piani per
-RF su carta
-5.7.4.
-Fornitura fotocopie
-sommarione / descrizione
-fondo
-5.8. Estratti per tenuta banca dati
-cantonale SIT-TI
-5.8.1.
-Invio automatico dati
-mutazione a CSI
-5.8.1.1.
-Tramite strutture
-IMURFTI
-
-5.8.1.2.
-
-Tramite strutture
-Interlis
-5.9. Estratti per Ufficio cantonale
-di stima
-5.9.1.
-Estrazione e fornitura su
-supporto informatico dati
-completi catasto
-amministrativo (materiale
-incluso)
-
 TI
-
-PART
 
 Vedi tariffa speciale
 
+PART
+
 TI
 
 0.55
 
-Descrizione
-Posizione
-
-0.55
-
-0.55
-
-0.55
-
-0.55
-
-Standard tecnico della misurazione
 Unità
 
 E1
@@ -4581,8 +4551,11 @@ CN
 
 MU93
 
-600.–
-11.--
+INC
+FONDO
+
+TI
+TI
 
 600.–
 11.--
@@ -4596,6 +4569,11 @@ MU93
 600.–
 11.--
 
+600.–
+11.--
+
+Descrizione
+Posizione
 5.10. Rifacimento e ristampa
 registri
 5.10.1. Rifacimento registri
@@ -4605,45 +4583,128 @@ fiscale) su supporto
 informatico
 5.10.1.1.
 Prezzo iniziale
-INC
-TI
 5.10.1.2.
 Prestazioni
-FONDO
-TI
 tecniche (stampa
 esclusa)
+
+0.55
+
+0.55
+
+0.55
+
+0.55
+
+Standard tecnico della misurazione
+
+*
+*
+
 5.10.1.3.
 Epurazione
-ORA
-TI
 eventuali discordanze
 con UR
 5.10.2. Stampa registri su schede
 ufficiali (materiale incluso)
 5.10.2.1.
 Sommarione
-FONDO
-TI
 (originale + copia)
 5.10.2.2.
 Catastrino
-FONDO
-TI
 federale (originale +
 copia)
 5.10.2.3.
 Catastrino
-FONDO
-TI
 fiscale completo
 (originale)
 5.10.2.4.
 Catastrino
-COM
-TI
 fiscale riassuntivo
 (originale)
+
+ORA
+
+TI
+
+FONDO
+
+TI
+
+*
+
+0.50
+
+0.50
+
+0.50
+
+0.50
+
+0.50
+
+FONDO
+
+TI
+
+*
+
+0.10
+
+0.10
+
+0.10
+
+0.10
+
+0.10
+
+FONDO
+
+TI
+
+*
+
+0.40
+
+0.40
+
+0.40
+
+0.40
+
+0.40
+
+COM
+
+TI
+
+*
+
+200.--
+
+200.--
+
+200.--
+
+200.--
+
+200.--
+
+500.--
+
+500.--
+
+500.--
+
+500.--
+
+500.-
+
+1.-
+
+1.-
+
 5.10.3. Consegna prodotti al
 COM
 TI
@@ -4711,72 +4772,7 @@ ORA
 5.12.5. Categoria E
 ORA
 
-*
-*
-
 A regia
-
-*
-
-0.50
-
-0.50
-
-0.50
-
-0.50
-
-0.50
-
-*
-
-0.10
-
-0.10
-
-0.10
-
-0.10
-
-0.10
-
-*
-
-0.40
-
-0.40
-
-0.40
-
-0.40
-
-0.40
-
-*
-
-200.--
-
-200.--
-
-200.--
-
-200.--
-
-200.--
-
-500.--
-
-500.--
-
-500.--
-
-500.--
-
-500.-
-
-1.-
-
-1.-
 
 A regia
 *
@@ -4807,10 +4803,6 @@ Vedi posizione 5.10
 
 33.--
 
-33.--
-
-vedi posizione 5.10.2
-
 1.-
 
 1.-
@@ -4829,13 +4821,6 @@ Formazione e prezzi: vedi tariffa speciale
 Formazione e prezzi: vedi tariffa speciale
 Formazione e prezzi: vedi tariffa speciale
 Formazione e prezzi: vedi tariffa speciale
-
-Descrizione
-
-5.12.6.
-
-1.-
-
 Standard tecnico della misurazione
 
 Posizione
@@ -4843,10 +4828,16 @@ Posizione
 Unità
 
 Categoria F
+Categoria G
 
+ORA
 ORA
 
 E1
+
+5.13. Diversi
+5.13.1. Prestazioni non coperte
+dalle precedenti posizioni
 
 G
 
@@ -4859,17 +4850,6 @@ CN
 MU93
 
 Formazione e prezzi: vedi tariffa speciale
-
-5.12.7.
-
-Categoria G
-
-ORA
-
-5.13. Diversi
-5.13.1. Prestazioni non coperte
-dalle precedenti posizioni
-
 Formazione e prezzi: vedi tariffa speciale
 A regia / Secondo eventuali tariffe speciali / In base a
 prezzi concordati preventivamente
@@ -4887,11 +4867,23 @@ TO33.01-TI e quelli calcolati con la tariﬀa a regia secondo le direttive emana
 bonifiche e catasto.
 VI. Disposizioni finali
 1.
+
+33.--
+
+vedi posizione 5.10.2
+
+Descrizione
+5.12.6.
+5.12.7.
+
+1.-
+
+La presente Tariffa annulla e sostituisce:
+
 2.
 3.
 4.
 
-La presente Tariffa annulla e sostituisce:
 La Tariﬀa per le operazioni geometriche di tenuta a giorno delle misurazioni catastali nel
 Cantone Ticino del 28 novembre 1973,
 La Tariﬀa per le operazioni geometriche di tenuta a giorno delle misurazioni
