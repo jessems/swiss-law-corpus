@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20070101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le tarif des douanes
 632.10
 
 (LTaD)
-du 9 octobre 1986 (Etat le 10 octobre 2006)
+du 9 octobre 1986 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 28 et 29 de la constitution1,
@@ -424,13 +424,13 @@ Conformément à l’art. 5 al. 1 de la loi du 18 juin 2004 sur les publications
 ch. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 et 2 5366 art. 1, , 1996 3310 art. 1,
 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514
 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 al. 2, 2002 3643, 2003 529
-art. 1, 2005 503 art. 1 et 2 5447 art. 1, 2006 867 2995 art. 1 à 3; RS 641.51 annexe ch. 1,
-641.61 annexe 2 ch. 3).
-Le texte de ces modifications peut être consulté auprès de la Direction générale
-des douanes, 3003 Berne. En outre, ces modifications sont reprises dans le tarif général
-qui est disponible sous le lien Internet http://www.ezv.admin.ch.
-Les modifications seront également insérées dans le tarif des douanes, édité en vertu de
-l’art. 15 al. 2 du présent texte qui peut être consulté à l’adresse Internet: www.tares.ch.
+art. 1, 2005 503 art. 1 et 2 5447 art. 1, 2006 867 2995 art. 1 à 3, 2007 2885 art. 1 2887
+art. 1; RS 641.51 annexe ch. 1, 641.61 annexe 2 ch. 3).
+L'ordonnance contenant le texte de ces modifications peut être consulté auprès de la
+Direction générale des douanes, 3003 Berne. En outre, les modifications sont reprises
+dans le tarif général qui est publié sur Internet à l'adresse http://www.ezv.admin.ch.
+Elles seront également insérées dans le tarif des douanes, édité en vertu de l’art. 15 al. 2
+du présent texte qui peut être consulté à l’adresse Internet: www.tares.ch.
 
 7
 
