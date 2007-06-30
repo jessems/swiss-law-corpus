@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "658.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die direkte Bundessteuer"
 lang: "fr"
-version: "1997-09-24"
-source: "https://www.lexfind.ch/tolv/98133/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/98136/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19241"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ format: "pdf"
 Loi d'application
 de la loi fédérale sur l'impôt fédéral direct
 du 24 septembre 1997
-
 Le Grand Conseil du canton du Valais
-vu les articles 31, alinéa 3 et 42, alinéa 2 de la Constitution cantonale du
-8 mars 1907;
+vu les articles 31, alinéa 3 et 42, alinéa 2 de la Constitution cantonale du 8
+mars 1907;
 vu la loi fédérale sur l'impôt fédéral direct du 14 décembre 1990 (LIFD);
 sur la proposition du Conseil d'Etat,
 ordonne:
-Article premier Champ d'application
+Article premier
+Champ d'application
 La présente loi d'application règle l'exécution sur le plan cantonal de la
 législation fédérale en matière d'impôt fédéral direct.
 Art. 2
@@ -52,14 +52,14 @@ LIFD);
 exerce le droit de recours de l'administration cantonale de l'impôt fédéral
 direct, (art. 141 et 146 LIFD) et représente le canton en procédure de recours
 et en procédure pénale;
-indique par voie officielle les termes généraux d'échéance et de paiement
-(art. 163, al. 3 LIFD);
-
-658.1
--2statue sur les demandes en remise d'impôt dans la mesure où elles relèvent de
+indique par voie officielle les termes généraux d'échéance et de paiement (art.
+163, al. 3 LIFD);
+statue sur les demandes en remise d'impôt dans la mesure où elles relèvent de
 la compétence du canton (art. 167, al. 3 LIFD);
 peut exiger des sûretés (art. 169 et 173 LIFD);
-donne au registre du commerce l'autorisation de radier une personne morale
+
+658.1
+-2donne au registre du commerce l'autorisation de radier une personne morale
 (art. 171 LIFD);
 donne au registre foncier l'autorisation d'inscrire l'acquéreur en qualité de
 propriétaire (art. 172 LIFD);
@@ -98,9 +98,11 @@ Autorités d'inventaires et de scellés
 Les autorités chargées d'établir les inventaires au décès et d'apposer des
 scellés sont les juges de commune en collaboration avec le Service cantonal
 des contributions.
-Art. 8
-Commission de recours en matière fiscale
+Art. 8 1
 1
+
+Commission de recours en matière fiscale
+
 La Commission cantonale de recours en matière d'impôts cantonaux et
 communaux au sens de l'article 219bis LF 1976 fonctionne en qualité de
 Commission cantonale de recours en matière d'impôt fédéral direct.
@@ -108,6 +110,9 @@ Commission cantonale de recours en matière d'impôt fédéral direct.
 Dans les limites posées par le droit fédéral, son organisation et son
 fonctionnement, ainsi que la procédure et les frais, sont régis par les articles
 150 à 153 LF 1976.
+3
+3La commission cantonale de recours en matière d'impôt statue comme
+autorité précédant immédiatement le Tribunal fédéral.
 
 658.1
 -3Art. 9
@@ -137,7 +142,26 @@ Entrée en vigueur
 La présente loi n'est pas soumise au vote du peuple.
 2
 Elle entre en vigueur immédiatement.
-Ainsi adopté en deuxièmes débats en séance du Grand Conseil à Sion, le
-24 septembre 1997.
+Ainsi adopté en deuxièmes débats en séance du Grand Conseil à Sion, le 24
+septembre 1997.
 Le président du Grand Conseil: Daniel Perruchoud
 Les secrétaires: Grégoire Dayer, Hans-Peter Constantin
+Intitulé et modifications
+LA de la LF sur l'impôt fédéral direct du 24
+septembre 1997
+1
+modification du 9 novembre 2006: n.t.: art. 8
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Powered by TCPDF (www.tcpdf.org)
+
+Publication
+RO/VS 1997, 68
+
+Entrée en
+vigueur
+24.9.1997
+
+BO No 48/2006
+
+1.7.2007
