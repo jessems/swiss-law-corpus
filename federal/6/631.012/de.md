@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070601-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juni 2007)
+vom 4. April 2007 (Stand am 1. Juli 2007)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -717,6 +717,7 @@ Fleisch und geniessbare Schlachtneben14 99 produkte von Geflügel der Nr. 0105,
 36 99
 
 9
+
 10
 
 10
@@ -729,8 +730,10 @@ brutto
 
 —.10
 
-Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691) und Ziff. I der
-V der Oberzolldirektion vom 6. Juni 2007 (AS 2007 2883).
+Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
+der Oberzolldirektion vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom
+29. Juni 2007 (AS 2007 3413) und Ziff. I der V der Oberzolldirektion vom 30. Juni 2007
+(AS 2007 3415).
 SR 632.10 Anhang
 
 631.012
@@ -1096,13 +1099,13 @@ Futtermittelanfall
 2.—
 1.85
 —.50
-3.50
+2. ––
 ––.60
-6.—
-1.50
-8.—
-6.––
-6.50
+4.50
+0.50
+6. ––
+4.50
+5. ––
 
 13
 
@@ -1312,7 +1315,7 @@ brutto
 10.—
 
 10.—
-10.20
+9. ––
 —.60
 
 10.—
@@ -1432,9 +1435,9 @@ Warenbezeichnung
 
 Zollordnung im Allgemeinen
 
-4.—
+3.—
 10.—
-11.40
+9.60
 10.—
 10.—
 10.—
@@ -3374,6 +3377,10 @@ Warenbezeichnung
 Andere konfektionierte Waren aus
 90 99 Vliesstoff aus Polypropylen oder
 Polyethylen, für den Einmalgebrauch
+6307.
+Hygienemasken oder chirurgische
+90 99 Masken vom Typ II bzw. Typ IIR
+(Europäische Norm EN14683)
 6309.
 Altwaren aus Spinnstoffen, mit
 00 00 beträchtlichen Gebrauchsspuren, lose
@@ -3410,6 +3417,10 @@ brutto
 
 zur Verwendung in
 Spitälern und Kliniken
+
+40.––
+
+zur Pandemievorsorge
 
 40.––
 

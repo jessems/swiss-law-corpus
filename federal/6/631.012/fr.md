@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070601-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juin 2007)
+du 4 avril 2007 (Etat le 1er juillet 2007)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -767,6 +767,7 @@ Viandes et abats comestibles des
 36 99
 
 9
+
 10
 
 Taux du droit
@@ -777,8 +778,9 @@ brut
 
 —.10
 
-Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691) et de la DGD du
-6 juin 2007 (RO 2007 2883).
+Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du 6
+juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413) et de la DGD
+du 30 juin 2007 (RO 2007 3415).
 RS 632.10 annexe
 
 11
@@ -898,6 +900,8 @@ caprine, ainsi que les
 lapins et les volailles
 domestiques)
 
+—.10
+
 2.40
 
 20.––
@@ -906,8 +910,6 @@ domestiques)
 1.—
 
 1.—
-
-—.10
 
 631.012
 
@@ -1180,17 +1182,17 @@ exempt
 2.—
 1.85
 —.50
-3.50
+2.00
 
 —.60
 
-6.––
+4.50
 
-1.50
+0.50
 
-8.––
+6.00
 
-6.––
+4.50
 
 631.012
 
@@ -1262,7 +1264,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-6.50
+5.00
 
 20.—
 20.—
@@ -1417,6 +1419,9 @@ corn flakes
 10.—
 
 pour usages techniques
+
+1.—
+
 pour l’alimentation
 humaine
 
@@ -1425,13 +1430,13 @@ humaine
 10.—
 10.—
 
-10.20
+9.00
 
 —.60
 
 10.—
 4.50
-1.—
+
 110.—
 
 631.012
@@ -1508,7 +1513,7 @@ pour l’alimentation
 humaine
 pour usages techniques
 
-4.––
+3.00
 
 pour l’alimentation
 humaine sans résidus
@@ -1528,7 +1533,7 @@ avec résidus pour
 l’affouragement
 
 10.—
-11.40
+9.60
 
 10.—
 10.—
@@ -2601,7 +2606,6 @@ Jus autres que de fruits tropicaux,
 2102.
 Suspensions de levures «Metiozim»
 10 99
-
 2102.
 
 2103.
@@ -2756,7 +2760,7 @@ Préparations d’aliments pour animaux
 90 81 sans valeur nutritive
 90 82 Remarque:
 90 89
-Indiquer dans la déclaration
+Indiquer dans la déclaration en douane
 d’importation le nom du produit selon
 l’autorisation de la Station de recherche
 Agroscope Liebefeld-Posieux ALP.
@@ -2921,24 +2925,6 @@ couches et similaires
 
 —.10
 
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-
-––.10
-
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-
-––.10
-
 21 00
 31 00
 40 00
@@ -2986,15 +2972,33 @@ moins en poids de la composition
 fibreuse totale sont constitués par des
 fibres de bois obtenues par le procédé
 
+—.10
+
 pour la fabrication
 de cartons d’emballages
 ou de présentoirs
 
-—.10
-
-––.10
 ––.10
 
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
+
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
+
+––.10
 ––.10
 
 29
@@ -3007,29 +3011,41 @@ Régime général
 
 Désignation de la marchandise
 
+Emploi
+
 chimique au sulfate ou à la soude, d’un
 poids au m2 de 115 g et d’une résistance
 minimale à l’éclatement Mullen de
 393 kPa
+pour la fabrication de
 4810.
 Carton en cellulose, en rouleaux, d’un
+découpages pour
 13 10 poids au m2 excédant 150 g
+l’emballage de
+cigarettes (hinge lid/HL)
 4810.
-
-4810.
-5007.
-
-Papier, lisse, non imprimé, blanchi, sans
+Papier, lisse, non imprimé, blanchi, sans recouvrement de
+plaques alvéolaires en
 13 10 fibres obtenues par un procédé
+polystyrène, destinées à
 14 10 mécanique, couché sur une face de
+être utilisées comme
 19 00 kaolin, en rouleaux ou en feuilles,
-d’un poids au m2 excédant 150 g
-
-39 10
-
+2
+support d’affichage de
+d’un poids au m excédant 150 g
+messages ou comme
+matériel de construction
+de stands pour foires
+4810.
 Carton Kraft, couché sur une face
-
+pour la fabrication
+39 10
+d’emballages
+5007.
 Tissus de soie ou de déchets de soie,
+broderie industrielle
 10 00 écrus, décreusés, blanchis ou teints
 20 10
 20 20
@@ -3037,21 +3053,27 @@ Tissus de soie ou de déchets de soie,
 90 20
 5007.
 Tissus de Honan et autres tissus
-20 10 similaires de l’Asie orientale, entièrement en soie sauvage, écrus, décreusés
+pour la teinture ou pour
+20 10 similaires de l’Asie orientale, entièrel’impression
+ment en soie sauvage, écrus, décreusés
 ou blanchis
 5111.
 Tissus de laine cardée ou de poils fins
+tissus de fond pour la
 11 00 cardés
+broderie chimique
 19 00
 90 00
 5112.
-Tissus de laine peignée ou de poils fins
+Tissus de laine peignée ou de poils fins tissus de fond pour la
 11 10 peignés
+broderie chimique
 11 90
 19 10
 19 90
 90 10
 90 90
+broderie industrielle
 5208.
 Batiste, calicot, cambric, mousseline,
 11 00/ nansouk, percale et voile, tissées, de
@@ -3065,24 +3087,6 @@ Batiste, calicot, cambric, mousseline,
 
 30
 
-Emploi
-
-pour la fabrication de
-découpages pour
-l’emballage de
-cigarettes (hinge lid/HL)
-recouvrement de
-plaques alvéolaires en
-polystyrène, destinées à
-être utilisées comme
-support d’affichage de
-messages ou comme
-matériel de construction
-de stands pour foires
-pour la fabrication
-d’emballages
-broderie industrielle
-
 Taux du droit
 Fr. par 100 kg
 brut
@@ -3094,22 +3098,11 @@ brut
 exempt
 150.—
 
-pour la teinture ou pour
-l’impression
-
 200.—
 
-tissus de fond pour la
-broderie chimique
-
 25.—
 
-tissus de fond pour la
-broderie chimique
-
 25.—
-
-broderie industrielle
 
 50.—
 
@@ -3370,6 +3363,31 @@ Tissus de fibres artificielles dis11 00 continues, écrus
 91 00
 5906.
 Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pièces
+5911.
+
+Etoffes pour cardes, avec intercalation
+10 00 ou recouvrement de caoutchouc ou de
+matières similaires
+6210.
+Vêtements en nontissés de
+10 00 polypropylène ou de polyéthylène,
+à usage unique
+6307.
+Autres articles confectionnés
+90 99 en nontissés de polypropylène ou de
+polyéthylène, à usage unique
+6307.
+Masques d’hygiène ou masques
+90 99 chirurgicaux de type II ou IIR
+(norme européenne EN14683)
+6309.
+Articles de friperie en matières textiles,
+00 00 portant des traces appréciables d’usage
+et présentés en vrac ou en balles, sacs ou
+conditionnements similaires
+6403.
+Souliers
+19 00
 
 Emploi
 
@@ -3403,6 +3421,11 @@ hôpitaux et cliniques
 
 40.––
 
+pour la prévention des
+pandémies
+
+40.––
+
 pour l’effilochage ou la
 fabrication de chiffons
 
@@ -3412,48 +3435,15 @@ pour la fabrication de
 patins à glace ou à
 roulettes
 7019.
-Sacs-filtres en nontissé de polyester avec pour la fabrication de
-90 90 couches intermédiaires en fibres de verre filtres
-7204.
-Véhicules automobiles, usagés, en fer
-pour découpage au
-49 00 ou en acier
-shredder
-7217.
-Fils en fer ou en aciers non alliés
+Sacs-filtres en nontissé de polyester
 pour la fabrication de
-10 10
-pointes en fil de fer
-
-48.—
-
-5911.
-
-Etoffes pour cardes, avec intercalation
-10 00 ou recouvrement de caoutchouc ou de
-matières similaires
-6210.
-Vêtements en nontissés de
-10 00 polypropylène ou de polyéthylène,
-à usage unique
-6307.
-Autres articles confectionnés
-90 99 en nontissés de polypropylène ou de
-polyéthylène, à usage unique
-6309.
-Articles de friperie en matières textiles,
-00 00 portant des traces appréciables d’usage
-et présentés en vrac ou en balles, sacs ou
-conditionnements similaires
-6403.
-Souliers
-19 00
+90 90 avec couches intermédiaires en fibres de filtres
+verre
 
 5. —
 
+48.—
 27.—
-exempt
-––.10
 
 33
 
@@ -3461,27 +3451,32 @@ exempt
 
 No du tarif
 
-7225.
-7226.
-7601.
-7605.
-8408.
-
-34
-
 Régime général
 
 Désignation de la marchandise
 
-Tôles magnétiques en acier au silicium,
-11 11/ en feuilles ou en bandes, sans égard à la
-19 90 largeur
+7204.
 
 Emploi
 
 Taux du droit
 Fr. par 100 kg
 brut
+
+Véhicules automobiles, usagés, en fer
+49 00 ou en acier
+7217.
+Fils en fer ou en aciers non alliés
+10 10
+
+pour découpage au
+shredder
+pour la fabrication de
+pointes en fil de fer
+
+exempt
+
+7225.
 
 construction de parties
 électriques de machines
@@ -3500,6 +3495,19 @@ des chariots de transport
 tarif 8704
 
 10.—
+
+7226.
+7601.
+7605.
+8408.
+
+34
+
+Tôles magnétiques en acier au silicium,
+11 11/ en feuilles ou en bandes, sans égard à la
+19 90 largeur
+
+––.10
 
 11 11/
 19 90
