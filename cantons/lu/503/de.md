@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/53329/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/53330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10032"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ einheitlichen Grundsätzen zur Verfügung.
 Als Dritte gelten alle Personen, die kantonale Schulanlagen nicht für die vorgesehenen Schulzwecke nutzen.
 
 Werden Schulanlagen durch kantonale Amtsstellen und Organe benützt, richten sich die Ansätze für die
-Benützung nach den Vorgaben des Amtes für Hochbauten und Immobilien.
+Benützung nach den Vorgaben der Dienststelle Immobilien 2a .
 3
 
 §2
@@ -67,8 +67,8 @@ kommerziell ausgerichtete Veranstaltungen benützen.
 Gesuche
 
 Gesuche um Benützung kantonaler Schulanlagen sind an die zuständige Schulleitung zu richten.
+
 §4
-1
 
 Bewilligung
 
@@ -135,10 +135,11 @@ Sofern mit der Benützung kantonaler Schulanlagen gewinnbringende Einnahmen erzi
 Zuschläge zur Gebühr gemäss Anhang 1 zu entrichten.
 1
 
-Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts
-nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach Zeitaufwand in Rechnung gestellt.
 2
 
+Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts
+
+nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach Zeitaufwand in Rechnung gestellt.
 §9
 
 Gebührenerlass
@@ -169,8 +170,8 @@ Wenn sich der Index um fünf Punkte verändert, werden die Ansätze auf den folg
 Teuerung angepasst, wobei die Ansätze jeweils auf die nächsten fünf Franken aufgerundet werden.
 2
 
-Das Amt für Hochbauten und Immobilien weist die Schulleitungen schriftlich auf einen Anpassungsbedarf
-bei den Gebühren hin. 5
+Die Dienststelle Immobilien weist die Schulleitungen schriftlich auf einen Anpassungsbedarf bei den
+Gebühren hin. 5
 3
 
 § 12
@@ -207,6 +208,9 @@ Der Staatsschreiber: Baumeler
 * G 1995 454
 1 SRL Nr. 680
 2 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+2a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1 und 11 die Bezeichnung «Amt für
+Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 3 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
 4 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
 5 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
@@ -615,11 +619,9 @@ Eine Lektion dauert 45 Minuten. Für die Benützung der Räume und zusätzlicher
 Lektionen sowie ausserhalb der Unterrichtszeiten können reduzierte Ansätze vereinbart werden.
 
 12
-
-Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
-
 **
 
+Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
 plus 7,6% MwSt
 
 Anhang 4 13
