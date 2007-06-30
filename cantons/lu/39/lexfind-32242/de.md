@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "39"
 title: "Informatikverordnung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/182698/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/182699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32242"
 format: "pdf"
 ---
@@ -97,8 +97,8 @@ Informatikkommission übertragen werden (Konzern-Informatik).
 
 Leistungserbringer und -bezüger
 
-Leistungserbringer sind in erster Linie die Organisations- und Informatik-Dienste. Weitere
-Leistungserbringer sind andere interne oder externe Dienstleister.
+Leistungserbringer ist in erster Linie die Dienststelle Informatik und Dienste 2a . Weitere Leistungserbringer
+sind andere interne oder externe Dienstleister.
 1
 
 2
@@ -152,7 +152,7 @@ b. Mitglieder mit beratender Funktion:
 
 –
 
-der Vorsteher oder die Vorsteherin der Organisations- und Informatik-Dienste,
+der Vorsteher oder die Vorsteherin der Dienststelle Informatik und Dienste,
 
 –
 
@@ -244,7 +244,7 @@ Verwaltungsgericht oder mit Weiterverrechnung an Dritte,
 
 c.
 
-betreffend Organisations- und Informatik-Dienste:
+betreffend Dienststelle Informatik und Dienste:
 –
 
 Empfehlung für deren Leistungsauftrag.
@@ -301,18 +301,18 @@ Wahrnehmung der Ausführungsverantwortung,
 Durchführung des Informatik-Controllings gemäss den Controlling-Vorgaben der
 Informatikkommission.
 
-4. Organisations- und Informatik-Dienste
+4. Dienststelle Informatik und Dienste
 
 § 15
 
 Funktion und Zuständigkeit
 
-Die Organisations- und Informatik-Dienste (OID) erbringen im Rahmen ihres Leistungsauftrags
-Organisations- und Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
+Die Dienststelle Informatik und Dienste erbringt im Rahmen ihres Leistungsauftrags Organisations- und
+Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
 1
 
-Insbesondere erbringen sie ihre Dienstleistungen im Rahmen von Leistungsvereinbarungen und stellen für
-den Informatikbetrieb Infrastrukturen und personelle Ressourcen bereit.
+Insbesondere erbringt sie ihre Dienstleistungen im Rahmen von Leistungsvereinbarungen und stellt für den
+Informatikbetrieb Infrastrukturen und personelle Ressourcen bereit.
 2
 
 5. Organisations- und Informatikbeauftragte
