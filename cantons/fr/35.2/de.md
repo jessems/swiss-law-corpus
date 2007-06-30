@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "35.2"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über internationale Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24555/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/24556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5501"
 format: "pdf"
 ---
@@ -64,9 +64,9 @@ obliegen.
 Art. 4
 b) der Schweiz (Art. 30 IRSG)
 Die untersuchungs- und strafrichterlichen Behörden sowie das Amt für
-Straf- und Massnahmenvollzug sind zuständig, um dem Bundesamt für
-Polizeiwesen die Stellung eines Ersuchens um Auslieferung einer im
-Ausland weilenden Person zu beantragen.
+Straf- und Massnahmenvollzug und Gefängnisse sind zuständig, um dem
+Bundesamt für Polizeiwesen die Stellung eines Ersuchens um Auslieferung
+einer im Ausland weilenden Person zu beantragen.
 III. Andere Rechtshilfe (Art. 63-84 IRSG)
 Art. 5
 
@@ -89,23 +89,24 @@ Rechtshilfehandlungen wesentlich erleichtert.
 Art. 6
 b) der Schweiz (Art. 17 Abs. 2 IRSG)
 Die untersuchungs- und strafrichterlichen Behörden sowie das Amt für
-Straf- und Massnahmenvollzug sind zuständig, um beim Bundesamt für
-Polizeiwesen Rechtshilfegesuche zuhanden ausländischer Behörden
-einzureichen. Die Bestimmungen der internationalen Abkommen, die den
-direkten Rechtsverkehr vorsehen, bleiben vorbehalten.
+Straf- und Massnahmenvollzug und Gefängnisse sind zuständig, um beim
+Bundesamt für Polizeiwesen Rechtshilfegesuche zuhanden ausländischer
+Behörden einzureichen. Die Bestimmungen der internationalen
+Abkommen, die den direkten Rechtsverkehr vorsehen, bleiben
+vorbehalten.
 Art. 7
 Zuständigkeit der Polizei (Art. 81 IRSG, 35 IRSV)
-Das Amt für Straf- und Massnahmenvollzug, der Kommandant der
-Kantonspolizei, der Chef der Sicherheitspolizei und deren Stellverteter
-sind befugt, im Rahmen der Bundesgesetzgebung in eigenem Namen
+Das Amt für Straf- und Massnahmenvollzug und Gefängnisse, der
+Kommandant der Kantonspolizei, der Chef der Sicherheitspolizei und
 2
 
 Internationale Rechtshilfe in Strafsachen – G
 
 35.2
 
-Rechtshilfegesuche zu stellen und solche Gesuche ausländischer Behörden
-zu behandeln.
+deren Stellverteter sind befugt, im Rahmen der Bundesgesetzgebung in
+eigenem Namen Rechtshilfegesuche zu stellen und solche Gesuche
+ausländischer Behörden zu behandeln.
 IV. Stellvertretende Strafverfolgung (Art. 85-93 IRSG)
 Art. 8
 
@@ -126,18 +127,18 @@ Art. 10
 
 Gesuche
 a) fremder Staaten
-1 Das Amt für Straf- und Massnahmenvollzug ist zuständig, um mit dem
-Bundesamt für Polizeiwesen über Vollstreckungsgesuche für im Ausland
-verhängte Sanktionen zu beraten.
+1 Das Amt für Straf- und Massnahmenvollzug und Gefängnisse ist
+zuständig, um mit dem Bundesamt für Polizeiwesen über
+Vollstreckungsgesuche für im Ausland verhängte Sanktionen zu beraten.
 2
 Der Präsident der Strafkammer bezeichnet den für die
 Vollstreckbarerklärung (Exequatur) zuständigen Richter.
 Art. 11
 b) der Schweiz (Art. 30 IRSG)
-Das Amt für Straf- und Massnahmenvollzug ist zuständig, um dem
-Bundesamt für Polizeiwesen zu beantragen, die Vollstreckung von in der
-Schweiz ausgesprochenen Strafentscheiden einem fremden Staat zu
-übertragen.
+Das Amt für Straf- und Massnahmenvollzug und Gefängnisse ist
+zuständig, um dem Bundesamt für Polizeiwesen zu beantragen, die
+Vollstreckung von in der Schweiz ausgesprochenen Strafentscheiden
+einem fremden Staat zu übertragen.
 
 3
 
