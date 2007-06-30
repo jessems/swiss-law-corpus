@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2005-04-20"
-source: "https://www.lexfind.ch/tolv/56812/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/56814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 concernant les traitements de la fonction publique (RTFP)
 
 Etat au
-20 avril 2005
+er
+1 juillet 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -667,21 +668,31 @@ En cas de maladie
 ou d'accident
 a) fonctionnaires
 
-Art. 29 1Les titulaires de fonctions publiques malades ou victimes d'accident
-ont droit à leur traitement, par période de 720 jours, pendant:
-a) six mois durant l'engagement provisoire;
-b) douze mois dès la nomination.
+Art. 292) 1En cas d’absence liée à la maladie et/ou aux suites d’accidents, les
+titulaires de fonctions publiques bénéficient de tout ou partie de leur traitement
+pendant:
+a) 180 jours durant l’engagement provisoire;
+b) 720 jours dès la nomination.
 2
 
-Le droit naît avec le début des rapports de service. Dès la troisième année
-d'activité, la période de 720 jours se calcule rétroactivement à partir de chaque
-jour d'absence pour cause de maladie ou d'accident. En cas d'incapacité
-partielle de travail, elle est prolongée en conséquence.
+Aussi longtemps que 180 jours d’absence totale ou partielle par période de
+900 jours ne sont pas totalisés, le traitement est servi sans réduction. Dès le
+181e jour d’absence totale ou partielle, le traitement correspondant aux
+absences du/de la titulaire est servi à 80%.
 3
 
 Lorsque la maladie ou l'accident sont d'origine professionnelle au sens de la
-loi fédérale sur l'assurance-accidents (LAA), du 20 mars 19812), les titulaires
-de fonctions publiques ont droit à leur traitement pendant deux ans.
+loi fédérale sur l'assurance-accidents (LAA), du 20 mars 19813), le traitement
+est servi à 100% durant 720 jours par période de 900 jours.
+4
+
+Le droit naît avec le début des rapports de service. La période d’observation
+mobile de 900 jours se calcule rétroactivement à partir de chaque jour
+d’absence pour cause de maladie ou d’accident.
+5
+
+Le droit au traitement en cas d’absence cesse de produire ses effets dès la fin
+des rapports de service.
 b) membres du
 personnel
 enseignant
@@ -693,7 +704,7 @@ indemnise leur remplaçant.
 2
 
 Le droit au traitement cesse et les dispositions de la loi concernant la Caisse
-de pensions de l'Etat de Neuchâtel (LCP), du 19 mars 19903), sont applicables
+de pensions de l'Etat de Neuchâtel (LCP), du 19 mars 19904), sont applicables
 dès que les prestations de la caisse de remplacement prennent fin.
 En cas de décès
 
@@ -725,6 +736,18 @@ besoin
 peut lui allouer un montant correspondant à tout ou partie du traitement et ce
 
 pendant une durée limitée.
+
+2)
+3)
+4)
+
+Teneur selon A du 2 mai 2007 (FO 2007 N° 33)
+RS 832.20
+RSN 152.551
+
+7
+
+152.511.10
 Imputation des
 prestations
 d'assurance
@@ -741,15 +764,6 @@ l'Etat
 Art. 34 1Le droit au traitement est réduit ou supprimé lorsque le ou la titulaire
 de fonction publique a, par faute grave, causé, entretenu ou aggravé la
 maladie ou l'accident dont il ou elle a été victime.
-2)
-3)
-
-RS 832.20
-RSN 152.551
-
-7
-
-152.511.10
 2
 
 Commet notamment une faute grave le ou la titulaire de fonction publique qui,
@@ -813,10 +827,14 @@ Remplacement
 dans une fonction
 supérieure
 
+8
+
 Art. 38 1Le ou la titulaire de fonction publique qui, pendant plus de deux mois
 consécutifs, accomplit temporairement un remplacement dans une fonction
 supérieure à la sienne a droit, dès le début du 2e mois, à une indemnité
 mensuelle fixée de cas en cas par le Conseil d'Etat, mais dont le montant ne
+
+152.511.10
 peut être supérieur aux deux tiers de la différence entre le traitement maximum
 prévu pour la fonction ordinaire et le traitement maximum prévu pour la
 fonction supérieure.
@@ -826,12 +844,9 @@ L'indemnité est versée si le remplacement a été ordonné ou approuvé par
 l'autorité de nomination.
 Travaux spéciaux
 
-8
-
 Art. 39 Les inconvénients consécutifs à l'accomplissement de travaux
 spéciaux sont indemnisés, conformément à l'article 60, lettre a, LSt.
 
-152.511.10
 Rétribution
 spéciale
 
@@ -845,18 +860,18 @@ Abrogation
 
 Art. 41 Sont abrogés:
 a) le règlement concernant les traitements de la fonction publique, du
-18 décembre 19964);
-b) l'arrêté concernant l'office du personnel de l'Etat, du 14 juillet 19825);
+18 décembre 19965);
+b) l'arrêté concernant l'office du personnel de l'Etat, du 14 juillet 19826);
 c) l'arrêté relatif à l'allocation de ménage prévue par la loi concernant le
-personnel relevant du budget de l'Etat, du 25 juin 19846);
-d) l'arrêté relatif aux frais d'assurance casco, du 8 janvier 19867);
+personnel relevant du budget de l'Etat, du 25 juin 19847);
+d) l'arrêté relatif aux frais d'assurance casco, du 8 janvier 19868);
 e) l'arrêté fixant les valeurs des prestations en nature dont bénéficient certains
 membres du personnel des établissements et institutions dépendant de
-l'Etat, du 5 février 19928);
+l'Etat, du 5 février 19929);
 f) l'arrêté fixant le montant de l'indemnité kilométrique versée aux titulaires de
-fonctions publiques, du 20 décembre 20029);
+fonctions publiques, du 20 décembre 200210);
 g) l'arrêté fixant l'indemnité forfaitaire pour le service "piquet d'été", du 24 mai
-200010).
+200011).
 
 Entrée en vigueur
 et publication
@@ -868,21 +883,21 @@ Art. 42 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-4)
+5)
 
 FO 1996 N° 97
 RLN VIII 340
-6)
-RLN X 277
 7)
-RLN XI 296
+RLN X 277
 8)
-RLN XVI 228
+RLN XI 296
 9)
-FO 2002 N° 97
+RLN XVI 228
 10)
+FO 2002 N° 97
+11)
 FO 2000 N° 41
-5)
+6)
 
 9
 
@@ -1576,7 +1591,6 @@ Substitut exécutif ............................................................
 08
 Substitut administratif .................................................................
 07
-
 15
 
 152.511.10
@@ -1923,7 +1937,6 @@ Chef/fe de service .............................................................
 Chef/fe de la section MA + conducteurs/trices .......................
 Adjoint/e au/à la chef/fe de service .........................................
 Chef/fe de section administrative ............................................
-
 18
 
 09
@@ -3063,7 +3076,6 @@ Hydrogéologue .................................................................
 Ingénieur/e .............................................................................
 Responsable évacuation et traitement des eaux ...................
 Ingénieur/e .............................................................................
-
 28
 
 07
