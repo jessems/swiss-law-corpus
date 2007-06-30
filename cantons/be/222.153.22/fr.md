@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "222.153.22"
-title: "Regierungsratsbeschluss betreffend Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
+title: "Normalarbeitsvertrag für den Hausdienst"
 lang: "fr"
-version: "1987-08-20"
-source: "https://www.lexfind.ch/tolv/120466/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/120471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21806"
 format: "pdf"
 ---

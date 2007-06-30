@@ -1,584 +1,840 @@
 ---
 jurisdiction: "BE"
 number: "222.153.22"
-title: "Regierungsratsbeschluss betreffend Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
+title: "Normalarbeitsvertrag für den Hausdienst"
 lang: "de"
-version: "1987-08-20"
-source: "https://www.lexfind.ch/tolv/120466/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/120471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21806"
 format: "pdf"
 ---
 
 222.153.22
-12. August 1987
+25. April 2007
 
-Regierungsratsbeschluss
-betreffend Normalarbeitsvertrag
-für hauswirtschaftliche Arbeitnehmer
+Normalarbeitsvertrag für den Hausdienst
+(NAV Hausdienst)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 359 des Schweizerischen Obligationenrechts (OR [SR 220]) und Artikel 9 des Gesetzes
-vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuchs [BSG 211.1],
+gestützt auf die Artikel 359 und 359a des Obligationenrechts (OR [SR 220]) und Artikel 9 des Gesetzes
+vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB [BSG
+211.1]),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
-I. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
-1 Die Bestimmungen dieses Normalarbeitsvertrags finden Anwendung auf alle im Gebiet des Kantons
+1 Der vorliegende Normalarbeitsvertrag gilt für alle Arbeitsverhältnisse im Hausdienst. Als Hausdienst
 
-bestehenden und neu zu begründenden Arbeitsverhältnisse zwischen Arbeitgebern und Arbeitnehmern
-beiderlei Geschlechts, die in einem privaten oder kollektiven Haushalt (z. B. Heim, Pension, Spital)
-ausschliesslich oder überwiegend hauswirtschaftliche Arbeiten verrichten.
-2 Dieser Normalarbeitsvertrag gilt unmittelbar für die ihm unterstellten Arbeitsverhältnisse, sofern
+gelten insbesondere Tätigkeiten in der Betreuung, der Hauswirtschaft, der Küche, der Reinigung sowie als
+Au-pair.
+2 Ausgenommen sind Arbeitsverhältnisse mit Personen, die in folgender Beziehung zur Betriebsleiterin
 
-zwischen den Parteien im Rahmen des OR [SR 220] keine Abweichungen schriftlich vereinbart werden.
-3 Dieser Normalarbeitsvertrag gilt nicht:
-
+oder zum Betriebsleiter stehen:
 a
 
-für hauswirtschaftliche Arbeitnehmer in Landwirtschaftsbetrieben, die einem besonderen
-Normalarbeitsvertrag unterstellt sind,
+Ehefrau oder Ehemann,
 
 b
 
-für die vom kantonalen Amt für Berufsbildung betreuten anerkannten Haushaltlehrverhältnisse
-sowie für Lehrverhältnisse hauswirtschaftlicher Betriebsangestellter,
+eingetragene Partnerin oder eingetragener Partner,
 
 c
 
-für hauswirtschaftliche Arbeitnehmer, die dem öffentlichen Recht des Bundes, der Kantone, der
-Gemeinden, einem Gesamtarbeitsvertrag oder einem besonderen Normalarbeitsvertrag
-unterstellt sind.
+Verwandte in auf- und absteigender Linie sowie deren Ehegatten oder deren eingetragene
+Partnerin oder eingetragener Partner.
+
+3 Er gilt für das Lehrverhältnis, sofern das Berufsbildungsrecht keine abweichenden Regelungen vorsieht.
 
 Art. 2
-Hauswirtschaftliche Arbeitnehmer
-1 Hauswirtschaftliche Arbeitnehmer sind alle Personen, die voll- oder teilzeitig im Hausdienst gegen
+Ausnahmen
+1 Der Normalarbeitsvertrag Hausdienst gilt nicht für
 
-Entgelt beschäftigt sind, gleichgültig ob sie beim Arbeitgeber oder auswärts wohnen.
-2 Die nur während eines Teils der normalen Arbeitszeit regelmässig beschäftigten Arbeitnehmer haben –
+a
 
-im Verhältnis zur geleisteten Arbeitszeit – dieselben Rechte und Pflichten wie die vollbeschäftigten
-Arbeitnehmer, sofern dieser Normalarbeitsvertrag keine besondere Regelung trifft.
-3 Zu den hauswirtschaftlichen Arbeitnehmern gehören insbesondere hauswirtschaftliche Betriebsleiter/-
+Arbeitnehmende, die nur gelegentlich und ausschliesslich zur Beaufsichtigung von Kindern
+beschäftigt werden,
 
-innen, Haushaltleiter/-innen, hauswirtschaftliche Angestellte, hauswirtschaftliche Spitalangestellte,
-hauswirtschaftliche Betriebsangestellte, Gesellschafterinnen, Butler, Haus- und Erziehungsgehilfen/gehilfinnen, Kindermädchen, Köche, Köchinnen, Küchen- und Zimmergehilfen/-gehilfinnen,
-Reinigungspersonal, Personal für Wäscheunterhalt, Volontär- und Au-Pair-Angestellte.
+b
+
+Arbeitnehmende in einem Betrieb, der einem Gesamtarbeitsvertrag (GAV) untersteht,
+
+c
+
+Betriebsangehörige eines Betriebs mit einem GAV, die von diesem ausdrücklich ausgenommen
+sind,
+
+d
+
+Arbeitnehmende, die bei öffentlich-rechtlichen oder ihnen gleichgestellten Organisationen
+beschäftigt sind.
+
+2 Sind Arbeitnehmende sowohl im Hausdienst als auch im landwirtschaftlichen Betrieb tätig, gilt der
+
+Normalarbeitsvertrag Landwirtschaft.
+3 Sind Arbeitnehmende sowohl im Hausdienst als auch in einem Betrieb tätig, der einem GAV untersteht
+
+und enthält der GAV keine Koordinationsregel, gilt der GAV, ausser
+a
+
+der schriftliche Einzelarbeitsvertrag trifft eine andere Regelung oder
+
+b
+
+die Arbeitgeberin oder der Arbeitgeber weist nach, dass im Jahresdurchschnitt mindestens 75
+Prozent der Arbeitszeit für den Hausdienst geleistet werden.
+
 Art. 3
-Allgemeine gegenseitige Pflichten
-1 Arbeitgeber und Arbeitnehmer haben in ihren gegenseitigen Beziehungen die Regeln des Anstands und
-
-der Achtung der Persönlichkeit sowie die Pflicht der Verschwiegenheit zu wahren.
-2 Der Arbeitnehmer hat die ihm übertragene Arbeit sorgfältig auszuführen und die berechtigten Interessen
-
-des Arbeitgebers in guten Treuen zu wahren.
-3 Erlässt der Arbeitgeber eine für den Arbeitnehmer verbindliche Hausordnung, hat er auf die Interessen
-
-des Arbeitnehmers Rücksicht zu nehmen.
+Abweichungen
+Vom Normalarbeitsvertrag kann in einem schriftlichen Einzelarbeitsvertrag abgewichen werden.
 
 Art. 4
-Fürsorgepflichten des Arbeitgebers
-1 Der Arbeitgeber ist verpflichtet, auf das körperliche und seelische Wohl des Arbeitnehmers gebührend
-
-Rücksicht zu nehmen.
-2 Diese Verpflichtung besteht insbesondere gegenüber dem jugendlichen Arbeitnehmer bis zum
-
-vollendeten 19. Altersjahr.
-3 Der Arbeitgeber hat die erforderlichen Massnahmen gegen Krankheits- und Unfallgefahren vorzukehren.
-
+Ergänzendes Recht
+Soweit dieser Normalarbeitsvertrag keine Bestimmungen enthält und die Parteien keine zulässigen
+schriftlichen Abreden getroffen haben, gelten die einschlägigen gesetzlichen Bestimmungen, insbesondere
+diejenigen des Obligationenrechts (OR) [SR 220] und des Bundesgesetzes vom 13. März 1964 über die
+Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) [SR 822.11].
 Art. 5
-Haftung des Arbeitnehmers
-1 Der Arbeitnehmer ist für den Schaden verantwortlich, den er absichtlich oder fahrlässig dem Arbeitgeber
+Aushändigung des Normalarbeitsvertrages
+Die Arbeitgeberin oder der Arbeitgeber händigt den Arbeitnehmenden ein Exemplar dieses
+Normalarbeitsvertrages aus
+a
 
-zufügt.
-2 Das Mass der Sorgfalt, für die der Arbeitnehmer einzustehen hat, bestimmt sich nach dem einzelnen
+bei der Anstellung,
 
-Arbeitsverhältnis, unter Berücksichtigung des Berufsrisikos, des Bildungsgrads oder der Fachkenntnisse,
-die zur Arbeit verlangt werden, sowie den Fähigkeiten und Eigenschaften des Arbeitnehmers, die der
-Arbeitgeber gekannt hat oder hätte kennen sollen.
-3 Für geringfügige Schäden besteht eine Ersatzpflicht nur im Wiederholungsfall.
+b
 
-II. Arbeitszeit
+bei jeder Änderung des Normalarbeitsvertrages.
+
 Art. 6
-Arbeitszeit
-1 Die tägliche Arbeitszeit darf an vollen Arbeitstagen nicht mehr als 9 Stunden betragen und die Arbeit
+Geheimhaltungspflicht
+1 Die Arbeitnehmenden sind verpflichtet, über alle Geschäftsverhältnisse und Personendaten, von denen
 
-muss in der Regel um 19.30 Uhr beendet sein.
-2 Die wöchentliche Arbeitszeit darf normalerweise 45 Stunden nicht überschreiten.
-3 Wenn der Arbeitnehmer während der Essenszeit angeordnete Arbeit leistet, gilt sie als Arbeitszeit.
+sie durch ihre Tätigkeit Kenntnis erlangen, Dritten gegenüber strengstes Stillschweigen zu bewahren.
+2 Die Geheimhaltungspflicht gilt während der Dauer des Arbeitsverhältnisses; sie gilt auch nach
 
+Beendigung des Arbeitsverhältnisses, soweit dies zur Wahrung der berechtigten Interessen der
+Arbeitgeberin oder des Arbeitgebers erforderlich ist.
 Art. 7
-Ruhezeit
-1 Ausser ausreichenden Essenszeiten ist den vollzeitbeschäftigten Arbeitnehmern eine Ruhepause von
+Öffentliche Ämter und Nebenbeschäftigungen
+1 Die Ausübung öffentlicher Ämter, welche die Arbeitszeit tangieren, ist den Arbeitnehmenden nur im
 
-ein bis eineinhalb Stunden zu gewähren.
-2 Bei Jugendlichen bis zum vollendeten 20. Altersjahr muss eine zusammenhängende Ruhezeit von zwölf
+Einverständnis mit der Arbeitgeberin oder dem Arbeitgeber gestattet.
+2 Nebenbeschäftigungen sind den Arbeitnehmenden nur nach vorgängiger schriftlicher Bewilligung durch
 
-Stunden eingehalten werden.
+die Arbeitgeberin oder den Arbeitgeber erlaubt. Die erteilte Bewilligung kann zurückgezogen werden, wenn
+der Einsatz bei der Arbeitgeberin oder dem Arbeitgeber dadurch negativ beeinträchtigt wird.
+2. Probezeit und Kündigung
 Art. 8
-Überstunden
-1 Bei ausserordentlichem Arbeitsanfall ist der Arbeitnehmer verpflichtet, über die in Artikel 6 festgelegte
+Probezeit
+1 Die Probezeit beträgt einen Monat. Sie kann durch schriftliche Abrede bis maximal drei Monate
 
-Arbeitszeit hinaus Überstundenarbeit zu leisten, sofern er sie zu leisten vermag und sie ihm nach Treu und
-Glauben zugemutet werden kann.
-2 Die Überstundenarbeit darf im Monat 20 Stunden, jährlich jedoch höchstens 120 Stunden für einen
+verlängert oder auch herabgesetzt oder ganz wegbedungen werden.
+2 Sie beträgt zwei Wochen, wenn das Arbeitsverhältnis für nicht mehr als vier Monate eingegangen wird.
 
-Arbeitnehmer betragen.
-3 Der Arbeitgeber hat aufgrund einer schriftlichen Kontrolle auf Ende Monat über die geleistete
-
-Überstundenarbeit abzurechnen.
 Art. 9
-Überstundenausgleich
-1. Freizeit
-1 Im Einverständnis mit dem Arbeitnehmer kann der Arbeitgeber die geleistete Überstundenarbeit durch
+Kündigung und Kündigungstermin
+1 Die Kündigung erfolgt grundsätzlich schriftlich.
+2 In einem befristeten Arbeitsverhältnis ist die Kündigung nur möglich, wenn dies schriftlich vereinbart
 
-Freizeit von mindestens gleicher Dauer ausgleichen.
-2 Bei Jugendlichen bis zum vollendeten 20. Altersjahr ist die Überstundenarbeit in allen Fällen durch
+worden ist.
+3 Während der Probezeit ist die Kündigung jederzeit möglich, anschliessend jeweils auf Ende eines
 
-entsprechende Freizeit auszugleichen.
-3 Der Ausgleich soll in der Regel innert drei Monaten erfolgen.
+Monats.
+4 Für eine fristlose Kündigung müssen die Voraussetzungen gemäss Artikel 337 ff. OR erfüllt sein. Eine
 
+mündliche Kündigung in Anwesenheit von Zeuginnen oder Zeugen ist möglich und bedarf einer
+schriftlichen Bestätigung innert sieben Tagen.
 Art. 10
-2. Barentschädigung
-1 Wird die Überstundenarbeit nicht durch Freizeit ausgeglichen, hat der Arbeitgeber diese in bar zu
+Kündigungsfrist
+1 Die Kündigungsfrist beträgt während der Probezeit sieben Tage.
+2 Sie beträgt nach Ablauf der Probezeit
 
-entschädigen.
-2 Die Barentschädigung entspricht dem um 25 Prozent erhöhten Stundenlohn.
-3 Als Stundenlohn gilt der 195. Teil des vereinbarten monatlichen Barlohns.
-4 Die Barentschädigung ist mit der nächsten Lohnzahlung auszurichten.
+a
+
+im ersten Dienstjahr einen Monat,
+
+b
+
+im zweiten und dritten Dienstjahr zwei Monate,
+
+c
+
+ab dem vierten Dienstjahr drei Monate.
 
 Art. 11
-Freizeit
-1. Freie Tage
-1 Dem Arbeitnehmer sind jede Woche zwei freie Tage ohne Arbeitsbereitschaft am Abend zu gewähren.
-2 Innerhalb von vier Wochen müssen mindestens zwei freie Tage auf einen Sonntag fallen.
-3 Wenn der Arbeitnehmer an einem nicht auf einen Sonntag fallenden gesetzlich anerkannten Feiertag
+Kündigungsschutz
+1 Die Arbeitgeberin oder der Arbeitgeber darf nach Ablauf der Probezeit das Arbeitsverhältnis
 
-arbeitet, ist ihm dafür ein zusätzlicher freier Tag einzuräumen.
+insbesondere nicht kündigen, wenn Arbeitnehmende ohne eigenes Verschulden durch Krankheit oder
+Unfall ganz oder teilweise an der Arbeitsleistung verhindert sind.
+2 Der Kündigungsschutz dauert
+
+a
+
+im ersten Dienstjahr 30 Tage,
+
+b
+
+ab dem zweiten bis zum fünften Dienstjahr 90 Tage,
+
+c
+
+ab dem sechsten Dienstjahr 180 Tage.
+
+3 Die Arbeitgeberin oder der Arbeitgeber darf einer Arbeitnehmerin während der Schwangerschaft und 16
+
+Wochen nach der Geburt nicht kündigen.
+4 Im Weiteren gelten für den Kündigungsschutz die Artikel 336 ff. OR.
+
 Art. 12
-2. Festsetzung
-1 Bei der Festsetzung der Freizeit ist auf die gegenseitigen Bedürfnisse und auf die Wünsche des
+Kündigung des Mietvertrags
+1 Ist mit dem Arbeitsvertrag ein Mietvertrag über eine Unterkunft verbunden, gilt der Mietvertrag auf den
 
-Arbeitnehmers angemessen Rücksicht zu nehmen.
-2 Im gegenseitigen Einverständnis können ausnahmsweise mehrere freie Halbtage zusammengelegt oder
+gleichen Zeitpunkt wie die Kündigung des Arbeitsverhältnisses als aufgelöst.
+2 Die Kündigungsfrist beträgt jedoch für ein Einzelzimmer mindestens zwei Wochen, für eine Wohnung
 
-es kann ein ganzer freier Tag in Halbtage aufgeteilt werden.
-3 Die freien Tage und Halbtage sind in der Regel zum voraus zu bestimmen und soweit sie auf einen
-
-Werktag fallen auf den gleichen Wochentag anzusetzen.
+mindestens drei Monate.
+3. Arbeits- und Ruhezeit, Pausen und Überstunden
 Art. 13
-3. Persönliche Anliegen
-1 Dem Arbeitnehmer ist ohne Anrechnung als Arbeitszeit die erforderliche Zeit einzuräumen für
+Arbeitszeit
+1 Arbeitszeit ist die Zeit, während der sich die Arbeitnehmenden für die Arbeit zur Verfügung halten
 
-Gottesdienste, Arztbesuche und Vorsprachen bei Amtsstellen.
-2 Nach erfolgter Kündigung ist dem Arbeitnehmer die für die Stellensuche notwendige Zeit zu gewähren.
-3 Der Arbeitgeber unterstützt die Bestrebungen des Arbeitnehmers zum Besuch von
+müssen. Sie beträgt höchstens neun Stunden im Tag und endet in der Regel mit der Tagesarbeit um
+20.00 Uhr.
+2 Die tägliche Arbeitszeit ist entweder schriftlich zu vereinbaren oder in Einsatzplänen mindestens zwei
 
-Bildungsveranstaltungen und ermöglicht interessierten Hausangestellten durch zeitliche Freistellung
-insbesondere die berufsbegleitende Ausbildung für den Erwerb des eidgenössischen Diploms als
-Haushaltleiterin.
+Wochen im Voraus festzulegen.
+3 Sie kann vorgängig und schriftlich saisonal unterschiedlich festgelegt werden, sofern sie im Durchschnitt
+
+neun Stunden pro Tag nicht überschreitet. Der Durchschnitt berechnet sich aufgrund der ganzen Dauer
+des Arbeitsverhältnisses, beim überjährigen Arbeitsverhältnis aufgrund des Kalenderjahrs.
+4 Die Arbeitgeberin oder der Arbeitgeber kann nach Anhörung der Arbeitnehmenden die vereinbarte
+
+Arbeitszeit höchstens einmal in der Woche verschieben.
 Art. 14
-Urlaub
-Der Arbeitnehmer hat bei folgenden Ereignissen Anspruch auf bezahlte Urlaubstage, die nicht auf die
-Ferien oder Ruhetage angerechnet werden:
-a
+Tägliche Ruhezeit
+1 Die tägliche Ruhezeit dauert mindestens elf aufeinanderfolgende Stunden.
+2 Sie kann einmal in der Woche bis auf acht Stunden herabgesetzt werden, sofern die Dauer von elf
 
-drei Tage bei Tod des Ehegatten, von Verwandten in auf- und absteigender Linie, von
-Stiefkindern sowie bei eigener Heirat,
-
-b
-
-zwei Tage bei Niederkunft der Ehefrau des Arbeitnehmers und bei Wohnungswechsel,
-
-c
-
-einen Tag bei Tod von Geschwistern, Schwiegereltern und Schwägern, bei Taufe und Heirat
-eines eigenen oder Stiefkinds.
-
+Stunden im Durchschnitt von zwei Wochen eingehalten wird.
 Art. 15
-Ferien
-1. Dauer
-1 Der Arbeitgeber hat dem Arbeitnehmer wie folgt bezahlte Ferien je Dienstjahr zu gewähren:
+Pausen
+1 Pro Tag ist eine unbezahlte Pause von mindestens einer und höchstens drei Stunden für eine
 
-a
+Hauptmahlzeit zu gewähren, in der Regel über Mittag.
+2 Wenn Arbeitnehmende während der Essenszeit angeordnete Arbeit leisten, gilt die Essenszeit als
 
-für Jugendliche bis zum 20.
-Altersjahr
+Arbeitszeit.
 
-fünf Wochen
+3 Pro Halbtag ist zudem eine Pause von einer Viertelstunde zu gewähren, die als Arbeitszeit gilt.
 
-b
-
-für Arbeitnehmer nach
-vollendetem 50. Altersjahr
-
-fünf Wochen
-
-c
-
-für Arbeitnehmer nach 10
-Dienstjahren beim gleichen
-Arbeitgeber
-
-fünf Wochen
-
-d
-
-für alle übrigen Arbeitnehmer
-
-vier Wochen
-
-2 Für ein unvollständiges Dienstjahr sind die Ferien entsprechend der Dauer des Arbeitsverhältnisses im
-
-betreffenden Dienstjahr zu gewähren.
 Art. 16
-2. Bezug
-1 Die Ferien sind in der Regel im Verlauf des betreffenden Dienstjahrs zu gewähren; wenigstens zwei
+Überstunden
+1 Die Arbeitnehmenden leisten auf Anordnung der Arbeitgeberin oder des Arbeitgebers Überstunden,
 
-Ferienwochen müssen zusammenhängen.
-2 Der Zeitpunkt der Ferien wird frühzeitig im gegenseitigen Einvernehmen festgelegt, wobei der
+soweit diese notwendig sind und ihnen zugemutet werden können.
+2 Die Überstundenarbeit darf höchstens 170 Stunden im Kalenderjahr betragen.
+3 Die Arbeitgeberin oder der Arbeitgeber hat für jeden Arbeitnehmenden die geleisteten Überstunden
 
-Arbeitgeber auf die Wünsche des Arbeitnehmers soweit Rücksicht nimmt, als dies mit den Interessen des
-Haushalts vereinbar ist.
-3 Die Zeit, während der sich der Arbeitnehmer mit dem Arbeitgeber auf Reisen oder in den Ferien
+schriftlich aufzuzeichnen. Die Arbeitnehmenden haben das Recht, jederzeit in die sie betreffenden
+Aufzeichnungen Einsicht zu nehmen.
+4 Überstunden sind im Verlauf des Kalenderjahrs mit zusätzlicher Freizeit oder zusätzlichen Ferien von
 
-befindet, wird nicht an die Ferien angerechnet, sofern der Arbeitnehmer auch während dieser Zeit für den
-Arbeitgeber Haushaltarbeiten besorgt oder Kinder beaufsichtigt.
+gleicher Dauer zu kompensieren oder durch eine Lohnzahlung mit einem Zuschlag von 25 Prozent zum
+Stundenlohn abzugelten.
+5 Für die Abgeltung nach Absatz 4 gilt der 180. Teil des Monatslohns bzw. der 2160. Teil des Jahreslohns
+
+als Stundenlohn.
+6 Bei befristeten Arbeitsverhältnissen muss die Kompensation oder die Abgeltung spätestens bei
+
+Beendigung des Arbeitsverhältnisses erfolgen.
 Art. 17
-3. Erholung
-1 Die Ferien dürfen während der Dauer des Arbeitsverhältnisses nicht durch Geldleistungen oder andere
+Aus- und Weiterbildung
+1 Die Arbeitgeberin oder der Arbeitgeber fördert die Aus- und Weiterbildung im Rahmen des betrieblich
 
-Vergütungen abgegolten werden.
-2 Arbeitnehmern, die nur während eines Teils der normalen Arbeitszeit oder stundenweise beschäftigt
+Möglichen.
+2 Aus- und Weiterbildungen gelten als Arbeitszeit, wenn die Arbeitgeberin oder der Arbeitgeber ihren
 
-sind (Teilzeitarbeitnehmer), kann mit ihrem Einverständnis anstelle der Ferien folgende
-Ferienentschädigung ausgerichtet werden:
-a
+Besuch anordnet oder während der Arbeitszeit bewilligt.
+3 Im Übrigen besteht kein Anspruch der Arbeitnehmenden auf Anrechnung von Aus- und Weiterbildung
 
-mindestens acht Prozent des Bruttolohns bei einem Ferienanspruch von vier Wochen,
-
-b
-
-mindestens zehn Prozent des Bruttolohns bei einem Ferienanspruch von fünf Wochen.
-
-3 Leistet der Arbeitnehmer während den Ferien entgeltliche Arbeit für einen Dritten und werden dadurch
-
-die berechtigten Interessen des Arbeitgebers verletzt, kann dieser den Ferienlohn verweigern, bzw. bereits
-bezahlten Ferienlohn zurückverlangen.
-III. Entlöhnung
+als Arbeitszeit.
+4. Freie Tage, Ferien und Urlaub
 Art. 18
-Lohn
-1. Grundsätze
-1 Der Lohn muss vor dem Stellenantritt zwischen den Parteien schriftlich vereinbart werden und besteht in
+Freie Tage
+1 Die Arbeitnehmenden haben Anspruch auf zwei freie Tage pro Woche.
+2 Ein freier Tag pro Woche kann auf zwei Halbtage verteilt werden.
+3 Die Arbeitgeberin oder der Arbeitgeber bestimmt den Zeitpunkt der freien Tage und nimmt dabei auf die
 
-der Regel aus Bar- und Naturallohn.
-2 Der Lohn ist auf Ende eines jeden Monats aufgrund einer schriftlichen Abrechnung auszuzahlen, aus
+Wünsche der Arbeitnehmenden Rücksicht.
+4 Alle zwei Wochen muss ein ganzer Ruhetag auf einen Sonntag fallen.
+5 Alle zwei Wochen muss mindestens ein ganzer Tag als Ruhetag bezogen werden, die übrigen Tage
 
-der Bruttolohn, Abzüge, nicht beanspruchte Naturalleistungen und geleistete Überstundenarbeit ersichtlich
-sind.
+können innerhalb der kommenden drei Monate bezogen werden.
 Art. 19
-2. Bar- und Naturallohn
-1 Als Barlohn gilt der vereinbarte Betrag, der sich im Rahmen der ortsüblichen Ansätze nach Alter und
+Auszahlung freier Tage
+1 Eine Auszahlung anstelle der Gewährung von freien Tagen ist unter Vorbehalt von Artikel 18 Absatz 5
 
-beruflicher Erfahrung sowie nach den Anforderungen der Stelle richtet.
-2 Der Naturallohn besteht in der Regel aus der Abgabe von Verpflegung, der Gewährung von Unterkunft
+möglich bei der Auflösung des Arbeitsverhältnisses und bei befristeten Arbeitsverhältnissen von höchstens
+drei Monaten Dauer.
+2 Für die Abgeltung nach Absatz 1 gilt der 30. Teil des Monatslohns bzw. der 365. Teil des Jahreslohns
 
-sowie der Pflege der persönlichen Wäsche des Arbeitnehmers.
-
-3 Fehlt der Naturallohn oder wird er nur teilweise geleistet, tritt an seine Stelle eine entsprechende
-
-Barentschädigung nach den Ansätzen der Alters- und Hinterlassenenversicherung (AHV).
+als Tageslohn.
 Art. 20
-Anforderungen an Unterkunft und Verpflegung
-1 Die Kost muss gesund und ausreichend sein, der allgemeinen Führung des Haushalts entsprechen und
+Sonntage und öffentliche Feiertage
+1 An Sonntagen und öffentlichen Feiertagen sind die Arbeiten auf das notwendige Minimum zu
 
-zu geregelten Zeiten eingenommen werden können.
-2 Der in Hausgemeinschaft mit dem Arbeitgeber lebende Arbeitnehmer hat Anspruch auf ein eigenes
+beschränken. Als öffentliche Feiertage gelten: Neujahrstag, 2. Januar, Karfreitag, Ostern, Ostermontag,
+Auffahrt, Pfingsten, Pfingstmontag, 1. August, Eidgenössischer Dank-, Buss- und Bettag, Weihnachten
+und 26. Dezember.
 
-Zimmer, das den gesundheitspolizeilichen Vorschriften entspricht sowie wohnlich eingerichtet und gut
-beheiz- und beleuchtbar ist.
-3 Dem Arbeitnehmer sind ausreichende Wasch- und Badegelegenheiten zur Verfügung zu stellen.
+2 Umfasst die Arbeitszeit nicht mehr als vier Stunden, zählt dieser Feiertag als halber Arbeitstag, auch
+
+wenn die Arbeit sowohl am Morgen als auch am Abend anfällt. Dieser halbe Arbeitstag muss als halber
+freier Tag nachgewährt werden.
+3 Öffentliche Feiertage, die in die Ferien fallen, gelten nicht als Ferientage.
 
 Art. 21
-Lohnzahlung während Ferien, Freizeit und Urlaub
-Während den Ferien, der Freizeit und des Urlaubs sind der Barlohn und eine Entschädigung für
-ausfallenden Naturallohn zu entrichten.
-Art. 22
-Lohn bei Verhinderung an der Arbeitsleistung
-1. Krankheit, Unfall
-1 Wird der Arbeitnehmer ohne sein Verschulden durch Krankheit oder Unfall an der Arbeitsleistung
+Ferien
+1 Arbeitnehmende haben Anspruch auf vier Wochen bezahlte Ferien pro Kalenderjahr.
+2 Sie haben Anspruch auf fünf Wochen bezahlte Ferien
 
-verhindert, hat er Anspruch auf den Barlohn und gegebenenfalls eine Vergütung für ausfallenden
-Naturallohn, sofern das Arbeitsverhältnis mehr als drei Monate gedauert hat oder für mehr als drei Monate
-eingegangen wurde, und zwar für:
 a
 
-drei Wochen im ersten Anstellungsjahr,
+bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden,
 
 b
 
-einen Monat im zweiten Anstellungsjahr,
+vom Kalenderjahr an, in dem sie das 50. Altersjahr vollenden.
+
+3 Für ein angebrochenes Jahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im
+
+betreffenden Kalenderjahr zu gewähren.
+4 Mindestens zwei Ferienwochen pro Jahr müssen zusammenhängen.
+5 Die Arbeitgeberin oder der Arbeitgeber hat für jeden Arbeitnehmenden dessen Ferienguthaben
+
+schriftlich aufzuzeichnen. Die Arbeitnehmenden haben das Recht, jederzeit in die sie betreffenden
+Aufzeichnungen Einsicht zu nehmen.
+6 Die Arbeitgeberin oder der Arbeitgeber bestimmt den Zeitpunkt der Ferien und nimmt dabei auf die
+
+Wünsche der Arbeitnehmenden Rücksicht.
+Art. 22
+Bezahlter Urlaub
+1 Die Arbeitnehmenden haben Anspruch auf bezahlten Urlaub von
+
+a
+
+drei Tagen bei eigener Heirat oder Eintragung der Partnerschaft, Tod des Ehegatten, Tod der
+eingetragenen Partnerin oder des eingetragenen Partners, Tod eines Kindes, Adoptivkindes oder
+eines Elternteils,
+
+b
+
+einem Tag bei Taufe oder Heirat eines Kindes oder Adoptivkindes, Wechsel der eigenen
+Wohnung und Tod eines Geschwisters, eines Schwiegerelternteils, einer Schwägerin oder eines
+Schwagers.
+
+2 Arbeitnehmer haben Anspruch auf bezahlten Urlaub von zwei Tagen bei der Geburt eines eigenen
+
+Kindes.
+Art. 23
+Mutterschaftsurlaub
+Die Arbeitnehmerin hat nach der Geburt Anspruch auf einen Mutterschaftsurlaub von mindestens 14
+Wochen.
+Art. 24
+Verbot der Anrechnung
+Freie Tage, Ferien und Urlaub dürfen nicht aneinander angerechnet werden.
+Art. 25
+Unterkunft und Verpflegung
+1 Der Anspruch auf Unterkunft und Verpflegung dauert während freier Tage, Ferien und Urlaub an.
+2 Wird die Verpflegung nicht bezogen, ist eine Entschädigung nach den Ansätzen der AHV geschuldet.
+
+5. Lohn und Dienstaltersgeschenk
+Art. 26
+Höhe des Lohnes
+1 Der Lohn entspricht den Aufgaben, der Ausbildung und den Fähigkeiten der Arbeitnehmenden.
+
+2 Er ist jährlich zu überprüfen. Eine Anpassung berücksichtigt die Leistungen, die Dienstjahre und die
+
+Teuerung.
+3 Ohne anderslautende schriftliche Abrede gelten die Ansätze der «Lohnrichtlinie für Arbeitnehmende»
+
+gemäss Anhang zu diesem Normalarbeitsvertrag.
+4 Frauen und Männer, die gleichwertige Arbeit leisten, haben Anspruch auf den gleichen Lohn.
+5 Kann die Arbeit infolge Verschuldens der Arbeitgeberin oder des Arbeitgebers nicht geleistet werden
+
+oder kommt sie oder er aus anderen Gründen mit der Annahme der Arbeitsleistung in Verzug, so bleibt sie
+oder er zur Entrichtung des Lohns verpflichtet, ohne dass die Arbeitnehmenden zur Nachleistung
+verpflichtet sind. Dies gilt insbesondere für die vereinbarte Arbeitszeit.
+Art. 27
+Zulagen
+1 Familien- und Kinderzulagen sind zusätzlich zum vereinbarten Lohn auszurichten.
+2 Sie dürfen weder bei der Festsetzung des Lohns berücksichtigt noch von diesem abgezogen werden.
+
+Art. 28
+Hausgemeinschaft
+1 Leben die Arbeitnehmenden in Hausgemeinschaft mit der Arbeitgeberin oder dem Arbeitgeber, sind
+
+Unterkunft und Verpflegung Teil des Lohns.
+2 Der Lohnanteil für Unterkunft und Verpflegung berechnet sich nach den Ansätzen der AHV.
+
+Art. 29
+Auszahlung des Lohnes
+1 Der Lohn ist samt allfälligen Zulagen spätestens am Ende jedes Monats auszuzahlen.
+2 Der Zeitpunkt der Auszahlung des 13. Monatslohns wird durch die Arbeitgeberin oder den Arbeitgeber
+
+nach Rücksprache mit den Arbeitnehmenden bestimmt. Die Auszahlung muss im laufenden Jahr erfolgen.
+3 Spätestens bei der Auszahlung ist eine schriftliche Lohnabrechnung zu übergeben mit folgenden
+
+Angaben:
+a
+
+Lohn des Monats mit allen Abzügen und Zuschlägen,
+
+b
+
+geleistete und kompensierte Überstunden,
 
 c
 
-zwei Monate im dritten bis zum vierten Anstellungsjahr,
+bezogene Ferien und freie Tage.
+
+Art. 30
+Lohnrückbehalt
+1 Vom ersten Monatslohn dürfen zurückbehalten werden
+
+a
+
+von der Arbeitgeberin oder dem Arbeitgeber vorgeschossene Auslagen für die Vermittlung der
+Stelle und die Anreise zum Stellenantritt,
+
+b
+
+bis ein Viertel des ersten Monatslohns als Sicherheit für andere Forderungen der Arbeitgeberin
+oder des Arbeitgebers.
+
+2 Der Lohnrückbehalt darf insgesamt die Hälfte des ersten Monatslohns nicht überschreiten.
+3 Er ist nach den Bestimmungen über die Kaution gemäss Artikel 330 OR zu verwalten.
+
+Art. 31
+Lohn bei Arbeitsverhinderung
+1 Die Arbeitnehmenden haben Anspruch auf Lohnfortzahlung, sofern das Arbeitsverhältnis mehr als drei
+
+Monate gedauert hat oder für mehr als drei Monate eingegangen worden ist.
+2 Der Anspruch entsteht, wenn die Arbeitnehmenden ohne ihr Verschulden an der Arbeitsleistung
+
+verhindert sind aus Gründen wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines
+öffentlichen Amtes.
+3 Er beträgt
+
+a
+
+einen Monat im ersten und zweiten Dienstjahr,
+
+b
+
+zwei Monate vom dritten bis fünften Dienstjahr,
+
+c
+
+drei Monate vom sechsten bis zehnten Dienstjahr,
 
 d
 
-drei Monate vom fünften bis zum neunten Anstellungsjahr,
+vier Monate ab dem elften Dienstjahr.
+
+Art. 32
+Lohn bei Schwangerschaft und Mutterschaft
+1 Ist die Arbeitnehmerin wegen der Schwangerschaft an der Arbeitsleistung verhindert, hat die
+
+Arbeitgeberin oder der Arbeitgeber den Lohn im Umfang gemäss Artikel 31 Absatz 3 dieses
+Normalarbeitsvertrags zu entrichten.
+2 Die Mutterschaftsentschädigung richtet sich nach dem Bundesgesetz vom 25. September 1952 über
+
+den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) [SR 834.1].
+Art. 33
+Anspruch der Arbeitgeberin oder des Arbeitgebers
+Die Arbeitgeberin oder der Arbeitgeber hat Anspruch auf die Lohnausfallentschädigung aus einer
+Erwerbsausfallversicherung im Umfang der Lohnfortzahlungspflicht, sofern sie oder er mindestens die
+Hälfte der Prämien bezahlt hat.
+Art. 34
+Dienstaltersgeschenk
+1 Die Arbeitnehmenden haben Anspruch auf folgende Dienstaltersgeschenke
+
+a
+
+nach fünf Dienstjahren ein Fünftel des Monatslohns,
+
+b
+
+nach zehn Dienstjahren ein Drittel des Monatslohns,
+
+c
+
+nach 15 Dienstjahren die Hälfte des Monatslohns,
+
+d
+
+nach 20 Dienstjahren drei Viertel des Monatslohns,
 
 e
 
-vier Monate vom zehnten bis zum 14. Anstellungsjahr,
+nach 25 Dienstjahren einen Monatslohn.
 
-f
+2 Sie können das Dienstaltersgeschenk ganz oder teilweise in der Form von Ferien beziehen. Dabei
 
-fünf Monate vom 15. bis zum 19. Anstellungsjahr,
+entspricht ein Monatslohn Ferien von 22 Arbeitstagen.
+3 Wollen sie das Dienstaltersgeschenk ganz oder teilweise in der Form von Ferien beziehen, teilen sie
 
-g
-
-sechs Monate vom 20. bis zum 24. Anstellungsjahr,
-
-h
-
-sieben Monate vom 25. bis zum 29. Anstellungsjahr,
-
-i
-
-acht Monate vom 30. bis zum 34. Anstellungsjahr,
-
-j
-
-neun Monate vom 35. bis zum 39. Anstellungsjahr,
-
-k
-
-zehn Monate ab dem 40. Anstellungsjahr.
-
-2 Das von der Krankenkasse oder der Unfallversicherung geleistete Taggeld kann von dem zu
-
-bezahlenden Lohn in Abzug gebracht werden.
-Art. 23
-2. Andere Gründe
-1 Die Lohnzahlung bei Verhinderung des Arbeitnehmers ohne sein Verschulden aus anderen, in seiner
-
-Person liegenden Gründen richtet sich nach den Bestimmungen von Artikel 324 a OR [SR 220].
-2 Vorbehalten bleiben die Vorschriften der Erwerbsersatzordnung für Wehr- und Zivilschutzpflichtige [SR
-
-834.1].
-
-IV. Sozialversicherung
-Art. 24
-Krankenversicherung
-1. Krankentaggeldversicherung
-1 Der Arbeitgeber hat zugunsten des Arbeitnehmers eine Krankentaggeldversicherung abzuschliessen,
-
-die während 720 Tagen innerhalb von 900 aufeinanderfolgenden Tagen 80 Prozent des vereinbarten Barund Naturallohns deckt.
-2 Die Krankentaggeldversicherung hat bei Schwangerschaft und Niederkunft der Arbeitnehmerin
-
-mindestens während zehn Wochen 80 Prozent des vereinbarten Bar- und Naturallohns zu gewähren,
-sofern die Versicherte bis zum Tag ihrer Niederkunft während wenigstens 270 Tagen versichert war.
-3 Die Prämien sind von Arbeitgeber und Arbeitnehmer je zur Hälfte zu tragen.
-
-Art. 25
-2. Krankenpflegeversicherung
-1 Der Arbeitnehmer hat sich bei einer anerkannten Krankenkasse für folgende Leistungen zu versichern:
+dies der Arbeitgeberin oder dem Arbeitgeber rechtzeitig mit.
+6. Vorsorge
+Art. 35
+Grundsatz
+1 Die Arbeitgeberin oder der Arbeitgeber meldet die Arbeitnehmenden bei ihrer AHV-Ausgleichskasse an.
+2 Sie oder er hat die Arbeitnehmenden
 
 a
 
-Kosten für ärztliche Behandlung und Arzneien,
+gemäss der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und
+Invalidenvorsorge einer Pensionskasse anzuschliessen,
 
 b
 
-Spitalkosten der allgemeinen Abteilung der Spitäler, die der kantonalen Taxordnung unterstehen.
-
-2 Er ist durch den Arbeitgeber bei Abschluss des Arbeitsvertrags auf diese Pflicht aufmerksam zu
-
-machen.
-3 Unterlässt es der Arbeitnehmer, sich zu versichern, hat der Arbeitgeber im Einvernehmen mit dem
-
-Arbeitnehmer eine entsprechende Krankenpflegeversicherung abzuschliessen.
-4 Der Arbeitgeber hat die Hälfte der Prämien für den in Hausgemeinschaft aufgenommenen Arbeitnehmer
-
-zu bezahlen.
-Art. 26
-Unfallversicherung
-1 Der Arbeitgeber ist verpflichtet, alle Arbeitnehmer nach den Vorschriften des Bundesgesetzes vom 20.
-
-März 1981 über die Unfallversicherung (UVG [SR 832.20]) bei einer anerkannten Krankenkasse oder
-Unfallversicherungsgesellschaft für Berufs- und Nichtberufsunfälle zu versichern.
-2 Arbeitnehmer, deren wöchentliche Arbeitszeit bei einem Arbeitgeber weniger als zwölf Stunden beträgt,
-
-sind nur für Berufsunfälle zu versichern. Als Berufsunfälle gelten für diese Arbeitnehmer auch Unfälle auf
-dem Arbeitsweg.
-3 Die Prämie für die Versicherung der Berufsunfälle und Berufskrankheiten trägt der Arbeitgeber,
-
-diejenigen für Nichtberufsunfälle der Arbeitnehmer.
-Art. 27
-Berufliche Vorsorge
-1 Der Arbeitgeber ist verpflichtet, alle der obligatorischen Vorsorge unterstellten Arbeitnehmer nach den
-
-Vorschriften des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge (BVG [SR 831.40]) bei einer registrierten Vorsorgeeinrichtung zu versichern.
-2 Der Arbeitgeber hat mindestens gleich hohe Beiträge zu entrichten wie der Arbeitnehmer.
-
-Art. 28
-Übrige gesetzliche Beiträge
-1 Der Arbeitgeber hat vom Bruttolohn (Bar- und Naturallohn) des Arbeitnehmers die übrigen gesetzlichen
-
-Beiträge an seine Ausgleichskasse zu überweisen.
-2 Die Beitragspflicht richtet sich insbesondere nach den Vorschriften über die Alters-, Hinterlassenen- und
-
-Invalidenversicherung, die Erwerbsersatzordnung, die Arbeitslosenversicherung sowie über die
-Familienausgleichskassen.
-V. Dauer des Arbeitsverhältnisses
-Art. 29
-Vorstellung, Probezeit
-1 Veranlasst der Arbeitgeber vor Vertragsabschluss, dass der Arbeitnehmer sich persönlich vorstellt, hat
-
-er diesem die Fahrkosten öffentlicher schweizerischer Verkehrsmittel zu vergüten.
-2 Der erste Monat des Arbeitsverhältnisses gilt als Probezeit.
-3 Während der Probezeit steht es jeder Partei frei, mit sieben Tagen Kündigungsfrist auf das Ende der
-
-Arbeitswoche zu kündigen.
-Art. 30
-Kündigung nach Ablauf der Probezeit
-1 Nach Ablauf der Probezeit kann das Arbeitsverhältnis im ersten Dienstjahr auf das Ende des auf die
-
-Kündigung folgenden Monats gekündigt werden.
-2 Hat das Arbeitsverhältnis mehr als ein Jahr gedauert, kann es im zweiten bis und mit dem neunten
-
-Dienstjahr mit einer Kündigungsfrist von zwei Monaten und nachher mit einer solchen von drei Monaten je
-auf das Ende eines Monats gekündigt werden.
-3 Der Arbeitnehmer ist am letzten Tag des Arbeitsverhältnisses zu entlassen; fällt dieser Tag auf einen
-
-Sonntag oder gesetzlich anerkannten Freitag, ist der Austritt auf den vorangehenden Werktag
-vorzuverlegen.
-Art. 31
-Kündigung zur Unzeit
-1 Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis nicht kündigen:
-
-a
-
-während des obligatorischen schweizerischen Militär- und Zivilschutzdienstes des Arbeitnehmers
-und, sofern die Dienstleistung mehr als zwölf Tage dauert, vier Wochen vorher und nachher,
-
-b
-
-in den ersten vier Wochen einer durch unverschuldete Krankheit oder unverschuldeten Unfall
-verursachten Arbeitsunfähigkeit des Arbeitnehmers, vom zweiten Dienstjahr an in den ersten
-acht Wochen,
+gegen Erwerbsausfall infolge Krankheit zu versichern, sofern eine solche Versicherung nicht
+bereits besteht,
 
 c
 
-in den acht Wochen vor und nach der Niederkunft einer Arbeitnehmerin,
+mit einer Unfallversicherung gemäss der Bundesgesetzgebung über die Unfallversicherung zu
+schützen.
+
+Art. 36
+Krankenversicherung
+1 Das nach Artikel 35 Absatz 2 Buchstabe b zu versichernde Krankentaggeld beträgt 80 Prozent des
+
+Bruttolohns mit einer Wartefrist von 30 Tagen für eine Bezugsdauer von 720 Tagen (abzüglich Wartefrist)
+innerhalb von 900 Kalendertagen.
+
+2 Die Arbeitgeberin oder der Arbeitgeber erbringt bei fehlender Krankentaggeldversicherung die gleichen
+
+Leistungen.
+3 Die Arbeitgeberin oder der Arbeitgeber überprüft, ob die Arbeitnehmenden die obligatorische
+
+Krankenpflegeversicherung gemäss den Bestimmungen der Bundesgesetzgebung über die
+Krankenversicherung abgeschlossen haben.
+Art. 37
+Sozialversicherungsprämien
+1 Die Arbeitgeberin oder der Arbeitgeber übernimmt mindestens die Hälfte der
+
+Sozialversicherungsprämien.
+2 Die Arbeitnehmenden übernehmen die Prämie für die Nichtberufsunfallversicherung.
+
+Art. 38
+Abgangsentschädigung
+1 Arbeitnehmende, die mindestens 50 Jahre alt sind, haben Anspruch auf folgende
+
+Abgangsentschädigungen:
+a
+
+für 20 bis 25 Dienstjahre zwei Monatslöhne,
+
+b
+
+für 26 bis 30 Dienstjahre drei Monatslöhne,
+
+c
+
+für 31 bis 35 Dienstjahre vier Monatslöhne,
 
 d
 
-in den ersten vier Wochen einer von der zuständigen Bundesbehörde angeordneten
-Dienstleistung des Arbeitnehmers für eine Hilfsaktion im Ausland.
+für 36 bis 40 Dienstjahre fünf Monatslöhne,
 
-2 Die Kündigung, die während einer Sperrfrist erklärt wird, ist nichtig; ist dagegen die Kündigung vor
+e
 
-Beginn einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht abgelaufen, wird deren
-Ablauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt.
-3 Fällt das Ende der festgesetzten Kündigungsfrist nicht mit dem Ende des Monats zusammen, verlängert
+für über 40 Dienstjahre sechs Monatslöhne.
 
-sich die Kündigungsfrist bis zum nächstfolgenden Monatsende.
-Art. 32
-Fristlose Entlassung
-1 Aus wichtigen Gründen können der Arbeitgeber wie der Arbeitnehmer das Arbeitsverhältnis fristlos
+2 Im Übrigen richtet sich die Pflicht der Arbeitgeberin oder des Arbeitgebers zur Entrichtung einer
 
-auflösen.
-2 Es gelten die Bestimmungen der Artikel 337–337 d OR [SR 220].
-
-Art. 33
-Ungerechtfertigte Entlassung
-1 Entlässt der Arbeitgeber den Arbeitnehmer ungerechtfertigt fristlos, hat dieser Anspruch auf den Barlohn
-
-und die Vergütung für den ausfallenden Naturallohn bis zum Ablauf der Kündigungsfrist oder bei fester
-Vertragsdauer bis zum Ablauf des Vertrags.
-2 Der Arbeitnehmer kann den Ersatz allfälliger übriger aus dem Arbeitsverhältnis erwachsender Vorteile
-
-nur soweit geltend machen, als er ohne die fristlose Entlassung darauf Anspruch gehabt hätte.
-Art. 34
-Nichtantritt, ungerechtfertigtes Verlassen der Arbeitsstelle
-1 Tritt der Arbeitnehmer ohne wichtigen Grund die Arbeitsstelle nicht an oder verlässt er sie fristlos, hat
-
-der Arbeitgeber Anspruch auf eine Entschädigung, die einem Viertel des Barlohns für einen Monat
-entspricht; ausserdem hat er Anspruch auf Ersatz weiteren Schadens.
-2 Ist dem Arbeitgeber kein Schaden oder ein geringerer Schaden erwachsen, kann der Richter die
-
-Entschädigung nach seinem Ermessen herabsetzen.
-3 Erlischt der Anspruch auf Entschädigung nicht durch Verrechnung, ist er durch Klage oder Betreibung
-
-innert 30 Tagen seit dem Nichtantritt oder Verlassen der Arbeitsstelle geltend zu machen; andernfalls ist
-
-der Anspruch verwirkt.
-Art. 35
-Zeugnis
-1 Der Arbeitnehmer kann jederzeit vom Arbeitgeber ein Zeugnis verlangen, das sich über die Art und
-
-Dauer des Arbeitsverhältnisses sowie über seine Leistungen und sein Verhalten ausspricht.
-2 Auf besonderes Verlangen des Arbeitnehmers hat sich das Zeugnis auf Angaben über die Art und Dauer
-
-des Arbeitsverhältnisses zu beschränken.
-Art. 36
-Abgangsentschädigung
-1 Endigt das Arbeitsverhältnis eines mindestens 50 Jahre alten Arbeitnehmers nach 20 oder mehr
-
-Dienstjahren, hat ihm der Arbeitgeber eine Abgangsentschädigung in Monatslöhnen auszurichten, deren
-Zahl sich nach dem Alter und den Anstellungsjahren richtet und in der Tabelle im Anhang festgelegt ist.
-2 Die Monatslöhne umfassen den Bar- und den Naturallohn.
-3 Im übrigen richtet sich die Pflicht des Arbeitgebers zur Entrichtung einer Abgangsentschädigung,
-
-namentlich auch deren Herabsetzung oder Wegfall aufgrund seiner Zuwendungen an eine
-Vorsorgeeinrichtung, nach den Artikeln 339 b ff. OR [SR 220].
-VI. Schlussbestimmungen
-Art. 37
-Vorbehalt des Arbeitsvertragsrechts
-1 Soweit dieser Normalarbeitsvertrag keine Bestimmungen enthält und die Parteien keine zulässigen
-
-Abreden getroffen haben, gelten die Vorschriften über den Arbeitsvertrag des OR [SR 220] sowie des
-Bundesgesetzes vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz [SR
-822.11]).
-2 Von den in Artikel 361 OR genannten Vorschriften und den entsprechenden Bestimmungen dieses
-
-Normalarbeitsvertrags darf weder zuungunsten des Arbeitgebers noch des Arbeitnehmers abgewichen
-werden.
-3 Die in Artikel 362 OR genannten Vorschriften und die entsprechenden Bestimmungen dieses
-
-Normalarbeitsvertrags dürfen nicht zuungunsten des Arbeitnehmers abgeändert werden.
-Art. 38
-Aushändigung des Normalarbeitsvertrags
-1 Der Arbeitgeber hat dem Arbeitnehmer bei Vertragsabschluss ein Exemplar des Normalarbeitsvertrags
-
-auszuhändigen.
-2 Bei bestehenden Arbeitsverhältnissen hat der Arbeitgeber dem Arbeitnehmer den neuen
-
-Normalarbeitsvertrag auf den Zeitpunkt des Inkrafttretens zu übergeben.
-3 Dieser Normalarbeitsvertrag kann bei der Staatskanzlei in Bern bezogen werden.
-
+Abgangsentschädigung, namentlich auch der Wegfall der Entschädigung infolge Ersatzleistungen, nach
+Artikel 339b ff. OR.
+7. Gesundheitsschutz
 Art. 39
-Zivilrechtspflege
-Die Zivilrechtspflege wird durch Artikel 343 OR [SR 220] geregelt.
+Einsatz
+Die Arbeitgeberinnen und Arbeitgeber setzen die Arbeitnehmenden ihren Fähigkeiten entsprechend und
+gemäss den Bedürfnissen des Betriebes ein.
 Art. 40
-Aufhebung früherer Vorschriften
-Der Normalarbeitsvertrag vom 27. Dezember 1972 für hauswirtschaftliche Arbeitnehmer wird aufgehoben.
+Meldung der Arbeitsunfähigkeit
+1 Die Arbeitnehmenden melden eine allfällige Arbeitsunfähigkeit sofort der Arbeitgeberin oder dem
+
+Arbeitgeber.
+2 Sie legen unaufgefordert ein Arztzeugnis vor, wenn die Arbeitsunfähigkeit mehr als drei Arbeitstage
+
+dauert.
+3 Die Arbeitgeberin oder der Arbeitgeber behält sich vor, vertrauensärztliche Untersuchungen
+
+anzuordnen. Die Arbeitnehmenden verpflichten sich, bei Anordnung einer vertrauensärztlichen
+Untersuchung die entsprechenden Untersuchungsmassnahmen durch die Vertrauensärztin oder den
+Vertrauensarzt zuzulassen.
 Art. 41
+Schutz für schwangere Frauen und stillende Mütter
+1 Für arbeitende schwangere Frauen und stillende Mütter sind die Schutzbestimmungen des ArG [SR
+
+822.1] und der Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArgV 1) [SR 822.111] anwendbar.
+2 Schwangere dürfen jederzeit auf blosse Anzeige hin von der Arbeit fern bleiben oder sie verlassen.
+
+Müttern ist die für das Stillen erforderliche Zeit zu gewähren.
+Art. 42
+Schutz für Jugendliche
+Für jugendliche Arbeitnehmende sind die Schutzbestimmungen des ArG und der ArgV 1 anwendbar.
+
+Art. 43
+Schutz für Arbeitnehmende mit Familienpflichten
+Für Arbeitnehmende mit Familienpflichten sind die Schutzbestimmungen des ArG und der ArgV 1
+anwendbar.
+Art. 44
+Arbeitssicherheit und Arbeitshygiene
+1 Die Arbeitgeberinnen und Arbeitgeber haben ausreichende Massnahmen zur Sicherung der
+
+Arbeitshygiene, der Arbeitssicherheit, der Unfall- und der allgemeinen Schadensverhütung zu ergreifen,
+um das Leben und die Gesundheit der Arbeitnehmenden zu schützen.
+2 Die Massnahmen sind von den Arbeitnehmenden einzuhalten und zu unterstützen.
+
+8. Zeugnis, Haftung und Gerichtsstand
+Art. 45
+Zeugnis
+1 Die Arbeitnehmenden können jederzeit von der Arbeitgeberin oder dem Arbeitgeber ein Zeugnis
+
+verlangen, das sich über die Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr
+Verhalten ausspricht.
+2 Auf besonderes Verlangen der Arbeitnehmenden hat sich das Zeugnis auf Angaben über die Art und
+
+Dauer des Arbeitsverhältnisses zu beschränken.
+Art. 46
+Haftung der Arbeitnehmenden
+1 Die Arbeitnehmenden sind für den Schaden verantwortlich, den sie absichtlich oder grobfahrlässig der
+
+Arbeitgeberin oder dem Arbeitgeber zufügen.
+2 Sie melden verursachte Schäden sofort der Arbeitgeberin oder dem Arbeitgeber.
+
+Art. 47
+Gerichtsstand
+Klagen über Streitigkeiten aus dem Arbeitsverhältnis können entweder beim Gericht am Wohnsitz bzw.
+Sitz der beklagten Partei oder beim Gericht am Arbeitsort eingereicht werden.
+9. Übergangs- und Schlussbestimmungen
+Art. 48
+Bestehende Arbeitsverhältnisse
+1 Der vorliegende Normalarbeitsvertrag ist auch auf bestehende Arbeitsverhältnisse anwendbar.
+2 Werden bestehende schriftliche Arbeitsverträge bis zum 31. Dezember 2007 nicht erneuert, gilt der
+
+vorliegende Normalarbeitsvertrag.
+Art. 49
+Aufhebung eines Erlasses
+Der Regierungsratsbeschluss vom 12. August 1987 betreffend Normalarbeitsvertrag für
+hauswirtschaftliche Arbeitnehmer (BSG 222.153.22) wird aufgehoben.
+Art. 50
 Inkrafttreten
-1 Dieser Normalarbeitsvertrag tritt auf den 20. August 1987 in Kraft.
-2 Er ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-
-Bern, 12. August 1987
-
+Dieser Normalarbeitsvertrag tritt am 1. Juli 2007 in Kraft.
+Bern, 25. April 2007
 Im Namen des Regierungsrates
-Der Präsident: Müller
+Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-Anhang I
-Tabelle für die Berechnung der Abgangsentschädigung nach Artikel 36
 
-Beispiel: Das Arbeitsverhältnis einer 65jährigen Hausangestellten endigt nach 25 Anstellungsjahren. Sie
-hat demnach Anspruch auf eine Abgangsentschädigung in der Höhe von 6 Monatslöhnen.
-Anhang II
-12.8.1987 RRB
-GS 1987/226, in Kraft am 20. 8. 1987
+Anhang 1
+zu Artikel 26 Absatz 3
+Lohnrichtlinie für Hauswirtschaftliche Arbeitnehmende im Monatslohn
+Bruttolohn
+
+Stellen- bezeichnung Beschreibung
+
+Bemerkungen
+
+A CHF 2400.–
+× 13
+
+HW-Mitarbeiter/in
+
+Angelernte/r Mitarbeiter/in in
+klar umgrenztem
+Aufgabenbereich, einfache
+normal belastende
+Routinearbeiten, geringe
+Verantwortung
+
+Mitarbeiter/in ohne
+Berufsausbildung, unter
+18 Jahren
+
+B CHF 3300.–
+× 13
+
+HW-Mitarbeiter/in
+
+Angelernte/r Mitarbeiter/in in
+klar umgrenztem
+Aufgabenbereich, einfach
+normal belastende
+Routinearbeiten, geringe
+Verantwortung
+
+Mitarbeiter/in ohne
+Berufsausbildung
+
+C CHF 3800.–
+× 13
+
+HW-Mitarbeiter/in
+
+HW-Mitarbeiter/in mit
+Mitarbeiter/in mit
+vermehrter Verantwortung und hauswirtschaftlicher
+Selbstständigkeit in mehreren Berufsausbildung
+Aufgabengebieten und mit
+körperlicher Belastung. Kann
+Hausfrau und Mutter
+selbstständig für eine gewisse
+Zeit vertreten
+
+D CHF 4200.–
+× 13
+
+HW-Mitarbeiter/in
+
+Selbstständige Übernahme
+Mitarbeiter/in mit
+und Ausführung von
+anspruchsvollerer
+besonderen Aufgaben mit
+hauswirtschaftlicher
+erhöhten Anforderungen
+Berufsausbildung
+bezüglich (Führungs)Verantwortung,
+Selbstständigkeit oder
+Belastung. Kann Hausfrau und
+Mutter selbstständig vertreten.
+Berufsausbildung oder
+angelernte/r
+Hauswirtschaftsmitarbeiter/in
+mit Weiterbildung im
+Fachbereich und mit Praxis
+
+Lohnrichtlinie für hauswirtschaftliche Arbeitnehmende im Grossbetrieb im Monatslohn
+Bruttolohn
+
+Stellen- bezeichnung
+
+Beschreibung
+
+Bemerkungen
+
+E CHF 3450.–
+× 13
+
+HW-Mitarbeiter/in
+
+Anfangslohn in einem
+Grossbetrieb
+
+Mitarbeiter/in mit
+abgeschlossener
+beruflicher Grundbildung
+im Bereich Hauswirtschaft
+
+F CHF 4600.–
+× 13
+
+HW-Mitarbeiter/in
+
+Lohn in einem
+Grossbetrieb für
+erfahrene/n,
+selbstständige/n HWMitarbeiter/in.
+
+Mitarbeiter/in mit
+abgeschlossener
+beruflicher Grundbildung
+im Bereich
+Hauswirtschaft,
+Weiterbildung im
+Fachbereich und mit
+mehrjähriger
+Berufserfahrung
+
+Lohnrichtlinie für Hauswirtschaftliche Arbeitnehmende im Stundenlohn
+Bei unregelmässiger Arbeitsleistung oder bei kurzem Arbeitseinsatz kann der Ferienlohnanteil auch mit
+jeder Lohnzahlung ausgerichtet werden. Dies ist schriftlich zwischen der Arbeitgeberin oder dem
+Arbeitgeber und den Arbeitnehmenden zu vereinbaren. In den monatlichen Lohnabrechnungen ist der
+Ferienlohnanteil separat auszuweisen. Der prozentuale Ferienlohnanteil ist von der Dauer des jährlichen
+
+Ferienanspruchs abhängig (8,33% bei 4 Wochen und 10,64% bei 5 Wochen).
+Beispiel für Berechnung Stundenlohn:
+25-jährige Arbeitnehmende, in Haushalt, ungelernt, vier Wochen Ferien/Jahr und Wochenpensum von
+sechs Stunden. Der Monatslohn entspricht Kategorie B.
+Jahreslohn
+
+CHF 3300 × 13
+
+CHF 42 900.00
+
+Monatslohn
+
+Jahreslohn : 12
+
+CHF 3 575.00
+
+Tageslohn
+
+Monatslohn : 21,7
+
+CHF 164.75
+
+Stundenlohn
+
+Tageslohn : 9
+
+CHF 18.30
+
+Der Stundenlohn enthält den Anteil am 13. Monatslohn.
+Lohnabrechnung für Frau/Herrn ...:
+Monat
+Geleistete Stundenanzahl
+
+25,2
+
+Bruttolohn (inkl. 13. Monatslohn) 18.30 × 25,2
+
+CHF 461.20
+
+Ferienlohnanteil (8,33%)
+
+CHF 38.40
+
+461.16 × 0,0833
+
+Total brutto
+
+CHF 499.60
+
+Kost und Logis
+Der Bruttolohn versteht sich ohne Kost und Logis. Werden Kost und Logis bezogen, so sind sie zum
+Ansatz von CHF 990.– pro Monat in Abzug zu bringen. Der Logisanteil beträgt CHF 345.–.
+Sozialabzüge
+AHV/IV/EO/AL-Prämien betragen 12,1 Prozent vom Bruttolohn und werden je zur Hälfte von der
+Arbeitgeberin oder dem Arbeitgeber und den Arbeitnehmenden übernommen. Die Abrechnung erfolgt über
+die AHV-Ausgleichskasse. Die berufliche Vorsorge (BVG) ist ab einem Mindestlohn obligatorisch und wird
+zur Hälfte von der Arbeitgeberin oder dem Arbeitgeber und von den Arbeitnehmenden übernommen. Über
+die Unfallversicherungspflicht (UVG) bestimmt der Normalarbeitsvertrag.
+Quellensteuer
+Die Arbeitgeberin oder der Arbeitgeber von voll- oder teilzeitlich beschäftigten Angestellten ohne
+Niederlassungsbewilligung ist verantwortlich für den Abzug der Quellensteuer.
+Lohnausweis
+Die Arbeitgeberin oder der Arbeitgeber ist verpflichtet, einen Lohnausweis auszufüllen. Formulare können
+bei den Gemeindekanzleien bezogen werden (für Privathaushalt).
+Ferien
+Anspruch auf vier Wochen zwischen dem 20. und 50. Altersjahr oder 8,33 Prozent auf Stundenlohn, fünf
+Wochen bis zum 20. und ab 50. Altersjahr oder 10,64 Prozent auf Stundenlohn.
+Zulagen
+sind im Bruttolohn nicht inbegriffen.
+Anhang 2
+25.4.2007 V
+BAG 07–46, in Kraft am 1. 7. 2007
