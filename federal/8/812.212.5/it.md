@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/519"
 title: "Ordinanza del 17 ottobre 2001 sulla pubblicità dei medicamenti (OPuM)"
 short: "OPuM"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20040901-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,21 +16,25 @@ sulla pubblicità dei medicamenti
 812.212.5
 
 (OPuM)
-del 17 ottobre 2001 (Stato 7 settembre 2004)
+del 17 ottobre 2001 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
-visti gli articoli 31-33 della legge del 15 dicembre 20001 sugli agenti terapeutici
+visti gli articoli 31–33 della legge del 15 dicembre 20001 sugli agenti terapeutici
 (LATer),
 ordina:
 
 Sezione 1: Disposizioni generali
 Art. 1
 
-Campo di applicazione
+Oggetto e campo d’applicazione2
 
 1 La presente ordinanza disciplina la pubblicità destinata al pubblico e professionale
 
 dei medicamenti pronti per l’uso della medicina umana e veterinaria.
+1bis Essa si applica per analogia anche alla pubblicità professionale e alla pubblicità
+
+destinata al pubblico di espianti standardizzati di cui all’articolo 3 lettera d della
+legge dell’8 ottobre 20043 sui trapianti.4
 2 Non si applica:
 
 a.
@@ -59,6 +63,24 @@ del mercato e la creazione di incentivi che hanno come obiettivo di influire
 sulla prescrizione, la dispensazione, la vendita, il consumo o l’impiego di
 medicamenti;
 
+RU 2001 3477
+1
+RS 812.21
+2
+Nuovo testo giusta il n. 3 dell’all. 7 dell’O del 16 mar. 2007 sui trapianti, in vigore
+dal 1° lug. 2007 (RS 810.211).
+3
+RS 810.21
+4
+Introdotto dal n. 3 dell’all. 7 dell’O del 16 mar. 2007 sui trapianti, in vigore dal
+1° lug. 2007 (RS 810.211).
+
+1
+
+812.212.5
+
+Sostanze terapeutiche
+
 b.
 
 pubblicità destinata al pubblico: la pubblicità dei medicamenti che si rivolge
@@ -67,16 +89,6 @@ al pubblico;
 c.
 
 pubblicità professionale: pubblicità dei medicamenti che si rivolge al personale specializzato autorizzato alla prescrizione, alla dispensazione o all’impiego professionale di medicamenti sotto la propria responsabilità.
-
-RU 2001 3477
-1
-RS 812.21
-
-1
-
-812.212.5
-
-Sostanze terapeutiche
 
 Sezione 2: Pubblicità professionale
 Art. 3
@@ -116,7 +128,9 @@ la pubblicità su oggetti;
 
 c.
 
-la pubblicità mediante l’impiego di mezzi audiovisivi e di altri supporti video, audio, di dati e mediante altri sistemi di trasmissione di dati, per esempio Internet;
+la pubblicità mediante l’impiego di mezzi audiovisivi e di altri supporti
+video, audio, di dati e mediante altri sistemi di trasmissione di dati, per
+esempio Internet;
 
 d.
 
@@ -151,27 +165,24 @@ Requisiti in materia di pubblicità professionale
 
 informazione sui medicamenti approvata dall’Istituto svizzero per gli agenti terapeutici (Istituto); in particolare possono essere pubblicizzate soltanto indicazioni e
 possibilità di impiego approvate dall’Istituto.
-2 Se l’informazione relativa al medicamento non è ancora pubblicata, il titolare
-
-dell’omologazione deve allegare alla pubblicità professionale l’intero contenuto
-dell’ultima informazione relativa al medicamento, approvata dall’Istituto.2
-3 Le affermazioni della pubblicità professionale devono essere formulate in termini
-
-precisi ed essere equilibrate, oggettivamente pertinenti e documentabili. Su richiesta,
-i documenti giustificativi devono essere messi a disposizione degli specialisti.
-2
 
 2
-
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
 
 Pubblicità dei medicamenti
 
 812.212.5
 
+2 Se l’informazione relativa al medicamento non è ancora pubblicata, il titolare
+
+dell’omologazione deve allegare alla pubblicità professionale l’intero contenuto
+dell’ultima informazione relativa al medicamento, approvata dall’Istituto.5
+3 Le affermazioni della pubblicità professionale devono essere formulate in termini
+
+precisi ed essere equilibrate, oggettivamente pertinenti e documentabili. Su richiesta,
+i documenti giustificativi devono essere messi a disposizione degli specialisti.
 4 La pubblicità deve essere riconoscibile come tale. I contributi redazionali devono
 
-essere chiaramente separati dalla pubblicità.3
+essere chiaramente separati dalla pubblicità.6
 5 Le affermazioni devono basarsi sullo stato attuale delle conoscenze scientifiche e
 
 farvi riferimento. La pubblicità può far riferimento soltanto a studi clinici eseguiti e
@@ -179,24 +190,33 @@ pubblicati o proposti per la pubblicazione secondo i criteri della Buona prassi 
 studi clinici (BPSC). Le pubblicazioni devono essere citate integralmente, con
 l’indicazione esatta della fonte. Nella pubblicità professionale occorre indicare che
 gli specialisti possono chiedere all’impresa una copia completa del rapporto
-d’esame.4
+d’esame.7
 6 Un medicamento, un’indicazione, un dosaggio, una formula galenica o un imbal-
 
 laggio possono essere reclamizzati come «nuovi» per la durata di un anno dalla
 prima omologazione in Svizzera. Dall’informazione deve risultare chiaramente in
-che cosa consiste la novità.5
+che cosa consiste la novità.8
 Art. 6
 
 Contenuto minimo della pubblicità professionale
 
 La pubblicità deve contenere almeno le indicazioni seguenti:
+
+5
+6
+7
+8
+9
+
 a.
 
 il nome del preparato (marca);
 
 b.
 
-i principi attivi con la sigla (DCI/INN o la designazione dell’edizione più recente della farmacopea; se dovessero mancare, altre sigle generalmente riconosciute e approvate dall’Istituto);
+i principi attivi con la sigla (DCI/INN o la designazione dell’edizione più
+recente della farmacopea; se dovessero mancare, altre sigle generalmente
+riconosciute e approvate dall’Istituto);
 
 c.
 
@@ -216,38 +236,34 @@ f.
 
 la categoria di dispensazione del medicamento;
 
-g.6
+g.9
 
-l’indicazione che informazioni dettagliate sono desumibili dal foglietto illustrativo o dalla pubblicazione dell’informazione relativa al medicamento, riportando esattamente la fonte;
+l’indicazione che informazioni dettagliate sono desumibili dal foglietto illustrativo o dalla pubblicazione dell’informazione relativa al medicamento,
+riportando esattamente la fonte;
 
 h.
 
-i termini di attesa in caso di medicamenti veterinari da somministrare ad animali destinati alla produzione di derrate alimentari.
+i termini di attesa in caso di medicamenti veterinari da somministrare ad
+animali destinati alla produzione di derrate alimentari.
 
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+3
+
+812.212.5
 Art. 7
+
+Sostanze terapeutiche
 
 Confronto pubblicitario
 
 1 Le affermazioni relative a confronti con altri medicamenti sono lecite soltanto se
 
 sono scientificamente corrette e si basano su studi che adempiono i requisiti dell’articolo 5 capoverso 5.
-
-3
-4
-5
-6
-
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-
-3
-
-812.212.5
-
-Sostanze terapeutiche
-
 2 Se, per il confronto, ci si riferisce a studi che, nel caso di medicamenti per uso
 
 umano, si basano su esperimenti in vitro o su animali, o nel caso di medicamenti
@@ -274,7 +290,7 @@ Campioni
 scritta.
 2 I campioni devono soddisfare i seguenti requisiti:
 
-a.7 essere chiaramente e durevolmente designati come «campione gratuito».
+a.10 essere chiaramente e durevolmente designati come «campione gratuito».
 Devono essere provvisti delle indicazioni e dei testi necessari su contenitori
 e imballaggi nonché di un foglietto illustrativo approvato. Nel caso di medicamenti che possono essere messi in circolazione senza foglietto illustrativo,
 il campione deve essere provvisto delle indicazioni necessarie sul contenitore e sull’imballaggio.
@@ -290,24 +306,23 @@ c.
 i campioni non devono essere più grandi del più piccolo imballaggio originale presente in commercio.
 
 3 La vendita di campioni è vietata.
-4 Per la consegna di campioni contenenti sostanze psicotrope o stupefacenti sono
 
-fatte salve le disposizioni dell’ordinanza del 29 maggio 19968 sugli stupefacenti.
-5 Il titolare dell’omologazione tiene un registro dei campioni consegnati.
-
-7
-8
+10
 
 4
 
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-RS 812.121.1
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 Pubblicità dei medicamenti
 
-Art. 11
-
 812.212.5
+
+4 Per la consegna di campioni contenenti sostanze psicotrope o stupefacenti sono
+
+fatte salve le disposizioni dell’ordinanza del 29 maggio 199611 sugli stupefacenti.
+5 Il titolare dell’omologazione tiene un registro dei campioni consegnati.
+
+Art. 11
 
 Congressi scientifici e azioni di promozione di vendita
 
@@ -324,12 +339,14 @@ Rappresentanti di medicamenti
 1 Il titolare dell’omologazione garantisce che i rappresentanti di medicamenti siano
 
 adeguatamente formati e dispongano di conoscenze sufficienti per essere in grado di
-informare esaurientemente sui medicamenti. I rappresentanti di medicamenti si basano sulle pubblicazioni scientifiche nonché sull’informazione più recente relativa al
-medicamento, approvata dall’Istituto, e la tengono a disposizione.
+informare esaurientemente sui medicamenti. I rappresentanti di medicamenti si
+basano sulle pubblicazioni scientifiche nonché sull’informazione più recente relativa
+al medicamento, approvata dall’Istituto, e la tengono a disposizione.
 2 I rappresentanti di medicamenti sono tenuti a trasmettere costantemente al servizio
 
-competente della loro ditta tutte le informazioni specialistiche di cui vengono a conoscenza durante lo svolgimento della loro attività, segnatamente i rapporti su effetti
-indesiderati o interazioni.
+competente della loro ditta tutte le informazioni specialistiche di cui vengono a
+conoscenza durante lo svolgimento della loro attività, segnatamente i rapporti su
+effetti indesiderati o interazioni.
 Art. 13
 
 Pubblicità professionale illecita
@@ -359,24 +376,22 @@ Art. 14
 Oggetto della pubblicità destinata al pubblico
 
 Per i medicamenti delle categorie di vendita C, D e E secondo all’ordinanza del
-17 ottobre 20019 sui medicamenti, la pubblicità destinata al pubblico è di massima
+17 ottobre 200112 sui medicamenti, la pubblicità destinata al pubblico è di massima
 permessa a meno che non venga limitata o vietata da disposizioni legali.
-Art. 15
+11
 
-Tipi di pubblicità destinata al pubblico
-
-Per pubblicità destinata al pubblico s’intende la pubblicità di medicamenti come:
-
-9
-
-RS 812.212.21
+RS 812.121.1
 
 5
 
 812.212.5
+Art. 15
 
 Sostanze terapeutiche
 
+Tipi di pubblicità destinata al pubblico
+
+Per pubblicità destinata al pubblico s’intende la pubblicità di medicamenti come:
 a.
 
 le inserzioni in giornali, riviste e libri, prospetti, manifesti, lettere circolari
@@ -388,7 +403,8 @@ la pubblicità su oggetti;
 
 c.
 
-la pubblicità mediante l’impiego di mezzi audiovisivi e di altri supporti video, audio, di dati e mediante altri sistemi di trasmissione di dati, come per
+la pubblicità mediante l’impiego di mezzi audiovisivi e di altri supporti
+video, audio, di dati e mediante altri sistemi di trasmissione di dati, come per
 esempio Internet;
 
 d.
@@ -417,17 +433,18 @@ dall’Istituto. Nel caso di medicamenti senza foglietto illustrativo si prende 
 
 La pubblicità deve presentare il medicamento in modo oggettivamente corretto e
 senza esagerazioni con il testo, l’immagine o il suono.
-3 La pubblicità deve essere riconoscibile come tale. Le inserzioni pubblicitarie de-
+3 La
 
-vono essere chiaramente separate dai contributi redazionali.
-4 Un medicamento, un’indicazione, un dosaggio, una formula galenica o una confe-
-
-zione possono essere reclamizzati come «nuovi» durante un anno dalla prima omologazione in Svizzera. Dall’informazione deve risultare evidente in che cosa consiste
+pubblicità deve essere riconoscibile come tale. Le inserzioni pubblicitarie
+devono essere chiaramente separate dai contributi redazionali.
+4 Un medicamento, un’indicazione, un dosaggio, una formula galenica o una confezione possono essere reclamizzati come «nuovi» durante un anno dalla prima omologazione in Svizzera. Dall’informazione deve risultare evidente in che cosa consiste
 la novità.
 5 I medicamenti delle categorie di dispensazione C e D devono essere presentati
 
 nella pubblicità inequivocabilmente come medicamenti. La pubblicità per questi
 medicamenti deve contenere almeno le seguenti indicazioni:
+
+12
 
 6
 
@@ -451,9 +468,11 @@ d.
 i periodi di attesa per i medicamenti destinati ad animali che servono alla
 produzione di derrate alimentari.
 
+RS 812.212.21
+
 Pubblicità dei medicamenti
 
-Art. 1710
+Art. 1713
 
 812.212.5
 
@@ -481,9 +500,9 @@ Art. 18
 
 Pubblicità della marca
 
-1 Se la pubblicità è intesa unicamente a ricordare una marca, possono essere menzionati
+1 Se la pubblicità è intesa unicamente a ricordare una marca, possono essere men-
 
-solo il nome del preparato con o senza il nome del titolare dell’omologazione.
+zionati solo il nome del preparato con o senza il nome del titolare dell’omologazione.
 2 La pubblicità della marca non è ammessa nella pubblicità cinematografica, nonché
 
 negli spot radiofonici e televisivi.
@@ -495,35 +514,36 @@ Campioni
 
 campioni consegnati al pubblico devono essere chiaramente e durevolmente
 designati come «campione gratuito». Devono soddisfare le esigenze dell’Istituto
-riguardo alle indicazioni e ai testi su contenitori e imballaggi.11
+riguardo alle indicazioni e ai testi su contenitori e imballaggi.14
 
 2 I campioni di medicamenti della medicina umana possono contenere al massimo
 
 una dose giornaliera raccomandata.
-3 I campioni di medicamenti delle categorie di dispensazione C e D possono essere
 
-consegnati al pubblico soltanto dai punti di distribuzione autorizzati.12 Non è consentito offrirli a libera disposizione.
-4 La vendita di campioni è vietata.
+13
+14
 
-10
-11
-12
-
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 7
 
 812.212.5
-Art. 20
 
 Sostanze terapeutiche
 
-Limitazione della pubblicità destinata al pubblico
-per determinati medicamenti per uso umano13
+3 I campioni di medicamenti delle categorie di dispensazione C e D possono essere
 
-La pubblicità radiofonica o televisiva di medicamenti per uso umano contenenti alcol, da prendere per via orale, è consentita solamente se il contenuto di alcol puro
+consegnati al pubblico soltanto dai punti di distribuzione autorizzati.15 Non è consentito offrirli a libera disposizione.
+4 La vendita di campioni è vietata.
+
+Art. 20
+
+Limitazione della pubblicità destinata al pubblico
+per determinati medicamenti per uso umano16
+
+La pubblicità radiofonica o televisiva di medicamenti per uso umano contenenti
+alcol, da prendere per via orale, è consentita solamente se il contenuto di alcol puro
 della dose massima, secondo il dosaggio raccomandato, è inferiore a 0,5 g.
 Art. 21
 
@@ -546,7 +566,8 @@ far credere che si tratti di un contributo redazionale;
 
 d.
 
-accettare ordinazioni di medicamenti in occasione di visite a domicilio, mostre, conferenze, viaggi promozionali e simili, nonché in base a pubblicità
+accettare ordinazioni di medicamenti in occasione di visite a domicilio,
+mostre, conferenze, viaggi promozionali e simili, nonché in base a pubblicità
 diretta per corrispondenza;
 
 e.
@@ -561,22 +582,20 @@ g.
 
 procedere a inviti a prendere contatto con il titolare dell’omologazione;
 
-h.14
-
-organizzare concorsi.
-
+h.17 organizzare concorsi.
 2 Le disposizioni di cui al capoverso 1 lettere b e d–h non si applicano ai medica-
 
-menti della categoria di dispensazione E.15
+menti della categoria di dispensazione E.18
 Art. 22
 
 Elementi illeciti della pubblicità
 
 La pubblicità non può:
 
-13
-14
 15
+16
+17
+18
 
 8
 
@@ -589,6 +608,15 @@ b.
 
 promettere che il medicamento ha un effetto garantito o che non ha effetti
 indesiderati;
+
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+Pubblicità dei medicamenti
+
+812.212.5
 
 c.
 
@@ -608,13 +636,6 @@ senza l’impiego del medicamento;
 f.
 
 indirizzarsi esclusivamente o prevalentemente a bambini e adolescenti;
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-
-Pubblicità dei medicamenti
-
-812.212.5
 
 g.
 
@@ -633,7 +654,8 @@ utilizzare titoli o distinzioni ingannevoli, non riconosciuti o fittizi;
 
 j.
 
-paragonare il medicamento a una derrata alimentare o a un alimento per animali, a un prodotto cosmetico o per l’igiene, o ad altri oggetti d’uso;
+paragonare il medicamento a una derrata alimentare o a un alimento per
+animali, a un prodotto cosmetico o per l’igiene, o ad altri oggetti d’uso;
 
 k.
 
@@ -658,16 +680,29 @@ p.
 
 menzionare che il medicamento è omologato.
 
-Sezione 4: Controllo16
+Sezione 4: Controllo19
 Art. 23
 
 Controllo preliminare
 
 1 La pubblicità di medicamenti delle categorie di dispensazione C e D alla radio, alla
 
-televisione e al cinema nonché la pubblicità destinata al pubblico in base all’articolo 15
-lettere a e c per analgesici, sonniferi e sedativi, lassativi nonché anoressigeni devono
-essere presentate all’Istituto per esame e approvazione prima della presentazione.17
+televisione e al cinema nonché la pubblicità destinata al pubblico in base all’articolo
+15 lettere a e c per analgesici, sonniferi e sedativi, lassativi nonché anoressigeni
+devono essere presentate all’Istituto per esame e approvazione prima della presentazione.20
+
+19
+20
+
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+9
+
+812.212.5
+
+Sostanze terapeutiche
+
 2 L’Istituto può obbligare un titolare di omologazione che viola gravemente o ripe-
 
 tutamente le disposizioni sulla pubblicità dei medicamenti a trasmettergli prima
@@ -682,27 +717,16 @@ Violazione
 violano presumibilmente le disposizioni sulla pubblicità dei medicamenti.
 2 L’Istituto indaga d’ufficio sulle presunte violazioni.
 
-16
-17
-
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-
-9
-
-812.212.5
 Art. 25
-
-Sostanze terapeutiche
 
 Misure di controllo interne del titolare dell’omologazione
 
 1 Il titolare dell’omologazione designa una persona responsabile della pubblicità del
 
 medicamento che mette in commercio.
-2 La persona designata deve disporre di una formazione in scienze naturali o in me-
+2 La persona designata deve disporre di una formazione in scienze naturali o in
 
-dicina o di un’altra formazione specialistica o esperienza appropriata.
+medicina o di un’altra formazione specialistica o esperienza appropriata.
 3 Essa ha i seguenti compiti:
 
 a.
@@ -729,8 +753,8 @@ e.
 conserva, per sei mesi a partire dall’ultimo impiego promozionale, una copia
 di ogni pubblicità di medicamenti diffusa e tiene un elenco di tutti i destinatari, del tipo di diffusione e della data della prima diffusione.
 
-Sezione 5: Disposizioni finali18
-Art. 25a19
+Sezione 5: Disposizioni finali21
+Art. 25a22
 
 Disposizioni transitorie
 
@@ -741,19 +765,33 @@ verso 3 può essere trasmessa ancora fino al 31 ottobre 2004.
 
 agli articoli 10 capoverso 2 lettera a e 19 capoverso 1 possono essere distribuiti al
 più tardi fino al 30 giugno 2005.
-Art. 26
-
-Entrata in vigore20
-
-La presente ordinanza entra in vigore il 1° gennaio 2002.
-
-18
-19
-20
+21
+22
 
 10
 
-Tit. originario avanti l'art. 26. Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004
+Tit. originario avanti l’art. 26. Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004
 (RU 2004 4037).
-Introdotto dal n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
-Introdotta dal n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Introdotto dal n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+Pubblicità dei medicamenti
+
+Art. 26
+
+812.212.5
+
+Entrata in vigore23
+
+La presente ordinanza entra in vigore il 1° gennaio 2002.
+
+23
+
+Introdotta dal n. I 4 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+11
+
+812.212.5
+
+12
+
+Sostanze terapeutiche
