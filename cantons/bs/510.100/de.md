@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/14291/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/14294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Das Nähere wird durch den Regierungsrat in einer Verordnung festgelegt.
 Titel: Abkürzung redaktionell ergänzt.
 
 1
-1. 1. 2000 54
+1. 10. 2007 77
 
 510.100
 
@@ -131,7 +131,7 @@ Amts- und Rechtshilfe
 richten sich nach der Bundesgesetzgebung sowie den Prozessordnungen.
 
 3
-1. 1. 2000 54
+1. 10. 2007 77
 
 510.100
 
@@ -214,7 +214,7 @@ Teilbereich aus (z. B. Verkehrsdienst). Sie legen ein Gelübde ab.
 Zivilpersonal kann überall dort eingesetzt werden, wo keine polizeiliche Ausbildung notwendig ist bzw. keine polizeilichen Vollzugsmassnahmen anzuordnen oder auszuführen sind.
 
 5
-1. 1. 2000 54
+1. 10. 2007 77
 
 510.100
 
@@ -263,8 +263,7 @@ Verschwiegenheit
 § 25. Die interne und externe Weitergabe von dienstlichen Wahrnehmungen ist nur soweit zulässig, als dies für die Erfüllung einer staatlichen Aufgabe aufgrund gesetzlicher Vorschriften erforderlich ist.
 Aus- und Weiterbildung
 § 26. Die Kantonspolizei ist für die Ausbildung der Angehörigen des
-Polizeikorps und für die Weiterbildung aller Mitarbeiterinnen und Mitarbeiter verantwortlich, soweit sie nicht in die Zuständigkeit der
-Staatsanwaltschaft fällt.
+Polizeikorps und für die Weiterbildung aller Mitarbeiterinnen und Mitarbeiter verantwortlich, soweit sie nicht in die Zuständigkeit der Staatsanwaltschaft fällt.
 2
 Beförderungen zu und von Polizeiunteroffizierinnen und -unteroffizieren erfolgen nach Bestehen der entsprechenden Ausbildungskurse.
 3
@@ -289,7 +288,7 @@ bewaffnet.
 Die Polizeidienstangestellten leisten den Dienst uniformiert und unbewaffnet.
 
 7
-1. 1. 2000 54
+1. 10. 2007 77
 
 510.100
 
@@ -318,8 +317,7 @@ Beachtung der Intimsphäre
 2
 Vorbehalten bleiben die Bestimmungen der Opferhilfegesetzgebung.
 Legitimation
-§ 33. Wird die Uniform getragen, so gilt diese grundsätzlich als Legitimation. Uniformierte tragen ein Namensschild; der Regierungsrat
-bestimmt auf dem Verordnungsweg, wann anstelle des Namensschildes
+§ 33. Wird die Uniform getragen, so gilt diese grundsätzlich als Legitimation. Uniformierte tragen ein Namensschild; der Regierungsrat bestimmt auf dem Verordnungsweg, wann anstelle des Namensschildes
 eine andere individualisierende Kennzeichnung oder in besonderen
 Fällen keine solche Kennzeichnung getragen wird. Korpsangehörige in
 Zivil haben sich, sofern es die Umstände zulassen, vor Amtshandlungen unaufgefordert auszuweisen.
@@ -358,19 +356,96 @@ Der in Gewahrsam genommenen Person ist der Grund des Gewahrsams anzugeben. Nach 
 oder der erforderlichen Obhut zuzuführen.
 
 9
-1. 1. 2000 54
+1. 10. 2007 77
 
 510.100
 
 Polizei
 
+Wegweisung und Rückkehrverbot bei häuslicher Gewalt
+§ 37a.2) Gefährdet eine mündige Person eine andere mündige Person
+innerhalb einer bestehenden oder aufgelösten familiären oder partnerschaftlichen Beziehung oder droht sie mit einer ernsthaften Gefährdung, kann die Polizei sie aus dem gemeinsamen Wohnraum beziehungsweise dem Wohnraum der gefährdeten Person und der unmittelbaren Umgebung wegweisen und ihr die Rückkehr dahin sowie jegliche Form der Kontaktaufnahme für zwölf Tage verbieten.
+2
+Die Wegweisung und das Rückkehrverbot erfolgen unter Strafandrohung gemäss Art. 292 des Schweizerischen Strafgesetzbuches.
+3
+Mit der Wegweisung können weitere Massnahmen angeordnet werden.
+Zustelladresse bei Wegweisungen
+§ 37b.3) Eine im Sinn von § 37a weggewiesene Person hat eine Zustelladresse zu bezeichnen. Unterlässt sie dies, können behördliche Zustellungen während der Dauer der Wegweisung durch Hinterlegung
+bei der Polizei erfolgen.
+Informations- und Meldepflicht
+§ 37c.4) Die Polizei informiert die Parteien über die Tragweite der angeordneten Massnahmen, die Folgen der Missachtung der amtlichen
+Verfügung, die Beratungsangebote sowie über die Möglichkeiten an
+das Einzelgericht des Zivilgerichts zu gelangen.
+2
+Die Polizei übermittelt die Adresse der gefährdeten sowie der weggewiesenen Person umgehend von Amtes wegen an die zuständigen Beratungsstellen. Wünscht eine Person keine Beratung, werden die von
+der Polizei übermittelten Daten von den Beratungsstellen vernichtet.
+3
+Erscheinen vormundschaftliche oder andere Massnahmen, insbesondere im Bereich Kindes- und Jugendschutz, angezeigt, so macht die
+Polizei Meldung an die zuständige Behörde.
+
+2)
+
+§§ 37a, 37b, 37c, 37d und 37e beigefügt durch GRB vom 21. 3. 2007 (wirksam
+seit 1. 7. 2007; Ratschlag Nr. 06.1574.01/01.6809.04, Kommissionsbericht
+Nr. 06.1574.02/01.6809.05).
+3)
+§ 37b: Siehe Fussnote 2.
+4)
+§ 37c: Siehe Fussnote 2.
+
+10
+
+Polizeigesetz
+
+510.100
+
+Verlängerung der Wegweisung und des Rückkehrverbotes
+§ 37d.5) Hat die gefährdete Person innert zehn Tagen seit der Wegweisung beim Zivilgericht um Anordnung von Schutzmassnahmen ersucht, verlängern sich die Wegweisung und das Rückkehrverbot bis
+zum Entscheid des Gerichts, längstens aber um vierzehn Tage, falls vom
+Gericht nicht etwas anderes bestimmt wird.
+2
+Das Gericht informiert die Polizei über den Eingang des Gesuchs
+und teilt den Betroffenen die Verlängerung mit.
+3
+Die Wegweisungs- und Rückkehrverbotsverfügung fällt bei Anordnung von zivilrechtlichen Schutzmassnahmen dahin.
+Rechtsschutz
+§ 37e.6) Die weggewiesene Person kann innert fünf Tagen seit Eröffnung der Wegweisung und des Rückkehrverbots beim Einzelgericht
+des Zivilgerichts schriftlich und begründet Beschwerde erheben.
+2
+Die Beschwerde hat keine aufschiebende Wirkung.
+3
+Die Überprüfung der Wegweisungs- und Rückkehrverbotsverfügung erfolgt im summarischen Verfahren. Die Anhörung der Parteien
+kann schriftlich oder mündlich erfolgen. Das Verfahren ist kostenpflichtig.
+4
+Das Einzelgericht des Zivilgerichts entscheidet innert drei Arbeitstagen seit Eingang der Beschwerde. Der Entscheid ist endgültig.
+5
+Bei Aufhebung der Wegweisungs- und Rückkehrverbotsverfügung
+fällt eine bereits gewährte Verlängerung der Wegweisung im Sinn von
+§ 37d dahin und später eingereichte Anträge auf Schutzmassnahmen
+können keine Verlängerung der Verfügung mehr bewirken.
 Zuführung
 § 38. Die Kantonspolizei ist berechtigt, Personen, die sich oder andere gefährden, einer für die fürsorgerische Freiheitsentziehung zuständigen Stelle zuzuführen.
 2
 Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte,
 die sich der elterlichen oder der behördlichen Aufsicht entziehen oder
 von einem ihnen zugewiesenen Pflegeplatz entweichen, der Inhaberin
-oder dem Inhaber der elterlichen Sorge1a) oder der zuständigen Behörde zuzuführen.
+oder dem Inhaber der elterlichen Sorge7) oder der zuständigen Behörde zuzuführen.
+
+5)
+
+§ 37d: Siehe Fussnote 2.
+§ 37e: Siehe Fussnote 2.
+7)
+§ 38 Abs. 2: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
+6)
+
+11
+1. 10. 2007 77
+
+510.100
+
+Polizei
+
 Erkennungsdienstliche Behandlung
 § 39. Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme von daktyloskopischen Abdrücken, fotografischen Aufnahmen, die Feststellung äusserer körperlicher Merkmale sowie Messungen und Handschriftproben.
 2
@@ -393,17 +468,6 @@ für Leib und Leben abgewendet werden kann.
 2
 Die Person hat keine Auskunftspflicht, soweit sie beschuldigt ist oder
 ihr sonst ein Zeugnisverweigerungsrecht zukommt. Sie ist darüber aufzuklären.
-
-1a)
-
-10
-
-§ 38 Abs. 2: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-
-Polizeigesetz
-
-510.100
-
 Polizeiliche Vorladung
 § 41. Die Kantonspolizei kann eine Person schriftlich oder mündlich
 unter Angabe des Zwecks vorladen, wenn dies für die Durchführung
@@ -412,6 +476,13 @@ erkennungsdienstlicher Massnahmen oder einer Befragung erforderlich ist.
 Leistet eine Person einer Vorladung ohne hinreichenden Grund
 keine Folge, kann die Kantonspolizei sie vorführen. In diesem Falle
 muss schriftlich auf die Möglichkeit der Vorführung hingewiesen worden sein.
+
+12
+
+Polizeigesetz
+
+510.100
+
 Wegweisung und Fernhaltung
 § 42. Die Kantonspolizei kann vorübergehend Personen von einem
 Ort wegweisen oder fernhalten, wenn sie
@@ -435,14 +506,6 @@ Die Ausschreibung wird widerrufen, sobald der Grund entfallen ist.
 Verdacht besteht, dass die gesuchte Person verunfallt oder Opfer eines
 Verbrechens geworden ist, wenn sie sich selbst oder Dritte gefährden
 könnte oder wenn sie eines schweren Vergehens oder Verbrechens verdächtigt wird.
-
-11
-1. 1. 2000 54
-
-510.100
-
-Polizei
-
 Durchsuchung der Kleidung von Personen
 § 45. Die Kantonspolizei durchsucht die Kleidung von Personen,
 wenn
@@ -457,6 +520,14 @@ die von Gesetzes wegen sichergestellt werden dürfen;
 erforderlich ist.
 2
 Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei denn, sie ertrage keinen Aufschub.
+
+13
+1. 10. 2007 77
+
+510.100
+
+Polizei
+
 Unmittelbarer Zwang
 § 46. Die Kantonspolizei kann zur Erfüllung ihrer Aufgaben und im
 Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen Personen oder Sachen anwenden und geeignete Hilfsmittel einsetzen.
@@ -478,13 +549,6 @@ Schusswaffe Gebrauch zu machen:
 1. Wenn sie mit einem gefährlichen Angriff unmittelbar bedroht
 oder gefährlich angegriffen wird;
 2. wenn andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden;
-
-12
-
-Polizeigesetz
-
-510.100
-
 3. wenn dienstliche Aufgaben nicht anders als durch Waffengebrauch auszuführen sind, und
 a) wenn Personen, welche ein schweres Verbrechen oder ein
 schweres Vergehen begangen haben, mit denen sie andere Menschen an Leib und Leben verletzt, gefährdet oder bedroht
@@ -503,6 +567,13 @@ Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zw
 3
 Ein Warnschuss darf nur abgegeben werden, sofern die Umstände
 die Wirkung eines Warnrufes vereiteln.
+
+14
+
+Polizeigesetz
+
+510.100
+
 Hilfeleistung
 § 49. Wird unmittelbarer Zwang angewendet, ist Verletzten, soweit
 es nötig ist und die Umstände es zulassen, unverzüglich Beistand zu leisten und ärztliche Hilfe zu verschaffen.
@@ -520,14 +591,6 @@ abwesend, so sollen eine Vertreterin oder ein Vertreter oder eine andere Zeugin 
 Waren die Inhaberinnen oder Inhaber der tatsächlichen Gewalt bei
 der Durchsuchung nicht anwesend, so sind sie über die erfolgte Durchsuchung und das Ergebnis zu informieren. Auf Verlangen wird ihnen
 ein Protokoll erstellt und ausgehändigt.
-
-13
-1. 1. 2000 54
-
-510.100
-
-Polizei
-
 Betreten von Grundstücken und Durchsuchen
 von nicht öffentlichen Räumen
 § 51. Wenn es zur Erfüllung der polizeilichen Aufgaben notwendig
@@ -547,6 +610,14 @@ Voraussetzungen der Sicherstellung
 3. um Eigentümerin oder Eigentümer, rechtmässige Besitzerin oder
 Besitzer vor Verlust oder Beschädigung der Sache zu schützen;
 4. wenn anzunehmen ist, dass sie von einer strafbaren Handlung herstammt, zu einer strafbaren Handlung gedient hat oder dazu dienen könnte.
+
+15
+1. 10. 2007 77
+
+510.100
+
+Polizei
+
 Durchführung der Sicherstellung
 § 53. Der betroffenen Person wird der Grund der Sicherstellung mitgeteilt.
 2
@@ -567,13 +638,6 @@ Verwertung vorliegen und die Aufwendungen für die Aufbewahrung
 und Verwertung den erzielbaren Erlös offensichtlich übersteigen.
 3
 Für gefährliche Gegenstände finden die Bestimmungen des Waffengesetzes Anwendung.
-
-14
-
-Polizeigesetz
-
-510.100
-
 Herausgabe sichergestellter Sachen oder des Erlöses
 § 55. Sobald die Voraussetzungen für die Sicherstellung weggefallen
 sind, ist die Sache an diejenige oder denjenigen herauszugeben, bei der
@@ -593,6 +657,12 @@ von den gemäss § 10 verantwortlichen Personen zu erstatten.
 Die Herausgabe der Sache oder des Erlöses kann von der Zahlung
 der Kosten abhängig gemacht werden. Wird die Bezahlung nach erfolgloser Ansetzung einer angemessenen Frist verweigert, kann eine Verwertung erfolgen.
 
+16
+
+Polizeigesetz
+
+510.100
+
 vi. umgang mit personenbezogenen informationen und daten
 A. Polizeiliche Daten
 
@@ -610,14 +680,6 @@ sofern diese der Gefahrenabwehr oder dem Schutz der Polizeigüter
 dient.
 4
 Die Kantonspolizei führt die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben notwendigen Datensammlungen.
-
-15
-1. 1. 2000 54
-
-510.100
-
-Polizei
-
 Bild- und Tonaufnahmen zur Beweissicherung
 § 58. Die Kantonspolizei kann aus Gründen der Beweissicherung
 Teilnehmerinnen oder Teilnehmer einer öffentlichen Veranstaltung
@@ -633,6 +695,14 @@ B. Polizeiliche Berichte zur Person
 
 Grundsatz
 § 60. Verwaltungsbehörden erheben die zur Erfüllung ihrer Aufgaben notwendigen Personaldaten selber.
+
+17
+1. 10. 2007 77
+
+510.100
+
+Polizei
+
 Polizeilicher Informationsbericht
 § 61. Die Kantonspolizei erstellt personenbezogene Informationsberichte für Verwaltungszwecke, wenn die anfordernden zivilen oder militärischen Stellen diese
 1. zur Erfüllung ihrer gesetzlichen Aufgabe bestimmten Informationen über eine Person benötigen; und
@@ -644,12 +714,6 @@ Meinungsäusserungen.
 3
 Polizeiliche Informationsberichte umfassen grundsätzlich nur amtliche Informationen. Befragungen von Drittpersonen sollen nur ausnahmsweise und im ausdrücklichen Auftrag der ersuchenden Behörde
 vorgenommen werden.
-
-16
-
-Polizeigesetz
-
-510.100
 
 vii. rechte und pflichten privater
 Bewilligungspflicht für Dienstleistungen im Sicherheitsbereich
@@ -681,6 +745,13 @@ Stellung zu bezeichnen, welche die Voraussetzungen zur Bewilligungserteilung erf
 4
 Die Bewilligung setzt den Nachweis einer Haftpflichtversicherung
 voraus. Der Regierungsrat bestimmt deren Mindestanforderungen.
+
+18
+
+Polizeigesetz
+
+510.100
+
 Zusammenarbeit mit der Kantonspolizei
 § 64. Überschneidet sich die Tätigkeit mit Aufgaben der Kantonspolizei, sind die Bewilligungsinhaberinnen und -inhaber und ihre Angestellten verpflichtet,
 1. der Kantonspolizei Auskunft über getroffene oder geplante Massnahmen zu erteilen und besondere Vorkommnisse zu melden;
@@ -690,14 +761,6 @@ Die Kantonspolizei kann Privaten untersagen, ihre Tätigkeit weiterzuführen, we
 3
 Bewilligungsinhaberinnen und -inhaber haben alles zu unterlassen,
 was zu Verwechslungen mit Polizeiorganen führen könnte.
-
-17
-1. 1. 2000 54
-
-510.100
-
-Polizei
-
 Entzug der Bewilligung
 § 65. Die Kantonspolizei kann die Bewilligung entziehen bzw. aberkennen, wenn
 1. die Voraussetzungen für die Erteilung nicht mehr gegeben sind
@@ -727,18 +790,19 @@ Der Regierungsrat legt auf dem Verordnungswege fest,
 3. die Massnahmen bei einer Häufung von Fehlalarmen;
 4. die Gebühren.
 
+19
+1. 10. 2007 77
+
+510.100
+
+Polizei
+
 Übertragung von polizeilichen Aufgaben
 § 68. Der Regierungsrat kann polizeiliche Aufgaben durch Vertrag
 an die Landgemeinden übertragen.
 2
 Die Kantonspolizei kann im Einzelfall private Organisationen unter
 ihrer Leitung und Aufsicht mit polizeilichen Aufgaben betrauen.
-
-18
-
-Polizeigesetz
-
-510.100
 
 viii. schaden- und kostenersatz
 Staatshaftung und persönliche Verantwortlichkeit
@@ -766,19 +830,17 @@ der Verursacherin oder dem Verursacher in Rechnung zu stellen.
 4
 Der Regierungsrat regelt in einer Verordnung das Nähere.
 
+20
+
+Polizeigesetz
+
+510.100
+
 ix. übergangs- und schlussbestimmungen
 Ausführungsbestimmungen
 § 72. Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
 2
 Die Kantonspolizei erlässt aufgrund dieses Gesetzes und der Strafprozessordnung die notwendigen Dienstvorschriften.
-
-19
-1. 1. 2000 54
-
-510.100
-
-Polizei
-
 Strafbestimmungen
 § 73. Das Übertretungsstrafgesetz vom 15. Juni 1978 enthält die
 Strafbestimmungen zu diesem Gesetz.
@@ -787,10 +849,11 @@ Strafbestimmungen zu diesem Gesetz.
 Inkrafttreten dieses Gesetzes die erforderliche Bewilligung nachzuweisen.
 Inkrafttreten
 § 75. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum
-und wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.2)
+und wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.8)
 
-2)
+8)
 
-§§ 1–32 und 34–75 wirksam seit 1. 7 1997, § 33 wirksam seit 1. 7. 1999.
+§§ 1–32, 34–37 und 38–75 wirksam seit 1. 7 1997, § 33 wirksam seit 1. 7. 1999.
 
-20
+21
+1. 10. 2007 77
