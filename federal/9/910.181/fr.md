@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20070101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 12 décembre 2006)
+du 22 septembre 1997 (Etat le 1er juillet 2007)
 
 Le Département fédéral de l’économie1,
 vu les art. 11, al. 2, 13, al. 3bis, 18, al. 1, let. b à d, 23, 24a et 33a, al. 3, de
@@ -333,9 +333,7 @@ ment conformément à l’ordonnance du 27 juin 1995 sur les épizooties17. Elle
 2 Ne peuvent être administrés que les médicaments vétérinaires homologués par
 
 l’Institut suisse des produits thérapeutiques. Font exception les acides formique, lactique, acétique et oxalique ainsi que le menthol, le thymol, l’eucalyptol et le camphre, utilisés dans la lutte contre la varroase.
-3 Seuls peuvent être utilisés contre les maladies et les épizooties des produits phy-
 
-tothérapiques et homéopathiques, à moins que ces moyens ne permettent pas de
 16
 17
 
@@ -349,6 +347,9 @@ RS 916.401
 
 Agriculture
 
+3 Seuls peuvent être utilisés contre les maladies et les épizooties des produits phy-
+
+tothérapiques et homéopathiques, à moins que ces moyens ne permettent pas de
 venir à bout d’une maladie ou d’une épizootie qui menace l’existence des colonies
 d’abeilles. Les produits allopathiques chimiques de synthèse ne peuvent être utilisés
 que sur ordonnance et uniquement en cas de nécessité.
@@ -561,10 +562,10 @@ Art. 16d
 
 Vérification du certificat de contrôle et de l’envoi
 
-1 Pour chaque envoi, l’importateur doit présenter le certificat de contrôle à son orga-
+1 Pour chaque envoi, l’importateur doit présenter le certificat de contrôle à son
 
-nisme de certification ou, en cas d’importation de viande, au vétérinaire de frontière.
-Ceux-ci examinent l’envoi et remplissent la rubrique 17 du certificat de contrôle.
+organisme de certification. Celui-ci examine l’envoi et remplit la rubrique 17 du
+certificat de contrôle.22
 2 Après la réception de l’envoi, le premier titulaire confirme par la déclaration faite
 
 sous la rubrique 18 du certificat de contrôle que l’envoi a été reçu conformément à
@@ -608,6 +609,10 @@ gnent les lots concernés et sont présentés à l’organisme de certification 
 
 rubrique 15 du certificat de contrôle partiel que l’envoi a été reçu conformément à
 l’annexe 1, partie B, ch. 3, de l’ordonnance sur l’agriculture biologique. Il doit conserver le certificat de contrôle partiel durant deux ans au moins.
+22
+
+Nouvelle teneur selon l’art. 6 ch. 1 de l’O du DFE du 16 mai 2007 sur les contrôles OITE,
+en vigueur depuis le 1er juillet 2007 (RS 916.443.106).
 
 9
 
@@ -615,7 +620,7 @@ l’annexe 1, partie B, ch. 3, de l’ordonnance sur l’agriculture biologique.
 
 Agriculture
 
-Section 2b22
+Section 2b23
 Système d’information sur les semences et le matériel de multiplication
 végétatif issus de la culture biologique
 Art. 16g
@@ -657,7 +662,7 @@ Informations enregistrées
 
 Chaque enregistrement doit contenir au moins les indications suivantes:
 
-22
+23
 
 10
 
@@ -739,7 +744,7 @@ les traitements chimiques prescrits pour des raisons tenant à la santé des
 plantes conformément à l’art. 13a, al. 6, de l’ordonnance sur l’agriculture
 biologique.
 
-Section 323
+Section 324
 
 Dispositions finales
 
@@ -752,7 +757,7 @@ Le sirop de sucre et le miel qui ne satisfont pas aux exigences de la présente 
 l’organisme de certification, au plus tard jusqu’au 31 décembre 2002. Le requérant
 doit prouver qu’aucun aliment produit biologiquement n’est disponible.
 
-23
+24
 
 Introduite par le ch. I de l’O du DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur
 depuis le 1er janv. 2002 (RO 2002 228).
@@ -760,7 +765,7 @@ depuis le 1er janv. 2002 (RO 2002 228).
 11
 
 910.181
-Art. 1824
+Art. 1825
 
 Agriculture
 
@@ -768,13 +773,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-Disposition transitoire de la modification du 2 novembre 200625
+Disposition transitoire de la modification du 2 novembre 200626
 Les produits biologiques peuvent encore être produits et remis selon les dispositions
 actuelles de l’annexe 3, parties A et B, jusqu’au 31 décembre 2007. Les stocks
 existants au 31 décembre 2007 peuvent être écoulés jusqu’à leur épuisement.
 
-24
 25
+26
 
 12
 
@@ -784,7 +789,7 @@ RO 2006 5165
 Agriculture biologique - O du DFE
 
 910.181
-Annexe 126
+Annexe 127
 (art. 1)
 
 Produits phytosanitaires autorisés
@@ -818,7 +823,7 @@ glu et les ceintures gluantes
 
 2. Préparations contre les maladies fongiques (fongicides)
 
-26
+27
 
 –
 
@@ -862,7 +867,7 @@ Farine de moutarde
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du DFE du 25 nov. 2002 (RO 2002 4292).
 Mise à jour selon le ch. II al. 1 de l’O du DFE du 9 nov. 2005 (RO 2005 5531) et le ch. I
-de l'O du DFE du 2 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5165).
+de l’O du DFE du 2 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5165).
 
 13
 
@@ -948,10 +953,10 @@ Rodenticides
 
 Agriculture biologique - O du DFE
 
-Annexe 227
+Annexe 228
 (art. 2)
 
-Engrais autorisés28
+Engrais autorisés29
 Dénomination
 
 Description; exigences concernant la composition;
@@ -990,15 +995,15 @@ Carbonate de calcium et de magnésium
 (p. ex.: craie magnésienne, roche calcique
 magnésienne moulue, dolomite)
 
-27
-
 28
+
+29
 
 Mise à jour selon le ch. I de l’ O du DFE du 7 déc. 1998 (RO 1999 292), le ch. I al. 1
 de l’O du DFE du 14 déc. 2000 (RO 2001 252), l’art. 9 de l’O du DFE du 28 fév. 2001
 sur le Livre des engrais (RS 916.171.1) et le ch. I de l’O du DFE du 13 mars 2001
 (RO 2001 1322).
-Les dispositions de l’O du 9 juin 1986 sur les substances (RS 814.013), de l’O du
+Les dispositions de l’O du 9 juin 1986 sur les substances [RO 1986 1254], de l’O du
 10 janv. 2001 sur les engrais (RS 916.171) et de l’O du 28 fév. 2001 sur le Livre des
 engrais (RS 916.171.1) sont réservées.
 
@@ -1227,7 +1232,7 @@ Seulement les produits autorisés selon l’art. 11 de l’O du 10 janv. 2001 su
 
 Agriculture
 
-Annexe 329
+Annexe 330
 (art. 3)
 
 Ingrédients et auxiliaires technologiques autorisés
@@ -1258,7 +1263,7 @@ Ingrédients d’origine non agricole
 A.1. Additifs alimentaires, y compris les supports
 Tableau
 L’utilisation de tous les additifs est soumise aux restrictions de l’ordonnance du
-23 novembre 2005 sur les additifs30.
+23 novembre 2005 sur les additifs31.
 Additifs autorisés
 Code
 
@@ -1268,9 +1273,9 @@ E 153
 
 Charbon végétal
 
-29
-
 30
+
+31
 
 20
 
@@ -1284,7 +1289,7 @@ fromage traditionnelles
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du DFE du 25 nov. 2002 (RO 2002 4292).
 Mise à jour selon le ch. II al. 1 des O du DFE du 26 nov. 2003 (RO 2003 5357),
-du 10 nov. 2004 (RO 2004 4895), du 9 nov. 2005 (RO 2005 5531) et le ch. I de l'O du
+du 10 nov. 2004 (RO 2004 4895), du 9 nov. 2005 (RO 2005 5531) et le ch. I de l’O du
 DFE du 2 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5165). Voir aussi la
 disp. trans. 2 nov. 2006, à la fin du présent texte.
 RS 817.022.31
@@ -1599,10 +1604,10 @@ Autorisé
 Autorisé
 Arômes: substances et produits définis à l’annexe 3, ch. 24, let. a et d, de l’ordonnance du
 DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires
-(OEDAl)31, et appelés «arômes naturels» ou «extraits d’arômes naturels»
+(OEDAl)32, et appelés «arômes naturels» ou «extraits d’arômes naturels»
 conformément à l’art. 6, al. 8, let. A, OEDAl.
 
-31
+32
 
 RS 817.022.21
 
@@ -1793,7 +1798,7 @@ Etiquetage de meules de fromage
 910.181
 Colorants naturels selon l’art. 75
 de l’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires
-d’origine animale32
+d’origine animale33
 Shellac
 Silicates de calcium et de magnésium
 Cendres
@@ -1834,7 +1839,7 @@ Safran bâtard (Cartamus tinctorius)
 C.1.3. Divers
 Algues, y compris les algues marines, dont l’utilisation est autorisée dans les méthodes traditionnelles d’élaboration des denrées alimentaires.
 
-32
+33
 
 26
 
@@ -1882,7 +1887,7 @@ Petit-lait en poudre
 
 Agriculture
 
-Annexe 433
+Annexe 434
 (art. 4)
 
 Liste de pays
@@ -1922,7 +1927,7 @@ Admission valable jusqu’au 30 juin 2008.
 
 Australie
 
-33
+34
 
 28
 
@@ -2019,7 +2024,7 @@ Agriculture
 
 de Suisse; ou
 d’un pays tiers reconnu en vertu de l’art. 11, al. 1, du règlement (CEE)
-no 2092/9134, dans la mesure où cette reconnaissance est applicable au
+no 2092/9135, dans la mesure où cette reconnaissance est applicable au
 produit concerné; ou
 d’un pays tiers, dans la mesure où un pays membre de l’UE a reconnu,
 en vertu de l’art. 11, al. 6, du règlement (CEE) no 2092/91, que dans le
@@ -2041,7 +2046,7 @@ Admission valable jusqu’au 30 juin 2008.
 
 Inde
 
-34
+35
 
 30
 
@@ -2171,12 +2176,12 @@ Admission valable jusqu’au 30 juin 2011.
 
 Agriculture biologique - O du DFE
 
-Annexe 535
+Annexe 536
 (art. 4a, al. 1)
 
 Exigences propres au genre en matière de garde d’animaux
 de rente
-Les exigences fixées dans l’ordonnance SRPA du 7 décembre 199836 doivent être
+Les exigences fixées dans l’ordonnance SRPA du 7 décembre 199837 doivent être
 remplies.
 
 1
@@ -2219,14 +2224,14 @@ Les animaux de l’espèce porcine doivent être gardés en groupes, à l’exce
 permettre aux animaux de satisfaire leurs besoins naturels et de fouir. Pour
 cette dernière activité, différents substrats peuvent être utilisés.
 
-35
+36
 
 Introduite par le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Mise à jour selon
 le ch. II al. 1 de l’O du DFE du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5531).
 RS 910.132.5
 
-36
+37
 
 33
 
@@ -2354,14 +2359,14 @@ modifiés ou de leurs dérivés ou contenir de tels produits.
 
 Agriculture
 
-Annexe 637
+Annexe 638
 (art. 4a, al. 2)
 
 Exigences en matière de parcours et d’aire à climat extérieur
 1. Parcours pour les bovins, les ovins et les caprins
 (production de lait et de viande)
 Les exigences fixées à l’annexe 2, ch. 1 et 2, de l’ordonnance SRPA du 7 décembre
-199838 doivent être remplies.
+199839 doivent être remplies.
 2. Cour d’exercice pour les équidés
 Animaux
 
@@ -2429,15 +2434,15 @@ surface non couverte du 1er mars au 30 septembre.
 70 % au moins de la surface minimale du parcours ne doivent présenter ni caillebotis
 ni grilles. La surface de sol à trous ou à fentes ou de sol présentant d’autres perforations analogues n’est soumise à aucune limitation.
 
-37
-
 38
+
+39
 
 36
 
 Introduite par le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Nouvelle teneur
 selon le ch. II al. 1 de l’O du DFE du 25 nov. 2002 (RO 2002 4292). Mise à jour selon le
-ch. I de l'O du DFE du 2 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5165).
+ch. I de l’O du DFE du 2 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5165).
 RS 910.132.5
 
 Agriculture biologique - O du DFE
@@ -2454,12 +2459,12 @@ doivent être remplies.
 
 Agriculture
 
-Annexe 739
+Annexe 740
 (art. 4b)
 
 Exigences auxquelles doivent répondre «les matières premières,
 les composants simples et les additifs»
-L’OLAlA40 sert de référence.
+L’OLAlA41 sert de référence.
 Toutes les notions qui ne sont pas définies dans le détail sont utilisées au sens du
 Livre des aliments pour animaux.
 1
@@ -2480,7 +2485,7 @@ Pas de produits à base d’OGM
 Définition selon l’ordonnance du
 DFI du 23 novembre 2005 sur les
 denrées alimentaires génétiquement
-modifiées41
+modifiées42
 
 112
 
@@ -2509,10 +2514,10 @@ courtes sont autorisés dans la
 conservation d’ensilages et
 d’aliments pour volailles.
 
-39
-
 40
+
 41
+42
 
 38
 
@@ -2520,7 +2525,7 @@ Cf. restrictions sous ch. 34
 
 Introduite par le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Mise à jour
 selon le ch. II de l’O du DFE, en accord avec le DFI, du 7 nov. 2001 (RO 2002 228) et le
-ch. I de l'O du DFE du 2 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5165).
+ch. I de l’O du DFE du 2 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5165).
 RS 916.307.1
 RS 817.022.51
 
@@ -2796,7 +2801,7 @@ Sources naturelles uniquement
 
 Agriculture
 
-Annexe 842
+Annexe 843
 (art. 4c)
 
 Produits purs pour le nettoyage et la désinfection des bâtiments
@@ -2861,8 +2866,8 @@ carbonate de sodium
 
 2. En outre, sont autorisés
 
-42
 43
+44
 
 42
 
@@ -2873,7 +2878,7 @@ les produits à base de iode pour la désinfection des trayons
 –
 
 les produits détergents et désinfectants destinés aux installations de traite
-énumérés dans la liste pertinente de la Station fédérale de recherches laitières43.
+énumérés dans la liste pertinente de la Station fédérale de recherches laitières44.
 
 Introduite par le ch. II de l’O du DFE du 23 août 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2508).
@@ -2884,7 +2889,7 @@ A commander à la Station fédérale de recherches laitières, Schwarzenburgstra
 
 Agriculture biologique - O du DFE
 
-Annexe 944
+Annexe 945
 (art. 16b, al. 1, et 16e)
 
 Partie A:
@@ -2899,7 +2904,7 @@ le certificat (nom et adresse)
 
 2. Importation selon:
 O sur l’agriculture biologique, art. 23
-(liste de pays)45
+(liste de pays)46
 O sur l’agriculture biologique, art. 24
 (autorisation individuelle)
 
@@ -2928,16 +2933,16 @@ sur l’agriculture biologique
 
 11. Importateur (nom et adresse)
 
-12. Désignation et numéros, n° de conteneur,
+12. Désignation et numéros, no de conteneur,
 nombre et type, dénomination sous laquelle
 la marchandise est vendue
 
 13. Numéro du tarif
 douanier
 
-44
-
 45
+
+46
 
 14. Quantité déclarée
 en unités pertinentes
@@ -2945,8 +2950,9 @@ en unités pertinentes
 etc.)
 
 Introduite par le ch. II al. 3 de l’O du DFE du 25 nov. 2002 (RO 2002 4292). Nouvelle
-teneur selon le ch. II al. 2 de l’O du DFE du 9 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5531).
+teneur selon le ch. II al. 2 de l’O du DFE du 9 nov. 2005 (RO 2005 5531). Mise à jour
+selon l’art. 6 ch. 1 de l’O du DFE du 16 mai 2007 sur les contrôles OITE, en vigueur
+depuis le 1er juillet 2007 (RS 916.443.106).
 Conformément à l’annexe 4 de l’O du DFE du 22 sept. 1997 sur l’agriculture biologique
 (RS 910.181).
 
@@ -2970,8 +2976,7 @@ l’agriculture biologique a été délivrée en Suisse pour la commercialisatio
 mentionnés sous la rubrique 12.
 Date:
 Signature et timbre de l’organisme de certification compétent
-17. Examen de l’envoi par l’autorité (vétérinaire de frontière) ou l’organisme de certification
-compétent suisses
+17. Examen de l’envoi par l’organisme de certification suisse compétent
 Enregistrement de l’importation (numéro de la quittance douanière, date de l’importation et
 bureau de déclaration douanière):
 Date:
@@ -3002,7 +3007,7 @@ et adresse)
 
 2. Importation selon:
 O sur l’agriculture biologique, art. 23
-(liste de pays)46
+(liste de pays)47
 O sur l’agriculture biologique, art. 24
 (autorisation individuelle)
 
@@ -3047,7 +3052,7 @@ Date:
 Nom et signature de la personne autorisée
 Timbre de l’organisme compétent
 
-46
+47
 
 Conformément à l’annexe 4 de l’O du DFE du 22 sept. 1997 sur l’agriculture biologique
 (RS 910.181).
@@ -3071,13 +3076,13 @@ Agriculture
 
 Agriculture biologique - O du DFE
 
-Annexe 1047
+Annexe 1048
 (art. 16i)
 
 Liste des semences disponibles en quantité suffisante
 Pas d’enregistrement pour le moment
 
-47
+48
 
 Introduite par le ch. II al. 3 de l’O du DFE du 26 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 5357).
