@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "173.461.751"
-title: "Ordonnance concernant les indemnités pour dépenses spéciales accordées aux gardes de l’Office des eaux et de la protection de la nature"
+title: "Ordonnance concernant les indemnités pour dépenses spéciales accordées aux gardes de l'Office des eaux et de la protection de la nature"
 lang: "fr"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/49257/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/49261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9296"
 format: "pdf"
 ---
@@ -13,66 +13,87 @@ format: "pdf"
 
 Ordonnance
 concernant les indemnités pour dépenses spéciales
-accordées aux gardes de l’Office des eaux et de la
-protection de la nature
-du 29 novembre 1988
+accordées aux gardes de l'Office des eaux et de la protection
+de la nature
+du 10 juillet 2007
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 13 du décret du 6 décembre 1978 concernant le traitement
-des magistrats, fonctionnaires et employés de la République et Canton
-du Jura1),
+vu l'article 13 du décret du 6 décembre 1978 concernant le traitement des
+magistrats, fonctionnaires et employés de la République et Canton du Jura1),
+vu l'article 26, alinéa 3, de l’ordonnance du 6 février 2007 sur la chasse et la
+protection de la faune sauvage2),
 arrête :
-Article premier 1 Une indemnité annuelle de 700 francs à 1 500 francs
-est versée aux gardes cantonaux de l'Office des eaux et de la protection
-de la nature à titre d'inconvénients de service.
-2
 
-Cette indemnité couvre également les inconvénients provoqués par le
-transport de chiens, de cadavres ou d'objets salissants, le contrôle des
-nuisances provoquées par des animaux sauvages ainsi que les tâches
-spéciales.
-3
+Inconvénients de
+service
 
-Le Département de l'Environnement et de l'Equipement règle les
-modalités du versement des indemnités.
-Art. 2 L'Etat prend à sa charge les frais de l'abonnement téléphonique
-obligatoire.
-Art. 3 Les indemnités kilométriques sont réglées par l'ordonnance
-concernant l'utilisation de véhicules motorisés privés pour les besoins du
-service2).
-Art. 4 1 Une indemnité annuelle de 300 à 1 000 francs est versée aux
-détenteurs pour l'entretien de chiens de service.
-2
+Article premier Les indemnités suivantes sont versées aux gardes de
+l'Office des eaux et de la protection de la nature à titre d'inconvénients de
+service :
+a) une indemnité de base pour les travaux administratifs à domicile, la
+manipulation d'animaux morts ainsi que la participation aux frais de
+nourriture et de téléphonie fixe : 2 000 francs / an;
+b) des indemnités pour :
+l'utilisation du matériel informatique personnel : 300 francs / an;
+la participation au service de piquet : 14 francs / jour.
 
-L'Office des eaux et de la protection de la nature édicte les
-prescriptions particulières concernant le choix et l'utilisation des chiens
-de service.
+Chien de service
+
+Art. 2 Une indemnité annuelle de 1 000 francs est versée au détenteur pour
+l'entretien d'un chien de service, aux conditions suivantes :
+a) le chien possède des papiers délivrés par un club cynégétique;
+b) il est dressé pour le rapport à l'eau et pour la recherche du gibier blessé.
+
+Autres dépenses
+
+Art. 3 1 Les frais de logement et de déplacement sont remboursés
+conformément à l'ordonnance concernant le remboursement des dépenses
+des magistrats, fonctionnaires et employés de la République et Canton du
+Jura3).
 
 1
 
 173.461.751
 
-Art. 5 1 Le renouvellement de l'habillement des gardes se fait, après
-inspection, conformément aux directives émises par le Département de
-l'Environnement et de l'Equipement.
 2
 
-L'agent négligent pourra être appelé à payer tout ou partie du
-remplacement anticipé de pièces d'habillement.
-Art. 6 L'indemnité pour les chiens et pour les inconvénients de service
-est versée annuellement.
-Art. 7 La présente ordonnance entre en vigueur le 1er janvier 1989.
-Delémont, le 29 novembre 1988
+Lorsque le garde n'habite pas dans sa région de surveillance, les frais de
+déplacement de son domicile à la région sont à sa charge. S'il utilise pour ces
+déplacements un véhicule de service, il est tenu de s’acquitter d’une
+indemnité forfaitaire mensuelle couvrant les frais d'utilisation dudit véhicule
+entre son domicile et son lieu de travail. Cette indemnité est fixée par le
+Département de l'Environnement et de l'Equipement, après consultation de la
+Trésorerie générale.
+
+3
+
+Les frais de téléphonie mobile sont remboursés conformément aux directives
+du Gouvernement.
+
+Abrogation
+
+Art. 4 L'ordonnance du 29 novembre 1988 concernant les indemnités pour
+dépenses spéciales accordées aux gardes de l’Office des eaux et de la
+protection de la nature est abrogée.
+
+Entrée en
+vigueur
+
+Art. 5 La présente ordonnance entre en vigueur le 1er juillet 2007.
+
+Delémont, le 10 juillet 2007
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le vice-président : Jean-Pierre Beuret
-Le chancelier : Joseph Boinay
+Le président : Laurent Schaffter
+Le chancelier : Sigismond Jacquod
 
 1)
 2)
+3)
 
 RSJU 173.411
-RSJU 173.462
+RSJU 922.111
+RSJU 173.461
 
 2
