@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.23"
 title: "Verordnung über die Vollstreckung der gemeinnützigen Arbeit"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19061/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/19064/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4426"
 format: "pdf"
 ---
@@ -33,66 +33,83 @@ La présente ordonnance règle l’application de la peine de travail d’intér
 général (ci-après : le travail) prononcée par les autorités judiciaires en
 application du code pénal suisse et de la loi d’application du code pénal.
 Art. 2
+
 Organes d’application
-1 Le Service de l’application des sanctions pénales et le Service de
-probation sont les organes d’application de la présente ordonnance.
-2 Le Service de l’application des sanctions pénales prend les décisions et
-les mesures prévues aux articles 11 et 12 O-CP-CPM ainsi que les mesures
-administratives prévues à l’article 13.
+
+1 Le Service de l’application des sanctions pénales et des prisons et le
+
+Service de probation sont les organes d’application de la présente
+ordonnance.
+2 Le Service de l’application des sanctions pénales et des prisons prend les
+décisions et les mesures prévues aux articles 11 et 12 O-CP-CPM ainsi que
+les mesures administratives prévues à l’article 13.
 3 Le Service de probation a les attributions suivantes :
 a) il établit la liste des bénéficiaires potentiels ;
-
+b) il informe régulièrement les autorités judiciaires, sous une forme
+appropriée, des possibilités en matière de travail d’intérêt général ;
 1
 
 Exécution du travail d'intérêt général – O
 
 340.23
 
-b) il informe régulièrement les autorités judiciaires, sous une forme
-appropriée, des possibilités en matière de travail d’intérêt général ;
-c) il convoque la personne condamnée et examine avec elle les
-possibilités et les modalités du travail ;
+c) il convoque la personne condamnée et examine avec elle les possibilités
+et les modalités du travail ;
 d) il fixe, dans le cadre du droit fédéral, le délai pour accomplir le travail ;
 e) il établit la convention avec les personnes bénéficiaires ;
 f) il contrôle l’exécution du travail ;
-g) il propose au Service de l’application des sanctions pénales les mesures
-administratives nécessaires.
+g) il propose au Service de l’application des sanctions pénales et des
+prisons les mesures administratives nécessaires.
 2. Organisation du travail
 Art. 3
 Personnes bénéficiaires
 Le travail est accompli au profit d’un organisme privé à but social ou
 d’utilité publique, d’une administration cantonale, communale ou
-intercommunale ou d’une personne physique ayant besoin d’aide (ciaprès : le bénéficiaire).
+intercommunale ou d’une personne physique ayant besoin d’aide (ci-après :
+le bénéficiaire).
 Art. 4
+
 Durée hebdomadaire du travail
-1 En règle générale, au moins dix heures de travail doivent être fournies
-par semaine.
+
+1 En règle générale, au moins dix heures de travail doivent être fournies par
+
+semaine.
 2 La durée des déplacements entre le domicile et le lieu de travail ainsi que
-celle des repas ne sont pas prises en considération dans la durée du travail
-à accomplir.
+
+celle des repas ne sont pas prises en considération dans la durée du travail à
+accomplir.
 Art. 5
 Choix du bénéficiaire
-1 Le choix du bénéficiaire est établi par le Service de probation. La
+Le choix du bénéficiaire est établi par le Service de probation. La
 personne condamnée est entendue au préalable.
 2 La personne condamnée peut être obligée d’effectuer un travail, à la
 condition que celui-ci corresponde à ses aptitudes.
+1
+
 Art. 6
+
 Convention
+
 1 Une convention est passée entre le bénéficiaire et le Service de probation,
+
 précisant le genre, la durée et les modalités du travail.
-2 Elle rappelle les obligations d’information à la charge du bénéficiaire
-(art. 7) et les dispositions des articles 8 à 10.
+2 Elle rappelle les obligations d’information à la charge du bénéficiaire (art.
+7) et les dispositions des articles 8 à 10.
 3 La personne condamnée reçoit une copie de la convention.
+Art. 7
+
+Obligations du bénéficiaire
+
+1
+
+Le bénéficiaire informe sans délai le Service de probation lorsque la
+personne condamnée :
 2
 
 Exécution du travail d'intérêt général – O
 
 340.23
 
-Art. 7
-Obligations du bénéficiaire
-1 Le bénéficiaire informe sans délai le Service de probation lorsque la
-personne condamnée :
 a) ne respecte pas les conditions et charges fixées dans la convention ;
 b) accomplit un travail qui se révèle ne pas correspondre à ses aptitudes ;
 c) est dans l’impossibilité durable d’exécuter le travail pour des raisons
@@ -103,13 +120,20 @@ f) rencontre, dans son travail, des difficultés avérées avec le bénéficiair
 2 Le bénéficiaire qui viole ses obligations et les clauses de la convention
 peut être écarté de la liste des bénéficiaires.
 Art. 8
+
 Rémunération et frais
+
 1 Le travail n’est pas rémunéré.
 2 Les frais de déplacement entre le domicile et le lieu de travail ainsi que
+
 les frais de repas sont à la charge de la personne condamnée.
 Art. 9
+
 Responsabilité civile
-1 La responsabilité civile des personnes mises à la disposition de
+
+1
+
+La responsabilité civile des personnes mises à la disposition de
 bénéficiaires de droit public est soumise à la loi du 16 septembre 1986 sur
 la responsabilité civile des collectivités publiques et de leurs agents.
 2 L’Etat n’encourt aucune responsabilité pour le préjudice causé par les
@@ -125,6 +149,15 @@ Assurance-accidents
 L’Etat prend en charge, à titre supplétif, les conséquences des accidents
 professionnels survenant chez des personnes astreintes au travail d’intérêt
 général.
+Art. 11
+
+Attestation de travail
+
+1 A la fin du travail, le bénéficiaire fait parvenir au Service de probation
+
+une attestation concernant le genre, la durée et l’appréciation du travail
+effectué.
+2 Le Service de probation en informe l’autorité judiciaire compétente.
 
 3
 
@@ -132,12 +165,6 @@ Exécution du travail d'intérêt général – O
 
 340.23
 
-Art. 11
-Attestation de travail
-1 A la fin du travail, le bénéficiaire fait parvenir au Service de probation
-une attestation concernant le genre, la durée et l’appréciation du travail
-effectué.
-2 Le Service de probation en informe l’autorité judiciaire compétente.
 3. Mesures
 Art. 12
 Changement de travail
@@ -148,39 +175,47 @@ auprès d’un autre bénéficiaire.
 3 L’article 13 al. 3 est réservé.
 Art. 13
 Mesures administratives et rapports
-1 Dans les cas prévus à l’article 7 al. 1 let. a, d et e, le Service de
-l’application des sanctions pénales prononce un avertissement, après avoir
-entendu la personne condamnée. Il en va de même lorsque la personne
-condamnée refuse d’emblée de travailler.
+Dans les cas prévus à l’article 7 al. 1 let. a, d et e, le Service de
+l’application des sanctions pénales et des prisons prononce un
+avertissement, après avoir entendu la personne condamnée. Il en va de
+même lorsque la personne condamnée refuse d’emblée de travailler.
 2 Lorsque la personne condamnée persiste à violer ses obligations
 nonobstant l’avertissement, le Service de l’application des sanctions
-pénales fait rapport à l’autorité judiciaire compétente et propose, si
-nécessaire, la conversion de la peine.
+pénales et des prisons fait rapport à l’autorité judiciaire compétente et
+propose, si nécessaire, la conversion de la peine.
 3 L’autorité judiciaire compétente est aussi informée lorsque la personne
 condamnée ne peut pas exécuter tout ou partie du travail dans le délai fixé
 par le Service de probation.
+1
+
 4. Dispositions finales
 Art. 14
+
 Dispositions transitoires
+
 1 Les autorisations de travail d’intérêt général et les contrats encore en
-vigueur à l’entrée en vigueur de la présente ordonnance demeurent régis
-par le règlement du 7 juin 1993 sur l’exécution des peines sous forme de
-travail d’intérêt général.
+
+vigueur à l’entrée en vigueur de la présente ordonnance demeurent régis par
+le règlement du 7 juin 1993 sur l’exécution des peines sous forme de travail
+d’intérêt général.
 2 L’ancien droit s’applique aussi aux peines prononcées avant l’entrée en
 vigueur de la présente ordonnance.
+Art. 15
+
+Abrogation
+
+Le règlement du 7 juin 1993 sur l’exécution des peines sous forme de
+travail d’intérêt général (RSF 340.23) est abrogé.
+Art. 16
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 4
 
 Exécution du travail d'intérêt général – O
 
 340.23
-
-Art. 15
-Abrogation
-Le règlement du 7 juin 1993 sur l’exécution des peines sous forme de
-travail d’intérêt général (RSF 340.23) est abrogé.
-Art. 16
-Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 5
