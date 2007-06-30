@@ -4,8 +4,8 @@ sr: "946.206.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/354"
 title: "Ordonnance du 18 mai 2004 sur la confiscation des avoirs et ressources économiques irakiens gelés et leur transfert au Fonds de développement pour l'Irak"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur la confiscation des avoirs et
 ressources économiques irakiens gelés et leur transfert
 au Fonds de développement pour l’Irak
-du 18 mai 2004 (Etat le 5 décembre 2006)
+du 18 mai 2004 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -57,7 +57,7 @@ Art. 43
 
 Recours
 
-Les décisions de confiscation du DFE peuvent faire l'objet d’un recours au Tribunal
+Les décisions de confiscation du DFE peuvent faire l’objet d’un recours au Tribunal
 administratif fédéral.
 RO 2004 2873
 1
@@ -65,8 +65,9 @@ RS 101
 2
 RS 946.206
 3
-Nouvelle teneur selon le ch. II 109 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
+Nouvelle teneur selon le ch. II 109 de l’O du 8 nov. 2006 portant adaptation
+d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur
+depuis le 1er janv. 2007 (RO 2006 4705).
 
 1
 
@@ -84,7 +85,16 @@ Art. 6
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 1er juillet 2004 et a effet jusqu’au 30 juin
-2007.
+1 La présente ordonnance entre en vigueur le 1er juillet 2004 et a effet jusqu’au
+
+30 juin 2007.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin
+
+2010.4
+
+4
 
 2
+
+Introduit par le ch. I de l’O du 16 mai 2007, en vigueur depuis le 1er juillet 2007
+(RO 2007 2789).

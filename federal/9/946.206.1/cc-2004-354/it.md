@@ -4,8 +4,8 @@ sr: "946.206.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/354"
 title: "Ordinanza del 18 maggio 2004 concernente la confisca degli averi e delle risorse economiche iracheni congelati e il loro trasferimento al Development Fund for Iraq"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070101-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente la confisca degli averi
 e delle risorse economiche iracheni congelati
 e il loro trasferimento al Development Fund for Iraq
-del 18 maggio 2004 (Stato 5 dicembre 2006)
+del 18 maggio 2004 (Stato 1° luglio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -63,8 +63,9 @@ RS 101
 2
 RS 946.206
 3
-Nuovo testo giusta il n. II 109 dell'O dell'8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. II 109 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 1
 
@@ -82,7 +83,13 @@ Art. 6
 
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 1° luglio 2004 con effetto sino al 30 giugno
-2007.
+1 La presente ordinanza entra in vigore il 1° luglio 2004 con effetto sino al 30 giu-
+
+gno 2007.
+2 La durata di validità della presente ordinanza è prorogata sino al 30 giugno 2010.4
+
+4
 
 2
+
+Introdotto dal n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2789).
