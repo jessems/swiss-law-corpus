@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über den Tierschutz"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/20648/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/20649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4731"
 format: "pdf"
 ---
@@ -62,11 +62,8 @@ c) un représentant de la société protectrice des animaux.
 4 La commission de surveillance soumet au début de chaque année un
 rapport d’activité à l’intention du Conseil d’Etat.
 Art. 3
-
 Préfets
-
 1 Dans chaque district, le préfet est chargé de veiller au respect des mesures
-
 ordonnées en vertu de la législation sur la protection des animaux.
 2 Il peut requérir le concours de l’autorité communale, des médecinsvétérinaires, des inspecteurs du bétail, des inspecteurs des viandes, des
 gardes-faune et de la gendarmerie.
@@ -75,7 +72,6 @@ Dispositions particulières
 A. Gardiens d’animaux
 Art. 4
 1 Le Service est compétent pour :
-
 a) accorder la reconnaissance aux établissements de formation et aux
 cours professionnels complémentaires de gardiens d’animaux ;
 b) admettre les candidats à l’examen de capacité requis pour gardien
@@ -136,7 +132,8 @@ Art. 8
 Procédure d’autorisation
 1 Les demandes d’autorisation de pratiquer le commerce d’animaux et de
 faire la publicité au moyen d’animaux vivants doivent être adressées au
-Service, sur les formules établies à cet effet.
+Service, sur les formules établies à cet effet. La patente de commerce de
+chiens est régie par la loi sur la détention des chiens.
 2 Le Service délivre l’autorisation lorsque les conditions fixées par la
 législation fédérale sont réunies.
 3 Seules sont autorisées à pratiquer le commerce de singes, de lémuriens
@@ -154,6 +151,7 @@ OPA ne peuvent être détenus qu’avec une autorisation, les chiens et les
 chats, les perruches et les perroquets.
 2 Les articles 6 et 7 sont applicables par analogie.
 D. Expériences sur animaux
+
 Art. 10
 Principes
 1 Le Service doit être informé de toute expérience qui va être effectuée sur
@@ -173,7 +171,6 @@ formules établies à cet effet.
 surveillance, lorsque les conditions fixées par la législation fédérale sont
 remplies.
 3 Il avise la commission de surveillance des autorisations délivrées.
-
 4
 
 Protection des animaux – L
@@ -216,8 +213,11 @@ Le Service peut contrôler lui-même, aussi souvent qu’il le juge nécessaire,
 les établissements, instituts et laboratoires qui détiennent des animaux
 d’expérience et l’exécution d’expériences sur ceux-ci.
 Art. 15
+
 Registre de contrôle
+
 1 Un registre de contrôle de l’effectif doit être tenu par les établissements,
+
 instituts et laboratoires détenant des animaux d’expérience. Il doit
 indiquer :
 a) l’espèce et le nombre des animaux détenus ;
