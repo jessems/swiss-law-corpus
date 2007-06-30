@@ -4,8 +4,8 @@ sr: "172.222.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/107"
 title: "Loi fédérale du 23 juin 2000 régissant la Caisse fédérale de pensions (Loi sur la CFP)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20070101-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ régissant la Caisse fédérale de pensions
 172.222.0
 
 (Loi sur la CFP)
-du 23 juin 2000 (Etat le 13 juin 2006)
+du 23 juin 2000 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 111, 113 et 173, al. 2, de la Constitution1,
@@ -215,8 +215,8 @@ le financement intégral. L’assuré n’est pas tenu de rembourser le supplém
 
 10
 
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur jusqu’au 30 juin 2007
-(RO 2004 5265; FF 2004 5073).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004 (RO 2004 5265, 2007 2821;
+FF 2004 5073, 2005 5457).
 
 3
 
@@ -267,8 +267,8 @@ L’employeur peut verser des cotisations à des fins particulières.
 
 4
 
-Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur jusqu’au 30 juin 2007
-(RO 2004 5265; FF 2004 5073).
+Introduit par le ch. I de la LF du 17 déc. 2004 (RO 2004 5265, 2007 2821;
+FF 2004 5073, 2005 5457).
 
 Caisse fédérale de pensions
 
@@ -729,10 +729,10 @@ les autres réserves et provisions nécessaires ne soient constituées complète
 
 10
 
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur jusqu’au 30 juin 2007
-(RO 2004 5265; FF 2004 5073).
-Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur jusqu’au 30 juin 2007
-(RO 2004 5265; FF 2004 5073).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004 (RO 2004 5265, 2007 2821;
+FF 2004 5073, 2005 5457).
+Introduit par le ch. I de la LF du 17 déc. 2004 (RO 2004 5265, 2007 2821;
+FF 2004 5073, 2005 5457).
 
 Caisse fédérale de pensions
 
@@ -909,8 +909,7 @@ RS 172.221.10
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6 1985 annexe
-ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du 7 octobre 2005
-(RS 611.0).
+ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du 7 oct. 2005 (RS 611.0).
 RS 783.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 ACF du 21 fév. 2001 (RO 2001 719)
 
