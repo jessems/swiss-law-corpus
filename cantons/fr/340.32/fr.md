@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.32"
 title: "Verordnung über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/20345/fr"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/20347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4677"
 format: "pdf"
 ---
@@ -54,14 +54,14 @@ g) d’un ou d'une psychologue-psychothérapeute, qui dispose d’une
 suppléance.
 2 Elle peut constituer une sous-commission pour l’examen de la
 dangerosité de la personne condamnée dans le cas prévu à l’article 3 al. 2.
-3 Le ou la chef-fe du Service de l’application des sanctions pénales assiste
-aux séances avec voix consultative.
+3 Le ou la chef-fe du Service de l’application des sanctions pénales et des
+prisons assiste aux séances avec voix consultative.
 4 Le secrétariat est assuré par le Service de l’application des sanctions
-pénales.
+pénales et des prisons.
 Art. 3
 Tâches
 1 La Commission donne son avis au Service de l’application des sanctions
-pénales :
+pénales et des prisons :
 a) avant que celui-ci ne décide de la libération conditionnelle de la
 personne condamnée à une peine (art. 86 CP) de plus de deux ans, à
 une mesure thérapeutique institutionnelle (art. 62 al. 1 et 62d CP) ou à
