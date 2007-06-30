@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/79999/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/80000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -74,6 +74,7 @@ der Behörden der Schulgemeinden sowie der Organe der Zivil- und
 Strafrechtspflege);
 c) Aufsicht über die Gemeinden und Korporationen, soweit nicht andere
 Departemente zuständig sind;
+cbis) Änderungen im Bestand der Gemeinden;
 d) Aufsicht über Vorsorgeeinrichtungen und Stiftungen;
 e) konfessionelle Angelegenheiten;
 f) Begräbniswesen;
@@ -96,23 +97,25 @@ r) ...
 s) Zivilschutz;
 t) Kulturgüterschutz.
 
-Erziehungsdepartement 13
-Art. 23.
-1 In den Geschäftskreis des Erziehungsdepartementes fallen: 14
+Erziehungsdepartement
+Art. 23.13
+1
+In den Geschäftskreis des Erziehungsdepartementes fallen:
 a) die Schulen aller Stufen (mit Ausnahme der Verkehrsschule und der
 landwirtschaftlichen Schulen);
 b) Aufsicht über den gesetzmässigen Bestand der Schulbehörden;
-c) Aufsicht über die Schulgemeinden;
+c) Aufsicht über die Schulgemeinden beim Vollzug der Gesetzgebung über
+die Volksschule;
 d) Lehrlingswesen und Berufsberatung;
-e)15
-f)16
-g)17
+e) ...
+f) ...
+g) ...
 h) Förderung von Turnen, Sport und Vorunterricht.
-Art. 23bis.18
+Art. 23bis.14
 1
 
 Finanzdepartement
-Art. 24.19
+Art. 24.15
 1
 In den Geschäftskreis des Finanzdepartementes fallen:
 a) Leitung und Beaufsichtigung des Kassen- und Rechnungswesens der
@@ -123,7 +126,7 @@ c) Steuern;
 d) Verwaltung der Staatsgüter (soweit sie nicht andern Departementen
 unterstellt sind), der Kapitalanlagen der allgemeinen Staatsverwaltung, der
 Staatsfonde und der Spezialverwaltungen sowie der Staatsschulden;
-e) Salzverwaltung, Stempelverwaltung 20;
+e) Salzverwaltung, Stempelverwaltung 16;
 f) kantonale Gebäudeversicherungsanstalt, Feuerpolizei und Löschwesen,
 Durchführung der Grundstückschätzung;
 g) Personalamt, Pensions- und Sparkasse sowie Unfallversicherung für das
@@ -135,15 +138,16 @@ l) Lotterien;
 m) Jagd und Fischerei.
 Baudepartement
 Art. 25.
-1 In den Geschäftskreis des Baudepartementes fallen:
+1
+In den Geschäftskreis des Baudepartementes fallen:
 a) öffentliche Strassen;
-abis)21 Orts-, Regional- und kantonale Planung;
-ater)22 Natur- und Landschaftsschutz;
-b) Baupolizei, einschliesslich Kanalisation in Baugebieten;
+abis)17 Orts-, Regional- und kantonale Planung;
 
+ater)18 Natur- und Landschaftsschutz;
+b) Baupolizei, einschliesslich Kanalisation in Baugebieten;
 c) Wasserpolizei, Flusskorrektionen und Wildbachverbauungen;
 d) Wasserrecht;
-d bis)23 Gewässerschutz;
+d bis)19 Gewässerschutz;
 e) Bau und Unterhalt der Staatsgebäude;
 f) Eisenbahnen, Seilbahnen und Skilifte (Konzessionen, Bauvorlagen usw.);
 g) Verwaltung des Strandbodens an den Seeufern;
@@ -156,8 +160,9 @@ n) Elektrizitätsversorgung;
 o) Bau und Unterhalt von Flugplätzen.
 
 Justiz- und Polizeidepartement
-Art. 26.24
-1 In den Geschäftskreis des Justiz- und Polizeidepartementes fallen:
+Art. 26.20
+1
+In den Geschäftskreis des Justiz- und Polizeidepartementes fallen:
 a) Aufsicht über den gesetzmässigen Bestand der mit der Zivil- und
 Strafrechtspflege betrauten Behörden und Beamten;
 abis) Amtsnotariat;
@@ -185,8 +190,8 @@ h) ...
 i) Anstalten für den Straf- und Massnahmenvollzug, Aufsicht über die
 Untersuchungsgefängnisse sowie Schutzaufsicht;
 k) Straf- und Massnahmenvollzug.
-Gesundheitsdepartement25
-Art. 26bis.26
+Gesundheitsdepartement21
+Art. 26bis.22
 1
 In den Geschäftskreis des Gesundheitsdepartementes fallen:
 a) Spitäler, psychiatrische Kliniken und Heilstätten für Suchtkranke;
@@ -196,7 +201,7 @@ d) Ausbildungsstätten für medizinische Berufe und andere Berufe der
 Gesundheitspflege;
 e) Hauspflege und Hauskrankenpflege;
 f) Gesundheitsvorsorge;
-fbis)27 Verhütung und Bekämpfung des Alkoholmissbrauchs;
+fbis)23 Verhütung und Bekämpfung des Alkoholmissbrauchs;
 g) Schularzt- und Schulzahnarztdienst;
 h) Massnahmen gegen übertragbare Krankheiten;
 i) Vorkehren gegen Gesundheitsschädigungen;
@@ -205,45 +210,46 @@ l) Heilmittel, Betäubungsmittel und Gifte;
 m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 n) Gerichtsmedizin;
 o) Krankenversicherung.
-Art. 27. 28
+Art. 27. 24
 1
 
 Ergänzende oder abweichende Geschäftsverteilung
+
 Art. 28.
 1
 Über die Zuweisung von Geschäften, die in Art. 21 bis 27 nicht aufgeführt
-
 sind, sowie über Zuständigkeitsstreitigkeiten zwischen Departementen
-entscheidet die Regierung29.
-2 Der Regierung30 steht es jederzeit frei, in Abweichung von vorstehender
+entscheidet die Regierung25.
+2
+Der Regierung26 steht es jederzeit frei, in Abweichung von vorstehender
 Geschäftsverteilung zur Vorberatung eines Gegenstandes Ausschüsse aus
 ihrer Mitte zu bestellen.
-
-Art. 29 bis 33. 31
+Art. 29 bis 33. 27
 1
 
 IV. Staatskanzlei
 Aufgaben
 Im allgemeinen
 Art. 34.
-1 Die Staatskanzlei besorgt unter der Leitung des Staatssekretärs 32 die
-Sekretariats- und Kanzleigeschäfte des Grossen Rates33, der Regierung34 und
+1
+Die Staatskanzlei besorgt unter der Leitung des Staatssekretärs 28 die
+Sekretariats- und Kanzleigeschäfte des Grossen Rates29, der Regierung30 und
 des Landammanns.
 Im besonderen
 Art. 35.
 1
 Der Staatskanzlei obliegt insbesondere:
-a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung35
+a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung31
 auf Grund der Departementalanträge,
-b) die Ausfertigung der Protokolle der Regierungssitzungen 36,
-c) die Herausgabe des Bulletins über die Verhandlungen der Regierung37,
-d) die Ausfertigung und der Versand der von der Regierung 38 oder vom
+b) die Ausfertigung der Protokolle der Regierungssitzungen 32,
+c) die Herausgabe des Bulletins über die Verhandlungen der Regierung33,
+d) die Ausfertigung und der Versand der von der Regierung 34 oder vom
 Landammann ausgehenden Schriftstücke,
-e) die Herausgabe der Gesetzessammlung 39, des Amtsblattes 40, des
+e) die Herausgabe der Gesetzessammlung 35, des Amtsblattes 36, des
 Staatskalenders und allfälliger weiterer Veröffentlichungen,
 f) die Drucksachen- und Materialverwaltung,
-g) die Beglaubigung von Unterschriften 41,
-h) der Einzug der Gebühren der Regierung42 und der Staatskanzlei 43.
+g) die Beglaubigung von Unterschriften 37,
+h) der Einzug der Gebühren der Regierung38 und der Staatskanzlei 39.
 Materialzentrale
 Art. 36.
 1
@@ -252,7 +258,7 @@ Büromaterialien und -drucksachen, an Büromaschinen und an
 Buchbinderarbeiten ausschliesslich bei der Materialzentrale der Staatskanzlei
 zu decken. Soweit möglich sind Normalformate und Normaltypen zu
 verwenden.
-Art. 37. 44
+Art. 37. 40
 1
 
 V. Schlussbestimmung
@@ -262,23 +268,24 @@ Art. 38.
 1
 Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das
 Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August
-194245 wird aufgehoben.
+194241 wird aufgehoben.
 
-Schlussbestimmungen des II. Nachtrags vom 16. Dezember 199746
+Schlussbestimmungen des II. Nachtrags vom 16. Dezember 199742
 III.
 Für Verfahren, die im Zeitpunkt des Vollzugsbeginns dieses Nachtrags
 hängig sind, bleibt die Zuständigkeit nach bisherigem Recht bestehen.
 
-Schlussbestimmungen des III. Nachtrags vom 11. November 200347
+Schlussbestimmungen des III. Nachtrags vom 11. November 200343
 VI.
 1 Dieser Erlass wird mit Ausnahme der Bestimmungen über den Ersatz der
 Bezeichnung «Departement für Inneres und Militär» durch «Departement
 des Innern» ab 1. Januar 2004 angewendet.
 2 Die Bestimmungen über den Ersatz der Bezeichnung «Departement für
+
 Inneres und Militär» durch «Departement des Innern» werden ab 1. Juni
 2004 angewendet.
 
-Schlussbestimmungen des IV. Nachtrags vom 31. Mai 200548
+Schlussbestimmungen des IV. Nachtrags vom 31. Mai 200544
 VI.
 Für Verfahren, die im Zeitpunkt des Vollzugsbeginns dieses Erlasses hängig
 sind, bleibt die Zuständigkeit nach bisherigem Recht bestehen.
@@ -315,7 +322,8 @@ Behinderteneinrichtungen vom 14. Mai 2002, nGS 37-42 (sGS 387.41);
 III. Nachtrag vom 11. November 2003, nGS 38-91; Art. 14 der V über private
 Betagten- und Pflegeheime vom 3. Februar 2004, nGS 39-41 (sGS 381.18);
 Art. 9 der V zum G über Ruhetag und Ladenöffnung vom 17. August 2004,
-nGS 39-89 (sGS 552.11); IV. Nachtrag vom 31. Mai 2005, nGS 40-48.
+nGS 39-89 (sGS 552.11); IV. Nachtrag vom 31. Mai 2005, nGS 40-48; V.
+Nachtrag vom 2. Mai 2007, nGS 42-59.
 3 Fassung gemäss II. Nachtrag.
 4 Aufgehoben durch GeschO, sGS 141.2.
 5 Fassung gemäss II. Nachtrag.
@@ -325,52 +333,43 @@ nGS 39-89 (sGS 552.11); IV. Nachtrag vom 31. Mai 2005, nGS 40-48.
 9 SR 943.1.
 10 SR 942.2.11.
 11 SR 221.214.1; sGS 556.11.
-12 Fassung gemäss IV. Nachtrag.
-13 Geändert durch RRB über Änderungen der Organisation und
-Zuständigkeit der Departemente.
-14 Geändert durch RRB über Änderungen der Organisation und
-Zuständigkeit der Departemente.
-15 Aufgehoben durch Abschnitt II des Nachtrags zur V über die
-Kantonsbibliothek und das Staatsarchiv.
-16 Aufgehoben durch RRB über Änderungen der Organisation und
-Zuständigkeit der Departemente.
-17 Aufgehoben durch RRB über Änderungen der Organisation und
-Zuständigkeit der Departemente.
-18 Eingefügt durch RRB über Änderungen der Organisation und
+12 Fassung gemäss V. Nachtrag.
+13 Geändert durch V. Nachtrag.
+14 Eingefügt durch RRB über Änderungen der Organisation und
 Zuständigkeit der Departemente; aufgehoben durch II. Nachtrag.
-19 Geändert durch VGS.
-20 Es werden keine Stempelabgaben mehr erhoben; siehe G über die
+15 Geändert durch VGS.
+16 Es werden keine Stempelabgaben mehr erhoben; siehe G über die
 Aufhebung der Stempelabgabe, nGS 3, 293.
-21 Eingefügt durch RRB über Änderungen der Organisation und
+17 Eingefügt durch RRB über Änderungen der Organisation und
 Zuständigkeit der Departemente.
-22 Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur NSV.
-23 Eingefügt durch RRB über Änderungen der Organisation und
+18 Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur NSV.
+19 Eingefügt durch RRB über Änderungen der Organisation und
 Zuständigkeit der Departemente.
+20 Fassung gemäss IV. Nachtrag.
+21 Geändert durch RRB über das Gesundheitsdepartement.
+22 Geändert durch RRB über das Gesundheitsdepartement.
+23 Eingefügt durch Nachtrag zur VV zum G über die Verhütung und
 
-24 Fassung gemäss IV. Nachtrag.
-25 Geändert durch RRB über das Gesundheitsdepartement.
-26 Geändert durch RRB über das Gesundheitsdepartement.
-27 Eingefügt durch Nachtrag zur VV zum G über die Verhütung und
 Bekämpfung des Alkoholmissbrauchs.
-28 Aufgehoben durch RRB über das Justiz- und Polizeidepartement.
-29 Fassung gemäss II. Nachtrag.
+24 Aufgehoben durch RRB über das Justiz- und Polizeidepartement.
+25 Fassung gemäss II. Nachtrag.
+26 Fassung gemäss II. Nachtrag.
+27 Aufgehoben durch GeschO.
+28 Fassung gemäss II. Nachtrag.
+29 Vgl. Art. 46 KRR, sGS 131.11.
 30 Fassung gemäss II. Nachtrag.
-31 Aufgehoben durch GeschO.
+31 Fassung gemäss II. Nachtrag.
 32 Fassung gemäss II. Nachtrag.
-33 Vgl. Art. 46 KRR, sGS 131.11.
+33 Fassung gemäss II. Nachtrag.
 34 Fassung gemäss II. Nachtrag.
-35 Fassung gemäss II. Nachtrag.
-36 Fassung gemäss II. Nachtrag.
-37 Fassung gemäss II. Nachtrag.
-38 Fassung gemäss II. Nachtrag.
-39 Siehe GGA, sGS 0.1.
-40 Siehe GGA, sGS 0.1.
-41 Vgl. Art. 1 Ziff. 3 der V über die Beglaubigung privater Unterschriften,
+35 Siehe GGA, sGS 0.1.
+36 Siehe GGA, sGS 0.1.
+37 Vgl. Art. 1 Ziff. 3 der V über die Beglaubigung privater Unterschriften,
 sGS 151.51.
-42 Fassung gemäss II. Nachtrag.
-43 GebT, sGS 821.5; VGV, sGS 821.1.
-44 Aufgehoben durch GeschO, sGS 141.2.
-45 GS 17, 367.
-46 nGS 33-1.
-47 nGS 38-91.
-48 nGS 40-48.
+38 Fassung gemäss II. Nachtrag.
+39 GebT, sGS 821.5; VGV, sGS 821.1.
+40 Aufgehoben durch GeschO, sGS 141.2.
+41 GS 17, 367.
+42 nGS 33-1.
+43 nGS 38-91.
+44 nGS 40-48.
