@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les tracteurs agricoles et leurs remorques (OETV 2)"
 short: "OETV 2"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20051001-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour les tracteurs agricoles et leurs remorques
 741.413
 
 (OETV 2)1
-du 19 juin 1995 (Etat le 23 août 2005)
+du 19 juin 1995 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 9, al. 1, 25 et 106 de la loi fédérale du 19 décembre 1958
@@ -970,35 +970,12 @@ T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 2.15.4
 2.15.5
 
+2.15.6
+
 33
 34
 
 10
-
-77/536/CEE, x
-ou norme
-OCDE no III
-Essai statique
-79/622/CEE, x
-ou norme
-OCDE no IV
-x
-Dispositif de
-86/298/CEE,
-protection monté ou norme
-o
-à l’avant
-OCDE n VII
-x
-Dispositif de
-87/402/CEE,
-protection monté ou norme
-à l’arrière
-OCDE no VI
-Stabilité au
-…/…/CE
-renversement
-Essai de percussion à pendule
 
 C4.1 R
 
@@ -1007,15 +984,49 @@ ECE
 S
 
 x x x x
+Essai dynamique 77/536/CEE* x
+ou norme
+OCDE no III*
 x x x x
-x x
-x x
+Essai statique
+79/622/CEE* x
+ou norme
+o
+OCDE n IV*
 x
+x x
+Dispositif de
+86/298/CEE*
+protection monté ou norme
+o
+à l’arrière
+OCDE n VII*
+x
+x x
+Dispositif de
+87/402/CEE*
+protection monté ou norme
+à l’avant
+OCDE no VI*
+x x
+Dispositif de
+…/…/CE*
+protection des
+ou norme
+OCDE
+tracteurs à
+chenilles
+no VIII*
+Stabilité au
+…/…/CE
+x
+renversement
+* En relation avec la directive no 76/115/CEE.
 
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4181).
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4181).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2181).
 
 Exigences techniques pour les tracteurs agricoles et leurs remorques
 

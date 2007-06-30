@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171"
 title: "Verordnung vom 19. Juni 1995 über technische Anforderungen an landwirtschaftliche Traktoren und deren Anhänger (TAFV 2)"
 short: "TAFV 2"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20051001-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ landwirtschaftliche Traktoren und deren Anhänger
 741.413
 
 (TAFV 2)1
-vom 19. Juni 1995 (Stand am 23. August 2005)
+vom 19. Juni 1995 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 9 Absatz 1, 25 und 106 des Strassenverkehrsgesetzes vom
@@ -894,26 +894,57 @@ T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 2.15.4
 2.15.5
 
-Pendelschlagprüfung
+2.15.6
 
-77/536/EWG x
-oder
-Norm Nr. III
-Statische Prüfung 79/622/EWG x
-oder
-Norm Nr. IV
-Hinten ange86/298/EWG
+32
+33
+
+10
+
+ECERegl. Nr.
+C4.1 R
+
+Dynamische
+Prüfung
+
+77/536/EWG* x
+x x x x
+oder OECDNorm Nr. III*
+Statische
+79/622/EWG* x
+x x x x
+Prüfung
+oder OECDNorm Nr. IV*
+Hinten ange86/298/EWG*
 x
-brachte Schutzoder
-einrichtung
-Norm Nr. VII
-Vorne ange87/402/EWG
+x x
+brachte Schutzoder OECDeinrichtung
+Norm Nr. VII*
+Vorne ange87/402/EWG*
 x
-brachte Schutzoder
-einrichtung
-Norm Nr. VI
+x x
+brachte Schutzoder OECDeinrichtung
+Norm Nr. VI*
+Schutzeinrichtung …/…/EG*
+x x
+für Traktoren auf oder
+Raupen
+OECD-Norm
+(Gleisketten)
+Nr. VIII*
 Kippsicherheit
 …/…/EG
+x
+* In Verbindung mit Richtlinie Nr. 76/115/EWG
+
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4181).
+Fassung gemäss Ziff. 1 der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2181).
+
+S
+
+Technische Anforderungen an landwirtschaftliche Traktoren
 
 3
 
@@ -923,36 +954,13 @@ Straf- und Schlussbestimmungen
 
 Strafbestimmungen
 
-ECERegl. Nr.
-C4.1 R
-
-S
-
-x x x x
-x x x x
-x x
-x x
-x
+741.413
 
 Es gelten die Strafbestimmungen des Artikels 219 VTS.
 3.2
 
 Vollzug
 Es gelten die Vollzugsbestimmungen der Artikel 220 und 221 VTS.
-
-32
-33
-
-10
-
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-
-Technische Anforderungen an landwirtschaftliche Traktoren
-
-741.413
 
 3.3
 
