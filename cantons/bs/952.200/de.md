@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/16518/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/16519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in
 2)
 
 1
-1. 1. 2007 75
+1. 5. 2007 76
 
 952.200
 
@@ -156,7 +156,7 @@ Jetzt: Art. 107 Abs. 6 der Signalisationsverordnung vom 5. 9. 1979.
 13)
 
 3
-1. 1. 2007 75
+1. 5. 2007 76
 
 952.200
 
@@ -245,7 +245,7 @@ werden.
 § 15 Abs. 1: Siehe Fussnote 4.
 
 5
-1. 1. 2007 75
+1. 5. 2007 76
 
 952.200
 
@@ -339,7 +339,7 @@ sie überdies fortlaufend zu numerieren.
 § 22 Abs. 1: Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz vom 17. 11. 1999 (SG 730.100).
 
 7
-1. 1. 2007 75
+1. 5. 2007 76
 
 952.200
 
@@ -427,7 +427,7 @@ Ersatz verlorener Kennzeichen und Ausweise
 28)
 
 9
-1. 1. 2007 75
+1. 5. 2007 76
 
 952.200
 
@@ -605,7 +605,7 @@ Einzelbewilligung
 § 39: Siehe Fussnote 31.
 
 11
-1. 1. 2007 75
+1. 5. 2007 76
 
 952.200
 
@@ -713,7 +713,7 @@ Nachprüfung gemäss Art. 33 VTS) . . .
 50.–
 
 13
-1. 1. 2007 75
+1. 5. 2007 76
 
 952.200
 
@@ -761,8 +761,8 @@ gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz
 (wirksam seit 1. 4. 2003, publiziert am 16. 8. 2003); lit. A Ziff. 1 lit. b in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006); lit. A Ziff. 9, 10 und
 11c in der Fassung des RRB vom 26. 10. 2004 (wirksam seit 31. 10. 2004; lit. A
 Ziff. 11a, 11b, 12 und 13 in der Fassung des RRB vom 16. 12. 1997 (wirksam seit
-1. 1. 1998); lit. A Ziff. 14 in der Fassung des RRB vom 15. 12. 1992 (wirksam seit
-1. 1. 1993); lit. B in der Fassung des erstgenannten RRB vom 12. 8. 2003; lit. C in
+1. 1. 1998); lit. A Ziff. 14 in der Fassung des RRB vom 7. 2. 2007 (wirksam seit
+1. 7. 2007); lit. B in der Fassung des erstgenannten RRB vom 12. 8. 2003; lit. C in
 der Fassung des vorerwähnten RRB vom 16. 12. 1997.
 
 952.200
@@ -828,7 +828,7 @@ dem Ansatz gemäss § 39 Ziff. 7 lit. c erhoben.
 2.–
 
 15
-1. 1. 2007 75
+1. 5. 2007 76
 
 952.200
 9. Überführen, Abschleppen und Sicherstellen von
@@ -872,8 +872,6 @@ durch die Polizei . . . . . . . . . . . . . . . . . . . . . . . . .
 c) Ganzjährliche, leihweise Abgabe, pro Signal . .
 13. Übrige Dienstleistungen nach Aufwand gemäss
 § 39 Ziff. 7.
-14. Kontrollschilder für Fahrzeuge werden leihweise
-zu den Selbstkosten abgegeben.
 
 16
 
@@ -909,6 +907,16 @@ Aufwand
 
 Strassenverkehr: V
 
+14. a) Kontrollschilder für Fahrzeuge werden leihweise abgegeben und bleiben Eigentum der Behörde.
+b) Kontrollschilder von besonderem Interesse
+können gegen eine einmalige Leihgebühr an
+die Meistbietende oder an den Meistbietenden
+abgegeben werden. Die Behörde setzt das Mindestgebot fest. Die Kantonspolizei erlässt ein
+Reglement.
+c) Für alle übrigen, nicht in Versteigerung gelangenden Kontrollschilder, beträgt die Abgabegebühr pro Schild . . . . . . . . . . . . . . . . . . . . . . . .
+
+20.–
+
 B. Gebühren zum Vollzug der eidgenössischen Chauffeurverordnung
 (ARV)
 1. Bewilligung zur Befreiung der Arbeitgeberaufstellung
@@ -939,8 +947,6 @@ b) Abzüge ab Negativ . . . . . . . . . . . . . . . . . . . . . . .
 a) einfache Fälle . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) komplizierte Fälle . . . . . . . . . . . . . . . . . . . . . . . .
 8. Atemlufttest . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-9. Weitergehende Ermittlungsmassnahmen (Expertisen, Auswertung von Datenträgern, Kollektivund Radiomeldungen, Fahndungsmassnahmen,
-besondere Erhebungen usw.) nach Aufwand gemäss § 39 Ziff. 7.
 
 100.–
 200.–
@@ -959,12 +965,14 @@ ab 200.–
 60.–
 
 17
-1. 1. 2007 75
+1. 5. 2007 76
 
 952.200
 
 Strassenverkehr
 
+9. Weitergehende Ermittlungsmassnahmen (Expertisen, Auswertung von Datenträgern, Kollektivund Radiomeldungen, Fahndungsmassnahmen,
+besondere Erhebungen usw.) nach Aufwand gemäss § 39 Ziff. 7.
 10. Rapportkopien:
 a) Verkehrsunfall Typ A . . . . . . . . . . . . . . . . . . . . . 30.–
 b) Verkehrsunfall Typ B1 . . . . . . . . . . . . . . . . . . . . 60.–
@@ -1036,4 +1044,4 @@ Anstelle des aufgehobenen Polizeistrafgesetzes von 1872 gilt jetzt das Kantonale
 36)
 
 19
-1. 1. 2007 75
+1. 5. 2007 76
