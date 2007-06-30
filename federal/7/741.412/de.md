@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145"
 title: "Verordnung vom 19. Juni 1995 über technische Anforderungen an Transportmotorwagen und deren Anhänger (TAFV 1)"
 short: "TAFV 1"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20051001-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ an Transportmotorwagen und deren Anhänger
 741.412
 
 (TAFV 1)
-vom 19. Juni 1995 (Stand am 23. August 2005)
+vom 19. Juni 1995 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 9 Absatz 1, 25 und 106 des Strassenverkehrsgesetzes vom
@@ -451,6 +451,10 @@ Emissionen
 88/77/EWG
 x
 Diesel
+wurde am
+9. Nov. 2006
+aufgehoben
+2005/55/EG x
 Dieselrauch
 72/306/EWG x
 Treibstoff80/1268/EWG x
@@ -463,6 +467,7 @@ Kraftübertragung
 
 2.5.217
 2.5.318
+
 2.5.4
 2.5.519
 
@@ -505,16 +510,22 @@ x
 ECE-R 49
 
 x
-
 x
 
 x
 x
 
 x
-
+x
 x
 
+x
+x
+
+x
+x
+
+ECE-R …
 ECE-R 24
 ECE-R 101
 
@@ -591,7 +602,8 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 6
 
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2177).
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4177).
 Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
@@ -606,7 +618,7 @@ Technische Anforderungen an Transportmotorwagen und deren Anhänger
 
 2.8
 
-Räder / Reifen
+Räder/Reifen
 EG-GrundRichtlinie
 
 Anzuwenden auf Fahrzeugklasse
@@ -818,6 +830,7 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 2.11.1028
 2.11.1129
 2.11.1430
+2.11.1531
 
 Vorderer
 2000/40/EG
@@ -842,10 +855,8 @@ Seitenaufprall 96/27/EG
 Frontalaufprall 96/79/EG
 Frontpartie
 2003/102/EG
-*
-**
-
-2.12
+Frontschutz- 2005/66/EG
+systeme
 
 x
 x
@@ -891,21 +902,21 @@ x
 
 x
 
-ECE-R 11
 ECE-R 26
 
 x
 x
 
 x
-
-x
-
-x
-
 x
 x
 x*
+x
+***
+
+x
+
+x
 
 x
 
@@ -928,14 +939,46 @@ x
 ECE-R 43
 
 x
+x**
+x
+
+*
+Gesamtgewicht ≤ 2,5 t.
+** Von Fahrzeugen der Klasse M1 abgeleitet.
+*** Gesamtgewicht ≤ 3,5 t.
+
+25
+26
+27
+28
+29
+30
+31
+
+8
+
+ECE-R 11
+
+Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3178).
+Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3178).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4177).
+Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2177).
 
 ECE-R 95
 ECE R 94
 
-x**
+741.412
 
-Gesamtgewicht ≤ 2,5 t.
-Von Fahrzeugen der Klasse M1 abgeleitet.
+Technische Anforderungen an Transportmotorwagen und deren Anhänger
+
+2.12
 
 Innenraum
 EG-GrundRichtlinie
@@ -948,69 +991,23 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.12.1
 2.12.2
-
-25
-26
-27
-28
-29
-30
-
-8
-
-Innenausstattung
-Sitzverankerung und
-Festigkeit
-
-74/60/EWG
-
-x
-
-74/408/EWG
-
-x
-
-ECE-R 21
-x
-
-x
-
-x
-
-x
-
-x
-
-Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
-(AS 2002 3178).
-Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
-(AS 2002 3178).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
-Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4177).
-
-ECE-R 17
-
-741.412
-
-Technische Anforderungen an Transportmotorwagen und deren Anhänger
-
-EG-GrundRichtlinie
-
-Anzuwenden auf Fahrzeugklasse
-
-ECE-Regl.Nr.
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
 2.12.3
-2.12.431
+2.12.432
 
 2.12.5
-2.12.6
+2.12.633
 
+2.12.734
+2.12.835
+
+2.12.936
+2.12.1037
+
+Innenaus74/60/EWG
+stattung
+Sitzveranke- 74/408/EWG
+rung und
+Festigkeit
 Verankerung 76/115/EWG
 der Sicherheitsgurte
 Sicherheits77/541/EWG
@@ -1018,28 +1015,76 @@ gurte sowie
 Kinderrückhaltevorrichtungen
 Kopfstützen 78/932/EWG
 
-2.12.933
+x
 
-Kennzeichnung 78/316/EWG
-der Betätigungseinrichtungen
+Kennzeich78/316/EWG
+nung der
+Betätigungseinrichtungen
 Entfrostungs- 78/317/EWG
 u. Trocknungsanlagen
 Heizung
 78/548/EWG
-wird am
+wurde am
 9. Mai 2004
 aufgehoben
 2001/56/EG
 Brennverhalten 95/28/EG
 
-2.13
+x
 
-Beleuchtung
+x
 
-2.12.732
-2.12.8
+x
 
-EG-GrundRichtlinie
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+Emissionen
+aus Klimaanlagen
+
+2006/40/EG
+
+ECE-R 21
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+ECE-R 17
 
 x
 
@@ -1074,6 +1119,7 @@ x
 
 ECE-R 25
 ECE-R 17
+ECE-R 121
 
 x
 
@@ -1089,40 +1135,43 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+ECE-R 122
 ECE-R
 118
+
+x*
+
+* Gilt nur für Fahrzeuge der Gruppe I
+
+32
+33
+34
+35
+36
+37
+
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3178).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2177).
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2177).
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447). Fassung gemäss Ziff. I
+der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4177).
+Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2177).
+
+9
+
+741.412
+
+2.13
+
+Strassenverkehr
+
+Beleuchtung
+EG-GrundRichtlinie
 
 Anzuwenden auf Fahrzeugklasse
 
@@ -1132,12 +1181,26 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.13.1
 2.13.2
-2.13.334
+2.13.338
 
-31
-32
-33
-34
+2.13.439
+2.13.540
+2.13.641
+
+2.13.742
+
+2.13.843
+2.13.9
+2.13.10
+
+38
+39
+40
+41
+42
+43
+
+10
 
 Anbau der
 76/756/EWG
@@ -1149,6 +1212,25 @@ Schluss-,
 Markier-,
 Brems-, Tagfahr- und
 Seitenmarkierungsleuchten
+Richtungs76/759/EWG
+blinker
+Kontroll76/760/EWG
+schildbeleuchtung
+Fern- und
+76/761/EWG
+Abblendlichter,
+Glühlampen
+sowie Scheinwerfer mit
+Gasentladung
+und deren
+Lichtquellen
+Nebelschein- 76/762/EWG
+werfer
+Nebelschluss- 77/538/EWG
+leuchten
+Rückfahr77/539/EWG
+scheinwerfer
+Parkleuchten 77/540/EWG
 
 x
 
@@ -1207,49 +1289,11 @@ ECE-R 7
 ECE-R 87
 ECE-R 91
 
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
-(AS 2002 3178).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447). Fassung gemäss Ziff. I
-der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4177).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+x
 
-9
+x
 
-741.412
-
-Strassenverkehr
-
-EG-GrundRichtlinie
-
-Anzuwenden auf Fahrzeugklasse
-
-ECE-Regl.Nr.
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.13.435
-2.13.536
-2.13.637
-
-2.13.738
-
-2.13.839
-
-Richtungs76/759/EWG
-blinker
-Kontroll76/760/EWG
-schildbeleuchtung
-Fern- und
-76/761/EWG
-Abblendlichter,
-Glühlampen
-sowie Scheinwerfer mit
-Gasentladung
-und deren
-Lichtquellen
-Nebelschein- 76/762/EWG
-werfer
+x
 
 x
 
@@ -1264,6 +1308,8 @@ x
 x
 
 x
+
+ECE-R 6
 
 x
 
@@ -1369,86 +1415,7 @@ x
 
 x
 
-2.13.10
-
-Nebelschluss- 77/538/EWG
-leuchten
-Rückfahr77/539/EWG
-scheinwerfer
-Parkleuchten 77/540/EWG
-
-2.14
-
-Weitere Anforderungen und Zusatzausrüstungen
-
-2.13.9
-
-EG-GrundRichtlinie
-
-x
-
-x
-
-x
-
-ECE-R 6
-
-ECE-R 77
-
-Anzuwenden auf Fahrzeugklasse
-
-ECE-Regl.Nr.
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.14.140
-2.14.241
-
-35
-36
-37
-38
-39
-40
-41
-42
-
-10
-
-Funkentstörung 72/245/EWG x
-Rückspiegel 71/127/EWG42 x
-Einrichtungen 2003/97/EG x
-für indirekte
-Sicht
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
 AS 2005 4177
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4177).
@@ -1457,19 +1424,16 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 3178).
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 3178).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4177).
-In Kraft bis 26. Jan. 2010.
 
-ECE-R 10
-ECE-R 46
-ECE-R 46
+ECE-R 77
 
 741.412
 
 Technische Anforderungen an Transportmotorwagen und deren Anhänger
 
+2.14
+
+Weitere Anforderungen und Zusatzausrüstungen
 EG-GrundRichtlinie
 
 Anzuwenden auf Fahrzeugklasse
@@ -1478,33 +1442,59 @@ ECE-Regl.Nr.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.14.343
+2.14.144
+2.14.245
+
+2.14.347
 2.14.4
-2.14.544
-2.14.645
+2.14.548
+2.14.649
 2.14.7
-2.14.846
+2.14.850
 
-3
+2.14.951
 
-Scheibenwi- 78/318/EWG
+44
+45
+46
+47
+48
+49
+50
+51
+
+Funkentstörung 72/245/EWG x
+Rückspiegel 71/127/EWG46 x
+Einrichtungen 2003/97/EG x
+für indirekte
+Sicht
+Scheibenwi- 78/318/EWG x
 scher/-wascher
 Akustische
-70/388/EWG
+70/388/EWG x
 Warnvorrichtung
 Sicherungs74/61/EWG
+x
 einrichtung
-Verbindungs- 94/20/EG
-einrichtungen
-Abschlepp77/389/EWG
-vorrichtung
-Fahrzeuge
-98/91/EG
-für den
-Gefahrguttransport
 
 x
+x
+x
 
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
 x
 
 x
@@ -1539,13 +1529,22 @@ x
 
 x
 
-x
-
 ECE-R 18
 ECE-R 97
 ECE-R 116
 
-x
+Verbindungs- 94/20/EG
+einrichtungen
+Abschlepp77/389/EWG
+vorrichtung
+Fahrzeuge
+98/91/EG
+für den
+Gefahrguttransport
+Wiederver2005/64/EG
+wendbarkeit,
+Recyclingfähigkeit und
+Verwertbarkeit
 
 x
 
@@ -1590,6 +1589,46 @@ x
 x
 
 x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+ECE-R 10
+ECE-R 46
+ECE-R 46
+
+x
+
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4177).
+In Kraft bis 26. Jan. 2010.
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3178).
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4177).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4177).
+Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2177).
+
+11
+
+741.412
+
+Strassenverkehr
+
+3
 
 Straf- und Schlussbestimmungen
 
@@ -1613,41 +1652,20 @@ Die vor dem 1. Oktober 1995 in Verkehr gesetzten Fahrzeuge müssen
 den Anforderungen des bisherigen Rechts genügen. Die durch diese
 Verordnung eingeführten Erleichterungen werden gewährt, wenn diese
 Fahrzeuge die damit allenfalls verbundenen Bedingungen und Auflagen
-erfüllen. Für die Anwendung der im Anhang 2 VTS47 aufgeführten
+erfüllen. Für die Anwendung der im Anhang 2 VTS52 aufgeführten
 internationalen Regelungen gelten indessen die in diesen Regelungen
 enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den
 Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt
 wird.
 
-43
-44
-45
-46
-47
-
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
-(AS 2002 3178).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4177).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
-Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4177).
-SR 741.41
-
-11
-
-741.412
-
-Strassenverkehr
-
 3.3.2
 
 EG-Gesamtgenehmigungen, EG-Teilgenehmigungen, andere Genehmigungen und Konformitätszeichen, die von ausländischen Staaten nach
-internationalem Recht, das im Anhang 2 VTS aufgeführt ist, erteilt wurden, sowie Konformitätserklärungen nach den Artikeln 2 Buchstabe f48
+internationalem Recht, das im Anhang 2 VTS aufgeführt ist, erteilt wurden, sowie Konformitätserklärungen nach den Artikeln 2 Buchstabe f53
 und 14 TGV werden im Rahmen des Typengenehmigungsverfahrens
 bereits ab dem 1. Juli 1995 anerkannt.
 
-3.3.349
+3.3.354
 
 Für die Anwendung der im Anhang 2 VTS aufgeführten internationalen
 Regelungen gelten die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der
@@ -1658,20 +1676,22 @@ Einfuhr oder der Herstellung in der Schweiz abgestellt wird
 Inkrafttreten
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-48
-49
+52
+53
+54
 
 12
 
+SR 741.41
 Ausdruck gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
 
 Technische Anforderungen an Transportmotorwagen und deren Anhänger
 
 741.412
-Anhang50
+Anhang55
 
-50
+55
 
 Aufgehoben durch Ziff. II der V vom 21. Aug. 2002 (AS 2002 3178).
 

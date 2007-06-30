@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les voitures automobiles de transport et leurs remorques (OETV 1)"
 short: "OETV 1"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20051001-fr-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20070701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et leurs remorques
 741.412
 
 (OETV 1)
-du 19 juin 1995 (Etat le 23 août 2005)
+du 19 juin 1995 (Etat le 1er juillet 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 9, al. 1, 25 et 106 de la loi fédérale du 19 décembre 1958
@@ -486,6 +486,7 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.5.217
 2.5.318
+
 2.5.4
 2.5.519
 2.5.6
@@ -499,6 +500,7 @@ essence/
 diesel
 Emissions
 diesel
+
 Fumée de
 diesel
 Consommation de carburant
@@ -539,38 +541,34 @@ ECE–R 59
 ECE–R 83
 
 88/77/CEE
-
+abrogée depuis
+le 9 novembre
+2006
+2005/55/CE
 ×
-
-×
-
-×
-
-×
-
-×
-
+72/306/CEE
 ×
 
 ECE–R 49
 
-72/306/CEE
-
+×
 ×
 
 ×
-
 ×
 
 ×
-
 ×
 
 ×
+×
 
-ECE–R 24
+×
+×
 
 80/1268/CEE
+
+×
 
 ×
 
@@ -584,13 +582,15 @@ base CE/CEE
 A appliquer aux catégories de véhicules
 
 ×
-×
 
 ×
 
 ×
 
+ECE–R …
+ECE–R 24
 ECE–R 101
+
 ×
 
 ×
@@ -654,7 +654,8 @@ ECE–R 39
 ECE–R 89
 
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2177).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4177).
 Abrogé par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
@@ -848,52 +849,36 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 2.11.1
 
 Dispositifs
-70/221/CEE
-× × × × ×
 de protection
 arrière et
 réservoirs de
 carburant
-2.11.1425 Partie frontale 2003/102/CE x*
-x**
-* Dont le poids total ne dépasse pas 2,5 tonnes.
-** Dérivant de véhicules de la catégorie M1.
-70/387/CEE
-×
-× ×
-2.11.226 Portes
+2.11.225 Portes
 (Verrouillage
 et charnières)
 2.11.3
 Saillies
-74/483/CEE
-×
 extérieures
 2.11.4
 Saillies
-92/114/CEE
-× ×
 extérieures
 2.11.5
 Champ de
-77/649/CEE
-×
 vision
 2.11.6
-Recouvre78/549/CEE
-×
-ment des
+Recouvrement des
 roues
 2.11.7
 Protection
-89/297/CEE
-×
 latérale
 2.11.8
 Systèmes
-91/226/CEE
-×
 antiprojections
+2.11.9
+Vitres de
+sécurité
+2.11.1026 Collision
+latérale
 
 23
 24
@@ -901,6 +886,26 @@ antiprojections
 26
 
 8
+
+70/221/CEE
+
+×
+
+70/387/CEE
+
+×
+
+74/483/CEE
+
+×
+
+×
+
+×
+
+×
+
+×
 
 ×
 
@@ -924,9 +929,33 @@ ECE–R 58
 
 ×
 
+×
+
+×
+
 ECE–R 11
 ECE–R 26
 
+92/114/CEE
+
+×
+
+×
+
+×
+
+89/297/CEE
+
+×
+
+×
+
+×
+
+×
+
+91/226/CEE
+
 ×
 
 ×
@@ -941,42 +970,15 @@ ECE–R 26
 
 ×
 
-ECE–R 73
+×
 
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
-Introduit par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 3178).
-Introduit par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4177).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
+77/649/CEE
 
-741.412
+×
 
-Voitures automobiles de transport et leurs remorques. Exigences techniques
+78/549/CEE
 
-Directive de
-base CE/CEE
-
-A appliquer aux catégories de véhicules
-
-No du
-règl. ECE
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.11.9
-
-Vitres de
-sécurité
-2.11.1027 Collision
-latérale
-2.11.1128 Collision
-frontale
-2.11.1229 Collision
-frontale
-2.11.1330 Superstructure
-
-2.12
+×
 
 92/22/CEE
 
@@ -986,30 +988,56 @@ frontale
 
 ×
 
+×
+
+×
+
+×
+×
+
+×
+
+×
+
+ECE–R 73
+
+ECE–R 43
+ECE–R 95
+
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
+Introduit par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 3178).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
+Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
+
+Voitures automobiles de transport et leurs remorques. Exigences techniques
+
+Directive de
+base CE/CEE
+
+A appliquer aux catégories de véhicules
+
+741.412
+
+No du
+règl. ECE
+
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
+
+2.11.1127 Collision
+frontale
+2.11.1228 Collision
+frontale
+2.11.1329 Superstructure
+2.11.1430 Partie frontale
+2.11.1531 Systèmes de
+protection
+frontale
+
 97/79/CE
 
 ×
 
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-ECE–R 43
-ECE–R 95
 ECE–R 94
 
 2000/40/CE
@@ -1017,6 +1045,8 @@ ECE–R 94
 ×
 
 2001/85/CE
+2003/102/CE
+2005/66/CE
 
 ×
 
@@ -1024,10 +1054,21 @@ ECE–R 94
 
 ×
 
-×
+x*
+x
+***
 
 ECE–R 93
 ECE–R 66
+
+x**
+x
+
+* Dont le poids total ne dépasse pas 2,5 tonnes.
+** Dérivant de véhicules de la catégorie M1.
+*** Dont le poids total ne dépasse pas 3,5 tonnes.
+
+2.12
 
 Habitacle
 Directive de
@@ -1041,36 +1082,27 @@ règl. ECE
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.12.1
-
-Aménagement 74/60/CEE
-intérieur
 2.12.2
-Résistance
-74/408/CEE
-des sièges
-et de leur
-ancrage
+
 2.12.3
-Ancrage
-76/115/CEE
-des ceintures
-de sécurité
-2.12.431 Ceinture
-77/541/CEE
-de sécurité
-ainsi que
-dispositifs de
-retenue pour
-enfants
-2.12.5
-Appuis-tête
-78/932/CEE
 
 27
 28
 29
 30
 31
+
+Aménagement 74/60/CEE
+intérieur
+Résistance
+74/408/CEE
+des sièges
+et de leur
+ancrage
+Ancrage
+76/115/CEE
+des ceintures
+de sécurité
 
 ×
 
@@ -1104,34 +1136,15 @@ ECE–R 17
 
 ECE–R 14
 
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-ECE–R 16
-ECE–R 44
-
-×
-
-ECE–R 25
-ECE–R 17
-
-Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
 Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
 Introduit par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3178).
 Introduit par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3178).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 3178).
+Introduit par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4177).
+Introduit par le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
+(RO 2007 2177).
 
 9
 
@@ -1149,68 +1162,137 @@ règl. ECE
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.12.6
+2.12.432 Ceinture
+de sécurité
+ainsi que
+dispositifs de
+retenue pour
+enfants
+2.12.5
+Appuis-tête
 
-Identification 78/316/CEE
+77/541/CEE
+
 ×
-des commandes,
-témoins et
-indicateurs
-2.12.732 Dispositifs
+
+78/932/CEE
+
+×
+
+×
+2.12.633 Identification 78/316/CEE
+des commandes, témoins
+et indicateurs
 78/317/CEE
 ×
+2.12.734 Dispositifs
 de dégivrage
 et désembuage
 78/548/CEE
 ×
-2.12.833 Chauffage
-abrogée à partir
-du 8 mai 2004
+2.12.835 Chauffage
+abrogée depuis
+le 9 mai 2004
 2001/56/CE
 ×
-2.12.934 Réaction au feu 95/28/CE
+2.12.936 Réaction au feu 95/28/CE
+2006/40/CE
+×
+2.12.1037 Emissions
+provenant des
+systèmes de
+climatisation
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+×
+
+×
+
+×
+
+×
+
+ECE–R 16
+ECE–R 44
+
+ECE–R 25
+ECE–R 17
+ECE-R 121
+
+×
+
+×
+
+×
+
+×
+
+ECE-R 122
+ECE–R 118
+
+×*
+
+* Seulement pour les véhicules de la classe I
+
+32
+33
+34
+35
+36
+37
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 3178).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2177).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 3178).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2177).
+Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447). Nouvelle teneur selon
+le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005 (RO 2005 4177).
+Introduit par le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
+(RO 2007 2177).
+
+741.412
+
+Voitures automobiles de transport et leurs remorques. Exigences techniques
 
 2.13
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-ECE–R 118
 
 Eclairage
 Directive de
@@ -1231,7 +1313,7 @@ des dispositifs
 d’éclairage
 2.13.2
 Catadioptres 76/757/CEE
-2.13.335 Feux de
+2.13.338 Feux de
 76/758/CEE
 position, feux
 arrière, feux
@@ -1245,6 +1327,33 @@ latéraux
 Clignoteurs
 76/759/CEE
 de direction
+
+2.13.539 Eclairage
+de la plaque
+2.13.640 Feux de route
+et feux de
+croisement,
+lampes à
+incandescence
+ainsi que projecteurs à
+décharge, y
+leurs sources
+lumineuses
+2.13.7
+Feux de
+brouillard
+avant
+2.13.8
+Feux arrière
+de brouillard
+2.13.9
+Feux de recul
+2.13.10 Feux de
+stationnement
+
+38
+39
+40
 
 ×
 
@@ -1325,76 +1434,21 @@ ECE–R 91
 
 ECE–R 6
 
-2.13.536 Eclairage
-de la plaque
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-32
-33
-34
-35
-
-10
-
 76/760/CEE
 
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
 ECE–R 4
-
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 3178).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 3178).
-Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447). Nouvelle teneur selon
-le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005 (RO 2005 4177).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
-
-741.412
-
-Voitures automobiles de transport et leurs remorques. Exigences techniques
-
-Directive de
-base CE/CEE
-
-A appliquer aux catégories de véhicules
-
-No du
-règl. ECE
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.13.637 Feux de route
-et feux de
-croisement,
-lampes à
-incandescence
-ainsi que projecteurs à
-décharge, y
-leurs sources
-lumineuses
-2.13.7
-Feux de
-brouillard
-avant
-2.13.8
-Feux arrière
-de brouillard
-2.13.9
-Feux de recul
-2.13.10 Feux de
-stationnement
-
-2.14
 
 76/761/CEE
 
@@ -1491,6 +1545,18 @@ ECE–R 38
 ECE–R 23
 ECE–R 77
 
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4177).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
+
+11
+
+741.412
+2.14
+
+Circulation routière
+
 Autres exigences et équipements supplémentaires
 Directive de
 base CE/CEE
@@ -1502,25 +1568,45 @@ règl. ECE
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.14.138 Anti72/245/CEE
+2.14.141 Anti72/245/CEE
 parasitage
-2.14.239 Rétroviseur
-71/127/CEE40
+71/127/CEE43
+2.14.242 Rétroviseur
 Dispositifs de 2003/97/CE
 vision indirecte
-2.14.341 Essuie78/318/CEE
+2.14.344 Essuie78/318/CEE
 glace/laveglace
 2.14.4
 Avertisseur
 70/388/CEE
 acoustique
+74/61/CEE
+2.14.545 Dispositif
+de protection
+2.14.646 Dispositif
+d’attelage
+2.14.7
+Dispositif
+de remorquage
+2.14.847 Véhicules
+destinés au
+transport de
+marchandises
+dangereuses
+2.14.948 Réutilisation,
+recyclage et
+valorisation
 
-36
-37
-38
-39
-40
 41
+42
+43
+44
+45
+46
+47
+48
+
+12
 
 ×
 
@@ -1575,6 +1661,64 @@ x
 ×
 
 ×
+
+ECE–R 28
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+ECE–R 18
+ECE–R 97
+ECE–R 116
+
+94/20/CE
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+77/389/CEE
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+x
+
+x
+
+x
+
+98/91/CE
+
+2005/64/CE
+
+x
 
 ×
 
@@ -1588,122 +1732,50 @@ ECE–R 10
 ECE–R 46
 ECE–R 46
 
-ECE–R 28
+×
 
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4177).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
+×
+
+×
+
+×
+
+x
+
+x
+
+x
+
+x
+
+x
+
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4177).
 En vigueur jusqu’au 26 janv. 2010.
 Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3178).
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4177).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
+Introduit par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4177).
+Introduit par le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
+(RO 2007 2177).
 
-11
-
-741.412
-
-Circulation routière
-
-Directive de
-base CE/CEE
-
-A appliquer aux catégories de véhicules
-
-No du
-règl. ECE
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.14.542 Dispositif
-de protection
-
-74/61/CEE
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-94/20/CE
-2.14.643 Dispositif
-d’attelage
-2.14.7
-Dispositif
-77/389/CEE
-de remorquage
-98/91/CE
-2.14.844 Véhicules
-destinés au
-transport de
-marchandises
-dangereuses
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-x
-
-x
-
-x
+Voitures automobiles de transport et leurs remorques. Exigences techniques
 
 3
 
-ECE–R 18
-ECE–R 97
-ECE–R 116
-×
-
-×
-
-×
-
-×
-
-x
-
-x
-
-x
-
-x
+741.412
 
 Dispositions pénales et finales
 
 3.1
 
 Dispositions pénales
-Sont applicables les dispositions pénales de l’art. 219 OETV45.
+Sont applicables les dispositions pénales de l’art. 219 OETV49.
 
 3.2
 
@@ -1723,33 +1795,15 @@ conséquent, s’agissant de l’application des réglementations internationale
 mentionnées dans l’annexe 2 OETV, on se référera aux dispositions transitoires de ces réglementations; toutefois, la date de l’importation ou de la
 construction en Suisse est déterminante pour l’immatriculation.
 
-42
-43
-44
-45
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4177).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
-Introduit par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4177).
-RS 741.41
-
-Voitures automobiles de transport et leurs remorques. Exigences techniques
-
-741.412
-
 3.3.2
 
 Les réceptions générales-CE, réceptions partielles–CE, autres réceptions et
 marques de conformité, qui ont été délivrées par des Etats étrangers selon
 le droit international, lequel est mentionné dans l’annexe 2 OETV, ainsi
-que les déclarations de conformité selon les art. 2, let. f,46 et 14 ORT47,
+que les déclarations de conformité selon les art. 2, let. f,50 et 14 ORT51,
 seront reconnues déjà à partir du 1er juillet 1995, dans le cadre de la procédure de réception par type.
 
-3.3.348
+3.3.352
 
 S’agissant de l’application des réglementations internationales mentionnées dans l’annexe 2 OETV, on se référera aux dispositions transitoires
 desdites réglementations; toutefois, la date de l’importation ou de la construction en Suisse est déterminante pour l’immatriculation.
@@ -1759,10 +1813,12 @@ desdites réglementations; toutefois, la date de l’importation ou de la constr
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-46
-47
-48
+49
+50
+51
+52
 
+RS 741.41
 Nouveau terme selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
 RS 741.511
 Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
@@ -1773,9 +1829,9 @@ Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447).
 
 Circulation routière
 
-Annexe49
+Annexe53
 
-49
+53
 
 14
 
