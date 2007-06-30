@@ -4,17 +4,19 @@ sr: "414.110.373.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/532"
 title: "Verordnung vom 2. Juni 2004 über die Habilitation an der Eidgenössischen Technischen Hochschule Zürich (Habilitationsverordnung ETH Zürich)"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/532/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-532-20040701-de-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/532/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-532-20070701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-414.110.373.1
 Verordnung
-über die Habilitation an der Eidgenössischen Technischen
-Hochschule Zürich
+über die Habilitation an der Eidgenössischen
+Technischen Hochschule Zürich
+
+414.110.373.1
+
 (Habilitationsverordnung ETH Zürich)
-vom 2. Juni 2004 (Stand am 24. August 2004)
+vom 2. Juni 2004 (Stand am 1. Juli 2007)
 
 Die Schulleitung der ETH Zürich,
 gestützt auf Artikel 10 Absatz 3 der ETHZ-ETHL-Verordnung
@@ -157,7 +159,7 @@ Art. 7
 
 Beurteilung
 
-1 Die Professorenkonferenz des Departments, für welches die Venia Legendi erteilt
+1 Die Professorenkonferenz des Departements, für welches die Venia Legendi erteilt
 
 werden soll oder welches für das betreffende Lehrgebiet zuständig ist, beurteilt das
 Habilitationsgesuch, das heisst:
@@ -173,9 +175,9 @@ c.
 
 die Befähigung zur Lehre an der Hochschule.
 
-2 Die Professorenkonferenz des zuständigen Departments bestellt aus ihrem Kreis je
+2 Die Professorenkonferenz des zuständigen Departements bestellt aus ihrem Kreis
 
-eine für das Referat und für das Koreferat verantwortliche Person. Sie zieht in der
+je eine für das Referat und für das Koreferat verantwortliche Person. Sie zieht in der
 Regel ausserdem eine aussenstehende fachkundige Expertin oder einen solchen
 Experten zur Begutachtung bei.
 3 Die Referentin oder der Referent und die Koreferentin oder der Koreferent bereiten
@@ -187,7 +189,7 @@ Qualität der Habilitationsschrift und zur Lehrbefähigung.
 5 Sie stellt der Rektorin oder dem Rektor Antrag auf Erteilung oder Verweigerung
 
 der Venia Legendi, eventuell auf Überweisung des Gesuches an ein anderes
-Department. Im Antrag auf Erteilung der Venia Legendi beantragt sie auch die
+Departement. Im Antrag auf Erteilung der Venia Legendi beantragt sie auch die
 Umschreibung des Lehrgebietes.
 6 Bei offensichtlich aussichtslosen Gesuchen kann die Rektorin oder der Rektor nach
 
@@ -219,7 +221,8 @@ Hochschule
 
 3 Die Venia Legendi wird durch Verfügung der Rektorin oder des Rektors erteilt
 
-oder verweigert. Die Erteilung erfolgt jeweils auf den 1. April oder auf den 1. Oktober.
+oder verweigert. Die Erteilung erfolgt jeweils auf den 1. Februar oder auf den
+1. August.2
 4 Die Privatdozentin oder der Privatdozent erhält eine von der Rektorin oder vom
 
 Rektor unterzeichnete Urkunde über die Erteilung der Venia Legendi zugestellt.
@@ -267,8 +270,12 @@ Die Privatdozentin oder der Privatdozent kann innert eines Jahres nach erstmalig
 Erteilung der Venia Legendi eine öffentliche Antrittsvorlesung über ein Thema ihres
 beziehungsweise seines Unterrichtsgebietes halten. Die Antrittsvorlesung wird vom
 Dozentendienst organisiert.
+2
 
 4
+
+Fassung gemäss der V der Schulleitung der ETH Zürich vom 21. Mai 2007, in Kraft seit
+1. Juli 2007 (AS 2007 3361).
 
 Habilitationsverordnung ETH Zürich
 
@@ -310,17 +317,22 @@ bei Verlust der wissenschaftlichen oder beruflichen Qualifikation.
 dozenten-Titels.
 
 5. Abschnitt: Schlussbestimmungen
-Art. 15
+Art. 153
 
-Übergangsbestimmung
+Übergangsbestimmung zur Änderung vom 21. Mai 2007
 
-Habilitationsgesuche, die vor Inkrafttreten dieser Verordnung eingereicht wurden,
-werden nach bisherigem Recht behandelt.
+Die Erneuerung einer vor dem 1. Juli 2007 erteilten Venia Legendi erfolgt gemäss
+den in Artikel 8 Absatz 3 festgelegten neuen Semesterdaten.
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
+
+3
+
+Fassung gemäss der V der Schulleitung der ETH Zürich vom 21. Mai 2007, in Kraft seit
+1. Juli 2007 (AS 2007 3361).
 
 5
 

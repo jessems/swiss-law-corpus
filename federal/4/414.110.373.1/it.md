@@ -4,8 +4,8 @@ sr: "414.110.373.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/532"
 title: "Ordinanza del 2 giugno 2004 sull'abilitazione al Politecnico federale di Zurigo (Ordinanza sull'abilitazione al PF di Zurigo)"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/532/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-532-20040701-it-pdf-a.pdf"
+version: "2007-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/532/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-532-20070701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sull’abilitazione al Politecnico federale di Zurigo
 (Ordinanza sull’abilitazione al PF di Zurigo)
-del 2 giugno 2004 (Stato 24 agosto 2004)
+del 2 giugno 2004 (Stato 1° luglio 2007)
 
 La direzione del PF di Zurigo,
 visto l’articolo 10 capoverso 3 dell’ordinanza del 13 novembre 20031 sui Politecnici
@@ -212,10 +212,15 @@ il collegio dei professori ritiene che l’attività d’insegnamento prevista c
 
 3 La venia legendi è conferita o negata con decisione del rettore. Il conferimento
 
-diventa effettivo il 1° aprile o il 1° ottobre.
+diventa effettivo il 1° febbraio o il 1° agosto.2
 4 Il libero docente riceve un documento, firmato dal rettore, attestante che gli è stata
 
 conferita la venia legendi.
+
+2
+
+Nuovo testo giusta il n. I dell'O della Direzione del PF di ZH del 21 mag. 2007, in vigore
+dal 1° lug. 2007 (RU 2007 3361).
 
 3
 
@@ -309,17 +314,22 @@ in caso di perdita delle qualifiche scientifiche o professionali.
 estingue.
 
 Sezione 5: Disposizioni finali
-Art. 15
+Art. 153
 
-Disposizione transitoria
+Disposizione transitoria della modifica del 21 maggio 2007
 
-Alle domande di abilitazione presentate prima dell’entrata in vigore della presente
-ordinanza si applica il diritto previgente.
+Il rinnovo della venia legendi conferita prima del 1° luglio 2007 diventa effettivo alle
+nuove date semestrali di cui all’articolo 8 capoverso 3.
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2004.
+
+3
+
+Nuovo testo giusta il n. I dell'O della Direzione del PF di ZH del 21 mag. 2007, in vigore
+dal 1° lug. 2007 (RU 2007 3361).
 
 5
 
