@@ -1,124 +1,127 @@
 ---
 jurisdiction: "BL"
 number: "366.13"
-title: "Verordnung über den Kulturrat und die Fachgruppen im Kulturförderungsbereich"
+title: "Verordnung über den Kulturrat und die Fachkommissionen im Bereich der zeitgenössischen Kultur- und Kunstförderung"
 lang: "de"
-version: "1990-04-01"
-source: "https://www.lexfind.ch/tolv/9420/de"
+version: "2007-07-01"
+source: "https://www.lexfind.ch/tolv/9421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2623"
 format: "pdf"
 ---
 
+1
+
 366.13
 
-1
-
 Verordnung
-über den Kulturrat und die Fachgruppen
-im Kulturförderungsbereich
-Vom 20. März 1990
-GS 30.259
+über den Kulturrat und die Fachkommissionen im Bereich
+der zeitgenössischen Kultur- und Kunstförderung
+Vom 5. Juni 2007
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 36 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983 1 , beschliesst:
+GS 36.0128
+
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 36 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983, beschliesst:
 §1
-Grundsatz
+Grundsätze
 1
 Diese Verordnung regelt die Aufgaben und die Organisation des Kulturrats und
-der Fachgruppen.
+der Fachkommissionen im Bereich der zeitgenössischen Kunst- und Kulturförderung.
 2
-Die Erziehungs- und Kulturdirektion führt die Aufsicht über deren Tätigkeiten.
+Die Bildungs-, Kultur- und Sportdirektion führt die Aufsicht über deren Tätigkeiten.
+3
+Die von der Bildungs-, Kultur- und Sportdirektion erlassenen Förder- und Subventionsbestimmungen sind für die Tätigkeit von Kulturrat und Fachkommissionen sowie allfälliger Delegationen verbindlich.
 §2
 Aufgaben des Kulturrats
-Der Kulturrat unterstützt als beratendes Organ die Erziehungs- und Kulturdirektion bei der aktiven Förderung des einheimischen und regionalen Kunst- und
-Kulturschaffens.
+1
+Der Kulturrat berät die Bildungs-, Kultur- und Sportdirektion im Bereich der
+zeitgenössischen Kunst- und Kulturförderung.
 2
 Er hat insbesondere folgende Aufgaben:
-a. Beratung der kulturpolitischen Leitlinien und des Kulturbudgets zuhanden der
-Erziehungs- und Kulturdirektion;
-b. Ausarbeitung der Vorschläge für die Vergabung der Kultur-, Anerkennungsund Förderpreise zuhanden des Regierungsrates;
-c. Beratung über die Vergabung von Werkjahren und Kunststipendien auf Vorschläge der einzelnen Fachgruppen; Antragstellung an den Regierungsrat;
-d. Informationsaustausch über die Arbeit der Fachgruppen;
-e. Übersicht über das kulturelle Leben in der Region, insbesondere der Kontakt
-zu Kulturschaffenden;
-f. Entsenden von Delegationen in Kulturgremien und -verbände und an kulturelle Anlässe in der Region.
+a. Ausarbeitung von Vorschlägen zur Ausrichtung von Kultur-, Sparten- und
+Förderpreisen zuhanden des Regierungsrates;
+b. Ausarbeitung von Vorschlägen zur Ausrichtung von Förderbeiträgen (Kunststipendien) an Kunst- und Kulturschaffende;
+c. Beratung von Subventionsanträgen von basellandschaftlichen Institutionen;
+d. Beratung von projektorientierten Anträgen von Vereinen, Veranstaltern/innen,
+Gemeinden und Produzenten/innen aus dem Kanton Basel-Landschaft und
+der Region;
+e. Beratung allgemeiner kulturpolitischer Fragestellungen;
+f. Beratung von Projekten und grenzüberschreitender Kooperationen;
+g. Begleitung der Eigenproduktionen und Programme des Amtes für Kultur /
+Hauptabteilung kulturelles.bl;
+79 - 1.9.2007
 
-1
+2
 
+366.13
+
+h. Teilnahme und Repräsentation an öffentlichen Kunst- und Kulturveranstaltungen in der Region Basel.
 §3
 Organisation des Kulturrats
 1
-Der Kulturrat besteht aus 7 Mitgliedern, von denen 6 vom Regierungsrat gewählt werden.
+Der Kulturrat besteht aus höchstens 7 Mitgliedern.
+2
+Die Vorsteherin oder der Vorsteher der Bildungs-, Kultur- und Sportdirektion
+gehört dem Kulturrat als präsidierende Person von Amtes wegen an.
+3
+Die übrigen Mitglieder des Kulturrats werden durch den Regierungsrat gewählt.
+4
+Im Übrigen konstituiert sich der Kulturrat selbst.
+5
+Die Mitglieder sind in der Regel im Kanton Basel-Landschaft wohnhaft.
+6
+Der Kulturrat tagt mindestens zwei Mal pro Jahr.
+7
+Die Geschäftsführung obliegt dem Amt für Kultur / Hauptabteilung kulturelles.bl.
+§4
+Aufgaben und Organisation der Fachkommissionen
+1
+Der Regierungsrat bestellt auf Antrag der Bildungs-, Kultur- und Sportdirektion zusätzlich zum Kulturrat - Fachkommissionen oder Delegationen, die sich mit
+spartenspezifischen oder speziellen Förderaufgaben beschäftigen.
+2
+Die Fachkommissionen und Delegationen unterstützen das Amt für Kultur /
+Hauptabteilung kulturelles.bl im Bereich der zeitgenössischen Kunst- und Kulturförderung.
+3
+Eine Fachkommission besteht aus höchstens 7 Mitgliedern; eine Delegation
+besteht aus höchstens 4 Personen.
+4
+Mitglieder einer Fachkommission oder Delegation können Personen mit spezifischen Fachkenntnissen oder ausgewiesenem Interesse für Kunst- und Kulturbelange sein.
+5
+Im Übrigen konstituieren sich die Fachkommissionen und Delegationen selbst.
+6
+Jede Fachkommission oder Delegation arbeitet nach einem Pflichtenheft.
+Dieses wird von der Bildungs-, Kultur- und Sportdirektion erlassen.
+7
+Die Geschäftsführung der Fachkommissionen und Delegationen obliegt dem
+Amt für Kultur / Hauptabteilung kulturelles.bl.
+§5
+Aufgaben und Organisation der Fachausschüsse BS/BL
+Die projektorientierte Förderung der professionellen Kreation und Produktion in
+den Sparten Musik, Literatur, Tanz und Theater sowie Audiovision und Multimedia für die Region Basel wird in Kooperation mit dem für die Kunst- und Kulturförderung zuständigen Erziehungsdepartement des Kantons Basel-Stadt ausgerichtet.
+2
+Für die projektorientierte Förderung gemäss Absatz 1 werden gemeinsame
+Fachausschüsse BS/BL eingesetzt. Organisation und Aufgaben werden in einer
+separaten Vereinbarung mit dem Kanton Basel-Stadt geregelt.
 1
 
-GS 28.436, SGS 140
-
-43 - 1.1.1990
+79 - 1.9.2007
 
 366.13
 
-2
-2
+3
 
-Der Vorsteher oder die Vorsteherin der Erziehungs- und Kulturdirektion präsidiert den Kulturrat von Amtes wegen. Im übrigen konstituiert sich der Kulturrat
-selbst.
-3
-Die Mitglieder werden auf Amtsperiode gewählt, wobei zweimalige Wiederwahl
-möglich ist.
-4
-Der Kulturrat delegiert in jede Fachgruppe und in die Filmkommission ein Mitglied aus seiner Mitte.
-5
-Die Geschäftsführung erfolgt durch die Abteilung Kulturelles der Erziehungsund Kulturdirektion.
-§4
-Organisation und Aufgaben der Fachgruppen
-1
-Der Regierungsrat wählt auf Antrag der Erziehungs- und Kulturdirektion Fachgruppen, die sich mit den spartenspezifischen Aufgaben der qualitätsorientierten
-Kunst- und Kulturförderung beschäftigen und in engem Kontakt mit der Kunstund Kulturszene und den Kunst- und Kulturschaffenden stehen.
-2
-Eine Fachgruppe besteht aus maximal 7 Mitgliedern.
-3
-Mitglieder einer Fachgruppe können Personen aus dem öffentlichen Leben sein.
-Diese Mitglieder werden auf Amtsperiode gewählt, wobei zweimalige Wiederwahl
-möglich ist. Zudem sind Personen aus der Künstlerschaft oder Fachvertreter oder
-Fachvertreterinnen auf Amtsperiode wählbar, wobei einmalige Wiederwahl
-möglich ist.
-4
-Im übrigen konstituieren sich die Fachgruppen selbst.
-5
-Jede Fachgruppe arbeitet nach einem Pflichtenheft. Dieses ist von der Erziehungs- und Kulturdirektion zu genehmigen.
-6
-Die Geschäftsführung der Fachgruppen erfolgt durch die Abteilung Kulturelles
-der Erziehungs- und Kulturdirektion.
-§5
-Mittel
-1
-Die Mittel für die Förderung des basellandschaftlichen und regionalen künstlerischen Schaffens werden durch die vom Landrat jährlich bewilligten Budgetkredite bereitgestellt.
-2
-Über Ausgaben aus diesen Mitteln beschliesst die Erziehungs- und Kulturdirektion.
 §6
 Schlussbestimmungen
 1
-Die Verordnung vom 21. Februar 19891 über den Fachausschuss für bildende
-Kunst wird aufgehoben.
+Die Verordnung vom 20. März 1990 1 über den Kulturrat und die Fachgruppen
+im Kulturförderungsbereich wird aufgehoben.
 2
-Die Verordnung vom 21. Februar 1989 2 über den Fachausschuss für Literatur
-wird aufgehoben.
-1
-2
-
-GS 30.27, SGS 366.15
-GS 30.24, SGS 366.13
-
-366.13
-
+Die Organisation der Altersfreigabe und des Jugendschutzes bei öffentlichen
+Filmvorführungen wird der Justiz-, Polizei und Militärdirektion übertragen.
 3
-3
-
-Das Geschäftsreglement vom 26. November 19631 für die Kommission zur Förderung von Musik und Theater wird aufgehoben.
-4
-Die Verordnung tritt am 1. April 1990 in Kraft.
+Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
 1
 
-GS 22.550, SGS 146.92
+GS 30.259, SGS 366.13
 
-43 - 1.1.1990
+79 - 1.9.2007
