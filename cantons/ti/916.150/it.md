@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento concernente l’attribuzione della denominazione di origine controllata ai vini ticinesi"
 lang: "it"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/107905/it"
+version: "2007-07-03"
+source: "https://www.lexfind.ch/tolv/107908/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Art. 1
 Il presente Regolamento deﬁnisce le condizioni per l’uso della Denominazione di Origine
 Controllata (DOC) per i vini ticinesi.
 2
-Se non speciﬁcato diversamente, competente per la gestione e il controllo delle DOC è l’Ordine della DOC.
+Se non specificato diversamente, competente per la gestione e il controllo delle DOC è l’Ordine della DOC.
 3
 A complemento del presente Regolamento, l’Ordine della DOC può emanare direttive.
 Termini DOC e loro uso
@@ -66,9 +66,9 @@ l’Ancellotta, la Bondola, il Cabernet Franc, il
 Cabernet Sauvignon, il Carminoir, il Diolinoir, il
 Gamaret, il Garanoir, il Merlot e il Pinot Nero;
 per le uve bianche:
-lo Chardonnay, lo Chasselas, il Doral, il Kerner, il
-Müller Thurgau, il Pinot Bianco, il Pinot Grigio, il
-Sauvignon Bianco e il Semillon.
+lo Chardonnay, lo Chasselas, il Doral, il
+Kerner, il Müller Thurgau, il Pinot Bianco, il
+Pinot Grigio, il Sauvignon Bianco e il Semillon.
 Metodi di coltivazione
 Art. 7
 I procedimenti di coltura devono essere quelli tradizionali della zona e comunque atti a conferire
@@ -80,8 +80,7 @@ Tenori naturali minimi in zucchero
 Art. 8
 Le uve destinate alla produzione di vini DOC devono avere i seguenti tenori naturali minimi in
 zucchero:
-uve Merlot e Bondola
-17,0% Brix (70° Oe)
+uve Merlot e Bondola 17,0% Brix (70° Oe)
 altre uve rosse
 18,0% Brix (74° Oe)
 uve Chasselas
@@ -95,12 +94,14 @@ La produzione di uve destinate all’elaborazione di mosti per i vini DOC è lim
 1,2 kg/m2 per le uve bianche, più una tolleranza del 5% declassata in IIa.
 Tecniche di vinificazione
 1
-Art. 10
-I procedimenti di viniﬁcazione sono disciplinati dalle disposizioni dell’Ordinanza federale sulle
-derrate alimentari (ODerr) e dal Codice delle buone pratiche enologiche svizzere.
+Art. 101)
+I procedimenti di viniﬁcazione sono disciplinati dalle disposizioni dell’Ordinanza del DFI sulle
+bevande alcoliche e dal Codice delle buone pratiche enologiche svizzere.
 2
 L’aumento del tenore alcolico nonché il taglio mediante vini di uguale colore e della medesima categoria,
-sono ammessi nei limiti previsti dall’ODerr (art. 370 e 371).
+sono ammessi nei limiti previsti dall’Ordinanza del DFI sulle bevande alcoliche.
+3
+L’uso dei trucioli, delle doghe (staves) e dei bastoncini (sticks) non è ammesso.
 Analisi e esame organolettico
 1
 Art. 11
@@ -150,21 +151,23 @@ dimensioni costanti non superiori a 4 mm di altezza per 2 mm di larghezza.
 7
 Per i vini DOC messi in commercio in bottiglie da litro, da 0,2 e 0,5 litri del tipo borgognona non sono
 autorizzate le indicazioni geografiche di località previste dal cpv. 1.
-Registro delle indicazioni geografiche di località
+Registro delle indicazioni
+geografiche di località
 1
 Art. 13
 L’Ordine della DOC tiene il registro delle indicazioni geograﬁche di località, nel quale devono
 essere iscritte le indicazioni di cui all’art. 12 cpv. 1 lett. b).
 2
+
+2
+
 L’Ordine della DOC iscrive, rispettivamente revoca, i perimetri nel registro.
-3
 L’istituzione dei perimetri deve essere oggetto di pubblicazione nel Foglio Ufficiale.
 4
-
-4
-
 Chi ha interessi legittimi da difendere può opporsi contro tale istituzione, inoltrando le proprie osservazioni
 motivate all’Ordine della DOC, entro il termine di 30 giorni dalla pubblicazione.
+3
+
 Iscrizione nel Registro delle
 indicazioni geografiche di località
 1
@@ -186,8 +189,8 @@ Al richiedente, l’Ordine della DOC fattura una tassa fissa di fr. 200.--, più
 Specificazione riserva
 1
 Art. 15
-I vini rossi DOC, messi in commercio dopo un periodo di invecchiamento di almeno 18 mesi, a
-decorrere dal 1° ottobre dell’anno di produzione, possono portare in etichetta la specificazione «Riserva».
+I vini DOC possono portare in etichetta la speciﬁcazione «Riserva» solo se rispettano i criteri
+fissati nell’allegato dell’Ordinanza sul vino relativo alle Diciture tradizionali svizzere.2)
 2
 La speciﬁcazione «Riserva» può essere completata con indicazioni geograﬁche di località di cui all’articolo
 12, la ragione sociale del produttore, o marchi individuali o collettivi, purché non abbiano signiﬁcato
@@ -241,9 +244,9 @@ Vendita di vini sfusi
 Art. 18
 Per poter garantire la corretta applicazione delle presenti norme, chi vende fuori Cantone vino
 DOC sfuso o in bottiglie non etichettate, è tenuto ad informare immediatamente l’Ordine della DOC.
+
 Sull’attestato di consegna, il venditore deve inoltre indicare che la Denominazione di origine controllata
 decade se il vino stesso non dovesse venir commercializzato nel rispetto delle disposizioni emanate
-
 dall’Ordine.
 Controllo
 Art. 19
@@ -270,3 +273,12 @@ leggi e degli atti esecutivi ed entrano in vigore il 1° ottobre 2004 e sono app
 vendemmia 2004.
 
 Pubblicato nel BU 2004, 405.
+
+Note:
+1)
+
+Art. modificato dal R 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 511.
+
+2)
+
+Cpv. modificato dal R 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 511.
