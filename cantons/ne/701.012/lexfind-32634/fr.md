@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.012"
 title: "Arrêté concernant la modification du plan directeur cantonal de l'aménagement du territoire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/188592/fr"
+version: "2007-07-04"
+source: "https://www.lexfind.ch/tolv/188593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32634"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'aménagement du territoire
 se
 
 Etat au
-24 mai 2006
+4 juillet 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 6 à 12 de la loi fédérale sur l'aménagement du territoire (LAT),
@@ -41,8 +41,8 @@ de
 
 Elles seront soumises au Conseil fédéral.
 
-Art. 24) Le Département de l'économie est chargé de l'exécution du présent
-arrêté.
+Art. 24) Le Département de la gestion du territoire est chargé de l'exécution
+du présent arrêté.
 Art. 3 1Les fiches de coordination modifiées sont automatiquement envoyées
 aux instances concernées.
 2
@@ -72,6 +72,6 @@ RS 700.1
 3)
 RSN 701.0; actuellement L du 2 octobre 1991
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 4 juillet 2007 (FO 2007 N° 50)
 
 1
