@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.0"
 title: "Règlement d'exécution de la loi sur la viticulture"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56054/fr"
+version: "2007-07-04"
+source: "https://www.lexfind.ch/tolv/56056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10560"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur la viticulture
 
 Etat au
-24 mai 2006
+4 juillet 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la viticulture, du 30 juin 19761), (appelée ci-après: "loi");
@@ -28,11 +28,12 @@ arrête:
 I. Organisation
 Article premier2) 1Le Conseil d'Etat applique lui-même les articles premier à
 6, 13 et 14 de la loi sur la viticulture, du 30 juin 1976, sur la proposition du
-Département de l'économie.
+Département de la gestion du territoire ou du Département de l'économie.
 2
 
-Ce département est chargé au surplus, sous la haute surveillance du Conseil
-d'Etat, d'appliquer la loi en question et ses dispositions d'exécution.
+Le Département de l'économie est chargé au surplus, sous la haute
+surveillance du Conseil d'Etat, d'appliquer la loi en question et ses dispositions
+d'exécution.
 3
 
 Pour remplir cette tâche, il dispose de la commission consultative viticole, du
@@ -68,27 +69,28 @@ détermine, l'importation dans le canton de plants de vigne racinés ou non.
 
 Il coordonne les tâches de tous les autres organes et fonctionnaires chargés
 de l'application de la loi.
-4
 
-Il gère les vignes appartenant à l'Etat de Neuchâtel et dont l'administration
-n'est pas confiée à la Station d'essais viticoles à Auvernier.
 RLN X 87
 1)
 RLN VI 495; RSN 916.120
 2)
-Teneur selon A du 7 janvier 1987 (RLN XII 250) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 7 janvier 1987 (RLN XII 250), A du 24 mai 2006 (FO 2006 N° 39) et A du
+4 juillet 2007 (FO 2007 N° 50)
 3)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 916.120.0
+4
+
+Il gère les vignes appartenant à l'Etat de Neuchâtel et dont l'administration
+n'est pas confiée à la Station d'essais viticoles à Auvernier.
 IV. Station d'essais Art. 44) 1La Station d'essais viticoles à Auvernier a pour but d'améliorer la
 viticoles
 culture de la vigne et les méthodes de vinification.
 1. Mission et
-2
-moyens d'action En vue d'atteindre ses objectifs, elle a notamment pour tâche:
+moyens d'action 2En vue d'atteindre ses objectifs, elle a notamment pour tâche:
 
 a) de procéder à des recherches et à des essais d'ordre technique et pratique,
 et d'en publier les résultats. La récolte de ses parcelles peut être faite
@@ -148,11 +150,6 @@ proposition du directeur, par le chef du Département de l'économie.
 
 Les tâches et l'horaire de travail du personnel sont fixés par le directeur.
 
-b) auxiliaire
-
-Art. 8 1Les membres du personnel auxiliaire sont engagés et leurs fonctions
-sont résiliées:
-
 4)
 5)
 6)
@@ -166,6 +163,10 @@ Teneur selon A du 16 mai 1984 (RLN X 190) et A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 916.120.0
+b) auxiliaire
+
+Art. 8 1Les membres du personnel auxiliaire sont engagés et leurs fonctions
+sont résiliées:
 a) conformément aux articles 78 à 85 du règlement d'application, pour le
 personnel de l'Etat, de la loi concernant le statut général du personnel
 relevant du budget de l'Etat, du 14 juillet 19828), s'il s'agit de membres du
@@ -226,13 +227,7 @@ Département de l'économie.
 En cas de maladie, de service militaire ou d'un autre empêchement majeur
 d'une durée de plus de trente jours, ils doivent en informer immédiatement le
 service de la viticulture.
-3. Résiliation des
-rapports de
-service
 
-Art. 1212) 1Les commissaires viticoles peuvent se démettre en tout temps de
-leurs fonctions moyennant un avertissement écrit donné au moins deux mois à
-l'avance pour la fin d'un mois au Département de l'économie.
 8)
 
 RSN 152.511; actuellement R du 15 janvier 1996
@@ -241,13 +236,18 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 11)
 RSN 152.511; actuellement R du 15 janvier 1996
-12)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 9)
 
 3
 
 916.120.0
+3. Résiliation des
+rapports de
+service
+
+Art. 1212) 1Les commissaires viticoles peuvent se démettre en tout temps de
+leurs fonctions moyennant un avertissement écrit donné au moins deux mois à
+l'avance pour la fin d'un mois au Département de l'économie.
 2
 
 En cas de manquement aux devoirs de leur charge, ils peuvent selon la
@@ -266,9 +266,9 @@ l'aménagement
 du territoire
 
 Art. 1313) 1Le service de l'aménagement du territoire fait toutes propositions
-au Département de l'économie, après avoir consulté le service de la viticulture,
-à propos de l'application des articles 2 à 15 de la loi relatifs à l'affectation, à
-l'aménagement et à la désaffectation des terrains viticoles.
+au Département de la gestion du territoire, après avoir consulté le service de la
+viticulture, à propos de l'application des articles 2 à 15 de la loi relatifs à
+l'affectation, à l'aménagement et à la désaffectation des terrains viticoles.
 2
 
 Ce service s'assure notamment que les terrains proposés en compensation
@@ -306,23 +306,25 @@ b) La distance des ceps à la limite de propriété ne doit pas être inférieur
 moitié de l'écartement des rangs; des arrangements peuvent cependant
 intervenir entre propriétaires, lorsque la limite coupe les lignes de ceps;
 c) les plants greffés doivent être exempts de virose;
-d) 5000 ceps au minimum par hectare doivent être plantés;
-e) le Conseil d'Etat fixe par arrêté la liste des cépages autorisés;
-f) les seuls porte-greffe autorisés sont les suivants;
-13)
+12)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 4 juillet 2007 (FO 2007 N° 50)
+14)
 RLN III 696; RSN 461.303
 15)
 Abrogés par A du 16 septembre 1987 (RLN XIII 41)
 16)
 Teneur selon A du 16 septembre 1987 (RLN XIII 41) et A du 17 juin 2002
 (FO 2002 N° 45)
-14)
+13)
 
 4
 
 916.120.0
+d) 5000 ceps au minimum par hectare doivent être plantés;
+e) le Conseil d'Etat fixe par arrêté la liste des cépages autorisés;
+f) les seuls porte-greffe autorisés sont les suivants;
 –
 –
 –
@@ -392,13 +394,6 @@ d'un raisin de qualité.
 
 Art. 25 1Seules peuvent exercer le métier de pépiniériste les personnes
 autorisées par le service de la viticulture.
-2
-
-La délivrance de l'autorisation est subordonnée à une bonne connaissance
-théorique et pratique de la profession.
-3
-
-Sont en principe nécessaires:
 
 17)
 
@@ -411,6 +406,14 @@ Teneur selon A du 16 mai 1984 (RLN X 190)
 5
 
 916.120.0
+2
+
+La délivrance de l'autorisation est subordonnée à une bonne connaissance
+théorique et pratique de la profession.
+3
+
+Sont en principe nécessaires:
+
 a) la possession d'un diplôme en viticulture provenant d'une école de
 viticulture et d'oenologie;
 b) une pratique de trois ans.
@@ -468,9 +471,6 @@ Ses recettes et ses dépenses sont déterminées par la loi sous les réserves
 suivantes:
 a) la contribution annuelle obligatoire perçue des propriétaires de vigne par
 l'intermédiaire des communes est de 265 francs par hectare de vigne;
-b) la contribution annuelle obligatoire perçue de tout encaveur est de 1 fr. 65
-par quintal de raisin;
-
 20)
 
 Teneur selon A du 16 mai 1984 (RLN X 190)
@@ -485,6 +485,8 @@ avec effet au 1er janvier 2006 et A du 24 mai 2006 (FO 2006 N° 39)
 6
 
 916.120.0
+b) la contribution annuelle obligatoire perçue de tout encaveur est de 1 fr. 65
+par quintal de raisin;
 c) la subvention versée aux organisations professionnelles reconnues par le
 Département de l'économie est égale au maximum au 5% de la contribution
 prévue sous lettre a ci-devant; elle est fixée et répartie dans chaque cas par
@@ -552,9 +554,6 @@ remise immédiatement au viticulteur ou à son représentant.
 Si le résultat du contrôle est contesté, un nouvel échantillon est
 immédiatement prélevé et adressé au service de la consommation pour une
 contre-expertise.
-4
-
-Aucune contestation ultérieure n'est admise.
 
 24)
 
@@ -572,6 +571,10 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 7
 
 916.120.0
+4
+
+Aucune contestation ultérieure n'est admise.
+
 5
 
 Les droits et les obligations des contrôleurs sont fixés au surplus par un
@@ -624,7 +627,6 @@ a) les prêts sont accordés par des établissements financiers sis sur territoi
 neuchâtelois;
 b) ils le sont en fonction de la situation financière des encaveurs;
 c) ils sont garantis par le Département de l'économie;
-
 29)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
