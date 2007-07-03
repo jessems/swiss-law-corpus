@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.62"
 title: "Arrêté concernant l'adoption du plan directeur cantonal des chemins pour piétons et des chemins de randonnée pédestre"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53337/fr"
+version: "2007-07-04"
+source: "https://www.lexfind.ch/tolv/53339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10034"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des chemins pour piétons et des chemins de randonnée
 pédestre
 
 Etat au
-24 mai 2006
+4 juillet 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les chemins pour piétons et les chemins de randonnée
@@ -32,9 +32,9 @@ arrête:
 
 Article premier Le plan directeur cantonal des chemins pour piétons et des
 chemins de randonnée pédestre est adopté.
-Art. 23) Le Département de l'économie est chargé de sa gestion.
-Art. 34) 1Le Département de l'économie est chargé de l'application du présent
-arrêté qui entre immédiatement en vigueur.
+Art. 23) Le Département de la gestion du territoire est chargé de sa gestion.
+Art. 34) 1Le Département de la gestion du territoire est chargé de l'application
+du présent arrêté qui entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -46,8 +46,8 @@ RS 704
 2)
 RSN 701.6
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 4 juillet 2007 (FO 2007 N° 50)
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 4 juillet 2007 (FO 2007 N° 50)
 
 1
