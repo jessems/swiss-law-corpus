@@ -1,67 +1,68 @@
 ---
 jurisdiction: "GE"
 number: "K 1 70.12"
-title: "Règlement d'application de l'ordonnance fédérale sur les substances dangereuses pour l'environnement"
+title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2003-03-06"
-source: "https://www.lexfind.ch/tolv/171630/fr"
+version: "2007-07-05"
+source: "https://www.lexfind.ch/tolv/171631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
 
 Règlement d'application de l'ordonnance fédérale
-sur les substances dangereuses pour
-l'environnement
+sur la réduction des risques liés aux produits
+chimiques
 
 K 1 70.12
 
 Tableau historique
-du 26 février 2003
-(Entrée en vigueur : 6 mars 2003)
+du 27 juin 2007
+(Entrée en vigueur : 5 juillet 2007)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'ordonnance sur les substances dangereuses pour l'environnement (Osubst), du 9 juin 1986 (ci-après : ordonnance);
-vu la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997,
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu la loi fédérale sur la protection contre les substances et les préparations dangereuses (LChim), du 15 décembre 2000 (ci-après : loi sur les produits chimiques);
+vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
+vu l'ordonnance sur la réduction des risques liés aux produits chimiques, du 18 mai 2005 (ci-après : l'ordonnance),
 arrête :
-Art. 1 Compétences
-1 Sous réserve des articles 4 et 5 du présent règlement, le service du pharmacien cantonal est l'autorité compétente pour appliquer l'ordonnance.
-2 A ce titre, il est notamment chargé de :
-a) la surveillance du marché;
-b) l'application des annexes 3 et 4 de l'ordonnance (art. 54 à 59 et 61 Osubst);
-c) la délivrance des permis au sens de l'article 45 de l'ordonnance, à savoir les permis pour l'utilisation de :
-1° produits de traitement des plantes dans l'économie forestière;
-2° produits de traitement des plantes en horticulture;
-3° produits de traitement des plantes en agriculture;
-4° produits de traitement des plantes dans les domaines spéciaux;
-5° produits de conservation du bois;
-6° fluides frigorigènes;
-d) la délivrance des autorisations d'utiliser des rodenticides au sens de l'article 46 de l'ordonnance.
-Art. 2 Analyses
-Les analyses requises pour l'application de l'ordonnance sont effectuées par le service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures. Ce service
-est consulté par l'autorité compétente sur le choix des campagnes d'analyses.
-Art. 3 Préavis
-Avant de délivrer une autorisation, l'autorité compétente requiert les préavis des services concernés, en fonction du domaine considéré.
-Art. 4 Utilisation des engrais et produits de traitement des plantes
-1 Le contrôle de l'utilisation en agriculture et horticulture des engrais et des produits assimilés aux engrais et des produits de traitement des plantes au sens de l'annexe 4.5 de
-l'ordonnance ainsi que les mesures qui en découlent relèvent de la compétence du service désigné pour l'application de l'ordonnance fédérale sur les atteintes portées aux sols, du 1er
-juillet 1998.
-2 Pour l'utilisation des produits de traitement des plantes dans les domaines spéciaux au sens de l'annexe 4.3 de l'ordonnance, le service du pharmacien cantonal statue quand il est en
-possession du préavis du service scientifique de l'environnement.
-Art. 5 Utilisation des produits à dégeler
-Le contrôle de l'utilisation des produits à dégeler au sens de l'annexe 4.6 de l'ordonnance, ainsi que les mesures qui en découlent, relèvent de la compétence du service des contrôles
-de l'assainissement, qui statue sur préavis du service scientifique de l'environnement.
-Art. 6 Emoluments et frais
-1 Le service du pharmacien cantonal perçoit des émoluments pour la délivrance de permis et, le cas échéant, pour les inspections et contrôles.
-2 Au besoin, le service du pharmacien cantonal peut, dans les limites de son champ d'activité, mandater aux frais de l'intéressé un expert externe pour la constitution de dossiers et
-l'élaboration de propositions.
-Art. 7 Mesures de contrainte et sanctions
-1 Sous réserve des articles 4, alinéa 1, et 5, le service du pharmacien cantonal est compétent pour arrêter les mesures nécessaires, en impartissant un délai approprié, au cas où les
-contrôles révèlent des situations illicites.
-2 Toutefois, en cas de danger imminent, l'autorité compétente peut prendre immédiatement les mesures nécessaires. Elle en informe les intéressés dans les plus brefs délais.
-3 Dans les autres cas, si le délai d'exécution est expiré sans résultat, les mesures sont appliquées d'office aux frais des intéressés.
-4 Les autorités concernées peuvent également dénoncer les infractions qu'elles constatent et infligent les amendes qui relèvent de leur compétence.
-Art. 8 Recours
-Le recours est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+
+Chapitre I Autorités et procédures
+Art. 1 Autorités
+1 Sous réserve des alinéas suivants, le pharmacien cantonal est l'autorité compétente pour appliquer l'ordonnance.
+2 Le service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures est l'autorité compétente pour l'exécution des différentes annexes de l'ordonnance en
+relation avec les bâtiments.
+3 Le service cantonal de gestion des déchets est l'autorité compétente pour le contrôle des installations de compostage ainsi que prévu au chapitre 2.3 de l'annexe 2.6 de l'ordonnance.
+Art. 2 Autorisations
+1 Le pharmacien cantonal délivre les autorisations citées à l'article 4 de l'ordonnance, une fois qu'il a obtenu le préavis favorable du domaine de l'agriculture ou du domaine de la nature
+et du paysage selon le domaine d'application.
+2 Le pharmacien cantonal délivre les autorisations relatives à l'utilisation de fluides frigorigènes dans les installations stationnaires, ainsi que prévu au chapitre 3.3 de l'annexe 2.10 de
+l'ordonnance. Cette délivrance se déroule selon une procédure fixée avec les autres autorités concernées, soit :
+a) la police des constructions, pour les installations ayant un impact constructif;
+b) le service cantonal de l'énergie, pour les installations de climatisation.
+3 Le domaine de la nature et du paysage délivre les autorisations exceptionnelles mentionnées au chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance.
+Art. 3 Prélèvements d'échantillons
+1 A titre d'expertise, les autorités visées à l'article 1 peuvent prélever des échantillons.
+2 Les analyses requises sont confiées au service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures, qui est consulté au préalable sur le choix des
+campagnes d'analyses.
+3 Ce service facture directement les frais d'analyses non conformes à la personne auprès de laquelle l'échantillon a été prélevé.
+Art. 4 Collaboration et échange de données
+1 Les autorités visées à l'article 1 peuvent requérir de toute autre autorité cantonale les informations, préavis ou expertises qui leur sont nécessaires pour exécuter leurs tâches.
+2 Les autorités citées aux articles 1 et 2 veillent à échanger les données nécessaires à l'accomplissement de leurs tâches, en respect de l'article 21 de l'ordonnance.
+Art. 5 Conseil technique pour l'emploi d'engrais et de produits phytosanitaires
+En application de l'ordonnance fédérale sur la vulgarisation agricole, du 26 novembre 2003, le conseil technique, au sens de l'article 20 de l'ordonnance, est assuré par le domaine de
+l'agriculture, lequel peut déléguer certaines tâches à des tiers.
+Art. 6 Emoluments
+Les autorités visées à l'article 1 peuvent percevoir des émoluments pour les inspections et contrôles qu'elles effectuent, en cas de non-respect réitéré des dispositions légales, ainsi que
+pour la délivrance des autorisations citées à l'article 2. Ces émoluments figurent dans les règlements propres à chaque autorité.
+Art. 7 Mesures, sanctions et voie de recours
+1 Les autorités visées à l'article 1 sont compétentes pour prendre les mesures prévues à l'article 42 de la loi sur les produits chimiques.
+2 Le pharmacien cantonal est l'autorité compétente pour prendre les sanctions prévues à l'article 11 de l'ordonnance.
+3 Les décisions prises par les autorités en application du présent règlement ainsi que les refus d'autorisations mentionnées à l'article 2 peuvent faire l'objet d'un recours auprès du
+Tribunal administratif. Le recours est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du
+12 septembre 1985.
+
+Chapitre II Dispositions finales et transitoires
+Art. 8 Clause abrogatoire
+Le règlement d'application de l'ordonnance fédérale sur les substances dangereuses pour l'environnement, du 26 février 2003, est abrogé.
 Art. 9 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -71,14 +72,12 @@ Intitulé
 
 K 1 70.12
 
-R d'application de l'ordonnance fédérale sur les substances dangereuses pour l'environnement
+R d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques
 
 Modification : néant
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-26.02.200340
+27.06.200757
 
 Entrée en vigueur
-06.03.2003
+05.07.2007
