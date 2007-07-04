@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/171894/fr"
+version: "2007-07-05"
+source: "https://www.lexfind.ch/tolv/171896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31083"
 format: "pdf"
 ---
@@ -52,10 +52,10 @@ Siège
 Surveillance
 
 3 Ils sont placés sous la surveillance du Conseil d'Etat et de l'autorité fédérale compétente.
-Art. 3 Capital de dotation
-1 Le capital de dotation des TPG est de 20 millions de francs, fournis par l'Etat de Genève.
-2 Cette dotation, nominative et inaliénable, est inscrite au bilan des TPG sous rubrique : « Etat de Genève, capital de dotation 20 000 000 F ».
-3 Le capital de dotation porte intérêt annuellement au taux fixe de 5%.
+Art. 3 (8) Capital de dotation
+1 Le capital de dotation des TPG est de 44 000 000 F, fournis par l'Etat de Genève.
+2 Cette dotation, nominative et inaliénable, est inscrite au bilan des TPG sous rubrique « Etat de Genève, capital de dotation 44 000 000 F ».
+3 Le capital de dotation porte intérêt annuellement selon des conditions fixées par le Conseil d'Etat.
 Art. 4 Patrimoine
 Les TPG sont personnellement propriétaires de l'actif du patrimoine qui leur est affecté et répondent seuls de leurs dettes et engagements.
 Art. 5 Droit de préemption de l'Etat de Genève
@@ -284,7 +284,7 @@ d) le rapport du service de contrôle financier et, éventuellement, tout autre 
 3 Le rapport annuel sur la réalisation de l'offre contient, la dernière et l'avant-dernière année du contrat de prestations, une synthèse relative à la période du contrat de prestations déjà
 écoulée.
 
-Titre IV Dispositions transitoires et entrée en vigueur
+Titre IV Dispositions finales et transitoires
 Art. 39 Reprise des biens de la CGTE - Conditions
 Les TPG sont chargés de reprendre sous la garantie de l'Etat de Genève, en conformité de l'article 751 du code des obligations, et sous la surveillance du Conseil d'Etat, les biens de la
 Compagnie genevoise des tramways électriques (CGTE) aux conditions ci-après indiquées. Sont imputés sur le prix de reprise :
@@ -335,19 +335,27 @@ Entrée en vigueur
 18.05.2002
 
 15.12.2005
+17.11.2006
 
 01.01.2006
+05.07.2007
 
 Modifications :
 1. n. : 7A
 2. n.t. : 1/1, 1/5
 3. a. : 30, 37/f-g;
-n. : (d. : 1/6-71/7-8) 1/6,
-(d. : 19/h-s19/i-t) 19/h,
-(d. : 37/b, d, e, h37/g-j) 37/b-f;
+n. : (d. : 1/6-7
+(d. : 19/h-s
+
+1/7-8) 1/6,
+19/i-t) 19/h,
+
+(d. : 37/b, d, e, h
+37/g-j) 37/b-f;
 n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38
 4. n.t. : 9/1a
 5. n.t. : 19/2j, 37/a
 6. n. : (d. : 1/6-81/7-9) 1/6,
 (d. : 19/2s-t19/2t-u) 19/2s
 7. n.t. : 28/3
+8. n.t. : 3
