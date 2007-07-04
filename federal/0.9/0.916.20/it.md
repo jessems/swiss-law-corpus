@@ -4,8 +4,8 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Convenzione internazionale del 6 dicembre 1951 per la protezione dei vegetali (con all.)"
 lang: "it"
-version: "2006-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20060824/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20060824-it-pdf-a.pdf"
+version: "2007-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20070705/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20070705-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 20 marzo 19962
 Ratificata dalla Svizzera con strumento depositato il 26 settembre 1996
 Entrata in vigore per la Svizzera il 26 settembre 1996
 
-(Stato 24 agosto 2006)
+(Stato 5 luglio 2007)
 
 Preambolo
 Le Parti contraenti, riconoscendo l’utilità di una cooperazione internazionale in
@@ -525,7 +525,7 @@ Il presente certificato non comporta nessuna responsabilità finanziaria per ...
 
 Protezione dei vegetali - Conv. internazionale
 
-Campo d’applicazione il 24 agosto 20067
+Campo d’applicazione il 5 luglio 20077
 Stati partecipanti
 
 Ratifica
@@ -568,6 +568,7 @@ Cile
 Cinaa
 Macao
 Cipro
+Colombia
 
 29 luglio
 1° ottobre
@@ -604,6 +605,7 @@ Cipro
 20 ottobre
 20 ottobre
 11 febbraio
+26 gennaio
 
 7
 
@@ -644,6 +646,7 @@ Entrata in vigore
 2005 A
 2005
 1999 A
+1970
 
 29 luglio
 1° ottobre
@@ -680,6 +683,7 @@ Entrata in vigore
 20 ottobre
 20 ottobre
 11 febbraio
+26 gennaio
 
 1999
 1985
@@ -716,10 +720,10 @@ Entrata in vigore
 2005
 2005
 1999
+1970
 
-Sostituisce e completa quello in RU 1997 1525. Una versione aggiornata del campo
-d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html)
 
 11
 
@@ -734,13 +738,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Colombia
+Comore
 Comunità europea
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarcab
@@ -756,6 +760,7 @@ Figi
 Filippine
 Finlandia
 Francia
+Georgia
 Germania
 Ghana
 Giamaica
@@ -774,9 +779,8 @@ Indonesia*
 Iran
 Iraq
 Irlanda
-Islanda
 
-26 gennaio
+17 gennaio
 6 ottobre
 14 dicembre
 25 agosto
@@ -798,6 +802,7 @@ Islanda
 3 dicembre
 22 giugno
 20 agosto
+8 marzo
 3 maggio
 22 febbraio
 24 novembre
@@ -816,13 +821,12 @@ Islanda
 18 settembre
 1° luglio
 31 marzo
-11 aprile
 
 12
 
 Entrata in vigore
 
-1970
+2007 A
 2005 A
 2004 A
 2003 A
@@ -844,6 +848,7 @@ Entrata in vigore
 1953
 1960 A
 1957
+2007 A
 1957
 1991 A
 1969 A
@@ -862,9 +867,8 @@ Entrata in vigore
 1972 A
 1954 A
 1955
-2005 A
 
-26 gennaio
+17 gennaio
 6 ottobre
 14 dicembre
 25 agosto
@@ -886,6 +890,7 @@ Entrata in vigore
 3 dicembre
 22 giugno
 20 agosto
+8 marzo
 3 maggio
 22 febbraio
 24 novembre
@@ -904,9 +909,8 @@ Entrata in vigore
 18 settembre
 1° luglio
 31 marzo
-11 aprile
 
-1970
+2007
 2005
 2004
 2003
@@ -928,6 +932,7 @@ Entrata in vigore
 1953
 1960
 1957
+2007
 1957
 1991
 1969
@@ -946,7 +951,6 @@ Entrata in vigore
 1972
 1954
 1955
-2005
 
 0.916.20
 
@@ -959,6 +963,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Islanda
 Isole Cook
 Israele
 Italia
@@ -976,6 +981,7 @@ Macedonia
 Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
@@ -984,6 +990,7 @@ Maurizio
 Messico
 Moldova
 Myanmar
+Namibia
 Nepal
 Nicaragua
 Niger
@@ -997,10 +1004,8 @@ Pakistan
 Palau
 Panama
 Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
 
+11 aprile
 2 dicembre
 3 settembre
 3 agosto
@@ -1018,6 +1023,7 @@ Polonia
 24 maggio
 21 maggio
 17 maggio
+3 ottobre
 31 agosto
 13 maggio
 12 ottobre
@@ -1026,6 +1032,7 @@ Polonia
 26 maggio
 25 gennaio
 26 maggio
+23 febbraio
 8 maggio
 2 agosto
 4 giugno
@@ -1039,12 +1046,10 @@ Polonia
 23 giugno
 14 febbraio
 1° giugno
-5 aprile
-1° luglio
-29 maggio
 
 Entrata in vigore
 
+2005 A
 2004 A
 1956
 1955
@@ -1062,6 +1067,7 @@ Entrata in vigore
 2006 A
 1974 A
 1991 A
+2006 A
 1987 A
 1975 A
 1972 A
@@ -1070,6 +1076,7 @@ Entrata in vigore
 1976 A
 2001 A
 2006 A
+2007 A
 2006 A
 1956 A
 1985 A
@@ -1083,10 +1090,8 @@ Entrata in vigore
 2006 A
 1968 A
 1976 A
-1968 A
-1975
-1996 A
 
+11 aprile
 2 dicembre
 3 settembre
 3 agosto
@@ -1104,6 +1109,7 @@ Entrata in vigore
 24 maggio
 21 maggio
 17 maggio
+3 ottobre
 31 agosto
 13 maggio
 12 ottobre
@@ -1112,6 +1118,7 @@ Entrata in vigore
 26 maggio
 25 gennaio
 26 maggio
+23 febbraio
 8 maggio
 2 agosto
 4 giugno
@@ -1125,10 +1132,8 @@ Entrata in vigore
 23 giugno
 14 febbraio
 1° giugno
-5 aprile
-1° luglio
-29 maggio
 
+2005
 2004
 1956
 1955
@@ -1146,6 +1151,7 @@ Entrata in vigore
 2006
 1974
 1991
+2006
 1987
 1975
 1972
@@ -1154,6 +1160,7 @@ Entrata in vigore
 1976
 2001
 2006
+2007
 2006
 1956
 1985
@@ -1167,9 +1174,6 @@ Entrata in vigore
 2006
 1968
 1976
-1968
-1975
-1996
 
 13
 
@@ -1184,6 +1188,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paraguay
+5 aprile
+Perù
+1° luglio
+Polonia
+29 maggio
 Portogallo
 20 ottobre
 Qatar
@@ -1258,17 +1268,14 @@ Togo
 2 aprile
 Tonga
 23 novembre
-Trinidad e Tobago
-30 giugno
-Tunisia
-22 luglio
-Turchia
-29 luglio
 
 14
 
 Entrata in vigore
 
+1968 A
+1975
+1996 A
 1955
 2006 A
 1953
@@ -1295,6 +1302,9 @@ Entrata in vigore
 1952
 1972
 
+5 aprile
+1° luglio
+29 maggio
 20 ottobre
 8 giugno
 7 settembre
@@ -1321,6 +1331,9 @@ Entrata in vigore
 3 aprile
 18 agosto
 
+1968
+1975
+1996
 1955
 2006
 1953
@@ -1358,9 +1371,6 @@ Entrata in vigore
 1978
 1986 A
 2005 A
-1970 A
-1971 A
-1988 A
 
 17 settembre
 21 settembre
@@ -1373,9 +1383,6 @@ Entrata in vigore
 16 agosto
 2 aprile
 23 novembre
-30 giugno
-22 luglio
-29 luglio
 
 1972
 1956
@@ -1388,9 +1395,6 @@ Entrata in vigore
 1978
 1986
 2005
-1970
-1971
-1988
 
 0.916.20
 
@@ -1403,6 +1407,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Trinidad e Tobago
+Tunisia
+Turchia
+Tuvalu
 Ucraina
 Ungheria
 Uruguay
@@ -1411,6 +1419,10 @@ Vietnam
 Yemen
 Zambia
 
+30 giugno
+22 luglio
+29 luglio
+15 dicembre
 31 maggio
 17 maggio
 15 luglio
@@ -1426,6 +1438,10 @@ b
 
 Entrata in vigore
 
+1970 A
+1971 A
+1988 A
+2006 A
 2006 A
 1960 A
 1970
@@ -1434,6 +1450,10 @@ Entrata in vigore
 1990 A
 1986 A
 
+30 giugno
+22 luglio
+29 luglio
+15 dicembre
 31 maggio
 17 maggio
 15 luglio
@@ -1442,6 +1462,10 @@ Entrata in vigore
 20 dicembre
 24 giugno
 
+1970
+1971
+1988
+2006
 2006
 1960
 1970
