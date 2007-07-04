@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/178773/fr"
+version: "2007-07-05"
+source: "https://www.lexfind.ch/tolv/178774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 22 août 2006
 (Entrée en vigueur : 1 er septembre 2006)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 
 Chapitre I Autorités compétentes et montants des émoluments
@@ -114,8 +114,9 @@ profession de chiropraticien)
 F(1)
 
 k)
-400 F
-attestation pour l'exercice d'une pratique complémentaire
+400
+F(2)
+attestation d'inscription (pratique complémentaire, technicien-dentiste)
 l)
 40 F(1)
 carnet à souches d'ordonnances pour stupéfiants (par série de 5 pièces à la fois), le carnet
@@ -171,50 +172,74 @@ pharmacie, droguerie, commerce d'opticien, laboratoire d'analyses médicales
 F(1)
 modification de l'autorisation d'exploiter précitée (selon nature de la modification)
 c)
+autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin 2007 :
+1°
+
+300 F
+délivrance de l'autorisation
+
+2°
+
+175 F
+renouvellement
+
+3°
+
+85 F(2)
+modification
+
+d)
+
+100 F (2)
+autorisation relative à l'utilisation de fluides frigorigènes dans les installations stationnaires
+
+e)
 médicaments, sang et produits sanguins :
 1°
 
-pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon le règlement
-sur les produits thérapeutiques du 22 août 2006
+pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon le
+règlement sur les produits thérapeutiques du 22 août 2006
 
 200 F
 
 2°
-100 F
+100 F (2)
 pour le renouvellement ou la modification de l'autorisation précitée
-d)
+f)
 assistance pharmaceutique dans un établissement médical ou médico-social :
 1°
 350 F (1)
 pour la délivrance de l'autorisation d'assistance pharmaceutique
 2°
 
-100 F
+100 F (2)
 pour la modification de l'autorisation précitée
 
-e)
+g)
 autorisation pour une pharmacie, un établissement médical ou médico-social, de pratiquer des analyses médicales :
 350 F (1)
 
 1°
 délivrance de l'autorisation
+
+100 F (2)
+
 2°
-
-100 F
 pour la modification de l'autorisation précitée
-
-f)
+h)
 spécialités de comptoir :
 1°
+
 100 F
 pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant un principe actif
+
 2°
 150 F
 pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant plusieurs principes actifs
 3°
-75 F
+75 F(2)
 pour le renouvellement ou la modification des autorisations précitées
-g)
+i)
 inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 1°
 
@@ -223,22 +248,21 @@ par heure d'inspection et par inspecteur
 
 2°
 
-200 F
+200 F (2)
 par heure de préparation et de rédaction du rapport
 
-h)
-inspections diverses :
-
-250 F (1)
-par heure d'inspection et par inspecteur
-i)
-inspection effectuée en raison d'une infraction à la législation :
-250 F
-par heure d'inspection et par inspecteur
 j)
-200 F (1)
-tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
+inspections diverses :
+250 F (2)
+par heure d'inspection et par inspecteur
 k)
+inspection effectuée en raison d'une infraction à la législation :
+250 F (2)
+par heure d'inspection et par inspecteur
+l)
+200 F (2)
+tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
+m)
 émoluments divers :
 1°
 
@@ -262,14 +286,14 @@ taxes administratives pour frais de rappel :
 – 2e rappel
 
 15 F
-25 F
+25 F(2)
 
 2 Lors d'une délégation d'inspection selon l'article 17 du règlement sur les produits thérapeutiques, du 22 août 2006, l'inspecteur délégué facture directement ses prestations à
 l'entreprise concernée en appliquant par analogie les tarifs prévus à l'alinéa 1, lettre g.
 Art. 3 Service de protection de la consommation
 1 Le département de l'économie et de la santé, soit pour lui le service de protection de la consommation, est autorisé à percevoir les émoluments suivants :
 a) contrôle officiel des denrées alimentaires et des objets usuels :
-1° analyses qui ont donné lieu à contestation facturées selon le tarif établi par l'Association des chimistes cantonaux de Suisse (ci-après : ACCS); des émoluments
+1° analyses qui ont donné lieu à contestation facturées selon le tarif établi par l’Association des chimistes cantonaux de Suisse (ci-après : ACCS); des émoluments
 administratifs sont perçus selon le barème horaire (lettre f)
 b) inspection des animaux avant et après l'abattage (ces tarifs peuvent être réduits selon le nombre et la fréquence de ces abattages de manière à correspondre aux coûts
 effectifs du contrôle) :
@@ -281,7 +305,7 @@ F
 2° taxe additionnelle perçue par bovin ou cheval inspecté
 12
 F
-3° taxe additionnelle perçue par animal inspecté (veau, mouton, chèvre, porc, gibier d'élevage à onglons)
+3° taxe additionnelle perçue par animal inspecté (veau, mouton, chèvre, porc, gibier d’élevage à onglons)
 8F
 4° taxe additionnelle perçue par animal abattu (volaille domestique, lapin domestique, gibier à plumes ou lièvre)
 0,20
@@ -307,30 +331,30 @@ F
 d) abattoirs :
 1° l'approbation des plans des petits abattoirs est soumise à un émolument fixé en fonction du temps consacré
 2° l'autorisation d'exploitation des abattoirs est soumise à un émolument fixé en fonction du temps consacré au contrôle de la conformité de l'installation aux plans approuvés
+
 e) analyses et expertises effectuées à la demande de tiers :
 1° les prestations, qui font l'objet d'un devis, sont facturées selon le tarif établi par l'ACCS pour le contrôle officiel et le barème horaire (lettre f)
 2° sur la base d'une directive du service, un rabais, qui ne peut excéder 50%, peut être consenti en fonction du nombre d'échantillons et du temps consacré aux analyses et
 expertises
-f) prestations et contrôles spéciaux, non effectués d'office et ayant occasionné plus de travail que les contrôles habituels ou non prévus par le tarif établi par l'ACCS (lettre a), ou
+f) prestations et contrôles spéciaux, non effectués d’office et ayant occasionné plus de travail que les contrôles habituels ou non prévus par le tarif établi par l’ACCS (lettre a), ou
 effectués à la demande de tiers (lettre e) : le temps consacré à la prestation, y compris le temps nécessaire au déplacement, est facturé selon le barème horaire suivant :
 1° intervention du chimiste cantonal, de son adjoint ou du vétérinaire désigné
 200
 F(1)
-2° intervention d'un chef de section ou d'un vétérinaire
+2° intervention d’un chef de section ou d'un vétérinaire
 160
 F(1)
-
-3° intervention d'un chimiste
+3° intervention d’un chimiste
 
 135
 F(1)
 
-4° intervention d'un inspecteur ou d'un contrôleur
+4° intervention d’un inspecteur ou d'un contrôleur
 
 110
 F(1)
 
-5° intervention d'un technicien ou d'un laborant
+5° intervention d’un technicien ou d’un laborant
 
 90
 F(1)
@@ -402,10 +426,13 @@ Entrée en vigueur
 01.09.2006
 
 13.12.2006
+27.06.2007
 
 01.01.2007
+05.07.2007
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
+2. n. : (d. : 2/1c-k
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2/1e-m) 2/1c, 2/1d
