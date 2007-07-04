@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/178741/fr"
+version: "2007-07-05"
+source: "https://www.lexfind.ch/tolv/178744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
 
 Règlement sur les institutions de santé
+(RISanté)
 
 K 2 05.06
 
@@ -79,7 +80,7 @@ Art. 11 Proches
 1 Sont réputés proches, au sens de la loi :
 a) le conjoint, le partenaire ayant conclu un partenariat de droit fédéral ou de droit cantonal ainsi que la personne menant une vie de couple avec le patient;
 b) les enfants, les parents, les frères et soeurs;
-c) les grands-parents;
+c) les grands-parents et les petits-enfants;(1)
 d) les autres personnes qui ont un lien étroit avec le patient.
 2 S'agissant des mesures de contrainte au sens des articles 50 et 51 de la loi, sont à considérer également comme des proches, les personnes qui connaissent bien, de par leur
 fonction ou de par leur activité professionnelle, le patient de sorte qu'ils ont établi avec celui-ci une relation de confiance.
@@ -90,9 +91,9 @@ prénom, leur nom, leur adresse et leur date de naissance, que le département a
 cantonal.
 3 Chaque établissement d'accueil conclut une ou des conventions déterminant les modalités de l'accompagnement. Ces conventions sont soumises à l'approbation du département.
 4 La fonction d'accompagnant ne se confond ni avec celle du tuteur, du curateur ou du représentant légal, ni avec celle de l'avocat éventuellement mandaté.
+
 5 Le choix de recourir ou non à un accompagnant, sa présence ou son absence lors d'un acte de procédure déterminé ne créent aucun droit et aucun devoir pour les parties
 concernées et n'ont aucune portée sur la validité des actes de procédure.
-
 6 Les médecins de l'établissement d'accueil, ainsi que toutes les autorités judiciaires ou administratives ne peuvent refuser la présence d'un accompagnant s'il s'agit de la volonté du
 patient et s'il figure sur la liste d'accompagnants admis par le département.
 
@@ -153,7 +154,13 @@ définis à l'article 7 de l'ordonnance fédérale sur les prestations de l'assu
 Art. 24 Conditions
 L'autorisation d'exploiter peut être accordée lorsque l'organisation :
 a) a confié la direction effective des soins à un responsable qui est un professionnel de la santé dûment autorisé en vertu de la loi;
-b) répond aux critères de qualité définis par la commission cantonale de l'aide à domicile.
+b) répond aux critères de qualité définis par le département. (2)
+Art. 24A(2) Autre autorisation d'exploitation
+Une autorisation d'exploiter est également délivrée à toute autre institution fournissant des prestations d'aide et/ou de soins à domicile, favorisant le maintien à domicile.
+Art. 24B(2) Conditions
+L'autorisation d'exploiter visée à l'article 24A peut être accordée lorsque l'institution :
+a) s'engage à faire appel à un professionnel de la santé dûment autorisé si des soins doivent être prodigués au sein de l'institution;
+b) répond aux critères de qualité définis par le département.
 
 Chapitre IV Laboratoires d'analyses ou de recherches médicales
 Section 1 Autorisation
@@ -167,6 +174,7 @@ d) dispose des locaux et équipements nécessaires à l'exercice de son activit�
 e) est installé conformément aux règles en vigueur et aux exigences de la bonne pratique professionnelle.
 2 L'autorisation d'exploiter est délivrée à tout laboratoire effectuant d'autres analyses en plus des analyses des soins de base ou effectuant des analyses à la demande d'un tiers.
 3 L'autorisationdoit mentionner le champ d'activités du laboratoire, à savoir, notamment chimie clinique, immunologie clinique, microbiologie médicale, sérologie infectieuse,
+
 hématologie, pathologie, cytologie.
 4 Les laboratoires effectuant des analyses microbiologiques ou sérologiques, en vue de diagnostiquer les maladies transmissibles, au sens de l'article 5, alinéa 1, de la loi fédérale sur
 les épidémies, du 18 décembre 1970, doivent posséder en plus une attestation de reconnaissance délivrée par l'office fédéral de la santé publique.
@@ -177,7 +185,6 @@ a) du nom et des diplômes du futur chef de laboratoire;
 b) de la liste des postes et fonctions prévus;
 c) des domaines d'analyses envisagés au sens de l'article 25, alinéa 3;
 d) du nom et des diplômes des personnes désignées comme responsables des analyses mentionnées, avec leur accord écrit;
-
 e) du nom de la personne responsable de la qualité.
 
 Section 2 Personnel
@@ -251,6 +258,7 @@ Art. 40 Autorisation d'exploiter un service ou une entreprise d'ambulance
 L'autorisation d'exploiter un service public ou une entreprise privée d'ambulances prévue à l'article 3 est délivrée à tout service ou entreprise qui :
 a) a nommé un médecin responsable compétent;
 b) dispose du personnel nécessaire à l'exercice de son activité, ayant reçu une formation professionnelle adéquate;
+
 c) dispose au moins d'un véhicule fonctionnel et autorisé à intervenir en tant que tel;
 d) dispose des locaux et équipements nécessaires à l'exercice de son activité, notamment les moyens de transmission adéquats avec les organismes responsables et les autres
 ambulances. La direction générale de la santé définit régulièrement ces derniers de concert avec les services ou entreprises d'ambulances concernés;
@@ -261,7 +269,6 @@ Art. 41 Médecin responsable
 1 Les services d'ambulance doivent disposer d'un médecin responsable inscrit au registre de sa profession.
 2 Le médecin responsable doit s'assurer que :
 a) en son absence, son remplaçant est disponible;
-
 b) les personnes exerçant dans l'établissement l'une des professions visées à l'article 1 du règlement sur les professions de santé, du 22 août 2006, sont inscrites dans le registre
 de leur profession, conformément à l'article 79 de la loi;
 c) les locaux et installations ainsi que l'aménagement et l'équipement des ambulances sont conformes aux règles en vigueur.
@@ -337,6 +344,7 @@ b) s'il est démontré dans la requête que l'institution projetée diffère dan
 Chapitre VIII Autres institutions spécialisées
 Art. 53 Autorisation
 L'autorisation d'exploiter est délivrée à toute institution prodiguant des soins dans une seule spécialité, tels que des établissements, organisations ou instituts de chiropratique,
+
 d'ergothérapie, de logopédie, de médecine dentaire, de physiothérapie.
 Art. 54 Conditions
 Une telle institution peut être autorisée :
@@ -345,7 +353,6 @@ b) s'il est démontré dans la requête que l'institution projetée diffère dan
 
 Chapitre IX Pharmacies publiques
 Section 1 Autorisation
-
 Art. 55 Autorisation d'exploiter une pharmacie
 L'autorisation d'exploiter une pharmacie prévue à l'article 3 est accordée lorsque celle-ci :
 a) est installée conformément aux exigences des lois et règlements en vigueur;
@@ -421,6 +428,7 @@ Art. 65 Registre d'ordonnances
 1 La pharmacie tient un registre d'ordonnances dans lequel sont notamment inscrites les formules magistrales ainsi que les délivrances de stupéfiants non soustraits partiellement au
 contrôle, au sens de l'ordonnance fédérale sur les stupéfiants et les substances psychotropes, du 29 mai 1996. Ce registre est conservé pendant 10 ans au moins.
 2 L'inscription d'autres médicaments n'est obligatoire que sur décision du pharmacien cantonal.
+
 3 L'inscription dans le registre comporte au minimum un numéro d'ordre reporté sur l'ordonnance, le nom du médecin et celui du patient, le nom du médicament prescrit et sa posologie.
 Pour une préparation magistrale, doivent également figurer les éléments pertinents au sens des bonnes pratiques de fabrication en petites quantités.
 4 Le registre peut être tenu sous forme informatisée, pour autant que toute adjonction, suppression ou autre modification soit décelable et que l'on puisse identifier son auteur et sa date.
@@ -431,7 +439,6 @@ b) le nom du pharmacien responsable suivi de la mention pharmacien responsable;
 c) le nom du patient;
 d) la date d'exécution;
 et, le cas échéant :
-
 e) le mode d'emploi;
 f) le numéro d'ordre du registre d'ordonnances.
 2 Les ordonnances ne peuvent être rendues au patient que datées et timbrées au nom de la pharmacie et du pharmacien responsable.
@@ -508,6 +515,7 @@ b) elle dispose du personnel qualifié nécessaire apte à remplacer le pharmaci
 c) elle possède un système d'assurance de la qualité à même de garantir un stockage, une fabrication, une distribution et une dispensation adéquate des médicaments au sein de
 l'établissement;
 d) elle possède des locaux bien éclairés, ventilés, rigoureusement propres et séparés de tout autre local destiné à d'autres activités, qui comprennent au moins :
+
 1° un local de stockage, avec, si nécessaire, une armoire pour inflammables;
 2° un local administratif;
 3° un local particulier, avec l'équipement adéquat, si la pharmacie fabrique ou conditionne des médicaments : dans ce cas, la pharmacie respecte les règles de bonnes
@@ -517,7 +525,6 @@ La demande d'autorisation d'exploiter une pharmacie d'assistance pharmaceutique 
 l'article 2, du nom du pharmacien responsable, de son cahier des charges et de son taux d'activité.
 
 Chapitre X Drogueries
-
 Section 1 Autorisation
 Art. 83 Autorisation d'exploiter une droguerie
 L'autorisation d'exploiter une droguerie prévue à l'article 3 est accordée lorsque celle-ci :
@@ -599,7 +606,6 @@ a) est installé conformément aux exigences des lois et règlements en vigueur;
 b) est placé sous la responsabilité d'un opticien inscrit qui assume personnellement la surveillance du commerce d'opticien.
 
 Section 2 Personnel
-
 Art. 99 Opticien responsable
 1 L'opticien responsable d'un commerce d'opticien (ci-après : opticien responsable) doit être inscrit au registre des opticiens a si le commerce compte à la fois des opticiens du groupe a
 et b. Il peut appartenir au groupe b si le commerce ne compte que des opticiens du groupe b. Il doit être au bénéfice d'une assurance responsabilité civile professionnelle telle que
@@ -655,12 +661,20 @@ K 2 05.06
 
 R sur les institutions de santé
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-22.08.2006
 
 Entrée en vigueur
+
+22.08.2006
+
 01.09.2006
+
+13.06.2007
+27.06.2007
+
+01.07.2007
+05.07.2007
+
+Modifications :
+1. n.t. : 11/1c
+2. n. : 24A, 24B; n.t. : 24/b
