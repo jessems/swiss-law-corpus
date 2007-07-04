@@ -4,8 +4,8 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Internationales Pflanzenschutzübereinkommen vom 6. Dezember 1951 (mit Anhang)"
 lang: "de"
-version: "2006-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20060824/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20060824-de-pdf-a.pdf"
+version: "2007-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20070705/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20070705-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -44,7 +44,7 @@ deren die Vertragsparteien die Einführungsüberwachung nach Artikel VI oder die
 Ausstellung von Pflanzengesundheitszeugnissen nach Artikel IV Absatz 1 Buchstabe a) Ziffer iv) und Artikel V für erforderlich halten; der Ausdruck «Pflanzenerzeugnisse» bezeichnet die nicht verarbeiteten Erzeugnisse pflanzlichen Ursprungs
 (einschliesslich der Sämereien, die nicht unter den Begriff «Pflanzen» fallen), sowie
 diejenigen verarbeiteten Erzeugnisse, die ihrer Natur nach oder wegen der Art ihrer
-Verarbeitung die Gefahr einer Verbreitung von Schadorganismen hervorrufen können.
+
 AS 1997 1515; BBl 1995 IV 629
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -58,6 +58,7 @@ AS 1997 1514
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
+Verarbeitung die Gefahr einer Verbreitung von Schadorganismen hervorrufen können.
 (2) In diesem Übereinkommen bezeichnet der Ausdruck «Schadorganismus» jede
 Form pflanzlichen oder tierischen Lebens sowie jeden Krankheitserreger, die für
 Pflanzen oder Pflanzenerzeugnisse schädlich sind oder schädlich sein können; der
@@ -102,10 +103,6 @@ a)
 
 die Einrichtung einer amtlichen Pflanzenschutzorganisation mit folgenden
 Hauptaufgaben:
-i) Untersuchung von Pflanzen während des Wachstums, von bebauten
-Flächen (einschliesslich Felder, Kulturen, Baumschulen, Gärten und
-Gewächshäuser) sowie von Pflanzen und Pflanzenerzeugnissen, die
-eingelagert sind oder sich auf dem Transport befinden, insbesondere um
 
 SR 910.5
 
@@ -113,6 +110,12 @@ Pflanzenschutzübereinkommen
 
 0.916.20
 
+i)
+
+Untersuchung von Pflanzen während des Wachstums, von bebauten
+Flächen (einschliesslich Felder, Kulturen, Baumschulen, Gärten und
+Gewächshäuser) sowie von Pflanzen und Pflanzenerzeugnissen, die
+eingelagert sind oder sich auf dem Transport befinden, insbesondere um
 Vorhandensein, Auftreten und Verbreitung von Schadorganismen der
 Pflanzen zu melden und sie zu bekämpfen;
 ii) Untersuchung von Sendungen von Pflanzen und Pflanzenerzeugnissen
@@ -148,10 +151,7 @@ Pflanzengesundheitszeugnisse
 a)
 
 Die Untersuchung von Sendungen und die Ausstellung von Zeugnissen dürfen nur von fachlich qualifizierten und ordnungsgemäss beauftragten
-Bediensteten oder von ihnen unmittelbar unterstehenden Personen vorgenommen werden. Dieses Personal muss über die erforderlichen Kenntnisse
-und Informationen verfügen und seine Aufgaben unter solchen Umständen
-wahrnehmen, dass die Behörden der Einfuhrstaaten diese Zeugnisse als
-glaubwürdige Urkunden anerkennen können.
+Bediensteten oder von ihnen unmittelbar unterstehenden Personen vorge-
 
 3
 
@@ -159,6 +159,10 @@ glaubwürdige Urkunden anerkennen können.
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
+nommen werden. Dieses Personal muss über die erforderlichen Kenntnisse
+und Informationen verfügen und seine Aufgaben unter solchen Umständen
+wahrnehmen, dass die Behörden der Einfuhrstaaten diese Zeugnisse als
+glaubwürdige Urkunden anerkennen können.
 b)
 
 Die Zeugnisse für die Ausfuhr oder Wiederausfuhr von Pflanzen und Pflanzenerzeugnissen sind nach den im Anhang zu diesem Übereinkommen wiedergegebenen Mustern abzufassen.
@@ -219,14 +223,14 @@ durch Erfordernisse der Pflanzengesundheit bedingt sind.
 b)
 
 Jede Vertragspartei, die für die Einfuhr von Pflanzen und Pflanzenerzeugnissen in ihr Hoheitsgebiet Einschränkungen oder Bedingungen vorschreibt, hat
-diese Einschränkungen und Bedingungen zu veröffentlichen und umgehend
-der FAO, jeder regionalen Pflanzenschutzorganisation, deren Mitglied sie
-ist, sowie allen anderen unmittelbar betroffenen Vertragsparteien mitzuteilen.
 
 Pflanzenschutzübereinkommen
 
 0.916.20
 
+diese Einschränkungen und Bedingungen zu veröffentlichen und umgehend
+der FAO, jeder regionalen Pflanzenschutzorganisation, deren Mitglied sie
+ist, sowie allen anderen unmittelbar betroffenen Vertragsparteien mitzuteilen.
 c)
 
 Jede Vertragspartei, die im Rahmen ihrer Pflanzenschutzvorschriften die
@@ -268,15 +272,14 @@ Vorsichtsmassnahmen müssen gleichfalls bei der Einfuhr von biologischen
 Bekämpfungsmitteln und von als nützlich geltenden Organismen getroffen
 werden.
 
-(3) Dieser Artikel findet auf den Transitverkehr durch das Hoheitsgebiet der Vertragsparteien keine Anwendung, es sei denn, dass diese Massnahmen zum Schutz
-ihrer eigenen Pflanzen erforderlich sind.
-
 5
 
 0.916.20
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
+(3) Dieser Artikel findet auf den Transitverkehr durch das Hoheitsgebiet der Vertragsparteien keine Anwendung, es sei denn, dass diese Massnahmen zum Schutz
+ihrer eigenen Pflanzen erforderlich sind.
 (4) Die FAO übermittelt in kurzen Abständen allen Vertragsparteien und den regionalen Pflanzenschutzorganisationen die bei ihr eingegangenen Informationen (nach
 Abs. 2 Bst. b), c) und d)) über Einfuhrbeschränkungen, -bedingungen, -verbote und
 -bestimmungen.
@@ -315,16 +318,15 @@ Beilegung von Streitigkeiten
 
 (1) Ergeben sich Streitigkeiten über die Auslegung oder Anwendung dieses Übereinkommens oder ist eine Vertragspartei der Auffassung, dass eine von einer anderen Vertragspartei getroffene Massnahme mit den Verpflichtungen unvereinbar ist,
 die dieser nach den Artikeln V und VI obliegen, insbesondere bezüglich der Gründe
-eines Verbots oder einer Beschränkung der Einfuhr von Pflanzen oder Pflanzenerzeugnissen aus dem Hoheitsgebiet der ersten Vertragspartei, so kann die beteiligte
-Regierung oder so können die beteiligten Regierungen den Generaldirektor der FAO
-ersuchen, einen Ausschuss zur Prüfung der Streitigkeit einzusetzen.
-
-6
+eines Verbots oder einer Beschränkung der Einfuhr von Pflanzen oder Pflanzener6
 
 Pflanzenschutzübereinkommen
 
 0.916.20
 
+zeugnissen aus dem Hoheitsgebiet der ersten Vertragspartei, so kann die beteiligte
+Regierung oder so können die beteiligten Regierungen den Generaldirektor der FAO
+ersuchen, einen Ausschuss zur Prüfung der Streitigkeit einzusetzen.
 (2) Der Generaldirektor der FAO ernennt daraufhin im Benehmen mit den beteiligten Regierungen einen Sachverständigenausschuss, dem Vertreter dieser Regierungen angehören. Dieser Ausschuss prüft die Streitigkeit unter Berücksichtigung aller
 von den beteiligten Regierungen vorgelegten sachdienlichen Unterlagen und
 Beweismittel. Der Ausschuss erstattet dem Generaldirektor der FAO Bericht; der
@@ -351,12 +353,7 @@ bezeichneten Hoheitsgebiete in Kraft.
 übermittelt hat, kann jederzeit eine neue Erklärung übermitteln, durch die der Geltungsbereich einer früheren Erklärung geändert oder die Anwendung des Übereinkommens auf ein bestimmtes Hoheitsgebiet beendet wird. Die Änderung oder die
 Beendigung der Anwendung wird mit dem dreissigsten Tag nach Eingang der Erklärung beim Generaldirektor wirksam.
 (3) Der Generaldirektor der FAO unterrichtet alle Unterzeichnerstaaten und beitretenden Staaten von den nach diesem Artikel eingegangenen Erklärungen.
-Art. XII
 
-Ratifikation und Beitritt
-
-(1) Dieses Übereinkommen liegt für alle Staaten bis zum 1. Mai 1952 zur Unterzeichnung auf; es ist so bald wie möglich zu ratifizieren. Die Ratifikationsurkunden
-werden beim Generaldirektor der FAO hinterlegt; dieser benachrichtigt alle Unterzeichnerstaaten vom Zeitpunkt der Hinterlegung.
 4
 5
 
@@ -366,9 +363,14 @@ werden beim Generaldirektor der FAO hinterlegt; dieser benachrichtigt alle Unter
 7
 
 0.916.20
+Art. XII
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
+Ratifikation und Beitritt
+
+(1) Dieses Übereinkommen liegt für alle Staaten bis zum 1. Mai 1952 zur Unterzeichnung auf; es ist so bald wie möglich zu ratifizieren. Die Ratifikationsurkunden
+werden beim Generaldirektor der FAO hinterlegt; dieser benachrichtigt alle Unterzeichnerstaaten vom Zeitpunkt der Hinterlegung.
 (2) Die Staaten, welche dieses Übereinkommen nicht unterzeichnet haben, können
 ihm nach seinem Inkrafttreten gemäss Artikel XIV beitreten. Der Beitritt erfolgt
 durch Hinterlegung einer Beitrittsurkunde beim Generaldirektor der FAO; dieser
@@ -405,54 +407,14 @@ Kündigung
 
 (1) Jede Vertragspartei kann dieses Übereinkommen durch eine an den Generaldirektor der FAO gerichtete Notifikation jederzeit kündigen. Der Generaldirektor
 setzt alle Unterzeichnerstaaten und beitretenden Staaten hiervon sofort in Kenntnis.
-(2) Die Kündigung wird ein Jahr nach Eingang der Notifikation beim Generaldirektor der FAO wirksam.
 
 8
 
-0.916.20
-
 Pflanzenschutzübereinkommen
 
-Anhang
+0.916.20
 
-Muster eines Pflanzengesundheitszeugnisses
-Pflanzenschutzdienst
-Nr.: ................................................
-von: ...............................................................................................................................................
-an: Pflanzenschutzdienst(e)
-von: ...............................................................................................................................................
-Beschreibung der Sendung
-Name und Adresse des Absenders: ...............................................................................................
-Name und Adresse des Empfängers: ............................................................................................
-Zahl und Beschreibung der Stücke:...............................................................................................
-Unterscheidungsmerkmale: ...........................................................................................................
-Ursprung:.......................................................................................................................................
-Vorgesehenes Transportmittel ......................................................................................................
-Vorgesehener Grenzübertrittsort: .................................................................................................
-Name des Erzeugnisses und angegebene Menge:..........................................................................
-Botanischer Name der Pflanze: ....................................................................................................
-Es wird heirmit bescheinigt, dass die oben beschriebenen Pflanzen oder Pflanzenerzeugnisse
-untersucht und frei von Quarantäneschadorganismen und praktisch frei von anderen gefährlichen Schadorganismen befunden wurden und dass sie als den bestehenden Pflanzenschutzvorschriften des Bestimmungslandes entsprechend anzusehen sind.
-Entseuchung und/oder Desinfizierung
-Datum: .......................................... Behandlung: .......................................................................
-Chemikalie (Wirkstoff): ...............................................................................................................
-Dauer und Temperatur: .................................................................................................................
-Konzentration: ..............................................................................................................................
-Sonstige Angaben: ........................................................................................................................
-.......................................................................................................................................................
-Zusätzliche Erklärung: ..................................................................................................................
-Ort der Ausstellung:............................. Name des amtl. Beauftragten: ......................................
-Dienstsiegel
-Datum: .........................................................................
-Unterschrift: .................................................................
-Mit diesem Zeugnis wird keine finanzielle Haftung seitens des ................................ (Name des
-Pflanzenschutzdienstes) oder seiner Organe übernommen.*
-* Optionsklausel
-
-Muster eines pflanzensanitären Weiterversendungszeugnisses
-Pflanzenschutzdienst
-
-Nr.: ........................................................
+(2) Die Kündigung wird ein Jahr nach Eingang der Notifikation beim Generaldirektor der FAO wirksam.
 
 9
 
@@ -460,30 +422,26 @@ Nr.: ........................................................
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
-von:................................................................................
-(Weiterversandland)
+Anhang
+
+Muster eines Pflanzengesundheitszeugnisses
+Pflanzenschutzdienst
+Nr.: ................................................
+von: ................................................................................................................................................
 an: Pflanzenschutzdienst(e)
-von:............................................................................. (Bestimmungsland/Bestimmungsländer)
+von: ................................................................................................................................................
 Beschreibung der Sendung
 Name und Adresse des Absenders: ...............................................................................................
 Name und Adresse des Empfängers: .............................................................................................
-Zahl und Beschreibung der Stücke: ..............................................................................................
-Unterscheidungsmerkmale: ...........................................................................................................
-Ursprung: ......................................................................................................................................
-Vorgesehenes Transportmittel: .....................................................................................................
+Zahl und Beschreibung der Stücke: ...............................................................................................
+Unterscheidungsmerkmale:............................................................................................................
+Ursprung: .......................................................................................................................................
+Vorgesehenes Transportmittel .......................................................................................................
 Vorgesehener Grenzübertrittsort: ..................................................................................................
-Name des Erzeugnisses und angegebene Menge: .........................................................................
-Botanischer Name der Pflanzen: ...................................................................................................
-........................................................................................................................................................
-Hiermit wird bescheinigt, dass die oben beschriebenen Pflanzen oder Pflanzenerzeugnisse
-aus .................... (Ursprungsland) nach .................... (Weiterversandland) eingeführt worden
-sind und dass ihnen das Pflanzengesundheitszeugnis Nr. ........ dessen Original *) oder
-beglaubigte Kopie *) im Anhang vorliegt, beigefügt war; dass sie in ihrer ursprünglichen
-Verpackung *) in einer neuen Verpackung *) befördert werden; dass auf Grund des *)
-ursprünglichen Pflanzengesundheitszeugnisses *) und einer zusätzlichen Untersuchung *)
-die obgenannten Pflanzen oder Pflanzenerzeugnisse als den geltenden Pflanzenschutzvorschriften des Bestimmungslandes entsprechend befunden worden sind und während ihrer
-Einlagerung in .................... (Weiterversandland) keiner Gefahr eines Befalls oder einer Infizierung ausgesetzt waren.
-*) Zutreffendes jeweils ankreuzen.
+Name des Erzeugnisses und angegebene Menge: ..........................................................................
+Botanischer Name der Pflanze: .....................................................................................................
+Es wird heirmit bescheinigt, dass die oben beschriebenen Pflanzen oder Pflanzenerzeugnisse
+untersucht und frei von Quarantäneschadorganismen und praktisch frei von anderen gefährlichen Schadorganismen befunden wurden und dass sie als den bestehenden Pflanzenschutzvorschriften des Bestimmungslandes entsprechend anzusehen sind.
 Entseuchung und/oder Desinfizierung
 Datum: ........................................... Behandlung: ........................................................................
 Chemikalie (Wirkstoff): ................................................................................................................
@@ -497,16 +455,65 @@ Dienstsiegel
 Datum: ..........................................................................
 Unterschrift: .................................................................
 Mit diesem Zeugnis wird keine finanzielle Haftung seitens des ................................ (Name des
-Pflanzenschutzdienstes) oder seiner Organe übernommen.**
-** Optionsklausel
+Pflanzenschutzdienstes) oder seiner Organe übernommen.*
+* Optionsklausel
 
 10
 
-0.916.20
-
 Pflanzenschutzübereinkommen
 
-Geltungsbereich am 24. August 20066
+0.916.20
+
+Muster eines pflanzensanitären Weiterversendungszeugnisses
+Pflanzenschutzdienst
+Nr.: ........................................................
+von: ...............................................................................
+(Weiterversandland)
+an: Pflanzenschutzdienst(e)
+von: ............................................................................. (Bestimmungsland/Bestimmungsländer)
+Beschreibung der Sendung
+Name und Adresse des Absenders: ...............................................................................................
+Name und Adresse des Empfängers: ............................................................................................
+Zahl und Beschreibung der Stücke: ..............................................................................................
+Unterscheidungsmerkmale: ..........................................................................................................
+Ursprung: ......................................................................................................................................
+Vorgesehenes Transportmittel: .....................................................................................................
+Vorgesehener Grenzübertrittsort: .................................................................................................
+Name des Erzeugnisses und angegebene Menge: .........................................................................
+Botanischer Name der Pflanzen: ..................................................................................................
+.......................................................................................................................................................
+Hiermit wird bescheinigt, dass die oben beschriebenen Pflanzen oder Pflanzenerzeugnisse
+aus .................... (Ursprungsland) nach .................... (Weiterversandland) eingeführt worden
+sind und dass ihnen das Pflanzengesundheitszeugnis Nr. ........ dessen Original *) oder
+beglaubigte Kopie *) im Anhang vorliegt, beigefügt war; dass sie in ihrer ursprünglichen
+Verpackung *) in einer neuen Verpackung *) befördert werden; dass auf Grund des *)
+ursprünglichen Pflanzengesundheitszeugnisses *) und einer zusätzlichen Untersuchung *)
+die obgenannten Pflanzen oder Pflanzenerzeugnisse als den geltenden Pflanzenschutzvorschriften des Bestimmungslandes entsprechend befunden worden sind und während ihrer
+Einlagerung in .................... (Weiterversandland) keiner Gefahr eines Befalls oder einer Infizierung ausgesetzt waren.
+*) Zutreffendes jeweils ankreuzen.
+Entseuchung und/oder Desinfizierung
+Datum: .......................................... Behandlung: .......................................................................
+Chemikalie (Wirkstoff): ...............................................................................................................
+Dauer und Temperatur: .................................................................................................................
+Konzentration: ..............................................................................................................................
+Sonstige Angaben: ........................................................................................................................
+.......................................................................................................................................................
+Zusätzliche Erklärung: ..................................................................................................................
+Ort der Ausstellung:............................. Name des amtl. Beauftragten: ......................................
+Dienstsiegel
+Datum: .........................................................................
+Unterschrift: .................................................................
+Mit diesem Zeugnis wird keine finanzielle Haftung seitens des ................................ (Name des
+Pflanzenschutzdienstes) oder seiner Organe übernommen.**
+** Optionsklausel
+
+11
+
+0.916.20
+
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+
+Geltungsbereich am 5. Juli 20076
 Vertragsstaaten
 
 Ratifikation
@@ -696,14 +703,14 @@ Estland
 
 6
 
+12
+
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
-11
-
 0.916.20
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Pflanzenschutzübereinkommen
 
 Vertragsstaaten
 
@@ -718,6 +725,7 @@ Europäische Gemeinschaft
 Fidschi
 Finnland
 Frankreich
+Georgien
 Ghana
 Grenada
 Griechenland
@@ -746,6 +754,7 @@ Katar
 Kenia
 Kirgisistan
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Korea (Nord-)
 Korea (Süd-)
@@ -756,8 +765,6 @@ Laos
 Lettland
 Libanon
 Liberia
-Libyen
-Litauen
 
 6. Oktober
 2005 B
@@ -767,6 +774,8 @@ Litauen
 1960 B
 20. August
 1957
+8. März
+2007 B
 22. Februar
 1991 B
 27. November 1985 B
@@ -815,6 +824,8 @@ Litauen
 11. Dezember 2003 B
 26. Januar
 1970
+17. Januar
+2007 B
 14. Dezember 2004 B
 25. August
 2003 B
@@ -832,10 +843,6 @@ Litauen
 18. September 1970 B
 2. Juli
 1986 B
-9. Juli
-1970 B
-12. Januar
-2000 B
 
 6. Oktober
 2005
@@ -845,6 +852,8 @@ Litauen
 1960
 20. August
 1957
+8. März
+2007
 22. Februar
 1991
 27. November 1985
@@ -893,6 +902,8 @@ Litauen
 11. Dezember 2003
 26. Januar
 1970
+17. Januar
+2007
 14. Dezember 2004
 25. August
 2003
@@ -910,16 +921,11 @@ Litauen
 18. September 1970
 2. Juli
 1986
-9. Juli
-1970
-12. Januar
-2000
-
-12
+13
 
 0.916.20
 
-Pflanzenschutzübereinkommen
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Vertragsstaaten
 
@@ -930,10 +936,13 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Libyen
+Litauen
 Luxemburg
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Mali
 Malta
 Marokko
@@ -943,6 +952,7 @@ Mazedonien
 Mexiko
 Moldau
 Myanmar
+Namibia
 Nepal
 Neuseeland
 Nicaragua
@@ -970,11 +980,11 @@ Samoa
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
-Schweiz
-Senegal
-Serbien
-Seychellen
 
+9. Juli
+1970 B
+12. Januar
+2000 B
 13. Januar
 1955
 24. Mai
@@ -983,6 +993,8 @@ Seychellen
 1974 B
 17. Mai
 1991 B
+3. Oktober
+2006 B
 31. August
 1987 B
 13. Mai
@@ -1001,6 +1013,8 @@ Seychellen
 2001 B
 26. Mai
 2006 B
+23. Februar
+2007 B
 8. Mai
 2006 B
 16. September 1952
@@ -1051,14 +1065,11 @@ Seychellen
 2000
 30. Mai
 1952
-26. September 1996
-3. März
-1975 B
-11. Februar
-1955
-31. Oktober
-1996
 
+9. Juli
+1970
+12. Januar
+2000
 13. Januar
 1955
 24. Mai
@@ -1067,6 +1078,8 @@ Seychellen
 1974
 17. Mai
 1991
+3. Oktober
+2006
 31. August
 1987
 13. Mai
@@ -1085,6 +1098,8 @@ Seychellen
 2001
 26. Mai
 2006
+23. Februar
+2007
 8. Mai
 2006
 16. September 1952
@@ -1135,26 +1150,31 @@ Seychellen
 2000
 30. Mai
 1952
-26. September 1996
-3. März
-1975
-11. Februar
-1955
-31. Oktober
-1996
-13
+
+14
 
 0.916.20
 
-Vertragsstaaten
+Pflanzenschutzübereinkommen
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Schweiz
+26. September 1996
+Senegal
+3. März
+1975 B
+Serbien
+11. Februar
+1955
+Seychellen
+31. Oktober
+1996
 Sierra Leone
 23. Juni
 1981 B
@@ -1217,6 +1237,8 @@ Tunesien
 Türkei
 29. Juli
 1988 B
+Tuvalu
+15. Dezember 2006 B
 Ukraine
 31. Mai
 2006 B
@@ -1251,11 +1273,22 @@ Insel Man
 Jersey
 1. Oktober
 1953 B
-
-14
+Vietnam
+22. Februar
+2005 B
+Zentralafrikanische Republik
+27. Oktober
+2004 B
 
 Inkrafttreten
 
+26. September 1996
+3. März
+1975
+11. Februar
+1955
+31. Oktober
+1996
 23. Juni
 1981
 24. März
@@ -1295,6 +1328,7 @@ Inkrafttreten
 1971
 29. Juli
 1988
+15. Dezember 2006
 31. Mai
 2006
 17. Mai
@@ -1316,10 +1350,16 @@ Inkrafttreten
 1953
 31. Oktober
 1953
+22. Februar
+2005
+27. Oktober
+2004
+
+15
 
 0.916.20
 
-Pflanzenschutzübereinkommen
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Vertragsstaaten
 
@@ -1328,12 +1368,8 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-Vietnam
-Zentralafrikanische Republik
 Zypern
 
-22. Februar
-27. Oktober
 11. Februar
 
 *
@@ -1341,18 +1377,14 @@ Zypern
 a
 b
 
+16
+
 Inkrafttreten
 
-2005 B
-2004 B
 1999 B
 
-22. Februar
-27. Oktober
 11. Februar
 
-2005
-2004
 1999
 
 Vorbehalte und Erklärungen.
@@ -1362,11 +1394,3 @@ oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, be
 werden.
 Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
 Der geänderte Text des Übereink. (1997) gilt nicht für Grönland und die Färöer.
-
-15
-
-0.916.20
-
-16
-
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
