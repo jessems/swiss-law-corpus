@@ -4,8 +4,8 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Convention internationale du 6 décembre 1951 pour la protection des végétaux (avec annexe)"
 lang: "fr"
-version: "2006-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20060824/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20060824-fr-pdf-a.pdf"
+version: "2007-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20070705/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20070705-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 19961
 Instrument de ratification déposé par la Suisse le 26 septembre 1996
 Entrée en vigueur pour la Suisse le 26 septembre 1996
 
-(Etat le 24 août 2006)
+(Etat le 5 juillet 2007)
 
 Préambule
 Les Parties contractantes, reconnaissant l’utilité d’une coopération internationale en
@@ -532,7 +532,7 @@ de l’organisation de la protection des végétaux) ni pour aucun de ses agents
 
 Protection des végétaux - Conv. internationale
 
-Champ d’application le 24 août 20065
+Champ d’application le 5 juillet 20075
 Etats parties
 
 Ratification
@@ -576,9 +576,9 @@ Chinea
 Macao
 Chypre
 Colombie
+Comores
 Communauté européenne
 Congo (Brazzaville)
-Corée (Nord)
 
 21 septembre
 29 juillet
@@ -616,9 +616,9 @@ Corée (Nord)
 20 octobre
 11 février
 26 janvier
+17 janvier
 6 octobre
 14 décembre
-25 août
 
 5
 
@@ -660,9 +660,9 @@ Entrée en vigueur
 2005
 1999 A
 1970
+2007 A
 2005 A
 2004 A
-2003 A
 
 21 septembre
 29 juillet
@@ -700,9 +700,9 @@ Entrée en vigueur
 20 octobre
 11 février
 26 janvier
+17 janvier
 6 octobre
 14 décembre
-25 août
 
 1956
 1999
@@ -740,11 +740,11 @@ Entrée en vigueur
 2005
 1999
 1970
+2007
 2005
 2004
-2003
 
-Une version du champ d'application mise à jour est publiée sur le site web du DFAE
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 11
@@ -760,11 +760,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Corée (Nord)
+25 août
 Corée (Sud)
 8 décembre
 Costa Rica
 23 juillet
-Côte d'Ivoire
+Côte d’Ivoire
 17 décembre
 Croatie
 14 mai
@@ -799,6 +801,8 @@ Finlande
 22 juin
 France
 20 août
+Géorgie
+8 mars
 Ghana
 22 février
 Grèce
@@ -841,14 +845,11 @@ Jamaïque
 24 novembre
 Japon
 11 août
-Jordanie
-24 avril
-Kenya
-7 mai
 12
 
 Entrée en vigueur
 
+2003 A
 1953 A
 1973
 2004 A
@@ -864,6 +865,7 @@ Entrée en vigueur
 2000 A
 1972
 
+25 août
 8 décembre
 23 juillet
 17 décembre
@@ -879,6 +881,7 @@ Entrée en vigueur
 7 décembre
 18 août
 
+2003
 1953
 1973
 2004
@@ -899,6 +902,7 @@ Entrée en vigueur
 2005 A
 1960 A
 1957
+2007 A
 1991 A
 1954 A
 1985 A
@@ -920,14 +924,13 @@ Entrée en vigueur
 1955
 1969 A
 1952
-1970 A
-1974 A
 
 17 septembre
 20 juin
 10 août
 22 juin
 20 août
+8 mars
 22 février
 9 décembre
 27 novembre
@@ -949,14 +952,13 @@ Entrée en vigueur
 3 août
 24 novembre
 11 août
-24 avril
-7 mai
 
 1972
 1977
 2005
 1960
 1957
+2007
 1991
 1954
 1985
@@ -978,8 +980,6 @@ Entrée en vigueur
 1955
 1969
 1952
-1970
-1974
 
 0.916.20
 
@@ -992,6 +992,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jordanie
+Kenya
 Kirghizistan
 Koweït
 Laos
@@ -1005,6 +1007,7 @@ Macédoine
 Madagascar
 Malaisie
 Malawi
+Maldives
 Mali
 Malte
 Maroc
@@ -1013,6 +1016,7 @@ Mauritanie
 Mexique
 Moldova
 Myanmar
+Namibie
 Népal
 Nicaragua
 Niger
@@ -1032,11 +1036,9 @@ Philippines
 Pologne
 Portugal
 Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie*
 
+24 avril
+7 mai
 11 décembre
 7 mars
 28 février
@@ -1050,6 +1052,7 @@ Roumanie*
 24 mai
 17 mai
 21 mai
+3 octobre
 31 août
 13 mai
 12 octobre
@@ -1058,6 +1061,7 @@ Roumanie*
 26 mai
 25 janvier
 26 mai
+23 février
 8 mai
 2 août
 4 juin
@@ -1077,13 +1081,11 @@ Roumanie*
 29 mai
 20 octobre
 8 juin
-27 octobre
-23 juin
-6 avril
-17 novembre
 
 Entrée en vigueur
 
+1970 A
+1974 A
 2003 A
 2006 A
 1955 A
@@ -1097,6 +1099,7 @@ Entrée en vigueur
 2006 A
 1991 A
 1974 A
+2006 A
 1987 A
 1975 A
 1972 A
@@ -1105,6 +1108,7 @@ Entrée en vigueur
 1976 A
 2001 A
 2006 A
+2007 A
 2006 A
 1956 A
 1985 A
@@ -1124,11 +1128,9 @@ Entrée en vigueur
 1996 A
 1955
 2006 A
-2004 A
-1952 A
-1994 S
-1971 A
 
+24 avril
+7 mai
 11 décembre
 7 mars
 28 février
@@ -1142,6 +1144,7 @@ Entrée en vigueur
 24 mai
 17 mai
 21 mai
+3 octobre
 31 août
 13 mai
 12 octobre
@@ -1150,6 +1153,7 @@ Entrée en vigueur
 26 mai
 25 janvier
 26 mai
+23 février
 8 mai
 2 août
 4 juin
@@ -1169,11 +1173,9 @@ Entrée en vigueur
 29 mai
 20 octobre
 8 juin
-27 octobre
-23 juin
-1er janvier
-17 novembre
 
+1970
+1974
 2003
 2006
 1955
@@ -1187,6 +1189,7 @@ Entrée en vigueur
 2006
 1991
 1974
+2006
 1987
 1975
 1972
@@ -1195,6 +1198,7 @@ Entrée en vigueur
 1976
 2001
 2006
+2007
 2006
 1956
 1985
@@ -1214,10 +1218,6 @@ Entrée en vigueur
 1996
 1955
 2006
-2004
-1952
-1993
-1971
 13
 
 0.916.20
@@ -1231,6 +1231,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie*
 Royaume-Uni
 Guernesey
 Ile de Man
@@ -1263,10 +1267,15 @@ Tonga
 Trinité-et-Tobago
 Tunisie
 Turquie
+Tuvalu
 Ukraine
 Uruguay
 Venezuela
 
+27 octobre
+23 juin
+6 avril
+17 novembre
 7 septembre
 9 mars
 1er octobre
@@ -1299,6 +1308,7 @@ Venezuela
 30 juin
 22 juillet
 29 juillet
+15 décembre
 31 mai
 15 juillet
 12 mai
@@ -1307,6 +1317,10 @@ Venezuela
 
 Entrée en vigueur
 
+2004 A
+1952 A
+1994 S
+1971 A
 1953
 1966 A
 1953
@@ -1340,9 +1354,14 @@ Entrée en vigueur
 1971 A
 1988 A
 2006 A
+2006 A
 1970
 1966 A
 
+27 octobre
+23 juin
+1er janvier
+17 novembre
 7 septembre
 8 avril
 1er octobre
@@ -1375,10 +1394,15 @@ Entrée en vigueur
 30 juin
 22 juillet
 29 juillet
+15 décembre
 31 mai
 15 juillet
 12 mai
 
+2004
+1952
+1993
+1971
 1953
 1966
 1953
@@ -1411,6 +1435,7 @@ Entrée en vigueur
 1970
 1971
 1988
+2006
 2006
 1970
 1966
@@ -1459,7 +1484,7 @@ anglais pourront être consultés à l’adresse du site Internet de l’Organis
 Unies pour l’alimentation et l’agriculture (FAO): http://www.fao.org/legal
 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas à la Région administrative spéciale de Hong Kong.
-Le texte révisé de la convention (1997) ne s’applique pas à Groënland et aux Iles Féroé.
+Le texte révisé de la convention (1997) ne s’applique pas au Groënland ni aux Iles Féroé.
 
 15
 
