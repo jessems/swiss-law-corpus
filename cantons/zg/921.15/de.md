@@ -1,135 +1,167 @@
 ---
 jurisdiction: "ZG"
 number: "921.15"
-title: "Verordnung über die Bekämpfung von Feuerbrand und Birnengitterrost"
+title: "Verordnung über die Überwachung und Bekämpfung von Schadorganismen in der Landwirtschaft"
 lang: "de"
-version: "2003-03-22"
-source: "https://www.lexfind.ch/tolv/109749/de"
+version: "2007-07-07"
+source: "https://www.lexfind.ch/tolv/109766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20584"
 format: "pdf"
 ---
 
+Kanton Zug
+
 921.15
 
-Verordnung über die Bekämpfung
-von Feuerbrand und Birnengitterrost
-vom 18. März 20031)
+Verordnung
+über die Überwachung und Bekämpfung von
+Schadorganismen in der Landwirtschaft
+Vom 26. Juni 2007 (Stand 7. Juli 2007)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf §§ 5 Abs. 1 und 2 Abs. 1 Bst. a des Einführungsgesetzes zu den
-Bundesgesetzen über die Landwirtschaft und das bäuerliche Bodenrecht2),
+gestützt auf § 5 Abs. 1 und § 2 Abs. 1 Bst. a) des Einführungsgesetzes zu
+den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht
+und das bäuerliche Bodenrecht (EG Landwirtschaft) vom 29. Juni 20001),
 beschliesst:
-§1
-Zweck
-Diese Verordnung dient der Bekämpfung der Krankheiten Feuerbrand und
-Gitterrost.
-§2
-Schadorganismus
-Der Erreger des Birnengitterrostes (Gymnosporangium fuscum DC) wird
-für den Kanton Zug zum bedeutsamen Schadorganismus erklärt.
-§3
-Verbot von Pflanzungen und des Inverkehrbringens
+§ 1
+Geltungsbereich
 1
-Das Pflanzen und Inverkehrbringen von Wirtspflanzen ist verboten.
+Die Verordnung regelt die Einzelheiten der Überwachungs- und Bekämpfungsmassnahmen für die in der Landwirtschaft bedeutsamen Schadorganismen, welche:
+a) gemäss Eidg. Pflanzenschutzverordnung als besonders gefährliche
+Schadorganismen gelten und gesamtschweizerisch einer Überwachungs-, Melde- und Bekämpfungspflicht unterliegen;
+b) regional bedeutsam sind und die Gesundheit von Mensch und Vieh
+oder gärtnerische oder landwirtschaftliche Kulturen bedrohen oder gefährden.
+§ 2
+Besonders gefährliche Schadorganismen
+1
+Als besonders gefährliche Schadorganismen gemäss § 1 Bst. a gelten die
+in Anhang 1, Teil B und Anhang 2, Teil B der Eidg. Pflanzenschutzverordnung aufgeführten Schadorganismen. Im Kanton Zug sind dies insbesondere:
+a) Feuerbrand (Erwinia amylovora);
+b) Ambrosia (Ambrosia artemisiifolia, aufrechtes Traubenkraut).
 2
-Als Wirtspflanzen gelten Zierwachholder (Juniperusarten) gemäss periodisch aktualisierter Liste im Anhang des Merkblattes «Gitterrost auf Birnbaum und Wachholder – Sanierungsmassnahmen bei starkem Befall» der
-Eidg. Forschungsanstalt Wädenswil (Anhang).
-3
-Die von der Forschungsanstalt geführte Liste ist verbindlich3).
-GS 27, 691
+Im Kanton Zug gilt zusätzlich folgender Schadorganismus als regional bedeutsam: Birnengitterrost (Gymnosporangium fuscum DC).
+1)
+
 BGS 921.1
-3)
-Die Liste kann beim Landwirtschaftsamt oder bei der Forschungsanstalt Wädenswil bestellt werden.
+
+GS 29, 239
+
+1
+
+921.15
+§ 3
+Meldepflicht
+1
+Wer auf einem Grundstück, das in seinem Eigentum steht oder das er bewirtschaftet, Schadorganismen gemäss § 2 feststellt, hat die Pflicht, diese zu
+melden und zu bekämpfen.
+§ 4
+Verbot anfälliger Wirtspflanzen
+1
+Das Pflanzen und Inverkehrbringen von anfälligen Wirtspflanzen des Birnengitterrostes ist verboten. Als anfällige Wirtspflanzen gelten Zierwacholderarten (Juniperusarten) gemäss periodisch aktualisierter Liste im Anhang
+des Merkblattes «Gitterrost auf Birnbaum und Wacholder – Sanierungsmassnahmen bei starkem Befall» der Eidg. Forschungsanstalt Agroscope
+Changins-Wädenswil.
+§ 5
+Massnahmen des Landwirtschaftsamtes
+1
+Zur Überwachung oder Bekämpfung von Schadorganismen kann das
+Landwirtschaftsamt:
+a) Informations- und Aufklärungskampagnen durchführen;
+b) die Meldepflicht auf weitere über § 2 hinausgehende Schadorganismen ausdehnen;
+c) gezielte Kontrollaktionen von Kulturen, Betrieben und Grundstücken
+anordnen;
+d) die Rodung und Vernichtung von Schadorganismen verfügen;
+e) den Anbau und die Pflanzung von Wirtspflanzen untersagen;
+f)
+die Rodung von Wirtspflanzen verfügen;
+g) Schutzobjekte definieren, in deren Umfeld besondere Massnahmen
+getroffen werden müssen.
+§ 6
+Zutrittsrecht
+1
+Den mit den Überwachungs- und Bekämpfungsmassnahmen betrauten Organen ist der Zutritt zu Kulturen, Betrieben und Grundstücken zu gewähren.
+§ 7
+Pflicht der Gemeinden und Privater
+1
+Gemeinden und Private sind zur Durchführung der vom Landwirtschaftsamt angeordneten Massnahmen verpflichtet.
+
+2
+
+921.15
+§ 8
+Vergütungen
+1
+Die Volkswirtschaftsdirektion legt in einem Reglement folgende Vergütungen fest:
+a) Entschädigungen für die Durchführung von angeordneten Überwachungs- und Bekämpfungsmassnahmen;
+b) Abfindungen an wirtschaftliche Schäden aufgrund angeordneter Bekämpfungsmassnahmen.
+2
+Vergütungen werden nur gewährt an:
+a) Bewirtschafterinnen und Bewirtschafter von Baumschulen und Gartencentern;
+b) Bewirtschafterinnen und Bewirtschafter von Landwirtschaftsbetrieben
+nach Art. 6 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 19981).
+3
+Entschädigungen von weniger als Fr. 100.– pro Einzelfall werden nicht
+ausgerichtet.
+§ 9
+Vollzug
+1
+Das Landwirtschaftsamt ist mit dem Vollzug der Verordnung beauftragt.
+2
+Soweit erforderlich, koordiniert das Landwirtschaftsamt die Massnahmen
+mit weiteren betroffenen Fachstellen und umliegenden Kantonen.
+§ 10
+Schlussbestimmungen
+1
+Die Verordnung tritt am Tage nach der Veröffentlichung im Amtsblatt in
+Kraft2).
+2
+Die Verordnung über die Bekämpfung von Feuerbrand und Birnengitterrost von 18. März 20033) wird aufgehoben.
+
 1)
 2)
-
-1
-2. A. – 1. 1. 2007 – 0
-
-921.15
-§4
-Meldepflicht
-Treten Fälle von Schadorganismen auf Zierwachholder auf, sind diese sofort der kantonalen Zentralstelle für Obstbau und Obstverwertung bei der
-Volkswirtschaftsdirektion zu melden.
-§5
-Vernichtungspflicht
-Die mit dem Schadorganismus befallenen Sträucher des Zierwachholders
-sind umgehend zu vernichten.
-§6
-Kontroll- und Rodungsaktion
-1
-Im Frühjahr 2003 wird eine flächendeckende Kontroll- und Rodungsaktion betreffend befallener Birnengitterrost- und hochanfälliger Feuerbrandwirtspflanzen durchgeführt.
-2
-Das Landwirtschaftsamt führt die Aktion mit Hilfe der Einwohnergemeinden durch. Der Regierungsrat kann dannzumal weitere Aktionen anordnen.
-§7
-Kosten und Entschädigungen
-1
-Den Einwohnergemeinden werden pro Arbeitsstunde für die Kontrolle
-und die Rodung pauschal Fr. 40.– vergütet. Der Fahrkilometer wird mit
-Fr. –.50 abgegolten. Für ausserordentlich hohen Rodungsaufwand können
-höhere Vergütungen ausgerichtet werden.
-2
-Kontrolle und Rodung sind für die Grundeigentümerinnen rsp. -eigentümer oder Pflanzenbesitzerinnen und -besitzer kostenlos.
-3
-Wirtschaftliche Schäden aufgrund der angeordneten Massnahmen werden nur entschädigt:
-a) an Bewirtschafterinnen und Bewirtschafter von Baumschulen und Gartencentern und
-b) an Betriebe nach Art. 6 der Landwirtschaftlichen Begriffsverordnung vom
-7. Dezember 19981).
-
-1)
-
-2
+3)
 
 SR 910.91
-
-921.15
-§8
-Aufhebung bisherigen Rechts
-Mit dem Inkrafttreten sind aufgehoben:
-a) Der Regierungsratsbeschluss über die Zusicherung von Beiträgen im Zusammenhang mit Feuerbrand vom 11. Juli 19951);
-b) Der Regierungsratsbeschluss über Massnahmen zur Bekämpfung des Gitterrostes vom 6. Oktober 19821).
-§9
-Inkrafttreten
-Diese Verordnung tritt am Tage nach der Veröffentlichung im Amtsblatt in
-Kraft2).
-
-1)
-2)
-
-nicht in GS
-Inkrafttreten am 22. März 2003
+Inkrafttreten am 7. Juli 2007
+GS 27, 691 (BGS 921.15)
 
 3
-2. A. – 1. 1. 2007 – 0
 
 921.15
-Anhang
 
-Liste gemäss § 3 Abs. 2
-Als anfällige Wirtspflanzen gelten Zierwachholder (Juniperusarten) gemäss periodisch aktualisierter Liste im Anhang des Merkblattes «Gitterrost
-auf Birnbaum und Wachholder – Sanierungsmassnahmen bei starkem Befall»
-der Eidg. Forschungsanstalt Wädenswil, speziell:
-– J. chinensis Keteleeri,
-– J. chinensis Robusta green,
-– J. media Gold Sovereign,
-– J. media Pfitzeriana (J. ch. pfitzeriana),
-– J. media Pfitzeriana Aurea (J. ch. pfitzeriana aurea),
-– J. media Pfitzeriana Compacta (J. media Nick’s Compact,
-J. ch. pfitzeriana compacta),
-– J. media Swissgold,
-– J. scopolorum Blue Haven,
-– J. media Mathod (J. ch. Mathod),
-– J. media Old Gold (J. ch. pfitzeriana Old Gold),
-– J. sabina Blue Danube (J. sabina Blaue Donau),
-– J. Sabina Tamariscifolia,
-– J. sabina Arcadia,
-– J. chinensis Parsonii (J. davurica Expansa),
-– J. sabina Broadmoor,
-– J. sabina Buffalo,
-– J. sabina Rockery Gem (J. ch. Rockery Gem),
-– J. sabina Tamariscifolia Select,
-– J. scopulorum Moonglow,
-– J. scopulorum Skyrocket (J. virginiana Skyrocket),
-– J. scopulorum Wichita Blue und
-– J. virginiana Gery Owl.
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.06.2007
 
 4
+
+Inkrafttreten
+07.07.2007
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 239
+
+921.15
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+26.06.2007
+
+Inkrafttreten
+07.07.2007
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 239
+
+5
