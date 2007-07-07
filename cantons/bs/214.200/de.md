@@ -1,170 +1,183 @@
 ---
 jurisdiction: "BS"
 number: "214.200"
-title: "Reglement über die Behandlung von Fundsachen"
+title: "Verordnung über die Behandlung von Fundsachen"
 lang: "de"
-version: "1985-04-25"
-source: "https://www.lexfind.ch/tolv/14799/de"
+version: "2007-07-08"
+source: "https://www.lexfind.ch/tolv/14800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3529"
 format: "pdf"
 ---
 
-Fundsachen: R
+Fundsachen: V
 
 214.200
 
-Reglement über die Behandlung von Fundsachen
-Vom 21. Oktober 1931
-In Anwendung von Art. 720–722 ZGB und von § 185 EG zum ZGB
-wird folgendes Reglement erlassen:
-I. Fundanzeigen
-§ 1. Wer eine Sache, deren Eigentümer ihm unbekannt ist, in einem
-bewohnten Hause oder in einer dem öffentlichen Gebrauch oder Verkehr dienenden Anstalt findet, ist ohne Rücksicht auf den Wert der
-Sache verpflichtet, sie dem Hausherrn, Mieter oder der mit der Aufsicht betrauten Person abzuliefern (ZGB Art. 720 Abs. 3).
+Verordnung über die Behandlung von Fundsachen
+(Fundsachenverordnung)
+Vom 2. Juli 2007
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die Art.
+720–722 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
+19071) und auf § 185 des Einführungsgesetzes zum Schweizerischen
+Zivilgesetzbuch2), beschliesst:
+
+i. allgemeine bestimmung
+Geltungsbereich
+§ 1. Dieser Erlass regelt die Entgegennahme, die Lagerung und die
+Verwertung von im öffentlichen Raum gefundenen Gegenständen
+sowie die damit zusammenhängenden Aufgaben des Bereichs Bevölkerungsdienste und Migration des Sicherheitsdepartements Basel-Stadt.
+
+ii. fundanzeigen
+Entgegennahme der Fundanzeige
+§ 2. Der Bereich Bevölkerungsdienste und Migration nimmt Anzeigen von Fundgegenständen aus dem Kanton Basel-Stadt, deren Wert
+CHF 10 übersteigt, entgegen. Ein Fund kann überdies auf jedem Polizeiposten des Kantons angezeigt werden. Die Kantonspolizei hat
+Fundanzeigen und abgegebene Fundgegenstände innert 48 Stunden
+dem Bereich Bevölkerungsdienste und Migration abzuliefern.
 2
-Die dem Finder obliegende Anzeige- und Verwahrungspflicht trifft
-in diesen Fällen den Hauseigentümer oder die Anstaltsverwaltung. Zu
-einer Versteigerung der gefundenen Sache bedarf es der Bewilligung
-des Polizei- und Militärdepartements. Vorbehalten bleiben die Bestimmungen des Bundesrechtes.
-§ 2.
-1. Wer eine Sache, deren Eigentümer ihm unbekannt ist, anderswo findet, ist berechtigt und, wenn der Wert der Sache offenbar Fr. 10.–
-übersteigt, verpflichtet, den Fund der Polizei anzuzeigen.
-2. Der Finder einer solchen Sache ist berechtigt, den Fundgegenstand
-auf Kosten des Eigentümers beim Fundbüro des Polizei- und Militärdepartements zu hinterlegen. In besonderen Fällen kann er durch
-den Vorsteher der Administrativen Dienste hierzu verpflichtet werden.
-3. Zur Entgegennahme von Fundanzeigen und von gefundenen Gegenständen sind ausser dem Fundbüro auch die Polizeiposten zuständig. Für jede Ablieferung von Fundgegenständen ist eine schriftliche Empfangsbescheinigung auszustellen. Die Polizeiposten haben
-die Fundanzeigen und die Fundgegenstände innerhalb vierundzwanzig Stunden dem Fundbüro abzuliefern.
-4. Der Fund von Gegenständen im Wert von über Fr. 10.– ist im kantonalen Polizeianzeiger zu veröffentlichen. Beträgt der Wert mehr als
-Fr. 50.–, so hat auch eine Veröffentlichung im Schweizerischen Polizeianzeiger stattzufinden. In wichtigen Fällen wird das Polizei- und
-Militärdepartement überdies den Fund in der Tagespresse bekanntgeben.
-II. Aufbewahrung von Fundgegenständen
-§ 3.
-1. Die beim Polizei- und Militärdepartement hinterlegten Fundgegenstände sind vom Fundbüro zu verwahren; erweist sich eine Verwahrung in den Räumen des Fundbüros als untunlich, so ist der Gegenstand in anderer geeigneter Weise zu verwahren. Die Fundgegenstände werden mit genauer Beschreibung im Fundregister eingetra-
+Anzeigen über gefundene Tiere sind, unter Vorbehalt von Art. 720
+Abs. 3 ZGB, dem Tierfundbüro des Vereins Tierschutz beider Basel
+einzureichen.
 
-1
-1. 5. 1998
-
-49
-
-214.200
-
-Sachenrecht
-
-gen und mit der Registernummer versehen. Im Register sind ferner
-Name und Adresse des Finders, Zeit und Ort des Fundes, Schätzung
-des Gegenstandes, Auslagen des Finders, beanspruchter Finderlohn
-und im Falle einer Versteigerung der Ganterlös zu vermerken.
-2. Gegenstände, die dem raschen Verderben ausgesetzt sind oder einen
-kostspieligen Unterhalt erfordern, sind vom Fundbüro nach Einholung einer Genehmigung des Departementsvorstehers und nach
-vorgängiger Veröffentlichung des Fundes gemäss § 2 Ziff. 4 dieses
-Reglementes nach den Vorschriften des § 5 zur öffentlichen Versteigerung zu bringen.
-III. Verfügung über die Fundgegenstände
-§ 4.
-1. Wer auf eine gefundene Sache, die beim Polizei- und Militärdepartement hinterlegt worden ist, Anspruch erhebt, hat sich gegenüber
-dem Fundbüro durch eine genaue Beschreibung der Sache und der
-Umstände des Verlustes auszuweisen.
-2. Erscheint dieser Nachweis als erbracht, so wird der Fundgegenstand
-dem Ansprecher nach Ersetzung der Auslagen des Finders, nach
-Entrichtung des Finderlohnes und nach Bezahlung der Gebühr
-gegen schriftliche Empfangsbescheinigung ausgehändigt.
-3. Erachtet der Leiter der Administrativen Dienste den Nachweis als
-nicht erbracht, so gibt er hievon dem Ansprecher Kenntnis und verweist ihn auf gerichtliche Klage.
-§ 5.
-1. Ein Fundgegenstand, dessen Wert nicht höher als Fr. 10.– ist und für
-den sich innert eines Vierteljahres kein Ansprecher gemeldet hat,
-kann nach Ablauf dieser Frist dem Finder zurückgegeben werden.
-Sofern sich für einen Fundgegenstand von offensichtlich höherem
-Wert als Fr. 10.– innerhalb Jahresfrist kein Ansprecher gemeldet hat,
-kann er dem Finder zurückgegeben werden. Der Finder ist zu verpflichten, den Fundgegenstand oder den Gegenwert in bar dem Eigentümer weitere vier Jahre zur Verfügung zu halten. Will er diese
-Verpflichtung nicht eingehen, so kann er verlangen, dass der Fundgegenstand so lange im Fundbüro aufbewahrt wird. Stellt der Finder
-dieses Begehren nicht, so ist der Fundgegenstand mit Genehmigung
-des Departementsvorstehers dem Gantbeamten zur Versteigerung
-zu übergeben.1)
-2. Erweist sich die Versteigerung eines einzelnen Fundgegenstandes als
-untunlich, so können verschiedene Fundgegenstände gesamthaft
-versteigert werden. In diesem Falle ist über die verschiedenen Sachen ein genaues Verzeichnis anzulegen, und es ist der Erlös für den
-einzelnen Gegenstand durch das Fundbüro anhand des Gantprotokolls schätzungsweise festzustellen.
-3. Die Kosten der Gant werden aus den Gebühren bestritten.
+iii. aufbewahrung von fundgegenständen
+Hinterlegung des Fundgegenstandes
+§ 3. Fundgegenstände mit einem Schätzwert von unter CHF 100 können in der Regel nicht hinterlegt werden, es sei denn, es liege ein öffentliches Interesse am Fundstück (Ausweise, Schlüssel, gefährliche Gegenstände usw.) vor.
+2
+Über die beim Bereich Bevölkerungsdienste und Migration hinterlegten Fundgegenstände wird ein Register geführt.
+3
+Der Finderin oder dem Finder ist für die abgelieferten Fundgegenstände auf Verlangen eine schriftliche Empfangsbestätigung auszuhändigen.
 
 1)
-
-2
-
-§ 5 Ziff. 1 in der Fassung vom 28. 6. 1956.
-
-Fundsachen: R
-
-214.200
-
-4. Der Ganterlös ist im Fundregister einzutragen und nach Abzug der
-Auslagen des Finders der Zivilgerichtsschreiberei, unter genauer Bezeichnung der versteigerten Gegenstände, zur Verwahrung zu übergeben.
-§ 6.
-1. Meldet sich ein Ansprecher binnen fünf Jahren nach dem Fund und
-ist der Nachweis für seinen Anspruch erbracht, so wird ihm der
-Ganterlös abzüglich der dem Finder zustehenden Beträge (§ 4
-Ziff. 2) und der Gebühren durch schriftliche Anweisung an die Zivilgerichtsschreiberei zur Verfügung gestellt.
-2. Meldet sich kein Ansprecher, so wird der Finder benachrichtigt, und
-es wird ihm der Ganterlös durch schriftliche Anweisung an die Zivilgerichtsschreiberei zur Verfügung gestellt.
-3. Ist der Finder nicht mehr erreichbar oder bezieht er den Ganterlös
-nicht, so wird dieser nach Ablauf der Verjährungsfrist der Finanzverwaltung überwiesen.
-4. Ist der Fundgegenstand nicht versteigert worden (§ 5 Ziff. 1), so wird
-damit entsprechend verfahren. Doch sollen alle Fundgegenstände
-nach Ablauf von fünf Jahren versteigert werden, wenn der Finder sie
-nicht beansprucht.
-IV. Finderlohn und Gebühren
-§ 7.
-1. Der Finder hat Anspruch auf einen Finderlohn und ist zur Erklärung
-darüber zu veranlassen, ob er diesen Anspruch geltend mache. Der
-Beamte des Fundbüros hat ihn dabei auf Verlangen zu beraten. Der
-Finderlohn beträgt 10% des Wertes der Sache. In Härtefällen kann
-der Finderlohn bis auf 5% ermässigt werden.2)
-2. Kein Anspruch auf Finderlohn steht Polizeibeamten zu, welche
-einen Fund im Dienst gemacht haben.
-3. Der Eigentümer, dem eine gefundene Sache zurückgegeben wird,
-hat dem Polizei- und Militärdepartement gegen schriftliche Empfangsbestätigung die folgende Gebühr zu entrichten:
-bei einem Wert der Sache
-bis
-Fr. 100.–
-Fr. 3.–
-über Fr. 100.– bis Fr. 600.–
-Fr. 6.–
-über
-Fr. 600.–
-1% des Wertes.
-Wurde der Fundgegenstand ausserhalb der Räume des Fundbüros
-verwahrt, so sind dem Polizei- und Militärdepartement die hiefür erwachsenen Kosten zu vergüten.3)
-
 2)
 
-§ 7 Ziff. 1 in der Fassung des Beschlusses des Polizei- und Militärdepartementes
-vom 16. 4. 1985 (wirksam seit 25. 4. 1985).
-3)
-§ 7 Ziff. 3 in der Fassung des Beschlusses des Polizei- und Militärdepartementes
-vom 23. 7. 1983 (wirksam seit 1. 8. 1983).
+SR 210.
+SG 211.100.
 
-3
-1. 5. 1998
-
-49
+1
+1. 10. 2007 77
 
 214.200
 
 Sachenrecht
 
-V. Verlustanzeigen
-§ 8.
-1. Verlustanzeigen sollen in der Stadt beim Fundbüro, in den Landgemeinden bei den Polizeiposten angebracht werden; Verlustanzeigen,
-die ein Polizeiposten in der Stadt entgegennimmt, sind dem Fundbüro zuzustellen.
-2. In dem vom Fundbüro zu führenden Verlustregister werden die genaue Beschreibung des verlorenen Gegenstandes, Ort und Zeit des
-Verlustes sowie Name und Adresse des Verlierers eingetragen.
-3. Hat der verlorene Gegenstand einen Wert von mehr als Fr. 50.–, so
-hat das Fundbüro den Verlust auf Verlangen des Verlierers im kantonalen Polizeianzeiger und in der Tagespresse bekanntzugeben. Allfällige Kosten der Publikation in der Tagespresse fallen zu Lasten des
-Verlierers.
-VI. Kontrolle
-Die Fund- und Verlustregister sowie die Fundgegenstände sind
-durch den Leiter der Administrativen Dienste jährlich mindestens einmal zu revidieren.
-VII. Einführungsbestimmungen
-Dieses Reglement tritt an Stelle des Reglementes über die Behandlung von Fundsachen vom 1. April 1916. Es ist im Kantonsblatt zu veröffentlichen.
-Polizei- und Militärdepartement
+Herrenlose Fahrräder, Motorfahrräder und Motorräder
+§ 4. Herrenlose Fahrräder, Motorfahrräder und Motorräder werden
+durch die Kantonspolizei entgegen genommen und aufbewahrt.
+Kontrollschilder
+§ 5. Aufgefundene Kontrollschilder müssen bei der Motorfahrzeugkontrolle der Kantonspolizei abgegeben werden.
+Haus- und Anstaltsfunde
+§ 6. Haus- und Anstaltsfunde werden weder vom Bereich Bevölkerungsdienste und Migration noch von der Kantonspolizei entgegengenommen.
+2
+Ausgenommen sind in Fahrzeugen und Liegenschaften der Basler
+Verkehrsbetriebe (BVB) aufgefundene Gegenstände. Diese werden
+von den BVB dem Fundbüro übergeben und durch dieses aufbewahrt.
+Aufbewahrungsfristen
+§ 7. Der Bereich Bevölkerungsdienste und Migration bewahrt die
+entgegengenommenen Fundsachen während eines Jahres auf. Ausgenommen sind Fundgegenstände, welche dem raschen Verderben ausgesetzt sind oder die einen kostspieligen Unterhalt erfordern. Deren
+Verwertung richtet sich nach § 10 oder § 11.
+2
+Ist die Eigentümerin oder der Eigentümer einer Fundsache dem Bereich Bevölkerungsdienste und Migration bekannt, gibt der Bereich
+Bevölkerungsdienste und Migration dieser oder diesem vom Fund
+schriftlich Kenntnis. Die Frist zur Abholung der Fundsache beträgt drei
+Monate. Bei Nichtabholung der Fundsache wird die Verwertung im
+Sinne von § 9 angeordnet.
+3
+Herrenlose Fahrräder, Motorfahrräder und Motorräder, welche
+durch die Kantonspolizei entgegengenommen und aufbewahrt werden, werden nach Ablauf einer dreimonatigen Aufbewahrungsfrist gemäss § 9 und § 12 verwertet, sofern sich die Eigentümerin oder der
+Eigentümer nicht innert obgenannter Frist meldet.
+
+2
+
+Fundsachen: V
+
+214.200
+
+iv. herausgabe von fundgegenständen
+Herausgabe
+§ 8. Der Bereich Bevölkerungsdienste und Migration gibt zur Aufbewahrung entgegengenommene Fundsachen heraus, wenn der Anspruch an der Sache glaubhaft gemacht wurde, insbesondere wenn die
+Beschreibung auf die Fundsache zutrifft sowie die näheren Umstände
+des Verlustes den Kenntnissen des Bereichs Bevölkerungsdienste und
+Migration entsprechen. Die Aushändigung erfolgt nach Entrichtung
+des Finderlohnes gegen Quittung und Ersatz der Auslagen und nach
+Bezahlung der Gebühr gemäss § 15.
+2
+Erscheint dieser Nachweis als nicht erbracht oder ist die Höhe des
+Finderlohnes strittig, wird die ansprechende Person auf den Gerichtsweg verwiesen.
+3
+Wird innert eines Jahres kein Anspruch auf den Fundgegenstand erhoben, ist dieser entweder der Finderin oder dem Finder herauszugeben oder zu verwerten. Wird der Gegenstand herausgegeben, so ist die
+Finderin oder der Finder verpflichtet, der Eigentümerin oder dem
+Eigentümer den Fundgegenstand weitere vier Jahre zur Verfügung zu
+halten. Analoges gilt im Falle der Verwertung oder des Freihandverkaufs für den Erlös.
+
+v. verwertung von fundgegenständen
+Auskündung und Verwertung
+§ 9. Die Verwertung von Fundgegenständen erfolgt nach vorheriger
+öffentlicher Auskündung durch öffentliche Versteigerung. Der Steigerungserlös tritt an Stelle der Fundsache.
+2
+Die Bewilligung zur Versteigerung erteilt die Leiterin oder der Leiter
+des Bereichs Bevölkerungsdienste und Migration des Sicherheitsdepartements Basel-Stadt.
+Verderbliche Waren und kostspieliger Unterhalt
+§ 10. Fundgegenstände, welche dem raschen Verderben ausgesetzt
+sind oder die einen kostspieligen Unterhalt erfordern, dürfen mit Genehmigung der Leiterin oder des Leiters des Bereichs Bevölkerungsdienste und Migration nach vorgängiger öffentlicher Auskündung
+sofort öffentlich versteigert werden. Der Erlös tritt an Stelle der Fundsache.
+Freihandverkauf
+§ 11. Erfordert es die Dringlichkeit, droht ein Wertverlust der Fundsache, ist der Unterhalt der Fundsache mit hohen Kosten verbunden
+oder sind die Kosten einer Versteigerung im Verhältnis zum Wert der
+Fundsache übermässig hoch, kann mit Zustimmung der Leiterin oder
+des Leiters des Bereichs Bevölkerungsdienste und Migration der direkte Verkauf an eine Drittperson gestattet werden.
+
+3
+1. 10. 2007 77
+
+214.200
+
+Sachenrecht
+
+Herrenlose Fahrräder, Motorfahrräder und Motorräder
+§ 12. Die Bewilligung zur Versteigerung von herrenlosen Fahrrädern,
+Motorfahrrädern und Motorrädern erteilt die Staatsanwaltschaft
+Basel-Stadt.
+Kosten
+§ 13. Die Kosten der Versteigerung oder des Freihandverkaufs werden aus den Gebühren bestritten.
+
+vi. finderlohn und gebühren
+Finderlohn
+§ 14. Die Finderin bzw. der Finder hat Anspruch auf einen Finderlohn. Bei Verzicht auf die Ausrichtung eines Finderlohnes ist gegenüber dem Fundbüro eine Verzichtserklärung zu unterzeichnen.
+2
+Der Finderlohn beträgt zehn Prozent des Wertes der Sache. In Härtefällen kann der Finderlohn bis auf fünf Prozent ermässigt werden.
+Gebühren und Kostenersatz
+§ 15. Für eine gefundene Sache, die der Eigentümerin oder dem
+Eigentümer zurückgegeben wird, hat letztere oder letzterer dem Bereich Bevölkerungsdienste und Migration folgende Gebühr zu entrichten:
+Bei einem Wert der Sache:
+bis CHF 100
+zwischen CHF 5 und CHF 25
+zwischen CHF 100 und 500 zwischen CHF 25 und CHF 100
+ab CHF 500
+zwischen CHF 100 bis maximal CHF 500.
+2
+Bei einer externen Lagerung des Fundgegenstandes sind eventuell
+anfallende Lagerkosten dem Bereich Bevölkerungsdienste und Migration durch die Eigentümerin oder den Eigentümer zu ersetzen. Anfallende Kosten, welche sich bei besonderen Abklärungen und Nachfragen bei externen Institutionen ergeben, werden zusätzlich nach
+Aufwand erhoben.
+
+vii. übergangs- und schlussbestimmungen
+Übergangsbestimmung
+§ 16. Mit Wirksamkeit dieser Verordnung werden auf sämtliche
+Fundgegenstände die Bestimmungen des neuen Rechts angewendet.
 
 4
+
+Fundsachen: V
+
+214.200
+
+Aufgehobene Erlasse
+§ 17. Das Reglement über die Behandlung von Fundsachen vom
+21. Oktober 1931 wird mit der Wirksamkeit der vorliegenden Verordnung aufgehoben.
+Wirksamkeit
+§ 18. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3)
+
+3)
+
+Wirksam seit 8. 7. 2007.
+
+5
+1. 10. 2007 77
