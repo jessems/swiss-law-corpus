@@ -4,8 +4,8 @@ sr: "0.814.324"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/465"
 title: "Protocollo del 14 giugno 1994 alla Convenzione del 1979 sull'inquinamento atmosferico transfrontaliero a lunga distanza, relativo all'ulteriore riduzione delle emissioni di zolfo (con allegati)"
 lang: "it"
-version: "1998-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/19980805/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-19980805-it-pdf-a.pdf"
+version: "2007-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/20070709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-20070709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 22 settembre 19972
 Ratificato dalla Svizzera con strumento depositato il 23 gennaio 1998
 Entrato in vigore per la Svizzera il 5 agosto 1998
 
-(Stato 16 settembre 2003)
+(Stato 9 luglio 2007)
 
 Le Parti alla presente Convenzione,
 decise ad attuare la Convenzione sull’inquinamento atmosferico transfrontaliero a
@@ -78,8 +78,7 @@ considerando i dati scientifici e tecnici esistenti sulle emissioni, sui process
 misure per ridurli,
 sapendo che, alla pari delle emissioni di zolfo, anche le emissioni di ossidi di azoto e
 di ammoniaca provocano l’acidificazione dello spazio vitale,
-facendo notare che in virtù della Convenzione quadro delle Nazioni Unite sui
-mutamenti climatici, adottata a Nuova York il 9 maggio 19924, è stato preso un
+facendo notare che in virtù della Convenzione quadro delle Nazioni Unite sui mutamenti climatici, adottata a Nuova York il 9 maggio 19924, è stato preso un
 accordo per elaborare politiche nazionali e stabilire misure analoghe per lottare
 contro i mutamenti climatici, le quali dovrebbero, in linea di principio, permettere di
 ridurre le emissioni di zolfo,
@@ -89,13 +88,13 @@ riconoscendo la necessità di approfondire la cooperazione scientifica e tecnica
 perfezionare l’approccio fondato sui carichi critici e sui livelli critici e di compiere
 sforzi per analizzare diversi inquinanti atmosferici e i loro svariati effetti sull’ambiente, i materiali e la salute,
 sottolineando il progredire delle conoscenze scientifiche e tecniche della cui evoluzione occorrerà tener conto nel momento in cui verrà esaminata la pertinenza degli
-obblighi contratti in virtù del presente Protocollo e verranno decise le ulteriori misure da adottare,
+obblighi contratti in virtù del presente Protocollo e verranno decise le ulteriori
+misure da adottare,
 prendendo atto del Protocollo relativo alla riduzione delle emissioni di zolfo o dei
 loro flussi transfrontalieri di almeno il 30 per cento, approvato a Helsinki l’8 luglio
 19855, e delle misure, già applicate in numerosi Paesi, le quali hanno ridotto le
 emissioni di zolfo,
 hanno convenuto quanto segue:
-
 Art. 1
 
 Definizioni
@@ -130,8 +129,7 @@ costituito in applicazione del paragrafo 1 dell’articolo 10 della Convenzione;
 
 4.
 
-per «Commissione» si intende la Commissione economica delle Nazioni
-Unite per l’Europa;
+per «Commissione» si intende la Commissione economica delle Nazioni Unite per l’Europa;
 
 5.
 
@@ -145,8 +143,7 @@ per «zona geografica delle attività dell’EMEP» si intende la zona giusta il
 paragrafo 4 dell’articolo 1 del Protocollo alla Convenzione del 1979
 sull’inquinamento atmosferico transfrontaliero a lunga distanza relativo al
 finanziamento a lungo termine del Programma concertato di sorveglianza
-continua e di valutazione del trasporto a lunga distanza degli inquinanti
-atmosferici in Europa (EMEP), adottato a Ginevra il 28 settembre 19846;
+continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa (EMEP), adottato a Ginevra il 28 settembre 19846;
 
 7.
 
@@ -200,17 +197,14 @@ modifica comporta per l’ambiente;
 di combustione esistente il cui apporto termico è, quando funziona a pieno
 regime, di almeno 50 MWth;
 17. per «gasolio» si intende ogni prodotto petrolifero derivante dall’HS 2710
-oppure ogni prodotto petrolifero che, in ragione dei suoi limiti di distillazione, rientra nelle categorie dei distillati medi destinati ad essere utilizzati
-come combustibile e di cui è distillabile a 350° C almeno l’85 per cento del
-volume, comprese le perdite di distillazione.
+oppure ogni prodotto petrolifero che, in ragione dei suoi limiti di distillazione, rientra nelle categorie dei distillati medi destinati ad essere utilizzati come combustibile e di cui è distillabile a 350° C almeno l’85 per cento del volume, comprese le perdite di distillazione.
 18. per «valore limite d’emissione» si intende la concentrazione ammissibile di
 composti dello zolfo espressa in anidride solforosa nei gas residuali provenienti da una fonte fissa di combustione, espressa in massa per volume di
-questi gas, gli stessi espressi in mg SO2/Nm3, nell’ipotesi di un tenore di
-ossigeno (in volume) nel gas residuale del 3 per cento per i combustibili
-liquidi e gassosi e del 6 per cento per i combustibili solidi;
-19. per «limite d’emissione» si intende la quantità totale ammissibile, espressa in
-chilotonnellate annue, di composti dello zolfo espressi in anidride solforosa
-e provenienti da una fonte di combustione o da un insieme di fonti di combustione ubicate nello stesso luogo oppure in una zona geografica definita;
+questi gas, gli stessi espressi in mg SO2/Nm3, nell’ipotesi di un tenore di ossigeno (in volume) nel gas residuale del 3 per cento per i combustibili liquidi
+e gassosi e del 6 per cento per i combustibili solidi;
+19. per «limite d’emissione» si intende la quantità totale ammissibile, espressa
+in chilotonnellate annue, di composti dello zolfo espressi in anidride solforosa e provenienti da una fonte di combustione o da un insieme di fonti di
+combustione ubicate nello stesso luogo oppure in una zona geografica definita;
 20. per «tassi di desolforazione» si intendono i rapporti tra la quantità di zolfo
 trattenuta alla fonte di combustione durante un dato periodo e la quantità di
 zolfo presente nel combustibile introdotto negli impianti di combustione e
@@ -224,8 +218,10 @@ Art. 2
 Obblighi fondamentali
 
 1. Le Parti contraenti controllano e riducono le emissioni di zolfo al fine di proteggere la salute e l’ambiente da ogni effetto nocivo, in particolare dall’acidificazione, e
-di vigilare, in ogni modo possibile, senza che ne conseguano costi eccessivi, affinché i depositi dei composti ossidati dello zolfo non superino a lungo termine i carichi critici relativi allo zolfo espressi, nell’allegato I, in depositi critici, tenuto conto
-delle conoscenze scientifiche attuali.
+di vigilare, in ogni modo possibile, senza che ne conseguano costi eccessivi, affinché
+i depositi dei composti ossidati dello zolfo non superino a lungo termine i carichi
+critici relativi allo zolfo espressi, nell’allegato I, in depositi critici, tenuto conto delle
+conoscenze scientifiche attuali.
 
 4
 
@@ -245,15 +241,14 @@ b)
 che si è impegnata giusta il paragrafo 2 del presente articolo a raggiungere
 un tetto nazionale di emissioni che non superi il livello delle sue emissioni
 nel 1990 o, se detto tetto è inferiore, il livello al quale è vincolata in virtù del
-Protocollo di Helsinki del 1985 relativo alla riduzione delle emissioni di
-zolfo o dei loro flussi transfrontalieri di almeno il 30 per cento, come stabilito nell’allegato II;
+Protocollo di Helsinki del 1985 relativo alla riduzione delle emissioni di zolfo o dei loro flussi transfrontalieri di almeno il 30 per cento, come stabilito
+nell’allegato II;
 
 c)
 
 le cui emissioni annuali di zolfo, che concorrono all’acidificazione di zone
-poste sotto la giurisdizione di un’altra o di diverse altre Parti contraenti,
-provengono unicamente dall’interno di zone poste sotto la sua giurisdizione
-e nominate nell’allegato III come Zone di gestione degli ossidi di zolfo
+poste sotto la giurisdizione di un’altra o di diverse altre Parti contraenti, provengono unicamente dall’interno di zone poste sotto la sua giurisdizione e
+nominate nell’allegato III come Zone di gestione degli ossidi di zolfo
 (ZGOS) e che ha presentato una documentazione al riguardo;
 
 d)
@@ -281,8 +276,7 @@ basso tenore di zolfo o privi di zolfo;
 
 –
 
-misure che permettano di utilizzare, nella lotta contro le emissioni, le
-migliori tecnologie disponibili senza costi eccessivi;
+misure che permettano di utilizzare, nella lotta contro le emissioni, le migliori tecnologie disponibili senza costi eccessivi;
 
 ispirandosi ai principi enunciati nell’allegato IV.
 5. Ogni Parte contraente, ad eccezione di quelle vincolate dall’Accordo sulla qualità
@@ -295,29 +289,23 @@ d’emissione restrittivi almeno quanto quelli specificati nell’allegato V;
 b)
 
 applicare, entro il 1° luglio 2004, possibilmente senza che ciò comporti costi
-eccessivi, valori limite d’emissione restrittivi almeno quanto quelli specificati nell’allegato V, alle grandi fonti fisse di combustione esistenti con una
-potenza superiore a 500 MWth, tenendo conto della durata utile rimanente di
-un impianto, calcolata a decorrere dalla data di entrata in vigore del presente
-Protocollo, oppure applicare limiti d’emissione equivalenti o altre disposi5
+eccessivi, valori limite d’emissione restrittivi almeno quanto quelli specificati nell’allegato V, alle grandi fonti fisse di combustione esistenti con una potenza superiore a 500 MWth, tenendo conto della durata utile rimanente di un
+impianto, calcolata a decorrere dalla data di entrata in vigore del presente
+5
 
 0.814.324
 
 Protezione dell’equilibrio ecologico
 
-zioni adeguate, a condizione che permettano di raggiungere i tetti per le
-emissioni di zolfo specificati nell’allegato II, per avvicinarsi, in seguito, ai
-carichi critici indicati nell’allegato I; e applicare entro il 1° luglio 2004 i
-valori limite d’emissione o i limiti d’emissione alle grandi fonti fisse di
-combustione esistenti con una potenza fra 50 e 500 MWth, ispirandosi
-all’allegato V;
+Protocollo, oppure applicare limiti d’emissione equivalenti o altre disposizioni adeguate, a condizione che permettano di raggiungere i tetti per le emissioni di zolfo specificati nell’allegato II, per avvicinarsi, in seguito, ai carichi critici indicati nell’allegato I; e applicare entro il 1° luglio 2004 i valori
+limite d’emissione o i limiti d’emissione alle grandi fonti fisse di combustione esistenti con una potenza fra 50 e 500 MWth, ispirandosi all’allegato V;
 c)
 
 applicare, entro due anni dalla data d’entrata in vigore del presente Protocollo, norme nazionali relative al tenore di zolfo del gasolio restrittive
 almeno quanto quelle specificate nell’allegato V. Nel caso in cui
 l’approvvigionamento di gasolio non possa essere garantito, uno Stato ha la
 possibilità di prolungare fino a 10 anni il termine previsto nel presente paragrafo. In tal caso, deve precisare la sua intenzione di prolungare il termine
-mediante una dichiarazione che dovrà essere depositata contemporaneamente allo strumento di ratifica, d’accettazione, d’approvazione o
-d’adesione.
+mediante una dichiarazione che dovrà essere depositata contemporaneamente allo strumento di ratifica, d’accettazione, d’approvazione o d’adesione.
 
 6. Le Parti contraenti possono, inoltre, utilizzare strumenti economici per incoraggiare l’adozione di metodi di riduzione delle emissioni di zolfo il cui rapporto costoefficacia sia migliore.
 7. Le Parti contraenti possono decidere, nel quadro di una sessione dell’Organo
@@ -326,7 +314,8 @@ definirà e adotterà, se due o più Parti contraenti possono assolvere congiunt
 gli obblighi menzionati nell’allegato II. Dette regole e condizioni devono garantire
 l’esecuzione degli obblighi elencati nel paragrafo 2 del presente articolo e promuovere inoltre la realizzazione degli obiettivi di politica ambientale enunciati nel paragrafo 1.
 8. Le Parti contraenti, con riserva dei risultati del primo esame previsto
-dall’articolo 8 e entro un anno dalla conclusione di detto esame, intavolano negoziati in merito ai nuovi obblighi da assumere per ridurre le emissioni.
+dall’articolo 8 e entro un anno dalla conclusione di detto esame, intavolano negoziati
+in merito ai nuovi obblighi da assumere per ridurre le emissioni.
 Art. 3
 
 Scambio di tecnologia
@@ -352,14 +341,15 @@ d)
 la concessione di assistenza tecnica.
 
 2. Per promuovere le attività specificate nel paragrafo 1 del presente articolo, le
-Parti contraenti creano le condizioni favorevoli facilitando i contatti e la cooperazione fra le organizzazioni e le persone competenti che, tanto nel settore privato
+Parti contraenti creano le condizioni favorevoli facilitando i contatti e la cooperazione fra le organizzazioni e le persone competenti che, tanto nel settore privato quanto
+
 6
 
 Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
 
 0.814.324
 
-quanto in quello pubblico, sono in grado di fornire tecnologia, servizi di ricerca e
+in quello pubblico, sono in grado di fornire tecnologia, servizi di ricerca e
 d’ingegneria, materiale o mezzi finanziari.
 3. Entro sei mesi dall’entrata in vigore del presente Protocollo, le Parti contraenti
 iniziano a studiare le procedure adeguate per creare le condizioni più idonee allo
@@ -406,8 +396,8 @@ programmi e delle misure giusta il paragrafo 1 dell’articolo 4;
 
 b)
 
-ai livelli delle emissioni nazionali annuali di zolfo, conformemente alle
-direttive adottate dall’Organo esecutivo, fornendo i dati relativi alle emissioni per ogni categoria di fonte pertinente; e
+ai livelli delle emissioni nazionali annuali di zolfo, conformemente alle direttive adottate dall’Organo esecutivo, fornendo i dati relativi alle emissioni
+per ogni categoria di fonte pertinente; e
 
 c)
 
@@ -421,13 +411,13 @@ elemento supplementare relativo alla forma e/o al contenuto delle informazioni d
 comunicare.
 2. Ogni Parte contraente situata nella zona geografica d’attività dell’EMEP comunica a quest’ultimo, attraverso il Segretario esecutivo della Commissione che funge da
 intermediario, a intervalli stabiliti dall’Organo direttivo dell’EMEP e approvati dalle
-Parti contraenti in occasione di una sessione dell’Organo esecutivo, informazioni
 7
 
 0.814.324
 
 Protezione dell’equilibrio ecologico
 
+Parti contraenti in occasione di una sessione dell’Organo esecutivo, informazioni
 relative ai livelli delle emissione di zolfo, sulla base della risoluzione temporale e
 spaziale specificata dall’Organo direttivo dell’EMEP.
 3. A suo tempo, prima di ogni sessione annuale dell’Organo esecutivo, l’EMEP
@@ -462,19 +452,17 @@ Le Parti contraenti incoraggiano la ricerca-sviluppo, la sorveglianza e la coope
 a)
 
 armonizzazione internazionale dei metodi di rilevamento dei carichi critici e
-dei livelli critici ed elaborazione delle procedure per raggiungere detto
-obiettivo;
+dei livelli critici ed elaborazione delle procedure per raggiungere detto obiettivo;
 
 b)
 
-miglioramento delle tecniche, dei sistemi di sorveglianza e della modellizzazione dei trasporti, delle concentrazione e dei depositi di composti dello
-zolfo;
+miglioramento delle tecniche, dei sistemi di sorveglianza e della modellizzazione dei trasporti, delle concentrazione e dei depositi di composti dello zolfo;
 
 c)
 
-elaborazione di strategie per ridurre ulteriormente le emissioni di zolfo
-basandosi sui carichi critici e sui livelli critici come pure sui progressi tecnici, e miglioramento dei modelli di valutazione integrata per calcolare la
-distribuzione ottimizzata a livello internazionale delle riduzioni delle emissioni, tenendo conto di una ripartizione equa dei costi delle misure di riduzione:
+elaborazione di strategie per ridurre ulteriormente le emissioni di zolfo basandosi sui carichi critici e sui livelli critici come pure sui progressi tecnici,
+e miglioramento dei modelli di valutazione integrata per calcolare la distribuzione ottimizzata a livello internazionale delle riduzioni delle emissioni,
+tenendo conto di una ripartizione equa dei costi delle misure di riduzione:
 
 d)
 
@@ -485,8 +473,7 @@ volatili e l’ozono troposferico;
 e)
 
 tecnologie di riduzione delle emissioni e tecnologie e tecniche adeguate per
-permettere una maggiore efficacia energetica, i risparmi energetici e lo
-sfruttamento delle energie rinnovabili;
+permettere una maggiore efficacia energetica, i risparmi energetici e lo sfruttamento delle energie rinnovabili;
 
 Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
 
@@ -507,7 +494,8 @@ sessione dell’Organo esecutivo e può sottomettere loro ogni raccomandazione
 ritenuta opportuna.
 2. Dopo l’esame del rapporto e, eventualmente, delle raccomandazioni del Comitato
 d’applicazione, le Parti contraenti possono, tenendo conto delle circostanze particolari e conformemente alla pratica stabilita dalla Convenzione, prendere una decisione e chiedere che vengano adottate misure per garantire il pieno rispetto del presente
-Protocollo e, in particolare, per aiutare le Parti contraenti a rispettarne le disposizioni e per promuoverne gli obiettivi.
+Protocollo e, in particolare, per aiutare le Parti contraenti a rispettarne le disposizioni
+e per promuoverne gli obiettivi.
 3. In occasione della prima sessione dell’Organo esecutivo, dopo l’entrata in vigore
 del presente Protocollo, le Parti contraenti adottano una decisione che definisca la
 struttura e le funzioni del Comitato d’applicazione come pure le procedure che detto
@@ -534,9 +522,8 @@ b)
 
 per gli esami va tenuto conto delle informazioni scientifiche più aggiornate
 disponibili relative all’acidificazione, in particolare di quelle relative al
-calcolo dei carichi critici, dei progressi tecnologici, dell’evoluzione della
-situazione economica e della misura in cui gli obblighi relativi al livello
-delle emissioni vengono rispettati;
+calcolo dei carichi critici, dei progressi tecnologici, dell’evoluzione della situazione economica e della misura in cui gli obblighi relativi al livello delle
+emissioni vengono rispettati;
 
 9
 
@@ -597,7 +584,6 @@ da adottare giusta il paragrafo 2, se, alla scadenza di un termine di dodici mes
 decorrere dalla data alla quale una Parte ha notificato alla Controparte l’esistenza di
 una controversia, le Parti coinvolte non hanno trovato un accordo per comporre la
 loro controversia utilizzando gli strumenti previsti dal paragrafo 1, la controversia
-
 10
 
 Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
@@ -615,8 +601,8 @@ Art. 10
 
 Allegati
 
-Gli allegati del presente Protocollo sono parte integrante del Protocollo. Gli allegati
-I e IV hanno carattere di raccomandazione.
+Gli allegati del presente Protocollo sono parte integrante del Protocollo. Gli allegati I
+e IV hanno carattere di raccomandazione.
 Art. 11
 
 Emendamenti e adeguamenti
@@ -626,18 +612,19 @@ Ogni Parte alla Convenzione è abilitata a proporre adeguamenti all’allegato I
 presente Protocollo in vista di aggiungervi il proprio nome, come pure i livelli di
 emissione, i tetti stabiliti per gli elementi di zolfo e la percentuale di riduzione delle
 emissioni.
-2. Il testo degli emendamenti e degli adeguamenti proposti è sottoposto per scritto
-al Segretario esecutivo della Commissione, il quale lo comunica a tutte le Parti
+2. Il testo degli emendamenti e degli adeguamenti proposti è sottoposto per scritto al
+Segretario esecutivo della Commissione, il quale lo comunica a tutte le Parti
 contraenti. Le Parti contraenti esaminano le proposte di emendamento e di adeguamento in occasione della successiva sessione dell’Organo esecutivo, a condizione
 che tali proposte siano state comunicate alle Parti contraenti dal Segretario esecutivo
 con un anticipo di almeno novanta giorni.
-3. Gli emendamenti al presente Protocollo e agli allegati II, III e V sono adottati
-con il consenso delle Parti contraenti presenti in una sessione dell’Organo esecutivo
-ed entrano in vigore per le Parti contraenti che li hanno accettati il novantesimo
-giorno a decorrere dalla data in cui due terzi delle Parti contraenti hanno depositato
-il loro strumento d’accettazione di tali emendamenti presso il Depositario. In seguito, gli emendamenti entrano in vigore per ogni altra Parte contraente il novantesimo
-giorno a decorrere dalla data in cui detta Parte contraente ha depositato il proprio
-strumento di accettazione degli emendamenti.
+3. Gli emendamenti al presente Protocollo e agli allegati II, III e V sono adottati con
+il consenso delle Parti contraenti presenti in una sessione dell’Organo esecutivo ed
+entrano in vigore per le Parti contraenti che li hanno accettati il novantesimo giorno
+a decorrere dalla data in cui due terzi delle Parti contraenti hanno depositato il loro
+strumento d’accettazione di tali emendamenti presso il Depositario. In seguito, gli
+emendamenti entrano in vigore per ogni altra Parte contraente il novantesimo giorno
+a decorrere dalla data in cui detta Parte contraente ha depositato il proprio strumento
+di accettazione degli emendamenti.
 4. Gli emendamenti agli allegati del presente Protocollo, ad eccezione degli emendamenti degli allegati giusta il paragrafo 3 più sopra, devono essere adottati con il
 consenso delle Parti contraenti presenti in una sessione dell’Organo esecutivo. Ogni
 emendamento relativo a uno dei detti allegati entra in vigore, per ogni Parte
@@ -655,7 +642,8 @@ entro novanta giorni a decorrere dalla data della comunicazione dell’adozione
 Protezione dell’equilibrio ecologico
 
 dell’emendamento. Il Depositario informa senza indugio tutte le Parti contraenti
-della notifica ricevuta. Una Parte contraente può in ogni momento sostituire la notifica precedentemente data con l’accettazione e per detta Parte contraente
+della notifica ricevuta. Una Parte contraente può in ogni momento sostituire la
+notifica precedentemente data con l’accettazione e per detta Parte contraente
 l’emendamento relativo all’allegato entra in vigore dopo il deposito del proprio
 strumento d’accettazione presso il Depositario.
 6. Gli adeguamenti all’allegato II sono adottati con il consenso delle Parti
@@ -674,8 +662,8 @@ giusta il paragrafo 8 della risoluzione 36 (IV) del Consiglio economico e social
 28 marzo 1947, e delle organizzazioni d’integrazione economica regionale costituite
 da Stati sovrani membri della Commissione e aventi la competenza di negoziare,
 concludere e applicare accordi internazionali nelle materie trattate dal Protocollo,
-con riserva che gli Stati e le organizzazioni interessati siano Parti alla Convenzione
-e figurino nell’elenco dell’allegato II, a Oslo il 14 giugno 1994, e nella Sede
+con riserva che gli Stati e le organizzazioni interessati siano Parti alla Convenzione e
+figurino nell’elenco dell’allegato II, a Oslo il 14 giugno 1994, e nella Sede
 dell’Organizzazione delle Nazioni Unite a Nuova York sino al 12 dicembre 1994.
 2. Nelle materie di loro competenza, dette organizzazioni d’integrazione economica
 regionale esercitano per proprio conto i diritti e assolvono le responsabilità che il
@@ -701,18 +689,19 @@ Art. 15
 Entrata in vigore
 
 1. Il presente Protocollo entra in vigore il novantesimo giorno a decorrere dalla data
-di deposito presso il Depositario del sedicesimo strumento di ratifica, d’accettazione, d’approvazione o di adesione.
+di deposito presso il Depositario del sedicesimo strumento di ratifica, d’accettazione,
+d’approvazione o di adesione.
 12
 
 Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
 
 0.814.324
 
-2. Nei confronti di ogni Stato o organizzazione giusta il paragrafo 1
-dell’articolo 12, che ratifica, accetta o approva il presente Protocollo, o vi aderisce,
-dopo il deposito del sedicesimo strumento di ratifica, d’accettazione, d’approvazione o d’adesione, il Protocollo entra in vigore il novantesimo giorno a decorrere
-dalla data in cui la Parte deposita lo strumento di ratifica, d’accettazione,
-d’approvazione o d’adesione.
+2. Nei confronti di ogni Stato o organizzazione giusta il paragrafo 1 dell’articolo 12,
+che ratifica, accetta o approva il presente Protocollo, o vi aderisce, dopo il deposito
+del sedicesimo strumento di ratifica, d’accettazione, d’approvazione o d’adesione, il
+Protocollo entra in vigore il novantesimo giorno a decorrere dalla data in cui la Parte
+deposita lo strumento di ratifica, d’accettazione, d’approvazione o d’adesione.
 Art. 16
 
 Denuncia
@@ -811,8 +800,9 @@ kt SO2 per anno
 
 2005
 
-Riduzione delle emissioni in per cento (anno
-di base 19802)
+Riduzione delle
+emissioni in per cento
+(anno di base 19802)
 2010
 
 2000
@@ -1097,10 +1087,10 @@ Note
 
 16
 
-Se, nel corso di un determinato anno prima del 2005, una delle Parti constata di non essere in grado di adempiere gli obblighi assunti conformemente al presente allegato a causa
-di un inverno particolarmente freddo, di un’estate particolarmente secca e di una perdita
-temporanea e imprevista di capacità nella rete di distribuzione elettrica, sul territorio nazionale o in un Paese vicino, essa può nondimeno adempiere detti obblighi calcolando la
-media delle proprie emissioni annue nazionali di zolfo dell’anno in
+Se, nel corso di un determinato anno prima del 2005, una delle Parti constata di non
+essere in grado di adempiere gli obblighi assunti conformemente al presente allegato a
+causa di un inverno particolarmente freddo, di un’estate particolarmente secca e di una
+perdita temporanea e imprevista di capacità nella rete di distribuzione elettrica, sul territorio nazionale o in un Paese vicino, essa può nondimeno adempiere detti obblighi calcolando la media delle proprie emissioni annue nazionali di zolfo dell’anno in
 questione, dell’anno precedente e dell’anno successivo, sempre che il livello delle
 emissioni nel corso di un anno qualsiasi non superi di più del 20 per cento il limite massimo stabilito.
 Il motivo del superamento nel corso di un determinato anno e il metodo di calcolo della
@@ -1114,7 +1104,6 @@ Parte europea all’interno della zona dell’EMEP.
 Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
 
 0.814.324
-
 Allegato III
 
 Zone di gestione degli ossidi di zolfo (ZGOS)
@@ -1147,15 +1136,14 @@ delle tecniche di lotta figuranti nella documentazione ufficiale dell’Organo e
 e dei suoi organi sussidiari.
 3. Salvo indicazione contraria, le misure di riduzione elencate sono considerate,
 stando all’esperienza pratica acquisita nella maggior parte dei casi sull’arco di vari
-anni, le migliori tecniche disponibili, più efficaci e più redditizie. Tuttavia, la
-conoscenza sempre più ampia di tecniche poco inquinanti applicate ai nuovi
-impianti e gli adattamenti antinquinamento degli impianti esistenti richiedono una
-revisione periodica del presente allegato.
-4. Benché elenchi un certo numero di misure e di tecniche di cui tanto il costo
-quanto l’efficacia sono molto variabili, l’allegato non va considerato come una
-tabella esauriente dei mezzi di lotta possibili. Inoltre, la scelta di misure e di tecniche applicabili in singoli casi dipende da vari fattori, in particolare dalla legislazione
-e dai regolamenti in vigore e soprattutto dalla normativa relativa alle tecniche di
-lotta, dalla composizione delle energie primarie, dall’infrastruttura industriale, dalla
+anni, le migliori tecniche disponibili, più efficaci e più redditizie. Tuttavia, la conoscenza sempre più ampia di tecniche poco inquinanti applicate ai nuovi impianti e
+gli adattamenti antinquinamento degli impianti esistenti richiedono una revisione
+periodica del presente allegato.
+4. Benché elenchi un certo numero di misure e di tecniche di cui tanto il costo quanto l’efficacia sono molto variabili, l’allegato non va considerato come una
+tabella esauriente dei mezzi di lotta possibili. Inoltre, la scelta di misure e di tecniche
+applicabili in singoli casi dipende da vari fattori, in particolare dalla legislazione e
+dai regolamenti in vigore e soprattutto dalla normativa relativa alle tecniche di lotta,
+dalla composizione delle energie primarie, dall’infrastruttura industriale, dalla
 congiuntura economica e dalle condizioni degli impianti.
 5. L’allegato riguarda sostanzialmente la lotta contro le emissioni di zolfo ossidato
 considerate come somma dell’anidride solforosa (SO2) e dell’anidride solforica
@@ -1178,8 +1166,7 @@ Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
 II. Principali fonti fisse di emissione di zolfo
 7. La combustione di combustibili fossili è la principale fonte di origine umana
 delle emissioni di zolfo provenienti da fonti fisse. Inoltre, determinate operazioni
-diverse dalla combustione possono contribuire notevolmente a produrre tali emissioni. Secondo l’EMEP/CORINAIR’90, le grandi categorie di fonti fisse sono le
-seguenti:
+diverse dalla combustione possono contribuire notevolmente a produrre tali emissioni. Secondo l’EMEP/CORINAIR’90, le grandi categorie di fonti fisse sono le seguenti:
 i)
 
 centrali elettriche pubbliche, impianti misti e impianti di riscaldamento urbano:
@@ -1235,12 +1222,11 @@ i)
 Misure di gestione dell’energia8:
 a) Risparmio d’energia
 L’utilizzazione razionale dell’energia (miglioramento del rendimento e
-dell’applicazione di processi, produzione mista e/o gestione della
-domanda) provoca abitualmente una riduzione delle emissioni di zolfo.
+dell’applicazione di processi, produzione mista e/o gestione della domanda) provoca abitualmente una riduzione delle emissioni di zolfo.
 b) Utilizzazione di più fonti energetiche
-Di solito si riesce a ridurre le emissioni di zolfo aumentando, tra le
-varie forme di energia, la proporzione di quelle che non richiedono
-alcuna combustione (idraulica, nucleare, eolica, ecc.). Si devono tuttavia tener presenti altri tipi di danni arrecati all’ambiente.
+Di solito si riesce a ridurre le emissioni di zolfo aumentando, tra le varie forme di energia, la proporzione di quelle che non richiedono alcuna
+combustione (idraulica, nucleare, eolica, ecc.). Si devono tuttavia tener
+presenti altri tipi di danni arrecati all’ambiente.
 
 ii)
 
@@ -1249,9 +1235,7 @@ a) Rinuncia ad alcuni combustibili
 L’anidride solforosa emessa durante la combustione dipende direttamente dal tenore di zolfo del combustibile utilizzato.
 La sostituzione di alcuni combustibili (p.es. di carboni molto solforati
 con carboni poco solforati e/o con combustibili liquidi, oppure la sostituzione del carbone con il gas) provoca una diminuzione delle emissioni di zolfo, ma può incontrare talune difficoltà, per esempio legate alla
-necessità di procurarsi combustibili poco solforati o l’adattabilità, ad
-altri combustibili, degli attuali sistemi di combustione. In molti Paesi
-della CEE si sostituiscono attualmente gli impianti alimentati con
+necessità di procurarsi combustibili poco solforati o l’adattabilità, ad altri combustibili, degli attuali sistemi di combustione. In molti Paesi della CEE si sostituiscono attualmente gli impianti alimentati con
 carbone o idrocarburi mediante impianti alimentati a gas.
 L’installazione di impianti misti potrebbe agevolare la sostituzione dei
 combustibili.
@@ -1264,8 +1248,7 @@ leggere e medie).
 La desolforazione delle frazioni pesanti è tecnicamente fattibile, ma è
 necessario tenere conto anche delle proprietà del petrolio greggio. La
 desolforazione dei residui presenti nell’atmosfera (prodotti di base delle
-colonne d’unità di distillazione atmosferica del petrolio greggio) per
-ottenere un combustibile petrolifero a basso tenore di zolfo non è tutta-
+colonne d’unità di distillazione atmosferica del petrolio greggio) per ottenere un combustibile petrolifero a basso tenore di zolfo non è tuttavia
 
 I mezzi i) a) e b) sono parte integrante della struttura e della politica energetiche di una
 Parte alla Convenzione. Il loro grado di applicazione, la loro efficacia e i loro costi per
@@ -1275,14 +1258,11 @@ Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
 
 0.814.324
 
-via pratica corrente. In generale è preferibile trattare greggio a basso
-tenore di zolfo. L’idrocracking e le tecniche di conversione totale sono
-attualmente a buon punto e associano una forte riduzione dello zolfo a
-un rendimento migliore dei prodotti leggeri. Le raffinerie che effettuano
+pratica corrente. In generale è preferibile trattare greggio a basso tenore
+di zolfo. L’idrocracking e le tecniche di conversione totale sono attualmente a buon punto e associano una forte riduzione dello zolfo a un
+rendimento migliore dei prodotti leggeri. Le raffinerie che effettuano
 conversioni totali sono ancora poche. In generale dette raffinerie
-ricuperano dall’80 al 90 per cento dello zolfo presente e convertono
-ogni residuo in prodotti leggeri o altri prodotti commerciabili. Questo
-tipo di raffinerie presenta un alto consumo energetico e richiede investimenti notevoli. Il tenore di zolfo dei prodotti raffinati è indicato nella
+ricuperano dall’80 al 90 per cento dello zolfo presente e convertono ogni residuo in prodotti leggeri o altri prodotti commerciabili. Questo tipo di raffinerie presenta un alto consumo energetico e richiede investimenti notevoli. Il tenore di zolfo dei prodotti raffinati è indicato nella
 tabella 1.
 Tenore di zolfo dei prodotti raffinati
 (tenore di zolfo [%])
@@ -1325,12 +1305,10 @@ Le tecniche moderne d’epurazione dell’antracite permettono di eliminare circ
 carbone), ma non lo zolfo organico. Si è proceduto a mettere a punto
 tecniche più efficaci che implicano tuttavia costi e investimenti più
 elevati. La desolforazione per epurazione del carbone è pertanto meno
-redditizia rispetto alla desolforazione dei gas di combustione. Ogni
-Paese dovrebbe essere in grado di disporre dei mezzi per combinare al
-meglio questi due processi.
+redditizia rispetto alla desolforazione dei gas di combustione. Ogni Paese dovrebbe essere in grado di disporre dei mezzi per combinare al meglio questi due processi.
 Tecniche di combustione moderne
-Per tecniche di combustione moderne s’intendono le tecniche il cui
-rendimento è stato migliorato e l’emissione di zolfo ridotta: combustione a letto fluido (CLF); a letto in ebollizione (CLFB); a letto circolante
+Per tecniche di combustione moderne s’intendono le tecniche il cui rendimento è stato migliorato e l’emissione di zolfo ridotta: combustione a
+letto fluido (CLF); a letto in ebollizione (CLFB); a letto circolante
 (CLFC) e a letto sotto pressione (CLFSP); ciclo combinato a gassificazione integrata (CCGI) e turbine a gas per ciclo combinato (TGCC).
 È possibile integrare turbine fisse a gas nei sistemi di combustione delle
 centrali elettriche tradizionali. Ciò permette di migliorare il rendimento
@@ -1339,7 +1317,6 @@ sensibile delle emissioni di SO2. Tuttavia detta integrazione richiede
 una modifica sostanziale delle caldaie.
 La combustione a letto fluido, messa a punto per l’antracite e la lignite,
 è un processo valido anche per altri combustibili solidi, come il coke di
-
 21
 
 0.814.324
@@ -1353,29 +1330,25 @@ Protezione dell’equilibrio ecologico
 petrolio e combustibili poveri quali i rifiuti, la torba e il legno.
 Un’ulteriore riduzione delle emissioni è resa possibile dall’integrazione
 nei forni di un dispositivo che regoli la combustione aggiungendo calce
-o pietra calcare al materiale costitutivo del letto. La potenza totale
-istallata dei CLF raggiunge circa 30 000 MWth (250 a 350 impianti),
-compresi 8000 MWth nella gamma di potenza superiore a 50 MWth.
+o pietra calcare al materiale costitutivo del letto. La potenza totale istallata dei CLF raggiunge circa 30 000 MWth (250 a 350 impianti), compresi 8000 MWth nella gamma di potenza superiore a 50 MWth.
 L’utilizzazione e/o l’eliminazione dei sottoprodotti derivati da detto
 processo può causare problemi. Nuovi adattamenti sono dunque necessari.
 Il CCGI include la gassificazione del carbone e la produzione
 d’elettricità a ciclo combinato in una turbina a gas e a vapore. Il carbone gassificato brucia nella camera di combustione della turbina a gas.
 Per ridurre le emissioni di zolfo, a monte della turbina a gas si ricorre ai
 più moderni metodi d’epurazione del gas grezzo. Questa tecnica viene
-applicata anche ai residui d’olio pesante e alle emulsioni bituminose.
-La potenza da essa ottenuta raggiunge attualmente circa 1000 MWel
-(cinque impianti).
-Attualmente si sta studiando la realizzazione di centrali a gas a turbine
-a ciclo combinato, funzionanti a gas naturale con un rendimento
+applicata anche ai residui d’olio pesante e alle emulsioni bituminose. La
+potenza da essa ottenuta raggiunge attualmente circa 1000 MWel (cinque impianti).
+Attualmente si sta studiando la realizzazione di centrali a gas a turbine a
+ciclo combinato, funzionanti a gas naturale con un rendimento
 energetico approssimativo del 48–52 per cento.
 Modifica dei processi e del modo di combustione
 Non è possibile modificare il modo di combustione come avviene nel
 caso delle riduzioni delle emissioni di NoX. Infatti quasi tutto lo zolfo
 organico e inorganico è soggetto a un processo d’ossidazione durante la
-fase di combustione (lo zolfo rimane nelle ceneri e il suo tenore dipende dalle proprietà del combustibile e dalla tecnica di combustione
-applicata).
-Il presente allegato considera i processi supplementari per via secca
-utilizzati nelle caldaie classiche alla stessa stregua delle modifiche dei
+fase di combustione (lo zolfo rimane nelle ceneri e il suo tenore dipende
+dalle proprietà del combustibile e dalla tecnica di combustione applicata).
+Il presente allegato considera i processi supplementari per via secca utilizzati nelle caldaie classiche alla stessa stregua delle modifiche dei
 processi. Ciò è dovuto al fatto che nella camera di combustione viene
 iniettato un agente. L’esperienza ha tuttavia mostrato che al momento
 dell’applicazione di questi processi, la capacità termica diminuisce, il
@@ -1411,6 +1384,8 @@ Antracite4
 
 400–4000
 
+mg/m3 3
+
 1,1–11
 
 1,7–33,6
@@ -1441,6 +1416,7 @@ mg/m3 3
 
 Investimenti specifici
 (Costi ECU [1990] / kWel)
+
 mg/m3 3
 
 Gesso
@@ -1450,30 +1426,6 @@ Miscela di sali di Ca
 e di ceneri volanti
 
 Tipo di sottoprodotti
-
-mg/m3 3
-
-194 000
-
-Potenza totale disponibile
-(CEE Eur) (MWth)
-
-95
-6–10
-
-sino a 60
-0,1–1
-
-Lavaggio1
-
-Rendimento energetico
-(kWel/103m3/h)
-
-Iniezione d’additivi
-
-Tasso d’eliminazione (%)
-
-Emissioni non misurate
 
 g/kWhel
 
@@ -1499,12 +1451,36 @@ volanti
 
 16 000
 
-3–6
+194 000
+
+Potenza totale disponibile
+(CEE Eur) (MWth)
 
 sino a 90
 
 Assorbimento a secco
 per polverizzazione2
+
+3–6
+
+0,1–1
+
+Rendimento energetico
+(kWel/103m3/h)
+
+95
+
+Lavaggio1
+
+6–10
+
+sino a 60
+
+Iniezione d’additivi
+
+Tasso d’eliminazione (%)
+
+Emissioni non misurate
 
 Tabella 2
 
@@ -1548,6 +1524,15 @@ Olio combustibile pesante4
 
 Antracite4
 
+g/kWhel
+
+2000
+
+200
+
+Potenza totale disponibile
+(CHE Eur) (MWth)
+
 <400
 <1,1
 (<200, 1 % S) <0,6
@@ -1566,20 +1551,12 @@ S elementare
 Acido solforico
 (99 % in volume)
 
-200
-
-Potenza totale disponibile
-(CHE Eur) (MWth)
-
-g/kWhel
-
 10–15
 
 3–10
 
 Rendimento energetico
 (kWel/103m3/h)
-2000
 
 95
 
@@ -1609,20 +1586,6 @@ g/kWhel
 
 mg/m3 3
 
-280–3205, 6
-
-S elementare
-Acido solforico
-(99 % in volume)
-
-700
-
-4–8
-
-95
-
-Carbone attivo1
-
 g/kWhel
 
 <400
@@ -1644,6 +1607,11 @@ mg/m3 3
 Acido solforico
 (70 % in peso)
 
+S elementare
+Acido solforico
+(99 % in volume)
+280–3205, 6
+
 1300
 
 2
@@ -1652,19 +1620,28 @@ Acido solforico
 
 Estrazione catalitica combinata1
 
+700
+
+4–8
+
+95
+
+Carbone attivo1
+
 0.814.324
 
 0.814.324
 
 25
 
+2
+3
+4
+
 Per i combustibili a forte tenore di zolfo, il grado di desolforazione deve essere adeguato. Ciò può tuttavia dipendere dalla natura dei processi adottati.
 Applicabilità di detti processi: in generale 95 %.
-2
 Possibilità d’applicazione limitata per i combustibili a forte tenore di zolfo.
-3
 Emissioni in mg/m3 (PTN), a secco, 6 % d’ossigeno per i combustibili solidi, 3 % d’ossigeno per i combustibili liquidi.
-4
 Il fattore di conversione dipende dalle caratteristiche del combustibile, dal volume specifico dei fumi e dal rendimento termico della caldaia
 (fattori di conversione applicati [m3/kWel, rendimento termico: 36 %]: antracite: 3,50; lignite: 4,2; olio combustibile pesante: 2,80).
 5
@@ -1696,8 +1673,9 @@ Affinché il programma di riduzione delle emissioni di zolfo sia efficace
 al massimo si dovrebbe, al di là di ogni misura di gestione energetica
 enumerata nella categoria i) di cui sopra, prevedere una combinazione
 dei mezzi tecnici elencati nella categoria ii) di cui sopra.
-In alcuni casi, i mezzi applicati per ridurre le emissioni di zolfo possono anche comportare una diminuzione delle emissioni di CO2, di NOX e
-di altre sostanze inquinanti.
+In alcuni casi, i mezzi applicati per ridurre le emissioni di zolfo possono
+anche comportare una diminuzione delle emissioni di CO2, di NOX e di
+altre sostanze inquinanti.
 Alle centrali elettriche pubbliche, agli impianti misti e agli impianti di
 riscaldamento urbano vengono applicati i seguenti processi di trattamento di gas di combustione: l’assorbimento per via umida alla
 calce/alla pietra calcare; l’assorbimento a secco per polverizzazione;
@@ -1712,16 +1690,16 @@ l’epurazione a secco mediante fascio di particelle e il processo Mark
 13A sono ancora in via di sperimentazione.
 L’efficacia delle misure secondarie citate è indicata nella tabella 2. Le
 cifre provengono dall’esperienza pratica acquisita in un gran numero
-d’impianti in servizio. La potenza disponibile come pure la gamma
-delle potenze sono altresì indicate. Nonostante diverse tecniche di riduzione di zolfo siano comparabili, le condizioni ideali per gli impianti o
-il loro insediamento possono indurre a scartare l’uno o l’altro metodo.
+d’impianti in servizio. La potenza disponibile come pure la gamma delle potenze sono altresì indicate. Nonostante diverse tecniche di riduzione di zolfo siano comparabili, le condizioni ideali per gli impianti o il
+loro insediamento possono indurre a scartare l’uno o l’altro metodo.
 La tabella 2 indica anche la dimensione abituale dei costi
 d’investimento a seconda dell’applicazione delle tecniche di riduzione
 delle emissioni di zolfo descritte nelle rubriche ii) e), d) ed e). Tuttavia,
 al momento dell’applicazione di dette tecniche a casi particolari,
-conviene tenere conto del fatto che i costi d’investimento corrispondenti alle misure di riduzione delle emissioni dipendono, fra l’altro,
-dalle tecniche particolari utilizzate, dai sistemi antinquinamento richiesti, dalle dimensioni degli impianti, dal grado di riduzione richiesto e
-dai tempi dei cicli di gestione previsti. La tabella si limita dunque ad
+conviene tenere conto del fatto che i costi d’investimento corrispondenti alle misure di riduzione delle emissioni dipendono, fra l’altro, dalle
+tecniche particolari utilizzate, dai sistemi antinquinamento richiesti,
+dalle dimensioni degli impianti, dal grado di riduzione richiesto e dai
+tempi dei cicli di gestione previsti. La tabella si limita dunque ad
 
 26
 
@@ -1740,7 +1718,8 @@ sono applicabili non solo alle centrali elettriche – dove, nella maggior parte
 è stata acquisita un’esperienza pluriennale – ma anche a numerosi altri settori
 dell’industria.
 11. L’applicazione delle tecniche di riduzione delle emissioni di zolfo dipende solo
-dalle limitazioni pertinenti ad ogni processo nel settore in questione. La tabella 3 indicherà le fonti d’emissione di zolfo importanti e le corrispondenti misure
+dalle limitazioni pertinenti ad ogni processo nel settore in questione. La tabella 3
+indicherà le fonti d’emissione di zolfo importanti e le corrispondenti misure
 anti-inquinamento.
 Tabella 3
 Fonte
@@ -1758,7 +1737,8 @@ Processo a doppio contatto
 
 Produzione di acido solforico
 
-Processo a doppio contatto, rendimento migliorato
+Processo a doppio contatto, rendimento
+migliorato
 
 Produzione di pasta kraft
 
@@ -1779,8 +1759,8 @@ inferiori a 1 kg di zolfo per tonnellata di pasta essiccata all’aria9;
 
 b)
 
-nelle fabbriche di pasta bisolfita è possibile ridurre le emissioni a 1–1,5 kg
-di zolfo per tonnellata di pasta essiccata all’aria;
+nelle fabbriche di pasta bisolfita è possibile ridurre le emissioni a 1–1,5 kg di
+zolfo per tonnellata di pasta essiccata all’aria;
 
 c)
 
@@ -1821,8 +1801,10 @@ zolfo provenienti da fonti fisse avviene in concomitanza con un aumento proporzi
 15. Conviene mantenere le tecniche da cui si ottengono sottoprodotti utilizzabili.
 Andrebbero inoltre conservate le tecniche che, nella misura del possibile, permettono di aumentare il rendimento termico e di risolvere il problema dello smaltimento
 dei rifiuti. Benché la maggioranza dei sottoprodotti siano utilizzabili o riciclabili –
-gesso, sali di ammoniaca, acido solforico, zolfo, ecc. – vi sono fattori quali la situazione del mercato e le norme di qualità di cui si deve tenere conto. Riutilizzare sottoprodotti della combustione a letto fluido e l’assorbimento a secco per polverizzazione richiede ulteriori progressi in questo settore, dato che in diversi Paesi le possibilità di smaltimento dei rifiuti sono limitate dalla capacità delle discariche e dai
-criteri applicabili in materia.
+gesso, sali di ammoniaca, acido solforico, zolfo, ecc. – vi sono fattori quali la situazione del mercato e le norme di qualità di cui si deve tenere conto. Riutilizzare
+sottoprodotti della combustione a letto fluido e l’assorbimento a secco per polverizzazione richiede ulteriori progressi in questo settore, dato che in diversi Paesi le
+possibilità di smaltimento dei rifiuti sono limitate dalla capacità delle discariche e
+dai criteri applicabili in materia.
 16. Gli effetti secondari o gli inconvenienti, enumerati più sotto, non impediscono
 l’applicazione di determinate tecniche o metodi; occorre nondimeno prenderli in
 considerazione quando diverse misure di riduzione di zolfo sono possibili:
@@ -1852,7 +1834,6 @@ VI. Controllo e comunicazione
 dell’inquinamento atmosferico comprendono leggi e regolamentazioni, strumenti
 economici d’incitamento o di dissuasione, nonché esigenze tecniche (necessità di
 utilizzare la migliore tecnica disponibile).
-
 28
 
 nquinamento atmosferico transfrontaliero a lunga distanza –
@@ -1868,11 +1849,16 @@ d’intervento adeguato per raggiungere tale obiettivo (principio della bolla).
 19. Per limitare le emissioni di zolfo ai livelli stabiliti dalla legislazione nazionale
 occorre approntare un sistema permanente di controllo e di comunicazione dei dati
 alle autorità di sorveglianza.
-20. Si dispone attualmente di numerosi sistemi di controllo basati su metodi di misurazione continua o discontinua. Tuttavia le norme di qualità variano. Le misurazioni devono essere effettuate da istituti qualificati che impiegano sistemi di misurazione e di sorveglianza. A tal fine, un sistema di certificazione è atto a fornire la migliore garanzia.
-21. Con i moderni sistemi di controllo automatico e il materiale di comando, la comunicazione dei dati non pone problemi. La loro raccolta in vista di un’utilizzazione
-ulteriore avviene secondo le tecniche attuali. Tuttavia, i dati da comunicare alle autorità competenti variano da un caso all’altro. Per migliorare la possibilità di paragonare le serie, occorre armonizzare le regolamentazioni. L’armonizzazione è parimenti auspicabile per assicurare la qualità dei sistemi di misurazione e di controllo.
-Tale necessità deve essere presa in considerazione quando si paragonano fra loro dei
-dati.
+20. Si dispone attualmente di numerosi sistemi di controllo basati su metodi di
+misurazione continua o discontinua. Tuttavia le norme di qualità variano. Le misurazioni devono essere effettuate da istituti qualificati che impiegano sistemi di misurazione e di sorveglianza. A tal fine, un sistema di certificazione è atto a fornire la
+migliore garanzia.
+21. Con i moderni sistemi di controllo automatico e il materiale di comando, la
+comunicazione dei dati non pone problemi. La loro raccolta in vista di
+un’utilizzazione ulteriore avviene secondo le tecniche attuali. Tuttavia, i dati da
+comunicare alle autorità competenti variano da un caso all’altro. Per migliorare la
+possibilità di paragonare le serie, occorre armonizzare le regolamentazioni.
+L’armonizzazione è parimenti auspicabile per assicurare la qualità dei sistemi di
+misurazione e di controllo. Tale necessità deve essere presa in considerazione quando si paragonano fra loro dei dati.
 22. Per evitare le disparità e le discordanze, è necessario definire con precisione gli
 elementi e i parametri essenziali, segnatamente i seguenti:
 a)
@@ -1926,9 +1912,6 @@ di combustione)
 (sulla base del 3 %
 di ossigeno nei gas
 di combustione)
-
-i
-(MWth)
 
 ii
 Valore limite
@@ -1990,12 +1973,15 @@ Altri tipi
 
 30
 
-0,05
-0,2
-
 iii
 Tasso di desolforazione
 (%)
+
+i
+(MWth)
+
+0,05
+0,2
 
 90
 
@@ -2031,11 +2017,12 @@ di combustione indipendente;
 – gli impianti d’incenerimento dei rifiuti;
 – gli impianti a motori diesel, a motori a benzina o a gas, oppure ancora a turbine a gas,
 qualunque sia il combustibile utilizzato.
-Quando una Parte, in seguito all’elevato tenore di zolfo dei combustibili solidi o liquidi
-di origine locale, non può rispettare i valori limite di emissione fissati nella colonna ii),
-può applicare i tassi di desolforazione indicati nella colonna iii) o un valore limite
+Quando una Parte, in seguito all’elevato tenore di zolfo dei combustibili solidi o liquidi di
+origine locale, non può rispettare i valori limite di emissione fissati nella colonna ii), può
+applicare i tassi di desolforazione indicati nella colonna iii) o un valore limite
 massimo di 800 mg SO2/Nm3 (anche se, di preferenza, non dovrebbe superare 650 mg
-SO2/Nm3). La Parte segnala allora il fatto al Comitato di applicazione durante l’anno civile in cui esso ha luogo.
+SO2/Nm3). La Parte segnala allora il fatto al Comitato di applicazione durante l’anno
+civile in cui esso ha luogo.
 Quando due o più impianti nuovi sono costruiti in modo tale che, tenuto conto dei fattori
 tecnici ed economici, i loro gas di scarico possono, secondo il parere delle autorità competenti, essere evacuati attraverso un camino comune, l’insieme formato da detti due impianti dev’essere considerato come un’unità unica.
 mg SO2/Nm3 alle condizioni di riferimento: temperatura 273° K, pressione 101,3 kPa,
@@ -2047,19 +2034,21 @@ dopo correzione per tenere conto del tenore di vapore acqueo.
 
 Protezione dell’equilibrio ecologico
 
-Campo di applicazione il 4 agosto 2003
+Campo d'applicazione il 9 luglio 200710
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Austria*
-Belgio*
+Belgio
+Bulgaria*
 Canada
-Comunità europea
-(CE/UE/CEE)*
+Ceca, Repubblica
+Cipro
+Comunità europea (CE/UE/CEE)*
 Croazia
-Danimarca*
+Danimarcaa
 Finlandia
 Francia
 Germania
@@ -2070,10 +2059,10 @@ Liechtenstein
 Lussemburgo
 Monaco
 Norvegia
-Paesi Bassi*
+Paesi Bassib *
 Regno Unito
+Isola di Man
 Jersey
-Repubblica Ceca
 Slovacchia
 Slovenia
 Spagna
@@ -2083,20 +2072,10 @@ Ungheria
 
 27 agosto
 8 novembre
+5 luglio
 8 luglio
-
-1998
-2000
-1997
-
-25 novembre
-6 febbraio
-5 agosto
-
-1998
-2001
-1998
-
+19 giugno
+26 aprile
 24 aprile
 27 aprile
 25 agosto
@@ -2112,8 +2091,8 @@ Ungheria
 3 luglio
 30 maggio
 17 dicembre
+21 novembre
 17 dicembre
-19 giugno
 1° aprile
 7 maggio
 7 agosto
@@ -2121,6 +2100,14 @@ Ungheria
 23 gennaio
 11 marzo
 
+Entrata in vigore
+
+1998
+2000
+2005
+1997
+1997
+2006 A
 1998
 1999
 1997
@@ -2132,12 +2119,12 @@ Ungheria
 1998
 1997
 1996
-2002 B
+2002 A
 1995
 1995
 1996
+2003
 1996
-1997
 1998
 1998
 1997
@@ -2145,6 +2132,12 @@ Ungheria
 1998
 2002
 
+25 novembre
+6 febbraio
+3 ottobre
+5 agosto
+5 agosto
+25 luglio
 5 agosto
 26 luglio
 5 agosto
@@ -2160,7 +2153,7 @@ Ungheria
 5 agosto
 5 agosto
 5 agosto
-5 agosto
+21 novembre
 5 agosto
 5 agosto
 5 agosto
@@ -2169,6 +2162,12 @@ Ungheria
 5 agosto
 9 giugno
 
+1998
+2001
+2005
+1998
+1998
+2006
 1998
 1999
 1998
@@ -2184,7 +2183,7 @@ Ungheria
 1998
 1998
 1998
-1998
+2003
 1998
 1998
 1998
@@ -2193,11 +2192,17 @@ Ungheria
 1998
 2002
 
-*
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
+a Il Prot. non si applica alle Isole Faeröer né alla Groenlandia.
+b Al Regno in Europa.
+
+10
 
 32
 
-Entrata in vigore
-
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si
-possono consultare sul sito Internet delle Nazioni Unite: http://untreaty.un.org/ o richiedere presso la Direzione del diritto internazionale pubblico, Sezione trattati internazionali, 3003 Berna.
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
