@@ -4,8 +4,8 @@ sr: "0.814.324"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/465"
 title: "Protocole du 14 juin 1994 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif à une nouvelle réduction des émissions de soufre (avec annexes)"
 lang: "fr"
-version: "1998-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/19980805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-19980805-fr-pdf-a.pdf"
+version: "2007-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/20070709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-20070709-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 22 septembre 19971
 Instrument de ratification déposé par la Suisse le 23 janvier 1998
 Entré en vigueur pour la Suisse le 5 août 1998
 
-(Etat le 16 septembre 2003)
+(Etat le 9 juillet 2007)
 
 Les Parties,
 décidées à donner effet à la Convention sur la pollution atmosphérique transfrontière
@@ -34,8 +34,8 @@ d’être transportées par-delà les frontières internationales et causent des
 l’économie, comme les forêts, les sols et les eaux, et aux matériaux, y compris les
 monuments historiques, et ont, dans certaines circonstances, des effets nocifs pour la
 santé,
-résolues à prendre des mesures de précaution en prévision des émissions de polluants atmosphériques et afin de prévenir ou de réduire au minimum ces émissions
-et d’en atténuer les effets nocifs,
+résolues à prendre des mesures de précaution en prévision des émissions de polluants atmosphériques et afin de prévenir ou de réduire au minimum ces émissions et
+d’en atténuer les effets nocifs,
 convaincues qu’en cas de risque de dommage grave ou irréversible, l’absence de
 certitude scientifique absolue ne saurait être une raison pour remettre à plus tard de
 telles mesures, étant entendu que les mesures à titre de précaution prises au sujet des
@@ -43,8 +43,8 @@ telles mesures, étant entendu que les mesures à titre de précaution prises au
 conscientes du fait que les mesures prises pour limiter les émissions de soufre et
 d’autres polluants atmosphériques contribueront aussi à protéger le milieu sensible
 de la région arctique,
-considérant que les principales sources de pollution atmosphérique, qui contribuent
-à l’acidification du milieu, sont la combustion de combustibles fossiles pour la production d’énergie et les principaux procédés technologiques utilisés dans divers
+considérant que les principales sources de pollution atmosphérique, qui contribuent à
+l’acidification du milieu, sont la combustion de combustibles fossiles pour la production d’énergie et les principaux procédés technologiques utilisés dans divers
 secteurs industriels ainsi que les transports, qui entraînent des émissions de soufre,
 d’oxydes d’azote et d’autres polluants,
 
@@ -60,7 +60,8 @@ RS 0.814.32
 
 Protection de l'équilibre écologique
 
-conscientes de la nécessité d’adopter, dans la lutte contre la pollution atmosphérique, une approche régionale basée sur le meilleur rapport coût-efficacité, qui tienne
+conscientes de la nécessité d’adopter, dans la lutte contre la pollution atmosphérique,
+une approche régionale basée sur le meilleur rapport coût-efficacité, qui tienne
 compte des variations des effets et des coûts de cette lutte entre les pays,
 désireuses de prendre de nouvelles mesures plus efficaces pour maîtriser et réduire
 les émissions de soufre,
@@ -75,14 +76,15 @@ sachant que, tout comme les émissions de soufre, les émissions d’oxydes d’
 d’ammoniac provoquent une acidification du milieu,
 notant qu’en vertu de la Convention-cadre des Nations Unies sur les changements
 climatiques3, adoptée à New York le 9 mai 1992, un accord a été établi pour
-l'élaboration des politiques nationales et l’établissement des mesures
-correspondantes afin de lutter contre les changements climatiques, ce qui devrait, en
-principe, déboucher sur une réduction des émissions de soufre,
+l’élaboration des politiques nationales et l’établissement des mesures correspondantes afin de lutter contre les changements climatiques, ce qui devrait, en principe,
+déboucher sur une réduction des émissions de soufre,
 affirmant la nécessité d’assurer un développement durable et écologiquement rationnel,
-reconnaissant qu’il est nécessaire de poursuivre la coopération scientifique et technique pour affiner l’approche fondée sur les charges critiques et les niveaux critiques et de faire des efforts pour évaluer plusieurs polluants atmosphériques et leurs
-divers effets sur l’environnement, les matériaux et la santé,
+reconnaissant qu’il est nécessaire de poursuivre la coopération scientifique et technique pour affiner l’approche fondée sur les charges critiques et les niveaux critiques
+et de faire des efforts pour évaluer plusieurs polluants atmosphériques et leurs divers
+effets sur l’environnement, les matériaux et la santé,
 soulignant le fait que les connaissances scientifiques et techniques progressent et
-qu’il importera de prendre leur développement en considération lorsqu’on examinera la pertinence des obligations contractées en vertu du présent Protocole et qu’on
+qu’il importera de prendre leur développement en considération lorsqu’on examinera
+la pertinence des obligations contractées en vertu du présent Protocole et qu’on
 décidera des mesures ultérieures à prendre,
 prenant acte du Protocole relatif à la réduction des émissions de soufre ou de leurs
 flux transfrontières d’au moins 30 pour cent4, adopté à Helsinki le 8 juillet 1985, et
@@ -148,8 +150,8 @@ on entend par «ZGOS» les zones de gestion des oxydes de soufre spécifiées
 8.
 
 on entend par «charge critique» une estimation quantitative de l’exposition à
-un ou plusieurs polluants au-dessous de laquelle, selon les connaissances
-actuelles, il n’y a pas d’effets nocifs appréciables pour des éléments sensibles déterminés de l’environnement;
+un ou plusieurs polluants au-dessous de laquelle, selon les connaissances actuelles, il n’y a pas d’effets nocifs appréciables pour des éléments sensibles
+déterminés de l’environnement;
 
 9.
 
@@ -193,9 +195,9 @@ tenu de facteurs tels que les avantages de cette modification pour l’environne
 fixe de combustion existante dont l’apport thermique, lorsqu’elle fonctionne
 à pleine capacité, est d’au moins 50 MWth;
 17. on entend par «gazole» tout produit pétrolier relevant du HS 2710 ou tout
-produit pétrolier qui, en raison de ses limites de distillation, entre dans la
-catégorie des distillais moyens destinés à être utilisés comme combustibles
-et dont au moins 85 % en volume, y compris les pertes de distillation, distillent à 350° C;
+produit pétrolier qui, en raison de ses limites de distillation, entre dans la catégorie des distillais moyens destinés à être utilisés comme combustibles et
+dont au moins 85 % en volume, y compris les pertes de distillation, distillent
+à 350° C;
 18. on entend par «valeur limite d’émission» la concentration admissible de
 composés du soufre exprimée en dioxyde de soufre dans les gaz résiduaires
 provenant d’une source fixe de combustion, exprimée en masse par volume
@@ -312,8 +314,10 @@ c)
 
 appliquer, deux ans au plus tard après la date d’entrée en vigueur du présent
 Protocole, des normes nationales relatives à la teneur en soufre du gazole au
-moins aussi strictes que celles spécifiées à l’annexe V. Au cas où l’approvisionnement en gazole ne pourrait, sinon, être assuré, un Etat a la possibilité de prolonger jusqu’à dix ans le délai prévu dans le présent alinéa. Dans
-ce cas, il doit préciser son intention de prolonger ce délai dans une déclaration qui devra être déposée en même temps que l’instrument de ratification,
+moins aussi strictes que celles spécifiées à l’annexe V. Au cas où l’approvisionnement en gazole ne pourrait, sinon, être assuré, un Etat a la possibilité
+de prolonger jusqu’à dix ans le délai prévu dans le présent alinéa. Dans ce
+cas, il doit préciser son intention de prolonger ce délai dans une déclaration
+qui devra être déposée en même temps que l’instrument de ratification,
 d’acceptation, d’approbation ou d’adhésion.
 
 6. Les Parties peuvent, en outre, utiliser des instruments économiques pour encourager l’adoption de méthodes de réduction des émissions de soufre du meilleur rapport coût-efficacité.
@@ -361,7 +365,7 @@ l’octroi d’une assistance technique.
 2. Pour promouvoir les activités spécifiées au par. 1 ci-dessus, les Parties créent des
 conditions favorables en facilitant les contacts et la coopération entré les organisations et les personnes compétentes qui, tant dans le secteur privé que dans le secteur
 public, sont à même de fournir une technologie, des services d’études et
-d'ingénierie, du matériel ou des moyens financiers.
+d’ingénierie, du matériel ou des moyens financiers.
 3. Les Parties, six mois au plus tard après la date d’entrée en vigueur du présent
 Protocole, commencent à étudier des procédures appropriées pour créer des conditions plus favorables à l’échange de technologies, en vue de réduire les émissions de
 soufre.
@@ -405,13 +409,12 @@ sur la mise en œuvre, au niveau national, des stratégies, politiques, programm
 b)
 
 sur les niveaux des émissions nationales annuelles de soufre, conformément
-aux directives adoptées par l’Organe exécutif, en fournissant des données
-sur les émissions pour toutes les catégories de sources pertinentes; et
+aux directives adoptées par l’Organe exécutif, en fournissant des données sur
+les émissions pour toutes les catégories de sources pertinentes; et
 
 7
 
 0.814.324
-
 c)
 
 Protection de l'équilibre écologique
@@ -526,9 +529,8 @@ l’art. 7 du présent Protocole.
 
 Lors des sessions de l’organe exécutif, les Parties examinent régulièrement
 les obligations énoncées dans le présent Protocole, y compris:
-i) leurs obligations au regard des réductions des émissions calculées et
-optimisées au niveau international les concernant, visées au par. 5 de
-l’art. 5; et
+i) leurs obligations au regard des réductions des émissions calculées et optimisées au niveau international les concernant, visées au par. 5 de l’art.
+5; et
 
 9
 
@@ -549,12 +551,11 @@ charges critiques, des progrès technologiques, de l’évolution de la situatio
 
 c)
 
-dans le cadre de ces examens, toute Partie dont les obligations concernant
-les plafonds des émissions de soufre, telles que spécifiées à l’annexe II du
-présent Protocole, ne correspondent pas aux réductions des émissions optimisées au niveau international la concernant calculées pour réduire d’au
-moins 60 % la différence entre les dépôts de soufre en 1990 et les dépôts
-critiques pour les composés du soufre à l’intérieur de la zone géographique
-des activités de l’EMEP, fait tout son possible pour s’acquitter des obligations révisées;
+dans le cadre de ces examens, toute Partie dont les obligations concernant les
+plafonds des émissions de soufre, telles que spécifiées à l’annexe II du présent Protocole, ne correspondent pas aux réductions des émissions optimisées au niveau international la concernant calculées pour réduire d’au
+moins 60 % la différence entre les dépôts de soufre en 1990 et les dépôts critiques pour les composés du soufre à l’intérieur de la zone géographique des
+activités de l’EMEP, fait tout son possible pour s’acquitter des obligations
+révisées;
 
 d)
 
@@ -570,9 +571,10 @@ Règlement des différends
 ou de l’application du Protocole, les Parties concernées s’efforcent de le régler par
 voie de négociation ou par tout autre moyen pacifique de leur choix. Les Parties au
 différend informent l’Organe exécutif de leur différend.
-2. Lorsqu’elle ratifie, accepte ou approuve le Protocole ou y adhère, ou à tout moment par la suite, une Partie qui n’est pas une organisation d’intégration économique régionale peut déclarer dans un instrument écrit soumis au Dépositaire que pour
-tout différend lié à l’interprétation ou à l’application du protocole, elle reconnaît
-comme obligatoire(s) ipso facto et sans accord spécial un des deux moyens de règlement ci-après ou les deux, à l’égard de toute Partie acceptant la même obligation:
+2. Lorsqu’elle ratifie, accepte ou approuve le Protocole ou y adhère, ou à tout moment par la suite, une Partie qui n’est pas une organisation d’intégration économique
+régionale peut déclarer dans un instrument écrit soumis au Dépositaire que pour tout
+différend lié à l’interprétation ou à l’application du protocole, elle reconnaît comme
+obligatoire(s) ipso facto et sans accord spécial un des deux moyens de règlement ciaprès ou les deux, à l’égard de toute Partie acceptant la même obligation:
 a)
 
 la soumission du différend à la Cour internationale de Justice;
@@ -628,10 +630,10 @@ l’Organe exécutif, à condition que le Secrétaire exécutif les ait transmis
 3. Les amendements au présent Protocole et à ses annexes II, III et V sont adoptés
 par consensus par les Parties présentes à une session de l’Organe exécutif et entrent
 en vigueur pour les Parties qui les ont acceptés le quatre-vingt-dixième jour qui suit
-la date à laquelle deux tiers des Parties ont déposé leurs instruments d’acceptation
-de ces amendements auprès du Dépositaire. Les amendements entrent en vigueur
-pour toute autre Partie le quatre-vingt-dixième jour qui suit la date à laquelle ladite
-Partie a déposé son instrument d’acceptation des amendements.
+la date à laquelle deux tiers des Parties ont déposé leurs instruments d’acceptation de
+ces amendements auprès du Dépositaire. Les amendements entrent en vigueur pour
+toute autre Partie le quatre-vingt-dixième jour qui suit la date à laquelle ladite Partie
+a déposé son instrument d’acceptation des amendements.
 4. Les amendements aux annexes du présent Protocole, à l’exception des amendements aux annexes visées au par. 3 plus haut, sont adoptés par consensus par les
 Parties présentes à une session de l’Organe exécutif. A l’expiration d’un délai de
 quatre-vingt-dix jours à compter de la date de sa communication par le Secrétaire
@@ -662,15 +664,15 @@ Signature
 1. Le présent protocole est ouvert à la signature des Etats membres de la Commission, ainsi que des Etats dotés du statut consultatif auprès de la Commission en vertu
 du par. 8 de la résolution 36 (IV) du Conseil économique et social du 28 mars 1947,
 et des organisations d’intégration économique régionale constituées par des Etats
-souverains membres de la Commission, ayant compétence pour négocier, conclure et
-appliquer des accords internationaux dans les matières visées par le Protocole, sous
-réserve que les Etats et organisations concernés soient Parties à la Convention et
-figurent sur la liste de l’annexe II, à Oslo le 14 juin 1994, puis au Siège de l’Organisation des Nations Unies à New York jusqu’au 12 décembre 1994.
-2. Dans les matières qui relèvent de leur compétence, ces organisations d'intégration
-économique régionale exercent en propre les droits et s’acquittent en propre des
-responsabilités que le présent protocole confère à leurs Etats membres. En pareil
-cas, les Etats membres de ces organisations ne sont pas habilités à exercer ces droits
-individuellement.
+souverains membres de la Commission, ayant compétence pour négocier, conclure
+et appliquer des accords internationaux dans les matières visées par le Protocole,
+sous réserve que les Etats et organisations concernés soient Parties à la Convention
+et figurent sur la liste de l’annexe II, à Oslo le 14 juin 1994, puis au Siège de l’Organisation des Nations Unies à New York jusqu’au 12 décembre 1994.
+2. Dans les matières qui relèvent de leur compétence, ces organisations
+d’intégration économique régionale exercent en propre les droits et s’acquittent en
+propre des responsabilités que le présent protocole confère à leurs Etats membres.
+En pareil cas, les Etats membres de ces organisations ne sont pas habilités à exercer
+ces droits individuellement.
 Art. 13
 
 Ratification, acceptation, approbation et adhésion
@@ -1090,9 +1092,9 @@ Notes
 1
 Si, au cours d’une année donnée avant 2005, une Partie constate qu’en raison d’un hiver
 particulièrement froid, d’un été particulièrement sec et d’une perte passagère et imprévue
-de capacité dans le réseau de distribution d’électricité, sur le territoire national ou dans
-un pays voisin, elle n’est pas en mesure d’observer les obligations assumées en vertu de
-la présente annexe, elle peut néanmoins s’acquitter desdites obligations en calculant la
+de capacité dans le réseau de distribution d’électricité, sur le territoire national ou dans un
+pays voisin, elle n’est pas en mesure d’observer les obligations assumées en vertu de la
+présente annexe, elle peut néanmoins s’acquitter desdites obligations en calculant la
 moyenne de ses émissions annuelles nationales de soufre durant l’année en question,
 l’année qui précède celle-ci et l’année qui la suit, sous réserve que le niveau des
 émissions au cours d’une année quelconque ne dépasse pas de plus de 20 % le plafond
@@ -1113,7 +1115,6 @@ Partie européenne à l’intérieur de la zone de l’EMEP.
 Pollution atmosphérique transfrontière à longue distance - Prot.
 
 0.814.324
-
 Annexe III
 
 Zones de gestion des oxydes de soufre (ZGOS)
@@ -1169,11 +1170,11 @@ Pollution atmosphérique transfrontière à longue distance - Prot.
 0.814.324
 
 II. Principales sources fixes d’émission de soufre
-7. La combustion de combustibles fossiles est la principale source d’origine humaine des émissions de soufre provenant de sources fixes. En outre, certaines opérations autres que la combustion peuvent contribuer beaucoup à ces émissions. Selon l’EMEP/CORINAIR’90, les grandes catégories de sources fixes sont les suivantes:
+7. La combustion de combustibles fossiles est la principale source d’origine humaine des émissions de soufre provenant de sources fixes. En outre, certaines opérations autres que la combustion peuvent contribuer beaucoup à ces émissions. Selon
+l’EMEP/CORINAIR’90, les grandes catégories de sources fixes sont les suivantes:
 i)
 
-Centrales électriques publiques, installations mixtes et installations de
-chauffage urbain:
+Centrales électriques publiques, installations mixtes et installations de chauffage urbain:
 a) chaudières;
 b) turbines à combustion fixes et moteurs à combustion interne;
 
@@ -1188,19 +1189,21 @@ a) chaudières et réchauffeurs industriels;
 b) opérations, par exemple en métallurgie: grillage et frittage, cokéfaction,
 traitement du dioxyde de titane (TiO2), etc.;
 c) fabrication de pâte à papier;
-iv) Opérations autres que la combustion, par exemple la production d’acide
-sulfurique, certaines synthèses organiques, le traitement des surfaces métalliques;
+iv) Opérations autres que la combustion, par exemple la production d’acide sulfurique, certaines synthèses organiques, le traitement des surfaces métalliques;
 v)
 
 Extraction, transformation et distribution de combustibles fossiles;
 
 vi) Traitement et élimination des déchets (traitement thermique des ordures ménagères et déchets industriels, etc.).
 8. Dans la région de la CEE, d’après les données dont on dispose pour 1990, environ 88 % des émissions de soufre sont imputables à l’ensemble des procédés de
-combustion (dont 20 % dans l’industrie), 5 % aux procédés de fabrication et 7 %
-aux raffineries de pétrole. Dans nombre de pays, les centrales électriques sont la
-principale source de ces émissions. Dans certains pays, le secteur industriel (raffineries comprises) est lui aussi une source importante d’émissions de SO2. Si les émissions en provenance des raffineries sont relativement faibles dans la région de la
-CEE, la teneur en soufre des produits pétroliers est une cause importante des émissions de soufre provenant d’autres sources. Généralement, 60 % du soufre présent
-dans les produits bruts subsistent, 30 % sont récupérés sous forme de soufre élémentaire et 10 % sont émis par les cheminées de raffinerie.
+combustion (dont 20 % dans l’industrie), 5 % aux procédés de fabrication et 7 % aux
+raffineries de pétrole. Dans nombre de pays, les centrales électriques sont la principale source de ces émissions. Dans certains pays, le secteur industriel (raffineries
+comprises) est lui aussi une source importante d’émissions de SO2. Si les émissions
+en provenance des raffineries sont relativement faibles dans la région de la CEE, la
+teneur en soufre des produits pétroliers est une cause importante des émissions de
+soufre provenant d’autres sources. Généralement, 60 % du soufre présent dans les
+produits bruts subsistent, 30 % sont récupérés sous forme de soufre élémentaire et
+10 % sont émis par les cheminées de raffinerie.
 
 19
 
@@ -1240,9 +1243,10 @@ ou bien du charbon par le gaz) entraîne une diminution des émissions
 de soufre, mais peut se heurter à certaines difficultés, par exemple celle
 d’obtenir des combustibles peu soufrés ou l’adaptabilité des systèmes
 de combustion en place à d’autres combustibles. Dans beaucoup de
-pays de la CEE, on remplace actuellement des installations fonctionnant au charbon ou aux hydrocarbures par des installations au gaz. La
-mise en place d’installations mixtes pourrait faciliter le remplacement
-des combustibles.
+pays de la CEE, on remplace actuellement des installations fonctionnant
+au charbon ou aux hydrocarbures par des installations au gaz. La mise
+en place d’installations mixtes pourrait faciliter le remplacement des
+combustibles.
 b) Epuration des combustibles
 L’épuration du gaz naturel, parfaitement au point, est largement utilisée
 pour des raisons pratiques.
@@ -1251,25 +1255,22 @@ coke, biogaz, etc.) est, elle aussi, parfaitement rodée.
 Il en est de même pour la désulfuration des combustibles liquides (fractions légères et moyennes).
 La désulfuration des fractions lourdes est techniquement réalisable,
 mais il n’en faut pas moins tenir compte des propriétés du brut. La désulfuration des résidus présents dans l’atmosphère (produits de bas de
-colonne d’unités de distillation atmosphérique de pétrole brut) pour
-obtenir un combustible pétrolier à faible teneur en soufre n’est toutefois
+colonne d’unités de distillation atmosphérique de pétrole brut) pour obtenir un combustible pétrolier à faible teneur en soufre n’est toutefois
 pas couramment pratiquée. Il est généralement préférable de traiter du
 
 Les moyens i) a) et b) sont intégrés à la structure et à la politique énergétiques d’une
-Partie à la Convention. Leur degré de mise en œuvre, leur efficacité et leurs coûts par
-secteur ne sont pas examinés ici.
+Partie à la Convention. Leur degré de mise en œuvre, leur efficacité et leurs coûts par secteur ne sont pas examinés ici.
 
 Pollution atmosphérique transfrontière à longue distance - Prot.
 
 0.814.324
 
 brut peu soufré. L’hydrocraquage et les techniques de conversion totale
-sont maintenant bien au point et associent une forte élimination du
-soufre à une amélioration du rendement des produits légers. Les raffineries pratiquant des conversions totales sont encore peu nombreuses.
+sont maintenant bien au point et associent une forte élimination du soufre à une amélioration du rendement des produits légers. Les raffineries pratiquant des conversions totales sont encore peu nombreuses.
 Généralement, ces raffineries récupèrent 80 à 90 % du soufre présent et
 convertissent tous les résidus en produits légers ou autres produits
 commercialisables. Ce type de raffineries consomme davantage
-d'énergie et exige des investissements plus importants. La teneur en
+d’énergie et exige des investissements plus importants. La teneur en
 soufre des produits de raffinage est indiquée dans le tableau 1
 ci-dessous.
 Teneur en soufre des produits du raffinage
@@ -1356,8 +1357,7 @@ les plus modernes d’épuration du gaz brut en amont de la turbine à gaz.
 Cette technique est également appliquée aux résidus d’huile lourde et à
 l’émulsion bitumineuse. La puissance installée est actuellement de
 quelque 1000 MWel (cinq installations).
-Des centrales à gaz à turbines en cycle combiné fonctionnant au gaz
-naturel avec un rendement énergétique d’environ 48 à 52 % sont actuellement à l’étude.
+Des centrales à gaz à turbines en cycle combiné fonctionnant au gaz naturel avec un rendement énergétique d’environ 48 à 52 % sont actuellement à l’étude.
 Modifications des procédés et du mode de combustion
 On ne peut modifier le mode de combustion comme on le fait pour réduire les émissions de NOX, étant donné que la quasi-totalité du soufre
 organique et/ou inorganique s’oxyde pendant la combustion (le soufre
@@ -1374,31 +1374,33 @@ pour de petites installations (tableau 2).
 
 g/kWhel
 
-1000–20 000
+3,8–28
 
 1000–10 000
-
-Lignite4
 
 Fioul lourd4
 
 23
 
+4,2–84
+
+1000–20 000
+
+Lignite4
+
+3,5–35
+
 1000–10 000
 
 Anthracite4
-
-3,8–28
-
-4,2–84
-
-3,5–35
 
 400–4000
 
 400–8000
 
 400–4000
+
+mg/m3 3
 
 1,1–11
 
@@ -1430,6 +1432,7 @@ mg/m3 3
 
 Dépense d’investissement
 spécifique (Ecu [1990]/kWel)
+
 mg/m3 3
 
 Gypse
@@ -1439,31 +1442,6 @@ Mélange de sels de Ca
 et de cendres volantes
 
 Type de sous-produits
-
-mg/m3 3
-
-194 000
-
-6–10
-
-Puissance totale installée
-(CEE Eur) (MWth)
-
-95
-
-Jusqu’à 60
-0,1–1
-
-Lavage1
-
-Rendement énergétique
-(kWel/103m3/h)
-
-Injection d’additifs
-
-Taux d’élimination (%)
-
-Emissions non mesures
 
 Tableau 2
 
@@ -1493,65 +1471,64 @@ volantes
 
 16 000
 
-3–6
+194 000
+
+Puissance totale installée
+(CEE Eur) (MWth)
 
 Jusqu’à 90
 
 Absorption à sec
 par pulvérisation2
 
+3–6
+
+95
+
+Lavage1
+
+6–10
+
+Jusqu’à 60
+0,1–1
+
+Rendement énergétique
+(kWel/103m3/h)
+
+Injection d’additifs
+
+Taux d’élimination (%)
+
+Emissions non mesures
+
 Niveaux d’émission d’oxydes de soufre obtenus grâce à l’application de techniques de réduction
 sur des chaudières utilisant des combustibles fossiles
 
 Pollution atmosphérique transfrontière à longue distance - Prot.
 
-Engrais ammoniacaux
-
-Type de sous-produits
-
-<400
-<1,7
-(<200, 1 % S) <0,8
-
 <400
 <1,1
 (<200, 1 % S) <0,6
 
-Lignite4
+<400
+<1,1
+(<200, 1 % S) <0,6
 
 Fioul lourd4
 
 24
 
 <400
-<1,4
-(<200, 1 % S) <0,7
-
-Anthracite4
-
-mg/m3 3
-g/kWhel
-
-200
-
-Puissance totale installée
-(CEE Eur) (MWth)
-
-230–2705
-Dépense d’investissement
-spécifique (Ecu [1990]/kWel)
-
-10–15
-
-g/kWhel
-
-<400
-<1,1
-(<200, 1 % S) <0,6
+<1,7
+(<200, 1 % S) <0,8
 
 <400
 <1,7
 (<200, 1 % S) <0,8
+
+Lignite4
+
+g/kWhel
 
 <400
 <4
@@ -1559,7 +1536,25 @@ g/kWhel
 
 mg/m3 3
 
+<400
+<1,4
+(<200, 1 % S) <0,7
+
+g/kWhel
+
 200–3005
+
+Anthracite4
+
+mg/m3 3
+
+230–2705
+Dépense d’investissement
+spécifique (Ecu [1990]/kWel)
+
+Engrais ammoniacaux
+
+Type de sous-produits
 
 S élémentaire
 Acide sulfurique
@@ -1567,7 +1562,13 @@ Acide sulfurique
 
 2000
 
+200
+
+Puissance totale installée
+(CEE Eur) (MWth)
+
 95
+10–15
 
 Jusqu’à 90
 
@@ -1600,20 +1601,6 @@ g/kWhel
 
 mg/m3 3
 
-280–3205, 6
-
-S élémentaire
-Acide sulfurique
-(99 % en volume)
-
-700
-
-4–8
-
-95
-
-Charbon activé1
-
 g/kWhel
 
 <400
@@ -1635,6 +1622,11 @@ mg/m3 3
 Acide sulfurique
 (70 % en poids)
 
+S élémentaire
+Acide sulfurique
+(99 % en volume)
+280–3205, 6
+
 1300
 
 2
@@ -1643,6 +1635,14 @@ Acide sulfurique
 
 Extraction catalytique
 combinée1
+
+700
+
+4–8
+
+95
+
+Charbon activé1
 
 0.814.324
 
@@ -1679,8 +1679,8 @@ e)
 
 Procédés de désulfuration des gaz de combustion
 Ces procédés visent à éliminer les oxydes de soufre déjà formés; c’est
-pourquoi on parle aussi à leur propos de mesures secondaires. Les connaissances actuelles en la matière sont toutes fondées sur l’extraction
-du soufre au moyen de procédés chimiques par voie humide, sèche ou
+pourquoi on parle aussi à leur propos de mesures secondaires. Les connaissances actuelles en la matière sont toutes fondées sur l’extraction du
+soufre au moyen de procédés chimiques par voie humide, sèche ou
 semi-sèche et catalytique.
 Pour que le programme de réduction des émissions de soufre soit le
 plus efficace possible, au-delà des mesures de gestion de l’énergie de la
@@ -1708,10 +1708,9 @@ Cependant, lorsqu’on applique ces techniques à des cas particuliers, il
 convient de noter que les coûts d’investissement correspondant aux
 mesures de réduction des émissions dépendent, entre autres choses, des
 techniques particulières utilisées, des systèmes antipollution requis, des
-dimensions de l’installation, du degré de réduction requis et de
-l’échelle temporelle des cycles de maintenance prévus. Le tableau ne
-présente donc que des fourchettes générales des coûts d’investissement.
-Les dépenses d’investissement nécessaires à l’adaptation antipollution
+dimensions de l’installation, du degré de réduction requis et de l’échelle
+temporelle des cycles de maintenance prévus. Le tableau ne présente
+donc que des fourchettes générales des coûts d’investissement. Les dépenses d’investissement nécessaires à l’adaptation antipollution dépas-
 
 26
 
@@ -1719,8 +1718,7 @@ Pollution atmosphérique transfrontière à longue distance - Prot.
 
 0.814.324
 
-dépassent en général celles entraînées par la construction de nouvelles
-installations.
+sent en général celles entraînées par la construction de nouvelles installations.
 
 IV. Techniques antipollution dans d’autres secteurs
 10. Les techniques antipollution (énumérées aux rubriques ii) a) à e) du par. 9) sont
@@ -1846,9 +1844,9 @@ techniques (nécessité d’utiliser la meilleure technique disponible).
 18. En général, les normes sont fixées, par source d’émission, en fonction de la
 taille de l’installation, du mode opératoire, de la technologie de combustion, du type
 de combustible et de l’ancienneté de l’installation. Une autre solution également
-retenue consiste à fixer un objectif de réduction globale des émissions de soufre
-d’un groupe de sources et à permettre de choisir le secteur d’intervention approprié
-pour l’atteindre (principe de la bulle).
+retenue consiste à fixer un objectif de réduction globale des émissions de soufre d’un
+groupe de sources et à permettre de choisir le secteur d’intervention approprié pour
+l’atteindre (principe de la bulle).
 
 28
 
@@ -1914,9 +1912,6 @@ dans les gaz de combustion)
 2. Combustibles liquides
 (sur la base de 3 % d’oxygène
 dans les gaz de combustion)
-
-i
-(MWth)
 
 ii
 Valeur limite d’émission
@@ -1986,12 +1981,15 @@ Autres types
 
 30
 
-0,05
-0,2
-
 iii
 Taux de désulfuration
 (%)
+
+i
+(MWth)
+
+0,05
+0,2
 
 Pollution atmosphérique transfrontière à longue distance - Prot.
 
@@ -2018,14 +2016,14 @@ combustion indépendante;
 – Fours de cokéfaction;
 – Régénérateurs de haut fourneau (cowpers);
 – Incinérateurs de déchets;
-– Installations à moteurs diesel, à moteurs à essence ou à gaz, ou encore à turbines à
-gaz, quel que soit le combustible utilisé.
+– Installations à moteurs diesel, à moteurs à essence ou à gaz, ou encore à turbines à gaz,
+quel que soit le combustible utilisé.
 Lorsqu’une Partie, par suite de la teneur élevée en soufre des combustibles solides ou
 liquides d’origine locale, ne peut pas respecter les valeurs limites d’émission fixées dans
-la colonne ii), elle peut appliquer les taux de désulfuration indiqués dans la colonne iii)
-ou une valeur limite maximale de 800 mg SO2/Nm3 (quoique de préférence ne dépassant
-pas 650 mg SO2/Nm3). La Partie signale alors le fait au Comité d’application durant
-l’année civile où il a lieu.
+la colonne ii), elle peut appliquer les taux de désulfuration indiqués dans la colonne iii) ou
+une valeur limite maximale de 800 mg SO2/Nm3 (quoique de préférence ne dépassant pas
+650 mg SO2/Nm3). La Partie signale alors le fait au Comité d’application durant l’année
+civile où il a lieu.
 Quand deux ou plusieurs installations nouvelles sont construites de façon telle que,
 compte tenu des facteurs techniques et économiques, leurs effluents gazeux puissent, de
 l’avis des autorités compétentes, être évacués par une cheminée commune, l’ensemble
@@ -2040,7 +2038,7 @@ après correction pour tenir compte de la teneur en vapeur d’eau.
 
 Protection de l'équilibre écologique
 
-Champ d’application du protocole le 4 août 2003
+Champ d'application le 9 juillet 20079
 Etats parties
 
 Ratification
@@ -2048,12 +2046,14 @@ Adhésion (A)
 
 Allemagne
 Autriche*
-Belgique*
+Belgique
+Bulgarie*
 Canada
+Chypre
 Communauté européenne
 (CE/UE/CEE)*
 Croatie
-Danemark*
+Danemarka
 Espagne
 Finlande
 France
@@ -2065,9 +2065,10 @@ Liechtenstein
 Luxembourg
 Monaco
 Norvège
-Pays-Bas*
+Pays-Bas*b
 République tchèque
 Royaume-Uni
+Ile de Man
 Jersey
 Slovaquie
 Slovénie
@@ -2077,22 +2078,27 @@ Suisse
 3 juin
 27 août
 8 novembre
+5 juillet
 8 juillet
+26 avril
 
 1998
 1998
 2000
+2005
 1997
+2006 A
 
-1er septembre
-25 novembre
+1er septembre 1998
+25 novembre 1998
 6 février
-5 août
-
-1998
-1998
 2001
+3 octobre
+2005
+5 août
 1998
+25 juillet
+2006
 
 24 avril
 27 avril
@@ -2111,6 +2117,7 @@ Suisse
 30 mai
 19 juin
 17 décembre
+21 novembre
 17 décembre
 1er avril
 7 mai
@@ -2134,6 +2141,7 @@ Suisse
 1995
 1997
 1996
+2003
 1996
 1998
 1998
@@ -2157,11 +2165,23 @@ Suisse
 5 août
 5 août
 5 août
+21 novembre
 5 août
 5 août
 5 août
 5 août
 5 août
+
+*
+
+a
+b
+
+9
+
+32
+
+Entrée en vigueur
 
 1998
 1999
@@ -2180,19 +2200,20 @@ Suisse
 1998
 1998
 1998
+2003
 1998
 1998
 1998
 1998
 1998
 
-*
-
-32
-
-Entrée en vigueur
-
-Réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies:
+Réserves et déclarations.
+Les réserves et déclarations, ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Le protocole ne s’applique pas aux Iles Féroé et au Groenland.
+Pour le Royaume en Europe.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
