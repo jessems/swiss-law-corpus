@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/12384/de"
+version: "2007-07-10"
+source: "https://www.lexfind.ch/tolv/12387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3099"
 format: "pdf"
 ---
@@ -118,7 +118,7 @@ b) Unternehmensumstrukturierungen . . . . . . . . . . . . . . . . . . . . . . . 
 18
 
 1
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -367,7 +367,7 @@ III. Zeitliche Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 43
 
 3
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -616,7 +616,7 @@ III. Fristen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. abschnitt: veranlagung der steuer
 
 5
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -859,7 +859,7 @@ im Inventarverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 83
 
 7
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -953,18 +953,12 @@ b) Kompensationszahlungen des Kantons . . . . . . . . . . . . . . . . . . . . . 
 90
 91
 91
-91
-91
 92
 92
 92
 92
 92
 93
-93
-94
-94
-94
 
 IV. Inkraftsetzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -975,6 +969,13 @@ Anhang (Ausgleich der kalten Progression) . . . . . . . . . . . . . . . . . . . 
 96
 
 8
+
+93
+93
+94
+95
+95
+95
 
 Steuergesetz
 
@@ -1012,7 +1013,7 @@ In der Stadt wird keine Gemeindesteuer erhoben.
 § 2 in der Fassung des GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003).
 
 9
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1097,7 +1098,7 @@ Die Steuerpflicht endet mit dem Tode oder dem Wegzug der steuerpflichtigen Perso
 § 8: Abs. 3 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001); Abs. 4 beigefügt durch denselben GRB.
 
 11
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1193,7 +1194,7 @@ Ausländische Handelsgesellschaften und andere ausländische Personengesamtheite
 nach den Bestimmungen für die juristischen Personen.
 
 13
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1286,7 +1287,7 @@ freie Verpflegung und Unterkunft sowie der Wert selbstverbrauchter
 Erzeugnisse und Waren des eigenen Betriebes; sie werden grundsätzlich nach ihrem Marktwert bemessen.
 
 15
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1367,7 +1368,7 @@ sie zum Privatvermögen der steuerpflichtigen Person gehören.
 Der Regierungsrat erlässt die näheren Ausführungsbestimmungen.
 
 17
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1455,7 +1456,7 @@ Umschulungskosten.
 lit. k beigefügt durch denselben GRB.
 
 19
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1547,7 +1548,7 @@ d) die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen,
 Prämien und Beiträge zum Erwerb von Ansprüchen aus der Alters-, Hinterlassenen- und Invalidenversicherung und aus Einrichtungen der beruflichen Vorsorge;
 
 21
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1638,7 +1639,7 @@ Siehe Fussnote 3.
 Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003).
 
 23
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1760,7 +1761,7 @@ in der Fassung des GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004).
 10)
 
 25
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1861,7 +1862,7 @@ Andere Schulden wie Solidar- und Bürgschaftsschulden, für welche
 die steuerpflichtige Person nicht allein haftet, werden nur insoweit abgezogen, als sie von der steuerpflichtigen Person getragen werden müssen.
 
 27
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -1955,7 +1956,7 @@ a) Eintritt der Mündigkeit
 ganze Steuerperiode getrennt vom Vermögen des Inhabers oder der Inhaberin der elterlichen Sorge besteuert.
 
 29
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2041,7 +2042,7 @@ Kapitals im Kanton steuerpflichtig sind, entrichten die Steuern für die
 im Kanton steuerbaren Werte nach dem Steuersatz, der ihrem gesamten Gewinn und Kapital entspricht.
 
 31
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2122,7 +2123,7 @@ sozialen Krankenversicherung und der Erbringung oder der Sicherstellung ihrer Le
 Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
 33
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2202,7 +2203,7 @@ Gewinn zugerechnet, soweit sie nicht mehr begründet sind.
 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Abs. 1.
 
 35
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2291,7 +2292,7 @@ Ratschlag Nr. 9348); Abs. 2–4 eingefügt durch denselben GRB; dadurch wurde
 der bisherige Abs. 2 zu Abs. 5.
 
 37
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2386,7 +2387,7 @@ a) Erträge, die bei der leistenden Kapitalgesellschaft oder Genossenschaft gesc
 b) Aufwertungsgewinne auf Beteiligungen.
 
 39
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2481,7 +2482,7 @@ Ein Geschäftsabschluss ist auch erforderlich bei Verlegung des Sitzes, der Verw
 ins Ausland sowie bei Abschluss der Liquidation.
 
 41
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2572,7 +2573,7 @@ werden im ordentlichen Verfahren veranlagt, wenn einer der beiden
 Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 
 43
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2647,7 +2648,7 @@ diese Leistungen sowie für die an deren Stelle tretenden Ersatzeinkünfte einem
 Abs. 1–5.
 
 45
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2740,7 +2741,7 @@ Eigentümer oder der Eigentümerin zugerechnet.
 2
 
 47
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2825,7 +2826,7 @@ des Rechtsvorgängers oder der Rechtsvorgängerin massgeblich.
 Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
 49
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -2913,7 +2914,7 @@ b) von den gemäss § 66 lit. c–g steuerbefreiten juristischen Personen,
 soweit deren Grundstücke nicht nach § 113 von der Grundstücksteuer ausgenommen sind;
 
 51
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3000,7 +3001,7 @@ Die Gegenrechtsregelungen sind publiziert in: www.steuerverwaltung.bs.ch/
 stgg-gesetze.html
 
 53
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3084,7 +3085,7 @@ iv. steuerberechnung
 2003).
 
 55
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3178,7 +3179,7 @@ Die Erbschafts- und Schenkungssteuer wird im Anschluss an ihre
 Entstehung veranlagt und erhoben.
 
 57
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3257,7 +3258,7 @@ in die amtlichen Akten.
 2. Titel in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 59
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3339,7 +3340,7 @@ sind den Steuerbehörden so vorzulegen, dass sie ohne Hilfsmittel lesbar sind. D
 § 144 Abs. 2 beigefügt durch GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 61
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3428,7 +3429,7 @@ steuerpflichtigen Personen.
 Die zuständigen Behörden des Kantons und der Gemeinden übermitteln der Steuerverwaltung die nötigen Angaben.
 
 63
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3511,7 +3512,7 @@ vorbehalten.
 § 153 Abs. 3 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 65
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3603,7 +3604,7 @@ Entscheidungsgründe und einer Rechtsmittelbelehrung schriftlich mitgeteilt.
 § 159a: Siehe Fussnote 26.
 
 67
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3692,7 +3693,7 @@ Das Verfahren richtet sich nach den Bestimmungen des Gesetzes
 Der Rekurs an das Verwaltungsgericht steht auch der Steuerverwaltung offen.
 
 69
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3781,7 +3782,7 @@ Veranlagungs-, das Einsprache- und das Rekursverfahren sinngemäss
 anwendbar.
 
 71
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3874,7 +3875,7 @@ Ist die Verfügung über die vom Nachlass geschuldeten Steuern in
 Rechtskraft erwachsen, veranlagt die Steuerverwaltung die Erbschaftssteuer unter Mitwirkung der Inventarbehörde.
 
 73
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -3967,7 +3968,7 @@ e) mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person i
 2001, publiziert am 9. 6. 2001); Abs. 2 lit. c in der Fassung desselben GRB.
 
 75
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -4047,7 +4048,7 @@ GRB vom 14. 9. 2005 (wirksam seit 30. 10. 2005; Ratschlag Nr. 04.1965.01
 vom 15. 3. 2006 (wirksam seit 30. 4. 2006; Ratschlag Nr. 04.1965.03); Abs. 6 beigefügt durch den vorerwähnten GRB vom 15. 3. 2006.
 
 77
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -4134,7 +4135,7 @@ das Pfandrecht nicht innert sechs Monaten seit der Eigentumsübertragung auf Ant
 sinngemäss auch für das Verfahren über den Steuerbezug.
 
 79
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -4191,7 +4192,7 @@ sie der Steuerbehörde bekannt ist, kann die Busse auf einen Fünftel der
 hinterzogenen Steuer ermässigt werden.
 
 81
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -4269,7 +4270,7 @@ Erlass einer Strafverfügung erfolgen.
 Die angeschuldigte Person kann Einsicht in die Akten nehmen, sobald dies ohne Gefährdung des Untersuchungszweckes möglich ist.
 
 83
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -4348,7 +4349,7 @@ Das Verfahren richtet sich nach der kantonalen Strafprozessordnung.
 Entscheide der letzten kantonalen Instanz unterliegen der Nichtigkeitsbeschwerde an das Bundesgericht.
 
 85
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -4409,7 +4410,7 @@ GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6.
 2002 (wirksam seit 1. 1. 2003).
 
 87
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -4467,7 +4468,7 @@ am 9. 6. 2001); dadurch wurden die bisherigen Titel 1.–6. zu Titel 2.–7.
 35)
 
 89
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
@@ -4549,7 +4550,28 @@ ihrer Rechtskraft.
 § 235. § 21 Abs. 1 lit. a ist auf Kapitalversicherungen mit Einmalprämie anwendbar, die nach dem 31. Dezember 1998 abgeschlossen wurden.
 4. Kantonale Alters- und Hinterlassenenversicherung40)
 § 236. Die Leistungen der kantonalen Alters- und Hinterlassenenversicherung sind zu 60 Prozent steuerbar.
-5. Berufliche Vorsorge41)
+2
+Die bei der Auflösung der kantonalen Alters- und Hinterlassenenversicherung ausgerichteten Abgeltungen an die Versicherten sind als Kapitalleistungen im Sinne von § 39 steuerbar und unterliegen einem
+Steuerabzug an der Quelle von 3 Prozent. Der Steuerabzug tritt an die
+Stelle der im ordentlichen Verfahren zu veranlagenden Steuer. Die Bestimmungen über das Verfahren und den Bezug der Quellensteuer gelten sinngemäss.41)
+
+39)
+40)
+41)
+
+3. Titel: Siehe Fussnote 36.
+4. Titel: Siehe Fussnote 36.
+§ 236 Abs. 2 beigefügt durch § 30 Ziff. 3 des Auflösungsgesetzes KAHV vom
+9. 5. 2007 (wirksam seit 10. 7. 2007, SG 832.150; Ratschlag Nr. 05.1927.02, Kommissionsbericht Nr. 05.1927.03).
+
+91
+1. 10. 2007 77
+
+640.100
+
+Allgemeine Steuern
+
+5. Berufliche Vorsorge42)
 a) Renten
 § 237. Renten aus beruflicher Vorsorge, welche vor dem 1. Januar
 1986 zu laufen begannen oder die vor dem 1. Januar 2002 zu laufen begonnen haben und auf einem Vorsorgeverhältnis beruhen, das am
@@ -4564,22 +4586,6 @@ c) zum vollen Betrag in den übrigen Fällen.
 Den Leistungen der steuerpflichtigen Person im Sinne von Abs. 1
 lit. a und b sind die Leistungen von Angehörigen gleichgestellt; dasselbe gilt für die Leistungen von Dritten, wenn die steuerpflichtige Person den Versicherungsanspruch durch Erbgang, Vermächtnis oder
 Schenkung erworben hat.
-
-39)
-
-3. Titel: Siehe Fussnote 36.
-4. Titel: Siehe Fussnote 36.
-41)
-5. Titel: Siehe Fussnote 36.
-40)
-
-91
-1. 1. 2007 75
-
-640.100
-
-Allgemeine Steuern
-
 b) Kapitalabfindungen
 § 238. Bei vor dem 1. Januar 2002 fällig gewordenen Kapitalabfindungen aus beruflicher Vorsorge sind die eigenen Beiträge zum Erwerb von Vorsorgeansprüchen, soweit sie nach altem Recht nicht abziehbar waren und besteuert wurden, von der Abfindungssumme in
 Abzug zu bringen.
@@ -4588,8 +4594,22 @@ c) Einkauf von Beitragsjahren
 für den Einkauf von Beitragsjahren sind vom Einkommen nicht abziehbar, wenn das Vorsorgeverhältnis am 31. Dezember 1985 bereits bestanden hat und die Altersleistungen vor dem 1. Januar 2002 zu laufen
 begonnen haben oder fällig geworden sind.
 6. Steuerfuss
-§ 239a.42) Für die Steuerperiode 2003 beträgt die jährliche Einkommenssteuer 97 Prozent der einfachen Steuer gemäss § 36.
-7. Steuerermässigungen43)
+§ 239a.43) Für die Steuerperiode 2003 beträgt die jährliche Einkommenssteuer 97 Prozent der einfachen Steuer gemäss § 36.
+
+42)
+43)
+
+92
+
+5. Titel: Siehe Fussnote 36.
+§ 239a samt 6. Titel eingefügt durch GRB vom 20. 3. 2002, angenommen in der
+Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003); dadurch wurden die bisherigen Titel 6. und 7. zu 7. und 8.
+
+Steuergesetz
+
+640.100
+
+7. Steuerermässigungen44)
 a) Bezüger und Bezügerinnen von Renten der eidgenössischen Alters-,
 Hinterlassenen- und Invalidenversicherung
 § 240. Zur Milderung der steuerlichen Mehrbelastung infolge der
@@ -4607,20 +4627,6 @@ für die Steuerperiode 2008 um 100 Franken.
 Bei beschränkter Steuerpflicht ist eine Ermässigung nach Abs. 1 ausgeschlossen.
 3
 Bei Dauer der Steuerpflicht nur während eines Teils der Steuerperiode wird die Ermässigung anteilmässig gekürzt.
-
-42)
-
-§ 239a samt 6. Titel eingefügt durch GRB vom 20. 3. 2002, angenommen in der
-Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003); dadurch wurden die bisherigen Titel 6. und 7. zu 7. und 8.
-43)
-7. Titel: Siehe Fussnoten 36 und 42.
-
-92
-
-Steuergesetz
-
-640.100
-
 b) Bezüger und Bezügerinnen von Kinderalimenten
 § 241. Zur Milderung der steuerlichen Mehrbelastung infolge der
 vollen Besteuerung der Unterhaltsbeiträge ermässigt sich die Einkommenssteuer für Personen, die aufgrund eines vor dem 1. Januar 2001
@@ -4630,7 +4636,19 @@ um 500 Franken.
 Bei beschränkter Steuerpflicht ist eine Ermässigung nach Abs. 1 ausgeschlossen.
 3
 Bei Dauer der Steuerpflicht nur während eines Teils der Steuerperiode wird die Ermässigung anteilmässig gekürzt.
-8. Gemischte Beteiligungsgesellschaften44)
+
+44)
+
+7. Titel: Siehe Fussnoten 36 und 43.
+
+93
+1. 10. 2007 77
+
+640.100
+
+Allgemeine Steuern
+
+8. Gemischte Beteiligungsgesellschaften45)
 § 242. Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem
 Verkauf von zugehörigen Bezugsrechten werden bei der Berechnung
 des Nettoertrags nach § 77 nicht berücksichtigt, wenn die betreffenden
@@ -4651,34 +4669,32 @@ und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. D
 Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die
 eine unbesteuerte Reserve im Sinne dieser Bestimmung besteht. Am
 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
-
-44)
-
-8. Titel: Siehe Fussnoten 36 und 42.
-
-93
-1. 1. 2007 75
-
-640.100
-
-Allgemeine Steuern
-
 4
-
 Bei Änderung des Steuerstatus im Sinne von § 80 findet eine steuerliche Abrechnung über die stillen Reserven von Beteiligungen von mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, die vor dem 1. Januar 1997 in ihrem Besitze waren, statt, doch kann
 diese Abrechnung auf Antrag hin unterbleiben, sofern diese Beteiligungen nicht vor dem 1. Januar 2007 veräussert werden. Werden sie vor
 diesem Zeitpunkt veräussert, so wird auf den stillen Reserven zum
 Zeitpunkt der Statusänderung eine Jahressteuer von 15 Prozent erhoben; Abzüge werden keine gewährt.
-9. Verhältnis zu den Landgemeinden45)
+
+45)
+
+94
+
+8. Titel: Siehe Fussnoten 36 und 43.
+
+Steuergesetz
+
+640.100
+
+9. Verhältnis zu den Landgemeinden46)
 a) Steuerschlüssel
-§ 242a.45) Für die Steuerperioden 2003 bis 2007:
+§ 242a.46) Für die Steuerperioden 2003 bis 2007:
 a) erhebt der Kanton von den Steuerpflichtigen der Landgemeinden
 nur 60 Prozent der nach den Bestimmungen dieses Gesetzes berechneten Einkommenssteuer der natürlichen Personen, soweit
 das Einkommen nicht aus Grundstücken stammt, die in der Stadt
 gelegen sind;
 b) erhalten die Landgemeinden unter Ausschluss eigener Besteuerungsbefugnisse 40 Prozent der Quellensteuer der ihnen persönlich oder wirtschaftlich zugehörigen Steuerpflichtigen.
 b) Kompensationszahlungen des Kantons
-§ 242b.46) Der Kanton leistet den Landgemeinden für einen befristeten Zeitraum von vier Jahren Kompensationszahlungen:
+§ 242b.47) Der Kanton leistet den Landgemeinden für einen befristeten Zeitraum von vier Jahren Kompensationszahlungen:
 a) für Riehen von
 5,6 Millionen Franken für die Steuerperiode 2003,
 3,9 Millionen Franken für die Steuerperiode 2004,
@@ -4697,30 +4713,25 @@ steuerpflichtigen Personen durch die gemäss Grossratsbeschluss vom
 Die Kriterien für die Verwendung der Kompensationszahlungen legt
 der Gemeinderat in einem Reglement fest. Dieses Reglement ist vor
 seiner Veröffentlichung dem Regierungsrat zur Genehmigung vorzulegen.
-45)
-
-9. Titel sowie §§ 242a und 242b beigefügt durch GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1.
-2003).
-46)
-§ 242b: Siehe Fussnote 45.
-
-94
-
-Steuergesetz
-
-640.100
 
 iv. inkraftsetzung
 § 243. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird auf den 1. Januar 2001 wirksam.
 
+46)
+
+9. Titel sowie §§ 242a und 242b beigefügt durch GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1.
+2003).
+47)
+§ 242b: Siehe Fussnote 46.
+
 95
-1. 1. 2007 75
+1. 10. 2007 77
 
 640.100
 
 Allgemeine Steuern
 
-Anhang (Ausgleich der kalten Progression)47)
+Anhang (Ausgleich der kalten Progression)48)
 Mit erstmaliger Wirkung für die Einkommenssteuer der Steuerperiode 1999, soweit sie im Jahre 2000 fällig wird, werden gestützt auf
 § 37 des Steuergesetzes die Tarifstufen der Einkommenssteuertarife
 und die nachstehenden Abzüge zum Ausgleich der kalten Progression
@@ -4796,7 +4807,7 @@ Abzug gemäss § 35 Abs. 1 lit. f (Abzug bei Bezug von
 Ergänzungsleistungen): . . . . . . . . . . . . . . . . . . . . . . . .
 Abzug gemäss § 35 Abs. 1 lit. g (Kinderbetreuungskostenabzug): . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-47)
+48)
 
 96
 
@@ -4941,4 +4952,4 @@ Fr.
 5 500.–
 
 97
-1. 1. 2007 75
+1. 10. 2007 77
