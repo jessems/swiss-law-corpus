@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Costituzione dell'Unione internazionale delle telecomunicazioni del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20060117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20060117-it-pdf-a.pdf"
+version: "2007-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20070710/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20070710-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 giugno 19943
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 3 ottobre 2006)
+(Stato 10 luglio 2007)
 
 Preambolo
 1
@@ -1127,17 +1127,18 @@ sviluppo delle telecomunicazioni.
 2. Le conferenze per lo sviluppo delle telecomunicazioni includono: 139 a) conferenze mondiali per lo sviluppo delle telecomunicazioni; 140 b) conferenze regionali
 per lo sviluppo delle telecomunicazioni.
 
-141
-
-3. Tra due Conferenze di plenipotenziari verrà indetta una conferenza mondiale per
-lo sviluppo delle telecomunicazioni e, in base alle risorse ed alle priorità, conferenze
 13
 
 0.784.01
 
 Telecomunicazioni
 
+141
+
+3. Tra due Conferenze di plenipotenziari verrà indetta una conferenza mondiale per
+lo sviluppo delle telecomunicazioni e, in base alle risorse ed alle priorità, conferenze
 regionali per lo sviluppo delle telecomunicazioni.
+
 142
 
 4. Le conferenze per lo sviluppo delle telecomunicazioni non elaborano Atti finali.
@@ -1190,23 +1191,22 @@ conto di ripercussioni finanziarie prevedibili e dovrebbero evitare di adottare 
 stabiliti dalla Conferenza di plenipotenziari.
 Art. 26
 
-Comitato di coordinamento
-
 148
 
+Comitato di coordinamento
+
 1. Il Comitato di coordinamento è composto dal Segretario generale, dal ViceSegretario generale e dai direttori dei tre Uffici. È presieduto dal Segretario generale, e, in sua assenza, dal Vice-Segretario generale.
-
-149
-
-2. Il Comitato di coordinamento svolge le funzioni di un gruppo di gestione interno
-che consiglia il Segretario generale e gli fornisce assistenza pratica per tutte le
 
 14
 
 Unione internazionale delle telecomunicazioni - Costituzione
 
+149
+
 0.784.01
 
+2. Il Comitato di coordinamento svolge le funzioni di un gruppo di gestione interno
+che consiglia il Segretario generale e gli fornisce assistenza pratica per tutte le
 questioni relative all’amministrazione, alle finanze, ai sistemi d’informazione ed alla
 cooperazione tecnica che non sono di esclusiva competenza di un dato Settore o dei
 Segretariato generale, nonché nei settori delle relazioni esterne dell’informazione
@@ -1277,13 +1277,13 @@ alle Conferenze di plenipotenziari ed alle Conferenze mondiali di telecomunicazi
 159
 
 2. I contributi dei Paesi membri dell’Unione e delle entità ed organizzazioni ammesse a partecipare alle attività dell’Unione secondo le disposizioni pertinenti della
-Convenzione servono a far fronte alle spese dell’Unione. Tali contributi sono determinati in funzione del numero di unità corrispondenti alla classe di contribuzione
 15
 
 0.784.01
 
 Telecomunicazioni
 
+Convenzione servono a far fronte alle spese dell’Unione. Tali contributi sono determinati in funzione del numero di unità corrispondenti alla classe di contribuzione
 prescelta da ogni Membro ed ente o organizzazione abilitata, secondo le disposizioni
 pertinenti della Convenzione.
 160
@@ -1339,12 +1339,6 @@ quella precedente.
 contribuzione di questi ultimi e sulla stessa base dei Membri di altre regioni che
 hanno eventualmente partecipato a tali conferenze.
 
-168
-
-8. I Membri e gli enti o organizzazioni di cui al numero 159 di cui sopra pagano in
-anticipo la loro quota contributiva annuale, calcolata in base al bilancio preventivo
-biennale stabilito dal Consiglio tenendo conto degli adeguamenti eventualmente
-apportati da quest’ultimo.
 10
 
 16
@@ -1356,6 +1350,13 @@ inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 Unione internazionale delle telecomunicazioni - Costituzione
 
 0.784.01
+
+168
+
+8. I Membri e gli enti o organizzazioni di cui al numero 159 di cui sopra pagano in
+anticipo la loro quota contributiva annuale, calcolata in base al bilancio preventivo
+biennale stabilito dal Consiglio tenendo conto degli adeguamenti eventualmente
+apportati da quest’ultimo.
 
 169
 
@@ -2155,15 +2156,17 @@ informazioni sotto forma di parole.
 
 Unione internazionale delle telecomunicazioni - Costituzione
 
-Campo d’applicazione il 12 novembre 2004
+Campo d'applicazione 10 luglio 200714
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
 Algeria*
 Andorra
+Angola
 Arabia Saudita*
 Argentina*
 Armenia
@@ -2174,13 +2177,13 @@ Bahamas
 Bahrein*
 Bangladesh
 Barbados
+Belarus*
 Belgio*
 Belize
 Benin*
 Bhutan
-Bielorussia*
 Bolivia
-Bosnia - Erzegovina
+Bosnia e Erzegovina
 Botswana
 Brasile
 Brunei*
@@ -2191,23 +2194,18 @@ Cambogia
 Camerun*
 Canada*
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile*
 Cina*
 Hong Kong
 Macao
-Cipro*
-Colombia*
-Comore
-Congo (Brazzaville)
-Corea (Nord)*
-Corea (Sud)*
-Costa d’Avorio*
-Costa Rica
 
+5 novembre
 15 ottobre
 13 agosto
 24 gennaio
+10 novembre
 8 ottobre
 17 novembre
 29 settembre
@@ -2218,11 +2216,11 @@ Costa Rica
 12 luglio
 28 luglio
 28 luglio
+15 giugno
 18 agosto
 9 novembre
 24 aprile
 16 aprile
-15 giugno
 30 dicembre
 2 settembre
 12 ottobre
@@ -2235,25 +2233,22 @@ Costa Rica
 18 aprile
 21 giugno
 27 aprile
+29 agosto
 25 agosto
 2 settembre
 15 luglio
 6 giugno
 3 luglio
-1° novembre
-2 aprile
-11 agosto
-9 agosto
-9 agosto
-5 agosto
-22 marzo
-20 agosto
+
+14
 
 Entrata in vigore
 
+2006
 1999
 1996
 1994 A
+2006 A
 1997
 1997
 1995 A
@@ -2264,11 +2259,11 @@ Entrata in vigore
 1996
 1994 A
 1998
+1994
 1997
 1993 A
 1997
 1996
-1994
 1993 A
 1994 A
 1998
@@ -2281,23 +2276,18 @@ Entrata in vigore
 1995
 1993
 1998
+1994 A
 1997
 1998
 1997
 1997
 1999
-1995
-1997
-1998
-1994 A
-1994
-1994
-1996
-2002 A
 
+5 novembre
 15 ottobre
 13 agosto
 1° luglio
+10 novembre
 8 ottobre
 17 novembre
 29 settembre
@@ -2308,11 +2298,11 @@ Entrata in vigore
 12 luglio
 28 luglio
 28 luglio
+1° luglio
 18 agosto
 1° luglio
 24 aprile
 16 aprile
-1° luglio
 1° luglio
 2 settembre
 12 ottobre
@@ -2325,23 +2315,18 @@ Entrata in vigore
 18 aprile
 1° luglio
 27 aprile
+29 agosto
 25 agosto
 2 settembre
 15 luglio
 1° luglio
 20 dicembre
-1° novembre
-2 aprile
-11 agosto
-9 agosto
-9 agosto
-5 agosto
-22 marzo
-20 agosto
 
+2006
 1999
 1996
 1994
+2006
 1997
 1997
 1995
@@ -2352,11 +2337,11 @@ Entrata in vigore
 1996
 1994
 1998
+1994
 1997
 1994
 1997
 1996
-1994
 1994
 1994
 1998
@@ -2369,19 +2354,16 @@ Entrata in vigore
 1995
 1994
 1998
+1994
 1997
 1998
 1997
 1997
 1999
-1995
-1997
-1998
-1994
-1994
-1994
-1996
-2002
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 29
 
 0.784.01
@@ -2393,10 +2375,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Cipro*
+Città del Vaticano
+Colombia*
+Comore
+Congo (Brazzaville)
+Corea (Nord)*
+Corea (Sud)*
+Costa Rica
+Côte d'Ivoire*
 Croazia
 Cuba*
 Danimarca*
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -2426,206 +2420,168 @@ Guyana
 Haiti
 Honduras
 India*
-Indonesia*
-Iran*
-Irlanda*
-Islanda*
-Isole Marshall
-Israele*
-Italia*
-Kazakistan
-Kenya*
-Kirghizistan
-Kuwait*
-Laos
 
-3 giugno
-25 novembre
-18 giugno
-28 ottobre
-1° agosto
-15 maggio
-25 maggio
-2 agosto
-31 gennaio
-23 gennaio
-13 ottobre
-11 ottobre
-23 maggio
-30 maggio
-18 maggio
-28 settembre
-9 febbraio
-20 giugno
-8 ottobre
-16 ottobre
-20 ottobre
-18 gennaio
-10 marzo
-16 ottobre
-25 settembre
-8 maggio
-5 agosto
-21 settembre
-17 luglio
-19 settembre
-22 maggio
-23 giugno
-3 novembre
-16 aprile
-11 luglio
-16 ottobre
-17 novembre
-22 febbraio
-25 agosto
+1° novembre 1995
 3 maggio
-5 settembre
-25 agosto
-29 giugno
-6 giugno
-24 gennaio
+1996
+2 aprile
+1997
+11 agosto
+1998
+9 agosto
+1994 A
+9 agosto
+1994
+5 agosto
+1994
+20 agosto
+2002 A
+22 marzo
+1996
+3 giugno
+1994
+25 novembre 1996
+18 giugno
+1993
+28 ottobre
+1996 A
+23 aprile
+2002 A
+1° agosto
+1994 A
+15 maggio
+1996
+25 maggio
+1998
+2 agosto
+1995
+31 gennaio
+1994 A
+23 gennaio
+1996
+13 ottobre
+1994
+11 ottobre
+1998
+23 maggio
+1996
+30 maggio
+1996
+18 maggio
+1994
+28 settembre 1998
+9 febbraio
+1998
+20 giugno
+1994 A
+8 ottobre
+1996
+16 ottobre
+1998
+20 ottobre
+1998
+18 gennaio
+1995
+10 marzo
+1997
+16 ottobre
+1995
+25 settembre 1998
+8 maggio
+2000 A
+5 agosto
+1994
+21 settembre 2002 A
+17 luglio
+2002 A
+19 settembre 1994 A
+22 maggio
+1995 A
+23 giugno
+2000
+3 novembre 1995
+
+1° novembre 1995
+3 maggio
+1996
+2 aprile
+1997
+11 agosto
+1998
+9 agosto
+1994
+9 agosto
+1994
+5 agosto
+1994
+20 agosto
+2002
+22 marzo
+1996
+1° luglio
+1994
+25 novembre 1996
+1° luglio
+1994
+28 ottobre
+1996
+23 aprile
+2002
+1° agosto
+1994
+15 maggio
+1996
+25 maggio
+1998
+2 agosto
+1995
+1° luglio
+1994
+23 gennaio
+1996
+13 ottobre
+1994
+11 ottobre
+1998
+23 maggio
+1996
+30 maggio
+1996
+1° luglio
+1994
+28 settembre 1998
+9 febbraio
+1998
+1° luglio
+1994
+8 ottobre
+1996
+16 ottobre
+1998
+20 ottobre
+1998
+18 gennaio
+1995
+10 marzo
+1997
+16 ottobre
+1995
+25 settembre 1998
+8 maggio
+2000
+5 agosto
+1994
+21 settembre 2002
+17 luglio
+2002
+19 settembre 1994
+22 maggio
+1995
+23 giugno
+2000
+3 novembre 1995
 
 30
-
-Entrata in vigore
-
-1994
-1996
-1993
-1996 A
-1994 A
-1996
-1998
-1995
-1994 A
-1996
-1994
-1998
-1996
-1996
-1994
-1998
-1998
-1994 A
-1996
-1998
-1998
-1995
-1997
-1995
-1998
-2000 A
-1994
-2002 A
-2002 A
-1994 A
-1995 A
-2000
-1995
-1996
-1996
-1996
-1997
-1996 A
-1994
-1996
-1994 A
-1994
-1994 A
-1997
-1994 A
-
-1° luglio
-25 novembre
-1° luglio
-28 ottobre
-1° agosto
-15 maggio
-25 maggio
-2 agosto
-1° luglio
-23 gennaio
-13 ottobre
-11 ottobre
-23 maggio
-30 maggio
-1° luglio
-28 settembre
-9 febbraio
-1° luglio
-8 ottobre
-16 ottobre
-20 ottobre
-18 gennaio
-10 marzo
-16 ottobre
-25 settembre
-8 maggio
-5 agosto
-21 settembre
-17 luglio
-19 settembre
-22 maggio
-23 giugno
-3 novembre
-16 aprile
-11 luglio
-16 ottobre
-17 novembre
-22 febbraio
-25 agosto
-3 maggio
-5 settembre
-25 agosto
-1° luglio
-6 giugno
-1° luglio
-
-1994
-1996
-1994
-1996
-1994
-1996
-1998
-1995
-1994
-1996
-1994
-1998
-1996
-1996
-1994
-1998
-1998
-1994
-1996
-1998
-1998
-1995
-1997
-1995
-1998
-2000
-1994
-2002
-2002
-1994
-1995
-2000
-1995
-1996
-1996
-1996
-1997
-1996
-1994
-1996
-1994
-1994
-1994
-1997
-1994
 
 0.784.01
 
@@ -2636,9 +2592,24 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Indonesia*
+Iran*
+Iraq
+Irlanda*
+Islanda*
+Isole Marshall
+Israele*
+Italia*
+Kazakstan
+Kenya*
+Kirghizistan
+Kiribati
+Kuwait*
+Laos
 Lesotho*
 Lettonia*
 Libano*
+Libia
 Liechtenstein*
 Lituania*
 Lussemburgo*
@@ -2657,34 +2628,32 @@ Micronesia
 Moldova
 Monaco*
 Mongolia*
+Montenegro
 Mozambico
 Myanmar*
 Namibia*
 Nepal
 Nicaragua
 Niger*
-Nigeria*
-Norvegia*
-Nuova Zelanda*
-Oman*
-Paesi Bassi*
-Antille olandesi
-Aruba
-Pakistan*
-Panama*
-Papua Nuova Guinea*
-Paraguay
-Perù*
-Polonia
-Portogallo*
-Qatar*
-Regno Unito*
-Rep. Centrafricana
-Repubblica Ceca
 
+16 aprile
+11 luglio
+8 febbraio
+16 ottobre
+17 novembre
+22 febbraio
+25 agosto
+3 maggio
+5 settembre
+25 agosto
+29 giugno
+10 gennaio
+6 giugno
+24 gennaio
 22 marzo
 1° giugno
 3 agosto
+10 luglio
 2 gennaio
 28 marzo
 5 febbraio
@@ -2703,36 +2672,34 @@ Repubblica Ceca
 18 febbraio
 5 agosto
 4 giugno
+21 giugno
 19 settembre
 5 ottobre
 4 agosto
 10 novembre
 12 ottobre
 3 settembre
-24 dicembre
-15 luglio
-6 dicembre
-18 maggio
-13 giugno
-13 giugno
-13 giugno
-4 novembre
-13 luglio
-10 maggio
-26 settembre
-30 settembre
-17 ottobre
-30 novembre
-13 ottobre
-27 giugno
-11 maggio
-29 agosto
 
 Entrata in vigore
 
+1996
+1996
+2006 A
+1996
+1997
+1996 A
+1994
+1996
+1994 A
+1994
+1994 A
+2007 A
+1997
+1994 A
 2002
 2001
 1998
+2007 A
 1995
 2000
 1997
@@ -2751,34 +2718,32 @@ Entrata in vigore
 1997
 1997
 1997
+2006 A
 1994 A
 1998
 1994 A
 1997
 1998 A
 1998
-1999
-1994
-1994
-1994
-1996
-1996
-1996
-1997
-1998
-1996
-1994 A
-1994 A
-1995
-1995
-1998
-1994
-1995
-1994 A
 
+16 aprile
+11 luglio
+8 febbraio
+16 ottobre
+17 novembre
+22 febbraio
+25 agosto
+3 maggio
+5 settembre
+25 agosto
+1° luglio
+10 gennaio
+6 giugno
+1° luglio
 22 marzo
 1° giugno
 3 agosto
+10 luglio
 2 gennaio
 28 marzo
 5 febbraio
@@ -2797,34 +2762,32 @@ Entrata in vigore
 18 febbraio
 5 agosto
 4 giugno
+21 giugno
 19 settembre
 5 ottobre
 4 agosto
 10 novembre
 12 ottobre
 3 settembre
-24 dicembre
-15 luglio
-6 dicembre
-1° luglio
-13 giugno
-13 giugno
-13 giugno
-4 novembre
-13 luglio
-10 maggio
-26 settembre
-30 settembre
-17 ottobre
-30 novembre
-13 ottobre
-1° luglio
-11 maggio
-29 agosto
 
+1996
+1996
+2006
+1996
+1997
+1996
+1994
+1996
+1994
+1994
+1994
+2007
+1997
+1994
 2002
 2001
 1998
+2007
 1995
 2000
 1997
@@ -2843,12 +2806,205 @@ Entrata in vigore
 1997
 1997
 1997
+2006
 1994
 1998
 1994
 1997
 1998
 1998
+
+31
+
+0.784.01
+
+Telecomunicazioni
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Nigeria*
+Norvegia*
+Nuova Zelanda*
+Oman*
+Paesi Bassi*
+Antille olandesi
+Aruba
+Pakistan*
+Panama*
+Papua Nuova Guinea*
+Paraguay
+Perù*
+Polonia
+Portogallo*
+Qatar*
+Regno Unito*
+Rep. Centrafricana
+Romania*
+Ruanda
+Russia*
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+San Marino
+Santa Sede*
+São Tomé e Príncipe
+Seicelle
+Senegal*
+Serbia
+Singapore*
+Siria
+Slovacchia
+Slovenia*
+Somalia
+Spagna*
+Sri Lanka*
+Stati Uniti*
+Sudafrica
+Sudan*
+Suriname*
+Svezia*
+Svizzera*
+
+24 dicembre
+15 luglio
+6 dicembre
+18 maggio
+13 giugno
+13 giugno
+13 giugno
+4 novembre
+13 luglio
+10 maggio
+26 settembre
+30 settembre
+17 ottobre
+30 novembre
+13 ottobre
+27 giugno
+11 maggio
+29 novembre
+27 giugno
+1° agosto
+15 marzo
+4 settembre
+20 settembre
+29 agosto
+31 agosto
+3 maggio
+15 luglio
+17 settembre
+18 novembre
+1° giugno
+2 maggio
+14 dicembre
+1° luglio
+12 dicembre
+24 giugno
+15 aprile
+26 luglio
+26 ottobre
+30 giugno
+13 febbraio
+27 ottobre
+15 settembre
+15 settembre
+
+32
+
+Entrata in vigore
+
+1999
+1994
+1994
+1994
+1996
+1996
+1996
+1997
+1998
+1996
+1994 A
+1994 A
+1995
+1995
+1998
+1994
+1995
+1993
+2002 A
+1995
+2006 A
+1997 A
+1994 A
+1994 A
+1994
+1996
+1996 A
+1999 A
+1994
+2001 A
+1996
+1993 A
+1994 A
+1994
+2005 A
+1996
+1996
+1997
+1994 A
+1997
+1997
+1994
+1994
+
+24 dicembre
+15 luglio
+6 dicembre
+1° luglio
+13 giugno
+13 giugno
+13 giugno
+4 novembre
+13 luglio
+10 maggio
+26 settembre
+30 settembre
+17 ottobre
+30 novembre
+13 ottobre
+1° luglio
+11 maggio
+1° luglio
+27 giugno
+1° agosto
+15 marzo
+4 settembre
+20 settembre
+29 agosto
+31 agosto
+3 maggio
+15 luglio
+17 settembre
+18 novembre
+1° giugno
+2 maggio
+1° luglio
+1° luglio
+12 dicembre
+24 giugno
+15 aprile
+26 luglio
+26 ottobre
+1° luglio
+13 febbraio
+27 ottobre
+15 settembre
+15 settembre
+
 1999
 1994
 1994
@@ -2867,42 +3023,41 @@ Entrata in vigore
 1994
 1995
 1994
-31
+2002
+1995
+2006
+1997
+1994
+1994
+1994
+1996
+1996
+1999
+1994
+2001
+1996
+1994
+1994
+1994
+2005
+1996
+1996
+1997
+1994
+1997
+1997
+1994
+1994
 
 0.784.01
 
-Telecomunicazioni
+Unione internazionale delle telecomunicazioni - Costituzione
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Repubblica Dominicana
-Romania*
-Ruanda
-Russia*
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-San Marino
-Santa Sede*
-São Tomé e Príncipe
-Senegal*
-Serbia e Montenegro
-Seychelles
-Singapore*
-Siria
-Slovacchia
-Slovenia*
-Spagna*
-Sri Lanka*
-Stati Uniti*
-Sudafrica
-Sudan*
-Suriname*
-Svezia*
-Svizzera*
 Swaziland*
 Tagikistan
 Tanzania
@@ -2923,32 +3078,9 @@ Vanuatu
 Venezuela*
 Vietnam*
 Yemen*
+Zambia*
+Zimbabwe
 
-23 aprile
-29 novembre
-27 giugno
-1° agosto
-4 settembre
-20 settembre
-29 agosto
-31 agosto
-3 maggio
-15 luglio
-18 novembre
-1° giugno
-17 settembre
-2 maggio
-14 dicembre
-1° luglio
-12 dicembre
-15 aprile
-26 luglio
-26 ottobre
-30 giugno
-13 febbraio
-27 ottobre
-15 settembre
-15 settembre
 5 ottobre
 19 luglio
 16 settembre
@@ -2969,36 +3101,13 @@ Yemen*
 17 settembre
 19 giugno
 5 ottobre
+12 ottobre
+5 dicembre
 
-32
+*
 
 Entrata in vigore
 
-2002 A
-1993
-2002 A
-1995
-1997 A
-1994 A
-1994 A
-1994
-1996
-1996 A
-1994
-2001 A
-1999 A
-1996
-1993 A
-1994 A
-1994
-1996
-1996
-1997
-1994 A
-1997
-1997
-1994
-1994
 1998
 1994 A
 1998
@@ -3019,32 +3128,9 @@ Entrata in vigore
 1996
 1996
 1998
+1998
+1994
 
-23 aprile
-1° luglio
-27 giugno
-1° agosto
-4 settembre
-20 settembre
-29 agosto
-31 agosto
-3 maggio
-15 luglio
-18 novembre
-1° giugno
-17 settembre
-2 maggio
-1° luglio
-1° luglio
-12 dicembre
-15 aprile
-26 luglio
-26 ottobre
-1° luglio
-13 febbraio
-27 ottobre
-15 settembre
-15 settembre
 5 ottobre
 19 luglio
 16 settembre
@@ -3065,32 +3151,9 @@ Entrata in vigore
 17 settembre
 19 giugno
 5 ottobre
+12 ottobre
+5 dicembre
 
-2002
-1994
-2002
-1995
-1997
-1994
-1994
-1994
-1996
-1996
-1994
-2001
-1999
-1996
-1994
-1994
-1994
-1996
-1996
-1997
-1994
-1997
-1997
-1994
-1994
 1998
 1994
 1998
@@ -3111,32 +3174,6 @@ Entrata in vigore
 1996
 1996
 1998
-
-0.784.01
-
-Unione internazionale delle telecomunicazioni - Costituzione
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Zambia*
-Zimbabwe
-
-12 ottobre
-5 dicembre
-
-*
-
-Entrata in vigore
-
-1998
-1994
-
-12 ottobre
-5 dicembre
-
 1998
 1994
 

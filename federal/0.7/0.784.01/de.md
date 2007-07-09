@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Konstitution der Internationalen Fernmeldeunion vom 22. Dezember 1992 (mit Anlage)"
 lang: "de"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20060117/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20060117-de-pdf-a.pdf"
+version: "2007-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20070710/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20070710-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19943
 Schweizerische Ratifikationsurkunde hinterlegt am 15. September 1994
 In Kraft getreten für die Schweiz am 15. September 1994
 
-(Stand am 3. Oktober 2006)
+(Stand am 10. Juli 2007)
 
 Präambel
 1
@@ -2165,18 +2165,20 @@ Nachrichten mittels Sprache bestimmt ist.
 
 Fernmeldeverkehr
 
-Geltungsbereich am 12. November 2004
+Geltungsbereich am 10. Juli 200714
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien*
 Andorra
+Angola
 Äquatorialguinea
 Argentinien*
 Armenien
@@ -2205,18 +2207,14 @@ China*
 Hongkong
 Macau
 Costa Rica
-Côte d’Ivoire*
+Côte d'Ivoire*
 Dänemark*
 Deutschland*
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
-El Salvador
-Eritrea
-Estland*
-Fidschi*
 
+5. November 2006
 15. Mai
 1996
 15. Oktober
@@ -2225,6 +2223,7 @@ Fidschi*
 1996
 24. Januar
 1994 B
+10. November 2006 B
 21. September 2002 B
 17. November 1997
 29. September 1995 B
@@ -2282,17 +2281,8 @@ Fidschi*
 2002 B
 10. März
 1997
-1. August
-1994 B
-25. Mai
-1998
-31. Januar
-1994 B
-23. Januar
-1996
-11. Oktober
-1998
 
+5. November 2006
 15. Mai
 1996
 15. Oktober
@@ -2301,6 +2291,7 @@ Fidschi*
 1996
 1. Juli
 1994
+10. November 2006
 21. September 2002
 17. November 1997
 29. September 1995
@@ -2359,18 +2350,13 @@ Fidschi*
 2002
 10. März
 1997
-1. August
-1994
-25. Mai
-1998
-1. Juli
-1994
-23. Januar
-1996
-11. Oktober
-1998
+
+14
 
 30
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.784.01
 
@@ -2381,8 +2367,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Ecuador
+El Salvador
+Eritrea
+Estland*
+Fidschi*
 Finnland*
 Frankreich*
 Gabun*
@@ -2399,6 +2390,7 @@ Heiliger Stuhl*
 Honduras
 Indien*
 Indonesien*
+Irak
 Iran*
 Irland*
 Island*
@@ -2416,19 +2408,23 @@ Kasachstan
 Katar*
 Kenia*
 Kirgisistan
+Kiribati
 Kolumbien*
 Komoren
 Kongo (Brazzaville)
 Korea (Nord-)*
 Korea (Süd-)*
-Kroatien
-Kuba*
-Kuwait*
-Laos
-Lesotho*
-Lettland*
-Libanon*
 
+1. August
+1994 B
+25. Mai
+1998
+31. Januar
+1994 B
+23. Januar
+1996
+11. Oktober
+1998
 30. Mai
 1996
 18. Mai
@@ -2457,6 +2453,8 @@ Libanon*
 3. November 1995
 16. April
 1996
+8. Februar
+2006 B
 11. Juli
 1996
 16. Oktober
@@ -2489,6 +2487,8 @@ Libanon*
 1994
 29. Juni
 1994 B
+10. Januar
+2007 B
 2. April
 1997
 11. August
@@ -2499,20 +2499,17 @@ Libanon*
 1994
 5. August
 1994
-3. Juni
-1994
-25. November 1996
-6. Juni
-1997
-24. Januar
-1994 B
-22. März
-2002
-1. Juni
-2001
-3. August
-1998
 
+1. August
+1994
+25. Mai
+1998
+1. Juli
+1994
+23. Januar
+1996
+11. Oktober
+1998
 30. Mai
 1996
 1. Juli
@@ -2541,6 +2538,8 @@ Libanon*
 3. November 1995
 16. April
 1996
+8. Februar
+2006
 11. Juli
 1996
 16. Oktober
@@ -2573,6 +2572,8 @@ Libanon*
 1994
 1. Juli
 1994
+10. Januar
+2007
 2. April
 1997
 11. August
@@ -2583,19 +2584,6 @@ Libanon*
 1994
 5. August
 1994
-1. Juli
-1994
-25. November 1996
-6. Juni
-1997
-1. Juli
-1994
-22. März
-2002
-1. Juni
-2001
-3. August
-1998
 31
 
 0.784.01
@@ -2607,8 +2595,16 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kroatien
+Kuba*
+Kuwait*
+Laos
+Lesotho*
+Lettland*
+Libanon*
+Libyen
 Liechtenstein*
 Litauen*
 Luxemburg*
@@ -2628,6 +2624,7 @@ Mikronesien
 Moldau
 Monaco*
 Mongolei*
+Montenegro
 Mosambik
 Myanmar*
 Namibia*
@@ -2645,16 +2642,22 @@ Oman*
 Pakistan*
 Panama*
 Papua-Neuguinea*
-Paraguay
-Peru*
-Philippinen*
-Polen
-Portugal*
-Ruanda
-Rumänien*
-Russland*
-Sambia*
 
+3. Juni
+1994
+25. November 1996
+6. Juni
+1997
+24. Januar
+1994 B
+22. März
+2002
+1. Juni
+2001
+3. August
+1998
+10. Juli
+2007 B
 2. Januar
 1995
 28. März
@@ -2691,6 +2694,8 @@ Sambia*
 1997
 4. Juni
 1997
+21. Juni
+2006 B
 19. September 1994 B
 5. Oktober
 1998
@@ -2719,21 +2724,22 @@ Sambia*
 1998
 10. Mai
 1996
-26. September 1994 B
-30. September 1994 B
-23. Mai
-1996
-17. Oktober
-1995
-30. November 1995
-27. Juni
-2002 B
-29. November 1993
-1. August
-1995
-12. Oktober
-1998
 
+1. Juli
+1994
+25. November 1996
+6. Juni
+1997
+1. Juli
+1994
+22. März
+2002
+1. Juni
+2001
+3. August
+1998
+10. Juli
+2007
 2. Januar
 1995
 28. März
@@ -2772,6 +2778,8 @@ Sambia*
 1997
 4. Juni
 1997
+21. Juni
+2006
 19. September 1994
 5. Oktober
 1998
@@ -2800,21 +2808,6 @@ Sambia*
 1998
 10. Mai
 1996
-26. September 1994
-30. September 1994
-23. Mai
-1996
-17. Oktober
-1995
-30. November 1995
-27. Juni
-2002
-1. Juli
-1994
-1. August
-1995
-12. Oktober
-1998
 
 32
 
@@ -2827,8 +2820,17 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Paraguay
+Peru*
+Philippinen*
+Polen
+Portugal*
+Ruanda
+Rumänien*
+Russland*
+Sambia*
 Samoa
 San Marino
 São Tomé und Príncipe
@@ -2836,14 +2838,16 @@ Saudi-Arabien*
 Schweden*
 Schweiz*
 Senegal*
-Serbien und Montenegro
+Serbien
 Seychellen
 Simbabwe
 Singapur*
 Slowakei
 Slowenien*
+Somalia
 Spanien*
 Sri Lanka*
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
@@ -2863,18 +2867,21 @@ Tunesien*
 Türkei*
 Turkmenistan
 Tuvalu
-Uganda
-Ukraine*
-Ungarn*
-Uruguay*
-Usbekistan
-Vanuatu
-Venezuela*
-Vereinigte Arabische Emirate*
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Vietnam*
 
+26. September 1994 B
+30. September 1994 B
+23. Mai
+1996
+17. Oktober
+1995
+30. November 1995
+27. Juni
+2002 B
+29. November 1993
+1. August
+1995
+12. Oktober
+1998
 29. August
 1994 B
 31. August
@@ -2895,10 +2902,14 @@ Vietnam*
 1. Juli
 1994 B
 12. Dezember 1994
+24. Juni
+2005 B
 15. April
 1996
 26. Juli
 1996
+15. März
+2006 B
 4. September 1997 B
 20. September 1994 B
 30. Juni
@@ -2930,26 +2941,22 @@ Vietnam*
 1994 B
 15. August
 1996 B
-27. Juli
-1994 B
-4. August
-1994
-14. November 1997
-1. Oktober
-1998
-22. September 1994 B
-13. Oktober
-1998 B
-17. September 1996
-2. August
-1995
-26. Oktober
-1997
-27. Juni
-1994
-19. Juni
-1996
 
+26. September 1994
+30. September 1994
+23. Mai
+1996
+17. Oktober
+1995
+30. November 1995
+27. Juni
+2002
+1. Juli
+1994
+1. August
+1995
+12. Oktober
+1998
 29. August
 1994
 31. August
@@ -2970,10 +2977,14 @@ Vietnam*
 1. Juli
 1994
 12. Dezember 1994
+24. Juni
+2005
 15. April
 1996
 26. Juli
 1996
+15. März
+2006
 4. September 1997
 20. September 1994
 1. Juli
@@ -3006,25 +3017,6 @@ Vietnam*
 1994
 15. August
 1996
-27. Juli
-1994
-4. August
-1994
-14. November 1997
-1. Oktober
-1998
-22. September 1994
-13. Oktober
-1998
-17. September 1996
-2. August
-1995
-26. Oktober
-1997
-1. Juli
-1994
-19. Juni
-1996
 33
 
 0.784.01
@@ -3036,15 +3028,69 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Uganda
+Ukraine*
+Ungarn*
+Uruguay*
+Usbekistan
+Vanuatu
+Vatikanstadt
+Venezuela*
+Vereinigte Arabische Emirate*
+Vereinigte Staaten*
+Vereinigtes Königreich*
+Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+27. Juli
+1994 B
+4. August
+1994
+14. November 1997
+1. Oktober
+1998
+22. September 1994 B
+13. Oktober
+1998 B
+3. Mai
+1996
+17. September 1996
+2. August
+1995
+26. Oktober
+1997
+27. Juni
+1994
+19. Juni
+1996
 11. Mai
 1995
 1. November 1995
 
+27. Juli
+1994
+4. August
+1994
+14. November 1997
+1. Oktober
+1998
+22. September 1994
+13. Oktober
+1998
+3. Mai
+1996
+17. September 1996
+2. August
+1995
+26. Oktober
+1997
+1. Juli
+1994
+19. Juni
+1996
 11. Mai
 1995
 1. November 1995
