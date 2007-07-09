@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convenzione dell'Unione internazionale delle telecomunicazioni, del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20060117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20060117-it-pdf-a.pdf"
+version: "2007-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20070710/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20070710-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 giugno 19943
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 3 ottobre 2006)
+(Stato 10 luglio 2007)
 
 Capitolo I
 Funzionamento dell’Unione
@@ -1182,9 +1182,11 @@ Unione internazionale delle telecomunicazioni – Conv.
 
 174
 
+(2)
+
 0.784.02
 
-(2) trattandosi del Comitato del Regolamento delle radiocomunicazioni;
+trattandosi del Comitato del Regolamento delle radiocomunicazioni;
 a) elabora progetti di regole di procedura e li sottopone per approvazione
 al Comitato del Regolamento delle radiocomunicazioni; tali progetti e
 regole di procedura comportano, tra l’altro, metodi di calcolo ed i dati
@@ -4049,15 +4051,19 @@ dell’Unione.
 
 Unione internazionale delle telecomunicazioni – Conv.
 
-Campo d’applicazione il 10 novembre 2004
+Campo d'applicazione il 10 luglio 200717
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Afghanistan
 Albania
 Algeria*
 Andorra
+Angola
 Arabia Saudita*
 Argentina*
 Armenia
@@ -4068,13 +4074,13 @@ Bahamas
 Bahrein*
 Bangladesh
 Barbados
+Belarus*
 Belgio*
 Belize
 Benin*
 Bhutan
-Bielorussia*
 Bolivia
-Bosnia - Erzegovina
+Bosnia e Erzegovina
 Botswana
 Brasile
 Brunei*
@@ -4085,192 +4091,156 @@ Cambogia
 Camerun*
 Canada*
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile*
 Cina*
 Hong Kong
 Macao
 Cipro*
-Colombia*
-Comore
-Congo (Brazzaville)
-Corea (Nord)*
-Corea (Sud)*
-Costa d’Avorio*
+Città del Vaticano
 
+5 novembre 2006
 15 ottobre
+1999
 13 agosto
+1996
 24 gennaio
-8 ottobre
-17 novembre
-29 settembre
-29 settembre
-23 ottobre
-3 agosto
-4 agosto
-12 luglio
-28 luglio
-28 luglio
-18 agosto
-9 novembre
-24 aprile
-16 aprile
-15 giugno
-30 dicembre
-2 settembre
-12 ottobre
-19 ottobre
-20 novembre
-9 settembre
-21 ottobre
-9 novembre
-14 agosto
-18 aprile
-21 giugno
-27 aprile
-25 agosto
-2 settembre
-15 luglio
-6 giugno
-3 luglio
-1° novembre
-2 aprile
-11 agosto
-9 agosto
-9 agosto
-5 agosto
-22 marzo
-
-Entrata in vigore
-
-1999
-1996
 1994 A
+10 novembre 2006 A
+8 ottobre
 1997
+17 novembre 1997
+29 settembre 1995 A
+29 settembre 1994
+23 ottobre
 1997
-1995 A
-1994
-1997
+3 agosto
 2000 A
-1994
-1996
-1994 A
-1998
-1997
-1993 A
-1997
-1996
-1994
-1993 A
-1994 A
-1998
-1998
-1996
-1994
-1994
-1998
-1997 A
-1995
-1993
-1998
-1997
-1998
-1997
-1997
-1999
-1995
-1997
-1998
-1994 A
-1994
-1994
-1996
-
-15 ottobre
-13 agosto
-1° luglio
-8 ottobre
-17 novembre
-29 settembre
-29 settembre
-23 ottobre
-3 agosto
 4 agosto
+1994
 12 luglio
+1996
 28 luglio
+1994 A
 28 luglio
+1998
+15 giugno
+1994
 18 agosto
-1° luglio
+1997
+9 novembre 1993 A
 24 aprile
+1997
 16 aprile
-1° luglio
-1° luglio
-2 settembre
+1996
+30 dicembre 1993 A
+2 settembre 1994 A
 12 ottobre
+1998
 19 ottobre
-20 novembre
-9 settembre
+1998
+20 novembre 1996
+9 settembre 1994
 21 ottobre
-9 novembre
+1994
+9 novembre 1998
 14 agosto
+1997 A
 18 aprile
-1° luglio
+1995
+21 giugno
+1993
 27 aprile
+1998
+29 agosto
+1994 A
 25 agosto
-2 settembre
+1997
+2 settembre 1998
 15 luglio
-1° luglio
-20 dicembre
-1° novembre
-2 aprile
-11 agosto
-9 agosto
-9 agosto
-5 agosto
-22 marzo
+1997
+6 giugno
+1997
+3 luglio
+1999
+1° novembre 1995
+3 maggio
+1996
 
+5 novembre 2006
+15 ottobre
 1999
+13 agosto
 1996
+1° luglio
 1994
+10 novembre 2006
+8 ottobre
 1997
+17 novembre 1997
+29 settembre 1995
+29 settembre 1994
+23 ottobre
 1997
-1995
-1994
-1997
+3 agosto
 2000
+4 agosto
 1994
+12 luglio
 1996
+28 luglio
 1994
+28 luglio
 1998
-1997
+1° luglio
 1994
+18 agosto
 1997
+1° luglio
+1994
+24 aprile
+1997
+16 aprile
 1996
+1° luglio
 1994
-1994
-1994
+2 settembre 1994
+12 ottobre
 1998
+19 ottobre
 1998
-1996
+20 novembre 1996
+9 settembre 1994
+21 ottobre
 1994
-1994
-1998
+9 novembre 1998
+14 agosto
 1997
+18 aprile
 1995
+1° luglio
 1994
+27 aprile
 1998
-1997
-1998
-1997
-1997
-1999
-1995
-1997
-1998
+29 agosto
 1994
-1994
-1994
+25 agosto
+1997
+2 settembre 1998
+15 luglio
+1997
+1° luglio
+1997
+20 dicembre 1999
+1° novembre 1995
+3 maggio
 1996
+
+17
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 57
 
@@ -4283,11 +4253,18 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Colombia*
+Comore
+Congo (Brazzaville)
+Corea (Nord)*
+Corea (Sud)*
 Costa Rica
+Côte d'Ivoire*
 Croazia
 Cuba*
 Danimarca*
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -4319,20 +4296,21 @@ Honduras
 India*
 Indonesia*
 Iran*
+Iraq
 Irlanda*
-Islanda*
-Isole Marshall
-Israele*
-Italia*
-Kazakistan
-Kenya*
-Kirghizistan
 
+2 aprile
+11 agosto
+9 agosto
+9 agosto
+5 agosto
 20 agosto
+22 marzo
 3 giugno
 25 novembre
 18 giugno
 28 ottobre
+23 aprile
 1° agosto
 15 maggio
 25 maggio
@@ -4364,24 +4342,25 @@ Kirghizistan
 3 novembre
 16 aprile
 11 luglio
+8 febbraio
 16 ottobre
-17 novembre
-22 febbraio
-25 agosto
-3 maggio
-5 settembre
-25 agosto
-29 giugno
 
 58
 
 Entrata in vigore
 
+1997
+1998
+1994 A
+1994
+1994
 2002 A
+1996
 1994
 1996
 1993
 1996 A
+2002 A
 1994 A
 1996
 1998
@@ -4413,20 +4392,21 @@ Entrata in vigore
 1995
 1996
 1996
+2006 A
 1996
-1997
-1996 A
-1994
-1996
-1994 A
-1994
-1994 A
 
+2 aprile
+11 agosto
+9 agosto
+9 agosto
+5 agosto
 20 agosto
+22 marzo
 1° luglio
 25 novembre
 1° luglio
 28 ottobre
+23 aprile
 1° agosto
 15 maggio
 25 maggio
@@ -4458,20 +4438,21 @@ Entrata in vigore
 3 novembre
 16 aprile
 11 luglio
+8 febbraio
 16 ottobre
-17 novembre
-22 febbraio
-25 agosto
-3 maggio
-5 settembre
-25 agosto
-1° luglio
 
+1997
+1998
+1994
+1994
+1994
 2002
-1994
 1996
 1994
 1996
+1994
+1996
+2002
 1994
 1996
 1998
@@ -4503,14 +4484,8 @@ Entrata in vigore
 1995
 1996
 1996
+2006
 1996
-1997
-1996
-1994
-1996
-1994
-1994
-1994
 
 0.784.02
 
@@ -4521,11 +4496,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Islanda*
+Isole Marshall
+Israele*
+Italia*
+Kazakstan
+Kenya*
+Kirghizistan
+Kiribati
 Kuwait*
 Laos
 Lesotho*
 Lettonia*
 Libano*
+Libia
 Liechtenstein*
 Lituania*
 Lussemburgo*
@@ -4544,6 +4528,7 @@ Micronesia
 Moldova
 Monaco*
 Mongolia*
+Montenegro
 Mozambico
 Myanmar*
 Namibia*
@@ -4556,21 +4541,21 @@ Nuova Zelanda*
 Oman*
 Paesi Bassi*
 Antille olandesi
-Aruba
-Pakistan*
-Panama*
-Papua Nuova Guinea*
-Paraguay
-Perù*
-Polonia
-Portogallo*
-Qatar*
 
+17 novembre
+22 febbraio
+25 agosto
+3 maggio
+5 settembre
+25 agosto
+29 giugno
+10 gennaio
 6 giugno
 24 gennaio
 22 marzo
 1° giugno
 3 agosto
+10 luglio
 2 gennaio
 28 marzo
 5 febbraio
@@ -4589,6 +4574,7 @@ Qatar*
 18 febbraio
 5 agosto
 4 giugno
+21 giugno
 19 settembre
 5 ottobre
 4 agosto
@@ -4601,23 +4587,23 @@ Qatar*
 18 maggio
 13 giugno
 13 giugno
-13 giugno
-4 novembre
-13 luglio
-10 maggio
-26 settembre
-30 settembre
-17 ottobre
-30 novembre
-13 ottobre
 
 Entrata in vigore
 
+1997
+1996 A
+1994
+1996
+1994 A
+1994
+1994 A
+2007 A
 1997
 1994 A
 2002
 2001
 1998
+2007
 1995
 2000
 1997
@@ -4636,6 +4622,7 @@ Entrata in vigore
 1997
 1997
 1997
+2006 A
 1994 A
 1998
 1994 A
@@ -4648,21 +4635,21 @@ Entrata in vigore
 1994
 1996
 1996
-1996
-1997
-1998
-1996
-1994 A
-1994 A
-1995
-1995
-1998
 
+17 novembre
+22 febbraio
+25 agosto
+3 maggio
+5 settembre
+25 agosto
+1° luglio
+10 gennaio
 6 giugno
 1° luglio
 22 marzo
 1° giugno
 3 agosto
+10 luiglio
 2 gennaio
 28 marzo
 5 febbraio
@@ -4681,6 +4668,7 @@ Entrata in vigore
 18 febbraio
 5 agosto
 4 giugno
+21 giugno
 19 settembre
 5 ottobre
 4 agosto
@@ -4693,21 +4681,21 @@ Entrata in vigore
 1° luglio
 13 giugno
 13 giugno
-13 giugno
-4 novembre
-13 luglio
-10 maggio
-26 settembre
-30 settembre
-17 ottobre
-30 novembre
-13 ottobre
 
+1997
+1996
+1994
+1996
+1994
+1994
+1994
+2007
 1997
 1994
 2002
 2001
 1998
+2007
 1995
 2000
 1997
@@ -4726,6 +4714,7 @@ Entrata in vigore
 1997
 1997
 1997
+2006
 1994
 1998
 1994
@@ -4738,16 +4727,6 @@ Entrata in vigore
 1994
 1996
 1996
-1996
-1997
-1998
-1996
-1994
-1994
-1995
-1995
-1998
-
 59
 
 0.784.02
@@ -4759,22 +4738,30 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Aruba
+Pakistan*
+Panama*
+Papua Nuova Guinea*
+Paraguay
+Perù*
+Polonia
+Portogallo*
+Qatar
 Regno Unito*
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania*
 Ruanda
 Russia*
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
 San Marino
 Santa Sede*
 São Tomé e Príncipe
+Seicelle
 Senegal*
-Serbia e Montenegro
-Seychelles
+Serbia
 Singapore*
 Siria
 Slovacchia
@@ -4796,30 +4783,31 @@ Tonga
 Trinidad e Tobago
 Tunisia*
 Turchia*
-Turkmenistan
-Tuvalu
-Ucraina*
-Uganda
-Ungheria*
-Uruguay*
-Uzbekistan
 
+13 giugno
+4 novembre
+13 luglio
+10 maggio
+26 settembre
+30 settembre
+17 ottobre
+30 novembre
+13 ottobre
 27 giugno
 11 maggio
-29 agosto
-23 aprile
 29 novembre
 27 giugno
 1° agosto
+15 marzo
 5 settembre
 20 settembre
 29 agosto
 31 agosto
 3 maggio
 15 luglio
+17 settembre
 18 novembre
 1° giugno
-17 settembre
 2 maggio
 14 dicembre
 1° luglio
@@ -4841,34 +4829,35 @@ Uzbekistan
 20 settembre
 27 ottobre
 3 maggio
-27 aprile
-15 agosto
-4 agosto
-27 luglio
-14 novembre
-1° ottobre
-22 settembre
 
 60
 
 Entrata in vigore
 
+1996
+1997
+1998
+1996
+1994 A
+1994 A
+1995
+1995
+1998
 1994
 1995
-1994 A
-2002 A
 1993
 2002 A
 1995
+2006 A
 1997 A
 1994 A
 1994 A
 1994
 1996
 1996 A
+1999 A
 1994
 2001 A
-1999 A
 1996
 1993 A
 1994 A
@@ -4890,30 +4879,31 @@ Entrata in vigore
 1994 A
 1997
 2000
-1994 A
-1996 A
-1994
-1994 A
-1997
-1998
-1994 A
 
+13 giugno
+4 novembre
+13 luglio
+10 maggio
+26 settembre
+30 settembre
+17 ottobre
+30 novembre
+13 ottobre
 1° luglio
 11 maggio
-29 agosto
-23 aprile
 1° luglio
 27 giugno
 1° agosto
+15 marzo
 5 settembre
 20 settembre
 29 agosto
 31 agosto
 3 maggio
 15 luglio
+17 settembre
 18 novembre
 1° giugno
-17 settembre
 2 maggio
 1° luglio
 1° luglio
@@ -4935,30 +4925,31 @@ Entrata in vigore
 20 settembre
 27 ottobre
 3 maggio
-1° luglio
-15 agosto
-4 agosto
-27 luglio
-14 novembre
-1° ottobre
-22 settembre
 
+1996
+1997
+1998
+1996
+1994
+1994
+1995
+1995
+1998
 1994
 1995
 1994
 2002
-1994
-2002
 1995
+2006
 1997
 1994
 1994
 1994
 1996
 1996
+1999
 1994
 2001
-1999
 1996
 1994
 1994
@@ -4980,13 +4971,6 @@ Entrata in vigore
 1994
 1997
 2000
-1994
-1996
-1994
-1994
-1997
-1998
-1994
 
 0.784.02
 
@@ -4997,6 +4981,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Turkmenistan
+Tuvalu
+Ucraina*
+Uganda
+Ungheria*
+Uruguay*
+Uzbekistan
 Vanuatu
 Venezuela*
 Vietnam*
@@ -5004,6 +4995,13 @@ Yemen*
 Zambia*
 Zimbabwe
 
+27 aprile
+15 agosto
+4 agosto
+27 luglio
+14 novembre
+1° ottobre
+22 settembre
 13 ottobre
 17 settembre
 19 giugno
@@ -5015,6 +5013,13 @@ Zimbabwe
 
 Entrata in vigore
 
+1994 A
+1996 A
+1994
+1994 A
+1997
+1998
+1994 A
 1998 A
 1996
 1996
@@ -5022,6 +5027,13 @@ Entrata in vigore
 1998
 1994
 
+1° luglio
+15 agosto
+4 agosto
+27 luglio
+14 novembre
+1° ottobre
+22 settembre
 13 ottobre
 17 settembre
 19 giugno
@@ -5029,6 +5041,13 @@ Entrata in vigore
 12 ottobre
 5 dicembre
 
+1994
+1996
+1994
+1994
+1997
+1998
+1994
 1998
 1996
 1996
