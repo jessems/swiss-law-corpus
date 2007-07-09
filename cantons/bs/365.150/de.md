@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.150"
 title: "Anordnungen betreffend das Halten von Hunden"
 lang: "de"
-version: "1985-04-14"
-source: "https://www.lexfind.ch/tolv/17321/de"
+version: "2007-07-10"
+source: "https://www.lexfind.ch/tolv/17323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3991"
 format: "pdf"
 ---
@@ -52,24 +52,24 @@ Gotthelf- und Gottfried Keller-Schulhaus
 Helvetiaplatz und Spielplatz
 Hochstrasse 101: Kinderspielplatz
 Horburgpark, ganzer Park
-Kannenfeldpark
-Kantonale Handelsschule
+
 1)
 
 Mit Ergänzungen vom 19. 12. 1979, 30. 6. 1980, 25. 5. 1981, vom 16. 3. 1984
 (wirksam seit 1. 4. 1984) und vom 3. 4. 1985 (wirksam seit 14. 4. 1985).
 2)
-Jetzt: § 3 der V vom 30. 3. 1982 (SG 365.110).
+Diese V ist aufgehoben. Massgebend ist jetzt die V betreffend das Halten von
+Hunden (Hundeverordnung) vom 10. 7. 2007 (SG 365.110).
 
 1
-1. 5. 1998
-
-49
+1. 10. 2007 77
 
 365.150
 
 Tierhaltung und Tierschutz
 
+Kannenfeldpark
+Kantonale Handelsschule
 Klosterfiechten: Kinderspielplatz
 Kronenplatz/Dorfstrasse
 Lange Erlen: Finnenbahn
@@ -118,8 +118,6 @@ Essiganlage
 Gemeindehaus, Anlage
 Gemeindehaus, Spielwiese
 Grenzacherweg (Anlage bei der Bettingerstrasse)
-Habermatten, Spielplatz
-Hackberg, Spielplatz
 
 2
 
@@ -127,6 +125,8 @@ Hundehaltung: Anordnungen des Veterinäramtes
 
 365.150
 
+Habermatten, Spielplatz
+Hackberg, Spielplatz
 Hebelschulhaus (Fussballmatte)
 Hinter der Mühle, Spielplatz
 Keltenweg/Gstaltenrainweg (Fussballmatte)
@@ -171,18 +171,16 @@ Hirzbrunnenpromenade (Abschnitt Allmendstrasse–BäumlihofGymnasium)
 Kasernenstrasse – Unterer Rheinweg (Promenade)
 Matthäuskirchplatz
 Nachtigallenwäldeli
-Oberer und Unterer Rheinweg
-Petersplatz: Fussweg um die Grünfläche herum
 3
 
-1. 5. 1998
-
-49
+1. 10. 2007 77
 
 365.150
 
 Tierhaltung und Tierschutz
 
+Oberer und Unterer Rheinweg
+Petersplatz: Fussweg um die Grünfläche herum
 Prattelerstrasse
 Rollschuhbahn Lehenmattstrasse
 Solitudepark
