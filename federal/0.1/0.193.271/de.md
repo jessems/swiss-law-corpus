@@ -4,8 +4,8 @@ sr: "0.193.271"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1242_1242_1242"
 title: "Fakultatives Protokoll vom 22. Dezember 1992 über die obligatorische Beilegung von Streitfällen, die die Konstitution der Internationalen Fernmeldeunion, die Konvention der Internationalen Fernmeldeunion und die Vollzugsordnungen betreffen"
 lang: "de"
-version: "2004-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1242_1242_1242/20040318/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1242_1242_1242-20040318-de-pdf-a.pdf"
+version: "2007-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1242_1242_1242/20070710/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1242_1242_1242-20070710-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,10 +23,10 @@ Von der Bundesversammlung genehmigt am 14. Juni 19942,
 Schweizerische Ratifikationsurkunde hinterlegt am 15. September 1994
 In Kraft getreten für die Schweiz am 15. September 1994
 
-(Stand am 22. Juni 2004)
+(Stand am 10. Juli 2007)
 
 Bei der Unterzeichnung, der Konstitution der Internationalen Fernmeldeunion3 und
-der Konvention der Internationalen Fernmeldeunion (Genf 1992)4 haben die unterzeichneten Regierungsbevollmachtigten dieses fakultative Protokoll über die obligatorische Beilegung von Streitfällen unterschrieben.
+der Konvention der Internationalen Fernmeldeunion (Genf 1992)4 haben die unterzeichneten Regierungsbevollmächtigten dieses fakultative Protokoll über die obligatorische Beilegung von Streitfällen unterschrieben.
 Die Mitglieder der Union, die Partei dieses fakultativen Protokolls sind,
 in dem Wunsch, für die Beilegung eines Streitfalls, der sich auf die Auslegung oder
 die Anwendung, der Konstitution, der Konvention oder der in Artikel 4 der Konstitution genannten Vollzugsordnung bezieht, für sich das Zwangsschiedsverfahren in
@@ -36,9 +36,10 @@ Art. 1
 Falls keines der in Artikel 56 der Konstitution erwähnten Verfahren in gemeinsamen Einvernehmen gewählt worden ist, werden die Streitfälle, die sich auf die
 Auslegung oder die Anwendung der Konstitution, der Konvention oder der in Artikel 4 der Konstitution genannten Vollzugsordnung beziehen, auf’ Antrag einer der
 Parteien einem Zwangsschiedsverfahren unterworfen. Das Verfahren ist das in
-Artikel 41 der Konvention festgelegte; Absatz 5 (Nummer 511 ) dieses Artikels wird
+Artikel 41 der Konvention festgelegte; Absatz 5 (Nummer 511) dieses Artikels wird
 wie folgt ergänzt:
-«5. Jede der beiden streitenden Parteien benennt einen Schiedsrichter binnen drei Monaten nach Eingang der Mitteilung darüber, dass die Absicht besteht, ein Schiedsgericht in Anspruch zu nehmen. Hat nach Ablauf dieser
+«5. Jede der beiden streitenden Parteien benennt einen Schiedsrichter binnen drei Monaten nach Eingang der Mitteilung darüber, dass die Absicht
+besteht, ein Schiedsgericht in Anspruch zu nehmen. Hat nach Ablauf dieser
 Frist eine der beiden Parteien ihren Schiedsrichter nicht benannt, so wird
 dieser auf Antrag der anderen Partei vorn Generalsekretär benannt, der sich
 
@@ -103,9 +104,9 @@ d)
 
 den tatsächlichen Zeitpunkt einer Kündigung.
 
-0.193.271
-
 Internationale Fernmeldeunion
+
+0.193.271
 
 Zu Urkund dessen haben die Regierungsbevollmächtigten dieses Protokoll in
 arabischer, chinesischer, englischer, französischer, russischer und spanischer
@@ -114,55 +115,19 @@ einer Abweichung massgebend ist; diese Urschrift wird im Archiv der Internationa
 Geschehen zu Genf am 22. Dezember 1992.
 (Es folgen die Unterschriften)
 
-Verzeichnis der Vertragsstaaten am 1. Mai 1996
-Australien
-Belarus
-Belize
-Bosnien-Herzegowina
-Dänemark
-Estland
-Grossbritannien
-Guinea
-Japan
-Jordanien
-Jugoslawien
-Kanada
-Kenia
-Kongo
-Korea (Süd-)
-Laos
-Liechtenstein
-
-Malta
-Mauritius
-Mexiko
-Neuseeland
-Oman
-Peru
-San Marino
-Schweden
-Schweiz
-Simbabwe
-Slowenien
-Südafrika
-Togo
-Usbekistan
-Vereinigte Arabische Emirate
-Zypern
-
 3
 
 0.193.271
 
 Regelung internationaler Streitigkeiten
 
-Geltungsbereich des Protokolls am 18. März 2004
+Geltungsbereich am 10. Juli 20075
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Australien
@@ -188,25 +153,22 @@ Japan
 Jordanien
 Kanada
 Kenia
+Kiribati
 Kolumbien
 Kongo (Brazzaville)
 Korea (Süd-)
 Kuwait
 Laos
 Lettland
+Libyen
 Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Malta
 Mauritius
 Mexiko
 Monaco
-Neuseeland
-Niederlande
-Aruba
-Niederländische Antillen
-Oman
-Österreich
 
 15. Mai
 1996
@@ -250,6 +212,8 @@ Oman
 1993
 25. August
 1994
+10. Januar
+2007 B
 2. April
 1997
 9. August
@@ -262,8 +226,11 @@ Oman
 1994 B
 1. Juni
 2001
+10. Juli
+2007 B
 2. Januar
 1995
+7. Dezember 2006
 5. Februar
 1997
 3. Juni
@@ -273,17 +240,6 @@ Oman
 6. Dezember 1993 B
 27. September 1993
 5. August
-1997
-6. Dezember 1994
-13. Juni
-1996
-13. Juni
-1996
-13. Juni
-1996
-18. Mai
-1994
-23. Oktober
 1997
 
 15. Mai
@@ -329,6 +285,8 @@ Oman
 1994
 25. August
 1994
+10. Januar
+2007
 2. April
 1997
 9. August
@@ -341,8 +299,11 @@ Oman
 1994
 1. Juni
 2001
+10. Juli
+2007
 2. Januar
 1995
+7. Dezember 2006
 5. Februar
 1997
 3. Juni
@@ -355,19 +316,13 @@ Oman
 1994
 5. August
 1997
-6. Dezember 1994
-13. Juni
-1996
-13. Juni
-1996
-13. Juni
-1996
-1. Juli
-1994
-23. Oktober
-1997
+
+5
 
 4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.193.271
 
@@ -378,8 +333,14 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Neuseeland
+Niederlande
+Aruba
+Niederländische Antillen
+Oman
+Österreich
 Panama
 Peru
 Philippinen
@@ -387,7 +348,7 @@ Portugal
 San Marino
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Simbabwe
 Slowenien
 Südafrika
@@ -402,6 +363,17 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+6. Dezember 1994
+13. Juni
+1996
+13. Juni
+1996
+13. Juni
+1996
+18. Mai
+1994
+23. Oktober
+1997
 13. Juli
 1998
 30. September 1994 B
@@ -436,6 +408,17 @@ Zypern
 1996
 1. November 1995
 
+6. Dezember 1994
+13. Juni
+1996
+13. Juni
+1996
+13. Juni
+1996
+1. Juli
+1994
+23. Oktober
+1997
 13. Juli
 1998
 30. September 1994

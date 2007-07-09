@@ -4,8 +4,8 @@ sr: "0.193.271"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1242_1242_1242"
 title: "Protocollo facoltativo del 22 dicembre 1992 concernente la soluzione obbligatoria delle controversie relative alla Costituzione dell'Unione internazionale delle telecomunicazioni, alla Convenzione dell'Unione internazionale delle telecomunicazioni e ai Regolamenti amministrativi"
 lang: "it"
-version: "2004-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1242_1242_1242/20040318/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1242_1242_1242-20040318-it-pdf-a.pdf"
+version: "2007-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1242_1242_1242/20070710/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1242_1242_1242-20070710-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dalla Svizzera con strumento depositato il 15 settembre 19942
 Ratificato dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrato in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 22 giugno 2004)
+(Stato 10 luglio 2007)
 
 Al momento di procedere alla firma della Costituzione dell’Unione internazionale
 delle telecomunicazioni3 e della Convenzione dell’Unione internazionale delle
@@ -40,7 +40,8 @@ enumerate all’articolo 56 della Costituzione, le controversie relative all’i
 amministrativi di cui all’articolo 4 della Costituzione sono, a richiesta di una delle
 parti, sottoposte ad un arbitrato obbligatorio. La procedura è quella dell’articolo 41
 della Convenzione, il cui paragrafo 5 (n. 511) è completato come segue:
-«5. Entro tre mesi a decorrere dalla data di ricevimento della notifica della richiesta di arbitrato, ciascuna delle due Parti in causa nomina un arbitro. Se,
+«5. Entro tre mesi a decorrere dalla data di ricevimento della notifica della
+richiesta di arbitrato, ciascuna delle due Parti in causa nomina un arbitro. Se,
 allo scadere di questo termine, una delle Parti non ha nominato il suo arbitro,
 tale nomina è effettuata, su richiesta dell’altra parte, dal Segretario generale
 RU 1996 1242; FF 1994 I 982
@@ -64,12 +65,9 @@ che procede in conformità con le disposizioni dei numeri 509 e 510 della
 Convenzione.»
 Art. 2
 Il presente Protocollo sarà aperto alla firma dei Membri nel momento in cui essi
-firmeranno la Costituzione e la Convenzione. Esso sarà ratificato, accettato o
-approvato da ogni Membro firmatario secondo le sue regole costituzionali. Sarà
-aperto all’adesione di tutti i Membri parti alla Costituzione ed alla Convenzione e di
-tutti gli Stati che diverranno Membri dell’Unione. Lo strumento di ratifica, di
-accettazione, di approvazione o di adesione sarà depositato presso il Segretario
-generale.
+firmeranno la Costituzione e la Convenzione. Esso sarà ratificato, accettato o approvato da ogni Membro firmatario secondo le sue regole costituzionali. Sarà aperto
+all’adesione di tutti i Membri parti alla Costituzione ed alla Convenzione e di tutti
+gli Stati che diverranno Membri dell’Unione. Lo strumento di ratifica, di accettazione, di approvazione o di adesione sarà depositato presso il Segretario generale.
 Art. 3
 Il presente Protocollo entrerà in vigore, per le Parti che lo avranno ratificato, accettato, approvato o che vi avranno aderito, alla stessa data della Costituzione e della
 Convenzione, a condizione che almeno due strumenti di ratifica, di accettazione, di
@@ -118,21 +116,23 @@ Fatto a Ginevra, il 22 dicembre 1992.
 
 Componimento dei conflitti internazionali
 
-Campo d'applicazione del protocollo il 18 marzo 2004
+Campo d'applicazione il 10 luglio 20075
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
 Australia
 Austria
 Bahrein
 Barbados
-Bielorussia
+Belarus
 Belgio
 Belize
 Benin
-Bosnia - Erzegovina
+Bosnia e Erzegovina
 Botswana
 Canada
 Cile
@@ -155,198 +155,169 @@ Irlanda
 Islanda
 Italia
 Kenya
+Kiribati
 Kuwait
 Laos
 Lettonia
+Libia
 Liechtenstein
+Lituania
 Lussemburgo
 Madagascar
-Malta
-Mauritius
-Messico
-Monaco
-Nuova Zelanda
-Oman
 
-29 settembre
+29 settembre 1994
 23 ottobre
+1997
 12 luglio
+1996
 28 luglio
+1998
 15 giugno
+1994
 18 agosto
-7 dicembre
+1997
+7 dicembre 1993 A
 24 aprile
-2 settembre
+1997
+2 settembre 1994 A
 12 ottobre
+1998
 21 giugno
-2 settembre
-1° novembre
+1993
+2 settembre 1998
+1° novembre 1995
 2 aprile
+1997
 9 agosto
+1994 A
 5 agosto
+1994
 18 giugno
+1993
 15 maggio
+1996
 25 maggio
+1998
 2 agosto
+1995
 23 gennaio
+1996
 23 maggio
+1996
 30 maggio
+1996
 18 gennaio
+1995
 16 ottobre
-25 settembre
+1995
+25 settembre 1998
 5 agosto
+1994
 16 ottobre
-17 novembre
+1996
+17 novembre 1997
 3 maggio
+1996
 25 agosto
+1994
+10 gennaio
+2007 A
 6 giugno
+1997
 24 gennaio
+1994 A
 1° giugno
+2001
+10 luglio
+2007 A
 2 gennaio
+1995
+7 dicembre 2006
 5 febbraio
+1997
 3 giugno
-30 agosto
-6 dicembre
-27 settembre
+1996
+
+29 settembre 1994
+23 ottobre
+1997
+12 luglio
+1996
+28 luglio
+1998
+1° luglio
+1994
+18 agosto
+1997
+1° luglio
+1994
+24 aprile
+1997
+2 settembre 1994
+12 ottobre
+1998
+1° luglio
+1994
+2 settembre 1998
+1° novembre 1995
+2 aprile
+1997
+9 agosto
+1994
 5 agosto
-6 dicembre
-18 maggio
+1994
+1° luglio
+1994
+15 maggio
+1996
+25 maggio
+1998
+2 agosto
+1995
+23 gennaio
+1996
+23 maggio
+1996
+30 maggio
+1996
+18 gennaio
+1995
+16 ottobre
+1995
+25 settembre 1998
+5 agosto
+1994
+16 ottobre
+1996
+17 novembre 1997
+3 maggio
+1996
+25 agosto
+1994
+10 gennaio
+2007
+6 giugno
+1997
+1° luglio
+1994
+1° giugno
+2001
+10 luglio
+2007
+2 gennaio
+1995
+7 dicembre 2006
+5 febbraio
+1997
+3 giugno
+1996
+
+5
 
 4
 
-Entrata in vigore
-
-1994
-1997
-1996
-1998
-1994
-1997
-1993 A
-1997
-1994 A
-1998
-1993
-1998
-1995
-1997
-1994 A
-1994
-1993
-1996
-1998
-1995
-1996
-1996
-1996
-1995
-1995
-1998
-1994
-1996
-1997
-1996
-1994
-1997
-1994 A
-2001
-1995
-1997
-1996
-1995
-1993 A
-1993
-1997
-1994
-1994
-
-29 settembre
-23 ottobre
-12 luglio
-28 luglio
-1° luglio
-18 agosto
-1° luglio
-24 aprile
-2 settembre
-12 ottobre
-1° luglio
-2 settembre
-1° novembre
-2 aprile
-9 agosto
-5 agosto
-1° luglio
-15 maggio
-25 maggio
-2 agosto
-23 gennaio
-23 maggio
-30 maggio
-18 gennaio
-16 ottobre
-25 settembre
-5 agosto
-16 ottobre
-17 novembre
-3 maggio
-25 agosto
-6 giugno
-1° luglio
-1° giugno
-2 gennaio
-5 febbraio
-3 giugno
-30 agosto
-1° luglio
-1° luglio
-5 agosto
-6 dicembre
-1° luglio
-
-1994
-1997
-1996
-1998
-1994
-1997
-1994
-1997
-1994
-1998
-1994
-1998
-1995
-1997
-1994
-1994
-1994
-1996
-1998
-1995
-1996
-1996
-1996
-1995
-1995
-1998
-1994
-1996
-1997
-1996
-1994
-1997
-1994
-2001
-1995
-1997
-1996
-1995
-1994
-1994
-1997
-1994
-1994
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.193.271
 
@@ -357,15 +328,21 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Malta
+Maurizio
+Messico
+Monaco
+Nuova Zelanda
+Oman
 Paesi Bassi
-Antille Olandesi
+Antille olandesi
 Aruba
 Panama
 Perù
 Portogallo
 Regno Unito
 San Marino
-Serbia e Montenegro
+Serbia
 Slovenia
 Sudafrica
 Sudan
@@ -379,6 +356,12 @@ Uzbekistan
 Vietnam
 Zimbabwe
 
+30 agosto
+6 dicembre
+27 settembre
+5 agosto
+6 dicembre
+18 maggio
 13 giugno
 13 giugno
 13 giugno
@@ -403,6 +386,12 @@ Zimbabwe
 
 Entrata in vigore
 
+1995
+1993 A
+1993
+1997
+1994
+1994
 1996
 1996
 1996
@@ -425,6 +414,12 @@ Entrata in vigore
 1996
 1994
 
+30 agosto
+1° luglio
+1° luglio
+5 agosto
+6 dicembre
+1° luglio
 13 giugno
 13 giugno
 13 giugno
@@ -447,6 +442,12 @@ Entrata in vigore
 19 giugno
 5 dicembre
 
+1995
+1994
+1994
+1997
+1994
+1994
 1996
 1996
 1996
