@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.100"
 title: "Gesetz betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/13447/de"
+version: "2007-07-10"
+source: "https://www.lexfind.ch/tolv/13449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3257"
 format: "pdf"
 ---
@@ -104,7 +104,7 @@ Gerichtssitzungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 24
 
 1
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -255,7 +255,7 @@ des Gerichtsorganisationsgesetzes . . . . . . . . . . . . . . . . . . . . . . . 
 46
 
 3
-1. 1. 2007 75
+1. 10. 2007 77
 
 leer
 
@@ -309,7 +309,7 @@ Jahre 2003/2004ff. anwendbar. Abs. 5 in der Fassung des GRB vom 13. 9.
 Nr. 05.1795.02); Abs. 7 beigefügt durch den erstgenannten GRB vom 8. 1. 1997.
 
 5
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -410,7 +410,7 @@ des GRB vom 25. 10. 2001 (wirksam seit 9. 12. 2001).
 § 4d: Siehe Fussnote 9.
 
 7
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -504,7 +504,7 @@ Nr. 05.0699.02).
 19)
 
 9
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -607,7 +607,7 @@ seit 29. 6. 2003).
 § 10 Abs. 3 in der Fassung des GRB vom 20. 10. 1994 (wirksam seit 1. 1. 1995).
 
 11
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -692,7 +692,7 @@ Abs. 5. Abs. 6 aufgehoben durch GRB vom 17. 1. 1990 (wirksam seit 4. 3. 1990).
 Abs. 3 in der Fassung von § 205 der Strafprozessordnung vom 8. 1. 1997 (wirksam seit 1. 1. 1998, SG 257.100).
 
 13
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -786,7 +786,7 @@ seit 1. 1. 1997); Abs. 3 in der Fassung von § 37 Ziff. 9 des Lohngesetzes vom
 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 15
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -871,7 +871,7 @@ des GRB vom 26. 6. 1996 (wirksam seit 1. 1. 1997); dadurch wurden die bisherigen
 8. 2. 1968.
 
 17
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -963,7 +963,7 @@ Die Erledigung durch Strafbefehl bleibt vorbehalten.
 § 34: Siehe Fussnote 57.
 
 19
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1052,7 +1052,7 @@ seit 13. 7. 2006, publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissi
 63)
 
 21
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1139,7 +1139,7 @@ Die Kammern des Gerichtes als solche können nicht abgelehnt werden.
 Anwesenheit von drei Mitgliedern genügt.
 
 23
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1231,7 +1231,7 @@ Eingaben von ungebührlichem Inhalt sind an die Partei mit Ansetzung einer Frist
 15. 5. 2002 (wirksam seit 30. 6. 2002, SG 291.100).
 
 25
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1312,7 +1312,7 @@ vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Abs. 1 in der Fassung
 von Abschn. II des GRB vom 14. 5. 2003 (wirksam seit 29. 6. 2003).
 
 27
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1394,7 +1394,6 @@ vom 25. Juni 198286)
 (Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern
 und Anspruchsberechtigten gemäss Art. 73 BVG, Art. 89bis
 Abs. 6 ZGB),
-
 80)
 
 § 56: Abs. 1 geändert durch § 205 der Strafprozessordnung vom 8. 1. 1997
@@ -1409,7 +1408,9 @@ SG 154.200).
 82)
 § 56a samt Titel: Siehe Fussnote 81. Lit. a, 7. Lemma, und lit. b, letztes Lemma,
 in der Fassung von Abschn. II des GRB vom 19. 11. 2003 (wirksam seit 4. 1.
-2004).
+2004); lit. b. 4. Lemma in der Fassung von § 30 Ziff. 2 des Auflösungsgesetzes
+KAHV vom 9. 5. 2007 (wirksam seit 10. 7. 2007, SG 832.150; Ratschlag Nr.
+05.1927.02, Kommissionsbericht Nr. 05.1927.03).
 83)
 SR 831.10.
 84)
@@ -1420,7 +1421,7 @@ SR 831.30.
 SR 831.40.
 
 29
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1500,9 +1501,10 @@ vom 20. November 198497)
 – des Gesetzes über die Kinderzulagen für Arbeitnehmer
 vom 12. April 196298)
 (Beschwerden gegen Verfügungen gemäss § 20 des Gesetzes),
-– des Gesetzes betreffend kantonale Alters- und Hinterlassenenversicherung (Auslauf der Versicherung)
-vom 19. Dezember 196899)
-(Beschwerden gegen Verfügungen gemäss § 26 des Gesetzes),
+– des Gesetzes über die Auflösung der kantonalen Alters- und
+Hinterlassenenversicherung im Kanton Basel-Stadt von 1930
+(Auflösungsgesetz KAHV)
+vom 9. Mai 200799)
 – des Gesetzes über die Einführung des Bundesgesetzes über die
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen
 Beihilfen (EG/ELG)
@@ -1521,7 +1523,7 @@ SG 166.110.
 98)
 SG 820.100.
 99)
-SG 832.100.
+SG 832.150.
 100)
 SG 832.700.
 101)
@@ -1530,7 +1532,7 @@ SG 834.400.
 97)
 
 31
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1608,7 +1610,7 @@ Sinngemässe Anwendung weiterer Bestimmungen dieses Gesetzes
 108)
 
 33
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1701,7 +1703,7 @@ Diese Erhöhung wurde mit GRB vom 18. 10. 2006 um eine weitere Amtszeit
 (1. 1. 2007–31. 12. 2012) verlängert.
 
 35
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1788,7 +1790,7 @@ Lohngesetzes vom 12. 11. 1970; Abs. 1 geändert durch § 44 lit. d des Personalg
 § 68 Abs. 2 in der Fassung von § 37 Ziff. 9 des Lohngesetzes vom 12. 11. 1970.
 
 37
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1870,7 +1872,7 @@ Ziff. 5 in der Fassung des GRB vom 20. 9. 1989 (wirksam seit 5. 11. 1989).
 (wirksam seit 1. 1. 1998, SG 257.100).
 
 39
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -1954,7 +1956,7 @@ denselben GRB.
 vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
 
 41
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -2036,7 +2038,7 @@ bleibt vorbehalten.
 134)
 
 43
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
@@ -2096,7 +2098,7 @@ Erste Amtsdauer des Sozialversicherungsgerichts139)
 § 85 samt Titel begefügt durch Abschn. II des Sozialversicherungsgerichtsgesetzes vom 9. 5. 2001 (wirksam seit 1. 5. 2002, SG 154.200).
 
 45
-1. 1. 2007 75
+1. 10. 2007 77
 
 154.100
 
