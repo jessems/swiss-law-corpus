@@ -4,8 +4,8 @@ sr: "0.193.271"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1242_1242_1242"
 title: "Protocole facultatif du 22 décembre 1992 concernant le règlement obligatoire des différends relatifs à la constitution de l'Union internationale des télécommunications, à la convention de l'Union internationale des télécommunications et aux règlements administratifs"
 lang: "fr"
-version: "2004-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1242_1242_1242/20040318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1242_1242_1242-20040318-fr-pdf-a.pdf"
+version: "2007-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1242_1242_1242/20070710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1242_1242_1242-20070710-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 14 juin 19941
 Instrument de ratification déposé par la Suisse le 15 septembre 1994
 Entré en vigueur pour la Suisse le 15 septembre 1994
 
-(Etat le 22 juin 2004)
+(Etat le 10 juillet 2007)
 
 Au moment de procéder à la signature de la Constitution de l’Union internationale
 des télécommunications2 et de la Convention de l’Union internationale des télécommunications3 (Genève, 1992), les plénipotentiaires soussignés ont signé le présent
@@ -42,8 +42,9 @@ prévus à l’art. 4 de la Constitution sont, à la demande d’une des parties
 arbitrage obligatoire. La procédure est celle de l’art. 41 de la Convention, dont le
 par. 5 (numéro 511) est complété comme il suit:
 «5. Dans le délai de trois mois à compter de la date de réception de la notification de la demande d’arbitrage, chacune des deux parties en cause désigne un
-arbitre. Si, à l’échéance de ce délai, l’une des parties n’a pas désigné son arbitre, cette désignation est faite, à la demande de l’autre partie, par le Secrétaire général, qui procède conformément aux dispositions des numéros 509
-et 510 de la Convention.»
+arbitre. Si, à l’échéance de ce délai, l’une des parties n’a pas désigné son
+arbitre, cette désignation est faite, à la demande de l’autre partie, par le
+Secrétaire général, qui procède conformément aux dispositions des numéros 509 et 510 de la Convention.»
 
 RO 1996 1242; FF 1994 I 1154
 1
@@ -100,11 +101,19 @@ Union internationale des télécommunications
 
 En foi de quoi, les plénipotentiaires respectifs ont signé le présent Protocole en un
 exemplaire dans chacune des langues anglaise, arabe, chinoise, espagnole, française
-et russe, le texte français faisant foi en cas de divergence; cet exemplaire restera déposé aux archives de l’Union internationale des télécommunications, laquelle en remettra une copie à chacun des pays signataires.
+et russe, le texte français faisant foi en cas de divergence; cet exemplaire restera
+déposé aux archives de l’Union internationale des télécommunications, laquelle en
+remettra une copie à chacun des pays signataires.
 Fait à Genève, le 22 décembre 1992
 (Suivent les signatures)
 
-Champ d’application du protocole le 18 mars 2004
+3
+
+0.193.271
+
+Règlement des conflits internationaux
+
+Champ d'application le 10 juillet 20074
 Etats parties
 
 Ratification
@@ -143,6 +152,15 @@ Italie
 Japon
 Jordanie
 Kenya
+Kiribati
+Koweït
+Laos
+Lettonie
+Libye
+Liechtenstein
+Lituanie
+Luxembourg
+Madagascar
 
 30 juin
 1994 A
@@ -199,87 +217,114 @@ Kenya
 1995
 25 août
 1994
+10 janvier
+2007 A
+6 juin
+1997
+24 janvier
+1994 A
+1er juin
+2001
+10 juillet
+2007 A
+2 janvier
+1995
+7 décembre 2006
+5 février
+1997
+3 juin
+1996
 
 1er juillet
-29 septembre
+1994
+29 septembre 1994
 23 octobre
+1997
 12 juillet
+1996
 28 juillet
+1998
 1er juillet
+1994
 18 août
+1997
 1er juillet
+1994
 24 avril
-2 septembre
+1997
+2 septembre 1994
 12 octobre
+1998
 1er juillet
-2 septembre
-1er novembre
+1994
+2 septembre 1998
+1er novembre 1995
 2 avril
+1997
 9 août
+1994
 5 août
+1994
 1er juillet
+1994
 15 mai
+1996
 25 mai
+1998
 2 août
+1995
 23 janvier
+1996
 30 mai
-25 septembre
+1996
+25 septembre 1998
 5 août
+1994
 16 octobre
-17 novembre
+1996
+17 novembre 1997
 3 mai
+1996
 18 janvier
+1995
 16 octobre
+1995
 25 août
+1994
+10 janvier
+2007
+6 juin
+1997
+1er juillet
+1994
+1er juin
+2001
+10 juillet
+2007
+2 janvier
+1995
+7 décembre 2006
+5 février
+1997
+3 juin
+1996
 
-1994
-1994
-1997
-1996
-1998
-1994
-1997
-1994
-1997
-1994
-1998
-1994
-1998
-1995
-1997
-1994
-1994
-1994
-1996
-1998
-1995
-1996
-1996
-1998
-1994
-1996
-1997
-1996
-1995
-1995
-1994
-3
+4
+
+4
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.193.271
 
-Règlement des conflits internationaux
+Union internationale des télécommunications
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Koweït
-Laos
-Lettonie
-Liechtenstein
-Luxembourg
-Madagascar
 Malte
 Maurice
 Mexique
@@ -296,7 +341,7 @@ Philippines
 Portugal
 Royaume-Uni
 Saint-Marin
-Serbie-et-Monténégro
+Serbie
 Slovénie
 Soudan
 Suède
@@ -308,12 +353,6 @@ Uruguay
 Vietnam
 Zimbabwe
 
-6 juin
-24 janvier
-1er juin
-2 janvier
-5 février
-3 juin
 30 août
 6 décembre
 27 septembre
@@ -342,16 +381,8 @@ Zimbabwe
 19 juin
 5 décembre
 
-4
-
 Entrée en vigueur
 
-1997
-1994 A
-2001
-1995
-1997
-1996
 1995
 1993 A
 1993
@@ -380,12 +411,6 @@ Entrée en vigueur
 1996
 1994
 
-6 juin
-1er juillet
-1er juin
-2 janvier
-5 février
-3 juin
 30 août
 1er juillet
 1er juillet
@@ -414,12 +439,6 @@ Entrée en vigueur
 19 juin
 5 décembre
 
-1997
-1994
-2001
-1995
-1997
-1996
 1995
 1994
 1994
@@ -447,3 +466,11 @@ Entrée en vigueur
 1998
 1996
 1994
+
+5
+
+0.193.271
+
+6
+
+Règlement des conflits internationaux
