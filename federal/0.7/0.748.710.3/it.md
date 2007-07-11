@@ -4,8 +4,8 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Convenzione del 23 settembre 1971 per la repressione di atti illeciti contro la sicurezza dell'aviazione civile"
 lang: "it"
-version: "2004-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20040217/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20040217-it-pdf-a.pdf"
+version: "2007-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20070712/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20070712-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 giugno 19772
 Ratificata dalla Svizzera con strumento depositato il 17 gennaio 1978
 Entrata in vigore per la Svizzera il 16 febbraio 1978
 
-(Stato 30 marzo 2004)
+(Stato 12 luglio 2007)
 
 Gli Stati partecipi della presente convenzione,
 Considerando che gli atti illeciti diretti contro la sicurezza dell’aviazione civile
@@ -53,8 +53,7 @@ inatto al volo o tali da comprometterne la sicurezza di volo;
 d)
 
 distrugge o danneggia installazioni o servizi di navigazione aerea o ne
-perturba il funzionamento, se uno di questi atti è tale da compromettere la
-sicurezza di aeromobili in volo;
+perturba il funzionamento, se uno di questi atti è tale da compromettere la sicurezza di aeromobili in volo;
 
 e)
 
@@ -117,23 +116,23 @@ quale l’aeromobile è in volo giusta la lettera a) del presente articolo.
 Art. 3
 Ogni Stato contraente s’impegna a reprimere mediante pene severe le infrazioni
 elencate all’articolo 1.
+Art. 4
+1. La presente convenzione non è applicabile agli aeromobili utilizzati a scopi militari, di dogana o di polizia.
 
 3
 4
 
 2
 
-Introdotto dall’art. II cpv. 1 del Prot. del 24 feb. 1988, in vigore dall’ 8 nov. 1990
-(RS 0.748.710.31).
-Parole introdotte dall’art. II cpv. 2 del Prot. del 24 feb. 1988, in vigore dall’ 8 nov. 1990
-(RS 0.748.710.31)
+Introdotto dall’art. II cpv. 1 del Prot. del 24 feb. 1988, in vigore per la Svizzera
+dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RS 0.748.710.31).
+Parole introdotte dall’art. II cpv. 2 del Prot. del 24 feb. 1988, in vigore per la Svizzera
+dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RS 0.748.710.31)
 
 Repressione di atti illeciti contro la sicurezza dell'aviazione civile
 
 0.748.710.3
 
-Art. 4
-1. La presente convenzione non è applicabile agli aeromobili utilizzati a scopi militari, di dogana o di polizia.
 2. Nei casi contemplati dall’articolo 1 capoverso 1 lettere a), b), c) e e), la presente
 convenzione, sia che si tratti di un aeromobile in volo internazionale sia che si tratti
 di un aeromobile in volo interno, si applica solo:
@@ -181,17 +180,17 @@ dato in noleggio, senza equipaggio, a una persona che ha la sede principale
 dell’azienda o, in mancanza della stessa, che risiede permanentemente nello
 Stato suddetto.
 
+2. Ogni Stato contraente adotta parimenti le misure necessarie per stabilire la propria
+competenza giurisdizionale nel caso delle infrazioni previste nell’articolo 1 capoverso 1 lettere a), b) e c) e nell’articolo 1 capoverso 2, in quanto quest’ultimo capoverso
+riguardi le infrazioni suddette, se l’autore presunto di una di esse si trova sul suo
+territorio e se detto Stato non concede l’estradizione, giusta l’articolo 8, a favore di
+uno degli Stati contemplati al capoverso 1 del presente articolo.
 3
 
 0.748.710.3
 
 Aviazione civile
 
-2. Ogni Stato contraente adotta parimenti le misure necessarie per stabilire la propria
-competenza giurisdizionale nel caso delle infrazioni previste nell’articolo 1 capoverso 1 lettere a), b) e c) e nell’articolo 1 capoverso 2, in quanto quest’ultimo capoverso
-riguardi le infrazioni suddette, se l’autore presunto di una di esse si trova sul suo
-territorio e se detto Stato non concede l’estradizione, giusta l’articolo 8, a favore di
-uno degli Stati contemplati al capoverso 1 del presente articolo.
 2bis5. Ogni Stato contraente adotta altresì le misure necessarie per stabilire la propria
 competenza giurisdizionale riguardo alle infrazioni di cui al capoverso 1bis dell’articolo 1 ed al capoverso 2 dello stesso articolo, nella misura in cui quest’ultimo capoverso si riferisce a tali infrazioni, nel caso in cui il presunto trasgressore si trova sul
 suo territorio ed esso non lo estrada ai sensi dell’articolo 8, verso lo Stato di cui alla
@@ -214,18 +213,6 @@ ha la nazionalità, a quest’uopo le viene concessa ogni facilitazione.
 informa immediatamente della detenzione, nonché delle circostanze che la giustificano, gli Stati menzionati all’articolo 5 capoverso 1, lo Stato di cui la persona detenuta ha la nazionalità e, qualora lo ritenga opportuno, qualsiasi altro Stato interessato. Lo Stato che conduce l’inchiesta preliminare prevista dal capoverso 2 del
 presente articolo ne comunica rapidamente i risultati agli Stati suddetti informandoli
 se ha l’intenzione di esercitare la propria giurisdizione.
-
-5
-
-4
-
-Introdotto dall’art. III del Prot. del 24 feb. 1988, entrato in vigore dall’8 nov. 1990
-(RS 0.748.710.31)
-
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
-
-0.748.710.3
-
 Art. 7
 Lo Stato contraente sul cui territorio viene scoperto l’autore presunto di una delle
 infrazioni, se non ne concede l’estradizione, sottopone l’affare, senza alcuna eccezione ed indipendentemente dal fatto che l’infrazione sia stata o meno commessa sul
@@ -235,6 +222,17 @@ di diritto comune di carattere grave conformemente alle leggi di questo Stato.
 Art. 8
 1. Le infrazioni sono di diritto comprese come caso d’estradizione in ogni trattato
 d’estradizione conchiuso fra gli Stati contraenti. Gli Stati contraenti s’impegnano a
+5
+
+4
+
+Introdotto dall’art. III del Prot. del 24 feb. 1988, in vigore per la Svizzera
+dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RS 0.748.710.31)
+
+Repressione di atti illeciti contro la sicurezza dell'aviazione civile
+
+0.748.710.3
+
 considerare le infrazioni come caso d’estradizione in ogni trattato d’estradizione che
 debba essere conchiuso fra di loro.
 2. Se uno Stato contraente che subordina l’estradizione all’esistenza di un trattato
@@ -256,13 +254,6 @@ Stato d’immatricolazione agli scopi della presente convenzione. Essi ne inform
 tutti gli Stati che fanno parte della presente convenzione.
 Art. 10
 1. Gli Stati contraenti cercheranno conformemente al diritto internazionale e nazionale di adottare le misure atte a prevenire le infrazioni previste dall’articolo 1.
-
-5
-
-0.748.710.3
-
-Aviazione civile
-
 2. Quando il volo di un aeromobile è stato ritardato o interrotto a causa di una delle
 infrazioni previste dall’articolo 1, lo Stato contraente sul cui territorio si trovano
 l’aeromobile, i passeggeri o l’equipaggio agevola ai passeggeri e all’equipaggio la
@@ -276,15 +267,21 @@ quella dello Stato richiesto.
 obbligazioni insorgenti dalle disposizioni di ogni altro trattato a carattere bilaterale o
 multilaterale che regola o regolerà, totalmente o in parte, l’assistenza giudiziaria in
 materia penale.
+
+5
+
+0.748.710.3
+
+Aviazione civile
+
 Art. 12
 Ogni Stato contraente che ha motivo di credere che sarà commessa una delle infrazioni previste dall’articolo 1 fornisce, conformemente alle disposizioni della propria
 legislazione nazionale, tutte le informazioni utili in suo possesso agli Stati che
 secondo il suo parere sono quelli elencati all’articolo 5 capoverso 1.
 Art. 13
 Ogni Stato contraente comunica con la massima tempestività al Consiglio
-dell’Organizzazione dell’Aviazione civile internazionale, conformemente alle
-disposizioni della propria legislazione nazionale, tutte le informazioni utili in suo
-possesso concernenti:
+dell’Organizzazione dell’Aviazione civile internazionale, conformemente alle disposizioni della propria legislazione nazionale, tutte le informazioni utili in suo possesso
+concernenti:
 a)
 
 le circostanze dell’infrazione;
@@ -300,17 +297,9 @@ le misure adottate nei riguardi dell’autore o dell’autore presunto dell’in
 Art. 14
 1. Ogni divergenza fra gli Stati contraenti per quanto riguarda l’interpretazione o
 l’applicazione della presente convenzione che non può essere appianata tramite
-negoziati è sottoposta a procedimento arbitrale su domanda di uno di essi. Se durante i sei mesi che seguono la domanda di procedimento arbitrale le Parti non
-addivengono ad un accordo sull’organizzazione del procedimento arbitrale, ognuna
-di esse potrà sottoporre la divergenza alla Corte internazionale di Giustizia
-inoltrando una richiesta conformemente allo Statuto della Corte.
-
-6
-
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
-
-0.748.710.3
-
+negoziati è sottoposta a procedimento arbitrale su domanda di uno di essi. Se durante i sei mesi che seguono la domanda di procedimento arbitrale le Parti non addivengono ad un accordo sull’organizzazione del procedimento arbitrale, ognuna di esse
+potrà sottoporre la divergenza alla Corte internazionale di Giustizia inoltrando una
+richiesta conformemente allo Statuto della Corte.
 2. Ogni Stato potrà, al momento in cui firmerà o ratificherà la presente convenzione
 o vi aderirà, dichiarare di non considerarsi vincolato dalla disposizione del capoverso precedente. Gli altri Stati contraenti non saranno vincolati dalle suddette disposizioni verso ogni Stato contraente che avrà formulato una tale riserva.
 3. Ogni Stato contraente che avrà formulato una riserva giusta le disposizioni del
@@ -323,6 +312,13 @@ al 23 settembre 1971 (qui di seguito denominata «Conferenza di Montreal»). Dop
 10 ottobre 1971 essa sarà aperta alla firma di tutti gli Stati a Washington, a Londra e
 a Mosca. Ogni Stato che non avrà firmato la Convenzione prima che essa sia entrata
 in vigore giusta il capoverso 3 del presente articolo potrà aderirvi in qualsiasi momento.
+
+6
+
+Repressione di atti illeciti contro la sicurezza dell'aviazione civile
+
+0.748.710.3
+
 2. La presente convenzione è sottoposta alla ratifica degli Stati firmatari. Gli istrumenti di ratifica nonché gli istrumenti d’adesione saranno depositati presso i governi
 degli Stati Uniti d’America, del Regno Unito di Gran Bretagna e dell’Irlanda del
 Nord e dell’Unione delle Repubbliche socialiste sovietiche che sono con la presente
@@ -340,6 +336,16 @@ presente convenzione nonché su tutte le altre comunicazioni.
 depositari giusta le disposizioni dell’articolo 102 della Carta delle Nazioni Unite6 e
 dell’articolo 83 della convenzione relativa all’aviazione civile internazionale
 (Chicago 1944).7
+Art. 16
+1. Ogni Stato contraente può disdire la presente convenzione tramite una notifica
+scritta ai governi depositari.
+2. La disdetta avrà effetto sei mesi dopo che i governi depositari avranno ricevuta la
+notifica.
+In fede di che hanno firmato la presente convenzione i Plenipotenziari sottoscritti,
+debitamente autorizzati.
+Fatto a Montreal il ventitreesimo giorno del mese di settembre dell’anno millenovecentosettantuno, in tre esemplari originali, ognuno in quattro testi autentici redatti in
+francese, inglese, spagnolo e russo.
+(Seguono le firme)
 
 6
 7
@@ -353,24 +359,7 @@ RS 0.748.0
 
 Aviazione civile
 
-Art. 16
-1. Ogni Stato contraente può disdire la presente convenzione tramite una notifica
-scritta ai governi depositari.
-2. La disdetta avrà effetto sei mesi dopo che i governi depositari avranno ricevuta la
-notifica.
-In fede di che hanno firmato la presente convenzione i Plenipotenziari sottoscritti,
-debitamente autorizzati.
-Fatto a Montreal il ventitreesimo giorno del mese di settembre dell’anno millenovecentosettantuno, in tre esemplari originali, ognuno in quattro testi autentici redatti in
-francese, inglese, spagnolo e russo.
-(Seguono le firme)
-
-8
-
-0.748.710.3
-
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
-
-Campo di applicazione dell’accordo il 17 febbraio 2004
+Campo d'applicazione il 12 luglio 20078
 Stati partecipanti
 
 Ratifica
@@ -378,10 +367,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
 Afghanistan*
 Algeria*
+Andorra*
 Antigua e Barbuda
 Arabia Saudita*
 Argentina
@@ -405,9 +393,10 @@ Cambogia
 Camerun*
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
-Cina
+Cina*
 Hong Kong*
 Cipro
 Colombia
@@ -417,11 +406,10 @@ Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
-Croazia
-Côte d'Ivoire
 
 26 settembre
 6 ottobre
+30 giugno
 22 luglio
 14 giugno
 26 novembre
@@ -445,11 +433,29 @@ Côte d'Ivoire
 11 luglio
 19 giugno
 20 ottobre
+14 novembre
 12 luglio
 28 febbraio
+9 settembre
+3 giugno
+27 luglio
+4 dicembre
+1° agosto
+19 marzo
+6 luglio
+13 agosto
+2 agosto
+21 settembre
+
+8
+
+8
+
+Entrata in vigore
 
 1984 A
 1995 A
+2006 A
 1985 A
 1974 A
 1973
@@ -473,11 +479,23 @@ Côte d'Ivoire
 1973 A
 1972
 1977 A
+1994 S
 1972
 1974 A
+1980 A
+1997
+1973
+1974 A
+1991 A
+1987
+1977 A
+1980 A
+1973 A
+1973
 
 26 ottobre
 5 novembre
+30 luglio
 21 agosto
 14 luglio
 26 dicembre
@@ -501,11 +519,23 @@ Côte d'Ivoire
 10 agosto
 26 gennaio
 19 novembre
+1° gennaio
 26 gennaio
 30 marzo
+10 ottobre
+1° luglio
+26 agosto
+3 gennaio
+31 agosto
+18 aprile
+5 agosto
+12 settembre
+1° settembre
+21 ottobre
 
 1984
 1995
+2006
 1985
 1974
 1973
@@ -529,45 +559,10 @@ Côte d'Ivoire
 1973
 1973
 1977
+1993
 1973
 1974
-
-3 giugno
-27 luglio
-4 dicembre
-1° agosto
-19 marzo
-6 luglio
-13 agosto
-2 agosto
-21 settembre
-12 giugno
-9 gennaio
-
-1997
-1973
-1974 A
-1991 A
-1987
-1977 A
-1980 A
-1973 A
-1973
-1993 S
-1973 A
-
-1° luglio
-26 agosto
-3 gennaio
-31 agosto
-18 aprile
-5 agosto
-12 settembre
-1° settembre
-21 ottobre
-8 ottobre
-8 febbraio
-
+1980
 1997
 1973
 1975
@@ -577,14 +572,11 @@ Côte d'Ivoire
 1980
 1973
 1973
-1991
-1973
 
-9
+Una versione aggiornata del campo d'applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
-0.748.710.3
-
-Aviazione civile
+Repressione di atti illeciti contro la sicurezza dell'aviazione civile
 
 Stati partecipanti
 
@@ -593,7 +585,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Côte d'Ivoire
+Croazia
 Danimarca*
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
@@ -627,16 +622,18 @@ Iran
 Iraq
 Irlanda
 Islanda
+Isole Cook
+Isole Marshall
 Israele
 Italia**
-Kazakstan
+Kazakistan
 Kenya
 Kuwait
-Laos
-Lesotho
-Libano
 
+9 gennaio
+12 giugno
 17 gennaio
+28 novembre
 12 gennaio
 20 maggio
 25 settembre
@@ -670,19 +667,21 @@ Libano
 10 settembre
 12 ottobre
 29 giugno
+14 aprile
+31 maggio
 30 giugno
 19 febbraio
 4 aprile
 11 gennaio
 23 novembre
-27 marzo
-27 luglio
-23 dicembre
 
-10
+0.748.710.3
 
 Entrata in vigore
 
+1973 A
+1993 S
+1973
 1973
 1977 A
 1975
@@ -717,16 +716,18 @@ Entrata in vigore
 1974 A
 1976 A
 1973 A
+2005 A
+1989 A
 1972
 1974
 1995 A
 1977 A
 1979 A
-1989
-1978 A
-1977 A
 
+8 febbraio
+8 ottobre
 16 febbraio
+28 dicembre
 11 febbraio
 19 giugno
 25 ottobre
@@ -760,15 +761,17 @@ Entrata in vigore
 10 ottobre
 11 novembre
 29 luglio
+14 maggio
+30 giugno
 26 gennaio
 21 marzo
 4 maggio
 10 febbraio
 23 dicembre
-26 aprile
-26 agosto
-22 gennaio
 
+1973
+1991
+1973
 1973
 1977
 1975
@@ -803,16 +806,18 @@ Entrata in vigore
 1974
 1976
 1973
+2005
+1989
 1973
 1974
 1995
 1977
 1979
-1989
-1978
-1978
+9
 
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
+0.748.710.3
+
+Aviazione civile
 
 Stati partecipanti
 
@@ -821,6 +826,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Laos
+Lesotho
+Libano
 Liberia
 Libia
 Liechtenstein
@@ -834,21 +844,22 @@ Maldive
 Mali
 Malta
 Marocco*
-Marshall, Isole
 Mauritania
 Maurizio
 Messico
 Moldova
 Monaco
 Mongolia*
+Montenegro
 Myanmar
+Namibia
 Nauru
 Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelanda*
+Nuova Zelanda
 Isole Cook
 Oman*
 Paesi Bassi*
@@ -861,99 +872,69 @@ Papua Nuova Guinea*
 Paraguay
 Perù*
 Polonia*
-Portogallo
-Qatar*
 
-1° febbraio
+27 marzo
+1989
+27 luglio
+1978 A
+23 dicembre 1977 A
+1° febbraio 1982 A
 19 febbraio
+1974 A
 23 febbraio
-4 dicembre
-18 maggio
-4 gennaio
-18 novembre
-21 dicembre
-4 maggio
-1° settembre
-24 agosto
-14 giugno
-24 ottobre
-31 maggio
-1° novembre
-25 aprile
-12 settembre
-21 maggio
-3 giugno
-5 settembre
-20 maggio
-17 maggio
-10 gennaio
-6 novembre
-1° settembre
-3 luglio
-1° agosto
-12 febbraio
-13 agosto
-2 febbraio
-27 agosto
-
-1982 A
-1974 A
 2001 A
-1996 A
+4 dicembre 1996 A
+18 maggio
 1982
+4 gennaio
 1995 S
-1986 A
-1972 A
+18 novembre 1986 A
+21 dicembre 1972 A
+4 maggio
 1985 A
-1987 A
+1° settembre 1987 A
+24 agosto
 1972 A
+14 giugno
 1991 A
+24 ottobre
 1975 A
-1989 A
-1978 A
+1° novembre 1978 A
+25 aprile
 1983 A
-1974
+12 settembre 1974
+21 maggio
 1997 A
+3 giugno
 1983 A
-1972
+5 settembre 1972
+9 gennaio
+2007 S
+20 maggio
 1996 A
+4 novembre 2005 A
+17 maggio
 1984 A
+10 gennaio
 1979 A
-1973
-1972
+6 novembre 1973
+1° settembre 1972
+3 luglio
 1973 A
+1° agosto
 1973 A
+12 febbraio
 1974
+13 agosto
 1986 A
+2 febbraio
 1977 A
+27 agosto
 1973
 
-20 dicembre
-16 gennaio
-3 agosto
-24 aprile
-4 dicembre
-5 marzo
-28 aprile
-28 gennaio
-15 gennaio
+26 aprile
 26 agosto
-
-1985
-1974 A
-1995 A
-1972
-1975 S
-1974
-1978 A
-1975
-1973
-1981
-
-0.748.710.3
-
-Entrata in vigore
-
+22 gennaio
 3 marzo
 21 marzo
 25 marzo
@@ -967,14 +948,15 @@ Entrata in vigore
 26 gennaio
 14 luglio
 23 novembre
-30 giugno
 1° dicembre
 25 maggio
 12 ottobre
 20 giugno
 3 luglio
 26 gennaio
+3 giugno
 19 giugno
+4 dicembre
 16 giugno
 9 febbraio
 6 dicembre
@@ -994,9 +976,30 @@ Entrata in vigore
 4 aprile
 28 maggio
 27 febbraio
-14 febbraio
-25 settembre
 
+10
+
+20 dicembre
+16 gennaio
+3 agosto
+24 aprile
+4 dicembre
+5 marzo
+28 aprile
+28 gennaio
+
+1985
+1974 A
+1995 A
+1972
+1975 S
+1974
+1978 A
+1975
+
+1989
+1978
+1978
 1982
 1974
 2001
@@ -1010,14 +1013,15 @@ Entrata in vigore
 1973
 1991
 1975
-1989
 1978
 1983
 1974
 1997
 1983
 1973
+2006
 1996
+2005
 1984
 1979
 1973
@@ -1037,14 +1041,10 @@ Entrata in vigore
 1974
 1978
 1975
-1973
-1981
 
-11
+Repressione di atti illeciti contro la sicurezza dell'aviazione civile
 
 0.748.710.3
-
-Aviazione civile
 
 Stati partecipanti
 
@@ -1053,19 +1053,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Regno Unito**
+Entrata in vigore
+
+Portogallo
+Qatar*
+Regno Unito* **
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania*
 Ruanda
-Russia*
+Russia
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
+São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria*
@@ -1095,107 +1098,96 @@ Uruguay
 Uzbekistan
 Vanuatu
 Venezuela*
+Vietnam*
 
+15 gennaio
+1973
+26 agosto
+1981
 25 ottobre
+1973
 1° luglio
-14 novembre
-28 novembre
+1991 A
 15 agosto
-3 novembre
+1975
+3 novembre 1987
 19 febbraio
-8 novembre
-29 novembre
+1973
+8 novembre 1983 A
+29 novembre 1991 A
 6 maggio
-29 dicembre
-3 febbraio
-23 luglio
-20 settembre
-12 aprile
-10 luglio
-6 marzo
-20 agosto
-30 ottobre
-30 maggio
-1° novembre
-30 maggio
-18 gennaio
-27 ottobre
-10 luglio
-17 gennaio
-29 febbraio
-9 agosto
-16 maggio
-9 febbraio
-21 febbraio
-9 febbraio
-16 novembre
-23 dicembre
-25 maggio
-26 febbraio
-19 luglio
-27 dicembre
-12 gennaio
-7 febbraio
-6 novembre
-21 novembre
-
-12
-
-Entrata in vigore
-
-1973
-1991 A
-1994 S
-1973
-1975
-1987
-1973
-1983 A
-1991 A
 1982 S
-1978 A
+8 maggio
+2006 A
+29 dicembre 1978 A
+3 febbraio
 1978
+23 luglio
 2001
-1979 A
+20 settembre 1979 A
+12 aprile
 1978
+10 luglio
 1980 A
+6 marzo
 1995 S
+20 agosto
 1992 S
+30 ottobre
 1972
+30 maggio
 1978 A
+1° novembre 1972
+30 maggio
 1972
-1972
+18 gennaio
 1979 A
+27 ottobre
 1978 S
+10 luglio
 1973 A
+17 gennaio
 1978
+29 febbraio
 1996 A
+9 agosto
 1983 A
+16 maggio
 1978 A
+9 febbraio
 1979 A
+21 febbraio
 1977 A
+9 febbraio
 1972
-1981 A
-1975
+16 novembre 1981 A
+23 dicembre 1975
+25 maggio
 1999 A
+26 febbraio
 1973
+19 luglio
 1982 A
-1972
+27 dicembre 1972
+12 gennaio
 1977 A
+7 febbraio
 1994 A
-1989 A
-1983
+6 novembre 1989 A
+21 novembre 1983
+17 settembre 1979 A
 
+14 febbraio
+25 settembre
 24 novembre
 31 luglio
-1° gennaio
-28 dicembre
 14 settembre
 3 dicembre
 21 marzo
 8 dicembre
 29 dicembre
 7 luglio
+7 giugno
 28 gennaio
 5 marzo
 27 aprile
@@ -1228,17 +1220,19 @@ Entrata in vigore
 9 marzo
 6 dicembre
 21 dicembre
+17 ottobre
 
 1973
-1991
-1993
+1981
 1973
+1991
 1975
 1987
 1973
 1983
 1991
 1978
+2006
 1979
 1978
 1992
@@ -1271,10 +1265,12 @@ Entrata in vigore
 1994
 1989
 1983
+1979
+11
 
 0.748.710.3
 
-Repressione di atti illeciti contro la sicurezza dell'aviazione civile
+Aviazione civile
 
 Stati partecipanti
 
@@ -1283,44 +1279,35 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Vietnam*
-Yemen*
+Yemen
 Zambia
 Zimbabwe
 
-17 settembre
 29 settembre
 3 marzo
 6 febbraio
 
+*
+**
+
+12
+
 Entrata in vigore
 
-1979 A
 1986 A
 1987 A
 1989 A
 
-17 ottobre
 29 ottobre
 2 aprile
 8 marzo
 
-1979
 1986
 1987
 1989
 
-* Riserve e dichiarazioni.
-** Obiezioni.
-Riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi inglesi si possono
-consultare sul Sito Internet del Governo degli Stati Uniti d’America: www.state.gov ed
-ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
-
-13
-
-0.748.710.3
-
-14
-
-Aviazione civile
+Riserve e dichiarazioni.
+Obiezioni.
+Riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
+http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm od ottenere presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.

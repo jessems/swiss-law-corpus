@@ -4,8 +4,8 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Übereinkommen vom 23. September 1971 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt"
 lang: "de"
-version: "2004-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20040217/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20040217-de-pdf-a.pdf"
+version: "2007-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20070712/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20070712-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19772
 Schweizerische Ratifikationsurkunden hinterlegt am 17. Januar 1978
 In Kraft getreten für die Schweiz am 16. Februar 1978
 
-(Stand am 30. März 2004)
+(Stand am 12. Juli 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass widerrechtliche Handlungen gegen die Sicherheit der Zivilluftfahrt die Sicherheit von Personen und Sachen gefährden, den Betrieb von Luftverkehrsdiensten ernstlich beeinträchtigen und das Vertrauen der Völker der Welt in
@@ -72,7 +72,7 @@ Luftfahrt
 wissentlich unrichtige Angaben macht und dadurch die Sicherheit eines im
 Flug befindlichen Luftfahrzeugs gefährdet.
 
-(1bis) Eine strafbare Handlung begeht jede Person, die widerrechtlich und vorsätzlich unter Verwendung einer Vorrichtung, einer anderen Sache oder einer Waffe
+(1bis)3 Eine strafbare Handlung begeht jede Person, die widerrechtlich und vorsätzlich unter Verwendung einer Vorrichtung, einer anderen Sache oder einer Waffe
 a)
 
 auf einem Flughafen, welcher der internationalen Zivilluftfahrt dient, gegen
@@ -85,7 +85,7 @@ die Einrichtung eines Flughafens, welcher der internationalen Zivilluftfahrt
 dient, oder ein nicht im Einsatz befindliches Luftfahrzeug, das sich auf diesem Flughafen befindet, zerstört oder schwer beschädigt oder die Dienste
 des Flughafens unterbricht,
 
-wenn diese Handlung die Sicherheit auf diesem Flughafen gefährdet oder zu gefährden geeignet ist3.
+wenn diese Handlung die Sicherheit auf diesem Flughafen gefährdet oder zu gefährden geeignet ist.
 (2) Eine strafbare Handlung begeht auch jede Person, die
 a.
 
@@ -99,13 +99,6 @@ Handlungen beteiligt.
 
 Art. 2
 Im Sinne dieses Übereinkommens
-
-3
-
-4
-
-2
-
 a.
 
 gilt ein Luftfahrzeug als im Flug befindlich von dem Augenblick an, in dem
@@ -122,13 +115,17 @@ einen bestimmten Flug bis zum Ablauf von vierundzwanzig Stunden nach
 jeder Landung; der Zeitraum, in dem sich das Luftfahrzeug im Einsatz befindet, umfasst in jedem Fall den gesamten Zeitraum, während dessen sich
 das Luftfahrzeug im Sinne des Buchstabens a im Flug befindet.
 
-Eingefügt durch Art. II Abs. 1 des Prot. vom 24. Febr. 1988 zur Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt
-dienen, in Ergänzung der am 23. September 1971 in Montreal beschlossenen Übereink.
-zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt
-(Ergänzungsprot.), von der BVers genehmigt am 18. Juni 1990 und in Kraft getreten für
-die Schweiz am 9. Okt. 1990 (SR 0.748.710.31).
-Worte eingefügt durch Art. II Abs. 2 des Ergänzungsprot. vom 24. Febr. 1988 von der
-BVers genehmigt am 18. Juni 1990 und in Kraft getreten für die Schweiz am 9. Okt. 1990
+Art. 3
+Jeder Vertragsstaat verpflichtet sich, die in Artikel 1 genannten strafbaren Handlungen mit schweren Strafen zu bedrohen.
+3
+4
+
+2
+
+Eingefügt durch Art. II 1 des Prot. vom 24. Febr. 1988, in Kraft getreten für die Schweiz
+in ihrem Verhältnis mit den Vertragsstaaten des Prot. am 8. Nov. 1990 (SR 0.748.710.31).
+Worte eingefügt durch Art. II 2 des Prot. vom 24. Febr. 1988, in Kraft getreten für die
+Schweiz in ihrem Verhältnis mit den Vertragsstaaten des Prot. am 8. Nov. 1990
 (SR 0.748.710.31).
 
 Bekämpfung widerrechtlicher Handlungen
@@ -136,8 +133,6 @@ gegen die Sicherheit der Zivilluftfahrt
 
 0.748.710.3
 
-Art. 3
-Jeder Vertragsstaat verpflichtet sich, die in Artikel 1 genannten strafbaren Handlungen mit schweren Strafen zu bedrohen.
 Art. 4
 (1) Dieses Übereinkommen findet keine Anwendung auf Luftfahrzeuge, die im
 Militär-, Zoll- oder Polizeidienst verwendet werden.
@@ -156,7 +151,7 @@ die strafbare Handlung im Hoheitsgebiet eines anderen Staates als des Eintragung
 (3) Ungeachtet des Absatzes 2 dieses Artikels findet das Übereinkommen in den
 Fällen des Artikels 1 Absatz 1 Buchstaben a, b, c und e ebenfalls Anwendung, wenn
 der Täter oder Verdächtige im Hoheitsgebiet eines anderen Staates als des Eintragungsstaats des Luftfahrzeugs aufgefunden wird.
-(4) In bezug auf die in Artikel 9 genannten Staaten und in den Fällen des Artikels 1
+(4) In Bezug auf die in Artikel 9 genannten Staaten und in den Fällen des Artikels 1
 Absatz 1 Buchstaben a, b, c und e findet dieses Übereinkommen keine Anwendung,
 wenn die in Absatz 2 Buchstabe a des vorliegenden Artikels erwähnten Orte im
 Hoheitsgebiet desselben Staates gelegen sind und wenn dieser Staat einer der in
@@ -178,12 +173,6 @@ b)
 
 wenn die strafbare Handlung gegen ein in diesem Staat eingetragenes Luftfahrzeug oder an Bord desselben begangen wird;
 
-3
-
-0.748.710.3
-
-Luftfahrt
-
 c)
 
 wenn das Luftfahrzeug, an Bord dessen die strafbare Handlung begangen
@@ -193,19 +182,24 @@ d)
 
 wenn die strafbare Handlung gegen ein Luftfahrzeug begangen wird, das
 ohne Besatzung an eine Person vermietet wurde, die ihre Hauptbetriebsleitung oder, wenn eine solche nicht besteht, ihren ständigen Aufenthalt in
+3
+
+0.748.710.3
+
+Luftfahrt
+
 diesem Staat hat, oder wenn die strafbare Handlung an Bord eines solchen
 Luftfahrzeugs begangen wird.
-
 (2) Ebenso trifft jeder Vertragsstaat die notwendigen Massnahmen, um seine Gerichtsbarkeit über die strafbaren Handlungen nach Artikel 1 Absatz 1 Buchstaben a,
 b und c nach Artikel 1 Absatz 2, soweit dieser sich auf solche strafbare Handlungen
 bezieht, für den Fall zu begründen, dass der Verdächtige sich in seinem Hoheitsgebiet befindet und dass der betreffende Staat ihn nicht nach Artikel 8 an einen der in
 Absatz 1 des vorliegenden Artikels genannten Staaten ausliefert.
-(2bis) Ebenso trifft jeder Vertragsstaat die notwendigen Massnahmen, um seine
+(2bis)5 Ebenso trifft jeder Vertragsstaat die notwendigen Massnahmen, um seine
 Gerichtsbarkeit über die strafbaren Handlungen nach Artikel 1 Absatz 1bis und nach
 Artikel 1 Absatz 2, soweit dieser sich auf solche strafbaren Handlungen bezieht, für
 den Fall zu begründen, dass der Verdächtige sich in seinem Hoheitsgebiet befindet
 und dass der betreffende Staat ihn nicht nach Artikel 8 an den in Absatz 1 Buchstabe
-a des vorliegenden Artikels genannten Staat ausliefert5.
+a des vorliegenden Artikels genannten Staat ausliefert.
 (3) Dieses Übereinkommen schliesst eine Strafgerichtsbarkeit, die nach nationalem
 Recht ausgeübt wird, nicht aus.
 Art. 6
@@ -222,25 +216,24 @@ er unverzüglich den in Artikel 5 Absatz 1 genannten Staaten, dem Staat, dessen
 Staatsangehörigkeit die in Haft genommene Person besitzt, sowie, wenn er es für
 angebracht hält, jedem anderen interessierten Staat die Tatsache, dass diese Person
 in Haft ist, und die Umstände an, welche die Haft rechtfertigen. Der Staat, der die
-5
-
-4
-
-Eingefügt durch Art. III des Ergänzungsprot. vom 24. Febr. 1988, von der BVers
-genehmigt am 18. Juni 1990 und in Kraft getreten für die Schweiz am 9. Okt. 1990
-(SR 0.748.710.31).
-
-Bekämpfung widerrechtlicher Handlungen
-gegen die Sicherheit der Zivilluftfahrt
-
-0.748.710.3
-
 vorläufige Untersuchung nach Absatz 2 durchführt, unterrichtet die genannten
 Staaten unverzüglich über das Ergebnis der Untersuchung und teilt ihnen mit, ob er
 seine Gerichtsbarkeit auszuüben beabsichtigt.
 Art. 7
 Der Vertragsstaat, in dessen Hoheitsgebiet der Verdächtige aufgefunden wird, ist,
 wenn er ihn nicht ausliefert, verpflichtet, den Fall ohne irgendeine Ausnahme und
+5
+
+4
+
+Eingefügt durch Art. III des Prot. vom 24. Febr. 1988 in Kraft getreten für die Schweiz in
+ihrem Verhältnis mit den Vertragsstaaten des Prot. am 8. Nov. 1990 (SR 0.748.710.31).
+
+Bekämpfung widerrechtlicher Handlungen
+gegen die Sicherheit der Zivilluftfahrt
+
+0.748.710.3
+
 unabhängig davon, ob die strafbare Handlung in seinem Hoheitsgebiet begangen
 wurde, seinen zuständigen Behörden zum Zwecke der Strafverfolgung zu unterbreiten. Diese Behörden treffen ihre Entscheidung in der gleichen Weise wie im Fall
 einer gemeinrechtlichen strafbaren Handlung schwerer Art nach dem Recht dieses
@@ -253,8 +246,8 @@ schliessenden Auslieferungsvertrag aufzunehmen.
 (2) Erhält ein Vertragsstaat, der die Auslieferung vom Bestehen eines Vertrags
 abhängig macht, ein Auslieferungsersuchen von einem anderen Vertragsstaat, mit
 dem er keinen Auslieferungsvertrag hat, so steht es ihm frei, dieses Übereinkommen
-als Rechtsgrundlage für die Auslieferung in bezug auf die strafbaren Handlungen
-anzusehen. Die Auslieferung unterliegt im übrigen den im Recht des ersuchten
+als Rechtsgrundlage für die Auslieferung in Bezug auf die strafbaren Handlungen
+anzusehen. Die Auslieferung unterliegt im Übrigen den im Recht des ersuchten
 Staates vorgesehenen Bedingungen.
 (3) Vertragsstaaten, welche die Auslieferung nicht vom Bestehen eines Vertrags
 abhängig machen, erkennen unter sich die strafbaren Handlungen als der Auslieferung unterliegende strafbare Handlungen vorbehältlich der im Recht des ersuchten
@@ -269,23 +262,23 @@ Betriebsstellen bilden, welche einer gemeinsamen oder internationalen Eintragung
 unterliegende Luftfahrzeuge einsetzen, bezeichnen in geeigneter Weise für jedes
 Luftfahrzeug den Staat unter ihnen, der die Gerichtsbarkeit ausüben und die Eigenschaften des Eintragungsstaats im Sinne dieses Übereinkommens haben soll; sie
 zeigen dies der Internationalen Zivilluftfahrt-Organisation an, die allen Vertragsstaaten dieses Übereinkommens davon Kenntnis gibt.
-5
-
-0.748.710.3
-
-Luftfahrt
-
 Art. 10
 (1) Die Vertragsstaaten bemühen sich in Übereinstimmung mit dem internationalen
 und dem nationalen Recht, alle geeigneten Massnahmen zur Verhinderung der in
 Artikel 1 genannten strafbaren Handlungen zu treffen.
 (2) Ist wegen der Begehung einer der in Artikel 1 genannten strafbaren Handlungen
 ein Flug verzögert oder unterbrochen worden, so erleichtert jeder Vertragsstaat, in
+5
+
+0.748.710.3
+
+Luftfahrt
+
 dessen Hoheitsgebiet sich das Luftfahrzeug, die Fluggäste oder die Besatzung befinden, so bald wie möglich den Fluggästen und der Besatzung die Fortsetzung der
 Reise und gibt das Luftfahrzeug und seine Ladung unverzüglich den zum Besitz
 berechtigten Personen zurück.
 Art. 11
-(1) Die Vertragsstaaten gewähren einander die weitestgehende Hilfe im Zusammenhang mit Verfahren, die in bezug auf die strafbaren Handlungen eingeleitet
+(1) Die Vertragsstaaten gewähren einander die weitestgehende Hilfe im Zusammenhang mit Verfahren, die in Bezug auf die strafbaren Handlungen eingeleitet
 werden. In allen Fällen ist das Recht des ersuchten Staates anwendbar.
 (2) Absatz 1 lässt Verpflichtungen auf Grund eines anderen zwei- oder mehrseitigen
 Vertrags unberührt, der ganz oder teilweise die Rechtshilfe in Strafsachen regelt
@@ -307,7 +300,7 @@ die nach Artikel 10 Absatz 2 getroffenen Massnahmen;
 
 c)
 
-die in bezug auf den Täter oder den Verdächtigen getroffenen Massnahmen
+die in Bezug auf den Täter oder den Verdächtigen getroffenen Massnahmen
 und insbesondere das Ergebnis eines Auslieferungsverfahrens oder eines anderen Verfahrens.
 
 Art. 14
@@ -316,6 +309,10 @@ oder Anwendung dieses Übereinkommens, die nicht durch Verhandlungen beigelegt
 werden kann, wird auf Verlangen eines dieser Staaten einem Schiedsverfahren
 unterworfen. Können sich die Parteien binnen sechs Monaten nach dem Zeitpunkt,
 zu dem das Schiedsverfahren verlangt worden ist, über seine Ausgestaltung nicht
+einigen, so kann jede dieser Parteien die Streitigkeit dem Internationalen Gerichtshof
+unterbreiten, indem sie einen seiner Satzung entsprechenden Antrag stellt.
+(2) Jeder Staat kann bei der Unterzeichnung oder der Ratifikation des Übereinkommens oder dem Beitritt zu diesem erklären, dass er sich durch Absatz 1 nicht als
+gebunden betrachtet. Die anderen Vertragsstaaten sind gegenüber einem Vertragsstaat, der einen solchen Vorbehalt gemacht hat, durch Absatz 1 nicht gebunden.
 6
 
 Bekämpfung widerrechtlicher Handlungen
@@ -323,15 +320,11 @@ gegen die Sicherheit der Zivilluftfahrt
 
 0.748.710.3
 
-einigen, so kann jede dieser Parteien die Streitigkeit dem Internationalen Gerichtshof
-unterbreiten, indem sie einen seiner Satzung entsprechenden Antrag stellt.
-(2) Jeder Staat kann bei der Unterzeichnung oder der Ratifikation des Übereinkommens oder dem Beitritt zu diesem erklären, dass er sich durch Absatz 1 nicht als
-gebunden betrachtet. Die anderen Vertragsstaaten sind gegenüber einem Vertragsstaat, der einen solchen Vorbehalt gemacht hat, durch Absatz 1 nicht gebunden.
 (3) Ein Vertragsstaat, der einen Vorbehalt nach Absatz 2 gemacht hat, kann diesen
 Vorbehalt jederzeit durch eine an die Depositarregierungen gerichtete Notifikation
 zurückziehen.
 Art. 15
-(1) Dieses Übereinkommen liegt am 23. September 1971 in Montreal für die Teilnehmerstaaten der vom 8. bis 23. September 1971 in Montreal abgehaltenen Internationalen Luftrechtskonferenz (im folgenden als Konferenz von Montreal bezeichnet)
+(1) Dieses Übereinkommen liegt am 23. September 1971 in Montreal für die Teilnehmerstaaten der vom 8. bis 23. September 1971 in Montreal abgehaltenen Internationalen Luftrechtskonferenz (im Folgenden als Konferenz von Montreal bezeichnet)
 zur Unterzeichnung auf. Nach dem 10. Oktober 1971 liegt das Übereinkommen für
 alle Staaten in Moskau, London und Washington zur Unterzeichnung auf. Ein Staat,
 der dieses Übereinkommen nicht vor seinem Inkrafttreten nach Absatz 3 unterzeichnet, kann ihm jederzeit beitreten.
@@ -350,8 +343,11 @@ jeder Ratifikations- oder Beitrittsurkunde, des Inkrafttretens dieses Übereinko
 sowie über alle sonstigen Mitteilungen.
 (6) Die Depositarregierungen lassen dieses Übereinkommen sogleich nach seinem
 Inkrafttreten gemäss Artikel 102 der Charta der Vereinten Nationen6 und gemäss
-Artikel 83 des Abkommens über die Internationale Zivilluftfahrt (Chicago, 19447)
+Artikel 83 des Abkommens über die Internationale Zivilluftfahrt (Chicago, 1944)7
 registrieren.
+Art. 16
+(1) Jeder Vertragsstaat kann dieses Übereinkommen durch eine an die Depositarregierungen gerichtete schriftliche Notifikation kündigen.
+(2) Die Kündigung wird sechs Monate nach Eingang der Notifikation bei den Depositarregierungen wirksam.
 
 6
 7
@@ -365,9 +361,6 @@ SR 0.748.0
 
 Luftfahrt
 
-Art. 16
-(1) Jeder Vertragsstaat kann dieses Übereinkommen durch eine an die Depositarregierungen gerichtete schriftliche Notifikation kündigen.
-(2) Die Kündigung wird sechs Monate nach Eingang der Notifikation bei den Depositarregierungen wirksam.
 Zu Urkund dessen haben die unterzeichneten, hierzu von ihren Regierungen gehörig
 befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 Geschehen zu Montreal am 23. September 1971 in drei Urschriften, jede in vier
@@ -382,18 +375,20 @@ Sprache.
 Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit der Zivilluftfahrt
 
-Geltungsbereich des Übereinkommens am 17. Februar 2004
+Geltungsbereich am 12. Juli 20078
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan*
 Ägypten*
 Algerien*
+Andorra*
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
@@ -414,8 +409,9 @@ Brunei
 Bulgarien
 Burkina Faso
 Chile
-China
+China*
 Hongkong*
+Cook-Inseln
 Costa Rica
 Côte d'Ivoire
 Dänemark*
@@ -427,174 +423,147 @@ El Salvador
 Estland
 Fidschi
 Finnland
-Frankreich*
-Gabun
-Gambia
-Ghana
 
-26. September
+26. September 1984 B
 20. Mai
-6. Oktober
-22. Juli
-3. Januar
-26. November
-26. März
-12. Juli
-27. Dezember
-20. Februar
-28. Juni
-6. August
-31. Januar
-13. August
-28. Dezember
-18. Juli
-15. August
-28. Dezember
-24. Juli
-16. April
-22. Februar
-19. Oktober
-28. Februar
-
-1984 B
 1975
+6. Oktober
 1995 B
+30. Juni
+2006 B
+22. Juli
 1985 B
+3. Januar
 1991 B
-1973
+26. November 1973
+26. März
 1979
+12. Juli
 1973
+27. Dezember 1984 B
+20. Februar
 1984 B
-1984 B
+28. Juni
 1978 B
+6. August
 1976
+31. Januar
 1973
+13. August
 1976
-1988 B
+28. Dezember 1988 B
+18. Juli
 1979 B
+15. August
 1994 N
-1978
+28. Dezember 1978
+24. Juli
 1972
+16. April
 1986 B
+22. Februar
 1973
+19. Oktober
 1987 B
+28. Februar
 1974 B
+10. September 1980 B
+3. Juni
+1997
+14. April
+2005 B
+21. September 1973
+9. Januar
+1973 B
+17. Januar
+1973
+3. Februar
+1978
+28. November 1973
+24. November 1992 B
+12. Januar
+1977 B
+25. September 1979 B
+22. Dezember 1993 B
+5. März
+1973
+13. Juli
+1973 B
 
 26. Oktober
+1984
 19. Juni
-5. November
-21. August
-2. Februar
-26. Dezember
-25. April
-11. August
-26. Januar
-21. März
-28. Juli
-5. September
-2. März
-12. September
-27. Januar
-17. August
-6. März
-27. Januar
-26. Januar
-16. Mai
-24. März
-18. November
-30. März
-
-1984
 1975
-1995
-1985
-1991
-1973
-1979
-1973
-1985
-1984
-1978
-1976
-1973
-1976
-1989
-1979
-1992
-1979
-1973
-1986
-1973
-1987
-1974
-
-3. Juni
-21. September
-9. Januar
-17. Januar
-3. Februar
-28. November
-24. November
-12. Januar
-25. September
-22. Dezember
-5. März
-13. Juli
-30. Juni
-29. Juni
-28. November
-12. Dezember
-
-1997
-1973
-1973 B
-1973
-1978
-1973
-1992 B
-1977 B
-1979 B
-1993 B
-1973
-1973 B
-1976 B
-1976
-1978 B
-1973 B
-
-1. Juli
-21. Oktober
-8. Februar
-16. Februar
-5. März
-28. Dezember
-24. Dezember
-11. Februar
-25. Oktober
-21. Januar
-4. April
-12. August
+5. November 1995
 30. Juli
-29. Juli
-28. Dezember
-11. Januar
-
-1997
-1973
-1973
-1973
-1978
-1973
-1992
-1977
+2006
+21. August
+1985
+2. Februar
+1991
+26. Dezember 1973
+25. April
 1979
-1994
+11. August
 1973
-1973
-1976
-1976
+26. Januar
+1985
+21. März
+1984
+28. Juli
 1978
+5. September 1976
+2. März
+1973
+12. September 1976
+27. Januar
+1989
+17. August
+1979
+6. März
+1992
+27. Januar
+1979
+26. Januar
+1973
+16. Mai
+1986
+24. März
+1973
+18. November 1987
+30. März
 1974
+10. Oktober
+1980
+1. Juli
+1997
+14. Mai
+2005
+21. Oktober
+1973
+8. Februar
+1973
+16. Februar
+1973
+5. März
+1978
+28. Dezember 1973
+24. Dezember 1992
+11. Februar
+1977
+25. Oktober
+1979
+21. Januar
+1994
+4. April
+1973
+12. August
+1973
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 9
 
@@ -606,8 +575,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Frankreich*
+Gabun
+Gambia
+Ghana
 Grenada
 Griechenland
 Guatemala*
@@ -648,189 +624,162 @@ Lesotho
 Libanon
 Liberia
 Libyen
-Liechtenstein
-Litauen
-Luxemburg
 
-10. August
-15. Januar
-19. Oktober
-2. Mai
-20. August
-21. Dezember
-9. Mai
-13. April
-12. November
-27. August
-10. September
-10. Juli
-12. Oktober
-29. Juni
 30. Juni
+1976 B
+29. Juni
+1976
+28. November 1978 B
+12. Dezember 1973 B
+10. August
+1978 B
+15. Januar
+1974
+19. Oktober
+1978
+2. Mai
+1984 B
+20. August
+1976 B
+21. Dezember 1972 B
+9. Mai
+1984
+13. April
+1987 B
+12. November 1982
+27. August
+1976 B
+10. September 1974 B
+10. Juli
+1973 B
+12. Oktober
+1976 B
+29. Juni
+1973 B
+30. Juni
+1972
 19. Februar
-16. September
+1974
+16. September 1983
 12. Juni
-29. September
+1974 B
+29. September 1986 B
 13. Februar
-8. November
+1973
+8. November 1996 B
 11. Juli
+1973 B
 19. Juni
+1972
 20. Oktober
+1977 B
 4. April
+1995 B
 26. August
+1981
 11. Januar
-4. Dezember
+1977 B
+4. Dezember 1974 B
 1. August
+1991 B
 19. März
+1987
 6. Juli
+1977 B
 13. August
+1980 B
 2. August
+1973 B
 12. Juni
-23. November
+1993 N
+23. November 1979 B
 27. März
+1989
 27. Juli
-23. Dezember
+1978 B
+23. Dezember 1977 B
 1. Februar
+1982 B
 19. Februar
-23. Februar
-4. Dezember
-18. Mai
+1974 B
+
+30. Juli
+1976
+29. Juli
+1976
+28. Dezember 1978
+11. Januar
+1974
+9. September 1978
+14. Februar
+1974
+18. November 1978
+1. Juni
+1984
+19. September 1976
+26. Januar
+1973
+8. Juni
+1984
+13. Mai
+1987
+12. Dezember 1982
+26. September 1976
+10. Oktober
+1974
+9. August
+1973
+11. November 1976
+29. Juli
+1973
+26. Januar
+1973
+21. März
+1974
+16. Oktober
+1983
+12. Juli
+1974
+29. Oktober
+1986
+15. März
+1973
+8. Dezember 1996
+10. August
+1973
+26. Januar
+1973
+19. November 1977
+4. Mai
+1995
+25. September 1981
+10. Februar
+1977
+3. Januar
+1975
+31. August
+1991
+18. April
+1987
+5. August
+1977
+12. September 1980
+1. September 1973
+8. Oktober
+1991
+23. Dezember 1979
+26. April
+1989
+26. August
+1978
+22. Januar
+1978
+3. März
+1982
+21. März
+1974
 
 10
-
-In-Kraft-Treten
-
-1978 B
-1974
-1978
-1984 B
-1976 B
-1972 B
-1984
-1987 B
-1982
-1976 B
-1974 B
-1973 B
-1976 B
-1973 B
-1972
-1974
-1983
-1974 B
-1986 B
-1973
-1996 B
-1973 B
-1972
-1977 B
-1995 B
-1981
-1977 B
-1974 B
-1991 B
-1987
-1977 B
-1980 B
-1973 B
-1993 N
-1979 B
-1989
-1978 B
-1977 B
-1982 B
-1974 B
-2001 B
-1996 B
-1982
-
-9. September
-14. Februar
-18. November
-1. Juni
-19. September
-26. Januar
-8. Juni
-13. Mai
-12. Dezember
-26. September
-10. Oktober
-9. August
-11. November
-29. Juli
-26. Januar
-21. März
-16. Oktober
-12. Juli
-29. Oktober
-15. März
-8. Dezember
-10. August
-26. Januar
-19. November
-4. Mai
-25. September
-10. Februar
-3. Januar
-31. August
-18. April
-5. August
-12. September
-1. September
-8. Oktober
-23. Dezember
-26. April
-26. August
-22. Januar
-3. März
-21. März
-25. März
-3. Januar
-17. Juni
-
-1978
-1974
-1978
-1984
-1976
-1973
-1984
-1987
-1982
-1976
-1974
-1973
-1976
-1973
-1973
-1974
-1983
-1974
-1986
-1973
-1996
-1973
-1973
-1977
-1995
-1981
-1977
-1975
-1991
-1987
-1977
-1980
-1973
-1991
-1979
-1989
-1978
-1978
-1982
-1974
-2001
-1997
-1982
 
 0.748.710.3
 
@@ -841,10 +790,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Liechtenstein
+Litauen
+Luxemburg
 Madagaskar
 Malawi*
 Malaysia
@@ -860,10 +813,12 @@ Mexiko
 Moldau
 Monaco
 Mongolei*
+Montenegro
 Myanmar
+Namibia
 Nauru
 Nepal
-Neuseeland*
+Neuseeland
 Cook-Inseln
 Nicaragua
 Niederlande*
@@ -882,416 +837,378 @@ Paraguay
 Peru*
 Philippinen
 Polen*
-Portugal
-Ruanda
-Rumänien*
-Russland*
-Salomoninseln
+Portugal*
 
-18. November
-21. Dezember
+23. Februar
+2001 B
+4. Dezember 1996 B
+18. Mai
+1982
+18. November 1986 B
+21. Dezember 1972 B
 4. Mai
-1. September
-24. August
-14. Juni
-24. Oktober
-31. Mai
-1. November
-25. April
-4. Januar
-12. September
-21. Mai
-3. Juni
-5. September
-20. Mai
-17. Mai
-10. Januar
-12. Februar
-13. August
-6. November
-27. August
-20. Dezember
-
-1986 B
-1972 B
 1985 B
-1987 B
+1. September 1987 B
+24. August
 1972 B
+14. Juni
 1991 B
+24. Oktober
 1975 B
+31. Mai
 1989 B
-1978 B
-1983 B
-1995 N
-1974
-1997 B
-1983 B
-1972
-1996 B
-1984 B
-1979 B
-1974
-1986 B
-1973
-1973
-1985
-
-1. September
-3. Juli
-1. August
-2. Februar
-11. Februar
-16. Januar
-3. August
-24. April
-4. Dezember
-5. März
-28. April
-26. März
-28. Januar
-15. Januar
-3. November
-15. August
-19. Februar
-6. Mai
-
-1972
-1973 B
-1973 B
-1977 B
-1974
-1974 B
-1995 B
-1972
-1975 N
-1974
-1978 B
-1973
-1975
-1973
-1987
-1975
-1973
-1982 N
-
-18. Dezember
-26. Januar
-3. Juni
-1. Oktober
-26. Januar
-14. Juli
-23. November
-30. Juni
-1. Dezember
-25. Mai
-8. September
-12. Oktober
-20. Juni
-3. Juli
-26. Januar
-19. Juni
-16. Juni
-9. Februar
-14. März
-12. September
-6. Dezember
-26. September
-1. Januar
-11. Juli
-26. Januar
-2. August
-31. August
-4. März
-13. März
-15. Februar
-2. September
-26. Januar
-16. September
-4. April
-28. Mai
+1. November 1978 B
 25. April
-27. Februar
-14. Februar
-3. Dezember
-14. September
-21. März
-7. Juli
+1983 B
+4. Januar
+1995 N
+12. September 1974
+21. Mai
+1997 B
+3. Juni
+1983 B
+5. September 1972
+9. Januar
+2007 N
+20. Mai
+1996 B
+4. November 2005 B
+17. Mai
+1984 B
+10. Januar
+1979 B
+12. Februar
+1974
+13. August
+1986 B
+6. November 1973
+27. August
+1973
+20. Dezember 1985
 
-1986
-1973
-1985
-1987
-1973
-1991
-1975
-1989
-1978
-1983
-1991
-1974
+25. März
+2001
+3. Januar
 1997
-1983
+17. Juni
+1982
+18. Dezember 1986
+26. Januar
 1973
-1996
-1984
-1979
-1974
-1986
-1973
-1973
-1986
-1974
-1973
-1973
-1973
-1977
-1974
-1974
-1995
-1973
-1975
-1974
-1978
-1973
-1975
-1973
+3. Juni
+1985
+1. Oktober
 1987
-1975
+26. Januar
 1973
+14. Juli
+1991
+23. November 1975
+30. Juni
+1989
+1. Dezember 1978
+25. Mai
+1983
+8. September 1991
+12. Oktober
+1974
+20. Juni
+1997
+3. Juli
+1983
+26. Januar
+1973
+3. Juni
+2006
+19. Juni
+1996
+4. Dezember 2005
+16. Juni
+1984
+9. Februar
+1979
+14. März
+1974
+12. September 1986
+6. Dezember 1973
+26. September 1973
+1. Januar
+1986
+11. Juli
+1974
+26. Januar
+1973
+2. August
+1973
+31. August
+1973
+4. März
+1977
+13. März
+1974
+15. Februar
+1974
+2. September 1995
+26. Januar
+1973
+16. September 1975
+4. April
+1974
+28. Mai
 1978
+25. April
+1973
+27. Februar
+1975
+14. Februar
+1973
+
+1. September 1972
+3. Juli
+1973 B
+1. August
+1973 B
+2. Februar
+1977 B
+11. Februar
+1974
+16. Januar
+1974 B
+3. August
+1995 B
+24. April
+1972
+4. Dezember 1975 N
+5. März
+1974
+28. April
+1978 B
+26. März
+1973
+28. Januar
+1975
+15. Januar
+1973
 
 11
 
 0.748.710.3
 
-Vertragsstaaten
-
 Luftfahrt
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Ruanda
+Rumänien*
+Russland
+Salomoninseln
 Sambia
-3. März
-St. Lucia
-8. November
-St. Vincent und die Grenadinen 29. November
+São Tomé und Príncipe
 Saudi-Arabien*
-14. Juni
 Schweden
-10. Juli
 Schweiz
-17. Januar
 Senegal
-3. Februar
-Serbien und Montenegro
-23. Juli
+Serbien
 Seychellen
-29. Dezember
 Sierra Leone
-20. September
 Simbabwe
-6. Februar
 Singapur
-12. April
 Slowakei
-6. März
 Slowenien
-20. August
 Spanien
-30. Oktober
 Sri Lanka
-30. Mai
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika*
-30. Mai
 Sudan
-18. Januar
 Suriname
-27. Oktober
 Syrien*
-10. Juli
 Tadschikistan
-29. Februar
 Tansania
-9. August
 Thailand
-16. Mai
 Togo
-9. Februar
 Tonga
-21. Februar
 Trinidad und Tobago
-9. Februar
 Tschad
-12. Juli
 Tschechische Republik
-14. November
 Tunesien*
-16. November
 Türkei
-23. Dezember
 Turkmenistan
-25. Mai
 Uganda
-19. Juli
 Ukraine*
-26. Februar
 Ungarn
-27. Dezember
 Uruguay
-12. Januar
 Usbekistan
-7. Februar
 Vanuatu
-6. November
 Venezuela*
-21. November
-Vereinigte Arabische Emirate 14. April
-Vereinigte Staaten
-1. November
-Vereinigtes Königreich* **
-25. Oktober
-Vietnam*
-17. September
-Zentralafrikanische Republik
-1. Juli
+Vereinigte Arabische Emirate
+
+3. November 1987
+15. August
+1975
+19. Februar
+1973
+6. Mai
+1982 N
+3. März
+1987 B
+8. Mai
+2006 B
+14. Juni
+1974 B
+10. Juli
+1973 B
+17. Januar
+1978
+3. Februar
+1978
+23. Juli
+2001
+29. Dezember 1978 B
+20. September 1979 B
+6. Februar
+1989 B
+12. April
+1978
+6. März
+1995 N
+20. August
+1992 N
+30. Oktober
+1972
+30. Mai
+1978 B
+8. November 1983 B
+29. November 1991 B
+30. Mai
+1972
+18. Januar
+1979 B
+27. Oktober
+1978 N
+10. Juli
+1980 B
+29. Februar
+1996 B
+9. August
+1983 B
+16. Mai
+1978 B
+9. Februar
+1979 B
+21. Februar
+1977 B
+9. Februar
+1972
+12. Juli
+1972
+14. November 1994 N
+16. November 1981 B
+23. Dezember 1975
+25. Mai
+1999 B
+19. Juli
+1982 B
+26. Februar
+1973
+27. Dezember 1972
+12. Januar
+1977 B
+7. Februar
+1994 B
+6. November 1989 B
+21. November 1983
+14. April
+1981 B
+
+3. Dezember 1987
+14. September 1975
+21. März
+1973
+7. Juli
+1978
+2. April
+1987
+7. Juni
+2006
+14. Juli
+1974
+9. August
+1973
+16. Februar
+1978
+5. März
+1978
+27. April
+1992
+28. Januar
+1979
+20. Oktober
+1979
+8. März
+1989
+12. Mai
+1978
+1. Januar
+1993
+25. Juni
+1991
+26. Januar
+1973
+29. Juni
+1978
+8. Dezember 1983
+29. Dezember 1991
+26. Januar
+1973
+17. Februar
+1979
+25. November 1975
+9. August
+1980
+30. März
+1996
+8. September 1983
+15. Juni
+1978
+11. März
+1979
+23. März
+1977
+26. Januar
+1973
+26. Januar
+1973
+1. Januar
+1993
+16. Dezember 1981
+22. Januar
+1976
+24. Juni
+1999
+18. August
+1982
+28. März
+1973
+26. Januar
+1973
+11. Februar
+1977
+9. März
+1994
+6. Dezember 1989
+21. Dezember 1983
+14. Mai
+1981
 
 12
-
-In-Kraft-Treten
-
-1987 B
-1983 B
-1991 B
-1974 B
-1973 B
-1978
-1978
-2001
-1978 B
-1979 B
-1989 B
-1978
-1995 N
-1992 N
-1972
-1978 B
-1972
-1979 B
-1978 N
-1980 B
-1996 B
-1983 B
-1978 B
-1979 B
-1977 B
-1972
-1972
-1994 N
-1981 B
-1975
-1999 B
-1982 B
-1973
-1972
-1977 B
-1994 B
-1989 B
-1983
-1981 B
-1972
-1973
-1979 B
-1991 B
-
-2. April
-8. Dezember
-29. Dezember
-14. Juli
-9. August
-16. Februar
-5. März
-27. April
-28. Januar
-20. Oktober
-8. März
-12. Mai
-1. Januar
-25. Juni
-26. Januar
-29. Juni
-26. Januar
-17. Februar
-25. November
-9. August
-30. März
-8. September
-15. Juni
-11. März
-23. März
-26. Januar
-26. Januar
-1. Januar
-16. Dezember
-22. Januar
-24. Juni
-18. August
-28. März
-26. Januar
-11. Februar
-9. März
-6. Dezember
-21. Dezember
-14. Mai
-26. Januar
-24. November
-17. Oktober
-31. Juli
-
-1987
-1983
-1991
-1974
-1973
-1978
-1978
-1992
-1979
-1979
-1989
-1978
-1993
-1991
-1973
-1978
-1973
-1979
-1975
-1980
-1996
-1983
-1978
-1979
-1977
-1973
-1973
-1993
-1981
-1976
-1999
-1982
-1973
-1973
-1977
-1994
-1989
-1983
-1981
-1973
-1973
-1979
-1991
 
 0.748.710.3
 
@@ -1302,30 +1219,46 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Vereinigte Staaten
+Vereinigtes Königreich* **
+Vietnam*
+Zentralafrikanische Republik
 Zypern
 
+1. November 1972
+25. Oktober
+1973
+17. September 1979 B
+1. Juli
+1991 B
 27. Juli
+1973
+
+26. Januar
+1973
+24. November 1973
+17. Oktober
+1979
+31. Juli
+1991
+26. August
+1973
 
 *
 
-In-Kraft-Treten
+**
 
-1973
-
-26. August
-
-1973
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-** Einwendungen siehe hiernach.
-
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internet-Seite der Regierung der Vereinigten Staaten
-von Amerika: www.state.gov eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen.
+Einwendungen
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internet-Seite der
+Internationalen Zivilluftfahrtsorganisation:
+http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 13
 

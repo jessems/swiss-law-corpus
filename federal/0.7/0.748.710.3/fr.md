@@ -4,8 +4,8 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Convention du 23 septembre 1971 pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile"
 lang: "fr"
-version: "2004-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20040217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20040217-fr-pdf-a.pdf"
+version: "2007-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20070712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20070712-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,9 +19,9 @@ dirigés contre la sécurité de l’aviation civile
 Conclue à Montréal le 23 septembre 1971
 Approuvée par l’Assemblée fédérale le 14 juin 19771
 Instruments de ratification déposés par la Suisse le 17 janvier 1978
-Entrée en vigueur pour la Suisse le 16 février 1978 (Etat le 1er juin 1986)
+Entrée en vigueur pour la Suisse le 16 février 1978
 
-(Etat le 30 mars 2004)
+(Etat le 12 juillet 2007)
 
 Les Etats parties à la présente convention,
 Considérant que les actes illicites dirigés contre la sécurité de l’aviation civile compromettent la sécurité des personnes et des biens, gênent sérieusement l’exploitation
@@ -68,7 +68,7 @@ RO 1978 461
 
 Aviation
 
-1bis. Commet une infraction pénale toute personne qui, illicitement et intentionnellement, à l’aide d’un dispositif, d’une substance ou d’une arme:
+1bis.2 Commet une infraction pénale toute personne qui, illicitement et intentionnellement, à l’aide d’un dispositif, d’une substance ou d’une arme:
 a)
 
 accomplit à l’encontre d’une personne, dans un aéroport servant à l’aviation
@@ -81,11 +81,11 @@ détruit ou endommage gravement les installations d’un aéroport servant à
 l’aviation civile internationale ou des aéronefs qui ne sont pas en service et
 qui se trouvent dans l’aéroport ou interrompt les services de l’aéroport,
 
-si cet acte compromet ou est de nature à compromettre la sécurité dans cet aéroport2.
+si cet acte compromet ou est de nature à compromettre la sécurité dans cet aéroport.
 2. Commet également une infraction pénale toute personne qui:
 a)
 
-tente de commettre l’une des infractions énumérées au paragraphe 1er ou au
+tente de commettre l’une des infractions énumérées au paragraphe 1 ou au
 paragraphe 1bis 3 du présent article;
 
 b)
@@ -97,11 +97,12 @@ Art. 2
 Aux fins de la présente convention:
 a)
 
-un aéronef est considéré comme étant en vol depuis le moment où, l’embarquement étant terminé, toutes ses portes extérieures ont été fermées jusqu’au
-moment où l’une de ces portes est ouverte en vue du débarquement; en cas
-d’atterrissage forcé, le vol est censé se poursuivre jusqu’à ce que l’autorité
-compétente prenne en charge l’aéronef ainsi que les personnes et biens à
-bord;
+un aéronef est considéré comme étant en vol depuis le moment où,
+l’embarquement étant terminé, toutes ses portes extérieures ont été fermées
+jusqu’au moment où l’une de ces portes est ouverte en vue du débarquement;
+en cas d’atterrissage forcé, le vol est censé se poursuivre jusqu’à ce que
+l’autorité compétente prenne en charge l’aéronef ainsi que les personnes et
+biens à bord;
 
 b)
 
@@ -109,25 +110,26 @@ un aéronef est considéré comme étant en service depuis le moment où le pers
 temps pendant lequel l’aéronef se trouve en vol au sens de l’alinéa a) du présent paragraphe.
 
 Art. 3
-Tout Etat contractant s’engage à réprimer de peines sévères les infractions énumérées à l’article 1er.
-Art. 4
-1. La présente convention ne s’applique pas aux aéronefs utilisés à des fins militaires, de douane ou de police.
+Tout Etat contractant s’engage à réprimer de peines sévères les infractions énumérées à l’article 1.
+
 2
 3
 
 2
 
-Introduit par l’art. II 1 du Prot. du 24 fév. 1988, en vigueur depuis le 8 nov. 1990
-(RS 0.748.710.31)
-Mots introduits par l’art. II 2 du Prot. du 24 fév. 1988, en vigueur depuis le 8 nov. 1990
-(RS 0.748.710.31)
+Introduit par l’art. II 1 du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le
+8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RS 0.748.710.31).
+Mots introduits par l’art. II 2 du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le
+8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RS 0.748.710.31).
 
 Répression d’actes illicites dirigés
 contre la sécurité de l’aviation civile
 
 0.748.710.3
 
-2. Dans les cas visés aux alinéas a), b), c) et e) du paragraphe 1er de l’article 1er , la
+Art. 4
+1. La présente convention ne s’applique pas aux aéronefs utilisés à des fins militaires, de douane ou de police.
+2. Dans les cas visés aux alinéas a), b), c) et e) du paragraphe 1 de l’article 1 , la
 présente convention, qu’il s’agisse d’un aéronef en vol international ou d’un aéronef
 en vol intérieur, ne s’applique que:
 a)
@@ -141,18 +143,18 @@ si l’infraction est commise sur le territoire d’un Etat autre que l’Etat
 d’immatriculation de l’aéronef.
 
 3. Nonobstant les dispositions du paragraphe 2 du présent article, dans les cas visés
-aux alinéas a), b), c) et e) du paragraphe 1er de l’article 1er, la présente convention
+aux alinéas a), b), c) et e) du paragraphe 1 de l’article 1, la présente convention
 s’applique également si l’auteur ou l’auteur présumé de l’infraction est découvert sur
 le territoire d’un Etat autre que l’Etat d’immatriculation de l’aéronef.
 4. En ce qui concerne les Etats visés à l’article 9 et dans les cas prévus aux alinéas
-a), b), c) et e) du paragraphe 1er de l’article 1er, la présente convention ne s’applique
+a), b), c) et e) du paragraphe 1 de l’article 1, la présente convention ne s’applique
 pas si les lieux mentionnés à l’alinéa a) du paragraphe 2 du présent article sont situés
 sur le territoire d’un seul des Etats visés à l’article 9, à moins que l’infraction soit
 commise ou que l’auteur ou l’auteur présumé de l’infraction soit découvert sur le
 territoire d’un autre Etat.
-5. Dans les cas visés à l’alinéa d) du paragraphe 1er de l’article 1er, la présente convention ne s’applique que si les installations et services de navigation aérienne sont
+5. Dans les cas visés à l’alinéa d) du paragraphe 1 de l’article 1, la présente convention ne s’applique que si les installations et services de navigation aérienne sont
 utilisés pour la navigation aérienne internationale.
-6. Les dispositions des paragraphes 2, 3, 4 et 5 du présent article s’appliquent également dans les cas prévus au paragraphe 2 de l’article 1er.
+6. Les dispositions des paragraphes 2, 3, 4 et 5 du présent article s’appliquent également dans les cas prévus au paragraphe 2 de l’article 1.
 Art. 5
 1. Tout Etat contractant prend les mesures nécessaires pour établir sa compétence
 aux fins de connaître des infractions dans les cas suivants:
@@ -176,20 +178,21 @@ si l’infraction est commise à l’encontre ou à bord d’un aéronef donné 
 
 2. Tout Etat contractant prend également les mesures nécessaires pour établir sa
 compétence aux fins de connaître des infraction prévues aux alinéas a), b) et c) du
-paragraphe 1er de l’article 1er , ainsi qu’au paragraphe 2 du même article, pour autant
-que ce dernier paragraphe concerne lesdites infractions, dans le cas où l’auteur présumé de l’une d’elles se trouve sur sont territoire et où ledit Etat ne l’extrade pas
-conformément à l’article 8 vers l’un des Etats visés au paragraphe 1er du présent article.
-3
+paragraphe 1 de l’article 1 , ainsi qu’au paragraphe 2 du même article, pour autant
+que ce dernier paragraphe concerne lesdites infractions, dans le cas où l’auteur pré3
 
 0.748.710.3
 
 Aviation
 
-2bis. Tout Etat contractant prend également les mesures nécessaires pour établir sa
+sumé de l’une d’elles se trouve sur sont territoire et où ledit Etat ne l’extrade pas
+conformément à l’article 8 vers l’un des Etats visés au paragraphe 1 du présent article.
+2bis.4 Tout Etat contractant prend également les mesures nécessaires pour établir sa
 compétence aux fins de connaître des infractions prévues au paragraphe 1bis de
-l’article 1er et au paragraphe 2 du même article, pour autant que ce dernier paragraphe concerne lesdites infractions, dans le cas où l’auteur présumé de l’une d’elles se
+l’article 1 et au paragraphe 2 du même article, pour autant que ce dernier paragraphe
+concerne lesdites infractions, dans le cas où l’auteur présumé de l’une d’elles se
 trouve sur son territoire et où ledit Etat ne l’extrade pas conformément à l’article 8
-vers l’Etat visé à l’alinéa a) du paragraphe 1er du présent article4.
+vers l’Etat visé à l’alinéa a) du paragraphe 1 du présent article.
 3. La présente convention n’écarte aucune compétence pénale exercée conformément aux lois nationales.
 Art. 6
 1. S’il estime que les circonstances le justifient, tout Etat contractant sur le territoire
@@ -199,11 +202,11 @@ Cette détention et ces mesures doivent être conformes à la législation dudit
 poursuites pénales ou d’une procédure d’extradition.
 2. Ledit Etat procède immédiatement à une enquête préliminaire en vue d’établir les
 faits.
-3. Toute personne détenue en application du paragraphe 1er du présent article peut
+3. Toute personne détenue en application du paragraphe 1 du présent article peut
 communiquer immédiatement avec le plus proche représentant qualifié de l’Etat
 dont elle a la nationalité; toutes facilités lui sont accordées à cette fin.
 4. Lorsqu’un Etat a mis une personne en détention conformément aux dispositions
-du présent article, il avise immédiatement de cette détention, ainsi que des circonstances qui la justifient, les Etats mentionnés au paragraphe 1er de l’article 5, l’Etat
+du présent article, il avise immédiatement de cette détention, ainsi que des circonstances qui la justifient, les Etats mentionnés au paragraphe 1 de l’article 5, l’Etat
 dont la personne détenue a la nationalité et, s’il le juge opportun, tous autres Etats
 intéressés. L’Etat qui procède à l’enquête préliminaire visée au paragraphe 2 du présent article en communique rapidement les conclusions auxdits Etats et leur indique
 s’il entend exercer sa compétence.
@@ -213,21 +216,22 @@ est découvert, s’il n’extrade pas ce dernier, soumet l’affaire, sans aucu
 et que l’infraction ait ou non été commise sur son territoire, à ses autorités compétentes pour l’exercice de l’action pénale. Ces autorités prennent leur décision dans
 les mêmes conditions que pour toute infraction de droit commun de caractère grave
 conformément aux lois de cet Etat.
-Art. 8
-1. Les infractions sont de plein droit comprises comme cas d’extradition dans tout
-traité d’extradition conclu entre Etats contractants. Les Etats contractants s’engagent
-4
 
 4
 
-Introduit par l’art. III du Prot. du 24 fév. 1988, en vigueur depuis le 8 nov. 1990
-(RS 0.748.710.31)
+4
+
+Introduit par l’art. III du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le
+8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RS 0.748.710.31)
 
 Répression d’actes illicites dirigés
 contre la sécurité de l’aviation civile
 
 0.748.710.3
 
+Art. 8
+1. Les infractions sont de plein droit comprises comme cas d’extradition dans tout
+traité d’extradition conclu entre Etats contractants. Les Etats contractants s’engagent
 à comprendre les infractions comme cas d’extradition dans tout traité d’extradition à
 conclure entre eux.
 2. Si un Etat contractant qui subordonne l’extradition à l’existence d’un traité est
@@ -239,8 +243,8 @@ l’Etat requis.
 traité reconnaissent les infractions comme cas d’extradition entre eux dans les conditions prévues par le droit de l’Etat requis.
 4. Entre Etats contractants, les infractions sont considérées aux fins d’extradition
 comme ayant été commises tant au lieu de leur perpétration que sur le territoire des
-Etats tenus d’établir leur compétence en vertu des alinéas b), c) et d) du paragraphe
-1er de l’article 5.
+Etats tenus d’établir leur compétence en vertu des alinéas b), c) et d) du paragraphe 1
+de l’article 5.
 Art. 9
 Les Etats contractants qui constituent pour le transport aérien des organisations
 d’exploitation en commun ou des organismes internationaux d’exploitation qui exploitent des aéronefs faisant l’objet d’une immatriculation commune ou internationale désignent, pour chaque aéronef, suivant les modalités appropriées, l’Etat qui
@@ -250,9 +254,9 @@ civile internationale, qui en informera tous les Etats Parties à la présente c
 Art. 10
 1. Les Etats contractants s’engagent, conformément au droit international et national,
 à s’efforcer de prendre les mesures raisonnables en vue de prévenir les infractions
-visées à l’article 1er .
+visées à l’article 1.
 2. Lorsque le vol d’un aéronef a été retardé ou interrompu du fait de la perpétration
-de l’une des infractions prévues à l’article 1er, tout Etat contractant sur le territoire
+de l’une des infractions prévues à l’article 1, tout Etat contractant sur le territoire
 duquel se trouvent l’aéronef, les passagers ou l’équipage facilite aux passagers et à
 l’équipage la poursuite de leur voyage aussitôt que possible. Il restitue dans retard
 l’aéronef et sa cargaison à ceux qui ont le droit de les détenir.
@@ -260,20 +264,19 @@ Art. 11
 1. Les Etats contractants s’accordent l’entraide judiciaire la plus large possible dans
 toute procédure pénale relative aux infractions. Dans tous les cas, la loi applicable
 pour l’exécution d’une demande d’entraide est celle de l’Etat requis.
-2. Toutefois, les dispositions du paragraphe 1er du présent article n’affectent pas les
-obligations découlant des dispositions de tout autre traité de caractère bilatéral ou
-
 5
 
 0.748.710.3
 
 Aviation
 
+2. Toutefois, les dispositions du paragraphe 1 du présent article n’affectent pas les
+obligations découlant des dispositions de tout autre traité de caractère bilatéral ou
 multilatéral qui régit ou régira, en tout ou en partie, le domaine de l’entraide judiciaire en matière pénale.
 Art. 12
 Tout Etat contractant qui a lieu de croire que l’une des infractions prévues à l’article
-1er sera commise fournit, en conformité avec les dispositions de sa législation nationale, tous renseignements utiles en sa possession aux Etats qui à son avis seraient les
-Etats visés au paragraphe 1er de l’article 5.
+1 sera commise fournit, en conformité avec les dispositions de sa législation nationale, tous renseignements utiles en sa possession aux Etats qui à son avis seraient les
+Etats visés au paragraphe 1 de l’article 5.
 Art. 13
 Tout Etat contractant communique aussi rapidement que possible au Conseil de
 l’Organisation de l’aviation civile internationale, en conformité avec les dispositions
@@ -305,8 +308,6 @@ du paragraphe précédent pourra à tout moment lever cette réserve par une not
 Art. 15
 1. La présente convention sera ouverte le 23 septembre 1971 à Montréal à la signature des Etats participant à la Conférence internationale de droit aérien tenue à
 Montréal du 8 au 23 septembre 1971 (ci-après dénommée «la Conférence de Montréal»). Après le 10 octobre 1971, elle sera ouverte à la signature de tous les Etats à
-Washington, à Londres et à Moscou. Tout Etat qui n’aura pas signé la convention
-
 6
 
 Répression d’actes illicites dirigés
@@ -314,6 +315,7 @@ contre la sécurité de l’aviation civile
 
 0.748.710.3
 
+Washington, à Londres et à Moscou. Tout Etat qui n’aura pas signé la convention
 avant qu’elle soit entrée en vigueur conformément au paragraphe 3 du présent article
 pourra y adhérer à tout moment.
 2. La présente convention est soumise à la ratification des Etats signataires. Les instruments de ratification ainsi que les instruments d’adhésion seront déposés auprès
@@ -334,7 +336,7 @@ Art. 16
 1. Tout Etat contractant peut dénoncer la présente convention par voie de notification écrite adressée aux gouvernements dépositaires.
 2. La dénonciation prendra effet six mois après la date à laquelle la notification aura
 été reçue par les gouvernements dépositaires.
-En foi de quoi les Plénipotentiaires soussignés, dûment autorisés, ont signé la présente convention.
+En foi de quoi, les Plénipotentiaires soussignés, dûment autorisés, ont signé la présente convention.
 Fait à Montréal, le vingt-troisième jour du mois de septembre de l’an mil neuf cent
 soixante et onze, en trois exemplaires originaux comprenant chacun quatre textes
 authentiques rédigés dans les langues française, anglaise, espagnole et russe.
@@ -352,17 +354,19 @@ RS 0.748.0
 
 Aviation
 
-Champ d’application de la convention le 17 février 2004
+Champ d'application le 12 juillet 20077
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Afghanistan*
 Afrique du Sud*
 Algérie*
 Allemagne*
+Andorre*
 Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine
@@ -396,14 +400,12 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)*
 Corée (Sud)*
-Costa Rica
-Côte d'Ivoire
-Croatie
 
 26 septembre
 30 mai
 6 octobre
 3 février
+30 juin
 22 juillet
 14 juin
 26 novembre
@@ -437,9 +439,8 @@ Croatie
 6 juillet
 13 août
 2 août
-21 septembre
-9 janvier
-12 juin
+
+7
 
 8
 
@@ -449,6 +450,7 @@ Entrée en vigueur
 1972
 1995 A
 1978
+2006 A
 1985 A
 1974 A
 1973
@@ -473,7 +475,7 @@ Entrée en vigueur
 1972
 1977 A
 1974 A
-1980 A
+1980
 1997
 1973
 1974 A
@@ -482,91 +484,77 @@ Entrée en vigueur
 1977 A
 1980 A
 1973 A
-1973
-1973 A
-1993 S
 
 26 octobre
+1984
 26 janvier
-5 novembre
+1973
+5 novembre 1995
 5 mars
+1978
+30 juillet
+2006
 21 août
+1985
 14 juillet
-26 décembre
+1974
+26 décembre 1973
 11 août
+1973
 13 mars
+1974
 26 janvier
+1985
 21 mars
+1984
 28 juillet
-5 septembre
+1978
+5 septembre 1976
 2 mars
-12 septembre
+1973
+12 septembre 1976
 27 janvier
-17 août
-6 mars
-27 janvier
-26 janvier
-16 mai
-24 mars
-18 novembre
-8 décembre
-10 août
-26 janvier
-19 novembre
-30 mars
-10 octobre
-1er juillet
-26 août
-3 janvier
-31 août
-18 avril
-5 août
-12 septembre
-1er septembre
-21 octobre
-8 février
-8 octobre
-
-1984
-1973
-1995
-1978
-1985
-1974
-1973
-1973
-1974
-1985
-1984
-1978
-1976
-1973
-1976
 1989
+17 août
 1979
+6 mars
 1992
+27 janvier
 1979
+26 janvier
 1973
+16 mai
 1986
+24 mars
 1973
-1987
-1996
+18 novembre 1987
+8 décembre 1996
+10 août
 1973
+26 janvier
 1973
-1977
+19 novembre 1977
+30 mars
 1974
+10 octobre
 1980
+1er juillet
 1997
+26 août
 1973
+3 janvier
 1975
+31 août
 1991
+18 avril
 1987
+5 août
 1977
-1980
-1973
-1973
-1973
-1991
+12 septembre 1980
+1er septembre 1973
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.748.710.3
 
@@ -577,8 +565,14 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Entrée en vigueur
+
+Costa Rica
+Côte d'Ivoire
+Croatie
 Danemark*
 Djibouti
 Egypte*
@@ -605,6 +599,8 @@ Guyana
 Haïti
 Honduras*
 Hongrie
+Iles Cook
+Iles Marshall
 Inde*
 Indonésie*
 Iran
@@ -617,99 +613,85 @@ Jamaïque
 Japon
 Jordanie
 Kazakhstan
-Kenya
-Koweït
-Laos
-Lesotho
 
-17 janvier
-24 novembre
-20 mai
-25 septembre
-14 avril
-12 janvier
-30 octobre
-22 décembre
-1er novembre
-26 mars
-5 mars
-13 juillet
-30 juin
-29 juin
-28 novembre
-12 décembre
-15 janvier
-10 août
-19 octobre
-2 mai
-3 janvier
-20 août
-21 décembre
-9 mai
-13 avril
-27 décembre
-12 novembre
-27 août
-10 juillet
-10 septembre
-12 octobre
-29 juin
-30 juin
-19 février
-16 septembre
+21 septembre 1973
+9 janvier
+1973 A
 12 juin
-13 février
-4 avril
-11 janvier
-23 novembre
-27 mars
-27 juillet
-
-Entrée en vigueur
-
+1993 S
+17 janvier
 1973
-1992 A
+24 novembre 1992 A
+20 mai
 1975
-1979 A
+25 septembre 1979 A
+14 avril
 1981 A
+12 janvier
 1977 A
+30 octobre
 1972
-1993 A
-1972
+22 décembre 1993 A
+1er novembre 1972
+26 mars
 1979
+5 mars
 1973
+13 juillet
 1973 A
+30 juin
 1976 A
+29 juin
 1976
-1978 A
-1973 A
+28 novembre 1978 A
+12 décembre 1973 A
+15 janvier
 1974
+10 août
 1978 A
+19 octobre
 1978
+2 mai
 1984 A
+3 janvier
 1991 A
+20 août
 1976 A
-1972 A
+21 décembre 1972 A
+9 mai
 1984
+13 avril
 1987 A
-1972
-1982
+27 décembre 1972
+14 avril
+2005 A
+31 mai
+1989 A
+12 novembre 1982
+27 août
 1976 A
+10 juillet
 1973 A
-1974 A
+10 septembre 1974 A
+12 octobre
 1976 A
+29 juin
 1973 A
+30 juin
 1972
+19 février
 1974
-1983
+16 septembre 1983
+12 juin
 1974 A
+13 février
 1973
+4 avril
 1995 A
-1977 A
-1979 A
-1989
-1978 A
 
+21 octobre
+8 février
+8 octobre
 16 février
 24 décembre
 19 juin
@@ -736,6 +718,8 @@ Entrée en vigueur
 8 juin
 13 mai
 26 janvier
+14 mai
+30 juin
 12 décembre
 26 septembre
 9 août
@@ -748,11 +732,10 @@ Entrée en vigueur
 12 juillet
 15 mars
 4 mai
-10 février
-23 décembre
-26 avril
-26 août
 
+1973
+1973
+1991
 1973
 1992
 1975
@@ -779,6 +762,8 @@ Entrée en vigueur
 1984
 1987
 1973
+2005
+1989
 1982
 1976
 1973
@@ -791,11 +776,6 @@ Entrée en vigueur
 1974
 1973
 1995
-1977
-1979
-1989
-1978
-
 9
 
 0.748.710.3
@@ -806,8 +786,15 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Entrée en vigueur
+
+Kenya
+Koweït
+Laos
+Lesotho
 Liban
 Libéria
 Libye
@@ -822,21 +809,22 @@ Maldives
 Mali
 Malte
 Maroc*
-Marshall, Iles
 Maurice
 Mauritanie
 Mexique
 Moldova
 Monaco
 Mongolie*
+Monténégro
 Myanmar
+Namibie
 Nauru
 Népal
 Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélande*
+Nouvelle-Zélande
 Iles Cook
 Oman*
 Ouganda
@@ -846,191 +834,158 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée*
 Paraguay
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou*
-Philippines
 
-23 décembre
+11 janvier
+1977 A
+23 novembre 1979 A
+27 mars
+1989
+27 juillet
+1978 A
+23 décembre 1977 A
 1er février
+1982 A
 19 février
+1974 A
 23 février
-4 décembre
-18 mai
-4 janvier
-18 novembre
-4 mai
-21 décembre
-1er septembre
-24 août
-14 juin
-24 octobre
-31 mai
-25 avril
-1er novembre
-12 septembre
-21 mai
-3 juin
-5 septembre
-20 mai
-17 mai
-10 janvier
-6 novembre
-1er septembre
-3 juillet
-1er août
-12 février
-13 août
-2 février
-19 juillet
-7 février
-16 janvier
-3 août
-24 avril
-4 décembre
-5 mars
-27 août
-
-1977 A
-1982 A
-1974 A
 2001 A
-1996 A
+4 décembre 1996 A
+18 mai
 1982
+4 janvier
 1995 S
-1986 A
+18 novembre 1986 A
+4 mai
 1985 A
+21 décembre 1972 A
+1er septembre 1987 A
+24 août
 1972 A
-1987 A
-1972 A
+14 juin
 1991 A
+24 octobre
 1975 A
-1989 A
+25 avril
 1983 A
-1978 A
-1974
+1er novembre 1978 A
+12 septembre 1974
+21 mai
 1997 A
+3 juin
 1983 A
-1972
+5 septembre 1972
+9 janvier
+2007 S
+20 mai
 1996 A
+4 novembre 2005 A
+17 mai
 1984 A
+10 janvier
 1979 A
-1973
-1972
+6 novembre 1973
+1er septembre 1972
+3 juillet
 1973 A
+1er août
 1973 A
+12 février
 1974
+13 août
 1986 A
+2 février
 1977 A
+19 juillet
 1982 A
+7 février
 1994 A
+16 janvier
 1974 A
+3 août
 1995 A
+24 avril
 1972
-1975 S
+4 décembre 1975 S
+5 mars
 1974
-1973
 
-20 décembre
-28 avril
-26 mars
-
+10 février
+1977
+23 décembre 1979
+26 avril
+1989
+26 août
+1978
+22 janvier
+1978
+3 mars
+1982
+21 mars
+1974
+25 mars
+2001
+3 janvier
+1997
+17 juin
+1982
+8 septembre 1991
+18 décembre 1986
+3 juin
 1985
-1978 A
+26 janvier
 1973
+1er octobre 1987
+26 janvier
+1973
+14 juillet
+1991
+23 novembre 1975
+25 mai
+1983
+1er décembre 1978
+12 octobre
+1974
+20 juin
+1997
+3 juillet
+1983
+26 janvier
+1973
+3 juin
+2006
+19 juin
+1996
+4 décembre 2005
+16 juin
+1984
+9 février
+1979
+6 décembre 1973
+26 janvier
+1973
+2 août
+1973
+31 août
+1973
+14 mars
+1974
+12 septembre 1986
+4 mars
+1977
+18 août
+1982
+9 mars
+1994
+15 février
+1974
+2 septembre 1995
+26 janvier
+1973
+16 septembre 1975
+4 avril
+1974
 
 10
-
-Entrée en vigueur
-
-22 janvier
-3 mars
-21 mars
-25 mars
-3 janvier
-17 juin
-8 septembre
-18 décembre
-3 juin
-26 janvier
-1er octobre
-26 janvier
-14 juillet
-23 novembre
-30 juin
-25 mai
-1er décembre
-12 octobre
-20 juin
-3 juillet
-26 janvier
-19 juin
-16 juin
-9 février
-6 décembre
-26 janvier
-2 août
-31 août
-14 mars
-12 septembre
-4 mars
-18 août
-9 mars
-15 février
-2 septembre
-26 janvier
-16 septembre
-4 avril
-26 septembre
-11 juillet
-1er janvier
-28 mai
-25 avril
-
-1978
-1982
-1974
-2001
-1997
-1982
-1991
-1986
-1985
-1973
-1987
-1973
-1991
-1975
-1989
-1983
-1978
-1974
-1997
-1983
-1973
-1996
-1984
-1979
-1973
-1973
-1973
-1973
-1974
-1986
-1977
-1982
-1994
-1974
-1995
-1973
-1975
-1974
-1973
-1974
-1986
-1978
-1973
 
 0.748.710.3
 
@@ -1041,96 +996,107 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
-
-Pologne*
-28 janvier
-Portugal*
-15 janvier
-Qatar*
-26 août
-République centrafricaine
-1er juillet
-République dominicaine
-28 novembre
-République tchèque*
-14 novembre
-15 août
-Roumanie*
-Royaume-Uni* **
-25 octobre
-Russie*
-19 février
-Rwanda
-3 novembre
-Saint-Vincent-et-les Grenadines29 novembre
-Sainte-Lucie
-8 novembre
-Salomon, Iles
-6 mai
-Sénégal
-3 février
-Serbie-et-Monténégro
-23 juillet
-Seychelles
-29 décembre
-Sierra Leone
-20 septembre
-Singapour
-12 avril
-Slovaquie
-6 mars
-Slovénie
-20 août
-Soudan
-18 janvier
-Sri Lanka
-30 mai
-Suède
-10 juillet
-Suisse
-17 janvier
-Suriname
-27 octobre
-Syrie*
-10 juillet
-Tadjikistan
-29 février
-Tanzanie
-9 août
-Tchad
-12 juillet
-Thaïlande
-16 mai
-Togo
-9 février
-Tonga
-21 février
-Trinité-et-Tobago
-9 février
-Tunisie*
-16 novembre
-Turkménistan
-25 mai
-Turquie
-23 décembre
-Ukraine*
-26 février
-Uruguay
-12 janvier
-Vanuatu
-6 novembre
-Venezuela*
-21 novembre
-Vietnam*
-17 septembre
-Yémen
-29 septembre
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+Pérou*
+Philippines
+Pologne*
+Portugal*
+Macao
+Qatar*
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie*
+Royaume-Uni* **
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Syrie*
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie*
+Turkménistan
+Turquie
+
+27 août
+
+1973
+
+20 décembre
+28 avril
+26 mars
+28 janvier
+15 janvier
+9 août
+26 août
+1er juillet
+28 novembre
+14 novembre
+15 août
+25 octobre
+19 février
+3 novembre
+8 novembre
+29 novembre
+6 mai
+8 mai
+3 février
+23 juillet
+29 décembre
+20 septembre
+12 avril
+6 mars
+20 août
+18 janvier
+30 mai
+10 juillet
+17 janvier
+27 octobre
+10 juillet
+29 février
+9 août
+12 juillet
+16 mai
+9 février
+21 février
+9 février
+16 novembre
+25 mai
+23 décembre
+
+1985
+1978 A
+1973
 1975
 1973
+1999
 1981
 1991 A
 1973
@@ -1139,9 +1105,10 @@ Entrée en vigueur
 1973
 1973
 1987
-1991 A
 1983 A
+1991 A
 1982 S
+2006 A
 1978
 2001
 1978 A
@@ -1165,15 +1132,15 @@ Entrée en vigueur
 1981 A
 1999 A
 1975
-1973
-1977 A
-1989 A
-1983
-1979 A
-1986 A
 
+26 septembre
+11 juillet
+1er janvier
+28 mai
+25 avril
 27 février
 14 février
+19 juillet
 25 septembre
 31 juillet
 28 décembre
@@ -1182,9 +1149,10 @@ Entrée en vigueur
 24 novembre
 21 mars
 3 décembre
-29 décembre
 8 décembre
+29 décembre
 7 juillet
+7 juin
 5 mars
 27 avril
 28 janvier
@@ -1208,15 +1176,15 @@ Entrée en vigueur
 16 décembre
 24 juin
 22 janvier
-28 mars
-11 février
-6 décembre
-21 décembre
-17 octobre
-29 octobre
 
+1973
+1974
+1986
+1978
+1973
 1975
 1973
+1999
 1981
 1991
 1973
@@ -1225,9 +1193,10 @@ Entrée en vigueur
 1973
 1973
 1987
-1991
 1983
+1991
 1978
+2006
 1978
 1992
 1979
@@ -1251,13 +1220,6 @@ Entrée en vigueur
 1981
 1999
 1976
-1973
-1977
-1989
-1983
-1979
-1986
-
 11
 
 0.748.710.3
@@ -1268,34 +1230,64 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Ukraine*
+Uruguay
+Vanuatu
+Venezuela*
+Vietnam*
+Yémen
 Zambie
 Zimbabwe
 
+26 février
+12 janvier
+6 novembre
+21 novembre
+17 septembre
+29 septembre
 3 mars
 6 février
 
 *
+**
+
+12
 
 Entrée en vigueur
 
+1973
+1977 A
+1989 A
+1983
+1979 A
+1986 A
 1987 A
 1989 A
 
+28 mars
+11 février
+6 décembre
+21 décembre
+17 octobre
+29 octobre
 2 avril
 8 mars
 
+1973
+1977
+1989
+1983
+1979
+1986
 1987
 1989
 
-Réserves et déclarations, voir ci-après.
-
-** Objections, voir ci-après.
-
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
-pourront être consultés à l’adresse du site Internet du Gouvernement des Etats-Unis
-d’Amérique: www.state.gov ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-
-12
+Réserves et déclarations.
+Objections.
+Les réserves et déclarations et les objections ne sont pas publiées au RO. Les textes en
+anglais pourront être consultés à l’adresse du site Internet de l’Organisation de l’aviation
+civile internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
