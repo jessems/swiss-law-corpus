@@ -4,8 +4,8 @@ sr: "0.748.410"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/438_450_499"
 title: "Abkommen vom 12. Oktober 1929 zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (mit Zusatzprotokoll)"
 lang: "de"
-version: "2004-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20040108/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-20040108-de-pdf-a.pdf"
+version: "2007-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20070712/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-20070712-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. März 19343
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Mai 1934
 In Kraft getreten für die Schweiz am 7. August 1934
 
-(Stand am 9. März 2004)
+(Stand am 12. Juli 2007)
 
 Der Deutsche Reichspräsident; der Bundespräsident der Republik Österreich;
 Seine Majestät der König der Belgier;
@@ -47,12 +47,14 @@ das Zentralexekutivkomitee der Union der Sozialistischen Sowjetrepubliken;
 der Präsident der Vereinigten Staaten von Venezuela;
 Seine Majestät der König von Jugoslawien,
 in der Erkenntnis der Nützlichkeit einer Vereinheitlichung der Bedingungen für die
-Beförderung im internationalen Luftverkehr, soweit sie die dafür verwendeten Beförderungsscheine und die Haftung des Luftfrachtführers betreffen,
+Beförderung im internationalen Luftverkehr, soweit sie die dafür verwendeten
+Beförderungsscheine und die Haftung des Luftfrachtführers betreffen,
 ernannten zu diesem Zwecke ihre Bevollmächtigten, welche, mit den erforderlichen
 Vollmachten versehen, das folgende Abkommen abgeschlossen und gezeichnet
 haben:
 BS 13 653; BBl 1933 II 895
-1 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+1
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
 Siehe auch das Prot. vom 28. Sept. 1955 (SR 0.748.410.1) und die Zusatzprot. Nr. 1, 2
@@ -130,7 +132,8 @@ Abgangs- und Bestimmungsort;
 c.
 
 die vorgesehenen Zwischenlandungen; der Luftfrachtführer kann sich jedoch
-vertraglich ausbedingen, dass er sie beim Vorliegen zwingender Gründe ändern darf, ohne dass die Beförderung hierdurch ihre Eigenschaft als internationale Beförderung verliert;
+vertraglich ausbedingen, dass er sie beim Vorliegen zwingender Gründe
+ändern darf, ohne dass die Beförderung hierdurch ihre Eigenschaft als internationale Beförderung verliert;
 
 d.
 
@@ -204,7 +207,8 @@ unterliegt.
 den Bestand und die Wirksamkeit des Beförderungsvertrages ist es ohne
 Einfluss, wenn der Fluggepäckschein fehlt, in Verlust gerät oder nicht ordnungsmässig ist; auch in diesen Fällen unterliegt der Vertrag den Vorschriften dieses Abkommens. Hat jedoch der Luftfrachtführer das Reisegepäck angenommen, ohne einen
 Fluggepäckschein auszustellen, oder enthält der Schein nicht die unter Buchstaben d,
-f, h vorgesehenen Angaben, so kann der Luftfrachtführer sich nicht auf die Bestimmungen dieses Abkommens berufen, die seine Haftung ausschliessen oder beschränken.
+f, h vorgesehenen Angaben, so kann der Luftfrachtführer sich nicht auf die Bestimmungen dieses Abkommens berufen, die seine Haftung ausschliessen oder
+beschränken.
 
 3. Abschnitt: Luftfrachtbrief
 Art. 5
@@ -297,7 +301,8 @@ den Beförderungspreis, wenn er vereinbart ist, sowie Zeit und Ort der Zahlung u
 
 l)
 
-bei Nachnahmesendungen: den Preis des Gutes und gegebenenfalls den Betrag der Nachnahmekosten;
+bei Nachnahmesendungen: den Preis des Gutes und gegebenenfalls den
+Betrag der Nachnahmekosten;
 
 m) den Betrag des gemäss Art. 22, Abs. 2, deklarierten Wertes;
 n)
@@ -355,9 +360,9 @@ Absender ist unter der Bedingung, dass er alle Verpflichtungen aus dem
 Frachtvertrag erfüllt, berechtigt, über das Gut in der Weise zu verfügen, dass er es
 am Abgangs- oder Bestimmungsflugplatz sich zurückgeben, unterwegs während
 einer Landung aufhalten, am Bestimmungsort oder unterwegs an eine andere Person
-als den im Luftfrachtbrief bezeichneten Empfänger abliefern oder nach dem Abgangsflugplatz zurückbringen lässt. Dieses Recht kann nur insoweit ausgeübt werden, als dadurch der Luftfrachtführer oder die anderen Absender nicht geschädigt
-werden. Der Absender ist zur Erstattung der durch die Ausführung der Verfügung
-entstehenden Kosten verpflichtet.
+als den im Luftfrachtbrief bezeichneten Empfänger abliefern oder nach dem
+Abgangsflugplatz zurückbringen lässt. Dieses Recht kann nur insoweit ausgeübt
+werden, als dadurch der Luftfrachtführer oder die anderen Absender nicht geschädigt werden. Der Absender ist zur Erstattung der durch die Ausführung der Verfügung entstehenden Kosten verpflichtet.
 
 2 Ist die Ausführung der Weisungen des Absenders unmöglich, so hat der Luftfracht-
 
@@ -468,7 +473,7 @@ ist.
 Art. 22
 1 Bei der Beförderung von Personen haftet der Luftfrachtführer jedem Reisenden
 
-gegenüber nur bis zu einem Betrage von 125 000 Franken. Kann nach dem heimischen Recht des angerufenen Gerichts die Entschädigung in Form einer Geldrentc
+gegenüber nur bis zu einem Betrage von 125 000 Franken. Kann nach dem heimischen Recht des angerufenen Gerichts die Entschädigung in Form einer Geldrente
 festgesetzt werden, so darf der Kapitalwert der Rente diesen Höchstbetrag nicht
 übersteigen. Der Reisende kann jedoch mit dem Luftfrachtführer eine höhere Haftsumme besonders vereinbaren.
 8
@@ -491,7 +496,7 @@ tatsächliche Interesse des Absenders an der Lieferung.
 3 Die Haftung des Luftfrachtführers für Gegenstände, die der Reisende in seiner
 
 Obhut behält, ist auf einen Höchstbetrag von 5000 Franken gegenüber jedem Reisenden beschränkt.
-4 Die oben angegebenen Beträge sind in französischen Franken im Werte von 65%
+4 Die oben angegebenen Beträge sind in französischen Franken im Werte von 65 %
 
 Milligramm Gold von 900/1000 Feingehalt ausgedrückt. Sie können in abgerundete
 Beträge einer jeden Landeswährung umgewandelt werden.
@@ -503,7 +508,9 @@ Abkommens unterworfen.
 Art. 24
 1 In den Fällen der Artikel 18 und 19 kann ein Anspruch auf Schadenersatz, auf
 
-welchem Rechtsgrund er auch beruht, nur unter den Voraussetzungen und Beschränkungen geltend gemacht werden, die in diesem Abkommen vorgesehen sind.
+welchem Rechtsgrund er auch beruht, nur unter den Voraussetzungen und
+Beschränkungen geltend gemacht werden, die in diesem Abkommen vorgesehen
+sind.
 2 Die Vorschrift des vorstehenden Absatzes findet auch in den Fällen des Artikels 17
 
 Anwendung. Die Frage, welche Personen zur Klage berechtigt sind und was für
@@ -520,7 +527,6 @@ Art. 26
 1 Nimmt der Empfänger Reisegepäck oder Güter vorbehaltlos an, so wird bis zum
 
 Beweise des Gegenteils vermutet, dass sie in gutem Zustand und dem Beförderungsschein entsprechend abgeliefert worden sind.
-
 9
 
 0.748.410
@@ -564,10 +570,12 @@ Jahren erhoben werden. Die Frist beginnt mit dem Tage, an dem das Luftfahrzeug
 am Bestimmungsort angekommen ist oder an dem es hätte ankommen sollen oder an
 dem die Beförderung abgebrochen worden ist.
 
-2 Die Berechnung der Frist bestimmt sich nach den Gesetzen des angerufenen Ge-
+2 Die
 
-richts.
+Berechnung der Frist bestimmt sich nach den Gesetzen des angerufenen
+Gerichts.
 Art. 30
+
 1 Wird die Beförderung durch mehrere aufeinanderfolgende Luftfrachtführer ausge-
 
 führt (Art. 1 Abs. 3), so ist jeder von ihnen, der Reisende, Reisegepäck oder Güter
@@ -609,8 +617,9 @@ Art. 32
 Alle Bestimmungen des Beförderungsvertrages und alle vor Eintritt des Schadens
 getroffenen besonderen Vereinbarungen, worin die Parteien durch Bestimmung des
 anzuwendenden Rechts oder durch Änderung der Vorschriften über die Zuständigkeit von diesem Abkommen abweichende Regeln festsetzen, sind nichtig. Im Falle
-der Beförderung von Gütern sind jedoch Schiedsklauseln im Rahmen dieses Abkommens zulässig, wenn das Verfahren im Bezirk eines der in Artikel 28 Absatz 1
-bezeichneten Gerichte stattfinden soll.
+der Beförderung von Gütern sind jedoch Schiedsklauseln im Rahmen dieses
+Abkommens zulässig, wenn das Verfahren im Bezirk eines der in Artikel 28 Absatz
+1 bezeichneten Gerichte stattfinden soll.
 Art. 33
 Keine Bestimmung dieses Abkommens hindert den Luftfrachtführer, den Abschluss
 eines Beförderungsvertrages zu verweigern oder Beförderungsbedingungen festzusetzen, die nicht im Widerspruch mit den Vorschriften dieses Abkommens stehen.
@@ -730,12 +739,15 @@ Luftbeförderungen, die unmittelbar durch den Staat ausgeführt werden, ausgesch
 Vereinheitlichung von Regeln über die Beförderung
 im internationalen Luftverkehr – Abk.
 
-Geltungsbereich des Übereinkommens am 8. Januar 20026
+Geltungsbereich am 12. Juli 20076
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -752,6 +764,7 @@ Bahrain
 Bangladesch
 Barbados
 Belarus
+Belgien
 Benin
 Bolivien
 Bosnien und Herzegowina
@@ -762,178 +775,156 @@ Bulgarien
 Burkina Faso
 Chile*
 China*
-Hongkong
-Macau
+Hongkonga
+Macaub
 Costa Rica
 Côte d'Ivoire
 Dänemark
-Deutschland
+Deutschland*
 Dominikanische Republik
 Ecuador
-El Salvador
 Estland
 Fidschi
 Finnland
 
 20. Februar
-6. September
-2. Juni
-10. März
-20. Dezember
-21. März
-25. November
-24. Januar
-14. August
-1. August
-15. Mai
-12. März
-13. Februar
-8. Januar
-26. September
-9. Juni
-29. Dezember
-3. März
-31. Januar
-2. Mai
-28. Februar
-25. Juni
-9. Dezember
-2. März
-
 1969 B
-1955 B
+6. September 1955 B
+2. Juni
 1964 B
+10. März
 1998 B
-1988 B
+20. Dezember 1988 B
+21. März
 1952 B
-1998 B
+25. November 1998 B
+24. Januar
 2000 B
+14. August
 1950 B
+1. August
 1935
+15. Mai
 1975 N
+12. März
 1998 B
+13. Februar
 1979 N
+8. Januar
 1970 N
-1959 B
+26. September 1959 B
+13. Juli
+1936
+9. Juni
 1962 N
-1998 B
+29. Dezember 1998 B
+3. März
 1995 N
+31. Januar
 1977 N
+2. Mai
 1931
+28. Februar
 1984 N
+25. Juni
 1949 B
-1961 B
+9. Dezember 1961 B
+2. März
 1979 B
+20. Juli
+1958
+16. Juni
+1997
+13. April
+1987
+10. Mai
+1984 B
+7. Februar
+1962 N
+3. Juli
+1937
+30. September 1933
+25. Februar
+1972 B
+1. Dezember 1969 B
+16. März
+1998 B
+25. Februar
+1972 N
+3. Juli
+1937
 
 21. Mai
-5. Dezember
-31. August
-8. Juni
-19. März
-19. Juni
-23. Februar
-23. April
-12. November
-30. Oktober
-10. Juli
-10. Juni
-26. März
-30. November
-25. Dezember
-1. August
-29. März
-6. März
-30. September
-13. Februar
-1. Januar
-23. September
-9. März
-31. Mai
-
 1969
-1955
+5. Dezember 1955
+31. August
 1964
+8. Juni
 1998
+19. März
 1989
+19. Juni
 1952
+23. Februar
 1999
+23. April
 2000
-1950
+12. November 1950
+30. Oktober
 1935
+10. Juli
 1973
+10. Juni
 1998
+26. März
 1971
-1966
-1959
-1960
-1999
-1992
-1966
-1933
-1984
-1949
-1962
-1979
-
-16. Juni
-13. April
-10. Mai
-7. Februar
-3. Juli
-30. September
-25. Februar
-1. Dezember
-17. September
-16. März
-25. Februar
-3. Juli
-
-1997
-1987
-1984 B
-1962 N
-1937
-1933
-1972 B
-1969 B
-1956
-1998 B
-1972 N
-1937
-
-15. Mai
-20. Dezember
-8. August
-7. August
-1. Oktober
-29. Dezember
-25. Mai
-1. März
+30. November 1966
+25. Dezember 1959
+11. Oktober
+1936
 1. August
-14. Juni
-10. Oktober
-1. Oktober
-
-1933
-1999
-1984
 1960
-1937
+29. März
+1999
+6. März
+1992
+30. September 1966
+13. Februar
 1933
+1. Januar
+1984
+23. September 1949
+9. März
+1962
+31. Mai
+1979
+18. Oktober
+1958
+15. Mai
+1933
+20. Dezember 1999
+8. August
+1984
+7. August
+1960
+1. Oktober
+1937
+29. Dezember 1933
+25. Mai
 1972
+1. März
 1970
-1963
+14. Juni
 1998
+10. Oktober
 1970
+1. Oktober
 1937
 
 6
 
-In-Kraft-Treten
-
-Dieses Abkommen wurde durch das Haager Protokoll vom 28. September 1955
-(AS 1963 665) geändert. Das Verzeichnis der Staaten, für welche die Änderungen des
-Abkommens in Kraft getreten sind, findet sich in SR 0.748.410.1.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 15
 
@@ -941,219 +932,203 @@ Abkommens in Kraft getreten sind, findet sich in SR 0.748.410.1.
 
 Vertragsstaaten
 
-Frankreich
-Kolonien, Protektorate
-und Gebiete, die vom
-französischen, für die
-Kolonien zuständigen
-Ministerium abhängen
-Gabun
-Ghana
-Grenada
-Griechenland
-Guatemala
-Guinea
-Honduras
-Indien
-Indonesien
-Irak
-Iran
-Irland
-Island
-Israel
-Italien
-Japan
-Jemen
-Jordanien
-Kambodscha
-Kamerun
-Kanada*
-Katar
-Kenia
-Kirgisistan
-Kolumbien
-Komoren
-Kongo (Brazzaville)*
-Kongo (Kinshasa)
-Korea (Nord-)
-Kroatien
-Kuba*
-Kuwait
-Laos
-Lesotho
-Lettland
-Libanon
-Liberia
-Libyen
-16
-
 Luftfahrt
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-15. November
+Frankreich
+15. November 1932
+Kolonien, Protektorate und Gebiete, die vom französischen, für
+die Kolonien zuständigen Ministerium abhängen
+15. November 1932
+Gabun
 15. Februar
+1969 B
+Ghana
 11. August
-15. August
+1997 B
+Griechenland
 11. Januar
+1938
+Guatemala
 3. Februar
-11. September
+1997 B
+Guinea
+11. September 1961 B
+Honduras
 27. Juni
-29. Januar
-2. Februar
-28. Juni
-8. Juli
-20. September
-21. August
-8. Oktober
-14. Februar
-20. Mai
-6. Mai
-17. November
-12. Dezember
-21. August
-10. Juni
-22. Dezember
-7. Oktober
-9. Februar
-15. August
-11. Juni
-5. Januar
-27. Juli
-13. Juli
-14. Juli
-21. Juli
-11. August
-14. März
-29. April
-15. November
-10. Februar
-30. Juni
-16. Mai
-
-In-Kraft-Treten
-
-1932
-1969 B
-1997 B
-1985
-1938
-1997 B
-1961 B
 1994 B
+Indien
+29. Januar
 1970 N
+Indonesien
+2. Februar
 1952 N
+Irak
+28. Juni
 1972 B
+Iran
+8. Juli
 1975 B
-1935 B
+Irland
+20. September 1935 B
+Island
+21. August
 1948
-1949 B
-1933
-1953
-1982 B
-1969 N
-1996 B
-1961 N
-1947 B
-1986 B
-1964 B
-2000 B
-1966 B
-1991 B
-1962 N
-1962 N
-1967
-1993 N
-1964 B
-1975 B
-1956 N
-1975 N
-1932
-1962 N
-1942 B
-1969 B
-
-13. Februar
-16. Mai
-9. November
-13. November
-11. April
-4. Mai
-10. Dezember
-25. September
-15. August
-27. Dezember
-26. September
-6. Oktober
-19. Dezember
-19. November
-6. Januar
-15. Mai
-18. August
-4. August
-22. März
-12. März
-1. Januar
-8. September
-22. März
-12. Dezember
-9. Mai
-13. November
-9. September
-15. August
-30. Juni
-11. Oktober
+Israel
 8. Oktober
-19. Oktober
-9. November
-11. Mai
-4. Oktober
+1949 B
+Italien
+14. Februar
+1933
+Japan
+20. Mai
+1953
+Jemen
+6. Mai
+1982 B
+Jordanien
+17. November 1969 N
+Kambodscha
+12. Dezember 1996 B
+Kamerun
+21. August
+1961 N
+Kanada*
+10. Juni
+1947 B
+Kap Verde
+7. Februar
+2002 B
+Katar*
+22. Dezember 1986 B
+Kenia
+7. Oktober
+1964 B
+Kirgisistan
+9. Februar
+2000 B
+Kolumbien
+15. August
+1966 B
+Komoren
+11. Juni
+1991 B
+Kongo (Brazzaville)*
+5. Januar
+1962 N
+Kongo (Kinshasa)
+27. Juli
+1962 N
+Korea (Nord-)
+13. Juli
+1967
+Kroatien
+14. Juli
+1993 N
+Kuba*
+21. Juli
+1964 B
+Kuwait
+11. August
+1975 B
+Laos
+14. März
+1956 N
+Lesotho
+29. April
+1975 N
+Lettland
+15. November 1932
+Libanon
+10. Februar
+1962 N
+Liberia
+30. Juni
+1942 B
+Libyen
+16. Mai
+1969 B
+Liechtenstein
+9. Mai
+1934 B
+16
+
+Inkrafttreten
+
 13. Februar
-26. November
-28. September
-14. August
 
 1933
+
+13. Februar
+1933
+16. Mai
 1969
-1997
-1985
+9. November 1997
+11. April
 1938
+4. Mai
 1997
-1961
-1994
+10. Dezember 1961
+25. September 1994
+15. August
 1947
-1949
-1972
+27. Dezember 1949
+26. September 1972
+6. Oktober
 1975
-1935
-1948
+19. Dezember 1935
+19. November 1948
+6. Januar
 1950
+15. Mai
 1933
+18. August
 1953
+4. August
 1982
+22. März
 1946
+12. März
 1997
+1. Januar
 1960
-1947
+8. September 1947
+8. Mai
+2002
+22. März
 1987
-1963
+12. Dezember 1963
+9. Mai
 2000
-1966
-1991
+13. November 1966
+9. September 1991
+15. August
 1960
+30. Juni
 1960
+11. Oktober
 1967
+8. Oktober
 1991
+19. Oktober
 1964
-1975
+9. November 1975
+11. Mai
 1947
+4. Oktober
 1966
+13. Februar
 1933
-1941
-1942
+26. November 1941
+28. September 1942
+14. August
 1969
+7. August
+1934
 
 0.748.410
 
@@ -1164,12 +1139,11 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Liechtenstein
-Litauen
 Luxemburg
 Madagaskar
 Malawi
@@ -1183,12 +1157,11 @@ Mauritius
 Mazedonien
 Mexiko
 Moldau
-Monaco
 Mongolei
 Myanmar
 Nauru
 Nepal
-Neuseeland
+Neuseeland*
 Cook-Inseln
 Niederlande
 Aruba
@@ -1211,412 +1184,365 @@ Rumänien
 Russland
 Salomoninseln
 Sambia
+Samoa
+Saudi-Arabien
+Schweden
 
-9. Mai
-21. November
 7. Oktober
-17. August
-27. Oktober
-3. September
-13. Oktober
-26. Januar
-27. Januar
-8. Januar
-6. August
-17. Oktober
-1. September
-14. Februar
-20. März
-9. April
-30. April
-2. Januar
-4. November
-12. Februar
-6. April
-13. August
-1. Juli
-
-1934 B
-1996
 1949
+17. August
 1962 N
+27. Oktober
 1977 B
-1970
+3. September 1970
+13. Oktober
 1995 B
+26. Januar
 1961 B
+27. Januar
 1986 N
+8. Januar
 1958 B
-1962 B
-1989 B
-1994 N
-1933
-1997 B
-1979
-1962 B
-1952 N
-1970 N
-1966 B
-1937 B
-1986 B
-1933
-
-1. Juli
-20. Februar
-9. Oktober
-3. Juli
 6. August
-28. September
-26. Dezember
-12. November
-6. November
-28. August
-5. Juli
-9. November
-15. November
+1962 B
+17. Oktober
+1989 B
+1. September 1994 N
+14. Februar
+1933
 20. März
-1. Dezember
-8. Juli
-20. August
-9. September
-25. März
-
-1933
-1962 N
-1963 N
-1937
-1976 B
-1961
-1969 N
-1996 B
-1975 N
-1969 B
-1988 B
-1950 B
-1932
-1947 B
-1964 N
-1931
-1934
-1981 N
-1970 N
-
-7. August
-19. Februar
-5. Januar
-26. Juni
-25. Januar
-31. August
-11. Januar
-26. April
-21. September
-8. April
-4. November
-15. Januar
-17. September
-15. Mai
-19. Juni
-8. Juli
-29. Juli
-4. Januar
-31. Januar
-13. Mai
-5. Juli
-11. November
-29. September
-1. Januar
-29. September
-3. August
-1. Oktober
-1. Oktober
-4. November
-27. Dezember
-15. August
-10. Februar
-16. September
-26. November
-3. Oktober
-7. Februar
-13. Februar
-18. Juni
+1997 B
+30. April
+1962 B
+2. Januar
+1952 N
+4. November 1970 N
+12. Februar
+1966 B
+6. April
+1937 B
+13. August
+1986 B
 1. Juli
-13. Februar
-18. November
-7. Juli
-24. Oktober
+1933
 
-1934
-1997
+5. Januar
 1950
+26. Juni
 1960
+25. Januar
 1978
+31. August
 1957
+11. Januar
 1996
+26. April
 1961
-1964
+21. September 1964
+8. April
 1958
-1962
+4. November 1962
+15. Januar
 1990
-1991
+17. September 1991
+15. Mai
 1933
+19. Juni
 1997
-1979
+29. Juli
 1962
+4. Januar
 1948
+31. Januar
 1968
+13. Mai
 1966
+5. Juli
 1937
+11. November 1986
+29. September 1933
+1. Januar
 1986
-1933
-1986
-1933
+29. September 1933
+3. August
 1960
+1. Oktober
 1960
+1. Oktober
 1937
-1976
-1961
+4. November 1976
+27. Dezember 1961
+15. August
 1947
+10. Februar
 1997
-1975
-1969
+16. September 1975
+26. November 1969
+3. Oktober
 1988
+7. Februar
 1951
+13. Februar
 1933
+18. Juni
 1947
+1. Juli
 1962
+13. Februar
 1933
-1934
+18. November 1934
+7. Juli
 1978
+24. Oktober
 1964
+1. Januar
+1962
+27. April
+1969
+1. Oktober
+1937
+
+1. Juli
+1933
+20. Februar
+1962 N
+9. Oktober
+1963 N
+3. Juli
+1937
+6. August
+1976 B
+28. September 1961
+26. Dezember 1969 N
+12. November 1996 B
+6. November 1975 N
+28. August
+1969 B
+5. Juli
+1988 B
+9. November 1950
+15. November 1932
+20. März
+1947 B
+1. Dezember 1964 N
+8. Juli
+1931
+20. August
+1934
+9. September 1981 N
+25. März
+1970 N
+16. Oktober
+1963 N
+27. Januar
+1969 B
+3. Juli
+1937
+
 17
 
 0.748.410
 
-Luftfahrt
-
 Vertragsstaaten
+
+Luftfahrt
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-Samoa
-Saudi-Arabien
-Schweden
 Schweiz
-Senegal
-Serbien und Montenegro
-Seychellen
-Sierra Leone
-Simbabwe
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-Südafrika
-Sudan
-Swasiland
-Syrien
-Tadschikistan
-Tansania
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Turkmenistan
-Türkei
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Akrotiri und Dhekelia
-Bermudas
-Britisches AntarktisTerritorium
-Falkland-Inseln und
-abhängige Gebiete (Südgeorgien und Südliche
-Sandwich-Inseln)
-
-16. Oktober
-27. Januar
-3. Juli
 9. Mai
+1934
+Senegal
 19. Juni
-18. Juli
-24. Juni
-21. März
-27. Oktober
-4. September
-24. März
-7. August
-31. März
-24. April
-22. Dezember
-11. Februar
-20. Juli
-13. April
-3. Februar
-7. April
-2. Juli
-31. Januar
-10. Mai
-29. November
-15. November
-21. Dezember
-25. März
-24. Juli
-14. August
-29. Mai
-4. Juli
-27. Februar
-26. Oktober
-15. Juni
-4. April
-31. Juli
-3. Dezember
-3. Dezember
-
-1963 N
-1969 B
-1937
-1934
 1964 B
+Serbien
+18. Juli
 2001 N
+Seychellen
+24. Juni
 1980 B
+Sierra Leone
+21. März
 1968 N
+Simbabwe
+27. Oktober
 1980 N
-1971 B
+Singapur
+4. September 1971 B
+Slowakei
+24. März
 1995 N
-1998 N
-1930
-1951 N
-1954
-1975 B
-1971
-1964 N
-1994 B
-1965 B
-1980
-1977 N
-1983 N
-1994 N
-1963 B
-1994 B
-1978 B
-1963 B
-1959 B
-1936
-1979 B
-1997 B
-1981 B
-1955
-1986 B
-1934 B
-1934
-1934
-
-1. Januar
-27. April
-1. Oktober
+Slowenien
 7. August
-17. September
-27. April
-22. September
-27. April
-18. April
-3. Dezember
-1. Januar
-25. Juni
-13. Februar
-4. Februar
-22. März
-12. Mai
-18. Oktober
-28. September
-4. Mai
-6. Juli
-30. September
-4. Juni
-31. August
-1. Januar
-13. Februar
-20. März
-23. Juni
-22. Oktober
-12. November
-27. August
-2. Oktober
-28. Mai
-24. Januar
-13. September
-3. Juli
-29. Oktober
-3. März
-3. März
-
-1962
-1969
-1937
-1934
-1964
-1992
+1998 N
+Spanien
+31. März
+1930
+Gesamtheit der spanischen Kolo31. März
+1930
+nien
+Sri Lanka
+24. April
+1951 N
+St. Vincent und die Grenadinen
+3. Dezember 2001 N
+Südafrika
+22. Dezember 1954
+Sudan
+11. Februar
+1975 B
+Suriname
+30. Juni
+2003 B
+Syrien
+13. April
+1964 N
+Tadschikistan
+3. Februar
+1994 B
+Tansania
+7. April
+1965 B
+Togo
+2. Juli
 1980
-1961
-1980
-1971
-1993
-1991
-1933
-1948
-1955
-1975
-1971
-1961
-1994
-1965
-1980
-1970
-1962
-1993
-1964
-1995
-1978
-1963
-1959
+Tonga
+31. Januar
+1977 N
+Trinidad und Tobago
+10. Mai
+1983 N
+Tschechische Republik
+29. November 1994 N
+Tunesien
+15. November 1963 B
+Türkei
+25. März
+1978 B
+Turkmenistan
+21. Dezember 1994 B
+Uganda
+24. Juli
+1963 B
+Ukraine
+14. August
+1959 B
+Ungarn
+29. Mai
 1936
-1979
-1997
-1982
+Uruguay
+4. Juli
+1979 B
+Usbekistan
+27. Februar
+1997 B
+Vanuatu
+26. Oktober
+1981 B
+Venezuela
+15. Juni
 1955
-1986
-1934
-1935
-1935
-
-3. Dezember
-
-1934
-
-3. März
-
-1935
-
-3. Dezember
-
-1934
-
-3. März
-
-1935
-
+Vereinigte Arabische Emirate
+4. April
+1986 B
+Vereinigte Staaten*
+31. Juli
+1934 B
+14. Februar
+1933
+Vereinigtes Königreich*
+Akrotiri und Dhekelia
+3. Dezember 1934
+Bermudas
+3. Dezember 1934
+Britisches Antarktis-Territorium 3. Dezember 1934
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
+3. Dezember 1934
+Gibraltar
+3. Dezember 1934
 18
 
-In-Kraft-Treten
+Inkrafttreten
+
+7. August
+1934
+17. September 1964
+27. April
+1992
+22. September 1980
+27. April
+1961
+18. April
+1980
+3. Dezember 1971
+1. Januar
+1993
+25. Juni
+1991
+13. Februar
+1933
+13. Februar
+1933
+4. Februar
+1948
+27. Oktober
+1979
+22. März
+1955
+12. Mai
+1975
+28. September 2003
+28. September 1961
+4. Mai
+1994
+6. Juli
+1965
+30. September 1980
+4. Juni
+1970
+31. August
+1962
+1. Januar
+1993
+13. Februar
+1964
+23. Juni
+1978
+20. März
+1995
+22. Oktober
+1963
+12. November 1959
+27. August
+1936
+2. Oktober
+1979
+28. Mai
+1997
+24. Januar
+1982
+13. September 1955
+3. Juli
+1986
+29. Oktober
+1934
+15. Mai
+1933
+3. März
+1935
+3. März
+1935
+3. März
+1935
+3. März
+3. März
+
+1935
+1935
 
 0.748.410
 
@@ -1627,97 +1553,66 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Inseln unter dem Winde
 Kaimaninseln
 Montserrat
 St. Helena (mit Ascension)
 Turks- und Caicosinseln
-Vereinigtes Königreich
 Vietnam
 Zypern
 
-3. Dezember
-3. Dezember
-3. Dezember
-3. Dezember
-14. Februar
+3. Dezember 1934
+3. Dezember 1934
+3. Dezember 1934
+3. Dezember 1934
+3. Dezember 1934
 11. Oktober
-23. April
-
-*
-
-In-Kraft-Treten
-
-1934
-1934
-1934
-1934
-1933
 1982 B
+23. April
 1963 N
 
 3. März
 3. März
 3. März
 3. März
-15. Mai
+3. März
 9. Januar
 16. August
 
+*
+
+a
+
+b
+
 1935
 1935
 1935
 1935
-1933
+1935
 1983
 1960
 
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internet-Seite der Internationalen Zivilluftfahrtsorganisation:
+http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärungs
+des Vereinigten Königreichs in Hongkong anwendbar. Seit 1. Juli 1997 bildet Hongkong
+eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 16. Juni 1997 ist das Übereinkommen seit 1. Juli 1997 auch in
+der SAR Hongkong anwendbar.
+Auf Grund der Volksrepublik China vom 8. Oktober 1999 ist das Übereinkommen seit
+dem 20. Dezember 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 
-Vorbehalte und Erklärungen
-Äthiopien
-Die Bestimmungen von Artikel 2 Absatz 1 des Abkommens finden keine Anwendung auf internationale Luftbeförderungen, die unmittelbar vom Kaiserreich Äthiopien ausgeführt werden.
-Chile
-Die Beitrittsurkunde der Republik Chile enthält einen Vorbehalt zu Artikel 2 entsprechend dem Zusatzprotokoll.
-China
-Das Abkommen gilt für das gesamte Gebiet Chinas, Taiwan inbegriffen.
-Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärungs des Vereinigten Königreichs in Hongkong anwendbar. Seit 1. Juli 1997 bildet
-Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 16. Juni 1997 ist das Übereinkommen seit
-1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Auf Grund der Volksrepublik China vom 8. Oktober 1999 ist das Übereinkommen
-seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion (SAR) Macau
-anwendbar.
-Kanada
-Kanada hat erklärt, dass Artikel 2 Absatz 1 des Abkommens keine Anwendung
-findet auf Luftbeförderungen, die unmittelbar von Kanada oder auf irgendeinem
-Gebiet, das unter seiner Oberhoheit steht, ausgeführt werden.
-Kongo
-Die Regierung der Volksrepublik Kongo hat unter Bezugnahme auf das Zusatzprotokoll zu Artikel 2 des Abkommens und Artikel XXVI des Haager Protokolls von
 19
 
 0.748.410
 
-Luftfahrt
-
-19557 erklärt, dass die betreffenden Bestimmungen weder auf die unmittelbar vom
-Staat ausgeführten internationalen Luftbeförderungen noch auf die Beförderung von
-Personen, Gütern und Gepäck durch Militärbehörden an Bord von Luftfahrzeugen,
-die im Kongo eingetragen sind und deren gesamter Laderaum von diesen Behörden
-oder für ihre Rechnung reserviert worden ist, Anwendung finden.
-Kuba
-Vorbehalt gleichen Inhalts wie Äthiopien.
-Philippinen
-Artikel 2 Absatz 1 findet keine Anwendung auf internationale Luftbeförderungen,
-die durch die Philippinen ausgeführt werden.
-Vereinigte Staaten von Amerika
-Absatz 1 von Artikel 2 des Abkommens findet keine Anwendung auf internationale
-Luftbeförderungen, die durch die Vereinigten Staaten oder durch Gebiete oder
-Besitzungen, die unter ihrer Oberhoheit stehen, ausgeführt werden.
-
-7
-
 20
 
-SR 0.748.410.1
+Luftfahrt
