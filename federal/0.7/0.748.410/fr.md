@@ -4,8 +4,8 @@ sr: "0.748.410"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/438_450_499"
 title: "Convention du 12 octobre 1929 pour l'unification de certaines règles relatives au transport aérien international (avec prot. add.)"
 lang: "fr"
-version: "2004-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20040108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-20040108-fr-pdf-a.pdf"
+version: "2007-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20070712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-20070712-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 mars 19342
 Ratification déposée par la Suisse le 9 mai 1934
 Entrée en vigueur pour la Suisse le 7 août 1934
 
-(Etat le 9 mars 2004)
+(Etat le 12 juillet 2007)
 
 Le Président du Reich allemand, le Président fédéral de la République d’Autriche,
 Sa Majesté le Roi des Belges, le Président des Etats-Unis du Brésil,
@@ -308,9 +308,9 @@ par la présente Convention.
 
 Art. 9
 Si le transporteur accepte des marchandises sans qu’il ait été établi une lettre de
-transport aérien, ou si celle-ci ne contient pas toutes les mentions indiquées par l’art.
-8 (a à i inclusivement et q), le transporteur n’aura pas le droit de se prévaloir des
-dispositions de cette Convention qui excluent ou limitent sa responsabilité.
+transport aérien, ou si celle-ci ne contient pas toutes les mentions indiquées par
+l’art. 8 (a à i inclusivement et q), le transporteur n’aura pas le droit de se prévaloir
+des dispositions de cette Convention qui excluent ou limitent sa responsabilité.
 Art. 10
 1 L’expéditeur est responsable de l’exactitude des indications et déclarations concer-
 
@@ -365,7 +365,8 @@ remettre la lettre de transport aérien et de lui livrer la marchandise contre l
 la marchandise.
 3 Si la perte de la marchandise est reconnue par le transporteur ou si, à l’expiration
 
-d’un délai de sept jours après qu’elle aurait dû arriver, la marchandise n’est pas arrivée, le destinataire est autorisé à faire valoir vis-à-vis du transporteur les droits résultant du contrat de transport.
+d’un délai de sept jours après qu’elle aurait dû arriver, la marchandise n’est pas arrivée, le destinataire est autorisé à faire valoir vis-à-vis du transporteur les droits
+résultant du contrat de transport.
 Art. 14
 L’expéditeur et le destinataire peuvent faire valoir tous les droits qui leur sont respectivement conférés par les art. 12 et 13, chacun en son propre nom, qu’il agisse
 dans son propre intérêt ou dans l’intérêt d’autrui, à condition d’exécuter les obligations que le contrat impose.
@@ -387,7 +388,8 @@ Art. 16
 1 L’expéditeur est tenu de fournir les renseignements et de joindre à la lettre de
 
 transport aérien les documents qui, avant la remise de la marchandise au destinataire,
-sont nécessaires à l’accomplissement des formalités de douane, d’octroi ou de police. L’expéditeur est responsable envers le transporteur de tous dommages qui
+sont nécessaires à l’accomplissement des formalités de douane, d’octroi ou de
+police. L’expéditeur est responsable envers le transporteur de tous dommages qui
 pourraient résulter de l’absence, de l’insuffisance ou de l’irrégularité de ces renseignements et pièces, sauf le cas de faute de la part du transporteur ou des ses préposés.
 2 Le transporteur n’est pas tenu d’examiner si ces renseignements et documents sont
 
@@ -495,11 +497,13 @@ Art. 26
 
 constituera présomption, sauf preuve contraire, que les marchandises ont été livrées
 en bon état et conformément au titre de transport.
-2 En cas d’avarie, le destinataire doit adresser au transporteur une protestation im-
+2 En
 
-médiatement après la découverte de l’avarie et, au plus tard, dans un délai de trois
+cas d’avarie, le destinataire doit adresser au transporteur une protestation
+immédiatement après la découverte de l’avarie et, au plus tard, dans un délai de trois
 jours pour les bagages et de sept jours pour les marchandises à dater de leur réception. En cas de retard, la protestation devra être faite au plus tard dans les quatorze
 jours à dater du jour où le bagage ou la marchandise auront été mis à sa disposition.
+
 3 Toute protestation doit être faite par réserve inscrite sur le titre de transport ou par
 
 un autre écrit expédié dans le délai prévu pour cette protestation.
@@ -577,12 +581,13 @@ en contradiction avec les dispositions de la présente Convention.
 Art. 34
 La présente Convention n’est applicable ni aux transports aériens internationaux
 exécutés à titre de premiers essais par des entreprises de navigation aérienne en vue
-de l’établissement de lignes régulières de navigation aérienne ni aux transports effectués dans des circonstances extraordinaires en dehors de toute opération normale
-de l’exploitation aérienne.
+de l’établissement de lignes régulières de navigation aérienne ni aux transports
+effectués dans des circonstances extraordinaires en dehors de toute opération normale de l’exploitation aérienne.
 Art. 35
 Lorsque dans la présente Convention il est question de jours, il s’agit de jours courants et non de jours ouvrables.
 Art. 36
-La présente Convention est rédigée en français en un seul exemplaire qui restera déposé aux archives du Ministère des Affaires Etrangères de Pologne, et dont une
+La présente Convention est rédigée en français en un seul exemplaire qui restera
+déposé aux archives du Ministère des Affaires Etrangères de Pologne, et dont une
 copie conforme sera transmise par les soins du Gouvernement Polonais au Gouvernement de chacune des Hautes Parties Contractantes.
 Art. 37
 1 La présente Convention sera ratifiée. Les instruments de ratification seront déposés
@@ -597,7 +602,8 @@ Hautes Parties Contractantes qui l’auront ratifiée et la Haute Partie Contrac
 déposera son instrument de ratification le quatre-vingt-dixième jour après son dépôt.
 3 Il appartiendra au Gouvernement de la République de Pologne de notifier au Gou-
 
-vernement de chacune des Hautes Parties Contractantes la date de l’entrée en vigueur de la présente Convention ainsi que la date du dépôt de chaque ratification.
+vernement de chacune des Hautes Parties Contractantes la date de l’entrée en
+vigueur de la présente Convention ainsi que la date du dépôt de chaque ratification.
 
 11
 
@@ -670,12 +676,13 @@ Le Conseil fédéral suisse ne compte pas faire usage de ce droit
 
 Aviation
 
-Champ d’application de la convention le 8 janvier 2002
+Champ d'application le 12 juillet 20075
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Afghanistan
 Afrique du Sud
@@ -693,6 +700,7 @@ Bahreïn
 Bangladesh
 Barbade
 Bélarus
+Belgique
 Bénin
 Bolivie
 Bosnie et Herzégovine
@@ -704,6 +712,7 @@ Burkina Faso
 Cambodge
 Cameroun
 Canada*
+Cap-Vert
 Chili*
 Chine*
 Hong Konga
@@ -713,11 +722,6 @@ Colombie
 Comores
 Congo (Brazzaville)*
 Congo (Kinshasa)
-Corée (Nord)
-Costa Rica
-Côte d'Ivoire
-Croatie
-Cuba*
 
 20 février
 22 décembre
@@ -735,6 +739,7 @@ Cuba*
 13 février
 8 janvier
 26 septembre
+13 juillet
 9 juin
 29 décembre
 3 mars
@@ -746,7 +751,22 @@ Cuba*
 12 décembre
 21 août
 10 juin
+7 février
 2 mars
+20 juillet
+16 juin
+13 avril
+23 avril
+15 août
+11 juin
+5 janvier
+27 juillet
+
+5
+
+14
+
+Entrée en vigueur
 
 1969 A
 1954
@@ -764,6 +784,7 @@ Cuba*
 1979 S
 1970 S
 1959 A
+1936
 1962 S
 1998 A
 1995 S
@@ -775,7 +796,16 @@ Cuba*
 1996 A
 1961 S
 1947 A
+2002 A
 1979 A
+1958
+1997
+1987
+1963 S
+1966 A
+1991 A
+1962 S
+1962 S
 
 21 mai
 22 mars
@@ -793,6 +823,7 @@ Cuba*
 26 mars
 30 novembre
 25 décembre
+11 octobre
 1er août
 29 mars
 6 mars
@@ -804,7 +835,16 @@ Cuba*
 12 mars
 1er janvier
 8 septembre
+8 mai
 31 mai
+18 octobre
+15 mai
+20 décembre
+16 août
+13 novembre
+9 septembre
+15 août
+30 juin
 
 1969
 1955
@@ -822,6 +862,7 @@ Cuba*
 1971
 1966
 1959
+1936
 1960
 1999
 1992
@@ -833,47 +874,9 @@ Cuba*
 1997
 1960
 1947
+2002
 1979
-
-16 juin
-13 avril
-23 avril
-15 août
-11 juin
-5 janvier
-27 juillet
-13 juillet
-10 mai
-7 février
-14 juillet
-21 juillet
-
-1997
-1987
-1963 S
-1966 A
-1991 A
-1962 S
-1962 S
-1967
-1984 A
-1962 S
-1993 S
-1964 A
-
-15 mai
-20 décembre
-16 août
-13 novembre
-9 septembre
-15 août
-30 juin
-11 octobre
-8 août
-7 août
-8 octobre
-19 octobre
-
+1958
 1933
 1999
 1960
@@ -881,15 +884,9 @@ Cuba*
 1991
 1960
 1960
-1967
-1984
-1960
-1991
-1964
 
-14
-
-Entrée en vigueur
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Unification de certaines règles relatives au transport aérien international – Conv.
 
@@ -897,166 +894,171 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Corée (Nord)
+13 juillet
+1967
+Costa Rica
+10 mai
+1984 A
+Côte d'Ivoire
+7 février
+1962 S
+Croatie
+14 juillet
+1993 S
+Cuba*
+21 juillet
+1964 A
 Danemark
 3 juillet
+1937
 Egypte
-6 septembre
-El Salvador
-17 septembre
+6 septembre 1955 A
 Emirats arabes unis
 4 avril
+1986 A
 Equateur
-1er décembre
+1er décembre 1969 A
 Espagne
 31 mars
+1930
+Ensemble des colonies espagnoles31 mars
+1930
 Estonie
 16 mars
+1998 A
 Etats-Unis*
 31 juillet
+1934 A
 Ethiopie*
 14 août
+1950 A
 Fidji
 25 février
+1972 S
 Finlande
 3 juillet
+1937
 France
-Colonies, pays de
-protectorat et territoires
-relevant du ministère
-français des colonies 15 novembre
+15 novembre 1932
+Colonies, pays de protectorat et
+territoires relevant du ministère
+français des colonies
+15 novembre 1932
 Gabon
 15 février
+1969 A
 Ghana
 11 août
-Grenada
-15 août
+1997 A
 Grèce
 11 janvier
+1938
 Guatemala
 3 février
+1997 A
 Guinée
-11 septembre
+11 septembre 1961 A
 Guinée équatoriale
-20 décembre
+20 décembre 1988 A
 Honduras
 27 juin
+1994 A
 Hongrie
 29 mai
+1936
 Inde
 29 janvier
+1970 S
 Indonésie
 2 février
+1952 S
 Iran
 8 juillet
+1975 A
 Iraq
 28 juin
+1972 A
 Irlande
-20 septembre
+20 septembre 1935 A
 Islande
 21 août
+1948
 Israël
 8 octobre
+1949 A
 Italie
 14 février
+1933
 Japon
 20 mai
+1953
 Jordanie
-17 novembre
+17 novembre 1969 S
 Kenya
 7 octobre
+1964 A
 Kirghizistan
 9 février
+2000 A
 Koweït
 11 août
+1975 A
 Laos
 14 mars
+1956 S
 Lesotho
 29 avril
+1975 S
 Lettonie
-15 novembre
-Liban
-10 février
-Libéria
-30 juin
-Libye
-16 mai
+15 novembre 1932
 
 0.748.410
 
 Entrée en vigueur
 
-1937
-1955 A
-1956
-1986 A
-1969 A
-1930
-1998 A
-1934 A
-1950 A
-1972 S
-1937
-
+11 octobre
+8 août
+7 août
+8 octobre
+19 octobre
 1er octobre
 5 décembre
-1er août
 3 juillet
 1er mars
+13 février
 13 février
 14 juin
 29 octobre
 12 novembre
 10 octobre
 1er octobre
+13 février
 
+1967
+1984
+1960
+1991
+1964
 1937
 1955
-1963
 1986
 1970
+1933
 1933
 1998
 1934
 1950
 1970
 1937
-
 1932
-1969 A
-1997 A
-1985
-1938
-1997 A
-1961 A
-1988 A
-1994 A
-1936
-1970 S
-1952 S
-1975 A
-1972 A
-1935 A
-1948
-1949 A
-1933
-1953
-1969 S
-1964 A
-2000 A
-1975 A
-1956 S
-1975 S
-1932
-1962 S
-1942 A
-1969 A
 
 13 février
 16 mai
 9 novembre
-13 novembre
 11 avril
 4 mai
 10 décembre
@@ -1079,14 +1081,10 @@ Entrée en vigueur
 11 mai
 4 octobre
 13 février
-26 novembre
-28 septembre
-14 août
 
 1933
 1969
 1997
-1985
 1938
 1997
 1961
@@ -1109,9 +1107,6 @@ Entrée en vigueur
 1947
 1966
 1933
-1941
-1942
-1969
 15
 
 0.748.410
@@ -1122,10 +1117,15 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Entrée en vigueur
+
+Liban
+Libéria
+Libye
 Liechtenstein
-Lituanie
 Luxembourg
 Macédoine
 Madagascar
@@ -1139,7 +1139,6 @@ Maurice
 Mauritanie
 Mexique
 Moldova
-Monaco
 Mongolie
 Myanmar
 Nauru
@@ -1154,84 +1153,89 @@ Ouganda
 Ouzbékistan
 Pakistan
 Panama
-Papouasie-NouvelleGuinée
+Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas*
+Pays-Bas
 Antilles néerlandaises
 Aruba
 Pérou
-Philippines*
+Philippines
 Pologne
 Portugal
-Qatar
+Qatar*
 République dominicaine
 République tchèque
 Roumanie
 
+10 février
+1962 S
+30 juin
+1942 A
+16 mai
+1969 A
 9 mai
-21 novembre
-7 octobre
-1er septembre
-17 août
-3 septembre
-27 octobre
-13 octobre
-26 janvier
-27 janvier
-8 janvier
-17 octobre
-6 août
-14 février
-20 mars
-9 avril
-30 avril
-2 janvier
-4 novembre
-12 février
-20 février
-9 octobre
-3 juillet
-6 avril
-13 août
-6 août
-24 juillet
-27 février
-26 décembre
-12 novembre
-
 1934 A
-1996
+7 octobre
 1949
-1994 S
+1er septembre 1994 S
+17 août
 1962 S
-1970
+3 septembre 1970
+27 octobre
 1977 A
+13 octobre
 1995 A
+26 janvier
 1961 A
+27 janvier
 1986 S
+8 janvier
 1958 A
+17 octobre
 1989 A
+6 août
 1962 A
+14 février
 1933
+20 mars
 1997 A
-1979
+30 avril
 1962 A
+2 janvier
 1952 S
-1970 S
+4 novembre 1970 S
+12 février
 1966 A
+20 février
 1962 S
+9 octobre
 1963 S
+3 juillet
 1937
+6 avril
 1937 A
+13 août
 1986 A
+6 août
 1976 A
+24 juillet
 1963 A
+27 février
 1997 A
-1969 S
-1996 A
+26 décembre 1969 S
+12 novembre 1996 A
+6 novembre 1975 S
+28 août
+1969 A
+1er juillet
+1933
+1er juillet
+1933
 
+26 novembre
+28 septembre
+14 août
 7 août
-19 février
 5 janvier
 17 septembre
 26 juin
@@ -1245,7 +1249,6 @@ Roumanie
 4 novembre
 15 mai
 19 juin
-8 juillet
 29 juillet
 4 janvier
 31 janvier
@@ -1260,66 +1263,6 @@ Roumanie
 28 mai
 15 août
 10 février
-
-1934
-1997
-1950
-1991
-1960
-1957
-1978
-1996
-1961
-1964
-1958
-1990
-1962
-1933
-1997
-1979
-1962
-1948
-1968
-1966
-1960
-1960
-1937
-1937
-1986
-1976
-1963
-1997
-1947
-1997
-
-6 novembre
-28 août
-1er juillet
-1er juillet
-
-1975 S
-1969 A
-1933
-1933
-
-5 juillet
-9 novembre
-15 novembre
-20 mars
-22 décembre
-25 février
-29 novembre
-8 juillet
-
-1988 A
-1950 A
-1932
-1947 A
-1986 A
-1972 A
-1994 S
-1931
-
 16 septembre
 26 novembre
 29 septembre
@@ -1334,6 +1277,57 @@ Roumanie
 1er janvier
 13 février
 
+16
+
+5 juillet
+9 novembre
+15 novembre
+20 mars
+22 décembre
+25 février
+29 novembre
+8 juillet
+
+1988 A
+1950
+1932
+1947 A
+1986 A
+1972 A
+1994 S
+1931
+
+1941
+1942
+1969
+1934
+1950
+1991
+1960
+1957
+1978
+1996
+1961
+1964
+1958
+1990
+1962
+1933
+1997
+1962
+1948
+1968
+1966
+1960
+1960
+1937
+1937
+1986
+1976
+1963
+1997
+1947
+1997
 1975
 1969
 1933
@@ -1348,108 +1342,121 @@ Roumanie
 1993
 1933
 
-16
-
-Entrée en vigueur
-
 Unification de certaines règles relatives au transport aérien international – Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Royaume-Uni
 14 février
+1933
 Akrotiri et Dhekelia
-3 décembre
+3 décembre 1934
 Bermudes
-3 décembre
+3 décembre 1934
 Iles Cayman
-3 décembre
-Iles Falkland et dépendances (Géorgie du Sud
-et îles Sandwich du
-Sud)
-3 décembre
-Iles Turques et Caïques 3 décembre
+3 décembre 1934
+Iles Falkland et dépendances
+(Géorgie du Sud et îles Sandwich du Sud)
+3 décembre 1934
+Iles Turques et Caïques
+3 décembre 1934
 Montserrat
-3 décembre
-Sainte-Hélène (avec
-3 décembre
-Ascension)
-Territoire antarctique
-britannique
-3 décembre
+3 décembre 1934
+Sainte-Hélène (avec Ascension) 3 décembre 1934
+Territoire antarctique britannique 3 décembre 1934
 Russie
 20 août
+1934
 Rwanda
-1er décembre
+1er décembre 1964 S
+Saint-Vincent-et-les Grenadines
+3 décembre 2001 S
 Salomon, Iles
-9 septembre
+9 septembre 1981 S
 Samoa
 16 octobre
+1963 S
 Sénégal
 19 juin
-Serbie-et-Monténégro
+1964 A
+Serbie
 18 juillet
+2001 S
 Seychelles
 24 juin
+1980 A
 Sierra Leone
 21 mars
+1968 S
 Singapour
-4 septembre
+4 septembre 1971 A
 Slovaquie
 24 mars
+1995 S
 Slovénie
 7 août
+1998 S
 Soudan
 11 février
+1975 A
 Sri Lanka
 24 avril
+1951 S
 Suède
 3 juillet
+1937
 Suisse
 9 mai
-Swaziland
-20 juillet
+1934
+Suriname
+30 juin
+2003 A
 Syrie
 13 avril
+1964 S
 Tadjikistan
 3 février
+1994 A
 Tanzanie
 7 avril
+1965 A
 Togo
 2 juillet
+1980
 Tonga
 31 janvier
+1977 S
 Trinité-et-Tobago
 10 mai
+1983 S
 Tunisie
-15 novembre
+15 novembre 1963 A
 Turkménistan
-21 décembre
+21 décembre 1994 A
 Turquie
 25 mars
+1978 A
 Ukraine
 14 août
+1959 A
 Uruguay
 4 juillet
+1979 A
 Vanuatu
 26 octobre
+1981 A
 Venezuela
 15 juin
-Vietnam
-11 octobre
+1955
 
 0.748.410
 
 Entrée en vigueur
-
-1933
-1934
-1934
-1934
 
 15 mai
 3 mars
@@ -1461,59 +1468,14 @@ Entrée en vigueur
 1935
 1935
 
-1934
-1934
-1934
-
 3 mars
 3 mars
 3 mars
-
-1935
-1935
-1935
-
-1934
-
 3 mars
-
-1935
-
-1934
-1934
-1964 S
-1981 S
-1963 S
-1964 A
-2001 S
-1980 A
-1968 S
-1971 A
-1995 S
-1998 S
-1975 A
-1951 S
-1937
-1934
-1971
-1964 S
-1994 A
-1965 A
-1980
-1977 S
-1983 S
-1963 A
-1994 A
-1978 A
-1959 A
-1979 A
-1981 A
-1955
-1982 A
-
 3 mars
 18 novembre
 1er juillet
+27 octobre
 7 juillet
 1er janvier
 17 septembre
@@ -1527,7 +1489,7 @@ Entrée en vigueur
 4 février
 1er octobre
 7 août
-18 octobre
+28 septembre
 28 septembre
 4 mai
 6 juillet
@@ -1541,11 +1503,15 @@ Entrée en vigueur
 2 octobre
 24 janvier
 13 septembre
-9 janvier
 
+1935
+1935
+1935
+1935
 1935
 1934
 1962
+1979
 1978
 1962
 1964
@@ -1559,7 +1525,7 @@ Entrée en vigueur
 1948
 1937
 1934
-1971
+2003
 1961
 1994
 1965
@@ -1573,7 +1539,7 @@ Entrée en vigueur
 1979
 1982
 1955
-1983
+
 17
 
 0.748.410
@@ -1584,79 +1550,54 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+11 octobre
 6 mai
 25 mars
 27 octobre
 
+*
+
+a
+
+b
+
+18
+
 Entrée en vigueur
 
+1982 A
 1982 A
 1970 S
 1980 S
 
+9 janvier
 4 août
 24 octobre
 18 avril
 
+1983
 1982
 1964
 1980
 
-*
-a
-
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
+être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux, 3003
+Berne.
 Du 3 déc. 1934 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 16 juin 1997, la conv. est également
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire
+de Chine. En vertu de la déclaration chinoise du 16 juin 1997, la conv. est également
 applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-b En vertu de la déclaration de la République populaire de Chine du 8 oct. 1999, la conv. est
-applicable à la Région administrative spéciale (RAS) de Macao à partir
-du 20 déc. 1999.
-
-Réserves et déclarations
-Canada
-Le Canada a déclaré que l’art. 2, al. 1 de la Convention ne s’appliquera pas aux
-transports aériens effectués directement par lui ou sur tout autre territoire sous sa
-juridiction.
-Chili
-L’instrument d’adhésion du Chili contient la réserve à l’art. 2 de la Convention prévue par le protocole additionnel à cet article.
-Congo (Brazzaville)
-Le Gouvernement de la République populaire du Congo, se référant au Protocole
-additionnel de 1929 (art. 2 de la Convention), et à l’art. XXVI du Protocole de la
-Haye de 1955, a fait savoir que ces dispositions ne s’appliqueront pas aux transports
-internationaux aériens effectués directement par l’Etat ni aux transports des personnes, de marchandises et de bagages effectués par ses autorités militaires à bord
-d’aéronefs immatriculés au Congo et dont la capacité entière a été réservée par ses
-autorités ou pour le compte de celles-ci.
-Cuba
-Les dispositions de l’art. 2, paragraphe 1, de la Convention ne s’appliquent pas aux
-transports aériens internationaux effectués directement par la République de Cuba.
-Etats-Unis
-L’al. 1 de l’art. 2 de la convention ne s’applique pas aux transports aériens internationaux qui pourraient être effectués par les Etats-Unis d’Amérique, ou tout territoire
-ou possession se trouvant sous leur juridiction.
-18
-
-Unification de certaines règles relatives au transport aérien international – Conv.
-
-0.748.410
-
-Ethiopie
-Réserve analogue à celle de Cuba.
-Pays-Bas
-La convention est aussi applicable aux Antilles néerlandaises et, à partir du 1er janvier 1986, à Aruba.
-Philippines
-L’art. 2, al. 1 de la convention ne s’applique pas aux transports internationaux aériens qui pourraient être effectués par les Philippines.
-
-19
-
-0.748.410
-
-20
-
-Aviation
+En vertu de la déclaration de la République populaire de Chine du 8 oct. 1999, la conv.
+est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc.
+1999.
