@@ -4,8 +4,8 @@ sr: "0.748.410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/665_664_685"
 title: "Protokoll vom 28. September 1955 zur Änderung des Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929"
 lang: "de"
-version: "2004-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20040512/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20040512-de-pdf-a.pdf"
+version: "2007-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20070712/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20070712-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. September 19623
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. Oktober 1962
 in Kraft getreten für die Schweiz am 1. August 1963
 
-(Stand am 8. Juni 2004)
+(Stand am 12. Juli 2007)
 
 Die unterzeichneten Regierungen
 in der Erwägung, dass es wünschenswert ist, das Abkommen zur Vereinheitlichung
@@ -425,12 +425,15 @@ beglaubigte Abschriften dieses Protokolls.
 Vereinheitlichung von Regeln über die Beförderung
 im internationalen Luftverkehr – Prot.
 
-Geltungsbereich des Protokolls am 12. Mai 2004
+Geltungsbereich am 12. Juli 20075
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -450,7 +453,7 @@ Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Chile
-China*
+China
 Hongkong
 Macau
 Costa Rica
@@ -470,179 +473,155 @@ Grenada
 Griechenland
 Guatemala
 Guinea
-Indien
-Irak
-Iran
 
 20. Februar
+1969 B
 26. April
+1956
 2. Juni
-10. März
-12. Juni
-24. Januar
-23. Juni
-15. Mai
-12. März
-13. Februar
-17. Januar
-27. August
-9. Januar
-29. Dezember
-3. März
-16. Juni
-14. Dezember
-2. März
-20. August
-16. Juni
-8. Oktober
-10. Mai
-7. Februar
-3. Mai
-27. Oktober
-25. Februar
-1. Dezember
-17. September
-16. März
-25. Februar
-25. Mai
-19. Mai
-15. Februar
-11. August
-15. August
-23. Juni
-28. Juli
-9. Oktober
-14. Februar
-28. Juni
-8. Juli
-
-In-Kraft-Treten
-
-1969 B
-1956
 1964 B
+10. März
 1998 B
+12. Juni
 1969 B
+24. Januar
 2000 B
+23. Juni
 1959
+15. Mai
 1975 N
+12. März
 1998 B
+13. Februar
 1979 N
+17. Januar
 1961
+27. August
 1963
+9. Januar
 1962 N
-1998 B
+29. Dezember 1998 B
+3. März
 1995 N
+16. Juni
 1964
-1963 B
+14. Dezember 1963 B
+2. März
 1979 B
+20. August
 1975 B
+16. Juni
 1997
+8. Oktober
 1999
+10. Mai
 1984 B
+7. Februar
 1962 N
+3. Mai
 1963
+27. Oktober
 1960
+25. Februar
 1972 B
-1969 B
-1956
+1. Dezember 1969 B
+17. September 1956
+16. März
 1998 B
+25. Februar
 1972 N
+25. Mai
 1977 B
+19. Mai
 1959
+15. Februar
 1969 B
+11. August
 1997 B
+15. August
 1985 B
+23. Juni
 1965
+28. Juli
 1971 B
+9. Oktober
 1990 B
-1973 B
-1972 B
-1975 B
 
 21. Mai
+1969
 1. August
+1963
 31. August
+1964
 8. Juni
-10. September
+1998
+10. September 1969
 23. April
-1. August
-10. Juli
-10. Juni
-26. März
-1. August
-25. November
-1. August
-29. März
-6. März
-14. September
-13. März
-31. Mai
-18. November
-1. Juli
-15. Mai
-8. August
-1. August
-1. August
-1. August
-25. Mai
-1. März
-1. August
-14. Juni
-10. Oktober
-23. August
-1. August
-16. Mai
-9. November
-13. November
-21. September
-26. Oktober
-7. Januar
-15. Mai
-26. September
-6. Oktober
-
-1969
-1963
-1964
-1998
-1969
 2000
+1. August
 1963
+10. Juli
 1973
+10. Juni
 1998
+26. März
 1971
+1. August
 1963
+25. November 1963
+1. August
 1963
-1963
+29. März
 1999
+6. März
 1992
+14. September 1964
+13. März
 1964
-1964
+31. Mai
 1979
-1975
+18. November 1975
+1. Juli
 1997
+15. Mai
 1997
+8. August
 1984
+1. August
 1963
+1. August
 1963
+1. August
 1963
+25. Mai
 1972
+1. März
 1970
+1. August
 1963
+14. Juni
 1998
+10. Oktober
 1970
+23. August
 1977
+1. August
 1963
+16. Mai
 1969
-1997
-1985
-1965
+9. November 1997
+13. November 1985
+21. September 1965
+26. Oktober
 1971
+7. Januar
 1991
-1973
-1972
-1975
+
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 11
 
 0.748.410.1
@@ -653,8 +632,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Indien
+Irak
+Iran
 Irland
 Island
 Israel
@@ -665,6 +650,7 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
+Kap Verde
 Kasachstan
 Katar
 Kenia
@@ -693,196 +679,168 @@ Marokko
 Mauritius
 Mazedonien
 Mexiko
-Moldova
+Moldau
 Monaco
-Nauru
-Nepal
-Neuseeland*
-Cook-Inseln
 
+14. Februar
+1973 B
+28. Juni
+1972 B
+8. Juli
+1975 B
 12. Oktober
+1959
 3. Mai
+1963
 5. August
+1964
 4. Mai
+1963
 10. August
+1967 B
 6. Mai
-15. November
-12. Dezember
+1982 B
+15. November 1973 B
+12. Dezember 1996 B
 21. August
+1961 N
 18. April
+1964
+7. Februar
+2002 B
 30. August
-22. Dezember
+2002 B
+22. Dezember 1986 B
 6. Juli
+1999 B
 9. Februar
+2000 B
 15. August
+1966 B
 5. Januar
-4. November
+1962 N
+4. November 1980 B
 13. Juli
+1967 B
 14. Juli
+1993 N
 30. August
+1965 B
 11. August
+1975 B
 9. Mai
+1956
 17. Oktober
+1975 B
 2. Oktober
+1998 B
 10. Mai
+1978
 16. Mai
+1969 B
 3. Januar
-21. November
+1966
+21. November 1996 B
 13. Februar
+1957
 17. August
+1962 N
 9. Juni
-20. September
+1971 B
+20. September 1974 B
 13. Oktober
-30. Dezember
-17. November
+1995 B
+30. Dezember 1963
+17. November 1975
 17. Oktober
-1. September
+1989 B
+1. September 1994 N
 24. Mai
+1957
 20. März
+1997 B
 9. April
-4. November
-12. Februar
-16. März
-13. August
+1979 B
+
+15. Mai
+1973
+26. September 1972
+6. Oktober
+1975
+1. August
+1963
+1. August
+1963
+3. November 1964
+2. August
+1963
+8. November 1967
+4. August
+1982
+13. Februar
+1974
+12. März
+1997
+1. August
+1963
+17. Juli
+1964
+8. Mai
+2002
+28. November 2002
+22. März
+1987
+4. Oktober
+1999
+9. Mai
+2000
+13. November 1966
+1. August
+1963
+2. Februar
+1981
+11. Oktober
+1967
+8. Oktober
+1991
+28. November 1965
+9. November 1975
+1. August
+1963
+15. Januar
+1976
+31. Dezember 1998
+8. August
+1978
+14. August
+1969
+3. April
+1966
+19. Februar
+1997
+1. August
+1963
+1. August
+1963
+7. September 1971
+19. Dezember 1974
+11. Januar
+1996
+29. März
+1964
+15. Februar
+1976
+15. Januar
+1990
+17. September 1991
+1. August
+1963
+19. Juni
+1997
+8. Juli
+1979
 
 12
-
-In-Kraft-Treten
-
-1959
-1963
-1964
-1963
-1967 B
-1982 B
-1973 B
-1996 B
-1961 N
-1964
-2002 B
-1986 B
-1999 B
-2000 B
-1966 B
-1962 N
-1980 B
-1967 B
-1993 N
-1965 B
-1975 B
-1956
-1975 B
-1998 B
-1978
-1969 B
-1966
-1996 B
-1957
-1962 N
-1971 B
-1974 B
-1995 B
-1963
-1975
-1989 B
-1994 N
-1957
-1997 B
-1979 B
-1970 N
-1966 B
-1967
-1986 B
-
-1. August
-1. August
-3. November
-2. August
-8. November
-4. August
-13. Februar
-12. März
-1. August
-17. Juli
-28. November
-22. März
-4. Oktober
-9. Mai
-13. November
-1. August
-2. Februar
-11. Oktober
-8. Oktober
-28. November
-9. November
-1. August
-15. Januar
-31. Dezember
-8. August
-14. August
-3. April
-19. Februar
-1. August
-1. August
-7. September
-19. Dezember
-11. Januar
-29. März
-15. Februar
-15. Januar
-17. September
-1. August
-19. Juni
-8. Juli
-31. Januar
-13. Mai
-14. Juni
-11. November
-
-1963
-1963
-1964
-1963
-1967
-1982
-1974
-1997
-1963
-1964
-2002
-1987
-1999
-2000
-1966
-1963
-1981
-1967
-1991
-1965
-1975
-1963
-1976
-1998
-1978
-1969
-1966
-1997
-1963
-1963
-1971
-1974
-1996
-1964
-1976
-1990
-1991
-1963
-1997
-1979
-1968
-1966
-1967
-1986
 
 0.748.410.1
 
@@ -893,11 +851,16 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Niederlande
+Nauru
+Nepal
+Neuseeland*
+Cook-Inseln
+Niederlande*
 Aruba
 Niederländische Antillen
 Niger
@@ -923,7 +886,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Simbabwe
 Singapur
@@ -931,191 +894,161 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Suriname
 Swasiland
-Syrien
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
 
-21. September
-
-1960
-
-21. September
-20. Februar
-1. Juli
-3. Mai
-4. August
-26. März
-16. Januar
-12. November
-6. November
-28. August
-5. Juli
-30. November
-23. April
-16. September
-27. Dezember
-3. Dezember
-25. März
-9. September
-25. März
-16. Oktober
-27. Januar
-3. Mai
-19. Oktober
-19. Juni
-18. Juli
-24. Juni
-27. Oktober
-6. November
-24. März
-7. August
-6. Dezember
-21. Februar
-18. September
-11. Februar
-20. Juli
-2. März
-2. Juli
-21. Februar
-10. Mai
-29. November
-15. November
-
-1960
-1962 N
-1969 B
-1963
-1987 B
-1971 B
-1961
-1996 B
-1975 N
-1969 B
-1988 B
-1966
-1956
-1963
-1990 B
-1958
-1957
-1981 N
-1970 B
-1972 B
-1969 B
-1963
-1962
-1964 B
-2001 N
-1980 B
-1980 B
-1967 B
-1995 N
-1998 N
-1965 B
-1997 B
-1967 B
-1975 B
-1971 B
-1959 N
-1980 B
-1977 B
-1983 B
-1994 N
-1963 B
-
-1. August
-1. Januar
-1. August
-1. August
-29. September
-1. August
-2. November
-24. Juni
-1. August
-10. Februar
-16. September
-26. November
-3. Oktober
-28. Februar
-1. August
-15. Dezember
-27. März
-1. August
-1. August
-7. Juli
-23. Juni
-14. Januar
-27. April
-1. August
-1. August
-17. September
-27. April
-22. September
-25. Januar
-4. Februar
-1. Januar
-25. Juni
-6. März
-22. Mai
-17. Dezember
-12. Mai
-18. Oktober
-1. August
-30. September
-22. Mai
-8. August
-1. Januar
-13. Februar
-
-1963
-1986
-1963
-1963
-1969
-1963
-1987
-1971
-1963
-1997
-1975
-1969
-1988
+4. November 1970 N
+12. Februar
+1966 B
+16. März
 1967
-1963
-1963
-1991
-1963
-1963
-1978
-1970
-1973
-1969
-1963
-1963
-1964
-1992
-1980
-1981
+13. August
+1986 B
+21. September 1960
+
+31. Januar
 1968
-1993
-1991
+13. Mai
 1966
-1997
+14. Juni
 1967
-1975
-1971
+11. November 1986
+1. August
 1963
-1980
-1977
-1983
+1. Januar
+1986
+1. August
+1963
+1. August
+1963
+29. September 1969
+1. August
+1963
+2. November 1987
+24. Juni
+1971
+1. August
+1963
+10. Februar
+1997
+16. September 1975
+26. November 1969
+3. Oktober
+1988
+28. Februar
+1967
+1. August
+1963
+15. Dezember 1963
+27. März
+1991
+1. August
+1963
+1. August
+1963
+7. Juli
+1978
+23. Juni
+1970
+14. Januar
+1973
+27. April
+1969
+1. August
+1963
+1. August
+1963
+17. September 1964
+27. April
+1992
+22. September 1980
+25. Januar
+1981
+4. Februar
+1968
+1. Januar
 1993
-1964
+25. Juni
+1991
+6. März
+1966
+22. Mai
+1997
+3. März
+2002
+17. Dezember 1967
+12. Mai
+1975
+17. Januar
+2005
+18. Oktober
+1971
+
+21. September 1960
+20. Februar
+1962 N
+1. Juli
+1969 B
+3. Mai
+1963
+4. August
+1987 B
+26. März
+1971 B
+16. Januar
+1961
+12. November 1996 B
+6. November 1975 N
+28. August
+1969 B
+5. Juli
+1988 B
+30. November 1966
+23. April
+1956
+16. September 1963
+27. Dezember 1990 B
+3. Dezember 1958
+25. März
+1957
+9. September 1981 N
+25. März
+1970 B
+16. Oktober
+1972 B
+27. Januar
+1969 B
+3. Mai
+1963
+19. Oktober
+1962
+19. Juni
+1964 B
+24. November 2000 N
+24. Juni
+1980 B
+27. Oktober
+1980 B
+6. November 1967 B
+24. März
+1995 N
+7. August
+1998 N
+6. Dezember 1965 B
+21. Februar
+1997 B
+3. Dezember 2001 B
+18. September 1967 B
+11. Februar
+1975 B
+19. Oktober
+2004 B
+20. Juli
+1971 B
+
 13
 
 0.748.410.1
@@ -1126,8 +1059,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Syrien
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
 Türkei
 Ukraine
 Ungarn
@@ -1139,104 +1081,72 @@ Vereinigtes Königreich*
 Vietnam
 Zypern
 
+2. März
+1959 N
+2. Juli
+1980 B
+21. Februar
+1977 B
+10. Mai
+1983 B
+29. November 1994 N
+15. November 1963 B
 25. März
+1978 B
 23. Juni
+1960
 4. Oktober
+1957
 26. Oktober
+1981 B
 26. August
+1960
 18. Oktober
-15. September
+1993 B
+15. September 2003
 3. März
+1967
 11. Oktober
+1982 B
 23. Juli
+1970 B
+
+1. August
+1963
+30. September 1980
+22. Mai
+1977
+8. August
+1983
+1. Januar
+1993
+13. Februar
+1964
+23. Juni
+1978
+1. August
+1963
+1. August
+1963
+24. Januar
+1982
+1. August
+1963
+17. Januar
+1994
+14. Dezember 2003
+1. Juni
+1967
+9. Januar
+1983
+21. Oktober
+1970
 
 *
 
-In-Kraft-Treten
-
-1978 B
-1960
-1957
-1981 B
-1960
-1993 B
-2003
-1967
-1982 B
-1970 B
-
-23. Juni
-1. August
-1. August
-24. Januar
-1. August
-17. Januar
-14. Dezember
-1. Juni
-9. Januar
-21. Oktober
-
-1978
-1963
-1963
-1982
-1963
-1994
-2003
-1967
-1983
-1970
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-China
-Bis zum 30. Juni 1997 war das Protokoll auf Grund einer Ausdehnungserklärungs
-des Vereinigten Königreichs in Hongkong anwendbar. Seit 1. Juli 1997 bildet
-Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 16. Juni 1997 ist das Protokoll seit 1. Juli
-1997 auch in der SAR Hongkong anwendbar.
-Auf Grund der Volksrepublik China vom 8. Oktober 1999 ist das Protokoll seit dem
-20. Dezember 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
-Kongo
-Die Regierung der Volksrepublik Kongo hat unter Bezugnahme auf das Zusatzprotokoll zu Artikel 2 des Abkommens von 19295 und Artikel XXVI des Haager
-Protokolls von 1955 erklärt, dass die betreffenden Bestimmungen weder auf die
-unmittelbar vom Staat ausgeführten internationalen Luftbeförderungen noch auf die
-Beförderung von Personen, Gütern und Gepäck durch ihre Militärbehörden an Bord
-von Luftfahrzeugen, die im Kongo eingetragen sind und deren gesamter Laderaum
-von diesen Behörden oder für ihre Rechnung reserviert worden ist, Anwendung
-finden.
-
-5
-
 14
 
-SR 0.748.410
-
-Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Prot.
-
-0.748.410.1
-
-Malaysia
-Nach Artikel XXVI dieses Protokolls ist das Abkommen zur Vereinheitlichung von
-Regeln über die Beförderung im internationalen Luftverkehr vom 12. Oktober 1929,
-in der Fassung dieses Protokolls, nicht anzuwenden auf die Beförderung von Personen, Gütern und Gepäck für die malaysischen Militärbehörden durch Luftfahrzeuge,
-die in Malaysia eingetragen sind oder deren gesamter Laderaum von diesen Behörden oder für ihre Rechnung vorbehalten ist.
-Venezuela
-Die Regierung der Republik Venezuela hat unter Bezugnahme auf Artikel XXVI des
-Haager Protokolls erklärt, dass die betreffenden Bestimmungen weder auf die unmittelbar vom Staat ausgeführten internationalen Luftbeförderungen noch auf die
-Beförderung von Personen, Gütern und Gepäck durch ihre Militärbehörden an Bord
-von Luftfahrzeugen, die in Venezuela eingetragen sind und deren gesamter Laderaum von diesen Behörden oder für ihre Rechnung reserviert worden ist, Anwendung finden.
-Vereinigtes Königreich
-Laut Erklärung der Regierung des Vereinigten Königreiches gemäss Artikel XXV
-Absatz 2 findet das Protokoll keine Anwendung auf die Gebiete: Aden, Antigua,
-Brunei, Dominica, Grenada, Kamaran, Perim, das Protektorat Südarabien, St. Christopher, Nevis und Anguilla, St. Lucia, St. Vincent.
-
-15
-
-0.748.410.1
-
-16
-
-Luftfahrt
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internet-Seite der Internationalen Zivilluftfahrtsorganisation:
+http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.

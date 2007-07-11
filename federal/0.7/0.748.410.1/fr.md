@@ -4,8 +4,8 @@ sr: "0.748.410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/665_664_685"
 title: "Protocole du 28 septembre 1955 portant modification de la convention pour l'unification de certaines règles relatives au transport aérien international, signée à Varsovie le 12 octobre 1929"
 lang: "fr"
-version: "2004-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20040512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20040512-fr-pdf-a.pdf"
+version: "2007-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20070712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20070712-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 20 septembre 19622
 Ratification déposée par la Suisse le 19 octobre 1962
 Entré en vigueur pour la Suisse le 1er août 1963
 
-(Etat le 8 juin 2004)
+(Etat le 12 juillet 2007)
 
 Les gouvernements soussignés
 considérant qu’il est souhaitable d’amender la Convention pour l’unification de
@@ -266,7 +266,7 @@ A l’art. 26 de la Convention, l’al. 2 est supprimé et remplacé par la disp
 «2 En cas d’avarie, le destinataire doit adresser au transporteur une protestation immédiatement après la découverte de l’avarie et, au plus tard, dans un délai de sept
 jours pour les bagages et de quatorze jours pour les marchandises à dater de leur réception. En cas de retard, la protestation devra être faite au plus tard dans les vingt et
 un jours à dater du jour où le bagage ou la marchandise auront été mis à sa disposition.»
-XVI
+Art. XVI
 L’art. 34 de la Convention est supprimé et remplacé par la disposition suivante:
 «Art. 34
 Les dispositions des art. 3 à 9 inclus relatives aux titres de transport ne sont pas applicables au transport effectué dans les circonstances extraordinaires en dehors de
@@ -402,7 +402,7 @@ l’Organisation des Nations Unies, ainsi qu’à l’Organisation de l’Aviati
 
 Aviation
 
-Champ d’application du Protocole le 12 mai 2004
+Champ d'application le 12 juillet 20074
 Etats parties
 
 Ratification
@@ -433,10 +433,11 @@ Bulgarie
 Cambodge
 Cameroun
 Canada
+Cap-Vert
 Chili
-Chine*
-Hong Kong
-Macao
+Chine
+Hong Konga
+Macaob
 Chypre
 Colombie
 Congo (Brazzaville)*
@@ -447,10 +448,6 @@ Côte d'Ivoire
 Croatie
 Cuba
 Danemark
-Egypte
-El Salvador
-Emirats arabes unis
-Equateur
 
 20 février
 18 septembre
@@ -475,6 +472,7 @@ Equateur
 12 décembre
 21 août
 18 avril
+7 février
 2 mars
 20 août
 16 juin
@@ -489,10 +487,8 @@ Equateur
 14 juillet
 30 août
 3 mai
-26 avril
-17 septembre
-18 octobre
-1er décembre
+
+4
 
 10
 
@@ -521,6 +517,7 @@ Entrée en vigueur
 1996 A
 1961 S
 1964
+2002 A
 1979 A
 1975 A
 1997
@@ -535,10 +532,6 @@ Entrée en vigueur
 1993 S
 1965 A
 1963
-1956
-1956
-1993 A
-1969 A
 
 21 mai
 17 décembre
@@ -563,6 +556,7 @@ Entrée en vigueur
 12 mars
 1er août
 17 juillet
+8 mai
 31 mai
 18 novembre
 1er juillet
@@ -577,10 +571,6 @@ Entrée en vigueur
 8 octobre
 28 novembre
 1er août
-1er août
-1er août
-17 janvier
-1er mars
 
 1969
 1967
@@ -605,6 +595,7 @@ Entrée en vigueur
 1997
 1963
 1964
+2002
 1979
 1975
 1997
@@ -619,12 +610,13 @@ Entrée en vigueur
 1991
 1965
 1963
-1963
-1963
-1994
-1970
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Unification de certaines règles relatives au transport aérien international – Prot.
+
+0.748.410.1
 
 Etats parties
 
@@ -633,6 +625,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Egypte
+El Salvador
+Emirats arabes unis
+Equateur
 Espagne
 Estonie
 Etats-Unis
@@ -673,108 +671,94 @@ Malaisie*
 Malawi
 Maldives
 Mali
-Maroc
-Maurice
-Mexique
-Moldova
 
-6 décembre
-16 mars
-15 septembre
-25 février
-25 mai
-19 mai
-15 février
-11 août
-23 juin
-15 août
-28 juillet
-9 octobre
-4 octobre
-14 février
-8 juillet
-28 juin
-12 octobre
-3 mai
-5 août
-4 mai
-10 août
-15 novembre
-30 août
-6 juillet
-9 février
-11 août
-9 mai
-17 octobre
-2 octobre
-10 mai
-16 mai
-3 janvier
-21 novembre
-13 février
-1er septembre
-17 août
-20 septembre
-9 juin
-13 octobre
-30 décembre
-17 novembre
-17 octobre
-24 mai
-20 mars
-
-0.748.410.1
-
-Entrée en vigueur
-
-1965 A
-1998 A
-2003
-1972 S
-1977 A
-1959
-1969 A
-1997 A
-1965
-1985 A
-1971 A
-1990 A
-1957
-1973 A
-1975 A
-1972 A
-1959
-1963
-1964
-1963
-1967 A
-1973 A
-2002 A
-1999 A
-2000 A
-1975 A
+26 avril
 1956
-1975 A
+17 septembre 1956
+18 octobre
+1993 A
+1er décembre 1969 A
+6 décembre 1965 A
+16 mars
 1998 A
-1978
+15 septembre 2003
+25 février
+1972 S
+25 mai
+1977 A
+19 mai
+1959
+15 février
 1969 A
-1966
-1996 A
-1957
-1994 S
-1962 S
-1974 A
-1971 A
-1995 A
-1963
-1975
-1989 A
-1957
+11 août
 1997 A
+23 juin
+1965
+15 août
+1985 A
+28 juillet
+1971 A
+9 octobre
+1990 A
+4 octobre
+1957
+14 février
+1973 A
+8 juillet
+1975 A
+28 juin
+1972 A
+12 octobre
+1959
+3 mai
+1963
+5 août
+1964
+4 mai
+1963
+10 août
+1967 A
+15 novembre 1973 A
+30 août
+2002A
+6 juillet
+1999 A
+9 février
+2000 A
+11 août
+1975 A
+9 mai
+1956
+17 octobre
+1975 A
+2 octobre
+1998 A
+10 mai
+1978
+16 mai
+1969 A
+3 janvier
+1966
+21 novembre 1996 A
+13 février
+1957
+1er septembre 1994 S
+17 août
+1962 S
+20 septembre 1974 A
+9 juin
+1971 A
+13 octobre
+1995 A
+30 décembre 1963
 
+1er août
+1er août
+17 janvier
+1er mars
 6 mars
 14 juin
-14 décembre
+15 décembre
 10 octobre
 23 août
 1er août
@@ -812,11 +796,11 @@ Entrée en vigueur
 7 septembre
 11 janvier
 29 mars
-15 février
-15 janvier
-1er août
-19 juin
 
+1963
+1963
+1994
+1970
 1966
 1998
 2003
@@ -857,10 +841,6 @@ Entrée en vigueur
 1971
 1996
 1964
-1976
-1990
-1963
-1997
 11
 
 0.748.410.1
@@ -874,6 +854,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Maroc
+Maurice
+Mexique
+Moldova
 Monaco
 Nauru
 Népal
@@ -887,7 +871,7 @@ Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas
+Pays-Bas*
 Antilles néerlandaises
 Aruba
 Pérou
@@ -901,10 +885,11 @@ Roumanie
 Royaume-Uni*
 Russie
 Rwanda
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Samoa
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Singapour
 Slovaquie
@@ -913,12 +898,11 @@ Soudan
 Sri Lanka
 Suède
 Suisse
-Swaziland
-Syrie
-Togo
-Tonga
-Trinité-et-Tobago
 
+17 novembre
+17 octobre
+24 mai
+20 mars
 9 avril
 4 novembre
 12 février
@@ -935,6 +919,10 @@ Trinité-et-Tobago
 21 septembre
 21 septembre
 
+1975
+1989 A
+1957
+1997 A
 1979 A
 1970 S
 1966 A
@@ -962,6 +950,7 @@ Trinité-et-Tobago
 3 mars
 25 mars
 27 décembre
+3 décembre
 9 septembre
 16 octobre
 19 juin
@@ -974,11 +963,6 @@ Trinité-et-Tobago
 21 février
 3 mai
 19 octobre
-20 juillet
-2 mars
-2 juillet
-21 février
-10 mai
 
 1988 A
 1966
@@ -991,6 +975,7 @@ Trinité-et-Tobago
 1967
 1957
 1990 A
+2001 A
 1981 S
 1972 A
 1964 A
@@ -1003,16 +988,15 @@ Trinité-et-Tobago
 1997 A
 1963
 1962
-1971 A
-1959 S
-1980 A
-1977 A
-1983 A
 
 12
 
 Entrée en vigueur
 
+15 février
+15 janvier
+1er août
+19 juin
 8 juillet
 31 janvier
 13 mai
@@ -1040,6 +1024,7 @@ Entrée en vigueur
 1er juin
 1er août
 27 mars
+3 mars
 7 juillet
 14 janvier
 17 septembre
@@ -1052,12 +1037,11 @@ Entrée en vigueur
 22 mai
 1er août
 1er août
-18 octobre
-1er août
-30 septembre
-22 mai
-8 août
 
+1976
+1990
+1963
+1997
 1979
 1968
 1966
@@ -1085,10 +1069,11 @@ Entrée en vigueur
 1967
 1963
 1991
+2002
 1978
 1973
 1964
-2002
+1992
 1980
 1968
 1993
@@ -1097,11 +1082,6 @@ Entrée en vigueur
 1997
 1963
 1963
-1971
-1963
-1980
-1977
-1983
 
 Unification de certaines règles relatives au transport aérien international – Prot.
 
@@ -1112,6 +1092,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suriname
+Swaziland
+Syrie
+Togo
+Tonga
+Trinité-et-Tobago
 Tunisie
 Turquie
 Ukraine
@@ -1122,6 +1108,12 @@ Yémen
 Zambie
 Zimbabwe
 
+19 octobre
+20 juillet
+2 mars
+2 juillet
+21 février
+10 mai
 15 novembre
 25 mars
 23 juin
@@ -1134,10 +1126,20 @@ Zimbabwe
 
 *
 
+a
+
+b
+
 0.748.410.1
 
 Entrée en vigueur
 
+2004 A
+1971 A
+1959 S
+1980 A
+1977 A
+1983 A
 1963 A
 1978 A
 1960
@@ -1148,6 +1150,12 @@ Entrée en vigueur
 1970 A
 1980 A
 
+17 janvier
+18 octobre
+1er août
+30 septembre
+22 mai
+8 août
 13 février
 23 juin
 1er août
@@ -1158,6 +1166,12 @@ Entrée en vigueur
 23 juin
 25 janvier
 
+2005
+1971
+1963
+1980
+1977
+1983
 1964
 1978
 1963
@@ -1168,49 +1182,23 @@ Entrée en vigueur
 1970
 1981
 
-Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Chine
-En vertu de la déclaration de la République populaire du Chine du 8 octobre 1999, le
-protocole est applicable à la Région administrative spéciale (RAS) de Macao à partir
-du 20 décembre 1999.
-Jusqu’au 30 juin 1997, le protocole était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 16 juin 1997, le protocole
-est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Congo (Brazzaville)
-Le Gouvernement de la République populaire du Congo, se référant au Protocole
-additionnel de 1929 (art. 2 de la Convention), et à l’art. XXVI du Protocole de La
-Haye de 1955, a fait savoir que ces dispositions ne s’appliqueront pas aux transports
-internationaux aériens effectués directement par l’Etat ni aux transports des personnes, de marchandises et de bagages effectués par ses autorités militaires à bord
-d’aéronefs immatriculés au Congo et dont la capacité entière a été réservée par ses
-autorités ou pour le compte de celles-ci.
-Malaisie
-Conformément aux dispositions de l’art. XXVI du présent protocole, la convention
-pour l’unification de certaines règles relatives au transport aérien international du
-12 octobre 1929, amendée par le présent protocole ne s’appliquera pas au transport
-de personnes, de marchandises et de bagages effectué pour les autorités militaires de
-Malaisie à bord d’aéronefs immatriculés en Malaisie et dont la capacité entière a été
-réservée par ces autorités ou pour le compte de celles-ci.
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
+être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+Jusqu'au 30 juin 1997, le prot. était applicable à Hong Kong sur la base d’une déclaration
+d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 16 juin 1997, le prot. est également applicable à la
+RAS Hong Kong à partir du 1er juillet 1997.
+En vertu de la déclaration de la République populaire de Chine du 8 oct. 1999, le prot. est
+applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999.
 
 13
 
 0.748.410.1
 
-Aviation
-
-Royaume-Uni
-Suivant la déclaration faite par le Gouvernement du Royaume-Uni conformément à
-l’art. XXV, par. 2, du Protocole, l’application du Protocole ne comprend pas les territoires suivants: Aden, Antigua, Brunéi, Dominique, Grenade, Kamaran, Iles Kuria
-Muria, Périm, le Protectorat de l’Arabie du Sud, Rhodésie du Sud, St-Christophe,
-Névis et Anguilla, Ste-Lucie, St-Vincent, Swaziland et Tonga.
-Venezuela
-Conformément aux dispositions de l’art. XXVI dudit protocole le Gouvernement de
-la République du Venezuela a déclaré que la convention amendée par le protocole ne
-s’applique pas au transport de personnes, de marchandises et de bagages effectué
-pour les autorités militaires de la République du Venezuela à bord d’aéronefs immatriculés au Venezuela et dont la capacité entière a été réservée par ces autorités ou
-pour le compte de celles-ci.
-
 14
+
+Aviation

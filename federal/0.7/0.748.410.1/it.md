@@ -4,8 +4,8 @@ sr: "0.748.410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/665_664_685"
 title: "Protocollo d'emendamento del 28 settembre 1955 della convenzione per l'unificazione di alcune norme sul trasporto aereo internazionale, firmata a Varsavia il 12 ottobre 1929"
 lang: "it"
-version: "2004-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20040512/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20040512-it-pdf-a.pdf"
+version: "2007-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20070712/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20070712-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 20 settembre 19623
 Ratificazione depositata dalla Svizzera il 19 ottobre 1962
 Entrata in vigore per la Svizzera il 1o agosto 1963
 
-(Stato 8 giugno 2004)
+(Stato 12 luglio 2007)
 
 I Governi sottoscritti,
 considerata l’opportunità d’emendare la convenzione per l’unificazione di alcune
@@ -177,7 +177,7 @@ Art. X
 Il capoverso 2 dell’articolo 20 è abrogato.
 Art. XI
 All’articolo 22 della convenzione è sostituita la disposizione seguente:
-"Art.22
+"Art. 22
 Nel trasporto di persone la responsabilità del vettore verso ogni viaggiatore è limitata alla somma di duecentocinquantamila franchi. Nel caso in cui, secondo la legge
 del tribunale adito, l’indennità può essere fissata in forma di rendita, il capitale della
 rendita non può superare questo limite. Il viaggiatore potrà tuttavia fissare un limite
@@ -241,7 +241,7 @@ Aviazione
 
 Art. XIV
 Dopo l’articolo 25 della convenzione, è inserito l’articolo 25A seguente:
-"Art.25 A
+"Art. 25 A
 1 Il preposto contro cui è promossa l’azione per un danno di cui alla presente Con-
 
 venzione, può valersi dei limiti di responsabilità concessi al vettore in virtù
@@ -258,9 +258,9 @@ al capoverso 2 è sostituita la disposizione seguente:
 "2 In caso d’avaria, il destinatario deve inviare al vettore una protesta immediata,
 scoperta che abbia l’avaria, e, al più tardi, entro il termine di sette giorni per i bagagli e di quattordici giorni per le merci, a contare dal loro ricevimento. In caso di ritardo, la protesta dovrà essere fatta al più tardi entro ventun giorni a contare da
 quello in cui il bagaglio o la merce saranno stati posti a sua disposizione."
-XVI
+Art. XVI
 Nell’articolo 34 della convenzione è sostituita la disposizione seguente:
-"Art.34
+"Art. 34
 Le disposizioni degli articoli dal 3 al 9 concernenti i titoli di trasporto non sono
 applicabili ai trasporti effettuati in circostanze straordinarie fuori di ogni operazione
 normale del servizio aereo."
@@ -396,7 +396,7 @@ dell’Aviazione civile internazionale.
 
 Aviazione
 
-Campo d'applicazione del protocollo il 12 maggio 2004
+Campo d'applicazione il 12 luglio 20075
 Stati partecipanti
 
 Ratifica
@@ -425,26 +425,24 @@ Bulgaria
 Cambogia
 Camerun
 Canada
+Capo Verde
+Ceca, Repubblica
 Cile
 Cina
-Hong Konga
-Macaob
+Hong Kong
+Macao
 Cipro
 Colombia
 Congo (Brazzaville)*
 Corea (Nord)
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
+Dominicana, Repubblica
 Ecuador
-Egitto
-El Salvador
-Emirati Arabi Uniti
-Estonia
-Figi
 
 20 febbraio
 2 giugno
@@ -467,6 +465,8 @@ Figi
 12 dicembre
 21 agosto
 18 aprile
+7 febbraio
+29 novembre
 2 marzo
 20 agosto
 16 giugno
@@ -477,16 +477,14 @@ Figi
 4 novembre
 13 luglio
 10 maggio
+7 febbraio
 14 luglio
 30 agosto
-7 febbraio
 3 maggio
-1° dicembre
-26 aprile
-17 settembre
-18 ottobre
-16 marzo
 25 febbraio
+1° dicembre
+
+5
 
 10
 
@@ -513,6 +511,8 @@ Entrata in vigore
 1996 A
 1961 S
 1964
+2002 A
+1994 S
 1979 A
 1975 A
 1997
@@ -523,16 +523,12 @@ Entrata in vigore
 1980 A
 1967 A
 1984 A
+1962 S
 1993 S
 1965 A
-1962 S
 1963
+1972 A
 1969 A
-1956
-1956
-1993 A
-1998 A
-1972 S
 
 21 maggio
 31 agosto
@@ -555,6 +551,8 @@ Entrata in vigore
 12 marzo
 1° agosto
 17 luglio
+8 maggio
+1° gennaio
 31 maggio
 18 novembre
 1° luglio
@@ -565,16 +563,15 @@ Entrata in vigore
 2 febbraio
 11 ottobre
 8 agosto
+1° agosto
 8 ottobre
 28 novembre
 1° agosto
-1° agosto
+25 maggio
 1° marzo
-1° agosto
-1° agosto
-17 gennaio
-14 giugno
-10 ottobre
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1969
 1964
@@ -597,6 +594,8 @@ Entrata in vigore
 1997
 1963
 1964
+2002
+1993
 1979
 1975
 1997
@@ -607,15 +606,11 @@ Entrata in vigore
 1981
 1967
 1984
+1963
 1991
 1965
 1963
-1963
-1970
-1963
-1963
-1994
-1998
+1972
 1970
 
 Unificazione di alcune norme sul trasporto aereo internazionale – Prot.
@@ -627,6 +622,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Egitto
+El Salvador
+Emirati Arabi Uniti
+Estonia
+Figi
 Filippine
 Finlandia
 Francia
@@ -646,7 +646,7 @@ Irlanda
 Islanda
 Israele
 Italia
-Kazakstan
+Kazakistan
 Kenya
 Kirghizistan
 Kuwait
@@ -666,12 +666,12 @@ Maldive
 Mali
 Marocco
 Maurizio
-Messico
-Moldova
-Monaco
-Nauru
-Nepal
 
+26 aprile
+17 settembre
+18 ottobre
+16 marzo
+25 febbraio
 30 novembre
 25 maggio
 19 maggio
@@ -711,16 +711,16 @@ Nepal
 30 dicembre
 17 novembre
 17 ottobre
-24 maggio
-20 marzo
-9 aprile
-4 novembre
-12 febbraio
 
 0.748.410.1
 
 Entrata in vigore
 
+1956
+1956
+1993 A
+1998 A
+1972 S
 1966
 1977 A
 1959
@@ -740,7 +740,7 @@ Entrata in vigore
 1963
 1964
 1963
-2002
+2002 A
 1999 A
 2000 A
 1975 A
@@ -760,12 +760,12 @@ Entrata in vigore
 1963
 1975
 1989 A
-1957
-1997 A
-1979 A
-1970 S
-1966 A
 
+1° agosto
+1° agosto
+17 gennaio
+14 giugno
+10 ottobre
 28 febbraio
 23 agosto
 1° agosto
@@ -805,12 +805,12 @@ Entrata in vigore
 29 marzo
 15 febbraio
 15 gennaio
-1° agosto
-19 giugno
-8 luglio
-31 gennaio
-13 maggio
 
+1963
+1963
+1994
+1998
+1970
 1967
 1977
 1963
@@ -850,11 +850,6 @@ Entrata in vigore
 1964
 1976
 1990
-1963
-1997
-1979
-1968
-1966
 11
 
 0.748.410.1
@@ -868,13 +863,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Messico
+Moldova
+Monaco
+Nauru
+Nepal
 Niger
 Nigeria
 Norvegia
 Nuova Zelanda*
 Isole Cook
 Oman
-Paesi Bassi
+Paesi Bassi*
 Antille olandesi
 Aruba
 Pakistan
@@ -885,17 +885,16 @@ Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito
-Repubblica Ceca
-Repubblica Dominicana
+Regno Unito*
 Romania
 Ruanda
 Russia
+Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Singapore
 Siria
 Slovacchia
@@ -905,14 +904,15 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
-Swaziland
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
 
+24 maggio
+20 marzo
+9 aprile
+4 novembre
+12 febbraio
 20 febbraio
 1° luglio
 3 maggio
@@ -922,6 +922,11 @@ Tunisia
 21 settembre
 21 settembre
 
+1957
+1997 A
+1979 A
+1970 S
+1966 A
 1962 S
 1969 A
 1963
@@ -940,11 +945,10 @@ Tunisia
 16 settembre
 22 dicembre
 3 marzo
-29 novembre
-25 febbraio
 3 dicembre
 27 dicembre
 25 marzo
+3 dicembre
 9 settembre
 16 ottobre
 24 giugno
@@ -959,13 +963,9 @@ Tunisia
 15 settembre
 18 settembre
 11 febbraio
+19 ottobre
 3 maggio
 19 ottobre
-20 luglio
-2 luglio
-21 febbraio
-10 maggio
-15 novembre
 
 1961
 1996 A
@@ -976,11 +976,10 @@ Tunisia
 1963
 1986 A
 1967
-1994 S
-1972 A
 1958
 1990 A
 1957
+2001 A
 1981 S
 1972 A
 1980 A
@@ -995,18 +994,19 @@ Tunisia
 2003
 1967 A
 1975 A
+2004 A
 1963
 1962
-1971 A
-1980 A
-1977 A
-1983 A
-1963 A
 
 12
 
 Entrata in vigore
 
+1° agosto
+19 giugno
+8 luglio
+31 gennaio
+13 maggio
 1° agosto
 29 settembre
 1° agosto
@@ -1025,11 +1025,10 @@ Entrata in vigore
 15 dicembre
 22 marzo
 1° giugno
-1° gennaio
-25 maggio
 1° agosto
 27 marzo
 1° agosto
+3 marzo
 7 luglio
 14 gennaio
 22 settembre
@@ -1044,14 +1043,15 @@ Entrata in vigore
 14 dicembre
 17 dicembre
 12 maggio
+17 gennaio
 1° agosto
 1° agosto
-18 ottobre
-30 settembre
-22 maggio
-8 agosto
-13 febbraio
 
+1963
+1997
+1979
+1968
+1966
 1963
 1969
 1963
@@ -1070,11 +1070,10 @@ Entrata in vigore
 1963
 1987
 1967
-1993
-1972
 1963
 1991
 1963
+2002
 1978
 1973
 1980
@@ -1089,13 +1088,9 @@ Entrata in vigore
 2003
 1967
 1975
+2005
 1963
 1963
-1971
-1980
-1977
-1983
-1964
 
 Unificazione di alcune norme sul trasporto aereo internazionale – Prot.
 
@@ -1106,6 +1101,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Swaziland
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
 Turchia
 Ucraina
 Ungheria
@@ -1116,6 +1116,11 @@ Yemen
 Zambia
 Zimbabwe
 
+20 luglio
+2 luglio
+21 febbraio
+10 maggio
+15 novembre
 25 marzo
 23 giugno
 4 ottobre
@@ -1132,6 +1137,11 @@ Zimbabwe
 
 Entrata in vigore
 
+1971 A
+1980 A
+1977 A
+1983 A
+1963 A
 1978 A
 1960
 1957
@@ -1142,6 +1152,11 @@ Entrata in vigore
 1970 A
 1980 A
 
+18 ottobre
+30 settembre
+22 maggio
+8 agosto
+13 febbraio
 23 giugno
 1° agosto
 1° agosto
@@ -1152,6 +1167,11 @@ Entrata in vigore
 23 giugno
 25 gennaio
 
+1971
+1980
+1977
+1983
+1964
 1978
 1963
 1963
@@ -1162,47 +1182,16 @@ Entrata in vigore
 1970
 1981
 
-Riserve e dichiarazioni, vedi qui appresso
-
-Riserve e dichiarazioni
-Cina
-Fino al 30 giugno 1997, il protocollo era applicabile ad Hong Kong in base ad una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio 1997, Hong
-Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
-Popolare Cinese. In virtù della dichiarazione cinese del 16 giugno 1997, il protocollo
-è applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
-In base a una dichiarazione della Repubblica Popolare Cinese dell’8 ottobre 1999, il
-protocollo è applicabile dal 20 dicembre 1999 alla Regione amministrativa speciale
-(RAS) di Macao.
-Congo (Brazzaville)
-Il Governo della Repubblica popolare del Congo, richiamando il Protocollo addizionale del 1929 (art. 2 della Convenzione) e l’articolo XXVI del Protocollo dell’Aia
-del 1955, ha comunicato che dette disposizioni non si applicheranno ai trasporti
-internazionali aerei effettuati direttamente dallo Stato né ai trasporti di persone,
-merci e bagagli effettuati dalle proprie autorità militari mediante aeromobili, immatricolati nel Congo, la cui capacità è interamente riservata alle autorità o per conto di
-queste.
-Malaysia
-Conformemente alle disposizioni dell’articolo XXVI del presente Protocollo, la
-Convenzione per l’unificazione di alcune norme sul trasporto aereo internazionale de
-12 ottobre 1929, emendata dal presente protocollo, non si applicherà al trasporto di
-persone, merci e bagagli effettuato per le proprie autorità militari mediante aeromobili immatricolati in Malaysia, la cui capacità è interamente riservata da dette autorità o per conto di queste.
+Riserve e dichiarazioni.
+Riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare
+sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
+http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm od ottenere presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 13
 
 0.748.410.1
 
-Aviazione
-
-Regno Unito
-Conformemente alla dichiarazione fatta dal Governo del Regno Unito giusta
-l’articolo XXV, paragrafo 2 del Protocollo, l’applicazione del Protocollo non comprende i seguenti territori: Aden, Antigua, Brunei, Dominique, Grenada, Kamaran,
-Isole Kuria Muria, Périm, il Protettorato dell’Arabia del Sud, Rodesia del Sud, St.
-Christophe, Nevis e Anguilla, Ste-Lucie, St. Vincent, Swaziland e Tonga.
-Venezuela
-Conformemente alle disposizioni dell’articolo XXVI del suddetto protocollo, il
-Governo della Repubblica del Venezuela ha dichiarato che la convenzione emendata
-dal protocollo non si applica al trasporto di persone, merci e bagagli effettuato per le
-autorità militari della Repubblica del Venezuela a bordo di aeromobili immatricolati
-in Venezuela e la cui capacità intera è stata riservata da queste autorità o per conto di
-esse.
-
 14
+
+Aviazione
