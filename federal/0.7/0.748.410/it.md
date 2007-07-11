@@ -4,13 +4,14 @@ sr: "0.748.410"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/438_450_499"
 title: "Convenzione del 12 ottobre 1929 per l'unificazione di alcune norme sul trasporto aereo internazionale (con Protocollo add.)"
 lang: "it"
-version: "2004-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20040108/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-20040108-it-pdf-a.pdf"
+version: "2007-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20070712/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-20070712-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.748.410
 Traduzione1
+
+0.748.410
 
 Convenzione
 per l’unificazione di alcune norme
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 22 marzo3
 Ratificazione depositata dalla Svizzera il 9 maggio 1934
 Entrata in vigore per la Svizzera il 7 agosto 1934
 
-(Stato 9 marzo 2003)
+(Stato 12 luglio 2007)
 
 Il Presidente del Reich germanico, il Presidente della Repubblica d’Austria,
 Sua Maestà il Re dei Belgi, il Presidente degli Stati Uniti del Brasile,
@@ -42,8 +43,7 @@ il Consiglio federale svizzero, il Presidente della Repubblica Cecoslovacca,
 il Comitato Centrale Esecutivo dell’Unione delle Repubbliche Socialiste dei Sovieti,
 il Presidente degli Stati Uniti del Venezuela, Sua Maestà il Re di Jugoslavia;
 avendo riconosciuta la necessità di regolare in modo uniforme le condizioni del trasporto aero internazionale per quanto riguarda i documenti utilizzati per questo trasporto e la responsabilità del vettore;
-hanno designati a questo scopo i loro plenipotenziari i quali, debitamente autorizzati,
-hanno concluso e firmato la seguente Convenzione:
+hanno designati a questo scopo i loro plenipotenziari i quali, debitamente autorizzati, hanno concluso e firmato la seguente Convenzione:
 
 CS 13 605; FF 1933 II 895 ted. 907 franc.
 1
@@ -67,14 +67,11 @@ Art. 1
 
 bagagli o merci, effettuato con aeromobile dietro rimunerazione. Essa si applica pure
 ai trasporti gratuiti effettuati con aeromobile da un’impresa di trasporti aerei.
-2 È qualificato « trasporto internazionale » a’ sensi della presente Convenzione, ogni
+2 È qualificato « trasporto internazionale » a sensi della presente Convenzione, ogni
 
 trasporto in cui, secondo le stipulazioni delle parti, il punto di partenza e il punto di
 destinazione, che abbia luogo o no interruzione di trasporto o trasbordo, sono situati
-o sul territorio delle alte Parti contraenti o sul territorio d’una sola alta Parte
-contraente, se uno scalo è previsto su un territorio soggetto alla sovranità, al protettorato, al mandato o alla autorità di un’altra Potenza anche se non contraente. Il
-trasporto senza un tale scalo tra i territori soggetti alla sovranità, al protettorato, al
-mandato o all’autorità della medesima alta Parte contraente non è considerato come
+o sul territorio delle alte Parti contraenti o sul territorio d’una sola alta Parte contraente, se uno scalo è previsto su un territorio soggetto alla sovranità, al protettorato, al mandato o alla autorità di un’altra Potenza anche se non contraente. Il trasporto senza un tale scalo tra i territori soggetti alla sovranità, al protettorato, al mandato o all’autorità della medesima alta Parte contraente non è considerato come
 internazionale a’ sensi della presente Convenzione.
 3 II trasporto da eseguire per aria da diversi vettori successivi è considerato – nei
 
@@ -147,9 +144,9 @@ Art. 4
 stesso, il vettore è tenuto a rilasciare uno scontrino di bagaglio.
 2 Lo scontrino di bagaglio è stabilito in due esemplari, uno per il
 
-viaggiatore e
+viaggiatore e l’al-
 
-l’altro per il vettore.
+tro per il vettore.
 3 Esso deve contenere le seguenti menzioni:
 
 a.
@@ -170,7 +167,7 @@ il numero del biglietto di passaggio;
 
 e.
 
-l’indicazione che la consegna dei bagagli è fatta al portatore dello scontrino ;
+l’indicazione che la consegna dei bagagli è fatta al portatore dello scontrino;
 
 f.
 
@@ -189,8 +186,7 @@ l’indicazione che il trasporto è soggetto al regime della responsabilità sta
 né la validità del contratto di trasporto, il quale sarà nondimeno soggetto alle regole
 della presente Convenzione. Tuttavia, se il vettore accetta i bagagli senza che sia
 stato rilasciato uno scontrino o se lo scontrino non contiene le menzioni indicate
-sotto le lett. d, f, h, il vettore non avrà diritto di prevalersi delle disposizioni di
-questa Convenzione escludenti o limitanti la sua responsabilità.
+sotto le lett. d, f, h, il vettore non avrà diritto di prevalersi delle disposizioni di questa Convenzione escludenti o limitanti la sua responsabilità.
 
 3
 
@@ -212,13 +208,11 @@ Art. 6
 1 La lettera di trasporto aereo sarà stabilita dal mittente in tre esemplari originali e
 
 consegnata colla merce.
-2 Il
+2 Il primo esemplare porta la menzione «per il vettore»; esso vien firmato dal mit-
 
-primo esemplare porta la menzione «per il vettore»; esso vien firmato dal
-mittente. Il secondo esemplare porta la menzione «per il destinatario»; esso vien
-firmato dal mittente e dal vettore e accompagna la merce. Il terzo esemplare vien
-firmato dal vettore e da questi consegnato al mittente dopo accettata la merce.
-
+tente. Il secondo esemplare porta la menzione «per il destinatario»; esso vien firmato
+dal mittente e dal vettore e accompagna la merce. Il terzo esemplare vien firmato dal
+vettore e da questi consegnato al mittente dopo accettata la merce.
 3 La firma del vettore dev’essere apposta dopo l’accettazione della mercé.
 4 La firma del vettore può essere sostituita con un timbro; quella del mittente può
 
@@ -293,7 +287,7 @@ l’importo delle spese;
 m. l’importo del valore dichiarato conformemente all’art. 22 cpv. 2;
 n.
 
-il numero d’esemplari della lettera di trasporto aereo ;
+il numero d’esemplari della lettera di trasporto aereo;
 
 o.
 
@@ -334,7 +328,7 @@ stato apparente della merce.
 
 Art. 12
 1 Il mittente ha il diritto, a condizione di eseguire tutti gli obblighi risultanti dal
-contratto di trasporto, di disporre della merce sia ritirandola all’aerodromo di
+contratto di trasporto, di disporre della merce sia ritirandola all’aerodromo di par-
 
 5
 
@@ -342,7 +336,7 @@ contratto di trasporto, di disporre della merce sia ritirandola all’aerodromo 
 
 Aviazione
 
-partenza o di destinazione, sia facendola fermare nel corso del trasporto in occasione
+tenza o di destinazione, sia facendola fermare nel corso del trasporto in occasione
 d’un atterramento, sia facendola consegnare al luogo di destinazione o nel corso del
 trasporto ad altra persona che non sia il destinatario indicato nella lettera di trasporto
 aereo, sia domandandone la retrocessione all’aerodromo di partenza, purché l’esercizio di questo diritto non rechi pregiudizio né al vettore né agli altri mittenti e
@@ -411,10 +405,10 @@ qualsiasi altra lesione corporale subita da un viaggiatore, quando l’infortuni
 causato il danno sia successo a bordo dell’aeromobile o durante qualsiasi operazione
 di imbarco e di sbarco.
 Art. 18
-1 Il vettore è responsabile del danno verificatosi in caso di distruzione, perdita o
+1 Il vettore è responsabile del danno verificatosi in caso di distruzione, perdita o ava-
 
-avaria dei bagagli registrati o di merci, quando l’avvenimento che ha causato il
-danno sia successo durante il trasporto aereo.
+ria dei bagagli registrati o di merci, quando l’avvenimento che ha causato il danno
+sia successo durante il trasporto aereo.
 2 Il trasporto aereo, a’ sensi del precedente capoverso, comprende il periodo durante
 
 il quale i bagagli o le merci si trovano in custodia del vettore sia in aerodromo, sia a
@@ -432,15 +426,16 @@ viaggiatori, bagagli o merci.
 Art. 20
 1 Il vettore non è responsabile se prova che egli ed i suoi preposti hanno preso tutte
 le misure necessarie per evitare il danno o che era loro impossibile di prenderle.
-2 Nei trasporti di merci e di bagagli il vettore non è responsabile se prova che il
 
-danno proviene da errore di pilotaggio, di condotta dell’aero mobile o di navigazione
 7
 
 0.748.410
 
 Aviazione
 
+2 Nei trasporti di merci e di bagagli il vettore non è responsabile se prova che il
+
+danno proviene da errore di pilotaggio, di condotta dell’aero mobile o di navigazione
 e che, sotto tutti gli altri aspetti, tanto egli quanto i suoi preposti hanno preso tutte le
 misure per evitare il danno.
 Art. 21
@@ -458,21 +453,18 @@ vettore.
 2 Nel trasporto di bagagli registrati e di merci, la responsabilità del vettore è limitata
 
 alla somma di duecentocinquanta franchi per chilogrammo, salva speciale dichiarazione di interesse alla riconsegna fatta dal mittente al momento in cui consegna il
-collo al vettore e mediante pagamento d’una eventuale tassa supplementare. In
-questo caso il vettore sarà tenuto a pagare fino all’importo della somma dichiarata, a
+collo al vettore e mediante pagamento d’una eventuale tassa supplementare. In questo caso il vettore sarà tenuto a pagare fino all’importo della somma dichiarata, a
 meno che non provi che essa è superiore all’interesse reale del mittente alla riconsegna.
 3 Per quanto riguarda gli oggetti custoditi dal viaggiatore medesimo, la responsabi-
 
 lità del vettore è limitata a cinquemila franchi per viaggiatore.
-4 Le somme suindicate sono considerate come rifentesi al franco francese costituito
+4 Le somme suindicate sono considerate come riferentesi al franco francese costitui-
 
-da sessantacinque milligrammi e mezzo d’oro fino al titolo di novecento millesimi.
-Esse potranno essere convertite in ogni moneta nazionale in cifra tonda.
+to da sessantacinque milligrammi e mezzo d’oro fino al titolo di novecento millesimi. Esse potranno essere convertite in ogni moneta nazionale in cifra tonda.
 Art. 23
 Ogni clausola tendente a esonerare il vettore dalla sua responsabilità od a stabilire un
 limite inferiore a quello fissato nella presente Convenzione, è nulla e di nessun
-effetto; la nullità di questa clausola non ha però per conseguenza la nullità del
-contratto, il quale resta soggetto alle disposizioni della presente Convenzione.
+effetto; la nullità di questa clausola non ha però per conseguenza la nullità del contratto, il quale resta soggetto alle disposizioni della presente Convenzione.
 Art. 24
 1 Nei casi previsti agli art. 18 e 19 ogni azione per responsabilità, promossa per qual-
 
@@ -482,7 +474,6 @@ dalla presente Convenzione.
 
 precedente, senza pregiudizio della determinazione delle persone che hanno il diritto
 d’agire e dei loro rispettivi diritti.
-
 8
 
 Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
@@ -500,12 +491,12 @@ Art. 26
 
 costituirà presunzione, salvo prova contraria, che le merci furono consegnate in
 buono stato e conformemente al titolo di trasporto.
-2 In caso d’avaria, il destinatario deve inviare al vettore una protesta immediata,
+2 In caso d’avaria, il destinatario deve inviare al vettore una protesta immediata, sco-
 
-scoperta che abbia l’avaria, e, al più tardi, entro il termine di tre giorni per i bagagli e
-di sette giorni per le merci, a contare dal loro ricevimento. In caso di ritardo, la
-protesta dovrà essere fatta al più tardi entro quattordici giorni a contare dal giorno in
-cui il bagaglio o la mercé saranno stati posti a sua disposizione.
+perta che abbia l’avaria, e, al più tardi, entro il termine di tre giorni per i bagagli e di
+sette giorni per le merci, a contare dal loro ricevimento. In caso di ritardo, la protesta
+dovrà essere fatta al più tardi entro quattordici giorni a contare dal giorno in cui il
+bagaglio o la mercé saranno stati posti a sua disposizione.
 3 Qualsiasi protesta dev’essere fatta con riserva scritta sul titolo di trasporto, o con
 
 altro scritto spedito entro il termine previsto per questa protesta.
@@ -589,9 +580,8 @@ La presente Convenzione non può impedire ad un vettore di rifiutare la conclusi
 d’un contratto di trasporto o di formulare dei regolamenti che non siano contrari alle
 disposizioni della presente Convenzione.
 Art. 34
-La presente Convenzione non è applicabile né ai trasporti aerei internazionali
-eseguiti a titolo di prove iniziali da imprese di navigazione aerea in vista della creazione di linee regolari di navigazione aerea, né ai trasporti effettuati in circostanze
-straordinarie all’infuori di ogni operazione normale del servizio aereo.
+La presente Convenzione non è applicabile né ai trasporti aerei internazionali eseguiti a titolo di prove iniziali da imprese di navigazione aerea in vista della creazione
+di linee regolari di navigazione aerea, né ai trasporti effettuati in circostanze straordinarie all’infuori di ogni operazione normale del servizio aereo.
 Art. 35
 Quando nella Convenzione si parla di giorni, trattasi di giorni correnti e non di
 giorni feriali.
@@ -611,12 +601,11 @@ essa entrerà in vigore fra di loro il novantesimo giorno dopo il deposito della
 ratifica. In seguito essa entrerà in vigore tra le alte Parti contraenti che l’avranno
 ratificata e l’alta Parte contraente che depositerà il suo istrumento di ratifica, il
 novantesimo giorno dopo il deposito.
-3 Spetterà
+3 Spetterà al Governo della Repubblica di Polonia di notificare al Governo di cia-
 
-al Governo della Repubblica di Polonia di notificare al Governo di
-ciascuna alta Parte contraente la data dell’entrata in vigore della presente Convenzione e quella del deposito di ogni ratifica.
+scuna alta Parte contraente la data dell’entrata in vigore della presente Convenzione
+e quella del deposito di ogni ratifica.
 Art. 38
-
 1 Dopo la sua entrata in vigore, la presente Convenzione resterà aperta all’adesione
 
 di tutti gli Stati.
@@ -653,8 +642,7 @@ di parte delle loro colonie, protettorati, territori sotto mandato o di qualsias
 territorio sotto il loro protettorato, esclusi colla loro dichiarazione originale.
 3 Esse potranno pure, conformandosi alle sue disposizioni, denunciare la presente
 
-Convenzione separatamente per tutti o per parte delle loro colonie, protettorati,
-territori sotto mandato, per qualsiasi altro territorio soggetto alla loro sovranità o alla
+Convenzione separatamente per tutti o per parte delle loro colonie, protettorati, territori sotto mandato, per qualsiasi altro territorio soggetto alla loro sovranità o alla
 loro autorità o per qualsiasi altro territorio sotto il loro protettorato.
 Art. 41
 Due anni dopo la messa in vigore della presente Convenzione al più presto, ogni alta
@@ -683,8 +671,8 @@ Fatto a Varsavia il 12 ottobre 1929.
 
 7
 
-Il CF svizzero non intende fare uso di questo diritto (art. 2 del DF del 22 mar. 1934 (RU
-50 497)).
+Il CF svizzero non intende fare uso di questo diritto (art. 2 del DF del 22 mar. 1934
+(RU 50 497)).
 
 13
 
@@ -692,7 +680,7 @@ Il CF svizzero non intende fare uso di questo diritto (art. 2 del DF del 22 mar.
 
 Aviazione
 
-Campo d'applicazione della convenzione l'8 gennaio 2002
+Campo d'applicazione il 12 luglio 20078
 Stati partecipanti
 
 Ratifica
@@ -714,6 +702,7 @@ Bahrein
 Bangladesh
 Barbados
 Belarus
+Belgio
 Benin
 Bolivia
 Bosnia e Erzegovina
@@ -725,6 +714,8 @@ Burkina Faso
 Cambogia
 Camerun
 Canada*
+Capo Verde
+Ceca, Repubblica
 Cile*
 Cina*
 Hong Konga
@@ -736,11 +727,6 @@ Congo (Brazzaville)*
 Congo (Kinshasa)
 Corea (Nord)
 Costa Rica
-Croazia
-Cuba*
-Côte d'Ivoire
-Danimarca
-Ecuador
 
 20 febbraio
 2 giugno
@@ -756,6 +742,7 @@ Ecuador
 13 febbraio
 8 gennaio
 26 settembre
+13 luglio
 9 giugno
 29 dicembre
 3 marzo
@@ -767,7 +754,25 @@ Ecuador
 12 dicembre
 21 agosto
 10 giugno
+7 febbraio
+29 novembre
 2 marzo
+20 luglio
+16 giugno
+13 aprile
+23 aprile
+15 agosto
+11 giugno
+5 gennaio
+27 luglio
+13 luglio
+10 maggio
+
+8
+
+14
+
+Entrata in vigore
 
 1969 A
 1964 A
@@ -783,6 +788,7 @@ Ecuador
 1979 S
 1970 S
 1959 A
+1936
 1962 S
 1998 A
 1995 S
@@ -794,7 +800,19 @@ Ecuador
 1996 A
 1961 S
 1947 A
+2002 A
+1994 S
 1979 A
+1958
+1997
+1987
+1963 S
+1966 A
+1991 A
+1962 S
+1962 S
+1967
+1984 A
 
 21 maggio
 31 agosto
@@ -810,6 +828,7 @@ Ecuador
 26 marzo
 30 novembre
 25 dicembre
+11 ottobre
 1° agosto
 29 marzo
 6 marzo
@@ -821,7 +840,22 @@ Ecuador
 12 marzo
 1° gennaio
 8 settembre
+8 maggio
+1° gennaio
 31 maggio
+18 novembre
+15 maggio
+20 dicembre
+16 agosto
+13 novembre
+9 settembre
+15 agosto
+30 giugno
+11 ottobre
+8 agosto
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1969
 1964
@@ -837,6 +871,7 @@ Ecuador
 1971
 1966
 1959
+1936
 1960
 1999
 1992
@@ -848,53 +883,10 @@ Ecuador
 1997
 1960
 1947
+2002
+1993
 1979
-
-16 giugno
-13 aprile
-23 aprile
-15 agosto
-11 giugno
-5 gennaio
-27 luglio
-13 luglio
-10 maggio
-14 luglio
-21 luglio
-7 febbraio
-3 luglio
-1° dicembre
-
-1997
-1987
-1963 S
-1966 A
-1991 A
-1962 S
-1962 S
-1967
-1984 A
-1993 S
-1964 A
-1962 S
-1937
-1969 A
-
-15 maggio
-20 dicembre
-16 agosto
-13 novembre
-9 settembre
-15 agosto
-30 giugno
-11 ottobre
-8 agosto
-8 ottobre
-19 ottobre
-7 agosto
-1° ottobre
-1° marzo
-
+1958
 1933
 1999
 1960
@@ -904,15 +896,6 @@ Ecuador
 1960
 1967
 1984
-1991
-1964
-1960
-1937
-1970
-
-14
-
-Entrata in vigore
 
 Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
 
@@ -927,8 +910,13 @@ successione (S)
 
 Entrata in vigore
 
+Côte d'Ivoire
+Croazia
+Cuba*
+Danimarca
+Dominicana, Repubblica
+Ecuador
 Egitto
-El Salvador
 Emirati Arabi Uniti
 Estonia
 Etiopia*
@@ -946,7 +934,6 @@ Ghana
 Giappone
 Giordania
 Grecia
-Grenada
 Guatemala
 Guinea
 Guinea equatoriale
@@ -967,46 +954,66 @@ Lesotho
 Lettonia
 Libano
 Liberia
-Libia
-Liechtenstein
-Lituania
-Lussemburgo
 
+7 febbraio
+14 luglio
+21 luglio
+3 luglio
+25 febbraio
+1° dicembre
 6 settembre
-17 settembre
 4 aprile
 16 marzo
 14 agosto
 25 febbraio
 9 novembre
 3 luglio
+15 novembre
 
+1962 S
+1993 S
+1964 A
+1937
+1972 A
+1969 A
 1955 A
-1956
 1986 A
 1998 A
 1950 A
 1972 S
 1950 A
 1937
+1932
 
+7 agosto
+8 ottobre
+19 ottobre
+1° ottobre
+25 maggio
+1° marzo
 5 dicembre
-1° agosto
 3 luglio
 14 giugno
 12 novembre
 10 ottobre
 7 febbraio
 1° ottobre
+13 febbraio
 
+1960
+1991
+1964
+1937
+1972
+1970
 1955
-1963
 1986
 1998
 1950
 1970
 1951
 1937
+1933
 
 15 novembre
 15 febbraio
@@ -1015,7 +1022,6 @@ Lussemburgo
 20 maggio
 17 novembre
 11 gennaio
-15 agosto
 3 febbraio
 11 settembre
 20 dicembre
@@ -1036,10 +1042,6 @@ Lussemburgo
 15 novembre
 10 febbraio
 30 giugno
-16 maggio
-9 maggio
-21 novembre
-7 ottobre
 
 1932
 1969 A
@@ -1048,7 +1050,6 @@ Lussemburgo
 1953
 1969 S
 1938
-1985
 1997 A
 1961 A
 1988 A
@@ -1069,10 +1070,6 @@ Lussemburgo
 1932
 1962 S
 1942 A
-1969 A
-1934 A
-1996
-1949
 
 13 febbraio
 16 maggio
@@ -1081,7 +1078,6 @@ Lussemburgo
 18 agosto
 22 marzo
 11 aprile
-13 novembre
 4 maggio
 10 dicembre
 19 marzo
@@ -1102,10 +1098,6 @@ Lussemburgo
 13 febbraio
 26 novembre
 28 settembre
-14 agosto
-7 agosto
-19 febbraio
-5 gennaio
 
 1933
 1969
@@ -1114,7 +1106,6 @@ Lussemburgo
 1953
 1946
 1938
-1985
 1997
 1961
 1989
@@ -1135,10 +1126,6 @@ Lussemburgo
 1933
 1941
 1942
-1969
-1934
-1997
-1950
 15
 
 0.748.410
@@ -1152,6 +1139,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Libia
+16 maggio
+Liechtenstein
+9 maggio
+Lussemburgo
+7 ottobre
 Macedonia
 1° settembre
 Madagascar
@@ -1176,8 +1169,6 @@ Messico
 14 febbraio
 Moldova
 20 marzo
-Monaco
-9 aprile
 Mongolia
 30 aprile
 Myanmar
@@ -1217,7 +1208,7 @@ Polonia
 15 novembre
 Portogallo
 20 marzo
-Qatar
+Qatar*
 22 dicembre
 Regno Unito
 14 febbraio
@@ -1225,19 +1216,20 @@ Akrotiri e Dhekelia
 3 dicembre
 Bermuda
 3 dicembre
+Gibilterra
+3 dicembre
 Isole Caimane
 3 dicembre
-Isole Falkland e dipendenze
-(Georgia del Sud e Isole
-Sandwich del Sud)
+Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+del Sud)
 3 dicembre
-Isole Turche e Caicos
-3 dicembre
-
 16
 
 Entrata in vigore
 
+1969 A
+1934 A
+1949
 1994 S
 1962 S
 1977 A
@@ -1250,7 +1242,6 @@ Entrata in vigore
 1989 A
 1933
 1997 A
-1979
 1962 A
 1952 S
 1970 S
@@ -1275,7 +1266,11 @@ Entrata in vigore
 1934
 1934
 1934
+1934
 
+14 agosto
+7 agosto
+5 gennaio
 17 settembre
 26 giugno
 25 gennaio
@@ -1288,7 +1283,6 @@ Entrata in vigore
 15 gennaio
 15 maggio
 19 giugno
-8 luglio
 29 luglio
 4 gennaio
 31 gennaio
@@ -1314,7 +1308,11 @@ Entrata in vigore
 3 marzo
 3 marzo
 3 marzo
+3 marzo
 
+1969
+1934
+1950
 1991
 1960
 1978
@@ -1327,7 +1325,6 @@ Entrata in vigore
 1990
 1933
 1997
-1979
 1962
 1948
 1968
@@ -1353,14 +1350,12 @@ Entrata in vigore
 1935
 1935
 1935
-
-1934
-1934
-
-3 marzo
-3 marzo
-
 1935
+
+1934
+
+3 marzo
+
 1935
 
 Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
@@ -1372,90 +1367,92 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Isole Sotto Vento
+3 dicembre
+Isole Turche e Caicos
+3 dicembre
 Montserrat
+3 dicembre
 Sant'Elena (con Ascension)
+3 dicembre
 Terra antartica britannica
-Repubblica Ceca
-Repubblica Dominicana
+3 dicembre
 Romania
-Ruanda
-Russia
-Salomone, Isole
-Samoa
-Seicelle
-Senegal
-Serbia e Montenegro
-Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti*
-Sudafrica
-Sudan
-Svezia
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
-
-3 dicembre
-3 dicembre
-3 dicembre
-29 novembre
-25 febbraio
 8 luglio
+Ruanda
 1° dicembre
+Russia
 20 agosto
+Saint Vincent e Grenadine
+3 dicembre
+Salomone, Isole
 9 settembre
+Samoa
 16 ottobre
+Seicelle
 24 giugno
+Senegal
 19 giugno
+Serbia
 18 luglio
+Sierra Leone
 21 marzo
+Singapore
 4 settembre
+Siria
 13 aprile
+Slovacchia
 24 marzo
+Slovenia
 7 agosto
+Spagna
 31 marzo
+complesso delle colonie spagnole 31 marzo
+Sri Lanka
 24 aprile
+Stati Uniti*
 31 luglio
+Sudafrica
 22 dicembre
+Sudan
 11 febbraio
+Suriname
+30 giugno
+Svezia
 3 luglio
+Svizzera
 9 maggio
-20 luglio
+Tagikistan
 3 febbraio
+Tanzania
 7 aprile
+Togo
 2 luglio
+Tonga
 31 gennaio
+Trinidad e Tobago
 10 maggio
+Tunisia
 15 novembre
+Turchia
 25 marzo
+Turkmenistan
 21 dicembre
+Ucraina
 14 agosto
+Uganda
 24 luglio
+Ungheria
 29 maggio
+Uruguay
 4 luglio
+Uzbekistan
 27 febbraio
+Vanuatu
 26 ottobre
+Venezuela
 15 giugno
+Vietnam
 11 ottobre
 
 0.748.410
@@ -1465,11 +1462,12 @@ Entrata in vigore
 1934
 1934
 1934
-1994 S
-1972 A
+1934
+1934
 1931
 1964 S
 1934
+2001 S
 1981 S
 1963 S
 1980 A
@@ -1481,13 +1479,14 @@ Entrata in vigore
 1995 S
 1998 S
 1930
+1930
 1951 S
 1934 A
 1954
 1975 A
+2003 A
 1937
 1934
-1971
 1994 A
 1965 A
 1980
@@ -1508,11 +1507,12 @@ Entrata in vigore
 3 marzo
 3 marzo
 3 marzo
-1° gennaio
-25 maggio
+3 marzo
+3 marzo
 13 febbraio
 1° luglio
 18 novembre
+27 ottobre
 7 luglio
 1° gennaio
 22 settembre
@@ -1524,13 +1524,14 @@ Entrata in vigore
 1° gennaio
 25 giugno
 13 febbraio
+13 febbraio
 4 febbraio
 29 ottobre
 22 marzo
 12 maggio
+28 settembre
 1° ottobre
 7 agosto
-18 ottobre
 4 maggio
 6 luglio
 30 settembre
@@ -1551,11 +1552,12 @@ Entrata in vigore
 1935
 1935
 1935
-1993
-1972
+1935
+1935
 1933
 1962
 1934
+1979
 1978
 1962
 1980
@@ -1567,13 +1569,14 @@ Entrata in vigore
 1993
 1991
 1933
+1933
 1948
 1934
 1955
 1975
+2003
 1937
 1934
-1971
 1994
 1965
 1980
@@ -1590,7 +1593,6 @@ Entrata in vigore
 1982
 1955
 1983
-
 17
 
 0.748.410
@@ -1612,6 +1614,14 @@ Zimbabwe
 25 marzo
 27 ottobre
 
+*
+
+a
+
+b
+
+18
+
 Entrata in vigore
 
 1982 A
@@ -1626,60 +1636,15 @@ Entrata in vigore
 1964
 1980
 
-*
-a
-
-Riserve e dichiarazioni vedi qui appresso
+Riserve e dichiarazioni.
+Riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare
+sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
+http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm od ottenere presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 Fino al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione
-d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una
+d'estensione territoriale del Regno Unito. Dal 1°lug. 1997, Hong Kong è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 16 giu. 1997, la Conv. è applicabile anche alla RAS di Hong Kong
-dal 1° lug. 1997.
-b In base a una dichiarazione della Repubblica Popolare Cinese dell’8 ott. 1999,
-la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di
-Macao.
-
-Riserve e dichiarazioni
-Canada
-Il Canada dichiara che il capoverso 1 dell’articolo 2 della Convenzione non s’applicherà ai propri trasporti aerei o su qualunque altro territorio posto sotto la sua giurisdizione.
-Cile
-Lo strumento d’adesione del Cile contiene la riserva all’articolo 2 della Convenzione
-prevista dal protocollo addizionale a questo articolo.
-Cina
-La Convenzione s’applica a tutto il territorio cinese, compresa Taiwan.
-Congo (Brazzaville)
-Il Governo della Repubblica popolare del Congo, richiamando il Protocollo addizionale del 1929 (art. 2 della Convenzione) e l’articolo XXVI del Protocollo
-dell’Aja del 19558, ha comunicato che dette disposizioni non si applicheranno ai
-trasporti internazionali aerei effettuati direttamente dallo Stato né ai trasporti di
-persone, merci e bagagli effettuati dalle proprie autorità militari mediante aeromobili, immatricolati nel Congo, la cui capacità è interamente riservata alle autorità o per
-conto di queste.
-Cuba
-I disposti del paragrafo 1 dell’articolo 2 della Convenzione non si applicano ai
-trasporti aerei internazionali effettuati direttamente dalla Repubblica di Cuba.
-
-8
-
-18
-
-RS 0.748.410.1
-
-Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
-
-0.748.410
-
-Etiopia
-La stessa riserva di Cuba.
-Filippine
-L’articolo 2 capoverso 1 della Convenzione non s’applica ai trasporti aerei internazionali effettuati dalle Filippine.
-Stati Uniti d’America
-Il capoverso 1 dell’articolo 2 della Convenzione non s’applica ai trasporti aerei
-internazionali effettuabili dagli Stati Uniti d’America o da qualsiasi altro territorio o
-possedimento posto sotto la loro giurisdizione.
-
-19
-
-0.748.410
-
-20
-
-Aviazione
+dichiarazione cinese del 16 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong
+dal 1°lug. 1997.
+In base a una dichiarazione della Repubblica Popolare Cinese del 8 ott. 1999, la Conv. è
+applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
