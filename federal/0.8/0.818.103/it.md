@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Regolamento sanitario internazionale (2005) del 23 maggio 2005 (con allegati)"
 lang: "it"
-version: "2007-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20070615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20070615-it-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20070715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20070715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Regolamento sanitario internazionale (2005)2
 Adottato alla cinquantottesima Assemblea mondiale della Sanità il 23 maggio 2005
 Entrato in vigore per la Svizzera il 15 giugno 2007
 
-(Stato 15 giugno 2007)
+(Stato 13 novembre 2008)
 
 La cinquantottesima Assemblea mondiale della Sanità,
 avendo esaminato la bozza di revisione del Regolamento sanitario internazionale;
@@ -371,8 +371,7 @@ Parte;
 di più di uno Stato, o un viaggio tra punti di ingresso nel territorio o nei territori di uno stesso Stato se il mezzo di trasporto ha contatti con il territorio di
 qualsiasi altro Stato durante il viaggio, ma solo relativamente a tali contatti,
 (b) nel caso di un viaggiatore, un viaggio che implichi l’ingresso nel territorio
-di uno Stato diverso dal territorio dello Stato in cui il viaggiatore inizia il
-viaggio.
+di uno Stato diverso dal territorio dello Stato in cui il viaggiatore inizia il viaggio.
 2. Se non diversamente specificato o determinato dal contesto, i riferimenti al
 presente Regolamento includono i relativi allegati.
 Art. 2
@@ -2468,8 +2467,6 @@ all’OMS in base all’articolo 6 del Regolamento sanitario internazionale.
 
 Allegato 3
 
-0.818.103
-
 53
 
 Cucina di bordo
@@ -2539,8 +2536,6 @@ ispezione
 
 Commenti relativi alle
 condizioni riscontrate
-
-0.818.103
 
 Le misure di controllo indicate sono state adottate alla data
 sottoindicata.
@@ -2621,10 +2616,6 @@ Reg. sanitario internazionale (2005)
 Commenti relativi alle
 condizioni riscontrate
 
-0.818.103
-
-0.818.103
-
 Lotta contro le malattie
 
 Allegato 4
@@ -2670,7 +2661,6 @@ persona responsabile del mezzo di trasporto, o ai rispettivi rappresentanti.
 
 Reg. sanitario internazionale (2005)
 
-0.818.103
 Allegato 5
 
 Misure specifiche per malattie a trasmissione vettoriale
@@ -2710,8 +2700,6 @@ malattia a trasmissione vettoriale; o
 potrebbero ancora trasmettere la malattia.
 57
 
-0.818.103
-
 Lotta contro le malattie
 
 7. Uno Stato Parte non dovrebbe proibire l’atterraggio di un aeromobile o l’attracco
@@ -2728,7 +2716,6 @@ vettori di suddetta malattia sono presenti nel suo territorio.
 
 Reg. sanitario internazionale (2005)
 
-0.818.103
 Allegato 6
 
 Vaccinazione, profilassi e certificati relativi
@@ -2762,8 +2749,6 @@ modulo illustrato nel presente allegato se:
 
 59
 
-0.818.103
-
 Lotta contro le malattie
 
 (a) contiene sostanzialmente le stesse informazioni mediche richieste da tale
@@ -2771,12 +2756,6 @@ modulo; e
 (b) contiene una dichiarazione in inglese o francese e, se necessario, in un’altra
 lingua in aggiunta all’inglese o al francese, riportante la natura e la data del
 vaccino o della profilassi in conformità al presente paragrafo.
-
-60
-
-0.818.103
-
-Reg. sanitario internazionale (2005)
 
 Modello di certificato internazionale di vaccinazione o di profilassi
 Il presente per certificare che [nome] …………………………………………, data
@@ -2821,9 +2800,11 @@ La validità del presente certificato deve protrarsi fino alla data indicata per
 inglese o in francese. Il certificato può essere completato anche in un’altra lingua
 sullo stesso documento in aggiunta all’inglese o al francese.
 
-61
+60
 
-0.818.103
+Reg. sanitario internazionale (2005)
+
+61
 
 Lotta contro le malattie
 
@@ -2866,8 +2847,6 @@ tale punto di ingresso deve essere in possesso di un certificato valido di vacci
 
 Reg. sanitario internazionale (2005)
 
-0.818.103
-
 (h) Uno Stato Parte nel cui territorio siano presenti vettori della febbre gialla
 può richiedere che un viaggiatore di ritorno da un’area in cui l’Organizzazione abbia determinato un rischio di trasmissione di febbre gialla incapace
 di produrre un certificato di vaccinazione contro la febbre gialla valido sia
@@ -2885,8 +2864,6 @@ essere loro richiesto di comunicare all’autorità competente eventuali stati
 febbrili o altri sintomi e di essere posti sotto osservazione.
 
 63
-
-0.818.103
 
 Lotta contro le malattie
 
@@ -2941,8 +2918,6 @@ Numero dei passeggeri a bordo ………………….............................
 
 Reg. sanitario internazionale (2005)
 
-0.818.103
-
 Quesiti di carattere sanitario
 1) Sono morte persone a bordo durante il viaggio per motivi diversi dal verificarsi
 di un incidente? Sì …………………… No …………………… Se sì, spiegare
@@ -2981,8 +2956,6 @@ come ragione per sospettare l’esistenza di una malattia di natura infettiva:
 (iv) convulsioni ricorrenti.
 
 65
-
-0.818.103
 
 Lotta contro le malattie
 
@@ -3038,8 +3011,6 @@ al paziente
 
 Commenti
 
-0.818.103
-
 Indicare: (1) se la persona è guarita, è ancora ammalata o è morta; e (2) se la persona è ancora a bordo, è stata evacuata (incluso il nome del porto o aeroporto), o è stata sepolta in mare.
 
 Classe e
@@ -3049,46 +3020,50 @@ Allegato al modello di dichiarazione marittima di sanità
 
 Reg. sanitario internazionale (2005)
 
-0.818.103
-
 Lotta contro le malattie
 
-Allegato 9
+Allegato 98
 
 Il presente documento è parte della Dichiarazione generale di
-aeromobile, promulgata dall’Organizzazione internazionale
-dell’aviazione civile∗
-Parte sanitaria della Dichiarazione generale di aeromobile
+aeromobile, promulgata dall’Organizzazione dell’aviazione civile
+internazionale
+Parte sanitaria della Dichiarazione generale di aeromobile9
 Dichiarazione di sanità
-Persone a bordo con malattie diverse dal mal d’aria o da conseguenze di incidenti
-(incluse le persone con sintomi o segni di malattie come eruzione cutanea, febbre,
-brividi, diarrea) nonché i casi di malattia sbarcati durante il viaggio ………………
-…………………………………………………………………....................................
-Qualsiasi altra patologia a bordo che potrebbe causare la diffusione di una malattia ……………………………………………………………………………..………
-Dettagli relativi a ogni disinfestazione o trattamento sanitario (luogo, data, ora,
-metodo) durante il volo. Se durante il volo non è stata eseguita nessuna disinfestazione, fornire i dettagli relativi alla disinfestazione più recente. ……………………
-……………………………………………………………………............................…
-Firma, se richiesta:
+Nominativo e numero di posto o funzione delle persone a bordo che soffrono di
+malattie non imputabili al mal d’aria o a incidenti, o che potrebbero essere affette da
+una malattia trasmissibile (la presenza di febbre [temperatura di 38 °C/100 °F o più
+elevata] associata ad uno o più segni o sintomi – come: evidente stato di malessere,
+tosse persistente, difficoltà respiratorie, diarrea persistente, vomito persistente,
+eruzioni cutanee, ecchimosi o sanguinamenti in assenza di traumi pregressi e stato
+confusionale di recente manifestazione – aumenta le possibilità che la persona sia
+affetta da una malattia trasmissibile), nonché dei casi di malattia sbarcati durante un
+precedente scalo
+…………………………………………………………………………………………
+…………………………………………………………………………………………
+Dettagli relativi ad ogni disinfestazione o trattamento sanitario (luogo, data, ora,
+metodo) effettuati durante il volo. Se durante il volo non è stata eseguita alcuna
+disinfestazione, fornire i dettagli relativi alla disinfestazione più recente
+…………………………………………………………………………………………
+…………………………………………………………………………………………
+Firma, se del caso con orario e data: ………………………………………
 
-Membro dell’equipaggio
+Membro dell’equipaggio responsabile
 
-∗
+8
+9
 
 68
 
-Un gruppo di lavoro informale si è incontrato durante la seconda sessione del gruppo di
-lavoro intergovernativo e ha raccomandato modifiche al presente documento che l’OMS
-trasmetterà all’Organizzazione internazionale dell’aviazione civile affinché vengano prese
-in debita considerazione.
-
-0.818.103
+Nuovo testo giusta l'emendamento del 3 apr. 2008, in vigore dal 15 lug. 2007
+(RU 2009 1013).
+Il documento può essere consultato in versione integrale (solo in lingua francese)
+all’indirizzo dell’Organizzazione dell’aviazione civile internazionale, Direzione della navigazione aerea (ANB), Sezione della medicina aeronautica (MED):
+http://www.icao.int/icao/fr/med/guidelines_f.htm.
 
 Reg. sanitario internazionale (2005)
 
-Campo d’applicazione il 7 marzo 2007
+Campo d'applicazione il 13 novembre 200810
 Stati partecipanti
-
-Entrata in vigore
 
 Afghanistan
 Albania
@@ -3102,17 +3077,17 @@ Armenia
 Australia
 Austria
 Azerbaigian
-Bahama
+Bahamas
 Bahrein
 Bangladesh
 Barbados
+Belarus
 Belgio
 Belize
 Benin
 Bhutan
-Bielorussia
 Bolivia
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Botswana
 Brasile
 Brunei
@@ -3126,14 +3101,16 @@ Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
-Cina
+Cina*
 Cipro
 Colombia
 Comore
 Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
-Costa d’Avorio
+10
+
+Ratifica
+
+Entrata in vigore
 
 15 giugno
 15 giugno
@@ -3176,9 +3153,6 @@ Costa d’Avorio
 15 giugno
 15 giugno
 15 giugno
-15 giugno
-15 giugno
-15 giugno
 
 2007
 2007
@@ -3221,20 +3195,20 @@ Costa d’Avorio
 2007
 2007
 2007
-2007
-2007
-2007
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 69
-
-0.818.103
 
 Lotta contro le malattie
 
 Stati partecipanti
 
-Entrata in vigore
-
+Corea (Nord)
+Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba
 Danimarca
@@ -3264,127 +3238,124 @@ Grecia*
 Grenada
 Guatemala
 Guinea
-Guinea Equatoriale
+Guinea equatoriale
 Guinea-Bissau
 Guyana
 Haiti
 Honduras
 India*
 Indonesia
-Iran
+Iran**
 Iraq
 Irlanda
 Islanda
 Isole Cook
-Isole Marshall
-Israele
-Italia
-Kazakistan
-
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-
 70
 
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
+Ratifica
 
-0.818.103
+Entrata in vigore
+
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+8 agosto
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
 
 Reg. sanitario internazionale (2005)
 
 Stati partecipanti
 
-Entrata in vigore
-
+Isole Marshall
+Israele
+Italia
+Kazakstan
 Kenya
 Kirghizistan
 Kiribati
@@ -3426,11 +3397,10 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
-Pakistan
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
+
+Ratifica
+
+Entrata in vigore
 
 15 giugno
 15 giugno
@@ -3463,8 +3433,7 @@ Paraguay
 15 giugno
 15 giugno
 15 giugno
-15 giugno
-15 giugno
+5 febbraio
 15 giugno
 15 giugno
 15 giugno
@@ -3510,8 +3479,7 @@ Paraguay
 2007
 2007
 2007
-2007
-2007
+2008
 2007
 2007
 2007
@@ -3527,20 +3495,21 @@ Paraguay
 2007
 71
 
-0.818.103
-
 Lotta contro le malattie
 
 Stati partecipanti
 
-Entrata in vigore
-
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
 Perù
 Polonia
-Portogallo
+Portogallo* a
 Qatar
 Regno Unito
-Repubblica Centrafricana
+Rep. Centrafricana
 Romania
 Ruanda
 Russia
@@ -3572,120 +3541,117 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
-Timor Est
+Timor-Leste
 Togo
 Tonga*
+72
+
+Ratifica
+
+Entrata in vigore
+
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+18 luglio
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+
+Reg. sanitario internazionale (2005)
+
+Stati partecipanti
+
 Trinidad e Tobago
 Tunisia
 Turchia*
 Turkmenistan
 Tuvalu
 Ucraina
-
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-
-72
-
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-
-0.818.103
-
-Reg. sanitario internazionale (2005)
-
-Stati partecipanti
-
-Entrata in vigore
-
 Uganda
 Ungheria
 Uruguay
@@ -3697,6 +3663,16 @@ Yemen
 Zambia
 Zimbabwe
 
+Ratifica
+
+Entrata in vigore
+
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
 15 giugno
 15 giugno
 15 giugno
@@ -3708,27 +3684,35 @@ Zimbabwe
 15 giugno
 15 giugno
 
-*
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
 
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazionei ed obiezioni non sono pubblicate nella RU. Il testo, in inglese,
+può essere consultato sul sito Internet dell’Organizzazione Mondiale della Sanità (OMS):
+http://www.who.int/csr/ihr/states_parties/fr/index.html oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
+a
+Dichiarazioni della Presidenza nel nome degli Stati membri dell’Unione europea.
 
 73
 
-0.818.103
+Lotta contro le malattie
 
 74
-
-Lotta contro le malattie
