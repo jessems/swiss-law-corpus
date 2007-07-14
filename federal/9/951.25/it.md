@@ -4,16 +4,18 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Legge federale del 6 ottobre 2006 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese"
 lang: "it"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20070315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20070315-it-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20070715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20070715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-951.25
 Legge federale
 sugli aiuti finanziari alle organizzazioni che
 concedono fideiussioni alle piccole e medie imprese
-del 6 ottobre 2006 (Stato 15 marzo 2007)
+
+951.25
+
+del 6 ottobre 2006 (Stato 15 luglio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 103 della Costituzione federale1;
@@ -78,9 +80,9 @@ Beneficiari
 Possono chiedere gli aiuti finanziari le organizzazioni riconosciute che forniscono
 garanzie sotto forma di fideiussioni solidali alle piccole e medie imprese che contraggono mutui presso banche conformemente alla legge dell’8 novembre 19344
 sulle banche.
-Art. 4
-
 Condizioni del riconoscimento
+
+Art. 4
 
 1 Sono riconosciute le organizzazioni:
 
@@ -238,55 +240,36 @@ iussione delle arti e mestieri è abrogato.
 1. Legge federale del 25 giugno 19768 sulla concessione di fideiussioni
 e di contributi sui costi di interesse nelle regioni montane
 Art. 10 cpv. 4
-4 Le domande che non sono conformi al programma di sviluppo regionale possono
-
-essere trattate secondo la legge federale del 6 ottobre 20069 sugli aiuti finanziari alle
-organizzazioni che concedono fideiussioni alle piccole e medie imprese.
-2. Legge del 25 giugno 198210 sull’assicurazione contro la disoccupazione
+...
+2. Legge del 25 giugno 19829 sull’assicurazione contro la disoccupazione
 Art. 71a cpv. 2
-2 Per questa categoria di assicurati l’assicurazione può assumere il 20 per cento dei
-
-rischi di perdite per fideiussioni prestate in virtù della legge federale del 6 ottobre
-200611 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle
-piccole e medie imprese. In caso di perdita, l’indennità giornaliera versata all’assicurato è diminuita dell’importo pagato dal fondo di compensazione.
+...
+Art. 71b cpv. 2
+...
+Art 71d cpv. 1
+...
 
 7
 8
 9
-10
-11
 
 4
 
 RU 1949 II 1691, 1968 105
-RS 901.2
-RS 951.25
-RS 837.0
-RS 951.25
+RS 901.2. La modifica qui appresso é inserita nella L menzionata.
+RS 837.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 Aiuti finanziari alle organizzazioni che concedono
 fideiussioni alle piccole e medie imprese – LF
 
-951.25
-
-Art. 71b cpv. 2
-2 Gli assicurati che adempiono le condizioni di cui al capoverso 1 lettere a e c e che,
-
-entro un termine di nove mesi di disoccupazione controllata, presentano, a un’organizzazione riconosciuta ai sensi dell’articolo 3 della legge federale del 6 ottobre
-200612 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, un progetto elaborato di attività lucrativa indipendente, economicamente sostenibile e durevole possono pretendere il sostegno previsto dall’articolo 71a capoverso 2.
-Art 71d cpv. 1
-1 Al termine della fase di progettazione, ma al più tardi con la riscossione dell’ultima
-indennità giornaliera, l’assicurato deve informare il servizio competente se intraprende un’attività lucrativa indipendente. L’obbligo di comunicazione incombe
-all’organizzazione riconosciuta ai sensi dell’articolo 3 della legge federale del
-6 ottobre 200613 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni
-alle piccole e medie imprese, se l’assicurato le ha sottoposto un progetto per valutazione.
-
 Art. 14
+
+951.25
 
 Disposizione transitoria
 
 Le fideiussioni concesse prima dell’entrata in vigore della presente legge continuano
-ad essere rette dal decreto federale del 22 giugno 194914 inteso a promuovere le
+ad essere rette dal decreto federale del 22 giugno 194910 inteso a promuovere le
 cooperative di fideiussione delle arti e mestieri.
 Art. 15
 
@@ -295,19 +278,17 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:15
-Art. 1–12: 15 marzo 2007
-Le altre disposizioni verranno messe in vigore ulteriormente
+Data dell’entrata in vigore:
+Art. 1–12: 15 marzo 200711
+Art. 13–15: 15 luglio 200712
 
+10
+11
 12
-13
-14
-15
 
-RS 951.25
-RS 951.25
 RU 1949 II 1691, 1968 105
 DCF del 28 feb. 2007 (RU 2007 697).
+Art. unico cpv. 1 dell’O del 27 giu. 2007 (RU 2007 3363).
 
 5
 
