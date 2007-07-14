@@ -4,8 +4,8 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Loi fédérale du 6 octobre 2006 sur les aides financières aux organisations de cautionnement en faveur des PME"
 lang: "fr"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20070315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20070315-fr-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20070715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20070715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ moyennes entreprises
 
 951.25
 
-du 6 octobre 2006 (Etat le 15 mars 2007)
+du 6 octobre 2006 (Etat le 15 juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 103 de la Constitution1,
@@ -252,81 +252,54 @@ nement des arts et métiers7 est abrogé.
 1. Loi fédérale du 25 juin 1976 encourageant l’octroi de cautionnements
 et de contributions au service de l’intérêt dans les régions de montagne8
 Art. 10, al. 4
-4 Les demandes qui ne sont pas conformes au programme de développement régio-
-
-nal peuvent être traitées selon les dispositions de la loi fédérale du 6 octobre 2006
-sur les aides financières aux organisations de cautionnement en faveur des petites et
-moyennes entreprises9.
-2. Loi du 25 juin 1982 sur l’assurance-chômage10
+...
+2. Loi du 25 juin 1982 sur l’assurance-chômage9
 Art. 71a, al. 2
-2 Elle
-
-peut assumer, pour cette catégorie d’assurés, 20 % des risques de perte
-concernant les cautionnements accordés dans les limites de la loi fédérale du
-6 octobre 2006 sur les aides financières aux organisations de cautionnement en
-faveur des petites et moyennes entreprises11. Le montant versé par le fonds de compensation en cas de perte est imputé sur le droit de l’assuré aux indemnités journalières.
+...
 Art. 71b, al. 2
-2 Les assurés qui, dans un délai de neuf mois à compter de leur inscription au chô-
-
-mage, présentent à une organisation au sens de l’art. 3 de la loi fédérale du 6 octobre
-2006 sur les aides financières aux organisations de cautionnement en faveur des
-
-7
-8
-9
-10
-11
-
-4
-
-RO 1949 II 1761, 1968 100
-RS 901.2
-RS 951.25
-RS 837.0
-RS 951.25
-
-Aides financières aux organisations de cautionnement en faveur des PME - LF
-
-951.25
-
-petites et moyennes entreprises12, reconnue par la Confédération, un projet élaboré
-d’activité indépendante économiquement viable à long terme, et qui remplissent en
-outre les conditions prévues à l’al. 1, let. a et c, peuvent demander l’aide prévue à
-l’art. 71a, al. 2.
+...
 Art 71d, al. 1
-1 A l’issue de la phase d’élaboration du projet, mais au plus tard lorsqu’il perçoit la
-
-dernière indemnité journalière, l’assuré doit indiquer à l’autorité compétente s’il
-entreprend ou non une activité indépendante. S’il a soumis son projet à une organisation au sens de l’art. 3 de la loi fédérale du 6 octobre 2006 sur les aides financières
-aux organisations de cautionnement en faveur des petites et moyennes entreprises13,
-l’obligation d’informer incombe alors à cette dernière.
+...
 Art. 14
 
 Disposition transitoire
 
 Les cautionnements accordés avant l’entrée en vigueur de la présente loi continuent
 à être traités sur la base de l’arrêté fédéral du 22 juin 1949 tendant à encourager les
-coopératives de cautionnement des arts et métiers14.
+coopératives de cautionnement des arts et métiers10.
+
+7
+8
+9
+10
+
+4
+
+RO 1949 II 1761, 1968 100
+RS 901.2. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RO 1949 II 1761, 1968 100
+
+Aides financières aux organisations de cautionnement en faveur des PME - LF
+
 Art. 15
+
+951.25
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur15
-Art. 1 à 12: 15 mars 2007
-Les autres dispositions: à une date ultérieure
+Date de l’entrée en vigueur
+Art. 1 à 12: 15 mars 200711
+Art. 13 à 15: 15 juillet 200712
 
+11
 12
-13
-14
-15
 
-RS 951.25
-RS 951.25
-RO 1949 II 1761, 1968 100
 ACF du 28 fév. 2007 (RO 2007 697)
+Art. unique, al. 1 de l’O du 27 juin 2007 (RO 2007 3363)
 
 5
 
