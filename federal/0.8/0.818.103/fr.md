@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Règlement sanitaire international (2005) du 23 mai 2005 (avec annexes)"
 lang: "fr"
-version: "2007-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20070615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20070615-fr-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20070715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20070715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,9 @@ Règlement sanitaire international (2005)1
 Adopté par la Cinquante-huitième Assemblée mondiale de la Santé le 23 mai 2005
 Entré en vigueur pour la Suisse le 15 juin 2007
 
-(Etat le 15 juin 2007)
+(Etat le 13
+
+novembre 2008)
 
 La Cinquante-huitième Assemblée mondiale de la Santé,
 ayant examiné le projet de Règlement sanitaire international révisé;
@@ -275,9 +277,8 @@ hormis les passagers;
 risque de maladie;
 «examen médical» s’entend de l’examen préliminaire d’une personne pratiqué par
 un agent de santé autorisé ou par une personne intervenant sous la supervision
-directe de l’autorité compétente, afin de déterminer si l’état de santé de cette personne présente un risque potentiel pour la santé publique; il peut comprendre la
-vérification des documents sanitaires et un examen clinique si les circonstances le
-justifient en l’espèce;
+directe de l’autorité compétente, afin de déterminer si l’état de santé de cette personne présente un risque potentiel pour la santé publique; il peut comprendre la vérification des documents sanitaires et un examen clinique si les circonstances le justifient
+en l’espèce;
 «exploitant d’un moyen de transport» s’entend de la personne physique ou morale
 responsable d’un moyen de transport, ou de son représentant;
 «infection» s’entend de la pénétration et du développement ou de la multiplication
@@ -412,9 +413,8 @@ a)
 
 dans le cas d’un moyen de transport, d’un voyage entre des points d’entrée
 situés sur les territoires de plus d’un Etat, ou d’un voyage entre des points
-d’entrée situés sur le ou les territoires d’un même Etat si, pendant son
-voyage, le moyen de transport est en contact avec le territoire de tout autre
-Etat, mais uniquement pour ces contacts;
+d’entrée situés sur le ou les territoires d’un même Etat si, pendant son voyage, le moyen de transport est en contact avec le territoire de tout autre Etat,
+mais uniquement pour ces contacts;
 
 b)
 
@@ -541,7 +541,8 @@ l’AIEA.
 l’OMS les informations de santé publique exactes et suffisamment détaillées dont il
 dispose, si possible y compris la définition des cas, les résultats de laboratoire, la
 source et le type de risque, le nombre des cas et des décès, les facteurs influant sur la
-propagation de la maladie et les mesures sanitaires utilisées; et indique, si nécessaire, les difficultés rencontrées et l’aide dont il a besoin pour faire face à l’éventuelle urgence de santé publique de portée internationale.
+propagation de la maladie et les mesures sanitaires utilisées; et indique, si nécessaire, les difficultés rencontrées et l’aide dont il a besoin pour faire face à l’éventuelle
+urgence de santé publique de portée internationale.
 Art. 7
 
 Communication d’informations en cas d’événements inattendus
@@ -557,8 +558,8 @@ Art. 8
 Consultation
 
 Dans le cas où se produisent sur son territoire des événements n’exigeant pas la
-notification prévue à l’art. 6, en particulier des événements pour lesquels il ne dispose pas de suffisamment d’informations pour utiliser l’instrument de décision, un
-Etat Partie peut néanmoins en tenir l’OMS informée par l’intermédiaire de son point
+notification prévue à l’art. 6, en particulier des événements pour lesquels il ne dispose pas de suffisamment d’informations pour utiliser l’instrument de décision, un Etat
+Partie peut néanmoins en tenir l’OMS informée par l’intermédiaire de son point
 focal national RSI, et consulter l’OMS à propos des mesures sanitaires à prendre.
 Ces communications sont régies par les dispositions des par. 2 à 4 de l’art. 11.
 L’Etat Partie sur le territoire duquel s’est produit l’événement peut demander à
@@ -767,9 +768,8 @@ Comité d’examen. Après la période prévue au par. 1 du présent article, l�
 qui a obtenu un délai supplémentaire rend compte tous les ans à l’OMS des progrès
 accomplis dans la mise en oeuvre complète.
 3. A la demande d’un Etat Partie, l’OMS collabore à l’action en cas de risque pour
-la santé publique et d’autres événements en fournissant des conseils et une assistance techniques et en évaluant l’efficacité des mesures de lutte mises en place, y
-compris, le cas échéant, en mobilisant des équipes internationales d’experts pour
-prêter assistance sur place.
+la santé publique et d’autres événements en fournissant des conseils et une assistance techniques et en évaluant l’efficacité des mesures de lutte mises en place, y compris, le cas échéant, en mobilisant des équipes internationales d’experts pour prêter
+assistance sur place.
 
 14
 
@@ -1699,8 +1699,9 @@ Art. 40
 Droits perçus au titre des mesures sanitaires concernant
 les voyageurs
 
-1. Excepté pour les voyageurs qui sollicitent une autorisation de résidence temporaire ou permanente, et sous réserve du par. 2 du présent article, l’Etat Partie ne
-perçoit pas d’autres droits en vertu du présent Règlement pour les mesures de protection de la santé publique suivantes:
+1. Excepté pour les voyageurs qui sollicitent une autorisation de résidence temporaire ou permanente, et sous réserve du par. 2 du présent article, l’Etat Partie ne perçoit
+pas d’autres droits en vertu du présent Règlement pour les mesures de protection de
+la santé publique suivantes:
 a)
 
 tout examen médical prévu par le présent Règlement, ou tout examen complémentaire, qui peut être exigé par l’Etat Partie pour s’assurer de l’état de
@@ -2158,7 +2159,8 @@ c)
 
 le Directeur général peut demander à tout Etat Partie, toute organisation intergouvernementale ou toute organisation non gouvernementale en relations
 officielles avec l’OMS de mettre à la disposition du Comité d’examen les
-informations dont ils disposent concernant l’objet des recommandations permanentes proposées, tel qu’indiqué par le Comité d’examen;
+informations dont ils disposent concernant l’objet des recommandations
+permanentes proposées, tel qu’indiqué par le Comité d’examen;
 
 d)
 
@@ -2169,7 +2171,8 @@ Comité d’examen. Ces experts n’ont pas le droit de vote;
 e)
 
 les rapports contenant les avis et conseils du Comité d’examen sur les
-recommandations permanentes sont transmis au Directeur général pour examen et décision. Le Directeur général communique les avis et conseils du
+recommandations permanentes sont transmis au Directeur général pour
+examen et décision. Le Directeur général communique les avis et conseils du
 Comité d’examen à l’Assemblée de la Santé;
 
 f)
@@ -2947,12 +2950,7 @@ Y a-t-il un facteur quelconque qui fasse craindre la possibilité d’un mouveme
 
 EXEMPLES DE CIRCONSTANCES FAVORABLES À UNE PROPAGATION
 INTERNATIONALE:
-9
-
-9
-9
-
-Quand il y a des signes de propagation locale, un cas indicateur (ou d’autres
+9 Quand il y a des signes de propagation locale, un cas indicateur (ou d’autres
 cas qui lui sont associés) observé[s] le mois précédent:
 – sujet ayant effectué un voyage international au cours de cette période
 (ou pendant une durée équivalant à la période d’incubation si l’agent
@@ -2961,12 +2959,11 @@ pathogène est connu); ou
 manifestation sportive, conférence, etc.); ou
 – sujet ayant eu un contact rapproché avec un voyageur international ou une
 population très mobile.
-Evénement causé par une contamination de l’environnement qui risque de se
+9 Evénement causé par une contamination de l’environnement qui risque de se
 propager au-delà des frontières internationales.
-Evénement survenant dans une zone de trafic international intense ayant une
+9 Evénement survenant dans une zone de trafic international intense ayant une
 capacité limitée de contrôle sanitaire, de détection dans l’environnement ou
 de décontamination.
-
 Y A-T-IL UN RISQUE IMPORTANT DE PROPAGATION INTERNATIONALE?
 Répondre «oui» si l’on a répondu «oui» aux questions 6 ou 7 ci-dessus.
 
@@ -3005,17 +3002,11 @@ Les Etats Parties ayant répondu « oui » à la question de savoir si l’évé
 
 52
 
-Règlement sanitaire international (2005)
-
-0.818.103
-
-53
-
 Annexe 3
 
 0.818.103
 
-54
+53
 
 Cambuse
 Entrepôts de stockage
@@ -3065,9 +3056,9 @@ Nom et adresse du bureau d’inspection ………….......………………
 
 Modèle de certificat d’exemption de contrôle sanitaire de navire/certificat de contrôle sanitaire de navire
 
-Lutte contre les maladies
+Règlement sanitaire international (2005)
 
-55
+54
 
 2
 
@@ -3118,7 +3109,7 @@ Pour les secteurs non concernés, indiquer «sans objet»
 Secteurs, (systèmes et services)
 inspectés
 
-Règlement sanitaire international (2005)
+Lutte contre les maladies
 
 Signes constatés
 
@@ -3127,7 +3118,7 @@ des échantillons
 
 Documents examinés
 
-56
+55
 
 Lorsque des secteurs figurant sur cette liste ne sont pas concernés, indiquez «sans objet».
 
@@ -3164,16 +3155,17 @@ Date de réinspection
 
 Pièce jointe au modèle de certificat d’exemption de contrôle sanitaire de navire/certificat de contrôle sanitaire de navire
 
-Lutte contre les maladies
+Règlement sanitaire international (2005)
 
 Remarques concernant
 les conditions observées
 
 0.818.103
 
-Règlement sanitaire international (2005)
-
 0.818.103
+
+Lutte contre les maladies
+
 Annexe 4
 
 Prescriptions techniques applicables aux moyens de transport et
@@ -3214,12 +3206,11 @@ notées sur le certificat de contrôle sanitaire de navire. Pour d’autres carg
 conteneurs ou moyens de transport, les Etats Parties remettent ces informations par
 écrit aux expéditeurs, destinataires, transporteurs et à la personne chargée du transport ou à leur agent.
 
-57
+56
+
+Règlement sanitaire international (2005)
 
 0.818.103
-
-Lutte contre les maladies
-
 Annexe 5
 
 Mesures particulières concernant les maladies à transmission
@@ -3261,20 +3252,19 @@ davantage si les vecteurs présents ont un plus grand rayon d’action.
 5. Si une inspection complémentaire est requise pour déterminer le succès des
 mesures de lutte antivectorielle appliquées, les autorités compétentes de la prochaine
 escale portuaire ou aéroportuaire connue habilitées à procéder à une telle inspection
-doivent en être informées à l’avance par l’autorité compétente qui en fait la demande. Dans le cas d’un navire, cette inspection doit être consignée sur le certificat
-de contrôle sanitaire de navire.
+doivent en être informées à l’avance par l’autorité compétente qui en fait la demande. Dans le cas d’un navire, cette inspection doit être consignée sur le certificat de
+contrôle sanitaire de navire.
 6. Un moyen de transport est considéré comme suspect et doit être inspecté pour y
 déceler la présence de vecteurs ou réservoirs:
-
-58
-
-Règlement sanitaire international (2005)
-
-0.818.103
 
 a)
 
 s’il y a à bord un cas possible de maladie à transmission vectorielle;
+57
+
+0.818.103
+
+Lutte contre les maladies
 
 b)
 
@@ -3295,12 +3285,11 @@ tenus d’atterrir à des aéroports ou détournés vers d’autres ports spéci
 transport en provenance d’une zone où sévit une maladie à transmission vectorielle
 si les vecteurs de cette maladie sont présents sur son territoire.
 
-59
+58
+
+Règlement sanitaire international (2005)
 
 0.818.103
-
-Lutte contre les maladies
-
 Annexe 6
 
 Vaccination, prophylaxie et certificats y afférents
@@ -3336,27 +3325,25 @@ forces sera accepté en lieu et place d’un certificat international conforme a
 figurant dans la présente annexe:
 a)
 
-60
-
 s’il contient des informations médicales essentiellement identiques à celles
 requises dans le modèle; et
-
-Règlement sanitaire international (2005)
-
-b)
+59
 
 0.818.103
+b)
+
+60
+
+Lutte contre les maladies
 
 s’il indique en anglais ou en français, et le cas échéant dans une autre langue
 en plus de l’anglais ou du français, la nature et la date de la vaccination ou
 de l’administration de la prophylaxie, et s’il est délivré conformément au
 présent paragraphe.
 
-61
-
 0.818.103
 
-Lutte contre les maladies
+Règlement sanitaire international (2005)
 
 Modèle de certificat international de vaccination ou de certificat attestant
 l’administration d’une prophylaxie
@@ -3402,11 +3389,12 @@ Ce certificat est valable jusqu’à la date indiquée pour le vaccin ou l’age
 certificat peut aussi être établi dans une autre langue, en plus de l’anglais ou du
 français.
 
-62
-
-Règlement sanitaire international (2005)
+61
 
 0.818.103
+
+Lutte contre les maladies
+
 Annexe 7
 
 Prescriptions concernant la vaccination ou la prophylaxie contre
@@ -3417,6 +3405,9 @@ l’administration d’une prophylaxie, l’entrée des voyageurs dans un Etat P
 présent Règlement:
 Fièvre jaune.
 2. Considérations et prescriptions concernant la vaccination contre la fièvre jaune:
+
+62
+
 a)
 
 Aux fins de la présente annexe,
@@ -3442,9 +3433,9 @@ valable peut être autorisé à partir, mais les dispositions du par. 2.h) de la
 
 d)
 
-Un voyageur muni d’un certificat valable de vaccination contre la fièvre
-jaune ne doit pas être considéré comme suspect, même s’il provient d’une
-zone dans laquelle l’Organisation a établi qu’il existe un risque de transmission de la fièvre jaune.
+Un voyageur muni d’un certificat valable de vaccination contre la fièvre jaune ne doit pas être considéré comme suspect, même s’il provient d’une zone
+dans laquelle l’Organisation a établi qu’il existe un risque de transmission de
+la fièvre jaune.
 
 e)
 
@@ -3460,22 +3451,19 @@ matériels utilisés.
 g)
 
 Toute personne employée à un point d’entrée dans une zone dans laquelle
-l’Organisation a établi qu’il existe un risque de transmission de la fièvre
-jaune, ainsi que tout membre de l’équipage d’un moyen de transport qui utilise ce point d’entrée, doivent être munis d’un certificat valable de vaccination contre la fièvre jaune.
-63
+l’Organisation a établi qu’il existe un risque de transmission de la fièvre jaune, ainsi que tout membre de l’équipage d’un moyen de transport qui utilise
+ce point d’entrée, doivent être munis d’un certificat valable de vaccination
+contre la fièvre jaune.
+
+Règlement sanitaire international (2005)
 
 0.818.103
-
-64
-
-Lutte contre les maladies
 
 h)
 
 Un Etat Partie sur le territoire duquel des vecteurs de la fièvre jaune sont
 présents peut exiger qu’un voyageur en provenance d’une zone dans laquelle
-l’Organisation a établi qu’il existe un risque de transmission de la fièvre
-jaune soit, s’il n’est pas en mesure de présenter un certificat valable de vaccination antiamarile, mis en quarantaine pendant un maximum de six jours à
+l’Organisation a établi qu’il existe un risque de transmission de la fièvre jaune soit, s’il n’est pas en mesure de présenter un certificat valable de vaccination antiamarile, mis en quarantaine pendant un maximum de six jours à
 compter de la date de la dernière exposition possible à l’infection, à moins
 que son certificat de vaccination ne soit devenu valable entre-temps.
 
@@ -3488,9 +3476,11 @@ jaune. Les voyageurs qui n’ont pas été mis en quarantaine peuvent être tenu
 de signaler tout symptôme fébrile ou tout autre symptôme pertinent à
 l’autorité compétente et placés sous surveillance.
 
+63
+
 0.818.103
 
-Règlement sanitaire international (2005)
+Lutte contre les maladies
 
 Annexe 8
 
@@ -3539,11 +3529,11 @@ embarqué
 
 Effectif de l’équipage ……………….. Nombre de passagers à bord ………………
 
-65
+64
+
+Règlement sanitaire international (2005)
 
 0.818.103
-
-Lutte contre les maladies
 
 Questions de santé
 1) Y a-t-il eu un décès à bord au cours du voyage, autrement que par accident?
@@ -3571,9 +3561,6 @@ oui, où sont-ils montés à bord (à votre connaissance)?
 non …………………
 Note: En l’absence d’un médecin, le capitaine doit considérer les symptômes suivants comme des signes faisant présumer l’existence d’une maladie de caractère
 infectieux:
-
-66
-
 a)
 
 fièvre, persistant plusieurs jours, accompagnée de:
@@ -3592,10 +3579,11 @@ i) un érythème ou une éruption cutanée aigus;
 ii) de forts vomissements (non provoqués par le mal de mer);
 iii) une diarrhée sévère; ou
 iv) des convulsions récurrentes.
-
-Règlement sanitaire international (2005)
+65
 
 0.818.103
+
+Lutte contre les maladies
 
 Je déclare que les renseignements et réponses figurant dans la présente déclaration
 de santé (y compris le tableau) sont, à ma connaissance, exacts et conformes à la
@@ -3609,9 +3597,9 @@ Capitaine
 Contresigné: …………….….........………….....
 Médecin de bord (s’il y a lieu)
 
-67
+66
 
-68
+67
 
 *
 
@@ -3658,48 +3646,53 @@ fonctions
 
 Pièce jointe au modèle de déclaration maritime de santé
 
+Règlement sanitaire international (2005)
+
+0.818.103
+
 Lutte contre les maladies
+
+Annexe 97
+
+Ce document8 fait partie de la déclaration générale d’aéronef
+promulguée par l’Organisation de l’Aviation civile internationale
+Partie relative aux questions sanitaires de la Déclaration générale
+d’aéronef9
+Déclaration de santé
+Nom et numéro de siège ou fonction des personnes à bord atteintes de maladies
+autres que le mal de l’air ou des accidents, qui peuvent souffrir d’une maladie
+transmissible (la présence de fièvre [température égale ou supérieure à 38 °C
+(100 °F)] accompagnée d’un ou de plusieurs des signes et symptômes suivants:
+malaise évident; toux persistante; respiration pénible; diarrhée continue; vomissement continu; éruptions cutanées; ecchymose ou saignement sans antécédent traumatique; ou confusion mentale apparue nouvellement, accroît la possibilité que la
+personne souffre de maladie transmissible), ainsi que des cas de maladie débarqués
+au cours d’un arrêt précédent
+…………………………………………………………………………………………
+…………………………………………………………………………………………
+Renseignements détaillés sur chaque désinsectisation ou autre opération sanitaire
+(lieu, date, heure, méthode) effectuée au cours du vol. S’il n’y a pas eu de désinsectisation en cours de vol, donner des précisions sur la désinsectisation la plus
+récente ………………………………………………………………………………...
+…………………………………………………………………………………………
+Signature, s’il y a lieu, avec date et heure …………………………
+
+Membre d’équipage intéressé
+
+7
+8
+9
+
+68
+
+Nouvelle teneur selon l'amendement du 3 avril 2008, en vigueur depuis le 15 juillet 2007
+(RO 2009 1013).
+http://www.who.int/gb/ebwha/pdf_files/A61/A61_7-fr.pdf
+On pourra trouver le document complet sur le site Web de l’Organisation de l’Aviation
+civile internationale, Direction de la navigation aérienne (ANB), Section de médecine aéronautique (MED): http://www.icao.int/icao/fr/med/guidelines-f.htm.
 
 0.818.103
 
 Règlement sanitaire international (2005)
 
-Annexe 9
-
-Ce document fait partie de la déclaration générale d’aéronef
-promulguée par l’Organisation internationale de l’Aviation
-civile∗
-Partie relative aux questions sanitaires de la déclaration générale
-d’aéronef
-Déclaration de santé
-Cas de maladie, à l’exclusion du mal de l’air ou des accidents (y compris les personnes présentant des symptômes ou signes tels qu’éruption, fièvre, frissons, diarrhée),
-constatés à bord ou débarqués au cours du voyage …....……………………………
-……..……………………………………………………………………..…………
-Présence à bord d’autres affections susceptibles d’être à l’origine de la propagation
-d’une maladie …....……………………………………………………………………
-..…………………..………….....................................................................................
-Détails se rapportant à chaque désinsectisation ou autre mesure d’hygiène (lieu, date,
-heure, méthode) pratiquée en cours de vol. S’il n’y a pas eu de désinsectisation en
-cours de vol, donner des précisions sur la désinsectisation la plus récente .................
-.....................................................................................................................................
-Signature (si nécessaire): ...........................................
-
-Membre de l’équipage concerné
-
-∗
-
-Un groupe de travail informel s’est réuni pendant la deuxième session du groupe de
-travail intergouvernemental et a recommandé des changements à apporter au présent
-document que l’OMS communiquera à l’Organisation de l’Aviation civile internationale
-pour suite à donner.
-
-69
-
-0.818.103
-
-Lutte contre les maladies
-
-Champ d’application le 7 mars 2007
+Champ d’application le 13 novembre 200810
 Etats parties
 
 Entrée en vigueur
@@ -3740,14 +3733,11 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine
+Chine*
 Chypre
 Colombie
 Comores
 Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
-Costa Rica
 
 15 juin
 15 juin
@@ -3785,6 +3775,154 @@ Costa Rica
 15 juin
 15 juin
 15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+
+10
+
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+69
+
+0.818.103
+
+Lutte contre les maladies
+
+Etats parties
+
+Entrée en vigueur
+
+Corée (Nord)
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba
+Danemark
+Djibouti
+Dominique
+Egypte
+El Salvador
+Emirats arabes unis
+Equateur
+Erythrée
+Espagne
+Estonie
+Etats-Unis*
+Ethiopie
+Fidji
+Finlande
+France
+Gabon
+Gambie
+Géorgie
+Ghana
+Grèce*
+Grenade
+Guatemala
+Guinée
+Guinée équatoriale
+Guinée-Bissau
+Guyana
+Haïti
+Honduras
+Hongrie
+Iles Cook
+Iles Marshall
+Inde*
+Indonésie
+Iran**
+Iraq
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
+
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+18 juillet
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+8 août
 15 juin
 15 juin
 15 juin
@@ -3840,6 +3978,8 @@ Costa Rica
 2007
 2007
 2007
+2007
+2007
 
 0.818.103
 
@@ -3849,156 +3989,9 @@ Etats parties
 
 Entrée en vigueur
 
-Côte d’Ivoire
-Croatie
-Cuba
-Danemark
-Djibouti
-Dominique
-Egypte
-El Salvador
-Emirats arabes unis
-Equateur
-Erythrée
-Espagne
-Estonie
-Etats-Unis*
-Ethiopie
-Fidji
-Finlande
-France
-Gabon
-Gambie
-Géorgie
-Ghana
-Grèce*
-Grenade
-Guatemala
-Guinée
-Guinée équatoriale
-Guinée-Bissau
-Guyana
-Haïti
-Honduras
-Hongrie
-Iles Cook
-Iles Marshall
-Inde*
-Indonésie
-Iran
-Iraq
-Irlande
-Islande
-Israël
-Italie
-Jamaïque
 Japon
 Jordanie
 Kazakhstan
-
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-71
-
-0.818.103
-
-Lutte contre les maladies
-
-Etats parties
-
-Entrée en vigueur
-
 Kenya
 Kirghizistan
 Kiribati
@@ -4042,9 +4035,156 @@ Oman
 Ouganda
 Ouzbékistan
 Pakistan
+
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+5 février
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+15 juin
+
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2008
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+71
+
+0.818.103
+
+Lutte contre les maladies
+
+Etats parties
+
+Entrée en vigueur
+
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal* a
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Timor-Leste
+Togo
+Tonga*
 
 15 juin
 15 juin
@@ -4150,156 +4290,9 @@ Etats parties
 
 Entrée en vigueur
 
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Timor-Leste
-Togo
-Tonga*
 Trinité-et-Tobago
 Tunisie
 Turkménistan
-
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-15 juin
-
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-73
-
-0.818.103
-
-Lutte contre les maladies
-
-Etats parties
-
-Entrée en vigueur
-
 Turquie*
 Tuvalu
 Ukraine
@@ -4321,23 +4314,41 @@ Zimbabwe
 15 juin
 15 juin
 15 juin
+15 juin
+15 juin
+15 juin
 
 *
+**
+
+a
+
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
+pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de la santé
+(OMS): http://www.who.int/csr/ihr/states parties/fr/index.html ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Déclarations de la Présidence au nom des Etats parties à l’Union européenne.
+
+73
+
+0.818.103
 
 74
 
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-
-Réserves et déclarations:
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais ou en
-français pourront être obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne.
+Lutte contre les maladies

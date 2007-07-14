@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Internationale Gesundheitsvorschriften (2005) vom 23. Mai 2005 (mit Anlagen)"
 lang: "de"
-version: "2007-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20070615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20070615-de-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20070715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20070715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Internationale Gesundheitsvorschriften (2005)2
 Angenommen an der 58. Weltgesundheitsversammlung am 23. Mai 2005
 Für die Schweiz in Kraft getreten am 15. Juni 2007
 
-(Stand am 15. Juni 2007)
+(Stand am 13. November 2008)
 
 Die achtundfünfzigste Weltgesundheitsversammlung,
 nach Prüfung des Entwurfs der revidierten Internationalen Gesundheitsvorschriften;
@@ -95,8 +95,7 @@ Bereich der öffentlichen Gesundheit zu unterstützen,
 
 bis zum Inkrafttreten der Internationalen Gesundheitsvorschriften (2005) alle
 geeigneten Massnahmen zu treffen, einschliesslich der Schaffung der erforderlichen Kapazitäten im Bereich der öffentlichen Gesundheit und der nötigen rechtlichen und administrativen Bestimmungen, um das Ziel und letztlich die Umsetzung der Vorschriften zu fördern, und insbesondere den
-Prozess für die Anwendung des Entscheidungsschemas, das in Anlage 2
-beschrieben ist, einzuleiten;
+Prozess für die Anwendung des Entscheidungsschemas, das in Anlage 2 beschrieben ist, einzuleiten;
 
 6. ersucht den Generaldirektor:
 
@@ -114,21 +113,14 @@ die Annahme der Internationalen Gesundheitsvorschriften (2005) nach Artikel 65 A
 
 die anderen zuständigen zwischenstaatlichen Organisationen oder internationalen Organe über die Annahme der Internationalen Gesundheitsvorschriften
 (2005) zu informieren, bei der Anpassung ihrer Normen gegebenenfalls mit
-ihnen zusammenzuarbeiten und mit ihnen die Tätigkeiten der WHO im
-Zusammenhang mit den Internationalen Gesundheitsvorschriften (2005) zu
-koordinieren, um die Durchführung von geeigneten Massnahmen zum
-Schutz der öffentlichen Gesundheit und zur Verstärkung der globalen
-Gesundheitsschutzmassnahmen angesichts einer internationalen Ausbreitung
-von Krankheiten sicherzustellen,
+ihnen zusammenzuarbeiten und mit ihnen die Tätigkeiten der WHO im Zusammenhang mit den Internationalen Gesundheitsvorschriften (2005) zu koordinieren, um die Durchführung von geeigneten Massnahmen zum Schutz
+der öffentlichen Gesundheit und zur Verstärkung der globalen Gesundheitsschutzmassnahmen angesichts einer internationalen Ausbreitung von Krankheiten sicherzustellen,
 
 3)
 
-der Internationalen Zivilluftfahrt-Organisation (ICAO) die empfohlenen
-Änderungen des Abschnitts über Gesundheit der Allgemeinen Erklärung für
-Luftfahrzeuge zu übermitteln, die Weltgesundheitsversammlung nach
-Abschluss der Revision der Allgemeinen Erklärung für Luftfahrzeuge durch
-die ICAO zu informieren und Anlage 9 der Internationalen Gesundheitsvorschriften (2005) durch den von der ICAO revidierten Abschnitt über
-Gesundheit der Allgemeinen Erklärung für Luftfahrzeuge zu ersetzen,
+der Internationalen Zivilluftfahrt-Organisation (ICAO) die empfohlenen Änderungen des Abschnitts über Gesundheit der Allgemeinen Erklärung für
+Luftfahrzeuge zu übermitteln, die Weltgesundheitsversammlung nach Abschluss der Revision der Allgemeinen Erklärung für Luftfahrzeuge durch die
+ICAO zu informieren und Anlage 9 der Internationalen Gesundheitsvorschriften (2005) durch den von der ICAO revidierten Abschnitt über Gesundheit der Allgemeinen Erklärung für Luftfahrzeuge zu ersetzen,
 
 4)
 
@@ -139,16 +131,14 @@ unterstützen,
 5)
 
 mit den Vertragsstaaten der Internationalen Gesundheitsvorschriften (2005)
-bei Bedarf zusammenzuarbeiten, vor allem durch Bereitstellung oder
-Erleichterung der technischen Zusammenarbeit und der logistischen Unterstützung,
+bei Bedarf zusammenzuarbeiten, vor allem durch Bereitstellung oder Erleichterung der technischen Zusammenarbeit und der logistischen Unterstützung,
 
 6)
 
 mit den Vertragsstaaten im Rahmen des Möglichen bei der Erschliessung
 von finanziellen Mitteln zusammenzuarbeiten, um die Entwicklungsländer
-bei der Schaffung, der Stärkung und der Aufrechterhaltung der nach den
-Internationalen Gesundheitsvorschriften (2005) erforderlichen Kapazitäten
-zu unterstützen,
+bei der Schaffung, der Stärkung und der Aufrechterhaltung der nach den Internationalen Gesundheitsvorschriften (2005) erforderlichen Kapazitäten zu
+unterstützen,
 
 7)
 
@@ -162,10 +152,9 @@ nach Artikel 50 der Vorschriften einzurichten,
 
 9)
 
-sofort Massnahmen zu ergreifen für die Erarbeitung von Leitlinien zur
-Umsetzung und Bewertung des in den Internationalen Gesundheitsvorschriften (2005) vorgesehenen Entscheidungsschemas, welche der Weltgesundheitsversammlung nach Artikel 54 Absatz 3 der Vorschriften zur Prüfung
-vorgelegt werden, einschliesslich der Entwicklung eines Verfahrens, um die
-Wirksamkeit des Schemas zu überprüfen,
+sofort Massnahmen zu ergreifen für die Erarbeitung von Leitlinien zur Umsetzung und Bewertung des in den Internationalen Gesundheitsvorschriften
+(2005) vorgesehenen Entscheidungsschemas, welche der Weltgesundheitsversammlung nach Artikel 54 Absatz 3 der Vorschriften zur Prüfung vorgelegt werden, einschliesslich der Entwicklung eines Verfahrens,
+um die Wirksamkeit des Schemas zu überprüfen,
 3
 
 0.818.103
@@ -283,8 +272,8 @@ Krankheitsbekämpfung
 Nagetieren, die Überträger menschlicher Krankheiten sein können, getroffen werden;
 «Entseuchung» bedeutet ein Verfahren, bei dem Gesundheitsmassnahmen getroffen
 werden, um auf menschlichen oder tierischen Körpern, in oder auf einem für den
-Verzehr bestimmten Produkt oder auf anderen unbelebten Gegenständen einschliesslich Beförderungsmitteln befindliche Krankheitserreger oder Giftstoffe, die eine
-Gefahr für die öffentliche Gesundheit darstellen können, zu vernichten;
+Verzehr bestimmten Produkt oder auf anderen unbelebten Gegenständen einschliesslich Beförderungsmitteln befindliche Krankheitserreger oder Giftstoffe, die
+eine Gefahr für die öffentliche Gesundheit darstellen können, zu vernichten;
 «Ereignis» bedeutet das Auftreten einer Krankheit oder ein Ereignis, das die Möglichkeit einer Krankheit schafft;
 «erkrankte Person» bedeutet eine Person, die an einer körperlichen Störung, die eine
 Gefahr für die öffentliche Gesundheit darstellen kann, leidet oder von ihr betroffen
@@ -336,8 +325,7 @@ eine Gefahr für die öffentliche Gesundheit darstellen können;
 a)
 
 bei einem Beförderungsmittel eine Reise zwischen Grenzübergangsstellen in
-den Hoheitsgebieten mehrerer Staaten oder eine Reise zwischen Grenzübergangsstellen im Hoheitsgebiet oder in den Hoheitsgebieten desselben Staates, wenn das Beförderungsmittel auf seiner Reise mit dem Hoheitsgebiet
-eines anderen Staates in Berührung kommt, jedoch nur hinsichtlich dieser
+den Hoheitsgebieten mehrerer Staaten oder eine Reise zwischen Grenzübergangsstellen im Hoheitsgebiet oder in den Hoheitsgebieten desselben Staates, wenn das Beförderungsmittel auf seiner Reise mit dem Hoheitsgebiet eines anderen Staates in Berührung kommt, jedoch nur hinsichtlich dieser
 Berührung,
 
 b)
@@ -375,7 +363,7 @@ Deutschland (D): Herd; Österreich (A): Herd
 Krankheitsbekämpfung
 
 «nationale IGV-Anlaufstelle» bedeutet die von jedem Vertragsstaat bezeichnete
-nationale zentrale Stelle, die jederzeit für die Verständigung mit den IGVKontaktstellen der WHO nach diesen Vorschriften erreichbar ist;
+nationale zentrale Stelle, die jederzeit für die Verständigung mit den IGV-Kontaktstellen der WHO nach diesen Vorschriften erreichbar ist;
 «Organisation» oder «WHO» bedeutet die Weltgesundheitsorganisation;
 «personenbezogene Daten» bedeutet Informationen, die sich auf eine identifizierte
 oder identifizierbare natürliche Person beziehen;
@@ -413,9 +401,7 @@ Internationale Gesundheitsvorschriften (2005)
 0.818.103
 
 «Verseuchung» bedeutet das Vorkommen eines Krankheitserregers oder Giftstoffs
-auf menschlichen oder tierischen Körpern, in oder auf einem für den Verzehr
-bestimmten Produkt oder auf anderen unbelebten Gegenständen, einschliesslich
-Beförderungsmitteln, das eine Gefahr für die öffentliche Gesundheit darstellen kann;
+auf menschlichen oder tierischen Körpern, in oder auf einem für den Verzehr bestimmten Produkt oder auf anderen unbelebten Gegenständen, einschliesslich Beförderungsmitteln, das eine Gefahr für die öffentliche Gesundheit darstellen kann;
 «vorübergehender Aufenthalt» hat die Bedeutung, wie sie im innerstaatlichen Recht
 des betreffenden Vertragsstaats festgelegt ist;
 «wissenschaftliche Erkenntnisse» bedeutet Informationen, die ein auf anerkannten
@@ -488,9 +474,8 @@ nationalen IGV-Anlaufstellen jederzeit erreichbar sind. Die IGV-Kontaktstellen d
 WHO übermitteln dringende Mitteilungen über die Durchführung dieser Vorschriften, insbesondere aufgrund der Artikel 6–12, an die nationalen IGV-Anlaufstellen
 der betreffenden Vertragsstaaten. Die IGV-Kontaktstellen der WHO können von der
 WHO am Sitz oder auf der regionalen Ebene der Organisation bestimmt werden.
-(4) Die Vertragsstaaten nennen der WHO die Kontaktdaten ihrer nationalen IGVAnlaufstelle; die WHO nennt den Vertragsstaaten die Kontaktdaten der IGVKontaktstellen der WHO. Diese Angaben werden ständig auf dem neuesten Stand
-gehalten und jährlich bestätigt. Die WHO stellt allen Vertragsstaaten die Kontaktdaten der nationalen IGV-Anlaufstellen, die sie nach diesem Artikel erhält, zur
-Verfügung.
+(4) Die Vertragsstaaten nennen der WHO die Kontaktdaten ihrer nationalen IGVAnlaufstelle; die WHO nennt den Vertragsstaaten die Kontaktdaten der IGV-Kontaktstellen der WHO. Diese Angaben werden ständig auf dem neuesten Stand gehalten und jährlich bestätigt. Die WHO stellt allen Vertragsstaaten die Kontaktdaten der
+nationalen IGV-Anlaufstellen, die sie nach diesem Artikel erhält, zur Verfügung.
 
 10
 
@@ -552,11 +537,10 @@ Weitergabe von Informationen während unerwarteter oder
 ungewöhnlicher Ereignisse betreffend die öffentliche Gesundheit
 
 Liegen einem Vertragsstaat Anzeichen für ein unerwartetes oder ungewöhnliches
-Ereignis betreffend die öffentliche Gesundheit vor, das – ungeachtet seines
-Ursprungs oder seiner Quelle – im Hoheitsgebiet des Vertragsstaats aufgetreten ist
-und eine gesundheitliche Notlage von internationaler Tragweite darstellen kann, so
-stellt er der WHO alle wichtigen für die öffentliche Gesundheit relevanten Informationen zur Verfügung. In einem solchen Fall findet Artikel 6 uneingeschränkt
-Anwendung.
+Ereignis betreffend die öffentliche Gesundheit vor, das – ungeachtet seines Ursprungs oder seiner Quelle – im Hoheitsgebiet des Vertragsstaats aufgetreten ist und
+eine gesundheitliche Notlage von internationaler Tragweite darstellen kann, so stellt
+er der WHO alle wichtigen für die öffentliche Gesundheit relevanten Informationen
+zur Verfügung. In einem solchen Fall findet Artikel 6 uneingeschränkt Anwendung.
 Art. 8
 
 Konsultation
@@ -565,26 +549,24 @@ Treten in seinem Hoheitsgebiet Ereignisse auf, die keine Meldung nach Artikel 6
 erforderlich machen, insbesondere Ereignisse, für die nicht genügend Informationen
 vorliegen, um das Entscheidungsschema auszufüllen, so kann ein Vertragsstaat
 durch seine nationale IGV-Anlaufstelle die WHO dennoch weiterhin informieren
-und sich mit ihr über geeignete Gesundheitsmassnahmen abstimmen. Solche Mitteilungen werden nach Artikel 11 Absätze 2–4 behandelt. Der Vertragsstaat, in dessen
-Hoheitsgebiet das Ereignis eingetreten ist, kann die WHO um Unterstützung bei der
-Bewertung von epidemiologischen Befunden dieses Vertragsstaats ersuchen.
+und sich mit ihr über geeignete Gesundheitsmassnahmen abstimmen. Solche Mitteilungen werden nach Artikel 11 Absätze 2–4 behandelt. Der Vertragsstaat, in
+dessen Hoheitsgebiet das Ereignis eingetreten ist, kann die WHO um Unterstützung
+bei der Bewertung von epidemiologischen Befunden dieses Vertragsstaats ersuchen.
 Art. 9
 
 Andere Berichte
 
 (1) Die WHO kann Berichte aus anderen Quellen als Meldungen oder Konsultationen berücksichtigen; sie bewertet diese Berichte nach den anerkannten epidemiologischen Grundsätzen und übermittelt sodann Informationen über das Ereignis an den
 Vertragsstaat, in dessen Hoheitsgebiet das Ereignis angeblich eingetreten ist. Bevor
-sie Massnahmen aufgrund dieser Berichte ergreift, konsultiert die WHO den Vertragsstaat, in dessen Hoheitsgebiet das Ereignis angeblich eingetreten ist, und
-bemüht sich, von diesem nach dem in Artikel 10 beschriebenen Verfahren eine
-Bestätigung zu erhalten. Zu diesem Zweck kann die WHO die erhaltenen Informationen den Vertragsstaaten zur Verfügung stellen; nur wo dies ordnungsgemäss
-begründet ist, darf die WHO die Vertraulichkeit der Quelle wahren. Diese Informationen werden im Einklang mit dem in Artikel 11 beschriebenen Verfahren verwendet.
+sie Massnahmen aufgrund dieser Berichte ergreift, konsultiert die WHO den Vertragsstaat, in dessen Hoheitsgebiet das Ereignis angeblich eingetreten ist, und bemüht sich, von diesem nach dem in Artikel 10 beschriebenen Verfahren eine Bestätigung zu erhalten. Zu diesem Zweck kann die WHO die erhaltenen Informationen
+den Vertragsstaaten zur Verfügung stellen; nur wo dies ordnungsgemäss begründet
+ist, darf die WHO die Vertraulichkeit der Quelle wahren. Diese Informationen
+werden im Einklang mit dem in Artikel 11 beschriebenen Verfahren verwendet.
 (2) Die Vertragsstaaten unterrichten die WHO nach Möglichkeit binnen 24 Stunden, nachdem sie Anzeichen einer Gefahr für die öffentliche Gesundheit ausserhalb
 ihres Hoheitsgebiets, die zu einer grenzüberschreitenden Ausbreitung der Krankheit
 führen kann, festgestellt haben, manifestiert durch verschleppte oder eingeschleppte:
 
 12
-
-Internationale Gesundheitsvorschriften (2005)
 
 a)
 
@@ -594,14 +576,14 @@ b)
 
 Vektoren einer Infektion oder Verseuchung; oder
 
+Internationale Gesundheitsvorschriften (2005)
+
 c)
-
-verseuchte Güter.
-
 Art. 10
 
 0.818.103
 
+verseuchte Güter.
 Bestätigung
 
 (1) Die WHO fordert nach Artikel 9 von einem Vertragsstaat die Bestätigung von
@@ -617,8 +599,7 @@ binnen 24 Stunden eine erste Antwort auf beziehungsweise eine Empfangsbestätigu
 
 b)
 
-binnen 24 Stunden verfügbare für die öffentliche Gesundheit relevante
-Informationen zum Stand der im Ersuchen der WHO genannten Ereignisse;
+binnen 24 Stunden verfügbare für die öffentliche Gesundheit relevante Informationen zum Stand der im Ersuchen der WHO genannten Ereignisse;
 und
 
 c)
@@ -629,10 +610,10 @@ Artikel 6, einschliesslich der in dem genannten Artikel erwähnten einschlägige
 (3) Erhält die WHO Informationen über ein Ereignis, das eine gesundheitliche
 Notlage von internationaler Tragweite darstellen kann, so bietet sie dem betreffenden Vertragsstaat ihre Zusammenarbeit bei der Beurteilung der Möglichkeit einer
 grenzüberschreitenden Ausbreitung der Krankheit und einer Beeinträchtigung des
-internationalen Verkehrs sowie bei der Bewertung der Angemessenheit von
-Bekämpfungsmassnahmen an. Zu derartigen Tätigkeiten können die Zusammenarbeit mit anderen normsetzenden Organisationen und das Angebot gehören, internationale Hilfe zu mobilisieren, um die nationalen Behörden bei der Durchführung
-und Abstimmung von Bewertungen vor Ort zu unterstützen. Auf Ersuchen des
-Vertragsstaats stellt die WHO Informationen zur Unterstützung eines solchen Angebots zur Verfügung.
+internationalen Verkehrs sowie bei der Bewertung der Angemessenheit von Bekämpfungsmassnahmen an. Zu derartigen Tätigkeiten können die Zusammenarbeit
+mit anderen normsetzenden Organisationen und das Angebot gehören, internationale
+Hilfe zu mobilisieren, um die nationalen Behörden bei der Durchführung und Abstimmung von Bewertungen vor Ort zu unterstützen. Auf Ersuchen des Vertragsstaats stellt die WHO Informationen zur Unterstützung eines solchen Angebots zur
+Verfügung.
 (4) Nimmt der Vertragsstaat das Angebot zur Zusammenarbeit nicht an, so kann die
 WHO, wenn dies durch die Grössenordnung der Gefahr für die öffentliche Gesundheit gerechtfertigt ist, die ihr verfügbaren Informationen an andere Vertragsstaaten
 weitergeben und den Vertragsstaat gleichzeitig ermutigen, das Angebot der WHO
@@ -645,17 +626,15 @@ Art. 11
 (1) Nach Massgabe des Absatzes 2 übermittelt die WHO allen Vertragsstaaten und
 gegebenenfalls einschlägigen zwischenstaatlichen Organisationen baldmöglichst,
 unter Verwendung des effizientesten verfügbaren Mittels und unter Wahrung der
+Vertraulichkeit diejenigen für die öffentliche Gesundheit relevanten Informationen,
+die ihr aufgrund der Artikel 5–10 zugegangen sind und die erforderlich sind, um die
 13
 
 0.818.103
 
 Krankheitsbekämpfung
 
-Vertraulichkeit diejenigen für die öffentliche Gesundheit relevanten Informationen,
-die ihr aufgrund der Artikel 5–10 zugegangen sind und die erforderlich sind, um die
-Vertragsstaaten in die Lage zu versetzen, auf eine Gefahr für die öffentliche
-Gesundheit zu reagieren. Die WHO soll anderen Vertragsstaaten Informationen
-übermitteln, die diesen helfen könnten, ähnliche Vorkommnisse zu vermeiden.
+Vertragsstaaten in die Lage zu versetzen, auf eine Gefahr für die öffentliche Gesundheit zu reagieren. Die WHO soll anderen Vertragsstaaten Informationen übermitteln, die diesen helfen könnten, ähnliche Vorkommnisse zu vermeiden.
 (2) Die WHO verwendet die aufgrund der Artikel 6 und 8 sowie des Artikels 9
 Absatz 2 erhaltenen Informationen zur Bestätigung, Bewertung und Unterstützung
 nach diesen Vorschriften und – sofern mit den in diesen Bestimmungen genannten
@@ -698,7 +677,9 @@ Tragweite
 
 (1) Der Generaldirektor stellt auf der Grundlage der erhaltenen Informationen –
 insbesondere derjenigen des Vertragsstaats, in dessen Hoheitsgebiet ein Ereignis
-eingetreten ist – fest, ob ein Ereignis eine gesundheitliche Notlage von internationa6
+eingetreten ist – fest, ob ein Ereignis eine gesundheitliche Notlage von internationaler Tragweite nach den in diesen Vorschriften enthaltenen Kriterien und Verfahren
+darstellt.
+6
 
 14
 
@@ -708,8 +689,6 @@ Internationale Gesundheitsvorschriften (2005)
 
 0.818.103
 
-ler Tragweite nach den in diesen Vorschriften enthaltenen Kriterien und Verfahren
-darstellt.
 (2) Ist der Generaldirektor auf der Grundlage einer Bewertung nach diesen Vorschriften der Ansicht, dass eine gesundheitliche Notlage von internationaler Tragweite eingetreten ist, so berät er sich mit dem Vertragsstaat, in dessen Hoheitsgebiet
 das Ereignis auftritt, in Bezug auf diese vorläufige Feststellung. Sind sich der Generaldirektor und der Vertragsstaat hinsichtlich dieser Feststellung einig, so ersucht der
 Generaldirektor nach dem in Artikel 49 beschriebenen Verfahren den nach Artikel
@@ -734,14 +713,12 @@ den Rat des Notfallausschusses;
 
 d)
 
-wissenschaftliche Grundsätze sowie die verfügbaren wissenschaftlichen
-Erkenntnisse und andere einschlägige Informationen; und
+wissenschaftliche Grundsätze sowie die verfügbaren wissenschaftlichen Erkenntnisse und andere einschlägige Informationen; und
 
 e)
 
 eine Bewertung der Gefahr für die menschliche Gesundheit, des Risikos der
-grenzüberschreitenden Ausbreitung der Krankheit und des Risikos der
-Beeinträchtigung des internationalen Verkehrs.
+grenzüberschreitenden Ausbreitung der Krankheit und des Risikos der Beeinträchtigung des internationalen Verkehrs.
 
 (5) Ist der Generaldirektor nach Beratung mit dem Vertragsstaat, in dessen Hoheitsgebiet die gesundheitliche Notlage von internationaler Tragweite eingetreten ist, der
 Auffassung, dass eine solche nicht mehr besteht, so fasst er im Einklang mit dem in
@@ -758,22 +735,19 @@ um die Vertragsstaaten bei der Schaffung von Kapazitäten für Gesundheitsschutz
 Vertragsstaat auf der Grundlage berechtigten Bedarfs und eines Durchführungsplans
 der WHO Bericht erstatten und dabei eine Verlängerung von zwei Jahren erhalten,
 innerhalb deren seine Verpflichtung nach Absatz 1 zu erfüllen ist. Unter aussergewöhnlichen Umständen und gestützt auf einen neuen Durchführungsplan kann der
+Vertragsstaat beim Generaldirektor eine weitere Verlängerung von höchstens
+zwei Jahren beantragen; dieser entscheidet darüber und berücksichtigt dabei den
 15
 
 0.818.103
 
 Krankheitsbekämpfung
 
-Vertragsstaat beim Generaldirektor eine weitere Verlängerung von höchstens
-zwei Jahren beantragen; dieser entscheidet darüber und berücksichtigt dabei den
 fachlichen Rat des Prüfungsausschusses. Nach Ablauf der in Absatz 1 genannten
 Frist erstattet der Vertragsstaat, dem die Verlängerung gewährt wurde, der WHO
 jährlich Bericht über die im Hinblick auf die vollständige Durchführung erzielten
 Fortschritte.
-(3) Auf Ersuchen eines Vertragsstaats arbeitet die WHO bei der Reaktion auf
-Gefahren für die öffentliche Gesundheit und andere Ereignisse mit diesem Staat
-zusammen, indem sie technischen Rat gibt und technische Hilfe leistet und die
-Wirksamkeit der getroffenen Bekämpfungsmassnahmen bewertet, nötigenfalls auch
+(3) Auf Ersuchen eines Vertragsstaats arbeitet die WHO bei der Reaktion auf Gefahren für die öffentliche Gesundheit und andere Ereignisse mit diesem Staat zusammen, indem sie technischen Rat gibt und technische Hilfe leistet und die Wirksamkeit der getroffenen Bekämpfungsmassnahmen bewertet, nötigenfalls auch
 durch die Mobilisierung von internationalen Sachverständigengruppen zur Unterstützung vor Ort.
 (4) Stellt die WHO nach Beratung mit den betreffenden Vertragsstaaten wie in
 Artikel 12 vorgesehen fest, dass eine gesundheitliche Notlage von internationaler
@@ -815,9 +789,7 @@ Zeitlich befristete Empfehlungen
 
 (1) Ist nach Artikel 12 das Eintreten einer gesundheitlichen Notlage von internationaler Tragweite festgestellt worden, so gibt der Generaldirektor in Übereinstimmung
 mit dem in Artikel 49 beschriebenen Verfahren zeitlich befristete Empfehlungen.
-Solche zeitlich befristete Empfehlungen können gegebenenfalls geändert oder verlängert werden, unter anderem auch dann, wenn festgestellt wurde, dass eine
-gesundheitliche Notlage von internationaler Tragweite beendet ist; dann können
-nötigenfalls andere zeitlich befristete Empfehlungen erlassen werden, um ein Wiederauftreten zu verhindern oder umgehend festzustellen.
+Solche zeitlich befristete Empfehlungen können gegebenenfalls geändert oder verlängert werden, unter anderem auch dann, wenn festgestellt wurde, dass eine gesundheitliche Notlage von internationaler Tragweite beendet ist; dann können nötigenfalls andere zeitlich befristete Empfehlungen erlassen werden, um ein Wiederauftreten zu verhindern oder umgehend festzustellen.
 (2) Zeitlich befristete Empfehlungen können Gesundheitsmassnahmen umfassen,
 die von dem Vertragsstaat durchgeführt werden sollten, der sich in einer gesundheitlichen Notlage von internationaler Tragweite befindet, oder von anderen Vertragsstaaten, und zwar im Hinblick auf Personen, Gepäck, Fracht, Container, Beförderungsmittel, Güter und/oder Postpakete, um die grenzüberschreitende Ausbreitung
 von Krankheiten zu verhindern oder zu verringern und eine unnötige Beeinträchtigung des internationalen Verkehrs zu vermeiden.
@@ -862,11 +834,8 @@ wissenschaftliche Grundsätze und verfügbare wissenschaftliche Erkenntnisse und
 
 d)
 
-Gesundheitsmassnahmen, die auf der Grundlage einer den Umständen
-angemessenen Risikobewertung den internationalen Verkehr und Handel
-nicht stärker beeinträchtigen und für Personen nicht störender sind als unter
-vertretbarem Aufwand verfügbare Alternativen, die das geeignete Mass an
-Gesundheitsschutz bieten würden;
+Gesundheitsmassnahmen, die auf der Grundlage einer den Umständen angemessenen Risikobewertung den internationalen Verkehr und Handel nicht
+stärker beeinträchtigen und für Personen nicht störender sind als unter vertretbarem Aufwand verfügbare Alternativen, die das geeignete Mass an Gesundheitsschutz bieten würden;
 
 e)
 
@@ -919,8 +888,7 @@ eine Impfung oder eine andere Prophylaxe verlangen;
 
 –
 
-verdächtige Personen einer Beobachtung zum Schutz der öffentlichen
-Gesundheit unterziehen;
+verdächtige Personen einer Beobachtung zum Schutz der öffentlichen Gesundheit unterziehen;
 
 –
 
@@ -941,16 +909,16 @@ durchführen;
 
 die Einreise verdächtiger und betroffener Personen verweigern;
 
+Internationale Gesundheitsvorschriften (2005)
+
+0.818.103
+
 –
 
 die Einreise nicht betroffener Personen in betroffene Gebiete verweigern;
 und
 
-Internationale Gesundheitsvorschriften (2005)
-
 –
-
-0.818.103
 
 bei der Ausreise von Personen aus betroffenen Gebieten ein Screening
 durchführen und/oder Beschränkungen auferlegen.
@@ -976,8 +944,7 @@ Beseitigung von Infektionen oder Verseuchungen überprüfen;
 
 –
 
-eine Behandlung von Gepäck, Fracht, Containern, Beförderungsmitteln,
-Gütern, Postpaketen oder menschlichen Überresten durchführen, um Infektionen oder Verseuchungen einschliesslich Vektoren und Erregerreservoirs7
+eine Behandlung von Gepäck, Fracht, Containern, Beförderungsmitteln, Gütern, Postpaketen oder menschlichen Überresten durchführen, um Infektionen oder Verseuchungen einschliesslich Vektoren und Erregerreservoirs7
 zu beseitigen;
 
 –
@@ -1008,7 +975,6 @@ Jeder Vertragsstaat unternimmt über die nach diesen Vorschriften vorgesehenen
 Verpflichtungen hinaus Folgendes:
 
 7
-8
 
 a)
 
@@ -1016,33 +982,28 @@ Er trägt dafür Sorge, dass die in Anlage 1 für benannte Grenzübergangsstelle
 
 b)
 
-er bezeichnet die an jeder benannten Grenzübergangsstelle zu seinem
-Hoheitsgebiet zuständigen Behörden; und
+er bezeichnet die an jeder benannten Grenzübergangsstelle zu seinem Hoheitsgebiet zuständigen Behörden; und
 
-c)
-
-er liefert der WHO nach Möglichkeit sachdienliche Angaben über Infektions- und Verseuchungsquellen, einschliesslich Vektoren und Erregerreservoirs8, an seinen Grenzübergangsstellen, die zur grenzüberschreitenden
-
-D: Herd; A: Herd
 D: Herd; A: Herd
 
 19
 
 0.818.103
+c)
+
+Art. 20
 
 Krankheitsbekämpfung
 
-Ausbreitung von Krankheiten führen können, wenn darum als Reaktion auf
-eine bestimmte potentielle Gefahr für die öffentliche Gesundheit ersucht
-wird.
-Art. 20
-
+er liefert der WHO nach Möglichkeit sachdienliche Angaben über Infektions- und Verseuchungsquellen, einschliesslich Vektoren und Erregerreservoirs8, an seinen Grenzübergangsstellen, die zur grenzüberschreitenden Ausbreitung von Krankheiten führen können, wenn darum als Reaktion auf eine
+bestimmte potentielle Gefahr für die öffentliche Gesundheit ersucht wird.
 Flughäfen und Häfen
 
 (1) Die Vertragsstaaten benennen die Flughäfen und Häfen, welche die in Anlage 1
 vorgesehenen Kapazitäten zu schaffen und aufrechtzuerhalten haben.
-(2) Die Vertragsstaaten tragen dafür Sorge, dass die Bescheinigung über die Befreiung von der Schiffshygienekontrolle (Ship Sanitation Control Exemption Certificate) und die Bescheinigung über die Schiffshygienekontrolle (Ship Sanitation Control
-Certificate) nach den Anforderungen des Artikels 39 und dem in Anlage 3 enthaltenen Muster ausgestellt werden.
+(2) Die Vertragsstaaten tragen dafür Sorge, dass die Bescheinigung über die Befreiung von der Schiffshygienekontrolle (Ship Sanitation Control Exemption Certificate) und die Bescheinigung über die Schiffshygienekontrolle (Ship Sanitation
+Control Certificate) nach den Anforderungen des Artikels 39 und dem in Anlage 3
+enthaltenen Muster ausgestellt werden.
 (3) Jeder Vertragsstaat übermittelt der WHO eine Liste von Häfen, die zu Folgendem befugt sind:
 a)
 
@@ -1073,21 +1034,23 @@ Landübergänge
 
 (1) Sofern dies aus Gründen der öffentlichen Gesundheit gerechtfertigt ist, kann ein
 Vertragsstaat Landübergänge, welche die in Anlage 1 genannten Kapazitäten schaffen, benennen, und zwar unter Berücksichtigung:
-a)
+8
 
 20
 
-des Verkehrsaufkommens und der Verkehrsfrequenz der verschiedenen
-Arten des internationalen Verkehrs an den Landübergängen eines Vertragsstaats, die benannt werden könnten, im Vergleich zu anderen Grenzübergangsstellen; und
+D: Herd; A: Herd
 
 Internationale Gesundheitsvorschriften (2005)
 
-b)
-
 0.818.103
 
-der Gefahren für die öffentliche Gesundheit, die in Gebieten bestehen, in
-denen der internationale Verkehr entsteht oder durch die er sich bewegt, und
+a)
+
+des Verkehrsaufkommens und der Verkehrsfrequenz der verschiedenen Arten des internationalen Verkehrs an den Landübergängen eines Vertragsstaats, die benannt werden könnten, im Vergleich zu anderen Grenzübergangsstellen; und
+
+b)
+
+der Gefahren für die öffentliche Gesundheit, die in Gebieten bestehen, in denen der internationale Verkehr entsteht oder durch die er sich bewegt, und
 zwar bereits vor seiner Ankunft an einem bestimmten Landübergang.
 
 (2) Vertragsstaaten mit gemeinsamen Grenzen sollen Folgendes in Erwägung
@@ -1114,8 +1077,7 @@ Aufgaben der zuständigen Behörden
 
 a)
 
-sind verantwortlich für die Überwachung von in betroffenen Gebieten
-ankommenden beziehungsweise daraus abgehenden Gepäck- und Frachtstücken, Containern, Beförderungsmitteln, Gütern, Postpaketen und menschlichen Überresten, so dass diese dauerhaft frei von Infektions- und Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs10 sind;
+sind verantwortlich für die Überwachung von in betroffenen Gebieten ankommenden beziehungsweise daraus abgehenden Gepäck- und Frachtstücken, Containern, Beförderungsmitteln, Gütern, Postpaketen und menschlichen Überresten, so dass diese dauerhaft frei von Infektions- und Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs10 sind;
 
 b)
 
@@ -1133,18 +1095,8 @@ Hygienemassnahmen bei Personen;
 
 d)
 
-setzen Beförderer möglichst frühzeitig von ihrer Absicht in Kenntnis,
-Bekämpfungsmassnahmen bei einem Beförderungsmittel anzuwenden, und
-liefern soweit verfügbar schriftliche Informationen über die dabei anzuwendenden Methoden;
+setzen Beförderer möglichst frühzeitig von ihrer Absicht in Kenntnis, Bekämpfungsmassnahmen bei einem Beförderungsmittel anzuwenden, und liefern soweit verfügbar schriftliche Informationen über die dabei anzuwendenden Methoden;
 
-e)
-
-sind für die Aufsicht über die Beseitigung und sichere Entsorgung von verseuchtem Wasser, verseuchten Lebensmitteln, menschlichen oder tierischen
-Ausscheidungen, Abwasser und anderen verseuchten Stoffen aus Beförderungsmitteln zuständig;
-
-f)
-
-ergreifen alle mit diesen Vorschriften vereinbaren durchführbaren Massnahmen, um das Einleiten von Abwasser, Abfällen, Ballastwasser und anderen potentiell krankheitserregenden Stoffen, welche die Gewässer eines
 Deutschland (D): zweiseitig, Österreich (A): zweiseitig, bzw. Deutschland (D):
 mehrseitig, Österreich (A): mehrseitig
 D: Herd; A: Herd
@@ -1156,7 +1108,18 @@ D: Herd; A: Herd
 
 Krankheitsbekämpfung
 
-Hafens, Flusses oder Kanals, einer Meerenge, eines Sees oder anderer internationaler Wasserstrassen verseuchen könnten, zu überwachen und zu verhindern;
+e)
+
+sind für die Aufsicht über die Beseitigung und sichere Entsorgung von verseuchtem Wasser, verseuchten Lebensmitteln, menschlichen oder tierischen
+Ausscheidungen, Abwasser und anderen verseuchten Stoffen aus Beförderungsmitteln zuständig;
+
+f)
+
+ergreifen alle mit diesen Vorschriften vereinbaren durchführbaren Massnahmen, um das Einleiten von Abwasser, Abfällen, Ballastwasser und anderen
+potentiell krankheitserregenden Stoffen, welche die Gewässer eines Hafens,
+Flusses oder Kanals, einer Meerenge, eines Sees oder anderer internationaler
+Wasserstrassen verseuchen könnten, zu überwachen und zu verhindern;
+
 g)
 
 sind für die Aufsicht über die Erbringer von Dienstleistungen für Reisende,
@@ -1170,13 +1133,11 @@ verfügen über wirksame Notfallprogramme für unerwartete Ereignisse, welche di
 i)
 
 verständigen sich mit der nationalen IGV-Anlaufstelle über die nach diesen
-Vorschriften ergriffenen einschlägigen Massnahmen für die öffentliche
-Gesundheit.
+Vorschriften ergriffenen einschlägigen Massnahmen für die öffentliche Gesundheit.
 
 (2) Die von der WHO für aus einem betroffenen Gebiet ankommende Reisende,
 Gepäck- und Frachtstücke, Container, Beförderungsmittel, Güter, Postpakete und
-menschliche Überreste empfohlenen Gesundheitsmassnahmen können bei der
-Ankunft erneut angewandt werden, wenn nachprüfbare Hinweise darauf und/oder
+menschliche Überreste empfohlenen Gesundheitsmassnahmen können bei der Ankunft erneut angewandt werden, wenn nachprüfbare Hinweise darauf und/oder
 Nachweise dafür vorliegen, dass die bei der Abreise aus dem betroffenen Gebiet
 angewandten Massnahmen erfolglos waren.
 (3) Die Befreiung von Insekten, die Entrattung, die Desinfektion, die Entseuchung
@@ -1196,25 +1157,23 @@ Gesundheitsmassnahmen bei Ankunft und Abreise
 (1) Vorbehaltlich geltender völkerrechtlicher Übereinkünfte und einschlägiger
 Artikel dieser Vorschriften kann ein Vertragsstaat bei Ankunft oder Abreise für die
 Zwecke des Gesundheitsschutzes Folgendes verlangen:
-a)
 
 22
-
-im Hinblick auf Reisende:
-i) Informationen zum Zielort des Reisenden, damit Kontakt mit dem Reisenden aufgenommen werden kann,
-ii) Informationen zur Reiseroute des Reisenden, um feststellen zu können,
-ob im oder nahe dem betroffenen Gebiet Reisen stattgefunden haben
-oder ob es andere mögliche Kontakte zu Infektions- oder Verseuchungsquellen vor der Ankunft gab, und Prüfung der Gesundheits-
 
 Internationale Gesundheitsvorschriften (2005)
 
 0.818.103
 
-dokumente des Reisenden, wenn diese aufgrund dieser Vorschriften
-erforderlich sind, und/oder
+a)
+
+im Hinblick auf Reisende:
+i) Informationen zum Zielort des Reisenden, damit Kontakt mit dem Reisenden aufgenommen werden kann,
+ii) Informationen zur Reiseroute des Reisenden, um feststellen zu können,
+ob im oder nahe dem betroffenen Gebiet Reisen stattgefunden haben
+oder ob es andere mögliche Kontakte zu Infektions- oder Verseuchungsquellen vor der Ankunft gab, und Prüfung der Gesundheitsdokumente des Reisenden, wenn diese aufgrund dieser Vorschriften erforderlich sind, und/oder
 iii) eine nichtinvasive ärztliche Untersuchung, welche die am wenigsten
-störende Untersuchung ist, um das Ziel aus Sicht der öffentlichen
-Gesundheit zu erreichen;
+störende Untersuchung ist, um das Ziel aus Sicht der öffentlichen Gesundheit zu erreichen;
+
 b)
 
 eine Überprüfung von Gepäck- und Frachtstücken, Containern, Beförderungsmitteln, Gütern, Postpaketen und menschlichen Überresten.
@@ -1240,6 +1199,12 @@ prophylaktische Massnahmen, die mit dem Risiko einer Krankheitsübertragung
 verbunden sind, werden nur im Einklang mit anerkannten nationalen oder internationalen Sicherheitsrichtlinien und -normen an Reisenden durchgeführt beziehungsweise an Reisende verabreicht, so dass ein solches Risiko auf ein Mindestmass
 beschränkt wird.
 
+23
+
+0.818.103
+
+Krankheitsbekämpfung
+
 Kapitel II
 Besondere Bestimmungen für Beförderungsmittel und Beförderer
 Art. 24
@@ -1250,13 +1215,7 @@ Beförderer
 durchführbaren Massnahmen, um zu gewährleisten, dass Beförderer:
 a)
 
-sich nach den von der WHO empfohlenen und von den Vertragsstaaten
-angenommenen Gesundheitsmassnahmen richten;
-23
-
-0.818.103
-
-Krankheitsbekämpfung
+sich nach den von der WHO empfohlenen und von den Vertragsstaaten angenommenen Gesundheitsmassnahmen richten;
 
 b)
 
@@ -1266,26 +1225,29 @@ informieren; und
 c)
 
 die Beförderungsmittel, für die sie verantwortlich sind, dauerhaft in einem
-solchen Zustand halten, dass sie frei von Infektions- oder Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs12 sind. Die Anwendung
-von Massnahmen zur Bekämpfung von Infektions- oder Verseuchungsquellen kann verlangt werden, wenn sich Anzeichen für ihr Vorhandensein
-gezeigt haben.
+solchen Zustand halten, dass sie frei von Infektions- oder Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs12 sind. Die Anwendung von Massnahmen zur Bekämpfung von Infektions- oder Verseuchungsquellen kann verlangt werden, wenn sich Anzeichen für ihr
+Vorhandensein gezeigt haben.
 
 (2) Besondere Bestimmungen über Beförderungsmittel und Beförderer nach diesem
-Artikel enthält Anlage 4. Besondere auf Beförderungsmittel und Beförderer
-anwendbare Massnahmen im Hinblick auf übertragbare (vektorinduzierte) Krankheiten enthält Anlage 5.
+Artikel enthält Anlage 4. Besondere auf Beförderungsmittel und Beförderer anwendbare Massnahmen im Hinblick auf übertragbare (vektorinduzierte) Krankheiten
+enthält Anlage 5.
 Art. 25
 
 Schiffe und Luftfahrzeuge auf der Durchfahrt beziehungsweise
 Durchreise
 
 Vorbehaltlich der Artikel 27 und 43 oder wenn dies nicht durch geltende völkerrechtliche Übereinkünfte gestattet ist, wendet ein Vertragsstaat keine Gesundheitsmassnahmen an auf:
+
+12
+
+24
+
 a)
 
 Schiffe, die nicht aus einem betroffenen Gebiet kommen und sich auf der
-Durchfahrt durch einen Seeschifffahrtskanal oder eine Wasserstrasse im
-Hoheitsgebiet dieses Vertragsstaats mit dem Ziel eines Hafens im Hoheitsgebiet eines anderen Staates befinden. Solchen Schiffen ist es erlaubt, unter
-Aufsicht der zuständigen Behörde Treibstoff, Wasser, Lebensmittel und
-Vorräte an Bord zu nehmen;
+Durchfahrt durch einen Seeschifffahrtskanal oder eine Wasserstrasse im Hoheitsgebiet dieses Vertragsstaats mit dem Ziel eines Hafens im Hoheitsgebiet
+eines anderen Staates befinden. Solchen Schiffen ist es erlaubt, unter Aufsicht der zuständigen Behörde Treibstoff, Wasser, Lebensmittel und Vorräte
+an Bord zu nehmen;
 
 b)
 
@@ -1298,7 +1260,13 @@ Luftfahrzeuge bei der Durchreise auf einem Flughafen in seinem Hoheitsgebiet, au
 Bereich des Flughafens beschränkt werden kann und dass keine Gelegenheit
 zum Ein- und Aussteigen oder Be- und Entladen besteht. Solchen Luftfahrzeugen ist es jedoch erlaubt, unter Aufsicht der zuständigen Behörde Treibstoff, Wasser, Lebensmittel und Vorräte an Bord zu nehmen.
 
+D: Herd; A: Herd
+
+Internationale Gesundheitsvorschriften (2005)
+
 Art. 26
+
+0.818.103
 
 Zivile Lastwagen, Züge und Busse auf der Durchfahrt
 
@@ -1306,34 +1274,22 @@ Vorbehaltlich der Artikel 27 und 43 oder wenn dies nicht durch geltende völkerr
 zivile Lastwagen, Züge oder Busse angewandt, die nicht aus einem betroffenen
 Gebiet kommen und ohne Gelegenheit zum Ein- und Aussteigen oder Be- und
 Entladen auf der Durchfahrt durch ein Hoheitsgebiet sind.
-
-12
-
-24
-
-D: Herd; A: Herd
-
-Internationale Gesundheitsvorschriften (2005)
-
 Art. 27
-
-0.818.103
 
 Betroffene Beförderungsmittel
 
-(1) Wurden an Bord eines Beförderungsmittels klinische Anzeichen oder Symptome und auf Tatsachen oder Anzeichen beruhende Informationen in Bezug auf eine
-Gefahr für die öffentliche Gesundheit, einschliesslich Infektions- und Verseuchungsquellen, festgestellt, so betrachtet die zuständige Behörde das Beförderungsmittel als betroffen und kann:
+(1) Wurden an Bord eines Beförderungsmittels klinische Anzeichen oder Symptome und auf Tatsachen oder Anzeichen beruhende Informationen in Bezug auf
+eine Gefahr für die öffentliche Gesundheit, einschliesslich Infektions- und Verseuchungsquellen, festgestellt, so betrachtet die zuständige Behörde das Beförderungsmittel als betroffen und kann:
 a)
 
 das Beförderungsmittel je nach Fall desinfizieren, entseuchen, von Insekten
-befreien oder entratten oder die Durchführung dieser Massnahmen unter
-ihrer Aufsicht veranlassen; und
+befreien oder entratten oder die Durchführung dieser Massnahmen unter ihrer Aufsicht veranlassen; und
 
 b)
 
 in jedem Fall die anzuwendende Methode bestimmen, um eine angemessene
-Bekämpfung der Gefahr für die öffentliche Gesundheit nach diesen Vorschriften sicherzustellen. Gibt es von der WHO für diese Verfahren empfohlene Methoden oder Materialien, so sollen diese angewendet werden, sofern
-die zuständige Behörde nicht feststellt, dass andere Methoden gleichermassen sicher und zuverlässig sind.
+Bekämpfung der Gefahr für die öffentliche Gesundheit nach diesen Vorschriften sicherzustellen. Gibt es von der WHO für diese Verfahren empfohlene Methoden oder Materialien, so sollen diese angewendet werden, sofern die zuständige Behörde nicht feststellt, dass andere Methoden
+gleichermassen sicher und zuverlässig sind.
 
 Die zuständige Behörde kann zusätzliche Gesundheitsmassnahmen durchführen,
 darunter nötigenfalls die Absonderung der Beförderungsmittel, um die Ausbreitung
@@ -1358,6 +1314,13 @@ Solchen Beförderungsmitteln ist es erlaubt, unter Aufsicht der zuständigen Beh
 Treibstoff, Wasser, Lebensmittel und Vorräte an Bord zu nehmen.
 (3) Ein als betroffen geltendes Beförderungsmittel gilt nicht mehr als betroffen,
 wenn sich die zuständige Behörde davon überzeugt hat, dass:
+
+25
+
+0.818.103
+
+Krankheitsbekämpfung
+
 a)
 
 die in Absatz 1 vorgesehenen Massnahmen wirksam durchgeführt wurden;
@@ -1374,15 +1337,10 @@ Schiffe und Luftfahrzeuge an Grenzübergangsstellen
 
 (1) Vorbehaltlich des Artikels 43 oder anzuwendender völkerrechtlicher Übereinkünfte dürfen Schiffe oder Luftfahrzeuge aus Gründen der öffentlichen Gesundheit
 nicht daran gehindert werden, eine Grenzübergangsstelle anzulaufen oder bei ihr zu
-25
-
-0.818.103
-
-Krankheitsbekämpfung
-
 landen. Verfügt die Grenzübergangsstelle jedoch nicht über die erforderlichen
 Einrichtungen für die Anwendung von Gesundheitsmassnahmen nach diesen Vorschriften, so können die Schiffe oder Luftfahrzeuge angewiesen werden, sich auf
-eigene Gefahr zur nächsten geeigneten und für sie erreichbaren Grenzübergangsstelle zu begeben, es sei denn, die Schiffe oder Luftfahrzeuge haben ein Funktionsproblem, das die Weiterfahrt beziehungsweise den Weiterflug unsicher machen würde.
+eigene Gefahr zur nächsten geeigneten und für sie erreichbaren Grenzübergangsstelle zu begeben, es sei denn, die Schiffe oder Luftfahrzeuge haben ein Funktionsproblem, das die Weiterfahrt beziehungsweise den Weiterflug unsicher machen
+würde.
 (2) Vorbehaltlich des Artikels 43 oder geltender völkerrechtlicher Übereinkünfte
 dürfen Vertragsstaaten Schiffen oder Luftfahrzeugen die Anlauf- beziehungsweise
 Landeerlaubnis (free pratique) aus Gründen der öffentlichen Gesundheit nicht
@@ -1400,13 +1358,15 @@ oder Luftfahrzeugs keine Krankheit eingeschleppt oder ausgebreitet wird.
 (4) Schiffskapitäne beziehungsweise verantwortliche Luftfahrzeugführer oder ihre
 jeweiligen Vertreter zeigen der Hafen- beziehungsweise Flughafenaufsicht möglichst frühzeitig vor der Ankunft am Bestimmungshafen beziehungsweise Zielflughafen etwaige Erkrankungsfälle, die auf eine Infektionskrankheit hindeuten, oder
 Anzeichen für eine Gefahr für die öffentliche Gesundheit an Bord an, sobald sie von
-diesen Erkrankungen oder Gefahren für die öffentliche Gesundheit Kenntnis erlangen. Diese Informationen müssen sofort an die für den Hafen oder Flughafen
-zuständige Behörde weitergegeben werden. In dringenden Fällen sollen diese Informationen von den Schiffskapitänen beziehungsweise verantwortlichen Luftfahrzeugführern unmittelbar an die für den Hafen oder Flughafen zuständige Behörde weitergegeben werden.
-(5) Wenn ein verdächtiges oder betroffenes Luftfahrzeug oder Schiff aus Gründen,
-die ausserhalb des Einflusses des verantwortlichen Luftfahrzeugführers beziehungsweise Schiffskapitäns liegen, an einem anderen Ort als dem Zielflughafen des Luftfahrzeugs beziehungsweise Zielhafen des Schiffes landet oder anlegt, gilt Folgendes:
-
+diesen Erkrankungen oder Gefahren für die öffentliche Gesundheit Kenntnis erlangen. Diese Informationen müssen sofort an die für den Hafen oder Flughafen zuständige Behörde weitergegeben werden. In dringenden Fällen sollen diese Informationen von den Schiffskapitänen beziehungsweise verantwortlichen Luftfahrzeugführern unmittelbar an die für den Hafen oder Flughafen zuständige Behörde weitergegeben werden.
 26
 
+Internationale Gesundheitsvorschriften (2005)
+
+0.818.103
+
+(5) Wenn ein verdächtiges oder betroffenes Luftfahrzeug oder Schiff aus Gründen,
+die ausserhalb des Einflusses des verantwortlichen Luftfahrzeugführers beziehungsweise Schiffskapitäns liegen, an einem anderen Ort als dem Zielflughafen des Luftfahrzeugs beziehungsweise Zielhafen des Schiffes landet oder anlegt, gilt Folgendes:
 a)
 
 Der verantwortliche Luftfahrzeugführer oder der Schiffskapitän beziehungsweise dessen jeweiliger Vertreter unternimmt sein Möglichstes, um unverzüglich mit der nächsten zuständigen Behörde in Verbindung zu treten;
@@ -1417,24 +1377,18 @@ sobald die zuständige Behörde von der Landung benachrichtigt worden ist,
 kann sie die von der WHO empfohlenen oder andere in diesen Vorschriften
 vorgesehene Gesundheitsmassnahmen anwenden;
 
-Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
-
 c)
 
-sofern Notfälle oder die Aufnahme der Verbindung zu der zuständigen
-Behörde dies nicht erforderlich machen, darf sich kein an Bord des Luftfahrzeugs oder Schiffes befindlicher Reisender aus seiner unmittelbaren Nähe
+sofern Notfälle oder die Aufnahme der Verbindung zu der zuständigen Behörde dies nicht erforderlich machen, darf sich kein an Bord des Luftfahrzeugs oder Schiffes befindlicher Reisender aus seiner unmittelbaren Nähe
 entfernen; ferner darf keine Fracht aus seiner unmittelbaren Nähe entfernt
 werden, es sei denn, die zuständige Behörde hat die Erlaubnis dazu erteilt;
 und
 
 d)
 
-sobald alle von der zuständigen Behörde angeordneten Gesundheitsmassnahmen durchgeführt worden sind, kann das Luftfahrzeug oder Schiff, was
-diese Gesundheitsmassnahmen anbelangt, entweder zum ursprünglichen
-Zielflughafen des Luftfahrzeugs oder Zielhafen des Schiffes oder, wenn dies
-aus technischen Gründen nicht möglich ist, zu einem anderen günstig gelegenen Flughafen oder Hafen weiterfliegen beziehungsweise weiterfahren.
+sobald alle von der zuständigen Behörde angeordneten Gesundheitsmassnahmen durchgeführt worden sind, kann das Luftfahrzeug oder Schiff, was diese Gesundheitsmassnahmen anbelangt, entweder zum ursprünglichen Zielflughafen des Luftfahrzeugs oder Zielhafen des Schiffes oder, wenn dies aus
+technischen Gründen nicht möglich ist, zu einem anderen günstig gelegenen
+Flughafen oder Hafen weiterfliegen beziehungsweise weiterfahren.
 
 (6) Ungeachtet der Bestimmungen dieses Artikels kann der Schiffskapitän oder der
 verantwortliche Luftfahrzeugführer die für die Gesundheit und Sicherheit der an
@@ -1458,6 +1412,12 @@ Gesundheit
 Vorbehaltlich des Artikels 43 oder wenn dies durch geltende völkerrechtliche Übereinkünfte gestattet ist, kann ein verdächtiger Reisender, der bei Ankunft unter Beobachtung zum Schutz der öffentlichen Gesundheit gestellt wird, eine internationale
 Reise fortsetzen, wenn er keine unmittelbare Gefahr für die öffentliche Gesundheit
 darstellt und der Vertragsstaat die zuständige Behörde der Grenzübergangsstelle am
+27
+
+0.818.103
+
+Krankheitsbekämpfung
+
 Bestimmungsort, sofern bekannt, über seine erwartete Ankunft informiert. Bei seiner
 Ankunft meldet sich der Reisende bei dieser Behörde.
 Art. 31
@@ -1468,12 +1428,6 @@ Gesundheitsmassnahmen bei der Einreise von Reisenden
 eines Vertragsstaats nicht verlangt; diese Vorschriften hindern die Vertragsstaaten –
 vorbehaltlich der Artikel 32, 42 und 45 – aber nicht daran, eine ärztliche Untersuchung, Impfung oder andere Prophylaxe oder den Nachweis einer Impfung oder
 anderen Prophylaxe zu verlangen:
-27
-
-0.818.103
-
-Krankheitsbekämpfung
-
 a)
 
 um nötigenfalls festzustellen, ob eine Gefahr für die öffentliche Gesundheit
@@ -1520,14 +1474,16 @@ Art. 32
 
 Behandlung von Reisenden
 
-Bei der Durchführung von Gesundheitsmassnahmen nach diesen Vorschriften
-behandeln die Vertragsstaaten Reisende unter Achtung ihrer Würde, der Menschenrechte und Grundfreiheiten und beschränken mit derartigen Massnahmen verbundene Unannehmlichkeiten oder Leiden auf ein Mindestmass; hierzu gehört es:
+Bei der Durchführung von Gesundheitsmassnahmen nach diesen Vorschriften behandeln die Vertragsstaaten Reisende unter Achtung ihrer Würde, der Menschenrechte und Grundfreiheiten und beschränken mit derartigen Massnahmen verbundene Unannehmlichkeiten oder Leiden auf ein Mindestmass; hierzu gehört es:
+a)
 
 28
 
-a)
-
 Reisende höflich und respektvoll zu behandeln;
+
+Internationale Gesundheitsvorschriften (2005)
+
+0.818.103
 
 b)
 
@@ -1537,14 +1493,8 @@ Reisenden zu berücksichtigen; und
 c)
 
 Reisenden, die unter Quarantäne gestellt, abgesondert oder ärztlicher Untersuchung oder anderen Verfahren zum Schutz der öffentlichen Gesundheit
-unterzogen sind, in angemessener Weise Lebensmittel und Wasser, Unterkunft und Kleidung, Schutz des Gepäcks und anderer Habe, ärztliche
-Behandlung, Mittel zur nötigen Kommunikation möglichst in einer für sie
-verständlichen Sprache und andere geeignete Hilfe zur Verfügung zu stellen
+unterzogen sind, in angemessener Weise Lebensmittel und Wasser, Unterkunft und Kleidung, Schutz des Gepäcks und anderer Habe, ärztliche Behandlung, Mittel zur nötigen Kommunikation möglichst in einer für sie verständlichen Sprache und andere geeignete Hilfe zur Verfügung zu stellen
 oder stellen zu lassen.
-
-Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
 
 Kapitel IV
 Besondere Bestimmungen für Güter, Container und ContainerVerladeplätze
@@ -1560,11 +1510,11 @@ Art. 34
 
 Container und Container-Verladeplätze
 
-(1) Die Vertragsstaaten tragen nach Möglichkeit dafür Sorge, dass ContainerVerlader Container für den internationalen Verkehr benutzen, die insbesondere
-während des Beladens von Infektions- oder Verseuchungsquellen, einschliesslich
-Vektoren und Erregerreservoirs13, freigehalten werden.
-(2) Die Vertragsstaaten tragen nach Möglichkeit dafür Sorge, dass ContainerVerladeplätze von Infektions- oder Verseuchungsquellen, einschliesslich Vektoren
-und Erregerreservoirs14, freigehalten werden.
+(1) Die Vertragsstaaten tragen nach Möglichkeit dafür Sorge, dass Container-Verlader Container für den internationalen Verkehr benutzen, die insbesondere während
+des Beladens von Infektions- oder Verseuchungsquellen, einschliesslich Vektoren
+und Erregerreservoirs13, freigehalten werden.
+(2) Die Vertragsstaaten tragen nach Möglichkeit dafür Sorge, dass Container-Verladeplätze von Infektions- oder Verseuchungsquellen, einschliesslich Vektoren und
+Erregerreservoirs14, freigehalten werden.
 (3) Ist der Umfang des internationalen Container-Verkehrs nach Auffassung eines
 Vertragsstaats gross genug, so ergreifen die zuständigen Behörden alle mit diesen
 Vorschriften vereinbaren und durchführbaren Massnahmen, einschliesslich der
@@ -1574,6 +1524,18 @@ Vorschriften enthaltenen Verpflichtungen erfüllt werden.
 (4) An den Container-Verladeplätzen stehen nach Möglichkeit Einrichtungen zur
 Überprüfung und Absonderung von Containern zur Verfügung.
 (5) Container-Empfänger und -Absender bemühen sich nach besten Kräften, Kreuzverseuchungen beim Mehrzweck-Beladen von Containern zu vermeiden.
+
+13
+14
+
+D: Herd; A: Herd
+D: Herd; A: Herd
+
+29
+
+0.818.103
+
+Krankheitsbekämpfung
 
 Teil VI
 Gesundheitsdokumente
@@ -1587,28 +1549,17 @@ verlangt werden; Voraussetzung hierfür ist allerdings, dass dieser Artikel wede
 Reisende anzuwenden ist, die einen vorübergehenden oder ständigen Aufenthalt
 anstreben, noch auf Dokumentenerfordernisse betreffend den Zustand von Gütern
 oder Fracht im internationalen Handel im Hinblick auf die öffentliche Gesundheit,
-13
-14
-
-D: Herd; A: Herd
-D: Herd; A: Herd
-
-29
-
-0.818.103
-
-Krankheitsbekämpfung
-
-die geltenden völkerrechtlichen Übereinkünften entsprechen. Die zuständige
-Behörde kann Reisende ersuchen, Formulare mit Kontaktinformationen und Fragebögen über die Gesundheit der Reisenden auszufüllen, vorausgesetzt, die in Artikel 23 festgelegten Anforderungen sind erfüllt.
+die geltenden völkerrechtlichen Übereinkünften entsprechen. Die zuständige Behörde kann Reisende ersuchen, Formulare mit Kontaktinformationen und Fragebögen
+über die Gesundheit der Reisenden auszufüllen, vorausgesetzt, die in Artikel 23
+festgelegten Anforderungen sind erfüllt.
 Art. 36
 
 Impfbescheinigungen oder Bescheinigungen über andere
 Prophylaxemassnahmen
 
 (1) Impfstoffe und andere Prophylaxemassnahmen für Reisende, die nach diesen
-Vorschriften oder Empfehlungen angewandt werden, sowie die zugehörigen
-Bescheinigungen müssen im Hinblick auf bestimmte Krankheiten den Bestimmungen der Anlage 6 und, wenn anwendbar, denen der Anlage 7 entsprechen.
+Vorschriften oder Empfehlungen angewandt werden, sowie die zugehörigen Bescheinigungen müssen im Hinblick auf bestimmte Krankheiten den Bestimmungen
+der Anlage 6 und, wenn anwendbar, denen der Anlage 7 entsprechen.
 (2) Einem Reisenden, der sich im Besitz einer im Einklang mit Anlage 6 und, wenn
 anwendbar, Anlage 7 ausgestellten Impfbescheinigung oder Bescheinigung über
 eine andere Prophylaxemassnahme befindet, darf die Einreise aufgrund der Krankheit, auf die sich die Bescheinigung bezieht, nicht verweigert werden, auch wenn er
@@ -1621,13 +1572,20 @@ Seegesundheitserklärung
 
 (1) Der Kapitän eines Schiffes hat vor der Ankunft im ersten Anlaufhafen des
 Hoheitsgebiets eines Vertragsstaats den Gesundheitszustand der an Bord befindlichen Personen festzustellen und bei der Ankunft – oder vor der Ankunft, sofern das
-Schiff entsprechend ausgerüstet ist und der Vertragsstaat eine solche Vorausbescheinigung verlangt – eine Seegesundheitserklärung auszufüllen und der zuständigen Behörde dieses Hafens zu übergeben, es sei denn, dass dieser Vertragsstaat
-dies nicht verlangt; diese Erklärung ist vom Schiffsarzt gegenzuzeichnen, sofern sich
-ein solcher an Bord befindet.
+Schiff entsprechend ausgerüstet ist und der Vertragsstaat eine solche Vorausbescheinigung verlangt – eine Seegesundheitserklärung auszufüllen und der zuständigen Behörde dieses Hafens zu übergeben, es sei denn, dass dieser Vertragsstaat dies
+nicht verlangt; diese Erklärung ist vom Schiffsarzt gegenzuzeichnen, sofern sich ein
+solcher an Bord befindet.
 (2) Der Kapitän eines Schiffes oder der gegebenenfalls an Bord befindliche Schiffsarzt haben alle von der zuständigen Behörde verlangten Informationen über die
 gesundheitlichen Verhältnisse an Bord während der internationalen Reise zu geben.
 (3) Die Seegesundheitserklärung muss dem in Anlage 8 vorgesehenen Muster
 entsprechen.
+
+30
+
+Internationale Gesundheitsvorschriften (2005)
+
+0.818.103
+
 (4) Ein Vertragsstaat kann beschliessen:
 a)
 
@@ -1642,14 +1600,7 @@ von Schiffen zu verlangen, die anderweitig Träger von Infektionen oder
 Verseuchungen sein könnten.
 
 Der Vertragsstaat informiert die Reedereien oder deren Vertreter über diese Erfordernisse.
-
-30
-
-Internationale Gesundheitsvorschriften (2005)
-
 Art. 38
-
-0.818.103
 
 Allgemeine Erklärung für Luftfahrzeuge, Abschnitt über Gesundheit
 
@@ -1680,26 +1631,26 @@ Art. 39
 
 Schiffshygienebescheinigungen
 
-(1) Bescheinigungen über die Befreiung von der Schiffshygienekontrolle und
-Bescheinigungen über die Schiffshygienekontrolle gelten für die Dauer von höchstens sechs Monaten. Diese Frist kann um einen Monat verlängert werden, wenn die
+(1) Bescheinigungen über die Befreiung von der Schiffshygienekontrolle und Bescheinigungen über die Schiffshygienekontrolle gelten für die Dauer von höchstens
+sechs Monaten. Diese Frist kann um einen Monat verlängert werden, wenn die
 Überprüfung oder die erforderlichen Bekämpfungsmassnahmen in dem Hafen nicht
 durchgeführt werden können.
-(2) Wird keine gültige Bescheinigung über die Befreiung von der Schiffshygienekontrolle beziehungsweise Bescheinigung über die Schiffshygienekontrolle vorgelegt oder werden an Bord eines Schiffes Anzeichen für eine Gefahr für die öffentliche Gesundheit festgestellt, so kann der Vertragsstaat wie in Artikel 27 Absatz 1
-vorgesehen verfahren.
-(3) Die in diesem Artikel genannten Bescheinigungen müssen dem Muster in
-Anlage 3 entsprechen.
-(4) Soweit möglich werden Bekämpfungsmassnahmen dann durchgeführt, wenn
-Schiff und Laderäume leer sind. Bei ballastführenden Schiffen werden sie vor dem
-Beladen durchgeführt.
-(5) Sind Bekämpfungsmassnahmen erforderlich und wurden sie zufrieden stellend
-durchgeführt, so stellt die zuständige Behörde eine Bescheinigung über die Schiffshygienekontrolle aus, in der die festgestellten Anzeichen und die durchgeführten
-Bekämpfungsmassnahmen vermerkt sind.
+
 31
 
 0.818.103
 
 Krankheitsbekämpfung
 
+(2) Wird keine gültige Bescheinigung über die Befreiung von der Schiffshygienekontrolle beziehungsweise Bescheinigung über die Schiffshygienekontrolle vorgelegt oder werden an Bord eines Schiffes Anzeichen für eine Gefahr für die öffentliche Gesundheit festgestellt, so kann der Vertragsstaat wie in Artikel 27 Absatz 1
+vorgesehen verfahren.
+(3) Die in diesem Artikel genannten Bescheinigungen müssen dem Muster in Anlage 3 entsprechen.
+(4) Soweit möglich werden Bekämpfungsmassnahmen dann durchgeführt, wenn
+Schiff und Laderäume leer sind. Bei ballastführenden Schiffen werden sie vor dem
+Beladen durchgeführt.
+(5) Sind Bekämpfungsmassnahmen erforderlich und wurden sie zufrieden stellend
+durchgeführt, so stellt die zuständige Behörde eine Bescheinigung über die Schiffshygienekontrolle aus, in der die festgestellten Anzeichen und die durchgeführten
+Bekämpfungsmassnahmen vermerkt sind.
 (6) Die zuständige Behörde kann in jedem nach Artikel 20 benannten Hafen eine
 Bescheinigung über die Befreiung von der Schiffshygienekontrolle ausstellen, wenn
 sie sich vergewissert hat, dass das Schiff frei von Infektionen und Verseuchungen
@@ -1724,15 +1675,23 @@ Vorschriften keine Gebühren für folgende Massnahmen zum Schutz der öffentlich
 Gesundheit erheben:
 a)
 
-für eine in diesen Vorschriften vorgesehene ärztliche Untersuchung oder
-eine zusätzliche Untersuchung, die dieser Vertragsstaat zur Feststellung des
+15
+
+32
+
+für eine in diesen Vorschriften vorgesehene ärztliche Untersuchung oder eine zusätzliche Untersuchung, die dieser Vertragsstaat zur Feststellung des
 Gesundheitszustands des untersuchten Reisenden verlangen kann;
+
+D: Herd; A: Herd
+
+Internationale Gesundheitsvorschriften (2005)
+
+0.818.103
 
 b)
 
-für eine bei einem Reisenden bei Ankunft durchgeführte Impfung oder
-andere Prophylaxe, die kein veröffentlichtes Erfordernis ist oder ein Erfordernis ist, das weniger als zehn Tage vor Durchführung der Impfung oder
-der anderen Prophylaxe veröffentlicht wurde;
+für eine bei einem Reisenden bei Ankunft durchgeführte Impfung oder andere Prophylaxe, die kein veröffentlichtes Erfordernis ist oder ein Erfordernis
+ist, das weniger als zehn Tage vor Durchführung der Impfung oder der anderen Prophylaxe veröffentlicht wurde;
 
 c)
 
@@ -1749,19 +1708,7 @@ Reisenden begleitet.
 
 (2) Die Vertragsstaaten können Gebühren für andere als die in Absatz 1 erwähnten
 Gesundheitsmassnahmen erheben, einschliesslich jener Massnahmen, die hauptsächlich im Interesse des Reisenden sind.
-
-15
-
-32
-
-D: Herd; A: Herd
-
-Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
-
-(3) Werden für die nach diesen Vorschriften erfolgende Anwendung dieser
-Gesundheitsmassnahmen auf Reisende Gebühren erhoben, so richten sich diese nach
+(3) Werden für die nach diesen Vorschriften erfolgende Anwendung dieser Gesundheitsmassnahmen auf Reisende Gebühren erhoben, so richten sich diese nach
 einem einzigen in dem betreffenden Vertragsstaat geltenden Tarif, und jede Gebühr:
 a)
 
@@ -1789,8 +1736,7 @@ b)
 von beteiligten Versicherungen.
 
 (6) Reisenden oder Beförderern darf nicht die Möglichkeit verweigert werden, das
-Hoheitsgebiet eines Vertragsstaats zu verlassen, wenn die in Absatz 1 oder 2
-genannten Gebühren noch nicht bezahlt wurden.
+Hoheitsgebiet eines Vertragsstaats zu verlassen, wenn die in Absatz 1 oder 2 genannten Gebühren noch nicht bezahlt wurden.
 Art. 41
 
 Gebühren für Gepäck, Fracht, Container, Beförderungsmittel,
@@ -1807,7 +1753,12 @@ b)
 
 darf die tatsächlichen Kosten der Dienstleistung nicht übersteigen; und
 
+33
+
+0.818.103
 c)
+
+Krankheitsbekämpfung
 
 muss ohne Unterschied bezüglich der Staatszugehörigkeit, der Flagge, des
 Registers oder der Eigentumsverhältnisse des Gepäcks, der Fracht, der Container, der Beförderungsmittel, der Güter oder der Postpakete erhoben werden. Insbesondere wird kein Unterschied zwischen inländischen und ausländischen Gepäck- oder Frachtstücken, Containern, Beförderungsmitteln,
@@ -1815,12 +1766,6 @@ Gütern oder Postpaketen gemacht.
 
 (2) Der Tarif und jede Änderung des Tarifs sind mindestens zehn Tage vor ihrem
 Inkrafttreten zu veröffentlichen.
-
-33
-
-0.818.103
-
-Krankheitsbekämpfung
 
 Teil VIII
 Allgemeine Bestimmungen
@@ -1839,7 +1784,7 @@ mit ihren einschlägigen innerstaatlichen Rechtsvorschriften und ihren völkerre
 Gesundheit oder gesundheitliche Notlagen von internationaler Tragweite Gesundheitsmassnahmen durchzuführen, die:
 a)
 
-das gleiche oder ein höheres Mass an Gesundheitsschutz wie WHOEmpfehlungen erreichen; oder
+das gleiche oder ein höheres Mass an Gesundheitsschutz wie WHO-Empfehlungen erreichen; oder
 
 b)
 
@@ -1854,6 +1799,9 @@ erreichen würden.
 oder zusätzliche Gesundheitsmassnahmen nach Artikel 23 Absatz 2, Artikel 27
 Absatz 1, Artikel 28 Absatz 2 und Artikel 31 Absatz 2 Buchstabe c durchgeführt
 werden, richten sich die Vertragsstaaten nach:
+
+34
+
 a)
 
 wissenschaftlichen Grundsätzen;
@@ -1866,7 +1814,11 @@ ist – den verfügbaren Informationen, einschliesslich solcher der WHO und
 anderer einschlägiger zwischenstaatlicher Organisationen und internationaler
 Organe; und
 
+Internationale Gesundheitsvorschriften (2005)
+
 c)
+
+0.818.103
 
 verfügbaren spezifischen Anleitungen oder Ratschlägen der WHO.
 
@@ -1876,12 +1828,6 @@ WHO eine auf die öffentliche Gesundheit gestützte Begründung und einschlägig
 wissenschaftliche Informationen dazu. Die WHO gibt diese Informationen an andere
 Vertragsstaaten weiter und gibt Informationen über die durchgeführten Gesundheitsmassnahmen weiter. Im Sinne dieses Artikels bedeutet eine erhebliche Beeinträchtigung im Allgemeinen die Verweigerung der Ein- oder Abreise von internationalen Reisenden, Gepäck, Fracht, Containern, Beförderungsmitteln, Gütern und
 dergleichen oder ihre Verzögerung um mehr als 24 Stunden.
-34
-
-Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
-
 (4) Nach Bewertung der in Übereinstimmung mit den Absätzen 3 und 5 zur Verfügung gestellten Informationen und anderer einschlägiger Informationen kann die
 WHO verlangen, dass der betreffende Vertragsstaat die Anwendung der Massnahmen erneut überdenkt.
 (5) Ein Vertragsstaat, der in den Absätzen 1 und 2 genannte zusätzliche Gesundheitsmassnahmen durchführt, die den internationalen Verkehr erheblich beeinträchtigen, informiert die WHO innerhalb von 48 Stunden nach Durchführung über diese
@@ -1918,7 +1864,12 @@ c)
 der Erschliessung finanzieller Mittel zur Erleichterung der Erfüllung ihrer
 Verpflichtungen aufgrund dieser Vorschriften; und
 
+35
+
+0.818.103
 d)
+
+Krankheitsbekämpfung
 
 der Formulierung von Entwürfen für Gesetze und andere Rechts- und Verwaltungsvorschriften für die Durchführung dieser Vorschriften.
 
@@ -1934,12 +1885,7 @@ b)
 bei der Bereitstellung oder Erleichterung technischer Zusammenarbeit und
 logistischer Unterstützung den Vertragsstaaten gegenüber; und
 
-35
-
-0.818.103
 c)
-
-Krankheitsbekämpfung
 
 bei der Erschliessung finanzieller Mittel, um Entwicklungsländer bei der
 Schaffung, der Stärkung und der Aufrechterhaltung der in Anlage 1 vorgesehenen Kapazitäten zu unterstützen.
@@ -1979,14 +1925,6 @@ nicht länger als erforderlich aufbewahrt werden.
 
 (3) Auf Ersuchen stellt die WHO soweit durchführbar Einzelpersonen ihre in diesem Artikel erwähnten personenbezogenen Daten in verständlicher Form zur Verfügung, und zwar ohne unangemessene Verzögerungen oder Kosten, und ermöglicht
 nötigenfalls eine Korrektur.
-Art. 46
-
-Transport und Handhabung von biologischen Stoffen, Reagenzien
-und Materialien für Diagnosezwecke
-
-Die Vertragsstaaten erleichtern vorbehaltlich des innerstaatlichen Rechts und unter
-Berücksichtigung einschlägiger internationaler Leitlinien den Transport, die Einund Ausfuhr, die Verarbeitung und Entsorgung biologischer Stoffe und diagnostischer Proben, Reagenzien und anderer diagnostischer Materialien für die Zwecke
-von Bestätigungen und Gesundheitsschutzmassnahmen aufgrund dieser Vorschriften.
 
 16
 
@@ -1996,7 +1934,16 @@ D: zweiseitig, A: zweiseitig
 
 Internationale Gesundheitsvorschriften (2005)
 
+Art. 46
+
 0.818.103
+
+Transport und Handhabung von biologischen Stoffen, Reagenzien
+und Materialien für Diagnosezwecke
+
+Die Vertragsstaaten erleichtern vorbehaltlich des innerstaatlichen Rechts und unter
+Berücksichtigung einschlägiger internationaler Leitlinien den Transport, die Einund Ausfuhr, die Verarbeitung und Entsorgung biologischer Stoffe und diagnostischer Proben, Reagenzien und anderer diagnostischer Materialien für die Zwecke
+von Bestätigungen und Gesundheitsschutzmassnahmen aufgrund dieser Vorschriften.
 
 Teil IX
 Die IGV-Sachverständigenliste, der Notfallausschuss und der
@@ -2035,7 +1982,12 @@ b)
 ob eine gesundheitliche Notlage von internationaler Tragweite nicht mehr
 besteht;
 
+37
+
+0.818.103
 c)
+
+Krankheitsbekämpfung
 
 über die vorgeschlagene Herausgabe, Änderung, Verlängerung oder Aufhebung zeitlich befristeter Empfehlungen.
 
@@ -2045,13 +1997,6 @@ Ereignisses und seiner Folgen zu gewährleisten. Der Generaldirektor wählt die
 Mitglieder des Notfallausschusses auf der Grundlage der für eine bestimmte Sitzung
 erforderlichen Fachkenntnis und Erfahrung und unter gebührender Berücksichtigung
 der Grundsätze gerechter geographischer Vertretung aus. Mindestens ein Mitglied
-
-37
-
-0.818.103
-
-Krankheitsbekämpfung
-
 des Notfallausschusses soll ein Sachverständiger sein, der von einem Vertragsstaat
 benannt wurde, in dessen Hoheitsgebiet das Ereignis auftritt.
 (3) Der Generaldirektor kann von sich aus oder auf Ersuchen des Notfallausschusses einen oder mehrere technische Sachverständige zur Beratung des Ausschusses
@@ -2073,22 +2018,19 @@ mit. Der betreffende Vertragsstaat kann jedoch nicht um eine Verschiebung der
 Sitzung des Notfallausschusses zur Vorlage seiner Stellungnahme ersuchen.
 (5) Die Stellungnahme des Notfallausschusses wird dem Generaldirektor zur Prüfung übermittelt. Der Generaldirektor trifft die endgültige Entscheidung hinsichtlich
 dieser Angelegenheiten.
-(6) Der Generaldirektor teilt den Vertragsstaaten die Entscheidung und die
-Beendigung einer gesundheitlichen Notlage von internationaler Tragweite, die vom
-betreffenden Vertragsstaat ergriffenen Gesundheitsmassnahmen, zeitlich befristete
-Empfehlungen sowie die Änderung, Verlängerung und Aufhebung solcher Empfehlungen zusammen mit der Stellungnahme des Notfallausschusses mit. Der Generaldirektor informiert die Beförderer über die Vertragsstaaten und die einschlägigen
+(6) Der Generaldirektor teilt den Vertragsstaaten die Entscheidung und die Beendigung einer gesundheitlichen Notlage von internationaler Tragweite, die vom betreffenden Vertragsstaat ergriffenen Gesundheitsmassnahmen, zeitlich befristete Empfehlungen sowie die Änderung, Verlängerung und Aufhebung solcher Empfehlungen zusammen mit der Stellungnahme des Notfallausschusses mit. Der General38
+
+Internationale Gesundheitsvorschriften (2005)
+
+0.818.103
+
+direktor informiert die Beförderer über die Vertragsstaaten und die einschlägigen
 internationalen Organe über diese vorläufigen Empfehlungen einschliesslich ihrer
 Änderung, Verlängerung oder Aufhebung. Der Generaldirektor veröffentlicht diese
 Informationen und Empfehlungen anschliessend.
 (7) Die Vertragsstaaten, in deren Hoheitsgebiet das Ereignis eingetreten ist, können
 dem Generaldirektor die Beendigung einer gesundheitlichen Notlage von internationaler Tragweite und/oder die Aufhebung der vorläufigen Empfehlungen vorschlagen
 und diesen Vorschlag dem Notfallausschuss vorlegen.
-
-38
-
-Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
 
 Kapitel III
 Der Prüfungsausschuss
@@ -2109,8 +2051,7 @@ die fachliche Beratung des Generaldirektors in Bezug auf ständige Empfehlungen 
 
 c)
 
-die fachliche Beratung des Generaldirektors in allen dem Ausschuss von
-diesem unterbreiteten Angelegenheiten in Bezug auf die Wirksamkeit dieser
+die fachliche Beratung des Generaldirektors in allen dem Ausschuss von diesem unterbreiteten Angelegenheiten in Bezug auf die Wirksamkeit dieser
 Vorschriften.
 
 (2) Der Prüfungsausschuss wird als Sachverständigenausschuss betrachtet und
@@ -2128,7 +2069,13 @@ Grundlage gerechter geographischer Vertretung, der Geschlechtergleichstellung, d
 Gleichgewichts von Sachverständigen aus entwickelten und Entwicklungsländern,
 der Vertretung vielfältiger wissenschaftlicher Auffassungen, Ansätze und praktischer Erfahrungen in unterschiedlichen Teilen der Welt und eines angemessenen
 Gleichgewichts verschiedener Disziplinen aus.
+
+39
+
+0.818.103
 Art. 51
+
+Krankheitsbekämpfung
 
 Geschäftsführung
 
@@ -2138,13 +2085,7 @@ und abstimmenden Mitglieder gefasst.
 deren Sonderorganisationen und andere einschlägige zwischenstaatliche Organisationen und nichtstaatliche Organisationen mit offiziellen Beziehungen zur WHO auf,
 Vertreter für die Teilnahme an den Ausschusstagungen zu ernennen. Diese Vertreter
 können Mitteilungen vorlegen und mit Zustimmung des Vorsitzenden Stellungnahmen zu den Verhandlungsgegenständen abgeben. Sie sind nicht stimmberechtigt.
-
-39
-
-0.818.103
 Art. 52
-
-Krankheitsbekämpfung
 
 Berichte
 
@@ -2181,14 +2122,17 @@ jeder Vertragsstaat kann dem Prüfungsausschuss sachdienliche Informationen zur 
 c)
 
 der Generaldirektor kann Vertragsstaaten, zwischenstaatliche Organisationen oder nichtstaatliche Organisationen mit offiziellen Beziehungen zur
-WHO ersuchen, dem Prüfungsausschuss nach dessen Angaben in ihrem
-Besitz befindliche Informationen über den Gegenstand der vorgeschlagenen
+WHO ersuchen, dem Prüfungsausschuss nach dessen Angaben in ihrem Besitz befindliche Informationen über den Gegenstand der vorgeschlagenen
 ständigen Empfehlung zur Verfügung zu stellen;
 
 d)
 
 der Generaldirektor kann auf Antrag des Prüfungsausschusses oder von sich
 aus einen oder mehrere technische Sachverständige zur Beratung des Prüfungsausschusses benennen. Diese sind nicht stimmberechtigt;
+
+Internationale Gesundheitsvorschriften (2005)
+
+0.818.103
 
 e)
 
@@ -2203,10 +2147,6 @@ mit; ferner übermittelt er die Stellungnahmen des Prüfungsausschusses;
 g)
 
 ständige Empfehlungen werden vom Generaldirektor der nächsten Gesundheitsversammlung zur Prüfung vorgelegt.
-
-Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
 
 Teil X
 Schlussbestimmungen
@@ -2228,8 +2168,7 @@ Art. 55
 Änderungen
 
 (1) Änderungen dieser Vorschriften können von jedem Vertragsstaat oder vom
-Generaldirektor vorgeschlagen werden. Diese Änderungsvorschläge werden der
-Gesundheitsversammlung zur Prüfung vorgelegt.
+Generaldirektor vorgeschlagen werden. Diese Änderungsvorschläge werden der Gesundheitsversammlung zur Prüfung vorgelegt.
 (2) Der Wortlaut jedes Änderungsvorschlags wird allen Vertragsstaaten durch den
 Generaldirektor mindestens vier Monate vor der Gesundheitsversammlung, auf der
 er zur Beratung vorgeschlagen wird, übermittelt.
@@ -2238,7 +2177,13 @@ diesem Artikel beschlossen werden, treten für alle Vertragsstaaten unter densel
 Bedingungen und vorbehaltlich derselben Rechte und Pflichten in Kraft, wie sie in
 Artikel 22 der Satzung der WHO und in den Artikeln 59–64 dieser Vorschriften
 vorgesehen sind.
+
+41
+
+0.818.103
 Art. 56
+
+Krankheitsbekämpfung
 
 Beilegung von Streitigkeiten
 
@@ -2251,13 +2196,6 @@ bemühen.
 (2) Wird die Streitigkeit nicht durch eines der in Absatz 1 beschriebenen Mittel
 beigelegt, so können die beteiligten Vertragsstaaten vereinbaren, die Streitigkeit an
 den Generaldirektor zu verweisen, der sich nach besten Kräften bemüht, sie beizulegen.
-
-41
-
-0.818.103
-
-Krankheitsbekämpfung
-
 (3) Ein Vertragsstaat kann dem Generaldirektor jederzeit schriftlich erklären, dass
 er ein Schiedsverfahren in Bezug auf alle Streitigkeiten über die Auslegung oder
 Anwendung dieser Vorschriften, deren Streitpartei er ist, oder in Bezug auf eine
@@ -2270,8 +2208,7 @@ und endgültig an. Der Generaldirektor unterrichtet die Gesundheitsversammlung
 gegebenenfalls über derartige Schritte.
 4) Diese Vorschriften beeinträchtigen nicht die Rechte von Vertragsstaaten aus
 völkerrechtlichen Übereinkünften, deren Vertragspartei sie sind, von den Streitbeilegungsmechanismen anderer zwischenstaatlicher Organisationen oder von aufgrund
-völkerrechtlicher Übereinkünfte eingerichteter Streitbeilegungsmechanismen
-Gebrauch zu machen.
+völkerrechtlicher Übereinkünfte eingerichteter Streitbeilegungsmechanismen Gebrauch zu machen.
 (5) Im Fall einer Streitigkeit zwischen der WHO und einem oder mehreren Vertragsstaaten über die Auslegung oder Anwendung dieser Vorschriften wird die
 Angelegenheit an die Gesundheitsversammlung verwiesen.
 Art. 57
@@ -2288,6 +2225,10 @@ erleichtern, und zwar insbesondere im Hinblick auf:
 
 42
 
+Internationale Gesundheitsvorschriften (2005)
+
+0.818.103
+
 a)
 
 den unmittelbaren und raschen Austausch von für die öffentliche Gesundheit
@@ -2295,8 +2236,7 @@ relevanten Informationen zwischen benachbarten Hoheitsgebieten verschiedener Sta
 
 b)
 
-die im internationalen Küstenverkehr und im internationalen Verkehr in
-Gewässern innerhalb ihres Hoheitsgebiets anzuwendenden Gesundheitsmassnahmen;
+die im internationalen Küstenverkehr und im internationalen Verkehr in Gewässern innerhalb ihres Hoheitsgebiets anzuwendenden Gesundheitsmassnahmen;
 
 c)
 
@@ -2309,12 +2249,7 @@ menschlicher Überreste durch eigens auf diesen Zweck abgestimmte Beförderungsm
 
 e)
 
-die Entrattung, Befreiung von Insekten, Desinfektion, Entseuchung oder
-andere Behandlung, um Güter von Krankheitserregern zu befreien.
-
-Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
+die Entrattung, Befreiung von Insekten, Desinfektion, Entseuchung oder andere Behandlung, um Güter von Krankheitserregern zu befreien.
 
 (3) Unbeschadet ihrer Verpflichtungen nach diesen Vorschriften wenden Vertragsstaaten, die Mitglieder einer Organisation der regionalen Wirtschaftsintegration sind,
 in ihren gegenseitigen Beziehungen die in dieser Organisation der regionalen Wirtschaftsintegration in Kraft befindlichen gemeinsamen Regelungen an.
@@ -2336,8 +2271,7 @@ Haag am 12. April 1933;
 
 c)
 
-Internationales Abkommen über die Abschaffung der Gesundheitspässe,
-unterzeichnet in Paris am 22. Dezember 1934;
+Internationales Abkommen über die Abschaffung der Gesundheitspässe, unterzeichnet in Paris am 22. Dezember 1934;
 
 d)
 
@@ -2362,6 +2296,11 @@ des Internationalen Sanitätsabkommens vom 12. April 1933, zur Unterzeichnung au
 h)
 
 Protokoll vom 23. April 1946 zur Verlängerung des Internationalen Sanitätsabkommens von 1944, unterzeichnet in Washington;
+43
+
+0.818.103
+
+Krankheitsbekämpfung
 
 i)
 
@@ -2380,19 +2319,7 @@ Internationale Gesundheitsvorschriften von 196918 und die Änderungen von
 (2) Der in Havanna am 14. November 1924 unterzeichnete Panamerikanische
 Kodex des Gesundheitswesens bleibt mit Ausnahme der Artikel 2, 9, 10, 11, 16–53,
 61 und 62, auf welche der einschlägige Teil des Absatzes 1 des vorliegenden Artikels Anwendung findet, in Kraft.
-
-17
-18
-
-SR 0.818.101
-SR 0.818.102
-
-43
-
-0.818.103
 Art. 59
-
-Krankheitsbekämpfung
 
 Inkrafttreten; Frist für Ablehnungen oder Vorbehalte
 
@@ -2419,14 +2346,24 @@ dieser Vorschriften ist; für ihn treten die Vorschriften wie in Artikel 60 vorg
 
 d)
 
-einen Staat, der nicht Mitglied der WHO ist und diese Vorschriften
-annimmt; für ihn treten sie nach Artikel 64 Absatz 1 in Kraft.
+einen Staat, der nicht Mitglied der WHO ist und diese Vorschriften annimmt; für ihn treten sie nach Artikel 64 Absatz 1 in Kraft.
 
-(3) Ist ein Staat nicht in der Lage, seine innerstaatlichen Rechts- und Verwaltungsregelungen innerhalb der in Absatz 2 genannten Frist vollständig an diese Vorschriften anzupassen, so legt dieser Staat innerhalb der in Absatz 1 genannten Frist dem
-Generaldirektor eine Erklärung hinsichtlich der noch ausstehenden Anpassungen
-vor; diese nimmt er spätestens zwölf Monate nach Inkrafttreten dieser Vorschriften
-für diesen Vertragsstaat vor.
+(3) Ist ein Staat nicht in der Lage, seine innerstaatlichen Rechts- und Verwaltungsregelungen innerhalb der in Absatz 2 genannten Frist vollständig an diese Vorschriften anzupassen, so legt dieser Staat innerhalb der in Absatz 1 genannten Frist
+dem Generaldirektor eine Erklärung hinsichtlich der noch ausstehenden Anpassungen vor; diese nimmt er spätestens zwölf Monate nach Inkrafttreten dieser Vorschriften für diesen Vertragsstaat vor.
+
+17
+18
+
+44
+
+SR 0.818.101
+SR 0.818.102
+
+Internationale Gesundheitsvorschriften (2005)
+
 Art. 60
+
+0.818.103
 
 Neue Mitgliedstaaten der WHO
 
@@ -2445,12 +2382,6 @@ Notifiziert ein Staat dem Generaldirektor seine Ablehnung dieser Vorschriften od
 einer Änderung derselben innerhalb der in Artikel 59 Absatz 1 vorgesehenen Frist,
 so treten diese Vorschriften oder die betreffende Änderung in Bezug auf diesen Staat
 nicht in Kraft. Alle in Artikel 58 aufgeführten internationalen Sanitätsabkommen
-44
-
-Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
-
 oder Gesundheitsvorschriften, deren Vertragspartei ein solcher Staat bereits ist,
 bleiben für diesen Staat in Kraft.
 Art. 62
@@ -2463,8 +2394,7 @@ unvereinbar sein.
 (2) Vorbehalte zu diesen Vorschriften werden dem Generaldirektor je nach Fall in
 Übereinstimmung mit Artikel 59 Absatz 1 und Artikel 60, Artikel 63 Absatz 1 oder
 Artikel 64 Absatz 1 notifiziert. Ein Staat, der nicht Mitglied der WHO ist, notifiziert
-dem Generaldirektor einen Vorbehalt zusammen mit der Notifikation seiner
-Annahme dieser Vorschriften. Staaten, die Vorbehalte anbringen, sollen diese dem
+dem Generaldirektor einen Vorbehalt zusammen mit der Notifikation seiner Annahme dieser Vorschriften. Staaten, die Vorbehalte anbringen, sollen diese dem
 Generaldirektor gegenüber begründen.
 (3) Die Ablehnung eines Teiles dieser Vorschriften gilt als Vorbehalt.
 (4) Der Generaldirektor notifiziert in Übereinstimmung mit Artikel 65 Absatz 2
@@ -2477,11 +2407,16 @@ ihm innerhalb von sechs Monaten einen etwaigen Einspruch gegen den Vorbehalt zu 
 
 b)
 
-die Vertragsstaaten, ihm innerhalb von sechs Monaten einen etwaigen Einspruch gegen den Vorbehalt zu notifizieren, wenn der Vorbehalt nach
-Inkrafttreten dieser Vorschriften angebracht wurde.
+die Vertragsstaaten, ihm innerhalb von sechs Monaten einen etwaigen Einspruch gegen den Vorbehalt zu notifizieren, wenn der Vorbehalt nach Inkrafttreten dieser Vorschriften angebracht wurde.
 
 Staaten, die gegen einen Vorbehalt Einspruch erheben, sollen diesen Einspruch dem
 Generaldirektor gegenüber begründen.
+45
+
+0.818.103
+
+Krankheitsbekämpfung
+
 (5) Nach Ablauf dieser Frist notifiziert der Generaldirektor allen Vertragsstaaten die
 bei ihm zu Vorbehalten eingegangenen Einsprüche. Wurde bis spätestens sechs
 Monate nach dem Tag der in Absatz 4 genannten Notifikation von einem Drittel der
@@ -2490,19 +2425,10 @@ gilt dieser als angenommen; diese Vorschriften treten für den diesen Vorbehalt
 anbringenden Staat nach Massgabe dieses Vorbehalts in Kraft.
 (6) Erhebt mindestens ein Drittel der in Absatz 4 genannten Staaten bis spätestens
 sechs Monate nach dem Tag der in Absatz 4 genannten Notifikation Einspruch
-gegen den Vorbehalt, so notifiziert der Generaldirektor dies dem den Vorbehalt
-anbringenden Staat mit dem Ziel, ihn zur Prüfung einer Rücknahme des Vorbehalts
+gegen den Vorbehalt, so notifiziert der Generaldirektor dies dem den Vorbehalt anbringenden Staat mit dem Ziel, ihn zur Prüfung einer Rücknahme des Vorbehalts
 binnen drei Monaten nach der Notifikation durch den Generaldirektor zu veranlassen.
-(7) Der einen Vorbehalt anbringende Staat erfüllt weiterhin alle sich auf den
-Gegenstand des Vorbehalts beziehenden Verpflichtungen, die er aufgrund der in
-Artikel 58 aufgeführten internationalen Sanitätsabkommen oder Gesundheitsvorschriften übernommen hat.
-
-45
-
-0.818.103
-
-Krankheitsbekämpfung
-
+(7) Der einen Vorbehalt anbringende Staat erfüllt weiterhin alle sich auf den Gegenstand des Vorbehalts beziehenden Verpflichtungen, die er aufgrund der in Artikel 58 aufgeführten internationalen Sanitätsabkommen oder Gesundheitsvorschriften
+übernommen hat.
 (8) Nimmt der den Vorbehalt anbringende Staat den Vorbehalt nicht binnen drei
 Monaten nach dem Tag der in Absatz 6 genannten Notifikation durch den Generaldirektor zurück, so fordert der Generaldirektor eine Stellungnahme des Prüfungsausschusses an, wenn der den Vorbehalt anbringende Staat darum ersucht. Der Prüfungsausschuss berät den Generaldirektor baldmöglichst nach Artikel 50 über die
 praktischen Auswirkungen des Vorbehalts auf die Wirkungsweise dieser Vorschriften.
@@ -2526,10 +2452,15 @@ an; in diesem Fall treten die Vorschriften wie in Artikel 62 vorgesehen in Kraft
 Keinesfalls treten die Vorschriften in Bezug auf diesen Staat vor Ablauf von
 24 Monaten nach dem in Artikel 59 Absatz 1 genannten Tag der Notifikation in
 Kraft.
-(2) Ein Vorbehalt oder ein Teil eines Vorbehalts kann von dem betreffenden Vertragsstaat durch eine an den Generaldirektor gerichtete Notifikation jederzeit
-zurückgenommen werden. In diesen Fällen wird die Rücknahme mit dem Tag des
+(2) Ein Vorbehalt oder ein Teil eines Vorbehalts kann von dem betreffenden Vertragsstaat durch eine an den Generaldirektor gerichtete Notifikation jederzeit zurückgenommen werden. In diesen Fällen wird die Rücknahme mit dem Tag des
 Eingangs der Notifikation beim Generaldirektor wirksam.
+46
+
+Internationale Gesundheitsvorschriften (2005)
+
 Art. 64
+
+0.818.103
 
 Staaten, die nicht Mitglieder der WHO sind
 
@@ -2544,13 +2475,6 @@ wirksam.
 (2) Ein Staat, der nicht Mitglied der WHO ist und der Vertragspartei dieser Vorschriften geworden ist, kann diese jederzeit durch eine an den Generaldirektor zu
 richtende Notifikation, die sechs Monate nach ihrem Eingang bei ihm wirksam wird,
 für sich kündigen. Der Staat, der die Vorschriften gekündigt hat, wendet von dem
-
-46
-
-Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
-
 genannten Zeitpunkt an diejenigen in Artikel 58 aufgeführten Sanitätsabkommen
 oder Gesundheitsvorschriften wieder an, deren Vertragspartei er vorher war.
 Art. 65
@@ -2645,8 +2569,7 @@ den Stand gemeldeter Ereignisse zu bestätigen und zusätzliche Bekämpfungsmass
 b)
 
 gemeldete Ereignisse unverzüglich zu bewerten und, sofern als dringlich
-eingestuft, alle wesentlichen Informationen an die nationale Ebene zu melden. Für die Zwecke dieser Anlage gehören zu den Kriterien für das Vorliegen dringlicher Ereignisse ihre schwerwiegenden Auswirkungen auf die
-öffentliche Gesundheit und/oder ihre ungewöhnliche oder unerwartete Natur
+eingestuft, alle wesentlichen Informationen an die nationale Ebene zu melden. Für die Zwecke dieser Anlage gehören zu den Kriterien für das Vorliegen dringlicher Ereignisse ihre schwerwiegenden Auswirkungen auf die öffentliche Gesundheit und/oder ihre ungewöhnliche oder unerwartete Natur
 mit hohem Ausbreitungspotential.
 
 (6) Auf nationaler Ebene
@@ -2665,8 +2588,8 @@ Absatz 2 verlangt zu informieren.
 Gesundheitsschutzmassnahmen. Die Kapazität:
 a)
 
-rasch die Bekämpfungsmassnahmen festzulegen, die zur Verhütung der
-Ausbreitung im Inland und der grenzüberschreitenden Ausbreitung erforderlich sind;
+rasch die Bekämpfungsmassnahmen festzulegen, die zur Verhütung der Ausbreitung im Inland und der grenzüberschreitenden Ausbreitung erforderlich
+sind;
 
 b)
 
@@ -2705,9 +2628,7 @@ Krankheitsbekämpfung
 
 g)
 
-einen nationalen Plan zur Reaktion auf eine gesundheitliche Notlage zu entwickeln, anzuwenden und fortzuführen, einschliesslich der Schaffung multidisziplinärer/multisektoraler Teams zur Reaktion auf Ereignisse, die eine
-gesundheitliche Notlage von internationaler Tragweite darstellen können;
-und
+einen nationalen Plan zur Reaktion auf eine gesundheitliche Notlage zu entwickeln, anzuwenden und fortzuführen, einschliesslich der Schaffung multidisziplinärer/multisektoraler Teams zur Reaktion auf Ereignisse, die eine gesundheitliche Notlage von internationaler Tragweite darstellen können; und
 
 h)
 
@@ -2739,8 +2660,7 @@ der Bordverpflegung, öffentliche Waschräume, geeignete Entsorgungseinrichtunge
 
 e)
 
-soweit durchführbar ein Programm und ausgebildetes Personal für die
-Bekämpfung von Vektoren und Erregerreservoirs20 in und in der Nähe von
+soweit durchführbar ein Programm und ausgebildetes Personal für die Bekämpfung von Vektoren und Erregerreservoirs20 in und in der Nähe von
 Grenzübergangsstellen bereitzustellen.
 
 (2) Für die Reaktion auf Ereignisse, die eine gesundheitliche Notlage von internationaler Tragweite darstellen können
@@ -2752,8 +2672,8 @@ a)
 50
 
 eine angemessene Reaktion auf gesundheitliche Notlagen zu ermöglichen,
-indem ein Notfallplan für gesundheitliche Notlagen entwickelt und fortgeführt wird, einschliesslich der Benennung eines Koordinators und von
-Anlaufstellen für relevante Grenzübergangsstellen, Gesundheitseinrichtungen und –dienste und andere Einrichtungen und Dienste;
+indem ein Notfallplan für gesundheitliche Notlagen entwickelt und fortgeführt wird, einschliesslich der Benennung eines Koordinators und von Anlaufstellen für relevante Grenzübergangsstellen, Gesundheitseinrichtungen
+und –dienste und andere Einrichtungen und Dienste;
 
 D: Herd; A: Herd
 
@@ -2773,15 +2693,13 @@ geeignete, von anderen Reisenden getrennte Räumlichkeiten für die Befragung ve
 
 d)
 
-für die Untersuchung und nötigenfalls für die Quarantäne verdächtiger Reisender zu sorgen, vorzugsweise in von der Grenzübergangsstelle entfernt
-gelegenen Einrichtungen;
+für die Untersuchung und nötigenfalls für die Quarantäne verdächtiger Reisender zu sorgen, vorzugsweise in von der Grenzübergangsstelle entfernt gelegenen Einrichtungen;
 
 e)
 
 empfohlene Massnahmen zur Befreiung von Insekten, zur Entrattung, zur
 Desinfektion, zur Entseuchung oder zur sonstigen Behandlung von Gepäck,
-Fracht, Containern, Beförderungsmitteln, Gütern oder Postpaketen anzuwenden, gegebenenfalls auch an Orten, die eigens für diesen Zweck
-bestimmt und ausgerüstet sind;
+Fracht, Containern, Beförderungsmitteln, Gütern oder Postpaketen anzuwenden, gegebenenfalls auch an Orten, die eigens für diesen Zweck bestimmt und ausgerüstet sind;
 
 f)
 
@@ -3003,8 +2921,11 @@ Ist das Ereignis aus der Perspektive der öffentlichen Gesundheit
 unerwartet?
 
 IM FOLGENDEN SIND BEISPIELE FÜR UNERWARTETE EREIGNISSE AUFGEFÜHRT:
-9 Das Ereignis wurde durch eine Krankheit/einen Erreger hervorgerufen, die/der
+Das Ereignis wurde durch eine Krankheit/einen Erreger hervorgerufen, die/der
 im Vertragsstaat eliminiert oder ausgerottet oder noch nicht gemeldet war.
+
+9
+
 IST DAS EREIGNIS UNGEWÖHNLICH ODER UNERWARTET?
 
 Besteht ein erhebliches Risiko der grenzüberschreitenden Ausbreitung?
@@ -3082,8 +3003,6 @@ nach Artikel 6 der Internationalen Gesundheitsvorschriften.
 
 Anlage 3
 
-0.818.103
-
 56
 
 Kombüse
@@ -3159,8 +3078,6 @@ Datum der erneuten
 Anmerkungen zu
 den vorgefundenen
 Verhältnissen
-
-0.818.103
 
 D: (Tier-)Herde; A: (Tier-)Herde
 
@@ -3243,11 +3160,8 @@ Krankheitsbekämpfung
 
 Anmerkungen zu den vorgefundenen Verhältnissen
 
-0.818.103
-
 Internationale Gesundheitsvorschriften (2005)
 
-0.818.103
 Anlage 4
 
 Technische Anforderungen an Beförderungsmittel
@@ -3268,8 +3182,7 @@ die Anwendung sonstiger Gesundheitsmassnahmen aufgrund dieser Vorschriften; und
 
 d)
 
-die Bereitstellung einschlägiger für die öffentliche Gesundheit relevanter
-Informationen auf Ersuchen des Vertragsstaats.
+die Bereitstellung einschlägiger für die öffentliche Gesundheit relevanter Informationen auf Ersuchen des Vertragsstaats.
 
 (2) Beförderer legen der zuständigen Behörde eine gültige Bescheinigung über die
 Befreiung von der Schiffshygienekontrolle, eine Bescheinigung über die Schiffshygienekontrolle, eine Seegesundheitserklärung oder die Allgemeine Erklärung für
@@ -3290,8 +3203,6 @@ Absendern, Empfängern, Spediteuren oder der für das Beförderungsmittel verant
 
 59
 
-0.818.103
-
 Krankheitsbekämpfung
 
 Anlage 5
@@ -3308,10 +3219,8 @@ Vektoren befreit werden. Sofern es für diese Verfahren von der Organisation emp
 Vorkommen von Vektoren an Bord von Beförderungsmitteln und die zu ihrer Ausrottung angewandten Massnahmen sind:
 a)
 
-bei Luftfahrzeugen in die Allgemeine Erklärung für Luftfahrzeuge,
-Abschnitt über Gesundheit, aufzunehmen, es sei denn, die zuständige
-Behörde des Ankunftsflughafens verzichtet auf diesen Teil der Allgemeinen
-Erklärung;
+bei Luftfahrzeugen in die Allgemeine Erklärung für Luftfahrzeuge, Abschnitt über Gesundheit, aufzunehmen, es sei denn, die zuständige Behörde
+des Ankunftsflughafens verzichtet auf diesen Teil der Allgemeinen Erklärung;
 
 b)
 
@@ -3332,15 +3241,11 @@ zu einer Entfernung von mindestens 400 Metern jenseits der Bereiche von Einricht
 genutzt werden, wobei diese Mindestentfernung bei Vektoren mit grösserer Reichweite zu vergrössern ist.
 (5) Ist zur Feststellung des Erfolgs der angewandten Massnahmen zur Bekämpfung
 von Vektoren eine Nachüberprüfung erforderlich, so sind die zuständigen Behörden
-des nächsten bekannten Anlaufhafens oder Bestimmungsflughafens mit Überprüfungskapazität im Voraus durch die diese Überprüfung anratende zuständige
-Behörde über dieses Erfordernis zu unterrichten. Bei Schiffen ist dies in der
-Bescheinigung über die Schiffshygienekontrolle zu vermerken.
+des nächsten bekannten Anlaufhafens oder Bestimmungsflughafens mit Überprüfungskapazität im Voraus durch die diese Überprüfung anratende zuständige Behörde über dieses Erfordernis zu unterrichten. Bei Schiffen ist dies in der Bescheinigung über die Schiffshygienekontrolle zu vermerken.
 
 60
 
 Internationale Gesundheitsvorschriften (2005)
-
-0.818.103
 
 (6) Ein Beförderungsmittel kann als verdächtig angesehen werden und soll auf
 Vektoren und Erregerreservoirs22 hin überprüft werden, wenn:
@@ -3358,20 +3263,19 @@ es ein betroffenes Gebiet innerhalb eines Zeitraums verlassen hat, in dem an
 Bord befindliche Vektoren immer noch infektiös sein könnten.
 
 (7) Ein Vertragsstaat soll die Landung eines Luftfahrzeugs oder das Anlegen eines
-Schiffes in seinem Hoheitsgebiet nicht verbieten, wenn die in Absatz 3 vorgesehenen oder anderweitig von der Organisation empfohlenen Bekämpfungsmassnahmen angewandt werden. Von Luftfahrzeugen oder Schiffen, die aus betroffenen
-Gebieten kommen, kann jedoch verlangt werden, dass sie auf den von dem Vertragsstaat für diesen Zweck bestimmten Flughäfen landen beziehungsweise in einen
-von ihm für diesen Zweck bestimmten anderen Hafen ausweichen.
+Schiffes in seinem Hoheitsgebiet nicht verbieten, wenn die in Absatz 3 vorgesehenen oder anderweitig von der Organisation empfohlenen Bekämpfungsmassnahmen
+angewandt werden. Von Luftfahrzeugen oder Schiffen, die aus betroffenen Gebieten
+kommen, kann jedoch verlangt werden, dass sie auf den von dem Vertragsstaat für
+diesen Zweck bestimmten Flughäfen landen beziehungsweise in einen von ihm für
+diesen Zweck bestimmten anderen Hafen ausweichen.
 (8) Ein Vertragsstaat kann Massnahmen zur Bekämpfung von Vektoren auf Beförderungsmittel anwenden, die aus einem von einer vektorinduzierten Krankheit
-betroffenen Gebiet kommen, wenn die Überträger dieser Krankheit in seinem
-Hoheitsgebiet vorkommen.
+betroffenen Gebiet kommen, wenn die Überträger dieser Krankheit in seinem Hoheitsgebiet vorkommen.
 
 22
 
 D: Herd; A: Herd
 
 61
-
-0.818.103
 
 Krankheitsbekämpfung
 
@@ -3385,8 +3289,8 @@ Auf Ersuchen legt der Vertragsstaat der WHO geeignete Nachweise der Eignung
 von Impfstoffen und Prophylaxemitteln vor, die aufgrund dieser Vorschriften in
 seinem Hoheitsgebiet verabreicht werden.
 (2) Personen, die sich aufgrund dieser Vorschriften einer Impfung oder anderen
-Prophylaxe unterziehen, erhalten eine internationale Impf- oder Prophylaxebescheinigung (im Folgenden «Bescheinigung») entsprechend dem in dieser Anlage enthaltenen Muster. Von der in dieser Anlage enthaltenen Musterbescheinigung darf nicht
-abgewichen werden.
+Prophylaxe unterziehen, erhalten eine internationale Impf- oder Prophylaxebescheinigung (im Folgenden «Bescheinigung») entsprechend dem in dieser Anlage enthaltenen Muster. Von der in dieser Anlage enthaltenen Musterbescheinigung darf
+nicht abgewichen werden.
 (3) Die Bescheinigungen nach dieser Anlage sind nur gültig, wenn der verwendete
 Impfstoff oder die verwendete Prophylaxe von der WHO zugelassen ist.
 (4) Die Bescheinigungen müssen von einem die Impfung oder Prophylaxe beaufsichtigenden Kliniker, der ein praktischer Arzt oder ein dazu befugter im Gesundheitswesen Beschäftigter sein muss, eigenhändig unterschrieben sein. Die Bescheinigung muss ferner den Dienststempel der verabreichenden Stelle tragen; ein
@@ -3394,8 +3298,7 @@ Stempel wird jedoch nicht als Ersatz für die Unterschrift anerkannt.
 (5) Die Bescheinigungen sind vollständig in englischer oder französischer Sprache
 auszufüllen. Zusätzlich können sie in einer anderen Sprache ausgefüllt werden.
 (6) Jede Änderung, Streichung oder unvollständige Ausfüllung auf dieser Bescheinigung kann ihre Ungültigkeit zur Folge haben.
-(7) Bescheinigungen sind Einzelbescheinigungen und dürfen unter keinen Umständen als Sammelbescheinigungen benutzt werden. Für Kinder sind gesonderte
-Bescheinigungen auszustellen.
+(7) Bescheinigungen sind Einzelbescheinigungen und dürfen unter keinen Umständen als Sammelbescheinigungen benutzt werden. Für Kinder sind gesonderte Bescheinigungen auszustellen.
 (8) Ein Elternteil oder Vormund unterschreibt die Bescheinigung, wenn das Kind
 des Schreibens nicht mächtig ist. Als Unterschrift eines Analphabeten gilt – so wie
 üblich – das Handzeichen der Person mit der Bestätigung eines Dritten, dass es sich
@@ -3410,8 +3313,6 @@ Risiko, das mit einer unterlassenen Impfung und der Nichtanwendung der Prophylax
 
 Internationale Gesundheitsvorschriften (2005)
 
-0.818.103
-
 (10) Eine entsprechende von den Streitkräften für ein aktives Mitglied dieser Streitkräfte ausgestellte Bescheinigung wird anstelle einer internationalen Bescheinigung
 nach dem in dieser Anlage aufgeführten Formular anerkannt, wenn:
 a)
@@ -3424,12 +3325,6 @@ b)
 sie einen Vermerk in englischer oder französischer Sprache – und gegebenenfalls zusätzlich in einer anderen Sprache – enthält, aus dem die Art und
 das Datum der Impfung oder Prophylaxe und die Tatsache hervorgeht, dass
 die Bescheinigung in Übereinstimmung mit diesem Absatz ausgestellt wird.
-
-63
-
-0.818.103
-
-Krankheitsbekämpfung
 
 Muster einer internationalen Impf- oder Prophylaxebescheinigung
 Hiermit wird bescheinigt, dass [Name] ……………, Geburtsdatum ………………,
@@ -3470,12 +3365,14 @@ Diese Bescheinigung ist bis zu dem Tag gültig, der für die jeweilige Impfung o
 Prophylaxe angegeben ist. Die Bescheinigung ist vollständig in englischer oder
 französischer Sprache auszufüllen. Zusätzlich kann sie in einer andern Sprache
 ausgefüllt werden.
+63
+
+Krankheitsbekämpfung
 
 64
 
 Internationale Gesundheitsvorschriften (2005)
 
-0.818.103
 Anlage 7
 
 Anforderungen an die Impfung oder Prophylaxe
@@ -3519,49 +3416,41 @@ Organisation zugelassen sein.
 
 f)
 
-Die Vertragsstaaten benennen spezielle Gelbfieber-Impfstellen in ihrem
-Hoheitsgebiet, um die Qualität und Sicherheit der angewandten Verfahren
-und jeweiligen Materialien zu gewährleisten.
+Die Vertragsstaaten benennen spezielle Gelbfieber-Impfstellen in ihrem Hoheitsgebiet, um die Qualität und Sicherheit der angewandten Verfahren und
+jeweiligen Materialien zu gewährleisten.
 
 g)
 
 Jede Person, die bei einer Grenzübergangsstelle eines Gebiets, in dem die
-Organisation das Risiko einer Gelbfieberübertragung festgestellt hat,
-beschäftigt ist, und jedes Besatzungsmitglied eines Beförderungsmittels, das
+Organisation das Risiko einer Gelbfieberübertragung festgestellt hat, beschäftigt ist, und jedes Besatzungsmitglied eines Beförderungsmittels, das
 eine solche Grenzübergangsstelle benutzt, muss im Besitz einer gültigen
 Gelbfieber-Impfbescheinigung sein.
 65
 
-0.818.103
+Krankheitsbekämpfung
 
 66
-
-Krankheitsbekämpfung
 
 h)
 
 Ein Vertragsstaat, in dessen Hoheitsgebiet Gelbfieberüberträger vorhanden
 sind, kann verlangen, dass ein Reisender, der aus einem Gebiet kommt, in
 dem die Organisation das Risiko einer Gelbfieberübertragung festgestellt
-hat, und der keine gültige Gelbfieber-Impfbescheinigung vorlegen kann,
-unter Quarantäne gestellt wird, bis seine Impfbescheinigung Gültigkeit
-erlangt oder bis eine Frist von höchstens sechs Tagen abgelaufen ist, und
-zwar vom Tag der letzten Infektionsmöglichkeit an gerechnet, je nachdem,
-was zuerst eintritt.
+hat, und der keine gültige Gelbfieber-Impfbescheinigung vorlegen kann, unter Quarantäne gestellt wird, bis seine Impfbescheinigung Gültigkeit erlangt
+oder bis eine Frist von höchstens sechs Tagen abgelaufen ist, und zwar vom
+Tag der letzten Infektionsmöglichkeit an gerechnet, je nachdem, was zuerst
+eintritt.
 
 i)
 
-Reisenden, die im Besitz einer von einem dazu befugten Arzt oder von
-einem dazu befugten im Gesundheitswesen Beschäftigten unterzeichneten
-Bescheinigung über die Befreiung von der Gelbfieberimpfung sind, kann
-vorbehaltlich des Buchstabens h und nach Unterrichtung über den Schutz
-vor Gelbfieberüberträgern dennoch die Einreise gewährt werden. Werden
-die Reisenden nicht unter Quarantäne gestellt, kann von ihnen verlangt werden, der zuständigen Behörde fieberhafte oder andere Symptome zu melden
-und sich unter Überwachung zu stellen.
+Reisenden, die im Besitz einer von einem dazu befugten Arzt oder von einem dazu befugten im Gesundheitswesen Beschäftigten unterzeichneten Bescheinigung über die Befreiung von der Gelbfieberimpfung sind, kann vorbehaltlich des Buchstabens h und nach Unterrichtung über den Schutz vor
+Gelbfieberüberträgern dennoch die Einreise gewährt werden. Werden die
+Reisenden nicht unter Quarantäne gestellt, kann von ihnen verlangt werden,
+der zuständigen Behörde fieberhafte oder andere Symptome zu melden und
+sich unter Überwachung zu stellen.
 
 Internationale Gesundheitsvorschriften (2005)
 
-0.818.103
 Anlage 8
 
 Muster einer Seegesundheitserklärung
@@ -3595,7 +3484,7 @@ einschliesslich aller Häfen/Länder, die in diesem Zeitraum angelaufen wurden
 
 67
 
-0.818.103
+Krankheitsbekämpfung
 
 1) Name
 …………………
@@ -3603,8 +3492,6 @@ einschliesslich aller Häfen/Länder, die in diesem Zeitraum angelaufen wurden
 …………………
 3) Name
 …………………
-
-Krankheitsbekämpfung
 
 an Bord
 gegangen
@@ -3674,8 +3561,6 @@ ii) schweres Erbrechen (ausser bei Seekrankheit),
 iii) schwere Diarrhöe, oder
 iv) wiederkehrende Krämpfe.
 
-0.818.103
-
 Hiermit erkläre ich, dass die in dieser Gesundheitserklärung (einschliesslich des
 Anhangs) enthaltenen Angaben und Antworten nach bestem Wissen und Gewissen
 richtig und der Wahrheit entsprechend gemacht worden sind.
@@ -3727,8 +3612,6 @@ Behandlungen
 
 Anmerkungen
 
-0.818.103
-
 Angeben, (1) ob die Person wiederhergestellt, noch krank oder verstorben ist und (2) ob die Person noch an Bord befindlich ist, ob sie evakuiert wurde
 (einschliesslich der Angabe des Hafens oder Flughafens) oder ob die Leiche auf See bestattet wurde.
 
@@ -3740,44 +3623,48 @@ Anhang zum Muster einer Seegesundheitserklärung
 
 Krankheitsbekämpfung
 
-0.818.103
-
 Internationale Gesundheitsvorschriften (2005)
 
-Anlage 9
+Anlage 923
 
-Dieses Dokument ist Teil der allgemeinen Erklärung für
-Luftfahrzeuge, verkündet durch die internationale ZivilluftfahrtOrganisation∗
-Allgemeine Erklärung für Luftfahrzeuge,
-Abschnitt über Gesundheit
+Dieses Dokument24 ist Teil der allgemeinen Erklärung für
+Luftfahrzeuge, bekanntgemacht von der internationalen
+Zivilluftfahrt-Organisation
+Allgemeine Erklärung für Luftfahrzeuge, Abschnitt über Gesundheit25
 Gesundheitserklärung
-Krankheitsfälle ausser Fällen von Luftkrankheit oder Unfallfolgen (einschliesslich
-Symptomen oder Anzeichen von Krankheiten wie Hautausschlag, Fieber, Frösteln,
-Diarrhöe), die an Bord festgestellt oder während der Reise von Bord gegangen
-sind …………………………………………………………………………………
-Jeder sonstige Umstand an Bord, der zur Verbreitung einer Krankheit führen
-könnte …………………………………………………………………………………
-Einzelheiten über jede während des Fluges durchgeführte Befreiung von Insekten
-oder sonstige Gesundheitsmassnahme (Ort, Datum, Uhrzeit, Verfahren). Falls während des Fluges keine Befreiung von Insekten stattgefunden hat, sind genaue Angaben über die zuletzt durchgeführte Befreiung von Insekten zu machen ……………
-………………………………………………………………………….……………
-Unterschrift, falls erforderlich
+Name und Sitzplatznummer oder Funktion der sich an Bord befindenden Personen
+mit anderen Krankheiten als Luftkrankheit oder den Folgen von Unfällen, die möglicherweise an einer übertragbaren Krankheit leiden (Fieber – eine Temperatur von
+38°C/100°F oder mehr – in Verbindung mit einem oder mehreren der folgenden
+Anzeichen oder Symptome, z.B. offensichtliches Unwohlsein, anhaltender Husten,
+Atembeschwerden, anhaltender Durchfall, anhaltendes Erbrechen, Hautausschlag,
+Blutergüsse oder Blutungen ohne vorherige Verletzung oder akute Verwirrtheit,
+erhöht die Wahrscheinlichkeit, dass die Person an einer übertragbaren Krankheit
+leidet), sowie solcher Krankheitsfälle, die bei einem vorherigen Halt von Bord
+gegangen sind
+………………………………………………………………………………………
+………………………………………………………………………………………
+Genaue Angaben über jede während des Fluges durchgeführte Befreiung von Insekten oder sonstige Hygienemassnahme (Ort, Datum, Uhrzeit, Verfahren). Falls während des Fluges keine Befreiung von Insekten erfolgt ist, sind genaue Angaben über
+die zuletzt durchgeführte Befreiung von Insekten zu machen
+………………………………………………………………………………………
+………………………………………………………………………………………
+Unterschrift, falls erforderlich, mit Uhrzeit und Datum
 
-Mitglied der Besatzung
+zuständiges Besatzungsmitglied
 
-∗
+23
+24
+25
 
-Bei der zweiten Tagung der Zwischenstaatlichen Arbeitsgruppe kam eine informelle
-Arbeitsgruppe zusammen und empfahl Änderungen dieses Dokuments, welche die WHO
-der Internationalen Zivilluftfahrt-Organisation zur gebührenden Berücksichtigung
-übermitteln wird.
+Fassung gemäss Beschluss vom 3. April 2008, in Kraft seit 15. Juli 2007 (AS 2009 1013).
+http://www.who.int/gb/ebwha/pdf_files/A61/A61_7-fr.pdf
+Das vollständige Dokument kann von der Internetseite der Internationalen ZivilluftfahrtOrganisation http://www.icao.int bzw. http://www.icao.int/icao/fr/med/guidelines_f.htm
+bezogen werden.
 
 71
 
-0.818.103
-
 Krankheitsbekämpfung
 
-Geltungsbereich am 7. März 2007
+Geltungsbereich am 13. Nov. 200826
 Vertragsstaaten
 
 Inkrafttreten
@@ -3813,19 +3700,16 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-China
+China*
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
-Eritrea
-Estland
 
 15. Juni
 15. Juni
@@ -3868,9 +3752,8 @@ Estland
 15. Juni
 15. Juni
 15. Juni
-15. Juni
-15. Juni
-15. Juni
+
+26
 
 72
 
@@ -3915,11 +3798,9 @@ Estland
 2007
 2007
 2007
-2007
-2007
-2007
 
-0.818.103
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 Internationale Gesundheitsvorschriften (2005)
 
@@ -3927,6 +3808,9 @@ Vertragsstaaten
 
 Inkrafttreten
 
+El Salvador
+Eritrea
+Estland
 Fidschi
 Finnland
 Frankreich
@@ -3945,7 +3829,7 @@ Honduras
 Indien*
 Indonesien
 Irak
-Iran
+Iran*
 Irland
 Island
 Israel
@@ -3970,9 +3854,6 @@ Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
-Kuwait
-Laos
-Lesotho
 
 15. Juni
 15. Juni
@@ -3992,7 +3873,7 @@ Lesotho
 15. Juni
 15. Juni
 15. Juni
-15. Juni
+8. Aug.
 15. Juni
 15. Juni
 15. Juni
@@ -4069,14 +3950,15 @@ Lesotho
 2007
 73
 
-0.818.103
-
 Krankheitsbekämpfung
 
 Vertragsstaaten
 
 Inkrafttreten
 
+Kuwait
+Laos
+Lesotho
 Lettland
 Libanon
 Liberia
@@ -4099,7 +3981,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
-Montenegro
+Montenegro*
 Mosambik
 Myanmar
 Namibia
@@ -4120,9 +4002,6 @@ Panama
 Papua-Neuguinea
 Paraguay
 Peru
-Philippinen
-Polen
-Portugal
 
 15. Juni
 15. Juni
@@ -4149,7 +4028,7 @@ Portugal
 15. Juni
 15. Juni
 15. Juni
-15. Juni
+5. Febr.
 15. Juni
 15. Juni
 15. Juni
@@ -4220,14 +4099,15 @@ Portugal
 2007
 2007
 
-0.818.103
-
 Internationale Gesundheitsvorschriften (2005)
 
 Vertragsstaaten
 
 Inkrafttreten
 
+Philippinen
+Polen
+Portugal*
 Ruanda
 Rumänien
 Russland
@@ -4271,9 +4151,6 @@ Tunesien
 Türkei*
 Turkmenistan
 Tuvalu
-Uganda
-Ukraine
-Ungarn
 
 15. Juni
 15. Juni
@@ -4370,14 +4247,15 @@ Ungarn
 2007
 75
 
-0.818.103
-
 Krankheitsbekämpfung
 
 Vertragsstaaten
 
 Inkrafttreten
 
+Uganda
+Ukraine
+Ungarn
 Uruguay
 Usbekistan
 Vanuatu
@@ -4397,6 +4275,9 @@ Zypern
 15. Juni
 15. Juni
 15. Juni
+18. Juli
+15. Juni
+15. Juni
 15. Juni
 15. Juni
 
@@ -4414,8 +4295,11 @@ Zypern
 2007
 2007
 2007
+2007
+2007
+2007
 
-Vorbehalte und Erklärungen:
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen oder französischen Texte können bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte, Erklärungen und Einwendungen:
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die englischen oder französischen Texte können bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
