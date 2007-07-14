@@ -4,8 +4,8 @@ sr: "901.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825"
 title: "Loi fédérale du 25 juin 1976 sur l'octroi de cautionnements et de contributions au service de l'intérêt dans les régions de montagne et le milieu rural en général"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20070101-fr-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20070715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20070715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans les régions de montagne1
 
 901.2
 
-du 25 juin 1976 (Etat le 13 juin 2006)
+du 25 juin 1976 (Etat le 15 juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 22quater et 31bis de la constitution2,
@@ -230,10 +230,10 @@ les contributions au service de l’intérêt dont le versement a fait l’objet
 du SECO, et veille à ce qu’elles soient utilisées conformément au but visé.
 4 Les demandes qui ne sont pas conformes au programme de développement régional
 
-peuvent être traitées selon les dispositions de l’arrêté fédéral du 22 juin 1949 tendant
-à encourager les coopératives de cautionnement des arts et métiers18.
+peuvent être traitées selon les dispositions de la loi fédérale du 6 octobre 2006 sur les
+aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises18.19
 
-Chapitre 419 ...
+Chapitre 420 ...
 Art. 11
 
 Chapitre 5
@@ -249,18 +249,23 @@ Exécution
 autres conditions dont dépend l’octroi de subventions.
 2 L’exécution incombe au SECO sous la surveillance du Département fédéral de
 
-l’économie20.
+l’économie21.
 
 17
 18
 19
+
 20
+21
 
 4
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avril 1985
 (RO 1985 390 392; FF 1983 III 497).
-RS 951.24
+RS 951.25
+Nouvelle teneur selon l'art. 13 al. 2 ch. 1 de la LF du 6 oct. 2006 sur les aides financières
+aux organisations de cautionnement en faveur des petites et moyennes entreprises,
+en vigueur depuis le 15 juillet 2007 (RS 951.25).
 Abrogée par le ch. 123 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
@@ -277,9 +282,9 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 197721
+Date de l’entrée en vigueur: 1er janvier 197722
 
-21
+22
 
 ACF du 22 déc. 1976 (RO 1976 2828)
 
