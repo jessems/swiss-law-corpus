@@ -4,8 +4,8 @@ sr: "901.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825"
 title: "Bundesgesetz vom 25. Juni 1976 über die Gewährung von Bürgschaften und Zinskostenbeiträgen im Berggebiet und im weiteren ländlichen Raum"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20070101-de-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20070715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20070715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und Zinskostenbeiträgen in Berggebieten1
 
 901.2
 
-vom 25. Juni 1976 (Stand am 13. Juni 2006)
+vom 25. Juni 1976 (Stand am 15. Juli 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 31bis der Bundesverfassung2,
@@ -40,24 +40,23 @@ Art. 2
 Das Gesetz gilt für Berggebiete im Sinne von Artikel 2 des Bundesgesetzes vom
 28. Juni 19746 über Investitionshilfe für Berggebiete.
 
+AS 1976 2829
 1
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985 (AS 1985
+390 392; BBl 1983 III 481).
 2
-
-3
-4
-5
-6
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
-(AS 1985 390 392; BBl 1983 III 481).
 [BS 1 3; AS 1969 1249, 1980 380, 1996 2502]. Den genannten Bestimmungen
 entsprechen heute die Art. 41, 75, 94-96, 98 und 101-103 der BV vom 18. April 1999
 (SR 101).
+3
 BBl 1975 II 1326
+4
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
+5
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
 (AS 1985 390 392; BBl 1983 III 481).
+6
 [AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang
 Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 21. März 1997 (SR 901.1).
 
@@ -210,10 +209,9 @@ Bundesamt verfügten Zinskostenbeiträge auf Rechnung des Bundes aus und wacht
 darüber, dass die Beiträge zweckentsprechend verwendet werden.
 4 Gesuche, die dem regionalen Entwicklungskonzept nicht entsprechen, können nach
 
-dem Bundesbeschluss vom 22. Juni 194919 über die Förderungen der gewerblichen
-Bürgschaftsgenossenschaften behandelt werden.
+dem Bundesgesetz vom 6. Oktober 200619 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen behandelt werden.20
 
-4. Kapitel:20 ...
+4. Kapitel:21 ...
 Art. 11
 
 5. Kapitel: Schlussbestimmungen
@@ -234,18 +232,21 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 197721
+Datum des Inkrafttretens: 1. Januar 197722
 
 18
 19
 20
 21
+22
 
 4
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
 (AS 1985 390 392; BBl 1983 III 481).
-SR 951.24
+SR 951.25
+Fassung gemäss Art. 13 Abs. 2 Ziff. 1 des BG vom 6. Okt. 2006 über die Finanzhilfen an
+gewerbeorientierte Bürgschaftsorganisationen, in Kraft seit 15. Juli 2007 (SR 951.25).
 Aufgehoben durch Anhang Ziff. 123 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 BRB vom 22. Dez. 1976 (AS 1976 2828).
