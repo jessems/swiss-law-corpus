@@ -4,8 +4,8 @@ sr: "901.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825"
 title: "Legge federale del 25 giugno 1976 sulla concessione di fideiussioni e di contributi sui costi di interesse nelle regioni montane e nelle altre aree rurali"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20070101-it-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20070715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20070715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui costi di interesse nelle regioni montane1
 
 901.2
 
-del 25 giugno 1976 (Stato 13 giugno 2006)
+del 25 giugno 1976 (Stato 15 luglio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22quater e 31bis della Costituzione federale2;
@@ -202,12 +202,12 @@ iussione conformi al programma regionale di sviluppo. Essa stipula coi richieden
 i contratti fideiussori.
 2 L’Ufficio federale decide circa le domande di contributo sui costi di interesse.
 3 La Cooperativa paga, per conto della Confederazione, i contributi sui costi di interesse, il cui versamento sia stato deciso dall’Ufficio federale, e sorveglia che vengano utilizzati in modo conforme.
-4 Le domande disformi dal programma di sviluppo regionale possono essere trattate
+4 Le domande che non sono conformi al programma di sviluppo regionale possono
 
-secondo il decreto federale del 22 giugno 194918 inteso a promuovere le cooperative
-di fideiussione delle arti e mestieri.
+essere trattate secondo la legge federale del 6 ottobre 200618 sugli aiuti finanziari alle
+organizzazioni che concedono fideiussioni alle piccole e medie imprese.19
 
-Capo IV:19 ...
+Capo IV:20 ...
 Art. 11
 
 Capo V: Disposizioni finali
@@ -221,7 +221,7 @@ ulteriori condizioni per la concessione dei sussidi.
 2 L’esecuzione
 
 incombe all’Ufficio federale, sotto la vigilanza del Dipartimento
-federale dell’economia20.
+federale dell’economia21.
 
 Art. 13
 
@@ -230,19 +230,24 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 197721
+Data dell’entrata in vigore: 1° gennaio 197722
 
 17
 18
 19
+
 20
 21
+22
 
 4
 
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 15 apr. 1985
 (RU 1985 390 392; FF 1983 III 385).
-RS 951.24
+RS 951.25
+Nuovo testo giusta l’art. 13 cpv. 2 n. 1 della LF del 6 ott. 2006 sugli aiuti finanziari alle
+organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal
+15 lug. 2007 (RS 951.25).
 Abrogato dal n. 123 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
