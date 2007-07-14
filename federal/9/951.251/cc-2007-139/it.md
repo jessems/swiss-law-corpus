@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/139"
 title: "Ordinanza del 28 febbraio 2007 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese"
 lang: "it"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20070315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20070315-it-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20070715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20070715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sugli aiuti finanziari alle organizzazioni
 che concedono fideiussioni alle piccole e medie imprese
-del 28 febbraio 2007 (Stato 15 marzo 2007)
+del 28 febbraio 2007 (Stato 15 luglio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 12 capoverso 1 della legge federale del 6 ottobre 20061 sugli aiuti
@@ -328,10 +328,10 @@ su fideiussioni con rischio elevato.
 6
 
 RS 221.302
-RU 1949 II 1694, 1968 269, 1998 2732, 2000 187 art. 22 cpv. 1 n. 28
-RU 1998 2644
-RU 1949 II 1694, 1968 269, 1998 2732, 2000 187 art. 22 cpv. 1 n. 28
-RU 1998 2644
+[RU 1949 II 1694, 1968 269, 1998 2732, 2000 187 art. 22 cpv. 1 n. 28]
+[RU 1998 2644]
+[RU 1949 II 1694, 1968 269, 1998 2732, 2000 187 art. 22 cpv. 1 n. 28]
+[RU 1998 2644]
 
 5
 
@@ -343,6 +343,11 @@ Credito
 Entrata in vigore
 
 1 Gli articoli 1, 2 e 10 entrano in vigore il 15 marzo 2007.
-2 L’entrata in vigore degli altri articoli sarà fissata ulteriormente.
+2 L’entrata in vigore degli altri articoli sarà fissata ulteriormente.7
+
+7
 
 6
+
+L’entrata in vigore é stata fissata al 15 lug. 2007 dall' art. unico cpv. 2 dell’O
+del 27 giu. 2007 (RU 2007 3363).

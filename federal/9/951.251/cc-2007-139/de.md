@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/139"
 title: "Verordnung vom 28. Februar 2007 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen"
 lang: "de"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20070315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20070315-de-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20070715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20070715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bürgschaftsorganisationen
 
 951.251
 
-vom 28. Februar 2007 (Stand am 15. März 2007)
+vom 28. Februar 2007 (Stand am 15. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 12 Absatz 1 des Bundesgesetzes vom 6. Oktober 20061
@@ -316,8 +316,8 @@ mit erhöhtem Risiko werden aufgehoben.
 4
 
 SR 221.302
-AS 1949 II 1660, 1968 252, 1998 2732, 2000 187 Art. 22 Abs. 1 Ziff. 28
-AS 1998 2644
+[AS 1949 II 1660, 1968 252, 1998 2732, 2000 187 Art. 22 Abs. 1 Ziff. 28]
+[AS 1998 2644]
 
 5
 
@@ -337,12 +337,15 @@ Art. 21
 Inkrafttreten
 
 1 Die Artikel 1, 2 und 10 treten am 15. März 2007 in Kraft.
-2 Das Inkrafttreten der übrigen Artikel wird zu einem späteren Zeitpunkt festgelegt.
+2 Das Inkrafttreten der übrigen Artikel wird zu einem späteren Zeitpunkt festgelegt.7
 
 5
 6
+7
 
 6
 
-AS 1949 II 1660, 1968 252, 1998 2732, 2000 187 Art. 22 Abs. 1 Ziff. 28
-AS 1998 2644
+[AS 1949 II 1660, 1968 252, 1998 2732, 2000 187 Art. 22 Abs. 1 Ziff. 28]
+[AS 1998 2644]
+Das Inkrafttreten wurde durch Abs. 2 des einzigen Art. der V vom 27. Juni 2007 auf den
+15. Juli 2007 festgelegt (AS 2007 3363).

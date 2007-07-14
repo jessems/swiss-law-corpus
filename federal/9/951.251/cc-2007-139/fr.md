@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/139"
 title: "Ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises"
 lang: "fr"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20070315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20070315-fr-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20070715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20070715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ moyennes entreprises
 
 951.251
 
-du 28 février 2007 (Etat le 15 mars 2007)
+du 28 février 2007 (Etat le 15 juillet 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 12, al. 1, de la loi fédérale du 6 octobre 2006 sur les aides financières aux
@@ -354,10 +354,10 @@ pertes sur cautionnements comportant des risques élevés6.
 6
 
 RS 221.302
-RO 1949 II 1764, 1968 267, 1998 2732, 2000 187 art. 22 al. 1 ch. 28
-RO 1998 2644
-RO 1949 II 1764, 1968 267, 1998 2732, 2000 187 art. 22 al. 1 ch. 28
-RO 1998 2644
+[RO 1949 II 1764, 1968 267, 1998 2732, 2000 187 art. 22 al. 1 ch. 28]
+[RO 1998 2644]
+[RO 1949 II 1764, 1968 267, 1998 2732, 2000 187 art. 22 al. 1 ch. 28]
+[RO 1998 2644]
 
 5
 
@@ -369,6 +369,11 @@ Crédit
 Entrée en vigueur
 
 1 Les art. 1, 2 et 10 entrent en vigueur le 15 mars 2007.
-2 L’entrée en vigueur des autres articles sera fixée ultérieurement.
+2 L’entrée en vigueur des autres articles sera fixée ultérieurement.7
+
+7
 
 6
+
+Cette entrée en vigueur a été fixée au 15 juillet 2007 par l’art. unique al. 2 de l’O du
+27 juin 2007 (RO 2007 3363).
