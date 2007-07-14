@@ -4,8 +4,8 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Bundesgesetz vom 6. Oktober 2006 über die Finanzhilfen an Bürgschaftsorganisationen für KMU"
 lang: "de"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20070315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20070315-de-pdf-a.pdf"
+version: "2007-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20070715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20070715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bürgschaftsorganisationen
 
 951.25
 
-vom 6. Oktober 2006 (Stand am 15. März 2007)
+vom 6. Oktober 2006 (Stand am 15. Juli 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 103 der Bundesverfassung1,
@@ -207,16 +207,16 @@ Rechtschutz
 
 Entscheide des Departements unterliegen der Beschwerde an das Bundesverwaltungsgericht.
 
-4. Abschnitt: Evaluation
-Art. 11
-Der Bundesrat erstattet der Bundesversammlung regelmässig Bericht über die
-Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit dieses Gesetzes.
-
 3
 
 951.25
 
 Kredit
+
+4. Abschnitt: Evaluation
+Art. 11
+Der Bundesrat erstattet der Bundesversammlung regelmässig Bericht über die
+Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit dieses Gesetzes.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 12
@@ -241,59 +241,35 @@ Bürgschaftsgenossenschaften wird aufgehoben.
 1. Bundesgesetz vom 25. Juni 19768 über die Gewährung von Bürgschaften und
 Zinskostenbeiträgen in Berggebieten
 Art. 10 Abs. 4
-4 Gesuche, die dem regionalen Entwicklungskonzept nicht entsprechen, können nach
-
-dem Bundesgesetz vom 6. Oktober 20069 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen behandelt werden.
-2. Arbeitslosenversicherungsgesetz vom 25. Juni 198210
+...
+2. Arbeitslosenversicherungsgesetz vom 25. Juni 19829
 Art. 71a Abs. 2
-2 Die Versicherung kann zugunsten dieses Personenkreises 20 Prozent des Verlust-
-
-risikos für eine nach Massgabe des Bundesgesetzes vom 6. Oktober 200611 über die
-Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen gewährte Bürgschaft
-übernehmen. Der Taggeldanspruch des Versicherten wird im Verlustfall um den
-vom Ausgleichsfonds bezahlten Betrag herabgesetzt.
+...
 Art. 71b Abs. 2
-2 Versicherte, die einer vom Bund anerkannten Organisation nach Artikel 3 des
-
-Bundesgesetzes vom 6. Oktober 200612 über die Finanzhilfen an gewerbeorientierte
-Bürgschaftsorganisationen innert neun Monaten kontrollierter Arbeitslosigkeit ein
-ausgearbeitetes Projekt zur Aufnahme einer wirtschaftlich tragfähigen und dauerhaften selbstständigen Erwerbstätigkeit vorlegen und die Anspruchsvoraussetzungen
+...
+Art. 71d Abs. 1
+...
 
 7
 8
 9
-10
-11
-12
 
 4
 
 AS 1949 II 1657, 1968 101
-SR 901.2
-SR 951.25
-SR 837.0
-SR 951.25
-SR 951.25
+SR 901.2. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+SR 837.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen -BG
 
-951.25
-
-nach Absatz 1 Buchstaben a und c erfüllen, können die Unterstützung nach Artikel 71a Absatz 2 beanspruchen.
-Art. 71d Abs. 1
-1 Der Versicherte muss der zuständigen Amtsstelle nach Abschluss der Planungs-
-
-phase, spätestens aber mit dem Bezug des letzten Taggeldes mitteilen, ob er eine
-selbstständige Erwerbstätigkeit aufnimmt. Hat der Versicherte einer Organisation
-nach Artikel 3 des Bundesgesetzes vom 6. Oktober 200613 über die Finanzhilfen an
-gewerbeorientierte Bürgschaftsorganisationen ein Projekt zur Beurteilung vorgelegt,
-so obliegt die Mitteilungspflicht dieser.
 Art. 14
+
+951.25
 
 Übergangsbestimmung
 
 Für Bürgschaften, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, gilt der
-Bundesbeschluss vom 22. Juni 194914 über die Förderung der gewerblichen Bürgschaftsgenossenschaften.
+Bundesbeschluss vom 22. Juni 194910 über die Förderung der gewerblichen Bürgschaftsgenossenschaften.
 Art. 15
 
 Referendum und Inkrafttreten
@@ -301,17 +277,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:15
-Art. 1-12: 15. März 2007
-Das Inkrafttreten der übrigen Bestimmungen wird später festgelegt.
+Datum des Inkrafttretens:
+Art. 1-12: 15. März 200711
+Art. 13-15: 15. Juli 200712
 
-13
-14
-15
+10
+11
+12
 
-SR 951.25
 AS 1949 II 1657, 1968 101
 BRB vom 28. Febr. 2007 (AS 2007 697)
+Abs. 1 des einzigen Art. der V vom 27. Juni 2007 (AS 2007 3363)
 
 5
 
