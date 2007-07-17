@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protokoll von 1973 vom 2. November 1973 über Massnahmen auf Hoher See bei Fällen von Verschmutzung durch andere Stoffe als Öl (mit Anlage)"
 lang: "de"
-version: "2004-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20040622/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20040622-de-pdf-a.pdf"
+version: "2007-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20070718/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20070718-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 22. Juni 2004)
+(Stand am 18. Juli 2007)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 29. November 19693 in Brüssel beschlossenen Internationalen Übereinkommens über Massnahmen auf Hoher See bei Ölverschmutzungs-Unfällen,
@@ -199,228 +199,201 @@ Geschehen zu London am 2. November 1973.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 27. August 2003
+Geltungsbereich am 18. Juli 20079
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten
-3. Februar
-7. November
 Australien*
 Bahamas
-5. März
 Barbados
-6. Mai
 Belgien
-9. September
 Chile
-28. Februar
-China*
-23. Februar
-Hongkong
-5. Juni
+China
+Hongkonga
 Dänemark
-9. Mai
 Deutschland
-21. August
 Finnland
-4. August
 Frankreich*
-31. Dezember
 Georgien
-25. August
 Iran
-25. Juli
 Irland
-6. Januar
 Italien
-1. Oktober
 Jamaika
-13. März
-Jemen(Sanaa)
-6. März
+Jemen
 Kroatien
-27. Juli
 Lettland
-9. August
 Liberia
-17. Februar
 Marokko
-30. Januar
 Marshallinseln
-16. Oktober
 Mauretanien
-24. November
+Mauritius
 Mexiko
-11. April
+Monaco
+Namibia
 Nicaragua
-15. November
-Niederlande*
-10. September
-Aruba
-24. Dezember
+Niederlande
+Arubab
 Niederländische Antillen
-10. September
 Norwegen
-15. Juli
 Oman
-24. Januar
 Pakistan
-13. Januar
 Polen
-10. Juli
 Portugal
-8. Juli
 Russland
-30. Dezember
-Schweden
-28. Juni
-Schweiz
-15. Dezember
-Serbien und Montenegro
-31. Oktober
-Slowenien
-12. November
-Spanien
-14. März
-St. Vincent und die Grenadinen 12. Mai
-Südafrika
-25. September
-6
 
-In-Kraft-Treten
-
+3. Februar
 1989 B
-1983 B
+7. November 1983 B
+5. März
 1981 B
+6. Mai
 1994 B
-1982 B
+9. September 1982 B
+28. Februar
 1995 B
+23. Februar
 1990 B
+5. Juni
 1997
+9. Mai
 1983
+21. August
 1985
+4. August
 1986 B
-1985 B
+31. Dezember 1985 B
+25. August
 1995 B
+25. Juli
 1997 B
+6. Januar
 1995 B
+1. Oktober
 1982
+13. März
 1991 B
+6. März
 1979 B
+27. Juli
 1992 N
+9. August
 2001 B
+17. Februar
 1981 B
+30. Januar
 2001 B
+16. Oktober
 1995 B
-1997 B
+24. November 1997 B
+6. November 2003 B
+11. April
 1980 B
-1994 B
-1980
-1985
-1980
+31. März
+2005 B
+12. März
+2004 B
+15. November 1994 B
+10. September 1980
+24. Dezember 1985
+10. September 1980
+15. Juli
 1980 B
+24. Januar
 1985 B
+13. Januar
 1995 B
+10. Juli
 1981
+8. Juli
 1987 B
-1982
-1976
-1987 B
-1980 B
-1992 N
-1994 B
-1999 B
-1997 B
+30. Dezember 1982
 
 4. Mai
-5. Februar
-30. März
-4. August
-30. März
-29. Mai
-24. Mai
-1. Juli
-7. August
-19. November
-2. November
-31. März
-23. November
-23. Oktober
-6. April
-30. März
-11. Juni
-30. März
-8. Oktober
-7. November
-30. März
-30. April
-14. Januar
-22. Februar
-30. März
-13. Februar
-30. März
-1. Januar
-30. März
-30. März
-24. April
-13. April
-30. März
-6. Oktober
-30. März
-30. März
-14. März
-30. März
-25. Juni
-12. Juni
-10. August
-24. Dezember
-
 1989
+5. Februar
 1984
+30. März
 1983
+4. August
 1994
+30. März
 1983
+29. Mai
 1995
+24. Mai
 1990
+1. Juli
 1997
+7. August
 1983
-1985
+19. November 1985
+2. November 1986
+31. März
 1986
-1986
-1995
+23. November 1995
+23. Oktober
 1997
+6. April
 1995
+30. März
 1983
+11. Juni
 1991
+30. März
 1983
+8. Oktober
 1991
-2001
+7. November 2001
+30. März
 1983
+30. April
 2001
+14. Januar
 1996
+22. Februar
 1998
+4. Februar
+2003
+30. März
 1983
+29. Juni
+2005
+10. Juni
+2004
+13. Februar
 1995
+30. März
 1983
+1. Januar
 1986
+30. März
 1983
+30. März
 1983
+24. April
 1985
+13. April
 1995
+30. März
 1983
+6. Oktober
 1987
+30. März
 1983
-1983
-1988
-1983
-1991
-1994
-1999
-1997
+
+9
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.814.289.1
 
@@ -430,92 +403,112 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Schweden
+28. Juni
+1976
+Schweiz
+15. Dezember 1987 B
+Serbien
+27. April
+1992 N
+Slowenien
+12. November 1992 N
+Spanien
+14. März
+1994 B
+St. Lucia
+20. Mai
+2004 B
+St. Vincent und die Grenadinen
+12. Mai
+1999 B
+Südafrika
+25. September 1997 B
 Tonga
 1. Februar
+1996 B
 Tunesien
 4. Mai
+1976 B
 Vanuatu
-14. September
+14. September 1992 B
 Vereinigte Staaten
-7. September
+7. September 1978
 Vereinigtes Königreich
-5. November
+5. November 1979
 Akrotiri und Dhekelia
-9. September
+9. September 1982
 Anguilla
-9. September
+9. September 1982
 Bermudas
 5. Mai
+1981
 Britische Jungferninseln
-9. September
-Britisches Antarktis9. September
-Territorium
-Falkland-Inseln und
-abhängige Gebiete (Südgeorgien und Südliche
-Sandwich-Inseln)
-9. September
+9. September 1982
+Britisches Antarktis-Territorium 9. September 1982
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
+9. September 1982
 Insel Man
 27. Juni
+1995
 Kaimaninseln
-9. September
+9. September 1982
 Montserrat
-9. September
+9. September 1982
 Pitcairn-Inseln (Ducie, Oeno,
-9. September
 Henderson und Pitcairn)
+9. September 1982
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
-9. September
+9. September 1982
 Turks- und Caicosinseln
-9. September
+9. September 1982
 *
+a
 
-In-Kraft-Treten
+b
 
-1996 B
-1976 B
-1992 B
-1978
-1979
-1982
-1982
-1981
-1982
+Inkrafttreten
 
+30. März
+1983
+14. März
+1988
+30. März
+1983
+25. Juni
+1991
+12. Juni
+1994
+18. April
+2004
+10. August
+1999
+24. Dezember 1997
 1. Mai
-30. März
-13. Dezember
-30. März
-30. März
-30. März
-30. März
-30. März
-30. März
-
 1996
-1983
-1992
-1983
-1983
-1983
-1983
-1983
-1983
-
-1982
-
 30. März
-
 1983
-
-1982
-1995
-1982
-1982
-
+13. Dezember 1992
+30. März
+1983
+30. März
+1983
+30. März
+1983
+30. März
+1983
+30. März
+1983
+30. März
+1983
+30. März
+1983
 30. März
 27. Juni
 30. März
@@ -526,14 +519,9 @@ In-Kraft-Treten
 1983
 1983
 
-1982
-
 30. März
 
 1983
-
-1982
-1982
 
 30. März
 30. März
@@ -542,6 +530,21 @@ In-Kraft-Treten
 1983
 
 Vorbehalte und Erklärungen siehe hiernach.
+Vom 30. März 1983 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
+Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen
+seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
+die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft
+nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
+Niederlande.
+
+7
+
+0.814.289.1
+
+Schutz des ökologischen Gleichgewichts
 
 Vorbehalte und Erklärungen
 Australien
@@ -554,18 +557,6 @@ Hohen See tätig zu werden, nach dem Völkergewohnheitsrecht anerkannt ist.»
 Zu dem Zeitpunkt, zu dem Australien Vertragspartei des Protokolls wird, erklärt es,
 dass es nach seiner Auffassung weiterhin Massnahmen zum Schutz von Gebieten
 und Naturschätzen unter seiner Hoheitsgewalt treffen kann, die nach dem Völkergewohnheitsrecht zulässig sind und mit dem Protokoll in Einklang stehen.
-7
-
-0.814.289.1
-
-Schutz des ökologischen Gleichgewichts
-
-China
-Vom 30. März 1983 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
-dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist
-das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Frankreich
 Nach Artikel I des Protokolls können die Vertragsstaaten nach einem Seeunfall nur
 bei unmittelbaren ernsten Gefahren einer tatsächlichen oder drohenden Verschmutzung, welche aller Wahrscheinlichkeit nach schwerwiegende schädliche Auswirkungen haben werden, Massnahmen auf Hoher See treffen.
@@ -574,30 +565,27 @@ Regierung der Auffassung, dass radioaktive Stoffe, die als Stoffe und/oder Mater
 in Packungen vom Typ A gelagert oder befördert werden können, eine solche Gefahr nicht mit sich bringen können.
 Die französische Seite ist daher nicht damit einverstanden, dass das Protokoll auf
 diese Packungen Anwendung findet.
-Niederlande
-Das Protokoll gilt auch für die Niederländischen Antillen und ab 1. Januar 1986 für
-Aruba.
 
 8
 
 Verschmutzung durch andere Stoffe als Öl – Prot.
 
 0.814.289.1
-Anlage9
+Anlage10
 
 Stoffliste nach Artikel I Absatz 2 Buchstabe a des MassnahmenProtokolls von 1973
 Die folgenden Produkte fallen unter das Massnahmen-Protokoll von 1973, wenn sie
 entweder an Bord eines Schiffes als Fracht befördert werden oder Rückstände solcher vorher beförderter Produkte sind:
 
-9
 10
 11
+12
 
 1.
 
-Öle nach Anlage I des Internationalen Übereinkommens von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, geändert durch das Protokoll von 197810 (MARPOL 73/78), in der jeweils geltenden Fassung, wenn
+Öle nach Anlage I des Internationalen Übereinkommens von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, geändert durch das Protokoll von 197811 (MARPOL 73/78), in der jeweils geltenden Fassung, wenn
 diese als Massengut befördert werden, einschliesslich der in Anhang I aufgeführten Öle mit Ausnahme von Rohöl, Heizöl, Dieselkraftstoff und
-Schmieröl, die unter das Massnahmen-Übereinkommen von 196911 fallen;
+Schmieröl, die unter das Massnahmen-Übereinkommen von 196912 fallen;
 
 2.
 

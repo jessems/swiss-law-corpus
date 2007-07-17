@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocole de 1973 du 2 novembre 1973 sur l'intervention en haute mer en cas de pollution par des substances autres que les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2004-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20040622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20040622-fr-pdf-a.pdf"
+version: "2007-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20070718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20070718-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 9 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entré en vigueur pour la Suisse le 14 mars 1988
 
-(Etat le 22 juin 2004)
+(Etat le 18 juillet 2007)
 
 Les Parties au présent protocole,
 étant parties à la Convention internationale sur l’intervention en haute mer en cas
@@ -46,6 +46,8 @@ Art. 3 let. b de l’AF du 9 mars 1987 (RO 1988 1240)
 RS 0.814.289
 3
 Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime Internationale.»
+
+1
 
 0.814.289.1
 
@@ -193,7 +195,7 @@ RS 0.120
 
 Protection de l'équilibre écologique
 
-Champ d’application du protocole le 27 août 2003
+Champ d'application le 18 juillet 20075
 Etats parties
 
 Ratification
@@ -208,8 +210,8 @@ Bahamas
 Barbade
 Belgique
 Chili
-Chine*
-Hong Kong
+Chine
+Hong Konga
 Croatie
 Danemark
 Egypte
@@ -218,6 +220,7 @@ Etats-Unis
 Finlande
 France*
 Géorgie
+Iles Marshall
 Iran
 Irlande
 Italie
@@ -225,23 +228,19 @@ Jamaïque
 Lettonie
 Libéria
 Maroc
-Marshall, Iles
+Maurice
 Mauritanie
 Mexique
+Monaco
+Namibie
 Nicaragua
 Norvège
 Oman
 Pakistan
-Pays-Bas*
+Pays-Bas
 Antilles néerlandaises
-Aruba
+Arubab
 Pologne
-Portugal
-Royaume-Uni
-Akrotiri et Dhekelia
-Anguilla
-Bermudes
-Ile de Man
 
 25 septembre
 21 août
@@ -260,6 +259,7 @@ Ile de Man
 4 août
 31 décembre
 25 août
+16 octobre
 25 juillet
 6 janvier
 1er octobre
@@ -267,9 +267,11 @@ Ile de Man
 9 août
 17 février
 30 janvier
-16 octobre
+6 novembre
 24 novembre
 11 avril
+31 mars
+12 mars
 15 novembre
 15 juillet
 24 janvier
@@ -278,12 +280,8 @@ Ile de Man
 10 septembre
 24 décembre
 10 juillet
-8 juillet
-5 novembre
-9 septembre
-9 septembre
-5 mai
-27 juin
+
+5
 
 6
 
@@ -306,6 +304,7 @@ Entrée en vigueur
 1986 A
 1985 A
 1995 A
+1995 A
 1997 A
 1995 A
 1982
@@ -313,9 +312,11 @@ Entrée en vigueur
 2001 A
 1981 A
 2001 A
-1995 A
+2003 A
 1997 A
 1980 A
+2005 A
+2004 A
 1994 A
 1980 A
 1985 A
@@ -324,12 +325,6 @@ Entrée en vigueur
 1980
 1985
 1981
-1987 A
-1979
-1982
-1982
-1981
-1995
 
 24 décembre
 19 novembre
@@ -348,6 +343,7 @@ Entrée en vigueur
 2 novembre
 31 mars
 23 novembre
+14 janvier
 23 octobre
 6 avril
 30 mars
@@ -355,9 +351,11 @@ Entrée en vigueur
 7 novembre
 30 mars
 30 avril
-14 janvier
+4 février
 22 février
 30 mars
+29 juin
+10 juin
 13 février
 30 mars
 24 avril
@@ -366,12 +364,6 @@ Entrée en vigueur
 30 mars
 1er janvier
 30 mars
-6 octobre
-30 mars
-30 mars
-30 mars
-30 mars
-27 juin
 
 1997
 1985
@@ -390,6 +382,7 @@ Entrée en vigueur
 1986
 1986
 1995
+1996
 1997
 1995
 1983
@@ -397,9 +390,11 @@ Entrée en vigueur
 2001
 1983
 2001
-1996
+2003
 1998
 1983
+2005
+2004
 1995
 1983
 1985
@@ -408,12 +403,9 @@ Entrée en vigueur
 1983
 1986
 1983
-1987
-1983
-1983
-1983
-1983
-1995
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.814.289.1
 
@@ -426,34 +418,43 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Portugal
+8 juillet
+Royaume-Uni
+5 novembre
+Akrotiri et Dhekelia
+9 septembre
+Anguilla
+9 septembre
+Bermudes
+5 mai
+Ile de Man
+27 juin
 Iles Cayman
 9 septembre
 Iles Falkland et dépendances
-(Géorgie du Sud et îles
-Sandwich du Sud)
+(Géorgie du Sud et îles Sandwich du Sud)
 9 septembre
-Iles Pitcairn (Ducie, Oeno,
-9 septembre
-Henderson et Pitcairn)
+Iles Pitcairn (Ducie, Oeno, Hen9 septembre
+derson et Pitcairn)
 Iles Turques et Caïques
 9 septembre
 Iles Vierges britanniques
 9 septembre
 Montserrat
 9 septembre
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
+Sainte-Hélène et dépendances
+(Ascension et Tristan da Cunha)
 9 septembre
-Territoire antarctique
-britannique
-9 septembre
+Territoire antarctique britannique 9 septembre
 Russie
 30 décembre
-Saint-Vincent-et-les
-Grenadines
+Sainte-Lucie
+20 mai
+Saint-Vincent-et-les Grenadines
 12 mai
-Serbie et Monténégro
-31 octobre
+Serbie
+27 avril
 Slovénie
 12 novembre
 Suède
@@ -466,16 +467,37 @@ Tunisie
 4 mai
 Vanuatu
 14 septembre
-Yémen (Sana’a)
+Yémen
 6 mars
 *
+a
+
+b
 
 Entrée en vigueur
 
+1987 A
+1979
+1982
+1982
+1981
+1995
 1982
 
+6 octobre
+30 mars
+30 mars
+30 mars
+30 mars
+27 juin
 30 mars
 
+1987
+1983
+1983
+1983
+1983
+1995
 1983
 
 1982
@@ -500,22 +522,11 @@ Entrée en vigueur
 1983
 
 1982
-
-30 mars
-
-1983
-
 1982
 1982
-
-30 mars
-30 mars
-
-1983
-1983
-
+2004 A
 1999 A
-1980 A
+1992 S
 1992 S
 1976
 1987 A
@@ -524,6 +535,10 @@ Entrée en vigueur
 1992 A
 1979 A
 
+30 mars
+30 mars
+30 mars
+18 avril
 10 août
 30 mars
 25 juin
@@ -534,6 +549,10 @@ Entrée en vigueur
 13 décembre
 30 mars
 
+1983
+1983
+1983
+2004
 1999
 1983
 1991
@@ -545,6 +564,21 @@ Entrée en vigueur
 1983
 
 Réserves et déclarations, voir ci-après.
+Du 30 mars 1983 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
+1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
+République populaire de Chine. En vertu de la déclaration chinoise du
+5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du
+1er juillet 1997.
+Au 1er janv. 1986, l'île d'Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
+autonomie interne au sein du Royaume des Pays-Bas. Ce changement n'affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
+
+7
+
+0.814.289.1
+
+Protection de l'équilibre écologique
 
 Réserves et déclarations
 Australie
@@ -555,24 +589,10 @@ qu’elles soient, pour protéger les zones sur lesquelles il exerce sa juridict
 toute dégradation sérieuse de l’environnement et estime que le droit qu’ont les Etats
 côtiers d’intervenir en haute mer pour protéger les zones sur lesquelles ils exercent
 leur juridiction est reconnu par le droit international coutumier.»
-
-7
-
-0.814.289.1
-
-Protection de l'équilibre écologique
-
 En devenant Partie au protocole, l’Australie déclare qu’elle pense pouvoir continuer
 à prendre les mesures qui sont autorisées par le droit international coutumier et qui
 sont compatibles avec les dispositions du protocole pour protéger les zones et les
 ressources sur lesquelles elle exerce sa juridiction.
-Chine
-Du 30 mars 1983 au 30 juin 1997, la convention était applicable à Hong Kong sur la
-base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
-1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS)
-de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin
-1997, la convention est également applicable à la RAS Hong Kong à partir du
-1er juillet 1997.
 France
 Selon l’article premier du protocole, les Etats parties ne peuvent prendre de mesures
 en haute mer, à la suite d’un accident de mer, qu’en cas de dangers graves et imminents de pollution ou de menace de pollution susceptibles selon toute vraisemblance
@@ -581,16 +601,13 @@ Le Gouvernement français, se fondant sur la définition des colis de type A, co
 forme de matières en colis de type A ne peuvent entraîner un tel danger.
 Aussi le Gouvernement français n’accepte-t-il pas que les dispositions du protocole
 soient appliquées à ces colis.
-Pays-Bas
-Le protocole est applicable également aux Antilles néerlandaises et, à partir du 1er
-janvier 1986, à Aruba.
 
 8
 
 Pollution par des substances autres que les hydrocarbures
 
 0.814.289.1
-Annexe5
+Annexe6
 
 Liste des substances mentionnées au paragraphe 2 a) de
 l’article premier du Protocole de 1973 sur l’intervention
@@ -598,16 +615,16 @@ Tous les produits ci-après sont soumis au Protocole de 1973 sur l’interventio
 sont transportés à bord d’un navire en tant que cargaison ou s’ils sont des résidus
 desdits produits précédemment transportés:
 
-5
 6
 7
+8
 
 1.
 
 Hydrocarbures tels que définis à l’Annexe I de la Convention internationale
 de 1973 pour la prévention de la pollution par les navires, telle que modifiée
-par le Protocole de 1978 y relatif6 (MARPOL 73/78), tel que modifié, lorsqu’ils sont transportés en vrac, y compris ceux qui sont énumérés à l’appendice I, à l’exception du pétrole brut, du fuel-oil, de l’huile diesel et de l’huile
-de graissage, lesquels sont visés par la Convention de 1969 sur l’intervention7;
+par le Protocole de 1978 y relatif7 (MARPOL 73/78), tel que modifié, lorsqu’ils sont transportés en vrac, y compris ceux qui sont énumérés à l’appendice I, à l’exception du pétrole brut, du fuel-oil, de l’huile diesel et de l’huile
+de graissage, lesquels sont visés par la Convention de 1969 sur l’intervention8;
 
 2.
 
