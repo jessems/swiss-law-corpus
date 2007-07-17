@@ -4,17 +4,16 @@ sr: "0.814.289"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242"
 title: "Convention internationale du 29 novembre 1969 sur l'intervention en haute mer en cas d'accident entraînant ou pouvant entraîner une pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2003-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20030728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20030728-fr-pdf-a.pdf"
+version: "2007-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20070718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20070718-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Convention internationale
-
 0.814.289
 
+Convention internationale
 sur l’intervention en haute mer en cas d’accident entraînant
 ou pouvant entraîner une pollution par les hydrocarbures
 Conclue à Bruxelles le 29 novembre 1969
@@ -22,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 mars 19871
 Instrument de ratification déposé par la Suisse le 15 décembre 1987
 Entrée en vigueur pour la Suisse le 14 mars 1988
 
-(Etat le 5 août 2003)
+(Etat le 18 juillet 2007)
 
 Les Etats parties à la présente Convention,
 conscients de la nécessité de protéger les intérêts de leurs populations contre les graves conséquences d’un accident de mer entraînant un risque de pollution de la mer et
@@ -30,7 +29,6 @@ du littoral par les hydrocarbures,
 convaincus qu’en de telles circonstances des mesures de caractère exceptionnel
 pourraient être nécessaires en haute mer afin de protéger ces intérêts et que ces mesures ne sauraient porter atteinte au principe de la liberté de la haute mer,
 sont convenus de ce qui suit:
-
 Art. I
 1. Les Parties à la présente Convention peuvent prendre en haute mer les mesures
 nécessaires pour prévenir, atténuer ou éliminer les dangers graves et imminents que
@@ -110,8 +108,7 @@ l’Organisation;
 
 d)
 
-en cas d’urgence appelant des mesures immédiates, l’Etat riverain peut
-prendre les mesures rendues nécessaires par l’urgence sans notification ou
+en cas d’urgence appelant des mesures immédiates, l’Etat riverain peut prendre les mesures rendues nécessaires par l’urgence sans notification ou
 consultations préalables ou sans poursuivre les consultations en cours;
 
 Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime Internationale».
@@ -265,8 +262,7 @@ i) de toute signature nouvelle ou dépôt d’instrument nouveau et de la date
 à laquelle cette signature ou ce dépôt sont intervenus;
 ii) de tout dépôt d’instrument dénonçant la présente Convention et de la
 date à laquelle ce dépôt est intervenu;
-iii) de l’extension à tout territoire de la présente Convention en vertu du
-paragraphe 1 de l’article XIII et de la cessation de toute extension
+iii) de l’extension à tout territoire de la présente Convention en vertu du paragraphe 1 de l’article XIII et de la cessation de toute extension
 susdite en vertu du paragraphe 4 du même article, en indiquant dans
 chaque cas la date à laquelle l’extension de la présente Convention a
 pris ou prendra fin;
@@ -384,8 +380,10 @@ RS 0.193.212
 Protection de l’équilibre écologique
 
 Art. 8
-La Commission de conciliation a pour tâche d’élucider les questions en litige, de recueillir à cette fin toutes les informations utiles, par voie d’enquête ou autrement, et
-de s’efforcer de concilier les Parties. Après examen de l’affaire, elle notifie aux Parties la recommandation qui lui paraît appropriée et leur impartit un délai ne dépassant pas 90 jours pour signifier leur acceptation ou leur rejet de ladite recommandation.
+La Commission de conciliation a pour tâche d’élucider les questions en litige, de
+recueillir à cette fin toutes les informations utiles, par voie d’enquête ou autrement,
+et de s’efforcer de concilier les Parties. Après examen de l’affaire, elle notifie aux
+Parties la recommandation qui lui paraît appropriée et leur impartit un délai ne dépassant pas 90 jours pour signifier leur acceptation ou leur rejet de ladite recommandation.
 Art. 9
 La recommandation doit être motivée. Si la recommandation ne reflète pas en totalité ou en partie l’opinion unanime de la Commission, tout conciliateur a le droit de
 faire connaître séparément son opinion.
@@ -420,10 +418,15 @@ Le tribunal arbitral est composé de trois membres; un arbitre nommé par l’Et
 les personnes ou les biens affectés par ces mesures, et un autre arbitre qui assume la
 présidence du tribunal désigné d’un commun accord par les deux premiers.
 Art. 15
-1. Si au terme d’un délai de 60 jours à compter de la désignation du deuxième arbitre, le Président du tribunal n’a pas été désigné, le Secrétaire général de l’Organisation, à la requête de la Partie la plus diligente, procède, dans un nouveau délai de
-60 jours, à sa désignation en le choisissant sur une liste de personnes qualifiées, établie à l’avance dans les conditions prévues à l’article 4 ci-dessus. Cette liste est distincte de la liste d’experts prévue à l’article IV de la Convention et de la liste des
-conciliateurs prévue à l’article 4 ci-dessus, la même personne pouvant toutefois figurer sur la liste de conciliateurs et sur celle d’arbitres. Une personne qui aurait agi en
-qualité de conciliateur dans un litige ne peut cependant pas être choisie comme arbitre dans la même affaire.
+1. Si au terme d’un délai de 60 jours à compter de la désignation du deuxième
+arbitre, le Président du tribunal n’a pas été désigné, le Secrétaire général de
+l’Organisation, à la requête de la Partie la plus diligente, procède, dans un nouveau
+délai de 60 jours, à sa désignation en le choisissant sur une liste de personnes qualifiées, établie à l’avance dans les conditions prévues à l’article 4 ci-dessus. Cette liste
+est distincte de la liste d’experts prévue à l’article IV de la Convention et de la liste
+des conciliateurs prévue à l’article 4 ci-dessus, la même personne pouvant toutefois
+figurer sur la liste de conciliateurs et sur celle d’arbitres. Une personne qui aurait agi
+en qualité de conciliateur dans un litige ne peut cependant pas être choisie comme
+arbitre dans la même affaire.
 2. Si dans un délai de 60 jours à compter de la date de réception de la requête, l’une
 des Parties n’a pas procédé à la désignation qui lui incombe d’un membre du tribunal, l’autre Partie peut saisir directement le Secrétaire général de l’Organisation, qui
 pourvoit à la désignation du Président du tribunal dans un délai de 60 jours en le
@@ -469,9 +472,12 @@ témoins ou experts et pour examiner les lieux.
 
 3. L’absence ou le défaut d’une Partie ne fait pas obstacle à la procédure.
 Art. 19
-1. La sentence du tribunal est motivée. Elle est définitive et sans recours. Les Parties doivent s’y conformer sans délai.
+1. La sentence du tribunal est motivée. Elle est définitive et sans recours. Les Parties
+doivent s’y conformer sans délai.
 2. Tout différend qui pourrait surgir entre les Parties concernant l’interprétation et
-l’exécution de la sentence peut être soumis par la Partie la plus diligente au jugement du tribunal qui l’a rendue ou, si ce dernier ne peut en être saisi, d’un autre tribunal constitué à cet effet de la même manière que le premier.
+l’exécution de la sentence peut être soumis par la Partie la plus diligente au jugement
+du tribunal qui l’a rendue ou, si ce dernier ne peut en être saisi, d’un autre tribunal
+constitué à cet effet de la même manière que le premier.
 
 12
 
@@ -479,119 +485,111 @@ l’exécution de la sentence peut être soumis par la Partie la plus diligente 
 
 Pollution par les hydrocarbures
 
-Champ d’application de la convention le 28 juillet 2003
+Champ d'application le 18 juillet 20075
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
-
-Entrée en vigueur
+Signature sans
+réserve de ratification
+(Si)
 
 Afrique du Sud
-Allemagne
-Angola
-Argentine
-Australie*
-Bahamas
-Bangladesh
-Barbade
-Belgique
-Bénin
-Bulgarie
-Cameroun
-Chili
-Chine*
-Hong Kong
-Côte d'Ivoire
-Croatie
-Cuba
-Danemark
-Djibouti
-Egypte
-Emirats arabes unis
-Equateur
-Espagne
-Etats-Unis
-Guam
-Iles Vierges américaines
-Porto Rico
-Samoa américaines
-Territoires sous tutelle des
-Iles du Pacifique
-Zone du canal du Panama
-Fidji
-Finlande
-France
-Gabon
-Géorgie
-Ghana
-Guinée équatoriale
-Guyana
-Inde
-
 1er juillet
-7 mai
-4 octobre
-21 avril
-7 novembre
-22 juillet
-6 novembre
-6 mai
-21 octobre
-1er novembre
-2 novembre
-14 mai
-28 février
-23 février
-5 juin
-8 janvier
-27 juillet
-5 mai
-18 décembre
-1er mars
-3 février
-15 décembre
-23 décembre
-8 novembre
-21 février
-9 septembre
-9 septembre
-9 septembre
-9 septembre
-
 1986 A
+Allemagne
+7 mai
 1975
+Angola
+4 octobre
 2001 A
+Argentine
+21 avril
 1987 A
-1983
+Australie*
+7 novembre 1983
+Bahamas
+22 juillet
 1976 A
-1981 A
+Bangladesh
+6 novembre 1981 A
+Barbade
+6 mai
 1994 A
+Belgique
+21 octobre
 1971
-1985 A
-1983 A
+Bénin
+1er novembre 1985 A
+Bulgarie
+2 novembre 1983 A
+Cameroun
+14 mai
 1984
+Chili
+28 février
 1995 A
+Chine
+23 février
 1990 A
+Hong Konga
+5 juin
 1997
+Côte d'Ivoire
+8 janvier
 1988
+Croatie
+27 juillet
 1992 S
+Cuba
+5 mai
 1976 A
-1970 Si
+Danemark
+18 décembre 1970 Si
+Djibouti
+1er mars
 1990 A
+Egypte
+3 février
 1989 A
-1983 A
-1976 A
-1973
+Emirats arabes unis
+15 décembre 1983 A
+Equateur
+23 décembre 1976 A
+Espagne
+8 novembre 1973
+Etats-Unis
+21 février
 1974
-1975
-1975
-1975
-1975
+Guam
+9 septembre 1975
+Iles Vierges américaines
+9 septembre 1975
+Porto Rico
+9 septembre 1975
+Samoa américaines
+9 septembre 1975
+Territoires sous tutelle des Iles du
+9 septembre 1975
+Pacifique
+Zone du canal du Panama
+9 septembre 1975
+Fidji
+15 août
+1972 A
+Finlande
+6 septembre 1976
+France
+10 mai
+1972
+Gabon
+21 janvier
+1982 A
+5
+
+Entrée en vigueur
 
 29 septembre
 5 août
@@ -653,41 +651,12 @@ Inde
 1975
 1975
 
-9 septembre
-9 septembre
-15 août
-6 septembre
-10 mai
-21 janvier
-25 août
-20 avril
-24 avril
-10 décembre
-16 juin
-
-1975
-1975
-1972 A
-1976
-1972
-1982 A
-1995 A
-1978
-1996 A
-1997 A
-2000 A
-
 6 mai
 6 mai
 6 mai
 5 décembre
 6 mai
 21 avril
-23 novembre
-19 juillet
-23 juillet
-10 mars
-14 septembre
 
 1975
 1975
@@ -695,112 +664,197 @@ Inde
 1976
 1975
 1982
-1995
-1978
-1996
-1998
-2000
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 13
 
 0.814.289
 
-Etats parties
-
 Protection de l’équilibre écologique
+
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
-
-Iran
-25 juillet
-Irlande
-21 août
-Islande
-17 juillet
-Italie
-27 février
-Jamaïque
-13 mars
-Japon
-6 avril
-Koweït
-2 avril
-Lettonie
-9 août
-Liban
-5 juin
-Libéria
-25 septembre
-Maroc
-11 avril
-Marshall, Iles
-16 octobre
-Maurice
-17 décembre
-Mauritanie
-24 novembre
-Mexique
-8 avril
-Monaco
-24 février
-Nicaragua
-15 novembre
-Norvège
-12 juillet
-Nouvelle-Zélande
-26 mars
-Oman
-24 janvier
-Pakistan
-13 janvier
-Panama
-7 janvier
-Papouasie-Nouvelle-Guinée
-12 mars
-Pays-Bas
-19 septembre
-Antilles néerlandaises
-19 septembre
-Aruba
-24 décembre
-Pologne
-1er juin
-Portugal
-15 février
-Qatar
-2 juin
-République dominicaine
-5 février
-Royaume-Uni
-12 janvier
-Akrotiri et Dhekelia
-8 septembre
-Anguilla
-8 septembre
-Bermudes
-19 septembre
-Iles Cayman
-8 septembre
-Ile de Man
-27 juin
-Iles Falkland et dépendances
-(Géorgie du Sud et îles
-Sandwich du Sud)
-8 septembre
-Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)
-8 septembre
-Iles Turques et Caïques
-8 septembre
-
-14
+Signature sans
+réserve de ratification
+(Si)
 
 Entrée en vigueur
 
+Géorgie
+Ghana
+Guinée équatoriale
+Guyana
+Iles Marshall
+Inde
+Iran
+Irlande
+Islande
+Italie
+Jamaïque
+Japon
+Koweït
+Lettonie
+Liban
+Libéria
+Maroc
+Maurice
+Mauritanie
+Mexique
+Monaco
+Namibie
+Nicaragua
+Nigéria
+Norvège
+Nouvelle-Zélande
+Oman
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pologne
+Portugal
+Qatar
+République dominicaine
+Royaume-Uni
+Akrotiri et Dhekelia
+Anguilla
+Bermudes
+Ile de Man
+
+25 août
+20 avril
+24 avril
+10 décembre
+16 octobre
+16 juin
+25 juillet
+21 août
+17 juillet
+27 février
+13 mars
+6 avril
+2 avril
+9 août
+5 juin
+25 septembre
+11 avril
+17 décembre
+24 novembre
+8 avril
+24 février
+12 mars
+15 novembre
+27 février
+12 juillet
+26 mars
+24 janvier
+13 janvier
+7 janvier
+12 mars
+19 septembre
+19 septembre
+24 décembre
+1er juin
+15 février
+2 juin
+5 février
+12 janvier
+8 septembre
+8 septembre
+19 septembre
+27 juin
+
+23 novembre 1995
+19 juillet
+1978
+23 juillet
+1996
+10 mars
+1998
+14 janvier
+1996
+14 septembre 2000
+23 octobre
+1997
+19 novembre 1980
+15 octobre
+1980
+28 mai
+1979
+11 juin
+1991
+6 mai
+1975
+1er juillet
+1981
+7 novembre 2001
+3 septembre 1975
+6 mai
+1975
+6 mai
+1975
+17 mars
+2003
+22 février
+1998
+7 juillet
+1976
+6 mai
+1975
+10 juin
+2004
+13 février
+1995
+24 mai
+2004
+6 mai
+1975
+6 mai
+1975
+24 avril
+1985
+13 avril
+1995
+6 avril
+1976
+10 juin
+1980
+18 décembre 1975
+18 décembre 1975
+1er janvier
+1986
+30 août
+1976
+15 mai
+1980
+31 août
+1988
+6 mai
+1975
+6 mai
+1975
+8 septembre 1982
+8 septembre 1982
+1er décembre 1980
+27 juin
+1995
+
+14
+
+1995 A
+1978
+1996 A
+1997 A
+1995 A
+2000 A
 1997 A
 1980
 1980
@@ -812,12 +866,13 @@ Entrée en vigueur
 1975 A
 1972 A
 1974 A
-1995 A
 2002
 1997 A
 1976 A
 1975
+2004 A
 1994 A
+2004 A
 1972 A
 1975 A
 1985 A
@@ -835,97 +890,7 @@ Entrée en vigueur
 1982
 1982
 1980
-1982
 1995
-
-23 octobre
-19 novembre
-15 octobre
-28 mai
-11 juin
-6 mai
-1er juillet
-7 novembre
-3 septembre
-6 mai
-6 mai
-14 janvier
-17 mars
-22 février
-7 juillet
-6 mai
-13 février
-6 mai
-6 mai
-24 avril
-13 avril
-6 avril
-10 juin
-18 décembre
-18 décembre
-1er janvier
-30 août
-15 mai
-31 août
-6 mai
-6 mai
-8 septembre
-8 septembre
-1er décembre
-8 septembre
-27 juin
-
-1997
-1980
-1980
-1979
-1991
-1975
-1981
-2001
-1975
-1975
-1975
-1996
-2003
-1998
-1976
-1975
-1995
-1975
-1975
-1985
-1995
-1976
-1980
-1975
-1975
-1986
-1976
-1980
-1988
-1975
-1975
-1982
-1982
-1980
-1982
-1995
-
-1982
-
-8 septembre
-
-1982
-
-1982
-1982
-
-8 septembre
-8 septembre
-
-1982
-1982
 
 0.814.289
 
@@ -933,89 +898,100 @@ Pollution par les hydrocarbures
 
 Etats parties
 
-Iles Vierges britanniques
-Montserrat
-Sainte-Hélène et
-dépendances (Ascension
-et Tristan da Cunha)
-Territoire antarctique
-britannique
-Russie
-Saint-Vincent-et-les
-Grenadines
-Sénégal
-Serbie-et-Monténégro
-Slovénie
-Sri Lanka
-Suède
-Suisse
-Suriname
-Syrie
-Tonga
-Trinité-et-Tobago
-Tunisie
-Ukraine
-Vanuatu
-Yémen
-*
-
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
+
+Iles Cayman
+8 septembre
+Iles Falkland et dépendances
+(Géorgie du Sud et îles Sandwich du Sud)
+8 septembre
+Iles Pitcairn (Ducie, Oeno, Hen8 septembre
+derson et Pitcairn)
+Iles Turques et Caïques
+8 septembre
+Iles Vierges britanniques
+8 septembre
+Montserrat
+8 septembre
+Sainte-Hélène et dépendances
+(Ascension et Tristan da Cunha)
+8 septembre
+Territoire antarctique britannique 8 septembre
+Russie
+30 décembre
+Sainte-Lucie
+20 mai
+Saint-Kitts-et-Nevis
+7 octobre
+Saint-Vincent-et-les Grenadines
+12 mai
+Sénégal
+27 mars
+Serbie
+27 avril
+Slovénie
+12 novembre
+Sri Lanka
+12 avril
+Suède
+8 février
+Suisse
+15 décembre
+Suriname
+25 novembre
+Syrie
+6 février
+Tonga
+1er février
+Trinité-et-Tobago
+6 mars
+Tunisie
+4 mai
+Ukraine
+3 janvier
+Vanuatu
+14 septembre
+Yémen
+6 mars
+*
+a
 
 Entrée en vigueur
 
-8 septembre
-8 septembre
+1982
 
+8 septembre 1982
+
+1982
+
+8 septembre 1982
+
+1982
+1982
 1982
 1982
 
 8 septembre
 8 septembre
-
-1982
-1982
-
+8 septembre
 8 septembre
 
 1982
-
-8 septembre
-
+1982
+1982
 1982
 
-8 septembre
-30 décembre
-
+1982
 1982
 1974 A
-
-8 septembre
-6 mai
-
-1982
-1975
-
-12 mai
-27 mars
-27 avril
-12 novembre
-12 avril
-8 février
-15 décembre
-25 novembre
-6 février
-1er février
-6 mars
-4 mai
-3 janvier
-14 septembre
-6 mars
-
+2004 A
+2004 A
 1999 A
 1972 A
 1992 S
@@ -1032,6 +1008,11 @@ Entrée en vigueur
 1992 A
 1979 A
 
+8 septembre
+8 septembre
+6 mai
+18 mai
+5 janvier
 10 août
 6 mai
 3 mai
@@ -1048,6 +1029,11 @@ Entrée en vigueur
 13 décembre
 4 juin
 
+1982
+1982
+1975
+2004
+2005
 1999
 1975
 1976
@@ -1062,9 +1048,15 @@ Entrée en vigueur
 1976
 1991
 1992
-1979
+1976
 
-Déclarations, voir ci-après.
+Déclaration, voir ci-après.
+Du 6 mai 1975 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
+1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
+République populaire de Chine. En vertu de la déclaration chinoise du
+5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1er
+juillet 1997.
 
 15
 
@@ -1072,7 +1064,7 @@ Déclarations, voir ci-après.
 
 Protection de l’équilibre écologique
 
-Déclarations
+Déclaration
 Australie
 L’Australie rappelle la déclaration faite comme suit par la délégation australienne
 lors de la Conférence internationale de 1973 sur la pollution des mers:
@@ -1080,12 +1072,5 @@ lors de la Conférence internationale de 1973 sur la pollution des mers:
 coutumier reconnaît d’ailleurs, à son avis, à l’Etat riverain, le droit d’intervenir en haute mer pour protéger les zones relevant de sa juridiction.»
 Devenant Partie à la convention, l’Australie se déclare convaincue qu’elle peut toujours, pour protéger les zones et ressources relevant de sa juridiction, prendre des
 mesures qui sont permises en vertu de droit international coutumier et qui sont conformes à la convention.
-Chine
-Du 6 mai 1975 au 30 juin 1997, la convention était applicable à Hong Kong sur la
-base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
-1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS)
-de la République populaire de Chine. En vertu de la déclaration chinoise du
-5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du
-1er juillet 1997.
 
 16

@@ -4,26 +4,25 @@ sr: "0.814.289"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242"
 title: "Convenzione internazionale del 29 novembre 1969 sull'intervento in alto mare in caso di sinistri che causino o possano causare inquinamento da idrocarburi (con All.)"
 lang: "it"
-version: "2003-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20030728/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20030728-it-pdf-a.pdf"
+version: "2007-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20070718/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20070718-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.814.289
+
 Convenzione internazionale
 sull’intervento in alto mare in caso di sinistri
 che causino o possano causare
 inquinamento da idrocarburi
-
-0.814.289
-
 Conclusa a Bruxelles il 29 novembre 1969
 Approvata dall’Assemblea federale il 9 marzo 19872
 Ratificata con strumenti depositati dalla Svizzera il 15 dicembre 1987
 Entrata in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 5 agosto 2003)
+(Stato 18 luglio 2007)
 
 Gli Stati parti della presente Convenzione, consci della necessità di proteggere gli
 interessi delle loro popolazioni dalle gravi conseguenze di sinistri marittimi, comportanti il rischio di inquinamento del mare e del litorale da idrocarburi,
@@ -31,7 +30,6 @@ Convinti che in tali circostanze per proteggere i detti interessi potrebbe rende
 necessaria l’adozione di eccezionali misure in alto mare e che dette misure non
 pregiudicherebbero in alcun modo il principio della libertà dell’alto mare,
 Hanno convenuto quanto segue:
-
 Art. I
 1. Gli Stati parti della presente Convenzione possono adottare, in alto mare, le
 misure che sono necessarie a prevenire, attenuare o eliminare i gravi ed imminenti
@@ -53,7 +51,6 @@ una minaccia immediata di danni materiali per la nave o il suo carico;
 2.
 
 il termine «nave» sta ad indicare:
-a) qualsiasi tipo di bastimento che viaggi sul mare, e
 
 RU 1988 1242; FF 1986 II 541
 1
@@ -64,13 +61,15 @@ Art. 1 cpv. 1 lett. a DF del 9 marzo 1987 (RU 1988 1240)
 1
 
 0.814.289
-b)
 
 Protezione dell’equilibrio ecologico
 
+a)
+b)
+
+qualsiasi tipo di bastimento che viaggi sul mare, e
 qualsiasi apparecchio galleggiante, ad eccezione delle installazioni o di
-altri dispositivi utilizzati per l’esplorazione del fondo marino, degli
-oceani e del loro sottosuolo o per lo sfruttamento delle loro risorse;
+altri dispositivi utilizzati per l’esplorazione del fondo marino, degli oceani e del loro sottosuolo o per lo sfruttamento delle loro risorse;
 
 3.
 
@@ -123,7 +122,8 @@ senza notifiche o consultazioni preliminari o senza proseguire le consultazioni 
 
 e)
 
-lo Stato rivierasco, prima di adottare tali misure e nel corso della loro esecuzione, si adopera nel modo migliore per evitare ogni rischio per le vite umane, nonché ad apportare alle persone in pericolo, il più rapidamente possibile, tutto l’aiuto di cui possono avere bisogno, e a non ostacolare ed a facilitare, se del caso, il rimpatrio degli equipaggi delle navi;
+lo Stato rivierasco, prima di adottare tali misure e nel corso della loro esecuzione, si adopera nel modo migliore per evitare ogni rischio per le vite umane, nonché ad apportare alle persone in pericolo, il più rapidamente possibile, tutto l’aiuto di cui possono avere bisogno, e a non ostacolare ed a
+facilitare, se del caso, il rimpatrio degli equipaggi delle navi;
 
 Inquinamento da idrocarburi
 
@@ -151,7 +151,8 @@ persona fisica o giuridica interessata.
 3. Per valutare se le misure siano proporzionate al danno, si dovrà tener conto:
 a)
 
-della portata e delle probabilità di danni imminenti, ove tali misure non siano adottate;
+della portata e delle probabilità di danni imminenti, ove tali misure non siano
+adottate;
 
 b)
 
@@ -181,7 +182,8 @@ Art. VIII
 1. Qualsiasi controversia fra le Parti, che sorga dalla possibilità che le misure adottate in base all’articolo I possono essere in contrasto con le disposizioni della
 presente Convenzione, o da eventuali risarcimenti da pagarsi in base all’articolo VI,
 o dall’ammontare di tali indennizzi e che non sia stata definita da negoziati fra le
-Parti interessate o fra la Parte che ha adottato le misure e le persone fisiche o giuridiche che chiedono il risarcimento, se le Parti non decidono altrimenti, sarà sottoposta, su richiesta di una qualunque delle Parti interessate, alla conciliazione o qualora
+Parti interessate o fra la Parte che ha adottato le misure e le persone fisiche o giuridiche che chiedono il risarcimento, se le Parti non decidono altrimenti, sarà sottoposta,
+su richiesta di una qualunque delle Parti interessate, alla conciliazione o qualora
 questa non riesca, all’arbitrato, alle condizioni previste dall’Allegato alla presente
 Convenzione.
 2. La Parte che ha adottato le misure non ha il diritto di respingere una richiesta di
@@ -221,7 +223,6 @@ Art. XI
 Governi di quindici Stati l’abbiano firmata senza riserva di ratifica, di accettazione o
 di approvazione o abbiano depositato uno strumento di ratifica, di accettazione, di
 approvazione o di adesione presso il Segretario generale dell’Organizzazione.
-
 4
 
 Inquinamento da idrocarburi
@@ -247,9 +248,9 @@ autorità di tale territorio o adotterà i provvedimenti necessari per estendere
 l’applicazione della presente Convenzione e potrà in ogni momento, mediante
 notifica scritta indirizzata al Segretario generale dell’Organizzazione, fare conoscere
 che tale estensione ha avuto luogo.
-2. L’applicazione della presente Convenzione viene estesa al territorio indicato
-nella notifica a partire dalla data del ricevimento di quest’ultima o da ogni altra data
-che verrà indicata.
+2. L’applicazione della presente Convenzione viene estesa al territorio indicato nella
+notifica a partire dalla data del ricevimento di quest’ultima o da ogni altra data che
+verrà indicata.
 3. L’Organizzazione delle Nazioni Unite, od ogni Parte che abbia fatto una dichiarazione in base al primo paragrafo del presente articolo, potrà in ogni momento
 successivo alla data in cui è stata così estesa l’applicazione della Convenzione ad un
 territorio, far conoscere mediante notifica scritta indirizzata al Segretario generale
@@ -275,8 +276,7 @@ Art. XV
 2. Il Segretario generale dell’Organizzazione:
 a)
 
-informerà tutti gli Stati che abbiano firmato la Convenzione o vi abbiano
-aderito:
+informerà tutti gli Stati che abbiano firmato la Convenzione o vi abbiano aderito:
 i) di ogni nuova firma o nuovo deposito di uno strumento nonché della
 data in cui tale firma o tale deposito hanno avuto luogo;
 ii) di ogni deposito di uno strumento di denuncia della presente Convenzione e della data in cui detto deposito è avvenuto;
@@ -340,7 +340,8 @@ se, entro un termine di 30 giorni a partire dalla nomina del secondo membro dell
 Commissione designato dalle Parti, i due primi conciliatori non sono riusciti a
 nominare di comune accordo il Presidente della Commissione, il Segretario generale
 dell’Organizzazione provvede, su richiesta della Parte più diligente ed entro un
-termine di 30 giorni, alle nomine necessarie. I membri della Commissione così designati sono scelti dalla lista prevista al paragrafo precedente.
+termine di 30 giorni, alle nomine necessarie. I membri della Commissione così
+designati sono scelti dalla lista prevista al paragrafo precedente.
 4. In nessun caso il Presidente della Commissione deve avere od avere avuto la
 nazionalità di una delle Parti che hanno promosso il procedimento, qualunque sia il
 sistema adottato per la sua designazione.
@@ -386,8 +387,7 @@ Parti:
 
 a)
 
-sono tenute a fornire alla Commissione tutti i documenti ed informazioni
-utili;
+sono tenute a fornire alla Commissione tutti i documenti ed informazioni utili;
 
 b)
 
@@ -403,7 +403,8 @@ Inquinamento da idrocarburi
 Art. 8
 La Commissione di conciliazione ha il compito di chiarire i termini delle controversie, di raccogliere a tal fine ogni informazione utile, mediante indagini o altrimenti, e
 di sforzarsi di conciliare le Parti. Dopo aver studiato la questione, essa notifica alle
-Parti la raccomandazione che le appare appropriata e fissa loro un termine non superiore ai 90 giorni per manifestare la loro accettazione o il loro rigetto della detta
+Parti la raccomandazione che le appare appropriata e fissa loro un termine non
+superiore ai 90 giorni per manifestare la loro accettazione o il loro rigetto della detta
 raccomandazione.
 Art. 9
 La raccomandazione deve essere motivata. Qualora essa non rifletta totalmente o in
@@ -440,13 +441,14 @@ Protezione dell’equilibrio ecologico
 
 Art. 14
 Il tribunale arbitrale si compone di tre membri: un arbitro nominato dallo Stato
-rivierasco che ha adottato le misure di intervento, un arbitro nominato dallo Stato
-cui appartengono le persone o i beni danneggiati da tali misure, ed un altro arbitro
-che assume la presidenza del tribunale, designato di comune accordo dagli altri due.
+rivierasco che ha adottato le misure di intervento, un arbitro nominato dallo Stato cui
+appartengono le persone o i beni danneggiati da tali misure, ed un altro arbitro che
+assume la presidenza del tribunale, designato di comune accordo dagli altri due.
 Art. 15
-1. Se, allo spirare di un termine di 60 giorni a partire dalla designazione del secondo arbitro, il Presidente del tribunale non è stato ancora designato, il Segretario
-generale dell’Organizzazione, su richiesta della Parte più diligente, procede, entro
-un nuovo termine di 60 giorni, alla sua designazione, scegliendo il Presidente da una
+1. Se, allo spirare di un termine di 60 giorni a partire dalla designazione del secondo
+arbitro, il Presidente del tribunale non è stato ancora designato, il Segretario
+generale dell’Organizzazione, su richiesta della Parte più diligente, procede, entro un
+nuovo termine di 60 giorni, alla sua designazione, scegliendo il Presidente da una
 lista di persone qualificate, redatta in precedenza alle condizioni previste dal precedente articolo 4. Tale lista è separata sia dalla lista di esperti prevista all’articolo IV
 della Convenzione che dalla lista di conciliatori prevista al precedente articolo 4; la
 stessa persona può tuttavia figurare sia nella lista dei conciliatori che in quella degli
@@ -458,19 +460,19 @@ tenuta a compiere, l’altra Parte può informare direttamente il Segretario gen
 dell’Organizzazione che provvede alla designazione del Presidente del tribunale
 entro un termine di 60 giorni scegliendo dalla lista di cui al paragrafo 1 del presente
 articolo.
-3. Il Presidente del Tribunale, dal momento della sua designazione, chiede alla
-Parte che non ha nominato l’arbitro di provvedere a nominarlo nella stessa forma e
-alle stesse condizioni. Ove essa non provveda alla designazione che le è in tal modo
+3. Il Presidente del Tribunale, dal momento della sua designazione, chiede alla Parte
+che non ha nominato l’arbitro di provvedere a nominarlo nella stessa forma e alle
+stesse condizioni. Ove essa non provveda alla designazione che le è in tal modo
 richiesta, il Presidente del Tribunale chiede al Segretario generale dell’Organizzazione di provvedere a tale designazione nella forma e alle condizioni previste al
 paragrafo precedente.
 4. Il Presidente del Tribunale, qualora venga designato in base alle disposizioni del
 presente articolo, non deve avere od avere avuto la nazionalità di una delle Parti, a
 meno che non vi sia il consenso dell’altra Parte o delle altre Parti.
 5. In caso di decesso o di assenza di un arbitro che doveva essere nominato da una
-Parte, questa designa il suo sostituto entro un termine di 60 giorni a partire dalla
-data del decesso o dell’assenza. In caso di mancata nomina da parte della predetta
-Parte, il procedimento verrà proseguito con gli arbitri restanti. In caso di decesso o
-di assenza del Presidente del Tribunale, il suo sostituto è designato alle condizioni
+Parte, questa designa il suo sostituto entro un termine di 60 giorni a partire dalla data
+del decesso o dell’assenza. In caso di mancata nomina da parte della predetta Parte,
+il procedimento verrà proseguito con gli arbitri restanti. In caso di decesso o di
+assenza del Presidente del Tribunale, il suo sostituto è designato alle condizioni
 previste al precedente articolo 14 o, in mancanza di accordo fra i membri del tribunale nei 60 giorni che seguono il decesso o l’assenza, alle condizioni previste dal
 presente articolo.
 Art. 16
@@ -519,13 +521,15 @@ modo del primo.
 
 Protezione dell’equilibrio ecologico
 
-Campo di applicazione della convenzione il 28 luglio 20035
+Campo di'applicazione il 18 luglio 20075
 Stati partecipanti
 
-Ratificazione
-Firma senza riserva di ratifica (Fi)
+Ratifica
 Adesione (A)
-Successione (S)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
 
 Entrata in vigore
 
@@ -540,12 +544,13 @@ Benin
 Bulgaria
 Camerun
 Cile
-Cina*
-Hong Kong
-Costa d’Avorio
+Cina
+Hong Konga
+Côte d'Ivoire
 Croazia
 Cuba
-Danimarca
+Danimarcab
+Dominicana, Repubblica
 Ecuador
 Egitto
 Emirati Arabi Uniti
@@ -565,32 +570,72 @@ India
 Iran
 Irlanda
 Islanda
-Isole Marshall
-Italia
 
 4 ottobre
-21 aprile
-7 novembre
-22 luglio
-6 novembre
-6 maggio
-21 ottobre
-1° novembre
-2 novembre
-14 maggio
-28 febbraio
-
 2001 A
+21 aprile
 1987 A
-1983
-1986 A
-1981 A
+7 novembre 1983
+22 luglio
+1976 A
+6 novembre 1981 A
+6 maggio
 1994 A
+21 ottobre
 1971
-1985 A
-1983 A
+1° novembre 1985 A
+2 novembre 1983 A
+14 maggio
 1984
+28 febbraio
 1995 A
+23 febbraio
+1990 A
+5 giugno
+1997
+8 gennaio
+1988
+27 luglio
+1992 S
+5 maggio
+1976 A
+18 dicembre 1970 F
+5 febbraio
+1975
+23 dicembre 1976 A
+3 febbraio
+1989 A
+15 dicembre 1983 A
+15 agosto
+1972 A
+6 settembre 1976
+10 maggio
+1972
+21 gennaio
+1982 A
+25 agosto
+1995 A
+7 maggio
+1975
+20 aprile
+1978
+13 marzo
+1991 A
+6 aprile
+1971
+1° marzo
+1990 A
+24 aprile
+1996 A
+10 dicembre 1997 A
+16 giugno
+2000 A
+25 luglio
+1997 A
+21 agosto
+1980
+17 luglio
+1980
 
 2 gennaio
 20 luglio
@@ -603,77 +648,12 @@ Italia
 31 gennaio
 12 agosto
 29 maggio
-
-2002
-1987
-1984
-1976
-1982
-1994
-1975
-1986
-1984
-1984
-1995
-
-5 giugno
-8 gennaio
-27 luglio
-5 maggio
-18 dicembre
-23 dicembre
-3 febbraio
-15 dicembre
-15 agosto
-6 settembre
-10 maggio
-21 gennaio
-25 agosto
-7 maggio
-20 aprile
-13 marzo
-6 aprile
-1° marzo
-24 aprile
-10 dicembre
-16 giugno
-25 luglio
-21 agosto
-17 luglio
-16 ottobre
-27 febbraio
-
-1997
-1988
-1992 S
-1976 A
-1970 Fi
-1976 A
-1989 A
-1983 A
-1972 A
-1976
-1972
-1982 A
-1995 A
-1975
-1978
-1991 A
-1971
-1990 A
-1996 A
-1997 A
-2000 A
-1997 A
-1980
-1980
-1995 A
-1979
-
+24 maggio
 1° luglio
 7 aprile
 8 ottobre
 3 agosto
+6 maggio
 6 maggio
 23 marzo
 4 maggio
@@ -694,13 +674,31 @@ Italia
 23 ottobre
 19 novembre
 15 ottobre
-14 gennaio
-28 maggio
 
+5
+
+12
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+2002
+1987
+1984
+1976
+1982
+1994
+1975
+1986
+1984
+1984
+1995
+1990
 1997
 1988
 1991
 1976
+1975
 1975
 1977
 1989
@@ -721,16 +719,6 @@ Italia
 1997
 1980
 1980
-1996
-1979
-
-*
-5
-
-12
-
-Dichiarazioni, vedere qui appresso
-RU 2003 2446
 
 0.814.289
 
@@ -738,11 +726,17 @@ Inquinamento da idrocarburi
 
 Stati partecipanti
 
-Ratificazione
-Firma senza riserva di ratifica (Fi)
+Ratifica
 Adesione (A)
-Successione (S)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
 
+Isole Marshall
+16 ottobre
+Italia
+27 febbraio
 Kuwait
 2 aprile
 Lettonia
@@ -751,18 +745,22 @@ Libano
 5 giugno
 Liberia
 25 settembre
-Mauritania
-24 novembre
 Marocco
 11 aprile
-Mauritius
+Mauritania
+24 novembre
+Maurizio
 17 dicembre
 Messico
 8 aprile
 Monaco
 24 febbraio
+Namibia
+12 marzo
 Nicaragua
 15 novembre
+Nigeria
+27 febbraio
 Norvegia
 12 luglio
 Nuova Zelanda
@@ -779,7 +777,7 @@ Pakistan
 13 gennaio
 Panama
 7 gennaio
-Papuasia-Nuova Guinea
+Papua Nuova Guinea
 12 marzo
 Polonia
 1° giugno
@@ -789,47 +787,48 @@ Qatar
 2 giugno
 Regno Unito
 12 gennaio
-Bermude
-12 novembre
-Anguilla, Terra antartica
+Akrotiri e Dhekelia
+8 settembre
+Anguilla
+8 settembre
+Bermuda
 19 settembre
-britannica, Isole Vergini
-britanniche, Isole Cayman,
-Isole Falkland e dipendenze,
-Montserrat, Isole Pitcairn,
-Henderson, Ducia e Oeno,
-Sant’Elena e dipendenze,
-Isole Turche e Caïques, zone
-di sovranità del Regno Unito
-d’Akrotiri e di Dhekelia
-nell’Isola di Cipro, Isola di 27 giugno
-Man
-Repubblica Dominicana
-5 febbraio
+Isola di Man
+27 giugno
+Isole Caimane
+8 settembre
+Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+del Sud)
+8 settembre
+Isole Turche e Caicos
+8 settembre
+Isole Vergini britanniche
+8 settembre
+Montserrat
+8 settembre
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+8 settembre
+Terra antartica britannica
+8 settembre
 Russia
 30 dicembre
-San Vincenzo e Grenadine
-12 maggio
-Senegal
-27 marzo
-Serbia e Montenegro
-27 aprile
-Siria
-6 febbraio
-*
 
 Entrata in vigore
 
+1995 A
+1979
 1981 A
 2001 A
 1975 A
 1972 A
-1997 A
 1974 A
+1997 A
 2002
 1976 A
 1975
+2004 A
 1994 A
+2004 A
 1972 A
 1975 A
 1985 A
@@ -843,19 +842,26 @@ Entrata in vigore
 1980
 1988 A
 1971
-1974
+1982
+1982
 1980
+1995
+1982
 
+14 gennaio
+28 maggio
 1° luglio
 7 novembre
 3 settembre
 6 maggio
-22 febbraio
 6 maggio
-17 Marzo
+22 febbraio
+17 marzo
 7 luglio
 6 maggio
+10 giugno
 13 febbraio
+24 maggio
 6 maggio
 6 maggio
 24 aprile
@@ -869,19 +875,26 @@ Entrata in vigore
 15 maggio
 31 agosto
 6 maggio
-6 maggio
+8 settembre
+8 settembre
 1° dicembre
+27 giugno
+8 settembre
 
+1996
+1979
 1981
 2001
 1975
 1975
-1998
 1975
+1998
 2003
 1976
 1975
+2004
 1995
+2004
 1975
 1975
 1985
@@ -895,101 +908,157 @@ Entrata in vigore
 1980
 1988
 1975
-1975
+1982
+1982
 1980
-
 1995
+1982
 
-27 giugno
+1982
+1982
+1982
+1982
 
-1995
+8 settembre
+8 settembre
+8 settembre
+8 settembre
 
-19875
+1982
+1982
+1982
+1982
+
+1982
+1982
 1974 A
+
+8 settembre
+8 settembre
+6 maggio
+
+1982
+1982
+1975
+13
+
+0.814.289
+
+Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Entrata in vigore
+
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Senegal
+Serbia
+Siria
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+Guam
+Isole Vergini americane
+Portorico
+Samoa americane
+Territorio sotto tutela delle Isole
+del Pacifico
+Zona del canale di Panama
+Sudafrica
+Suriname
+Svezia
+Svizzera
+Tonga
+Trinidad e Tobago
+Tunisia
+Ucraina
+Vanuatu
+Yemen (Sana'a)
+
+7 ottobre
+20 maggio
+12 maggio
+27 marzo
+27 aprile
+6 febbraio
+12 novembre
+8 novembre
+12 aprile
+21 febbraio
+9 settembre
+9 settembre
+9 settembre
+9 settembre
+
+2004 A
+2004 A
 1999 A
 1972 A
 1992 S
 1975 A
-
-6 maggio
-6 maggio
-10 agosto
-6 maggio
-3 maggio
-6 maggio
-
-1975
-1975
-1999
-1975
-1976
-1975
-
-Dichiarazioni, vedere qui appresso
-
-13
-
-0.814.289
-Stati partecipanti
-
-Protezione dell’equilibrio ecologico
-
-Ratificazione
-Firma senza riserva di ratifica (Fi)
-Adesione (A)
-Successione (S)
-
-Slovenia
-12 novembre
-Spagna
-8 novembre
-Sri Lanka
-12 aprile
-Stati Uniti d’America
-21 febbraio
-Porto Rico, Guam, Zona del
-Canale, Isole Vergini, Samoa
-americane, Territorio sotto
-tutela delle isole del Pacifico 9 settembre
-Sud Africa
-1° luglio
-Surinam
-25 novembre
-Svezia
-8 febbraio
-Svizzera
-15 dicembre
-Tonga
-1° febbraio
-Trinidad e Tobago
-6 marzo
-Tunisia
-4 maggio
-Ucraina
-3 gennaio
-Vanuatu
-14 settembre
-Yemen
-6 marzo
-*
-
-Entrata in vigore
-
 1992 S
 1973
 1983 A
 1974
+1975
+1975
+1975
+1975
 
+5 gennaio
+18 maggio
+10 agosto
+6 maggio
+3 maggio
+6 maggio
 25 giugno
 6 maggio
 11 luglio
 6 maggio
+6 maggio
+6 maggio
+6 maggio
+6 maggio
 
+2005
+2004
+1999
+1975
+1976
+1975
 1991
 1975
 1983
 1975
+1975
+1975
+1975
+1975
 
+9 settembre
+9 settembre
+1° luglio
+25 novembre
+8 febbraio
+15 dicembre
+1° febbraio
+6 marzo
+4 maggio
+3 gennaio
+14 settembre
+6 marzo
+
+1975
 1975
 1986 A
 1975 S
@@ -1003,6 +1072,7 @@ Entrata in vigore
 1979 A
 
 6 maggio
+6 maggio
 29 settembre
 25 novembre
 6 maggio
@@ -1015,6 +1085,7 @@ Entrata in vigore
 4 giugno
 
 1975
+1975
 1986
 1975
 1975
@@ -1026,11 +1097,23 @@ Entrata in vigore
 1992
 1979
 
-Dichiarazioni, vedere qui appresso.
+* Dichiarazione, vedi qui appresso.
+a Dal 6 mag. 1975 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
+1° luglio 1997.
+b Firma senza riserva di ratifica.
 
 Dichiarazioni
 Australia
 L’Australia rammenta la dichiarazione fatta dalla sua delegazione durante la Conferenza internazionale del 1973 sull’inquinamento marino:
+
+14
+
+Inquinamento da idrocarburi
+
+0.814.289
+
 «L’Australia è convinta che nessuno Stato rivierasco si asterrà dal prendere
 provvedimenti che potessero essere necessari per proteggere le zone sottostanti alla sua giurisdizione da gravi danni all’ambiente. È inoltre del parere
 che il diritto internazionale consuetudinario riconosca allo Stato rivierasco il
@@ -1039,22 +1122,6 @@ giurisdizione.»
 Con la partecipazione alla convenzione, l’Australia si dichiara convinta di poter
 prendere in ogni momento, per proteggere le zone e le risorse naturali sottostanti alla
 sua giurisdizione, provvedimenti consentiti giusta il diritto internazionale consuetudinario e conformi alla convenzione.
-Cina
-Dal 6 maggio 1975 al 30 giugno 1997, la convenzione era applicabile a Hong Kong
-in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio
-1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
-
-14
-
-Inquinamento da idrocarburi
-
-0.814.289
-
-Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giugno 1997,
-la convenzione è applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
-Paesi Bassi
-La convenzione si applica anche alle Antille olandesi e, a contare dal 1° gennaio
-1986, ad Aruba.
 
 15
 
