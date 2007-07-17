@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocollo del 1973 del 2 novembre 1973 sull'intervento in alto mare in caso di inquinamento da sostanze diverse dagli idrocarburi (con All.)"
 lang: "it"
-version: "2004-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20040622/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20040622-it-pdf-a.pdf"
+version: "2007-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20070718/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20070718-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 9 marzo 19872
 Ratificato dalla Svizzera con strumento depositato il 15 dicembre 1987
 Entrato in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 22 giugno 2004)
+(Stato 18 luglio 2007)
 
 Le Parti del presente Protocollo,
 Essendo Parti della Convenzione internazionale sull’intervento in alto mare in caso di
@@ -33,7 +33,7 @@ Prendendo in considerazione anche il fatto che, conformemente a detta risoluzion
 l’Organizzazione4 intergovernativa consultiva della navigazione marittima ha intensificato, in collaborazione con tutte le altre organizzazioni internazionali interessate, i
 suoi lavori relativi ai diversi aspetti dell’inquinamento da sostanze diverse dagli
 idrocarburi,
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 Art. I
 1. Le Parti del presente Protocollo possono adottare, in alto mare, le misure necessarie a prevenire, attenuare o eliminare i pericoli gravi ed imminenti che presentano,
 per le loro coste o per gli interessi connessi, l’inquinamento o una minaccia di inquinamento da sostanze diverse dagli idrocarburi conseguenti ad un sinistro marittimo
@@ -218,7 +218,7 @@ Fatto a Londra il 2 novembre 1973.
 
 Protezione dell’equilibrio ecologico
 
-Campo di applicazione dell’accordo il 27 agosto 2003
+Campo d'applicazione il 18 luglio 20079
 Stati partecipanti
 
 Ratifica
@@ -231,8 +231,8 @@ Bahamas
 Barbados
 Belgio
 Cile
-Cina*
-Hong Kong
+Cina
+Hong Konga
 Croazia
 Danimarca
 Egitto
@@ -249,22 +249,21 @@ Liberia
 Marocco
 Marshall, Isole
 Mauritania
+Maurizio
 Messico
+Monaco
+Namibia
 Nicaragua
 Norvegia
 Oman
-Paesi Bassi*
+Paesi Bassi
 Antille olandesi
-Aruba
+Arubab
 Pakistan
 Polonia
 Portogallo
 Regno Unito
 Akrotiri e Dhekelia
-Anguilla
-Bermuda
-Isola di Man
-Isole Caimane
 
 7 novembre
 5 marzo
@@ -289,7 +288,10 @@ Isole Caimane
 30 gennaio
 16 ottobre
 24 novembre
+6 novembre
 11 aprile
+31 marzo
+12 marzo
 15 novembre
 15 luglio
 24 gennaio
@@ -301,10 +303,8 @@ Isole Caimane
 8 luglio
 5 novembre
 9 settembre
-9 settembre
-5 maggio
-27 giugno
-9 settembre
+
+9
 
 6
 
@@ -333,7 +333,10 @@ Entrata in vigore
 2001 A
 1995 A
 1997 A
+2003 A
 1980 A
+2005 A
+2004 A
 1994 A
 1980 A
 1985 A
@@ -344,10 +347,6 @@ Entrata in vigore
 1981
 1987 A
 1979
-1982
-1982
-1981
-1995
 1982
 
 5 febbraio
@@ -373,7 +372,10 @@ Entrata in vigore
 30 aprile
 14 gennaio
 22 febbraio
+4 febbraio
 30 marzo
+29 giugno
+10 giugno
 13 febbraio
 30 marzo
 24 aprile
@@ -384,10 +386,6 @@ Entrata in vigore
 30 marzo
 6 ottobre
 30 marzo
-30 marzo
-30 marzo
-30 marzo
-27 giugno
 30 marzo
 
 1984
@@ -413,7 +411,10 @@ Entrata in vigore
 2001
 1996
 1998
+2003
 1983
+2005
+2004
 1995
 1983
 1985
@@ -425,10 +426,9 @@ Entrata in vigore
 1987
 1983
 1983
-1983
-1983
-1995
-1983
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.814.289.1
 
@@ -441,6 +441,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Anguilla
+9 settembre
+Bermuda
+5 maggio
+Isola di Man
+27 giugno
+Isole Caimane
+9 settembre
 Isole Falkland e dipendenze
 (Georgia del Sud e Isole
 Sandwich del Sud)
@@ -451,7 +459,8 @@ Isole Vergini britanniche
 9 settembre
 Montserrat
 9 settembre
-Sant’Elena e dipendenze (Ascension e Tristan da
+Sant’Elena e dipendenze
+(Ascension e Tristan da
 Cunha)
 9 settembre
 Terra antartica britannica
@@ -459,9 +468,11 @@ Terra antartica britannica
 gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) 9 settembre
 Russia
 30 dicembre
+Saint Lucia
+20 maggio
 Saint Vincent e Grenadine
 12 maggio
-Serbia e Montenegro
+Serbia
 31 ottobre
 Slovenia
 12 novembre
@@ -481,13 +492,27 @@ Tunisia
 4 maggio
 Vanuatu
 14 settembre
-Yemen (Sana’a)
+Yemen
 6 marzo
-*
 
 Entrata in vigore
 
 1982
+1981
+1995
+1982
+
+30 marzo
+30 marzo
+27 giugno
+30 marzo
+
+1983
+1983
+1995
+1983
+
+1982
 1982
 1982
 1982
@@ -513,6 +538,7 @@ Entrata in vigore
 
 1982
 1982
+2004 A
 1999 A
 1980 A
 1992 S
@@ -528,6 +554,7 @@ Entrata in vigore
 
 30 marzo
 30 marzo
+18 aprile
 10 agosto
 30 marzo
 25 giugno
@@ -543,6 +570,7 @@ Entrata in vigore
 
 1983
 1983
+2004
 1999
 1983
 1991
@@ -556,7 +584,20 @@ Entrata in vigore
 1992
 1983
 
-Riserve e dichiarazioni vedi qui appresso
+* Riserve e dichiarazione, vedi qui appresso.
+a Dal 30 mar. 1983 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997.
+b Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
+sulle relazioni di diritto costituzionale interne al Regno.
+
+7
+
+0.814.289.1
+
+Protezione dell’equilibrio ecologico
 
 Riserve e dichiarazioni
 Australia
@@ -569,21 +610,8 @@ ogni Stato si avvale per intervenire in alto mare al fine di proteggere dette zo
 riconosciuto dal diritto internazionale consuetudinario».
 Divenendo Parte al Protocollo, l’Australia dichiara che pensa di poter continuare a
 prendere i provvedimenti autorizzati dal diritto internazionale consuetudinario e
-
-7
-
-0.814.289.1
-
-Protezione dell’equilibrio ecologico
-
 compatibili con le disposizione del Protocollo per proteggere le zone e le risorse sulle
 quali essa esercita la propria giurisdizione.
-Cina
-Dal 30 marzo 1983 al 30 giugno 1997, la convenzione era applicabile a Hong Kong in
-base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio 1997,
-Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
-Popolare Cinese. In virtù della dichiarazione cinese del 5 giugno 1997, la convenzione
-è applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
 Francia
 Secondo l’articolo I del Protocollo gli Stati partecipanti possono adottare, in alto
 mare, le misure necessarie in seguito ad un sinistro marittimo soltanto in caso di
@@ -593,34 +621,31 @@ materie radioattive immagazzinate o trasportate in colli di tipo A non possono
 comportare siffatto pericolo.
 Pertanto, il Governo francese non accetta che le disposizioni del protocollo vengano
 applicate ai detti colli.
-Paesi Bassi
-Il Protocollo si applica anche alle Antille olandesi e, a decorrere dal 1° gennaio 1986,
-anche ad Aruba.
 
 8
 
 Inquinamento da sostanze diverse dagli idrocarburi - Prot.
 
 0.814.289.1
-Allegato9
+Allegato10
 
 Lista delle sostanze menzionate al paragrafo 2 a) dell’articolo 1
 del Protocollo del 1973 sull’intervento
 Tutti i prodotti seguenti sono soggetti al Protocollo del 1973 sull’intervento se sono
 trasportati a bordo di una nave come carico o se sono residui di detti prodotti precedentemente trasportati:
 
-9
 10
 11
+12
 
 1.
 
 gli idrocarburi definiti nell’Allegato 1 della Convenzione internazionale del
 1973 per la prevenzione dell’inquinamento delle navi, come modificata dal
-relativo Protocollo del 197810 (MARPOL 73/78), nella versione modificata,
+relativo Protocollo del 197811 (MARPOL 73/78), nella versione modificata,
 quando sono trasportati alla rinfusa, inclusi quelli enumerati nell’appendice I,
 ad eccezione del petrolio grezzo, dell’olio combustibile, dell’olio diesel e
-dell’olio lubrificante, che sono disciplinati dalla Convenzione del 1969 11
+dell’olio lubrificante, che sono disciplinati dalla Convenzione del 1969 12
 sull’intervento;
 
 2.
