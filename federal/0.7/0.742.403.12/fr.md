@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20060701-fr-pdf-a.pdf"
+version: "2007-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20070719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20070719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,11 +19,11 @@ relative aux transports internationaux ferroviaires
 (COTIF) du 9 mai 1980
 (Protocole 1999)
 Conclu à Vilnius le 3 juin 1999
-Approuvé par l'Assemblée fédérale le 14 décembre 20011
+Approuvé par l’Assemblée fédérale le 14 décembre 20011
 Instrument de ratification suisse déposé le 7 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 8 août 2006)
+(Etat le 19 juillet 2007)
 
 En application des art. 6 et 19, par. 2 de la Convention relative aux transports internationaux ferroviaires2, signée à Berne, le 9 mai 1980, ci-après appelée «COTIF
 1980», la cinquième Assemblée générale de l’Organisation intergouvernementale
@@ -6613,7 +6613,7 @@ Convention, au tribunal arbitral.
 
 Chemin de fer
 
-Champ d’application du protocole 1999 le 18 juillet 200610
+Champ d’application le 19 juillet 200710
 Etats parties
 
 Ratification
@@ -6628,10 +6628,9 @@ Bulgarie
 Croatie
 Danemark*
 Espagne*
-Estonie
-Finlande
+Finlande*
 France*
-Hongrie
+Hongrie*
 Iran
 Lettonie* a
 Liechtenstein
@@ -6639,8 +6638,8 @@ Lituanie
 Luxembourg*
 Macédoine
 Monaco
-Norvège
-Pays-Bas
+Norvège*
+Pays-Bas*
 Pologne
 Portugal*
 République tchèque*
@@ -6648,9 +6647,11 @@ Roumanie*
 Royaume-Uni*
 Serbiea
 Slovaquie*
-Slovénie
+Slovénie*
 Suisse
 Syrie
+Tunisie
+Turquie
 
 28 septembre
 4 février
@@ -6661,7 +6662,6 @@ Syrie
 9 mars
 29 septembre
 18 juin
-28 janvier
 4 août
 29 mai
 15 avril
@@ -6684,6 +6684,12 @@ Syrie
 10 février
 7 mai
 4 juillet
+31 août
+3 avril
+
+*
+
+a
 
 10
 
@@ -6700,7 +6706,6 @@ Entrée en vigueur
 2001
 2004
 2002
-2005 A
 2004
 2006
 2004
@@ -6723,103 +6728,74 @@ Entrée en vigueur
 2004
 2002
 2005
-
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html)
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Tunisie
-Turquie
-
-31 août
-3 avril
-
-*
-
-a
-
-0.742.403.12
-
-Entrée en vigueur
-
 2000
 2006
 
 1er juillet
 1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
 
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
 2006
 2006
 
@@ -6831,10 +6807,5 @@ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Adhésion à la Convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999.
 
-119
-
-0.742.403.12
-
-120
-
-Chemin de fer
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
