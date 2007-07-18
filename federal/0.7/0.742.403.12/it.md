@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20060701-it-pdf-a.pdf"
+version: "2007-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20070719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20070719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 14 dicembre 20012
 Ratificato con strumenti depositati dalla Svizzera il 7 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 8 agosto 2006)
+(Stato 19 luglio 2007)
 
 In applicazione degli articoli 6 e 19 paragrafo 2 della Convenzione relativa ai trasporti internazionali ferroviari3, firmata a Berna il 9 maggio 1980, di seguito denominata «COTIF 1980», la quinta Assemblea generale dell’Organizzazione intergovernativa per i trasporti internazionali ferroviari (OTIF) si è tenuta a Vilnius dal
 26 maggio al 3 giugno 1999.
@@ -6425,7 +6425,7 @@ al tribunale arbitrale.
 
 Ferrovie
 
-Campo d’applicazione del Protocollo il 18 luglio 200611
+Campo d’applicazione il 19 luglio 200711
 Stati partecipanti
 
 Ratifica
@@ -6436,44 +6436,43 @@ Algeria
 Austria*
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica*
 Croazia
 Danimarca*
-Estonia
-Finlandia
+Finlandia*
 Francia*
 Germania*
 Iran
-Lettonia* a
+Lettoniaa *
 Liechtenstein
-Lituania
+Lituania*
 Lussemburgo*
 Macedonia
 Monaco
-Norvegia
-Paesi Bassi
+Norvegia*
+Paesi Bassi*
 Polonia
 Portogallo*
 Regno Unito*
-Repubblica Ceca*
 Romania*
 Serbiaa
 Siria
 Slovacchia*
-Slovenia
+Slovenia*
 Spagna*
 Svizzera
 Tunisia
 Turchia
-Ungheria
+Ungheria*
 
 28 settembre
 4 febbraio
 22 gennaio
 16 maggio
 29 novembre
+22 dicembre
 9 marzo
 29 settembre
-28 gennaio
 4 agosto
 29 maggio
 5 settembre
@@ -6489,7 +6488,6 @@ Ungheria
 3 marzo
 7 aprile
 29 giugno
-22 dicembre
 8 marzo
 24 gennaio
 4 luglio
@@ -6516,9 +6514,9 @@ Entrata in vigore
 2004
 2006
 2004
+2003
 2001
 2004
-2005 A
 2004
 2006
 2003
@@ -6534,7 +6532,6 @@ Entrata in vigore
 2003
 2005
 2006
-2003
 2002
 2001 A
 2005
@@ -6579,9 +6576,7 @@ Entrata in vigore
 1° luglio
 1° luglio
 1° luglio
-1° luglio
 
-2006
 2006
 2006
 2006
@@ -6618,10 +6613,10 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi tedeschi, francesi e inglesi
-si possono consultare sul sito internet dell’Organizzazione intergovernativa per i trasporti
+si possono consultare sul sito Internet dell’Organizzazione intergovernativa per i trasporti
 internazionali ferroviari (OTIF): http://www.otif.org od ottenere presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 Adesione alla Conv. entro il 3 giu. 1999 e l’entrata in vigore del Prot. 1999.
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/database.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
