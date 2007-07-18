@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20060701-de-pdf-a.pdf"
+version: "2007-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20070719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20070719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20011
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 2002
 Für die Schweiz in Kraft getreten am 1. Juli 2006
 
-(Stand am 8. August 2006)
+(Stand am 19. Juli 2007)
 
 In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 19802, im Folgenden «COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte Generalversammlung der Zwischenstaatlichen Organisation für den internationalen
 Eisenbahnverkehr (OTIF) abgehalten.
@@ -70,8 +70,7 @@ SR 0.742.403.1
 
 Eisenbahnen
 
-in der Erwägung, dass die Staaten, unter Berücksichtigung besonderer
-öffentlicher Belange, wirksamere Schritte unternehmen sollten, um immer
+in der Erwägung, dass die Staaten, unter Berücksichtigung besonderer öffentlicher Belange, wirksamere Schritte unternehmen sollten, um immer
 noch bestehende Hindernisse beim Grenzübergang im internationalen Eisenbahnverkehr abzubauen,
 
 –
@@ -213,15 +212,13 @@ Ausgaben der Organisation in einem Fünfjahreszeitraum erreichen dürfen,
 die einschlägigen Bestimmungen der Artikel 6, 7 und 11 COTIF 1980 anwendbar.
 Die Buchstaben a) bis c) betreffen das Jahr, in dem dieses Protokoll in Kraft tritt,
 sowie das diesem Jahr vorangehende Jahr.
-§ 6 Die endgültigen Beiträge der Mitgliedstaaten für das Jahr, in dem dieses Protokoll in Kraft tritt, werden auf der Grundlage des Artikels 11 § 1 COTIF 1980
-berechnet.
+§ 6 Die endgültigen Beiträge der Mitgliedstaaten für das Jahr, in dem dieses Protokoll in Kraft tritt, werden auf der Grundlage des Artikels 11 § 1 COTIF 1980 berechnet.
 § 7 Auf Antrag eines Mitgliedstaates, dessen auf der Grundlage des Artikels 26 des
 Übereinkommens in der Fassung der Anlage zu diesem Protokoll berechneter Beitrag höher ist als der für das Jahr 1999 geschuldete Beitrag, kann die Generalversammlung den Beitrag dieses Staates für die drei auf das Jahr des Inkrafttretens
 dieses Protokolls folgenden Jahre unter Beachtung folgender Grundsätze festsetzen:
 a)
 
-Grundlage für die Festsetzung des Übergangsbeitrages ist der Mindestbeitrag nach dem erwähnten Artikel 26 § 3 oder der für das Jahr 1999
-geschuldete Beitrag, wenn dieser höher ist als der Mindestbeitrag;
+Grundlage für die Festsetzung des Übergangsbeitrages ist der Mindestbeitrag nach dem erwähnten Artikel 26 § 3 oder der für das Jahr 1999 geschuldete Beitrag, wenn dieser höher ist als der Mindestbeitrag;
 
 b)
 
@@ -278,8 +275,7 @@ Art. 1
 Zwischenstaatliche Organisation
 
 § 1 Die Parteien dieses Übereinkommens bilden als Mitgliedstaaten die Zwischenstaatliche Organisation für den internationalen Eisenbahnverkehr (OTIF), im Folgenden «Organisation» genannt.
-§ 2 Die Organisation hat ihren Sitz in Bern. Die Generalversammlung kann
-beschliessen, ihn an einen anderen Ort in einem der Mitgliedstaaten zu verlegen.
+§ 2 Die Organisation hat ihren Sitz in Bern. Die Generalversammlung kann beschliessen, ihn an einen anderen Ort in einem der Mitgliedstaaten zu verlegen.
 § 3 Die Organisation besitzt Rechtspersönlichkeit. Sie kann insbesondere Verträge
 schliessen, bewegliches und unbewegliches Vermögen erwerben und veräussern
 sowie klagen und verklagt werden.
@@ -302,11 +298,9 @@ a)
 6
 
 einheitliche Rechtsordnungen für folgende Rechtsbereiche aufstellen:
-1. Vertrag über die Beförderung von Personen und Gütern im durchgehenden internationalen Eisenbahnverkehr, einschliesslich ergänzender
-Beförderungen mit anderen Beförderungsmitteln, die Gegenstand eines
+1. Vertrag über die Beförderung von Personen und Gütern im durchgehenden internationalen Eisenbahnverkehr, einschliesslich ergänzender Beförderungen mit anderen Beförderungsmitteln, die Gegenstand eines
 einzigen Vertrages sind;
-2. Vertrag über die Verwendung von Wagen als Beförderungsmittel im
-internationalen Eisenbahnverkehr;
+2. Vertrag über die Verwendung von Wagen als Beförderungsmittel im internationalen Eisenbahnverkehr;
 
 Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
 
@@ -336,8 +330,7 @@ ein einheitliches Verfahren für die technische Zulassung von Eisenbahnmaterial,
 
 e)
 
-die Anwendung und Durchführung aller im Rahmen der Organisation
-geschaffenen Rechtsvorschriften und ausgesprochenen Empfehlungen überwachen;
+die Anwendung und Durchführung aller im Rahmen der Organisation geschaffenen Rechtsvorschriften und ausgesprochenen Empfehlungen überwachen;
 
 f)
 
@@ -352,9 +345,7 @@ ausarbeiten;
 
 b)
 
-einen Rahmen bilden, in dem die Mitgliedstaaten weitere internationale
-Übereinkommen mit dem Ziel ausarbeiten können, den internationalen
-Eisenbahnverkehr zu fördern, zu verbessern oder zu erleichtern.
+einen Rahmen bilden, in dem die Mitgliedstaaten weitere internationale Übereinkommen mit dem Ziel ausarbeiten können, den internationalen Eisenbahnverkehr zu fördern, zu verbessern oder zu erleichtern.
 
 Art. 3
 
@@ -442,8 +433,7 @@ Eisenbahnbeförderung von Gütern (CIM)», Anhang B zum Übereinkommen,
 
 c)
 
-die «Ordnung für die internationale Eisenbahnbeförderung gefährlicher
-Güter (RID)», Anhang C zum Übereinkommen,
+die «Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID)», Anhang C zum Übereinkommen,
 
 d)
 
@@ -460,14 +450,12 @@ Infrastruktur im internationalen Eisenbahnverkehr (CUI)», Anhang E zum
 f)
 
 die «Einheitlichen Rechtsvorschriften für die Verbindlicherklärung technischer Normen und für die Annahme einheitlicher technischer Vorschriften
-für Eisenbahnmaterial, das zur Verwendung im internationalen Verkehr
-bestimmt ist (APTU)», Anhang F zum Übereinkommen,
+für Eisenbahnmaterial, das zur Verwendung im internationalen Verkehr bestimmt ist (APTU)», Anhang F zum Übereinkommen,
 
 g)
 
-die «Einheitlichen Rechtsvorschriften für die technische Zulassung von
-Eisenbahnmaterial, das im internationalen Verkehr verwendet wird
-(ATMF)», Anhang G zum Übereinkommen,
+die «Einheitlichen Rechtsvorschriften für die technische Zulassung von Eisenbahnmaterial, das im internationalen Verkehr verwendet wird (ATMF)»,
+Anhang G zum Übereinkommen,
 
 h)
 
@@ -742,8 +730,7 @@ Staaten, die nicht Mitglied der Organisation sind,
 
 b)
 
-internationale Organisationen und Verbände, die für Fragen, die die Tätigkeit der Organisation betreffen, zuständig sind oder die sich mit auf der
-Tagesordnung stehenden Fragen befassen,
+internationale Organisationen und Verbände, die für Fragen, die die Tätigkeit der Organisation betreffen, zuständig sind oder die sich mit auf der Tagesordnung stehenden Fragen befassen,
 
 an den Tagungen der Generalversammlung mit beratender Stimme teilnehmen.
 
@@ -801,10 +788,7 @@ und den Rechnungsabschluss der Organisation;
 
 g)
 
-setzt auf der Grundlage des genehmigten Rechnungsabschlusses den endgültigen Beitrag, den die Mitgliedstaaten gemäss Artikel 26 für die beiden
-abgelaufenen Kalenderjahre zu tragen haben, sowie die Höhe der für das
-laufende und folgende Kalenderjahr nach Massgabe des Artikels 26 § 5 zu
-leistenden Vorauszahlung fest;
+setzt auf der Grundlage des genehmigten Rechnungsabschlusses den endgültigen Beitrag, den die Mitgliedstaaten gemäss Artikel 26 für die beiden abgelaufenen Kalenderjahre zu tragen haben, sowie die Höhe der für das laufende und folgende Kalenderjahr nach Massgabe des Artikels 26 § 5 zu leistenden Vorauszahlung fest;
 
 h)
 
@@ -825,8 +809,7 @@ stimmt der Übernahme von Verwaltungsaufgaben durch die Organisation zu
 
 l)
 
-teilt den Mitgliedstaaten den Geschäftsbericht, den Rechnungsabschluss
-sowie seine Beschlüsse und Empfehlungen mit;
+teilt den Mitgliedstaaten den Geschäftsbericht, den Rechnungsabschluss sowie seine Beschlüsse und Empfehlungen mit;
 
 Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
 
@@ -929,8 +912,7 @@ Mitgliedstaaten, die jedoch nicht Mitglied des jeweiligen Ausschusses sind,
 
 c)
 
-internationale Organisationen und Verbände, die für Fragen, die die Tätigkeit der Organisation betreffen, zuständig sind oder die sich mit auf der
-Tagesordnung stehenden Fragen befassen,
+internationale Organisationen und Verbände, die für Fragen, die die Tätigkeit der Organisation betreffen, zuständig sind oder die sich mit auf der Tagesordnung stehenden Fragen befassen,
 
 an den Tagungen der Ausschüsse mit beratender Stimme teilnehmen.
 § 6 Die Ausschüsse wählen für jede Tagung oder für einen bestimmten Zeitraum
@@ -998,9 +980,8 @@ Fachausschuss für technische Fragen
 § 1 Der Fachausschuss für technische Fragen
 a)
 
-entscheidet über die Verbindlicherklärung einer technischen Norm für
-Eisenbahnmaterial, das zur Verwendung im internationalen Verkehr
-bestimmt ist, gemäss Artikel 5 der Einheitlichen Rechtsvorschriften APTU;
+entscheidet über die Verbindlicherklärung einer technischen Norm für Eisenbahnmaterial, das zur Verwendung im internationalen Verkehr bestimmt
+ist, gemäss Artikel 5 der Einheitlichen Rechtsvorschriften APTU;
 
 b)
 
@@ -1011,9 +992,7 @@ Artikel 6 der Einheitlichen Rechtsvorschriften APTU;
 c)
 
 beobachtet die Anwendung technischer Normen und einheitlicher technischer Vorschriften für Eisenbahnmaterial, das zur Verwendung im internationalen Eisenbahnverkehr bestimmt ist, und prüft ihre Weiterentwicklung
-im Hinblick auf ihre Verbindlicherklärung oder Annahme gemäss den in
-Artikel 5 und 6 der Einheitlichen Rechtsvorschriften APTU vorgesehenen
-Verfahren;
+im Hinblick auf ihre Verbindlicherklärung oder Annahme gemäss den in Artikel 5 und 6 der Einheitlichen Rechtsvorschriften APTU vorgesehenen Verfahren;
 
 17
 
@@ -1056,8 +1035,7 @@ die Organisation nach aussen zu vertreten;
 
 c)
 
-die von der Generalversammlung und von den Ausschüssen gefassten
-Beschlüsse den Mitgliedstaaten mitzuteilen (Art. 34 § 1, Art. 35 § 1);
+die von der Generalversammlung und von den Ausschüssen gefassten Beschlüsse den Mitgliedstaaten mitzuteilen (Art. 34 § 1, Art. 35 § 1);
 
 d)
 
@@ -1099,8 +1077,7 @@ Anwendung des Übereinkommens zu schlichten;
 
 k)
 
-auf Ersuchen aller beteiligten Parteien bei Streitigkeiten über Auslegung
-oder Anwendung des Übereinkommens Gutachten abzugeben;
+auf Ersuchen aller beteiligten Parteien bei Streitigkeiten über Auslegung oder Anwendung des Übereinkommens Gutachten abzugeben;
 
 l)
 
@@ -1108,8 +1085,7 @@ die ihm in Titel V zugewiesenen Aufgaben wahrzunehmen;
 
 m) die Mitteilungen der Mitgliedstaaten, der internationalen Organisationen und
 Verbände, die in Artikel 16 § 5 genannt sind, sowie der am internationalen
-Eisenbahnverkehr beteiligten Unternehmen (Beförderer, Infrastrukturbetreiber usw.) entgegenzunehmen und sie gegebenenfalls den anderen Mitgliedstaaten, den internationalen Organisationen und Verbänden sowie den
-Unternehmen zur Kenntnis zu bringen;
+Eisenbahnverkehr beteiligten Unternehmen (Beförderer, Infrastrukturbetreiber usw.) entgegenzunehmen und sie gegebenenfalls den anderen Mitgliedstaaten, den internationalen Organisationen und Verbänden sowie den Unternehmen zur Kenntnis zu bringen;
 n)
 
 das Personal der Organisation zu führen;
@@ -1137,8 +1113,7 @@ Zeitschrift
 § 1 Die Organisation gibt eine Zeitschrift heraus, die die amtlichen sowie die für die
 Anwendung des Übereinkommens notwendigen und zweckdienlichen Mitteilungen
 enthält.
-§ 2 Mitteilungen, die der Generalsekretär auf Grund des Übereinkommens zu
-machen hat, können gegebenenfalls durch Veröffentlichung in der Zeitschrift erfolgen.
+§ 2 Mitteilungen, die der Generalsekretär auf Grund des Übereinkommens zu machen hat, können gegebenenfalls durch Veröffentlichung in der Zeitschrift erfolgen.
 Art. 24
 
 Listen der Linien
@@ -1173,10 +1148,9 @@ b)
 Liste der Eisenbahnstrecken CIM.
 
 § 3 Die Mitgliedstaaten richten ihre Mitteilungen betreffend die Eintragung oder die
-Streichung von Linien und Eisenbahnstrecken gemäss den §§ 1 und 2 an den
-Generalsekretär. Sofern die in § 1 bezeichneten Linien zur See oder auf Binnengewässern Mitgliedstaaten verbinden, werden sie nur im Einverständnis dieser
-Staaten eingetragen; für die Streichung einer solchen Linie genügt die Mitteilung
-eines dieser Staaten.
+Streichung von Linien und Eisenbahnstrecken gemäss den §§ 1 und 2 an den Generalsekretär. Sofern die in § 1 bezeichneten Linien zur See oder auf Binnengewässern
+Mitgliedstaaten verbinden, werden sie nur im Einverständnis dieser Staaten eingetragen; für die Streichung einer solchen Linie genügt die Mitteilung eines dieser
+Staaten.
 § 4 Der Generalsekretär teilt allen Mitgliedstaaten die Eintragung oder die Streichung einer Linie oder einer Eisenbahnstrecke mit.
 § 5 Beförderungen auf Linien zur See oder auf Binnengewässern gemäss § 1 und
 Beförderungen auf Eisenbahnstrecken gemäss § 2 sind dem Übereinkommen nach
@@ -1199,8 +1173,7 @@ Art. 26
 
 Finanzierung der Ausgaben
 
-§ 1 Vorbehaltlich der §§ 2 bis 4 werden die nicht durch sonstige Einnahmen
-gedeckten Ausgaben der Organisation von den Mitgliedstaaten zu zwei Fünfteln auf
+§ 1 Vorbehaltlich der §§ 2 bis 4 werden die nicht durch sonstige Einnahmen gedeckten Ausgaben der Organisation von den Mitgliedstaaten zu zwei Fünfteln auf
 der Grundlage des Beitragsschlüssels der Vereinten Nationen und zu drei Fünfteln
 auf der Grundlage der gesamten Länge der Eisenbahninfrastruktur sowie der gemäss
 Artikel 24 § 1 eingetragenen Linien zur See und auf Binnengewässern getragen. Für
@@ -1223,9 +1196,8 @@ Eisenbahnstrecken berücksichtigt;
 b)
 
 der Teil des Beitrages nach dem Schlüssel der Vereinten Nationen wird nur
-anteilig im Verhältnis der Länge der gemäss Artikel 24 §§ 1 und 2 eingetragenen Linien oder Eisenbahnstrecken zur Gesamtlänge der Eisenbahninfrastruktur auf dem Gebiet dieses Mitgliedstaates, zuzüglich der Länge der
-gemäss Artikel 24 § 1 eingetragenen Linien, berechnet; in keinem Falle darf
-er weniger als 0,01 Prozent betragen.
+anteilig im Verhältnis der Länge der gemäss Artikel 24 §§ 1 und 2 eingetragenen Linien oder Eisenbahnstrecken zur Gesamtlänge der Eisenbahninfrastruktur auf dem Gebiet dieses Mitgliedstaates, zuzüglich der Länge der gemäss Artikel 24 § 1 eingetragenen Linien, berechnet; in keinem Falle darf er
+weniger als 0,01 Prozent betragen.
 
 § 3 Jeder Mitgliedstaat trägt mindestens 0,25 Prozent und höchstens 15 Prozent der
 Beiträge.
@@ -1265,8 +1237,7 @@ Aussetzung des Stimmrechtes gemäss Artikel 40 § 4 Buchstabe b) bleiben die fä
 Eisenbahnen
 
 § 10 Ein Mitgliedstaat, der das Übereinkommen gekündigt hat, kann durch Beitritt
-wieder Mitgliedstaat werden, vorausgesetzt, dass er die von ihm geschuldeten
-Beträge gezahlt hat.
+wieder Mitgliedstaat werden, vorausgesetzt, dass er die von ihm geschuldeten Beträge gezahlt hat.
 § 11 Die Organisation erhebt eine Vergütung zur Deckung der besonderen Kosten,
 die sich aus den in Artikel 21 § 3 Buchstaben j) bis l) vorgesehenen Tätigkeiten
 ergeben. In den Fällen des Artikels 21 § 3 Buchstaben j) und k) wird dieser Betrag
@@ -1297,8 +1268,7 @@ sind, entweder anhand direkter Belege der Verwahrer geprüft oder tatsächlich g
 
 d)
 
-die internen Kontrollen, einschliesslich der internen Rechnungsprüfung,
-angemessen sind;
+die internen Kontrollen, einschliesslich der internen Rechnungsprüfung, angemessen sind;
 
 e)
 
@@ -1360,14 +1330,11 @@ abweicht, sind hervorzuheben;
 
 c)
 
-die anderen Fragen, auf die der Verwaltungsausschuss aufmerksam zu
-machen ist, zum Beispiel:
+die anderen Fragen, auf die der Verwaltungsausschuss aufmerksam zu machen ist, zum Beispiel:
 1. die Fälle von Betrug oder vermutetem Betrug,
-2. die Verschwendung oder unzulässige Verwendung von Fonds oder
-anderen Guthaben der Organisation (selbst wenn die Konten, die solche
+2. die Verschwendung oder unzulässige Verwendung von Fonds oder anderen Guthaben der Organisation (selbst wenn die Konten, die solche
 Operationen betreffen, ordnungsgemäss geführt wurden),
-3. die Ausgaben, bei denen die Gefahr besteht, dass sie nachträglich
-beträchtliche Kosten für die Organisation verursachen könnten,
+3. die Ausgaben, bei denen die Gefahr besteht, dass sie nachträglich beträchtliche Kosten für die Organisation verursachen könnten,
 4. jeden allgemeinen oder besonderen Mangel des Systems zur Kontrolle
 der Einnahmen und Ausgaben oder der Lieferungen und des Materials,
 
@@ -1468,8 +1435,7 @@ Schiedsrichter; diese bezeichnen im gegenseitigen Einverständnis den dritten od
 den fünften Schiedsrichter, der den Vorsitz des Schiedsgerichtes führt. Sind die Parteien über die Bezeichnung des Einzelschiedsrichters oder die gewählten Schiedsrichter über die Bezeichnung des dritten oder des fünften Schiedsrichters nicht einig,
 so wird dieser durch den Generalsekretär bezeichnet.
 § 3 Sofern die Parteien nicht dieselbe Staatsangehörigkeit haben, muss der Einzelschiedsrichter, der dritte oder der fünfte Schiedsrichter eine andere Staatsangehörigkeit haben als die Parteien.
-§ 4 Die Beteiligung einer Drittpartei am Streitfall hat keinen Einfluss auf die
-Zusammensetzung des Schiedsgerichtes.
+§ 4 Die Beteiligung einer Drittpartei am Streitfall hat keinen Einfluss auf die Zusammensetzung des Schiedsgerichtes.
 
 25
 
@@ -1528,7 +1494,7 @@ Mitgliedstaaten unverzüglich zur Kenntnis.
 mit der in Artikel 14 § 6 vorgesehenen Mehrheit feststellen, dass ein solcher Antrag
 in unmittelbarem Zusammenhang mit einer oder mit mehreren Bestimmungen der
 Anhänge zum Übereinkommen steht. In diesem Fall sowie in den Fällen der §§ 4 bis
-6, jeweils zweiter Satz , ist die Generalversammlung auch für die Entscheidung über
+6, jeweils zweiter Satz, ist die Generalversammlung auch für die Entscheidung über
 26
 
 Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
@@ -1762,8 +1728,7 @@ unverzüglich die übrigen Mitgliedstaaten.
 § 4 Das Ruhen der Mitgliedschaft hat zur Folge, dass
 a)
 
-der Mitgliedstaat von der Verpflichtung, Beiträge zu den Ausgaben der
-Organisation zu entrichten, befreit ist;
+der Mitgliedstaat von der Verpflichtung, Beiträge zu den Ausgaben der Organisation zu entrichten, befreit ist;
 
 b)
 
@@ -1865,10 +1830,9 @@ Gehältern, Löhnen und sonstigen Bezügen, welche die Organisation einem
 Mitglied des Personals schuldet.
 
 § 2 Die Guthaben und die sonstigen Vermögenswerte der Organisation geniessen
-ohne Rücksicht darauf, wo sie sich befinden, Immunität von jeder Form der
-Beschlagnahme, Einziehung, Zwangsverwaltung und anderer Form von Pfändung
-oder Zwang, sofern diese nicht zur Verhinderung oder Untersuchung von Unfällen,
-an denen der Organisation gehörende oder für sie betriebene Kraftfahrzeuge beteiligt
+ohne Rücksicht darauf, wo sie sich befinden, Immunität von jeder Form der Beschlagnahme, Einziehung, Zwangsverwaltung und anderer Form von Pfändung oder
+Zwang, sofern diese nicht zur Verhinderung oder Untersuchung von Unfällen, an
+denen der Organisation gehörende oder für sie betriebene Kraftfahrzeuge beteiligt
 sind, vorübergehend notwendig sind.
 Art. 2
 
@@ -1886,9 +1850,7 @@ Besteuerung. Werden von der Organisation Käufe von erheblichem Wert getätigt
 oder Dienstleistungen von erheblichem Wert in Anspruch genommen, die für die
 Ausübung ihrer amtlichen Tätigkeit unbedingt erforderlich sind, und sind bei diesen
 Käufen oder Dienstleistungen Steuern oder sonstige Abgaben im Preis enthalten, so
-werden, soweit möglich, von den Mitgliedstaaten geeignete Massnahmen zur
-Befreiung von diesen Steuern und sonstigen Abgaben oder zu ihrer Erstattung
-getroffen.
+werden, soweit möglich, von den Mitgliedstaaten geeignete Massnahmen zur Befreiung von diesen Steuern und sonstigen Abgaben oder zu ihrer Erstattung getroffen.
 
 33
 
@@ -1952,8 +1914,7 @@ sacht wurde, oder im Fall eines Verstosses gegen die für das betreffende
 Fahrzeug geltenden Verkehrsvorschriften;
 b)
 
-Immunität von Festnahme und Untersuchungshaft, ausser wenn sie auf
-frischer Tat ertappt werden;
+Immunität von Festnahme und Untersuchungshaft, ausser wenn sie auf frischer Tat ertappt werden;
 
 c)
 
@@ -2001,9 +1962,8 @@ dieselbe Befreiung von den Einwanderungsbeschränkungen und der Ausländermeldep
 d)
 
 Befreiung von der staatlichen Einkommenssteuer, unter der Voraussetzung,
-dass die von der Organisation gezahlten Gehälter, Löhne und sonstigen
-Bezüge einer Besteuerung zu Gunsten der Organisation unterliegen; die
-Mitgliedstaaten haben jedoch das Recht, diese Gehälter, Löhne und sonstigen Bezüge bei der Festsetzung des auf Einkommen aus anderen Quellen
+dass die von der Organisation gezahlten Gehälter, Löhne und sonstigen Bezüge einer Besteuerung zu Gunsten der Organisation unterliegen; die Mitgliedstaaten haben jedoch das Recht, diese Gehälter, Löhne und sonstigen
+Bezüge bei der Festsetzung des auf Einkommen aus anderen Quellen
 zu erhebenden Steuerbetrages zu berücksichtigen; die Mitgliedstaaten sind
 nicht verpflichtet, diese Steuerbefreiung für Entschädigungen und Ruhegehälter sowie Hinterbliebenenrenten zu gewähren, welche die Organisation
 den ehemaligen Mitgliedern ihres Personals oder den nach ihnen Anspruchsberechtigten zahlt;
@@ -2177,8 +2137,7 @@ zweier Mitgliedstaaten verbindet und sie im Beförderungsvertrag als Beförderun
 § 7 Der Staat, der einen Vorbehalt gemäss § 6 eingelegt hat, kann ihn jederzeit
 durch Mitteilung an den Depositar zurücknehmen. Die Rücknahme wird einen
 Monat nach dem Tag wirksam, an dem der Depositar die Mitgliedstaaten darüber
-unterrichtet hat. Der Vorbehalt wird wirkungslos, wenn das in § 6 erster Satz
-genannte Übereinkommen für diesen Staat ausser Kraft tritt.
+unterrichtet hat. Der Vorbehalt wird wirkungslos, wenn das in § 6 erster Satz genannte Übereinkommen für diesen Staat ausser Kraft tritt.
 Art. 2
 
 Erklärung zur Haftung bei Tötung und Verletzung von Reisenden
@@ -2199,10 +2158,8 @@ Begriffsbestimmungen
 Für Zwecke dieser Einheitlichen Rechtsvorschriften bezeichnet der Ausdruck
 a)
 
-«Beförderer» den vertraglichen Beförderer, mit dem der Reisende den
-Beförderungsvertrag gemäss diesen Einheitlichen Rechtsvorschriften
-geschlossen hat, oder einen aufeinander folgenden Beförderer, der auf der
-Grundlage dieses Vertrages haftet;
+«Beförderer» den vertraglichen Beförderer, mit dem der Reisende den Beförderungsvertrag gemäss diesen Einheitlichen Rechtsvorschriften geschlossen hat, oder einen aufeinander folgenden Beförderer, der auf der Grundlage
+dieses Vertrages haftet;
 
 b)
 
@@ -2213,8 +2170,7 @@ teilweise übertragen hat;
 
 c)
 
-«Allgemeine Beförderungsbedingungen» die in Form von Allgemeinen
-Geschäftsbedingungen oder Tarifen in jedem Mitgliedstaat zu Recht bestehenden Bedingungen des Beförderers, die mit Abschluss des Beförderungsvertrages dessen Bestandteil geworden sind;
+«Allgemeine Beförderungsbedingungen» die in Form von Allgemeinen Geschäftsbedingungen oder Tarifen in jedem Mitgliedstaat zu Recht bestehenden Bedingungen des Beförderers, die mit Abschluss des Beförderungsvertrages dessen Bestandteil geworden sind;
 
 d)
 
@@ -2288,8 +2244,7 @@ der Beförderer oder die Beförderer;
 b)
 
 die Angabe, dass die Beförderung auch bei einer gegenteiligen Abmachung
-diesen Einheitlichen Rechtsvorschriften unterliegt; dies kann durch die
-Abkürzung CIV geschehen;
+diesen Einheitlichen Rechtsvorschriften unterliegt; dies kann durch die Abkürzung CIV geschehen;
 
 c)
 
@@ -2341,8 +2296,7 @@ Eisenbahnen
 die
 a)
 
-eine Gefahr für die Sicherheit und Ordnung des Betriebes oder für die
-Sicherheit der Mitreisenden darstellen,
+eine Gefahr für die Sicherheit und Ordnung des Betriebes oder für die Sicherheit der Mitreisenden darstellen,
 
 b)
 
@@ -2398,8 +2352,7 @@ Nachprüfung
 
 § 1 Der Beförderer ist berechtigt, bei begründeter Vermutung einer Nichtbeachtung
 der Beförderungsbedingungen nachzuprüfen, ob die beförderten Gegenstände
-(Handgepäck, Reisegepäck, Fahrzeuge einschliesslich Ladung) und Tiere den
-Beförderungsbedingungen entsprechen, wenn es die Gesetze und Vorschriften des
+(Handgepäck, Reisegepäck, Fahrzeuge einschliesslich Ladung) und Tiere den Beförderungsbedingungen entsprechen, wenn es die Gesetze und Vorschriften des
 Staates, in dem die Nachprüfung stattfinden soll, nicht verbieten. Der Reisende ist
 einzuladen, der Nachprüfung beizuwohnen. Erscheint er nicht oder ist er nicht zu
 erreichen, so hat der Beförderer zwei unabhängige Zeugen beizuziehen.
@@ -2455,14 +2408,12 @@ der Beförderer oder die Beförderer;
 b)
 
 die Angabe, dass die Beförderung auch bei einer gegenteiligen Abmachung
-diesen Einheitlichen Rechtsvorschriften unterliegt; dies kann durch die
-Abkürzung CIV geschehen;
+diesen Einheitlichen Rechtsvorschriften unterliegt; dies kann durch die Abkürzung CIV geschehen;
 
 c)
 
 jede andere Angabe, die notwendig ist, die vertraglichen Pflichten bei der
-Beförderung des Reisegepäcks zu beweisen, und die es dem Reisenden
-erlaubt, die Rechte aus dem Beförderungsvertrag geltend zu machen.
+Beförderung des Reisegepäcks zu beweisen, und die es dem Reisenden erlaubt, die Rechte aus dem Beförderungsvertrag geltend zu machen.
 
 § 3 Der Reisende hat sich bei der Entgegennahme des Gepäckscheins zu vergewissern, ob dieser seinen Angaben gemäss ausgestellt ist.
 Art. 18
@@ -2527,9 +2478,7 @@ berechtigt ist, das Reisegepäck in Empfang zu nehmen.
 den am Bestimmungsort geltenden Vorschriften erfolgte
 a)
 
-Übergabe des Reisegepäcks an die Zoll- oder Steuerverwaltung in deren
-Abfertigungs- oder Lagerräumen, wenn diese nicht unter der Obhut des
-Beförderers stehen,
+Übergabe des Reisegepäcks an die Zoll- oder Steuerverwaltung in deren Abfertigungs- oder Lagerräumen, wenn diese nicht unter der Obhut des Beförderers stehen,
 
 b)
 
@@ -2578,8 +2527,7 @@ der Beförderer oder die Beförderer;
 b)
 
 die Angabe, dass die Beförderung auch bei einer gegenteiligen Abmachung
-diesen Einheitlichen Rechtsvorschriften unterliegt; dies kann durch die
-Abkürzung CIV geschehen;
+diesen Einheitlichen Rechtsvorschriften unterliegt; dies kann durch die Abkürzung CIV geschehen;
 
 c)
 
@@ -2615,10 +2563,7 @@ Aufenthaltes in den Eisenbahnwagen oder beim Ein- oder Aussteigen getötet, verl
 § 2 Der Beförderer ist von dieser Haftung befreit,
 a)
 
-wenn der Unfall durch ausserhalb des Eisenbahnbetriebes liegende
-Umstände verursacht worden ist und der Beförderer diese Umstände trotz
-Anwendung der nach Lage des Falles gebotenen Sorgfalt nicht vermeiden
-und deren Folgen nicht abwenden konnte;
+wenn der Unfall durch ausserhalb des Eisenbahnbetriebes liegende Umstände verursacht worden ist und der Beförderer diese Umstände trotz Anwendung der nach Lage des Falles gebotenen Sorgfalt nicht vermeiden und deren Folgen nicht abwenden konnte;
 
 b)
 
@@ -2627,10 +2572,9 @@ soweit der Unfall auf ein Verschulden des Reisenden zurückzuführen ist;
 c)
 
 wenn der Unfall auf das Verhalten eines Dritten zurückzuführen ist und der
-Beförderer dieses Verhalten trotz Anwendung der nach Lage des Falles
-gebotenen Sorgfalt nicht vermeiden und dessen Folgen nicht abwenden
-konnte; ein anderes Unternehmen, das dieselbe Eisenbahninfrastruktur
-benutzt, gilt nicht als Dritter; Rückgriffsrechte bleiben unberührt.
+Beförderer dieses Verhalten trotz Anwendung der nach Lage des Falles gebotenen Sorgfalt nicht vermeiden und dessen Folgen nicht abwenden konnte;
+ein anderes Unternehmen, das dieselbe Eisenbahninfrastruktur benutzt, gilt
+nicht als Dritter; Rückgriffsrechte bleiben unberührt.
 
 § 3 Ist der Unfall auf das Verhalten eines Dritten zurückzuführen und ist der Beförderer gleichwohl von seiner Haftung nicht gemäss § 2 Buchstaben c) ganz befreit, so
 haftet er unter den Beschränkungen dieser Einheitlichen Rechtsvorschriften voll,
@@ -2702,9 +2646,7 @@ Art. 31
 Andere Beförderungsmittel
 
 § 1 Die Bestimmungen über die Haftung bei Tötung und Verletzung von Reisenden
-sind, vorbehaltlich des § 2, nicht auf Schäden anzuwenden, die während einer
-Beförderung entstehen, die gemäss Beförderungsvertrag nicht auf der Schiene
-erfolgt.
+sind, vorbehaltlich des § 2, nicht auf Schäden anzuwenden, die während einer Beförderung entstehen, die gemäss Beförderungsvertrag nicht auf der Schiene erfolgt.
 § 2 Werden jedoch Eisenbahnwagen auf einem Fährschiff befördert, so sind die
 Bestimmungen über die Haftung bei Tötung und Verletzung von Reisenden auf die
 durch Artikel 26 § 1 und Artikel 33 § 1 erfassten Schäden anzuwenden, die der
@@ -2801,8 +2743,8 @@ entsteht.
 § 2 Der Beförderer ist von dieser Haftung befreit, soweit der Verlust, die Beschädigung oder die verspätete Auslieferung durch ein Verschulden des Reisenden, eine
 nicht vom Beförderer verschuldete Anweisung des Reisenden, besondere Mängel
 des Reisegepäcks oder durch Umstände verursacht worden ist, welche der Beförderer nicht vermeiden und deren Folgen er nicht abwenden konnte.
-§ 3 Der Beförderer ist von dieser Haftung befreit, soweit der Verlust oder die
-Beschädigung aus der mit einer oder mehreren der folgenden Tatsachen verbundenen besonderen Gefahr entstanden ist:
+§ 3 Der Beförderer ist von dieser Haftung befreit, soweit der Verlust oder die Beschädigung aus der mit einer oder mehreren der folgenden Tatsachen verbundenen
+besonderen Gefahr entstanden ist:
 a)
 
 Fehlen oder Mängel der Verpackung;
@@ -2838,9 +2780,8 @@ Aufeinander folgende Beförderer
 
 Wird eine Beförderung, die Gegenstand eines einzigen Beförderungsvertrages ist,
 von mehreren aufeinander folgenden Beförderern durchgeführt, so tritt jeder Beförderer dadurch, dass er das Reisegepäck mit dem Gepäckschein oder das Fahrzeug
-mit dem Beförderungsschein übernimmt, hinsichtlich der Beförderung von Reisegepäck oder von Fahrzeugen in den Beförderungsvertrag nach Massgabe des
-Gepäckscheins oder des Beförderungsscheins ein und übernimmt die sich daraus
-ergebenden Verpflichtungen. In diesem Falle haftet jeder Beförderer für die Ausführung der Beförderung auf der ganzen Strecke bis zur Auslieferung.
+mit dem Beförderungsschein übernimmt, hinsichtlich der Beförderung von Reisegepäck oder von Fahrzeugen in den Beförderungsvertrag nach Massgabe des Gepäckscheins oder des Beförderungsscheins ein und übernimmt die sich daraus ergebenden Verpflichtungen. In diesem Falle haftet jeder Beförderer für die Ausführung
+der Beförderung auf der ganzen Strecke bis zur Auslieferung.
 Art. 39
 
 Ausführender Beförderer
@@ -2937,9 +2878,7 @@ Art. 43
 
 Entschädigung bei verspäteter Auslieferung
 
-§ 1 Bei verspäteter Auslieferung des Reisegepäcks hat der Beförderer für je
-angefangene 24 Stunden seit dem Verlangen auf Auslieferung, höchstens aber für
-14 Tage, zu zahlen:
+§ 1 Bei verspäteter Auslieferung des Reisegepäcks hat der Beförderer für je angefangene 24 Stunden seit dem Verlangen auf Auslieferung, höchstens aber für 14 Tage, zu zahlen:
 a)
 
 wenn der Berechtigte nachweist, dass daraus ein Schaden, einschliesslich
@@ -2974,10 +2913,10 @@ Entschädigung bei Verspätung
 § 1 Wird ein Fahrzeug aus einem vom Beförderer zu vertretenden Umstand verspätet verladen oder wird es verspätet ausgeliefert, so hat der Beförderer, wenn der
 Berechtigte nachweist, dass daraus ein Schaden entstanden ist, eine Entschädigung
 zu zahlen, deren Betrag den Beförderungspreis nicht übersteigt.
-§ 2 Ergibt sich bei der Verladung aus einem vom Beförderer zu vertretenden
-Umstand eine Verspätung und verzichtet der Berechtigte deshalb auf die Durchführung des Beförderungsvertrages, so wird ihm der Beförderungspreis erstattet. Weist
-er nach, dass aus dieser Verspätung ein Schaden entstanden ist, so kann er ausserdem eine Entschädigung verlangen, deren Betrag den Beförderungspreis nicht
-übersteigt.
+§ 2 Ergibt sich bei der Verladung aus einem vom Beförderer zu vertretenden Umstand eine Verspätung und verzichtet der Berechtigte deshalb auf die Durchführung
+des Beförderungsvertrages, so wird ihm der Beförderungspreis erstattet. Weist er
+nach, dass aus dieser Verspätung ein Schaden entstanden ist, so kann er ausserdem
+eine Entschädigung verlangen, deren Betrag den Beförderungspreis nicht übersteigt.
 
 53
 
@@ -3008,8 +2947,7 @@ Art. 47
 
 Anwendbares Recht
 
-Vorbehaltlich der Bestimmungen dieses Abschnitts gelten für Fahrzeuge die
-Bestimmungen des Abschnitts 2 über die Haftung für Reisegepäck.
+Vorbehaltlich der Bestimmungen dieses Abschnitts gelten für Fahrzeuge die Bestimmungen des Abschnitts 2 über die Haftung für Reisegepäck.
 
 Kapitel IV
 Gemeinsame Bestimmungen
@@ -3043,9 +2981,8 @@ von dem Tag an, an dem die für die Bemessung der Höhe der Entschädigung massg
 Reklamation oder der Klageerhebung.
 § 4 Bei Reisegepäck können die Zinsen nur beansprucht werden, wenn die Entschädigung 16 Rechnungseinheiten je Gepäckschein übersteigt.
 § 5 Legt der Berechtigte dem Beförderer bei Reisegepäck die zur abschliessenden
-Behandlung der Reklamation erforderlichen Belege nicht innerhalb einer ihm
-gestellten angemessenen Frist vor, so ist der Lauf der Zinsen vom Ablauf dieser
-Frist an bis zur Übergabe dieser Belege gehemmt.
+Behandlung der Reklamation erforderlichen Belege nicht innerhalb einer ihm gestellten angemessenen Frist vor, so ist der Lauf der Zinsen vom Ablauf dieser Frist
+an bis zur Übergabe dieser Belege gehemmt.
 Art. 50
 
 Haftung bei nuklearem Ereignis
@@ -3135,10 +3072,8 @@ Art. 55
 
 Reklamationen
 
-§ 1 Reklamationen betreffend die Haftung des Beförderers bei Tötung und Verletzung von Reisenden sind schriftlich an den Beförderer zu richten, gegen den
-Ansprüche gerichtlich geltend gemacht werden können. Im Falle einer Beförderung,
-die Gegenstand eines einzigen Vertrages war und von aufeinander folgenden Beförderern ausgeführt wurde, können Reklamationen auch an den ersten oder letzten
-Beförderer sowie an den Beförderer gerichtet werden, der im Staat des Wohnsitzes
+§ 1 Reklamationen betreffend die Haftung des Beförderers bei Tötung und Verletzung von Reisenden sind schriftlich an den Beförderer zu richten, gegen den Ansprüche gerichtlich geltend gemacht werden können. Im Falle einer Beförderung, die
+Gegenstand eines einzigen Vertrages war und von aufeinander folgenden Beförderern ausgeführt wurde, können Reklamationen auch an den ersten oder letzten Beförderer sowie an den Beförderer gerichtet werden, der im Staat des Wohnsitzes
 oder des gewöhnlichen Aufenthaltes des Reisenden seine Hauptniederlassung oder
 die Zweigniederlassung oder Geschäftsstelle hat, durch die der Beförderungsvertrag
 geschlossen worden ist.
@@ -3171,8 +3106,7 @@ der Betrag erhoben worden ist.
 anderen als die in den §§ 2 und 4 genannten Beförderer geltend gemacht werden,
 wenn sich die Klage auf denselben Beförderungsvertrag gründet.
 § 6 Soweit diese Einheitlichen Rechtsvorschriften auf den ausführenden Beförderer
-Anwendung finden, können die Ansprüche auch gegen ihn gerichtlich geltend
-gemacht werden.
+Anwendung finden, können die Ansprüche auch gegen ihn gerichtlich geltend gemacht werden.
 
 57
 
@@ -3206,8 +3140,7 @@ Erlöschen der Ansprüche bei Tötung und Verletzung
 
 § 1 Alle Ansprüche des Berechtigten auf Grund der Haftung des Beförderers bei
 Tötung und Verletzung von Reisenden sind erloschen, wenn er den Unfall des
-Reisenden nicht spätestens zwölf Monate, nachdem er vom Schaden Kenntnis
-erlangt hat, einem der Beförderer anzeigt, bei denen die Reklamation gemäss Artikel 55 § 1 eingereicht werden kann. Zeigt der Berechtigte dem Beförderer den
+Reisenden nicht spätestens zwölf Monate, nachdem er vom Schaden Kenntnis erlangt hat, einem der Beförderer anzeigt, bei denen die Reklamation gemäss Artikel 55 § 1 eingereicht werden kann. Zeigt der Berechtigte dem Beförderer den
 Unfall mündlich an, so hat dieser ihm über die mündliche Anzeige eine Bestätigung
 auszustellen.
 § 2 Die Ansprüche erlöschen jedoch nicht, wenn
@@ -3262,8 +3195,7 @@ Schadens und spätestens drei Tage nach der Annahme des Reisegepäcks verlangt u
 c)
 
 bei verspäteter Auslieferung, wenn der Berechtigte binnen 21 Tagen seine
-Rechte gegen einen der in Artikel 56 § 3 genannten Beförderer geltend
-gemacht hat;
+Rechte gegen einen der in Artikel 56 § 3 genannten Beförderer geltend gemacht hat;
 
 d)
 
@@ -3290,9 +3222,7 @@ vom ersten Tag nach dem Unfall.
 § 2 Andere Ansprüche aus dem Beförderungsvertrag verjähren in einem Jahr. Die
 Verjährungsfrist beträgt jedoch zwei Jahre bei Ansprüchen wegen eines Schadens,
 der auf eine Handlung oder Unterlassung zurückzuführen ist, die entweder in der
-Absicht, einen solchen Schaden herbeizuführen, oder leichtfertig und in dem
-Bewusstsein begangen wurde, dass ein solcher Schaden mit Wahrscheinlichkeit
-eintreten werde.
+Absicht, einen solchen Schaden herbeizuführen, oder leichtfertig und in dem Bewusstsein begangen wurde, dass ein solcher Schaden mit Wahrscheinlichkeit eintreten werde.
 § 3 Die Verjährung gemäss § 2 beginnt bei Ansprüchen
 a)
 
@@ -3448,10 +3378,8 @@ genau bezeichnet sein und an eine Eisenbahninfrastruktur eines Mitgliedstaates
 anschliessen. Hat ein Staat einen solchen Vorbehalt eingelegt, so gelten diese Einheitlichen Rechtsvorschriften nur,
 a)
 
-wenn der im Beförderungsvertrag vorgesehene Ort der Übernahme des
-Gutes zur Beförderung oder der für die Ablieferung vorgesehene Ort sowie
-der vorgesehene Beförderungsweg zur bezeichneten Eisenbahninfrastruktur
-gehören, oder
+wenn der im Beförderungsvertrag vorgesehene Ort der Übernahme des Gutes zur Beförderung oder der für die Ablieferung vorgesehene Ort sowie der
+vorgesehene Beförderungsweg zur bezeichneten Eisenbahninfrastruktur gehören, oder
 
 b)
 
@@ -3477,22 +3405,18 @@ Begriffsbestimmungen
 Für Zwecke dieser Einheitlichen Rechtsvorschriften bezeichnet der Ausdruck
 a)
 
-«Beförderer» den vertraglichen Beförderer, mit dem der Absender den
-Beförderungsvertrag gemäss diesen Einheitlichen Rechtsvorschriften
-geschlossen hat, oder einen aufeinander folgenden Beförderer, der auf der
-Grundlage dieses Vertrages haftet;
+«Beförderer» den vertraglichen Beförderer, mit dem der Absender den Beförderungsvertrag gemäss diesen Einheitlichen Rechtsvorschriften geschlossen hat, oder einen aufeinander folgenden Beförderer, der auf der Grundlage
+dieses Vertrages haftet;
 
 b)
 
-«ausführender Beförderer» einen Beförderer, der mit dem Absender den
-Beförderungsvertrag nicht geschlossen hat, dem aber der Beförderer gemäss
+«ausführender Beförderer» einen Beförderer, der mit dem Absender den Beförderungsvertrag nicht geschlossen hat, dem aber der Beförderer gemäss
 Buchstabe a) die Durchführung der Beförderung auf der Schiene ganz oder
 teilweise übertragen hat;
 
 c)
 
-«Allgemeine Beförderungsbedingungen» die in Form von Allgemeinen
-Geschäftsbedingungen oder Tarifen in jedem Mitgliedstaat zu Recht bestehenden Bedingungen des Beförderers, die mit Abschluss des Beförderungsvertrages dessen Bestandteil geworden sind;
+«Allgemeine Beförderungsbedingungen» die in Form von Allgemeinen Geschäftsbedingungen oder Tarifen in jedem Mitgliedstaat zu Recht bestehenden Bedingungen des Beförderers, die mit Abschluss des Beförderungsvertrages dessen Bestandteil geworden sind;
 
 d)
 
@@ -3543,9 +3467,8 @@ Unterschrift kann durch einen Stempelaufdruck, einen maschinellen Buchungsvermer
 § 4 Der Beförderer hat die Übernahme des Gutes auf dem Frachtbriefdoppel in
 geeigneter Weise zu bescheinigen und das Doppel dem Absender zu übergeben.
 § 5 Der Frachtbrief hat nicht die Bedeutung eines Konnossementes.
-§ 6 Für jede Sendung ist ein Frachtbrief zu verwenden. Soweit zwischen dem
-Absender und dem Beförderer nichts anderes vereinbart ist, darf ein Frachtbrief nur
-die Ladung eines einzigen Wagens zum Gegenstand haben.
+§ 6 Für jede Sendung ist ein Frachtbrief zu verwenden. Soweit zwischen dem Absender und dem Beförderer nichts anderes vereinbart ist, darf ein Frachtbrief nur die
+Ladung eines einzigen Wagens zum Gegenstand haben.
 64
 
 Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
@@ -3553,9 +3476,8 @@ die Ladung eines einzigen Wagens zum Gegenstand haben.
 0.742.403.12
 
 § 7 Im Falle einer Beförderung, die das Zollgebiet der Europäischen Gemeinschaft
-oder das Gebiet, in dem das gemeinsame Versandverfahren angewendet wird,
-berührt, muss jede Sendung von einem Frachtbrief, der den Erfordernissen des
-Artikels 7 entspricht, begleitet sein.
+oder das Gebiet, in dem das gemeinsame Versandverfahren angewendet wird, berührt, muss jede Sendung von einem Frachtbrief, der den Erfordernissen des Artikels
+7 entspricht, begleitet sein.
 § 8 Die internationalen Verbände der Beförderer legen im Einvernehmen mit den
 internationalen Verbänden der Kundschaft und den in den Mitgliedstaaten für Zollfragen zuständigen Stellen sowie mit jeder zwischenstaatlichen Organisation, die in
 einer regionalen Wirtschaftsgemeinschaft besteht und die über eine eigene Gesetzgebungsbefugnis auf dem Gebiet des Zolls verfügt, einheitliche Muster der Frachtbriefe fest.
@@ -3578,8 +3500,7 @@ Namen und Anschrift des Absenders;
 
 c)
 
-Namen und Anschrift des Beförderers, der den Beförderungsvertrag
-geschlossen hat;
+Namen und Anschrift des Beförderers, der den Beförderungsvertrag geschlossen hat;
 
 d)
 
@@ -3601,13 +3522,11 @@ Namen und Anschrift des Empfängers;
 h)
 
 die Bezeichnung der Art des Gutes und der Verpackung, bei gefährlichen
-Gütern die in der Ordnung für die internationale Eisenbahnbeförderung
-gefährlicher Güter (RID) vorgesehene Bezeichnung;
+Gütern die in der Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID) vorgesehene Bezeichnung;
 
 i)
 
-die Anzahl der Frachtstücke und die zur Identifizierung der Stückgüter
-erforderlichen besonderen Zeichen und Nummern;
+die Anzahl der Frachtstücke und die zur Identifizierung der Stückgüter erforderlichen besonderen Zeichen und Nummern;
 
 j)
 
@@ -3820,8 +3739,7 @@ durch eine Verfügung gemäss Artikel 18 § 3 verlangen,
 a)
 
 dass er selbst oder sein Beauftragter der Erfüllung der zoll- oder sonstigen
-verwaltungsbehördlichen Vorschriften beiwohnt, um alle Auskünfte zu
-geben und sachdienliche Erklärungen vorzubringen;
+verwaltungsbehördlichen Vorschriften beiwohnt, um alle Auskünfte zu geben und sachdienliche Erklärungen vorzubringen;
 
 b)
 
@@ -4027,9 +3945,9 @@ daraus ergeben, dass er eine nachträgliche Änderung nicht oder nur mangelhaft
 ausführt. Er hat jedoch keinen höheren Schadenersatz zu leisten als bei Verlust des
 Gutes.
 § 7 Führt der Beförderer nachträgliche Änderungen des Absenders aus, ohne sich
-das Frachtbriefdoppel vorlegen zu lassen, so haftet er dem Empfänger für den
-dadurch verursachten Schaden, wenn dem Empfänger das Frachtbriefdoppel übergeben worden ist. Der Beförderer hat jedoch keinen höheren Schadenersatz zu
-leisten als bei Verlust des Gutes.
+das Frachtbriefdoppel vorlegen zu lassen, so haftet er dem Empfänger für den dadurch verursachten Schaden, wenn dem Empfänger das Frachtbriefdoppel übergeben
+worden ist. Der Beförderer hat jedoch keinen höheren Schadenersatz zu leisten als
+bei Verlust des Gutes.
 Art. 20
 
 Beförderungshindernisse
@@ -4050,8 +3968,7 @@ Art. 21
 
 Ablieferungshindernisse
 
-§ 1 Bei einem Ablieferungshindernis hat der Beförderer den Absender davon
-unverzüglich in Kenntnis zu setzen und seine Anweisungen einzuholen, sofern der
+§ 1 Bei einem Ablieferungshindernis hat der Beförderer den Absender davon unverzüglich in Kenntnis zu setzen und seine Anweisungen einzuholen, sofern der
 Absender nicht durch eine Angabe im Frachtbrief verlangt hat, dass ihm das Gut bei
 Eintritt eines Ablieferungshindernisses ohne weiteres zurückgesandt wird.
 § 2 Entfällt das Ablieferungshindernis, bevor Anweisungen des Absenders beim
@@ -4125,8 +4042,8 @@ unabhängig davon, welche Eisenbahninfrastruktur benutzt wird.
 § 2 Der Beförderer ist von dieser Haftung befreit, soweit der Verlust, die Beschädigung oder die Überschreitung der Lieferfrist durch ein Verschulden des Berechtigten, eine nicht vom Beförderer verschuldete Anweisung des Berechtigten, besondere
 Mängel des Gutes (inneren Verderb, Schwund usw.) oder durch Umstände verursacht worden ist, welche der Beförderer nicht vermeiden und deren Folgen er nicht
 abwenden konnte.
-§ 3 Der Beförderer ist von dieser Haftung befreit, soweit der Verlust oder die
-Beschädigung aus der mit einer oder mehreren der folgenden Tatsachen verbundenen besonderen Gefahr entstanden ist:
+§ 3 Der Beförderer ist von dieser Haftung befreit, soweit der Verlust oder die Beschädigung aus der mit einer oder mehreren der folgenden Tatsachen verbundenen
+besonderen Gefahr entstanden ist:
 
 74
 
@@ -4137,8 +4054,7 @@ vermerkt worden ist; vorbehaltlich der Schäden, die Güter infolge von Witterun
 und in geschlossenen Strassenfahrzeugen, die auf Eisenbahnwagen befördert
 werden, nicht als in offenen Wagen befördert; benutzt der Absender für die
 Beförderung der Güter in offenen Wagen Decken, so haftet der Beförderer
-nur in dem Umfang, wie ihm dies für die Beförderung in offenen Wagen
-ohne Decken obliegt, selbst dann, wenn es sich hierbei um Güter handelt, die
+nur in dem Umfang, wie ihm dies für die Beförderung in offenen Wagen ohne Decken obliegt, selbst dann, wenn es sich hierbei um Güter handelt, die
 gemäss den Allgemeinen Beförderungsbedingungen nicht in offenen Wagen
 befördert werden;
 
@@ -4159,8 +4075,7 @@ Verladen der Güter durch den Absender oder Ausladen durch den Empfänger;
 d)
 
 natürliche Beschaffenheit gewisser Güter, derzufolge sie gänzlichem oder
-teilweisem Verlust oder Beschädigung, insbesondere durch Bruch, Rost,
-inneren Verderb, Austrocknen, Verstreuen, ausgesetzt sind;
+teilweisem Verlust oder Beschädigung, insbesondere durch Bruch, Rost, inneren Verderb, Austrocknen, Verstreuen, ausgesetzt sind;
 
 e)
 
@@ -4226,8 +4141,7 @@ die gesamte Beförderung verantwortlich.
 Einheitlichen Rechtsvorschriften gelten auch für die Haftung des ausführenden
 Beförderers für die von ihm durchgeführte Beförderung. Artikel 36 und 41 sind
 anzuwenden, wenn ein Anspruch gegen die Bediensteten und anderen Personen,
-deren sich der ausführende Beförderer bei der Durchführung der Beförderung
-bedient, geltend gemacht wird.
+deren sich der ausführende Beförderer bei der Durchführung der Beförderung bedient, geltend gemacht wird.
 § 3 Eine besondere Vereinbarung, wonach der Beförderer Verpflichtungen übernimmt, die ihm nicht durch diese Einheitlichen Rechtsvorschriften auferlegt werden,
 oder auf Rechte verzichtet, die ihm durch diese Einheitlichen Rechtsvorschriften
 gewährt werden, berührt den ausführenden Beförderer nur, wenn er dem ausdrücklich schriftlich zugestimmt hat. Unabhängig davon, ob der ausführende Beförderer
@@ -4246,9 +4160,8 @@ Schadensvermutung bei Neuaufgabe
 § 1 Wurde eine gemäss diesen Einheitlichen Rechtsvorschriften aufgegebene Sendung gemäss denselben Rechtsvorschriften neu aufgegeben und wird nach dieser
 Neuaufgabe ein teilweiser Verlust oder eine Beschädigung festgestellt, so wird
 vermutet, dass der teilweise Verlust oder die Beschädigung während des letzten
-Beförderungsvertrages eingetreten ist, sofern die Sendung im Gewahrsam des
-Beförderers verblieben und unverändert in dem Zustand neu aufgegeben worden ist,
-in dem sie am Ort der Neuaufgabe angekommen ist.
+Beförderungsvertrages eingetreten ist, sofern die Sendung im Gewahrsam des Beförderers verblieben und unverändert in dem Zustand neu aufgegeben worden ist, in
+dem sie am Ort der Neuaufgabe angekommen ist.
 § 2 Diese Vermutung gilt auch dann, wenn der der Neuaufgabe vorangehende
 Beförderungsvertrag diesen Einheitlichen Rechtsvorschriften nicht unterstellt war,
 sofern sie bei direkter Aufgabe vom ursprünglichen Versandort bis zum Ort der
@@ -4349,8 +4262,7 @@ ganze Sendung durch die Beschädigung entwertet ist;
 
 b)
 
-den Betrag, der im Falle des Verlustes des entwerteten Teiles zu zahlen
-wäre, wenn nur ein Teil der Sendung durch die Beschädigung entwertet ist.
+den Betrag, der im Falle des Verlustes des entwerteten Teiles zu zahlen wäre, wenn nur ein Teil der Sendung durch die Beschädigung entwertet ist.
 
 § 3 Bei Beschädigung eines auf eigenen Rädern rollenden und als Beförderungsgut
 aufgegebenen Eisenbahnfahrzeuges, einer intermodalen Transporteinheit oder ihrer
@@ -4449,8 +4361,7 @@ Rettung oder Versuch der Rettung von Leben oder Eigentum zur See;
 c)
 
 Verladung des Gutes auf Deck, sofern der Absender seine Einwilligung dazu
-im Frachtbrief gegeben hat und sofern das Gut nicht in Eisenbahnwagen
-befördert wird;
+im Frachtbrief gegeben hat und sofern das Gut nicht in Eisenbahnwagen befördert wird;
 
 d)
 
@@ -4541,8 +4452,7 @@ zu richten, gegen den die Ansprüche gerichtlich geltend gemacht werden können.
 vorzulegen. Andernfalls muss er die Zustimmung des Empfängers beibringen oder
 nachweisen, dass dieser die Annahme des Gutes verweigert hat.
 § 4 Reicht der Empfänger eine Reklamation ein, so hat er den Frachtbrief vorzulegen, wenn dieser ihm übergeben worden ist.
-§ 5 Der Frachtbrief, das Frachtbriefdoppel und die sonstigen Belege, die der
-Berechtigte der Reklamation beigeben will, sind im Original oder in Abschrift, auf
+§ 5 Der Frachtbrief, das Frachtbriefdoppel und die sonstigen Belege, die der Berechtigte der Reklamation beigeben will, sind im Original oder in Abschrift, auf
 Verlangen des Beförderers in gehörig beglaubigter Form, vorzulegen.
 § 6 Bei der Regelung der Reklamation kann der Beförderer die Vorlage des Frachtbriefes, des Frachtbriefdoppels oder der Bescheinigung über die Nachnahme im
 Original verlangen, um darauf die abschliessende Regelung zu vermerken.
@@ -4551,8 +4461,7 @@ Art. 44
 Zur gerichtlichen Geltendmachung von Ansprüchen
 berechtigten Personen
 
-§ 1 Vorbehaltlich der §§ 3 und 4 sind zur gerichtlichen Geltendmachung von
-Ansprüchen aus dem Beförderungsvertrag berechtigt
+§ 1 Vorbehaltlich der §§ 3 und 4 sind zur gerichtlichen Geltendmachung von Ansprüchen aus dem Beförderungsvertrag berechtigt
 
 82
 
@@ -4611,8 +4520,7 @@ werden, der das Gut am Versandort übernommen hat.
 anderen als die in den §§ 1 bis 4 genannten Beförderer geltend gemacht werden,
 wenn sich die Klage auf denselben Beförderungsvertrag gründet.
 § 6 Soweit diese Einheitlichen Rechtsvorschriften auf den ausführenden Beförderer
-Anwendung finden, können die Ansprüche auch gegen ihn gerichtlich geltend
-gemacht werden.
+Anwendung finden, können die Ansprüche auch gegen ihn gerichtlich geltend gemacht werden.
 § 7 Hat der Kläger die Wahl unter mehreren Beförderern, so erlischt sein Wahlrecht, sobald die Klage gegen einen der Beförderer erhoben ist; dies gilt auch, wenn
 der Kläger die Wahl zwischen einem oder mehreren Beförderern und einem ausführenden Beförderer hat.
 83
@@ -4840,8 +4748,7 @@ Gebiet der Mitgliedstaaten,
 
 b)
 
-die Schienenbeförderung ergänzende Beförderungen, auf die die Einheitlichen Rechtsvorschriften CIM anzuwenden sind, vorbehaltlich der für
-Beförderungen mit einem anderen Verkehrsträger geltenden internationalen
+die Schienenbeförderung ergänzende Beförderungen, auf die die Einheitlichen Rechtsvorschriften CIM anzuwenden sind, vorbehaltlich der für Beförderungen mit einem anderen Verkehrsträger geltenden internationalen
 Vorschriften,
 
 einschliesslich der in der Anlage zu dieser Ordnung erfassten Tätigkeiten.
@@ -4887,8 +4794,7 @@ Güterzügen zugelassen sind;
 
 b)
 
-gefährliche Güter, die als Handgepäck, Reisegepäck oder in oder auf Kraftfahrzeugen gemäss Artikel 12 der Einheitlichen Rechtsvorschriften CIV
-unter Beachtung der besonderen Bedingungen der Anlage befördert werden.
+gefährliche Güter, die als Handgepäck, Reisegepäck oder in oder auf Kraftfahrzeugen gemäss Artikel 12 der Einheitlichen Rechtsvorschriften CIV unter Beachtung der besonderen Bedingungen der Anlage befördert werden.
 
 § 2 Der Reisende darf gefährliche Güter nicht als Handgepäck mitführen sowie als
 Reisegepäck oder in Kraftfahrzeugen zur Beförderung aufgeben, wenn sie den
@@ -4945,8 +4851,7 @@ einen Wagen dauerhaft als Beförderungsmittel wirtschaftlich nutzt;
 d)
 
 «Heimatbahnhof» den Ort, der am Wagen angeschrieben ist und an den der
-Wagen gemäss den Bedingungen des Vertrages über die Verwendung
-gesandt werden kann oder muss.
+Wagen gemäss den Bedingungen des Vertrages über die Verwendung gesandt werden kann oder muss.
 
 Art. 3
 
@@ -5060,8 +4965,7 @@ dem Halter an ihre Stelle tritt;
 b)
 
 dass nur der Halter gegenüber den anderen Eisenbahnverkehrsunternehmen
-für durch den Wagen verursachte Schäden haftet, jedoch nur das Eisenbahnverkehrsunternehmen, das Vertragspartner des Halters ist, zur Geltendmachung der Ansprüche der anderen Eisenbahnverkehrsunternehmen
-berechtigt ist.
+für durch den Wagen verursachte Schäden haftet, jedoch nur das Eisenbahnverkehrsunternehmen, das Vertragspartner des Halters ist, zur Geltendmachung der Ansprüche der anderen Eisenbahnverkehrsunternehmen berechtigt ist.
 
 Art. 9
 
@@ -5098,8 +5002,8 @@ Art. 11
 
 Gerichtsstand
 
-§ 1 Ansprüche aus einem auf Grund dieser Einheitlichen Rechtsvorschriften
-geschlossenen Vertrag können vor den durch Vereinbarung der Parteien des Vertrages bestimmten Gerichten geltend gemacht werden.
+§ 1 Ansprüche aus einem auf Grund dieser Einheitlichen Rechtsvorschriften geschlossenen Vertrag können vor den durch Vereinbarung der Parteien des Vertrages
+bestimmten Gerichten geltend gemacht werden.
 § 2 Haben die Parteien nichts anderes vereinbart, sind die Gerichte des Mitgliedstaates zuständig, in dem der Beklagte seinen Sitz hat. Hat der Beklagte keinen Sitz
 in einem Mitgliedstaat, sind die Gerichte des Mitgliedstaates zuständig, in dem der
 Schaden entstanden ist.
@@ -5111,10 +5015,8 @@ Verjährung
 § 2 Die Verjährung beginnt
 a)
 
-für Ansprüche nach Artikel 4 mit dem Tag, an dem der Verlust oder die
-Beschädigung des Wagens festgestellt worden ist, oder mit dem Tag, an dem
-der Berechtigte den Wagen gemäss Artikel 6 § 1 oder § 4 als verloren
-betrachten darf;
+für Ansprüche nach Artikel 4 mit dem Tag, an dem der Verlust oder die Beschädigung des Wagens festgestellt worden ist, oder mit dem Tag, an dem
+der Berechtigte den Wagen gemäss Artikel 6 § 1 oder § 4 als verloren betrachten darf;
 
 b)
 
@@ -5147,8 +5049,7 @@ Einrichtungen oder Organisationen betrieben oder genutzt wird.
 nicht für andere Rechtsverhältnisse, wie insbesondere
 a)
 
-die Haftung des Beförderers oder des Betreibers gegenüber ihren Bediensteten oder anderen Personen, deren sie sich zur Erfüllung ihrer Aufgaben
-bedienen;
+die Haftung des Beförderers oder des Betreibers gegenüber ihren Bediensteten oder anderen Personen, deren sie sich zur Erfüllung ihrer Aufgaben bedienen;
 
 b)
 
@@ -5196,8 +5097,7 @@ Rechtsvorschriften CIM auf der Schiene befördert;
 d)
 
 «Hilfsperson» Bedienstete oder andere Personen, deren sich der Betreiber
-oder der Beförderer zur Erfüllung des Vertrages bedienen, soweit diese
-Bediensteten und anderen Personen in Ausübung ihrer Verrichtungen handeln;
+oder der Beförderer zur Erfüllung des Vertrages bedienen, soweit diese Bediensteten und anderen Personen in Ausübung ihrer Verrichtungen handeln;
 
 e)
 
@@ -5248,6 +5148,7 @@ Nutzungsumfang,
 c)
 
 Leistungen des Betreibers,
+
 95
 
 0.742.403.12
@@ -5281,12 +5182,10 @@ Besondere Pflichten des Beförderers und des Betreibers
 auszuüben. Das einzusetzende Personal und die zu verwendenden Fahrzeuge müssen
 den Sicherheitsanforderungen genügen. Der Betreiber kann verlangen, dass der
 Beförderer das Vorliegen dieser Voraussetzungen durch Vorlage einer gültigen
-Betriebsgenehmigung und eines gültigen Sicherheitszertifikates oder amtlich
-beglaubigter Abschriften oder auf jede andere Weise nachweist.
+Betriebsgenehmigung und eines gültigen Sicherheitszertifikates oder amtlich beglaubigter Abschriften oder auf jede andere Weise nachweist.
 § 2 Der Beförderer hat dem Betreiber jedes Ereignis mitzuteilen, dass die Gültigkeit
 seiner Betriebsgenehmigung, seiner Sicherheitszertifikate oder der anderen Nachweise beeinflussen könnte.
-§ 3 Der Betreiber kann verlangen, dass der Beförderer nachweist, dass er zur
-Deckung aller Ansprüche, die sich, gleich aus welchem Rechtsgrund, aus den Artikeln 9–21 ergeben können, eine ausreichende Haftpflichtversicherung abgeschlossen
+§ 3 Der Betreiber kann verlangen, dass der Beförderer nachweist, dass er zur Deckung aller Ansprüche, die sich, gleich aus welchem Rechtsgrund, aus den Artikeln 9–21 ergeben können, eine ausreichende Haftpflichtversicherung abgeschlossen
 oder dass er gleichwertige Vorkehrungen getroffen hat. Der Beförderer hat jährlich
 durch eine in gehöriger Form ausgestellte Bestätigung nachzuweisen, dass die Haftpflichtversicherung oder die gleichwertigen Vorkehrungen fortbestehen; Änderungen hat er dem Betreiber vor deren Wirksamwerden anzuzeigen.
 § 4 Die Parteien des Vertrages haben sich gegenseitig alle Ereignisse mitzuteilen,
@@ -5322,9 +5221,7 @@ d)
 
 0.742.403.12
 
-in einem Zeitraum, der sich über mehr als zwei Fälligkeitstermine
-erstreckt, mit einem Betrag, der das Nutzungsentgelt für zwei Monate
-erreicht;
+in einem Zeitraum, der sich über mehr als zwei Fälligkeitstermine erstreckt, mit einem Betrag, der das Nutzungsentgelt für zwei Monate erreicht;
 
 der Beförderer eine der besonderen Pflichten gemäss Artikel 6 §§ 2 und 3
 schwerwiegend verletzt hat.
@@ -5549,9 +5446,8 @@ Art. 17
 Haftung bei nuklearem Ereignis
 
 Der Betreiber und der Beförderer sind von der ihnen gemäss diesen Einheitlichen
-Rechtsvorschriften obliegenden Haftung befreit, wenn der Schaden durch ein
-nukleares Ereignis verursacht worden ist und wenn gemäss den Gesetzen und Vorschriften eines Staates über die Haftung auf dem Gebiet der Kernenergie der Inhaber
-einer Kernanlage oder eine ihm gleichgestellte Person für diesen Schaden haftet.
+Rechtsvorschriften obliegenden Haftung befreit, wenn der Schaden durch ein nukleares Ereignis verursacht worden ist und wenn gemäss den Gesetzen und Vorschriften eines Staates über die Haftung auf dem Gebiet der Kernenergie der Inhaber einer
+Kernanlage oder eine ihm gleichgestellte Person für diesen Schaden haftet.
 Art. 18
 
 Haftung für Hilfspersonen
@@ -5671,8 +5567,7 @@ des Übereinkommens abgegeben hat;
 
 b)
 
-«internationaler Verkehr» das Verkehren von Eisenbahnfahrzeugen auf
-Eisenbahnstrecken im Gebiet mindestens zweier Vertragsstaaten;
+«internationaler Verkehr» das Verkehren von Eisenbahnfahrzeugen auf Eisenbahnstrecken im Gebiet mindestens zweier Vertragsstaaten;
 
 c)
 
@@ -5682,13 +5577,11 @@ und die Traktion sicherstellt;
 
 d)
 
-«Infrastrukturbetreiber» jedes Unternehmen oder jede Behörde, die eine
-Eisenbahninfrastruktur betreibt;
+«Infrastrukturbetreiber» jedes Unternehmen oder jede Behörde, die eine Eisenbahninfrastruktur betreibt;
 
 e)
 
-«Eisenbahnmaterial» jedes Eisenbahnmaterial, das zur Verwendung im
-internationalen Verkehr bestimmt ist, insbesondere Eisenbahnfahrzeuge und
+«Eisenbahnmaterial» jedes Eisenbahnmaterial, das zur Verwendung im internationalen Verkehr bestimmt ist, insbesondere Eisenbahnfahrzeuge und
 Eisenbahninfrastruktur;
 
 f)
@@ -5706,8 +5599,7 @@ h)
 
 i)
 
-«Reisezugwagen» ein Eisenbahnfahrzeug ohne eigenen Antrieb, das zur
-Beförderung von Personen bestimmt ist;
+«Reisezugwagen» ein Eisenbahnfahrzeug ohne eigenen Antrieb, das zur Beförderung von Personen bestimmt ist;
 
 103
 
@@ -5730,8 +5622,7 @@ l)
 «technische Vorschrift» jede Regel für Bau, Betrieb, Instandhaltung oder für
 Verfahren betreffend Eisenbahnmaterial, die nicht eine technische Norm ist;
 
-m) «Fachausschuss für technische Fragen» den in Artikel 13 § 1 Bst. f) des
-Übereinkommens vorgesehenen Ausschuss.
+m) «Fachausschuss für technische Fragen» den in Artikel 13 § 1 Bst. f) des Übereinkommens vorgesehenen Ausschuss.
 Art. 3
 
 Zweck
@@ -5858,8 +5749,7 @@ Triebfahrzeuge (Anlage 2);
 
 c)
 
-Technische Normen und einheitliche technische Vorschriften betreffend
-Güterwagen (Anlage 3);
+Technische Normen und einheitliche technische Vorschriften betreffend Güterwagen (Anlage 3);
 
 d)
 
@@ -5868,14 +5758,12 @@ Reisezugwagen (Anlage 4);
 
 e)
 
-Technische Normen und einheitliche technische Vorschriften betreffend
-Infrastruktureinrichtungen, soweit sie nicht unter Buchstabe f) fallen
-(Anlage 5);
+Technische Normen und einheitliche technische Vorschriften betreffend Infrastruktureinrichtungen, soweit sie nicht unter Buchstabe f) fallen (Anlage
+5);
 
 f)
 
-Technische Normen und einheitliche technische Vorschriften betreffend
-Sicherungs- und Betriebsleitsysteme (Anlage 6);
+Technische Normen und einheitliche technische Vorschriften betreffend Sicherungs- und Betriebsleitsysteme (Anlage 6);
 
 g)
 
@@ -5884,8 +5772,7 @@ Systeme der Informationstechnologie (Anlage 7);
 
 h)
 
-Technische Normen und einheitliche technische Vorschriften betreffend
-jedes andere Eisenbahnmaterial (Anlage 8).
+Technische Normen und einheitliche technische Vorschriften betreffend jedes andere Eisenbahnmaterial (Anlage 8).
 
 § 2 Die Anlagen sind Bestandteil dieser Einheitlichen Rechtsvorschriften. Sie sind
 entsprechend den Besonderheiten der Spurweite, des Lichtraumprofils, der Energieversorgungssysteme und der Sicherungs- und Betriebsleitsysteme in den Vertragsstaaten zu gliedern.
@@ -5939,13 +5826,11 @@ Vorschriften in den Vertragsstaaten Vorrang vor den technischen Regelungen des
 
 a)
 
-Übereinkommens über die gegenseitige Benutzung der Personen- und
-Gepäckwagen im internationalen Verkehr (RIC),
+Übereinkommens über die gegenseitige Benutzung der Personen- und Gepäckwagen im internationalen Verkehr (RIC),
 
 b)
 
-Übereinkommens über die gegenseitige Benutzung der Güterwagen im
-internationalen Verkehr (RIV).
+Übereinkommens über die gegenseitige Benutzung der Güterwagen im internationalen Verkehr (RIV).
 
 In der AS nicht veröffentlicht.
 In der AS nicht veröffentlicht.
@@ -6046,8 +5931,7 @@ des Übereinkommens abgegeben hat;
 
 b)
 
-«internationaler Verkehr» das Verkehren von Eisenbahnfahrzeugen auf
-Eisenbahnstrecken im Gebiet mindestens zweier Vertragsstaaten;
+«internationaler Verkehr» das Verkehren von Eisenbahnfahrzeugen auf Eisenbahnstrecken im Gebiet mindestens zweier Vertragsstaaten;
 
 c)
 
@@ -6072,14 +5956,13 @@ Einsatz oder zur Verwendung im internationalen Verkehr;
 
 g)
 
-«Bauartzulassung» das von der zuständigen Behörde bezogen auf ein Baumuster eines Eisenbahnfahrzeugs durchgeführte Verfahren, mit dem die
-Berechtigung erteilt wird, für Fahrzeuge, die diesem Muster entsprechen,
-eine Betriebserlaubnis in einem vereinfachten Verfahren zu erteilen;
+«Bauartzulassung» das von der zuständigen Behörde bezogen auf ein Baumuster eines Eisenbahnfahrzeugs durchgeführte Verfahren, mit dem die Berechtigung erteilt wird, für Fahrzeuge, die diesem Muster entsprechen, eine
+Betriebserlaubnis in einem vereinfachten Verfahren zu erteilen;
 
 h)
 
-«Betriebserlaubnis» die von der zuständigen Behörde für jedes einzelne
-Eisenbahnfahrzeug erteilte Berechtigung, im internationalen Eisenbahnverkehr eingesetzt zu werden;
+«Betriebserlaubnis» die von der zuständigen Behörde für jedes einzelne Eisenbahnfahrzeug erteilte Berechtigung, im internationalen Eisenbahnverkehr
+eingesetzt zu werden;
 
 i)
 
@@ -6185,8 +6068,7 @@ b)
 den Bau- und Ausrüstungsvorschriften der Anlage zum RID
 
 entsprechen.
-§ 2 Soweit die Anlagen der Einheitlichen Rechtsvorschriften APTU keine Bestimmungen enthalten, sind der technischen Zulassung die allgemein anerkannten
-Regeln der Technik zu Grunde zu legen. Selbst wenn sie nicht im Verfahren gemäss
+§ 2 Soweit die Anlagen der Einheitlichen Rechtsvorschriften APTU keine Bestimmungen enthalten, sind der technischen Zulassung die allgemein anerkannten Regeln der Technik zu Grunde zu legen. Selbst wenn sie nicht im Verfahren gemäss
 den Einheitlichen Rechtsvorschriften APTU für verbindlich erklärt worden sind,
 gelten technische Normen als Beweis, dass das in der Norm enthaltene Fachwissen
 eine allgemein anerkannte Regel der Technik darstellt.
@@ -6282,14 +6164,11 @@ Eisenbahnen
 § 5 Die technische Zulassung wird grundsätzlich unbefristet erteilt; sie kann allgemein oder eingeschränkt erteilt werden.
 § 6 Eine Bauartzulassung kann entzogen werden, wenn auf Grund des Verkehrs von
 Eisenbahnfahrzeugen, die nach dem betreffenden Baumuster gebaut worden sind
-oder gebaut werden sollen, die Sicherheit, die öffentliche Gesundheit oder die
-Umweltverträglichkeit nicht gewährleistet sind.
+oder gebaut werden sollen, die Sicherheit, die öffentliche Gesundheit oder die Umweltverträglichkeit nicht gewährleistet sind.
 § 7 Eine Betriebserlaubnis kann entzogen werden,
 a)
 
-wenn das Eisenbahnfahrzeug den Bauvorschriften der Anlagen der Einheitlichen Rechtsvorschriften APTU, den besonderen Bedingungen seiner
-Zulassung in Anwendung des Artikels 7 § 2 oder § 3 oder den Bau- und
-Ausrüstungsvorschriften der Anlage zum RID nicht mehr entspricht und der
+wenn das Eisenbahnfahrzeug den Bauvorschriften der Anlagen der Einheitlichen Rechtsvorschriften APTU, den besonderen Bedingungen seiner Zulassung in Anwendung des Artikels 7 § 2 oder § 3 oder den Bau- und Ausrüstungsvorschriften der Anlage zum RID nicht mehr entspricht und der
 Halter der Aufforderung der zuständigen Behörde, die Mängel zu beseitigen,
 nicht innerhalb der gesetzten Frist nachkommt;
 
@@ -6324,8 +6203,7 @@ wenn die zuständige Behörde es anordnet.
 § 10 Die Betriebserlaubnis erlischt mit der Ausmusterung des Eisenbahnfahrzeugs.
 Die Ausmusterung ist der Behörde anzuzeigen, die die Betriebserlaubnis erteilt hat.
 § 11 Im Übrigen richtet sich das Verfahren der technischen Zulassung nach dem
-Landesrecht des Vertragsstaates, in dem ein Antrag auf technische Zulassung
-gestellt wird.
+Landesrecht des Vertragsstaates, in dem ein Antrag auf technische Zulassung gestellt wird.
 Art. 11
 
 Zertifikate
@@ -6345,8 +6223,7 @@ den Hersteller des Fahrzeugmusters;
 
 b)
 
-alle technischen Merkmale, die zur Identifizierung des Fahrzeugmusters
-erforderlich sind;
+alle technischen Merkmale, die zur Identifizierung des Fahrzeugmusters erforderlich sind;
 
 c)
 
@@ -6365,8 +6242,7 @@ die Bauartzulassung erfolgen;
 
 c)
 
-gegebenenfalls die besonderen Verkehrsbedingungen, unter denen das
-Eisenbahnfahrzeug verkehren darf;
+gegebenenfalls die besonderen Verkehrsbedingungen, unter denen das Eisenbahnfahrzeug verkehren darf;
 
 d)
 
@@ -6374,8 +6250,7 @@ gegebenenfalls seine Gültigkeitsdauer;
 
 e)
 
-die in den Anlagen der Einheitlichen Rechtsvorschriften APTU, in den
-besonderen Bedingungen einer Zulassung in Anwendung des Artikels 7 § 2
+die in den Anlagen der Einheitlichen Rechtsvorschriften APTU, in den besonderen Bedingungen einer Zulassung in Anwendung des Artikels 7 § 2
 oder § 3 oder in den Bau- und Ausrüstungsvorschriften der Anlage zum RID
 vorgeschriebenen Untersuchungen des Eisenbahnfahrzeugs sowie die sonstigen vorgeschriebenen technischen Überprüfungen einzelner Bauteile und
 bestimmter technischer Aggregate des Fahrzeugs.
@@ -6460,8 +6335,7 @@ Instandhaltung
 Eisenbahnfahrzeuge und sonstiges Eisenbahnmaterial müssen so in Stand gehalten
 werden, dass ihr Zustand die Betriebssicherheit und die Umweltverträglichkeit ihres
 Einsatzes oder ihrer Verwendung im internationalen Verkehr sowie die öffentliche
-Gesundheit in keiner Weise gefährdet. Zu diesem Zweck müssen Eisenbahnfahrzeuge den in den Anlagen der Einheitlichen Rechtsvorschriften APTU, in den
-besonderen Bedingungen einer Zulassung in Anwendung des Artikels 7 § 2 oder § 3
+Gesundheit in keiner Weise gefährdet. Zu diesem Zweck müssen Eisenbahnfahrzeuge den in den Anlagen der Einheitlichen Rechtsvorschriften APTU, in den besonderen Bedingungen einer Zulassung in Anwendung des Artikels 7 § 2 oder § 3
 oder in den Bau- und Ausrüstungsvorschriften der Anlage zum RID vorgeschriebener Untersuchungen und Instandhaltungsarbeiten unterzogen werden.
 
 116
@@ -6478,8 +6352,7 @@ Unfälle und schwere Beschädigungen
 sowie den betroffenen Eisenbahnverkehrsunternehmen, verpflichtet,
 a)
 
-unverzüglich alle Massnahmen zu ergreifen, die notwendig sind, um die
-Sicherheit, die Umweltverträglichkeit des Eisenbahnverkehrs und die öffentliche Gesundheit weiter zu gewährleisten, und
+unverzüglich alle Massnahmen zu ergreifen, die notwendig sind, um die Sicherheit, die Umweltverträglichkeit des Eisenbahnverkehrs und die öffentliche Gesundheit weiter zu gewährleisten, und
 
 b)
 
@@ -6541,7 +6414,7 @@ Schiedsgericht unterbreitet werden.
 
 0.742.403.12
 
-Geltungsbereich des Protokolls 1999 am 18. Juli 200610
+Geltungsbereich am 19. Juli 200710
 Vertragsstaaten
 
 Ratifikation
@@ -6553,8 +6426,7 @@ Bosnien und Herzegowina
 Bulgarien
 Dänemark*
 Deutschland*
-Estland
-Finnland
+Finnland*
 Frankreich*
 Iran
 Kroatien
@@ -6564,8 +6436,8 @@ Litauen
 Luxemburg*
 Mazedonien
 Monaco
-Niederlande
-Norwegen
+Niederlande*
+Norwegen*
 Österreich*
 Polen
 Portugal*
@@ -6573,13 +6445,13 @@ Rumänien*
 Schweiz
 Serbien
 Slowakei*
-Slowenien
+Slowenien*
 Spanien*
 Syrien
 Tschechische Republik*
 Tunesien
 Türkei
-Ungarn
+Ungarn*
 Vereinigtes Königreich*
 
 28. September
@@ -6588,7 +6460,6 @@ Vereinigtes Königreich*
 29. November
 29. September
 5. September
-28. Januar
 4. August
 29. Mai
 15. Juni
@@ -6631,7 +6502,6 @@ Inkrafttreten
 2004
 2004
 2003
-2005 B
 2004
 2006
 2004 B
@@ -6693,9 +6563,7 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Juli
-1. Juli
 
-2006
 2006
 2006
 2006
@@ -6737,7 +6605,7 @@ bezogen werden.
 Beitritt zum Übereink. zwischen 3. Juni 1999 und dem Inkrafttreten des Prot. 1999.
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 119
 
