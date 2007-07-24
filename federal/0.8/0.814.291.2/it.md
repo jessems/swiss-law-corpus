@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocollo del 1992 del 27 novembre 1992 che modifica la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi (con allegato)"
 lang: "it"
-version: "2005-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20050823/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20050823-it-pdf-a.pdf"
+version: "2007-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20070725/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20070725-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale l’11 dicembre 19952
 Ratificato dalla Svizzera con strumento depositato il 4 luglio 1996
 Entrato in vigore per la Svizzera il 4 luglio 1997
 
-(Stato 15 novembre 2005)
+(Stato 25 luglio 2007)
 
 Le Parti del presente Protocollo,
 avendo esaminato la Convenzione internazionale del 19693 sulla responsabilità
@@ -98,7 +98,7 @@ seguente:
 
 2
 
-Le modificazioni agli art. 2 a 10, sono state inserite nella Conv. menzionata.
+Le modifiche agli art. 2 a 10, sono inserite nella Conv. menzionata.
 
 Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
 
@@ -107,7 +107,7 @@ Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
 Art. 6
 L’articolo V della Convenzione del 1969 sulla responsabilità è modificato come
 segue:
-1. Il paragrafo 1 è sostituito dal testo seguente:
+1. Il paragrafo 1 è sostituito dal testo seguente:8
 ...
 2. Il paragrafo 2 è sostituito dal testo seguente:
 ...
@@ -132,6 +132,11 @@ segue:
 sono sostituite da «allo Stato che ha rilasciato o autenticato il certificato».
 5. Il secondo periodo del paragrafo 8 è sostituito dal testo seguente:
 ...
+
+8
+
+Nuovo testo giusta gli emendamenti adottati dal Comitato giuridico il 18 ott. 2000, in
+vigore dal 1° nov. 2003 (RU 2007 3347).
 
 3
 
@@ -376,7 +381,7 @@ che l’hanno firmato o che vi hanno aderito.
 
 3. All’entrata in vigore del presente Protocollo, il Segretario generale dell’Organizzazione ne trasmette una copia al Segretariato dell’Organizzazione delle Nazioni
 Unite per la sua registrazione e pubblicazione, conformemente all’articolo 102 dello
-Statuto delle Nazioni Unite8.
+Statuto delle Nazioni Unite9.
 Art. 18
 
 Lingue
@@ -388,7 +393,7 @@ In fede di che, i sottoscritti, debitamente autorizzati a tale scopo dai rispett
 Fatto a Londra, il 27 novembre 1992.
 (Seguono le firme)
 
-8
+9
 
 RS 0.120
 
@@ -399,7 +404,7 @@ RS 0.120
 Protezione dell’equilibrio ecologico
 
 Campo d’applicazione del Protocollo e della Convenzione
-il 23 agosto 2005
+il 25 luglio 200710
 Stati partecipanti
 
 Ratifica
@@ -423,6 +428,7 @@ Bulgaria
 Cambogia
 Camerun
 Canada
+Capo Verde
 Cile
 Cina
 Hong Kong
@@ -434,6 +440,7 @@ Corea (Sud)*
 Croazia
 Danimarca
 Dominica
+Dominicana, Repubblica
 Egitto
 El Salvador
 Emirati Arabi Uniti
@@ -442,9 +449,6 @@ Figi
 Filippine
 Finlandia
 Francia
-Gabon
-Georgia
-Germania*
 
 30 giugno
 11 giugno
@@ -464,6 +468,7 @@ Germania*
 8 giugno
 15 ottobre
 29 maggio
+4 luglio
 29 maggio
 5 gennaio
 5 gennaio
@@ -475,6 +480,7 @@ Germania*
 12 gennaio
 30 maggio
 31 agosto
+24 giugno
 21 aprile
 2 gennaio
 19 novembre
@@ -483,9 +489,8 @@ Germania*
 7 luglio
 24 novembre
 29 settembre
-31 maggio
-18 aprile
-29 settembre
+
+10
 
 10
 
@@ -509,6 +514,7 @@ Entrata in vigore
 2001 A
 2001 A
 1998 A
+2003 A
 2002 A
 1999 A
 1999
@@ -520,6 +526,7 @@ Entrata in vigore
 1998 A
 1995
 2001 A
+1999 A
 1995 A
 2002 A
 1997 A
@@ -527,9 +534,6 @@ Entrata in vigore
 1999 A
 1997 A
 1995
-1994
-2002 A
-2000 A
 1994
 
 30 giugno
@@ -550,6 +554,7 @@ Entrata in vigore
 8 giugno
 15 ottobre
 29 maggio
+4 luglio
 29 maggio
 5 gennaio
 5 gennaio
@@ -561,6 +566,7 @@ Entrata in vigore
 12 gennaio
 30 maggio
 31 agosto
+24 giugno
 30 maggio
 2 gennaio
 19 novembre
@@ -569,9 +575,9 @@ Entrata in vigore
 7 luglio
 24 novembre
 30 maggio
-31 maggio
-18 aprile
-30 maggio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 2006
 1999
@@ -591,6 +597,7 @@ Entrata in vigore
 2002
 2002
 1999
+2004
 2003
 2000
 2000
@@ -602,6 +609,7 @@ Entrata in vigore
 1999
 1996
 2002
+2000
 1996
 2003
 1998
@@ -609,9 +617,6 @@ Entrata in vigore
 2000
 1998
 1996
-1996
-2003
-2001
 1996
 
 0.814.291.2
@@ -623,6 +628,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Gabon
+Georgia
+Germania*
 Ghana
 Giamaica
 Giappone
@@ -643,6 +651,7 @@ Lettonia
 Libano
 Liberia
 Lituania
+Lussemburgo
 Madagascar
 Malaysia
 Maldive
@@ -650,6 +659,7 @@ Malta
 Marocco
 Maurizio**
 Messico
+Moldova
 Monaco
 Mozambico
 Namibia
@@ -661,10 +671,11 @@ Paesi Bassi
 Pakistan
 Panama
 Papua Nuova Guinea
-Polonia
-Portogallo
-Qatar
+Perù
 
+31 maggio
+18 aprile
+29 settembre
 3 febbraio
 6 giugno
 24 agosto
@@ -685,6 +696,7 @@ Qatar
 30 marzo
 5 ottobre
 27 giugno
+21 novembre
 21 maggio
 9 giugno
 20 maggio
@@ -692,6 +704,7 @@ Qatar
 22 agosto
 6 dicembre
 13 maggio
+11 ottobre
 8 novembre
 26 aprile
 18 dicembre
@@ -703,12 +716,13 @@ Qatar
 2 marzo
 18 marzo
 23 gennaio
-21 dicembre
-13 novembre
-20 novembre
+1° settembre
 
 Entrata in vigore
 
+2002 A
+2000 A
+1994
 2003 A
 1997 A
 1994 A
@@ -729,6 +743,7 @@ Entrata in vigore
 2005 A
 1995 A
 2000 A
+2005 A
 2002 A
 2004 A
 2005 A
@@ -736,6 +751,7 @@ Entrata in vigore
 2000
 1999 A
 1994 A
+2005 A
 1996
 2002 A
 2002 A
@@ -747,10 +763,11 @@ Entrata in vigore
 2005
 1999 A
 2001 A
-1999
-2001 A
-2001 A
+2005 A
 
+31 maggio
+18 aprile
+30 maggio
 3 febbraio
 6 giugno
 30 maggio
@@ -771,6 +788,7 @@ Entrata in vigore
 30 marzo
 5 ottobre
 27 giugno
+21 novembre
 21 maggio
 9 giugno
 20 maggio
@@ -778,6 +796,7 @@ Entrata in vigore
 22 agosto
 6 dicembre
 30 maggio
+11 ottobre
 8 novembre
 26 aprile
 18 dicembre
@@ -789,10 +808,11 @@ Entrata in vigore
 2 marzo
 18 marzo
 23 gennaio
-21 dicembre
-13 novembre
-20 novembre
+1° settembre
 
+2003
+2001
+1996
 2004
 1998
 1996
@@ -813,6 +833,7 @@ Entrata in vigore
 2006
 1996
 2001
+2006
 2003
 2005
 2006
@@ -820,6 +841,7 @@ Entrata in vigore
 2001
 2000
 1996
+2006
 1997
 2003
 2003
@@ -831,10 +853,7 @@ Entrata in vigore
 2006
 2000
 2002
-2000
-2002
-2002
-
+2006
 11
 
 0.814.291.2
@@ -846,6 +865,12 @@ Protezione dell’equilibrio ecologico
 Ratifica
 Adesione (A)
 
+Polonia
+21 dicembre
+Portogallo
+13 novembre
+Qatar
+20 novembre
 Regno Unito*
 29 settembre
 Akrotiri e Dhekelia
@@ -873,18 +898,16 @@ Jersey
 29 settembre
 Montserrat
 29 settembre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
 15 maggio
 Terra antartica britannica
 20 febbraio
-Territorio britannico dell'Oceano
+Territorio britannico dell’Oceano
 Indiano
 20 febbraio
 Gruppo Pitcairn (Ducie, Oeno,
 20 febbraio
 Henderson e Pitcairn)
-Repubblica Dominicana
-24 giugno
 Romania
 27 novembre
 Russia*
@@ -923,21 +946,31 @@ Tanzania
 19 novembre
 Tonga
 10 dicembre
-
+Trinidad e Tobago
+6 marzo
 12
 
 Entrata in vigore
 
+1999
+2001 A
+2001 A
 1994 A
 1998
 1998
 1998
 
+21 dicembre
+13 novembre
+20 novembre
 30 maggio
 20 febbraio
 20 febbraio
 20 febbraio
 
+2000
+2002
+2002
 1996
 1998
 1998
@@ -989,7 +1022,6 @@ Entrata in vigore
 1998
 
 1998
-1999 A
 2000 A
 2000 A
 2004 A
@@ -1009,9 +1041,9 @@ Entrata in vigore
 1996 A
 2002 A
 1999 A
+2000 A
 
 20 febbraio
-24 giugno
 27 novembre
 20 marzo
 7 ottobre
@@ -1031,9 +1063,9 @@ Entrata in vigore
 4 luglio
 19 novembre
 10 dicembre
+6 marzo
 
 1998
-2000
 2001
 2001
 2005
@@ -1053,6 +1085,7 @@ Entrata in vigore
 1997
 2003
 2000
+2001
 
 0.814.291.2
 
@@ -1063,53 +1096,53 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Trinidad e Tobago
 Tunisia
 Turchia* **
 Tuvalu
 Uruguay
 Vanuatu
 Venezuela
+Vietnam
 
-6 marzo
 29 gennaio
 17 agosto
 30 giugno
 9 luglio
 18 febbraio
 22 luglio
+17 giugno
 
 Entrata in vigore
 
-2000 A
 1997 A
 2001 A
 2004 A
 1997 A
 1999 A
 1998 A
+2003 A
 
-6 marzo
 29 gennaio
 17 agosto
 30 giugno
 9 luglio
 18 febbraio
 22 luglio
+17 giugno
 
-2001
 1998
 2002
 2005
 1998
 2000
 1999
+2004
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
 
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi si
-possono consultare sul Sito Internet dell’Organizzazione internazionale per la navigazione
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi inglesi si
+possono consultare sul sito Internet dell’Organizzazione internazionale per la navigazione
 marittima (IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248 e
 http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf od ottenere
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati

@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocole de 1992 du 27 novembre 1992 modifiant la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2005-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20050823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20050823-fr-pdf-a.pdf"
+version: "2007-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20070725/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20070725-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 11 décembre 19951
 Instrument d’adhésion déposé par la Suisse le 4 juillet 1996
 Entré en vigueur pour la Suisse le 4 juillet 1997
 
-(Etat le 15 novembre 2005)
+(Etat le 25 juillet 2007)
 
 Les Parties au présent Protocole,
 Ayant examiné la Convention internationale de 19692 sur la responsabilité civile
@@ -99,7 +99,7 @@ Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
 
 Art. 6
 L’art. V de la Convention de 1969 sur la responsabilité est modifié comme suit:
-1. Le par. 1 est remplacé par le texte ci-après:
+1. Le par. 1 est remplacé par le texte ci-après:6
 ...
 2. Le par. 2 est remplacé par le texte ci-après:
 ...
@@ -123,10 +123,11 @@ L’art. VII de la Convention de 1969 sur la responsabilité est modifié comme 
 remplacés par les mots «à l’Etat qui a délivré ou visé le certificat».
 5. La deuxième phrase du par. 8 est remplacée par le texte ci-après:
 ...
-Art. 8
-L’art. IX de la Convention de 1969 sur la responsabilité est modifié comme suit:
-Le par. 1 est remplacé par le texte ci-après:
-...
+
+6
+
+Nouvelle teneur selon les amendements adoptés par le Comité juridique le 18 oct. 2000 et
+entrés en vigueur le 1er nov. 2003 (RO 2007 3347).
 
 3
 
@@ -134,6 +135,10 @@ Le par. 1 est remplacé par le texte ci-après:
 
 Protection de l’équilibre écologique
 
+Art. 8
+L’art. IX de la Convention de 1969 sur la responsabilité est modifié comme suit:
+Le par. 1 est remplacé par le texte ci-après:
+...
 Art. 9
 Après l’art. XII de la Convention de 1969 sur la responsabilité, deux nouveaux
 articles sont insérés comme suit:
@@ -162,6 +167,9 @@ Signature, ratification, acceptation, approbation et adhésion
 15 janvier 1993 au 14 janvier 1994.
 2. Sous réserve des dispositions du par. 4, tout Etat peut devenir Partie au présent
 Protocole par:
+
+4
+
 a)
 
 signature sous réserve de ratification, acceptation ou approbation suivie de
@@ -171,6 +179,10 @@ b)
 
 adhésion.
 
+Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
+
+0.814.291.2
+
 3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le
 dépôt d’un instrument en bonne et due forme à cet effet auprès du Secrétaire général
 de l’Organisation.
@@ -178,12 +190,6 @@ de l’Organisation.
 d’un Fonds international d’indemnisation pour les dommages dus à la pollution par
 les hydrocarbures, ci-après dénommée la «Convention de 1971 portant création du
 Fonds», ne peut ratifier, accepter ou approuver le présent Protocole ou y adhérer que
-4
-
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
-
-0.814.291.2
-
 s’il ratifie, accepte ou approuve en même temps le Protocole de 1992 modifiant cette
 convention ou s’il y adhère, à moins qu’il dénonce la Convention de 1971 portant
 création du Fonds, avec effet à compter de la date d’entrée en vigueur du présent
@@ -219,16 +225,17 @@ la retirer à tout moment au moyen d’une notification adressée au Secrétaire
 de l’Organisation. Tout retrait ainsi effectué prend effet à la date de la réception de
 la notification, à condition que cet Etat soit considéré comme ayant déposé à cette
 date son instrument de ratification, d’acceptation, d’approbation ou d’adhésion relatif au présent Protocole.
-4. Pour tout Etat qui le ratifie, l’accepte, l’approuve ou y adhère après que les conditions d’entrée en vigueur prévues au par. 1 ont été remplies, le présent Protocole
-entre en vigueur douze mois après la date du dépôt par cet Etat de l’instrument
-approprié.
 
 5
 
 0.814.291.2
-Art. 14
 
 Protection de l’équilibre écologique
+
+4. Pour tout Etat qui le ratifie, l’accepte, l’approuve ou y adhère après que les conditions d’entrée en vigueur prévues au par. 1 ont été remplies, le présent Protocole
+entre en vigueur douze mois après la date du dépôt par cet Etat de l’instrument
+approprié.
+Art. 14
 
 Révision et modification
 
@@ -263,6 +270,13 @@ tient également compte des rapports qui existent entre les limites prévues à 
 par. 1, de la Convention de 1969 sur la responsabilité, telle que modifiée par le
 présent Protocole, et les limites prévues à l’art. 4, par. 4, de la Convention internationale de 1992 portant création d’un Fonds international d’indemnisation pour les
 dommages dus à la pollution par les hydrocarbures.
+
+6
+
+Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
+
+0.814.291.2
+
 6. a)
 
 Aucun amendement visant à modifier les limites de responsabilité en vertu
@@ -277,13 +291,7 @@ Aucune limite ne peut être relevée au point de dépasser un montant correspond
 telle que modifiée par le présent Protocole, majorée de 6 % par an, en intérêt
 composé, à compter du 15 janvier 1993.
 
-6
-
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
-
 c)
-
-0.814.291.2
 
 Aucune limite ne peut être relevée au point de dépasser un montant correspondant au triple de la limite fixée dans la Convention de 1969 sur la responsabilité, telle que modifiée par le présent Protocole.
 
@@ -316,6 +324,13 @@ général de l’Organisation.
 3. La dénonciation prend effet douze mois après la date du dépôt de l’instrument de
 dénonciation auprès du Secrétaire général de l’Organisation ou à l’expiration de
 toute période plus longue qui pourrait être spécifiée dans cet instrument.
+
+7
+
+0.814.291.2
+
+Protection de l’équilibre écologique
+
 4. Entre les Parties au présent Protocole, la dénonciation par l’une quelconque
 d’entre elles de la Convention de 1969 sur la responsabilité en vertu de l’art. XVI de
 ladite convention n’est en aucun cas interprétée comme une dénonciation de la
@@ -324,13 +339,7 @@ Convention de 1969 sur la responsabilité, telle que modifiée par le présent P
 création du Fonds par un Etat qui reste Partie à la Convention de 1971 portant création du Fonds est considérée comme une dénonciation du présent Protocole. Cette
 dénonciation prend effet à la date à laquelle la dénonciation du Protocole de 1992
 modifiant la Convention de 1971 portant création du Fonds prend effet conformément à l’art. 34 de ce protocole.
-
-7
-
-0.814.291.2
 Art. 17
-
-Protection de l’équilibre écologique
 
 Dépositaire
 
@@ -366,15 +375,8 @@ Etats signataires et à tous les Etats qui y adhèrent.
 
 3. Dès l’entrée en vigueur du présent Protocole, le Secrétaire général de l’Organisation en transmet le texte au Secrétariat de l’Organisation des Nations Unies en vue
 de son enregistrement et de sa publication conformément à l’Art. 102 de la Charte
-des Nations Unies6.
-Art. 18
-
-Langues
-
-Le présent Protocole est établi en un seul exemplaire original en langues anglaise,
-arabe, chinoise, espagnole, française et russe, tous les textes faisant également foi.
-
-6
+des Nations Unies7.
+7
 
 8
 
@@ -382,8 +384,14 @@ RS 0.120
 
 Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
 
+Art. 18
+
 0.814.291.2
 
+Langues
+
+Le présent Protocole est établi en un seul exemplaire original en langues anglaise,
+arabe, chinoise, espagnole, française et russe, tous les textes faisant également foi.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé le présent Protocole.
 Fait à Londres, ce vingt-sept novembre mil neuf cent quatre-vingt-douze.
@@ -404,7 +412,7 @@ Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
 
 0.814.291.2
 
-Champ d’application du protocole et de la convention le 23 août 2005
+Champ d’application du protocole et de la convention le 25 juillet 20078
 Etats parties
 
 Ratification
@@ -430,6 +438,7 @@ Bulgarie
 Cambodge
 Cameroun
 Canada
+Cap-Vert
 Chili
 Chine
 Hong Kong
@@ -449,9 +458,6 @@ Espagne
 Estonie
 Fidji
 Finlande
-France
-Gabon
-Géorgie
 
 1er octobre
 30 juin
@@ -473,6 +479,7 @@ Géorgie
 8 juin
 15 octobre
 29 mai
+4 juillet
 29 mai
 5 janvier
 5 janvier
@@ -492,9 +499,8 @@ Géorgie
 8 août
 30 novembre
 24 novembre
-29 septembre
-31 mai
-18 avril
+
+8
 
 Entrée en vigueur
 
@@ -518,6 +524,7 @@ Entrée en vigueur
 2001 A
 2001 A
 1998 A
+2003 A
 2002 A
 1999 A
 1999
@@ -537,9 +544,6 @@ Entrée en vigueur
 2004 A
 1999 A
 1995
-1994
-2002 A
-2000 A
 
 1er octobre
 30 juin
@@ -561,6 +565,7 @@ Entrée en vigueur
 8 juin
 15 octobre
 29 mai
+4 juillet
 29 mai
 5 janvier
 5 janvier
@@ -580,9 +585,6 @@ Entrée en vigueur
 8 août
 30 novembre
 24 novembre
-30 mai
-31 mai
-18 avril
 
 2005
 2006
@@ -604,6 +606,7 @@ Entrée en vigueur
 2002
 2002
 1999
+2004
 2003
 2000
 2000
@@ -623,9 +626,9 @@ Entrée en vigueur
 2005
 2000
 1996
-1996
-2003
-2001
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 11
 
@@ -638,6 +641,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+France
+Gabon
+Géorgie
 Ghana
 Grèce**
 Grenade
@@ -658,6 +664,7 @@ Lettonie
 Liban
 Libéria
 Lituanie
+Luxembourg
 Madagascar
 Malaisie
 Maldives
@@ -665,6 +672,7 @@ Malte
 Maroc
 Maurice**
 Mexique
+Moldova
 Monaco
 Mozambique
 Namibie
@@ -676,13 +684,12 @@ Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
 Pays-Bas
+Pérou
 Philippines
-Pologne
-Portugal
-Qatar
-République dominicaine
-Roumanie
 
+29 septembre
+31 mai
+18 avril
 3 février
 9 octobre
 7 janvier
@@ -703,6 +710,7 @@ Roumanie
 30 mars
 5 octobre
 27 juin
+21 novembre
 21 mai
 9 juin
 20 mai
@@ -710,6 +718,7 @@ Roumanie
 22 août
 6 décembre
 13 mai
+11 octobre
 8 novembre
 26 avril
 18 décembre
@@ -721,17 +730,16 @@ Roumanie
 18 mars
 23 janvier
 15 novembre
+1er septembre
 7 juillet
-21 décembre
-13 novembre
-20 novembre
-24 juin
-27 novembre
 
 12
 
 Entrée en vigueur
 
+1994
+2002 A
+2000 A
 2003 A
 1995
 1998 A
@@ -752,6 +760,7 @@ Entrée en vigueur
 2005 A
 1995 A
 2000 A
+2005 A
 2002 A
 2004 A
 2005 A
@@ -759,6 +768,7 @@ Entrée en vigueur
 2000
 1999 A
 1994 A
+2005 A
 1996
 2002 A
 2002 A
@@ -770,13 +780,12 @@ Entrée en vigueur
 1999 A
 2001 A
 1996 A
+2005 A
 1997 A
-1999
-2001 A
-2001 A
-1999 A
-2000 A
 
+30 mai
+31 mai
+18 avril
 3 février
 9 octobre
 7 janvier
@@ -797,6 +806,7 @@ Entrée en vigueur
 30 mars
 5 octobre
 27 juin
+21 novembre
 21 mai
 9 juin
 20 mai
@@ -804,6 +814,7 @@ Entrée en vigueur
 22 août
 6 décembre
 30 mai
+11 octobre
 8 novembre
 26 avril
 18 décembre
@@ -815,13 +826,12 @@ Entrée en vigueur
 18 mars
 23 janvier
 15 novembre
+1er septembre
 7 juillet
-21 décembre
-13 novembre
-20 novembre
-24 juin
-27 novembre
 
+1996
+2003
+2001
 2004
 1996
 1999
@@ -842,6 +852,7 @@ Entrée en vigueur
 2006
 1996
 2001
+2006
 2003
 2005
 2006
@@ -849,6 +860,7 @@ Entrée en vigueur
 2001
 2000
 1996
+2006
 1997
 2003
 2003
@@ -860,12 +872,8 @@ Entrée en vigueur
 2000
 2002
 1997
+2006
 1998
-2000
-2002
-2002
-2000
-2001
 
 0.814.291.2
 
@@ -876,6 +884,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pologne
+Portugal
+Qatar
+République dominicaine
+Roumanie
 Royaume-Uni*
 Akrotiri et Dhekelia
 Anguilla
@@ -916,10 +929,12 @@ Syrie
 Tanzanie
 Tonga
 Trinité-et-Tobago
-Tunisie
-Turquie* **
-Tuvalu
 
+21 décembre
+13 novembre
+20 novembre
+24 juin
+27 novembre
 29 septembre
 20 février
 20 février
@@ -931,6 +946,11 @@ Tuvalu
 
 Entrée en vigueur
 
+1999
+2001 A
+2001 A
+1999 A
+2000 A
 1994 A
 1998
 1998
@@ -940,6 +960,11 @@ Entrée en vigueur
 1994
 1998
 
+21 décembre
+13 novembre
+20 novembre
+24 juin
+27 novembre
 30 mai
 20 février
 20 février
@@ -949,6 +974,11 @@ Entrée en vigueur
 30 mai
 15 mai
 
+2000
+2002
+2002
+2000
+2001
 1996
 1998
 1998
@@ -1021,9 +1051,6 @@ Entrée en vigueur
 19 novembre
 10 décembre
 6 mars
-29 janvier
-17 août
-30 juin
 
 1998
 2000 A
@@ -1042,9 +1069,6 @@ Entrée en vigueur
 2002 A
 1999 A
 2000 A
-1997 A
-2001 A
-2004 A
 
 20 février
 20 mars
@@ -1063,9 +1087,6 @@ Entrée en vigueur
 19 novembre
 10 décembre
 6 mars
-29 janvier
-17 août
-30 juin
 
 1998
 2001
@@ -1084,10 +1105,6 @@ Entrée en vigueur
 2003
 2000
 2001
-1998
-2002
-2005
-
 13
 
 0.814.291.2
@@ -1099,13 +1116,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Tunisie
+Turquie* **
+Tuvalu
 Uruguay
 Vanuatu
 Venezuela
+Vietnam
 
+29 janvier
+17 août
+30 juin
 9 juillet
 18 février
 22 juillet
+17 juin
 
 *
 **
@@ -1115,16 +1140,28 @@ Venezuela
 Entrée en vigueur
 
 1997 A
+2001 A
+2004 A
+1997 A
 1999 A
 1998 A
+2003 A
 
+29 janvier
+17 août
+30 juin
 9 juillet
 18 février
 22 juillet
+17 juin
 
+1998
+2002
+2005
 1998
 2000
 1999
+2004
 
 Réserves et déclarations.
 Objections.
