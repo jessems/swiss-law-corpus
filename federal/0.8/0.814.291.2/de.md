@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protokoll von 1992 vom 27. November 1992 zur Änderung des Internationalen Übereinkommens von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden (mit Anlage)"
 lang: "de"
-version: "2005-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20050823/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20050823-de-pdf-a.pdf"
+version: "2007-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20070725/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20070725-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19952
 Schweizerische Beitrittsurkunde hinterlegt am 4. Juli 1996
 In Kraft getreten für die Schweiz am 4. Juli 1997
 
-(Stand am 15. November 2005)
+(Stand am 15. Januar 2008)
 
 Die Vertragsparteien dieses Protokolls,
 nach Prüfung des Internationalen Übereinkommens von 19693 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und des Protokolls dazu von 1984,
@@ -61,31 +61,31 @@ Schutz des ökologischen Gleichgewichts
 Art. 2
 Artikel I des Haftungsübereinkommens von 1969 wird wie folgt geändert:6
 1. Nummer 1 wird durch folgenden Wortlaut ersetzt:
-...
+…
 2. Nummer 5 wird durch folgenden Wortlaut ersetzt:
-...
+…
 3. Nummer 6 wird durch folgenden Wortlaut ersetzt:
-...
+…
 4. Nummer 8 wird durch folgenden Wortlaut ersetzt:
-...
+…
 5. Nummer 9 wird durch folgenden Wortlaut ersetzt:
-...
+…
 6. Nach Nummer 9 wird eine neue Nummer eingefügt, die wie folgt lautet:
-...
+…
 Art. 3
 Artikel II des Haftungsübereinkommens von 1969 wird durch folgenden Wortlaut
 ersetzt:
-...
+…
 Art. 4
 Artikel III des Haftungsübereinkommens von 1969 wird wie folgt geändert:
 1. Absatz 1 wird durch folgenden Wortlaut ersetzt:
-...
+…
 2. Absatz 4 wird durch folgenden Wortlaut ersetzt:
-...
+…
 Art. 5
 Artikel IV des Haftungsübereinkommens von 1969 wird durch folgenden Wortlaut
 ersetzt:
-...
+…
 
 6
 
@@ -99,34 +99,35 @@ Zivilrechtliche Haftung für Ölverschmutzungsschäden
 
 Art. 6
 Artikel V des Haftungsübereinkommens von 1969 wird wie folgt geändert:
-1. Absatz 1 wird durch folgenden Wortlaut ersetzt:
-...
+1. Absatz 1 wird durch folgenden Wortlaut ersetzt:7
+…
 2. Absatz 2 wird durch folgenden Wortlaut ersetzt:
-...
+…
 3. Absatz 3 wird durch folgenden Wortlaut ersetzt:
-...
+…
 4. Absatz 9 wird durch folgenden Wortlaut ersetzt:
-...
+…
 5. Absatz 10 wird durch folgenden Wortlaut ersetzt:
-...
+…
 6. Absatz 11 Satz 2 wird durch folgenden Wortlaut ersetzt:
-...
+…
 Art. 7
 Artikel VII des Haftungsübereinkommens von 1969 wird wie folgt geändert:
 1. Absatz 2 Sätze 1 und 2 werden durch folgenden Wortlaut ersetzt:
-...
+…
 2. Absatz 4 wird durch folgenden Wortlaut ersetzt:
-...
+…
 3. Absatz 7 Satz 1 wird durch folgenden Wortlaut ersetzt:
-...
+…
 4. In Absatz 7 Satz 2 werden die Worte «den Staat des Schiffsregisters» durch die
-Worte «... » ersetzt.
+Worte «… » ersetzt.
 5. Absatz 8 Satz 2 wird durch folgenden Wortlaut ersetzt:
-...
-Art. 8
-Artikel IX des Haftungsübereinkommens von 1969 wird wie folgt geändert:
-Absatz 1 wird durch folgenden Wortlaut ersetzt:
-...
+…
+
+7
+
+Fassung gemäss der Änd. der Haftungsgrenze vom 18. Okt. 2000, in Kraft seit
+1. Nov. 2003 (AS 2007 3347).
 
 3
 
@@ -134,13 +135,17 @@ Absatz 1 wird durch folgenden Wortlaut ersetzt:
 
 Schutz des ökologischen Gleichgewichts
 
+Art. 8
+Artikel IX des Haftungsübereinkommens von 1969 wird wie folgt geändert:
+Absatz 1 wird durch folgenden Wortlaut ersetzt:
+…
 Art. 9
 Nach Artikel XII des Haftungsübereinkommens von 1969 werden zwei neue Artikel
 wie folgt eingefügt:
 Artikel XIIbis
-...
+…
 Artikel XIIter
-...
+…
 Art. 10
 Das dem Haftungsübereinkommen von 1969 beigefügte Muster einer Bescheinigung
 wird durch das diesem Protokoll beigefügte Muster ersetzt.
@@ -163,8 +168,7 @@ für alle Staaten zur Unterzeichnung auf.
 werden,
 a)
 
-indem er es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
-unterzeichnet und danach ratifiziert, annimmt oder genehmigt oder
+indem er es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnet und danach ratifiziert, annimmt oder genehmigt oder
 
 b)
 
@@ -172,17 +176,17 @@ indem er ihm beitritt.
 
 (3) Ratifikation, Annahme, Genehmigung oder Beitritt erfolgt durch Hinterlegung
 einer förmlichen Urkunde beim Generalsekretär der Organisation.
-(4) Jeder Vertragsstaat des Internationalen Übereinkommens von 1971 über die
-Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden, im folgenden als «Fondsübereinkommen von 1971» bezeichnet, kann
-dieses Protokoll nur ratifizieren, annehmen, genehmigen oder ihm beitreten, wenn er
-gleichzeitig das Protokoll von 1992 zu dem genannten Übereinkommen ratifiziert,
-annimmt, genehmigt oder ihm beitritt, es sei denn, er kündigt das Fondsüberein4
+4
 
 Zivilrechtliche Haftung für Ölverschmutzungsschäden
 
 0.814.291.2
 
-kommen von 1971 mit Wirkung von dem Tag, an dem das vorliegende Protokoll für
+(4) Jeder Vertragsstaat des Internationalen Übereinkommens von 1971 über die
+Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden, im folgenden als «Fondsübereinkommen von 1971» bezeichnet, kann
+dieses Protokoll nur ratifizieren, annehmen, genehmigen oder ihm beitreten, wenn er
+gleichzeitig das Protokoll von 1992 zu dem genannten Übereinkommen ratifiziert,
+annimmt, genehmigt oder ihm beitritt, es sei denn, er kündigt das Fondsübereinkommen von 1971 mit Wirkung von dem Tag, an dem das vorliegende Protokoll für
 diesen Staat in Kraft tritt.
 (5) Ein Staat, der Vertragspartei dieses Protokolls, aber nicht Vertragspartei des
 Haftungsübereinkommens von 1969 ist, ist durch die Bestimmungen des Haftungsübereinkommens von 1969 in der durch dieses Protokoll geänderten Fassung im
@@ -214,18 +218,17 @@ diesem Tag hinterlegt.
 beitritt, nachdem die Voraussetzungen in Absatz 1 für das Inkrafttreten erfüllt sind,
 tritt dieses Protokoll zwölf Monate nach dem Tag in Kraft, an dem dieser Staat die
 entsprechende Urkunde hinterlegt hat.
-Art. 14
-
-Revision und Änderung
-
-(1) Die Organisation kann eine Konferenz zur Revision oder Änderung des Haftungsübereinkommens von 1992 einberufen.
 
 5
 
 0.814.291.2
+Art. 14
 
 Schutz des ökologischen Gleichgewichts
 
+Revision und Änderung
+
+(1) Die Organisation kann eine Konferenz zur Revision oder Änderung des Haftungsübereinkommens von 1992 einberufen.
 (2) Die Organisation hat eine Konferenz der Vertragsstaaten zur Revision oder
 Änderung des Haftungsübereinkommens von 1992 einzuberufen, wenn mindestens
 ein Drittel der Vertragsstaaten dies verlangt.
@@ -237,8 +240,7 @@ Art. 15
 vorgesehen sind, vom Generalsekretär allen Mitgliedern der Organisation und allen
 Vertragsstaaten übermittelt.
 (2) Jede vorgeschlagene und auf die obige Weise übermittelte Änderung wird dem
-Rechtsausschuss der Organisation frühestens sechs Monate nach dem Tag der
-Übermittlung zur Beratung vorgelegt.
+Rechtsausschuss der Organisation frühestens sechs Monate nach dem Tag der Übermittlung zur Beratung vorgelegt.
 (3) Alle Vertragsstaaten des Haftungsübereinkommens von 1969 in der durch dieses
 Protokoll geänderten Fassung, gleichviel ob sie Mitglieder der Organisation sind
 oder nicht, sind berechtigt, an dem Verfahren des Rechtsausschusses zur Beratung
@@ -260,26 +262,24 @@ frühestens am 15. Januar 1998 und frühestens fünf Jahre nach dem Tag des
 Inkrafttretens einer früheren Änderung auf Grund dieses Artikels beraten
 werden. Vor Inkrafttreten dieses Protokolls darf eine Änderung auf Grund
 dieses Artikels nicht beraten werden.
+b)
 
 6
 
-b)
+Ein Höchstbetrag darf nicht so weit erhöht werden, dass er einen Betrag übersteigt, der dem im Haftungsübereinkommen von 1969 in der durch dieses
+Protokoll geänderten Fassung festgesetzten Höchstbetrag, zuzüglich 6 v. H.
+pro Jahr, errechnet nach dem Zinseszinsprinzip vom 15. Januar 1993 an, entspricht.
 
-Ein Höchstbetrag darf nicht so weit erhöht werden, dass er einen Betrag
-übersteigt, der dem im Haftungsübereinkommen von 1969 in der durch dieses Protokoll geänderten Fassung festgesetzten Höchstbetrag, zuzüglich
-6 v. H. pro Jahr, errechnet nach dem Zinseszinsprinzip vom 15. Januar 1993
-an, entspricht.
+Zivilrechtliche Haftung für Ölverschmutzungsschäden
 
 c)
+
+0.814.291.2
 
 Ein Höchstbetrag darf nicht so weit erhöht werden, dass er einen Betrag
 übersteigt, der dem Dreifachen des im Haftungsübereinkommen von 1969 in
 der durch dieses Protokoll geänderten Fassung festgesetzten Höchstbetrags
 entspricht.
-
-Zivilrechtliche Haftung für Ölverschmutzungsschäden
-
-0.814.291.2
 
 (7) Die Organisation notifiziert allen Vertragsstaaten jede nach Absatz 4 beschlossene Änderung. Die Änderung gilt nach Ablauf einer Frist von achtzehn Monaten
 nach dem Tag der Notifikation als angenommen, sofern nicht innerhalb dieser Frist
@@ -316,18 +316,18 @@ durch dieses Protokoll geänderten Fassung ausgelegt.
 durch einen Staat, der Vertragspartei des Fondsübereinkommens von 1971 bleibt,
 gilt als Kündigung des vorliegenden Protokolls. Die Kündigung wird an dem Tag
 wirksam, an dem die Kündigung des Protokolls von 1992 zum Fondsübereinkommen von 1971 nach Artikel 34 jenes Protokolls wirksam wird.
+
+7
+
+0.814.291.2
 Art. 17
+
+Schutz des ökologischen Gleichgewichts
 
 Verwahrer
 
 (1) Dieses Protokoll und alle nach Artikel 15 angenommenen Änderungen werden
 beim Generalsekretär der Organisation hinterlegt.
-7
-
-0.814.291.2
-
-Schutz des ökologischen Gleichgewichts
-
 (2) Der Generalsekretär der Organisation
 a)
 
@@ -356,14 +356,14 @@ b)
 
 (3) Sobald dieses Protokoll in Kraft tritt, übermittelt der Generalsekretär der Organisation dem Sekretariat der Vereinten Nationen den Wortlaut des Protokolls zur
 Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten
-Nationen7.
+Nationen8.
 Art. 18
 
 Sprachen
 
 Dieses Protokoll ist in einer Urschrift in arabischer, chinesischer, englischer, französischer, russischer und spanischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
-7
+8
 
 8
 
@@ -384,7 +384,7 @@ Geschehen zu London am 27. November 1992.
 Schutz des ökologischen Gleichgewichts
 
 Anlage
-...
+…
 
 10
 
@@ -393,13 +393,11 @@ Anlage
 Zivilrechtliche Haftung für Ölverschmutzungsschäden
 
 Geltungsbereich des Protokolls und des Übereinkommens am
-23. August 2005
+15. Januar 20089
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-
-In-Kraft-Treten
 
 Ägypten
 Albanien
@@ -440,7 +438,6 @@ Indonesien
 Irland*
 Island
 Israel
-Italien
 
 21. April
 1995 B 30. Mai
@@ -518,7 +515,10 @@ Italien
 13. November 1998 B 13. November
 21. Oktober
 2004 B 21. Oktober
-16. September 1999 B 16. September
+
+9
+
+Inkrafttreten
 
 1996
 2006
@@ -559,7 +559,9 @@ Italien
 1998
 1999
 2005
-2000
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 11
 
@@ -572,11 +574,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Italien
 Jamaika
 Japan
 Kambodscha
 Kamerun
 Kanada
+Kap Verde
 Katar
 Kenia
 Kolumbien
@@ -589,6 +593,7 @@ Lettland
 Libanon
 Liberia
 Litauen
+Luxemburg
 Madagaskar
 Malaysia
 Malediven
@@ -597,6 +602,7 @@ Marokko
 Marshallinseln
 Mauritius**
 Mexiko
+Moldau
 Monaco
 Mosambik
 Namibia
@@ -608,14 +614,13 @@ Oman
 Pakistan
 Panama
 Papua-Neuguinea
+Peru
 Philippinen
 Polen
 Portugal
 Rumänien
-Russland*
-Salomoninseln
-Samoa
 
+16. September 1999 B 16. September
 6. Juni
 1997 B 6. Juni
 24. August
@@ -626,6 +631,8 @@ Samoa
 2001 B 15. Oktober
 29. Mai
 1998 B 29. Mai
+4. Juli
+2003 B 4. Juli
 20. November 2001 B 20. November
 2. Februar
 2000 B 2. Februar
@@ -648,6 +655,7 @@ Samoa
 1995 B 5. Oktober
 27. Juni
 2000 B 27. Juni
+21. November 2005 B 21. November
 21. Mai
 2002 B 21. Mai
 9. Juni
@@ -664,6 +672,8 @@ Samoa
 6. Dezember 1999 B 6. Dezember
 13. Mai
 1994 B 30. Mai
+11. Oktober
+2005 B 11. Oktober
 8. November 1996
 8. November
 26. April
@@ -686,28 +696,25 @@ Samoa
 1999 B 18. März
 23. Januar
 2001 B 23. Januar
+1. September 2005 B 1. September
 7. Juli
 1997 B 7. Juli
 21. Dezember 1999
 21. Dezember
 13. November 2001 B 13. November
 27. November 2000 B 27. November
-20. März
-2000 B 20. März
-30. Juni
-2004 B 30. Juni
-1. Februar
-2002 B 1. Februar
 
 12
 
-In-Kraft-Treten
+Inkrafttreten
 
+2000
 1998
 1996
 2002
 2002
 1999
+2004
 2002
 2001
 2002
@@ -720,6 +727,7 @@ In-Kraft-Treten
 2006
 1996
 2001
+2006
 2003
 2005
 2006
@@ -728,6 +736,7 @@ In-Kraft-Treten
 1996
 2000
 1996
+2006
 1997
 2003
 2003
@@ -739,13 +748,11 @@ In-Kraft-Treten
 2006
 2000
 2002
+2006
 1998
 2000
 2002
 2001
-2001
-2005
-2003
 
 0.814.291.2
 
@@ -756,8 +763,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Russland*
+Salomoninseln
+Samoa
 Saudi-Arabien
 Schweden
 Schweiz
@@ -800,6 +810,12 @@ Jersey
 Kaimaninseln
 Montserrat
 
+20. März
+2000 B 20. März
+30. Juni
+2004 B 30. Juni
+1. Februar
+2002 B 1. Februar
 23. Mai
 2005 B 23. Mai
 25. Mai
@@ -859,6 +875,9 @@ Montserrat
 1998
 20. Februar
 
+2001
+2005
+2003
 2006
 1996
 1997
@@ -931,53 +950,52 @@ Montserrat
 1996
 1998
 1996
-
 13
 
 0.814.291.2
 
 Vertragsstaaten
 
-Pitcairn-Inseln (Ducie,
-Oeno, Henderson und
-Pitcairn)
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-Turks- und Caicosinseln
-Zypern
-*
-**
-
-14
-
 Schutz des ökologischen Gleichgewichts
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
-
-20. Februar
-
-1998
-
-20. Februar
-
-1998
-
+Pitcairn-Inseln (Ducie,
+Oeno, Henderson und Pitcairn) 20. Februar
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
 15. Mai
+Turks- und Caicosinseln
 20. Februar
+Vietnam
+17. Juni
+Zypern
 12. Mai
+*
+**
+
+14
+
+Inkrafttreten
+
+1998
+
+20. Februar
+
+1998
 
 1998
 15. Mai
 1998
 20. Februar
+2003 B 17. Juni
 1997 B 12. Mai
 
 1998
 1998
+2004
 1998
 
 Vorbehalte und Erklärungen.
