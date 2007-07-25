@@ -4,8 +4,8 @@ sr: "0.747.356.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144"
 title: "Convention d'Athènes de 1974 relative au transport par mer de passagers et de leurs bagages, du 13 décembre 1974"
 lang: "fr"
-version: "2004-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20040903/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20040903-fr-pdf-a.pdf"
+version: "2007-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20070726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20070726-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Texte original
 
 Convention d’Athènes de 1974
 relative au transport par mer de passagers
-et de leurs bagages
+et de leurs bagages1
 Conclue à Athènes le 13 décembre 1974
-Approuvée par l’Assemblée fédérale le 20 mars 19871
+Approuvée par l’Assemblée fédérale le 20 mars 19872
 Instrument de ratification déposé par la Suisse le 15 décembre 1987
 Entrée en vigueur pour la Suisse le 14 mars 1988
 
-(Etat le 15 mars 2005)
+(Etat le 26 juillet 2007)
 
 Les Etats parties à la présente Convention,
 ayant reconnu l’utilité de fixer d’un commun accord certaines règles en matière de
@@ -43,7 +43,8 @@ par lui ou par un transporteur substitué;
 b)
 
 «transporteur substitué» désigne une personne autre que le transporteur, que
-ce soit le propriétaire, l’affréteur ou l’exploitant d’un navire, qui assure effectivement la totalité ou une partie du transport;
+ce soit le propriétaire, l’affréteur ou l’exploitant d’un navire, qui assure
+effectivement la totalité ou une partie du transport;
 
 2. «contrat de transport» signifie un contrat conclu par un transporteur ou pour son
 compte pour le transport par mer d’un passager ou, le cas échéant, d’un passager et
@@ -63,6 +64,9 @@ non régi par la présente Convention;
 
 RO 1988 1144; FF 1986 II 741
 1
+Voir aussi les modifications selon le prot. du 19 nov. 1976, entré en vigueur pour la
+Suisse le 30 avril 1989 (RS 0.747.356.11).
+2
 RO 1988 1143
 
 1
@@ -95,16 +99,15 @@ de conflits du travail;
 8. «transport» concerne les périodes suivantes:
 a)
 
-en ce qui concerne le passager et/ou ses bagages de cabine, la période pendant laquelle le passager et ses bagages de cabine se trouvent à bord du navire ou en cours d’embarquement ou de débarquement, et la période pendant
-laquelle ceux-ci sont transportés par eau du quai au navire ou vice-versa, si
-le prix de ce transport est compris dans celui du billet ou si le bâtiment utilisé pour ce transport accessoire a été mis à la disposition du passager par le
-transporteur. Toutefois, le transport ne comprend pas, en ce qui concerne le
-passager, la période pendant laquelle il se trouve dans une gare maritime, ou
-sur un quai ou autre installation portuaire;
+en ce qui concerne le passager et/ou ses bagages de cabine, la période pendant laquelle le passager et ses bagages de cabine se trouvent à bord du
+navire ou en cours d’embarquement ou de débarquement, et la période pendant laquelle ceux-ci sont transportés par eau du quai au navire ou viceversa, si le prix de ce transport est compris dans celui du billet ou si le bâtiment utilisé pour ce transport accessoire a été mis à la disposition du passager par le transporteur. Toutefois, le transport ne comprend pas, en ce qui
+concerne le passager, la période pendant laquelle il se trouve dans une gare
+maritime, ou sur un quai ou autre installation portuaire;
 
 b)
 
-en ce qui concerne les bagages de cabine, également la période pendant laquelle le passager se trouve dans une gare maritime ou sur un quai ou autre
+en ce qui concerne les bagages de cabine, également la période pendant
+laquelle le passager se trouve dans une gare maritime ou sur un quai ou autre
 installation portuaire si ces bagages ont été pris en charge par le transporteur
 ou son préposé ou mandataire et n’ont pas encore été rendus au passager;
 
@@ -119,10 +122,10 @@ où ils ont été rendus par le transporteur, son préposé ou son mandataire;
 destination sont, selon le contrat de transport, situés dans deux Etats différents ou
 dans un seul Etat si, selon le contrat de transport ou l’itinéraire prévu, il y a un port
 d’escale intermédiaire dans un autre Etat;
-10. «Organisation» désigne l’Organisation2 intergouvernementale consultative de la
+10. «Organisation» désigne l’Organisation3 intergouvernementale consultative de la
 navigation maritime.
 
-2
+3
 
 2
 
@@ -140,7 +143,8 @@ Champ d’application
 1. La présente Convention s’applique à tout transport international lorsque:
 a)
 
-le navire bat le pavillon d’un Etat partie à la présente Convention ou est immatriculé dans un tel Etat, ou
+le navire bat le pavillon d’un Etat partie à la présente Convention ou est
+immatriculé dans un tel Etat, ou
 
 b)
 
@@ -203,7 +207,8 @@ Art. 5
 Biens de valeur
 
 Le transporteur n’est pas responsable en cas de perte ou de dommages survenus à
-des espèces, des titres négociables, de l’or, de l’argenterie, de la joaillerie, des bijoux, des objets d’art ou d’autre biens de valeur, sauf si ces biens de valeur ont été
+des espèces, des titres négociables, de l’or, de l’argenterie, de la joaillerie, des
+bijoux, des objets d’art ou d’autre biens de valeur, sauf si ces biens de valeur ont été
 déposés auprès du transporteur qui a convenu de les garder en sûreté, le transporteur
 étant dans ce cas responsable a concurrence de la limite fixée au par. 3 de l’art. 8, à
 moins qu’une limite plus élevée n’ait été fixée d’un commun accord conformément
@@ -221,107 +226,48 @@ Art. 7
 Limite de responsabilité en cas de lésions corporelles
 
 1. La responsabilité du transporteur en cas de mort ou de lésions corporelles d’un
-passager est limitée, dans tous les cas, à 46 666 unités de compte par transport. Si,
-d’après la loi du tribunal saisi, l’indemnité peut être fixée sous forme de rente, le
-capital de la rente ne peut dépasser cette limite.3
+passager est limitée, dans tous les cas, à un montant de 700 000 francs par transport.
+Si, d’après la loi du tribunal saisi, l’indemnité peut être fixée sous forme de rente, le
+capital de la rente ne peut dépasser cette limite.
 2. Nonobstant les dispositions du par. 1 du présent article, la législation nationale de
 tout Etat partie à la présente convention peut fixer, pour les transporteurs qui sont
 ses ressortissants, une limite de responsabilité per capita plus élevée.
-Art. 84
+Art. 8
 
 Limite de responsabilité en cas de perte ou de dommages
 survenus aux bagages
 
 1. La responsabilité du transporteur en cas de perte ou de dommages survenus aux
-bagages de cabine est limitée, dans tout les cas, à 833 unités de compte par passager
-et par transport.
-3
-4
+bagages de cabine est limitée, dans tout les cas, à un montant de 12 500 francs par
+passager et par transport.
+2. La responsabilité du transporteur en cas de perte ou de dommages survenus aux
+véhicules, y compris tous les bagages transportés dans le véhicule ou sur celui-ci, est
+limitée, dans tous les cas, à 50 000 francs par véhicule et par transport.
 
 4
-
-Nouvelle teneur selon l’art. II ch. 1 du Prot. du 19. nov. 1976 entré en vigueur
-le 30 avril 1989 (RS 0.747.356.11).
-Nouvelle teneur selon l’art. II ch. 2 du prot. du 19. nov. 1976 entré en vigueur
-le 30 avril 1989 (RS 0.747.356.11).
 
 Transport par mer de passagers et de leurs bagages
 
 0.747.356.1
 
-2. La responsabilité du transporteur en cas de perte ou de dommages survenus aux
-véhicules, y compris tous les bagages transportés dans le véhicule ou sur celui-ci, est
-limitée, dans tous les cas, à 3333 unités de compte par véhicule et par transport.
 3. La responsabilité du transporteur, en cas de perte ou de dommages survenus aux
-bagages autre que ceux visés aux par. 1 et 2 du présent article, est limitée, dans tous
-les cas, à 1200 unités de compte par passager et par transport.
-4. Le transporteur et le passager peuvent convenir que la responsabilité du transporteur ne sera engagée que sous déduction d’une franchise qui ne dépassera pas 117
-unités de compte en cas de dommages causés à un véhicule et 13 unités de compte
-par passager en cas de perte ou de dommages survenus à d’autres bagages. Cette
-somme sera déduite du moment de la perte ou du dommage.
-Art. 95
+bagages autres que ceux visés aux paragraphes 1 et 2 du présent article, est limitée,
+dans tous les cas, à 18 000 francs par passager et par transport.
+4. Le transporteur et le passager peuvent convenir que la responsabilité du transporteur ne sera engagée que sous déduction d’une franchise qui ne dépassera pas 1750
+francs en cas de dommages causés à un véhicule et 200 francs par passager en cas de
+perte ou de dommages survenus à d’autres bagages. Cette somme sera déduite du
+moment de la perte ou du dommage.
+Art. 9
 
-Unité de compte ou unité monétaire et conversion
+Unité monétaire et conversion
 
-1. L’unité de compte mentionnée dans la présente Convention est le Droit de tirage
-spécial tel que défini par le Fonds monétaire international. Les montants mentionnés
-aux art. 7 et 8 sont convertis dans la monnaie nationale de l’Etat dont relève le
-tribunal saisi du litige sur la base de la valeur de cette monnaie à la date du jugement
-ou à la date adoptée d’un commun accord par les parties. La valeur, en Droit de
-tirage spécial, de la monnaie nationale d’un Etat qui est membre du Fonds monétaire
-international, est calculée selon la méthode d’évaluation appliquée par le Fonds
-monétaire international à la date en question pour ses propres opérations et transactions. La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat qui
-n’est pas membre du Fonds monétaire international, est calculée de la façon déterminée par cet Etat.
-2. Toutefois, un Etat qui n’est pas membre du Fonds monétaire international ou dont
-la législation ne permet pas d’appliquer les disposition du par. 1 du présent article
-peut, au moment de la ratification ou de l’adhésion, ou à tout moment par la suite,
-déclarer que les limites de la responsabilité prévues dans la présente Convention et
-applicables sur son territoire sont fixées de la manière suivante:
-a)
-
-en ce qui concerne le paragraphe 1 de l’art. 7, 700 000 unités monétaires;
-
-b)
-
-en ce qui concerne le paragraphe 1 de l’art. 8, 12 500 unités monétaires;
-
-c)
-
-en ce qui concerne le paragraphe 2 de l’art. 8, 50 000 unités monétaires;
-
-d)
-
-en ce qui concerne le paragraphe 3 de l’art. 8, 18 000 unités monétaires;
-
-e)
-
-en ce qui concerne le par. 4 de l’art. 8, la franchise ne dépassera pas 1750
-unités monétaires en cas de dommages causés à un véhicule et 200 unités
-monétaires par passager en cas de perte ou de dommages survenus à d’autre
-bagages.
-
-L’unité monétaire visée dans le présent paragraphe correspond à soixante-cinq
-milligrammes et demi d’or au titre de neuf cent millièmes de fin. La conversion en
-
-5
-
-Nouvelle teneur selon l’art. II ch. 3 du Prot. du 19 nov. 1976 entré en vigueur
-le 30 avril 1989 (RS 0.747.356.11).
-
-5
-
-0.747.356.1
-
-Navigation
-
-monnaie nationale des montants indiqués dans le présent paragraphe s’effectue
-conformément à la législation de l’Etat en cause.
-3. Le calcul mentionné à la dernière phrase du paragraphe 1 et la conversion mentionnée au par. 2 doivent être faits de façon à exprimer en monnaie nationale de
-l’Etat la même valeur réelle, dans la mesure du possible, que celle exprimée en
-unités de compte aux art. 7 et 8. Lors du dépôt d’un instrument visé à l’art. III et
-chaque fois qu’un changement se produit dans leur méthode de calcul ou dans la
-valeur de leur monnaie nationale par rapport à l’unité de compte ou à l’unité monétaire, les Etats communiquent au dépositaire leur méthode de calcul conformément
-au par. 1, ou les résultats de la conversion conformément au par. 2, selon le cas.
+1. Le franc mentionné dans la présente Convention est considéré comme une unité
+constituée par 65,5 milligrammes d'or au titre de 900 millièmes de fin.
+2. Les montants visés aux articles 7 et 8 sont convertis en la monnaie de l'Etat dont
+relève le tribunal saisi du litige sur la base de la parité officielle de cette monnaie par
+rapport à l'unité définie au paragraphe 1 du présent article, à la date du jugement ou
+à la date adoptée d'un commun accord par les parties. En l'absence de parité officielle, l'autorité compétente de l'Etat intéressé détermine ce qu'elle considère comme
+la parité officielle à adopter aux fins d'application de la présente Convention.
 Art. 10
 
 Dispositions supplémentaires relatives aux limites de responsabilité
@@ -350,6 +296,13 @@ d’un passager ou de perte ou de dommages survenus à ses bagages.
 2. En ce qui concerne le transport exécuté par un transporteur substitué, le montant
 total de la réparation qui peut être obtenu de transporteur et du transporteur substitué, ainsi que de leurs préposés et mandataires agissant dans l’exercice de leurs
 fonctions, ne peut dépasser l’indemnité la plus élevée qui peut être mise à la charge
+
+5
+
+0.747.356.1
+
+Navigation
+
 soit du transporteur, soit du transporteur substitué, en vertu de la présente convention, sous réserve qu’aucune des personnes mentionnées ne puisse être tenue pour
 responsable au-delà de la limite qui lui est applicable.
 3. Dans tous les cas où le préposé ou mandataire du transporteur ou du transporteur
@@ -357,14 +310,7 @@ substitué peut, en vertu de l’art. 11 de la présente Convention, se prévalo
 limites de responsabilité visées aux art. 7 et 8, le montant total de la réparation qui
 peut être obtenu du transporteur ou, le cas échéant, du transporteur substitué et de
 préposé ou mandataire ne peut dépasser ces limites.
-
-6
-
-Transport par mer de passagers et de leurs bagages
-
 Art. 13
-
-0.747.356.1
 
 Déchéance de droit d’invoquer les limites de responsabilité
 
@@ -393,7 +339,8 @@ a)
 dans le cas de dommages apparents causés à des bagages:
 i) pour les bagages de cabine, avant le débarquement du passager ou au
 moment de ce débarquement;
-ii) pour tous autres bagages, avant leur livraison ou au moment de cette livraison;
+ii) pour tous autres bagages, avant leur livraison ou au moment de cette
+livraison;
 
 b)
 
@@ -404,7 +351,13 @@ livraison ou la date à la laquelle la livraison aurait dû avoir lieu.
 2. Faute de se conformer aux dispositions du présent article, le passager est présumé, sauf preuve contraire, avoir reçu ses bagages en bon état.
 3. Les notifications écrites sont inutiles si l’état des bagages a fait l’objet d’un
 constat ou d’une inspection contradictoire au moment de leur réception.
+6
+
+Transport par mer de passagers et de leurs bagages
+
 Art. 16
+
+0.747.356.1
 
 Délai de prescription pour les actions en responsabilité
 
@@ -416,16 +369,12 @@ a)
 dans le cas de lésions corporelles, à partir de la date du débarquement du
 passager;
 
-7
-
-0.747.356.1
-
-Navigation
-
 b)
 
-dans le cas d’un décès survenu au cours du transport, à partir de la date à laquelle le passager aurait dû être débarqué et, dans le cas de lésions corporelles s’étant produites au cours du transport et ayant entraîne le décès du passager après son débarquement, à partir de la date du décès; le délai ne peut
-toutefois dépasser trois ans à compter de la date du débarquement;
+dans le cas d’un décès survenu au cours du transport, à partir de la date à
+laquelle le passager aurait dû être débarqué et, dans le cas de lésions corporelles s’étant produites au cours du transport et ayant entraîne le décès du
+passager après son débarquement, à partir de la date du décès; le délai ne
+peut toutefois dépasser trois ans à compter de la date du débarquement;
 
 c)
 
@@ -469,7 +418,13 @@ siège de son activité et est soumis à la juridiction de cet Etat.
 
 2. Après l’événement qui a causé le dommage, les parties peuvent convenir de la
 juridiction ou du tribunal arbitral auquel le litige sera soumis.
+
+7
+
+0.747.356.1
 Art. 18
+
+Navigation
 
 Nullité de clauses contractuelles
 
@@ -479,13 +434,6 @@ et tendant à exonérer le transporteur de sa responsabilité envers le passager
 établir une limite de responsabilité inférieure à celle fixée par la présente Convention, sauf celle prévue au par. 4 de l’art. 8, ou à renverser le fardeau de la preuve qui
 incombe au transporteur, ou qui aurait pour effet de restreindre le choix spécifié au
 par. 1 de l’art. 17, est nulle et non avenue; mais la nullité de cette stipulation
-
-8
-
-Transport par mer de passagers et de leurs bagages
-
-0.747.356.1
-
 n’entraîne pas la nullité du contrat de transport, qui demeure soumis aux dispositions
 de la présente Convention.
 Art. 19
@@ -500,7 +448,8 @@ Art. 20
 
 Dommage nucléaire
 
-Nul ne peut être tenu pour responsable d’un dommage causé par un accident nucléaire en vertu de la présente convention:
+Nul ne peut être tenu pour responsable d’un dommage causé par un accident
+nucléaire en vertu de la présente convention:
 a)
 
 si l’exploitant d’une installation nucléaire est responsable de ce dommage en
@@ -531,22 +480,22 @@ Déclaration de non-application
 son acceptation ou de son approbation, toute Partie peut déclarer par écrit qu’elle
 n’appliquera pas les dispositions de la présente convention, lorsque le passager et le
 transporteur sont des ressortissants de cette Partie.
-2. Toute déclaration faite en vertu du paragraphe 1 du présent article peut être retirée
-à tout moment au moyen d’une notification écrite adressée au Secrétaire général de
-l’Organisation.
+
+8
+
+Transport par mer de passagers et de leurs bagages
+
+0.747.356.1
+
+2. Toute déclaration faite en vertu du paragraphe 1 du présent article peut être
+retirée à tout moment au moyen d’une notification écrite adressée au Secrétaire
+général de l’Organisation.
 Art. 23
 
 Signature, ratification et adhésion
 
 1. La présente Convention est ouverte à la signature au siège de l’Organisation
 jusqu’au 31 décembre 1975 et reste ensuite ouverte à l’adhésion.
-
-9
-
-0.747.356.1
-
-Navigation
-
 2. Les Etats peuvent devenir Parties à la présente convention par:
 a)
 
@@ -561,8 +510,8 @@ c)
 
 adhésion.
 
-3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt
-d’un instrument en bonne et due forme auprès du Secrétaire général de l’Organisation.
+3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le
+dépôt d’un instrument en bonne et due forme auprès du Secrétaire général de l’Organisation.
 Art. 24
 
 Entrée en vigueur
@@ -583,26 +532,27 @@ Partie.
 2. La dénonciation s’effectue par le dépôt d’un instrument auprès du Secrétaire
 général de l’Organisation qui informe toutes les autres Parties de la réception de
 l’instrument de dénonciation et de la date à laquelle cet instrument a été déposé.
-3. La dénonciation prend effet un an après la date du dépôt de l’instrument de dénonciation ou à l’expiration de toute période plus longue qui pourrait y être spécifiée.
+3. La dénonciation prend effet un an après la date du dépôt de l’instrument de
+dénonciation ou à l’expiration de toute période plus longue qui pourrait y être spécifiée.
 Art. 26
 
 Révision et amendement
 
 1. L’Organisation peut convoquer une conférence ayant pour objet de réviser ou
 d’amender la présente Convention.
+
+9
+
+0.747.356.1
+
+Navigation
+
 2. L’Organisation convoque une conférence des Parties à la présente Convention
 ayant pour objet de la réviser ou de l’amender à la demande du tiers au moins des
 Parties.
 3. Tout Etat qui devient Partie à la présente Convention après l’entrée en vigueur
 d’un amendement adopté par une conférence convoquée conformément aux dispositions du présent article est lié par la Convention modifiée.
-
-10
-
-Transport par mer de passagers et de leurs bagages
-
 Art. 27
-
-0.747.356.1
 
 Dépositaire
 
@@ -623,7 +573,7 @@ transmet des copies certifiées conformes de la présente Convention à tous les
 Etats signataires de cette Convention et à tous les Etats qui y ont adhéré.
 
 3. Dès l’entrée en vigueur de la présente Convention, le Secrétaire général de
-l’Organisation en transmet une copie certifiée conforme au Secrétariat de l’Organisation des Nation Unies en vue de son enregistrement et de sa publication conformément à l’Article 102 de la Charte des Nations Unies6.
+l’Organisation en transmet une copie certifiée conforme au Secrétariat de l’Organisation des Nation Unies en vue de son enregistrement et de sa publication conformément à l’Article 102 de la Charte des Nations Unies4.
 Art. 28
 
 Langues
@@ -637,28 +587,30 @@ Convention.
 Fait à Athènes ce treize décembre mil neuf cent soixante-quatorze.
 (Suivent les signatures)
 
-6
+4
+
+10
 
 RS 0.120
 
-11
-
 0.747.356.1
 
-Navigation
+Transport par mer de passagers et de leurs bagages
 
-Champ d’application de la convention le 3 septembre 2004
+Champ d'application le 26 juillet 20075
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie
 Argentine*
 Bahamas
 Barbade
 Belgique
 Chine*
 Hong Konga
+Macao
 Croatie
 Dominique
 Egypte
@@ -669,6 +621,7 @@ Grèce
 Guinée équatoriale
 Guyana
 Iles Marshall
+Irlande
 Jordanie
 Lettonie
 Libéria
@@ -683,23 +636,21 @@ Guernesey
 Ile de Man
 Iles Cayman
 Iles Falkland
-Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)
+Iles Pitcairn (Ducie, Oeno, Henderson et Pitcairn)
 Iles Vierges britanniques
 Jersey
 Montserrat
-Sainte-Hélène
-(avec Ascension)
+Sainte-Hélène (avec Ascension)
 Russie*
-Suisse
-Tonga
 
+16 mars
 26 mai
 7 juin
 6 mai
 15 juin
 1er juin
 1er juillet
+24 juin
 12 janvier
 31 août
 18 octobre
@@ -710,6 +661,7 @@ Tonga
 24 avril
 10 décembre
 29 novembre
+24 février
 3 octobre
 6 décembre
 17 février
@@ -717,13 +669,22 @@ Tonga
 9 mars
 24 février
 28 janvier
+31 janvier
+31 janvier
+31 janvier
+31 janvier
+31 janvier
+31 janvier
+31 janvier
 
+2005 A
 1983 A
 1983 A
 1994 A
 1989 A
-1994 A
+1994
 1997
+2005
 1998 A
 2001 A
 1991 A
@@ -734,6 +695,7 @@ Tonga
 1996 A
 1997 A
 1994 A
+1998 A
 1995 A
 2001 A
 1981 A
@@ -741,13 +703,22 @@ Tonga
 1993 A
 2004 A
 1987
+1980
+1980
+1980
+1980
+1980
+1980
+1980
 
+14 juin
 28 avril
 28 avril
 4 août
 13 septembre
 30 août
 1er juillet
+24 juin
 12 avril
 29 novembre
 16 janvier
@@ -758,6 +729,7 @@ Tonga
 23 juillet
 10 mars
 27 février
+25 mai
 1er janvier
 6 mars
 28 avril
@@ -765,13 +737,22 @@ Tonga
 7 juin
 24 mai
 28 avril
+28 avril
+28 avril
+28 avril
+28 avril
+28 avril
+28 avril
+28 avril
 
+2005
 1987
 1987
 1994
 1989
 1994
 1997
+2005
 1998
 2001
 1992
@@ -782,6 +763,7 @@ Tonga
 1996
 1998
 1995
+1998
 1996
 2002
 1987
@@ -789,28 +771,7 @@ Tonga
 1993
 2004
 1987
-
-31 janvier
-31 janvier
-31 janvier
-31 janvier
-31 janvier
-31 janvier
-
-1980
-1980
-1980
-1980
-1980
-1980
-
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-
+1987
 1987
 1987
 1987
@@ -822,59 +783,58 @@ Tonga
 31 janvier
 31 janvier
 31 janvier
-
-1980
-1980
-1980
-1980
-
-28 avril
-28 avril
-28 avril
-28 avril
-
-1987
-1987
-1987
-1987
-
 31 janvier
 27 avril
-15 décembre
-15 février
 
 1980
+1980
+1980
+1980
+1980
 1983 A
-1987
-1977 A
 
 28 avril
 28 avril
-14 mars
+28 avril
+28 avril
+28 avril
 28 avril
 
 1987
 1987
-1988
+1987
+1987
+1987
 1987
 
-12
+5
 
 Entrée en vigueur
 
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+11
+
 0.747.356.1
 
-Transport par mer de passagers et de leurs bagages
+Navigation
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Saint-Kitts-et-Nevis
+Suisse
+Tonga
 Ukraine
 Vanuatu
 Yémen
 
+30 avril
+15 décembre
+15 février
 11 novembre
 13 janvier
 6 mars
@@ -883,37 +843,37 @@ Yémen
 
 a
 
+12
+
 Entrée en vigueur
 
+2005 A
+1987
+1977 A
 1994 A
 1989 A
 1979 A
 
+28 novembre
+14 mars
+28 avril
 9 février
 13 avril
 28 avril
 
+2005
+1988
+1987
 1995
 1989
 1987
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet l’Organisation maritime internationale (OMI):
-www.imo.org/Conventions/mainframe.asp?topic_id=248 et
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+être consultés à l’adresse du site Internet de l’Organisation maritime internationale
+(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Du 28 avril 1987 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-
-13
-
-0.747.356.1
-
-14
-
-Navigation

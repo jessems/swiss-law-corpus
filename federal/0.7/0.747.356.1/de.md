@@ -4,8 +4,8 @@ sr: "0.747.356.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144"
 title: "Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See, vom 13. Dezember 1974"
 lang: "de"
-version: "2004-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20040903/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20040903-de-pdf-a.pdf"
+version: "2007-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20070726/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20070726-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ format: "pdf"
 
 Athener Übereinkommen von 1974
 über die Beförderung von Reisenden und ihrem
-Gepäck auf See
+Gepäck auf See2
 Abgeschlossen in Athen am 13. Dezember 1974
-Von der Bundesversammlung genehmigt am 20. März 19872
+Von der Bundesversammlung genehmigt am 20. März 19873
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 15. März 2005)
+(Stand am 26. Juli 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Erkenntnis der Zweckmässigkeit einer vertraglichen Festlegung von Regeln über
@@ -63,6 +63,9 @@ AS 1988 1144; BBl 1986 II 717
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
+Siehe auch die Änd. im Prot. vom 19. Nov. 1976, In Kraft getreten für die Schweiz am 30.
+April 1989 (SR 0.747.356.11).
+3
 AS 1988 1143.
 
 1
@@ -93,7 +96,7 @@ keine Verspätungen ein, die durch Arbeitsstreitigkeiten entstanden sind;
 8. «Beförderung» umfasst folgende Zeiträume:
 a)
 
-hinsichtlich des Reisenden und seines Kabinengepäcks den Zeitraum, während dessen sich der Reisende und /oder sein Kabinengepäck an Bord des
+hinsichtlich des Reisenden und seines Kabinengepäcks den Zeitraum, während dessen sich der Reisende und/oder sein Kabinengepäck an Bord des
 Schiffes befinden oder ein- oder ausgeschifft werden, und den Zeitraum,
 während dessen der Reisende und sein Kabinengepäck auf dem Wasserweg
 vom Land auf das Schiff oder umgekehrt befördert werden, wenn die Kosten
@@ -112,10 +115,8 @@ nicht wieder ausgehändigt worden ist;
 
 c)
 
-hinsichtlich anderen Gepäcks als Kabinengepäck den Zeitraum von der
-Übernahme durch den Beförderer oder seine Bediensteten oder Beauftragten
-an Land oder an Bord bis zur Wiederaushändigung durch den Beförderer
-oder seine Bediensteten oder Beauftragten;
+hinsichtlich anderen Gepäcks als Kabinengepäck den Zeitraum von der Übernahme durch den Beförderer oder seine Bediensteten oder Beauftragten
+an Land oder an Bord bis zur Wiederaushändigung durch den Beförderer oder seine Bediensteten oder Beauftragten;
 
 9. «Internationale Beförderung» bedeutet jede Beförderung, bei der nach dem
 Beförderungsvertrag der Abgangsort und der Bestimmungsort in zwei verschiedenen
@@ -128,7 +129,7 @@ Beförderung von Reisenden und ihrem Gepäck auf See – Übereink.
 
 0.747.356.1
 
-10. «Organisation» bedeutet die Zwischenstaatliche Beratende SeeschiffahrtsOrganisation3.
+10. «Organisation» bedeutet die Zwischenstaatliche Beratende SeeschifffahrtsOrganisation4.
 Art. 2
 
 Anwendungsbereich
@@ -174,7 +175,7 @@ Ausführender Beförderer
 1. Ist die Beförderung ganz oder teilweise einem ausführenden Beförderer übertragen worden, so bleibt der Beförderer dennoch für die gesamte Beförderung nach
 diesem Übereinkommen haftbar. Daneben unterliegt der ausführende Beförderer in
 
-3
+4
 
 Die Organisation führt ab 22. Mai 1982 den Namen «internationale SeeschiffahrtsOrganisation».
 
@@ -184,7 +185,7 @@ Die Organisation führt ab 22. Mai 1982 den Namen «internationale Seeschiffahrt
 
 Seeschifffahrt
 
-bezug auf den von ihm durchgeführten Teil der Beförderung den Bestimmungen
+Bezug auf den von ihm durchgeführten Teil der Beförderung den Bestimmungen
 dieses Übereinkommens und kann sich auf sie berufen.
 2. Der Beförderer haftet hinsichtlich der von dem ausführenden Beförderer durchgeführten Beförderung für die Handlungen und Unterlassungen des ausführenden
 Beförderers sowie der in Ausübung ihrer Verrichtungen handelnden Bediensteten
@@ -218,95 +219,46 @@ Art. 7
 Haftungsbeschränkung bei Körperverletzung
 
 1. Die Haftung des Beförderers bei Tod oder Körperverletzung eines Reisenden ist
-in jedem Fall auf einen Betrag von 46 666 Rechnungseinheiten je Beförderung
-beschränkt. Wird nach dem Recht des angerufenen Gerichts die Entschädigung in
-Form einer Rente festgesetzt, so darf der Kapitalwert der Rente den genannten
-Höchstbetrag nicht übersteigen.4
+in jedem Fall auf einen Betrag von 700 000 Franken je Beförderung beschränkt.
+Wird nach dem Recht des angerufenen Gerichts die Entschädigung in Form einer
+Rente festgesetzt, so darf der Kapitalwert der Rente den genannten Höchstbetrag
+nicht übersteigen.
 2. Ungeachtet des Absatzes 1 kann das innerstaatliche Recht einer Vertragspartei
 jedoch für die Beförderer, die Angehörige dieses Staates sind, die Haftung für jeden
 Reisenden auf einen höheren Betrag festsetzen.
 
 4
 
-4
-
-Fassung gemäss Art. II Ziff. 1 des Prot. vom 19. Nov. 1976, in Kraft seit 30. April 1989
-(SR 0.747.356.11).
-
 Beförderung von Reisenden und ihrem Gepäck auf See – Übereink.
 
-Art. 85
+Art. 8
 
 0.747.356.1
 
 Haftungsbeschränkung für Verlust oder Beschädigung von Gepäck
 
 1. Die Haftung des Beförderers für Verlust oder Beschädigung von Kabinengepäck
-ist in jedem Fall auf einen Betrag von 833 Rechnungseinheiten je Reisenden und je
-Beförderung beschränkt.
+ist in jedem Fall auf einen Betrag von 12 500 Franken je Reisenden und je Beförderung beschränkt.
 2. Die Haftung des Beförderers für Verlust oder Beschädigung von Fahrzeugen,
 einschliesslich des in oder auf dem Fahrzeug beförderten Gepäcks, ist in jedem Fall
-auf 3333 Rechnungseinheiten je Fahrzeug und je Beförderung beschränkt.
+auf 50 000 Franken je Fahrzeug und je Beförderung beschränkt.
 3. Die Haftung des Beförderers für Verlust oder Beschädigung allen anderen als des
-in den Absätzen 1 und 2 erwähnten Gepäcks ist in jedem Fall auf 1200 Rechnungseinheiten je Reisenden und je Beförderung beschränkt.
+in den Absätzen 1 und 2 erwähnten Gepäcks ist in jedem Fall auf 18 000 Franken je
+Reisenden und je Beförderung beschränkt.
 4. Der Beförderer und der Reisende können vereinbaren, dass der Beförderer nur
-unter Abzug eines Betrags haftet, der bei Beschädigung eines Fahrzeugs 117 Rechnungseinheiten und bei Verlust oder Beschädigung anderen Gepäcks 13 Rechnungseinheiten je Reisenden nicht übersteigen darf. Dieser Betrag wird von der Schadenssumme abgezogen.
-Art. 96
+unter Abzug eines Betrags haftet, der bei Beschädigung eines Fahrzeugs 1750 Franken und bei Verlust oder Beschädigung anderen Gepäcks 200 Franken je Reisenden
+nicht übersteigen darf. Dieser Betrag wird von der Schadenssumme abgezogen.
+Art. 9
 
-Rechnungseinheit oder Werteinheit und Umrechnung
+Werteinheit und Umrechnung
 
-1. Die in diesem Übereinkommen genannte Rechnungseinheit ist das Sonderziehungsrecht des Internationalen Währungsfonds. Die in den Artikeln 7 und 8
-genannten Beträge werden in die Landeswährung des Staates des angerufenen Gerichts umgerechnet; die Umrechnung erfolgt entsprechend dem Wert der betreffenden Währung am Tag des Urteils oder an dem von den Parteien vereinbarten Tag.
-Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates,
-der Mitglied des Internationalen Wähungsfondes ist, wird nach der vom Internationalen Währungsfonds angewendeten Bewertungsmethode errechnet, die an dem
-betreffenden Tag für seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem Staat bestimmte Weise errechnet.
-2. Dessenungeachtet kann ein Staat, der nicht Mitglied des Internationalen Währungsfonds ist und dessen Recht die Anwendung des Absatzes 1 nicht zulässt, bei
-der Ratifikation oder dem Beitritt oder jederzeit danach erklären, dass die in seinem
-Hoheitsgebiet geltenden Haftungshöchstbeträge dieses Übereinkommens wie folgt
-festgesetzt werden:
-
-5
-6
-
-a)
-
-in bezug auf Artikel 7 Absatz 1: 700 000 Werteinheiten;
-
-b)
-
-in bezug auf Artikel 8 Absatz 1: 12 500 Werteinheiten;
-
-c)
-
-in bezug auf Artikel 8 Absatz 2: 50 000 Werteinheiten;
-
-d)
-
-in bezug auf Artikel 8 Absatz 3: 18 000 Werteinheiten;
-
-Fassung gemäss Art II Ziff. 2 des Prot. vom 19. Nov. 1976, in Kraft seit 30. April 1989
-(SR 0.747.356.11).
-Fassung gemäss Art. II Ziff. 3 des Prot: vom 19. Nov. 1976, in Kraft seit 30. April 1989
-(SR 0.747.356.11).
-
-5
-
-0.747.356.1
-e)
-
-Seeschifffahrt
-
-in bezug auf Artikel 8 Absatz 4 darf der abzuziehende Betrag 1750 Werteinheiten bei Beschädigung eines Fahrzeugs und 200 Werteinheiten je Reisenden bei Verlust oder Beschädigung anderen Gepäcks nicht übersteigen.
-
-Die in diesem Absatz genannte Werteinheit entspricht 65½ Milligramm Gold von
-900/1000 Feingehalt. Die Umrechnung der Beträge nach diesem Absatz in die
-Landeswährung erfolgt nach dem Recht des betreffenden Staates.
-3. die in Absatz 1 letzter Satz genannte Berechnung und die in Absatz 2 genannte
-Umrechnung erfolgen in der Weise, dass die Beträge nach den Artikeln 7 und 8, in
-der Landeswährung ausgedrückt, soweit wie möglich dem dort in Rechnungseinheiten ausgedrückten tatsächlichen Wert entsprechen. Die Vertragsstaaten teilen dem
-Depositar die Art der Berechnung nach Absatz 1 oder das Ergebnis der Umrechnung
-nach Absatz 2 bei der Hinterlegung einer der in Artikel III genannten Urkunden
-sowie immer dann mit, wenn sich die Berechnungsart oder das Umrechnungsergebnis ändert.
+1. Als Franken im Sinn dieses Übereinkommens gilt eine Werteinheit von 65½
+Milligramm Gold von 900/1000 Feingehalt.
+2. Die in den Artikeln 7 und 8 genannten Beträge werden in die Landeswährung des
+Staates des angerufenen Gerichts umgerechnet; die Umrechnung erfolgt entsprechend dem amtlichen Wert der betreffenden Währung im Verhältnis zu der in Absatz 1 bezeichneten Werteinheit am Tag des Urteils oder an dem von den Parteien
+vereinbarten Tag. Gibt es keinen amtlichen Wert, so setzt die zuständige Stelle des
+betreffenden Staates fest, was als amtlicher Wert im Sinn dieses Übereinkommens
+anzusehen ist.
 Art. 10
 
 Ergänzungsbestimmungen über Haftungshöchstbeträge
@@ -322,7 +274,13 @@ Wird ein Bediensteter oder Beauftragter des Beförderers oder des ausführenden
 Beförderers wegen eines Schadens, der unter dieses Übereinkommen fällt, in Anspruch genommen, so kann er sich, sofern er beweist, dass er in Ausübung seiner
 Verrichtungen gehandelt hat, auf die Einreden und Haftungsbeschränkungen berufen, die nach diesem Übereinkommen für den Beförderer oder den ausführenden
 Beförderer gelten.
+
+5
+
+0.747.356.1
 Art. 12
+
+Seeschifffahrt
 
 Mehrere Ansprüche
 
@@ -335,13 +293,6 @@ sowie von ihren in Ausübung ihrer Verrichtungen handelnden Bediensteten und
 Beauftragten erlangt werden kann, den Höchstbetrag nicht übersteigen, der dem
 Beförderer oder dem ausführenden Beförderer nach diesem Übereinkommen auferlegt werden kann, mit der Massgabe, dass keine der erwähnten Personen für mehr
 als den für sie zutreffenden Höchstbetrag haftet.
-
-6
-
-Beförderung von Reisenden und ihrem Gepäck auf See – Übereink.
-
-0.747.356.1
-
 3. In allen Fällen, in denen sich Bedienstete oder Beauftragte des Beförderers oder
 des ausführenden Beförderers nach Artikel 7 und 8 berufen können, darf der Gesamtbetrag des Schadenersatzes, der von dem Beförderer oder dem ausführenden
 Beförderer sowie von diesen Bediensteten oder Beauftragten erlangt werden kann,
@@ -375,12 +326,21 @@ Anzeige des Verlusts oder der Beschädigung von Gepäck
 Anzeige zu richten
 a)
 
-bei äusserlich erkennbarer Beschädigung des Gepäcks:
-i) bei Kabinengepäck vor oder in dem Zeitpunkt der Ausschiffung des
-Reisenden;
-ii) bei anderem Gepäck vor oder in dem Zeitpunkt, zu dem es wieder ausgehändigt wird;
+6
 
+bei äusserlich erkennbarer Beschädigung des Gepäcks:
+
+Beförderung von Reisenden und ihrem Gepäck auf See – Übereink.
+
+i)
+ii)
 b)
+
+0.747.356.1
+
+bei Kabinengepäck vor oder in dem Zeitpunkt der Ausschiffung des
+Reisenden;
+bei anderem Gepäck vor oder in dem Zeitpunkt, zu dem es wieder ausgehändigt wird;
 
 bei äusserlich nicht erkennbarer Beschädigung oder Verlust des Gepäcks innerhalb von fünfzehn Tagen nach dem Tag der Ausschiffung oder Aushändigung oder nach dem Zeitpunkt, zu dem die Aushändigung hätte erfolgen
 sollen.
@@ -390,12 +350,7 @@ Beweis des Gegenteils vermutet, dass er sein Gepäck unbeschädigt erhalten hat.
 3. Einer schriftlichen Anzeige bedarf es nicht, wenn der Zustand des Gepäcks im
 Zeitpunkt seines Empfangs von den Parteien gemeinsam festgestellt oder geprüft
 worden ist.
-7
-
-0.747.356.1
 Art. 16
-
-Seeschifffahrt
 
 Verjährung von Schadenersatzklagen
 
@@ -432,6 +387,12 @@ Zuständiges Gericht
 1. Eine Klage nach diesem Übereinkommen ist nach Wahl des Klägers vor einem
 der nachstehend angeführten Gerichte zu erheben, vorausgesetzt, dass das Gericht
 seinen Sitz in einem Vertragsstaat hat:
+7
+
+0.747.356.1
+
+Seeschifffahrt
+
 a)
 
 dem Gericht des gewöhnlichen Aufenthalts oder der Hauptniederlassung des
@@ -456,14 +417,7 @@ Gerichtsbarkeit dieses Staates unterworfen ist.
 
 2. Nach Eintritt des Ereignisses, das den Schaden verursacht hat, können die Parteien die Zuständigkeit des Gerichts oder eines Schiedsgerichts vereinbaren, dem der
 Rechtsstreit vorgelegt werden soll.
-
-8
-
-Beförderung von Reisenden und ihrem Gepäck auf See – Übereink.
-
 Art. 18
-
-0.747.356.1
 
 Nichtige Vereinbarungen
 
@@ -490,19 +444,24 @@ Eine Haftung nach diesem Übereinkommen besteht nicht für einen Schaden, der
 durch ein nukleares Ereignis verursacht wurde,
 a)
 
+8
+
 wenn der Inhaber einer Kernanlage für einen solchen Schaden entweder
 nach dem Pariser Übereinkommen vom 29. Juli 1960 über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie in der Fassung des Zusatzprotokolls vom 28. Januar 1964 oder nach dem Wiener Übereinkommen
 vom 21. Mai 1963 über die zivilrechtliche Haftung für nukleare Schäden
 haftet oder
 
+Beförderung von Reisenden und ihrem Gepäck auf See – Übereink.
+
 b)
+
+Art. 21
+
+0.747.356.1
 
 wenn der Inhaber einer Kernanlage für einen solchen Schaden auf Grund innerstaatlicher Rechtsvorschriften über die Haftung für solche Schäden haftet,
 vorausgesetzt, dass diese Rechtsvorschriften für die Geschädigten in jeder
 Hinsicht ebenso günstig sind wie das Pariser oder das Wiener Übereinkommen.
-
-Art. 21
-
 Gewerbsmässige Beförderung durch öffentlich-rechtliche
 Körperschaften
 
@@ -514,12 +473,6 @@ Erklärung der Nichtanwendung
 
 1. Jede Vertragspartei kann zu dem Zeitpunkt, zu dem sie dieses Übereinkommen
 unterzeichnet, ratifiziert, annimmt, genehmigt oder ihm beitritt, schriftlich erklären,
-9
-
-0.747.356.1
-
-Seeschifffahrt
-
 dass sie dieses Übereinkommen nicht anwendet, wenn der Reisende und der Beförderer Angehörige dieser Vertragspartei sind.
 2. Eine nach Absatz 1 abgegebene Erklärung kann jederzeit durch schriftliche
 Notifikation an den Generalsekretär der Organisation zurückgezogen werden.
@@ -551,6 +504,13 @@ Inkrafttreten
 1. Dieses Übereinkommen tritt am neunzigsten Tag nach dem Zeitpunkt in Kraft, an
 dem zehn Staaten es ohne Vorbehalt der Ratifikation, der Annahme oder der Genehmigung unterzeichnet oder eine Ratifikations-, Annahme-, Genehmigungs- oder
 Beitrittsurkunde hinterlegt haben.
+
+9
+
+0.747.356.1
+
+Seeschifffahrt
+
 2. Für jeden Staat, der danach dieses Übereinkommen ohne Vorbehalt der Ratifikation, der Annahme oder der Genehmigung unterzeichnet oder seine Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt, tritt das Übereinkommen am neunzigsten Tag nach der Unterzeichnung oder der Hinterlegung in Kraft.
 Art. 25
@@ -568,13 +528,6 @@ Art. 26
 Revision und Änderung
 
 1. Die Organisation kann eine Konferenz zur Revision oder Änderung dieses Übereinkommens einberufen.
-
-10
-
-Beförderung von Reisenden und ihrem Gepäck auf See – Übereink.
-
-0.747.356.1
-
 2. Die Organisation hat eine Konferenz der Vertragsparteien zur Revision oder
 Änderung des Übereinkommens einzuberufen, wenn mindestens ein Drittel der
 Vertragsparteien dies verlangt.
@@ -587,6 +540,9 @@ Depositar
 
 1. Dieses Übereinkommen wird beim Generalsekretär der Organisation hinterlegt:
 2. Der Generalsekretär der Organisation
+
+10
+
 a)
 
 unterrichtet alle Staaten, die das Übereinkommen unterzeichnet haben oder
@@ -599,12 +555,16 @@ iii) von jeder Kündigung dieses Übereinkommens unter Angabe des Zeitpunkts, zu
 b)
 
 übermittelt allen Unterzeichnerstaaten dieses Übereinkommens und allen
-Staaten, die ihm beigetreten sind, beglaubigte Abschriften der Übereinkommens.
+Staaten, die ihm beigetreten sind, beglaubigte Abschriften des Übereinkommens.
+
+Beförderung von Reisenden und ihrem Gepäck auf See – Übereink.
+
+0.747.356.1
 
 3. Nach Inkrafttreten dieses Übereinkommens übermittelt der Generalsekretär der
 Organisation dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift des
 Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der
-Charta der Vereinten Nationen7.
+Charta der Vereinten Nationen5.
 Art. 28
 
 Sprachen
@@ -614,7 +574,8 @@ Organisation angefertigt und mit der unterzeichneten Urschrift hinterlegt.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Athen am 13. Dezember 1974.
 (Es folgen die Unterschriften)
-7
+
+5
 
 SR 0.120
 
@@ -624,241 +585,267 @@ SR 0.120
 
 Seeschifffahrt
 
-Geltungsbereich des Übereinkommens am 3. September 2004
+Geltungsbereich am 26. Juli 20076
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
 Ägypten
-18. Oktober
+Albanien
 Äquatorialguinea
-24. April
-26. Mai
 Argentinien*
 Bahamas
-7. Juni
 Barbados
-6. Mai
 Belgien
-15. Juni
 China*
-1. Juni
-1. Juli
 Hong Konga
+Macau
 Dominica
-31. August
 Estland
-8. Oktober
 Georgien
-25. August
 Griechenland
-3. Juli
 Guyana
-10. Dezember
+Irland
 Jemen
-6. März
 Jordanien
-3. Oktober
 Kroatien
-12. Januar
 Lettland
-6. Dezember
 Liberia
-17. Februar
 Luxemburg
-14. Februar
 Malawi
-9. März
 Marshallinseln
-29. November
 Nigeria
-24. Februar
 Polen
-28. Januar
 Russland*
-27. April
 Schweiz
-15. Dezember
 Spanien
-8. Oktober
+St. Kitts und Nevis
 Tonga
-15. Februar
 Ukraine
-11. November
 Vanuatu
-13. Januar
 Vereinigtes Königreich*
-31. Januar
 Bermudas
-31. Januar
 Britische Jungferninseln
-31. Januar
 Falklandinseln
-31. Januar
 Gibraltar
-31. Januar
 Guernsey
-31. Januar
 Insel Man
-31. Januar
 Jersey
-31. Januar
-Kaimaninseln
-31. Januar
-Montserrat
-31. Januar
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn) 31. Januar
-St. Helena (mit Ascension) 31. Januar
 
-12
-
-In-Kraft-Treten
-
+18. Oktober
 1991 B
+16. März
+2005 B
+24. April
 1996 B
+26. Mai
 1983 B
+7. Juni
 1983 B
+6. Mai
 1994 B
+15. Juni
 1989 B
+1. Juni
 1994 B
+1. Juli
 1997
+24. Juni
+2005
+31. August
 2001 B
+8. Oktober
 2002 B
+25. August
 1995 B
+3. Juli
 1991
-1997 B
-1979 B
-1995 B
+10. Dezember 1997 B
+24. Februar
 1998 B
-2001 B
+6. März
+1979 B
+3. Oktober
+1995 B
+12. Januar
+1998 B
+6. Dezember 2001 B
+17. Februar
 1981 B
+14. Februar
 1991 B
+9. März
 1993 B
-1994 B
+29. November 1994 B
+24. Februar
 2004 B
+28. Januar
 1987
+27. April
 1987 B
-1987
+15. Dezember 1987
+8. Oktober
 1981 B
+30. April
+2005 B
+15. Februar
 1977 B
-1994 B
+11. November 1994 B
+13. Januar
 1989 B
+31. Januar
 1980
+31. Januar
 1980
+31. Januar
 1980
+31. Januar
 1980
+31. Januar
 1980
+31. Januar
 1980
+31. Januar
 1980
-1980
-1980
+31. Januar
 1980
 
 16. Januar
-23. Juli
-28. April
-28. April
-4. August
-13. September
-30. August
-1. Juli
-29. November
-6. Januar
-23. November
-1. Oktober
-10. März
-28. April
-1. Januar
-12. April
-6. März
-28. April
-15. Mai
-7. Juni
-27. Februar
-24. Mai
-28. April
-28. April
-14. März
-28. April
-28. April
-9. Februar
-13. April
-28. April
-28. April
-28. April
-28. April
-28. April
-28. April
-28. April
-28. April
-28. April
-28. April
-
 1992
+14. Juni
+2005
+23. Juli
 1996
+28. April
 1987
+28. April
 1987
+4. August
 1994
-1989
+13. September 1989
+30. August
 1994
+1. Juli
 1997
-2001
+24. Juni
+2005
+29. November 2001
+6. Januar
 2003
-1995
+23. November 1995
+1. Oktober
 1991
+10. März
 1998
+25. Mai
+1998
+28. April
 1987
+1. Januar
 1996
+12. April
 1998
+6. März
 2002
+28. April
 1987
+15. Mai
 1991
+7. Juni
 1993
+27. Februar
 1995
+24. Mai
 2004
+28. April
 1987
+28. April
 1987
+14. März
 1988
+28. April
 1987
+28. November 2005
+28. April
 1987
+9. Februar
 1995
+13. April
 1989
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-
-1980
-1980
-
 28. April
+1987
 28. April
+1987
+28. April
+1987
+28. April
+1987
+28. April
+1987
+28. April
+1987
+28. April
+1987
+28. April
+1987
 
-1987
-1987
+6
+
+12
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+0.747.356.1
 
 Beförderung von Reisenden und ihrem Gepäck auf See – Übereink.
 
+Vertragsstaaten
+
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena (mit Ascension)
 *
 
 a
 
-0.747.356.1
+Ratifikation
+
+Inkrafttreten
+
+31. Januar
+31. Januar
+
+1980
+1980
+
+28. April
+28. April
+
+1987
+1987
+
+31. Januar
+31. Januar
+
+1980
+1980
+
+28. April
+28. April
+
+1987
+1987
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
-(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 und
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 28. April 1987 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.
 Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
