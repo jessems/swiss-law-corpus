@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.900"
 title: "Verordnung betreffend die Anstellung juristischer Volontäre in der Verwaltung und an den Gerichten des Kantons Basel-Stadt"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/14978/de"
+version: "2007-07-26"
+source: "https://www.lexfind.ch/tolv/14979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3554"
 format: "pdf"
 ---
@@ -24,8 +24,13 @@ Geltungsbereich
 tätig sind.
 Voraussetzungen für die Anstellung
 § 2.4) Wer sich um ein juristisches Volontariat bewerben will, hat sich
-über ein juristisches Studium auszuweisen, das mit dem Lizentiat einer
-schweizerischen Hochschule oder einem gleichwertigen Hochschuldiplom eines Staates abgeschlossen wurde, der mit der Schweiz die gegenseitige Anerkennung vereinbart hat oder im Rahmen des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit vereinbaren wird.
+über ein juristisches Studium auszuweisen, das mit dem Lizentiat, dem
+Master oder Bachelor einer schweizerischen Hochschule oder einem
+gleichwertigen Hochschuldiplom eines Staates abgeschlossen wurde,
+der mit der Schweiz die gegenseitige Anerkennung vereinbart hat oder
+im Rahmen des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen
+Eidgenossenschaft andererseits über die Freizügigkeit vereinbaren
+wird.
 Zuständigkeit
 § 3. Die Anstellung der juristischen Volontäre erfolgt durch die von
 den Departementsvorstehern bzw. vom Appellationsgericht bezeichneten Abteilungsleiter.
@@ -37,11 +42,11 @@ Ingress in der Fassung des RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
 3)
 § 1 Abs. 2 aufgehoben durch RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
 4)
-§ 2 in der Fassung des RRB vom 25. 9. 2001 (wirksam seit 30. 9. 2001).
+§ 2 in der Fassung des RRB vom 3. 4. 2007 (wirksam seit 26. 7. 2007).
 2)
 
 1
-1. 10. 2006 74
+1. 10. 2007 77
 
 162.900
 
@@ -105,4 +110,4 @@ der Staatsanwaltschaft sowie bei andern staatlichen Verwaltungen vom
 Publiziert am 23. 4. 1988.
 
 3
-1. 10. 2006 74
+1. 10. 2007 77
