@@ -4,8 +4,8 @@ sr: "0.747.356.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512"
 title: "Protokoll vom 19. November 1976 zum Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See"
 lang: "de"
-version: "2004-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20041213/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20041213-de-pdf-a.pdf"
+version: "2007-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20070726/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20070726-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 30. April 1989
 
-(Stand am 15. März 2005)
+(Stand am 26. Juli 2007)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 13. Dezember 19743 in Athen beschlossenen Übereinkommens über die Beförderung von Reisenden und ihrem Gepäck auf See,
@@ -42,12 +42,14 @@ Im Sinn dieses Protokolls haben die nachstehenden Ausdrücke folgende Bedeutung:
 
 Art. II
 1. Artikel 7 Absatz 1 des Übereinkommens wird durch folgenden Wortlaut ersetzt:
-…4
+1. Die Haftung des Beförderers bei Tod oder Körperverletzung eines Reisenden ist in jedem Fall auf einen Betrag von 46 666 Rechnungseinheiten je
+Beförderung beschränkt. Wird nach dem Recht des angerufenen Gerichts die
+Entschädigung in Form einer Rente festgesetzt, so darf der Kapitalwert der
+Rente den genannten Höchstbetrag nicht übersteigen.
 2. Artikel 8 des Übereinkommens wird durch folgenden Wortlaut ersetzt:
-…5
-3. Artikel 9 des Übereinkommens und seine Überschrift werden durch folgenden
-Wortlaut ersetzt:
-…6
+1. Die Haftung des Beförderers für Verlust oder Beschädigung von Kabinengepäck ist in jedem Fall auf einen Betrag von 833 Rechnungseinheiten je
+Reisenden und je Beförderung beschränkt.
+
 AS 1989 1512
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -56,19 +58,62 @@ entsprechenden Ausgabe dieser Sammlung.
 AS 1988 1143
 3
 SR 0.747.356.1
-4
-Text eingefügt im genannten Abk.
-5
-Text eingefügt im genannten Abk.
-6
-Text eingefügt im genannten Abk.
 
 1
 
 0.747.356.11
-Art. III
 
 Seeschifffahrt
+
+2. Die Haftung des Beförderers für Verlust oder Beschädigung von Fahrzeugen, einschliesslich des in oder auf dem Fahrzeug beförderten Gepäcks,
+ist in jedem Fall auf 3333 Rechnungseinheiten je Fahrzeug und je Beförderung beschränkt.
+3. Die Haftung des Beförderers für Verlust oder Beschädigung allen anderen als des in den Absätzen 1 und 2 erwähnten Gepäcks ist in jedem Fall auf
+1200 Rechnungseinheiten je Reisenden und je Beförderung beschränkt.
+4. Der Beförderer und der Reisende können vereinbaren, dass der Beförderer nur unter Abzug eines Betrags haftet, der bei Beschädigung eines Fahrzeugs 117 Rechnungseinheiten und bei Verlust oder Beschädigung anderen
+Gepäcks 13 Rechnungseinheiten je Reisenden nicht übersteigen darf. Dieser
+Betrag wird von der Schadenssumme abgezogen.
+3. Artikel 9 des Übereinkommens und seine Überschrift werden durch folgenden
+Wortlaut ersetzt:
+Rechnungseinheit oder Werteinheit und Umrechnung
+1. Die in diesem Übereinkommen genannte Rechnungseinheit ist das Sonderziehungsrecht des Internationalen Währungsfonds. Die in den Artikeln 7
+und 8 genannten Beträge werden in die Landeswährung des Staates des angerufenen Gerichts umgerechnet; die Umrechnung erfolgt entsprechend dem
+Wert der betreffenden Währung am Tag des Urteils oder an dem von den
+Parteien vereinbarten Tag. Der in Sonderziehungsrechten ausgedrückte Wert
+der Landeswährung eines Staates, der Mitglied des Internationalen Währungsfonds ist, wird nach der vom Internationalen Währungsfonds angewendeten Bewertungsmethode errechnet, die an dem betreffenden Tag für seine
+Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem Staat bestimmte
+Weise errechnet.
+2. Dessen ungeachtet kann ein Staat, der nicht Mitglied des Internationalen
+Währungsfonds ist und dessen Recht die Anwendung des Absatzes 1 nicht
+zulässt, bei der Ratifikation oder dem Beitritt oder jederzeit danach erklären,
+dass die in seinem Hoheitsgebiet geltenden Haftungshöchstbeträge dieses
+Übereinkommens wie folgt festgesetzt werden:
+a)
+in Bezug auf Artikel 7 Absatz 1: 700 000 Werteinheiten;
+b)
+in Bezug auf Artikel 8 Absatz 1: 12 500 Werteinheiten;
+c)
+in Bezug auf Artikel 8 Absatz 2: 50 000 Werteinheiten;
+d)
+in Bezug auf Artikel 8 Absatz 3: 18 000 Werteinheiten;
+e)
+in Bezug auf Artikel 8 Absatz 4 darf der abzuziehende Betrag
+1750 Werteinheiten bei Beschädigung eines Fahrzeugs und 200
+Werteinheiten je Reisenden bei Verlust oder Beschädigung
+anderen Gepäcks nicht übersteigen.
+Die in diesem Absatz genannte Werteinheit entspricht 65½ Milligramm
+Gold von 900/1000 Feingehalt. Die Umrechnung der Beträge nach diesem
+2
+
+Beförderung von Reisenden und ihrem Gepäck auf See – Prot.
+
+0.747.356.11
+
+Absatz in die Landeswährung erfolgt nach dem Recht des betreffenden Staates.
+3. die in Absatz 1 letzter Satz genannte Berechnung und die in Absatz 2 genannte Umrechnung erfolgen in der Weise, dass die Beträge nach den Artikeln 7 und 8, in der Landeswährung ausgedrückt, soweit wie möglich dem
+dort in Rechnungseinheiten ausgedrückten tatsächlichen Wert entsprechen.
+Die Vertragsstaaten teilen dem Depositar die Art der Berechnung nach Absatz 1 oder das Ergebnis der Umrechnung nach Absatz 2 bei der Hinterlegung einer der in Artikel III genannten Urkunden sowie immer dann mit,
+wenn sich die Berechnungsart oder das Umrechnungsergebnis ändert.
+Art. III
 
 Unterzeichnung, Ratifikation und Beitritt
 
@@ -101,6 +146,12 @@ Genehmigung unterzeichnet oder eine Ratifikations-, Annahme-, Genehmigungsoder B
 Kraft.
 3. Für jeden Staat, der dieses Protokoll später ohne Vorbehalt der Ratifikation,
 Annahme oder Genehmigung unterzeichnet oder seine Ratifikations-, Annahme-,
+3
+
+0.747.356.11
+
+Seeschifffahrt
+
 Genehmigungs- oder Beitrittsurkunde hinterlegt, tritt das Protokoll am neunzigsten
 Tag nach der Unterzeichnung oder der Hinterlegung in Kraft.
 Art. V
@@ -111,13 +162,6 @@ Kündigung
 nachdem es für die betreffende Vertragspartei in Kraft getreten ist.
 2. Die Kündigung erfolgt durch Hinterlegung einer Urkunde beim Generalsekretär;
 dieser unterrichtet alle anderen Vertragsparteien vom Eingang der Kündigungsurkunde und vom Zeitpunkt ihrer Hinterlegung.
-
-2
-
-Beförderung von Reisenden und ihrem Gepäck auf See – Prot.
-
-0.747.356.11
-
 3. Die Kündigung wird ein Jahr nach Hinterlegung der Kündigungsurkunde oder
 nach Ablauf eines darin angegebenen längeren Zeitraums wirksam.
 Art. VI
@@ -147,33 +191,42 @@ b)
 übermittelt allen Staaten, die dieses Protokoll unterzeichnet haben oder ihm
 beigetreten sind, beglaubigte Abschriften des Protokolls.
 
-3. Nach Inkrafttreten dieses Protokolls übermittelt der Generalsekretär dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift des Protokolls zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen7.
+3. Nach Inkrafttreten dieses Protokolls übermittelt der Generalsekretär dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift des Protokolls zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen4.
 Art. VIII
 
 Sprachen
 
 Dieses Protokoll ist in einer Urschrift in englischer und französischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist. Amtliche Übersetzungen
+4
+
+4
+
+SR 0.120
+
+Beförderung von Reisenden und ihrem Gepäck auf See – Prot.
+
+0.747.356.11
+
 in die russische und spanische Sprache werden vom Generalsekretär angefertigt und
 mit der unterzeichneten Urschrift hinterlegt.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokolls unterschrieben.
 Geschehen zu London am 19. November 1976.
 (Es folgen die Unterschriften)
-7
 
-SR 0.120
-
-3
+5
 
 0.747.356.11
 
 Seeschifffahrt
 
-Geltungsbereich des Protokolls am 13. Dezember 2004
+Geltungsbereich am 26. Juli 20075
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Albanien
+16. März
 Argentinien
 28. April
 Bahamas
@@ -186,6 +239,8 @@ China*
 1. Juni
 Hongkong
 5. Juni
+Macau
+24. Juni
 Dominica
 31. August
 Estland
@@ -212,8 +267,8 @@ Polen
 28. April
 Russland*
 30. Januar
-Schweiz*
 15. Dezember
+Schweiz*
 Spanien
 28. April
 Tonga
@@ -244,19 +299,21 @@ Montserrat
 28. April
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn) 28. April
-St. Helena (mit Ascension) 28. April
-*
 
-4
+5
 
-In-Kraft-Treten
+6
 
+Inkrafttreten
+
+2005 B
 1987 B
 1987 B
 1994 B
 1989 B
 1994 B
 1997
+2005
 2001 B
 2002 B
 1995 B
@@ -286,12 +343,14 @@ In-Kraft-Treten
 1987
 1987
 
+14. Juni
 30. April
 30. April
 4. August
 13. September
 30. August
 1. Juli
+24. Juni
 29. November
 6. Januar
 23. November
@@ -321,12 +380,14 @@ In-Kraft-Treten
 30. April
 30. April
 
+2005
 1989
 1989
 1994
 1989
 1994
 1997
+2005
 2001
 2003
 1995
@@ -357,26 +418,43 @@ In-Kraft-Treten
 1989
 
 1987
-1987
 
-30. April
 30. April
 
 1989
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html
+
+0.747.356.11
+
+Beförderung von Reisenden und ihrem Gepäck auf See – Prot.
+
+Vertragsstaaten
+
+St. Helena (mit Ascension)
+*
+
+a
+
+Ratifikation
+Beitritt (B)
+
+28. April
+
+Inkrafttreten
+
+1987
+
+30. April
+
 1989
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
 der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248
-und http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-Beförderung von Reisenden und ihrem Gepäck auf See – Prot.
-
-a
-
-0.747.356.11
-
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
 Vom 30. April 1989 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.
 Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
@@ -394,10 +472,10 @@ Die Schweizerische Nationalbank (SNB) meldet täglich dem Internationalen Währu
 auf dem Devisenmarkt von Zürich. Der in Schweizerfranken ausgedrückte Gegenwert eines SZR bestimmt sich nach diesem Dollarkurs und dem vom IWF errechneten Kurs des Dollars zu den SZR. Basierend auf diesen Werten errechnet die SNB
 einen Mittelkurs des SZR, den sie in ihrem Monatsbericht veröffentlicht.
 
-5
+7
 
 0.747.356.11
 
-6
+8
 
 Seeschifffahrt
