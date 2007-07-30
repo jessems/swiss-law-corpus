@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2006-11-16"
-source: "https://www.lexfind.ch/tolv/172237/fr"
+version: "2007-07-31"
+source: "https://www.lexfind.ch/tolv/172239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -121,6 +121,19 @@ a) contrôler régulièrement le bon état de conservation des immeubles et meub
 b) surveiller les travaux concernant les immeubles et meubles classés, ou recensés en valeur de classement;
 c) ordonner, en application de l'article 5 de la loi, à titre provisionnel, les mesures conservatoires nécessaires pour assurer la protection des immeubles présentant un intérêt
 historique, artistique, scientifique ou éducatif.
+Art. 11A(19) Conservateur de la nature et du paysage
+Le conservateur de la nature et du paysage est membre de droit de la commission et a principalement pour mission :
+a) d'établir la politique cantonale en matière de protection des milieux naturels, de la végétation arborée et de la flore, et d'en suivre l'évolution;
+b) d'établir et de mettre à jour l'inventaire désignant les différents milieux naturels protégés ou les objets dignes de protection;
+c) d'assurer la conservation et la gestion des milieux naturels protégés, ainsi que des biotopes dignes de protection;
+d) de délivrer les autorisations de sa compétence;
+e) d'assurer la protection des espèces rares et menacées, ainsi que le maintien de leur diversité génétique, en validant les listes rouges cantonales répertoriant les espèces rares
+et menacées de la flore;
+f) d'assurer la liaison avec la Confédération, les commissions officielles et institutions concernées par la conservation de la nature et du paysage;
+g) d'ordonner, en application de l'article 14, alinéa 5, de l'ordonnance sur la protection de la nature et du paysage, du 16 février 1991, à titre provisionnel, les mesures
+conservatoires nécessaires pour assurer la protection des biotopes dignes de protection et des espèces figurant à l'article 20 de l'ordonnance;
+h) d'encourager la prise en compte des biotopes dignes de protection dans le cadre de la gestion agricole, forestière, des espaces verts et des aménagements extérieurs en
+milieu urbain, ainsi que la plantation d'arbres et de haies.
 Art. 12 Mesures conservatoires
 1 Les mesures conservatoires ordonnées, à titre provisionnel, en application des articles 5 ou 32 de la loi, font l'objet d'un rapport au département dans le plus bref délai.
 2 Sur préavis de la commission, le département statue sans tarder sur le maintien ou la levée des mesures ordonnées.
@@ -166,6 +179,7 @@ a) sans autre, lorsqu'il s'agit d'une demande de classement au sens de l'article
 b) sur décision du département, lorsque la proposition émane de la commission ou d'une personne n'ayant pas qualité pour déposer une demande. Dans ce dernier cas, la
 proposition est soumise préalablement à la commission pour examen.
 2 Dès l'ouverture de la procédure de classement, le département informe personnellement du projet le propriétaire en l'invitant à communiquer ses observations éventuelles dans le
+
 délai de 30 jours à compter de la réception de l'avis.
 3 Le dossier est ensuite transmis, pour préavis, à la commune du lieu de situation, à moins qu'elle n'ait qualité de requérante au sens de l'article 10, alinéa 2, de la loi.
 4 Lorsque l'instruction de la proposition est terminée, la commission communique son préavis au département qui soumet le dossier au Conseil d'Etat. Dans les cas prévus à l'article
@@ -176,7 +190,6 @@ Art. 23(1) Arrêté
 2 Le refus de classement est pareillement notifié aux parties et publié dans la Feuille d'avis officielle.
 Art. 24 Travaux
 1 L'exécution de travaux sur un immeuble ou meuble classé est subordonnée à l'autorisation du Conseil d'Etat. Le département peut cependant autoriser des travaux d'importance
-
 secondaire qui, sans modifier l'aspect de l'immeuble ou du meuble, sont nécessaires à sa conservation.
 2 Une requête doit être adressée à cet effet au département, accompagnée d'un descriptif indiquant de manière suffisamment précise la nature et l'importance des travaux projetés. Le
 cas échéant, elle mentionne l'autorisation de construire requise.
@@ -250,6 +263,7 @@ b) 3 membres désignés par la commission des monuments, de la nature et des sit
 4 Le conseil, qui désigne son président, s'organise librement.
 Art. 38 Comptabilité
 La comptabilité du fonds est tenue par le département.
+
 Art. 38A(16)Demande de subvention
 1 Sous réserve des alinéas 2 et 3 ci-après, les articles 39C et 39D du présent règlement sont applicables aux demandes de subventions sollicitées au titre des mesures instituées par le
 fonds cantonal des monuments, de la nature et des sites.
@@ -260,7 +274,6 @@ Art. 39 Compte rendu
 Les opérations concernant ce fonds figurent chaque année au rapport de gestion du Conseil d'Etat.
 
 Section 6A (15) Subvention à la restauration de bâtiments à vocation d'habitation
-
 Art. 39A(15) Affectation
 Le crédit ouvert au titre de subvention cantonale est mis à la disposition du département pour encourager la restauration et/ou la réhabilitation de bâtiments à vocation d'habitation
 dignes d'intérêt au sens de l'article 42C de la loi.
@@ -363,6 +376,7 @@ Entrée en vigueur
 19.05.2004
 28.02.2006
 08.11.2006
+25.07.2007
 
 01.07.2001
 01.09.2001
@@ -370,6 +384,7 @@ Entrée en vigueur
 27.05.2004
 28.02.2006
 16.11.2006
+31.07.2007
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -395,5 +410,4 @@ a. : 5/2f, 5/2i phr. 2, 20/2
 16. n. : 38A; n.t. : 39D/4
 17. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 31)
 18. n.t. : 11
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+19. n. : 11A
