@@ -1,108 +1,118 @@
 ---
 jurisdiction: "GE"
 number: "E 4 50.06"
-title: "Règlement sur l'exécution des courtes peines privatives de liberté sous forme de travail d'intérêt général"
+title: "Règlement sur l'exécution du travail d'intérêt général"
 lang: "fr"
-version: "1996-10-01"
-source: "https://www.lexfind.ch/tolv/172733/fr"
+version: "2007-07-31"
+source: "https://www.lexfind.ch/tolv/172737/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31171"
 format: "pdf"
 ---
 
-Règlement sur l'exécution des courtes peines
-privatives de liberté sous forme de travail
-d'intérêt général
+Règlement sur l'exécution du travail d'intérêt
+général
+(RTIG)
 
 E 4 50.06
 
 Tableau historique
-du 29 mai 1991
-(Entrée en vigueur : 15 juin 1991)
+du 25 juillet 2007
+(Entrée en vigueur : 31 juillet 2007)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 397 bis, alinéa 4, du code pénal suisse, du 21 décembre 1937;
-vu l'article 3a de l'ordonnance 3 relative au code pénal suisse, du 16 décembre 1985;
-vu l'article 1 de la loi sur l'exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941;
-vu l'autorisation du 22 mai 1991 du Département fédéral de justice et police,
+vu les articles 37 à 39, 107, 372, 375 et 388, alinéa 1, du code pénal suisse, du 21 décembre 1937;
+vu les articles 1, 11, 12 et 20 de l'ordonnance relative au code pénal et au code militaire, du 19 septembre 2006;
+vu les articles 3, 31 à 33, 60d et 215, alinéa 1, du code pénal militaire, du 13 juin 1927;
+vu l'article 68 de l'ordonnance concernant la justice pénale militaire, du 24 octobre 1979;
+vu les articles 8, alinéa 1, lettre b, alinéa 2, lettres b, c et g, alinéa 5, et 9 de la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 17 novembre 2006;
+vu les articles 376 à 378 du code de procédure pénale, du 29 septembre 1977,
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 (1) Champ d'application
-Une peine privative de liberté d'une durée de 3 mois au plus peut être exécutée sous forme de travail d'intérêt général, avec l'accord de la personne condamnée.
-Art. 2 Conversion
-Sur demande, l'exécution de la peine sous forme de travail d'intérêt général est autorisée en faveur du condamné qui, en raison de son caractère et de ses antécédents, paraît capable
-d'en respecter les conditions.
+Art. 1 Champ d'application
+Le présent règlement est applicable aux personnes condamnées par l'autorité judiciaire à exécuter un travail d'intérêt général allant jusqu'à 720 heures. Cette durée peut être dépassée
+en cas de concours de travaux d'intérêt général.
+Art. 2 Compétences
+1 La section des peines alternatives du service des établissements de détention et des peines alternatives (ci-après : section du service) détermine la nature et la forme du travail
+d'intérêt général, en fixe les conditions et en arrête les charges.
+2 Le service d'application des peines et mesures (ci-après : service placeur) fixe à la personne condamnée le délai pour l'exécution du travail d'intérêt général et prononce
+l'avertissement en cas d'inexécution.
+3 Lorsqu'il y a concours entre des travaux d'intérêt général et des peines privatives de liberté, le service placeur détermine les priorités.
 Art. 3 Nature du travail
-Le condamné travaille, pendant son temps libre, au profit d'un organisme à but social ou d'utilité publique (ci-après : organisme bénéficiaire) désigné par une section du service de
-l'application des peines et mesures (ci-après : la section du service).
-Art. 4 Principes applicables à la conversion
-1 Un jour de privation de liberté équivaut à quatre heures de travail effectif d'intérêt général. (1)
-Calcul et délais
-
-2 Ce travail est effectué sur une période qui est fixée de cas en cas par la section du service, mais qui ne peut pas dépasser 6 mois.
-3 En règle générale, au moins 10 heures de travail doivent être fournies par semaine. (1)
+La personne condamnée exécute le travail d'intérêt général, pendant son temps libre, au profit de collectivités publiques, d'institutions sociales, d'œuvres d'utilité publique ou de
+personnes dans le besoin (ci‑après : organisme bénéficiaire), désignées par la section du service.
+Art. 4 Calcul et délais
+1 Le travail d'intérêt général est effectué sur une période qui est fixée de cas en cas par la section du service, dans le respect de l'échéance décidée par le service placeur, mais qui ne
+doit pas dépasser deux ans lorsqu'il est relatif à un délit et un an lorsqu'il est relatif à une contravention, sous réserve des situations de concours de travaux d'intérêt général.
+2 En règle générale, au moins 8 heures de travail doivent être fournies par semaine.
+3 La durée des déplacements entre le domicile et le lieu de travail et le temps des repas ne sont, en principe, pas pris en considération.
 4 Une suspension provisoire du travail est admissible pour un motif grave.
-5 La durée des déplacements entre le domicile et le lieu de travail et celle des repas ne sont pas prises en considération.
 Art. 5 Absence de rémunération
 1 Le travail d'intérêt général n'est pas rémunéré.
-2 Les frais de déplacement entre le domicile et le lieu de travail, ainsi que des repas, sont à la charge du condamné.
+2 Les frais de déplacement entre le domicile et le lieu de travail, ainsi que ceux occasionnés par d'éventuels repas, sont à la charge de la personne condamnée.
 
 Chapitre II Procédure
 Art. 6 Décision
-1 La section du service convoque le condamné et examine avec lui les modalités de la conversion de la peine. Elle statue sur sa demande et fixe notamment les dates d'exécution et le
-travail à accomplir.
-2 Elle lui donne connaissance du règlement.
+1 Le service placeur transmet les jugements de condamnation à un travail d'intérêt général à la section du service.
+2 La section du service convoque la personne condamnée. Elle fixe les dates d'exécution, le travail à accomplir, ainsi que d'autres éventuelles conditions et charges. Elle s'assure du
+respect du dispositif du jugement.
+3 Elle donne connaissance à la personne condamnée du présent règlement.
 Art. 7 Contrat
-La section du service conclut avec le condamné et l'organisme bénéficiaire un contrat qui précise les conditions auxquelles le condamné est soumis et qui indique le responsable de
-l'organisation et de la surveillance du travail au sein de l'organisme bénéficiaire.
+La section du service conclut avec la personne condamnée et l'organisme bénéficiaire un contrat qui précise les conditions et charges auxquelles la personne condamnée est soumise
+et qui indique le responsable de l'organisation et de la surveillance du travail au sein de l'organisme bénéficiaire.
 Art. 8 Déclaration
-Avant de commencer son travail, le condamné signe une attestation par laquelle il déclare :
-a) ne pas être atteint, à sa connaissance, d'une affection dangereuse pour autrui;
-b) être apte à la tâche à laquelle il a été affecté.
+Avant de commencer le travail d'intérêt général, la personne condamnée signe une attestation par laquelle elle déclare :
+a) ne pas être atteinte, à sa connaissance, d'une affection dangereuse pour autrui;
+b) être apte à la tâche à laquelle elle a été affectée.
 Art. 9 Modification de la décision
 En cours d'exécution, la décision de la section du service peut être modifiée pour un motif grave.
 
 Chapitre III Travail, responsabilité civile et assurance-accidents
 Art. 10 Durée du travail
-1 La durée du travail d'intérêt général peut être cumulée avec celle prévue par la législation sur le travail. Toutefois, l'intéressé ne doit pas être privé de repos quotidien ou
-hebdomadaire.
-2 La législation sur le travail s'applique par analogie dans la mesure où l'organisme bénéficiaire y est soumis.
+1 Lors de l'accomplissement d'un travail d'intérêt général, le nombre maximum d'heures de travail fixé par la loi peut être dépassé. Toutefois, la personne condamnée ne doit pas être
+privée de repos quotidien ou hebdomadaire.
+2 Les dispositions sur la sécurité au travail et sur la protection de la santé sont, en principe, applicables.
 Art. 11 Responsabilité civile
-1 L'Etat répond du dommage causé à autrui par un condamné et qui résulte directement de l'application d'une décision de conversion.
+1 L'Etat répond du dommage causé à autrui par une personne condamnée et qui résulte directement de l'exécution du travail d'intérêt général.
 2 Il est subrogé dans les droits de la victime.
 Art. 12 Assurance-accidents
-Le condamné qui exécute une peine sous forme de travail d'intérêt général est assuré contre les accidents, à titre supplétif, par l'Etat.
+La personne condamnée qui exécute une peine sous forme de travail d'intérêt général est assurée contre les risques d'accidents, à titre supplétif, par l'Etat.
 
 Chapitre IV Contrôle, suspension, interruption et fin du travail
 Art. 13 Information
-Le responsable de l'organisation et de la surveillance du travail informe sans délai la section du service de toute violation du contrat et de tout incident causé ou subi par le condamné à
+Le responsable de l'organisme bénéficiaire informe sans délai la section du service de toute violation du contrat et de tout incident causé ou subi par la personne condamnée à
 l'occasion de l'exécution de sa tâche.
 Art. 14 Contrôle
-La section du service contrôle l'exécution de la décision de conversion, le cas échéant, en se rendant sur le lieu de travail du condamné.
-Art. 15 Suspension
-1 Si le condamné ne respecte pas les conditions fixées ou fait preuve de mauvaise volonté dans l'accomplissement de sa tâche, le responsable désigné peut suspendre l'exécution du
-travail.
-Interruption
+La section du service contrôle l'exécution du travail d'intérêt général, le cas échéant, en se rendant sur le lieu de travail de la personne condamnée.
+Art. 15 Avertissement, suspension, interruption
+1 Si les informations transmises par le responsable de l'organisme bénéficiaire en application de l'article 13 du présent règlement le justifient, la section du service avise le service
+placeur qui, après avoir entendu la personne condamnée, peut prononcer un avertissement formel.
+2 Si la personne condamnée ne respecte pas les conditions et charges fixées, ou fait preuve de mauvaise volonté dans l'accomplissement de sa tâche, et que le maintien de l'activité
+n'est plus justifié, le responsable de l'organisme bénéficiaire suspend l'exécution du travail et informe la section du service qui avise le service placeur.
+3 Dans ce cas, le service placeur, après avoir entendu la personne condamnée, peut :
+a) ordonner la reprise du travail; la date est fixée par la section du service;
+b) prononcer un avertissement formel et ordonner la reprise du travail; la date est fixée par la section du service;
+c) interrompre l'exécution du travail d'intérêt général, si la procédure décrite à la lettre b ne peut raisonnablement être exigée.
 
-2 Dans ce cas, la section du service adresse au condamné tout d'abord un avertissement formel et peut, après l'avoir entendu, ordonner l'interruption du travail d'intérêt général.
-3 Cette interruption peut être décidée, dans les cas graves, sans avertissement préalable.
-4 La suspension et l'interruption du travail peuvent également être ordonnées pour des raisons non directement imputables au condamné.
+4 En cas d'interruption, le service placeur transmet au procureur général les informations nécessaires pour requérir une décision du Tribunal d'application des peines et des mesures.
+5 La suspension et l'interruption du travail peuvent également être ordonnées pour des raisons non directement imputables à la personne condamnée.
 Art. 16 Fin du travail
-Si le condamné a accompli correctement sa tâche, l'organisme bénéficiaire délivre à la section du service une attestation indiquant que le travail a été effectué à sa satisfaction.
-Art. 17 Exécution du solde de peine
-Si le condamné renonce à l'exécution de sa peine sous forme de travail d'intérêt général ou si son travail est interrompu, le solde de sa peine est subi, à bref délai, en régime ordinaire,
-en semi-détention ou par journées séparées.
+Si la personne condamnée a accompli correctement sa tâche, l'organisme bénéficiaire délivre à la section du service une attestation indiquant que le travail a été effectué à sa
+satisfaction. La section du service informe le service placeur.
 
 Chapitre V Voies de droit
-Art. 18 Recours
-1 Les décisions de la section du service sont susceptibles de recours, dans les 30 jours, auprès de la direction du service.
-2 Les décisions de la direction du service de l'application des peines et mesures sont susceptibles de recours, dans les 30 jours, auprès du Conseil d'Etat.
+Art. 17 Recours
+1 Les décisions de la section du service et du service placeur sont susceptibles de recours, dans le délai de 30 jours à partir de leur notification, auprès de la Cour de justice. Le recours
+est formé par des conclusions motivées adressées au greffe de la Cour de justice.
+2 Les articles 376 à 378 du code de procédure pénale, du 29 septembre 1977, sont applicables.
 
 Chapitre VI Dispositions finales et transitoires
-Art. 19 Disposition transitoire
-Le présent règlement est également applicable aux peines qui ont été prononcées avant son entrée en vigueur et dont l'exécution n'a pas encore commencé.
-Art. 20 Validité
-Sa validité est limitée à la durée fixée par l'autorisation du département fédéral de justice et police.
+Art. 18 Clause abrogatoire
+Le règlement sur l'exécution des courtes peines privatives de liberté sous forme de travail d'intérêt général, du 29 mai 1991, est abrogé.
+Art. 19 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Art. 20 Dispositions transitoires
+Les peines privatives de liberté sans sursis de moins de 3 mois prononcées avant le 1 er janvier 2007 sont exécutées sous la forme du travail d'intérêt général selon l'ancien droit.
 
 RSG
 
@@ -110,21 +120,12 @@ Intitulé
 
 E 4 50.06
 
-R sur l'exécution des courtes peines privatives de liberté sous forme de travail d'intérêt général
+R sur l’exécution du travail d’intérêt général
+
+Modification : néant
 
 Date d'adoption
+25.07.2007
 
 Entrée en vigueur
-
-29.05.1991
-
-15.06.1991
-
-29.04.1996
-
-01.10.1996
-
-Modifications :
-1. n.t. : 1, 4/1, 4/3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+31.07.2007
