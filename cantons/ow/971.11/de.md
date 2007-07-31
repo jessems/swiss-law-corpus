@@ -3,300 +3,180 @@ jurisdiction: "OW"
 number: "971.11"
 title: "Gastgewerbeverordnung"
 lang: "de"
-version: "1997-11-01"
-source: "https://www.lexfind.ch/tolv/68569/de"
+version: "2007-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/971.11/versions/660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13377"
-format: "pdf"
+format: "lexwork"
 ---
 
 971.11
+
 Gastgewerbeverordnung
-vom 3. Juli 19971
+
+vom 03.07.1997 (Stand 01.08.2007)
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 7 Absatz 3, Artikel 10 Absatz 3, Artikel 11 Absatz 2,
-Artikel 24
-Absatz 2,
-Artikel 25
-Absatz 2
-sowie
-Artikel 30
-des
-Gastgewerbegesetzes vom 8. Juni 19972,
+
+gestützt auf Artikel 7 Absatz 3, Artikel 10 Absatz 3, Artikel 11 Absatz 2, Artikel 24 Absatz 2, Artikel 25 Absatz 2 sowie Artikel 30 des Gastgewerbegesetzes vom 8. Juni 1997[^1],
+
 beschliesst:
 
-I. Gastgewerbe
-A. Allgemeines
-Art. 1
+# 1. Gastgewerbe
 
-Ausnahmen von der Bewilligungspflicht
+## 1.1. Allgemeines
 
-Von der Bewilligungspflicht sind ausgenommen:
-a. alkoholfreie Jugendherbergen und Jugendhäuser;
-b. gemeinnützige sowie auf gemeinnütziger Basis betriebene alkoholfreie
-Verpflegungsstätten;
-c. Landwirtschafts- und Alpbetriebe, wenn die gastgewerbliche Tätigkeit der
-Direktvermarktung der Landwirtschafts- und Alpprodukte dient und als
-Nebenerwerb gilt;
-d. Kioske für alkoholfreie Getränke und Speisen;
-e. die Abgabe von Speisen und alkoholfreien Getränken über die Gasse
-und im Zustelldienst;
-f. Automaten für Speisen und alkoholfreie Getränke;
-g. Berghütten, die nur einzelne Getränke und Speisen abgeben.
-Art. 2
+###### Art. 1 Ausnahmen von der Bewilligungspflicht
 
-Festlegen der Voraussetzungen
+<sup>1</sup> Von der Bewilligungspflicht sind ausgenommen:
 
-Die Einwohnergemeinden bestimmen im Rahmen der Bewilligungserteilung,
-welche betrieblichen und persönlichen Voraussetzungen im Einzelfall erfüllt
-sein müssen.
-Art. 3
+- a. alkoholfreie Jugendherbergen und Jugendhäuser;
+- b. gemeinnützige sowie auf gemeinnütziger Basis betriebene alkoholfreie Verpflegungsstätten;
+- c. Landwirtschafts- und Alpbetriebe, wenn die gastgewerbliche Tätigkeit der Direktvermarktung der Landwirtschafts- und Alpprodukte dient und als Nebenerwerb gilt;
+- d. Kioske für alkoholfreie Getränke und Speisen;
+- e. die Abgabe von Speisen und alkoholfreien Getränken über die Gasse und im Zustelldienst;
+- f. Automaten für Speisen und alkoholfreie Getränke;
+- g. Berghütten, die nur einzelne Getränke und Speisen abgeben.
 
-Meldepflicht
+###### Art. 2 Festlegen der Voraussetzungen
 
-Die Einwohnergemeinden melden dem zuständigen kantonalen
-Departement die von ihnen erteilten Bewilligungen, die Entzüge sowie die
-verfügten Massnahmen oder betrieblichen Auflagen.
+<sup>1</sup> Die Einwohnergemeinden bestimmen im Rahmen der Bewilligungserteilung, welche betrieblichen und persönlichen Voraussetzungen im Einzelfall erfüllt sein müssen.
 
-B. Bewilligungsvoraussetzungen
-Art. 4
+###### Art. 3 Meldepflicht
 
-Betriebliche Voraussetzungen
-a. Höhe und Fläche
+<sup>1</sup> Die Einwohnergemeinden melden dem zuständigen kantonalen Departement die von ihnen erteilten Bewilligungen, die Entzüge sowie die verfügten Massnahmen oder betrieblichen Auflagen.
 
-1
-Die Räume, die für die Bewirtung von Gästen bestimmt sind, müssen eine
-Mindesthöhe von 2,50 Metern im Licht aufweisen, sofern die Gesamtfläche
-50 Quadratmeter nicht übersteigt. Bei grösseren Gesamtflächen sind
-entsprechende Mehrhöhen zu beachten.
-2
+## 1.2. Bewilligungsvoraussetzungen
 
-Der Hauptwirtschaftsraum muss eine Grundfläche von mindestens
-40 Quadratmetern aufweisen.
+###### Art. 4 Betriebliche Voraussetzungen a. Höhe und Fläche
 
-Gastgewerbeverordnung
+<sup>1</sup> Die Räume, die für die Bewirtung von Gästen bestimmt sind, müssen eine Mindesthöhe von 2,50 Metern im Licht aufweisen, sofern die Gesamtfläche 50 Quadratmeter nicht übersteigt. Bei grösseren Gesamtflächen sind entsprechende Mehrhöhen zu beachten.
 
-Art. 5
+<sup>2</sup> Der Hauptwirtschaftsraum muss eine Grundfläche von mindestens 40 Quadratmetern aufweisen.
 
-971.11
+###### Art. 5 b. Zugänge und Ausgänge
 
-b. Zugänge und Ausgänge
+<sup>1</sup> Alle Räume, die für die Bewirtung von Gästen bestimmt sind, müssen über hinreichend grosse ungehinderte Zugänge von aussen verfügen.
 
-1
+<sup>2</sup> Räumlichkeiten, in denen öffentliche Veranstaltungen durchgeführt werden, haben mindestens einen zweiten Ausgang ins Freie aufzuweisen, der während jeder Veranstaltung von innen ohne weiteres geöffnet werden kann und gut sichtbar als Notausgang bezeichnet ist. Die verantwortliche Person und das Personal sind dafür verantwortlich, dass diese Voraussetzung stets erfüllt ist.
 
-Alle Räume, die für die Bewirtung von Gästen bestimmt sind, müssen über
-hinreichend grosse ungehinderte Zugänge von aussen verfügen.
-2
+###### Art. 6 c. weitere Anforderungen
 
-Räumlichkeiten, in denen öffentliche Veranstaltungen durchgeführt
-werden, haben mindestens einen zweiten Ausgang ins Freie aufzuweisen,
-der während jeder Veranstaltung von innen ohne weiteres geöffnet werden
-kann und gut sichtbar als Notausgang bezeichnet ist. Die verantwortliche
-Person und das Personal sind dafür verantwortlich, dass diese
-Voraussetzung stets erfüllt ist.
-Art. 6
+<sup>1</sup> Für die weitere Ausgestaltung der Räumlichkeiten, insbesondere die Beleuchtung, Belüftung, Heizung, Kücheneinrichtung, Buffetanlagen, Nebenräume und Aborte, sind im Rahmen der vorliegenden Bestimmungen die Vorschriften der Lebensmittelgesetzgebung[^2] sowie die Richtlinien der zuständigen Fachorganisationen, soweit sie vom Regierungsrat allgemeinverbindlich erklärt wurden, massgebend.
 
-c. weitere Anforderungen
+<sup>2</sup> In feuerpolizeilicher Hinsicht gilt das Gleiche für die Richtlinien der Vereinigung kantonaler Feuerversicherungsanstalten.
 
-1
+<sup>3</sup> Die verantwortliche Person sorgt dafür, dass Laser- und Lichteffekte, Nebelanlagen und dergleichen nach dem jeweiligen Stand der Technik eingerichtet und betrieben werden, so dass die Gesundheit nicht gefährdet wird. Der Einwohnergemeinderat kann solche Anlagen vorläufig verbieten, bis ihre Unschädlichkeit durch einen Bericht einer von ihm bezeichneten sachverständigen Stelle auf Kosten des Inhabers oder der Inhaberin der Bewilligung nachgewiesen ist.
 
-Für die weitere Ausgestaltung der Räumlichkeiten, insbesondere die
-Beleuchtung, Belüftung, Heizung, Kücheneinrichtung, Buffetanlagen,
-Nebenräume und Aborte, sind im Rahmen der vorliegenden Bestimmungen
-die Vorschriften der Lebensmittelgesetzgebung3 sowie die Richtlinien der
-zuständigen Fachorganisationen, soweit sie vom Regierungsrat
-allgemeinverbindlich erklärt wurden, massgebend.
-2
+###### Art. 7 d. Räume für Tanzanlässe
 
-In feuerpolizeilicher Hinsicht gilt das Gleiche für die Richtlinien der
-Vereinigung kantonaler Feuerversicherungsanstalten.
-3
+<sup>1</sup> Für Räumlichkeiten, die als Dancing, Diskothek und dergleichen für regelmässige Tanzanlässe bestimmt sind, können die in der vorliegenden Verordnung und in den allgemeinverbindlich erklärten Richtlinien festgelegten Mindestanforderungen angemessen erhöht werden. Sie müssen ferner eine Tanzfläche aufweisen, die von den für die Bewirtung der Gäste bestimmten Flächen wenigstens optisch abgetrennt sind.
 
-Die verantwortliche Person sorgt dafür, dass Laser- und Lichteffekte,
-Nebelanlagen und dergleichen nach dem jeweiligen Stand der Technik
-eingerichtet und betrieben werden, so dass die Gesundheit nicht gefährdet
-wird. Der Einwohnergemeinderat kann solche Anlagen vorläufig verbieten,
-bis ihre Unschädlichkeit durch einen Bericht einer von ihm bezeichneten
-sachverständigen Stelle auf Kosten des Inhabers oder der Inhaberin der
-Bewilligung nachgewiesen ist.
-Art. 7
+<sup>2</sup> Ermöglichen die Zu- und Ausgänge in Notfällen keine Leerung der Räumlichkeiten innert nützlicher Frist, so können die zulässigen Steh- und Sitzplätze beschränkt werden.
 
-d. Räume für Tanzanlässe
+###### Art. 8 e. Gelegenheitswirtschaften
 
-1
+<sup>1</sup> Für Gelegenheitswirtschaften gelten die betrieblichen Vorschriften dieser Verordnung sinngemäss.
 
-Für Räumlichkeiten, die als Dancing, Diskothek und dergleichen für
-regelmässige Tanzanlässe bestimmt sind, können die in der vorliegenden
-Verordnung und in den allgemeinverbindlich erklärten Richtlinien
-festgelegten Mindestanforderungen angemessen erhöht werden. Sie
-müssen ferner eine Tanzfläche aufweisen, die von den für die Bewirtung der
-Gäste bestimmten Flächen wenigstens optisch abgetrennt sind.
-2
-Ermöglichen die Zu- und Ausgänge in Notfällen keine Leerung der
-Räumlichkeiten innert nützlicher Frist, so können die zulässigen Steh- und
-Sitzplätze beschränkt werden.
+###### Art. 9 Persönliche Voraussetzungen
 
-Art. 8
+<sup>1</sup> Die Voraussetzungen für eine einwandfreie Führung der Gastwirtschaft erfüllt insbesondere, wer:
 
-e. Gelegenheitswirtschaften
+- a. über hinreichende Fachkenntnisse zur Führung einer Gastwirtschaft verfügt;
+- b. in den letzten zwei Jahren nicht wiederholt oder in schwerwiegender Weise Vorschriften der Gesundheits-, der Lebensmittel-, der Fremden-, der Wirtschaftspolizei, des Arbeitsrechts oder der Betäubungsmittelgesetzgebung[^3] verletzt hat.
 
-Für Gelegenheitswirtschaften gelten die betrieblichen Vorschriften dieser
-Verordnung sinngemäss.
-Art. 9
-1
+<sup>2</sup> Hinreichende Fachkenntnisse können namentlich nachgewiesen werden durch:
 
-Persönliche Voraussetzungen
+- a. einen eidgenössischen Fähigkeitsausweis oder einen gleichwertigen Fachausweis in den Bereichen Gastwirtschaft, Hauswirtschaft, Nahrung oder Getränke;
+- b. wenigstens drei Jahre Berufserfahrung auf dem Gebiet der Lebensmittelhygiene;
+- c. ein Diplom einer vom zuständigen Departement anerkannten gastgewerblichen Fachschule;
+- d. einen andern vom zuständigen Departement anerkannten Fachausweis der Kantone.
 
-Die Voraussetzungen für eine einwandfreie Führung der Gastwirtschaft
-erfüllt insbesondere, wer:
-a. über hinreichende Fachkenntnisse zur Führung einer Gastwirtschaft
-verfügt,
-b. in den letzten zwei Jahren nicht wiederholt oder in schwerwiegender
-Weise Vorschriften der Gesundheits-, der Lebensmittel-, der Fremden-,
-der Wirtschaftspolizei, des Arbeitsrechts oder der Betäubungsmittelgesetzgebung4 verletzt hat.
+<sup>3</sup> Bei Gelegenheitswirtschaften hat eine geeignete Person die Verantwortung für die Überwachung und Ordnung des Wirtschaftsbetriebes zu übernehmen.
 
-Gastgewerbeverordnung
+# 2. Bewilligungsgebühren und Abgaben
 
-971.11
+###### Art. 10 Gebühren
 
-2
+<sup>1</sup> Für die Erteilung von Bewilligungen werden einmalige Gebühren in nachstehendem Rahmen erhoben (Gebühren in Fr.):
 
-Hinreichende Fachkenntnisse können namentlich nachgewiesen werden
-durch:
-a. einen eidgenössischen Fähigkeitsausweis oder einen gleichwertigen
-Fachausweis in den Bereichen Gastwirtschaft, Hauswirtschaft, Nahrung
-oder Getränke;
-b. wenigstens drei Jahre Berufserfahrung auf dem Gebiet der
-Lebensmittelhygiene;
-c. ein Diplom einer vom zuständigen Departement anerkannten
-gastgewerblichen Fachschule;
-d. einen andern vom zuständigen Departement anerkannten Fachausweis
-der Kantone.
-3
+- a. Gastwirtschaftsbewilligung
+- b. Gelegenheitswirtschaft
+- c. Kleinhandel mit gebrannten Wassern
+- d. übrige Verrichtungen
 
-Bei Gelegenheitswirtschaften hat eine geeignete Person die
-Verantwortung für die Überwachung und Ordnung des Wirtschaftsbetriebes
-zu übernehmen.
+<sup>2</sup> Für die Verweigerung oder den Entzug von Bewilligungen wird eine Behandlungsgebühr von Fr. 200.– bis Fr. 1 000.– erhoben.
 
-II. Bewilligungsgebühren und Abgaben
-Art. 10
+###### Art. 11 Abgabe
 
-Gebühren
+<sup>1</sup> Für den Kleinhandel und den Ausschank von gebrannten Wassern wird eine einmalige Abgabe bis Fr. 3 000.– erhoben.
 
-1
+<sup>2</sup> Die Abgabe wird nach Art und Bedeutung des Betriebes oder Anlasses festgesetzt.
 
-Für die Erteilung von Bewilligungen werden einmalige Gebühren in
-nachstehendem Rahmen erhoben:
-Fr.
-a. Gastwirtschaftsbewilligung
-200.– bis 2 000.–
-b. Gelegenheitswirtschaft
-0.– bis 500.–
-c. Kleinhandel mit gebrannten Wassern
-200.– bis 800.–
-d. übrige Verrichtungen
-50.– bis 800.–
-2
-Für die Verweigerung oder den Entzug von Bewilligungen wird eine
-Behandlungsgebühr von Fr. 200.– bis Fr. 1 000.– erhoben.
+<sup>3</sup> Wird die Bewilligungsgebühr für Gelegenheitswirtschaften erlassen, so kann auch auf die Abgabe verzichtet werden.
 
-Art. 11
+# 3. Verfahren
 
-Abgabe
+###### Art. 12 Gesuchseinreichung
 
-1
+<sup>1</sup> Gesuche um die Erteilung von Bewilligungen sind mit den erforderlichen Unterlagen beim Einwohnergemeinderat einzureichen.
 
-Für den Kleinhandel und den Ausschank von gebrannten Wassern wird
-eine einmalige Abgabe bis Fr. 3 000.– erhoben.
-2
-Die Abgabe wird nach Art und Bedeutung des Betriebes oder Anlasses
-festgesetzt.
-3
-Wird die Bewilligungsgebühr für Gelegenheitswirtschaften erlassen, so
-kann auch auf die Abgabe verzichtet werden.
+###### Art. 13 Rechtsschutz
 
-III. Verfahren
-Art. 12
+<sup>1</sup> … \*
 
-Gesuchseinreichung
+<sup>2</sup> Beschwerden gegen Sofortmassnahmen kommt keine aufschiebende Wirkung zu.
 
-Gesuche um die Erteilung von Bewilligungen sind mit den erforderlichen
-Unterlagen beim Einwohnergemeinderat einzureichen.
-Art. 13
+# 4. Übergangs- und Schlussbestimmungen
 
-Rechtsschutz
+###### Art. 14 Anpassung bisheriger Patente und Bewilligungen
 
-1
+<sup>1</sup> Für die Ersetzung bisheriger Patente und Bewilligungen werden in der Regel keine Gebühren erhoben. Das zuständige kantonale Departement stellt zusammen mit den Einwohnergemeinden die Anpassung sicher.
 
-Gegen Verfügungen und Entscheide des Einwohnergemeinderates kann
-innert 20 Tagen beim zuständigen Departement und gegen solche des
-zuständigen Departementes innert 20 Tagen beim Regierungsrat
-Beschwerde erhoben werden. Die Beschwerde muss schriftlich erfolgen und
-einen Antrag mit einer Begründung enthalten.
-2
+###### Art. 15 Anpassung bisheriger Betriebe
 
-Beschwerden gegen Sofortmassnahmen kommt keine aufschiebende
-Wirkung zu.
+<sup>1</sup> Bestehende Betriebe, welche die baulichen Voraussetzungen nicht in allen Teilen erfüllen (z.B. Raumhöhe), können im Sinne der Besitzstandswahrung weitergeführt werden. Anpassungen an die neuen Bestimmungen sind dann vorzunehmen, wenn wesentliche An- und Umbauten vorgenommen werden oder es die Sicherheit der Gäste erfordert.
 
-Gastgewerbeverordnung
+###### Art. 16 Aufhebung und Anpassung bisherigen Rechts
 
-971.11
+<sup>1</sup> Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, insbesondere:
 
-IV. Übergangs- und Schlussbestimmungen
-Art. 14
+- a. die Vollziehungsverordnung zum Gastwirtschaftsgesetz vom 27. Oktober 1971[^4], ausgenommen die Artikel 16a bis 16f; diese Bestimmungen[^5] gelten bis zum Erlass einer entsprechenden Verordnung als «Tourismusverordnung»;
+- b. der Regierungsratsbeschluss über die Ausübung des Weinhandels vom 20. November 1945[^6],
+- c. ...[^7]
 
-Anpassung bisheriger Patente und Bewilligungen
+###### Art. 17 Inkrafttreten
 
-Für die Ersetzung bisheriger Patente und Bewilligungen werden in der Regel
-keine Gebühren erhoben. Das zuständige kantonale Departement stellt
-zusammen mit den Einwohnergemeinden die Anpassung sicher.
-Art. 15
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^8] Sie unterliegt dem fakultativen Referendum.
 
-Anpassung bisheriger Betriebe
+**Informationen zum Erlass**
 
-Bestehende Betriebe, welche die baulichen Voraussetzungen nicht in allen
-Teilen erfüllen (z.B. Raumhöhe), können im Sinne der Besitzstandswahrung
-weitergeführt werden. Anpassungen an die neuen Bestimmungen sind dann
-vorzunehmen, wenn wesentliche An- und Umbauten vorgenommen werden
-oder es die Sicherheit der Gäste erfordert.
-Art. 16
+Ursprüngliche Fundstelle: OGS 1997, 85
 
-Aufhebung und Anpassung bisherigen Rechts
+geändert durch
 
-Die dieser Verordnung widersprechenden Bestimmungen werden
-aufgehoben, insbesondere:
-a. die Vollziehungsverordnung zum Gastwirtschaftsgesetz vom 27. Oktober
-19715, ausgenommen die Artikel 16a bis 16f; diese Bestimmungen6
-gelten bis zum Erlass einer entsprechenden Verordnung als
-«Tourismusverordnung»;
-b. der Regierungsratsbeschluss über die Ausübung des Weinhandels vom
-20. November 19457,
-c. Art. 9, 10 und 11 der Verordnung über Lotterien, gewerbsmässige
-Wetten und Spiele vom 21. April 19778.
-Art. 17
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13)
 
-Inkrafttreten
+OGS 1997, 85
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.9 Sie
-unterliegt dem fakultativen Referendum.
+# Änderungstabelle - Nach Beschluss
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.07.1997 | 01.11.1997 | Erlass | Erstfassung | OGS 1997, 85 |
+| 15.03.2007 | 01.08.2007 | Art. 13 Abs. 1 | aufgehoben | OGS 2007, 13 |
 
-LB XXIV, 355
-LB XXIV, 348
-SR 817
-SR 812.12
-LB XIII, 399, XV, 169, und XIX, 345
-Art. 16a bis 16f aufgehoben durch Art. 8 der Tourismusverordnung vom 3. Juli 1997
-(LB XXIV, 369)
-LB VIII, 89
-LB XVI, 15
-Vom Regierungsrat auf 1. November 1997 in Kraft gesetzt
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.07.1997 | 01.11.1997 | Erstfassung | OGS 1997, 85 |
+| Art. 13 Abs. 1 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
+
+[^1]: GDB 971.1
+[^2]: SR 817
+[^3]: SR 812.2
+[^4]: OGS 1973, 17, OGS 1976, 40, OGS 1986, 120
+[^5]: Art. 16a bis 16f aufgehoben durch Art. 8 der Tourismusverordnung vom 3. Juli 1997 (OGS 1997, 87)
+[^6]: OGS 1950, 31
+[^7]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1997, 85 konsultiert werden
+[^8]: Vom Regierungsrat auf 1. November 1997 in Kraft gesetzt
