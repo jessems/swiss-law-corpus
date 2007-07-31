@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1621"
 title: "VERORDNUNG über die pädagogisch-therapeutischen Schuldienste"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/89832/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/89834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18117"
 format: "pdf"
 ---
@@ -12,29 +12,29 @@ format: "pdf"
 10.1621
 VERORDNUNG
 über die pädagogisch-therapeutischen Schuldienste
-(vom 24. April 1991; Stand am 1. Januar 2007)
+(vom 24. April 1991; Stand am 1. August 2007)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 56 und 100 Absatz 4 der Schulordnung des Kantons Uri 1
-sowie auf Artikel 90 Absatz 2 der Kantonsverfassung 2 ,
-beschliesst:
+gestützt auf Artikel 67 des Schulgesetzes vom 2. März 19971 und auf Artikel
+90 Absatz 2 der Kantonsverfassung2,
+beschliesst:3
 Artikel 1
 
 Zweck
 
 Diese Verordnung bezweckt, pädagogisch-therapeutische Massnahmen im
 Kanton Uri sicherzustellen und zu fördern.
-Artikel 2
+Artikel 24
 
 Begriffe und Geltungsbereich
 
 Als pädagogisch-therapeutische Massnahmen im Sinne dieser Verordnung
 gelten Behandlungen von
-a) Sprachstörungen (Logopädie)
-b) Lese- und Rechtschreibschwächen (Legasthenie)
-c) Rechenschwächen (Dyskalkulie)
-d) Störungen des Bewegungserlebens und -verhaltens (Psychomotorik)
-e) behinderten Kindern im Vorschulalter (heilpädagogische Früherziehung)
+a) Sprachstörungen (Logopädie);
+b) Zusatzunterricht für hör-, seh- und körperbehinderte Schülerinnen und
+Schüler;
+c) Störungen des Bewegungserlebens und -verhaltens (Psychomotorik);
+d) Kindern mit Entwicklungsverzögerungen und Behinderungen im Vorschulalter (heilpädagogische Früherziehung).
 Artikel 3
 
 Trägerschaft
@@ -42,26 +42,33 @@ Trägerschaft
 1 Träger der pädagogisch-therapeutischen Schuldienste können der Kanton,
 
 die Gemeinden oder Dritte sein.
+
 2 Schuldienste der Gemeinden oder Dritter gelten nur dann als solche im
 
 Sinne dieser Verordnung, wenn sie vom Erziehungsrat anerkannt worden
 sind.
 3 Mit seiner Anerkennung hat der Erziehungsrat sicherzustellen, dass der
-entsprechende Schuldienst dem Ziel dieser Verordnung entspricht und erhalten bleibt. Der Erziehungsrat kann hiefür Bedingungen und Auflagen verfügen. Er kann insbesondere vorschreiben, dass Anstellungsverträge und
-Pflichtenhefte sowie andere kostenwirksame Massnahmen von ihm vorgängig zu genehmigen sind.
-___________
+entsprechende Schuldienst dem Ziel dieser Verordnung entspricht und er___________
 1
-2
 
 RB 10.1111
 RB 1.1101
+Fassung gemäss LRB vom 31. März 2004, in Kraft gesetzt auf den 1. August 2007
+(AB vom 16. April 2004).
+4
+Fassung gemäss LRB vom 31. März 2004, in Kraft gesetzt auf den 1. August 2007
+(AB vom 16. April 2004).
+2
+3
 
 1
 
 10.1621
+halten bleibt. Der Erziehungsrat kann hiefür Bedingungen und Auflagen verfügen. Er kann insbesondere vorschreiben, dass Anstellungsverträge und
+Pflichtenhefte sowie andere kostenwirksame Massnahmen von ihm vorgängig zu genehmigen sind.
 Übergangsbestimmung
-Pädagogisch-therapeutische Schuldienste der Gemeinden und Dritter, die beim
-Inkrafttreten dieser Verordnung mit Beiträgen des Kantons oder der Gemeinde unterstützt werden, gelten als anerkannt.
+Pädagogisch-therapeutische Schuldienste der Gemeinden und Dritter, die beim Inkrafttreten dieser Verordnung mit Beiträgen des Kantons oder der Gemeinde unterstützt
+werden, gelten als anerkannt.
 
 Artikel 4
 
@@ -74,9 +81,9 @@ Berechnungsgrundlage werden jene ausgewiesenen Kosten anerkannt, die mit dem Bet
 unmittelbar zusammenhängen.
 2 Beiträge des Bundes, insbesondere solche der Invalidenversicherung,
 sind vorweg abzuziehen. Bei Schuldiensten Dritter bestimmt die zuständige
-Direktion 3 den zumutbaren Kostenanteil, den der Dritte selbst zu tragen hat
+Direktion5 den zumutbaren Kostenanteil, den der Dritte selbst zu tragen hat
 und der ebenfalls vorweg abzuziehen ist.
-3 In diesem Rahmen bestimmt die zuständige Direktion 4 die anrechenbaren
+3 In diesem Rahmen bestimmt die zuständige Direktion6 die anrechenbaren
 Restkosten.
 Artikel 5
 
@@ -91,47 +98,43 @@ Artikel 6
 
 c) Verfahren
 
-Gemeinde, bzw. der Dritte hat der zuständigen Direktion 5 mit dem
+Gemeinde, bzw. der Dritte hat der zuständigen Direktion7 mit dem
 Beitragsgesuch alle Unterlagen einzureichen, die erforderlich sind, um die
 ausgewiesenen Restkosten erkennen und den Beitrag berechnen zu können.
-2 Gestützt darauf erlässt die zuständige Direktion 6 die Beitragsverfügung
+2 Gestützt darauf erlässt die zuständige Direktion8 die Beitragsverfügung
 und veranlasst die Auszahlung. Handelt es sich um einen Schuldienst des
 Kantons oder eines Dritten, fordert sie die Gemeinden auf, ihren Beitrag
 dem Kanton einzuzahlen.
 1 Die
 
-Artikel 7
-
-Vollzug und Aufsicht
-
-1 Die zuständige Direktion 7 vollzieht diese Verordnung, soweit nicht eine an-
-
-dere Stelle hiefür bezeichnet ist.
 ___________
-3
-
-Erziehungsdirektion vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Erziehungsdirektion vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
 5
-Erziehungsdirektion vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-6
-Erziehungsdirektion vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 7
-Erziehungsdirektion vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-4
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+8
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+6
 
 2
 
 10.1621
-2 Der Erziehungsrat beaufsichtigt die beitragsberechtigten pädagogisch-the-
+Artikel 7
 
-rapeutischen Schuldienste Dritter und der Gemeinden, letztere im gegenseitigen Einvernehmen mit dem betreffenden Schulrat.
+Vollzug und Aufsicht
+
+1 Die zuständige Direktion9 vollzieht diese Verordnung, soweit nicht eine an-
+
+dere Stelle hiefür bezeichnet ist.
+2 Der Erziehungsrat beaufsichtigt die beitragsberechtigten pädagogisch-therapeutischen Schuldienste Dritter und der Gemeinden, letztere im gegenseitigen Einvernehmen mit dem betreffenden Schulrat.
 Artikel 8
 
 Ausführungsbestimmungen
 
 1 Der Regierungsrat kann diese Verordnung näher ausführen.
-2 Die zuständige Direktion 8 kann Richtlinien erlassen.
+2 Die zuständige Direktion10 kann Richtlinien erlassen.
 
 Artikel 9
 
@@ -139,32 +142,33 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a) die Verordnung vom 5. November 1970 betreffend Beitragsleistung an
-das Sprachheilambulatorium Uri mit Behandlungsstellen in den Gemeinden 9
-b) die Ausführungsbestimmungen vom 31. August 1971 betreffend die Behandlung von Legasthenie 10
-c) die Verordnung vom 21. September 1983 über Beiträge an den
-heilpädagogischen Frühberatungs- und Frühbehandlungsdienst Uri. 11
+das Sprachheilambulatorium Uri mit Behandlungsstellen in den Gemeinden11;
+b) die Ausführungsbestimmungen vom 31. August 1971 betreffend die Behandlung von Legasthenie12;
+c) die Verordnung vom 21. September 1983 über Beiträge an den heilpädagogischen Frühberatungs- und Frühbehandlungsdienst Uri.13
 Artikel 10
 
 Inkrafttreten
 
 1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt. 12
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt.14
 
 Im Namen des Landrates
 Der Präsident: Anton Furrer
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-8
-
-Erziehungsdirektion vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-RB 10.1621
-10
-RB 10.1624
-11
-RB 10.1635
-12
-Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1992
 9
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+RB 10.1621
+12
+RB 10.1624
+13
+RB 10.1635
+14
+Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1992.
+10
+11
 
 3
