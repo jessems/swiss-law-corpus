@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/72177/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/72181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14283"
 format: "pdf"
 ---
@@ -444,10 +444,10 @@ b) ... 40)
 c) für die Zulassung zu Ausbildungsgängen, die eine erweiterte Schulbildung erfordern.
 Art. 46
 Schultypen
-1 Die Abteilungen der Kantonsschule Schaffhausen sind: 39)
+1 Die Abteilungen der Kantonsschule Schaffhausen sind: 54)
 
 a) die Maturitätsschule,
-b) die Diplommittelschule.
+b) die Fachmittelschule.
 2 Durch Dekret des Kantonsrates 48) können an der Kantonsschule weitere Abteilungen eingerichtet oder bestehende ganz oder vorübergehend
 aufgehoben werden. 39)
 3 Der Kantonsrat 48) regelt durch Dekret 11) die Organisation, die Dauer und die Aufnahmebedingungen an der Kantonsschule. Einzelheiten
@@ -983,3 +983,5 @@ gemäss G vom 19. Januar 2004, Amtsblatt 2004, S. 1319).
 (Amtsblatt 2006, S. 913, S. 1545).
 53) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1. Juli 2007
 (Amtsblatt 2007, S. 115, S. 900).
+54) Fassung gemäss G vom 8. Mai 2006, in Kraft getreten am 1. August 2007
+(Amtsblatt 2006, S. 611, S. 1160).
