@@ -3,15 +3,14 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/59810/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/59811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
 
 Besoldungsverordnung
-für die Lehrpersonen und die Fachpersonen
-der schulischen Dienste
+für die Lehrpersonen und die Fachpersonen der schulischen Dienste
 vom 17. Juni 2005 *
 
 Der Regierungsrat des Kantons Luzern,
@@ -63,7 +62,6 @@ Bestimmungen der Besoldungsverordnung für das Staatspersonal 3 anzuwenden:
 über die Prämien für die Nichtberufsunfallversicherung,
 über die Abtretung und Verpfändung von
 Besoldungsforderungen.
-
 Anpassung der Löhne zur Erhaltung der Kaufkraft
 
 Der Regierungsrat beschliesst gemäss § 32 Absatz 5 des Personalgesetzes 4 über die allgemeine Anpassung
@@ -344,10 +342,11 @@ Evaluieren der eigenen Tätigkeit
 
 Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 1
+Fachkompetenz:
 
 – Lehrdiplom für den Kindergarten oder Lehrdiplom für den Kindergarten und die Unterstufe der
 Primarschule
+2. Strich 1
 
 Lehrperson für die Primarschule
 
@@ -387,11 +386,12 @@ Evaluieren der eigenen Tätigkeit
 
 Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 2
+Fachkompetenz:
 
 – Lehrdiplom für die Primarschule oder Lehrdiplom für die Primarstufe (1.–6. Klasse) oder Lehrdiplom für
 den Kindergarten und die Unterstufe der Primarschule (Einsatz an der 1. und 2. Klasse) oder Lehrdiplom für
 den Fachbereich (Einsatz im Fachbereich)
+2. Strich 2
 
 Lehrperson für die Kleinklassen / Sonderschulen auf Primar- und Kindergartenstufe
 
@@ -427,7 +427,7 @@ Evaluieren der eigenen Tätigkeit
 
 Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 3
+Fachkompetenz:
 
 –
 
@@ -437,6 +437,8 @@ und
 –
 
 Zusatzausbildung in Schulischer Heilpädagogik
+
+3. Strich 3
 
 Lehrperson für die Sekundarstufe I der Volksschule
 Lehrperson II für das Untergymnasium
@@ -482,7 +484,7 @@ Evaluieren der eigenen Tätigkeit
 
 Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 4
+Fachkompetenz:
 
 –
 
@@ -491,6 +493,8 @@ Lehrdiplom für die Sekundarstufe I oder Lehrdiplom für den Fachbereich (Einsat
 –
 
 im Sonderschulbereich und Werkschulbereich zusätzlich eine Ausbildung in Schulischer Heilpädagogik
+
+3. Strich 4
 
 Lehrperson für Integrative Förderung auf Primar- und Kindergartenstufe
 (gemäss Verordnung über die Förderangebote der Volksschule)
@@ -759,9 +763,11 @@ Beraten der im Einzelfall Beteiligten
 
 fallbezogenes Administrieren
 
-– Beraten und Informieren der Erziehungsberechtigten, der Spielgruppen und Kindergärten, der
-Öffentlichkeit und von Fachstellen (inkl. Prävention)
+–
 
+Beraten und Informieren der Erziehungsberechtigten, der Spielgruppen und Kindergärten, der
+
+Öffentlichkeit und von Fachstellen (inkl. Prävention)
 – Zusammenarbeiten mit Lehrpersonen der Kindergartenstufe, Erziehungsberechtigten, schulischen
 Diensten und Amtsstellen
 –
@@ -900,7 +906,7 @@ Evaluieren der eigenen Tätigkeit
 
 Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 5
+Fachkompetenz:
 
 –
 
@@ -909,7 +915,7 @@ Lehrdiplom für die Sekundarstufe I
 und
 –
 
-Weiterbildung in Beratung und Coaching im Umfang eines Nachdiplomkurses
+Weiterbildung in Beratung und Coaching im Umfang eines Nachdiplomkurses 5
 
 Lehrperson für das Obergymnasium und das Kurzzeitgymnasium
 
@@ -1007,58 +1013,7 @@ und
 
 Weiterbildung im Bereich der Erwachsenenbildung
 
-Lehrperson an Seminaren
-
-Funktionsgruppe C; Lohnklasse 24
-Aufgaben:
-
-Unterrichten und Führen von Lernenden in der Regel im Klassenunterricht
-–
-
-Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
-
-–
-
-Beraten und Begleiten der Lernenden
-
-–
-
-Vorbereiten der Lernenden auf die Berufstätigkeit
-
-–
-
-Beurteilen der Lernenden
-
-– Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten, Schulen der
-Zielstufe und Amtsstellen
-–
-
-Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
-
-–
-
-Mitarbeiten und Examinieren bei Diplomprüfungen
-
-–
-
-Entwickeln und Evaluieren der eigenen Schule
-
-–
-
-Evaluieren der eigenen Tätigkeit
-
-–
-
-Sichweiterbilden in allen Tätigkeitsbereichen
-
-Fachkompetenz:
-
-– Hochschulabschluss und Diplom für das Höhere Lehramt oder eine andere fachliche und pädagogische
-Ausbildung mit gleichem Niveau
-oder
-–
-
-Lehrdiplom für die Volksschule und/oder die Sekundarstufe II und fachdidaktische Weiterbildung
+Funktion «Lehrperson an Seminaren» 6
 
 Lehrperson für die Berufsfachschule, die Berufsmittelschule und die Fachmittelschule
 
@@ -1111,7 +1066,7 @@ und
 
 Lehrbefähigung für die Sekundarstufe II oder berufspädagogische Zusatzausbildung
 
-Lehrperson für Instrumentalunterricht und Sologesang an Gymnasien, Seminaren und Fachmittelschulen
+Lehrperson für Instrumentalunterricht und Sologesang an Gymnasien und Fachmittelschulen 7
 
 Funktionsgruppe C/D; Lohnklasse 21
 Aufgaben:
@@ -1206,7 +1161,10 @@ Sichweiterbilden in allen Tätigkeitsbereichen
 
 Fachkompetenz:
 
-– Lehrdiplom staatlich anerkannter Musikberufsschulen (Hochschulen/Fachhochschulen) oder Lehrdiplom
+–
+
+Lehrdiplom staatlich anerkannter Musikberufsschulen (Hochschulen/Fachhochschulen) oder Lehrdiplom
+
 des Schweizerischen Musikpädagogischen Verbandes (SMPV)
 und
 –
@@ -1401,11 +1359,12 @@ und
 Nachdiplomstudium Schulleitung
 
 Bei der Einreihung werden die Schulstufe, die Grösse der zu leitenden Schule, die Komplexität der Aufgaben
+
 und das Schulleitungsmodell berücksichtigt.
 
 Beträgt der Anteil der Schulleitungsfunktion an den Volksschulen mindestens 75 Prozent eines Vollpensums,
 wird die Schulleitungstätigkeit und die Lehrtätigkeit gemäss Einreihung als Schulleiterin oder Schulleiter
-besoldet. 6
+besoldet. 8
 
 Lehrperson im Weiterbildungsbereich
 
@@ -1449,18 +1408,22 @@ Fachkompetenz:
 abhängig vom Unterrichtsfach und -niveau des Kurses/Lehrganges
 
 1
-2
-3
-4
-5
-6
 
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94)
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94)
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94)
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94)
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94)
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94)
+Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+3
+Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+4
+Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+5
+Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+6
+Aufgehoben durch Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).
+7
+Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).
+8
+Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+2
 
 Anhang 2
 
@@ -1478,13 +1441,12 @@ B. Kantonale Schulen
 Die Funktionszulagen betragen für:
 
 Sonderfunktionen an Kantonsschulen
-und Seminaren
 
 pro Klasse und Jahr
 
-Sonderfunktionen an Berufsfachschulen
+Fr. 1350.– 1
 
-Fr. 1350.–
+Sonderfunktionen an Berufsfachschulen
 
 pro Klasse und Jahr
 
@@ -1499,6 +1461,10 @@ Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter:
 Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine
 Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht zugemutet werden kann. Das Amt
 für Volksschulbildung erlässt Weisungen.
+
+1
+
+Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G2007 175)
 
 Tabelle der Änderungen der Besoldungsverordnung für die Lehrpersonen und die Fachpersonen
 der schulischen Dienste vom 17. Juni 2005 (G 2005 153)
@@ -1523,17 +1489,24 @@ Art der
 Änderung
 
 1.
+2.
 
+Änderung
 Änderung
 
 11. 4. 06
+29. 5. 07
 
+—
 —
 
 G 2006 94
+G 2007 175
 
 Anhang 1
+Anhänge 1 und 2
 
+geändert
 geändert
 
 1
