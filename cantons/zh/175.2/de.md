@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/122592/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/122594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer I a. Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit35
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 1
 
@@ -133,7 +133,7 @@ b. den weiteren am Verfahren Beteiligten;
 c.35 anderen Personen auf ihr Gesuch hin, wenn sie durch die materielle Erledigung einer Angelegenheit berührt sind und ein
 schutzwürdiges Interesse an deren Aufhebung oder Änderung
 haben;
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 3
 
@@ -141,7 +141,7 @@ haben;
 
 Verwaltungsrechtspflegegesetz
 
-d.44 der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes2,
+d.43 der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes2,
 wenn eine Schlichtungsverhandlung durchgeführt wurde.
 2 Die schriftliche Mitteilung ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen, die das zulässige ordentliche Rechtsmittel, die Rechtsmittelinstanz und die Rechtsmittelfrist bezeichnet.35
 3 Sind von der Anordnung zahlreiche Personen oder Personen, die
@@ -222,7 +222,7 @@ b. wenn er aus einem erledigten und nicht mehr weiterziehbaren
 Verfahren vor einer zürcherischen Verwaltungs- oder Gerichtsbehörde Kosten schuldet;
 c.34 wenn er als zahlungsunfähig erscheint.
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 5
 
@@ -283,7 +283,7 @@ Verwaltungsrechtspflegegesetz
 
 2 Erstinstanzliche Anordnungen der Direktionen und Ämter in folgenden Gebieten können unmittelbar beim Verwaltungsgericht angefochten werden:
 1. Bewilligungen ärztlicher Privatapotheken
-2.51 Bewilligungen zur Ausübung der Berufe der Gesundheitspflege
+2.50 Bewilligungen zur Ausübung der Berufe der Gesundheitspflege
 und Zulassungsbeschränkungen gemäss Art. 55 a KVG23
 3. Vollzug der Betäubungsmittelgesetzgebung
 4. Bewilligungen zum Betrieb von Krankenhäusern
@@ -310,7 +310,7 @@ III. Zulassung
 a. wer durch die angefochtene Anordnung berührt ist und ein zum Rekurs
 schutzwürdiges Interesse an deren Änderung oder Aufhebung
 hat;
-b.53 eine Gemeinde, eine andere Körperschaft oder eine Anstalt des
+b.52 eine Gemeinde, eine andere Körperschaft oder eine Anstalt des
 öffentlichen Rechts zur Wahrung der von ihr vertretenen schutzwürdigen Interessen, insbesondere wenn der Entscheid oder die
 Beachtung desselben in gleichartigen Fällen für die Gemeinde
 besondere finanzielle Auswirkungen hat.
@@ -319,7 +319,7 @@ besondere finanzielle Auswirkungen hat.
 nung bei der Rekursinstanz schriftlich einzureichen.35
 2 Bei besonderer Dringlichkeit kann die anordnende Behörde die
 Rekursfrist auf fünf Tage abkürzen.35
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 7
 
@@ -329,7 +329,7 @@ Verwaltungsrechtspflegegesetz
 
 3 Die vorstehenden Bestimmungen über die Frist gelten für sämtliche Beschwerden und Rekurse des kantonalen Rechtes. Die abweichenden Bestimmungen des Gerichtsverfassungsgesetzes10, der Zivilprozessordnung12, der Strafprozessordnung13, des Einführungsgesetzes
 zum Zivilgesetzbuch11, des Gesetzes über die politischen Rechte3 und
-der auf diesen Gesetzen beruhenden Verordnungen bleiben vorbehalten.49
+der auf diesen Gesetzen beruhenden Verordnungen bleiben vorbehalten.48
 
 2. Inhalt der
 Rekursschrift
@@ -407,7 +407,7 @@ fene Anordnung selbst. Sie ist befugt, die Vollstreckung einer ihr
 unterstellten Behörde zu übertragen.
 2 Rekursentscheide werden, soweit die Rekursinstanz nichts anderes bestimmt, von der ersten Instanz vollstreckt. Die Kosten des
 Rekursverfahrens bezieht die Rekursinstanz.
-§ 29 a.46 1 Öffentlichrechtliche Forderungen der Verwaltungsbehör- I a. Fälligkeit
+§ 29 a.45 1 Öffentlichrechtliche Forderungen der Verwaltungsbehör- I a. Fälligkeit
 den und von Privatpersonen werden 30 Tage seit Zustellung der Rech- von
 nung fällig. Vorbehalten bleiben der Barbezug oder die Vorauszah- Forderungen
 lung, wo dies zur Vereinfachung des Verfahrens angezeigt ist, sowie die
@@ -421,7 +421,7 @@ bende Wirkung zu, so kann sie zwangsweise vollstreckt werden durch: Zwangsmittel
 a. Schuldbetreibung nach den Vorschriften des Bundesrechtes, wenn
 die Anordnung auf Geldzahlung oder Sicherheitsleistung gerichtet
 ist;
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 9
 
@@ -478,7 +478,7 @@ Verwaltungsrechtspflegegesetz
 
 175.2
 
-4 Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte3, 49.
+4 Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte3, 48.
 
 § 34 a.41 Für die Offenlegung von Interessenbindungen gilt § 3 a IIIbis. Offenlegung von
 des Gerichtsverfassungsgesetzes10.
@@ -512,7 +512,7 @@ einer Kammer übertragen werden. Sind Entscheide des Regierungsrates angefochten
 § 39.42 1 Das Gesamtgericht besteht aus den vollamtlichen und VIII. Gesamtden teilamtlichen Mitgliedern. Dieses regelt organisatorische und per- gericht
 sonelle Angelegenheiten sowie Fragen der eigenen Verwaltung.
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 11
 
@@ -534,7 +534,7 @@ Kantonsrates.
 X. Wahl- und
 Abstimmungsverfahren
 
-§ 40 a.48 Soweit gesetzlich nichts anderes vorgesehen ist, richtet
+§ 40 a.47 Soweit gesetzlich nichts anderes vorgesehen ist, richtet
 sich das Verfahren für Wahlen und Abstimmungen bei Geschäften der
 Justizverwaltung nach den entsprechenden Bestimmungen für die Gemeindebehörden.
 
@@ -548,7 +548,7 @@ letztinstanzliche Anordnungen von Verwaltungsbehörden sowie gegen
 Anordnungen der Baurekurskommissionen, soweit dieses oder ein
 anderes Gesetz keine abweichende Zuständigkeit vorsieht oder eine
 Anordnung als endgültig bezeichnet.
-2 Gegen Anordnungen der Aufsichtskommission über die Anwältinnen und Anwälte und der Anwaltsprüfungskommission ist die Beschwerde an das Verwaltungsgericht zulässig.50
+2 Gegen Anordnungen der Aufsichtskommission über die Anwältinnen und Anwälte und der Anwaltsprüfungskommission ist die Beschwerde an das Verwaltungsgericht zulässig.49
 
 2. Ausnahmen
 a. Weiterzug
@@ -566,7 +566,7 @@ Anordnung
 § 43.35 1 Die Beschwerde ist unzulässig gegen Anordnungen
 a. auf dem Gebiet von Wahlen und Abstimmungen;
 b. auf dem Gebiet des Personalwesens;
-c.52 über die Gewährung von Kostenbeiträgen und Subventionen;
+c.51 über die Gewährung von Kostenbeiträgen und Subventionen;
 
 * Die Beschwerde ist unzulässig gegen Anordnungen, die unmittelbar bei einer
 Verwaltungsbehörde des Bundes oder beim Bundesverwaltungsgericht angefochten werden können (OS 61, 480).
@@ -582,7 +582,7 @@ d.
 über die Genehmigung von Erlassen; zulässig ist die Beschwerde
 gegen Nichtgenehmigungen und nicht vorbehaltlose Genehmigungen auf dem Gebiet des Raumplanungs-, Bau- und Strassenrechts;
 e. über Erlass und Stundung geschuldeter Abgaben;
-f.47 von Zulassungsbeschränkungen an Hochschulen;
+f.46 von Zulassungsbeschränkungen an Hochschulen;
 g. in Straf- und Polizeistrafsachen, einschliesslich Vollzug von Strafen und Massnahmen;
 h. auf dem Gebiet der Fremdenpolizei;
 i.
@@ -616,7 +616,7 @@ Rechtsverletzung geltend gemacht werden.
 Unangemessenheit35
 
 * Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die ordentliche Beschwerde an das Bundesgericht zu verstehen (OS 61, 480).
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 13
 
@@ -717,7 +717,7 @@ lich. Die Beratungen des Gerichtes finden unter Ausschluss der Parteien und der 
 2 Das Verwaltungsgericht kann die Öffentlichkeit aus wichtigen
 Gründen von den Verhandlungen ausschliessen.
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 15
 
@@ -750,7 +750,7 @@ Entscheides
 
 § 65. 1 Der Entscheid des Verwaltungsgerichts ist den am Verfahren Beteiligten und dem Regierungsrat schriftlich und begründet
 mitzuteilen. Der Entscheid wird zudem der Schlichtungsstelle im
-Sinne des Gleichstellungsgesetzes2 mitgeteilt, wenn eine Schlichtungsverhandlung durchgeführt wurde.45
+Sinne des Gleichstellungsgesetzes2 mitgeteilt, wenn eine Schlichtungsverhandlung durchgeführt wurde.44
 2 Der Entscheid kann vor der schriftlichen Mitteilung mündlich
 oder durch Zustellung des Dispositives eröffnet werden.
 
@@ -792,10 +792,10 @@ Steuergesetzes15.
 
 D. Das Verwaltungsgericht als Personalgericht35
 § 74. 1 Mit Beschwerde können personalrechtliche Anordnungen I. Beschwerde
-des Regierungsrates, der obersten kantonalen Gerichte, des Bildungs- 1. Anfechtbare
-rates, des Kirchenrats und der römisch-katholischen Zentralkommis- Anordnungen
-sion, der Ombudsperson, des Leiters der Finanzkontrolle sowie erstinstanzliche Rekursentscheide über personalrechtliche Anordnungen
-anderer Organe angefochten werden.43
+des Regierungsrates, der obersten kantonalen Gerichte, des Universi- 1. Anfechtbare
+tätsrates, des Fachhochschulrates, des Kirchenrates und der römisch- Anordnungen
+katholischen Zentralkommission, der Ombudsperson, des Leiters der
+Finanzkontrolle sowie erstinstanzliche Rekursentscheide über personalrechtliche Anordnungen anderer Organe angefochten werden.53
 2 Die Beschwerde ist unzulässig in Disziplinarsachen sowie gegen
 Anordnungen und Rekursentscheide über die Begründung von
 Dienstverhältnissen und die Einreihung und Beförderung in Besoldungsklassen und -stufen.
@@ -816,7 +816,7 @@ richtig fest oder sei nicht angemessen.
 einzige Instanz vermögensrechtliche Streitigkeiten aus dem Dienstverhältnis zwischen Angestellten und Körperschaften des kantonalen öffentlichen Rechts, einschliesslich der Schadenersatzforderungen, soweit
 nicht das Beschwerde- oder Disziplinarrekursverfahren offen steht.
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 17
 
@@ -920,7 +920,7 @@ im Absatzgebiet sowie mit Selbstversorgern über die Abnahme
 34
 k. Streitigkeiten aus verwaltungsrechtlichen Verträgen.
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 19
 
@@ -1015,7 +1015,7 @@ des Kantons und der Bezirke, einschliesslich der unselbständigen und
 der selbständigen kantonalen Anstalten, ausgenommen die Zürcher
 Kantonalbank und die Elektrizitätswerke des Kantons Zürich.36
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 21
 
@@ -1117,7 +1117,7 @@ Verwaltungsgerichts
 berechtigten und nach der amtlichen Veröffentlichung des kantons- des Gesetzes
 rätlichen Erwahrungsbeschlusses auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft, spätestens aber ein Jahr nach der
 Annahme in der Volksabstimmung.
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 23
 
@@ -1211,7 +1211,7 @@ Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit
 1. Januar 2000 (OS 55, 496).
 17
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 25
 
@@ -1222,27 +1222,27 @@ Verwaltungsrechtspflegegesetz
 
 Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte
 vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-43 Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465; ABl
-2000, 402). In Kraft seit 1. Juli 2001 (OS 56, 500).
-44 Eingefügt durch EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
+43 Eingefügt durch EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
-45 Fassung gemäss EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
+44 Fassung gemäss EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
-46 Eingefügt durch Gesetz über die Verzugszinsen für öffentlichrechtliche Forderungen vom 17. Juni 2002 (OS 57, 277; ABl 2001, 1308). In Kraft seit 1. Juli
+45 Eingefügt durch Gesetz über die Verzugszinsen für öffentlichrechtliche Forderungen vom 17. Juni 2002 (OS 57, 277; ABl 2001, 1308). In Kraft seit 1. Juli
 2003 (OS 58, 80).
-47 Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In
+46 Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In
 Kraft seit 1. Januar 2004 (OS 58, 271).
-48 Eingefügt durch G über die politischen Rechte vom 1. September 2003 (OS 58,
+47 Eingefügt durch G über die politischen Rechte vom 1. September 2003 (OS 58,
 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-49 Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58,
+48 Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58,
 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-50 Eingefügt durch Anwaltsgesetz vom 17. November 2003 (OS 59, 72; ABl 2002,
+49 Eingefügt durch Anwaltsgesetz vom 17. November 2003 (OS 59, 72; ABl 2002,
 1977). In Kraft seit 1. Januar 2005 (OS 59, 144).
-51 Fassung gemäss G über das Sozialversicherungsgericht vom 30. August 2004
+50 Fassung gemäss G über das Sozialversicherungsgericht vom 30. August 2004
 (OS 59, 398; ABl 2003, 969). In Kraft seit 1. Januar 2005 (OS 59, 410).
-52 Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277; ABl 2003, 2317). In Kraft seit 1. Januar
+51 Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277; ABl 2003, 2317). In Kraft seit 1. Januar
 2006.
-53 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
+52 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 21. August 2006 (OS 61, 219).
+53 Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl
+2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
 
 26
