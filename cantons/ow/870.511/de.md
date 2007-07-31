@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "870.511"
 title: "Ausführungsbestimmungen über die fürsorgerische Freiheitsentziehung"
 lang: "de"
-version: "1985-01-01"
-source: "https://www.lexfind.ch/tolv/66216/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12849"
 format: "pdf"
 ---
@@ -36,7 +36,6 @@ Zuständigkeit im ausserordentlichen Verfahren
 Die im Kanton praktizierenden Ärzte sind gemäss Art. 397b Abs. 2 ZGB für
 die Fälle zuständig, in denen Gefahr im Verzuge liegt oder die Person
 psychisch krank ist.
-
 2
 
 Sie haben unverzüglich die zuständige Gemeindebehörde zu benachrichtigen, die im ordentlichen Verfahren über die Weiterführung der
@@ -49,14 +48,8 @@ Gerichtliche Beurteilung
 Das Verwaltungsgericht ist gemäss Art. 397d ZGB unmittelbar zuständig,
 über Begehren um gerichtliche Beurteilung einer fürsorgerischen
 Freiheitsentziehung zu entscheiden.
-Art. 4
+Art. 45
 
-Überholter Erlass
-
-Es wird festgestellt, dass mit dem Inkrafttreten der Bestimmungen über die
-fürsorgerische Freiheitsentziehung die Verordnung des Kantonsrates über
-die Versorgung in Zwangsarbeits-, Trinkerheil- und Besserungsanstalten
-vom 27. April 18935 materiell ausser Kraft getreten ist.
 Art. 5
 
 Inkrafttreten
@@ -66,6 +59,7 @@ des Zivilgesetzbuches über die fürsorgerische Freiheitsentziehung am
 1. Januar 1981 in Kraft.6
 
 1
+
 2
 3
 4
@@ -73,9 +67,13 @@ des Zivilgesetzbuches über die fürsorgerische Freiheitsentziehung am
 6
 
 LB XVII, 342; geändert durch Nachtrag vom 21. August 1984, vom Bundesrat
-genehmigt am 22. Oktober 1984, in Kraft seit 1. Januar 1985 (LB XIX, 48)
+genehmigt am 22. Oktober 1984, in Kraft seit 1. Januar 1985 (LB XIX, 48), und die
+Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des
+Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (ABl 2007, 810 und
+1003)
 SR 210 (AS 1980, 31)
-LB XIII, 1
+GDB 101
 Fassung gemäss Nachtrag vom 21. August 1984
-LB II, 393
+Aufgehoben durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 24.)
 Vom Bundesrat am 30. Dezember 1980 genehmigt
