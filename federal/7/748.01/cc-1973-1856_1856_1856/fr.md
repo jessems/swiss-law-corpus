@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Ordonnance du 14 novembre 1973 sur l'aviation (OSAv)"
 short: "OSAv"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20070501-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aviation
 748.01
 
 (OSAv)1
-du 14 novembre 1973 (Etat le 1er mai 2007)
+du 14 novembre 1973 (Etat le 1er août 2007)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 21 décembre 1948 sur l’aviation (loi sur l’aviation, LA)2,3
@@ -72,18 +72,18 @@ Aviation
 Aéronefs sans occupants
 
 Art. 2a
-1 Les aéronefs sans occupants dont le poids est supérieur à 30 kg ne peuvent être uti-
+1 Les aéronefs sans occupants dont le poids est supérieur à 30 kg ne peuvent être
 
-lisés qu’avec l’autorisation de l’Office fédéral de l’aviation civile (office).
+utilisés qu’avec l’autorisation de l’Office fédéral de l’aviation civile (OFAC).9
 2 Pour réduire les nuisances et le danger auquel personnes et biens sont exposés au
 
 sol, les cantons sont habilités à prendre des mesures concernant les aéronefs sans
 occupants dont le poids est inférieur à 30 kg.
 3 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication9 (département) édicte les prescriptions de détail.
+communication (DETEC) édicte les prescriptions de détail.10
 
-12b10
+12b11
 
 Interdiction de certains aéronefs avec occupants
 
@@ -93,7 +93,7 @@ Art. 2b
 d’avions avec occupants dont la charge alaire est inférieure à
 20 kg/m2 est interdite.
 
-2 L’office peut délivrer des autorisations exceptionnelles pour des vols d’essai et
+2 L’OFAC12 peut délivrer des autorisations exceptionnelles pour des vols d’essai et
 
 dans d’autres cas particuliers.
 
@@ -101,11 +101,11 @@ dans d’autres cas particuliers.
 
 Registre matricule
 
-Art. 311
+Art. 313
 
 Immatriculation
 
-1 L’office inscrit dans le registre matricule les avions, les hélicoptères et les autres
+1 L’OFAC inscrit dans le registre matricule les avions, les hélicoptères et les autres
 
 aéronefs à voilure tournante, les motoplaneurs, les planeurs, les ballons libres avec
 occupants et les dirigeables, lorsqu’ils:
@@ -118,42 +118,44 @@ b.
 sont destinés à circuler avec des marques de nationalité et d’immatriculation
 suisses.
 
-2 L’office peut autoriser l’inscription dans le registre matricule d’un aéronef qui ne
-
+2 L’OFAC peut autoriser l’inscription dans le registre matricule d’un aéronef qui ne
 remplit pas les conditions requises en matière de propriété s’il doit être utilisé durant
-une période assez longue par une entreprise suisse de transports aériens commerciaux.12
+
 8
 9
 10
 11
 12
+13
 
 2
 
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3645).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3645).
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
+Nouvelle expression selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3645). Il a été tenu
+compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 14 mars 1994 (RO 1994 735).
-Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
-(RO 1996 1536).
 
 748.01
 
 Ordonnance
 
+une période assez longue par une entreprise suisse de transports aériens commerciaux.14
 3 Les aéronefs d’Etat suisses peuvent être inscrits dans le registre matricule.
 4 L’immatriculation peut être refusée lorsque l’aéronef ne répond manifestement pas
 
 aux exigences de navigabilité applicables en Suisse ou aux dispositions sur la protection de l’environnement.
-5 ...13
+5 ...15
 
-Art. 414
+Art. 416
 
 Conditions en matière de propriété
 
-Un aéronef satisfait aux conditions prescrites (art. 52, al. 2, let. c, LNA15) s’il est la
+Un aéronef satisfait aux conditions prescrites (art. 52, al. 2, let. c, LNA17) s’il est la
 propriété exclusive:
 a.
 
@@ -161,7 +163,7 @@ de citoyens suisses;
 
 b.
 
-d’étrangers assimilés aux citoyens suisses en vertu d’accords internationaux16, s’ils ont leur domicile en Suisse et ont l’autorisation d’y séjourner
+d’étrangers assimilés aux citoyens suisses en vertu d’accords internationaux18, s’ils ont leur domicile en Suisse et ont l’autorisation d’y séjourner
 pendant un certain temps;
 
 c.
@@ -186,34 +188,28 @@ leurs membres et de leur comité, ainsi que leur président, soient des citoyens
 suisses ou des étrangers qui sont assimilés à des citoyens suisses en vertu
 d’accords internationaux et ont leur domicile en Suisse.
 
-Art. 517
+Art. 519
 
 Rapports fiduciaires
 
 Au sens de la présente ordonnance, le droit de disposer fondé sur des rapports fiduciaires n’est pas considéré comme propriété.
-Art. 618
+Art. 620
 
 Demande d’immatriculation
 
 1 L’immatriculation d’un aéronef doit être demandée par le propriétaire.
 2 A la demande doivent être joints:
 
-13
 14
 15
 16
 17
 18
+19
+20
 
-a.
-
-les actes accréditant la propriété du requérant;
-
-b.
-
-pour les sociétés commerciales et les sociétés coopératives, la preuve
-qu’elles remplissent les conditions de l’art. 4, let. d;
-
+Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
+(RO 1996 1536).
 Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
 Nouvelle teneur selon le ch. I de l’O du 14 mars 1994 (RO 1994 735).
 Actuellement «LA».
@@ -226,6 +222,15 @@ Nouvelle teneur selon le ch. I de l’O du 14 mars 1994 (RO 1994 735).
 748.01
 
 Aviation
+
+a.
+
+les actes accréditant la propriété du requérant;
+
+b.
+
+pour les sociétés commerciales et les sociétés coopératives, la preuve
+qu’elles remplissent les conditions de l’art. 4, let. d;
 
 c.
 
@@ -258,7 +263,7 @@ g.
 pour un aéronef importé qui a déjà été utilisé, la preuve qu’il a été entretenu
 réglementairement.
 
-Art. 719
+Art. 721
 Art. 8
 
 Contenu de l’immatriculation
@@ -296,31 +301,27 @@ Art. 9
 
 Certificat d’immatriculation
 
-1 L’office délivre au propriétaire de l’aéronef un certificat attestant l’immatricula-
+1 L’OFAC délivre au propriétaire de l’aéronef un certificat attestant l’immatricula-
 
 tion.
-2 ...20
-
-19
-20
+21
 
 4
 
 Abrogé par le ch. I de l’O du 14 mars 1994 (RO 1994 735).
-Abrogé par le ch. I de l’O du 27 janv. 1988 (RO 1988 534).
 
 748.01
 
 Ordonnance
+
+2 ...22
 
 Art. 10
 
 Modifications
 
 Le propriétaire inscrit et, s’il est inscrit, l’exploitant de l’aéronef doivent annoncer
-par écrit à l’office, dans les dix jours, toute modification des conditions mentionnées
-aux art. 4 à 7. Le certificat d’immatriculation et le certificat de navigabilité seront
-joints à cette déclaration.21
+par écrit à l’OFAC, dans les dix jours, toute modification des conditions mentionnées aux art. 4 à 7. Le certificat d’immatriculation et le certificat de navigabilité seront joints à cette déclaration.23
 Art. 11
 
 Radiation
@@ -331,31 +332,33 @@ a.
 
 à la demande du propriétaire;
 
-b.22 d’office lorsque
+b.24 d’OFAC lorsque
 – une condition mise à l’inscription n’est plus remplie;
-– 23 la preuve du placement sous régime douanier ou de la franchise douanière temporaire n’est pas produite;
-– l’exploitant n’acquitte pas une taxe prévue par l’ordonnance du 25 septembre 1989 sur les taxes perçues par l’Office fédéral de l’aviation
-civile24 et fixée par une décision passée en force;
+– 25 la preuve du placement sous régime douanier ou de la franchise douanière temporaire n’est pas produite;
+– l’exploitant n’acquitte pas une taxe prévue par l’ordonnance du 25 septembre 1989 sur les taxes perçues par l’OFAC fédéral de l’aviation
+civile26 et fixée par une décision passée en force;
 – l’aéronef est détruit.
 2 Si l’aéronef a été inscrit dans le registre des aéronefs, l’immatriculation ne peut
 
 être radiée avant la radiation dans ce registre. Les papiers de bord d’un aéronef qui
-doit être exmatriculé d’office sont cependant déjà retirés avant la radiation.
-3 Sur demande, l’office délivre une attestation de la radiation.
+doit être exmatriculé d’OFAC sont cependant déjà retirés avant la radiation.
+3 Sur demande, l’OFAC délivre une attestation de la radiation.
 
 14
 
 Marques de nationalité et d’immatriculation
 
 Art. 12
-L’office édicte des dispositions sur les marques de nationalité et d’immatriculation
+L’OFAC édicte des dispositions sur les marques de nationalité et d’immatriculation
 des aéronefs suisses.
 
-21
 22
 23
 24
+25
+26
 
+Abrogé par le ch. I de l’O du 27 janv. 1988 (RO 1988 534).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le
 1er janv. 1995 (RO 1994 3028).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 1990, en vigueur depuis le 1er déc. 1990
@@ -378,21 +381,21 @@ Art. 13
 
 En général
 
-1 Le département fixe, d’après l’état de la technique, les exigences en matière:
+1 Le DETEC27 fixe, d’après l’état de la technique, les exigences en matière:
 
 a.
 
 de navigabilité;
 
-b.25 de limitation du bruit et des autres émissions, en accord avec le Département
+b.28 de limitation du bruit et des autres émissions, en accord avec le Département
 fédéral de l’intérieur.
-2 et 3 ...26
+2 et 3 ...29
 
 Art. 14
 
 Règlement d’examen
 
-L’office fixe dans un règlement la nature et l’étendue des examens.
+L’OFAC fixe dans un règlement la nature et l’étendue des examens.
 Art. 15
 
 Responsabilité lors des examens
@@ -400,14 +403,14 @@ Responsabilité lors des examens
 1 Lorsqu’un aéronef et son équipement subissent des dégâts au cours d’un examen,
 
 la Confédération en répond selon les dispositions de la loi du 14 mars 1958 sur la
-responsabilité27.
-2 Avec l’approbation de l’office, le requérant peut à ses risques et périls faire procé-
+responsabilité30.
+2 Avec l’approbation de l’OFAC, le requérant peut à ses risques et périls faire procé-
 
 der aux vols d’examen par un pilote qualifié de son choix.
 3 Lors de chaque vol d’examen, la responsabilité civile envers les tiers au sol doit
 
 être couverte.
-Art. 1628
+Art. 1631
 
 Certificat de navigabilité, certificat de bruit et certificat d’émission
 de substances nocives
@@ -416,13 +419,16 @@ La navigabilité des aéronefs immatriculés est attestée dans le certificat de
 bruit, et l’émission de substances nocives, dans le certificat d’émission de substances
 nocives.
 
-25
-26
 27
 28
+29
+30
+31
 
 6
 
+Nouvelle expression selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3645). Il a été tenu
+compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 5 mars 1984 (RO 1984 318).
 Abrogés par le ch. I de l’O du 25 août 1976 (RO 1976 1921).
 RS 170.32
@@ -433,12 +439,12 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1e
 
 Ordonnance
 
-Art. 1729
+Art. 1732
 
 Certificats étrangers de navigabilité, de bruit et d’émission de
-substances nocives30
+substances nocives33
 
-1 Les certificats étrangers de navigabilité peuvent être reconnus par l’office s’ils ont
+1 Les certificats étrangers de navigabilité peuvent être reconnus par l’OFAC s’ils ont
 
 été établis:
 a.
@@ -453,11 +459,11 @@ Suisse, ou
 c.
 
 d’après les normes étrangères ou internationales répondant au moins aux
-exigences minimales imposées en Suisse et qui sont reconnues par l’office.
+exigences minimales imposées en Suisse et qui sont reconnues par l’OFAC.
 
 2 Les certificats étrangers de bruit et les certificats étrangers d’émission de substan-
 
-ces nocives peuvent être reconnus par l’office s’ils ont été établis:
+ces nocives peuvent être reconnus par l’OFAC s’ils ont été établis:
 a.
 
 d’après des normes répondant au moins aux exigences minimales imposées
@@ -466,15 +472,15 @@ en Suisse; ou
 b.
 
 d’après les normes internationales qui sont obligatoires également pour la
-Suisse.31
+Suisse.34
 
 3 Est réservé l’examen complémentaire destiné à vérifier si l’aéronef est en état de
 
 navigabilité et s’il satisfait aux exigences en matière de limitation du bruit et de
-l’émission de substances nocives.32
+l’émission de substances nocives.35
 Art. 18
 
-Admission à la circulation33
+Admission à la circulation36
 
 1 Un aéronef immatriculé est admis à la circulation:
 
@@ -482,7 +488,7 @@ a.
 
 s’il est en état de navigabilité;
 
-b.34
+b.37
 
 s’il satisfait aux exigences en matière de limitation du bruit et des autres
 émissions;
@@ -491,17 +497,17 @@ c.
 
 si la responsabilité civile envers les tiers au sol est couverte;
 
-d.35 si, pour un aéronef importé, la preuve est fournie qu’il a fait l’objet d’un placement sous régime douanier ou qu’il bénéficie temporairement de la franchise douanière.
-2 ...36
+d.38 si, pour un aéronef importé, la preuve est fournie qu’il a fait l’objet d’un placement sous régime douanier ou qu’il bénéficie temporairement de la franchise douanière.
+2 ...39
 
-29
-30
-31
 32
 33
 34
 35
 36
+37
+38
+39
 
 Nouvelle teneur selon le ch. I de l’O du 6 déc. 1982 (RO 1982 2277).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
@@ -525,49 +531,46 @@ Aviation
 
 3 L’admission à la circulation est attestée par l’octroi du certificat de navigabilité.
 
-Dans ce certificat ou dans ses annexes, l’office peut fixer des conditions d’exploitation.37
-4 Dans des cas particuliers, notamment pendant la procédure d’admission, l’office
+Dans ce certificat ou dans ses annexes, l’OFAC peut fixer des conditions d’exploitation.40
+4 Dans des cas particuliers, notamment pendant la procédure d’admission, l’OFAC
 
 établit un certificat provisoire de navigabilité. La responsabilité civile envers les
-tiers au sol doit être couverte dans tous les cas.38
-5 ...39
+tiers au sol doit être couverte dans tous les cas.41
+5 ...42
 
 Art. 19
 
-Durée de validité et renouvellement du certificat de navigabilité40
+Durée de validité et renouvellement du certificat de navigabilité43
 
-1 L’office fixe la durée de validité du certificat de navigabilité, qui ne dépassera pas
+1 L’OFAC fixe la durée de validité du certificat de navigabilité, qui ne dépassera pas
 
-la durée pendant laquelle la responsabilité envers les tiers au sol est couverte.41
-2 Le certificat de navigabilité est renouvelé:42
+la durée pendant laquelle la responsabilité envers les tiers au sol est couverte.44
+2 Le certificat de navigabilité est renouvelé:45
 
 a.
 
 si l’aéronef est en état de navigabilité;
 
-b.43 s’il satisfait aux exigences en matière de limitation du bruit et des autres
+b.46 s’il satisfait aux exigences en matière de limitation du bruit et des autres
 émissions;
 c.
 
 si la responsabilité civile envers les tiers au sol est couverte.
 
-3 ...44
+3 ...47
 
 Art. 20
 
-Retrait du certificat de navigabilité45
+Retrait du certificat de navigabilité48
 
-1 Le certificat de navigabilité est retiré:46
+1 Le certificat de navigabilité est retiré:49
 
-a.47 si l’aéronef n’est plus en état de navigabilité et si la défectuosité n’a pas été
-réparée dans un délai imparti par l’office;
-b.48 si l’aéronef ne satisfait plus aux exigences en matière de limitation du bruit
+a.50 si l’aéronef n’est plus en état de navigabilité et si la défectuosité n’a pas été
+réparée dans un délai imparti par l’OFAC;
+b.51 si l’aéronef ne satisfait plus aux exigences en matière de limitation du bruit
 et des autres émissions, et si la défectuosité n’a pas été éliminée dans un
-délai imparti par l’office;
+délai imparti par l’OFAC;
 
-37
-38
-39
 40
 41
 42
@@ -577,6 +580,9 @@ délai imparti par l’office;
 46
 47
 48
+49
+50
+51
 
 8
 
@@ -614,24 +620,24 @@ si, à l’expiration de la franchise douanière, le dédouanement n’est pas p
 
 2 Le certificat de navigabilité peut en outre être retiré si les rapports de propriété ne
 
-sont pas clairement établis.49
-3 Est réservé le retrait selon l’art. 92 de la loi sur la navigation aérienne50.
+sont pas clairement établis.52
+3 Est réservé le retrait selon l’art. 92 de la loi sur la navigation aérienne53.
 
 16
 
 Règles spéciales et autres mesures
 
-Art. 2151
-Dans les limites fixées aux art. 108 et 109 de la loi sur l’aviation, le département
-peut édicter des règles particulières et prendre d’autres mesures concernant les aéronefs de catégories spéciales ou en cas d’innovations techniques. Ce faisant, il tient
-également compte des impératifs de la protection de la nature, du paysage et de l’environnement.
+Art. 2154
+Dans les limites fixées aux art. 108 et 109 de la loi sur l’aviation, le DETEC peut
+édicter des règles particulières et prendre d’autres mesures concernant les aéronefs
+de catégories spéciales ou en cas d’innovations techniques. Ce faisant, il tient également compte des impératifs de la protection de la nature, du paysage et de l’environnement.
 
 2
 
-Engins balistiques52
+Engins balistiques55
 
-Art. 2253
-Art. 2354
+Art. 2256
+Art. 2357
 1 Sous l’aspect technique, les engins balistiques sont classés par catégories selon
 
 l’annexe.
@@ -641,15 +647,15 @@ que les projectiles antigrêles ne peuvent être utilisés ou lancés que s’il
 cantons peuvent imposer des restrictions supplémentaires.
 3 Les autres engins balistiques, notamment les fusées avec ou sans occupants, ne
 
-peuvent être utilisés ou lancés qu’avec l’autorisation de l’office. L’office peut fixer
+peuvent être utilisés ou lancés qu’avec l’autorisation de l’OFAC. L’OFAC peut fixer
 des conditions d’admission et d’exploitation.
 
-49
-50
-51
 52
 53
 54
+55
+56
+57
 
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
@@ -680,21 +686,21 @@ Personnel aéronautique
 Licence
 
 Art. 24
-1 Le département fixe les catégories de personnel aéronautique qui ont besoin d’une
+1 Le DETEC fixe les catégories de personnel aéronautique qui ont besoin d’une
 
-licence de l’office pour exercer leur activité.
-2 L’office peut déléguer l’organisation d’examens et l’établissement de licences à
+licence de l’OFAC pour exercer leur activité.
+2 L’OFAC peut déléguer l’organisation d’examens et l’établissement de licences à
 
-des associations propres à les exercer.55
+des associations propres à les exercer.58
 
 32
 
 Prescriptions
 
 Art. 25
-1 Le département édicte des prescriptions sur les licences du personnel aéronautique,
+1 Le DETEC édicte des prescriptions sur les licences du personnel aéronautique, qui
 
-qui règlent notamment:
+règlent notamment:
 a.
 
 la nature, la portée et la durée de validité des licences;
@@ -720,17 +726,17 @@ f.
 
 la reconnaissance des licences, des examens d’aptitude et des examens médicaux étrangers.
 
-2 Le département peut édicter des prescriptions sur le personnel aéronautique qui n’a
+2 Le DETEC peut édicter des prescriptions sur le personnel aéronautique qui n’a
 
 besoin d’aucune licence pour exercer son activité.
-3 Le département, en accord avec le Département fédéral de la défense, de la protec-
+3 Le DETEC, en accord avec le Département fédéral de la défense, de la protection
 
-tion de la population et des sports, règle le service médical aéronautique. L’organisation et les compétences de l’Institut de médecine aéronautique sont réglés par une
-ordonnance du Département fédéral de la défense, de la protection de la population
-et des sports, élaborée en accord avec le département.56
+de la population et des sports, règle le service médical aéronautique. L’organisation
+et les compétences de l’Institut de médecine aéronautique sont réglés par une ordonnance du Département fédéral de la défense, de la protection de la population et des
+sports, élaborée en accord avec le DETEC.59
 
-55
-56
+58
+59
 
 10
 
@@ -751,8 +757,9 @@ Art. 26
 Autorisation obligatoire
 
 L’instruction du personnel aéronautique ayant besoin d’une licence officielle n’est
-admise que dans le cadre d’une école, sous réserve des exceptions que le département fixe pour certaines catégories. L’exploitation d’une telle école requiert une
-autorisation de l’office.
+admise que dans le cadre d’une école, sous réserve des exceptions que le DETEC
+fixe pour certaines catégories. L’exploitation d’une telle école requiert une
+autorisation de l’OFAC.
 Art. 27
 
 Conditions d’octroi de l’autorisation
@@ -764,16 +771,16 @@ personnel technique, d’installations, de documentation et de locaux garantit u
 2 Pour l’instruction du personnel navigant, le requérant doit en outre prouver qu’il
 
 dispose d’aéronefs appropriés et entretenus réglementairement et qu’il possède le
-droit d’utiliser un aérodrome approprié.57
+droit d’utiliser un aérodrome approprié.60
 2bis En cas d’utilisation d’aéronefs qui ne sont pas inscrits au registre matricule
-suisse, l’office délivre l’autorisation uniquement avec l’accord de la Direction générale des douanes et de l’Etat d’immatriculation. Il requiert les déclarations y relatives.58
-3 L’office peut donner des directives sur les exigences spéciales auxquelles certains
+suisse, l’OFAC délivre l’autorisation uniquement avec l’accord de la Direction générale des douanes et de l’Etat d’immatriculation. Il requiert les déclarations y relatives.61
+3 L’OFAC peut donner des directives sur les exigences spéciales auxquelles certains
 
 genres d’instruction doivent satisfaire.
 4 L’organisation,
 
 les programmes d’instruction et le règlement d’exploitation de
-l’école sont soumis à l’approbation de l’office.
+l’école sont soumis à l’approbation de l’OFAC.
 
 5 L’autorisation est accordée pour une période déterminée et peut être renouvelée sur
 
@@ -782,19 +789,19 @@ Art. 28
 
 Surveillance
 
-1 L’office surveille l’exploitation des écoles instruisant du personnel aéronautique.
-2 La direction de l’école doit faire chaque année rapport à l’office sur la marche de
+1 L’OFAC surveille l’exploitation des écoles instruisant du personnel aéronautique.
+2 La direction de l’école doit faire chaque année rapport à l’OFAC sur la marche de
 
 l’enseignement. Les événements extraordinaires doivent être immédiatement annoncés.
 3 Une commission fédérale spéciale surveille la formation, soutenue par la Confédé-
 
 ration, des candidats susceptibles de devenir pilotes militaires, pilotes professionnels
-ou éclaireurs-parachutistes. Dans l’exercice de ses tâches de surveillance, la commission est assistée par des inspecteurs de l’office, des forces aériennes ainsi que,
+ou éclaireurs-parachutistes. Dans l’exercice de ses tâches de surveillance, la commission est assistée par des inspecteurs de l’OFAC, des forces aériennes ainsi que,
 dans le secteur de la formation des pilotes militaires et des pilotes professionnels,
-par des inspecteurs externes désignés par l’office.59
-57
-58
-59
+par des inspecteurs externes désignés par l’OFAC.62
+60
+61
+62
 
 Nouvelle teneur selon le ch. I de l’O du 10 sept. 2003 (RO 2003 3384).
 Introduit par le ch. I de l’O du 10 sept. 2003 (RO 2003 3384).
@@ -807,31 +814,31 @@ ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
 
 Aviation
 
-4 L’office surveille les autres secteurs de la formation et du perfectionnement aéro-
+4 L’OFAC surveille les autres secteurs de la formation et du perfectionnement aéro-
 
-nautiques que soutient la Confédération.60
+nautiques que soutient la Confédération.63
 Art. 29
 
 Retrait de l’autorisation
 
-1 L’office peut retirer provisoirement ou pour une période indéterminée l’autorisa-
+1 L’OFAC peut retirer provisoirement ou pour une période indéterminée l’autorisa-
 
 tion d’instruire du personnel aéronautique lorsque les conditions requises pour une
 exploitation sûre et réglementaire de l’école ne sont plus remplies ou que la direction
 de l’école enfreint des prescriptions ou les devoirs découlant de l’autorisation.
-2 L’office peut en outre ordonner que des enseignants ou du personnel technique de
+2 L’OFAC peut en outre ordonner que des enseignants ou du personnel technique de
 
 l’école soient suspendus provisoirement ou pour une période indéterminée lorsque
 ces personnes enfreignent des prescriptions, contreviennent à leurs devoirs ou se révèlent inaptes, notamment en envoyant aux examens des élèves insuffisamment préparés.
 
-461
+464
 
 ...
 
 Art. 30 à 76
 
 5
-5162
+5165
 
 Circulation, exploitation et entretien
 Système de compte rendu d’événements dans l’aviation
@@ -847,9 +854,9 @@ rité aérienne.
 
 Art. 77a
 
-60
-61
-62
+63
+64
+65
 
 12
 
@@ -897,11 +904,11 @@ Evénements à déclarer
 
 les événements, au sens des listes des annexes I et II de la directive
 2003/42/CE du Parlement européen et du Conseil du 13 juin 2003 concernant les
-comptes rendus d’événements dans l’aviation civile63, doivent être déclarés. A cet
-égard, la version la plus récente de la directive applicable en Suisse fait foi64.
+comptes rendus d’événements dans l’aviation civile66, doivent être déclarés. A cet
+égard, la version la plus récente de la directive applicable en Suisse fait foi67.
 2 Les accidents d’aviation et les incidents graves sont exclusivement régis par les
 
-dispositions de l’ordonnance du 23 novembre 199465 relative aux enquêtes sur les
+dispositions de l’ordonnance du 23 novembre 199468 relative aux enquêtes sur les
 accidents d’aviation et sur les incidents graves.
 Art. 77c
 
@@ -909,16 +916,16 @@ Personnes soumises à l’obligation de compte rendu
 
 Sont tenus de déclarer des événements survenus dans leur domaine d’activité:
 
-63
-64
-
-65
 66
+67
+
+68
+69
 
 a.
 
 l’exploitant et le commandant d’un aéronef à turbine ou d’un aéronef de
-transport public utilisé par un opérateur pour lequel la Suisse ou un Etat66
+transport public utilisé par un opérateur pour lequel la Suisse ou un Etat69
 assimilé à cet égard à la Suisse assure le contrôle de la sécurité;
 
 b.
@@ -983,12 +990,12 @@ Art. 77d
 
 Centre de traitement
 
-1 L’office désigne un centre interne de traitement des comptes rendus, qui collecte et
+1 L’OFAC désigne un centre interne de traitement des comptes rendus, qui collecte
 
-évalue les comptes rendus d’événements obligatoires et les comptes rendus volontaires qui lui sont communiqués.
+et évalue les comptes rendus d’événements obligatoires et les comptes rendus volontaires qui lui sont communiqués.
 2 Sur le plan organisationnel, le centre de traitement est indépendant des unités de
 
-l’office chargées d’activités de surveillance.
+l’OFAC chargées d’activités de surveillance.
 3 Il traite les comptes rendus d’événements de manière confidentielle.
 4 Les collaborateurs du centre de traitement chargés de réceptionner et d’évaluer les
 
@@ -1009,7 +1016,7 @@ grave des prescriptions légales;
 
 b.
 
-l’office a eu connaissance de l’événement par le biais d’un compte rendu
+l’OFAC a eu connaissance de l’événement par le biais d’un compte rendu
 communiqué dans le cadre du système de comptes rendus visé par la présente section;
 
 c.
@@ -1017,7 +1024,7 @@ c.
 le compte rendu de l’événement a été établi:
 1. par la personne ayant causé l’événement,
 2. par un tiers, à l’exception des personnes dans l’exercice de leur activité
-de surveillance pour le compte de l’office, pour autant que la personne
+de surveillance pour le compte de l’OFAC, pour autant que la personne
 soumise à l’obligation de compte rendu communique également un
 compte rendu de l’événement dans les 96 heures suivant sa survenance,
 ou
@@ -1040,7 +1047,7 @@ Comptes rendus donnant lieu à l’ouverture d’une procédure pénale
 
 Si le centre de traitement conclut à l’existence d’une violation intentionnelle ou par
 négligence grave des prescriptions légales, il transmet le compte rendu désidentifié à
-l’unité organisationnelle de l’office compétente en matière de poursuite pénale.
+l’unité organisationnelle de l’OFAC compétente en matière de poursuite pénale.
 Art. 77g
 
 Protection et communication de données
@@ -1053,26 +1060,26 @@ dentifiées.
 mations sauvegardées dans la base de données à toute entité suisse chargée du
 contrôle de la sécurité aérienne ou de l’enquête sur des accidents et des perturbations
 de l’aviation civile ou à toute entité étrangère assimilée à l’entité suisse en vertu
-d’un accord international67.
+d’un accord international70.
 3 Le centre de traitement ne communique que des données désidentifiées. Il se limite
 
 à cet effet aux données qui contribuent à améliorer la sécurité aérienne.
 
-5268
+5271
 
 ...
 
 Art. 78
 
-5369
+5372
 
 ...
 
 Art. 79
 
-67
-68
-69
+70
+71
+72
 
 La liste de ces entités peut être consultée à l’office.
 Abrogé par le le ch. I de l’O du 9 mars 2007 (RO 2007 917).
@@ -1097,7 +1104,7 @@ Jet d’objets
 
 Art. 81
 Il est interdit de jeter des objets d’un aéronef en vol, sous réserve des exceptions
-fixées par le département.
+fixées par le DETEC.
 
 56
 
@@ -1109,11 +1116,11 @@ Sur des aéronefs
 
 1 La publicité au moyen d’inscriptions et d’images apposées sur des aéronefs est
 
-autorisée sous réserve des dispositions de la législation fédérale.70
+autorisée sous réserve des dispositions de la législation fédérale.73
 2 Les marques de nationalité et d’immatriculation doivent dans tous les cas rester
 
 aisément reconnaissables.
-3 ...71
+3 ...74
 
 Art. 83
 
@@ -1128,10 +1135,10 @@ Démonstrations d’acrobatie sur des aéronefs
 
 Art. 84
 Les démonstrations d’acrobatie sur des aéronefs requièrent une autorisation de
-l’office. L’autorisation prescrit les conditions requises.
+l’OFAC. L’autorisation prescrit les conditions requises.
 
-70
-71
+73
+74
 
 16
 
@@ -1159,8 +1166,8 @@ Autorisation obligatoire
 
 1 Les manifestations publiques d’aviation requièrent, sous réserve de l’al. 2, une
 
-autorisation de l’office. Avant d’autoriser de grandes manifestations, il y a lieu
-d’entendre l’Office fédéral de l’environnement72.
+autorisation de l’OFAC. Avant d’autoriser de grandes manifestations, il y a lieu
+d’entendre l’OFAC fédéral de l’environnement75.
 2 N’ont besoin d’aucune autorisation:
 
 a.
@@ -1168,7 +1175,7 @@ a.
 les manifestations publiques d’aviation sur des aérodromes, si elles se réduisent à des vols de passagers et à des épreuves de concours entre les membres
 d’une organisation établie sur cet aérodrome, y compris des personnes invitées;
 
-b.73 les manifestations publiques d’aviation en dehors des aérodromes, si deux
+b.76 les manifestations publiques d’aviation en dehors des aérodromes, si deux
 ballons libres au plus y participent;
 c.
 
@@ -1178,7 +1185,7 @@ communales;
 
 d.
 
-...74
+...77
 
 Art. 87
 
@@ -1186,12 +1193,12 @@ Demande
 
 1 La demande d’autoriser une manifestation publique d’aviation doit être adressée à
 
-l’office au plus tard trois semaines avant la manifestation.
+l’OFAC au plus tard trois semaines avant la manifestation.
 2 Elle doit indiquer:
 
-72
-73
-74
+75
+76
+77
 
 a.
 
@@ -1249,13 +1256,13 @@ Art. 88
 
 Examen
 
-L’office examine la documentation et expertise plus particulièrement le terrain
+L’OFAC examine la documentation et expertise plus particulièrement le terrain
 prévu.
 Art. 89
 
 Autorisation
 
-1 L’office accorde l’autorisation lorsque l’organisateur a prouvé l’existence de la
+1 L’OFAC accorde l’autorisation lorsque l’organisateur a prouvé l’existence de la
 
 couverture supplémentaire de sa responsabilité civile envers les tiers au sol, selon les
 dispositions de l’art. 133, et a établi que les autres conditions sont remplies.
@@ -1293,7 +1300,7 @@ Art. 91
 
 Surveillance
 
-L’office peut faire surveiller la manifestation par un expert; les tâches de celui-ci
+L’OFAC peut faire surveiller la manifestation par un expert; les tâches de celui-ci
 sont fixées dans chaque cas particulier.
 
 18
@@ -1302,7 +1309,7 @@ sont fixées dans chaque cas particulier.
 
 Ordonnance
 
-5975
+5978
 
 ...
 
@@ -1316,7 +1323,7 @@ Art. 99
 Les autorisations peuvent être retirées ou restreintes si les conditions dans lesquelles
 elles ont été accordées ne sont plus remplies.
 
-676
+679
 61
 
 Aviation commerciale
@@ -1354,10 +1361,10 @@ Art. 102
 
 Retrait de l’autorisation
 
-L’office peut retirer l’autorisation:
+L’OFAC peut retirer l’autorisation:
 
-75
-76
+78
+79
 
 a.
 
@@ -1391,10 +1398,10 @@ Conditions générales d’octroi de l’autorisation
 
 chandises (art. 27 LA) est délivrée à une entreprise sise en Suisse:
 
-77
-78
-79
 80
+81
+82
+83
 
 20
 
@@ -1407,7 +1414,7 @@ b.
 
 lorsque l’entreprise est sous le contrôle effectif de citoyens suisses et majoritairement en mains suisses; est réservé le cas d’étrangers ou de sociétés
 étrangères assimilés à des citoyens ou à des sociétés suisses en vertu
-d’accords internationaux77;
+d’accords internationaux80;
 
 c.
 
@@ -1415,7 +1422,7 @@ lorsque de plus, s’agissant d’une société anonyme, plus de la moitié de s
 capital-actions consiste en actions nominatives et est la propriété de citoyens
 suisses ou de sociétés commerciales ou coopératives en mains suisses; est
 réservé le cas d’étrangers ou de sociétés étrangères assimilés à des citoyens
-ou à des sociétés suisses en vertu d’accords internationaux78;
+ou à des sociétés suisses en vertu d’accords internationaux81;
 
 d.
 
@@ -1427,7 +1434,7 @@ lorsque les aéronefs exploités par l’entreprise remplissent les exigences
 minimales fixées pour les services prévus et sont inscrits dans le registre
 matricule suisse; avec l’accord de la Direction générale des douanes, les
 aéronefs peuvent être inscrits dans le registre matricule d’un Etat avec lequel
-a été conclu un accord international prévoyant cette possibilité79;
+a été conclu un accord international prévoyant cette possibilité82;
 
 f.
 
@@ -1446,7 +1453,7 @@ lorsque l’entreprise dispose des droits d’usage nécessaires sur l’aérodr
 suisse prévu comme point d’attache de l’exploitation. Les droits d’usage
 peuvent être accordés s’il s’agit d’un aérodrome étranger situé dans un Etat
 avec lequel un accord international prévoyant le libre établissement des
-entreprises de transport aérien a été conclu80;
+entreprises de transport aérien a été conclu83;
 
 i.
 
@@ -1473,13 +1480,13 @@ dix jours après la déclaration de l’acquéreur à l’entreprise, lorsque la
 étrangère au capital social inscrite au registre des actions a atteint 40 % de l’ensemble du capital social, ou que ladite participation a dépassé la participation suisse
 inscrite à ce registre. Le prix de reprise correspond au cours de la bourse au moment
 de l’exercice du droit d’emption. L’entreprise publie régulièrement le taux de participation étrangère au capital de la société. Est réservé le cas d’étrangers ou de sociétés étrangères assimilés à des citoyens ou à des sociétés suisses en vertu d’accords
-internationaux81.
-3 L’office peut, pour de justes motifs et en accord avec la Direction générale des
+internationaux84.
+3 L’OFAC peut, pour de justes motifs et en accord avec la Direction générale des
 
 douanes, autoriser pour une durée déterminée l’emploi d’un aéronef inscrit dans le
 registre matricule d’un Etat avec lequel aucun accord international prévoyant cette
-possibilité n’a été conclu82.
-4 L’office peut, pour de justes motifs, autoriser des exceptions aux conditions pres-
+possibilité n’a été conclu85.
+4 L’OFAC peut, pour de justes motifs, autoriser des exceptions aux conditions pres-
 
 crites à l’al. 1, let. a, b, c et h. Il peut autoriser le transfert de certaines activités opérationnelles à d’autres entreprises suisses ou étrangères.
 Art. 104
@@ -1488,7 +1495,7 @@ Ballons, planeurs et aéronefs de catégories spéciales
 
 1 Les entreprises d’aérostation doivent remplir les conditions prescrites à l’art. 27,
 
-al. 2, let. b, de la loi sur l’aviation et à l’art. 103, al. 1, let. a, e et g. L’office peut,
+al. 2, let. b, de la loi sur l’aviation et à l’art. 103, al. 1, let. a, e et g. L’OFAC peut,
 pour de justes motifs, autoriser des exceptions aux conditions prescrites à l’art. 103,
 al. 1, let. a.
 2 L’autorisation d’exploitation n’est pas requise pour les entreprises exploitant des
@@ -1509,8 +1516,8 @@ Somme de la responsabilité civile et obligation de s’assurer
 
 a.
 
-81
-82
+84
+85
 
 s’il dispose, au titre de sa responsabilité civile en cas de mort ou de lésion
 corporelle, d’une couverture minimale de 250 000 droits de tirage spéciaux
@@ -1541,14 +1548,14 @@ d.
 
 s’il prouve qu’il est assuré, jusqu’à concurrence de ces montants, contre les
 risques liés à sa responsabilité civile, auprès d’une compagnie d’assurance
-autorisée à exercer son activité en Suisse dans ce secteur.83
+autorisée à exercer son activité en Suisse dans ce secteur.86
 
 2 Le contrat d’assurance doit contenir la disposition suivante: Si le contrat prend fin
 
 avant l’échéance indiquée dans l’attestation d’assurance, la compagnie d’assurance
 s’engage à couvrir les prétentions en dommages intérêts dans les conditions définies
 par le contrat jusqu’au moment du retrait de l’autorisation, mais au plus pendant
-quinze jours après que l’office a été informé de l’expiration du contrat; est réputé
+quinze jours après que l’OFAC a été informé de l’expiration du contrat; est réputé
 moment du retrait le jour où la décision de retrait entre en vigueur.
 Art. 107
 
@@ -1556,13 +1563,12 @@ Obligation de renseigner et d’annoncer
 
 1 Les entreprises titulaires d’une autorisation d’exploitation doivent, sur demande,
 
-accorder en tout temps à l’office un droit de regard sur leur gestion opérationnelle et
-commerciale et lui fournir les données nécessaires à l’établissement de la statistique
-du trafic aérien.
-2 Elles doivent annoncer immédiatement à l’office les incidents particuliers survenus
+accorder en tout temps à l’OFAC un droit de regard sur leur gestion opérationnelle
+et commerciale et lui fournir les données nécessaires à l’établissement de la statistique du trafic aérien.
+2 Elles doivent annoncer immédiatement à l’OFAC les incidents particuliers surve-
 
-dans leur exploitation.
-3 Les entreprises informent préalablement l’office de leurs projets visant à desservir
+nus dans leur exploitation.
+3 Les entreprises informent préalablement l’OFAC de leurs projets visant à desservir
 
 des continents ou des régions qu’elles ne desservaient pas jusqu’à présent. Elles lui
 annoncent aussi préalablement tout projet de fusion ou de rachat et, dans les quatorze jours, toute modification dans la détention de participations représentant dix
@@ -1581,7 +1587,7 @@ Conditions générales d’octroi de l’autorisation
 
 chandises (art. 29 LA) est délivrée à une entreprise sise à l’étranger:
 
-83
+86
 
 22
 
@@ -1618,7 +1624,7 @@ e.
 lorsque la responsabilité civile envers les tiers au sol est couverte (art. 125);
 et
 
-f.84 si elle prouve qu’elle dispose, au titre de sa responsabilité civile, d’une couverture minimale identique à celle exigée à l’art. 106, al. 1, let. a à c.
+f.87 si elle prouve qu’elle dispose, au titre de sa responsabilité civile, d’une couverture minimale identique à celle exigée à l’art. 106, al. 1, let. a à c.
 2 Lorsqu’il n’existe aucun motif manifeste de supposer que les conditions prescrites
 
 à l’al. 1, let. a et b, ne sont pas remplies, on peut renoncer aux contrôles techniques
@@ -1631,7 +1637,7 @@ Art. 109
 Obligation de renseigner et d’annoncer
 
 Le titulaire d’une autorisation d’exploitation est tenu d’annoncer sans retard à
-l’office:
+l’OFAC:
 a.
 
 tous les horaires et les programmes des vols au départ de la Suisse et à destination de celle-ci;
@@ -1667,11 +1673,11 @@ b.
 pour le transport de personnes, des sièges vendus individuellement sont mis
 à la disposition du public.
 
-2 Le département édicte des prescriptions d’exécution; il tient compte de l’évolution
+2 Le DETEC édicte des prescriptions d’exécution; il tient compte de l’évolution du
 
-du trafic aérien international.
+trafic aérien international.
 
-84
+87
 
 Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
 (RS 748.411).
@@ -1688,11 +1694,9 @@ Obligations liées à la concession
 
 1 L’entreprise concessionnaire est tenue d’établir des horaires et des tarifs et de les
 
-soumettre à l’office. Elle doit les rendre accessibles au public de manière appropriée.
-Elle est en outre tenue de s’assurer que les horaires et les tarifs ainsi rendus publics
-sont respectés. Le genre et la portée des obligations d’exploiter et de transporter sont
-réglés dans la concession.
-2 L’office85 peut, notamment en cas d’urgence ou de modification de la situation,
+soumettre à l’OFAC. Elle doit les rendre accessibles au public de manière appropriée. Elle est en outre tenue de s’assurer que les horaires et les tarifs ainsi rendus
+publics sont respectés. Le genre et la portée des obligations d’exploiter et de transporter sont réglés dans la concession.
+2 L’OFAC88 peut, notamment en cas d’urgence ou de modification de la situation,
 
 dispenser l’entreprise concessionnaire, sur sa demande dûment motivée, de toutes
 ses obligations ou de certaines d’entre elles, ou lui accorder d’autres facilités.
@@ -1700,13 +1704,13 @@ Art. 112
 
 Retrait de la concession
 
-1 L’office peut en tout temps retirer la concession sans indemnité si l’entreprise
+1 L’OFAC peut en tout temps retirer la concession sans indemnité si l’entreprise
 
 concessionnaire viole ses obligations de façon grave ou répétée (art. 93 LA).
 2 Il peut en outre retirer la concession si les conditions requises pour l’octroi ne sont
 
 plus remplies.
-Art. 11386
+Art. 11389
 
 621
 
@@ -1743,14 +1747,14 @@ f.
 
 les données relatives à la rentabilité de la ligne convoitée.
 
-2 Préalablement à la décision portant sur la concession, l’office procède à l’audition
+2 Préalablement à la décision portant sur la concession, l’OFAC procède à l’audition
 
 des gouvernements des cantons concernés, des aéroports concernés et des entreprises
 publiques de transport intéressées. De plus, il informe les autres entreprises sises en
 Suisse qui seraient également en mesure d’assurer l’exploitation de la ligne en question.
 
-85
-86
+88
+89
 
 24
 
@@ -1763,9 +1767,9 @@ avec effet du 1er oct. 2005 au 31 déc. 2009 (RS 748.131.2).
 
 Ordonnance
 
-3 Dans les quatorze jours suivant la communication de l’office, les autres entreprises
+3 Dans les quatorze jours suivant la communication de l’OFAC, les autres entrepri-
 
-peuvent manifester leur intérêt pour l’exploitation de la ligne. Elles disposent de
+ses peuvent manifester leur intérêt pour l’exploitation de la ligne. Elles disposent de
 45 jours, à compter de la date de cette communication, pour déposer une demande
 de concession.
 4 Les dispositions des al. 2 et 3 ne sont pas applicables en présence d’un droit à
@@ -1775,14 +1779,14 @@ Art. 115
 
 Décision
 
-1 L’office peut refuser d’octroyer la concession si la demande de transport peut être
+1 L’OFAC peut refuser d’octroyer la concession si la demande de transport peut être
 
 satisfaite d’une autre manière équivalente ou que les aéroports qu’il est prévu de
 desservir ne disposent pas de l’infrastructure nécessaire pour les procédures
 d’approche aux instruments.
 2 Lorsque plusieurs demandes sont déposées pour la même ligne et que l’octroi de
 
-plusieurs concessions est exclu pour des raisons dûment motivées, l’office prend sa
+plusieurs concessions est exclu pour des raisons dûment motivées, l’OFAC prend sa
 décision en tenant compte des critères suivants:
 a.
 
@@ -1817,7 +1821,7 @@ h.
 
 les prestations fournies à ce jour par l’entreprise concessionnaire pour développer le marché de la ligne en question.
 
-3 L’office peut inviter les entreprises intéressées à se prononcer.
+3 L’OFAC peut inviter les entreprises intéressées à se prononcer.
 
 Art. 116
 
@@ -1833,9 +1837,8 @@ Art. 117
 Modification ou transfert des droits et obligations découlant
 d’une concession
 
-1 L’office
+1 L’OFAC peut modifier ou transférer des droits et obligations découlant d’une
 
-peut modifier ou transférer des droits et obligations découlant d’une
 concession.
 25
 
@@ -1858,7 +1861,7 @@ c.
 
 lorsque le public est informé du transfert.
 
-3 L’office peut autoriser la délégation de certaines tâches d’exploitation à d’autres
+3 L’OFAC peut autoriser la délégation de certaines tâches d’exploitation à d’autres
 
 entreprises suisses ou étrangères.
 Art. 118
@@ -1868,7 +1871,7 @@ Caducité de la concession
 1 Si une entreprise ne fait pas usage des droits de trafic qui lui ont été concédés,
 
 toute autre entreprise pourra les solliciter.
-2 L’office impartit à l’entreprise concessionnaire un délai maximal de trois mois
+2 L’OFAC impartit à l’entreprise concessionnaire un délai maximal de trois mois
 
 dans lequel elle devra reprendre l’exploitation de la ligne. Ce délai peut être prolongé dans des cas dûment motivés. La concession devient caduque si l’exploitation
 n’est pas reprise dans le délai fixé.
@@ -1883,7 +1886,7 @@ Requête
 
 1 Les entreprises sises à l’étranger qui souhaitent exploiter des lignes aériennes sou-
 
-mettent à l’office une requête comportant les données et documents suivants:
+mettent à l’OFAC une requête comportant les données et documents suivants:
 a.
 
 le tableau de routes et l’horaire;
@@ -1913,10 +1916,11 @@ Procédure
 tional déterminant.
 2 Lorsqu’une réglementation internationale fait défaut ou qu’elle ne prévoit pas cer-
 
-tains droits de trafic, l’office peut accorder une concession pour une ligne unique à
+tains droits de trafic, l’OFAC peut accorder une concession pour une ligne unique à
 une entreprise étrangère à la condition que celle-ci soit détentrice des droits de trafic
 nécessaires octroyés par son Etat d’origine.
-3 Lors de l’octroi de la concession, l’office veille en particulier à ce que l’Etat
+3 Lors de l’octroi de la concession, l’OFAC veille en particulier à ce que l’Etat
+
 d’origine de l’entreprise accorde la réciprocité.
 
 26
@@ -1928,61 +1932,62 @@ Ordonnance
 Art. 121 et 122
 Abrogés
 
-6a87
+6a90
+Section 1
 
 Mesures de sûreté
+Dispositions générales
 
 Art. 122a
 
-Mesures particulières de sûreté
+Mesures de sûreté sur les aérodromes
 
-1 Suivant la gravité de la menace, des mesures particulières de sûreté sont prises sur
+1 Tout exploitant d’un aérodrome suisse ouvert au trafic aérien commercial inter-
 
-les aéroports suisses ouverts au trafic aérien commercial international afin de prévenir tout acte dirigé contre la sûreté de l’aviation civile.
-2 Par mesures particulières de sûreté, on entend notamment: le contrôle de sûreté des
+national définit dans un programme de sûreté les mesures qu’il entend prendre,
+suivant la gravité de la menace, afin de prévenir tout acte dirigé contre la sûreté de
+l’aviation civile.
+2 Le programme de sûreté est soumis à l’approbation de l’OFAC.
+3 Par mesures de sûreté, on entend notamment:
 
-passagers, des bagages à main non enregistrés, des bagages enregistrés, du fret, des
-envois postaux et des aéronefs, ainsi que les procédures visant à garantir qu’aucun
-objet dangereux qui pourrait servir à perpétrer des actes illicites contre la sûreté de
-l’aviation civile ne puisse parvenir à bord des aéronefs.
-3 Les mesures sont ordonnées par le département en accord avec le Département
+a.
 
-fédéral de justice et police et après consultation des polices cantonales compétentes,
-des exploitants des aéroports et des entreprises de transports aériens concernés. La
-responsabilité de l’exécution et du financement de ces mesures incombe à
-l’exploitant de l’aéroport ou aux entreprises de transports aériens.
+le contrôle des passagers, des bagages à main non enregistrés, des bagages
+enregistrés, du fret, des envois postaux et des aéronefs concentré sur les
+aspects relatifs à la sûreté;
+
+b.
+
+d’autres mesures visant à garantir qu’aucun article prohibé qui pourrait servir à perpétrer des actes illicites contre la sûreté de l’aviation civile ne puisse
+parvenir à bord des aéronefs.
+
+4 En accord avec le Département fédéral de justice et police, le DETEC ordonne les
+
+mesures de sûreté. Il consulte auparavant les polices cantonales compétentes,
+l’exploitant de l’aéroport et les entreprises de transport aérien concernés.
 Art. 122b
 
-Mesures de sûreté des entreprises de transports aériens
+Mesures de sûreté des entreprises de transport aérien
 
-1 Les entreprises de transports aériens dont les aéronefs sont affectés au trafic inter-
+1 Toute entreprise de transport aérien dont les aéronefs sont affectés au trafic com-
 
-national à des fins commerciales sont tenues de garantir l’exploitation sûre de leurs
-appareils, conformément aux exigences fixées par le département. Les mesures
-qu’elles prennent doivent être décrites dans un programme de sûreté.
-2 Les programmes de sûreté des entreprises suisses sont soumis à l’approbation de
+mercial international est tenue de garantir l’exploitation sûre de ses appareils,
+conformément aux exigences fixées par le DETEC. Les mesures qu’elle prend
+doivent être décrites dans un programme de sûreté.
+2 Le programme de sûreté est soumis à l’approbation de l’OFAC.
 
-l’office.
-3 Les entreprises étrangères doivent fournir la preuve que leur programme de sûreté
-
-a été approuvé par l’autorité compétente de l’Etat dans lequel elles ont leur siège
-principal; si ce programme prévoit que des mesures seront prises en Suisse, il doit
-être soumis à l’approbation de l’office.
 Art. 122c
 
-Gardes de sûreté
+Dispositions applicables
 
-1 Des gardes de sûreté sont affectés à bord des aéronefs suisses utilisés dans le trafic
+1 Pour autant qu’aucune disposition particulière ne soit prévue dans la présente
 
-aérien international commercial aux fins de contrôler les passagers et d’empêcher
-que des actes pénalement répréhensibles ne soient commis.
-2 Peuvent être employés en qualité de gardes de sûreté les gardes-frontière, les mem-
+section concernant les mesures de sûreté ainsi que dans les prescriptions d’exécution, sont applicables:
 
-bres des corps de police cantonale ou municipale ainsi que d’autres personnes qualifiées.
-87
+90
 
-Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
-(RO 1988 534).
+Introduit par le ch. I de l’O du 27 janv. 1988 (RO 1988 534). Nouvelle teneur selon le ch.
+I de l’O du 4 juillet 2007 (RO 2007 3645).
 
 27
 
@@ -1990,86 +1995,349 @@ Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril
 
 Aviation
 
-3 En accord avec les entreprises suisses concernées, l’Office fédéral de la police
+a.
 
-décide cas par cas de l’affectation des gardes de sûreté et en informe l’office.88
-4 La Confédération prend à sa charge les traitements ordinaires et l’indemnité pour
+les dispositions directement applicables de l’annexe 17 à la convention du
+7 décembre 1944 relative à l’aviation civile internationale91 qui lient la
+Suisse; et
 
-les services extraordinaires des gardes de sûreté.89
-Art. 122d
+b.
 
-Dispositions applicables
+les dispositions du droit de la Communauté européenne applicables pour la
+Suisse.
 
-1 Dans la mesure où elles lient la Suisse, les normes de l’annexe 17 à la convention
-
-du 7 décembre 1944 relative à l’aviation civile internationale90 s’applique pour
-autant qu’aucune disposition particulière ne soit prévue dans le présent chapitre concernant les mesures de sûreté ainsi que dans les prescriptions d’exécution.
 2 Pour le reste, le niveau actuel de la technique, tel qu’il ressort notamment des
 
-recommandations de l’annexe 17, est déterminant. L’office peut donner les directives nécessaires.
-Art. 122e
+recommandations relatives à l’annexe 17 à la convention du 7 décembre 1944 relative à l’aviation civile internationale, est déterminant.
+3 L’OFAC édicte les prescriptions nécessaires, en particulier le programme national
+
+de sûreté de l’aviation civile92.
+Art. 122d
 
 Exécution
 
-1 Le département, après entente avec le Département fédéral de justice et police,
+1 Le DETEC, d’entente avec le Département fédéral de justice et police, émet des
 
-émet des prescriptions afin de préciser les mesures de sûreté ainsi que les modalités
-du concours des services intéressés et de la coopération avec les organes cantonaux
-chargés de l’exécution.91
-2 Dans des cas particuliers, l’office peut, selon la gravité de la menace, ordonner
+prescriptions afin de préciser:
+a.
 
-d’autres mesures et fixer la répartition des frais en accord avec le Ministère public
-de la Confédération et après avoir consulté la police aéroportuaire compétente ainsi
-que l’exploitant de l’aérodrome concerné.
+la forme des mesures de sûreté;
+
+b.
+
+les modalités du concours des services intéressés;
+
+c.
+
+la répartition des frais entre l’OFAC, les exploitants des aérodromes et les
+entreprises de transport aérien.
+
+2 Dans des cas particuliers, l’OFAC peut, selon la gravité de la menace et en accord
+
+avec l’Office fédéral de la police, ordonner d’autres mesures et fixer la répartition
+des frais; il consulte préalablement la police aéroportuaire compétente ainsi que
+l’exploitant de l’aérodrome concerné.
 3 Les attributions spéciales conférées dans des cas particuliers au commandant d’une
 
-police cantonale sont réservées (art. 100bis).
+police cantonale sont réservées (art. 100bis LA).
 
-6b92
+Section 2
 
-Facilitations
+Gardes de sûreté
 
-Art. 122f
+Art. 122e
 
-Mesures de facilitation
+Principes
 
-1 Dans la mesure où elles lient la Suisse, les dispositions de l’annexe 9 à la conven-
+1 Des gardes de sûreté sont affectés à bord des aéronefs suisses utilisés dans le trafic
 
-tion du 7 décembre 194493 relative à l’aviation civile internationale s’appliquent
-directement aux mesures de facilitation à mettre en œuvre dans le transport aérien.
-88
+aérien commercial international afin de prévenir des actes illicites de nature à compromettre la sûreté à bord.
+2 Les gardes de sûreté peuvent également être affectés au sol sur des aérodromes
 
-89
-90
+étrangers.
+3 Sont employés en qualité de gardes de sûreté:
 
+a.
 91
+
 92
 
 28
 
-Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du
-Département fédéral de justice et police, en vigueur depuis le 1er janv. 2000
-(RS 172.213.1).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2007 (RO 2007 917).
+des membres des corps de police cantonale ou municipale;
 RS 0.748.0. L’annexe 17 n’est pas publiée au RO. Elle peut être consultée auprès de
 l’Office fédéral de l’aviation civile ou obtenue auprès de l’Organisation de l’Aviation
 Civile Internationale, Groupe de la vente des documents, 999, rue de l’Université,
 Montréal, Québec, Canada H3C 5H7.
-Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
-(RO 1996 1536).
-Introduit par le ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
+Le programme national de sûreté est rédigé en anglais. Il n’est pas publié.
 
 748.01
 
 Ordonnance
 
+b.
+
+des membres de la Sécurité militaire;
+
+c.
+
+des gardes-frontière;
+
+d.
+
+d’autres personnes formées par l’Office fédéral de la police.
+
+4 L’OFAC exerce la haute surveillance sur l’affectation des gardes de sûreté; il
+
+inscrit les coûts occasionnés par ces derniers à son budget.
+Art. 122f
+
+Tâches et compétences
+
+1 Les gardes de sûreté assument en particulier les tâches et compétences suivantes:
+
+a.
+
+à bord, ils surveillent le comportement des passagers et empêchent tout acte
+illicite pouvant mettre en danger la sûreté à bord de l’aéronef;
+
+b.
+
+au sol, ils fouillent les passagers et les bagages à main et surveillent les
+bagages contrôlés et l’identification des bagages afin d’empêcher l’introduction d’articles prohibés susceptibles d’être utilisés pour compromettre la
+sûreté de l’aviation civile;
+
+c.
+
+ils prennent les mesures nécessaires lorsque la sécurité des passagers ou de
+l’aéronef est menacée. Ils peuvent alors faire usage de la contrainte et des
+mesures policières. Sur les aérodromes étrangers, le droit national applicable
+demeure réservé.
+
+2 L’Office fédéral de la police en collaboration avec l’OFAC rédige des directives
+
+précisant les tâches des gardes de sûreté.
+Art. 122g
+
+Formation
+
+1 Seule peut être employée en qualité de garde de sûreté une personne ayant suivi un
+
+programme de formation spécifique et ayant réussi l’examen final.
+2 L’Office fédéral de la police:
+
+a.
+
+définit les exigences auxquelles doivent répondre les gardes de sûreté;
+
+b.
+
+détermine le programme de formation;
+
+c.
+
+veille à ce que les gardes de sûreté se perfectionnent;
+
+d.
+
+organise des cours de formation et de perfectionnement adéquats.
+
+3 Il peut faire appel à des tiers, notamment aux entreprises de transport aérien et aux
+
+institutions de la police et de l’armée, pour organiser les cours ainsi que pour fournir
+et entretenir l’infrastructure des cours.
+Art. 122h
+
+Affectation
+
+1 L’Office fédéral de la police se charge de l’affectation des gardes de sûreté et des
+
+tâches administratives qui en découlent.
+2 Il fixe la doctrine et la tactique d’intervention.
+3 Il fixe d’entente avec l’OFAC le lieu, la date et le genre de l’affectation sur la base
+d’une analyse des risques et d’une évaluation des dangers.
+
+29
+
+748.01
+
+Aviation
+
+4 Il informe les entreprises de transport aérien concernées et leur ordonne à temps de
+
+réserver les sièges nécessaires.
+Art. 122i
+
+Equipement des gardes de sûreté
+
+1 L’Office fédéral de la police fournit, en collaboration avec les entreprises de trans-
+
+port aérien, l’équipement nécessaire aux gardes de sûreté.
+2 Par équipement, on entend notamment les uniformes, les armes et les moyens
+
+auxiliaires.
+Art. 122j
+
+Rapports de subordination
+
+1 Durant la formation et les affectations, les gardes de sûreté restent soumis aux
+
+prescriptions de service et aux prescriptions disciplinaires de leur employeur.
+2 Dans l’accomplissement de leurs tâches, ils sont subordonnés à l’Office fédéral de
+
+la police.
+3 A bord de l’aéronef, ils sont soumis à l’autorité du commandant de bord.
+
+Art. 122k
+
+Analyse des risques et évaluation des dangers
+
+L’Office fédéral de la police est responsable de l’analyse des risques et de l’évaluation des dangers liées à l’affectation des gardes de sûreté.
+Art. 122l
+
+Entretien et conservation des armes à feu
+
+1 L’Office fédéral de la police assure, après avoir consulté l’OFAC, l’entretien et la
+
+conservation des armes des gardes de sûreté.
+2 Il peut faire appel à cet effet à la police aéroportuaire ou à d’autres organes qu’il
+
+aura désignés, notamment pour la conservation des armes des gardes de sûreté
+étrangers qui font escale en Suisse.
+Art. 122m
+
+Obligations des entreprises de transport aérien
+
+1 Les entreprises de transport aérien peuvent être appelées à participer:
+
+a.
+
+à la formation et au perfectionnement des gardes de sûreté;
+
+b.
+
+à l’affectation et aux tâches administratives qui en découlent;
+
+c.
+
+à l’analyse des risques et à l’évaluation des dangers.
+
+2 A ce titre, elles peuvent notamment être chargées de:
+
+30
+
+a.
+
+donner des cours sur des thèmes spécifiques à l’aviation dans le cadre de la
+formation et du perfectionnement;
+
+b.
+
+réserver, selon les instructions de l’Office fédéral de la police, les sièges destinés aux gardes de sûreté;
+
+c.
+
+fournir à ces derniers les documents aéronautiques nécessaires;
+
+748.01
+
+Ordonnance
+
+d.
+
+mettre à disposition le matériel spécifique aux affectations dans le cadre du
+transport aérien;
+
+e.
+
+transmettre à l’Office fédéral de la police les informations sur la sûreté
+importantes pour l’analyse des risques et l’évaluation des dangers.
+
+3 L’OFAC fixe dans l’autorisation d’exploitation les obligations des entreprises de
+transport aérien en relation avec les gardes de sûreté.
+
+Art. 122n
+
+Frais
+
+1 L’OFAC rembourse dans le cadre de l’affectation des gardes de sûreté:
+
+a.
+
+à l’Office fédéral de la police et aux entreprises de transport aérien les frais
+afférents aux prestations fournies au titre de:
+1. la formation et du perfectionnement des gardes de sûreté,
+2. l’affectation des gardes de sûreté et des tâches administratives qui en
+découlent,
+3. l’analyse des risques et de l’évaluation des dangers;
+
+b.
+
+à l’Office fédéral de la police et aux tiers auxquels ce dernier fait appel les
+frais afférents à la fourniture et à l’entretien de l’infrastructure destinée à la
+formation et au perfectionnement des gardes de sûreté;
+
+c.
+
+aux corps de police les salaires et les charges salariales des gardes de sûreté
+durant la formation et le perfectionnement de même que durant les affectations;
+
+d.
+
+aux gardes de sûreté les frais afférents à la formation et au perfectionnement
+et ceux afférents à leur affectation;
+
+e.
+
+à l’Office fédéral de la police et aux entreprises de transport aérien les frais
+afférents à l’équipement des gardes de sûreté;
+
+f.
+
+à l’Office fédéral de la police et aux polices de l’aéroport les frais afférents à
+la gestion des armes à feu des gardes de sûreté.
+
+2 L’Office fédéral de la police contrôle les coûts des prestations fournies par des tiers
+
+et les transmet à l’OFAC. Ce dernier règle directement les factures.
+3 L’Office fédéral de la police prépare tous les ans à l’intention de l’OFAC certaines
+
+données statistiques comme les frais de personnel et de matériel, le nombre de vols
+accompagnés par des gardes de sûreté, les destinations d’affectation ou les interventions à bord.
+Art. 122o
+
+Responsabilité de la Confédération
+
+La responsabilité de la Confédération pour les dommages qu’un garde de sûreté
+causerait illicitement à un tiers dans l’exercice de son activité est régie par les dispositions de la loi du 14 mars 1958 sur la responsabilité93.
+
+93
+
+RS 170.32
+
+31
+
+748.01
+
+6b94
+
+Aviation
+
+Facilitations
+
+Art. 122p
+1 Dans la mesure où elles lient la Suisse, les dispositions de l’annexe 9 à la conven-
+
+tion du 7 décembre 194495 relative à l’aviation civile internationale s’appliquent
+directement aux mesures de facilitation à mettre en œuvre dans le transport aérien.
 2 L’annexe mentionnée à l’al. 1 peut être consultée, en français et en anglais, à
 
-l’office ou aux services d’information des aéroports nationaux, ou obtenue contre
-paiement auprès de l’Organisation de l’aviation civile internationale (OACI)94.
+l’OFAC ou aux services d’information des aéroports nationaux, ou obtenue contre
+paiement auprès de l’Organisation de l’aviation civile internationale (OACI)96.
 3 Les modifications touchant l’annexe sont signalées dans la Publication d’informa-
 
-tion aéronautique (AIC) éditée par l’office et dans le cadre de communications techniques.
+tion aéronautique (AIC) éditée par l’OFAC et dans le cadre de communications
+techniques.
 
 7
 71
@@ -2086,7 +2354,7 @@ Art. 123
 d’assurance admise en Suisse pour ce genre d’affaires.
 2 Si la couverture est proposée sous forme de dépôt de sûretés ou d’une caution soli-
 
-daire, l’office la règle dans chaque cas particulier dans les limites des dispositions
+daire, l’OFAC la règle dans chaque cas particulier dans les limites des dispositions
 ci-après.
 
 712
@@ -2097,35 +2365,35 @@ Art. 124
 1 Comme preuve de la couverture de la responsabilité civile, l’exploitant de l’aéro-
 
 nef doit produire une attestation d’assurance, un certificat de dépôt ou une déclaration de cautionnement.
-2 L’office est en droit de demander à l’exploitant de l’aéronef, à l’assureur, au dépo-
 
-sitaire ou à la caution de plus amples informations sur la couverture. Il peut différer
-l’octroi du certificat de navigabilité jusqu’à réception de ces informations.95
-
-93
 94
-
 95
+96
 
+32
+
+Introduit par le ch. I de l’O du 28 oct. 1998 (RO 1998 2570). Nouvelle teneur selon le ch.
+I de l’O du 4 juillet 2007 (RO 2007 3645).
 RS 0.748.0
 Organisation de l’aviation civile internationale,
 Groupe de la vente des documents,
 999, rue University,
 Montréal, Québec, Canada H3C5H7
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 3028).
-
-29
 
 748.01
 
-713
+Ordonnance
 
-Aviation
+2 L’OFAC est en droit de demander à l’exploitant de l’aéronef, à l’assureur, au dépo-
+
+sitaire ou à la caution de plus amples informations sur la couverture. Il peut différer
+l’octroi du certificat de navigabilité jusqu’à réception de ces informations.97
+
+713
 
 Montant de la couverture
 
-Art. 12596
+Art. 12598
 1 En cas de sinistre, la responsabilité civile envers les tiers au sol doit être au moins
 
 couverte comme suit (dommages corporels et dommages matériels réunis):
@@ -2180,34 +2448,33 @@ i. aéronefs d’un poids au décollage égal ou supérieur à
 j. aéronefs d’un poids au décollage égal ou supérieur à
 500 000 kg
 
-700. 97
-
-2 L’al. 1 ne s’applique pas aux ballons captifs, aux planeurs de pente, aux parachutes, aux cerfs-volants et aux parachutes ascensionnels. Pour ces aéronefs, le département fixe le montant de la couverture.98
-3 Pour les vols qui constituent un danger particulier, notamment en raison de la
-
-nature des marchandises transportées, l’office peut faire dépendre l’octroi de l’auto-
-
-96
+700.99
 
 97
 98
 
-30
+99
 
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 3028).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er avril 1995
 pour les nouvelles inscriptions au registre matricule suisse, le 1er avril 1996 pour les
 aéronefs qui y sont déjà inscrits à cette date, ainsi que pour les aéronefs étrangers et le
 1er janv. 1995 pour l’al. 2 (RO 1994 3028).
 Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
 (RS 748.411).
-Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
-(RS 748.411).
+
+33
 
 748.01
 
-Ordonnance
+Aviation
 
-risation d’exploitation de la preuve d’une couverture supplémentaire de la responsabilité civile envers les tiers au sol.99
+2 L’al. 1 ne s’applique pas aux ballons captifs, aux planeurs de pente, aux parachutes, aux cerfs-volants et aux parachutes ascensionnels. Pour ces aéronefs, le DETEC
+fixe le montant de la couverture.100
+3 Pour les vols qui constituent un danger particulier, notamment en raison de la
+
+nature des marchandises transportées, l’OFAC peut faire dépendre l’octroi de l’autorisation d’exploitation de la preuve d’une couverture supplémentaire de la responsabilité civile envers les tiers au sol.101
 
 714
 
@@ -2240,11 +2507,12 @@ après qu’il a eu connaissance du changement d’exploitant.
 2 En cas de retrait, la couverture expire au moment indiqué à l’art. 128, let. b.
 3 Si, avant ce moment, la preuve d’une nouvelle couverture n’a pas été fournie à
 
-l’office, le certificat de navigabilité doit être retiré.100
-4 Si, dans les quatorze jours qui suivent le changement d’exploitant, le nouvel
+l’OFAC, le certificat de navigabilité doit être retiré.102
+4 Si,
+
+dans les quatorze jours qui suivent le changement d’exploitant, le nouvel
 exploitant prouve qu’il a constitué une nouvelle couverture, le contrat d’assurance
 antérieur cesse d’être valable.
-
 Art. 127
 
 Etendue des prétentions couvertes
@@ -2252,11 +2520,27 @@ Etendue des prétentions couvertes
 1 La garantie doit couvrir, jusqu’aux limites indiquées à l’art. 125, les prétentions
 
 des tiers au sol qui peuvent être élevées contre l’exploitant d’après les dispositions
-de la loi sur la navigation aérienne101.
+de la loi sur la navigation aérienne103.
+
+100
+
+Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
+(RS 748.411).
+101 Introduit par le ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
+102 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 3028).
+103 Actuellement «loi sur l’aviation».
+
+34
+
+748.01
+
+Ordonnance
+
 2 Pour les dommages causés par une personne se trouvant à bord, l’exploitant ne
 
 répond que jusqu’à concurrence du montant de la garantie si cette personne ne fait
-pas partie de l’équipage (art. 64, al. 2, let. b LNA102).
+pas partie de l’équipage (art. 64, al. 2, let. b LNA104).
 3 Les dommages causés au sol par le bruit des aéronefs ne doivent pas être exclus du
 
 contrat d’assurance.
@@ -2265,29 +2549,14 @@ Art. 128
 Durée de la couverture et limites géographiques
 
 Le contrat d’assurance doit contenir les dispositions suivantes:
-99
-100
-
-Introduit par le ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 3028).
-101 Actuellement «loi sur l’aviation».
-102 Actuellement «LA».
-
-31
-
-748.01
 a.
-
-Aviation
 
 si le contrat expire pendant que l’aéronef se trouve en vol, la responsabilité
 de l’assureur envers les tiers lésés au sol se prolonge jusqu’au prochain atterrissage permettant un contrôle officiel des papiers de bord, mais au plus pendant vingt-quatre heures;
 
-b.103 si le contrat prend fin avant l’échéance indiquée dans l’attestation d’assurance, la compagnie d’assurance s’engage à couvrir les prétentions en dommages-intérêts dans les conditions définies par le contrat jusqu’au moment
+b.105 si le contrat prend fin avant l’échéance indiquée dans l’attestation d’assurance, la compagnie d’assurance s’engage à couvrir les prétentions en dommages-intérêts dans les conditions définies par le contrat jusqu’au moment
 du retrait du certificat de navigabilité, mais au plus pendant quinze jours
-après que l’office a été informé de l’expiration du contrat; est réputé moment
-du retrait le jour où la décision de retrait entre en vigueur.
+après que l’OFAC a été informé de l’expiration du contrat; est réputé moment du retrait le jour où la décision de retrait entre en vigueur.
 c.
 
 si un aéronef franchit les limites géographiques de la couverture telles
@@ -2301,7 +2570,7 @@ Rapport entre l’attestation d’assurance et la couverture
 
 Le contrat d’assurance doit stipuler que les conditions dont les tiers lésés peuvent se
 prévaloir sont celles qu’énonce l’attestation d’assurance, même si elles ne concordent pas avec le contenu du contrat.
-Art. 130104
+Art. 130106
 
 715
 
@@ -2311,25 +2580,27 @@ Art. 131
 1 L’exploitant peut exiger de l’assureur qu’il s’acquitte, sans préjudice de droits
 
 éventuels de recours, entre les mains du tiers lésé, de l’indemnité due à celui-ci,
-même si les prétentions de ce dernier à l’égard de l’exploitant, suivant les dispositions de la présente ordonnance, dépassent celles de l’exploitant à l’égard de
+même si les prétentions de ce dernier à l’égard de l’exploitant, suivant les disposi104
+105
+
+Actuellement «LA».
+Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
+(RO 1996 1536).
+106 Abrogé par le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
+(RS 748.411).
+
+35
+
+748.01
+
+Aviation
+
+tions de la présente ordonnance, dépassent celles de l’exploitant à l’égard de
 l’assureur.
 2 Le tiers lésé ne peut faire valoir aucune prétention directement contre l’assureur,
 
 mais il possède, pour le montant des dommages-intérêts qui lui sont dus, un droit de
 gage sur les prétentions de l’exploitant à l’égard de l’assureur.
-
-103
-
-Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
-(RO 1996 1536).
-104 Abrogé par le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
-(RS 748.411).
-
-32
-
-748.01
-
-Ordonnance
 
 716
 
@@ -2339,7 +2610,7 @@ Art. 132
 L’attestation de la couverture indique le montant de la couverture, la durée de la
 sûreté fournie et le rayon géographique de validité.
 
-71a105
+71a107
 
 Responsabilité de l’exploitant d’un aéronef
 envers les passagers
@@ -2367,20 +2638,27 @@ Couverture de la responsabilité de l’organisateur
 Art. 133
 1 Les manifestations publiques d’aviation au sens des art. 85 à 91 ne sont autorisées
 
-par l’office que si le requérant prouve que l’organisateur est couvert pour sa responsabilité.
+par l’OFAC que si le requérant prouve que l’organisateur est couvert pour sa responsabilité.
 2 En cas de sinistre, la responsabilité civile doit être au moins couverte comme suit
 
 (dommages corporels et dommages matériels réunis):
 
-a.
+107
 
-b.
+36
 
-105
+Introduit par le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
+(RS 748.411).
+
+748.01
+
+Ordonnance
 
 Montant de
 la couverture
 Fr.
+
+a.
 
 lors de manifestations publiques d’aviation sans vols
 acrobatiques de patrouille et sans vols acrobatiques à
@@ -2388,24 +2666,13 @@ basse altitude
 
 2 000 000
 
+b.
+
 lors de manifestations publiques d’aviation sans vols
 acrobatiques de patrouille, mais avec vols acrobatiques
 à basse altitude
 
 4 000 000
-
-Introduit par le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
-(RS 748.411).
-
-33
-
-748.01
-
-Aviation
-
-Montant de
-la couverture
-Fr.
 
 c.
 
@@ -2421,17 +2688,18 @@ lors de manifestations publiques d’aviation avec vols
 acrobatiques de patrouille et avec vols acrobatiques à
 basse altitude.
 
-10 000 000.106
+10 000 000.108
 
-3 Lors de manifestations publiques d’aviation présentant des dangers accrus, l’office
+3 Lors
 
-peut élever les montants de la couverture.
+de manifestations publiques d’aviation présentant des dangers accrus,
+l’OFAC peut élever les montants de la couverture.
 
 722
 
 Couverture des prétentions contre les exploitants
 
-Art. 134107
+Art. 134109
 La couverture prévue à l’art. 133 doit subsidiairement s’étendre aux prétentions de
 responsabilité civile qui peuvent être élevées contre les exploitants des aéronefs participant à la manifestation si la garantie prévue à l’art. 125 ne suffit pas à couvrir ces
 prétentions.
@@ -2440,37 +2708,36 @@ prétentions.
 731
 
 Aéronefs étrangers
-Couverture et preuve obligatoires108
+Couverture et preuve obligatoires110
 
-Art. 135109
+Art. 135111
 1 Avant de l’utiliser dans l’espace aérien suisse, l’exploitant d’un aéronef étranger
 
 doit s’assurer que les prétentions des tiers au titre de la responsabilité civile sont
 couvertes selon les taux prévus à l’art. 125. Il doit pouvoir faire la preuve de cette
 couverture.
+108
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 3028).
+109 Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
+(RO 1996 1536).
+110 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
+(RO 1988 534).
+111 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
+(RO 1988 534).
+
+37
+
+748.01
+
+Aviation
+
 2 Si un exploitant utilise plusieurs aéronefs dans l’espace aérien suisse, il ne doit
 
 garantir la couverture que pour le montant prévu pour l’aéronef dont le poids au
 décollage est le plus élevé.
-
-106
-
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 3028).
-107 Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
-(RO 1996 1536).
-108 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
-(RO 1988 534).
-109 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
-(RO 1988 534).
-
-34
-
-748.01
-
-Ordonnance
-
-3 L’office peut renoncer à la couverture pour les dommages causés par le bruit ou
+3 L’OFAC peut renoncer à la couverture pour les dommages causés par le bruit ou
 
 par une contamination radioactive.
 4 Il peut renoncer à la couverture à l’égard des Etats qui sont exploitants d’aéronefs.
@@ -2478,10 +2745,10 @@ par une contamination radioactive.
 
 732
 
-Décision110
+Décision112
 
-Art. 136111
-1 L’office décide si la couverture apportée est suffisante. Dans le trafic aérien non
+Art. 136113
+1 L’OFAC décide si la couverture apportée est suffisante. Dans le trafic aérien non
 
 commercial, il n’examine la couverture que par sondages.
 2 La
@@ -2499,24 +2766,19 @@ Art. 137
 
 gratuits effectués par une entreprise de transport aérien titulaire d’une autorisation
 d’exploiter sont régis par les dispositions spéciales sur la responsabilité figurant dans
-l’ordonnance du 17 août 2005 sur le transport aérien112 et par les conditions prévues
-aux art. 106 et 108.113
+l’ordonnance du 17 août 2005 sur le transport aérien114 et par les conditions prévues
+aux art. 106 et 108.115
 2 Les autres transports par aéronefs sont régis par les dispositions du droit suisse des
 
-obligations114 sur la responsabilité.
+obligations116 sur la responsabilité.
 
-8
-
-Informations aéronautiques
-
-Art. 138
-L’office publie les informations aéronautiques ci-après:
-
-110
-111
 112
 113
 114
+115
+116
+
+38
 
 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
 (RO 1988 534).
@@ -2527,12 +2789,16 @@ Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le t
 (RS 748.411).
 RS 220
 
-35
-
 748.01
 
-Aviation
+Ordonnance
 
+8
+
+Informations aéronautiques
+
+Art. 138
+L’OFAC publie les informations aéronautiques ci-après:
 a.
 
 la Publication d’information aéronautique suisse (AIP-Suisse), laquelle contient des informations de caractère durable qui sont essentielles à la sécurité
@@ -2545,16 +2811,16 @@ ou la modification d’installations pour la navigation aérienne, ainsi que sur
 les services de la circulation, les procédures et les dangers pour la navigation
 aérienne, des renseignements dont la communication, à temps, est importante pour le personnel aéronautique.
 
-8a115
+8a117
 
 Prescriptions techniques internationales
 
 Art. 138a
-1 Dans le cadre de ses attributions législatives, le département peut exceptionnelle-
+1 Dans le cadre de ses attributions législatives, le DETEC peut exceptionnellement
 
-ment déclarer directement applicables certaines annexes, y compris les prescriptions
+déclarer directement applicables certaines annexes, y compris les prescriptions
 techniques qui s’y rapportent, de la Convention du 7 décembre 1944 relative à
-l’aviation civile internationale116, ainsi que des prescriptions techniques qui sont
+l’aviation civile internationale118, ainsi que des prescriptions techniques qui sont
 arrêtées dans le cadre de la coopération entre autorités aéronautiques européennes.
 2 Avec l’accord de la Chancellerie fédérale, il peut prescrire un mode de publication
 
@@ -2562,7 +2828,7 @@ particulier et décider de renoncer en partie ou entièrement à la traduction d
 3 Il statue sur le rejet des annexes ou des amendements d’annexes visés à l’art. 90,
 
 let. a, deuxième phrase, de la Convention du 7 décembre 1944 relative à l’aviation
-civile internationale.117
+civile internationale.119
 
 9
 
@@ -2575,49 +2841,48 @@ Formules
 1 Les attestations d’assurance, les demandes d’inscription au registre matricule et les
 
 demandes d’octroi ou de renouvellement de concessions, d’autorisations, de licences
-et de titres personnels doivent être présentés sur les formules établies par l’office.
-2 Ces formules peuvent être obtenues à l’office ou auprès des directions des aéro-
+et de titres personnels doivent être présentés sur les formules établies par l’OFAC.
+117
+
+Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 3028).
+118 RS 0.748.0. Les annexes ne sont pas publiées au RO.
+119 Introduit par le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
+(RO 1996 1536).
+
+39
+
+748.01
+
+Aviation
+
+2 Ces formules peuvent être obtenues à l’OFAC ou auprès des directions des aéro-
 
 dromes.
 3 Dans les cas urgents, les demandes peuvent être faites par téléphone, télégraphe ou
 
 téléscripteur.
-
-115
-
-Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 3028).
-116 RS 0.748.0. Les annexes ne sont pas publiées au RO.
-117 Introduit par le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
-(RO 1996 1536).
-
-36
-
-748.01
-
-Ordonnance
-
 Art. 140
 
 Taxes
 
 Pour les opérations officielles des autorités de surveillance, les taxes figurant dans le
-règlement des taxes perçues en application de la loi sur la navigation aérienne118
+règlement des taxes perçues en application de la loi sur la navigation aérienne120
 sont perçues.
 Art. 141
 
 Statistique
 
-1 L’office établit et publie la statistique du trafic aérien.
+1 L’OFAC établit et publie la statistique du trafic aérien.
 2 Les titulaires de concessions, d’autorisations ou de licences sont tenus de fournir à
 
-l’office les données nécessaires à l’établissement de la statistique.
+l’OFAC les données nécessaires à l’établissement de la statistique.
 
 10
 
 Dispositions transitoires et finales
 
-Art. 142119
+Art. 142121
 Art. 143
 
 Abrogation de dispositions antérieures
@@ -2626,11 +2891,11 @@ Sont abrogés:
 a.
 
 le règlement d’exécution de la loi sur la navigation aérienne, du 5 juin
-1950120;
+1950122;
 
 b.
 
-l’ordonnance du 22 novembre 1966 concernant la prise de vues aériennes121.
+l’ordonnance du 22 novembre 1966 concernant la prise de vues aériennes123.
 
 Art. 144
 
@@ -2638,21 +2903,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1974.
 
-118
+120
 
 [RO 1976 668, 1979 778. RO 1983 1526 art. 35 let. a]. Actuellement «dans l’O du 25
 sept. 1989 sur les taxes perçues par l’Office fédéral de l’aviation civile» (RS 748.112.11).
-119 Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
-120 [RO 1950 I 517, 1951 970 art. 15, 1958 720, 1960 388 art. 37 al. 2 1314 art. 45,
+121 Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
+122 [RO 1950 I 517, 1951 970 art. 15, 1958 720, 1960 388 art. 37 al. 2 1314 art. 45,
 1964 321, 1966 1556 art. 5 al. 2, 1967 915 941 art. 33 ch. 1, 1968 972 art. 8 al. 2 1389
 1632, 1969 1159]
-121 [RO 1966 1556]
+123 [RO 1966 1556]
 
-37
+40
 
-38
+41
 
-122
+124
 
 avions
 
@@ -2702,7 +2967,7 @@ civiles, p. ex.
 projectiles
 antigrêles)
 
-Annexe122
+Annexe124
 (art. 2, al. 1, et 23, al. 1)
 
 748.01
@@ -2734,16 +2999,10 @@ autogires
 
 ballons captifs
 
-Aviation
-
 Ordonnance
 
 748.01
 
-39
-
-748.01
-
-40
+42
 
 Aviation
