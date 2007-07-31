@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.103"
 title: "Verordnung betreffend die Schulleitung der Kantonsschule"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/73276/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/73278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14494"
 format: "pdf"
 ---
@@ -24,19 +24,18 @@ Rektorin, Rektor
 Rektoratskommission oder einer Lehrerkonferenz vorbehalten sind.
 § 2
 Rektorats- kommission
-1 Die Rektorin bzw. der Rektor, drei Prorektorinnen bzw. Prorektoren, die Leiterin bzw. der Leiter der Diplommittelschule, die Seminarleiterin
-
-bzw. der Seminarleiter sowie die Leiterin bzw. der Leiter der Administration bilden die Rektoratskommission.
+1 Die Rektorin bzw. der Rektor, drei Prorektorinnen bzw. Prorektoren, die Leiterin bzw. der Leiter der Fachmittelschule sowie die Leiterin bzw.
+der Leiter der Administration bilden die Rektoratskommission. 3)
 2 Die Mitglieder der Rektoratskommission übernehmen die Verantwortung für bestimmte pädagogische und organisatorische Aufgaben.
-3 Die Verantwortung für die Diplommittelschule (DMS) trägt die Leiterin bzw. der Leiter der Diplommittelschule.
-4 Die Verantwortung für das Pädagogische Seminar trägt die Seminarleiterin bzw. der Seminarleiter.
+3 Die Verantwortung für die Fachmittelschule (FMS) trägt die Leiterin bzw. der Leiter der Fachmittelschule. 3)
+4 ... 4)
 5 Die Verantwortung für die Administration trägt der Administrator bzw. die Administratorin. Das Sekretariat, der Hausdienst, das
 
 Bibliothekspersonal und die Unterrichtsassistentinnen und -assistenten unterstehen dem Administrator bzw. der Administratorin.
 6 Die Zuteilung der Verantwortungsgebiete wird durch die Rektoratskommission in eigener Kompetenz vorgenommen. Ein interner Wechsel der
 
-Gesamtleitung (Rektorin bzw. Rektor), der DMS-Leitung oder der Seminarleitung kann nur im Einverständnis mit der Kantonsschulkonferenz,
-dem Erziehungsrat und dem Regierungsrat vollzogen werden.
+Gesamtleitung (Rektorin bzw. Rektor) oder der FMS-Leitung kann nur im Einverständnis mit der Kantonsschulkonferenz, dem Erziehungsrat
+und dem Regierungsrat vollzogen werden. 3)
 § 3
 Amtszeit- beschränkung
 1 Mitglieder der Rektoratskommission können höchstens 12 Jahre in der gleichen Funktion im Amt bleiben.
@@ -45,19 +44,40 @@ Amtszeit- beschränkung
 
 § 4
 Aufgaben der Rektorats- kommission
-1 Die Rektoratskommission wird von der Rektorin bzw. vom Rektor einberufen und hat folgende Rechte und Aufgaben:
+1 Die Rektoratskommission wird von der Rektorin bzw. vom Rektor einberufen und hat folgende Rechte und Aufgaben: 3)
 
-a) Koordinieren der Schulführung;
-b) Vorbereiten und Bearbeiten von Aufgaben im Zusammenhang mit der Schulentwicklung;
-c) Behandeln pädagogischer und organisatorischer Fragen, welche die Kantonsschule betreffen;
-d) Vorbesprechen von Geschäften der Kantonsschulkonferenz;
-e) Entscheiden über die Kreditzuteilungen;
+a)
+
+Koordinieren der Schulführung;
+
+b)
+
+Vorbereiten und Bearbeiten von Aufgaben im Zusammenhang mit der Schulentwicklung;
+
+c)
+
+Behandeln pädagogischer und organisatorischer Fragen, welche die Kantonsschule betreffen;
+
+d)
+
+Vorbesprechen von Geschäften der Kantonsschulkonferenz;
+
+e)
+
+Entscheiden über die Kreditzuteilungen;
+
 f)
 
 Planen und Organisieren aller Aufgaben im Rahmen der Lehrerbeurteilung;
 
-g) Entscheiden über die Aufnahme von Schülerinnen und Schülern aus anderen Schulen;
-h) Festlegen der Übertrittsbedingungen innerhalb der Mittelschule;
+g)
+
+Entscheiden über die Aufnahme von Schülerinnen und Schülern aus anderen Schulen;
+
+h)
+
+Festlegen der Übertrittsbedingungen innerhalb der Mittelschule;
+
 i)
 
 Entscheiden bei Übertritten ohne Prüfung;
@@ -65,9 +85,12 @@ Entscheiden bei Übertritten ohne Prüfung;
 j)
 
 Entscheiden über die Zulassung von Schülerinnen und Schülern, die mehr als zwei Jahre älter sind als die Schülerinnen und Schüler des
-entsprechenden Schülerjahrgangs, zu den Aufnahmeprüfungen der Maturitätsschule und der Diplommittelschule (§ 17 Schuldekret);
+entsprechenden Schülerjahrgangs, zu den Aufnahmeprüfungen der Maturitätsschule und der Fachmittelschule (§ 17 Schuldekret); 3)
 
-k) Beraten schwerer Disziplinarfälle;
+k)
+
+Beraten schwerer Disziplinarfälle;
+
 l)
 
 Genehmigen der Statuten der Schülerorganisation und der Statutenänderungen;
@@ -115,3 +138,7 @@ Fussnoten:
 Amtsblatt 2001, S. 175
 1) SHR 410.110
 2) Amtsblatt 2001, S. 1759.
+3) Fassung gemäss ERB vom 26. Juli 2007, in Kraft getreten am 1. August 2007
+(Amtsblatt 2007, S. 1183).
+4) Aufgehoben durch ERB vom 26. Juli 2007, in Kraft getreten am 1. August
+2007 (Amtsblatt 2007, S. 1183).
