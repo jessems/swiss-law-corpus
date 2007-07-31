@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.111.1"
 title: "Direktionsverordnung über den gymnasialen Unterricht im 9. Schuljahr und den Unterricht an Maturitätsschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/115377/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21142"
 format: "pdf"
 ---
@@ -143,7 +143,7 @@ Probesemester.
 Leistungen der Schülerin oder des Schülers orientiert.
 Art. 11
 Promotion
-1 Promotionsfächer sind
+1 Promotionsfächer sind [Absatz 1 Fassung vom 10. 5. 2007]
 
 a
 
@@ -155,7 +155,7 @@ zweite Landessprache,
 
 c
 
-Englisch oder Italienisch oder Latein,
+dritte Sprache (Englisch oder Italienisch oder Latein),
 
 d
 
@@ -163,31 +163,31 @@ Mathematik,
 
 e
 
-Biologie, [Fassung vom 15. 3. 2006]
+Biologie,
 
 f
 
-Chemie, [Fassung vom 15. 3. 2006]
+Chemie,
 
 g
 
-Physik, [Fassung vom 15. 3. 2006]
+Physik,
 
 h
 
-Geographie, [Fassung vom 15. 3. 2006]
+Geographie,
 
 i
 
-Geschichte, [Eingefügt am 15. 3. 2006]
+Geschichte,
 
 k
 
-Bildnerisches Gestalten, [Eingefügt am 15. 3. 2006]
+Bildnerisches Gestalten,
 
 l
 
-Musik. [Eingefügt am 15. 3. 2006]
+Musik.
 
 2 Ein Zeugnis ist genügend, wenn in den Promotionsfächern [Absatz 2 Fassung vom 15. 3. 2006]
 
@@ -198,7 +198,7 @@ aller Notenabweichungen von 4 nach oben und
 
 b
 
-nicht mehr als drei Noten unter 4 erteilt werden.
+nicht mehr als vier Noten unter 4 erteilt werden. [Fassung vom 4. 7. 2007]
 
 3 Zum Besuch des gymnasialen Unterrichts im zweiten Semester des 9. Schuljahres wird zugelassen, wer
 
@@ -390,11 +390,12 @@ können. [Fassung vom 21. 4. 2005]
 
 Technologie (BBT) anerkannten Handelsmittelschule können zu Beginn des 11. Schuljahres prüfungsfrei
 in eine Maturitätsschule übertreten, wenn sie sich im gewählten Schwerpunktfach über die entsprechende
-Vorbildung ausweisen können und im Diplom ein Notendurchschnitt von mindestens 5,0 erreicht ist. [Die
-Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5.]
-6 Das Übertrittsgesuch ist an die Schulkommission der für die Aufnahme gewählten Maturitätsschule zu
+Vorbildung ausweisen können und im Diplom ein Notendurchschnitt von mindestens 5,0 erreicht ist.
+[Absatz 5 entspricht dem bisherigen Absatz 4 ]
+6 Schülerinnen und Schüler melden sich bis Mitte Februar bei der gewählten Maturitätsschule an.
 
-richten. [Die Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5.]
+[Fassung vom 10. 5. 2007]
+
 Art. 29
 Privatschulen
 1 Aus Privatschulen kann prüfungsfrei übertreten, wer
@@ -413,19 +414,22 @@ c
 den im Hinblick auf den Übertritt erforderlichen Stoff in den Grundlagenfächern und im
 Schwerpunktfach erfolgreich erarbeitet hat (Bestätigung der Privatschule).
 
-2 Das Übertrittsgesuch ist an die Schulkommission der für die Aufnahme gewählten Maturitätsschule zu
+2 Schülerinnen und Schüler melden sich bis Mitte Februar bei der gewählten Maturitätsschule an.
 
-richten.
-Art. 30
+[Fassung vom 10. 5. 2007]
+
+Art. 30 [Fassung vom 10. 5. 2007]
 Übertritt mit Prüfung
-1 Ist der prüfungsfreie Übertritt nach Beginn des 10. Schuljahres ausgeschlossen, werden die Leistungen
+1 Schülerinnen und Schüler, welche die Voraussetzungen für den prüfungsfreien Übertritt nicht erfüllen,
 
-in den Grundlagenfächern Erstsprache, zweite Landessprache und Mathematik sowie im Schwerpunktfach
-geprüft.
-2 Die Prüfungsmodalitäten und die Prüfungsanforderungen richten sich sinngemäss nach Anhang 3 a und
+melden sich bis Mitte Februar an einer prüfungsleitenden Maturitätsschule zur Prüfung an.
+2 Es werden die Leistungen in den Grundlagenfächern Erstsprache, zweite Landessprache und
 
-3 b.
-3 Für die Durchführung der Prüfung und den Prüfungsentscheid gelten Artikel 25 Absatz 3 und Artikel 26.
+Mathematik sowie im Schwerpunktfach geprüft.
+3 Die Prüfungsmodalitäten und die Prüfungsanforderungen richten sich nach Anhang 4.
+4 Für die Durchführung der Prüfung und den Prüfungsentscheid gelten Artikel 25 Absatz 3 und Artikel 26.
+
+[Entspricht dem bisherigen Absatz 3]
 
 3. Probesemester, Promotionen und Wiederholungsmöglichkeiten
 Art. 31 [Fassung vom 16. 6. 1998]
@@ -433,6 +437,7 @@ Probesemester
 1 Im deutschsprachigen Kantonsteil tritt definitiv in eine Maturitätsschule über, wer die
 
 Promotionsvoraussetzungen gemäss Artikel 11 erfüllt.
+
 2 Im französischsprachigen Kantonsteil tritt aus einer «section préparant aux écoles de maturité (p)»
 
 definitiv in eine Maturitätsschule über, wer die Voraussetzungen für einen prüfungsfreien Übertritt gemäss
@@ -473,62 +478,90 @@ Promotionstermin am Ende des zweiten Jahres bewilligen. Wer ein ungenügendes Zw
 wird nicht promoviert. [Eingefügt am 19. 6. 2003]
 Art. 33
 Promotionsbestimmungen
-1 Promotionsfächer sind
+1 Promotionsfächer sind gemäss Lektionentafel [Absatz 1 Fassung vom 4. 7. 2007]
 
 a
 
-die Grundlagenfächer [Buchstabe a Fassung vom 16. 6. 1998]
--
-
-Erstsprache, zweite Landessprache, dritte Sprache, Mathematik
-
--
-
-Naturwissenschaften: Biologie, Chemie, Physik gemäss Anhang 4 je einzeln bewertet
-oder in einer Gesamtnote als Notendurchschnitt aus den einzelnen Fächern zählend
-
--
-
-Geistes- und Sozialwissenschaften: Geschichte, Geographie gemäss Anhang 4 je
-einzeln bewertet oder in einer Gesamtnote als Notendurchschnitt aus den einzelnen
-Fächern zählend; die Einführung in Wirtschaft und Recht wird im Rahmen von
-Geschichte oder Geographie gemäss Lektionentafel der Schule bewertet
-
--
-
-Bildnerisches Gestalten
-
--
-
-Musik;
+Erstsprache,
 
 b
 
-das Schwerpunktfach; in Schwerpunktfächern, die aus einer Fächergruppe bestehen, werden die
-Fächer gemäss Anhang 4 je einzeln bewertet oder in einer Gesamtnote als Notendurchschnitt
-aus den einzelnen Fächern; [Fassung vom 16. 6. 1998]
+zweite Landessprache,
 
 c
 
+dritte Sprache (Englisch oder Italienisch oder Latein),
+
+d
+
+Mathematik,
+
+e
+
+Biologie,
+
+f
+
+Chemie,
+
+g
+
+Physik,
+
+h
+
+Geographie,
+
+i
+
+Geschichte,
+
+k
+
+Einführung in Wirtschaft und Recht,
+
+l
+
+Bildnerisches Gestalten oder Musik,
+
+m das Schwerpunktfach,
+n
+
 das Ergänzungsfach.
 
-2 Die für die Promotion massgebenden Noten sind die Zeugnisnoten der Promotionsfächer sowie die Note
+2 ... [Aufgehoben am 4. 7. 2007]
+3 Die für die Promotion massgebenden Noten sind die Zeugnisnoten der Promotionsfächer sowie im
 
-für die Maturaarbeit. Sie haben alle dasselbe Gewicht.
-3 Ein Zeugnis ist genügend, wenn von den für die Promotion massgebenden Noten [Absatz 3 Fassung vom
+letzten Ausbildungsjahr die Note für die Maturaarbeit. Sie haben alle dasselbe Gewicht. [Fassung vom 10.
+5. 2007]
+4 Die Zeugnisnote der Promotionsfächer, die aus mehreren Teilfächern zusammengesetzt sind, wird wie
 
-16. 6. 1998]
+folgt berechnet: [Absatz 4 Fassung vom 10. 5. 2007]
 
 a
 
-alle Noten genügend sind oder
+sofern Noten für Teilfächer (Teilnoten) erteilt werden, zählen alle unterrichteten Teilfächer mit
+gleichem Gewicht und die Gesamtnote entspricht dem arithmetischen Mittel der Teilnoten,
 
 b
 
-bei höchstens zwei ungenügenden Noten der ungerundete Durchschnitt 4,2 oder mehr beträgt.
+sofern keine Teilnoten erteilt werden, orientiert sich das Gewicht der Teilfächer an der Anzahl der
+Unterrichtslektionen.
+
+5 Ein Zeugnis ist genügend, wenn von den für die Promotion massgebenden Noten [Absatz 5 Fassung vom
+
+4. 7. 2007]
+
+a
+
+die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe
+aller Notenabweichungen von 4 nach oben und
+
+b
+
+nicht mehr als vier Noten unter 4 erteilt werden.
 
 Art. 34
-
 Zeugnis
 1 Am Ende jedes Semesters wird der Schülerin oder dem Schüler ein Zeugnis ausgestellt.
 2 Die mündige Schülerin oder der mündige Schüler oder die gesetzliche Vertretung bestätigt die
@@ -539,11 +572,24 @@ Einsichtnahme durch Unterschrift.
 Schulaustritt aus.
 Art. 35
 Inhalt
-1 Das Zeugnis enthält die Noten für die Leistungen in den Grundlagen-, Schwerpunkt- und
+1 Das Zeugnis enthält die Noten für [Absatz 1 Fassung vom 10. 5. 2007]
 
-Ergänzungsfächern gemäss Lektionentafel, im Fach Sport sowie für die Maturaarbeit im Semester, in dem
-diese abgeschlossen wird.
-2 Mit der Note wird die Gesamtleistung während der Zeugnisperiode bewertet.
+a
+
+die Leistungen in den Promotionsfächern gemäss Lektionentafel,
+
+b
+
+die Maturaarbeit im letzten Ausbildungsjahr,
+
+c
+
+weiteren obligatorischen Unterricht gemäss Lektionentafel.
+
+2 Mit der Note wird die Gesamtleistung während der Zeugnisperiode bewertet. Im letzten Zeugnis des
+
+gymnasialen Bildungsgangs wird die Leistung im ganzen letzten Ausbildungsjahr bewertet. [Fassung vom
+10. 5. 2007]
 3 Zum Arbeits- und Lernverhalten können Bemerkungen in das Zeugnis aufgenommen werden.
 4 Der Besuch von Fakultativfächern wird im Zeugnis bestätigt.
 
@@ -567,6 +613,7 @@ Die Schulleitung kann nach Anhören der Fachlehrerinnen und Fachlehrer Änderung
 Einvernehmen mit der Schülerin oder mit dem Schüler vornehmen.
 Art. 39 [Fassung vom 19. 6. 2003]
 Wiederholungsmöglichkeit
+
 1 Vom Beginn des 10. Schuljahres an haben nicht promovierte Schülerinnen und Schüler das Recht,
 
 einmal zu wiederholen.
@@ -586,7 +633,6 @@ annehmen lässt, dass in angemessener Zeit ein genügendes Zeugnis erreicht werd
 2 Nach Ablauf der Dauer entscheidet die Schulkommission auf Antrag der Lehrerkonferenz über die
 
 ordentliche Aufnahme in die Maturitätsschule.
-
 5. Zusammenarbeit zwischen den Maturitätsschulen und den Schulen der Sekundarstufe I
 Art. 41
 Grundsatz
@@ -622,6 +668,7 @@ sobald als möglich Mitteilung zu machen.
 
 Art. 46
 Begründung
+
 Die Schülerin oder der Schüler begründet die Absenz gegenüber der Klassenlehrkraft innert acht Tagen
 nach Wiederaufnahme des Unterrichts schriftlich.
 Art. 47
@@ -637,7 +684,6 @@ Klassenlehrkraft mit der gesetzlichen Vertretung Rücksprache.
 Art. 48
 Dispensationsgründe
 1 In begründeten Fällen können Schülerinnen und Schüler vom Schulbesuch befreit werden.
-
 2 Dispensationsgründe sind namentlich
 
 a
@@ -684,6 +730,7 @@ können nicht auf das nächste Schuljahr übertragen werden.
 
 schulische Sonderveranstaltung stattfindet oder an denen die Schülerin oder der Schüler einen geplanten
 Unterrichtsteil leisten muss.
+
 Art. 53
 Mitteilung
 Die Schülerin oder der Schüler teilt der Klassenlehrkraft den Bezug bis spätestens am Vortag mit.
@@ -699,17 +746,14 @@ eine Entschädigung von 3000 Franken pro Jahr ausgerichtet.
 und die Reiseentschädigung der Mitglieder staatlicher Kommissionen sowie jährlich folgende nach Anzahl
 der Prüfungen im betreuten Fach abgestufte Entschädigung ausgerichtet:
 a
-
-für eine bis 700 Prüfungen
-
-900 Franken,
-
 b
 c
 
+für eine bis 700 Prüfungen
 für 701 bis 1300 Prüfungen
 für mehr als 1300 Prüfungen
 
+900 Franken,
 1500 Franken,
 2200 Franken.
 
@@ -756,6 +800,7 @@ Maturitätsschulen eintreten, beenden die Ausbildung nach den bisherigen Zeugnis
 Promotionsbestimmungen; Schülerinnen und Schüler, die am 1. August 1998 in Maturitätsschulen
 eintreten, werden unter den Bedingungen des in den französischsprachigen Gymnasien bisher gültigen
 Reglements aufgenommen.
+
 3 Wer im Jahre 2001 die Maturitätsprüfung nach bisherigem Recht nicht besteht, kann die Prüfung im
 
 Jahre 2002 nach bisherigem Recht wiederholen. Maturitätsschulen und Maturitätskommission setzen die
@@ -796,7 +841,6 @@ dem 10. Schuljahr gelten erstmals für den Übertritt in das Schuljahr 1999/2000
 Bern, 3. Juli 1997
 Der Erziehungsdirektor:
 Regierungsrat Schmid
-Anhang 1–3
 Anhang 1
 Beurteilung der Eignung für den Besuch des gymnasialen Unterrichts gemäss Artikel 4
 1. Allgemeines
@@ -834,7 +878,6 @@ einzelnen Fall sorgfältig zu prüfen und gegebenenfalls zu begründen.
 2. Empfehlung im Bereich Sachkompetenz
 Massgebend für die Empfehlung sind die Anforderungen im Hinblick auf den gymnasialen Unterricht im
 entsprechenden Fach. Die Empfehlung im jeweiligen Fach ist direkt auf dem Beurteilungsbogen
-
 festzuhalten.
 3. Empfehlung im Bereich Arbeits- und Lernverhalten
 Die Empfehlung setzt sich aus sechs Einzelbeurteilungen in jedem Fach zusammen. Die
@@ -886,6 +929,7 @@ Aus der Prüfung ergeben sich vier Noten. Wer mindestens 16 Punkte erreicht und 
 ungenügende Noten aufweist, wird zum gymnasialen Unterricht zugelassen.
 Es werden ganze und halbe Noten gesetzt. Die Noten 4–6 sind genügend, 1–31/2 sind ungenügend.
 3. Prüfungsdauer
+
 Die Prüfungen finden wie folgt statt:
 a
 
@@ -908,7 +952,6 @@ Die Prüfungspensen richten sich nach dem Lehrplan der Volksschule, Primarstufe 
 und umfassen den Stoff bis und mit dem ersten Semester des 8. Schuljahres.
 Eine besondere Prüfungsvorbereitung seitens der Lehrkräfte des 8. Schuljahres ist nicht vorgesehen.
 Anhang 3 a
-
 Prüfungsmodalitäten und Prüfungsanforderungen für Übertritte vom 9. in das 10. Schuljahr
 gemäss Artikel 25 Absatz 2 (deutschsprachiger Kantonsteil)
 1. Prüfungsmodalitäten
@@ -943,6 +986,7 @@ Kantonsteil Geltung hat.
 1. Plan d'études
 La matière est celle du plan d'études des classes/sections p du cycle secondaire de langue française
 jusqu'au premier semestre de 9p inclus.
+
 2. Modalités
 L'examen porte sur les disciplines suivantes:
 Disciplines
@@ -1017,205 +1061,29 @@ et, le cas échéant, des 2 points attribués pour la recommandation éventuelle
 d’origine en vertu de l’article 19, alinéa 2) et qui n’a pas plus de trois notes insuffisantes. [Fassung vom 21.
 4. 2005]
 
-Anhang 4 [Fassung vom 21. 4. 2005]
-Bewertung der Promotionsfächer gemäss Artikel 33 Absatz 1
-Auf Antrag der Schulkommissionen werden die Noten in den Grundlagenfächern Naturwissenschaften,
-Sozial- und Geisteswissenschaften und im Schwerpunktfach, das aus einer Fächergruppe besteht,
-entweder je einzeln oder in einer Gesamtnote als Notendurchschnitt aus den einzelnen Fächern zählend,
-wie folgt bewertet:
-1. Grundlagenfach Naturwissenschaften B/C/P
-2. Grundlagenfach Geistes- und Sozialwissenschaften GG/G
-3. Das Schwerpunktfach SF
-E
-
-bedeutet je EINZELNE NOTEN
-
-Ø
-
-bedeutet DURCHSCHNITTSNOTE
-
-III bedeutet gültig in Tertia
-II+I bedeutet gültig in Sekunda und in Prima
-1. B/C/P
-Ø oder E
-
-2. GG/G
-Ø oder E
-
-3. SF
-Ø oder E
-
-– SF E, I, S, L, RU
-
-E
-
-E
-
-E
-
-– SF PPP
-
-E
-
-E
-
-Ø
-
-– SF PAM, BC
-
-E III Ø II+I
-
-E III Ø II+I
-
-E
-
-– SF WR
-
-E III Ø II+I
-
-E III Ø II+I
-
-E III Ø II+I
-
-– SF E, I, S, L, GR
-
-E
-
-E
-
-E
-
-– SF PPP
-
-E
-
-E
-
-Ø
-
-– SF PAM
-
-Ø B/C
-
-Ø
-
-E
-
-– SF BC
-
-EP
-
-Ø
-
-E
-
-– SF WR
-
-E III Ø II
-
-E III Ø II
-
-Ø
-
-Gymnasium Hofwil
-
-E
-
-E
-
-Ø
-
-Gymnasium KönizLerbermatt
-
-E
-
-E
-
-Ø
-
-deutschsprachiges
-Gymnasium in Biel
-
-E
-
-E
-
-Ø
-
-Gymnase français de
-Bienne
-
-Ø
-
-Ø
-
-Ø
-
-Maturitätsschule
-Gymnasium BernKirchenfeld
-
-Gymnasium Bern-Neufeld
-
-Gymnasium Alpenstrasse
-Biel
-
-Ø
-
-Ø
-
-Ø
-
-Gymnase de la Rue des
-Alpes Bienne
-
-Ø
-
-Ø
-
-Ø
-
-Gymnasium Burgdorf
-
-E
-
-E
-
-Ø
-
-Gymnasium Oberaargau
-
-E
-
-E
-
-Ø
-
-Gymnasium Thun-Schadau E
-
-E
-
-Ø
-
-Gymnasium Thun-Seefeld
-
-E
-
-E
-
-Ø
-
-Gymnasium Interlaken
-
-E
-
-E
-
-Ø
-
+Anhang 4 [Fassung vom 10. 5. 2007]
+Prüfungsmodalitäten und Prüfungsanforderungen für Übertritte in das 11. Schuljahr gemäss
+Artikel 30 Absatz 3
+1. Prüfungsmodalitäten
+Alle Kandidatinnen und Kandidaten werden in der Erstsprache und in Mathematik schriftlich, in der zweiten
+Landessprache und im Schwerpunktfach mündlich geprüft.
+2. Prüfungsdauer
+Die schriftlichen Prüfungen dauern je 120 Minuten.
+Die mündlichen Prüfungen dauern je 20 Minuten.
+Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
+3. Prüfungsnoten
+In den schriftlichen und in den mündlichen Prüfungen werden ganze oder halbe Noten gesetzt. Die Noten
+4–6 sind genügend, 1–3½ sind ungenügend.
+4. Entscheide nach der Prüfung
+Wer in den Prüfungen mit den vier Prüfungsnoten mindestens 16 Punkte erreicht, wird aufgenommen.
+5. Prüfungspensen
+Die Prüfungspensen richten sich nach dem Lehrplan gymnasialer Bildungsgang 9. bis 12. Schuljahr und
+umfassen den Stoff bis und mit 10. Schuljahr.
 Anhang 5
 3.7.1997 V
 BAG 97–56, in Kraft am 1. 8. 1997
 Änderungen
+
 16.6.1998 V
 BAG 98–43, in Kraft am 1. 8. 1998
 31.8.1998 V
@@ -1242,3 +1110,11 @@ Für Schülerinnen und Schüler des Gymnasiums Köniz-Lerbermatt, welche im Schu
 oder 12. Schuljahr und im Schuljahr 2006/07 im 12. Schuljahr sind, gilt das bisherige Recht.
 15.3.2006 DV
 BAG 06–84, in Kraft am 1. 8. 2006
+10.5.2007 DV
+BAG 07–59, in Kraft am 1. 8. 2007
+Übergangsbestimmung
+Für Schülerinnen und Schüler, welche im Schuljahr 2007/08 das 11. oder 12. Schuljahr und im Schuljahr
+2008/09 das 12. Schuljahr besuchen, gelten die Promotionsbestimmungen von Artikel 33, 35 und Anhang
+4 nach bisherigem Recht.
+4.7.2007 DV
+BAG 07–79, in Kraft am 1. 8. 2007

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.111.1"
 title: "Direktionsverordnung über den gymnasialen Unterricht im 9. Schuljahr und den Unterricht an Maturitätsschulen"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/115377/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21142"
 format: "pdf"
 ---
@@ -148,7 +148,7 @@ probatoire pour tous les élèves.
 de l'élève.
 Art. 11
 Promotion
-1 Constituent des disciplines comptant pour la promotion
+1 Constituent des disciplines comptant pour la promotion [Alinéa 1 selon teneur du 10. 5. 2007]
 
 a
 
@@ -160,7 +160,7 @@ la deuxième langue nationale,
 
 c
 
-l'anglais, l'italien ou le latin,
+la troisième langue (anglais, italien ou latin),
 
 d
 
@@ -168,42 +168,43 @@ les mathématiques,
 
 e
 
-la biologie, [Teneur du 15. 3. 2006]
+la biologie,
 
 f
 
-la chimie, [Teneur du 15. 3. 2006]
+la chimie,
 
 g
 
-la physique, [Teneur du 15. 3. 2006]
+la physique,
 
 h
 
-la géographie, [Teneur du 15. 3. 2006]
+la géographie,
 
 i
 
-l'histoire, [Introduite le 15. 3. 2006]
+l'histoire,
 
 k
 
-les arts visuels, [Introduite le 15. 3. 2006]
+les arts visuels,
 
 l
 
-la musique. [Introduite le 15. 3. 2006]
+la musique.
 
 2 Un bulletin est suffisant si, dans les disciplines comptant pour la promotion, [Teneur du 15. 3. 2006]
 
 a
 
 le double de la somme de tous les écarts vers le bas par rapport à la note 4 n'est pas supérieur à
-la somme simple de tous les écarts vers le haut par rapport à cette même note, et
+la somme simple de tous les écarts vers le haut par rapport à cette même note, et [Teneur du 15.
+3. 2006]
 
 b
 
-trois notes au plus sont inférieures à 4.
+quatre notes au plus sont inférieures à 4. [Teneur du 4. 7. 2007]
 
 3 Est autorisé à suivre l'enseignement gymnasial au second semestre de 9e année quiconque obtient un
 
@@ -234,8 +235,8 @@ proposition.
 
 à l'article 5, 1er alinéa.
 2. Partie francophone du canton
-Art. 14 [Teneur du 7. 5. 2002]
 
+Art. 14 [Teneur du 7. 5. 2002]
 L'évaluation et les décisions d'orientation en 8e et en 9e années scolaires se fondent sur l'ordonnance de
 Direction du 7 mai 2002 concernant l'évaluation et les décisions d'orientation à l'école obligatoire (ODED)
 [RSB 432.213.11] .
@@ -363,7 +364,6 @@ l'instruction publique.
 
 y sont également autorisés.
 2. Admission après le début de la 10e année scolaire
-
 Art. 27
 Principe
 1 L'admission en école de maturité peut avoir lieu jusqu'à la fin de la 11e année scolaire.
@@ -389,11 +389,9 @@ l’option spécifique choisie. [Teneur du 21. 4. 2005]
 
 formation professionnelle et de la technologie (OFPT) peuvent être admis sans examen en école de
 maturité au début de la 11e année scolaire s'ils peuvent témoigner de la formation préalable correspondant
-à l'option spécifique choisie et s'ils ont obtenu leur diplôme avec au moins 5,0 de moyenne. [Anciens
-alinéas 4 et 5]
-6 La demande d'admission doit être adressée à la commission scolaire de l'école de maturité choisie.
-
-[Anciens alinéas 4 et 5]
+à l'option spécifique choisie et s'ils ont obtenu leur diplôme avec au moins 5,0 de moyenne. [Ancien alinéa
+4]
+6 Les élèves s’inscrivent auprès de l’école de maturité choisie jusqu’à mi-février. [Teneur du 10. 5. 2007]
 
 Art. 29
 Ecoles privées
@@ -413,27 +411,27 @@ c
 a assimilé correctement la matière nécessaire en vue de la formation dans les disciplines
 fondamentales et l'option spécifique (attestation de l'école privée).
 
-2 La demande d'admission doit être adressée à la commission scolaire de l'école de maturité choisie.
+2 Les élèves s’inscrivent auprès de l’école de maturité choisie jusqu’à mi-février. [Teneur du 10. 5. 2007]
 
-Art. 30
+Art. 30 [Teneur du 10. 5. 2007]
 Admission avec examen
-1 Si l'admission sans examen est exclue après le début de la 10e année scolaire, on examine les
+1 Les élèves ne remplissant pas les conditions d’une admission sans examen s’inscrivent jusqu’à la mi-
 
-performances dans les disciplines fondamentales langue première, deuxième langue nationale et
-mathématiques ainsi que dans l'option spécifique.
-2 Les modalités et les exigences de l'examen se fondent par analogie sur les annexes 3 a et 3 b de la
+février à l’examen d'admission dans une école de maturité qui le fait passer.
+2 On examine les performances dans les disciplines fondamentales langue première, deuxième langue
 
-présente ordonnance de Direction.
-3 Le déroulement de l'examen et la décision sanctionnant l'examen sont régis par l'article 25, 3e alinéa et
+nationale et mathématiques ainsi que dans l’option spécifique.
+3 Les modalités et les exigences de l’examen se fondent sur l’an-nexe 4 de la présente ordonnance.
+4 Le déroulement de l'examen et la décision sanctionnant l'examen sont régis par l'article 25, 3e alinéa et
 
-par l'article 26.
+par l'article 26. [Ancien alinéa 3]
 3. Semestre probatoire, promotions et possibilités de redoublement [Teneur du 19. 6. 2003]
 Art. 31 [Teneur du 16. 6. 1998]
 Semestre probatoire
+
 1 Dans la partie germanophone du canton sont admis définitivement en école de maturité les élèves
 
 remplissant les conditions de promotion décrites à l'article 11.
-
 2 Dans la partie francophone du canton, est admis définitivement en école de maturité l'élève d'une
 
 «section préparant aux écoles de maturité (p)» remplissant les conditions de promotion décrites à l'article
@@ -473,61 +471,90 @@ deuxième année. L'élève dont le bulletin portant sur les deux années scolai
 promu. [Introduit le 19. 6. 2003]
 Art. 33
 Dispositions régissant les promotions
-1 Constituent des disciplines comptant pour la promotion
+1 Constituent des disciplines comptant pour la promotion selon la grille horaire: [Alinéa 1 selon teneur du 4.
+
+7. 2007]
 
 a
 
-les disciplines fondamentales [Lettre a selon teneur du 16. 6. 1998]
-–
-
-langue première, deuxième langue nationale, troisième langue, mathématiques,
-
-–
-
-sciences expérimentales: en vertu de l'annexe 4, la biologie, la chimie et la physique
-comptent séparément ou ensemble comme moyenne des notes obtenues dans les
-différentes disciplines,
-
-–
-
-sciences humaines: en vertu de l'annexe 4, les notes d'histoire et de géographie
-comptent soit séparément, soit sous forme de moyenne; l'introduction à l'économie et au
-droit est évaluée dans le cadre de l'histoire ou de la géographie selon la grille horaire de
-l'école,
-
-–
-
-arts visuels,
-
-–
-
-musique;
+la langue première,
 
 b
 
-l'option spécifique; pour les options spécifiques composées d'un groupe de disciplines, les notes
-obtenues dans chaque discipline comptent en vertu de l'annexe 4 soit séparément, soit sous
-forme de moyenne; [Teneur du 16. 6. 1998]
+la deuxième langue nationale,
 
 c
 
+la troisième langue (anglais, italien ou latin),
+
+d
+
+les mathématiques,
+
+e
+
+la biologie,
+
+f
+
+la chimie,
+
+g
+
+la physique,
+
+h
+
+la géographie,
+
+i
+
+l’histoire,
+
+k
+
+l’introduction en économie et en droit,
+
+l
+
+les arts visuels ou la musique,
+
+m l’option spécifique,
+n
+
 l'option complémentaire.
 
-2 Sont déterminantes pour la promotion les notes du bulletin dans les disciplines comptant pour la
+2 ... [Abrogé le 4. 7. 2007]
+3 Sont déterminantes pour la promotion les notes du bulletin dans les disciplines comptant pour la
 
-promotion et la note du travail de maturité. Elles ne sont pas pondérées.
-3 Un bulletin est réputé suffisant si les résultats déterminants pour la promotion [3e alinéa selon teneur du
+promotion et la note du travail de maturité en dernière année de formation. Elles ne sont pas pondérées.
+[Teneur du 10. 5. 2007]
 
-27. 1. 1999]
+4 La note du bulletin dans les disciplines comptant pour la promotion qui comportent plusieurs branches
 
+se calcule de la manière suivante: [Alinéa 4 selon teneur du 10. 5. 2007]
 a
 
-comportent uniquement des notes suffisantes ou
+si des notes partielles sont octroyées aux branches, chaque branche enseignée a le même poids
+et la note générale équivaut à la moyenne arithmétique des notes partielles;
 
 b
 
-comportent au plus deux notes insuffisantes et si la moyenne non arrondie des notes est d'au
-moins 4,2.
+si aucune note partielle n’est octroyée, chaque branche est pondérée en fonction du nombre de
+leçons.
+
+5 Un bulletin est suffisant si, dans les disciplines comptant pour la promotion [Alinéa 5 selon teneur du 4. 7.
+
+2007]
+
+a
+
+le double de la somme de tous les écarts vers le bas par rapport à la note 4 n’est pas supérieur à
+la somme simple de tous les écarts vers le haut par rapport à cette même note, et
+
+b
+
+quatre notes au plus sont inférieures à 4.
 
 Art. 34
 Bulletin
@@ -539,13 +566,24 @@ apposant leur signature.
 
 Art. 35
 Contenu
-1 Le bulletin contient les notes obtenues dans les disciplines fondamentales, l'option spécifique et l'option
+1 Le bulletin contient les notes obtenues dans [Alinéa 1 selon teneur du 10. 5. 2007]
 
-complémentaire selon la grille horaire, la note de sport et la note du travail de maturité au semestre auquel
-il a été achevé.
+a
+
+les disciplines comptant pour la promotion selon la grille horaire,
+
+b
+
+le travail de maturité en dernière année de formation,
+
+c
+
+les autres disciplines obligatoires selon la grille horaire.
+
 2 La note constitue une évaluation globale des résultats obtenus sur toute la période couverte par le
 
-bulletin.
+bulletin. Le dernier bulletin d’une filière gymnasiale porte sur l’ensemble de la dernière année de formation.
+[Teneur du 10. 5. 2007]
 3 L'assiduité au travail et à apprendre peut faire l'objet de remarques dans le bulletin.
 4 La fréquentation des disciplines facultatives est attestée dans le bulletin.
 
@@ -568,6 +606,7 @@ Art. 38
 Affectation à une autre année scolaire
 Après avoir consulté le personnel enseignant des différentes disciplines et d'entente avec l'élève, la
 direction de l'école peut affecter l'élève à une autre année scolaire.
+
 Art. 39 [Teneur du 19. 6. 2003]
 Possibilité de redoublement
 1 A partir de la 10e année scolaire, les élèves ont le droit de redoubler une fois.
@@ -580,7 +619,6 @@ sur de justes motifs non liés à l'enseignement.
 4. Statut d'auditeur ou d'auditrice
 Art. 40
 Statut d'auditeur ou d'auditrice
-
 1 Dans les cas particuliers et sur demande de la direction de l'école, la commission scolaire peut admettre
 
 un ou une élève pour une période déterminée en lui accordant le statut d'auditeur ou d'auditrice s'il est
@@ -623,6 +661,7 @@ de classe doit être informée le plus rapidement possible.
 2 Un certificat médical peut être exigé.
 
 Art. 46
+
 Justification
 Dans les huit jours suivant son retour à l'école, l'élève fournit au maître ou à la maîtresse de classe une
 justification écrite de l'absence.
@@ -635,7 +674,6 @@ contacte les représentants légaux.
 
 l'article 15 LEMa [RSB 433.11] peuvent être prises.
 3. Absences prévisibles
-
 3.1 Dispenses
 Art. 48
 Motifs de dispense
@@ -684,6 +722,7 @@ année scolaire.
 2 Ces demi-journées peuvent être prises isolément ou en bloc; les demi-journées non utilisées ne peuvent
 
 être reportées sur l'année scolaire suivante.
+
 3 La dispense est exclue pour les demi-journées où est programmée une épreuve écrite, pour celles où
 
 aura lieu une manifestation scolaire spéciale et pour celles où il est prévu que l'élève fournisse une
@@ -694,7 +733,6 @@ L'élève informe le maître ou la maîtresse de classe de son absence au plus t
 IVa. Indemnités [Introduit le 19. 6. 2003]
 Art. 53a [Introduit le 19. 6. 2003]
 Commission cantonale de maturité
-
 1 Conformément à l'ordonnance du 2 juillet 1980 concernant les indemnités journalières et de
 
 déplacement des membres des commissions cantonales [RSB 152.256], le président ou la présidente
@@ -751,6 +789,7 @@ quatre ans avant le 1er août 1997, l'achèvent en vertu des directives du 15 ju
 bulletins et les promotions dans les classes gymnasiales de langue allemande ne faisant pas partie de la
 scolarité obligatoire («Weisungen für die Zeugnis- und Promotionsordnungen an deutschsprachigen
 gymnasialen Klassen ausserhalb der Schulpflicht»). Si un ou une élève doit répéter une année, les
+
 modalités de la poursuite de sa formation gymnasiale sont décidées au cas par cas.
 2 Les élèves de la partie francophone du canton, qui entrent dans une école de maturité avant le 1er août
 
@@ -764,7 +803,6 @@ modalités de répétition et en particulier l'enseignement à fréquenter ainsi
 notes de contrôle continu.
 Art. 55
 Modification d'un texte législatif
-
 Le texte suivant est modifié uniquement dans la version allemande: directives du 31 juillet 1995
 concernant l'évaluation et les décisions relatives à la suite du parcours scolaire au cycle secondaire I dans
 la partie germanophone du canton («Weisungen vom 31. Juli 1995 über die Beurteilung und die
@@ -804,6 +842,7 @@ Berne, 3 juillet 1997
 Le directeur de l'instruction publique:
 Peter Schmid
 Annexes 1 à 3
+
 Annexe 1
 La présente annexe n'existe qu'en allemand parce qu'elle concerne uniquement la partie germanophone
 du canton.
@@ -885,6 +924,7 @@ Für eine Qualifikation zum gymnasialen Unterricht im 9. Schuljahr muss in sechs
 ein «Empfohlen» stehen.
 Annexe 2
 La présente annexe n'existe qu'en allemand parce qu'elle concerne uniquement la partie germanophone
+
 du canton.
 Prüfungsmodalitäten und Prüfungsanforderungen gemäss Artikel 6 Absatz 2
 1. Prüfungsfächer, Prüfungsmodalitäten
@@ -895,7 +935,6 @@ geprüft.
 Aus der Prüfung ergeben sich vier Noten. Wer mindestens 16 Punkte erreicht und nicht mehr als zwei
 ungenügende Noten aufweist, wird zum gymnasialen Unterricht zugelassen.
 Es werden ganze und halbe Noten gesetzt. Die Noten 4–6 sind genügend, 1–31/2 sind ungenügend.
-
 3. Prüfungsdauer
 Die Prüfungen finden wie folgt statt:
 a
@@ -941,6 +980,7 @@ Wer in den schriftlichen Prüfungen mit den vier Prüfungsnoten weniger als 12 P
 abgewiesen.
 Alle übrigen Kandidatinnen und Kandidaten werden in allen vier Fächern zusätzlich mündlich geprüft.
 5. Entscheide nach der schriftlichen und mündlichen Prüfung
+
 Wer in den schriftlichen und mündlichen Prüfungen mit den acht Prüfungsnoten mindestens 32 Punkte
 erreicht, wird aufgenommen.
 6. Prüfungspensen
@@ -951,7 +991,6 @@ Annexe 3b
 Modalités et exigences régissant le passage de la 9e à la 10e année scolaire en vertu de l'article 25,
 alinéa 2 (partie francophone du canton) [Teneur du 21. 4. 2005]
 1. Plan d'études
-
 La matière est celle du plan d'études des classes/sections p du cycle secondaire de langue française
 jusqu'au premier semestre de 9p inclus.
 2. Modalités
@@ -1028,190 +1067,24 @@ et, le cas échéant, des 2 points attribués pour la recommandation éventuelle
 d’origine en vertu de l’article 19, alinéa 2) et qui n’a pas plus de trois notes insuffisantes. [Teneur du 21. 4.
 2005]
 
-Annexe 4 [Teneur du 21. 4. 2005]
-Prise en compte des notes obtenues dans les disciplines comptant pour la promotion selon
-l’article 33, alinéa 1
-Sur proposition des commissions scolaires, les notes obtenues dans les disciplines fondamentales
-Sciences expérimentales et Sciences humaines et dans une option spécifique composée d’un groupe de
-disciplines comptant soit séparément, soit sous la forme d’une moyenne, sont prises en compte comme
-suit:
-1. Discipline fondamentale Sciences expérimentales B/C/P
-2. Discipline fondamentale Sciences sociales G/H
-3. Option spécifique OS
-S
-
-signifie NOTE SÉPARÉE
-
-Ø
-
-signifie MOYENNE
-
-III signifie valable en 10e année
-II+I signifie valable en 11e et en 12e années
-Gymnasium BernKirchenfeld
-– OS AN, IT, ES, LA, RU
-
-S
-
-S
-
-S
-
-– OS PPP
-
-S
-
-S
-
-Ø
-
-– OS PAM, BC
-
-S III Ø II+I
-
-S III Ø II+I
-
-S
-
-– OS ED
-
-S III Ø II+I
-
-S III Ø II+I
-
-S III Ø II+I
-
-S
-
-S
-
-S
-
-Gymnasium Bern-Neufeld
-– OS AN, IT, ES, LA, GR
-
-– OS PPP
-
-S
-
-S
-
-Ø
-
-– OS PAM
-
-Ø B/C
-
-Ø
-
-S
-
-– OS BC
-
-SP
-
-Ø
-
-S
-
-– OS ED
-
-S III Ø II
-
-S III Ø II
-
-Ø
-
-Gymnasium Hofwil
-
-S
-
-S
-
-Ø
-
-Gymnasium KönizLerbermatt
-
-S
-
-S
-
-Ø
-
-deutschsprachiges
-Gymnasium in Biel
-
-S
-
-S
-
-Ø
-
-Gymnase français de
-Bienne
-
-Ø
-
-Ø
-
-Ø
-
-Gymnasium Alpenstrasse
-Biel
-
-Ø
-
-Ø
-
-Ø
-
-Gymnase de la Rue des
-Alpes Bienne
-
-Ø
-
-Ø
-
-Ø
-
-Gymnasium Burgdorf
-
-S
-
-S
-
-Ø
-
-Gymnasium Oberaargau
-
-S
-
-S
-
-Ø
-
-Gymnasium Thun-Schadau S
-
-S
-
-Ø
-
-Gymnasium Thun-Seefeld
-
-S
-
-S
-
-Ø
-
-Gymnasium Interlaken
-
-S
-
-S
-
-Ø
-
+Annexe 4 [Teneur du 10. 5. 2007]
+Modalités et exigences de l’examen d’admission en 11e année scolaire au sens de l’article 30,
+alinéa 3
+1. Modalités
+Tous les candidats et candidates subissent une épreuve écrite en langue première et en mathématiques
+et une épreuve orale dans la deuxième langue nationale et dans l’option spécifique.
+2. Durée
+L’épreuve écrite dure 120 minutes.
+L’épreuve orale dure 20 minutes. Il est possible de prévoir une durée de préparation de 15 minutes.
+3. Notes
+Dans les épreuves écrites comme dans les épreuves orales, les notes sont exprimées en points ou en
+
+demi-points. Les notes 4 à 6 sont réputées suffisantes, les notes 1 à 3½ insuffisantes.
+4. Décision
+Quiconque a obtenu au moins 16 points avec les quatre notes d’examen est reçu.
+5. Epreuves d'examen
+Les épreuves d’examen sont conçues d’après le plan d’études gymnasiales (9e à 12e année scolaire) et
+comprennent la matière étudiée jusqu’à la fin de la 10e année.
 Appendice
 3.7.1997 OD
 ROB 97–56; en vigueur dès le 1. 8. 1997
@@ -1239,7 +1112,14 @@ vigueur dès le 1. 8. 2004
 ROB 05–52; en vigueur dès le 1. 8. 2005
 Disposition transitoire
 L’ancien droit est applicable aux élèves du gymnase de Köniz-Lerbermatt qui seront en 11e ou en 12e
-
 année durant l’année scolaire 2005/2006 et en 12e année durant l’année scolaire 2006/2007.
 15.3.2006 OD
 ROB 06–84; en vigueur dès le 1. 8. 2006
+10.5.2007 OD
+ROB 07–59; en vigueur dès le 1. 8. 2007
+Disposition transitoire
+Les élèves qui, durant l’année scolaire 2007/2008, fréquentent la 11e ou la 12e année scolaire et, durant
+l’année scolaire 2008/2009, la 12e année sont soumis aux dispositions régissant les promotions des
+articles 33, 35 et de l’annexe 4 de la législation actuellement en vigueur.
+4.7.2007 OD
+ROB 07–79; en vigueur dès le 1. 8. 2007
