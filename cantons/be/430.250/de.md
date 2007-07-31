@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/116920/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/116939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -18,10 +18,14 @@ Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
 I. Allgemeines
-Art. 1
-Zweck
-Dieses Gesetz regelt die Anstellungsverhältnisse der Lehrkräfte an den in Artikel 2 genannten
+Art. 1 [Fassung vom 25. 9. 2005]
+Gegenstand, ergänzendes Recht
+1 Dieses Gesetz regelt die Anstellungsverhältnisse der Lehrkräfte an den in Artikel 2 genannten
+
 Institutionen und legt die Grundsätze für die Finanzierung fest.
+2 Wo diesem Gesetz, seinen Ausführungsbestimmungen und der besonderen Gesetzgebung keine
+
+Regelung entnommen werden kann, findet die Personalgesetzgebung des Kantons Anwendung.
 Art. 2
 Geltungsbereich
 1 Das vorliegende Gesetz gilt für alle Lehrkräfte an
@@ -48,27 +52,31 @@ kantonalen Diplommittelschulen,
 
 f
 
-öffentlichen Maturitätsschulen, [Fassung vom 12. 9. 1995]
+kantonalen Maturitätsschulen, [Fassung vom 25. 9. 2005]
 
 g
 
-kantonalen oder vom Kanton subventionierten Schulen der Berufsbildung,
+kantonalen oder vom Kanton subventionierten Berufsfachschulen, [Fassung vom 25. 9. 2005]
 
 h
 
-kantonalen oder vom Kanton subventionierten Technikerschulen und höheren Fachschulen.
-[Fassung vom 6. 11. 1996]
+kantonalen oder vom Kanton subventionierten höheren Fachschulen. [Fassung vom 25. 9. 2005]
 
-2 Wenn die speziellen Verhältnisse dies erfordern, kann die besondere Gesetzgebung weitere Schulen,
+2 Es gilt auch für Lehrkräfte und andere Personen, welche eine Funktion in der Schulleitung, in der
+
+Schuladministration oder in schulbezogenen Projekten wahrnehmen. Dagegen gilt es nicht für das
+ausschliesslich administrativ und technisch tätige Personal der Schulen. [Fassung vom 25. 9. 2005]
+3 Wenn die speziellen Verhältnisse dies erfordern, kann die besondere Gesetzgebung weitere Schulen,
 
 Schultypen, Institutionen des Bildungsbereichs oder Lehrerkategorien ganz oder teilweise diesem Gesetz
-unterstellen.
-3 Der Regierungsrat kann in besonderen Fällen für einzelne Schulen abweichende Bestimmungen
+unterstellen. [Entspricht dem bisherigen Absatz 2]
+4 Der Regierungsrat kann in besonderen Fällen für einzelne Schulen abweichende Bestimmungen
 
-erlassen.
-4 Der Kanton regelt die Anstellungsbedingungen der Lehrkräfte abschliessend. Er berücksichtigt dabei
+erlassen oder diese ganz oder teilweise der Personalgesetzgebung des Kantons unterstellen. [Fassung
+vom 25. 9. 2005]
+5 Der Kanton regelt die Anstellungsbedingungen der Lehrkräfte abschliessend. Er berücksichtigt dabei
 
-auch die Bedürfnisse der Gemeinden.
+auch die Bedürfnisse der Gemeinden. [Entspricht dem bisherigen Absatz 4]
 Art. 3
 Grundsatz
 1 Die Anstellungsbedingungen sind so zu gestalten, dass geeignete Lehrkräfte gewonnen und erhalten
@@ -78,58 +86,96 @@ werden können.
 
 II. Entstehung, Dauer und Beendigung des Anstellungsverhältnisses
 Art. 4
+
 Anstellungsformen
-1 Die Anstellung erfolgt für ein Pensum gemäss Lehrerauftrag (Artikel 17) beziehungsweise für eine
+1 ... [Aufgehoben am 25. 9. 2005]
+2 Die Anstellung erfolgt öffentlich-rechtlich durch Verfügung auf eine unbefristete oder befristete Zeitdauer.
 
-Funktion in der Schulleitung oder -verwaltung innerhalb der Schule.
-2 Die Anstellung erfolgt öffentlichrechtlich unbefristet oder befristet.
-
+[Fassung vom 25. 9. 2005]
 3 Bei der Anstellung ist der Beschäftigungsgrad in Prozenten festzulegen. Er kann als feste Zahl oder als
 
 Bandbreite ausgestaltet werden.
-Art. 5
+Art. 5 [Fassung vom 25. 9. 2005]
 Anstellungsvoraussetzungen
 Lehrkräfte sind grundsätzlich unbefristet anzustellen, wenn sie über ein durch die Gesetzgebung oder von
-den zuständigen kantonalen Behörden anerkanntes Lehrpatent oder einen entsprechenden
-Wahlfähigkeitsausweis verfügen und wenn die übrigen gesetzlichen Bestimmungen dies erlauben. Bei
-fehlenden Ausweisen kann eine Anstellung jeweils für höchstens ein Jahr vorgenommen werden.
-Art. 6
+den zuständigen kantonalen Behörden anerkanntes Diplom oder über die stufengerechte Lehr- und
+Fachkompetenz verfügen und wenn die übrigen gesetzlichen Bestimmungen dies erlauben.
+Art. 6 [Fassung vom 25. 9. 2005]
 Ausschreibung und Neubesetzung
-1 Pensen oder Funktionen, die für länger als ein Jahr besetzt werden sollen, sind in der Regel vor der
+1 Funktionen, die für länger als ein Jahr ausgeübt werden sollen, sind in der Regel auszuschreiben.
+2 Vor der Neubesetzung ist zu prüfen, ob die Funktion aufgehoben oder durch bereits angestellte
 
-Besetzung auszuschreiben.
-2 Vor der Neubesetzung von Pensen oder Funktionen ist zu prüfen, ob diese aufgehoben oder durch
+Lehrkräfte übernommen werden kann.
+Art. 7 [Fassung vom 25. 9. 2005]
+Anstellungsbehörden
+1 Der Regierungsrat bezeichnet die Schulkommission, die Schulleitung oder die zuständige Stelle der
 
-bereits angestellte Lehrkräfte übernommen werden können.
-Art. 7
-Zuständige Behörde
-Die zuständige Schulkommission stellt die Lehrkräfte sowie die Inhaberinnen und Inhaber von Funktionen
-an. Das Organisations- oder Verwaltungsreglement kann für die Anstellung von Lehrkräften auf der
-Volksschulstufe auch eine andere Exekutivbehörde der Gemeinde für zuständig erklären.
-Art. 8
-Übernahme anderer Aufgaben und Pensen
+zuständigen Direktion als Anstellungsbehörde.
+2 Für die Lehrkräfte der Volksschulen und Kindergärten ist die Schulkommission Anstellungsbehörde,
+
+soweit die Gemeinde diese Zuständigkeit nicht durch Erlass der Schulleitung überträgt.
+Art. 8 [Fassung vom 25. 9. 2005]
+Übernahme anderer Aufgaben und Funktionen
 Lehrkräfte können im Rahmen ihres Beschäftigungsgrades zur Übernahme anderer Aufgaben oder
-anderer Pensen verpflichtet werden.
+anderer Funktionen verpflichtet werden.
 Art. 9
 Beendigung
 Das Anstellungsverhältnis wird durch Ablauf der Anstellungsdauer, Auflösung, Rücktritt oder Tod beendet.
 Art. 10
 Auflösung
-1 Befristete Anstellungen enden mit ihrem Zeitablauf, wenn sie nicht vorzeitig aufgelöst oder nicht
+1 Nach Ablauf der Probezeit können Anstellungsverhältnisse nach diesem Gesetz durch die
 
-erneuert werden.
-2 Lehrkräfte können ihr Anstellungsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten auf
+Anstellungsbehörde unter Wahrung einer Frist von drei Monaten aus triftigen Gründen auf das Ende eines
+Schulsemesters aufgelöst werden. [Fassung vom 25. 9. 2005]
+2 Nach Ablauf einer Sperrfrist gemäss Artikel 28 des Personalgesetzes vom 16. September 2004 (PG
 
-das Ende eines Schulsemesters auflösen, wenn es für mehr als ein Semester eingegangen worden ist. Im
-gegenseitigen Einvernehmen kann zum Zeitpunkt der Kündigung davon abgewichen werden.
-3 Die zuständige Behörde gemäss Artikel 7 kann Anstellungsverhältnisse, welche für mehr als ein
+[BSG 153.01]) ist die Auflösung jeweils auf das Ende eines Monats zulässig. [Durch die
+Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.]
+3 Nach Ablauf der Probezeit kann die Lehrkraft ihr Anstellungsverhältnis unter Wahrung einer Frist von
 
-Semester eingegangen worden sind, nur beim Wegfall des Pensums oder der Funktion oder beim
-Vorliegen anderer sachlicher Gründe auflösen. Sie hat die Kündigungsfrist gemäss Absatz 2 einzuhalten.
+dreiMonaten auf das Ende eines Schulsemesters auflösen. [Fassung vom 25. 9. 2005]
 4 Wenn das Wohl der Schule es verlangt, insbesondere wenn eine Gefährdung von Schülerinnen und
 
 Schülern zu befürchten ist, kann die zuständige Direktion des Regierungsrates eine Lehrkraft bis zur
 Auflösung der Anstellung im Amt einstellen. Sie kann für diese Zeit das Gehalt ganz oder teilweise kürzen.
+Art. 10a [Eingefügt am 25. 9. 2005]
+Auflösung infolge von Reorganisation
+1. Allgemein
+1 Fällt ein massgebender Teil der Anstellung infolge einer durch den Kanton oder die zuständige
+
+Gemeinde veranlassten Reorganisation weg und kann die betroffene Lehrkraft nicht in zumutbarem
+
+Rahmen weiterbeschäftigt werden, löst die Anstellungsbehörde das Anstellungsverhältnis auf.
+2 Die zuständige Direktion strebt an, der betroffenen Person eine zumutbare Anstellung zu vermitteln.
+3 Der Regierungsrat regelt die Einzelheiten der Auflösung infolge von Reorganisation durch Verordnung.
+
+Art. 10b [Eingefügt am 25. 9. 2005]
+2. Lehrkräfte der Gemeinden
+Für Lehrkräfte der Volksschule und des Kindergartens erfolgt die Stellenvermittlung in Zusammenarbeit
+mit den Gemeinden. Die Anstellungsbehörden sind verpflichtet, von der Entlassung betroffene Lehrkräfte
+auf Aufforderung der zuständigen Direktion zu einem Vorstellungsgespräch einzuladen.
+Art. 10c [Eingefügt am 25. 9. 2005]
+3. Anspruch auf Rentenleistungen und Abgangsentschädigung
+1 Lehrkräfte, die gemäss Artikel 10a unverschuldet entlassen worden sind, haben Anspruch auf eine
+
+Sonderrente in der Höhe der Invalidenrente der Pensionskasse, bei der sie versichert sind, sofern sie
+zumZeitpunkt der Auflösung des Anstellungsverhältnisses das 56.Altersjahr vollendet haben und länger als
+16 Jahre im Schuldienst des Kantons beschäftigt gewesen sind.
+2 Die Rente gemäss Absatz 1 wird gegebenenfalls durch Kinderrenten ergänzt und nach den
+
+Leistungsgrundsätzen der entsprechenden Pensionskasse ausgerichtet.
+3 Bezüglich Überbrückungsrenten, Verschuldensfeststellung und Finanzierung der Mehrleistungen der
+
+Pensionskassen gelten die Artikel 33 bis 36 PG [BSG 153.01] sinngemäss. [Durch die
+Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.]
+4 Lehrkräfte, welche die Voraussetzungen nach Absatz 1 nicht erfüllen, haben Anspruch auf eine
+
+Abgangsentschädigung gemäss der Personalgesetzgebung.
+Art. 10d [Eingefügt am 25. 9. 2005]
+4. Lastenverteilung
+Der Ersatz von Leistungen der Vorsorgeeinrichtungen, die Aufwendungen für Abfindungen und der
+Aufwand für flankierende Massnahmen unterliegen der Lastenverteilung, soweit die Aufwendungen des
+Kantons durch Lehrkräfte der Volksschule oder des Kindergartens verursacht werden.
 Art. 11
 Rücktritt
 1 Der Rücktritt vom Lehramt erfolgt spätestens auf Ende des Schulsemesters, in welchem die Lehrkraft
@@ -139,56 +185,64 @@ das 65. Altersjahr vollendet.
 
 Gründe Lehrkräfte ausnahmsweise für jeweils ein Semester anstellen, auch wenn sie das 65. Altersjahr
 überschritten haben. Eine Verlängerung über das 70. Altersjahr hinaus ist ausgeschlossen.
-III. Gehalt und Versicherung
+III. Gehaltssystem und Versicherung [Titel Fassung vom 25. 9. 2005]
+Art. 12 [Fassung vom 25. 9. 2005]
+Gehaltsbestandteile
+1 Das Gehalt setzt sich zusammen aus dem Grundgehalt und einem individuell festgelegten
 
-Art. 12 [Fassung vom 20. 1. 1999]
-Gehalt
-1. Grundsatz [Fassung vom 20. 1. 1999]
-1 Lehrkräfte haben Anspruch auf Gehalt und gegebenenfalls auf Zulagen.
-2 Die zuständigen Behörden berücksichtigen bei der Ausgestaltung des Gehaltssystems und bei der
+Gehaltsbestandteil.
+2 Das Grundgehalt bemisst sich nach der für die Funktion massgebenden Gehaltsklasse.
+3 Der individuelle Gehaltsbestandteil beträgt höchstens 57,75 Prozent des Grundgehaltes. [Fassung vom
 
-Festlegung der einzelnen Gehälter und Zulagen die Arbeitsmarktlage, die Finanzlage des Kantons und der
-Gemeinden sowie die Wettbewerbsfähigkeit der öffentlichen Schulen auf dem Arbeitsmarkt.
-Art. 12a [Eingefügt am 20. 1. 1999]
-2. Gehaltskonzept
-1 Das Gehalt setzt sich zusammen aus dem Grundgehalt der Gehaltsklasse und Vorstufen bzw.
+29. 11. 2006]
 
-Erfahrungsstufen. Es kann in angemessenem Umfang zusätzlich von einer Leistungsbeurteilung abhängig
-gemacht werden.
-2 Es bestehen 32 Gehaltsklassen.
-3 Jede Vorstufe reduziert, jede Erfahrungsstufe erhöht das Grundgehalt.
-4 Der Aufstieg innerhalb einer Gehaltsklasse erfolgt durch Anrechnung von Vorstufen bzw.
+Art. 12a [Fassung vom 25. 9. 2005]
+Gehaltsklassen
+1 Die Anzahl der Gehaltsklassen und die Grundgehälter werden im Anhang zu diesem Gesetz festgelegt.
+2 Die Beträge sind Jahresgehälter bei vollem Beschäftigungsgrad und schliessen das 13.Monatsgehalt
 
-Erfahrungsstufen und unter Berücksichtigung eines allfälligen Leistungsanteils am Gehalt.
-Art. 12b [Eingefügt am 20. 1. 1999]
-3. Grundgehalt, End- und Anfangsgehalt
-1 Das Grundgehalt der untersten Gehaltsklasse beträgt 52 169 Franken, das Grundgehalt der obersten
+ein. Sie werden im Ausmass des gewährten generellen Gehaltsaufstiegs jeweils angepasst.
+Art. 12b [Fassung vom 25. 9. 2005]
 
-Gehaltsklasse beträgt 143 237 Franken.
-2 Die Beträge gemäss Absatz 1 sind Jahresgehälter bei vollem Beschäftigungsgrad und schliessen das
+Vor- und Gehaltsstufen
+Der Regierungsrat bestimmt Anzahl und Höhe von Vorund Gehaltsstufen der Gehaltsklassen durch
+Verordnung.
+Art. 12c [Eingefügt am 25. 9. 2005]
+Funktionen
+1 Der Regierungsrat ordnet durch Verordnung jede Funktion einer Gehaltsklasse zu.
+2 Die Zuordnung richtet sich nach der erforderlichen Ausbildung, nach den Aufgaben sowie nach den
 
-13. Monatsgehalt ein. Mit diesen Ansätzen sind bis Ende Januar 1998 98,94 Punkte des Landesindexes
-der Konsumentenpreise (Basisindex Mai 1993 = 100 Punkte) ausgeglichen. Ausgangspunkt für die
-künftige Teuerungszulage sind unter Vorbehalt von Artikel 24a des Gesetzes vom 5. November 1992 über
-das öffentliche Dienstrecht [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01] 104,0
-Indexpunkte (Stand Januar 1998).
-3 Das Endgehalt beträgt höchstens 156 Prozent, das Anfangsgehalt beträgt mindestens 62,5 Prozent des
+geistigen und körperlichen Anforderungen und Belastungen einer Funktion.
+3 Der Regierungsrat kann für Verhältnisse, welche nicht durch die Einreihung in eine Gehaltsklasse
 
-Grundgehalts einer Gehaltsklasse.
-Art. 13 [Fassung vom 20. 1. 1999]
-4. Zuordnung zu Gehaltsklassen [Fassung vom 20. 1. 1999]
-1 Die einzelnen Kategorien von Lehrkräften und die Leitungs- und Verwaltungsfunktionen pro Schultyp
+geregelt werden können, besondere Entschädigungen festlegen.
+Art. 13 [Fassung vom 25. 9. 2005]
+Anfangsgehalt
+1 Das Anfangsgehalt entspricht dem Grundgehalt der für die betreffende Funktion vorgesehenen
 
-bzw. pro Unterrichtsbereich oder Fach sowie die Funktionen in der Lehrerinnen- und Lehrerfortbildung
-werden je einer Gehaltsklasse zugeordnet.
-2 Die Zuordnung richtet sich nach der Ausbildung, nach den Aufgaben sowie nach den geistigen und
+Gehaltsklasse.
+2 Soweit die Erfahrung innerhalb und ausserhalb des Berufs und die nachgewiesenen Weiterbildungen für
 
-körperlichen Anforderungen und Belastungen.
-Art. 14 [Fassung vom 20. 1. 1999]
-5. Teuerungsausgleich [Fassung vom 20. 1. 1999]
-Die Anpassung der Gehälter an die Teuerung erfolgt gemäss Artikel 24a des Gesetzes vom 5. November
-1992 über das öffentliche Dienstrecht [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01] und
-den dazugehörigen Ausführungsbestimmungen.
+die Ausübung der Funktion genutzt werden können, sind sie zur Bestimmung des individuellen
+Gehaltsbestandteils angemessen zu berücksichtigen.
+3 Bei nicht erfüllten Ausbildungsanforderungen kann das Anfangsgehalt tiefer als das Grundgehalt
+
+festgelegt werden.
+4 Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann dabei insbesondere zur
+
+Sicherstellung des Unterrichtes, bei Mangel an Lehrkräften und zur Rekrutierung von Spezialisten
+zusätzliche Kriterien zur Bestimmung des Anfangsgehaltes festlegen.
+Art. 14 [Fassung vom 25. 9. 2005]
+Individueller Gehaltsaufstieg
+1 Der Gehaltsaufstieg richtet sich nach der Erfahrung im Beruf und nach einer eventuellen Leistungs- und
+
+Verhaltensbeurteilung.
+2 Der Regierungsrat legt jährlich den Anteil der Gehaltssumme fest, der für den Gehaltsaufstieg zur
+
+Verfügung steht und bestimmt nach Anhörung der Personalverbände die Anzahl Gehaltsstufen, die einem
+vollen Praxisjahr entsprechen.
+3 Auf den Gehaltsaufstieg besteht kein Anspruch.
+
 Art. 15
 Berufliche Vorsorge
 1 Die Lehrkräfte haben Anspruch auf angemessene Versicherung gegen die Risiken Alter, Tod, Invalidität.
@@ -200,80 +254,77 @@ Berufliche Vorsorge
 
 beträgt 422 Millionen Franken. Der in die jährliche Lastenverteilung aufzunehmende Betrag entspricht dem
 Zins auf diesem Anteil. Der Zinssatz entspricht dem gewichteten durchschnittlichen Zinssatz, inklusive
-
 Kapitalbeschaffungskosten, der Bestände per 31. Dezember des Vorjahres für die am Geld- und
 Kapitalmarkt aufgenommenen kurz-, mittel- und langfristigen Fremdmittel des Kantons. [Eingefügt am 13. 6.
 2000]
 
 Art. 16
-Unfallversicherung
-1 Die Lehrkräfte sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) [SR
-
-832.20] gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten zu versichern.
-2 Der Regierungsrat kann UVG-Zusatzversicherungen abschliessen und bestimmen, in welchem Umfang
-
-sich der Kanton an den Prämien beteiligt.
+... [Aufgehoben am 25. 9. 2005]
 IV. Rechte und Pflichten
-Art. 17
-Lehrerauftrag
-1 Die Lehrkräfte erfüllen einen Gesamtauftrag gemäss den Bildungszielen und den weiteren
+Art. 17 [Fassung vom 25. 9. 2005]
+Berufsauftrag
 
-Anforderungen der jeweiligen Bildungsinstitutionen.
-2 Dieser umfasst insbesondere
+1 Die Lehrkräfte erfüllen im Rahmen ihrer Jahresarbeitszeit einen Berufsauftrag, der durch die
 
-1. unterrichten und erziehen;
-2. zusammenarbeiten mit Kolleginnen und Kollegen, Eltern, Behörden sowie mit weiteren Personen
-im Umfeld der Schule;
-3. planen, organisieren und verwalten;
-4. die eigene Tätigkeit überdenken und neu gestalten; beitragen zu Erneuerungsarbeiten im
-Gesamtrahmen der Schule;
-5. sich fortbilden in allen Tätigkeitsbereichen.
-Art. 17a [Eingefügt am 9. 5. 1995]
-Fortbildung
-Lehrkräften aller Stufen können durch die Erziehungsdirektion nach einer bestimmten Anzahl von
-Dienstjahren zum Zwecke berufsbezogener Fortbildung bezahlte Urlaube gewährt werden.
-Art. 18
-Nebenbeschäftigung
-1 Die Lehrkräfte dürfen keine Nebenbeschäftigungen ausüben, welche eine geregelte und sorgfältige
+Bildungsziele, die Gesetzgebung der jeweiligen Bildungsinstitutionen sowie durch das Leitbild der Schule
+umschrieben wird.
+2 Dieser umfasst
 
-Erfüllung des Lehrerauftrages beeinträchtigen.
-2 Der Regierungsrat kann nähere Bestimmungen erlassen.
+a
 
-Art. 19
-Ausübung öffentlicher Ämter
-Die Ausübung öffentlicher Ämter ist zulässig, wenn diese die Erfüllung der Aufgaben nicht wesentlich
-beeinträchtigt und mit der Stellung als Lehrkraft vereinbar ist.
-Art. 20
-Wohnsitz
-Soweit die Erfüllung ihrer Aufgaben nicht beeinträchtigt wird, sind die Lehrkräfte in der Wahl ihres
-Wohnsitzes frei.
-Art. 21
-Amtsgeheimnis
-Die Lehrkräfte sind verpflichtet, über Angelegenheiten, die ihnen in ihrer Funktion zur Kenntnis gelangen
-und die ihrer Natur nach oder gemäss besonderer Vorschriften geheimzuhalten sind, zu schweigen. Diese
-Verpflichtung bleibt auch nach Beendigung des Anstellungsverhältnisses bestehen.
-Art. 22
+Unterrichten, Erziehen, Beraten und Begleiten,
 
+b
+
+Mitarbeit bei der Unterrichts-, Schul- und Qualitätsentwicklung,
+
+c
+
+Zusammenarbeiten,
+
+d
+
+Weiterbildung.
+
+Art. 17a [Fassung vom 25. 9. 2005]
+Weiterbildung
+1 Der Regierungsrat regelt die Einzelheiten zur Weiterbildung durch Verordnung. Er erlässt namentlich
+
+Bestimmungen über die Beteiligung des Kantons an den Weiterbildungskosten.
+2 Die zuständige Stelle der zuständigen Direktion kann Lehrkräften aller Stufen nach einer bestimmten
+
+Anzahl von Dienstjahren bezahlten Urlaub für berufsbezogene Weiterbildung gewähren.
+Art. 18–21
+... [Aufgehoben am 25. 9. 2005]
+Art. 22 [Fassung vom 25. 9. 2005]
 Haftung
-1 Ist der Kanton Träger der Schule, richtet sich die Verantwortlichkeit nach Artikel 47 des
+1 Ist der Kanton Träger der Schule, richtet sich die Verantwortlichkeit nach Artikel 100 PG [BSG 153.01].
 
-Personalgesetzes [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01] .
-2 Für die übrigen Träger richtet sich die Verantwortlichkeit nach Artikel 48 des Personalgesetzes.
-3 In allen Fällen finden die Artikel 49 bis 51 des Personalgesetzes [Aufgehoben durch Personalgesetz vom
+[Durch die Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes
+berichtigt.]
+2 Für die übrigen Träger richtet sich die Verantwortlichkeit nach Artikel 101 PG. [Durch die
 
-16. 9. 2004; BSG 153.01] Anwendung.
+Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.]
+3 In allen Fällen finden die Artikel 102 bis 105 PG Anwendung. [Durch die Redaktionskommission am 25.
 
-Art. 22a [Eingefügt am 9. 5. 1995]
+November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.]
+
+Art. 22a [Fassung vom 25. 9. 2005]
 Entzug der Unterrichtsberechtigung
-Die Erziehungsdirektion kann einer Lehrerin oder einem Lehrer die Unrerrichtsberechtigung entziehen,
-wenn die Voraussetzungen für die Erteilung nicht mehr erfüllt sind.
+1 Die Erziehungsdirektion kann einer Lehrerin oder einem Lehrer die Unterrichtsberechtigung entziehen,
+
+wenn die Voraussetzungen für deren Erteilung nicht mehr erfüllt sind.
+2 Sie meldet den Entzug der Unterrichtsberechtigung der Schweizerischen Konferenz der kantonalen
+
+Erziehungsdirektoren (EDK) zur Aufnahme in die interkantonale Liste von Lehrpersonen ohne
+Unterrichtsberechtigung.
 V. Aufsicht
 Art. 23
 1 Die Lehrkräfte erfüllen ihren Auftrag im Rahmen der gesetzlichen Bestimmungen selbständig.
-2 Die Lehrkräfte unterstehen der Aufsicht der zuständigen Kommission und für die pädagogischen
+2 Die Lehrkräfte unterstehen der Aufsicht der Anstellungsbehörde gemäss Artikel 7 und für die
 
-Belange dem zuständigen Schulinspektorat oder der durch die besondere Gesetzgebung bezeichneten
-Instanz.
+pädagogischen Belange dem zuständigen Schulinspektorat oder der durch die besondere Gesetzgebung
+bezeichneten Behörde. [Fassung vom 25. 9. 2005]
 3 Lehrkräften, die ihre Pflichten vorsätzlich oder fahrlässig verletzen oder durch ihr Verhalten Würde und
 
 Ansehen der Schule gefährden, kann von den Instanzen gemäss Absatz 2 ein schriftlicher Verweis erteilt
@@ -311,157 +362,65 @@ Berufsbildung und die Berufsberatung werden die Gehälter, Zulagen und Arbeitgeb
 Sozialversicherungen der Lehrkräfte nach Abzug der Bundesbeiträge, der Eigenleistungen und weiterer
 Erträge durch den Kanton finanziert.
 VII. Verfahren
-
 Art. 25
-1 Gegen die Auflösung des Anstellungsverhältnisses durch die zuständige Behörde gemäss Artikel 7 und
+1 Gegen Verfügungen über Anstellungsverhältnisse nach diesem Gesetz kann bei der zuständigen
 
-gegen Verfügungen in nichtvermögensrechtlichen Angelegenheiten kann bei der zuständigen Direktion
-des Regierungsrates Verwaltungsbeschwerde geführt werden.
-2 Für Beschwerden gegen die Entstehung und Beendigung von Anstellungsverhältnissen an
+Direktion Verwaltungsbeschwerde geführt werden. [Fassung vom 25. 9. 2005]
+2 Im Übrigen gilt Artikel 108 PG. [Durch die Redaktionskommission am 25. November 2005 in Anwendung von
 
-Gemeindeschulen der Volksschulstufe gelten die Artikel 57 ff. des Gemeindegesetzes [Aufgehoben durch
-Gemeindegesetz vom 16. 3. 1998; BSG 170.11].
-3 Im übrigen gilt das Gesetz über die Verwaltungsrechtspflege [BSG 155.21].
+Artikel 25 des Publikationsgesetzes berichtigt.]
+3 ... [Aufgehoben am 25. 9. 2005]
 
 VIII. Vollzug
 Art. 26
 Vermögensrechtliche Ansprüche
 Über vermögensrechtliche Ansprüche aus diesem Gesetz und seinen Ausführungserlassen verfügt das
 zuständige Amt nach Anhören der zuständigen Stelle der Finanzdirektion [Fassung vom 29. 10. 1997] .
-Art. 26a [Eingefügt am 20. 1. 1999]
-Dekret des Grossen Rates
-1 Der Grosse Rat legt das Nähere zur Gehaltsordnung und zur beruflichen Vorsorge durch Dekret fest. Er
-
-regelt namentlich
-a
-
-das Nähere zum Geltungsbereich der Gehaltsordnung und der beruflichen Vorsorge,
-
-b
-
-die Grundzüge der Stellenbewirtschaftung,
-
-c
-
-das Grundgehalt der einzelnen Gehaltsklassen,
-
-d
-
-die Zahl und die gehaltsmässige Auswirkung der einzelnen Vorstufen und Erfahrungsstufen,
-
-e
-
-die Voraussetzungen, unter denen Vorstufen festgelegt und Erfahrungsstufen angerechnet
-werden,
-
-f
-
-die besonderen Entschädigungen,
-
-g
-
-die Zulagen,
-
-h
-
-die Treueprämie und andere Prämien,
-
-i
-
-den maximalen Beschäftigungsgrad der Lehrkräfte,
-
-k
-
-die Altersentlastung,
-
-l
-
-bei welcher Pensionskasse die Lehrkräfte zu versichern sind und die vorzeitige Versetzung in
-den Ruhestand.
-
-2 Er kann seine Regelungsbefugnisse gemäss Absatz 1 Buchstaben d bis k ganz oder teilweise an den
-
-Regierungsrat übertragen. Der Regierungsrat kann die Regelungsbefugnis gemäss Absatz 1 Buchstabe i
-an die zuständige Direktion weiter übertragen.
-3 Er kann den Regierungsrat ermächtigen, bei schwieriger Finanzlage des Kantons durch Verordnung den
-
-Gehaltsaufstieg zu reduzieren oder auf einen Gehaltsaufstieg vorübergehend ganz zu verzichten.
-Art. 27 [Fassung vom 20. 1. 1999]
+Art. 26a
+... [Aufgehoben am 25. 9. 2005]
+Art. 27 [Fassung vom 25. 9. 2005]
 Verordnungen des Regierungsrates
-1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen, soweit nicht
+1 Der Regierungsrat erlässt die zumVollzug dieses Gesetzes erforderlichen Bestimmungen.
+2 Er regelt durch Verordnung insbesondere:
 
-der Grosse Rat zuständig ist.
-2 Er regelt durch Verordnung insbesondere
+1. die Aufgaben von Personen mit Funktionen gemäss Artikel 2 Absatz 2,
+2. die Anstellungsvoraussetzungen,
+3. die Stellenausschreibung,
+4. die Bezeichnung der Anstellungsbehörden,
 
-a
-
-die Zuordnung der Lehrerkategorien und Funktionen zu den Gehaltsklassen,
-
-b
-
-die Kürzung des Gehalts wegen gleichzeitigen Bezugs von Erwerbs- oder Ersatzeinkommen oder
+5. das Nähere zur Auflösung infolge von Reorganisation,
+6. das Nähere zumGeltungsbereich des Gehaltssystems und der beruflichen Vorsorge,
+7. die Zuordnung der Funktionen zu den Gehaltsklassen,
+8. die Anzahl und den Wert der Vor- und Gehaltsstufen,
+9. das Anfangsgehalt, den individuellen Gehaltsaufstieg sowie die Voraussetzungen, unter denen
+Vorstufen festgelegt sowie Erfahrungs- und allenfalls Leistungsstufen angerechnet werden,
+10. die Kürzung des Gehalts wegen gleichzeitigen Bezugs von Erwerbs- oder Ersatzeinkommen oder
 von Leistungen aus Versicherungen,
-
-c
-
-die Festlegung der Beschäftigungsgrade auf Grund des erteilten Unterrichts und der übrigen
-Aufgaben,
-
-d
-
-die Stellenausschreibung,
-
-e
-
-die Anstellungsvoraussetzungen,
-
-f
-
-die Urlaube und anderen Abwesenheiten,
-
-g
-
-die Gehaltsausrichtung bei Krankheit, Urlaub und Geburt,
-
-h
-
-die Entschädigung der Fahrkosten und anderer Spesen,
-
-i
-
-die Stellvertretungen,
-
-k
-
-die besonderen Unterrichtsverhältnisse,
-
-l
-
-den Lehrerauftrag und die Aufgaben von Personen mit Funktionen gemäss Artikel 4 Absatz 1,
-
-m die Auszahlung der Gehälter und Zulagen, [Fassung vom 7. 6. 2000]
-n
-
-die Finanzaufsicht und das Rechnungswesen, [Fassung vom 7. 6. 2000]
-
-o
-
-welche Behörden für den Vollzug dieses Gesetzes zuständig sind. [Enspricht dem bisherigen
-Buchstaben m]
-
-3 Er kann seine Regelungsbefugnisse gemäss Absatz 2 Buchstaben c bis e,h bis k und m ganz oder
-
-teilweise an die zuständige Direktion übertragen. [Fassung vom 7. 6. 2000]
+11. die Festlegung der Jahresarbeitzeit sowie der Beschäftigungsgrade auf Grund des erteilten
+Unterrichts und der übrigen Aufgaben,
+12. die besonderen Entschädigungen,
+13. die Zulagen, die Treueprämie und andere Prämien,
+14. die Auszahlung von Leistungen aus vermögensrechtlichen Ansprüchen,
+15. die Finanzaufsicht und das Rechnungswesen,
+16. den maximalen Beschäftigungsgrad der Lehrkräfte,
+17. die Altersentlastung,
+18. bei welcher Pensionskasse die Lehrkräfte zu versichern sind und die vorzeitige Versetzung in
+den Ruhestand,
+19. die Urlaube und anderen Abwesenheiten,
+20. die Gehaltszahlung bei Krankheit, Urlaub und Geburt,
+21. die Entschädigung für Fahrkosten und andere Spesen,
+22. den Berufsauftrag,
+23. die Stellvertretungen,
+24. die besonderen Unterrichtsverhältnisse,
+25. die Zuständigkeit der Behörden für den Vollzug dieses Gesetzes.
+3 Er kann seine Regelungsbefugnisse ganz oder teilweise an die zuständige Direktion übertragen.
 4 Er kann durch Verordnung die Kriterien und das Verfahren für eine systematische Leistungsbeurteilung
 
 der Lehrkräfte regeln, den Umfang des Leistungsanteils am Gehalt festlegen und die Funktionen
-bestimmen, deren Gehalt keinen Leistungsanteil enthält.
+bestimmen, deren Gehalt keinen Leistungsanteil enthält. [Fassung vom 20. 1. 1999]
 IX. Übergangs- und Schlussbestimmungen
 Art. 28
-Ergänzendes Recht
-Soweit dieses Gesetz, seine Ausführungsbestimmungen oder eine besondere Gesetzgebung einen
-Tatbestand nicht oder nicht abschliessend regelt, sind sinngemäss die Bestimmungen der
-Gemeindegesetzgebung und der Personalgesetzgebung anwendbar.
+... [Aufgehoben am 25. 9. 2005]
 Art. 29
 Bestehende Anstellungsverhältnisse
 1 Bestehende Anstellungsverhältnisse werden ab Inkrafttreten dieses Gesetzes nach neuem Recht
@@ -471,25 +430,16 @@ weitergeführt.
 
 Anstellungsverhältnis kann unter dem Vorbehalt des altersbedingten Rücktrittes nicht vor Ende der
 laufenden Amtsperiode aufgelöst werden.
-Art. 30 [Fassung vom 7. 6. 2000]
-Besitzstand
-1 Allen beim Inkrafttreten dieses Gesetzes provisorisch oder definitiv gewählten Lehrkräften wird für das
-
-Grundgehalt und die Funktionszulagen der nominelle Besitzstand gewährt. Das Nähere regelt ein Dekret
-des Grossen Rates.
-2 Allen bei der Schaffung der berufsvorbereitenden Schuljahre unbefristet angestellten Lehrkräften an
-
-Berufsvorbereitungsschulen, Weiterbildungs, Berufswahl- und Fortbildungsklassen wird für das
-Grundgehalt und die Funktionszulagen der nominelle Besitzstand gewährt. Das Nähere regelt der
-Regierungsrat durch Verordnung.
+Art. 30
+... [Aufgehoben am 25. 9. 2005]
 Art. 31
 Gemeindereglemente
 Gemeindereglemente sind innerhalb von fünf Jahren nach Inkrafttreten der Bestimmungen dieses
+
 Gesetzes anzupassen.
 Art. 32
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-
 1. Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen [ [Aufgehoben durch
 G vom 8. 9. 2004 über die deutschsprachige Pädagogische Hochschule; BSG 436.91]]:
 2. Kindergartengesetz [BSG 432.11] vom 23. November 1983:
@@ -556,7 +506,6 @@ zu einem späteren Zeitpunkt: mit separatem Regierungsratsbeschluss die übrigen
 Artikel.
 
 RRB 3961 vom 21. Dezember 1994
-
 a
 
 Artikel 12 und 30 werden auf den 1. August 1995 in Kraft gesetzt. Diese Artikel gelten für das
@@ -569,7 +518,114 @@ Alle übrigen Artikel werden auf den 1. August 1996 in Kraft gesetzt.
 
 Das Gesetz vom 1. Juli 1973 über die Lehrerbesoldungen wird auf den 1. August 1996 ausser Kraft
 gesetzt.
-Anhang
+Anhang 1
+Grundgehalt für die einzelnen Gehaltsklassen per 1. August 2006
+(Art. 12a Abs. 1) [Fassung vom 29. 11. 2006]
+Gehaltsklasse
+
+Grundgehalt in CHF
+
+1
+
+53 854
+
+2
+
+56 886
+
+3
+
+59 918
+
+4
+
+62 951
+
+5
+
+65 984
+
+6
+
+69 016
+
+7
+
+72 049
+
+8
+
+75 082
+
+9
+
+78 113
+
+10
+
+81 146
+
+11
+
+84 179
+
+12
+
+87 211
+
+13
+
+90 244
+
+14
+
+93 276
+
+15
+
+96 309
+
+16
+
+99 341
+
+17
+
+102 374
+
+18
+
+105 407
+
+19
+
+108 439
+
+20
+
+111 472
+
+21
+
+114 505
+
+22
+
+117 536
+
+23
+
+120 569
+
+24
+
+123 602
+
+25
+
+126 634
+
+Anhang 2
 20.1.1993 G
 BAG 94–47, in Kraft am 1. 8. 1993
 Änderungen
@@ -608,7 +664,6 @@ Rat durch Dekret.
 7.6.2000 G
 BAG 00–138, in Kraft am 1. 1. 2001
 Übergangsbestimmungen
-
 1. Die Mehrbelastung der Gemeinden ab 1. Januar 1998 auf Grund der Erhöhung des
 Lastenverteilungsschlüssels gemäss Artikel 24 von 66,67 Prozent auf 67,88 Prozent abzüglich
 die wegfallenden Gemeindebeiträge für Gymnasien und Ingenieurschulen darf für die einzelne
@@ -620,6 +675,33 @@ Lastenausgleichsgesetzgebung, längstens bis am 31. Dezember 2004.
 2. Bis zur Aufhebung von Artikel 21 des Volksschulgesetzes vom 19. März 1992 gelten die
 Bestimmungen von Artikel 24 auch für die Weiterbildungsklassen.
 27. 11.2000 G
+
 über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
 14. 12.2004 G
 über die Bernische Lehrerversicherungskasse, BAG 05–29 (Art. 56), in Kraft am 1. 6. 2005
+25.9.2005 G
+BAG 07–53, in Kraft am 1. 8. 2007
+Übergangsbestimmungen
+1. Das Anstellungsverhältnis von Personen, welche Funktionen in der Lehrerfortbildung
+wahrnehmen und bisher nach der Lehreranstellungsgesetzgebung angestellt waren, richtet sich
+bis zum Inkrafttreten des Gesetzes vom 8. September 2004 über die deutschsprachige
+Pädagogische Hochschule (PHG) nach der Lehreranstellungsgesetzgebung.
+2. Das Anstellungsverhältnis von Personen, welche Funktionen in der Schulberatung wahrnehmen
+und bisher nach der Lehreranstellungsgesetzgebung angestellt waren, richtet sich ab dem
+Inkrafttreten dieser Änderung nach den Bestimmungen der Personalgesetzgebung.
+3. Lehrkräften, welche auf Grund von Artikel 21 des Dekrets vom 8. September 1994 über die
+Anstellung der Lehrkräfte (LAD) die ihnen zustehende Einstufung noch nicht erreicht haben, wird
+die verbleibende Gehaltsanpassung auf das Inkrafttreten dieser Bestimmung hin voll gewährt.
+4.1 Lehrkräfte, die vor dem Inkrafttreten dieser Gesetzesänderung Ansprüche nach dem bisherigen
+Artikel 30 LAG oder nach Artikel 75 Absatz 1 Buchstabe e des Volksschulgesetzes vom 19. März
+1992 erworben haben, erhalten diese bis zum 31. Juli 2015 ausgerichtet.
+4.2 Die maximale jährliche Bruttogehaltsreduktion durch die Aufhebung eines oder mehrerer
+Besitzstände beträgt 8000 Franken.
+4.3 Ist die gesamte Bruttogehaltsreduktion höher als der Maximalbetrag nach Ziffer 4.2, wird sie auf
+ein oder zwei weitere Jahre verteilt.
+4.4 Beträgt die gesamte Bruttogehaltsreduktion mehr als 5000 Franken pro Jahr und ist die
+betroffene Lehrkraft am 1. August 2015 älter als 60 Jahre, so wird das per 31. Juli 2015
+versicherte Gehalt für die berufliche Vorsorge beibehalten. Der Kanton übernimmt die
+zusätzlichen Arbeitnehmer- und Arbeitgeberbeiträge.
+29.11.2006 G
+BAG 07–54, in Kraft am 1. 8. 2007
