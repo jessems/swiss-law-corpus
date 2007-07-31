@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1115"
 title: "VERORDNUNG zum Schulgesetz"
 lang: "de"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/88788/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/88792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17957"
 format: "pdf"
 ---
@@ -12,10 +12,11 @@ format: "pdf"
 10.1115
 VERORDNUNG
 zum Schulgesetz (Schulverordnung)
-(vom 22. April 1998 1 ; Stand am 1. Januar 2007)
+(vom 22. April 19981; Stand am 1. August 2007)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 72 des Schulgesetzes 2 und Artikel 90 Absatz 2 der Kantonsverfassung 3 ,
+gestützt auf Artikel 72 des Schulgesetzes vom 2. März 19972 und Artikel 90
+Absatz 2 der Kantonsverfassung3,
 beschliesst:
 1. Kapitel:
 
@@ -25,7 +26,7 @@ Artikel 1
 
 Gegenstand und Zweck (Art. 1 SchG)
 
-Diese Verordnung vollzieht und ergänzt das Schulgesetz 4 .
+Diese Verordnung vollzieht und ergänzt das Schulgesetz.
 2. Kapitel:
 
 TRÄGERSCHAFT DER SCHULEN
@@ -51,23 +52,20 @@ Bildung von Kreisschulen (Art. 4 SchG)
 
 bot einzurichten und zu erhalten, kann sie sich für das ganze Schulangebot
 oder für Teile davon mit einer oder mehreren Gemeinden zu einer Kreisschule zusammenschliessen.
+2 Kreisschulen sind als öffentlich-rechtliche Körperschaften zu begründen.
+Ihre Statuten müssen mindestens Bestimmungen enthalten über: Name und
 ___________
 1
+2
+3
 
 AB vom 1. Mai 1998
 RB 10.1111
-3
 RB 1.1101
-4
-RB 10.1111
-2
 
 1
 
 10.1115
-2 Kreisschulen sind als öffentlich-rechtliche Körperschaften zu begründen.
-
-Ihre Statuten müssen mindestens Bestimmungen enthalten über: Name und
 Sitz, Zweck, Schulangebot, Mitgliedschaft, Organisation, Mittel. Der Erziehungsrat erlässt ein Musterstatut.
 3 Freiwillige Kreisschullösungen bedürfen der Genehmigung des Regierungsrates. Erzwungene kann nur der Regierungsrat verfügen, nachdem er
 die betroffene Gemeinde angehört hat; sein Entscheid ist endgültig.
@@ -84,11 +82,11 @@ Privatschulen (Art. 6 SchG)
 Erziehungsrat erteilt die Bewilligung, eine Privatschule zu führen,
 wenn diese Schule:
 a) eine Ausbildung und Erziehung gewährleistet, die jener an den öffentlichen Schulen gleichwertig sind;
-b) sich den Bildungszielen des Schulgesetzes 5 verpflichtet.
+b) sich den Bildungszielen des Schulgesetzes verpflichtet.
 2 Der Erziehungsrat kann mit der Bewilligung entsprechende Bedingungen
 und Auflagen verbinden.
 3 Der Erziehungsrat regelt die Abgabe von Diplomen durch die Privatschulen.
-4 Im Übrigen sind das Schulgesetz 6 und diese Verordnung für Privatschulen
+4 Im Übrigen sind das Schulgesetz und diese Verordnung für Privatschulen
 sinngemäss anzuwenden.
 3. Kapitel:
 
@@ -106,17 +104,6 @@ verpflichtet.
 3 Der Schulrat organisiert die jährliche Aufnahme der eintrittsberechtigten
 Kinder.
 4 Die Vorschriften über die Schulpflicht an der Volksschule gelten sinngemäss.
-
-___________
-5
-6
-
-RB 10.1111
-RB 10.1111
-
-2
-
-10.1115
 Artikel 6
 
 Primarstufe (Art. 9 SchG)
@@ -124,9 +111,14 @@ Primarstufe (Art. 9 SchG)
 1 Die Primarstufe umfasst sechs Schuljahre.
 2 Sie wird unterteilt in:
 
-a) Unterstufe 1. und 2. Klasse
-b) Mittelstufe I 3. und 4. Klasse
-c) Mittelstufe II 5. und 6. Klasse
+a) Unterstufe
+2
+
+1. und 2. Klasse;
+
+10.1115
+b) Mittelstufe I 3. und 4. Klasse;
+c) Mittelstufe II 5. und 6. Klasse.
 3 Die Klassen der Primarstufe können in ein- bzw. mehrklassigen Abteilungen geführt werden.
 Artikel 7
 
@@ -143,7 +135,7 @@ c) integrierte Oberstufe (ohne Selektion): mit Kernklassen und Niveaukursen.
 2 Jedes Modell muss, soweit nötig, die heilpädagogische Betreuung
 gewährleisten und andere besondere Förderungsmassnahmen vorsehen.
 3 Die Oberstufenabteilungen werden in der Regel einklassig geführt.
-4 Die ersten zwei Klassen des Gymnasiums werden in der Mittelschulverordnung 7 geregelt.
+4 Die ersten zwei Klassen des Gymnasiums werden in der Mittelschulverordnung4 geregelt.
 Artikel 8
 
 Förderungsmassnahmen und Sonderschulung
@@ -152,21 +144,11 @@ a) Grundsatz (Art. 2 Abs. 3, Art. 7 Bst. d SchG)
 1 Um
 
 alle Schülerinnen und Schüler der Volksschule entsprechend ihren
-Begabungen und körperlichen Eigenheiten zu fördern, treffen die
-Gemeinden mit Unterstützung des Kantons geeignete Massnahmen.
+Begabungen und körperlichen Eigenheiten zu fördern, treffen die Gemeinden mit Unterstützung des Kantons geeignete Massnahmen.
 2 Als geeignete Massnahmen gelten namentlich heilpädagogische und therapeutische Dienste und Schulungsformen, Prävention, Förderungsunterricht, Zusatzunterricht, Kleinklassen, Werkklassen, integrative Förderungsklassen und Einführungsklassen.
 3 Die Massnahmen sind zu koordinieren.
 4 Der Erziehungsrat erlässt Richtlinien zu den Förderungsmassnahmen und
 zur Sonderschulung.
-
-___________
-7
-
-RB 10.2401
-
-3
-
-10.1115
 Artikel 9
 
 b) Heilpädagogische Schulungsformen
@@ -177,7 +159,18 @@ b) Heilpädagogische Schulungsformen
 erhalten heilpädagogischen Zusatzunterricht oder werden in gemischten
 Regelklassen (Kinder mit Lernschwierigkeiten) oder in Kleinklassen und in
 Werkklassen unterrichtet.
-2 Der Schulrat weist die Schülerinnen und Schüler auf Antrag der Lehrperson und gestützt auf ein Gutachten des Schulpsychologischen Dienstes einer der Schulungsformen nach Absatz 1 zu. Vorher hört er die Eltern an.
+___________
+
+4
+
+RB 10.2401
+
+3
+
+10.1115
+2 Der Schulrat weist die Schülerinnen und Schüler auf Antrag der Lehrper-
+
+son und gestützt auf ein Gutachten des Schulpsychologischen Dienstes einer der Schulungsformen nach Absatz 1 zu. Vorher hört er die Eltern an.
 3 Will eine Gemeinde oder eine Kreisschule Schulungsformen im Sinne dieser Bestimmung einführen oder auflösen, hat sie vorher die Bewilligung des
 Erziehungsrates einzuholen.
 Artikel 10
@@ -213,14 +206,15 @@ e) Begabtenförderung (Art. 2 Abs. 3, Art. 7 Bst. d SchG)
 und Schüler mit ausserordentlichen Begabungen sind namentlich zu fördern durch
 a) unterrichtliche Massnahmen in der Klasse;
 b) die Durchführung von integrierten Förderungsprogrammen und individuellen Projekten im Unterricht;
+c) schulorganisatorische Massnahmen wie vorzeitige Aufnahme in den Kindergarten, frühzeitige Einschulung, Überspringen einer Schulklasse, vorzeitiger Eintritt in die Mittelschule, Dispensation in gewissen Fächern,
+zeitliche Freistellung für eine Teilnahme an inner- und ausserschulischen
+Zusatzangeboten.
 
 4
 
 10.1115
-c) schulorganisatorische Massnahmen wie vorzeitige Aufnahme in den Kindergarten, frühzeitige Einschulung, Überspringen einer Schulklasse, vorzeitiger Eintritt in die Mittelschule, Dispensation in gewissen Fächern,
-zeitliche Freistellung für eine Teilnahme an inner- und ausserschulischen
-Zusatzangeboten.
 2 Der Schulrat bewilligt entsprechende Gesuche auf Antrag der Eltern und
+
 der Lehrperson. Dazu muss ein Gutachten des Schulpsychologischen
 Dienstes vorliegen.
 Artikel 13
@@ -228,7 +222,7 @@ Artikel 13
 f) Pädagogisch-therapeutische Dienste und Sonderschulen
 (Art. 12 und 13 SchG)
 
-Für pädagogisch-therapeutische Massnahmen 8 und für die Sonderschulen 9
+Für pädagogisch-therapeutische Massnahmen5 und für die Sonderschulen6
 erlässt der Landrat besondere Verordnungen.
 Artikel 14
 
@@ -237,7 +231,8 @@ Schülerzahlen (Art. 4, 28 SchG)
 1 Eine Abteilung darf auf die Dauer folgende Schülerzahlen nicht über- oder
 
 unterschreiten:
-Kindergartenstufe Einjahrgangsabteilungen
+Kindergartenstufe
+Einjahrgangsabteilungen
 22/12
 Zweijahrgangsabteilungen
 20/10
@@ -276,9 +271,13 @@ Minimalzahl nach Absatz 1 unterschreiten, entscheidet der Erziehungsrat.
 Er hört vorher die Schulbehörden an.
 3 Will eine Gemeinde neue Abteilungen schaffen oder bestehende aufheben
 oder zusätzliche Lehrerstellen einrichten, benötigt sie hiefür die Bewilligung
+des Erziehungsrates. Über die Eröffnung und Schliessung von Filialschulen
+entscheidet der Landrat abschliessend.
+4 Für die Schülerzahlen von Fachabteilungen und von Wahlfächern erlässt
+der Erziehungsrat Richtlinien.
 ___________
-8
-9
+5
+6
 
 RB 10.1621
 RB 10.1611
@@ -286,10 +285,6 @@ RB 10.1611
 5
 
 10.1115
-des Erziehungsrates. Über die Eröffnung und Schliessung von Filialschulen
-entscheidet der Landrat abschliessend.
-4 Für die Schülerzahlen von Fachabteilungen und von Wahlfächern erlässt
-der Erziehungsrat Richtlinien.
 4. Kapitel:
 
 SCHULPFLICHT
@@ -301,6 +296,7 @@ Schuleintritt (Art. 20 SchG)
 1 Jedes im Kanton Uri wohnhafte Kind, das bis zum 31. Juli das sechste Al-
 
 tersjahr vollendet, wird mit Beginn des nächsten Schuljahres schulpflichtig.
+
 2 Erfüllt das Kind das sechste Altersjahr nach dem 31. März, können die El-
 
 tern es um ein Jahr in der Schulpflicht zurückstellen, nachdem sie die Kindergartenlehrperson des Kindes angehört haben. Sie haben ihren Entscheid
@@ -316,6 +312,7 @@ Dauer der Schulpflicht (Art. 22 SchG)
 1 Die Schulpflicht dauert neun Jahre. Repetentinnen und Repetenten kön-
 
 nen alle Klassen der Oberstufe besuchen.
+
 2 Ein freiwillig begonnenes Schuljahr ist in der Regel zu vollenden.
 3 Der Schulrat überwacht die Erfüllung der Schulpflicht.
 
@@ -327,8 +324,9 @@ Privatschulunterricht (Art. 6, 22, 59 SchG)
 
 Eltern können ihre Kinder an bewilligten Privatschulen unterrichten
 lassen. Sie teilen das dem Schulrat schriftlich mit.
-2 Der Schulrat entscheidet im Einvernehmen mit der zuständigen Direktion 10 , ob der gewählte Privatschulunterricht im Einzelfall als Erfüllung der
-Schulpflicht anerkannt werden kann. Er hat den Besuch von Privatschulunterricht im Einzelfall zu bewilligen.
+2 Der Schulrat entscheidet im Einvernehmen mit der zuständigen Direktion7,
+ob der gewählte Privatschulunterricht im Einzelfall als Erfüllung der Schulpflicht anerkannt werden kann. Er hat den Besuch von Privatschulunterricht
+im Einzelfall zu bewilligen.
 3 Die Eltern tragen die Kosten des Privatschulunterrichts, es sei denn, der
 Schulrat habe den Privatschulunterricht als besondere Förderungsmassnahme angeordnet.
 Artikel 18
@@ -337,14 +335,6 @@ Erfüllungsort (Art. 25 SchG)
 
 Entscheiden sich die Gemeinden für einen besonderen Erfüllungsort der
 Schulpflicht, entschädigt die entlastete Gemeinde die besondere Schulortsgemeinde nach den Richtlinien des Erziehungsrates.
-___________
-10
-
-6
-
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-
-10.1115
 Artikel 19
 
 Unentgeltlichkeit (Art. 26 SchG)
@@ -352,6 +342,14 @@ Unentgeltlichkeit (Art. 26 SchG)
 Unentgeltlicher Unterricht bedeutet, dass für die Volksschule und für die ersten drei Jahre des Gymnasiums
 a) kein Schulgeld erhoben werden darf;
 b) die obligatorischen Lehrmittel unentgeltlich abzugeben sind.
+___________
+7
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+6
+
+10.1115
 5. Kapitel:
 
 ORGANISATION DER SCHULE
@@ -371,7 +369,7 @@ August und Mitte September.
 2 Der Erziehungsrat erlässt den Rahmenplan für das Schuljahr und die
 Schulferien.
 3 Gestützt auf den Rahmenplan und nach Rücksprache mit der Lehrerschaft
-legt der Schulrat das Schuljahr und die Schulferien fest. Er teilt seinen Beschluss vor Beginn des neuen Schuljahres der zuständigen Direktion 11 mit.
+legt der Schulrat das Schuljahr und die Schulferien fest. Er teilt seinen Beschluss vor Beginn des neuen Schuljahres der zuständigen Direktion8 mit.
 Artikel 21
 
 Dauer des Schuljahres (Art. 28 ff. SchG)
@@ -402,16 +400,8 @@ Absenzen (Art. 50 SchG)
 1 Als Absenz gilt die nicht voraussehbare bzw. nicht bewilligte Abwesenheit
 
 von der Schule.
+
 2 Jede Lehrperson führt Kontrolle über die Absenzen.
-
-___________
-11
-
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-
-7
-
-10.1115
 3 Absenzen, die nicht innerhalb von drei Tagen seit der Absenz begründet
 
 werden, gelten als unentschuldigt. Vorbehalten bleiben triftige Gründe für
@@ -419,6 +409,14 @@ die Unterlassung. Die Lehrperson meldet unentschuldigte Absenzen den
 Eltern und dem Schulratspräsidium, sofern der Schulrat nichts anderes
 bestimmt.
 4 Der Erziehungsrat erlässt nähere Bestimmungen.
+___________
+8
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+7
+
+10.1115
 Artikel 25
 
 Beurlaubung (Art. 28 ff. SchG)
@@ -426,9 +424,11 @@ Beurlaubung (Art. 28 ff. SchG)
 1 Als Beurlaubung gilt die bewilligte Abwesenheit von der Schule von min-
 
 destens einem Schulhalbtag.
+
 2 Beurlaubungsgesuche sind zu begründen und den Lehrpersonen frühzei-
 
 tig einzureichen. Jede Lehrperson führt Kontrolle über die Beurlaubungen.
+
 3 Zuständig, Beurlaubung zu erteilen, sind:
 
 a) die Lehrperson für höchstens sechs Schulhalbtage pro Schuljahr;
@@ -460,18 +460,23 @@ Zeugnis, Promotion und Übertrittsverfahren (Art. 32 SchG)
 
 Der Erziehungsrat erlässt ein Reglement über die Beurteilung, die Promotion, den Übertritt der Schülerinnen und Schüler in die Oberstufe und ins
 Gymnasium und über den Wechsel der Schultypen und Niveaus.
-8
-
-10.1115
 Artikel 28
 
 Lehrmittel (Art. 30 SchG)
 
-1 Die zuständige Direktion 12 betreibt den Lehrmittelverlag, der alle offiziellen
+1 Die zuständige Direktion9 betreibt den Lehrmittelverlag, der alle offiziellen
 
 Lehrmittel ausliefert. Sie kann diese Aufgabe Dritten übertragen. Allfällige
+___________
+9
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+8
+
+10.1115
 Gewinne aus dem Lehrmittelverlag sind ausschliesslich im Interesse der offiziellen Lehrmittel zu verwenden.
-2 Die zuständige Direktion 13 führt ein Verzeichnis der offiziellen Lehrmittel.
+2 Die zuständige Direktion10 führt ein Verzeichnis der offiziellen Lehrmittel.
 3 Der Schulrat sorgt dafür, dass die Schulen mit den obligatorischen Lehrmitteln ausgerüstet sind. Für das Untergymnasium erfüllt der Mittelschulrat
 diese Aufgabe.
 6. Kapitel:
@@ -485,43 +490,16 @@ Besondere Verordnungen (Art. 34 ff. SchG)
 
 1 Der Landrat erlässt besondere Verordnungen namentlich über:
 
-a) die pädagogisch-therapeutischen Schuldienste 14 ;
-b) Beiträge an Sonderschulen 15 ;
-c) den schulmedizinischen Dienst 16 ;
+a) die pädagogisch-therapeutischen Schuldienste11;
+b) Beiträge an Sonderschulen12;
+c) den schulmedizinischen Dienst13;
 d) den Transport, die Verpflegung und die Unterkunft von Schülerinnen und
-Schülern 17 ;
-e) die Schulversicherung 18 ;
-f) Ausbildungsbeiträge 19 ;
-g) Schulanlagen 20 ;
-h) den freiwilligen Musikunterricht 21 .
+Schülern14;
+e) die Schulversicherung15;
+f) Ausbildungsbeiträge16;
+g) Schulanlagen17;
+h) den freiwilligen Musikunterricht18.
 2 Der Erziehungsrat erlässt besondere Vorschriften über die Schulbibliotheken der Gemeinden.
-
-___________
-12
-
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-RB 10.1621
-15
-RB 10.1611
-16
-RB 10.1421; 10.1425
-17
-RB 10.1431; 10.1435
-18
-RB 10.1441
-19
-RB 10.2201
-20
-RB 10.1312
-21
-RB 10.1462
-13
-14
-
-9
-
-10.1115
 7. Kapitel:
 
 ELTERN, SCHÜLERINNEN UND SCHÜLER
@@ -535,6 +513,30 @@ Artikel 30
 Rechte der Eltern (Art. 47 SchG)
 
 Die Eltern haben Anspruch darauf,
+___________
+10
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+RB 10.1621
+12
+RB 10.1611
+13
+RB 10.1421; 10.1425
+14
+RB 10.1431; 10.1435
+15
+RB 10.1441
+16
+RB 10.2201
+17
+RB 10.1312
+18
+RB 10.1462
+11
+
+9
+
+10.1115
 a) vom Schulrat und von den Lehrpersonen alle Informationen zu erhalten,
 die zur Erfüllung der elterlichen Rechte und Pflichten notwendig sind;
 b) über Lernfortschritte und das Arbeits- und Sozialverhalten ihres Kindes
@@ -569,14 +571,14 @@ Artikel 32
 Rechte der Schülerinnen und Schüler (Art. 49 SchG)
 
 Die Schülerinnen und Schüler haben das Recht,
-10
-
-10.1115
 a) eine Ausbildung und Erziehung zu erhalten, die ihren Fähigkeiten entspricht;
 b) die Schuldienste zu beanspruchen;
 c) gerecht beurteilt und behandelt zu werden;
 d) ihre Persönlichkeit frei und menschenwürdig entfalten zu können;
 e) dass ihre Privatsphäre gewahrt bleibt;
+10
+
+10.1115
 f) im Rahmen der Promotionsordnung und des Übertrittsverfahrens den
 Schultyp frei zu wählen;
 g) im Schulalltag angemessen mitreden zu können.
@@ -613,14 +615,14 @@ dem Unterricht unter Aufsicht der Lehrperson und nach Orientierung der Eltern, d
 3 Alle Disziplinarmassnahmen müssen erzieherischen Charakter haben.
 4 Der Schulrat ist für folgende Disziplinarmassnahmen zuständig:
 a) Verweis;
-11
-
-10.1115
 b) zeitweiser Ausschluss aus der Schule, der länger als drei Schulhalbtage
 dauern soll;
 c) endgültiger Ausschluss aus der Schule.
 5 Die übrigen Disziplinarmassnahmen trifft die Lehrperson.
-6 Die Lehrperson trifft die Disziplinarmassnahmen, nachdem sie die betroffenen Schülerinnen oder Schüler über den Grund für die Disziplinarmassnahme und über deren Notwendigkeit aufgeklärt hat. Ihre Anordnungen sind
+6 Die Lehrperson trifft die Disziplinarmassnahmen, nachdem sie die betroffenen Schülerinnen oder Schüler über den Grund für die Disziplinarmass11
+
+10.1115
+nahme und über deren Notwendigkeit aufgeklärt hat. Ihre Anordnungen sind
 endgültig.
 7 Disziplinarmassnahmen, die der Schulrat trifft, richten sich nach den Bestimmungen über den Rechtsschutz.
 8 Der Erziehungsrat kann ergänzende Vorschriften erlassen.
@@ -633,15 +635,15 @@ Artikel 36
 Lehrdiplome und Studienabschlüsse (Art. 53 SchG)
 
 Der Erziehungsrat bestimmt, welche Lehrdiplome und Studienabschlüsse
-für den Unterricht an den Kindergärten, den Volksschulen und den Sonderschulen im Kanton anerkannt werden. Er berücksichtigt dabei die Bestimmungen des Schulkonkordates 22 .
+für den Unterricht an den Kindergärten, den Volksschulen und den Sonderschulen im Kanton anerkannt werden. Er berücksichtigt dabei die Bestimmungen des Schulkonkordates19.
 Artikel 37
 
 Lehrbewilligung (Art. 53 SchG)
 
 1 Lehrpersonen bedürfen einer kantonalen Lehrbewilligung. Die zuständige
 
-Direktion 23 erteilt sie gestützt auf anerkannte Lehrdiplome und Studienabschlüsse.
-2 Die zuständige Direktion 24 kann Lehrpersonen, die kein anerkanntes Lehrdiplom und keinen anerkannten Studienabschluss haben, in begründeten
+Direktion20 erteilt sie gestützt auf anerkannte Lehrdiplome und Studienabschlüsse.
+2 Die zuständige Direktion21 kann Lehrpersonen, die kein anerkanntes Lehrdiplom und keinen anerkannten Studienabschluss haben, in begründeten
 Fällen trotzdem eine befristete Lehrbewilligung ausstellen, sofern die Ausbildung und die persönlichen Eigenschaften der Lehrperson Gewähr bieten für
 eine verantwortbare Schulführung.
 Artikel 38
@@ -652,30 +654,32 @@ Wahl und Anstellungsverhältnis (Art. 55 SchG)
 2 Der Schulrat wählt die Lehrperson. Er regelt das Anstellungsverhältnis im
 
 Rahmen der kantonalen Gesetzgebung.
+
 3 Bei einer erstmaligen Anstellung gelten die ersten zwei Jahre als Probe-
 
 jahre.
+
 4 Der Erziehungsrat kann weitere Vorschriften zur Wahl und Anstellung von
 
 Lehrpersonen erlassen.
-___________
-22
-23
-24
-
-RB 10.1131
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-
-12
-
-10.1115
 Artikel 39
 
 Rechte der Lehrperson (Art. 52 ff. SchG)
 
 Die Lehrperson hat das Recht,
 a) im Rahmen des Lehrplanes die Lehrmethoden frei zu wählen;
+___________
+19
+20
+21
+
+RB 10.1131
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+12
+
+10.1115
 b) für ihre Schulführung durch die Schulleitung und die Schulinspektorate
 beurteilt zu werden;
 c) sich fortzubilden und beraten zu lassen;
@@ -694,7 +698,7 @@ Pflichten der Lehrperson (Art. 52 ff. SchG)
 
 1 Die Lehrperson ist verpflichtet,
 
-a) die Schülerinnen und Schüler gemäss den Zielsetzungen des Schulgesetzes 25 auszubilden, zu fördern und zu erziehen;
+a) die Schülerinnen und Schüler gemäss den Zielsetzungen des Schulgesetzes auszubilden, zu fördern und zu erziehen;
 b) den Schülerinnen und Schülern sowie allen weiteren im Schulbetrieb
 tätigen Personen Achtung und Wertschätzung entgegenzubringen;
 c) insbesondere die körperliche, seelische und geistige Integrität der ihr anvertrauten Schülerinnen und Schüler zu respektieren;
@@ -710,21 +714,16 @@ h) bei der Gestaltung und an der Entwicklung des Schullebens fördernd
 mitzuarbeiten;
 i) sich regelmässig fortzubilden.
 2 Der Erziehungsrat kann dazu nähere Vorschriften erlassen (Amtsauftrag).
-
-___________
-25
-
-RB 10.1111
-
-13
-
-10.1115
 Artikel 41
 
 Fort- und Weiterbildung (Art. 56 SchG)
 
 Der Erziehungsrat erlässt nähere Vorschriften zur Fort- und Weiterbildung
 der Lehrpersonen.
+
+13
+
+10.1115
 Artikel 42
 
 Lehrerinnen- und Lehrerberatung (Art. 56 SchG)
@@ -732,6 +731,7 @@ Lehrerinnen- und Lehrerberatung (Art. 56 SchG)
 1 Lehrerinnen und Lehrer werden während den ersten zwei Jahren nach der
 
 Diplomierung besonders beraten.
+
 2 Der Erziehungsrat erlässt Vorschriften über die Beratung der Lehrperso-
 
 nen und über die Gestaltung der Schulteams.
@@ -747,48 +747,50 @@ Artikel 43
 
 Schulrat (Art. 58 f. SchG)
 
-1 Die
+1 Die Wahl, Zusammensetzung, Zuständigkeiten und Aufgaben des Schul-
 
-Wahl, Zusammensetzung, Zuständigkeiten und Aufgaben des
-Schulrates richten sich nach der Kantonsverfassung 26 und nach dem
-Schulgesetz 27 .
-2 Das Schulratspräsidium ist befugt, in dringenden Fällen vorsorgliche
+rates richten sich nach der Kantonsverfassung und nach dem Schulgesetz.
+Schulratspräsidium ist befugt, in dringenden Fällen vorsorgliche
 Massnahmen zu treffen. Seine Verfügungen sind dem Schulrat nachträglich
 zur Genehmigung vorzulegen.
 3 Der Erziehungsrat hat das Recht, das Protokoll des Schulrates einzusehen.
 4 Der Schulrat hat jährlich mindestens zwei Schulbesuche vorzunehmen
 und eine Konferenz mit der Lehrerschaft abzuhalten.
+2 Das
+
 Artikel 44
 
 Pädagogische Schulleitung (Art. 59 Abs. 1 Bst. c SchG)
 
-1 Gemeinden mit mehr als acht Schulabteilungen haben im Einvernehmen
+1 Der Schulrat wählt eine Schulleitung.22
+2 Mehrere Gemeinden können gemeinsam eine Schulleitung einsetzen.23
+24
 
-mit der Lehrerschaft eine pädagogische Schulleitung zu wählen. Für Gemeinden mit weniger Abteilungen kann der Schulrat eine Schulleitung
-wählen.
-2 Mehrere Gemeinden können gemeinsam eine pädagogische Schulleitung
-einsetzen.
+Übergangsbestimmung
+In Gemeinden mit weniger als neun Schulabteilungen hat der Schulrat die Schulleitung
+spätestens auf den 1. August 2010 einzusetzen.
 3 Die Schulleitung trägt die Verantwortung, dass die Schule ihren fachlichen
+
 und erzieherischen Auftrag erfüllt. Sie arbeitet dabei mit dem Schulrat und
 der Lehrerschaft, insbesondere im Rahmen von Lehrerkonferenzen, zusammen.
+4 In diesem Rahmen bestimmt der Schulrat die Zusammensetzung, die Zuständigkeiten und die Aufgaben der Schulleitung. Er hat der Schulleitung die
+notwendige Zeit einzuräumen, um ihre Aufgaben zu erfüllen. Dieser Zeitbedarf gilt als Arbeitszeit.
 ___________
-26
-27
+22
 
-RB 1.1101
-RB 10.1111
+Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 7. Juli 2006).
+23
+Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 7. Juli 2006).
+24
+Eingefügt durch LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 7. Juli 2006).
 
 14
 
 10.1115
-4 In diesem Rahmen bestimmt der Schulrat die Zusammensetzung, die Zu-
-
-ständigkeiten und die Aufgaben der Schulleitung. Er hat der Schulleitung die
-notwendige Zeit einzuräumen, um ihre Aufgaben zu erfüllen. Dieser Zeitbedarf gilt als Arbeitszeit.
 5 Der Erziehungsrat erlässt nähere Vorschriften über die Schulleitung.
-Übergangsbestimmung
-Der Schulrat hat die Schulleitung nach Absatz 1 und 2 spätestens fünf Jahre nach dem
-Inkrafttreten dieser Verordnung zu wählen.
 
 2. Abschnitt:
 
@@ -798,16 +800,20 @@ Artikel 45
 
 Regierungsrat (Art. 61 SchG)
 
-Der Regierungsrat erfüllt die Aufgaben, die ihm das Schulgesetz 28 und darauf gestützte Erlasse übertragen.
+Der Regierungsrat erfüllt die Aufgaben, die ihm das Schulgesetz und darauf
+gestützte Erlasse übertragen.
 Artikel 46
 
-Zuständige Direktion 29 (Art. 62 SchG)
+Zuständige Direktion25 (Art. 62 SchG)
 
-1 Die zuständige Direktion 30 leitet und koordiniert das gesamte Schul- und
+1 Die zuständige Direktion26 leitet und koordiniert das gesamte Schul- und
 
 Bildungswesen des Kantons.
-2 Sie lädt die Schulpräsidentinnen und Schulpräsidenten jährlich zu einer
+Schulpräsidentinnen und Schulpräsidenten jährlich zu einer
 Konferenz ein.
+
+2 Sie lädt die
+
 Artikel 47
 
 Erziehungsrat
@@ -816,6 +822,7 @@ a) Organisation (Art. 63 SchG)
 1 Die Erziehungsdirektorin oder der Erziehungsdirektor hat von Amtes we-
 
 gen den Vorsitz im Erziehungsrat.
+
 2 In dringenden Fällen trifft das Präsidium vorsorgliche Massnahmen. Diese
 
 müssen nachträglich vom Erziehungsrat genehmigt werden.
@@ -827,65 +834,38 @@ b) Aufgaben (Art. 64 SchG)
 
 Erziehungsrat übt im Rahmen der Gesetzgebung die unmittelbare
 Aufsicht über das gesamte Schul- und Erziehungswesen aus. Er erfüllt die
-Aufgaben, die ihm Artikel 64 des Schulgesetzes 31 und die besondere
-Gesetzgebung übertragen.
+Aufgaben, die ihm Artikel 64 des Schulgesetzes und die besondere Gesetzgebung übertragen.
 2 Darüber hinaus hat er
 a) Rechtserlasse aus dem Gebiet der Schule und der Erziehung für den
 Regierungsrat vorzubereiten und zu prüfen;
 b) das Visitationswesen zu organisieren;
+c) Weisungen zu erlassen über die Berichterstattung der Gemeinden und
+der Schulinspektorate an den Kanton;
+d) Wahlvorschläge zuhanden des Regierungsrates für beauftragte Persoen
+und Kommissionen im Schul- und Erziehungsbereich zu begutachten;
+e) die Koordination mit der Mittelschule zu gewährleisten;
+f) dem Regierungsrat Massnahmen zu empfehlen, die die Gesundheitspflege an den öffentlichen Schulen gewährleisten;
 ___________
-28
+25
+26
 
-RB 10.1111
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-30
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-31
-RB 10.1111
-29
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 
 15
 
 10.1115
-c) Weisungen zu erlassen über die Berichterstattung der Gemeinden und
-der Schulinspektorate an den Kanton;
-d) Wahlvorschläge zuhanden des Regierungsrates für beauftragte
-Personen und Kommissionen im Schul- und Erziehungsbereich zu
-begutachten;
-e) die Koordination mit der Mittelschule zu gewährleisten;
-f) dem
-Regierungsrat
-Massnahmen
-zu
-empfehlen,
-die
-die
-Gesundheitspflege an den öffentlichen Schulen gewährleisten;
 g) weitere Massnahmen vorzuschlagen oder, sofern er dazu zuständig ist,
-zu treffen, die dem Bildungsziel des Schulgesetzes 32 förderlich sind.
+zu treffen, die dem Bildungsziel des Schulgesetzes förderlich sind.
 3 Der Erziehungsrat ist befugt, den Schulbehörden und den Lehrpersonen
 allgemeine Weisungen zu erteilen, um einen geordneten Schulbetrieb zu
 gewährleisten.
-Artikel 49
+Artikel 4927
 
 Kantonale Schulaufsicht (Art. 65 SchG)
 
-1 Der
-
-Regierungsrat wählt die Schulinspektorinnen und Schulinspektoren
-auf Antrag des Erziehungsrates.
-2 Die Inspektorinnen und Inspektoren haben insbesondere folgende Aufgaben:
-a) sie vollziehen im Rahmen ihrer Befugnisse die Schulgesetzgebung
-sowie die Beschlüsse des Erziehungsrates;
-b) sie prüfen und beaufsichtigen in berufsspezifischer Hinsicht die
-Organisation, den Unterricht und besondere Förderungsmassnahmen
-der Schulen;
-c) sie beraten und unterstützen die Lehrpersonen, die Schulteams, die
-Schulleitung und die Schulräte bei der Erfüllung ihrer Aufgaben;
-d) sie beantragen berufsspezifische Massnahmen, die sie als notwendig
-oder förderlich erachten. Derartige Massnahmen können namentlich einzelne Lehrpersonen, die Organisation oder die Effizienz der einzelnen
-Schule oder die stufengerechte Förderung betreffen.
-3 Der Erziehungsrat erlässt dazu nähere Vorschriften.
+Die zuständige Direktion28 beaufsichtigt die Einhaltung der gesetzlichen
+Vorgaben durch die Schulen.
 10. Kapitel:
 
 RECHTSSCHUTZ
@@ -894,18 +874,7 @@ Artikel 50
 
 Grundsatz (Art. 68 ff. SchG)
 
-Der Rechtsschutz richtet sich nach dem Schulgesetz 33 .
-
-___________
-32
-33
-
-RB 10.1111
-RB 10.1111
-
-16
-
-10.1115
+Der Rechtsschutz richtet sich nach dem Schulgesetz.
 Artikel 51
 
 Rechtsschutz von Behörden (Art. 61 SchG)
@@ -917,9 +886,9 @@ b) Streitigkeiten über behördliche Zuständigkeiten und Aufgaben zwischen
 1. Gemeinderat und Schulrat;
 2. zwei oder mehreren Gemeinden;
 3. Gemeinde und Erziehungsrat;
-4. zuständige Direktion 34 und Erziehungsrat.
+4. zuständige Direktion29 und Erziehungsrat.
 2 Der Entscheid des Regierungsrates ist endgültig. Die Bestimmungen der
-Verordnung über die Verwaltungsrechtspflege 35 gelten sinngemäss.
+Verordnung über die Verwaltungsrechtspflege30 gelten sinngemäss.
 11. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -930,40 +899,51 @@ Vollzug
 
 Der Regierungsrat und, im Rahmen seiner Zuständigkeit, der Erziehungsrat
 vollziehen diese Verordnung.
+
+___________
+27
+
+Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 7. Juli 2006).
+28
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+29
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+30
+RB 2.2345
+
+16
+
+10.1115
 Artikel 53
 
 Aufhebung bisherigen Rechts
 
-Die Schulordnung des Kantons Uri vom 21. April 1971 36 wird aufgehoben.
+Die Schulordnung des Kantons Uri vom 21. April 197131 wird aufgehoben.
 Artikel 54
 ...
 
 Änderung bisherigen Rechts
 
-37
+32
 
 Artikel 55
 
 Inkrafttreten
 
-Diese Verordnung untersteht dem fakultativen Referendum. Der
-Regierungsrat bestimmt, wann sie in Kraft tritt 38 . Er kann sie schrittweise in
-Kraft setzen.
-
+Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt33. Er kann sie schrittweise in Kraft
+setzen.
 Im Namen des Landrates
 Die Präsidentin: Maria Baumann
 Der Kanzleidirektor: Dr. Peter Huber
-___________
-34
 
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-RB 2.2345
-36
+___________
+31
+32
+33
+
 RB 10.1111
-37
 Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-38
 Vom Regierungsrat in Kraft gesetzt am 1. August 1998 (AB vom 28. August 1998).
-35
 
 17
