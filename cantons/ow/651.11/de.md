@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2005-03-15"
-source: "https://www.lexfind.ch/tolv/67680/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13195"
 format: "pdf"
 ---
@@ -37,26 +37,19 @@ d. die Ausübung der Jagd,
 e. den Wildschutz,
 f. die Wildschadenverhütung und -vergütung,
 g. die Wildhut und die Jagdpolizei.
-
 2
-
 Die Jagdbehörden berücksichtigen bei der Planung und Regelung der Jagd
 die Anliegen der Land- und Forstwirtschaft sowie des Natur- und
 Landschaftsschutzes.
-Art. 2
 
-1
+Art. 2
 
 Regierungsrat
 
-Der Regierungsrat ist Aufsichtsbehörde. Er erlässt
+1
+Der Regierungsrat ist Aufsichtsbehörde. Er erlässt die jährlichen
 Ausführungsbestimmungen über die Jagdausübung.
-
 2
-
-die
-
-jährlichen
 
 Er ist überdies zuständig für:
 a. die Wahl der Jägerprüfungskommission und den Erlass der
@@ -108,7 +101,6 @@ Die Jagdverwaltung ist die Fachstelle für die Wildhut, den Wildschutz und
 die Jagd. Sie vollzieht die Vorschriften über die Jagd und den Schutz
 wildlebender Säugetiere und Vögel, soweit nicht ausdrücklich eine andere
 Vollzugsbehörde bestimmt ist.
-
 2
 
 Sie ist namentlich zuständig für:
@@ -128,7 +120,6 @@ k. die Aus- und Weiterbildung der Wildhut- und Jagdaufsichtsorgane sowie
 der Jäger,
 l. die Festlegung der Vergütung von Wildschäden,
 m. die Zulassung zum Sonderabschuss in Jagdbanngebieten.12
-
 Art. 5
 
 Jagdkommission
@@ -167,7 +158,6 @@ Art. 7
 Patentverweigerungsgründe
 
 1
-
 Kein Patent erhalten Personen, welche die körperlichen, geistigen oder
 charakterlichen Voraussetzungen für ein weidgerechtes Jagen nicht oder
 nicht mehr besitzen, insbesondere die:
@@ -187,7 +177,6 @@ abgegeben haben.
 
 Die Fristen werden vom 1. Mai des Jahres, für welches das Patent
 beantragt wird, rückwärts berechnet.
-
 3
 
 Tritt ein Verweigerungsgrund erst nach der Patenterteilung ein, so ist das
@@ -200,7 +189,6 @@ Eignungsprüfung
 
 Zur Eignungsprüfung wird nur zugelassen, wer den Jagdlehrgang erfüllt
 hat.
-
 2
 
 Die Eignungsprüfung umfasst folgende Fachgebiete:
@@ -211,7 +199,6 @@ d. Jagdausübung, Hundeführung und Jagdbräuche,
 e. Waffen- und Munitionskenntnisse, Handhabung
 Schiessfertigkeit,
 f. Distanzenschätzen.
-
 3
 
 ...19
@@ -231,7 +218,6 @@ und
 Der Ausweis über die Eignungsprüfung (Jagdfähigkeitsausweis) verliert
 seine Gültigkeit, wenn der Inhaber die Jagd während zehn Jahren nicht
 mehr ausgeübt hat.21
-
 6
 
 Die Tätigkeit als Wildhutorgan ist der Jagdausübung gleichgestellt.
@@ -253,14 +239,12 @@ b. Niederjagd,
 c. Wasserwildjagd,
 d. Winterjagd,
 e. Hegejagd.
-
 2
 
 Die Jagdarten können im Interesse einer artgerechten Bejagung, zur
 Anpassung der Bestände an die Tragfähigkeit des Lebensraumes und zur
 Begrenzung der Wildschäden unterteilt werden.
 Art. 10
-
 1
 
 Patentarten
@@ -271,7 +255,6 @@ Für jede Jagdart ist das Patent einzeln zu erwerben.
 
 Das Jagdpatent ist persönlich und nicht übertragbar. Es gilt nur für die
 darin angegebenen Jagdarten.
-
 3
 
 Das Jagdpatent berechtigt zur Jagdausübung im ganzen Kanton.
@@ -291,13 +274,10 @@ Einladungsberechtigt ist, wer die betreffende Patentart gelöst hat und
 entweder einen Jagdfähigkeitsausweis des Kantons Obwalden oder einen
 im Kanton anerkannten Fähigkeitsausweis besitzt und im Kanton
 gesetzlichen Wohnsitz hat.
-
 2
-
 Je Jagdart darf eine einladungsberechtigte Person höchstens einen Gast
 einladen. Die Gültigkeit des Gästepatentes entspricht grundsätzlich der
 Dauer der jeweiligen Jagd.
-
 3
 
 Der Gast muss sich über einen Jagdfähigkeitsausweis sowie eine
@@ -306,7 +286,6 @@ Nennung des einladenden Patentinhabers ein persönliches Gästepatent zu
 lösen. Er ist nur im Beisein und mit Zustimmung des einladenden
 Patentinhabers berechtigt, Abschüsse auf dessen Abschusskontingent zu
 tätigen.
-
 4
 
 Der Regierungsrat kann die Patentdauer sowie die Zahl und das
@@ -321,13 +300,10 @@ Jagdbare Arten
 
 Als jagdbar gelten die Wildarten, die im Bundesgesetz als solche
 aufgeführt sind.
-
 2
-
 Der Regierungsrat kann die Schonzeiten verlängern oder die Liste der
 jagdbaren Arten einschränken. Er ist dazu verpflichtet, wenn der Schutz
 örtlich bedrohter Arten dies erfordert.
-
 3
 
 Der Regierungsrat legt in den jährlichen Ausführungsbestimmungen über
@@ -336,7 +312,6 @@ dürfen. Er regelt den Schutz der Muttertiere und der Jungtiere sowie der
 Altvögel während der Brutzeit.
 
 Jagdverordnung
-
 Art. 1223
 
 651.11
@@ -354,7 +329,6 @@ b.
 c.
 d.
 e.
-
 2
 
 für das Hochjagdpatent
@@ -377,12 +351,10 @@ Für das Hochjagd- und Niederjagdpatent bezahlen ausserkantonale
 Patentbewerber, die nachweisen, dass sie während mindestens 15 Jahren
 im Kanton gewohnt haben, höchstens die dreifache, übrige ausserkantonale
 und ausländische Patentbewerber höchstens die fünffache Gebühr.
-
 4
 
 Der Regierungsrat legt die Patentgebühren im Einzelnen in den jährlichen
 Ausführungsbestimmungen über die Jagd fest.
-
 5
 
 Für ausserkantonale und ausländische Jäger kann die durch das
@@ -407,7 +379,6 @@ b. dem Jagdberechtigten das Patent vor Beginn der Jagd verweigert oder
 entzogen werden musste;
 c. die Jagd behördlich untersagt werden musste.
 Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
-
 2
 
 Kann die Jagd nur teilweise ausgeübt werden, so besteht kein
@@ -452,14 +423,12 @@ Die Wildbestände, insbesondere die Bestände von Hirsch-, Reh-, Gemsund Steinwi
 Gesundheitszustand zu überwachen sowie ihre Einwirkungen auf
 landwirtschaftliche Kulturen, Wald, Weiden und andere Tierarten zu
 erfassen.
-
 3
 
 Der Regierungsrat bestimmt das dem einzelnen Jäger zustehende
 Abschusskontingent. Er kann für bestimmte Arten Höchstabschüsse
 festlegen. Die unterschiedlichen Verhältnisse nach Gebiet und Wildeinstand
 sind dabei zu berücksichtigen.
-
 4
 
 Der Regierungsrat kann die Zahl der zugelassenen Jäger beschränken,
@@ -477,7 +446,6 @@ Jagdausübung und regelt darin insbesondere die Patentgebühren, die
 Meldetermine, Jagdzeiten und Schontage sowie Bestimmungen über das zu
 bejagende Wild, den jährlichen Schiessnachweis, die Irrtumsabschüsse, die
 Markierungs-, Kontroll- und Meldepflichten, die Abschuss- und Fallwildstatistik sowie die kantonale Trophäenschau.25
-
 2
 
 Im Interesse des Natur-, Landschafts- und Wildschutzes, der Land- und
@@ -488,29 +456,23 @@ Art. 18
 Hegejagd
 
 1
-
 In den Jagdbanngebieten und Vogelreservaten kann der Abschuss von
 jagdbaren Tieren zugelassen werden, wenn es für den Schutz der
 Lebensräume, für die Erhaltung der Artenvielfalt, zur Hege oder zur
 Verhütung von übermässigen Wildschäden notwendig ist.
-
 2
 
 Zur Regelung von Beständen des Steinwildes und weiterer geschützter
 Arten oder bei Überhandnahme jagdbarer Tierarten kann im Einverständnis
 mit dem Bund deren Bejagung angeordnet werden.
-
 3
 
 Im Jagdplan sind das Gebiet, die Zeit und Dauer, das zu erlegende Wild,
 die Teilnahmeberechtigung und die Art der Durchführung festzulegen.
-
 4
-
 Zur Teilnahme sind erfahrene Jäger zuzulassen. Die Anzahl der
 zugelassenen Jäger richtet sich nach der Zahl des zu erlegenden Wildes
 und nach der Grösse des Jagdgebietes.
-
 5
 
 Gelangen Wildtiere, die nicht zu den einheimischen Arten gehören,
@@ -535,11 +497,10 @@ Wild jagdbar ist, die Schussdistanz und die Stellung des Tieres weidgerecht
 sind und eine Gefährdung von Menschen und Dritteigentum ausgeschlossen
 ist. Auf beschossenes Wild ist eine fachgerechte und gründliche Nachsuche
 durchzuführen.
-
 2
-
 Bei der Jagd auf Wasserwild hat der Jäger einen Apportierhund oder ein
 für die Bergung geeignetes Hilfsmittel mitzuführen.
+
 Art. 20
 
 Ausweispflicht
@@ -567,7 +528,6 @@ a. an Sonntagen und staatlich anerkannten Feiertagen,
 b. an Schontagen,
 c. zur Nachtzeit,
 d. ausserhalb der festgelegten Jagdzeit.
-
 2
 
 Die Jagd ist in folgenden Gebieten verboten:
@@ -578,35 +538,30 @@ Bewilligung des Eigentümers oder Pächters,
 d. in den Bannbezirken und Schongebieten ohne besondere Bewilligung,
 e. in Gebieten, die aus überwiegendem öffentlichen Interesse vom
 Regierungsrat gesperrt werden.
-
 3
 
 Für die Nachsuche, die Abgabe des Fangschusses und die Behändigung
 verendeten Wildes können diese zeitlichen und örtlichen Beschränkungen
 überschritten werden, in den Bann- und Schongebieten jedoch nur in
-Begleitung eines Wildhüters oder Polizeibeamten.
-
+Begleitung eines Wildhüters oder Polizeiangehörigen.26
 4
 
 Für die Nieder- und die Winterjagd kann das zuständige Departement die
-Nachtjagd bewilligen.26
-
+Nachtjagd bewilligen.27
 5
 
 Der Regierungsrat kann die Jagd aus wichtigen Gründen ganz oder
 gebietsweise verbieten.
 Art. 23
-
 1
 
 Jagdwaffen
 
 Für die Jagd dürfen nur Waffen eingesetzt werden, die jederzeit
 funktionstüchtig und gut unterhalten sind. Für die Betriebssicherheit sind die
-Jagdausübenden selber verantwortlich.27
+Jagdausübenden selber verantwortlich.28
 
 Jagdverordnung
-
 2
 
 651.11
@@ -622,37 +577,28 @@ zwei Schrotläufen,
 c. ein- oder zweiläufige Schrotflinten,
 d. zweischüssige automatische Schrotflinten,
 e. Repetierkugelwaffen.
-
 4
-
 Für die Hegejagd legt das zuständige Departement, je nach Bedarf, die
-zulässigen Waffen- und Munitionsarten fest.28
-
+zulässigen Waffen- und Munitionsarten fest.29
 5
-
 Faustfeuerwaffen dürfen nur für den Fangschuss verwendet werden. Der
 Jäger ist berechtigt, während der Jagdausübung eine Faustfeuerwaffe auf
 sich zu tragen.
-
 6
 
-...29
+...30
 
 Art. 24
 
 Munition
 
 1
-
 Für die Jagd auf Rotwild, Gemsen und Murmeltiere ist nur die
 Kugelpatrone zugelassen.
-
 2
-
 Jagdkugelpatronen müssen mindestens 450 Joule Auftreffenergie auf eine
 Distanz vom 100 m aufweisen. Das Geschossgewicht darf nicht weniger als
 2,9 g betragen.
-
 3
 
 Für die folgenden Wildarten sind höhere Mindestwerte verlangt:
@@ -684,7 +630,6 @@ Geschoss/g
 Auf der Nieder-, Wasserwild- und Winterjagd dürfen Schrotpatronen mit
 höchstens 18,2 mm (Kaliber 12) und Schrote von höchstens 4,5 mm
 verwendet werden.
-
 5
 
 Für die Jagd auf Schwarzwild ist das Flintenlaufgeschoss gestattet.
@@ -693,7 +638,7 @@ Für die Jagd auf Schwarzwild ist das Flintenlaufgeschoss gestattet.
 
 Vollmantelgeschosse sind verboten.
 
-Art. 2530
+Art. 2531
 
 Jagdhunde
 
@@ -737,10 +682,8 @@ Art. 28
 Schutz der Lebensräume
 
 1
-
 Der Kanton sorgt in Abwägung aller Interessen für die Erhaltung und den
 Schutz der Lebensräume des Wildes.
-
 2
 
 Bei der Planung und Ausführung von Bauten und Anlagen, die regional
@@ -764,19 +707,17 @@ Um den Ansprüchen des Wildes nach Nahrung, Deckung und Schutz zu
 genügen, sind Hegemassnahmen zu treffen. Mit diesen sind insbesondere
 wildgerechte Lebensräume zu schaffen, zu erhalten und zu verbessern und
 Äsungsbedingungen im Hinblick auf Notzeiten zu ergänzen.
-
 2
 
 Der Regierungsrat erlässt nach Anhören der interessierten Kreise
 Ausführungsbestimmungen über die Hegegemeinschaft und regelt damit die
 Hegemassnahmen, die Hegetätigkeit und die Verwendung der Hegemittel.
 Der Kanton stellt jährlich die erforderlichen Hegemittel zur Verfügung.
-
 3
-
 Der Jäger hat den Aufgeboten der Jagdbehörde und der Wildhut zur
 Mithilfe bei Hegemassnahmen und bei der Bekämpfung von Wildseuchen
 Folge zu leisten.
+
 Art. 31
 
 Schutz vor Störung
@@ -785,7 +726,6 @@ Schutz vor Störung
 
 Treten wiederholt Störungen des Wildes auf, so kann der Regierungsrat
 Schutzmassnahmen anordnen oder Schutzzonen erlassen.
-
 2
 
 Die Jagdverwaltung regelt den Abschuss von streunenden Katzen und
@@ -805,7 +745,7 @@ Art. 34
 Wildkrankheiten
 
 Das zuständige Departement trifft die erforderlichen Massnahmen zur
-Verhütung und Bekämpfung von Wildkrankheiten.31
+Verhütung und Bekämpfung von Wildkrankheiten.32
 
 Jagdverordnung
 
@@ -822,7 +762,6 @@ Der Kanton trifft zumutbare Massnahmen, um Wildschäden zu verhüten. Er
 berücksichtigt dabei die mitbetroffenen öffentlichen und privaten Interessen,
 insbesondere die Anliegen der Land- und Forstwirtschaft sowie des Naturund Landschaftsschutzes. Die Jagdverwaltung kann den Abschuss oder das
 Einfangen einzelner Tiere, die Schaden stiften, anordnen.
-
 2
 
 Der Kanton kann Beiträge an die Kosten von Verhütungsmassnahmen
@@ -845,25 +784,20 @@ Art. 37
 Vergütung
 
 1
-
 Der Kanton entschädigt angemessen den Schaden, den jagdbare Tiere an
 Wald, landwirtschaftlichen Kulturen und Nutztieren anrichten. Er leistet
 Abgeltung für den durch geschütztes Wild verursachten Schaden im
 Rahmen der Bundesgesetzgebung.
-
 2
 
 Die Entschädigung wird nur soweit geleistet, als der Geschädigte die
 zumutbaren Massnahmen zur Verhütung des Schadens getroffen hat und
 als es sich nicht um Bagatellschäden handelt.
-
 3
-
 Das zuständige Departement kann in besonderen Fällen für die Schätzung
 des Schadens einen Ausschuss aus der Jagdkommission beiziehen, dem je
 ein Vertreter der Landwirtschaft, der Forstwirtschaft und der Jäger
-angehören.32
-
+angehören.33
 4
 
 Für den Abschuss von Raubwild und von jagdbaren Vögeln, die Schaden
@@ -878,7 +812,7 @@ Wildhüter
 
 Das zuständige Departement wählt die Wildhüter für die eidgenössischen
 und kantonalen Schutzgebiete und das offene Jagdgebiet. Sie werden durch
-den Departementsvorsteher vereidigt.33
+den Departementsvorsteher vereidigt.34
 2
 
 Die Wildhüter sind der Jagdverwaltung unterstellt. Sie unterstützen diese
@@ -902,8 +836,7 @@ Freiwillige Jagdaufseher
 Das zuständige Departement kann für das offene Jagdgebiet ausser der
 amtlichen Wildhut eine freiwillige Jagdaufsicht aus zuverlässigen Jägern
 bestellen. Die freiwilligen Jagdaufseher haben dem Departementsvorsteher
-das Handgelübde abzulegen.34
-
+das Handgelübde abzulegen.35
 2
 
 Sie unterstützen die Wildhüter bei der Erfüllung ihrer Aufgaben. Das
@@ -919,10 +852,10 @@ Zur Ausübung der Jagdpolizei sind amtlich verpflichtet:
 a. der Jagdverwalter,
 b. die Wildhüter,
 c. die freiwilligen Jagdaufseher,
-d. die Polizeibeamten,
+d. die Polizeiangehörigen,36
 e. der kantonale Fischereiaufseher,
-f. die Forstbeamten des Kantons und die Revierförster der Gemeinden.
-
+f. die Angestellten des Amts für Wald und Raumentwicklung des Kantons
+und die Revierförster der Gemeinden.37
 2
 
 Sie haben Verletzungen
@@ -937,8 +870,8 @@ unverzüglich
 der
 
 3
-
 Ausserdem haben alle patentierten Jäger Verletzungen der Jagdvorschriften ohne Verzug der Jagdverwaltung zu melden.
+
 Art. 41
 
 Auskunftspflicht
@@ -952,21 +885,18 @@ Art. 42
 Massnahmen
 
 1
-
 Die Jagdpolizei ist befugt, während der Jagd die Jäger und deren
 Jagdpatente, das erlegte Wild sowie Gewehre, Munition, Rucksäcke,
 Motorfahrzeuge und andere Transportmittel zu kontrollieren. Diese Befugnis
 gilt auch ausserhalb der Jagdzeit gegenüber Personen, welche in
 verdächtiger Art und Weise dem Wild nachstellen.
-
 2
-
 Besteht der Verdacht, dass Jagdvorschriften verletzt worden sind, kann die
 Jagdpolizei Gegenstände beschlagnahmen. Hausdurchsuchungen dürfen
 nur von der Polizei und den Wildhütern vorgenommen werden. Es gelten die
 Bestimmungen der Strafprozessordnung.
-Art. 43
 
+Art. 43
 1
 
 Fallwild
@@ -982,24 +912,20 @@ Art. 44
 Schadenersatz
 
 1
-
 Wer durch ein Jagdvergehen oder eine Übertretung dem Kanton Schaden
 verursacht, hat Ersatz zu leisten.
-
 2
-
 Widerrechtlich erlegtes Wild verfällt dem Kanton und es ist hiefür
 Wertersatz zu leisten.
 
+Jagdverordnung
 3
+
+651.11
 
 Im übrigen gelten die Bestimmungen des Obligationenrechts.
 
-Jagdverordnung
-
 Art. 45
-
-651.11
 
 Präparation und Markierung
 
@@ -1007,9 +933,7 @@ Präparation und Markierung
 
 Wer Tiere geschützter Arten präparieren will, bedarf einer Bewilligung der
 Jagdverwaltung (Art. 5 Abs. 2 JSV).
-
 2
-
 Die Jagdverwaltung kann Aktionen zur Markierung jagdbarer Säugetiere
 und Vögel bewilligen, sofern sie wissenschaftlichen Zwecken, der
 Jagdplanung oder der Erhaltung der Artenvielfalt dienen.
@@ -1024,7 +948,7 @@ Strafbestimmung
 Nach Artikel 7 des kantonalen Jagdgesetzes wird bestraft, wer:
 a. bei einer Anmeldung zur Eignungsprüfung oder bei einem Gesuch um
 Patenterteilung falsche Angaben macht;
-b. eine vorschriftswidrige Jagdwaffe mitführt;35
+b. eine vorschriftswidrige Jagdwaffe mitführt;38
 c. die Jagd ohne Patent ausübt;
 d. die Bestimmungen über die Ausübung der Jagd verletzt;
 e. die Hegepflicht nicht erfüllt;
@@ -1041,54 +965,50 @@ verstösst.
 2
 
 Von jedem rechtskräftigen Strafurteil ist dem zuständigen Departement
-eine Kopie zuzustellen.36
-
+eine Kopie zuzustellen.39
 Art. 47
 
-Entzug oder Verweigerung des Jagdpatentes37
+Entzug oder Verweigerung des Jagdpatentes40
 
 Das Jagdpatent kann von der Jagdverwaltung für ein bis zehn Jahre
-entzogen oder verweigert werden, wenn der Patentbewerber:38
+entzogen oder verweigert werden, wenn der Patentbewerber:41
 a. fahrlässig ein in Art. 17 JSG genanntes Vergehen begangen hat;
 b. gestützt auf Art. 7 des kantonalen Jagdgesetzes oder auf Art. 46 dieser
 Verordnung bestraft wurde.
 
 X. Rechtsschutz
-Art. 4839
+Art. 4842
 
 XI. Übergangs- und Schlussbestimmungen
 Art. 49
+1
 
 Übergangsrecht
-
-1
 
 Von der Eignungsprüfung sind Patentbewerber, die das Jagdpatent vor
 dem Jahre 1961 und zudem in den letzten zehn Jahren vor Inkrafttreten
 dieser Verordnung mindestens einmal besessen haben, befreit.
 
-2
-
-Jäger, die vor 1977 das Obwaldner Jagdpatent erworben haben, werden
-auf Grund der früheren Anerkennung des Luzerner Jagdfähigkeits-
-
 Jagdverordnung
 
 651.11
 
-ausweises, sofern sie die übrigen Voraussetzungen erfüllen, weiterhin zur
+2
+
+Jäger, die vor 1977 das Obwaldner Jagdpatent erworben haben, werden
+auf Grund der früheren Anerkennung des Luzerner Jagdfähigkeitsausweises, sofern sie die übrigen Voraussetzungen erfüllen, weiterhin zur
 Jagdausübung im Kanton zugelassen.
 Art. 50
 
 Aufhebung bisherigen Rechts
 
 Die dieser Verordnung widersprechenden Bestimmungen, insbesondere die
-Jagdverordnung vom 28. Juni 197340, werden aufgehoben.
+Jagdverordnung vom 28. Juni 197343, werden aufgehoben.
 Art. 51
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.41
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.44
 
 1
 
@@ -1132,10 +1052,15 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.41
 39
 40
 41
+42
+43
+44
 
 LB XXI, 173; geändert durch Nachtrag vom 19. November 1998, in Kraft seit 1. März
-1999 (LB XXV, 144), und Nachtrag vom 28. Januar 2005, in Kraft seit 15. März 2005
-(ABl 2005, 164)
+1999 (LB XXV, 144), Nachtrag vom 28. Januar 2005, in Kraft seit 15. März 2005
+(ABl 2005, 164), und das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420)
 SR 922.0
 SR 922.01
 GDB 651.1
@@ -1160,6 +1085,7 @@ Eingefügt durch Nachtrag vom 19. November 1998
 Fassung gemäss Nachtrag vom 19. November 1998
 Geändert durch Nachtrag vom 19. November 1998
 Geändert durch Nachtrag vom 28. Januar 2005
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 27.)
 Geändert durch Nachtrag vom 19. November 1998
 Geändert durch Nachtrag vom 19. November 1998
 Geändert durch Nachtrag vom 19. November 1998
@@ -1169,6 +1095,8 @@ Geändert durch Nachtrag vom 19. November 1998
 Geändert durch Nachtrag vom 19. November 1998
 Geändert durch Nachtrag vom 19. November 1998
 Geändert durch Nachtrag vom 19. November 1998
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 27.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 27.)
 Geändert durch Nachtrag vom 19. November 1998
 Geändert durch Nachtrag vom 19. November 1998
 Geändert durch Nachtrag vom 19. November 1998
