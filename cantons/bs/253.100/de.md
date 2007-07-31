@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "253.100"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/14146/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/14151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3409"
 format: "pdf"
 ---
@@ -81,6 +81,7 @@ Lärmende Tätigkeit während der Nacht . . . . . . . . . . . . . . . . . . . . 
 Ausschank von Alkohol an Betrunkene und Streitigkeiten
 in Wirtschaften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Rauschzustand . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Verkaufsverbot von Tabakwaren an Minderjährige . . . . . . . . . . . . . . . . .
 Glücksspielautomaten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Verkehr mit Gefangenen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Strassenprostitution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -112,10 +113,11 @@ Salonprostitution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 11
 11
 11
+11
 12
 
 1
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
@@ -283,7 +285,7 @@ Inkrafttreten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 22
 
 3
-1. 1. 2007 75
+1. 10. 2008 80
 
 Übertretungsstrafgesetz
 
@@ -327,7 +329,7 @@ Nr. 05.0022.02).
 2)
 
 5
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
@@ -416,7 +418,7 @@ seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 8)
 
 7
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
@@ -502,7 +504,7 @@ Nr. 9278).
 12)
 
 9
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
@@ -554,6 +556,15 @@ Grund zu öffentlichem Ärgernis gibt.
 2
 Die Polizei ist befugt, Zuwiderhandelnde in polizeilichen Gewahrsam zu nehmen, aus welchem sie, sobald die Gefahr weiterer Störungen
 wegfällt, spätestens aber nach 24 Stunden, zu entlassen sind.
+Verkaufsverbot von Tabakwaren an Minderjährige
+§ 35a.14a) Wer Tabakwaren an Minderjährige verkauft. Das Verkaufspersonal ist berechtigt und bei Zweifeln über die Volljährigkeit der
+Kundinnen und Kunden verpflichtet, das Alter mittels einer Ausweisprüfung zu kontrollieren.
+2
+Wer Tabakwaren über Automaten verkauft, es sei denn, die Betreiberin oder der Betreiber kann durch geeignete Kontrollen den Verkauf
+an Minderjährige verunmöglichen.
+3
+Für die vom Gesundheitsdepartement durchzuführenden Kontrollen
+können Testkäufe durch Minderjährige vorgenommen werden.
 Glücksspielautomaten
 § 36.15)
 Verkehr mit Gefangenen
@@ -564,14 +575,18 @@ Der Versuch und die Gehilfenschaft sind strafbar.
 Strassenprostitution
 § 38. Wer sich in erkennbarer Bereitschaft zur Prostitution ausserhalb der von den Behörden bezeichneten geeigneten Örtlichkeiten aufhält und dadurch eine unzumutbare Belästigung der Anwohner veranlasst.
 
-15)
+14a)
 
-§§ 36, 43 und 92 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
+§ 35a eingefügt durch GRB vom 18. 10. 2006 (wirksam seit 1. 8. 2007; Ratschlag Nr. 06.1045.01, Kommissionsbericht Nr. 06.1045.02). Abschn. II dieses
+GRB enthält folgende Übergangsbestimmung: Für die Umsetzung des Verbots des Verkaufs von Tabakwaren über Automaten gilt eine Übergangsfrist
+bis 31. Dezember 2009.
+15)
+§§ 36, 43 und 92 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11.
+2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
 Nr. 05.0022.02).
 
 11
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
@@ -614,7 +629,7 @@ können Ausnahmen bewilligt werden.18)
 § 38a samt Titel beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10.
 1996).
 § 38a Abs. 2: Umbenennung «Polizei- und Militärdepartement des Kantons
-Basel-Stadt» in «Sicherzeitsdepartement des Kantons Basel-Stadt» durch
+Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
 RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
 18)
 § 40 Abs. 4 beigefügt durch GRB vom 13. 9. 1989 (wirksam seit 21. 5. 1990).
@@ -642,7 +657,7 @@ Rheinhäfen und Schiffahrt
 Anordnungen der Hafenverwaltung zuwiderhandelt.
 2
 Wer den Vorschriften über das Fahren auf dem Rhein, über die dazu
-verwendeten Fahrzeuge oder die Strompolizei zuwiderhandelt.
+verwendeten Fahrzeuge oder die Strompolizei19a) zuwiderhandelt.
 Öffentliche Gas-, Wasser- und Elektrizitätseinrichtungen
 § 45. Wer öffentlichen Leitungssystemen widerrechtlich Gas, Wasser
 oder elektrische Energie entnimmt.
@@ -659,11 +674,13 @@ Bestattungs- und Friedhofwesen
 zuwiderhandelt.
 
 19)
+19a)
 
 § 43: Siehe Fussnote 15.
+§ 44 Abs. 2: Jetzt Rheinpolizei.
 
 13
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
@@ -767,13 +784,14 @@ gelten für strafbare Handlungen nach diesem Gesetz.
 22)
 
 § 54a samt Titel eingefügt durch Energiespargesetz vom 30. 6. 1983 (wirksam
-seit 14. 8. 1983).
+seit 14. 8. 1983, SG 772.100).
 § 54b samt Titel eingefügt durch § 52 des Umweltschutzgesetzes vom 13. 3.
-1991 (wirksam seit 1. 1. 1992); Abs. 15 in der Fassung von Abschn. II Ziff. 2 des
-GRB vom 15. 11. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+1991 (wirksam seit 1. 1. 1992, SG 780.100); Abs. 15 in der Fassung von
+Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam seit 1. 1. 2007; Ratschlag
+Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 
 15
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
@@ -817,7 +835,7 @@ Zeichen entfernt oder abändert.
 16
 
 § 56a samt Titel eingefügt durch § 9 des Wassernutzungsgesetzes vom 15. 12.
-1983 (wirksam seit 29. 1. 1984).
+1983 (wirksam seit 29. 1. 1984; SG 771.500).
 
 Übertretungsstrafgesetz
 
@@ -862,7 +880,7 @@ Strafe ist eine Busse bis zu Fr. 20 000.–.24)
 (wirksam seit 30. 6. 2002, SG 291.100).
 
 17
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
@@ -939,7 +957,7 @@ Kaminfeger
 seit 1. 6. 2005, SG 563.100).
 
 19
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
@@ -1033,7 +1051,7 @@ seit 27. 4. 1997); Abs. 2 in der Fassung von § 40 des Waldgesetzes vom 16. 2.
 2000 (wirksam seit 1. 1. 2002, SG 911.600).
 
 21
-1. 1. 2007 75
+1. 10. 2008 80
 
 253.100
 
