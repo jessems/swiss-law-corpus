@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/105701/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/105725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
@@ -963,11 +963,7 @@ hygiène et soins des pieds,
 habituellement nécessaires à l'exercice de la profession de pédicure.
 
 3 L'OMC édicte des directives sur l'évaluation de la formation.
-4 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
-
-surveillance d'un professionnel ou d'une professionnelle pendant au moins deux ans après avoir achevé
-sa formation. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
+4 ... [Abrogé le 13. 6. 2007]
 5 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au moins équivalentes.
 
 2.15 Hygiénistes dentaires
@@ -1108,11 +1104,11 @@ formation à l'intention de la SAP.
 2.18 Acupuncteurs et acupunctrices
 Art. 51
 Activité
-
 Les acupuncteurs et les acupunctrices sont habilités à prendre des mesures prophylactiques, à
 diagnostiquer et à traiter les maladies, les blessures et autres troubles de la santé par l'implantation
 d'aiguilles d'acupuncture.
 Art. 52
+
 Conditions d'octroi de l'autorisation
 1 L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
 2 Le requérant ou la requérante doit en principe avoir achevé une formation d'une durée minimale de trois
@@ -1351,7 +1347,6 @@ Art. 62
 ... [Abrogé le 26. 10. 2005]
 3.1.4 Locaux et installations
 Art. 63
-
 Pharmacies publiques, pharmacies d'hôpitaux et drogueries [Teneur du 26. 10. 2005]
 1 Les locaux et les installations des pharmacies publiques, des pharmacies d'hôpitaux et des drogueries
 
@@ -1432,6 +1427,7 @@ f
 
 sous sa surveillance. [Teneur du 26. 10. 2005]
 3.1.7 Contrôle
+
 Art. 67 [Teneur du 26. 10. 2005]
 1 La personne qui dirige la pharmacie ou la droguerie est responsable de la qualité des produits
 
@@ -1501,7 +1497,6 @@ Réutilisation
 1 Une ordonnance médicale est en principe valable trois mois à compter de la date à laquelle elle a été
 
 établie.
-
 2 Une ordonnance qui est qualifiée d'ordonnance à durée indéterminée est valable un an.
 3 La personne établissant l'ordonnance peut fixer une autre durée de validité ou exclure le renouvellement
 
@@ -1581,7 +1576,6 @@ l'ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim) [RS 812.213
 2 Sont autorisés à utiliser des médicaments non soumis à ordonnance et soumis à ordonnance (art. 27a,
 
 al. 1 et 2 OMéd) les professionnels de la santé suivants:
-
 a
 
 médecins,
@@ -1664,9 +1658,9 @@ autant que l'activité sanitaire en question soit soumise à autorisation en ver
 2 Si une activité sanitaire n'est plus soumise à autorisation selon les termes de la présente ordonnance,
 
 l'autorisation délivrée conformément au droit antérieur perd sa validité.
-
 Art. 89
 Activités nouvellement soumises à autorisation
+
 1 La Commission spécialisée pour les médecines douces élabore à l'intention de la SAP les directives
 
 prévues aux articles 48, alinéa 4, 50, alinéa 4, 52, alinéa 4, 54, alinéa 4 et 56, alinéa 4 d'ici le 1er juin 2003
@@ -1711,7 +1705,9 @@ le chancelier: Nuspliger
 Appendice
 24.10.2001 O
 ROB 01–79; en vigueur dès le 1. 1. 2002
-Modification
-
+Modifications
 26.10.2005 O
+
 ROB 05–124; en vigueur dès le 1. 1. 2006
+13.6.2007 O
+ROB 07–69; en vigueur dès le 1. 8. 2007
