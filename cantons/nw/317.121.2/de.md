@@ -1,17 +1,18 @@
 ---
 jurisdiction: "NW"
 number: "317.121.2"
-title: "Prüfungsreglement der pädagogischen Hochschule Zentralschweiz"
+title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/66091/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12815"
 format: "pdf"
 ---
 
-317.121.2 Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz (PHZPrüfungsreglement)
+317.121.2 Studien- und Prüfungsreglement der Pädagogischen Hochschule
+Zentralschweiz 8 (PHZ-Prüfungsreglement)
 vom 3. Juli 2006 1
-Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
+Der Konkordatsrat der Pädagogischen Hochschule Zentral-schweiz,
 gestützt auf Art. 11 des Konkordats über die Pädagogische Hochschule Zentralschweiz (PHZ-Konkordat) vom 15.
 Dezember 2000 2 sowie auf das Statut der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom 13.
 September 2002 3 ,
@@ -27,7 +28,7 @@ Geltungsbereich
 1 Das Reglement regelt die Voraussetzungen für den Abschluss der Ausbildungen an der Pädagogischen Hochschule
 Zentralschweiz (PHZ), die Zuständigkeiten für Studienentscheide sowie die Modalitäten von Promotions- und
 Prüfungsverfahren.
-2 Das Reglement gilt für folgende Ausbildungsgänge:
+2 Das Reglement gilt für die folgenden Ausbildungsgänge:
 
 a.
 
@@ -35,19 +36,27 @@ Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der Primarsch
 
 b.
 
-Ausbildung zur Lehrperson der Primarschule,
+Ausbildung zur Lehrperson für die Primarschule,
 
 c.
 
-Ausbildung zur Lehrperson der Sekundarstufe I.
+Ausbildung zur Lehrperson für die Sekundarstufe I,
+
+d.
+
+Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik. 8
 
 Art. 2
 
-Anerkennung von Studienleistungen
+Anerkennung von Studienleistungen 8
 
-1 Die Rektorin oder der Rektor einer Teilschule entscheidet über die Anerkennung bereits erbrachter Studienleistungen
-an anderen in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen Rechts.
-2 Die Direktionskonferenz erlässt entsprechende Richtlinien.
+1 Der Direktor oder die Direktorin entscheidet über die Anerkennung bereits erbrachter Studienleistungen an anderen
+in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen Rechts, in Zweifelsfällen unter
+Anhörung der Verantwortlichen der betreffenden Teilschule. Mindestens 60 ECTS-Punkte eines Studiengangs müssen
+in jedem Fall an der PHZ absolviert werden.
+2 Der Entscheid über die Anerkennung von Vorleistungen bereits immatrikulierter Studierender kann an die Leitung des
+Studiengangs delegiert werden.
+3 Die Direktionskonferenz erlässt entsprechende Richtlinien.
 
 Art. 3
 
@@ -63,7 +72,8 @@ A
 
 Hervorragend:
 
-ausgezeichnete Leistungen, nur wenig unbedeutende Fehler
+ausgezeichnete Leistungen, nur wenig unbe-deutende
+Fehler
 
 B
 
@@ -102,13 +112,13 @@ F
 
 Nicht bestanden:
 
-es sind erhebliche Verbesserungen erforderlich
-
 Art. 4
 
 ECTS-Punkte
 
-Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Bachelor- und Masterprüfungselement sowie für die
+es sind erhebliche Verbesserungen erforderlich
+
+Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Ba-chelor- und Masterprüfungselement sowie für die
 Bachelor- und die Masterarbeit ist im jeweiligen Studienplan festgelegt.
 II.
 
@@ -118,9 +128,8 @@ Art. 5
 
 Direktionskonferenz
 
-1 Die Direktionskonferenz ist als Koordinationsorgan verantwortlich für die Anwendung des Prüfungsreglements durch
-die Teilschulen. Insbesondere:
-
+Die Direktionskonferenz ist als Koordinationsorgan verantwortlich für die Anwendung des Prüfungsreglements durch die
+Teilschulen. Insbesondere:
 a.
 
 erlässt sie für jede Ausbildung einen Studienplan und legt diesen dem Konkordatsrat zur Genehmigung vor,
@@ -146,18 +155,10 @@ Teilschulen erfordert.
 
 Art. 6
 
-Rektorat
+Rektorat 8
 
-Im Rahmen der operativen Leitung der Teilschule obliegt der Rektorin oder dem Rektor einer Teilschule bezüglich der
-Ausbildungen insbesondere:
-a.
-
-die Anerkennung bereits erbrachter Studienleistungen und
-
-b.
-
-der Ausschluss von Studierenden von der Ausbildung.
-
+Im Rahmen der operativen Leitung trägt die Rektorin oder der Rektor einer Teilschule die Gesamtverantwortung über die
+an der Teilschule angebotenen Ausbildungen.
 Art. 7
 
 Leiterinnen und Leiter eines Studiengangs
@@ -224,8 +225,8 @@ Examinierende
 
 1 Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelor- und die Masterprüfung ab.
 2 Sie beurteilen oder bewerten im Einvernehmen mit den externen Fachexpertinnen und -experten die von den
-
 Studierenden erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.
+
 Art. 11
 
 Fachexpertinnen und -experten
@@ -254,14 +255,12 @@ Voraussetzungen für dessen erfolgreichen Abschluss fest und gibt sie den Studie
 
 Art. 13
 
-Schlussprüfungen
+Schlussprüfungen 8
 
-Die Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe wird mit der Bachelorprüfung, die
-Ausbildung zur Lehrperson für die Sekundarstufe I mit der Masterprüfung abgeschlossen.
-2.
-
-Grundstudium
-
+Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der Bachelorprüfung,
+die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der
+Masterprüfung abgeschlossen.
+... 8
 Art. 14
 
 Grundsatz
@@ -286,10 +285,8 @@ Konkordatsrat zu genehmigen sind. Die Prüfungskommission legt auf der Grundlage
 Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
 3 Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des Grundjahrs wiederholt werden.
 
-3.
-
-Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I
-
+2. Bachelorprüfung bei der Ausbildung zur Lehrperson der
+Sekundarstufe I
 Art. 16
 
 Grundsatz
@@ -306,7 +303,8 @@ Bestehen der Bachelorprüfung
 Die Bachelorprüfung in der Ausbildung zum Lehrdiplom für die Sekundarstufe I ist bestanden, wenn sämtliche Prüfungen
 mindestens mit dem Leistungswert E gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen können bei der
 Bewertung die Leistungen in den einzelnen Modulen während der Ausbildung berücksichtigt werden.
-4.
+
+3.
 
 Bachelor- und Masterprüfung bei Studienabschluss
 
@@ -318,8 +316,8 @@ Zur Bachelor- oder Masterprüfung gemäss Art. 13 wird zugelassen:
 a.
 
 wer die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module im Rahmen der Ausbildung erfolgreich
-
 absolviert,
+
 b.
 
 sich fristgerecht angemeldet und
@@ -336,12 +334,13 @@ Bachelor- oder Masterarbeit
 wissenschaftlichen Regeln bearbeiten und in schriftlicher Form dokumentieren sowie die Ergebnisse präsentieren und in
 einem kritischen Diskurs begründen können. Die Bachelor- oder Masterarbeit ist Bestandteil der Bachelor- oder
 Masterprüfung.
-2 Die Bachelor- oder Masterarbeit kann als Einzel- oder als Gruppenarbeit verfasst werden. Bei einer Gruppenarbeit
-muss die Leistung der einzelnen Gruppenmitglieder erkennbar sein.
-3 Die Bachelor- oder Masterarbeit wird von den betreuenden Dozierenden und einer weiteren Fachexpertin oder einem
-weiteren Fachexperten bewertet.
-4 Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal überarbeitet oder neu erarbeitet werden. Eine nicht
-fristgerecht eingereichte Bachelor- oder Masterarbeit gilt als nicht bestanden.
+2 Die Bachelor- oder Masterarbeit kann als Einzel- oder Gruppenarbeit verfasst werden. 8
+2 Die Bachelor- und die Masterarbeit werden von der oder dem betreuenden Dozierenden unter Beizug einer weiteren
+
+Fachexpertin oder einem weiteren Fachexperten bewertet. 8
+3 Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal
+überarbeitet oder neu erarbeitet werden. Eine nicht fristgerecht eingereichte Bachelor- oder Masterarbeit gilt als nicht
+bestanden.
 
 Art. 20
 
@@ -361,15 +360,19 @@ Primarstufe,
 c.
 
 im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs "Fach und Unterricht" gemäss Vorgaben der
-Schulleitung für die Ausbildung Kindergarten/Unterstufe,
+Schulleitung für die Kindergarten/Unterstufe,
 
 d.
 
-in Berufspraxis und
+in zwei frei wählbaren Studienbereichen gemäss Studienplan des Masterstudiengangs Schulische Heilpädagogik,
 
 e.
 
-in einem Bereich der Bildungs- und Sozialwissenschaften.
+in Berufspraxis und
+
+f.
+
+in einem Bereich der Bildungs- und Sozialwissenschaften. 8
 
 2 Die Direktionskonferenz kann beschliessen, die Prüfungen auf verschiedene Zeitpunkte während der Ausbildung zu
 verteilen.
@@ -387,10 +390,10 @@ Art. 22
 Diplom, Diplomzusatz und Diplomzeugnis
 
 1 Das Diplom bestätigt das Bestehen der Bachelor- oder Masterprüfung in einem Studiengang der Pädagogischen
-Hochschule Zentralschweiz und die damit verbundene Erteilung der Lehrbefugnis für Kindergarten/Unterstufe, für die
-Primarstufe oder für die Sekundarstufe I. Die Urkunde wird von der PHZ ausgestellt und von der Präsidentin oder dem
-Präsidenten des Konkordatsrats, der Direktorin oder dem Direktor der PHZ und von der Rektorin oder dem Rektor der
-Teilschule unterzeichnet.
+Hochschule Zentralschweiz und die damit verbundene Erteilung der Lehrbefugnis für Kindergarten/Unterstufe und für die
+Primarstufe, für die Sekundarstufe I oder in Schulischer Heilpädagogik. Die Urkunde wird von der PHZ ausgestellt und
+von der Präsidentin oder dem Präsidenten des Konkordatsrats, der Direktorin oder dem Direktor der PHZ und von der
+Rektorin oder dem Rektor der Teilschule unterzeichnet. 8
 2 Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden Anerkennungsreglementen 4 sowie dem
 
 Titelreglement 5 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
@@ -457,14 +460,20 @@ Verwaltungsrechtspflege vom 3. Juli 1972 6 beim Bildungs- und Kulturdepartement 
 begründet Verwaltungsbeschwerde geführt werden.
 2 Die Beschwerdefrist beträgt 20 Tage.
 
+Art. 27b is
+
+Übergangsregelung 8
+
+Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt bis und mit denjenigen Ausbildungen, die im
+Studienjahr 2007/2008 beginnen, kantonal luzernisches Recht.
 Art. 28
 
 Inkrafttreten
 
 1 Dieses Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
 2 Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz
-
 vom 6. Februar 2004 7 aufgehoben.
+
 Endnoten
 1
 
@@ -497,3 +506,7 @@ SRL 040
 7
 
 A 2004, 371; A 2005, 1948
+
+8
+
+Fassung gemäss Konkordatsratsbeschluss vom 4. Juli 2007, A 2007, 1412; in Kraft seit 1. August 2007
