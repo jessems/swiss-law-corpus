@@ -1,50 +1,99 @@
 ---
 jurisdiction: "SH"
 number: "412.102"
-title: "Verordnung über die Gebühren im Berufsbildungswesen"
+title: "Verordnung über die Schul- bzw. Studiengelder und die Gebühren im Berufsbildungswesen"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/72800/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/72802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14409"
 format: "pdf"
 ---
 
 Verordnung
-über die Gebühren im Berufsbildungswesen
-vom 4. Dezember 1990
+über die Schul- bzw. Studiengelder und die Gebühren im Berufsbildungswesen
+vom 10. Juli 2007
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 13 des Gesetzes über den Rechtsschutz in Verwaltungssachen vom 20. September 1971 1),
+gestützt auf Art. 47 bis 50 des Einführungsgesetzes zum Berufsbildungsgesetz vom 8. Mai 2006 und § 70 Abs. 1 der Verordnung zum
+Einführungsgesetz zum Berufsbildungsgesetz vom 28. November 2006,
 verordnet:
-§ 1
-Im Berufsbildungswesen haben die Lehr- und Anlehrbetriebe sowie die Schulen, die Praktikanten und Praktikantinnen ausbilden, folgende
-Gebühren zu entrichten: 2)
-a) für die Genehmigung eines Lehr- oder Anlehrvertrages
-40 Fr.
-b) für die Erteilung der Ausbildungsbewilligung
-für Anlehrlinge und Anlehrtöchter
-100 Fr.
-c) für die Erteilung der Ausbildungsbewilligung
-für Lehrlinge und Lehrtöchter
-100 Fr.
-d) für die Organisation und Durchführung der Lehrabschlussprüfung pro Prüfungskandidat oder -kandidatin
-Diese Gebühr wird bei der Anmeldung zur Lehrabschlussprüfung erhoben. 4)
+§1
+Lehrgänge zur Vorbereitung auf die berufliche Grundbildung
+1 Für Lernende in arbeitsbegleitenden Berufsvorbereitungslehrgängen
 
-150 Fr.
+ohne Vorlehrvertrag und für Lernende in vollzeitlichen
+Berufsvorbereitungslehrgängen wird bei ausserkantonalem Wohnort vorbehältlich einer anwendbaren interkantonalen Vereinbarung ein
+Schulgeld von Fr. 140.-- pro Semesterlektion in Rechnung gestellt. Über Ausnahmen entscheidet das Berufsbildungsamt.
+2 Für nichtberufsspezifisches, allgemeines Schulmaterial wird von Lernenden in arbeitsbegleitenden Berufsvorbereitungslehrgängen ohne
 
-§ 2
-Für die Ausstellung eines Fähigkeitszeugnisses oder Notenausweises im Duplikat werden dem Gesuchsteller 30 Fr. verrechnet.
-§ 3
-1 Diese Verordnung tritt am 1. Januar 1991 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung
+Vorlehrvertrag eine Gebühr von Fr. 200.-- pro Schuljahr erhoben.
+3 Für nichtberufsspezifisches, allgemeines Schulmaterial wird von Lernenden in vollzeitlichen Berufsvorbereitungslehrgängen eine Gebühr in
 
-aufzunehmen.
-2 Sie ersetzt die gleichnamige Verordnung vom 28. Februar 1978.
+der Höhe von Fr. 500.-- pro Schuljahr erhoben.
+4 Die zuständige Schulleitung kann in Härtefällen auf Gesuch hin die Gebühren ganz oder teilweise erlassen.
+
+§2
+Berufliche Grundbildung
+1 Für Lernende mit Vorlehrvertrag wird bei ausserkantonalem Vorlehrort vorbehältlich einer anwendbaren interkantonalen Vereinbarung ein
+
+Schulgeld von Fr. 140.-- pro Semesterlektion in Rechnung gestellt.
+2 Für Lernende mit Lehrvertrag wird bei ausserkantonalem Lehrort ein Schulgeld in Rechnung gestellt, welches bei Fehlen einer anwendbaren
+
+interkantonalen Vereinbarung dem Betrag entspricht, der im betreffenden Kanton für Lernende mit Lehrort im Kanton Schaffhausen in
+Rechnung gestellt wird.
+3 Lernenden gemäss Art. 32 der eidgenössischen Berufsbildungsverordnung wird ein Schulgeld von Fr. 140.-- pro Semesterlektion in Rechnung
+
+gestellt.
+4 Das Berufsbildungsamt kann die Schulgelder gemäss Abs. 1 bis 3 in finanziellen Härtefällen auf Gesuch hin ganz oder teilweise erlassen.
+5 Für nichtberufsspezifisches, allgemeines Schulmaterial wird von allen Lernenden vorbehältlich Abs. 6 eine Gebühr in der Höhe von Fr. 50.--
+
+pro Lehrjahr erhoben.
+6 Für nichtberufsspezifisches, allgemeines Schulmaterial wird von den Lernenden der vollzeitlichen Berufsmittelschule eine Gebühr in der Höhe
+
+von Fr. 200.-- pro Lehrjahr erhoben.
+7 Die zuständige Schulleitung kann die Gebühren gemäss Abs. 5 und 6 in finanziellen Härtefällen auf Gesuch hin ganz oder teilweise erlassen.
+
+§3
+Qualifikationsverfahren
+1 Das Berufsbildungsamt legt jährlich die berufsspezifischen Prüfungspauschalen, bestehend aus den Raum- und Materialkosten, fest. Bei der
+
+Festlegung der Prüfungspauschalen wird ausserordentlichen Abweichungen Rechnung getragen. Die Rechnungsstellung erfolgt jeweils
+spätestens im Oktober nach erfolgter Prüfung.
+2 Für Lernende innerhalb eines Bildungsverhältnisses erfolgt die Rechnungsstellung an den Ausbildungsbetrieb. Lernenden ausserhalb eines
+
+Bildungsverhältnisses wird die berufsspezifische Prüfungspauschale direkt in Rechnung gestellt.
+3 Muss ein gesondertes Qualifikationsverfahren durchgeführt werden, werden den Lernenden zusätzlich zur Prüfungspauschale die
+
+Expertenhonorare und Administrativgebühren in Rechnung gestellt.
+4 Das Berufsbildungsamt kann die Gebühren in Härtefällen auf Gesuch hin ganz oder teilweise erlassen.
+
+§4
+Höhere Berufsbildung
+1 Von Studierenden der Höheren Fachschule für Wirtschaft wird ein Studiengeldbeitrag von Fr. 2'550.-- pro Semester erhoben.
+2 Von Studierenden der Höheren Fachschule für Technik wird ein Studiengeldbeitrag von Fr. 1'800.-- pro Semester erhoben.
+3 Von ausserkantonalen Studierenden der Höheren Fachschule für Wirtschaft und der Höheren Fachschule für Technik wird zusätzlich zu den in
+
+Abs. 1 bzw. Abs. 2 genannten Studiengeldbeiträgen das volle Studiengeld erhoben, sofern nicht der Wohnsitzkanton aufgrund einer
+interkantonalen Vereinbarung den Betrag übernimmt.
+
+4 Von Studierenden der Höheren Fachschule für Pflege wird vorbehältlich interkantonaler Vereinbarungen ein Studiengeldbeitrag von Fr. 250.--
+
+pro Semester erhoben.
+5 Für die Studienabschlussprüfungen an der Höheren Fachschule für Wirtschaft und an der Höheren Fachschule für Technik wird von allen
+
+Studierenden eine Gebühr von Fr. 500.-- erhoben. Die zuständige Schulleitung kann die Gebühren in Härtefällen auf Gesuch hin ganz oder
+teilweise erlassen
+6 Von Studierenden der Höheren Fachschule für Pflege werden keine Prüfungsgebühren erhoben.
+
+§5
+Aufhebung bisherigen Rechts
+
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Gebühren im Berufsbildungswesen vom 4. Dezember 1990 aufgehoben.
+§6
+Inkrafttreten
+1 Diese Verordnung tritt am 1. August 2007 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-Amtsblatt 1990, S. 1253; Rechtsbuch 1964, Nr. 203
-1) SHR 172.200.
-2) Ingress in der Fassung gemäss RRB vom 5. Oktober 1993, in Kraft getreten
-am 1. Januar 1994 (Amtsblatt 1993, S. 1101).
-3) Amtsblatt 1990, S. 1253.
-4) Fassung gemäss RRB vom 13. Februar 2001, in Kraft getreten am 1. Januar
-2002 (Amtsblatt 2001, S. 319).
+Amtsblatt 2007, S. 103
+1) Amtsblatt 2007, S. 1033.
