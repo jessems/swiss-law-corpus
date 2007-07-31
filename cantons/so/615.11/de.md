@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/77012/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/77018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. April 2007)
+KRB vom 24. Oktober 1979 (Stand 1. August 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -1142,6 +1142,21 @@ c) Kontrollen, Zertifikate, usw.
 100–5'000
 50–2'000
 
+bis 8
+
+§ 52 . ) Hundehaltung nach dem Gesetz über das Halten von
+9
+Hunden )
+b) Haltebewilligung für Hunde bestimmter Rassen (§ 4)
+d) Anordnung von Massnahmen (§ 5)
+e) Abgabe von Kontroll- oder Ersatzzeichen (§ 11)
+f) Mahngebühr pro Mahnung
+
+100-1'500
+100-1'500
+20
+50
+
 ________________
 1
 
@@ -1156,6 +1171,10 @@ ________________
 6
 )
 7
+)
+8
+)
+9
 )
 2
 
@@ -1172,6 +1191,9 @@ SR 817.0.
 bis
 § 51 eingefügt am 30. August 1995; GS 93, 635.
 § 52 Fassung vom 2. April 1996; GS 93, 916.
+bis
+§ 52 eingefügt am 7. November 2006.
+BGS 614.71.
 
 13
 
@@ -2692,10 +2714,14 @@ BGS 413.111.
 § 110. Bewilligung zur Eröffnung von Privatschulen
 a) mit gewinnstrebendem Charakter
 b) ohne gewinnstrebenden Charakter
+bis 1
+
+§ 110 . )Wiedererteilung der Unterrichtsberechtigung
 
 Franken
 300–1'000
 100–500
+200 - 1’000
 
 14. Oberämter
 1
@@ -2708,10 +2734,10 @@ Franken
 
 Anordnung zur Aufnahme eines öffentlichen Inventars über
 das Vermögen eines Bevormundeten bei Anordnung oder
-1
+2
 Übernahme der Vormundschaft )
 3
-2
+3
 Beschwerdeentscheide in Vormundschaftssachen )
 
 50–500
@@ -2727,7 +2753,7 @@ Ausweisung aus dem Mietobjekt infolge Kündigung
 50–3'000
 50–500
 
-3
+4
 
 § 113. ... )
 § 114. Beglaubigung oder Einholen einer auswärtigen Beglaubigung
@@ -2742,7 +2768,7 @@ Ausweisung aus dem Mietobjekt infolge Kündigung
 
 50–300
 
-4
+5
 
 § 117. ... )
 § 118. Massnahmen nach der Gesetzgebung über das Halten
@@ -2754,7 +2780,7 @@ Kinderhortes oder einer Spielgruppe
 
 50–200
 
-5
+6
 
 §§ 120–134. ... )
 
@@ -2763,14 +2789,19 @@ ________________
 
 )
 )
+3
 )
 4
 )
 5
 )
+6
+)
 2
-3
 
+bis
+
+§ 110 eingefügt am 27. Juni 2006.
 Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 BGS 413.111.
 § 113 aufgehoben am 25. Juni 1996; GS 93, 999.
@@ -4137,4 +4168,6 @@ Inkrafttreten der Änderungen vom:
 - 22. März 2006 am 1. Jui 2006;
 - 16. Mai 2006 am 1. Januar 2007;
 - 25. Januar 2006 am 1. Januar 2007;
-- 31. Oktober 2006 am 1. April 2007.
+- 27. Juni 2006 am 1. August 2007;
+- 31. Oktober 2006 am 1. April 2007;
+- 7. November 2006 am 1. August 2007.
