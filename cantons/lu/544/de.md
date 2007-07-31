@@ -1,33 +1,31 @@
 ---
 jurisdiction: "LU"
 number: "544"
-title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern für das Schuljahr 2006/2007"
+title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern für das Schuljahr 2007/2008"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/52336/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/52343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
 
 Verordnung
 über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen
-und den Hochschulen des Kantons Luzern für das Schuljahr 2006/2007 (Schulgeldverordnung)
-vom 2. Dezember 2005 *
+und den Hochschulen des Kantons Luzern für das Schuljahr 2007/2008 (Schulgeldverordnung)
+vom 21. November 2006 *
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 4 Absatz 2 und 139 Absatz 3 des Erziehungsgesetzes vom 28. Oktober 1953 1 , auf § 13
-Absatz 1 des Gebührengesetzes vom 14. September 1993 2 , auf die §§ 34 und 35 des Gesetzes über die
-Gymnasialbildung vom 12. Februar 2001 3 , auf die §§ 58 und 78 der Vollzugsverordnung zum Bundesgesetz
-über die Berufsbildung vom 24. Mai 1982 4 , auf § 30 Absatz 4 des Universitätsgesetzes vom 17. Januar 2000
-5
-, auf § 6 Absatz 4 des Gesetzes über die Hochschulen des Kantons Luzern in der Fachhochschule
-Zentralschweiz vom 22. November 1999 6 , auf die §§ 2 Absatz 2 und 55 des Gesundheitsgesetzes vom 29.
-Juni 1981 7 sowie auf § 5 Absatz 2c der Kantonalen Landwirtschaftsverordnung vom 3. November 1998 8 ,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1 , auf die §§ 48 und 49 des
+Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 2 , auf die §§ 34 und 35 des
+Gesetzes über die Gymnasialbildung vom 12. Februar 2001 3 , auf § 30 Absatz 4 des Universitätsgesetzes
+vom 17. Januar 2000 4 sowie auf § 6 Absatz 4 des Gesetzes über die Hochschulen des Kantons Luzern in der
+Fachhochschule Zentralschweiz vom 22. November 1999 5 ,
 auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
 I. Schul- und Studiengelder sowie Gebühren
+
 Es werden folgende Schul- und Studiengelder sowie Gebühren erhoben:
 
 1. Universität Luzern
@@ -36,114 +34,153 @@ a.
 
 Universität Luzern
 – Studiengebühren:
+–
+–
+–
+
+allgemeine Studiengebühr
+Doktorandinnen und Doktoranden
+Hörerinnen und Hörer
+pro
+Semesterwochenstunde
+(max. Fr. 800.– pro Semester)
+– Gebühren für
+Weiterbildungsangebote:
+Diese Gebühren werden je nach
+Dauer und Umfang vom Rektorat im
+Rahmen von 300 bis 45000 Franken
+festgelegt, wobei weitgehende
+Kostendeckung zu erreichen ist.
+– Fakultät I: Nachdiplomstudium
+Berufseinführung
 
 pro
 Semester
-– Allgemeine Studiengebühr
 Fr. 700.–
-– Doktorandinnen und Doktoranden
 Fr. 150.–
-– Hörerinnen
-pro Semesterwochenstunde Fr. 150.–
-und Hörer
-(max. Fr. 800.– pro Semester)
-– Fakultät I: Nachdiplomstudium
-Fr. 280.–
-Berufseinführung
-– Gebühren für Nachdiplomkurse und -studien
-sowie andere Weiterbildungsveranstaltungen:
-Diese Gebühren werden je nach Dauer und
-Umfang vom Rektorat im Rahmen von 300 bis
-45 000 Franken festgelegt, wobei weitgehende
-Kostendeckung zu erreichen ist.
-– Gebühr für Abklärungen im Zusammenhang
-mit Zulassungen:
-Dieser Betrag wird bei anschliessender
-Immatrikulation mit der Studiengebühr
-verrechnet.
+Fr. 150.–
 
-Fr. 100.–
-bis
-Fr. 300.–
+Fr.
+
+280.–
+
+–
 
 b.
 
+Gebühr für Abklärungen im
+Zusammenhang mit Zulassungen:
+
+Dieser Betrag wird bei
+anschliessender Immatrikulation mit
+der Studiengebühr verrechnet.
+– Gebühr für Anmeldung nach Ablauf
+der Immatrikulationsfrist
 Religionspädagogisches Institut
-– Gebühr für Aufnahmeverfahren
-Fr. 515.–
-– Allgemeine
-pro Semester Fr. 750.–
-Studiengebühr
-– Hörerinnen und
-pro Fr. 150.–
-Hörer
+– Gebühr für das Aufnahmeverfahren
+– allgemeine Studiengebühr
+pro Semester
+– Hörerinnen und Hörer
+pro
 Semesterwochenstunde
 (max. Fr. 800.– pro Semester)
-– Gebühren für Nachdiplomkurse und -studien
-sowie andere Weiterbildungsveranstaltungen:
-Diese Gebühren werden je nach Dauer und
-Umfang vom Rektorat der Universität nach
-Anhörung der Institutsleitung im Rahmen von
-300 bis 10 000 Franken festgelegt, wobei
-weitgehende Kostendeckung zu erreichen ist.
+– Gebühren für Weiterbildungsangebote:
+Diese Gebühren werden je nach Dauer
+und Umfang vom Rektorat der Universität
+nach Anhörung der Institutsleitung im
+Rahmen von 300 bis 10000 Franken
+festgelegt, wobei weitgehende
+Kostendeckung zu erreichen ist.
+
+Fr. 100.–
+bis
+Fr.
+
+300.–
+
+Fr.
+
+150.–
+
+Fr.
+Fr.
+
+515.–
+750.–
+
+Fr.
+
+150.–
+
+Fr.
+
+515.–
+
+Fr.
+
+200.–
+
+Fr.
+
+125.–
 
 2. Hochschule für Technik und Architektur
 
 a.
 
+b.
+
 – Gebühr für das Aufnahmeverfahren zu
 Bachelorstudiengängen
 – Gebühr für das Aufnahmeverfahren zum
-Master Studiengang
-Architektur
-
-Fr. 515.–
-
-Fr. 200.–
-Fr. 125.– 9
-
-– Gebühr für die Aufnahmeprüfung in einem
-einzelnen Fach
-b.
-
+Masterstudiengang Architektur
+– Gebühr für die Aufnahmeprüfung in
+einem einzelnen Fach
 Studiengebühren für Bachelor- und
 Diplomstudiengänge:
-– Studierende mit Wohnsitz im Kanton Luzern
-oder in einem Vereinbarungskanton
+– Studierende mit Wohnsitz im Kanton
+Luzern oder in einem
+Vereinbarungskanton
 – Für die übrigen Studierenden werden die
-Gebühren, ausgehend von den entsprechenden
-Tarifen der Fachhochschulvereinbarung, im
-Umfang von 8000 bis 30 000 Franken pro
-Studienjahr festgelegt, wobei weitgehende
-Kostendeckung zu erreichen ist.
+Gebühren, ausgehend von den
+entsprechenden Tarifen der
+Fachhochschulvereinbarung, im Umfang
+von 8000 bis 30000 Franken pro
+Studienjahr festgelegt, wobei
+weitgehende Kostendeckung zu erreichen
+ist.
+Studierende, die ihren Ausbildungsgang
+vor dem Studienjahr 2006/07 begonnen
+haben, werden Studierenden mit
+Wohnsitz im Kanton Luzern oder in
+einem Vereinbarungskanton
+gleichgestellt (Fr. 800.– pro Semester).
 
 pro
 Semester
 Fr. 800.–
 
-Studierende, die ihren Ausbildungsgang vor
-dem Studienjahr 2006/07 begonnen haben,
-werden Studierenden mit Wohnsitz im Kanton
-Luzern oder in einem Vereinbarungskanton
-gleichgestellt (Fr. 800.– pro Semester).
-– Hörerinnen und
-pro Fr. 150.–
-Hörer
+– Hörerinnen und Hörer pro
 Semesterwochenstunde
-(max. Fr. 800.– pro Semester)
-
 c.
 
-Gebühren für Nachdiplomkurse und -studien
-sowie andere Weiterbildungsveranstaltungen:
+Fr.
+
+150.–
+
+(max. Fr. 800.– pro Semester)
+Gebühren für Weiterbildungsangebote:
 Diese Gebühren werden je nach Dauer und
-Umfang von der Schulleitung im Rahmen von 300
-bis 45 000 Franken festgelegt, wobei weitgehende
-Kostendeckung zu erreichen ist.
+Umfang von der Schulleitung im Rahmen
+von 300 bis 45000 Franken festgelegt,
+wobei weitgehende Kostendeckung zu
+erreichen ist.
 
 3. Hochschule für Wirtschaft
 
 a.
+
+b.
 
 Hochschule für Wirtschaft
 – Gebühr für das gesamte Aufnahmeverfahren
@@ -154,71 +191,78 @@ Diplomstudiengänge:
 – Studierende mit Wohnsitz im Kanton
 Luzern oder in einem Vereinbarungskanton
 – Für die übrigen Studierenden werden die
-Gebühren, ausgehend von den entsprechenden
-Tarifen der Fachhochschulvereinbarung, im
-Umfang von 8000 bis 30 000 Franken pro
-Studienjahr festgelegt, wobei weitgehende
+Gebühren, ausgehend von den
+entsprechenden Tarifen der
+Fachhochschulvereinbarung, im Umfang
+von 8000 bis 30000 Franken pro Studienjahr
+festgelegt, wobei weitgehende
 Kostendeckung zu erreichen ist.
-
-Fr. 515.–
-Fr. 125.–
+Studierende, die ihren Ausbildungsgang
+vor dem Studienjahr 2006/07 begonnen
+haben, werden Studierenden mit Wohnsitz
+im Kanton Luzern oder in einem
+Vereinbarungskanton gleichgestellt (Fr.
+800.– pro Semester).
+– Hörerinnen und Hörer
 pro
-Semester
-Fr. 800.–
-
-Studierende, die ihren Ausbildungsgang vor
-dem Studienjahr 2006/07 begonnen haben,
-werden Studierenden mit Wohnsitz im Kanton
-Luzern oder in einem Vereinbarungskanton
-gleichgestellt (Fr. 800.– pro Semester).
-– Hörerinnen und
-pro Fr. 150.–
-Hörer
 Semesterwochenstunde
 (max. Fr. 800.– pro Semester)
-– Gebühren für Nachdiplomkurse und -studien
-sowie andere Weiterbildungsveranstaltungen:
-
-b.
-
+– Gebühren für Weiterbildungsangebote:
 Diese Gebühren werden je nach Dauer und
 Umfang von der Schulleitung im Rahmen von
-300 bis 45 000 Franken festgelegt, wobei
+300 bis 45000 Franken festgelegt, wobei
 weitgehende Kostendeckung zu erreichen ist.
 Höhere Fachschule für Tourismus
 – Gebühr für das gesamte Aufnahmeverfahren
 – Gebühr für die Aufnahmeprüfung in einem
 einzelnen Fach
 – Studiengebühren:
-–
-
-Studierende mit Wohnsitz im Kanton
+– Studierende mit Wohnsitz im Kanton
 Luzern oder in einem Vereinbarungskanton
-– Den übrigen Studierenden wird nebst der
-allgemeinen Studiengebühr eine Gebühr
-auferlegt, welche dem Beitrag der
-Vereinbarungskantone entspricht.
 
-Fr. 515.–
-Fr. 125.–
-pro
-Semester
+Fr.
+Fr.
+
+515.–
+125.–
+
+pro Semester
+Fr.
+
+800.–
+
+Fr.
+
+150.–
+
+Fr.
+Fr.
+
+515.–
+125.–
+
+pro Semester
 Fr. 800.–
 
 –
 
-Hörerinnen und
-Hörer
-
-pro Fr. 150.–
+Den übrigen Studierenden wird nebst der
+allgemeinen Studiengebühr eine Gebühr
+auferlegt, welche dem Beitrag der
+Vereinbarungskantone entspricht.
+– Hörerinnen und Hörer
+pro
 Semesterwochenstunde
-
 (max. Fr. 800.– pro Semester)
-– Gebühren für Weiterbildungsveranstaltungen:
+– Gebühren für Weiterbildungsangebote:
 Diese Gebühren werden je nach Dauer und
 Umfang von der Schulleitung im Rahmen von
-300 bis 45 000 Franken festgelegt, wobei
+300 bis 45000 Franken festgelegt, wobei
 weitgehende Kostendeckung zu erreichen ist.
+
+Fr.
+
+150.–
 
 4. Hochschule für Gestaltung und Kunst
 
@@ -226,167 +270,148 @@ a.
 
 b.
 
-Gebühr für Aufnahmeverfahren:
+Gebühr für das Aufnahmeverfahren:
 – Vorkurs, Grafik
 – Ausbildungsgänge im Tertiärbereich:
 – Anmeldegebühr zum Aufnahmeverfahren
 – Immatrikulationsgebühr
 Studiengebühren:
 – Vorkurs:
-
-Fr. 125.–
-Fr. 125.–
-Fr. 390.–
-
-–
-
-pro
-Semester
-Fr. 800.–
-
-–
-
-pro
-Semester
-Fr. 800.–
-
-Studierende mit Wohnsitz im Kanton
-Luzern oder in einem Vereinbarungskanton
+– Studierende mit Wohnsitz im Kanton Luzern
+oder in einem Vereinbarungskanton
 – Den übrigen Studierenden wird nebst der
 allgemeinen Studiengebühr eine Gebühr
 auferlegt, welche dem Beitrag der
 Vereinbarungskantone entspricht.
-- 10 Fachklasse Grafik:
-Studierende mit Wohnsitz im Kanton
-Luzern oder in einem
+– Hospitantinnen und Hospitanten mit Wohnsitz
+im Kanton Luzern oder in einem
 Vereinbarungskanton
+(anteilmässig)
+max.
+– übrige Hospitantinnen und Hospitanten:
+wie Studierende aus Kantonen, die der
+Fachhochschulvereinbarung nicht beigetreten
+sind
+(anteilmässig)
+– Fachklasse Grafik:
+– Studierende mit Wohnsitz im Kanton Luzern
+oder in einem Vereinbarungskanton
+– Den übrigen Studierenden wird nebst der
+allgemeinen Studiengebühr eine Gebühr
+auferlegt, welche dem Beitrag der
+Vereinbarungskantone entspricht.
+– Bachelor- und Diplomstudiengänge:
+– Studierende mit Wohnsitz im Kanton Luzern
+oder in einem Vereinbarungskanton
+
+Fr.
+
+125.–
+
+Fr.
+Fr.
+
+125.–
+390.–
+
+pro Semester
+Fr. 800.–
+
+Fr.
+
+800.–
+
+Fr.
+
+800.–
+
+Fr.
+
+800.–
 
 –
 
-Den übrigen Studierenden wird nebst
-der allgemeinen Studiengebühr eine
-Gebühr auferlegt, welche dem Beitrag
-der Vereinbarungskantone entspricht
-– Bachelor- und Diplomstudiengänge:
-– Studierende mit Wohnsitz im Kanton
-Fr. 800.–
-Luzern oder in einem Vereinbarungskanton
-– Für die übrigen Studierenden werden die
+c.
+
+Für die übrigen Studierenden werden die
 Gebühren, ausgehend von den entsprechenden
 Tarifen der Fachhochschulvereinbarung, im
-Umfang von 8000 bis 30 000 Franken pro
+Umfang von 8000 bis 30000 Franken pro
 Studienjahr festgelegt, wobei weitgehende
 Kostendeckung zu erreichen ist.
 Studierende, die ihren Ausbildungsgang vor
 dem Studienjahr 2006/07 begonnen haben,
-werden Studierenden mit Wohnsitz im
-Kanton Luzern oder in einem
-Vereinbarungskanton gleichgestellt (Fr. 800.–
-pro Semester).
-
-– Hospitantinnen und Hospitanten mit Wohnsitz
-im Kanton Luzern oder in einem
-Vereinbarungskanton (anteilmässig) max.
-
-Fr. 800.–
-
-– übrige Hospitantinnen und Hospitanten:
-
-c.
-
-wie Studierende aus Kantonen, die der
-Fachhochschulvereinbarung nicht beigetreten
-sind (anteilmässig)
-Gebühren für Nachdiplomkurse und -studien sowie
-andere Weiterbildungsveranstaltungen:
-Diese Gebühren werden je nach Dauer und
-Umfang von der Schulleitung im Rahmen von 300
-bis 45 000 Franken festgelegt, wobei weitgehende
+werden Studierenden mit Wohnsitz im Kanton
+Luzern oder in einem Vereinbarungskanton
+gleichgestellt (Fr. 800.– pro Semester).
+Gebühren für Weiterbildungsangebote:
+Diese Gebühren werden je nach Dauer und Umfang
+von der Schulleitung im Rahmen von 300 bis 45000
+Franken festgelegt, wobei weitgehende
 Kostendeckung zu erreichen ist.
 
-5. Institut für Schulische Heilpädagogik
+5. Zusatzausbildung in Schulischer Heilpädagogik an der Pädagogischen Hochschule Luzern
 
 a.
-
-Zusatzausbildung in Schulischer Heilpädagogik:
-– Gebühr für Aufnahmeverfahren
-– Studiengebühren:
-–
-
 b.
 
-Studierende mit Wohnsitz im Kanton
-Luzern oder in einem Vereinbarungskanton
-– übrige Studierende
-– Hörerinnen und
+Gebühr für das Aufnahmeverfahren
+Studiengebühren:
+– Studierende mit Wohnsitz im Kanton Luzern
+oder in einem Vereinbarungskanton
+– Den übrigen Studierenden wird nebst der
+allgemeinen Studiengebühr eine Gebühr
+auferlegt, welche dem Beitrag der
+Vereinbarungskantone entspricht.
+– Hörerinnen und Hörer
 pro
-Hörer
 Semesterwochenstunde
-Zusatzausbildung in Schulischer Heilpädagogik für
-die Sekundarstufe I:
-– Gebühr für Aufnahmeverfahren
-– Studiengebühren:
-– Studierende mit Wohnsitz im Kanton
-Luzern oder in einem Vereinbarungskanton
-– übrige Studierende
-– Hörerinnen
-pro Semesterwochenstunde
-und Hörer
 
 Fr. 515.–
-pro
-Semester
+pro Semester
 Fr. 2100.–
-Fr. 8900.–
-Fr. 150.–
-
-Fr. 205.–
-Fr. 810.–
-Fr. 1650.–
-Fr. 150.–
-
-6. Gymnasien, Maturitätsschule für Erwachsene, Fachmittelschulen und Wirtschaftsmittelschulen
-
-a.
-
-Gymnasien, Fachmittelschulen und
-Wirtschaftsmittelschulen
-– Gebühr für Aufnahmeverfahren
-– Fachmittelschulen und
-Wirtschaftsmittelschulen
-– Musik und Tanz in Sport- und
-Musikklassen
-– Schulgelder:
-–
-
-Lernende mit Wohnsitz im Kanton Luzern
-oder in einem Vereinbarungskanton, nach
-erfülltem 9. Schuljahr
 
 Fr.
 
-65.–
+150.–
 
 Fr.
 
 160.–
 
-pro
-Schuljahr
-Fr. 355.–
+6. Gymnasien und Maturitätsschule für Erwachsene
 
-–
+a.
+
+Gymnasien:
+– Gebühr für Aufnahmeverfahren für Musik und
+Tanz in Sport- und Musikklassen
+– Schulgelder:
+– Lernende mit Wohnsitz im Kanton Luzern
+oder in einem Vereinbarungskanton, nach
+erfülltem 9. Schuljahr
+– Den übrigen Lernenden wird nebst dem
+allgemeinen Schulgeld eine Gebühr
+auferlegt, welche dem Beitrag der
+Vereinbarungskantone entspricht.
+Lernende, die ihren Ausbildungsgang vor
+dem Schuljahr 2007/08 begonnen haben,
+bezahlen Fr. 10500.–.
+
+pro Schuljahr
+Fr. 360.–
+
 –
 
 b.
 
-übrige Lernende
+c.
+
 Instrumental- oder Gesangsunterricht pro
 Lektion von 40 Minuten (bei anderer
-Lektionsdauer im Verhältnis; exkl. allfällige
-Instrumentenmiete):
+Lektionsdauer im Verhältnis;
+exkl. allfällige Instrumentenmiete):
 – obligatorisches Instrument oder Gesang
-
 (nach Erfüllen der obligatorischen
 Schulzeit)
 – erstes freiwilliges Instrument oder
@@ -397,8 +422,9 @@ Gesang
 Lernende von Musikklassen (exkl. allfällige
 Instrumentenmiete)
 – obligatorisches Instrument oder Gesang
-pro Lektion von 60 Minuten (nach
-Erfüllen der obligatorischen Schulzeit)
+pro Lektion von 60 Minuten
+(nach Erfüllen der obligatorischen
+Schulzeit)
 – freiwilliger Instrumental- oder
 Gesangsunterricht pro Lektion von 40
 Minuten (bei anderer Lektionsdauer im
@@ -411,38 +437,32 @@ Gesang
 – Für Lernende von Musikklassen bleiben
 für den Besuch von weiteren Musikfächern
 an der Musikhochschule Luzern besondere
-Anordnungen vorbehalten
+Anordnungen vorbehalten.
 – Mahlzeitenbeiträge (hauswirtschaftlicher
 Unterricht)
 pro Jahreskurs
 Maturitätsschule für Erwachsene:
-– Gebühr für Aufnahmeverfahren
+– Gebühr für das Aufnahmeverfahren
 – Schulgelder:
-–
-
-c.
-
-Studierende mit Wohnsitz im Kanton
+– Studierende mit Wohnsitz im Kanton
 Luzern oder in einem Vereinbarungskanton
-– übrige Studierende
+– Den übrigen Studierenden wird nebst dem
+allgemeinen Schulgeld eine Gebühr
+auferlegt, welche dem Beitrag der
+Vereinbarungskantone entspricht.
+Studierende, die ihren Ausbildungsgang
+vor dem Schuljahr 2007/08 begonnen haben,
+bezahlen Fr. 6400.–.
 Passerellen-Lehrgang für Inhaberinnen und
 Inhaber
 einer Berufsmaturität
-– Gebühr für Aufnahmeverfahren
+– Gebühr für das Aufnahmeverfahren
 – Schulgelder:
 –
 
-d.
-
 Studierende mit Wohnsitz im Kanton
 Luzern oder in einem Vereinbarungskanton
-
 (im Wiederholungsfall: Fr. 1000.–)
-– übrige Studierende
-Pensionsgelder an der Kantonalen Mittelschule
-Seetal:
-
-Fr. 10500.–
 
 Fr.
 
@@ -469,137 +489,87 @@ Fr.
 135.–
 
 Fr. 125.–
-pro
-Semester
-Fr. 610.–
-Fr. 6400.–
+pro Semester
+Fr. 620.–
 
 Fr. 125.–
-pro
-Semester
-Fr. 610.–
+pro Semester
+Fr.
 
-Fr. 6400.–
+620.–
 
-– Vollpension:
-– Studierende mit Wohnsitz im Kanton
-Luzern
-– übrige Studierende
-– nur Logis
+–
 
-Fr. 7675.–
-Fr. 9950.–
-Fr. 5950.–
+Den übrigen Studierenden wird nebst dem
+allgemeinen Schulgeld eine Gebühr
+auferlegt, welche dem Beitrag der
+Vereinbarungskantone entspricht.
+Studierende, die ihren Ausbildungsgang
+vor dem Schuljahr 2007/08 begonnen haben,
+bezahlen Fr. 6400.–.
 
-7. Kantonale Mittelschule Seetal, Pädagogisches Ausbildungszentrum Musegg (seminaristische Ausbildung)
+7. Fachmittelschulen und Wirtschaftsmittelschulen
 
 a.
-
 b.
 
+Gebühr für das Aufnahmeverfahren
 Schulgelder:
-– Studierende mit Wohnsitz im Kanton Luzern
-oder in einem Vereinbarungskanton
-– übrige Studierende
-– Instrumental- oder Gesangsunterricht (exkl.
+– Lernende mit Wohnsitz im Kanton
+Luzern oder in einem
+Vereinbarungskanton
+– Den übrigen Lernenden wird nebst dem
+allgemeinen Schulgeld eine Gebühr
+auferlegt, welche dem Beitrag der
+Vereinbarungskantone entspricht.
+Lernende, die ihren Ausbildungsgang vor
+dem Schuljahr 2007/08 begonnen haben,
+bezahlen Fr. 10500.–.
+– Instrumental- oder Gesangsunterricht pro
+Lektion von 40 Minuten (bei anderer
+Lektionsdauer im Verhältnis; exkl.
 allfällige Instrumentenmiete):
-– obligatorisches Instrument oder Gesang
-pro Lektion von 30 Minuten
-– freiwilliger Instrumental- oder
-Gesangsunterricht pro Lektion von 40
-Minuten (bei anderer Lektionsdauer im
-Verhältnis)
-– erstes Instrument oder Gesang:
-Einzelunterricht
-zwei und mehr Studierende
-– zweites Instrument oder Gesang:
-Einzelunterricht
-zwei und mehr Studierende
-Pensionsgelder an der Kantonalen Mittelschule
-Seetal:
-– Vollpension:
-– Studierende mit Wohnsitz im Kanton
-Luzern
-– übrige Studierende
-– nur Logis
+– obligatorisches Instrument oder
+Gesang
+– erstes freiwilliges Instrument oder
+Gesang
+– zweites freiwilliges Instrument oder
+Gesang
 
-pro
-Schuljahr
-Fr. 355.–
-Fr. 9800.–
-unentgeltlich
+Fr.
+65.–
+pro Schuljahr
+Fr. 360.–
 
-Fr. 875.–
-Fr. 475.–
+Fr.
+
+200.–
+
+Fr.
+
+875.–
+
 Fr. 2100.–
-Fr. 1100.–
-
-Fr. 7675.–
-Fr. 9950.–
-Fr. 5950.–
 
 8. Bildungszentrum für Hauswirtschaft
 
 a.
-
-Nachholbildung Hauswirtschafter/in:
-– Gebühr für Aufnahmeverfahren:
-– gesamter Lehrgang mit Abschluss
-Fähigkeitszeugnis
-– pro Modul
-– Validierung des Nachweisdossiers:
-– Grundgebühr
-– pro Modul
-– Schulgelder theoretischer berufskundlicher
-Unterricht:
-
-Fr.
-450.–
-Fr. 75.–
-Fr.
-100.–
-Fr. 50.–
-
-–
-
-Absolventinnen und
-Absolventen mit Wohnsitz
-im Kanton Luzern oder in
-einem Vereinbarungskanton
-
-pro Halbtag Fr. 30.–
-
-–
-
 b.
 c.
 
-übrige Absolventinnen und
-pro Halbtag
-Absolventen
-– Schulgelder praktisch orientierter Unterricht:
-– Absolventinnen und
-Absolventen mit Wohnsitz
-im Kanton Luzern oder in
-einem Vereinbarungskanton
-pro Halbtag
-– übrige Absolventinnen und
-pro Halbtag
-Absolventen
-Unterkunft und Verpflegung, Montag bis Freitag,
-ohne Nachtessen
+Nachholbildung
+s. Abschnitt 11g
+Unterkunft und Verpflegung,
+Montag bis Freitag, ohne Nachtessen
 pro Woche
 Weiterbildungsangebote:
-
-Fr. 35.–
-
-Fr. 40.–
-Fr. 45.–
-Fr. 165.–
-
 werden je nach Kursprogramm und -dauer von
 der Schulleitung festgesetzt, wobei
 Kostendeckung zu erreichen ist.
+
+Fr.
+
+165.–
 
 9. Landwirtschaftliche Bildungs- und Beratungszentren und Milchwirtschaftliches Bildungszentrum
 
@@ -612,7 +582,8 @@ d.
 
 e.
 
-Anmelde- bzw. Einschreibegebühr
+Anmelde- bzw.
+Einschreibegebühr
 pro Kurs
 Schulgelder:
 – an landwirtschaftlichen Schulen
@@ -621,107 +592,35 @@ pro Semester
 1 und 2
 pro Modul
 Unterkunft und Verpflegung:
-
-Fr. 100.–
-Fr. 325.–
-Fr. 120.–
-pro
-Woche
-Fr. 165.–
-Fr. 50.–
-Fr. 70.–
-
 – intern
 – extern für Lernende (Mittagessen)
 – extern für Berufsleute (Mittagessen)
 Gebühren für Weiterbildungsveranstaltungen:
-Diese Gebühren werden je nach Dauer und Umfang
-von der Schulleitung im Rahmen von 300 bis 10 000
-Franken festgelegt, wobei weitgehende
-Kostendeckung zu erreichen ist.
-Beitrag Lehrbetrieb:
-pro Auszubildenden und
-pro Fr. 275.–
-Auszubildende
-Schuljahr
-
-10. Ausbildungszentrum für Gesundheitsberufe Luzern
-
-a.
-b.
-
-Gesundheits- und Krankenpflege Diplomniveau
-II, Pflegeassistenz:
-– Anmeldegebühr
-Diplomausbildungen Höhere Fachschule:
-– Anmeldegebühr
-
-Fr. 160.–
-Fr. 500.–
-
-Die Gebühr wird bei definitivem Eintritt in
-die Höhere Fachschule an die Studiengebühren
-des ersten Semesters angerechnet.
-– Studiengebühren:
-–
-
-Studierende mit Wohnsitz im Kanton
-Luzern oder in einem Vereinbarungskanton
-– Den übrigen Studierenden wird nebst der
-allgemeinen Studiengebühr eine Gebühr
-auferlegt, welche dem Beitrag der
-Vereinbarungskantone entspricht.
-
-pro
-Semester
-Fr. 800.–
-
-11. Berufsfachschulen
-
-Durch die Berufsfachschulen sind zu erheben
-a.
-vom Lehrbetrieb:
-pro Auszubildende und Auszubildenden pro
-Schuljahr
-b.
-vom Lehrortskanton:
-Ansätze und Fälligkeit des Schulgeldes für den
-beruflichen Unterricht von Auszubildenden mit
-ausserkantonalem Lehrort richten sich nach der
-interkantonalen Vereinbarung über Beiträge der
-Kantone an Schul- und Ausbildungskosten in der
-Berufsbildung (Berufsschulvereinbarung); von
-Lehrortskantonen, die die Berufsschulvereinbarung
-nicht unterzeichnet haben, wird ein Beitrag
-erhoben, wie er von diesen selbst bzw. ihren
-Schulen in Rechnung gestellt wird, mindestens
-aber in der Höhe des Beitrags der
-Berufsschulvereinbarung.
-c.
-von Auszubildenden ohne
-pro
-Lehrvertrag
-Jahreslektion
-Der Besuch einzelner Fächer zwecks Repetition
-der Lehrabschlussprüfung ist kostenlos.
-d.
-von Studierenden der Berufsmittelschulen für
-Berufsleute:
-– Studierende mit Wohnsitz im Kanton Luzern
-oder in einem Vereinbarungskanton
-– übrige Studierende:
-– Vollzeitstudium
-– Teilzeitstudium
-e.
-von Auszubildenden:
-Gebühr für Aufnahmeverfahren an
-Berufsmittelschulen
-f.
-Gebühren für Weiterbildungsveranstaltungen:
 Diese Gebühren werden je nach Dauer und
-Umfang von der Schulleitung im Rahmen von 300
-bis 10 000 Franken festgelegt, wobei weitgehende
-Kostendeckung zu erreichen ist.
+Umfang von der Schulleitung im Rahmen von
+300 bis 10000 Franken festgelegt, wobei
+weitgehende Kostendeckung zu erreichen ist.
+Beitrag Lehrbetrieb:
+pro Auszubildenden und Auszubildende
+pro
+Schuljahr
+
+Fr.
+
+100.–
+
+Fr.
+
+330.–
+
+Fr.
+
+120.–
+
+pro Woche
+Fr. 165.–
+Fr. 50.–
+Fr. 75.–
 
 Fr.
 
@@ -729,17 +628,161 @@ Fr.
 
 Fr.
 
-410.–
+160.–
 
 Fr.
 
-640.–
+500.–
 
-Fr. 10500.–
-Fr. 5300.–
-Fr. 65.–
+10. Ausbildungszentrum für Gesundheitsberufe Luzern
+
+a.
+b.
+
+Pflegeassistenz:
+– Anmeldegebühr
+Diplomausbildungen Höhere Fachschule:
+– Anmeldegebühr
+Die Gebühr wird bei definitivem Eintritt in die
+Höhere Fachschule an die Studiengebühren des
+ersten Semesters angerechnet.
+– Studiengebühren:
+– Studierende mit Wohnsitz im Kanton
+Luzern oder in einem Vereinbarungskanton
+– Den übrigen Studierenden wird nebst der
+allgemeinen Studiengebühr eine Gebühr
+auferlegt, welche dem Beitrag der
+Vereinbarungskantone entspricht.
+– Dossierprüfung/Equivalenzverfahren
+
+pro Semester
+Fr. 800.–
+
+Fr.
+
+300.–
+
+11. Berufsfachschulen
+
+Durch die Berufsfachschulen sind zu erheben
+a.
+
+vom Lehrbetrieb:
+pro Lernende und Lernenden
+
+pro Schuljahr
+
+Fr.
+
+275.–
+
+b.
+
+c.
+
+d.
+
+e.
+
+f.
+
+g.
+
+vom Lehrortskanton:
+Ansätze und Fälligkeit des Schulgeldes für den beruflichen
+Unterricht von Auszubildenden mit ausserkantonalem
+Lehrort richten sich nach der Interkantonalen Vereinbarung
+über die Beiträge an die Ausbildungskosten in der
+beruflichen Grundbildung (Berufsfachschulvereinbarung);
+von Lehrortskantonen, die die Berufsfachschulvereinbarung
+nicht unterzeichnet haben, wird ein Beitrag erhoben, wie er
+von diesen selbst bzw. ihren Schulen in Rechnung gestellt
+wird, mindestens aber in der Höhe des Beitrags der
+Berufsfachschulvereinbarung.
+von Lernenden ohne Lehrvertrag:
+– Hospitantinnen und Hospitanten (Besuch einzelner
+Fächer, max. 7 Jahreslektionen)
+– Lernende ohne Abschluss auf Sekundarstufe II, mit
+Wohnsitz im Kanton Luzern
+– übrige Lernende
+pro Jahreslektion
+– Repetentinnen und Repetenten:
+Der Besuch einzelner Fächer zwecks Repetition der
+Lehrabschlussprüfung oder der BerufsmaturaAbschlussprüfung ist kostenlos.
+von Studierenden der Berufsmittelschulen für Berufsleute:
+Die Beiträge für Studierende mit Wohnsitz ausserhalb des
+Kantons Luzern richten sich nach den anwendbaren
+Schulgeldvereinbarungen.
+von Lernenden:
+– Vorbereitungskurs auf die Aufnahmeprüfung an
+Berufsmittelschulen
+– Gebühr für die Aufnahmeprüfung an Berufsmittelschulen
+Gebühren für Weiterbildungsveranstaltungen:
+Diese Gebühren werden je nach Dauer und Umfang von der
+Schulleitung im Rahmen von 300 bis 10000 Franken
+festgelegt, wobei weitgehende Kostendeckung zu erreichen
+ist.
+Nachholbildung:
+– Gebühr für Aufnahmeverfahren:
+– gesamter Lehrgang mit Abschluss Fähigkeitszeugnis:
+– Lernende ohne Abschluss auf Sekundarstufe II
+– Lernende mit Abschluss auf Sekundarstufe II
+– einzelne Module
+pro Modul
+– Beratung für Anerkennungsverfahren:
+Fachliche Unterstützung für das Erstellen des Dossiers
+pro Stunde
+– Berufskundlicher Unterricht inkl. allgemein bildender
+Unterricht:
+– Lernende ohne Abschluss auf Sekundarstufe II, mit
+Wohnsitz im Kanton Luzern
+– übrige Lernende
+– pro Semesterlektion
+– einzelne Module: pro Modul
+– bis 25 Lektionen
+– 26–40 Lektionen
+– ab 41 Lektionen
+
+unentgeltlich
+Fr.
+
+400.–
+
+Fr.
+
+80.–
+
+Fr.
+
+65.–
+
+Fr.
+Fr.
+Fr.
+
+200.–
+450.–
+75.–
+
+Fr.
+
+100.–
+
+unentgeltlich
+Fr.
+
+200.–
+
+Fr.
+Fr.
+Fr.
+
+200.–
+400.–
+600.–
 
 II. Prüfungs-, Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren
+
 Für die Durchführung von Prüfungen und das Ausfertigen von Diplomen, Zeugnissen, Zertifikaten und
 Bescheinigungen werden folgende Gebühren erhoben:
 
@@ -750,15 +793,13 @@ a.
 b.
 
 c.
+
 d.
 e.
 f.
 
 g.
-
 h.
-i.
-j.
 
 Universität Luzern (inkl. Religionspädagogisches
 Institut):
@@ -768,7 +809,6 @@ Institut):
 insgesamt maximal Fr. 420.–
 – Master-Diplomprüfungen, pro Semester
 insgesamt maximal Fr. 210.–
-– Lizenziatsprüfung
 – Doktorat
 – Fakultät I: Nachdiplomstudium
 Berufseinführung
@@ -786,67 +826,92 @@ Hochschule für Wirtschaft:
 Hochschule für Gestaltung und Kunst:
 – Diplomprüfung
 – Modulendprüfung: pro ECTS-Punkt
-Institut für Schulische Heilpädagogik:
-– Zusatzausbildung in Schulischer
-Heilpädagogik
+Zusatzausbildung in Schulischer Heilpädagogik
+an der Pädagogischen Hochschule Luzern
 Gymnasien und Maturitätsschule für Erwachsene:
 – Maturitätsprüfung
 – Diplomprüfung
 – Sprachprüfung
 – Ergänzungsprüfung Passerellen-Lehrgang
-Lehrerinnen- und Lehrerseminare:
-– 1. Teilprüfung zum Primarlehrdiplom
-– 2. Teilprüfung zum Primarlehrdiplom
-– übrige Diplomprüfungen
-Bildungszentrum für Hauswirtschaft:
-– Praktische Prüfung
+Berufsfachschulen: Nachholbildung
 – Modulprüfung ohne Unterrichtsbesuch
-Fachmittelschulen (nach EDK-Reglement):
-– Qualifikationsverfahren
 alle übrigen Diplomprüfungen
-Im Fall eines Rückzugs der Anmeldung nach
-Ablauf der Anmeldefrist wird die Gebühr nicht
-zurückbezahlt.
 
-Fr. 230.–
-Fr. 230.–
-Fr. 70.–
-Fr. 70.–
-Fr. 230.–
-Fr. 120.–
-Fr. 120.–
-Fr. 230.–
-Fr. 120.–
-Fr. 100.–
-Fr. 250.–
-Fr. 250.–
-Fr. 5.–
-Fr. 250.–
-Fr. 5.–
-Fr. 250.–
-Fr. 5.–
-Fr. 635.–
-Fr. 250.–
-Fr. 250.–
-Fr. 250.–
-Fr. 250.–
-Fr. 250.–
-Fr. 250.–
-Fr. 290.–
-Fr. 250.–
-Fr. 125.–
-Fr. 250.–
-Fr. 250.–
+Fr.
+Fr.
+Fr.
+
+230.–
+230.–
+70.–
+
+Fr.
+
+70.–
+
+Fr.
+Fr.
+
+120.–
+120.–
+
+Fr.
+
+230.–
+
+Fr.
+Fr.
+
+120.–
+100.–
+
+Fr.
+Fr.
+Fr.
+
+250.–
+250.–
+5.–
+
+Fr.
+Fr.
+
+250.–
+5.–
+
+Fr.
+Fr.
+Fr.
+
+250.–
+5.–
+635.–
+
+Fr.
+Fr.
+Fr.
+Fr.
+
+250.–
+250.–
+250.–
+250.–
+
+Fr.
+Fr.
+
+125.–
+250.–
+
+Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist wird die Gebühr nicht zurückbezahlt.
 
 2. Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren
 
 a.
-
 b.
 c.
 d.
 
-– Lizenziat
 – Doktorat
 – Universität Luzern, Fakultät I:
 Nachdiplomstudium Berufseinführung
@@ -855,29 +920,44 @@ Fachmittelschulausweise, Maturitäts-,
 Berufsmaturitäts- und Fachmaturitätszeugnisse
 Bescheinigung über abgelegte Prüfungen
 Nachträgliche Ausstellung von Duplikaten:
-– Semesterzeugnisse
-pro Stück
-– Maturitäts-, Berufsmaturitäts- und
-Diplomzeugnisse, Zertifikate
+– Semesterzeugnisse pro Stück
+– alle übrigen Diplomzeugnisse, Zertifikate,
+Fachmittelschulausweise, Maturitäts-,
+Berufsmaturitäts- und Fachmaturitätszeugnisse
 
-Fr. 400.–
-Fr. 220.–
-Fr. 110.–
-Fr. 220.–
-Fr. 100.–
-Fr. 50.–
-Fr. 100.–
+Fr.
+
+220.–
+
+Fr.
+Fr.
+
+110.–
+220.–
+
+Fr.
+
+100.–
+
+Fr.
+Fr.
+
+50.–
+100.–
 
 III. Allgemeine Bestimmungen
-1. Der Aufenthalt während des Studiums gilt nicht als Wohnsitz im Sinn dieses Beschlusses. Als Wohnsitz
-gilt der Ort dauernden Verbleibens, bei unmündigen Lernenden und Studierenden der Wohnsitz der
-gesetzlichen Vertreterinnen und Vertreter.
-2. In den Schul- und Studiengeldern sind die Kosten der Lehrmittel, Schulmaterialien, Fotokopien,
-Exkursionen, Schullager usw. nicht enthalten. Sie werden von den Schulleitungen in Rechnung gestellt. Für
-die Gymnasien und die Maturitätsschule für Erwachsene bleibt § 39 der Verordnung zum Gesetz über die
-Gymnasialbildung vom 19. Juni 200111 vorbehalten.
-3. Für Spezialangebote (Freikurse, Freifächer) können die Schulleitungen ein Kursgeld von höchstens 80
-Franken erheben. 12
+
+1. Als Wohnsitz im Sinn dieser Verordnung gilt bei mündigen Lernenden und Studierenden der
+stipendienrechtliche Wohnsitz, bei unmündigen Lernenden und Studierenden der zivilrechtliche Wohnsitz
+der gesetzlichen Vertreterinnen und Vertreter. Als Wohnsitz gilt auch ein unter der Schulgeldverordnung für
+das Schuljahr 2006/2007 begründeter Wohnsitz.
+2. In den Schul- und Studiengeldern sind die Kosten der persönlichen Lehrmittel, Schulmaterialien,
+Fotokopien, Exkursionen, Schullager usw. nicht enthalten. Sie werden von den Schulleitungen in Rechnung
+gestellt. Vorbehalten bleiben § 39 der Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni
+2001 6 sowie § 33 der Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni
+2006 7 .
+3. Für Spezialangebote (Freikurse, Freifächer) können die Schulleitungen ein Kursgeld oder eine
+Einschreibegebühr von höchstens 80 Franken erheben.
 4. Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden einen Beitrag von
 höchstens 30 Franken pro Jahr für einen Fonds zur Deckung von Schäden aus Diebstählen und
 Entwendungen in den Schulgebäuden, aus Beschädigungen von Brillen im Turn- und Sportbetrieb, aus
@@ -892,84 +972,45 @@ beziehungsweise Ende Februar in Rechnung zu stellen; die Prüfungs- und Diplomge
 Bildungs- und Kulturdepartement zu überweisen. Die Gebühr für ein Aufnahmeverfahren ist separat in
 Rechnung zu stellen und zu begleichen. Die Universität Luzern und die Hochschulen der Fachhochschule
 Zentralschweiz erheben die Schul- und Studiengelder sowie die Gebühren auf eigene Rechnung.
+
 7. Lernende und Studierende, welche den Nachweis über die termingerechte Bezahlung der Gebühren für
 Aufnahmeverfahren und Prüfungen nicht erbringen, können von den Schulleitungen abgewiesen werden.
 8. Ausserkantonale Lernende und Studierende, die erst auf Beginn des zweiten Semesters in die Schule
 eintreten, haben nur die Hälfte des pro Schuljahr festgelegten Schul- oder Studiengeldes zu bezahlen.
 Versicherungsprämien und Beiträge sind voll zu leisten. Bei Austritt vor Beginn des zweiten Semesters wird
 die Hälfte des Schul- oder Studiengeldes rückerstattet.
-
 9. Die Schul- und Studiengelder, einschliesslich jener für den Instrumentalunterricht, werden auch
 geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung
 der Schule erfolgt.
-10. In Härtefällen können die Rektorate der Hochschulen und der Universität Zahlungspflichtigen das Schulund Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt
-diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei
+10.
+In Härtefällen können die Rektorate der Hochschulen und der Universität Zahlungspflichtigen das
+Schul- und Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen
+liegt diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei
 ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Beim freiwilligen
 Instrumental- und Gesangsunterricht können die Schulleitungen das Schulgeld anteilsmässig erlassen, wenn
 besondere Gründe (Relegation, Schulaustritt, Arztzeugnis usw.) vorliegen. Dem Bildungs- und
 Kulturdepartement ist von jedem Erlass Kenntnis zu geben. Werden Sozialhilfe, Stipendien oder
 Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht
-erlassen werden. 12
-11. Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme gelten die
+erlassen werden.
+11.
+Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme gelten die
 Studiengeldregelungen der entsprechenden Abkommen.
 
 IV. Schlussbestimmungen
-Die Verordnung tritt auf Beginn des Schul- beziehungsweise des Studienjahres 2006/2007 in Kraft. Sie ist zu
+Die Verordnung tritt auf Beginn des Schul- beziehungsweise des Studienjahres 2007/2008 in Kraft. Sie ist zu
 veröffentlichen.
 
-Luzern, 2. Dezember 2005
+Luzern, 21. November 2006
 
 Im Namen des Regierungsrates
-Der Schultheiss: Max Pfister
+Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
-* G 2005 468
-1 SRL Nr. 400
-2 SRL Nr. 680
+* G 2006 341
+1 SRL Nr. 680
+2 SRL Nr. 430
 3 SRL Nr. 501
-4 SRL Nr. 425
-5 SRL Nr. 539
-6 SRL Nr. 520a
-7 SRL Nr. 800
-8 SRL Nr. 903
-9 Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 bzw. dem 1. Oktober 2006 (G 2006 168).
-10 Eingefügt durch Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 bzw. dem 1. Oktober 2006 (G 2006 168).
-11 SRL Nr. 501
-12 Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 bzw. dem 1. Oktober 2006 (G 2006 168).
-
-Tabelle der Änderungen der Schulgeldverordnung vom 2. Dezember 2005 (G 2005 468)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-13. 6. 06
-
-—
-
-G 2006 168
-
-Teile I und III
-
-geändert
-
-1
+4 SRL Nr. 539
+5 SRL Nr. 520a
+6 SRL Nr. 502
+7 SRL Nr. 432
