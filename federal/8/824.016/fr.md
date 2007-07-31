@@ -4,8 +4,8 @@ sr: "824.016"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/772"
 title: "Ordonnance du 5 décembre 2003 sur la procédure d'admission au service civil"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/772/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-772-20040101-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/772/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-772-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la procédure d’admission au service civil
 
 824.016
 
-du 5 décembre 2003 (Etat le 27 avril 2004)
+du 5 décembre 2003 (Etat le 1er août 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 17, al. 2, et 79, al. 1, de la loi du 6 octobre 1995 sur le service civil
@@ -73,7 +73,8 @@ sans arme a été rejetée
 
 Les personnes dont le rejet de la demande de service militaire sans arme est entré en
 force moins de trois mois avant la prochaine période de service militaire, ne sont pas
-tenues d’entrer en service si elles déposent leur demande d’admission au service civil avant l’entrée en service.
+tenues d’entrer en service si elles déposent leur demande d’admission au service
+civil avant l’entrée en service.
 
 Section 2
 
@@ -100,25 +101,41 @@ Demandes en relation avec de longues périodes de service militaire
 L’organe d’exécution et la commission d’admission examinent en priorité les
 demandes déposées pendant une période de service militaire qui dure au minimum
 quatre semaines.
-Art. 7
+Art. 74
 
 Audition des conscrits
 (art. 16, al. 1, LSC)
 
 1 Les autorités militaires compétentes et l’organe d’exécution veillent à ce que les
 
-conscrits qui ont déposé une demande soient entendus dans le cadre du recrutement.
-2 Ne sont pas entendus lors du recrutement les personnes:
+conscrits qui ont déposé une demande soient entendus en règle générale dans le
+cadre du recrutement.
+2 Ne sont pas entendues lors du recrutement les personnes:
+
+2
+3
+4
+
+2
 
 a.
 
-dont la demande n’arrive que deux jours ouvrables avant le recrutement;
+dont la demande n’arrive que dix jours ouvrables avant le recrutement;
 
 b.
 
 qui déposent leur demande pendant le recrutement.
 
+RO 2004 2151
+RS 511.12
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3467).
+
+Procédure d’admission au service civil
+
 Art. 8
+
+824.016
 
 Audition personnelle
 (art. 18a, al. 1, LSC)
@@ -127,18 +144,6 @@ Audition personnelle
 2 L’audition personnelle menée par la commission d’admission, les délibérations de
 
 cette dernière et la prise de décision, ne sont pas publiques.
-2
-3
-
-2
-
-RO 2004 2151
-RS 511.12
-
-Procédure d’admission au service civil
-
-824.016
-
 3 Les déclarations du requérant sont consignées dans des notes d’audition.
 
 Art. 9
@@ -194,7 +199,12 @@ Admission pendant une période de service militaire
 Le requérant qui, durant une période de service militaire, reçoit le dispositif de la
 décision concernant l’admission au service civil est libéré le même jour du service
 militaire.
+3
+
+824.016
 Art. 13
+
+Travail d'intérêt général
 
 Calcul de la durée du service civil ordinaire
 (art. 8, al. 1, LSC)
@@ -204,12 +214,9 @@ Calcul de la durée du service civil ordinaire
 calculer la durée du service civil ordinaire, la commission d’admission
 reprend les données du système d’information du personnel de l’armée sur la durée
 totale des services d’instruction non effectués au sens de la législation militaire.
-3
 
-824.016
-
-Travail d'intérêt général
-
+1bis La commission ne tient pas compte de l’augmentation du nombre des jours de
+service militaire à accomplir qui découle du choix du modèle de service long.5
 2 A partir de cinq dixièmes de jour, la durée est arrondie à l’entier supérieur.
 3 Toute modification de la durée totale des services d’instruction prévue par la légi-
 
@@ -259,6 +266,15 @@ Droit de recours du département
 commission d’admission et de l’organe d’exécution.
 2 Pour examiner si un recours doit être interjeté, il a accès à tous les actes de la procédure d’admission.
 
+5
+
+4
+
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3467).
+
+Procédure d’admission au service civil
+
 Section 4
 
 Dispositions finales
@@ -267,46 +283,55 @@ Art. 16
 
 Modification du droit en vigueur
 
+824.016
+
 La modification du droit en vigueur est réglée en annexe.
+Art. 16a6
+
+Disposition transitoire relative à la modification du 27 juin 2007
+
+La commission d’admission recalcule selon les dispositions de l’art. 13, al. 1bis, la
+durée des périodes ordinaires de service civil des personnes qui ont choisi
+d’accomplir un service militaire long et qui ont été admises au service civil avant le
+1er juillet 2007.
 Art. 17
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-4
+6
 
-Procédure d’admission au service civil
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3467).
+
+5
 
 824.016
+
+Travail d'intérêt général
+
 Annexe
 
 Modification du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
 
 1. Ordonnance du 1er décembre 1999 sur le casier judiciaire
-informatisé4
+informatisé7
 Art. 2, let. l
 ...
 Art. 3, al. 3, let. j
 ...
 L’ annexe est remplacée par la version ci-jointe.
 
-2. Ordonnance du 11 septembre 1996 sur le service civil5
+2. Ordonnance du 11 septembre 1996 sur le service civil8
 Chapitre 5 (art. 23 à 28)
 Abrogé
 
-4
-5
-
-RS 331. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 824.01
-
-5
-
-824.016
+7
+8
 
 6
 
-Travail d'intérêt général
+RS 331. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 824.01
