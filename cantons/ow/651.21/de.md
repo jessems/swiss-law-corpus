@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.21"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/67378/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13136"
 format: "pdf"
 ---
@@ -76,19 +76,21 @@ e. die Bestimmung der Schontage und Schonzeiten, der Fangmindestmasse und bei au
 Seuchen usw., des Fangverbots für betroffene Gewässer oder einzelne
 Fisch- und Krebsarten,
 f. nach Anhörung der betroffenen Departemente und einer Abwägung der
-Gesamtinteressenlage die Bezeichnung der Fisch- bzw. Nichtfischgewässer.
+Gesamtinteressenlage die Bezeichnung der Fisch- bzw. Nichtfischgewässer;
+g. die Erteilung der fischereirechtlichen Bewilligung5. 6
 Art. 3
 
 Fischereiverwaltung
 
 1
+
 Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ als
 zuständig erklären, vollzieht die Fischereiverwaltung die Vorschriften über
 die Fischerei.
 2
 
-Sie ist insbesondere zuständig für:5
-a. die Erteilung der fischereirechtlichen Bewilligung6,
+Sie ist insbesondere zuständig für:7
+a. ...8
 b. die Instruktion und Beaufsichtigung der Fischereiaufsicht,
 c. die Erteilung, Verweigerung oder den Entzug von Patenten,
 d. den Einkauf und Einsatz der Besatzfische und das Abfischen der
@@ -110,14 +112,14 @@ Art. 4
 Fischereikommission
 
 1
+
 Die Fischereikommission besteht aus sieben Mitgliedern. Sie wird durch
 den Leiter oder die Leiterin der zuständigen Fachstelle präsidiert. Die
 amtliche Fischereiaufsicht nimmt an den Sitzungen mit beratender Stimme
 teil. Die Berufs- und Angelfischerkreise, die Fischereivereine und die
 Naturschutzinteressen sollen in der Kommission vertreten sein. Die
-Fischereivereine haben für ihre Vertretung das unverbindliche Vorschlagsrecht.7
+Fischereivereine haben für ihre Vertretung das unverbindliche Vorschlagsrecht.9
 2
-
 Die Fischereikommission berät den Regierungsrat und das zuständige
 Departement in allen wichtigen Bereichen der Fischerei, insbesondere in
 Fragen der Bewirtschaftungsplanung.
@@ -136,13 +138,13 @@ ein Patent erteilt.
 
 Kindern wird bis zum Ende des Kalenderjahres, in welchem sie das
 9. Altersjahr erreichen, ein Kinderpatent erteilt. Sie dürfen nur in Seen und
-nur in Begleitung einer erwachsenen Person, die ein eigenes Patent besitzt,
-fischen.8
 
 Fischereiverordnung
 
 651.21
 
+nur in Begleitung einer erwachsenen Person, die ein eigenes Patent besitzt,
+fischen.10
 3
 
 Jugendlichen wird ab Beginn des Kalenderjahres, in welchem sie das
@@ -153,11 +155,11 @@ zusätzliches Patent in Begleitung einer erwachsenen Person, die ein Patent
 für Fliessgewässer besitzt, auch in Fliessgewässern fischen. Es darf –
 ausgenommen im Sewenalpsee – insgesamt nur mit einer Rute gefischt
 werden und die Fänge sind im Patent der erwachsenen Person statistisch zu
-erfassen.9
+erfassen.11
 4
 
 Personen gelten fischereirechtlich ab Beginn des Kalenderjahres, in
-welchem sie das 17. Altersjahr erreichen, als Erwachsene.10
+welchem sie das 17. Altersjahr erreichen, als Erwachsene.12
 Art. 6
 
 Patentarten
@@ -169,17 +171,18 @@ c. Jahrespatent für Fliessgewässer und Seen,
 d. Jahrespatent für Fliessgewässer,
 e. Jahrespatent für Seen,
 f. Zusatzpatent für die Setzangelschnur,
-g. Ferienpatent für Fliessgewässer und Seen,11
-h. Ferienpatent für Fliessgewässer,12
-i. Ferienpatent für Seen,13
-k. Tageskarte für Seen,14
-l. Kollektiv-Tageskarte für Fliessgewässer oder Seen.15
+g. Ferienpatent für Fliessgewässer und Seen,13
+h. Ferienpatent für Fliessgewässer,14
+i. Ferienpatent für Seen,15
+k. Tageskarte für Seen,16
+l. Kollektiv-Tageskarte für Fliessgewässer oder Seen.17
 Art. 7
 
 a. Patent und Stellvertretungspatent für die Berufsfischerei
 sowie Schonzeitpatent
 
 1
+
 Das Patent für die Berufsfischerei berechtigt zum gewerbsmässigen
 Fischfang in den Seen; es verpflichtet zur Ausübung des Laichfischfangs.
 Für den Sarnersee können für die Berufsfischerei zwei Patente, für den
@@ -193,6 +196,7 @@ Das Patent für die Berufsfischerei gilt für ein Kalenderjahr.
 Die Erteilung des Patentes für die Berufsfischerei setzt den eidgenössischen Fachausweis für die Berufsfischerei oder das Diplom als Fischereiwirtschaftsmeister oder Fischereiwirtschaftsmeisterin einer anerkannten
 Fischereischule voraus.
 4
+
 In begründeten Fällen darf einer qualifizierten Person für befristete
 Einsätze ein Stellvertretungspatent für die Berufsfischerei erteilt werden.
 5
@@ -203,7 +207,7 @@ ihrer Aufsicht und Verantwortung auch Hilfskräfte einsetzen.
 
 Das Schonzeitpatent berechtigt zum Laichfischfang der entsprechenden
 Fischart. Es darf nur fachkundigen Personen erteilt werden.
-Art. 816
+Art. 818
 1
 
 b. Jahrespatent und Zusatzpatent für Setzangelschnur
@@ -211,13 +215,13 @@ b. Jahrespatent und Zusatzpatent für Setzangelschnur
 Das Jahrespatent berechtigt zum Fischfang in den Seen und/oder
 Fliessgewässern. Es darf nur Personen mit gesetzlichem Wohnsitz in der
 Schweiz oder Feriengästen, welche im Kanton über Wohneigentum, ein
-längerfristiges Mietverhältnis oder einen festen Standplatz auf einem
-Campingplatz verfügen, erteilt werden.
 
 Fischereiverordnung
 
 651.21
 
+längerfristiges Mietverhältnis oder einen festen Standplatz auf einem
+Campingplatz verfügen, erteilt werden.
 2
 
 Das Jahrespatent für Seen gilt für das Kalenderjahr, das Jahrespatent für
@@ -232,7 +236,7 @@ c. Ferienpatent
 
 1
 
-Das Ferienpatent berechtigt zum Fischfang in den Seen und/oder Fliessgewässern für eine begrenzte Zeit. Es wird wochenweise ausgestellt.17
+Das Ferienpatent berechtigt zum Fischfang in den Seen und/oder Fliessgewässern für eine begrenzte Zeit. Es wird wochenweise ausgestellt.19
 2
 
 Für das Fischen in den Fliessgewässern legt der Regierungsrat Beginn und
@@ -265,7 +269,7 @@ f. Tageskarte für den Eugenisee
 
 Die Tageskarte für den Eugenisee kann in der Zeit vom 1. April bis
 31. Oktober ausgestellt werden. Sie berechtigt zum Fischfang an einem
-bestimmten Tag im Eugenisee.18
+bestimmten Tag im Eugenisee.20
 2
 Der Regierungsrat erlässt über die Fischerei im Eugenisee besondere
 Vorschriften.
@@ -279,7 +283,7 @@ Patentverweigerung
 Kein Patent erhalten Personen, welche:
 a. die Voraussetzungen für die Patenterteilung nicht erfüllen;
 b. mit einem Fischereiverbot gemäss dem Bundesgesetz über die
-Fischerei19 oder einer Administrativmassnahme nach Art. 39 f. dieser
+Fischerei21 oder einer Administrativmassnahme nach Art. 39 f. dieser
 Verordnung belegt sind;
 c. die Bussen und Kosten wegen Missachtung der Fischereigesetzgebung
 nicht bezahlt haben.
@@ -297,12 +301,12 @@ Uferbegehungsrecht
 
 Fischereiberechtigte sind befugt, zur Ausübung der Fischerei das Ufer und
 das Flussbett sowie Wald, Weide und Wiesland zu betreten und zu
-begehen. Als Ufer gilt die natürliche Uferlinie. Vorbehalten bleiben
 
 Fischereiverordnung
 
 651.21
 
+begehen. Als Ufer gilt die natürliche Uferlinie. Vorbehalten bleiben
 bundesrechtliche Vorschriften sowie die Schutz- und Nutzungsbestimmungen in Naturschutzzonen.
 2
 
@@ -356,8 +360,8 @@ bis
 bis
 
 3
-Für die Verweigerung oder den Entzug von Patenten wird eine Entscheidgebühr nach dem Allgemeinen Gebührengesetz20 erhoben.21
 
+Für die Verweigerung oder den Entzug von Patenten wird eine Entscheidgebühr nach dem Allgemeinen Gebührengesetz22 erhoben.23
 Art. 16
 
 Zuschlag bei Wohnsitz ausserhalb des Kantons
@@ -369,7 +373,6 @@ Art. 17
 Gebührenfestlegung und -verwendung
 
 1
-
 Der Regierungsrat legt die Gebühren für die
 Ausführungsbestimmungen über die Fischerei fest.
 
@@ -380,6 +383,7 @@ in
 den
 
 2
+
 Von den Patenteinnahmen ist ein angemessener Teil für die Fischerei, den
 Fisch- und Krebseinsatz, die Aufzucht von Jungfischen, die Verbesserung
 der Lebensbedingungen der Wassertiere, fischereibiologische Abklärungen
@@ -404,16 +408,16 @@ b. die Köderflasche, das Quadrat- und Speisenetz,
 c. die Reuse,
 d. das Grundnetz,
 e. das Spiegelnetz,
-f. das Schwebnetz, das Land- und Schwebgarn.
 
 Fischereiverordnung
 
 651.21
 
+f. das Schwebnetz, das Land- und Schwebgarn.
 2
-
 Verwendung, Art und Anzahl der Berufsfischergerätschaften werden durch
 den Regierungsrat festgelegt.
+
 Art. 20
 
 Gerätschaften der Angelfischerei
@@ -429,7 +433,7 @@ c. die Tiefseeschleike und Einzelschnüre mit höchstens zwei Ködern;
 d. die Setzangelschnur (nur als Zusatzpatent).
 2
 
-Das Boot ist gemäss den Vorschriften der Binnenschiffahrtsverordnung22
+Das Boot ist gemäss den Vorschriften der Binnenschiffahrtsverordnung24
 zu kennzeichnen.
 Art. 21
 
@@ -454,7 +458,6 @@ Art. 23
 Bestimmungen für die Berufs- und Angelfischerei
 
 1
-
 Das Unterfangnetz (Feumer) darf für jede Art der Fischerei nur als
 Hilfsgerät zur Landung angehakter oder im Netz verfangener Fische
 verwendet werden.
@@ -474,7 +477,7 @@ Schonzeiten und Fangmindestmasse
 
 Die Schonzeiten sowie die Fangmindestmasse richten sich grundsätzlich
 nach den Bestimmungen der Verordnung zum Bundesgesetz über die
-Fischerei23. Das zuständige Departement bestimmt die Schontage und
+Fischerei25. Das zuständige Departement bestimmt die Schontage und
 Schonzeiten sowie die Fangmindestmasse.
 Art. 25
 
@@ -482,18 +485,19 @@ Fangzahlbeschränkung
 
 Der Regierungsrat bestimmt Art und Anzahl Fische, die je Tag und
 fischereiberechtigte Person gefangen werden dürfen.
+
+Fischereiverordnung
+
 Art. 26
+
+651.21
 
 Zeitliche und örtliche Einschränkungen
 
 Der Regierungsrat kann die Fischerei, insbesondere zur Nachtzeit, zeitlich
 einschränken und Schontage festlegen. Ebenso kann er bei Vorrang
 anderer Interessen örtliche Einschränkungen erlassen.
-
-Fischereiverordnung
-Art. 2724
-
-651.21
+Art. 2726
 
 Krebse, Fischnährtiere und Köderfische
 
@@ -531,9 +535,9 @@ Der Fischeinsatz in den Gewässern obliegt der Fischereiverwaltung.
 Der Kanton kann Fischbrut- und Aufzuchtanlagen betreiben. Er kann an
 Anlagen Dritter für die Aufzucht von Fischen Beiträge gewähren.
 3
-
 Der Fischeinsatz muss die natürliche Artenvielfalt und die Erhaltung lokaler
 Rassen berücksichtigen.
+
 Art. 30
 
 Spezialfänge
@@ -563,14 +567,15 @@ Bei Beeinträchtigungen der Fischerei oder des Fischbestands durch
 Wasserwerke, Kiesausbeutungen, Anlagen, Ableitungen, Trockenlegung
 von Gewässern, technische Eingriffe, Gewässerverunreinigungen und
 dergleichen ist der Verursacher oder die Verursacherin entschädigungspflichtig.
-2
-
-Diese Entschädigungen sind ausschliesslich für die Belange der Fischerei
-zu verwenden.
 
 Fischereiverordnung
 
 651.21
+
+2
+
+Diese Entschädigungen sind ausschliesslich für die Belange der Fischerei
+zu verwenden.
 
 VII. Fischereiaufsicht
 Art. 34
@@ -601,7 +606,7 @@ Freiwillige Fischereiaufsicht
 1
 
 Das zuständige Departement kann eine freiwillige Fischereiaufsicht aus
-geeigneten Personen bestellen.25
+geeigneten Personen bestellen.27
 2
 
 Die freiwillige Fischereiaufsicht unterstützt die amtliche Fischereiaufsicht
@@ -641,17 +646,18 @@ Entzug des Patents
 Die Fischereiverwaltung kann einer Person das Patent entziehen, wenn sie
 Vorschriften der Fischereigesetzgebung verletzt. In leichten Fällen kann eine
 Verwarnung ausgesprochen werden.
+
+Fischereiverordnung
+
 Art. 40
+
+651.21
 
 Dauer des Patententzugs
 
 Die Dauer des Patententzugs richtet sich nach der Schwere der
 Widerhandlung. Der Patententzug kann mit einer anschliessenden
 Verweigerung von höchstens einem Jahr verbunden werden.
-
-Fischereiverordnung
-
-651.21
 
 IX. Rechtsschutz
 Art. 41
@@ -677,13 +683,13 @@ Art. 43
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird die Fischereiverordnung vom
-29. Januar 197626 aufgehoben.
+29. Januar 197628 aufgehoben.
 Art. 44
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bund27,
-wann diese Verordnung in Kraft tritt.28 Sie unterliegt dem fakultativen
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bund29,
+wann diese Verordnung in Kraft tritt.30 Sie unterliegt dem fakultativen
 Referendum.
 
 1
@@ -709,23 +715,19 @@ Referendum.
 20
 21
 22
-23
-24
-25
-26
-27
-28
 
 LB XXIV, 426; geändert durch Nachtrag vom 25. Oktober 2002, vom Eidgenössischen
 Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am
-13. Januar 2003, in Kraft seit 1. Januar 2003 (ABl 2002, 1325), und durch das
-Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005,
-553)
+13. Januar 2003, in Kraft seit 1. Januar 2003 (ABl 2002, 1325), das Allgemeine
+Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553), und das
+Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 GDB 651.2
 Aufgehoben durch Nachtrag vom 25. Oktober 2002
 Fassung gemäss Nachtrag vom 25. Oktober 2002
-Fassung von Abs. 2 gemäss Nachtrag vom 25. Oktober 2002
 Art. 8 BGF, SR 923.0
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 28.)
+Fassung von Abs. 2 gemäss Nachtrag vom 25. Oktober 2002
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 28.)
 Geändert durch Nachtrag vom 25. Oktober 2002
 Geändert durch Nachtrag vom 25. Oktober 2002
 Geändert durch Nachtrag vom 25. Oktober 2002
@@ -740,6 +742,20 @@ Geändert durch Nachtrag vom 25. Oktober 2002
 Geändert durch Nachtrag vom 25. Oktober 2002
 Art. 19 BGF, SR 923.0
 GDB 643.1
+
+Fischereiverordnung
+
+23
+24
+25
+26
+27
+28
+29
+30
+
+651.21
+
 Geändert durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 3.)
 Art. 31, SR 747.201.1
 SR 923.01
