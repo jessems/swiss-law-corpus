@@ -3,14 +3,14 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2006-08-21"
-source: "https://zh.odat.ch/cc/414.41-054.html"
+version: "2007-08-01"
+source: "https://zh.odat.ch/cc/414.41-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über die Pädagogische Hochschule
+Gesetz über die Pädagogische Hochschule (PHG)
 
 (vom 25. Oktober 1999)[^1][^2]
 
@@ -34,13 +34,13 @@ beschliesst:
 
 <sup>1</sup> Der Kanton führt für die Aus- und Weiterbildung der Lehrkräfte eine Pädagogische Hochschule.
 
-<sup>2</sup> Die Pädagogische Hochschule gehört dem kantonalen Fachhochschulverbund gemäss Fachhochschulgesetz[^4] an.
+<sup>2</sup> Die Pädagogische Hochschule ist eine Hochschule der Zürcher Fachhochschule.[^4]
 
-<sup>3</sup> Enthält dieses Gesetz keine ausdrückliche Regelung, gilt das Fachhochschulgesetz[^4].
+<sup>3</sup> Enthält dieses Gesetz keine ausdrückliche Regelung, gilt das Fachhochschulgesetz[^5].
 
 ###### § 3 Auftrag
 
-<sup>1</sup> Die Pädagogische Hochschule bietet in Verbindung von Wissenschaft und Praxis Aus- und Weiterbildung an für Lehrkräfte der Volksschule, der Mittelschule und der Berufsschule. Sie betreibt anwendungsorientierte Forschung.[^5]
+<sup>1</sup> Die Pädagogische Hochschule bietet in Verbindung von Wissenschaft und Praxis Aus- und Weiterbildung an für Lehrkräfte der Volksschule, der Mittelschule und der Berufsschule. Sie betreibt anwendungsorientierte Forschung.[^6]
 
 <sup>2</sup> Die Pädagogische Hochschule vermittelt fachliche, pädagogische, didaktische sowie Beratungs- und Beurteilungskompetenzen. Sie fördert interdisziplinäres Wissen, kritische Urteilskraft, das Arbeiten im Team und die Entwicklung der Persönlichkeit.
 
@@ -64,24 +64,24 @@ Die Pädagogische Hochschule kann mit anderen Hochschulen sowie mit weiteren Ins
 
 ## A. Zulassung
 
-###### § 6 Allgemeine Voraussetzungen für die Kindergartenstufe
+###### § 6[^4] Allgemeine Voraussetzungen für die Kindergartenstufe
 
-Voraussetzungen der Zulassung für die Lehrkräfte der Kindergartenstufe sind:[^5]
+Voraussetzungen der Zulassung für die Lehrkräfte der Kindergartenstufe sind:
 
 - 1. Besitz eines eidgenössisch anerkannten gymnasialen Maturitätsausweises oder
-- 2. Besitz eines anerkannten Diploms einer dreijährigen Diplommittelschule oder
+- 2. Besitz eines anerkannten Abschlusses einer dreijährigen Fachmittelschule oder
 - 3. Ausweis über eine als gleichwertig anerkannte Vorbildung oder
-- 4. eine eidgenössisch anerkannte Berufsmaturität, ein anerkanntes Diplom einer dreijährigen Handelsdiplommittelschule oder ein Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung. Mängel in der Allgemeinbildung müssen im Verlaufe des Studiums behoben werden.
+- 4. eine eidgenössisch anerkannte Berufsmaturität, ein anerkannter Abschluss einer dreijährigen Handelsmittelschule oder ein Abschluss einer mindestens dreijährigen anerkannten Berufsbildung mit mehrjähriger Berufserfahrung. Mängel in der Allgemeinbildung müssen vor dem Beginn des Studiums behoben werden.
 
-###### § 7 Allgemeine Voraussetzungen für die Volksschule
+###### § 7[^4] Allgemeine Voraussetzungen für die Primarstufe und die Sekundarstufe I
 
-<sup>1</sup> Voraussetzungen der Zulassung für die Lehrkräfte der Volksschule sind:
+Voraussetzungen für die Zulassung für die Lehrkräfte der Primarstufe und der Sekundarstufe I sind:
 
 - 1. Besitz eines eidgenössisch anerkannten gymnasialen Maturitätsausweises oder
 - 2. Ausweis über eine als gleichwertig anerkannte Vorbildung oder
-- 3. ein bestandenes Aufnahmeverfahren, das eine Allgemeinbildung auf Maturitätsniveau gewährleistet; dabei sind vorhandene Qualifikationen wie eine eidgenössisch anerkannte Berufsmaturität, ein anerkanntes Diplom einer dreijährigen Diplom- oder Handelsdiplommittelschule oder ein Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung angemessen zu berücksichtigen.
+- 3. ein bestandenes Aufnahmeverfahren, das eine Allgemeinbildung auf Maturitätsniveau gewährleistet; dabei sind vorhandene Qualifikationen wie eine eidgenössisch anerkannte Berufsmaturität, ein anerkannter Abschluss einer dreijährigen Fachmittel- oder Handelsmittelschule oder ein Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung angemessen zu berücksichtigen.
 
-<sup>2</sup> Wird der Bedarf an Lehrkräften nicht gedeckt, kann der Regierungsrat ein besonderes Aufnahmeverfahren und das Mindestalter für die Zulassung festlegen.[^6]
+<sup>2</sup> Wird der Bedarf an Lehrkräften nicht gedeckt, kann der Regierungsrat ein besonderes Aufnahmeverfahren und das Mindestalter für die Zulassung festlegen.[^7]
 
 <sup>3</sup> Der Kanton kann Kurse anbieten, die auf das Aufnahmeverfahren gemäss Ziffer 3 vorbereiten.
 
@@ -91,7 +91,7 @@ Voraussetzungen der Zulassung für die Lehrkräfte der Kindergartenstufe sind:[^
 
 <sup>1</sup> Die Zulassung zum Studium setzt einen guten Leumund und Vertrauenswürdigkeit sowie persönliche und gesundheitliche Eignung zum Lehrberuf voraus.
 
-<sup>2</sup> Fehlen diese Voraussetzungen, kann der Schulrat die Zulassung zum Studium mit Auflagen verbinden oder ganz verweigern, Studierende einer besonderen Aufsicht unterstellen oder sie vorübergehend oder definitiv vom Studium ausschliessen.
+<sup>2</sup> Fehlen diese Voraussetzungen, kann die Schulleitung die Zulassung zum Studium mit Auflagen verbinden oder ganz verweigern, Studierende einer besonderen Aufsicht unterstellen oder sie vorübergehend oder definitiv vom Studium ausschliessen.[^4]
 
 <sup>3</sup> Strafverfahren gegen Studierende infolge eines Verbrechens oder Vergehens sowie Verurteilungen zu Freiheitsstrafen sind der für das Bildungswesen zuständigen Direktion zu melden.
 
@@ -123,9 +123,9 @@ Voraussetzungen der Zulassung für die Lehrkräfte der Kindergartenstufe sind:[^
 
 ###### § 12 Anerkennung anderer Lehrdiplome
 
-<sup>1</sup> Lehrkräfte mit ausserkantonalem Lehrdiplom werden nach Massgabe der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^7] zum Schuldienst zugelassen.
+<sup>1</sup> Lehrkräfte mit ausserkantonalem Lehrdiplom werden nach Massgabe der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^8] zum Schuldienst zugelassen.
 
-<sup>2</sup> Die für das Bildungswesen zuständige Direktion kann weitere Lehrdiplome anerkennen, sofern die dazu führenden Ausbildungen in inhaltlicher und qualitativer Hinsicht den zürcherischen Lehrdiplomen entsprechen.[^8]
+<sup>2</sup> Die für das Bildungswesen zuständige Direktion kann weitere Lehrdiplome anerkennen, sofern die dazu führenden Ausbildungen in inhaltlicher und qualitativer Hinsicht den zürcherischen Lehrdiplomen entsprechen.[^9]
 
 ###### § 13 Entzug des Lehrdiploms
 
@@ -141,23 +141,19 @@ Die Pädagogische Hochschule sorgt für die Berufseinführung. Sie umfasst oblig
 
 ## C. Ausbildungsgänge
 
-###### § 15[^5] Lehrkräfte für die Kindergartenstufe
+###### § 15[^4] Lehrkräfte für die Kindergartenstufe
 
-<sup>1</sup> Die Studiendauer für Lehrkräfte der Kindergartenstufe beträgt sechs Semester.
+Das Diplomstudium umfasst die Bildungsinhalte, welche für die Lehrtätigkeit an der Kindergartenstufe erforderlich sind. Der Bildungsrat legt die Studienfächer gemäss dem Lehrplan der Volksschule fest.
 
-<sup>2</sup> Das Diplomstudium umfasst die Bildungsinhalte, welche für die Lehrtätigkeit an der Kindergartenstufe erforderlich sind. Der Bildungsrat legt die Studienfächer gemäss dem Lehrplan der Volksschule fest.
+###### § 16[^4] Lehrkräfte für die Primarstufe
 
-###### § 16 Lehrkräfte für die Primarstufe
+<sup>1</sup> Das Diplomstudium umfasst die Bildungsinhalte, welche für die Lehrtätigkeit an der Primarstufe erforderlich sind. Der Bildungsrat legt die Unterrichtsfächer gemäss dem Lehrplan der Volksschule fest. Er bezeichnet die für eine breite Lehrbefähigung notwendigen obligatorischen und frei wählbaren Fächer.
 
-<sup>1</sup> Die Studiendauer für die Lehrkräfte der Primarstufe beträgt sechs Semester.
-
-<sup>2</sup> Das Diplomstudium umfasst die Bildungsinhalte, welche für die Lehrtätigkeit an der Primarstufe erforderlich sind. Der Bildungsrat legt die Unterrichtsfächer gemäss dem Lehrplan der Volksschule fest. Er bezeichnet die für eine breite Lehrbefähigung notwendigen obligatorischen und frei wählbaren Fächer.
-
-<sup>3</sup> Im Rahmen der Ausbildung bildet das vertiefte Studium in einem ausgewählten Fachbereich einen Schwerpunkt.
+<sup>2</sup> Im Rahmen der Ausbildung bildet das vertiefte Studium in einem ausgewählten Fachbereich einen Schwerpunkt.
 
 ###### § 17 Lehrkräfte für die Sekundarstufe I
 
-<sup>1</sup> Die Studiendauer für die Lehrkräfte der Sekundarstufe I beträgt acht Semester. Die fachwissenschaftliche Ausbildung findet in der Regel an der Universität statt.
+<sup>1</sup> Die fachwissenschaftliche Ausbildung findet in der Regel an der Universität statt.[^4]
 
 <sup>2</sup> Das Diplomstudium umfasst die Bildungsinhalte, welche für die Lehrtätigkeit als Stufenlehrkraft an der Sekundarstufe I erforderlich sind. Es berücksichtigt die verschiedenen Anforderungsstufen.
 
@@ -167,7 +163,7 @@ Die Pädagogische Hochschule sorgt für die Berufseinführung. Sie umfasst oblig
 
 <sup>1</sup> Der Bildungsrat kann für Fachlehrkräfte an der Primar- und Sekundarstufe I Bestimmungen über eine Ausbildung ohne vorheriges Basisstudium und ohne ausserschulisches Praktikum erlassen.
 
-<sup>2</sup> Der Bildungsrat kann für die gemäss § 7 Abs. 2 zugelassenen Lehrkräfte der Volksschule besondere Ausbildungsgänge festlegen.[^6]
+<sup>2</sup> Der Bildungsrat kann für die gemäss § 7 Abs. 2 zugelassenen Lehrkräfte der Volksschule besondere Ausbildungsgänge festlegen.[^7]
 
 ###### § 19 Lehrkräfte für Sonderklassen
 
@@ -207,7 +203,7 @@ Die Pädagogische Hochschule kann Vorbereitungskurse für die Wiederaufnahme der
 
 ###### § 24 Übergangsbestimmung
 
-Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^9].
+Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^10].
 
 ###### § 25 Aufhebung bisherigen Rechts
 
@@ -216,9 +212,10 @@ Das Lehrerbildungsgesetz vom 24. September 1978 wird aufgehoben.
 [^1]: OS 56, 99.
 [^2]: In Kraft seit 1. Juli 2002 (OS 57, 233). § 24 in Kraft seit 12. Juli 2000 (OS 56, 167).
 [^3]: ABl 1998, 1107.
-[^4]: LS 414.11.
-[^5]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
-[^6]: Eingefügt durch G vom 19. November 2001 (OS 57, 146; ABl 2001, 772). In Kraft seit 1. Juli 2002 (OS 57, 233).
-[^7]: LS 410.4.
-[^8]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^9]: LS 414.415.
+[^4]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
+[^5]: LS 414.11.
+[^6]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^7]: Eingefügt durch G vom 19. November 2001 (OS 57, 146; ABl 2001, 772). In Kraft seit 1. Juli 2002 (OS 57, 233).
+[^8]: LS 410.4.
+[^9]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^10]: LS 414.415.
