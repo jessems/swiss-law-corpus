@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "220.31"
 title: "Verordnung über die Einführung des neuen eidgenössischen Bürgschaftsrechts"
 lang: "de"
-version: "1981-01-01"
-source: "https://www.lexfind.ch/tolv/67272/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13109"
 format: "pdf"
 ---
@@ -28,21 +28,20 @@ Art. 1
 
 Als zuständiger Richter im Sinne von Art. 496 Abs. 2 und Art. 501 Abs. 2
 des neuen Bürgschaftsrechts wird der Kantonsgerichtspräsident bezeichnet.
-
 2
 
 Der Kantonsgerichtspräsident trifft seine Verfügungen und Entscheidungen
 nach Massgabe der Zivilprozessordnung4 endgültig.
-
 Art. 2
-Für die Vornahme der in Art. 493 des neuen Bürgschaftsrechts
-vorgesehenen Beurkundungen sind die in Art. 7 des Einführungsgesetzes
-zum Zivilgesetzbuch5 bezeichneten Landschreiber und öffentlichen
-Schreiber befugt.
+Für die Vornahme der in Art. 493 des neuen
+vorgesehenen Beurkundungen sind die Notare befugt.5
+
+Bürgschaftsrechts
+
 Art. 3
-Bezüglich der Form dieser öffentlichen Beurkundungen gelten die Art. 8 bis
-17 des Einführungsgesetzes zum Zivilgesetzbuch6.
-Art. 47
+Bezüglich der Form dieser öffentlichen Beurkundungen gelten die
+Bestimmungen des Beurkundungsgesetzes6. 7
+Art. 48
 
 Art. 5
 Diese Verordnung tritt gleichzeitig mit dem neuen Bürgschaftsrecht auf den
@@ -56,13 +55,17 @@ Diese Verordnung tritt gleichzeitig mit dem neuen Bürgschaftsrecht auf den
 5
 6
 7
+8
 
 LB VII, 408; geändert durch die Verordnung über die Beurkundungs-, Grundbuch- und
 Schatzungsgebühren vom 29. Februar 1980, in Kraft seit 1. Januar 1981 (LB XVII,
-232)
+232), und das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420)
 SR 220
-LB VII, 261
-LB XIII, 88, XVIII, 302, XXIV, 150, XXV, 339
-LB V, 17
-LB V, 17
+GDB 220.11
+GDB 240.11
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 11.)
+GDB 210.3
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 11.)
 Aufgehoben durch Art. 30 Bst. b der Verordnung über die Beurkundungs-, Grundbuchund Schatzungsgebühren vom 29. Februar 1980
