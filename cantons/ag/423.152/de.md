@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/3416/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/3419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "pdf"
 ---
@@ -213,11 +213,13 @@ Das Grundlagenfach 3. Sprache wird mündlich geprüft. Die Prüfung
 dauert 15 Minuten.
 3
 Die Schwerpunktfächer Bildnerisches Gestalten und Musik werden
-schriftlich sowie mündlich oder praktisch geprüft. Der Koordinationsausschuss legt die Art und Dauer der einzelnen Prüfungen fest.
+schriftlich sowie mündlich oder praktisch geprüft. Die Maturitätsprüfungskommission legt Art und Dauer der einzelnen Prüfungen fest. 1)
 4
 Das Ergänzungsfach wird schriftlich geprüft. Es kann zudem mündlich
-oder praktisch geprüft werden. Der Koordinationsausschuss legt die Art
-und Dauer der einzelnen Prüfungen fest.
+oder praktisch geprüft werden. Die Maturitätsprüfungskommission legt
+die Art und Dauer der einzelnen Prüfungen fest. 2)
+5
+Die schriftlichen Prüfungen sind innerhalb einer Schule einheitlich. 3)
 
 § 16
 1
@@ -226,14 +228,14 @@ schen Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die
 höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 2
 Werden schriftliche und mündliche bzw. praktische Noten gesetzt,
-entspricht die Prüfungsnote dem arithmetischen Mittel der beiden Noten. 1)
+entspricht die Prüfungsnote dem arithmetischen Mittel der beiden Noten. 4)
 § 17
 1
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Maturi- Verstösse gegen
-Prüfungstätsprüfung durch den Erziehungsrat für ungültig erklärt. Die Kandidatin- die
+Prüfungstätsprüfung durch das Departement Bildung, Kultur und Sport für ungültig die
 ordnung
-nen und Kandidaten sind vor Beginn der Prüfung von der Schulleitung
-darauf aufmerksam zu machen.
+erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung
+von der Schulleitung darauf aufmerksam zu machen. 5)
 2
 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden,
 sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch
@@ -242,67 +244,101 @@ gehandelt hat.
 Auf Gesuch kann das letzte Schuljahr wiederholt werden. In diesem Fall
 zählen die Zeugnisnoten des Wiederholungsjahres für die Maturität.
 
-II. Organisation
-§ 18
-Die beiden Kantonsschulen in Aarau und die Kantonsschule Zofingen bil- Prüfungskreise
-den den Prüfungskreis West. Die Kantonsschulen Baden, Wettingen und
-Wohlen bilden den Prüfungskreis Ost.
+1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
 
-1) Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002
+(AGS 2007 S. 67).
+2) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
+3) Eingefügt durch Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
+4) Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002
 
 (AGS 2002 S. 173).
+5) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
 
 5
 
 423.152
 
-Maturitätsprüfungskommissionen
-
-Koordinationsausschuss
-
 Maturitätsverordnung
 
-§ 19
-1
-Der Erziehungsrat ernennt auf die Dauer von vier Jahren für jeden Prüfungskreis eine Maturitätsprüfungskommission von 9 Mitgliedern. Den
-Vorsitz hat je ein Mitglied des Erziehungsrates inne.
-2
-Ein Schulleitungsmitglied jeder Schule gehört der entsprechenden Maturitätsprüfungskommission mit beratender Stimme an.
-3
-Die Maturitätsprüfungskommissionen sind insbesondere zuständig für:
-a) die Leitung und Überwachung der Prüfungen;
-b) die Ernennung der Fachexpertinnen und Fachexperten;
-c) die Genehmigung der Themen und Aufgaben der Fachprüfungen;
-d) die Berichterstattung über die Prüfungsleistungen der Maturanden
-zuhanden der Aufsichtskommissionen.
-§ 20
-1
-Die Vorsitzenden der Maturitätsprüfungskommissionen West, Ost und
-der Aargauischen Maturitätsschule für Erwachsene sowie je ein Mitglied
-der Maturitätsprüfungskommissionen bilden den Koordinationsausschuss.
-2
-Ein Schulleitungsmitglied jeder Schule sowie eine Vertretung des
-Departements Bildung, Kultur und Sport nehmen an den Sitzungen mit
-beratender Stimme teil. 1)
-3
-Der Koordinationsausschuss ist insbesondere zuständig für:
-a) die Koordination der Tätigkeiten der Maturitätsprüfungskommissionen;
-b) die Überwachung der Prüfungsanforderungen in den Prüfungskreisen;
-c) das Festlegen der Art, Anlage und Dauer der einzelnen Prüfungsteile
-in den Schwerpunktfächern Bildnerisches Gestalten und Musik und
-im Ergänzungsfach sowie der Anlage der schriftlichen Prüfungen in
-den übrigen Prüfungsfächern;
-d) das Festlegen der zulässigen Hilfsmittel für die schriftlichen Prüfungen.
+II. Organisation
 
-1) Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002
+Maturitätsprüfungskommission
 
-(AGS 2002 S. 173).
+Fachschaften
+der Schulen
+
+§ 18 1)
+1
+Der Erziehungsrat ernennt auf die Dauer von vier Jahren eine Maturitätsprüfungskommission, bestehend aus
+a) zwei Mitgliedern des Erziehungsrats, welche das Präsidium und
+Vizepräsidium innehaben,
+b) 12 bis 16 Mitgliedern als Ressortleiterinnen beziehungsweise
+Ressortleiter,
+c) je einer Vertreterin oder einem Vertreter der Rektorenkonferenz und
+des Departements Bildung, Kultur und Sport mit beratender Stimme.
+2
+Die Maturitätsprüfungskommission ist insbesondere zuständig für
+a) den Erlass von einheitlichen überfachlichen und fachspezifischen
+formalen Rahmenvorgaben für die Maturitätsprüfungen,
+b) die Ressortzuteilung der einzelnen Fächer und Fachbereiche,
+c) die Genehmigung der von den Schulleitungen vorgeschlagenen
+Expertinnen und Experten.
+3
+Präsidium und Vizepräsidium sind insbesondere zuständig für die
+a) Koordination der Ressortleiterinnen und Ressortleiter,
+b) Genehmigung der Prüfungsprogramme der Schulen,
+c) Berichterstattung über die Prüfungsleistungen zuhanden des Erziehungsrats, des Departements und der Schulen,
+d) Vertretung der Maturitätsprüfungskommission nach aussen.
+4
+Die Ressortleiterinnen und Ressortleiter sind in ihrem Ressort insbesondere zuständig für die
+a) Sicherstellung
+eines
+einheitlichen
+Prüfungsniveaus
+und
+Prüfungsverfahrens an sämtlichen Schulen,
+b) Genehmigung der Aufgaben für die schriftlichen Prüfungen an den
+einzelnen Schulen,
+c)
+Berichterstattung über den Verlauf der Prüfungen an den
+einzelnen Schulen zuhanden der Maturitätsprüfungskommission.
+§ 19 2)
+1
+Die Fachschaften der Schulen
+a) erarbeiten die Aufgaben für die schriftlichen Prüfungen,
+b) haben ein Vorschlagsrecht bei der Ernennung ihrer oder ihres Fachschaftsverantwortlichen.
+
+1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
+2) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
 
 6
 
 Maturitätsverordnung
 
 423.152
+
+Die Fachschaftsverantwortlichen der Schulen unterstützen die Ressortleiterinnen und Ressortleiter bei der Sicherstellung eines einheitlichen
+Prüfungsniveaus und Prüfungsverfahrens.
+2
+
+§ 20 1)
+Die Schulleitungen sind an ihrer Schule insbesondere zuständig für die
+a) Erstellung des Prüfungsprogramms,
+b) Auswahl und den Einsatz der Expertinnen und Experten,
+c) Überwachung des Prüfungsablaufs,
+d) Ernennung und Abberufung der Fachschaftsverantwortlichen.
+
+Schulleitungen
 
 D. Maturität
 § 21
@@ -321,34 +357,21 @@ und das Ergänzungsfach.
 § 23
 1
 In den Prüfungsfächern wird die Maturitätsnote aus dem Mittel von Maturitätsnoten
-Vorschlags- und Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote der letzten Klasse, in der das betreffende Fach unterrichtet wird. 1)
+Vorschlags- und Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote der letzten Klasse, in der das betreffende Fach unterrichtet wird. 2)
 2
 In den prüfungsfreien Fächern wird die Maturitätsnote aus der Zeugnisnote bzw. aus dem Mittel der Zeugnisnoten der einzelnen Fachbereiche in
 der letzten Klasse, in der das betreffende Fach unterrichtet wird,
-gebildet. 2)
-3
-In den Fachbereichen Chemie und Geografie ist das Mittel der letzten
-zwei Klassen, in denen das betreffende Fach unterrichtet wird, massgebend. Bei Studierenden, welche die 2. Klasse nicht an ihrer Stammschule
-besucht haben, sind die Noten der 3. Klasse massgebend. 3)
-4
-Die Maturitätsnoten werden auf halbe oder ganze Zahlen gerundet. Bei
-einem exakten Viertelswert wird auf die nächste höhere halbe oder ganze
-Zahl gerundet.
-§ 24
-1
-Die Maturitätsprüfungskommission setzt die Maturitätsnoten fest und Notengebung
-stellt dem Erziehungsrat Antrag auf Bestehen bzw. Nichtbestehen der und Antrag
-Maturität.
+gebildet. 3)
 
-1) Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002
+1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
 
-(AGS 2002 S. 173).
+(AGS 2007 S. 67).
 2) Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002
 
 (AGS 2002 S. 173).
-3) Fassung gemäss Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
+3) Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002
 
-(AGS 2003 S. 129).
+(AGS 2002 S. 173).
 
 7
 
@@ -356,33 +379,71 @@ Maturität.
 
 Maturitätsverordnung
 
-Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet
-mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an den
-Erziehungsrat haben.
-2
+In den Fachbereichen Chemie und Geografie ist das Mittel der letzten
+zwei Klassen, in denen das betreffende Fach unterrichtet wird, massgebend. Bei Studierenden, welche die 2. Klasse nicht an ihrer Stammschule
+besucht haben, sind die Noten der 3. Klasse massgebend. 1)
+4
+Die Maturitätsnoten werden auf halbe oder ganze Zahlen gerundet. Bei
+einem exakten Viertelswert wird auf die nächste höhere halbe oder ganze
+Zahl gerundet.
+3
+
+Notengebung
+und Antrag
 
 Bestehensnormen
 
 Maturitätsentscheid
 
-Wiederholung bei
-Nichtbestehen,
-Dispensation
-
-Maturitätsausweis
-
+§ 24 2)
+1
+Die Maturitätskonferenz der Schule setzt die Maturitätsnoten fest und
+stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen
+beziehungsweise Nichtbestehen der Maturität.
+2
+Die Maturitätskonferenz setzt sich jeweils aus drei Mitgliedern der
+Maturitätsprüfungskommission und zwei Mitgliedern der Schulleitung
+zusammen.
+3
+An den Sitzungen der Maturitätskonferenz nehmen die Expertinnen und
+Experten sowie alle Lehrkräfte, die Prüfungen abgenommen oder den
+abschliessenden Unterricht in den nicht geprüften Fächern erteilt haben,
+nach Bedarf mit beratender Stimme teil.
+4
+Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet
+mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an das
+Departement haben.
 § 25
 Die Maturität ist bestanden, wenn in den neun Maturitätsfächern
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten
 nicht grösser ist als die Summe aller Notenabweichungen von 4 nach
 oben und
 b) nicht mehr als 3 Noten unter 4 erzielt wurden.
-§ 26
-Der Erziehungsrat entscheidet über das Bestehen der Maturität und stellt
-den Maturitätsausweis aus.
+§ 26 3)
+Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen der Maturität und stellt den Maturitätsausweis aus.
+
+1) Fassung gemäss Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
+
+(AGS 2003 S. 129).
+2) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
+3) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
+
+8
+
+Maturitätsverordnung
+
+423.152
+
 § 27
-Studierende, welche die Maturität im ersten Versuch nicht bestehen,
-müssen bei einem zweiten Versuch das letzte Schuljahr und die Maturitätsprüfung wiederholen.
+1
+Studierende, welche die Maturität im ersten Versuch nicht bestehen, Wiederholung bei
+müssen bei einem zweiten Versuch das letzte Schuljahr und die Maturi- Nichtbestehen,
+Dispensation
+tätsprüfung wiederholen.
 2
 Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen
 Maturitätsfächern und Fachbereichen dispensieren lassen, in welchen sie
@@ -393,32 +454,15 @@ Die Studierenden müssen keine neue Maturitätsarbeit erstellen, wenn
 beim ersten Versuch die Arbeit mindestens mit der Note 4 bewertet worden ist. 2)
 3
 Eine dritte Maturitätsprüfung ist nicht gestattet.
-1
-
 § 28
 1
-Der Maturitätsausweis wird vom Erziehungsrat ausgestellt, wenn die
-Maturität bestanden und die Maturitätsarbeit erstellt und präsentiert worden ist.
+Der Maturitätsausweis wird vom Departement Bildung, Kultur und Sport Maturitätsausweis
+ausgestellt, wenn die Maturität bestanden und die Maturitätsarbeit erstellt
+und präsentiert worden ist. 3)
 2
 Der Maturitätsausweis enthält:
 a) die Überschrift «Schweizerische Eidgenossenschaft» und den Untertitel «Kanton Aargau»;
-
-1) Fassung gemäss Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
-
-(AGS 2003 S. 129).
-2) Eingefügt durch Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
-
-(AGS 2003 S. 129).
-
-8
-
-Maturitätsverordnung
-
-423.152
-
-b)
-
-den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des
+b) den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des
 Bundesrates und der EDK über die Anerkennung von gymnasialen
 Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
 c) den Namen der Schule, die ihn ausstellt;
@@ -428,12 +472,33 @@ e) die Angaben der Zeit, während der die Inhaberin bzw. der Inhaber die
 aargauische Mittelschule besucht hat;
 f) die Maturitätsnoten der neun Maturitätsfächer nach § 22;
 g) das Thema und die Bewertung der Maturitätsarbeit;
-h) gegebenfalls einen Hinweis auf die Zweisprachigkeit der Maturität
+h) 4) gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität
 mit Angabe der zweiten Sprache;
-i) die Unterschrift der Präsidentin bzw. des Präsidenten des Erziehungsrates, der Sekretärin bzw. des Sekretärs des Erziehungsrates und der
-Rektorin bzw. des Rektors der Schule.
+
+1) Fassung gemäss Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
+
+(AGS 2003 S. 129).
+2) Eingefügt durch Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
+
+(AGS 2003 S. 129).
+3) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
+4) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
+
+9
+
+423.152
+
+Maturitätsverordnung
+
+i) 1) die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des
+Departements und der Rektorin beziehungsweise des Rektors der
+Schule.
 3
-Zusätzlich werden im Maturitätsausweis folgende Noten aufgeführt: 1)
+Zusätzlich werden im Maturitätsausweis folgende Noten aufgeführt: 2)
 a) in den Maturitätsfächern Naturwissenschaften sowie Geistes- und
 Sozialwissenschaften die für die Bildung der Maturitätsnote massgebenden Noten der einzelnen Fachbereiche;
 b) die Note im obligatorischen Fach Sport;
@@ -442,44 +507,53 @@ d) die Noten in den Freifächern Französisch, Italienisch und Griechisch,
 sofern sie bis zur Maturität besucht wurden.
 
 E. Übergangs- und Schlussbestimmungen
-§ 29
-1
-Die Verordnung über die Maturitätsprüfungen an den Aargauischen Mit- Aufhebung
+
+Aufhebung
 bisherigen Rechts
-telschulen vom 27. Oktober 1975 2) ist aufgehoben.
-2
-Die Verordnung über den Erwerb eines eidgenössisch anerkannten
-Maturitätszeugnisses am Pädagogisch-sozialen Gymnasium vom 15. Mai
-1996 3) wird aufgehoben. 4)
-1) Eingefügt durch Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
-
-(AGS 2003 S. 129).
-2) AGS Bd. 9 S. 185, 422, 593; Bd. 11 S. 429, 448; Bd. 13 S. 79; Bd. 14 S. 41;
-
-1995 S. 1 (SAR 423.152)
-3) AGS 1996 S. 116 (SAR 423.155)
-4) Eingefügt durch Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
-
-(AGS 2003 S. 129).
-
-9
-
-423.152
-
-Maturitätsverordnung
 
 Änderung
 bisherigen Rechts
 
-§ 30
-Die Verordnung über die Promotion an den Mittelschulen vom 18. März
-1974 1) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-
 Übergangsbestimmungen
 
+§ 29
+1
+Die Verordnung über die Maturitätsprüfungen an den Aargauischen Mittelschulen vom 27. Oktober 1975 3) ist aufgehoben.
+2
+Die Verordnung über den Erwerb eines eidgenössisch anerkannten
+Maturitätszeugnisses am Pädagogisch-sozialen Gymnasium vom 15. Mai
+1996 4) wird aufgehoben. 5)
+§ 30
+Die Verordnung über die Promotion an den Mittelschulen vom 18. März
+1974 6) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
 § 31
 Für Studierende, die vor dem Inkrafttreten dieser Verordnung die Ausbildung begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
+1
+
+1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007
+
+(AGS 2007 S. 67).
+2) Eingefügt durch Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
+
+(AGS 2003 S. 129).
+3) AGS Bd. 9 S. 185, 422, 593; Bd. 11 S. 429, 448; Bd. 13 S. 79; Bd. 14 S. 41;
+
+1995 S. 1 (SAR 423.152)
+4) AGS 1996 S. 116 (SAR 423.155)
+5) Eingefügt durch Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003
+
+(AGS 2003 S. 129).
+6) AGS Bd. 8 S. 689; Bd. 9 S. 411, 447; Bd. 11 S. 543; Bd. 14 S. 67, 292, 380;
+
+AGS 1995 S. 90 (SAR 423.151)
+
+10
+
+Maturitätsverordnung
+
+423.152
+
 2
 Für Studierende mit Ausbildungsbeginn Schuljahr 1998/99, die im Verlaufe der Ausbildung repetieren müssen oder die Maturität im Jahr 2002
 nicht bestehen, gilt ab diesem Zeitpunkt das neue Recht mit folgenden
@@ -506,17 +580,6 @@ Absatz 2 sinngemäss anwendbar.
 Für die Prüfungskreise, die Maturitätsprüfungskommissionen und den
 Koordinationsausschuss gelten bis und mit Maturität im Jahr 2002 die
 Bestimmungen des bisherigen Rechts.
-1
-
-1) AGS Bd. 8 S. 689; Bd. 9 S. 411, 447; Bd. 11 S. 543; Bd. 14 S. 67, 292, 380;
-
-AGS 1995 S. 90 (SAR 423.151)
-
-10
-
-Maturitätsverordnung
-
-423.152
 
 § 32
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
