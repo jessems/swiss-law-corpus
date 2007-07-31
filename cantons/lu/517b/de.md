@@ -1,15 +1,15 @@
 ---
 jurisdiction: "LU"
 number: "517b"
-title: "Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
+title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/53132/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/53134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9993"
 format: "pdf"
 ---
 
-Prüfungsreglement
+Studien- und Prüfungsreglement
 der Pädagogischen Hochschule Zentralschweiz (PHZ-Prüfungsreglement)
 vom 3. Juli 2006 *
 
@@ -30,27 +30,32 @@ Geltungsbereich
 Hochschule Zentralschweiz (PHZ), die Zuständigkeiten für Studienentscheide sowie die Modalitäten von
 Promotions- und Prüfungsverfahren.
 
-2 Das Reglement gilt für folgende Ausbildungsgänge:
+2 Das Reglement gilt für die folgenden Ausbildungsgänge:
 
 a.
 
 Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der Primarschule,
 
-b. Ausbildung zur Lehrperson der Primarschule,
+b. Ausbildung zur Lehrperson für die Primarschule,
 c.
 
-Ausbildung zur Lehrperson der Sekundarstufe I.
+Ausbildung zur Lehrperson für die Sekundarstufe I,
 
+d. Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik. 3
 Art. 2
 
 Anerkennung von Studienleistungen
 
-1 Die Rektorin oder der Rektor einer Teilschule entscheidet über die Anerkennung bereits erbrachter
+1 Der Direktor oder die Direktorin entscheidet über die Anerkennung bereits erbrachter Studienleistungen an
 
-Studienleistungen an anderen in- und ausländischen Hochschulen unter Berücksichtigung internationalen und
-nationalen Rechts.
+anderen in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen Rechts,
+in Zweifelsfällen unter Anhörung der Verantwortlichen der betreffenden Teilschule. Mindestens 60 ECTSPunkte eines Studiengangs müssen in jedem Fall an der PHZ absolviert werden. 4
 
-2 Die Direktionskonferenz erlässt entsprechende Richtlinien.
+2 Der Entscheid über die Anerkennung von Vorleistungen bereits immatrikulierter Studierender kann an die
+
+Leitung des Studiengangs delegiert werden. 4
+
+3 Die Direktionskonferenz erlässt entsprechende Richtlinien. 4
 
 Art. 3
 
@@ -135,17 +140,12 @@ d. beschliesst sie über eine Verteilung der Bachelor- und Masterprüfung auf ve
 während der Ausbildung und
 e. erlässt sie Richtlinien in Fällen, wo der einheitliche Vollzug des Prüfungsreglementes eine Koordination
 unter den Teilschulen erfordert.
-Art. 6
+Art. 6 5
 
 Rektorat
 
-Im Rahmen der operativen Leitung der Teilschule obliegt der Rektorin oder dem Rektor einer Teilschule
-bezüglich der Ausbildungen insbesondere
-a.
-
-die Anerkennung bereits erbrachter Studienleistungen und
-
-b. der Ausschluss von Studierenden von der Ausbildung.
+Im Rahmen der operativen Leitung trägt die Rektorin oder der Rektor einer Teilschule die
+Gesamtverantwortung über die an der Teilschule angebotenen Ausbildungen.
 Art. 7
 
 Leiterinnen und Leiter eines Studiengangs
@@ -227,16 +227,14 @@ Voraussetzungen für dessen erfolgreichen Abschluss fest und gibt sie den Studie
 
 3 Die Studierenden führen eine Lern- und Leistungsdokumentation.
 
-Art. 13
+Art. 13 6
 
 Schlussprüfungen
 
-Die Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe wird mit der
-Bachelorprüfung, die Ausbildung zur Lehrperson für die Sekundarstufe I mit der Masterprüfung
-abgeschlossen.
-
-2. Grundstudium
-
+Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der
+Bachelorprüfung, die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in
+Schulischer Heilpädagogik mit der Masterprüfung abgeschlossen.
+Zwischentitel 7
 Art. 14
 
 Grundsatz
@@ -259,6 +257,7 @@ Eignungsabklärung festgelegten Anforderungen erfüllt sind.
 2 Die Direktionskonferenz erlässt Richtlinien betreffend die Wiederholung nicht bestandener Module, die
 
 vom Konkordatsrat zu genehmigen sind. Die Prüfungskommission legt auf der Grundlage der Richtlinien die
+
 Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
 
 3 Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des Grundjahrs wiederholt werden.
@@ -310,18 +309,15 @@ wissenschaftlichen Regeln bearbeiten und in schriftlicher Form dokumentieren sow
 präsentieren und in einem kritischen Diskurs begründen können. Die Bachelor- oder Masterarbeit ist
 Bestandteil der Bachelor- oder Masterprüfung.
 
-2 Die Bachelor- oder Masterarbeit kann als Einzel- oder als Gruppenarbeit verfasst werden. Bei einer
+2 Die Bachelor- oder Masterarbeit kann als Einzel- oder Gruppenarbeit verfasst werden. 8
 
-Gruppenarbeit muss die Leistung der einzelnen Gruppenmitglieder erkennbar sein.
+3 Die Bachelor- und die Masterarbeit werden von der oder dem betreuenden Dozierenden unter Beizug einer
 
-3 Die Bachelor- oder Masterarbeit wird von den betreuenden Dozierenden und einer weiteren Fachexpertin
-
-oder einem weiteren Fachexperten bewertet.
+weiteren Fachexpertin oder eines weiteren Fachexperten bewertet. 8
 
 4 Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal überarbeitet oder neu erarbeitet werden.
 
 Eine nicht fristgerecht eingereichte Bachelor- oder Masterarbeit gilt als nicht bestanden.
-
 Art. 20
 
 Bachelor- oder Masterprüfung
@@ -335,11 +331,16 @@ in den vier Fächern des Studienbereichs «Fach und Unterricht» für die Sekund
 b. im Fach Deutsch sowie in den drei Fächern des Studienbereichs «Fach und Unterricht» mit Vertiefung
 für die Primarstufe,
 c. im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs «Fach und Unterricht» gemäss
-Vorgaben der Schulleitung für die Ausbildung Kindergarten/Unterstufe,
-d. in Berufspraxis und
+Vorgaben der Schulleitung für die Kindergarten/Unterstufe,
+d. in zwei frei wählbaren Studienbereichen gemäss Studienplan des Masterstudiengangs Schulische
+Heilpädagogik,
 e.
 
-in einem Bereich der Bildungs- und Sozialwissenschaften.
+in Berufspraxis und
+
+f.
+
+in einem Bereich der Bildungs- und Sozialwissenschaften. 9
 
 2 Die Direktionskonferenz kann beschliessen, die Prüfungen auf verschiedene Zeitpunkte während der
 
@@ -361,13 +362,14 @@ Diplom, Diplomzusatz und Diplomzeugnis
 1 Das Diplom bestätigt das Bestehen der Bachelor- oder Masterprüfung in einem Studiengang der
 
 Pädagogischen Hochschule Zentralschweiz und die damit verbundene Erteilung der Lehrbefugnis für
-Kindergarten/Unterstufe, für die Primarstufe oder für die Sekundarstufe I. Die Urkunde wird von der PHZ
-ausgestellt und von der Präsidentin oder dem Präsidenten des Konkordatsrates, der Direktorin oder dem
-Direktor der PHZ und von der Rektorin oder dem Rektor der Teilschule unterzeichnet.
+Kindergarten/Unterstufe und für die Primarstufe, für die Sekundarstufe I oder in Schulischer Heilpädagogik.
+Die Urkunde wird von der PHZ ausgestellt und von der Präsidentin oder dem Präsidenten des
+Konkordatsrates, der Direktorin oder dem Direktor der PHZ und von der Rektorin oder dem Rektor der
+Teilschule unterzeichnet. 10
 
-2 Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden Anerkennungsreglementen 3
+2 Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden Anerkennungsreglementen 11
 
-sowie dem Titelreglement 4 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+sowie dem Titelreglement 12 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
 
 3 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 
@@ -427,11 +429,17 @@ Rechtsmittel
 
 1 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über
 
-die Verwaltungsrechtspflege vom 3. Juli 1972 5 beim Bildungs- und Kulturdepartement des Kantons Luzern
+die Verwaltungsrechtspflege vom 3. Juli 1972 13 beim Bildungs- und Kulturdepartement des Kantons Luzern
 schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
 2 Die Beschwerdefrist beträgt 20 Tage.
 
+Art. 27bis 14
+
+Übergangsregelung
+
+Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt bis und mit denjenigen
+Ausbildungen, die im Studienjahr 2007/2008 beginnen, kantonal luzernisches Recht.
 Art. 28
 
 Inkrafttreten
@@ -440,7 +448,7 @@ Inkrafttreten
 
 2 Mit dem Inkrafttreten dieses Reglementes wird das Prüfungsreglement der Pädagogischen Hochschule
 
-Zentralschweiz vom 6. Februar 2004 6 aufgehoben.
+Zentralschweiz vom 6. Februar 2004 15 aufgehoben.
 
 Luzern, 3. Juli 2006
 
@@ -448,13 +456,67 @@ Im Namen des Konkordatsrates
 Der Präsident: Walter Stählin
 Der Sekretär: Christoph Mylaeus-Renggli
 
-* G 2006 231
+* G 2006 231. Fassung des Titels gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
 1 SRL Nr. 515
 2 SRL Nr. 516
-3 Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999
+3 Fassung gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
+4 Gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255), wurden der Absatz 1 neu gefasst und ein neuer
+Absatz 2 eingefügt. Der bisherige Absatz 2 wurde zu Absatz 3.
+5 Fassung gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
+6 Fassung gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
+7 Der Zwischentitel «2. Grundstudium» wurde durch Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007, aufgehoben.
+8 Fassung gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
+9 Fassung gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
+10 Fassung gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
+11 Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999
 (Ziffer 4.3.2.3. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I
-vom 26. August 1999 (Ziffer 4.3.2.4. Erlasssammlung der EDK)
-4 Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen
-der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK)
-5 SRL Nr. 40
-6 G 2004 38 (SRL Nr. 517b)
+vom 26. August 1999 (Ziffer 4.3.2.4. Erlasssammlung der EDK).
+12 Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im
+Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK).
+13 SRL Nr. 40
+14 Eingefügt durch Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
+15 G 2004 38 (SRL Nr. 517b)
+
+Tabelle der Änderungen des Studien- und Prüfungsreglements der Pädagogischen Hochschule
+Zentralschweiz (PHZ-Prüfungsreglement) vom 3. Juli 2006 (G 2006 231)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+4. 7. 07
+
+―
+
+G 2007 255
+
+Titel vor Art. 14
+Erlasstitel, Art. 1, 2, 6,
+13, 19, 20, 22
+Art. 27bis
+
+aufgehoben
+geändert
+
+1
+
+eingefügt
