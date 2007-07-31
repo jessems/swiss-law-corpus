@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "720.51"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen"
 lang: "de"
-version: "1963-11-01"
-source: "https://www.lexfind.ch/tolv/66007/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12792"
 format: "pdf"
 ---
@@ -26,13 +26,11 @@ Art. 1
 Der Vollzug des Bundesgesetzes, der Vollziehungsverordnungen des
 Bundes und dieser Verordnung obliegt dem Regierungsrat, soweit keine
 anderen Behörden ausdrücklich als zuständig erklärt werden.
-
 2
 
 Der Regierungsrat übt die Aufsicht über Projektierung, Bau, Unterhalt und
 Betrieb der Nationalstrasse und deren technische Einrichtungen und
 Nebenanlagen aus.
-
 3
 
 Er ist zuständig insbesondere für:
@@ -41,7 +39,7 @@ b. die Zusammenarbeit mit den Bundesbehörden bei der Planung und
 Projektierung (Art. 10, 11, 12, 13, 14, 19 und 21 BG);
 c. den Landerwerb (Art. 32 BG) und die Vergebung von Bauarbeiten.
 Art. 2
-Das Baudepartement ist zuständig für:
+Das Bau- und Raumentwicklungsdepartement3 ist zuständig für:
 a. die Ausarbeitung der Ausführungsprojekte (Art. 21 BG), die Aussteckung
 (Art. 26 BG), den Bau und Unterhalt der Nationalstrasse und den Betrieb
 der technischen Einrichtungen;
@@ -53,21 +51,18 @@ Projektierungszonen (Art. 16 Abs. 2 BG) und innerhalb der Baulinien
 d. Publikation der Projektierungszonen und deren Aufhebung (Art. 14
 Abs. 3 und 4 und Art. 17 Abs. 2 BG).
 Art. 3
-
 1
 
 Die Gemeinderäte besorgen die nach Bundesgesetz und Ausführungsvorschriften den Gemeinden zugewiesenen Aufgaben.
-
 2
 
 Sie haben insbesondere folgende Aufgaben:
 a. Auflage der Projektierungszonen (Art. 14 Abs. 3 und 4 BG);
-b. Stellungnahme zu den vom Baudepartement unterbreiteten generellen
-Projekten (Art. 19 Abs. 1 BG);
+b. Stellungnahme zu den vom Bau- und Raumentwicklungsdepartement
+unterbreiteten generellen Projekten (Art. 19 Abs. 1 BG);
 c. Aufsicht über unerlaubte oder bewilligungspflichtige Neu- oder Umbauten
 oder bauliche Anlagen innerhalb der Projektierungszonen und der
-Baulinien und daherige Meldung an das kantonale Baudepartement
-(Art. 15 Abs. 2, Art. 23 Abs. 1 BG);
+Baulinien und daherige Meldung an das Bau- und Raumentwicklungsdepartement (Art. 15 Abs. 2, Art. 23 Abs. 1 BG);
 
 VV zum Bundesgesetz über die Nationalstrassen
 
@@ -79,11 +74,9 @@ d. Auflage der Ausführungsprojekte und der genehmigten Baulinien
 II. Projektierung der Nationalstrasse
 Art. 4
 1
-
 Die Pläne über die Projektierungszonen sind auf den zuständigen
 Gemeindekanzleien zur öffentlichen Einsichtnahme aufzulegen (Art. 14
 Abs. 3 und 4 BG).
-
 2
 
 Die Einsprachefrist beträgt
@@ -105,12 +98,10 @@ Art. 5
 Mit den Gesuchen um Bewilligung baulicher Massnahmen innerhalb der
 Projektierungszonen (Art. 16 BG) sind ein Vorprojekt und ein vom
 zuständigen Grundbuchgeometer erstellter Situationsplan einzureichen.
-
 2
 
-Die Baugesuche sind den Gemeindekanzleien zuhanden des kantonalen
-Baudepartementes im Doppel schriftlich einzureichen.
-
+Die Baugesuche sind den Gemeindekanzleien zuhanden des Bau- und
+Raumentwicklungsdepartements im Doppel schriftlich einzureichen.
 3
 
 Weitere vom Bundesrat gestützt auf Art. 15 Abs. 1 BG der Bewilligungspflicht unterstellte rechtliche oder tatsächliche Verfügungen über das
@@ -123,33 +114,26 @@ Tagen seit der Veröffentlichung der Aufhebung der Projektierungszonen
 dem Regierungsrat schriftlich einzureichen. In der Bekanntmachung über die
 Aufhebung der Projektierungszonen ist auf diese Frist hinzuweisen.
 Art. 7
-
 1
 
 Das generelle Projekt ist den Gemeinden zur Vernehmlassung zu
 unterbreiten (Art. 19 BG).
-
 2
 
 Der Gemeinderat hat seine Vernehmlassung zum generellen Projekt innert
 dreissig Tagen dem Regierungsrat einzureichen.
 Art. 8
-
 1
 
 Das Ausführungsprojekt und die Baulinien sind öffentlich bekanntzumachen und während dreissig Tagen auf den zuständigen Gemeindekanzleien öffentlich aufzulegen.
-
 2
-
 Einsprachen gegen das Ausführungsprojekt und die darin enthaltenen
 Baulinien sind innerhalb der Auflagefrist von dreissig Tagen durch
 eingeschriebenen Brief beim Gemeinderat einzureichen.
-
 3
 
 Nach Ablauf der Einsprachefrist hat der Gemeinderat innert zwanzig Tagen
 die eingegangenen Einsprachen mit einer Stellungnahme dem Regierungsrat einzureichen.
-
 4
 
 Über die Einsprachen entscheidet der Regierungsrat (Art. 27 BG).
@@ -172,27 +156,24 @@ Art. 11
 Für den freihändigen Erwerb des für den Bau der Nationalstrasse
 benötigten Landes kann vom Regierungsrat eine Landerwerbskommission
 eingesetzt werden.
-
 2
 
-Für den Abschluss der Kaufverträge ist das Baudepartement, unter
-Vorbehalt der Genehmigung durch den Regierungsrat, zuständig.
+Für den Abschluss der Kaufverträge ist das Bau- und Raumentwicklungsdepartement, unter Vorbehalt der Genehmigung durch den Regierungsrat,
+zuständig.
 Art. 12
-
 1
 
-Das Baudepartement klärt im Einvernehmen mit dem Staatswirtschaftsdepartement ab, wo eine Landumlegung in Frage kommt und erstattet
-darüber dem Regierungsrat Bericht und Antrag.
-
+Das Bau- und Raumentwicklungsdepartement klärt im Einvernehmen mit
+dem Volkswirtschaftsdepartement ab, wo eine Landumlegung in Frage
+kommt und erstattet darüber dem Regierungsrat Bericht und Antrag.4
 2
 
 Der Regierungsrat entscheidet, ob die Landumlegung durchzuführen ist
 (Art. 36 BG) und setzt allenfalls die Frist gemäss Art. 34 BG fest.
 Art. 13
 Die Vorprojekte und die Neuzuteilungsentwürfe bei Landumlegungen und
-die Gesuche für die Kostenanrechnung sind vom Landwirtschaftsdepartement auszuarbeiten und vom Baudepartement dem Eidgenössischen
-Amt für Strassen- und Flussbau zur Genehmigung einzureichen (Art. 33, 35
-und 38 BG).
+die Gesuche für die Kostenanrechnung sind vom Volkswirtschaftsdepartement auszuarbeiten und vom Bau- und Raumentwicklungsdepartement dem Bundesamt für Strassen zur Genehmigung einzureichen
+(Art. 33, 35 und 38 BG).5
 
 IV.
 
@@ -204,10 +185,9 @@ Art. 14
 
 Der Regierungsrat vergibt die Bauarbeiten. Diese sind zur freien
 Beteiligung auszuschreiben.
-
 2
 
-Das Baudepartement überwacht die Bauarbeiten.
+Das Bau- und Raumentwicklungsdepartement überwacht die Bauarbeiten.
 
 Art. 15
 1
@@ -216,7 +196,6 @@ Für den Bau, die Erweiterung und den Betrieb von Nebenanlagen, wie z.B.
 Anlagen zur Abgabe von Trieb- und Schmierstoffen sowie für Erfrischungsräume und Kioske auf Strassengebiet bedarf es einer Konzession des
 Regierungsrates (Art. 7 BG), unter Vorbehalt der Genehmigung durch die
 Bundesbehörde.
-
 2
 
 In der Konzessionsurkunde sind die erforderlichen Bedingungen und
@@ -230,26 +209,21 @@ Art. 16
 1
 
 Sichtbehindernde Einrichtungen zwischen den Baulinien, die gemäss
-Art. 51 Abs. 1 BG verboten sind, müssen auf Verfügung des Baudepartementes beseitigt werden.
-
+Art. 51 Abs. 1 BG verboten sind, müssen auf Verfügung des Bau- und
+Raumentwicklungsdepartements beseitigt werden.
 2
-
 Die Verfügung wird dem Grundeigentümer unter Angabe der Gründe
 mitgeteilt. Zugleich wird ihm eine angemessene Frist zur Ausführung der
 angeordneten Arbeiten angesetzt.
-
 3
 
 Schadenersatzansprüche gemäss Art. 51 Abs. 2 BG sind innert dreissig
 Tagen nach Erhalt der Verfügung beim Regierungsrat schriftlich geltend zu
 machen.
 Art. 17
-
 1
 
-Vorübergehende Schutzeinrichtungen gemäss Art. 52 BG sind vom
-Baudepartement anzuordnen.
-
+Vorübergehende Schutzeinrichtungen gemäss Art. 52 BG sind vom Bauund Raumentwicklungsdepartement anzuordnen.
 2
 
 Schadenersatzansprüche sind innert zwanzig Tagen seit Wegfall der
@@ -265,15 +239,32 @@ VI. Übergangs- und Schlussbestimmungen
 Art. 19
 Soweit dem Bundesgesetz, den Ausführungsvorschriften des Bundes und
 dieser Verordnung keine Bestimmung entnommen werden kann, sind die
-kantonale Strassenverordnung sowie das Gesetz über den Neu- und
-Ausbau der Kantonsstrassen sinngemäss anzuwenden.
+kantonale Strassenverordnung6 sowie das Gesetz über den Bau und
+Unterhalt der Kantonsstrassen (Kantonsstrassengesetz)7 sinngemäss
+anzuwenden.8
 Art. 20
-Die Verordnung tritt nach der Genehmigung durch den Bundesrat in Kraft.3
+Die Verordnung tritt nach der Genehmigung durch den Bundesrat in Kraft.9
 
 1
+
 2
 3
+4
+5
+6
+7
+8
+9
 
-LB XI, 58
+LB XI, 58; geändert durch das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420)
 SR 725.11
+Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 30.);
+diese Änderung ist im ganzen Erlass berücksichtigt
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 30.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 30.)
+GDB 720.11
+GDB 720.3
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 30.)
 Vom Bundesrat am 1. November 1963 genehmigt
