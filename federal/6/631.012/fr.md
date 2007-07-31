@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070701-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juillet 2007)
+du 4 avril 2007 (Etat le 1er août 2007)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -779,8 +779,8 @@ brut
 —.10
 
 Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du 6
-juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413) et de la DGD
-du 30 juin 2007 (RO 2007 3415).
+juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du 30
+juin 2007 (RO 2007 3415) et du 24 juillet 2007 (RO 2007 3721).
 RS 632.10 annexe
 
 11
@@ -900,8 +900,6 @@ caprine, ainsi que les
 lapins et les volailles
 domestiques)
 
-—.10
-
 2.40
 
 20.––
@@ -910,6 +908,8 @@ domestiques)
 1.—
 
 1.—
+
+—.10
 
 631.012
 
@@ -1182,7 +1182,7 @@ exempt
 2.—
 1.85
 —.50
-2.00
+1.––
 
 —.60
 
@@ -1264,7 +1264,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-5.00
+3.50
 
 20.—
 20.—
@@ -1418,6 +1418,8 @@ corn flakes
 
 10.—
 
+—.60
+
 pour usages techniques
 
 1.—
@@ -1431,8 +1433,6 @@ humaine
 10.—
 
 9.00
-
-—.60
 
 10.—
 4.50
@@ -1533,7 +1533,7 @@ avec résidus pour
 l’affouragement
 
 10.—
-9.60
+8.40
 
 10.—
 10.—
@@ -2115,37 +2115,31 @@ Ordonnance sur les allégements douaniers
 
 No du tarif
 
-Désignation de la marchandise
+1513.
 
 1513.
 
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
-(Par raffinage subséquent, on entend une ou
-plusieurs des étapes
-suivantes du raffinage:
-désacidification, décoloration, désodorisation)
+1513.
+
+1513.
+
+Désignation de la marchandise
+
+Huiles de coco (huile de coprah), de
+19 98 palmiste ou de babassu et leurs frac29 98 tions, même raffinées, mais non chimiquement modifiées
+
+21 90
+
 Huile de palmiste, brute
-pour la fabrication de
-pâtes à tartiner des
-numéros de tarif
-2106.9050 ou 2106.9074
+
 Fractions des huiles de palmiste ou de
-pour raffinage subsébabassu, même raffinées, non chimiquent puis fabrication de
-quement modifiées, ayant un point de
-graisses et huiles
-fusion situé au-dessus de celui des huiles alimentaires
-de palmiste ou de babassu
-(Par raffinage subséquent, on entend une ou
-plusieurs des étapes
-suivantes du raffinage:
-désacidification, décoloration, désodorisation)
+29 18 babassu, même raffinées, non chimi29 19 quement modifiées, ayant un point de
+fusion situé au-dessus de celui des
+huiles de palmiste ou de babassu
+
 Fractions des huiles de palmiste ou de
-pour la fabrication de
-babassu, non chimiquement modifiées,
-graisses et d’huiles
-ayant un point de fusion situé au-dessus alimentaires
+29 18 babassu, non chimiquement modifiées,
+29 19 ayant un point de fusion situé au-dessus
 de celui des huiles de palmiste ou de
 babassu, raffinées
 Remarque:
@@ -2156,52 +2150,44 @@ avec d’autres matières de base et substances. Une simple refonte dans des
 récipients plus petits ou dans des formes
 déterminées pour la vente au détail ne
 suffit pas
+1514.
 Huiles de colza, de navette ou de
-pour usages techniques
-moutarde et leurs fractions, même
-raffinées, mais non chimiquement
-modifiées
-
-1513.
-
-1513.
-
-1513.
-
-1514.
-
-1514.
-
-Emploi
-
-Huiles de coco (huile de coprah), de
-19 98 palmiste ou de babassu et leurs frac29 98 tions, même raffinées, mais non chimiquement modifiées
-
-21 90
-
-29 18
-29 19
-
-29 18
-29 19
-
-11 90
-19 91
-19 99
+11 90 moutarde et leurs fractions, même
+19 91 raffinées, mais non chimiquement
+19 99 modifiées
 91 90
 99 91
 99 99
-
+1514.
 Huiles de colza, de navette ou de
 19 91 moutarde et leurs fractions, même
 99 91 raffinées, mais non chimiquement
 modifiées
+
+Emploi
 
 pour raffinage subséquent et puis fabrication
 de graisses et huiles
 alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+pour la fabrication de
+pâtes à tartiner des
+numéros de tarif
+2106.9050 ou
+2106.9074
+pour raffinage subséquent puis fabrication de
+graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation)
+pour la fabrication de
+graisses et d’huiles
+alimentaires
 
 Taux du droit
 Fr. par 100 kg
@@ -2215,7 +2201,15 @@ brut
 
 163.––
 
+pour usages techniques
+
 1.—
+
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
 
 139.70
 
@@ -2382,6 +2376,19 @@ Glucose, à l’état solide, chimiquement
 Sirop de glucose
 30 48
 
+1904.
+
+10 91
+10 99
+20 93
+20 98
+
+Grains de céréales, concassés et prépa90 90 rés
+Remarque:
+Marchandises de la Communauté
+européenne, de l’Association européenne de libre-échange et des pays
+bénéficiaires de préférences selon
+
 Emploi
 
 Taux du droit
@@ -2417,33 +2424,22 @@ leurs esters et d’acide
 gluconique
 pour le raffinage
 
-16.29
+19.39
 
-25.68
+30.08
 
 pour usages techniques
 
-4.94
+5.63
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
 de produits pharmaceutiques
-1904.
-Grains de céréales, concassés et préparés pour la fabrication de
+pour la fabrication de
 corn flakes et produits
-90 90 Remarque:
 similaires
-Marchandises de la Communauté
-européenne, de l’Association européenne de libre-échange et des pays
-bénéficiaires de préférences selon
-l’ordonnance du 27 juin 1995 sur les
 
-––.70
-
-10 91
-10 99
-20 93
-20 98
+––.80
 
 6.—
 
@@ -2469,6 +2465,7 @@ Régime général
 
 Désignation de la marchandise
 
+l’ordonnance du 27 juin 1995 sur les
 droits de douane applicables aux marchandises dans le trafic avec les Etats
 ayant conclu des accords de libreéchange11: Fr. 4.80.
 Cornichons, en récipients
@@ -2811,8 +2808,9 @@ pour l’alimentation
 humaine
 pour l’utilisation comme
 adjuvant de panification
-auxiliaire technique pour
-les aliments pour animaux des espèces
+auxiliaire technique
+pour les aliments pour
+animaux des espèces
 bovine, ovine, caprine,
 porcine et équine ainsi
 que pour les lapins et les
@@ -2925,6 +2923,30 @@ couches et similaires
 
 —.10
 
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
+
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
+
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
+
 21 00
 31 00
 40 00
@@ -2973,30 +2995,6 @@ fibreuse totale sont constitués par des
 fibres de bois obtenues par le procédé
 
 —.10
-
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-
-––.10
-
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-
-––.10
-
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-
-––.10
 
 ––.10
 ––.10
@@ -3457,32 +3455,46 @@ Désignation de la marchandise
 
 7204.
 
+Véhicules automobiles, usagés, en fer
+49 00 ou en acier
+7217.
+Fils en fer ou en aciers non alliés
+10 10
+7225.
+Tôles magnétiques en acier au silicium,
+11 11/ en feuilles ou en bandes, sans égard à la
+19 90 largeur
+7226.
+11 11/
+19 90
+7601.
+Aluminium sous forme brute
+20 00
+7605.
+Fils en aluminium
+21 00
+8408.
+
+34
+
+Moteurs à piston, à allumage par
+20 10 compression (moteur diesel)
+
 Emploi
 
 Taux du droit
 Fr. par 100 kg
 brut
 
-Véhicules automobiles, usagés, en fer
-49 00 ou en acier
-7217.
-Fils en fer ou en aciers non alliés
-10 10
-
 pour découpage au
 shredder
 pour la fabrication de
 pointes en fil de fer
-
-exempt
-
-7225.
-
 construction de parties
 électriques de machines
 et d’appareils
 
-—.20
+exempt
 
 pour matriçage,
 laminage ou étirage
@@ -3496,29 +3508,8 @@ tarif 8704
 
 10.—
 
-7226.
-7601.
-7605.
-8408.
-
-34
-
-Tôles magnétiques en acier au silicium,
-11 11/ en feuilles ou en bandes, sans égard à la
-19 90 largeur
-
 ––.10
-
-11 11/
-19 90
-20 00
-21 00
-
-Aluminium sous forme brute
-Fils en aluminium
-
-Moteurs à piston, à allumage par
-20 10 compression (moteur diesel)
+—.20
 
 —.60
 21.––
