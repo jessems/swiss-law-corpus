@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.1"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/66916/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13013"
 format: "pdf"
 ---
@@ -376,16 +376,15 @@ Das Obergericht leitet die Anträge betreffend Rechnung und Voranschlag
 sowie den Finanzplan der Gerichte an den Regierungsrat weiter.
 4
 
-Die Dienstleistungen der Staatsverwaltung, insbesondere der Staatskasse,
-des Amtes für Informatik, des Personalamtes und des Hochbauamtes,
-stehen den Gerichten im Rahmen des Staatsvoranschlags und gegen
-interne Verrechnung zur Verfügung.
+Die Dienstleistungen der Staatsverwaltung, insbesondere der Finanzverwaltung, des Informatikleistungszentrums Obwalden – Nidwalden (ILZ),
+des Personalamtes und des Hoch- und Tiefbauamtes, stehen den Gerichten
+im Rahmen des Staatsvoranschlags und gegen interne Verrechnung zur
+Verfügung.7
 Art. 22
 
 b. Personalentscheide
 
 1
-
 Im Rahmen des kantonalen Personalrechts werden die Gerichtsschreiber
 sowie das übrige Gerichtspersonal durch die betreffenden Gerichtspräsidien
 angestellt. Dasselbe gilt für Beförderungen und weitere personalrechtliche
@@ -396,7 +395,7 @@ Personalrechtliche Entscheide des Kantonsgerichtspräsidiums und des
 Obergerichtspräsidiums können innert 30 Tagen beim Verwaltungsgericht,
 personalrechtliche Entscheide des Verwaltungsgerichtspräsidiums beim
 Obergericht angefochten werden.
-Art. 237
+Art. 238
 
 Gesetz über die Gerichtsorganisation
 
@@ -520,7 +519,7 @@ Ist der letzte Tag einer Frist ein Samstag, Sonntag oder für den ganzen
 Kanton geltender Feiertag, so endigt sie am nächstfolgenden Werktag. Der
 2. Januar, Ostermontag, Pfingstmontag, 26. Dezember sowie der 1. August
 werden bezüglich des Fristenlaufs den für den ganzen Kanton geltenden
-Feiertagen gleichgestellt.8
+Feiertagen gleichgestellt.9
 3
 
 Eine Frist ist nur dann eingehalten, wenn die Handlung innerhalb derselben
@@ -585,7 +584,7 @@ schriftlichen Verfahrens.
 Der Kantonsrat regelt die Einzelheiten in den Prozessordnungen.
 
 F. Gebühren und Entschädigungen
-Art. 329
+Art. 3210
 
 Gebühren und Entschädigungen in Gerichtsverfahren
 
@@ -625,7 +624,7 @@ f. in den Verfahren, die direkt bei der Obergerichtskommission oder bei
 einem Schiedsgericht hängig zu machen sind;
 g. in den Fällen, die bei der Grundbuchbereinigungskommission oder der
 Schätzungskommission in Enteignungssachen hängig zu machen sind;
-h. bei Scheidungen und Trennungen auf gemeinsames Begehren.10
+h. bei Scheidungen und Trennungen auf gemeinsames Begehren.11
 3
 Das Friedensrichteramt beurteilt nach erfolglosem Vermittlungsversuch alle
 Zivilstreitigkeiten endgültig, deren Streitwert ohne Zins und Kosten Fr. 500.–
@@ -663,24 +662,24 @@ Aufgaben;
 h. zur Erledigung von Rechtshilfegesuchen in Zivilsachen und auf dem
 Gebiet des Schuldbetreibungs- und Konkursrechts;
 i. für die Durchführung von Vermittlungsversuchen bei Ehescheidungen
-und Ehetrennungen auf Klage;11
+und Ehetrennungen auf Klage;12
 j. zur Erledigung von Scheidungen und Trennungen auf gemeinsames
-Begehren mit umfassender Einigung.12
+Begehren mit umfassender Einigung.13
 2
 Das Kantonsgerichtspräsidium entscheidet im summarischen Verfahren
-über Begehren gemäss Art. 2 der Ausführungsbestimmungen zum
-Eherecht13.14
+über Begehren gemäss Art. 2a der Ausführungsbestimmungen zum
+Eherecht14. 15
 3
 
 Es kann die Erledigung von Rechtshilfegesuchen, die Erhebung von
 Beweisen, den Versuch der gütlichen Beilegung des Prozesses sowie die
 Durchführung der Anhörung der Parteien in Scheidungen und Trennungen
 auf gemeinsames Begehren an den Gerichtsschreiber oder die
-Gerichtsschreiberin delegieren.15
+Gerichtsschreiberin delegieren.16
 4
 
 Es kann die Durchführung von Vermittlungsversuchen bei Ehescheidungsund Ehetrennungsklagen (Abs. 1 Bst. i dieses Gesetzes) an die
-Gerichtsschreiberin oder den Gerichtsschreiber delegieren.16
+Gerichtsschreiberin oder den Gerichtsschreiber delegieren.17
 5
 
 In folgenden Fällen der Scheidungen und Trennungen auf gemeinsames
@@ -690,7 +689,7 @@ a. wenn die Parteien nachträglich die gerichtliche Beurteilung von
 Scheidungs- oder Trennungsfolgen beantragen;
 b. wenn infolge Fehlens der Voraussetzungen einer Scheidung oder
 Trennung auf gemeinsames Begehren eine Frist zur Scheidung bzw.
-Trennung auf Klage angesetzt werden muss.17
+Trennung auf Klage angesetzt werden muss.18
 Art. 35
 
 Kantonsgericht
@@ -707,7 +706,7 @@ einzige kantonale Instanz vorschreibt.
 
 In Ehescheidungs- und Ehetrennungssachen, in welchen die Parteien im
 Verlaufe des Verfahrens eine umfassende Vereinbarung getroffen haben,
-entscheidet das Kantonsgerichtspräsidium.18
+entscheidet das Kantonsgerichtspräsidium.19
 
 Gesetz über die Gerichtsorganisation
 
@@ -824,7 +823,7 @@ Das Verhöramt kann Bussen, bei Unternehmen bis Fr. 500 000.–,
 Geldstrafen von nicht mehr als 180 Tagessätzen, gemeinnützige Arbeit von
 nicht mehr als 720 Stunden, Freiheitsstrafen von weniger als sechs Monaten
 und Massnahmen nach Art. 59 bis Art. 61 sowie Art. 63 und 64 sowie
-andere Massnahmen nach Art. 67 ff. des Schweizerischen Strafgesetzbuches19 verhängen.20
+andere Massnahmen nach Art. 67 ff. des Schweizerischen Strafgesetzbuches20 verhängen.21
 3
 
 Die Einsprache wird dem Antrag auf Überweisung gleichgestellt, sofern das
@@ -875,7 +874,7 @@ sowie die Erledigung von Rechtshilfegesuchen an Verhöramtsschreiber
 übertragen.
 
 Gesetz über die Gerichtsorganisation
-Art. 4821
+Art. 4822
 
 134.1
 
@@ -948,10 +947,10 @@ Bestimmungen dieses Gesetzes durch die Untersuchungsorgane zu
 überwachen und ihnen nötigenfalls Weisungen zu erteilen.
 
 C. Untersuchungs- und Gerichtsbehörden im Jugendstrafverfahren
-Art. 5422
+Art. 5423
 
 Gesetz über die Gerichtsorganisation
-Art. 5523
+Art. 5524
 
 134.1
 
@@ -964,7 +963,7 @@ des Verhöramtes im Untersuchungsverfahren gelten sinngemäss auch für
 die Jugendanwaltschaft.
 Art. 56
 
-b. Strafbefehl, Anklage und übrige Aufgaben24
+b. Strafbefehl, Anklage und übrige Aufgaben25
 
 1
 
@@ -985,7 +984,7 @@ Verfahrenseinstellungen bedürfen der Genehmigung durch die Staatsanwaltschaft.
 
 Die Jugendanwaltschaft
 Untersuchungsfälle.
-Art. 5725
+Art. 5726
 
 führt
 
@@ -1003,7 +1002,7 @@ c. Beizug des Sozialdienstes
 
 Die Jugendanwaltschaft kann sich durch den Sozialdienst der Gemeinden
 beraten lassen.
-Art. 5826
+Art. 5827
 
 Jugendgericht
 
@@ -1090,7 +1089,7 @@ ist zulässig gegen Entscheide der letzten kantonalen Verwaltungsbehörden:
 a. wenn gegen den letztinstanzlichen kantonalen Verwaltungsentscheid die
 staatsrechtliche Beschwerde oder die Verwaltungsgerichtsbeschwerde
 an das Bundesgericht zulässig ist; vorbehalten bleiben die Vorschriften
-der Baugesetzgebung sowie Administrativmassnahmen im Strassenverkehr;27
+der Baugesetzgebung sowie Administrativmassnahmen im Strassenverkehr;28
 b. wenn gegen den letztinstanzlichen kantonalen Entscheid die
 Verwaltungsgerichtsbeschwerde an das Eidgenössische Versicherungsgericht zulässig ist, vorbehältlich einer interkantonalen Regelung im
 Arbeitslosenversicherungsrecht;
@@ -1112,10 +1111,8 @@ oder die Akteneinsicht kann gegen letztinstanzlich zuständige
 Verwaltungsbehörden beim Verwaltungsgericht Beschwerde geführt werden,
 auch wenn dessen Zuständigkeit in der Sache selbst nicht gegeben ist.
 3
-In Verfahren über Versicherungsstreitigkeiten, für die das Bundesrecht die
-schiedsgerichtliche Behandlung vorschreibt, hat das Präsidium des
-Verwaltungsgerichts den Vorsitz. Es führt nötigenfalls vorgängig das
-Vermittlungsverfahren durch.
+
+...29
 
 Art. 65
 
@@ -1153,26 +1150,34 @@ Art. 67
 c. Neue Vorbringen
 
 1
+
 Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die
 Beurteilung der Verwaltungsgerichtsbeschwerde die tatsächlichen und
 rechtlichen Verhältnisse im Zeitpunkt des angefochtenen Entscheides
 massgebend.
 2
-
 Neue Anträge oder die Ausdehnung der im vorinstanzlichen Verfahren
 gestellten Anträge sind unzulässig.
 3
-
 Das Vorbringen neuer Tatsachen ist in Steuerstrafverfahren unbeschränkt
 zulässig, in den andern Verfahren, soweit der angefochtene Entscheid dazu
 Anlass gibt. Neue Beweismittel sind immer zulässig.
 
+C. Andere Instanzen
+Art. 67a30
+
+Schiedsgericht in Versicherungsstreitigkeiten
+
+In Verfahren über Versicherungsstreitigkeiten, für die das Bundesrecht die
+schiedsgerichtliche Behandlung vorschreibt, hat das Präsidium des
+Verwaltungsgerichts den Vorsitz. Es führt nötigenfalls vorgängig das
+Vermittlungsverfahren durch.
+
 Gesetz über die Gerichtsorganisation
 
-134.1
-
-C. Andere Instanzen
 Art. 68
+
+134.1
 
 Opferhilfegesetz
 a. Entschädigung und Genugtuung
@@ -1185,7 +1190,7 @@ b. Rechtsmittel
 
 Entscheide des Verhöramtes betreffend Genugtuung und Entschädigung
 können mit Beschwerde bei der Obergerichtskommission angefochten
-werden. Die Vorschriften der Strafprozessordnung28 über das Beschwerdeverfahren sind sinngemäss anwendbar, soweit das Opferhilfegesetz nicht
+werden. Die Vorschriften der Strafprozessordnung31 über das Beschwerdeverfahren sind sinngemäss anwendbar, soweit das Opferhilfegesetz nicht
 etwas anderes vorschreibt.
 Art. 70
 
@@ -1200,26 +1205,25 @@ Art. 71
 b. Rechtsmittel
 
 Die Obergerichtskommission beurteilt Beschwerden gegen Verfügungen der
-Fremdenpolizei und des Kantonsgerichtspräsidiums im Bereich der Zwangsmassnahmen im Ausländerrecht.
+Abteilung Migration und des Kantonsgerichtspräsidiums im Bereich der
+Zwangsmassnahmen im Ausländerrecht.32
 Art. 72
 
 Administrativmassnahmen im Strassenverkehr
 a. Erste Instanz
 
 1
-
 Als erstinstanzliche Verwaltungsbehörde für Administrativmassnahmen im
 Strassenverkehr ist das Verhöramt zuständig.
 2
 
-Es sorgt in Zusammenarbeit mit dem für den Strassenverkehr zuständigen
-Amt für die Nachschulung von fehlbaren Lenkern29.
+Es sorgt in Zusammenarbeit mit dem Verkehrssicherheitszentrum
+Obwalden/Nidwalden (VSZ) für die Nachschulung von fehlbaren Lenkern33.34
 Art. 73
 
 b. Rechtsmittel
 
 1
-
 Erstinstanzliche
 Verfügungen
 können
@@ -1270,7 +1274,7 @@ b. für die Verrichtungen des Konkursgerichtes nach Art. 162, 166 bis 173a,
 c. als Arrestrichterin oder Arrestrichter nach Art. 272, 274 und 278;
 d. für streitige Fälle bei heimlich oder gewaltsam aus der Retention der
 Vermieterin oder des Vermieters oder der Verpächterin oder des
-Verpächters fortgeschafften Gegenständen nach Art. 284;30
+Verpächters fortgeschafften Gegenständen nach Art. 284;35
 e. für die Feststellung neuen Vermögens gemäss Art. 265a;
 f. als Nachlassrichterin oder Nachlassrichter nach Art. 293 ff. und 338 ff.;
 g. zur Eröffnung der konkursamtlichen Liquidation einer ausgeschlagenen
@@ -1291,8 +1295,8 @@ zuständig.
 3
 
 Sie entscheidet im Rekursverfahren über Rechtsöffnungsentscheide sowie
-jene Entscheide des Kantonsgerichtspräsidiums, die nach Art. 174, 185 und
-278 SchKG ausdrücklich als weiterziehbar erklärt sind.31
+jene Entscheide des Kantonsgerichtspräsidiums, die nach Art. 174, 185,
+265a Abs. 4 und 278 SchKG ausdrücklich als weiterziehbar erklärt sind.36
 Art. 77
 
 Übrige Zuständigkeit
@@ -1345,8 +1349,8 @@ Zuständige Behörden
 
 1
 
-Die Vollstreckung von Strafen und Massnahmen obliegt dem
-Justizdepartement. Der Kantonsrat regelt das Nähere durch Verordnung.
+Die Vollstreckung von Strafen und Massnahmen obliegt dem Sicherheitsund Gesundheitsdepartement. Der Kantonsrat regelt das Nähere durch
+Verordnung.37
 2
 
 Für den Bereich des Jugendstrafrechts kann der Kantonsrat die
@@ -1377,29 +1381,29 @@ Wirkung.
 Bei der Berechnung der Amtsdauer im Hinblick auf die Amtszeitbeschränkung der Mitglieder der Gerichte zählen nur die Jahre als
 ordentliche Mitglieder.
 4
-
 Soweit in diesem Gesetz auf das Bundesgesetz über Schuldbetreibung
 und Konkurs verwiesen wird, beziehen sich die Verweisungen auf die ab
 1. Januar 1997 geltende Fassung.
+
 Art. 85
 
 Änderung bisherigen Rechts
 
 1
-Art. 79 Abs. 3 zweiter Satz des Schulgesetzes vom 28. Mai 197832 wird wie
-folgt geändert:
 
+Art. 79 Abs. 3 zweiter Satz des Schulgesetzes vom 28. Mai 197838 wird wie
+folgt geändert:
 «Zuständigkeit und Verfahren richten sich nach der Gesetzgebung über die
 Gerichtsorganisation.»
-2
-
-Das Gesetz über die Zwangsenteignung vom 9. April 187733 wird wie folgt
-geändert:
 
 Gesetz über die Gerichtsorganisation
 
 134.1
 
+2
+
+Das Gesetz über die Zwangsenteignung vom 9. April 187739 wird wie folgt
+geändert:
 a. Art. 13 Abs. 3
 Sofern von einer Partei nicht innert 14 Tagen nach Mitteilung des
 Entscheides das schriftliche Verlangen auf Behandlung der Frage durch
@@ -1438,17 +1442,17 @@ Art. 86
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a. das Gerichtsorganisationsgesetz vom 4. März 197334,
+a. das Gerichtsorganisationsgesetz vom 4. März 197340,
 b. Art. 1 bis 4 des Gesetzes betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches vom 30. April 191135,
+Zivilgesetzbuches vom 30. April 191141,
 c. Art. 15 des Gesetzes über Familienzulagen für Arbeitnehmer vom 9. Mai
-195436.
+195442.
 Art. 87
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.37 Art. 75 bis
-79 dieses Gesetzes bedürfen der Genehmigung des Bundes.38
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.43 Art. 75 bis
+79 dieses Gesetzes bedürfen der Genehmigung des Bundes.44
 
 1
 
@@ -1458,9 +1462,6 @@ Justiz- und Polizeidepartement genehmigt am 10. November 1999, in Kraft seit
 vom 24. Mai 2002, in Kraft seit 1. Juli 2002 (ABl 2002, 655), Nachtrag vom 24. Mai
 2002, in Kraft seit 1. Juli 2002 (ABl 2002, 668), Nachtrag vom 28. November 2002, in
 Kraft seit 1. Januar 2003 (ABl 2002, 1492), das Allgemeine Gebührengesetz vom
-21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553), Nachtrag zum Steuergesetz
-vom 14. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, Anhang:
-Abstimmungsvorlage vom 11. Dezember 2005, S. 12), und das Einführungsgesetz zur
 
 Gesetz über die Gerichtsorganisation
 
@@ -1501,17 +1502,28 @@ Gesetz über die Gerichtsorganisation
 36
 37
 38
+39
+40
+41
+42
+43
+44
 
 134.1
 
+21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553), Nachtrag zum Steuergesetz
+vom 14. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, Anhang:
+Abstimmungsvorlage vom 11. Dezember 2005, S. 12), das Einführungsgesetz zur
 Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum
 AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249;
-ABl 2006, 1896)
+ABl 2006, 1896), und das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007
+(ABl 2007, 420)
 GDB 101
 Eingefügt durch Nachtrag vom 15. Oktober 1999
 GDB 134.12
 Eingefügt durch Nachtrag vom 24. Mai 2002
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. a.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
 Aufgehoben durch Art. 27 Bst. b des Gesetzes über die Ausübung des Anwaltsberufes
 vom 24. Mai 2002
 Geändert durch Nachtrag vom 15. Oktober 1999
@@ -1520,7 +1532,7 @@ Eingefügt durch Nachtrag vom 15. Oktober 1999
 Geändert durch Nachtrag vom 15. Oktober 1999
 Eingefügt durch Nachtrag vom 15. Oktober 1999
 GDB 211.311
-Geändert durch Nachtrag vom 15. Oktober 1999
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
 Eingefügt durch Nachtrag vom 15. Oktober 1999
 Eingefügt durch Nachtrag vom 15. Oktober 1999
 Abs. 5 eingefügt durch Nachtrag vom 15. Oktober 1999
@@ -1534,11 +1546,16 @@ Geändert durch Nachtrag vom 28. November 2002
 Fassung gemäss Nachtrag vom 28. November 2002
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. e.)
 Geändert durch Nachtrag zum Steuergesetz vom 14. Oktober 2005
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
 Art. 134 ff., GDB 320.11
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
 Art. 40 der Verordnung über die Zulassung von Personen und Fahrzeugen zum
 Strassenverkehr (VZV), SR 741.51
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
 Geändert durch Nachtrag vom 15. Oktober 1999
-Geändert durch Nachtrag vom 15. Oktober 1999
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
 GDB 410.1
 GDB 760.1
 LB XIII, 61, XVIII, 164, und XX, 306
