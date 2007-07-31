@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.215"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2003-03-01"
-source: "https://www.lexfind.ch/tolv/67067/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13055"
 format: "pdf"
 ---
@@ -31,12 +31,10 @@ a. Bestand
 1
 
 Die kantonale Maturitätsprüfungskommission besteht aus sieben Mitgliedern.
-
 2
 
 Die Mitglieder und die Präsidentin oder der Präsident der Maturitätsprüfungskommission sowie die erforderlichen Ersatzmitglieder für die Dauer
 der Maturitätsprüfungen werden durch den Regierungsrat gewählt.
-
 3
 
 Die Rektorin oder der Rektor der jeweiligen Maturitätsschule nimmt mit
@@ -46,11 +44,9 @@ Art. 2
 b. Aufgaben
 
 1
-
 Der Maturitätsprüfungskommission obliegt der Vollzug der eidgenössischen
 und kantonalen Vorschriften über die Maturitätsprüfungen, soweit dafür nicht
 ausdrücklich ein anderes Organ als zuständig erklärt wird.
-
 2
 
 Sie hat insbesondere:
@@ -59,21 +55,17 @@ b. die Prüfungen zu leiten und deren Ergebnisse festzustellen,
 c. den Prüfungstermin und den Prüfungsplan in Absprache mit den
 zuständigen Rektoraten zu bestimmen und
 d. Einsprachen gegen Matura-Ergebnisse zu behandeln.
-
 3
 
 Die Maturitätsprüfungskommission teilt der Schweizerischen Maturitätskommission den Prüfungstermin und den Prüfungsplan rechtzeitig mit.
-
 4
 
 Die Präsidentin oder der Präsident entscheidet nach Rücksprache mit dem
 Rektorat über Streitfälle im Rahmen dieses Reglements.
-
 5
-
 Der Kantonsschulkommission ist alljährlich Bericht über die Maturitätsprüfungen in Sarnen zu erstatten.
-Art. 3
 
+Art. 3
 1
 
 Examinatoren/Examinatorinnen und Experten/Expertinnen
@@ -89,7 +81,6 @@ Reglement über die Maturitätsprüfungen
 abnehmen kann, bestimmt die Maturitätsprüfungskommission auf Antrag
 des Rektorates einen Ersatz.
 2
-
 Als Expertinnen oder Experten amten die
 Ersatzmitglieder der Maturitätsprüfungskommission.
 
@@ -100,28 +91,23 @@ bzw.
 die
 
 3
-
 Die Maturitätsprüfungskommission erlässt Richtlinien, welche die Aufgaben
 der Examinatorinnen und Examinatoren sowie der Expertinnen und
 Experten umschreiben.
+
 Art. 4
 
 Schlusskonferenz
 
 1
-
 Die Maturitätsprüfungskommission bildet zusammen mit dem Rektorat und
 den Examinatorinnen und Examinatoren der betreffenden Maturitätsschule
 die Schlusskonferenz. Die Ersatzmitglieder nehmen an der Schlusskonferenz jener Schule teil, an der sie als Expertinnen oder Experten
 geamtet haben.
-
 2
-
 Die Schlusskonferenz stellt die Prüfungsergebnisse fest und bereinigt
 allfällige Differenzen.
-
 3
-
 Bei Abstimmungen sind nur die Mitglieder und Ersatzmitglieder der
 Maturitätsprüfungskommission stimmberechtigt.6
 
@@ -135,13 +121,10 @@ Expertinnen oder Experten haben in den Ausstand zu treten, wenn sie:
 a. mit einer Kandidatin oder einem Kandidaten in gerader Linie oder in der
 Seitenlinie bis zum dritten Grad verwandt oder verschwägert sind,
 b. aus andern Gründen als befangen erscheinen.
-
 2
-
 Examinatorinnen oder Examinatoren haben unter den Voraussetzungen
 von Absatz 1 für das betreffende Fach bei der Abnahme der mündlichen und
 Korrektur der schriftlichen Prüfung in Ausstand zu treten. Die Maturitätsprüfungskommission bestimmt einen Ersatz.
-
 3
 
 Das Rektorat hat die Pflicht, auf Ausstandsgründe aufmerksam zu machen.
@@ -161,7 +144,6 @@ a. die Mitglieder der Kantonsschulkommission in der Kantonsschule in
 Sarnen,
 b. die Mitglieder und Ersatzmitglieder der kantonalen Maturitätsprüfungskommission und die Mitglieder der Schweizerischen Maturitätskommission,
 c. die Lehrpersonen der Maturitätsschulen des Kantons.
-
 2
 
 Auf Gesuch hin kann das Präsidium der Maturitätsprüfungskommission im
@@ -172,9 +154,9 @@ Art. 7
 Entschädigungen
 
 Die Mitglieder und Ersatzmitglieder der Maturitätsprüfungskommission
-beziehen das für die Kommissionen in der Verordnung über Entschädigungen der nebenamtlichen Behörden und Beamten7 festgesetzte
+beziehen das für die Kommissionen im Behördengesetz7 festgesetzte
 Taggeld und die Vergütung der tatsächlichen Reiseauslagen. Für kantonale
-Angestellte gilt die Beamtenordnung8.
+Angestellte gilt die Personalverordnung8. 9
 
 Reglement über die Maturitätsprüfungen
 
@@ -187,7 +169,7 @@ Art. 8
 Ziel
 
 Die Maturitätsprüfung soll feststellen, ob die Kandidatin oder der Kandidat
-die Hochschulreife erlangt hat. Dies setzt im Sinn von Art. 5 MAR9 den
+die Hochschulreife erlangt hat. Dies setzt im Sinn von Art. 5 MAR10 den
 sichern Besitz grundlegender Kenntnisse voraus, verlangt aber ebenso
 selbständiges Denken und Arbeiten sowie die Fähigkeit, sich richtig und
 sprachlich treffend auszudrücken.
@@ -201,12 +183,10 @@ Die Anforderungen für die einzelnen Prüfungsfächer werden von der
 Maturitätsprüfungskommission aufgrund des Stoff- bzw. Lehrplans in
 Richtlinien festgelegt. Die Prüfungsaufgaben müssen dem Stoff- und
 Lehrplan entsprechen.
-
 2
 
 Die Reifeerklärung erfolgt aufgrund der Leistungen während der Schulzeit
 und der Maturitätsprüfung.
-
 3
 
 Bei der Prüfung ist im wesentlichen das Unterrichtspensum der letzten zwei
@@ -236,12 +216,10 @@ Hilfsmittel, Abgabe der Arbeiten
 
 Das Rektorat bezeichnet auf Antrag der Fachlehrperson die zulässigen
 Hilfsmittel.
-
 2
 
 Alle Arbeiten und, je nach Anweisung der Fachlehrperson, auch alle
 Entwürfe sind rechtzeitig abzugeben.
-
 3
 
 Während der Prüfungen darf der Prüfungsraum nur mit Zustimmung der
@@ -256,14 +234,11 @@ Die Mitnahme oder der Gebrauch unerlaubter Hilfsmittel sowie jede andere
 Unredlichkeit werden mit dem Ausschluss von der Prüfung oder mit der
 Verweigerung bzw. Ungültigkeitserklärung des Maturitätszeugnisses
 bestraft.
-
 2
 
 Liegt der begründete Verdacht einer Unredlichkeit vor, so erhält die
 Kandidatin oder der Kandidat im betreffenden Fach neue Aufgaben.
-
 3
-
 Über jeden Vorfall nimmt die Expertin oder der Experte sofort ein Protokoll
 auf.
 
@@ -280,16 +255,13 @@ Art. 14
 Disziplinarmassnahmen
 
 1
-
 Wer durch sein Verhalten (Verletzung der Anstandsregeln, unbegründetes
 Verweigern von Antworten usw.) den Verlauf der Prüfung stört oder
 verunmöglicht, kann disziplinarisch zur Verantwortung gezogen werden.
-
 2
 
 Disziplinarmassnahmen erlässt auf Antrag der Expertinnen oder Experten
 die Maturitätsprüfungskommission.
-
 3
 
 Als Disziplinarmassnahmen gelten:
@@ -297,15 +269,14 @@ a. Verweis,
 b. Wiederholung der betreffenden schriftlichen oder mündlichen Prüfung,
 die Kandidatin oder der Kandidat hat für die Kosten aufzukommen sowie
 c. Ausschluss aus den Prüfungen.
-
 4
 
 Einzelne Massnahmen können miteinander verbunden werden.
 
 5
-
 Wer von den Prüfungen ausgeschlossen wird, kann diese frühestens am
 nächsten ordentlichen Prüfungstermin wiederholen.
+
 Art. 15
 
 Maturitätsfächer
@@ -336,7 +307,6 @@ Schriftlich und mündlich wird in folgenden Fächern geprüft:
 3. Mathematik,
 4. Schwerpunktfach,
 5. Englisch/Griechisch.
-
 2
 
 Nur mündlich wird in folgendem Fach geprüft:
@@ -347,7 +317,7 @@ Unterrichtsdauer
 
 In den Prüfungsfächern ist der Unterricht bis zum Ende der Schulzeit zu
 führen. In den übrigen Fächern darf er nicht früher als zwei Jahre vor Ende
-der gesamten Schulzeit abgeschlossen werden. Über Ausnahmen entscheidet auf Gesuch der jeweiligen Schule hin die Maturitätsprüfungskommission.10
+der gesamten Schulzeit abgeschlossen werden. Über Ausnahmen entscheidet auf Gesuch der jeweiligen Schule hin die Maturitätsprüfungskommission.11
 
 Reglement über die Maturitätsprüfungen
 
@@ -387,34 +357,26 @@ Durchführung
 
 Die mündliche Prüfung nimmt die zuständige Fachlehrperson im Beisein
 einer Expertin oder eines Experten der Maturitätsprüfungskommission ab.
-
 2
 
 Jede Kandidatin oder jeder Kandidat ist einzeln während 15 Minuten zu
 prüfen.
-
 3
 
 Der Kandidatin oder dem Kandidaten ist Gelegenheit zu geben, sich
 während ungefähr 15 Minuten vorzubereiten.
-
 4
 
 Die Prüfung beschränkt sich im wesentlichen auf den Stoff der letzten zwei
 Jahre, in denen das Fach unterrichtet worden ist.
-
 5
 
 Die Expertin oder der Experte ist berechtigt, der Kandidatin oder dem
 Kandidaten Fragen zum betreffenden Thema zu stellen.
-
 6
-
 Die Expertin oder der Experte greift in geeigneter Form in die Prüfung ein,
 wenn die Prüfungsart unangemessen oder nicht korrekt erscheint.
-
 7
-
 Am gleichen Tag darf die Kandidatin oder der Kandidat höchstens in zwei
 Fächern mündlich geprüft werden.
 
@@ -427,7 +389,6 @@ Notenskala
 
 Die Maturitätsnoten sind in ganzen und halben Noten auszudrücken: 6 ist
 die beste, 1 die geringste Note.
-
 2
 
 Die Noten 6, 5½, 5, 4½ und 4 bezeichnen genügende Leistungen, 3½, 3,
@@ -441,7 +402,6 @@ Prüfungsnoten
 Für jede Teilprüfung (schriftlich oder mündlich) wird eine Note nach der
 Skala 6 (sehr gut) bis 1 (wertlos) erteilt; es dürfen halbe Noten gesetzt
 werden.
-
 2
 
 Die Prüfungsnote ist:
@@ -467,11 +427,9 @@ a. in den Fächern, in denen eine Maturitätsprüfung stattfindet, je zur Hälft
 aufgrund der Leistungen im letzten Ausbildungsjahr (Jahresnote) und der
 Leistungen an der Maturitätsprüfung;
 b. in den übrigen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr (Jahresnote), in dem das Fach unterrichtet worden ist.
-
 2
 
 Die Jahresnoten aller Fächer sind dem Rektorat vor Beginn der schriftlichen Prüfungen abzugeben.
-
 3
 
 Die Jahresnoten sind spätestens zwei Tage nach Beginn der schriftlichen
@@ -486,12 +444,10 @@ a. schriftliche
 Die schriftlichen Prüfungsarbeiten sind durch die Fachlehrpersonen mit
 ihrer Korrektur, Bewertung und Begründung zu versehen und vor Beginn der
 mündlichen Prüfungen dem Rektorat einzureichen.
-
 2
 
 Bei den mündlichen Prüfungen sind die schriftlichen Prüfungsarbeiten und
 die Jahresnoten des letzten Jahres zur Einsichtnahme aufzulegen.
-
 3
 
 Können allfällige Differenzen über die Bewertung der schriftlichen
@@ -503,16 +459,13 @@ Art. 26
 b. mündliche
 
 1
-
 Nach der Fachprüfung setzen die Expertin oder der Experte und die
 Examinatorin oder der Examinator gemeinsam die Note für die mündliche
 Prüfung fest. Die Examinatorin oder der Examinator macht den Vorschlag.
-
 2
 
 Können sich die beiden nicht einigen, so entscheidet die Präsidentin oder
 der Präsident der Maturitätsprüfungskommission.
-
 3
 
 Nach Durchführung der mündlichen Examen bestätigen die Examinatorin
@@ -520,7 +473,6 @@ oder der Examinator und die Expertin oder der Experte die Richtigkeit der
 gesetzten Noten durch ihre Unterschriften auf dem Notenblatt. Dieses ist
 dem Rektorat abzugeben.
 Art. 27
-
 1
 
 Berechnung der Maturitätsnoten
@@ -533,7 +485,6 @@ Bei der Berechnung der Maturitätsnote werden nur die ersten zwei Stellen
 nach dem Komma (ohne jede Rundung) berücksichtigt. Ein Bruch unter
 einer Viertelnote wird abgerundet.
 Art. 28
-
 1
 
 Prüfungserfolg
@@ -545,7 +496,6 @@ grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
 b. nicht mehr als drei Noten unter 4 erteilt wurden.
 
 Reglement über die Maturitätsprüfungen
-
 2
 
 414.215
@@ -553,24 +503,21 @@ Reglement über die Maturitätsprüfungen
 Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig.
 
 3
-
 In Würdigung der Gesamtumstände können die stimmberechtigten
 Mitglieder der Schlusskonferenz einer Kandidatin oder einem Kandidaten die
 Note einer schriftlichen oder mündlichen Maturitätsprüfung oder die letzte
 Zeugnisnote um höchstens eine halbe Note anheben, wenn die Kandidatin
 oder der Kandidat dadurch die notwendigen Bedingungen zum Bestehen der
-Prüfung erfüllt.11
+Prüfung erfüllt.12
 
 Art. 29
 
 Wiederholung der Prüfung
 
 1
-
 Wer die Prüfung nach Art. 28 dieses Reglements nicht bestanden hat, darf
 zu einer zweiten Prüfung erst nach Wiederholung des Unterrichts eines
 ganzen Jahres zugelassen werden.
-
 2
 
 Die Kandidatin oder der Kandidat wird nur noch in jenen Prüfungsfächern
@@ -580,8 +527,7 @@ Art. 30
 Maturitätsausweis
 
 1
-
-Der Maturitätsausweis wird nach den Vorschriften von Art. 20 MAR12
+Der Maturitätsausweis wird nach den Vorschriften von Art. 20 MAR13
 ausgestellt.
 2
 
@@ -595,11 +541,9 @@ Art. 31
 Einsprachen, Beschwerde
 
 1
-
 Gegen Verfügungen und Entscheide im Zusammenhang mit diesem
 Reglement kann innert zehn Tagen nach Mitteilung des Prüfungsergebnisses bei der kantonalen Maturitätsprüfungskommission schriftlich
 begründet Einsprache erhoben werden.
-
 2
 
 Gegen Entscheide und Anordnungen der Maturitätsprüfungskommission
@@ -613,7 +557,7 @@ Art. 32
 Aufhebung des bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Reglements wird das Reglement für die
-Maturitätsprüfungen vom 8. September 198713 aufgehoben.
+Maturitätsprüfungen vom 8. September 198714 aufgehoben.
 Art. 33
 
 Inkrafttreten
@@ -622,20 +566,15 @@ Inkrafttreten
 
 Art. 1 bis Art. 7 sowie Art. 31 bis 33 dieses Reglementes treten sofort in
 Kraft.
-
 2
 
 Art. 8 bis 30 treten auf den 1. August 1999 in Kraft. Sie finden erstmals
 Anwendung für die Maturitätsprüfungen am Ende des Schuljahres 1999/
 2000.
 
-1
-
-LB XXIV, 280; geändert durch Nachtrag vom 10. März 1998, in Kraft seit 1. August
-1999 (LB XXV, 64), und Nachtrag vom 18. Februar 2003, in Kraft seit 1. März 2003
-(ABl 2003, 222)
-
 Reglement über die Maturitätsprüfungen
+
+1
 
 2
 3
@@ -649,18 +588,26 @@ Reglement über die Maturitätsprüfungen
 11
 12
 13
-
-SR 413.11
-LB XXIII, 335
-LB XVI, 121
-LB XIX, 61, XXII, 275
-Geändert durch Nachtrag vom 18. Februar 2003
-LB XII, 404; heute Behördengesetz, LB XXV, 324
-LB XII, 380; heute Personalverordnung, LB XXV, 5
-LB XXIII, 335
-Geändert durch Nachtrag vom 10. März 1998
-Geändert durch Nachtrag vom 18. Februar 2003
-LB XXIII, 335
-LB XX, 72, und XXIII, 38, XXV, 65
+14
 
 414.215
+
+LB XXIV, 280; geändert durch Nachtrag vom 10. März 1998, in Kraft seit 1. August
+1999 (LB XXV, 64), Nachtrag vom 18. Februar 2003, in Kraft seit 1. März 2003
+(ABl 2003, 222), und die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(ABl 2007, 810 und 1003)
+SR 413.11
+GDB 414.111
+LB XVI, 121 (heute Bildungsgesetz, GDB 410.1)
+GDB 414.21
+Geändert durch Nachtrag vom 18. Februar 2003
+GDB 130.4 sowie RRB vom 12. Dezember 2000, Nr. 285
+GDB 141.11
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 5.)
+GDB 414.111
+Geändert durch Nachtrag vom 10. März 1998
+Geändert durch Nachtrag vom 18. Februar 2003
+GDB 414.111
+LB XX, 72, und XXIII, 38, XXV, 65
