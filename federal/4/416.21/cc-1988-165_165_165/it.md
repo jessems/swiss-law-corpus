@@ -4,8 +4,8 @@ sr: "416.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/165_165_165"
 title: "Ordinanza del 14 dicembre 1987 sulle borse di studio a studenti e artisti stranieri in Svizzera"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/165_165_165/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-165_165_165-20011001-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/165_165_165/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-165_165_165-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ e artisti stranieri in Svizzera
 
 416.21
 
-del 14 dicembre 1987 (Stato 20 marzo 2001)
+del 14 dicembre 1987 (Stato 1° agosto 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 della legge federale del 19 giugno 19871
 sulle borse di studio a studenti e artisti stranieri in Svizzera,
 ordina:
-
 Art. 1
 
 Ripartizione delle borse
@@ -34,7 +33,8 @@ Offerta delle borse
 
 1 Il DFI, d’intesa con la Commissione, stabilisce l’offerta annuale di borse da sotto-
 
-porre ai Paesi proposti dal Dipartimento federale degli affari esteri (DFAE).
+porre ai Paesi proposti dalla Segreteria di Stato per l’educazione e la ricerca e dai
+servizi competenti del Dipartimento federale degli affari esteri (DFAE).2
 2 L’elenco dei Paesi implica una distinzione tra Paesi industrializzati e Paesi in svi-
 
 luppo e precisa il numero di borse disponibili per ogni Paese o gruppo di Paesi. Il
@@ -45,8 +45,8 @@ Art. 3
 
 Nuove borse
 
-Le nuove borse destinate a studenti di livello universitario sono ripartite in parti approssimativamente uguali tra Paesi industrializzati e Paesi in sviluppo. Una parte
-adeguata del contingente riservato ai Paesi industrializzati va utilizzata per il programma di borse del Consiglio d’Europa.
+Le nuove borse destinate a studenti di livello universitario sono ripartite in parti
+approssimativamente uguali tra Paesi industrializzati e Paesi in sviluppo. ...3
 Art. 4
 
 Rinnovo delle borse
@@ -54,15 +54,16 @@ Rinnovo delle borse
 1 Le borse universitarie assegnate a candidati provenienti da Paesi in sviluppo sono
 
 per principio rinnovabili.
-2 Le borse universitarie assegnate a candidati provenienti da Paesi industrializzati
-possono essere rinnovate solo in casi particolarmente motivati e per un anno al massimo.2 La parte di borse rinnovate non deve eccedere un quarto del numero totale di
-borse destinate annualmente a studenti di tali Paesi.
 
 RU 1988 165
 1
 RS 416.2
 2
-Nuovo testo giusta il n. I dell’O del 24 set. 1990 (RU 1990 1541).
+Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° ago. 2007
+(RU 2007 2413).
+3
+Per. abrogato dal n. I dell’O del 18 apr. 2007, con effetto dal 1° ago. 2007
+(RU 2007 2413).
 
 1
 
@@ -70,9 +71,13 @@ Nuovo testo giusta il n. I dell’O del 24 set. 1990 (RU 1990 1541).
 
 Borse di studio
 
-3 Le borse assegnate ad artisti possono essere rinnovate al massimo due volte per la
-durata di un anno. La parte di borse rinnovate non deve eccedere un quarto del numero totale di borse destinate annualmente ad artisti.
+2 Le borse universitarie assegnate a candidati provenienti da Paesi industrializzati
 
+possono essere rinnovate per un anno al massimo.4
+3 Le borse assegnate ad artisti possono essere rinnovate al massimo due volte per la
+
+durata di un anno. La parte di borse rinnovate non deve eccedere un quarto del
+numero totale di borse destinate annualmente ad artisti.
 Art. 5
 
 Esame delle domande
@@ -81,41 +86,43 @@ La Commissione esamina le domande d’assegnazione o di rinnovo di borse e asseg
 universitari; l’Ufficio federale della cultura esamina le domande d’assegnazione o di
 rinnovo per le borse destinate agli artisti. Le due istanze si informano mutualmente
 sul risultato dell’esame.
-Art. 63
+Art. 65
 
 Ammontare delle borse
 
 Gli importi base mensili delle borse sono di:
 a.
 
-1500 franchi per gli studenti dei corsi preparatori e linguistici;
+1600 franchi per gli studenti dei corsi preparatori e linguistici;
 
 b.
 
-1600 franchi per gli studenti senza titolo universitario;
+1700 franchi per gli studenti senza titolo universitario;
 
 c.
 
-1820 franchi per i postlaureati I, vale a dire per gli studenti con licenza o titolo universitario equivalente;
+1920 franchi per i postlaureati I, vale a dire per gli studenti con titolo universitario o titolo accademico equivalente;
 
 d.
 
-2200 franchi per i postlaureati II, vale a dire per gli studenti con dottorato o
-titolo equivalente che hanno svolto un periodo d’insegnamento o di ricerca
-di almeno due anni in un istituto universitario, nonché per i medici che lavorano come assistenti in una clinica universitaria;
+2320 franchi per i postlaureati II, vale a dire per gli studenti con dottorato o
+titolo equivalente che hanno svolto un periodo d’insegnamento o di ricerca di
+almeno due anni in un istituto universitario, nonché per i medici che lavorano
+come assistenti in una clinica universitaria;
 
 e.
 
-2200 franchi per i giovani professori senza incarico d’insegnamento in
-un’università svizzera;
+2320 franchi per i giovani professori senza incarico d’insegnamento presso
+una scuola universitaria svizzera;
 
 f.
 
-3300 franchi per i giovani professori incaricati di un programma d’insegnamento in un’università svizzera;
+3500 franchi per i giovani professori con incarico d’insegnamento presso una
+scuola universitaria svizzera;
 
 g.
 
-1820 franchi per i giovani artisti.
+1920 franchi per i giovani artisti.
 
 Art. 7
 
@@ -123,37 +130,43 @@ Genere e ammontare degli assegni
 
 1 Il DFI può, su domanda, concedere ai borsisti gli assegni seguenti:
 
-a.4 assegno mensile d’economia domestica coniugale di 1000 franchi;
-b.5 assegno mensile per figlio di 350 franchi.
-c.
+a.
 
-assegno per acquisto di abiti invernali di 600 franchi.
+assegno mensile d’economia domestica coniugale di 1060 franchi;
+
+b.
+
+assegno mensile per figlio di 380 franchi.6
 
 2 Su domanda, può concedere inoltre assegni per spese straordinarie (stampa della
 
 tesi, dentista, ottico, spese di viaggio per borsisti provenienti da Paesi in sviluppo).
-3 Esso fissa le condizioni per la concessione degli assegni.
-
-3
 4
 5
+6
 
 2
 
-Nuovo testo giusta il n. I dell’O del 14 feb. 2001, in vigore dal 1° ott. 2001
-(RU 2001 839).
-Nuovo testo giusta il n. I dell’O del 14 feb. 2001, in vigore dal 1° ott. 2001
-(RU 2001 839).
-Nuovo testo giusta il n. I dell’O del 14 feb. 2001, in vigore dal 1° ott. 2001
-(RU 2001 839).
+Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° ago. 2007
+(RU 2007 2413).
+Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° ago. 2007
+(RU 2007 2413).
+Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° ago. 2007
+(RU 2007 2413).
 
 Studenti e artisti stranieri in Svizzera
 
 416.21
 
-4 I servizi assistenziali delle università ricevono un importo di 600 franchi per bor-
+3 Esso fissa le condizioni per la concessione degli assegni.
+4 ...7
 
-sista ed anno accademico.6
+Art. 7a8
+
+Contributi ai servizi assistenziali delle scuole universitarie
+
+I servizi assistenziali delle scuole universitarie ricevono un contributo di 650 franchi
+per borsista e anno accademico.
 Art. 8
 
 Contributi per corsi preparatori
@@ -175,15 +188,18 @@ Art. 9
 
 Abrogazione del diritto vigente ed entrata in vigore
 
-1 L’ordinanza del 25 giugno 19867 concernente la concessione di borse di studio a
+1 L’ordinanza del 25 giugno 19869 concernente la concessione di borse di studio a
 
 studenti stranieri in Svizzera è abrogata.
 2 La presente ordinanza entra in vigore il 1° gennaio 1988.
 
-6
 7
+8
+9
 
-Introdotto dal n. I dell’O del 24 set. 1990 (RU 1990 1541).
+Introdotto dal n. I dell’O del 24 set. 1990 (RU 1990 1541). Abrogato dal n. I dell’O
+del 18 apr. 2007, con effetto dal 1° ago. 2007 (RU 2007 2413).
+Introdotto dal n. I dell’O del 18 apr. 2007, in vigore dal 1° ago. 2007 (RU 2007 2413).
 [RU 1986 1360]
 
 3
