@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.515"
 title: "Verordnung über die kantonalen Fachmittelschulen mit Fachmaturität"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/115308/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21135"
 format: "pdf"
 ---
@@ -280,10 +280,10 @@ Art. 28
 Aufgaben der Schulleitung
 1 Die Aufgaben und Kompetenzen der Schulleitung sind in Artikel 18 des Diplommittelschulgesetzes vom
 
-17. Februar 1986 und in der Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV
-[BSG 430.251.0]) geregelt. Die individuellen Aufgaben, Kompetenzen und Verantwortungsbereiche sind im
-Schulreglement und in den Stellenbeschreibungen der Schulleitungen zu umschreiben. [Fassung vom 15.
-6. 2005]
+17. Februar 1986 und in der Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV
+[BSG 430.251.0]) [Fassung vom 28. 3. 2007] geregelt. Die individuellen Aufgaben, Kompetenzen und
+Verantwortungsbereiche sind im Schulreglement und in den Stellenbeschreibungen der Schulleitungen zu
+umschreiben. [Fassung vom 15. 6. 2005]
 2 Die Schulleitung
 
 a
@@ -311,13 +311,13 @@ sorgt für den Datenschutz und die Datensicherheit in der Schule.
 
 Art. 28a [Eingefügt am 15. 6. 2005]
 Schuladministration
-Die Spezialaufgaben der Schuladministration gemäss Artikel 29a LAV definiert die Schulleitung auf Grund
-der Bedürfnisse der Schule. Sie umschreibt die zu verrichtenden Spezialaufgaben in
-Stellenbeschreibungen.
+Die Spezialaufgaben der Schuladministration gemäss Artikel 90 LAV [Fassung vom 28. 3. 2007] definiert
+die Schulleitung auf Grund der Bedürfnisse der Schule. Sie umschreibt die zu verrichtenden
+Spezialaufgaben in Stellenbeschreibungen.
 Art. 28b [Eingefügt am 15. 6. 2005]
 Pools
-Das Nähere zum Schulleitungspool, zum Schulpool sowie zum Informatikpool gemäss Artikeln 30 bis 32
-LAV [BSG 430.251.0] wird im Anhang 1 geregelt.
+Das Nähere zum Schulleitungspool, zum Schulpool sowie zum Informatikpool gemäss Artikeln 91 bis 93
+LAV [Fassung vom 28. 3. 2007] wird im Anhang 1 geregelt.
 8. Schulkommissionen
 Art. 29
 Zusammensetzung, Aus- und Fortbildung
@@ -1070,3 +1070,5 @@ BAG 06–85, in Kraft am 1. 8. 2006
 Übergangsbestimmungen
 Für Schülerinnen und Schüler, die ihre Ausbildung im Sommer 2004 oder 2005 begonnen haben, gilt das
 bisherige Recht.
+28.3.2007 V
+über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
