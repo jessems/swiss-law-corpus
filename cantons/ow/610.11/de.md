@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.11"
 title: "Verordnung über den Finanzhaushalt des Kantons"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/68262/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13317"
 format: "pdf"
 ---
@@ -603,8 +603,8 @@ Kreditüberschreitung
 Lässt die Vornahme einer Ausgabe, für die im Voranschlag kein oder kein
 ausreichender Kredit bewilligt ist , keinen Aufschub ohne nachteilige Folgen
 für den Kanton zu, so kann der Regierungsrat im Rahmen seiner Befugnisse
-nach Kantonsverfassung19 bzw. Notstandsgesetz20 einen Kredit und dessen
-Beanspruchung beschliessen.
+nach Kantonsverfassung19 einen Kredit und dessen Beanspruchung
+beschliessen.20
 2
 
 Kreditüberschreitungen sind ferner zulässig für jene Ausgaben, denen im
@@ -1220,15 +1220,15 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.61
 40
 41
 42
-43
-44
 
 LB XX, 155; geändert durch Nachtrag von 25. März 1993, in Kraft seit 1. Juli 1993
 (LB XXII, 246), Nachtrag vom 19. Dezember 1996, in Kraft seit 15. Februar 1997
 (LB XXIV, 221), Nachtrag vom 25. November 1999, in Kraft seit 1. Januar 2000
 (LB XXV, 384), das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli
-2005 (ABl 2005, 553), und Nachtrag zum Staatsverwaltungsgesetz vom 1. Dezember
-2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1520)
+2005 (ABl 2005, 553), Nachtrag zum Staatsverwaltungsgesetz vom 1. Dezember 2005,
+in Kraft seit 1. Januar 2006 (ABl 2005, 1520), und das Gesetz über die Bereinigung der
+amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
+1. August 2007 (ABl 2007, 420)
 GDB 101
 Fassung gemäss Nachtrag vom 19. Dezember 1996
 GDB 641.4
@@ -1247,7 +1247,7 @@ Aufgehoben durch Nachtrag vom 25. November 1999
 Fassung gemäss Nachtrag vom 25. November 1999
 Eingefügt durch Nachtrag vom 25. November 1999
 GDB 101
-GDB 540.1
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 26.)
 Geändert durch Nachtrag vom 19. Dezember 1996
 Geändert durch Nachtrag vom 19. Dezember 1996
 Geändert durch Nachtrag vom 19. Dezember 1996
@@ -1270,11 +1270,11 @@ Fassung gemäss Nachtrag vom 19. Dezember 1996
 Geändert durch Nachtrag vom 25. November 1999
 Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 2.)
 Fassung gemäss Nachtrag vom 25. November 1999
-Geändert durch Nachtrag vom 25. November 1999
-Geändert durch Nachtrag vom 19. Dezember 1996
 
 Finanzhaushaltsverordnung
 
+43
+44
 45
 46
 47
@@ -1293,6 +1293,8 @@ Finanzhaushaltsverordnung
 60
 61
 
+Geändert durch Nachtrag vom 25. November 1999
+Geändert durch Nachtrag vom 19. Dezember 1996
 Aufgehoben durch Nachtrag vom 25. November 1999
 Aufgehoben durch Nachtrag vom 25. November 1999
 Aufgehoben durch Nachtrag vom 25. November 1999
