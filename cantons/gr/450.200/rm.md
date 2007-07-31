@@ -1,221 +1,384 @@
 ---
 jurisdiction: "GR"
 number: "450.200"
-title: "Gesetz über Studiendarlehen und Stipendien des Kantons Graubünden"
+title: "Gesetz über Ausbildungsbeiträge"
 lang: "rm"
-version: "1966-03-27"
-source: "https://www.lexfind.ch/tolv/46374/rm"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/46385/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8686"
 format: "pdf"
 ---
 
-450.200 Lescha davart emprests per studis e stipendis dal chantun Grischun (lescha da stipendis)
-acceptada dal pievel il 1. da mars 1959 1
-Art.
+450.200
 
-1 2
+Lescha davart las contribuziuns da scolaziun (lescha da
+stipendis, LStip)
+dals 05-12-2006 (versiun dals 01-08-2007)
 
+Il cussegl grond dal chantun Grischun1),
+sa basond sin l'art. 31 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 5 da settember 2006 3),
+concluda:
+
+1. Disposiziuns generalas
+Art. 1
 Intent
-
-1 Per facilitar e promover la scolaziun conceda il chantun Grischun emprests senza tschains per studis e stipendis per
-
-frequentar:
-1.
-
-scolas medias (gimnasis, scolas realas superiuras e scolas medias commerzialas);
-
-2.
-
-instituts per la furmaziun da magisters (seminaris da magisters, da magistras da lavurs da maun, da magistras
-d'economia da chasa e da mussadras);
-
-3.
-
-scolas per il persunal auxiliar medicinal;
-
-4.
-
-scolas da lavur sociala;
-
-5.
-
-scolas tecnicas superiuras;
-
-6.
-
-scolas per professiuns artisticas (scolas autas u academias per l'art figurativ, per musica, conservatoris e scolas
-per professiuns da l'art teatral);
-
-7.
-
-seminaris da pedagogia curativa;
-
-8.
-
-scolas autas inclusiv instituts per la furmaziun da spirituals.
-
-2 Per regla vegnan pajads quests agids da studi mo per frequentar scolas en Svizra. La regenza po conceder
-
-excepziuns.
-3 Scolaras èn egualas a scolars, studentas èn egualas a students.
-4 Resalvads restan stipendis tenor la lescha chantunala davart la furmaziun professiunala 3 sco er prestaziuns or da
-
-legats ed or da fundaziuns.
-Art.
-
-2 4
-
-Premissas
-a) domicil, lieu da burgais
-
-Emprests da daners e stipendis vegnan concedids a:
-1.
-
-burgaisas e burgais svizzers cun domicil en il chantun;
-
-2.
-
-burgaisas e burgais chantunals cun domicil ordaifer il chantun, sch'i n'als vegnan concedids nagins agids da studi
-là;
-
-3.
-
-estras ed esters cun dimora en il chantun.
-
-Art.
-
+1
+Questa lescha duai promover – sin champ chantunal ed interchantunal – l'egualitad
+da las schanzas per frequentar ina scolaziun tras quai ch'il chantun conceda sut
+tschertas circumstanzas contribuziuns da scolaziun.
+Art. 2
+Contribuziuns da scolaziun, geners
+1
+Contribuziuns da scolaziun èn stipendis ed emprests da daners.
+2
+A persunas petentas che frequentan in'emprima scolaziun vegnan per regla pajads
+stipendis. Igl è pussaivel da conceder emprests da daners sco cumplettaziun dals
+stipendis.
 3
+A persunas petentas che frequentan ina segunda scolaziun u ina furmaziun
+supplementara pon per regla vegnir concedids mo emprests da daners.
 
-b) qualificaziun, conduita, situaziun finanziala
+1)
+2)
+3)
 
-L'aspiranta u l'aspirant sto sa legitimar concernent il talent e la diligenza, avair ina conduita irreproschabla e cumprovar
-ch'ella u el e ses geniturs n'èn betg en cas da surpigliar cumplainamain ils custs da scolaziun.
-Art.
+PCG 2006/2007, 655
+DG 110.100
+pagina 1505
 
-4
+* tabellas da las modificaziuns a la fin dal relasch
 
-Credit
-
-L'ordinaziun executiva 5 fixescha il credit per emprests da daners e per stipendis ed il dumber e la dimensiun da quels.
-Art.
-
-5
-
-Instanza cumpetenta, fixar la dimensiun, selecziun
-
-1 Davart la concessiun d'emprests da daners e da stipendis decida la regenza.
-2 Tar la repartiziun e la calculaziun dals singuls emprests da daners e stipendis vegnan resguardadas las relaziuns
-
-finanzialas da la petenta u dal petent u da ses geniturs, ils custs da la scolaziun, eventuals auters stipendis ed agids da
-studi sco er il caracter e la prestaziun dal petent.
-3 Sch'i na pon betg vegnir ademplidas tut las dumondas, vegn dada – tranter petents finanzialmain eguals – la
-
-preferenza a quella u quel ch'è adattà meglier concernent il talent, la diligenza ed il caracter.
-Art.
-
-6
-
-Restituziun
-a) emprests da daners
-
-Emprests da daners ston vegnir restituids da l'emprestant suenter la terminaziun da la scolaziun.
-Art.
-
-7
-
-b) stipendis
-
-Stipendis ston vegnir restituids, sch'els èn vegnids obtegnids cun far indicaziuns faussas u sche la scolaziun na vegn
-betg terminada per atgna culpa da la stipendiata u dal stipendiat.
-Art.
-
-8 6
-
-Art.
-
-9
-
-Cundiziuns
-Excepziuns da la restituziun
-
-L'ordinaziun executiva 7 regla las excepziuns da l'obligaziun da restituziun per emprests da daners e l'obligaziun da
-restituziun per stipendis.
-Art.
-
-10
-
-Ordinaziun executiva
-
-Il cussegl grond relascha in'ordinaziun executiva. 8
-Art.
-
-11
-
-Aboliziun da relaschs
-
-Questa lescha abolescha tut las disposiziuns che cuntrafan ad ella, numnadamain:
-1.
-
-il regulativ da la regenza dals 4 d'october 1907 concernent ils stipendis per ils magisters secundars; 9
-
-2.
-
-l'artitgel 15 alinea 1 da l'ordinaziun dals 30 da november 1940 per las scolas secundaras grischunas; 10
-
-3.
-
-ils artigels 11 fin 15 da l'ordinaziun dals 18 da favrer 1955 concernent la furmaziun e la patenta da magisters da la
-scola populara dal chantun Grischun. 11
-
-Art.
-
-12
-
-Entrada en vigur
-
-Questa lescha entra en vigur cun l'acceptaziun dal pievel.
-annotaziun finala
 1
 
-M dals 9 d'avrigl 1958, 106; PCG 1958, 178, 188, 314, 362
+450.200
+2. Premissas per conceder contribuziuns da scolaziun
+Art. 3
+Princip
+1
+La finanziaziun da la scolaziun è en emprima lingia chaussa da las persunas
+pertutgadas e da lur geniturs.
+Art. 4
+Persunas cun dretg da stipendis
+1
+Contribuziuns da scolaziun vegnan concedidas:
+a)
+a burgaisas svizras ed a burgais svizzers che vivan en Svizra, a burgaisas ed a
+burgais d'in stadi commember da la communitad europeica che vivan en
+Svizra, a persunas estras che han ina permissiun da domicil u che han ina
+permissiun da dimora per almain tschintg onns en Svizra, a fugitivas
+respectivamain a fugitivs u a persunas senza naziunalitad che vivan en Svizra
+e ch'èn renconuschidas respectivamain renconuschids da la Svizra;
+b)
+a persunas che han lur domicil tenor il dretg da stipendis en il chantun
+Grischun;
+c)
+a persunas che cumenzan cun ina scolaziun fin a la cumplenida dal 40avel onn
+da vegliadetgna.
+2
+En cas excepziunals pon vegnir pajadas contribuziuns da scolaziun ad ulteriuras
+persunas.
+Art. 5
+Stgalims da scolaziun
+1
+Il dretg da contribuziun vala per scolaziuns sin il stgalim secundar II e sin ils
+stgalims che al suondan.
+2
+Per ina scolaziun che vegn frequentada en in gimnasi en il rom dal studi tenor las
+directivas naziunalas vegnan er pajadas contribuziuns da scolaziun.
+Art. 6
+Scolaziuns
+1
+La scolaziun sto terminar cun in diplom che vegn renconuschì d'in stadi, da la
+confederaziun u d'in chantun.
+Art. 7
+Durada dal pajament da la contribuziun
+1
+En cas da scolaziuns da plirs onns vegnan pajadas contribuziuns da scolaziun per la
+durada ordinaria da la scolaziun. Entaifer quest temp da scolaziun vegnan
+concedidas contribuziuns da scolaziun mo per in onn da repetiziun.
+2
+En cas da scolaziuns d'in onn na vegnan pajadas naginas contribuziuns per
+prolungaziuns u per repetiziuns.
 
 2
 
-versiun tenor il conclus dal pievel dals 27 da mars 1966, M dals 30 d'avust 1965, 287, PCG 1965, 283, 286
+450.200
+Art. 8
+Scolaziuns cun ina concepziun speziala
+1
+Cun pajar las contribuziuns da scolaziun sto il post spezialisà tegnair quint en il cas
+singul concret da scolaziuns che han ina concepziun speziala areguard il temp ed
+areguard il cuntegn.
+Art. 9
+Midar la scolaziun
+1
+Sch'ina scolaziun vegn midada per motivs impurtants, vegnan pajadas las
+contribuziuns da scolaziun er per la scolaziun che vegn cumenzada da nov.
+2
+La durada da la nova scolaziun è decisiva per conceder contribuziuns. La durada,
+durant la quala igl èn vegnidas retratgas contribuziuns da scolaziun avant la midada,
+po vegnir messa a quint en moda adequata.
+
+3. Stipendis
+Art. 10
+Capacitad finanziala e subsidiaritad dal chantun
+1
+Il chantun paja stipendis a persunas che cumprovan che l'atgna capacitad finanziala
+sco er tala dals geniturs u d'autras persunas ch'èn obligadas da pajar prestaziuns da
+sustegniment na bastan betg per cuvrir ils custs da scolaziun e da viver.
+2
+Il chantun paja da princip stipendis en moda subsidiara tar prestaziuns da terzas
+persunas. Clausulas da subsidiaritad da terzas persunas che n'han betg in'obligaziun
+legala da prestaziun ston vegnir resguardadas.
+Art. 11
+Calculaziun
+1
+Stipendis cuvran ils custs ch'èn necessaris per viver e per frequentar la scolaziun,
+sche quests custs surpassan las prestaziuns che pon vegnir pretendidas da la persuna
+petenta, da ses geniturs, d'autras persunas cun obligaziuns legalas sco er las
+prestaziuns d'autras terzas persunas. Sco basa per calcular ils stipendis servan tranter
+auter las valurs da la taxaziun da la taglia.
+2
+Ils custs imputabels per viver e per frequentar la scolaziun èn limitads vers ensi.
+Per las entradas ston er vegnir fixads imports libers da taglia e limitas maximalas.
+3
+La prestaziun finanziala che po vegnir pretendida dals geniturs sa reducescha, sche
+la persuna petenta:
+a)
+ha terminà in'emprima scolaziun che qualifitgescha da pratitgar ina
+professiun, ed ha ubain almain 25 onns ubain è stada finanzialmain
+independenta pervia d'ina atgna activitad da gudogn durant almain dus onns
+avant che cumenzar cun la nova scolaziun;
+b)
+è maridada u viva en partenadi registrà;
+c)
+ha uffants.
 
 3
 
-art. 33, DG 430.000; cf. latiers il reglament per ils stipendis per la scolaziun professiunala e supplementara, DG 450.300,
-sco er las directivas per il pajament da stipendis, DG 450.350
+450.200
+Art. 12
+Stipendis maximals
+1
+L'import maximal per in stipendi annual importa:
+a)
+16 000 francs per ina persuna ch'è en scolaziun;
+b)
+per persunas che ston procurar per il mantegniment d'uffants s'augmenta il
+maximum per 5000 francs per mintga uffant.
+2
+Tar la calculaziun dals stipendis vegnan quintads vitiers maximalmain 1500 francs
+per onn per taxas da scola e da studi. La regenza po resguardar taxas da scola e da
+studi pli autas e fixar che l'import maximal per in stipendi annual s'augmentia en la
+dimensiun da la differenza correspundenta.
+Art. 13
+Restituziun
+1
+Stipendis ston vegnir restituids, sch'els èn vegnids obtegnids cun far indicaziuns
+faussas.
+2
+Sche la scolaziun vegn sistida, ston vegnir restituidas las contribuziuns ch'èn gia
+vegnidas pajadas per la part da la scolaziun che na vegn betg pli frequentada.
+3
+Sche la stipendiata u sch'il stipendiat mora, renunzia il chantun da pretender enavos
+stipendis ch'èn gia vegnids pajads.
+
+4. Emprests da daners
+Art. 14
+Tariffas maximalas e modalitads da pajament
+1
+La regenza fixescha las tariffas maximalas per onn da scolaziun e lur total.
+2
+Resguardond il basegn da la persuna petenta decida il post spezialisà davart la
+concessiun d'emprests da daners. El fa contracts.
+3
+Per administrar ils emprests da daners po il post spezialisà dumandar ils servetschs
+da terzas persunas.
+Art. 15
+Rembursament e tschains
+1
+Per emprests da daners na vegnan pretendids nagins tschains.
+2
+Emprests da daners ston vegnir rembursads entaifer maximalmain 12 onns a partir
+da la terminaziun da la scolaziun. Il post spezialisà po fixar in plan da
+rembursament.
+3
+La regenza po annullar il debit d'emprestantas e d'emprestants, sche quellas e sche
+quels pajan taglias en il chantun durant almain tschintg onns suenter la terminaziun
+da la scolaziun.
+Art. 16
+Renunzia a la pretensiun
+1
+Per motivs impurtants po la regenza concluder da renunziar parzialmain u
+totalmain al rembursament d'emprests da daners.
 
 4
 
-versiun tenor il conclus dal pievel dals 27 da mars 1966, M dals 30 d'avust 1965, 287, PCG 1965, 283, 286
+450.200
+5. Disposiziuns d'organisaziun e da procedura
+Art. 17
+Cumpetenza
+1
+Contribuziuns da scolaziun vegnan concedidas e pajadas sin dumonda. Igl è
+chaussa dal post spezialisà da tractar las dumondas e da conceder las contribuziuns
+da scolaziun a norma da questa lescha e da sia ordinaziun.
+Art. 18
+Elavuraziun da datas ed agid uffizial
+1
+Il post spezialisà e las autoritads dal chantun, dals districts, dals circuls e da las
+vischnancas che elavuran datas tenor l'alinea 2 transfereschan datas ch'èn
+impurtantas per realisar questa lescha.
+2
+I ston vegnir transferidas las suandantas datas da persunas petentas e da persunas
+che han in'obligaziun da mantegniment u da sustegn envers questas persunas:
+a)
+persunalias;
+b)
+indicaziuns davart il stadi civil, davart il lieu da domicil e da dimora, davart la
+permissiun da dimora e davart las relaziuns d'entrada e da facultad;
+c)
+prestaziuns da la communitad.
+3
+Las datas pon vegnir transmessas separadamain, sin glistas u sin purtaders
+electronics da datas e rendidas accessiblas spezialmain cun agid d'ina procedura
+d'invista. Quest agid uffizial è gratuit.
+4
+Il post spezialisà metta a disposiziun sias datas a la confederaziun per pajar
+contribuziuns da scolaziun e per far ina statistica naziunala annuala.
+Art. 19
+
+Prestaziuns da servetsch, fond per cas da direzza e prestaziuns
+spezialas
+1
+La regenza po reglar contractualmain cun terzas persunas ch'il post spezialisà
+surpiglia – cunter ina indemnisaziun dals custs cumplains – incumbensas che
+correspundan al champ d'incumbensas dal post spezialisà.
+2
+Las indemnisaziuns che resultan da quai per il chantun ston vegnir consegnadas ad
+in fond per cas da direzza e per prestaziuns spezialas. La regenza relascha las
+disposiziuns necessarias.
+Art. 20
+Obligaziuns da la persuna petenta
+1
+La persuna petenta sto emplenir or la dumonda confurm a la vardad e
+cumplettamain, ella sto la suttascriver en ina furma giuridicamain valaivla ed ella sto
+l'inoltrar al post spezialisà entaifer il termin che la regenza ha fixà, e quai ensemen
+cun ils documents dumandads. Ella è obligada da dar infurmaziuns e da
+communitgar immediatamain las midadas ch'èn impurtantas per il pajament da
+contribuziuns da scolaziun.
+2
+La violaziun da questas obligaziuns po chaschunar che disposiziuns gia relaschadas
+vegnan revocadas u ch'i na vegn betg entrà en ina dumonda pendenta.
 
 5
 
-DG 450.210
+450.200
+6. Disposiziuns finalas
+Art. 21
+Execuziun
+1
+L'execuziun da questa lescha è chaussa dal post spezialisà, uschenavant che la
+lescha u che l'ordinaziun na prevesa nagut auter.
+Art. 22
+Chareschia
+1
+Las tariffas per ils custs imputabels e per las prestaziuns che pon vegnir
+pretendidas, ils imports libers da taglia e las limitas maximalas da las entradas, las
+tariffas pauschalisadas sco er las contribuziuns maximalas per in stipendi annual po
+la regenza adattar a la chareschia ch'è s'augmentada, e quai per il proxim onn da
+scolaziun. Decisiv è mintgamai il stadi da l'index naziunal dals pretschs da consum
+la fin da november.
+Art. 23
+Disposiziuns executivas
+1
+La regenza relascha las disposiziuns executivas en in'ordinaziun e regla en spezial:
+a)
+la renconuschientscha e l'abgiudicaziun da studis;
+b)
+il tractament da dumondas ch'èn vegnidas inoltradas memia tard;
+c)
+ils detagls areguard la durada da la scolaziun e las excepziuns concernent l'onn
+da repetiziun;
+d)
+ils motivs e la durada, dals quals resulta in dretg da contribuziun en connex
+cun la midada da la scolaziun;
+e)
+ils custs imputabels, las expensas ch'èn maximalmain imputablas per viver e
+per frequentar la scolaziun, las prestaziuns che pon vegnir pretendidas, ils
+imports libers da taglia e las limitas maximalas per las entradas. En quest
+connex èsi pussaivel da far pauschalisaziuns.
+Art. 24
+Aboliziun dal dretg vertent
+1
+La lescha davart emprests per studis e stipendis dal chantun Grischun dal 1. da
+mars 1959 (DG 450.200) vegn abolida.
+Art. 25
+
+Midada dal dretg vertent1)
+
+Art. 26
+Disposiziun transitorica
+1
+Contribuziuns da scolaziun per onns da scola che cumenzan avant che questa
+lescha entra en vigur èn suttamess al dretg vertent.
+Art. 27
+Referendum, entrada en vigur
+1
+Questa lescha è suttamessa al referendum facultativ.
+1)
 
 6
 
-abolì tras il conclus dal pievel dals 27 da mars 1966 (concernent materialias vesair A tar l'art. 1 qua survart)
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+450.200
+2
+
+2)
+
+La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
+
+messa en vigur cun CR dals 19 da zercladur 2007 per l'onn da scola 2007/2008
 
 7
 
-DG 450.210
+450.200
+
+Tabella da las modificaziuns - tenor conclus
+Conclus
+05-12-2006
 
 8
 
-DG 450.210
+Entrada en vigur
+01-08-2007
+
+Element
+relasch
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
+
+450.200
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+
+Conclus
+05-12-2006
+
+Entrada en vigur
+01-08-2007
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
 
 9
-
-vDG 633
-
-10
-
-vDG 663
-
-11
-
-vDG 714
