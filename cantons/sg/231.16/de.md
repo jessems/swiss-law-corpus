@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "231.16"
-title: "Tarif über die Kostenbeteiligung der Eltern an Vorbereitungskursen, die Elternbeiträge an Lehrwerkstätten und das Studiengeld für Lehrgänge zum Erwerb der Berufsmaturität für Berufsleute mit Lehrabschluss"
+title: "Tarif über die Kostenbeteiligung an Brückenangeboten und an Lehrwerkstätten"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/75241/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/75243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14962"
 format: "pdf"
 ---
@@ -12,77 +12,65 @@ format: "pdf"
 231.16
 
 Tarif
-über die Kostenbeteiligung der Eltern an Vorbereitungskursen, die
-Elternbeiträge an Lehrwerkstätten und das Studiengeld für
-Lehrgänge zum Erwerb der Berufsmaturität für Berufsleute mit
-Lehrabschluss
-vom 3. April 2002 1
+über die Kostenbeteiligung an Brückenangeboten und an
+Lehrwerkstätten
+vom 5. Dezember 2006 1
 Die Regierung des Kantons St.Gallen
 erlässt
-in Ausführung von Art. 52 des Einführungsgesetzes zur Bundesgesetzgebung
-über die Berufsbildung vom 19. Juni 1983 2
+in Ausführung von Art. 9ter und Art. 52 des Einführungsgesetzes zur
+Bundesgesetzgebung über die Berufsbildung vom 19. Juni 19832
 als Tarif:
 
+Brückenangebote
+1. Berufsvorbereitungsjahr
 Art. 1.
-1 Die Kostenbeteiligung der Eltern am gestalterischen Vorkurs für
-Jugendliche an der Gewerblichen Berufsschule St.Gallen beträgt je Schuljahr:
-a)
-
-bei stipendienrechtlichem Wohnsitz im Kanton St.Gallen3 Fr. 6000.-;
-
-b)
-
-ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen4:
-1. bei zivilrechtlichem Wohnsitz in der Schweiz oder im Fürstentum Liechtenstein
-Fr. 7500.-;
-2. bei zivilrechtlichem Wohnsitz im Ausland Fr. 8500.-.
-
+1 Die Kostenbeteiligung für Teilnehmende am allgemeinen
+Berufsvorbereitungsjahr und am Vorkurs für Gestaltung beträgt je Schuljahr:
+a) bei stipendienrechtlichem Wohnsitz im Kanton St.Gallen Fr. 2000.-;
+b) ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen Fr. 16 000.-.
+2 An der Haushaltungsschule Broderhaus wird als zusätzliche
+Kostenbeteiligung erhoben für:
+1. Verpflegung Fr. 1600.-;
+2. Unterkunft und Verpflegung zusätzlich Fr. 1000.-, wenn die
+Teilnehmenden im Internat wohnen.
+2. Vorlehre und Integrationskurs für Fremdsprachige
 Art. 2.
-1 Die Kostenbeteiligung der Eltern am hauswirtschaftlichen Vorkurs der
-Gewerblichen Berufsschule St.Gallen beträgt je Schuljahr:
-a)
-
-bei stipendienrechtlichem Wohnsitz im Kanton St.Gallen5 Fr. 8000.-;
-
-b)
-
-ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen6:
-1. bei zivilrechtlichem Wohnsitz in der Schweiz oder im Fürstentum Liechtenstein
-Fr. 10 000.-;
-2. bei zivilrechtlichem Wohnsitz im Ausland Fr. 12 000.-.
-
+1 Die Kostenbeteiligung für Teilnehmende an der Vorlehre einschliesslich
+Hauswirtschaftsjahr sowie am Integrationskurs für Fremdsprachige beträgt je
+Schuljahr:
+a) bei stipendienrechtlichem Wohnsitz im Kanton St.Gallen Fr. 500.-;
+b) ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen Fr. 5600.-.
+2 Die Kostenbeteiligung für Teilnehmende am Sarganserländer Sozialjahr
+beträgt je Schuljahr:
+1. bei stipendienrechtlichem Wohnsitz im Kanton St.Gallen Fr. 800.-;
+2. ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen Fr. 5900.-.
+Lehrwerkstätten
 Art. 3.
-1 Der Elternbeitrag beträgt je Lehrjahr:
-a) an die Lehrwerkstätte für Grafiker der Gewerblichen Berufsschule
-St.Gallen Fr. 6500.-;
-b) an die Lehrwerkstätte für Designer der Gewerblichen Berufsschule
-St.Gallen Fr. 6000.-.
+1
+Die Kostenbeteiligung für Lernende in der Lehrwerkstätte für Gestalter des
+Gewerblichen Berufs- und Weiterbildungszentrums St.Gallen beträgt je
+Lehrjahr Fr. 6000.-.
+Weitere Kosten
 Art. 4.
-1 Das Studiengeld für Lehrgänge zum Erwerb der Berufsmaturität für
-Berufsleute mit Lehrabschluss beträgt je Semester:
-a) für den viersemestrigen berufsbegleitenden Lehrgang Fr. 400.-;
-b) für den dreisemestrigen berufsbegleitenden Lehrgang Fr. 520.-;
-c) für den zweisemestrigen vollzeitlichen Lehrgang Fr. 750.-.
+1 In den Tarifen nach diesem Erlass sind die Kosten für Lehrmittel,
+Exkursionen und Sonderveranstaltungen nicht enthalten. Sie werden den
+Teilnehmenden zusätzlich in Rechnung gestellt.
+Aufhebung bisherigen Rechts
 Art. 5.
-1 Der Tarif über die Studiengelder in Lehrgängen zum Erwerb der
-Berufsmaturität für gelernte Berufsleute vom 11. März 19977 wird
-aufgehoben.
+1
+Der Tarif über die Kostenbeteiligung der Eltern an Vorbereitungskursen, die
+Elternbeiträge an Lehrwerkstätten und das Studiengeld für Lehrgänge zum
+Erwerb der Berufsmaturität für Berufsleute mit Lehrabschluss vom 3. April
+20023 wird aufgehoben.
+Vollzugsbeginn
 Art. 6.
-1 Dieser Tarif wird ab 1. August 2002 angewendet.
+1
+Dieser Erlass wird ab 1. August 2007 angewendet.
 Die Präsidentin der Regierung:
-lic. phil. Kathrin Hilber
+Karin Keller-Sutter
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 
-1 In Vollzug ab 1. August 2002.
+1 In Vollzug ab 1. August 2007.
 2 sGS 231.1.
-3 Art. 6 ff. StipG, sGS 211.5, in der Fassung gemäss II. NG vom 10. Januar
-
-2002, ABl 2001, 2585, und 2002, 126.
-4 Art. 6 ff. StipG, sGS 211.5, in der Fassung gemäss II. NG vom 10. Januar
-2002, ABl 2001, 2585, und 2002, 126.
-5 Art. 6 ff. StipG, sGS 211.5, in der Fassung gemäss II. NG vom 10. Januar
-2002, ABl 2001, 2585, und 2002, 126.
-6 Art. 6 ff. StipG, sGS 211.5, in der Fassung gemäss II. NG vom 10. Januar
-2002, ABl 2001, 2585, und 2002, 126.
-7 In der Gesetzessammlung nicht veröffentlicht.
+3 nGS 37-39 (sGS 231.16).
