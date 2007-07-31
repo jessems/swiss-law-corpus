@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.133"
 title: "Promotionsreglement für die Fachmittelschule"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/77263/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/77266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15500"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ format: "pdf"
 Promotionsreglement für die
 Fachmittelschule
 Verfügung des Departements für Bildung und Kultur vom 17. Mai 2004
+(Stand 1. August 2007)
 
 Gestützt auf § 9 des Gesetzes über die Fachmittelschule vom 26. November
 1
@@ -25,10 +26,10 @@ Geltungsbereich
 Das Reglement gilt für die kantonalen Fachmittelschulen.
 
 II. Zeugnisse, Promotion und Entlassung
-§ 2.
-Zeugnisse und Form der Noten
-1
-In den Zeugnissen geben Noten über Leistungen und zusätzliche Bemerkungen über die Arbeitshaltung und Absenzen der Schüler und Schülerinnen Aufschluss. Sie werden am Ende eines jeden Semesters erteilt.
+2
+
+§ 2. ) Zeugnisse und Form der Noten
+In den Zeugnissen geben Noten über Leistungen und zusätzliche Bemerkungen über die Arbeitshaltung und Absenzen der Schüler und Schülerinnen Aufschluss. Sie werden im ersten und zweiten Jahr des Ausbildungsgangs am Ende eines jeden Semesters, im dritten Jahr am Ende des Schuljahrs erteilt.
 § 3.
 Noten
 1
@@ -44,24 +45,28 @@ Zwischenberichte während des Semesters
 Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und
 Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Inhaber der elterlichen Gewalt nach der ersten Hälfte
 des Semesters schriftlich benachrichtigt.
+
+________________
+1
+
+)
+)
+
+2
+
+BGS 414.131 (Gesetzestitel gültig ab 1. August 2004).
+§ 2 Fassung vom 12. September 2007.
+
+1
+
+414.133
 § 5.
 Beurteilung der Leistung
 1
 Für die Berechnung der Zeugnisnoten werden schriftliche und mündliche
 Leistungen berücksichtigt. Die Schüler und Schülerinnen werden vorgängig über die Art und Weise, wie ihre Leistungen bewertet und gewichtet
 werden, informiert.
-________________
-1
-
-)
-
-BGS 414.131.
-
-1
-
-414.133
 2
-
 Für die Semesterzeugnisse sind mindestens so viele Leistungsbewertungen (Klausuren, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen) vorzunehmen, wie das Fach Wochenstunden zählt. Mindestens die
 Hälfte der Bewertungen hat sich auf Klausuren zu stützen.
 3
@@ -100,13 +105,12 @@ Musische Fächer
 - Bildnerisches Gestalten/Werken
 - Sport
 Für das Berufsfeld Gesundheit:
-- Vertiefte Naturwissenschaften
-- Ethik/Philosophie
-- Pädagogik/Psychologie
-
 2
 
 414.133
+- Vertiefte Naturwissenschaften
+- Ethik/Philosophie
+- Pädagogik/Psychologie
 Für das Berufsfeld Soziales:
 - Wirtschaft und Recht berufsfeldbezogen
 - Buchhaltung
@@ -151,7 +155,6 @@ andernfalls müssen sie repetieren. Zeugnisvermerk: zurückversetzt.
 Am Ende des zweiten Schuljahres müssen die Schüler und Schülerinnen die
 Promotionsbedingungen erfüllen, andernfalls müssen sie repetieren.
 Zeugnisvermerk: zurückversetzt.
-
 3
 
 414.133
@@ -219,14 +222,20 @@ das zweite Ausbildungsjahr repetieren, treten in die entsprechende Klasse
 der Fachmittelschule über, wobei für sie die Rechtsgrundlagen der Fachmittelschule gelten. Die Schulleitung beziehungsweise der Rektor oder die
 Rektorein regelt die Einzelheiten.
 § 24. Inkraftsetzung
-Dieses Reglement tritt auf den 1. August 2004 in Kraft.
+2
+Dieses Reglement tritt auf den 1. August 2004 in Kraft. )
 Publiziert im Amtsblatt vom 4. Juni 2004.
 
 ________________
 1
 
 )
+)
+
+2
 
 GS 92, 116 (BGS 414.133.1).
+Inkrafttreten der Änderungen vom:
+- 12. September 2007 am 1. August 2007.
 
 5
