@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.111"
 title: "Maturitätsschulverordnung"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/115428/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21148"
 format: "pdf"
 ---
@@ -252,10 +252,10 @@ Art. 17
 Attributions de la direction de l'école
 1 Les attributions et les compétences de la direction d’école sont fixées dans l’article 25 LEMa [RSB
 
-433.11] et dans l’ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE) [RSB
-430.251.0]. Les attributions, les compétences et les domaines de responsabilité individuels doivent être
-définis dans le règlement scolaire ainsi que dans les descriptifs de poste des directions d’école. [Teneur du
-15. 6. 2005]
+433.11] et dans l’ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) [RSB 430.251.0] .
+
+Les attributions, les compétences et les domaines de responsabilité individuels doivent être définis dans le
+règlement scolaire ainsi que dans les descriptifs de poste des directions d’école. [Teneur du 28. 3. 2007]
 2 ... [Abrogé le 28. 2. 2001]
 3 La direction de l'école [Alinéa 3 selon teneur du 23. 1. 2002]
 
@@ -289,12 +289,13 @@ décide de l'admission, du refus et de la répartition des élèves dans les cla
 Art. 17a [Introduit le 15. 6. 2005]
 Administration d’école
 La direction d’école définit en fonction des be-soins de l’école les tâches spéciales relevant de
-l’administration de l’école selon l’article 29a OSE [RSB 430.251.0] . Elle définit les tâches spéciales à
-accomplir dans des descriptifs de poste.
+l’administration de l’école selon l’article 90 [Teneur du 28. 3. 2007] OSE [RSB 430.251.0] . Elle définit les
+tâches spéciales à accomplir dans des descriptifs de poste.
 Art. 17b [Introduit le 15. 6. 2005]
 Pools
-Les détails relatifs au pool de direction, au pool général et au pool informatique visés aux articles 30 à 32
-OSE [RSB 430.251.0] sont réglés dans l’annexe.
+Les détails relatifs au pool de direction, au pool général et au pool informatique visés aux articles 91 à 93
+[Teneur du 28. 3. 2007] OSE [RSB 430.251.0] sont réglés dans l’annexe.
+
 Art. 18
 Conférence des recteurs [Teneur du 29. 10. 1997]
 1 La Conférence des recteurs [Teneur du 29. 10. 1997] réunit l'ensemble des recteurs et des rectrices des
@@ -1030,3 +1031,5 @@ ROB 03–61; en vigueur dès le 1. 8. 2003
 ROB 05–33; en vigueur dès le 1. 8. 2005
 15.6.2005 O
 ROB 05–61 (II.); O sur le statut du personnel enseignant (OSE); en vigueur dès le 1. 8. 2005
+28.3.2007 O
+ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007

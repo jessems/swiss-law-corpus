@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.111"
 title: "Maturitätsschulverordnung"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/115428/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21148"
 format: "pdf"
 ---
@@ -255,10 +255,10 @@ Art. 17
 Aufgaben der Schulleitung
 1 Die Aufgaben und Kompetenzen der Schulleitung sind in Artikel 25 MaSG [BSG 433.11] und in der
 
-Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (Lehreranstellungsverordnung;
-LAV [BSG 430.251.0]) geregelt. Die individuellen Aufgaben, Kompetenzen und Verantwortungsbereiche
-sind im Schulreglement und in den Stellenbeschreibungen der Schulleitungen zu umschreiben. [Fassung
-vom 15. 6. 2005]
+Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV [BSG 430.251.0]) [Fassung vom
+28. 3. 2007] geregelt. Die individuellen Aufgaben, Kompetenzen und Verantwortungsbereiche sind im
+Schulreglement und in den Stellenbeschreibungen der Schulleitungen zu umschreiben. [Fassung vom 15.
+6. 2005]
 2 ... [Aufgehoben am 28. 2. 2001]
 3 Die Schulleitung [Absatz 3 Fassung vom 23. 1. 2002]
 
@@ -292,13 +292,14 @@ Klassen.
 
 Art. 17a [Eingefügt am 15. 6. 2005]
 Schuladministration
-Die Spezialaufgaben der Schuladministration gemäss Artikel 29a LAV [BSG 430.251.0] definiert die
-Schulleitung auf Grund der Bedürfnisse der Schule. Sie umschreibt die zu verrichtenden Spezialaufgaben
-in Stellenbeschreibungen.
+Die Spezialaufgaben der Schuladministration gemäss Artikel 90 [Fassung vom 28. 3. 2007] LAV [BSG
+430.251.0] definiert die Schulleitung auf Grund der Bedürfnisse der Schule. Sie umschreibt die zu
+verrichtenden Spezialaufgaben in Stellenbeschreibungen.
 Art. 17b [Eingefügt am 15. 6. 2005]
 Pools
-Das Nähere zum Schulleitungspool, zum Schulpool sowie zum Informatikpool gemäss Artikel 30 bis 32
-LAV [BSG 430.251.0] wird im Anhang geregelt.
+Das Nähere zum Schulleitungspool, zum Schulpool sowie zum Informatikpool gemäss Artikel 91 bis 93
+[Fassung vom 28. 3. 2007] LAV [BSG 430.251.0] wird im Anhang geregelt.
+
 Art. 18
 Rektorinnen- und Rektorenkonferenzen
 1 Die Rektorinnen und Rektoren der kantonalen und der subventionierten privaten Maturitätsschulen
@@ -1041,3 +1042,5 @@ BAG 03–61, in Kraft am 1. 8. 2003
 BAG 05–33, in Kraft am 1. 8. 2005
 15.6.2005 V
 über die Anstellung der Lehrkräfte, BAG 05–61 (II.), in Kraft am 1. 8. 2005
+28.3.2007 V
+über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
