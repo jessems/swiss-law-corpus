@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.112"
 title: "Ausführungsbestimmungen über Kosten für Polizeidienste"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/67601/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13178"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ Die Ausführungsbestimmungen regeln die Erhebung von Kosten für die
 Einsätze und Dienstleistungen der Polizei.
 2
 
-Sie werden im Rahmen und nach den Grundsätzen der Gebührenordnung
-für die Staatsverwaltung4 in Rechnung gestellt.
+Sie werden im Rahmen und nach den Grundsätzen der Allgemeinen
+Gebührengesetzgebung4 in Rechnung gestellt.5
 Art. 2
 
 Verzicht
@@ -44,8 +44,8 @@ Veranstaltungen an den ordentlichen Fasnachtstagen sowie Anlässe,
 welche der Kanton veranstaltet oder mitträgt.
 2
 
-Im Übrigen kann das Sicherheits- und Gesundheitsdepartement von sich
-aus oder auf Gesuch auf die Erhebung von Kosten ganz oder teilweise
+Im Übrigen kann das Sicherheits- und Justizdepartement6 von sich aus
+oder auf Gesuch auf die Erhebung von Kosten ganz oder teilweise
 verzichten.
 Art. 3
 1
@@ -477,7 +477,7 @@ b.
 
 Abonnementsgebühr monatlich
 
-30.–5
+30.–7
 
 c.
 
@@ -692,7 +692,7 @@ Art. 14
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über Kosten für Polizeidienste vom 29. Juni
-19936 werden aufgehoben.
+19938 werden aufgehoben.
 Art. 15
 
 Inkrafttreten
@@ -700,16 +700,25 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten am 1. März 2005 in Kraft.
 
 1
+
 2
 3
 4
 5
 6
+7
+8
 
 ABl 2005, 67; geändert durch Nachtrag vom 20. Dezember 2005, in Kraft seit 1. Januar
-2006 (ABl 2006, 2)
+2006 (ABl 2006, 2), und die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(ABl 2007, 810 und 1003)
 LB XVII, 8; heute Allgemeines Gebührengesetz vom 21. April 2005 (GDB 643.1)
 GDB 134.15
-GDB 643.11
+GDB 643
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 8.)
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
 Geändert durch Nachtrag vom 20. Dezember 2005
 LB XXII, 286, und ABl 2000, 286
