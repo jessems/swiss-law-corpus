@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.111"
 title: "Ausführungsbestimmungen über die Förderung der Tierzucht und des Viehabsatzes"
 lang: "de"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/68144/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13288"
 format: "pdf"
 ---
@@ -35,7 +35,6 @@ Auslagerung von Vollzugsaufgaben
 Das Volkswirtschaftsdepartement überträgt die Durchführung der
 Massnahmen zur Förderung der Tierzucht und des Schlachtviehabsatzes
 durch Leistungsvereinbarungen an Dritte.
-
 2
 
 Den Dritten obliegen insbesondere:
@@ -51,11 +50,9 @@ Art. 3
 Förderung der Tierzucht für Gross- und Kleinvieh
 
 1
-
 Der Kantonsbeitrag wird einerseits als Grundbeitrag für die Organisation
 und Durchführung der Viehausstellungen und anderseits als tierbezogener
 Beitrag ausgerichtet.
-
 2
 
 Der Umfang des Grundbeitrags und die Kriterien für die Berechnung der
@@ -69,7 +66,6 @@ Förderung des Viehabsatzes
 Der Kantonsbeitrag wird einerseits als Grundbeitrag für die Organisation
 und Durchführung der Schlachtviehmärkte sowie als Distanzbeitrag als
 Ausgleich des Standortnachteils ausgerichtet.
-
 2
 
 Die Festlegung des Grundbeitrags und des Distanzbeitrags werden nach
@@ -93,7 +89,7 @@ Rechtsschutz
 Gegen Verfügungen und Entscheide Dritter kann innert 20 Tagen bei der
 verfügenden Instanz Einsprache erhoben werden. Der Einspracheentscheid
 des Dritten kann innert 20 Tagen schriftlich und begründet mit Beschwerde
-an das Landwirtschaftsamt weitergezogen werden.
+an das Amt für Landwirtschaft und Umwelt weitergezogen werden.5
 Art. 7
 
 Übergangsregelung
@@ -104,7 +100,7 @@ Art. 8
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten zusammen mit dem Landwirtschaftsgesetz vom 26. Januar 2001 in Kraft.5
+Diese Ausführungsbestimmungen treten zusammen mit dem Landwirtschaftsgesetz vom 26. Januar 2001 in Kraft.6
 
 1
 
@@ -112,12 +108,17 @@ Diese Ausführungsbestimmungen treten zusammen mit dem Landwirtschaftsgesetz vom
 3
 4
 5
+6
 
 ABl 2001, 269; geändert durch die Ausführungsbestimmungen über das Entlastungsprogramm (GAP) für den Staatshaushalt vom 11. Januar 2005, in Kraft seit 1. März
-2005 (ABl 2005, 73)
+2005 (ABl 2005, 73), und die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(ABl 2007, 810 und 1003)
 GDB 921.1
 Fassung gemäss AB über das Entlastungsprogramm (GAP) für den Staatshaushalt
 (Ziff. I. 4.)
 Fassung gemäss AB über das Entlastungsprogramm (GAP) für den Staatshaushalt
 (Ziff. I. 4.)
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 25.)
 Vom Regierungsrat auf 1. März 2001 in Kraft gesetzt
