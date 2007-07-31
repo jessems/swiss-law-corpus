@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.530"
 title: "Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Masterstudium"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/19934/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/19935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4601"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Vom 16. Februar 2006
 Vom Universitätsrat genehmigt am 30. März / 28. September 2006
 Die Philosophisch-Historische Fakultät der Universität Basel erlässt,
 unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt
-auf § 15 lit. d des Universitätsstatuts vom 6. März 19961) folgende Ordnung.
+auf § 15 lit. d des Universitätsstatuts vom 6. März 19961), folgende Ordnung.
 
 i. allgemeines
 Zweck und Geltungsbereich
@@ -48,11 +48,11 @@ Arts (MA). Dem verliehenen Grad folgen die Bezeichnungen der Studienfächer (im 
 2)
 
 SG 440.110.
-Die Anhänge 1–34 werden hier nicht abgedruckt. Sie können auf der Homepage der Universität Basel http://www.unibas.ch unter «Dokumente»,
+Die Anhänge 1–35 werden hier nicht abgedruckt. Sie können auf der Homepage der Universität Basel http://www.unibas.ch unter «Dokumente»,
 «Rechtserlasse» eingesehen werden.
 
 1
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.530
 
@@ -153,7 +153,7 @@ Philologie nicht mit dem Studienfach Neuere Deutsche Literaturwissenschaft
 kombiniert werden. Gleiches gilt für die Studienfächer Geschichte und Osteuropäische Geschichte.
 
 3
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.530
 
@@ -174,10 +174,11 @@ a) African Studies
 b) Etudes françaises et francophones
 c) Sprache und Kommunikation – Language and Communication
 d) Altertumswissenschaften (Trinationaler Master)
+e)6) Trinationaler Masterstudiengang Mehrsprachigkeit
 Ausserfakultäre Studienfächer an der Universität Basel
 § 7. Im Masterstudium mit zwei Studienfächern kann eines der beiden Studienfächer durch ein ausserfakultäres Studienfach ersetzt werden.
 2
-Ausserfakultäre Studienfächer sind6):
+Ausserfakultäre Studienfächer sind7):
 a) Geographie
 b) Wirtschaftwissenschaft
 c) Rechtswissenschaft
@@ -197,9 +198,12 @@ werden.
 
 6)
 
-4
-
+§ 6 Abs. 2 lit. e beigefügt durch Fakultätsbeschluss vom 14. 12. 2006 (wirksam
+seit 1. 8. 2007).
+7)
 Alle ausserfakultären Studienfächer sind in Vorbereitung und vom Universitätsrat noch nicht genehmigt.
+
+4
 
 Philosophisch-Historische Fakultät: MasterO
 
@@ -235,7 +239,7 @@ Credit Transfer and Accumulation System (ECTS). Ein Kreditpunkt
 (KP) entspricht einem Lernaufwand von 30 Stunden.
 
 5
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.530
 
@@ -283,9 +287,9 @@ erfolgt auf Grundlage eines von der jeweiligen Unterrichtskommission
 genehmigten Learning Contracts zwischen Studierenden und Dozierenden.
 7
 Für tutorielle Tätigkeit sowie Tätigkeit in der studentischen Selbstverwaltung kann die Prüfungskommission auf Basis eines Learning
-Contracts bis zu 6 KP anrechnen7).
+Contracts bis zu 6 KP anrechnen8).
 
-7)
+8)
 
 6
 
@@ -327,14 +331,14 @@ Leistungsüberprüfung in den jeweiligen Lehrveranstaltungen und
 Modulen zur Anwendung kommen.
 3
 Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie dem damit verbundenen
-Erwerb von Kreditpunkten ist im Anhang 18) aufgeführt.
+Erwerb von Kreditpunkten ist im Anhang 19) aufgeführt.
 
-8)
+9)
 
 Anhang 1: Siehe Fussnote 2.
 
 7
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.530
 
@@ -422,7 +426,7 @@ Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozieren
 (pass / fail).
 
 9
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.530
 
@@ -499,7 +503,7 @@ gleichwertig qualifizierten Mitglied der Philosophisch-Historischen
 Fakultät (Referentin bzw. Referent) in einem Learning Contract vereinbart. In der Regel erfolgt die Masterarbeit durch eine schriftliche
 Arbeit. Der Learning Contract kann auch eine äquivalente wissenschaftliche Leistung vorsehen.
 3
-Zur Erstellung der Masterarbeit stehen bis zu neun Monaten zur Verfügung. Das Überschreiten der Frist hat die Nichtannahme der Arbeit
+Zur Erstellung der Masterarbeit stehen bis zu neun Monate zur Verfügung. Das Überschreiten der Frist hat die Nichtannahme der Arbeit
 zur Folge. Im Krankheitsfall kann die Studiendekanin bzw. der Studiendekan bei Vorlage eines ärztlichen Zeugnisses eine Verlängerung bewilligen.
 4
 Die schriftliche Masterarbeit ist in der Regel in deutscher Sprache zu
@@ -513,7 +517,7 @@ Korreferentin bzw. dem Korreferenten direkt einzureichen und hat den
 in den einzelnen Studienfächern und Studiengängen geforderten Darstellungsformen zu genügen. Der eigentliche Text soll (ohne Abbildungen, Apparat usw.) in der Regel 80 Seiten nicht übersteigen.
 
 11
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.530
 
@@ -602,7 +606,7 @@ Eine nicht bestandene Masterprüfung kann einmal wiederholt werden. Das wiederho
 wird von der Fakultät verfügt.
 
 13
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.530
 
@@ -680,7 +684,7 @@ Erworbene Kreditpunkte, die innert sechs Jahren nicht zur Verleihung eines akade
 angerechnet werden.
 
 15
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.530
 
@@ -746,7 +750,7 @@ Fakultät die Zulassung, den Ausschluss, die Anrechnung von Studienund Prüfungs
 2
 Die Gremien und Zuständigkeiten für die fakultären Studienfächer
 und Studiengänge sowie für die ausserfakultären Studienfächer sind in
-der Tabelle im Anhang 29) aufgeführt.
+der Tabelle im Anhang 210) aufgeführt.
 
 vii. rechtsmittel
 Verfügungen und Rekurse
@@ -754,12 +758,12 @@ Verfügungen und Rekurse
 mitzuteilen. Sie können gemäss § 27 des Universitätsgesetzes bei der
 vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 
-9)
+10)
 
 Anhang 2: Siehe Fussnote 2.
 
 17
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.530
 
