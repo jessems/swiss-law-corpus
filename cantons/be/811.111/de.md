@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/105701/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/105725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
@@ -164,9 +164,11 @@ eidgenössisches Diplom verlangt wird, werden ausländische Fähigkeitsausweise 
 Bundesrechts und des Staatsvertragsrecht [Fassung vom 26. 10. 2005] anerkannt.
 3 Bei Tätigkeiten, bei denen als Bewilligungsvoraussetzung ein gemäss der Interkantonalen Vereinbarung
 
-vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen [BSG 439.18] anerkannter
-Fähigkeitsausweis verlangt wird, erfolgt die Anerkennung von ausländischen Fähigkeitsausweisen durch
-die zuständige Stelle des Schweizerischen Roten Kreuzes.
+vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen [Aufgehoben durch GRB vom 31.
+1. 2007 betreffend den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Anerkennung von
+Ausbildungsabschlüssen, BSG 439.18] anerkannter Fähigkeitsausweis verlangt wird, erfolgt die Anerkennung
+
+von ausländischen Fähigkeitsausweisen durch die zuständige Stelle des Schweizerischen Roten Kreuzes.
 1.2 Betriebsbewilligungen
 Art. 5
 Bewilligungspflichtige Betriebe
@@ -279,7 +281,6 @@ die definitive Aufgabe der beruflichen Tätigkeit.
 2 Inhaberinnen und Inhaber einer Betriebsbewilligung haben der zuständigen Stelle innert 30 Tagen zu
 
 melden
-
 a
 
 wesentliche Änderungen der Betriebsräumlichkeiten und -einrichtungen,
@@ -975,10 +976,7 @@ Fusspflege,
 gebräuchlichen Mittel, Instrumente, Apparate und Einrichtungen.
 
 3 Das KAZA erarbeitet Richtlinien zur Beurteilung der Ausbildung.
-4 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der
-
-Ausbildung während mindestens zwei Jahren unter fachlicher Aufsicht ausgeübt haben. Das KAZA kann
-eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von höchstens einem Jahr anerkennen.
+4 ... [Aufgehoben am 13. 6. 2007]
 5 Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
 
 2.15 Dentalhygienikerinnen und Dentalhygieniker
@@ -1121,8 +1119,8 @@ der Ausbildung.
 Art. 51
 Tätigkeit
 Akupunkteurinnen und Akupunkteure sind zur Vorbeugung, Feststellung und Behandlung von
-Krankheiten, Verletzungen und anderen gesundheitlichen Störungen mittels der Setzung von
 
+Krankheiten, Verletzungen und anderen gesundheitlichen Störungen mittels der Setzung von
 Akupunkturnadeln berechtigt.
 Art. 52
 Bewilligungsvoraussetzungen
@@ -1200,8 +1198,8 @@ Tätigkeit
 1 Osteopathinnen und Osteopathen sind zur Vorbeugung, Feststellung und Behandlung von funktionellen
 
 Störungen, die sich auf die strukturelle Körpermechanik auswirken, nach den Regeln der Osteopathie
-berechtigt. Sie sind insbesondere berechtigt
 
+berechtigt. Sie sind insbesondere berechtigt
 a
 
 einen osteopathischen Befund zu erheben,
@@ -1299,7 +1297,7 @@ Formel in kleinen Mengen herzustellen und an die eigene Kundschaft abzugeben. [F
 Bezeichnung, Zusammensetzung und Beschriftung zu melden. [Fassung vom 26. 10. 2005]
 4 Sie können vom KAPA und KAZA befugt oder beauftragt werden, gesundheitsvorsorgliche Leistungen
 
-zu erbringen. [Entspricht dem bisherigen Absatz 3 26. 10. 2005]
+zu erbringen. [Entspricht dem bisherigen Absatz 3]
 Art. 59
 Spitalapotheken
 1 Spitalapotheken dienen zur Versorgung des Spitalbetriebs mit den erforderlichen Heilmitteln.
@@ -1385,7 +1383,7 @@ vom 26. 10. 2005]
 
 Art. 64
 Privatapotheken
-Die Privatapotheke muss über folgende Einrichtungen verfügen
+Die Privatapotheken müssen über folgende Einrichtungen verfügen
 a
 
 geeignete Lagerräume oder Schränke zur Aufbewahrung von Arzneimitteln, zu denen
@@ -1734,6 +1732,8 @@ Anhang
 
 28.10.2001 V
 BAG 01–79, in Kraft am 1. 1. 2002
-Änderung
+Änderungen
 26.10.2005 V
 BAG 05–124, in Kraft am 1. 1. 2006
+13.6.2007 V
+BAG 07–69, in Kraft am 1. 8. 2007
