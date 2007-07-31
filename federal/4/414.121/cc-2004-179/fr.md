@@ -4,96 +4,101 @@ sr: "414.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/179"
 title: "Ordonnance du Conseil des EPF du 5 février 2004 sur l'audit interne des finances du domaine des EPF"
 lang: "fr"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/179/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-179-20050501-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/179/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-179-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du Conseil des EPF
-sur l’inspection des finances du domaine des EPF
+sur l’audit interne du domaine des EPF1
 
 414.121
 
-du 5 février 2004 (Etat le 26 avril 2005)
+du 5 février 2004 (Etat le 1er août 2007)
 
 Le Conseil des EPF,
-vu l’art. 35a, al. 2, de la loi du 4 octobre 1991 sur les EPF1,
+vu l’art. 35a, al. 2, de la loi du 4 octobre 1991 sur les EPF2,
 en accord avec le Contrôle fédéral des finances,
 arrête:
 Art. 1
 
-Tâches de l’inspection des finances
+Tâches de l’audit interne3
 
-1 L’inspection des finances exerce la révision interne des EPF et des établissements
+1 Le service d’audit interne (audit interne) exerce la révision interne des EPF et des
 
-de recherche du domaine des EPF, conformément à l’art. 11 de la loi du 28 juin
-1967 sur le Contrôle des finances2.
-2 Elle évalue en particulier les processus de gestion des risques, les systèmes de di-
+établissements de recherche du domaine des EPF, conformément à l’art. 11 de la loi
+du 28 juin 1967 sur le Contrôle des finances4.5
+2 Il évalue en particulier les processus de gestion des risques, les systèmes de direc-
 
-rection et de contrôle ainsi que la gouvernance et contribue à leur amélioration.
-3 Elle n’est pas compétente pour exercer la surveillance financière sur le Conseil des
+tion et de contrôle ainsi que la gouvernance et contribue à leur amélioration.6
+3 Il n’est pas compétent pour exercer la surveillance financière sur le Conseil des
 
-EPF et son état-major.3
+EPF et son état-major.7
 Art. 2
 
-Statut de l’inspection des finances
+Statut de l’audit interne
 
-1 L’inspection des finances remplit ses tâches de manière autonome et indépendante.
-2 Elle est subordonnée au vice-président du Conseil des EPF.4
-
-Art. 35
-
-Surveillance
-
-1 La surveillance de l’inspection des finances est assurée par le comité des finances
-
-institué en vertu de l’art. 18 du règlement interne du Conseil des EPF du
-17 décembre 20036.
-2 Le directeur de l’inspection des finances participe aux séances du comité des fi-
-
-nances.
+1 L’audit interne remplit ses tâches de manière autonome et indépendante.
+2 Il est subordonné au président du Conseil des EPF.8
 
 RO 2004 1421
 1
-RS 414.110
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 4 juillet 2007
+(RO 2007 3481).
 2
-RS 614.0
+RS 414.110
 3
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
-depuis le 1er mai 2005 (RO 2005 1825).
+Nouvelle expression selon le ch. I de l’O du Conseil des EPF du 4 juillet 2007
+(RO 2007 3481). Il a été tenu compte de cette modification dans tout le présent texte.
 4
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
-depuis le 1er mai 2005 (RO 2005 1825).
+RS 614.0
 5
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
-depuis le 1er mai 2005 (RO 2005 1825).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 4 juillet 2007
+(RO 2007 3481).
 6
-RS 414.110.2
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 4 juillet 2007
+(RO 2007 3481).
+7
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 23 mars 2005, en vigueur
+depuis le 1er mai 2005 (RO 2005 1825).
+8
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 4 juillet 2007
+(RO 2007 3481).
 
 1
 
 414.121
-Art. 4
+Art. 39
 
 Haute école
 
-Droits et obligations de l’inspection des finances
+Surveillance
 
-1 L’inspection des finances a un droit illimité à l’information. Elle peut consulter
+1 La surveillance de l’audit interne est assurée par le comité d'audit10 institué en
 
-tous les dossiers et demander les renseignements nécessaires à l’accomplissement de
-ses tâches. Elle s’assure qu’elle est informée de tous les événements, projets et directives essentiels des institutions du domaine des EPF.
-2 Elle remplit ses tâches avec compétence, diligence et discrétion.
-3 Elle n’a pas le droit de donner des instructions. Aucune tâche opérationnelle ne lui
+vertu de l’art. 18 du règlement interne du Conseil des EPF du 17 décembre 200311.
+2 Le directeur de l’audit interne participe aux séances du comité d'audit.
 
-est déléguée.
+Art. 4
+
+Droits et obligations de l’audit interne
+
+1 L’audit interne a un droit illimité à l’information. Il peut consulter tous les dossiers
+
+et demander les renseignements nécessaires à l’accomplissement de ses tâches. Il
+s’assure qu’il est informé de tous les événements, projets et directives essentiels des
+institutions du domaine des EPF.
+2 Il remplit ses tâches avec compétence, diligence et discrétion.
+3 Il n’a pas le droit de donner des instructions. Aucune tâche opérationnelle ne lui est
+
+délégué.
 Art. 5
 
 Normes de la révision interne et critères de la surveillance financière
 
-1 L’inspection des finances exerce la révision interne conformément aux normes
+1 L’audit interne exerce la révision interne conformément aux normes professionnel-
 
-professionnelles reconnues.
+les reconnues.
 2 Les critères de la surveillance financière sont la régularité, la légalité, la rentabilité
 
 et l’efficacité.
@@ -101,78 +106,86 @@ et l’efficacité.
 
 nière économe, si le rapport coût/utilité est avantageux et si les dépenses consenties
 ont l’effet escompté.
-Art. 67
+Art. 612
 
 Programme de révision et contrôles spéciaux
 
-1 L’inspection des finances propose chaque année un programme de révision en ac-
+1 L’audit interne propose chaque année un programme de révision en accord avec le
 
-cord avec le Contrôle fédéral des finances. Ce programme est approuvé par le comité des finances.
+Contrôle fédéral des finances. Ce programme est approuvé par le comité d'audit.
 2 Les EPF ou les établissements de recherche peuvent proposer des contrôles spé-
 
-ciaux. Ces derniers doivent être approuvés par le comité des finances.
+ciaux. Ces derniers doivent être approuvés par le comité d'audit.
 Art. 7
 
 Rapport
 
-1 L’inspection des finances établit un rapport pour chaque révision effectuée. Ce
+1 L’audit
 
-rapport contient les résultats des contrôles et les recommandations formulées.
+interne établit un rapport pour chaque révision effectuée. Ce rapport
+contient les résultats des contrôles et les recommandations formulées.
+
 2 Le rapport de révision est remis au président de l’EPF, lorsque la révision porte sur
 
 une EPF, ou au directeur de l’établissement de recherche, lorsqu’elle porte sur un
-établissement de recherche. Une copie de chaque rapport de révision est adressée
-aux membres du comité des finances. Les rapports de révision sont portés à intervalles réguliers à la connaissance du Contrôle fédéral des finances.8
-3A
-
-la fin de l’année, l’inspection des finances établit un rapport d’activité à
-l’attention du comité des finances. Une copie est adressée au Contrôle fédéral des
-finances.9
-
-7
-8
 9
+10
+11
+12
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 23 mars 2005, en vigueur
 depuis le 1er mai 2005 (RO 2005 1825).
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
-depuis le 1er mai 2005 (RO 2005 1825).
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
+Nouvelle expression selon le ch. I de l’O du Conseil des EPF du 4 juillet 2007
+(RO 2007 3481). Il a été tenu compte de cette modification dans tout le présent texte.
+RS 414.110.2
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 23 mars 2005, en vigueur
 depuis le 1er mai 2005 (RO 2005 1825).
 
-Inspection des finances du domaine des EPF
-
-Art. 8
+Audit interne du domaine des EPF
 
 414.121
+
+établissement de recherche. Une copie de chaque rapport de révision est adressée au
+président du Conseil des EPF et aux membres du comité d’audit. Les rapports de
+révision sont portés à la connaissance du Contrôle fédéral des finances.13
+3 A la fin de l’année, l’audit interne établit un rapport d’activité à l’attention du
+
+comité d'audit. Une copie est adressée au Contrôle fédéral des finances.14
+Art. 8
 
 Procédure en cas de contestation
 
 1 Les EPF et les établissements de recherche se prononcent par écrit sur les recom-
 
-mandations de l’inspection des finances dans le délai prévu.
-2 Si leur avis diverge sur des points essentiels des recommandations de l’inspection
+mandations de l’audit interne dans le délai prévu.
+2 Si leur avis diverge sur des points essentiels des recommandations de l’audit in-
 
-des finances ou si cette dernière constate que des recommandations essentielles
-n’ont pas été mises en oeuvre, elle soumet le dossier, accompagné d’une proposition
-écrite, au comité des finances.10
-3 Les décisions du comité des finances sont communiquées à l’inspection des finan-
+terne ou si ce dernièr constate que des recommandations essentielles n’ont pas été
+mises en oeuvre, il soumet le dossier, accompagné d’une proposition écrite, au
+comité d'audit.15
+3 Les décisions du comité d'audit sont communiquées à l’audit interne et au Contrôle
+fédéral des finances.16
 
-ces et au Contrôle fédéral des finances.11
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2004.
 
-10
-11
+13
+14
+15
+16
 
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 4 juillet 2007
+(RO 2007 3481).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 23 mars 2005, en vigueur
 depuis le 1er mai 2005 (RO 2005 1825).
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 23 mars 2005, en vigueur
+depuis le 1er mai 2005 (RO 2005 1825).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 23 mars 2005, en vigueur
 depuis le 1er mai 2005 (RO 2005 1825).
 
 3
