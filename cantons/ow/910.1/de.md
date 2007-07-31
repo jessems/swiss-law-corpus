@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "910.1"
 title: "Gesetz über die regionale Wirtschaftspolitik"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/65712/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/65714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12727"
 format: "pdf"
 ---
@@ -103,8 +103,8 @@ Bei bedeutenden Projekten der Entwicklungsinfrastruktur kann der
 Regierungsrat eine höhere Beteiligung der Gemeinde am Haftungsrisiko
 verlangen.
 3
-Bestehen innerhalb einer Einwohnergemeinde Bezirksgemeinden, so gilt
-die Pflicht zur Beteiligung für die nach Sachgebiet zuständige Gemeinde.
+
+...5
 
 Art. 6
 
@@ -131,8 +131,8 @@ zu beteiligen.
 4
 
 Die Beteiligung des Kantons nach Art. 3 Abs. 1 Bst. a und b dieses
-Gesetzes setzt voraus, dass auch der Bund sowie die Einwohner- bzw.
-Bezirksgemeinden Beiträge leisten.
+Gesetzes setzt voraus, dass auch der Bund sowie die Einwohnergemeinden
+Beiträge leisten.6
 5
 
 Die Beiträge und Leistungen von Kanton und Gemeinden können an
@@ -150,8 +150,8 @@ Gesetzes fest. Nicht darunter fallen Darlehensverluste, die auf Grund der
 Bundesgesetzgebung zu übernehmen sind.
 2
 
-An den Verlusten haben sich die Einwohner- bzw. Bezirksgemeinden
-entsprechend Art. 5 dieses Gesetzes zu beteiligen.
+An den Verlusten haben sich die Einwohnergemeinden entsprechend Art. 5
+dieses Gesetzes zu beteiligen.7
 
 Gesetz über die regionale Wirtschaftspolitik
 
@@ -198,9 +198,9 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a. der Landsgemeindebeschluss über die Erweiterung der Investitionshilfe
 an Infrastrukturvorhaben der Regionalentwicklungskonzepte vom
-28. April 19915;
+28. April 19918;
 b. die Verordnung über Investitionshilfe an Infrastrukturvorhaben der
-Regionalentwicklungskonzepte vom 2. März 19786.
+Regionalentwicklungskonzepte vom 2. März 19789.
 Art. 13
 
 Übergangsbestimmung
@@ -211,22 +211,31 @@ Art. 14
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.7 Es unterliegt
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.10 Es unterliegt
 dem fakultativen Referendum.
 
 1
+
 2
 3
 4
 5
 6
 7
+8
+9
+10
 
 LB XXV, 368; geändert durch Nachtrag vom 27. Januar 2006, in Kraft seit 1. April 2006
-(ABl 2006, 125)
+(ABl 2006, 125), und das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420)
 SR 901.1
 GDB 101
 Eingefügt durch Nachtrag vom 27. Januar 2006
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 17.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 17.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 17.)
 LB XXI, 201
 LB XVI, 105
 Vom Regierungsrat auf 1. Januar 2000 in Kraft gesetzt
