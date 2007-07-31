@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.11"
 title: "Gesetz über die Maturitätsschulen"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/115569/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21162"
 format: "pdf"
 ---
@@ -178,15 +178,7 @@ Schule statt.
 V. Lehrkräfte
 
 Art. 20
-Auftrag
-1 Die Lehrerschaft unterrichtet die Schülerinnen und Schüler auf den in Artikel 2 festgelegten Zweck hin.
-
-Sie unterstützt die Schülerinnen und Schüler im selbständigen und verantwortungsbewussten Lernen.
-2 Der Lehrerauftrag richtet sich im übrigen nach den Bestimmungen der Gesetzgebung über die
-
-Anstellung von Lehrkräften.
-3 Die Lehrkräfte erfüllen ihren Auftrag im Rahmen der gesetzlichen Bestimmungen selbständig.
-
+... [Aufgehoben am 25. 9. 2005]
 Art. 21
 Anstellungsverhältnis
 Das Anstellungsverhältnis wird durch die Gesetzgebung über die Anstellung von Lehrkräften geordnet.
@@ -264,7 +256,8 @@ die Fortbildung des Lehrerkollegiums.
 3 Der Regierungsrat regelt ihre Aufgaben und Befugnisse durch Verordnung.
 
 Art. 26
-Rektorinnen und Rektorenkonferenz
+
+Rektorinnen- und Rektorenkonferenz
 Die Rektorinnen und Rektoren bilden gemeinsam die Rektorinnen- und Rektorenkonferenz. Sie ist
 beratendes Organ der Erziehungsdirektion.
 Art. 27
@@ -317,7 +310,6 @@ Erziehungsdirektorenkonferenz. Vorbehalten bleiben interkantonale Schulabkommen.
 Art. 30a [Eingefügt am 29. 11. 2000]
 Ausführungsbestimmungen
 Der Regierungsrat regelt das Nähere durch Verordnung.
-
 IX. Privatschulen
 Art. 31
 1 Bildungsgänge können auch an privaten Schulen geführt werden.
@@ -460,7 +452,7 @@ Genehmigung durch den Regierungsrat.
 Liegenschaften. Der Grosse Rat legt die Verhandlungsgrundsätze in einem besonderen Beschluss fest.
 4 Die gemäss Artikel 13 Absatz 3 des Gesetzes vom 17. April 1966 über die Ausbildung der Lehrer und
 
-Lehrerinnen [Aufgehoben; jetz t G vom 8. 9. 2004 über die deutschsprachige Pädagogische Hochschule; BSG
+Lehrerinnen [Aufgehoben; jetzt G vom 8. 9. 2004 über die deutschsprachige Pädagogische Hochschule; BSG
 436.91] für die Seminarabteilungen der Höheren Mittelschule Marzili Bern anwendbaren Bestimmungen
 der Mittelschulgesetzgebung sowie des Dekrets vom 18. Februar 1991 über die Beiträge des Staates an
 die Betriebskosten von Gymnasien [BSG 433.633] finden weiterhin Anwendung bis zum Inkrafttreten des
@@ -478,12 +470,12 @@ Art. 39
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 3. März 1957 über die Mittelschulen,
-
 2. Dekret vom 18. Februar 1991 über die Beiträge des Staates an die Betriebskosten von
 Gymnasien,
 3. Dekret vom 19. März 1992 betreffend die Dauer der gymnasialen Ausbildung,
 4. Dekret vom 19. Februar 1987 zur Einführung des Schuljahresbeginns im Spätsommer.
 Art. 40
+
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 12. September 1995
@@ -533,3 +525,5 @@ BAG 00–131, in Kraft am 1. 1. 2001
 BAG 01–43, in Kraft am 1. 8. 2001
 5.9.2001 G
 BAG 02–14, in Kraft am 1. 4. 2002
+25.9.2005 G
+über die Anstellung der Lehrkräfte, BAG 07–53 (II.), in Kraft am 1. 8. 2007
